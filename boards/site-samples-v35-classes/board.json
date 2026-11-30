@@ -1,0 +1,55 @@
+{
+ "_": "Sample photos for the music school sample business in the website template library (30 Nov 2026 in Toronto, under the owner's standing go: one run per look, capped at US$1.00, inside the US$30 already paid): the first look for classes and lessons, a business type the library did not cover. Eight stills. AI-generated, previews only, marked Sample and AI-generated; never a client's work. No people, text, logos or numbers.",
+ "cap_usd": 1.0,
+ "aspect": "3:2",
+ "frames": [
+  {
+   "id": "ms-room",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small independent music school in the west end of Toronto that teaches piano, guitar, violin, voice and drums to children and adults: a private lesson room with a black upright piano against a pale warm white wall, a padded piano bench, a music stand holding closed music books, a small wool rug on an oak floor, a tall window with soft morning daylight, a green plant in a pot, calm and premium. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "ms-guitars",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small independent music school in the west end of Toronto that teaches piano, guitar, violin, voice and drums to children and adults: a teaching room wall with five acoustic guitars and one sunburst electric guitar hanging on wooden wall hooks, a stool and a small practice amplifier below them, warm afternoon light, tidy and inviting. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "ms-violin",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small independent music school in the west end of Toronto that teaches piano, guitar, violin, voice and drums to children and adults: a violin and its bow resting on the seat of a wooden chair beside a black music stand, soft window light, shallow depth of field, a quiet practice room in the background. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "ms-drums",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small independent music school in the west end of Toronto that teaches piano, guitar, violin, voice and drums to children and adults: a compact drum kit set up in a small practice room lined with grey acoustic foam panels, brass cymbals catching the light, plain white drum heads, a stool and a pair of sticks on the snare. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "ms-recital",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small independent music school in the west end of Toronto that teaches piano, guitar, violin, voice and drums to children and adults: a small recital room in a converted storefront: a black grand piano on a low wooden stage, three rows of folding chairs facing it, warm evening light from wall lamps, ready for a student recital. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "ms-group",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small independent music school in the west end of Toronto that teaches piano, guitar, violin, voice and drums to children and adults: a bright group class room with six small digital keyboards on stands arranged in a half circle facing a teacher's keyboard, low stools with colourful cushions, a carpet, cheerful and tidy, for a children's group class. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "ms-front",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small independent music school in the west end of Toronto that teaches piano, guitar, violin, voice and drums to children and adults: the front of a music school in a brick building on a Toronto main street on an autumn morning: a large shop window showing an upright piano and guitars inside, a plain dark green awning, a wooden door, a bench on the sidewalk, yellow leaves. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "ms-lobby",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small independent music school in the west end of Toronto that teaches piano, guitar, violin, voice and drums to children and adults: the small waiting area of a music school: a long wooden bench, cubbies holding instrument cases, a rack of folded music stands, a coat rail, warm light from a front window, welcoming for parents waiting during a lesson. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  }
+ ]
+}

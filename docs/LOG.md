@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 30 Nov 2026
+- Board `site-samples-v35-classes`: 8 AI stills for the music school sample business in the website template library, for the first look for classes and lessons, a business type the library did not cover (a lesson room with an upright piano, a wall of guitars, a violin on a chair, a drum kit in a practice room, a small recital room, a group keyboard class room, the school's storefront, its waiting area), dispatched alone under the owner's standing go (cap US$1.00, inside the US$30 already paid; US$19.26 spent before it). No people, text, logos or numbers. Result to follow.
+
 ## 27 Nov 2026
 - Board `site-samples-v34-lath`, result (run 46089922321, success): 7 of 7 stills, US$0.63 by the ledger. Read in the website repo: all seven kept in the century home renovation sample (an Edwardian brick semi with a porch, a wall opened to its lath, a kitchen with its brick wall kept, a restored oak staircase, a bathroom with a clawfoot tub, a room open to the studs for a rewire, a restored front room); two house numbers on the porch retouched off there. US$19.26 of the list's US$30 is spent after twenty-seven runs.
 - Board `site-samples-v34-lath`: 7 AI stills for the century home renovation sample business in the website template library, for Lath, renovation's second look (an Edwardian brick semi with a porch, a wall opened to its lath, a kitchen with its brick wall kept, a restored oak staircase, a bathroom with a clawfoot tub, a room open to the studs for a rewire, a restored front room with its fireplace), dispatched alone under the owner's standing go (cap US$1.00, inside the US$30 already paid). Result to follow.
