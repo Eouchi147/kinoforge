@@ -1,0 +1,55 @@
+{
+ "_": "Sample photos for the blinds and shutters sample business in the website template library (30 Nov 2026 in Toronto): the first look for window coverings, a business type the library did not cover, asked for by the owner on 30 Nov. Eight stills, run only on the owner's go (asked on 30 Nov), capped at US$1.00 inside the US$30 already set aside. AI-generated, previews only, marked Sample and AI-generated; never a client's work. No people, text, logos or numbers.",
+ "cap_usd": 1.0,
+ "aspect": "3:2",
+ "frames": [
+  {
+   "id": "bs-shutters",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small window coverings company in Vaughan, north of Toronto, that makes and installs California shutters, zebra blinds, roller shades, cellular shades and drapery, much of it for families moving into newly built homes: a bright living room in a newly built two-storey home with tall windows dressed in white California shutters with wide louvres tilted half open, soft morning light falling in stripes across a pale oak floor, a light grey sofa and a wool rug, calm and premium. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bs-zebra",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small window coverings company in Vaughan, north of Toronto, that makes and installs California shutters, zebra blinds, roller shades, cellular shades and drapery, much of it for families moving into newly built homes: a family room in a new home with a wide window dressed in a light grey zebra blind, a dual roller shade of alternating sheer and solid horizontal bands, set so the sheer bands line up and let soft daylight through, a low walnut console beneath it, modern and tidy. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bs-blackout",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small window coverings company in Vaughan, north of Toronto, that makes and installs California shutters, zebra blinds, roller shades, cellular shades and drapery, much of it for families moving into newly built homes: a calm bedroom at dusk with a blackout roller shade in charcoal pulled fully down over the window, a thin glow of light only at its edges, a made bed with white linen and a wool throw, a bedside lamp switched on, restful. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bs-patio",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small window coverings company in Vaughan, north of Toronto, that makes and installs California shutters, zebra blinds, roller shades, cellular shades and drapery, much of it for families moving into newly built homes: a kitchen eating area in a new home with a large sliding patio door covered by sliding panel track blinds in a natural woven fabric, partly open to a backyard with fresh sod and a young maple, a round oak table with four chairs, bright daylight. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bs-cellular",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small window coverings company in Vaughan, north of Toronto, that makes and installs California shutters, zebra blinds, roller shades, cellular shades and drapery, much of it for families moving into newly built homes: a home office with a pair of white cellular honeycomb shades set top down and bottom up, the top third open to the sky for light and the lower part closed for privacy, a simple oak desk with a notebook and a ceramic lamp, quiet and bright. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bs-drapery",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small window coverings company in Vaughan, north of Toronto, that makes and installs California shutters, zebra blinds, roller shades, cellular shades and drapery, much of it for families moving into newly built homes: a dining room with floor-length natural linen drapery hung from a slim black rod above tall windows, a sheer white layer behind it, a long wooden table with a linen runner and a vase of branches, warm afternoon light. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bs-samples",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small window coverings company in Vaughan, north of Toronto, that makes and installs California shutters, zebra blinds, roller shades, cellular shades and drapery, much of it for families moving into newly built homes: the consultation table of a small window coverings showroom: open fabric swatch books, a fan of shutter louvre samples in white, ivory and natural wood, rolls of shade fabric in soft greys, neatly arranged under warm light, a wall of finished blinds softly out of focus behind. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bs-newbuild",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "prompt": "Photograph, photographed for real, not illustrated, for the website of a small window coverings company in Vaughan, north of Toronto, that makes and installs California shutters, zebra blinds, roller shades, cellular shades and drapery, much of it for families moving into newly built homes: a newly built two-storey brick and stone house in a new subdivision north of Toronto on an autumn afternoon, fresh sod, a young tree staked in the front yard, its windows still bare with no coverings, a quiet new street, ready for the family moving in. Nobody in the picture: no people, no hands, no faces, no figures, no reflections of people. No text, no writing, no numbers, no labels, no stickers, no signage, no logos, no brand names, no printing on any surface, no house numbers, no licence plates.",
+   "aspect": "3:2"
+  }
+ ]
+}
