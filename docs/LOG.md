@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 3 Dec 2026
+- `social/busier-library/`: 76 ad images (38 designs, feed 1080x1350 and story 1080x1920) for the Busier Facebook and Instagram post library, rendered in code from the owner-approved v3 ad template; served from here so the Meta composers can load them. No cost.
+
 ## 27 Nov 2026
 - Board `site-samples-v34-lath`, result (run 46089922321, success): 7 of 7 stills, US$0.63 by the ledger. Read in the website repo: all seven kept in the century home renovation sample (an Edwardian brick semi with a porch, a wall opened to its lath, a kitchen with its brick wall kept, a restored oak staircase, a bathroom with a clawfoot tub, a room open to the studs for a rewire, a restored front room); two house numbers on the porch retouched off there. US$19.26 of the list's US$30 is spent after twenty-seven runs.
 - Board `site-samples-v34-lath`: 7 AI stills for the century home renovation sample business in the website template library, for Lath, renovation's second look (an Edwardian brick semi with a porch, a wall opened to its lath, a kitchen with its brick wall kept, a restored oak staircase, a bathroom with a clawfoot tub, a room open to the studs for a rewire, a restored front room with its fireplace), dispatched alone under the owner's standing go (cap US$1.00, inside the US$30 already paid). Result to follow.
