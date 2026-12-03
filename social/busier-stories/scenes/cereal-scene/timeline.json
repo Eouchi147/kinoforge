@@ -1,0 +1,209 @@
+{
+ "duration": 13.898,
+ "words": [
+  {
+   "w": "2008.",
+   "start": 0.47,
+   "end": 1.49,
+   "beat": 0
+  },
+  {
+   "w": "Two",
+   "start": 1.51,
+   "end": 1.81,
+   "beat": 0
+  },
+  {
+   "w": "founders",
+   "start": 1.83,
+   "end": 2.29,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 2.31,
+   "end": 2.45,
+   "beat": 0
+  },
+  {
+   "w": "out",
+   "start": 2.47,
+   "end": 2.61,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 2.63,
+   "end": 2.75,
+   "beat": 0
+  },
+  {
+   "w": "money.",
+   "start": 2.71,
+   "end": 3.272,
+   "beat": 0
+  },
+  {
+   "w": "Every",
+   "start": 3.292,
+   "end": 3.672,
+   "beat": 1
+  },
+  {
+   "w": "investor",
+   "start": 3.692,
+   "end": 4.152,
+   "beat": 1
+  },
+  {
+   "w": "says",
+   "start": 4.172,
+   "end": 4.392,
+   "beat": 1
+  },
+  {
+   "w": "no.",
+   "start": 4.412,
+   "end": 4.966,
+   "beat": 1
+  },
+  {
+   "w": "So,",
+   "start": 4.986,
+   "end": 5.606,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 5.626,
+   "end": 5.766,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 5.786,
+   "end": 5.906,
+   "beat": 2
+  },
+  {
+   "w": "middle",
+   "start": 5.866,
+   "end": 6.086,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 6.106,
+   "end": 6.246,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 6.266,
+   "end": 6.406,
+   "beat": 2
+  },
+  {
+   "w": "presidential",
+   "start": 6.426,
+   "end": 7.046,
+   "beat": 2
+  },
+  {
+   "w": "election,",
+   "start": 7.066,
+   "end": 7.606,
+   "beat": 2
+  },
+  {
+   "w": "they",
+   "start": 7.626,
+   "end": 7.766,
+   "beat": 2
+  },
+  {
+   "w": "design",
+   "start": 7.786,
+   "end": 8.166,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 8.186,
+   "end": 8.306,
+   "beat": 2
+  },
+  {
+   "w": "breakfast",
+   "start": 8.266,
+   "end": 8.646,
+   "beat": 2
+  },
+  {
+   "w": "cereal.",
+   "start": 8.666,
+   "end": 9.491,
+   "beat": 2
+  },
+  {
+   "w": "$40",
+   "start": 9.511,
+   "end": 10.191,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 10.211,
+   "end": 10.351,
+   "beat": 3
+  },
+  {
+   "w": "box.",
+   "start": 10.371,
+   "end": 10.738,
+   "beat": 3
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "title"
+   },
+   "end": 3.392
+  },
+  {
+   "i": 1,
+   "start": 3.392,
+   "word0": 7,
+   "v": {
+    "k": "rejects"
+   },
+   "end": 5.086
+  },
+  {
+   "i": 2,
+   "start": 5.086,
+   "word0": 11,
+   "v": {
+    "k": "boxes"
+   },
+   "end": 9.511
+  },
+  {
+   "i": 3,
+   "start": 9.511,
+   "word0": 24,
+   "v": {
+    "k": "count"
+   },
+   "end": 11.098
+  }
+ ],
+ "hook": "",
+ "series": "",
+ "title": "Saved by cereal: one scene, acted by characters",
+ "end": {}
+}

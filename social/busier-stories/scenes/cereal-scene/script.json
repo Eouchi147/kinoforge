@@ -1,0 +1,18 @@
+{
+ "id": "cereal-scene",
+ "title": "Saved by cereal: one scene, acted by characters",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.cnbc.com/2023/04/18/airbnb-ceo-says-he-wooed-first-investors-with-boxes-of-cereal.html",
+  "https://www.inc.com/tess-townsend/airbnb-gebbia-trough-of-sorrow-npr.html",
+  "https://fortune.com/2023/04/19/airbnb-ceo-cereal-box-investors-changed-everything-billion-dollar-company/"
+ ],
+ "beats": [
+  {"say": "{2008.|Two thousand eight.} Two founders are out of money.", "v": {"k": "title"}},
+  {"say": "Every investor says no.", "v": {"k": "rejects"}},
+  {"say": "So, in the middle of a presidential election, they design a breakfast cereal.", "v": {"k": "boxes"}},
+  {"say": "// {$40|Forty dollars} a box.", "v": {"k": "count"}}
+ ]
+}
