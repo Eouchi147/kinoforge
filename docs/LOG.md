@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 3 Dec 2026
+- `social/busier-launch-v3/`: launch posts 2, 3, 6, 8 and the Facebook cover re-rendered for the final Busier offer (plans text from the live pricing page, no in-image AI or Example tags, owner's call); `social/busier-library/` adds the 3 plan ads. No cost.
 - `social/busier-library/`: 76 ad images (38 designs, feed 1080x1350 and story 1080x1920) for the Busier Facebook and Instagram post library, rendered in code from the owner-approved v3 ad template; served from here so the Meta composers can load them. No cost.
 
 ## 27 Nov 2026
