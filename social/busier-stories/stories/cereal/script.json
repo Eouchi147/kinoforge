@@ -21,11 +21,26 @@
   },
   {
    "say": "In {2008|two thousand eight}, Brian Chesky and Joe Gebbia ran a website for renting out air mattresses.",
-   "v": {
-    "k": "year",
-    "n": "2008",
-    "sub": "a website for air mattresses"
-   }
+   "v": [
+    {
+     "k": "year",
+     "n": "2008",
+     "sub": ""
+    },
+    {
+     "k": "words",
+     "t": "Brian Chesky / Joe Gebbia",
+     "at": 2,
+     "size": 96
+    },
+    {
+     "k": "words",
+     "t": "A website / for air mattresses",
+     "at": 8,
+     "hi": 1,
+     "size": 96
+    }
+   ]
   },
   {
    "say": "Investors kept saying no. // Again, and again.",
@@ -41,11 +56,20 @@
   },
   {
    "say": "So, in the middle of a presidential election, they designed two cereals. {Obama Os,|Obama Ohs,} and {Cap'n McCain's.|Captain McCain's.}",
-   "v": {
-    "k": "boxes",
-    "a": "Obama Os",
-    "b": "Cap'n McCain's"
-   }
+   "v": [
+    {
+     "k": "words",
+     "t": "2008: / an election year",
+     "at": 0,
+     "hi": 0
+    },
+    {
+     "k": "boxes",
+     "a": "Obama Os",
+     "b": "Cap'n McCain's",
+     "at": 8
+    }
+   ]
   },
   {
    "say": "{$40|Forty dollars} a box.",
@@ -67,27 +91,73 @@
   },
   {
    "say": "But the money wasn't the real win. // Paul Graham, of Y Combinator, saw people paying forty dollars for four dollar boxes of cereal, and thought: maybe, just maybe, these two can get people to sleep on a stranger's air mattress.",
-   "v": {
-    "k": "quote",
-    "q": "$40 for $4 boxes of cereal.",
-    "who": "Paul Graham, as told to CNBC"
-   }
+   "v": [
+    {
+     "k": "words",
+     "t": "The money / wasn't the win",
+     "at": 0,
+     "hi": 1
+    },
+    {
+     "k": "words",
+     "t": "Paul Graham / Y Combinator",
+     "at": 7,
+     "size": 96
+    },
+    {
+     "k": "quote",
+     "q": "$40 for $4 boxes of cereal.",
+     "who": "Paul Graham, as told to CNBC",
+     "at": 12
+    },
+    {
+     "k": "words",
+     "t": "Maybe, just maybe",
+     "at": 25,
+     "size": 100,
+     "hi": 0
+    },
+    {
+     "k": "words",
+     "t": "A stranger's / air mattress",
+     "at": 34,
+     "hi": 1,
+     "size": 104
+    }
+   ]
   },
   {
    "say": "Y Combinator put in {$20,000.|twenty thousand dollars.} That company became {Airbnb.|Air B and B.}",
-   "v": {
-    "k": "count",
-    "n": 20000,
-    "pre": "$",
-    "sub": "from Y Combinator, for 6%"
-   }
+   "v": [
+    {
+     "k": "count",
+     "n": 20000,
+     "pre": "$",
+     "sub": "from Y Combinator, for 6%"
+    },
+    {
+     "k": "words",
+     "t": "That company / became Airbnb",
+     "at": 5,
+     "hi": 1
+    }
+   ]
   },
   {
    "say": "When the plan stalls, sell something. Cash buys time. And time buys the next try.",
-   "v": {
-    "k": "lesson",
-    "t": "Cash buys time. Time buys the next try."
-   }
+   "v": [
+    {
+     "k": "words",
+     "t": "Plan stalls? / Sell something.",
+     "at": 0,
+     "hi": 1
+    },
+    {
+     "k": "lesson",
+     "t": "Cash buys time. Time buys the next try.",
+     "at": 6
+    }
+   ]
   },
   {
    "say": "So, what's your cereal?",

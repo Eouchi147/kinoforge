@@ -45,17 +45,21 @@ def tickk():
     m = int(.02 * SR); return rng.standard_normal(m) * np.exp(-np.arange(m) / SR * 300) * .25
 def stamp():
     m = int(.25 * SR); tt = np.arange(m) / SR; return (np.sin(2 * np.pi * 90 * tt) * np.exp(-tt * 25) + rng.standard_normal(m) * np.exp(-tt * 60) * .4) * .8
-for k, b in enumerate(TL['beats']):
+SH = []
+for b in TL['beats']:
+    for v in (b['v'] if isinstance(b['v'], list) else [b['v']]):
+        SH.append({'v': v, 'start': TL['words'][b['word0'] + v['at']]['start'] - .1 if v.get('at') else b['start']})
+for k, b in enumerate(SH):
     v = b['v']; k_ = v.get('k')
     if k: add(b['start'] - .25, whoosh(), .7)
     if k_ in ('title', 'end'): add(b['start'], boom(), .8)
     if k_ in ('year', 'quote', 'lesson'): add(b['start'], boom(), .45)
     if k_ in ('count', 'timer'):
-        e = TL['beats'][k + 1]['start'] if k + 1 < len(TL['beats']) else dur
+        e = SH[k + 1]['start'] if k + 1 < len(SH) else dur
         span = 1.1 if k_ == 'count' else e - b['start']
         for j in range(int(span / .05)): add(b['start'] + .05 + j * .05 * (1 + j / 60), tickk(), .5)
     if k_ == 'rejects':
-        e = TL['beats'][k + 1]['start']; dd = e - b['start']
+        e = SH[k + 1]['start']; dd = e - b['start']
         for i in range(6): add(b['start'] + i * dd / 7 + .32, stamp(), .7)
     if k_ == 'cards': add(b['start'] + .92, stamp(), .9)
 voice, vsr = sf.read(os.path.join(d, 'voice.wav')); voice = np.pad(voice, (0, max(0, n - len(voice))))[:n]
