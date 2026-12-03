@@ -1,0 +1,822 @@
+{
+ "duration": 47.087,
+ "words": [
+  {
+   "w": "A",
+   "start": 0.15,
+   "end": 0.37,
+   "beat": 0
+  },
+  {
+   "w": "customer",
+   "start": 0.39,
+   "end": 0.85,
+   "beat": 0
+  },
+  {
+   "w": "service",
+   "start": 0.87,
+   "end": 1.33,
+   "beat": 0
+  },
+  {
+   "w": "call",
+   "start": 1.35,
+   "end": 1.73,
+   "beat": 0
+  },
+  {
+   "w": "lasted",
+   "start": 1.75,
+   "end": 2.046,
+   "beat": 0
+  },
+  {
+   "w": "ten",
+   "start": 2.066,
+   "end": 2.45,
+   "beat": 0
+  },
+  {
+   "w": "hours",
+   "start": 2.47,
+   "end": 2.85,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 2.87,
+   "end": 2.99,
+   "beat": 0
+  },
+  {
+   "w": "forty",
+   "start": 2.924,
+   "end": 3.257,
+   "beat": 0
+  },
+  {
+   "w": "three",
+   "start": 3.277,
+   "end": 3.65,
+   "beat": 0
+  },
+  {
+   "w": "minutes.",
+   "start": 3.67,
+   "end": 4.37,
+   "beat": 0
+  },
+  {
+   "w": "And",
+   "start": 4.39,
+   "end": 4.53,
+   "beat": 0
+  },
+  {
+   "w": "that",
+   "start": 4.55,
+   "end": 4.69,
+   "beat": 0
+  },
+  {
+   "w": "was",
+   "start": 4.71,
+   "end": 4.85,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 4.87,
+   "end": 5.09,
+   "beat": 0
+  },
+  {
+   "w": "point.",
+   "start": 5.11,
+   "end": 5.95,
+   "beat": 0
+  },
+  {
+   "w": "June",
+   "start": 5.97,
+   "end": 6.35,
+   "beat": 1
+  },
+  {
+   "w": "2016.",
+   "start": 6.37,
+   "end": 7.39,
+   "beat": 1
+  },
+  {
+   "w": "Zappos,",
+   "start": 7.41,
+   "end": 8.27,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 8.29,
+   "end": 8.43,
+   "beat": 1
+  },
+  {
+   "w": "Las",
+   "start": 8.45,
+   "end": 8.67,
+   "beat": 1
+  },
+  {
+   "w": "Vegas.",
+   "start": 8.69,
+   "end": 9.411,
+   "beat": 1
+  },
+  {
+   "w": "A",
+   "start": 9.431,
+   "end": 9.571,
+   "beat": 2
+  },
+  {
+   "w": "rep",
+   "start": 9.591,
+   "end": 9.891,
+   "beat": 2
+  },
+  {
+   "w": "named",
+   "start": 9.911,
+   "end": 10.131,
+   "beat": 2
+  },
+  {
+   "w": "Steven",
+   "start": 10.151,
+   "end": 10.451,
+   "beat": 2
+  },
+  {
+   "w": "Weinstein",
+   "start": 10.471,
+   "end": 11.251,
+   "beat": 2
+  },
+  {
+   "w": "picks",
+   "start": 11.271,
+   "end": 11.491,
+   "beat": 2
+  },
+  {
+   "w": "up",
+   "start": 11.511,
+   "end": 11.651,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 11.671,
+   "end": 11.791,
+   "beat": 2
+  },
+  {
+   "w": "phone.",
+   "start": 11.751,
+   "end": 12.32,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 12.34,
+   "end": 12.56,
+   "beat": 3
+  },
+  {
+   "w": "customer",
+   "start": 12.58,
+   "end": 13.04,
+   "beat": 3
+  },
+  {
+   "w": "orders",
+   "start": 13.06,
+   "end": 13.44,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 13.46,
+   "end": 13.6,
+   "beat": 3
+  },
+  {
+   "w": "few",
+   "start": 13.62,
+   "end": 13.92,
+   "beat": 3
+  },
+  {
+   "w": "things.",
+   "start": 13.94,
+   "end": 14.48,
+   "beat": 3
+  },
+  {
+   "w": "Then",
+   "start": 14.5,
+   "end": 14.64,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 14.66,
+   "end": 14.8,
+   "beat": 3
+  },
+  {
+   "w": "just",
+   "start": 14.82,
+   "end": 15.04,
+   "beat": 3
+  },
+  {
+   "w": "keep",
+   "start": 15.06,
+   "end": 15.28,
+   "beat": 3
+  },
+  {
+   "w": "talking.",
+   "start": 15.3,
+   "end": 16.141,
+   "beat": 3
+  },
+  {
+   "w": "One",
+   "start": 16.161,
+   "end": 16.521,
+   "beat": 4
+  },
+  {
+   "w": "hour.",
+   "start": 16.541,
+   "end": 17.144,
+   "beat": 4
+  },
+  {
+   "w": "Five",
+   "start": 17.164,
+   "end": 17.481,
+   "beat": 4
+  },
+  {
+   "w": "hours.",
+   "start": 17.501,
+   "end": 18.297,
+   "beat": 4
+  },
+  {
+   "w": "Ten.",
+   "start": 18.317,
+   "end": 19.105,
+   "beat": 4
+  },
+  {
+   "w": "Ten",
+   "start": 19.125,
+   "end": 19.485,
+   "beat": 5
+  },
+  {
+   "w": "hours,",
+   "start": 19.505,
+   "end": 20.043,
+   "beat": 5
+  },
+  {
+   "w": "forty",
+   "start": 20.063,
+   "end": 20.349,
+   "beat": 5
+  },
+  {
+   "w": "three",
+   "start": 20.369,
+   "end": 20.605,
+   "beat": 5
+  },
+  {
+   "w": "minutes.",
+   "start": 20.625,
+   "end": 21.325,
+   "beat": 5
+  },
+  {
+   "w": "A",
+   "start": 21.345,
+   "end": 21.485,
+   "beat": 5
+  },
+  {
+   "w": "new",
+   "start": 21.505,
+   "end": 21.725,
+   "beat": 5
+  },
+  {
+   "w": "company",
+   "start": 21.745,
+   "end": 22.205,
+   "beat": 5
+  },
+  {
+   "w": "record.",
+   "start": 22.225,
+   "end": 22.925,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 22.945,
+   "end": 23.085,
+   "beat": 5
+  },
+  {
+   "w": "old",
+   "start": 23.105,
+   "end": 23.325,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 23.345,
+   "end": 23.485,
+   "beat": 5
+  },
+  {
+   "w": "was",
+   "start": 23.505,
+   "end": 23.816,
+   "beat": 5
+  },
+  {
+   "w": "nine",
+   "start": 23.836,
+   "end": 24.045,
+   "beat": 5
+  },
+  {
+   "w": "hours",
+   "start": 24.065,
+   "end": 24.39,
+   "beat": 5
+  },
+  {
+   "w": "thirty",
+   "start": 24.41,
+   "end": 24.744,
+   "beat": 5
+  },
+  {
+   "w": "seven.",
+   "start": 24.764,
+   "end": 25.293,
+   "beat": 5
+  },
+  {
+   "w": "He",
+   "start": 25.313,
+   "end": 25.533,
+   "beat": 6
+  },
+  {
+   "w": "said",
+   "start": 25.553,
+   "end": 25.693,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 25.713,
+   "end": 25.853,
+   "beat": 6
+  },
+  {
+   "w": "just",
+   "start": 25.873,
+   "end": 26.013,
+   "beat": 6
+  },
+  {
+   "w": "felt",
+   "start": 26.033,
+   "end": 26.333,
+   "beat": 6
+  },
+  {
+   "w": "natural,",
+   "start": 26.353,
+   "end": 27.053,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 27.073,
+   "end": 27.293,
+   "beat": 6
+  },
+  {
+   "w": "time",
+   "start": 27.313,
+   "end": 27.533,
+   "beat": 6
+  },
+  {
+   "w": "was",
+   "start": 27.553,
+   "end": 27.693,
+   "beat": 6
+  },
+  {
+   "w": "flowing.",
+   "start": 27.713,
+   "end": 28.602,
+   "beat": 6
+  },
+  {
+   "w": "Zappos",
+   "start": 28.622,
+   "end": 29.162,
+   "beat": 7
+  },
+  {
+   "w": "trains",
+   "start": 29.182,
+   "end": 29.482,
+   "beat": 7
+  },
+  {
+   "w": "its",
+   "start": 29.502,
+   "end": 29.642,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 29.662,
+   "end": 29.882,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 29.902,
+   "end": 30.042,
+   "beat": 7
+  },
+  {
+   "w": "build",
+   "start": 30.062,
+   "end": 30.362,
+   "beat": 7
+  },
+  {
+   "w": "relationships,",
+   "start": 30.382,
+   "end": 31.402,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 31.422,
+   "end": 31.562,
+   "beat": 7
+  },
+  {
+   "w": "rush",
+   "start": 31.582,
+   "end": 31.962,
+   "beat": 7
+  },
+  {
+   "w": "sales.",
+   "start": 31.982,
+   "end": 32.602,
+   "beat": 7
+  },
+  {
+   "w": "On",
+   "start": 32.622,
+   "end": 32.842,
+   "beat": 7
+  },
+  {
+   "w": "busy",
+   "start": 32.862,
+   "end": 33.322,
+   "beat": 7
+  },
+  {
+   "w": "days,",
+   "start": 33.342,
+   "end": 33.802,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 33.822,
+   "end": 34.042,
+   "beat": 7
+  },
+  {
+   "w": "add",
+   "start": 34.062,
+   "end": 34.362,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 34.382,
+   "end": 34.602,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 34.622,
+   "end": 34.762,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 34.782,
+   "end": 34.922,
+   "beat": 7
+  },
+  {
+   "w": "phones,",
+   "start": 34.942,
+   "end": 35.562,
+   "beat": 7
+  },
+  {
+   "w": "instead",
+   "start": 35.582,
+   "end": 35.802,
+   "beat": 7
+  },
+  {
+   "w": "of",
+   "start": 35.822,
+   "end": 35.962,
+   "beat": 7
+  },
+  {
+   "w": "cutting",
+   "start": 35.982,
+   "end": 36.362,
+   "beat": 7
+  },
+  {
+   "w": "calls",
+   "start": 36.382,
+   "end": 36.682,
+   "beat": 7
+  },
+  {
+   "w": "short.",
+   "start": 36.702,
+   "end": 37.331,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 37.351,
+   "end": 37.571,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.591,
+   "end": 37.731,
+   "beat": 8
+  },
+  {
+   "w": "small",
+   "start": 37.751,
+   "end": 38.051,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 38.071,
+   "end": 38.611,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 38.631,
+   "end": 38.771,
+   "beat": 8
+  },
+  {
+   "w": "bar",
+   "start": 38.791,
+   "end": 39.091,
+   "beat": 8
+  },
+  {
+   "w": "isn't",
+   "start": 39.111,
+   "end": 39.513,
+   "beat": 8
+  },
+  {
+   "w": "ten",
+   "start": 39.533,
+   "end": 39.653,
+   "beat": 8
+  },
+  {
+   "w": "hours.",
+   "start": 39.671,
+   "end": 40.371,
+   "beat": 8
+  },
+  {
+   "w": "It's",
+   "start": 40.391,
+   "end": 40.611,
+   "beat": 8
+  },
+  {
+   "w": "picking",
+   "start": 40.631,
+   "end": 41.091,
+   "beat": 8
+  },
+  {
+   "w": "up.",
+   "start": 41.111,
+   "end": 41.542,
+   "beat": 8
+  },
+  {
+   "w": "So,",
+   "start": 41.562,
+   "end": 42.182,
+   "beat": 9
+  },
+  {
+   "w": "who",
+   "start": 42.202,
+   "end": 42.422,
+   "beat": 9
+  },
+  {
+   "w": "answers",
+   "start": 42.442,
+   "end": 42.822,
+   "beat": 9
+  },
+  {
+   "w": "when",
+   "start": 42.842,
+   "end": 42.982,
+   "beat": 9
+  },
+  {
+   "w": "your",
+   "start": 43.002,
+   "end": 43.222,
+   "beat": 9
+  },
+  {
+   "w": "phone",
+   "start": 43.242,
+   "end": 43.462,
+   "beat": 9
+  },
+  {
+   "w": "rings?",
+   "start": 43.482,
+   "end": 43.887,
+   "beat": 9
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "title",
+    "t": "10:43:00"
+   },
+   "end": 5.83
+  },
+  {
+   "i": 1,
+   "start": 5.83,
+   "word0": 16,
+   "v": {
+    "k": "year",
+    "n": "2016",
+    "sub": "Zappos, Las Vegas"
+   },
+   "end": 9.531
+  },
+  {
+   "i": 2,
+   "start": 9.531,
+   "word0": 22,
+   "v": {
+    "k": "phone"
+   },
+   "end": 12.44
+  },
+  {
+   "i": 3,
+   "start": 12.44,
+   "word0": 31,
+   "v": {
+    "k": "timer",
+    "to": 3600
+   },
+   "end": 16.161
+  },
+  {
+   "i": 4,
+   "start": 16.161,
+   "word0": 42,
+   "v": {
+    "k": "timer",
+    "from": 3600,
+    "to": 38580
+   },
+   "end": 19.125
+  },
+  {
+   "i": 5,
+   "start": 19.125,
+   "word0": 47,
+   "v": {
+    "k": "bars",
+    "a": [
+     "2012",
+     34620
+    ],
+    "b": [
+     "2016",
+     38580
+    ]
+   },
+   "end": 25.413
+  },
+  {
+   "i": 6,
+   "start": 25.413,
+   "word0": 64,
+   "v": {
+    "k": "quote",
+    "q": "Time was flowing.",
+    "who": "Steven Weinstein, Zappos"
+   },
+   "end": 28.562
+  },
+  {
+   "i": 7,
+   "start": 28.562,
+   "word0": 74,
+   "v": {
+    "k": "rule",
+    "t": "Add people. Never cut calls."
+   },
+   "end": 37.451
+  },
+  {
+   "i": 8,
+   "start": 37.451,
+   "word0": 98,
+   "v": {
+    "k": "lesson",
+    "t": "The bar is picking up."
+   },
+   "end": 41.662
+  },
+  {
+   "i": 9,
+   "start": 41.662,
+   "word0": 110,
+   "v": {
+    "k": "end",
+    "t": "Who answers your phone?"
+   },
+   "end": 44.287
+  }
+ ],
+ "hook": "A customer service call that lasted 10 hours 43 minutes",
+ "series": "Busier Stories \u00b7 03",
+ "title": "The 10 hour call",
+ "end": {}
+}

@@ -1,0 +1,100 @@
+{
+ "id": "cereal",
+ "series": "Busier Stories \u00b7 01",
+ "title": "Saved by cereal",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "hook": "They saved their startup with cereal",
+ "sources": [
+  "https://www.cnbc.com/2023/04/18/airbnb-ceo-says-he-wooed-first-investors-with-boxes-of-cereal.html",
+  "https://www.inc.com/tess-townsend/airbnb-gebbia-trough-of-sorrow-npr.html",
+  "https://fortune.com/2023/04/19/airbnb-ceo-cereal-box-investors-changed-everything-billion-dollar-company/"
+ ],
+ "beats": [
+  {
+   "say": "Two broke founders saved their company with breakfast cereal.",
+   "v": {
+    "k": "title",
+    "t": "Saved by cereal"
+   }
+  },
+  {
+   "say": "In {2008|two thousand eight}, Brian Chesky and Joe Gebbia ran a website for renting out air mattresses.",
+   "v": {
+    "k": "year",
+    "n": "2008",
+    "sub": "a website for air mattresses"
+   }
+  },
+  {
+   "say": "Investors kept saying no. // Again, and again.",
+   "v": {
+    "k": "rejects"
+   }
+  },
+  {
+   "say": "Their credit cards were maxed out.",
+   "v": {
+    "k": "cards"
+   }
+  },
+  {
+   "say": "So, in the middle of a presidential election, they designed two cereals. {Obama Os,|Obama Ohs,} and {Cap'n McCain's.|Captain McCain's.}",
+   "v": {
+    "k": "boxes",
+    "a": "Obama Os",
+    "b": "Cap'n McCain's"
+   }
+  },
+  {
+   "say": "{$40|Forty dollars} a box.",
+   "v": {
+    "k": "count",
+    "n": 40,
+    "pre": "$",
+    "sub": "for one box of cereal"
+   }
+  },
+  {
+   "say": "They made about {$30,000|thirty thousand dollars}.",
+   "v": {
+    "k": "count",
+    "n": 30000,
+    "pre": "$",
+    "sub": "from cereal"
+   }
+  },
+  {
+   "say": "But the money wasn't the real win. // Paul Graham, of Y Combinator, saw people paying forty dollars for four dollar boxes of cereal, and thought: maybe, just maybe, these two can get people to sleep on a stranger's air mattress.",
+   "v": {
+    "k": "quote",
+    "q": "$40 for $4 boxes of cereal.",
+    "who": "Paul Graham, as told to CNBC"
+   }
+  },
+  {
+   "say": "Y Combinator put in {$20,000.|twenty thousand dollars.} That company became {Airbnb.|Air B and B.}",
+   "v": {
+    "k": "count",
+    "n": 20000,
+    "pre": "$",
+    "sub": "from Y Combinator, for 6%"
+   }
+  },
+  {
+   "say": "When the plan stalls, sell something. Cash buys time. And time buys the next try.",
+   "v": {
+    "k": "lesson",
+    "t": "Cash buys time. Time buys the next try."
+   }
+  },
+  {
+   "say": "So, what's your cereal?",
+   "v": {
+    "k": "end",
+    "t": "What's your cereal?"
+   }
+  }
+ ]
+}

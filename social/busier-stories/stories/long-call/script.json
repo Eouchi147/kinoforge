@@ -1,0 +1,93 @@
+{
+ "id": "long-call",
+ "series": "Busier Stories \u00b7 03",
+ "title": "The 10 hour call",
+ "voice": "am_michael:0.6+am_fenrir:0.25+am_puck:0.15",
+ "lang": "en-us",
+ "speed": 1.0,
+ "hook": "A customer service call that lasted 10 hours 43 minutes",
+ "sources": [
+  "https://uk.finance.yahoo.com/news/zappos-employee-broke-record-longest-165153389.html"
+ ],
+ "beats": [
+  {
+   "say": "A customer service call lasted ten hours and forty three minutes. And that was the point.",
+   "v": {
+    "k": "title",
+    "t": "10:43:00"
+   }
+  },
+  {
+   "say": "June {2016|twenty sixteen}. Zappos, in Las Vegas.",
+   "v": {
+    "k": "year",
+    "n": "2016",
+    "sub": "Zappos, Las Vegas"
+   }
+  },
+  {
+   "say": "A rep named Steven Weinstein picks up the phone.",
+   "v": {
+    "k": "phone"
+   }
+  },
+  {
+   "say": "The customer orders a few things. // Then they just keep talking.",
+   "v": {
+    "k": "timer",
+    "to": 3600
+   }
+  },
+  {
+   "say": "One hour. // Five hours. // Ten.",
+   "v": {
+    "k": "timer",
+    "from": 3600,
+    "to": 38580
+   }
+  },
+  {
+   "say": "Ten hours, forty three minutes. A new company record. The old one was nine hours thirty seven.",
+   "v": {
+    "k": "bars",
+    "a": [
+     "2012",
+     34620
+    ],
+    "b": [
+     "2016",
+     38580
+    ]
+   }
+  },
+  {
+   "say": "He said it just felt natural, and time was flowing.",
+   "v": {
+    "k": "quote",
+    "q": "Time was flowing.",
+    "who": "Steven Weinstein, Zappos"
+   }
+  },
+  {
+   "say": "Zappos trains its people to build relationships, not rush sales. On busy days, they add people to the phones, instead of cutting calls short.",
+   "v": {
+    "k": "rule",
+    "t": "Add people. Never cut calls."
+   }
+  },
+  {
+   "say": "For a small business, the bar isn't ten hours. // It's picking up.",
+   "v": {
+    "k": "lesson",
+    "t": "The bar is picking up."
+   }
+  },
+  {
+   "say": "So, who answers when your phone rings?",
+   "v": {
+    "k": "end",
+    "t": "Who answers your phone?"
+   }
+  }
+ ]
+}

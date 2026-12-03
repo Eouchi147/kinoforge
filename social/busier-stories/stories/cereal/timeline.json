@@ -1,0 +1,890 @@
+{
+ "duration": 55.188,
+ "words": [
+  {
+   "w": "Two",
+   "start": 0.15,
+   "end": 0.45,
+   "beat": 0
+  },
+  {
+   "w": "broke",
+   "start": 0.47,
+   "end": 0.93,
+   "beat": 0
+  },
+  {
+   "w": "founders",
+   "start": 0.95,
+   "end": 1.41,
+   "beat": 0
+  },
+  {
+   "w": "saved",
+   "start": 1.43,
+   "end": 1.81,
+   "beat": 0
+  },
+  {
+   "w": "their",
+   "start": 1.83,
+   "end": 1.97,
+   "beat": 0
+  },
+  {
+   "w": "company",
+   "start": 1.99,
+   "end": 2.45,
+   "beat": 0
+  },
+  {
+   "w": "with",
+   "start": 2.47,
+   "end": 2.61,
+   "beat": 0
+  },
+  {
+   "w": "breakfast",
+   "start": 2.63,
+   "end": 3.09,
+   "beat": 0
+  },
+  {
+   "w": "cereal.",
+   "start": 3.11,
+   "end": 3.841,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 3.861,
+   "end": 4.241,
+   "beat": 1
+  },
+  {
+   "w": "2008,",
+   "start": 4.261,
+   "end": 5.121,
+   "beat": 1
+  },
+  {
+   "w": "Brian",
+   "start": 5.141,
+   "end": 5.583,
+   "beat": 1
+  },
+  {
+   "w": "Chesky",
+   "start": 5.603,
+   "end": 6.161,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.181,
+   "end": 6.301,
+   "beat": 1
+  },
+  {
+   "w": "Joe",
+   "start": 6.261,
+   "end": 6.497,
+   "beat": 1
+  },
+  {
+   "w": "Gebbia",
+   "start": 6.517,
+   "end": 7.201,
+   "beat": 1
+  },
+  {
+   "w": "ran",
+   "start": 7.221,
+   "end": 7.361,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 7.381,
+   "end": 7.501,
+   "beat": 1
+  },
+  {
+   "w": "website",
+   "start": 7.461,
+   "end": 7.921,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 7.941,
+   "end": 8.081,
+   "beat": 1
+  },
+  {
+   "w": "renting",
+   "start": 8.101,
+   "end": 8.481,
+   "beat": 1
+  },
+  {
+   "w": "out",
+   "start": 8.501,
+   "end": 8.641,
+   "beat": 1
+  },
+  {
+   "w": "air",
+   "start": 8.661,
+   "end": 8.961,
+   "beat": 1
+  },
+  {
+   "w": "mattresses.",
+   "start": 8.981,
+   "end": 9.834,
+   "beat": 1
+  },
+  {
+   "w": "Investors",
+   "start": 9.854,
+   "end": 10.554,
+   "beat": 2
+  },
+  {
+   "w": "kept",
+   "start": 10.574,
+   "end": 10.794,
+   "beat": 2
+  },
+  {
+   "w": "saying",
+   "start": 10.814,
+   "end": 11.114,
+   "beat": 2
+  },
+  {
+   "w": "no.",
+   "start": 11.134,
+   "end": 11.754,
+   "beat": 2
+  },
+  {
+   "w": "Again,",
+   "start": 11.774,
+   "end": 12.314,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 12.334,
+   "end": 12.554,
+   "beat": 2
+  },
+  {
+   "w": "again.",
+   "start": 12.574,
+   "end": 13.214,
+   "beat": 2
+  },
+  {
+   "w": "Their",
+   "start": 13.234,
+   "end": 13.534,
+   "beat": 3
+  },
+  {
+   "w": "credit",
+   "start": 13.554,
+   "end": 13.854,
+   "beat": 3
+  },
+  {
+   "w": "cards",
+   "start": 13.874,
+   "end": 14.094,
+   "beat": 3
+  },
+  {
+   "w": "were",
+   "start": 14.114,
+   "end": 14.254,
+   "beat": 3
+  },
+  {
+   "w": "maxed",
+   "start": 14.274,
+   "end": 14.654,
+   "beat": 3
+  },
+  {
+   "w": "out.",
+   "start": 14.674,
+   "end": 15.137,
+   "beat": 3
+  },
+  {
+   "w": "So,",
+   "start": 15.157,
+   "end": 15.777,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 15.797,
+   "end": 15.937,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 15.957,
+   "end": 16.077,
+   "beat": 4
+  },
+  {
+   "w": "middle",
+   "start": 16.037,
+   "end": 16.257,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 16.277,
+   "end": 16.417,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 16.437,
+   "end": 16.577,
+   "beat": 4
+  },
+  {
+   "w": "presidential",
+   "start": 16.597,
+   "end": 17.217,
+   "beat": 4
+  },
+  {
+   "w": "election,",
+   "start": 17.237,
+   "end": 17.777,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 17.797,
+   "end": 17.937,
+   "beat": 4
+  },
+  {
+   "w": "designed",
+   "start": 17.957,
+   "end": 18.417,
+   "beat": 4
+  },
+  {
+   "w": "two",
+   "start": 18.437,
+   "end": 18.795,
+   "beat": 4
+  },
+  {
+   "w": "cereals.",
+   "start": 18.815,
+   "end": 19.544,
+   "beat": 4
+  },
+  {
+   "w": "Obama Os,",
+   "start": 19.564,
+   "end": 20.577,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 20.597,
+   "end": 20.921,
+   "beat": 4
+  },
+  {
+   "w": "Cap'n McCain's.",
+   "start": 20.941,
+   "end": 22.141,
+   "beat": 4
+  },
+  {
+   "w": "$40",
+   "start": 22.341,
+   "end": 22.881,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 22.901,
+   "end": 23.041,
+   "beat": 5
+  },
+  {
+   "w": "box.",
+   "start": 23.061,
+   "end": 23.669,
+   "beat": 5
+  },
+  {
+   "w": "They",
+   "start": 23.689,
+   "end": 23.909,
+   "beat": 6
+  },
+  {
+   "w": "made",
+   "start": 23.929,
+   "end": 24.149,
+   "beat": 6
+  },
+  {
+   "w": "about",
+   "start": 24.169,
+   "end": 24.549,
+   "beat": 6
+  },
+  {
+   "w": "$30,000.",
+   "start": 24.569,
+   "end": 25.769,
+   "beat": 6
+  },
+  {
+   "w": "But",
+   "start": 25.931,
+   "end": 26.151,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 26.171,
+   "end": 26.291,
+   "beat": 7
+  },
+  {
+   "w": "money",
+   "start": 26.251,
+   "end": 26.551,
+   "beat": 7
+  },
+  {
+   "w": "wasn't",
+   "start": 26.571,
+   "end": 26.871,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 26.891,
+   "end": 27.031,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 27.051,
+   "end": 27.271,
+   "beat": 7
+  },
+  {
+   "w": "win.",
+   "start": 27.291,
+   "end": 27.911,
+   "beat": 7
+  },
+  {
+   "w": "Paul",
+   "start": 27.931,
+   "end": 28.151,
+   "beat": 7
+  },
+  {
+   "w": "Graham,",
+   "start": 28.171,
+   "end": 28.791,
+   "beat": 7
+  },
+  {
+   "w": "of",
+   "start": 28.811,
+   "end": 29.031,
+   "beat": 7
+  },
+  {
+   "w": "Y",
+   "start": 29.051,
+   "end": 29.431,
+   "beat": 7
+  },
+  {
+   "w": "Combinator,",
+   "start": 29.451,
+   "end": 30.231,
+   "beat": 7
+  },
+  {
+   "w": "saw",
+   "start": 30.251,
+   "end": 30.551,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 30.571,
+   "end": 30.791,
+   "beat": 7
+  },
+  {
+   "w": "paying",
+   "start": 30.811,
+   "end": 31.215,
+   "beat": 7
+  },
+  {
+   "w": "forty",
+   "start": 31.235,
+   "end": 31.548,
+   "beat": 7
+  },
+  {
+   "w": "dollars",
+   "start": 31.568,
+   "end": 31.991,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 32.011,
+   "end": 32.214,
+   "beat": 7
+  },
+  {
+   "w": "four",
+   "start": 32.234,
+   "end": 32.499,
+   "beat": 7
+  },
+  {
+   "w": "dollar",
+   "start": 32.519,
+   "end": 32.871,
+   "beat": 7
+  },
+  {
+   "w": "boxes",
+   "start": 32.891,
+   "end": 33.191,
+   "beat": 7
+  },
+  {
+   "w": "of",
+   "start": 33.211,
+   "end": 33.351,
+   "beat": 7
+  },
+  {
+   "w": "cereal,",
+   "start": 33.371,
+   "end": 33.991,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 34.011,
+   "end": 34.231,
+   "beat": 7
+  },
+  {
+   "w": "thought:",
+   "start": 34.251,
+   "end": 34.791,
+   "beat": 7
+  },
+  {
+   "w": "maybe,",
+   "start": 34.811,
+   "end": 35.591,
+   "beat": 7
+  },
+  {
+   "w": "just",
+   "start": 35.611,
+   "end": 35.831,
+   "beat": 7
+  },
+  {
+   "w": "maybe,",
+   "start": 35.851,
+   "end": 36.471,
+   "beat": 7
+  },
+  {
+   "w": "these",
+   "start": 36.491,
+   "end": 36.711,
+   "beat": 7
+  },
+  {
+   "w": "two",
+   "start": 36.731,
+   "end": 37.031,
+   "beat": 7
+  },
+  {
+   "w": "can",
+   "start": 37.051,
+   "end": 37.191,
+   "beat": 7
+  },
+  {
+   "w": "get",
+   "start": 37.211,
+   "end": 37.351,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 37.371,
+   "end": 37.591,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 37.611,
+   "end": 37.751,
+   "beat": 7
+  },
+  {
+   "w": "sleep",
+   "start": 37.771,
+   "end": 38.151,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 38.171,
+   "end": 38.311,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.331,
+   "end": 38.451,
+   "beat": 7
+  },
+  {
+   "w": "stranger's",
+   "start": 38.411,
+   "end": 38.951,
+   "beat": 7
+  },
+  {
+   "w": "air",
+   "start": 38.971,
+   "end": 39.271,
+   "beat": 7
+  },
+  {
+   "w": "mattress.",
+   "start": 39.291,
+   "end": 39.964,
+   "beat": 7
+  },
+  {
+   "w": "Y",
+   "start": 39.984,
+   "end": 40.364,
+   "beat": 8
+  },
+  {
+   "w": "Combinator",
+   "start": 40.384,
+   "end": 41.004,
+   "beat": 8
+  },
+  {
+   "w": "put",
+   "start": 41.024,
+   "end": 41.164,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 41.184,
+   "end": 41.484,
+   "beat": 8
+  },
+  {
+   "w": "$20,000.",
+   "start": 41.504,
+   "end": 42.704,
+   "beat": 8
+  },
+  {
+   "w": "That",
+   "start": 42.784,
+   "end": 42.924,
+   "beat": 8
+  },
+  {
+   "w": "company",
+   "start": 42.944,
+   "end": 43.324,
+   "beat": 8
+  },
+  {
+   "w": "became",
+   "start": 43.344,
+   "end": 43.644,
+   "beat": 8
+  },
+  {
+   "w": "Airbnb.",
+   "start": 43.664,
+   "end": 44.844,
+   "beat": 8
+  },
+  {
+   "w": "When",
+   "start": 44.864,
+   "end": 45.084,
+   "beat": 9
+  },
+  {
+   "w": "the",
+   "start": 45.104,
+   "end": 45.244,
+   "beat": 9
+  },
+  {
+   "w": "plan",
+   "start": 45.264,
+   "end": 45.564,
+   "beat": 9
+  },
+  {
+   "w": "stalls,",
+   "start": 45.584,
+   "end": 46.124,
+   "beat": 9
+  },
+  {
+   "w": "sell",
+   "start": 46.144,
+   "end": 46.524,
+   "beat": 9
+  },
+  {
+   "w": "something.",
+   "start": 46.544,
+   "end": 47.164,
+   "beat": 9
+  },
+  {
+   "w": "Cash",
+   "start": 47.184,
+   "end": 47.564,
+   "beat": 9
+  },
+  {
+   "w": "buys",
+   "start": 47.584,
+   "end": 47.964,
+   "beat": 9
+  },
+  {
+   "w": "time.",
+   "start": 47.984,
+   "end": 48.604,
+   "beat": 9
+  },
+  {
+   "w": "And",
+   "start": 48.624,
+   "end": 48.764,
+   "beat": 9
+  },
+  {
+   "w": "time",
+   "start": 48.784,
+   "end": 49.004,
+   "beat": 9
+  },
+  {
+   "w": "buys",
+   "start": 49.024,
+   "end": 49.404,
+   "beat": 9
+  },
+  {
+   "w": "the",
+   "start": 49.424,
+   "end": 49.564,
+   "beat": 9
+  },
+  {
+   "w": "next",
+   "start": 49.584,
+   "end": 49.804,
+   "beat": 9
+  },
+  {
+   "w": "try.",
+   "start": 49.824,
+   "end": 50.381,
+   "beat": 9
+  },
+  {
+   "w": "So,",
+   "start": 50.401,
+   "end": 51.021,
+   "beat": 10
+  },
+  {
+   "w": "what's",
+   "start": 51.041,
+   "end": 51.261,
+   "beat": 10
+  },
+  {
+   "w": "your",
+   "start": 51.281,
+   "end": 51.421,
+   "beat": 10
+  },
+  {
+   "w": "cereal?",
+   "start": 51.441,
+   "end": 51.988,
+   "beat": 10
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "title",
+    "t": "Saved by cereal"
+   },
+   "end": 3.961
+  },
+  {
+   "i": 1,
+   "start": 3.961,
+   "word0": 9,
+   "v": {
+    "k": "year",
+    "n": "2008",
+    "sub": "a website for air mattresses"
+   },
+   "end": 9.954
+  },
+  {
+   "i": 2,
+   "start": 9.954,
+   "word0": 24,
+   "v": {
+    "k": "rejects"
+   },
+   "end": 13.334
+  },
+  {
+   "i": 3,
+   "start": 13.334,
+   "word0": 31,
+   "v": {
+    "k": "cards"
+   },
+   "end": 15.257
+  },
+  {
+   "i": 4,
+   "start": 15.257,
+   "word0": 37,
+   "v": {
+    "k": "boxes",
+    "a": "Obama Os",
+    "b": "Cap'n McCain's"
+   },
+   "end": 22.201
+  },
+  {
+   "i": 5,
+   "start": 22.201,
+   "word0": 52,
+   "v": {
+    "k": "count",
+    "n": 40,
+    "pre": "$",
+    "sub": "for one box of cereal"
+   },
+   "end": 23.789
+  },
+  {
+   "i": 6,
+   "start": 23.789,
+   "word0": 55,
+   "v": {
+    "k": "count",
+    "n": 30000,
+    "pre": "$",
+    "sub": "from cereal"
+   },
+   "end": 26.031
+  },
+  {
+   "i": 7,
+   "start": 26.031,
+   "word0": 59,
+   "v": {
+    "k": "quote",
+    "q": "$40 for $4 boxes of cereal.",
+    "who": "Paul Graham, as told to CNBC"
+   },
+   "end": 40.084
+  },
+  {
+   "i": 8,
+   "start": 40.084,
+   "word0": 99,
+   "v": {
+    "k": "count",
+    "n": 20000,
+    "pre": "$",
+    "sub": "from Y Combinator, for 6%"
+   },
+   "end": 44.964
+  },
+  {
+   "i": 9,
+   "start": 44.964,
+   "word0": 108,
+   "v": {
+    "k": "lesson",
+    "t": "Cash buys time. Time buys the next try."
+   },
+   "end": 50.501
+  },
+  {
+   "i": 10,
+   "start": 50.501,
+   "word0": 123,
+   "v": {
+    "k": "end",
+    "t": "What's your cereal?"
+   },
+   "end": 52.388
+  }
+ ],
+ "hook": "They saved their startup with cereal",
+ "series": "Busier Stories \u00b7 01",
+ "title": "Saved by cereal",
+ "end": {}
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Busier Stories</title>
+<style>
+@font-face{font-family:"IS";src:url(fonts/instrument-sans-latin-wght-normal.woff2) format("woff2");font-weight:400 700}
+@font-face{font-family:"IS";src:url(fonts/instrument-sans-latin-wght-italic.woff2) format("woff2");font-weight:400 700;font-style:italic}
+@font-face{font-family:"JM";src:url(fonts/jetbrains-mono-latin-wght-normal.woff2) format("woff2");font-weight:400 700}
+:root{--ink:#0a0d16;--paper:#f3efe6;--gold:#f2c14e;--blue:#79b4ff;--red:#ff5a4f;--mute:#9aa3b8}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#06080f}
+body{font-family:"IS",sans-serif;color:#f4f1ea;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum"}
+#stage{position:absolute;inset:0;overflow:hidden}
+#bg{position:absolute;inset:-200px;background:radial-gradient(ellipse at 50% 38%,#1b2340 0%,#0c1020 45%,#05070d 80%)}
+#tint{position:absolute;inset:0;mix-blend-mode:soft-light;opacity:.55}
+#grain{position:absolute;inset:-60px;opacity:.09;mix-blend-mode:overlay}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.72) 100%)}
+#prog{position:absolute;left:0;top:0;height:10px;background:var(--gold);width:0}
+#kick{position:absolute;left:119px;top:300px;font-family:"JM",monospace;font-size:26px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.vis{position:absolute;left:0;top:360px;width:1080px;height:700px;display:flex;align-items:center;justify-content:center;opacity:0}
+#cap{position:absolute;left:119px;width:723px;top:1085px;height:170px;display:flex;align-items:center;justify-content:center;text-align:center}
+#cap .ln{font-size:76px;font-weight:700;line-height:1.05;letter-spacing:-.02em;text-shadow:0 4px 0 rgba(0,0,0,.35),0 0 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 .13em;transform-origin:50% 80%}
+#cap span.on{color:var(--gold)}
+.big{font-weight:700;letter-spacing:-.05em;line-height:.9}
+.sub{font-size:40px;color:#cfd5e4;margin-top:26px;text-align:center}
+.cardp{background:var(--paper);color:#1b1a17;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.stamp{position:absolute;font-family:"JM",monospace;font-weight:700;color:var(--red);border:7px solid var(--red);border-radius:12px;padding:6px 22px;letter-spacing:.08em}
+.end-h{font-size:30px;font-family:"JM",monospace;letter-spacing:.12em;color:var(--mute);text-transform:uppercase}
+</style></head>
+<body><div id="stage">
+<div id="bg"></div><div id="tint"></div><canvas id="grain" width="600" height="1067"></canvas>
+<div id="visroot"></div>
+<div id="vig"></div>
+<div id="kick"></div>
+<div id="cap"><div class="ln" id="capln"></div></div>
+<div id="prog"></div>
+</div>
+<script type="module">
+const Q = new URLSearchParams(location.search);
+const story = Q.get('story') || 'cereal';
+const TL = await (await fetch(`stories/${story}/timeline.json`)).json();
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const P = (t, a, b) => clamp((t - a) / (b - a));
+const eo = x => 1 - Math.pow(1 - x, 4), eio = x => x < .5 ? 8 * x ** 4 : 1 - Math.pow(-2 * x + 2, 4) / 2;
+const back = x => { const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const fmt = n => Math.round(n).toLocaleString('en-US');
+const hms = s => { s = Math.round(s); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return [h, m, x].map(v => String(v).padStart(2, '0')).join(':'); };
+const $ = s => document.querySelector(s);
+document.getElementById('kick').textContent = TL.series;
+
+/* ---------------- visuals: each returns {html, a(el, lt, d)} ---------------- */
+const V = {
+  title: v => ({ html: `<div style="width:840px;text-align:center"><div class="big" style="font-size:${v.t.length > 12 ? 128 : 170}px">${v.t.split(' ').map(w => `<span style="display:inline-block;margin:0 .1em">${w}</span>`).join(' ')}</div><div style="height:8px;width:0;background:var(--gold);margin:40px auto 0" class="ul"></div></div>`,
+    a(el, lt) { el.querySelectorAll('.big span').forEach((s, i) => { const p = eo(P(lt, .05 + i * .12, .5 + i * .12)); s.style.opacity = p; s.style.transform = `translateY(${(1 - p) * 60}px) scale(${1.15 - .15 * p})`; s.style.filter = `blur(${(1 - p) * 14}px)`; }); el.querySelector('.ul').style.width = `${eo(P(lt, .6, 1.2)) * 420}px`; } }),
+  year: v => ({ html: `<div style="text-align:center"><div class="big yr" style="font-size:330px;color:transparent;-webkit-text-stroke:5px #f4f1ea">${v.n}</div><div class="sub">${v.sub || ''}</div></div>`,
+    a(el, lt) { const y = el.querySelector('.yr'); const p = eo(P(lt, 0, .9)); y.style.letterSpacing = `${-.05 + (1 - p) * .25}em`; y.style.color = `rgba(244,241,234,${P(lt, .5, 1.3) * .95})`; el.querySelector('.sub').style.opacity = P(lt, .5, 1); } }),
+  rejects: () => ({ html: `<div style="position:relative;width:640px;height:600px">${[0, 1, 2, 3, 4, 5].map(i => `<div class="cardp rj" style="position:absolute;left:${60 + (i % 2) * 20}px;top:${40 + i * 14}px;width:520px;height:300px;padding:36px 40px"><div style="font-family:JM;font-size:24px;color:#7a756a;letter-spacing:.1em">INVESTOR ${i + 1}</div><div style="margin-top:22px;height:14px;width:380px;background:#d8d1c2;border-radius:7px"></div><div style="margin-top:14px;height:14px;width:300px;background:#d8d1c2;border-radius:7px"></div><div class="stamp" style="right:40px;bottom:36px;font-size:70px">PASS</div></div>`).join('')}</div>`,
+    a(el, lt, d) { el.querySelectorAll('.rj').forEach((c, i) => { const a = i * d / 7; const p = eo(P(lt, a, a + .35)); c.style.opacity = p > 0 ? 1 : 0; c.style.transform = `translate(${(1 - p) * 700}px, ${i * 12}px) rotate(${(i % 2 ? 1 : -1) * (3 + i) * p}deg)`; const s = c.querySelector('.stamp'); const q = P(lt, a + .3, a + .45); s.style.opacity = q; s.style.transform = `rotate(-12deg) scale(${1.8 - .8 * q})`; }); } }),
+  cards: () => ({ html: `<div style="position:relative;width:700px;height:520px">${[0, 1, 2].map(i => `<div class="cc" style="position:absolute;left:${80 + i * 40}px;top:${60 + i * 60}px;width:520px;height:320px;border-radius:28px;background:linear-gradient(135deg,${['#3a4a7a,#1d2541', '#6b4a2a,#2c1d10', '#2a5a4e,#11261f'][i]});box-shadow:0 30px 60px rgba(0,0,0,.5);padding:40px"><div style="width:84px;height:62px;border-radius:12px;background:linear-gradient(135deg,#e8d28a,#b89640)"></div><div style="font-family:JM;font-size:38px;letter-spacing:.14em;margin-top:56px;color:#e9e4d8">•••• •••• •••• ${4401 + i * 1117}</div></div>`).join('')}<div class="stamp" style="left:160px;top:250px;font-size:96px;background:rgba(10,13,22,.6)">MAXED OUT</div></div>`,
+    a(el, lt) { el.querySelectorAll('.cc').forEach((c, i) => { const p = eo(P(lt, i * .18, i * .18 + .5)); c.style.transform = `translateY(${(1 - p) * 400}px) rotate(${(i - 1) * 5 * p}deg)`; c.style.opacity = p; }); const s = el.querySelector('.stamp'); const q = P(lt, .9, 1.05); s.style.opacity = q; s.style.transform = `rotate(-10deg) scale(${2 - q})`; } }),
+  boxes: v => { const box = (name, c1, c2, i) => `<div class="bx" style="position:relative;width:300px;height:430px;border-radius:8px;background:linear-gradient(160deg,${c1},${c2});box-shadow:0 40px 70px rgba(0,0,0,.55), inset -18px 0 0 rgba(0,0,0,.18);padding:30px 26px;overflow:hidden"><div style="font-family:JM;font-size:18px;letter-spacing:.2em;opacity:.8">EST. 2008</div><div style="font-size:58px;font-weight:700;line-height:.95;letter-spacing:-.03em;margin-top:24px">${name}</div><div style="position:absolute;left:40px;bottom:40px;width:220px;height:150px;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(255,255,255,.95),rgba(255,255,255,.6) 60%,transparent 62%)"></div><div style="position:absolute;left:70px;bottom:80px;display:flex;gap:10px">${[0, 1, 2, 3].map(k => `<i style="width:34px;height:34px;border-radius:50%;border:10px solid ${i ? '#e2a23a' : '#d9b56a'};display:block"></i>`).join('')}</div><div style="position:absolute;right:20px;top:20px;font-family:JM;font-size:16px;opacity:.85">LIMITED EDITION</div></div>`;
+    return { html: `<div style="display:flex;gap:60px;align-items:flex-end">${box(v.a, '#2a4fb5', '#13235a', 0)}${box(v.b, '#b8322c', '#5a1210', 1)}</div>`,
+      a(el, lt) { el.querySelectorAll('.bx').forEach((b, i) => { const p = back(P(lt, .1 + i * .9, .7 + i * .9)); b.style.opacity = P(lt, .1 + i * .9, .3 + i * .9); b.style.transform = `translateY(${(1 - p) * 300}px) rotate(${(i ? 4 : -4) * p}deg)`; }); } }; },
+  count: v => ({ html: `<div style="text-align:center"><div class="big num" style="font-size:${v.n >= 10000 ? 230 : 300}px;color:var(--gold)">${v.pre || ''}0</div><div class="sub">${v.sub || ''}</div></div>`,
+    a(el, lt) { const p = eo(P(lt, .05, 1.1)); el.querySelector('.num').textContent = (v.pre || '') + fmt(v.n * p) + (v.suf || ''); el.querySelector('.num').style.transform = `scale(${.9 + .1 * eo(P(lt, 0, .4))})`; el.querySelector('.sub').style.opacity = P(lt, .6, 1.1); } }),
+  quote: v => ({ html: `<div style="width:800px"><div style="font-size:220px;line-height:.6;color:var(--gold);font-weight:700">“</div><div class="q" style="font-size:84px;font-weight:600;line-height:1.08;letter-spacing:-.02em;font-style:italic">${v.q}</div><div class="w" style="margin-top:34px;font-family:JM;font-size:28px;color:var(--mute);letter-spacing:.06em">${v.who}</div></div>`,
+    a(el, lt) { const p = eo(P(lt, .1, .8)); el.querySelector('.q').style.clipPath = `inset(0 ${(1 - p) * 100}% 0 0)`; el.querySelector('.w').style.opacity = P(lt, .7, 1.1); } }),
+  lesson: v => ({ html: `<div style="width:820px;text-align:left"><div class="end-h">The lesson</div><div class="ls" style="font-size:96px;font-weight:700;line-height:1.02;letter-spacing:-.03em;margin-top:24px">${v.t.split(' ').map(w => `<span style="display:inline-block;margin-right:.22em">${w}</span>`).join('')}</div></div>`,
+    a(el, lt, d) { el.querySelectorAll('.ls span').forEach((s, i, all) => { const a = i * Math.min(.14, (d * .6) / all.length); const p = eo(P(lt, a, a + .4)); s.style.opacity = .2 + .8 * p; s.style.transform = `translateY(${(1 - p) * 30}px)`; }); } }),
+  end: v => ({ html: `<div style="text-align:center;width:840px"><div class="et" style="font-size:110px;font-weight:700;line-height:1.02;letter-spacing:-.03em">${v.t}</div><div class="eb" style="margin-top:60px;display:inline-flex;align-items:center;gap:22px;font-size:44px;font-weight:600"><svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="#79b4ff" stroke-width="7"/><circle cx="32" cy="32" r="9" fill="#79b4ff"/></svg>@busier.ca</div><div class="es" style="margin-top:16px;font-size:32px;color:var(--mute)">Follow for a true story every week</div></div>`,
+    a(el, lt) { const p = eo(P(lt, 0, .6)); el.querySelector('.et').style.transform = `scale(${1.1 - .1 * p})`; el.querySelector('.et').style.opacity = p; el.querySelector('.eb').style.opacity = P(lt, .5, .9); el.querySelector('.es').style.opacity = P(lt, .8, 1.2); } }),
+  fax: v => ({ html: `<div style="text-align:center"><svg width="560" height="460" viewBox="0 0 560 460"><rect x="60" y="150" width="440" height="230" rx="26" fill="#d9d4c7"/><rect x="60" y="330" width="440" height="50" rx="14" fill="#b7b0a1"/><rect x="100" y="185" width="190" height="70" rx="8" fill="#2a3a2c"/><text x="118" y="232" font-family="JM" font-size="34" fill="#9be59b" class="lcd">SENDING</text>${[0, 1, 2, 3, 4, 5, 6, 7, 8].map(i => `<rect x="${320 + (i % 3) * 52}" y="${180 + Math.floor(i / 3) * 44}" width="40" height="32" rx="7" fill="#f3efe6"/>`).join('')}<path d="M150 150 L170 70 H390 L410 150 Z" fill="#c8c2b3"/><g class="paper"><rect x="190" y="0" width="180" height="150" fill="#fbfaf6"/>${[0, 1, 2, 3, 4, 5].map(i => `<rect x="210" y="${22 + i * 20}" width="${140 - (i % 3) * 30}" height="8" fill="#c9c3b6"/>`).join('')}</g><rect x="60" y="380" width="440" height="16" rx="8" fill="#8f897c"/></svg><div class="sub">${v.sub}</div></div>`,
+    a(el, lt) { el.querySelector('.paper').setAttribute('transform', `translate(0 ${-60 + ((lt * 60) % 120)})`); el.querySelector('svg').style.transform = `translateY(${(1 - eo(P(lt, 0, .5))) * 200}px)`; el.querySelector('.lcd').style.opacity = Math.floor(lt * 3) % 2 ? 1 : .35; } }),
+  scissors: v => ({ html: `<div style="text-align:center"><svg width="760" height="460" viewBox="0 0 760 460"><path d="M120 60 C150 160 170 300 190 400 L300 400 C300 300 290 170 280 60 Z" fill="#c9a98a"/><path d="M330 60 C340 170 360 300 370 400 L480 400 C470 300 450 160 450 60 Z" fill="#c9a98a"/><rect x="110" y="40" width="350" height="70" rx="12" fill="#a8876a"/><g class="feet"><path d="M185 400 L300 400 L300 440 C260 460 200 460 180 440 Z" fill="#c9a98a"/><path d="M370 400 L480 400 L485 440 C450 462 390 460 368 440 Z" fill="#c9a98a"/></g><line class="cut" x1="160" y1="400" x2="520" y2="400" stroke="#f2c14e" stroke-width="6" stroke-dasharray="16 12"/><g class="sc" transform="translate(560 380)"><circle cx="40" cy="-30" r="26" fill="none" stroke="#e8e6e0" stroke-width="10"/><circle cx="40" cy="50" r="26" fill="none" stroke="#e8e6e0" stroke-width="10"/><path d="M15 -20 L-140 25 M15 40 L-140 15" stroke="#e8e6e0" stroke-width="12" stroke-linecap="round"/></g></svg><div class="sub">${v.sub}</div></div>`,
+    a(el, lt) { const p = eio(P(lt, .3, 1.6)); el.querySelector('.sc').setAttribute('transform', `translate(${600 - p * 420} 400)`); el.querySelector('.cut').style.strokeDashoffset = -lt * 40; const f = eo(P(lt, 1.6, 2.2)); el.querySelector('.feet').setAttribute('transform', `translate(0 ${f * 120})`); el.querySelector('.feet').style.opacity = 1 - f; } }),
+  patent: () => ({ html: `<div class="cardp pt" style="position:relative;width:620px;height:640px;padding:54px 56px"><div style="font-family:JM;font-size:22px;letter-spacing:.18em;color:#7a756a">PATENT APPLICATION</div><div style="font-size:44px;font-weight:700;margin-top:18px;line-height:1.05">Written without a lawyer</div>${[0, 1, 2, 3, 4, 5, 6, 7, 8].map(i => `<div class="pl" style="margin-top:${i ? 16 : 40}px;height:14px;width:${[480, 500, 420, 470, 380, 490, 440, 300, 0][i]}px;background:#d6cfbf;border-radius:7px"></div>`).join('')}<div class="sig" style="position:absolute;left:56px;bottom:60px;font-size:60px;font-style:italic;font-weight:500;color:#23409a">S. Blakely</div></div>`,
+    a(el, lt) { const c = el.querySelector('.pt'); const p = eo(P(lt, 0, .6)); c.style.transform = `translateY(${(1 - p) * 300}px) rotate(${-3 + 3 * p}deg)`; el.querySelectorAll('.pl').forEach((l, i) => { l.style.transformOrigin = 'left'; l.style.transform = `scaleX(${P(lt, .3 + i * .1, .5 + i * .1)})`; }); el.querySelector('.sig').style.clipPath = `inset(0 ${(1 - P(lt, 1.4, 2.2)) * 100}% 0 0)`; } }),
+  door: () => ({ html: `<div style="position:relative;width:520px;height:680px"><div style="position:absolute;inset:0;border-radius:12px;background:#f6d38a;box-shadow:0 0 120px rgba(246,211,138,.5)"></div><div class="dr" style="position:absolute;inset:0;border-radius:12px;background:linear-gradient(90deg,#3b2a1c,#2a1d13);transform-origin:left center;box-shadow:inset 0 0 0 14px #4a3624"><div style="position:absolute;right:46px;top:330px;width:26px;height:26px;border-radius:50%;background:#d8b46a"></div><div style="position:absolute;left:150px;top:120px;width:220px;height:84px;border-radius:10px;background:#f3efe6;color:#1b1a17;display:flex;align-items:center;justify-content:center;font-family:JM;font-size:30px;letter-spacing:.14em">RESTROOM</div></div></div>`,
+    a(el, lt, d) { el.querySelector('.dr').style.transform = `perspective(1400px) rotateY(${-eio(P(lt, d * .55, d * .55 + 1.2)) * 70}deg)`; } }),
+  split: v => ({ html: `<div style="display:flex;gap:40px">${[v.a, v.b].map((w, i) => `<div class="sp" style="width:330px;height:560px;border-radius:24px;background:${i ? 'linear-gradient(180deg,#2c3a64,#18203a)' : 'linear-gradient(180deg,#3a3a40,#222226)'};display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:40px;position:relative;overflow:hidden"><svg width="200" height="360" viewBox="0 0 200 360" style="position:absolute;top:60px"><path d="${i ? 'M70 20 Q100 0 130 20 L140 120 Q150 200 128 260 L130 350 L70 350 L72 260 Q50 200 60 120 Z' : 'M70 20 Q100 0 130 20 L150 120 Q172 200 140 260 L136 350 L64 350 L60 260 Q28 200 50 120 Z'}" fill="${i ? '#79b4ff' : '#8a8a94'}" opacity=".9"/></svg><div style="font-size:52px;font-weight:700;position:relative">${w}</div></div>`).join('')}</div>`,
+    a(el, lt, d) { el.querySelectorAll('.sp').forEach((s, i) => { const p = eo(P(lt, i * d * .33, i * d * .33 + .5)); s.style.opacity = p; s.style.transform = `translateY(${(1 - p) * 80}px)`; }); } }),
+  phone: () => ({ html: `<div style="position:relative;width:420px;height:640px"><div class="rg" style="position:absolute;left:210px;top:320px;width:10px;height:10px"></div><svg width="420" height="640" viewBox="0 0 420 640"><rect x="60" y="20" width="300" height="600" rx="48" fill="#11141d" stroke="#3b4256" stroke-width="6"/><text x="210" y="180" text-anchor="middle" font-family="IS" font-size="34" fill="#9aa3b8">Incoming call</text><text x="210" y="240" text-anchor="middle" font-family="IS" font-weight="700" font-size="46" fill="#f4f1ea">Customer</text><circle class="ans" cx="210" cy="500" r="54" fill="#2fbf71"/><path d="M188 486c3 14 13 26 27 32l7-7c2-2 3-2 5-1l10 5c2 1 2 3 2 4v6c0 3-3 5-6 5-30-2-54-26-56-56 0-3 2-6 5-6h6c2 0 3 1 4 3l4 10c1 2 0 3-1 5z" fill="#fff"/></svg>${[0, 1, 2].map(i => `<div class="ring" style="position:absolute;left:156px;top:446px;width:108px;height:108px;border-radius:50%;border:5px solid #2fbf71"></div>`).join('')}</div>`,
+    a(el, lt) { el.querySelectorAll('.ring').forEach((r, i) => { const p = ((lt + i * .33) % 1); r.style.transform = `scale(${1 + p * 1.8})`; r.style.opacity = (1 - p) * (lt < 1.8 ? 1 : 0); }); el.querySelector('svg').style.transform = `rotate(${lt < 1.8 ? Math.sin(lt * 40) * 2 : 0}deg)`; } }),
+  timer: v => ({ html: `<div style="text-align:center"><div style="font-family:JM;font-size:30px;letter-spacing:.16em;color:#2fbf71">● ON CALL</div><div class="tm big" style="font-family:JM;font-weight:700;font-size:150px;letter-spacing:-.02em;margin-top:24px">00:00:00</div><div style="margin:40px auto 0;width:720px;height:16px;border-radius:8px;background:#1d2336;overflow:hidden"><div class="tb" style="height:100%;width:0;background:linear-gradient(90deg,#2fbf71,#f2c14e)"></div></div></div>`,
+    a(el, lt, d) { const f = v.from || 0, p = v.from ? eio(P(lt, .2, d - .3)) : P(lt, 0, d); const s = f + (v.to - f) * p; el.querySelector('.tm').textContent = hms(s); el.querySelector('.tb').style.width = `${s / 38580 * 100}%`; } }),
+  bars: v => ({ html: `<div style="width:780px">${[v.a, v.b].map((r, i) => `<div style="margin-top:${i ? 50 : 0}px"><div style="display:flex;justify-content:space-between;font-size:38px;font-weight:600"><span>${r[0]}</span><span class="bv" style="font-family:JM">${hms(r[1])}</span></div><div style="margin-top:14px;height:70px;border-radius:12px;background:#1d2336"><div class="bf" style="height:100%;border-radius:12px;width:0;background:${i ? 'var(--gold)' : '#5c6680'}"></div></div></div>`).join('')}<div class="rec" style="margin-top:40px;font-family:JM;font-size:30px;color:var(--gold);letter-spacing:.1em">NEW COMPANY RECORD</div></div>`,
+    a(el, lt) { const vals = [v.a[1], v.b[1]]; el.querySelectorAll('.bf').forEach((b, i) => b.style.width = `${eo(P(lt, .2 + i * .5, 1 + i * .5)) * vals[i] / 38580 * 100}%`); el.querySelector('.rec').style.opacity = P(lt, 1.4, 1.8); } }),
+  rule: v => ({ html: `<div style="width:820px"><div class="end-h">House rule</div><div class="rt" style="font-size:104px;font-weight:700;line-height:1.02;letter-spacing:-.03em;margin-top:24px">${v.t}</div><svg width="820" height="120" viewBox="0 0 820 120" style="margin-top:30px">${Array.from({ length: 12 }, (_, i) => `<g class="pp" transform="translate(${30 + i * 66} 20)"><circle cx="20" cy="18" r="16" fill="#79b4ff"/><path d="M0 90 Q20 30 40 90 Z" fill="#79b4ff"/></g>`).join('')}</svg></div>`,
+    a(el, lt) { el.querySelector('.rt').style.opacity = eo(P(lt, 0, .5)); el.querySelectorAll('.pp').forEach((g, i) => { g.style.opacity = P(lt, .6 + i * .12, .8 + i * .12); }); } }),
+};
+
+/* ---------------- build ---------------- */
+const root = $('#visroot');
+const beats = TL.beats.map((b, i) => { const mk = (V[b.v.k] || V.title)(b.v); const el = document.createElement('div'); el.className = 'vis'; el.innerHTML = mk.html; root.appendChild(el); return { ...b, el, mk, next: TL.beats[i + 1] ? TL.beats[i + 1].start : TL.duration }; });
+// caption groups: up to 3 words, break after punctuation
+const groups = []; { let g = []; TL.words.forEach((w, i) => { g.push(i); const end = /[,.;:?!]$/.test(w.w) || g.length >= 3 || (TL.words[i + 1] && TL.words[i + 1].beat !== w.beat); if (end) { groups.push(g); g = []; } }); if (g.length) groups.push(g); }
+const tints = ['#2b4bff', '#ff8a3d', '#1fbf8f', '#b54cff', '#f2c14e'];
+// grain
+const gc = $('#grain').getContext('2d'); const gimg = gc.createImageData(600, 1067);
+function grain(seed) { let s = seed * 9301 + 49297; for (let i = 0; i < gimg.data.length; i += 4) { s = (s * 16807) % 2147483647; const v = s & 255; gimg.data[i] = gimg.data[i + 1] = gimg.data[i + 2] = v; gimg.data[i + 3] = 255; } gc.putImageData(gimg, 0, 0); }
+
+function render(t) {
+  grain(Math.floor(t * 12) + 1);
+  $('#prog').style.width = `${clamp(t / TL.duration) * 100}%`;
+  $('#bg').style.transform = `translate(${Math.sin(t * .2) * 60}px,${Math.cos(t * .15) * 50}px) scale(${1.05 + Math.sin(t * .1) * .03})`;
+  let cur = 0; beats.forEach((b, i) => { if (t >= b.start - .05) cur = i; });
+  $('#tint').style.background = `radial-gradient(ellipse at 50% 35%, ${tints[cur % tints.length]}, transparent 70%)`;
+  beats.forEach((b, i) => {
+    const lt = t - b.start + .05, d = b.next - b.start;
+    const inn = eo(P(lt, 0, .35)), out = i < beats.length - 1 ? eio(P(t, b.next - .12, b.next + .22)) : 0;
+    const on = lt >= 0 && out < 1;
+    b.el.style.display = on ? 'flex' : 'none';
+    if (!on) return;
+    b.el.style.opacity = inn * (1 - out);
+    b.el.style.filter = `blur(${(1 - inn) * 16 + out * 18}px)`;
+    b.el.style.transform = `scale(${(.92 + .08 * inn) * (1 + P(lt, 0, d) * .045) * (1 + out * .12)}) translateY(${-out * 40}px)`;
+    try { b.mk.a(b.el, lt, d); } catch (e) { window.KF_ERROR = String(e); }
+  });
+  // captions
+  let gi = -1; groups.forEach((g, k) => { if (t >= TL.words[g[0]].start - .08) gi = k; });
+  const g = groups[gi], ln = $('#capln');
+  if (!g || t > TL.words[g[g.length - 1]].end + .7) { ln.innerHTML = ''; return; }
+  const key = gi + ':' + g.join(',');
+  if (ln.dataset.k !== key) { ln.dataset.k = key; ln.innerHTML = g.map(i => `<span>${TL.words[i].w.replace(/[,;:]$/, '')}</span>`).join(' '); }
+  const gp = eo(P(t, TL.words[g[0]].start - .08, TL.words[g[0]].start + .1));
+  ln.style.transform = `translateY(${(1 - gp) * 24}px) scale(${.96 + .04 * gp})`; ln.style.opacity = gp;
+  [...ln.children].forEach((s, k) => { const w = TL.words[g[k]]; const on = t >= w.start - .03; s.classList.toggle('on', on && t < w.end + .2); const p = eo(P(t, w.start - .03, w.start + .1)); s.style.transform = `scale(${1 + .08 * p * (1 - P(t, w.start + .1, w.start + .3))})`; });
+}
+window.KF = { duration: TL.duration, fps: 30, cover: 1.2, render: (i, t) => render(t) };
+await document.fonts.ready; render(0); window.KF_READY = true;
+</script></body></html>

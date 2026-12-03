@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 3 Dec 2026
+- Busier Stories, samples (Sam turned down the text-only shorts: wants narrated infotainment, true stories, retention structure): `social/busier-stories/`, three sourced stories (Airbnb cereal, Spanx, Zappos long call) with Kokoro narration, a Parakeet pronunciation and timing check, a score and effects made in code. Rendered locally as samples. Nothing posted. Cost US$0.
 - Busier educational shorts, samples (Sam asked for 6 months of Instagram and Facebook posts with teaching videos, samples first): three 17.5 s 9:16 templates in `social/busier-edu/` (Owner math, Design teardown, AI for owners), a music bed made in code (`lib/bed.py`), rendered locally as samples only. Nothing posted. Cost US$0.
 
 ## 27 Nov 2026
