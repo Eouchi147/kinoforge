@@ -1,0 +1,18 @@
+/* Busier educational shorts: shared stage (1080x1920). Words stay inside the R-2-08 safe box:
+   x 0.11 to 0.78 (119 to 842 px), y 0.15 to 0.65 (288 to 1248 px). */
+@font-face{font-family:"IS";src:url(../fonts/instrument-sans-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-style:normal}
+@font-face{font-family:"IS";src:url(../fonts/instrument-sans-latin-wght-italic.woff2) format("woff2");font-weight:400 700;font-style:italic}
+@font-face{font-family:"JM";src:url(../fonts/jetbrains-mono-latin-wght-normal.woff2) format("woff2");font-weight:400 700}
+:root{--bg:#f4f6fa;--ink:#0b1020;--mute:#5b6478;--line:#d9dee8;--blue:#2457f5;--hot:#79b4ff;--red:#e5484d;--card:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+body{font-family:"IS",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;font-feature-settings:"ss01","tnum"}
+#stage{position:absolute;inset:0;overflow:hidden}
+.abs{position:absolute}
+.safe{position:absolute;left:119px;top:288px;width:723px;height:960px}
+.mono{font-family:"JM",monospace;letter-spacing:.02em}
+.eyebrow{font-family:"JM",monospace;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.mask{overflow:hidden;display:block;padding-bottom:.08em}
+.mask>span{display:inline-block;will-change:transform}
+.tag{display:inline-block;font-family:"JM",monospace;font-size:24px;letter-spacing:.12em;text-transform:uppercase;border:2px solid currentColor;border-radius:999px;padding:6px 16px}
+.guides .safe{outline:4px solid rgba(255,0,0,.6)}

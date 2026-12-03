@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 3 Dec 2026
+- Busier educational shorts, samples (Sam asked for 6 months of Instagram and Facebook posts with teaching videos, samples first): three 17.5 s 9:16 templates in `social/busier-edu/` (Owner math, Design teardown, AI for owners), a music bed made in code (`lib/bed.py`), rendered locally as samples only. Nothing posted. Cost US$0.
+
 ## 27 Nov 2026
 - Board `site-samples-v34-lath`, result (run 46089922321, success): 7 of 7 stills, US$0.63 by the ledger. Read in the website repo: all seven kept in the century home renovation sample (an Edwardian brick semi with a porch, a wall opened to its lath, a kitchen with its brick wall kept, a restored oak staircase, a bathroom with a clawfoot tub, a room open to the studs for a rewire, a restored front room); two house numbers on the porch retouched off there. US$19.26 of the list's US$30 is spent after twenty-seven runs.
 - Board `site-samples-v34-lath`: 7 AI stills for the century home renovation sample business in the website template library, for Lath, renovation's second look (an Edwardian brick semi with a porch, a wall opened to its lath, a kitchen with its brick wall kept, a restored oak staircase, a bathroom with a clawfoot tub, a room open to the studs for a rewire, a restored front room with its fireplace), dispatched alone under the owner's standing go (cap US$1.00, inside the US$30 already paid). Result to follow.

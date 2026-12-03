@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>AI for owners 01: the 2 star review</title>
+<link rel="stylesheet" href="../lib/edu.css">
+<style>
+  html,body{background:#070b16}
+  body{color:#eef2fb}
+  #aur{left:-700px;top:-500px;width:2500px;height:2900px;background:radial-gradient(circle at 35% 40%,rgba(121,180,255,.22),transparent 45%),radial-gradient(circle at 70% 65%,rgba(36,87,245,.25),transparent 50%);filter:blur(20px)}
+  #noise{inset:0;background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:6px 6px}
+  .eyebrow{color:#8f9ab3}
+  .h{width:723px;font-size:72px;font-weight:600;letter-spacing:-.03em;line-height:1.05}
+  .card{width:723px;border-radius:28px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);padding:32px 34px;backdrop-filter:blur(14px)}
+  .lab{font-family:"JM",monospace;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:#8f9ab3}
+  .rev{font-size:38px;line-height:1.3;margin-top:16px}
+  .stars{display:flex;gap:8px;margin-top:16px}
+  .stars svg{width:40px;height:40px}
+  .prompt{font-family:"JM",monospace;font-size:31px;line-height:1.45;color:#cfe2ff;margin-top:16px;min-height:225px}
+  .caret{display:inline-block;width:16px;height:34px;background:#79b4ff;vertical-align:-6px;margin-left:4px}
+  .reply{font-size:35px;line-height:1.36;margin-top:16px;min-height:290px}
+  .hot{color:#79b4ff}
+</style></head>
+<body><div id="stage">
+  <div id="aur" class="abs"></div><div id="noise" class="abs"></div>
+  <div class="safe">
+    <div class="eyebrow abs" style="top:0"><span class="mask"><span id="e1">AI for owners · 01</span></span></div>
+    <div class="abs h" style="top:60px" id="h1">A 2 star review just landed.</div>
+    <div class="abs h" style="top:60px" id="h2">Don't reply angry. Give AI the facts.</div>
+    <div class="abs h" style="top:60px" id="h3">Then edit it, and send it yourself.</div>
+
+    <div class="abs card" style="top:300px" id="cRev">
+      <div class="lab">Google review</div>
+      <div class="stars" id="stars"></div>
+      <div class="rev">"Showed up 40 minutes late. The work itself was fine."</div>
+    </div>
+    <div class="abs card" style="top:300px" id="cPrompt">
+      <div class="lab">You type</div>
+      <div class="prompt"><span id="ptxt"></span><span class="caret" id="caret"></span></div>
+    </div>
+    <div class="abs card" style="top:300px" id="cReply">
+      <div class="lab">Draft reply</div>
+      <div class="reply" id="rtxt"></div>
+    </div>
+
+    <div class="abs h" style="top:260px;font-size:96px" id="end1">You keep the voice. It does the typing.</div>
+    <div class="abs mono" style="top:690px;font-size:34px" id="end2">@busier.ca</div>
+    <div class="abs mono" style="top:745px;font-size:28px;color:#8f9ab3" id="end3">Follow for AI that actually helps</div>
+  </div>
+</div>
+<script type="module">
+import { prog, easeOut, easeInOut, lerp, $, rise, fade, splitWords, words, ready } from '../lib/edu.js';
+const star = (on) => `<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="${on ? '#79b4ff' : 'none'}" stroke="${on ? '#79b4ff' : 'rgba(255,255,255,.3)'}" stroke-width="1.5"/></svg>`;
+$('#stars').innerHTML = [1, 1, 0, 0, 0].map(star).join('');
+const H1 = splitWords($('#h1')), H2 = splitWords($('#h2')), H3 = splitWords($('#h3')), E = splitWords($('#end1'));
+const PROMPT = 'Reply as the owner. Own the delay, no excuses. Thank them for the kind words on the work. Under 50 words.';
+const REPLY = "You're right: 40 minutes late isn't okay, and I'm sorry. Thank you for saying the work held up. Next time, we'll text you if we're running behind. The owner";
+const card = (el, t, a, o) => { const i = easeOut(prog(t, a, a + .6)), u = easeInOut(prog(t, o, o + .5)); el.style.opacity = String(i * (1 - u)); el.style.transform = `translateY(${(1 - i) * 60 - u * 60}px) scale(${lerp(.97, 1, i)})`; };
+function render(t) {
+  $('#aur').style.transform = `translate(${Math.sin(t * .3) * 140}px, ${Math.cos(t * .22) * 120}px)`;
+  rise($('#e1'), t, .1, .6, 14.0);
+  words(H1, t, .3, .07, .55, 4.0); words(H2, t, 4.4, .06, .55, 8.9); words(H3, t, 9.3, .06, .55, 14.0);
+  card($('#cRev'), t, 1.0, 4.0);
+  card($('#cPrompt'), t, 4.9, 8.9);
+  const n = Math.round(PROMPT.length * prog(t, 5.3, 8.1)); $('#ptxt').textContent = PROMPT.slice(0, n);
+  $('#caret').style.opacity = (t > 8.1 ? (Math.floor(t * 2.4) % 2 ? .0 : 1) : 1);
+  card($('#cReply'), t, 9.6, 14.0);
+  const m = Math.round(REPLY.length * easeInOut(prog(t, 10.0, 13.0)));
+  const shown = REPLY.slice(0, m).replace('The owner', '<span class="hot">The owner</span>');
+  $('#rtxt').innerHTML = shown.length ? shown : '&nbsp;';
+  words(E, t, 14.4, .07, .6); fade($('#end2'), t, 15.5, .5); fade($('#end3'), t, 15.7, .5);
+}
+ready(17.5, render);
+</script></body></html>

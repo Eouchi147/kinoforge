@@ -1,5 +1,8 @@
 # Status (updated 24 Nov 2026 10:25 UTC for a private test series; 17 Nov for the standing instruction; the sections below those are as of 23 Oct 2026, director paid mode)
 
+## Busier educational shorts (Sam, 3 Dec; samples waiting on his pick)
+- `social/busier-edu/`: three sample templates for Busier's teaching series on Instagram and Facebook. Nothing posted; Sam picks styles and cadence, then they become brief-driven templates rendered on GitHub.
+
 ## Private test series in clay (the owner, 23 Nov; content kept off the public repos, decision 0009)
 - Another test phase of the studio, at series scale: 10 episodes of 2.5 to 3 min plus 10 shorts, French and English
   scripts narrated by the owner against prompter videos, clay scenes in Blender on the free character and set kit, public
