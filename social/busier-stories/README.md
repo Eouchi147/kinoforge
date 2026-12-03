@@ -8,5 +8,5 @@ Facts only from the sources in each `stories/<id>/script.json`; numbers outlets 
 2. `python3 lib/asr.py stories/<id> --model DIR` : Parakeet TDT 0.6B (sherpa-onnx GitHub release) prints what it heard per
    beat (the pronunciation check) and moves caption words to the times it heard them.
 3. `python3 lib/mix.py stories/<id> warm|tense|bright` : score and sound effects in code, ducked, -14 LUFS -> mix.wav.
-4. `node harness/dom-render.cjs social/busier-stories --w 1080 --h 1920 --param story=<id>`, then mux mix.wav.
+4. `node harness/dom-render.cjs social/busier-stories --w 1080 --h 1920 --param story=<id> [--param theme=night|paper|pop|ink] [--param until=SECONDS]`, then mux mix.wav. Looks: night (documentary), paper (cut paper on twos, after Paper Kingdom), pop (flat colour fields, hard cuts), ink (motion comic, after Ink and Ember).
 Generated wav files are not committed. Nothing is posted: Sam approves every script and video first.
