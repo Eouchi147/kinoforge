@@ -1,0 +1,883 @@
+{
+ "duration": 47.562,
+ "words": [
+  {
+   "w": "Lululemon's",
+   "start": 0.15,
+   "end": 1.25,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 1.27,
+   "end": 1.41,
+   "beat": 0
+  },
+  {
+   "w": "shop",
+   "start": 1.43,
+   "end": 1.65,
+   "beat": 0
+  },
+  {
+   "w": "was",
+   "start": 1.67,
+   "end": 1.81,
+   "beat": 0
+  },
+  {
+   "w": "hidden",
+   "start": 1.83,
+   "end": 2.13,
+   "beat": 0
+  },
+  {
+   "w": "up",
+   "start": 2.15,
+   "end": 2.29,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.31,
+   "end": 2.43,
+   "beat": 0
+  },
+  {
+   "w": "flight",
+   "start": 2.39,
+   "end": 2.61,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 2.63,
+   "end": 2.77,
+   "beat": 0
+  },
+  {
+   "w": "stairs,",
+   "start": 2.79,
+   "end": 3.25,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.27,
+   "end": 3.49,
+   "beat": 0
+  },
+  {
+   "w": "few",
+   "start": 3.51,
+   "end": 3.73,
+   "beat": 0
+  },
+  {
+   "w": "people",
+   "start": 3.75,
+   "end": 3.97,
+   "beat": 0
+  },
+  {
+   "w": "walked",
+   "start": 3.99,
+   "end": 4.37,
+   "beat": 0
+  },
+  {
+   "w": "in.",
+   "start": 4.39,
+   "end": 4.861,
+   "beat": 0
+  },
+  {
+   "w": "Chip",
+   "start": 4.881,
+   "end": 5.261,
+   "beat": 1
+  },
+  {
+   "w": "Wilson",
+   "start": 5.281,
+   "end": 5.741,
+   "beat": 1
+  },
+  {
+   "w": "founded",
+   "start": 5.761,
+   "end": 6.233,
+   "beat": 1
+  },
+  {
+   "w": "lululemon",
+   "start": 6.253,
+   "end": 7.261,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.281,
+   "end": 7.421,
+   "beat": 1
+  },
+  {
+   "w": "Vancouver",
+   "start": 7.441,
+   "end": 8.061,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 8.081,
+   "end": 8.301,
+   "beat": 1
+  },
+  {
+   "w": "1998.",
+   "start": 8.321,
+   "end": 9.405,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 9.425,
+   "end": 9.645,
+   "beat": 2
+  },
+  {
+   "w": "shop",
+   "start": 9.665,
+   "end": 9.965,
+   "beat": 2
+  },
+  {
+   "w": "sat",
+   "start": 9.985,
+   "end": 10.205,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 10.225,
+   "end": 10.365,
+   "beat": 2
+  },
+  {
+   "w": "West",
+   "start": 10.385,
+   "end": 10.765,
+   "beat": 2
+  },
+  {
+   "w": "4th",
+   "start": 10.785,
+   "end": 11.005,
+   "beat": 2
+  },
+  {
+   "w": "Avenue,",
+   "start": 11.025,
+   "end": 11.485,
+   "beat": 2
+  },
+  {
+   "w": "behind",
+   "start": 11.505,
+   "end": 11.805,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 11.825,
+   "end": 11.945,
+   "beat": 2
+  },
+  {
+   "w": "plain",
+   "start": 11.905,
+   "end": 12.285,
+   "beat": 2
+  },
+  {
+   "w": "door",
+   "start": 12.305,
+   "end": 12.605,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 12.625,
+   "end": 12.845,
+   "beat": 2
+  },
+  {
+   "w": "up",
+   "start": 12.865,
+   "end": 13.005,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.025,
+   "end": 13.145,
+   "beat": 2
+  },
+  {
+   "w": "drab",
+   "start": 13.105,
+   "end": 13.565,
+   "beat": 2
+  },
+  {
+   "w": "flight",
+   "start": 13.585,
+   "end": 13.805,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 13.825,
+   "end": 13.965,
+   "beat": 2
+  },
+  {
+   "w": "stairs.",
+   "start": 13.985,
+   "end": 14.591,
+   "beat": 2
+  },
+  {
+   "w": "Sales",
+   "start": 14.611,
+   "end": 15.071,
+   "beat": 3
+  },
+  {
+   "w": "were",
+   "start": 15.091,
+   "end": 15.311,
+   "beat": 3
+  },
+  {
+   "w": "low.",
+   "start": 15.331,
+   "end": 15.871,
+   "beat": 3
+  },
+  {
+   "w": "Staff",
+   "start": 15.891,
+   "end": 16.351,
+   "beat": 3
+  },
+  {
+   "w": "even",
+   "start": 16.371,
+   "end": 16.591,
+   "beat": 3
+  },
+  {
+   "w": "put",
+   "start": 16.611,
+   "end": 16.751,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.771,
+   "end": 16.891,
+   "beat": 3
+  },
+  {
+   "w": "rack",
+   "start": 16.851,
+   "end": 17.071,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 17.091,
+   "end": 17.231,
+   "beat": 3
+  },
+  {
+   "w": "samples",
+   "start": 17.251,
+   "end": 17.711,
+   "beat": 3
+  },
+  {
+   "w": "at",
+   "start": 17.731,
+   "end": 17.871,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.891,
+   "end": 18.011,
+   "beat": 3
+  },
+  {
+   "w": "bottom",
+   "start": 17.971,
+   "end": 18.271,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 18.291,
+   "end": 18.411,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 18.371,
+   "end": 18.491,
+   "beat": 3
+  },
+  {
+   "w": "stairs.",
+   "start": 18.451,
+   "end": 19.163,
+   "beat": 3
+  },
+  {
+   "w": "Then,",
+   "start": 19.183,
+   "end": 19.803,
+   "beat": 4
+  },
+  {
+   "w": "mornings",
+   "start": 19.823,
+   "end": 20.363,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 20.383,
+   "end": 20.523,
+   "beat": 4
+  },
+  {
+   "w": "evenings,",
+   "start": 20.543,
+   "end": 21.163,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 21.183,
+   "end": 21.303,
+   "beat": 4
+  },
+  {
+   "w": "racks",
+   "start": 21.263,
+   "end": 21.723,
+   "beat": 4
+  },
+  {
+   "w": "were",
+   "start": 21.743,
+   "end": 21.863,
+   "beat": 4
+  },
+  {
+   "w": "pushed",
+   "start": 21.823,
+   "end": 22.123,
+   "beat": 4
+  },
+  {
+   "w": "aside",
+   "start": 22.143,
+   "end": 22.683,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 22.703,
+   "end": 22.843,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 22.863,
+   "end": 22.983,
+   "beat": 4
+  },
+  {
+   "w": "teacher",
+   "start": 22.943,
+   "end": 23.323,
+   "beat": 4
+  },
+  {
+   "w": "ran",
+   "start": 23.343,
+   "end": 23.643,
+   "beat": 4
+  },
+  {
+   "w": "yoga",
+   "start": 23.663,
+   "end": 24.123,
+   "beat": 4
+  },
+  {
+   "w": "classes",
+   "start": 24.143,
+   "end": 24.523,
+   "beat": 4
+  },
+  {
+   "w": "right",
+   "start": 24.543,
+   "end": 24.763,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 24.783,
+   "end": 24.923,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.943,
+   "end": 25.063,
+   "beat": 4
+  },
+  {
+   "w": "shop.",
+   "start": 25.023,
+   "end": 25.671,
+   "beat": 4
+  },
+  {
+   "w": "People",
+   "start": 25.691,
+   "end": 26.151,
+   "beat": 5
+  },
+  {
+   "w": "came",
+   "start": 26.171,
+   "end": 26.391,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 26.411,
+   "end": 26.631,
+   "beat": 5
+  },
+  {
+   "w": "class,",
+   "start": 26.651,
+   "end": 27.191,
+   "beat": 5
+  },
+  {
+   "w": "saw",
+   "start": 27.211,
+   "end": 27.431,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.451,
+   "end": 27.591,
+   "beat": 5
+  },
+  {
+   "w": "clothes,",
+   "start": 27.611,
+   "end": 28.231,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 28.251,
+   "end": 28.391,
+   "beat": 5
+  },
+  {
+   "w": "came",
+   "start": 28.411,
+   "end": 28.631,
+   "beat": 5
+  },
+  {
+   "w": "back",
+   "start": 28.651,
+   "end": 28.791,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 28.811,
+   "end": 29.031,
+   "beat": 5
+  },
+  {
+   "w": "friends",
+   "start": 29.051,
+   "end": 29.351,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 29.371,
+   "end": 29.511,
+   "beat": 5
+  },
+  {
+   "w": "shop.",
+   "start": 29.531,
+   "end": 30.123,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 30.143,
+   "end": 30.363,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 30.383,
+   "end": 31.003,
+   "beat": 6
+  },
+  {
+   "w": "if",
+   "start": 31.023,
+   "end": 31.243,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 31.263,
+   "end": 31.803,
+   "beat": 6
+  },
+  {
+   "w": "cannot",
+   "start": 31.823,
+   "end": 32.203,
+   "beat": 6
+  },
+  {
+   "w": "find",
+   "start": 32.223,
+   "end": 32.363,
+   "beat": 6
+  },
+  {
+   "w": "you,",
+   "start": 32.383,
+   "end": 32.763,
+   "beat": 6
+  },
+  {
+   "w": "give",
+   "start": 32.783,
+   "end": 33.003,
+   "beat": 6
+  },
+  {
+   "w": "them",
+   "start": 33.023,
+   "end": 33.163,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 33.183,
+   "end": 33.323,
+   "beat": 6
+  },
+  {
+   "w": "reason",
+   "start": 33.343,
+   "end": 33.643,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 33.663,
+   "end": 33.803,
+   "beat": 6
+  },
+  {
+   "w": "come",
+   "start": 33.823,
+   "end": 33.963,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 33.983,
+   "end": 34.123,
+   "beat": 6
+  },
+  {
+   "w": "you.",
+   "start": 34.143,
+   "end": 34.63,
+   "beat": 6
+  },
+  {
+   "w": "Can",
+   "start": 34.65,
+   "end": 34.95,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 34.97,
+   "end": 35.51,
+   "beat": 7
+  },
+  {
+   "w": "find",
+   "start": 35.53,
+   "end": 35.75,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 35.77,
+   "end": 35.91,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 35.93,
+   "end": 36.07,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 36.09,
+   "end": 36.23,
+   "beat": 7
+  },
+  {
+   "w": "search",
+   "start": 36.25,
+   "end": 36.55,
+   "beat": 7
+  },
+  {
+   "w": "tonight?",
+   "start": 36.57,
+   "end": 37.19,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.21,
+   "end": 37.83,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 37.85,
+   "end": 37.99,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 38.01,
+   "end": 38.23,
+   "beat": 7
+  },
+  {
+   "w": "system",
+   "start": 38.25,
+   "end": 38.55,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 38.57,
+   "end": 38.79,
+   "beat": 7
+  },
+  {
+   "w": "gets",
+   "start": 38.81,
+   "end": 39.03,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 39.05,
+   "end": 39.19,
+   "beat": 7
+  },
+  {
+   "w": "found,",
+   "start": 39.21,
+   "end": 39.67,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 39.69,
+   "end": 40.15,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 40.17,
+   "end": 40.47,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 40.49,
+   "end": 41.03,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 41.05,
+   "end": 41.19,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 41.21,
+   "end": 41.51,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 41.53,
+   "end": 41.67,
+   "beat": 7
+  },
+  {
+   "w": "job,",
+   "start": 41.69,
+   "end": 42.15,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 42.17,
+   "end": 42.39,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 42.41,
+   "end": 42.55,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 42.57,
+   "end": 43.19,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 43.21,
+   "end": 44.402,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 4.981
+  },
+  {
+   "i": 1,
+   "start": 4.981,
+   "word0": 15,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 9.525
+  },
+  {
+   "i": 2,
+   "start": 9.525,
+   "word0": 23,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 14.711
+  },
+  {
+   "i": 3,
+   "start": 14.711,
+   "word0": 41,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 19.283
+  },
+  {
+   "i": 4,
+   "start": 19.283,
+   "word0": 57,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 25.791
+  },
+  {
+   "i": 5,
+   "start": 25.791,
+   "word0": 76,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 30.243
+  },
+  {
+   "i": 6,
+   "start": 30.243,
+   "word0": 90,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 34.75
+  },
+  {
+   "i": 7,
+   "start": 34.75,
+   "word0": 105,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 44.762
+  }
+ ],
+ "hook": "",
+ "series": "",
+ "title": "Up a flight of stairs",
+ "end": {}
+}

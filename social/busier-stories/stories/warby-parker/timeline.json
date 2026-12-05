@@ -1,0 +1,859 @@
+{
+ "duration": 49.222,
+ "words": [
+  {
+   "w": "A",
+   "start": 0.15,
+   "end": 0.37,
+   "beat": 0
+  },
+  {
+   "w": "glasses",
+   "start": 0.39,
+   "end": 0.85,
+   "beat": 0
+  },
+  {
+   "w": "startup",
+   "start": 0.87,
+   "end": 1.41,
+   "beat": 0
+  },
+  {
+   "w": "hit",
+   "start": 1.43,
+   "end": 1.65,
+   "beat": 0
+  },
+  {
+   "w": "its",
+   "start": 1.67,
+   "end": 1.79,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 1.688,
+   "end": 1.993,
+   "beat": 0
+  },
+  {
+   "w": "year",
+   "start": 2.013,
+   "end": 2.29,
+   "beat": 0
+  },
+  {
+   "w": "sales",
+   "start": 2.31,
+   "end": 2.69,
+   "beat": 0
+  },
+  {
+   "w": "target",
+   "start": 2.71,
+   "end": 3.01,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 3.03,
+   "end": 3.17,
+   "beat": 0
+  },
+  {
+   "w": "three",
+   "start": 3.19,
+   "end": 3.41,
+   "beat": 0
+  },
+  {
+   "w": "weeks,",
+   "start": 3.43,
+   "end": 3.89,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.91,
+   "end": 4.05,
+   "beat": 0
+  },
+  {
+   "w": "then",
+   "start": 4.07,
+   "end": 4.21,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 4.23,
+   "end": 4.35,
+   "beat": 0
+  },
+  {
+   "w": "complaints",
+   "start": 4.31,
+   "end": 4.85,
+   "beat": 0
+  },
+  {
+   "w": "started.",
+   "start": 4.87,
+   "end": 5.481,
+   "beat": 0
+  },
+  {
+   "w": "Warby",
+   "start": 5.501,
+   "end": 6.041,
+   "beat": 1
+  },
+  {
+   "w": "Parker",
+   "start": 6.061,
+   "end": 6.521,
+   "beat": 1
+  },
+  {
+   "w": "launched",
+   "start": 6.541,
+   "end": 6.841,
+   "beat": 1
+  },
+  {
+   "w": "online",
+   "start": 6.861,
+   "end": 7.321,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.341,
+   "end": 7.481,
+   "beat": 1
+  },
+  {
+   "w": "February",
+   "start": 7.501,
+   "end": 8.041,
+   "beat": 1
+  },
+  {
+   "w": "2010,",
+   "start": 8.061,
+   "end": 8.681,
+   "beat": 1
+  },
+  {
+   "w": "selling",
+   "start": 8.701,
+   "end": 9.081,
+   "beat": 1
+  },
+  {
+   "w": "glasses",
+   "start": 9.101,
+   "end": 9.641,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 9.661,
+   "end": 9.881,
+   "beat": 1
+  },
+  {
+   "w": "far",
+   "start": 9.901,
+   "end": 10.201,
+   "beat": 1
+  },
+  {
+   "w": "less",
+   "start": 10.221,
+   "end": 10.441,
+   "beat": 1
+  },
+  {
+   "w": "than",
+   "start": 10.461,
+   "end": 10.601,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 10.621,
+   "end": 10.761,
+   "beat": 1
+  },
+  {
+   "w": "usual",
+   "start": 10.781,
+   "end": 11.081,
+   "beat": 1
+  },
+  {
+   "w": "price.",
+   "start": 11.101,
+   "end": 11.711,
+   "beat": 1
+  },
+  {
+   "w": "GQ",
+   "start": 11.731,
+   "end": 12.271,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 12.291,
+   "end": 12.431,
+   "beat": 2
+  },
+  {
+   "w": "Vogue",
+   "start": 12.451,
+   "end": 12.831,
+   "beat": 2
+  },
+  {
+   "w": "wrote",
+   "start": 12.851,
+   "end": 12.991,
+   "beat": 2
+  },
+  {
+   "w": "about",
+   "start": 13.011,
+   "end": 13.151,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 13.171,
+   "end": 13.563,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 13.583,
+   "end": 13.803,
+   "beat": 3
+  },
+  {
+   "w": "ran",
+   "start": 13.823,
+   "end": 14.043,
+   "beat": 3
+  },
+  {
+   "w": "out",
+   "start": 14.063,
+   "end": 14.203,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 14.223,
+   "end": 14.363,
+   "beat": 3
+  },
+  {
+   "w": "stock,",
+   "start": 14.383,
+   "end": 14.763,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 14.783,
+   "end": 14.923,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 14.943,
+   "end": 15.063,
+   "beat": 3
+  },
+  {
+   "w": "waitlist",
+   "start": 15.023,
+   "end": 15.723,
+   "beat": 3
+  },
+  {
+   "w": "reached",
+   "start": 15.743,
+   "end": 16.043,
+   "beat": 3
+  },
+  {
+   "w": "about",
+   "start": 16.063,
+   "end": 16.443,
+   "beat": 3
+  },
+  {
+   "w": "20,000",
+   "start": 16.463,
+   "end": 17.163,
+   "beat": 3
+  },
+  {
+   "w": "people.",
+   "start": 17.183,
+   "end": 17.666,
+   "beat": 3
+  },
+  {
+   "w": "People",
+   "start": 17.686,
+   "end": 18.146,
+   "beat": 4
+  },
+  {
+   "w": "started",
+   "start": 18.166,
+   "end": 18.466,
+   "beat": 4
+  },
+  {
+   "w": "calling",
+   "start": 18.486,
+   "end": 18.866,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 18.886,
+   "end": 19.026,
+   "beat": 4
+  },
+  {
+   "w": "complain.",
+   "start": 19.046,
+   "end": 19.746,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 19.766,
+   "end": 19.906,
+   "beat": 4
+  },
+  {
+   "w": "founders",
+   "start": 19.926,
+   "end": 20.466,
+   "beat": 4
+  },
+  {
+   "w": "apologized,",
+   "start": 20.486,
+   "end": 21.346,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 21.366,
+   "end": 21.506,
+   "beat": 4
+  },
+  {
+   "w": "explained",
+   "start": 21.526,
+   "end": 22.066,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.086,
+   "end": 22.206,
+   "beat": 4
+  },
+  {
+   "w": "company",
+   "start": 22.166,
+   "end": 22.546,
+   "beat": 4
+  },
+  {
+   "w": "had",
+   "start": 22.566,
+   "end": 22.706,
+   "beat": 4
+  },
+  {
+   "w": "just",
+   "start": 22.726,
+   "end": 22.946,
+   "beat": 4
+  },
+  {
+   "w": "started.",
+   "start": 22.966,
+   "end": 23.626,
+   "beat": 4
+  },
+  {
+   "w": "Some",
+   "start": 23.646,
+   "end": 24.026,
+   "beat": 5
+  },
+  {
+   "w": "customers",
+   "start": 24.046,
+   "end": 24.746,
+   "beat": 5
+  },
+  {
+   "w": "even",
+   "start": 24.766,
+   "end": 25.066,
+   "beat": 5
+  },
+  {
+   "w": "came",
+   "start": 25.086,
+   "end": 25.306,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 25.326,
+   "end": 25.466,
+   "beat": 5
+  },
+  {
+   "w": "their",
+   "start": 25.486,
+   "end": 25.706,
+   "beat": 5
+  },
+  {
+   "w": "apartment,",
+   "start": 25.726,
+   "end": 26.266,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 26.286,
+   "end": 26.506,
+   "beat": 5
+  },
+  {
+   "w": "found",
+   "start": 26.526,
+   "end": 26.746,
+   "beat": 5
+  },
+  {
+   "w": "them",
+   "start": 26.766,
+   "end": 26.906,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 26.926,
+   "end": 27.066,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.086,
+   "end": 27.226,
+   "beat": 5
+  },
+  {
+   "w": "couch,",
+   "start": 27.246,
+   "end": 27.706,
+   "beat": 5
+  },
+  {
+   "w": "taking",
+   "start": 27.726,
+   "end": 28.106,
+   "beat": 5
+  },
+  {
+   "w": "orders",
+   "start": 28.126,
+   "end": 28.586,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 28.606,
+   "end": 28.746,
+   "beat": 5
+  },
+  {
+   "w": "calls.",
+   "start": 28.766,
+   "end": 29.42,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 29.44,
+   "end": 29.66,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 29.68,
+   "end": 30.3,
+   "beat": 6
+  },
+  {
+   "w": "getting",
+   "start": 30.32,
+   "end": 30.7,
+   "beat": 6
+  },
+  {
+   "w": "found",
+   "start": 30.72,
+   "end": 31.1,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 31.12,
+   "end": 31.34,
+   "beat": 6
+  },
+  {
+   "w": "only",
+   "start": 31.36,
+   "end": 31.58,
+   "beat": 6
+  },
+  {
+   "w": "half",
+   "start": 31.6,
+   "end": 31.82,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 31.84,
+   "end": 31.98,
+   "beat": 6
+  },
+  {
+   "w": "job.",
+   "start": 32.0,
+   "end": 32.62,
+   "beat": 6
+  },
+  {
+   "w": "Every",
+   "start": 32.64,
+   "end": 32.86,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 32.88,
+   "end": 33.42,
+   "beat": 6
+  },
+  {
+   "w": "who",
+   "start": 33.44,
+   "end": 33.58,
+   "beat": 6
+  },
+  {
+   "w": "reaches",
+   "start": 33.6,
+   "end": 34.06,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 34.08,
+   "end": 34.38,
+   "beat": 6
+  },
+  {
+   "w": "needs",
+   "start": 34.4,
+   "end": 34.7,
+   "beat": 6
+  },
+  {
+   "w": "an",
+   "start": 34.72,
+   "end": 34.86,
+   "beat": 6
+  },
+  {
+   "w": "answer.",
+   "start": 34.88,
+   "end": 35.532,
+   "beat": 6
+  },
+  {
+   "w": "If",
+   "start": 35.552,
+   "end": 35.852,
+   "beat": 7
+  },
+  {
+   "w": "demand",
+   "start": 35.872,
+   "end": 36.252,
+   "beat": 7
+  },
+  {
+   "w": "doubled",
+   "start": 36.272,
+   "end": 36.652,
+   "beat": 7
+  },
+  {
+   "w": "tomorrow,",
+   "start": 36.672,
+   "end": 37.292,
+   "beat": 7
+  },
+  {
+   "w": "who",
+   "start": 37.312,
+   "end": 37.452,
+   "beat": 7
+  },
+  {
+   "w": "would",
+   "start": 37.472,
+   "end": 37.612,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 37.632,
+   "end": 38.012,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 38.032,
+   "end": 38.252,
+   "beat": 7
+  },
+  {
+   "w": "call?",
+   "start": 38.272,
+   "end": 38.812,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 38.832,
+   "end": 39.452,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.472,
+   "end": 39.692,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 39.712,
+   "end": 39.932,
+   "beat": 7
+  },
+  {
+   "w": "system",
+   "start": 39.952,
+   "end": 40.252,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 40.272,
+   "end": 40.412,
+   "beat": 7
+  },
+  {
+   "w": "gets",
+   "start": 40.432,
+   "end": 40.652,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 40.672,
+   "end": 40.812,
+   "beat": 7
+  },
+  {
+   "w": "found,",
+   "start": 40.832,
+   "end": 41.372,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 41.392,
+   "end": 41.852,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 41.872,
+   "end": 42.092,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 42.112,
+   "end": 42.732,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 42.752,
+   "end": 42.892,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 42.912,
+   "end": 43.212,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 43.232,
+   "end": 43.372,
+   "beat": 7
+  },
+  {
+   "w": "job,",
+   "start": 43.392,
+   "end": 43.852,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 43.872,
+   "end": 44.092,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.112,
+   "end": 44.252,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 44.272,
+   "end": 44.812,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 44.832,
+   "end": 46.032,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 5.601
+  },
+  {
+   "i": 1,
+   "start": 5.601,
+   "word0": 17,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 11.831
+  },
+  {
+   "i": 2,
+   "start": 11.831,
+   "word0": 33,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 13.683
+  },
+  {
+   "i": 3,
+   "start": 13.683,
+   "word0": 39,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 17.786
+  },
+  {
+   "i": 4,
+   "start": 17.786,
+   "word0": 51,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 23.746
+  },
+  {
+   "i": 5,
+   "start": 23.746,
+   "word0": 66,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 29.54
+  },
+  {
+   "i": 6,
+   "start": 29.54,
+   "word0": 83,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 35.652
+  },
+  {
+   "i": 7,
+   "start": 35.652,
+   "word0": 100,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 46.422
+  }
+ ],
+ "hook": "",
+ "series": "",
+ "title": "Sold out in three weeks",
+ "end": {}
+}

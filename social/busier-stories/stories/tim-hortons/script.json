@@ -1,0 +1,73 @@
+{
+ "id": "tim-hortons",
+ "title": "Ten cents in a garage",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.cbc.ca/lite/story/1.2646274",
+  "https://www.cbc.ca/1.2644270",
+  "https://www.cbc.ca/lite/story/1.1245215",
+  "https://thecanadianencyclopedia.ca/en/article/tim-hortons",
+  "https://www.hmdb.org/m.asp?m=316184",
+  "https://strategyonline.ca/?p=53534"
+ ],
+ "beats": [
+  {
+   "say": "Tim Hortons began in a converted car repair garage in Hamilton, Ontario.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "It opened on May {17,|seventeenth,} {1964,|nineteen sixty four,} named for hockey star Tim Horton, weeks after he won the Stanley Cup with the Toronto Maple Leafs.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "A coffee cost {10 cents,|ten cents,} and so did a honey dip doughnut.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Shift workers from the nearby steel plants made it an instant hit.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Still, its operators came and went. Then a Hamilton police officer, Ron Joyce, took it on.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Horton and Joyce grew it, store by store, into a national chain.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: your customers keep their own hours. Be there when they need you.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Your customers call after their shift, not during yours. Busier is one system that gets you found, answers every customer and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

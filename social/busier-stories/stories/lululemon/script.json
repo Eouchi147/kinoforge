@@ -1,0 +1,72 @@
+{
+ "id": "lululemon",
+ "title": "Up a flight of stairs",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.chipwilson.com/chapter/lululemon-takes-shape/",
+  "https://chipwilson.com/chapter/a-retail-operation/",
+  "https://corporate.lululemon.com/about-us/our-history",
+  "https://fortune.com/2013/08/29/behind-the-scenes-at-lululemon/",
+  "https://foxbusiness.com/lifestyle/who-started-lululemon"
+ ],
+ "beats": [
+  {
+   "say": "{Lululemon's|Loo loo lemon's} first shop was hidden up a flight of stairs, and few people walked in.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Chip Wilson founded {lululemon|loo loo lemon} in Vancouver in {1998.|nineteen ninety eight.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The shop sat on West {4th|Fourth} Avenue, behind a plain door and up a drab flight of stairs.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Sales were low. Staff even put a rack of samples at the bottom of the stairs.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Then, mornings and evenings, the racks were pushed aside and a teacher ran yoga classes right in the shop.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "People came for class, saw the clothes, and came back with friends to shop.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: if customers cannot find you, give them a reason to come to you.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Can customers find you when they search tonight? Busier is one system that gets you found, answers every customer and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

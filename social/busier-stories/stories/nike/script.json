@@ -1,0 +1,66 @@
+{
+ "id": "nike",
+ "title": "Out of the trunk",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://about.nike.com/en/magazine/the-handshake-that-started-it-all",
+  "https://www.britannica.com/biography/Phil-Knight",
+  "https://news.uoregon.edu/content/original-men-oregon-take-lap-along-memory-lane",
+  "https://www.gsb.stanford.edu/alumni/news/books/shoe-dog-memoir-creator-nike",
+  "https://www.gsb.stanford.edu/insights/phil-knight-controversial-kaepernick-ad-nikes-never-give-attitude",
+  "https://www.fool.com/investing/general/2016/05/10/5-takeaways-from-nike-founder-phil-knights-shoe-do.aspx"
+ ],
+ "beats": [
+  {
+   "say": "Nike started with a man selling running shoes out of the trunk of his car.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {1964,|nineteen sixty four,} Phil Knight and his old track coach, Bill Bowerman, shook hands on a partnership in Portland, Oregon.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "They called it Blue Ribbon Sports, and sold running shoes made in Japan.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Knight went to the customers. He drove his Plymouth Valiant to track meets and cross country races, and sold from the trunk.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In the first year, it brought in about {$8,000.|eight thousand dollars.} Blue Ribbon Sports later became Nike.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: do not wait for customers to find you. Go where they are already looking.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Today, the track meet is a phone search. Busier is one system that gets you found, answers every customer and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

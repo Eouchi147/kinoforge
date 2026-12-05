@@ -1,0 +1,72 @@
+{
+ "id": "warby-parker",
+ "title": "Sold out in three weeks",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://fortune.com/2019/05/30/warby-parker-founders/",
+  "https://businessinsider.in/the-founders-of-a-billion-dollar-brand-describe-the-moment-they-knew-their-company-was-going-to-make-it/amp_articleshow/58226733.cms",
+  "https://magazine.wharton.upenn.edu/digital/neil-blumenthal-shares-the-warby-parker-story/",
+  "https://scet.berkeley.edu/dave-gilboa-and-the-birth-of-warby-parker/",
+  "https://knowledge.wharton.upenn.edu/article/what-eyewear-startup-warby-parker-sees-that-others-dont/"
+ ],
+ "beats": [
+  {
+   "say": "A glasses startup hit its first year sales target in three weeks, and then the complaints started.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Warby Parker launched online in February {2010,|twenty ten,} selling glasses for far less than the usual price.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "{GQ|G Q} and Vogue wrote about it.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "It ran out of stock, and the waitlist reached about {20,000|twenty thousand} people.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "People started calling to complain. The founders apologized, and explained the company had just started.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Some customers even came to their apartment, and found them on the couch, taking orders and calls.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: getting found is only half the job. Every customer who reaches you needs an answer.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "If demand doubled tomorrow, who would answer every call? Busier is one system that gets you found, answers every customer and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

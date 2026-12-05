@@ -1,6 +1,6 @@
 {
  "id": "long-call",
- "series": "Busier Stories \u00b7 03",
+ "series": "Busier Stories · 03",
  "title": "The 10 hour call",
  "voice": "am_michael:0.6+am_fenrir:0.25+am_puck:0.15",
  "lang": "en-us",
@@ -61,15 +61,7 @@
    }
   },
   {
-   "say": "He said it just felt natural, and time was flowing.",
-   "v": {
-    "k": "quote",
-    "q": "Time was flowing.",
-    "who": "Steven Weinstein, Zappos"
-   }
-  },
-  {
-   "say": "Zappos trains its people to build relationships, not rush sales. On busy days, they add people to the phones, instead of cutting calls short.",
+   "say": "Zappos trains its people to build relationships, not rush sales.",
    "v": {
     "k": "rule",
     "t": "Add people. Never cut calls."
@@ -83,7 +75,7 @@
    }
   },
   {
-   "say": "So, who answers when your phone rings?",
+   "say": "So, who answers when your phone rings? Busier is one system that gets you found, answers every customer and books the job, day and night. {busier.ca|Busier dot C A.}",
    "v": {
     "k": "end",
     "t": "Who answers your phone?"

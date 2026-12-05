@@ -1,0 +1,843 @@
+{
+ "duration": 46.383,
+ "words": [
+  {
+   "w": "Nike",
+   "start": 0.15,
+   "end": 0.69,
+   "beat": 0
+  },
+  {
+   "w": "started",
+   "start": 0.71,
+   "end": 0.93,
+   "beat": 0
+  },
+  {
+   "w": "with",
+   "start": 0.95,
+   "end": 1.09,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.11,
+   "end": 1.25,
+   "beat": 0
+  },
+  {
+   "w": "man",
+   "start": 1.27,
+   "end": 1.49,
+   "beat": 0
+  },
+  {
+   "w": "selling",
+   "start": 1.51,
+   "end": 1.89,
+   "beat": 0
+  },
+  {
+   "w": "running",
+   "start": 1.91,
+   "end": 2.29,
+   "beat": 0
+  },
+  {
+   "w": "shoes",
+   "start": 2.31,
+   "end": 2.69,
+   "beat": 0
+  },
+  {
+   "w": "out",
+   "start": 2.71,
+   "end": 2.83,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 2.79,
+   "end": 2.93,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 2.95,
+   "end": 3.07,
+   "beat": 0
+  },
+  {
+   "w": "trunk",
+   "start": 3.03,
+   "end": 3.25,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 3.27,
+   "end": 3.39,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 3.35,
+   "end": 3.49,
+   "beat": 0
+  },
+  {
+   "w": "car.",
+   "start": 3.51,
+   "end": 3.992,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 4.012,
+   "end": 4.392,
+   "beat": 1
+  },
+  {
+   "w": "1964,",
+   "start": 4.412,
+   "end": 5.432,
+   "beat": 1
+  },
+  {
+   "w": "Phil",
+   "start": 5.452,
+   "end": 5.832,
+   "beat": 1
+  },
+  {
+   "w": "Knight",
+   "start": 5.852,
+   "end": 6.312,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.332,
+   "end": 6.452,
+   "beat": 1
+  },
+  {
+   "w": "his",
+   "start": 6.412,
+   "end": 6.552,
+   "beat": 1
+  },
+  {
+   "w": "old",
+   "start": 6.572,
+   "end": 6.712,
+   "beat": 1
+  },
+  {
+   "w": "track",
+   "start": 6.732,
+   "end": 7.032,
+   "beat": 1
+  },
+  {
+   "w": "coach,",
+   "start": 7.052,
+   "end": 7.432,
+   "beat": 1
+  },
+  {
+   "w": "Bill",
+   "start": 7.452,
+   "end": 7.752,
+   "beat": 1
+  },
+  {
+   "w": "Bowerman,",
+   "start": 7.772,
+   "end": 8.552,
+   "beat": 1
+  },
+  {
+   "w": "shook",
+   "start": 8.572,
+   "end": 8.792,
+   "beat": 1
+  },
+  {
+   "w": "hands",
+   "start": 8.812,
+   "end": 9.032,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 9.052,
+   "end": 9.192,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 9.212,
+   "end": 9.332,
+   "beat": 1
+  },
+  {
+   "w": "partnership",
+   "start": 9.292,
+   "end": 9.832,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 9.852,
+   "end": 9.992,
+   "beat": 1
+  },
+  {
+   "w": "Portland,",
+   "start": 10.012,
+   "end": 10.712,
+   "beat": 1
+  },
+  {
+   "w": "Oregon.",
+   "start": 10.732,
+   "end": 11.522,
+   "beat": 1
+  },
+  {
+   "w": "They",
+   "start": 11.542,
+   "end": 11.762,
+   "beat": 2
+  },
+  {
+   "w": "called",
+   "start": 11.782,
+   "end": 11.922,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 11.942,
+   "end": 12.082,
+   "beat": 2
+  },
+  {
+   "w": "Blue",
+   "start": 12.102,
+   "end": 12.402,
+   "beat": 2
+  },
+  {
+   "w": "Ribbon",
+   "start": 12.422,
+   "end": 12.802,
+   "beat": 2
+  },
+  {
+   "w": "Sports,",
+   "start": 12.822,
+   "end": 13.362,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 13.382,
+   "end": 13.522,
+   "beat": 2
+  },
+  {
+   "w": "sold",
+   "start": 13.542,
+   "end": 13.842,
+   "beat": 2
+  },
+  {
+   "w": "running",
+   "start": 13.862,
+   "end": 14.242,
+   "beat": 2
+  },
+  {
+   "w": "shoes",
+   "start": 14.262,
+   "end": 14.642,
+   "beat": 2
+  },
+  {
+   "w": "made",
+   "start": 14.662,
+   "end": 14.802,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 14.822,
+   "end": 14.962,
+   "beat": 2
+  },
+  {
+   "w": "Japan.",
+   "start": 14.982,
+   "end": 15.634,
+   "beat": 2
+  },
+  {
+   "w": "Knight",
+   "start": 15.654,
+   "end": 16.114,
+   "beat": 3
+  },
+  {
+   "w": "went",
+   "start": 16.134,
+   "end": 16.274,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 16.294,
+   "end": 16.434,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 16.454,
+   "end": 16.574,
+   "beat": 3
+  },
+  {
+   "w": "customers.",
+   "start": 16.534,
+   "end": 17.314,
+   "beat": 3
+  },
+  {
+   "w": "He",
+   "start": 17.334,
+   "end": 17.474,
+   "beat": 3
+  },
+  {
+   "w": "drove",
+   "start": 17.494,
+   "end": 17.794,
+   "beat": 3
+  },
+  {
+   "w": "his",
+   "start": 17.814,
+   "end": 17.934,
+   "beat": 3
+  },
+  {
+   "w": "Plymouth",
+   "start": 17.894,
+   "end": 18.354,
+   "beat": 3
+  },
+  {
+   "w": "Valiant",
+   "start": 18.374,
+   "end": 18.834,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 18.854,
+   "end": 18.974,
+   "beat": 3
+  },
+  {
+   "w": "track",
+   "start": 18.934,
+   "end": 19.234,
+   "beat": 3
+  },
+  {
+   "w": "meets",
+   "start": 19.254,
+   "end": 19.794,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 19.814,
+   "end": 20.189,
+   "beat": 3
+  },
+  {
+   "w": "cross",
+   "start": 20.209,
+   "end": 20.517,
+   "beat": 3
+  },
+  {
+   "w": "country",
+   "start": 20.537,
+   "end": 20.754,
+   "beat": 3
+  },
+  {
+   "w": "races,",
+   "start": 20.774,
+   "end": 21.394,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 21.414,
+   "end": 21.554,
+   "beat": 3
+  },
+  {
+   "w": "sold",
+   "start": 21.574,
+   "end": 21.954,
+   "beat": 3
+  },
+  {
+   "w": "from",
+   "start": 21.974,
+   "end": 22.114,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 22.134,
+   "end": 22.254,
+   "beat": 3
+  },
+  {
+   "w": "trunk.",
+   "start": 22.214,
+   "end": 22.831,
+   "beat": 3
+  },
+  {
+   "w": "In",
+   "start": 22.851,
+   "end": 23.071,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.091,
+   "end": 23.231,
+   "beat": 4
+  },
+  {
+   "w": "first",
+   "start": 23.251,
+   "end": 23.471,
+   "beat": 4
+  },
+  {
+   "w": "year,",
+   "start": 23.491,
+   "end": 23.871,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 23.891,
+   "end": 24.031,
+   "beat": 4
+  },
+  {
+   "w": "brought",
+   "start": 24.051,
+   "end": 24.351,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 24.371,
+   "end": 24.511,
+   "beat": 4
+  },
+  {
+   "w": "about",
+   "start": 24.531,
+   "end": 24.911,
+   "beat": 4
+  },
+  {
+   "w": "$8,000.",
+   "start": 24.931,
+   "end": 26.111,
+   "beat": 4
+  },
+  {
+   "w": "Blue",
+   "start": 26.131,
+   "end": 26.431,
+   "beat": 4
+  },
+  {
+   "w": "Ribbon",
+   "start": 26.451,
+   "end": 26.831,
+   "beat": 4
+  },
+  {
+   "w": "Sports",
+   "start": 26.851,
+   "end": 27.231,
+   "beat": 4
+  },
+  {
+   "w": "later",
+   "start": 27.251,
+   "end": 27.471,
+   "beat": 4
+  },
+  {
+   "w": "became",
+   "start": 27.491,
+   "end": 27.711,
+   "beat": 4
+  },
+  {
+   "w": "Nike.",
+   "start": 27.731,
+   "end": 28.447,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 28.467,
+   "end": 28.687,
+   "beat": 5
+  },
+  {
+   "w": "lesson:",
+   "start": 28.707,
+   "end": 29.327,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 29.347,
+   "end": 29.567,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 29.587,
+   "end": 29.807,
+   "beat": 5
+  },
+  {
+   "w": "wait",
+   "start": 29.827,
+   "end": 30.047,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 30.067,
+   "end": 30.207,
+   "beat": 5
+  },
+  {
+   "w": "customers",
+   "start": 30.227,
+   "end": 30.767,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 30.787,
+   "end": 30.927,
+   "beat": 5
+  },
+  {
+   "w": "find",
+   "start": 30.947,
+   "end": 31.167,
+   "beat": 5
+  },
+  {
+   "w": "you.",
+   "start": 31.187,
+   "end": 31.727,
+   "beat": 5
+  },
+  {
+   "w": "Go",
+   "start": 31.747,
+   "end": 31.967,
+   "beat": 5
+  },
+  {
+   "w": "where",
+   "start": 31.987,
+   "end": 32.207,
+   "beat": 5
+  },
+  {
+   "w": "they",
+   "start": 32.227,
+   "end": 32.367,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 32.387,
+   "end": 32.527,
+   "beat": 5
+  },
+  {
+   "w": "already",
+   "start": 32.547,
+   "end": 32.847,
+   "beat": 5
+  },
+  {
+   "w": "looking.",
+   "start": 32.867,
+   "end": 33.426,
+   "beat": 5
+  },
+  {
+   "w": "Today,",
+   "start": 33.446,
+   "end": 33.986,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.006,
+   "end": 34.146,
+   "beat": 6
+  },
+  {
+   "w": "track",
+   "start": 34.166,
+   "end": 34.546,
+   "beat": 6
+  },
+  {
+   "w": "meet",
+   "start": 34.566,
+   "end": 34.866,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 34.886,
+   "end": 35.026,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 35.046,
+   "end": 35.166,
+   "beat": 6
+  },
+  {
+   "w": "phone",
+   "start": 35.126,
+   "end": 35.426,
+   "beat": 6
+  },
+  {
+   "w": "search.",
+   "start": 35.446,
+   "end": 35.986,
+   "beat": 6
+  },
+  {
+   "w": "Busier",
+   "start": 36.006,
+   "end": 36.626,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 36.646,
+   "end": 36.786,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 36.806,
+   "end": 37.026,
+   "beat": 6
+  },
+  {
+   "w": "system",
+   "start": 37.046,
+   "end": 37.346,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 37.366,
+   "end": 37.586,
+   "beat": 6
+  },
+  {
+   "w": "gets",
+   "start": 37.606,
+   "end": 37.826,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 37.846,
+   "end": 37.986,
+   "beat": 6
+  },
+  {
+   "w": "found,",
+   "start": 38.006,
+   "end": 38.546,
+   "beat": 6
+  },
+  {
+   "w": "answers",
+   "start": 38.566,
+   "end": 39.026,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 39.046,
+   "end": 39.266,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 39.286,
+   "end": 39.826,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 39.846,
+   "end": 40.066,
+   "beat": 6
+  },
+  {
+   "w": "books",
+   "start": 40.086,
+   "end": 40.386,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 40.406,
+   "end": 40.526,
+   "beat": 6
+  },
+  {
+   "w": "job,",
+   "start": 40.486,
+   "end": 41.026,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 41.046,
+   "end": 41.266,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 41.286,
+   "end": 41.426,
+   "beat": 6
+  },
+  {
+   "w": "night.",
+   "start": 41.446,
+   "end": 41.986,
+   "beat": 6
+  },
+  {
+   "w": "busier.ca",
+   "start": 42.006,
+   "end": 43.206,
+   "beat": 6
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 4.112
+  },
+  {
+   "i": 1,
+   "start": 4.112,
+   "word0": 15,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 11.642
+  },
+  {
+   "i": 2,
+   "start": 11.642,
+   "word0": 34,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 15.754
+  },
+  {
+   "i": 3,
+   "start": 15.754,
+   "word0": 47,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 22.951
+  },
+  {
+   "i": 4,
+   "start": 22.951,
+   "word0": 69,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 28.567
+  },
+  {
+   "i": 5,
+   "start": 28.567,
+   "word0": 84,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 33.546
+  },
+  {
+   "i": 6,
+   "start": 33.546,
+   "word0": 100,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 43.583
+  }
+ ],
+ "hook": "",
+ "series": "",
+ "title": "Out of the trunk",
+ "end": {}
+}

@@ -1,6 +1,6 @@
 {
  "id": "cereal",
- "series": "Busier Stories \u00b7 01",
+ "series": "Busier Stories · 01",
  "title": "Saved by cereal",
  "voice": "af_heart",
  "lang": "en-us",
@@ -43,15 +43,9 @@
    ]
   },
   {
-   "say": "Investors kept saying no. // Again, and again.",
+   "say": "Investors kept saying no. Their credit cards were maxed out.",
    "v": {
     "k": "rejects"
-   }
-  },
-  {
-   "say": "Their credit cards were maxed out.",
-   "v": {
-    "k": "cards"
    }
   },
   {
@@ -90,7 +84,7 @@
    }
   },
   {
-   "say": "But the money wasn't the real win. // Paul Graham, of Y Combinator, saw people paying forty dollars for four dollar boxes of cereal, and thought: maybe, just maybe, these two can get people to sleep on a stranger's air mattress.",
+   "say": "But the money wasn't the real win. The cereal won over Paul Graham, of Y Combinator.",
    "v": [
     {
      "k": "words",
@@ -144,7 +138,7 @@
    ]
   },
   {
-   "say": "When the plan stalls, sell something. Cash buys time. And time buys the next try.",
+   "say": "When the plan stalls, sell something. Cash buys time.",
    "v": [
     {
      "k": "words",
@@ -160,7 +154,7 @@
    ]
   },
   {
-   "say": "So, what's your cereal?",
+   "say": "When money is tight, every customer counts. Busier is one system that gets you found, answers every customer and books the job, day and night. {busier.ca|Busier dot C A.}",
    "v": {
     "k": "end",
     "t": "What's your cereal?"

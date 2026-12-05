@@ -1,19 +1,74 @@
-{"id": "pantyhose", "series": "Busier Stories · 02", "title": "The bathroom pitch",
- "voice": "bm_george:0.55+bm_lewis:0.3+bm_fable:0.15", "lang": "en-gb", "speed": 0.97,
+{
+ "id": "pantyhose",
+ "series": "Busier Stories · 02",
+ "title": "The bathroom pitch",
+ "voice": "bm_george:0.55+bm_lewis:0.3+bm_fable:0.15",
+ "lang": "en-gb",
+ "speed": 0.97,
  "hook": "The pitch that happened in a bathroom",
- "sources": ["https://www.cnbc.com/2020/10/21/spanx-ceo-sara-blakely-on-fear-and-success.html",
-             "https://gsb.stanford.edu/insights/sara-blakely-start-small-think-big-scale-fast",
-             "https://fortune.com/article/spanx-founder-sara-blakely-billion-dollar-idea-started-with-5000-in-savings/"],
+ "sources": [
+  "https://www.cnbc.com/2020/10/21/spanx-ceo-sara-blakely-on-fear-and-success.html",
+  "https://gsb.stanford.edu/insights/sara-blakely-start-small-think-big-scale-fast",
+  "https://fortune.com/article/spanx-founder-sara-blakely-billion-dollar-idea-started-with-5000-in-savings/"
+ ],
  "beats": [
-  {"say": "Her biggest sale happened in a bathroom.", "v": {"k": "title", "t": "The bathroom pitch"}},
-  {"say": "Sara Blakely spent seven years selling fax machines, door to door.", "v": {"k": "fax", "sub": "seven years, door to door"}},
-  {"say": "In {1998|nineteen ninety eight}, she had an idea, and {$5,000|five thousand dollars} in savings.", "v": {"k": "count", "n": 5000, "pre": "$", "sub": "her savings, 1998"}},
-  {"say": "She cut the feet off a pair of control top pantyhose. That was the prototype.", "v": {"k": "scissors", "sub": "the first prototype"}},
-  {"say": "Lawyers cost money. So she wrote her own patent.", "v": {"k": "patent"}},
-  {"say": "Then she landed a meeting with a buyer from Neiman Marcus. // And asked her to step into the restroom.", "v": {"k": "door"}},
-  {"say": "Before. // After. // Right there.", "v": {"k": "split", "a": "Before", "b": "After"}},
-  {"say": "Spanx went into the store. In {2000|two thousand}, Oprah put it on her list of favourite things.", "v": {"k": "year", "n": "2000", "sub": "on Oprah's favourite things"}},
-  {"say": "And in {2012|twenty twelve}, Forbes named her the world's youngest self made billionaire.", "v": {"k": "year", "n": "2012", "sub": "youngest self-made billionaire"}},
-  {"say": "No big budget. No permission. Just one person who saw it work.", "v": {"k": "lesson", "t": "One person who saw it work."}},
-  {"say": "So, who needs to see yours?", "v": {"k": "end", "t": "Who needs to see yours?"}}
- ]}
+  {
+   "say": "Her biggest sale happened in a bathroom.",
+   "v": {
+    "k": "title",
+    "t": "The bathroom pitch"
+   }
+  },
+  {
+   "say": "Sara Blakely spent seven years selling fax machines, door to door.",
+   "v": {
+    "k": "fax",
+    "sub": "seven years, door to door"
+   }
+  },
+  {
+   "say": "In {1998|nineteen ninety eight}, she had an idea, and {$5,000|five thousand dollars} in savings.",
+   "v": {
+    "k": "count",
+    "n": 5000,
+    "pre": "$",
+    "sub": "her savings, 1998"
+   }
+  },
+  {
+   "say": "She cut the feet off a pair of control top pantyhose. That was the prototype.",
+   "v": {
+    "k": "scissors",
+    "sub": "the first prototype"
+   }
+  },
+  {
+   "say": "Then she landed a meeting with a buyer from Neiman Marcus. And asked her to step into the restroom. Before. After. Right there.",
+   "v": {
+    "k": "door"
+   }
+  },
+  {
+   "say": "Spanx went into the store. And in {2012|twenty twelve}, Forbes named her the world's youngest self made billionaire.",
+   "v": {
+    "k": "year",
+    "n": "2012",
+    "sub": "youngest self-made billionaire"
+   }
+  },
+  {
+   "say": "No big budget. No permission. Just one person who saw it work.",
+   "v": {
+    "k": "lesson",
+    "t": "One person who saw it work."
+   }
+  },
+  {
+   "say": "So, who needs to see yours? First, they have to find you. Busier is one system that gets you found, answers every customer and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "end",
+    "t": "Who needs to see yours?"
+   }
+  }
+ ]
+}

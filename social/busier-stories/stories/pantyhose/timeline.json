@@ -1,731 +1,761 @@
 {
- "duration": 56.717,
+ "duration": 59.987,
  "words": [
   {
    "w": "Her",
-   "start": 0.15,
-   "end": 0.45,
+   "start": 0.25,
+   "end": 0.504,
    "beat": 0
   },
   {
    "w": "biggest",
-   "start": 0.47,
-   "end": 0.85,
+   "start": 0.504,
+   "end": 0.962,
    "beat": 0
   },
   {
    "w": "sale",
-   "start": 0.87,
-   "end": 1.33,
+   "start": 0.962,
+   "end": 1.267,
    "beat": 0
   },
   {
    "w": "happened",
-   "start": 1.35,
-   "end": 1.73,
+   "start": 1.267,
+   "end": 1.776,
    "beat": 0
   },
   {
    "w": "in",
-   "start": 1.75,
-   "end": 1.89,
+   "start": 1.776,
+   "end": 1.979,
    "beat": 0
   },
   {
    "w": "a",
-   "start": 1.91,
-   "end": 2.05,
+   "start": 1.979,
+   "end": 2.132,
    "beat": 0
   },
   {
    "w": "bathroom.",
-   "start": 2.07,
-   "end": 2.961,
+   "start": 2.132,
+   "end": 2.641,
    "beat": 0
   },
   {
    "w": "Sara",
    "start": 2.981,
-   "end": 3.341,
+   "end": 3.334,
    "beat": 1
   },
   {
    "w": "Blakely",
-   "start": 3.361,
-   "end": 3.901,
+   "start": 3.334,
+   "end": 3.864,
    "beat": 1
   },
   {
    "w": "spent",
-   "start": 3.921,
-   "end": 4.221,
+   "start": 3.864,
+   "end": 4.276,
    "beat": 1
   },
   {
    "w": "seven",
-   "start": 4.241,
-   "end": 4.701,
+   "start": 4.276,
+   "end": 4.688,
    "beat": 1
   },
   {
    "w": "years",
-   "start": 4.721,
-   "end": 5.021,
+   "start": 4.688,
+   "end": 5.101,
    "beat": 1
   },
   {
    "w": "selling",
-   "start": 5.041,
-   "end": 5.501,
+   "start": 5.101,
+   "end": 5.631,
    "beat": 1
   },
   {
    "w": "fax",
-   "start": 5.521,
-   "end": 5.901,
+   "start": 5.631,
+   "end": 5.925,
    "beat": 1
   },
   {
    "w": "machines,",
-   "start": 5.921,
-   "end": 6.701,
+   "start": 5.925,
+   "end": 6.514,
    "beat": 1
   },
   {
    "w": "door",
-   "start": 6.721,
-   "end": 7.021,
+   "start": 6.674,
+   "end": 7.075,
    "beat": 1
   },
   {
    "w": "to",
-   "start": 7.041,
-   "end": 7.261,
+   "start": 7.075,
+   "end": 7.342,
    "beat": 1
   },
   {
    "w": "door.",
-   "start": 7.281,
-   "end": 7.963,
+   "start": 7.342,
+   "end": 7.743,
    "beat": 1
   },
   {
    "w": "In",
-   "start": 7.983,
-   "end": 8.443,
+   "start": 8.083,
+   "end": 8.317,
    "beat": 2
   },
   {
    "w": "1998,",
-   "start": 8.463,
-   "end": 9.643,
+   "start": 8.317,
+   "end": 9.549,
    "beat": 2
   },
   {
    "w": "she",
-   "start": 9.663,
-   "end": 9.883,
+   "start": 9.709,
+   "end": 10.018,
    "beat": 2
   },
   {
    "w": "had",
-   "start": 9.903,
-   "end": 10.123,
+   "start": 10.018,
+   "end": 10.327,
    "beat": 2
   },
   {
    "w": "an",
-   "start": 10.143,
-   "end": 10.363,
+   "start": 10.327,
+   "end": 10.574,
    "beat": 2
   },
   {
    "w": "idea,",
-   "start": 10.383,
-   "end": 10.923,
+   "start": 10.574,
+   "end": 10.945,
    "beat": 2
   },
   {
    "w": "and",
-   "start": 10.943,
-   "end": 11.403,
+   "start": 11.105,
+   "end": 11.413,
    "beat": 2
   },
   {
    "w": "$5,000",
-   "start": 11.423,
-   "end": 12.603,
+   "start": 11.413,
+   "end": 12.705,
    "beat": 2
   },
   {
    "w": "in",
-   "start": 12.623,
-   "end": 12.843,
+   "start": 12.705,
+   "end": 12.951,
    "beat": 2
   },
   {
    "w": "savings.",
-   "start": 12.863,
-   "end": 13.725,
+   "start": 12.951,
+   "end": 13.505,
    "beat": 2
   },
   {
    "w": "She",
-   "start": 13.745,
-   "end": 14.045,
+   "start": 13.845,
+   "end": 14.114,
    "beat": 3
   },
   {
    "w": "cut",
-   "start": 14.065,
-   "end": 14.285,
+   "start": 14.114,
+   "end": 14.383,
    "beat": 3
   },
   {
    "w": "the",
-   "start": 14.305,
-   "end": 14.445,
+   "start": 14.383,
+   "end": 14.652,
    "beat": 3
   },
   {
    "w": "feet",
-   "start": 14.465,
-   "end": 14.925,
+   "start": 14.652,
+   "end": 14.976,
    "beat": 3
   },
   {
    "w": "off",
-   "start": 14.945,
-   "end": 15.165,
+   "start": 14.976,
+   "end": 15.245,
    "beat": 3
   },
   {
    "w": "a",
-   "start": 15.185,
-   "end": 15.325,
+   "start": 15.245,
+   "end": 15.406,
    "beat": 3
   },
   {
    "w": "pair",
-   "start": 15.345,
-   "end": 15.485,
+   "start": 15.406,
+   "end": 15.729,
    "beat": 3
   },
   {
    "w": "of",
-   "start": 15.505,
-   "end": 15.645,
+   "start": 15.729,
+   "end": 15.945,
    "beat": 3
   },
   {
    "w": "control",
-   "start": 15.665,
-   "end": 16.285,
+   "start": 15.945,
+   "end": 16.429,
    "beat": 3
   },
   {
    "w": "top",
-   "start": 16.305,
-   "end": 16.525,
+   "start": 16.429,
+   "end": 16.699,
    "beat": 3
   },
   {
    "w": "pantyhose.",
-   "start": 16.545,
-   "end": 17.645,
+   "start": 16.699,
+   "end": 17.291,
    "beat": 3
   },
   {
    "w": "That",
-   "start": 17.665,
-   "end": 17.885,
+   "start": 17.631,
+   "end": 17.981,
    "beat": 3
   },
   {
    "w": "was",
-   "start": 17.905,
-   "end": 18.125,
+   "start": 17.981,
+   "end": 18.273,
    "beat": 3
   },
   {
    "w": "the",
-   "start": 18.145,
-   "end": 18.285,
+   "start": 18.273,
+   "end": 18.565,
    "beat": 3
   },
   {
    "w": "prototype.",
-   "start": 18.305,
-   "end": 19.427,
+   "start": 18.565,
+   "end": 19.207,
    "beat": 3
   },
   {
-   "w": "Lawyers",
-   "start": 19.447,
-   "end": 20.147,
-   "beat": 4
-  },
-  {
-   "w": "cost",
-   "start": 20.167,
-   "end": 20.467,
-   "beat": 4
-  },
-  {
-   "w": "money.",
-   "start": 20.487,
-   "end": 21.187,
-   "beat": 4
-  },
-  {
-   "w": "So",
-   "start": 21.207,
-   "end": 21.427,
-   "beat": 4
-  },
-  {
-   "w": "she",
-   "start": 21.447,
-   "end": 21.587,
-   "beat": 4
-  },
-  {
-   "w": "wrote",
-   "start": 21.607,
-   "end": 22.067,
-   "beat": 4
-  },
-  {
-   "w": "her",
-   "start": 22.087,
-   "end": 22.307,
-   "beat": 4
-  },
-  {
-   "w": "own",
-   "start": 22.327,
-   "end": 22.547,
-   "beat": 4
-  },
-  {
-   "w": "patent.",
-   "start": 22.567,
-   "end": 23.404,
-   "beat": 4
-  },
-  {
    "w": "Then",
-   "start": 23.424,
-   "end": 23.724,
-   "beat": 5
+   "start": 19.547,
+   "end": 19.865,
+   "beat": 4
   },
   {
    "w": "she",
-   "start": 23.744,
-   "end": 23.884,
-   "beat": 5
+   "start": 19.865,
+   "end": 20.13,
+   "beat": 4
   },
   {
    "w": "landed",
-   "start": 23.904,
-   "end": 24.364,
-   "beat": 5
+   "start": 20.13,
+   "end": 20.554,
+   "beat": 4
   },
   {
    "w": "a",
-   "start": 24.384,
-   "end": 24.524,
-   "beat": 5
+   "start": 20.554,
+   "end": 20.712,
+   "beat": 4
   },
   {
    "w": "meeting",
-   "start": 24.544,
-   "end": 25.004,
-   "beat": 5
+   "start": 20.712,
+   "end": 21.189,
+   "beat": 4
   },
   {
    "w": "with",
-   "start": 25.024,
-   "end": 25.244,
-   "beat": 5
+   "start": 21.189,
+   "end": 21.507,
+   "beat": 4
   },
   {
    "w": "a",
-   "start": 25.264,
-   "end": 25.404,
-   "beat": 5
+   "start": 21.507,
+   "end": 21.666,
+   "beat": 4
   },
   {
    "w": "buyer",
-   "start": 25.424,
-   "end": 25.884,
-   "beat": 5
+   "start": 21.666,
+   "end": 22.037,
+   "beat": 4
   },
   {
    "w": "from",
-   "start": 25.904,
-   "end": 26.044,
-   "beat": 5
+   "start": 22.037,
+   "end": 22.354,
+   "beat": 4
   },
   {
    "w": "Neiman",
-   "start": 26.064,
-   "end": 26.604,
-   "beat": 5
+   "start": 22.354,
+   "end": 22.778,
+   "beat": 4
   },
   {
    "w": "Marcus.",
-   "start": 26.624,
-   "end": 27.404,
-   "beat": 5
+   "start": 22.778,
+   "end": 23.202,
+   "beat": 4
   },
   {
    "w": "And",
-   "start": 27.424,
-   "end": 27.724,
-   "beat": 5
+   "start": 23.542,
+   "end": 23.804,
+   "beat": 4
   },
   {
    "w": "asked",
-   "start": 27.744,
-   "end": 28.044,
-   "beat": 5
+   "start": 23.804,
+   "end": 24.171,
+   "beat": 4
   },
   {
    "w": "her",
-   "start": 28.064,
-   "end": 28.284,
-   "beat": 5
+   "start": 24.171,
+   "end": 24.434,
+   "beat": 4
   },
   {
    "w": "to",
-   "start": 28.304,
-   "end": 28.524,
-   "beat": 5
+   "start": 24.434,
+   "end": 24.644,
+   "beat": 4
   },
   {
    "w": "step",
-   "start": 28.544,
-   "end": 28.924,
-   "beat": 5
+   "start": 24.644,
+   "end": 24.958,
+   "beat": 4
   },
   {
    "w": "into",
-   "start": 28.944,
-   "end": 29.164,
-   "beat": 5
+   "start": 24.958,
+   "end": 25.273,
+   "beat": 4
   },
   {
    "w": "the",
-   "start": 29.184,
-   "end": 29.324,
-   "beat": 5
+   "start": 25.273,
+   "end": 25.535,
+   "beat": 4
   },
   {
    "w": "restroom.",
-   "start": 29.344,
-   "end": 30.544,
-   "beat": 5
+   "start": 25.535,
+   "end": 26.06,
+   "beat": 4
   },
   {
    "w": "Before.",
-   "start": 30.597,
-   "end": 31.537,
-   "beat": 6
+   "start": 26.4,
+   "end": 27.143,
+   "beat": 4
   },
   {
    "w": "After.",
-   "start": 31.557,
-   "end": 32.497,
-   "beat": 6
+   "start": 27.483,
+   "end": 28.188,
+   "beat": 4
   },
   {
    "w": "Right",
-   "start": 32.517,
-   "end": 32.897,
-   "beat": 6
+   "start": 28.528,
+   "end": 28.939,
+   "beat": 4
   },
   {
    "w": "there.",
-   "start": 32.917,
-   "end": 33.648,
-   "beat": 6
+   "start": 28.939,
+   "end": 29.351,
+   "beat": 4
   },
   {
    "w": "Spanx",
-   "start": 33.668,
-   "end": 34.348,
-   "beat": 7
+   "start": 29.691,
+   "end": 30.074,
+   "beat": 5
   },
   {
    "w": "went",
-   "start": 34.368,
-   "end": 34.588,
-   "beat": 7
+   "start": 30.074,
+   "end": 30.402,
+   "beat": 5
   },
   {
    "w": "into",
-   "start": 34.608,
-   "end": 34.748,
-   "beat": 7
+   "start": 30.402,
+   "end": 30.73,
+   "beat": 5
   },
   {
    "w": "the",
-   "start": 34.768,
-   "end": 34.988,
-   "beat": 7
+   "start": 30.73,
+   "end": 31.004,
+   "beat": 5
   },
   {
    "w": "store.",
-   "start": 35.008,
-   "end": 35.708,
-   "beat": 7
-  },
-  {
-   "w": "In",
-   "start": 35.728,
-   "end": 36.108,
-   "beat": 7
-  },
-  {
-   "w": "2000,",
-   "start": 36.128,
-   "end": 37.03,
-   "beat": 7
-  },
-  {
-   "w": "Oprah",
-   "start": 37.05,
-   "end": 37.468,
-   "beat": 7
-  },
-  {
-   "w": "put",
-   "start": 37.488,
-   "end": 37.628,
-   "beat": 7
-  },
-  {
-   "w": "it",
-   "start": 37.648,
-   "end": 37.788,
-   "beat": 7
-  },
-  {
-   "w": "on",
-   "start": 37.808,
-   "end": 37.948,
-   "beat": 7
-  },
-  {
-   "w": "her",
-   "start": 37.968,
-   "end": 38.108,
-   "beat": 7
-  },
-  {
-   "w": "list",
-   "start": 38.128,
-   "end": 38.428,
-   "beat": 7
-  },
-  {
-   "w": "of",
-   "start": 38.448,
-   "end": 38.726,
-   "beat": 7
-  },
-  {
-   "w": "favourite",
-   "start": 38.746,
-   "end": 39.228,
-   "beat": 7
-  },
-  {
-   "w": "things.",
-   "start": 39.248,
-   "end": 39.887,
-   "beat": 7
+   "start": 31.004,
+   "end": 31.387,
+   "beat": 5
   },
   {
    "w": "And",
-   "start": 39.907,
-   "end": 40.207,
-   "beat": 8
+   "start": 31.727,
+   "end": 32.043,
+   "beat": 5
   },
   {
    "w": "in",
-   "start": 40.227,
-   "end": 40.607,
-   "beat": 8
+   "start": 32.043,
+   "end": 32.296,
+   "beat": 5
   },
   {
    "w": "2012,",
-   "start": 40.627,
-   "end": 41.487,
-   "beat": 8
+   "start": 32.296,
+   "end": 33.181,
+   "beat": 5
   },
   {
    "w": "Forbes",
-   "start": 41.507,
-   "end": 42.127,
-   "beat": 8
+   "start": 33.341,
+   "end": 33.785,
+   "beat": 5
   },
   {
    "w": "named",
-   "start": 42.147,
-   "end": 42.447,
-   "beat": 8
+   "start": 33.785,
+   "end": 34.174,
+   "beat": 5
   },
   {
    "w": "her",
-   "start": 42.467,
-   "end": 42.767,
-   "beat": 8
+   "start": 34.174,
+   "end": 34.451,
+   "beat": 5
   },
   {
    "w": "the",
-   "start": 42.787,
-   "end": 43.007,
-   "beat": 8
+   "start": 34.451,
+   "end": 34.729,
+   "beat": 5
   },
   {
    "w": "world's",
-   "start": 43.027,
-   "end": 43.407,
-   "beat": 8
+   "start": 34.729,
+   "end": 35.173,
+   "beat": 5
   },
   {
    "w": "youngest",
-   "start": 43.427,
-   "end": 43.988,
-   "beat": 8
+   "start": 35.173,
+   "end": 35.728,
+   "beat": 5
   },
   {
    "w": "self",
-   "start": 44.008,
-   "end": 44.321,
-   "beat": 8
+   "start": 35.728,
+   "end": 36.061,
+   "beat": 5
   },
   {
    "w": "made",
-   "start": 44.341,
-   "end": 44.687,
-   "beat": 8
+   "start": 36.061,
+   "end": 36.394,
+   "beat": 5
   },
   {
    "w": "billionaire.",
-   "start": 44.707,
-   "end": 45.616,
-   "beat": 8
+   "start": 36.394,
+   "end": 37.115,
+   "beat": 5
   },
   {
    "w": "No",
-   "start": 45.636,
-   "end": 46.176,
-   "beat": 9
+   "start": 37.455,
+   "end": 37.772,
+   "beat": 6
   },
   {
    "w": "big",
-   "start": 46.196,
-   "end": 46.416,
-   "beat": 9
+   "start": 37.772,
+   "end": 38.167,
+   "beat": 6
   },
   {
    "w": "budget.",
-   "start": 46.436,
-   "end": 47.456,
-   "beat": 9
+   "start": 38.167,
+   "end": 38.8,
+   "beat": 6
   },
   {
    "w": "No",
-   "start": 47.476,
-   "end": 47.696,
-   "beat": 9
+   "start": 39.14,
+   "end": 39.409,
+   "beat": 6
   },
   {
    "w": "permission.",
-   "start": 47.716,
-   "end": 48.816,
-   "beat": 9
+   "start": 39.409,
+   "end": 40.217,
+   "beat": 6
   },
   {
    "w": "Just",
-   "start": 48.836,
-   "end": 49.216,
-   "beat": 9
+   "start": 40.557,
+   "end": 40.899,
+   "beat": 6
   },
   {
    "w": "one",
-   "start": 49.236,
-   "end": 49.536,
-   "beat": 9
+   "start": 40.899,
+   "end": 41.184,
+   "beat": 6
   },
   {
    "w": "person",
-   "start": 49.556,
-   "end": 50.016,
-   "beat": 9
+   "start": 41.184,
+   "end": 41.639,
+   "beat": 6
   },
   {
    "w": "who",
-   "start": 50.036,
-   "end": 50.176,
-   "beat": 9
+   "start": 41.639,
+   "end": 41.924,
+   "beat": 6
   },
   {
    "w": "saw",
-   "start": 50.196,
-   "end": 50.496,
-   "beat": 9
+   "start": 41.924,
+   "end": 42.209,
+   "beat": 6
   },
   {
    "w": "it",
-   "start": 50.516,
-   "end": 50.736,
-   "beat": 9
+   "start": 42.209,
+   "end": 42.437,
+   "beat": 6
   },
   {
    "w": "work.",
-   "start": 50.756,
-   "end": 51.279,
-   "beat": 9
+   "start": 42.437,
+   "end": 42.779,
+   "beat": 6
   },
   {
    "w": "So,",
-   "start": 51.299,
-   "end": 51.999,
-   "beat": 10
+   "start": 43.119,
+   "end": 43.678,
+   "beat": 7
   },
   {
    "w": "who",
-   "start": 52.019,
-   "end": 52.239,
-   "beat": 10
+   "start": 43.838,
+   "end": 44.091,
+   "beat": 7
   },
   {
    "w": "needs",
-   "start": 52.259,
-   "end": 52.559,
-   "beat": 10
+   "start": 44.091,
+   "end": 44.446,
+   "beat": 7
   },
   {
    "w": "to",
-   "start": 52.579,
-   "end": 52.799,
-   "beat": 10
+   "start": 44.446,
+   "end": 44.649,
+   "beat": 7
   },
   {
    "w": "see",
-   "start": 52.819,
-   "end": 53.039,
-   "beat": 10
+   "start": 44.649,
+   "end": 44.902,
+   "beat": 7
   },
   {
    "w": "yours?",
-   "start": 53.059,
-   "end": 53.517,
-   "beat": 10
+   "start": 44.902,
+   "end": 45.257,
+   "beat": 7
+  },
+  {
+   "w": "First,",
+   "start": 45.637,
+   "end": 46.312,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 46.472,
+   "end": 46.757,
+   "beat": 7
+  },
+  {
+   "w": "have",
+   "start": 46.757,
+   "end": 47.042,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 47.042,
+   "end": 47.232,
+   "beat": 7
+  },
+  {
+   "w": "find",
+   "start": 47.232,
+   "end": 47.518,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 47.518,
+   "end": 47.755,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 48.095,
+   "end": 48.535,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 48.535,
+   "end": 48.755,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 48.755,
+   "end": 49.03,
+   "beat": 7
+  },
+  {
+   "w": "system",
+   "start": 49.03,
+   "end": 49.47,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 49.47,
+   "end": 49.8,
+   "beat": 7
+  },
+  {
+   "w": "gets",
+   "start": 49.8,
+   "end": 50.129,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 50.129,
+   "end": 50.404,
+   "beat": 7
+  },
+  {
+   "w": "found,",
+   "start": 50.404,
+   "end": 50.789,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 50.949,
+   "end": 51.477,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 51.477,
+   "end": 51.888,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 51.888,
+   "end": 52.475,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 52.475,
+   "end": 52.768,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 52.768,
+   "end": 53.179,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 53.179,
+   "end": 53.473,
+   "beat": 7
+  },
+  {
+   "w": "job,",
+   "start": 53.473,
+   "end": 53.766,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 53.926,
+   "end": 54.252,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 54.252,
+   "end": 54.578,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 54.578,
+   "end": 55.033,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 55.373,
+   "end": 56.847,
+   "beat": 7
   }
  ],
  "beats": [
@@ -776,71 +806,40 @@
    "start": 19.547,
    "word0": 43,
    "v": {
-    "k": "patent"
+    "k": "door"
    },
-   "end": 23.524
+   "end": 29.691
   },
   {
    "i": 5,
-   "start": 23.524,
-   "word0": 52,
-   "v": {
-    "k": "door"
-   },
-   "end": 30.377
-  },
-  {
-   "i": 6,
-   "start": 30.377,
-   "word0": 71,
-   "v": {
-    "k": "split",
-    "a": "Before",
-    "b": "After"
-   },
-   "end": 33.668
-  },
-  {
-   "i": 7,
-   "start": 33.668,
-   "word0": 75,
-   "v": {
-    "k": "year",
-    "n": "2000",
-    "sub": "on Oprah's favourite things"
-   },
-   "end": 40.007
-  },
-  {
-   "i": 8,
-   "start": 40.007,
-   "word0": 91,
+   "start": 29.691,
+   "word0": 66,
    "v": {
     "k": "year",
     "n": "2012",
     "sub": "youngest self-made billionaire"
    },
-   "end": 45.736
+   "end": 37.455
   },
   {
-   "i": 9,
-   "start": 45.736,
-   "word0": 103,
+   "i": 6,
+   "start": 37.455,
+   "word0": 83,
    "v": {
     "k": "lesson",
     "t": "One person who saw it work."
    },
-   "end": 51.399
+   "end": 43.119
   },
   {
-   "i": 10,
-   "start": 51.399,
-   "word0": 115,
+   "i": 7,
+   "start": 43.119,
+   "word0": 95,
    "v": {
     "k": "end",
     "t": "Who needs to see yours?"
    },
-   "end": 53.917
+   "end": 57.187
   }
  ],
  "hook": "The pitch that happened in a bathroom",

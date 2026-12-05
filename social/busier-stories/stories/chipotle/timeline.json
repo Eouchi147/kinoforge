@@ -1,0 +1,889 @@
+{
+ "duration": 46.797,
+ "words": [
+  {
+   "w": "A",
+   "start": 0.15,
+   "end": 0.29,
+   "beat": 0
+  },
+  {
+   "w": "burrito",
+   "start": 0.31,
+   "end": 1.09,
+   "beat": 0
+  },
+  {
+   "w": "shop",
+   "start": 1.11,
+   "end": 1.41,
+   "beat": 0
+  },
+  {
+   "w": "that",
+   "start": 1.43,
+   "end": 1.65,
+   "beat": 0
+  },
+  {
+   "w": "needed",
+   "start": 1.67,
+   "end": 1.97,
+   "beat": 0
+  },
+  {
+   "w": "about",
+   "start": 1.99,
+   "end": 2.13,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.15,
+   "end": 2.29,
+   "beat": 0
+  },
+  {
+   "w": "hundred",
+   "start": 2.31,
+   "end": 2.69,
+   "beat": 0
+  },
+  {
+   "w": "sales",
+   "start": 2.71,
+   "end": 3.41,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 3.43,
+   "end": 3.57,
+   "beat": 0
+  },
+  {
+   "w": "day",
+   "start": 3.59,
+   "end": 3.81,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 3.83,
+   "end": 4.05,
+   "beat": 0
+  },
+  {
+   "w": "break",
+   "start": 4.07,
+   "end": 4.69,
+   "beat": 0
+  },
+  {
+   "w": "even",
+   "start": 4.71,
+   "end": 4.93,
+   "beat": 0
+  },
+  {
+   "w": "ended",
+   "start": 4.95,
+   "end": 5.25,
+   "beat": 0
+  },
+  {
+   "w": "up",
+   "start": 5.27,
+   "end": 5.41,
+   "beat": 0
+  },
+  {
+   "w": "selling",
+   "start": 5.43,
+   "end": 5.81,
+   "beat": 0
+  },
+  {
+   "w": "about",
+   "start": 5.83,
+   "end": 6.05,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 6.07,
+   "end": 6.21,
+   "beat": 0
+  },
+  {
+   "w": "thousand.",
+   "start": 6.23,
+   "end": 6.99,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 7.01,
+   "end": 7.39,
+   "beat": 1
+  },
+  {
+   "w": "1993,",
+   "start": 7.41,
+   "end": 8.35,
+   "beat": 1
+  },
+  {
+   "w": "chef",
+   "start": 8.37,
+   "end": 8.75,
+   "beat": 1
+  },
+  {
+   "w": "Steve",
+   "start": 8.77,
+   "end": 9.07,
+   "beat": 1
+  },
+  {
+   "w": "Ells",
+   "start": 9.09,
+   "end": 9.47,
+   "beat": 1
+  },
+  {
+   "w": "opened",
+   "start": 9.49,
+   "end": 9.71,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.73,
+   "end": 9.85,
+   "beat": 1
+  },
+  {
+   "w": "first",
+   "start": 9.81,
+   "end": 10.03,
+   "beat": 1
+  },
+  {
+   "w": "Chipotle",
+   "start": 10.05,
+   "end": 10.99,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 11.01,
+   "end": 11.15,
+   "beat": 1
+  },
+  {
+   "w": "Denver,",
+   "start": 11.17,
+   "end": 11.71,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 11.73,
+   "end": 11.87,
+   "beat": 1
+  },
+  {
+   "w": "an",
+   "start": 11.89,
+   "end": 12.03,
+   "beat": 1
+  },
+  {
+   "w": "old",
+   "start": 12.05,
+   "end": 12.27,
+   "beat": 1
+  },
+  {
+   "w": "ice",
+   "start": 12.29,
+   "end": 12.51,
+   "beat": 1
+  },
+  {
+   "w": "cream",
+   "start": 12.53,
+   "end": 12.83,
+   "beat": 1
+  },
+  {
+   "w": "shop.",
+   "start": 12.85,
+   "end": 13.43,
+   "beat": 1
+  },
+  {
+   "w": "His",
+   "start": 13.45,
+   "end": 13.75,
+   "beat": 2
+  },
+  {
+   "w": "father",
+   "start": 13.77,
+   "end": 13.99,
+   "beat": 2
+  },
+  {
+   "w": "helped",
+   "start": 14.01,
+   "end": 14.31,
+   "beat": 2
+  },
+  {
+   "w": "pay",
+   "start": 14.33,
+   "end": 14.55,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 14.57,
+   "end": 14.71,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 14.73,
+   "end": 15.19,
+   "beat": 2
+  },
+  {
+   "w": "On",
+   "start": 15.21,
+   "end": 15.43,
+   "beat": 2
+  },
+  {
+   "w": "day",
+   "start": 15.45,
+   "end": 15.67,
+   "beat": 2
+  },
+  {
+   "w": "one,",
+   "start": 15.69,
+   "end": 16.07,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 16.09,
+   "end": 16.23,
+   "beat": 2
+  },
+  {
+   "w": "took",
+   "start": 16.25,
+   "end": 16.39,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 16.41,
+   "end": 16.55,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 16.57,
+   "end": 16.69,
+   "beat": 2
+  },
+  {
+   "w": "few",
+   "start": 16.65,
+   "end": 16.87,
+   "beat": 2
+  },
+  {
+   "w": "hundred",
+   "start": 16.89,
+   "end": 17.19,
+   "beat": 2
+  },
+  {
+   "w": "dollars.",
+   "start": 17.21,
+   "end": 17.886,
+   "beat": 2
+  },
+  {
+   "w": "That",
+   "start": 17.906,
+   "end": 18.206,
+   "beat": 3
+  },
+  {
+   "w": "October,",
+   "start": 18.226,
+   "end": 18.846,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 18.866,
+   "end": 19.006,
+   "beat": 3
+  },
+  {
+   "w": "Rocky",
+   "start": 19.026,
+   "end": 19.406,
+   "beat": 3
+  },
+  {
+   "w": "Mountain",
+   "start": 19.426,
+   "end": 19.806,
+   "beat": 3
+  },
+  {
+   "w": "News",
+   "start": 19.826,
+   "end": 20.126,
+   "beat": 3
+  },
+  {
+   "w": "gave",
+   "start": 20.146,
+   "end": 20.286,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 20.306,
+   "end": 20.426,
+   "beat": 3
+  },
+  {
+   "w": "an",
+   "start": 20.386,
+   "end": 20.526,
+   "beat": 3
+  },
+  {
+   "w": "A.",
+   "start": 20.546,
+   "end": 21.05,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 21.07,
+   "end": 21.29,
+   "beat": 4
+  },
+  {
+   "w": "long",
+   "start": 21.31,
+   "end": 21.53,
+   "beat": 4
+  },
+  {
+   "w": "line",
+   "start": 21.55,
+   "end": 21.93,
+   "beat": 4
+  },
+  {
+   "w": "ran",
+   "start": 21.95,
+   "end": 22.17,
+   "beat": 4
+  },
+  {
+   "w": "out",
+   "start": 22.19,
+   "end": 22.33,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.35,
+   "end": 22.49,
+   "beat": 4
+  },
+  {
+   "w": "door",
+   "start": 22.51,
+   "end": 22.73,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 22.75,
+   "end": 22.89,
+   "beat": 4
+  },
+  {
+   "w": "down",
+   "start": 22.91,
+   "end": 23.13,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.15,
+   "end": 23.27,
+   "beat": 4
+  },
+  {
+   "w": "block.",
+   "start": 23.23,
+   "end": 23.867,
+   "beat": 4
+  },
+  {
+   "w": "Soon",
+   "start": 23.887,
+   "end": 24.267,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 24.287,
+   "end": 24.407,
+   "beat": 5
+  },
+  {
+   "w": "was",
+   "start": 24.367,
+   "end": 24.507,
+   "beat": 5
+  },
+  {
+   "w": "selling",
+   "start": 24.527,
+   "end": 24.987,
+   "beat": 5
+  },
+  {
+   "w": "about",
+   "start": 25.007,
+   "end": 25.227,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 25.247,
+   "end": 25.387,
+   "beat": 5
+  },
+  {
+   "w": "thousand",
+   "start": 25.407,
+   "end": 25.787,
+   "beat": 5
+  },
+  {
+   "w": "burritos",
+   "start": 25.807,
+   "end": 26.587,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 26.607,
+   "end": 26.727,
+   "beat": 5
+  },
+  {
+   "w": "day,",
+   "start": 26.687,
+   "end": 26.907,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 26.927,
+   "end": 27.067,
+   "beat": 5
+  },
+  {
+   "w": "at",
+   "start": 27.087,
+   "end": 27.227,
+   "beat": 5
+  },
+  {
+   "w": "times",
+   "start": 27.247,
+   "end": 27.547,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 27.567,
+   "end": 27.707,
+   "beat": 5
+  },
+  {
+   "w": "ran",
+   "start": 27.727,
+   "end": 28.027,
+   "beat": 5
+  },
+  {
+   "w": "out",
+   "start": 28.047,
+   "end": 28.187,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 28.207,
+   "end": 28.327,
+   "beat": 5
+  },
+  {
+   "w": "food.",
+   "start": 28.287,
+   "end": 28.867,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 28.887,
+   "end": 29.107,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 29.127,
+   "end": 29.747,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 29.767,
+   "end": 30.387,
+   "beat": 6
+  },
+  {
+   "w": "can",
+   "start": 30.407,
+   "end": 30.627,
+   "beat": 6
+  },
+  {
+   "w": "arrive",
+   "start": 30.647,
+   "end": 31.027,
+   "beat": 6
+  },
+  {
+   "w": "faster",
+   "start": 31.047,
+   "end": 31.347,
+   "beat": 6
+  },
+  {
+   "w": "than",
+   "start": 31.367,
+   "end": 31.507,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 31.527,
+   "end": 31.667,
+   "beat": 6
+  },
+  {
+   "w": "planned.",
+   "start": 31.687,
+   "end": 32.307,
+   "beat": 6
+  },
+  {
+   "w": "Be",
+   "start": 32.327,
+   "end": 32.467,
+   "beat": 6
+  },
+  {
+   "w": "ready",
+   "start": 32.487,
+   "end": 32.787,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 32.807,
+   "end": 33.056,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 33.076,
+   "end": 33.363,
+   "beat": 6
+  },
+  {
+   "w": "one.",
+   "start": 33.383,
+   "end": 33.823,
+   "beat": 6
+  },
+  {
+   "w": "When",
+   "start": 33.843,
+   "end": 34.063,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 34.083,
+   "end": 34.223,
+   "beat": 7
+  },
+  {
+   "w": "rush",
+   "start": 34.243,
+   "end": 34.543,
+   "beat": 7
+  },
+  {
+   "w": "comes,",
+   "start": 34.563,
+   "end": 35.023,
+   "beat": 7
+  },
+  {
+   "w": "who",
+   "start": 35.043,
+   "end": 35.183,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 35.203,
+   "end": 35.663,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 35.683,
+   "end": 35.823,
+   "beat": 7
+  },
+  {
+   "w": "phone?",
+   "start": 35.843,
+   "end": 36.383,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 36.403,
+   "end": 37.103,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 37.123,
+   "end": 37.263,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 37.283,
+   "end": 37.503,
+   "beat": 7
+  },
+  {
+   "w": "system",
+   "start": 37.523,
+   "end": 37.823,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 37.843,
+   "end": 37.983,
+   "beat": 7
+  },
+  {
+   "w": "gets",
+   "start": 38.003,
+   "end": 38.223,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 38.243,
+   "end": 38.383,
+   "beat": 7
+  },
+  {
+   "w": "found,",
+   "start": 38.403,
+   "end": 38.943,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 38.963,
+   "end": 39.423,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 39.443,
+   "end": 39.663,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 39.683,
+   "end": 40.303,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 40.323,
+   "end": 40.463,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 40.483,
+   "end": 40.783,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 40.803,
+   "end": 40.943,
+   "beat": 7
+  },
+  {
+   "w": "job,",
+   "start": 40.963,
+   "end": 41.423,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 41.443,
+   "end": 41.663,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 41.683,
+   "end": 41.823,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 41.843,
+   "end": 42.383,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 42.403,
+   "end": 43.603,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 7.11
+  },
+  {
+   "i": 1,
+   "start": 7.11,
+   "word0": 20,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 13.55
+  },
+  {
+   "i": 2,
+   "start": 13.55,
+   "word0": 37,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 18.006
+  },
+  {
+   "i": 3,
+   "start": 18.006,
+   "word0": 53,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 21.17
+  },
+  {
+   "i": 4,
+   "start": 21.17,
+   "word0": 63,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 23.987
+  },
+  {
+   "i": 5,
+   "start": 23.987,
+   "word0": 74,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 28.987
+  },
+  {
+   "i": 6,
+   "start": 28.987,
+   "word0": 92,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 33.943
+  },
+  {
+   "i": 7,
+   "start": 33.943,
+   "word0": 106,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 43.997
+  }
+ ],
+ "hook": "",
+ "series": "",
+ "title": "A line out the door",
+ "end": {}
+}
