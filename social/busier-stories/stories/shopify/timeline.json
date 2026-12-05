@@ -1,0 +1,781 @@
+{
+ "duration": 45.444,
+ "words": [
+  {
+   "w": "He",
+   "start": 0.15,
+   "end": 0.37,
+   "beat": 0
+  },
+  {
+   "w": "just",
+   "start": 0.39,
+   "end": 0.53,
+   "beat": 0
+  },
+  {
+   "w": "wanted",
+   "start": 0.55,
+   "end": 0.77,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 0.79,
+   "end": 0.91,
+   "beat": 0
+  },
+  {
+   "w": "sell",
+   "start": 0.87,
+   "end": 1.09,
+   "beat": 0
+  },
+  {
+   "w": "snowboards",
+   "start": 1.11,
+   "end": 1.97,
+   "beat": 0
+  },
+  {
+   "w": "online.",
+   "start": 1.99,
+   "end": 2.567,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 2.587,
+   "end": 3.047,
+   "beat": 1
+  },
+  {
+   "w": "2004,",
+   "start": 3.067,
+   "end": 3.927,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 3.947,
+   "end": 4.087,
+   "beat": 1
+  },
+  {
+   "w": "Ottawa,",
+   "start": 4.107,
+   "end": 4.815,
+   "beat": 1
+  },
+  {
+   "w": "Tobi L\u00fctke",
+   "start": 4.835,
+   "end": 5.927,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 5.947,
+   "end": 6.167,
+   "beat": 1
+  },
+  {
+   "w": "his",
+   "start": 6.187,
+   "end": 6.327,
+   "beat": 1
+  },
+  {
+   "w": "partner",
+   "start": 6.347,
+   "end": 6.646,
+   "beat": 1
+  },
+  {
+   "w": "Scott Lake",
+   "start": 6.666,
+   "end": 7.367,
+   "beat": 1
+  },
+  {
+   "w": "opened",
+   "start": 7.387,
+   "end": 7.687,
+   "beat": 1
+  },
+  {
+   "w": "Snowdevil,",
+   "start": 7.707,
+   "end": 8.647,
+   "beat": 1
+  },
+  {
+   "w": "an",
+   "start": 8.667,
+   "end": 8.787,
+   "beat": 1
+  },
+  {
+   "w": "online",
+   "start": 8.747,
+   "end": 9.127,
+   "beat": 1
+  },
+  {
+   "w": "snowboard",
+   "start": 9.147,
+   "end": 9.847,
+   "beat": 1
+  },
+  {
+   "w": "shop.",
+   "start": 9.867,
+   "end": 10.357,
+   "beat": 1
+  },
+  {
+   "w": "But",
+   "start": 10.377,
+   "end": 10.597,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 10.617,
+   "end": 10.737,
+   "beat": 2
+  },
+  {
+   "w": "store",
+   "start": 10.697,
+   "end": 10.997,
+   "beat": 2
+  },
+  {
+   "w": "software",
+   "start": 11.017,
+   "end": 11.477,
+   "beat": 2
+  },
+  {
+   "w": "out",
+   "start": 11.497,
+   "end": 11.797,
+   "beat": 2
+  },
+  {
+   "w": "there",
+   "start": 11.817,
+   "end": 11.957,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 11.977,
+   "end": 12.117,
+   "beat": 2
+  },
+  {
+   "w": "clunky",
+   "start": 12.137,
+   "end": 12.597,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 12.617,
+   "end": 12.757,
+   "beat": 2
+  },
+  {
+   "w": "expensive.",
+   "start": 12.777,
+   "end": 13.717,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 13.737,
+   "end": 13.945,
+   "beat": 2
+  },
+  {
+   "w": "Tobi",
+   "start": 13.965,
+   "end": 14.357,
+   "beat": 2
+  },
+  {
+   "w": "built",
+   "start": 14.377,
+   "end": 14.597,
+   "beat": 2
+  },
+  {
+   "w": "his",
+   "start": 14.617,
+   "end": 14.757,
+   "beat": 2
+  },
+  {
+   "w": "own.",
+   "start": 14.777,
+   "end": 15.289,
+   "beat": 2
+  },
+  {
+   "w": "Then",
+   "start": 15.309,
+   "end": 15.609,
+   "beat": 3
+  },
+  {
+   "w": "other",
+   "start": 15.629,
+   "end": 15.849,
+   "beat": 3
+  },
+  {
+   "w": "shop",
+   "start": 15.869,
+   "end": 16.249,
+   "beat": 3
+  },
+  {
+   "w": "owners",
+   "start": 16.269,
+   "end": 16.569,
+   "beat": 3
+  },
+  {
+   "w": "saw",
+   "start": 16.589,
+   "end": 16.809,
+   "beat": 3
+  },
+  {
+   "w": "it,",
+   "start": 16.829,
+   "end": 17.049,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 17.069,
+   "end": 17.209,
+   "beat": 3
+  },
+  {
+   "w": "asked",
+   "start": 17.229,
+   "end": 17.449,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 17.469,
+   "end": 17.609,
+   "beat": 3
+  },
+  {
+   "w": "use",
+   "start": 17.629,
+   "end": 17.769,
+   "beat": 3
+  },
+  {
+   "w": "it.",
+   "start": 17.789,
+   "end": 18.277,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 18.297,
+   "end": 18.437,
+   "beat": 4
+  },
+  {
+   "w": "snowboards",
+   "start": 18.457,
+   "end": 19.237,
+   "beat": 4
+  },
+  {
+   "w": "became",
+   "start": 19.257,
+   "end": 19.477,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 19.497,
+   "end": 19.637,
+   "beat": 4
+  },
+  {
+   "w": "side",
+   "start": 19.657,
+   "end": 19.957,
+   "beat": 4
+  },
+  {
+   "w": "story.",
+   "start": 19.977,
+   "end": 20.677,
+   "beat": 4
+  },
+  {
+   "w": "In",
+   "start": 20.697,
+   "end": 20.997,
+   "beat": 4
+  },
+  {
+   "w": "2006,",
+   "start": 21.017,
+   "end": 21.957,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 21.977,
+   "end": 22.117,
+   "beat": 4
+  },
+  {
+   "w": "software",
+   "start": 22.137,
+   "end": 22.677,
+   "beat": 4
+  },
+  {
+   "w": "launched",
+   "start": 22.697,
+   "end": 22.997,
+   "beat": 4
+  },
+  {
+   "w": "as",
+   "start": 23.017,
+   "end": 23.157,
+   "beat": 4
+  },
+  {
+   "w": "Shopify.",
+   "start": 23.177,
+   "end": 24.041,
+   "beat": 4
+  },
+  {
+   "w": "Ten",
+   "start": 24.061,
+   "end": 24.441,
+   "beat": 5
+  },
+  {
+   "w": "years",
+   "start": 24.461,
+   "end": 24.761,
+   "beat": 5
+  },
+  {
+   "w": "later,",
+   "start": 24.781,
+   "end": 25.241,
+   "beat": 5
+  },
+  {
+   "w": "about",
+   "start": 25.261,
+   "end": 25.542,
+   "beat": 5
+  },
+  {
+   "w": "four",
+   "start": 25.562,
+   "end": 25.797,
+   "beat": 5
+  },
+  {
+   "w": "hundred",
+   "start": 25.817,
+   "end": 26.178,
+   "beat": 5
+  },
+  {
+   "w": "thousand",
+   "start": 26.198,
+   "end": 26.601,
+   "beat": 5
+  },
+  {
+   "w": "merchants",
+   "start": 26.621,
+   "end": 27.081,
+   "beat": 5
+  },
+  {
+   "w": "were",
+   "start": 27.101,
+   "end": 27.321,
+   "beat": 5
+  },
+  {
+   "w": "using",
+   "start": 27.341,
+   "end": 27.561,
+   "beat": 5
+  },
+  {
+   "w": "it.",
+   "start": 27.581,
+   "end": 28.031,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 28.051,
+   "end": 28.271,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 28.291,
+   "end": 28.911,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 28.931,
+   "end": 29.071,
+   "beat": 6
+  },
+  {
+   "w": "best",
+   "start": 29.091,
+   "end": 29.391,
+   "beat": 6
+  },
+  {
+   "w": "tools",
+   "start": 29.411,
+   "end": 29.791,
+   "beat": 6
+  },
+  {
+   "w": "come",
+   "start": 29.811,
+   "end": 30.031,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 30.051,
+   "end": 30.191,
+   "beat": 6
+  },
+  {
+   "w": "owners",
+   "start": 30.211,
+   "end": 30.751,
+   "beat": 6
+  },
+  {
+   "w": "who",
+   "start": 30.771,
+   "end": 30.911,
+   "beat": 6
+  },
+  {
+   "w": "were",
+   "start": 30.931,
+   "end": 31.151,
+   "beat": 6
+  },
+  {
+   "w": "tired",
+   "start": 31.171,
+   "end": 31.471,
+   "beat": 6
+  },
+  {
+   "w": "of",
+   "start": 31.491,
+   "end": 31.611,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 31.571,
+   "end": 31.711,
+   "beat": 6
+  },
+  {
+   "w": "clunky",
+   "start": 31.731,
+   "end": 32.191,
+   "beat": 6
+  },
+  {
+   "w": "way.",
+   "start": 32.211,
+   "end": 32.644,
+   "beat": 6
+  },
+  {
+   "w": "You",
+   "start": 32.664,
+   "end": 32.964,
+   "beat": 7
+  },
+  {
+   "w": "shouldn't",
+   "start": 32.984,
+   "end": 33.284,
+   "beat": 7
+  },
+  {
+   "w": "have",
+   "start": 33.304,
+   "end": 33.444,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 33.464,
+   "end": 33.584,
+   "beat": 7
+  },
+  {
+   "w": "build",
+   "start": 33.544,
+   "end": 33.924,
+   "beat": 7
+  },
+  {
+   "w": "yours.",
+   "start": 33.944,
+   "end": 34.484,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 34.504,
+   "end": 35.204,
+   "beat": 7
+  },
+  {
+   "w": "gives",
+   "start": 35.224,
+   "end": 35.364,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 35.384,
+   "end": 35.524,
+   "beat": 7
+  },
+  {
+   "w": "business",
+   "start": 35.544,
+   "end": 35.924,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 35.944,
+   "end": 36.084,
+   "beat": 7
+  },
+  {
+   "w": "new",
+   "start": 36.104,
+   "end": 36.244,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 36.264,
+   "end": 36.804,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 36.824,
+   "end": 36.964,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 36.984,
+   "end": 37.124,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 37.144,
+   "end": 37.524,
+   "beat": 7
+  },
+  {
+   "w": "front",
+   "start": 37.544,
+   "end": 37.844,
+   "beat": 7
+  },
+  {
+   "w": "desk",
+   "start": 37.864,
+   "end": 38.244,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 38.264,
+   "end": 38.484,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 38.504,
+   "end": 38.884,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 38.904,
+   "end": 39.044,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 39.064,
+   "end": 39.444,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 39.464,
+   "end": 39.584,
+   "beat": 7
+  },
+  {
+   "w": "job,",
+   "start": 39.544,
+   "end": 40.084,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 40.104,
+   "end": 40.324,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 40.344,
+   "end": 40.484,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 40.504,
+   "end": 41.044,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 41.064,
+   "end": 42.264,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 2.687
+  },
+  {
+   "i": 1,
+   "start": 2.687,
+   "word0": 7,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 10.477
+  },
+  {
+   "i": 2,
+   "start": 10.477,
+   "word0": 22,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 15.409
+  },
+  {
+   "i": 3,
+   "start": 15.409,
+   "word0": 37,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 18.397
+  },
+  {
+   "i": 4,
+   "start": 18.397,
+   "word0": 48,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 24.161
+  },
+  {
+   "i": 5,
+   "start": 24.161,
+   "word0": 61,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 28.151
+  },
+  {
+   "i": 6,
+   "start": 28.151,
+   "word0": 72,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 32.764
+  },
+  {
+   "i": 7,
+   "start": 32.764,
+   "word0": 87,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 42.644
+  }
+ ],
+ "hook": "",
+ "series": "",
+ "title": "The snowboard shop",
+ "end": {}
+}

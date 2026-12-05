@@ -1,6 +1,6 @@
 """Finish a character scene: burn word-by-word captions (from timeline.json) and add the mix.
 The scene itself is rendered silent and without captions, in any technique (three.js, canvas, Blender).
-Usage: python3 finish.py <silent.mp4> <scene audio dir> <out.mp4> [--hi F2C14E] [--y 1410] [--size 78] [--font "Inter ExtraBold"] [--fps 30] [--crf 20]
+Usage: python3 finish.py <silent.mp4> <scene audio dir> <out.mp4> [--no-captions] [--hi F2C14E] [--y 1410] [--size 78] [--font "Inter ExtraBold"] [--fps 30] [--crf 20]
 Captions sit in a band around y 1330..1480 of a 1080x1920 frame: keep faces and hands out of it.
 """
 import json, os, subprocess, sys, tempfile
@@ -51,7 +51,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 with tempfile.TemporaryDirectory() as td:
     p = os.path.join(td, 'cap.ass'); open(p, 'w').write(ass)
     r = subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-i', src, '-i', os.path.join(d, 'mix.wav'),
-                        '-vf', f"scale=1080:1920:flags=lanczos,ass={p}", '-map', '0:v', '-map', '1:a',
+                        '-vf', "scale=1080:1920:flags=lanczos" + ('' if '--no-captions' in sys.argv else f",ass={p}"), '-map', '0:v', '-map', '1:a',
                         '-c:v', 'libx264', '-crf', CRF, '-preset', 'medium', '-pix_fmt', 'yuv420p', '-r', FPS,
                         '-c:a', 'aac', '-b:a', '160k', '-t', str(TL['duration']), '-movflags', '+faststart', out])
     sys.exit(r.returncode)

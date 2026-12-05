@@ -1,0 +1,823 @@
+{
+ "duration": 48.046,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.15,
+   "end": 0.45,
+   "beat": 0
+  },
+  {
+   "w": "email",
+   "start": 0.47,
+   "end": 0.85,
+   "beat": 0
+  },
+  {
+   "w": "tool",
+   "start": 0.87,
+   "end": 1.25,
+   "beat": 0
+  },
+  {
+   "w": "built",
+   "start": 1.27,
+   "end": 1.49,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 1.51,
+   "end": 1.65,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.67,
+   "end": 1.79,
+   "beat": 0
+  },
+  {
+   "w": "few",
+   "start": 1.75,
+   "end": 1.97,
+   "beat": 0
+  },
+  {
+   "w": "clients",
+   "start": 1.99,
+   "end": 2.69,
+   "beat": 0
+  },
+  {
+   "w": "sold",
+   "start": 2.71,
+   "end": 3.01,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 3.03,
+   "end": 3.181,
+   "beat": 0
+  },
+  {
+   "w": "twelve",
+   "start": 3.201,
+   "end": 3.65,
+   "beat": 0
+  },
+  {
+   "w": "billion",
+   "start": 3.67,
+   "end": 4.061,
+   "beat": 0
+  },
+  {
+   "w": "dollars.",
+   "start": 4.081,
+   "end": 4.767,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 4.787,
+   "end": 5.167,
+   "beat": 1
+  },
+  {
+   "w": "2001,",
+   "start": 5.187,
+   "end": 6.047,
+   "beat": 1
+  },
+  {
+   "w": "Ben",
+   "start": 6.067,
+   "end": 6.367,
+   "beat": 1
+  },
+  {
+   "w": "Chestnut",
+   "start": 6.387,
+   "end": 6.927,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.947,
+   "end": 7.087,
+   "beat": 1
+  },
+  {
+   "w": "Dan",
+   "start": 7.107,
+   "end": 7.327,
+   "beat": 1
+  },
+  {
+   "w": "Kurzius",
+   "start": 7.347,
+   "end": 8.127,
+   "beat": 1
+  },
+  {
+   "w": "ran",
+   "start": 8.147,
+   "end": 8.287,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 8.307,
+   "end": 8.427,
+   "beat": 1
+  },
+  {
+   "w": "web",
+   "start": 8.387,
+   "end": 8.607,
+   "beat": 1
+  },
+  {
+   "w": "design",
+   "start": 8.627,
+   "end": 9.007,
+   "beat": 1
+  },
+  {
+   "w": "agency.",
+   "start": 9.027,
+   "end": 9.756,
+   "beat": 1
+  },
+  {
+   "w": "Clients",
+   "start": 9.776,
+   "end": 10.396,
+   "beat": 2
+  },
+  {
+   "w": "kept",
+   "start": 10.416,
+   "end": 10.636,
+   "beat": 2
+  },
+  {
+   "w": "asking",
+   "start": 10.656,
+   "end": 10.956,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 10.976,
+   "end": 11.116,
+   "beat": 2
+  },
+  {
+   "w": "help",
+   "start": 11.136,
+   "end": 11.356,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 11.376,
+   "end": 11.596,
+   "beat": 2
+  },
+  {
+   "w": "email.",
+   "start": 11.616,
+   "end": 12.316,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 12.336,
+   "end": 12.556,
+   "beat": 2
+  },
+  {
+   "w": "they",
+   "start": 12.576,
+   "end": 12.716,
+   "beat": 2
+  },
+  {
+   "w": "built",
+   "start": 12.736,
+   "end": 12.956,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.976,
+   "end": 13.116,
+   "beat": 2
+  },
+  {
+   "w": "tool",
+   "start": 13.136,
+   "end": 13.356,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 13.376,
+   "end": 13.516,
+   "beat": 2
+  },
+  {
+   "w": "them,",
+   "start": 13.536,
+   "end": 13.996,
+   "beat": 2
+  },
+  {
+   "w": "more",
+   "start": 14.016,
+   "end": 14.156,
+   "beat": 2
+  },
+  {
+   "w": "or",
+   "start": 14.176,
+   "end": 14.316,
+   "beat": 2
+  },
+  {
+   "w": "less",
+   "start": 14.336,
+   "end": 14.556,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 14.576,
+   "end": 14.716,
+   "beat": 2
+  },
+  {
+   "w": "accident.",
+   "start": 14.736,
+   "end": 15.565,
+   "beat": 2
+  },
+  {
+   "w": "Early",
+   "start": 15.585,
+   "end": 15.965,
+   "beat": 3
+  },
+  {
+   "w": "on,",
+   "start": 15.985,
+   "end": 16.365,
+   "beat": 3
+  },
+  {
+   "w": "Ben's",
+   "start": 16.385,
+   "end": 16.765,
+   "beat": 3
+  },
+  {
+   "w": "goal",
+   "start": 16.785,
+   "end": 17.005,
+   "beat": 3
+  },
+  {
+   "w": "was",
+   "start": 17.025,
+   "end": 17.165,
+   "beat": 3
+  },
+  {
+   "w": "simple:",
+   "start": 17.185,
+   "end": 17.725,
+   "beat": 3
+  },
+  {
+   "w": "cover",
+   "start": 17.745,
+   "end": 18.125,
+   "beat": 3
+  },
+  {
+   "w": "lunch",
+   "start": 18.145,
+   "end": 18.525,
+   "beat": 3
+  },
+  {
+   "w": "every",
+   "start": 18.545,
+   "end": 18.765,
+   "beat": 3
+  },
+  {
+   "w": "day.",
+   "start": 18.785,
+   "end": 19.245,
+   "beat": 3
+  },
+  {
+   "w": "When",
+   "start": 19.265,
+   "end": 19.565,
+   "beat": 3
+  },
+  {
+   "w": "two",
+   "start": 19.585,
+   "end": 19.725,
+   "beat": 3
+  },
+  {
+   "w": "new",
+   "start": 19.745,
+   "end": 19.965,
+   "beat": 3
+  },
+  {
+   "w": "customers",
+   "start": 19.985,
+   "end": 20.525,
+   "beat": 3
+  },
+  {
+   "w": "signed",
+   "start": 20.545,
+   "end": 20.925,
+   "beat": 3
+  },
+  {
+   "w": "up",
+   "start": 20.945,
+   "end": 21.085,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 21.105,
+   "end": 21.245,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 21.265,
+   "end": 21.405,
+   "beat": 3
+  },
+  {
+   "w": "day,",
+   "start": 21.425,
+   "end": 21.725,
+   "beat": 3
+  },
+  {
+   "w": "he",
+   "start": 21.745,
+   "end": 21.965,
+   "beat": 3
+  },
+  {
+   "w": "celebrated.",
+   "start": 21.985,
+   "end": 23.004,
+   "beat": 3
+  },
+  {
+   "w": "Two!",
+   "start": 23.024,
+   "end": 23.699,
+   "beat": 3
+  },
+  {
+   "w": "They",
+   "start": 23.719,
+   "end": 23.939,
+   "beat": 4
+  },
+  {
+   "w": "never",
+   "start": 23.959,
+   "end": 24.179,
+   "beat": 4
+  },
+  {
+   "w": "took",
+   "start": 24.199,
+   "end": 24.419,
+   "beat": 4
+  },
+  {
+   "w": "outside",
+   "start": 24.439,
+   "end": 24.899,
+   "beat": 4
+  },
+  {
+   "w": "investment.",
+   "start": 24.919,
+   "end": 25.74,
+   "beat": 4
+  },
+  {
+   "w": "In",
+   "start": 25.76,
+   "end": 26.14,
+   "beat": 5
+  },
+  {
+   "w": "2021,",
+   "start": 26.16,
+   "end": 27.02,
+   "beat": 5
+  },
+  {
+   "w": "Intuit",
+   "start": 27.04,
+   "end": 27.74,
+   "beat": 5
+  },
+  {
+   "w": "agreed",
+   "start": 27.76,
+   "end": 27.98,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 28.0,
+   "end": 28.12,
+   "beat": 5
+  },
+  {
+   "w": "buy",
+   "start": 28.08,
+   "end": 28.3,
+   "beat": 5
+  },
+  {
+   "w": "Mailchimp",
+   "start": 28.32,
+   "end": 29.18,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 29.2,
+   "end": 29.32,
+   "beat": 5
+  },
+  {
+   "w": "twelve",
+   "start": 29.286,
+   "end": 29.74,
+   "beat": 5
+  },
+  {
+   "w": "billion",
+   "start": 29.76,
+   "end": 30.142,
+   "beat": 5
+  },
+  {
+   "w": "dollars.",
+   "start": 30.162,
+   "end": 30.845,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 30.865,
+   "end": 31.085,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 31.105,
+   "end": 31.805,
+   "beat": 6
+  },
+  {
+   "w": "listen",
+   "start": 31.825,
+   "end": 32.205,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 32.225,
+   "end": 32.365,
+   "beat": 6
+  },
+  {
+   "w": "what",
+   "start": 32.385,
+   "end": 32.525,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 32.545,
+   "end": 32.685,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 32.705,
+   "end": 33.245,
+   "beat": 6
+  },
+  {
+   "w": "keep",
+   "start": 33.265,
+   "end": 33.565,
+   "beat": 6
+  },
+  {
+   "w": "asking",
+   "start": 33.585,
+   "end": 33.885,
+   "beat": 6
+  },
+  {
+   "w": "for.",
+   "start": 33.905,
+   "end": 34.384,
+   "beat": 6
+  },
+  {
+   "w": "Often,",
+   "start": 34.404,
+   "end": 35.104,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 35.124,
+   "end": 35.264,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 35.284,
+   "end": 35.424,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 35.444,
+   "end": 35.584,
+   "beat": 7
+  },
+  {
+   "w": "simplest",
+   "start": 35.604,
+   "end": 36.144,
+   "beat": 7
+  },
+  {
+   "w": "one:",
+   "start": 36.164,
+   "end": 36.624,
+   "beat": 7
+  },
+  {
+   "w": "can",
+   "start": 36.644,
+   "end": 36.864,
+   "beat": 7
+  },
+  {
+   "w": "I",
+   "start": 36.884,
+   "end": 37.024,
+   "beat": 7
+  },
+  {
+   "w": "book?",
+   "start": 37.044,
+   "end": 37.664,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.684,
+   "end": 38.304,
+   "beat": 7
+  },
+  {
+   "w": "gives",
+   "start": 38.324,
+   "end": 38.464,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 38.484,
+   "end": 38.624,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.644,
+   "end": 38.764,
+   "beat": 7
+  },
+  {
+   "w": "new",
+   "start": 38.724,
+   "end": 38.864,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 38.884,
+   "end": 39.424,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 39.444,
+   "end": 39.584,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 39.604,
+   "end": 39.744,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 39.764,
+   "end": 40.144,
+   "beat": 7
+  },
+  {
+   "w": "front",
+   "start": 40.164,
+   "end": 40.464,
+   "beat": 7
+  },
+  {
+   "w": "desk",
+   "start": 40.484,
+   "end": 40.864,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 40.884,
+   "end": 41.104,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 41.124,
+   "end": 41.504,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 41.524,
+   "end": 41.664,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 41.684,
+   "end": 42.064,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 42.084,
+   "end": 42.204,
+   "beat": 7
+  },
+  {
+   "w": "job,",
+   "start": 42.164,
+   "end": 42.704,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 42.724,
+   "end": 42.944,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 42.964,
+   "end": 43.104,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 43.124,
+   "end": 43.664,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 43.684,
+   "end": 44.884,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 4.887
+  },
+  {
+   "i": 1,
+   "start": 4.887,
+   "word0": 13,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 9.876
+  },
+  {
+   "i": 2,
+   "start": 9.876,
+   "word0": 25,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 15.685
+  },
+  {
+   "i": 3,
+   "start": 15.685,
+   "word0": 44,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 23.819
+  },
+  {
+   "i": 4,
+   "start": 23.819,
+   "word0": 66,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 25.86
+  },
+  {
+   "i": 5,
+   "start": 25.86,
+   "word0": 71,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 30.965
+  },
+  {
+   "i": 6,
+   "start": 30.965,
+   "word0": 82,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 34.504
+  },
+  {
+   "i": 7,
+   "start": 34.504,
+   "word0": 92,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 45.246
+  }
+ ],
+ "hook": "",
+ "series": "",
+ "title": "Two new customers",
+ "end": {}
+}

@@ -1,0 +1,62 @@
+{
+ "id": "ben-jerry",
+ "title": "The five dollar course",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.cnbc.com/2019/08/01/ben-and-jerrys-founders-started-out-by-taking-a-5-dollar-ice-cream-class.html",
+  "https://www.history.com/this-day-in-history/may-5/ben-jerry-open-their-first-ice-cream-shop"
+ ],
+ "beats": [
+  {
+   "say": "Two friends learned to make ice cream from a five dollar mail course.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Ben Cohen and Jerry Greenfield split the cost of a Penn State correspondence course. The tests were open book.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "They thought about bagels first. The equipment cost too much. // So, ice cream.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Twelve thousand dollars to start: four thousand each, and a four thousand dollar bank loan.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "On May fifth, {1978,|nineteen seventy eight,} they opened in a renovated gas station in Burlington, Vermont. They expected to fail, so they promised free ice cream on their first anniversary.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: you don't need to be an expert to start. You learn by opening the door.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Once it's open, keep it open. Busier gives you a new website, and an AI front desk that answers and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

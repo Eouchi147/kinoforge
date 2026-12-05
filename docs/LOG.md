@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 5 Dec 2026
+- Busier Stories, batch 1 built (Sam 5 Dec: picked cut paper, 1930s cartoon and pixel game; asked for different formats, not one scene reskinned; approved six stories each in its own format; then set the goal: every story must push viewers to book Busier). Six scripts in `social/busier-stories/stories/<id>/` end by turning the lesson into Busier's offer in the homepage's words. Six videos, each in `video/` with NOTES.md, driven by timeline.json words: Domino's Vox collage (46.3 s), Mailchimp motion graphics (48.0 s), Instagram kinetic type (44.5 s), Shopify pixel game (45.4 s), Dollar Shave Club 1930s cartoon (47.5 s), Ben & Jerry's cut paper puppets (50.3 s). Shared brief `stories/BRIEF.md`; `lib/finish.py` gains `--no-captions`. Rendered locally as samples, nothing posted. Cost US$0.
+
 ## 3 Dec 2026
 - Busier Stories, character scenes (Sam's verdict 20:15 UTC: the four looks were "a reskin", he wants characters acting the story in really different techniques). One 13.9 s cereal scene (`social/busier-stories/scenes/`, `BRIEF.md`, narration in `cereal-scene/`, captions and sound by `lib/finish.py`) built as cut paper puppets (three.js), hand-drawn cartoon (canvas), 1930s rubber-hose, anime drama, and an animated-film look (Muse clips from his Mac, box label tracked on in code: `scenes/film/`). Clay, pixel and toy-room scenes in progress on cheaper models after Sam's note on usage. US$0. Shown on his samples page, nothing posted.
 - Busier Stories: Sam picked the cereal story in RC's voice and asked for several looks in rotation. Added themes paper, pop and ink to `social/busier-stories/index.html` (night stays default); 20 s samples of each made. Cost US$0.

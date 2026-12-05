@@ -1,0 +1,711 @@
+{
+ "duration": 44.475,
+ "words": [
+  {
+   "w": "Instagram",
+   "start": 0.15,
+   "end": 0.93,
+   "beat": 0
+  },
+  {
+   "w": "started",
+   "start": 0.95,
+   "end": 1.25,
+   "beat": 0
+  },
+  {
+   "w": "as",
+   "start": 1.27,
+   "end": 1.41,
+   "beat": 0
+  },
+  {
+   "w": "an",
+   "start": 1.43,
+   "end": 1.57,
+   "beat": 0
+  },
+  {
+   "w": "app",
+   "start": 1.59,
+   "end": 1.81,
+   "beat": 0
+  },
+  {
+   "w": "that",
+   "start": 1.83,
+   "end": 2.05,
+   "beat": 0
+  },
+  {
+   "w": "did",
+   "start": 2.07,
+   "end": 2.21,
+   "beat": 0
+  },
+  {
+   "w": "too",
+   "start": 2.23,
+   "end": 2.45,
+   "beat": 0
+  },
+  {
+   "w": "much.",
+   "start": 2.47,
+   "end": 2.972,
+   "beat": 0
+  },
+  {
+   "w": "It",
+   "start": 2.992,
+   "end": 3.212,
+   "beat": 1
+  },
+  {
+   "w": "was",
+   "start": 3.232,
+   "end": 3.372,
+   "beat": 1
+  },
+  {
+   "w": "called",
+   "start": 3.392,
+   "end": 3.821,
+   "beat": 1
+  },
+  {
+   "w": "Burbn:",
+   "start": 3.841,
+   "end": 4.332,
+   "beat": 1
+  },
+  {
+   "w": "check-ins,",
+   "start": 4.352,
+   "end": 5.132,
+   "beat": 1
+  },
+  {
+   "w": "plans,",
+   "start": 5.152,
+   "end": 5.852,
+   "beat": 1
+  },
+  {
+   "w": "points",
+   "start": 5.872,
+   "end": 6.332,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.352,
+   "end": 6.492,
+   "beat": 1
+  },
+  {
+   "w": "photos.",
+   "start": 6.512,
+   "end": 7.292,
+   "beat": 1
+  },
+  {
+   "w": "It",
+   "start": 7.312,
+   "end": 7.532,
+   "beat": 1
+  },
+  {
+   "w": "even",
+   "start": 7.552,
+   "end": 7.772,
+   "beat": 1
+  },
+  {
+   "w": "raised",
+   "start": 7.792,
+   "end": 8.142,
+   "beat": 1
+  },
+  {
+   "w": "five",
+   "start": 8.162,
+   "end": 8.41,
+   "beat": 1
+  },
+  {
+   "w": "hundred",
+   "start": 8.43,
+   "end": 8.811,
+   "beat": 1
+  },
+  {
+   "w": "thousand",
+   "start": 8.831,
+   "end": 9.256,
+   "beat": 1
+  },
+  {
+   "w": "dollars.",
+   "start": 9.276,
+   "end": 9.897,
+   "beat": 1
+  },
+  {
+   "w": "But",
+   "start": 9.917,
+   "end": 10.137,
+   "beat": 2
+  },
+  {
+   "w": "Kevin",
+   "start": 10.157,
+   "end": 10.539,
+   "beat": 2
+  },
+  {
+   "w": "Systrom",
+   "start": 10.559,
+   "end": 11.177,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 11.197,
+   "end": 11.317,
+   "beat": 2
+  },
+  {
+   "w": "Mike",
+   "start": 11.277,
+   "end": 11.497,
+   "beat": 2
+  },
+  {
+   "w": "Krieger",
+   "start": 11.517,
+   "end": 12.137,
+   "beat": 2
+  },
+  {
+   "w": "found",
+   "start": 12.157,
+   "end": 12.297,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 12.317,
+   "end": 12.457,
+   "beat": 2
+  },
+  {
+   "w": "cluttered.",
+   "start": 12.477,
+   "end": 13.097,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 13.117,
+   "end": 13.337,
+   "beat": 2
+  },
+  {
+   "w": "August",
+   "start": 13.357,
+   "end": 13.817,
+   "beat": 2
+  },
+  {
+   "w": "2010,",
+   "start": 13.837,
+   "end": 14.457,
+   "beat": 2
+  },
+  {
+   "w": "they",
+   "start": 14.477,
+   "end": 14.617,
+   "beat": 2
+  },
+  {
+   "w": "cut",
+   "start": 14.637,
+   "end": 15.017,
+   "beat": 2
+  },
+  {
+   "w": "almost",
+   "start": 15.037,
+   "end": 15.577,
+   "beat": 2
+  },
+  {
+   "w": "everything.",
+   "start": 15.597,
+   "end": 16.217,
+   "beat": 2
+  },
+  {
+   "w": "Photos,",
+   "start": 16.237,
+   "end": 17.097,
+   "beat": 2
+  },
+  {
+   "w": "comments,",
+   "start": 17.117,
+   "end": 17.897,
+   "beat": 2
+  },
+  {
+   "w": "likes.",
+   "start": 17.917,
+   "end": 18.697,
+   "beat": 2
+  },
+  {
+   "w": "That's",
+   "start": 18.717,
+   "end": 19.097,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 19.117,
+   "end": 19.605,
+   "beat": 2
+  },
+  {
+   "w": "They",
+   "start": 19.625,
+   "end": 19.845,
+   "beat": 3
+  },
+  {
+   "w": "launched",
+   "start": 19.865,
+   "end": 20.245,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 20.265,
+   "end": 20.405,
+   "beat": 3
+  },
+  {
+   "w": "October",
+   "start": 20.425,
+   "end": 20.913,
+   "beat": 3
+  },
+  {
+   "w": "sixth,",
+   "start": 20.933,
+   "end": 21.525,
+   "beat": 3
+  },
+  {
+   "w": "2010.",
+   "start": 21.545,
+   "end": 22.325,
+   "beat": 3
+  },
+  {
+   "w": "iPhone",
+   "start": 22.345,
+   "end": 22.965,
+   "beat": 3
+  },
+  {
+   "w": "only.",
+   "start": 22.985,
+   "end": 23.667,
+   "beat": 3
+  },
+  {
+   "w": "Ten",
+   "start": 23.687,
+   "end": 23.92,
+   "beat": 4
+  },
+  {
+   "w": "thousand",
+   "start": 23.94,
+   "end": 24.367,
+   "beat": 4
+  },
+  {
+   "w": "users",
+   "start": 24.387,
+   "end": 24.767,
+   "beat": 4
+  },
+  {
+   "w": "within",
+   "start": 24.787,
+   "end": 25.167,
+   "beat": 4
+  },
+  {
+   "w": "hours.",
+   "start": 25.187,
+   "end": 25.882,
+   "beat": 4
+  },
+  {
+   "w": "One",
+   "start": 25.902,
+   "end": 26.127,
+   "beat": 4
+  },
+  {
+   "w": "million",
+   "start": 26.147,
+   "end": 26.527,
+   "beat": 4
+  },
+  {
+   "w": "by",
+   "start": 26.547,
+   "end": 26.687,
+   "beat": 4
+  },
+  {
+   "w": "late",
+   "start": 26.707,
+   "end": 27.007,
+   "beat": 4
+  },
+  {
+   "w": "December.",
+   "start": 27.027,
+   "end": 27.695,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 27.715,
+   "end": 27.935,
+   "beat": 5
+  },
+  {
+   "w": "lesson:",
+   "start": 27.955,
+   "end": 28.575,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 28.595,
+   "end": 28.815,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 28.835,
+   "end": 29.055,
+   "beat": 5
+  },
+  {
+   "w": "thing",
+   "start": 29.075,
+   "end": 29.295,
+   "beat": 5
+  },
+  {
+   "w": "so",
+   "start": 29.315,
+   "end": 29.455,
+   "beat": 5
+  },
+  {
+   "w": "well",
+   "start": 29.475,
+   "end": 29.855,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 29.875,
+   "end": 30.095,
+   "beat": 5
+  },
+  {
+   "w": "people",
+   "start": 30.115,
+   "end": 30.415,
+   "beat": 5
+  },
+  {
+   "w": "tell",
+   "start": 30.435,
+   "end": 30.655,
+   "beat": 5
+  },
+  {
+   "w": "their",
+   "start": 30.675,
+   "end": 30.815,
+   "beat": 5
+  },
+  {
+   "w": "friends.",
+   "start": 30.835,
+   "end": 31.494,
+   "beat": 5
+  },
+  {
+   "w": "Your",
+   "start": 31.514,
+   "end": 31.814,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 31.834,
+   "end": 32.054,
+   "beat": 6
+  },
+  {
+   "w": "thing",
+   "start": 32.074,
+   "end": 32.214,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 32.234,
+   "end": 32.454,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 32.474,
+   "end": 32.614,
+   "beat": 6
+  },
+  {
+   "w": "work.",
+   "start": 32.634,
+   "end": 33.174,
+   "beat": 6
+  },
+  {
+   "w": "Let",
+   "start": 33.194,
+   "end": 33.334,
+   "beat": 6
+  },
+  {
+   "w": "Busier",
+   "start": 33.354,
+   "end": 33.974,
+   "beat": 6
+  },
+  {
+   "w": "handle",
+   "start": 33.994,
+   "end": 34.294,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.314,
+   "end": 34.434,
+   "beat": 6
+  },
+  {
+   "w": "rest:",
+   "start": 34.394,
+   "end": 34.854,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 34.874,
+   "end": 35.014,
+   "beat": 6
+  },
+  {
+   "w": "new",
+   "start": 35.034,
+   "end": 35.174,
+   "beat": 6
+  },
+  {
+   "w": "website,",
+   "start": 35.194,
+   "end": 35.894,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 35.914,
+   "end": 36.054,
+   "beat": 6
+  },
+  {
+   "w": "an",
+   "start": 36.074,
+   "end": 36.214,
+   "beat": 6
+  },
+  {
+   "w": "AI",
+   "start": 36.234,
+   "end": 36.614,
+   "beat": 6
+  },
+  {
+   "w": "front",
+   "start": 36.634,
+   "end": 36.934,
+   "beat": 6
+  },
+  {
+   "w": "desk",
+   "start": 36.954,
+   "end": 37.334,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 37.354,
+   "end": 37.494,
+   "beat": 6
+  },
+  {
+   "w": "answers",
+   "start": 37.514,
+   "end": 37.974,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 37.994,
+   "end": 38.134,
+   "beat": 6
+  },
+  {
+   "w": "books",
+   "start": 38.154,
+   "end": 38.454,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 38.474,
+   "end": 38.614,
+   "beat": 6
+  },
+  {
+   "w": "job,",
+   "start": 38.634,
+   "end": 39.094,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 39.114,
+   "end": 39.334,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 39.354,
+   "end": 39.494,
+   "beat": 6
+  },
+  {
+   "w": "night.",
+   "start": 39.514,
+   "end": 40.134,
+   "beat": 6
+  },
+  {
+   "w": "busier.ca",
+   "start": 40.154,
+   "end": 41.315,
+   "beat": 6
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 3.092
+  },
+  {
+   "i": 1,
+   "start": 3.092,
+   "word0": 9,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 10.017
+  },
+  {
+   "i": 2,
+   "start": 10.017,
+   "word0": 25,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 19.725
+  },
+  {
+   "i": 3,
+   "start": 19.725,
+   "word0": 46,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 23.687
+  },
+  {
+   "i": 4,
+   "start": 23.687,
+   "word0": 54,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 27.815
+  },
+  {
+   "i": 5,
+   "start": 27.815,
+   "word0": 64,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 31.614
+  },
+  {
+   "i": 6,
+   "start": 31.614,
+   "word0": 76,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 41.675
+  }
+ ],
+ "hook": "",
+ "series": "",
+ "title": "The app that did too much",
+ "end": {}
+}

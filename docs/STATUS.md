@@ -1,6 +1,7 @@
 # Status (updated 24 Nov 2026 10:25 UTC for a private test series; 17 Nov for the standing instruction; the sections below those are as of 23 Oct 2026, director paid mode)
 
 ## Busier educational shorts (Sam, 3 Dec; samples waiting on his pick)
+- 5 Dec: batch 1 of six stories built, each in its own format (Vox collage, motion graphics, kinetic type, pixel game, 1930s cartoon, cut paper), each ending with a push to book Busier (`social/busier-stories/stories/`, `BRIEF.md`). Waiting on Sam's verdict; nothing posted.
 - 3 Dec evening: text shorts and colour themes rejected; the format is now one true story acted by characters, in several animation techniques (`social/busier-stories/scenes/`, five shown, three in progress). Waiting on which techniques Sam keeps; the six batch scripts wait for that.
 - `social/busier-stories/`: three narrated true-story samples (his second brief), waiting on his pick.
 - `social/busier-edu/`: superseded text-only samples, three sample templates for Busier's teaching series on Instagram and Facebook. Nothing posted; Sam picks styles and cadence, then they become brief-driven templates rendered on GitHub.

@@ -1,0 +1,62 @@
+{
+ "id": "dominos",
+ "title": "Tastes like cardboard",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.qsrmagazine.com/growth/consumer-trends/many-acts-dominos-pizza/",
+  "https://perishablenews.com/retailfoodservice/dominos-delivers-on-its-turnaround-plan/"
+ ],
+ "beats": [
+  {
+   "say": "A pizza chain went on TV and admitted its pizza tasted like cardboard.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {2009,|two thousand nine,} a brand study put Domino's first on price and convenience, and tied for last on taste.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "So the company spent about two years rebuilding its recipe.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Then it ran ads that showed the complaints, word for word, with its own people, up to the boss, owning them on camera.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In early {2010,|twenty ten,} sales at its existing US stores rose more than fourteen percent.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: fix the product first. Then tell the truth about it.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Then ask yourself: who answers when a customer calls after hours? Busier gives you a new website, and an AI front desk that answers and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

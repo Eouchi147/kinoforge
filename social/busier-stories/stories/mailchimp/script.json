@@ -1,0 +1,70 @@
+{
+ "id": "mailchimp",
+ "title": "Two new customers",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://fortune.com/2021/09/13/intuit-to-acquire-mailchimp-in-12-billion-deal",
+  "https://www.axios.com/2021/09/16/intuit-buy-mailchimp-billionaire-ben-chestnut",
+  "https://www.inc.com/jon-fine/mailchimp-ben-chestnut-founders-house-founders-project.html"
+ ],
+ "beats": [
+  {
+   "say": "An email tool built for a few clients sold for twelve billion dollars.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {2001|two thousand one}, Ben Chestnut and Dan Kurzius ran a web design agency.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Clients kept asking for help with email. So they built a tool for them, more or less by accident.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Early on, Ben's goal was simple: cover lunch every day. When two new customers signed up in one day, he celebrated. // Two!",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "They never took outside investment.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {2021|twenty twenty one}, Intuit agreed to buy Mailchimp for twelve billion dollars.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: listen to what your customers keep asking for.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Often, it is the simplest one: can I book? Busier gives you a new website, and an AI front desk that answers and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

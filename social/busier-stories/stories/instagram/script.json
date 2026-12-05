@@ -1,0 +1,63 @@
+{
+ "id": "instagram",
+ "title": "The app that did too much",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://inc.com/eric-markowitz/life-and-times-of-instagram-the-complete-original-story.html",
+  "https://techcrunch.com/2010/09/20/instagram/",
+  "https://techcrunch.com/2010/12/21/instagram-one-million/"
+ ],
+ "beats": [
+  {
+   "say": "Instagram started as an app that did too much.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "It was called Burbn: check-ins, plans, points and photos. It even raised five hundred thousand dollars.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "But Kevin Systrom and Mike Krieger found it cluttered. In August {2010,|twenty ten,} they cut almost everything. // Photos, comments, likes. That's it.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "They launched on October sixth, {2010.|twenty ten.} iPhone only.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Ten thousand users within hours. One million by late December.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: do one thing so well that people tell their friends.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Your one thing is the work. Let Busier handle the rest: a new website, and an AI front desk that answers and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "dollar-shave",
+ "title": "The $4,500 video",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://fortune.com/2015/03/10/dollar-shave-club-founding/",
+  "https://www.entrepreneur.com/growing-a-business/how-a-dollar-shave-clubs-ad-went-viral/224282",
+  "https://builtin.com/articles/dollar-shave-club-viral-video-real-business"
+ ],
+ "beats": [
+  {
+   "say": "A four thousand five hundred dollar video crashed a website in its first hour.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "March {2012.|twenty twelve.} Michael Dubin posts a video for his new company, Dollar Shave Club.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "He shot it in about eight hours, in the company's warehouse. It cost about four thousand five hundred dollars.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In the first hour, the server crashed. In forty eight hours, about twelve thousand people signed up or ordered.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Its director said a video like that would cost most companies about fifty thousand.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: you don't need a big budget. You need a clear, honest pitch, with some personality.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "And when the crowd shows up, be ready to book them. Busier gives you a new website, and an AI front desk that answers and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

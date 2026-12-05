@@ -1,0 +1,69 @@
+{
+ "id": "shopify",
+ "title": "The snowboard shop",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://fortune.com/2017/03/15/shopify-ecommerce-revolution/",
+  "https://www.npr.org/2019/08/02/747660923/shopify-tobias-l-tke"
+ ],
+ "beats": [
+  {
+   "say": "He just wanted to sell {snowboards|snow boards} online.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {2004|two thousand four}, in Ottawa, {Tobi Lütke|Toby Loot key} and his partner {Scott Lake|Scott Layke} opened {Snowdevil|Snow devil}, an online {snowboard|snow board} shop.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "But the store software out there was clunky and expensive. // So {Tobi|Toby} built his own.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Then other shop owners saw it, and asked to use it.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The {snowboards|snow boards} became the side story. In {2006|two thousand six}, the software launched as Shopify.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Ten years later, about four hundred thousand merchants were using it.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: the best tools come from owners who were tired of the clunky way.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "You shouldn't have to build yours. Busier gives your business a new website, and an AI front desk that answers and books the job, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}
