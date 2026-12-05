@@ -86,7 +86,7 @@ jobs:
       - name: render frames (parallel chunks) and encode
         run: |
           set -o pipefail
-          read N CH < <(python3 -c "import json,math;t=json.load(open('$D/timeline.json'));r=json.load(open('$D/render.json'));print(math.ceil(t['duration']*30-1e-6), r.get('chunks',3))")
+          read N CH < <(python3 -c "import json,math;t=json.load(open('$D/timeline.json'));r=json.load(open('$D/render.json'));print(round(t['duration']*30), r.get('chunks',3))")
           S=$(( (N + CH - 1) / CH )); pids=""
           for k in $(seq 0 $((CH - 1))); do
             a=$((k * S)); b=$(( (k + 1) * S )); [ $b -gt $N ] && b=$N; [ $a -ge $b ] && continue
