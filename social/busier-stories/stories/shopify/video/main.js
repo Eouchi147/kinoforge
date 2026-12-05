@@ -38,7 +38,7 @@ const keyList = {
   2: ['store', 'software', 'clunky', 'expensive', 'so', 'tobi', 'built', 'his', 'own'], 3: ['then', 'other', 'saw', 'asked', 'use'],
   4: ['snowboards', 'became', 'side', 'story', 'in', '2006', 'launched', 'as', 'shopify'], 5: ['ten', 'years', 'later', 'about', 'four', 'hundred', 'thousand', 'merchants', 'using'],
   6: ['lesson', 'best', 'tools', 'owners', 'tired', 'clunky', 'way'],
-  7: ['you', 'build', 'yours', 'busier', 'business', 'website', 'ai', 'front', 'desk', 'answers', 'books', 'job', 'day', 'night', 'busierca'],
+  7: ['you', 'build', 'yours', 'busier', 'system', 'found', 'answers', 'customer', 'books', 'job', 'day', 'night', 'busierca'],
 };
 for (const b in keyList) for (const k of keyList[b]) { const w = word(k, +b); K[k + b] = w.start; K[k + b + 'e'] = w.end; }
 
@@ -624,7 +624,7 @@ function sceneLesson(t) {
   return { amb: 0.1, cool: 0.08, lights: [{ x: 80, y: sy, r: 70, k: 0.6 }, { x: 78, y: ty, r: 26, k: 0.6 }], bg: [R.DUSK, 1] };
 }
 
-// ------------------------------------------------------------------ scene 7: a barber shop gets a website and a front desk that books
+// ------------------------------------------------------------------ scene 7: a barber shop gets found, answers every customer and books the job
 function scissorsSign(x, y, w, lit, t) {
   withEm(() => {
     const cx = x + Math.round(w / 2), on = lit > 0.5 && hash(Math.floor(t * 12) * 3) > 0.05, c = on ? R.ROSE : R.INK, l = on ? 4 : 2;
@@ -648,7 +648,7 @@ function sceneBusier(t, forLock = 0) {
   for (let k = 0; k < 7; k++) { const hx0 = k * 28 - 10, hh = 40 + Math.floor(hash(k * 5) * 22), c = [R.BLUE, R.SHIRT, R.HOOD, R.WOOD][k % 4]; for (let j = 0; j < hh; j++) for (let i = 0; i < 24; i++) px(hx0 + i, 206 - j, c, i < 2 ? 2 : 1); for (let i = -2; i < 26; i++) for (let j = 0; j < 8; j++) if (Math.abs(i - 12) < 14 - j * 1.6) px(hx0 + i, 206 - hh - j, R.WALL, j === 0 ? 1 : 2); for (let i = 0; i < 26; i++) if (hash(i + k * 9) > 0.3) px(hx0 + i - 1, 206 - hh - 1, R.SNOW, 3); withEm(() => { for (let w = 0; w < 2; w++) rect(hx0 + 5 + w * 10, 206 - hh + 12, 4, 5, R.AMB, night > 0.4 && hash(k * 3 + w) > 0.3 ? 3 : 1); }); }
   streetGround(0, t);
   // the barber shop
-  const lit = seg(t, K.business7 - ANT, K.business7 + 0.25);
+  const lit = seg(t, K.system7 - ANT, K.system7 + 0.25);
   S.cx = 0;
   shopFront(26, 206, 100, 'barber', Math.max(lit, 0.15), t, { h: 84, wall: R.SHIRT, awn: R.BLUE, sign: (x, y, w) => scissorsSign(x, y, w, lit, t),
     display: (x, y, w, h) => { // a barber chair silhouette and a mirror
@@ -665,33 +665,41 @@ function sceneBusier(t, forLock = 0) {
   if (anvilGone < 1) { S.dis = anvilGone; const ax = 62; box(ax - 9, 194, 18, 5, R.STEEL, 2); rect(ax - 12, 194, 4, 3, R.STEEL, 2); box(ax - 4, 199, 8, 5, R.STEEL, 1); box(ax - 7, 204, 14, 2, R.STEEL, 1); line(ax + 4, 192, ax + 12, 184, R.WOOD, 3); rect(ax + 10, 181, 6, 4, R.STEEL, 3); S.dis = 0;
     if (t > K.build7 - ANT && t < K.build7 + 0.4) sparkle(ax - 4, 192, (t - K.build7 + ANT) / 0.47, R.PAPER); }
   if (anvilGone > 0 && anvilGone < 1) for (let k = 0; k < 6; k++) shEll(62 + Math.cos(k) * anvilGone * 10, 196 - anvilGone * 8 + Math.sin(k * 2) * 4, 3 * (1 - anvilGone) + 1, 2.5 * (1 - anvilGone) + 1, R.PAPER, 3);
-  // website window on "website"
-  const ww = seg(t, K.website7 - ANT, K.website7 + 0.18, ease.back);
+  // "gets you found": a search window where the barber shop rises to the top result, with a sparkle (no copy)
+  const ww = seg(t, K.found7 - 0.45, K.found7 - 0.25, ease.back), rise = seg(t, K.found7 - ANT, K.found7 + 0.25, ease.io);
   S.dis = forLock;
   if (ww > 0) {
-    const wx = 22, wy = 64 + Math.round((1 - ww) * 8), wwid = 116, wh = 62;
+    const wx = 22, wy = 64 + Math.round((1 - ww) * 8), wwid = 116, wh = 62, rowY = (r) => wy + 21 + r * 10;
     withEm(() => {
       box(wx, wy, wwid, wh, R.PAPER, 3); rect(wx + 1, wy + 1, wwid - 2, 6, R.STEEL, 3); for (let k = 0; k < 3; k++) rect(wx + 3 + k * 4, wy + 3, 2, 2, [R.RED, R.YEL, R.HOOD][k], 3);
-      rect(wx + 2, wy + 8, wwid - 4, 9, R.SHIRT, 2); rect(wx + 2, wy + 8, wwid - 4, 1, R.SHIRT, 3);
-      // a hero picture: the shop pole and scissors, a little sky
-      rect(wx + 4, wy + 19, 50, 32, R.DAY, 3); for (let j = 0; j < 22; j++) for (let i = -2; i <= 2; i++) px(wx + 16 + i, wy + 25 + j, Math.floor((j + i + t * 10) / 3) % 3 === 0 ? R.RED : Math.floor((j + i + t * 10) / 3) % 3 === 1 ? R.PAPER : R.BLUE, 3);
-      line(wx + 30, wy + 30, wx + 44, wy + 40, R.STEEL, 1); line(wx + 30, wy + 40, wx + 44, wy + 30, R.STEEL, 1); ell(wx + 29, wy + 29, 2, 2, R.STEEL, 1); ell(wx + 29, wy + 41, 2, 2, R.STEEL, 1);
-      // a calendar strip and a booking button (no copy)
-      for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) rect(wx + 60 + c * 10, wy + 20 + r * 8, 8, 6, R.PAPER, (r === 1 && c === 3 && t > K.books7 - ANT) ? 0 : 2);
-      if (t > K.books7 - ANT) rect(wx + 90, wy + 28, 8, 6, R.YEL, 4);
-      const pulse = Math.floor(t * 4) % 2; rect(wx + 62, wy + 46, 46, 8, R.YEL, 3 + pulse); rect(wx + 62, wy + 53, 46, 1, R.YEL, 1);
+      // search bar: magnifier icon and a blinking caret, no words
+      box(wx + 4, wy + 9, wwid - 8, 9, R.PAPER, 4); ell(wx + 9, wy + 13, 2, 2, R.STEEL, 1); px(wx + 9, wy + 13, R.PAPER, 4); line(wx + 11, wy + 15, wx + 13, wy + 17, R.STEEL, 1);
+      if (Math.floor(t * 3) % 2 === 0) rect(wx + 17, wy + 11, 1, 5, R.INK, 1);
+      // result rows: the barber row climbs from the bottom slot to the top
+      const others = [[R.HOOD, 0.7], [R.BLUE, 0.5], [R.WOOD, 0.8]];
+      others.forEach(([c, len], k) => { const y = Math.round(lerp(rowY(k), rowY(k + 1), rise)); rect(wx + 4, y, wwid - 8, 8, R.PAPER, 3); rect(wx + 6, y + 1, 6, 6, c, 2); rect(wx + 15, y + 2, Math.round(70 * len), 2, R.STEEL, 3); rect(wx + 15, y + 5, Math.round(44 * len), 1, R.STEEL, 3); });
+      const by = Math.round(lerp(rowY(3), rowY(0), rise));
+      if (by < wy + wh - 3) {
+        const hl = rise >= 1; rect(wx + 4, by, wwid - 8, 8, hl ? R.YEL : R.PAPER, hl ? 4 : 3);
+        for (let j = 0; j < 6; j++) for (let i = 0; i < 3; i++) px(wx + 7 + i, by + 1 + j, Math.floor((j + i + t * 10) / 2) % 3 === 0 ? R.RED : Math.floor((j + i + t * 10) / 2) % 3 === 1 ? R.PAPER : R.BLUE, 3);
+        line(wx + 14, by + 2, wx + 18, by + 6, R.STEEL, 1); line(wx + 14, by + 6, wx + 18, by + 2, R.STEEL, 1);
+        rect(wx + 22, by + 2, 60, 2, R.SHIRT, 2); rect(wx + 22, by + 5, 40, 1, R.STEEL, 2);
+        for (let k = 0; k < 5; k++) { const sx2 = wx + 88 + k * 5; px(sx2, by + 3, R.YEL, 3); px(sx2 + 1, by + 3, R.YEL, 3); px(sx2, by + 4, R.YEL, 3); px(sx2 + 1, by + 4, R.YEL, 3); }
+        if (hl) for (let i = 0; i < wwid - 8; i++) { px(wx + 4 + i, by - 1, R.AMB, 3); px(wx + 4 + i, by + 8, R.AMB, 3); }
+      }
     });
+    if (rise > 0.6 && t < K.found7 + 0.9) { sparkle(wx + 6, rowY(0) - 2, ((t - K.found7) * 2.5) % 1); sparkle(wx + wwid - 6, rowY(0) + 9, ((t - K.found7) * 2.5 + 0.5) % 1); }
   }
-  // the front desk and the phone NPC
-  const ph = seg(t, K.ai7 - 0.25, K.ai7 + 0.2, ease.o), desk = seg(t, K.front7 - ANT, K.desk7 + 0.1, ease.back);
+  // the phone NPC behind a little desk: answers every customer
+  const ph = seg(t, K.found7 - 0.1, K.found7 + 0.3, ease.o), desk = seg(t, K.found7 + 0.1, K.answers7 - 0.1, ease.back);
   if (ph > 0) {
     const nx = lerp(200, 118, ph), hop = ph < 1 ? -Math.abs(Math.sin(t * 12)) * 4 : 0;
-    const ring = (t > K.answers7 - 0.35 && t < K.answers7 + 0.05) || (t > K.night7 - 0.3 && t < K.night7);
+    const ring = (t > K.answers7 - 0.25 && t < K.answers7 + 0.05) || (t > K.night7 - 0.3 && t < K.night7);
     const talk = (t > K.answers7 && t < K.books7) || (t > K.night7 && t < K.night7 + 0.3);
     const booked = t > K.books7 - ANT;
-    sprite(lay(1), () => phoneNPC(nx, 206, t, { hop, ring, talk, booked, happy: t > K.books7 && t < K.books7 + 0.5, wave: Math.floor(tq * 4) % 2 && t > K.desk7 && t < K.answers7 - 0.4 ? 1 : 0 }));
+    sprite(lay(1), () => phoneNPC(nx, 206, t, { hop, ring, talk, booked, happy: t > K.books7 && t < K.books7 + 0.5, wave: Math.floor(tq * 4) % 2 && t > K.customer7 && t < K.books7 - 0.1 ? 1 : 0 }));
     if (desk > 0) { const dy = 206 - Math.round(desk * 22); S.clip = [0, 0, W, 207]; box(100, dy, 38, 22, R.WOOD, 3, { top: 2 }); rect(100, dy + 6, 38, 1, R.WOOD, 1); withEm(() => { ell(130, dy - 2, 2, 1, R.YEL, 4); px(130, dy - 4, R.YEL, 3); }); S.clip = null; }
-    if (talk) { const bx = 76, by = 112; withEm(() => { box(bx, by, 26, 12, R.PAPER, 4); px(bx + 20, by + 12, R.PAPER, 4); px(bx + 21, by + 13, R.PAPER, 4); for (let k = 0; k < 5; k++) { const hgt = 1 + Math.floor(Math.abs(Math.sin(t * 20 + k * 1.3)) * 4); rect(bx + 4 + k * 4, by + 6 - hgt / 2, 2, hgt, R.BLUE, 3); } }); }
+    if (talk) { const bx = 136, by = 132; withEm(() => { box(bx, by, 26, 12, R.PAPER, 4); px(bx + 2, by + 12, R.PAPER, 4); px(bx + 1, by + 13, R.PAPER, 4); for (let k = 0; k < 5; k++) { const hgt = 1 + Math.floor(Math.abs(Math.sin(t * 20 + k * 1.3)) * 4); rect(bx + 4 + k * 4, by + 6 - hgt / 2, 2, hgt, R.BLUE, 3); } }); }
     // "Booked" with a coin collect sparkle, twice (day and night)
     for (const b of [K.books7, K.night7 + 0.1]) {
       const bt = t - (b - ANT); if (bt < 0) continue; const pop = seg(bt, 0, 0.15, ease.back), y = 134 - Math.round(pop * 4) - (b > K.books7 + 0.5 ? 0 : 0);

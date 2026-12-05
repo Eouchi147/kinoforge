@@ -1,4 +1,4 @@
-// set_end.js: set 6 (the shop door, close: the lesson) and set 7 (a present-day cafe, a paper phone and web page,
+// set_end.js: set 6 (the shop door, close: the lesson) and set 7 (a present-day cafe, a paper street map with a pin, a paper phone,
 // the sun and moon on their wheel, and the Busier card).
 import * as THREE from 'three';
 import { piece, put, brad, glowMaterial, rng, rgb, mixc, circle, ellipse, poly, rect, rrect } from './paper.js';
@@ -97,16 +97,31 @@ export function buildShop() {
   addTo(H.phoneF.inner, piece({ d: rrect(196, 870, 188, 368, 30), stock: ST.black, res: 2.5 }), 0, 0, 0, 22.5);
   H.screen = addTo(H.phoneF.inner, piece({ d: rrect(208, 896, 164, 318, 18), fill: [240, 238, 230], res: 3.5, edge: 'none', coreW: 0, dynamic: true, shadow: false, paint: (g, sh, e) => phoneScreen(g, e || { mode: 0, f: 0 }) }), 0, 0, 0, 22.6);
   H.screen.material = glowMaterial(H.screen.userData.tex);
-  // ---- the web page (slides in on a rail from the right)
-  H.web = new THREE.Group(); M.add(H.web);
-  const wp = piece({ d: rrect(-150, -140, 300, 280, 14), stock: ST.white, res: 3, prot: 0, paint: (g) => {
-    g.fillStyle = 'rgb(226,230,236)'; g.fillRect(-150, -140, 300, 38); for (const [k, c] of [[0, 'rgb(230,90,80)'], [1, 'rgb(240,190,70)'], [2, 'rgb(110,190,110)']]) { g.fillStyle = c; g.beginPath(); g.arc(-128 + k * 18, -121, 5.5, 0, 7); g.fill(); }
-    g.fillStyle = 'rgb(250,250,252)'; g.beginPath(); g.roundRect(-60, -131, 180, 20, 10); g.fill();
-    g.fillStyle = 'rgb(44,92,100)'; g.fillRect(-136, -90, 272, 110); g.fillStyle = 'rgb(196,60,50)'; for (let k = 0; k < 6; k++) g.fillRect(-60 + k * 24, -60, 12, 18); g.fillStyle = 'rgb(240,236,226)'; g.fillRect(-60, -42, 144, 50); g.fillStyle = 'rgb(232,206,160)'; g.fillRect(-48, -30, 52, 38); g.fillRect(20, -30, 40, 38);
-    g.fillStyle = 'rgba(60,60,70,0.55)'; for (let k = 0; k < 3; k++) g.fillRect(-136, 36 + k * 16, [200, 236, 150][k], 7);
-    g.fillStyle = 'rgb(47,125,246)'; g.beginPath(); g.roundRect(-136, 92, 110, 30, 15); g.fill();
+  // ---- the paper street map (slides in on a rail from the left), with a pin that drops on the cafe on "found"
+  H.map = new THREE.Group(); M.add(H.map);
+  const mp = piece({ d: 'M -160 -136 L -80 -128 L 0 -136 L 80 -128 L 160 -136 L 160 136 L 80 128 L 0 136 L -80 128 L -160 136 Z', stock: ST.cream2, res: 3, prot: 0, paint: (g) => {
+    g.fillStyle = 'rgb(236,232,214)'; g.fillRect(-170, -140, 340, 280);
+    g.fillStyle = 'rgb(176,206,150)'; g.beginPath(); g.ellipse(-92, 64, 54, 40, 0.3, 0, 7); g.fill(); g.beginPath(); g.ellipse(104, -84, 40, 30, -0.4, 0, 7); g.fill();
+    g.strokeStyle = 'rgb(120,170,214)'; g.lineWidth = 16; g.lineCap = 'round'; g.beginPath(); g.moveTo(-170, -40); g.bezierCurveTo(-90, -70, -40, 10, 30, 110); g.lineTo(60, 150); g.stroke();
+    g.fillStyle = 'rgb(214,206,186)'; const R = rng(9); for (let k = 0; k < 16; k++) { const x = -150 + (k % 4) * 80 + R() * 20, y = -126 + Math.floor(k / 4) * 66 + R() * 14; g.fillRect(x, y, 34 + R() * 16, 24 + R() * 10); }
+    g.strokeStyle = 'rgb(255,255,255)'; g.lineWidth = 9; g.lineCap = 'butt';
+    for (const y of [-60, 10, 80]) { g.beginPath(); g.moveTo(-170, y); g.lineTo(170, y + 6); g.stroke(); }
+    for (const x of [-110, -20, 70]) { g.beginPath(); g.moveTo(x, -140); g.lineTo(x + 8, 140); g.stroke(); }
+    g.strokeStyle = 'rgb(240,190,90)'; g.lineWidth = 12; g.beginPath(); g.moveTo(-170, 120); g.lineTo(150, -140); g.stroke();
+    g.setLineDash([10, 9]); g.strokeStyle = 'rgb(47,125,246)'; g.lineWidth = 5; g.beginPath(); g.moveTo(-150, 124); g.lineTo(-20, 16); g.lineTo(28, 14); g.stroke(); g.setLineDash([]);
+    for (const [x0, x1, k] of [[-160, -80, 0.10], [-80, 0, -0.06], [0, 80, 0.10], [80, 160, -0.06]]) { g.fillStyle = k > 0 ? `rgba(255,255,255,${k})` : `rgba(80,60,40,${-k})`; g.fillRect(x0, -140, x1 - x0, 280); }
+    g.strokeStyle = 'rgba(120,100,70,0.35)'; g.lineWidth = 2; for (const x of [-80, 0, 80]) { g.beginPath(); g.moveTo(x, -136); g.lineTo(x, 136); g.stroke(); }
   } });
-  put(wp, 0, 0, 0, 26); H.web.add(wp); H.webCard = wp;
+  put(mp, 0, 0, 0, 26); H.map.add(mp); H.mapCard = mp;
+  // the drop shadow and the pin itself (its tip sits on the map at (30, 14))
+  H.pinShadow = piece({ d: ellipse(0, 0, 16, 6), fill: [60, 40, 30], res: 3, coreW: 0, shadow: false, edge: 'none' }); put(H.pinShadow, 30, 14, 0, 26.2); H.pinShadow.material.transparent = true; H.map.add(H.pinShadow);
+  H.pin = new THREE.Group(); H.map.add(H.pin);
+  const pinP = piece({ d: 'M 0 0 C -6 -14 -30 -34 -30 -58 C -30 -98 30 -98 30 -58 C 30 -34 6 -14 0 0 Z', fill: [214, 64, 52], res: 4, prot: 0, paint: (g) => {
+    g.fillStyle = 'rgb(255,250,240)'; g.beginPath(); g.arc(0, -58, 16, 0, 7); g.fill();
+    g.fillStyle = 'rgb(44,92,100)'; g.beginPath(); g.moveTo(-8, -64); g.lineTo(8, -64); g.lineTo(6, -51); g.lineTo(-6, -51); g.fill(); g.strokeStyle = 'rgb(44,92,100)'; g.lineWidth = 2.5; g.beginPath(); g.arc(9, -58, 4, -1.4, 1.4); g.stroke();
+    g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(-14, -70, 6, 10, -0.5, 0, 7); g.fill();
+  } });
+  put(pinP, 0, 0, 0, 26.6); H.pin.add(pinP);
   // the Booked tags (on strings) and the Busier card
   const tag = () => piece({ d: 'M -84 -30 L 62 -30 L 84 0 L 62 30 L -84 30 Z', fill: [46, 150, 92], res: 4, prot: 0, paint: (g) => { g.fillStyle = 'rgb(240,246,240)'; g.beginPath(); g.arc(64, 0, 6, 0, 7); g.fill(); text(g, 'Booked', -10, 13, { font: '600 36px "Instrument Sans"', fill: 'rgb(255,255,255)' }); } });
   H.tag1 = hang(M, tag(), [[64, 0]], 34); H.tag1.children[0].position.set(-64, 0, 34);
@@ -126,6 +141,10 @@ export function phoneScreen(g, e) {
     g.fillStyle = 'rgb(46,170,90)'; g.beginPath(); g.arc(290, 1130, 34 * p, 0, 7); g.fill();
     g.save(); g.translate(290, 1130); g.rotate(-0.6); g.fillStyle = 'rgb(255,255,255)'; g.beginPath(); g.roundRect(-18, -6, 36, 12, 6); g.fill(); g.fillRect(-18, -6, 9, 18); g.fillRect(9, -6, 9, 18); g.restore();
     g.strokeStyle = 'rgba(46,170,90,0.8)'; g.lineWidth = 4; for (let k = 1; k <= 2; k++) { g.beginPath(); g.arc(290, 1130, 34 + k * 14 + (f % 6), -0.9, 0.9); g.stroke(); g.beginPath(); g.arc(290, 1130, 34 + k * 14 + (f % 6), Math.PI - 0.9, Math.PI + 0.9); g.stroke(); }
+  } else if (mode === 3) { // answered: the call is open, a voice line moves
+    g.fillStyle = 'rgb(46,170,90)'; g.beginPath(); g.arc(290, 1092, 24, 0, 7); g.fill();
+    g.save(); g.translate(290, 1092); g.rotate(-0.6); g.fillStyle = 'rgb(255,255,255)'; g.beginPath(); g.roundRect(-13, -4, 26, 9, 4); g.fill(); g.fillRect(-13, -4, 7, 13); g.fillRect(6, -4, 7, 13); g.restore();
+    g.fillStyle = 'rgb(46,150,92)'; for (let k = 0; k < 9; k++) { const h = 8 + 26 * Math.abs(Math.sin(f * 0.55 + k * 1.3) * Math.sin(f * 0.21 + k * 0.7)); g.beginPath(); g.roundRect(234 + k * 13, 1160 - h / 2, 7, h, 3.5); g.fill(); }
   } else if (mode === 2) { // booked
     g.fillStyle = 'rgb(46,150,92)'; g.beginPath(); g.roundRect(222, 1100, 136, 52, 26); g.fill();
     text(g, 'Booked', 290, 1136, { font: '600 26px "Instrument Sans"', fill: 'rgb(255,255,255)' });

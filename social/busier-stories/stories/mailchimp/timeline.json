@@ -586,12 +586,12 @@
   {
    "w": "one:",
    "start": 36.164,
-   "end": 36.624,
+   "end": 36.704,
    "beat": 7
   },
   {
    "w": "can",
-   "start": 36.644,
+   "start": 36.724,
    "end": 36.864,
    "beat": 7
   },
@@ -614,74 +614,62 @@
    "beat": 7
   },
   {
-   "w": "gives",
+   "w": "is",
    "start": 38.324,
    "end": 38.464,
    "beat": 7
   },
   {
-   "w": "you",
+   "w": "one",
    "start": 38.484,
-   "end": 38.624,
+   "end": 38.704,
    "beat": 7
   },
   {
-   "w": "a",
-   "start": 38.644,
-   "end": 38.764,
-   "beat": 7
-  },
-  {
-   "w": "new",
+   "w": "system",
    "start": 38.724,
-   "end": 38.864,
-   "beat": 7
-  },
-  {
-   "w": "website,",
-   "start": 38.884,
-   "end": 39.424,
-   "beat": 7
-  },
-  {
-   "w": "and",
-   "start": 39.444,
-   "end": 39.584,
-   "beat": 7
-  },
-  {
-   "w": "an",
-   "start": 39.604,
-   "end": 39.744,
-   "beat": 7
-  },
-  {
-   "w": "AI",
-   "start": 39.764,
-   "end": 40.144,
-   "beat": 7
-  },
-  {
-   "w": "front",
-   "start": 40.164,
-   "end": 40.464,
-   "beat": 7
-  },
-  {
-   "w": "desk",
-   "start": 40.484,
-   "end": 40.864,
+   "end": 39.024,
    "beat": 7
   },
   {
    "w": "that",
-   "start": 40.884,
-   "end": 41.104,
+   "start": 39.044,
+   "end": 39.264,
+   "beat": 7
+  },
+  {
+   "w": "gets",
+   "start": 39.284,
+   "end": 39.504,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 39.524,
+   "end": 39.664,
+   "beat": 7
+  },
+  {
+   "w": "found,",
+   "start": 39.684,
+   "end": 40.224,
    "beat": 7
   },
   {
    "w": "answers",
-   "start": 41.124,
+   "start": 40.244,
+   "end": 40.704,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 40.724,
+   "end": 40.944,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 40.964,
    "end": 41.504,
    "beat": 7
   },

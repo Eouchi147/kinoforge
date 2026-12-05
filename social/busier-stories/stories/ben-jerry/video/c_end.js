@@ -63,23 +63,26 @@ export function chorDoor(C) {
 export function chorShop(C) {
   const { S, B, SETS, ramp, blink, settle } = C;
   const Sh = SETS.Sh, H = Sh.h;
-  const tBusier = S('Busier', 6), tNew = S('new', 6), tWeb = S('website', 6), tAI = S('AI', 6), tDesk = S('desk', 6), tAns = S('answers', 6), tBooks = S('books', 6), tDay = S('day', 6), tNight = S('night', 6), tCa = S('busierca', 6), DUR = C.DUR;
-  const shop0 = tBusier + 0.08, plinth0 = tBusier + 0.3, web0 = tNew - 0.12, web1 = tWeb + 0.12, phone0 = tAI - 0.12, ring0 = tDesk - 0.05, tag1L = tBooks + 0.04, wheel0 = tDay - 0.1, wheel1 = tNight + 0.25, tag2L = tNight + 0.1, lockL = tCa + 0.06;
+  const tBusier = S('Busier', 6), tSys = S('system', 6), tGets = S('gets', 6), tFound = S('found', 6), tAns = S('answers', 6), tCust = S('customer', 6), tBooks = S('books', 6), tDay = S('day', 6), tNight = S('night', 6), tCa = S('busierca', 6), DUR = C.DUR;
+  const shop0 = tBusier + 0.08, plinth0 = tSys - 0.05, map0 = tGets - 0.25, map1 = tFound - 0.08, pin0 = tFound - 0.1, pin1 = tFound + 0.08, phone0 = tAns - 0.15, ring0 = tAns - 0.05, ans0 = Math.min(tAns + 0.32, tCust - 0.1), tag1L = tBooks + 0.04, wheel0 = tDay - 0.1, wheel1 = tNight + 0.25, tag2L = tNight + 0.1, lockL = tCa + 0.06;
   const fold = (t, a, d = 0.38) => lerp(-Math.PI / 2, 0, ramp(t, a, a + d, 'b'));
   let screenKey = '';
   const night = (t) => ramp(t, wheel0, wheel1, 'io');
   const swing = (t, tl, amp = 1.1) => { if (t < tl) return amp; const w = t - tl; return amp * Math.exp(-w * 2.6) * Math.cos(w * 7.5); };
   function update(t, tp) {
     C.foldFlap(H.shopF, fold(t, shop0, 0.42)); C.foldFlap(H.plinthF, fold(t, plinth0, 0.36)); C.foldFlap(H.phoneF, fold(t, phone0, 0.34));
-    // the web page slides in on its rail
-    const wx = lerp(1560, 700, ramp(t, web0, web1, 'o')) + settle(t, web1, -8, 18, 6); H.web.position.set(wx, -780, 0); H.web.visible = t > web0 - 0.02;
-    // the phone rings, then shows Booked
-    const mode = t >= tBooks ? 2 : t >= ring0 ? 1 : 0, f2 = Math.floor(tp * 30);
-    const key = mode + ':' + (mode === 1 ? f2 : 0); if (key !== screenKey) { H.screen.userData.redraw({ mode, f: f2 }); screenKey = key; }
-    const ring = mode === 1 && tp < tAns + 0.15 ? 0.035 * Math.sin(tp * 70) : 0; H.phoneF.outer.rotation.z = ring;
+    // "gets you found": a paper street map slides in on its rail from the left (and back out before the card), then a pin drops onto the cafe and squashes as it lands
+    const mx = lerp(-520, 330, ramp(t, map0, map1, 'o')) - settle(t, map1, -8, 18, 6) - 900 * ramp(tp, lockL - 0.45, lockL - 0.05, 'i'); H.map.position.set(mx, -690, 0); H.map.visible = t > map0 - 0.02 && mx > -480;
+    const fall = 1 - ramp(tp, pin0, pin1, 'i'), sq = t > pin1 ? 0.18 * Math.exp(-(t - pin1) * 8) * Math.cos((t - pin1) * 18) : 0;
+    H.pin.position.set(30, -14 + 300 * fall, 0); H.pin.scale.set(1 + sq * 0.6, 1 - sq, 1); H.pin.visible = tp > pin0 - 0.02;
+    H.pinShadow.material.opacity = 0.35 * (1 - fall); H.pinShadow.scale.set(0.6 + 0.4 * (1 - fall), 0.6 + 0.4 * (1 - fall), 1); H.pinShadow.visible = tp > pin0;
+    // "answers every customer": the phone folds up ringing, the call is answered, then it shows Booked on "books"
+    const mode = t >= tBooks ? 2 : t >= ans0 ? 3 : t >= ring0 ? 1 : 0, f2 = Math.floor(tp * 30);
+    const key = mode + ':' + (mode === 1 || mode === 3 ? f2 : 0); if (key !== screenKey) { H.screen.userData.redraw({ mode, f: f2 }); screenKey = key; }
+    const ring = mode === 1 ? 0.035 * Math.sin(tp * 70) : 0; H.phoneF.outer.rotation.z = ring;
     // Booked tags swing in on their strings
-    placeHang(H.tag1, 790, lerp(-300, 860, ramp(tp, tag1L - 0.3, tag1L, 'o')), swing(tp, tag1L, -0.9) + 0.01 * Math.sin(tp * 1.7)); H.tag1.visible = tp > tag1L - 0.32;
-    placeHang(H.tag2, 640, lerp(-300, 900, ramp(tp, tag2L - 0.3, tag2L, 'o')), swing(tp, tag2L, -0.9) + 0.01 * Math.sin(tp * 1.5 + 1)); H.tag2.visible = tp > tag2L - 0.32;
+    placeHang(H.tag1, 900, lerp(-300, 720, ramp(tp, tag1L - 0.3, tag1L, 'o')) - 1100 * ramp(tp, lockL - 0.45, lockL - 0.05, 'i'), swing(tp, tag1L, -0.6) + 0.01 * Math.sin(tp * 1.7)); H.tag1.visible = tp > tag1L - 0.32 && tp < lockL;
+    placeHang(H.tag2, 886, lerp(-300, 836, ramp(tp, tag2L - 0.3, tag2L, 'o')) - 1100 * ramp(tp, lockL - 0.45, lockL - 0.05, 'i'), swing(tp, tag2L, -0.6) + 0.01 * Math.sin(tp * 1.5 + 1)); H.tag2.visible = tp > tag2L - 0.32 && tp < lockL;
     // day and night: the wheel turns, the night flat is flown in, windows and bulbs glow
     const n = night(t); H.wheel.rotation.z = -Math.PI * n;
     placeHang(H.night, 0, lerp(-80, 1300, n), 0); H.night.visible = n > 0.001;

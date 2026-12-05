@@ -161,7 +161,7 @@ export function buildScene(tl) {
   [[180, 360], [300, 520], [560, 340], [860, 560], [420, 430], [640, 600]].forEach(([sx, sy], k) => P('star' + k, K.star(800 + k), W('G', sx, sy), hash(k, 3), { z: 3.4, s: 0.6 + hash(k, 4) * 0.6, rest: 1.2 }));
   P('shop', K.shopFront(), W('G', 432, 836), 0.0, { z: 5, s: 0.95, mot: [IN(T('ask', 6) - L, [0, 1000, 0.05], 0.5)] });
   P('cust', null, W('G', 232, 1124), 0.04, { z: 6, s: 0.7, mot: [IN(T('customer', 6) - L, [-560, 80, -0.3])] });
-  const tCalls = T('calls', 6), tAI = T('AI', 6), tAns = T('answers', 6, 1), tBooks = T('books', 6);
+  const tCalls = T('calls', 6), tAI = T('answers', 6, 1), tAns = T('every', 6), tBooks = T('books', 6), tFound = T('found,', 6);
   P('phone', K.phone(), W('G', 652, 1062), 0.1, { z: 7, s: 0.8, mot: [IN(tCalls - L, [560, 260, 0.5]), SHAKE(tCalls, tAI - 0.1, 4.5)] });
   P('pscreen', K.phoneScreen(), [0, (K.PHONE.sy + K.PHONE.sh / 2)], 0, {
     parent: 'phone', z: 7.05, rest: 0,
@@ -177,10 +177,16 @@ export function buildScene(tl) {
   });
   P('ticket', K.ticket(), [0, -30], -0.04, { parent: 'phone', z: 7.1, s: 0.86, mot: [IN(tBooks - L, [0, 520, 0.3], 0.4)] });
   A({ anchor: 'phone', kind: 'mk', strokes: (() => { const s = []; for (let k = 0; k < 3; k++) { const pts = []; for (let i = 0; i <= 12; i++) { const a = -1.15 + i / 12 * 0.9; pts.push([96 + Math.cos(a) * (60 + k * 30), -196 + Math.sin(a) * (60 + k * 30)]); } s.push(pts); } return s; })(), t0: tCalls + 0.05, t1: tCalls + 0.45, w: 8, off: tAI - 0.1 });
-  A({ kind: 'txt', text: '?', x: W('G', 528, 520)[0], y: W('G', 528, 520)[1], size: 170, rot: 0.1, t0: T('hours?', 6) - 0.04, t1: T('hours?', 6) + 0.3, z: 4.5, off: T('website,', 6) - 0.3 });
+  A({ kind: 'txt', text: '?', x: W('G', 528, 520)[0], y: W('G', 528, 520)[1], size: 170, rot: 0.1, t0: T('hours?', 6) - 0.04, t1: T('hours?', 6) + 0.3, z: 4.5, off: tFound - 0.45 });
   A({ anchor: 'phone', kind: 'mk', strokes: loop(0, -30, 116, 62, 81, { turns: 1.08 }), t0: T('job,', 6) - 0.05, t1: T('job,', 6) + 0.32, w: 8, z: 7.3 });
-  P('web', K.websiteCard(), W('G', 640, 618), 0.05, { z: 8, mot: [IN(T('website,', 6) - L, [520, -460, 0.45], 0.46)] });
-  P('webT', tapeB, [-170, -160], -0.6, { parent: 'web', z: 8.2, mot: [IN(T('website,', 6) + 0.2, [-200, -260, -0.6], 0.3)] });
+  // "gets you found": a search card lands, the shop's result rises to the top on "found", a map pin drops on it
+  const tGets = T('gets', 6);
+  P('web', K.searchCard(), W('G', 640, 618), 0.05, { z: 8, mot: [IN(tGets - L, [520, -460, 0.45], 0.42)] });
+  P('webT', tapeB, [-170, -168], -0.6, { parent: 'web', z: 8.2, mot: [IN(tGets + 0.15, [-200, -260, -0.6], 0.3)] });
+  const rows = [[K.resultRow(491), -46, 76], [K.resultRow(492), 30, 76], [K.resultRow(493, true), 106, -152]];
+  rows.forEach(([S, y, dy], k) => P('row' + k, S, [0, y], (hash(k, 11) - 0.5) * 0.02, { parent: 'web', z: k === 2 ? 8.12 : 8.1, rest: 0.2,
+    mot: [IN(tGets + 0.05 + k * 0.06, [0, 40, 0], 0.25), { k: 'move', t: tFound - L, dur: k === 2 ? 0.42 : 0.34, to: [k === 2 ? 14 : 0, dy, 0] }] }));
+  P('pin', K.mapPin(), [168, -82], 0.12, { parent: 'web', z: 8.3, mot: [IN(tFound + 0.2, [60, -420, 0.5], 0.3)] });
   P('sun', K.sun(), W('G', 250, 400), 0, { z: 3.6, mot: [IN(T('day', 6) - L, [-380, -560, -1.2])] });
   const tLock = T('busier.ca', 6);
   P('lock', K.lockCard(), W('G', 480, 770), -0.012, { z: 20, rest: 0, mot: [IN(tLock - 0.06, [0, 1250, 0.1], 0.46)] });
@@ -265,6 +271,13 @@ export function pose(p, t) {
       }
     } else if (m.k === 'shake') {
       if (t >= m.t0 && t < m.t1) extra = Math.max(extra, m.amp);
+    } else if (m.k === 'move') {
+      const t0 = m.t - m.dur;
+      if (tq >= t0) {
+        const u = clamp((tq - t0) / m.dur), k = E.inOutCubic(u);
+        dx += m.to[0] * k; dy += m.to[1] * k; dr += m.to[2] * k;
+        if (u < 1) { lift = Math.max(lift, Math.sin(Math.PI * u)); moving = true; }
+      }
     } else if (m.k === 'nudge') {
       const u = (tq - m.t + 0.05) / 0.4;
       if (u > 0 && u < 1) { lift = Math.max(lift, 0.6 * Math.sin(Math.PI * u)); moving = true; }

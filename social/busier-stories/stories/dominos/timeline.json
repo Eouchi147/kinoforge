@@ -1,5 +1,5 @@
 {
- "duration": 46.344,
+ "duration": 46.345,
  "words": [
   {
    "w": "A",
@@ -610,84 +610,72 @@
   {
    "w": "Busier",
    "start": 35.954,
-   "end": 36.574,
+   "end": 36.654,
    "beat": 6
   },
   {
-   "w": "gives",
-   "start": 36.594,
+   "w": "is",
+   "start": 36.674,
    "end": 36.814,
    "beat": 6
   },
   {
-   "w": "you",
+   "w": "one",
    "start": 36.834,
-   "end": 36.954,
+   "end": 37.054,
    "beat": 6
   },
   {
-   "w": "a",
-   "start": 36.914,
-   "end": 37.034,
-   "beat": 6
-  },
-  {
-   "w": "new",
-   "start": 36.994,
-   "end": 37.134,
-   "beat": 6
-  },
-  {
-   "w": "website,",
-   "start": 37.154,
-   "end": 37.694,
-   "beat": 6
-  },
-  {
-   "w": "and",
-   "start": 37.714,
-   "end": 37.854,
-   "beat": 6
-  },
-  {
-   "w": "an",
-   "start": 37.874,
-   "end": 38.014,
-   "beat": 6
-  },
-  {
-   "w": "AI",
-   "start": 38.034,
-   "end": 38.414,
-   "beat": 6
-  },
-  {
-   "w": "front",
-   "start": 38.434,
-   "end": 38.734,
-   "beat": 6
-  },
-  {
-   "w": "desk",
-   "start": 38.754,
-   "end": 39.134,
+   "w": "system",
+   "start": 37.074,
+   "end": 37.374,
    "beat": 6
   },
   {
    "w": "that",
-   "start": 39.154,
-   "end": 39.374,
+   "start": 37.394,
+   "end": 37.534,
+   "beat": 6
+  },
+  {
+   "w": "gets",
+   "start": 37.554,
+   "end": 37.774,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 37.794,
+   "end": 37.934,
+   "beat": 6
+  },
+  {
+   "w": "found,",
+   "start": 37.954,
+   "end": 38.494,
    "beat": 6
   },
   {
    "w": "answers",
-   "start": 39.394,
-   "end": 39.854,
+   "start": 38.514,
+   "end": 38.974,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 38.994,
+   "end": 39.214,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 39.234,
+   "end": 39.774,
    "beat": 6
   },
   {
    "w": "and",
-   "start": 39.874,
+   "start": 39.794,
    "end": 40.014,
    "beat": 6
   },
@@ -803,7 +791,7 @@
     "k": "words",
     "t": ""
    },
-   "end": 43.544
+   "end": 43.545
   }
  ],
  "hook": "",

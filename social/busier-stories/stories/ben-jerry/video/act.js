@@ -28,8 +28,9 @@
 //  B5 door      the lesson. Ben, alone, looks at the booklet, shrugs ("expert"), tosses it ("start."), opens the door
 //               ("opening the door"): warm light floods out.
 //  B6 shop      Ben wedges the door open ("keep it open."); the door set folds down and a present-day cafe pops up
-//               ("Busier"); a paper web page slides in ("website"), a paper phone rises and rings ("AI front desk",
-//               "answers"), a "Booked" tag swings in ("books the job"); the sun and moon swap on their wheel ("day and
+//               ("Busier"), its plinth on "system"; a paper street map slides in and a pin drops on the cafe ("found"),
+//               a paper phone folds up, rings and is answered ("answers every customer"), a "Booked" tag swings in
+//               ("books the job"); the sun and moon swap on their wheel ("day and
 //               night") and a second "Booked" lands; the Busier card drops on strings ("busier.ca") and holds.
 // Puppets and props are sampled on twos; camera, light and transitions on ones.
 import * as THREE from 'three';

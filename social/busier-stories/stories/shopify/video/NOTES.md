@@ -1,6 +1,6 @@
 # shopify: "The snowboard shop" as a pixel game
 
-45.444 s, 1363 frames, 30 fps, 1080x1920. Drawn in code into a 180x320 palette-index buffer, lit per pixel with 2x2
+44.909 s, 1347 frames (after the 5 Dec re-voice), 30 fps, 1080x1920. Drawn in code into a 180x320 palette-index buffer, lit per pixel with 2x2
 ordered dither, scaled 6x with nearest neighbour (12x in the two punch-ins). Engine and look adapted from
 `social/busier-stories/scenes/pixel/` (copied, the old folder is untouched).
 
@@ -35,10 +35,12 @@ fixed time.
 8. Town map: 2x on the first shop until "four", then the wide map fills with tiny shop fronts; the number is in words
    (the script says "four hundred thousand", so no digits).
 9. Lesson: summit at sunrise, item-get pose, the machine's scrap in the snow, the lesson typed on a wood tablet.
-10. Busier: barber next to an anvil ("You shouldn't have to build yours."), anvil vanishes on "yours", sign lights on
-    "business", website window on "website", phone NPC and desk on "AI front desk", rings and answers, "Booked" plus coin
+10. Busier (re-keyed 5 Dec to "Busier is one system that gets you found, answers every customer and books the job"):
+    barber next to an anvil ("You shouldn't have to build yours."), anvil vanishes on "yours", sign lights on "system",
+    a search window opens and the barber's result climbs from the bottom to the top slot with a sparkle on "found",
+    the phone NPC hops in behind a little desk, rings and answers through "answers every customer", "Booked" plus coin
     collect on "books", day to night on "day and night" with a second booking, lockup on "busier.ca" (holds, ring
-    breathing, node pulsing, snow still falling behind).
+    breathing, node pulsing, snow still falling behind). No on-screen "website", "AI" or "front desk".
 
 HUD: hearts, LEVEL 2004 / 2006 (only years the narration says), coin icon with no number in the Busier beat.
 

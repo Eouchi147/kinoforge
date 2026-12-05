@@ -1,5 +1,5 @@
 {
- "duration": 50.253,
+ "duration": 50.254,
  "words": [
   {
    "w": "Two",
@@ -664,84 +664,72 @@
   {
    "w": "open.",
    "start": 39.277,
-   "end": 39.817,
+   "end": 39.897,
    "beat": 6
   },
   {
    "w": "Busier",
-   "start": 39.837,
+   "start": 39.917,
    "end": 40.537,
    "beat": 6
   },
   {
-   "w": "gives",
+   "w": "is",
    "start": 40.557,
    "end": 40.697,
    "beat": 6
   },
   {
-   "w": "you",
+   "w": "one",
    "start": 40.717,
-   "end": 40.857,
+   "end": 40.937,
    "beat": 6
   },
   {
-   "w": "a",
-   "start": 40.877,
-   "end": 40.997,
-   "beat": 6
-  },
-  {
-   "w": "new",
+   "w": "system",
    "start": 40.957,
-   "end": 41.097,
-   "beat": 6
-  },
-  {
-   "w": "website,",
-   "start": 41.117,
-   "end": 41.577,
-   "beat": 6
-  },
-  {
-   "w": "and",
-   "start": 41.597,
-   "end": 41.817,
-   "beat": 6
-  },
-  {
-   "w": "an",
-   "start": 41.837,
-   "end": 41.977,
-   "beat": 6
-  },
-  {
-   "w": "AI",
-   "start": 41.997,
-   "end": 42.377,
-   "beat": 6
-  },
-  {
-   "w": "front",
-   "start": 42.397,
-   "end": 42.697,
-   "beat": 6
-  },
-  {
-   "w": "desk",
-   "start": 42.717,
-   "end": 43.097,
+   "end": 41.257,
    "beat": 6
   },
   {
    "w": "that",
-   "start": 43.117,
-   "end": 43.257,
+   "start": 41.277,
+   "end": 41.417,
+   "beat": 6
+  },
+  {
+   "w": "gets",
+   "start": 41.437,
+   "end": 41.737,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 41.757,
+   "end": 41.897,
+   "beat": 6
+  },
+  {
+   "w": "found,",
+   "start": 41.917,
+   "end": 42.377,
    "beat": 6
   },
   {
    "w": "answers",
-   "start": 43.277,
+   "start": 42.397,
+   "end": 42.857,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 42.877,
+   "end": 43.097,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 43.117,
    "end": 43.737,
    "beat": 6
   },
@@ -790,7 +778,7 @@
   {
    "w": "busier.ca",
    "start": 45.917,
-   "end": 47.093,
+   "end": 47.094,
    "beat": 6
   }
  ],
@@ -863,7 +851,7 @@
     "k": "words",
     "t": ""
    },
-   "end": 47.453
+   "end": 47.454
   }
  ],
  "hook": "",

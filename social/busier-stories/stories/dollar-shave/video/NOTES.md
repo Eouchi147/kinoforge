@@ -1,7 +1,7 @@
 # "The $4,500 video" as a 1930s rubber-hose theatrical short
 
 47.5 s (timeline `duration` 47.491), 1080x1920, 30 fps, two-strip colour, drawn entirely in code on a 2D canvas and
-rendered with `harness/render.cjs`. Built 5 Dec 2026 from the look Sam picked in `scenes/vintage/` (engine copied, the
+rendered with `harness/render.cjs`. Built 5 Dec 2026 (desk shot re-keyed the same day to the new Busier line: "one system that gets you found, answers every customer and books the job") from the look Sam picked in `scenes/vintage/` (engine copied, the
 old folder untouched). Not committed. Cost: 0 USD.
 
 ## What is on screen (every time is looked up from `../timeline.json` by word and beat)
@@ -18,7 +18,7 @@ old folder untouched). Not committed. Cost: 0 USD.
 | 7 director | beat 4 | Stage, spotlight: the director (beret, jodhpurs, megaphone) shouts on "said", points at the small bag on "video", spreads his arms on "would cost"; top hats bob up in the house on "most companies"; on "fifty" a fat money bag drops on the seesaw and catapults the small one, which lands dizzy on the fat one's hat. |
 | 8 lesson | beat 5 | Title card, two pages: "The lesson" / "You don't need" / "a big budget." (the fat bag deflates on "budget."), then "You need a" / "clear, honest" / "pitch," / "with some" / "personality." (the razor pops up, tips its boater and winks). |
 | 9 street | beat 6 | A crowd bounces along the sidewalk and across the street to the barber shop; the door swings open on "ready" and they file in. Barber pole turning, sun with a face. |
-| 10 desk | "Busier" | Front desk: the shade rolls up on "website"; the candlestick telephone wakes on "AI", rings and answers on "answers", stamps Booked on "books"; on "night." the sun sets, the moon rises, the room goes teal, the lamp glows and it stamps Booked again. |
+| 10 desk | "Busier" | Inside the barber shop: the shade rolls up on "gets"; on "found" a signpost with a pointing glove springs up in the street outside and the passers-by turn toward the shop; the candlestick telephone rings, wakes and answers on "answers" and talks through "every customer"; it stamps Booked on "books"; on "night." the sun sets, the moon rises, the room goes teal, the lamp glows and it stamps Booked again. |
 | 11 lockup | "busier.ca" | Iris opens on the Busier lockup inside the Deco frame; rays turn, sparkles; held to the last frame. |
 
 Irises on beat changes (0 to 1, 2 to 3, 4 to 5, 6 to 7, 7 to 8, 8 to 9, 10 to 11), hard cuts inside a beat 3 frames

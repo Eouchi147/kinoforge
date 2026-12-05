@@ -32,11 +32,13 @@ warm coral `#ff6b4a`. Busier blue `#2f7df6` and `#79b4ff` only appear in the las
   its word, and the underline and a ripple land on "dollars" (it bookends the hook layout).
 - Beat 6: a cream circle wipes in from the counter. "The lesson", then each word rises on its spoken word, with "keep
   asking for." in coral. Five customers keep popping coral question bubbles. All their bubbles merge into one.
-- Beat 7: the big navy bubble shows "?", then "can I book?" word by word. On "Busier" it morphs into a phone, and the line
-  travels into its chat. A shopfront builds on "new website", the phone shows that shop's site, an AI star pops on "AI",
-  the phone ripples on "front desk", and a blue reply arrives on "answers". A slot fills "Booked" on "books" (tick on
-  "job"). Day turns to dusk and then night (sun sets, moon and stars, shop windows light up) and a second slot fills
-  "Booked" on "night".
+- Beat 7 (re-keyed 5 Dec to "Busier is one system that gets you found, answers every customer and books the job"): the
+  big navy bubble shows "?", then "can I book?" word by word. On "Busier" it morphs into a phone, and the line travels
+  into its chat. A shopfront builds on "one". On "system" a blue frame draws round shop and phone, the shop snaps in and
+  a blue clasp locks them into one unit. On "gets you found" the phone shows a search: the shop's result rises to the top
+  with a pin, and a big pin drops onto the shop. On "answers" and "customer" the phone ripples and a blue reply arrives.
+  A slot fills "Booked" on "books" (tick on "job"). Day turns to dusk and then night (sun sets, moon and stars, shop
+  windows light up) and a second slot fills "Booked" on "night". There is no on-screen "website", "AI" or "front desk".
   On "busier.ca" the shop sinks, the ring draws on, the phone shrinks into the node, which pops onto the ring at 45 degrees
   with overshoot, the wordmark slides out from behind the mark, and "More booked customers." and "busier.ca" rise in. The
   hold has life: glow breathing, a highlight travelling round the ring, node ripples, stars, the grid drifting and grain.
@@ -49,7 +51,9 @@ Wipes between colour fields are circles. The outgoing scene is drawn outside the
   primitives (figure, envelope, bubble, odometer digit, confetti, motion blur).
 - Timeline: fetched from `../timeline.json` (the brief's `../../stories/<id>/timeline.json` resolves to a non-existent
   path from this folder; `../timeline.json` is the same file). Every cue is a word lookup (`buildKeys`), so a re-voice
-  re-times the film with no code edits, as long as the words of the script stay the same.
+  re-times the film with no code edits, as long as the words of the script stay the same. `buildKeys` throws on
+  any missing word, any non-finite key, or a lesson that is not exactly 8 words, so a script change fails loudly
+  instead of silently.
 
 ## Render (from the repo root)
 ```

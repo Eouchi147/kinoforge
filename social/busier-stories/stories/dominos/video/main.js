@@ -172,6 +172,7 @@ async function boot() {
     ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1;
   }
 
+  if (tl.missing.length) console.error('timeline misses: ' + tl.missing.join(', ')); else console.log('timeline: all word lookups found');
   window.KF = { width: W, height: H, fps: 30, duration: tl.duration, canvas, render: async (i, t) => render(i, t) };
   window.KF_READY = true;
 }

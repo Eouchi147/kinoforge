@@ -25,12 +25,13 @@
 //                                 deflates) / "You need a clear, honest pitch, with some personality." (the razor tips
 //                                 its boater on "personality").
 //  9 street    beat 6 .. Busier   The crowd bounces up to the barber shop; the door opens on "ready".
-// 10 desk      Busier .. busier.ca  The front desk: the shade rolls up on "website", the candlestick telephone wakes on
-//                                 "AI", answers on "answers", stamps Booked on "books", the sun and moon swap on "day and
-//                                 night" and it books again.
+// 10 desk      Busier .. busier.ca  Inside the barber shop: the shade rolls up on "gets" and on "found" a signpost with a
+//                                 pointing glove springs up outside, turning the passers-by toward the shop; the candlestick
+//                                 telephone rings, wakes and answers on "answers" and talks through "every customer", stamps
+//                                 Booked on "books", the sun and moon swap on "day and night" and it books again.
 // 11 lockup    busier.ca .. end   Iris opens on the Busier lockup in an Art Deco frame (crisp, drawn after the film pass).
 import { S, use, TAU, clamp, lerp, smooth, hash, rot, n1, INK, WHITE, P, seg, line, shape, ell, spline, poly, rrect, star, fill, qcurve } from './ink.js';
-import { POSE0, FOUNDER, DIRECTOR, solve, drawActor, walker, bowler, beret, face } from './cast.js';
+import { POSE0, FOUNDER, DIRECTOR, solve, drawActor, walker, bowler, beret, face, glove } from './cast.js';
 import { local, server, SRV, machine, razor, clock, bag, phone, ledger, stamp, sun, moon, envelope, box, cloud, spark, impact, puff, sweat, takeLines, sparkle, dizzy, speedLines, clapper, screen, SCR, shutter, pole, seesaw, shade, mix } from './props.js';
 import { WH, ST, SH as STR, IN, makeWarehouse, makeStage, makeStreet, makeInside, makeDesk, blit, rgba } from './sets.js';
 import { CARD, makeCard, rays, drawCard, landWord, fitFont, lockup } from './cards.js';
@@ -218,14 +219,15 @@ export function create(cv, W, H, q, tl) {
   }
 
   // ---- shot 10: desk
-  const s10 = SHOTS[10], tNew = ws('new', 6), tSite = ws('website', 6), tAI = ws('ai', 6), tFront = ws('front', 6), tDesk = ws('desk', 6), tAns = ws('answers', 6), tBooks = ws('books', 6), tDay = ws('day', 6), tNight = ws('night', 6);
+  const s10 = SHOTS[10], tGets = ws('gets', 6), tFound = ws('found', 6), tAns = ws('answers', 6), tCust = we('customer', 6), tBooks = ws('books', 6), tDay = ws('day', 6), tNight = ws('night', 6);
   const PH = new Tracks({ eo: 0.05, pop: 1, mo: 0, sm: 0.4, brL: 0, brR: 0, lid: 0.0, lift: 0, ring: 0, sq: 0, hx: 250, hy: -230, lk0: 0, lk1: 0, talk: 0 });
   {
+    // asleep on the counter until a customer calls: it rings, wakes with a start, answers on "answers", talks through "every customer"
     const p = PH; p.set(-1, { eo: 0.05, sm: 0.5 });
-    p.to(tAI - 0.06, 0.06, { eo: 1, pop: 1.5, brL: 14, brR: 14 }, 'out').to(tAI + 0.06, 0.14, { pop: 1 });
-    p.to(tFront - 0.1, 0.18, { sq: -0.14, hx: 200, hy: -760, mo: 0.5, sm: 0.8 }, 'out').to(tDesk - 0.06, 0.16, { sq: 0, hx: 250, hy: -230, mo: 0.2, sm: 1 }, 'back');
-    p.to(tAns - 0.4, 0.05, { ring: 1, lk0: 0.6, lk1: 0.2, brL: 10, brR: 10 }).to(tAns, 0.12, { ring: 0, lift: 1 }, 'out').to(tAns + 0.1, 0.05, { talk: 1, lk0: -0.6, lk1: 0 });
-    p.to(tBooks - 0.22, 0.12, { hx: 270, hy: -480, talk: 0, mo: 0.2 }, 'out').to(tBooks - 0.02, 0.05, { hx: 368, hy: -62, sq: 0.1 }, 'in').to(tBooks + 0.08, 0.16, { hx: 250, hy: -230, sq: 0, sm: 1, lk0: 0, lk1: 0 });
+    p.to(tAns - 0.55, 0.05, { ring: 1 });
+    p.to(tAns - 0.3, 0.06, { eo: 1, pop: 1.5, brL: 14, brR: 14, sq: -0.14, mo: 0.5, sm: 0.6, lk0: 0.6, lk1: 0.2 }, 'out').to(tAns - 0.18, 0.14, { pop: 1, sq: 0, sm: 1, brL: 10, brR: 10 }, 'back');
+    p.to(tAns - 0.02, 0.12, { ring: 0, lift: 1 }, 'out').to(tAns + 0.1, 0.05, { talk: 1, lk0: -0.6, lk1: 0 });
+    p.to(Math.max(tCust, tBooks - 0.22), 0.12, { hx: 270, hy: -480, talk: 0, mo: 0.2 }, 'out').to(tBooks - 0.02, 0.05, { hx: 368, hy: -62, sq: 0.1 }, 'in').to(tBooks + 0.08, 0.16, { hx: 250, hy: -230, sq: 0, sm: 1, lk0: 0, lk1: 0 });
     p.to(tNight - 0.32, 0.05, { ring: 1 }).to(tNight - 0.12, 0.08, { ring: 0, hx: 270, hy: -480 }, 'out').to(tNight + 0.08, 0.05, { hx: 362, hy: -26, sq: 0.1 }, 'in').to(tNight + 0.18, 0.16, { hx: 250, hy: -230, sq: 0, sm: 1, talk: 0, lift: 0 });
   }
 
@@ -599,7 +601,7 @@ export function create(cv, W, H, q, tl) {
   // -------------------------------------------------------------- 10 desk
   DRAW.desk = (X) => {
     const { tc, t, ph, pz } = X; const Wn = IN.win;
-    const up = E.out(clamp((tc - tSite + 0.06) / 0.3)); const nk = E.io(clamp((tc - tNight + 0.08) / 0.3)); const dayB = tc > tDay && tc < tNight ? Math.sin(clamp((tc - tDay) / 0.3) * PI) : 0;
+    const up = E.out(clamp((tc - tGets + 0.06) / 0.3)); const sign = E.back(clamp((tc - tFound + 0.08) / 0.28)); const nk = E.io(clamp((tc - tNight + 0.08) / 0.3)); const dayB = tc > tDay && tc < tNight ? Math.sin(clamp((tc - tDay) / 0.3) * PI) : 0;
     const PX = 340, PY = 1088, PS = 1.12, LX = 660, LY = 1094, LS = 0.86;
     const pp = PH.at(tc);
     const marks = [{ row: 1, k: clamp((tc - tBooks) / 0.06), a: -0.08 }, { row: 3, k: clamp((tc - tNight - 0.13) / 0.06), a: 0.05 }];
@@ -612,15 +614,22 @@ export function create(cv, W, H, q, tl) {
         const sky = c.createLinearGradient(0, Wn.y, 0, Wn.y + Wn.h); sky.addColorStop(0, mix('#f3d9a0', '#132a2a', nk)); sky.addColorStop(1, mix('#f8ecd0', '#24433f', nk)); c.fillStyle = sky; c.fillRect(Wn.x, Wn.y, Wn.w, Wn.h);
         if (nk > 0) for (let k = 0; k < 16; k++) { c.fillStyle = `rgba(255,240,200,${nk * (0.5 + 0.5 * Math.sin(tc * 5 + k))})`; c.beginPath(); c.arc(Wn.x + hash(k) * Wn.w, Wn.y + hash(k * 3) * Wn.h * 0.7, 2.5, 0, TAU); c.fill(); }
         for (const [bx, bw, bh] of [[Wn.x - 10, 110, 150], [Wn.x + 110, 90, 210], [Wn.x + 210, 140, 130], [Wn.x + 330, 90, 180]]) { c.fillStyle = mix(P.coralL, '#1b3533', nk); c.fillRect(bx, Wn.y + Wn.h - bh, bw, bh); for (let yy = Wn.y + Wn.h - bh + 20; yy < Wn.y + Wn.h - 20; yy += 40) for (let xx = bx + 14; xx < bx + bw - 16; xx += 30) { c.fillStyle = nk > 0.5 ? 'rgba(255,214,120,0.9)' : 'rgba(110,42,32,0.45)'; c.fillRect(xx, yy, 12, 20); } }
-        const sy = Wn.y + 150 + nk * 400 - dayB * 30; if (nk < 1) sun(c, Wn.x + 120, sy, 62, { t: tc, f: { eo: 1, sm: 1, mo: dayB * 0.5, pop: 1 + dayB * 0.3 } });
+        const sy = Wn.y + 105 + nk * 440 - dayB * 30; if (nk < 1) sun(c, Wn.x + 88, sy, 54, { t: tc, f: { eo: 1, sm: 1, mo: dayB * 0.5, pop: 1 + dayB * 0.3 } });
         if (nk > 0) moon(c, Wn.x + 270, Wn.y + 520 - nk * 380, 64, { f: { eo: 0.06, sm: 0.7 } });
+        // "found": a signpost with a pointing glove springs up in the street outside and the passers-by turn toward the shop
+        if (sign > 0) { local(c, Wn.x + 150, Wn.y + Wn.h + 10, 0.08 * Math.sin((tc - tFound) * 9) * Math.exp(-Math.max(0, tc - tFound) * 3), 0.8 * sign, () => {
+          c.scale(-1, 1); shape(rrect(-10, -330, 20, 330, 6), P.woodD); shape(poly([[-170, -320], [40, -320], [80, -270], [40, -220], [-170, -220]], true, 0.6), P.ochre);
+          line(seg(-150, -300, 20, -300), S.ink * 0.6, P.gold); glove(-40, -270, 0, 'point', 1, 1.1); }); }
+        if (up > 0) for (let j = 0; j < 5; j++) { const te = tGets + j * 0.18; const a = (tc - te) / 2.2; if (a <= 0) continue; const turned = tc > tFound + 0.1 + j * 0.08;
+          const x = turned ? lerp(Wn.x - 60 + Math.min(a, 0.45) * 520, Wn.x + 120, clamp((tc - tFound - 0.1 - j * 0.08) / 1.2)) - j * 46 : Wn.x - 60 + a * 520 - j * 46;
+          walker(c, x, Wn.y + Wn.h - 6, 0.26, j + 30, tc * 12 + j, { joy: 1, dir: turned ? -1 : 1, jump: turned ? Math.abs(Math.sin(tc * 7 + j)) * 30 : 0 }); }
         c.restore();
         shade(c, Wn, up, tc);
-        if (up > 0.9 && tc < tSite + 0.9) for (let k = 0; k < 3; k++) sparkle(c, Wn.x + 60 + k * 130, Wn.y + 80 + (k % 2) * 200, 30, (tc - tSite - 0.2 - k * 0.1) / 0.5);
+        for (let k = 0; k < 3; k++) sparkle(c, Wn.x + 120 + k * 110, Wn.y + 120 + (k % 2) * 160, 30, (tc - tFound - 0.15 - k * 0.1) / 0.5);
       },
       fg: (c) => { blit(c, L.desk); },
       cel2: (c) => {
-        // the ledger and the telephone (the AI front desk) on the counter
+        // the ledger and the telephone (the shop's line that answers every customer) on the counter
         ledger(c, LX, LY, LS, marks);
         // the banker's lamp comes on at night
         local(c, 930, 1086, 0, 0.9, () => { shape(rrect(-60, -16, 120, 16, 6), P.gold); line(seg(0, -16, 0, -190), S.ink * 3); shape(spline([[-110, -170], [0, -240], [110, -170], [90, -150], [-90, -150]]), P.teal); });

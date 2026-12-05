@@ -23,6 +23,11 @@ Canvas 2D page, 1080x1920, 30 fps, length from `../timeline.json` (46.344 s now)
 - Lockup: drawn as vector on a printed card (ring stroke 18% of diameter in #2f7df6, node #79b4ff at 45 degrees upper
   right, Instrument Sans 600 wordmark, tagline, busier.ca), pressed onto the collage on `busier.ca`, taped, highlighter
   under the tagline, held to the last frame with camera drift. Centred on the safe area (x 480).
+- Busier beat (re-keyed 5 Dec 2026 to "one system that gets you found, answers every customer and books the job"):
+  a search card lands on "gets", the shop's result row rises to the top and a paper map pin drops on it on "found";
+  the phone stops ringing, lights and shows a voice wave on "answers every customer"; the Booked ticket slides in on
+  "books"; sun on "day", moon nudge on "night"; lockup on "busier.ca". No "website", "AI" or "front desk" anywhere.
+  A missed word lookup now logs `WORD NOT FOUND` and the boot logs `timeline: all word lookups found` when clean.
 - Only narrated words on screen (its pizza tasted like CARDBOARD, 2009, Domino's, brand study, price, convenience,
   taste, first, tied for last, recipe, two years, cardboard, early 2010, sales, US stores, more than, 14%, the lesson
   lines) plus Booked and the lockup. Fake print is drawn as grey bars, never letters. No logos, no likenesses.

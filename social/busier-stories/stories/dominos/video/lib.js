@@ -45,6 +45,7 @@ export function makeTimeline(tl) {
   const norm = (s) => String(s).toLowerCase().replace(/[‘’]/g, "'").replace(/[^a-z0-9%']/g, '');
   const words = tl.words.map((w, i) => ({ ...w, i, n: norm(w.w) }));
   const beats = tl.beats;
+  const missing = [];
   function word(text, beat, nth = 0) {
     const n = norm(text);
     let k = 0;
@@ -52,7 +53,8 @@ export function makeTimeline(tl) {
       if (w.beat === beat && w.n === n) { if (k === nth) return w; k++; }
     }
     const b = beats[beat];
-    console.warn('word not found', text, beat, nth);
+    missing.push(`${text}@${beat}#${nth}`);
+    console.error('WORD NOT FOUND', text, beat, nth);
     return { start: b.start + 0.4, end: b.start + 0.8, w: text };
   }
   return {
@@ -60,6 +62,7 @@ export function makeTimeline(tl) {
     beats,
     words,
     word,
+    missing,
     t: (text, beat, nth = 0) => word(text, beat, nth).start,
     e: (text, beat, nth = 0) => word(text, beat, nth).end,
     beat: (i) => beats[i],

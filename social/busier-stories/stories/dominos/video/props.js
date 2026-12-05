@@ -389,7 +389,7 @@ export function labelStrip(text, { w = 230, h = 74, font = '600 $px KOswald', si
     },
   });
 }
-function miniShop(x, cx, cy, sc, seed, night = false) {
+export function miniShop(x, cx, cy, sc, seed, night = false) {
   x.save(); x.translate(cx, cy); x.scale(sc, sc);
   const wall = new Path2D(); wall.rect(-60, -70, 120, 120);
   x.fillStyle = tilePattern(x, 'news', seed); x.fill(wall);
@@ -648,6 +648,43 @@ export function filmStrip(seed = 461, w = 940, h = 150) {
         halftone(x, [fx, -h / 2 + 32, fx + fw, h / 2 - 32], (px, py) => 0.15 + 0.25 * clamp((py + 40) / 80) + (Math.hypot(px - fx - fw * 0.5, py + 2) < 26 ? 0.5 : 0), { step: 4.5, col: '#1d1a17' });
         x.restore();
       }
+    },
+  });
+}
+
+// a search card: a blank search bar and result rows (the rows are separate props so the shop can rise to the top)
+export function searchCard() {
+  return sheet({
+    w: 430, h: 340, tile: 'white', seed: 471, torn: '', blur: 5, draw: (x) => {
+      x.fillStyle = '#24211e'; x.fillRect(-215, -170, 430, 26);
+      x.fillStyle = C.white; for (let k = 0; k < 3; k++) { x.beginPath(); x.arc(-194 + k * 18, -157, 5, 0, TAU); x.fill(); }
+      x.strokeStyle = C.ink; x.lineWidth = 3; x.beginPath(); x.roundRect(-190, -132, 380, 44, 22); x.stroke();
+      x.lineWidth = 4; x.beginPath(); x.arc(-162, -112, 10, 0, TAU); x.stroke();
+      x.beginPath(); x.moveTo(-155, -105); x.lineTo(-146, -96); x.stroke();
+      x.fillStyle = 'rgba(40,34,28,0.35)'; x.fillRect(-132, -114, 120, 6);
+    },
+  });
+}
+export function resultRow(seed, ours = false) {
+  return sheet({
+    w: 394, h: 74, tile: ours ? 'card' : 'news', seed, torn: '', blur: 3, pad: 20, draw: (x) => {
+      x.save(); x.beginPath(); x.rect(-188, -30, 92, 60); x.clip();
+      x.fillStyle = tilePattern(x, 'news', seed + 1); x.fillRect(-188, -30, 92, 60);
+      halftone(x, [-188, -30, -96, 30], (px, py) => 0.12 + 0.3 * clamp((py + 30) / 60), { step: 4.5 });
+      if (ours) miniShop(x, -142, 8, 0.55, seed + 2); else { x.fillStyle = 'rgba(40,34,28,0.45)'; x.fillRect(-170, -6, 56, 30); }
+      x.restore();
+      textBars(x, -82, -20, ours ? 220 : 190, 1, { th: 9, lh: 16, seed: seed + 3, col: ours ? 'rgba(29,26,23,0.8)' : 'rgba(40,34,28,0.45)', ragged: false });
+      textBars(x, -82, 2, 250, 2, { th: 5, lh: 12, seed: seed + 4, col: 'rgba(40,34,28,0.4)' });
+    },
+  });
+}
+export function mapPin(seed = 481) {
+  return piece({
+    w: 90, h: 130, pad: 18, blur: 3.5, paint: (x) => {
+      const p = new Path2D(); p.moveTo(0, 62); p.bezierCurveTo(-20, 30, -44, 6, -44, -18); p.arc(0, -18, 44, Math.PI, 0); p.bezierCurveTo(44, 6, 20, 30, 0, 62); p.closePath();
+      x.fillStyle = tilePattern(x, 'hot', seed); x.fill(p);
+      x.save(); x.clip(p); halftone(x, [-46, -64, 46, 64], (px, py) => 0.1 + 0.32 * clamp((px + py) / 100 + 0.5), { step: 5, col: C.hotDeep }); x.restore();
+      x.fillStyle = tilePattern(x, 'white', seed + 1); x.beginPath(); x.arc(0, -18, 16, 0, TAU); x.fill();
     },
   });
 }

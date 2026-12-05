@@ -35,11 +35,14 @@ function buildKeys(tl) {
     they: s('they', 4), never: s('never', 4), took: s('took', 4), outside: s('outside', 4), investment: s('investment', 4),
     in5: s('in', 5), y2021: s('2021', 5), intuit: s('intuit', 5), agreed: s('agreed', 5), buy: s('buy', 5), mailchimp: s('mailchimp', 5), twelve5: s('twelve', 5), billion5: s('billion', 5), dollars5: s('dollars', 5),
     the6: s('the', 6), lesson: s('lesson', 6), customers6: s('customers', 6), keep: s('keep', 6),
-    often: s('often', 7), simplest: s('simplest', 7), can: s('can', 7), I7: s('i', 7), book: s('book', 7), busier: s('busier', 7), new7: s('new', 7), website: s('website', 7),
-    ai: s('ai', 7), front: s('front', 7), desk: s('desk', 7), answers: s('answers', 7), books: s('books', 7), job: s('job', 7), day7: s('day', 7), night: s('night', 7), url: s('busierca', 7),
+    often: s('often', 7), simplest: s('simplest', 7), can: s('can', 7), I7: s('i', 7), book: s('book', 7), busier: s('busier', 7), one7: s('one', 7, 1), system: s('system', 7),
+    gets: s('gets', 7), found: s('found', 7), answers: s('answers', 7), every7: s('every', 7), customer: s('customer', 7), books: s('books', 7), job: s('job', 7), day7: s('day', 7), night: s('night', 7), url: s('busierca', 7),
   });
+  for (const [name, v] of Object.entries(k)) if (typeof v === 'number' && !Number.isFinite(v)) throw new Error(`bad key ${name}`);
   const b6 = tl.words.filter((w) => w.beat === 6);
-  k.lessonWords = b6.slice(b6.findIndex((w) => norm(w.w) === 'listen'));
+  const li = b6.findIndex((w) => norm(w.w) === 'listen');
+  if (li < 0 || b6.length - li !== 8) throw new Error('lesson words changed');
+  k.lessonWords = b6.slice(li);
   return k;
 }
 
@@ -134,11 +137,6 @@ function avatar(x, y, r, ringCol, o = {}) {
   c.restore();
   ring(x, y, r - 2.5, ringCol, 5, 1);
   c.restore();
-}
-function star4(x, y, r, col) {
-  c.beginPath();
-  for (let k = 0; k < 8; k++) { const a = (k / 8) * Math.PI * 2 - Math.PI / 2, rr0 = k % 2 ? r * 0.32 : r; c.lineTo(x + Math.cos(a) * rr0, y + Math.sin(a) * rr0); }
-  c.closePath(); c.fillStyle = col; c.fill();
 }
 
 // ================================================================== BEAT 0: hook
@@ -813,12 +811,42 @@ function layoutLockup() {
   LK.nx = LK.mx + Rc * Math.cos(-Math.PI / 4); LK.ny = LK.my + Rc * Math.sin(-Math.PI / 4); LK.nr = st * 0.62;
 }
 const STARS = (() => { const r = rng(21); return Array.from({ length: 34 }, () => ({ x: 60 + r() * 960, y: 90 + r() * 420 + (r() < 0.3 ? 900 : 0), p: r() * 6, s: 1.6 + r() * 2.6 })); })();
+function pin(x, y, s, col = C.coral) { // map pin, tip at (x, y)
+  c.save(); c.translate(x, y); c.scale(s, s);
+  c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(-18, -34, -44, -56, -44, -86); c.arc(0, -86, 44, Math.PI, 0); c.bezierCurveTo(44, -56, 18, -34, 0, 0); c.closePath();
+  c.fillStyle = col; c.fill(); disc(0, -86, 17, C.paper); c.restore();
+}
+function unitFrame(t, gone) { // "one system": shop, phone and bookings lock into one unit
+  const dp = E.inOut(P(t, K.system - 0.06, 0.42));
+  if (dp <= 0 || gone >= 1) return;
+  const x = 104, y = 396, w = 728, h = 724, per = 2 * (w + h);
+  c.save(); c.translate(0, gone * 700); c.globalAlpha *= Math.pow(1 - gone, 2) * lerp(1, 0.55, P(t, K.system + 0.5, 0.5));
+  rr(x, y, w, h, 46); c.setLineDash([per * dp, per]); c.strokeStyle = C.blue; c.lineWidth = 6; c.stroke(); c.setLineDash([]);
+  for (const [cx, cy] of [[x, y + 120], [x + w, y + 120], [x, y + h - 120], [x + w, y + h - 120]]) disc(cx, cy, 9 * dp, C.blue);
+  c.restore();
+  const cp = spring(t - (K.system + 0.06), 3, 0.45);
+  if (cp > 0.01) {
+    c.save(); c.globalAlpha *= Math.pow(1 - gone, 2); c.translate(468, 880 + gone * 700); c.scale(cp, cp);
+    rr(-34, -15, 68, 30, 15); c.fillStyle = C.blue; c.fill(); disc(-14, 0, 6, C.paper); disc(14, 0, 6, C.paper); c.restore();
+    const lt = t - (K.system + 0.06);
+    if (lt > 0 && lt < 0.5) ring(468, 880, 20 + lt * 140, C.blue, 5 * (1 - lt / 0.5), 1 - lt / 0.5);
+  }
+}
+function bigPin(t, gone) { // the shop gets found: a pin drops onto it
+  const tl = K.found - 0.02, lt = t - tl;
+  if (lt < -0.3 || gone >= 1) return;
+  const y = lt < 0 ? -420 * Math.pow(-lt / 0.3, 2) : 0, sq = 1 - 0.2 * dsin(lt, 20, 8);
+  c.save(); c.translate(0, gone * 700); c.globalAlpha *= Math.pow(1 - gone, 2) * clamp((lt + 0.3) * 6);
+  if (lt > 0 && lt < 0.6) { c.save(); c.globalAlpha *= 1 - lt / 0.6; c.strokeStyle = C.coral; c.lineWidth = 5; c.beginPath(); c.ellipse(290, 662, 20 + lt * 130, 6 + lt * 30, 0, 0, Math.PI * 2); c.stroke(); c.restore(); }
+  c.translate(290, 662 + y); c.scale(1 / sq, sq); shadow(true, 0.5, rgba(C.navy, 0.3)); pin(0, 0, 0.82); shadow(false);
+  c.restore();
+}
 function shop(t, night, gone) {
-  const g0 = K.new7 - 0.12;
+  const g0 = K.one7 - 0.12;
   const fp = E.outBack(P(t, g0, 0.4)), ap = E.outBack(P(t, g0 + 0.16, 0.36));
   if (t < g0 || fp <= 0) return;
   const X = 135, Wd = 310, base = 1080, Hf = 330;
-  c.save(); c.translate(0, gone * 700); c.globalAlpha *= 1 - gone;
+  c.save(); c.translate(-46 * (1 - spring(t - (K.system - 0.04), 2.6, 0.5)), gone * 700); c.globalAlpha *= 1 - gone;
   c.save(); c.translate(X + Wd / 2, base); c.scale(1, fp); c.translate(-(X + Wd / 2), -base);
   shadow(true, 1, rgba(C.navy, 0.28)); rr(X, base - Hf, Wd, Hf, [16, 16, 6, 6]); c.fillStyle = C.navy3; c.fill(); shadow(false);
   rr(X + 40, base - Hf - 42, Wd - 80, 52, 10); c.fillStyle = C.navy; c.fill();
@@ -854,25 +882,36 @@ function shop(t, night, gone) {
 function phoneScreen(t, sx, sy, night, a, chat) {
   c.save(); c.globalAlpha *= a;
   const pop = (t0) => spring(t - t0, 2.8, 0.5);
-  const w0 = K.website - 0.1;
   rr(sx + 104, sy + 14, 80, 18, 9); c.fillStyle = C.navy; c.fill();
-  const hp = pop(w0);
-  if (hp > 0.01) {
-    disc(sx + 34, sy + 64, 12 * hp, C.coral);
-    for (let k = 0; k < 3; k++) { rr(sx + 236, sy + 54 + k * 9, 30 * hp, 4, 2); c.fillStyle = rgba(C.navy, 0.6); c.fill(); }
-  }
-  const hero = pop(w0 + 0.07);
-  if (hero > 0.01) {
-    c.save(); rr(sx + 14, sy + 92, 260, 150 * hero, 18); c.clip();
-    c.fillStyle = rgba(C.mint, 0.35); c.fillRect(sx + 14, sy + 92, 260, 150);
-    c.fillStyle = C.navy3; c.fillRect(sx + 84, sy + 150, 120, 92);
-    for (let k = 0; k < 6; k++) { c.fillStyle = k % 2 ? C.cream : C.coral; c.fillRect(sx + 74 + k * 23.3, sy + 140, 23.4, 26); }
-    c.fillStyle = C.paper; c.fillRect(sx + 96, sy + 182, 46, 44); c.fillStyle = C.coral; c.fillRect(sx + 156, sy + 178, 32, 64);
+  // "gets you found": a search, and the shop's result rises to the top with a pin
+  const sb = pop(K.gets - 0.08);
+  if (sb > 0.01) {
+    c.save(); c.globalAlpha *= clamp(sb * 2);
+    rr(sx + 14, sy + 44, 260 * sb, 40, 20); c.fillStyle = C.cream2; c.fill();
+    ring(sx + 37, sy + 62, 8, C.navy, 3);
+    c.strokeStyle = C.navy; c.lineWidth = 3; c.lineCap = 'round'; c.beginPath(); c.moveTo(sx + 43, sy + 68); c.lineTo(sx + 49, sy + 74); c.stroke();
+    rr(sx + 60, sy + 60, 130 * E.out(P(t, K.gets, 0.4)), 7, 3.5); c.fillStyle = rgba(C.navy, 0.35); c.fill();
     c.restore();
   }
+  const rise = E.inOut(P(t, K.found - 0.12, 0.45));
+  const rowY = (j) => sy + 96 + j * 52;
+  [[0, 1], [1, 2], [2, 0]].forEach(([j0, j1], k) => {
+    const pr = pop(K.gets + 0.08 + k * 0.06);
+    if (pr <= 0.01) return;
+    const y = lerp(rowY(j0), rowY(j1), rise), isShop = k === 2;
+    c.save(); c.globalAlpha *= clamp(pr * 2); c.translate((1 - pr) * 40, 0);
+    rr(sx + 14, y, 260, 44, 12); c.fillStyle = isShop ? mix(C.cream2, '#d6e5fd', rise) : rgba(C.navy, 0.06); c.fill();
+    if (isShop && rise > 0) { rr(sx + 14, y, 6, 44, [12, 0, 0, 12]); c.fillStyle = rgba(C.blue, rise); c.fill(); }
+    if (isShop) {
+      c.fillStyle = C.navy3; c.fillRect(sx + 28, y + 18, 30, 18);
+      for (let q = 0; q < 4; q++) { c.fillStyle = q % 2 ? C.cream : C.coral; c.fillRect(sx + 25 + q * 9, y + 10, 9, 10); }
+    } else { rr(sx + 26, y + 10, 34, 24, 6); c.fillStyle = rgba(C.navy, 0.14); c.fill(); }
+    rr(sx + 72, y + 13, isShop ? 120 : 140, 7, 3.5); c.fillStyle = rgba(C.navy, isShop ? 0.55 : 0.22); c.fill();
+    rr(sx + 72, y + 26, isShop ? 80 : 96, 6, 3); c.fillStyle = rgba(C.navy, 0.18); c.fill();
+    if (isShop) { const pp = spring(t - (K.found + 0.12), 3, 0.42); if (pp > 0.01) pin(sx + 250, y + 30, 0.36 * pp); }
+    c.restore();
+  });
   chat(sx, sy);
-  const ai = pop(K.ai - 0.05);
-  if (ai > 0.01) { c.save(); c.translate(sx + 64, sy + 360); c.rotate((1 - ai) * 2 + t * 0.6); star4(0, 0, 17 * ai, C.blue); c.restore(); }
   const rp = pop(K.answers - 0.06);
   if (rp > 0.01) {
     c.save(); c.translate((1 - rp) * 80, 0); c.globalAlpha *= clamp(rp * 2);
@@ -934,7 +973,9 @@ function sceneBusier(t) {
     c.beginPath(); c.rect(mx - 60, my - 60, 120, 120); c.arc(mx + 20, my - 12, 34, 0, Math.PI * 2, true);
     c.fillStyle = C.cream; c.fill('evenodd'); c.restore();
   }
+  unitFrame(t, gone);
   shop(t, night, gone);
+  bigPin(t, gone);
   // the question bubble
   const qS = E.outBack(P(t, K.can - 0.12, 0.3));
   const textPx = 92, tW = tw('can I book?', textPx);
@@ -964,8 +1005,8 @@ function sceneBusier(t) {
           c.fillStyle = C.cream2; bubblePath(sx2 + 112, sy2 + 290, 196, 52, 22, 1, -1); c.fill();
         });
       }
-      // ripples from the phone on "front desk"
-      for (const tr of [K.front - 0.04, K.desk - 0.04]) {
+      // the phone ripples as it answers, on "answers" and "customer"
+      for (const tr of [K.answers - 0.04, K.customer - 0.04]) {
         const p = P(t, tr, 0.7);
         if (p > 0 && p < 1) { c.save(); c.globalAlpha *= (1 - p) * 0.8 * (1 - fin); c.strokeStyle = C.blue; c.lineWidth = 5; rr(X - Wd / 2 - p * 70, Y - Hd / 2 - p * 70, Wd + p * 140, Hd + p * 140, Rd + p * 70); c.stroke(); c.restore(); }
       }

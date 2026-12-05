@@ -17,8 +17,10 @@ The words are the film. One Canvas 2D page (`index.html` + `main.js`), no three.
   struck through on "cut", "almost", "everything." and falls away; PHOTOS swaps into italic "Photos," with
   "comments, likes." in empty space, "THAT'S IT." lands hard; October sixth, 2010 stacked, push in to a small
   bracketed "iPhone only."; rolling odometers 10,000 then 1,000,000; the lesson with ONE huge and FRIENDS echoing out;
-  "Your one thing is the work." alone, then header, browser frame with a drawn shopfront ("a new WEBSITE,"), phone with
-  "that answers / and books the job," and a Booked stamp, "DAY and NIGHT."; everything clears and the lockup builds
+  "Your one thing is the work." alone, then the header, "ONE SYSTEM" big in the middle that rises to head the page,
+  "that gets you FOUND," with a search panel where the shop climbs from third result to first and a pin drops on it,
+  "ANSWERS every customer" with the phone ringing and answering each incoming message, "and BOOKS the job," with the
+  Booked stamp on the phone, "DAY and NIGHT."; everything clears and the lockup builds
   (ring draws from the node point, node lands on `busier.ca`, wordmark letters set, then the two lines), ring sheen and
   node pulse keep it alive to the last frame.
 - Deterministic: only seeded noise (`rng`, `noise1`), no clock.
@@ -35,6 +37,8 @@ About 0.06 to 0.08 s per frame at 1080x1920 (harness figure); a full render took
 shared 4 cores, including the encode.
 
 ## Weak spots
+- Re-voiced 5 Dec 2026 to the new Busier wording (no website or AI wording on screen); the new last beat has been
+  checked on stills only, not in a full render.
 - Odometers mid-roll show partial digits (by design of a rolling counter, but busy for a few frames); the intermediate
   values are not figures the narration says.
 - The Burbn jumble is deliberately crowded; at 8 to 10 s PHOTOS and the money words overlap more than a strict reader

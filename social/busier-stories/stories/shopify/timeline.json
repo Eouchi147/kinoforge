@@ -1,5 +1,5 @@
 {
- "duration": 45.444,
+ "duration": 44.909,
  "words": [
   {
    "w": "He",
@@ -566,129 +566,111 @@
    "beat": 7
   },
   {
-   "w": "gives",
+   "w": "is",
    "start": 35.224,
    "end": 35.364,
    "beat": 7
   },
   {
-   "w": "your",
+   "w": "one",
    "start": 35.384,
-   "end": 35.524,
+   "end": 35.604,
    "beat": 7
   },
   {
-   "w": "business",
-   "start": 35.544,
+   "w": "system",
+   "start": 35.624,
    "end": 35.924,
    "beat": 7
   },
   {
-   "w": "a",
+   "w": "that",
    "start": 35.944,
    "end": 36.084,
    "beat": 7
   },
   {
-   "w": "new",
+   "w": "gets",
    "start": 36.104,
-   "end": 36.244,
+   "end": 36.324,
    "beat": 7
   },
   {
-   "w": "website,",
-   "start": 36.264,
-   "end": 36.804,
+   "w": "you",
+   "start": 36.344,
+   "end": 36.564,
    "beat": 7
   },
   {
-   "w": "and",
-   "start": 36.824,
-   "end": 36.964,
-   "beat": 7
-  },
-  {
-   "w": "an",
-   "start": 36.984,
-   "end": 37.124,
-   "beat": 7
-  },
-  {
-   "w": "AI",
-   "start": 37.144,
-   "end": 37.524,
-   "beat": 7
-  },
-  {
-   "w": "front",
-   "start": 37.544,
-   "end": 37.844,
-   "beat": 7
-  },
-  {
-   "w": "desk",
-   "start": 37.864,
-   "end": 38.244,
-   "beat": 7
-  },
-  {
-   "w": "that",
-   "start": 38.264,
-   "end": 38.484,
+   "w": "found,",
+   "start": 36.584,
+   "end": 37.044,
    "beat": 7
   },
   {
    "w": "answers",
-   "start": 38.504,
-   "end": 38.884,
+   "start": 37.064,
+   "end": 37.524,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 37.544,
+   "end": 37.764,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 37.784,
+   "end": 38.404,
    "beat": 7
   },
   {
    "w": "and",
+   "start": 38.424,
+   "end": 38.564,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 38.584,
+   "end": 38.884,
+   "beat": 7
+  },
+  {
+   "w": "the",
    "start": 38.904,
    "end": 39.044,
    "beat": 7
   },
   {
-   "w": "books",
-   "start": 39.064,
-   "end": 39.444,
-   "beat": 7
-  },
-  {
-   "w": "the",
-   "start": 39.464,
-   "end": 39.584,
-   "beat": 7
-  },
-  {
    "w": "job,",
-   "start": 39.544,
-   "end": 40.084,
+   "start": 39.064,
+   "end": 39.524,
    "beat": 7
   },
   {
    "w": "day",
-   "start": 40.104,
-   "end": 40.324,
+   "start": 39.544,
+   "end": 39.764,
    "beat": 7
   },
   {
    "w": "and",
-   "start": 40.344,
-   "end": 40.484,
+   "start": 39.784,
+   "end": 39.924,
    "beat": 7
   },
   {
    "w": "night.",
-   "start": 40.504,
-   "end": 41.044,
+   "start": 39.944,
+   "end": 40.564,
    "beat": 7
   },
   {
    "w": "busier.ca",
-   "start": 41.064,
-   "end": 42.264,
+   "start": 40.584,
+   "end": 41.749,
    "beat": 7
   }
  ],
@@ -771,7 +753,7 @@
     "k": "words",
     "t": ""
    },
-   "end": 42.644
+   "end": 42.109
   }
  ],
  "hook": "",

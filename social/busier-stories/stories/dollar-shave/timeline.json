@@ -1,5 +1,5 @@
 {
- "duration": 47.491,
+ "duration": 47.492,
  "words": [
   {
    "w": "A",
@@ -656,74 +656,62 @@
    "beat": 6
   },
   {
-   "w": "gives",
+   "w": "is",
    "start": 37.763,
    "end": 37.903,
    "beat": 6
   },
   {
-   "w": "you",
+   "w": "one",
    "start": 37.923,
-   "end": 38.063,
+   "end": 38.143,
    "beat": 6
   },
   {
-   "w": "a",
-   "start": 38.083,
-   "end": 38.203,
-   "beat": 6
-  },
-  {
-   "w": "new",
+   "w": "system",
    "start": 38.163,
-   "end": 38.303,
-   "beat": 6
-  },
-  {
-   "w": "website,",
-   "start": 38.323,
-   "end": 38.863,
-   "beat": 6
-  },
-  {
-   "w": "and",
-   "start": 38.883,
-   "end": 39.023,
-   "beat": 6
-  },
-  {
-   "w": "an",
-   "start": 39.043,
-   "end": 39.183,
-   "beat": 6
-  },
-  {
-   "w": "AI",
-   "start": 39.203,
-   "end": 39.583,
-   "beat": 6
-  },
-  {
-   "w": "front",
-   "start": 39.603,
-   "end": 39.903,
-   "beat": 6
-  },
-  {
-   "w": "desk",
-   "start": 39.923,
-   "end": 40.303,
+   "end": 38.463,
    "beat": 6
   },
   {
    "w": "that",
-   "start": 40.323,
-   "end": 40.543,
+   "start": 38.483,
+   "end": 38.703,
+   "beat": 6
+  },
+  {
+   "w": "gets",
+   "start": 38.723,
+   "end": 38.943,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 38.963,
+   "end": 39.103,
+   "beat": 6
+  },
+  {
+   "w": "found,",
+   "start": 39.123,
+   "end": 39.663,
    "beat": 6
   },
   {
    "w": "answers",
-   "start": 40.563,
+   "start": 39.683,
+   "end": 40.143,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 40.163,
+   "end": 40.383,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 40.403,
    "end": 40.943,
    "beat": 6
   },
@@ -845,7 +833,7 @@
     "k": "words",
     "t": ""
    },
-   "end": 44.691
+   "end": 44.692
   }
  ],
  "hook": "",

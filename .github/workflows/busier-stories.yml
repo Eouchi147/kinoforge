@@ -1,0 +1,121 @@
+# Busier Stories: narrated true-story videos (9:16), rendered in code on free runners.
+# Trigger: push a queue file social/busier-stories/queue/*.json ({"stories": ["dominos", ...]}) on any branch, or run
+# by hand with a comma-separated list. One job per story:
+#   voice (Kokoro af_heart) -> speech check (Parakeet, report only) -> score mix (render.json mood) -> frames of
+#   stories/<id>/video/ in parallel chunks (harness/render.cjs, Chromium SwiftShader) -> encode -> captions and sound
+#   (lib/finish.py) -> 720p web copy and cover -> release "busier-stories".
+# Nothing is posted anywhere: Sam approves every video first.
+name: busier-stories
+on:
+  workflow_dispatch:
+    inputs:
+      stories: { description: 'story ids under social/busier-stories/stories/, comma-separated', required: true }
+  push:
+    paths: ['social/busier-stories/queue/*.json']
+permissions:
+  contents: write
+concurrency: { group: 'busier-stories-${{ github.run_id }}', cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs: { ids: '${{ steps.p.outputs.ids }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        shell: python
+        env: { INPUT: '${{ github.event.inputs.stories }}', EVENT: '${{ github.event_name }}' }
+        run: |
+          import json, os, subprocess
+          ids = []
+          if os.environ['EVENT'] == 'workflow_dispatch':
+              ids = [s.strip() for s in os.environ['INPUT'].split(',') if s.strip()]
+          else:
+              out = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', 'HEAD~1', 'HEAD', '--', 'social/busier-stories/queue/'],
+                                   capture_output=True, text=True).stdout.split()
+              for f in out:
+                  if f.endswith('.json'):
+                      ids += json.load(open(f))['stories']
+          ok = []
+          for i in dict.fromkeys(ids):
+              d = f'social/busier-stories/stories/{i}'
+              if os.path.isfile(f'{d}/script.json') and os.path.isfile(f'{d}/video/index.html'):
+                  ok.append(i)
+              else:
+                  print(f'::warning::skipped {i}: no script.json or video/index.html')
+          if not ok: raise SystemExit('nothing to render')
+          print('stories:', ok)
+          open(os.environ['GITHUB_OUTPUT'], 'a').write('ids=' + json.dumps(ok) + '\n')
+  story:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy: { fail-fast: false, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
+    env: { ID: '${{ matrix.id }}', D: 'social/busier-stories/stories/${{ matrix.id }}', OUT: '${{ github.workspace }}/out' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22', cache: 'npm', cache-dependency-path: harness/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get install -y -qq ffmpeg fonts-inter > /dev/null
+      - name: renderer
+        run: |
+          npm ci --prefix harness --no-audit --no-fund
+          cd harness && npx playwright install --with-deps chromium > /dev/null
+      - name: voice tools and models
+        run: |
+          pip install -q kokoro-onnx soundfile numpy scipy sherpa-onnx
+          mkdir -p "$RUNNER_TEMP/tts"; cd "$RUNNER_TEMP/tts"
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            curl -sSL --retry 4 -o "$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"; done
+          curl -sSL --retry 4 -o p.tar.bz2 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2" \
+            && tar xjf p.tar.bz2 && rm p.tar.bz2 || echo "::warning::speech check model not downloaded"
+      - name: voice, speech check, mix
+        working-directory: social/busier-stories
+        run: |
+          set -o pipefail
+          mkdir -p "$OUT"
+          python3 lib/voice.py "stories/$ID" --models "$RUNNER_TEMP/tts"
+          M="$RUNNER_TEMP/tts/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8"
+          if [ -d "$M" ]; then python3 lib/asr.py "stories/$ID" --model "$M" 2>&1 | tee "$OUT/$ID-asr.txt" || true; fi
+          MOOD=$(python3 -c "import json;print(json.load(open('stories/$ID/render.json')).get('mood','bright'))")
+          python3 lib/mix.py "stories/$ID" "$MOOD"
+          python3 -c "import json;print('duration', json.load(open('stories/$ID/timeline.json'))['duration'])"
+      - name: render frames (parallel chunks) and encode
+        run: |
+          set -o pipefail
+          read N CH < <(python3 -c "import json,math;t=json.load(open('$D/timeline.json'));r=json.load(open('$D/render.json'));print(math.ceil(t['duration']*30-1e-6), r.get('chunks',3))")
+          S=$(( (N + CH - 1) / CH )); pids=""
+          for k in $(seq 0 $((CH - 1))); do
+            a=$((k * S)); b=$(( (k + 1) * S )); [ $b -gt $N ] && b=$N; [ $a -ge $b ] && continue
+            node harness/render.cjs "$D/video" --w 1080 --h 1920 --fps 30 --jpg --out "$OUT/r" --start $a --end $b > "$OUT/render-$k.log" 2>&1 &
+            pids="$pids $!"
+          done
+          fail=0; for p in $pids; do wait $p || fail=1; done
+          tail -n 5 "$OUT"/render-*.log
+          [ $fail = 0 ] || { echo "::error::a render chunk failed"; cat "$OUT"/render-*.log | tail -n 60; exit 1; }
+          got=$(ls "$OUT/r/frames" | wc -l); echo "frames $got of $N"; [ "$got" -ge "$N" ] || exit 1
+          ffmpeg -nostdin -y -loglevel error -framerate 30 -i "$OUT/r/frames/%05d.jpg" -frames:v $N -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p "$OUT/silent.mp4"
+      - name: captions and sound, web copy, cover
+        working-directory: social/busier-stories
+        run: |
+          set -o pipefail
+          ARGS=$(python3 -c "import json;r=json.load(open('stories/$ID/render.json'));print('--hi', r.get('hi','F2C14E'), '' if r.get('captions', True) else '--no-captions')")
+          python3 lib/finish.py "$OUT/silent.mp4" "stories/$ID" "$OUT/$ID.mp4" $ARGS
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/$ID.mp4"); echo "final duration $DUR"
+          VB=$(python3 -c "print(int((13.5*8e6/$DUR - 128e3)/1000))")
+          cd "$OUT"
+          ffmpeg -nostdin -y -loglevel error -i "$ID.mp4" -vf scale=720:1280:flags=lanczos -c:v libx264 -preset slow -b:v ${VB}k -pass 1 -passlogfile p -an -f mp4 /dev/null
+          ffmpeg -nostdin -y -loglevel error -i "$ID.mp4" -vf scale=720:1280:flags=lanczos -c:v libx264 -preset slow -b:v ${VB}k -pass 2 -passlogfile p -c:a aac -b:a 128k -movflags +faststart "$ID-web.mp4"
+          ffmpeg -nostdin -y -loglevel error -i "$ID.mp4" -frames:v 1 -q:v 2 "$ID-cover.jpg"
+          ls -la "$ID"*
+      - name: publish to the release
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          gh release view busier-stories > /dev/null 2>&1 || gh release create busier-stories --title "busier-stories" --notes "Busier Stories: narrated true-story videos (9:16) rendered in code. Waiting for Sam's approval; nothing here is posted automatically." || true
+          for f in "$OUT/$ID.mp4" "$OUT/$ID-web.mp4" "$OUT/$ID-cover.jpg" "$OUT/$ID-asr.txt"; do [ -f "$f" ] && gh release upload busier-stories "$f" --clobber; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'logs-${{ matrix.id }}', path: 'out/*.log', if-no-files-found: ignore, retention-days: 7 }
