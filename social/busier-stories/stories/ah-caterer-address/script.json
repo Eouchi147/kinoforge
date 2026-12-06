@@ -1,0 +1,68 @@
+{
+ "id": "ah-caterer-address",
+ "title": "Whose name is it",
+ "hook": "Her name was on the van and the aprons. Her web address belonged to someone else.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is a Monday in March. A caterer opens her laptop to change one photo on her website.",
+   "v": {
+    "show": "a catering kitchen in the morning, trays on the steel table, the caterer at a laptop, tag Example"
+   }
+  },
+  {
+   "say": "She cannot log in. // The man who built it has the password, the files, and her web address.",
+   "v": {
+    "show": "the laptop: a locked page; a key far away in someone else's hand"
+   }
+  },
+  {
+   "say": "Her name is on the van. On the aprons. On five hundred business cards.",
+   "v": {
+    "show": "the van outside with her name, an apron on a hook, a box of cards"
+   }
+  },
+  {
+   "say": "But on paper, her web address belongs to him.",
+   "v": {
+    "show": "close on the laptop: her address with a lock on it"
+   }
+  },
+  {
+   "say": "He wants a fee to hand it over. // She pays. She has no choice.",
+   "v": {
+    "show": "an email with a fee; she closes her eyes and pays"
+   }
+  },
+  {
+   "say": "It is an old story, and nobody warns you.",
+   "v": {
+    "show": "the row of other small shops on the street, each with its own address"
+   }
+  },
+  {
+   "say": "Her next website comes with one line in writing: the domain, the content and the customer list are hers, from day one.",
+   "v": {
+    "show": "a page with one line marked; the key now in her own hand"
+   }
+  },
+  {
+   "say": "The lesson: never build your business on an address you do not own.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Who owns your web address tonight? For a caterer, Busier is one system: a website built for you, where you own your domain, your content and your customer list from day one. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the website built for her, the domain, content and customer list marked as hers; then the Busier lockup"
+   }
+  }
+ ]
+}

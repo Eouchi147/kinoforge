@@ -1,0 +1,68 @@
+{
+ "id": "ah-carpet-stain",
+ "title": "The stain by the stairs",
+ "hook": "She found the stain he missed. She was never going to call him about it.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Friday afternoon. A carpet cleaner packs up his hoses and says: all done.",
+   "v": {
+    "show": "a hallway with stairs and a pale carpet, the cleaner coiling a hose, the customer at the door, tag Example"
+   }
+  },
+  {
+   "say": "The customer smiles and pays. // Then she finds one stain he missed, by the stairs.",
+   "v": {
+    "show": "he leaves; she looks down: one dark stain at the foot of the stairs"
+   }
+  },
+  {
+   "say": "She does not call. Most people never do.",
+   "v": {
+    "show": "her phone on the hall table, untouched; she folds her arms"
+   }
+  },
+  {
+   "say": "They tell their sister. They tell the neighbours. Or they tell the whole internet.",
+   "v": {
+    "show": "three small scenes: a call, a chat over a fence, a star rating being picked"
+   }
+  },
+  {
+   "say": "After the appointment, an email asks for her review. Beside the link, there is a private way to say something went wrong.",
+   "v": {
+    "show": "her phone: the review request with two choices, the review link and a private note"
+   }
+  },
+  {
+   "say": "She writes one line: you missed a spot.",
+   "v": {
+    "show": "she types the line and sends it"
+   }
+  },
+  {
+   "say": "He is back on Monday morning. Ten minutes. // Her review says: he came back.",
+   "v": {
+    "show": "the hallway on Monday, the cleaner kneeling at the stairs, the stain gone; a review being written"
+   }
+  },
+  {
+   "say": "The lesson: the complaint you hear is the one you can fix.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "How many unhappy customers never told you? For a carpet cleaner, Busier is one system: every customer who books asked for a review after their appointment, the same words for everyone, with a private way to tell you when something went wrong. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the review request sent after a booking, the private note beside the review link; then the Busier lockup"
+   }
+  }
+ ]
+}

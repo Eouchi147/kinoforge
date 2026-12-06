@@ -1,0 +1,68 @@
+{
+ "id": "ah-appliance-ten-calls",
+ "title": "Ten test calls",
+ "hook": "He did not trust a machine with his phone. So he called it ten times.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Thursday night. Hank has fixed washing machines for thirty years, and does not trust robots.",
+   "v": {
+    "show": "a repair shop at night, washing machines in a row, Hank with his arms crossed, tag Example"
+   }
+  },
+  {
+   "say": "His daughter wants an AI receptionist to answer the shop's phone. // Hank wants proof.",
+   "v": {
+    "show": "his daughter at the counter holding up the shop phone; Hank frowns"
+   }
+  },
+  {
+   "say": "So before it goes live, he calls his own number. Ten times.",
+   "v": {
+    "show": "Hank sits on an upturned bucket with his own phone; a tally of ten begins"
+   }
+  },
+  {
+   "say": "Call one: he asks if it is a real person. // It says it is an AI.",
+   "v": {
+    "show": "his phone: the call, the answer; tally one"
+   }
+  },
+  {
+   "say": "Call four: he invents a smoking dryer. It puts the call through to his phone.",
+   "v": {
+    "show": "tally four; the shop phone on the counter rings while he is still on the line"
+   }
+  },
+  {
+   "say": "Call seven: he asks for a price it was never given. // It does not guess. It takes a message.",
+   "v": {
+    "show": "tally seven; a message note arrives"
+   }
+  },
+  {
+   "say": "Call ten: he books himself a repair, and the summary arrives.",
+   "v": {
+    "show": "tally ten; a booking and a summary on the shop phone; Hank almost smiles"
+   }
+  },
+  {
+   "say": "The lesson: trust is not promised. It is tested.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Would your phone pass ten test calls tonight? For a repair shop, Busier is one system: an AI receptionist that says it is an AI, answers from information you approved, and gets ten test calls before go-live. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the AI receptionist answering, information you approved, the ten test calls; then the Busier lockup"
+   }
+  }
+ ]
+}

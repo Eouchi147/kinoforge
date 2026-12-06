@@ -1,0 +1,68 @@
+{
+ "id": "ah-nails-closed-sign",
+ "title": "The closed sign",
+ "hook": "The shop closed at six. At 8:40 that night, it took a booking anyway.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is {8:40|eight forty} on a Thursday night. The nail studio on Main Street closed at six.",
+   "v": {
+    "show": "a main street at night, a nail studio dark with a Closed sign, clock 8:40, tag Example"
+   }
+  },
+  {
+   "say": "Dana walks past, sees the colours in the window, and stops.",
+   "v": {
+    "show": "Dana walking by, the window with rows of polish bottles lit by a street lamp, she stops"
+   }
+  },
+  {
+   "say": "She would book right now. But the sign says closed, and tomorrow she will be busy.",
+   "v": {
+    "show": "close on the Closed sign; Dana looks at her watch"
+   }
+  },
+  {
+   "say": "Most shop windows stop working when the lights go off.",
+   "v": {
+    "show": "the row of dark shop fronts along the street"
+   }
+  },
+  {
+   "say": "This one has a small card by the door, with a code on it.",
+   "v": {
+    "show": "close on the door: a small printed card with a square code"
+   }
+  },
+  {
+   "say": "She points her phone at it. The booking page opens, with Saturday's real open times.",
+   "v": {
+    "show": "her phone over the card; then the booking page, Saturday, open times"
+   }
+  },
+  {
+   "say": "She picks two o'clock, and walks on. // Inside, nobody had to be there.",
+   "v": {
+    "show": "the time picked, stamp Booked; Dana walks away, the dark studio behind her"
+   }
+  },
+  {
+   "say": "The lesson: a closed sign should still tell people how to book.",
+   "v": {
+    "show": "night sky over the street, the lesson card"
+   }
+  },
+  {
+   "say": "How many people walk past your door after hours? For a nail studio, Busier is one system: online booking with your real open times, and print-ready {QR|Q R} codes for your bookings, so your window keeps working at night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: online booking with real open times, the printed code card in the window; then the Busier lockup"
+   }
+  }
+ ]
+}

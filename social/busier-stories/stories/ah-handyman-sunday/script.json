@@ -1,0 +1,68 @@
+{
+ "id": "ah-handyman-sunday",
+ "title": "Sunday paperwork",
+ "hook": "He did his invoices from memory on Sunday nights. One job never got billed.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Sunday night, {9:30|nine thirty}. Marco the handyman is at the kitchen table, doing invoices.",
+   "v": {
+    "show": "a kitchen at night, Marco at the table with papers and a mug, clock 9:30, tag Example"
+   }
+  },
+  {
+   "say": "He works from memory: a door on Tuesday, a deck on Thursday, a faucet somewhere in between.",
+   "v": {
+    "show": "three small pictures of the week above his head: a door, a deck, a faucet"
+   }
+  },
+  {
+   "say": "The receipts are in the truck. The addresses are in his texts.",
+   "v": {
+    "show": "the dark driveway through the window, the truck; his phone full of texts"
+   }
+  },
+  {
+   "say": "One job never gets billed at all. // He worked that afternoon for free.",
+   "v": {
+    "show": "one of the three pictures fades out; an empty line on a list"
+   }
+  },
+  {
+   "say": "The next week, the job ends, and he makes the invoice right there in the driveway.",
+   "v": {
+    "show": "daylight, a customer's driveway, Marco by his truck with his phone"
+   }
+  },
+  {
+   "say": "One minute, on his phone, sent before he starts the truck.",
+   "v": {
+    "show": "his phone: an invoice with two lines and a total, a Send button, sent"
+   }
+  },
+  {
+   "say": "When the customer pays, one tap marks it paid.",
+   "v": {
+    "show": "his phone: the invoice list, one tap, a Paid mark"
+   }
+  },
+  {
+   "say": "The lesson: the best time to bill a job is before you drive away.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "How many Sunday nights does your paperwork cost you? For a handyman, Busier is one system: your own website, and free business tools on your own page: quotes and invoices, made in a minute, sent from your phone, marked paid in one tap. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: a quote made, an invoice sent from the phone, marked paid; then the Busier lockup"
+   }
+  }
+ ]
+}

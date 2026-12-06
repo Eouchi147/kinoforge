@@ -1,0 +1,68 @@
+{
+ "id": "ah-tailor-nine-days",
+ "title": "Nine days",
+ "hook": "She asked for new holiday hours on her website. The answer took nine days.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is the Tuesday before a long weekend. Rosa's tailor shop will close on Monday.",
+   "v": {
+    "show": "a tailor shop on a street in spring, Rosa at the counter with a calendar, tag Example"
+   }
+  },
+  {
+   "say": "Her website still says: open Monday. // So she emails the man who built it.",
+   "v": {
+    "show": "her phone: her website with the hours, Monday marked open; she writes an email"
+   }
+  },
+  {
+   "say": "Wednesday, nothing. Friday, nothing. // He is on holiday too.",
+   "v": {
+    "show": "an empty inbox, day after day; a beach chair far away with a phone face down in the sand"
+   }
+  },
+  {
+   "say": "On Monday, three customers drive across town to a locked door.",
+   "v": {
+    "show": "the street on Monday, the shop dark, a car pulls up, a customer reads the door"
+   }
+  },
+  {
+   "say": "One of them needed a suit by Tuesday.",
+   "v": {
+    "show": "a customer holding a suit bag at the locked door, looking at his phone"
+   }
+  },
+  {
+   "say": "His reply arrives nine days later. // The hours are fixed. The long weekend is over.",
+   "v": {
+    "show": "her inbox: one reply; a wall calendar with nine days crossed off"
+   }
+  },
+  {
+   "say": "Now Rosa changes her own hours, from her phone, at the bus stop. It takes one minute.",
+   "v": {
+    "show": "a bus stop, Rosa with her phone: the hours screen, Monday switched to closed, saved"
+   }
+  },
+  {
+   "say": "The lesson: your website should not need a middleman to tell the truth.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Who changes your hours when you close early? For a tailor, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the hours changed from a phone, services and photos edited, the owner holds the site; then the Busier lockup"
+   }
+  }
+ ]
+}

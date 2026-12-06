@@ -1,0 +1,68 @@
+{
+ "id": "ah-pool-quiet-month",
+ "title": "The quiet month",
+ "hook": "He thought May was slow. Then he read one page on the first of June.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is the first of June. Ali opens pools for a living, and May felt slow.",
+   "v": {
+    "show": "a back yard pool in morning light, Ali with a long net, a calendar on June 1, tag Example"
+   }
+  },
+  {
+   "say": "He was in the water all day. The phone barely rang. // Or so he thought.",
+   "v": {
+    "show": "Ali working at the pool edge, his phone silent on a deck chair"
+   }
+  },
+  {
+   "say": "A one page report lands on his phone. He reads it standing on a diving board.",
+   "v": {
+    "show": "Ali on the diving board with his phone; the report opens"
+   }
+  },
+  {
+   "say": "In this example: {41|forty one} calls. {29|Twenty nine} of them after six in the evening.",
+   "v": {
+    "show": "the report: 41 calls, 29 after six, a small bar for each evening"
+   }
+  },
+  {
+   "say": "Every one was answered. Eleven booked a visit.",
+   "v": {
+    "show": "the report: answered, then 11 booked"
+   }
+  },
+  {
+   "say": "May was not slow. May was busy while he was busy.",
+   "v": {
+    "show": "the pool at dusk, his phone lighting up again and again on the chair"
+   }
+  },
+  {
+   "say": "So he moves one day a week to evening visits.",
+   "v": {
+    "show": "his calendar: one day moved to the evening"
+   }
+  },
+  {
+   "say": "The lesson: you cannot plan around calls you never saw.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "What did your phone do last month? For a pool service, Busier is one system: an AI receptionist that answers every call and books the work, and a one page report on the first of every month. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the AI receptionist answering, a booking, the one page report; then the Busier lockup"
+   }
+  }
+ ]
+}

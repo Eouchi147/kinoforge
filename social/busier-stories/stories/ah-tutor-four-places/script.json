@@ -1,0 +1,68 @@
+{
+ "id": "ah-tutor-four-places",
+ "title": "Four places",
+ "hook": "His customers wrote to him in four places. Three families never got an answer.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is the first week of September. Everyone wants a math tutor at once.",
+   "v": {
+    "show": "a study with a desk and a whiteboard of sums, Theo the tutor, a wall calendar on September, tag Example"
+   }
+  },
+  {
+   "say": "Theo's requests arrive in four places: texts, emails, voicemail, and a sticky note on the fridge.",
+   "v": {
+    "show": "four things appear around him one by one: a text, an email, a voicemail, a sticky note"
+   }
+  },
+  {
+   "say": "By October he is fully booked, and three families are still waiting for an answer.",
+   "v": {
+    "show": "the calendar turns to October; three small notes left unanswered"
+   }
+  },
+  {
+   "say": "One mother asked twice. // She found another tutor.",
+   "v": {
+    "show": "a mother at home with her phone, two sent messages, she puts the phone down"
+   }
+  },
+  {
+   "say": "He was not rude. He was just looking in the wrong place.",
+   "v": {
+    "show": "Theo searching his phone, then the fridge, then his laptop"
+   }
+  },
+  {
+   "say": "Now every request lands on one list: the form, the booking page, the chat. One record per customer.",
+   "v": {
+    "show": "his phone: one customers list, three sources flowing into it"
+   }
+  },
+  {
+   "say": "New ones sit at the top. One tap calls them back.",
+   "v": {
+    "show": "the list with a New mark at the top; he taps Call"
+   }
+  },
+  {
+   "say": "The lesson: you cannot answer a customer you cannot find.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "How many places do your customers hide in? For a tutor, Busier is one system: one record per customer, wherever they came from, new customers first, one tap to call or email, and a weekly summary of who is still waiting for you. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the single customers list, new first, one tap to call, the weekly summary; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ah-heating-two-ten",
+ "title": "Two ten in January",
+ "hook": "The furnace stopped at 2:10 in the morning. She did not want to call a stranger.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is {2:10|two ten} in the morning, in January. The furnace has stopped, and the house is getting cold.",
+   "v": {
+    "show": "a house in falling snow at night, one window lit; inside, Ines in a blanket by a cold vent, clock 2:10, tag Example"
+   }
+  },
+  {
+   "say": "Ines does not want to wake a stranger with a phone call. // So she opens a heating company's website instead.",
+   "v": {
+    "show": "Ines on the sofa with her phone: a heating company's website"
+   }
+  },
+  {
+   "say": "A chat is there. She types: no heat, baby in the house.",
+   "v": {
+    "show": "the chat opens; her message appears"
+   }
+  },
+  {
+   "say": "It does not ask her to fill in a form. It does not offer Thursday.",
+   "v": {
+    "show": "a form and a calendar slide in and are waved away"
+   }
+  },
+  {
+   "say": "It gives her the owner's phone number, at once.",
+   "v": {
+    "show": "the chat answers with a number and a Call button"
+   }
+  },
+  {
+   "say": "She calls. He answers on the third ring, already reaching for his boots.",
+   "v": {
+    "show": "the owner's bedroom, the phone lit, he sits up and reaches for boots; pan between them"
+   }
+  },
+  {
+   "say": "By {3:30|three thirty}, the heat is back on.",
+   "v": {
+    "show": "his van in the snow outside her house; inside, the vent glows warm, clock 3:30"
+   }
+  },
+  {
+   "say": "The lesson: a question can wait until morning. A cold house cannot.",
+   "v": {
+    "show": "snow sky before dawn, the lesson card"
+   }
+  },
+  {
+   "say": "What does your website do with an emergency? For a heating company, Busier is one system: a chat on your website that answers day and night from your own information, takes bookings, and gives urgent problems your phone number at once. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the chat answering at night, a booking taken in the chat, the phone number given at once; then the Busier lockup"
+   }
+  }
+ ]
+}
