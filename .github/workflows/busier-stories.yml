@@ -115,12 +115,13 @@ jobs:
           ffmpeg -nostdin -y -loglevel error -i "$ID.mp4" -vf scale=720:1280:flags=lanczos -c:v libx264 -preset slow -b:v ${VB}k -pass 1 -passlogfile p -an -f mp4 /dev/null
           ffmpeg -nostdin -y -loglevel error -i "$ID.mp4" -vf scale=720:1280:flags=lanczos -c:v libx264 -preset slow -b:v ${VB}k -pass 2 -passlogfile p -c:a aac -b:a 128k -movflags +faststart "$ID-web.mp4"
           ffmpeg -nostdin -y -loglevel error -i "$ID.mp4" -frames:v 1 -q:v 2 "$ID-cover.jpg"
+          ffmpeg -nostdin -y -loglevel error -i "$ID-web.mp4" -vf "fps=1/2,scale=180:320,tile=10x3" -frames:v 1 -q:v 4 "$ID-sheet.jpg"
           ls -la "$ID"*
       - name: publish to the release
         env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
         run: |
           gh release view busier-stories > /dev/null 2>&1 || gh release create busier-stories --title "busier-stories" --notes "Busier Stories: narrated true-story videos (9:16) rendered in code. Waiting for Sam's approval; nothing here is posted automatically." || true
-          for f in "$OUT/$ID.mp4" "$OUT/$ID-web.mp4" "$OUT/$ID-cover.jpg" "$OUT/$ID-asr.txt"; do [ -f "$f" ] && gh release upload busier-stories "$f" --clobber; done
+          for f in "$OUT/$ID.mp4" "$OUT/$ID-web.mp4" "$OUT/$ID-cover.jpg" "$OUT/$ID-sheet.jpg" "$OUT/$ID-asr.txt"; do [ -f "$f" ] && gh release upload busier-stories "$f" --clobber; done
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'logs-${{ matrix.id }}', path: 'out/*.log', if-no-files-found: ignore, retention-days: 7 }
