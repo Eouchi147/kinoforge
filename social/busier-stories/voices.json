@@ -13,7 +13,11 @@
   "model": "heygen/heygen-voice-1-turbo:free",
   "voice": "meredith",
   "format": "pcm",
-  "pcm_rate": 44100
+  "pcm_rate": 44100,
+  "replace": {
+   "Busier": "Bizzy-er"
+  },
+  "note": "Says Busier as Bezier unless it is spelled Bizzy-er (tested 6 Dec: Busyer did not hold in a full read)."
  },
  "f": {
   "name": "F",
@@ -22,8 +26,8 @@
   "format": "pcm",
   "pcm_rate": 44100,
   "replace": {
-   "Busier": "Busyer"
+   "Busier": "Bizzy-er"
   },
-  "note": "Says Busier as Bezier unless it is spelled Busyer."
+  "note": "Says Busier as Bezier unless it is spelled Bizzy-er (tested 6 Dec: Busyer did not hold in a full read)."
  }
 }

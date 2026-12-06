@@ -13,14 +13,14 @@
  ],
  "beats": [
   {
-   "say": "{Lululemon's|Loo loo lemon's} first shop was hidden up a flight of stairs, and few people walked in.",
+   "say": "{Lululemon's|Lululemon's} first shop was hidden up a flight of stairs, and few people walked in.",
    "v": {
     "k": "words",
     "t": ""
    }
   },
   {
-   "say": "Chip Wilson founded {lululemon|loo loo lemon} in Vancouver in {1998.|nineteen ninety eight.}",
+   "say": "Chip Wilson founded {lululemon|Lululemon} in Vancouver in {1998.|nineteen ninety eight.}",
    "v": {
     "k": "words",
     "t": ""
