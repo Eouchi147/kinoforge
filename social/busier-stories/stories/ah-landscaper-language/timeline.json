@@ -1,0 +1,953 @@
+{
+ "duration": 53.689,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "Saturday",
+   "start": 0.7,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 1.26,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "April.",
+   "start": 1.42,
+   "end": 2.21,
+   "beat": 0
+  },
+  {
+   "w": "Mrs.",
+   "start": 2.23,
+   "end": 2.57,
+   "beat": 0
+  },
+  {
+   "w": "Chen",
+   "start": 2.59,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "wants",
+   "start": 3.02,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 3.26,
+   "end": 3.38,
+   "beat": 0
+  },
+  {
+   "w": "hedge",
+   "start": 3.34,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "cut",
+   "start": 3.74,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.98,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 4.14,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "lawn",
+   "start": 4.3,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "brought",
+   "start": 4.78,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "back",
+   "start": 5.02,
+   "end": 5.24,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 5.26,
+   "end": 6.23,
+   "beat": 0
+  },
+  {
+   "w": "life.",
+   "start": 6.25,
+   "end": 6.37,
+   "beat": 0
+  },
+  {
+   "w": "English",
+   "start": 6.27,
+   "end": 6.6,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 6.62,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 6.78,
+   "end": 7.01,
+   "beat": 1
+  },
+  {
+   "w": "third",
+   "start": 7.03,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "language.",
+   "start": 7.34,
+   "end": 8.22,
+   "beat": 1
+  },
+  {
+   "w": "On",
+   "start": 8.24,
+   "end": 8.365,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 8.385,
+   "end": 8.525,
+   "beat": 1
+  },
+  {
+   "w": "phone,",
+   "start": 8.545,
+   "end": 8.925,
+   "beat": 1
+  },
+  {
+   "w": "she",
+   "start": 8.945,
+   "end": 9.085,
+   "beat": 1
+  },
+  {
+   "w": "would",
+   "start": 9.105,
+   "end": 9.325,
+   "beat": 1
+  },
+  {
+   "w": "rather",
+   "start": 9.345,
+   "end": 9.6,
+   "beat": 1
+  },
+  {
+   "w": "speak",
+   "start": 9.62,
+   "end": 9.805,
+   "beat": 1
+  },
+  {
+   "w": "Mandarin.",
+   "start": 9.825,
+   "end": 10.81,
+   "beat": 1
+  },
+  {
+   "w": "She",
+   "start": 10.83,
+   "end": 11.005,
+   "beat": 2
+  },
+  {
+   "w": "calls",
+   "start": 11.025,
+   "end": 11.325,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 11.345,
+   "end": 11.485,
+   "beat": 2
+  },
+  {
+   "w": "first",
+   "start": 11.505,
+   "end": 11.805,
+   "beat": 2
+  },
+  {
+   "w": "landscaper.",
+   "start": 11.825,
+   "end": 12.85,
+   "beat": 2
+  },
+  {
+   "w": "A",
+   "start": 12.87,
+   "end": 12.99,
+   "beat": 2
+  },
+  {
+   "w": "voicemail",
+   "start": 12.945,
+   "end": 13.485,
+   "beat": 2
+  },
+  {
+   "w": "greeting",
+   "start": 13.505,
+   "end": 13.885,
+   "beat": 2
+  },
+  {
+   "w": "she",
+   "start": 13.905,
+   "end": 14.045,
+   "beat": 2
+  },
+  {
+   "w": "only",
+   "start": 14.065,
+   "end": 14.285,
+   "beat": 2
+  },
+  {
+   "w": "half",
+   "start": 14.305,
+   "end": 14.685,
+   "beat": 2
+  },
+  {
+   "w": "follows.",
+   "start": 14.705,
+   "end": 15.34,
+   "beat": 2
+  },
+  {
+   "w": "She",
+   "start": 15.36,
+   "end": 15.565,
+   "beat": 2
+  },
+  {
+   "w": "hangs",
+   "start": 15.585,
+   "end": 15.885,
+   "beat": 2
+  },
+  {
+   "w": "up.",
+   "start": 15.905,
+   "end": 16.55,
+   "beat": 2
+  },
+  {
+   "w": "She",
+   "start": 16.57,
+   "end": 16.814,
+   "beat": 3
+  },
+  {
+   "w": "calls",
+   "start": 16.834,
+   "end": 17.054,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.074,
+   "end": 17.214,
+   "beat": 3
+  },
+  {
+   "w": "second.",
+   "start": 17.234,
+   "end": 17.89,
+   "beat": 3
+  },
+  {
+   "w": "An",
+   "start": 17.91,
+   "end": 18.08,
+   "beat": 3
+  },
+  {
+   "w": "AI",
+   "start": 18.1,
+   "end": 18.494,
+   "beat": 3
+  },
+  {
+   "w": "receptionist",
+   "start": 18.514,
+   "end": 19.214,
+   "beat": 3
+  },
+  {
+   "w": "answers",
+   "start": 19.234,
+   "end": 19.534,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 19.554,
+   "end": 19.694,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 19.714,
+   "end": 19.834,
+   "beat": 3
+  },
+  {
+   "w": "business's",
+   "start": 19.794,
+   "end": 20.334,
+   "beat": 3
+  },
+  {
+   "w": "name.",
+   "start": 20.354,
+   "end": 20.9,
+   "beat": 3
+  },
+  {
+   "w": "She",
+   "start": 20.92,
+   "end": 21.054,
+   "beat": 3
+  },
+  {
+   "w": "starts",
+   "start": 21.074,
+   "end": 21.374,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 21.394,
+   "end": 21.534,
+   "beat": 3
+  },
+  {
+   "w": "Mandarin,",
+   "start": 21.554,
+   "end": 22.11,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 22.13,
+   "end": 22.254,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 22.274,
+   "end": 22.414,
+   "beat": 3
+  },
+  {
+   "w": "answers",
+   "start": 22.434,
+   "end": 22.734,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 22.754,
+   "end": 22.894,
+   "beat": 3
+  },
+  {
+   "w": "Mandarin.",
+   "start": 22.914,
+   "end": 23.56,
+   "beat": 3
+  },
+  {
+   "w": "It",
+   "start": 23.58,
+   "end": 23.807,
+   "beat": 4
+  },
+  {
+   "w": "asks",
+   "start": 23.827,
+   "end": 24.127,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 24.147,
+   "end": 24.287,
+   "beat": 4
+  },
+  {
+   "w": "she",
+   "start": 24.307,
+   "end": 24.527,
+   "beat": 4
+  },
+  {
+   "w": "needs,",
+   "start": 24.547,
+   "end": 24.89,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 24.91,
+   "end": 25.03,
+   "beat": 4
+  },
+  {
+   "w": "books",
+   "start": 25.027,
+   "end": 25.327,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 25.347,
+   "end": 25.467,
+   "beat": 4
+  },
+  {
+   "w": "visit",
+   "start": 25.427,
+   "end": 25.727,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 25.747,
+   "end": 25.967,
+   "beat": 4
+  },
+  {
+   "w": "Tuesday",
+   "start": 25.987,
+   "end": 26.367,
+   "beat": 4
+  },
+  {
+   "w": "morning.",
+   "start": 26.387,
+   "end": 27.17,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 27.19,
+   "end": 27.31,
+   "beat": 5
+  },
+  {
+   "w": "owner",
+   "start": 27.267,
+   "end": 27.647,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 27.667,
+   "end": 27.787,
+   "beat": 5
+  },
+  {
+   "w": "spreading",
+   "start": 27.747,
+   "end": 28.127,
+   "beat": 5
+  },
+  {
+   "w": "mulch",
+   "start": 28.147,
+   "end": 28.607,
+   "beat": 5
+  },
+  {
+   "w": "across",
+   "start": 28.627,
+   "end": 28.927,
+   "beat": 5
+  },
+  {
+   "w": "town.",
+   "start": 28.947,
+   "end": 29.6,
+   "beat": 5
+  },
+  {
+   "w": "His",
+   "start": 29.62,
+   "end": 29.82,
+   "beat": 5
+  },
+  {
+   "w": "phone",
+   "start": 29.84,
+   "end": 30.127,
+   "beat": 5
+  },
+  {
+   "w": "shows",
+   "start": 30.147,
+   "end": 30.367,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 30.387,
+   "end": 30.51,
+   "beat": 5
+  },
+  {
+   "w": "summary,",
+   "start": 30.53,
+   "end": 31.087,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 31.107,
+   "end": 31.327,
+   "beat": 5
+  },
+  {
+   "w": "English:",
+   "start": 31.347,
+   "end": 32.02,
+   "beat": 5
+  },
+  {
+   "w": "hedge,",
+   "start": 32.04,
+   "end": 32.59,
+   "beat": 5
+  },
+  {
+   "w": "lawn,",
+   "start": 32.61,
+   "end": 33.296,
+   "beat": 5
+  },
+  {
+   "w": "Tuesday",
+   "start": 33.316,
+   "end": 33.776,
+   "beat": 5
+  },
+  {
+   "w": "at",
+   "start": 33.796,
+   "end": 33.936,
+   "beat": 5
+  },
+  {
+   "w": "nine.",
+   "start": 33.956,
+   "end": 34.72,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 34.74,
+   "end": 34.86,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 34.836,
+   "end": 35.61,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 35.63,
+   "end": 35.936,
+   "beat": 6
+  },
+  {
+   "w": "hire",
+   "start": 35.956,
+   "end": 36.256,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 36.276,
+   "end": 36.416,
+   "beat": 6
+  },
+  {
+   "w": "business",
+   "start": 36.436,
+   "end": 36.95,
+   "beat": 6
+  },
+  {
+   "w": "they",
+   "start": 36.97,
+   "end": 37.09,
+   "beat": 6
+  },
+  {
+   "w": "can",
+   "start": 37.076,
+   "end": 37.296,
+   "beat": 6
+  },
+  {
+   "w": "talk",
+   "start": 37.316,
+   "end": 37.536,
+   "beat": 6
+  },
+  {
+   "w": "to.",
+   "start": 37.556,
+   "end": 38.16,
+   "beat": 6
+  },
+  {
+   "w": "How",
+   "start": 38.18,
+   "end": 38.336,
+   "beat": 7
+  },
+  {
+   "w": "many",
+   "start": 38.356,
+   "end": 38.496,
+   "beat": 7
+  },
+  {
+   "w": "of",
+   "start": 38.516,
+   "end": 38.656,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 38.676,
+   "end": 38.816,
+   "beat": 7
+  },
+  {
+   "w": "callers",
+   "start": 38.836,
+   "end": 39.296,
+   "beat": 7
+  },
+  {
+   "w": "would",
+   "start": 39.316,
+   "end": 39.456,
+   "beat": 7
+  },
+  {
+   "w": "rather",
+   "start": 39.476,
+   "end": 39.696,
+   "beat": 7
+  },
+  {
+   "w": "speak",
+   "start": 39.716,
+   "end": 40.016,
+   "beat": 7
+  },
+  {
+   "w": "another",
+   "start": 40.036,
+   "end": 40.256,
+   "beat": 7
+  },
+  {
+   "w": "language?",
+   "start": 40.276,
+   "end": 41.22,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 41.24,
+   "end": 41.779,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 41.799,
+   "end": 41.939,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 41.959,
+   "end": 42.179,
+   "beat": 7
+  },
+  {
+   "w": "system",
+   "start": 42.199,
+   "end": 42.499,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 42.519,
+   "end": 42.659,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 42.679,
+   "end": 43.139,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 43.159,
+   "end": 43.379,
+   "beat": 7
+  },
+  {
+   "w": "call",
+   "start": 43.399,
+   "end": 43.699,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 43.719,
+   "end": 43.859,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.879,
+   "end": 44.019,
+   "beat": 7
+  },
+  {
+   "w": "business's",
+   "start": 44.039,
+   "end": 44.579,
+   "beat": 7
+  },
+  {
+   "w": "name,",
+   "start": 44.599,
+   "end": 44.99,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 45.01,
+   "end": 45.139,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 45.159,
+   "end": 45.299,
+   "beat": 7
+  },
+  {
+   "w": "caller's",
+   "start": 45.319,
+   "end": 45.859,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 45.879,
+   "end": 46.099,
+   "beat": 7
+  },
+  {
+   "w": "language,",
+   "start": 46.119,
+   "end": 46.85,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 46.87,
+   "end": 47.139,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 47.159,
+   "end": 47.299,
+   "beat": 7
+  },
+  {
+   "w": "work,",
+   "start": 47.319,
+   "end": 47.61,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.63,
+   "end": 47.859,
+   "beat": 7
+  },
+  {
+   "w": "sends",
+   "start": 47.879,
+   "end": 48.099,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 48.119,
+   "end": 48.259,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 48.279,
+   "end": 48.399,
+   "beat": 7
+  },
+  {
+   "w": "summary.",
+   "start": 48.36,
+   "end": 49.14,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.16,
+   "end": 50.36,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a front garden in spring, overgrown hedge, tired lawn, a woman at her window with a phone, tag Example"
+   },
+   "end": 6.27
+  },
+  {
+   "i": 1,
+   "start": 6.27,
+   "word0": 19,
+   "v": {
+    "show": "her phone in hand, a speech bubble with a few drawn characters, no readable sentence"
+   },
+   "end": 10.83
+  },
+  {
+   "i": 2,
+   "start": 10.83,
+   "word0": 32,
+   "v": {
+    "show": "landscaper shop front closed, voicemail icon, her puzzled face, call ended"
+   },
+   "end": 16.57
+  },
+  {
+   "i": 3,
+   "start": 16.57,
+   "word0": 47,
+   "v": {
+    "show": "second shop: the call answered, two speech bubbles in the same drawn script, a small tick"
+   },
+   "end": 23.58
+  },
+  {
+   "i": 4,
+   "start": 23.58,
+   "word0": 68,
+   "v": {
+    "show": "booking page on screen, Tuesday morning slot picked, Booked"
+   },
+   "end": 27.19
+  },
+  {
+   "i": 5,
+   "start": 27.19,
+   "word0": 80,
+   "v": {
+    "show": "the landscaper at work with a wheelbarrow, his phone showing a short summary card"
+   },
+   "end": 34.74
+  },
+  {
+   "i": 6,
+   "start": 34.74,
+   "word0": 99,
+   "v": {
+    "show": "her garden, trimmed hedge, green lawn, the landscaper's van outside"
+   },
+   "end": 38.18
+  },
+  {
+   "i": 7,
+   "start": 38.18,
+   "word0": 109,
+   "v": {
+    "show": "feature visuals: call answered in the business's name, bubbles in different scripts answered in kind, Booked, the summary; then the Busier lockup"
+   },
+   "end": 50.889
+  }
+ ],
+ "hook": "She calls two landscapers. Only one answers in her language.",
+ "series": "After hours",
+ "title": "In her own language",
+ "end": {}
+}

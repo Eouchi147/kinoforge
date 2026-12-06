@@ -1,0 +1,944 @@
+{
+ "duration": 54.823,
+ "words": [
+  {
+   "w": "Amir",
+   "start": 0.26,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "opened",
+   "start": 0.78,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 1.02,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "barber",
+   "start": 1.18,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "shop",
+   "start": 1.58,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "three",
+   "start": 1.98,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "weeks",
+   "start": 2.22,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "ago.",
+   "start": 2.54,
+   "end": 3.1,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 3.12,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "cuts",
+   "start": 3.26,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 3.66,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "great.",
+   "start": 3.9,
+   "end": 4.45,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 4.47,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "chairs",
+   "start": 4.62,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 5.02,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "empty.",
+   "start": 5.18,
+   "end": 6.16,
+   "beat": 0
+  },
+  {
+   "w": "Two",
+   "start": 6.18,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "streets",
+   "start": 6.46,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "away,",
+   "start": 6.86,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 7.26,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "man",
+   "start": 7.42,
+   "end": 7.67,
+   "beat": 1
+  },
+  {
+   "w": "searches",
+   "start": 7.69,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 8.06,
+   "end": 8.2,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 8.22,
+   "end": 8.34,
+   "beat": 1
+  },
+  {
+   "w": "barber",
+   "start": 8.3,
+   "end": 8.84,
+   "beat": 1
+  },
+  {
+   "w": "near",
+   "start": 8.86,
+   "end": 9.0,
+   "beat": 1
+  },
+  {
+   "w": "him.",
+   "start": 9.02,
+   "end": 9.61,
+   "beat": 1
+  },
+  {
+   "w": "Amir's",
+   "start": 9.63,
+   "end": 10.198,
+   "beat": 2
+  },
+  {
+   "w": "shop",
+   "start": 10.218,
+   "end": 10.438,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 10.458,
+   "end": 10.678,
+   "beat": 2
+  },
+  {
+   "w": "not",
+   "start": 10.698,
+   "end": 10.838,
+   "beat": 2
+  },
+  {
+   "w": "there.",
+   "start": 10.858,
+   "end": 11.41,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 11.43,
+   "end": 11.638,
+   "beat": 2
+  },
+  {
+   "w": "website.",
+   "start": 11.658,
+   "end": 12.33,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 12.35,
+   "end": 12.598,
+   "beat": 2
+  },
+  {
+   "w": "profile.",
+   "start": 12.618,
+   "end": 13.398,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 13.418,
+   "end": 13.638,
+   "beat": 2
+  },
+  {
+   "w": "hours.",
+   "start": 13.658,
+   "end": 14.6,
+   "beat": 2
+  },
+  {
+   "w": "To",
+   "start": 14.62,
+   "end": 14.758,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.778,
+   "end": 14.918,
+   "beat": 2
+  },
+  {
+   "w": "phone,",
+   "start": 14.938,
+   "end": 15.41,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 15.43,
+   "end": 15.558,
+   "beat": 2
+  },
+  {
+   "w": "shop",
+   "start": 15.578,
+   "end": 15.958,
+   "beat": 2
+  },
+  {
+   "w": "does",
+   "start": 15.978,
+   "end": 16.198,
+   "beat": 2
+  },
+  {
+   "w": "not",
+   "start": 16.218,
+   "end": 16.438,
+   "beat": 2
+  },
+  {
+   "w": "exist.",
+   "start": 16.458,
+   "end": 17.46,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 17.48,
+   "end": 17.651,
+   "beat": 3
+  },
+  {
+   "w": "man",
+   "start": 17.671,
+   "end": 17.891,
+   "beat": 3
+  },
+  {
+   "w": "walks",
+   "start": 17.911,
+   "end": 18.211,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 18.231,
+   "end": 18.371,
+   "beat": 3
+  },
+  {
+   "w": "another",
+   "start": 18.391,
+   "end": 18.691,
+   "beat": 3
+  },
+  {
+   "w": "shop.",
+   "start": 18.711,
+   "end": 19.37,
+   "beat": 3
+  },
+  {
+   "w": "Now",
+   "start": 19.39,
+   "end": 19.571,
+   "beat": 4
+  },
+  {
+   "w": "give",
+   "start": 19.591,
+   "end": 19.82,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 19.84,
+   "end": 19.971,
+   "beat": 4
+  },
+  {
+   "w": "shop",
+   "start": 19.991,
+   "end": 20.291,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 20.311,
+   "end": 20.49,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 20.51,
+   "end": 20.63,
+   "beat": 4
+  },
+  {
+   "w": "phone",
+   "start": 20.551,
+   "end": 20.851,
+   "beat": 4
+  },
+  {
+   "w": "can",
+   "start": 20.871,
+   "end": 21.011,
+   "beat": 4
+  },
+  {
+   "w": "see.",
+   "start": 21.031,
+   "end": 21.55,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 21.57,
+   "end": 21.731,
+   "beat": 4
+  },
+  {
+   "w": "website.",
+   "start": 21.751,
+   "end": 22.41,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 22.43,
+   "end": 22.55,
+   "beat": 4
+  },
+  {
+   "w": "Google",
+   "start": 22.551,
+   "end": 22.931,
+   "beat": 4
+  },
+  {
+   "w": "profile,",
+   "start": 22.951,
+   "end": 23.571,
+   "beat": 4
+  },
+  {
+   "w": "completed.",
+   "start": 23.591,
+   "end": 24.39,
+   "beat": 4
+  },
+  {
+   "w": "Real",
+   "start": 24.41,
+   "end": 24.851,
+   "beat": 4
+  },
+  {
+   "w": "open",
+   "start": 24.871,
+   "end": 25.251,
+   "beat": 4
+  },
+  {
+   "w": "times.",
+   "start": 25.271,
+   "end": 25.83,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 25.85,
+   "end": 26.051,
+   "beat": 5
+  },
+  {
+   "w": "next",
+   "start": 26.071,
+   "end": 26.291,
+   "beat": 5
+  },
+  {
+   "w": "search",
+   "start": 26.311,
+   "end": 26.62,
+   "beat": 5
+  },
+  {
+   "w": "finds",
+   "start": 26.64,
+   "end": 26.931,
+   "beat": 5
+  },
+  {
+   "w": "it.",
+   "start": 26.951,
+   "end": 27.46,
+   "beat": 5
+  },
+  {
+   "w": "He",
+   "start": 27.48,
+   "end": 27.6,
+   "beat": 5
+  },
+  {
+   "w": "picks",
+   "start": 27.59,
+   "end": 27.97,
+   "beat": 5
+  },
+  {
+   "w": "4:30,",
+   "start": 27.99,
+   "end": 28.69,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 28.71,
+   "end": 28.85,
+   "beat": 5
+  },
+  {
+   "w": "taps.",
+   "start": 28.87,
+   "end": 29.77,
+   "beat": 5
+  },
+  {
+   "w": "Booked.",
+   "start": 29.79,
+   "end": 30.72,
+   "beat": 5
+  },
+  {
+   "w": "Amir",
+   "start": 30.74,
+   "end": 31.25,
+   "beat": 6
+  },
+  {
+   "w": "hears",
+   "start": 31.27,
+   "end": 31.41,
+   "beat": 6
+  },
+  {
+   "w": "his",
+   "start": 31.43,
+   "end": 31.57,
+   "beat": 6
+  },
+  {
+   "w": "phone,",
+   "start": 31.59,
+   "end": 32.05,
+   "beat": 6
+  },
+  {
+   "w": "looks",
+   "start": 32.07,
+   "end": 32.37,
+   "beat": 6
+  },
+  {
+   "w": "up,",
+   "start": 32.39,
+   "end": 32.63,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 32.65,
+   "end": 32.87,
+   "beat": 6
+  },
+  {
+   "w": "sets",
+   "start": 32.89,
+   "end": 33.09,
+   "beat": 6
+  },
+  {
+   "w": "out",
+   "start": 33.11,
+   "end": 33.25,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 33.27,
+   "end": 33.41,
+   "beat": 6
+  },
+  {
+   "w": "cape.",
+   "start": 33.43,
+   "end": 34.19,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 34.21,
+   "end": 34.33,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 34.31,
+   "end": 35.11,
+   "beat": 7
+  },
+  {
+   "w": "being",
+   "start": 35.13,
+   "end": 35.513,
+   "beat": 7
+  },
+  {
+   "w": "good",
+   "start": 35.533,
+   "end": 35.753,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 35.773,
+   "end": 35.993,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 36.013,
+   "end": 36.233,
+   "beat": 7
+  },
+  {
+   "w": "enough.",
+   "start": 36.253,
+   "end": 36.99,
+   "beat": 7
+  },
+  {
+   "w": "People",
+   "start": 37.01,
+   "end": 37.273,
+   "beat": 7
+  },
+  {
+   "w": "have",
+   "start": 37.293,
+   "end": 37.44,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 37.46,
+   "end": 37.593,
+   "beat": 7
+  },
+  {
+   "w": "be",
+   "start": 37.613,
+   "end": 37.753,
+   "beat": 7
+  },
+  {
+   "w": "able",
+   "start": 37.773,
+   "end": 38.04,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 38.06,
+   "end": 38.18,
+   "beat": 7
+  },
+  {
+   "w": "find",
+   "start": 38.173,
+   "end": 38.393,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 38.413,
+   "end": 39.01,
+   "beat": 7
+  },
+  {
+   "w": "Can",
+   "start": 39.03,
+   "end": 39.193,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 39.213,
+   "end": 39.353,
+   "beat": 8
+  },
+  {
+   "w": "stranger",
+   "start": 39.373,
+   "end": 39.753,
+   "beat": 8
+  },
+  {
+   "w": "find",
+   "start": 39.773,
+   "end": 39.993,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 40.013,
+   "end": 40.153,
+   "beat": 8
+  },
+  {
+   "w": "shop",
+   "start": 40.173,
+   "end": 40.473,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 40.493,
+   "end": 40.633,
+   "beat": 8
+  },
+  {
+   "w": "their",
+   "start": 40.653,
+   "end": 40.873,
+   "beat": 8
+  },
+  {
+   "w": "phone?",
+   "start": 40.893,
+   "end": 41.65,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 41.67,
+   "end": 41.79,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.773,
+   "end": 41.913,
+   "beat": 8
+  },
+  {
+   "w": "new",
+   "start": 41.933,
+   "end": 42.08,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 42.1,
+   "end": 42.61,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 42.63,
+   "end": 43.273,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 43.293,
+   "end": 43.433,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 43.453,
+   "end": 43.673,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 43.693,
+   "end": 44.34,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 44.36,
+   "end": 44.583,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 44.603,
+   "end": 44.983,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 45.003,
+   "end": 45.303,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 45.323,
+   "end": 45.463,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 45.483,
+   "end": 45.86,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 45.88,
+   "end": 46.023,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 46.043,
+   "end": 46.423,
+   "beat": 8
+  },
+  {
+   "w": "profile",
+   "start": 46.443,
+   "end": 46.903,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 46.923,
+   "end": 47.58,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 47.6,
+   "end": 47.783,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 47.803,
+   "end": 48.263,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 48.283,
+   "end": 48.583,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 48.603,
+   "end": 48.743,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 48.763,
+   "end": 48.903,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 48.923,
+   "end": 49.23,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 49.25,
+   "end": 49.703,
+   "beat": 8
+  },
+  {
+   "w": "times.",
+   "start": 49.723,
+   "end": 50.36,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.38,
+   "end": 51.58,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a new barber shop interior, three empty chairs, the barber sweeping a clean floor, tag Example"
+   },
+   "end": 6.18
+  },
+  {
+   "i": 1,
+   "start": 6.18,
+   "word0": 16,
+   "v": {
+    "show": "a man on a bench with a phone, a search"
+   },
+   "end": 9.63
+  },
+  {
+   "i": 2,
+   "start": 9.63,
+   "word0": 27,
+   "v": {
+    "show": "search results with other shops; a faint dotted outline where Amir's shop should be"
+   },
+   "end": 17.48
+  },
+  {
+   "i": 3,
+   "start": 17.48,
+   "word0": 46,
+   "v": {
+    "show": "the man walking past Amir's street to a different barber pole"
+   },
+   "end": 19.39
+  },
+  {
+   "i": 4,
+   "start": 19.39,
+   "word0": 52,
+   "v": {
+    "show": "a website appearing on a phone, a profile card filling in with ticks, a week of open times"
+   },
+   "end": 25.85
+  },
+  {
+   "i": 5,
+   "start": 25.85,
+   "word0": 70,
+   "v": {
+    "show": "the shop now in the results; a booking page, 4:30 picked, Booked"
+   },
+   "end": 30.74
+  },
+  {
+   "i": 6,
+   "start": 30.74,
+   "word0": 81,
+   "v": {
+    "show": "the barber's phone showing the booking; he shakes out a cape by the first chair; the door opens"
+   },
+   "end": 34.21
+  },
+  {
+   "i": 7,
+   "start": 34.21,
+   "word0": 92,
+   "v": {
+    "show": "the shop at dusk, two chairs taken, the pole turning"
+   },
+   "end": 39.03
+  },
+  {
+   "i": 8,
+   "start": 39.03,
+   "word0": 107,
+   "v": {
+    "show": "feature visuals: a website built for you, Google profile completed, online booking with open times; then the Busier lockup"
+   },
+   "end": 52.023
+  }
+ ],
+ "hook": "Great haircuts. Empty chairs. Nobody knows the shop exists.",
+ "series": "After hours",
+ "title": "Empty chairs",
+ "end": {}
+}

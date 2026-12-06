@@ -1,0 +1,968 @@
+{
+ "duration": 51.247,
+ "words": [
+  {
+   "w": "At",
+   "start": 0.27,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "6:40",
+   "start": 0.46,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.02,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.18,
+   "end": 1.3,
+   "beat": 0
+  },
+  {
+   "w": "Thursday",
+   "start": 1.26,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "evening,",
+   "start": 1.66,
+   "end": 2.15,
+   "beat": 0
+  },
+  {
+   "w": "hail",
+   "start": 2.17,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "hits",
+   "start": 2.54,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 2.78,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "whole",
+   "start": 2.94,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "street.",
+   "start": 3.18,
+   "end": 3.87,
+   "beat": 0
+  },
+  {
+   "w": "By",
+   "start": 3.89,
+   "end": 4.28,
+   "beat": 1
+  },
+  {
+   "w": "7:00,",
+   "start": 4.3,
+   "end": 4.71,
+   "beat": 1
+  },
+  {
+   "w": "six",
+   "start": 4.73,
+   "end": 5.08,
+   "beat": 1
+  },
+  {
+   "w": "neighbours",
+   "start": 5.1,
+   "end": 5.6,
+   "beat": 1
+  },
+  {
+   "w": "have",
+   "start": 5.62,
+   "end": 5.74,
+   "beat": 1
+  },
+  {
+   "w": "called",
+   "start": 5.74,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 5.98,
+   "end": 6.1,
+   "beat": 1
+  },
+  {
+   "w": "same",
+   "start": 6.06,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "roofer.",
+   "start": 6.3,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 7.02,
+   "end": 7.14,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.1,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 7.26,
+   "end": 7.38,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 7.34,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "ladder,",
+   "start": 7.5,
+   "end": 7.91,
+   "beat": 1
+  },
+  {
+   "w": "two",
+   "start": 7.93,
+   "end": 8.2,
+   "beat": 1
+  },
+  {
+   "w": "towns",
+   "start": 8.22,
+   "end": 8.52,
+   "beat": 1
+  },
+  {
+   "w": "away.",
+   "start": 8.54,
+   "end": 9.15,
+   "beat": 1
+  },
+  {
+   "w": "Most",
+   "start": 9.17,
+   "end": 9.4,
+   "beat": 2
+  },
+  {
+   "w": "days,",
+   "start": 9.42,
+   "end": 9.99,
+   "beat": 2
+  },
+  {
+   "w": "that",
+   "start": 10.01,
+   "end": 10.2,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 10.22,
+   "end": 10.44,
+   "beat": 2
+  },
+  {
+   "w": "five",
+   "start": 10.46,
+   "end": 10.76,
+   "beat": 2
+  },
+  {
+   "w": "voicemails.",
+   "start": 10.78,
+   "end": 11.73,
+   "beat": 2
+  },
+  {
+   "w": "And",
+   "start": 11.75,
+   "end": 11.88,
+   "beat": 2
+  },
+  {
+   "w": "five",
+   "start": 11.9,
+   "end": 12.2,
+   "beat": 2
+  },
+  {
+   "w": "jobs",
+   "start": 12.22,
+   "end": 12.6,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 12.62,
+   "end": 12.84,
+   "beat": 2
+  },
+  {
+   "w": "whoever",
+   "start": 12.86,
+   "end": 13.16,
+   "beat": 2
+  },
+  {
+   "w": "calls",
+   "start": 13.18,
+   "end": 13.64,
+   "beat": 2
+  },
+  {
+   "w": "back",
+   "start": 13.66,
+   "end": 13.88,
+   "beat": 2
+  },
+  {
+   "w": "first.",
+   "start": 13.9,
+   "end": 14.46,
+   "beat": 2
+  },
+  {
+   "w": "Tonight,",
+   "start": 14.48,
+   "end": 15.15,
+   "beat": 3
+  },
+  {
+   "w": "every",
+   "start": 15.17,
+   "end": 15.4,
+   "beat": 3
+  },
+  {
+   "w": "call",
+   "start": 15.42,
+   "end": 15.72,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 15.74,
+   "end": 15.88,
+   "beat": 3
+  },
+  {
+   "w": "answered,",
+   "start": 15.9,
+   "end": 16.43,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 16.45,
+   "end": 16.57,
+   "beat": 3
+  },
+  {
+   "w": "his",
+   "start": 16.54,
+   "end": 16.68,
+   "beat": 3
+  },
+  {
+   "w": "business's",
+   "start": 16.7,
+   "end": 17.24,
+   "beat": 3
+  },
+  {
+   "w": "name.",
+   "start": 17.26,
+   "end": 17.96,
+   "beat": 3
+  },
+  {
+   "w": "Five",
+   "start": 17.98,
+   "end": 18.21,
+   "beat": 4
+  },
+  {
+   "w": "callers",
+   "start": 18.23,
+   "end": 18.61,
+   "beat": 4
+  },
+  {
+   "w": "get",
+   "start": 18.63,
+   "end": 18.77,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 18.79,
+   "end": 18.93,
+   "beat": 4
+  },
+  {
+   "w": "time",
+   "start": 18.95,
+   "end": 19.17,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 19.19,
+   "end": 19.31,
+   "beat": 4
+  },
+  {
+   "w": "an",
+   "start": 19.27,
+   "end": 19.41,
+   "beat": 4
+  },
+  {
+   "w": "inspection.",
+   "start": 19.43,
+   "end": 20.17,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 20.19,
+   "end": 20.31,
+   "beat": 4
+  },
+  {
+   "w": "sixth",
+   "start": 20.31,
+   "end": 20.69,
+   "beat": 4
+  },
+  {
+   "w": "has",
+   "start": 20.71,
+   "end": 20.93,
+   "beat": 4
+  },
+  {
+   "w": "water",
+   "start": 20.95,
+   "end": 21.25,
+   "beat": 4
+  },
+  {
+   "w": "coming",
+   "start": 21.27,
+   "end": 21.49,
+   "beat": 4
+  },
+  {
+   "w": "through",
+   "start": 21.51,
+   "end": 21.65,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 21.67,
+   "end": 21.79,
+   "beat": 4
+  },
+  {
+   "w": "ceiling.",
+   "start": 21.75,
+   "end": 22.38,
+   "beat": 4
+  },
+  {
+   "w": "That",
+   "start": 22.4,
+   "end": 22.61,
+   "beat": 5
+  },
+  {
+   "w": "call",
+   "start": 22.63,
+   "end": 22.85,
+   "beat": 5
+  },
+  {
+   "w": "goes",
+   "start": 22.87,
+   "end": 23.09,
+   "beat": 5
+  },
+  {
+   "w": "straight",
+   "start": 23.11,
+   "end": 23.41,
+   "beat": 5
+  },
+  {
+   "w": "through",
+   "start": 23.43,
+   "end": 23.57,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 23.59,
+   "end": 23.73,
+   "beat": 5
+  },
+  {
+   "w": "his",
+   "start": 23.75,
+   "end": 23.89,
+   "beat": 5
+  },
+  {
+   "w": "phone.",
+   "start": 23.91,
+   "end": 24.65,
+   "beat": 5
+  },
+  {
+   "w": "When",
+   "start": 24.67,
+   "end": 24.79,
+   "beat": 6
+  },
+  {
+   "w": "he",
+   "start": 24.79,
+   "end": 24.93,
+   "beat": 6
+  },
+  {
+   "w": "climbs",
+   "start": 24.95,
+   "end": 25.41,
+   "beat": 6
+  },
+  {
+   "w": "down,",
+   "start": 25.43,
+   "end": 25.79,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 25.81,
+   "end": 25.93,
+   "beat": 6
+  },
+  {
+   "w": "summary",
+   "start": 25.91,
+   "end": 26.45,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 26.47,
+   "end": 26.61,
+   "beat": 6
+  },
+  {
+   "w": "waiting:",
+   "start": 26.63,
+   "end": 27.29,
+   "beat": 6
+  },
+  {
+   "w": "six",
+   "start": 27.31,
+   "end": 27.747,
+   "beat": 6
+  },
+  {
+   "w": "calls,",
+   "start": 27.767,
+   "end": 28.387,
+   "beat": 6
+  },
+  {
+   "w": "six",
+   "start": 28.407,
+   "end": 28.707,
+   "beat": 6
+  },
+  {
+   "w": "names,",
+   "start": 28.727,
+   "end": 29.37,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 29.39,
+   "end": 29.667,
+   "beat": 6
+  },
+  {
+   "w": "of",
+   "start": 29.687,
+   "end": 29.827,
+   "beat": 6
+  },
+  {
+   "w": "them",
+   "start": 29.847,
+   "end": 29.987,
+   "beat": 6
+  },
+  {
+   "w": "urgent.",
+   "start": 30.007,
+   "end": 30.94,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 30.96,
+   "end": 31.08,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 31.047,
+   "end": 31.87,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 31.89,
+   "end": 32.067,
+   "beat": 7
+  },
+  {
+   "w": "everyone",
+   "start": 32.087,
+   "end": 32.387,
+   "beat": 7
+  },
+  {
+   "w": "needs",
+   "start": 32.407,
+   "end": 32.627,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 32.647,
+   "end": 32.787,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 32.807,
+   "end": 32.947,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 32.967,
+   "end": 33.087,
+   "beat": 7
+  },
+  {
+   "w": "same",
+   "start": 33.047,
+   "end": 33.187,
+   "beat": 7
+  },
+  {
+   "w": "night,",
+   "start": 33.207,
+   "end": 33.72,
+   "beat": 7
+  },
+  {
+   "w": "someone",
+   "start": 33.74,
+   "end": 34.147,
+   "beat": 7
+  },
+  {
+   "w": "has",
+   "start": 34.167,
+   "end": 34.307,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 34.327,
+   "end": 34.467,
+   "beat": 7
+  },
+  {
+   "w": "answer.",
+   "start": 34.487,
+   "end": 35.22,
+   "beat": 7
+  },
+  {
+   "w": "Who",
+   "start": 35.24,
+   "end": 35.36,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 35.367,
+   "end": 35.747,
+   "beat": 8
+  },
+  {
+   "w": "when",
+   "start": 35.767,
+   "end": 35.907,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 35.927,
+   "end": 36.047,
+   "beat": 8
+  },
+  {
+   "w": "whole",
+   "start": 36.007,
+   "end": 36.227,
+   "beat": 8
+  },
+  {
+   "w": "street",
+   "start": 36.247,
+   "end": 36.55,
+   "beat": 8
+  },
+  {
+   "w": "calls?",
+   "start": 36.57,
+   "end": 37.31,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.33,
+   "end": 37.45,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.443,
+   "end": 37.563,
+   "beat": 8
+  },
+  {
+   "w": "roofer,",
+   "start": 37.523,
+   "end": 38.14,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.16,
+   "end": 38.703,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.723,
+   "end": 38.863,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 38.883,
+   "end": 39.103,
+   "beat": 8
+  },
+  {
+   "w": "system",
+   "start": 39.123,
+   "end": 39.343,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 39.363,
+   "end": 39.503,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 39.523,
+   "end": 39.983,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 40.003,
+   "end": 40.223,
+   "beat": 8
+  },
+  {
+   "w": "call",
+   "start": 40.243,
+   "end": 40.463,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 40.483,
+   "end": 40.623,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 40.643,
+   "end": 40.763,
+   "beat": 8
+  },
+  {
+   "w": "business's",
+   "start": 40.723,
+   "end": 41.263,
+   "beat": 8
+  },
+  {
+   "w": "name,",
+   "start": 41.283,
+   "end": 41.64,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 41.66,
+   "end": 41.983,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 42.003,
+   "end": 42.143,
+   "beat": 8
+  },
+  {
+   "w": "work,",
+   "start": 42.163,
+   "end": 42.58,
+   "beat": 8
+  },
+  {
+   "w": "puts",
+   "start": 42.6,
+   "end": 42.783,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 42.803,
+   "end": 42.923,
+   "beat": 8
+  },
+  {
+   "w": "urgent",
+   "start": 42.883,
+   "end": 43.263,
+   "beat": 8
+  },
+  {
+   "w": "ones",
+   "start": 43.283,
+   "end": 43.503,
+   "beat": 8
+  },
+  {
+   "w": "through",
+   "start": 43.523,
+   "end": 43.663,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 43.683,
+   "end": 43.823,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 43.843,
+   "end": 44.16,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.18,
+   "end": 44.303,
+   "beat": 8
+  },
+  {
+   "w": "sends",
+   "start": 44.323,
+   "end": 44.543,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 44.563,
+   "end": 44.703,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 44.723,
+   "end": 44.863,
+   "beat": 8
+  },
+  {
+   "w": "summary,",
+   "start": 44.883,
+   "end": 45.51,
+   "beat": 8
+  },
+  {
+   "w": "day",
+   "start": 45.53,
+   "end": 45.743,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.763,
+   "end": 45.903,
+   "beat": 8
+  },
+  {
+   "w": "night.",
+   "start": 45.923,
+   "end": 46.59,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 46.61,
+   "end": 47.81,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "street at dusk under hail, roofs and cars pelted, clock 6:40, tag Example"
+   },
+   "end": 3.89
+  },
+  {
+   "i": 1,
+   "start": 3.89,
+   "word0": 11,
+   "v": {
+    "show": "six phones lighting up in six houses; the roofer on a ladder far away, his phone buzzing in the van"
+   },
+   "end": 9.17
+  },
+  {
+   "i": 2,
+   "start": 9.17,
+   "word0": 28,
+   "v": {
+    "show": "five voicemail icons stacking up, then scattering to other shops"
+   },
+   "end": 14.48
+  },
+  {
+   "i": 3,
+   "start": 14.48,
+   "word0": 42,
+   "v": {
+    "show": "six call screens, each answered by the AI receptionist with the roofer's name"
+   },
+   "end": 17.98
+  },
+  {
+   "i": 4,
+   "start": 17.98,
+   "word0": 51,
+   "v": {
+    "show": "five booking slots filling; one kitchen with a drip from the ceiling and a bucket"
+   },
+   "end": 22.4
+  },
+  {
+   "i": 5,
+   "start": 22.4,
+   "word0": 67,
+   "v": {
+    "show": "the urgent call routed to the roofer's phone on the ladder, he answers"
+   },
+   "end": 24.67
+  },
+  {
+   "i": 6,
+   "start": 24.67,
+   "word0": 75,
+   "v": {
+    "show": "the roofer by his van reading a summary list on his phone, six rows, one flagged"
+   },
+   "end": 30.96
+  },
+  {
+   "i": 7,
+   "start": 30.96,
+   "word0": 91,
+   "v": {
+    "show": "the street after the storm, six houses, six ticks"
+   },
+   "end": 35.24
+  },
+  {
+   "i": 8,
+   "start": 35.24,
+   "word0": 105,
+   "v": {
+    "show": "feature visuals: every call answered, work booked, urgent call put through, the summary; then the Busier lockup"
+   },
+   "end": 48.447
+  }
+ ],
+ "hook": "Hail hits at 6:40. By 7:00, six people have called the same roofer.",
+ "series": "After hours",
+ "title": "The hailstorm",
+ "end": {}
+}

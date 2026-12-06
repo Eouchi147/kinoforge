@@ -1,0 +1,935 @@
+{
+ "duration": 51.623,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "7:20",
+   "start": 0.7,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.34,
+   "end": 1.46,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.42,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "Monday",
+   "start": 1.58,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "morning,",
+   "start": 1.9,
+   "end": 2.46,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 2.48,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "Dana's",
+   "start": 2.54,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "brakes",
+   "start": 3.02,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 3.42,
+   "end": 3.58,
+   "beat": 0
+  },
+  {
+   "w": "squealing.",
+   "start": 3.6,
+   "end": 4.58,
+   "beat": 0
+  },
+  {
+   "w": "At",
+   "start": 4.6,
+   "end": 4.72,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 4.7,
+   "end": 4.84,
+   "beat": 1
+  },
+  {
+   "w": "next",
+   "start": 4.86,
+   "end": 5.08,
+   "beat": 1
+  },
+  {
+   "w": "light,",
+   "start": 5.1,
+   "end": 5.62,
+   "beat": 1
+  },
+  {
+   "w": "she",
+   "start": 5.64,
+   "end": 5.8,
+   "beat": 1
+  },
+  {
+   "w": "searches",
+   "start": 5.82,
+   "end": 6.21,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 6.23,
+   "end": 6.35,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 6.3,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "garage",
+   "start": 6.46,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "near",
+   "start": 6.94,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "her.",
+   "start": 7.18,
+   "end": 7.67,
+   "beat": 1
+  },
+  {
+   "w": "There",
+   "start": 7.69,
+   "end": 7.981,
+   "beat": 2
+  },
+  {
+   "w": "are",
+   "start": 8.001,
+   "end": 8.141,
+   "beat": 2
+  },
+  {
+   "w": "two",
+   "start": 8.161,
+   "end": 8.381,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 8.401,
+   "end": 8.541,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 8.561,
+   "end": 8.701,
+   "beat": 2
+  },
+  {
+   "w": "same",
+   "start": 8.721,
+   "end": 8.941,
+   "beat": 2
+  },
+  {
+   "w": "street.",
+   "start": 8.961,
+   "end": 9.64,
+   "beat": 2
+  },
+  {
+   "w": "One",
+   "start": 9.66,
+   "end": 9.901,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 9.921,
+   "end": 10.15,
+   "beat": 2
+  },
+  {
+   "w": "photos,",
+   "start": 10.17,
+   "end": 10.941,
+   "beat": 2
+  },
+  {
+   "w": "hours,",
+   "start": 10.961,
+   "end": 11.69,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 11.71,
+   "end": 11.901,
+   "beat": 2
+  },
+  {
+   "w": "people",
+   "start": 11.921,
+   "end": 12.141,
+   "beat": 2
+  },
+  {
+   "w": "talking",
+   "start": 12.161,
+   "end": 12.461,
+   "beat": 2
+  },
+  {
+   "w": "about",
+   "start": 12.481,
+   "end": 12.701,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 12.721,
+   "end": 13.33,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 13.35,
+   "end": 13.47,
+   "beat": 2
+  },
+  {
+   "w": "other",
+   "start": 13.441,
+   "end": 13.661,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 13.681,
+   "end": 13.821,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.841,
+   "end": 13.981,
+   "beat": 2
+  },
+  {
+   "w": "name",
+   "start": 14.001,
+   "end": 14.301,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 14.321,
+   "end": 14.461,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.481,
+   "end": 14.601,
+   "beat": 2
+  },
+  {
+   "w": "pin.",
+   "start": 14.561,
+   "end": 15.33,
+   "beat": 2
+  },
+  {
+   "w": "She",
+   "start": 15.35,
+   "end": 15.577,
+   "beat": 3
+  },
+  {
+   "w": "does",
+   "start": 15.597,
+   "end": 15.717,
+   "beat": 3
+  },
+  {
+   "w": "not",
+   "start": 15.677,
+   "end": 15.817,
+   "beat": 3
+  },
+  {
+   "w": "know",
+   "start": 15.837,
+   "end": 15.977,
+   "beat": 3
+  },
+  {
+   "w": "which",
+   "start": 15.997,
+   "end": 16.217,
+   "beat": 3
+  },
+  {
+   "w": "mechanic",
+   "start": 16.237,
+   "end": 16.697,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 16.717,
+   "end": 16.857,
+   "beat": 3
+  },
+  {
+   "w": "better.",
+   "start": 16.877,
+   "end": 17.41,
+   "beat": 3
+  },
+  {
+   "w": "She",
+   "start": 17.43,
+   "end": 17.58,
+   "beat": 3
+  },
+  {
+   "w": "picks",
+   "start": 17.6,
+   "end": 17.897,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.917,
+   "end": 18.037,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 17.997,
+   "end": 18.217,
+   "beat": 3
+  },
+  {
+   "w": "she",
+   "start": 18.237,
+   "end": 18.377,
+   "beat": 3
+  },
+  {
+   "w": "can",
+   "start": 18.397,
+   "end": 18.617,
+   "beat": 3
+  },
+  {
+   "w": "see.",
+   "start": 18.637,
+   "end": 19.19,
+   "beat": 3
+  },
+  {
+   "w": "That",
+   "start": 19.21,
+   "end": 19.337,
+   "beat": 4
+  },
+  {
+   "w": "garage",
+   "start": 19.357,
+   "end": 20.057,
+   "beat": 4
+  },
+  {
+   "w": "did",
+   "start": 20.077,
+   "end": 20.217,
+   "beat": 4
+  },
+  {
+   "w": "nothing",
+   "start": 20.237,
+   "end": 20.537,
+   "beat": 4
+  },
+  {
+   "w": "clever.",
+   "start": 20.557,
+   "end": 21.31,
+   "beat": 4
+  },
+  {
+   "w": "After",
+   "start": 21.33,
+   "end": 21.577,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 21.597,
+   "end": 21.897,
+   "beat": 4
+  },
+  {
+   "w": "job,",
+   "start": 21.917,
+   "end": 22.43,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 22.45,
+   "end": 22.57,
+   "beat": 4
+  },
+  {
+   "w": "review",
+   "start": 22.557,
+   "end": 22.857,
+   "beat": 4
+  },
+  {
+   "w": "request",
+   "start": 22.877,
+   "end": 23.257,
+   "beat": 4
+  },
+  {
+   "w": "goes",
+   "start": 23.277,
+   "end": 23.497,
+   "beat": 4
+  },
+  {
+   "w": "out.",
+   "start": 23.517,
+   "end": 23.92,
+   "beat": 4
+  },
+  {
+   "w": "Happy",
+   "start": 23.94,
+   "end": 24.311,
+   "beat": 4
+  },
+  {
+   "w": "customers",
+   "start": 24.331,
+   "end": 24.791,
+   "beat": 4
+  },
+  {
+   "w": "do",
+   "start": 24.811,
+   "end": 24.951,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.971,
+   "end": 25.111,
+   "beat": 4
+  },
+  {
+   "w": "rest.",
+   "start": 25.131,
+   "end": 25.77,
+   "beat": 4
+  },
+  {
+   "w": "Its",
+   "start": 25.79,
+   "end": 25.991,
+   "beat": 5
+  },
+  {
+   "w": "profile",
+   "start": 26.011,
+   "end": 26.471,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 26.491,
+   "end": 26.631,
+   "beat": 5
+  },
+  {
+   "w": "complete.",
+   "start": 26.651,
+   "end": 27.3,
+   "beat": 5
+  },
+  {
+   "w": "Its",
+   "start": 27.32,
+   "end": 27.511,
+   "beat": 5
+  },
+  {
+   "w": "website",
+   "start": 27.531,
+   "end": 27.991,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 28.011,
+   "end": 28.151,
+   "beat": 5
+  },
+  {
+   "w": "fast.",
+   "start": 28.171,
+   "end": 28.87,
+   "beat": 5
+  },
+  {
+   "w": "So",
+   "start": 28.89,
+   "end": 29.031,
+   "beat": 5
+  },
+  {
+   "w": "when",
+   "start": 29.051,
+   "end": 29.271,
+   "beat": 5
+  },
+  {
+   "w": "she",
+   "start": 29.291,
+   "end": 29.431,
+   "beat": 5
+  },
+  {
+   "w": "searches,",
+   "start": 29.451,
+   "end": 30.18,
+   "beat": 5
+  },
+  {
+   "w": "there",
+   "start": 30.2,
+   "end": 30.391,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 30.411,
+   "end": 30.551,
+   "beat": 5
+  },
+  {
+   "w": "something",
+   "start": 30.571,
+   "end": 30.871,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 30.891,
+   "end": 31.031,
+   "beat": 5
+  },
+  {
+   "w": "see.",
+   "start": 31.051,
+   "end": 31.71,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 31.73,
+   "end": 31.956,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 31.976,
+   "end": 32.75,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 32.77,
+   "end": 33.077,
+   "beat": 6
+  },
+  {
+   "w": "cannot",
+   "start": 33.097,
+   "end": 33.476,
+   "beat": 6
+  },
+  {
+   "w": "choose",
+   "start": 33.496,
+   "end": 33.796,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 33.816,
+   "end": 33.936,
+   "beat": 6
+  },
+  {
+   "w": "business",
+   "start": 33.896,
+   "end": 34.356,
+   "beat": 6
+  },
+  {
+   "w": "they",
+   "start": 34.376,
+   "end": 34.516,
+   "beat": 6
+  },
+  {
+   "w": "cannot",
+   "start": 34.536,
+   "end": 35.736,
+   "beat": 6
+  },
+  {
+   "w": "see.",
+   "start": 35.76,
+   "end": 35.88,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 35.78,
+   "end": 35.956,
+   "beat": 7
+  },
+  {
+   "w": "does",
+   "start": 35.976,
+   "end": 36.117,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.137,
+   "end": 36.276,
+   "beat": 7
+  },
+  {
+   "w": "stranger",
+   "start": 36.296,
+   "end": 36.756,
+   "beat": 7
+  },
+  {
+   "w": "see",
+   "start": 36.776,
+   "end": 36.996,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 37.016,
+   "end": 37.157,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 37.177,
+   "end": 37.316,
+   "beat": 7
+  },
+  {
+   "w": "search",
+   "start": 37.336,
+   "end": 37.637,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 37.657,
+   "end": 37.796,
+   "beat": 7
+  },
+  {
+   "w": "you?",
+   "start": 37.816,
+   "end": 38.43,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 38.45,
+   "end": 38.57,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.536,
+   "end": 38.656,
+   "beat": 7
+  },
+  {
+   "w": "garage,",
+   "start": 38.616,
+   "end": 39.4,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 39.42,
+   "end": 39.956,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.976,
+   "end": 40.196,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 40.216,
+   "end": 40.437,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 40.457,
+   "end": 41.02,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.04,
+   "end": 41.28,
+   "beat": 7
+  },
+  {
+   "w": "fast",
+   "start": 41.3,
+   "end": 41.52,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 41.54,
+   "end": 42.24,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.26,
+   "end": 42.4,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 42.42,
+   "end": 42.72,
+   "beat": 7
+  },
+  {
+   "w": "profile",
+   "start": 42.74,
+   "end": 43.2,
+   "beat": 7
+  },
+  {
+   "w": "completed,",
+   "start": 43.22,
+   "end": 43.92,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.94,
+   "end": 44.08,
+   "beat": 7
+  },
+  {
+   "w": "review",
+   "start": 44.1,
+   "end": 44.48,
+   "beat": 7
+  },
+  {
+   "w": "requests,",
+   "start": 44.5,
+   "end": 45.1,
+   "beat": 7
+  },
+  {
+   "w": "so",
+   "start": 45.12,
+   "end": 45.28,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 45.3,
+   "end": 45.44,
+   "beat": 7
+  },
+  {
+   "w": "best",
+   "start": 45.46,
+   "end": 45.68,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 45.7,
+   "end": 46.24,
+   "beat": 7
+  },
+  {
+   "w": "speak",
+   "start": 46.26,
+   "end": 46.48,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 46.5,
+   "end": 46.64,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 46.66,
+   "end": 47.05,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.07,
+   "end": 48.27,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a car at a red light, sound lines at the wheels, clock 7:20, tag Example"
+   },
+   "end": 4.6
+  },
+  {
+   "i": 1,
+   "start": 4.6,
+   "word0": 12,
+   "v": {
+    "show": "her phone on the dash mount, a search, two garage results"
+   },
+   "end": 7.69
+  },
+  {
+   "i": 2,
+   "start": 7.69,
+   "word0": 23,
+   "v": {
+    "show": "two listings side by side: one full profile card with photos, hours and review lines with no numbers; one nearly empty card"
+   },
+   "end": 15.35
+  },
+  {
+   "i": 3,
+   "start": 15.35,
+   "word0": 47,
+   "v": {
+    "show": "her thumb taps the full listing; a street with two garages, one bright, one dim"
+   },
+   "end": 19.21
+  },
+  {
+   "i": 4,
+   "start": 19.21,
+   "word0": 62,
+   "v": {
+    "show": "inside the bright garage: a finished car, a message leaving the garage's phone to a smiling customer, reviews gathering as plain lines"
+   },
+   "end": 25.79
+  },
+  {
+   "i": 5,
+   "start": 25.79,
+   "word0": 80,
+   "v": {
+    "show": "the profile card filling in row by row with ticks; a web page snapping open on a phone"
+   },
+   "end": 31.73
+  },
+  {
+   "i": 6,
+   "start": 31.73,
+   "word0": 97,
+   "v": {
+    "show": "the two garages again; cars turning into the bright one"
+   },
+   "end": 35.78
+  },
+  {
+   "i": 7,
+   "start": 35.78,
+   "word0": 107,
+   "v": {
+    "show": "feature visuals: fast website, Google profile completed, review requests; then the Busier lockup"
+   },
+   "end": 48.823
+  }
+ ],
+ "hook": "Two garages, same street. Only one shows up when she searches.",
+ "series": "After hours",
+ "title": "The garage nobody could see",
+ "end": {}
+}

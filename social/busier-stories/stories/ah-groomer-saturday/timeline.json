@@ -1,0 +1,962 @@
+{
+ "duration": 52.676,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "Saturday",
+   "start": 0.62,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "morning",
+   "start": 1.02,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.42,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.58,
+   "end": 1.7,
+   "beat": 0
+  },
+  {
+   "w": "dog",
+   "start": 1.66,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "grooming",
+   "start": 1.98,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "salon.",
+   "start": 2.46,
+   "end": 3.06,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 3.08,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "phone",
+   "start": 3.26,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "rings.",
+   "start": 3.58,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "Nina",
+   "start": 4.3,
+   "end": 4.76,
+   "beat": 1
+  },
+  {
+   "w": "cannot",
+   "start": 4.78,
+   "end": 5.16,
+   "beat": 1
+  },
+  {
+   "w": "pick",
+   "start": 5.18,
+   "end": 5.4,
+   "beat": 1
+  },
+  {
+   "w": "up.",
+   "start": 5.42,
+   "end": 5.94,
+   "beat": 1
+  },
+  {
+   "w": "Her",
+   "start": 5.96,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "hands",
+   "start": 6.14,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "wet,",
+   "start": 6.54,
+   "end": 7.07,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 7.09,
+   "end": 7.21,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.18,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "dog",
+   "start": 7.34,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.66,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.82,
+   "end": 7.94,
+   "beat": 1
+  },
+  {
+   "w": "tub",
+   "start": 7.9,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 8.3,
+   "end": 8.44,
+   "beat": 1
+  },
+  {
+   "w": "not",
+   "start": 8.46,
+   "end": 8.7,
+   "beat": 1
+  },
+  {
+   "w": "finished.",
+   "start": 8.72,
+   "end": 9.61,
+   "beat": 1
+  },
+  {
+   "w": "It",
+   "start": 9.63,
+   "end": 9.791,
+   "beat": 2
+  },
+  {
+   "w": "rings",
+   "start": 9.811,
+   "end": 10.191,
+   "beat": 2
+  },
+  {
+   "w": "four",
+   "start": 10.211,
+   "end": 10.511,
+   "beat": 2
+  },
+  {
+   "w": "times,",
+   "start": 10.531,
+   "end": 11.04,
+   "beat": 2
+  },
+  {
+   "w": "then",
+   "start": 11.06,
+   "end": 11.311,
+   "beat": 2
+  },
+  {
+   "w": "stops.",
+   "start": 11.331,
+   "end": 12.2,
+   "beat": 2
+  },
+  {
+   "w": "That",
+   "start": 12.22,
+   "end": 12.351,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 12.371,
+   "end": 12.511,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.531,
+   "end": 12.671,
+   "beat": 2
+  },
+  {
+   "w": "new",
+   "start": 12.691,
+   "end": 12.911,
+   "beat": 2
+  },
+  {
+   "w": "customer",
+   "start": 12.931,
+   "end": 13.391,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 13.411,
+   "end": 13.631,
+   "beat": 2
+  },
+  {
+   "w": "two",
+   "start": 13.651,
+   "end": 13.871,
+   "beat": 2
+  },
+  {
+   "w": "dogs.",
+   "start": 13.891,
+   "end": 14.78,
+   "beat": 2
+  },
+  {
+   "w": "Now",
+   "start": 14.8,
+   "end": 15.071,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 15.091,
+   "end": 15.231,
+   "beat": 3
+  },
+  {
+   "w": "same",
+   "start": 15.251,
+   "end": 15.471,
+   "beat": 3
+  },
+  {
+   "w": "morning,",
+   "start": 15.491,
+   "end": 15.96,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 15.98,
+   "end": 16.191,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 16.211,
+   "end": 16.511,
+   "beat": 3
+  },
+  {
+   "w": "change.",
+   "start": 16.531,
+   "end": 17.35,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 17.37,
+   "end": 17.538,
+   "beat": 4
+  },
+  {
+   "w": "phone",
+   "start": 17.558,
+   "end": 17.858,
+   "beat": 4
+  },
+  {
+   "w": "rings,",
+   "start": 17.878,
+   "end": 18.26,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 18.28,
+   "end": 18.418,
+   "beat": 4
+  },
+  {
+   "w": "an",
+   "start": 18.438,
+   "end": 18.578,
+   "beat": 4
+  },
+  {
+   "w": "AI",
+   "start": 18.598,
+   "end": 18.978,
+   "beat": 4
+  },
+  {
+   "w": "receptionist",
+   "start": 18.998,
+   "end": 19.698,
+   "beat": 4
+  },
+  {
+   "w": "answers",
+   "start": 19.718,
+   "end": 20.018,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 20.038,
+   "end": 20.178,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 20.198,
+   "end": 20.318,
+   "beat": 4
+  },
+  {
+   "w": "salon's",
+   "start": 20.3,
+   "end": 20.94,
+   "beat": 4
+  },
+  {
+   "w": "name.",
+   "start": 20.96,
+   "end": 21.45,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 21.47,
+   "end": 21.65,
+   "beat": 5
+  },
+  {
+   "w": "finds",
+   "start": 21.67,
+   "end": 21.94,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 21.96,
+   "end": 22.098,
+   "beat": 5
+  },
+  {
+   "w": "next",
+   "start": 22.118,
+   "end": 22.418,
+   "beat": 5
+  },
+  {
+   "w": "open",
+   "start": 22.438,
+   "end": 22.738,
+   "beat": 5
+  },
+  {
+   "w": "time,",
+   "start": 22.758,
+   "end": 23.26,
+   "beat": 5
+  },
+  {
+   "w": "Thursday",
+   "start": 23.28,
+   "end": 23.698,
+   "beat": 5
+  },
+  {
+   "w": "at",
+   "start": 23.718,
+   "end": 23.858,
+   "beat": 5
+  },
+  {
+   "w": "two,",
+   "start": 23.878,
+   "end": 24.28,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 24.3,
+   "end": 24.42,
+   "beat": 5
+  },
+  {
+   "w": "books",
+   "start": 24.438,
+   "end": 24.898,
+   "beat": 5
+  },
+  {
+   "w": "both",
+   "start": 24.918,
+   "end": 25.138,
+   "beat": 5
+  },
+  {
+   "w": "dogs.",
+   "start": 25.158,
+   "end": 25.78,
+   "beat": 5
+  },
+  {
+   "w": "Nina",
+   "start": 25.8,
+   "end": 26.358,
+   "beat": 6
+  },
+  {
+   "w": "never",
+   "start": 26.378,
+   "end": 26.598,
+   "beat": 6
+  },
+  {
+   "w": "dries",
+   "start": 26.618,
+   "end": 27.02,
+   "beat": 6
+  },
+  {
+   "w": "her",
+   "start": 27.04,
+   "end": 27.16,
+   "beat": 6
+  },
+  {
+   "w": "hands.",
+   "start": 27.178,
+   "end": 27.76,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 27.78,
+   "end": 27.9,
+   "beat": 6
+  },
+  {
+   "w": "booking",
+   "start": 27.898,
+   "end": 28.278,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 28.298,
+   "end": 28.418,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 28.378,
+   "end": 28.518,
+   "beat": 6
+  },
+  {
+   "w": "her",
+   "start": 28.538,
+   "end": 28.68,
+   "beat": 6
+  },
+  {
+   "w": "phone",
+   "start": 28.7,
+   "end": 29.03,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 29.05,
+   "end": 29.238,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 29.258,
+   "end": 29.398,
+   "beat": 6
+  },
+  {
+   "w": "her",
+   "start": 29.418,
+   "end": 29.558,
+   "beat": 6
+  },
+  {
+   "w": "calendar",
+   "start": 29.578,
+   "end": 30.038,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 30.058,
+   "end": 30.198,
+   "beat": 6
+  },
+  {
+   "w": "she",
+   "start": 30.218,
+   "end": 30.358,
+   "beat": 6
+  },
+  {
+   "w": "looks",
+   "start": 30.378,
+   "end": 31.32,
+   "beat": 6
+  },
+  {
+   "w": "up.",
+   "start": 31.34,
+   "end": 31.46,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.36,
+   "end": 31.48,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 31.498,
+   "end": 32.2,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 32.22,
+   "end": 32.45,
+   "beat": 7
+  },
+  {
+   "w": "hands",
+   "start": 32.47,
+   "end": 32.758,
+   "beat": 7
+  },
+  {
+   "w": "are",
+   "start": 32.778,
+   "end": 32.918,
+   "beat": 7
+  },
+  {
+   "w": "busy",
+   "start": 32.938,
+   "end": 33.318,
+   "beat": 7
+  },
+  {
+   "w": "exactly",
+   "start": 33.338,
+   "end": 33.878,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 33.898,
+   "end": 34.038,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 34.058,
+   "end": 34.198,
+   "beat": 7
+  },
+  {
+   "w": "phone",
+   "start": 34.218,
+   "end": 34.438,
+   "beat": 7
+  },
+  {
+   "w": "rings.",
+   "start": 34.458,
+   "end": 35.27,
+   "beat": 7
+  },
+  {
+   "w": "Who",
+   "start": 35.29,
+   "end": 35.462,
+   "beat": 8
+  },
+  {
+   "w": "picks",
+   "start": 35.482,
+   "end": 35.702,
+   "beat": 8
+  },
+  {
+   "w": "up",
+   "start": 35.722,
+   "end": 35.862,
+   "beat": 8
+  },
+  {
+   "w": "when",
+   "start": 35.882,
+   "end": 36.022,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 36.042,
+   "end": 36.182,
+   "beat": 8
+  },
+  {
+   "w": "hands",
+   "start": 36.202,
+   "end": 36.342,
+   "beat": 8
+  },
+  {
+   "w": "are",
+   "start": 36.362,
+   "end": 36.502,
+   "beat": 8
+  },
+  {
+   "w": "full?",
+   "start": 36.522,
+   "end": 37.27,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.29,
+   "end": 37.41,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.322,
+   "end": 37.462,
+   "beat": 8
+  },
+  {
+   "w": "groomer,",
+   "start": 37.482,
+   "end": 38.12,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.14,
+   "end": 38.822,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.842,
+   "end": 38.982,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.002,
+   "end": 39.302,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.322,
+   "end": 39.95,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 39.97,
+   "end": 40.15,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 40.17,
+   "end": 40.582,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 40.602,
+   "end": 41.26,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 41.28,
+   "end": 41.4,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 41.402,
+   "end": 41.862,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 41.882,
+   "end": 42.102,
+   "beat": 8
+  },
+  {
+   "w": "call,",
+   "start": 42.122,
+   "end": 42.71,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 42.73,
+   "end": 43.232,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 43.252,
+   "end": 43.61,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 43.63,
+   "end": 43.75,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.732,
+   "end": 43.872,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 43.892,
+   "end": 44.192,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 44.212,
+   "end": 44.512,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 44.532,
+   "end": 45.11,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.13,
+   "end": 45.33,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 45.35,
+   "end": 45.632,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 45.652,
+   "end": 46.07,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 46.09,
+   "end": 46.272,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 46.292,
+   "end": 46.55,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.57,
+   "end": 46.69,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 46.612,
+   "end": 46.95,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.97,
+   "end": 47.152,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.172,
+   "end": 47.392,
+   "beat": 8
+  },
+  {
+   "w": "calendar.",
+   "start": 47.412,
+   "end": 48.21,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.23,
+   "end": 49.43,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a grooming salon, a soapy dog in a tub, the groomer elbow deep in suds, a phone ringing on the counter, tag Example"
+   },
+   "end": 4.3
+  },
+  {
+   "i": 1,
+   "start": 4.3,
+   "word0": 12,
+   "v": {
+    "show": "close on her wet hands, the dog shaking water, the phone still ringing"
+   },
+   "end": 9.63
+  },
+  {
+   "i": 2,
+   "start": 9.63,
+   "word0": 29,
+   "v": {
+    "show": "the phone going quiet; outside, a person with two dogs on leads walking on"
+   },
+   "end": 14.8
+  },
+  {
+   "i": 3,
+   "start": 14.8,
+   "word0": 43,
+   "v": {
+    "show": "a quick rewind of the scene back to the first ring"
+   },
+   "end": 17.37
+  },
+  {
+   "i": 4,
+   "start": 17.37,
+   "word0": 50,
+   "v": {
+    "show": "the call answered on the counter phone, a voice wave, the salon's name"
+   },
+   "end": 21.47
+  },
+  {
+   "i": 5,
+   "start": 21.47,
+   "word0": 62,
+   "v": {
+    "show": "booking page, Thursday 2:00 picked, two small dog icons, Booked"
+   },
+   "end": 25.8
+  },
+  {
+   "i": 6,
+   "start": 25.8,
+   "word0": 75,
+   "v": {
+    "show": "she keeps washing; her phone on the shelf shows the booking; a calendar entry"
+   },
+   "end": 31.36
+  },
+  {
+   "i": 7,
+   "start": 31.36,
+   "word0": 94,
+   "v": {
+    "show": "the finished dog, fluffy, with a bow; the calendar filling"
+   },
+   "end": 35.29
+  },
+  {
+   "i": 8,
+   "start": 35.29,
+   "word0": 105,
+   "v": {
+    "show": "feature visuals: call answered, booking page with open times, booking on the owner's phone and calendar; then the Busier lockup"
+   },
+   "end": 49.876
+  }
+ ],
+ "hook": "The phone rings. Her hands are in the tub, and the dog is not finished.",
+ "series": "After hours",
+ "title": "Wet hands",
+ "end": {}
+}

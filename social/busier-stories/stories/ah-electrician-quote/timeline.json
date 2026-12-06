@@ -1,0 +1,944 @@
+{
+ "duration": 50.108,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.27,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "Sunday",
+   "start": 0.62,
+   "end": 1.01,
+   "beat": 0
+  },
+  {
+   "w": "afternoon.",
+   "start": 1.03,
+   "end": 1.81,
+   "beat": 0
+  },
+  {
+   "w": "Marc",
+   "start": 1.83,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "has",
+   "start": 2.14,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.3,
+   "end": 2.42,
+   "beat": 0
+  },
+  {
+   "w": "new",
+   "start": 2.38,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "electric",
+   "start": 2.54,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "car,",
+   "start": 3.18,
+   "end": 3.46,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.48,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "no",
+   "start": 3.66,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "charger",
+   "start": 3.9,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 4.38,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "home.",
+   "start": 4.54,
+   "end": 5.06,
+   "beat": 0
+  },
+  {
+   "w": "He",
+   "start": 5.08,
+   "end": 5.2,
+   "beat": 1
+  },
+  {
+   "w": "finds",
+   "start": 5.19,
+   "end": 5.52,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 5.54,
+   "end": 5.72,
+   "beat": 1
+  },
+  {
+   "w": "electricians,",
+   "start": 5.74,
+   "end": 6.7,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.72,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "sends",
+   "start": 6.74,
+   "end": 7.304,
+   "beat": 1
+  },
+  {
+   "w": "each",
+   "start": 7.324,
+   "end": 7.544,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 7.564,
+   "end": 7.86,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 7.88,
+   "end": 8.0,
+   "beat": 1
+  },
+  {
+   "w": "request",
+   "start": 7.9,
+   "end": 8.184,
+   "beat": 1
+  },
+  {
+   "w": "from",
+   "start": 8.204,
+   "end": 8.324,
+   "beat": 1
+  },
+  {
+   "w": "their",
+   "start": 8.284,
+   "end": 8.424,
+   "beat": 1
+  },
+  {
+   "w": "website.",
+   "start": 8.444,
+   "end": 9.26,
+   "beat": 1
+  },
+  {
+   "w": "Two",
+   "start": 9.28,
+   "end": 9.544,
+   "beat": 2
+  },
+  {
+   "w": "requests",
+   "start": 9.564,
+   "end": 10.104,
+   "beat": 2
+  },
+  {
+   "w": "land",
+   "start": 10.124,
+   "end": 10.344,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 10.364,
+   "end": 10.504,
+   "beat": 2
+  },
+  {
+   "w": "inboxes",
+   "start": 10.524,
+   "end": 11.224,
+   "beat": 2
+  },
+  {
+   "w": "nobody",
+   "start": 11.244,
+   "end": 11.544,
+   "beat": 2
+  },
+  {
+   "w": "opens",
+   "start": 11.564,
+   "end": 11.944,
+   "beat": 2
+  },
+  {
+   "w": "until",
+   "start": 11.964,
+   "end": 12.344,
+   "beat": 2
+  },
+  {
+   "w": "Wednesday.",
+   "start": 12.364,
+   "end": 13.17,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 13.19,
+   "end": 13.35,
+   "beat": 3
+  },
+  {
+   "w": "third",
+   "start": 13.37,
+   "end": 13.624,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 13.644,
+   "end": 13.784,
+   "beat": 3
+  },
+  {
+   "w": "saved,",
+   "start": 13.804,
+   "end": 14.35,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 14.37,
+   "end": 14.504,
+   "beat": 3
+  },
+  {
+   "w": "sent",
+   "start": 14.524,
+   "end": 14.824,
+   "beat": 3
+  },
+  {
+   "w": "straight",
+   "start": 14.844,
+   "end": 15.07,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 15.09,
+   "end": 15.21,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 15.164,
+   "end": 15.304,
+   "beat": 3
+  },
+  {
+   "w": "owner's",
+   "start": 15.324,
+   "end": 15.624,
+   "beat": 3
+  },
+  {
+   "w": "phone.",
+   "start": 15.644,
+   "end": 16.32,
+   "beat": 3
+  },
+  {
+   "w": "She",
+   "start": 16.34,
+   "end": 16.46,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 16.47,
+   "end": 16.61,
+   "beat": 3
+  },
+  {
+   "w": "at",
+   "start": 16.63,
+   "end": 16.75,
+   "beat": 3
+  },
+  {
+   "w": "her",
+   "start": 16.71,
+   "end": 16.85,
+   "beat": 3
+  },
+  {
+   "w": "daughter's",
+   "start": 16.87,
+   "end": 17.17,
+   "beat": 3
+  },
+  {
+   "w": "hockey",
+   "start": 17.19,
+   "end": 17.57,
+   "beat": 3
+  },
+  {
+   "w": "game.",
+   "start": 17.59,
+   "end": 17.97,
+   "beat": 3
+  },
+  {
+   "w": "Between",
+   "start": 17.99,
+   "end": 18.37,
+   "beat": 4
+  },
+  {
+   "w": "periods,",
+   "start": 18.39,
+   "end": 19.01,
+   "beat": 4
+  },
+  {
+   "w": "she",
+   "start": 19.03,
+   "end": 19.17,
+   "beat": 4
+  },
+  {
+   "w": "reads",
+   "start": 19.19,
+   "end": 19.97,
+   "beat": 4
+  },
+  {
+   "w": "it.",
+   "start": 19.99,
+   "end": 20.11,
+   "beat": 4
+  },
+  {
+   "w": "On",
+   "start": 20.01,
+   "end": 20.13,
+   "beat": 4
+  },
+  {
+   "w": "Monday",
+   "start": 20.15,
+   "end": 20.45,
+   "beat": 4
+  },
+  {
+   "w": "morning,",
+   "start": 20.47,
+   "end": 21.02,
+   "beat": 4
+  },
+  {
+   "w": "her",
+   "start": 21.04,
+   "end": 21.16,
+   "beat": 4
+  },
+  {
+   "w": "quote",
+   "start": 21.11,
+   "end": 21.49,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 21.51,
+   "end": 21.63,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 21.59,
+   "end": 21.73,
+   "beat": 4
+  },
+  {
+   "w": "Marc's",
+   "start": 21.75,
+   "end": 22.13,
+   "beat": 4
+  },
+  {
+   "w": "inbox.",
+   "start": 22.15,
+   "end": 22.89,
+   "beat": 4
+  },
+  {
+   "w": "He",
+   "start": 22.91,
+   "end": 23.03,
+   "beat": 5
+  },
+  {
+   "w": "says",
+   "start": 23.03,
+   "end": 23.25,
+   "beat": 5
+  },
+  {
+   "w": "yes",
+   "start": 23.27,
+   "end": 23.65,
+   "beat": 5
+  },
+  {
+   "w": "before",
+   "start": 23.67,
+   "end": 23.89,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 23.91,
+   "end": 24.03,
+   "beat": 5
+  },
+  {
+   "w": "other",
+   "start": 23.99,
+   "end": 24.13,
+   "beat": 5
+  },
+  {
+   "w": "two",
+   "start": 24.15,
+   "end": 24.37,
+   "beat": 5
+  },
+  {
+   "w": "have",
+   "start": 24.39,
+   "end": 24.51,
+   "beat": 5
+  },
+  {
+   "w": "answered.",
+   "start": 24.47,
+   "end": 25.39,
+   "beat": 5
+  },
+  {
+   "w": "By",
+   "start": 25.41,
+   "end": 25.59,
+   "beat": 6
+  },
+  {
+   "w": "Friday,",
+   "start": 25.61,
+   "end": 26.18,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 26.2,
+   "end": 26.32,
+   "beat": 6
+  },
+  {
+   "w": "charger",
+   "start": 26.32,
+   "end": 26.78,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 26.8,
+   "end": 26.92,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 26.88,
+   "end": 27.02,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 27.04,
+   "end": 27.16,
+   "beat": 6
+  },
+  {
+   "w": "wall,",
+   "start": 27.12,
+   "end": 27.55,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 27.57,
+   "end": 27.69,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 27.68,
+   "end": 27.82,
+   "beat": 6
+  },
+  {
+   "w": "invoice",
+   "start": 27.84,
+   "end": 28.3,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 28.32,
+   "end": 28.46,
+   "beat": 6
+  },
+  {
+   "w": "paid.",
+   "start": 28.48,
+   "end": 29.01,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 29.03,
+   "end": 29.18,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 29.2,
+   "end": 29.95,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 29.97,
+   "end": 30.22,
+   "beat": 7
+  },
+  {
+   "w": "cannot",
+   "start": 30.24,
+   "end": 30.62,
+   "beat": 7
+  },
+  {
+   "w": "win",
+   "start": 30.64,
+   "end": 30.94,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 30.96,
+   "end": 31.08,
+   "beat": 7
+  },
+  {
+   "w": "request",
+   "start": 31.04,
+   "end": 31.58,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 31.6,
+   "end": 31.82,
+   "beat": 7
+  },
+  {
+   "w": "never",
+   "start": 31.84,
+   "end": 32.06,
+   "beat": 7
+  },
+  {
+   "w": "saw.",
+   "start": 32.08,
+   "end": 32.93,
+   "beat": 7
+  },
+  {
+   "w": "Where",
+   "start": 32.95,
+   "end": 33.149,
+   "beat": 8
+  },
+  {
+   "w": "do",
+   "start": 33.169,
+   "end": 33.289,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 33.249,
+   "end": 33.369,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 33.329,
+   "end": 33.81,
+   "beat": 8
+  },
+  {
+   "w": "requests",
+   "start": 33.83,
+   "end": 34.189,
+   "beat": 8
+  },
+  {
+   "w": "go",
+   "start": 34.209,
+   "end": 34.349,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 34.369,
+   "end": 34.489,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 34.449,
+   "end": 34.589,
+   "beat": 8
+  },
+  {
+   "w": "Sunday?",
+   "start": 34.609,
+   "end": 35.36,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 35.38,
+   "end": 35.5,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 35.409,
+   "end": 35.549,
+   "beat": 8
+  },
+  {
+   "w": "electrician,",
+   "start": 35.569,
+   "end": 36.44,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 36.46,
+   "end": 37.149,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 37.169,
+   "end": 37.389,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 37.409,
+   "end": 37.629,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 37.649,
+   "end": 38.28,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 38.3,
+   "end": 38.429,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 38.449,
+   "end": 38.909,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 38.929,
+   "end": 39.149,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 39.169,
+   "end": 39.389,
+   "beat": 8
+  },
+  {
+   "w": "request",
+   "start": 39.409,
+   "end": 39.789,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 39.809,
+   "end": 39.949,
+   "beat": 8
+  },
+  {
+   "w": "saved",
+   "start": 39.969,
+   "end": 40.349,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 40.369,
+   "end": 40.489,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 40.449,
+   "end": 40.669,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 40.689,
+   "end": 40.809,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 40.769,
+   "end": 41.35,
+   "beat": 8
+  },
+  {
+   "w": "quotes",
+   "start": 41.37,
+   "end": 41.785,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 41.805,
+   "end": 41.925,
+   "beat": 8
+  },
+  {
+   "w": "invoices,",
+   "start": 41.885,
+   "end": 42.73,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 42.75,
+   "end": 42.87,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 42.845,
+   "end": 42.985,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 43.005,
+   "end": 43.385,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 43.405,
+   "end": 43.945,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 43.965,
+   "end": 44.105,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 44.125,
+   "end": 44.265,
+   "beat": 8
+  },
+  {
+   "w": "calls",
+   "start": 44.285,
+   "end": 44.6,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 44.62,
+   "end": 44.745,
+   "beat": 8
+  },
+  {
+   "w": "cannot",
+   "start": 44.765,
+   "end": 45.15,
+   "beat": 8
+  },
+  {
+   "w": "take.",
+   "start": 45.17,
+   "end": 45.69,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 45.71,
+   "end": 46.91,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a driveway with a new car, a cable that reaches nothing, a man scratching his head, tag Example"
+   },
+   "end": 5.08
+  },
+  {
+   "i": 1,
+   "start": 5.08,
+   "word0": 15,
+   "v": {
+    "show": "his phone: three sites, three forms being filled and sent"
+   },
+   "end": 9.28
+  },
+  {
+   "i": 2,
+   "start": 9.28,
+   "word0": 28,
+   "v": {
+    "show": "two dusty inbox icons with a calendar flipping from Sunday to Wednesday"
+   },
+   "end": 13.19
+  },
+  {
+   "i": 3,
+   "start": 13.19,
+   "word0": 37,
+   "v": {
+    "show": "an arena stand, an electrician in a team scarf, her phone buzzing with the new request"
+   },
+   "end": 17.99
+  },
+  {
+   "i": 4,
+   "start": 17.99,
+   "word0": 55,
+   "v": {
+    "show": "she reads the request card; Monday sunrise; a quote document landing in his inbox"
+   },
+   "end": 22.91
+  },
+  {
+   "i": 5,
+   "start": 22.91,
+   "word0": 69,
+   "v": {
+    "show": "Marc taps accept; two unanswered inboxes in the background"
+   },
+   "end": 25.41
+  },
+  {
+   "i": 6,
+   "start": 25.41,
+   "word0": 78,
+   "v": {
+    "show": "the charger installed, the car plugged in, an invoice marked paid"
+   },
+   "end": 29.03
+  },
+  {
+   "i": 7,
+   "start": 29.03,
+   "word0": 91,
+   "v": {
+    "show": "three requests going out, one coming back first"
+   },
+   "end": 32.95
+  },
+  {
+   "i": 8,
+   "start": 32.95,
+   "word0": 101,
+   "v": {
+    "show": "feature visuals: request saved and sent to the owner's phone, a quote and an invoice, a call answered by the AI receptionist; then the Busier lockup"
+   },
+   "end": 47.308
+  }
+ ],
+ "hook": "He asks three electricians for a quote on Sunday. Guess who gets the job.",
+ "series": "After hours",
+ "title": "The Sunday request",
+ "end": {}
+}
