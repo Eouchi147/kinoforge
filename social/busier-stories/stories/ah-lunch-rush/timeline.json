@@ -1,0 +1,893 @@
+{
+ "duration": 54.649,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.7,
+   "beat": 0
+  },
+  {
+   "w": "12:10.",
+   "start": 0.72,
+   "end": 1.85,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 1.87,
+   "end": 1.99,
+   "beat": 0
+  },
+  {
+   "w": "line",
+   "start": 1.98,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 2.22,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "Leo's",
+   "start": 2.38,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "sandwich",
+   "start": 2.94,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "shop",
+   "start": 3.34,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 3.82,
+   "end": 3.94,
+   "beat": 0
+  },
+  {
+   "w": "out",
+   "start": 3.84,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 4.14,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "door,",
+   "start": 4.3,
+   "end": 4.83,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 4.85,
+   "end": 5.14,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 5.16,
+   "end": 5.28,
+   "beat": 0
+  },
+  {
+   "w": "phone",
+   "start": 5.18,
+   "end": 5.56,
+   "beat": 0
+  },
+  {
+   "w": "will",
+   "start": 5.58,
+   "end": 5.8,
+   "beat": 0
+  },
+  {
+   "w": "not",
+   "start": 5.82,
+   "end": 6.09,
+   "beat": 0
+  },
+  {
+   "w": "stop",
+   "start": 6.11,
+   "end": 6.44,
+   "beat": 0
+  },
+  {
+   "w": "ringing.",
+   "start": 6.46,
+   "end": 7.26,
+   "beat": 0
+  },
+  {
+   "w": "Nobody",
+   "start": 7.28,
+   "end": 7.77,
+   "beat": 1
+  },
+  {
+   "w": "can",
+   "start": 7.79,
+   "end": 8.0,
+   "beat": 1
+  },
+  {
+   "w": "pick",
+   "start": 8.02,
+   "end": 8.69,
+   "beat": 1
+  },
+  {
+   "w": "up.",
+   "start": 8.71,
+   "end": 8.83,
+   "beat": 1
+  },
+  {
+   "w": "Every",
+   "start": 8.74,
+   "end": 9.04,
+   "beat": 1
+  },
+  {
+   "w": "hand",
+   "start": 9.06,
+   "end": 9.36,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 9.38,
+   "end": 9.6,
+   "beat": 1
+  },
+  {
+   "w": "making",
+   "start": 9.62,
+   "end": 9.92,
+   "beat": 1
+  },
+  {
+   "w": "sandwiches.",
+   "start": 9.94,
+   "end": 10.99,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 11.01,
+   "end": 11.13,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 11.14,
+   "end": 11.36,
+   "beat": 2
+  },
+  {
+   "w": "caller",
+   "start": 11.38,
+   "end": 11.84,
+   "beat": 2
+  },
+  {
+   "w": "hangs",
+   "start": 11.86,
+   "end": 12.36,
+   "beat": 2
+  },
+  {
+   "w": "up,",
+   "start": 12.38,
+   "end": 12.5,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 12.4,
+   "end": 12.52,
+   "beat": 2
+  },
+  {
+   "w": "orders",
+   "start": 12.54,
+   "end": 12.96,
+   "beat": 2
+  },
+  {
+   "w": "somewhere",
+   "start": 12.98,
+   "end": 14.07,
+   "beat": 2
+  },
+  {
+   "w": "else.",
+   "start": 14.09,
+   "end": 14.21,
+   "beat": 2
+  },
+  {
+   "w": "Now",
+   "start": 14.11,
+   "end": 14.36,
+   "beat": 3
+  },
+  {
+   "w": "play",
+   "start": 14.38,
+   "end": 14.6,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 14.62,
+   "end": 14.76,
+   "beat": 3
+  },
+  {
+   "w": "again.",
+   "start": 14.78,
+   "end": 15.4,
+   "beat": 3
+  },
+  {
+   "w": "Same",
+   "start": 15.42,
+   "end": 15.64,
+   "beat": 3
+  },
+  {
+   "w": "rush.",
+   "start": 15.66,
+   "end": 16.33,
+   "beat": 3
+  },
+  {
+   "w": "Same",
+   "start": 16.35,
+   "end": 16.68,
+   "beat": 3
+  },
+  {
+   "w": "phone.",
+   "start": 16.7,
+   "end": 17.37,
+   "beat": 3
+  },
+  {
+   "w": "This",
+   "start": 17.39,
+   "end": 17.64,
+   "beat": 4
+  },
+  {
+   "w": "time,",
+   "start": 17.66,
+   "end": 18.05,
+   "beat": 4
+  },
+  {
+   "w": "an",
+   "start": 18.07,
+   "end": 18.25,
+   "beat": 4
+  },
+  {
+   "w": "AI",
+   "start": 18.27,
+   "end": 18.68,
+   "beat": 4
+  },
+  {
+   "w": "receptionist",
+   "start": 18.7,
+   "end": 19.4,
+   "beat": 4
+  },
+  {
+   "w": "answers",
+   "start": 19.42,
+   "end": 19.72,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 19.74,
+   "end": 19.88,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 19.9,
+   "end": 20.02,
+   "beat": 4
+  },
+  {
+   "w": "shop's",
+   "start": 19.98,
+   "end": 20.36,
+   "beat": 4
+  },
+  {
+   "w": "name.",
+   "start": 20.38,
+   "end": 20.9,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 20.92,
+   "end": 21.04,
+   "beat": 4
+  },
+  {
+   "w": "gives",
+   "start": 21.05,
+   "end": 21.32,
+   "beat": 4
+  },
+  {
+   "w": "today's",
+   "start": 21.34,
+   "end": 21.72,
+   "beat": 4
+  },
+  {
+   "w": "hours,",
+   "start": 21.74,
+   "end": 22.16,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 22.18,
+   "end": 22.3,
+   "beat": 4
+  },
+  {
+   "w": "says",
+   "start": 22.3,
+   "end": 22.6,
+   "beat": 4
+  },
+  {
+   "w": "where",
+   "start": 22.62,
+   "end": 22.76,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 22.78,
+   "end": 22.9,
+   "beat": 4
+  },
+  {
+   "w": "order",
+   "start": 22.87,
+   "end": 23.24,
+   "beat": 4
+  },
+  {
+   "w": "ahead.",
+   "start": 23.26,
+   "end": 23.84,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 23.86,
+   "end": 24.013,
+   "beat": 5
+  },
+  {
+   "w": "caller",
+   "start": 24.033,
+   "end": 24.413,
+   "beat": 5
+  },
+  {
+   "w": "orders",
+   "start": 24.433,
+   "end": 24.813,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 24.833,
+   "end": 24.953,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 24.913,
+   "end": 25.033,
+   "beat": 5
+  },
+  {
+   "w": "shop's",
+   "start": 24.993,
+   "end": 25.373,
+   "beat": 5
+  },
+  {
+   "w": "website,",
+   "start": 25.393,
+   "end": 25.92,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 25.94,
+   "end": 26.093,
+   "beat": 5
+  },
+  {
+   "w": "pickup.",
+   "start": 26.113,
+   "end": 26.93,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 26.95,
+   "end": 27.07,
+   "beat": 5
+  },
+  {
+   "w": "order",
+   "start": 27.08,
+   "end": 27.373,
+   "beat": 5
+  },
+  {
+   "w": "lands",
+   "start": 27.393,
+   "end": 27.693,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 27.713,
+   "end": 27.853,
+   "beat": 5
+  },
+  {
+   "w": "Leo's",
+   "start": 27.873,
+   "end": 28.413,
+   "beat": 5
+  },
+  {
+   "w": "phone.",
+   "start": 28.433,
+   "end": 29.0,
+   "beat": 5
+  },
+  {
+   "w": "He",
+   "start": 29.02,
+   "end": 29.14,
+   "beat": 5
+  },
+  {
+   "w": "taps",
+   "start": 29.073,
+   "end": 29.533,
+   "beat": 5
+  },
+  {
+   "w": "confirm,",
+   "start": 29.553,
+   "end": 30.253,
+   "beat": 5
+  },
+  {
+   "w": "between",
+   "start": 30.273,
+   "end": 30.573,
+   "beat": 5
+  },
+  {
+   "w": "two",
+   "start": 30.593,
+   "end": 30.83,
+   "beat": 5
+  },
+  {
+   "w": "sandwiches.",
+   "start": 30.85,
+   "end": 32.0,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.02,
+   "end": 32.14,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.141,
+   "end": 32.89,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 32.91,
+   "end": 33.161,
+   "beat": 6
+  },
+  {
+   "w": "busiest",
+   "start": 33.181,
+   "end": 33.721,
+   "beat": 6
+  },
+  {
+   "w": "hour",
+   "start": 33.741,
+   "end": 34.041,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 34.061,
+   "end": 34.201,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 34.221,
+   "end": 34.441,
+   "beat": 6
+  },
+  {
+   "w": "calls",
+   "start": 34.461,
+   "end": 34.841,
+   "beat": 6
+  },
+  {
+   "w": "go",
+   "start": 34.861,
+   "end": 35.001,
+   "beat": 6
+  },
+  {
+   "w": "unanswered.",
+   "start": 35.021,
+   "end": 36.02,
+   "beat": 6
+  },
+  {
+   "w": "Unless",
+   "start": 36.04,
+   "end": 36.441,
+   "beat": 6
+  },
+  {
+   "w": "something",
+   "start": 36.461,
+   "end": 36.761,
+   "beat": 6
+  },
+  {
+   "w": "else",
+   "start": 36.781,
+   "end": 37.081,
+   "beat": 6
+  },
+  {
+   "w": "answers.",
+   "start": 37.101,
+   "end": 38.06,
+   "beat": 6
+  },
+  {
+   "w": "Who",
+   "start": 38.08,
+   "end": 38.201,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 38.221,
+   "end": 38.681,
+   "beat": 7
+  },
+  {
+   "w": "during",
+   "start": 38.701,
+   "end": 38.921,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 38.941,
+   "end": 39.161,
+   "beat": 7
+  },
+  {
+   "w": "rush?",
+   "start": 39.181,
+   "end": 39.95,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 39.97,
+   "end": 40.091,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.111,
+   "end": 40.231,
+   "beat": 7
+  },
+  {
+   "w": "restaurant,",
+   "start": 40.191,
+   "end": 40.811,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 40.831,
+   "end": 41.451,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 41.471,
+   "end": 41.691,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 41.711,
+   "end": 41.931,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 41.951,
+   "end": 42.64,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.66,
+   "end": 42.811,
+   "beat": 7
+  },
+  {
+   "w": "menu",
+   "start": 42.831,
+   "end": 43.291,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 43.311,
+   "end": 43.451,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.471,
+   "end": 43.611,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 43.631,
+   "end": 43.771,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 43.791,
+   "end": 44.59,
+   "beat": 7
+  },
+  {
+   "w": "orders",
+   "start": 44.61,
+   "end": 44.971,
+   "beat": 7
+  },
+  {
+   "w": "ahead",
+   "start": 44.991,
+   "end": 45.291,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 45.311,
+   "end": 45.451,
+   "beat": 7
+  },
+  {
+   "w": "pickup,",
+   "start": 45.471,
+   "end": 46.08,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.1,
+   "end": 46.251,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 46.271,
+   "end": 46.411,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 46.431,
+   "end": 46.811,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 46.831,
+   "end": 47.451,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 47.471,
+   "end": 47.691,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 47.711,
+   "end": 48.251,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 48.271,
+   "end": 48.491,
+   "beat": 7
+  },
+  {
+   "w": "call,",
+   "start": 48.511,
+   "end": 48.94,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 48.96,
+   "end": 49.24,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 49.26,
+   "end": 49.38,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 49.391,
+   "end": 50.09,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.11,
+   "end": 51.31,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "busy sandwich counter at noon, line out the door, phone ringing, clock 12:10, tag Example"
+   },
+   "end": 7.28
+  },
+  {
+   "i": 1,
+   "start": 7.28,
+   "word0": 20,
+   "v": {
+    "show": "hands making sandwiches, phone ringing unanswered"
+   },
+   "end": 11.01
+  },
+  {
+   "i": 2,
+   "start": 11.01,
+   "word0": 29,
+   "v": {
+    "show": "caller hangs up, walks to another shop"
+   },
+   "end": 14.11
+  },
+  {
+   "i": 3,
+   "start": 14.11,
+   "word0": 38,
+   "v": {
+    "show": "rewind effect back to 12:10"
+   },
+   "end": 17.39
+  },
+  {
+   "i": 4,
+   "start": 17.39,
+   "word0": 46,
+   "v": {
+    "show": "phone answered by AI receptionist, bubbles: hours, order ahead on the website"
+   },
+   "end": 23.86
+  },
+  {
+   "i": 5,
+   "start": 23.86,
+   "word0": 66,
+   "v": {
+    "show": "menu page on the caller's phone, order placed, order arriving on Leo's phone, he taps Confirm"
+   },
+   "end": 32.02
+  },
+  {
+   "i": 6,
+   "start": 32.02,
+   "word0": 87,
+   "v": {
+    "show": "clock at noon, ringing phone answered"
+   },
+   "end": 38.08
+  },
+  {
+   "i": 7,
+   "start": 38.08,
+   "word0": 101,
+   "v": {
+    "show": "feature visuals: menu on the website, a pickup order on the owner's phone, AI receptionist answering, then the Busier lockup"
+   },
+   "end": 51.849
+  }
+ ],
+ "hook": "The line is out the door, and the phone will not stop ringing.",
+ "series": "After hours",
+ "title": "The lunch rush",
+ "end": {}
+}

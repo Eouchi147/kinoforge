@@ -32,16 +32,24 @@ warm coral `#ff6b4a`. Busier blue `#2f7df6` and `#79b4ff` only appear in the las
   its word, and the underline and a ripple land on "dollars" (it bookends the hook layout).
 - Beat 6: a cream circle wipes in from the counter. "The lesson", then each word rises on its spoken word, with "keep
   asking for." in coral. Five customers keep popping coral question bubbles. All their bubbles merge into one.
-- Beat 7 (re-keyed 5 Dec to "Busier is one system that gets you found, answers every customer and books the job"): the
-  big navy bubble shows "?", then "can I book?" word by word. On "Busier" it morphs into a phone, and the line travels
-  into its chat. A shopfront builds on "one". On "system" a blue frame draws round shop and phone, the shop snaps in and
-  a blue clasp locks them into one unit. On "gets you found" the phone shows a search: the shop's result rises to the top
-  with a pin, and a big pin drops onto the shop. On "answers" and "customer" the phone ripples and a blue reply arrives.
-  A slot fills "Booked" on "books" (tick on "job"). Day turns to dusk and then night (sun sets, moon and stars, shop
-  windows light up) and a second slot fills "Booked" on "night". There is no on-screen "website", "AI" or "front desk".
-  On "busier.ca" the shop sinks, the ring draws on, the phone shrinks into the node, which pops onto the ring at 45 degrees
-  with overshoot, the wordmark slides out from behind the mark, and "More booked customers." and "busier.ca" rise in. The
-  hold has life: glow breathing, a highlight travelling round the ring, node ripples, stars, the grid drifting and grain.
+- Beat 6 timing (6 Dec): the lesson line holds until "Often" and the question bubbles merge into the next beat's bubble.
+- Beat 7, the Busier beat (rebuilt 6 Dec for the new narrator and Sam's direction; about 15.6 s: "Often, it is the simplest
+  one: can I book? For a salon or a barber shop, Busier is one system: online booking with your real open times, a chat
+  that answers day and night, and every booking sent straight to your phone. busier.ca"). Word by word:
+  "Often" the big navy bubble shows "?"; "can I book?" types in word by word; "For" lifts the bubble; "salon" builds the
+  shopfront with scissors on its sign and a salon chair in the window; "barber" springs a turning barber pole by the door;
+  "Busier" morphs the bubble into a phone and the question travels into its chat; "system" draws the blue frame and clasp
+  round shop and phone. "online booking": a navy pill label "online booking" above the frame, and the phone builds a
+  booking page (header "online booking", a row of days, six time slots); "real" picks a day and greys out two taken slots;
+  "open" lights up the open slots in blue; "times" runs a pulse over them. "chat": the label swaps to "a chat that
+  answers", the sun rises and typing dots appear; "answers" brings a blue reply and a slot fills "Booked"; "day" to
+  "night" the sky goes dusk to night (sun sets, moon, stars, shop lit), a second question arrives and is answered (a
+  small moon in the reply), and a second slot fills "Booked". "every": the label swaps to "straight to your phone" and
+  the owner's phone rises above the shop; "sent" and "straight": each "Booked" flies (motion blurred arc) from its slot
+  to the owner's phone and lands as a card with a tick; "phone" makes it buzz with a ripple. On "busier.ca" the scene
+  sinks, the phone shrinks into the node and the lockup builds as before, holding about 4.5 s to the last frame.
+  On-screen words in this beat: "can I book?", "online booking", "a chat that answers", "straight to your phone",
+  "Booked", the lockup. No numbers, no times, no names, no logos.
 
 Wipes between colour fields are circles. The outgoing scene is drawn outside the circle and the incoming one inside it
 (`render` in main.js), so nothing pops.
@@ -61,10 +69,14 @@ O=/tmp/claude-0/-home-user/8cb9c912-7713-5653-b22c-03860a7fe2d7/scratchpad/stori
 node harness/render.cjs social/busier-stories/stories/mailchimp/video --w 1080 --h 1920 --fps 30 --jpg --out $O --mp4
 cd social/busier-stories && python3 lib/finish.py $O/video.mp4 stories/mailchimp $O/mailchimp.mp4 --hi 3CF0C0
 ```
-Speed: 0.08 to 0.09 s per frame at 1080x1920 (1441 frames in about 2 minutes). With 4 shared cores, most of the wall
+Speed (6 Dec, 1633 frames, 54.43 s): 0.10 s per frame at 1080x1920 on frames 1458 to 1460, 0.09 s per frame over
+frames 1428 to 1517 (last beat flights and lockup). With 4 shared cores, most of the wall
 time is the ffmpeg `-preset slow` encode inside render.cjs.
 
 ## Weak spots
+- Last beat: the booking page and chat are drawn small inside a 320 px phone; the slot "Booked" text is 18 px at
+  1080 wide. The pill label above the frame carries each feature name large. The owner's phone sits close above the
+  shop sign. Between the owner's phone rising and the first flight (about 0.6 s) only the ambient motion moves.
 - The lower third (below y 1250) is background only: grid, dashed arcs and an accent ring. That is by design for the
   captions and the app UI, but the frame is weighted to the top.
 - The figures are deliberately minimal and act only with squash, jumps and arms; there is no character acting.

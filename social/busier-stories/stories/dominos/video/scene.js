@@ -156,39 +156,60 @@ export function buildScene(tl) {
   { const [a, b] = s2.meta.ranges['tell the truth']; A({ anchor: 'ls2', kind: 'hi', x0: a - 6, x1: b + 6, y: 2, h: 50, t0: T('tell', 5) + 0.02, t1: TE('truth', 5), seed: 74 }); }
 
   // ---------------------------------------------------------------- G: the Busier beat
+  // The question (the shop closed for the night, a customer calling, nobody picks up), then a clean sheet pasted over it
+  // with the restaurant system the sentence names: the menu on its own website, a pickup order, the AI receptionist
+  // answering the same phone that rang unanswered, day and night. Then the lockup on "busier.ca".
   P('night', K.nightSheet(), W('G', 480, 640), -0.02, { z: 3 });
-  P('moon', K.moon(), W('G', 770, 372), 0, { z: 3.5, mot: [NUDGE(T('night.', 6))] });
+  P('moon', K.moon(), W('G', 770, 372), 0, { z: 3.5 });
   [[180, 360], [300, 520], [560, 340], [860, 560], [420, 430], [640, 600]].forEach(([sx, sy], k) => P('star' + k, K.star(800 + k), W('G', sx, sy), hash(k, 3), { z: 3.4, s: 0.6 + hash(k, 4) * 0.6, rest: 1.2 }));
   P('shop', K.shopFront(), W('G', 432, 836), 0.0, { z: 5, s: 0.95, mot: [IN(T('ask', 6) - L, [0, 1000, 0.05], 0.5)] });
   P('cust', null, W('G', 232, 1124), 0.04, { z: 6, s: 0.7, mot: [IN(T('customer', 6) - L, [-560, 80, -0.3])] });
-  const tCalls = T('calls', 6), tAI = T('answers', 6, 1), tAns = T('every', 6), tBooks = T('books', 6), tFound = T('found,', 6);
-  P('phone', K.phone(), W('G', 652, 1062), 0.1, { z: 7, s: 0.8, mot: [IN(tCalls - L, [560, 260, 0.5]), SHAKE(tCalls, tAI - 0.1, 4.5)] });
+  const tCalls = T('calls', 6), tHrsE = TE('hours?', 6), tFor = T('For', 6), tBusier = T('Busier', 6);
+  const tLock = T('busier.ca', 6);
+  const tRing2 = T('an', 6) - 0.1, tAns = T('answers', 6, 1), tAI = T('AI', 6), tRec = T('receptionist', 6);
+  P('phone', K.phone(), W('G', 652, 1100), 0.1, { z: 7, s: 0.72, mot: [IN(tCalls - L, [560, 260, 0.5]), SHAKE(tCalls, tHrsE, 4.5), SHAKE(tRing2, tAns - 0.04, 4.5)] });
   P('pscreen', K.phoneScreen(), [0, (K.PHONE.sy + K.PHONE.sh / 2)], 0, {
     parent: 'phone', z: 7.05, rest: 0,
-    alpha: (t, tq) => clamp((tq - (tAI - 0.12)) / 0.25),
-    live: (x, t, tq) => { // the front desk answering: a voice wave cut from paper strips
-      const on = clamp((tq - (tAns - 0.1)) / 0.2) * (1 - clamp((tq - (tBooks - 0.3)) / 0.2));
+    alpha: (t, tq) => clamp((tq - (tAns - 0.12)) / 0.25),
+    live: (x, t, tq) => { // the AI receptionist answering: a voice wave cut from paper strips, live to the last frame
+      const on = clamp((tq - (tAns - 0.1)) / 0.2);
       if (on <= 0) return;
       const k = Math.floor(t * 12);
       x.fillStyle = C.ink; x.globalAlpha = on;
-      for (let i = 0; i < 9; i++) { const h = 14 + 80 * Math.abs(Math.sin(i * 1.7 + k * 0.9)) * (0.5 + 0.5 * hash(i, k)); x.fillRect(-84 + i * 20, -h / 2 + 70, 11, h); }
+      for (let i = 0; i < 9; i++) { const h = 14 + 80 * Math.abs(Math.sin(i * 1.7 + k * 0.9)) * (0.5 + 0.5 * hash(i, k)); x.fillRect(-84 + i * 20, -h / 2 + 10, 11, h); }
       x.globalAlpha = 1;
     },
   });
-  P('ticket', K.ticket(), [0, -30], -0.04, { parent: 'phone', z: 7.1, s: 0.86, mot: [IN(tBooks - L, [0, 520, 0.3], 0.4)] });
-  A({ anchor: 'phone', kind: 'mk', strokes: (() => { const s = []; for (let k = 0; k < 3; k++) { const pts = []; for (let i = 0; i <= 12; i++) { const a = -1.15 + i / 12 * 0.9; pts.push([96 + Math.cos(a) * (60 + k * 30), -196 + Math.sin(a) * (60 + k * 30)]); } s.push(pts); } return s; })(), t0: tCalls + 0.05, t1: tCalls + 0.45, w: 8, off: tAI - 0.1 });
-  A({ kind: 'txt', text: '?', x: W('G', 528, 520)[0], y: W('G', 528, 520)[1], size: 170, rot: 0.1, t0: T('hours?', 6) - 0.04, t1: T('hours?', 6) + 0.3, z: 4.5, off: tFound - 0.45 });
-  A({ anchor: 'phone', kind: 'mk', strokes: loop(0, -30, 116, 62, 81, { turns: 1.08 }), t0: T('job,', 6) - 0.05, t1: T('job,', 6) + 0.32, w: 8, z: 7.3 });
-  // "gets you found": a search card lands, the shop's result rises to the top on "found", a map pin drops on it
-  const tGets = T('gets', 6);
-  P('web', K.searchCard(), W('G', 640, 618), 0.05, { z: 8, mot: [IN(tGets - L, [520, -460, 0.45], 0.42)] });
-  P('webT', tapeB, [-170, -168], -0.6, { parent: 'web', z: 8.2, mot: [IN(tGets + 0.15, [-200, -260, -0.6], 0.3)] });
-  const rows = [[K.resultRow(491), -46, 76], [K.resultRow(492), 30, 76], [K.resultRow(493, true), 106, -152]];
-  rows.forEach(([S, y, dy], k) => P('row' + k, S, [0, y], (hash(k, 11) - 0.5) * 0.02, { parent: 'web', z: k === 2 ? 8.12 : 8.1, rest: 0.2,
-    mot: [IN(tGets + 0.05 + k * 0.06, [0, 40, 0], 0.25), { k: 'move', t: tFound - L, dur: k === 2 ? 0.42 : 0.34, to: [k === 2 ? 14 : 0, dy, 0] }] }));
-  P('pin', K.mapPin(), [168, -82], 0.12, { parent: 'web', z: 8.3, mot: [IN(tFound + 0.2, [60, -420, 0.5], 0.3)] });
-  P('sun', K.sun(), W('G', 250, 400), 0, { z: 3.6, mot: [IN(T('day', 6) - L, [-380, -560, -1.2])] });
-  const tLock = T('busier.ca', 6);
+  const ringArcs = () => { const s = []; for (let k = 0; k < 3; k++) { const pts = []; for (let i = 0; i <= 12; i++) { const a = -1.15 + i / 12 * 0.9; pts.push([96 + Math.cos(a) * (60 + k * 30), -196 + Math.sin(a) * (60 + k * 30)]); } s.push(pts); } return s; };
+  A({ anchor: 'phone', kind: 'mk', strokes: ringArcs(), t0: tCalls + 0.05, t1: tCalls + 0.45, w: 8, off: tHrsE - 0.1 });
+  A({ anchor: 'phone', kind: 'mk', strokes: ringArcs(), t0: tRing2 + 0.05, t1: tRing2 + 0.4, w: 8, off: tAns - 0.1 });
+  A({ kind: 'txt', text: '?', x: W('G', 528, 520)[0], y: W('G', 528, 520)[1], size: 170, rot: 0.1, t0: T('hours?', 6) - 0.04, t1: T('hours?', 6) + 0.3, z: 4.5, off: tBusier - 0.3 });
+  // the clean sheet and its two strips: "For a restaurant," then "Busier is one system:"
+  // "For a restaurant," is pasted on the shop's blank sign, then lifts to the head of the clean sheet on "Busier"
+  P('sys', K.systemSheet(), W('G', 470, 760), 0.012, { z: 6.5, rest: 0.2, mot: [IN(tBusier + 0.3, [-80, 1300, 0.08], 0.46)] });
+  P('cRest', K.wordClip('For a restaurant,', { font: 'italic 900 $px KPlay', size: 64, w: 560, h: 116, seed: 65 }), W('G', 432, 690), 0.02, { z: 9, mot: [IN(T('restaurant,', 6) - L, [-620, -160, -0.4]), { k: 'move', t: tBusier + 0.42, dur: 0.42, to: [-48, -346, -0.055] }] });
+  const sSys = K.lessonStrip('Busier is one system:', 600, 613, ['one system']);
+  P('lsSys', sSys, W('G', 520, 462), 0.012, { z: 9, mot: [IN(tBusier + 0.55, [700, 40, 0.2])] });
+  { const [a, b] = sSys.meta.ranges['one system']; A({ anchor: 'lsSys', kind: 'hi', x0: a - 6, x1: b + 6, y: 2, h: 50, t0: T('one', 6) - 0.02, t1: TE('system:', 6), seed: 75 }); }
+  // feature 1: the menu on its own website
+  const tMenu = T('menu', 6), tWeb = T('website,', 6);
+  P('menu', K.menuCard(), W('G', 306, 668), -0.03, { z: 8, s: 0.84, mot: [IN(tMenu - L, [-620, 120, -0.4], 0.45)] });
+  P('menuT', tapeB, [0, -176], 0.04, { parent: 'menu', z: 8.2, mot: [IN(tMenu + 0.2, [-60, -260, -0.5], 0.3)] });
+  A({ anchor: 'menu', kind: 'mk', strokes: loop(-5, -155, 140, 26, 76, { turns: 1.06 }), t0: T('own', 6) - 0.04, t1: tWeb + 0.3, w: 7, z: 8.3 });
+  A({ kind: 'txt', text: 'your own website', x: W('G', 306, 858)[0], y: W('G', 306, 858)[1], size: 40, rot: -0.04, align: 'center', t0: T('your', 6, 1) - 0.02, t1: TE('website,', 6), z: 8.4, off: tLock + 0.3 });
+  // feature 2: orders ahead for pickup (an order leaves the menu and lands as a pickup ticket)
+  const tOrd = T('orders', 6), tPick = T('pickup,', 6);
+  A({ kind: 'mk', strokes: arrow(...W('G', 440, 598), ...W('G', 548, 578), 77, { bend: -0.4, head: 24 }), t0: tOrd - 0.04, t1: tOrd + 0.3, w: 8, z: 8.4, off: tLock + 0.3 });
+  P('slip', K.orderSlip(), W('G', 660, 662), 0.05, { z: 8, mot: [IN(tOrd + 0.12, [520, -80, 0.5], 0.42)] });
+  P('slipPin', K.paperClip(), [-116, -20], 1.45, { parent: 'slip', z: 8.2, mot: [IN(tPick - 0.05, [40, -160, 0.4], 0.25)] });
+  A({ anchor: 'slip', kind: 'mk', strokes: loop(-14, -118, 82, 34, 78, { turns: 1.06 }), t0: tPick - 0.04, t1: tPick + 0.3, w: 7, z: 8.4 });
+  A({ kind: 'txt', text: 'orders ahead', x: W('G', 660, 852)[0], y: W('G', 660, 852)[1], size: 40, rot: 0.03, align: 'center', t0: tOrd - 0.02, t1: TE('ahead', 6), z: 8.4, off: tLock + 0.3 });
+  // feature 3: the AI receptionist answers the phone that rang unanswered, every call, day and night
+  A({ kind: 'txt', text: 'AI receptionist', x: W('G', 316, 1020)[0], y: W('G', 316, 1020)[1], size: 46, rot: -0.03, align: 'center', t0: tAI - 0.02, t1: TE('receptionist', 6), z: 8.4 });
+  A({ kind: 'mk', strokes: arrow(...W('G', 476, 1030), ...W('G', 548, 1036), 79, { bend: -0.3, head: 22 }), t0: tRec + 0.1, t1: tRec + 0.4, w: 8, z: 8.4 });
+  A({ anchor: 'phone', kind: 'mk', strokes: loop(0, -10, 150, 252, 81, { turns: 1.08 }), t0: T('every', 6) - 0.04, t1: TE('call,', 6), w: 8, z: 7.3 });
+  P('sun', K.sun(), W('G', 252, 1124), 0, { z: 8.5, s: 0.5, mot: [IN(T('day', 6) - L, [-300, 260, -1.2], 0.36)] });
+  P('moon2', K.moon(), W('G', 380, 1128), 0, { z: 8.5, s: 0.58, mot: [IN(T('night.', 6) - L, [260, 300, 0.8], 0.36)] });
   P('lock', K.lockCard(), W('G', 480, 770), -0.012, { z: 20, rest: 0, mot: [IN(tLock - 0.06, [0, 1250, 0.1], 0.46)] });
   P('lockT1', tapeA, [-292, -186], -0.62, { parent: 'lock', z: 20.2, rest: 0, mot: [IN(tLock + 0.42, [-260, -300, -0.8], 0.3)] });
   P('lockT2', tapeA, [292, -186], 0.6, { parent: 'lock', z: 20.2, rest: 0, mot: [IN(tLock + 0.58, [260, -300, 0.8], 0.3)] });
@@ -218,7 +239,10 @@ export function buildScene(tl) {
   K_(B(5) + 0.55, 'F', 480, 790, 1.0, 0.003, { e: 'glide', dip: 0.12 });
   K_(B(6) - 0.34, 'F', 480, 830, 1.05, 0.0, { e: 'sine' });
   K_(B(6) + 0.55, 'G', 480, 800, 1.0, 0.0, { e: 'glide', dip: 0.12 });
-  K_(T('Busier', 6) - 0.2, 'G', 470, 820, 1.02, 0.003, { e: 'sine' });
+  K_(T('hours?', 6) + 0.2, 'G', 470, 840, 1.03, 0.003, { e: 'sine' });
+  K_(T('For', 6) + 0.5, 'G', 476, 790, 1.0, 0.0, { e: 'cubic' });
+  K_(T('website,', 6) + 0.2, 'G', 470, 760, 1.02, -0.002, { e: 'sine' });
+  K_(T('receptionist', 6), 'G', 500, 860, 1.03, 0.002, { e: 'sine' });
   K_(tLock - 0.15, 'G', 490, 780, 1.03, 0.0, { e: 'sine' });
   K_(tLock + 0.5, 'G', 480, 772, 1.0, 0.0, { e: 'cubic' });
   K_(tl.duration + 0.1, 'G', 480, 768, 1.035, 0.0, { e: 'sine' });

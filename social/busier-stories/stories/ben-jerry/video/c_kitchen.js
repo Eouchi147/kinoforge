@@ -33,7 +33,7 @@ export function chorKitchen(C) {
     put(H.pageFlip, BX + (fsx > 0 ? 2 : -2), BY - 2 - 10 * Math.sin(fu * Math.PI), 0, -5.7, fsx, 0.86); H.pageFlip.visible = Math.abs(fsx) > 0.01;
     // Ben
     const bh = [282, 1432 + 2 * Math.sin(tp * 1.7)];
-    const ob = { hip: bh, spine: bSpine(tp) + 0.01 * Math.sin(tp * 1.8), head: bHead(tp), mouth: bMouth(tp), lid: Math.max(0.1, blink(tp, [1.32, 3.9])), eyeS: tp > tTwo && tp < tTwo + 0.5 ? 1.08 : 1,
+    const ob = { hip: bh, spine: bSpine(tp) + 0.01 * Math.sin(tp * 1.8), head: bHead(tp), mouth: bMouth(tp), lid: Math.max(0.1, blink(tp, C.blinkAt(0, 0.31, 0.85))), eyeS: tp > tTwo && tp < tTwo + 0.5 ? 1.08 : 1,
       legN: { foot: [404, 1574] }, legF: { foot: [368, 1572] } };
     const bl = look(ben, tp, [[tTwo - 0.05, [BX + 30, BY - 30]], [tLearn - 0.08, world.fJ], [tLearn + 0.45, [BX - 40, BY - 40]], [envGrab - 0.05, [world.hJ[0], world.hJ[1] - 60]], [envUp, [436, 1262]], [tCourse, [430, 1040]], [99, world.fJ]]);
     ob.look = [bl[0], bl[1], 1];
@@ -45,7 +45,7 @@ export function chorKitchen(C) {
     ob.armF = { hand: [420 + 4 * Math.sin(tp * 1.3), 1254], rotW: -1.3, bend: 1 };
     // Jerry
     const jh = [758, 1414 + 2 * Math.sin(tp * 1.6 + 1)];
-    const oj = { hip: jh, spine: jSpine(tp) + 0.01 * Math.sin(tp * 1.6 + 1), head: jHead(tp), mouth: jMouth(tp), lid: Math.max(0.1, blink(tp, [0.95, 2.9])), legN: { foot: [632, 1574] }, legF: { foot: [672, 1572] } };
+    const oj = { hip: jh, spine: jSpine(tp) + 0.01 * Math.sin(tp * 1.6 + 1), head: jHead(tp), mouth: jMouth(tp), lid: Math.max(0.1, blink(tp, C.blinkAt(0, 0.2, 0.78))), legN: { foot: [632, 1574] }, legF: { foot: [672, 1572] } };
     const jl = look(jer, tp, [[tTwo, [BX - 20, BY - 20]], [coneGrab - 0.1, world.fB], [tCream + 0.9, [world.hJ[0], world.hJ[1] - 70]], [tMail, world.fB], [99, [world.hB[0], world.hB[1] - 40]]]);
     oj.look = [jl[0], jl[1], 1];
 
@@ -103,8 +103,8 @@ export function chorPorch(C) {
     for (let pass = 0; pass < 2; pass++) {
     const bx = 318, bh = [bx, 1305 + 1.5 * Math.sin(tp * 1.8)], jx = 770, jh = [jx, 1257 + 1.5 * Math.sin(tp * 1.6 + 1)];
     const laugh = (ph) => { const w = tp - tBook - ph; return w > 0 && w < 1.6 ? 5 * Math.exp(-w * 1.6) * Math.abs(Math.sin(w * 10)) : 0; };
-    const ob = C.standPose(ben, bx, { hip: [bh[0], bh[1] + laugh(0)], spine: 0.03 + 0.22 * bodyBen(tp), head: 0.1 * bodyBen(tp), mouth: tp > tBook ? 'grin' : tp > pop0 ? 'oh' : tp > billTear ? 'o' : 'smile', lid: Math.max(0.1, blink(tp, [5.6, 8.4, 10.2])) });
-    const oj = C.standPose(jer, jx, { hip: [jh[0], jh[1] + laugh(0.06)], spine: 0.03 + 0.2 * bodyJer(tp), head: -0.08 + 0.12 * bodyJer(tp), mouth: tp > tBook ? 'grin' : tp > pop0 ? 'oh' : tp > testUp ? 'smirk' : 'smile', lid: Math.max(0.1, blink(tp, [4.9, 7.0, 9.1])) });
+    const ob = C.standPose(ben, bx, { hip: [bh[0], bh[1] + laugh(0)], spine: 0.03 + 0.22 * bodyBen(tp), head: 0.1 * bodyBen(tp), mouth: tp > tBook ? 'grin' : tp > pop0 ? 'oh' : tp > billTear ? 'o' : 'smile', lid: Math.max(0.1, blink(tp, C.blinkAt(1, 0.34, 0.82, 0.97))) });
+    const oj = C.standPose(jer, jx, { hip: [jh[0], jh[1] + laugh(0.06)], spine: 0.03 + 0.2 * bodyJer(tp), head: -0.08 + 0.12 * bodyJer(tp), mouth: tp > tBook ? 'grin' : tp > pop0 ? 'oh' : tp > testUp ? 'smirk' : 'smile', lid: Math.max(0.1, blink(tp, C.blinkAt(1, 0.22, 0.58, 0.94))) });
     const bk = bookAt(tp);
     // looks
     let lb = [MX, 1000], lj = [MX, 1000];

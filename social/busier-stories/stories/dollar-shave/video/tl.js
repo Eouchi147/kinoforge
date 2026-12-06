@@ -9,8 +9,9 @@ export function makeTL(T) {
   function w(text, beat, n = 0) {
     const k = norm(text); let seen = 0;
     for (const x of words) if (x.beat === beat && norm(x.w) === k) { if (seen === n) return x; seen++; }
+    // a word that is not in the narration is a broken film: stop loudly instead of guessing a time
     missing.push(`${text}@${beat}#${n}`);
-    const b = beats[beat]; return { start: b.start, end: b.start + 0.3, w: text, beat };
+    throw new Error(`timeline word not found: "${text}" in beat ${beat} (occurrence ${n}); re-key scene.js to the new narration`);
   }
   const s = (text, beat, n = 0) => w(text, beat, n).start;
   const e = (text, beat, n = 0) => w(text, beat, n).end;

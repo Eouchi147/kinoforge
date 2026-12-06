@@ -52,10 +52,9 @@ export function makeTimeline(tl) {
     for (const w of words) {
       if (w.beat === beat && w.n === n) { if (k === nth) return w; k++; }
     }
-    const b = beats[beat];
     missing.push(`${text}@${beat}#${nth}`);
     console.error('WORD NOT FOUND', text, beat, nth);
-    return { start: b.start + 0.4, end: b.start + 0.8, w: text };
+    throw new Error(`timeline: word "${text}" (beat ${beat}, occurrence ${nth}) not found; re-key scene.js to the new narration`);
   }
   return {
     duration: tl.duration,

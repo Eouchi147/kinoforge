@@ -1,4 +1,4 @@
-// c_end.js: choreography for B5 (the door: the lesson) and B6 (keep it open; the present-day cafe; the Busier card).
+// c_end.js: choreography for B5 (the door: the lesson) and B6 (keep it open; the cafe that never closes; the Busier card).
 import { clamp, lerp, rng, put } from './paper.js';
 import { FLOOR, placeHang } from './sets.js';
 import { facePt } from './c_kitchen.js';
@@ -21,7 +21,7 @@ export function chorDoor(C) {
     const think = ramp(tp, tNeed - 0.1, tNeed + 0.1) * (1 - ramp(tp, tExpert - 0.1, tExpert));
     const awe = ramp(tp, tDoor, tDoor + 0.3) * (1 - ramp(tp, tKeep - 0.3, tKeep));
     const step = Math.sin(wu * Math.PI * 2) * (wu > 0 && wu < 1 ? 1 : 0);
-    const ob = standPose(ben, bx, { mouth: tp > thumb ? 'grin' : awe > 0.3 ? 'oh' : shrug > 0.3 ? 'smirk' : think > 0.3 ? 'flat' : tp > tStart ? 'smile' : 'flat', lid: Math.max(0.1, blink(tp, [33.6, 35.9, 38.4])) });
+    const ob = standPose(ben, bx, { mouth: tp > thumb ? 'grin' : awe > 0.3 ? 'oh' : shrug > 0.3 ? 'smirk' : think > 0.3 ? 'flat' : tp > tStart ? 'smile' : 'flat', lid: Math.max(0.1, blink(tp, C.blinkAt(5, 0.6, 1.05, 1.35))) });
     ob.legN = { foot: [bx + 16 + 30 * Math.max(0, step), FLOOR - 25 - 18 * Math.max(0, step)] }; ob.legF = { foot: [bx - 16 + 30 * Math.max(0, -step), FLOOR - 27 - 18 * Math.max(0, -step)] };
     ob.hip = [bx, ob.hip[1] - 6 * Math.abs(step)];
     ob.spine = 0.03 - 0.08 * awe + 0.01 * Math.sin(tp * 1.8); ob.head = -0.1 * think - 0.15 * awe;
@@ -59,34 +59,52 @@ export function chorDoor(C) {
   return { update, light, doorA };
 }
 
-// ================================================================ B6: the present-day cafe and the Busier card
+// ================================================================ B6: the cafe that never closes, its three helpers, the Busier card
+// "Busier" the cafe pops up, its plinth on "system"; "never closes" the wheel turns to night and the Open sign lights;
+// "customers order ahead on your website" the phone folds up on the cafe's website, "Order ahead" is tapped on "ahead",
+// the order is placed on "website" and its paper slip flies into the cafe; "a chat answers their questions" a question
+// bubble drops on "chat", the answer bubble types on "answers" and fills on "questions"; "an AI receptionist picks up
+// every call" the phone rings on "AI", the card "AI receptionist" swings in on "receptionist", the call is picked up on
+// "picks"; "day and night" the wheel turns to day and back to night; the Busier card drops on "busier.ca" and holds.
 export function chorShop(C) {
-  const { S, B, SETS, ramp, blink, settle } = C;
+  const { S, E, SETS, ramp, settle, placeHang } = C;
   const Sh = SETS.Sh, H = Sh.h;
-  const tBusier = S('Busier', 6), tSys = S('system', 6), tGets = S('gets', 6), tFound = S('found', 6), tAns = S('answers', 6), tCust = S('customer', 6), tBooks = S('books', 6), tDay = S('day', 6), tNight = S('night', 6), tCa = S('busierca', 6), DUR = C.DUR;
-  const shop0 = tBusier + 0.08, plinth0 = tSys - 0.05, map0 = tGets - 0.25, map1 = tFound - 0.08, pin0 = tFound - 0.1, pin1 = tFound + 0.08, phone0 = tAns - 0.15, ring0 = tAns - 0.05, ans0 = Math.min(tAns + 0.32, tCust - 0.1), tag1L = tBooks + 0.04, wheel0 = tDay - 0.1, wheel1 = tNight + 0.25, tag2L = tNight + 0.1, lockL = tCa + 0.06;
+  const tBusier = S('Busier', 6), tSys = S('system', 6), tNever = S('never', 6), tCloses = E('closes', 6), tCust = S('customers', 6), tAhead = S('ahead', 6), tWeb = S('website', 6),
+    tChat = S('chat', 6), tAns = S('answers', 6), tQs = S('questions', 6), tAI = S('AI', 6), tRec = S('receptionist', 6), tPicks = S('picks', 6), tDay = S('day', 6), tNight = S('night', 6), tCa = S('busierca', 6);
+  const shop0 = tBusier + 0.08, plinth0 = tSys - 0.05, phone0 = tCust - 0.2, ring0 = S('an', 6) - 0.05, lockL = tCa + 0.06, out0 = lockL - 0.45, out1 = lockL - 0.05;
   const fold = (t, a, d = 0.38) => lerp(-Math.PI / 2, 0, ramp(t, a, a + d, 'b'));
-  let screenKey = '';
-  const night = (t) => ramp(t, wheel0, wheel1, 'io');
+  // the wheel: night on "never closes", day on "day", night again on "night" (the moon is up when w is odd)
+  const wheelW = (t) => ramp(t, tNever - 0.1, tCloses - 0.1, 'io') + ramp(t, tDay - 0.12, tDay + 0.3, 'io') + ramp(t, tNight - 0.12, tNight + 0.4, 'io');
+  const night = (t) => (1 - Math.cos(Math.PI * wheelW(t))) / 2;
   const swing = (t, tl, amp = 1.1) => { if (t < tl) return amp; const w = t - tl; return amp * Math.exp(-w * 2.6) * Math.cos(w * 7.5); };
+  const drop = (tp, tl, y1) => lerp(-420, y1, ramp(tp, tl - 0.32, tl, 'o')) - 1500 * ramp(tp, out0, out1, 'i');
+  let screenKey = '', bubKey = '';
   function update(t, tp) {
     C.foldFlap(H.shopF, fold(t, shop0, 0.42)); C.foldFlap(H.plinthF, fold(t, plinth0, 0.36)); C.foldFlap(H.phoneF, fold(t, phone0, 0.34));
-    // "gets you found": a paper street map slides in on its rail from the left (and back out before the card), then a pin drops onto the cafe and squashes as it lands
-    const mx = lerp(-520, 330, ramp(t, map0, map1, 'o')) - settle(t, map1, -8, 18, 6) - 900 * ramp(tp, lockL - 0.45, lockL - 0.05, 'i'); H.map.position.set(mx, -690, 0); H.map.visible = t > map0 - 0.02 && mx > -480;
-    const fall = 1 - ramp(tp, pin0, pin1, 'i'), sq = t > pin1 ? 0.18 * Math.exp(-(t - pin1) * 8) * Math.cos((t - pin1) * 18) : 0;
-    H.pin.position.set(30, -14 + 300 * fall, 0); H.pin.scale.set(1 + sq * 0.6, 1 - sq, 1); H.pin.visible = tp > pin0 - 0.02;
-    H.pinShadow.material.opacity = 0.35 * (1 - fall); H.pinShadow.scale.set(0.6 + 0.4 * (1 - fall), 0.6 + 0.4 * (1 - fall), 1); H.pinShadow.visible = tp > pin0;
-    // "answers every customer": the phone folds up ringing, the call is answered, then it shows Booked on "books"
-    const mode = t >= tBooks ? 2 : t >= ans0 ? 3 : t >= ring0 ? 1 : 0, f2 = Math.floor(tp * 30);
-    const key = mode + ':' + (mode === 1 || mode === 3 ? f2 : 0); if (key !== screenKey) { H.screen.userData.redraw({ mode, f: f2 }); screenKey = key; }
-    const ring = mode === 1 ? 0.035 * Math.sin(tp * 70) : 0; H.phoneF.outer.rotation.z = ring;
-    // Booked tags swing in on their strings
-    placeHang(H.tag1, 900, lerp(-300, 720, ramp(tp, tag1L - 0.3, tag1L, 'o')) - 1100 * ramp(tp, lockL - 0.45, lockL - 0.05, 'i'), swing(tp, tag1L, -0.6) + 0.01 * Math.sin(tp * 1.7)); H.tag1.visible = tp > tag1L - 0.32 && tp < lockL;
-    placeHang(H.tag2, 886, lerp(-300, 836, ramp(tp, tag2L - 0.3, tag2L, 'o')) - 1100 * ramp(tp, lockL - 0.45, lockL - 0.05, 'i'), swing(tp, tag2L, -0.6) + 0.01 * Math.sin(tp * 1.5 + 1)); H.tag2.visible = tp > tag2L - 0.32 && tp < lockL;
-    // day and night: the wheel turns, the night flat is flown in, windows and bulbs glow
-    const n = night(t); H.wheel.rotation.z = -Math.PI * n;
+    // the phone: the website, the tap, the order placed; then the call rings and is picked up
+    const f2 = Math.floor(tp * 30);
+    const mode = tp >= tPicks ? 3 : tp >= ring0 ? 1 : tp >= tWeb ? 5 : tp >= tAhead ? 4 : 0;
+    const uTap = ramp(tp, tAhead, tWeb);
+    const key = mode + ':' + (mode === 1 || mode === 3 ? f2 : mode === 4 ? Math.round(uTap * 8) : 0);
+    if (key !== screenKey) { H.screen.userData.redraw({ mode, f: f2, u: uTap }); screenKey = key; }
+    H.phoneF.outer.rotation.z = mode === 1 ? 0.035 * Math.sin(tp * 70) : 0;
+    // the order slip: out of the phone on "website", over in an arc and in through the cafe door
+    const tu = ramp(tp, tWeb + 0.05, tWeb + 0.75, 'io');
+    H.ticket.visible = tp > tWeb + 0.05 && tu < 0.98;
+    H.ticket.position.set(lerp(290, 745, tu), -(lerp(1060, 1300, tu) - 340 * Math.sin(tu * Math.PI)), 23.2);
+    H.ticket.rotation.z = -0.5 * Math.sin(tu * Math.PI) + 0.2 * tu; const ts = lerp(1.1, 0.55, tu); H.ticket.scale.set(ts, ts, 1);
+    // the chat: the question drops in, the answer types, then fills; both fly out before the card
+    placeHang(H.qB, 470, drop(tp, tChat, 360) - settle(tp, tChat, 10, 14, 5), swing(tp, tChat, 0.25) + 0.012 * Math.sin(tp * 1.6)); H.qB.visible = tp > tChat - 0.34 && tp < out1;
+    placeHang(H.aB, 680, drop(tp, tAns, 540) - settle(tp, tAns, 10, 14, 5), swing(tp, tAns, -0.25) + 0.012 * Math.sin(tp * 1.4 + 1)); H.aB.visible = tp > tAns - 0.34 && tp < out1;
+    const bm = tp >= tQs - 0.05 ? 2 : tp >= tAns + 0.1 ? 1 : 0, bk = bm + ':' + (bm === 1 ? f2 : 0);
+    if (bk !== bubKey) { H.aB.children[0].userData.redraw({ mode: bm, f: f2 }); bubKey = bk; }
+    // the receptionist card swings in over the phone
+    placeHang(H.recCard, 300, drop(tp, tRec, 760), swing(tp, tRec, 0.5) + 0.01 * Math.sin(tp * 1.7)); H.recCard.visible = tp > tRec - 0.34 && tp < out1;
+    // day and night: the wheel turns, the night flat is flown in, windows, bulbs and the Open sign glow
+    const n = night(t); H.wheel.rotation.z = -Math.PI * wheelW(t);
     placeHang(H.night, 0, lerp(-80, 1300, n), 0); H.night.visible = n > 0.001;
     const glow = 0.85 + 0.5 * n; H.winGlow.material.color.setScalar(glow); H.winGlow.material.opacity = 0.18 + 0.5 * n; H.doorGlow.material.opacity = 0.18 + 0.5 * n;
+    H.openSign.material.color.setScalar(0.62 + 0.75 * n + 0.04 * n * Math.sin(t * 9));
     H.bulbs.forEach((b, k) => { b.material.color.setScalar(0.7 + 0.8 * n + 0.08 * Math.sin(t * 5 + k)); });
     H.roofLights.forEach((m, k) => { m.visible = n > 0.3 + k * 0.06; });
     H.clouds.forEach((c, k) => { c.position.x = c.userData.x0 === undefined ? (c.userData.x0 = c.position.x) : c.userData.x0 + 10 * Math.sin(t * 0.3 + k); });
@@ -96,5 +114,8 @@ export function chorShop(C) {
   }
   const light = (t, L) => { const n = night(t), lk = ramp(t, lockL - 0.2, lockL + 0.3); L.key *= lerp(1, 0.42, n) * (1 - 0.15 * lk); L.amb *= lerp(1, 0.62, n); L.ambCol = L.ambCol.map((v, k) => lerp(v, [0.38, 0.45, 0.85][k], n)); L.keyCol = L.keyCol.map((v, k) => lerp(v, [0.62, 0.7, 1][k], n));
     L.prac.x = lerp(900, 480, n); L.prac.y = lerp(400, 1250, n); L.prac.z = lerp(500, 220, n); L.prac.i = lerp(0.4e6, 1.3e6, n); L.prac.col = [1, 0.8, 0.55]; L.vig += 0.12 * lk; };
-  return { update, light };
+  // camera beats inside B6 (stage px centre and zoom), all keyed to words: the phone, the chat, the receptionist, the sky, the card
+  const cam = [[tBusier, [575, 1062, 1.1]], [tCust - 0.1, [575, 1062, 1.12]], [tCust + 0.45, [450, 1050, 1.3]], [tChat - 0.25, [450, 1050, 1.31]], [tChat + 0.3, [590, 860, 1.26]],
+    [tAI - 0.2, [590, 860, 1.27]], [tAI + 0.35, [440, 1010, 1.28]], [tDay - 0.3, [440, 1010, 1.29]], [tDay + 0.25, [575, 1050, 1.12]], [tCa - 0.1, [575, 1050, 1.12]], [tCa + 1.6, [560, 1000, 1.17]]];
+  return { update, light, cam };
 }

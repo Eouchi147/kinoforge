@@ -32,15 +32,18 @@ function word(txt, beat, n = 0) {
   if (!m[n]) throw new Error(`word not found: ${txt} in beat ${beat}`);
   return m[n];
 }
-const K = { b: TL.beats.map((b) => b.start), be: TL.beats.map((b) => b.end) };
+const K0 = { b: TL.beats.map((b) => b.start), be: TL.beats.map((b) => b.end) };
 const keyList = {
   0: ['snowboards', 'online'], 1: ['2004', 'ottawa', 'tobilutke', 'partner', 'scottlake', 'opened', 'snowdevil', 'online', 'snowboard', 'shop'],
   2: ['store', 'software', 'clunky', 'expensive', 'so', 'tobi', 'built', 'his', 'own'], 3: ['then', 'other', 'saw', 'asked', 'use'],
   4: ['snowboards', 'became', 'side', 'story', 'in', '2006', 'launched', 'as', 'shopify'], 5: ['ten', 'years', 'later', 'about', 'four', 'hundred', 'thousand', 'merchants', 'using'],
   6: ['lesson', 'best', 'tools', 'owners', 'tired', 'clunky', 'way'],
-  7: ['you', 'build', 'yours', 'busier', 'system', 'found', 'answers', 'customer', 'books', 'job', 'day', 'night', 'busierca'],
+  7: ['you', 'build', 'yours', 'busier', 'one', 'system', 'built', 'run', 'website', 'online', 'booking', 'quotes', 'invoices', 'ai', 'receptionist', 'answers', 'every', 'call', 'busierca'],
 };
-for (const b in keyList) for (const k of keyList[b]) { const w = word(k, +b); K[k + b] = w.start; K[k + b + 'e'] = w.end; }
+for (const b in keyList) for (const k of keyList[b]) { const w = word(k, +b); K0[k + b] = w.start; K0[k + b + 'e'] = w.end; }
+{ const w = word('you', 7, 1); K0.you7b = w.start; const a = word('and', 7, 2); K0.andAI7 = a.start; } // "you:" and the "and" before "an AI"
+// a key that was never looked up is a bug, never a silent NaN: throw loudly
+const K = new Proxy(K0, { get(o, p) { if (typeof p === 'string' && !(p in o)) throw new Error(`timeline key missing: K.${p}`); return o[p]; } });
 
 // dialogue built from the narration's own words: each character types inside its word's time
 function subwords(beat, a, b) {
@@ -172,10 +175,6 @@ function hud(t, sc) {
   }
   // item slot on the far left when there is no level label
   if (sc === 'hook') { uiBox(20, 44, 17, 15, { flat: true }); boardIcon(28, 51); }
-  if (sc === 'busier') { // coin counter icon (no number) that sparkles on every booking
-    const bk = [K.books7, K.night7]; let pulse = 0; for (const b of bk) if (t > b + 0.35 && t < b + 0.8) pulse = 1;
-    coin(28, 52, t, pulse ? 4 : 3); if (pulse) sparkle(28, 52, ((t - 0.35) * 3) % 1);
-  }
 }
 
 // ------------------------------------------------------------------ scene 0: the hook, a jump over a snowy ridge at dusk
@@ -624,7 +623,7 @@ function sceneLesson(t) {
   return { amb: 0.1, cool: 0.08, lights: [{ x: 80, y: sy, r: 70, k: 0.6 }, { x: 78, y: ty, r: 26, k: 0.6 }], bg: [R.DUSK, 1] };
 }
 
-// ------------------------------------------------------------------ scene 7: a barber shop gets found, answers every customer and books the job
+// ------------------------------------------------------------------ scene 7: the barber gets the whole system, one item per feature word
 function scissorsSign(x, y, w, lit, t) {
   withEm(() => {
     const cx = x + Math.round(w / 2), on = lit > 0.5 && hash(Math.floor(t * 12) * 3) > 0.05, c = on ? R.ROSE : R.INK, l = on ? 4 : 2;
@@ -636,82 +635,161 @@ function scissorsSign(x, y, w, lit, t) {
   });
 }
 function barberPole(x, y, t, lit) { box(x - 3, y - 2, 7, 3, R.STEEL, 3); box(x - 3, y + 22, 7, 3, R.STEEL, 3); withEm(() => { for (let j = 0; j < 22; j++) for (let i = -2; i <= 2; i++) { const s = Math.floor((j + i + t * (lit ? 14 : 0)) / 3) % 3; px(x + i, y + 1 + j, s === 0 ? R.RED : s === 1 ? R.PAPER : R.BLUE, lit ? (i < 0 ? 4 : 3) : 1); } }); }
+
+// feature items (UI layer, crisp). Each one opens as an RPG window on its word, then shrinks into an inventory slot.
+const WX = 20, WY = 84, WW = 120, WH = 70;
+const slotC = (i) => [40 + i * 27, 72];
+function featT() { // [opens on, leaves at] for each feature, all from the timeline
+  return [[K.website7, K.online7 - 0.04], [K.online7, K.quotes7 - 0.04], [K.quotes7, K.andAI7 - 0.02], [K.ai7, K.call7]];
+}
+function icoWeb(cx, cy) { const x = Math.round(cx) - 7, y = Math.round(cy) - 6;
+  box(x, y, 14, 12, R.PAPER, 3); rect(x + 1, y + 1, 12, 2, R.STEEL, 3); px(x + 2, y + 1, R.RED, 4); px(x + 4, y + 1, R.YEL, 4);
+  for (let i = 1; i < 13; i++) px(x + i, y + 3, i % 4 < 2 ? R.RED : R.PAPER, 4); rect(x + 2, y + 5, 5, 5, R.TVC, 3); rect(x + 8, y + 5, 4, 1, R.STEEL, 2); rect(x + 8, y + 7, 3, 1, R.STEEL, 2); rect(x + 8, y + 9, 4, 1, R.YEL, 4); }
+function icoBook(cx, cy) { const x = Math.round(cx) - 6, y = Math.round(cy) - 6;
+  box(x, y, 13, 12, R.PAPER, 4); rect(x, y, 13, 3, R.RED, 3); px(x + 3, y - 1, R.STEEL, 3); px(x + 9, y - 1, R.STEEL, 3);
+  for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) rect(x + 2 + c * 3, y + 5 + r * 3, 2, 2, r === 1 && c === 2 ? R.YEL : R.PAPER, r === 1 && c === 2 ? 4 : 2); }
+function icoDoc(cx, cy) { const x = Math.round(cx) - 6, y = Math.round(cy) - 7;
+  box(x, y, 9, 12, R.PAPER, 3); box(x + 4, y + 2, 9, 12, R.PAPER, 4); for (let k = 0; k < 4; k++) rect(x + 6, y + 5 + k * 2, k === 3 ? 3 : 5, 1, R.STEEL, 2); px(x + 11, y + 12, R.YEL, 4); }
+function icoPhone(cx, cy, t, ring = 0) { const x = Math.round(cx) - 4, y = Math.round(cy) - 6;
+  box(x, y, 9, 13, R.INK, 3); rect(x + 1, y + 2, 7, 8, R.TVC, 3); px(x + 3, y + 5, R.INK, 1); px(x + 5, y + 5, R.INK, 1); rect(x + 3, y + 7, 3, 1, R.INK, 1); px(x + 4, y + 11, R.STEEL, 4);
+  if (ring) { const f = Math.floor(t * 12) % 2; for (const s of [-1, 1]) line(s < 0 ? x - 2 : x + 10, y + 2 + f, s < 0 ? x - 3 : x + 11, y + 6 + f, R.PAPER, 4); } }
+const ICONS = [icoWeb, icoBook, icoDoc, icoPhone];
+function checkMark(x, y, c = R.HOOD) { const pts = [[0, 3], [1, 4], [2, 5], [3, 4], [4, 3], [5, 2], [6, 1], [7, 0]]; for (const [i, j] of pts) { px(x + i, y + j, c, 4); px(x + i, y + j + 1, c, 3); } }
+// a window that grows open on t0 and shrinks shut by t1
+function featWin(t, t0, t1, x, y, w, h, label, body) {
+  const open = seg(t, t0 - 0.12, t0 + 0.02, ease.o), shut = seg(t, t1, t1 + 0.1, ease.i);
+  if (open <= 0 || shut >= 1) return;
+  const k = open * (1 - shut), hh = Math.max(5, Math.round(h * k));
+  uiBox(x, y + Math.round(h / 2 - hh / 2), w, hh);
+  if (open < 1 || shut > 0) return;
+  if (label) text(label, x + Math.round((w - textW(label)) / 2), y + 6, { r: R.AMB, l: 4, sh: [R.INK, 0] });
+  body();
+}
+function webBody(t, t0) { // the barber's own website: browser bar, awning header, picture, lines, a button (no words)
+  const x = WX + 5, y = WY + 17, w = WW - 10, h = WH - 22, rev = seg(t, t0 - ANT, t0 + 0.25, ease.o);
+  S.clip = [x, y, x + w, y + Math.max(1, Math.round(h * rev))];
+  rect(x, y, w, h, R.PAPER, 4); rect(x, y, w, 6, R.STEEL, 3); for (let k = 0; k < 3; k++) rect(x + 2 + k * 4, y + 2, 2, 2, [R.RED, R.YEL, R.HOOD][k], 4); rect(x + 16, y + 1, 70, 4, R.PAPER, 4);
+  for (let i = 0; i < w; i++) for (let j = 0; j < 4; j++) px(x + i, y + 6 + j, Math.floor((i + j) / 4) % 2 ? R.RED : R.PAPER, Math.floor((i + j) / 4) % 2 ? 3 : 4);
+  rect(x + 4, y + 13, 48, 31, R.TVC, 2); for (let j = 0; j < 31; j++) for (let i = 0; i < 48; i++) if (bay(i, j) < j / 62) px(x + 4 + i, y + 13 + j, R.TVC, 1);
+  rect(x + 10, y + 17, 12, 14, R.PAPER, 3); rect(x + 11, y + 18, 10, 12, R.TVC, 4); rect(x + 30, y + 30, 12, 6, R.RED, 3); rect(x + 30, y + 22, 3, 10, R.RED, 3); rect(x + 34, y + 36, 3, 8, R.STEEL, 3);
+  for (let k = 0; k < 4; k++) rect(x + 58, y + 15 + k * 5, [44, 36, 40, 26][k], 2, R.STEEL, k === 0 ? 1 : 3);
+  const pulse = Math.floor(t * 3) % 2; rect(x + 58, y + 36, 40, 8, R.YEL, 3 + pulse); rect(x + 58, y + 43, 40, 1, R.YEL, 1);
+  S.clip = null;
+}
+function bookBody(t, t0) { // a booking page: a time picked, then "Booked"
+  const x = WX + 5, y = WY + 17, w = WW - 10, h = WH - 22;
+  rect(x, y, w, h, R.PAPER, 4); rect(x, y, w, 7, R.RED, 3); px(x + 20, y - 1, R.STEEL, 4); px(x + w - 20, y - 1, R.STEEL, 4);
+  const pick = K.booking7, tc = [x + 4 + 3 * 21 + 9, y + 10 + 1 * 12 + 5];
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) {
+    const cx = x + 4 + c * 21, cy = y + 10 + r * 12, on = r === 1 && c === 3 && t > pick - 0.02;
+    rect(cx, cy, 18, 10, on ? R.YEL : R.PAPER, on ? (t < pick + 0.15 ? 4 : 3) : 3); rect(cx + 2, cy + 4, on ? 14 : 8, 2, on ? R.AMB : R.PAPER, on ? 2 : 2);
+  }
+  // the pointer glides in and taps on "booking"
+  const mv = seg(t, t0 + 0.05, pick - ANT, ease.io), ptx = Math.round(lerp(x + w - 6, tc[0], mv)), pty = Math.round(lerp(y + h + 2, tc[1], mv)) + (t > pick - ANT && t < pick + 0.08 ? 1 : 0);
+  const arrow = ['1', '11', '121', '1221', '12221', '122221', '1222111', '1121', '1 11', '  1'];
+  arrow.forEach((row, j) => { for (let i = 0; i < row.length; i++) if (row[i] !== ' ') px(ptx + i, pty + j, row[i] === '1' ? R.INK : R.PAPER, row[i] === '1' ? 0 : 4); });
+  if (t > pick - ANT && t < pick + 0.4) sparkleRing(tc[0], tc[1], t, 10, 1, 5);
+  const bt = t - (pick + 0.12);
+  if (bt > 0) { const pop = seg(bt, 0, 0.15, ease.back), by = WY + 46 - Math.round(pop * 4); uiBox(49, by, 62, 15, { r: R.HOOD }); text('Booked', 55, by + 4, { r: R.PAPER, l: 4, sh: [R.INK, 0] }); if (bt < 0.3) sparkleRing(80, by + 7, t, 20, 1, 6); }
+}
+function docBody(t) { // two items, one per word: quotes, then invoices
+  const rows = [[K.quotes7, 'quotes', 0], [K.invoices7, 'invoices', 1]];
+  for (const [t0, label, i] of rows) {
+    const a = seg(t, t0 - ANT, t0 + 0.18, ease.back); if (a <= 0) continue;
+    const y = WY + 19 + i * 25, x = Math.round(lerp(WX + WW, WX + 8, a));
+    S.clip = [WX + 3, WY + 3, WX + WW - 3, WY + WH - 3];
+    box(x, y, 16, 20, R.PAPER, 4); rect(x + 2, y + 2, 8, 2, i ? R.HOOD : R.BLUE, 3); for (let k = 0; k < 4; k++) rect(x + 2, y + 6 + k * 3, k === 3 ? 6 : 11, 1, R.STEEL, 2);
+    if (i) checkMark(x + 7, y + 13); else rect(x + 9, y + 15, 5, 2, R.YEL, 4);
+    text(label, x + 22, y + 7, { r: R.PAPER, l: 4, sh: [R.INK, 0] });
+    S.clip = null;
+    if (a >= 1 && t < t0 + 0.6) sparkle(x + 16, y + 2, (t - t0) / 0.6);
+  }
+  // the quote turns into the invoice: a little arrow between them
+  const ar = seg(t, K.invoices7 - ANT, K.invoices7 + 0.2); if (ar > 0) for (let j = 0; j < Math.round(5 * ar); j++) px(WX + 16, WY + 40 + j, R.AMB, 4);
+}
+function aiBody(t) { // three calls ringing; each answered in turn on "answers", "every", "call"
+  const x = 16, w = 128;
+  const ans = [K.answers7, K.every7, K.call7];
+  for (let i = 0; i < 3; i++) {
+    const cx = x + 22 + i * 42, cy = WY + 25, a = seg(t, K.ai7 + i * 0.08 - ANT, K.ai7 + i * 0.08 + 0.12, ease.back); if (a <= 0) continue;
+    const done = t > ans[i] - ANT, y0 = cy - Math.round(7 * a);
+    uiBox(cx - 13, y0, 26, 15, { flat: true, r: done ? R.HOOD : R.BLUE });
+    if (done) { checkMark(cx - 4, y0 + 4, R.PAPER); if (t < ans[i] + 0.35) sparkleRing(cx, y0 + 7, t, 12, 1, 4); }
+    else { const sh = Math.floor(t * 16) % 2; icoPhone(cx + (sh ? 1 : -1), y0 + 7, t, 1); }
+  }
+}
 function sceneBusier(t, forLock = 0) {
   S.cx = 0; S.cy = 0;
-  const night = forLock ? 1 : seg(t, K.day7 - 0.05, K.night7 + 0.2);
-  // sky: day blue to night
+  const night = forLock ? 1 : 0.35 * seg(t, K.answers7, K.busierca7);
+  // sky: day blue drifting toward dusk
   for (let y = 0; y < 206; y++) for (let x = 0; x < W; x++) { const g = y / 206; const v = lerp(1 + g * 3, g * 2.2, night); const fl = Math.floor(v), fr = v - fl; S.cur[y * W + x] = ((night > bay(x + 1, y) * 0.999 + 0.0005 ? R.SKY : R.DAY) * 8 + clamp(fl + (bay(x, y) < fr ? 1 : 0), 0, 4) + 1); }
   if (night > 0.3) stars(t, Math.round(night * 40), 140, 71);
-  if (night > 0.2) { const my = lerp(150, 88, night); shEll(140, my, 6, 6, R.PAPER, 3, { lx: 0.6, ly: -0.5 }); }
-  else withEm(() => { for (let j = -7; j <= 7; j++) for (let i = -7; i <= 7; i++) if (i * i + j * j < 50) px(140 + i, 84 + j + night * 60, R.AMB, 4); });
+  withEm(() => { for (let j = -7; j <= 7; j++) for (let i = -7; i <= 7; i++) if (i * i + j * j < 50) px(150 + i, 40 + j + night * 60, R.AMB, 4); });
+  // clouds drifting
+  for (let c = 0; c < 3; c++) { const cx = ((c * 71 + t * (3 + c)) % 240) - 30, cy = 30 + c * 9; for (let i = 0; i < 26; i++) for (let j = 0; j < 4; j++) if (Math.abs(i - 13) < 13 - j * 2) px(cx + i, cy - j, R.PAPER, night > 0.2 ? 2 : 4); }
   // houses behind
-  for (let k = 0; k < 7; k++) { const hx0 = k * 28 - 10, hh = 40 + Math.floor(hash(k * 5) * 22), c = [R.BLUE, R.SHIRT, R.HOOD, R.WOOD][k % 4]; for (let j = 0; j < hh; j++) for (let i = 0; i < 24; i++) px(hx0 + i, 206 - j, c, i < 2 ? 2 : 1); for (let i = -2; i < 26; i++) for (let j = 0; j < 8; j++) if (Math.abs(i - 12) < 14 - j * 1.6) px(hx0 + i, 206 - hh - j, R.WALL, j === 0 ? 1 : 2); for (let i = 0; i < 26; i++) if (hash(i + k * 9) > 0.3) px(hx0 + i - 1, 206 - hh - 1, R.SNOW, 3); withEm(() => { for (let w = 0; w < 2; w++) rect(hx0 + 5 + w * 10, 206 - hh + 12, 4, 5, R.AMB, night > 0.4 && hash(k * 3 + w) > 0.3 ? 3 : 1); }); }
+  for (let k = 0; k < 7; k++) { const hx0 = k * 28 - 10, hh = 40 + Math.floor(hash(k * 5) * 22), c = [R.BLUE, R.SHIRT, R.HOOD, R.WOOD][k % 4]; for (let j = 0; j < hh; j++) for (let i = 0; i < 24; i++) px(hx0 + i, 206 - j, c, i < 2 ? 2 : 1); for (let i = -2; i < 26; i++) for (let j = 0; j < 8; j++) if (Math.abs(i - 12) < 14 - j * 1.6) px(hx0 + i, 206 - hh - j, R.WALL, j === 0 ? 1 : 2); for (let i = 0; i < 26; i++) if (hash(i + k * 9) > 0.3) px(hx0 + i - 1, 206 - hh - 1, R.SNOW, 3); withEm(() => { for (let w = 0; w < 2; w++) rect(hx0 + 5 + w * 10, 206 - hh + 12, 4, 5, R.AMB, night > 0.2 && hash(k * 3 + w) > 0.3 ? 3 : 1); }); }
   streetGround(0, t);
-  // the barber shop
+  // the barber shop: lights on "system", fresh sparkle on "built", pole turns on "run"
   const lit = seg(t, K.system7 - ANT, K.system7 + 0.25);
   S.cx = 0;
   shopFront(26, 206, 100, 'barber', Math.max(lit, 0.15), t, { h: 84, wall: R.SHIRT, awn: R.BLUE, sign: (x, y, w) => scissorsSign(x, y, w, lit, t),
     display: (x, y, w, h) => { // a barber chair silhouette and a mirror
       rect(x + 4, y + 3, 12, 14, R.PAPER, lit > 0.5 ? 3 : 1); rect(x + 5, y + 4, 10, 12, R.TVC, lit > 0.5 ? 2 : 0);
       rect(x + 26, y + h - 14, 12, 6, R.RED, 2); rect(x + 26, y + h - 22, 3, 10, R.RED, 2); rect(x + 30, y + h - 8, 3, 8, R.STEEL, 2); } });
-  barberPole(20, 160, t, lit > 0.5);
+  barberPole(20, 160, t, t > K.run7 - ANT);
+  if (t > K.built7 - ANT && t < K.built7 + 0.6) sparkleRing(76, 160, t, 34, 1, 9);
   // the barber: tired next to the anvil ("build"), relieved when it vanishes ("yours")
   const tq = step12(t);
   const anvilGone = seg(t, K.yours7 - ANT, K.yours7 + 0.2);
-  const pose = { x: 40, gy: 206, f: 1, look: t < K.yours7 ? 'open' : 'happy', mouth: t < K.yours7 ? 'frown' : 'smile', brow: t < K.yours7 ? -1 : 1 };
+  const hop = t > K.you7b - ANT && t < K.you7b + 0.3 ? -Math.round(Math.sin(((t - K.you7b + ANT) / 0.37) * Math.PI) * 3) : 0;
+  const pose = { x: 40, gy: 206 + hop, f: 1, look: t < K.yours7 ? 'open' : 'happy', mouth: t < K.yours7 ? 'frown' : 'smile', brow: t < K.yours7 ? -1 : 1 };
   if (t > K.busier7) { pose.look = 'happy'; pose.mouth = 'grin'; }
-  if (t > K.books7 && t < K.books7 + 0.6) pose.hands = { fr: [48, 158] };
+  if (t > K.booking7 && t < K.booking7 + 0.6) pose.hands = { fr: [48, 158] };
   sprite(lay(0), () => person(Object.assign({}, BARBER, pose)));
   if (anvilGone < 1) { S.dis = anvilGone; const ax = 62; box(ax - 9, 194, 18, 5, R.STEEL, 2); rect(ax - 12, 194, 4, 3, R.STEEL, 2); box(ax - 4, 199, 8, 5, R.STEEL, 1); box(ax - 7, 204, 14, 2, R.STEEL, 1); line(ax + 4, 192, ax + 12, 184, R.WOOD, 3); rect(ax + 10, 181, 6, 4, R.STEEL, 3); S.dis = 0;
     if (t > K.build7 - ANT && t < K.build7 + 0.4) sparkle(ax - 4, 192, (t - K.build7 + ANT) / 0.47, R.PAPER); }
   if (anvilGone > 0 && anvilGone < 1) for (let k = 0; k < 6; k++) shEll(62 + Math.cos(k) * anvilGone * 10, 196 - anvilGone * 8 + Math.sin(k * 2) * 4, 3 * (1 - anvilGone) + 1, 2.5 * (1 - anvilGone) + 1, R.PAPER, 3);
-  // "gets you found": a search window where the barber shop rises to the top result, with a sparkle (no copy)
-  const ww = seg(t, K.found7 - 0.45, K.found7 - 0.25, ease.back), rise = seg(t, K.found7 - ANT, K.found7 + 0.25, ease.io);
+  // the AI receptionist: the phone NPC hops in behind a little desk on "and an", rings, answers on "AI"
+  const ph = seg(t, K.andAI7 - 0.25, K.andAI7 + 0.12, ease.o), desk = seg(t, K.andAI7, K.ai7, ease.back);
   S.dis = forLock;
-  if (ww > 0) {
-    const wx = 22, wy = 64 + Math.round((1 - ww) * 8), wwid = 116, wh = 62, rowY = (r) => wy + 21 + r * 10;
-    withEm(() => {
-      box(wx, wy, wwid, wh, R.PAPER, 3); rect(wx + 1, wy + 1, wwid - 2, 6, R.STEEL, 3); for (let k = 0; k < 3; k++) rect(wx + 3 + k * 4, wy + 3, 2, 2, [R.RED, R.YEL, R.HOOD][k], 3);
-      // search bar: magnifier icon and a blinking caret, no words
-      box(wx + 4, wy + 9, wwid - 8, 9, R.PAPER, 4); ell(wx + 9, wy + 13, 2, 2, R.STEEL, 1); px(wx + 9, wy + 13, R.PAPER, 4); line(wx + 11, wy + 15, wx + 13, wy + 17, R.STEEL, 1);
-      if (Math.floor(t * 3) % 2 === 0) rect(wx + 17, wy + 11, 1, 5, R.INK, 1);
-      // result rows: the barber row climbs from the bottom slot to the top
-      const others = [[R.HOOD, 0.7], [R.BLUE, 0.5], [R.WOOD, 0.8]];
-      others.forEach(([c, len], k) => { const y = Math.round(lerp(rowY(k), rowY(k + 1), rise)); rect(wx + 4, y, wwid - 8, 8, R.PAPER, 3); rect(wx + 6, y + 1, 6, 6, c, 2); rect(wx + 15, y + 2, Math.round(70 * len), 2, R.STEEL, 3); rect(wx + 15, y + 5, Math.round(44 * len), 1, R.STEEL, 3); });
-      const by = Math.round(lerp(rowY(3), rowY(0), rise));
-      if (by < wy + wh - 3) {
-        const hl = rise >= 1; rect(wx + 4, by, wwid - 8, 8, hl ? R.YEL : R.PAPER, hl ? 4 : 3);
-        for (let j = 0; j < 6; j++) for (let i = 0; i < 3; i++) px(wx + 7 + i, by + 1 + j, Math.floor((j + i + t * 10) / 2) % 3 === 0 ? R.RED : Math.floor((j + i + t * 10) / 2) % 3 === 1 ? R.PAPER : R.BLUE, 3);
-        line(wx + 14, by + 2, wx + 18, by + 6, R.STEEL, 1); line(wx + 14, by + 6, wx + 18, by + 2, R.STEEL, 1);
-        rect(wx + 22, by + 2, 60, 2, R.SHIRT, 2); rect(wx + 22, by + 5, 40, 1, R.STEEL, 2);
-        for (let k = 0; k < 5; k++) { const sx2 = wx + 88 + k * 5; px(sx2, by + 3, R.YEL, 3); px(sx2 + 1, by + 3, R.YEL, 3); px(sx2, by + 4, R.YEL, 3); px(sx2 + 1, by + 4, R.YEL, 3); }
-        if (hl) for (let i = 0; i < wwid - 8; i++) { px(wx + 4 + i, by - 1, R.AMB, 3); px(wx + 4 + i, by + 8, R.AMB, 3); }
-      }
-    });
-    if (rise > 0.6 && t < K.found7 + 0.9) { sparkle(wx + 6, rowY(0) - 2, ((t - K.found7) * 2.5) % 1); sparkle(wx + wwid - 6, rowY(0) + 9, ((t - K.found7) * 2.5 + 0.5) % 1); }
-  }
-  // the phone NPC behind a little desk: answers every customer
-  const ph = seg(t, K.found7 - 0.1, K.found7 + 0.3, ease.o), desk = seg(t, K.found7 + 0.1, K.answers7 - 0.1, ease.back);
   if (ph > 0) {
-    const nx = lerp(200, 118, ph), hop = ph < 1 ? -Math.abs(Math.sin(t * 12)) * 4 : 0;
-    const ring = (t > K.answers7 - 0.25 && t < K.answers7 + 0.05) || (t > K.night7 - 0.3 && t < K.night7);
-    const talk = (t > K.answers7 && t < K.books7) || (t > K.night7 && t < K.night7 + 0.3);
-    const booked = t > K.books7 - ANT;
-    sprite(lay(1), () => phoneNPC(nx, 206, t, { hop, ring, talk, booked, happy: t > K.books7 && t < K.books7 + 0.5, wave: Math.floor(tq * 4) % 2 && t > K.customer7 && t < K.books7 - 0.1 ? 1 : 0 }));
-    if (desk > 0) { const dy = 206 - Math.round(desk * 22); S.clip = [0, 0, W, 207]; box(100, dy, 38, 22, R.WOOD, 3, { top: 2 }); rect(100, dy + 6, 38, 1, R.WOOD, 1); withEm(() => { ell(130, dy - 2, 2, 1, R.YEL, 4); px(130, dy - 4, R.YEL, 3); }); S.clip = null; }
-    if (talk) { const bx = 136, by = 132; withEm(() => { box(bx, by, 26, 12, R.PAPER, 4); px(bx + 2, by + 12, R.PAPER, 4); px(bx + 1, by + 13, R.PAPER, 4); for (let k = 0; k < 5; k++) { const hgt = 1 + Math.floor(Math.abs(Math.sin(t * 20 + k * 1.3)) * 4); rect(bx + 4 + k * 4, by + 6 - hgt / 2, 2, hgt, R.BLUE, 3); } }); }
-    // "Booked" with a coin collect sparkle, twice (day and night)
-    for (const b of [K.books7, K.night7 + 0.1]) {
-      const bt = t - (b - ANT); if (bt < 0) continue; const pop = seg(bt, 0, 0.15, ease.back), y = 134 - Math.round(pop * 4) - (b > K.books7 + 0.5 ? 0 : 0);
-      if (b === K.books7 && t > K.night7 + 0.1 - ANT) continue;
-      uiBox(84, y, 62, 15, { r: R.HOOD }); text('Booked', 90, y + 4, { r: R.PAPER, l: 4, sh: [R.INK, 0] });
-      if (bt < 0.8) { const cu = clamp(bt / 0.7), cxp = lerp(114, 28, ease.io(cu)), cyp = lerp(y - 4, 52, ease.io(cu)) - Math.sin(cu * Math.PI) * 20; coin(cxp, cyp, t, 4); sparkle(cxp + 3, cyp - 3, (bt * 3) % 1); }
-      if (bt < 0.3) sparkleRing(115, y + 7, t, 18, 1, 6);
-    }
+    const nx = lerp(200, 112, ph), hp = ph < 1 ? -Math.abs(Math.sin(t * 12)) * 4 : 0;
+    const ring = t > K.andAI7 + 0.1 && t < K.ai7 - ANT;
+    const talk = t > K.ai7 - ANT && t < K.call7e + 0.2;
+    sprite(lay(1), () => phoneNPC(nx, 206, t, { hop: hp, ring, talk, booked: true, happy: t > K.call7e, wave: Math.floor(tq * 4) % 2 && t > K.receptionist7 && t < K.answers7 ? 1 : 0 }));
+    if (desk > 0) { const dy = 206 - Math.round(desk * 22); S.clip = [0, 0, W, 207]; box(94, dy, 38, 22, R.WOOD, 3, { top: 2 }); rect(94, dy + 6, 38, 1, R.WOOD, 1); withEm(() => { ell(124, dy - 2, 2, 1, R.YEL, 4); px(124, dy - 4, R.YEL, 3); }); S.clip = null; }
+    if (talk) { const bx = 62, by = 150; withEm(() => { box(bx, by, 26, 12, R.PAPER, 4); px(bx + 26, by + 9, R.PAPER, 4); px(bx + 27, by + 10, R.PAPER, 4); for (let k = 0; k < 5; k++) { const hgt = 1 + Math.floor(Math.abs(Math.sin(t * 20 + k * 1.3)) * 4); rect(bx + 4 + k * 4, by + 6 - hgt / 2, 2, hgt, R.BLUE, 3); } }); }
   }
   S.cx = 0; S.dis = 0;
   snowfall(t, 22, 14, 1, 81, 3, 4);
-  if (!forLock && t < K.busier7 - 0.05) dbox(D.you, t, 60);
+  if (forLock < 1) {
+    if (t < K.busier7 - 0.05) dbox(D.you, t, 60);
+    // the inventory: four empty slots open on "one system", each fills when its feature lands
+    const FT = featT(), fillT = FT.map((f) => f[1] + 0.32);
+    ui(() => {
+      for (let i = 0; i < 4; i++) {
+        const [cx, cy] = slotC(i), a = seg(t, K.one7 + i * 0.07 - ANT, K.one7 + i * 0.07 + 0.15, ease.back); if (a <= 0) continue;
+        const all = t > fillT[3] && t < fillT[3] + 0.5 && Math.floor(t * 10) % 2 === 0;
+        const hh = Math.max(4, Math.round(20 * a)); uiBox(cx - 12, cy - hh / 2, 24, hh, { flat: true, r: all ? R.YEL : R.BLUE });
+        if (a >= 1 && t > fillT[i]) { ICONS[i](cx, cy, t); if (t < fillT[i] + 0.35) sparkleRing(cx, cy, t, 12, 1, 5); }
+      }
+      if (t > fillT[3] && t < fillT[3] + 0.6) sparkleRing(80, 72, t, 60, 1, 8);
+      // the feature windows
+      featWin(t, FT[0][0], FT[0][1], WX, WY, WW, WH, 'website', () => webBody(t, FT[0][0]));
+      featWin(t, FT[1][0], FT[1][1], WX, WY, WW, WH, 'online booking', () => bookBody(t, FT[1][0]));
+      featWin(t, FT[2][0], FT[2][1], WX, WY, WW, WH, null, () => docBody(t));
+      featWin(t, FT[3][0], 1e9, 16, WY, 128, 42, 'AI receptionist', () => aiBody(t));
+      // each feature shrinks into its slot as the next word arrives
+      for (let i = 0; i < 4; i++) {
+        const u = clamp((t - (FT[i][1] + 0.02)) / 0.3); if (u <= 0 || u >= 1) continue;
+        const [sx, sy] = slotC(i), from = i === 3 ? [16 + 22 + 2 * 42, WY + 18] : [80, WY + 35], e = ease.io(u);
+        const x = lerp(from[0], sx, e), y = lerp(from[1], sy, e) - Math.sin(u * Math.PI) * 14;
+        ICONS[i](x, y, t); sparkle(x + 6, y - 5, (u * 2) % 1);
+        for (let k = 1; k < 5; k++) { const v = clamp(u - k * 0.05), ex = ease.io(v); px(lerp(from[0], sx, ex), lerp(from[1], sy, ex) - Math.sin(v * Math.PI) * 14, R.AMB, 4 - (k > 2 ? 1 : 0)); }
+      }
+    });
+  }
   const lamps = [{ x: 76, y: 175, r: 56, k: lit * 1.1 }, { x: 76, y: 128, r: 30, k: lit * 0.6 }];
   return { amb: lerp(0.15, -0.5, night) - forLock * 0.6, cool: lerp(0.05, 0.45, night), lights: lamps };
 }

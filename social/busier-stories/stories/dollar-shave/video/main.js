@@ -20,6 +20,6 @@ const tl = makeTL(T);
 const mode = q.get('mode') || 'film';
 const mod = await import(mode === 'sheet' ? './sheet.js' : './scene.js');
 const film = await mod.create(cv, W, H, q, tl);
-if (tl.missing.length) console.error('timeline words not found: ' + tl.missing.join(', '));
+if (tl.missing.length) throw new Error('timeline words not found: ' + tl.missing.join(', '));
 window.KF = { width: W, height: H, fps: 30, duration: T.duration, canvas: cv, render: (i, t) => film.render(i, t) };
 window.KF_READY = true;

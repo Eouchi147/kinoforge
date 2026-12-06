@@ -1,6 +1,7 @@
 # Status (updated 24 Nov 2026 10:25 UTC for a private test series; 17 Nov for the standing instruction; the sections below those are as of 23 Oct 2026, director paid mode)
 
 ## Busier educational shorts (Sam, 3 Dec; samples waiting on his pick)
+- 6 Dec (later): Sam picked narrators A, D and F (all free) and asked for six months of videos whose endings explain Busier's features for the trade in the story. 22 stories voiced and timed from the audio (`voices.json`, `lib/align.py`); batch 2 (eight) built, batch 1 (six) re-ended, all 14 rendering on GitHub; batch 3 (eight scripts, voiced) and a reusable scene engine with three After hours samples are next. Nothing posted.
 - 6 Dec: Sam finds the Kokoro narrator too AI. Voice audition lane built (`busier-voices.yml`, `lib/audition.py`); six free takes of the Domino's story are with him to judge by ear; paid takes (cap US$1) wait for his go. Once he picks, the voice step is adapted and all six are re-rendered.
 - 5 Dec evening: Sam keeps all six formats; batch 1 re-ended on the live site line and rendered on GitHub (`busier-stories.yml`, release `busier-stories`); batch 2 (eight scripts) waits on his yes.
 - 5 Dec: batch 1 of six stories built, each in its own format (Vox collage, motion graphics, kinetic type, pixel game, 1930s cartoon, cut paper), each ending with a push to book Busier (`social/busier-stories/stories/`, `BRIEF.md`). Waiting on Sam's verdict; nothing posted.

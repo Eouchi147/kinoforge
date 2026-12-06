@@ -17,12 +17,18 @@ The words are the film. One Canvas 2D page (`index.html` + `main.js`), no three.
   struck through on "cut", "almost", "everything." and falls away; PHOTOS swaps into italic "Photos," with
   "comments, likes." in empty space, "THAT'S IT." lands hard; October sixth, 2010 stacked, push in to a small
   bracketed "iPhone only."; rolling odometers 10,000 then 1,000,000; the lesson with ONE huge and FRIENDS echoing out;
-  "Your one thing is the work." alone, then the header, "ONE SYSTEM" big in the middle that rises to head the page,
-  "that gets you FOUND," with a search panel where the shop climbs from third result to first and a pin drops on it,
-  "ANSWERS every customer" with the phone ringing and answering each incoming message, "and BOOKS the job," with the
-  Booked stamp on the phone, "DAY and NIGHT."; everything clears and the lockup builds
+  "Your one thing is the work." alone, then "Let Busier handle the rest." holding the middle, "ONE SYSTEM" big
+  that rises to head the page, then (6 Dec ending) one card per feature the narration names, cutting carousel style just
+  before each verb, the feature words big under each card: "builds your WEBSITE," (a browser frame draws on and the page
+  builds block by block, a shine passes on "website"), "sets up your GOOGLE PROFILE," (a card headed with the plain words
+  "Google profile", a pin drops on a map strip, shop row and hours, phone and address rows fill in, a tick draws on;
+  no stars, no numbers), "answers your CALLS and CHATS," (a phone rings and wiggles, is answered on "calls" and shows a
+  live voice waveform, then shifts left as a speech-bubble chat panel slides in on "chats": question, typing dots,
+  reply, a second exchange), "and BOOKS the JOB," (a month grid, a day and a time slot fill amber on "books", the
+  Booked stamp lands on "job"), "DAY and NIGHT." takes the header; everything clears and the lockup builds
   (ring draws from the node point, node lands on `busier.ca`, wordmark letters set, then the two lines), ring sheen and
-  node pulse keep it alive to the last frame.
+  node pulse keep it alive to the last frame (about 4.6 s hold).
+- Word lookups throw (and log `word not found in timeline`) when a word is missing: no fallback times.
 - Deterministic: only seeded noise (`rng`, `noise1`), no clock.
 
 ## Re-render (from the repo root)
@@ -30,15 +36,19 @@ The words are the film. One Canvas 2D page (`index.html` + `main.js`), no three.
 node harness/render.cjs social/busier-stories/stories/instagram/video --w 1080 --h 1920 --fps 30 --jpg --out <scratch> --mp4
 cd social/busier-stories && python3 lib/finish.py <scratch>/video.mp4 stories/instagram <scratch>/instagram.mp4 --hi FFB03A --no-captions
 ```
-Stills: `node social/busier-stories/stories/instagram/video/stills.cjs --times 0,19.4,44 --w 540 --h 960 --out DIR --sheet 3`
+Stills: `node social/busier-stories/stories/instagram/video/stills.cjs --times 0,19.4,37.1,41.8,45 --w 540 --h 960 --out DIR --sheet 3`
 
 ## Speed
-About 0.06 to 0.08 s per frame at 1080x1920 (harness figure); a full render took 3.4 to 6.5 min wall clock on the
-shared 4 cores, including the encode.
+Measured 6 Dec 2026 with stills.cjs at 1080x1920 on frames 1125, 1235, 1305 (website card, calendar, lockup): about
+0.11 s per frame including the JPEG encode (busy shared cores). Earlier harness figure 0.06 to 0.08 s per frame; a full
+render took 3.4 to 6.5 min wall clock on the shared 4 cores, including the encode.
 
 ## Weak spots
-- Re-voiced 5 Dec 2026 to the new Busier wording (no website or AI wording on screen); the new last beat has been
-  checked on stills only, not in a full render.
+- Re-voiced again 6 Dec 2026 (47.8 s); the feature ending is checked on stills, a 1.5 s contact sheet and one 3 s
+  motion range only, not in a full render.
+- The narration is fast: the website and Google profile cards are each fully on screen for about 1 s, the chat panel
+  for about 0.6 s before the calendar arrives.
+- For one or two frames at "day" the incoming DAY overlaps the outgoing ONE SYSTEM header.
 - Odometers mid-roll show partial digits (by design of a rolling counter, but busy for a few frames); the intermediate
   values are not figures the narration says.
 - The Burbn jumble is deliberately crowded; at 8 to 10 s PHOTOS and the money words overlap more than a strict reader

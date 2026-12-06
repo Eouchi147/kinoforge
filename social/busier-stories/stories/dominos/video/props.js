@@ -688,3 +688,56 @@ export function mapPin(seed = 481) {
     },
   });
 }
+
+// ------------------------------------------------------------------ the Busier system (restaurant): menu page, pickup order
+export function systemSheet() { // the clean sheet the three features are pasted on
+  return sheet({ w: 800, h: 1000, tile: 'white', seed: 521, torn: 'trbl', amp: 6, blur: 7, draw: (x) => {
+    x.strokeStyle = 'rgba(70,110,170,0.16)'; x.lineWidth = 1.5;
+    for (let y = -440; y < 500; y += 36) { x.beginPath(); x.moveTo(-400, y); x.lineTo(400, y); x.stroke(); }
+    x.strokeStyle = 'rgba(242,71,29,0.28)'; x.beginPath(); x.moveTo(-330, -500); x.lineTo(-330, 500); x.stroke();
+  } });
+}
+function miniPizza(x, cx, cy, r, seed) {
+  x.fillStyle = tilePattern(x, 'kraft', seed); x.beginPath(); x.arc(cx, cy, r, 0, TAU); x.fill();
+  x.fillStyle = tilePattern(x, 'cheese', seed + 1); x.beginPath(); x.arc(cx, cy, r * 0.8, 0, TAU); x.fill();
+  x.fillStyle = tilePattern(x, 'hot', seed + 2);
+  for (let k = 0; k < 5; k++) { const a = k / 5 * TAU + seed; x.beginPath(); x.arc(cx + Math.cos(a) * r * 0.45, cy + Math.sin(a) * r * 0.45, r * 0.16, 0, TAU); x.fill(); }
+}
+// a web page with the restaurant's menu: browser bar, the word "menu", dish rows as grey print (no prices, no names)
+export function menuCard() {
+  return sheet({ w: 430, h: 340, tile: 'white', seed: 531, torn: '', blur: 5, draw: (x) => {
+    x.fillStyle = '#24211e'; x.fillRect(-215, -170, 430, 30);
+    x.fillStyle = C.white; for (let k = 0; k < 3; k++) { x.beginPath(); x.arc(-192 + k * 20, -155, 5.5, 0, TAU); x.fill(); }
+    x.fillStyle = 'rgba(255,255,255,0.2)'; x.beginPath(); x.roundRect(-120, -162, 230, 16, 8); x.fill();
+    printText(x, 'menu', -190, -88, 'italic 900 58px KPlay', C.ink, { align: 'left' });
+    x.fillStyle = C.hot; x.fillRect(-190, -76, 120, 5);
+    for (let k = 0; k < 4; k++) {
+      const y = -40 + k * 52;
+      miniPizza(x, -168, y + 4, 19, 535 + k * 3);
+      textBars(x, -136, y - 6, 170 + (k % 2) * 40, 1, { th: 9, lh: 14, seed: 540 + k, col: 'rgba(29,26,23,0.75)', ragged: false });
+      textBars(x, -136, y + 10, 210, 1, { th: 5, lh: 10, seed: 550 + k, col: 'rgba(40,34,28,0.38)', ragged: false });
+      x.strokeStyle = 'rgba(29,26,23,0.5)'; x.lineWidth = 2.5; x.beginPath(); x.arc(178, y + 4, 13, 0, TAU); x.stroke();
+      x.beginPath(); x.moveTo(171, y + 4); x.lineTo(185, y + 4); x.moveTo(178, y - 3); x.lineTo(178, y + 11); x.stroke();
+    }
+  } });
+}
+// a pickup order ticket: "pickup" header, a small clock (ahead), item lines as grey print, zigzag tear at the bottom
+export function orderSlip() {
+  return piece({ w: 230, h: 300, pad: 22, blur: 4, paint: (x) => {
+    const p = new Path2D(); p.moveTo(-115, -150); p.lineTo(115, -150); p.lineTo(115, 136);
+    for (let k = 0; k < 10; k++) p.lineTo(115 - (k + 0.5) * 23, k % 2 ? 136 : 150);
+    p.lineTo(-115, 136); p.closePath();
+    x.fillStyle = tilePattern(x, 'white', 561); x.fill(p);
+    x.fillStyle = C.ink; x.fillRect(-115, -150, 230, 64);
+    printText(x, 'pickup', -14, -112, '600 44px KOswald', C.white, { base: 'middle' });
+    x.strokeStyle = C.white; x.lineWidth = 4; x.beginPath(); x.arc(76, -118, 17, 0, TAU); x.stroke();
+    x.beginPath(); x.moveTo(76, -118); x.lineTo(76, -129); x.moveTo(76, -118); x.lineTo(85, -113); x.stroke();
+    for (let k = 0; k < 3; k++) {
+      const y = -56 + k * 44;
+      x.strokeStyle = 'rgba(29,26,23,0.6)'; x.lineWidth = 2.5; x.strokeRect(-92, y - 12, 22, 22);
+      textBars(x, -56, y - 8, 120 + (k % 2) * 26, 1, { th: 8, lh: 12, seed: 570 + k, col: 'rgba(29,26,23,0.7)', ragged: false });
+    }
+    x.setLineDash([6, 6]); x.strokeStyle = 'rgba(29,26,23,0.45)'; x.lineWidth = 2; x.beginPath(); x.moveTo(-96, 80); x.lineTo(96, 80); x.stroke(); x.setLineDash([]);
+    miniPizza(x, 0, 112, 16, 581);
+  } });
+}

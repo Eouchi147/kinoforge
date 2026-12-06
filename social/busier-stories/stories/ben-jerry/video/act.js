@@ -28,10 +28,12 @@
 //  B5 door      the lesson. Ben, alone, looks at the booklet, shrugs ("expert"), tosses it ("start."), opens the door
 //               ("opening the door"): warm light floods out.
 //  B6 shop      Ben wedges the door open ("keep it open."); the door set folds down and a present-day cafe pops up
-//               ("Busier"), its plinth on "system"; a paper street map slides in and a pin drops on the cafe ("found"),
-//               a paper phone folds up, rings and is answered ("answers every customer"), a "Booked" tag swings in
-//               ("books the job"); the sun and moon swap on their wheel ("day and
-//               night") and a second "Booked" lands; the Busier card drops on strings ("busier.ca") and holds.
+//               ("Busier"), its plinth on "system"; the sun and moon wheel turns to night and the Open sign lights ("never
+//               closes"); a paper phone folds up on the cafe's own website, "Order ahead" is tapped ("ahead") and the order
+//               slip flies into the cafe ("website"); a question bubble drops ("chat"), the answer types and fills
+//               ("answers their questions"); the phone rings ("AI"), the card "AI receptionist" swings in, the call is
+//               picked up ("picks up"); the wheel turns to day and back to night ("day and night"); the Busier card drops
+//               on strings ("busier.ca") and holds. The camera visits each helper in turn (C.Sh.cam).
 // Puppets and props are sampled on twos; camera, light and transitions on ones.
 import * as THREE from 'three';
 import { clamp, lerp, smooth, noise1, rng, put, piece, rect } from './paper.js';
@@ -90,7 +92,9 @@ export function buildAct(TL, { FPS }) {
   const pairs = [pair(0), pair(1)];
   const cast = (pr, set, vis = true, cont = null) => { const parent = cont ? cont : set ? set.w.mid.inner : null; for (const g of [pr.gB, pr.gJ]) { if (parent && g.parent !== parent) parent.add(g); g.visible = vis && !!parent; } };
 
-  const ctx = { W, S, E, B, BE, DUR, FPS, SETS, TH, pairs, cast, EASE, tr, ramp, blink, settle, standPose, rel, xf, foldFlap, placeHang, put };
+  // blink times as fractions of a beat's span (no typed-in seconds)
+  const blinkAt = (k, ...fr) => fr.map((f) => B(k) + f * (BE(k) - B(k)));
+  const ctx = { W, S, E, B, BE, DUR, blinkAt, FPS, SETS, TH, pairs, cast, EASE, tr, ramp, blink, settle, standPose, rel, xf, foldFlap, placeHang, put };
   const C = { K: chorKitchen(ctx), P: chorPorch(ctx), St: chorStreet(ctx), Mo: chorMoney(ctx), Gs: chorStation(ctx), Dr: chorDoor(ctx), Sh: chorShop(ctx) };
   const tBusier = S('Busier', 6);
 
@@ -143,14 +147,15 @@ export function buildAct(TL, { FPS }) {
   }
 
   // ---- camera (on ones): centre in stage px on the puppet plane, zoom, focus depth
-  const camK = (t) => { const u = ramp(t, 0.45, B(1) - 0.3, 'io'); return { x: lerp(520, 575, u), y: lerp(1124, 1062, u), zoom: lerp(1.5, 1.1, u), focus: 0 }; };
+  const camK = (t) => { const u = ramp(t, B(0) + 0.2, B(1) - 0.3, 'io'); return { x: lerp(520, 575, u), y: lerp(1124, 1062, u), zoom: lerp(1.5, 1.1, u), focus: 0 }; };
   const beatOf = (t) => { let k = 0; for (let j = 0; j < NB; j++) if (t >= B(j)) k = j; return k; };
+  const camShop = tr(C.Sh.cam.map(([tt, v]) => [tt, v, 'io']));
   function camStd(t) {
     const k = beatOf(t), end = k + 1 < NB ? B(k + 1) : DUR + 10;
     const push = ramp(t, B(k), end - 0.45) * (1 - ramp(t, end - 0.45, end - 0.02));
     let c = { x: 575, y: 1062, zoom: 1.1 + 0.035 * push, focus: 0 };
     if (k === 5) c = { x: lerp(575, 600, push), y: lerp(1062, 1050, push), zoom: 1.1 + 0.08 * push, focus: 0 };
-    if (k === 6) { const lu = ramp(t, S('busierca', 6) - 0.1, S('busierca', 6) + 1.6, 'io'); c = { x: lerp(575, 560, lu), y: lerp(1062, 1000, lu), zoom: lerp(1.1, 1.17, lu), focus: 0 }; }
+    if (k === 6) { const v = camShop(t); c = { x: v[0], y: v[1], zoom: v[2], focus: 0 }; }
     return c;
   }
   function camera(i) {

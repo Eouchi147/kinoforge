@@ -35,8 +35,12 @@ function buildKeys(tl) {
     they: s('they', 4), never: s('never', 4), took: s('took', 4), outside: s('outside', 4), investment: s('investment', 4),
     in5: s('in', 5), y2021: s('2021', 5), intuit: s('intuit', 5), agreed: s('agreed', 5), buy: s('buy', 5), mailchimp: s('mailchimp', 5), twelve5: s('twelve', 5), billion5: s('billion', 5), dollars5: s('dollars', 5),
     the6: s('the', 6), lesson: s('lesson', 6), customers6: s('customers', 6), keep: s('keep', 6),
-    often: s('often', 7), simplest: s('simplest', 7), can: s('can', 7), I7: s('i', 7), book: s('book', 7), busier: s('busier', 7), one7: s('one', 7, 1), system: s('system', 7),
-    gets: s('gets', 7), found: s('found', 7), answers: s('answers', 7), every7: s('every', 7), customer: s('customer', 7), books: s('books', 7), job: s('job', 7), day7: s('day', 7), night: s('night', 7), url: s('busierca', 7),
+    often: s('often', 7), simplest: s('simplest', 7), can: s('can', 7), I7: s('i', 7), book: s('book', 7),
+    for7: s('for', 7), salon: s('salon', 7), barber: s('barber', 7), shop7: s('shop', 7), busier: s('busier', 7), one7: s('one', 7, 1), system: s('system', 7),
+    online: s('online', 7), booking1: s('booking', 7, 0), real: s('real', 7), open: s('open', 7), times: s('times', 7),
+    chat: s('chat', 7), answers: s('answers', 7), day7: s('day', 7), night: s('night', 7),
+    every7: s('every', 7), booking2: s('booking', 7, 1), sent: s('sent', 7), straight: s('straight', 7), to7: s('to', 7), phone7: s('phone', 7),
+    url: s('busierca', 7),
   });
   for (const [name, v] of Object.entries(k)) if (typeof v === 'number' && !Number.isFinite(v)) throw new Error(`bad key ${name}`);
   const b6 = tl.words.filter((w) => w.beat === 6);
@@ -744,8 +748,9 @@ function sceneDeal(t) {
 const LFIG = [205, 342, 480, 618, 755];
 function sceneLesson(t) {
   const tS = K.the6 - 0.16;
-  if (t < tS || t > K.b[7] + 0.4) return;
-  const tO = Math.min(K.b[7], K.often) - 0.32;
+  if (t < tS || t > K.often + 0.8) return;
+  // the line holds until the turn: it leaves as "Often" is spoken, and the questions merge into the next beat's bubble
+  const tO = K.often - 0.06;
   const lp = E.out(P(t, K.the6 - 0.04, 0.4)), lo = E.in(P(t, tO, 0.25));
   if (lp > 0) {
     c.save(); c.globalAlpha *= 1 - lo; c.translate(0, lo * 60);
@@ -832,33 +837,57 @@ function unitFrame(t, gone) { // "one system": shop, phone and bookings lock int
     if (lt > 0 && lt < 0.5) ring(468, 880, 20 + lt * 140, C.blue, 5 * (1 - lt / 0.5), 1 - lt / 0.5);
   }
 }
-function bigPin(t, gone) { // the shop gets found: a pin drops onto it
-  const tl = K.found - 0.02, lt = t - tl;
-  if (lt < -0.3 || gone >= 1) return;
-  const y = lt < 0 ? -420 * Math.pow(-lt / 0.3, 2) : 0, sq = 1 - 0.2 * dsin(lt, 20, 8);
-  c.save(); c.translate(0, gone * 700); c.globalAlpha *= Math.pow(1 - gone, 2) * clamp((lt + 0.3) * 6);
-  if (lt > 0 && lt < 0.6) { c.save(); c.globalAlpha *= 1 - lt / 0.6; c.strokeStyle = C.coral; c.lineWidth = 5; c.beginPath(); c.ellipse(290, 662, 20 + lt * 130, 6 + lt * 30, 0, 0, Math.PI * 2); c.stroke(); c.restore(); }
-  c.translate(290, 662 + y); c.scale(1 / sq, sq); shadow(true, 0.5, rgba(C.navy, 0.3)); pin(0, 0, 0.82); shadow(false);
+function scissors(x, y, s, col) { // the salon's sign: a pair of scissors, drawn
+  c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 5; c.lineCap = 'round';
+  for (const d of [-1, 1]) {
+    c.save(); c.rotate(d * 0.32);
+    c.beginPath(); c.moveTo(0, 0); c.lineTo(42, 0); c.stroke();
+    c.beginPath(); c.arc(-14, 0, 9, 0, Math.PI * 2); c.stroke(); c.restore();
+  }
+  disc(4, 0, 4, col); c.restore();
+}
+function barberPole(x, base, s, t) { // the barber shop: a turning pole by the door
+  c.save(); c.translate(x, base); c.scale(s, s);
+  rr(-15, -150, 30, 132, 6); c.fillStyle = C.paper; c.fill();
+  c.save(); rr(-15, -150, 30, 132, 6); c.clip();
+  const off = (t * 40) % 36;
+  c.fillStyle = C.coral;
+  for (let k = -2; k < 7; k++) { const y = -150 + k * 36 + off; c.beginPath(); c.moveTo(-15, y); c.lineTo(15, y - 22); c.lineTo(15, y - 10); c.lineTo(-15, y + 12); c.fill(); }
+  c.fillStyle = C.blue;
+  for (let k = -2; k < 7; k++) { const y = -132 + k * 36 + off; c.beginPath(); c.moveTo(-15, y); c.lineTo(15, y - 22); c.lineTo(15, y - 16); c.lineTo(-15, y + 6); c.fill(); }
+  c.fillStyle = 'rgba(255,255,255,0.35)'; c.fillRect(-9, -150, 5, 132);
+  c.restore();
+  rr(-20, -166, 40, 18, 9); c.fillStyle = C.navy; c.fill(); disc(0, -170, 9, C.navy);
+  rr(-20, -22, 40, 22, 8); c.fillStyle = C.navy; c.fill();
   c.restore();
 }
 function shop(t, night, gone) {
-  const g0 = K.one7 - 0.12;
+  const g0 = K.salon - 0.12;
   const fp = E.outBack(P(t, g0, 0.4)), ap = E.outBack(P(t, g0 + 0.16, 0.36));
   if (t < g0 || fp <= 0) return;
   const X = 135, Wd = 310, base = 1080, Hf = 330;
   c.save(); c.translate(-46 * (1 - spring(t - (K.system - 0.04), 2.6, 0.5)), gone * 700); c.globalAlpha *= 1 - gone;
   c.save(); c.translate(X + Wd / 2, base); c.scale(1, fp); c.translate(-(X + Wd / 2), -base);
   shadow(true, 1, rgba(C.navy, 0.28)); rr(X, base - Hf, Wd, Hf, [16, 16, 6, 6]); c.fillStyle = C.navy3; c.fill(); shadow(false);
-  rr(X + 40, base - Hf - 42, Wd - 80, 52, 10); c.fillStyle = C.navy; c.fill();
-  rr(X + 70, base - Hf - 22, Wd - 140, 12, 6); c.fillStyle = rgba(C.mint, 0.9); c.fill();
+  rr(X + 40, base - Hf - 46, Wd - 80, 60, 12); c.fillStyle = C.navy; c.fill();
+  // "salon": scissors open and close on the sign
+  const sc = spring(t - (K.salon + 0.04), 2.8, 0.45);
+  if (sc > 0.01) {
+    c.save(); c.translate(X + Wd / 2 - 8, base - Hf - 16); c.rotate(0.12 * Math.sin(t * 5) * Math.exp(-Math.max(0, t - K.salon - 0.6))); scissors(0, 0, 0.95 * sc, C.mint); c.restore();
+  }
   // window and door, lit at night
   const glow = mix(C.paper, '#ffcf7a', night);
   c.save(); if (night > 0.05) { c.shadowColor = rgba('#ffb84d', 0.8 * night); c.shadowBlur = 40 * night * (window.__SC || 1); }
   rr(X + 26, base - 180, 150, 150, 10); c.fillStyle = glow; c.fill();
   rr(X + 200, base - 196, 84, 196, [10, 10, 0, 0]); c.fillStyle = mix(C.coral, '#ffb067', night * 0.6); c.fill();
   c.restore();
-  c.fillStyle = rgba(C.navy, 0.6); c.fillRect(X + 99, base - 180, 4, 150); c.fillRect(X + 26, base - 107, 150, 4);
-  c.save(); c.globalAlpha *= 0.35 * (1 - night); c.fillStyle = C.mint; c.beginPath(); c.moveTo(X + 40, base - 40); c.lineTo(X + 100, base - 170); c.lineTo(X + 124, base - 170); c.lineTo(X + 64, base - 40); c.fill(); c.restore();
+  // a salon chair and mirror seen through the window
+  c.save(); rr(X + 26, base - 180, 150, 150, 10); c.clip();
+  c.globalAlpha *= 0.85; rr(X + 52, base - 168, 52, 66, 26); c.strokeStyle = rgba(C.navy, 0.45); c.lineWidth = 5; c.stroke();
+  rr(X + 104, base - 96, 46, 36, 10); c.fillStyle = C.navy; c.fill(); rr(X + 112, base - 128, 30, 40, 8); c.fill();
+  c.fillRect(X + 124, base - 60, 6, 26); c.restore();
+  c.fillStyle = rgba(C.navy, 0.6); c.fillRect(X + 26, base - 107, 30, 4);
+  c.save(); c.globalAlpha *= 0.3 * (1 - night); c.fillStyle = C.paper; c.beginPath(); c.moveTo(X + 40, base - 40); c.lineTo(X + 100, base - 170); c.lineTo(X + 118, base - 170); c.lineTo(X + 58, base - 40); c.fill(); c.restore();
   disc(X + 268, base - 96, 6, C.cream);
   c.restore();
   if (ap > 0) {
@@ -870,87 +899,160 @@ function shop(t, night, gone) {
     for (let k = 0; k < 8; k++) { c.beginPath(); c.arc(X - 14 + (k + 0.5) * ((Wd + 28) / 8), ay + ah, (Wd + 28) / 16, 0, Math.PI); c.fillStyle = k % 2 ? C.cream : C.coral; c.fill(); }
     c.restore();
   }
-  // a potted plant by the door
-  const pl = spring(t - (g0 + 0.4), 2.6, 0.5);
-  if (pl > 0.01) {
-    c.save(); c.translate(X + Wd + 4, base); c.scale(pl, pl);
-    c.fillStyle = C.mint; for (const a of [-0.5, 0, 0.5]) { c.save(); c.rotate(a + Math.sin(t * 2 + a) * 0.05); c.beginPath(); c.ellipse(0, -66, 12, 30, 0, 0, Math.PI * 2); c.fill(); c.restore(); }
-    rr(-22, -44, 44, 44, [4, 4, 12, 12]); c.fillStyle = C.coral; c.fill(); c.restore();
+  // "barber shop": the pole springs up by the door and turns
+  const pl = spring(t - (K.barber - 0.06), 2.6, 0.5);
+  if (pl > 0.01) barberPole(X + Wd + 22, base, pl, t);
+  c.restore();
+}
+// the owner's phone ("your phone"): bookings land on it
+const OP = { x: 290, y: 548, w: 156, h: 250 };
+const SLOT = (k) => ({ x: PH.x - PH.w / 2 + 16 + 14 + (k % 3) * 88, y: PH.y - PH.h / 2 + 16 + 152 + Math.floor(k / 3) * 64 });
+const FLIGHTS = () => [
+  { slot: 2, t0: K.sent - 0.06, t1: K.straight + 0.02 },
+  { slot: 5, t0: K.straight - 0.04, t1: K.phone7 - 0.04 },
+];
+function bookedChip(cx, cy, w, h, px, s, tick) {
+  c.save(); c.translate(cx, cy); c.scale(s, s);
+  rr(-w / 2, -h / 2, w, h, 12); c.fillStyle = C.blue; c.fill();
+  txt('Booked', tick ? -8 : 0, px * 0.36, px, { col: C.paper });
+  if (tick) {
+    disc(w / 2 - 20, 0, 13, C.blue2);
+    c.strokeStyle = C.navy; c.lineWidth = 3.5; c.lineCap = 'round'; c.lineJoin = 'round';
+    c.beginPath(); c.moveTo(w / 2 - 25, 0); c.lineTo(w / 2 - 21, 4); c.lineTo(w / 2 - 14, -4); c.stroke();
   }
   c.restore();
 }
-function phoneScreen(t, sx, sy, night, a, chat) {
+function ownerPhone(t, night, gone) {
+  const up = spring(t - (K.every7 - 0.12), 2.4, 0.5);
+  if (up <= 0.01 || gone >= 1) return;
+  const buzz = dsin(t - (K.phone7 - 0.03), 60, 7) * 7;
+  const { x, w, h } = OP, y = OP.y + (1 - up) * 260 + gone * 700;
+  c.save(); c.globalAlpha *= clamp(up * 2) * Math.pow(1 - gone, 2);
+  c.translate(x + buzz, y); c.rotate(-0.05 + buzz * 0.004);
+  shadow(true, 1, rgba(C.navy, 0.35 + night * 0.3)); rr(-w / 2, -h / 2, w, h, 30); c.fillStyle = C.navy; c.fill(); shadow(false);
+  c.save(); if (night > 0) { c.shadowColor = rgba(C.blue, 0.5 * night); c.shadowBlur = 40 * night * (window.__SC || 1); }
+  rr(-w / 2 + 10, -h / 2 + 10, w - 20, h - 20, 22); c.fillStyle = C.paper; c.fill(); c.restore();
+  rr(-26, -h / 2 + 18, 52, 12, 6); c.fillStyle = C.navy; c.fill();
+  // an empty day on the owner's lock screen: a clock bar and two quiet lines
+  rr(-46, -h / 2 + 48, 92, 14, 7); c.fillStyle = rgba(C.navy, 0.5); c.fill();
+  rr(-30, -h / 2 + 70, 60, 8, 4); c.fillStyle = rgba(C.navy, 0.2); c.fill();
+  FLIGHTS().forEach((f, k) => {
+    if (t < f.t1) return;
+    const s = spring(t - f.t1, 3, 0.45);
+    bookedChip(0, -h / 2 + 118 + k * 62, w - 28, 52, 20, 0.9 + 0.1 * s, t > f.t1 + 0.12);
+  });
+  c.restore();
+  // the buzz on "phone"
+  const lt = t - (K.phone7 - 0.03);
+  if (lt > 0 && lt < 0.8) {
+    const p = lt / 0.8;
+    c.save(); c.globalAlpha *= (1 - p) * (1 - gone); c.strokeStyle = C.blue; c.lineWidth = 5 * (1 - p);
+    rr(x - w / 2 - p * 50, y - h / 2 - p * 50, w + p * 100, h + p * 100, 30 + p * 50); c.stroke(); c.restore();
+  }
+}
+function flights(t, gone) { // each booking flies from the booking page to the owner's phone
+  if (gone > 0) return;
+  FLIGHTS().forEach((f, k) => {
+    if (t < f.t0 || t > f.t1 + 0.02) return;
+    const sl = SLOT(f.slot), x0 = sl.x + 40, y0 = sl.y + 27, x1 = OP.x, y1 = OP.y - OP.h / 2 + 118 + k * 62;
+    mblur(t, 5, 0.05, (tt) => {
+      const p = E.inOut(P(tt, f.t0, f.t1 - f.t0)); if (p <= 0) return;
+      const bx = lerp(x0, x1, p), by = quad(y0, Math.min(y0, y1) - 170, y1, p);
+      shadow(true, 0.6, rgba(C.navy, 0.3)); bookedChip(bx, by, lerp(80, OP.w - 28, p), lerp(54, 52, p), lerp(18, 20, p), 1 + 0.15 * Math.sin(p * Math.PI), false); shadow(false);
+    });
+  });
+}
+// the feature named on screen in the narration's own words
+function featureLabel(t, night, gone) {
+  const L = [['online booking', K.online - 0.06, K.chat - 0.2], ['a chat that answers', K.chat - 0.06, K.every7 - 0.2], ['straight to your phone', K.every7 - 0.08, K.url - 0.4]];
+  for (const [s, a, b] of L) {
+    const i = E.outBack(P(t, a, 0.34)), o = E.in(P(t, b, 0.14));
+    if (i <= 0 || o >= 1) continue;
+    let px = 46; while (tw(s, px, 600) > 600) px -= 2;
+    const w = tw(s, px, 600), y = 330;
+    c.save(); c.globalAlpha *= (1 - o) * (1 - gone); c.translate(0, -o * 40);
+    rr(480 - w / 2 - 54, y - px * 0.95, (w + 84) * E.out(P(t, a, 0.3)), px * 1.5, px * 0.75); c.fillStyle = C.navy; c.fill(); c.strokeStyle = rgba(C.blue, 0.7); c.lineWidth = 2.5; c.stroke(); c.clip(); // the words never leave the growing pill
+    disc(480 - w / 2 - 26, y - px * 0.22, 10 * i, C.blue2);
+    maskWord(s, 480 - w / 2 + 2, y + px * 0.12, px, i, { align: 'left', w: 600, col: C.cream });
+    c.restore();
+  }
+}
+function phoneScreen(t, sx, sy, night, a) {
   c.save(); c.globalAlpha *= a;
   const pop = (t0) => spring(t - t0, 2.8, 0.5);
   rr(sx + 104, sy + 14, 80, 18, 9); c.fillStyle = C.navy; c.fill();
-  // "gets you found": a search, and the shop's result rises to the top with a pin
-  const sb = pop(K.gets - 0.08);
-  if (sb > 0.01) {
-    c.save(); c.globalAlpha *= clamp(sb * 2);
-    rr(sx + 14, sy + 44, 260 * sb, 40, 20); c.fillStyle = C.cream2; c.fill();
-    ring(sx + 37, sy + 62, 8, C.navy, 3);
-    c.strokeStyle = C.navy; c.lineWidth = 3; c.lineCap = 'round'; c.beginPath(); c.moveTo(sx + 43, sy + 68); c.lineTo(sx + 49, sy + 74); c.stroke();
-    rr(sx + 60, sy + 60, 130 * E.out(P(t, K.gets, 0.4)), 7, 3.5); c.fillStyle = rgba(C.navy, 0.35); c.fill();
+  // "online booking": the booking page builds
+  const hb = pop(K.online - 0.06);
+  if (hb > 0.01) {
+    c.save(); c.globalAlpha *= clamp(hb * 2);
+    rr(sx + 14, sy + 44, 260 * hb, 44, 14); c.fillStyle = C.navy; c.fill();
+    disc(sx + 36, sy + 66, 7, C.blue2);
+    txt('online booking', sx + 52, sy + 73, 19, { fam: 'Mono', w: 600, col: C.cream, align: 'left', a: clamp((hb - 0.4) * 3) });
     c.restore();
   }
-  const rise = E.inOut(P(t, K.found - 0.12, 0.45));
-  const rowY = (j) => sy + 96 + j * 52;
-  [[0, 1], [1, 2], [2, 0]].forEach(([j0, j1], k) => {
-    const pr = pop(K.gets + 0.08 + k * 0.06);
-    if (pr <= 0.01) return;
-    const y = lerp(rowY(j0), rowY(j1), rise), isShop = k === 2;
-    c.save(); c.globalAlpha *= clamp(pr * 2); c.translate((1 - pr) * 40, 0);
-    rr(sx + 14, y, 260, 44, 12); c.fillStyle = isShop ? mix(C.cream2, '#d6e5fd', rise) : rgba(C.navy, 0.06); c.fill();
-    if (isShop && rise > 0) { rr(sx + 14, y, 6, 44, [12, 0, 0, 12]); c.fillStyle = rgba(C.blue, rise); c.fill(); }
-    if (isShop) {
-      c.fillStyle = C.navy3; c.fillRect(sx + 28, y + 18, 30, 18);
-      for (let q = 0; q < 4; q++) { c.fillStyle = q % 2 ? C.cream : C.coral; c.fillRect(sx + 25 + q * 9, y + 10, 9, 10); }
-    } else { rr(sx + 26, y + 10, 34, 24, 6); c.fillStyle = rgba(C.navy, 0.14); c.fill(); }
-    rr(sx + 72, y + 13, isShop ? 120 : 140, 7, 3.5); c.fillStyle = rgba(C.navy, isShop ? 0.55 : 0.22); c.fill();
-    rr(sx + 72, y + 26, isShop ? 80 : 96, 6, 3); c.fillStyle = rgba(C.navy, 0.18); c.fill();
-    if (isShop) { const pp = spring(t - (K.found + 0.12), 3, 0.42); if (pp > 0.01) pin(sx + 250, y + 30, 0.36 * pp); }
+  // days, and the day picked
+  for (let k = 0; k < 6; k++) {
+    const p = pop(K.booking1 - 0.02 + k * 0.035); if (p <= 0.01) continue;
+    const x = sx + 38 + k * 42.5, y = sy + 120, pick = k === 2 ? E.out(P(t, K.real - 0.04, 0.25)) : 0;
+    disc(x, y, 15 * p, mix(mix(C.paper, C.navy, 0.1), C.blue, pick));
+    disc(x, y + 1, 4 * p, pick > 0.5 ? C.paper : mix(C.paper, C.navy, 0.4));
+  }
+  // time slots: on "real" the taken ones grey out, on "open" the open ones light up
+  for (let k = 0; k < 6; k++) {
+    const p = pop(K.booking1 + 0.1 + k * 0.04); if (p <= 0.01) continue;
+    const { x, y } = SLOT(k), taken = k === 0 || k === 4;
+    const gr = taken ? E.out(P(t, K.real, 0.3)) : 0, op = taken ? 0 : E.outBack(P(t, K.open - 0.04 + (k % 3) * 0.05, 0.3));
+    c.save(); c.translate(x + 40, y + 27); c.scale(p, p);
+    rr(-40, -27, 80, 54, 12); c.fillStyle = taken ? mix(C.paper, C.navy, lerp(0.08, 0.15, gr)) : mix(mix(C.paper, C.navy, 0.08), '#dbe8fd', op); c.fill();
+    if (op > 0) { c.lineWidth = 3.5 * op; c.strokeStyle = C.blue; c.stroke(); }
+    rr(-22, -4, 44, 8, 4); c.fillStyle = taken ? rgba(C.navy, lerp(0.25, 0.12, gr)) : rgba(C.navy, lerp(0.25, 0.55, op)); c.fill();
+    if (gr > 0) { c.strokeStyle = rgba(C.navy, 0.3 * gr); c.lineWidth = 3; c.beginPath(); c.moveTo(-26, 14); c.lineTo(-26 + 52 * gr, -14); c.stroke(); }
     c.restore();
-  });
-  chat(sx, sy);
+    // "times": a soft pulse runs over the open slots
+    if (!taken) { const lt = t - (K.times + (k % 3) * 0.06); if (lt > 0 && lt < 0.5) { c.save(); c.globalAlpha *= 1 - lt / 0.5; rr(x - lt * 16, y - lt * 16, 80 + lt * 32, 54 + lt * 32, 12 + lt * 16); c.strokeStyle = C.blue2; c.lineWidth = 3; c.stroke(); c.restore(); } }
+    // bookings fill their slots
+    const bt = k === 2 ? K.answers + 0.32 : k === 5 ? K.night + 0.34 : null;
+    if (bt !== null) { const f = spring(t - bt, 2.8, 0.5); if (f > 0.01) bookedChip(x + 40, y + 27, 80, 54, 18, f, false); }
+  }
+  // the chat: the question waits, a reply arrives on "answers"
+  c.fillStyle = C.cream2; bubblePath(sx + 112, sy + 312, 196, 52, 22, 1, -1); c.fill();
+  const dots = clamp((t - (K.chat - 0.04)) * 6) * (1 - clamp((t - (K.answers - 0.08)) * 8));
+  if (dots > 0.01) {
+    c.save(); c.globalAlpha *= dots; c.fillStyle = C.blue; bubblePath(sx + 226, sy + 380, 84, 44, 20, 1, 1); c.fill();
+    for (let k = 0; k < 3; k++) disc(sx + 206 + k * 20, sy + 380 + Math.sin(t * 14 - k) * 3, 5, C.paper);
+    c.restore();
+  }
   const rp = pop(K.answers - 0.06);
   if (rp > 0.01) {
     c.save(); c.translate((1 - rp) * 80, 0); c.globalAlpha *= clamp(rp * 2);
-    c.fillStyle = C.blue; bubblePath(sx + 184, sy + 360, 176, 54, 22, 1, 1); c.fill();
-    rr(sx + 112, sy + 348, 128, 9, 4.5); c.fillStyle = rgba(C.paper, 0.9); c.fill();
-    rr(sx + 112, sy + 364, 86, 9, 4.5); c.fill(); c.restore();
+    c.fillStyle = C.blue; bubblePath(sx + 180, sy + 382, 184, 56, 22, 1, 1); c.fill();
+    rr(sx + 104, sy + 368, 120, 9, 4.5); c.fillStyle = rgba(C.paper, 0.9); c.fill();
+    rr(sx + 104, sy + 384, 40, 12, 6); c.strokeStyle = C.paper; c.lineWidth = 2.5; c.stroke();
+    rr(sx + 150, sy + 384, 40, 12, 6); c.stroke();
+    c.restore();
   }
-  const cal = pop(K.answers + 0.14);
-  if (cal > 0.01) {
-    c.save(); c.translate(0, (1 - cal) * 60); c.globalAlpha *= clamp(cal * 2);
-    rr(sx + 14, sy + 410, 260, 186, 18); c.fillStyle = C.cream2; c.fill();
-    c.save(); rr(sx + 14, sy + 410, 260, 186, 18); c.clip(); c.fillStyle = C.navy; c.fillRect(sx + 14, sy + 410, 260, 34); c.restore();
-    for (let k = 0; k < 5; k++) disc(sx + 40 + k * 22, sy + 427, 4, rgba(C.cream, 0.7));
-    const slots = [[0, 0], [1, 0], [0, 1], [1, 1]];
-    slots.forEach(([cx, ry], k) => {
-      const x = sx + 24 + cx * 125, y = sy + 456 + ry * 68;
-      rr(x, y, 115, 58, 12); c.fillStyle = rgba(C.navy, 0.08); c.fill();
-      const ft = k === 1 ? K.books - 0.04 : k === 2 ? K.night - 0.04 : null;
-      if (ft === null) return;
-      const f = spring(t - ft, 2.6, 0.5);
-      if (f <= 0.01) return;
-      c.save(); c.translate(x + 57.5, y + 29); c.scale(f, f);
-      rr(-57.5, -29, 115, 58, 12); c.fillStyle = C.blue; c.fill();
-      txt('Booked', 0, 9, 24, { col: C.paper });
-      c.restore();
-      const tk = spring(t - (k === 1 ? K.job : K.night + 0.25), 3, 0.45);
-      if (tk > 0.01) {
-        c.save(); c.translate(x + 108, y + 2); c.scale(tk, tk); disc(0, 0, 15, C.blue2);
-        c.strokeStyle = C.navy; c.lineWidth = 4; c.lineCap = 'round'; c.lineJoin = 'round';
-        c.beginPath(); c.moveTo(-6, 0); c.lineTo(-1.5, 5); c.lineTo(7, -5); c.stroke(); c.restore();
-      }
-    });
+  // at night the chat still answers
+  const nq = pop(K.night - 0.1), nr = pop(K.night + 0.12);
+  if (nq > 0.01) {
+    c.save(); c.globalAlpha *= clamp(nq * 2); c.translate((1 - nq) * -60, 0);
+    c.fillStyle = C.cream2; bubblePath(sx + 80, sy + 456, 132, 46, 20, 1, -1); c.fill();
+    rr(sx + 34, sy + 451, 90, 9, 4.5); c.fillStyle = rgba(C.navy, 0.3); c.fill();
+    c.restore();
+  }
+  if (nr > 0.01) {
+    c.save(); c.globalAlpha *= clamp(nr * 2); c.translate((1 - nr) * 60, 0);
+    c.fillStyle = C.blue; bubblePath(sx + 196, sy + 520, 152, 46, 20, 1, 1); c.fill();
+    rr(sx + 140, sy + 509, 100, 9, 4.5); c.fillStyle = rgba(C.paper, 0.9); c.fill();
+    // a small moon in the reply: the answer came at night
+    c.save(); c.beginPath(); c.arc(sx + 254, sy + 520, 9, 0, Math.PI * 2); c.clip();
+    c.beginPath(); c.rect(sx + 240, sy + 506, 28, 28); c.arc(sx + 259, sy + 516, 8, 0, Math.PI * 2, true); c.fillStyle = C.paper; c.fill('evenodd'); c.restore();
     c.restore();
   }
   void night;
   c.restore();
 }
 function sceneBusier(t) {
-  const tS = Math.min(K.b[7], K.often) - 0.06;
+  const tS = K.often + 0.26;
   if (t < tS) return;
   const night = smooth(K.day7 - 0.05, K.night + 0.4, t);
   const toPh = E.inOut(P(t, K.busier - 0.12, 0.5));
@@ -958,16 +1060,16 @@ function sceneBusier(t) {
   const gone = E.inBack(P(t, K.url - 0.36, 0.34));
   // stars and the day to night sky
   if (night > 0) for (const s of STARS) disc(s.x, s.y, s.s, C.cream, night * (0.45 + 0.4 * Math.sin(t * 2.6 + s.p)));
-  const sunP = spring(t - (K.day7 - 0.12), 2.2, 0.55), sunSet = E.inOut(P(t, K.night - 0.2, 0.5));
+  const sunP = spring(t - (K.chat - 0.12), 2.2, 0.55), sunSet = E.inOut(P(t, K.night - 0.2, 0.5));
   if (sunP > 0.01 && sunSet < 1) {
-    const sx = 235, sy = 330 + sunSet * 260;
+    const sx = 175, sy = 210 + sunSet * 120;
     c.save(); c.globalAlpha *= 1 - sunSet;
     rays(sx, sy, 12, 62 * sunP, 84 * sunP, 8, C.coral, 0.8, t * 0.8);
     disc(sx, sy, 46 * sunP, C.coral); c.restore();
   }
   const moon = spring(t - (K.night - 0.08), 2.2, 0.55);
   if (moon > 0.01 && fin < 1) {
-    const mx = 740, my = 330 + (1 - moon) * 120;
+    const mx = 830, my = 226 + (1 - moon) * 120;
     c.save(); c.globalAlpha *= clamp(moon * 2) * (1 - fin);
     c.beginPath(); c.arc(mx, my, 40, 0, Math.PI * 2); c.clip();
     c.beginPath(); c.rect(mx - 60, my - 60, 120, 120); c.arc(mx + 20, my - 12, 34, 0, Math.PI * 2, true);
@@ -975,13 +1077,14 @@ function sceneBusier(t) {
   }
   unitFrame(t, gone);
   shop(t, night, gone);
-  bigPin(t, gone);
+  ownerPhone(t, night, gone);
+  featureLabel(t, night, gone);
   // the question bubble
   const qS = E.outBack(P(t, K.can - 0.12, 0.3));
   const textPx = 92, tW = tw('can I book?', textPx);
   const bS = spring(t - tS, 2.4, 0.5);
   const bw = lerp(440, tW + 130, qS) * bS, bh = 250 * bS;
-  const bx = 480, by = 720;
+  const bx = 480, by = 720 - 180 * E.inOut(P(t, K.for7 - 0.1, 0.45));
   // shape: bubble -> phone -> node of the Busier mark
   let X = lerp(bx, PH.x, toPh), Y = lerp(by, PH.y, toPh), Wd = lerp(bw, PH.w, toPh), Hd = lerp(bh, PH.h, toPh), Rd = lerp(bh * 0.42, PH.r, toPh);
   if (fin > 0) { X = lerp(X, LK.nx, fin); Y = lerp(Y, LK.ny, fin); Wd = lerp(Wd, LK.nr * 2, fin); Hd = lerp(Hd, LK.nr * 2, fin); Rd = lerp(Rd, LK.nr, fin); }
@@ -1001,12 +1104,10 @@ function sceneBusier(t) {
       c.save(); if (night > 0) { c.shadowColor = rgba(C.blue, 0.6 * night); c.shadowBlur = 50 * night * (window.__SC || 1); }
       rr(sx, sy, Wd - 32, Hd - 32, Math.max(4, Rd - 12)); c.fillStyle = C.paper; c.globalAlpha *= scA; c.fill(); c.restore();
       if (toPh > 0.95) {
-        phoneScreen(t, PH.x - PH.w / 2 + 16, PH.y - PH.h / 2 + 16, night, scA, (sx2, sy2) => {
-          c.fillStyle = C.cream2; bubblePath(sx2 + 112, sy2 + 290, 196, 52, 22, 1, -1); c.fill();
-        });
+        phoneScreen(t, PH.x - PH.w / 2 + 16, PH.y - PH.h / 2 + 16, night, scA);
       }
-      // the phone ripples as it answers, on "answers" and "customer"
-      for (const tr of [K.answers - 0.04, K.customer - 0.04]) {
+      // the phone ripples as it answers, on "answers" and again at "night"
+      for (const tr of [K.answers - 0.04, K.night + 0.08]) {
         const p = P(t, tr, 0.7);
         if (p > 0 && p < 1) { c.save(); c.globalAlpha *= (1 - p) * 0.8 * (1 - fin); c.strokeStyle = C.blue; c.lineWidth = 5; rr(X - Wd / 2 - p * 70, Y - Hd / 2 - p * 70, Wd + p * 140, Hd + p * 140, Rd + p * 70); c.stroke(); c.restore(); }
       }
@@ -1016,7 +1117,7 @@ function sceneBusier(t) {
     if (qa > 0.01) txt('?', bx, by + 60 + Math.sin(t * 3) * 6, 170, { col: C.mint, a: qa });
     if (qS > 0 && fin < 0.3) {
       const words = [['can', K.can], ['I', K.I7], ['book?', K.book]];
-      const px = lerp(textPx, 30, toPh), cx = lerp(bx, PH.x - PH.w / 2 + 16 + 112, toPh), cy = lerp(by + 32, PH.y - PH.h / 2 + 16 + 300, toPh);
+      const px = lerp(textPx, 30, toPh), cx = lerp(bx, PH.x - PH.w / 2 + 16 + 112, toPh), cy = lerp(by + 32, PH.y - PH.h / 2 + 16 + 322, toPh);
       const full = tw('can I book?', px), sp = tw(' ', px);
       let x = cx - full / 2;
       for (const [wd, ws] of words) {
@@ -1026,8 +1127,9 @@ function sceneBusier(t) {
       }
     }
   }
+  flights(t, gone);
   // the Busier lockup builds from geometry on "busier.ca"
-  const rp = E.inOut(P(t, K.url - 0.2, 0.42));
+  const rp =E.inOut(P(t, K.url - 0.2, 0.42));
   if (rp > 0) {
     const fl = Math.sin(t * 1.3) * 3;
     const my = LK.my + fl;

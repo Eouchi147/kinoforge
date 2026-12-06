@@ -22,8 +22,8 @@ export function chorStreet(C) {
     const delight = up(tp, tBag + 0.05, tEq - 0.1);
     const hop = (ph) => cheer > 0 ? 6 * Math.abs(Math.sin((tp - scoopLand - ph) * 9)) * Math.exp(-(tp - scoopLand) * 1.5) : 0;
     twoPass((world) => {
-      const ob = standPose(ben, bx, { mouth: cheer > 0.2 ? 'grin' : slump > 0.3 ? 'frown' : recoil > 0.3 ? 'oh' : delight > 0.3 ? 'grin' : tp > tSo ? 'smirk' : 'smile', lid: Math.max(0.1, blink(tp, [11.9, 14.5, 16.0])) });
-      const oj = standPose(jer, jx, { mouth: cheer > 0.2 ? 'grin' : slump > 0.3 ? 'frown' : recoil > 0.3 ? 'o' : delight > 0.3 ? 'grin' : 'smile', lid: Math.max(0.1, blink(tp, [12.6, 15.0])) });
+      const ob = standPose(ben, bx, { mouth: cheer > 0.2 ? 'grin' : slump > 0.3 ? 'frown' : recoil > 0.3 ? 'oh' : delight > 0.3 ? 'grin' : tp > tSo ? 'smirk' : 'smile', lid: Math.max(0.1, blink(tp, C.blinkAt(2, 0.2, 0.47, 0.9))) });
+      const oj = standPose(jer, jx, { mouth: cheer > 0.2 ? 'grin' : slump > 0.3 ? 'frown' : recoil > 0.3 ? 'o' : delight > 0.3 ? 'grin' : 'smile', lid: Math.max(0.1, blink(tp, C.blinkAt(2, 0.6, 0.85))) });
       ob.hip = [bx - 10 * recoil, ob.hip[1] - hop(0)]; oj.hip = [jx - 10 * recoil, oj.hip[1] - hop(0.07)];
       ob.spine = 0.03 - 0.12 * delight - 0.1 * recoil + 0.24 * slump + 0.01 * Math.sin(tp * 1.8); oj.spine = 0.03 - 0.1 * delight + 0.18 * recoil + 0.22 * slump + 0.01 * Math.sin(tp * 1.6);
       ob.head = -0.25 * delight + 0.25 * slump; oj.head = -0.3 * delight + 0.3 * slump - 0.2 * recoil;
@@ -85,8 +85,8 @@ export function chorMoney(C) {
     const stB = [lerp(420, 430, sb), lerp(1176, SY, sb) - settle(tp, slamB, 3, 30, 10)], stJ = [lerp(700, 712, sj), lerp(1160, SY, sj) - settle(tp, slamJ, 3, 30, 10)];
     const cheer = ramp(tp, loan1 + 0.1, loan1 + 0.3, 'o');
     twoPass((world) => {
-      const ob = standPose(ben, bx, { mouth: cheer > 0.3 ? 'grin' : tp > slamB ? 'smile' : 'flat', lid: Math.max(0.1, blink(tp, [17.4, 19.9])) });
-      const oj = standPose(jer, jx, { mouth: cheer > 0.3 ? 'grin' : tp > slamJ ? 'smile' : 'smirk', lid: Math.max(0.1, blink(tp, [18.0, 20.6])) });
+      const ob = standPose(ben, bx, { mouth: cheer > 0.3 ? 'grin' : tp > slamB ? 'smile' : 'flat', lid: Math.max(0.1, blink(tp, C.blinkAt(3, 0.5, 0.93))) });
+      const oj = standPose(jer, jx, { mouth: cheer > 0.3 ? 'grin' : tp > slamJ ? 'smile' : 'smirk', lid: Math.max(0.1, blink(tp, C.blinkAt(3, 0.25, 0.61))) });
       ob.spine = 0.06 + 0.12 * sb * (1 - ramp(tp, slamB + 0.2, slamB + 0.5)) + 0.01 * Math.sin(tp * 1.8); oj.spine = 0.06 + 0.12 * sj * (1 - ramp(tp, slamJ + 0.2, slamJ + 0.5)) + 0.01 * Math.sin(tp * 1.6);
       ob.hip = [ob.hip[0], ob.hip[1] - (cheer > 0 ? 5 * Math.abs(Math.sin((tp - loan1) * 9)) * Math.exp(-(tp - loan1) * 1.5) : 0)]; oj.hip = [oj.hip[0], oj.hip[1] - (cheer > 0 ? 5 * Math.abs(Math.sin((tp - loan1 - 0.06) * 9)) * Math.exp(-(tp - loan1) * 1.5) : 0)];
       let lb, lj;
@@ -130,8 +130,8 @@ export function chorStation(C) {
     C.foldFlap(H.bld, fold(t, bld0, 0.4)); C.foldFlap(H.can, fold(t, can0, 0.36)); C.foldFlap(H.pumps, fold(t, pump0, 0.34)); C.foldFlap(H.sign, fold(t, sign0, 0.34)); C.foldFlap(H.castF, fold(t, cast0, 0.4));
     const doubt = ramp(tp, tExp - 0.05, tExp + 0.2) * (1 - ramp(tp, tSo, tSo + 0.3)), proud = ramp(tp, tStation - 0.1, tStation + 0.15, 'o') * (1 - ramp(tp, tBurl + 0.3, tBurl + 0.6)), happy = ramp(tp, tFree, tFree + 0.2, 'o');
     twoPass((world) => {
-      const ob = standPose(ben, bx, { mouth: happy > 0.3 ? 'grin' : doubt > 0.3 ? 'frown' : proud > 0.3 ? 'grin' : 'smile', lid: Math.max(0.1 + 0.3 * doubt, blink(tp, [25.2, 27.8, 31.0])) });
-      const oj = standPose(jer, jx, { mouth: happy > 0.3 ? 'grin' : doubt > 0.3 ? 'flat' : tp > tProm - 0.1 ? 'smirk' : 'smile', lid: Math.max(0.1 + 0.3 * doubt, blink(tp, [26.0, 29.9, 32.2])) });
+      const ob = standPose(ben, bx, { mouth: happy > 0.3 ? 'grin' : doubt > 0.3 ? 'frown' : proud > 0.3 ? 'grin' : 'smile', lid: Math.max(0.1 + 0.3 * doubt, blink(tp, C.blinkAt(4, 0.49, 0.73, 0.95))) });
+      const oj = standPose(jer, jx, { mouth: happy > 0.3 ? 'grin' : doubt > 0.3 ? 'flat' : tp > tProm - 0.1 ? 'smirk' : 'smile', lid: Math.max(0.1 + 0.3 * doubt, blink(tp, C.blinkAt(4, 0.2, 0.56, 0.93))) });
       ob.spine = 0.03 + 0.2 * doubt + 0.01 * Math.sin(tp * 1.8); oj.spine = 0.03 + 0.06 * doubt + 0.01 * Math.sin(tp * 1.6); ob.head = 0.25 * doubt - 0.15 * proud; oj.head = 0.22 * doubt;
       let lb, lj;
       if (tp < tBurl - 0.1) { lb = world.fJ; lj = world.fB; } else if (tp < tExp - 0.1) { lb = [300, 1210]; lj = [300, 1210]; } else if (tp < tSo) { lb = [600, 480]; lj = [600, 480]; }

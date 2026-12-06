@@ -25,11 +25,18 @@
 //                                 deflates) / "You need a clear, honest pitch, with some personality." (the razor tips
 //                                 its boater on "personality").
 //  9 street    beat 6 .. Busier   The crowd bounces up to the barber shop; the door opens on "ready".
-// 10 desk      Busier .. busier.ca  Inside the barber shop: the shade rolls up on "gets" and on "found" a signpost with a
-//                                 pointing glove springs up outside, turning the passers-by toward the shop; the candlestick
-//                                 telephone rings, wakes and answers on "answers" and talks through "every customer", stamps
-//                                 Booked on "books", the sun and moon swap on "day and night" and it books again.
-// 11 lockup    busier.ca .. end   Iris opens on the Busier lockup in an Art Deco frame (crisp, drawn after the film pass).
+// 10 turn      Busier .. "an"     Title card, two pages. Page 1: "Busier" "is one system" "that answers" "every one:" land
+//                                 on their words; five customers wait at the foot of the card, each pops a speech bubble
+//                                 on "answers" and gets a tick on "every one:". Page 2 (flip on "a"): "a chat" lands, a
+//                                 drawn web page springs up, a customer's bubble pops on "chat" and the reply bubble with a
+//                                 tick answers on "website,"; "on your website," lands under it.
+// 11 desk      "an" .. busier.ca  Inside the barber shop, a sign hangs from the ceiling with the feature's own words.
+//                                 "an AI receptionist on your phone,": the candlestick telephone rings, wakes on "AI",
+//                                 lifts its receiver on "receptionist" and talks through "phone,". Cut on "and": "online
+//                                 booking,": it stamps Booked in the ledger on "booking,". Cut on "open": wide, "open day
+//                                 and night.": the sun beams on "day", sets on "night." as the moon rises, the room goes
+//                                 teal, the lamp glows and it stamps Booked again.
+// 12 lockup    busier.ca .. end   Iris opens on the Busier lockup in an Art Deco frame (crisp, drawn after the film pass).
 import { S, use, TAU, clamp, lerp, smooth, hash, rot, n1, INK, WHITE, P, seg, line, shape, ell, spline, poly, rrect, star, fill, qcurve } from './ink.js';
 import { POSE0, FOUNDER, DIRECTOR, solve, drawActor, walker, bowler, beret, face, glove } from './cast.js';
 import { local, server, SRV, machine, razor, clock, bag, phone, ledger, stamp, sun, moon, envelope, box, cloud, spark, impact, puff, sweat, takeLines, sparkle, dizzy, speedLines, clapper, screen, SCR, shutter, pole, seesaw, shade, mix } from './props.js';
@@ -68,11 +75,12 @@ export function create(cv, W, H, q, tl) {
   // ---------------------------------------------------------------- the shot table
   const SHOTS = [
     ['hook', 0], ['march', B(1)], ['projector', ws('michael', 1) - A3], ['shoot', B(2)], ['cost', ws('it', 2, 1) - A3], ['crash', B(3)],
-    ['flood', ws('in', 3, 1) - A3], ['director', B(4)], ['lesson', B(5)], ['street', B(6)], ['desk', ws('busier', 6) - A3], ['lockup', ws('busier.ca', 6) - 0.08],
+    ['flood', ws('in', 3, 1) - A3], ['director', B(4)], ['lesson', B(5)], ['street', B(6)], ['turn', ws('busier', 6) - A3], ['desk', ws('an', 6) - A3], ['lockup', ws('busier.ca', 6) - 0.08],
   ].map(([id, t0], n, a) => ({ id, n, t0, f0: Math.round(t0 * FPS) }));
   SHOTS.forEach((s, n) => { s.t1 = n + 1 < SHOTS.length ? SHOTS[n + 1].t0 : DUR + 1; });
   const IRIS_OUT = new Set(['hook', 'projector', 'cost', 'flood', 'director', 'lesson', 'desk']);
   const IRIS_IN = new Set(['march', 'shoot', 'crash', 'director', 'lesson', 'street', 'lockup']);
+  const shotOf = (id) => SHOTS.find((x) => x.id === id);
   const shotAt = (i) => { let s = SHOTS[0]; for (const x of SHOTS) if (i >= x.f0) s = x; return s; };
 
   // ---------------------------------------------------------------- shared helpers
@@ -218,17 +226,21 @@ export function create(cv, W, H, q, tl) {
     d.to(tFifty, 0.06, { ts: 0.82, hy: 20, pop: 1.5, pup: 0.6, mo: 1, eo: 1 }, 'out').to(tFifty + 0.1, 0.2, { ts: 1.05, hy: 0 }).to(tFifty + 0.5, 0.25, { pop: 1, pup: 1, mo: 0.3, sm: 0.8, cam: 1 });
   }
 
-  // ---- shot 10: desk
-  const s10 = SHOTS[10], tGets = ws('gets', 6), tFound = ws('found', 6), tAns = ws('answers', 6), tCust = we('customer', 6), tBooks = ws('books', 6), tDay = ws('day', 6), tNight = ws('night', 6);
+  // ---- shot 11: desk (the features, each on its own words)
+  const s10 = shotOf('desk'), tAI = ws('ai', 6), tRec = ws('receptionist', 6), tPhE = we('phone', 6), tAnd1 = ws('and', 6, 1), tOnl = ws('online', 6), tBkg = ws('booking', 6), tOpen = ws('open', 6), tDay = ws('day', 6), tNight = ws('night', 6);
+  const CUT_BOOK = tAnd1 - A3, CUT_NIGHT = tOpen - A3;
   const PH = new Tracks({ eo: 0.05, pop: 1, mo: 0, sm: 0.4, brL: 0, brR: 0, lid: 0.0, lift: 0, ring: 0, sq: 0, hx: 250, hy: -230, lk0: 0, lk1: 0, talk: 0 });
   {
-    // asleep on the counter until a customer calls: it rings, wakes with a start, answers on "answers", talks through "every customer"
+    // dozing on the counter; a customer calls on the cut: it rings, wakes on "AI", lifts the receiver on "receptionist" and talks through "phone,"
     const p = PH; p.set(-1, { eo: 0.05, sm: 0.5 });
-    p.to(tAns - 0.55, 0.05, { ring: 1 });
-    p.to(tAns - 0.3, 0.06, { eo: 1, pop: 1.5, brL: 14, brR: 14, sq: -0.14, mo: 0.5, sm: 0.6, lk0: 0.6, lk1: 0.2 }, 'out').to(tAns - 0.18, 0.14, { pop: 1, sq: 0, sm: 1, brL: 10, brR: 10 }, 'back');
-    p.to(tAns - 0.02, 0.12, { ring: 0, lift: 1 }, 'out').to(tAns + 0.1, 0.05, { talk: 1, lk0: -0.6, lk1: 0 });
-    p.to(Math.max(tCust, tBooks - 0.22), 0.12, { hx: 270, hy: -480, talk: 0, mo: 0.2 }, 'out').to(tBooks - 0.02, 0.05, { hx: 368, hy: -62, sq: 0.1 }, 'in').to(tBooks + 0.08, 0.16, { hx: 250, hy: -230, sq: 0, sm: 1, lk0: 0, lk1: 0 });
-    p.to(tNight - 0.32, 0.05, { ring: 1 }).to(tNight - 0.12, 0.08, { ring: 0, hx: 270, hy: -480 }, 'out').to(tNight + 0.08, 0.05, { hx: 362, hy: -26, sq: 0.1 }, 'in').to(tNight + 0.18, 0.16, { hx: 250, hy: -230, sq: 0, sm: 1, talk: 0, lift: 0 });
+    p.to(s10.t0, 0.05, { ring: 1 });
+    p.to(tAI - 0.04, 0.06, { eo: 1, pop: 1.5, brL: 14, brR: 14, sq: -0.14, mo: 0.5, sm: 0.6, lk0: 0.6, lk1: 0.2 }, 'out').to(tAI + 0.08, 0.14, { pop: 1, sq: 0, sm: 1, brL: 10, brR: 10 }, 'back');
+    p.to(tRec - 0.06, 0.12, { ring: 0, lift: 1 }, 'out').to(tRec + 0.08, 0.05, { talk: 1, lk0: -0.6, lk1: 0 });
+    // "online booking,": it hangs up, raises the stamp on "online" and brings it down on "booking,"
+    p.to(Math.max(tPhE, CUT_BOOK - 0.05), 0.1, { talk: 0, lift: 0, mo: 0.2, lk0: 0.5, lk1: 0.4 }, 'out');
+    p.to(tOnl - 0.05, 0.16, { hx: 280, hy: -400 }, 'out').to(tBkg - 0.04, 0.05, { hx: 368, hy: -62, sq: 0.1 }, 'in').to(tBkg + 0.06, 0.16, { hx: 250, hy: -230, sq: 0, sm: 1, lk0: 0, lk1: 0 });
+    // "night.": one more ring after dark, and it books again
+    p.to(tNight - 0.32, 0.05, { ring: 1 }).to(tNight - 0.12, 0.08, { ring: 0, hx: 280, hy: -400 }, 'out').to(tNight + 0.08, 0.05, { hx: 362, hy: -26, sq: 0.1 }, 'in').to(tNight + 0.18, 0.16, { hx: 250, hy: -230, sq: 0, sm: 1, talk: 0, lift: 0 });
   }
 
   // ================================================================ the shots
@@ -560,7 +572,7 @@ export function create(cv, W, H, q, tl) {
   function group2(c) { shape(rrect(-46, -150, 92, 90, 6), INK); shape(rrect(-80, -66, 160, 18, 8), INK); fill(rrect(-46, -86, 92, 14, 2), P.coral); }
 
   // -------------------------------------------------------------- 9 street
-  const s9 = SHOTS[9], tCrowd = ws('crowd', 6), tShows = ws('shows', 6), tReady = ws('ready', 6), tBook = ws('book', 6);
+  const s9 = shotOf('street'), tCrowd = ws('crowd', 6), tShows = ws('shows', 6), tReady = ws('ready', 6), tBook = ws('book', 6);
   DRAW.street = (X) => {
     const { tc, t, ph, pz } = X; const DO = STR.door; const open = E.back(clamp((tc - tReady + 0.06) / 0.22));
     const NQ = 9, QX = DO.x - 30, QY = 1300, SP = 96;
@@ -598,62 +610,134 @@ export function create(cv, W, H, q, tl) {
     };
   };
 
-  // -------------------------------------------------------------- 10 desk
+  // -------------------------------------------------------------- 10 turn: two title-card pages (the turn line, then the chat)
+  {
+    const tBu = ws('busier', 6), tIs = ws('is', 6), tOne = ws('one', 6), tSys = ws('system', 6), tTh = ws('that', 6), tAns = ws('answers', 6), tEv = ws('every', 6), tOne1 = ws('one', 6, 1), tOneE = we('one', 6, 1);
+    const tA = ws('a', 6), tCh = ws('chat', 6), tOn = ws('on', 6), tYr = ws('your', 6), tWeb = ws('website', 6);
+    const FLIP = tA - 0.16;
+    let p1 = null, p2 = null;
+    DRAW.turn = (X) => cardShot(X, (tc) => (tc < FLIP ? p1 : p2), (c) => {
+      const { tc, pz } = X;
+      if (tc >= FLIP && tc < FLIP + 0.16) for (const w of p1) { const k = 1 - (tc - FLIP) / 0.16; landWord(c, w.text, w.x, w.y - (1 - k) * 40, w.font, w.col, 1, { ...(w.o || {}), s: k }); }
+      if (tc < FLIP + 0.16) { // page 1: five customers at the foot of the card; a bubble each on "answers", a tick each on "every one:"
+        const off = tc < FLIP ? 0 : E.in(clamp((tc - FLIP) / 0.16)) * 260;
+        for (let j = 0; j < 5; j++) {
+          const x = 236 + j * 122, y = 1196 + off, tq = tAns + j * 0.07, tk = tEv + j * ((tOneE - tEv) / 5);
+          const happy = tc > tk;
+          walker(c, x, y, 0.4, j + 40, PI / 2 + Math.sin(tc * 2.2 + j) * 0.12, { joy: happy ? 1 : 0.5, mo: happy ? 0.4 : 0.1, dir: j < 2 ? 1 : -1, jump: (happy ? Math.abs(Math.sin((tc - tk) * 9)) * 22 * Math.exp(-(tc - tk) * 2) : 0) + 5 * pulse(X.ph + j * 0.1) });
+          const b = E.back(clamp((tc - tq) / 0.18)); if (b <= 0) continue;
+          local(c, x + (j < 2 ? 34 : -34), y - 220, 0, b, () => {
+            shape(poly([[-14, 22], [14, 22], [j < 2 ? -22 : 22, 50]], true, 0.4), WHITE); shape(ell(0, 0, 50, 34), WHITE);
+            const kk = E.back(clamp((tc - tk) / 0.14));
+            if (kk > 0) { local(c, 0, 2, 0, kk, () => { line(poly([[-20, 0], [-6, 14], [22, -16]], false, 0.3), S.ink * 1.8, P.teal); }); }
+            else { line(seg(-26, -8, 22, -8), S.ink * 0.7, P.tan); line(seg(-26, 8, 10, 8), S.ink * 0.7, P.tan); }
+          });
+        }
+      }
+      if (tc >= FLIP) { // page 2: the web page, the customer's bubble on "chat", the answer on "website,"
+        const up = E.back(clamp((tc - FLIP - 0.04) / 0.22)); const bx = 210, by = 625, bw = 540, bh = 410;
+        local(c, CARD.cx, by + bh, 0.02 * Math.sin((tc - FLIP) * 7) * Math.exp(-(tc - FLIP) * 3), up, () => {
+          c.translate(-CARD.cx, -(by + bh));
+          shape(rrect(bx, by, bw, bh, 18), P.cream); fill(rrect(bx + 4, by + 4, bw - 8, 52, 14), P.teal); line(seg(bx, by + 58, bx + bw, by + 58), S.ink * 0.8);
+          for (let k = 0; k < 3; k++) shape(ell(bx + 34 + k * 30, by + 30, 9, 9), [P.coral, P.ochre, P.cream][k]);
+          fill(rrect(bx + 140, by + 20, 300, 20, 10), 'rgba(245,236,215,0.75)');
+          local(c, bx + 70, by + 90, 0, 0.42, () => pole(c, 0, 0, 300, tc));
+          for (let r = 0; r < 4; r++) fill(rrect(bx + 130, by + 96 + r * 32, 330 - (r % 3) * 70, 12, 6), 'rgba(27,19,15,0.28)');
+          // the chat button in the corner; the bubbles grow out of it
+          shape(ell(bx + bw - 50, by + bh - 46, 30, 30), P.coral); line(qcurve(bx + bw - 64, by + bh - 50, bx + bw - 50, by + bh - 36, bx + bw - 36, by + bh - 50), S.ink * 0.8, P.cream);
+          const q = E.back(clamp((tc - tCh + 0.04) / 0.2));
+          if (q > 0) local(c, bx + 190, by + 300, 0, q, () => { shape(rrect(-150, -44, 270, 88, 30), WHITE); shape(poly([[-120, 40], [-90, 40], [-140, 70]], true, 0.4), WHITE); fill(rrect(-120, -16, 200, 11, 5), 'rgba(27,19,15,0.35)'); fill(rrect(-120, 8, 130, 11, 5), 'rgba(27,19,15,0.35)'); });
+          const a = E.back(clamp((tc - tWeb + 0.04) / 0.2));
+          if (a > 0) local(c, bx + 340, by + bh - 60, 0, a, () => { shape(rrect(-140, -46, 250, 84, 30), P.teal); shape(poly([[70, 34], [100, 34], [130, 62]], true, 0.4), P.teal); fill(rrect(-116, -18, 150, 11, 5), 'rgba(245,236,215,0.8)'); fill(rrect(-116, 6, 110, 11, 5), 'rgba(245,236,215,0.8)'); line(poly([[50, 0], [64, 14], [90, -16]], false, 0.3), S.ink * 1.6, P.cream); });
+        });
+        if (tc > tWeb) for (let k = 0; k < 3; k++) sparkle(c, [220, 760, 740][k], [640, 650, 1080][k], 28, (tc - tWeb - 0.08 - k * 0.1) / 0.45);
+      }
+    });
+    DRAW.turn.build = (c) => {
+      p1 = [{ text: 'Busier', t: tBu - 0.03, font: PF(124, true), col: P.coral, x: CARD.cx, y: 570, o: { stroke: INK, sw: 6 } }];
+      p1.push(...layoutLine(c, [{ text: 'is', t: tIs - 0.03, font: PF(88), col: INK }, { text: 'one', t: tOne - 0.03, font: PF(88), col: INK }, { text: 'system', t: tSys - 0.03, font: PF(88), col: INK }], 690));
+      p1.push(...layoutLine(c, [{ text: 'that', t: tTh - 0.03, font: PF(88), col: P.brick }, { text: 'answers', t: tAns - 0.03, font: PF(88), col: P.brick }], 800));
+      p1.push(...layoutLine(c, [{ text: 'every', t: tEv - 0.03, font: PF(100, true), col: P.coral, o: { stroke: INK, sw: 5 } }, { text: 'one:', t: tOne1 - 0.03, font: PF(100, true), col: P.coral, o: { stroke: INK, sw: 5 } }], 920));
+      p2 = layoutLine(c, [{ text: 'a', t: tA - 0.03, font: PF(96, true), col: P.coral, o: { stroke: INK, sw: 5 } }, { text: 'chat', t: tCh - 0.03, font: PF(96, true), col: P.coral, o: { stroke: INK, sw: 5 } }], 580);
+      p2.push(...layoutLine(c, [{ text: 'on', t: tOn - 0.03, font: PF(78), col: INK }, { text: 'your', t: tYr - 0.03, font: PF(78), col: INK }, { text: 'website,', t: tWeb - 0.03, font: PF(78), col: P.brick }], 1150));
+    };
+  }
+
+  // -------------------------------------------------------------- 11 desk: the receptionist, the booking, day and night
+  // the hanging sign carries each feature's own words; it is drawn in screen space so every framing keeps it in the safe area
+  const SIGN = { x0: 140, x1: 820, y0: 300, y1: 500 };
+  const tAn = ws('an', 6), tOn1 = ws('on', 6, 1), tYr1 = ws('your', 6, 1), tPhS = ws('phone', 6), tDayA = ws('and', 6, 2);
+  let SIGNW = null;
+  function buildSign(c) {
+    const f1 = PF(66), f2 = PF(66, true), w = (text, t, font, col, o) => ({ text, t: t - 0.03, font, col, o });
+    SIGNW = [
+      { t0: -1, lines: [layoutLine(c, [w('an', tAn, f1, INK), w('AI', tAI, f1, P.coral, { stroke: INK, sw: 4 }), w('receptionist', tRec, f1, P.coral, { stroke: INK, sw: 4 })], 388, CARD.cx, 18, 620), layoutLine(c, [w('on', tOn1, f2, INK), w('your', tYr1, f2, INK), w('phone,', tPhS, f2, P.brick)], 468, CARD.cx, 18, 620)] },
+      { t0: CUT_BOOK, lines: [layoutLine(c, [w('and', tAnd1, f2, INK), w('online', tOnl, f1, P.coral, { stroke: INK, sw: 4 })], 388, CARD.cx, 18, 620), layoutLine(c, [w('booking,', tBkg, PF(74), P.brick)], 470, CARD.cx, 18, 620)] },
+      { t0: CUT_NIGHT, lines: [layoutLine(c, [w('open', tOpen, f1, P.coral, { stroke: INK, sw: 4 }), w('day', tDay, f1, INK)], 388, CARD.cx, 18, 620), layoutLine(c, [w('and', tDayA, f2, INK), w('night.', tNight, PF(74, true), P.teal)], 470, CARD.cx, 18, 620)] },
+    ];
+  }
+  function sign(o, uu, tc, t) {
+    o.save(); o.setTransform(uu, 0, 0, uu, 0, 0);
+    const sw = 0.006 * Math.sin(t * 1.6); o.translate(480, 0); o.rotate(sw); o.translate(-480, 0);
+    const { x0, x1, y0, y1 } = SIGN;
+    o.strokeStyle = INK; o.lineWidth = 5; for (const x of [x0 + 70, x1 - 70]) { o.beginPath(); o.moveTo(x, -10); o.lineTo(x, y0 + 4); o.stroke(); for (let y = 10; y < y0; y += 26) { o.beginPath(); o.ellipse(x, y, 5, 10, 0, 0, TAU); o.stroke(); } }
+    o.fillStyle = 'rgba(27,19,15,0.25)'; o.beginPath(); o.roundRect(x0 + 8, y0 + 12, x1 - x0, y1 - y0, 16); o.fill();
+    o.fillStyle = P.cream; o.beginPath(); o.roundRect(x0, y0, x1 - x0, y1 - y0, 16); o.fill(); o.lineWidth = 6; o.stroke();
+    o.strokeStyle = P.gold; o.lineWidth = 4; o.beginPath(); o.roundRect(x0 + 14, y0 + 14, x1 - x0 - 28, y1 - y0 - 28, 10); o.stroke();
+    for (const [cx, cy, a] of [[x0 + 14, y0 + 14, 0], [x1 - 14, y0 + 14, PI / 2], [x1 - 14, y1 - 14, PI], [x0 + 14, y1 - 14, -PI / 2]]) { o.fillStyle = P.ochre; o.beginPath(); o.moveTo(cx, cy); o.arc(cx, cy, 30, a, a + PI / 2); o.closePath(); o.fill(); }
+    let page = SIGNW[0]; for (const p of SIGNW) if (tc >= p.t0) page = p;
+    for (const ln of page.lines) for (const w of ln) landWord(o, w.text, w.x, w.y, w.font, w.col, tc - w.t, w.o || {});
+    o.restore();
+  }
   DRAW.desk = (X) => {
     const { tc, t, ph, pz } = X; const Wn = IN.win;
-    const up = E.out(clamp((tc - tGets + 0.06) / 0.3)); const sign = E.back(clamp((tc - tFound + 0.08) / 0.28)); const nk = E.io(clamp((tc - tNight + 0.08) / 0.3)); const dayB = tc > tDay && tc < tNight ? Math.sin(clamp((tc - tDay) / 0.3) * PI) : 0;
+    const nk = E.io(clamp((tc - tDayA + 0.04) / (tNight + 0.16 - tDayA))); const dayB = tc > tDay - 0.04 && tc < tNight ? Math.sin(clamp((tc - tDay + 0.04) / 0.36) * PI) : 0;
     const PX = 340, PY = 1088, PS = 1.12, LX = 660, LY = 1094, LS = 0.86;
     const pp = PH.at(tc);
-    const marks = [{ row: 1, k: clamp((tc - tBooks) / 0.06), a: -0.08 }, { row: 3, k: clamp((tc - tNight - 0.13) / 0.06), a: 0.05 }];
+    const marks = [{ row: 1, k: clamp((tc - tBkg) / 0.06), a: -0.08 }, { row: 3, k: clamp((tc - tNight - 0.13) / 0.06), a: 0.05 }];
+    // three framings, cut 3 frames before "an", "and" and "open": the telephone, the ledger, the whole shop
+    const sec = tc < CUT_BOOK ? 0 : tc < CUT_NIGHT ? 1 : 2; const t0 = [s10.t0, CUT_BOOK, CUT_NIGHT][sec];
+    const FR = [{ cx: 430, cy: 860, z: 1.14 }, { cx: 590, cy: 930, z: 1.2 }, { cx: 560, cy: 900, z: 1.0 }][sec];
     return {
-      cam: () => ({ cx: 520 + n1(t * 0.4, 8) * 4, cy: 900, z: 1.07 + 0.05 * smooth((t - s10.t0) / 5.5) }),
+      cam: () => ({ cx: FR.cx + n1(t * 0.4, 8) * 4, cy: FR.cy, z: FR.z + 0.035 * smooth((t - t0) / 1.6) }),
       bg: (c) => {
         blit(c, L.ins);
-        // the view through the window: day sky and the sun, then night and the moon
+        // the view through the window: the street by day, then night and the moon
         c.save(); c.beginPath(); c.rect(Wn.x, Wn.y, Wn.w, Wn.h); c.clip();
         const sky = c.createLinearGradient(0, Wn.y, 0, Wn.y + Wn.h); sky.addColorStop(0, mix('#f3d9a0', '#132a2a', nk)); sky.addColorStop(1, mix('#f8ecd0', '#24433f', nk)); c.fillStyle = sky; c.fillRect(Wn.x, Wn.y, Wn.w, Wn.h);
-        if (nk > 0) for (let k = 0; k < 16; k++) { c.fillStyle = `rgba(255,240,200,${nk * (0.5 + 0.5 * Math.sin(tc * 5 + k))})`; c.beginPath(); c.arc(Wn.x + hash(k) * Wn.w, Wn.y + hash(k * 3) * Wn.h * 0.7, 2.5, 0, TAU); c.fill(); }
+        if (nk > 0) for (let k = 0; k < 16; k++) { c.fillStyle = `rgba(255,240,200,${nk * (0.5 + 0.5 * Math.sin(tc * 5 + k))})`; c.beginPath(); c.arc(Wn.x + hash(k) * Wn.w, Wn.y + 200 + hash(k * 3) * Wn.h * 0.4, 2.5, 0, TAU); c.fill(); }
+        const sy = Wn.y + 250 + nk * 300 - dayB * 40; if (nk < 1) sun(c, Wn.x + 92, sy, 54 * (1 + dayB * 0.18), { t: tc * (1 + dayB * 3), f: { eo: 1, sm: 1, mo: dayB * 0.6, pop: 1 + dayB * 0.3, teeth: dayB > 0.3 ? 1 : 0 } });
+        if (nk > 0) moon(c, Wn.x + 270, Wn.y + 560 - nk * 290, 60, { f: { eo: 0.06, sm: 0.7 } });
         for (const [bx, bw, bh] of [[Wn.x - 10, 110, 150], [Wn.x + 110, 90, 210], [Wn.x + 210, 140, 130], [Wn.x + 330, 90, 180]]) { c.fillStyle = mix(P.coralL, '#1b3533', nk); c.fillRect(bx, Wn.y + Wn.h - bh, bw, bh); for (let yy = Wn.y + Wn.h - bh + 20; yy < Wn.y + Wn.h - 20; yy += 40) for (let xx = bx + 14; xx < bx + bw - 16; xx += 30) { c.fillStyle = nk > 0.5 ? 'rgba(255,214,120,0.9)' : 'rgba(110,42,32,0.45)'; c.fillRect(xx, yy, 12, 20); } }
-        const sy = Wn.y + 105 + nk * 440 - dayB * 30; if (nk < 1) sun(c, Wn.x + 88, sy, 54, { t: tc, f: { eo: 1, sm: 1, mo: dayB * 0.5, pop: 1 + dayB * 0.3 } });
-        if (nk > 0) moon(c, Wn.x + 270, Wn.y + 520 - nk * 380, 64, { f: { eo: 0.06, sm: 0.7 } });
-        // "found": a signpost with a pointing glove springs up in the street outside and the passers-by turn toward the shop
-        if (sign > 0) { local(c, Wn.x + 150, Wn.y + Wn.h + 10, 0.08 * Math.sin((tc - tFound) * 9) * Math.exp(-Math.max(0, tc - tFound) * 3), 0.8 * sign, () => {
-          c.scale(-1, 1); shape(rrect(-10, -330, 20, 330, 6), P.woodD); shape(poly([[-170, -320], [40, -320], [80, -270], [40, -220], [-170, -220]], true, 0.6), P.ochre);
-          line(seg(-150, -300, 20, -300), S.ink * 0.6, P.gold); glove(-40, -270, 0, 'point', 1, 1.1); }); }
-        if (up > 0) for (let j = 0; j < 5; j++) { const te = tGets + j * 0.18; const a = (tc - te) / 2.2; if (a <= 0) continue; const turned = tc > tFound + 0.1 + j * 0.08;
-          const x = turned ? lerp(Wn.x - 60 + Math.min(a, 0.45) * 520, Wn.x + 120, clamp((tc - tFound - 0.1 - j * 0.08) / 1.2)) - j * 46 : Wn.x - 60 + a * 520 - j * 46;
-          walker(c, x, Wn.y + Wn.h - 6, 0.26, j + 30, tc * 12 + j, { joy: 1, dir: turned ? -1 : 1, jump: turned ? Math.abs(Math.sin(tc * 7 + j)) * 30 : 0 }); }
+        // passers-by outside keep the street alive
+        for (let j = 0; j < 4; j++) { const a = ((tc - s10.t0) * 0.22 + j * 0.27) % 1.2; walker(c, Wn.x - 60 + a * 520, Wn.y + Wn.h - 6, 0.26, j + 30, tc * 12 + j, { joy: 1, dir: j % 2 ? -1 : 1 }); }
         c.restore();
-        shade(c, Wn, up, tc);
-        for (let k = 0; k < 3; k++) sparkle(c, Wn.x + 120 + k * 110, Wn.y + 120 + (k % 2) * 160, 30, (tc - tFound - 0.15 - k * 0.1) / 0.5);
+        shade(c, Wn, 1, tc);
       },
       fg: (c) => { blit(c, L.desk); },
       cel2: (c) => {
-        // the ledger and the telephone (the shop's line that answers every customer) on the counter
         ledger(c, LX, LY, LS, marks);
-        // the banker's lamp comes on at night
         local(c, 930, 1086, 0, 0.9, () => { shape(rrect(-60, -16, 120, 16, 6), P.gold); line(seg(0, -16, 0, -190), S.ink * 3); shape(spline([[-110, -170], [0, -240], [110, -170], [90, -150], [-90, -150]]), P.teal); });
         const hand = [pp.hx, pp.hy];
         const pf = { eo: pp.eo, pop: pp.pop, mo: pp.talk ? 0.2 + 0.4 * Math.abs(Math.sin(tc * 15)) : pp.mo, sm: pp.sm, brL: pp.brL, brR: pp.brR, teeth: pp.eo > 0.5 ? 1 : 0, lk: [pp.lk0, pp.lk1] };
         phone(c, PX, PY, PS, { lift: pp.lift, ring: pp.ring, t: tc, f: pf, arm: [hand[0], hand[1], 'fist'], armL: [-170, -170 + Math.sin(tc * 3) * 20, 'open'], sq: pp.sq + 0.03 * pz });
-        // the stamp in its fist
         const hw = [PX + hand[0] * PS, PY + hand[1] * PS]; stamp(c, hw[0] + 8, hw[1] + 40, 0.62, 0);
-        for (const tb of [tBooks, tNight + 0.13]) { const dd = tc - tb; if (dd > 0 && dd < 0.25) { impact(c, hw[0] + 10, hw[1] + 50, dd / 0.22, 1.1); puff(c, hw[0] + 8, hw[1] + 50, dd / 0.3, 1); } }
-        if (pp.eo < 0.2) { // asleep: a little snore bubble (no letters)
-          const k = (tc * 0.8) % 1; c.save(); c.globalAlpha = 0.8; shape(ell(PX + 70 + k * 40, PY - 520 * PS - k * 60, 10 + k * 22, 10 + k * 22), WHITE); c.restore();
-        }
+        for (const tb of [tBkg, tNight + 0.13]) { const dd = tc - tb; if (dd > 0 && dd < 0.25) { impact(c, hw[0] + 10, hw[1] + 50, dd / 0.22, 1.1); puff(c, hw[0] + 8, hw[1] + 50, dd / 0.3, 1); } }
+        for (const tb of [tBkg, tNight + 0.13]) for (let k = 0; k < 3; k++) sparkle(c, LX + 60 + k * 70, LY - 90 - (k % 2) * 40, 26, (tc - tb - 0.1 - k * 0.08) / 0.45);
+        if (pp.eo < 0.2) { const k = (tc * 0.8) % 1; c.save(); c.globalAlpha = 0.8; shape(ell(PX + 70 + k * 40, PY - 520 * PS - k * 60, 10 + k * 22, 10 + k * 22), WHITE); c.restore(); }
       },
-      post: (c) => { // night falls over the room, the lamp keeps the desk warm
-        if (nk <= 0) return; c.save(); c.globalCompositeOperation = 'multiply'; c.fillStyle = `rgba(70,110,120,${0.55 * nk})`; c.fillRect(-400, -300, 2000, 2600); c.globalCompositeOperation = 'screen';
-        const g = c.createRadialGradient(840, 1040, 30, 840, 1040, 520); g.addColorStop(0, `rgba(255,214,140,${0.45 * nk})`); g.addColorStop(1, 'rgba(255,214,140,0)'); c.fillStyle = g; c.fillRect(200, 500, 1100, 1100);
-        const g2 = c.createRadialGradient(Wn.x + Wn.w / 2, Wn.y + Wn.h / 2, 30, Wn.x + Wn.w / 2, Wn.y + Wn.h / 2, 300); g2.addColorStop(0, `rgba(200,230,210,${0.12 * nk})`); g2.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g2; c.fillRect(Wn.x - 300, Wn.y - 300, Wn.w + 600, Wn.h + 600); c.restore();
+      post: (c) => { // night falls over the room, the lamp keeps the desk warm; then the hanging sign
+        if (nk > 0) { c.save(); c.globalCompositeOperation = 'multiply'; c.fillStyle = `rgba(70,110,120,${0.55 * nk})`; c.fillRect(-400, -300, 2000, 2600); c.globalCompositeOperation = 'screen';
+          const g = c.createRadialGradient(840, 1040, 30, 840, 1040, 520); g.addColorStop(0, `rgba(255,214,140,${0.45 * nk})`); g.addColorStop(1, 'rgba(255,214,140,0)'); c.fillStyle = g; c.fillRect(200, 500, 1100, 1100);
+          const g2 = c.createRadialGradient(Wn.x + Wn.w / 2, Wn.y + Wn.h / 2, 30, Wn.x + Wn.w / 2, Wn.y + Wn.h / 2, 300); g2.addColorStop(0, `rgba(200,230,210,${0.12 * nk})`); g2.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g2; c.fillRect(Wn.x - 300, Wn.y - 300, Wn.w + 600, Wn.h + 600); c.restore(); }
+        sign(c, u, tc, t);
       },
       irisAt: () => [PX, PY - 440 * PS],
     };
   };
 
-  // -------------------------------------------------------------- 11 lockup
-  const s11 = SHOTS[11]; const LK = { x: CARD.cx, y: 790 };
+  // -------------------------------------------------------------- 12 lockup
+  const s11 = shotOf('lockup'); const LK = { x: CARD.cx, y: 790 };
   DRAW.lockup = (X) => {
     const { tc, t } = X; const life = t - s11.t0;
     return {
@@ -670,7 +754,7 @@ export function create(cv, W, H, q, tl) {
   };
 
   // build the layouts that need a measuring context
-  DRAW.cost.build(cc); DRAW.lesson.build(cc);
+  DRAW.cost.build(cc); DRAW.lesson.build(cc); DRAW.turn.build(cc); buildSign(cc);
 
   // ================================================================ render one frame
   function setCam(c, cam) { c.setTransform(cam.z * u, 0, 0, cam.z * u, (540 - cam.cx * cam.z) * u, (960 - cam.cy * cam.z) * u); }

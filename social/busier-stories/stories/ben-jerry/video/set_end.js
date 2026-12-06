@@ -1,5 +1,5 @@
-// set_end.js: set 6 (the shop door, close: the lesson) and set 7 (a present-day cafe, a paper street map with a pin, a paper phone,
-// the sun and moon on their wheel, and the Busier card).
+// set_end.js: set 6 (the shop door, close: the lesson) and set 7 (a present-day cafe that never closes: an Open sign, a paper phone
+// showing the cafe's website and then a call, chat bubbles, an AI receptionist card, the sun and moon on their wheel, and the Busier card).
 import * as THREE from 'three';
 import { piece, put, brad, glowMaterial, rng, rgb, mixc, circle, ellipse, poly, rect, rrect } from './paper.js';
 import { FLOOR, ST, makeSet, addTo, flap, hang, text, makeBooklet } from './sets.js';
@@ -97,59 +97,69 @@ export function buildShop() {
   addTo(H.phoneF.inner, piece({ d: rrect(196, 870, 188, 368, 30), stock: ST.black, res: 2.5 }), 0, 0, 0, 22.5);
   H.screen = addTo(H.phoneF.inner, piece({ d: rrect(208, 896, 164, 318, 18), fill: [240, 238, 230], res: 3.5, edge: 'none', coreW: 0, dynamic: true, shadow: false, paint: (g, sh, e) => phoneScreen(g, e || { mode: 0, f: 0 }) }), 0, 0, 0, 22.6);
   H.screen.material = glowMaterial(H.screen.userData.tex);
-  // ---- the paper street map (slides in on a rail from the left), with a pin that drops on the cafe on "found"
-  H.map = new THREE.Group(); M.add(H.map);
-  const mp = piece({ d: 'M -160 -136 L -80 -128 L 0 -136 L 80 -128 L 160 -136 L 160 136 L 80 128 L 0 136 L -80 128 L -160 136 Z', stock: ST.cream2, res: 3, prot: 0, paint: (g) => {
-    g.fillStyle = 'rgb(236,232,214)'; g.fillRect(-170, -140, 340, 280);
-    g.fillStyle = 'rgb(176,206,150)'; g.beginPath(); g.ellipse(-92, 64, 54, 40, 0.3, 0, 7); g.fill(); g.beginPath(); g.ellipse(104, -84, 40, 30, -0.4, 0, 7); g.fill();
-    g.strokeStyle = 'rgb(120,170,214)'; g.lineWidth = 16; g.lineCap = 'round'; g.beginPath(); g.moveTo(-170, -40); g.bezierCurveTo(-90, -70, -40, 10, 30, 110); g.lineTo(60, 150); g.stroke();
-    g.fillStyle = 'rgb(214,206,186)'; const R = rng(9); for (let k = 0; k < 16; k++) { const x = -150 + (k % 4) * 80 + R() * 20, y = -126 + Math.floor(k / 4) * 66 + R() * 14; g.fillRect(x, y, 34 + R() * 16, 24 + R() * 10); }
-    g.strokeStyle = 'rgb(255,255,255)'; g.lineWidth = 9; g.lineCap = 'butt';
-    for (const y of [-60, 10, 80]) { g.beginPath(); g.moveTo(-170, y); g.lineTo(170, y + 6); g.stroke(); }
-    for (const x of [-110, -20, 70]) { g.beginPath(); g.moveTo(x, -140); g.lineTo(x + 8, 140); g.stroke(); }
-    g.strokeStyle = 'rgb(240,190,90)'; g.lineWidth = 12; g.beginPath(); g.moveTo(-170, 120); g.lineTo(150, -140); g.stroke();
-    g.setLineDash([10, 9]); g.strokeStyle = 'rgb(47,125,246)'; g.lineWidth = 5; g.beginPath(); g.moveTo(-150, 124); g.lineTo(-20, 16); g.lineTo(28, 14); g.stroke(); g.setLineDash([]);
-    for (const [x0, x1, k] of [[-160, -80, 0.10], [-80, 0, -0.06], [0, 80, 0.10], [80, 160, -0.06]]) { g.fillStyle = k > 0 ? `rgba(255,255,255,${k})` : `rgba(80,60,40,${-k})`; g.fillRect(x0, -140, x1 - x0, 280); }
-    g.strokeStyle = 'rgba(120,100,70,0.35)'; g.lineWidth = 2; for (const x of [-80, 0, 80]) { g.beginPath(); g.moveTo(x, -136); g.lineTo(x, 136); g.stroke(); }
-  } });
-  put(mp, 0, 0, 0, 26); H.map.add(mp); H.mapCard = mp;
-  // the drop shadow and the pin itself (its tip sits on the map at (30, 14))
-  H.pinShadow = piece({ d: ellipse(0, 0, 16, 6), fill: [60, 40, 30], res: 3, coreW: 0, shadow: false, edge: 'none' }); put(H.pinShadow, 30, 14, 0, 26.2); H.pinShadow.material.transparent = true; H.map.add(H.pinShadow);
-  H.pin = new THREE.Group(); H.map.add(H.pin);
-  const pinP = piece({ d: 'M 0 0 C -6 -14 -30 -34 -30 -58 C -30 -98 30 -98 30 -58 C 30 -34 6 -14 0 0 Z', fill: [214, 64, 52], res: 4, prot: 0, paint: (g) => {
-    g.fillStyle = 'rgb(255,250,240)'; g.beginPath(); g.arc(0, -58, 16, 0, 7); g.fill();
-    g.fillStyle = 'rgb(44,92,100)'; g.beginPath(); g.moveTo(-8, -64); g.lineTo(8, -64); g.lineTo(6, -51); g.lineTo(-6, -51); g.fill(); g.strokeStyle = 'rgb(44,92,100)'; g.lineWidth = 2.5; g.beginPath(); g.arc(9, -58, 4, -1.4, 1.4); g.stroke();
-    g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(-14, -70, 6, 10, -0.5, 0, 7); g.fill();
-  } });
-  put(pinP, 0, 0, 0, 26.6); H.pin.add(pinP);
-  // the Booked tags (on strings) and the Busier card
-  const tag = () => piece({ d: 'M -84 -30 L 62 -30 L 84 0 L 62 30 L -84 30 Z', fill: [46, 150, 92], res: 4, prot: 0, paint: (g) => { g.fillStyle = 'rgb(240,246,240)'; g.beginPath(); g.arc(64, 0, 6, 0, 7); g.fill(); text(g, 'Booked', -10, 13, { font: '600 36px "Instrument Sans"', fill: 'rgb(255,255,255)' }); } });
-  H.tag1 = hang(M, tag(), [[64, 0]], 34); H.tag1.children[0].position.set(-64, 0, 34);
-  H.tag2 = hang(M, tag(), [[64, 0]], 34.5); H.tag2.children[0].position.set(-64, 0, 34.5);
-  for (const tg of [H.tag1, H.tag2]) { const sstr = tg.children[1]; sstr.position.set(0, 0, 34); }
+  // ---- "never closes": a small Open sign on the door, dim by day, lit at night
+  H.openSign = addTo(sh, piece({ d: rrect(694, 1150, 102, 46, 8), fill: [252, 240, 214], res: 3, prot: 0, paint: (g) => { g.strokeStyle = 'rgb(196,60,50)'; g.lineWidth = 3; g.beginPath(); g.roundRect(699, 1155, 92, 36, 6); g.stroke(); text(g, 'Open', 745, 1184, { font: '400 28px "Permanent Marker"', fill: 'rgb(196,60,50)' }); } }), 0, 0, 0, -24.0);
+  H.openSign.material = glowMaterial(H.openSign.userData.tex);
+  addTo(sh, piece({ d: rect(744, 1092, 2, 60), fill: [40, 40, 40], res: 2, coreW: 0 }), 0, 0, 0, -24.1);
+  // ---- "a chat answers their questions": a paper question bubble, then an answer bubble (typing dots, then lines and a tick)
+  const qD = 'M -110 0 L 110 0 Q 130 0 130 20 L 130 100 Q 130 120 110 120 L -40 120 L -84 156 L -70 120 L -110 120 Q -130 120 -130 100 L -130 20 Q -130 0 -110 0 Z';
+  H.qB = hang(M, piece({ d: qD, fill: [252, 250, 244], res: 3, prot: 0, paint: (g) => { text(g, '?', 0, 96, { font: '900 92px "Playfair Display"', fill: 'rgb(44,92,100)' }); } }), [[-70, 0], [70, 0]], 36);
+  const aD = 'M -140 0 L 140 0 Q 160 0 160 22 L 160 118 Q 160 140 140 140 L 80 140 L 64 178 L 40 140 L -140 140 Q -160 140 -160 118 L -160 22 Q -160 0 -140 0 Z';
+  H.aB = hang(M, piece({ d: aD, fill: [47, 125, 246], res: 3, prot: 0, dynamic: true, paint: (g, s2, e) => answerBubble(g, e || { mode: 0, f: 0 }) }), [[-90, 0], [90, 0]], 36.5);
+  // ---- "an AI receptionist": a card on strings over the phone
+  H.recCard = hang(M, piece({ d: rrect(-150, 0, 300, 70, 12), fill: [252, 250, 244], res: 3, prot: 0, paint: (g) => { g.fillStyle = 'rgb(46,150,92)'; g.beginPath(); g.arc(-118, 35, 10, 0, 7); g.fill(); text(g, 'AI receptionist', 14, 47, { font: '600 34px "Instrument Sans"', fill: 'rgb(30,40,60)' }); } }), [[-110, 0], [110, 0]], 34);
+  // ---- "order ahead": the paper order slip that flies from the phone into the cafe
+  H.ticket = piece({ d: 'M -34 -44 L 34 -44 L 34 38 L 26 44 L 18 38 L 10 44 L 2 38 L -6 44 L -14 38 L -22 44 L -30 38 L -34 44 Z', fill: [255, 252, 244], res: 4, prot: 0, paint: (g) => {
+    g.fillStyle = 'rgb(214,160,64)'; g.beginPath(); g.moveTo(-12, -14); g.lineTo(12, -14); g.lineTo(0, 20); g.fill();
+    g.fillStyle = 'rgb(240,170,176)'; g.beginPath(); g.arc(0, -18, 13, 0, 7); g.fill();
+    g.fillStyle = 'rgba(60,60,70,0.4)'; g.fillRect(-24, -36, 48, 5);
+    g.strokeStyle = 'rgb(46,150,92)'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(14, 26); g.lineTo(20, 32); g.lineTo(30, 20); g.stroke(); } });
+  put(H.ticket, 290, 1000, 0, 23.2); M.add(H.ticket);
+  // the Busier card
   H.lock = hang(M, lockupCard(), [[-240, 0], [240, 0]], 40, [200, 196, 186]);
   H.lock.children[0].material = glowMaterial(H.lock.children[0].userData.tex);
   return s;
 }
+// the phone screen. mode 0 the cafe's own website (menu, an "Order ahead" button), 4 the button tapped (u: ripple), 5 the
+// order placed (tick), 1 a call ringing, 3 the call picked up (a voice line moves)
 export function phoneScreen(g, e) {
-  const { mode, f } = e;
+  const { mode, f, u = 0 } = e;
   g.fillStyle = 'rgb(244,242,236)'; g.fillRect(200, 890, 180, 330);
-  g.fillStyle = 'rgb(44,92,100)'; g.fillRect(208, 896, 164, 110); g.fillStyle = 'rgb(196,60,50)'; for (let k = 0; k < 5; k++) g.fillRect(238 + k * 22, 930, 11, 14); g.fillStyle = 'rgb(240,236,226)'; g.fillRect(238, 944, 110, 46);
-  g.fillStyle = 'rgba(60,60,70,0.45)'; for (let k = 0; k < 3; k++) g.fillRect(222, 1024 + k * 14, [120, 136, 90][k], 6);
-  if (mode === 1) { // ringing: a green call circle and sound arcs
-    const p = 1 + 0.08 * Math.sin(f * 1.3);
-    g.fillStyle = 'rgb(46,170,90)'; g.beginPath(); g.arc(290, 1130, 34 * p, 0, 7); g.fill();
-    g.save(); g.translate(290, 1130); g.rotate(-0.6); g.fillStyle = 'rgb(255,255,255)'; g.beginPath(); g.roundRect(-18, -6, 36, 12, 6); g.fill(); g.fillRect(-18, -6, 9, 18); g.fillRect(9, -6, 9, 18); g.restore();
-    g.strokeStyle = 'rgba(46,170,90,0.8)'; g.lineWidth = 4; for (let k = 1; k <= 2; k++) { g.beginPath(); g.arc(290, 1130, 34 + k * 14 + (f % 6), -0.9, 0.9); g.stroke(); g.beginPath(); g.arc(290, 1130, 34 + k * 14 + (f % 6), Math.PI - 0.9, Math.PI + 0.9); g.stroke(); }
-  } else if (mode === 3) { // answered: the call is open, a voice line moves
-    g.fillStyle = 'rgb(46,170,90)'; g.beginPath(); g.arc(290, 1092, 24, 0, 7); g.fill();
-    g.save(); g.translate(290, 1092); g.rotate(-0.6); g.fillStyle = 'rgb(255,255,255)'; g.beginPath(); g.roundRect(-13, -4, 26, 9, 4); g.fill(); g.fillRect(-13, -4, 7, 13); g.fillRect(6, -4, 7, 13); g.restore();
-    g.fillStyle = 'rgb(46,150,92)'; for (let k = 0; k < 9; k++) { const h = 8 + 26 * Math.abs(Math.sin(f * 0.55 + k * 1.3) * Math.sin(f * 0.21 + k * 0.7)); g.beginPath(); g.roundRect(234 + k * 13, 1160 - h / 2, 7, h, 3.5); g.fill(); }
-  } else if (mode === 2) { // booked
-    g.fillStyle = 'rgb(46,150,92)'; g.beginPath(); g.roundRect(222, 1100, 136, 52, 26); g.fill();
-    text(g, 'Booked', 290, 1136, { font: '600 26px "Instrument Sans"', fill: 'rgb(255,255,255)' });
-    g.strokeStyle = 'rgb(46,150,92)'; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.moveTo(272, 1178); g.lineTo(286, 1192); g.lineTo(312, 1166); g.stroke();
-  } else { g.fillStyle = 'rgba(60,60,70,0.3)'; g.beginPath(); g.roundRect(222, 1110, 136, 40, 20); g.fill(); }
+  if (mode === 1 || mode === 3) { // the call
+    g.fillStyle = 'rgb(30,44,52)'; g.fillRect(200, 890, 180, 330);
+    g.fillStyle = 'rgb(240,236,226)'; g.beginPath(); g.arc(290, 980, 34, 0, 7); g.fill(); g.fillStyle = 'rgb(44,92,100)'; g.beginPath(); g.arc(290, 972, 13, 0, 7); g.fill(); g.beginPath(); g.ellipse(290, 1004, 22, 14, 0, Math.PI, 0); g.fill();
+    if (mode === 1) {
+      const p = 1 + 0.08 * Math.sin(f * 1.3);
+      g.fillStyle = 'rgb(46,170,90)'; g.beginPath(); g.arc(290, 1130, 34 * p, 0, 7); g.fill();
+      g.save(); g.translate(290, 1130); g.rotate(-0.6); g.fillStyle = 'rgb(255,255,255)'; g.beginPath(); g.roundRect(-18, -6, 36, 12, 6); g.fill(); g.fillRect(-18, -6, 9, 18); g.fillRect(9, -6, 9, 18); g.restore();
+      g.strokeStyle = 'rgba(46,170,90,0.8)'; g.lineWidth = 4; for (let k = 1; k <= 2; k++) { const r = 34 + k * 14 + (f % 6); g.beginPath(); g.arc(290, 1130, r, -0.9, 0.9); g.stroke(); g.beginPath(); g.arc(290, 1130, r, Math.PI - 0.9, Math.PI + 0.9); g.stroke(); }
+    } else {
+      g.fillStyle = 'rgb(46,170,90)'; for (let k = 0; k < 9; k++) { const h = 8 + 30 * Math.abs(Math.sin(f * 0.55 + k * 1.3) * Math.sin(f * 0.21 + k * 0.7)); g.beginPath(); g.roundRect(234 + k * 13, 1080 - h / 2, 7, h, 3.5); g.fill(); }
+      g.fillStyle = 'rgb(46,170,90)'; g.beginPath(); g.arc(290, 1160, 24, 0, 7); g.fill();
+      g.save(); g.translate(290, 1160); g.rotate(-0.6); g.fillStyle = 'rgb(255,255,255)'; g.beginPath(); g.roundRect(-13, -4, 26, 9, 4); g.fill(); g.fillRect(-13, -4, 7, 13); g.fillRect(6, -4, 7, 13); g.restore();
+    }
+    return;
+  }
+  // the website: the cafe's awning colours, three menu rows with a cone each, the button
+  g.fillStyle = 'rgb(44,92,100)'; g.fillRect(208, 896, 164, 70); g.fillStyle = 'rgb(196,60,50)'; for (let k = 0; k < 5; k++) g.fillRect(232 + k * 26, 952, 13, 14);
+  g.fillStyle = 'rgb(240,236,226)'; g.fillRect(236, 912, 108, 10); g.fillRect(256, 928, 68, 7);
+  for (let k = 0; k < 3; k++) { const y = 986 + k * 40; g.fillStyle = 'rgb(214,160,64)'; g.beginPath(); g.moveTo(222, y + 6); g.lineTo(238, y + 6); g.lineTo(230, y + 28); g.fill(); g.fillStyle = ['rgb(240,170,176)', 'rgb(250,240,214)', 'rgb(150,100,70)'][k]; g.beginPath(); g.arc(230, y + 4, 9, 0, 7); g.fill();
+    g.fillStyle = 'rgba(60,60,70,0.45)'; g.fillRect(248, y, [86, 70, 92][k], 7); g.fillStyle = 'rgba(60,60,70,0.25)'; g.fillRect(248, y + 14, [60, 74, 50][k], 6); }
+  const by = 1112, done = mode === 5, tap = mode === 4;
+  g.fillStyle = done ? 'rgb(46,150,92)' : tap ? 'rgb(32,70,78)' : 'rgb(44,92,100)'; g.beginPath(); g.roundRect(218, by, 144, 46, 23); g.fill();
+  text(g, 'Order ahead', done ? 302 : 290, by + 31, { font: (done ? '600 19px' : '600 21px') + ' "Instrument Sans"', fill: 'rgb(255,255,255)' });
+  if (done) { g.strokeStyle = 'rgb(255,255,255)'; g.lineWidth = 4; g.lineCap = 'round'; g.beginPath(); g.moveTo(228, by + 23); g.lineTo(235, by + 30); g.lineTo(247, by + 16); g.stroke(); }
+  if (tap) { g.strokeStyle = `rgba(255,255,255,${0.8 * (1 - u)})`; g.lineWidth = 4; g.beginPath(); g.arc(290, by + 23, 10 + 40 * u, 0, 7); g.stroke(); }
+  if (done) { g.strokeStyle = 'rgb(46,150,92)'; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.moveTo(270, 1186); g.lineTo(285, 1200); g.lineTo(312, 1172); g.stroke(); }
+}
+// the answer bubble: mode 0 empty, 1 typing dots, 2 the answer (lines) with a tick
+export function answerBubble(g, e) {
+  const { mode, f } = e;
+  g.fillStyle = 'rgb(47,125,246)'; g.fillRect(-170, -10, 340, 200);
+  g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(-160, 0, 320, 40);
+  if (mode === 1) { for (let k = 0; k < 3; k++) { const b = Math.max(0, Math.sin(f * 0.5 - k * 0.9)); g.fillStyle = `rgba(255,255,255,${0.55 + 0.45 * b})`; g.beginPath(); g.arc(-36 + k * 36, 70 - 8 * b, 12, 0, 7); g.fill(); } }
+  else if (mode === 2) { g.fillStyle = 'rgba(255,255,255,0.95)'; for (const [x, y, w] of [[-122, 36, 214], [-122, 64, 176], [-122, 92, 130]]) { g.beginPath(); g.roundRect(x, y, w, 12, 6); g.fill(); }
+    g.strokeStyle = 'rgb(255,255,255)'; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.moveTo(70, 104); g.lineTo(86, 118); g.lineTo(116, 88); g.stroke(); }
 }
 // the Busier lockup, set crisp on a cream card: ring #2f7df6 (stroke 18% of its diameter), node #79b4ff at the upper
 // right, wordmark Instrument Sans 600, then "More booked customers." and "busier.ca"

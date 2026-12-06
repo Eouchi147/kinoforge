@@ -46,8 +46,10 @@ const norm = (s) => s.toLowerCase().replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, '');
 const BW = TL.beats.map((bt, bi) => (key, n = 0) => {
   let k = 0;
   for (const w of TL.words) if (w.beat === bi && norm(w.w) === key) { if (k === n) return { t: w.start, e: w.end, s: w.w }; k++; }
-  console.warn('word not found', bi, key, n); (window.KF_MISSES = window.KF_MISSES || []).push(bi + ':' + key + ':' + n);
-  return { t: bt.start, e: bt.end, s: key };
+  // a missing word is a broken film: fail loudly, never fall back to a guessed time
+  const msg = `word not found in timeline: beat ${bi}, "${key}", occurrence ${n}`;
+  console.error(msg); (window.KF_MISSES = window.KF_MISSES || []).push(bi + ':' + key + ':' + n);
+  throw new Error(msg);
 });
 // beat starts: the earlier of the beat start and its first word, minus 2 frames of anticipation
 const BS = TL.beats.map((bt, i) => i === 0 ? 0 : Math.min(bt.start, TL.words[bt.word0].start) - 0.07);
@@ -672,10 +674,232 @@ function lockup(t, tB) {
     if (rl > 0) { c.save(); c.globalAlpha = GA * 0.5; c.fillStyle = C.blue; c.fillRect(CX - 60 * rl, cy + 120, 120 * rl, 2); c.restore(); }
   });
 }
+// the feature section: one card per feature the narration names, its words under it
+const BX = 140, BY = 520, BWD = 690, BH = 380;
+// small italic verb line, then the feature word(s) big, each landing on its own spoken time
+function featureWords(t, small, big) {
+  const b = BW[6];
+  const sm = { f: 'P', size: 76, color: C.creamD };
+  line(small.map(([k, n]) => ({ s: b(k, n || 0).s, t: b(k, n || 0).t, o: sm })), CX, 1012, 'center', t);
+  const items = big.map(([s, tt, col]) => ({ s, t: tt, o: col ? { f: 'B', size: 200, color: col } : { f: 'P', size: 76, color: C.creamD } }));
+  const ws = items.reduce((a, it) => a + mw(it.s, it.o), 0) + (items.length - 1) * 0.3 * 76;
+  const sc = Math.min(1, 700 / ws);
+  // the newest big word punches in (scale settle), the line itself stays put
+  group(CX, 1205, sc, 0, 0, 0, 1, () => line(items, CX, 1205, 'center', t, { gap: 0.3, dur: 0.3 }));
+}
+function panel(x, y, w, h, r, pf) {
+  if (pf <= 0) return;
+  c.save(); c.globalAlpha = GA * 0.92 * pf; rrect(x, y, w, h, r); c.fillStyle = 'rgba(8,16,34,0.8)'; c.fill(); c.restore();
+  drawOn(x, y, w, h, r, pf, C.cream, 3);
+}
+const fillR = (x, y, w, h, r, col, a = 1) => { if (a <= 0) return; c.save(); c.globalAlpha = GA * a; rrect(x, y, w, h, r); c.fillStyle = col; c.fill(); c.restore(); };
+// a block that grows down out of its top edge (the page "being built")
+function build(x, y, w, h, r, p, col) {
+  if (p <= 0) return;
+  c.save(); c.globalAlpha = GA * cl(p * 2); rrect(x, y, w, h * E.outBack(p, 1.3), r); c.fillStyle = col; c.fill(); c.restore();
+}
+// builds your website: a browser frame draws on, the page builds itself block by block
+function websiteCard(t, tB, tW) {
+  const pf = E.inOutCubic(P(t, tB - 0.25, 0.4));
+  panel(BX, BY, BWD, BH, 26, pf);
+  if (pf <= 0) return;
+  const bar = E.outCubic(P(t, tB - 0.1, 0.3));
+  c.save(); c.globalAlpha = GA * bar;
+  [C.amber, C.creamD, C.teal].forEach((col, i) => { c.fillStyle = col; c.beginPath(); c.arc(BX + 36 + i * 30, BY + 36, 9, 0, Math.PI * 2); c.fill(); });
+  rrect(BX + 140, BY + 20, BWD - 170, 32, 16); c.fillStyle = 'rgba(243,235,219,0.09)'; c.fill(); c.lineWidth = 2; c.strokeStyle = 'rgba(243,235,219,0.45)'; c.stroke();
+  c.fillStyle = 'rgba(243,235,219,0.5)'; rrect(BX + 162, BY + 32, 180 * E.outCubic(P(t, tB, 0.5)) + 1, 8, 4); c.fill();
+  c.fillStyle = 'rgba(243,235,219,0.25)'; c.fillRect(BX + 3, BY + 70, BWD - 6, 2);
+  c.restore();
+  // the page builds: hero, its lines and button, then three tiles, each on a beat of the verb
+  const st = (k) => P(t, tB + k * 0.12, 0.34);
+  build(BX + 24, BY + 90, BWD - 48, 150, 18, st(0), 'rgba(255,176,58,0.16)');
+  if (st(0) > 0.4) awning(BX + 50, BY + 116, 120, 100, t, cl((st(0) - 0.4) * 2));
+  build(BX + 200, BY + 122, 300, 16, 8, st(1), C.cream);
+  build(BX + 200, BY + 152, 380, 10, 5, st(1.5), 'rgba(243,235,219,0.5)');
+  build(BX + 200, BY + 172, 330, 10, 5, st(2), 'rgba(243,235,219,0.5)');
+  const bp = st(2.6);
+  if (bp > 0) { const s = E.outBack(bp, 2); c.save(); c.globalAlpha = GA * cl(bp * 3); c.translate(BX + 270, BY + 210); c.scale(s, s); rrect(-70, -16, 140, 32, 16); c.fillStyle = C.amber; c.fill(); c.restore(); }
+  for (let k = 0; k < 3; k++) {
+    const p = P(t, tW - 0.16 + k * 0.08, 0.32), x = BX + 24 + k * 220;
+    build(x, BY + 258, 202, 100, 14, p, 'rgba(243,235,219,0.08)');
+    if (p > 0.5) { const a = cl((p - 0.5) * 2); fillR(x + 18, BY + 276, 60, 44, 8, [C.teal, C.amber, C.blueL][k], 0.55 * a); fillR(x + 92, BY + 284, 90, 9, 4.5, 'rgba(243,235,219,0.55)', a); fillR(x + 92, BY + 304, 70, 7, 3.5, 'rgba(243,235,219,0.3)', a); }
+  }
+  // a soft shine passes over the finished page on "website,"
+  const sh = P(t, tW + 0.1, 0.7);
+  if (sh > 0 && sh < 1) { c.save(); rrect(BX, BY, BWD, BH, 26); c.clip(); const x = lerp(BX - 200, BX + BWD + 200, E.inOutSine(sh)); const g = c.createLinearGradient(x - 120, 0, x + 120, 0); g.addColorStop(0, 'rgba(255,240,215,0)'); g.addColorStop(0.5, `rgba(255,240,215,${0.16 * GA})`); g.addColorStop(1, 'rgba(255,240,215,0)'); c.fillStyle = g; c.fillRect(BX, BY, BWD, BH); c.restore(); }
+}
+// small line icons for the profile rows
+function icon(kind, x, y, a) {
+  c.save(); c.globalAlpha = GA * a; c.strokeStyle = C.cream; c.fillStyle = C.cream; c.lineWidth = 3; c.lineCap = 'round';
+  if (kind === 'clock') { c.beginPath(); c.arc(x, y, 12, 0, Math.PI * 2); c.stroke(); c.beginPath(); c.moveTo(x, y - 7); c.lineTo(x, y); c.lineTo(x + 6, y + 3); c.stroke(); }
+  if (kind === 'pin') { c.beginPath(); c.arc(x, y - 4, 9, Math.PI * 0.8, Math.PI * 2.2); c.lineTo(x, y + 12); c.closePath(); c.stroke(); }
+  if (kind === 'phone') handset(x, y, 0.75, C.cream);
+  c.restore();
+}
+function handset(x, y, s, col) {
+  c.save(); c.translate(x, y); c.scale(s, s); c.rotate(-Math.PI / 4);
+  c.strokeStyle = col; c.fillStyle = col; c.lineCap = 'round'; c.lineWidth = 8;
+  c.beginPath(); c.arc(0, 0, 15, Math.PI * 0.62, Math.PI * 1.38, false); c.stroke();
+  for (const a of [Math.PI * 0.62, Math.PI * 1.38]) { c.beginPath(); c.ellipse(15 * Math.cos(a), 15 * Math.sin(a), 6, 8, a, 0, Math.PI * 2); c.fill(); }
+  c.restore();
+}
+// sets up your Google profile: a business profile card fills in row by row, a pin drops on the map
+function profileCard(t, tS, tG, tP) {
+  const pf = E.inOutCubic(P(t, tS - 0.25, 0.4));
+  panel(BX, BY, BWD, BH, 26, pf);
+  if (pf <= 0) return;
+  // header: the plain words, set in our own type
+  const hq = E.outExpo(P(t, tG - ANT, 0.4));
+  dt(BW[6]('google').s + ' ' + bare(BW[6]('profile').s), { f: 'I', wt: 600, size: 34, ls: 0.02, color: C.cream, x: BX + 30, y: BY + 50, rv: hq, alpha: cl(hq * 3) });
+  // the map strip with roads and a pin dropping onto the shop
+  const mp = E.outCubic(P(t, tS - 0.05, 0.35));
+  if (mp > 0) {
+    c.save(); c.globalAlpha = GA * mp; rrect(BX + 24, BY + 74, BWD - 48, 104, 14); c.fillStyle = 'rgba(143,214,203,0.12)'; c.fill(); c.clip();
+    c.strokeStyle = 'rgba(243,235,219,0.22)'; c.lineWidth = 6;
+    c.beginPath(); c.moveTo(BX + 24, BY + 150); c.lineTo(BX + BWD, BY + 104); c.moveTo(BX + 260, BY + 74); c.lineTo(BX + 330, BY + 178); c.moveTo(BX + 470, BY + 74); c.lineTo(BX + 430, BY + 178); c.stroke();
+    c.lineWidth = 2; c.beginPath(); c.moveTo(BX + 24, BY + 100); c.lineTo(BX + BWD, BY + 160); c.stroke();
+    c.restore();
+    const pp = P(t, tG - 0.05, 0.34);
+    if (pp > 0) {
+      const pxp = BX + 380, pyp = BY + 146, drop = (1 - E.outBack(pp, 2)) * -120, rip = P(t, tG + 0.2, 0.7);
+      if (rip > 0 && rip < 1) { c.save(); c.globalAlpha = GA * 0.6 * (1 - rip); c.strokeStyle = C.amber; c.lineWidth = 3; c.beginPath(); c.ellipse(pxp, pyp + 3, 14 + 46 * rip, 5 + 12 * rip, 0, 0, Math.PI * 2); c.stroke(); c.restore(); }
+      c.save(); c.globalAlpha = GA * cl(pp * 4); c.translate(pxp, pyp + drop);
+      c.fillStyle = C.amber; c.beginPath(); c.arc(0, -36, 19, Math.PI * 0.82, Math.PI * 2.18); c.lineTo(0, 0); c.closePath(); c.fill();
+      c.fillStyle = C.navy; c.beginPath(); c.arc(0, -36, 7, 0, Math.PI * 2); c.fill(); c.restore();
+    }
+  }
+  // the business row: shopfront, name bars, then the info rows with line icons
+  const r1 = E.outCubic(P(t, tG + 0.05, 0.32));
+  if (r1 > 0) { awning(BX + 30, BY + 196, 70, 60, t, r1); fillR(BX + 122, BY + 208, 260 * r1, 16, 8, C.cream, r1); fillR(BX + 122, BY + 238, 180 * r1, 10, 5, 'rgba(243,235,219,0.5)', r1); }
+  ['clock', 'phone', 'pin'].forEach((k, i) => {
+    const a = E.outCubic(P(t, tP - 0.25 + i * 0.1, 0.3)); if (a <= 0) return;
+    const y = BY + 290 + (i % 2) * 52, x = BX + 44 + Math.floor(i / 2) * 330;
+    icon(k, x, y, a); fillR(x + 28, y - 5, (i === 1 ? 170 : 220) * a, 10, 5, 'rgba(243,235,219,0.5)', a);
+  });
+  // a tick draws on: set up
+  const tk = E.inOutCubic(P(t, tP + 0.1, 0.35));
+  if (tk > 0) {
+    const x = BX + BWD - 70, y = BY + 222;
+    c.save(); c.globalAlpha = GA; c.lineWidth = 5; c.lineCap = 'round'; c.lineJoin = 'round'; c.strokeStyle = C.teal;
+    c.beginPath(); c.arc(x, y, 30, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * tk); c.stroke();
+    const k2 = cl((tk - 0.4) / 0.6);
+    if (k2 > 0) { c.beginPath(); c.moveTo(x - 13, y + 1); const m = [x - 3, y + 11], e = [x + 15, y - 10]; if (k2 < 0.4) c.lineTo(lerp(x - 13, m[0], k2 / 0.4), lerp(y + 1, m[1], k2 / 0.4)); else { c.lineTo(m[0], m[1]); c.lineTo(lerp(m[0], e[0], (k2 - 0.4) / 0.6), lerp(m[1], e[1], (k2 - 0.4) / 0.6)); } c.stroke(); }
+    c.restore();
+  }
+}
+// answers your calls and chats: the phone rings and is answered; a chat panel slides in and the reply arrives
+function callsAndChats(t, tA, tC, tCh) {
+  const tPick = tC + 0.1, chIn = E.inOutCubic(P(t, tCh - 0.32, 0.36));
+  const pw = 260, phh = 380, py = 522, px = lerp(CX - pw / 2, BX + 10, chIn);
+  const ph = E.outCubic(P(t, tA - 0.3, 0.4));
+  if (ph <= 0) return;
+  const ringing = t >= tA - 0.1 && t < tPick;
+  const wig = ringing ? 0.035 * Math.sin(t * 46) : 0;
+  // ring waves around the phone while it rings
+  for (let k = 0; k < 4; k++) {
+    const u = P(t, tA - 0.15 + k * 0.16, 0.55); if (u <= 0 || u >= 1 || t > tPick + 0.3) continue;
+    const g = 1 + 0.1 * E.outCubic(u);
+    c.save(); c.globalAlpha = GA * 0.45 * (1 - u); c.translate(px + pw / 2, py + phh / 2); c.scale(g, g);
+    rrect(-pw / 2, -phh / 2, pw, phh, 40); c.lineWidth = 3; c.strokeStyle = C.blueL; c.stroke(); c.restore();
+  }
+  c.save(); c.globalAlpha = GA * cl(ph * 2); c.translate(px + pw / 2, py + phh / 2); c.rotate(wig); c.translate(-(px + pw / 2), -(py + phh / 2));
+  rrect(px, py, pw, phh, 40); c.fillStyle = '#0b1a38'; c.fill(); c.lineWidth = 4; c.strokeStyle = C.cream; c.stroke();
+  rrect(px + pw / 2 - 36, py + 16, 72, 14, 7); c.fillStyle = 'rgba(243,235,219,0.35)'; c.fill();
+  // caller: a generic silhouette in a circle
+  const ax = px + pw / 2, ay = py + 125, ar = 46, picked = E.outCubic(P(t, tPick, 0.3));
+  c.save(); c.beginPath(); c.arc(ax, ay, ar, 0, Math.PI * 2); c.fillStyle = 'rgba(243,235,219,0.12)'; c.fill(); c.clip();
+  c.fillStyle = 'rgba(243,235,219,0.55)'; c.beginPath(); c.arc(ax, ay - 10, 18, 0, Math.PI * 2); c.fill();
+  c.beginPath(); c.ellipse(ax, ay + 44, 34, 30, 0, Math.PI, Math.PI * 2); c.fill(); c.restore();
+  if (picked > 0) { c.lineWidth = 4; c.strokeStyle = C.teal; c.globalAlpha = GA * picked; c.beginPath(); c.arc(ax, ay, ar + 8, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * picked); c.stroke(); c.globalAlpha = GA; }
+  fillR(px + pw / 2 - 70, py + 196, 140, 12, 6, 'rgba(243,235,219,0.55)');
+  // the answer button pulses while ringing, then the call is live: a voice waveform
+  const bA = 1 - picked;
+  if (bA > 0) {
+    const pul = ringing ? 1 + 0.12 * Math.abs(Math.sin(t * 9)) : 1;
+    c.save(); c.globalAlpha = GA * bA; c.translate(px + pw / 2, py + phh - 66); c.scale(pul + 0.6 * picked, pul + 0.6 * picked);
+    c.fillStyle = '#3fbf7f'; c.beginPath(); c.arc(0, 0, 34, 0, Math.PI * 2); c.fill(); handset(0, 0, 0.9, '#fff'); c.restore();
+  }
+  if (picked > 0) {
+    c.save(); c.globalAlpha = GA * picked; c.fillStyle = C.teal;
+    for (let k = 0; k < 13; k++) { const hgt = 8 + 40 * Math.abs(noise1(t * 7 + k * 0.9, k)) * picked; rrect(px + 36 + k * 15, py + 268 - hgt / 2, 8, hgt, 4); c.fill(); }
+    c.restore();
+  }
+  c.restore();
+  // the chat panel, a speech bubble shape, slides in on "chats"
+  if (chIn <= 0) return;
+  const cx0 = BX + 300, cw = BWD - 300, cy0 = 540, ch = 380, off = (1 - chIn) * 420;
+  c.save(); c.globalAlpha = GA * cl(chIn * 2); c.translate(off, 0);
+  rrect(cx0, cy0, cw, ch, 30); c.fillStyle = 'rgba(8,16,34,0.85)'; c.fill(); c.lineWidth = 3; c.strokeStyle = C.cream; c.stroke();
+  c.beginPath(); c.moveTo(cx0 + 50, cy0 + ch - 2); c.lineTo(cx0 + 26, cy0 + ch + 34); c.lineTo(cx0 + 96, cy0 + ch - 2); c.closePath(); c.fillStyle = 'rgba(8,16,34,0.85)'; c.fill();
+  c.beginPath(); c.moveTo(cx0 + 50, cy0 + ch); c.lineTo(cx0 + 26, cy0 + ch + 34); c.lineTo(cx0 + 96, cy0 + ch); c.stroke();
+  // header: a small chat bubble glyph
+  c.fillStyle = C.blueL; rrect(cx0 + 24, cy0 + 22, 46, 32, 12); c.fill(); c.beginPath(); c.moveTo(cx0 + 32, cy0 + 50); c.lineTo(cx0 + 28, cy0 + 64); c.lineTo(cx0 + 46, cy0 + 52); c.fill();
+  c.fillStyle = 'rgba(243,235,219,0.5)'; rrect(cx0 + 86, cy0 + 32, 140, 11, 5.5); c.fill();
+  c.fillStyle = 'rgba(243,235,219,0.2)'; c.fillRect(cx0 + 3, cy0 + 76, cw - 6, 2);
+  c.restore();
+  // bubbles: a question arrives, typing dots, the reply lands; a second question, answered again
+  const bub = (tm, rep, y, w) => {
+    const q = E.outBack(P(t, tm, 0.24), 1.6); if (q <= 0) return;
+    const x = rep ? cx0 + cw - 22 - w : cx0 + 22;
+    c.save(); c.globalAlpha = GA * cl(q * 3); c.translate(off, 0); c.translate(rep ? x + w : x, y + 26); c.scale(q, q); c.translate(-(rep ? x + w : x), -(y + 26));
+    rrect(x, y, w, 52, 24); c.fillStyle = rep ? C.blue : 'rgba(243,235,219,0.16)'; c.fill();
+    c.fillStyle = rep ? 'rgba(255,255,255,0.85)' : 'rgba(243,235,219,0.55)';
+    rrect(x + 18, y + 15, w - 46, 8, 4); c.fill(); rrect(x + 18, y + 30, w - 80, 7, 3.5); c.fill();
+    c.restore();
+  };
+  bub(tCh - 0.22, 0, cy0 + 96, 230);
+  const dots = P(t, tCh - 0.02, 0.01) * (1 - P(t, tCh + 0.26, 0.01));
+  if (dots > 0) { c.save(); c.globalAlpha = GA; c.translate(off, 0); rrect(cx0 + cw - 112, cy0 + 166, 90, 46, 23); c.fillStyle = C.blue; c.fill(); c.fillStyle = '#fff'; for (let k = 0; k < 3; k++) { c.globalAlpha = GA * (0.4 + 0.6 * Math.abs(Math.sin(t * 9 - k * 0.8))); c.beginPath(); c.arc(cx0 + cw - 86 + k * 19, cy0 + 189, 5, 0, Math.PI * 2); c.fill(); } c.restore(); }
+  bub(tCh + 0.26, 1, cy0 + 164, 250);
+  bub(tCh + 0.5, 0, cy0 + 232, 200);
+  bub(tCh + 0.72, 1, cy0 + 300, 220);
+}
+// and books the job: a calendar, a day and a time slot are picked, the Booked stamp lands on "job,"
+function calendarCard(t, tBk, tJ) {
+  const pf = E.inOutCubic(P(t, tBk - 0.3, 0.4));
+  panel(BX, BY, BWD, BH, 26, pf);
+  if (pf <= 0) return;
+  // header: a calendar glyph with its rings, a month bar (no words)
+  c.save(); c.globalAlpha = GA * pf;
+  rrect(BX + 28, BY + 30, 44, 40, 7); c.lineWidth = 3; c.strokeStyle = C.cream; c.stroke(); c.fillStyle = C.amber; c.fillRect(BX + 29, BY + 31, 42, 11);
+  c.lineWidth = 4; c.lineCap = 'round'; c.beginPath(); c.moveTo(BX + 40, BY + 24); c.lineTo(BX + 40, BY + 36); c.moveTo(BX + 60, BY + 24); c.lineTo(BX + 60, BY + 36); c.stroke();
+  c.fillStyle = 'rgba(243,235,219,0.55)'; rrect(BX + 90, BY + 42, 160, 12, 6); c.fill();
+  c.fillStyle = 'rgba(243,235,219,0.2)'; c.fillRect(BX + 3, BY + 88, BWD - 6, 2);
+  c.restore();
+  // the month grid; the chosen day pops amber on "books"
+  const pick = E.outBack(P(t, tBk - 0.02, 0.28), 2);
+  for (let r = 0; r < 4; r++) for (let k = 0; k < 7; k++) {
+    const a = E.outCubic(P(t, tBk - 0.28 + (r * 7 + k) * 0.008, 0.25)); if (a <= 0) continue;
+    const x = BX + 28 + k * 54, y = BY + 112 + r * 64, chosen = r === 2 && k === 4;
+    fillR(x, y, 44, 50, 9, 'rgba(243,235,219,0.08)', a);
+    if (chosen && pick > 0) { c.save(); c.globalAlpha = GA; c.translate(x + 22, y + 25); c.scale(pick, pick); rrect(-22, -25, 44, 50, 9); c.fillStyle = C.amber; c.fill(); c.restore(); }
+  }
+  // three time slots; the middle one fills on "books", then the stamp
+  for (let i = 0; i < 3; i++) {
+    const a = E.outCubic(P(t, tBk - 0.2 + i * 0.05, 0.3)); if (a <= 0) continue;
+    const x = BX + 428, y = BY + 112 + i * 84, sel = i === 1;
+    const f = sel ? E.outCubic(P(t, tBk + 0.12, 0.3)) : 0;
+    c.save(); c.globalAlpha = GA * a; rrect(x, y, 236, 62, 14); c.lineWidth = 2.5; c.strokeStyle = sel && f > 0 ? C.amber : 'rgba(243,235,219,0.45)'; c.stroke();
+    if (f > 0) { c.save(); c.clip(); c.fillStyle = 'rgba(255,176,58,0.3)'; c.fillRect(x, y, 236 * f, 62); c.restore(); }
+    icon('clock', x + 32, y + 31, 1); c.fillStyle = 'rgba(243,235,219,0.5)'; rrect(x + 58, y + 26, 120, 10, 5); c.fill();
+    c.restore();
+  }
+  const qs = P(t, tJ + 0.04, 0.2);
+  if (qs > 0) {
+    const sx = BX + 546, sy = BY + 238, s = lerp(1.9, 1, E.outQuart(qs));
+    c.save(); c.globalAlpha = GA * cl(qs * 4); c.translate(sx, sy); c.rotate(-0.16); c.scale(s, s);
+    rrect(-108, -42, 216, 84, 12); c.fillStyle = 'rgba(8,16,34,0.9)'; c.fill(); c.lineWidth = 5; c.strokeStyle = C.amber; c.stroke();
+    rrect(-98, -32, 196, 64, 8); c.lineWidth = 2; c.stroke();
+    c.font = '700 46px Inst'; c.letterSpacing = '2px'; c.fillStyle = C.amber; c.textAlign = 'center'; c.fillText('Booked', 0, 16);
+    c.globalCompositeOperation = 'source-atop'; c.fillStyle = 'rgb(8,16,34)'; const r = rng(91);
+    for (let i = 0; i < 140; i++) { c.globalAlpha = 0.5 * r(); c.fillRect(-110 + r() * 220, -44 + r() * 88, 1 + r() * 3, 1 + r() * 3); }
+    c.restore();
+  }
+}
 function beat6(t) {
   const b = BW[6];
   const tLet = b('let').t;
-  const tDay = b('day').t, tNight = b('night').t, tB = b('busier.ca').t;
+  const tNight = b('night').t, tB = b('busier.ca').t;
   const tClear = Math.min(tNight + 0.2, tB - 0.5);
   // Your one thing is the work.
   const wOut = E.inCubic(P(t, tLet - 0.12, 0.32));
@@ -694,8 +918,14 @@ function beat6(t) {
     }
   });
   if (t < tLet - ANT) return;
-  const tOne = b('one', 1).t, tSys = b('system').t, tThat = b('that').t, tGets = b('gets').t, tFound = b('found').t;
-  const tAns = b('answers').t, tEvery = b('every').t, tCust = b('customer').t, tAnd = b('and').t, tJob = b('job').t;
+  const tOne = b('one', 1).t, tSys = b('system').t, tBuilds = b('builds').t, tWeb = b('website').t;
+  const tSets = b('sets').t, tGoo = b('google').t, tProf = b('profile').t;
+  const tAns = b('answers').t, tCalls = b('calls').t, tChats = b('chats').t;
+  const tBooks = b('books').t, tJob = b('job').t;
+  // carousel cuts between the features: each lands just before its verb is spoken
+  const T0 = tBuilds - 0.1, T1 = tSets - 0.12, T2 = tAns - 0.12, T3 = tBooks - 0.12;
+  const slide = (tIn, tOut) => 760 * (1 - E.inOutCubic(P(t, tIn - 0.18, 0.36))) - (tOut ? 760 * E.inOutCubic(P(t, tOut - 0.18, 0.36)) : 0);
+  const on = (tIn, tOut) => t >= tIn - 0.2 && (!tOut || t < tOut + 0.2);
   const clr = E.inCubic(P(t, tClear, 0.3));
   group(CX, 820, 1 - 0.14 * clr, 0, 40 * clr, 0, 1 - clr, () => {
     // header: Let Busier handle the rest: holds the middle, then gives way to ONE SYSTEM
@@ -705,122 +935,36 @@ function beat6(t) {
       const h = { f: 'I', wt: 600, size: 50, color: C.cream };
       line(['let', 'busier', 'handle', 'the', 'rest'].map((k) => ({ s: b(k, k === 'the' ? 1 : 0).s, t: b(k, k === 'the' ? 1 : 0).t, o: k === 'busier' ? { ...h, color: C.blueL } : h })), CX, 410, 'center', t, { gap: 0.28 });
     });
-    // ONE SYSTEM: big in the middle, then it rises to head the page; DAY and NIGHT. takes its place
-    const sUp = E.inOutCubic(P(t, tGets - 0.42, 0.34)), sOut = E.inCubic(P(t, b('day').t - 0.2, 0.26));
+    // ONE SYSTEM that: big in the middle, rises to head the page as the first feature arrives; DAY and NIGHT. takes its place
+    const sUp = E.inOutCubic(P(t, T0 - 0.22, 0.36)), sOut = E.inCubic(P(t, b('day').t - 0.2, 0.26));
     group(CX, 440, lerp(1, 0.42, sUp), 0, lerp(300, 0, sUp) - 120 * sOut, 0, 1 - sOut, () => {
       const oS = { f: 'B', size: 250, color: C.cream };
       oS.size = fit(up(b('one', 1).s) + ' ' + up(b('system').s), oS, 690);
       line([{ s: up(b('one', 1).s), t: tOne, o: { ...oS, color: C.amber } }, { s: up(b('system').s), t: tSys, o: oS }], CX, 520, 'center', t, { gap: 0.32 });
     });
-    if (t >= tDay - ANT) {
-      line([{ s: up(b('day').s), t: tDay, o: { f: 'B', size: 150, color: C.amber } }, { s: b('and', 1).s, t: b('and', 1).t, o: { f: 'P', size: 76, color: C.creamD } }, { s: up(b('night').s), t: tNight, o: { f: 'B', size: 150, color: C.cream } }], CX, 445, 'center', t, { gap: 0.3 });
+    if (t >= b('day').t - ANT) {
+      line([{ s: up(b('day').s), t: b('day').t, o: { f: 'B', size: 150, color: C.amber } }, { s: b('and', 2).s, t: b('and', 2).t, o: { f: 'P', size: 76, color: C.creamD } }, { s: up(b('night').s), t: b('night').t, o: { f: 'B', size: 150, color: C.cream } }], CX, 445, 'center', t, { gap: 0.3 });
     }
-    // gets you FOUND: a search panel; the shop rises to the top result and a pin drops on it
-    const fOut = E.inCubic(P(t, tAns - 0.32, 0.3));
-    if (t >= tThat - ANT) group(CX, 800, 1, -760 * fOut, 0, 0, 1 - fOut, () => {
-      const bx = 140, by = 520, bw = 690, bh = 360;
-      const pf = E.inOutCubic(P(t, tGets - 0.12, 0.4));
-      if (pf > 0) {
-        c.save(); c.globalAlpha = GA * 0.92 * pf; rrect(bx, by, bw, bh, 26); c.fillStyle = 'rgba(8,16,34,0.78)'; c.fill(); c.restore();
-        drawOn(bx, by, bw, bh, 26, pf, C.cream, 3);
-        // search bar with a magnifier and a typed line (no words, no marks)
-        const sb = E.outCubic(P(t, tGets - 0.04, 0.3));
-        c.save(); c.globalAlpha = GA * sb;
-        rrect(bx + 24, by + 24, bw - 48, 64, 32); c.fillStyle = 'rgba(243,235,219,0.09)'; c.fill(); c.lineWidth = 2; c.strokeStyle = 'rgba(243,235,219,0.6)'; c.stroke();
-        c.lineWidth = 4; c.strokeStyle = C.cream; c.beginPath(); c.arc(bx + 62, by + 53, 13, 0, Math.PI * 2); c.stroke();
-        c.beginPath(); c.moveTo(bx + 72, by + 63); c.lineTo(bx + 84, by + 75); c.stroke();
-        const ty = E.outCubic(P(t, tGets - 0.1, 0.5));
-        c.fillStyle = 'rgba(243,235,219,0.55)'; rrect(bx + 102, by + 49, 300 * ty + 1, 10, 5); c.fill();
-        if (Math.floor(t * 2.5) % 2 === 0) c.fillRect(bx + 108 + 300 * ty, by + 38, 3, 32);
-        c.restore();
-        // results: two generic rows and the shop, which climbs from third to first
-        const k = E.inOutCubic(P(t, tGets + 0.05, Math.max(0.35, tFound - tGets - 0.05)));
-        const rowY = (pos) => by + 112 + pos * 80;
-        const rows = [[0, lerp(0, 1, k)], [1, lerp(1, 2, k)], [2, lerp(2, 0, k)]];
-        rows.forEach(([id, pos]) => {
-          const ra = E.outCubic(P(t, tGets - 0.15 + id * 0.06, 0.3)); if (ra <= 0) return;
-          const shop = id === 2, y = rowY(pos), sc = shop ? 1 + 0.04 * Math.sin(Math.PI * k) : 1;
-          c.save(); c.globalAlpha = GA * ra; c.translate(bx + bw / 2, y + 33); c.scale(sc, sc); c.translate(-(bx + bw / 2), -(y + 33));
-          rrect(bx + 24, y, bw - 48, 66, 14); c.fillStyle = shop ? 'rgba(255,176,58,0.16)' : 'rgba(243,235,219,0.06)'; c.fill();
-          if (shop) { c.lineWidth = 2.5; c.strokeStyle = C.amber; c.stroke(); }
-          c.fillStyle = shop ? C.cream : 'rgba(243,235,219,0.35)';
-          rrect(bx + 120, y + 18, shop ? 260 : 220 - id * 40, 11, 5); c.fill();
-          c.fillStyle = shop ? 'rgba(243,235,219,0.6)' : 'rgba(243,235,219,0.2)';
-          rrect(bx + 120, y + 39, shop ? 360 : 300 - id * 30, 8, 4); c.fill();
-          c.restore();
-          if (shop) awning(bx + 42, y + 10, 58, 46, t, ra);
-          else { c.save(); c.globalAlpha = GA * ra * 0.4; c.fillStyle = C.cream; rrect(bx + 46, y + 14, 50, 38, 8); c.fill(); c.restore(); }
-        });
-        // the pin drops onto the shop on "found"
-        const pp = P(t, tFound - 0.12, 0.34);
-        if (pp > 0) {
-          const pxp = bx + bw - 86, pyp = rowY(0) + 30, drop = (1 - E.outBack(pp, 2)) * -160;
-          const rip = P(t, tFound + 0.1, 0.7);
-          if (rip > 0 && rip < 1) { c.save(); c.globalAlpha = GA * 0.6 * (1 - rip); c.strokeStyle = C.amber; c.lineWidth = 3; c.beginPath(); c.ellipse(pxp, pyp + 4, 18 + 60 * rip, 6 + 18 * rip, 0, 0, Math.PI * 2); c.stroke(); c.restore(); }
-          c.save(); c.globalAlpha = GA * cl(pp * 4); c.translate(pxp, pyp + drop);
-          c.fillStyle = C.amber; c.beginPath(); c.arc(0, -46, 24, Math.PI * 0.82, Math.PI * 2.18); c.lineTo(0, 0); c.closePath(); c.fill();
-          c.fillStyle = C.navy; c.beginPath(); c.arc(0, -46, 9, 0, Math.PI * 2); c.fill(); c.restore();
-        }
-      }
-      const sm = { f: 'P', size: 76, color: C.creamD };
-      line([{ s: b('that').s, t: tThat, o: sm }, { s: b('gets').s, t: tGets, o: sm }, { s: b('you').s, t: b('you').t, o: sm }], 142, 990, 'left', t);
-      const qF = P(t, tFound - ANT, 0.24);
-      if (qF > 0) dt(up(b('found').s), { f: 'B', size: 230, color: C.amber, x: 140, y: 1200, align: 'left', sc: lerp(1.3, 1, E.outQuart(qF)), alpha: cl(qF * 4) });
+    // 1. builds your WEBSITE,
+    if (on(T0, T1)) group(CX, 800, 1, slide(T0, T1), 0, 0, 1, () => {
+      featureWords(t, [['builds'], ['your', 1]], [[up(b('website').s), tWeb, C.amber]]);
+      websiteCard(t, tBuilds, tWeb);
     });
-    // ANSWERS every customer: the phone rings and answers each one
-    const ph = E.outCubic(P(t, tAns - 0.34, 0.42));
-    if (ph > 0) {
-      const pw = 300, phh = 470, px = CX - pw / 2 + (1 - ph) * 700, py = 515;
-      for (let k = 0; k < 3; k++) {
-        const u = P(t, tAns - 0.25 + k * 0.14, 0.6);
-        if (u <= 0 || u >= 1) continue;
-        const g = 1 + 0.22 * E.outCubic(u);
-        c.save(); c.globalAlpha = GA * 0.5 * (1 - u); c.translate(px + pw / 2, py + phh / 2); c.scale(g, g);
-        rrect(-pw / 2, -phh / 2, pw, phh, 42); c.lineWidth = 3; c.strokeStyle = C.blueL; c.stroke(); c.restore();
-      }
-      c.save(); c.globalAlpha = GA * cl(ph * 2); rrect(px, py, pw, phh, 42); c.fillStyle = '#0b1a38'; c.fill();
-      c.lineWidth = 4; c.strokeStyle = C.cream; c.stroke();
-      rrect(px + pw / 2 - 40, py + 16, 80, 16, 8); c.fillStyle = 'rgba(243,235,219,0.35)'; c.fill();
-      // screen: incoming messages from different customers, each answered
-      rrect(px + 12, py + 44, pw - 24, phh - 58, 30); c.clip();
-      const scroll = -170 * E.inOutCubic(P(t, tAnd - 0.15, 0.4));
-      const msgs = [[tAns - 0.06, 0, C.teal], [tAns + 0.16, 1], [tEvery - 0.04, 0, C.amber], [tEvery + 0.18, 1], [tCust - 0.04, 0, C.cream], [tCust + 0.2, 1]];
-      msgs.forEach(([tm, rep, av], i) => {
-        const q = E.outBack(P(t, tm, 0.26), 1.6); if (q <= 0) return;
-        const y = py + 66 + i * 62 + scroll, w = rep ? 150 : 176, x = rep ? px + pw - 26 - w : px + 62;
-        c.save(); c.globalAlpha = GA * cl(q * 3); c.translate(rep ? x + w : x, y + 25); c.scale(q, q); c.translate(-(rep ? x + w : x), -(y + 25));
-        rrect(x, y, w, 50, 25); c.fillStyle = rep ? C.blue : 'rgba(243,235,219,0.14)'; c.fill();
-        c.fillStyle = rep ? 'rgba(255,255,255,0.85)' : 'rgba(243,235,219,0.5)';
-        rrect(x + 18, y + 15, w - 52, 8, 4); c.fill(); rrect(x + 18, y + 29, w - 84, 7, 3.5); c.fill();
-        if (!rep) { c.fillStyle = av; c.beginPath(); c.arc(px + 40, y + 25, 15, 0, Math.PI * 2); c.fill(); }
-        c.restore();
-      });
-      c.restore();
-      // Booked stamp lands on the phone on "job,"
-      const qs = P(t, tJob + 0.12, 0.2);
-      if (qs > 0) {
-        const sx = px + pw / 2, sy = py + 360, s = lerp(1.9, 1, E.outQuart(qs));
-        c.save(); c.globalAlpha = GA * cl(qs * 4); c.translate(sx, sy); c.rotate(-0.16); c.scale(s, s);
-        rrect(-104, -42, 208, 84, 12); c.lineWidth = 5; c.strokeStyle = C.amber; c.stroke();
-        rrect(-94, -32, 188, 64, 8); c.lineWidth = 2; c.stroke();
-        c.font = '700 46px Inst'; c.letterSpacing = '2px'; c.fillStyle = C.amber; c.textAlign = 'center'; c.fillText('Booked', 0, 16);
-        c.globalCompositeOperation = 'destination-out'; const r = rng(91);
-        for (let i = 0; i < 140; i++) { c.globalAlpha = 0.5 * r(); c.fillRect(-106 + r() * 212, -44 + r() * 88, 1 + r() * 3, 1 + r() * 3); }
-        c.restore();
-      }
-    }
-    // the words under the phone: ANSWERS every customer, swapped for: and BOOKS the job,
-    const aOut = E.inCubic(P(t, tAnd - 0.16, 0.24));
-    group(CX, 1130, 1, 0, 60 * aOut, 0, 1 - aOut, () => {
-      const qA = P(t, tAns - ANT, 0.24);
-      if (qA > 0) dt(up(b('answers').s), { f: 'B', size: 170, color: C.amber, x: CX, y: 1135, align: 'center', sc: lerp(1.3, 1, E.outQuart(qA)), alpha: cl(qA * 4) });
-      const sm = { f: 'P', size: 78, color: C.creamD };
-      line([{ s: b('every').s, t: tEvery, o: sm }, { s: b('customer').s, t: tCust, o: sm }], CX, 1228, 'center', t);
+    // 2. sets up your GOOGLE PROFILE,
+    if (on(T1, T2)) group(CX, 800, 1, slide(T1, T2), 0, 0, 1, () => {
+      featureWords(t, [['sets'], ['up'], ['your', 2]], [[up(b('google').s), tGoo, C.cream], [up(b('profile').s), tProf, C.amber]]);
+      profileCard(t, tSets, tGoo, tProf);
     });
-    if (t >= tAnd - ANT) {
-      const it = { f: 'P', size: 78, color: C.creamD };
-      line([{ s: b('and').s, t: tAnd, o: it }, { s: up(b('books').s), t: b('books').t, o: { f: 'B', size: 170, color: C.cream } }, { s: b('the', 2).s, t: b('the', 2).t, o: it }, { s: b('job').s, t: tJob, o: it }], CX, 1150, 'center', t, { gap: 0.3 });
-    }
+    // 3. answers your CALLS and CHATS,
+    if (on(T2, T3)) group(CX, 800, 1, slide(T2, T3), 0, 0, 1, () => {
+      featureWords(t, [['answers'], ['your', 3]], [[up(b('calls').s), tCalls, C.amber], [b('and').s, b('and').t, null], [up(b('chats').s), tChats, C.cream]]);
+      callsAndChats(t, tAns, tCalls, tChats);
+    });
+    // 4. and BOOKS the job,
+    if (on(T3)) group(CX, 800, 1, slide(T3), 0, 0, 1, () => {
+      featureWords(t, [['and', 1]], [[up(b('books').s), tBooks, C.amber], [b('the', 2).s, b('the', 2).t, null], [up(b('job').s), tJob, C.cream]]);
+      calendarCard(t, tBooks, tJob);
+    });
   });
   // the lockup
   if (t >= tB - 0.5) lockup(t, tB);
@@ -837,7 +981,8 @@ function beat6(t) {
   hit(Math.max(b4('users').t + 0.45, b4('ten').t + 1.1) - 0.2, 0.5);
   hit(Math.max(b4('late').t + 0.3, b4('one').t + 1.05) - 0.2, 0.9);
   hit(b5('one').t, 0.6); hit(b5('friends').t, 0.35);
-  hit(b6('work').t, 0.6); hit(b6('found').t + 0.05, 0.3); hit(b6('job').t + 0.2, 0.55); hit(b6('busier.ca').t, 0.3);
+  hit(b6('work').t, 0.6); hit(b6('website').t, 0.25); hit(b6('profile').t, 0.25); hit(b6('calls').t + 0.12, 0.3);
+  hit(b6('chats').t, 0.2); hit(b6('job').t + 0.12, 0.55); hit(b6('busier.ca').t, 0.3);
 })();
 
 // ------------------------------------------------------------------ frame
