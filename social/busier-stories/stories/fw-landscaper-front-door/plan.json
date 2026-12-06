@@ -1,0 +1,371 @@
+{
+ "theme": "fix",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "labels": [
+     null,
+     null,
+     null,
+     "Budget.",
+     "Fax number."
+    ]
+   },
+   "beat": 0,
+   "view": [
+    1.0,
+    430
+   ],
+   "down": "@losing",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 150,
+     "y": 760,
+     "size": 110,
+     "color": "#ff4d4d",
+     "rot": -0.06
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "labels": [
+     null,
+     null,
+     null,
+     "Budget.",
+     "Fax number."
+    ]
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    1.0,
+    430
+   ],
+   "view2": [
+    1.6,
+    70
+   ],
+   "zoom": "@menu",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      70,
+      30,
+      190,
+      24
+     ],
+     "at": "@tiny"
+    },
+    {
+     "kind": "circle",
+     "box": [
+      280,
+      22,
+      140,
+      42
+     ],
+     "at": "@picture"
+    }
+   ],
+   "tap": "@tap",
+   "tapAt": [
+    350,
+    43
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "labels": [
+     null,
+     null,
+     null,
+     "Budget.",
+     "Fax number."
+    ],
+    "fix": "button",
+    "button": "Call, or book"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.6,
+    70
+   ],
+   "fixAt": "@big",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      65,
+      13,
+      300,
+      60
+     ],
+     "at": "@book",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "labels": [
+     null,
+     null,
+     null,
+     "Budget.",
+     "Fax number."
+    ],
+    "button": "Call, or book"
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.6,
+    70
+   ],
+   "view2": [
+    1.15,
+    290
+   ],
+   "zoom": "@first",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      100,
+      390,
+      370
+     ],
+     "at": "@ages",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "labels": [
+     null,
+     null,
+     null,
+     "Budget.",
+     "Fax number."
+    ],
+    "button": "Call, or book",
+    "fix": "photo"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.15,
+    290
+   ],
+   "fixAt": "@sharp",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      100,
+      390,
+      370
+     ],
+     "at": "@blink",
+     "ok": true,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "labels": [
+     null,
+     null,
+     null,
+     "Budget.",
+     "Fax number."
+    ],
+    "button": "Call, or book",
+    "photo": true
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.15,
+    290
+   ],
+   "view2": [
+    1.0,
+    430
+   ],
+   "zoom": "@Problem",
+   "scroll": [
+    "@contact",
+    0,
+    520,
+    2.0
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      950,
+      380,
+      86
+     ],
+     "at": "@Budget"
+    },
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      1050,
+      380,
+      86
+     ],
+     "at": "@Fax"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "labels": [
+     null,
+     null,
+     null,
+     "Budget.",
+     "Fax number."
+    ],
+    "button": "Call, or book",
+    "photo": true,
+    "fix": "short",
+    "shortLabels": [
+     "Name,",
+     "phone,",
+     "what you need."
+    ]
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.0,
+    430
+   ],
+   "fixAt": "@three",
+   "scroll": [
+    "@Fix",
+    520,
+    250,
+    0.6
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      640,
+      390,
+      470
+     ],
+     "at": "@need",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@booking",
+   "key": [
+    "booking"
+   ],
+   "size": 92,
+   "y": 820,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@How",
+    "@phone"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#3",
+     "to": "@needed"
+    },
+    {
+     "from": "@a#4",
+     "to": "@phones"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

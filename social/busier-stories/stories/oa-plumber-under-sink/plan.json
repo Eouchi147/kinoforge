@@ -1,0 +1,153 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run my plumbing business alone. I miss calls when I am under a sink."
+    },
+    {
+     "at": "@b0:Do",
+     "side": "in",
+     "text": "Do I need to hire someone?"
+    },
+    {
+     "at": "@b1:First",
+     "side": "out",
+     "text": "First, count what you miss."
+    },
+    {
+     "at": "@b1:Your",
+     "side": "out",
+     "text": "Your call log already knows.",
+     "rich": {
+      "kind": "log",
+      "at": "@b1:call"
+     }
+    },
+    {
+     "at": "@b2:A",
+     "side": "out",
+     "text": "A call at night is often an emergency.",
+     "rich": {
+      "kind": "night"
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option one: voicemail.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Free",
+        "at": "@b3:Free"
+       }
+      ],
+      "cons": [
+       {
+        "text": "many callers will not wait",
+        "at": "@b3:many"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option two: hire someone to answer.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "It works",
+        "at": "@b4:works"
+       }
+      ],
+      "cons": [
+       {
+        "text": "only during their hours",
+        "at": "@b4:only"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b5:Option",
+     "side": "out",
+     "text": "Option three: an AI receptionist.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "answers every call",
+        "at": "@b5:answers"
+       },
+       {
+        "text": "day and night",
+        "at": "@b5:day"
+       },
+       {
+        "text": "books the job",
+        "at": "@b5:books"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b6:the",
+     "side": "out",
+     "hi": true,
+     "text": "The first business to answer often gets the job."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@else",
+   "key": [
+    "choosing"
+   ],
+   "size": 96,
+   "y": 820
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@an",
+     "to": "@work"
+    },
+    {
+     "from": "@each",
+     "to": "@phone"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

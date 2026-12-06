@@ -1,0 +1,125 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "kitchen",
+   "beat": 0,
+   "loves": "@loves",
+   "search": "@search",
+   "query": "cakes",
+   "nothing": "@nothing",
+   "nothingWords": [
+    "@nothing",
+    "@up"
+   ]
+  },
+  {
+   "kind": "profile",
+   "beat": 1,
+   "head": "Google Business Profile",
+   "intro": [
+    "@step",
+    "@one"
+   ],
+   "key": [
+    "one"
+   ],
+   "free": "@free",
+   "freeWord": "free",
+   "steps": [
+    {
+     "at": "@b2:Pick",
+     "title": "Category",
+     "panel": "category",
+     "value": "cakes",
+     "exact": "@b2:exact"
+    },
+    {
+     "at": "@b3:Add",
+     "title": "Area",
+     "panel": "area",
+     "hidden": "@b3:hidden",
+     "hiddenWords": [
+      "@b3:address",
+      "@b3:hidden"
+     ]
+    },
+    {
+     "at": "@b4:Add",
+     "title": "Hours",
+     "panel": "hours"
+    },
+    {
+     "at": "@b4:photos",
+     "title": "Photos",
+     "panel": "photos",
+     "cues": [
+      "@b4:photos",
+      "@b4:best",
+      "@b4:good"
+     ],
+     "light": "@b4:light"
+    },
+    {
+     "at": "@b5:Describe",
+     "title": "Describe",
+     "panel": "describe",
+     "value": "cakes on weekends",
+     "search": "@b5:search"
+    },
+    {
+     "at": "@b6:Google",
+     "title": "Verify",
+     "panel": "verify",
+     "verify": "@b6:verify",
+     "same": "@b6:same",
+     "sameWords": [
+      "@b6:same",
+      "@b6:day"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@nobody",
+   "to": "@find",
+   "key": [
+    "find"
+   ],
+   "size": 96,
+   "y": 800,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Is",
+    "@yet"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@photos"
+    },
+    {
+     "from": "@a#2",
+     "to": "@phones"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

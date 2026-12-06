@@ -1,0 +1,983 @@
+// kinds.js: the five series themes and every scene kind the Explain engine can draw.
+// Coordinates are 1080x1920 design units. The picture lives in the safe column x 125..835 (centre x 480),
+// y 290..1320: platform buttons sit to the right of x 842 and captions are burned in at y 1335..1490.
+// Every word drawn goes through checkText: it must be a word of the narration or an allowed label.
+import { c, TAU, clamp, lerp, E, spring, wob, rgba, mix, shade, rr, fillRR, circle, line, poly, glow, checkText, noise1, rng } from '../afterhours/core.js';
+import { lockup as brandLockup } from '../afterhours/overlays.js';
+
+let TL = null;
+export function setTL(tl) { TL = tl; }
+const CX = 480, X0 = 125, X1 = 835;
+
+// ------------------------------------------------------------------ text
+function fnt(size, weight, fam, italic) { c.font = `${italic ? 'italic ' : ''}${weight} ${Math.round(size * 10) / 10}px ${fam}`; }
+export function T(s, x, y, o = {}) {
+  checkText(s);
+  fnt(o.size || 40, o.weight || 600, o.fam || 'InterUI', o.italic);
+  c.textAlign = o.align || 'left'; c.textBaseline = o.base || 'alphabetic';
+  c.letterSpacing = (o.ls || 0) + 'px';
+  c.fillStyle = o.color || '#111';
+  const a = c.globalAlpha; if (o.alpha != null) c.globalAlpha = a * clamp(o.alpha);
+  c.fillText(s, x, y);
+  c.globalAlpha = a; c.letterSpacing = '0px';
+}
+export function TW(s, size, weight = 600, fam = 'InterUI', italic = false, ls = 0) {
+  fnt(size, weight, fam, italic); c.letterSpacing = ls + 'px'; const w = c.measureText(s).width; c.letterSpacing = '0px'; return w;
+}
+// the words of the narration between two times (the start of the first word and the start of the last)
+function words(range) {
+  if (!range) return [];
+  const [a, b] = range;
+  return TL.words.filter((w) => w.start >= a - 0.001 && w.start <= b + 0.001);
+}
+const plain = (w) => w.toLowerCase().replace(/[^a-z0-9%']/g, '');
+// lay words out in lines no wider than maxW; returns [{ws:[{w,s,t,ww}], w}]
+function layout(ws, size, weight, fam, maxW, italic, cap) {
+  const lines = []; let cur = [], cw = 0;
+  const sp = TW(' ', size, weight, fam, italic);
+  ws.forEach((wd, i) => {
+    const s = cap && i === 0 ? wd.w[0].toUpperCase() + wd.w.slice(1) : wd.w;
+    const ww = TW(s, size, weight, fam, italic);
+    if (cur.length && cw + sp + ww > maxW) { lines.push({ ws: cur, w: cw }); cur = []; cw = 0; }
+    cw += (cur.length ? sp : 0) + ww; cur.push({ w: wd.w, s, t: wd.start, ww });
+  });
+  if (cur.length) lines.push({ ws: cur, w: cw });
+  lines.sp = sp;
+  return lines;
+}
+// kinetic type: each word lands on its spoken word. o: x (centre or left), y (first baseline), size, fam, weight,
+// color, key [words], keyColor, align 'center'|'left', maxW, lh, style 'rise'|'drop'|'slam'|'none', italic, under
+function kinetic(ws, t, o) {
+  const size = o.size || 80, weight = o.weight || 700, fam = o.fam || 'Inst';
+  const lines = o.lines || layout(ws, size, weight, fam, o.maxW || 700, o.italic, o.cap);
+  const lh = o.lh || size * 1.1;
+  lines.forEach((ln, li) => {
+    let x = o.align === 'left' ? o.x : o.x - ln.w / 2;
+    const y = o.y + li * lh;
+    for (const wd of ln.ws) {
+      const T0 = o.zero && wd.t < 1.0 ? 1 : t - wd.t + (o.early ?? 0.06);
+      const k = o.style === 'none' ? 1 : E.out(clamp(T0 / 0.32));
+      if (k > 0) {
+        const key = o.key && o.key.includes(plain(wd.w));
+        const col = key ? (o.keyColor || '#e8643b') : (o.color || '#111');
+        c.save();
+        let dy = 0, sc = 1;
+        if (o.style === 'drop') dy = -(1 - k) * 40;
+        else if (o.style === 'slam') sc = lerp(1.5, 1, E.outBack(clamp(T0 / 0.3)));
+        else dy = (1 - k) * 26;
+        c.translate(x + wd.ww / 2, y + dy - size * 0.35); c.scale(sc, sc); c.translate(-(x + wd.ww / 2), -(y - size * 0.35));
+        if (key && o.under) {
+          const u = E.inOut(clamp((T0 - 0.15) / 0.35));
+          c.strokeStyle = rgba(o.keyColor || '#e8643b', 0.35); c.lineWidth = size * 0.16; c.lineCap = 'round';
+          c.beginPath(); c.moveTo(x, y + size * 0.14); c.lineTo(x + wd.ww * u, y + size * 0.1 + Math.sin(x) * 3); c.stroke();
+        }
+        T(wd.s, x, y, { size, weight, fam, color: col, alpha: k, italic: o.italic });
+        c.restore();
+      }
+      x += wd.ww + lines.sp;
+    }
+  });
+  return lines.length * lh;
+}
+
+// ------------------------------------------------------------------ line icons
+export function ic(name, x, y, s, col, lw = 0.09) {
+  c.save(); c.translate(x, y); c.scale(s / 100, s / 100);
+  c.strokeStyle = col; c.fillStyle = col; c.lineWidth = lw * 100; c.lineCap = 'round'; c.lineJoin = 'round';
+  const P = (pts, close) => { c.beginPath(); c.moveTo(pts[0], pts[1]); for (let i = 2; i < pts.length; i += 2) c.lineTo(pts[i], pts[i + 1]); if (close) c.closePath(); c.stroke(); };
+  switch (name) {
+    case 'check': P([-30, 2, -8, 24, 34, -22]); break;
+    case 'x': P([-24, -24, 24, 24]); P([24, -24, -24, 24]); break;
+    case 'search': c.beginPath(); c.arc(-8, -8, 26, 0, TAU); c.stroke(); P([12, 12, 34, 34]); break;
+    case 'phone':
+      c.beginPath(); c.moveTo(-30, -36); c.quadraticCurveTo(-40, -20, -30, 0); c.quadraticCurveTo(-8, 30, 26, 38); c.quadraticCurveTo(38, 40, 40, 28); c.lineTo(38, 18); c.lineTo(20, 10); c.lineTo(10, 18); c.quadraticCurveTo(-10, 8, -18, -10); c.lineTo(-10, -20); c.lineTo(-16, -38); c.closePath(); c.stroke(); break;
+    case 'missed': P([-30, -20, 0, 10, 30, -20]); P([14, -20, 30, -20, 30, -4]); break;
+    case 'moon': c.beginPath(); c.arc(0, 0, 34, 0.9, TAU - 0.9 + 0.0001, false); c.arc(20, -14, 26, TAU - 1.6, 1.6 + 0.6, true); c.closePath(); c.fill(); break;
+    case 'house': P([-36, 0, 0, -32, 36, 0], false); P([-26, -8, -26, 34, 26, 34, 26, -8]); break;
+    case 'eyeoff': c.beginPath(); c.moveTo(-40, 0); c.quadraticCurveTo(0, -38, 40, 0); c.quadraticCurveTo(0, 38, -40, 0); c.stroke(); c.beginPath(); c.arc(0, 0, 12, 0, TAU); c.stroke(); P([-34, 30, 34, -30]); break;
+    case 'star': { c.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 16 : 38, a = -Math.PI / 2 + i * Math.PI / 5; c.lineTo(Math.cos(a) * r, Math.sin(a) * r); } c.closePath(); c.fill(); break; }
+    case 'starO': { c.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 16 : 38, a = -Math.PI / 2 + i * Math.PI / 5; c.lineTo(Math.cos(a) * r, Math.sin(a) * r); } c.closePath(); c.stroke(); break; }
+    case 'sofa': P([-44, 6, -44, 30, 44, 30, 44, 6]); P([-34, 6, -34, -18, 34, -18, 34, 6]); P([-44, 6, 44, 6]); P([-38, 30, -38, 40]); P([38, 30, 38, 40]); break;
+    case 'bus': c.beginPath(); rr(-36, -40, 72, 72, 12); c.stroke(); P([-36, -6, 36, -6]); P([-20, 32, -20, 42]); P([20, 32, 20, 42]); circle(-20, 16, 5, col); circle(20, 16, 5, col); break;
+    case 'mobile': c.beginPath(); rr(-24, -42, 48, 84, 10); c.stroke(); P([-6, 30, 6, 30]); break;
+    case 'clock': c.beginPath(); c.arc(0, 0, 36, 0, TAU); c.stroke(); P([0, -20, 0, 0, 14, 10]); break;
+    case 'person': c.beginPath(); c.arc(0, -16, 16, 0, TAU); c.stroke(); c.beginPath(); c.arc(0, 40, 34, Math.PI, TAU); c.stroke(); break;
+    case 'store': P([-38, -10, -30, -36, 30, -36, 38, -10, -38, -10]); P([-32, -10, -32, 34, 32, 34, 32, -10]); P([-10, 34, -10, 10, 10, 10, 10, 34]); break;
+    case 'back': P([10, -26, -16, 0, 10, 26]); break;
+    case 'arrowdown': P([0, -36, 0, 34]); P([-22, 12, 0, 34, 22, 12]); break;
+    case 'play': poly([-14, -22, 24, 0, -14, 22], col); break;
+    case 'sun': c.beginPath(); c.arc(0, 0, 16, 0, TAU); c.stroke(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; P([Math.cos(a) * 26, Math.sin(a) * 26, Math.cos(a) * 38, Math.sin(a) * 38]); } break;
+    case 'warn': P([0, -36, 38, 32, -38, 32], true); P([0, -10, 0, 10]); circle(0, 22, 4, col); break;
+    case 'shield': c.beginPath(); c.moveTo(0, -40); c.lineTo(34, -26); c.quadraticCurveTo(34, 22, 0, 40); c.quadraticCurveTo(-34, 22, -34, -26); c.closePath(); c.stroke(); P([-14, 0, -2, 12, 16, -10]); break;
+    default: throw new Error(`unknown icon "${name}"`);
+  }
+  c.restore();
+}
+
+// ------------------------------------------------------------------ themes
+function dotsBg(base, dot, step, a) {
+  c.fillStyle = base; c.fillRect(0, 0, 1080, 1920);
+  c.fillStyle = rgba(dot, a);
+  for (let y = step / 2; y < 1920; y += step) for (let x = step / 2; x < 1080; x += step) c.fillRect(x - 1.5, y - 1.5, 3, 3);
+}
+export const THEMES = {
+  // Zero to found: a warm notebook, ink and one orange, Playfair headlines; scenes turn like pages
+  found: {
+    chip: 'Zero to found', fg: '#1f1b16', fgSub: '#857a6c', dark: false, ink: '#1f1b16', sub: '#857a6c', paper: '#fffdf8', accent: '#e8643b', ok: '#2f9e6b', display: 'Play',
+    trans: { type: 'slide', dur: 0.55 }, vig: 0.1, grain: 0.55, chipBg: '#1f1b16', chipInk: '#fffdf8',
+    bg() { dotsBg('#f5eee2', '#c9b9a0', 44, 0.5); const g = c.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, rgba('#ffffff', 0.35)); g.addColorStop(1, rgba('#e9d9bf', 0.35)); c.fillStyle = g; c.fillRect(0, 0, 1080, 1920); },
+  },
+  // Fix this website: a blueprint table, a red marker for problems and green for fixes; scenes rise
+  fix: {
+    chip: 'Fix this website', fg: '#ffffff', fgSub: '#9fb6d6', dark: true, ink: '#ffffff', sub: '#9fb6d6', paper: '#ffffff', accent: '#ff4d4d', ok: '#3ddc84', display: 'Oswald',
+    trans: { type: 'rise', dur: 0.5 }, vig: 0.35, grain: 0.7, chipBg: '#ffffff', chipInk: '#10294a',
+    bg(t) {
+      c.fillStyle = '#10294a'; c.fillRect(0, 0, 1080, 1920);
+      c.strokeStyle = rgba('#ffffff', 0.05); c.lineWidth = 2;
+      for (let x = 0; x <= 1080; x += 40) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 1920); c.stroke(); }
+      for (let y = 0; y <= 1920; y += 40) { c.beginPath(); c.moveTo(0, y); c.lineTo(1080, y); c.stroke(); }
+      c.strokeStyle = rgba('#ffffff', 0.1);
+      for (let x = 0; x <= 1080; x += 200) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 1920); c.stroke(); }
+      for (let y = 0; y <= 1920; y += 200) { c.beginPath(); c.moveTo(0, y); c.lineTo(1080, y); c.stroke(); }
+      glow(300, 500, 700, '#2b6cb8', 0.25, 'source-over');
+    },
+  },
+  // Myth or fact: deep teal with a halftone, cream paper cards, Bebas verdicts; scenes flip like a card
+  myth: {
+    chip: 'Myth or fact', fg: '#f4ead8', fgSub: '#9cc3bd', dark: true, ink: '#13201f', sub: '#5f6f6c', paper: '#f4ead8', accent: '#ff5a3c', ok: '#ffd04a', display: 'Bebas',
+    trans: { type: 'squash', dur: 0.42 }, vig: 0.4, grain: 0.8, chipBg: '#ffd04a', chipInk: '#13201f',
+    bg(t) {
+      c.fillStyle = '#0f3b3c'; c.fillRect(0, 0, 1080, 1920);
+      c.fillStyle = rgba('#0a2a2b', 1);
+      for (let y = 0; y < 1920; y += 30) for (let x = (y / 30) % 2 ? 15 : 0; x < 1080; x += 30) {
+        const r = 2 + 9 * clamp(Math.hypot(x - 900, y - 1700) / 1700); c.beginPath(); c.arc(x, y, r * 0.55, 0, TAU); c.fill();
+      }
+      glow(480, 760, 620, '#2a8b84', 0.22, 'source-over');
+    },
+  },
+  // By the numbers: charcoal, lime figures in Bebas, mono labels; scenes rise
+  numbers: {
+    chip: 'By the numbers', fg: '#f3f3ee', fgSub: '#8d939c', dark: true, ink: '#f3f3ee', sub: '#8d939c', paper: '#1d2026', accent: '#c6f432', ok: '#c6f432', bad: '#ff6b4a', display: 'Bebas',
+    trans: { type: 'rise', dur: 0.45 }, vig: 0.45, grain: 0.9, chipBg: '#c6f432', chipInk: '#121418',
+    bg(t) {
+      c.fillStyle = '#121418'; c.fillRect(0, 0, 1080, 1920);
+      c.strokeStyle = rgba('#ffffff', 0.035); c.lineWidth = 2;
+      for (let x = 60; x < 1080; x += 120) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 1920); c.stroke(); }
+      glow(480 + Math.sin(t * 0.3) * 60, 700, 650, '#3a4a12', 0.3, 'source-over');
+    },
+  },
+  // Owner asks: a calm messaging app, violet replies, Instrument Sans; one thread that scrolls
+  asks: {
+    chip: 'Owner asks', fg: '#151823', fgSub: '#7b8094', dark: false, ink: '#151823', sub: '#7b8094', paper: '#ffffff', accent: '#5b4cf0', ok: '#1fa971', bad: '#e5484d', display: 'Inst',
+    trans: { type: 'fade', dur: 0.4 }, vig: 0.08, grain: 0.4, chipBg: '#5b4cf0', chipInk: '#ffffff',
+    bg() { const g = c.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, '#f4f2ff'); g.addColorStop(1, '#e6e9f3'); c.fillStyle = g; c.fillRect(0, 0, 1080, 1920); },
+  },
+};
+
+// series chip and the Example tag, top left of the safe column
+export function chips(name, example, t, th) {
+  const y = 296, h = 50;
+  const w = TW(name, 26, 700, 'InterUI', false, 1.5) + 44;
+  fillRR(X0, y, w, h, 25, th.chipBg);
+  T(name, X0 + 22, y + 34, { size: 26, weight: 700, color: th.chipInk, ls: 1.5 });
+  if (example) {
+    const x = X0 + w + 12, w2 = TW('Example', 24, 600, 'InterUI', false, 1) + 56;
+    fillRR(x, y, w2, h, 25, rgba('#0b1024', 0.55));
+    circle(x + 24, y + 25, 7, '#ffcf4a');
+    T('Example', x + 40, y + 33, { size: 24, weight: 600, color: '#ffffff', ls: 1 });
+  }
+}
+
+// ------------------------------------------------------------------ shared scene kinds
+const fadeIn = (T0, d = 0.35) => E.out(clamp(T0 / d));
+function card(x, y, w, h, r, col, sh = 0.18, rot = 0) {
+  c.save(); if (rot) { c.translate(x + w / 2, y + h / 2); c.rotate(rot); c.translate(-(x + w / 2), -(y + h / 2)); }
+  c.save(); c.globalAlpha *= sh; fillRR(x + 14, y + 22, w, h, r, '#05070f'); c.restore();
+  fillRR(x, y, w, h, r, col); c.restore();
+}
+
+const K = {};
+// big kinetic type. s: from, to (or say [a,b]), size, y, key, kicker, big (a time: words from it are bigger)
+K.type = (s, T0, t, th) => {
+  const ws = words([s.from, s.to]);
+  const size = s.size || 92, fam = s.fam || th.display, weight = s.weight || (fam === 'Bebas' || fam === 'Marker' ? 400 : 800);
+  let y = s.y || 640;
+  if (s.kicker) {
+    const ka = fadeIn(T0);
+    fillRR(X0 + 4, y - size - 70, 16, 16, 8, th.accent);
+    T(s.kicker, X0 + 34, y - size - 55, { size: 32, weight: 700, color: th.fgSub, ls: 2, alpha: ka });
+  }
+  const small = s.big ? ws.filter((w) => w.start < s.big - 0.02) : ws, big = s.big ? ws.filter((w) => w.start >= s.big - 0.02) : [];
+  const style = s.style || (th.display === 'Bebas' ? 'slam' : 'rise');
+  const align = s.align || 'left', x = align === 'left' ? X0 + 4 : CX;
+  y += kinetic(small, t, { x, y, size, fam, weight, color: s.color || th.fg, key: s.key, keyColor: s.keyColor || th.accent, align, maxW: 700, style, under: s.under, italic: s.italic, cap: s.cap, zero: s.zero });
+  if (big.length) {
+    const bs = s.bigSize || size * 2;
+    kinetic(big, t, { x, y: y + bs * 0.75, size: bs, fam, weight, color: s.keyColor || th.accent, align, maxW: 710, style: 'slam', lh: bs * 0.95 });
+  }
+};
+// the last beat: the question, "For a <trade>, Busier is one system:", then each feature on its word
+K.features = (s, T0, t, th) => {
+  const dark = th.dark;
+  const out = 1 - clamp((t - (s.t1 - 0.35)) / 0.3);
+  c.globalAlpha *= out;
+  let y = 420;
+  const qa = s.head ? 1 - E.inOut(clamp((t - s.head[0] + 0.1) / 0.4)) : 1;
+  if (qa > 0) { c.save(); c.globalAlpha *= qa; kinetic(words(s.q), t, { x: X0 + 4, y: 560, size: 76, fam: th.display, weight: th.display === 'Bebas' ? 400 : th.display === 'Oswald' ? 700 : 800, color: th.fg, align: 'left', maxW: 700 }); c.restore(); }
+  if (s.head && t > s.head[0] - 0.2) {
+    const hw = words(s.head);
+    const ha = fadeIn(t - s.head[0] + 0.1);
+    c.save(); c.globalAlpha *= ha;
+    const lines = layout(hw, 46, 700, 'InterUI', 700);
+    kinetic(hw, t, { lines, x: X0 + 4, y, size: 46, weight: 700, fam: 'InterUI', color: th.fgSub, align: 'left', style: 'none' });
+    c.restore();
+    y += lines.length * 52 + 40;
+  }
+  for (const it of s.items || []) {
+    const ws = words([it.from, it.to]);
+    if (!ws.length) continue;
+    const Tk = t - it.from + 0.12;
+    const lines = layout(ws, 42, 600, 'InterUI', 560);
+    const h = lines.length * 50 + 44;
+    if (Tk > 0) {
+      const k = spring(Tk, 2.2, 0.62);
+      c.save(); c.translate((1 - k) * 60, 0); c.globalAlpha *= clamp(Tk / 0.2);
+      card(X0, y, 710, h, 26, dark ? rgba('#ffffff', 0.1) : th.paper, dark ? 0 : 0.12);
+      circle(X0 + 52, y + h / 2, 26, th.ok);
+      ic('check', X0 + 52, y + h / 2, 30, dark ? '#10141c' : '#ffffff', 0.16);
+      kinetic(ws, t, { lines, x: X0 + 100, y: y + 52, size: 42, weight: 600, fam: 'InterUI', color: dark ? th.fg : th.ink, align: 'left', lh: 50, early: 0.1 });
+      c.restore();
+    }
+    y += h + 22;
+  }
+};
+// the Busier lockup on its own brand background
+K.lockup = (s, T0, t) => {
+  const a = fadeIn(T0, 0.4);
+  c.save(); c.globalAlpha *= a;
+  const g = c.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, '#0b1430'); g.addColorStop(1, '#060a1a');
+  c.fillStyle = g; c.fillRect(0, 0, 1080, 1920);
+  c.restore();
+  brandLockup(T0 - 0.1, t, { x: CX, y: 760 });
+};
+
+// ------------------------------------------------------------------ Zero to found
+function cake(x, y, s, t, hue = 0) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  const sponge = ['#f2c48d', '#f0b6c8', '#e9d7a8'][hue % 3], frost = ['#fff6ec', '#ffe3ee', '#fff8e1'][hue % 3];
+  c.save(); c.globalAlpha *= 0.25; c.beginPath(); c.ellipse(10, 170, 260, 40, 0, 0, TAU); c.fillStyle = '#5a3d1e'; c.fill(); c.restore();
+  // stand
+  fillRR(-250, 150, 500, 22, 11, '#e9e2d6'); fillRR(-40, 170, 80, 40, 8, '#d9d0c1');
+  // two layers
+  fillRR(-210, 10, 420, 140, 26, sponge); fillRR(-210, 70, 420, 12, 6, shade(sponge, -0.12));
+  fillRR(-180, -110, 360, 130, 24, sponge); fillRR(-180, -50, 360, 12, 6, shade(sponge, -0.12));
+  // frosting with drips
+  c.fillStyle = frost;
+  c.beginPath(); c.moveTo(-190, -110);
+  for (let i = 0; i <= 12; i++) { const xx = -190 + i * 380 / 12, d = 20 + (i % 3) * 18 + Math.sin(i * 1.7) * 8; c.lineTo(xx, -110 + d); }
+  c.lineTo(190, -130); c.quadraticCurveTo(0, -150, -190, -130); c.closePath(); c.fill();
+  fillRR(-190, -142, 380, 36, 18, frost);
+  // berries
+  for (let i = 0; i < 5; i++) { const bx = -120 + i * 60, by = -150 + Math.sin(i) * 4; circle(bx, by, 20, '#d8344a'); circle(bx - 6, by - 7, 5, rgba('#ffffff', 0.6)); }
+  c.restore();
+}
+function heart(x, y, s, col) {
+  c.save(); c.translate(x, y); c.scale(s / 40, s / 40); c.fillStyle = col;
+  c.beginPath(); c.moveTo(0, 14); c.bezierCurveTo(-30, -6, -16, -32, 0, -16); c.bezierCurveTo(16, -32, 30, -6, 0, 14); c.fill(); c.restore();
+}
+function searchBar(x, y, w, q, k, th, h = 96) {
+  card(x, y, w, h, h / 2, '#ffffff', 0.12);
+  ic('search', x + 54, y + h / 2, 40, th.sub, 0.1);
+  if (q) {
+    const n = Math.floor(q.length * clamp(k));
+    const shown = q.slice(0, n);
+    const lastSpace = shown.lastIndexOf(' ');
+    // only whole words go through the checked text; a half-typed word is drawn as its finished part plus a caret
+    const whole = n >= q.length ? q : shown.slice(0, Math.max(0, lastSpace));
+    if (whole) T(whole, x + 96, y + h / 2 + 14, { size: 40, weight: 500, color: th.ink });
+    const cw = whole ? TW(whole + (n < q.length ? ' ' : ''), 40, 500) : 0;
+    const partial = n < q.length ? shown.slice(lastSpace + 1) : '';
+    if (partial) { c.save(); rr(x + 96 + cw, y + 10, TW(partial, 40, 500), h - 20, 0); c.clip(); T(q.slice(lastSpace + 1).split(' ')[0], x + 96 + cw, y + h / 2 + 14, { size: 40, weight: 500, color: th.ink }); c.restore(); }
+    const caretX = x + 96 + cw + (partial ? TW(partial, 40, 500) : 0) + 4;
+    if (k < 1.4 && Math.floor(k * 6) % 2 === 0) c.fillRect(caretX, y + 26, 3, h - 52);
+  }
+}
+// b0: the cake, the love at work, then the search that finds nothing
+K.kitchen = (s, T0, t, th) => {
+  const sk = s.search ? E.inOut(clamp((t - s.search) / 0.6)) : 0;
+  // counter
+  const g = c.createLinearGradient(0, 1000, 0, 1920); g.addColorStop(0, '#d9b98f'); g.addColorStop(1, '#b8915f');
+  c.save(); c.globalAlpha *= 1 - sk * 0.4; c.fillStyle = g; c.fillRect(0, 1050 - sk * 80, 1080, 900); c.restore();
+  for (let i = 0; i < 6; i++) { c.strokeStyle = rgba('#8a6435', 0.15); c.lineWidth = 3; c.beginPath(); c.moveTo(0, 1100 + i * 40 - sk * 80); c.lineTo(1080, 1090 + i * 40 - sk * 80 + Math.sin(i) * 10); c.stroke(); }
+  const cy = lerp(880, 1060, sk), cs = lerp(1.2, 0.72, sk) * (1 + Math.sin(t * 1.2) * 0.005);
+  cake(CX, cy, cs, t);
+  // hearts rise from the cake on "loves"
+  if (s.loves) for (let i = 0; i < 7; i++) {
+    const Tk = t - s.loves - i * 0.12;
+    if (Tk < 0 || Tk > 2.2) continue;
+    const a = Tk < 0.3 ? Tk / 0.3 : 1 - clamp((Tk - 1.4) / 0.8);
+    c.save(); c.globalAlpha *= a * (1 - sk);
+    heart(CX - 220 + i * 75 + Math.sin(Tk * 3 + i) * 14, cy - 260 - Tk * 160 - (i % 2) * 40, 34 + (i % 3) * 8, i % 2 ? th.accent : '#d8344a');
+    c.restore();
+  }
+  if (s.search && t > s.search - 0.2) {
+    const k = spring(t - s.search, 1.8, 0.7);
+    c.save(); c.translate(0, (1 - k) * -300); c.globalAlpha *= clamp((t - s.search) / 0.25);
+    searchBar(X0, 420, 710, s.query, (t - s.search - 0.3) / 0.7, th);
+    c.restore();
+  }
+  if (s.nothing && t > s.nothing - 0.1) {
+    const Tk = t - s.nothing + 0.1, k = E.out(clamp(Tk / 0.4));
+    const sh = wob(Tk - 0.5, 30, 6) * 14;
+    c.save(); c.globalAlpha *= k; c.translate(sh, 0);
+    c.setLineDash([16, 12]); c.strokeStyle = th.sub; c.lineWidth = 4; rr(X0, 560, 710, 230, 30); c.stroke(); c.setLineDash([]);
+    ic('search', CX, 640, 54, rgba(th.sub, 0.7), 0.08);
+    const ws = words(s.nothingWords);
+    kinetic(ws, t, { x: CX, y: 735, size: 44, weight: 600, fam: 'InterUI', color: th.sub, align: 'center', style: 'none' });
+    c.restore();
+  }
+};
+// b1..b6: the Google Business Profile, filled in one step at a time
+function miniCake(x, y, s, hue) { c.save(); c.translate(x, y); c.scale(s, s); cake(0, 0, 1, 0, hue); c.restore(); }
+function panel(name, T0, t, st, th, x, y, w, h) {
+  const at = (k) => (st[k] != null ? t - st[k] : -1);
+  if (name === 'category') {
+    const fk = fadeIn(T0);
+    card(x, y, w, 110, 22, '#ffffff', 0.1);
+    T(st.value, x + 30, y + 72, { size: 46, weight: 600, color: th.ink, alpha: fk });
+    ic('check', x + w - 56, y + 55, 40, th.ok, 0.13);
+    const rows = 4;
+    for (let i = 0; i < rows; i++) {
+      const k = E.out(clamp((T0 - 0.2 - i * 0.08) / 0.3));
+      const ry = y + 140 + i * 92;
+      c.save(); c.globalAlpha *= k * (at('exact') > 0 && i > 0 ? 0.35 : 1);
+      fillRR(x, ry, w, 76, 18, i === 0 ? rgba(th.accent, 0.12) : rgba(th.ink, 0.05));
+      if (i === 0) { T(st.value, x + 30, ry + 50, { size: 36, weight: 600, color: th.accent }); }
+      else fillRR(x + 30, ry + 30, 160 + i * 50, 16, 8, rgba(th.ink, 0.18));
+      c.restore();
+    }
+    if (at('exact') > 0) { const k = spring(at('exact'), 2.4, 0.5); c.save(); c.translate(x + w - 60, y + 140 + 38); c.scale(k, k); circle(0, 0, 30, th.accent); ic('check', 0, 0, 30, '#fff', 0.16); c.restore(); }
+  } else if (name === 'area') {
+    card(x, y, w, h - 20, 26, '#eef1e8', 0.1);
+    c.save(); rr(x, y, w, h - 20, 26); c.clip();
+    c.strokeStyle = '#ffffff'; c.lineWidth = 18;
+    for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(x - 40, y + 60 + i * 120); c.lineTo(x + w + 40, y + 20 + i * 120 + 50); c.stroke(); }
+    for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(x + 40 + i * 150, y - 20); c.lineTo(x + 80 + i * 150, y + h); c.stroke(); }
+    fillRR(x + w - 200, y + 60, 150, 110, 20, '#cfe5c4');
+    const mx = x + w / 2, my = y + (h - 20) / 2;
+    const rk = E.out(clamp(T0 / 0.8));
+    const pulse = 1 + Math.sin(t * 2.4) * 0.02;
+    circle(mx, my, 230 * rk * pulse, rgba(th.accent, 0.14));
+    c.strokeStyle = rgba(th.accent, 0.7); c.lineWidth = 5; c.setLineDash([14, 10]); c.beginPath(); c.arc(mx, my, 230 * rk * pulse, 0, TAU); c.stroke(); c.setLineDash([]);
+    const hid = at('hidden') > 0 ? E.out(clamp(at('hidden') / 0.4)) : 0;
+    circle(mx, my, 54, '#ffffff'); circle(mx, my, 54 - 0, rgba(th.ink, 0));
+    c.save(); c.globalAlpha *= 1 - hid; ic('house', mx, my + 2, 54, th.ink, 0.1); c.restore();
+    c.save(); c.globalAlpha *= hid; ic('eyeoff', mx, my, 56, th.accent, 0.1); c.restore();
+    c.restore();
+    if (hid > 0) {
+      const ws = words(st.hiddenWords);
+      const lines = layout(ws, 40, 700, 'InterUI', 600);
+      const bw = lines[0].w + 60;
+      c.save(); c.globalAlpha *= hid; card(mx - bw / 2, y + h - 150, bw, 76, 38, th.ink, 0.2);
+      kinetic(ws, t, { lines, x: mx, y: y + h - 98, size: 40, weight: 700, fam: 'InterUI', color: '#fffdf8', align: 'center', style: 'none' });
+      c.restore();
+    }
+  } else if (name === 'hours') {
+    const cols = 7, cw = (w - 6 * 16) / cols;
+    for (let i = 0; i < cols; i++) {
+      const k = E.out(clamp((T0 - i * 0.06) / 0.4));
+      const wk = i >= 5;
+      const bx = x + i * (cw + 16);
+      fillRR(bx, y + 40, cw, h - 140, 18, rgba(th.ink, 0.05));
+      const top = wk ? 0.12 : 0.55, bot = wk ? 0.86 : 0.75;
+      c.save(); c.globalAlpha *= k;
+      fillRR(bx + 8, y + 40 + (h - 140) * top, cw - 16, (h - 140) * (bot - top) * k, 12, wk ? th.accent : rgba(th.accent, 0.35));
+      c.restore();
+      circle(bx + cw / 2, y + h - 60, 9, wk ? th.accent : rgba(th.ink, 0.25));
+    }
+  } else if (name === 'photos') {
+    const gw = (w - 20) / 2, gh = (h - 40) / 2;
+    for (let i = 0; i < 4; i++) {
+      const cue = st.cues ? st.cues[Math.min(i, st.cues.length - 1)] + i * 0.15 : st.at + i * 0.2;
+      const Tk = t - cue + 0.1;
+      if (Tk <= 0) { c.setLineDash([12, 10]); c.strokeStyle = rgba(th.ink, 0.2); c.lineWidth = 3; rr(x + (i % 2) * (gw + 20), y + Math.floor(i / 2) * (gh + 20), gw, gh, 22); c.stroke(); c.setLineDash([]); continue; }
+      const k = spring(Tk, 2, 0.6), bx = x + (i % 2) * (gw + 20), by = y + Math.floor(i / 2) * (gh + 20);
+      c.save(); c.translate(bx + gw / 2, by + gh / 2); c.scale(k, k); c.rotate((1 - k) * 0.2); c.translate(-gw / 2, -gh / 2);
+      card(0, 0, gw, gh, 22, ['#f6d6c8', '#e3ecd5', '#f3e4c4', '#e4dcf3'][i], 0.15);
+      c.save(); rr(0, 0, gw, gh, 22); c.clip(); miniCake(gw / 2, gh / 2 + 20, 0.62, i);
+      if (st.light != null && t > st.light) { const lk = clamp((t - st.light - i * 0.1) / 0.7); const lx = lerp(-200, gw + 200, lk); const gg = c.createLinearGradient(lx - 80, 0, lx + 80, 0); gg.addColorStop(0, rgba('#ffffff', 0)); gg.addColorStop(0.5, rgba('#ffffff', 0.55)); gg.addColorStop(1, rgba('#ffffff', 0)); c.fillStyle = gg; c.fillRect(0, 0, gw, gh); }
+      c.restore(); c.restore();
+    }
+  } else if (name === 'describe') {
+    card(x, y, w, 300, 24, '#ffffff', 0.1);
+    const q = st.value, k = clamp((T0 - 0.3) / 1.4);
+    const ws = q.split(' '), n = Math.floor(ws.length * k + 0.0001);
+    const shown = ws.slice(0, n).join(' ');
+    if (shown) T(shown, x + 34, y + 90, { size: 48, weight: 600, color: th.ink });
+    if (Math.floor(t * 3) % 2 === 0 || k < 1) fillRR(x + 38 + (shown ? TW(shown + ' ', 48, 600) : 0), y + 50, 4, 54, 2, th.accent);
+    bars(x + 34, y + 140, [w - 160, w - 260, w - 340], th);
+    if (at('search') > 0) {
+      const sk = spring(at('search'), 1.8, 0.7);
+      c.save(); c.translate(0, (1 - sk) * 80); c.globalAlpha *= clamp(at('search') / 0.25);
+      searchBar(x, y + 360, w, q, 2, th, 96);
+      const mk = spring(at('search') - 0.5, 2.2, 0.5);
+      c.save(); c.translate(x + w - 50, y + 408); c.scale(mk, mk); circle(0, 0, 32, th.ok); ic('check', 0, 0, 32, '#fff', 0.16); c.restore();
+      c.restore();
+    }
+  } else if (name === 'verify') {
+    const mx = x + w / 2, my = y + 180;
+    const k = E.inOut(clamp((at('verify') > 0 ? at('verify') : T0 - 0.5) / 0.8));
+    circle(mx, my, 170, rgba(th.ok, 0.12));
+    c.strokeStyle = th.ok; c.lineWidth = 18; c.lineCap = 'round'; c.beginPath(); c.arc(mx, my, 150, -Math.PI / 2, -Math.PI / 2 + TAU * k); c.stroke();
+    if (k > 0.6) { const ck = spring((k - 0.6) * 3, 2.2, 0.5); c.save(); c.translate(mx, my); c.scale(ck, ck); ic('check', 0, 0, 170, th.ok, 0.12); c.restore(); }
+    if (at('same') > 0) {
+      const ws = words(st.sameWords), lines = layout(ws, 44, 700, 'InterUI', 600), bw = lines[0].w + 70;
+      const sk = spring(at('same'), 2.2, 0.55);
+      c.save(); c.translate(mx, my + 250); c.scale(sk, sk); card(-bw / 2, -46, bw, 92, 46, th.ink, 0.2);
+      kinetic(ws, t, { lines, x: 0, y: 16, size: 44, weight: 700, fam: 'InterUI', color: '#fffdf8', align: 'center', style: 'none' });
+      c.restore();
+    }
+  }
+}
+function bars(x, y, ws, th, h = 18, gap = 26) { ws.forEach((w, i) => fillRR(x, y + i * (h + gap), w, h, h / 2, rgba(th.ink, 0.12))); }
+K.profile = (s, T0, t, th) => {
+  const x = X0, y = 470, w = 710, h = 840;
+  const ek = spring(T0, 1.6, 0.7);
+  c.save(); c.translate(0, (1 - ek) * 600);
+  card(x, y, w, h, 40, th.paper, 0.16);
+  // header: the store icon and the words
+  circle(x + 70, y + 76, 40, rgba(th.accent, 0.14)); ic('store', x + 70, y + 76, 44, th.accent, 0.1);
+  T(s.head, x + 130, y + 90, { size: 38, weight: 700, color: th.ink });
+  // progress: one segment per step
+  const steps = s.steps || [];
+  let cur = -1; steps.forEach((st, i) => { if (t >= st.at - 0.15) cur = i; });
+  const segW = (w - 80 - (steps.length - 1) * 10) / steps.length;
+  steps.forEach((st, i) => {
+    const f = i < cur ? 1 : i === cur ? E.out(clamp((t - st.at) / 0.5)) : 0;
+    fillRR(x + 40 + i * (segW + 10), y + 150, segW, 12, 6, rgba(th.ink, 0.1));
+    if (f > 0) fillRR(x + 40 + i * (segW + 10), y + 150, segW * f, 12, 6, th.accent);
+  });
+  // body: the step title and its panel; panels slide like pages
+  const px = x + 40, py = y + 210, pw = w - 80, ph = h - 250;
+  if (cur < 0) {
+    // before the first step: the empty profile, waiting
+    kinetic(words(s.intro), t, { x: CX, y: py + 250, size: 96, fam: th.display, weight: 800, color: th.ink, align: 'center', key: s.key, keyColor: th.accent, maxW: pw, cap: true });
+    bars(px, py + 420, [pw - 100, pw - 220, pw - 300], th);
+  } else {
+    for (let i = Math.max(0, cur - 1); i <= cur; i++) {
+      const st = steps[i];
+      const sk = i === cur ? E.inOutQuint(clamp((t - st.at + 0.15) / 0.5)) : 1;
+      const nxt = steps[i + 1];
+      const outK = nxt && t >= nxt.at - 0.15 ? E.inOutQuint(clamp((t - nxt.at + 0.15) / 0.5)) : 0;
+      if (i < cur && outK >= 1) continue;
+      c.save(); rr(x, py - 10, w, ph + 20, 0); c.clip();
+      c.translate(i === cur ? (1 - sk) * 700 : -outK * 700, 0);
+      T(st.title, px, py + 64, { size: 66, weight: 800, fam: th.display, color: th.ink });
+      panel(st.panel, t - st.at, t, st, th, px, py + 110, pw, ph - 120);
+      c.restore();
+    }
+  }
+  c.restore();
+  if (s.free != null && t > s.free - 0.05) {
+    const k = spring(t - s.free + 0.05, 2.4, 0.45);
+    c.save(); c.translate(x + w - 110, y - 10); c.rotate(-0.16); c.scale(lerp(1.8, 1, k), lerp(1.8, 1, k)); c.globalAlpha *= clamp((t - s.free) / 0.1);
+    c.strokeStyle = th.accent; c.lineWidth = 7; rr(-110, -48, 220, 96, 18); c.stroke();
+    T(s.freeWord, 0, 22, { size: 62, weight: 800, fam: th.display, color: th.accent, align: 'center' });
+    c.restore();
+  }
+};
+
+// ------------------------------------------------------------------ Fix this website
+// the site of the example landscaper inside a flat phone outline; the state changes per scene
+const SITE = { w: 430, h: 860 };
+function lawn(x, y, w, h, t) {
+  const g = c.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, '#9fd3f5'); g.addColorStop(0.45, '#d7eefa'); g.addColorStop(0.46, '#4f9a3c'); g.addColorStop(1, '#2f7a2a');
+  c.fillStyle = g; c.fillRect(x, y, w, h);
+  for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? rgba('#ffffff', 0.08) : rgba('#000000', 0.06); poly([x + i * w / 8 - 40, y + h, x + (i + 1) * w / 8 - 40, y + h, x + w / 2 + (i - 3.5) * 14 + 7, y + h * 0.46, x + w / 2 + (i - 3.5) * 14 - 7, y + h * 0.46]); }
+  // hedge and a tree
+  fillRR(x, y + h * 0.36, w, h * 0.12, 30, '#2d6b2a');
+  circle(x + w * 0.8, y + h * 0.26, h * 0.16, '#3b8a34'); c.fillStyle = '#6b4a2a'; c.fillRect(x + w * 0.8 - 8, y + h * 0.3, 16, h * 0.16);
+  circle(x + w * 0.2, y + h * 0.12, 26, '#fff6c8');
+}
+function site(st, t, th) {
+  const W = SITE.w;
+  c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, 2400);
+  // header
+  if (st.button) {
+    fillRR(0, 0, W, 86, 0, '#ffffff');
+    circle(36, 43, 18, '#2f7a2a');
+    const bk = st.buttonK ?? 1;
+    c.save(); c.globalAlpha *= bk; c.translate(W / 2 + 20, 43); c.scale(lerp(0.6, 1, E.outBack(bk)), lerp(0.6, 1, E.outBack(bk)));
+    fillRR(-150, -30, 300, 60, 30, th.ok);
+    ic('phone', -106, 0, 26, '#0b2a14', 0.11);
+    T(st.button, 12, 11, { size: 28, weight: 700, color: '#0b2a14', align: 'center' });
+    c.restore();
+  } else {
+    circle(36, 43, 18, '#2f7a2a');
+    for (let i = 0; i < 4; i++) fillRR(80 + i * 46, 38, 34, 8, 4, '#9aa3ad');
+    // the phone number as a picture: a soft pixel block, not text
+    fillRR(W - 150, 26, 130, 34, 6, '#dfe5ea');
+    for (let i = 0; i < 9; i++) fillRR(W - 140 + i * 13, 36, 9, 14, 2, '#8b949e');
+  }
+  // hero
+  const hy = 86, hh = 400;
+  if (st.photo) {
+    lawn(0, hy, W, hh, t);
+    if (st.photoK != null && st.photoK < 1) { c.fillStyle = rgba('#ffffff', 1 - st.photoK); c.fillRect(0, hy, W, hh); }
+  } else {
+    c.fillStyle = '#1b222b'; c.fillRect(0, hy, W, hh);
+    const sp = t * 5;
+    for (let i = 0; i < 10; i++) { const a = sp + i * TAU / 10; circle(W / 2 + Math.cos(a) * 34, hy + hh / 2 + Math.sin(a) * 34, 6, rgba('#ffffff', 0.15 + 0.08 * ((i + Math.floor(sp * 10 / TAU)) % 10))); }
+    fillRR(30, hy + hh - 30, W - 60, 8, 4, rgba('#ffffff', 0.15));
+    fillRR(30, hy + hh - 30, (W - 60) * (0.08 + 0.05 * Math.sin(t * 0.4)), 8, 4, rgba('#ffffff', 0.5));
+  }
+  // intro lines
+  [W - 60, W - 110, W - 170].forEach((w, i) => fillRR(30, 520 + i * 34, w, 16, 8, '#c9d0d7'));
+  // form
+  const fy = 650;
+  if (st.short) {
+    st.short.forEach((lab, i) => {
+      const k = st.shortK != null ? E.out(clamp(st.shortK * 3 - i)) : 1;
+      c.save(); c.globalAlpha *= k;
+      T(lab, 30, fy + 30 + i * 112, { size: 26, weight: 600, color: '#3a434d' });
+      fillRR(30, fy + 46 + i * 112, W - 60, 52, 12, '#f1f4f7');
+      c.restore();
+    });
+    fillRR(30, fy + 46 + 3 * 112, W - 60, 64, 32, th.ok);
+    T('Book', W / 2, fy + 46 + 3 * 112 + 42, { size: 30, weight: 700, color: '#0b2a14', align: 'center' });
+  } else {
+    for (let i = 0; i < 12; i++) {
+      const lab = st.labels && st.labels[i];
+      if (lab) T(lab, 30, fy + 28 + i * 100, { size: 24, weight: 600, color: '#3a434d' });
+      else fillRR(30, fy + 14 + i * 100, 90 + (i * 37) % 120, 14, 7, '#c9d0d7');
+      fillRR(30, fy + 40 + i * 100, W - 60, 46, 10, '#f1f4f7');
+    }
+  }
+}
+function marker(kind, box, k, col) {
+  if (k <= 0) return;
+  c.save(); c.strokeStyle = col; c.lineWidth = 9; c.lineCap = 'round'; c.lineJoin = 'round';
+  const [x, y, w, h] = box;
+  if (kind === 'circle') {
+    c.beginPath();
+    const n = 40, end = Math.floor(n * 1.15 * clamp(k));
+    for (let i = 0; i <= end; i++) { const a = -2.2 + i / n * TAU; const r = 1 + Math.sin(i * 0.7) * 0.03; c.lineTo(x + w / 2 + Math.cos(a) * (w / 2 + 18) * r, y + h / 2 + Math.sin(a) * (h / 2 + 16) * r); }
+    c.stroke();
+  } else if (kind === 'x') {
+    const k1 = clamp(k * 2), k2 = clamp(k * 2 - 1);
+    c.beginPath(); c.moveTo(x, y); c.lineTo(x + w * k1, y + h * k1); c.stroke();
+    if (k2 > 0) { c.beginPath(); c.moveTo(x + w, y); c.lineTo(x + w - w * k2, y + h * k2); c.stroke(); }
+  } else if (kind === 'strike') { c.beginPath(); c.moveTo(x, y + h / 2); c.lineTo(x + w * k, y + h / 2 - 4); c.stroke(); }
+  c.restore();
+}
+K.site = (s, T0, t, th) => {
+  const v0 = s.view || [1, 430], v1 = s.view2 || v0;
+  const vk = s.zoom != null ? E.inOut(clamp((t - s.zoom) / 0.9)) : 0;
+  const sc = lerp(v0[0], v1[0], vk), fy = lerp(v0[1], v1[1], vk);
+  const cx = CX, cy = 830;
+  const st = Object.assign({}, s.state);
+  if (s.fixAt != null) {
+    const fk = clamp((t - s.fixAt) / 0.5);
+    if (s.state.fix === 'button') { if (fk > 0) { st.button = s.state.button; st.buttonK = fk; } }
+    if (s.state.fix === 'photo') { if (fk > 0) { st.photo = true; st.photoK = fk; } }
+    if (s.state.fix === 'short') { if (fk > 0) { st.short = s.state.shortLabels; st.shortK = fk; } }
+  }
+  const scroll = s.scroll ? lerp(s.scroll[1], s.scroll[2], E.inOut(clamp((t - s.scroll[0]) / (s.scroll[3] || 2.5)))) : 0;
+  // phone outline
+  c.save(); c.translate(cx, cy); c.scale(sc, sc); c.translate(-SITE.w / 2, -fy);
+  c.save(); c.globalAlpha *= 0.35; fillRR(14, 24, SITE.w, SITE.h, 50, '#020a16'); c.restore();
+  fillRR(-14, -14, SITE.w + 28, SITE.h + 28, 58, '#0a1a30');
+  c.strokeStyle = rgba('#ffffff', 0.5); c.lineWidth = 3; rr(-14, -14, SITE.w + 28, SITE.h + 28, 58); c.stroke();
+  c.save(); rr(0, 0, SITE.w, SITE.h, 46); c.clip();
+  c.translate(0, -scroll);
+  site(st, t, th);
+  for (const m of s.marks || []) marker(m.kind, m.box, (t - m.at) / (m.dur || 0.5), m.ok ? th.ok : th.accent);
+  if (s.tap != null && t > s.tap) {
+    const Tk = t - s.tap, [tx, ty] = s.tapAt;
+    circle(tx, ty, 20 + Tk * 70, rgba('#000000', 0.12 * (1 - clamp(Tk / 0.6))));
+    if (Tk > 0.35) { const k = spring(Tk - 0.35, 2.4, 0.5); c.save(); c.translate(tx, ty); c.scale(k, k); circle(0, 0, 34, th.accent); ic('x', 0, 0, 30, '#fff', 0.16); c.restore(); }
+  }
+  c.restore();
+  c.restore();
+  // tag above the phone: "Problem one" in red, "Fix" in green
+  if (s.tag) {
+    const k = spring(T0 - 0.1, 2.2, 0.55);
+    const ws = words(s.tag), lines = layout(ws, 58, 700, 'Oswald', 700);
+    const bw = lines[0].w + 64, col = s.ok ? th.ok : th.accent;
+    c.save(); c.translate(X0 + bw / 2, 416); c.scale(k, k); c.rotate(-0.02);
+    fillRR(-bw / 2, -44, bw, 88, 14, col);
+    kinetic(ws, t, { lines, x: 0, y: 22, size: 58, weight: 700, fam: 'Oswald', color: s.ok ? '#06210f' : '#ffffff', align: 'center', style: 'none' });
+    c.restore();
+  }
+  // handwritten notes in marker
+  for (const n of s.notes || []) {
+    if (t < n.at - 0.1) continue;
+    const ws = words([n.at, n.to || n.at]);
+    c.save(); c.translate(n.x, n.y); c.rotate(n.rot ?? -0.05);
+    kinetic(ws, t, { x: 0, y: 0, size: n.size || 64, weight: 400, fam: 'Marker', color: n.ok ? th.ok : (n.color || '#ffffff'), align: n.align || 'left', maxW: n.maxW || 420, lh: (n.size || 64) * 1.05 });
+    c.restore();
+  }
+  if (s.down != null && t > s.down) {
+    const Tk = t - s.down, k = E.out(clamp(Tk / 0.5));
+    c.save(); c.globalAlpha *= k; c.translate(770, 640 + k * 80);
+    ic('arrowdown', 0, 0, 120, th.accent, 0.12); c.restore();
+  }
+};
+
+// ------------------------------------------------------------------ Myth or fact
+function claimCard(s, t, th, y, scale, struck) {
+  const ws = words(s.claim);
+  c.save(); c.translate(CX, y); c.scale(scale, scale); c.rotate(-0.025);
+  const lines = layout(ws, 70, 600, 'Play', 580, true);
+  const h = lines.length * 84 + 170;
+  card(-355, -h / 2, 710, h, 18, th.paper, 0.35);
+  T('“', -315, -h / 2 + 150, { size: 230, weight: 800, fam: 'Play', color: th.accent });
+  kinetic(ws, t, { lines, x: -300, y: -h / 2 + 140, size: 70, weight: 600, fam: 'Play', italic: true, color: th.ink, align: 'left', lh: 84 });
+  if (struck != null && t > struck) marker('strike', [-310, -h / 2 + 100, 620, lines.length * 84], (t - struck) / 0.4, th.accent);
+  c.restore();
+  return h * scale;
+}
+K.quote = (s, T0, t, th) => {
+  const hw = words(s.head);
+  kinetic(hw, t, { x: CX, y: 520, size: 150, fam: 'Bebas', weight: 400, color: th.ok, align: 'center', style: 'slam', maxW: 720, zero: true });
+  if (s.claim && t > s.claim[0] - 0.3) { const k = spring(t - s.claim[0] + 0.3, 1.8, 0.65); c.save(); c.translate(0, (1 - k) * 700); claimCard(s, t, th, 880, 1, null); c.restore(); }
+};
+function pill(x, y, w, h, label, col, ink, fill) {
+  if (fill) fillRR(x - w / 2, y - h / 2, w, h, h / 2, col);
+  else { c.strokeStyle = col; c.lineWidth = 6; rr(x - w / 2, y - h / 2, w, h, h / 2); c.stroke(); }
+  T(label, x, y + h * 0.3, { size: h * 0.78, weight: 400, fam: 'Bebas', color: fill ? ink : col, align: 'center', ls: 2 });
+}
+K.guess = (s, T0, t, th) => {
+  claimCard(s, t, th, 640, 0.86, s.verdict);
+  const by = 1060;
+  const v = s.verdict != null ? clamp((t - s.verdict) / 0.15) : 0;
+  const pick = s.pick || 'Myth';
+  ['Myth', 'Fact'].forEach((lab, i) => {
+    const x = CX + (i ? 175 : -175), isPick = lab === pick;
+    const k = spring(T0 - 0.15 - i * 0.12, 2, 0.6);
+    c.save(); c.translate(x, by); c.scale(k * (isPick ? 1 + v * 0.08 : 1 - v * 0.1), k * (isPick ? 1 + v * 0.08 : 1 - v * 0.1));
+    c.globalAlpha *= isPick ? 1 : 1 - v * 0.6;
+    pill(0, 0, 310, 130, lab, i ? '#ffffff' : th.ok, th.ink, isPick && v > 0);
+    c.restore();
+  });
+  // the countdown ring drains while the viewer guesses
+  if (s.ring) {
+    const rk = clamp((t - s.ring[0]) / (s.ring[1] - s.ring[0]));
+    const a = 1 - v;
+    c.save(); c.globalAlpha *= a;
+    c.strokeStyle = rgba('#ffffff', 0.15); c.lineWidth = 14; c.beginPath(); c.arc(CX, by + 170, 56, 0, TAU); c.stroke();
+    c.strokeStyle = th.ok; c.beginPath(); c.arc(CX, by + 170, 56, -Math.PI / 2, -Math.PI / 2 + TAU * (1 - rk)); c.stroke();
+    ic('clock', CX, by + 170, 44, '#ffffff', 0.09);
+    c.restore();
+  }
+  if (s.verdict != null && t > s.verdict - 0.02) {
+    const Tk = t - s.verdict + 0.02, k = spring(Tk, 2.6, 0.42);
+    c.save(); c.translate(CX + wob(Tk, 40, 8) * 10, 1240); c.rotate(-0.09); c.scale(lerp(2.4, 1, k), lerp(2.4, 1, k)); c.globalAlpha *= clamp(Tk / 0.08);
+    c.strokeStyle = th.accent; c.lineWidth = 12; rr(-210, -78, 420, 156, 16); c.stroke();
+    T(s.verdictWord, 0, 58, { size: 170, weight: 400, fam: 'Bebas', color: th.accent, align: 'center', ls: 6 });
+    c.restore();
+  }
+};
+// 100 dots: phase one lights a few, phase two floods the rest; the big figure counts with them
+K.dots = (s, T0, t, th) => {
+  const ph = (s.phases || []).filter((p) => t >= p.at - 0.15);
+  const cur = ph[ph.length - 1];
+  // survey chip before the first figure
+  if (s.chip) {
+    const ck = fadeIn(T0) * (s.phases && s.phases[0] ? 1 - clamp((t - s.phases[0].at + 0.3) / 0.3) : 1);
+    if (ck > 0) {
+      c.save(); c.globalAlpha *= ck;
+      kinetic(words(s.chip), t, { x: CX, y: 520, size: 74, fam: 'Play', weight: 600, italic: true, color: '#ffffff', align: 'center', maxW: 700 });
+      c.restore();
+    }
+  }
+  if (cur) {
+    const Tk = t - cur.at + 0.15;
+    const target = parseFloat(cur.num), shown = target < 20 ? target : Math.round(target * E.out(clamp(Tk / 0.9)));
+    const numS = shown + '%';
+    c.save(); c.translate(CX, 540); const k = spring(Tk, 2.2, 0.5); c.scale(lerp(0.6, 1, k), lerp(0.6, 1, k));
+    // the counting figure is drawn digit by digit from the final figure's glyphs, so only the spoken number is checked
+    checkText(cur.num);
+    fnt(260, 400, 'Bebas'); c.textAlign = 'center'; c.fillStyle = cur.color === 'a' ? th.accent : th.ok; c.fillText(numS, 0, 0);
+    c.restore();
+    const lw = words([cur.from, cur.to]);
+    kinetic(lw, t, { x: CX, y: 640, size: 44, weight: 600, fam: 'InterUI', color: '#ffffff', align: 'center', maxW: 680, lh: 52 });
+  }
+  const gx = CX - 9 * 30, gy = 800;
+  for (let i = 0; i < 100; i++) {
+    const r = Math.floor(i / 10), cI = i % 10;
+    let col = rgba('#ffffff', 0.16), sc = 1;
+    for (const p of ph) {
+      const lit = p.mode === 'rest' ? i >= (s.phases[0].n) : i < p.n;
+      if (!lit) continue;
+      const d = (p.mode === 'rest' ? (i - s.phases[0].n) * 0.012 : i * 0.18);
+      const k = clamp((t - p.at - d) / 0.25);
+      if (k > 0) { col = mix(rgba('#ffffff', 0.16), p.color === 'a' ? th.accent : th.ok, k); sc = 1 + 0.4 * Math.sin(Math.PI * k); }
+    }
+    circle(gx + cI * 60, gy + r * 50, 19 * sc, col);
+  }
+  if (s.source) T(s.source, CX, 1300, { size: 26, weight: 500, fam: 'Mono', color: rgba('#ffffff', 0.6), align: 'center' });
+};
+// a business listing: the photo of the work, stars, and reviews; empty for the new business
+K.listing = (s, T0, t, th) => {
+  const x = X0 + 20, y = 420, w = 670, h = 860;
+  const ek = spring(T0, 1.7, 0.7);
+  c.save(); c.translate(0, (1 - ek) * 500);
+  card(x, y, w, h, 34, th.paper, 0.35);
+  c.save(); rr(x, y, w, 300, 34); c.clip(); lawn(x, y, w, 300, t); c.fillStyle = '#f4ead8'; c.fillRect(x, y + 290, w, 20); c.restore();
+  fillRR(x + 40, y + 340, 300, 30, 15, rgba(th.ink, 0.75));
+  fillRR(x + 40, y + 390, 200, 20, 10, rgba(th.ink, 0.25));
+  for (let i = 0; i < 5; i++) {
+    const k = s.empty ? 1 : spring(T0 - 0.3 - i * 0.1, 2.4, 0.5);
+    c.save(); c.translate(x + 60 + i * 64, y + 460); c.scale(k, k);
+    ic(s.empty ? 'starO' : 'star', 0, 0, 52, s.empty ? rgba(th.ink, 0.25) : '#f5a623', 0.07);
+    c.restore();
+  }
+  if (!s.empty) {
+    for (let i = 0; i < 3; i++) {
+      const cue = s.reviews ? s.reviews[Math.min(i, s.reviews.length - 1)] + i * 0.3 : 0;
+      const Tk = t - cue;
+      if (Tk < 0) continue;
+      const k = spring(Tk, 2, 0.6), ry = y + 520 + i * 110;
+      c.save(); c.globalAlpha *= clamp(Tk / 0.2); c.translate((1 - k) * 80, 0);
+      fillRR(x + 40, ry, w - 80, 92, 22, rgba(th.ink, 0.06));
+      circle(x + 86, ry + 46, 24, ['#cfa38a', '#8fb3c9', '#c9b38f'][i]);
+      for (let j = 0; j < 5; j++) ic('star', x + 140 + j * 26, ry + 30, 20, '#f5a623', 0.07);
+      fillRR(x + 130, ry + 54, w - 260 - i * 40, 14, 7, rgba(th.ink, 0.25));
+      c.restore();
+    }
+  } else {
+    c.setLineDash([14, 10]); c.strokeStyle = rgba(th.ink, 0.3); c.lineWidth = 4; rr(x + 40, y + 520, w - 80, 200, 22); c.stroke(); c.setLineDash([]);
+    if (s.none) { const ws = words(s.none); kinetic(ws, t, { x: x + w / 2, y: y + 640, size: 46, weight: 700, fam: 'InterUI', color: rgba(th.ink, 0.55), align: 'center', style: 'none' }); }
+  }
+  // the call button the stranger is about to press
+  fillRR(x + 40, y + h - 120, w - 80, 84, 42, th.ink);
+  ic('phone', x + w / 2 - 70, y + h - 78, 34, th.paper, 0.1);
+  T('Call', x + w / 2 + 20, y + h - 64, { size: 38, weight: 700, color: th.paper, align: 'center' });
+  c.restore();
+  if (s.check != null && t > s.check) {
+    // the stranger's eye moves over the reviews before calling
+    const Tk = t - s.check, ex = x + 120 + (Math.sin(Tk * 2.2) * 0.5 + 0.5) * (w - 240), ey = y + 560 + Math.min(Tk * 90, 220);
+    c.save(); c.globalAlpha *= clamp(Tk / 0.3);
+    circle(ex, ey, 70, rgba('#ffffff', 0.18)); c.strokeStyle = '#ffffff'; c.lineWidth = 8; c.beginPath(); c.arc(ex, ey, 70, 0, TAU); c.stroke();
+    line(ex + 50, ey + 50, ex + 100, ey + 100, '#ffffff', 14);
+    c.restore();
+  }
+  if (s.risk != null && t > s.risk - 0.05) {
+    const Tk = t - s.risk + 0.05, k = spring(Tk, 2.6, 0.45);
+    const ws = words([s.risk, s.risk]), bw = TW(ws[0].w.replace(/[^A-Za-z]/g, ''), 120, 400, 'Bebas', false, 4) + 150;
+    c.save(); c.translate(CX + 120, 560); c.rotate(-0.12); c.scale(lerp(2.2, 1, k), lerp(2.2, 1, k)); c.globalAlpha *= clamp(Tk / 0.08);
+    c.strokeStyle = th.accent; c.lineWidth = 12; rr(-bw / 2, -70, bw, 140, 16); c.stroke();
+    ic('warn', -bw / 2 + 62, -4, 60, th.accent, 0.11);
+    T(ws[0].w.replace(/[^A-Za-z]/g, ''), 30, 48, { size: 120, weight: 400, fam: 'Bebas', color: th.accent, align: 'center', ls: 4 });
+    c.restore();
+  }
+};
+
+// ------------------------------------------------------------------ By the numbers
+K.doc = (s, T0, t, th) => {
+  const k = spring(T0, 1.6, 0.72);
+  const x = X0 + 10, y = 470, w = 690, h = 700;
+  c.save(); c.translate(0, (1 - k) * 700); c.rotate((1 - k) * 0.08);
+  card(x, y, w, h, 20, '#f5f3ec', 0.4);
+  fillRR(x, y, w, 16, 8, th.accent);
+  kinetic(words(s.head), t, { x: x + 50, y: y + 110, size: 58, weight: 700, fam: 'InterUI', color: '#121418', align: 'left', style: 'none', maxW: 420, lh: 64 });
+  if (s.year) {
+    const yk = spring(t - s.year[0] + 0.1, 2.4, 0.5);
+    c.save(); c.translate(x + w - 140, y + 100); c.rotate(0.08); c.scale(yk, yk);
+    fillRR(-100, -50, 200, 100, 14, '#121418');
+    kinetic(words(s.year), t, { x: 0, y: 34, size: 92, weight: 400, fam: 'Bebas', color: th.accent, align: 'center', style: 'none' });
+    c.restore();
+  }
+  for (let i = 0; i < 2; i++) fillRR(x + 50, y + 220 + i * 40, w - 140 - i * 90, 16, 8, '#d9d6cc');
+  kinetic(words(s.sub), t, { x: x + 50, y: y + 380, size: 52, weight: 700, fam: 'InterUI', color: '#121418', align: 'left', maxW: w - 100, lh: 62, key: s.key, keyColor: '#5a7a00' });
+  for (let i = 0; i < 3; i++) fillRR(x + 50, y + 560 + i * 40, w - 120 - i * 120, 16, 8, '#d9d6cc');
+  c.restore();
+};
+K.bars = (s, T0, t, th) => {
+  (s.items || []).forEach((it, i) => {
+    const y = 470 + i * 400;
+    const Tk = t - it.at + 0.15;
+    if (Tk < 0) return;
+    const v = it.value / 100, fk = E.inOutQuint(clamp(Tk / 1.1));
+    checkText(it.num);
+    const shown = Math.round(it.value * fk) + '%';
+    fnt(230, 400, 'Bebas'); c.textAlign = 'left'; c.fillStyle = i ? th.accent : th.ink; c.globalAlpha = clamp(Tk / 0.2); c.fillText(shown, X0, y + 170); c.globalAlpha = 1;
+    const lw = words([it.from, it.to]);
+    kinetic(lw, t, { x: X0 + 340, y: y + 80, size: 42, weight: 600, fam: 'InterUI', color: th.ink, align: 'left', maxW: 370, lh: 50 });
+    fillRR(X0, y + 210, 710, 44, 22, rgba('#ffffff', 0.08));
+    fillRR(X0, y + 210, 710 * v * fk, 44, 22, i ? th.accent : '#f3f3ee');
+    if (it.sub) kinetic(words(it.sub), t, { x: X0, y: y - 20, size: 34, weight: 500, fam: 'Mono', color: th.sub, align: 'left', style: 'none' });
+  });
+};
+function siteIcon(x, y, s, fail, k, th) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  const col = fail ? mix('#f3f3ee', th.bad, k) : '#f3f3ee';
+  c.strokeStyle = col; c.lineWidth = 6; rr(-50, -86, 100, 172, 18); c.stroke();
+  fillRR(-36, -64, 72, 50, 8, rgba(col, 0.5));
+  for (let i = 0; i < 3; i++) fillRR(-36, -2 + i * 22, 72 - i * 16, 10, 5, rgba(col, 0.4));
+  if (fail && k > 0) { c.save(); c.globalAlpha *= k; circle(36, -76, 30, th.bad); ic('x', 36, -76, 26, '#121418', 0.18); c.restore(); }
+  else if (!fail && k > 0) { c.save(); c.globalAlpha *= k; circle(36, -76, 30, th.ok); ic('check', 36, -76, 28, '#121418', 0.18); c.restore(); }
+  c.restore();
+}
+K.sites = (s, T0, t, th) => {
+  const n = s.n || 5, fail = s.fail || 2;
+  kinetic(words(s.big), t, { x: CX, y: 560, size: 190, weight: 400, fam: 'Bebas', color: th.bad, align: 'center', style: 'slam', maxW: 720, lh: 170 });
+  for (let i = 0; i < n; i++) {
+    const k = spring(T0 - i * 0.08, 2, 0.6), isFail = i >= n - fail;
+    const fk = s.mark != null ? clamp((t - s.mark - (isFail ? (i - n + fail) * 0.2 : i * 0.06)) / 0.3) : 0;
+    c.save(); c.globalAlpha *= clamp(k) * (isFail ? 1 - fk * 0.25 : 1);
+    siteIcon(X0 + 70 + i * 142, 1020 + (isFail ? fk * 18 : 0), 1.22, isFail, fk, th);
+    c.restore();
+  }
+};
+K.trio = (s, T0, t, th) => {
+  (s.items || []).forEach((it, i) => {
+    const Tk = t - it.at + 0.15;
+    const y = 480 + i * 270;
+    if (Tk < 0) { fillRR(X0, y, 710, 220, 30, rgba('#ffffff', 0.03)); return; }
+    const k = spring(Tk, 2.1, 0.6);
+    c.save(); c.translate((1 - k) * 120, 0); c.globalAlpha *= clamp(Tk / 0.2);
+    fillRR(X0, y, 710, 220, 30, rgba('#ffffff', i === 2 ? 0.12 : 0.06));
+    circle(X0 + 120, y + 110, 76, i === 2 ? th.accent : rgba('#ffffff', 0.1));
+    ic(it.icon, X0 + 120, y + 110, 90, i === 2 ? '#121418' : th.ink, 0.08);
+    kinetic(words([it.at, it.to]), t, { x: X0 + 240, y: y + 135, size: 70, weight: 400, fam: 'Bebas', color: i === 2 ? th.accent : th.ink, align: 'left', ls: 2, style: 'none' });
+    c.restore();
+  });
+};
+K.bounce = (s, T0, t, th) => {
+  const x = X0 + 60, y = 430, w = 590, h = 860;
+  const back = s.back != null ? E.inOut(clamp((t - s.back) / 0.6)) : 0;
+  const open = s.hard != null ? E.inOut(clamp((t - s.hard) / 0.5)) * (1 - back) : 0;
+  fillRR(x, y, w, h, 48, '#1d2026'); c.strokeStyle = rgba('#ffffff', 0.25); c.lineWidth = 4; rr(x, y, w, h, 48); c.stroke();
+  c.save(); rr(x + 16, y + 16, w - 32, h - 32, 36); c.clip();
+  c.fillStyle = '#f5f5f2'; c.fillRect(x, y, w, h);
+  // results list
+  fillRR(x + 40, y + 50, w - 80, 70, 35, '#e3e4e0'); ic('search', x + 80, y + 85, 30, '#8d939c', 0.1);
+  const nx = s.next != null ? E.inOut(clamp((t - s.next) / 0.4)) : 0;
+  for (let i = 0; i < 5; i++) {
+    const ry = y + 160 + i * 130;
+    const hi = i === 0 ? 1 - nx : i === 1 ? nx : 0;
+    fillRR(x + 30, ry, w - 60, 112, 18, mix('#ffffff', '#eef9c8', hi));
+    if (hi > 0) { c.strokeStyle = rgba('#5a7a00', hi); c.lineWidth = 5; rr(x + 30, ry, w - 60, 112, 18); c.stroke(); }
+    fillRR(x + 60, ry + 30, 230 - i * 14, 18, 9, '#3c4250'); fillRR(x + 60, ry + 66, 330 - i * 20, 14, 7, '#b5b9c0');
+    if (i === 1 && nx > 0.6) { const ck = spring(t - s.next - 0.25, 2.4, 0.5); c.save(); c.translate(x + w - 90, ry + 56); c.scale(ck, ck); circle(0, 0, 30, '#5a7a00'); ic('check', 0, 0, 28, '#fff', 0.16); c.restore(); }
+  }
+  // the hard-to-use page: a desktop layout squeezed onto a phone
+  if (open > 0) {
+    c.save(); c.translate(x + w / 2, y + h / 2); c.scale(lerp(0.3, 1, open), lerp(0.3, 1, open)); c.translate(-(x + w / 2), -(y + h / 2)); c.globalAlpha *= open;
+    c.fillStyle = '#ffffff'; c.fillRect(x, y, w, h);
+    for (let i = 0; i < 9; i++) fillRR(x + 30 + (i % 3) * 180, y + 60 + Math.floor(i / 3) * 40, 150, 10, 5, '#9aa0a8');
+    fillRR(x + 30, y + 200, w - 60, 200, 6, '#d6dbe0');
+    for (let i = 0; i < 24; i++) fillRR(x + 30 + (i % 4) * 135, y + 430 + Math.floor(i / 4) * 30, 120, 8, 4, '#c3c8ce');
+    fillRR(x + w - 110, y + 680, 70, 22, 4, '#7d8590');
+    // a thumb that misses
+    const tk = (t - s.hard) % 1.2;
+    circle(x + w - 90 + Math.sin(tk * 3) * 30, y + 700 + Math.cos(tk * 2) * 20, 46, rgba('#e0a58a', 0.85));
+    c.restore();
+  }
+  c.restore();
+  if (back > 0 && back < 1 || (s.back != null && t > s.back && t < s.back + 1)) {
+    const k = clamp((t - s.back) / 0.8);
+    c.save(); c.globalAlpha *= Math.sin(Math.PI * k); circle(x + 90, y + 90, 60, th.accent); ic('back', x + 86, y + 90, 60, '#121418', 0.16); c.restore();
+  }
+};
+
+// ------------------------------------------------------------------ Owner asks
+// one message thread; bubbles arrive on their words, replies after a typing indicator; the thread scrolls up
+function bubbleSize(m) {
+  const maxW = 560;
+  const lines = m.text ? layoutText(m.text, 44, 500, maxW) : [];
+  let h = lines.length * 56 + 46, w = Math.min(690, Math.max(...lines.map((l) => l.w), 0) + 60);
+  if (m.rich) { const rh = { log: 330, night: 130, option: 0 }[m.rich.kind] ?? 0; h += rh; w = Math.max(w, 560); }
+  if (m.rich && m.rich.kind === 'option') { h += 40 + (m.rich.pros || []).length * 66 + (m.rich.cons || []).length * 66; w = Math.max(w, 620); }
+  return { lines, w, h };
+}
+function layoutText(s, size, weight, maxW) {
+  const ws = s.split(' '); const out = []; let cur = '';
+  for (const w of ws) { const nx = cur ? cur + ' ' + w : w; if (cur && TW(nx, size, weight) > maxW) { out.push({ s: cur, w: TW(cur, size, weight) }); cur = w; } else cur = nx; }
+  if (cur) out.push({ s: cur, w: TW(cur, size, weight) });
+  return out;
+}
+function richBody(m, x, y, w, t, th, ink) {
+  const r = m.rich;
+  if (r.kind === 'log') {
+    fillRR(x, y, w, 310, 22, rgba('#ffffff', 0.16));
+    for (let i = 0; i < 4; i++) {
+      const ry = y + 24 + i * 70, missed = i !== 2;
+      const k = clamp((t - (r.at || 0) - i * 0.25) / 0.3);
+      c.save(); c.globalAlpha *= k;
+      ic(missed ? 'missed' : 'phone', x + 50, ry + 30, 34, missed ? '#ffb3b5' : '#ffffff', 0.11);
+      fillRR(x + 96, ry + 18, 200 - i * 20, 16, 8, rgba('#ffffff', 0.7));
+      fillRR(x + 96, ry + 44, 120, 10, 5, rgba('#ffffff', 0.35));
+      if (missed && i === 3) { ic('moon', x + w - 60, ry + 30, 30, '#ffe39a'); }
+      c.restore();
+    }
+  } else if (r.kind === 'night') {
+    fillRR(x, y, w, 110, 22, rgba('#ffffff', 0.16));
+    ic('moon', x + 56, y + 55, 44, '#ffe39a');
+    ic('missed', x + 130, y + 55, 34, '#ffb3b5', 0.11);
+    fillRR(x + 190, y + 36, 180, 16, 8, rgba('#ffffff', 0.7)); fillRR(x + 190, y + 64, 110, 10, 5, rgba('#ffffff', 0.35));
+  } else if (r.kind === 'option') {
+    let yy = y + 10;
+    const row = (txt, good, at) => {
+      const k = at != null ? clamp((t - at + 0.1) / 0.3) : 1;
+      c.save(); c.globalAlpha *= k;
+      circle(x + 30, yy + 26, 22, good ? th.ok : th.bad);
+      ic(good ? 'check' : 'x', x + 30, yy + 26, 22, '#ffffff', 0.18);
+      T(txt, x + 68, yy + 40, { size: 36, weight: 600, color: ink });
+      c.restore(); yy += 66;
+    };
+    (r.pros || []).forEach((p) => row(p.text, true, p.at));
+    (r.cons || []).forEach((p) => row(p.text, false, p.at));
+  }
+}
+K.dm = (s, T0, t, th) => {
+  // app bar
+  const top = 380;
+  fillRR(X0 - 10, top, 730, 100, 28, '#ffffff');
+  ic('back', X0 + 34, top + 50, 40, th.sub, 0.11);
+  circle(X0 + 110, top + 50, 32, '#d9dcef'); ic('person', X0 + 110, top + 52, 34, '#8a8fb0', 0.09);
+  T('Owner', X0 + 160, top + 62, { size: 36, weight: 700, color: th.ink });
+  circle(X0 + 680, top + 50, 10, th.ok);
+  // bubbles
+  const msgs = (s.msgs || []).map((m) => Object.assign({ size: bubbleSize(m) }, m));
+  const floor = 1300, gap = 22;
+  // total height of what has arrived, with each new bubble growing in
+  let total = 0;
+  const shown = [];
+  for (const m of msgs) {
+    const Tk = m.zero ? Math.max(t - m.at, 1) : t - m.at;
+    const typing = m.side === 'out' && Tk > -0.75 && Tk < 0;
+    if (Tk < 0 && !typing) continue;
+    const grow = typing ? 1 : spring(Tk, 2.2, 0.75);
+    const h = typing ? 84 : m.size.h;
+    shown.push({ m, Tk, typing, h, grow });
+    total += h * Math.min(1, grow) + gap;
+  }
+  c.save(); rr(X0 - 20, top + 110, 760, floor - top - 110, 0); c.clip();
+  let y = Math.max(top + 140, floor - total);
+  for (const b of shown) {
+    const { m, Tk, typing, h, grow } = b;
+    const w = typing ? 150 : m.size.w;
+    const out = m.side === 'out';
+    const x = out ? X1 - w : X0;
+    const col = out ? th.accent : '#ffffff', ink = out ? '#ffffff' : th.ink;
+    c.save(); c.globalAlpha *= clamp(typing ? (Tk + 0.75) / 0.2 : Tk / 0.15);
+    const sc = typing ? 1 : lerp(0.85, 1, clamp(grow));
+    c.translate(out ? x + w : x, y + h); c.scale(sc, sc); c.translate(-(out ? x + w : x), -(y + h));
+    if (!out) { c.save(); c.globalAlpha *= 0.12; fillRR(x + 6, y + 10, w, h, 34, '#20243a'); c.restore(); }
+    fillRR(x, y, w, h, 34, col);
+    if (m.hi && !typing) { c.strokeStyle = '#ffd04a'; c.lineWidth = 6; rr(x - 3, y - 3, w + 6, h + 6, 36); c.stroke(); }
+    if (typing) for (let i = 0; i < 3; i++) circle(x + 45 + i * 30, y + 42 + Math.sin(t * 9 - i * 0.8) * 6, 10, rgba('#ffffff', 0.85));
+    else {
+      m.size.lines.forEach((l, i) => T(l.s, x + 30, y + 64 + i * 56, { size: 44, weight: 500, color: ink }));
+      if (m.rich) richBody(m, x + 20, y + 46 + m.size.lines.length * 56, w - 40, t, th, ink);
+    }
+    c.restore();
+    y += h * Math.min(1, grow) + gap;
+  }
+  c.restore();
+};
+
+export const KINDS = K;

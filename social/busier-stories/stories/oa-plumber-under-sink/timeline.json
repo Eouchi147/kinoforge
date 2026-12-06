@@ -1,0 +1,974 @@
+{
+ "duration": 59.459,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.54,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.94,
+   "end": 1.63,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.65,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.82,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "my",
+   "start": 1.98,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "plumbing",
+   "start": 2.14,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "business",
+   "start": 2.62,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "alone.",
+   "start": 3.02,
+   "end": 3.69,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 3.71,
+   "end": 3.83,
+   "beat": 0
+  },
+  {
+   "w": "miss",
+   "start": 3.82,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "calls",
+   "start": 4.14,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "when",
+   "start": 4.46,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 4.7,
+   "end": 4.82,
+   "beat": 0
+  },
+  {
+   "w": "am",
+   "start": 4.78,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "under",
+   "start": 4.94,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 5.1,
+   "end": 5.22,
+   "beat": 0
+  },
+  {
+   "w": "sink.",
+   "start": 5.24,
+   "end": 5.81,
+   "beat": 0
+  },
+  {
+   "w": "Do",
+   "start": 5.83,
+   "end": 5.96,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.98,
+   "end": 6.12,
+   "beat": 0
+  },
+  {
+   "w": "need",
+   "start": 6.14,
+   "end": 6.26,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 6.22,
+   "end": 6.36,
+   "beat": 0
+  },
+  {
+   "w": "hire",
+   "start": 6.38,
+   "end": 6.68,
+   "beat": 0
+  },
+  {
+   "w": "someone?",
+   "start": 6.7,
+   "end": 7.74,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 7.76,
+   "end": 8.301,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 8.321,
+   "end": 8.98,
+   "beat": 1
+  },
+  {
+   "w": "First,",
+   "start": 9.0,
+   "end": 9.55,
+   "beat": 1
+  },
+  {
+   "w": "count",
+   "start": 9.57,
+   "end": 9.821,
+   "beat": 1
+  },
+  {
+   "w": "what",
+   "start": 9.841,
+   "end": 9.981,
+   "beat": 1
+  },
+  {
+   "w": "you",
+   "start": 10.001,
+   "end": 10.141,
+   "beat": 1
+  },
+  {
+   "w": "miss.",
+   "start": 10.161,
+   "end": 10.77,
+   "beat": 1
+  },
+  {
+   "w": "Your",
+   "start": 10.79,
+   "end": 11.021,
+   "beat": 1
+  },
+  {
+   "w": "call",
+   "start": 11.041,
+   "end": 11.341,
+   "beat": 1
+  },
+  {
+   "w": "log",
+   "start": 11.361,
+   "end": 11.661,
+   "beat": 1
+  },
+  {
+   "w": "already",
+   "start": 11.681,
+   "end": 12.061,
+   "beat": 1
+  },
+  {
+   "w": "knows.",
+   "start": 12.081,
+   "end": 12.77,
+   "beat": 1
+  },
+  {
+   "w": "Then",
+   "start": 12.79,
+   "end": 13.101,
+   "beat": 2
+  },
+  {
+   "w": "ask",
+   "start": 13.121,
+   "end": 13.501,
+   "beat": 2
+  },
+  {
+   "w": "who",
+   "start": 13.521,
+   "end": 13.661,
+   "beat": 2
+  },
+  {
+   "w": "those",
+   "start": 13.681,
+   "end": 13.901,
+   "beat": 2
+  },
+  {
+   "w": "callers",
+   "start": 13.921,
+   "end": 14.461,
+   "beat": 2
+  },
+  {
+   "w": "were.",
+   "start": 14.481,
+   "end": 15.09,
+   "beat": 2
+  },
+  {
+   "w": "A",
+   "start": 15.11,
+   "end": 15.286,
+   "beat": 2
+  },
+  {
+   "w": "call",
+   "start": 15.306,
+   "end": 15.526,
+   "beat": 2
+  },
+  {
+   "w": "at",
+   "start": 15.546,
+   "end": 15.686,
+   "beat": 2
+  },
+  {
+   "w": "night",
+   "start": 15.706,
+   "end": 16.006,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 16.026,
+   "end": 16.166,
+   "beat": 2
+  },
+  {
+   "w": "often",
+   "start": 16.186,
+   "end": 16.486,
+   "beat": 2
+  },
+  {
+   "w": "an",
+   "start": 16.506,
+   "end": 16.646,
+   "beat": 2
+  },
+  {
+   "w": "emergency,",
+   "start": 16.666,
+   "end": 17.5,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 17.52,
+   "end": 17.686,
+   "beat": 2
+  },
+  {
+   "w": "emergencies",
+   "start": 17.706,
+   "end": 18.326,
+   "beat": 2
+  },
+  {
+   "w": "go",
+   "start": 18.346,
+   "end": 18.486,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 18.506,
+   "end": 18.646,
+   "beat": 2
+  },
+  {
+   "w": "whoever",
+   "start": 18.666,
+   "end": 19.126,
+   "beat": 2
+  },
+  {
+   "w": "answers.",
+   "start": 19.146,
+   "end": 20.11,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 20.13,
+   "end": 20.726,
+   "beat": 3
+  },
+  {
+   "w": "one:",
+   "start": 20.746,
+   "end": 21.02,
+   "beat": 3
+  },
+  {
+   "w": "voicemail.",
+   "start": 21.04,
+   "end": 22.05,
+   "beat": 3
+  },
+  {
+   "w": "Free,",
+   "start": 22.07,
+   "end": 22.566,
+   "beat": 3
+  },
+  {
+   "w": "but",
+   "start": 22.586,
+   "end": 22.726,
+   "beat": 3
+  },
+  {
+   "w": "many",
+   "start": 22.746,
+   "end": 22.966,
+   "beat": 3
+  },
+  {
+   "w": "callers",
+   "start": 22.986,
+   "end": 23.446,
+   "beat": 3
+  },
+  {
+   "w": "will",
+   "start": 23.466,
+   "end": 23.686,
+   "beat": 3
+  },
+  {
+   "w": "not",
+   "start": 23.706,
+   "end": 23.846,
+   "beat": 3
+  },
+  {
+   "w": "wait.",
+   "start": 23.866,
+   "end": 24.69,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 24.71,
+   "end": 25.17,
+   "beat": 4
+  },
+  {
+   "w": "two:",
+   "start": 25.19,
+   "end": 25.73,
+   "beat": 4
+  },
+  {
+   "w": "hire",
+   "start": 25.75,
+   "end": 26.13,
+   "beat": 4
+  },
+  {
+   "w": "someone",
+   "start": 26.15,
+   "end": 26.45,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 26.47,
+   "end": 26.67,
+   "beat": 4
+  },
+  {
+   "w": "answer.",
+   "start": 26.69,
+   "end": 27.19,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 27.21,
+   "end": 27.41,
+   "beat": 4
+  },
+  {
+   "w": "works,",
+   "start": 27.43,
+   "end": 27.9,
+   "beat": 4
+  },
+  {
+   "w": "but",
+   "start": 27.92,
+   "end": 28.13,
+   "beat": 4
+  },
+  {
+   "w": "only",
+   "start": 28.15,
+   "end": 28.37,
+   "beat": 4
+  },
+  {
+   "w": "during",
+   "start": 28.39,
+   "end": 28.77,
+   "beat": 4
+  },
+  {
+   "w": "their",
+   "start": 28.79,
+   "end": 29.01,
+   "beat": 4
+  },
+  {
+   "w": "hours.",
+   "start": 29.03,
+   "end": 29.64,
+   "beat": 4
+  },
+  {
+   "w": "Option",
+   "start": 29.66,
+   "end": 30.13,
+   "beat": 5
+  },
+  {
+   "w": "three:",
+   "start": 30.15,
+   "end": 30.7,
+   "beat": 5
+  },
+  {
+   "w": "an",
+   "start": 30.72,
+   "end": 30.93,
+   "beat": 5
+  },
+  {
+   "w": "AI",
+   "start": 30.95,
+   "end": 31.41,
+   "beat": 5
+  },
+  {
+   "w": "receptionist",
+   "start": 31.43,
+   "end": 32.15,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 32.17,
+   "end": 32.37,
+   "beat": 5
+  },
+  {
+   "w": "answers",
+   "start": 32.39,
+   "end": 32.85,
+   "beat": 5
+  },
+  {
+   "w": "every",
+   "start": 32.87,
+   "end": 33.09,
+   "beat": 5
+  },
+  {
+   "w": "call,",
+   "start": 33.11,
+   "end": 33.72,
+   "beat": 5
+  },
+  {
+   "w": "day",
+   "start": 33.74,
+   "end": 34.134,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 34.154,
+   "end": 34.294,
+   "beat": 5
+  },
+  {
+   "w": "night,",
+   "start": 34.314,
+   "end": 34.614,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 34.634,
+   "end": 34.854,
+   "beat": 5
+  },
+  {
+   "w": "books",
+   "start": 34.874,
+   "end": 35.254,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 35.274,
+   "end": 35.414,
+   "beat": 5
+  },
+  {
+   "w": "job.",
+   "start": 35.434,
+   "end": 36.14,
+   "beat": 5
+  },
+  {
+   "w": "Whatever",
+   "start": 36.16,
+   "end": 36.534,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 36.554,
+   "end": 36.694,
+   "beat": 6
+  },
+  {
+   "w": "pick,",
+   "start": 36.714,
+   "end": 37.07,
+   "beat": 6
+  },
+  {
+   "w": "remember:",
+   "start": 37.09,
+   "end": 37.86,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 37.88,
+   "end": 38.06,
+   "beat": 6
+  },
+  {
+   "w": "first",
+   "start": 38.08,
+   "end": 38.39,
+   "beat": 6
+  },
+  {
+   "w": "business",
+   "start": 38.41,
+   "end": 38.774,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 38.794,
+   "end": 39.014,
+   "beat": 6
+  },
+  {
+   "w": "answer",
+   "start": 39.034,
+   "end": 39.494,
+   "beat": 6
+  },
+  {
+   "w": "often",
+   "start": 39.514,
+   "end": 39.894,
+   "beat": 6
+  },
+  {
+   "w": "gets",
+   "start": 39.914,
+   "end": 40.134,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 40.154,
+   "end": 40.274,
+   "beat": 6
+  },
+  {
+   "w": "job.",
+   "start": 40.234,
+   "end": 41.09,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 41.11,
+   "end": 41.23,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 41.234,
+   "end": 41.94,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.96,
+   "end": 42.094,
+   "beat": 7
+  },
+  {
+   "w": "missed",
+   "start": 42.114,
+   "end": 42.574,
+   "beat": 7
+  },
+  {
+   "w": "call",
+   "start": 42.594,
+   "end": 42.814,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 42.834,
+   "end": 43.04,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 43.06,
+   "end": 43.18,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 43.154,
+   "end": 43.614,
+   "beat": 7
+  },
+  {
+   "w": "choosing",
+   "start": 43.634,
+   "end": 44.014,
+   "beat": 7
+  },
+  {
+   "w": "someone",
+   "start": 44.034,
+   "end": 45.17,
+   "beat": 7
+  },
+  {
+   "w": "else.",
+   "start": 45.19,
+   "end": 45.31,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 45.21,
+   "end": 45.374,
+   "beat": 8
+  },
+  {
+   "w": "should",
+   "start": 45.394,
+   "end": 45.534,
+   "beat": 8
+  },
+  {
+   "w": "we",
+   "start": 45.554,
+   "end": 45.694,
+   "beat": 8
+  },
+  {
+   "w": "answer",
+   "start": 45.714,
+   "end": 46.3,
+   "beat": 8
+  },
+  {
+   "w": "next?",
+   "start": 46.32,
+   "end": 46.79,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 46.81,
+   "end": 46.93,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 46.834,
+   "end": 46.98,
+   "beat": 8
+  },
+  {
+   "w": "plumber,",
+   "start": 47.0,
+   "end": 47.614,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 47.634,
+   "end": 48.174,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 48.194,
+   "end": 48.414,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 48.434,
+   "end": 48.654,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 48.674,
+   "end": 49.32,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 49.34,
+   "end": 49.614,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 49.634,
+   "end": 49.934,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 49.954,
+   "end": 50.654,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 50.674,
+   "end": 50.814,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 50.834,
+   "end": 51.294,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 51.314,
+   "end": 51.534,
+   "beat": 8
+  },
+  {
+   "w": "call",
+   "start": 51.554,
+   "end": 51.854,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 51.874,
+   "end": 52.014,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 52.034,
+   "end": 52.414,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 52.434,
+   "end": 52.574,
+   "beat": 8
+  },
+  {
+   "w": "work,",
+   "start": 52.594,
+   "end": 53.02,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 53.04,
+   "end": 53.214,
+   "beat": 8
+  },
+  {
+   "w": "each",
+   "start": 53.234,
+   "end": 53.5,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 53.52,
+   "end": 53.934,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 53.954,
+   "end": 54.174,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 54.194,
+   "end": 54.314,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 54.274,
+   "end": 54.414,
+   "beat": 8
+  },
+  {
+   "w": "phone.",
+   "start": 54.434,
+   "end": 55.03,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 55.05,
+   "end": 56.25,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.76
+  },
+  {
+   "i": 1,
+   "start": 7.76,
+   "word0": 24,
+   "v": {},
+   "end": 12.79
+  },
+  {
+   "i": 2,
+   "start": 12.79,
+   "word0": 36,
+   "v": {},
+   "end": 20.13
+  },
+  {
+   "i": 3,
+   "start": 20.13,
+   "word0": 56,
+   "v": {},
+   "end": 24.71
+  },
+  {
+   "i": 4,
+   "start": 24.71,
+   "word0": 66,
+   "v": {},
+   "end": 29.66
+  },
+  {
+   "i": 5,
+   "start": 29.66,
+   "word0": 79,
+   "v": {},
+   "end": 36.16
+  },
+  {
+   "i": 6,
+   "start": 36.16,
+   "word0": 95,
+   "v": {},
+   "end": 41.11
+  },
+  {
+   "i": 7,
+   "start": 41.11,
+   "word0": 108,
+   "v": {},
+   "end": 45.21
+  },
+  {
+   "i": 8,
+   "start": 45.21,
+   "word0": 119,
+   "v": {},
+   "end": 56.659
+  }
+ ],
+ "hook": "I miss calls when I am under a sink. Do I need to hire someone?",
+ "series": "Owner asks",
+ "title": "Under the sink",
+ "end": {}
+}

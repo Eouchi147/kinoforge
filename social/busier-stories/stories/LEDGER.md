@@ -86,8 +86,8 @@ sameness rule) and add or update your row in the same push. State: script, voice
 
 | Id | Title | Series | Narrator | State | Features named in the ending |
 | --- | --- | --- | --- | --- | --- |
-| `zf-google-profile` | Step one: be found | Zero to found | A | script | your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones |
-| `fw-landscaper-front-door` | Three fixes | Fix this website | F | script | a free website audit, twenty seven checks in about fifteen seconds, no email needed, and a website built for you, fast on phones |
-| `mf-reviews-nobody-reads` | Nobody reads reviews | Myth or fact | D | script | every customer who books asked for a review after their appointment, and your past customers asked the same way, once, by email |
-| `bn-two-in-five-phones` | Two in five | By the numbers | F | script | a website built for you, fast on phones, and small website changes made for you on request, up to two a month |
-| `oa-plumber-under-sink` | Under the sink | Owner asks | A | script | an AI receptionist that answers every call and books the work, and each booking sent to your phone |
+| `zf-google-profile` | Step one: be found | Zero to found | A | queued | your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones |
+| `fw-landscaper-front-door` | Three fixes | Fix this website | F | queued | a free website audit, twenty seven checks in about fifteen seconds, no email needed, and a website built for you, fast on phones |
+| `mf-reviews-nobody-reads` | Nobody reads reviews | Myth or fact | D | queued | every customer who books asked for a review after their appointment, and your past customers asked the same way, once, by email |
+| `bn-two-in-five-phones` | Two in five | By the numbers | F | queued | a website built for you, fast on phones, and small website changes made for you on request, up to two a month |
+| `oa-plumber-under-sink` | Under the sink | Owner asks | A | queued | an AI receptionist that answers every call and books the work, and each booking sent to your phone |

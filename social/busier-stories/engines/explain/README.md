@@ -1,0 +1,31 @@
+# Explain engine (the five teaching series)
+
+Made 6 Dec 2026 because Sam asked for more formats than After hours and true stories, so the feed never looks like
+"the same thing over and over", with educational videos for side hustles with no presence, new businesses and growing
+companies. One engine, five series, each with its own look so they never read as one template.
+
+| Theme (`plan.theme`) | Series chip | Look | Scene kinds made for it |
+| --- | --- | --- | --- |
+| `found` | Zero to found | warm notebook, ink and orange, Playfair; scenes turn like pages | `kitchen`, `profile` (steps `category`, `area`, `hours`, `photos`, `describe`, `verify`) |
+| `fix` | Fix this website | blueprint table, red marker for problems, green for fixes, Oswald and Permanent Marker; scenes rise | `site` (states, zoom, scroll, marker circles, tap, tag, notes) |
+| `myth` | Myth or fact | deep teal halftone, cream paper cards, Bebas verdicts; scenes flip | `quote`, `guess` (ring, Myth and Fact, verdict stamp), `dots` (100 dots, two phases, source line), `listing` |
+| `numbers` | By the numbers | charcoal, lime figures in Bebas, mono labels; scenes rise | `doc`, `bars`, `sites`, `trio`, `bounce` |
+| `asks` | Owner asks | a messaging app, violet replies; one thread that scrolls | `dm` (bubbles, typing, rich `log`, `night`, `option`) |
+
+Shared kinds: `type` (kinetic type, `kicker`, `key`, `big`, `under`, `zero` for frame 0), `features` (the question,
+"For a <trade>, Busier is one system:", each feature on its word), `lockup` (brand background and the Busier lockup).
+
+How it works (same contract as After hours: `window.KF`, frames a pure function of time):
+- A story page is `video/index.html` that imports `engines/explain/engine.js` and calls `boot()`.
+- `plan.json`: `theme`, `scenes` (each has `kind`, `beat`, and an optional `at`), optional `example: false` (facts, so
+  no Example tag), `allow` with `allowWhy` (extra on-screen words, for example a source name the voice does not read).
+- Every value that starts with `@` is a spoken word (`@word`, `@b3:word`, `@word#2`, `@word^end`), never a second.
+  Word ranges are `[from, to]` and draw the narration's own words as they are spoken.
+- A base scene holds until the next base scene starts; `over: true` layers a scene on top for its beat.
+- Load fails loudly on an unknown kind, theme or icon, a cue word that is not in the beat, or any on-screen word that
+  the narration does not say.
+- Layout: everything inside x 125..835, y 290..1320 (captions are burned in at y 1335..1490 by `lib/finish.py`).
+
+Samples (6 Dec): `zf-google-profile`, `fw-landscaper-front-door`, `mf-reviews-nobody-reads`, `bn-two-in-five-phones`,
+`oa-plumber-under-sink`. Plans are written by a small Python generator (one dict per story); a new episode of a series
+is a new script plus a new plan with the same kinds.

@@ -1,0 +1,139 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@five",
+   "big": "@Two",
+   "size": 72,
+   "bigSize": 250,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@Statistics",
+    "@Canada"
+   ],
+   "year": [
+    "@2021",
+    "@2021"
+   ],
+   "sub": [
+    "@businesses",
+    "@employees"
+   ],
+   "key": [
+    "five"
+   ]
+  },
+  {
+   "kind": "bars",
+   "beat": 2,
+   "items": [
+    {
+     "at": "@78%",
+     "value": 78,
+     "num": "78%",
+     "from": "@had",
+     "to": "@one"
+    },
+    {
+     "at": "@b3:59%",
+     "value": 59,
+     "num": "59%",
+     "from": "@b3:built",
+     "to": "@b3:phone",
+     "sub": [
+      "@b3:of",
+      "@b3:websites"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "sites",
+   "beat": 4,
+   "big": [
+    "@two",
+    "@five"
+   ],
+   "mark": "@five"
+  },
+  {
+   "kind": "trio",
+   "beat": 5,
+   "items": [
+    {
+     "at": "@On",
+     "to": "@couch",
+     "icon": "sofa"
+    },
+    {
+     "at": "@On#2",
+     "to": "@bus",
+     "icon": "bus"
+    },
+    {
+     "at": "@On#3",
+     "to": "@phone",
+     "icon": "mobile"
+    }
+   ]
+  },
+  {
+   "kind": "bounce",
+   "beat": 6,
+   "hard": "@hard",
+   "back": "@back",
+   "next": "@next"
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@website#2",
+   "key": [
+    "half"
+   ],
+   "size": 130,
+   "y": 840,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@When",
+    "@phone"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@phones"
+    },
+    {
+     "from": "@small",
+     "to": "@month"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

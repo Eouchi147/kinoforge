@@ -1,0 +1,914 @@
+{
+ "duration": 53.261,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "bake",
+   "start": 0.46,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "cakes",
+   "start": 0.78,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.18,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "weekends.",
+   "start": 1.34,
+   "end": 2.07,
+   "beat": 0
+  },
+  {
+   "w": "Everyone",
+   "start": 2.09,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 2.54,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "work",
+   "start": 2.7,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "loves",
+   "start": 2.94,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "them.",
+   "start": 3.34,
+   "end": 3.89,
+   "beat": 0
+  },
+  {
+   "w": "But",
+   "start": 3.91,
+   "end": 4.09,
+   "beat": 0
+  },
+  {
+   "w": "search",
+   "start": 4.11,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 4.38,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "your",
+   "start": 4.54,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "business,",
+   "start": 4.7,
+   "end": 5.25,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 5.27,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "nothing",
+   "start": 5.5,
+   "end": 5.96,
+   "beat": 0
+  },
+  {
+   "w": "comes",
+   "start": 5.98,
+   "end": 6.97,
+   "beat": 0
+  },
+  {
+   "w": "up.",
+   "start": 6.99,
+   "end": 7.11,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 7.01,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.18,
+   "end": 7.33,
+   "beat": 1
+  },
+  {
+   "w": "step",
+   "start": 7.35,
+   "end": 7.72,
+   "beat": 1
+  },
+  {
+   "w": "one,",
+   "start": 7.74,
+   "end": 8.12,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 8.14,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "it",
+   "start": 8.3,
+   "end": 8.42,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 8.38,
+   "end": 8.58,
+   "beat": 1
+  },
+  {
+   "w": "free:",
+   "start": 8.6,
+   "end": 9.23,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 9.25,
+   "end": 9.415,
+   "beat": 1
+  },
+  {
+   "w": "Google",
+   "start": 9.435,
+   "end": 9.895,
+   "beat": 1
+  },
+  {
+   "w": "Business",
+   "start": 9.915,
+   "end": 10.295,
+   "beat": 1
+  },
+  {
+   "w": "Profile.",
+   "start": 10.315,
+   "end": 11.19,
+   "beat": 1
+  },
+  {
+   "w": "Pick",
+   "start": 11.21,
+   "end": 11.415,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 11.435,
+   "end": 11.575,
+   "beat": 2
+  },
+  {
+   "w": "category.",
+   "start": 11.595,
+   "end": 12.33,
+   "beat": 2
+  },
+  {
+   "w": "Be",
+   "start": 12.35,
+   "end": 12.535,
+   "beat": 2
+  },
+  {
+   "w": "exact,",
+   "start": 12.555,
+   "end": 13.13,
+   "beat": 2
+  },
+  {
+   "w": "so",
+   "start": 13.15,
+   "end": 13.335,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 13.355,
+   "end": 13.495,
+   "beat": 2
+  },
+  {
+   "w": "right",
+   "start": 13.515,
+   "end": 13.735,
+   "beat": 2
+  },
+  {
+   "w": "people",
+   "start": 13.755,
+   "end": 14.055,
+   "beat": 2
+  },
+  {
+   "w": "find",
+   "start": 14.075,
+   "end": 14.295,
+   "beat": 2
+  },
+  {
+   "w": "you.",
+   "start": 14.315,
+   "end": 14.95,
+   "beat": 2
+  },
+  {
+   "w": "Add",
+   "start": 14.97,
+   "end": 15.175,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 15.195,
+   "end": 15.335,
+   "beat": 3
+  },
+  {
+   "w": "area",
+   "start": 15.355,
+   "end": 15.735,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 15.755,
+   "end": 15.895,
+   "beat": 3
+  },
+  {
+   "w": "serve.",
+   "start": 15.915,
+   "end": 16.5,
+   "beat": 3
+  },
+  {
+   "w": "Working",
+   "start": 16.52,
+   "end": 16.855,
+   "beat": 3
+  },
+  {
+   "w": "from",
+   "start": 16.875,
+   "end": 17.015,
+   "beat": 3
+  },
+  {
+   "w": "home?",
+   "start": 17.035,
+   "end": 17.54,
+   "beat": 3
+  },
+  {
+   "w": "You",
+   "start": 17.56,
+   "end": 17.735,
+   "beat": 3
+  },
+  {
+   "w": "can",
+   "start": 17.755,
+   "end": 17.875,
+   "beat": 3
+  },
+  {
+   "w": "keep",
+   "start": 17.87,
+   "end": 17.99,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 17.995,
+   "end": 18.135,
+   "beat": 3
+  },
+  {
+   "w": "address",
+   "start": 18.155,
+   "end": 18.535,
+   "beat": 3
+  },
+  {
+   "w": "hidden.",
+   "start": 18.555,
+   "end": 19.36,
+   "beat": 3
+  },
+  {
+   "w": "Add",
+   "start": 19.38,
+   "end": 19.575,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 19.595,
+   "end": 19.815,
+   "beat": 4
+  },
+  {
+   "w": "hours.",
+   "start": 19.835,
+   "end": 20.48,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 20.5,
+   "end": 20.775,
+   "beat": 4
+  },
+  {
+   "w": "photos:",
+   "start": 20.795,
+   "end": 21.35,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 21.37,
+   "end": 21.655,
+   "beat": 4
+  },
+  {
+   "w": "best",
+   "start": 21.675,
+   "end": 21.975,
+   "beat": 4
+  },
+  {
+   "w": "work,",
+   "start": 21.995,
+   "end": 22.37,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 22.39,
+   "end": 22.615,
+   "beat": 4
+  },
+  {
+   "w": "good",
+   "start": 22.635,
+   "end": 22.855,
+   "beat": 4
+  },
+  {
+   "w": "light.",
+   "start": 22.875,
+   "end": 23.38,
+   "beat": 4
+  },
+  {
+   "w": "Describe",
+   "start": 23.4,
+   "end": 23.895,
+   "beat": 5
+  },
+  {
+   "w": "what",
+   "start": 23.915,
+   "end": 24.055,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 24.075,
+   "end": 24.215,
+   "beat": 5
+  },
+  {
+   "w": "sell",
+   "start": 24.235,
+   "end": 24.535,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 24.555,
+   "end": 24.73,
+   "beat": 5
+  },
+  {
+   "w": "plain",
+   "start": 24.75,
+   "end": 25.095,
+   "beat": 5
+  },
+  {
+   "w": "words,",
+   "start": 25.115,
+   "end": 25.68,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 25.7,
+   "end": 25.82,
+   "beat": 5
+  },
+  {
+   "w": "way",
+   "start": 25.835,
+   "end": 26.0,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 26.02,
+   "end": 26.14,
+   "beat": 5
+  },
+  {
+   "w": "customer",
+   "start": 26.075,
+   "end": 26.535,
+   "beat": 5
+  },
+  {
+   "w": "would",
+   "start": 26.555,
+   "end": 26.695,
+   "beat": 5
+  },
+  {
+   "w": "search",
+   "start": 26.715,
+   "end": 27.015,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 27.035,
+   "end": 27.99,
+   "beat": 5
+  },
+  {
+   "w": "it.",
+   "start": 28.01,
+   "end": 28.13,
+   "beat": 5
+  },
+  {
+   "w": "Google",
+   "start": 28.03,
+   "end": 28.418,
+   "beat": 6
+  },
+  {
+   "w": "asks",
+   "start": 28.438,
+   "end": 28.658,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 28.678,
+   "end": 28.819,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 28.839,
+   "end": 29.059,
+   "beat": 6
+  },
+  {
+   "w": "verify",
+   "start": 29.079,
+   "end": 29.378,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 29.398,
+   "end": 29.538,
+   "beat": 6
+  },
+  {
+   "w": "business.",
+   "start": 29.558,
+   "end": 30.2,
+   "beat": 6
+  },
+  {
+   "w": "Do",
+   "start": 30.22,
+   "end": 30.45,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 30.47,
+   "end": 30.67,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 30.69,
+   "end": 30.818,
+   "beat": 6
+  },
+  {
+   "w": "same",
+   "start": 30.838,
+   "end": 31.058,
+   "beat": 6
+  },
+  {
+   "w": "day.",
+   "start": 31.078,
+   "end": 31.82,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.84,
+   "end": 31.96,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 31.958,
+   "end": 32.68,
+   "beat": 7
+  },
+  {
+   "w": "nobody",
+   "start": 32.7,
+   "end": 33.15,
+   "beat": 7
+  },
+  {
+   "w": "can",
+   "start": 33.17,
+   "end": 33.38,
+   "beat": 7
+  },
+  {
+   "w": "book",
+   "start": 33.4,
+   "end": 33.74,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 33.76,
+   "end": 33.91,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 33.93,
+   "end": 34.05,
+   "beat": 7
+  },
+  {
+   "w": "cannot",
+   "start": 34.038,
+   "end": 34.63,
+   "beat": 7
+  },
+  {
+   "w": "find.",
+   "start": 34.65,
+   "end": 35.29,
+   "beat": 7
+  },
+  {
+   "w": "Is",
+   "start": 35.31,
+   "end": 35.43,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 35.398,
+   "end": 35.538,
+   "beat": 8
+  },
+  {
+   "w": "side",
+   "start": 35.558,
+   "end": 35.858,
+   "beat": 8
+  },
+  {
+   "w": "hustle",
+   "start": 35.878,
+   "end": 36.258,
+   "beat": 8
+  },
+  {
+   "w": "easy",
+   "start": 36.278,
+   "end": 36.62,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 36.64,
+   "end": 36.76,
+   "beat": 8
+  },
+  {
+   "w": "find",
+   "start": 36.679,
+   "end": 36.898,
+   "beat": 8
+  },
+  {
+   "w": "yet?",
+   "start": 36.918,
+   "end": 37.71,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.73,
+   "end": 37.85,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.839,
+   "end": 37.97,
+   "beat": 8
+  },
+  {
+   "w": "side",
+   "start": 37.99,
+   "end": 38.219,
+   "beat": 8
+  },
+  {
+   "w": "hustle,",
+   "start": 38.239,
+   "end": 38.779,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.799,
+   "end": 39.419,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 39.439,
+   "end": 39.579,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.599,
+   "end": 39.899,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.919,
+   "end": 40.53,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 40.55,
+   "end": 40.699,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 40.719,
+   "end": 41.099,
+   "beat": 8
+  },
+  {
+   "w": "Business",
+   "start": 41.119,
+   "end": 41.499,
+   "beat": 8
+  },
+  {
+   "w": "Profile",
+   "start": 41.519,
+   "end": 42.06,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 42.08,
+   "end": 42.73,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 42.75,
+   "end": 42.96,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 42.98,
+   "end": 43.739,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 43.759,
+   "end": 44.3,
+   "beat": 8
+  },
+  {
+   "w": "areas",
+   "start": 44.32,
+   "end": 44.859,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.879,
+   "end": 45.019,
+   "beat": 8
+  },
+  {
+   "w": "photos,",
+   "start": 45.039,
+   "end": 45.71,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.73,
+   "end": 45.85,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 45.839,
+   "end": 45.959,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 45.919,
+   "end": 46.47,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 46.49,
+   "end": 46.73,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 46.75,
+   "end": 46.87,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 46.879,
+   "end": 47.31,
+   "beat": 8
+  },
+  {
+   "w": "fast",
+   "start": 47.33,
+   "end": 47.748,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 47.768,
+   "end": 47.988,
+   "beat": 8
+  },
+  {
+   "w": "phones.",
+   "start": 48.008,
+   "end": 48.71,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.73,
+   "end": 49.93,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.01
+  },
+  {
+   "i": 1,
+   "start": 7.01,
+   "word0": 19,
+   "v": {},
+   "end": 11.21
+  },
+  {
+   "i": 2,
+   "start": 11.21,
+   "word0": 31,
+   "v": {},
+   "end": 14.97
+  },
+  {
+   "i": 3,
+   "start": 14.97,
+   "word0": 42,
+   "v": {},
+   "end": 19.38
+  },
+  {
+   "i": 4,
+   "start": 19.38,
+   "word0": 56,
+   "v": {},
+   "end": 23.4
+  },
+  {
+   "i": 5,
+   "start": 23.4,
+   "word0": 67,
+   "v": {},
+   "end": 28.03
+  },
+  {
+   "i": 6,
+   "start": 28.03,
+   "word0": 82,
+   "v": {},
+   "end": 31.84
+  },
+  {
+   "i": 7,
+   "start": 31.84,
+   "word0": 94,
+   "v": {},
+   "end": 35.31
+  },
+  {
+   "i": 8,
+   "start": 35.31,
+   "word0": 103,
+   "v": {},
+   "end": 50.461
+  }
+ ],
+ "hook": "Your side hustle is great. Search for it, and nothing comes up.",
+ "series": "Zero to found",
+ "title": "Step one: be found",
+ "end": {}
+}

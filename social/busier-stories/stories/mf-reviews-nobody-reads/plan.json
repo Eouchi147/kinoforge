@@ -1,0 +1,127 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "BrightLocal"
+ ],
+ "allowWhy": "the survey is named on screen so viewers can check it; the voice says only \"a 2025 survey of American consumers\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Nobody",
+    "@business"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Nobody",
+    "@b0:business"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "chip": [
+    "@In",
+    "@consumers"
+   ],
+   "source": "Source: BrightLocal, 2025",
+   "phases": [
+    {
+     "at": "@4%",
+     "n": 4,
+     "num": "4%",
+     "from": "@said",
+     "to": "@reviews",
+     "color": "a"
+    },
+    {
+     "at": "@b4:96%",
+     "mode": "rest",
+     "num": "96%",
+     "from": "@b4:read",
+     "to": "@b4:sometimes",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "listing",
+   "beat": 5,
+   "reviews": [
+    "@other",
+    "@people",
+    "@said"
+   ],
+   "check": "@check"
+  },
+  {
+   "kind": "listing",
+   "beat": 6,
+   "empty": true,
+   "none": [
+    "@no",
+    "@reviews"
+   ],
+   "risk": "@risk"
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@reviews",
+   "to": "@you",
+   "key": [
+    "trust"
+   ],
+   "size": 100,
+   "y": 800,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Who",
+    "@review"
+   ],
+   "head": [
+    "@For#2",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@every",
+     "to": "@appointment"
+    },
+    {
+     "from": "@your#2",
+     "to": "@email"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
