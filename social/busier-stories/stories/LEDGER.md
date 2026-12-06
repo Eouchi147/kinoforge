@@ -37,14 +37,14 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-plumber-leak` | The 9:47 leak | plumber | F | rendered | that answers every call in your business's name, books the work, and puts the urgent ones through to you, day and night |
 | `ah-salon-midnight` | Booked at midnight | salon | D | rendered | online booking with your real open times, a chat that answers day and night, and every booking sent straight to your phone |
 | `ah-lunch-rush` | The lunch rush | lunch | A | rendered | your menu on your own website, orders ahead for pickup, and an AI receptionist that answers every call, day and night |
-| `ah-roofer-storm` | The hailstorm | roofer | F | built | that answers every call in your business's name, books the work, puts the urgent ones through to you, and sends you the summary, day and night |
-| `ah-landscaper-language` | In her own language | landscaper | A | built | that answers every call in your business's name, in your caller's own language, books the work, and sends you the summary |
-| `ah-garage-found` | The garage nobody could see | garage | D | built | a fast website, your Google profile completed, and review requests, so your best customers speak for you |
-| `ah-electrician-quote` | The Sunday request | electrician | F | built | a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take |
-| `ah-cleaner-chat` | The 10 PM question | cleaner | D | built | a chat on your website that answers from your own information, takes the booking, and sends it straight to your phone, day and night |
-| `ah-groomer-saturday` | Wet hands | groomer | A | built | an AI receptionist that answers every call, online booking with your real open times, and every booking sent to your phone and your calendar |
-| `ah-bakery-order` | The cake request | bakery | D | built | your own website, where every request is saved and sent to you, and a chat that answers questions day and night |
-| `ah-new-barber` | Empty chairs | new | A | built | a website built for you, your Google profile completed, and online booking with your real open times |
+| `ah-roofer-storm` | The hailstorm | roofer | F | rendered | that answers every call in your business's name, books the work, puts the urgent ones through to you, and sends you the summary, day and night |
+| `ah-landscaper-language` | In her own language | landscaper | A | rendered | that answers every call in your business's name, in your caller's own language, books the work, and sends you the summary |
+| `ah-garage-found` | The garage nobody could see | garage | D | rendered | a fast website, your Google profile completed, and review requests, so your best customers speak for you |
+| `ah-electrician-quote` | The Sunday request | electrician | F | rendered | a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take |
+| `ah-cleaner-chat` | The 10 PM question | cleaner | D | rendered | a chat on your website that answers from your own information, takes the booking, and sends it straight to your phone, day and night |
+| `ah-groomer-saturday` | Wet hands | groomer | A | rendered | an AI receptionist that answers every call, online booking with your real open times, and every booking sent to your phone and your calendar |
+| `ah-bakery-order` | The cake request | bakery | D | rendered | your own website, where every request is saved and sent to you, and a chat that answers questions day and night |
+| `ah-new-barber` | Empty chairs | new | A | rendered | a website built for you, your Google profile completed, and online booking with your real open times |
 | `ah-painter-compliment` | The compliment | painter | D | voiced | online booking on your own website, and every customer who books asked for a review after their appointment, the same fair way, every time |
 | `ah-detailer-phone-tag` | Phone tag | detailer | A | voiced | online booking with your real open times, and every booking sent to your phone and your calendar |
 | `ah-florist-question` | The same question | florist | F | voiced | your own website, with a chat that answers day and night from your own information, and takes a message when it needs you |
