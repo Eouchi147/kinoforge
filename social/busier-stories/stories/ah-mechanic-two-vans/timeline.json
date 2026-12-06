@@ -1,0 +1,968 @@
+{
+ "duration": 54.91,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.3,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "Wednesday",
+   "start": 0.54,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "night.",
+   "start": 0.94,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "Hana's",
+   "start": 1.5,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "car",
+   "start": 1.98,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "will",
+   "start": 2.22,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "not",
+   "start": 2.46,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "start,",
+   "start": 2.62,
+   "end": 3.11,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.13,
+   "end": 3.25,
+   "beat": 0
+  },
+  {
+   "w": "she",
+   "start": 3.26,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "needs",
+   "start": 3.42,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "it",
+   "start": 3.66,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 3.82,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "Friday.",
+   "start": 3.98,
+   "end": 4.73,
+   "beat": 0
+  },
+  {
+   "w": "She",
+   "start": 4.75,
+   "end": 4.87,
+   "beat": 1
+  },
+  {
+   "w": "finds",
+   "start": 4.86,
+   "end": 5.08,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.1,
+   "end": 5.22,
+   "beat": 1
+  },
+  {
+   "w": "mobile",
+   "start": 5.18,
+   "end": 5.57,
+   "beat": 1
+  },
+  {
+   "w": "mechanic",
+   "start": 5.59,
+   "end": 6.04,
+   "beat": 1
+  },
+  {
+   "w": "online,",
+   "start": 6.06,
+   "end": 6.56,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.58,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "asks",
+   "start": 6.78,
+   "end": 7.11,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 7.13,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "Thursday",
+   "start": 7.34,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "at",
+   "start": 7.82,
+   "end": 8.12,
+   "beat": 1
+  },
+  {
+   "w": "nine.",
+   "start": 8.14,
+   "end": 8.63,
+   "beat": 1
+  },
+  {
+   "w": "She",
+   "start": 8.65,
+   "end": 8.77,
+   "beat": 1
+  },
+  {
+   "w": "presses",
+   "start": 8.78,
+   "end": 9.24,
+   "beat": 1
+  },
+  {
+   "w": "send.",
+   "start": 9.26,
+   "end": 9.92,
+   "beat": 1
+  },
+  {
+   "w": "Nothing",
+   "start": 9.94,
+   "end": 10.374,
+   "beat": 2
+  },
+  {
+   "w": "happens.",
+   "start": 10.394,
+   "end": 10.97,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 10.99,
+   "end": 11.174,
+   "beat": 2
+  },
+  {
+   "w": "message.",
+   "start": 11.194,
+   "end": 11.96,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 11.98,
+   "end": 12.134,
+   "beat": 2
+  },
+  {
+   "w": "email.",
+   "start": 12.154,
+   "end": 13.19,
+   "beat": 2
+  },
+  {
+   "w": "Did",
+   "start": 13.21,
+   "end": 13.35,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 13.37,
+   "end": 13.494,
+   "beat": 2
+  },
+  {
+   "w": "go",
+   "start": 13.514,
+   "end": 13.654,
+   "beat": 2
+  },
+  {
+   "w": "through?",
+   "start": 13.674,
+   "end": 14.34,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 14.36,
+   "end": 14.48,
+   "beat": 3
+  },
+  {
+   "w": "she",
+   "start": 14.474,
+   "end": 14.614,
+   "beat": 3
+  },
+  {
+   "w": "books",
+   "start": 14.634,
+   "end": 14.934,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 14.954,
+   "end": 15.074,
+   "beat": 3
+  },
+  {
+   "w": "second",
+   "start": 15.034,
+   "end": 15.254,
+   "beat": 3
+  },
+  {
+   "w": "mechanic.",
+   "start": 15.274,
+   "end": 16.08,
+   "beat": 3
+  },
+  {
+   "w": "Just",
+   "start": 16.1,
+   "end": 16.294,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 16.314,
+   "end": 16.454,
+   "beat": 3
+  },
+  {
+   "w": "case.",
+   "start": 16.474,
+   "end": 17.39,
+   "beat": 3
+  },
+  {
+   "w": "On",
+   "start": 17.41,
+   "end": 17.534,
+   "beat": 4
+  },
+  {
+   "w": "Thursday",
+   "start": 17.554,
+   "end": 18.094,
+   "beat": 4
+  },
+  {
+   "w": "at",
+   "start": 18.114,
+   "end": 18.414,
+   "beat": 4
+  },
+  {
+   "w": "nine,",
+   "start": 18.434,
+   "end": 18.89,
+   "beat": 4
+  },
+  {
+   "w": "two",
+   "start": 18.91,
+   "end": 19.134,
+   "beat": 4
+  },
+  {
+   "w": "vans",
+   "start": 19.154,
+   "end": 19.64,
+   "beat": 4
+  },
+  {
+   "w": "pull",
+   "start": 19.66,
+   "end": 19.934,
+   "beat": 4
+  },
+  {
+   "w": "into",
+   "start": 19.954,
+   "end": 20.174,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 20.194,
+   "end": 20.334,
+   "beat": 4
+  },
+  {
+   "w": "driveway.",
+   "start": 20.354,
+   "end": 21.24,
+   "beat": 4
+  },
+  {
+   "w": "Two",
+   "start": 21.26,
+   "end": 21.38,
+   "beat": 5
+  },
+  {
+   "w": "mechanics",
+   "start": 21.394,
+   "end": 22.03,
+   "beat": 5
+  },
+  {
+   "w": "look",
+   "start": 22.05,
+   "end": 22.174,
+   "beat": 5
+  },
+  {
+   "w": "at",
+   "start": 22.194,
+   "end": 22.314,
+   "beat": 5
+  },
+  {
+   "w": "each",
+   "start": 22.274,
+   "end": 22.414,
+   "beat": 5
+  },
+  {
+   "w": "other.",
+   "start": 22.434,
+   "end": 22.91,
+   "beat": 5
+  },
+  {
+   "w": "One",
+   "start": 22.93,
+   "end": 23.054,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 23.074,
+   "end": 23.214,
+   "beat": 5
+  },
+  {
+   "w": "them",
+   "start": 23.234,
+   "end": 23.374,
+   "beat": 5
+  },
+  {
+   "w": "drove",
+   "start": 23.394,
+   "end": 23.854,
+   "beat": 5
+  },
+  {
+   "w": "thirty",
+   "start": 23.874,
+   "end": 24.014,
+   "beat": 5
+  },
+  {
+   "w": "minutes",
+   "start": 24.034,
+   "end": 24.35,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 24.37,
+   "end": 24.494,
+   "beat": 5
+  },
+  {
+   "w": "nothing.",
+   "start": 24.514,
+   "end": 25.16,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 25.18,
+   "end": 25.3,
+   "beat": 6
+  },
+  {
+   "w": "fix",
+   "start": 25.31,
+   "end": 25.676,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 25.696,
+   "end": 25.836,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 25.856,
+   "end": 26.076,
+   "beat": 6
+  },
+  {
+   "w": "small",
+   "start": 26.096,
+   "end": 26.476,
+   "beat": 6
+  },
+  {
+   "w": "email.",
+   "start": 26.496,
+   "end": 27.31,
+   "beat": 6
+  },
+  {
+   "w": "Booked:",
+   "start": 27.33,
+   "end": 28.14,
+   "beat": 6
+  },
+  {
+   "w": "Thursday,",
+   "start": 28.16,
+   "end": 28.796,
+   "beat": 6
+  },
+  {
+   "w": "nine",
+   "start": 28.816,
+   "end": 29.116,
+   "beat": 6
+  },
+  {
+   "w": "o'clock.",
+   "start": 29.136,
+   "end": 29.79,
+   "beat": 6
+  },
+  {
+   "w": "Sent",
+   "start": 29.81,
+   "end": 30.156,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 30.176,
+   "end": 30.316,
+   "beat": 6
+  },
+  {
+   "w": "moment",
+   "start": 30.336,
+   "end": 30.636,
+   "beat": 6
+  },
+  {
+   "w": "she",
+   "start": 30.656,
+   "end": 30.796,
+   "beat": 6
+  },
+  {
+   "w": "presses",
+   "start": 30.816,
+   "end": 31.196,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 31.216,
+   "end": 31.336,
+   "beat": 6
+  },
+  {
+   "w": "button.",
+   "start": 31.296,
+   "end": 31.89,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.91,
+   "end": 32.03,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 32.016,
+   "end": 32.88,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 32.9,
+   "end": 33.02,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 32.975,
+   "end": 33.355,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 33.375,
+   "end": 33.515,
+   "beat": 7
+  },
+  {
+   "w": "no",
+   "start": 33.535,
+   "end": 33.755,
+   "beat": 7
+  },
+  {
+   "w": "confirmation",
+   "start": 33.775,
+   "end": 34.475,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 34.495,
+   "end": 34.635,
+   "beat": 7
+  },
+  {
+   "w": "only",
+   "start": 34.655,
+   "end": 34.875,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 34.895,
+   "end": 35.035,
+   "beat": 7
+  },
+  {
+   "w": "maybe.",
+   "start": 35.055,
+   "end": 35.65,
+   "beat": 7
+  },
+  {
+   "w": "Do",
+   "start": 35.67,
+   "end": 35.835,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 35.855,
+   "end": 35.995,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 36.015,
+   "end": 36.475,
+   "beat": 8
+  },
+  {
+   "w": "know",
+   "start": 36.495,
+   "end": 36.635,
+   "beat": 8
+  },
+  {
+   "w": "they",
+   "start": 36.655,
+   "end": 36.795,
+   "beat": 8
+  },
+  {
+   "w": "are",
+   "start": 36.815,
+   "end": 36.955,
+   "beat": 8
+  },
+  {
+   "w": "booked?",
+   "start": 36.975,
+   "end": 37.77,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.79,
+   "end": 37.91,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.855,
+   "end": 37.975,
+   "beat": 8
+  },
+  {
+   "w": "mobile",
+   "start": 37.935,
+   "end": 38.315,
+   "beat": 8
+  },
+  {
+   "w": "mechanic,",
+   "start": 38.335,
+   "end": 38.96,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.98,
+   "end": 39.595,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 39.615,
+   "end": 39.835,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.855,
+   "end": 40.075,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 40.095,
+   "end": 40.9,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 40.92,
+   "end": 41.368,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 41.388,
+   "end": 41.77,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 41.79,
+   "end": 41.91,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 41.868,
+   "end": 42.008,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 42.028,
+   "end": 42.328,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 42.348,
+   "end": 42.648,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 42.668,
+   "end": 43.37,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 43.39,
+   "end": 43.51,
+   "beat": 8
+  },
+  {
+   "w": "confirmation",
+   "start": 43.468,
+   "end": 44.088,
+   "beat": 8
+  },
+  {
+   "w": "email",
+   "start": 44.108,
+   "end": 44.488,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 44.508,
+   "end": 44.628,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.588,
+   "end": 44.728,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 44.748,
+   "end": 45.208,
+   "beat": 8
+  },
+  {
+   "w": "when",
+   "start": 45.228,
+   "end": 45.368,
+   "beat": 8
+  },
+  {
+   "w": "they",
+   "start": 45.388,
+   "end": 45.508,
+   "beat": 8
+  },
+  {
+   "w": "give",
+   "start": 45.468,
+   "end": 45.608,
+   "beat": 8
+  },
+  {
+   "w": "their",
+   "start": 45.628,
+   "end": 45.768,
+   "beat": 8
+  },
+  {
+   "w": "email",
+   "start": 45.788,
+   "end": 46.168,
+   "beat": 8
+  },
+  {
+   "w": "address,",
+   "start": 46.188,
+   "end": 46.88,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.9,
+   "end": 47.08,
+   "beat": 8
+  },
+  {
+   "w": "each",
+   "start": 47.1,
+   "end": 47.368,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 47.388,
+   "end": 47.768,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 47.788,
+   "end": 48.008,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 48.028,
+   "end": 48.148,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 48.108,
+   "end": 48.248,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 48.268,
+   "end": 48.648,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.668,
+   "end": 48.808,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 48.828,
+   "end": 48.968,
+   "beat": 8
+  },
+  {
+   "w": "calendar.",
+   "start": 48.988,
+   "end": 49.89,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.91,
+   "end": 51.11,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a driveway at night, a small car with its hood up, Hana beside it with her phone, tag Example"
+   },
+   "end": 4.75
+  },
+  {
+   "i": 1,
+   "start": 4.75,
+   "word0": 15,
+   "v": {
+    "show": "her phone: a booking form, Thursday nine o'clock, a Send button pressed"
+   },
+   "end": 9.94
+  },
+  {
+   "i": 2,
+   "start": 9.94,
+   "word0": 30,
+   "v": {
+    "show": "her phone: an empty inbox; Hana frowning at it"
+   },
+   "end": 14.36
+  },
+  {
+   "i": 3,
+   "start": 14.36,
+   "word0": 40,
+   "v": {
+    "show": "her phone: a second booking form, sent"
+   },
+   "end": 17.41
+  },
+  {
+   "i": 4,
+   "start": 17.41,
+   "word0": 49,
+   "v": {
+    "show": "morning, the driveway: two vans arrive nose to nose"
+   },
+   "end": 21.26
+  },
+  {
+   "i": 5,
+   "start": 21.26,
+   "word0": 59,
+   "v": {
+    "show": "the two mechanics with toolboxes, Hana in the doorway with her hand over her mouth"
+   },
+   "end": 25.18
+  },
+  {
+   "i": 6,
+   "start": 25.18,
+   "word0": 73,
+   "v": {
+    "show": "her phone: a confirmation email with the day and time"
+   },
+   "end": 31.91
+  },
+  {
+   "i": 7,
+   "start": 31.91,
+   "word0": 90,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 35.67
+  },
+  {
+   "i": 8,
+   "start": 35.67,
+   "word0": 101,
+   "v": {
+    "show": "feature visuals: online booking, the confirmation email to the customer, the booking on the owner's phone and calendar; then the Busier lockup"
+   },
+   "end": 52.11
+  }
+ ],
+ "hook": "She booked a mechanic and heard nothing back. So she booked a second one, just in case.",
+ "series": "After hours",
+ "title": "Two vans",
+ "end": {}
+}

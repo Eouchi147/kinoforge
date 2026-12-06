@@ -66,9 +66,9 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-locksmith-fridge` | The number on the fridge | locksmith | F | built | an AI receptionist that answers every call, day and night, on your existing number, forwarded, or a new local number, and books the work |
 | `ah-pest-wasps-mice` | Wasps or mice | pest control | D | built | an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends |
 | `ah-bike-one-bar` | One bar | bike shop | A | built | a website that is fast on phones and checked for accessibility, and online booking with your real open times |
-| `ah-garden-long-weekend` | The long weekend | garden centre | F | scripted | a website built for you, with hosting, security updates and backups |
-| `ah-deck-april-price` | The April price | deck builder | D | scripted | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
-| `ah-foodtruck-shoebox` | The shoebox | food truck | A | scripted | your menu on your own website, and free business tools on your own page: money in and out, with a clean file for your accountant |
+| `ah-garden-long-weekend` | The long weekend | garden centre | F | built | a website built for you, with hosting, security updates and backups |
+| `ah-deck-april-price` | The April price | deck builder | D | built | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
+| `ah-foodtruck-shoebox` | The shoebox | food truck | A | built | your menu on your own website, and free business tools on your own page: money in and out, with a clean file for your accountant |
 | `ah-tree-wrong-yes` | The wrong yes | tree service | F | scripted | an AI receptionist that answers every call in your business's name, only from information you approved: services, prices, hours, areas |
 | `ah-mechanic-two-vans` | Two vans | mobile mechanic | D | scripted | online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar |
 | `ah-upholsterer-home` | A page called Home | upholsterer | A | scripted | a website built for you, with search basics done right: titles, structured data and a sitemap, and your Google Business Profile set up once |

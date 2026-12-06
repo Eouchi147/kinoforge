@@ -282,7 +282,23 @@ function kitchen(P, wall, floorY) {
       // `papers: true`: invoices and receipts spread on the table, a pen
       [[250, 1668, -0.12], [400, 1660, 0.08], [540, 1672, -0.04]].forEach(([px, py, a], i) => { c.save(); c.translate(px, py); c.rotate(a); c.transform(1, 0, -0.3, 0.42, 0, 0); fillRR(-80, -110, 160, 210, 6, i === 1 ? '#fbf6ec' : '#efe7d8'); bars(-60, -84, [90, 110, 70, 100], 10, 22, '#c9bfae'); fillRR(-60, 50, 60, 14, 5, '#3a3f4a'); c.restore(); });
       line(600, 1650, 668, 1676, '#22314f', 8);
-    } else if (!s.laptop && !s.cards) { ellipse(380, 1690, 120, 26, shade(tcol, -0.3)); circle(330, 1660, 34, '#e2ad4b'); circle(392, 1652, 36, '#d9624a'); circle(450, 1664, 30, '#7bbf6a'); }
+    } else if (!s.laptop && !s.cards && !s.shoebox) { ellipse(380, 1690, 120, 26, shade(tcol, -0.3)); circle(330, 1660, 34, '#e2ad4b'); circle(392, 1652, 36, '#d9624a'); circle(450, 1664, 30, '#7bbf6a'); }
+  });
+  // `tin: true` a cash tin and a card reader on the table; `shoebox: true` a shoebox stuffed with receipts
+  // (events `tin:glow`, `box:glow` light them)
+  if (s.foreground !== false && (s.tin || s.shoebox)) P.layer(1.31, () => {
+    if (s.tin) {
+      const g = S.since('tin:glow'); if (g >= 0) glow(270, 1640, 190, '#8fe3a8', 0.5 * clamp(g / 0.3));
+      fillRR(190, 1612, 170, 80, 10, '#5f8a7a'); fillRR(190, 1612, 170, 22, 8, '#7aa896'); c.strokeStyle = '#d9dee4'; c.lineWidth = 7; c.beginPath(); c.arc(275, 1612, 26, Math.PI, 0); c.stroke(); circle(275, 1654, 9, '#2b2f3c');
+      c.save(); c.translate(420, 1650); c.rotate(-0.12); fillRR(-34, -58, 68, 100, 12, '#2b2f3c'); fillRR(-26, -50, 52, 34, 5, '#9fe0c0'); for (let i = 0; i < 6; i++) circle(-16 + (i % 3) * 16, 0 + Math.floor(i / 3) * 16, 5, '#5b6472'); c.restore();
+    }
+    if (s.shoebox) {
+      const bx = s.shoeboxX ?? 520, g = S.since('box:glow'); if (g >= 0) glow(bx + 110, 1620, 220, '#ff9a7a', 0.45 * clamp(g / 0.3));
+      const r = rng(19);
+      for (let i = 0; i < 7; i++) { c.save(); c.translate(bx + 24 + i * 29, 1600); c.rotate((r() - 0.5) * 0.7); fillRR(-17, -76 - r() * 30, 34, 96, 3, i % 3 ? '#fbf6ec' : '#f1e6c8'); bars(-10, -64, [18, 14, 20], 4, 10, '#c9bfae'); c.restore(); }
+      fillRR(bx, 1596, 220, 96, 6, '#b98f62'); fillRR(bx, 1596, 220, 14, 4, shade('#b98f62', -0.2)); fillRR(bx + 70, 1630, 80, 30, 4, '#f3ead6');
+      c.save(); c.translate(bx + 236, 1690); c.rotate(-1.15); fillRR(0, -18, 220, 22, 5, shade('#b98f62', 0.12)); c.restore();
+    }
   });
   // water: spray from the trap joint, puddle spreading on the floor
   const leak = s.leak; // 'spray' (from event spray or steady), 'drip', 'off'
@@ -620,9 +636,9 @@ export function street(P) {
   const shops = s.shops || [];
   P_t = t;
   sky(P, { moonX: s.moonX ?? 760, moonY: 330, sunX: s.sunX, sunY: s.sunY });
-  if (s.trail) trail(P); else skyline(P, 900, { seed: s.seed || 21 });
+  if (s.trail) trail(P); else if (s.nursery) nursery(P); else skyline(P, 900, { seed: s.seed || 21 });
   // neighbouring buildings behind the shop row
-  if (!s.trail) P.layer(0.7, () => {
+  if (!s.trail && !s.nursery && !s.park) P.layer(0.7, () => {
     const r = rng(s.seed || 3);
     for (let x = -700; x < 1800; x += 300) {
       const h = 820 + r() * 260, col = tc('#1b2547', '#7a5a72', '#c9b49a', tod);
@@ -630,7 +646,7 @@ export function street(P) {
     }
   });
   // sidewalk and road
-  if (s.trail) { /* the trail draws its own ground */ }
+  if (s.trail || s.nursery) { /* these draw their own ground */ }
   else if (s.lawn) P.layer(0.95, () => {
     // a back yard: mown grass instead of the sidewalk and the road
     c.fillStyle = vgrad(1250, 1920, [tc('#1f3a2e', '#7f9a5a', '#9fcf74', tod), tc('#142a22', '#55724a', '#63a14c', tod)]); c.fillRect(-700, 1250, 2500, 800);
@@ -647,6 +663,29 @@ export function street(P) {
     c.fillStyle = rgba('#f2e6c0', 0.5); for (let x = -700; x < 1800; x += 220) c.fillRect(x + ((t * 0) % 220), 1640, 110, 12);
   });
   for (const sh of shops) shopfront(P, sh);
+  // `trees: [{x, s, color}]` round trees behind the scene (give `color` for autumn); `leaves: colour` lets leaves fall
+  if (s.trees) P.layer(0.9, () => {
+    for (const q of s.trees) {
+      const k = q.s ?? 1, col = q.color || tc('#1f3a2e', '#5f8a5a', '#5aa35a', tod), sw = Math.sin(t * 0.8 + q.x) * 6 * k;
+      fillRR(q.x - 16 * k, 1270 - 330 * k, 32 * k, 340 * k, 8, tc('#2a2028', '#5a4034', '#6f4e38', tod));
+      for (const [dx, dy, r] of [[0, -470, 150], [-110, -390, 120], [110, -400, 124], [-30, -330, 110], [60, -540, 100]]) circle(q.x + dx * k + sw, 1270 + dy * k, r * k, shade(col, (dx + dy) % 3 ? 0 : 0.06));
+      c.fillStyle = rgba('#ffffff', 0.08); c.beginPath(); c.arc(q.x - 40 * k + sw, 1270 - 500 * k, 90 * k, 0, TAU); c.fill();
+    }
+  });
+  if (s.leaves) { const fall = (z, n, seed, sz) => P.layer(z, () => { const r = rng(seed); for (let i = 0; i < n; i++) { const fx = r() * 2300 - 600, sp = 60 + r() * 70, ph = r() * 2400, fy = ((ph + t * sp) % 2400) - 300, sw = Math.sin(t * (0.8 + r()) + i) * 46; c.save(); c.translate(fx + sw, fy); c.rotate(t * (0.6 + r()) + i); c.fillStyle = shade(s.leaves, (r() - 0.5) * 0.3); c.beginPath(); c.ellipse(0, 0, sz, sz * 0.5, 0, 0, TAU); c.fill(); c.restore(); } }); fall(0.92, 18, 51, 11); fall(1.22, 10, 67, 17); }
+  // `deck: {x, w, y, built, rail}` a wooden deck on the lawn (`built` 0..1 of the boards laid from the left; 0 is only
+  // stakes and a string outline; `rail: true` adds the railing); a figure stands on it at `y + 8`
+  if (s.deck) P.layer(s.deck.z ?? 0.99, () => {
+    const q = s.deck, x = q.x ?? 120, w = q.w ?? 760, y = q.y ?? 1440, bt = q.built ?? 1, wood = tc('#5a4636', '#b98a5e', '#d6a56e', tod), n = Math.round(w / 76);
+    if (bt <= 0) { for (const sx of [x, x + w]) for (const sy of [y - 20, y + 90]) line(sx, sy, sx, sy - 70, shade(wood, -0.3), 10); c.strokeStyle = rgba('#ffffff', 0.7); c.lineWidth = 3; c.strokeRect(x, y - 78, w, 100); return; }
+    softShadow(x + w / 2, y + 96, w * 0.55, 20, 0.3);
+    for (let i = 0; i <= n; i += 2) fillRR(x + i * (w - 24) / n, y + 10, 24, 86, 4, shade(wood, -0.38));
+    fillRR(x - 8, y + 26, w + 16, 22, 4, shade(wood, -0.28));
+    const nb = Math.max(1, Math.round(n * bt));
+    for (let i = 0; i < nb; i++) { fillRR(x + i * w / n, y - 14, w / n - 5, 30, 4, i % 2 ? wood : shade(wood, 0.07)); }
+    if (bt < 1) { for (let i = nb; i < n; i += 2) line(x + i * w / n + 20, y + 4, x + i * w / n + 20, y + 30, shade(wood, -0.4), 8); c.save(); c.translate(x + nb * w / n + 60, y - 22); c.rotate(-0.1); for (let k2 = 0; k2 < 3; k2++) fillRR(0, -k2 * 16, 250, 14, 3, shade(wood, 0.05 + k2 * 0.04)); c.restore(); }
+    if (q.rail && bt >= 1) { for (let i = 0; i <= n; i += 2) fillRR(x + i * (w - 16) / n, y - 190, 16, 180, 4, shade(wood, -0.15)); fillRR(x - 8, y - 204, w + 16, 22, 6, shade(wood, 0.1)); fillRR(x - 4, y - 110, w + 8, 12, 4, shade(wood, -0.1)); }
+  });
   // `pool: {x, w, y, h, cover, lit}`: a back yard pool with a ladder, a float ring and a diving board on the right
   // (stand a figure on the board at `x + w - 150, y - 54`); `cover` 0..1 is the winter cover still on, from the left
   if (s.pool) {
@@ -707,6 +746,7 @@ export function street(P) {
   });
   if (s.van) van(P, s.van);
   if (s.car) car(P, s.car);
+  if (s.truck) foodtruck(P, s.truck);
   // `bike: {x, y, z, sc, color, upside, flat, spin, toX, dur}`: a bicycle; event `bike:go` rolls it to `toX`
   if (s.bike) P.layer(s.bike.z ?? 1.03, () => {
     const q = s.bike, gT = S.since('bike:go'), gk = gT >= 0 && q.toX !== undefined ? clamp(gT / (q.dur || 3)) : 0, bx = lerp(q.x, q.toX ?? q.x, gk);
@@ -774,6 +814,76 @@ function trail(P) {
   if (s.sitter) P.layer(1.04, () => {
     const q = s.sitter;
     for (const dx of [-36, 36]) { fillRR(q.x + dx - 24, 1408, 48, 60, 22, q.pants || '#2b2f3c'); fillRR(q.x + dx - 20, 1440, 40, 96, 16, shade(q.pants || '#2b2f3c', -0.12)); fillRR(q.x + dx - 26, 1524, 58, 26, 12, q.shoe || '#f3ead6'); }
+  });
+}
+// a garden centre (`nursery: true` on the street): a glass greenhouse behind, a hanging sign (`sign` words), gravel,
+// two rows of benches full of plants in pots (a figure walks between them at `y: 1450`); `water: x` a watering can
+function nursery(P) {
+  const s = P.set, tod = P.tod, t = P.t;
+  skyline(P, 940, { seed: s.seed || 21, hmul: 0.4 });
+  P.layer(0.7, () => {
+    const fr = tc('#2a3350', '#b9b0a0', '#f3efe6', tod), gl = tc('#1c2c48', '#9cc0b4', '#bfe3dc', tod);
+    for (let i = 0; i < 3; i++) {
+      const x = -520 + i * 640, w = 620;
+      c.fillStyle = gl; c.beginPath(); c.moveTo(x, 1260); c.lineTo(x, 760); c.lineTo(x + w / 2, 560); c.lineTo(x + w, 760); c.lineTo(x + w, 1260); c.fill();
+      const r = rng(7 + i); for (let k = 0; k < 9; k++) { const px = x + 40 + r() * (w - 80), h = 120 + r() * 260; c.fillStyle = rgba(tc('#12301f', '#3f7a4a', '#4f9a5a', tod), 0.55); c.beginPath(); c.ellipse(px, 1260 - h * 0.5, 34 + r() * 30, h * 0.5, 0, 0, TAU); c.fill(); }
+      c.strokeStyle = fr; c.lineWidth = 12; c.lineJoin = 'round'; c.beginPath(); c.moveTo(x, 1260); c.lineTo(x, 760); c.lineTo(x + w / 2, 560); c.lineTo(x + w, 760); c.lineTo(x + w, 1260); c.stroke();
+      c.lineWidth = 6; for (let k = 1; k < 5; k++) { c.beginPath(); c.moveTo(x + k * w / 5, 1260); c.lineTo(x + k * w / 5, 760 - (1 - Math.abs(k / 5 - 0.5) * 2) * 200); c.stroke(); } line(x, 760, x + w, 760, fr, 6); line(x, 1010, x + w, 1010, fr, 6);
+      c.fillStyle = rgba('#ffffff', 0.10); poly([x + 60, 760, x + 150, 760, x + 60, 1260, x - 30, 1260]);
+    }
+  });
+  if (s.sign) P.layer(0.9, () => {
+    const x = s.signX ?? 540, wood = tc('#3a2c28', '#7a5a44', '#8f6a4c', tod), w = tw(s.sign, 58, 600, FONT.display) + 90;
+    line(x - w / 2 + 30, 660, x - w / 2 + 30, 1270, wood, 18); line(x + w / 2 - 30, 660, x + w / 2 - 30, 1270, wood, 18);
+    fillRR(x - w / 2, 680, w, 120, 14, tc('#1f3a2e', '#2f5a3e', '#2f6a44', tod)); text(s.sign, x, 762, { size: 58, weight: 600, fam: FONT.display, color: '#f3ead6', align: 'center' });
+  });
+  P.layer(0.95, () => {
+    c.fillStyle = vgrad(1250, 1920, [tc('#2a2c3a', '#a89a88', '#d9cdb8', tod), tc('#1c1e2a', '#7a6e62', '#b9ab94', tod)]); c.fillRect(-700, 1250, 2500, 800);
+    const r = rng(s.seed || 3); for (let i = 0; i < 160; i++) { ellipse(-650 + r() * 2300, 1270 + r() * 620, 5 + r() * 6, 3, rgba('#000', 0.08 + r() * 0.06)); }
+  });
+  const bench = (z, y, seed, x0, x1) => P.layer(z, () => {
+    const wood = tc('#4a3c34', '#8a6a4e', '#a67c52', tod), r = rng(seed);
+    softShadow((x0 + x1) / 2, y + 96, (x1 - x0) * 0.55, 18, 0.28);
+    for (let x = x0 + 40; x < x1; x += 260) fillRR(x, y, 26, 96, 4, shade(wood, -0.3));
+    fillRR(x0, y - 22, x1 - x0, 30, 6, wood); c.fillStyle = rgba('#000', 0.14); c.fillRect(x0, y + 4, x1 - x0, 6);
+    for (let x = x0 + 46; x < x1 - 30; x += 78) {
+      const kind = Math.floor(r() * 3), sw = Math.sin(t * 1.1 + x) * 3, pot = ['#c9714f', '#b9623f', '#d98a5f'][Math.floor(r() * 3)];
+      poly([x - 26, y - 70, x + 26, y - 70, x + 20, y - 22, x - 20, y - 22], pot); fillRR(x - 30, y - 78, 60, 14, 4, shade(pot, 0.12));
+      const g = tc('#1f4a30', '#4a8a52', '#4fa35a', tod);
+      if (kind === 0) { for (let k = -2; k <= 2; k++) { c.strokeStyle = shade(g, k * 0.04); c.lineWidth = 9; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y - 76); c.quadraticCurveTo(x + k * 14 + sw, y - 130, x + k * 26 + sw, y - 160 - (2 - Math.abs(k)) * 18); c.stroke(); } }
+      else if (kind === 1) { circle(x + sw, y - 116, 36, g); circle(x - 22 + sw, y - 100, 24, shade(g, 0.06)); circle(x + 24 + sw, y - 98, 22, shade(g, -0.06)); for (let k = 0; k < 4; k++) flower(x - 22 + k * 15 + sw, y - 126 + (k % 2) * 14, 9, PETAL[(seed + k + Math.floor(x)) % 6]); }
+      else { line(x, y - 76, x + sw, y - 150, shade(g, -0.1), 6); flower(x + sw, y - 160, 20, PETAL[(seed + Math.floor(x / 78)) % 6]); c.fillStyle = g; c.beginPath(); c.ellipse(x - 14, y - 104, 16, 7, -0.5, 0, TAU); c.fill(); c.beginPath(); c.ellipse(x + 14, y - 112, 16, 7, 0.5, 0, TAU); c.fill(); }
+    }
+  });
+  bench(0.98, 1330, 5, -260, 1340); bench(1.08, 1640, 9, -420, s.gapX ?? 380); bench(1.08, 1640, 13, (s.gapX ?? 380) + 330, 1500);
+  if (s.water !== undefined) P.layer(1.03, () => {
+    const x = s.water, y = 1452, col = s.canColor || '#3f8a96';
+    softShadow(x, y, 70, 10, 0.25); fillRR(x - 40, y - 76, 80, 76, 10, col); c.strokeStyle = col; c.lineWidth = 9; c.beginPath(); c.arc(x - 40, y - 40, 28, 1.57, 4.71); c.stroke(); c.beginPath(); c.moveTo(x + 38, y - 30); c.lineTo(x + 92, y - 86); c.stroke(); fillRR(x + 82, y - 100, 26, 16, 5, shade(col, 0.15));
+  });
+}
+// a food truck (`truck: {x, y, z, sc, word, open, body, stripe, awning}`; `z` is only the layer, `sc` the size): a serving hatch with an awning when `open`,
+// a shutter when closed; event `truck:open` lifts the shutter
+export function foodtruck(P, o) {
+  const tod = P.tod, t = P.t, S = P.S, oT = S.since('truck:open'), op = o.open ? 1 : oT >= 0 ? E.out(clamp(oT / 0.6)) : 0;
+  P.layer(o.z ?? 1.08, () => {
+    const body = o.body || '#f4efe4', st = o.stripe || '#e2572b';
+    c.save(); c.translate(o.x ?? 520, o.y ?? 1640); c.scale(o.sc ?? 1, o.sc ?? 1);
+    softShadow(0, 0, 400, 30, 0.42);
+    fillRR(-380, -470, 620, 430, 26, body); poly([240, -360, 330, -360, 392, -230, 392, -40, 240, -40], body);
+    poly([256, -340, 322, -340, 372, -232, 256, -232], tc('#2b3a5e', '#e8b48a', '#a9d3e6', tod));
+    c.fillStyle = st; c.fillRect(-380, -150, 772, 46); c.fillStyle = rgba('#000', 0.12); c.fillRect(-380, -62, 772, 22);
+    // the hatch
+    const hx = -320, hy = -410, hw = 420, hh = 200;
+    fillRR(hx, hy, hw, hh, 10, mix('#2b2f3c', '#ffd9a0', op * (0.55 + 0.45 * (1 - tod) + 0.2)));
+    if (op > 0.5) { for (let i = 0; i < 4; i++) { fillRR(hx + 40 + i * 92, hy + hh - 60, 50, 60, 8, ['#d9483b', '#e2ad4b', '#5a9a3a', '#f3ead6'][i]); circle(hx + 65 + i * 92, hy + hh - 64, 16, shade(['#d9483b', '#e2ad4b', '#5a9a3a', '#f3ead6'][i], -0.15)); } }
+    if (op < 1) { c.save(); c.beginPath(); c.rect(hx, hy, hw, hh * (1 - op)); c.clip(); fillRR(hx, hy, hw, hh, 10, '#b9bec6'); c.fillStyle = rgba('#000', 0.12); for (let yy = hy + 14; yy < hy + hh; yy += 22) c.fillRect(hx, yy, hw, 4); c.restore(); }
+    c.strokeStyle = shade(body, -0.25); c.lineWidth = 8; rr(hx, hy, hw, hh, 10); c.stroke();
+    fillRR(hx - 14, hy + hh - 4, hw + 28, 18, 6, shade(body, -0.2));
+    if (op > 0) { const a = op * 0.9, n = 6; c.save(); c.beginPath(); c.moveTo(hx - 10, hy - 6); c.lineTo(hx + hw + 10, hy - 6); c.lineTo(hx + hw + 10 + 30 * a, hy - 6 + 110 * a); c.lineTo(hx - 10 - 30 * a, hy - 6 + 110 * a); c.closePath(); c.fillStyle = o.awning || st; c.fill(); c.clip(); c.fillStyle = '#f6f0e6'; for (let i = 0; i < n; i += 2) { const x0 = hx - 40 + i * (hw + 80) / n; poly([x0, hy - 6, x0 + (hw + 80) / n, hy - 6, x0 + (hw + 80) / n, hy + 120, x0, hy + 120]); } c.restore(); }
+    if (o.word) text(o.word, hx + hw / 2, -112, { size: 42, weight: 600, fam: FONT.display, color: '#fff7ef', align: 'center' });
+    for (const wx of [-230, 250]) { circle(wx, -30, 58, '#1b1b22'); circle(wx, -30, 24, '#9aa4ae'); }
+    fillRR(374, -130, 20, 34, 6, '#fff3cf');
+    c.restore();
   });
 }
 // a small car with a roof sign (a driving school): `car: {x, y, z, body, stripe, sign}`

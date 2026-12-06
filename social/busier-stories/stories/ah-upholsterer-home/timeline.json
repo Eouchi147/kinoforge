@@ -1,0 +1,992 @@
+{
+ "duration": 58.614,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "Tuesday",
+   "start": 0.7,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "afternoon.",
+   "start": 1.26,
+   "end": 2.23,
+   "beat": 0
+  },
+  {
+   "w": "Wendy",
+   "start": 2.25,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "has",
+   "start": 2.7,
+   "end": 2.84,
+   "beat": 0
+  },
+  {
+   "w": "reupholstered",
+   "start": 2.86,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "chairs",
+   "start": 3.74,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 4.14,
+   "end": 4.32,
+   "beat": 0
+  },
+  {
+   "w": "thirty",
+   "start": 4.34,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "years,",
+   "start": 4.86,
+   "end": 5.38,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 5.4,
+   "end": 5.52,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 5.5,
+   "end": 5.64,
+   "beat": 0
+  },
+  {
+   "w": "workshop",
+   "start": 5.66,
+   "end": 6.2,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 6.22,
+   "end": 6.45,
+   "beat": 0
+  },
+  {
+   "w": "quiet.",
+   "start": 6.47,
+   "end": 7.54,
+   "beat": 0
+  },
+  {
+   "w": "Her",
+   "start": 7.56,
+   "end": 7.68,
+   "beat": 1
+  },
+  {
+   "w": "grandson",
+   "start": 7.687,
+   "end": 8.307,
+   "beat": 1
+  },
+  {
+   "w": "searches",
+   "start": 8.327,
+   "end": 8.707,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 8.727,
+   "end": 8.867,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 8.887,
+   "end": 9.027,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 9.047,
+   "end": 9.187,
+   "beat": 1
+  },
+  {
+   "w": "his",
+   "start": 9.207,
+   "end": 9.347,
+   "beat": 1
+  },
+  {
+   "w": "phone,",
+   "start": 9.367,
+   "end": 9.747,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 9.767,
+   "end": 9.907,
+   "beat": 1
+  },
+  {
+   "w": "see",
+   "start": 9.927,
+   "end": 10.067,
+   "beat": 1
+  },
+  {
+   "w": "what",
+   "start": 10.087,
+   "end": 10.227,
+   "beat": 1
+  },
+  {
+   "w": "customers",
+   "start": 10.247,
+   "end": 10.867,
+   "beat": 1
+  },
+  {
+   "w": "see.",
+   "start": 10.887,
+   "end": 11.52,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 11.54,
+   "end": 11.667,
+   "beat": 2
+  },
+  {
+   "w": "result",
+   "start": 11.687,
+   "end": 12.07,
+   "beat": 2
+  },
+  {
+   "w": "says:",
+   "start": 12.09,
+   "end": 12.72,
+   "beat": 2
+  },
+  {
+   "w": "Home.",
+   "start": 12.74,
+   "end": 13.61,
+   "beat": 2
+  },
+  {
+   "w": "Under",
+   "start": 13.63,
+   "end": 13.907,
+   "beat": 2
+  },
+  {
+   "w": "it:",
+   "start": 13.927,
+   "end": 14.39,
+   "beat": 2
+  },
+  {
+   "w": "welcome",
+   "start": 14.41,
+   "end": 14.867,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 14.887,
+   "end": 15.007,
+   "beat": 2
+  },
+  {
+   "w": "my",
+   "start": 14.967,
+   "end": 15.107,
+   "beat": 2
+  },
+  {
+   "w": "website.",
+   "start": 15.127,
+   "end": 16.06,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 16.08,
+   "end": 16.35,
+   "beat": 3
+  },
+  {
+   "w": "word",
+   "start": 16.37,
+   "end": 16.59,
+   "beat": 3
+  },
+  {
+   "w": "about",
+   "start": 16.61,
+   "end": 16.83,
+   "beat": 3
+  },
+  {
+   "w": "chairs.",
+   "start": 16.85,
+   "end": 17.51,
+   "beat": 3
+  },
+  {
+   "w": "No",
+   "start": 17.53,
+   "end": 17.79,
+   "beat": 3
+  },
+  {
+   "w": "town.",
+   "start": 17.81,
+   "end": 18.55,
+   "beat": 3
+  },
+  {
+   "w": "It",
+   "start": 18.57,
+   "end": 18.75,
+   "beat": 3
+  },
+  {
+   "w": "could",
+   "start": 18.77,
+   "end": 18.89,
+   "beat": 3
+  },
+  {
+   "w": "be",
+   "start": 18.85,
+   "end": 18.99,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 19.01,
+   "end": 19.13,
+   "beat": 3
+  },
+  {
+   "w": "dentist.",
+   "start": 19.09,
+   "end": 19.76,
+   "beat": 3
+  },
+  {
+   "w": "It",
+   "start": 19.78,
+   "end": 19.95,
+   "beat": 3
+  },
+  {
+   "w": "could",
+   "start": 19.97,
+   "end": 20.09,
+   "beat": 3
+  },
+  {
+   "w": "be",
+   "start": 20.05,
+   "end": 20.19,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 20.21,
+   "end": 20.35,
+   "beat": 3
+  },
+  {
+   "w": "band.",
+   "start": 20.37,
+   "end": 21.21,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 21.23,
+   "end": 21.36,
+   "beat": 4
+  },
+  {
+   "w": "search",
+   "start": 21.38,
+   "end": 21.63,
+   "beat": 4
+  },
+  {
+   "w": "engine",
+   "start": 21.65,
+   "end": 22.03,
+   "beat": 4
+  },
+  {
+   "w": "reads",
+   "start": 22.05,
+   "end": 22.36,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.38,
+   "end": 22.5,
+   "beat": 4
+  },
+  {
+   "w": "title",
+   "start": 22.45,
+   "end": 22.97,
+   "beat": 4
+  },
+  {
+   "w": "first,",
+   "start": 22.99,
+   "end": 23.34,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.36,
+   "end": 23.55,
+   "beat": 4
+  },
+  {
+   "w": "same",
+   "start": 23.57,
+   "end": 23.71,
+   "beat": 4
+  },
+  {
+   "w": "way",
+   "start": 23.73,
+   "end": 23.95,
+   "beat": 4
+  },
+  {
+   "w": "people",
+   "start": 23.97,
+   "end": 24.2,
+   "beat": 4
+  },
+  {
+   "w": "do.",
+   "start": 24.22,
+   "end": 24.85,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 24.87,
+   "end": 25.001,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 25.021,
+   "end": 25.161,
+   "beat": 5
+  },
+  {
+   "w": "title",
+   "start": 25.181,
+   "end": 25.561,
+   "beat": 5
+  },
+  {
+   "w": "changes:",
+   "start": 25.581,
+   "end": 26.33,
+   "beat": 5
+  },
+  {
+   "w": "chair",
+   "start": 26.35,
+   "end": 26.761,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 26.781,
+   "end": 26.97,
+   "beat": 5
+  },
+  {
+   "w": "sofa",
+   "start": 26.99,
+   "end": 27.47,
+   "beat": 5
+  },
+  {
+   "w": "upholstery,",
+   "start": 27.49,
+   "end": 28.14,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 28.16,
+   "end": 28.281,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.301,
+   "end": 28.441,
+   "beat": 5
+  },
+  {
+   "w": "name",
+   "start": 28.461,
+   "end": 28.601,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 28.621,
+   "end": 28.79,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 28.81,
+   "end": 28.93,
+   "beat": 5
+  },
+  {
+   "w": "town.",
+   "start": 28.941,
+   "end": 29.49,
+   "beat": 5
+  },
+  {
+   "w": "Nothing",
+   "start": 29.51,
+   "end": 29.961,
+   "beat": 6
+  },
+  {
+   "w": "else",
+   "start": 29.981,
+   "end": 30.281,
+   "beat": 6
+  },
+  {
+   "w": "changes.",
+   "start": 30.301,
+   "end": 31.05,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.07,
+   "end": 31.241,
+   "beat": 6
+  },
+  {
+   "w": "same",
+   "start": 31.261,
+   "end": 31.561,
+   "beat": 6
+  },
+  {
+   "w": "hands,",
+   "start": 31.581,
+   "end": 32.1,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 32.12,
+   "end": 32.31,
+   "beat": 6
+  },
+  {
+   "w": "same",
+   "start": 32.33,
+   "end": 32.69,
+   "beat": 6
+  },
+  {
+   "w": "thirty",
+   "start": 32.71,
+   "end": 33.081,
+   "beat": 6
+  },
+  {
+   "w": "years.",
+   "start": 33.101,
+   "end": 33.9,
+   "beat": 6
+  },
+  {
+   "w": "Now",
+   "start": 33.92,
+   "end": 34.152,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.172,
+   "end": 34.312,
+   "beat": 6
+  },
+  {
+   "w": "first",
+   "start": 34.332,
+   "end": 34.632,
+   "beat": 6
+  },
+  {
+   "w": "line",
+   "start": 34.652,
+   "end": 34.952,
+   "beat": 6
+  },
+  {
+   "w": "says",
+   "start": 34.972,
+   "end": 35.272,
+   "beat": 6
+  },
+  {
+   "w": "so.",
+   "start": 35.292,
+   "end": 35.98,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 36.0,
+   "end": 36.12,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 36.092,
+   "end": 36.85,
+   "beat": 7
+  },
+  {
+   "w": "tell",
+   "start": 36.87,
+   "end": 37.192,
+   "beat": 7
+  },
+  {
+   "w": "search",
+   "start": 37.212,
+   "end": 37.592,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 37.612,
+   "end": 37.752,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 37.772,
+   "end": 37.912,
+   "beat": 7
+  },
+  {
+   "w": "do,",
+   "start": 37.932,
+   "end": 38.312,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 38.332,
+   "end": 38.472,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 38.492,
+   "end": 38.632,
+   "beat": 7
+  },
+  {
+   "w": "very",
+   "start": 38.652,
+   "end": 38.952,
+   "beat": 7
+  },
+  {
+   "w": "first",
+   "start": 38.972,
+   "end": 39.272,
+   "beat": 7
+  },
+  {
+   "w": "line.",
+   "start": 39.292,
+   "end": 40.16,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 40.18,
+   "end": 40.392,
+   "beat": 8
+  },
+  {
+   "w": "does",
+   "start": 40.412,
+   "end": 40.552,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 40.572,
+   "end": 40.692,
+   "beat": 8
+  },
+  {
+   "w": "title",
+   "start": 40.652,
+   "end": 40.952,
+   "beat": 8
+  },
+  {
+   "w": "of",
+   "start": 40.972,
+   "end": 41.112,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 41.132,
+   "end": 41.272,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 41.292,
+   "end": 41.752,
+   "beat": 8
+  },
+  {
+   "w": "say?",
+   "start": 41.772,
+   "end": 42.43,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 42.45,
+   "end": 42.57,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 42.567,
+   "end": 42.687,
+   "beat": 8
+  },
+  {
+   "w": "upholsterer,",
+   "start": 42.647,
+   "end": 43.427,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 43.447,
+   "end": 44.067,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 44.087,
+   "end": 44.228,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 44.248,
+   "end": 44.547,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 44.567,
+   "end": 45.18,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 45.2,
+   "end": 45.347,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 45.367,
+   "end": 45.827,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 45.847,
+   "end": 46.147,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 46.167,
+   "end": 46.387,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 46.407,
+   "end": 46.75,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 46.77,
+   "end": 46.99,
+   "beat": 8
+  },
+  {
+   "w": "search",
+   "start": 47.01,
+   "end": 47.347,
+   "beat": 8
+  },
+  {
+   "w": "basics",
+   "start": 47.367,
+   "end": 47.827,
+   "beat": 8
+  },
+  {
+   "w": "done",
+   "start": 47.847,
+   "end": 48.067,
+   "beat": 8
+  },
+  {
+   "w": "right:",
+   "start": 48.087,
+   "end": 48.7,
+   "beat": 8
+  },
+  {
+   "w": "titles,",
+   "start": 48.72,
+   "end": 49.36,
+   "beat": 8
+  },
+  {
+   "w": "structured",
+   "start": 49.38,
+   "end": 49.893,
+   "beat": 8
+  },
+  {
+   "w": "data",
+   "start": 49.913,
+   "end": 50.22,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 50.24,
+   "end": 50.49,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 50.51,
+   "end": 50.63,
+   "beat": 8
+  },
+  {
+   "w": "sitemap,",
+   "start": 50.53,
+   "end": 51.23,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 51.25,
+   "end": 51.37,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 51.353,
+   "end": 51.493,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 51.513,
+   "end": 51.893,
+   "beat": 8
+  },
+  {
+   "w": "Business",
+   "start": 51.913,
+   "end": 52.293,
+   "beat": 8
+  },
+  {
+   "w": "Profile",
+   "start": 52.313,
+   "end": 52.773,
+   "beat": 8
+  },
+  {
+   "w": "set",
+   "start": 52.793,
+   "end": 53.04,
+   "beat": 8
+  },
+  {
+   "w": "up",
+   "start": 53.06,
+   "end": 53.253,
+   "beat": 8
+  },
+  {
+   "w": "once.",
+   "start": 53.273,
+   "end": 53.91,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 53.93,
+   "end": 55.13,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "an upholstery workshop in afternoon light, an armchair half covered, rolls of fabric, Wendy with a needle, tag Example"
+   },
+   "end": 7.56
+  },
+  {
+   "i": 1,
+   "start": 7.56,
+   "word0": 17,
+   "v": {
+    "show": "the grandson on a stool with his phone"
+   },
+   "end": 11.54
+  },
+  {
+   "i": 2,
+   "start": 11.54,
+   "word0": 30,
+   "v": {
+    "show": "his phone: one search result, a single word title and a grey line"
+   },
+   "end": 16.08
+  },
+  {
+   "i": 3,
+   "start": 16.08,
+   "word0": 40,
+   "v": {
+    "show": "the result with a tooth, then a guitar, popping up beside it"
+   },
+   "end": 21.23
+  },
+  {
+   "i": 4,
+   "start": 21.23,
+   "word0": 56,
+   "v": {
+    "show": "a magnifying glass moving over the title line"
+   },
+   "end": 24.87
+  },
+  {
+   "i": 5,
+   "start": 24.87,
+   "word0": 68,
+   "v": {
+    "show": "the result with a new, longer title"
+   },
+   "end": 29.51
+  },
+  {
+   "i": 6,
+   "start": 29.51,
+   "word0": 82,
+   "v": {
+    "show": "Wendy smoothing fabric over the armchair"
+   },
+   "end": 36.0
+  },
+  {
+   "i": 7,
+   "start": 36.0,
+   "word0": 98,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 40.18
+  },
+  {
+   "i": 8,
+   "start": 40.18,
+   "word0": 110,
+   "v": {
+    "show": "feature visuals: the website, the title line, the Google Business Profile; then the Busier lockup"
+   },
+   "end": 55.814
+  }
+ ],
+ "hook": "Her website had a one word title: Home. Search had no idea what she did.",
+ "series": "After hours",
+ "title": "A page called Home",
+ "end": {}
+}

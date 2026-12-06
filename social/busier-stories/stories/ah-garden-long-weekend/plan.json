@@ -1,0 +1,984 @@
+{
+ "episode": "ah-garden-long-weekend",
+ "accent": "#3f9a4f",
+ "handheld": 1.5,
+ "cast": {
+  "grace": {
+   "seed": 21,
+   "hair": "bun",
+   "skin": 1,
+   "hairCol": "#b9bcc4",
+   "top": "#5a9a78",
+   "bottom": "#3a3f4a",
+   "apron": "#2f6a44"
+  },
+  "neph": {
+   "seed": 52,
+   "hair": "curly",
+   "skin": 1,
+   "hairCol": 1,
+   "top": "#7262d4",
+   "bottom": "#2b2f3c"
+  },
+  "c1": {
+   "seed": 3,
+   "top": "#e2ad4b"
+  },
+  "c2": {
+   "seed": 8,
+   "top": "#c8507a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Saturday",
+   "icon": "sun"
+  },
+  {
+   "at": "b0:For",
+   "hide": true
+  },
+  {
+   "at": "b4:Tuesday",
+   "text": "Tuesday",
+   "icon": "sun"
+  },
+  {
+   "at": "b4:cause",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": "Garden centre",
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "people": [
+      {
+       "who": "grace",
+       "x": 470,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.0
+      ],
+      "to": [
+       -20,
+       150,
+       1.18
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "For",
+        "to": [
+         -70,
+         240,
+         1.4
+        ],
+        "dur": 1.2,
+        "ease": "inOut"
+       }
+      ]
+     },
+     "stamp": {
+      "at": "biggest",
+      "text": "the biggest day of the year",
+      "x": 540,
+      "y": 1450,
+      "color": "#3f9a4f",
+      "icon": false,
+      "size": 54
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": "Garden centre",
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "people": [
+      {
+       "who": "grace",
+       "x": 470,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "white",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       250,
+       1.45
+      ],
+      "to": [
+       -74,
+       246,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "grace",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "website",
+      "blank": true,
+      "accent": "#3f9a4f"
+     },
+     "stamp": {
+      "at": "line",
+      "text": "one line of error",
+      "x": 290,
+      "y": 1380,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 54
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "study",
+      "tod": "dusk",
+      "accent": "#3f9a4f",
+      "month": "May",
+      "lamp": "on",
+      "notes": 0,
+      "laptopOn": true
+     },
+     "people": [
+      {
+       "who": "neph",
+       "x": 420,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "typing"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       -200,
+       1.3
+      ],
+      "to": [
+       -50,
+       -206,
+       1.4
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "four",
+      "text": "four years ago",
+      "x": 320,
+      "y": 520,
+      "color": "#6b6f80",
+      "icon": false,
+      "size": 54
+     }
+    },
+    {
+     "at": "Nobody",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "study",
+      "tod": "night",
+      "accent": "#3f9a4f",
+      "month": "May",
+      "lamp": "off",
+      "notes": 0
+     },
+     "cam": {
+      "from": [
+       -50,
+       -206,
+       1.4
+      ],
+      "to": [
+       -40,
+       -212,
+       1.5
+      ],
+      "ease": "sine"
+     },
+     "dim": 0.25,
+     "stamp": {
+      "at": "touched",
+      "text": "nobody has touched it since",
+      "x": 540,
+      "y": 620,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 50
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "day",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": "Garden centre",
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "cam": {
+      "from": [
+       -40,
+       200,
+       1.2
+      ],
+      "to": [
+       -30,
+       196,
+       1.26
+      ]
+     },
+     "dim": 0.3,
+     "insert": {
+      "screen": "search",
+      "query": "her hours",
+      "results": [],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "events": [
+      {
+       "at": "search",
+       "do": "type"
+      }
+     ],
+     "stamp": {
+      "at": "nothing",
+      "text": "nothing",
+      "x": 540,
+      "y": 1320,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 70
+     }
+    },
+    {
+     "at": "Some",
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.5,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#2b2f3c"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 47,
+      "car": {
+       "x": 300,
+       "y": 1640,
+       "body": "#b9c4d0",
+       "stripe": "#8a93a6",
+       "sign": false
+      },
+      "shops": [
+       {
+        "id": "b",
+        "x": -200,
+        "w": 1200,
+        "sign": "the big store",
+        "trade": "none",
+        "awning": "#3d5a98",
+        "awning2": "#3d5a98",
+        "facade": "#8a8f9a",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ],
+        "brick": false
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -140,
+       150,
+       1.12
+      ],
+      "to": [
+       -60,
+       130,
+       1.22
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "study",
+      "tod": "day",
+      "accent": "#3f9a4f",
+      "month": "May",
+      "lamp": "on",
+      "notes": 0,
+      "laptopOn": true
+     },
+     "people": [
+      {
+       "who": "neph",
+       "x": 420,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "typing",
+       "poses": [
+        {
+         "at": "finds",
+         "pose": "point"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -100,
+       -205,
+       1.4
+      ],
+      "to": [
+       -94,
+       -210,
+       1.46
+      ]
+     },
+     "insert": {
+      "hand": "neph",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "list",
+      "title": "software",
+      "icon": "doc",
+      "accent": "#3f9a4f",
+      "rows": [
+       {
+        "label": "updated",
+        "ev": "r0"
+       },
+       {
+        "label": "updated",
+        "ev": "r1"
+       },
+       {
+        "label": "never updated",
+        "ev": "r2",
+        "bad": true
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "finds",
+       "do": "r0"
+      },
+      {
+       "at": "cause",
+       "do": "r1"
+      },
+      {
+       "at": "never",
+       "do": "r2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "study",
+      "tod": "day",
+      "accent": "#3f9a4f",
+      "month": "May",
+      "lamp": "on",
+      "notes": 0,
+      "laptopOn": true
+     },
+     "people": [
+      {
+       "who": "neph",
+       "x": 420,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "startled"
+      }
+     ],
+     "cam": {
+      "from": [
+       -94,
+       -210,
+       1.46
+      ],
+      "to": [
+       -90,
+       -214,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "neph",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "fresh": true,
+      "screen": "list",
+      "title": "backup",
+      "icon": "doc",
+      "accent": "#3f9a4f",
+      "rows": [
+       {
+        "label": "two summers old",
+        "ev": "r0",
+        "bad": true
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "two",
+       "do": "r0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "day",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": "Garden centre",
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "cam": {
+      "from": [
+       20,
+       -250,
+       1.5
+      ],
+      "to": [
+       20,
+       -120,
+       1.5
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "sign",
+      "text": "not a sign you hang once",
+      "x": 540,
+      "y": 1100,
+      "color": "#6b6f80",
+      "icon": false,
+      "size": 52
+     }
+    },
+    {
+     "at": "It",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": "Garden centre",
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "people": [
+      {
+       "who": "grace",
+       "x": 470,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       200,
+       1.2
+      ],
+      "to": [
+       -70,
+       240,
+       1.42
+      ],
+      "ease": "sine"
+     },
+     "stamps": [
+      {
+       "at": "greenhouse",
+       "text": "a greenhouse",
+       "x": 540,
+       "y": 1400,
+       "color": "#3f9a4f",
+       "icon": false,
+       "size": 64
+      },
+      {
+       "at": "alive",
+       "text": "keep it alive",
+       "x": 540,
+       "y": 1520,
+       "color": "#3f9a4f",
+       "icon": false,
+       "size": 54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "morning",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 45,
+      "tint": "#3f9a4f"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "who",
+       "matters"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "day",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": "Garden centre",
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "people": [
+      {
+       "who": "grace",
+       "x": 760,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "stand",
+       "flip": -1
+      },
+      {
+       "who": "c1",
+       "x": -300,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "walk",
+       "phase": 0,
+       "move": {
+        "at": "beat",
+        "to": [
+         200,
+         1450
+        ],
+        "dur": 3.0
+       }
+      },
+      {
+       "who": "c2",
+       "x": -480,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "walk",
+       "phase": 1.2,
+       "move": {
+        "at": "beat",
+        "to": [
+         20,
+         1450
+        ],
+        "dur": 3.0
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       90,
+       1.16
+      ],
+      "to": [
+       -40,
+       80,
+       1.2
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": "Garden centre",
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "people": [
+      {
+       "who": "grace",
+       "x": 760,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "stand",
+       "flip": -1
+      },
+      {
+       "who": "c1",
+       "x": 200,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "stand"
+      },
+      {
+       "who": "c2",
+       "x": 20,
+       "y": 1450,
+       "z": 1.03,
+       "pose": "phone",
+       "phase": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       80,
+       1.2
+      ],
+      "to": [
+       -60,
+       60,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "a#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": null,
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Garden centre",
+      "trade": "garden",
+      "cta": "Open",
+      "accent": "#3f9a4f",
+      "heroBg": "#dcefd6",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a website built for you",
+      "size": 54
+     },
+     "events": [],
+     "lead": 6
+    },
+    {
+     "at": "with",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "nursery": true,
+      "lamps": [],
+      "shops": [],
+      "seed": 43,
+      "sign": null,
+      "signX": 560,
+      "sunX": 820,
+      "sunY": 400,
+      "water": 640
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "your website",
+      "icon": "doc",
+      "accent": "#3f9a4f",
+      "rows": [
+       {
+        "label": "hosting",
+        "ev": "r0"
+       },
+       {
+        "label": "security updates",
+        "ev": "r1"
+       },
+       {
+        "label": "backups",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "hosting, security updates and backups",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "hosting",
+       "do": "r0"
+      },
+      {
+       "at": "security",
+       "do": "r1"
+      },
+      {
+       "at": "backups",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 49,
+      "tint": "#3f9a4f",
+      "sunX": 760,
+      "sunY": 520
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

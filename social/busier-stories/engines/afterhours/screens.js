@@ -576,6 +576,13 @@ function website(S, o, k) {
     bars(SW / 2 - 60, SH * 0.5, [120], 10, 0, '#d8d2c6');
     return;
   }
+  if (o.blank) {
+    // a broken site: a white page with one grey line of error
+    c.fillStyle = '#ffffff'; c.fillRect(0, 150, SW, SH - 150);
+    c.save(); c.translate(52, 214); c.fillStyle = '#b9b4a8'; c.beginPath(); c.moveTo(0, -16); c.lineTo(18, 14); c.lineTo(-18, 14); c.closePath(); c.fill(); fillRR(-2, -5, 4, 10, 2, '#ffffff'); circle(0, 9, 2.4, '#ffffff'); c.restore();
+    bars(84, 206, [250], 14, 0, '#cfc9bd');
+    return;
+  }
   if (o.loading) {
     // a heavy page that never finishes: a grey video block, a ring that keeps turning, a loading bar stuck near the start
     c.fillStyle = '#f1eee8'; c.fillRect(0, 150, SW, SH - 150);
@@ -618,6 +625,10 @@ function website(S, o, k) {
     fillRR(SW * 0.5 - 150, 344, 300, 12, 6, '#e6dfd2'); fillRR(SW * 0.5 - 150, 396, 300, 12, 6, '#e6dfd2');
     c.strokeStyle = rgba(acc, 0.55); c.lineWidth = 7; c.lineCap = 'round';
     for (let i = 0; i < 3; i++) { const x = SW * 0.5 - 90 + i * 90; c.beginPath(); c.moveTo(x, 310); c.quadraticCurveTo(x - 16, 296, x, 282); c.stroke(); }
+  } else if (o.trade === 'garden') {
+    // pots of plants on a bench
+    fillRR(60, 410, SW - 120, 18, 6, '#a67c52');
+    for (let i = 0; i < 4; i++) { const x = 110 + i * 82, g = ['#4fa35a', '#3f8a4f', '#5ab56a', '#4a9a58'][i]; poly([x - 26, 350, x + 26, 350, x + 20, 410, x - 20, 410], '#c9714f'); fillRR(x - 30, 342, 60, 14, 4, '#d98a5f'); circle(x, 300, 38, g); circle(x - 22, 320, 24, shade(g, 0.08)); circle(x + 22, 322, 22, shade(g, -0.06)); if (i % 2 === 0) { circle(x - 8, 290, 9, '#f6d36b'); circle(x + 14, 304, 9, '#e86a8a'); } }
   } else if (o.trade === 'bike') {
     // a bicycle
     c.save(); c.translate(SW / 2, 418); c.strokeStyle = '#2b2f3c'; c.lineWidth = 12;
@@ -854,10 +865,11 @@ function list(S, o, k) {
   const acc = o.accent || '#2f6bd8';
   page(o, 'doc', acc);
   (o.rows || []).forEach((r, i) => {
-    const y = 236 + i * 136, T = r.ev ? S.since(r.ev) : 9, pk = T < 0 ? 0 : pop(T);
-    fillRR(24, y, SW - 48, 118, 22, '#ffffff'); if (pk > 0) { c.strokeStyle = rgba('#23a26b', clamp(pk)); c.lineWidth = 3; rr(24, y, SW - 48, 118, 22); c.stroke(); }
-    circle(78, y + 59, 28, '#e6e2d9'); if (pk > 0) { c.save(); c.translate(78, y + 59); c.scale(pk, pk); circle(0, 0, 28, '#23a26b'); icon('check', 0, 0, 30, '#ffffff'); c.restore(); }
-    if (r.label) text(r.label, 124, y + 71, { size: 34, weight: 700, color: UI.ink }); else bars(124, y + 40, [220, 160], 13, 16, '#dcd8ce');
+    // `bad: true` marks the row in red with a bar instead of a green check; a long label shrinks to fit the row
+    const y = 236 + i * 136, T = r.ev ? S.since(r.ev) : 9, pk = T < 0 ? 0 : pop(T), col = r.bad ? UI.red : '#23a26b';
+    fillRR(24, y, SW - 48, 118, 22, '#ffffff'); if (pk > 0) { c.strokeStyle = rgba(col, clamp(pk)); c.lineWidth = 3; rr(24, y, SW - 48, 118, 22); c.stroke(); }
+    circle(78, y + 59, 28, '#e6e2d9'); if (pk > 0) { c.save(); c.translate(78, y + 59); c.scale(pk, pk); circle(0, 0, 28, col); if (r.bad) { fillRR(-4, -15, 8, 19, 3, '#ffffff'); circle(0, 12, 4.5, '#ffffff'); } else icon('check', 0, 0, 30, '#ffffff'); c.restore(); }
+    if (r.label) { const sz = Math.min(34, Math.floor(34 * (SW - 164) / tw(r.label, 34, 700))); text(r.label, 124, y + 59 + sz * 0.35, { size: sz, weight: 700, color: UI.ink }); } else bars(124, y + 40, [220, 160], 13, 16, '#dcd8ce');
   });
 }
 // locked: a login that will not open. o.title; events try (the field shakes and turns red)
@@ -896,7 +908,24 @@ function transcript(S, o, k) {
     c.restore(); y += h + 14;
   });
 }
-export const SCREENS = { transcript, search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile, hours, invoice, customers, review, report, scan, list, locked };
+// money: the owner's money page, no amounts: three lines with bars. o.title, o.inLabel, o.outLabel, o.leftLabel; events in, out, left
+function money(S, o, k) {
+  const acc = o.accent || '#2f6bd8';
+  page(o, 'doc', acc);
+  const rows = [[o.inLabel, 'in', '#23a26b', 0.82, 1], [o.outLabel, 'out', UI.red, 0.56, -1], [o.leftLabel, 'left', acc, 0.3, 0]];
+  rows.forEach(([label, ev, col, len, dir], i) => {
+    const y = 236 + i * 186, T = S.since(ev), a = T < 0 ? 0 : clamp(T / 0.25), g = T < 0 ? 0 : E.out(clamp((T - 0.1) / 0.6));
+    fillRR(24, y, SW - 48, 166, 22, '#ffffff'); if (i === 2 && a > 0) { c.strokeStyle = rgba(col, a); c.lineWidth = 4; rr(24, y, SW - 48, 166, 22); c.stroke(); }
+    c.save(); c.globalAlpha = 0.25 + 0.75 * a;
+    circle(74, y + 54, 28, rgba(col, 0.16)); c.strokeStyle = col; c.lineWidth = 6; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath();
+    if (dir) { c.moveTo(74, y + 54 + 13 * dir); c.lineTo(74, y + 54 - 13 * dir); c.moveTo(63, y + 54 - 3 * dir); c.lineTo(74, y + 54 - 14 * dir); c.lineTo(85, y + 54 - 3 * dir); } else { c.moveTo(62, y + 48); c.lineTo(86, y + 48); c.moveTo(62, y + 60); c.lineTo(86, y + 60); }
+    c.stroke();
+    if (label) text(label, 120, y + 68, { size: 40, weight: 700, color: UI.ink });
+    c.restore();
+    fillRR(44, y + 112, SW - 88, 26, 13, '#ece8df'); if (g > 0) fillRR(44, y + 112, (SW - 88) * len * g, 26, 13, col);
+  });
+}
+export const SCREENS = { money, transcript, search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile, hours, invoice, customers, review, report, scan, list, locked };
 
 // ------------------------------------------------------------------ the phone body and the hand holding it
 export function phoneBody(draw, o) {

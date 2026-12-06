@@ -1,0 +1,998 @@
+{
+ "duration": 54.95,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "last",
+   "start": 0.78,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "Sunday",
+   "start": 1.18,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 1.5,
+   "end": 1.75,
+   "beat": 0
+  },
+  {
+   "w": "September.",
+   "start": 1.77,
+   "end": 2.66,
+   "beat": 0
+  },
+  {
+   "w": "Luis",
+   "start": 2.68,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "parks",
+   "start": 3.18,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 3.5,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "food",
+   "start": 3.66,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "truck",
+   "start": 3.9,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 4.22,
+   "end": 4.34,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 4.3,
+   "end": 4.45,
+   "beat": 0
+  },
+  {
+   "w": "winter.",
+   "start": 4.47,
+   "end": 5.29,
+   "beat": 0
+  },
+  {
+   "w": "Did",
+   "start": 5.31,
+   "end": 5.43,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 5.42,
+   "end": 5.56,
+   "beat": 1
+  },
+  {
+   "w": "truck",
+   "start": 5.58,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "make",
+   "start": 5.9,
+   "end": 6.04,
+   "beat": 1
+  },
+  {
+   "w": "money",
+   "start": 6.06,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "this",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "summer?",
+   "start": 6.54,
+   "end": 7.27,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 7.29,
+   "end": 7.44,
+   "beat": 1
+  },
+  {
+   "w": "does",
+   "start": 7.46,
+   "end": 7.68,
+   "beat": 1
+  },
+  {
+   "w": "not",
+   "start": 7.7,
+   "end": 7.92,
+   "beat": 1
+  },
+  {
+   "w": "know.",
+   "start": 7.94,
+   "end": 8.56,
+   "beat": 1
+  },
+  {
+   "w": "What",
+   "start": 8.58,
+   "end": 8.8,
+   "beat": 2
+  },
+  {
+   "w": "came",
+   "start": 8.82,
+   "end": 9.04,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 9.06,
+   "end": 9.28,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 9.3,
+   "end": 9.44,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 9.46,
+   "end": 9.62,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 9.64,
+   "end": 9.76,
+   "beat": 2
+  },
+  {
+   "w": "cash",
+   "start": 9.7,
+   "end": 10.08,
+   "beat": 2
+  },
+  {
+   "w": "tin",
+   "start": 10.1,
+   "end": 10.4,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 10.42,
+   "end": 10.56,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 10.58,
+   "end": 10.7,
+   "beat": 2
+  },
+  {
+   "w": "card",
+   "start": 10.66,
+   "end": 10.96,
+   "beat": 2
+  },
+  {
+   "w": "reader.",
+   "start": 10.98,
+   "end": 11.65,
+   "beat": 2
+  },
+  {
+   "w": "What",
+   "start": 11.67,
+   "end": 11.84,
+   "beat": 2
+  },
+  {
+   "w": "went",
+   "start": 11.86,
+   "end": 12.16,
+   "beat": 2
+  },
+  {
+   "w": "out",
+   "start": 12.18,
+   "end": 12.4,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.42,
+   "end": 12.56,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 12.58,
+   "end": 12.7,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.66,
+   "end": 12.8,
+   "beat": 2
+  },
+  {
+   "w": "shoebox.",
+   "start": 12.82,
+   "end": 13.82,
+   "beat": 2
+  },
+  {
+   "w": "Propane.",
+   "start": 13.84,
+   "end": 14.69,
+   "beat": 3
+  },
+  {
+   "w": "Tortillas.",
+   "start": 14.71,
+   "end": 15.71,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 15.73,
+   "end": 15.85,
+   "beat": 3
+  },
+  {
+   "w": "new",
+   "start": 15.86,
+   "end": 16.0,
+   "beat": 3
+  },
+  {
+   "w": "tire.",
+   "start": 16.02,
+   "end": 16.85,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 16.87,
+   "end": 17.11,
+   "beat": 3
+  },
+  {
+   "w": "parking",
+   "start": 17.13,
+   "end": 17.43,
+   "beat": 3
+  },
+  {
+   "w": "ticket",
+   "start": 17.45,
+   "end": 17.83,
+   "beat": 3
+  },
+  {
+   "w": "he",
+   "start": 17.85,
+   "end": 17.97,
+   "beat": 3
+  },
+  {
+   "w": "would",
+   "start": 17.93,
+   "end": 18.07,
+   "beat": 3
+  },
+  {
+   "w": "rather",
+   "start": 18.09,
+   "end": 18.39,
+   "beat": 3
+  },
+  {
+   "w": "forget.",
+   "start": 18.41,
+   "end": 19.34,
+   "beat": 3
+  },
+  {
+   "w": "His",
+   "start": 19.36,
+   "end": 19.51,
+   "beat": 4
+  },
+  {
+   "w": "accountant",
+   "start": 19.53,
+   "end": 19.99,
+   "beat": 4
+  },
+  {
+   "w": "gets",
+   "start": 20.01,
+   "end": 20.16,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 20.18,
+   "end": 20.31,
+   "beat": 4
+  },
+  {
+   "w": "shoebox",
+   "start": 20.33,
+   "end": 20.95,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 20.97,
+   "end": 21.19,
+   "beat": 4
+  },
+  {
+   "w": "March.",
+   "start": 21.21,
+   "end": 21.97,
+   "beat": 4
+  },
+  {
+   "w": "Some",
+   "start": 21.99,
+   "end": 22.11,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 22.09,
+   "end": 22.23,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.25,
+   "end": 22.37,
+   "beat": 4
+  },
+  {
+   "w": "receipts",
+   "start": 22.33,
+   "end": 22.85,
+   "beat": 4
+  },
+  {
+   "w": "still",
+   "start": 22.87,
+   "end": 23.27,
+   "beat": 4
+  },
+  {
+   "w": "smell",
+   "start": 23.29,
+   "end": 23.51,
+   "beat": 4
+  },
+  {
+   "w": "like",
+   "start": 23.53,
+   "end": 23.75,
+   "beat": 4
+  },
+  {
+   "w": "onions.",
+   "start": 23.77,
+   "end": 24.43,
+   "beat": 4
+  },
+  {
+   "w": "Next",
+   "start": 24.45,
+   "end": 24.848,
+   "beat": 5
+  },
+  {
+   "w": "season,",
+   "start": 24.868,
+   "end": 25.328,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 25.348,
+   "end": 25.488,
+   "beat": 5
+  },
+  {
+   "w": "all",
+   "start": 25.508,
+   "end": 25.728,
+   "beat": 5
+  },
+  {
+   "w": "goes",
+   "start": 25.748,
+   "end": 25.968,
+   "beat": 5
+  },
+  {
+   "w": "into",
+   "start": 25.988,
+   "end": 26.21,
+   "beat": 5
+  },
+  {
+   "w": "his",
+   "start": 26.23,
+   "end": 26.368,
+   "beat": 5
+  },
+  {
+   "w": "phone,",
+   "start": 26.388,
+   "end": 26.848,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 26.868,
+   "end": 27.008,
+   "beat": 5
+  },
+  {
+   "w": "day",
+   "start": 27.028,
+   "end": 27.328,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 27.348,
+   "end": 27.51,
+   "beat": 5
+  },
+  {
+   "w": "happens.",
+   "start": 27.53,
+   "end": 28.36,
+   "beat": 5
+  },
+  {
+   "w": "One",
+   "start": 28.38,
+   "end": 28.688,
+   "beat": 6
+  },
+  {
+   "w": "page",
+   "start": 28.708,
+   "end": 29.008,
+   "beat": 6
+  },
+  {
+   "w": "shows",
+   "start": 29.028,
+   "end": 29.328,
+   "beat": 6
+  },
+  {
+   "w": "him",
+   "start": 29.348,
+   "end": 29.568,
+   "beat": 6
+  },
+  {
+   "w": "three",
+   "start": 29.588,
+   "end": 29.81,
+   "beat": 6
+  },
+  {
+   "w": "things:",
+   "start": 29.83,
+   "end": 30.51,
+   "beat": 6
+  },
+  {
+   "w": "what",
+   "start": 30.53,
+   "end": 30.768,
+   "beat": 6
+  },
+  {
+   "w": "came",
+   "start": 30.788,
+   "end": 31.088,
+   "beat": 6
+  },
+  {
+   "w": "in,",
+   "start": 31.108,
+   "end": 31.49,
+   "beat": 6
+  },
+  {
+   "w": "what",
+   "start": 31.51,
+   "end": 31.728,
+   "beat": 6
+  },
+  {
+   "w": "went",
+   "start": 31.748,
+   "end": 32.048,
+   "beat": 6
+  },
+  {
+   "w": "out,",
+   "start": 32.068,
+   "end": 32.46,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 32.48,
+   "end": 32.608,
+   "beat": 6
+  },
+  {
+   "w": "what",
+   "start": 32.628,
+   "end": 32.848,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 32.868,
+   "end": 33.008,
+   "beat": 6
+  },
+  {
+   "w": "left.",
+   "start": 33.028,
+   "end": 33.87,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 33.89,
+   "end": 34.04,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 34.06,
+   "end": 34.74,
+   "beat": 7
+  },
+  {
+   "w": "busy",
+   "start": 34.76,
+   "end": 35.32,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 35.34,
+   "end": 35.56,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 35.58,
+   "end": 35.72,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 35.74,
+   "end": 35.88,
+   "beat": 7
+  },
+  {
+   "w": "same",
+   "start": 35.9,
+   "end": 36.04,
+   "beat": 7
+  },
+  {
+   "w": "as",
+   "start": 36.06,
+   "end": 36.28,
+   "beat": 7
+  },
+  {
+   "w": "profitable.",
+   "start": 36.3,
+   "end": 37.27,
+   "beat": 7
+  },
+  {
+   "w": "Check.",
+   "start": 37.29,
+   "end": 38.18,
+   "beat": 7
+  },
+  {
+   "w": "Do",
+   "start": 38.2,
+   "end": 38.32,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 38.3,
+   "end": 38.42,
+   "beat": 8
+  },
+  {
+   "w": "know",
+   "start": 38.38,
+   "end": 38.52,
+   "beat": 8
+  },
+  {
+   "w": "what",
+   "start": 38.54,
+   "end": 38.68,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 38.7,
+   "end": 38.84,
+   "beat": 8
+  },
+  {
+   "w": "business",
+   "start": 38.86,
+   "end": 39.24,
+   "beat": 8
+  },
+  {
+   "w": "kept?",
+   "start": 39.26,
+   "end": 40.06,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 40.08,
+   "end": 40.2,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.14,
+   "end": 40.3,
+   "beat": 8
+  },
+  {
+   "w": "food",
+   "start": 40.32,
+   "end": 40.6,
+   "beat": 8
+  },
+  {
+   "w": "truck,",
+   "start": 40.62,
+   "end": 41.04,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 41.06,
+   "end": 41.64,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 41.66,
+   "end": 41.8,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 41.82,
+   "end": 42.05,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 42.07,
+   "end": 42.75,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 42.77,
+   "end": 43.01,
+   "beat": 8
+  },
+  {
+   "w": "menu",
+   "start": 43.03,
+   "end": 43.41,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 43.43,
+   "end": 43.62,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.64,
+   "end": 43.76,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 43.751,
+   "end": 43.89,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 43.91,
+   "end": 44.58,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.6,
+   "end": 44.84,
+   "beat": 8
+  },
+  {
+   "w": "free",
+   "start": 44.86,
+   "end": 45.091,
+   "beat": 8
+  },
+  {
+   "w": "business",
+   "start": 45.111,
+   "end": 45.5,
+   "beat": 8
+  },
+  {
+   "w": "tools",
+   "start": 45.52,
+   "end": 45.81,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 45.83,
+   "end": 45.97,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 45.99,
+   "end": 46.13,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 46.15,
+   "end": 46.37,
+   "beat": 8
+  },
+  {
+   "w": "page:",
+   "start": 46.39,
+   "end": 47.05,
+   "beat": 8
+  },
+  {
+   "w": "money",
+   "start": 47.07,
+   "end": 47.491,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 47.511,
+   "end": 47.65,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 47.67,
+   "end": 47.81,
+   "beat": 8
+  },
+  {
+   "w": "out,",
+   "start": 47.83,
+   "end": 48.15,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 48.17,
+   "end": 48.29,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 48.31,
+   "end": 48.45,
+   "beat": 8
+  },
+  {
+   "w": "clean",
+   "start": 48.47,
+   "end": 48.8,
+   "beat": 8
+  },
+  {
+   "w": "file",
+   "start": 48.82,
+   "end": 49.17,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 49.19,
+   "end": 49.33,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 49.35,
+   "end": 49.49,
+   "beat": 8
+  },
+  {
+   "w": "accountant.",
+   "start": 49.51,
+   "end": 50.3,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.32,
+   "end": 51.52,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a food truck parked under autumn trees, the awning down, Luis sitting on the step, tag Example"
+   },
+   "end": 5.31
+  },
+  {
+   "i": 1,
+   "start": 5.31,
+   "word0": 15,
+   "v": {
+    "show": "Luis looking at the truck, a big question mark"
+   },
+   "end": 8.58
+  },
+  {
+   "i": 2,
+   "start": 8.58,
+   "word0": 26,
+   "v": {
+    "show": "a cash tin and a card reader on one side, a shoebox stuffed with receipts on the other"
+   },
+   "end": 13.84
+  },
+  {
+   "i": 3,
+   "start": 13.84,
+   "word0": 45,
+   "v": {
+    "show": "receipts lifted from the box one by one"
+   },
+   "end": 19.36
+  },
+  {
+   "i": 4,
+   "start": 19.36,
+   "word0": 57,
+   "v": {
+    "show": "an accountant at a desk holding a receipt at arm's length"
+   },
+   "end": 24.45
+  },
+  {
+   "i": 5,
+   "start": 24.45,
+   "word0": 72,
+   "v": {
+    "show": "spring, the truck open again under green trees, Luis at the window entering a line on his phone"
+   },
+   "end": 28.38
+  },
+  {
+   "i": 6,
+   "start": 28.38,
+   "word0": 84,
+   "v": {
+    "show": "his phone: a money page with three lines"
+   },
+   "end": 33.89
+  },
+  {
+   "i": 7,
+   "start": 33.89,
+   "word0": 100,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 38.2
+  },
+  {
+   "i": 8,
+   "start": 38.2,
+   "word0": 110,
+   "v": {
+    "show": "feature visuals: the menu on the website, the money page, the clean file for the accountant; then the Busier lockup"
+   },
+   "end": 52.15
+  }
+ ],
+ "hook": "He sold tacos all summer and had no idea if he made money. The answer was in a shoebox.",
+ "series": "After hours",
+ "title": "The shoebox",
+ "end": {}
+}
