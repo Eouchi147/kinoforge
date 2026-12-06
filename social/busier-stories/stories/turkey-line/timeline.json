@@ -1,0 +1,965 @@
+{
+ "duration": 58.633,
+ "words": [
+  {
+   "w": "In",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "1981,",
+   "start": 0.54,
+   "end": 1.59,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.61,
+   "end": 1.73,
+   "beat": 0
+  },
+  {
+   "w": "turkey",
+   "start": 1.66,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "company",
+   "start": 2.14,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "called",
+   "start": 2.46,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "Butterball",
+   "start": 2.7,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "sat",
+   "start": 3.5,
+   "end": 3.73,
+   "beat": 0
+  },
+  {
+   "w": "six",
+   "start": 3.75,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "home",
+   "start": 4.06,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "economists",
+   "start": 4.38,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "beside",
+   "start": 5.1,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "six",
+   "start": 5.42,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "phones.",
+   "start": 5.74,
+   "end": 6.54,
+   "beat": 0
+  },
+  {
+   "w": "Anyone",
+   "start": 6.56,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "could",
+   "start": 6.94,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "call,",
+   "start": 7.1,
+   "end": 7.66,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 7.68,
+   "end": 7.918,
+   "beat": 1
+  },
+  {
+   "w": "free,",
+   "start": 7.938,
+   "end": 8.47,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 8.49,
+   "end": 8.638,
+   "beat": 1
+  },
+  {
+   "w": "ask",
+   "start": 8.658,
+   "end": 8.958,
+   "beat": 1
+  },
+  {
+   "w": "anything",
+   "start": 8.978,
+   "end": 9.278,
+   "beat": 1
+  },
+  {
+   "w": "about",
+   "start": 9.298,
+   "end": 9.438,
+   "beat": 1
+  },
+  {
+   "w": "cooking",
+   "start": 9.458,
+   "end": 9.758,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 9.778,
+   "end": 9.918,
+   "beat": 1
+  },
+  {
+   "w": "turkey.",
+   "start": 9.938,
+   "end": 10.72,
+   "beat": 1
+  },
+  {
+   "w": "That",
+   "start": 10.74,
+   "end": 10.96,
+   "beat": 2
+  },
+  {
+   "w": "first",
+   "start": 10.98,
+   "end": 11.278,
+   "beat": 2
+  },
+  {
+   "w": "season,",
+   "start": 11.298,
+   "end": 11.91,
+   "beat": 2
+  },
+  {
+   "w": "they",
+   "start": 11.93,
+   "end": 12.078,
+   "beat": 2
+  },
+  {
+   "w": "answered",
+   "start": 12.098,
+   "end": 12.718,
+   "beat": 2
+  },
+  {
+   "w": "11,000",
+   "start": 12.738,
+   "end": 13.678,
+   "beat": 2
+  },
+  {
+   "w": "questions.",
+   "start": 13.698,
+   "end": 14.63,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 14.65,
+   "end": 14.838,
+   "beat": 3
+  },
+  {
+   "w": "most",
+   "start": 14.858,
+   "end": 15.078,
+   "beat": 3
+  },
+  {
+   "w": "common",
+   "start": 15.098,
+   "end": 15.398,
+   "beat": 3
+  },
+  {
+   "w": "question",
+   "start": 15.418,
+   "end": 15.718,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 15.738,
+   "end": 16.038,
+   "beat": 3
+  },
+  {
+   "w": "how",
+   "start": 16.058,
+   "end": 16.198,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 16.218,
+   "end": 16.358,
+   "beat": 3
+  },
+  {
+   "w": "thaw",
+   "start": 16.378,
+   "end": 17.15,
+   "beat": 3
+  },
+  {
+   "w": "it.",
+   "start": 17.17,
+   "end": 17.29,
+   "beat": 3
+  },
+  {
+   "w": "Some",
+   "start": 17.19,
+   "end": 17.318,
+   "beat": 3
+  },
+  {
+   "w": "are",
+   "start": 17.338,
+   "end": 17.558,
+   "beat": 3
+  },
+  {
+   "w": "stranger.",
+   "start": 17.578,
+   "end": 18.31,
+   "beat": 3
+  },
+  {
+   "w": "One",
+   "start": 18.33,
+   "end": 18.598,
+   "beat": 3
+  },
+  {
+   "w": "caller",
+   "start": 18.618,
+   "end": 18.998,
+   "beat": 3
+  },
+  {
+   "w": "had",
+   "start": 19.018,
+   "end": 19.158,
+   "beat": 3
+  },
+  {
+   "w": "left",
+   "start": 19.178,
+   "end": 19.33,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 19.35,
+   "end": 19.47,
+   "beat": 3
+  },
+  {
+   "w": "turkey",
+   "start": 19.418,
+   "end": 19.718,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 19.738,
+   "end": 19.858,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 19.818,
+   "end": 19.958,
+   "beat": 3
+  },
+  {
+   "w": "car",
+   "start": 19.978,
+   "end": 20.198,
+   "beat": 3
+  },
+  {
+   "w": "overnight.",
+   "start": 20.218,
+   "end": 20.92,
+   "beat": 3
+  },
+  {
+   "w": "Another",
+   "start": 20.94,
+   "end": 21.318,
+   "beat": 3
+  },
+  {
+   "w": "asked",
+   "start": 21.338,
+   "end": 21.638,
+   "beat": 3
+  },
+  {
+   "w": "about",
+   "start": 21.658,
+   "end": 21.798,
+   "beat": 3
+  },
+  {
+   "w": "basting",
+   "start": 21.818,
+   "end": 22.278,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 22.298,
+   "end": 22.418,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 22.378,
+   "end": 22.518,
+   "beat": 3
+  },
+  {
+   "w": "suntan",
+   "start": 22.538,
+   "end": 23.078,
+   "beat": 3
+  },
+  {
+   "w": "lotion.",
+   "start": 23.098,
+   "end": 23.75,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 23.77,
+   "end": 23.987,
+   "beat": 4
+  },
+  {
+   "w": "people",
+   "start": 24.007,
+   "end": 24.147,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 24.167,
+   "end": 24.307,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.327,
+   "end": 24.447,
+   "beat": 4
+  },
+  {
+   "w": "line",
+   "start": 24.407,
+   "end": 24.707,
+   "beat": 4
+  },
+  {
+   "w": "had",
+   "start": 24.727,
+   "end": 24.867,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 24.887,
+   "end": 25.107,
+   "beat": 4
+  },
+  {
+   "w": "job:",
+   "start": 25.127,
+   "end": 25.71,
+   "beat": 4
+  },
+  {
+   "w": "answer.",
+   "start": 25.73,
+   "end": 26.51,
+   "beat": 4
+  },
+  {
+   "w": "More",
+   "start": 26.53,
+   "end": 26.787,
+   "beat": 5
+  },
+  {
+   "w": "than",
+   "start": 26.807,
+   "end": 27.107,
+   "beat": 5
+  },
+  {
+   "w": "forty",
+   "start": 27.127,
+   "end": 27.347,
+   "beat": 5
+  },
+  {
+   "w": "years",
+   "start": 27.367,
+   "end": 27.587,
+   "beat": 5
+  },
+  {
+   "w": "later,",
+   "start": 27.607,
+   "end": 28.18,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.2,
+   "end": 28.32,
+   "beat": 5
+  },
+  {
+   "w": "line",
+   "start": 28.327,
+   "end": 28.707,
+   "beat": 5
+  },
+  {
+   "w": "still",
+   "start": 28.727,
+   "end": 28.947,
+   "beat": 5
+  },
+  {
+   "w": "opens",
+   "start": 28.967,
+   "end": 29.427,
+   "beat": 5
+  },
+  {
+   "w": "every",
+   "start": 29.447,
+   "end": 29.667,
+   "beat": 5
+  },
+  {
+   "w": "November.",
+   "start": 29.687,
+   "end": 30.52,
+   "beat": 5
+  },
+  {
+   "w": "Now",
+   "start": 30.54,
+   "end": 30.787,
+   "beat": 5
+  },
+  {
+   "w": "more",
+   "start": 30.807,
+   "end": 30.947,
+   "beat": 5
+  },
+  {
+   "w": "than",
+   "start": 30.967,
+   "end": 31.187,
+   "beat": 5
+  },
+  {
+   "w": "fifty",
+   "start": 31.207,
+   "end": 31.97,
+   "beat": 5
+  },
+  {
+   "w": "experts",
+   "start": 31.99,
+   "end": 32.449,
+   "beat": 5
+  },
+  {
+   "w": "answer",
+   "start": 32.469,
+   "end": 32.849,
+   "beat": 5
+  },
+  {
+   "w": "more",
+   "start": 32.869,
+   "end": 33.009,
+   "beat": 5
+  },
+  {
+   "w": "than",
+   "start": 33.029,
+   "end": 33.329,
+   "beat": 5
+  },
+  {
+   "w": "100,000",
+   "start": 33.349,
+   "end": 34.209,
+   "beat": 5
+  },
+  {
+   "w": "questions",
+   "start": 34.229,
+   "end": 34.609,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 34.629,
+   "end": 34.769,
+   "beat": 5
+  },
+  {
+   "w": "season,",
+   "start": 34.789,
+   "end": 35.41,
+   "beat": 5
+  },
+  {
+   "w": "by",
+   "start": 35.43,
+   "end": 35.649,
+   "beat": 5
+  },
+  {
+   "w": "phone,",
+   "start": 35.669,
+   "end": 36.209,
+   "beat": 5
+  },
+  {
+   "w": "by",
+   "start": 36.229,
+   "end": 36.449,
+   "beat": 5
+  },
+  {
+   "w": "text,",
+   "start": 36.469,
+   "end": 37.02,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 37.04,
+   "end": 37.249,
+   "beat": 5
+  },
+  {
+   "w": "by",
+   "start": 37.269,
+   "end": 37.489,
+   "beat": 5
+  },
+  {
+   "w": "chat.",
+   "start": 37.509,
+   "end": 38.27,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 38.29,
+   "end": 38.449,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 38.469,
+   "end": 39.41,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 39.43,
+   "end": 39.729,
+   "beat": 6
+  },
+  {
+   "w": "remember",
+   "start": 39.749,
+   "end": 40.129,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 40.149,
+   "end": 40.289,
+   "beat": 6
+  },
+  {
+   "w": "business",
+   "start": 40.309,
+   "end": 40.689,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 40.709,
+   "end": 40.849,
+   "beat": 6
+  },
+  {
+   "w": "answered.",
+   "start": 40.869,
+   "end": 41.79,
+   "beat": 6
+  },
+  {
+   "w": "Who",
+   "start": 41.81,
+   "end": 41.969,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 41.989,
+   "end": 42.369,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.389,
+   "end": 42.529,
+   "beat": 7
+  },
+  {
+   "w": "customers'",
+   "start": 42.549,
+   "end": 43.169,
+   "beat": 7
+  },
+  {
+   "w": "questions",
+   "start": 43.189,
+   "end": 43.489,
+   "beat": 7
+  },
+  {
+   "w": "tonight?",
+   "start": 43.509,
+   "end": 44.28,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 44.3,
+   "end": 44.929,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 44.949,
+   "end": 45.089,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 45.109,
+   "end": 45.409,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 45.429,
+   "end": 46.02,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 46.04,
+   "end": 46.16,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 46.149,
+   "end": 46.449,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 46.469,
+   "end": 46.609,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.629,
+   "end": 46.749,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 46.709,
+   "end": 47.169,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 47.189,
+   "end": 47.329,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 47.349,
+   "end": 47.729,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 47.749,
+   "end": 47.969,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.989,
+   "end": 48.109,
+   "beat": 7
+  },
+  {
+   "w": "night",
+   "start": 48.069,
+   "end": 48.369,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 48.389,
+   "end": 48.529,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 48.549,
+   "end": 48.689,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 48.709,
+   "end": 48.849,
+   "beat": 7
+  },
+  {
+   "w": "information,",
+   "start": 48.869,
+   "end": 49.84,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 49.86,
+   "end": 50.15,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 50.17,
+   "end": 50.29,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 50.281,
+   "end": 50.581,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 50.601,
+   "end": 51.301,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 51.321,
+   "end": 51.461,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 51.481,
+   "end": 51.941,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 51.961,
+   "end": 52.181,
+   "beat": 7
+  },
+  {
+   "w": "call",
+   "start": 52.201,
+   "end": 52.501,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 52.521,
+   "end": 52.661,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 52.681,
+   "end": 52.821,
+   "beat": 7
+  },
+  {
+   "w": "business's",
+   "start": 52.841,
+   "end": 53.381,
+   "beat": 7
+  },
+  {
+   "w": "name.",
+   "start": 53.401,
+   "end": 53.96,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 53.98,
+   "end": 55.18,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "the hook: six paper figures at six phones on a long table, a paper turkey centre stage, the year 1981"
+   },
+   "end": 6.56
+  },
+  {
+   "i": 1,
+   "start": 6.56,
+   "word0": 14,
+   "v": {
+    "show": "phone cords running out of the set to paper houses; a first phone rings and is picked up"
+   },
+   "end": 10.74
+  },
+  {
+   "i": 2,
+   "start": 10.74,
+   "word0": 26,
+   "v": {
+    "show": "the six answering faster and faster, a paper counter flipping up to 11,000"
+   },
+   "end": 14.65
+  },
+  {
+   "i": 3,
+   "start": 14.65,
+   "word0": 33,
+   "v": {
+    "show": "a frozen paper turkey; then two quick gags played straight: a turkey on a car seat under a paper moon, a turkey beside a bottle and a paper sun"
+   },
+   "end": 23.77
+  },
+  {
+   "i": 4,
+   "start": 23.77,
+   "word0": 63,
+   "v": {
+    "show": "one home economist close up, calm, receiver at her ear, the turkey behind her now golden"
+   },
+   "end": 26.53
+  },
+  {
+   "i": 5,
+   "start": 26.53,
+   "word0": 72,
+   "v": {
+    "show": "the stage widens: the six become rows of many, phones joined by paper speech bubbles for text and chat, the number 100,000"
+   },
+   "end": 38.29
+  },
+  {
+   "i": 6,
+   "start": 38.29,
+   "word0": 102,
+   "v": {
+    "show": "the lesson, distilled: one phone, one answer, one lit window"
+   },
+   "end": 41.81
+  },
+  {
+   "i": 7,
+   "start": 41.81,
+   "word0": 110,
+   "v": {
+    "show": "feature visuals in the paper grammar: a website chat answering at night, a phone answered by the AI receptionist in the business's name; then the Busier lockup"
+   },
+   "end": 55.833
+  }
+ ],
+ "hook": "In 1981, six people sat down beside six phones. Eleven thousand strangers called.",
+ "series": "",
+ "title": "Six phones and a turkey",
+ "end": {}
+}
