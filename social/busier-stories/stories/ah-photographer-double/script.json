@@ -1,0 +1,68 @@
+{
+ "id": "ah-photographer-double",
+ "title": "Two families",
+ "hook": "Two families, matching sweaters, one photographer, one time.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Saturday, {10:00|ten o'clock}, in front of a small photo studio.",
+   "v": {
+    "show": "a street in bright morning, a small studio front, clock 10:00, tag Example"
+   }
+  },
+  {
+   "say": "Two families arrive, in matching sweaters, for the same session.",
+   "v": {
+    "show": "two groups walking in from both sides and stopping at the door, looking at each other"
+   }
+  },
+  {
+   "say": "The photographer checks her notebook. // One booking is in pen. The other is on a sticky note, behind it.",
+   "v": {
+    "show": "inside at the counter, the photographer startled, flipping a notebook"
+   }
+  },
+  {
+   "say": "Somebody is going home. Nobody is coming back.",
+   "v": {
+    "show": "the street, one family walking away"
+   }
+  },
+  {
+   "say": "It was never carelessness. She took one booking by text, and one by phone, on the same busy day.",
+   "v": {
+    "show": "her at the counter in a rush earlier: a chat with a booking by text, then a call"
+   }
+  },
+  {
+   "say": "Now her customers book on her website, and they only see times that are really open.",
+   "v": {
+    "show": "a customer's phone: the booking page, open times"
+   }
+  },
+  {
+   "say": "Once a time is taken, it is gone. // And every booking lands on her phone and in her calendar.",
+   "v": {
+    "show": "the booking screen: a slot picked, then shown as taken; her calendar with the entry added"
+   }
+  },
+  {
+   "say": "The lesson: a calendar in two places is two calendars.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Where do your bookings live? For a photographer, Busier is one system: online booking with your real open times, and every booking sent to your phone and your calendar. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: online booking with real open times, the booking on her phone, the booking in her calendar; then the Busier lockup"
+   }
+  }
+ ]
+}

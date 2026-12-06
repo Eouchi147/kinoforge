@@ -1,0 +1,68 @@
+{
+ "id": "ah-fence-robocall",
+ "title": "Both gloves on",
+ "hook": "Three junk calls taught him to stop answering. The fourth was a customer.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Tuesday morning. Joe is setting a fence post, and his phone rings.",
+   "v": {
+    "show": "a house front in morning light, Joe working by his van, phone ringing, tag Example"
+   }
+  },
+  {
+   "say": "He pulls off a glove, wipes his hand, and answers. // It is a recording about his car's warranty.",
+   "v": {
+    "show": "Joe on the phone, his face falling; a call screen"
+   }
+  },
+  {
+   "say": "Twenty minutes later, it rings again. A cruise he has won.",
+   "v": {
+    "show": "the same, he answers again, hangs up faster"
+   }
+  },
+  {
+   "say": "By the third call he stops answering. // The fourth is a real customer, with a whole yard to fence.",
+   "v": {
+    "show": "the phone ringing on the ground unanswered while he works; a woman in her kitchen calling"
+   }
+  },
+  {
+   "say": "She leaves no message. She calls someone else.",
+   "v": {
+    "show": "her call screen going to voicemail, she hangs up and taps the next result"
+   }
+  },
+  {
+   "say": "On Wednesday, every call is answered for him. // The recordings are ended quickly.",
+   "v": {
+    "show": "the AI receptionist call screen: a junk call answered and ended at once"
+   }
+  },
+  {
+   "say": "And the real caller gets a real answer, and a time for a visit. // Joe keeps both gloves on.",
+   "v": {
+    "show": "the AI receptionist books the visit; Joe working, both gloves on, a booking notice on his phone"
+   }
+  },
+  {
+   "say": "The lesson: when you stop answering junk, you stop answering customers.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "How many of your calls are worth taking off a glove? For a contractor, Busier is one system that answers every call in your business's name, ends robocalls quickly, books the work, and sends you the summary. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: a call answered in the business's name, a robocall ended, the work booked, the summary; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ah-florist-question",
+ "title": "The same question",
+ "hook": "She answered the same two questions sixty times in one week.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is the week before Mother's Day, and the phone in the flower shop will not stop.",
+   "v": {
+    "show": "a flower shop counter in a rush, a phone ringing, the florist with her hands in a bouquet, tag Example"
+   }
+  },
+  {
+   "say": "Do you deliver? // Are you open Sunday? // Do you deliver? // Are you open Sunday?",
+   "v": {
+    "show": "the phone rings again and again; each question lands as a call, the florist's head turning each time"
+   }
+  },
+  {
+   "say": "Each call takes one minute. Each minute, a bouquet waits.",
+   "v": {
+    "show": "unfinished bouquets lining up on the counter while she holds the phone"
+   }
+  },
+  {
+   "say": "By Thursday, Lena has answered the same two questions sixty times.",
+   "v": {
+    "show": "Lena tired at the counter in the evening, the phone still lit"
+   }
+  },
+  {
+   "say": "This year, the answers are on her website, in a chat that never gets tired.",
+   "v": {
+    "show": "a customer's phone: the flower shop's website, a chat opening"
+   }
+  },
+  {
+   "say": "It answers from her own information: her hours, her areas, her prices.",
+   "v": {
+    "show": "the chat: the two questions asked and answered, one after the other"
+   }
+  },
+  {
+   "say": "And when a question needs her, it takes a message. // Her hands stay in the flowers.",
+   "v": {
+    "show": "the chat taking a message; Lena calm at the counter, working, the phone quiet"
+   }
+  },
+  {
+   "say": "The lesson: if you answer it every day, you should only have to answer it once.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "What question do you answer ten times a day? For a florist, Busier is one system: your own website, with a chat that answers day and night from your own information, and takes a message when it needs you. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the website, the chat answering at night from her own information, a message taken; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ah-cafe-four-minutes",
+ "title": "Four minutes",
+ "hook": "His train leaves at eight. There are nine people in line.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is {7:52|seven fifty two}. Tom's train leaves at eight, and he wants a coffee.",
+   "v": {
+    "show": "a street at dawn, a cafe lit and open, Tom walking fast with a bag, clock 7:52, tag Example"
+   }
+  },
+  {
+   "say": "Through the cafe window, he counts nine people in line.",
+   "v": {
+    "show": "inside the cafe: a counter in a rush, a long line"
+   }
+  },
+  {
+   "say": "He does the math, and keeps walking. // The owner never knows he was there.",
+   "v": {
+    "show": "the street: Tom looks at his phone clock, walks on past the door; the owner inside, busy, never looks up"
+   }
+  },
+  {
+   "say": "It happens every morning, to people she will never meet.",
+   "v": {
+    "show": "the street, other people slowing at the window and walking on"
+   }
+  },
+  {
+   "say": "This morning, Tom orders from the sidewalk, on the cafe's own website.",
+   "v": {
+    "show": "Tom's phone: the cafe's menu on its website, one item added, order sent"
+   }
+  },
+  {
+   "say": "The order reaches her phone. She taps to confirm, and starts his cup.",
+   "v": {
+    "show": "the owner's phone at the counter: an order ticket arrives, she confirms"
+   }
+  },
+  {
+   "say": "At {7:56|seven fifty six} he walks in, picks it up, and makes his train.",
+   "v": {
+    "show": "the counter, Tom takes his cup past the line and leaves, clock 7:56"
+   }
+  },
+  {
+   "say": "The lesson: a long line turns customers away without a word.",
+   "v": {
+    "show": "open sky at sunrise, the lesson card"
+   }
+  },
+  {
+   "say": "How many people walk past your line? For a cafe, Busier is one system: your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the menu on the cafe's website, an order ahead for pickup, the order on the owner's phone to confirm; then the Busier lockup"
+   }
+  }
+ ]
+}

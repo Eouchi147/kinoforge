@@ -1,0 +1,68 @@
+{
+ "id": "ah-detailer-phone-tag",
+ "title": "Phone tag",
+ "hook": "Five voicemails in four days. Nothing booked.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Monday, {9:05|nine oh five}. Priya calls a car detailer. His hands are full of foam, so it goes to voicemail.",
+   "v": {
+    "show": "morning, her kitchen, Priya on the phone; a call screen going to voicemail; clock 9:05, tag Example"
+   }
+  },
+  {
+   "say": "At noon he calls back. She is in a meeting.",
+   "v": {
+    "show": "the detailer by his van on a street, calling; a call screen going to voicemail"
+   }
+  },
+  {
+   "say": "Tuesday, she tries again. He is driving. // Wednesday, he tries again. She is at the dentist.",
+   "v": {
+    "show": "two quick shots, fast pans between her and him, each call ending in voicemail"
+   }
+  },
+  {
+   "say": "By Thursday, they have left each other five messages, and booked nothing.",
+   "v": {
+    "show": "a lock screen with five voicemail notices stacking"
+   }
+  },
+  {
+   "say": "On Friday she finds another detailer. His website shows his real open times.",
+   "v": {
+    "show": "her phone in the evening on the sofa: a search, a result tapped, a booking page opening"
+   }
+  },
+  {
+   "say": "She picks Saturday at ten. // It takes her less than a minute, and nobody has to pick up.",
+   "v": {
+    "show": "the booking screen: Saturday, a slot picked and tapped, stamp Booked"
+   }
+  },
+  {
+   "say": "The booking lands on his phone and in his calendar while he is still rinsing a car.",
+   "v": {
+    "show": "the second detailer working by his van in daylight, his phone showing the booking added to his calendar"
+   }
+  },
+  {
+   "say": "The lesson: your customers are free when you are busy.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "How many bookings are stuck in your voicemail? For a detailer, Busier is one system: online booking with your real open times, and every booking sent to your phone and your calendar. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: online booking with real open times, the booking on the phone, the booking in the calendar; then the Busier lockup"
+   }
+  }
+ ]
+}

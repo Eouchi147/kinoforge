@@ -1,0 +1,68 @@
+{
+ "id": "ah-driving-half",
+ "title": "The half booking",
+ "hook": "Her battery died halfway through booking. He still got her name.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is {11:20|eleven twenty} on a Wednesday night. Maya is booking her first driving lesson.",
+   "v": {
+    "show": "a bedroom at night, Maya sitting up with her phone, clock 11:20, tag Example"
+   }
+  },
+  {
+   "say": "She picks a day. She types her name and her number. // Then her battery dies.",
+   "v": {
+    "show": "her phone: the booking page, a day picked, then the screen goes black"
+   }
+  },
+  {
+   "say": "On most websites, that booking never happened. // The instructor never learns she was there.",
+   "v": {
+    "show": "the instructor asleep, his phone dark on the nightstand"
+   }
+  },
+  {
+   "say": "By morning, Maya has forgotten which driving school it was.",
+   "v": {
+    "show": "morning kitchen, Maya with her phone, a search with several schools, she hesitates"
+   }
+  },
+  {
+   "say": "This instructor's website saved what she started.",
+   "v": {
+    "show": "the instructor's phone lighting up on the nightstand at dawn"
+   }
+  },
+  {
+   "say": "In the morning, he has an alert: a booking, started and not finished, with her name and number.",
+   "v": {
+    "show": "his lock screen: an alert note with her name"
+   }
+  },
+  {
+   "say": "He calls. She laughs, and books Saturday.",
+   "v": {
+    "show": "both on the phone, pan between them; stamp Booked"
+   }
+  },
+  {
+   "say": "The lesson: an almost customer is still a customer.",
+   "v": {
+    "show": "open sky at sunrise, the lesson card"
+   }
+  },
+  {
+   "say": "How many people nearly booked you last night? For an instructor, Busier is one system: online booking with your real open times, and bookings started and not finished saved too, with an alert so you can call them back. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: online booking with real open times, the unfinished booking saved, the alert on his phone; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ah-window-week-off",
+ "title": "The first week off",
+ "hook": "His first week off in three years. The phone still gets answered.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is the first Monday of August, and Dev is on a dock, with his feet in a lake.",
+   "v": {
+    "show": "open sky and water in bright day, Dev sitting back, relaxed, tag Example"
+   }
+  },
+  {
+   "say": "It is his first week off in three years. // He cleans windows, alone, and the phone is the business.",
+   "v": {
+    "show": "back in town: his closed shop front on a street with a Closed sign, his van parked"
+   }
+  },
+  {
+   "say": "Every other summer, a week away meant a week of missed calls.",
+   "v": {
+    "show": "a lock screen filling with voicemail notices"
+   }
+  },
+  {
+   "say": "This week, every call is answered, in his business's name.",
+   "v": {
+    "show": "the shop phone rings in the window and is answered; the AI receptionist call screen with his business name"
+   }
+  },
+  {
+   "say": "A cafe wants its front windows done. An office wants a monthly visit.",
+   "v": {
+    "show": "two calls, one after the other, each caller's request as a line in the call screen"
+   }
+  },
+  {
+   "say": "Both are booked for the week he is back.",
+   "v": {
+    "show": "a calendar with the two entries added"
+   }
+  },
+  {
+   "say": "After each call, a summary reaches his phone. // He reads it, and puts the phone back down.",
+   "v": {
+    "show": "Dev on the dock, his phone showing two summary notices, he sets it down"
+   }
+  },
+  {
+   "say": "The lesson: time off should not cost you customers.",
+   "v": {
+    "show": "open sky over the lake, the lesson card"
+   }
+  },
+  {
+   "say": "When did you last take a week off? For a business of one, Busier is one system that answers every call in your business's name, books the work, and sends you the summary, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: a call answered in the business's name, the work booked in the calendar, the summary on the phone; then the Busier lockup"
+   }
+  }
+ ]
+}

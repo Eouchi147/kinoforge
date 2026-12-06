@@ -1,0 +1,68 @@
+{
+ "id": "ah-painter-compliment",
+ "title": "The compliment",
+ "hook": "She says it is the best work she has ever paid for. Nobody else ever hears it.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Friday, {4:30|four thirty}. The last coat is dry, and Grace is standing in her new kitchen.",
+   "v": {
+    "show": "a kitchen in late afternoon light, fresh wall colour, a painter folding a drop sheet, Grace looking around, clock 4:30, tag Example"
+   }
+  },
+  {
+   "say": "She tells the painter it is the best work she has ever paid for.",
+   "v": {
+    "show": "Grace and the painter face to face, she gestures at the wall, he smiles"
+   }
+  },
+  {
+   "say": "He says thank you, loads the van, and drives home. // And that is where most compliments end.",
+   "v": {
+    "show": "the street outside her house, his van pulling away at dusk"
+   }
+  },
+  {
+   "say": "Nobody else ever hears it. // Not the neighbour across the road, comparing three painters that same night.",
+   "v": {
+    "show": "a living room at night across the road, a neighbour on a sofa with a phone, a search with three painters, none stands out"
+   }
+  },
+  {
+   "say": "But Grace had booked him on his website. // So after the appointment, a review request reaches her inbox, by itself.",
+   "v": {
+    "show": "Grace's phone: an email arriving, a review request"
+   }
+  },
+  {
+   "say": "She writes four lines. It takes her two minutes.",
+   "v": {
+    "show": "her phone: four lines typed, sent"
+   }
+  },
+  {
+   "say": "On Saturday, the neighbour reads them, and books.",
+   "v": {
+    "show": "the neighbour's phone in morning light: the painter's result now carries her lines, he picks a time and books"
+   }
+  },
+  {
+   "say": "The lesson: a compliment at the door helps nobody find you.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Where do your compliments go? For a painter, Busier is one system: online booking on your own website, and every customer who books asked for a review after their appointment, the same fair way, every time. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: online booking on the painter's website, a review request arriving after the appointment; then the Busier lockup"
+   }
+  }
+ ]
+}

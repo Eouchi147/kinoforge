@@ -1,0 +1,68 @@
+{
+ "id": "ah-mover-coming-soon",
+ "title": "Coming soon",
+ "hook": "His website has said two words for two years.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Two years ago, on a quiet Sunday, Victor started building a website for his moving company.",
+   "v": {
+    "show": "a living room, Victor on the sofa with a phone, a website builder page nearly empty, tag Example"
+   }
+  },
+  {
+   "say": "He picked a template. He wrote one sentence. Then Monday came, with three moves.",
+   "v": {
+    "show": "the page gets one line; then a hard cut to a street, his van arriving, boxes"
+   }
+  },
+  {
+   "say": "Today, the page still says two words: coming soon.",
+   "v": {
+    "show": "a phone showing the website with only the words coming soon"
+   }
+  },
+  {
+   "say": "Tonight, a family with a moving date searches for movers near them.",
+   "v": {
+    "show": "a kitchen at night with moving boxes, a parent on the phone, a search for movers"
+   }
+  },
+  {
+   "say": "They find Victor's page. They read the two words. // They call the next mover on the list.",
+   "v": {
+    "show": "the result tapped, the coming soon page, back to the list, the next result tapped, a call starting"
+   }
+  },
+  {
+   "say": "Victor is not lazy. He is carrying a piano up a staircase.",
+   "v": {
+    "show": "a house front, Victor and his van, working late, his phone dark in his pocket"
+   }
+  },
+  {
+   "say": "He never needed to build a website. He needed one built for him.",
+   "v": {
+    "show": "the coming soon page replaced by a finished website for the moving company"
+   }
+  },
+  {
+   "say": "The lesson: nobody waits for coming soon.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "What does your website say tonight? For a mover, Busier is one system: a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the finished website, the profile card, a request saved and arriving on the owner's phone; then the Busier lockup"
+   }
+  }
+ ]
+}
