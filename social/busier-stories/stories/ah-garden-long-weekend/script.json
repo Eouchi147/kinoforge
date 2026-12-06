@@ -1,0 +1,68 @@
+{
+ "id": "ah-garden-long-weekend",
+ "title": "The long weekend",
+ "hook": "On the busiest Saturday of the year, her website was a white page.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is the Saturday of the May long weekend. For a garden centre, the biggest day of the year.",
+   "v": {
+    "show": "a garden centre in bright morning light, benches of plants, Grace with a watering can, tag Example"
+   }
+  },
+  {
+   "say": "At seven, Grace checks her website. It is a white page, with one line of error.",
+   "v": {
+    "show": "her phone: a white page, one grey line; clock 7:00"
+   }
+  },
+  {
+   "say": "Her nephew built it four years ago. Nobody has touched it since. // He is at a cottage, with no signal.",
+   "v": {
+    "show": "a lake and a dock far away, a phone face down on a towel"
+   }
+  },
+  {
+   "say": "All day, people search for her hours and find nothing. Some drive to the big store instead.",
+   "v": {
+    "show": "a car at a fork in the road, turning away from her sign"
+   }
+  },
+  {
+   "say": "On Tuesday, he finds the cause: one old piece of software, never updated.",
+   "v": {
+    "show": "the nephew at a laptop, one dusty gear among clean ones"
+   }
+  },
+  {
+   "say": "The last backup is two summers old.",
+   "v": {
+    "show": "an old calendar page, two summers back"
+   }
+  },
+  {
+   "say": "A website is not a sign you hang once. It is a greenhouse. // Somebody has to keep it alive.",
+   "v": {
+    "show": "inside the greenhouse, Grace watering a long bench of seedlings"
+   }
+  },
+  {
+   "say": "The lesson: ask who looks after your website, before the day it matters.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Who is looking after your website? For a garden centre, Busier is one system: a website built for you, with hosting, security updates and backups. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the website, hosting, security updates and backups looked after, then the Busier lockup"
+   }
+  }
+ ]
+}

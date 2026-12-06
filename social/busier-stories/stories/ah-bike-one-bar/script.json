@@ -1,0 +1,68 @@
+{
+ "id": "ah-bike-one-bar",
+ "title": "One bar",
+ "hook": "She had a flat tire and one bar of signal. The first website never finished loading.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Saturday morning at a trailhead, twenty minutes out of town. Mei has a flat tire and one bar of signal.",
+   "v": {
+    "show": "a trailhead among pines in morning light, a bike upside down, Mei with her phone, tag Example"
+   }
+  },
+  {
+   "say": "She searches: bike shop near me. Two shops come up.",
+   "v": {
+    "show": "her phone: a search with two results"
+   }
+  },
+  {
+   "say": "The first website opens with a big video. It spins. // And spins.",
+   "v": {
+    "show": "her phone: a page that never fills in, a loading ring turning"
+   }
+  },
+  {
+   "say": "She waits long enough to read the back of her granola bar. Twice.",
+   "v": {
+    "show": "Mei sitting on a log reading a snack wrapper, the phone still loading beside her"
+   }
+  },
+  {
+   "say": "The second website opens at once. Hours, address, and one button: book a repair.",
+   "v": {
+    "show": "her phone: a clean page with hours and a Book button"
+   }
+  },
+  {
+   "say": "She books eleven o'clock, and starts pushing the bike.",
+   "v": {
+    "show": "the time picked, stamp Booked; Mei walks the bike down the trail"
+   }
+  },
+  {
+   "say": "The first shop was closer. It never knew she was there.",
+   "v": {
+    "show": "a bike shop on a street, open and empty, the owner at the counter looking at the door"
+   }
+  },
+  {
+   "say": "The lesson: your customer is not at a desk. She is on a phone, with one bar.",
+   "v": {
+    "show": "open sky over the pines, the lesson card"
+   }
+  },
+  {
+   "say": "How long does your website take on a bad signal? For a bike shop, Busier is one system: a website that is fast on phones and checked for accessibility, and online booking with your real open times. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the website fast on a phone, checked for accessibility, online booking with real open times; then the Busier lockup"
+   }
+  }
+ ]
+}

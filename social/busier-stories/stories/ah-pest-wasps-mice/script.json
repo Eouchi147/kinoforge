@@ -1,0 +1,74 @@
+{
+ "id": "ah-pest-wasps-mice",
+ "title": "Wasps or mice",
+ "hook": "Two brothers argued all morning about what one caller said. The transcript settled it in ten seconds.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Monday morning at a pest control shop. Two brothers run it, and they are arguing.",
+   "v": {
+    "show": "a pest control shop counter in morning light, two brothers face to face, tag Example"
+   }
+  },
+  {
+   "say": "A caller booked a visit on Friday night. Luis says: he said wasps. Anton says: he said mice.",
+   "v": {
+    "show": "a wasp picture over one brother, a mouse picture over the other"
+   }
+  },
+  {
+   "say": "Wasps need a ladder and a suit. Mice need traps and patience.",
+   "v": {
+    "show": "the van outside: a ladder and a bee suit on one side, a box of traps on the other"
+   }
+  },
+  {
+   "say": "They used to settle this by being loud. // The loud one was usually wrong.",
+   "v": {
+    "show": "both brothers talking at once, arms up"
+   }
+  },
+  {
+   "say": "But their AI receptionist answered that call. It sent a summary and a transcript to both phones.",
+   "v": {
+    "show": "two phones on the counter light up with the same message"
+   }
+  },
+  {
+   "say": "Anton reads it out. // Wasps, in the garage wall.",
+   "v": {
+    "show": "the phone: the transcript, one line marked; Luis grins"
+   }
+  },
+  {
+   "say": "And mice, in the attic. // The caller had both.",
+   "v": {
+    "show": "the next line marked; both brothers go quiet"
+   }
+  },
+  {
+   "say": "They load the ladder and the traps.",
+   "v": {
+    "show": "the van being loaded with everything"
+   }
+  },
+  {
+   "say": "The lesson: memory argues. A transcript just answers.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Who remembers what your callers said? For a pest control company, Busier is one system: an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the call answered, the work booked, the summary and transcript on the phone; then the Busier lockup"
+   }
+  }
+ ]
+}

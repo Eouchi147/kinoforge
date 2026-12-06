@@ -1,0 +1,68 @@
+{
+ "id": "ah-deck-april-price",
+ "title": "The April price",
+ "hook": "He quoted the deck in April. In June she called to say yes, and he had forgotten the price.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is a June evening. Tomas builds decks, and his phone rings in the truck.",
+   "v": {
+    "show": "a truck parked by a half built deck in evening light, Tomas in the cab, tag Example"
+   }
+  },
+  {
+   "say": "It is Joy, from April. // They are ready. They want the deck.",
+   "v": {
+    "show": "Joy in her back yard with her phone, bare grass where a deck will go"
+   }
+  },
+  {
+   "say": "She asks one small question: what was the price again?",
+   "v": {
+    "show": "the two of them on the phone, a question mark between them"
+   }
+  },
+  {
+   "say": "Tomas has no idea. He said it out loud, in her back yard, two months ago.",
+   "v": {
+    "show": "a memory picture: the two of them in April in the yard, his words drifting off like a balloon"
+   }
+  },
+  {
+   "say": "So he guesses. // He guesses low. He always guesses low.",
+   "v": {
+    "show": "Tomas wincing as he says a number"
+   }
+  },
+  {
+   "say": "Joy says: oh, lovely. That is less than I remembered.",
+   "v": {
+    "show": "Joy delighted; Tomas with his hand over his eyes"
+   }
+  },
+  {
+   "say": "Now every quote he gives is saved with the customer: what they asked for, the price, and how far it got.",
+   "v": {
+    "show": "his phone: a customer record with the request, the quote and its state"
+   }
+  },
+  {
+   "say": "The lesson: a price you cannot find is a price you give away.",
+   "v": {
+    "show": "evening sky, the lesson card"
+   }
+  },
+  {
+   "say": "How many prices are you carrying in your head? For a deck builder, Busier is one system: quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: a quote made and sent from the phone, the customer record with the price quoted; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ah-tree-wrong-yes",
+ "title": "The wrong yes",
+ "hook": "An answering service said yes to a job he does not do. It cost him a Saturday.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is a Saturday in October. Kofi runs a tree service, and he is driving forty minutes to a job he did not book.",
+   "v": {
+    "show": "a pickup with a ladder on a road lined with autumn trees, Kofi driving, tag Example"
+   }
+  },
+  {
+   "say": "His answering service booked it. The caller asked: do you grind stumps? // Somebody said: sure.",
+   "v": {
+    "show": "a headset on a desk far away, a speech mark with a tick"
+   }
+  },
+  {
+   "say": "Kofi does not grind stumps. He has never owned a stump grinder.",
+   "v": {
+    "show": "Kofi's truck bed: saws, ropes, a helmet, no grinder"
+   }
+  },
+  {
+   "say": "So he stands in a stranger's yard, apologizing to a stump.",
+   "v": {
+    "show": "a back yard with one wide stump, Kofi with his cap in his hand, the customer with folded arms"
+   }
+  },
+  {
+   "say": "Nobody meant any harm. // A wrong yes still costs a Saturday.",
+   "v": {
+    "show": "the long road home, the truck small under the trees"
+   }
+  },
+  {
+   "say": "Now his calls are answered only from information he approved: his services, his prices, his hours, his areas.",
+   "v": {
+    "show": "his phone: a short list of four lines, each approved"
+   }
+  },
+  {
+   "say": "Ask about stumps, and it does not guess. It takes a message.",
+   "v": {
+    "show": "a call on screen: a question, then a message saved for Kofi"
+   }
+  },
+  {
+   "say": "The lesson: I will find out is a better answer than a wrong yes.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Who is saying yes for you? For a tree service, Busier is one system: an AI receptionist that answers every call in your business's name, only from information you approved: services, prices, hours, areas. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the AI receptionist answering in the business's name, the approved list of services, prices, hours and areas; then the Busier lockup"
+   }
+  }
+ ]
+}

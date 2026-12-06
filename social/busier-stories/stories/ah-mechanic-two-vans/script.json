@@ -1,0 +1,68 @@
+{
+ "id": "ah-mechanic-two-vans",
+ "title": "Two vans",
+ "hook": "She booked a mechanic and heard nothing back. So she booked a second one, just in case.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Wednesday night. Hana's car will not start, and she needs it on Friday.",
+   "v": {
+    "show": "a driveway at night, a small car with its hood up, Hana beside it with her phone, tag Example"
+   }
+  },
+  {
+   "say": "She finds a mobile mechanic online, and asks for Thursday at nine. // She presses send.",
+   "v": {
+    "show": "her phone: a booking form, Thursday nine o'clock, a Send button pressed"
+   }
+  },
+  {
+   "say": "Nothing happens. No message. No email. // Did it go through?",
+   "v": {
+    "show": "her phone: an empty inbox; Hana frowning at it"
+   }
+  },
+  {
+   "say": "So she books a second mechanic. Just in case.",
+   "v": {
+    "show": "her phone: a second booking form, sent"
+   }
+  },
+  {
+   "say": "On Thursday at nine, two vans pull into one driveway.",
+   "v": {
+    "show": "morning, the driveway: two vans arrive nose to nose"
+   }
+  },
+  {
+   "say": "Two mechanics look at each other. One of them drove thirty minutes for nothing.",
+   "v": {
+    "show": "the two mechanics with toolboxes, Hana in the doorway with her hand over her mouth"
+   }
+  },
+  {
+   "say": "The fix is one small email. Booked: Thursday, nine o'clock. Sent the moment she presses the button.",
+   "v": {
+    "show": "her phone: a confirmation email with the day and time"
+   }
+  },
+  {
+   "say": "The lesson: a booking with no confirmation is only a maybe.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "Do your customers know they are booked? For a mobile mechanic, Busier is one system: online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: online booking, the confirmation email to the customer, the booking on the owner's phone and calendar; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ah-upholsterer-home",
+ "title": "A page called Home",
+ "hook": "Her website had a one word title: Home. Search had no idea what she did.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is a Tuesday afternoon. Wendy has reupholstered chairs for thirty years, and her workshop is quiet.",
+   "v": {
+    "show": "an upholstery workshop in afternoon light, an armchair half covered, rolls of fabric, Wendy with a needle, tag Example"
+   }
+  },
+  {
+   "say": "Her grandson searches for her on his phone, to see what customers see.",
+   "v": {
+    "show": "the grandson on a stool with his phone"
+   }
+  },
+  {
+   "say": "The result says: Home. // Under it: welcome to my website.",
+   "v": {
+    "show": "his phone: one search result, a single word title and a grey line"
+   }
+  },
+  {
+   "say": "No word about chairs. No town. // It could be a dentist. It could be a band.",
+   "v": {
+    "show": "the result with a tooth, then a guitar, popping up beside it"
+   }
+  },
+  {
+   "say": "A search engine reads the title first, the same way people do.",
+   "v": {
+    "show": "a magnifying glass moving over the title line"
+   }
+  },
+  {
+   "say": "So the title changes: chair and sofa upholstery, and the name of her town.",
+   "v": {
+    "show": "the result with a new, longer title"
+   }
+  },
+  {
+   "say": "Nothing else changes. The same hands, the same thirty years. // Now the first line says so.",
+   "v": {
+    "show": "Wendy smoothing fabric over the armchair"
+   }
+  },
+  {
+   "say": "The lesson: tell search what you do, in the very first line.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "What does the title of your website say? For an upholsterer, Busier is one system: a website built for you, with search basics done right: titles, structured data and a sitemap, and your Google Business Profile set up once. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the website, the title line, the Google Business Profile; then the Busier lockup"
+   }
+  }
+ ]
+}

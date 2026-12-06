@@ -1,0 +1,68 @@
+{
+ "id": "ah-locksmith-fridge",
+ "title": "The number on the fridge",
+ "hook": "His phone number was on a thousand fridges. He thought a new system meant a new number.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is eleven at night. Priya is locked out, and her keys are on the kitchen counter.",
+   "v": {
+    "show": "a front door at night, Priya on the step in a coat, a lit kitchen window with keys on the counter, clock 11:00, tag Example"
+   }
+  },
+  {
+   "say": "The locksmith's number is on her fridge. // On the wrong side of the door.",
+   "v": {
+    "show": "through the window: the fridge with one magnet; Priya outside with her forehead on the glass"
+   }
+  },
+  {
+   "say": "But she has called that number for twenty years. She knows it by heart.",
+   "v": {
+    "show": "Priya dials from memory, the phone at her ear"
+   }
+  },
+  {
+   "say": "Felix, the locksmith, is across town, with both hands in a lock.",
+   "v": {
+    "show": "another doorway under a lamp, Felix kneeling at a lock, his phone buzzing in his pocket"
+   }
+  },
+  {
+   "say": "For years, a call like hers went to voicemail.",
+   "v": {
+    "show": "his phone: a voicemail mark; Felix in his van looking at the number painted on its side"
+   }
+  },
+  {
+   "say": "He thought an AI receptionist meant a new number. New magnets. A new van. // It did not.",
+   "v": {
+    "show": "the van, a box of magnets, each with a question mark that fades away"
+   }
+  },
+  {
+   "say": "His old number is forwarded. Tonight it is answered on the first ring, and Priya is booked.",
+   "v": {
+    "show": "Priya's phone: the call answered, a time confirmed, stamp Booked; the van's headlights turn into her street"
+   }
+  },
+  {
+   "say": "The lesson: the number your customers know by heart is worth keeping.",
+   "v": {
+    "show": "night sky over the street, the lesson card"
+   }
+  },
+  {
+   "say": "How many fridges is your number on? For a locksmith, Busier is one system: an AI receptionist that answers every call, day and night, on your existing number, forwarded, or a new local number, and books the work. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the AI receptionist answering at night, the existing number forwarded, the booking; then the Busier lockup"
+   }
+  }
+ ]
+}
