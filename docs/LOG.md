@@ -4,6 +4,7 @@ Newest first. One line per change or decision, with the date (UTC). Whoever chan
 
 ## 6 Dec 2026
 
+- `social/busier-library/plan-front-desk-*.jpg`: Front Desk plan ad re-rendered to the live site wording (launch price, Google profile setup); Busier ad captions get a French half and the one-system line. Rendered in code, no cost.
 - `social/busier-library/`: Front Desk Pro plan ad updated to the launch price (first 10 clients), and the held receptionist ads (electrical, languages, after hours) added, feed and story; "never pretends to be a person" replaces "says it is an AI". Rendered in code, no cost.
 
 ## 3 Dec 2026
