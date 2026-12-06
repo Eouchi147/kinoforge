@@ -78,7 +78,7 @@ Every cue lands 2 frames early (anticipation); override with `"lead": N` frames 
 | `place` | a place component (below) |
 | `set` | that place's parameters, plus `tod`: `"night"`, `"dusk"`, `"dawn"`, `"morning"`, `"day"` or 0..1 |
 | `todKeys` | `[{ at, tod, dur }]` animate the time of day inside the shot (sunrise, day and night) |
-| `people` | `[{ who, x, y, z, pose, flip, scale, phase, poses: [{at, pose, eyes, mouth}], move: {at, to: [x, y], dur}, react }]`; `y` is the feet line, `z` the depth (1 = focal plane) |
+| `people` | `[{ who, x, y, z, pose, flip, scale, phase, poses: [{at, pose, eyes, mouth}], move: {at, to: [x, y], dur}, react }]`; `y` is the feet line, `z` the depth (1 = focal plane); `move` may be a list of moves in order, and a walk to the left turns the figure |
 | `cam` | `{ from: [x, y, zoom], to: [x, y, zoom], ease, shake, moves: [{ at, to: [x, y, zoom], dur, ease }] }`; x and y shift the focal plane, zoom scales about the frame centre; layers move by their depth (parallax) |
 | `in` | the transition into this shot, see Transitions |
 | `insert` | a phone insert: `{ screen, hand: castName or false, x, y, scale, tilt, scrim, enter: "cut", fresh, slide, plus the screen's params }` |
@@ -112,17 +112,17 @@ All places take `tod`. Colours are picked for night, dawn and day and blended by
 | Place | Params |
 | --- | --- |
 | `room` | `variant: "kitchen" "bedroom" "living"`, `wall: [night, dawn, day]`, `lamp: "on" "off"`. Kitchen: `leak: "spray" "drip"`, `puddle` 0..1, `doors: "closed"`, `lampX`, `foreground: false`, `cabinet`; events `spray`, `off`. Bedroom: `blanket`, `sleeper: true` (blanket lump), `dress: {x, color}`, `nightPhone: "lit"`; event `notify` (the phone on the nightstand lights and buzzes). Living: `sofa`, `cushion`, `rug`, `toolbox: false` |
-| `street` | `shops: [shop]`, `lamps: [x]`, `van`, `moonX`, `seed` |
-| shop (in `street.shops`) | `id, x, w, z, sign, trade: "plumber" "salon" "barber" "sandwich" "cafe" "books" "flowers" "groomer" "groomed" "bakery" "cleaner" "roofer" "electrician" "landscaper" "garage" "painter" "detailer" "none", awning, awning2, facade, signBg, signColor, doorSign: "Open" "Closed", lit 0..1, upstairs: [0/1, 0/1], ringing, answered, answerGlow, pole, brick: false, inside, kind: "house"` (a home front: `door`); events `<id>:lit`, `<id>:ring`, `<id>:quiet`, `<id>:answer` (the phone in the window stops ringing and a voice wave rises) |
+| `street` | `shops: [shop]`, `lamps: [x]`, `van`, `moonX`, `seed`, `boxes: [[x, y, scale, z]]` (moving boxes; also in `room`) |
+| shop (in `street.shops`) | `id, x, w, z, sign, trade: "plumber" "salon" "barber" "sandwich" "cafe" "books" "flowers" "groomer" "groomed" "bakery" "cleaner" "roofer" "electrician" "landscaper" "garage" "painter" "detailer" "windows" "mover" "none", awning, awning2, facade, signBg, signColor, doorSign: "Open" "Closed", lit 0..1, upstairs: [0/1, 0/1], ringing, answered, answerGlow, pole, brick: false, inside, queue (a line of customers seen through the window), countColor, kind: "house"` (a home front: `door`); events `<id>:count` (ticks the line off one by one), `<id>:lit`, `<id>:ring`, `<id>:quiet`, `<id>:answer` (the phone in the window stops ringing and a voice wave rises) |
 | van (in `street.van`) | `word, x, y, z, body, stripe, wordColor, arrive, fromX, leave, toX`; events `van:arrive`, `van:leave` (drives off to the right) |
-| `counter` | a shop interior in a rush (a sandwich shop, or `variant: "flowers"` for a flower shop: wreath board, plant shelf, vases, buckets, bouquets on the counter; `pace: 0` leaves the bouquets waiting half made): `accent, accent2, wall, tile, ringing, phoneX, phoneY, answerGlow, builds: [x], pace, caseX`; events `phone:ring`, `phone:quiet`, `phone:answer` |
-| `backdrop` | open sky for the lesson and the lockup: `horizon, hmul, moonX, moonY, sunX, sunY, seed, tint` |
+| `counter` | a shop interior in a rush (a sandwich shop, or `variant: "flowers"` for a flower shop: wreath board, plant shelf, vases, buckets, bouquets on the counter; `pace: 0` leaves the bouquets waiting half made; or `variant: "cafe"`: cups on the menu board, an espresso machine, paper cups being made, pastries; `ready: x, readyName` puts a finished order on the counter): `accent, accent2, wall, tile, ringing, phoneX, phoneY, answerGlow, builds: [x], pace, caseX`; events `phone:ring`, `phone:quiet`, `phone:answer`, `cup:take` (the finished order is lifted away) |
+| `backdrop` | open sky for the lesson and the lockup: `horizon, hmul, moonX, moonY, sunX, sunY, seed, tint`; `lake: true` swaps the skyline for a far shore, water and a dock (`dockY`, `sitter: {x, skin, shorts}` draws the legs of a figure sitting on the edge: place the figure with pose `sit` or `rest` at `y = dockY + 250`) |
 
 ## People
 
 A look comes from a seed (`seed`), every field can be set: `skin` (0..6 or a colour), `hair`: `short bob bun long curly
 ponytail buzz scarf waves`, `hairCol` (0..7 or a colour), `scarf`, `top`, `bottom`, `shoe`, `apron`, `build`, `height`.
-Poses: `stand phone typing call startled working walk point sit back cheer`, plus `asleep` (lying on a pillow, use with
+Poses: `stand phone typing call startled working walk point sit rest back cheer` (`back` is seen from behind, `rest` sits with both hands down), plus `asleep` (lying on a pillow, use with
 the bedroom's `sleeper: true`). A `move` walks the figure automatically. `phase` desyncs idle motion between figures.
 
 ## Screens (`insert.screen`)
@@ -137,13 +137,13 @@ without narration words are drawn as abstract bars.
 | `ai` | AI receptionist: `name, nameSize, icon, accent, answered, lines: [{ev, who: "ai" "me", text, icon, w, flag, flagEv, tag}], toLabel` | `answer`, each line's `ev`, `transfer` (put through to the owner) |
 | `chat` | `title, sub, icon, accent, draft: {ev, send, text}, msgs: [{ev, typingEv, who, text}` or `{kind: "slots", day, pick, pickIndex, taken, pickEv, tapEv, bookedEv, tapFinger}]` | as named |
 | `booking` | `title, sub, icon, accent, day, dayIndex, pick, pickIndex, slots, taken, openEv, picked, booked, finger` | `pick`, `tap`, `booked` |
-| `order` | order ahead ticket on the owner's phone: `title, items, accent, arrived, wall1, wall2` | `arrive`, `confirm` |
+| `order` | order ahead ticket on the owner's phone: `title, items, accent, arrived, wall1, wall2, kind: "cup"` | `arrive`, `confirm` |
 | `urgent` | urgent call put through: `tag, from, word, icon` | `accept` |
 | `email` | `from, subject, badge, icon, accent` | `arrive` |
-| `calendar` | `day, entry, sub, accent, added` | `add` |
+| `calendar` | `day, entry, sub, accent, added, entry2, sub2, accent2` | `add`, `add2` |
 | `lock` | lock screen notifications (morning summary): `notes: [{ev, icon, title, sub, color}], big, wall1, wall2` | each note's `ev` |
-| `website` | `title, trade, cta, heroBg, accent, chatLabel` | `chat` (chat launcher pops) |
-| `menu` | the shop's own website menu: `title, items, pickIndex, accent` | `add`, `order` |
+| `website` | `title, trade ("salon" "sandwich" "mover" "cafe"), cta, heroBg, accent, chatLabel`; `soon: "two words"` an unfinished page; `draft: true` a site builder, nearly empty | `chat` (chat launcher pops); draft: `template`, `write` |
+| `menu` | the shop's own website menu: `title, items, pickIndex, accent, kind: "cup"` | `add`, `order` |
 | `profile` | a plain "Google profile" style card: `title, heroBg, accent` | |
 
 Icons (`icon`): `phone check pin search voicemail mail cal scissors wrench sandwich moon sun chat bag up bolt globe`.

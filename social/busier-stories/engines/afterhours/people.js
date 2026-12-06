@@ -43,6 +43,7 @@ const POSES = {
   walk: { b: [[-6, 82], [-4, 170]], f: [[8, 82], [10, 170]], head: 0, lean: 0.03, legs: 'walk' },
   point: { b: [[-6, 80], [-4, 170]], f: [[70, 34], [140, 6]], head: -0.05, lean: 0, legs: 'stand' },
   sit: { b: [[6, 84], [52, 92]], f: [[30, 80], [-10, 90]], head: 0.22, lean: 0.03, legs: 'none', phone: 'f', two: true },
+  rest: { b: [[-44, 70], [-84, 168]], f: [[44, 70], [84, 168]], head: -0.1, lean: -0.05, legs: 'none' },
   back: { b: [[-6, 80], [-4, 170]], f: [[8, 80], [10, 170]], head: 0, lean: 0, legs: 'stand', back: true },
   cheer: { b: [[-40, 50], [-30, -40]], f: [[60, 10], [70, -90]], head: -0.12, lean: -0.02, legs: 'stand' },
 };

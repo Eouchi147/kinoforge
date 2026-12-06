@@ -397,7 +397,7 @@ function order(S, o, k) {
   line(44, 128, SW - 44, 128, UI.line, 2);
   for (let i = 0; i < (o.items || 2); i++) {
     const iy = 158 + i * 92;
-    fillRR(44, iy, 70, 70, 18, '#fbf1e2'); icon('sandwich', 79, iy + 36, 40, '#d9a54f');
+    fillRR(44, iy, 70, 70, 18, '#fbf1e2'); if (o.kind === 'cup') cupIcon(79, iy + 40, 0.5, acc); else icon('sandwich', 79, iy + 36, 40, '#d9a54f');
     bars(134, iy + 16, [180, 120], 12, 14, '#dcd8ce');
   }
   const done = cfT >= 0.18;
@@ -465,7 +465,7 @@ function calendar(S, o, k) {
   for (let i = 0; i < 8; i++) { const y = 310 + i * 76; line(80, y, SW - 24, y, UI.line, 2, 'butt'); bars(26, y - 6, [36], 10, 0, '#dcd8ce'); }
   // other entries (abstract)
   fillRR(96, 314, SW - 140, 64, 14, '#e8eef8'); bars(116, 340, [150], 12, 0, '#b9c6dc');
-  fillRR(96, 698, SW - 140, 64, 14, '#e8f2ea'); bars(116, 724, [120], 12, 0, '#b4cdb9');
+  if (!o.entry2) { fillRR(96, 698, SW - 140, 64, 14, '#e8f2ea'); bars(116, 724, [120], 12, 0, '#b4cdb9'); }
   if (adT >= 0) {
     const pk = pop(adT);
     c.save(); c.translate(96 + (SW - 140) / 2, 470 + 70); c.scale(lerp(0.85, 1, pk), lerp(0.85, 1, pk)); c.globalAlpha = clamp(adT / 0.2);
@@ -473,6 +473,17 @@ function calendar(S, o, k) {
     fillRR(-(SW - 140) / 2, -70, 10, 140, 5, shade(acc, -0.3));
     text(o.entry || 'Booked', -(SW - 140) / 2 + 30, -14, { size: 34, weight: 700, color: '#ffffff' });
     if (o.sub) text(o.sub, -(SW - 140) / 2 + 30, 30, { size: 26, weight: 600, color: rgba('#ffffff', 0.85) });
+    c.restore();
+  }
+  // a second entry lower in the day (`entry2`, `sub2`, event `add2`)
+  const ad2 = o.entry2 ? (o.added2 ? 9 : S.since('add2')) : -1;
+  if (ad2 >= 0) {
+    const pk = pop(ad2);
+    c.save(); c.translate(96 + (SW - 140) / 2, 778 + 70); c.scale(lerp(0.85, 1, pk), lerp(0.85, 1, pk)); c.globalAlpha = clamp(ad2 / 0.2);
+    fillRR(-(SW - 140) / 2, -70, SW - 140, 140, 18, o.accent2 || shade(acc, -0.25));
+    fillRR(-(SW - 140) / 2, -70, 10, 140, 5, shade(acc, -0.5));
+    text(o.entry2, -(SW - 140) / 2 + 30, -14, { size: 34, weight: 700, color: '#ffffff' });
+    if (o.sub2) text(o.sub2, -(SW - 140) / 2 + 30, 30, { size: 26, weight: 600, color: rgba('#ffffff', 0.85) });
     c.restore();
   }
 }
@@ -506,6 +517,25 @@ function website(S, o, k) {
   c.fillStyle = '#fffaf4'; c.fillRect(0, 0, SW, SH); statusBar(false);
   // address bar
   fillRR(24, 76, SW - 48, 56, 28, '#efebe3'); icon('globe', 56, 104, 26, UI.sub); bars(84, 98, [150], 12, 0, '#cfc9bd');
+  if (o.soon) {
+    // an unfinished site: two words and nothing else
+    c.fillStyle = '#f4f1ea'; c.fillRect(0, 150, SW, SH - 150);
+    text(o.soon, SW / 2, SH * 0.46, { size: 60, weight: 700, color: UI.ink, fam: FONT.display, align: 'center' });
+    bars(SW / 2 - 60, SH * 0.5, [120], 10, 0, '#d8d2c6');
+    return;
+  }
+  if (o.draft) {
+    // a site builder, nearly empty: events template (a hero block drops in), write (one line is typed)
+    const tpT = S.since('template'), wrT = S.since('write');
+    c.strokeStyle = '#cfc9bd'; c.lineWidth = 4; c.setLineDash([16, 12]); rr(24, 152, SW - 48, 300, 26); c.stroke();
+    for (let i = 0; i < 2; i++) { rr(24 + i * (SW / 2 - 12), 640, SW / 2 - 36, 180, 20); c.stroke(); }
+    c.setLineDash([]);
+    if (tpT >= 0) { const a2 = pop(tpT); c.save(); c.globalAlpha = clamp(tpT / 0.2); c.translate(SW / 2, 302); c.scale(lerp(0.9, 1, a2), lerp(0.9, 1, a2)); fillRR(-(SW - 48) / 2, -150, SW - 48, 300, 26, o.heroBg || '#d9e4ee'); circle(110, -60, 34, rgba('#ffffff', 0.8)); poly([-(SW - 48) / 2, 150, -60, -20, 40, 80, 110, 20, (SW - 48) / 2, 150], rgba('#ffffff', 0.5)); c.restore(); }
+    const k2 = wrT >= 0 ? clamp(wrT / 0.9) : 0;
+    if (k2 > 0) fillRR(34, 506, 330 * k2, 22, 8, '#3a3f4a');
+    if (Math.sin(t * 7) > 0 || (k2 > 0 && k2 < 1)) fillRR(38 + 330 * k2, 498, 5, 38, 2, acc);
+    return;
+  }
   // hero illustration
   c.save(); rr(24, 152, SW - 48, 300, 26); c.clip();
   c.fillStyle = o.heroBg || '#f3c9c2'; c.fillRect(24, 152, SW - 48, 300);
@@ -513,6 +543,12 @@ function website(S, o, k) {
     circle(SW * 0.62, 260, 80, '#fff1e4'); circle(SW * 0.62, 260, 64, '#bcd3df');
     fillRR(SW * 0.62 - 60, 330, 120, 80, 30, acc); fillRR(SW * 0.62 - 70, 300, 140, 40, 20, shade(acc, 0.15));
     plant(SW * 0.2, 430, 0.7);
+  } else if (o.trade === 'mover') {
+    fillRR(SW * 0.36, 250, 230, 130, 18, '#fbf6ec'); poly([SW * 0.36 + 230, 290, SW * 0.36 + 290, 290, SW * 0.36 + 320, 340, SW * 0.36 + 320, 380, SW * 0.36 + 230, 380], '#fbf6ec'); c.fillStyle = acc; c.fillRect(SW * 0.36, 330, 320, 18);
+    for (const wx of [SW * 0.36 + 60, SW * 0.36 + 250]) circle(wx, 386, 26, '#22314f');
+    fillRR(50, 320, 86, 70, 4, '#c99a62'); fillRR(64, 262, 66, 58, 4, '#d8ad76');
+  } else if (o.trade === 'cafe') {
+    for (let i = 0; i < 2; i++) { const x = SW * 0.3 + i * 150, cw = 84 + i * 14; fillRR(x - cw / 2, 400 - cw, cw, cw, 14, '#fbf6ec'); c.strokeStyle = '#fbf6ec'; c.lineWidth = 10; c.beginPath(); c.arc(x + cw / 2 + 4, 400 - cw / 2, cw * 0.22, -1.3, 1.3); c.stroke(); c.fillStyle = '#7a4e34'; ellipse(x, 400 - cw + 10, cw / 2 - 10, 7); c.fill(); }
   } else if (o.trade === 'sandwich') {
     for (let i = 0; i < 3; i++) { const x = 90 + i * 130; c.fillStyle = '#e6b866'; ellipse(x, 300, 56, 26); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(x, 312, 58, 8); c.fill(); c.fillStyle = '#d9624a'; ellipse(x, 322, 54, 7); c.fill(); c.fillStyle = '#d9a54f'; ellipse(x, 336, 56, 14); c.fill(); }
   }
@@ -546,6 +582,13 @@ function plant(x, y, s) {
   poly([-36, -6, 36, -6, 28, 50, -28, 50], '#f0e6da'); c.restore();
 }
 
+// a paper cup with a sleeve and a lid (the cafe's menu and order ticket)
+function cupIcon(x, y, k, col) {
+  c.save(); c.translate(x, y); c.scale(k, k);
+  poly([-30, -44, 30, -44, 23, 40, -23, 40], '#ffffff'); c.strokeStyle = '#e2d9c8'; c.lineWidth = 3; c.stroke();
+  poly([-28, -20, 28, -20, 25, 16, -25, 16], col); fillRR(-34, -56, 68, 14, 6, '#e9dfcc'); fillRR(-24, -64, 48, 10, 5, '#e9dfcc');
+  c.restore();
+}
 // menu: the shop's own website with its menu; o.title, o.items; events add, order (placed)
 function menu(S, o, k) {
   const t = S.t, adT = S.since('add'), orT = S.since('order');
@@ -560,7 +603,9 @@ function menu(S, o, k) {
     const y = 300 + i * 170;
     fillRR(24, y, SW - 48, 150, 24, '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(24, y, SW - 48, 150, 24); c.stroke();
     fillRR(40, y + 16, 118, 118, 20, '#fbf1e2');
-    c.fillStyle = '#e6b866'; ellipse(99, y + 66, 44, 20); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(99, y + 76, 46, 6); c.fill(); c.fillStyle = ['#d9624a', '#f2d36b', '#c9805a'][i % 3]; ellipse(99, y + 84, 42, 6); c.fill(); c.fillStyle = '#d9a54f'; ellipse(99, y + 96, 44, 11); c.fill();
+    if (o.kind === 'cup') cupIcon(99, y + 84, 0.7 + i * 0.12, acc); else {
+      c.fillStyle = '#e6b866'; ellipse(99, y + 66, 44, 20); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(99, y + 76, 46, 6); c.fill(); c.fillStyle = ['#d9624a', '#f2d36b', '#c9805a'][i % 3]; ellipse(99, y + 84, 42, 6); c.fill(); c.fillStyle = '#d9a54f'; ellipse(99, y + 96, 44, 11); c.fill();
+    }
     bars(178, y + 40, [150, 110], 12, 16, '#dcd8ce');
     const added = i === (o.pickIndex ?? 0) && adT >= 0;
     const pk = added ? 1 + 0.15 * wob(adT, 18, 6) : 1;

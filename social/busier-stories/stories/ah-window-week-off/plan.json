@@ -1,0 +1,1545 @@
+{
+ "episode": "ah-window-week-off",
+ "accent": "#6c63e6",
+ "handheld": 0.8,
+ "cast": {
+  "dev": {
+   "seed": 88,
+   "hair": "short",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#f2d36b",
+   "bottom": "#2f5f8a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "August",
+   "icon": "sun"
+  },
+  {
+   "at": "b1:He",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "set": {
+      "lake": true,
+      "tod": "day",
+      "horizon": 1060,
+      "dockY": 1420,
+      "sunX": 800,
+      "sunY": 330,
+      "moonX": 800,
+      "moonY": 330,
+      "seed": 9,
+      "sitter": {
+       "x": 560,
+       "skin": "#9a6342",
+       "shorts": "#2f5f8a"
+      }
+     },
+     "people": [
+      {
+       "who": "dev",
+       "x": 560,
+       "y": 1670,
+       "z": 1.02,
+       "pose": "rest"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       0,
+       30,
+       1.06
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "set": {
+      "lake": true,
+      "tod": "day",
+      "horizon": 1060,
+      "dockY": 1420,
+      "sunX": 800,
+      "sunY": 330,
+      "moonX": 800,
+      "moonY": 330,
+      "seed": 9,
+      "sitter": {
+       "x": 560,
+       "skin": "#9a6342",
+       "shorts": "#2f5f8a"
+      }
+     },
+     "people": [
+      {
+       "who": "dev",
+       "x": 560,
+       "y": 1670,
+       "z": 1.02,
+       "pose": "rest"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       30,
+       1.06
+      ],
+      "to": [
+       10,
+       250,
+       1.5
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "He",
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dur": 0.55,
+      "dir": 1,
+      "wiperColor": "#bfe2f2"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": false,
+        "answered": false,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.12
+      ],
+      "to": [
+       10,
+       80,
+       1.2
+      ],
+      "moves": [
+       {
+        "at": "phone",
+        "to": [
+         -60,
+         150,
+         1.7
+        ],
+        "dur": 0.9
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "phone",
+       "do": "w:ring"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": true,
+        "answered": false,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       150,
+       1.7
+      ],
+      "to": [
+       -50,
+       140,
+       1.6
+      ]
+     },
+     "dim": 0.3,
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.86,
+      "tilt": -0.02,
+      "scrim": 0.45,
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "v1",
+        "icon": "voicemail",
+        "title": "Voicemail",
+        "color": "#e0483d"
+       },
+       {
+        "ev": "v2",
+        "icon": "voicemail",
+        "title": "Voicemail",
+        "color": "#e0483d"
+       },
+       {
+        "ev": "v3",
+        "icon": "voicemail",
+        "title": "missed calls",
+        "sub": "a week away",
+        "color": "#e0483d"
+       }
+      ],
+      "wall1": "#3a2a50",
+      "wall2": "#c06a6a"
+     },
+     "events": [
+      {
+       "at": "summer",
+       "do": "v1"
+      },
+      {
+       "at": "week",
+       "do": "v2"
+      },
+      {
+       "at": "missed",
+       "do": "v3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": true,
+        "answered": false,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       150,
+       1.7
+      ],
+      "to": [
+       -66,
+       156,
+       1.8
+      ]
+     },
+     "events": [
+      {
+       "at": "answered",
+       "do": "w:answer"
+      }
+     ]
+    },
+    {
+     "at": "in",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": false,
+        "answered": true,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -66,
+       156,
+       1.8
+      ],
+      "to": [
+       -60,
+       150,
+       1.74
+      ]
+     },
+     "dim": 0.25,
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.86,
+      "tilt": -0.02,
+      "scrim": 0.45,
+      "screen": "ai",
+      "name": "Windows",
+      "accent": "#6c63e6",
+      "icon": "phone"
+     },
+     "events": [
+      {
+       "at": "in",
+       "do": "answer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": false,
+        "answered": true,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       150,
+       1.74
+      ],
+      "to": [
+       -56,
+       146,
+       1.7
+      ]
+     },
+     "dim": 0.25,
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.86,
+      "tilt": -0.02,
+      "scrim": 0.45,
+      "answered": true,
+      "lines": [
+       {
+        "ev": "c1",
+        "who": "me",
+        "text": "A cafe"
+       },
+       {
+        "ev": "c2",
+        "who": "me",
+        "text": "front windows done"
+       },
+       {
+        "ev": "c3",
+        "who": "ai",
+        "icon": "cal"
+       }
+      ],
+      "screen": "ai",
+      "name": "Windows",
+      "accent": "#6c63e6",
+      "icon": "phone"
+     },
+     "events": [
+      {
+       "at": "cafe",
+       "do": "c1"
+      },
+      {
+       "at": "front",
+       "do": "c2"
+      },
+      {
+       "at": "done",
+       "do": "c3",
+       "after": 6
+      }
+     ]
+    },
+    {
+     "at": "An",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": false,
+        "answered": true,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -56,
+       146,
+       1.7
+      ],
+      "to": [
+       -52,
+       142,
+       1.66
+      ]
+     },
+     "dim": 0.25,
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.86,
+      "tilt": -0.02,
+      "scrim": 0.45,
+      "fresh": true,
+      "answered": true,
+      "lines": [
+       {
+        "ev": "o1",
+        "who": "me",
+        "text": "An office"
+       },
+       {
+        "ev": "o2",
+        "who": "me",
+        "text": "a monthly visit"
+       },
+       {
+        "ev": "o3",
+        "who": "ai",
+        "icon": "cal"
+       }
+      ],
+      "screen": "ai",
+      "name": "Windows",
+      "accent": "#6c63e6",
+      "icon": "phone"
+     },
+     "events": [
+      {
+       "at": "office",
+       "do": "o1"
+      },
+      {
+       "at": "monthly",
+       "do": "o2"
+      },
+      {
+       "at": "visit",
+       "do": "o3",
+       "after": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": false,
+        "answered": true,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -52,
+       142,
+       1.66
+      ],
+      "to": [
+       -48,
+       138,
+       1.62
+      ]
+     },
+     "dim": 0.25,
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.86,
+      "tilt": -0.02,
+      "scrim": 0.45,
+      "screen": "calendar",
+      "day": "Monday",
+      "entry": "A cafe",
+      "sub": "front windows",
+      "entry2": "An office",
+      "sub2": "a monthly visit",
+      "accent": "#6c63e6",
+      "accent2": "#3f8a96"
+     },
+     "events": [
+      {
+       "at": "Both",
+       "do": "add",
+       "after": 5
+      },
+      {
+       "at": "booked",
+       "do": "add2"
+      }
+     ],
+     "stamp": {
+      "at": "back",
+      "text": "Booked",
+      "x": 270,
+      "y": 1250,
+      "color": "#23a26b"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.55,
+      "dir": -1,
+      "wiperColor": "#bfe2f2"
+     },
+     "set": {
+      "lake": true,
+      "tod": 0.8,
+      "horizon": 1060,
+      "dockY": 1420,
+      "sunX": 800,
+      "sunY": 330,
+      "moonX": 800,
+      "moonY": 330,
+      "seed": 9,
+      "sitter": {
+       "x": 560,
+       "skin": "#9a6342",
+       "shorts": "#2f5f8a"
+      }
+     },
+     "people": [
+      {
+       "who": "dev",
+       "x": 560,
+       "y": 1670,
+       "z": 1.02,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       240,
+       1.5
+      ],
+      "to": [
+       160,
+       250,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "dev",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "s1",
+        "icon": "check",
+        "title": "summary",
+        "sub": "A cafe",
+        "color": "#6c63e6"
+       },
+       {
+        "ev": "s2",
+        "icon": "check",
+        "title": "summary",
+        "sub": "An office",
+        "color": "#3f8a96"
+       }
+      ],
+      "wall1": "#d9d6ff",
+      "wall2": "#6c63e6"
+     },
+     "events": [
+      {
+       "at": "summary",
+       "do": "s1"
+      },
+      {
+       "at": "reaches",
+       "do": "s2",
+       "after": 8
+      }
+     ]
+    },
+    {
+     "at": "puts",
+     "place": "backdrop",
+     "set": {
+      "lake": true,
+      "tod": 0.8,
+      "horizon": 1060,
+      "dockY": 1420,
+      "sunX": 800,
+      "sunY": 330,
+      "moonX": 800,
+      "moonY": 330,
+      "seed": 9,
+      "sitter": {
+       "x": 560,
+       "skin": "#9a6342",
+       "shorts": "#2f5f8a"
+      }
+     },
+     "people": [
+      {
+       "who": "dev",
+       "x": 560,
+       "y": 1670,
+       "z": 1.02,
+       "pose": "rest"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       200,
+       1.4
+      ],
+      "to": [
+       0,
+       60,
+       1.1
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "set": {
+      "lake": true,
+      "tod": 0.8,
+      "horizon": 1060,
+      "dockY": 1420,
+      "sunX": 800,
+      "sunY": 330,
+      "moonX": 800,
+      "moonY": 330,
+      "seed": 9,
+      "sitter": null
+     },
+     "todKeys": [
+      {
+       "at": "lesson",
+       "tod": "dusk",
+       "dur": 3.0
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -330,
+       1.0
+      ],
+      "to": [
+       0,
+       -300,
+       1.04
+      ],
+      "ease": "sine"
+     },
+     "in": {
+      "type": "tilt",
+      "dur": 0.6,
+      "dir": -1
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "off",
+       "customers"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "lake": true,
+      "tod": "dusk",
+      "horizon": 1060,
+      "dockY": 1420,
+      "sunX": 800,
+      "sunY": 330,
+      "moonX": 800,
+      "moonY": 330,
+      "seed": 9,
+      "sitter": {
+       "x": 560,
+       "skin": "#9a6342",
+       "shorts": "#2f5f8a"
+      }
+     },
+     "people": [
+      {
+       "who": "dev",
+       "x": 560,
+       "y": 1670,
+       "z": 1.02,
+       "pose": "rest"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.06
+      ],
+      "to": [
+       0,
+       80,
+       1.16
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dur": 0.55,
+      "dir": 1,
+      "wiperColor": "#bfe2f2"
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": true,
+        "answered": false,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.1
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "w:answer"
+      }
+     ]
+    },
+    {
+     "at": "answers",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": false,
+        "answered": true,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Windows",
+      "accent": "#6c63e6",
+      "icon": "phone",
+      "lines": [
+       {
+        "ev": "n1",
+        "who": "ai",
+        "text": "Windows"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "answers every call in your business's name",
+      "size": 38
+     },
+     "events": [
+      {
+       "at": "every",
+       "do": "answer"
+      },
+      {
+       "at": "business's",
+       "do": "n1"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "books",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": false,
+        "answered": true,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "day": "Monday",
+      "entry": "A cafe",
+      "sub": "front windows",
+      "entry2": null,
+      "sub2": "a monthly visit",
+      "accent": "#6c63e6",
+      "accent2": "#3f8a96",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "books the work",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "work",
+       "do": "add"
+      }
+     ]
+    },
+    {
+     "at": "sends",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 41,
+      "van": {
+       "word": "Windows",
+       "x": -170,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#6c63e6"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "salon",
+        "awning": "#e978a0",
+        "facade": "#8a8a96",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "w",
+        "x": 260,
+        "w": 560,
+        "sign": "Windows",
+        "trade": "windows",
+        "awning": "#6c63e6",
+        "awning2": "#f4f1fb",
+        "facade": "#6a6a86",
+        "doorSign": "Closed",
+        "lit": 0.25,
+        "ringing": false,
+        "answered": true,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#7a7068",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "s1",
+        "icon": "check",
+        "title": "summary",
+        "sub": "A cafe",
+        "color": "#6c63e6"
+       }
+      ],
+      "wall1": "#d9d6ff",
+      "wall2": "#6c63e6",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "sends you the summary, day and night",
+      "size": 42
+     },
+     "events": [
+      {
+       "at": "summary",
+       "do": "s1"
+      }
+     ],
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.4
+      },
+      {
+       "at": "night",
+       "tod": "night",
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1060,
+      "moonX": 800,
+      "moonY": 330,
+      "seed": 9,
+      "tint": "#6c63e6",
+      "lake": true,
+      "dockY": 1560
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

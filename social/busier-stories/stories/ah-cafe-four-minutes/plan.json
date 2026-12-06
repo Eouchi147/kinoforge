@@ -1,0 +1,1575 @@
+{
+ "episode": "ah-cafe-four-minutes",
+ "accent": "#e39a2d",
+ "handheld": 3.5,
+ "cast": {
+  "tom": {
+   "seed": 21,
+   "hair": "short",
+   "skin": 2,
+   "hairCol": 1,
+   "top": "#2f4a6a",
+   "bottom": "#22283a"
+  },
+  "owner": {
+   "seed": 8,
+   "hair": "ponytail",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#f3ead6",
+   "bottom": "#3d2e29",
+   "apron": "#5b3a2e"
+  },
+  "p1": {
+   "seed": 61,
+   "hair": "bob",
+   "skin": 0,
+   "top": "#c8507a",
+   "bottom": "#2a3150"
+  },
+  "p2": {
+   "seed": 33,
+   "hair": "buzz",
+   "skin": 5,
+   "top": "#e9b44c",
+   "bottom": "#3d2e29"
+  },
+  "p3": {
+   "seed": 47,
+   "hair": "long",
+   "skin": 3,
+   "top": "#5a9a8a",
+   "bottom": "#22283a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "7:52",
+   "icon": "sun"
+  },
+  {
+   "at": "b2:The",
+   "hide": true
+  },
+  {
+   "at": "b4:beat",
+   "text": "7:52",
+   "icon": "sun"
+  },
+  {
+   "at": "b5:beat",
+   "hide": true
+  },
+  {
+   "at": "b6:7:56",
+   "text": "7:56",
+   "icon": "sun",
+   "rollFrom": "b6:beat"
+  },
+  {
+   "at": "b7:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 9,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "tom",
+       "x": 40,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.92,
+       "pose": "stand",
+       "move": {
+        "at": "It",
+        "to": [
+         250,
+         1345
+        ],
+        "dur": 3.4,
+        "ease": "out"
+       },
+       "poses": [
+        {
+         "at": "wants",
+         "pose": "back"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -230,
+       60,
+       1.28
+      ],
+      "to": [
+       -200,
+       60,
+       1.28
+      ],
+      "moves": [
+       {
+        "at": "Tom's",
+        "to": [
+         -60,
+         70,
+         1.34
+        ],
+        "dur": 2.4,
+        "ease": "sine"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 9,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "tom",
+       "x": 250,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.92,
+       "pose": "back"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       70,
+       1.34
+      ],
+      "to": [
+       -70,
+       76,
+       1.4
+      ],
+      "moves": [
+       {
+        "at": "cafe",
+        "to": [
+         -92,
+         90,
+         1.95
+        ],
+        "dur": 1.1
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "counts",
+       "do": "c:count"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 9,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "tom",
+       "x": 250,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.92,
+       "pose": "phone",
+       "move": {
+        "at": "keeps",
+        "to": [
+         1700,
+         1345
+        ],
+        "dur": 1.5,
+        "ease": "in"
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       70,
+       1.5
+      ],
+      "to": [
+       -76,
+       66,
+       1.46
+      ],
+      "moves": [
+       {
+        "at": "keeps",
+        "to": [
+         120,
+         60,
+         1.3
+        ],
+        "dur": 1.3
+       }
+      ]
+     }
+    },
+    {
+     "at": "The",
+     "place": "counter",
+     "in": {
+      "type": "push",
+      "dur": 0.45,
+      "focus": [
+       448,
+       1050
+      ]
+     },
+     "set": {
+      "variant": "cafe",
+      "tod": "dawn",
+      "accent": "#5b3a2e",
+      "accent2": "#e39a2d",
+      "wall": "#e9d2b4",
+      "tile": "#f4ece0",
+      "builds": [
+       300,
+       500
+      ],
+      "caseX": -170,
+      "phoneX": 1040,
+      "phoneY": 690
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 650,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -30,
+       -190,
+       1.25
+      ],
+      "to": [
+       -10,
+       -205,
+       1.36
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "cut"
+     },
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 9,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "p1",
+       "x": -700,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.92,
+       "pose": "stand",
+       "move": [
+        {
+         "at": "It",
+         "to": [
+          330,
+          1345
+         ],
+         "dur": 1.0,
+         "ease": "out"
+        },
+        {
+         "at": "morning",
+         "to": [
+          1800,
+          1345
+         ],
+         "dur": 1.5,
+         "ease": "in"
+        }
+       ]
+      },
+      {
+       "who": "p2",
+       "x": 1800,
+       "y": 1410,
+       "z": 1.07,
+       "scale": 0.92,
+       "pose": "stand",
+       "move": [
+        {
+         "at": "every",
+         "to": [
+          520,
+          1410
+         ],
+         "dur": 1.1,
+         "ease": "out"
+        },
+        {
+         "at": "people",
+         "to": [
+          -800,
+          1410
+         ],
+         "dur": 1.5,
+         "ease": "in"
+        }
+       ]
+      },
+      {
+       "who": "p3",
+       "x": -700,
+       "y": 1360,
+       "z": 1.04,
+       "scale": 0.92,
+       "pose": "stand",
+       "move": [
+        {
+         "at": "to",
+         "to": [
+          260,
+          1360
+         ],
+         "dur": 0.9,
+         "ease": "out"
+        },
+        {
+         "at": "never",
+         "to": [
+          1800,
+          1360
+         ],
+         "dur": 1.4,
+         "ease": "in"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       50,
+       1.08
+      ],
+      "to": [
+       30,
+       60,
+       1.16
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 9,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "tom",
+       "x": -420,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.92,
+       "pose": "stand",
+       "move": {
+        "at": "This",
+        "to": [
+         300,
+         1345
+        ],
+        "dur": 1.1,
+        "ease": "out"
+       },
+       "poses": [
+        {
+         "at": "Tom",
+         "pose": "phone"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -200,
+       60,
+       1.28
+      ],
+      "to": [
+       -110,
+       50,
+       1.4
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "orders",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 9,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "tom",
+       "x": 300,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.92,
+       "pose": "typing"
+      }
+     ],
+     "cam": {
+      "from": [
+       -110,
+       50,
+       1.4
+      ],
+      "to": [
+       -100,
+       44,
+       1.46
+      ]
+     },
+     "insert": {
+      "hand": "tom",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "menu",
+      "title": "Cafe",
+      "items": 3,
+      "pickIndex": 1,
+      "accent": "#e39a2d",
+      "kind": "cup"
+     },
+     "events": [
+      {
+       "at": "sidewalk",
+       "do": "add"
+      },
+      {
+       "at": "website",
+       "do": "order"
+      }
+     ],
+     "lead": 6
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "in": {
+      "type": "push",
+      "dur": 0.45,
+      "focus": [
+       448,
+       1050
+      ]
+     },
+     "set": {
+      "variant": "cafe",
+      "tod": "dawn",
+      "accent": "#5b3a2e",
+      "accent2": "#e39a2d",
+      "wall": "#e9d2b4",
+      "tile": "#f4ece0",
+      "builds": [
+       300,
+       500
+      ],
+      "caseX": -170,
+      "phoneX": 1040,
+      "phoneY": 690
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 650,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "starts",
+         "pose": "working"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -30,
+       -190,
+       1.3
+      ],
+      "to": [
+       -20,
+       -200,
+       1.4
+      ]
+     },
+     "insert": {
+      "hand": "owner",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "order",
+      "title": "Tom",
+      "items": 1,
+      "accent": "#e39a2d",
+      "kind": "cup",
+      "wall1": "#ffe9c4",
+      "wall2": "#f0a860"
+     },
+     "events": [
+      {
+       "at": "reaches",
+       "do": "arrive"
+      },
+      {
+       "at": "taps",
+       "do": "confirm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "cafe",
+      "tod": "dawn",
+      "accent": "#5b3a2e",
+      "accent2": "#e39a2d",
+      "wall": "#e9d2b4",
+      "tile": "#f4ece0",
+      "builds": [
+       500
+      ],
+      "caseX": -170,
+      "phoneX": 1040,
+      "phoneY": 690,
+      "ready": 250,
+      "readyName": "Tom"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 650,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "working"
+      },
+      {
+       "who": "tom",
+       "x": -420,
+       "y": 1650,
+       "z": 1.14,
+       "scale": 1.0,
+       "pose": "back",
+       "move": {
+        "at": "he",
+        "to": [
+         440,
+         1650
+        ],
+        "dur": 0.9,
+        "ease": "out"
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       -120,
+       1.2
+      ],
+      "to": [
+       -140,
+       -130,
+       1.28
+      ]
+     },
+     "events": [
+      {
+       "at": "picks",
+       "do": "cup:take"
+      }
+     ]
+    },
+    {
+     "at": "makes",
+     "place": "street",
+     "in": {
+      "type": "whip",
+      "dur": 0.3,
+      "dir": 1,
+      "wiper": "none"
+     },
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 9,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "tom",
+       "x": 560,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.92,
+       "pose": "stand",
+       "move": {
+        "at": "makes",
+        "to": [
+         1900,
+         1345
+        ],
+        "dur": 1.5,
+        "ease": "in"
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       60,
+       1.25
+      ],
+      "to": [
+       140,
+       60,
+       1.25
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1420,
+      "sunX": 760,
+      "sunY": 640,
+      "seed": 12,
+      "tint": "#e39a2d"
+     },
+     "todKeys": [
+      {
+       "at": "lesson",
+       "tod": "morning",
+       "dur": 3.0
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "line",
+       "word"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 9,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "p2",
+       "x": -700,
+       "y": 1410,
+       "z": 1.07,
+       "scale": 0.92,
+       "pose": "stand",
+       "move": [
+        {
+         "at": "How",
+         "to": [
+          1800,
+          1410
+         ],
+         "dur": 2.2,
+         "ease": "linear"
+        }
+       ]
+      },
+      {
+       "who": "p3",
+       "x": 1800,
+       "y": 1350,
+       "z": 1.03,
+       "scale": 0.92,
+       "pose": "stand",
+       "move": [
+        {
+         "at": "people",
+         "to": [
+          -800,
+          1350
+         ],
+         "dur": 2.2,
+         "ease": "linear"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.0
+      ],
+      "to": [
+       10,
+       80,
+       1.1
+      ]
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 4,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       80,
+       1.1
+      ],
+      "to": [
+       60,
+       130,
+       1.32
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "your#2",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 4,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       170,
+       280,
+       1.5
+      ],
+      "to": [
+       178,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "menu",
+      "title": "Cafe",
+      "items": 3,
+      "pickIndex": 1,
+      "accent": "#e39a2d",
+      "kind": "cup",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your menu on your own website",
+      "size": 46
+     },
+     "events": [],
+     "lead": 6
+    },
+    {
+     "at": "orders",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 4,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       170,
+       280,
+       1.5
+      ],
+      "to": [
+       178,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "menu",
+      "title": "Cafe",
+      "items": 3,
+      "pickIndex": 1,
+      "accent": "#e39a2d",
+      "kind": "cup",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "orders ahead for pickup",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "orders",
+       "do": "add",
+       "after": 5
+      },
+      {
+       "at": "pickup",
+       "do": "order"
+      }
+     ]
+    },
+    {
+     "at": "every",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "moonX": 900,
+      "seed": 72,
+      "shops": [
+       {
+        "id": "b",
+        "x": -380,
+        "w": 580,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#6a6a80",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 230,
+        "w": 640,
+        "sign": "Cafe",
+        "trade": "cafe",
+        "awning": "#e39a2d",
+        "awning2": "#fbf3e2",
+        "facade": "#7a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "queue": 4,
+        "countColor": "#ffffff",
+        "inside": "#ffd9a0",
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "f",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#5a6a70",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       170,
+       280,
+       1.5
+      ],
+      "to": [
+       178,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "order",
+      "title": "Tom",
+      "items": 1,
+      "accent": "#e39a2d",
+      "kind": "cup",
+      "wall1": "#ffe9c4",
+      "wall2": "#f0a860",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "every order sent to your phone to confirm",
+      "size": 38
+     },
+     "events": [
+      {
+       "at": "every",
+       "do": "arrive",
+       "after": 3
+      },
+      {
+       "at": "confirm",
+       "do": "confirm"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "morning",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 44,
+      "tint": "#e39a2d",
+      "sunX": 300,
+      "sunY": 560
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

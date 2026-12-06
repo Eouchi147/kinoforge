@@ -1,0 +1,1878 @@
+{
+ "episode": "ah-mover-coming-soon",
+ "accent": "#2e9a62",
+ "handheld": 1.2,
+ "cast": {
+  "victor": {
+   "seed": 5,
+   "hair": "buzz",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#2e9a62",
+   "bottom": "#2a3150",
+   "build": 1.12
+  },
+  "parent": {
+   "seed": 73,
+   "hair": "long",
+   "skin": 1,
+   "hairCol": 5,
+   "top": "#c8507a",
+   "bottom": "#3d2e29"
+  },
+  "partner": {
+   "seed": 19,
+   "hair": "short",
+   "skin": 2,
+   "hairCol": 2,
+   "top": "#e9b44c",
+   "bottom": "#22283a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Sunday",
+   "icon": "sun"
+  },
+  {
+   "at": "b1:Monday",
+   "text": "Monday",
+   "icon": "sun"
+  },
+  {
+   "at": "b2:beat",
+   "text": "Today",
+   "icon": "sun"
+  },
+  {
+   "at": "b3:beat",
+   "text": "Tonight",
+   "icon": "moon"
+  },
+  {
+   "at": "b5:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "day",
+      "wall": [
+       "#22302e",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#2e6a5a",
+      "cushion": "#f2d36b",
+      "rug": "#7a4a3a",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "people": [
+      {
+       "who": "victor",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       -60,
+       1.12
+      ],
+      "to": [
+       0,
+       -80,
+       1.2
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "started",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "day",
+      "wall": [
+       "#22302e",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#2e6a5a",
+      "cushion": "#f2d36b",
+      "rug": "#7a4a3a",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "people": [
+      {
+       "who": "victor",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       -120,
+       1.45
+      ],
+      "to": [
+       160,
+       -128,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "victor",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "website",
+      "draft": true,
+      "accent": "#2e9a62",
+      "heroBg": "#cfe6d8"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "day",
+      "wall": [
+       "#22302e",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#2e6a5a",
+      "cushion": "#f2d36b",
+      "rug": "#7a4a3a",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "people": [
+      {
+       "who": "victor",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       160,
+       -128,
+       1.5
+      ],
+      "to": [
+       172,
+       -138,
+       1.58
+      ]
+     },
+     "insert": {
+      "hand": "victor",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "website",
+      "draft": true,
+      "accent": "#2e9a62",
+      "heroBg": "#cfe6d8"
+     },
+     "events": [
+      {
+       "at": "picked",
+       "do": "template"
+      },
+      {
+       "at": "wrote",
+       "do": "write"
+      }
+     ]
+    },
+    {
+     "at": "Then",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -340,
+       1340
+      ],
+      "moonX": 880,
+      "seed": 55,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -260,
+        "w": 470,
+        "lit": 0.2,
+        "door": "#e9b44c",
+        "facade": "#8a8a7a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 470,
+        "lit": 0.2,
+        "door": "#3f8a96",
+        "facade": "#9a8a80"
+       }
+      ],
+      "van": {
+       "word": "Movers",
+       "x": 430,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62",
+       "arrive": true,
+       "fromX": -1000,
+       "leave": true,
+       "toX": 2600
+      },
+      "boxes": [
+       [
+        900,
+        1345,
+        1.0,
+        1.02
+       ],
+       [
+        900,
+        1215,
+        0.8,
+        1.02
+       ],
+       [
+        1040,
+        1345,
+        0.85,
+        1.02
+       ]
+      ]
+     },
+     "people": [
+      {
+       "who": "victor",
+       "x": 1500,
+       "y": 1350,
+       "z": 1.03,
+       "scale": 0.9,
+       "pose": "stand",
+       "move": [
+        {
+         "at": "came",
+         "to": [
+          760,
+          1350
+         ],
+         "dur": 0.8
+        }
+       ],
+       "poses": [
+        {
+         "at": "three",
+         "pose": "working"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       100,
+       1.16
+      ],
+      "to": [
+       60,
+       100,
+       1.22
+      ],
+      "shake": 2
+     },
+     "events": [
+      {
+       "at": "Then",
+       "do": "van:arrive"
+      },
+      {
+       "at": "moves",
+       "do": "van:leave",
+       "after": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.7
+     },
+     "set": {
+      "variant": "living",
+      "tod": "dusk",
+      "wall": [
+       "#22302e",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#2e6a5a",
+      "cushion": "#f2d36b",
+      "rug": "#7a4a3a",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "cam": {
+      "from": [
+       0,
+       -60,
+       1.1
+      ],
+      "to": [
+       0,
+       -70,
+       1.16
+      ],
+      "ease": "sine"
+     },
+     "dim": 0.25,
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.86,
+      "tilt": -0.02,
+      "scrim": 0.45,
+      "screen": "website",
+      "soon": "coming soon",
+      "accent": "#2e9a62"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.6
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#2a2a44",
+       "#c9b0a0",
+       "#f0e2d0"
+      ],
+      "lamp": "on",
+      "cabinet": "#d9cdb8",
+      "boxes": [
+       [
+        150,
+        1350,
+        1.2
+       ],
+       [
+        140,
+        1194,
+        0.9
+       ],
+       [
+        960,
+        1350,
+        1.0
+       ],
+       [
+        1010,
+        1220,
+        0.75
+       ],
+       [
+        820,
+        1350,
+        0.8
+       ]
+      ]
+     },
+     "people": [
+      {
+       "who": "parent",
+       "x": 470,
+       "y": 1350,
+       "pose": "phone"
+      },
+      {
+       "who": "partner",
+       "x": 720,
+       "y": 1356,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       -50,
+       1.1
+      ],
+      "to": [
+       0,
+       -70,
+       1.2
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "searches",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#2a2a44",
+       "#c9b0a0",
+       "#f0e2d0"
+      ],
+      "lamp": "on",
+      "cabinet": "#d9cdb8",
+      "boxes": [
+       [
+        150,
+        1350,
+        1.2
+       ],
+       [
+        140,
+        1194,
+        0.9
+       ],
+       [
+        960,
+        1350,
+        1.0
+       ],
+       [
+        1010,
+        1220,
+        0.75
+       ],
+       [
+        820,
+        1350,
+        0.8
+       ]
+      ]
+     },
+     "people": [
+      {
+       "who": "parent",
+       "x": 470,
+       "y": 1350,
+       "pose": "typing"
+      },
+      {
+       "who": "partner",
+       "x": 720,
+       "y": 1356,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       80,
+       -110,
+       1.4
+      ],
+      "to": [
+       90,
+       -118,
+       1.46
+      ]
+     },
+     "insert": {
+      "hand": "parent",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "search",
+      "query": "movers",
+      "results": [
+       {
+        "title": "Victor",
+        "color": "#2e9a62",
+        "icon": "pin",
+        "label": "Website"
+       },
+       {
+        "title": "next mover",
+        "color": "#8a93a6",
+        "icon": "pin",
+        "label": "Open"
+       },
+       {
+        "title": "movers",
+        "color": "#9a8f86",
+        "icon": "pin",
+        "label": "Open"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "searches",
+       "do": "type"
+      },
+      {
+       "at": "near",
+       "do": "results"
+      }
+     ],
+     "lead": 4
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#2a2a44",
+       "#c9b0a0",
+       "#f0e2d0"
+      ],
+      "lamp": "on",
+      "cabinet": "#d9cdb8",
+      "boxes": [
+       [
+        150,
+        1350,
+        1.2
+       ],
+       [
+        140,
+        1194,
+        0.9
+       ],
+       [
+        960,
+        1350,
+        1.0
+       ],
+       [
+        1010,
+        1220,
+        0.75
+       ],
+       [
+        820,
+        1350,
+        0.8
+       ]
+      ]
+     },
+     "people": [
+      {
+       "who": "parent",
+       "x": 470,
+       "y": 1350,
+       "pose": "phone"
+      },
+      {
+       "who": "partner",
+       "x": 720,
+       "y": 1356,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       90,
+       -118,
+       1.46
+      ],
+      "to": [
+       96,
+       -124,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "parent",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "search",
+      "query": "movers",
+      "results": [
+       {
+        "title": "Victor",
+        "color": "#2e9a62",
+        "icon": "pin",
+        "label": "Website"
+       },
+       {
+        "title": "next mover",
+        "color": "#8a93a6",
+        "icon": "pin",
+        "label": "Open"
+       },
+       {
+        "title": "movers",
+        "color": "#9a8f86",
+        "icon": "pin",
+        "label": "Open"
+       }
+      ],
+      "pretyped": true,
+      "results0": true,
+      "tap": 0
+     },
+     "events": [
+      {
+       "at": "find",
+       "do": "tap"
+      }
+     ]
+    },
+    {
+     "at": "They#2",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#2a2a44",
+       "#c9b0a0",
+       "#f0e2d0"
+      ],
+      "lamp": "on",
+      "cabinet": "#d9cdb8",
+      "boxes": [
+       [
+        150,
+        1350,
+        1.2
+       ],
+       [
+        140,
+        1194,
+        0.9
+       ],
+       [
+        960,
+        1350,
+        1.0
+       ],
+       [
+        1010,
+        1220,
+        0.75
+       ],
+       [
+        820,
+        1350,
+        0.8
+       ]
+      ]
+     },
+     "people": [
+      {
+       "who": "parent",
+       "x": 470,
+       "y": 1350,
+       "pose": "phone"
+      },
+      {
+       "who": "partner",
+       "x": 720,
+       "y": 1356,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       96,
+       -124,
+       1.5
+      ],
+      "to": [
+       104,
+       -130,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "parent",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "website",
+      "soon": "coming soon",
+      "accent": "#2e9a62"
+     },
+     "lead": 8
+    },
+    {
+     "at": "They#3",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#2a2a44",
+       "#c9b0a0",
+       "#f0e2d0"
+      ],
+      "lamp": "on",
+      "cabinet": "#d9cdb8",
+      "boxes": [
+       [
+        150,
+        1350,
+        1.2
+       ],
+       [
+        140,
+        1194,
+        0.9
+       ],
+       [
+        960,
+        1350,
+        1.0
+       ],
+       [
+        1010,
+        1220,
+        0.75
+       ],
+       [
+        820,
+        1350,
+        0.8
+       ]
+      ]
+     },
+     "people": [
+      {
+       "who": "parent",
+       "x": 470,
+       "y": 1350,
+       "pose": "phone"
+      },
+      {
+       "who": "partner",
+       "x": 720,
+       "y": 1356,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       104,
+       -130,
+       1.56
+      ],
+      "to": [
+       108,
+       -134,
+       1.6
+      ]
+     },
+     "insert": {
+      "hand": "parent",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "search",
+      "query": "movers",
+      "results": [
+       {
+        "title": "Victor",
+        "color": "#2e9a62",
+        "icon": "pin",
+        "label": "Website"
+       },
+       {
+        "title": "next mover",
+        "color": "#8a93a6",
+        "icon": "pin",
+        "label": "Open"
+       },
+       {
+        "title": "movers",
+        "color": "#9a8f86",
+        "icon": "pin",
+        "label": "Open"
+       }
+      ],
+      "pretyped": true,
+      "results0": true,
+      "tap": 1
+     },
+     "events": [
+      {
+       "at": "call",
+       "do": "tap"
+      }
+     ]
+    },
+    {
+     "at": "next",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#2a2a44",
+       "#c9b0a0",
+       "#f0e2d0"
+      ],
+      "lamp": "on",
+      "cabinet": "#d9cdb8",
+      "boxes": [
+       [
+        150,
+        1350,
+        1.2
+       ],
+       [
+        140,
+        1194,
+        0.9
+       ],
+       [
+        960,
+        1350,
+        1.0
+       ],
+       [
+        1010,
+        1220,
+        0.75
+       ],
+       [
+        820,
+        1350,
+        0.8
+       ]
+      ]
+     },
+     "people": [
+      {
+       "who": "parent",
+       "x": 470,
+       "y": 1350,
+       "pose": "call"
+      },
+      {
+       "who": "partner",
+       "x": 720,
+       "y": 1356,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       108,
+       -134,
+       1.6
+      ],
+      "to": [
+       114,
+       -140,
+       1.66
+      ]
+     },
+     "insert": {
+      "hand": "parent",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "call",
+      "name": "next mover",
+      "icon": "phone",
+      "color": "#8a93a6"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.6,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#2a2a44"
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -340,
+       1340
+      ],
+      "moonX": 880,
+      "seed": 55,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -260,
+        "w": 470,
+        "lit": 0.2,
+        "door": "#e9b44c",
+        "facade": "#8a8a7a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#d9624a",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 470,
+        "lit": 0.2,
+        "door": "#3f8a96",
+        "facade": "#9a8a80"
+       }
+      ],
+      "van": {
+       "word": "Movers",
+       "x": 430,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "boxes": [
+       [
+        900,
+        1345,
+        1.0,
+        1.02
+       ],
+       [
+        900,
+        1215,
+        0.8,
+        1.02
+       ],
+       [
+        1040,
+        1345,
+        0.85,
+        1.02
+       ]
+      ]
+     },
+     "people": [
+      {
+       "who": "victor",
+       "x": 760,
+       "y": 1350,
+       "z": 1.03,
+       "scale": 0.9,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       110,
+       1.2
+      ],
+      "to": [
+       60,
+       100,
+       1.26
+      ],
+      "moves": [
+       {
+        "at": "carrying",
+        "to": [
+         10,
+         -190,
+         1.55
+        ],
+        "dur": 1.8,
+        "ease": "sine"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -340,
+       1340
+      ],
+      "moonX": 880,
+      "seed": 55,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -260,
+        "w": 470,
+        "lit": 0.2,
+        "door": "#e9b44c",
+        "facade": "#8a8a7a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#d9624a",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 470,
+        "lit": 0.2,
+        "door": "#3f8a96",
+        "facade": "#9a8a80"
+       }
+      ],
+      "van": {
+       "word": "Movers",
+       "x": 430,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "boxes": [
+       [
+        900,
+        1345,
+        1.0,
+        1.02
+       ],
+       [
+        900,
+        1215,
+        0.8,
+        1.02
+       ],
+       [
+        1040,
+        1345,
+        0.85,
+        1.02
+       ]
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       -40,
+       1.1
+      ],
+      "to": [
+       10,
+       -50,
+       1.14
+      ]
+     },
+     "dim": 0.35,
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.86,
+      "tilt": -0.02,
+      "scrim": 0.45,
+      "screen": "website",
+      "soon": "coming soon",
+      "accent": "#2e9a62"
+     }
+    },
+    {
+     "at": "He#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -340,
+       1340
+      ],
+      "moonX": 880,
+      "seed": 55,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -260,
+        "w": 470,
+        "lit": 0.2,
+        "door": "#e9b44c",
+        "facade": "#8a8a7a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#d9624a",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 470,
+        "lit": 0.2,
+        "door": "#3f8a96",
+        "facade": "#9a8a80"
+       }
+      ],
+      "van": {
+       "word": "Movers",
+       "x": 430,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "boxes": [
+       [
+        900,
+        1345,
+        1.0,
+        1.02
+       ],
+       [
+        900,
+        1215,
+        0.8,
+        1.02
+       ],
+       [
+        1040,
+        1345,
+        0.85,
+        1.02
+       ]
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       -50,
+       1.14
+      ],
+      "to": [
+       10,
+       -60,
+       1.2
+      ]
+     },
+     "dim": 0.35,
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.86,
+      "tilt": -0.02,
+      "scrim": 0.45,
+      "slide": true,
+      "screen": "website",
+      "title": "Movers",
+      "trade": "mover",
+      "cta": "Book",
+      "accent": "#2e9a62",
+      "heroBg": "#cfe6d8"
+     },
+     "lead": 4
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1420,
+      "moonX": 780,
+      "moonY": 420,
+      "seed": 28,
+      "tint": "#2e9a62"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "nobody",
+       "soon"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 19,
+      "van": {
+       "word": "Movers",
+       "x": -160,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "shops": [
+       {
+        "id": "g",
+        "x": -330,
+        "w": 560,
+        "trade": "groomer",
+        "awning": "#7262d4",
+        "facade": "#5a5a70",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "m",
+        "x": 260,
+        "w": 560,
+        "sign": "Movers",
+        "trade": "mover",
+        "awning": "#2e9a62",
+        "awning2": "#f4f1ea",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#5f6a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.0
+      ],
+      "to": [
+       -40,
+       100,
+       1.16
+      ]
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 19,
+      "van": {
+       "word": "Movers",
+       "x": -160,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "shops": [
+       {
+        "id": "g",
+        "x": -330,
+        "w": 560,
+        "trade": "groomer",
+        "awning": "#7262d4",
+        "facade": "#5a5a70",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "m",
+        "x": 260,
+        "w": 560,
+        "sign": "Movers",
+        "trade": "mover",
+        "awning": "#2e9a62",
+        "awning2": "#f4f1ea",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#5f6a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -40,
+       100,
+       1.16
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "m:lit"
+      }
+     ]
+    },
+    {
+     "at": "a#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 19,
+      "van": {
+       "word": "Movers",
+       "x": -160,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "shops": [
+       {
+        "id": "g",
+        "x": -330,
+        "w": 560,
+        "trade": "groomer",
+        "awning": "#7262d4",
+        "facade": "#5a5a70",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "m",
+        "x": 260,
+        "w": 560,
+        "sign": "Movers",
+        "trade": "mover",
+        "awning": "#2e9a62",
+        "awning2": "#f4f1ea",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#5f6a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Movers",
+      "trade": "mover",
+      "cta": "Book",
+      "accent": "#2e9a62",
+      "heroBg": "#cfe6d8",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a website built for you",
+      "size": 50
+     },
+     "events": []
+    },
+    {
+     "at": "with",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 19,
+      "van": {
+       "word": "Movers",
+       "x": -160,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "shops": [
+       {
+        "id": "g",
+        "x": -330,
+        "w": 560,
+        "trade": "groomer",
+        "awning": "#7262d4",
+        "facade": "#5a5a70",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "m",
+        "x": 260,
+        "w": 560,
+        "sign": "Movers",
+        "trade": "mover",
+        "awning": "#2e9a62",
+        "awning2": "#f4f1ea",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#5f6a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Movers",
+      "trade": "mover",
+      "cta": "Book",
+      "accent": "#2e9a62",
+      "heroBg": "#cfe6d8",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your services, your photos, your words",
+      "size": 42
+     },
+     "events": []
+    },
+    {
+     "at": "your#5",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 19,
+      "van": {
+       "word": "Movers",
+       "x": -160,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "shops": [
+       {
+        "id": "g",
+        "x": -330,
+        "w": 560,
+        "trade": "groomer",
+        "awning": "#7262d4",
+        "facade": "#5a5a70",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "m",
+        "x": 260,
+        "w": 560,
+        "sign": "Movers",
+        "trade": "mover",
+        "awning": "#2e9a62",
+        "awning2": "#f4f1ea",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#5f6a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "profile",
+      "title": "Movers",
+      "heroBg": "#cfe6d8",
+      "accent": "#2e9a62",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your Google profile completed",
+      "size": 44
+     },
+     "events": [],
+     "lead": 4
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 19,
+      "van": {
+       "word": "Movers",
+       "x": -160,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2e9a62"
+      },
+      "shops": [
+       {
+        "id": "g",
+        "x": -330,
+        "w": 560,
+        "trade": "groomer",
+        "awning": "#7262d4",
+        "facade": "#5a5a70",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "m",
+        "x": 260,
+        "w": 560,
+        "sign": "Movers",
+        "trade": "mover",
+        "awning": "#2e9a62",
+        "awning2": "#f4f1ea",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#5f6a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "r1",
+        "icon": "mail",
+        "title": "request",
+        "sub": "saved",
+        "color": "#2e9a62"
+       },
+       {
+        "ev": "r2",
+        "icon": "up",
+        "title": "request",
+        "sub": "sent to you",
+        "color": "#2f7df6"
+       }
+      ],
+      "wall1": "#d6f0e0",
+      "wall2": "#2e9a62",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "every request saved and sent to you",
+      "size": 40
+     },
+     "events": [
+      {
+       "at": "saved",
+       "do": "r1"
+      },
+      {
+       "at": "sent",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 63,
+      "tint": "#2e9a62"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -76,7 +76,7 @@ export function compile(plan, tl) {
         const poses = [{ t: -1e9, pose: p.pose || 'stand' }];
         for (const ps of p.poses || []) poses.push({ t: R(ps.at, bi, ctx) - lead(ps), pose: ps.pose, eyes: ps.eyes, mouth: ps.mouth });
         for (const ps of poses) if (!POSE_NAMES.includes(ps.pose) && ps.pose !== 'asleep') throw new Error(`unknown pose: "${ps.pose}" ${ctx}`);
-        const move = p.move ? Object.assign({}, p.move, { t: R(p.move.at, bi, ctx) - lead(p.move) }) : null;
+        const move = p.move ? [].concat(p.move).map((m) => Object.assign({}, m, { t: R(m.at, bi, ctx) - lead(m) })) : null;
         const react = p.react ? R(p.react, bi, ctx) : null;
         return Object.assign({}, p, { look: cast[p.who], poses, move, reactT: react });
       });
@@ -174,12 +174,17 @@ function drawWorld(sh, t, extra) {
     let cur = p.poses[0];
     for (const ps of p.poses) if (ps.t <= t) cur = ps;
     let x = p.x ?? 400, y = p.y ?? 1330;
-    if (p.move) { const k = (E[p.move.ease || 'inOut'] || E.inOut)(clamp((t - p.move.t) / (p.move.dur || 1))); x = lerp(x, p.move.to[0], k); y = lerp(y, p.move.to[1] ?? y, k); }
-    const walking = p.move && t > p.move.t && t < p.move.t + (p.move.dur || 1);
+    // one move or a list of moves in order; a walk to the left turns the figure
+    let walking = false, flip = p.flip || 1;
+    for (const m of p.move || []) {
+      const k = (E[m.ease || 'inOut'] || E.inOut)(clamp((t - m.t) / (m.dur || 1)));
+      if (t > m.t && t < m.t + (m.dur || 1)) { walking = true; if (m.to[0] < x) flip = -1; else flip = 1; }
+      x = lerp(x, m.to[0], k); y = lerp(y, m.to[1] ?? y, k);
+    }
     layers.push({
       z: p.z ?? 1, o: layers.length, fn: () => {
         if (cur.pose === 'asleep') sleeper(p.look, { x, y, scale: p.scale || 1, t });
-        else figure(p.look, { x, y, scale: p.scale || 1, flip: p.flip || 1, pose: walking ? 'walk' : cur.pose, t, phase: p.phase || 0, eyes: cur.eyes || p.eyes, mouth: cur.mouth || p.mouth, react: p.reactT != null ? t - p.reactT : -1, glow: p.glow });
+        else figure(p.look, { x, y, scale: p.scale || 1, flip, pose: walking ? 'walk' : cur.pose, t, phase: p.phase || 0, eyes: cur.eyes || p.eyes, mouth: cur.mouth || p.mouth, react: p.reactT != null ? t - p.reactT : -1, glow: p.glow });
       },
     });
   }
