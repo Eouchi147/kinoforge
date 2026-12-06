@@ -1,0 +1,62 @@
+{
+ "id": "ah-lunch-rush",
+ "title": "The lunch rush",
+ "hook": "The line is out the door, and the phone will not stop ringing.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is {12:10.|twelve ten.} The line at Leo's sandwich shop is out the door, and the phone will not stop ringing.",
+   "v": {
+    "show": "busy sandwich counter at noon, line out the door, phone ringing, clock 12:10, tag Example"
+   }
+  },
+  {
+   "say": "Nobody can pick up. Every hand is making sandwiches.",
+   "v": {
+    "show": "hands making sandwiches, phone ringing unanswered"
+   }
+  },
+  {
+   "say": "So one caller hangs up, and orders somewhere else.",
+   "v": {
+    "show": "caller hangs up, walks to another shop"
+   }
+  },
+  {
+   "say": "Now play it again. // Same rush. Same phone.",
+   "v": {
+    "show": "rewind effect back to 12:10"
+   }
+  },
+  {
+   "say": "This time, an AI receptionist answers in the shop's name. It gives today's hours, and says where to order ahead.",
+   "v": {
+    "show": "phone answered by AI receptionist, bubbles: hours, order ahead on the website"
+   }
+  },
+  {
+   "say": "The caller orders on the shop's website, for pickup. The order lands on Leo's phone. He taps confirm, between two sandwiches.",
+   "v": {
+    "show": "menu page on the caller's phone, order placed, order arriving on Leo's phone, he taps Confirm"
+   }
+  },
+  {
+   "say": "The lesson: your busiest hour is when calls go unanswered. // Unless something else answers.",
+   "v": {
+    "show": "clock at noon, ringing phone answered"
+   }
+  },
+  {
+   "say": "Who answers during your rush? For a restaurant, Busier is one system: your menu on your own website, orders ahead for pickup, and an AI receptionist that answers every call, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: menu on the website, a pickup order on the owner's phone, AI receptionist answering, then the Busier lockup"
+   }
+  }
+ ]
+}

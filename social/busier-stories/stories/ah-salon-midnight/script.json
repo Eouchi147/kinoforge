@@ -1,0 +1,62 @@
+{
+ "id": "ah-salon-midnight",
+ "title": "Booked at midnight",
+ "hook": "At 11:52 at night, she needs a haircut by Saturday.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "At {11:52|eleven fifty two} at night, Priya decides she needs a haircut before Saturday's wedding.",
+   "v": {
+    "show": "bedroom at night, phone glow, clock 11:52, tag Example"
+   }
+  },
+  {
+   "say": "The salon closed five hours ago. She opens its website anyway.",
+   "v": {
+    "show": "salon front dark, sign Closed; the salon's website on her phone"
+   }
+  },
+  {
+   "say": "A chat pops up. She types: do you have anything Friday?",
+   "v": {
+    "show": "website chat opens, her message appears"
+   }
+  },
+  {
+   "say": "The chat answers in seconds, from the salon's own information. // Friday at four is open.",
+   "v": {
+    "show": "AI chat reply, open times shown, Friday 4:00 highlighted"
+   }
+  },
+  {
+   "say": "She taps the time. // Booked. // A confirmation lands in her inbox.",
+   "v": {
+    "show": "tap on the slot, Booked, confirmation email arriving"
+   }
+  },
+  {
+   "say": "The owner is asleep. In the morning, the booking is on her phone, and in her calendar.",
+   "v": {
+    "show": "owner asleep, sunrise, her phone shows the new booking, calendar entry"
+   }
+  },
+  {
+   "say": "The lesson: customers decide at midnight. If they can book at midnight, they book you.",
+   "v": {
+    "show": "moon and calendar, the booked slot glowing"
+   }
+  },
+  {
+   "say": "Can your customers book you while you sleep? For a salon or a barber shop, Busier is one system: online booking with your real open times, a chat that answers day and night, and every booking sent straight to your phone. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: booking page with open times, chat answering, booking arriving on the owner's phone, then the Busier lockup"
+   }
+  }
+ ]
+}

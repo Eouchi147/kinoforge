@@ -1,0 +1,68 @@
+{
+ "id": "ah-plumber-leak",
+ "title": "The 9:47 leak",
+ "hook": "A pipe bursts at 9:47 at night. Who gets the job?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is {9:47|nine forty seven} on a Tuesday night, and a pipe has just burst under Maria's kitchen sink.",
+   "v": {
+    "show": "night kitchen, water spraying from under the sink, clock 9:47, tag Example"
+   }
+  },
+  {
+   "say": "She grabs her phone and searches for a plumber near her.",
+   "v": {
+    "show": "her phone: a search, two plumber results, both generic names"
+   }
+  },
+  {
+   "say": "She calls the first one. // It rings. And rings. // Voicemail.",
+   "v": {
+    "show": "call screen ringing, a dark closed shop, voicemail icon"
+   }
+  },
+  {
+   "say": "She does not leave a message. She calls the next one.",
+   "v": {
+    "show": "she hangs up, taps the second result"
+   }
+  },
+  {
+   "say": "This time, someone answers on the second ring. // It is that plumber's AI receptionist.",
+   "v": {
+    "show": "second shop also dark, but its phone lights up: AI receptionist answers in the business's name"
+   }
+  },
+  {
+   "say": "It asks what is wrong, hears the word burst, and puts the call straight through to the owner.",
+   "v": {
+    "show": "conversation bubbles, the word burst flagged urgent, call routed to the owner's phone at home"
+   }
+  },
+  {
+   "say": "By {10:30,|ten thirty,} the water is off, and the job is booked.",
+   "v": {
+    "show": "clock 10:30, van outside, tap closed, Booked"
+   }
+  },
+  {
+   "say": "The lesson: the job goes to whoever answers. // Not to whoever is best.",
+   "v": {
+    "show": "two shops side by side, the one that answered gets the job"
+   }
+  },
+  {
+   "say": "Which plumber are you at {9:47|nine forty seven} at night? Busier is one system that answers every call in your business's name, books the work, and puts the urgent ones through to you, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: call answered, work booked, urgent call put through, then the Busier lockup"
+   }
+  }
+ ]
+}
