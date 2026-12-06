@@ -1,0 +1,29 @@
+{
+ "_about": "The narrators Sam picked by ear on 6 Dec 2026 (audition letters A, D and F). A take in auditions/*.json says \"narrator\": \"a\" to use one. All three are free models through OpenRouter.",
+ "a": {
+  "name": "A",
+  "model": "fish-audio/s3-pro:free",
+  "format": "mp3",
+  "ref_audio": "voices/a.mp3",
+  "ref_text": "A pizza chain went on TV and admitted its pizza tasted like cardboard. In two thousand nine, a brand study put Domino's first on price and convenience, and tied for last on taste. So the company spent about two years rebuilding its recipe. Then it ran ads that showed the complaints, word for word, with its own people, up to the boss, owning them on camera.",
+  "note": "The model has no named voices and picks a different one on each read, so every read is given the first 24 s of the take Sam approved as its voice reference."
+ },
+ "d": {
+  "name": "D",
+  "model": "heygen/heygen-voice-1-turbo:free",
+  "voice": "meredith",
+  "format": "pcm",
+  "pcm_rate": 44100
+ },
+ "f": {
+  "name": "F",
+  "model": "heygen/heygen-voice-1-turbo:free",
+  "voice": "lucian",
+  "format": "pcm",
+  "pcm_rate": 44100,
+  "replace": {
+   "Busier": "Busyer"
+  },
+  "note": "Says Busier as Bezier unless it is spelled Busyer."
+ }
+}

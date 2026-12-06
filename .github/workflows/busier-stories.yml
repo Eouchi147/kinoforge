@@ -1,7 +1,7 @@
 # Busier Stories: narrated true-story videos (9:16), rendered in code on free runners.
 # Trigger: push a queue file social/busier-stories/queue/*.json ({"stories": ["dominos", ...]}) on any branch, or run
 # by hand with a comma-separated list. One job per story:
-#   voice (Kokoro af_heart) -> speech check (Parakeet, report only) -> score mix (render.json mood) -> frames of
+#   voice (the story's narration.mp3 by a narrator Sam picked, timed by Parakeet; else Kokoro af_heart) -> score mix (render.json mood) -> frames of
 #   stories/<id>/video/ in parallel chunks (harness/render.cjs, Chromium SwiftShader) -> encode -> captions and sound
 #   (lib/finish.py) -> 720p web copy and cover -> release "busier-stories".
 # Nothing is posted anywhere: Sam approves every video first.
@@ -77,9 +77,14 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p "$OUT"
-          python3 lib/voice.py "stories/$ID" --models "$RUNNER_TEMP/tts"
           M="$RUNNER_TEMP/tts/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8"
-          if [ -d "$M" ]; then python3 lib/asr.py "stories/$ID" --model "$M" 2>&1 | tee "$OUT/$ID-asr.txt" || true; fi
+          if [ -f "stories/$ID/narration.mp3" ]; then
+            # a narrator Sam picked by ear (stories/voices.json): the take is in the repo, word times come from its sound
+            python3 lib/align.py "stories/$ID" --model "$M" 2>&1 | tee "$OUT/$ID-asr.txt"
+          else
+            python3 lib/voice.py "stories/$ID" --models "$RUNNER_TEMP/tts"
+            if [ -d "$M" ]; then python3 lib/asr.py "stories/$ID" --model "$M" 2>&1 | tee "$OUT/$ID-asr.txt" || true; fi
+          fi
           MOOD=$(python3 -c "import json;print(json.load(open('stories/$ID/render.json')).get('mood','bright'))")
           python3 lib/mix.py "stories/$ID" "$MOOD"
           python3 -c "import json;print('duration', json.load(open('stories/$ID/timeline.json'))['duration'])"

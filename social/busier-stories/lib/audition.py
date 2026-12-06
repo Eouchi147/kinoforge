@@ -12,6 +12,7 @@ audition.json:
     "cap_usd": 1.0,                hard cap: the paid takes' estimated cost must fit, or nothing paid runs
     "takes": [ { "label": "eleven-v4-george", "model": "elevenlabs/eleven-v4", "voice": "george",
                  "usd_per_m_chars": 80, "pause": "[pause]", "format": "mp3", "extra": {} } ] }
+"narrator": "a" on a take uses a narrator Sam picked (../voices.json: model, voice, format, respellings, voice reference).
 "replace": {"Busier": "Bizzy er"} on a take respells words in the spoken text (pronunciation tests).
 "format": "pcm" is raw 16-bit mono at "pcm_rate" (default 24000; HeyGen's free voice sends 44100).
 A take with "usd_per_m_chars" or "est_usd" is a paid take. Results: <label>.mp3 (or .wav) and report.json.
@@ -69,7 +70,8 @@ def clean(raw):  # an error body may carry the account's id: keep it out of publ
 
 
 report = {'story': cfg['story'], 'takes': [], 'skipped': []}
-takes = list(cfg.get('takes', []))
+NARR = json.load(open(os.path.join(here, '..', 'voices.json')))
+takes = [dict(NARR[t['narrator']], **t) if t.get('narrator') else t for t in cfg.get('takes', [])]   # a picked narrator's settings
 
 if cfg.get('probe'):  # read-only looks at the API (which models and voices exist); costs nothing
     probes = {}
@@ -132,6 +134,11 @@ for t, text, c in plan:
     fmt = t.get('format', 'mp3')
     body = {'model': t['model'], 'input': text, 'response_format': fmt}
     if t.get('voice'): body['voice'] = t['voice']
+    if t.get('ref_audio'):   # voice reference: the model reads in the voice of this clip (its words in ref_text)
+        import base64
+        clip = base64.b64encode(open(os.path.join(here, '..', t['ref_audio']), 'rb').read()).decode()
+        body['input_references'] = [{'type': 'input_audio', 'input_audio': {'data': 'data:audio/mpeg;base64,' + clip}},
+                                    {'type': 'text', 'text': t['ref_text']}]
     body.update(t.get('extra') or {})
     t0 = time.time(); st, ct, raw = call('/audio/speech', body)
     rec = {'label': t['label'], 'model': t['model'], 'voice': t.get('voice'), 'chars': len(text), 'est_usd': round(c, 4),
