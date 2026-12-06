@@ -1,0 +1,68 @@
+{
+ "id": "ah-bakery-order",
+ "title": "The cake request",
+ "hook": "She needs a cake for forty people by Saturday. It is Sunday night.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Sunday night. Lena's parents celebrate forty years on Saturday, and she has just remembered the cake.",
+   "v": {
+    "show": "a kitchen table at night, a calendar with Saturday circled, a woman with a phone, tag Example"
+   }
+  },
+  {
+   "say": "The bakery is closed. She opens its website anyway.",
+   "v": {
+    "show": "bakery front dark, sign Closed; the bakery's website on her phone"
+   }
+  },
+  {
+   "say": "She asks the chat one thing. // Can you do a cake for forty people by Saturday?",
+   "v": {
+    "show": "her question in the website chat"
+   }
+  },
+  {
+   "say": "The chat answers from the bakery's own information. // Yes, with five days' notice. Here is the order form.",
+   "v": {
+    "show": "chat reply, an order form sliding up"
+   }
+  },
+  {
+   "say": "She fills it in: forty people, lemon.",
+   "v": {
+    "show": "the form being filled, three short fields, sent"
+   }
+  },
+  {
+   "say": "At {5:00|five} the next morning, the baker checks her phone. // The request is there, saved, with every detail.",
+   "v": {
+    "show": "the bakery at dawn, ovens glowing, the baker reading the saved request on her phone"
+   }
+  },
+  {
+   "say": "By the time the shop opens, the order is confirmed.",
+   "v": {
+    "show": "a confirmation going back to Lena; a cake sketch pinned on the bakery wall"
+   }
+  },
+  {
+   "say": "The lesson: orders arrive when customers remember. // Not when you are open.",
+   "v": {
+    "show": "the finished cake in a box on Saturday; the calendar circle ticked"
+   }
+  },
+  {
+   "say": "What happens to an order that arrives on Sunday night? For a bakery, Busier is one system: your own website, where every request is saved and sent to you, and a chat that answers questions day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the bakery's own website, request saved and sent to the owner, chat answering at night; then the Busier lockup"
+   }
+  }
+ ]
+}

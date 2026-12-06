@@ -1,0 +1,68 @@
+{
+ "id": "ah-electrician-quote",
+ "title": "The Sunday request",
+ "hook": "He asks three electricians for a quote on Sunday. Guess who gets the job.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Sunday afternoon. Marc has a new electric car, and no charger at home.",
+   "v": {
+    "show": "a driveway with a new car, a cable that reaches nothing, a man scratching his head, tag Example"
+   }
+  },
+  {
+   "say": "He finds three electricians, and sends each one a request from their website.",
+   "v": {
+    "show": "his phone: three sites, three forms being filled and sent"
+   }
+  },
+  {
+   "say": "Two requests land in inboxes nobody opens until Wednesday.",
+   "v": {
+    "show": "two dusty inbox icons with a calendar flipping from Sunday to Wednesday"
+   }
+  },
+  {
+   "say": "The third is saved, and sent straight to the owner's phone. // She is at her daughter's hockey game.",
+   "v": {
+    "show": "an arena stand, an electrician in a team scarf, her phone buzzing with the new request"
+   }
+  },
+  {
+   "say": "Between periods, she reads it. // On Monday morning, her quote is in Marc's inbox.",
+   "v": {
+    "show": "she reads the request card; Monday sunrise; a quote document landing in his inbox"
+   }
+  },
+  {
+   "say": "He says yes before the other two have answered.",
+   "v": {
+    "show": "Marc taps accept; two unanswered inboxes in the background"
+   }
+  },
+  {
+   "say": "By Friday, the charger is on the wall, and the invoice is paid.",
+   "v": {
+    "show": "the charger installed, the car plugged in, an invoice marked paid"
+   }
+  },
+  {
+   "say": "The lesson: you cannot win a request you never saw.",
+   "v": {
+    "show": "three requests going out, one coming back first"
+   }
+  },
+  {
+   "say": "Where do your website requests go on a Sunday? For an electrician, Busier is one system: a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: request saved and sent to the owner's phone, a quote and an invoice, a call answered by the AI receptionist; then the Busier lockup"
+   }
+  }
+ ]
+}

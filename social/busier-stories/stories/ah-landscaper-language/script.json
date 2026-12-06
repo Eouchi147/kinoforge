@@ -1,0 +1,62 @@
+{
+ "id": "ah-landscaper-language",
+ "title": "In her own language",
+ "hook": "She calls two landscapers. Only one answers in her language.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is a Saturday in April. Mrs. Chen wants her hedge cut and her lawn brought back to life.",
+   "v": {
+    "show": "a front garden in spring, overgrown hedge, tired lawn, a woman at her window with a phone, tag Example"
+   }
+  },
+  {
+   "say": "English is her third language. On the phone, she would rather speak Mandarin.",
+   "v": {
+    "show": "her phone in hand, a speech bubble with a few drawn characters, no readable sentence"
+   }
+  },
+  {
+   "say": "She calls the first landscaper. // A voicemail greeting she only half follows. She hangs up.",
+   "v": {
+    "show": "landscaper shop front closed, voicemail icon, her puzzled face, call ended"
+   }
+  },
+  {
+   "say": "She calls the second. // An AI receptionist answers in the business's name. // She starts in Mandarin, and it answers in Mandarin.",
+   "v": {
+    "show": "second shop: the call answered, two speech bubbles in the same drawn script, a small tick"
+   }
+  },
+  {
+   "say": "It asks what she needs, and books a visit for Tuesday morning.",
+   "v": {
+    "show": "booking page on screen, Tuesday morning slot picked, Booked"
+   }
+  },
+  {
+   "say": "The owner is spreading mulch across town. // His phone shows the summary, in English: hedge, lawn, Tuesday at nine.",
+   "v": {
+    "show": "the landscaper at work with a wheelbarrow, his phone showing a short summary card"
+   }
+  },
+  {
+   "say": "The lesson: people hire the business they can talk to.",
+   "v": {
+    "show": "her garden, trimmed hedge, green lawn, the landscaper's van outside"
+   }
+  },
+  {
+   "say": "How many of your callers would rather speak another language? Busier is one system that answers every call in your business's name, in your caller's own language, books the work, and sends you the summary. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: call answered in the business's name, bubbles in different scripts answered in kind, Booked, the summary; then the Busier lockup"
+   }
+  }
+ ]
+}

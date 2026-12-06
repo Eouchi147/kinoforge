@@ -1,0 +1,62 @@
+{
+ "id": "ah-garage-found",
+ "title": "The garage nobody could see",
+ "hook": "Two garages, same street. Only one shows up when she searches.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is {7:20|seven twenty} on a Monday morning, and Dana's brakes are squealing.",
+   "v": {
+    "show": "a car at a red light, sound lines at the wheels, clock 7:20, tag Example"
+   }
+  },
+  {
+   "say": "At the next light, she searches for a garage near her.",
+   "v": {
+    "show": "her phone on the dash mount, a search, two garage results"
+   }
+  },
+  {
+   "say": "There are two on the same street. // One has photos, hours, and people talking about it. // The other is a name and a pin.",
+   "v": {
+    "show": "two listings side by side: one full profile card with photos, hours and review lines with no numbers; one nearly empty card"
+   }
+  },
+  {
+   "say": "She does not know which mechanic is better. // She picks the one she can see.",
+   "v": {
+    "show": "her thumb taps the full listing; a street with two garages, one bright, one dim"
+   }
+  },
+  {
+   "say": "That garage did nothing clever. // After every job, a review request goes out. // Happy customers do the rest.",
+   "v": {
+    "show": "inside the bright garage: a finished car, a message leaving the garage's phone to a smiling customer, reviews gathering as plain lines"
+   }
+  },
+  {
+   "say": "Its profile is complete. Its website is fast. // So when she searches, there is something to see.",
+   "v": {
+    "show": "the profile card filling in row by row with ticks; a web page snapping open on a phone"
+   }
+  },
+  {
+   "say": "The lesson: people cannot choose a business they cannot see.",
+   "v": {
+    "show": "the two garages again; cars turning into the bright one"
+   }
+  },
+  {
+   "say": "What does a stranger see when they search for you? For a garage, Busier is one system: a fast website, your Google profile completed, and review requests, so your best customers speak for you. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: fast website, Google profile completed, review requests; then the Busier lockup"
+   }
+  }
+ ]
+}

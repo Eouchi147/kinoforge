@@ -1,0 +1,62 @@
+{
+ "id": "ah-cleaner-chat",
+ "title": "The 10 PM question",
+ "hook": "At 10 PM she has one question. The cleaner who answers gets the booking.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is {10:05|ten oh five} at night. Sofia is hosting her in-laws on Saturday, and the house is not ready.",
+   "v": {
+    "show": "a living room at night with moving boxes and a laundry pile, a woman on the sofa with a phone, clock 10:05, tag Example"
+   }
+  },
+  {
+   "say": "She opens a cleaning company's website. She has one question. // Do you bring your own supplies?",
+   "v": {
+    "show": "the cleaner's website on her phone; her question typed into a chat"
+   }
+  },
+  {
+   "say": "At this hour, she expects nothing.",
+   "v": {
+    "show": "her face lit by the phone, a wall clock ticking"
+   }
+  },
+  {
+   "say": "The chat answers in seconds, from the company's own information. // Yes. Supplies are included.",
+   "v": {
+    "show": "chat reply with a tick; a small icon of a supply caddy"
+   }
+  },
+  {
+   "say": "So she asks about Friday. // Friday at ten is open. // She takes it.",
+   "v": {
+    "show": "open times shown, Friday 10:00 picked, Booked"
+   }
+  },
+  {
+   "say": "Across town, the owner is asleep. // The booking is already on her phone, and in her calendar.",
+   "v": {
+    "show": "the owner asleep; her phone on the nightstand lights with the booking; a calendar entry"
+   }
+  },
+  {
+   "say": "The lesson: one unanswered question is enough to lose a booking.",
+   "v": {
+    "show": "moon over the street; the booked slot glowing in the calendar"
+   }
+  },
+  {
+   "say": "Who answers your customers at ten at night? For a cleaning business, Busier is one system: a chat on your website that answers from your own information, takes the booking, and sends it straight to your phone, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: chat answering, booking taken, booking arriving on the owner's phone; then the Busier lockup"
+   }
+  }
+ ]
+}

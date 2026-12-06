@@ -1,0 +1,68 @@
+{
+ "id": "ah-groomer-saturday",
+ "title": "Wet hands",
+ "hook": "The phone rings. Her hands are in the tub, and the dog is not finished.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Saturday morning at a dog grooming salon. // The phone rings.",
+   "v": {
+    "show": "a grooming salon, a soapy dog in a tub, the groomer elbow deep in suds, a phone ringing on the counter, tag Example"
+   }
+  },
+  {
+   "say": "Nina cannot pick up. Her hands are wet, and the dog in the tub is not finished.",
+   "v": {
+    "show": "close on her wet hands, the dog shaking water, the phone still ringing"
+   }
+  },
+  {
+   "say": "It rings four times, then stops. // That was a new customer with two dogs.",
+   "v": {
+    "show": "the phone going quiet; outside, a person with two dogs on leads walking on"
+   }
+  },
+  {
+   "say": "Now the same morning, with one change.",
+   "v": {
+    "show": "a quick rewind of the scene back to the first ring"
+   }
+  },
+  {
+   "say": "The phone rings, and an AI receptionist answers in the salon's name.",
+   "v": {
+    "show": "the call answered on the counter phone, a voice wave, the salon's name"
+   }
+  },
+  {
+   "say": "It finds the next open time, Thursday at two, and books both dogs.",
+   "v": {
+    "show": "booking page, Thursday 2:00 picked, two small dog icons, Booked"
+   }
+  },
+  {
+   "say": "Nina never dries her hands. // The booking is on her phone and in her calendar when she looks up.",
+   "v": {
+    "show": "she keeps washing; her phone on the shelf shows the booking; a calendar entry"
+   }
+  },
+  {
+   "say": "The lesson: your hands are busy exactly when the phone rings.",
+   "v": {
+    "show": "the finished dog, fluffy, with a bow; the calendar filling"
+   }
+  },
+  {
+   "say": "Who picks up when your hands are full? For a groomer, Busier is one system: an AI receptionist that answers every call, online booking with your real open times, and every booking sent to your phone and your calendar. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: call answered, booking page with open times, booking on the owner's phone and calendar; then the Busier lockup"
+   }
+  }
+ ]
+}

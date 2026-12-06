@@ -1,0 +1,68 @@
+{
+ "id": "ah-new-barber",
+ "title": "Empty chairs",
+ "hook": "Great haircuts. Empty chairs. Nobody knows the shop exists.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Amir opened his barber shop three weeks ago. // The cuts are great. The chairs are empty.",
+   "v": {
+    "show": "a new barber shop interior, three empty chairs, the barber sweeping a clean floor, tag Example"
+   }
+  },
+  {
+   "say": "Two streets away, a man searches for a barber near him.",
+   "v": {
+    "show": "a man on a bench with a phone, a search"
+   }
+  },
+  {
+   "say": "Amir's shop is not there. // No website. No profile. No hours. To a phone, the shop does not exist.",
+   "v": {
+    "show": "search results with other shops; a faint dotted outline where Amir's shop should be"
+   }
+  },
+  {
+   "say": "The man walks to another shop.",
+   "v": {
+    "show": "the man walking past Amir's street to a different barber pole"
+   }
+  },
+  {
+   "say": "Now give the shop what a phone can see. // A website. A Google profile, completed. Real open times.",
+   "v": {
+    "show": "a website appearing on a phone, a profile card filling in with ticks, a week of open times"
+   }
+  },
+  {
+   "say": "The next search finds it. // He picks {4:30,|four thirty,} and taps. // Booked.",
+   "v": {
+    "show": "the shop now in the results; a booking page, 4:30 picked, Booked"
+   }
+  },
+  {
+   "say": "Amir hears his phone, looks up, and sets out the cape.",
+   "v": {
+    "show": "the barber's phone showing the booking; he shakes out a cape by the first chair; the door opens"
+   }
+  },
+  {
+   "say": "The lesson: being good is not enough. People have to be able to find you.",
+   "v": {
+    "show": "the shop at dusk, two chairs taken, the pole turning"
+   }
+  },
+  {
+   "say": "Can a stranger find your shop from their phone? For a new business, Busier is one system: a website built for you, your Google profile completed, and online booking with your real open times. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: a website built for you, Google profile completed, online booking with open times; then the Busier lockup"
+   }
+  }
+ ]
+}
