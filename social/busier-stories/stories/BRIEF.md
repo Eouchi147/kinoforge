@@ -1,4 +1,4 @@
-# Busier stories, batch 1: six true stories, six formats
+# Busier stories: the builder's brief for a hand-directed true story (six formats)
 
 ## Why these exist (read this first)
 
@@ -13,7 +13,7 @@ own format with its own visual grammar.** If yours could be mistaken for another
 ## Your inputs (do not change them)
 
 `stories/<id>/`: `script.json` (beats and sources), `timeline.json` (every word: `w`, `start`, `end`, `beat`; every
-beat: `start`, `end`, `word0`; `duration`), `mix.wav` (voice, score, sound). 30 fps, 1080x1920, length = `duration`.
+beat: `start`, `end`, `word0`; `duration`), `narration.mp3` (the voice; GitHub adds score and sound). 30 fps, 1080x1920, length = `duration`.
 
 **Drive everything from `timeline.json`**: load it at start (fetch `../timeline.json` relative to your page in
 `stories/<id>/video/`) and key every action to the word it belongs to (look words up by text and beat, not by hard-coded seconds). The
@@ -70,15 +70,16 @@ late. Anticipation 2 to 6 frames before is good.
 
 ## Build and render
 
-- Work only in `social/busier-stories/stories/<id>/video/` (create it). Do not edit any other file. No git commit, git
-  push, npm install or pip install.
+- Work only in `social/busier-stories/stories/<id>/video/` (create it) and the story's `render.json`. Do not edit any
+  other file. Commit and push only if your task says so (a builder working under a coordinator does not). The harness
+  needs `cd harness && npm ci && npx playwright install chromium` once on a new machine; nothing else is installed.
 - Page contract: `window.KF = { width, height, fps: 30, duration, canvas, render(i, t) }` then `window.KF_READY = true`
   (only after timeline and fonts have loaded); width and height from the `w` and `h` query parameters; render
   must scale to any size (stills at 540x960 are cheap).
 - Render from the repo root:
   `node harness/render.cjs social/busier-stories/stories/<id>/video --w 1080 --h 1920 --fps 30 --jpg --out <scratch> --mp4`
-  (`--start N --end M` for a frame range; frames land in `<out>/frames/`). Scratch:
-  `/tmp/claude-0/-home-user/8cb9c912-7713-5653-b22c-03860a7fe2d7/scratchpad/stories-out/<id>/`, never in the repo.
+  (`--start N --end M` for a frame range; frames land in `<out>/frames/`). Scratch: `out/busier-stories/<id>/` from the
+  repo root (`out/` is ignored by git), or your session's own scratch folder. Never leave frames or videos in a story folder.
   three.js: `/harness/node_modules/three/build/three.module.js` (see `social/busier-stories/scenes/paper/index.html`
   for the import map). Helpers: `harness/kit/film.js`. Chromium is CPU-only (SwiftShader): measure seconds per frame
   early and keep a full render under about 25 minutes.

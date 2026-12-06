@@ -41,6 +41,50 @@ features are staged. Yours must differ from each of them in at least three of th
   screen) and document it in the engine README; do not ship a near copy.
 - A feature already shown in the last three videos needs a new staging (a different screen state, place or moment).
 
+## Directing a true story by hand (the craft, learned on the first 22)
+
+**Study before you draw.** Each format has finished references. Read the `NOTES.md` and the code of at least two, and
+look at their contact sheets in release `busier-stories` (`<id>-sheet.jpg`), before you write a line.
+
+| Format | Its grammar (what makes it that format and no other) | References (`stories/<id>/video/`) |
+| --- | --- | --- |
+| Paper collage explainer | cut-out photos-of-paper shapes on a desk, tape, torn edges, hand-placed labels, a camera that moves over the table | `dominos`, `chipotle`, `pantyhose`, `yellow-pages`, `mortons-steak` |
+| Motion graphics | clean geometry, one idea morphing into the next, charts that mean something, no characters needed | `mailchimp`, `warby-parker`, `yelp-stars` |
+| Words on screen | the narration's own words as the actors: scale, weight, rhythm, collisions; almost no pictures | `instagram`, `long-call`, `first-hour` |
+| Pixel game | a playable-looking level: sprites, a HUD made of the story's numbers, levels as chapters | `shopify`, `nike`, `cereal`, `blockbuster` |
+| 1930s cartoon | rubber-hose figures, black ink on cream, bounce on every beat, iris wipes, film grain | `dollar-shave`, `tim-hortons`, `strowger`, `boston-pizza` |
+| Cut paper theatre | a lit 3D stage of paper flats and jointed puppets, real shadows, scenery that slides in on rails | `ben-jerry`, `lululemon`, `hawaiian-pizza` |
+
+**Work in four passes, in this order.** Do not polish a shot before the whole film exists.
+1. **Beat sheet** (write it in `video/NOTES.md` first): for every beat one line each for the image, the one action and
+   the word it lands on, the camera, the way into the next beat. If a beat's line reads like the beat before, redo it now.
+2. **Blocking:** every beat as a still, no motion. The film must already read with the sound off, start to end.
+3. **Motion:** every action on its word (2 to 6 frames early), eased, with overlap and a settle; something alive in
+   every frame (drift, breathing, boil, parallax). Nothing linear, nothing that pops in or out without a cause.
+4. **Polish:** light and shadow from one source, texture, a palette of about five colours and one accent, type
+   hierarchy, the ending.
+
+**What premium means here, concretely.** One light direction per scene. Every surface has texture or grain. Type is set
+in a real font with deliberate sizes (three at most per frame). Edges are clean at 1080 by 1920. Movement has weight:
+anticipation, follow-through, a hold long enough to read (a word needs about 0.3 s per word on screen, a screen at
+least 1.5 s). The frame is composed at every instant, also in the middle of a transition.
+
+**The faults that were caught on earlier builds (check for each one by name).**
+- A stretch where the narration talks and the picture has nothing new (found: 2.6 s of empty screen in an ending).
+- Feature visuals that flash by in a second. Start the first on its first word and give each at least 1.5 s.
+- A dead lower third. Captions sit around y 1330 to 1480 and the apps cover the bottom, so nothing essential goes
+  there, but it must hold scenery, texture or light, never a flat band.
+- A card or a phone over the subject, or over a sign so that loose letters stick out beside it.
+- A screen that is blank while its label is up; a label wider than the safe area (x 119 to 842).
+- Frame 0 that is not yet the finished hook image. The first frame is the thumbnail and decides the scroll.
+- On-screen words the narration never says, invented numbers, a logo shape, a face that could be the real person.
+- Actions that land after their word. Late reads as sloppy; early by a few frames reads as directed.
+
+**Review your own work three times before you call it done.** Once as a stranger with the sound off (do I follow the
+story, and would I stop scrolling on frame 0?). Once frame by frame (every still at full size, the list above). Once as
+the owner of Busier (does the ending make a tradesperson want this, in the site's own words, with nothing overclaimed?).
+If you cannot view images or hear audio, say so in your hand-back, and list exactly which checks that leaves undone.
+
 ## Steps
 
 1. **Topic.** True story: a story with a turn that an owner of a small business can use, from at least two reliable
