@@ -1,0 +1,68 @@
+{
+ "id": "ah-junk-how-much",
+ "title": "How much for a couch",
+ "hook": "He answered the same question forty times a day. The answer had not changed in two years.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Saturday morning, moving day. Dario hauls junk, and his phone will not stop.",
+   "v": {
+    "show": "a street on moving day, a truck, Dario carrying a chair, tag Example"
+   }
+  },
+  {
+   "say": "Every call opens the same way. // How much for a couch?",
+   "v": {
+    "show": "his phone ringing in his pocket; a couch on a lawn"
+   }
+  },
+  {
+   "say": "He answers with a fridge on his back. Halfway up a staircase. With a mouth full of sandwich.",
+   "v": {
+    "show": "Dario with a fridge on a dolly, the phone at his ear"
+   }
+  },
+  {
+   "say": "Half the callers say thanks, and hang up.",
+   "v": {
+    "show": "his phone: call ended, call ended"
+   }
+  },
+  {
+   "say": "So the prices go on his booking page. A couch. A fridge. A full load.",
+   "v": {
+    "show": "a phone: three services, three prices"
+   }
+  },
+  {
+   "say": "Now the question answers itself. Under each price, a button, with his real open times.",
+   "v": {
+    "show": "the page: a Book button, times"
+   }
+  },
+  {
+   "say": "By noon, three couches have booked themselves. Dario has not said the word once.",
+   "v": {
+    "show": "his phone: three bookings; Dario eating his sandwich in peace"
+   }
+  },
+  {
+   "say": "The lesson: when everyone asks the same question, answer it once, in writing.",
+   "v": {
+    "show": "open sky, the lesson card"
+   }
+  },
+  {
+   "say": "What question do you answer forty times a day? For a junk removal company, Busier is one system: a booking page on your website with your services, prices and real open times, and each booking sent to your phone. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the booking page with services and prices, real open times, the booking on the phone and calendar; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "ah-butcher-pencil",
+ "title": "Fourteen or nineteen",
+ "hook": "Sixty holiday orders, one notebook, one pencil. And one number nobody could read.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is the week before the holidays at Henrik's butcher shop. The phone has not stopped.",
+   "v": {
+    "show": "a butcher shop in winter light, snow outside, Henrik at the counter by a wall phone, tag Example"
+   }
+  },
+  {
+   "say": "Every order goes in a notebook. In pencil.",
+   "v": {
+    "show": "the notebook: lines of pencil"
+   }
+  },
+  {
+   "say": "Sixty turkeys. Sixty names. Sixty pickup days.",
+   "v": {
+    "show": "the page fills; a count to sixty"
+   }
+  },
+  {
+   "say": "One line says: Lund, Thursday. Then a number. // Fourteen pounds? Or nineteen?",
+   "v": {
+    "show": "one line close up, a smudged number"
+   }
+  },
+  {
+   "say": "His son says fourteen. His wife says nineteen.",
+   "v": {
+    "show": "three people around a notebook held to the window"
+   }
+  },
+  {
+   "say": "They call her. // She is out buying cranberries.",
+   "v": {
+    "show": "the wall phone ringing out; a street with a woman carrying a bag"
+   }
+  },
+  {
+   "say": "Next door, the baker takes holiday orders on her website. Customers choose what they want, and a pickup day.",
+   "v": {
+    "show": "a phone: a menu, a size picked, a pickup day picked"
+   }
+  },
+  {
+   "say": "Each order lands on her phone, typed by the customer. Paid at pickup.",
+   "v": {
+    "show": "the baker's phone: an order, clear as print"
+   }
+  },
+  {
+   "say": "The lesson: let the customer write the order. Their typing beats your pencil.",
+   "v": {
+    "show": "winter sky, the lesson card"
+   }
+  },
+  {
+   "say": "How many orders live in your notebook? For a butcher shop, Busier is one system: your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and paid at pickup: no card is taken online. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the menu on the website, the pickup day, the order on the phone, paid at pickup; then the Busier lockup"
+   }
+  }
+ ]
+}

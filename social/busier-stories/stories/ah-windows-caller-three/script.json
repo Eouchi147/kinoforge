@@ -1,0 +1,74 @@
+{
+ "id": "ah-windows-caller-three",
+ "title": "Caller number three",
+ "hook": "She asked one question about one window. By nine, her phone had rung six times.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is a rainy Thursday evening. Ruth has a draft at her living room window.",
+   "v": {
+    "show": "a living room on a rainy evening, a curtain moving, Ruth in a cardigan with a phone, tag Example"
+   }
+  },
+  {
+   "say": "She fills in one form, on a website that promises three quotes.",
+   "v": {
+    "show": "her phone: a form, a button"
+   }
+  },
+  {
+   "say": "By nine, her phone has rung six times. // Three companies are racing each other.",
+   "v": {
+    "show": "her phone ringing on the table, again and again, clock 9:00"
+   }
+  },
+  {
+   "say": "Pavel is one of them. Tonight, he is caller number three.",
+   "v": {
+    "show": "Pavel in his van at night with a phone"
+   }
+  },
+  {
+   "say": "Ruth has stopped picking up. // Pavel leaves a message she will never hear.",
+   "v": {
+    "show": "Ruth turns the phone face down"
+   }
+  },
+  {
+   "say": "A week later, her neighbour finds Pavel's own website, and fills in the form there.",
+   "v": {
+    "show": "another house, a neighbour with a phone: Pavel's website"
+   }
+  },
+  {
+   "say": "That request goes to one phone. His. // Nobody is racing.",
+   "v": {
+    "show": "Pavel's phone: one new request"
+   }
+  },
+  {
+   "say": "He calls once. She picks up.",
+   "v": {
+    "show": "the neighbour on the phone at her window, smiling"
+   }
+  },
+  {
+   "say": "The lesson: a customer who comes to you directly is yours alone.",
+   "v": {
+    "show": "clearing sky, the lesson card"
+   }
+  },
+  {
+   "say": "Where do your customers' requests go? For a window and door installer, Busier is one system: your own website, where every request is saved and sent to you, and your customer list stays yours: deleted on request, never sold or shared. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the website, the request saved and sent, the customer list never sold or shared; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "ah-mason-one-photo",
+ "title": "One photo",
+ "hook": "He can build a chimney that lasts a hundred years. He lasted nine minutes inside his own website.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Sunday evening. Walt, a stonemason, has just finished his best fireplace.",
+   "v": {
+    "show": "a living room with a tall river stone fireplace, Walt stepping back from it, tag Example"
+   }
+  },
+  {
+   "say": "River stone, floor to ceiling.",
+   "v": {
+    "show": "the fireplace, stone by stone"
+   }
+  },
+  {
+   "say": "He wants it on his website. // Last changed four years ago.",
+   "v": {
+    "show": "his phone: an old page with a small grey photo"
+   }
+  },
+  {
+   "say": "So he logs in. Menus inside menus. Something called a widget.",
+   "v": {
+    "show": "a laptop: menus opening on menus"
+   }
+  },
+  {
+   "say": "Walt can build a chimney that lasts a hundred years. He lasts nine minutes.",
+   "v": {
+    "show": "Walt shuts the laptop, clock"
+   }
+  },
+  {
+   "say": "So he takes one photo, and sends it with one line: please add this.",
+   "v": {
+    "show": "Walt photographs the fireplace; a message with a photo"
+   }
+  },
+  {
+   "say": "And it is added. On his front page, with his own words under it.",
+   "v": {
+    "show": "his phone: the website with the fireplace on top"
+   }
+  },
+  {
+   "say": "Walt is back on a scaffold. // His hands are for stone.",
+   "v": {
+    "show": "Walt on a scaffold against a chimney, morning"
+   }
+  },
+  {
+   "say": "The lesson: your best work belongs on your website, even if you never touch it.",
+   "v": {
+    "show": "morning sky, the lesson card"
+   }
+  },
+  {
+   "say": "What is your best job that nobody has seen? For a stonemason, Busier is one system: a website built for you, with your services, photos and words, and small website changes made for you on request, up to two a month. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the website, the photo and the words, the change made on request; then the Busier lockup"
+   }
+  }
+ ]
+}

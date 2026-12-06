@@ -1,0 +1,68 @@
+{
+ "id": "ah-escape-blank-page",
+ "title": "The locked door",
+ "hook": "They built the best escape room in the city. Their website looked like a tax office.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Friday night. Six friends want something to do. // An escape room.",
+   "v": {
+    "show": "a couch of friends with one phone, tag Example"
+   }
+  },
+  {
+   "say": "There are two in town. Nico and Tess built one by hand. Secret doors. A clock that runs backwards.",
+   "v": {
+    "show": "a dim room with a bookcase door and a strange clock; Nico and Tess with tools"
+   }
+  },
+  {
+   "say": "Their website has a blue banner, three boxes, and a photo of a handshake.",
+   "v": {
+    "show": "a phone: a plain page with three boxes"
+   }
+  },
+  {
+   "say": "It looks like a tax office. // The friends book the other room.",
+   "v": {
+    "show": "the friends tap the other result"
+   }
+  },
+  {
+   "say": "This time, it starts with questions. Who comes? What should they feel?",
+   "v": {
+    "show": "a call; a sheet filling with lines"
+   }
+  },
+  {
+   "say": "The answers become a written specification, and a fixed quote, approved before work starts.",
+   "v": {
+    "show": "the sheet, a signature; a blank page"
+   }
+  },
+  {
+   "say": "Then a website, built from a blank page. It opens on a locked door. // You have to knock.",
+   "v": {
+    "show": "a phone: a dark page with a door and a keyhole"
+   }
+  },
+  {
+   "say": "The lesson: some businesses fit a good template. Some need a blank page.",
+   "v": {
+    "show": "night sky, the lesson card"
+   }
+  },
+  {
+   "say": "Does your website feel like your business? For an escape room, Busier is one system: a custom website, built from a blank page for your business alone, with no template, from a fixed written quote. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the specification, the fixed written quote, the custom website; then the Busier lockup"
+   }
+  }
+ ]
+}

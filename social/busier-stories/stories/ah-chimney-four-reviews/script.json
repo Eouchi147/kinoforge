@@ -1,0 +1,74 @@
+{
+ "id": "ah-chimney-four-reviews",
+ "title": "Twenty years, four reviews",
+ "hook": "Twenty years of clean chimneys. Four reviews. One of them from his mother.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is October, the first cold night. All over town, people are searching for a chimney sweep.",
+   "v": {
+    "show": "rooftops and chimneys at night, the first smoke, a phone with a search, tag Example"
+   }
+  },
+  {
+   "say": "Arlo has swept chimneys here for twenty years. His customers send him cards at Christmas.",
+   "v": {
+    "show": "Arlo on a roof with a brush; a shelf of cards"
+   }
+  },
+  {
+   "say": "Online, he has four reviews. // One is from his mother.",
+   "v": {
+    "show": "a search result: four reviews"
+   }
+  },
+  {
+   "say": "A new company across the river opened in spring. It has ninety.",
+   "v": {
+    "show": "the second result: ninety reviews"
+   }
+  },
+  {
+   "say": "Tonight, a family picks the ninety. They never scroll down to Arlo.",
+   "v": {
+    "show": "a family on a couch by a cold fireplace, a thumb on the first result"
+   }
+  },
+  {
+   "say": "His customers would say kind things. // Nobody ever asked them.",
+   "v": {
+    "show": "the shelf of Christmas cards"
+   }
+  },
+  {
+   "say": "So his past customers are asked. Once, by email, with the same words for everyone.",
+   "v": {
+    "show": "a phone: one email, a review link"
+   }
+  },
+  {
+   "say": "And one by one, the Christmas cards turn into stars.",
+   "v": {
+    "show": "cards on the shelf, stars rising from them"
+   }
+  },
+  {
+   "say": "The lesson: happy customers are quiet, until you ask.",
+   "v": {
+    "show": "night sky over the roofs, the lesson card"
+   }
+  },
+  {
+   "say": "How many of your best customers were never asked? For a chimney sweep, Busier is one system: every customer who books asked for a review after their appointment, and your past customers asked the same way, once, by email. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the review request after an appointment, past customers asked, the same words for everyone; then the Busier lockup"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ah-flooring-fifteen-seconds",
+ "title": "Fifteen seconds",
+ "hook": "She thought her website was fine. It took fifteen seconds to see what her customers saw.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is Tuesday night at a flooring store. Greta is closing up, proud of her website.",
+   "v": {
+    "show": "a flooring store at night, plank samples on the wall, Greta at the counter with a laptop, clock, tag Example"
+   }
+  },
+  {
+   "say": "On the big screen in her office, it is beautiful. Oak, maple, and her dog.",
+   "v": {
+    "show": "the laptop: a wide handsome page with wood planks and a dog"
+   }
+  },
+  {
+   "say": "Her customers are not in her office. They are on a couch, on a phone.",
+   "v": {
+    "show": "a living room: a customer on a couch with a phone"
+   }
+  },
+  {
+   "say": "So she runs a free audit. Twenty seven checks, in about fifteen seconds.",
+   "v": {
+    "show": "her phone: a list of checks ticking through, a counter of seconds"
+   }
+  },
+  {
+   "say": "In plain words: on a phone, this page is slow. // And the number cannot be tapped.",
+   "v": {
+    "show": "the audit list: two lines marked"
+   }
+  },
+  {
+   "say": "She tries it. Pinch, zoom, and copy the number by hand.",
+   "v": {
+    "show": "Greta squinting at her phone, the tiny page"
+   }
+  },
+  {
+   "say": "Nobody had told her. // Customers do not complain about a website. They leave.",
+   "v": {
+    "show": "the couch customer puts the phone down and walks off"
+   }
+  },
+  {
+   "say": "The lesson: you cannot fix what nobody tells you. So ask.",
+   "v": {
+    "show": "night sky, the lesson card"
+   }
+  },
+  {
+   "say": "What would fifteen seconds say about your website? For a flooring store, Busier is one system: a free website audit, twenty seven checks in about fifteen seconds, no email needed, and a website built for you, fast on phones. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the free audit, the checks, the website fast on a phone; then the Busier lockup"
+   }
+  }
+ ]
+}

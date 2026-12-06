@@ -1,0 +1,68 @@
+{
+ "id": "ah-autoglass-guess",
+ "title": "The guess",
+ "hook": "Every month he guessed how many calls he missed after six. He guessed low.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is the last night of the month at an auto glass shop. Omar is guessing again.",
+   "v": {
+    "show": "an auto glass shop at night, a windshield on a stand, Omar at a desk with a notepad, tag Example"
+   }
+  },
+  {
+   "say": "How many calls came in after six? Maybe five. // He writes down five.",
+   "v": {
+    "show": "the notepad: a five"
+   }
+  },
+  {
+   "say": "Five calls. Not enough to worry about.",
+   "v": {
+    "show": "Omar shrugs and turns off the lamp"
+   }
+  },
+  {
+   "say": "This month, his AI receptionist answered every call, and kept count.",
+   "v": {
+    "show": "a phone on the desk lighting up at night, call after call"
+   }
+  },
+  {
+   "say": "On the first, a one page report arrives. Twenty three calls after hours. Fourteen booked.",
+   "v": {
+    "show": "his phone: the report, two numbers"
+   }
+  },
+  {
+   "say": "And one line: what those calls and bookings were worth. An estimate, in dollars.",
+   "v": {
+    "show": "the report: a highlighted line"
+   }
+  },
+  {
+   "say": "Omar looks at that line for a long time. // Then at his notepad.",
+   "v": {
+    "show": "Omar holding the phone beside the notepad with the five"
+   }
+  },
+  {
+   "say": "The lesson: you cannot manage what you only guess.",
+   "v": {
+    "show": "night sky, the lesson card"
+   }
+  },
+  {
+   "say": "What happened on your phone after six this month? For an auto glass shop, Busier is one system: an AI receptionist that answers every call and books the work, and the calls, chats and bookings caught for you each month, shown as an estimated dollar value in your report. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the call answered, the booking, the monthly report with the estimate; then the Busier lockup"
+   }
+  }
+ ]
+}

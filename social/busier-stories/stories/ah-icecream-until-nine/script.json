@@ -1,0 +1,68 @@
+{
+ "id": "ah-icecream-until-nine",
+ "title": "Open until nine",
+ "hook": "Google said the shop was open until nine. The door said otherwise.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "It is a quarter past eight on a warm Friday in September. A father has promised his kids ice cream.",
+   "v": {
+    "show": "a car at dusk, a father and two kids, clock 8:15, tag Example"
+   }
+  },
+  {
+   "say": "He checks the shop on his phone. Open until nine. // They drive across town.",
+   "v": {
+    "show": "his phone: the shop's profile with Open until nine"
+   }
+  },
+  {
+   "say": "The shop is dark. A note on the door: fall hours, closed at six.",
+   "v": {
+    "show": "an ice cream shop, dark, a note on the door; three figures at the glass"
+   }
+  },
+  {
+   "say": "The kids take it well. // That is a lie.",
+   "v": {
+    "show": "two kids, arms crossed, the father looking at the sky"
+   }
+  },
+  {
+   "say": "Inside, Rosa, the owner, is mopping. She changed the hours on her website in August.",
+   "v": {
+    "show": "inside the dark shop: Rosa with a mop"
+   }
+  },
+  {
+   "say": "She forgot the other place. The one people check first.",
+   "v": {
+    "show": "the profile and the website side by side: nine and six"
+   }
+  },
+  {
+   "say": "The father leaves one star, and four words. // Google said nine o'clock.",
+   "v": {
+    "show": "his phone: one star, four words"
+   }
+  },
+  {
+   "say": "The lesson: your hours live in two places. They have to match.",
+   "v": {
+    "show": "evening sky, the lesson card"
+   }
+  },
+  {
+   "say": "Do your website and your Google profile agree tonight? For an ice cream shop, Busier is one system: a website built for you, and your Google Business Profile completed, with services, hours, areas and photos, and checked against your website, so both say the same. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: the website, the Google Business Profile, both showing the same hours; then the Busier lockup"
+   }
+  }
+ ]
+}
