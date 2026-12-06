@@ -1,0 +1,1436 @@
+{
+ "episode": "ah-chimney-four-reviews",
+ "accent": "#c8592b",
+ "handheld": 1.5,
+ "cast": {
+  "arlo": {
+   "seed": 71,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": "#c9c9cf",
+   "top": "#3a3f4a",
+   "bottom": "#2b2f3c"
+  },
+  "mum": {
+   "seed": 16,
+   "hair": "long",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#5a9a8a",
+   "bottom": "#3a4660"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "October",
+   "icon": "moon"
+  },
+  {
+   "at": "b0:All",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.7,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.5,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70",
+        "smoke": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -80,
+       130,
+       1.0
+      ],
+      "to": [
+       20,
+       170,
+       1.12
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "first",
+      "text": "the first cold night",
+      "x": 540,
+      "y": 620,
+      "color": "#c8592b",
+      "icon": false,
+      "size": 54
+     }
+    },
+    {
+     "at": "All",
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.7,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.5,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70",
+        "smoke": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "dim": 0.3,
+     "insert": {
+      "screen": "search",
+      "query": "chimney sweep",
+      "results": [
+       {
+        "title": "chimney sweep",
+        "label": "town",
+        "icon": "pin",
+        "color": "#6b6f80"
+       }
+      ],
+      "accent": "#c8592b",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "events": [
+      {
+       "at": "All",
+       "do": "type"
+      },
+      {
+       "at": "searching",
+       "do": "results"
+      }
+     ],
+     "stamp": {
+      "at": "All",
+      "text": "All over town",
+      "x": 480,
+      "y": 412,
+      "color": "#6b6f80",
+      "icon": false,
+      "size": 54
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.7,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.5,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70",
+        "smoke": true
+       }
+      ],
+      "van": {
+       "word": "chimney sweep",
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#2b2f3c",
+       "stripe": "#c8592b",
+       "wordColor": "#fbf6ec"
+      }
+     },
+     "people": [
+      {
+       "who": "arlo",
+       "x": 250,
+       "y": 1670,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       -140,
+       250,
+       1.3
+      ],
+      "to": [
+       -110,
+       262,
+       1.4
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "twenty",
+      "text": "twenty years",
+      "x": 330,
+      "y": 600,
+      "color": "#c8592b",
+      "icon": false,
+      "size": 60
+     }
+    },
+    {
+     "at": "His",
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#2c2a34"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#2c2a34",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#7a4a3a",
+      "cushion": "#e9b44c",
+      "rug": "#3a4a5a",
+      "toolbox": false,
+      "lamp": "on",
+      "cardline": {
+       "x": 450,
+       "y": 330,
+       "n": 6
+      }
+     },
+     "people": [
+      {
+       "who": "arlo",
+       "x": 560,
+       "y": 1342,
+       "pose": "rest"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -110,
+       1.2
+      ],
+      "to": [
+       30,
+       -130,
+       1.3
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "cards",
+      "text": "cards at Christmas",
+      "x": 700,
+      "y": 700,
+      "color": "#c8592b",
+      "icon": false,
+      "size": 52
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#2c2a34",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#7a4a3a",
+      "cushion": "#e9b44c",
+      "rug": "#3a4a5a",
+      "toolbox": false,
+      "lamp": "on",
+      "cardline": {
+       "x": 450,
+       "y": 330,
+       "n": 6
+      }
+     },
+     "cam": {
+      "from": [
+       180,
+       -128,
+       1.3
+      ],
+      "to": [
+       184,
+       -124,
+       1.36
+      ]
+     },
+     "dim": 0.3,
+     "insert": {
+      "screen": "search",
+      "query": "chimney sweep",
+      "results": [
+       {
+        "title": "Arlo",
+        "label": "four reviews",
+        "icon": "star",
+        "color": "#6b6f80"
+       }
+      ],
+      "pretyped": true,
+      "accent": "#c8592b",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "events": [
+      {
+       "at": "four",
+       "do": "results"
+      }
+     ],
+     "stamps": [
+      {
+       "at": "Online",
+       "text": "Online",
+       "x": 480,
+       "y": 412,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 60
+      },
+      {
+       "at": "One",
+       "text": "One is from his mother",
+       "x": 480,
+       "y": 1535,
+       "color": "#c8592b",
+       "icon": false,
+       "size": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#2b2f3c"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 67,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0.4
+       },
+       {
+        "x": 220,
+        "w": 600,
+        "trade": "none",
+        "sign": "new company",
+        "awning": "#3f8a96",
+        "facade": "#e6e2da",
+        "lit": 0.8
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "cafe",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0.5
+       }
+      ],
+      "van": {
+       "word": "new company",
+       "x": 300,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#fbf6ec",
+       "stripe": "#3f8a96",
+       "arrive": true,
+       "fromX": -900
+      }
+     },
+     "cam": {
+      "from": [
+       -60,
+       160,
+       1.1
+      ],
+      "to": [
+       0,
+       190,
+       1.2
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "new",
+       "do": "van:arrive"
+      }
+     ],
+     "stamps": [
+      {
+       "at": "opened",
+       "text": "opened in spring",
+       "x": 540,
+       "y": 720,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 54
+      },
+      {
+       "at": "ninety",
+       "text": "ninety",
+       "x": 540,
+       "y": 850,
+       "color": "#c8592b",
+       "icon": false,
+       "size": 96
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#26303a"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#26303a",
+       "#a8b4b0",
+       "#e0e6e2"
+      ],
+      "sofa": "#4a6a8a",
+      "cushion": "#d9624a",
+      "rug": "#5a4a3a",
+      "toolbox": false,
+      "lamp": "on"
+     },
+     "people": [
+      {
+       "who": "mum",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       180,
+       -128,
+       1.5
+      ],
+      "to": [
+       184,
+       -132,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "mum",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "search",
+      "query": "chimney sweep",
+      "results": [
+       {
+        "title": "A new company",
+        "label": "ninety",
+        "icon": "star",
+        "color": "#3f8a96"
+       },
+       {
+        "title": "Arlo",
+        "label": "four reviews",
+        "icon": "star",
+        "color": "#6b6f80"
+       }
+      ],
+      "pretyped": true,
+      "results0": true,
+      "tap": 0,
+      "accent": "#c8592b"
+     },
+     "events": [
+      {
+       "at": "picks",
+       "do": "tap"
+      }
+     ],
+     "stamps": [
+      {
+       "at": "picks",
+       "text": "picks the ninety",
+       "x": 290,
+       "y": 520,
+       "color": "#c8592b",
+       "icon": false,
+       "size": 46
+      },
+      {
+       "at": "never",
+       "text": "never scroll down",
+       "x": 290,
+       "y": 630,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": -1,
+      "wiper": "wall",
+      "wiperColor": "#2c2a34"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#2c2a34",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#7a4a3a",
+      "cushion": "#e9b44c",
+      "rug": "#3a4a5a",
+      "toolbox": false,
+      "lamp": "on",
+      "cardline": {
+       "x": 450,
+       "y": 330,
+       "n": 6
+      }
+     },
+     "people": [
+      {
+       "who": "arlo",
+       "x": 560,
+       "y": 1342,
+       "pose": "rest"
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -130,
+       1.3
+      ],
+      "to": [
+       10,
+       -116,
+       1.22
+      ],
+      "ease": "sine"
+     },
+     "stamps": [
+      {
+       "at": "kind",
+       "text": "kind things",
+       "x": 700,
+       "y": 620,
+       "color": "#c8592b",
+       "icon": false,
+       "size": 56
+      },
+      {
+       "at": "Nobody",
+       "text": "Nobody ever asked",
+       "x": 700,
+       "y": 730,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#2c2a34",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#7a4a3a",
+      "cushion": "#e9b44c",
+      "rug": "#3a4a5a",
+      "toolbox": false,
+      "lamp": "on",
+      "cardline": {
+       "x": 450,
+       "y": 330,
+       "n": 6
+      }
+     },
+     "cam": {
+      "from": [
+       180,
+       -128,
+       1.3
+      ],
+      "to": [
+       184,
+       -124,
+       1.36
+      ]
+     },
+     "dim": 0.3,
+     "insert": {
+      "screen": "email",
+      "from": "Arlo",
+      "subject": "the same words",
+      "badge": "Once",
+      "icon": "mail",
+      "accent": "#c8592b",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "events": [
+      {
+       "at": "asked",
+       "do": "arrive"
+      }
+     ],
+     "stamps": [
+      {
+       "at": "past",
+       "text": "his past customers",
+       "x": 480,
+       "y": 412,
+       "color": "#c8592b",
+       "icon": false,
+       "size": 52
+      },
+      {
+       "at": "Once",
+       "text": "Once, by email",
+       "x": 480,
+       "y": 1535,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#2c2a34",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#7a4a3a",
+      "cushion": "#e9b44c",
+      "rug": "#3a4a5a",
+      "toolbox": false,
+      "lamp": "on",
+      "cardline": {
+       "x": 450,
+       "y": 330,
+       "n": 6
+      }
+     },
+     "people": [
+      {
+       "who": "arlo",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit",
+       "poses": [
+        {
+         "at": "stars",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       -116,
+       1.22
+      ],
+      "to": [
+       -10,
+       -190,
+       1.42
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "one",
+       "do": "cards:stars"
+      }
+     ],
+     "stamp": {
+      "at": "one",
+      "text": "one by one",
+      "x": 780,
+      "y": 640,
+      "color": "#c8592b",
+      "icon": false,
+      "size": 60
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 63,
+      "tint": "#c8592b"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "quiet",
+       "ask"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "tod": "day",
+      "wall": [
+       "#2c2a34",
+       "#b9a890",
+       "#e8e2d0"
+      ],
+      "sofa": "#7a4a3a",
+      "cushion": "#e9b44c",
+      "rug": "#3a4a5a",
+      "toolbox": false,
+      "lamp": "on",
+      "cardline": null
+     },
+     "people": [
+      {
+       "who": "arlo",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -110,
+       1.2
+      ],
+      "to": [
+       30,
+       -120,
+       1.26
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "never",
+      "text": "never asked?",
+      "x": 640,
+      "y": 640,
+      "color": "#c8592b",
+      "icon": false,
+      "size": 58
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.7,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.5,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70",
+        "smoke": true
+       }
+      ],
+      "van": {
+       "word": "chimney sweep",
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#2b2f3c",
+       "stripe": "#c8592b",
+       "wordColor": "#fbf6ec"
+      }
+     },
+     "people": [
+      {
+       "who": "arlo",
+       "x": 250,
+       "y": 1670,
+       "pose": "cheer"
+      }
+     ],
+     "cam": {
+      "from": [
+       -140,
+       250,
+       1.3
+      ],
+      "to": [
+       -120,
+       262,
+       1.4
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "every",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.7,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.5,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70",
+        "smoke": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "chimney sweep",
+      "day": "October",
+      "icon": "cal",
+      "accent": "#c8592b",
+      "finger": false,
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "every customer who books",
+      "size": 56
+     },
+     "events": [
+      {
+       "at": "customer",
+       "do": "pick"
+      },
+      {
+       "at": "who",
+       "do": "tap"
+      },
+      {
+       "at": "books",
+       "do": "booked"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "asked#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.7,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.5,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70",
+        "smoke": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "review",
+      "title": "a review",
+      "reviewLabel": "review",
+      "accent": "#c8592b",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "asked for a review after their appointment",
+      "size": 54
+     },
+     "events": []
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.7,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.5,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70",
+        "smoke": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "customers",
+      "title": "past customers",
+      "accent": "#c8592b",
+      "old": 0,
+      "rows": [
+       {
+        "icon": "mail",
+        "ev": "r0"
+       },
+       {
+        "icon": "mail",
+        "ev": "r1"
+       },
+       {
+        "icon": "mail",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your past customers asked the same way",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "past",
+       "do": "r0"
+      },
+      {
+       "at": "customers#2",
+       "do": "r1"
+      },
+      {
+       "at": "asked#3",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "once",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.7,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a",
+        "smoke": true
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.5,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70",
+        "smoke": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "from": "Arlo",
+      "subject": "the same words",
+      "badge": "Once",
+      "icon": "mail",
+      "accent": "#c8592b",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "once, by email",
+      "size": 56
+     },
+     "events": [
+      {
+       "at": "email",
+       "do": "arrive"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 65,
+      "tint": "#c8592b",
+      "sunX": 760,
+      "sunY": 520
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

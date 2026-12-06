@@ -636,6 +636,9 @@ function website(S, o, k) {
     fillRR(-90, -232, 180, 172, 34, acc); fillRR(-72, -216, 144, 126, 24, shade(acc, 0.1));
     fillRR(-116, -142, 44, 118, 18, shade(acc, -0.1)); fillRR(72, -142, 44, 118, 18, shade(acc, -0.1));
     fillRR(-82, -94, 164, 50, 18, shade(acc, 0.18)); fillRR(-102, -50, 204, 24, 8, shade(acc, -0.2)); c.restore();
+  } else if (o.trade === 'window') {
+    // a window, two panes, the sky in it
+    fillRR(SW / 2 - 130, 204, 260, 220, 10, '#fbf6ec'); fillRR(SW / 2 - 114, 220, 106, 188, 4, '#bfe0f2'); fillRR(SW / 2 + 8, 220, 106, 188, 4, '#bfe0f2'); line(SW / 2 - 100, 380, SW / 2 - 30, 240, rgba('#ffffff', 0.7), 8); fillRR(SW / 2 - 144, 420, 288, 14, 6, '#e6dfd2');
   } else if (o.trade === 'floor') {
     // sample planks, side by side
     ['#c9a06a', '#a8743f', '#e0c08e', '#7a5236', '#b98a52'].forEach((col, i) => { fillRR(SW / 2 - 190 + i * 78, 214 + (i % 2) * 22, 68, 196, 8, col); line(SW / 2 - 180 + i * 78, 300 + (i % 2) * 40, SW / 2 - 132 + i * 78, 300 + (i % 2) * 40, shade(col, -0.16), 3); });
@@ -849,7 +852,11 @@ function report(S, o, k) {
   const acc = o.accent || '#2f6bd8', st = o.stats || [], T = (i) => (st[i] ? (st[i].ev ? S.since(st[i].ev) : 9) : -1);
   page(o, 'doc', acc);
   fillRR(24, 226, SW - 48, SH - 270, 22, '#ffffff');
-  if (T(0) >= 0) { const pk = pop(T(0)); c.save(); c.translate(52, 350); c.scale(pk, pk); text(st[0].big, 0, 0, { size: 104, weight: 800, color: acc }); text(st[0].label, tw(st[0].big, 104, 800) + 18, 0, { size: 36, weight: 700, color: UI.ink }); c.restore(); }
+  if (T(0) >= 0) { const pk = pop(T(0)); c.save(); c.translate(52, 350); c.scale(pk, pk); text(st[0].big, 0, 0, { size: 104, weight: 800, color: acc }); const bw0 = tw(st[0].big, 104, 800) + 18, av = SW - 100 - bw0, L = st[0].label, sp = L.indexOf(' ');
+    if (tw(L, 36, 700) <= av || sp < 0) text(L, bw0, 0, { size: Math.min(36, 36 * av / Math.max(1, tw(L, 36, 700))), weight: 700, color: UI.ink });
+    else { const l1 = L.slice(0, sp), l2 = L.slice(sp + 1), ls = Math.min(32, 32 * av / Math.max(1, tw(l1, 32, 700), tw(l2, 32, 700))); // a long label takes two lines beside the number
+      text(l1, bw0, -40, { size: ls, weight: 700, color: UI.ink }); text(l2, bw0, 0, { size: ls, weight: 700, color: UI.ink }); }
+    c.restore(); }
   const nb = o.bars ?? 12, late = o.late ?? 8, bw = (SW - 104) / nb, gT = T(0);
   for (let i = 0; i < nb; i++) {
     const h = (30 + ((i * 37) % 50) + (i >= nb - late ? 60 : 0)) * (gT < 0 ? 0 : E.out(clamp((gT - 0.2 - i * 0.03) / 0.4))), lit = i >= nb - late && T(1) >= 0 ? E.out(clamp(T(1) / 0.3)) : 0;
@@ -858,7 +865,8 @@ function report(S, o, k) {
   line(52, 562, SW - 52, 562, UI.line, 2, 'butt');
   [1, 2].forEach((i) => {
     if (T(i) < 0) return; const pk = pop(T(i)), y = 668 + (i - 1) * 110, col = i === 2 ? '#23a26b' : acc;
-    c.save(); c.translate(52, y); c.scale(pk, pk); text(st[i].big, 0, 0, { size: 72, weight: 800, color: col }); text(st[i].label, tw(st[i].big, 72, 800) + 16, -4, { size: 32, weight: 700, color: UI.ink }); c.restore();
+    c.save(); c.translate(52, y); c.scale(pk, pk); text(st[i].big, 0, 0, { size: 72, weight: 800, color: col }); const bwi = tw(st[i].big, 72, 800) + 16, under = bwi + tw(st[i].label, 32, 700) > SW - 100; // a long pair stacks: the label goes under the big word
+    text(st[i].label, under ? 2 : bwi, under ? 46 : -4, { size: under ? 30 : 32, weight: 700, color: UI.ink }); c.restore();
   });
 }
 // scan: the phone camera over a printed code card. o.label; events found

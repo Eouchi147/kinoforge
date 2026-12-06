@@ -1,0 +1,980 @@
+{
+ "duration": 56.345,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.3,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "last",
+   "start": 0.7,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "night",
+   "start": 0.94,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 1.18,
+   "end": 1.3,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 1.26,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "month",
+   "start": 1.42,
+   "end": 1.65,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.67,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "an",
+   "start": 1.82,
+   "end": 1.94,
+   "beat": 0
+  },
+  {
+   "w": "auto",
+   "start": 1.9,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "glass",
+   "start": 2.3,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "shop.",
+   "start": 2.62,
+   "end": 3.26,
+   "beat": 0
+  },
+  {
+   "w": "Omar",
+   "start": 3.28,
+   "end": 3.73,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 3.75,
+   "end": 3.87,
+   "beat": 0
+  },
+  {
+   "w": "guessing",
+   "start": 3.82,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "again.",
+   "start": 4.22,
+   "end": 4.83,
+   "beat": 0
+  },
+  {
+   "w": "How",
+   "start": 4.85,
+   "end": 5.0,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 5.02,
+   "end": 5.16,
+   "beat": 1
+  },
+  {
+   "w": "calls",
+   "start": 5.18,
+   "end": 5.48,
+   "beat": 1
+  },
+  {
+   "w": "came",
+   "start": 5.5,
+   "end": 5.64,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 5.66,
+   "end": 5.8,
+   "beat": 1
+  },
+  {
+   "w": "after",
+   "start": 5.82,
+   "end": 6.04,
+   "beat": 1
+  },
+  {
+   "w": "six?",
+   "start": 6.06,
+   "end": 6.79,
+   "beat": 1
+  },
+  {
+   "w": "Maybe",
+   "start": 6.81,
+   "end": 7.1,
+   "beat": 1
+  },
+  {
+   "w": "five.",
+   "start": 7.12,
+   "end": 7.86,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 7.88,
+   "end": 8.0,
+   "beat": 1
+  },
+  {
+   "w": "writes",
+   "start": 7.98,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "down",
+   "start": 8.3,
+   "end": 8.52,
+   "beat": 1
+  },
+  {
+   "w": "five.",
+   "start": 8.54,
+   "end": 9.27,
+   "beat": 1
+  },
+  {
+   "w": "Five",
+   "start": 9.29,
+   "end": 9.675,
+   "beat": 2
+  },
+  {
+   "w": "calls.",
+   "start": 9.695,
+   "end": 10.28,
+   "beat": 2
+  },
+  {
+   "w": "Not",
+   "start": 10.3,
+   "end": 10.475,
+   "beat": 2
+  },
+  {
+   "w": "enough",
+   "start": 10.495,
+   "end": 10.715,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 10.735,
+   "end": 10.875,
+   "beat": 2
+  },
+  {
+   "w": "worry",
+   "start": 10.895,
+   "end": 11.195,
+   "beat": 2
+  },
+  {
+   "w": "about.",
+   "start": 11.215,
+   "end": 11.63,
+   "beat": 2
+  },
+  {
+   "w": "This",
+   "start": 11.65,
+   "end": 11.915,
+   "beat": 3
+  },
+  {
+   "w": "month,",
+   "start": 11.935,
+   "end": 12.46,
+   "beat": 3
+  },
+  {
+   "w": "his",
+   "start": 12.48,
+   "end": 12.635,
+   "beat": 3
+  },
+  {
+   "w": "AI",
+   "start": 12.655,
+   "end": 13.115,
+   "beat": 3
+  },
+  {
+   "w": "receptionist",
+   "start": 13.135,
+   "end": 13.755,
+   "beat": 3
+  },
+  {
+   "w": "answered",
+   "start": 13.775,
+   "end": 14.395,
+   "beat": 3
+  },
+  {
+   "w": "every",
+   "start": 14.415,
+   "end": 14.715,
+   "beat": 3
+  },
+  {
+   "w": "call,",
+   "start": 14.735,
+   "end": 15.16,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 15.18,
+   "end": 15.355,
+   "beat": 3
+  },
+  {
+   "w": "kept",
+   "start": 15.375,
+   "end": 15.595,
+   "beat": 3
+  },
+  {
+   "w": "count.",
+   "start": 15.615,
+   "end": 16.48,
+   "beat": 3
+  },
+  {
+   "w": "On",
+   "start": 16.5,
+   "end": 16.62,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 16.615,
+   "end": 16.755,
+   "beat": 4
+  },
+  {
+   "w": "first,",
+   "start": 16.775,
+   "end": 17.42,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 17.44,
+   "end": 17.56,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 17.575,
+   "end": 17.88,
+   "beat": 4
+  },
+  {
+   "w": "page",
+   "start": 17.9,
+   "end": 18.275,
+   "beat": 4
+  },
+  {
+   "w": "report",
+   "start": 18.295,
+   "end": 18.675,
+   "beat": 4
+  },
+  {
+   "w": "arrives.",
+   "start": 18.695,
+   "end": 19.38,
+   "beat": 4
+  },
+  {
+   "w": "23",
+   "start": 19.4,
+   "end": 20.035,
+   "beat": 4
+  },
+  {
+   "w": "calls",
+   "start": 20.055,
+   "end": 20.355,
+   "beat": 4
+  },
+  {
+   "w": "after",
+   "start": 20.375,
+   "end": 20.675,
+   "beat": 4
+  },
+  {
+   "w": "hours.",
+   "start": 20.695,
+   "end": 21.36,
+   "beat": 4
+  },
+  {
+   "w": "14",
+   "start": 21.38,
+   "end": 21.955,
+   "beat": 4
+  },
+  {
+   "w": "booked.",
+   "start": 21.975,
+   "end": 22.63,
+   "beat": 4
+  },
+  {
+   "w": "And",
+   "start": 22.65,
+   "end": 22.835,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 22.855,
+   "end": 23.155,
+   "beat": 5
+  },
+  {
+   "w": "line:",
+   "start": 23.175,
+   "end": 23.91,
+   "beat": 5
+  },
+  {
+   "w": "what",
+   "start": 23.93,
+   "end": 24.303,
+   "beat": 5
+  },
+  {
+   "w": "those",
+   "start": 24.323,
+   "end": 24.543,
+   "beat": 5
+  },
+  {
+   "w": "calls",
+   "start": 24.563,
+   "end": 24.95,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 24.97,
+   "end": 25.103,
+   "beat": 5
+  },
+  {
+   "w": "bookings",
+   "start": 25.123,
+   "end": 25.663,
+   "beat": 5
+  },
+  {
+   "w": "were",
+   "start": 25.683,
+   "end": 25.823,
+   "beat": 5
+  },
+  {
+   "w": "worth.",
+   "start": 25.843,
+   "end": 26.56,
+   "beat": 5
+  },
+  {
+   "w": "An",
+   "start": 26.58,
+   "end": 26.863,
+   "beat": 5
+  },
+  {
+   "w": "estimate,",
+   "start": 26.883,
+   "end": 27.4,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 27.42,
+   "end": 27.663,
+   "beat": 5
+  },
+  {
+   "w": "dollars.",
+   "start": 27.683,
+   "end": 28.883,
+   "beat": 5
+  },
+  {
+   "w": "Omar",
+   "start": 28.94,
+   "end": 29.503,
+   "beat": 6
+  },
+  {
+   "w": "looks",
+   "start": 29.523,
+   "end": 29.663,
+   "beat": 6
+  },
+  {
+   "w": "at",
+   "start": 29.683,
+   "end": 29.803,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 29.763,
+   "end": 29.903,
+   "beat": 6
+  },
+  {
+   "w": "line",
+   "start": 29.923,
+   "end": 30.223,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 30.243,
+   "end": 30.383,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.403,
+   "end": 30.623,
+   "beat": 6
+  },
+  {
+   "w": "long",
+   "start": 30.643,
+   "end": 30.863,
+   "beat": 6
+  },
+  {
+   "w": "time.",
+   "start": 30.883,
+   "end": 31.39,
+   "beat": 6
+  },
+  {
+   "w": "Then",
+   "start": 31.41,
+   "end": 31.753,
+   "beat": 6
+  },
+  {
+   "w": "at",
+   "start": 31.773,
+   "end": 31.893,
+   "beat": 6
+  },
+  {
+   "w": "his",
+   "start": 31.853,
+   "end": 31.993,
+   "beat": 6
+  },
+  {
+   "w": "notepad.",
+   "start": 32.013,
+   "end": 32.75,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 32.77,
+   "end": 32.953,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 32.973,
+   "end": 33.76,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 33.78,
+   "end": 33.913,
+   "beat": 7
+  },
+  {
+   "w": "cannot",
+   "start": 33.933,
+   "end": 34.313,
+   "beat": 7
+  },
+  {
+   "w": "manage",
+   "start": 34.333,
+   "end": 34.793,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 34.813,
+   "end": 34.953,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 34.973,
+   "end": 35.113,
+   "beat": 7
+  },
+  {
+   "w": "only",
+   "start": 35.133,
+   "end": 35.353,
+   "beat": 7
+  },
+  {
+   "w": "guess.",
+   "start": 35.373,
+   "end": 36.09,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 36.11,
+   "end": 36.313,
+   "beat": 8
+  },
+  {
+   "w": "happened",
+   "start": 36.333,
+   "end": 36.553,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 36.573,
+   "end": 36.713,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 36.733,
+   "end": 36.873,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 36.893,
+   "end": 37.113,
+   "beat": 8
+  },
+  {
+   "w": "after",
+   "start": 37.133,
+   "end": 37.353,
+   "beat": 8
+  },
+  {
+   "w": "six",
+   "start": 37.373,
+   "end": 37.673,
+   "beat": 8
+  },
+  {
+   "w": "this",
+   "start": 37.693,
+   "end": 38.79,
+   "beat": 8
+  },
+  {
+   "w": "month?",
+   "start": 38.81,
+   "end": 38.93,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 38.83,
+   "end": 38.95,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 38.853,
+   "end": 38.973,
+   "beat": 8
+  },
+  {
+   "w": "auto",
+   "start": 38.933,
+   "end": 39.25,
+   "beat": 8
+  },
+  {
+   "w": "glass",
+   "start": 39.27,
+   "end": 39.633,
+   "beat": 8
+  },
+  {
+   "w": "shop,",
+   "start": 39.653,
+   "end": 40.15,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 40.17,
+   "end": 40.753,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 40.773,
+   "end": 40.913,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 40.933,
+   "end": 41.313,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 41.333,
+   "end": 41.95,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 41.97,
+   "end": 42.113,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 42.133,
+   "end": 42.513,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 42.533,
+   "end": 43.153,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 43.173,
+   "end": 43.313,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 43.333,
+   "end": 43.793,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 43.813,
+   "end": 44.033,
+   "beat": 8
+  },
+  {
+   "w": "call",
+   "start": 44.053,
+   "end": 44.273,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.293,
+   "end": 44.433,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 44.453,
+   "end": 44.833,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 44.853,
+   "end": 44.993,
+   "beat": 8
+  },
+  {
+   "w": "work,",
+   "start": 45.013,
+   "end": 45.48,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.5,
+   "end": 45.633,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 45.653,
+   "end": 45.793,
+   "beat": 8
+  },
+  {
+   "w": "calls,",
+   "start": 45.813,
+   "end": 46.113,
+   "beat": 8
+  },
+  {
+   "w": "chats",
+   "start": 46.133,
+   "end": 46.824,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.844,
+   "end": 46.99,
+   "beat": 8
+  },
+  {
+   "w": "bookings",
+   "start": 47.01,
+   "end": 47.384,
+   "beat": 8
+  },
+  {
+   "w": "caught",
+   "start": 47.404,
+   "end": 47.624,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 47.644,
+   "end": 47.784,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 47.804,
+   "end": 47.944,
+   "beat": 8
+  },
+  {
+   "w": "each",
+   "start": 47.964,
+   "end": 48.184,
+   "beat": 8
+  },
+  {
+   "w": "month,",
+   "start": 48.204,
+   "end": 48.64,
+   "beat": 8
+  },
+  {
+   "w": "shown",
+   "start": 48.66,
+   "end": 48.984,
+   "beat": 8
+  },
+  {
+   "w": "as",
+   "start": 49.004,
+   "end": 49.17,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 49.19,
+   "end": 49.31,
+   "beat": 8
+  },
+  {
+   "w": "estimated",
+   "start": 49.324,
+   "end": 49.704,
+   "beat": 8
+  },
+  {
+   "w": "dollar",
+   "start": 49.724,
+   "end": 50.104,
+   "beat": 8
+  },
+  {
+   "w": "value",
+   "start": 50.124,
+   "end": 50.424,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 50.444,
+   "end": 50.584,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 50.604,
+   "end": 50.744,
+   "beat": 8
+  },
+  {
+   "w": "report.",
+   "start": 50.764,
+   "end": 51.5,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.52,
+   "end": 52.72,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "an auto glass shop at night, a windshield on a stand, Omar at a desk with a notepad, tag Example"
+   },
+   "end": 4.85
+  },
+  {
+   "i": 1,
+   "start": 4.85,
+   "word0": 17,
+   "v": {
+    "show": "the notepad: a five"
+   },
+   "end": 9.29
+  },
+  {
+   "i": 2,
+   "start": 9.29,
+   "word0": 30,
+   "v": {
+    "show": "Omar shrugs and turns off the lamp"
+   },
+   "end": 11.65
+  },
+  {
+   "i": 3,
+   "start": 11.65,
+   "word0": 37,
+   "v": {
+    "show": "a phone on the desk lighting up at night, call after call"
+   },
+   "end": 16.5
+  },
+  {
+   "i": 4,
+   "start": 16.5,
+   "word0": 48,
+   "v": {
+    "show": "his phone: the report, two numbers"
+   },
+   "end": 22.65
+  },
+  {
+   "i": 5,
+   "start": 22.65,
+   "word0": 62,
+   "v": {
+    "show": "the report: a highlighted line"
+   },
+   "end": 28.94
+  },
+  {
+   "i": 6,
+   "start": 28.94,
+   "word0": 76,
+   "v": {
+    "show": "Omar holding the phone beside the notepad with the five"
+   },
+   "end": 32.77
+  },
+  {
+   "i": 7,
+   "start": 32.77,
+   "word0": 89,
+   "v": {
+    "show": "night sky, the lesson card"
+   },
+   "end": 36.11
+  },
+  {
+   "i": 8,
+   "start": 36.11,
+   "word0": 98,
+   "v": {
+    "show": "feature visuals: the call answered, the booking, the monthly report with the estimate; then the Busier lockup"
+   },
+   "end": 53.545
+  }
+ ],
+ "hook": "Every month he guessed how many calls he missed after six. He guessed low.",
+ "series": "After hours",
+ "title": "The guess",
+ "end": {}
+}

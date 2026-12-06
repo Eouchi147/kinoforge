@@ -35,7 +35,7 @@
    }
   },
   {
-   "say": "On the first, a one page report arrives. Twenty three calls after hours. Fourteen booked.",
+   "say": "On the first, a one page report arrives. {23|Twenty three} calls after hours. {14|Fourteen} booked.",
    "v": {
     "show": "his phone: the report, two numbers"
    }

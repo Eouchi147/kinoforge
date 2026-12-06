@@ -1,0 +1,1600 @@
+{
+ "episode": "ah-windows-caller-three",
+ "accent": "#3f7fb8",
+ "handheld": 1.5,
+ "cast": {
+  "ruth": {
+   "seed": 26,
+   "hair": "bob",
+   "skin": 1,
+   "hairCol": "#c9c9cf",
+   "top": "#8a5a7a",
+   "bottom": "#3a3f4a"
+  },
+  "pavel": {
+   "seed": 58,
+   "hair": "buzz",
+   "skin": 2,
+   "hairCol": 1,
+   "top": "#3f7fb8",
+   "bottom": "#2b2f3c"
+  },
+  "nei": {
+   "seed": 37,
+   "hair": "curly",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#e2ad4b",
+   "bottom": "#3a4660"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Thursday",
+   "icon": "moon"
+  },
+  {
+   "at": "b0:Ruth",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "rain": true,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -80,
+       130,
+       1.0
+      ],
+      "to": [
+       0,
+       160,
+       1.1
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "Ruth",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "rain": true,
+      "tod": "dusk",
+      "wall": [
+       "#28303c",
+       "#a9a2b4",
+       "#e4e0ea"
+      ],
+      "sofa": "#8a5a7a",
+      "cushion": "#e2ad4b",
+      "rug": "#3a5a5a",
+      "toolbox": false,
+      "lamp": "on"
+     },
+     "people": [
+      {
+       "who": "ruth",
+       "x": 420,
+       "y": 1342,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       -150,
+       1.24
+      ],
+      "to": [
+       -80,
+       -170,
+       1.36
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "draft",
+      "text": "a draft",
+      "x": 700,
+      "y": 640,
+      "color": "#3f7fb8",
+      "icon": false,
+      "size": 64
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "rain": true,
+      "tod": "dusk",
+      "wall": [
+       "#28303c",
+       "#a9a2b4",
+       "#e4e0ea"
+      ],
+      "sofa": "#8a5a7a",
+      "cushion": "#e2ad4b",
+      "rug": "#3a5a5a",
+      "toolbox": false,
+      "lamp": "on"
+     },
+     "people": [
+      {
+       "who": "ruth",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       180,
+       -128,
+       1.5
+      ],
+      "to": [
+       184,
+       -132,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "ruth",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "form",
+      "title": "one form",
+      "icon": "doc",
+      "accent": "#8a5a7a",
+      "fields": [
+       "window",
+       "phone"
+      ],
+      "savedLabel": "three quotes"
+     },
+     "events": [
+      {
+       "at": "fills",
+       "do": "f0"
+      },
+      {
+       "at": "form",
+       "do": "f1"
+      },
+      {
+       "at": "three",
+       "do": "save"
+      }
+     ],
+     "stamps": [
+      {
+       "at": "one",
+       "text": "one form",
+       "x": 290,
+       "y": 520,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 56
+      },
+      {
+       "at": "promises",
+       "text": "promises three quotes",
+       "x": 290,
+       "y": 630,
+       "color": "#3f7fb8",
+       "icon": false,
+       "size": 42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "rain": true,
+      "tod": "night",
+      "wall": [
+       "#28303c",
+       "#a9a2b4",
+       "#e4e0ea"
+      ],
+      "sofa": "#8a5a7a",
+      "cushion": "#e2ad4b",
+      "rug": "#3a5a5a",
+      "toolbox": false,
+      "lamp": "on"
+     },
+     "people": [
+      {
+       "who": "ruth",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit",
+       "poses": [
+        {
+         "at": "six",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       184,
+       -132,
+       1.56
+      ],
+      "to": [
+       188,
+       -136,
+       1.62
+      ]
+     },
+     "insert": {
+      "hand": "ruth",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "call",
+      "name": "Three companies",
+      "color": "#e0483d"
+     },
+     "stamps": [
+      {
+       "at": "six",
+       "text": "six times",
+       "x": 290,
+       "y": 520,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 60
+      },
+      {
+       "at": "racing",
+       "text": "racing each other",
+       "x": 290,
+       "y": 630,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#2b2f3c"
+     },
+     "set": {
+      "tod": "night",
+      "rain": true,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": "window and door",
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "people": [
+      {
+       "who": "pavel",
+       "x": 250,
+       "y": 1670,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       240,
+       1.24
+      ],
+      "to": [
+       -120,
+       258,
+       1.4
+      ],
+      "ease": "sine"
+     },
+     "stamps": [
+      {
+       "at": "one",
+       "text": "one of them",
+       "x": 330,
+       "y": 560,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 52
+      },
+      {
+       "at": "caller",
+       "text": "caller number three",
+       "x": 330,
+       "y": 670,
+       "color": "#3f7fb8",
+       "icon": false,
+       "size": 46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": -1,
+      "wiper": "wall",
+      "wiperColor": "#28303c"
+     },
+     "set": {
+      "variant": "living",
+      "rain": true,
+      "tod": "night",
+      "wall": [
+       "#28303c",
+       "#a9a2b4",
+       "#e4e0ea"
+      ],
+      "sofa": "#8a5a7a",
+      "cushion": "#e2ad4b",
+      "rug": "#3a5a5a",
+      "toolbox": false,
+      "lamp": "on"
+     },
+     "people": [
+      {
+       "who": "ruth",
+       "x": 330,
+       "y": 1342,
+       "pose": "back"
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       -170,
+       1.36
+      ],
+      "to": [
+       -60,
+       -150,
+       1.26
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "stopped",
+      "text": "stopped picking up",
+      "x": 700,
+      "y": 640,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 48
+     }
+    },
+    {
+     "at": "Pavel",
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.5,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#2b2f3c"
+     },
+     "set": {
+      "tod": "night",
+      "rain": true,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": null,
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "people": [
+      {
+       "who": "pavel",
+       "x": 250,
+       "y": 1670,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -130,
+       262,
+       1.5
+      ],
+      "to": [
+       -126,
+       258,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "pavel",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "call",
+      "name": "Ruth",
+      "color": "#3f7fb8"
+     },
+     "events": [
+      {
+       "at": "message",
+       "do": "voicemail"
+      },
+      {
+       "at": "hear",
+       "do": "hangup"
+      }
+     ],
+     "stamp": {
+      "at": "never",
+      "text": "never hear",
+      "x": 290,
+      "y": 520,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 56
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "living",
+      "tod": "day",
+      "wall": [
+       "#2a3430",
+       "#b4c0a8",
+       "#eaf0e2"
+      ],
+      "sofa": "#c8823a",
+      "cushion": "#3f7fb8",
+      "rug": "#6a4a4a",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "people": [
+      {
+       "who": "nei",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       180,
+       -128,
+       1.5
+      ],
+      "to": [
+       184,
+       -132,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "nei",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "website",
+      "title": "window and door",
+      "trade": "window",
+      "cta": "Open",
+      "accent": "#3f7fb8",
+      "heroBg": "#dfeaf4"
+     },
+     "stamps": [
+      {
+       "at": "week",
+       "text": "A week later",
+       "x": 290,
+       "y": 520,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 50
+      },
+      {
+       "at": "neighbour",
+       "text": "her neighbour",
+       "x": 290,
+       "y": 630,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 50
+      },
+      {
+       "at": "own",
+       "text": "Pavel's own website",
+       "x": 290,
+       "y": 740,
+       "color": "#3f7fb8",
+       "icon": false,
+       "size": 42
+      }
+     ]
+    },
+    {
+     "at": "fills",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "day",
+      "wall": [
+       "#2a3430",
+       "#b4c0a8",
+       "#eaf0e2"
+      ],
+      "sofa": "#c8823a",
+      "cushion": "#3f7fb8",
+      "rug": "#6a4a4a",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "people": [
+      {
+       "who": "nei",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       184,
+       -132,
+       1.56
+      ],
+      "to": [
+       188,
+       -136,
+       1.62
+      ]
+     },
+     "insert": {
+      "hand": "nei",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "fresh": true,
+      "screen": "form",
+      "title": "window and door",
+      "icon": "doc",
+      "accent": "#3f7fb8",
+      "fields": [
+       "window",
+       "phone"
+      ],
+      "savedLabel": "sent"
+     },
+     "events": [
+      {
+       "at": "fills",
+       "do": "f0"
+      },
+      {
+       "at": "form",
+       "do": "f1"
+      },
+      {
+       "at": "there",
+       "do": "save"
+      }
+     ],
+     "stamp": {
+      "at": "form",
+      "text": "the form there",
+      "x": 290,
+      "y": 630,
+      "color": "#3f7fb8",
+      "icon": false,
+      "size": 50
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#2b2f3c"
+     },
+     "set": {
+      "tod": "day",
+      "rain": false,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": null,
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "people": [
+      {
+       "who": "pavel",
+       "x": 250,
+       "y": 1670,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -130,
+       262,
+       1.5
+      ],
+      "to": [
+       -126,
+       258,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "pavel",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "n0",
+        "icon": "doc",
+        "title": "request",
+        "sub": "one phone",
+        "color": "#3f7fb8"
+       }
+      ],
+      "wall1": "#2a4a6a",
+      "wall2": "#8fb8cf"
+     },
+     "events": [
+      {
+       "at": "request",
+       "do": "n0"
+      }
+     ],
+     "stamps": [
+      {
+       "at": "one",
+       "text": "to one phone",
+       "x": 290,
+       "y": 520,
+       "color": "#3f7fb8",
+       "icon": false,
+       "size": 52
+      },
+      {
+       "at": "Nobody",
+       "text": "Nobody is racing",
+       "x": 290,
+       "y": 630,
+       "color": "#23a26b",
+       "icon": false,
+       "size": 46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.45,
+      "dir": -1,
+      "wiper": "wall",
+      "wiperColor": "#2a3430"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "day",
+      "wall": [
+       "#2a3430",
+       "#b4c0a8",
+       "#eaf0e2"
+      ],
+      "sofa": "#c8823a",
+      "cushion": "#3f7fb8",
+      "rug": "#6a4a4a",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "people": [
+      {
+       "who": "nei",
+       "x": 560,
+       "y": 1342,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -140,
+       1.3
+      ],
+      "to": [
+       50,
+       -150,
+       1.4
+      ],
+      "ease": "sine"
+     },
+     "stamps": [
+      {
+       "at": "once",
+       "text": "He calls once",
+       "x": 640,
+       "y": 600,
+       "color": "#3f7fb8",
+       "icon": false,
+       "size": 54
+      },
+      {
+       "at": "She",
+       "text": "She picks up",
+       "x": 640,
+       "y": 710,
+       "color": "#23a26b",
+       "icon": false,
+       "size": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 75,
+      "tint": "#3f7fb8"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "directly",
+       "alone"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "day",
+      "rain": false,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": "window and door",
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "people": [
+      {
+       "who": "pavel",
+       "x": 250,
+       "y": 1670,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       240,
+       1.24
+      ],
+      "to": [
+       -140,
+       250,
+       1.3
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "go",
+      "text": "Where do requests go?",
+      "x": 330,
+      "y": 600,
+      "color": "#3f7fb8",
+      "icon": false,
+      "size": 50
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "rain": false,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": "window and door",
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "people": [
+      {
+       "who": "pavel",
+       "x": 250,
+       "y": 1670,
+       "pose": "cheer"
+      }
+     ],
+     "cam": {
+      "from": [
+       -140,
+       250,
+       1.3
+      ],
+      "to": [
+       -126,
+       260,
+       1.4
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "your#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "rain": false,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": null,
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "window and door",
+      "trade": "window",
+      "cta": "Open",
+      "accent": "#3f7fb8",
+      "heroBg": "#dfeaf4",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your own website",
+      "size": 56
+     },
+     "events": [],
+     "lead": 6
+    },
+    {
+     "at": "where#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "rain": false,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": null,
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "n0",
+        "icon": "doc",
+        "title": "request",
+        "sub": "saved",
+        "color": "#3f7fb8"
+       },
+       {
+        "ev": "n1",
+        "icon": "phone",
+        "title": "sent to you",
+        "color": "#23a26b"
+       }
+      ],
+      "wall1": "#2a4a6a",
+      "wall2": "#8fb8cf",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "where every request is saved and sent to you",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "saved",
+       "do": "n0"
+      },
+      {
+       "at": "sent",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "and#3",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "rain": false,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": null,
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "customers",
+      "title": "customer list",
+      "accent": "#3f7fb8",
+      "old": 0,
+      "rows": [
+       {
+        "icon": "doc",
+        "ev": "r0"
+       },
+       {
+        "icon": "doc",
+        "ev": "r1"
+       },
+       {
+        "icon": "doc",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your customer list stays yours",
+      "size": 56
+     },
+     "events": [
+      {
+       "at": "customer",
+       "do": "r0"
+      },
+      {
+       "at": "list",
+       "do": "r1"
+      },
+      {
+       "at": "stays",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "deleted",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "rain": false,
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#b5542f",
+        "facade": "#7f8a9a"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#3f6a8a",
+        "facade": "#9a948a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#84807a"
+       }
+      ],
+      "van": {
+       "word": null,
+       "x": 560,
+       "y": 1700,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#3f7fb8"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "customer list",
+      "icon": "doc",
+      "accent": "#3f7fb8",
+      "rows": [
+       {
+        "label": "deleted on request",
+        "ev": "r0"
+       },
+       {
+        "label": "never sold",
+        "ev": "r1"
+       },
+       {
+        "label": "never shared",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "deleted on request, never sold or shared",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "deleted",
+       "do": "r0"
+      },
+      {
+       "at": "sold",
+       "do": "r1"
+      },
+      {
+       "at": "shared",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 77,
+      "tint": "#3f7fb8",
+      "sunX": 760,
+      "sunY": 520
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

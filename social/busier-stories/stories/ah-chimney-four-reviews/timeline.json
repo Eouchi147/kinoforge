@@ -1,0 +1,1001 @@
+{
+ "duration": 53.734,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.3,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "October,",
+   "start": 0.54,
+   "end": 1.17,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 1.19,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 1.42,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "cold",
+   "start": 1.66,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "night.",
+   "start": 1.98,
+   "end": 2.59,
+   "beat": 0
+  },
+  {
+   "w": "All",
+   "start": 2.61,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "over",
+   "start": 2.78,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "town,",
+   "start": 3.1,
+   "end": 3.59,
+   "beat": 0
+  },
+  {
+   "w": "people",
+   "start": 3.61,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 3.82,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "searching",
+   "start": 3.98,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 4.3,
+   "end": 4.42,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.38,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "chimney",
+   "start": 4.54,
+   "end": 4.95,
+   "beat": 0
+  },
+  {
+   "w": "sweep.",
+   "start": 4.97,
+   "end": 5.46,
+   "beat": 0
+  },
+  {
+   "w": "Arlo",
+   "start": 5.48,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "has",
+   "start": 5.9,
+   "end": 6.02,
+   "beat": 1
+  },
+  {
+   "w": "swept",
+   "start": 5.98,
+   "end": 6.2,
+   "beat": 1
+  },
+  {
+   "w": "chimneys",
+   "start": 6.22,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "here",
+   "start": 6.7,
+   "end": 6.88,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 6.9,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "twenty",
+   "start": 7.18,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "years.",
+   "start": 7.42,
+   "end": 8.03,
+   "beat": 1
+  },
+  {
+   "w": "His",
+   "start": 8.05,
+   "end": 8.17,
+   "beat": 1
+  },
+  {
+   "w": "customers",
+   "start": 8.14,
+   "end": 8.6,
+   "beat": 1
+  },
+  {
+   "w": "send",
+   "start": 8.62,
+   "end": 8.84,
+   "beat": 1
+  },
+  {
+   "w": "him",
+   "start": 8.86,
+   "end": 9.0,
+   "beat": 1
+  },
+  {
+   "w": "cards",
+   "start": 9.02,
+   "end": 9.35,
+   "beat": 1
+  },
+  {
+   "w": "at",
+   "start": 9.37,
+   "end": 9.49,
+   "beat": 1
+  },
+  {
+   "w": "Christmas.",
+   "start": 9.42,
+   "end": 10.11,
+   "beat": 1
+  },
+  {
+   "w": "Online,",
+   "start": 10.13,
+   "end": 10.9,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 10.92,
+   "end": 11.04,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 11.02,
+   "end": 11.25,
+   "beat": 2
+  },
+  {
+   "w": "four",
+   "start": 11.27,
+   "end": 11.56,
+   "beat": 2
+  },
+  {
+   "w": "reviews.",
+   "start": 11.58,
+   "end": 12.42,
+   "beat": 2
+  },
+  {
+   "w": "One",
+   "start": 12.44,
+   "end": 12.6,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.62,
+   "end": 12.74,
+   "beat": 2
+  },
+  {
+   "w": "from",
+   "start": 12.7,
+   "end": 12.84,
+   "beat": 2
+  },
+  {
+   "w": "his",
+   "start": 12.86,
+   "end": 13.0,
+   "beat": 2
+  },
+  {
+   "w": "mother.",
+   "start": 13.02,
+   "end": 13.49,
+   "beat": 2
+  },
+  {
+   "w": "A",
+   "start": 13.51,
+   "end": 13.64,
+   "beat": 3
+  },
+  {
+   "w": "new",
+   "start": 13.66,
+   "end": 13.8,
+   "beat": 3
+  },
+  {
+   "w": "company",
+   "start": 13.82,
+   "end": 14.12,
+   "beat": 3
+  },
+  {
+   "w": "across",
+   "start": 14.14,
+   "end": 14.44,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 14.46,
+   "end": 14.58,
+   "beat": 3
+  },
+  {
+   "w": "river",
+   "start": 14.54,
+   "end": 14.84,
+   "beat": 3
+  },
+  {
+   "w": "opened",
+   "start": 14.86,
+   "end": 15.16,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 15.18,
+   "end": 15.32,
+   "beat": 3
+  },
+  {
+   "w": "spring.",
+   "start": 15.34,
+   "end": 15.8,
+   "beat": 3
+  },
+  {
+   "w": "It",
+   "start": 15.82,
+   "end": 15.96,
+   "beat": 3
+  },
+  {
+   "w": "has",
+   "start": 15.98,
+   "end": 16.28,
+   "beat": 3
+  },
+  {
+   "w": "ninety.",
+   "start": 16.3,
+   "end": 16.83,
+   "beat": 3
+  },
+  {
+   "w": "Tonight,",
+   "start": 16.85,
+   "end": 17.35,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 17.37,
+   "end": 17.525,
+   "beat": 4
+  },
+  {
+   "w": "family",
+   "start": 17.545,
+   "end": 17.845,
+   "beat": 4
+  },
+  {
+   "w": "picks",
+   "start": 17.865,
+   "end": 18.165,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 18.185,
+   "end": 18.325,
+   "beat": 4
+  },
+  {
+   "w": "ninety.",
+   "start": 18.345,
+   "end": 18.92,
+   "beat": 4
+  },
+  {
+   "w": "They",
+   "start": 18.94,
+   "end": 19.06,
+   "beat": 4
+  },
+  {
+   "w": "never",
+   "start": 19.065,
+   "end": 19.205,
+   "beat": 4
+  },
+  {
+   "w": "scroll",
+   "start": 19.225,
+   "end": 19.525,
+   "beat": 4
+  },
+  {
+   "w": "down",
+   "start": 19.545,
+   "end": 19.685,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 19.705,
+   "end": 19.825,
+   "beat": 4
+  },
+  {
+   "w": "Arlo.",
+   "start": 19.785,
+   "end": 20.39,
+   "beat": 4
+  },
+  {
+   "w": "His",
+   "start": 20.41,
+   "end": 20.565,
+   "beat": 5
+  },
+  {
+   "w": "customers",
+   "start": 20.585,
+   "end": 21.045,
+   "beat": 5
+  },
+  {
+   "w": "would",
+   "start": 21.065,
+   "end": 21.205,
+   "beat": 5
+  },
+  {
+   "w": "say",
+   "start": 21.225,
+   "end": 21.365,
+   "beat": 5
+  },
+  {
+   "w": "kind",
+   "start": 21.385,
+   "end": 21.685,
+   "beat": 5
+  },
+  {
+   "w": "things.",
+   "start": 21.705,
+   "end": 22.24,
+   "beat": 5
+  },
+  {
+   "w": "Nobody",
+   "start": 22.26,
+   "end": 22.565,
+   "beat": 5
+  },
+  {
+   "w": "ever",
+   "start": 22.585,
+   "end": 22.805,
+   "beat": 5
+  },
+  {
+   "w": "asked",
+   "start": 22.825,
+   "end": 23.62,
+   "beat": 5
+  },
+  {
+   "w": "them.",
+   "start": 23.64,
+   "end": 23.76,
+   "beat": 5
+  },
+  {
+   "w": "So",
+   "start": 23.66,
+   "end": 23.78,
+   "beat": 6
+  },
+  {
+   "w": "his",
+   "start": 23.785,
+   "end": 24.005,
+   "beat": 6
+  },
+  {
+   "w": "past",
+   "start": 24.025,
+   "end": 24.245,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 24.265,
+   "end": 24.725,
+   "beat": 6
+  },
+  {
+   "w": "are",
+   "start": 24.745,
+   "end": 24.885,
+   "beat": 6
+  },
+  {
+   "w": "asked.",
+   "start": 24.905,
+   "end": 25.4,
+   "beat": 6
+  },
+  {
+   "w": "Once,",
+   "start": 25.42,
+   "end": 26.1,
+   "beat": 6
+  },
+  {
+   "w": "by",
+   "start": 26.12,
+   "end": 26.437,
+   "beat": 6
+  },
+  {
+   "w": "email,",
+   "start": 26.457,
+   "end": 26.93,
+   "beat": 6
+  },
+  {
+   "w": "with",
+   "start": 26.95,
+   "end": 27.157,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 27.177,
+   "end": 27.317,
+   "beat": 6
+  },
+  {
+   "w": "same",
+   "start": 27.337,
+   "end": 27.477,
+   "beat": 6
+  },
+  {
+   "w": "words",
+   "start": 27.497,
+   "end": 27.877,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 27.897,
+   "end": 28.037,
+   "beat": 6
+  },
+  {
+   "w": "everyone.",
+   "start": 28.057,
+   "end": 28.82,
+   "beat": 6
+  },
+  {
+   "w": "And",
+   "start": 28.84,
+   "end": 28.997,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 29.017,
+   "end": 29.237,
+   "beat": 7
+  },
+  {
+   "w": "by",
+   "start": 29.257,
+   "end": 29.477,
+   "beat": 7
+  },
+  {
+   "w": "one,",
+   "start": 29.497,
+   "end": 29.93,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 29.95,
+   "end": 30.07,
+   "beat": 7
+  },
+  {
+   "w": "Christmas",
+   "start": 29.977,
+   "end": 30.517,
+   "beat": 7
+  },
+  {
+   "w": "cards",
+   "start": 30.537,
+   "end": 30.84,
+   "beat": 7
+  },
+  {
+   "w": "turn",
+   "start": 30.86,
+   "end": 31.157,
+   "beat": 7
+  },
+  {
+   "w": "into",
+   "start": 31.177,
+   "end": 31.397,
+   "beat": 7
+  },
+  {
+   "w": "stars.",
+   "start": 31.417,
+   "end": 32.14,
+   "beat": 7
+  },
+  {
+   "w": "The",
+   "start": 32.16,
+   "end": 32.28,
+   "beat": 8
+  },
+  {
+   "w": "lesson:",
+   "start": 32.297,
+   "end": 33.16,
+   "beat": 8
+  },
+  {
+   "w": "happy",
+   "start": 33.18,
+   "end": 33.477,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 33.497,
+   "end": 34.037,
+   "beat": 8
+  },
+  {
+   "w": "are",
+   "start": 34.057,
+   "end": 34.197,
+   "beat": 8
+  },
+  {
+   "w": "quiet,",
+   "start": 34.217,
+   "end": 34.72,
+   "beat": 8
+  },
+  {
+   "w": "until",
+   "start": 34.74,
+   "end": 35.077,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 35.097,
+   "end": 35.237,
+   "beat": 8
+  },
+  {
+   "w": "ask.",
+   "start": 35.257,
+   "end": 36.01,
+   "beat": 8
+  },
+  {
+   "w": "How",
+   "start": 36.03,
+   "end": 36.271,
+   "beat": 9
+  },
+  {
+   "w": "many",
+   "start": 36.291,
+   "end": 36.431,
+   "beat": 9
+  },
+  {
+   "w": "of",
+   "start": 36.451,
+   "end": 36.591,
+   "beat": 9
+  },
+  {
+   "w": "your",
+   "start": 36.611,
+   "end": 36.751,
+   "beat": 9
+  },
+  {
+   "w": "best",
+   "start": 36.771,
+   "end": 36.991,
+   "beat": 9
+  },
+  {
+   "w": "customers",
+   "start": 37.011,
+   "end": 37.631,
+   "beat": 9
+  },
+  {
+   "w": "were",
+   "start": 37.651,
+   "end": 37.871,
+   "beat": 9
+  },
+  {
+   "w": "never",
+   "start": 37.891,
+   "end": 38.111,
+   "beat": 9
+  },
+  {
+   "w": "asked?",
+   "start": 38.131,
+   "end": 38.89,
+   "beat": 9
+  },
+  {
+   "w": "For",
+   "start": 38.91,
+   "end": 39.03,
+   "beat": 9
+  },
+  {
+   "w": "a",
+   "start": 39.011,
+   "end": 39.131,
+   "beat": 9
+  },
+  {
+   "w": "chimney",
+   "start": 39.091,
+   "end": 39.471,
+   "beat": 9
+  },
+  {
+   "w": "sweep,",
+   "start": 39.491,
+   "end": 40.03,
+   "beat": 9
+  },
+  {
+   "w": "Busier",
+   "start": 40.05,
+   "end": 40.751,
+   "beat": 9
+  },
+  {
+   "w": "is",
+   "start": 40.771,
+   "end": 40.911,
+   "beat": 9
+  },
+  {
+   "w": "one",
+   "start": 40.931,
+   "end": 41.311,
+   "beat": 9
+  },
+  {
+   "w": "system:",
+   "start": 41.331,
+   "end": 41.91,
+   "beat": 9
+  },
+  {
+   "w": "every",
+   "start": 41.93,
+   "end": 42.191,
+   "beat": 9
+  },
+  {
+   "w": "customer",
+   "start": 42.211,
+   "end": 42.671,
+   "beat": 9
+  },
+  {
+   "w": "who",
+   "start": 42.691,
+   "end": 42.831,
+   "beat": 9
+  },
+  {
+   "w": "books",
+   "start": 42.851,
+   "end": 43.231,
+   "beat": 9
+  },
+  {
+   "w": "asked",
+   "start": 43.251,
+   "end": 43.551,
+   "beat": 9
+  },
+  {
+   "w": "for",
+   "start": 43.571,
+   "end": 43.691,
+   "beat": 9
+  },
+  {
+   "w": "a",
+   "start": 43.651,
+   "end": 43.791,
+   "beat": 9
+  },
+  {
+   "w": "review",
+   "start": 43.811,
+   "end": 44.191,
+   "beat": 9
+  },
+  {
+   "w": "after",
+   "start": 44.211,
+   "end": 44.351,
+   "beat": 9
+  },
+  {
+   "w": "their",
+   "start": 44.371,
+   "end": 44.511,
+   "beat": 9
+  },
+  {
+   "w": "appointment,",
+   "start": 44.531,
+   "end": 45.29,
+   "beat": 9
+  },
+  {
+   "w": "and",
+   "start": 45.31,
+   "end": 45.55,
+   "beat": 9
+  },
+  {
+   "w": "your",
+   "start": 45.57,
+   "end": 45.694,
+   "beat": 9
+  },
+  {
+   "w": "past",
+   "start": 45.714,
+   "end": 45.934,
+   "beat": 9
+  },
+  {
+   "w": "customers",
+   "start": 45.954,
+   "end": 46.494,
+   "beat": 9
+  },
+  {
+   "w": "asked",
+   "start": 46.514,
+   "end": 46.814,
+   "beat": 9
+  },
+  {
+   "w": "the",
+   "start": 46.834,
+   "end": 46.974,
+   "beat": 9
+  },
+  {
+   "w": "same",
+   "start": 46.994,
+   "end": 47.214,
+   "beat": 9
+  },
+  {
+   "w": "way,",
+   "start": 47.234,
+   "end": 47.49,
+   "beat": 9
+  },
+  {
+   "w": "once,",
+   "start": 47.51,
+   "end": 48.094,
+   "beat": 9
+  },
+  {
+   "w": "by",
+   "start": 48.114,
+   "end": 48.254,
+   "beat": 9
+  },
+  {
+   "w": "email.",
+   "start": 48.274,
+   "end": 49.04,
+   "beat": 9
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.06,
+   "end": 50.26,
+   "beat": 9
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "rooftops and chimneys at night, the first smoke, a phone with a search, tag Example"
+   },
+   "end": 5.48
+  },
+  {
+   "i": 1,
+   "start": 5.48,
+   "word0": 17,
+   "v": {
+    "show": "Arlo on a roof with a brush; a shelf of cards"
+   },
+   "end": 10.13
+  },
+  {
+   "i": 2,
+   "start": 10.13,
+   "word0": 32,
+   "v": {
+    "show": "a search result: four reviews"
+   },
+   "end": 13.51
+  },
+  {
+   "i": 3,
+   "start": 13.51,
+   "word0": 42,
+   "v": {
+    "show": "the second result: ninety reviews"
+   },
+   "end": 16.85
+  },
+  {
+   "i": 4,
+   "start": 16.85,
+   "word0": 54,
+   "v": {
+    "show": "a family on a couch by a cold fireplace, a thumb on the first result"
+   },
+   "end": 20.41
+  },
+  {
+   "i": 5,
+   "start": 20.41,
+   "word0": 66,
+   "v": {
+    "show": "the shelf of Christmas cards"
+   },
+   "end": 23.66
+  },
+  {
+   "i": 6,
+   "start": 23.66,
+   "word0": 76,
+   "v": {
+    "show": "a phone: one email, a review link"
+   },
+   "end": 28.84
+  },
+  {
+   "i": 7,
+   "start": 28.84,
+   "word0": 91,
+   "v": {
+    "show": "cards on the shelf, stars rising from them"
+   },
+   "end": 32.16
+  },
+  {
+   "i": 8,
+   "start": 32.16,
+   "word0": 101,
+   "v": {
+    "show": "night sky over the roofs, the lesson card"
+   },
+   "end": 36.03
+  },
+  {
+   "i": 9,
+   "start": 36.03,
+   "word0": 110,
+   "v": {
+    "show": "feature visuals: the review request after an appointment, past customers asked, the same words for everyone; then the Busier lockup"
+   },
+   "end": 50.934
+  }
+ ],
+ "hook": "Twenty years of clean chimneys. Four reviews. One of them from his mother.",
+ "series": "After hours",
+ "title": "Twenty years, four reviews",
+ "end": {}
+}

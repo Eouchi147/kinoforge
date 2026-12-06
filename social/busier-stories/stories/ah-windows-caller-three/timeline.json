@@ -1,0 +1,1001 @@
+{
+ "duration": 58.214,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "rainy",
+   "start": 0.7,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "Thursday",
+   "start": 1.18,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "evening.",
+   "start": 1.74,
+   "end": 2.46,
+   "beat": 0
+  },
+  {
+   "w": "Ruth",
+   "start": 2.48,
+   "end": 2.84,
+   "beat": 0
+  },
+  {
+   "w": "has",
+   "start": 2.86,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 3.02,
+   "end": 3.14,
+   "beat": 0
+  },
+  {
+   "w": "draft",
+   "start": 3.1,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 3.58,
+   "end": 3.7,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 3.66,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "living",
+   "start": 3.82,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "room",
+   "start": 4.06,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "window.",
+   "start": 4.38,
+   "end": 5.12,
+   "beat": 0
+  },
+  {
+   "w": "She",
+   "start": 5.14,
+   "end": 5.36,
+   "beat": 1
+  },
+  {
+   "w": "fills",
+   "start": 5.38,
+   "end": 5.72,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 5.74,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 5.9,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "form,",
+   "start": 6.14,
+   "end": 6.54,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 6.56,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 6.7,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "website",
+   "start": 6.86,
+   "end": 7.37,
+   "beat": 1
+  },
+  {
+   "w": "that",
+   "start": 7.39,
+   "end": 7.51,
+   "beat": 1
+  },
+  {
+   "w": "promises",
+   "start": 7.5,
+   "end": 7.96,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 7.98,
+   "end": 8.33,
+   "beat": 1
+  },
+  {
+   "w": "quotes.",
+   "start": 8.35,
+   "end": 9.26,
+   "beat": 1
+  },
+  {
+   "w": "By",
+   "start": 9.28,
+   "end": 9.522,
+   "beat": 2
+  },
+  {
+   "w": "nine,",
+   "start": 9.542,
+   "end": 10.08,
+   "beat": 2
+  },
+  {
+   "w": "her",
+   "start": 10.1,
+   "end": 10.27,
+   "beat": 2
+  },
+  {
+   "w": "phone",
+   "start": 10.29,
+   "end": 10.562,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 10.582,
+   "end": 10.722,
+   "beat": 2
+  },
+  {
+   "w": "rung",
+   "start": 10.742,
+   "end": 11.122,
+   "beat": 2
+  },
+  {
+   "w": "six",
+   "start": 11.142,
+   "end": 11.37,
+   "beat": 2
+  },
+  {
+   "w": "times.",
+   "start": 11.39,
+   "end": 12.28,
+   "beat": 2
+  },
+  {
+   "w": "Three",
+   "start": 12.3,
+   "end": 12.562,
+   "beat": 2
+  },
+  {
+   "w": "companies",
+   "start": 12.582,
+   "end": 13.042,
+   "beat": 2
+  },
+  {
+   "w": "are",
+   "start": 13.062,
+   "end": 13.282,
+   "beat": 2
+  },
+  {
+   "w": "racing",
+   "start": 13.302,
+   "end": 13.762,
+   "beat": 2
+  },
+  {
+   "w": "each",
+   "start": 13.782,
+   "end": 14.002,
+   "beat": 2
+  },
+  {
+   "w": "other.",
+   "start": 14.022,
+   "end": 14.55,
+   "beat": 2
+  },
+  {
+   "w": "Pavel",
+   "start": 14.57,
+   "end": 15.042,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 15.062,
+   "end": 15.202,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 15.222,
+   "end": 15.362,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 15.382,
+   "end": 15.502,
+   "beat": 3
+  },
+  {
+   "w": "them.",
+   "start": 15.52,
+   "end": 15.97,
+   "beat": 3
+  },
+  {
+   "w": "Tonight,",
+   "start": 15.99,
+   "end": 16.57,
+   "beat": 3
+  },
+  {
+   "w": "he",
+   "start": 16.59,
+   "end": 16.71,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 16.662,
+   "end": 16.802,
+   "beat": 3
+  },
+  {
+   "w": "caller",
+   "start": 16.822,
+   "end": 17.202,
+   "beat": 3
+  },
+  {
+   "w": "number",
+   "start": 17.222,
+   "end": 17.522,
+   "beat": 3
+  },
+  {
+   "w": "three.",
+   "start": 17.542,
+   "end": 18.34,
+   "beat": 3
+  },
+  {
+   "w": "Ruth",
+   "start": 18.36,
+   "end": 18.88,
+   "beat": 4
+  },
+  {
+   "w": "has",
+   "start": 18.9,
+   "end": 19.02,
+   "beat": 4
+  },
+  {
+   "w": "stopped",
+   "start": 18.956,
+   "end": 19.256,
+   "beat": 4
+  },
+  {
+   "w": "picking",
+   "start": 19.276,
+   "end": 20.16,
+   "beat": 4
+  },
+  {
+   "w": "up.",
+   "start": 20.18,
+   "end": 20.3,
+   "beat": 4
+  },
+  {
+   "w": "Pavel",
+   "start": 20.2,
+   "end": 20.616,
+   "beat": 4
+  },
+  {
+   "w": "leaves",
+   "start": 20.636,
+   "end": 20.856,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 20.876,
+   "end": 20.996,
+   "beat": 4
+  },
+  {
+   "w": "message",
+   "start": 20.956,
+   "end": 21.336,
+   "beat": 4
+  },
+  {
+   "w": "she",
+   "start": 21.356,
+   "end": 21.496,
+   "beat": 4
+  },
+  {
+   "w": "will",
+   "start": 21.516,
+   "end": 21.736,
+   "beat": 4
+  },
+  {
+   "w": "never",
+   "start": 21.756,
+   "end": 22.056,
+   "beat": 4
+  },
+  {
+   "w": "hear.",
+   "start": 22.076,
+   "end": 22.83,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 22.85,
+   "end": 22.97,
+   "beat": 5
+  },
+  {
+   "w": "week",
+   "start": 22.956,
+   "end": 23.256,
+   "beat": 5
+  },
+  {
+   "w": "later,",
+   "start": 23.276,
+   "end": 23.79,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 23.81,
+   "end": 23.93,
+   "beat": 5
+  },
+  {
+   "w": "neighbour",
+   "start": 23.916,
+   "end": 24.296,
+   "beat": 5
+  },
+  {
+   "w": "finds",
+   "start": 24.316,
+   "end": 24.57,
+   "beat": 5
+  },
+  {
+   "w": "Pavel's",
+   "start": 24.59,
+   "end": 25.176,
+   "beat": 5
+  },
+  {
+   "w": "own",
+   "start": 25.196,
+   "end": 25.336,
+   "beat": 5
+  },
+  {
+   "w": "website,",
+   "start": 25.356,
+   "end": 25.896,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 25.916,
+   "end": 26.08,
+   "beat": 5
+  },
+  {
+   "w": "fills",
+   "start": 26.1,
+   "end": 26.376,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 26.396,
+   "end": 26.516,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 26.476,
+   "end": 26.616,
+   "beat": 5
+  },
+  {
+   "w": "form",
+   "start": 26.636,
+   "end": 26.936,
+   "beat": 5
+  },
+  {
+   "w": "there.",
+   "start": 26.956,
+   "end": 27.46,
+   "beat": 5
+  },
+  {
+   "w": "That",
+   "start": 27.48,
+   "end": 27.9,
+   "beat": 6
+  },
+  {
+   "w": "request",
+   "start": 27.92,
+   "end": 28.276,
+   "beat": 6
+  },
+  {
+   "w": "goes",
+   "start": 28.296,
+   "end": 28.516,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 28.536,
+   "end": 28.756,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 28.776,
+   "end": 29.0,
+   "beat": 6
+  },
+  {
+   "w": "phone.",
+   "start": 29.02,
+   "end": 29.7,
+   "beat": 6
+  },
+  {
+   "w": "His.",
+   "start": 29.72,
+   "end": 30.52,
+   "beat": 6
+  },
+  {
+   "w": "Nobody",
+   "start": 30.54,
+   "end": 30.996,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 31.016,
+   "end": 31.156,
+   "beat": 6
+  },
+  {
+   "w": "racing.",
+   "start": 31.176,
+   "end": 32.11,
+   "beat": 6
+  },
+  {
+   "w": "He",
+   "start": 32.13,
+   "end": 32.276,
+   "beat": 7
+  },
+  {
+   "w": "calls",
+   "start": 32.296,
+   "end": 32.596,
+   "beat": 7
+  },
+  {
+   "w": "once.",
+   "start": 32.616,
+   "end": 33.2,
+   "beat": 7
+  },
+  {
+   "w": "She",
+   "start": 33.22,
+   "end": 33.396,
+   "beat": 7
+  },
+  {
+   "w": "picks",
+   "start": 33.416,
+   "end": 34.34,
+   "beat": 7
+  },
+  {
+   "w": "up.",
+   "start": 34.36,
+   "end": 34.48,
+   "beat": 7
+  },
+  {
+   "w": "The",
+   "start": 34.38,
+   "end": 34.5,
+   "beat": 8
+  },
+  {
+   "w": "lesson:",
+   "start": 34.456,
+   "end": 35.24,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 35.26,
+   "end": 35.5,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 35.52,
+   "end": 35.9,
+   "beat": 8
+  },
+  {
+   "w": "who",
+   "start": 35.92,
+   "end": 36.14,
+   "beat": 8
+  },
+  {
+   "w": "comes",
+   "start": 36.16,
+   "end": 36.3,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 36.32,
+   "end": 36.46,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 36.48,
+   "end": 36.7,
+   "beat": 8
+  },
+  {
+   "w": "directly",
+   "start": 36.72,
+   "end": 37.28,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 37.3,
+   "end": 37.58,
+   "beat": 8
+  },
+  {
+   "w": "yours",
+   "start": 37.6,
+   "end": 38.06,
+   "beat": 8
+  },
+  {
+   "w": "alone.",
+   "start": 38.08,
+   "end": 38.9,
+   "beat": 8
+  },
+  {
+   "w": "Where",
+   "start": 38.92,
+   "end": 39.1,
+   "beat": 9
+  },
+  {
+   "w": "do",
+   "start": 39.12,
+   "end": 39.34,
+   "beat": 9
+  },
+  {
+   "w": "your",
+   "start": 39.36,
+   "end": 39.5,
+   "beat": 9
+  },
+  {
+   "w": "customers'",
+   "start": 39.52,
+   "end": 40.14,
+   "beat": 9
+  },
+  {
+   "w": "requests",
+   "start": 40.16,
+   "end": 40.62,
+   "beat": 9
+  },
+  {
+   "w": "go?",
+   "start": 40.64,
+   "end": 41.22,
+   "beat": 9
+  },
+  {
+   "w": "For",
+   "start": 41.24,
+   "end": 41.36,
+   "beat": 9
+  },
+  {
+   "w": "a",
+   "start": 41.28,
+   "end": 41.42,
+   "beat": 9
+  },
+  {
+   "w": "window",
+   "start": 41.44,
+   "end": 41.82,
+   "beat": 9
+  },
+  {
+   "w": "and",
+   "start": 41.84,
+   "end": 41.96,
+   "beat": 9
+  },
+  {
+   "w": "door",
+   "start": 41.92,
+   "end": 42.25,
+   "beat": 9
+  },
+  {
+   "w": "installer,",
+   "start": 42.27,
+   "end": 42.89,
+   "beat": 9
+  },
+  {
+   "w": "Busier",
+   "start": 42.91,
+   "end": 43.58,
+   "beat": 9
+  },
+  {
+   "w": "is",
+   "start": 43.6,
+   "end": 43.74,
+   "beat": 9
+  },
+  {
+   "w": "one",
+   "start": 43.76,
+   "end": 43.98,
+   "beat": 9
+  },
+  {
+   "w": "system:",
+   "start": 44.0,
+   "end": 44.62,
+   "beat": 9
+  },
+  {
+   "w": "your",
+   "start": 44.64,
+   "end": 44.928,
+   "beat": 9
+  },
+  {
+   "w": "own",
+   "start": 44.948,
+   "end": 45.168,
+   "beat": 9
+  },
+  {
+   "w": "website,",
+   "start": 45.188,
+   "end": 45.87,
+   "beat": 9
+  },
+  {
+   "w": "where",
+   "start": 45.89,
+   "end": 46.128,
+   "beat": 9
+  },
+  {
+   "w": "every",
+   "start": 46.148,
+   "end": 46.368,
+   "beat": 9
+  },
+  {
+   "w": "request",
+   "start": 46.388,
+   "end": 46.928,
+   "beat": 9
+  },
+  {
+   "w": "is",
+   "start": 46.948,
+   "end": 47.14,
+   "beat": 9
+  },
+  {
+   "w": "saved",
+   "start": 47.16,
+   "end": 47.5,
+   "beat": 9
+  },
+  {
+   "w": "and",
+   "start": 47.52,
+   "end": 47.728,
+   "beat": 9
+  },
+  {
+   "w": "sent",
+   "start": 47.748,
+   "end": 47.968,
+   "beat": 9
+  },
+  {
+   "w": "to",
+   "start": 47.988,
+   "end": 48.128,
+   "beat": 9
+  },
+  {
+   "w": "you,",
+   "start": 48.148,
+   "end": 48.54,
+   "beat": 9
+  },
+  {
+   "w": "and",
+   "start": 48.56,
+   "end": 48.688,
+   "beat": 9
+  },
+  {
+   "w": "your",
+   "start": 48.708,
+   "end": 48.848,
+   "beat": 9
+  },
+  {
+   "w": "customer",
+   "start": 48.868,
+   "end": 49.328,
+   "beat": 9
+  },
+  {
+   "w": "list",
+   "start": 49.348,
+   "end": 49.7,
+   "beat": 9
+  },
+  {
+   "w": "stays",
+   "start": 49.72,
+   "end": 50.048,
+   "beat": 9
+  },
+  {
+   "w": "yours:",
+   "start": 50.068,
+   "end": 50.67,
+   "beat": 9
+  },
+  {
+   "w": "deleted",
+   "start": 50.69,
+   "end": 51.168,
+   "beat": 9
+  },
+  {
+   "w": "on",
+   "start": 51.188,
+   "end": 51.41,
+   "beat": 9
+  },
+  {
+   "w": "request,",
+   "start": 51.43,
+   "end": 51.92,
+   "beat": 9
+  },
+  {
+   "w": "never",
+   "start": 51.94,
+   "end": 52.39,
+   "beat": 9
+  },
+  {
+   "w": "sold",
+   "start": 52.41,
+   "end": 52.768,
+   "beat": 9
+  },
+  {
+   "w": "or",
+   "start": 52.788,
+   "end": 52.928,
+   "beat": 9
+  },
+  {
+   "w": "shared.",
+   "start": 52.948,
+   "end": 53.62,
+   "beat": 9
+  },
+  {
+   "w": "busier.ca",
+   "start": 53.64,
+   "end": 54.84,
+   "beat": 9
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a living room on a rainy evening, a curtain moving, Ruth in a cardigan with a phone, tag Example"
+   },
+   "end": 5.14
+  },
+  {
+   "i": 1,
+   "start": 5.14,
+   "word0": 15,
+   "v": {
+    "show": "her phone: a form, a button"
+   },
+   "end": 9.28
+  },
+  {
+   "i": 2,
+   "start": 9.28,
+   "word0": 27,
+   "v": {
+    "show": "her phone ringing on the table, again and again, clock 9:00"
+   },
+   "end": 14.57
+  },
+  {
+   "i": 3,
+   "start": 14.57,
+   "word0": 41,
+   "v": {
+    "show": "Pavel in his van at night with a phone"
+   },
+   "end": 18.36
+  },
+  {
+   "i": 4,
+   "start": 18.36,
+   "word0": 52,
+   "v": {
+    "show": "Ruth turns the phone face down"
+   },
+   "end": 22.85
+  },
+  {
+   "i": 5,
+   "start": 22.85,
+   "word0": 65,
+   "v": {
+    "show": "another house, a neighbour with a phone: Pavel's website"
+   },
+   "end": 27.48
+  },
+  {
+   "i": 6,
+   "start": 27.48,
+   "word0": 80,
+   "v": {
+    "show": "Pavel's phone: one new request"
+   },
+   "end": 32.13
+  },
+  {
+   "i": 7,
+   "start": 32.13,
+   "word0": 90,
+   "v": {
+    "show": "the neighbour on the phone at her window, smiling"
+   },
+   "end": 34.38
+  },
+  {
+   "i": 8,
+   "start": 34.38,
+   "word0": 96,
+   "v": {
+    "show": "clearing sky, the lesson card"
+   },
+   "end": 38.92
+  },
+  {
+   "i": 9,
+   "start": 38.92,
+   "word0": 108,
+   "v": {
+    "show": "feature visuals: the website, the request saved and sent, the customer list never sold or shared; then the Busier lockup"
+   },
+   "end": 55.415
+  }
+ ],
+ "hook": "She asked one question about one window. By nine, her phone had rung six times.",
+ "series": "After hours",
+ "title": "Caller number three",
+ "end": {}
+}

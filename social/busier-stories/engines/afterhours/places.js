@@ -99,8 +99,8 @@ function windowView(P, x, y, w, h, o = {}) {
   c.fillRect(x, y, w, h);
   const night = 1 - clamp(tod * 2.2);
   const r = rng(o.seed || 9);
-  for (let i = 0; i < 18; i++) circle(x + r() * w, y + r() * h * 0.6, 1.5 + r() * 1.8, rgba('#fff6e0', night * (0.6 + 0.4 * Math.sin(t * 2 + i))));
-  if (o.moon !== false && night > 0) { glow(x + w * 0.72, y + h * 0.26, 120, '#c8d8ff', 0.25 * night); circle(x + w * 0.72, y + h * 0.26, 26, rgba('#f4ecd6', night)); }
+  for (let i = 0; i < 18; i++) circle(x + r() * w, y + r() * h * 0.6, 1.5 + r() * 1.8, rgba('#fff6e0', (o.rain ? 0 : night) * (0.6 + 0.4 * Math.sin(t * 2 + i))));
+  if (o.moon !== false && !o.rain && night > 0) { glow(x + w * 0.72, y + h * 0.26, 120, '#c8d8ff', 0.25 * night); circle(x + w * 0.72, y + h * 0.26, 26, rgba('#f4ecd6', night)); }
   if (tod > 0.3) { const k = clamp((tod - 0.3) / 0.7); const sy = lerp(y + h + 40, y + h * 0.35, E.out(k)); glow(x + w * 0.3, sy, 240, '#ffcf80', 0.6 * k); circle(x + w * 0.3, sy, 30, rgba('#fff2c8', k)); }
   // buildings outside
   const bc = tc('#121b3c', '#5b4a6e', '#9fb9c9', tod);
@@ -108,6 +108,8 @@ function windowView(P, x, y, w, h, o = {}) {
   while (bx < x + w) { const bw = 50 + r() * 70, bh = h * (0.25 + r() * 0.35); c.fillStyle = bc; c.fillRect(bx, y + h - bh, bw, bh);
     for (let wy = y + h - bh + 14; wy < y + h - 8; wy += 26) for (let wx = bx + 8; wx < bx + bw - 10; wx += 20) if (r() < 0.35) { c.fillStyle = rgba('#ffd790', night * 0.8); c.fillRect(wx, wy, 8, 12); }
     bx += bw + 6; }
+  if (o.rain) { c.fillStyle = rgba('#8a96aa', 0.22); c.fillRect(x, y, w, h); c.strokeStyle = rgba('#dfe8f4', 0.5); c.lineWidth = 3; c.lineCap = 'round';
+    for (let i = 0; i < 16; i++) { const rx = x + ((i * 53) % w), ry = y + ((i * 97 + t * 520) % (h + 60)) - 30; c.beginPath(); c.moveTo(rx, ry); c.lineTo(rx - 7, ry + 30); c.stroke(); } }
   c.restore();
   // frame and sill
   c.strokeStyle = o.frame || '#e9e2d4'; c.lineWidth = 16; rr(x, y, w, h, 8); c.stroke();
@@ -437,7 +439,13 @@ function living(P, wall, floorY) {
   const s = P.set, tod = P.tod, t = P.t, S = P.S;
   const sofa = s.sofa || tc('#3e5c7a', '#8a6f8f', '#5f8fa8', tod);
   P.layer(0.9, () => {
-    windowView(P, 120, 380, 280, 400, { seed: 31 });
+    windowView(P, 120, 380, 280, 400, { seed: 31, rain: s.rain }); // `rain: true`: no moon or stars, rain on the glass
+    // `cardline: {x, y, n}`: greeting cards on a string; event `cards:stars` turns them into stars one by one
+    if (s.cardline) { const cl = s.cardline, n = cl.n || 6, x0 = cl.x ?? 470, y0 = cl.y ?? 520, sT = S.since('cards:stars'), cols = ['#d9483b', '#3f8a5a', '#fbf6ec', '#e2ad4b', '#3f6a8a', '#fbf6ec'];
+      c.strokeStyle = tc('#6a6478', '#b9a890', '#c9bfae', tod); c.lineWidth = 3; c.beginPath(); c.moveTo(x0 - 24, y0); c.quadraticCurveTo(x0 + (n - 1) * 29, y0 + 30, x0 + (n - 1) * 58 + 24, y0); c.stroke();
+      for (let i = 0; i < n; i++) { const u = i / (n - 1), cx = x0 + i * 58, cy = y0 + 60 * u * (1 - u) + 4, k = sT < 0 ? 0 : E.out(clamp((sT - i * 0.22) / 0.35));
+        if (k < 1) { c.save(); c.translate(cx, cy); c.rotate(Math.sin(t * 1.3 + i) * 0.05); c.scale(1 - k, 1 - k); fillRR(-20, 0, 40, 54, 4, tc(shade(cols[i % 6], -0.45), shade(cols[i % 6], -0.1), cols[i % 6], tod)); fillRR(-12, 14, 24, 6, 3, rgba('#000', 0.18)); c.restore(); }
+        if (k > 0) { c.save(); c.translate(cx, cy + 26); c.scale(k, k); glow(0, 0, 70, '#ffd36b', 0.5); const pts = []; for (let j = 0; j < 10; j++) { const a = -Math.PI / 2 + j * Math.PI / 5, r2 = j % 2 ? 11 : 26; pts.push(Math.cos(a) * r2, Math.sin(a) * r2); } poly(pts, '#f2c94c'); c.restore(); } } }
     // bookshelf
     fillRR(820, 360, 300, 820, 10, tc('#3a3040', '#8a6a5a', '#a88468', tod));
     const r = rng(8);
@@ -730,6 +738,12 @@ export function street(P) {
     });
     const flakes = (z, n, seed, sz) => P.layer(z, () => { const r = rng(seed); for (let i = 0; i < n; i++) { const fx = r() * 2300 - 600, sp = 90 + r() * 110, ph = r() * 2400, fy = ((ph + t * sp) % 2400) - 300, sw = Math.sin(t * (0.6 + r()) + i) * 22; circle(fx + sw, fy, sz * (0.6 + r() * 0.8), rgba('#ffffff', 0.55 + r() * 0.4)); } });
     flakes(0.75, 90, 31, 4); flakes(1.25, 46, 47, 8);
+  }
+  // `rain: true`: streaks at two depths
+  if (s.rain) {
+    const drops = (z, n, seed, len) => P.layer(z, () => { const r = rng(seed); c.strokeStyle = rgba('#cfe0ff', z > 1 ? 0.3 : 0.24); c.lineWidth = z > 1 ? 3 : 2; c.lineCap = 'round';
+      for (let i = 0; i < n; i++) { const fx = r() * 2300 - 600, sp = 1300 + r() * 500, ph = r() * 2400, fy = ((ph + t * sp) % 2400) - 300; c.beginPath(); c.moveTo(fx, fy); c.lineTo(fx - len * 0.18, fy + len); c.stroke(); } });
+    drops(0.8, 110, 33, 46); drops(1.2, 50, 49, 70);
   }
   // lamp posts
   for (const lx of s.lamps || [-60, 1060]) {
@@ -1050,6 +1064,8 @@ function house(P, o, x, w, z, facade) {
   P.layer(z, () => {
     softShadow(x + w / 2, 1262, w * 0.6, 18, 0.35);
     c.fillStyle = facade; c.fillRect(x, 520, w, 740);
+    if (o.smoke) { const cx = x + w * 0.72; c.fillStyle = shade(facade, -0.38); c.fillRect(cx - 26, 336, 52, 150); c.fillRect(cx - 32, 326, 64, 16);
+      for (let i = 0; i < 5; i++) { const k = (t * 0.2 + i / 5) % 1, px = cx + Math.sin(k * 5 + i) * 16 + k * 34, py = 320 - k * 200; circle(px, py, 16 + k * 26, rgba('#d8dce6', 0.4 * (1 - k))); } }
     poly([x - 40, 530, x + w / 2, 300, x + w + 40, 530], shade(facade, -0.25));
     if (P.set.snow) { const sn = tc('#aebbdc', '#e6e3ec', '#fbfcfe', tod); poly([x - 40, 530, x + w / 2, 300, x + w + 40, 530, x + w - 14, 530, x + w / 2, 356, x + 14, 530], sn); for (let i = 0; i < 5; i++) { const k = 0.14 + i * 0.18, lx = x - 40 + (w + 80) * k, ly = 530 - (1 - Math.abs(k - 0.5) * 2) * 230; circle(lx + (k < 0.5 ? 14 : -14), ly + 30, 22, sn); } }
     c.fillStyle = rgba('#000', 0.08); for (let y = 560; y < 1240; y += 40) c.fillRect(x, y, w, 3);
@@ -1586,7 +1602,28 @@ function butcherBench(P, gx, cy) {
   c.restore();
   c.save(); c.translate(gx + 300 + 110 * nb, cy - 10); c.scale(nb, nb); c.rotate(-0.5); fillRR(-50, -5, 100, 10, 3, '#e2ad4b'); poly([50, -5, 66, 0, 50, 5], '#2b2f3c'); c.restore();
 }
-const WALLS = { pest: pestWall, upholstery: upholWall, flooring: flooringWall, butcher: butcherWall }, BENCH = { pest: pestBench, upholstery: upholBench, flooring: flooringBench, butcher: butcherBench };
+// an auto glass shop (`variant: "glass"`): windshields leaning in a rack, suction cups on hooks, a wall calendar with the last day ringed
+function glassWall(P) {
+  const tod = P.tod, on = 1 - clamp(tod * 1.3) * 0.8;
+  pendant(P, 380, -400, 500, on); pendant(P, 940, -400, 500, on * 0.8);
+  const fr = tc('#2c3340', '#59657a', '#6f7c92', tod), gl = tc('#2a4460', '#8fb8cf', '#b9dcec', tod);
+  fillRR(110, 800, 520, 20, 6, fr); line(130, 420, 130, 800, fr, 12);
+  for (let i = 0; i < 3; i++) { c.save(); c.translate(170 + i * 130, 800); c.rotate(-0.1 - i * 0.02);
+    c.beginPath(); c.moveTo(-10, 0); c.lineTo(250, 0); c.quadraticCurveTo(262, -170, 214, -330); c.lineTo(26, -330); c.quadraticCurveTo(-22, -170, -10, 0); c.closePath(); c.fillStyle = rgba(gl, 0.55 + i * 0.12); c.fill(); c.strokeStyle = fr; c.lineWidth = 8; c.stroke();
+    line(40, -290, 110, -60, rgba('#ffffff', 0.35), 10); line(80, -290, 130, -130, rgba('#ffffff', 0.2), 6); c.restore(); }
+  for (let i = 0; i < 3; i++) { const x = 770 + i * 110; line(x, 380, x, 420, '#8d97a3', 6); fillRR(x - 34, 420, 68, 16, 8, '#2b2f3c'); circle(x - 22, 452, 20, '#e2ad4b'); circle(x + 22, 452, 20, '#e2ad4b'); }
+  fillRR(760, 520, 260, 220, 10, tc('#3a3f4a', '#e6dfd2', '#fbf6ec', tod)); fillRR(760, 520, 260, 44, 10, tc('#5a2a2a', '#b5443a', '#d9483b', tod));
+  for (let i = 0; i < 20; i++) circle(790 + (i % 5) * 50, 596 + Math.floor(i / 5) * 38, 6, rgba('#2b2f3c', 0.28));
+  c.strokeStyle = '#d9483b'; c.lineWidth = 5; c.beginPath(); c.arc(990, 710, 17, 0, TAU); c.stroke();
+}
+// its counter top: a notepad, a pen, a small desk lamp that glows at night
+function glassBench(P, gx, cy) {
+  c.save(); c.translate(gx + 150, cy - 4); c.transform(1, 0, -0.3, 0.6, 0, 0); fillRR(-70, -120, 140, 140, 6, '#fbe9a8'); fillRR(-70, -120, 140, 22, 4, '#e2ad4b'); bars(-50, -80, [80, 56], 8, 18, '#b9a56a'); c.restore();
+  c.save(); c.translate(gx + 250, cy - 10); c.rotate(-0.4); fillRR(-44, -5, 88, 10, 4, '#2f8fb8'); c.restore();
+  fillRR(gx + 330, cy - 14, 90, 14, 6, '#2b2f3c'); line(gx + 375, cy - 14, gx + 350, cy - 110, '#2b2f3c', 8); poly([gx + 318, cy - 150, gx + 392, cy - 136, gx + 380, cy - 96, gx + 322, cy - 108], '#2b2f3c');
+  if (P.tod < 0.5) glow(gx + 350, cy - 70, 150, '#ffd9a0', 0.4);
+}
+const WALLS = { pest: pestWall, upholstery: upholWall, flooring: flooringWall, butcher: butcherWall, glass: glassWall }, BENCH = { pest: pestBench, upholstery: upholBench, flooring: flooringBench, butcher: butcherBench, glass: glassBench };
 // a repair shop wall: a slate where test calls are tallied (events `tally:1`, `tally:4`, `tally:7`, `tally:10`, or
 // `tally: n`), a pegboard of tools, washing machines behind the counter (one drum turning)
 function repairWall(P) {
