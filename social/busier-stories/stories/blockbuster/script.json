@@ -1,0 +1,72 @@
+{
+ "id": "blockbuster",
+ "title": "Fifty million, no thanks",
+ "hook": "Blockbuster could have bought Netflix for $50 million",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.marketplace.org/story/2020/09/08/ceo-reed-hastings-on-how-netflix-beat-blockbuster",
+  "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+  "https://builtin.com/articles/netflix-blockbuster-buyout",
+  "https://nzherald.co.nz/business/blockbusters-crazy-doomed-netflix-meeting-that-ruined-video-chain/GCZTOZK2GGNDUSK3KGDE5O6IOY"
+ ],
+ "beats": [
+  {
+   "say": "In {2000,|two thousand,} Blockbuster could have bought Netflix for {$50 million.|fifty million dollars.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Netflix founders Reed Hastings and Marc Randolph went to Dallas to meet Blockbuster.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Blockbuster had almost nine thousand stores. Netflix was small and losing money.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "They offered to sell for {$50 million.|fifty million dollars.} Blockbuster's chief executive, John Antioco, said no.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Netflix later said they were nearly laughed out of the room.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Netflix kept growing. In {2010,|twenty ten,} Blockbuster filed for bankruptcy.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: customers move to whatever is easiest.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Can your customers reach you and book you from their phone, at night? Busier is one system that makes it easy: a fast website, online booking with your real open times, and a chat that answers while you sleep. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "yellow-pages",
+ "title": "Fifty names, no numbers",
+ "hook": "The first phone book had fifty names and no numbers",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.smithsonianmag.com/smart-news/first-telephone-book-had-fifty-listings-and-no-numbers-180962173/",
+  "https://library.uconn.edu/?p=27149",
+  "https://stacker.com/stories/social-issues/history-american-phone-book",
+  "https://en.wikipedia.org/wiki/Yellow_pages",
+  "https://tedium.co/2025/03/04/phone-book-yellow-pages-history",
+  "https://www.cbc.ca/news/business/yellow-pages-ending-home-delivery-in-some-areas-of-canada-1.2940060"
+ ],
+ "beats": [
+  {
+   "say": "The first phone book had fifty names, and not one phone number.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {1878,|eighteen seventy eight,} the phone company in New Haven, Connecticut, printed a one page list of its fifty subscribers.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {1886,|eighteen eighty six,} Reuben Donnelley is credited with the first Yellow Pages: businesses listed by trade, with ads.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "For a century, the book was how businesses got found.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Then came the internet and mobile phones, and people stopped reaching for the book.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: customers look wherever it is easiest. Today, that is their phone.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "When someone searches for what you do tonight, do they find you? Busier is one system for today's phone book: a fast website, your Google profile completed, and review requests. Then it answers and books, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

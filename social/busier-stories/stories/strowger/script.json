@@ -1,0 +1,72 @@
+{
+ "id": "strowger",
+ "title": "The undertaker and the operator",
+ "hook": "An undertaker invented the automatic phone exchange",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.technologyreview.com/2000/01/01/41433/no-operator-please/",
+  "https://ebsco.com/research-starters/history/strowger-patents-automatic-dial-telephone-system",
+  "https://www.slate.com/blogs/the_eye/2013/10/03/strowger_switch_the_19th_century_design_invention_that_flipped_the_phone.html",
+  "https://en.wikipedia.org/wiki/Almon_Brown_Strowger"
+ ],
+ "beats": [
+  {
+   "say": "An undertaker invented the automatic phone exchange because he believed his calls were going to a rival.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Almon Strowger ran a funeral business in Kansas City.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Back then, every call went through an operator.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Strowger became convinced that callers asking for his business were being put through to his competitors.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "So he set out to remove the operator. In {1891,|eighteen ninety one,} he was granted a patent.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {1892,|eighteen ninety two,} La Porte, Indiana, opened the world's first automatic telephone exchange.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: every call that goes somewhere else is a customer you never meet.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "How many of your calls end up with a competitor? Busier is one system that answers every call in your business's name, day and night, books the work, and puts the urgent ones through to you. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

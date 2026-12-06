@@ -1,0 +1,72 @@
+{
+ "id": "hawaiian-pizza",
+ "title": "Pineapple in Chatham",
+ "hook": "Hawaiian pizza was invented in Chatham, Ontario",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://thecanadianencyclopedia.ca/en/article/hawaiian-pizza",
+  "https://www.canadashistory.ca/explore/arts-culture-society/profane-pizza",
+  "https://atlasobscura.com/articles/hawaiian-pizza-origin",
+  "https://en.wikipedia.org/wiki/Sam_Panopoulos"
+ ],
+ "beats": [
+  {
+   "say": "Hawaiian pizza was not invented in Hawaii. It was invented in Chatham, Ontario.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Sam Panopoulos came to Canada from Greece in {1954.|nineteen fifty four.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "With his brothers, he ran the Satellite Restaurant in Chatham.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {1962,|nineteen sixty two,} he put canned pineapple on a pizza. He already served sweet and sour dishes, and bet on sweet with savory.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "He named it after the brand on the can. People told him he was crazy.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "It caught on far beyond Chatham.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: a new idea only works when people get to try it.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Customers can only try you if they can find you and reach you. For a restaurant, Busier is one system: your menu online, pickup orders sent to your phone, and a chat that answers questions day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

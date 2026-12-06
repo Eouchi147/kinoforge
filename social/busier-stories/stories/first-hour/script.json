@@ -1,0 +1,67 @@
+{
+ "id": "first-hour",
+ "title": "The first hour",
+ "hook": "Reply within an hour and you're nearly 7 times as likely to reach the decision maker",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://scholarsarchive.byu.edu/facpub/9711",
+  "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+  "https://www.smartcompany.com.au/marketing/20110704-are-you-letting-online-leads-go-cold/",
+  "https://www.mediapost.com/publications/article/147757/customer-leads-cant-wait-forever.html",
+  "https://blog.vivocha.com/blog/short-life-online-sales-leads",
+  "https://blog.hubspot.com/sales/how-to-handle-the-ticking-time-bomb-that-is-an-inbound-lead"
+ ],
+ "beats": [
+  {
+   "say": "Reply to a lead within an hour, and you're nearly seven times as likely to reach the decision maker.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {2011,|twenty eleven,} a Harvard Business Review study sent web inquiries to {2,241|two thousand two hundred forty one} companies.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Only {37 percent|thirty seven percent} replied within an hour. {23 percent|Twenty three percent} never replied.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In over a million leads, replying within the hour made reaching a decision maker nearly seven times likelier than waiting one more hour.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Against waiting a day or more, the first hour did more than sixty times better.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: a lead goes cold in hours, not days.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "How fast do you answer a new inquiry? Busier is one system that answers right away: a chat on your website, an AI receptionist on your phone, and every inquiry saved and sent to you, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

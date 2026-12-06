@@ -1,0 +1,71 @@
+{
+ "id": "mortons-steak",
+ "title": "Steak at arrivals",
+ "hook": "A steakhouse met a customer at the airport after one joking tweet",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://thenextweb.com/news/how-one-tweet-can-get-you-a-free-steak-dinner",
+  "https://consumerist.com/2011/08/18/mortons-delivers-man-steak-at-airport-after-he-jokingly-asks-for-one-in-a-tweet",
+  "https://www.smartbrief.com/original/behind-scenes-mortons-greatest-customer-service-story-ever-told"
+ ],
+ "beats": [
+  {
+   "say": "A steakhouse met a customer at the airport with dinner after one joking tweet.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "August {2011.|twenty eleven.} Peter Shankman, a regular at Morton's steakhouse, flew Newark to Tampa and back in one day.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Before flying home, he joked on Twitter. Could Morton's meet him at Newark with a porterhouse?",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Morton's saw it.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "When he landed, a man in a tuxedo was waiting with a Morton's bag.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Inside: a {24 ounce|twenty four ounce} porterhouse, shrimp, potatoes and bread.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: every message from a customer is a chance. Answer it fast.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "You do not need to deliver steak. You do need to answer every message. Busier is one system that answers for you: a chat on your website, an AI receptionist on your phone, and every conversation sent to you, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

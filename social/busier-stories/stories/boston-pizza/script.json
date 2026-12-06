@@ -1,0 +1,64 @@
+{
+ "id": "boston-pizza",
+ "title": "The Mountie's pizza",
+ "hook": "A Mountie ate his first pizza, then helped build Boston Pizza",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://thecanadianencyclopedia.ca/en/article/jim-treliving",
+  "https://dev.bostonpizza.com/content/dam/bostonpizza/about-us/media-kit/boston-pizza-company-history.pdf",
+  "https://horatioalger.ca/news-events/news/jim-trelivings-path-from-small-town-to-"
+ ],
+ "beats": [
+  {
+   "say": "A Mountie ate the first pizza of his life, then helped build Boston Pizza into a national chain.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "{RCMP|R C M P} officer Jim Treliving had his first pizza at Boston Pizza in Edmonton, open since {1964.|nineteen sixty four.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "He left the force, and in {1968|nineteen sixty eight} he opened a Boston Pizza franchise in Penticton, B C.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "There he met an accountant, George Melville. They became partners.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "In {1983,|nineteen eighty three,} they bought into the parent company, and later took control.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: big brands are built one local customer at a time.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Every customer who calls is a chance to grow. Answer every one. Busier is one system that does: an AI receptionist answers each call in your business's name, in your caller's own language, and books the work, day and night. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}

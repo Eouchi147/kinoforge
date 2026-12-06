@@ -1,0 +1,71 @@
+{
+ "id": "yelp-stars",
+ "title": "One more star",
+ "hook": "One more Yelp star meant 5 to 9 percent more revenue",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "https://www.library.hbs.edu/working-knowledge/the-yelp-factor-are-consumer-reviews-good-for-business",
+  "https://www.harvardmagazine.com/2011/10/hbs-study-finds-positive-yelp-reviews-lead-to-increased-business",
+  "https://thecrimson.com/article/2011/10/12/business-school-yelp-restaurants"
+ ],
+ "beats": [
+  {
+   "say": "One more star on Yelp meant five to nine percent more revenue for an independent restaurant.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "Harvard Business School professor Michael Luca studied the restaurants of Seattle.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "He matched Yelp ratings with Washington State revenue data from {2003|two thousand three} to {2009.|two thousand nine.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "One extra star went with {5 to 9 percent|five to nine percent} more revenue.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "But only for independent restaurants. For chains, ratings barely mattered.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "As Yelp spread, he also found demand shifting away from chains, toward independents.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "The lesson: for an owner run business, what people find online decides who walks in.",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  },
+  {
+   "say": "When customers look you up tonight, what do they find? Busier is one system that builds what they see: your website, your Google profile, and review requests, so your best customers speak for you. {busier.ca|Busier dot C A.}",
+   "v": {
+    "k": "words",
+    "t": ""
+   }
+  }
+ ]
+}
