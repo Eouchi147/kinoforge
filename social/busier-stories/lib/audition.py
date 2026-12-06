@@ -1,0 +1,136 @@
+"""Voice audition: read one story with several text-to-speech models through OpenRouter, so Sam can pick by ear.
+Usage: python3 audition.py <audition.json> <out dir>
+The key comes from the environment (OPENROUTER_API_KEY, a GitHub secret); it is never printed or written.
+
+audition.json:
+  { "story": "dominos",            story folder under stories/
+    "beats": [0, 1, 5, 6],         optional: only these beats (default: all)
+    "list": true,                  also write models.json: every speech model OpenRouter lists, with its voices
+    "auto_free": 2,                try every model whose id ends with ":free", with up to N of its voices
+    "paid": false,                 paid takes run only when this is true
+    "cap_usd": 1.0,                hard cap: the paid takes' estimated cost must fit, or nothing paid runs
+    "takes": [ { "label": "eleven-v4-george", "model": "elevenlabs/eleven-v4", "voice": "george",
+                 "usd_per_m_chars": 80, "pause": "[pause]", "format": "mp3", "extra": {} } ] }
+A take with "usd_per_m_chars" or "est_usd" is a paid take. Results: <label>.mp3 (or .wav) and report.json.
+"""
+import json, os, re, subprocess, sys, time, urllib.request, urllib.error
+
+API = 'https://openrouter.ai/api/v1'
+cfg = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
+KEY = os.environ.get('OPENROUTER_API_KEY', '')
+here = os.path.dirname(os.path.abspath(__file__))
+story = json.load(open(os.path.join(here, '..', 'stories', cfg['story'], 'script.json')))
+
+
+def spoken(pause):
+    beats = story['beats']
+    if cfg.get('beats') is not None: beats = [beats[i] for i in cfg['beats']]
+    lines = []
+    for b in beats:
+        t = re.sub(r'\{[^|}]*\|([^}]*)\}', r'\1', b['say'])
+        t = re.sub(r'\s*//\s*', ' ' + pause + ' ' if pause else ' ', t)
+        lines.append(re.sub(r'\s+', ' ', t).strip())
+    return '\n\n'.join(lines)
+
+
+def call(path, body=None, timeout=300):
+    req = urllib.request.Request(API + path, data=json.dumps(body).encode() if body is not None else None,
+                                 headers={'Authorization': 'Bearer ' + KEY, 'Content-Type': 'application/json'})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status, r.headers.get('Content-Type', ''), r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, e.headers.get('Content-Type', ''), e.read()
+    except Exception as e:  # network trouble: report it, keep going
+        return 0, '', str(e).encode()
+
+
+def voices_of(m):
+    v = m.get('supported_voices') or (m.get('architecture') or {}).get('supported_voices') or []
+    names = []
+    for x in v:
+        if isinstance(x, str): names.append(x)
+        elif isinstance(x, dict): names.append(x.get('id') or x.get('name') or x.get('voice') or '')
+    names = [n for n in names if n]
+    en = [n for n in names if re.search(r'(^|[^a-z])en[-_]', n.lower())]
+    return en or names
+
+
+report = {'story': cfg['story'], 'takes': [], 'skipped': []}
+takes = list(cfg.get('takes', []))
+
+if cfg.get('list') or cfg.get('auto_free'):
+    st, ct, raw = call('/models', timeout=60)
+    models = []
+    if st == 200:
+        for m in json.loads(raw).get('data', []):
+            arch = m.get('architecture') or {}
+            outm = arch.get('output_modalities') or []
+            blob = (m.get('id', '') + ' ' + m.get('name', '')).lower()
+            if 'audio' in outm or 'speech' in outm or re.search(r'tts|voice|eleven|fish-audio|seed-audio|kokoro|simba|voxtral', blob):
+                models.append(m)
+    else:
+        report['models_error'] = [st, raw[:300].decode('utf-8', 'replace')]
+    json.dump(models, open(os.path.join(out, 'models.json'), 'w'), indent=1)
+    print('speech models listed:', len(models))
+    for m in models:
+        print(' ', m.get('id'), '|', json.dumps(m.get('pricing'))[:160], '| voices:', voices_of(m)[:8])
+    n = int(cfg.get('auto_free') or 0)
+    if n:
+        for m in models:
+            if not m.get('id', '').endswith(':free'): continue
+            vs = voices_of(m)[:n] or [None]
+            for v in vs:
+                lab = re.sub(r'[^a-z0-9]+', '-', (m['id'].split('/')[-1].replace(':free', '') + '-' + (v or 'default')).lower()).strip('-')
+                takes.append({'label': 'free-' + lab, 'model': m['id'], 'voice': v})
+
+
+def est(t, chars):
+    if 'est_usd' in t: return float(t['est_usd'])
+    if 'usd_per_m_chars' in t: return chars * float(t['usd_per_m_chars']) / 1e6
+    return 0.0
+
+
+plan, total = [], 0.0
+for t in takes:
+    text = spoken(t.get('pause', ''))
+    c = est(t, len(text))
+    if c > 0 and not cfg.get('paid'):
+        report['skipped'].append({'label': t['label'], 'why': 'paid take, audition is free only', 'est_usd': round(c, 4)}); continue
+    total += c; plan.append((t, text, c))
+cap = float(cfg.get('cap_usd', 0))
+if total > cap + 1e-9:
+    print(f'OverBudget: estimated US${total:.3f} is over the cap US${cap:.2f}; paid takes dropped')
+    report['over_budget'] = {'est_usd': round(total, 4), 'cap_usd': cap}
+    for t, text, c in plan:
+        if c > 0: report['skipped'].append({'label': t['label'], 'why': 'over the cap', 'est_usd': round(c, 4)})
+    plan = [p for p in plan if p[2] == 0]; total = 0.0
+report['est_usd'] = round(total, 4)
+
+if plan and not KEY:
+    print('no OPENROUTER_API_KEY in the environment: nothing can be voiced'); report['error'] = 'no key'; plan = []
+
+for t, text, c in plan:
+    fmt = t.get('format', 'mp3')
+    body = {'model': t['model'], 'input': text, 'response_format': fmt}
+    if t.get('voice'): body['voice'] = t['voice']
+    body.update(t.get('extra') or {})
+    t0 = time.time(); st, ct, raw = call('/audio/speech', body)
+    rec = {'label': t['label'], 'model': t['model'], 'voice': t.get('voice'), 'chars': len(text), 'est_usd': round(c, 4),
+           'status': st, 'seconds_to_make': round(time.time() - t0, 1)}
+    if st == 200 and len(raw) > 2000 and 'json' not in ct:
+        if fmt == 'pcm':
+            p = os.path.join(out, t['label'] + '.wav')
+            subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', 'pipe:0', p], input=raw, check=False)
+        else:
+            p = os.path.join(out, t['label'] + '.' + fmt); open(p, 'wb').write(raw)
+        d = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout.strip()
+        rec['file'] = os.path.basename(p); rec['duration'] = float(d) if d else None
+        print('ok  ', t['label'], rec['duration'], 's')
+    else:
+        rec['error'] = raw[:400].decode('utf-8', 'replace')
+        print('FAIL', t['label'], st, rec['error'][:200])
+    report['takes'].append(rec)
+
+json.dump(report, open(os.path.join(out, 'report.json'), 'w'), indent=1)
+print(json.dumps({k: report[k] for k in ('est_usd', 'skipped') if k in report}))

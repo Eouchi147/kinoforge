@@ -1,0 +1,38 @@
+# Busier Stories voice audition: one story read by several text-to-speech models through OpenRouter, so Sam can pick
+# the narrator by ear. Trigger: push a file social/busier-stories/auditions/*.json (see lib/audition.py for its shape).
+# Free models cost nothing. Paid takes run only when the file says "paid": true, and only inside its "cap_usd"
+# (Sam's go per audition). The key is the repository secret OPENROUTER_API_KEY; no agent ever sees it.
+# Results: audition-<name>-<label>.mp3, -report.json and -models.json in the release "busier-stories".
+name: busier-voices
+on:
+  push:
+    paths: ['social/busier-stories/auditions/*.json']
+permissions:
+  contents: write
+concurrency: { group: 'busier-voices-${{ github.run_id }}', cancel-in-progress: false }
+jobs:
+  audition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: voice the takes
+        env: { OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}' }
+        run: |
+          set -o pipefail
+          for f in $(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/busier-stories/auditions/ | grep '\.json$'); do
+            n=$(basename "$f" .json); echo "== $n"
+            python3 social/busier-stories/lib/audition.py "$f" "out/$n" 2>&1 | tee "out-$n.log"
+          done
+      - name: publish to the release
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          gh release view busier-stories > /dev/null 2>&1 || gh release create busier-stories --title "busier-stories" --notes "Busier Stories: narrated true-story videos (9:16) rendered in code. Waiting for Sam's approval; nothing here is posted automatically." || true
+          shopt -s nullglob
+          for d in out/*/; do n=$(basename "$d")
+            for f in "$d"*; do b=$(basename "$f"); cp "$f" "audition-$n-$b"; gh release upload busier-stories "audition-$n-$b" --clobber; done
+          done
