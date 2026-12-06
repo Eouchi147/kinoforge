@@ -1,0 +1,878 @@
+{
+ "duration": 47.05,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "7:52.",
+   "start": 0.86,
+   "end": 2.06,
+   "beat": 0
+  },
+  {
+   "w": "Tom's",
+   "start": 2.18,
+   "end": 2.42,
+   "beat": 0
+  },
+  {
+   "w": "train",
+   "start": 2.44,
+   "end": 2.66,
+   "beat": 0
+  },
+  {
+   "w": "leaves",
+   "start": 2.68,
+   "end": 2.94,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 2.96,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "eight,",
+   "start": 3.1,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.34,
+   "end": 3.61,
+   "beat": 0
+  },
+  {
+   "w": "he",
+   "start": 3.63,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "wants",
+   "start": 3.82,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.06,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "coffee.",
+   "start": 4.22,
+   "end": 4.97,
+   "beat": 0
+  },
+  {
+   "w": "Through",
+   "start": 4.99,
+   "end": 5.16,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 5.18,
+   "end": 5.3,
+   "beat": 1
+  },
+  {
+   "w": "cafe",
+   "start": 5.26,
+   "end": 5.72,
+   "beat": 1
+  },
+  {
+   "w": "window,",
+   "start": 5.74,
+   "end": 6.29,
+   "beat": 1
+  },
+  {
+   "w": "he",
+   "start": 6.31,
+   "end": 6.43,
+   "beat": 1
+  },
+  {
+   "w": "counts",
+   "start": 6.38,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "nine",
+   "start": 6.78,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "people",
+   "start": 7.18,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.42,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "line.",
+   "start": 7.66,
+   "end": 8.27,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 8.29,
+   "end": 8.41,
+   "beat": 2
+  },
+  {
+   "w": "does",
+   "start": 8.38,
+   "end": 8.54,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 8.56,
+   "end": 8.68,
+   "beat": 2
+  },
+  {
+   "w": "math,",
+   "start": 8.62,
+   "end": 9.24,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 9.26,
+   "end": 9.524,
+   "beat": 2
+  },
+  {
+   "w": "keeps",
+   "start": 9.544,
+   "end": 9.764,
+   "beat": 2
+  },
+  {
+   "w": "walking.",
+   "start": 9.784,
+   "end": 10.46,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 10.48,
+   "end": 10.6,
+   "beat": 2
+  },
+  {
+   "w": "owner",
+   "start": 10.584,
+   "end": 10.964,
+   "beat": 2
+  },
+  {
+   "w": "never",
+   "start": 10.984,
+   "end": 11.204,
+   "beat": 2
+  },
+  {
+   "w": "knows",
+   "start": 11.224,
+   "end": 11.524,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 11.544,
+   "end": 11.69,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 11.71,
+   "end": 11.924,
+   "beat": 2
+  },
+  {
+   "w": "there.",
+   "start": 11.944,
+   "end": 12.5,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 12.52,
+   "end": 12.644,
+   "beat": 3
+  },
+  {
+   "w": "happens",
+   "start": 12.664,
+   "end": 13.124,
+   "beat": 3
+  },
+  {
+   "w": "every",
+   "start": 13.144,
+   "end": 13.364,
+   "beat": 3
+  },
+  {
+   "w": "morning,",
+   "start": 13.384,
+   "end": 13.95,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 13.97,
+   "end": 14.164,
+   "beat": 3
+  },
+  {
+   "w": "people",
+   "start": 14.184,
+   "end": 14.404,
+   "beat": 3
+  },
+  {
+   "w": "she",
+   "start": 14.424,
+   "end": 14.644,
+   "beat": 3
+  },
+  {
+   "w": "will",
+   "start": 14.664,
+   "end": 14.884,
+   "beat": 3
+  },
+  {
+   "w": "never",
+   "start": 14.904,
+   "end": 15.204,
+   "beat": 3
+  },
+  {
+   "w": "meet.",
+   "start": 15.224,
+   "end": 16.21,
+   "beat": 3
+  },
+  {
+   "w": "This",
+   "start": 16.23,
+   "end": 16.35,
+   "beat": 4
+  },
+  {
+   "w": "morning,",
+   "start": 16.344,
+   "end": 16.953,
+   "beat": 4
+  },
+  {
+   "w": "Tom",
+   "start": 16.973,
+   "end": 17.353,
+   "beat": 4
+  },
+  {
+   "w": "orders",
+   "start": 17.373,
+   "end": 17.673,
+   "beat": 4
+  },
+  {
+   "w": "from",
+   "start": 17.693,
+   "end": 17.833,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 17.853,
+   "end": 17.973,
+   "beat": 4
+  },
+  {
+   "w": "sidewalk,",
+   "start": 17.933,
+   "end": 18.52,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 18.54,
+   "end": 18.66,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 18.653,
+   "end": 18.773,
+   "beat": 4
+  },
+  {
+   "w": "cafe's",
+   "start": 18.733,
+   "end": 19.273,
+   "beat": 4
+  },
+  {
+   "w": "own",
+   "start": 19.293,
+   "end": 19.433,
+   "beat": 4
+  },
+  {
+   "w": "website.",
+   "start": 19.453,
+   "end": 20.18,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 20.2,
+   "end": 20.32,
+   "beat": 5
+  },
+  {
+   "w": "order",
+   "start": 20.253,
+   "end": 20.553,
+   "beat": 5
+  },
+  {
+   "w": "reaches",
+   "start": 20.573,
+   "end": 20.953,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 20.973,
+   "end": 21.113,
+   "beat": 5
+  },
+  {
+   "w": "phone.",
+   "start": 21.133,
+   "end": 21.64,
+   "beat": 5
+  },
+  {
+   "w": "She",
+   "start": 21.66,
+   "end": 21.78,
+   "beat": 5
+  },
+  {
+   "w": "taps",
+   "start": 21.773,
+   "end": 22.153,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 22.173,
+   "end": 22.313,
+   "beat": 5
+  },
+  {
+   "w": "confirm,",
+   "start": 22.333,
+   "end": 22.9,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 22.92,
+   "end": 23.04,
+   "beat": 5
+  },
+  {
+   "w": "starts",
+   "start": 23.053,
+   "end": 23.273,
+   "beat": 5
+  },
+  {
+   "w": "his",
+   "start": 23.293,
+   "end": 23.433,
+   "beat": 5
+  },
+  {
+   "w": "cup.",
+   "start": 23.453,
+   "end": 24.16,
+   "beat": 5
+  },
+  {
+   "w": "At",
+   "start": 24.18,
+   "end": 24.433,
+   "beat": 6
+  },
+  {
+   "w": "7:56",
+   "start": 24.453,
+   "end": 25.24,
+   "beat": 6
+  },
+  {
+   "w": "he",
+   "start": 25.26,
+   "end": 25.473,
+   "beat": 6
+  },
+  {
+   "w": "walks",
+   "start": 25.493,
+   "end": 25.793,
+   "beat": 6
+  },
+  {
+   "w": "in,",
+   "start": 25.813,
+   "end": 26.15,
+   "beat": 6
+  },
+  {
+   "w": "picks",
+   "start": 26.17,
+   "end": 26.433,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 26.453,
+   "end": 26.593,
+   "beat": 6
+  },
+  {
+   "w": "up,",
+   "start": 26.613,
+   "end": 26.94,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 26.96,
+   "end": 27.08,
+   "beat": 6
+  },
+  {
+   "w": "makes",
+   "start": 27.093,
+   "end": 27.313,
+   "beat": 6
+  },
+  {
+   "w": "his",
+   "start": 27.333,
+   "end": 27.473,
+   "beat": 6
+  },
+  {
+   "w": "train.",
+   "start": 27.493,
+   "end": 28.21,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 28.23,
+   "end": 28.353,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 28.373,
+   "end": 29.11,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 29.13,
+   "end": 29.313,
+   "beat": 7
+  },
+  {
+   "w": "long",
+   "start": 29.333,
+   "end": 29.633,
+   "beat": 7
+  },
+  {
+   "w": "line",
+   "start": 29.653,
+   "end": 30.033,
+   "beat": 7
+  },
+  {
+   "w": "turns",
+   "start": 30.053,
+   "end": 30.353,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 30.373,
+   "end": 30.833,
+   "beat": 7
+  },
+  {
+   "w": "away",
+   "start": 30.853,
+   "end": 31.153,
+   "beat": 7
+  },
+  {
+   "w": "without",
+   "start": 31.173,
+   "end": 31.473,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 31.493,
+   "end": 31.613,
+   "beat": 7
+  },
+  {
+   "w": "word.",
+   "start": 31.573,
+   "end": 32.16,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 32.18,
+   "end": 32.39,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 32.41,
+   "end": 32.55,
+   "beat": 8
+  },
+  {
+   "w": "people",
+   "start": 32.57,
+   "end": 32.79,
+   "beat": 8
+  },
+  {
+   "w": "walk",
+   "start": 32.81,
+   "end": 33.03,
+   "beat": 8
+  },
+  {
+   "w": "past",
+   "start": 33.05,
+   "end": 33.27,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 33.29,
+   "end": 33.43,
+   "beat": 8
+  },
+  {
+   "w": "line?",
+   "start": 33.45,
+   "end": 34.09,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 34.11,
+   "end": 34.23,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 34.17,
+   "end": 34.31,
+   "beat": 8
+  },
+  {
+   "w": "cafe,",
+   "start": 34.33,
+   "end": 35.06,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 35.08,
+   "end": 35.67,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 35.69,
+   "end": 35.83,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 35.85,
+   "end": 36.15,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 36.17,
+   "end": 36.79,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 36.81,
+   "end": 36.95,
+   "beat": 8
+  },
+  {
+   "w": "menu",
+   "start": 36.97,
+   "end": 37.35,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 37.37,
+   "end": 37.51,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 37.53,
+   "end": 37.65,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 37.61,
+   "end": 37.75,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 37.77,
+   "end": 38.4,
+   "beat": 8
+  },
+  {
+   "w": "orders",
+   "start": 38.42,
+   "end": 38.71,
+   "beat": 8
+  },
+  {
+   "w": "ahead",
+   "start": 38.73,
+   "end": 39.03,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 39.05,
+   "end": 39.17,
+   "beat": 8
+  },
+  {
+   "w": "pickup,",
+   "start": 39.13,
+   "end": 39.72,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 39.74,
+   "end": 40.128,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 40.148,
+   "end": 40.368,
+   "beat": 8
+  },
+  {
+   "w": "order",
+   "start": 40.388,
+   "end": 40.688,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 40.708,
+   "end": 40.928,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 40.948,
+   "end": 41.068,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 41.028,
+   "end": 41.168,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 41.188,
+   "end": 41.488,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 41.508,
+   "end": 41.648,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 41.668,
+   "end": 41.788,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 41.748,
+   "end": 41.888,
+   "beat": 8
+  },
+  {
+   "w": "confirm.",
+   "start": 41.908,
+   "end": 42.64,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 42.66,
+   "end": 43.86,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a street at dawn, a cafe lit and open, Tom walking fast with a bag, clock 7:52, tag Example"
+   },
+   "end": 4.99
+  },
+  {
+   "i": 1,
+   "start": 4.99,
+   "word0": 13,
+   "v": {
+    "show": "inside the cafe: a counter in a rush, a long line"
+   },
+   "end": 8.29
+  },
+  {
+   "i": 2,
+   "start": 8.29,
+   "word0": 23,
+   "v": {
+    "show": "the street: Tom looks at his phone clock, walks on past the door; the owner inside, busy, never looks up"
+   },
+   "end": 12.52
+  },
+  {
+   "i": 3,
+   "start": 12.52,
+   "word0": 37,
+   "v": {
+    "show": "the street, other people slowing at the window and walking on"
+   },
+   "end": 16.23
+  },
+  {
+   "i": 4,
+   "start": 16.23,
+   "word0": 47,
+   "v": {
+    "show": "Tom's phone: the cafe's menu on its website, one item added, order sent"
+   },
+   "end": 20.2
+  },
+  {
+   "i": 5,
+   "start": 20.2,
+   "word0": 59,
+   "v": {
+    "show": "the owner's phone at the counter: an order ticket arrives, she confirms"
+   },
+   "end": 24.18
+  },
+  {
+   "i": 6,
+   "start": 24.18,
+   "word0": 72,
+   "v": {
+    "show": "the counter, Tom takes his cup past the line and leaves, clock 7:56"
+   },
+   "end": 28.23
+  },
+  {
+   "i": 7,
+   "start": 28.23,
+   "word0": 84,
+   "v": {
+    "show": "open sky at sunrise, the lesson card"
+   },
+   "end": 32.18
+  },
+  {
+   "i": 8,
+   "start": 32.18,
+   "word0": 95,
+   "v": {
+    "show": "feature visuals: the menu on the cafe's website, an order ahead for pickup, the order on the owner's phone to confirm; then the Busier lockup"
+   },
+   "end": 44.25
+  }
+ ],
+ "hook": "His train leaves at eight. There are nine people in line.",
+ "series": "After hours",
+ "title": "Four minutes",
+ "end": {}
+}

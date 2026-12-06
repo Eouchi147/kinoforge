@@ -1,0 +1,926 @@
+{
+ "duration": 54.668,
+ "words": [
+  {
+   "w": "Two",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "years",
+   "start": 0.54,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "ago,",
+   "start": 0.78,
+   "end": 1.19,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.21,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.42,
+   "end": 1.54,
+   "beat": 0
+  },
+  {
+   "w": "quiet",
+   "start": 1.5,
+   "end": 1.9,
+   "beat": 0
+  },
+  {
+   "w": "Sunday,",
+   "start": 1.92,
+   "end": 2.65,
+   "beat": 0
+  },
+  {
+   "w": "Victor",
+   "start": 2.67,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "started",
+   "start": 3.18,
+   "end": 3.41,
+   "beat": 0
+  },
+  {
+   "w": "building",
+   "start": 3.43,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 3.74,
+   "end": 3.86,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 3.82,
+   "end": 4.33,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 4.35,
+   "end": 4.47,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 4.46,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "moving",
+   "start": 4.62,
+   "end": 5.1,
+   "beat": 0
+  },
+  {
+   "w": "company.",
+   "start": 5.12,
+   "end": 5.91,
+   "beat": 0
+  },
+  {
+   "w": "He",
+   "start": 5.93,
+   "end": 6.05,
+   "beat": 1
+  },
+  {
+   "w": "picked",
+   "start": 5.98,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 6.3,
+   "end": 6.42,
+   "beat": 1
+  },
+  {
+   "w": "template.",
+   "start": 6.38,
+   "end": 7.09,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 7.11,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "wrote",
+   "start": 7.26,
+   "end": 7.56,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 7.58,
+   "end": 7.82,
+   "beat": 1
+  },
+  {
+   "w": "sentence.",
+   "start": 7.84,
+   "end": 8.75,
+   "beat": 1
+  },
+  {
+   "w": "Then",
+   "start": 8.77,
+   "end": 9.037,
+   "beat": 1
+  },
+  {
+   "w": "Monday",
+   "start": 9.057,
+   "end": 9.517,
+   "beat": 1
+  },
+  {
+   "w": "came,",
+   "start": 9.537,
+   "end": 9.917,
+   "beat": 1
+  },
+  {
+   "w": "with",
+   "start": 9.937,
+   "end": 10.157,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 10.177,
+   "end": 10.477,
+   "beat": 1
+  },
+  {
+   "w": "moves.",
+   "start": 10.497,
+   "end": 11.37,
+   "beat": 1
+  },
+  {
+   "w": "Today,",
+   "start": 11.39,
+   "end": 11.93,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 11.95,
+   "end": 12.077,
+   "beat": 2
+  },
+  {
+   "w": "page",
+   "start": 12.097,
+   "end": 12.477,
+   "beat": 2
+  },
+  {
+   "w": "still",
+   "start": 12.497,
+   "end": 12.74,
+   "beat": 2
+  },
+  {
+   "w": "says",
+   "start": 12.76,
+   "end": 13.117,
+   "beat": 2
+  },
+  {
+   "w": "two",
+   "start": 13.137,
+   "end": 13.357,
+   "beat": 2
+  },
+  {
+   "w": "words:",
+   "start": 13.377,
+   "end": 14.04,
+   "beat": 2
+  },
+  {
+   "w": "coming",
+   "start": 14.06,
+   "end": 14.557,
+   "beat": 2
+  },
+  {
+   "w": "soon.",
+   "start": 14.577,
+   "end": 15.36,
+   "beat": 2
+  },
+  {
+   "w": "Tonight,",
+   "start": 15.38,
+   "end": 15.932,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 15.952,
+   "end": 16.172,
+   "beat": 3
+  },
+  {
+   "w": "family",
+   "start": 16.192,
+   "end": 16.492,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 16.512,
+   "end": 16.652,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.672,
+   "end": 16.792,
+   "beat": 3
+  },
+  {
+   "w": "moving",
+   "start": 16.752,
+   "end": 17.052,
+   "beat": 3
+  },
+  {
+   "w": "date",
+   "start": 17.072,
+   "end": 17.372,
+   "beat": 3
+  },
+  {
+   "w": "searches",
+   "start": 17.392,
+   "end": 17.73,
+   "beat": 3
+  },
+  {
+   "w": "for",
+   "start": 17.75,
+   "end": 17.87,
+   "beat": 3
+  },
+  {
+   "w": "movers",
+   "start": 17.872,
+   "end": 18.412,
+   "beat": 3
+  },
+  {
+   "w": "near",
+   "start": 18.432,
+   "end": 18.652,
+   "beat": 3
+  },
+  {
+   "w": "them.",
+   "start": 18.672,
+   "end": 19.08,
+   "beat": 3
+  },
+  {
+   "w": "They",
+   "start": 19.1,
+   "end": 19.26,
+   "beat": 4
+  },
+  {
+   "w": "find",
+   "start": 19.28,
+   "end": 19.452,
+   "beat": 4
+  },
+  {
+   "w": "Victor's",
+   "start": 19.472,
+   "end": 20.092,
+   "beat": 4
+  },
+  {
+   "w": "page.",
+   "start": 20.112,
+   "end": 20.62,
+   "beat": 4
+  },
+  {
+   "w": "They",
+   "start": 20.64,
+   "end": 20.812,
+   "beat": 4
+  },
+  {
+   "w": "read",
+   "start": 20.832,
+   "end": 21.052,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 21.072,
+   "end": 21.212,
+   "beat": 4
+  },
+  {
+   "w": "two",
+   "start": 21.232,
+   "end": 21.452,
+   "beat": 4
+  },
+  {
+   "w": "words.",
+   "start": 21.472,
+   "end": 22.07,
+   "beat": 4
+  },
+  {
+   "w": "They",
+   "start": 22.09,
+   "end": 22.252,
+   "beat": 4
+  },
+  {
+   "w": "call",
+   "start": 22.272,
+   "end": 22.492,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.512,
+   "end": 22.652,
+   "beat": 4
+  },
+  {
+   "w": "next",
+   "start": 22.672,
+   "end": 22.84,
+   "beat": 4
+  },
+  {
+   "w": "mover",
+   "start": 22.86,
+   "end": 23.292,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 23.312,
+   "end": 23.452,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.472,
+   "end": 23.592,
+   "beat": 4
+  },
+  {
+   "w": "list.",
+   "start": 23.552,
+   "end": 24.01,
+   "beat": 4
+  },
+  {
+   "w": "Victor",
+   "start": 24.03,
+   "end": 24.58,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 24.6,
+   "end": 24.74,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 24.76,
+   "end": 24.98,
+   "beat": 5
+  },
+  {
+   "w": "lazy.",
+   "start": 25.0,
+   "end": 25.76,
+   "beat": 5
+  },
+  {
+   "w": "He",
+   "start": 25.78,
+   "end": 25.9,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 25.88,
+   "end": 26.02,
+   "beat": 5
+  },
+  {
+   "w": "carrying",
+   "start": 26.04,
+   "end": 26.54,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 26.56,
+   "end": 26.68,
+   "beat": 5
+  },
+  {
+   "w": "piano",
+   "start": 26.68,
+   "end": 27.14,
+   "beat": 5
+  },
+  {
+   "w": "up",
+   "start": 27.16,
+   "end": 27.48,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 27.5,
+   "end": 27.62,
+   "beat": 5
+  },
+  {
+   "w": "staircase.",
+   "start": 27.56,
+   "end": 28.55,
+   "beat": 5
+  },
+  {
+   "w": "He",
+   "start": 28.57,
+   "end": 28.69,
+   "beat": 6
+  },
+  {
+   "w": "never",
+   "start": 28.68,
+   "end": 28.98,
+   "beat": 6
+  },
+  {
+   "w": "needed",
+   "start": 29.0,
+   "end": 29.3,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 29.32,
+   "end": 29.46,
+   "beat": 6
+  },
+  {
+   "w": "build",
+   "start": 29.48,
+   "end": 29.7,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 29.72,
+   "end": 29.84,
+   "beat": 6
+  },
+  {
+   "w": "website.",
+   "start": 29.8,
+   "end": 30.58,
+   "beat": 6
+  },
+  {
+   "w": "He",
+   "start": 30.6,
+   "end": 30.74,
+   "beat": 6
+  },
+  {
+   "w": "needed",
+   "start": 30.76,
+   "end": 30.98,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 31.0,
+   "end": 31.24,
+   "beat": 6
+  },
+  {
+   "w": "built",
+   "start": 31.26,
+   "end": 31.62,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 31.64,
+   "end": 31.86,
+   "beat": 6
+  },
+  {
+   "w": "him.",
+   "start": 31.88,
+   "end": 32.63,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 32.65,
+   "end": 32.827,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 32.847,
+   "end": 33.52,
+   "beat": 7
+  },
+  {
+   "w": "nobody",
+   "start": 33.54,
+   "end": 34.027,
+   "beat": 7
+  },
+  {
+   "w": "waits",
+   "start": 34.047,
+   "end": 34.427,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 34.447,
+   "end": 34.667,
+   "beat": 7
+  },
+  {
+   "w": "coming",
+   "start": 34.687,
+   "end": 35.067,
+   "beat": 7
+  },
+  {
+   "w": "soon.",
+   "start": 35.087,
+   "end": 35.82,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 35.84,
+   "end": 36.027,
+   "beat": 8
+  },
+  {
+   "w": "does",
+   "start": 36.047,
+   "end": 36.187,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 36.207,
+   "end": 36.347,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 36.367,
+   "end": 36.907,
+   "beat": 8
+  },
+  {
+   "w": "say",
+   "start": 36.927,
+   "end": 37.147,
+   "beat": 8
+  },
+  {
+   "w": "tonight?",
+   "start": 37.167,
+   "end": 37.97,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.99,
+   "end": 38.11,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 38.047,
+   "end": 38.187,
+   "beat": 8
+  },
+  {
+   "w": "mover,",
+   "start": 38.207,
+   "end": 38.86,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.88,
+   "end": 39.547,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 39.567,
+   "end": 39.707,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.727,
+   "end": 39.96,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.98,
+   "end": 40.69,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.71,
+   "end": 40.949,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 40.969,
+   "end": 41.429,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 41.449,
+   "end": 41.669,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 41.689,
+   "end": 41.909,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 41.929,
+   "end": 42.32,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 42.34,
+   "end": 42.549,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 42.569,
+   "end": 42.789,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 42.809,
+   "end": 43.54,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.56,
+   "end": 43.89,
+   "beat": 8
+  },
+  {
+   "w": "photos",
+   "start": 43.91,
+   "end": 44.469,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.489,
+   "end": 44.629,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.649,
+   "end": 44.869,
+   "beat": 8
+  },
+  {
+   "w": "words,",
+   "start": 44.889,
+   "end": 45.56,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 45.58,
+   "end": 45.749,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 45.769,
+   "end": 46.149,
+   "beat": 8
+  },
+  {
+   "w": "profile",
+   "start": 46.169,
+   "end": 46.709,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 46.729,
+   "end": 47.38,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 47.4,
+   "end": 47.62,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 47.64,
+   "end": 47.909,
+   "beat": 8
+  },
+  {
+   "w": "request",
+   "start": 47.929,
+   "end": 48.56,
+   "beat": 8
+  },
+  {
+   "w": "saved",
+   "start": 48.58,
+   "end": 48.949,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.969,
+   "end": 49.17,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 49.19,
+   "end": 49.429,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 49.449,
+   "end": 49.569,
+   "beat": 8
+  },
+  {
+   "w": "you.",
+   "start": 49.529,
+   "end": 50.02,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.04,
+   "end": 51.24,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a living room, Victor on the sofa with a phone, a website builder page nearly empty, tag Example"
+   },
+   "end": 5.93
+  },
+  {
+   "i": 1,
+   "start": 5.93,
+   "word0": 16,
+   "v": {
+    "show": "the page gets one line; then a hard cut to a street, his van arriving, boxes"
+   },
+   "end": 11.39
+  },
+  {
+   "i": 2,
+   "start": 11.39,
+   "word0": 30,
+   "v": {
+    "show": "a phone showing the website with only the words coming soon"
+   },
+   "end": 15.38
+  },
+  {
+   "i": 3,
+   "start": 15.38,
+   "word0": 39,
+   "v": {
+    "show": "a kitchen at night with moving boxes, a parent on the phone, a search for movers"
+   },
+   "end": 19.1
+  },
+  {
+   "i": 4,
+   "start": 19.1,
+   "word0": 51,
+   "v": {
+    "show": "the result tapped, the coming soon page, back to the list, the next result tapped, a call starting"
+   },
+   "end": 24.03
+  },
+  {
+   "i": 5,
+   "start": 24.03,
+   "word0": 68,
+   "v": {
+    "show": "a house front, Victor and his van, working late, his phone dark in his pocket"
+   },
+   "end": 28.57
+  },
+  {
+   "i": 6,
+   "start": 28.57,
+   "word0": 80,
+   "v": {
+    "show": "the coming soon page replaced by a finished website for the moving company"
+   },
+   "end": 32.65
+  },
+  {
+   "i": 7,
+   "start": 32.65,
+   "word0": 93,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 35.84
+  },
+  {
+   "i": 8,
+   "start": 35.84,
+   "word0": 100,
+   "v": {
+    "show": "feature visuals: the finished website, the profile card, a request saved and arriving on the owner's phone; then the Busier lockup"
+   },
+   "end": 51.869
+  }
+ ],
+ "hook": "His website has said two words for two years.",
+ "series": "After hours",
+ "title": "Coming soon",
+ "end": {}
+}

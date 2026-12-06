@@ -1,0 +1,998 @@
+{
+ "duration": 54.562,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "Tuesday",
+   "start": 0.62,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "morning.",
+   "start": 1.1,
+   "end": 1.77,
+   "beat": 0
+  },
+  {
+   "w": "Joe",
+   "start": 1.79,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 2.14,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "setting",
+   "start": 2.3,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.54,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "fence",
+   "start": 2.7,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "post,",
+   "start": 3.02,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.5,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 3.66,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "phone",
+   "start": 3.82,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "rings.",
+   "start": 4.14,
+   "end": 4.88,
+   "beat": 0
+  },
+  {
+   "w": "He",
+   "start": 4.9,
+   "end": 5.02,
+   "beat": 1
+  },
+  {
+   "w": "pulls",
+   "start": 4.94,
+   "end": 5.32,
+   "beat": 1
+  },
+  {
+   "w": "off",
+   "start": 5.34,
+   "end": 5.48,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.5,
+   "end": 5.62,
+   "beat": 1
+  },
+  {
+   "w": "glove,",
+   "start": 5.58,
+   "end": 6.14,
+   "beat": 1
+  },
+  {
+   "w": "wipes",
+   "start": 6.16,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "his",
+   "start": 6.54,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "hand,",
+   "start": 6.7,
+   "end": 7.29,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 7.31,
+   "end": 7.606,
+   "beat": 1
+  },
+  {
+   "w": "answers.",
+   "start": 7.626,
+   "end": 8.43,
+   "beat": 1
+  },
+  {
+   "w": "It",
+   "start": 8.45,
+   "end": 8.57,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 8.506,
+   "end": 8.646,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 8.666,
+   "end": 8.786,
+   "beat": 1
+  },
+  {
+   "w": "recording",
+   "start": 8.746,
+   "end": 9.286,
+   "beat": 1
+  },
+  {
+   "w": "about",
+   "start": 9.306,
+   "end": 9.446,
+   "beat": 1
+  },
+  {
+   "w": "his",
+   "start": 9.466,
+   "end": 9.606,
+   "beat": 1
+  },
+  {
+   "w": "car's",
+   "start": 9.626,
+   "end": 10.006,
+   "beat": 1
+  },
+  {
+   "w": "warranty.",
+   "start": 10.026,
+   "end": 11.0,
+   "beat": 1
+  },
+  {
+   "w": "Twenty",
+   "start": 11.02,
+   "end": 11.286,
+   "beat": 2
+  },
+  {
+   "w": "minutes",
+   "start": 11.306,
+   "end": 11.606,
+   "beat": 2
+  },
+  {
+   "w": "later,",
+   "start": 11.626,
+   "end": 12.07,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 12.09,
+   "end": 12.246,
+   "beat": 2
+  },
+  {
+   "w": "rings",
+   "start": 12.266,
+   "end": 12.646,
+   "beat": 2
+  },
+  {
+   "w": "again.",
+   "start": 12.666,
+   "end": 13.14,
+   "beat": 2
+  },
+  {
+   "w": "A",
+   "start": 13.16,
+   "end": 13.286,
+   "beat": 2
+  },
+  {
+   "w": "cruise",
+   "start": 13.306,
+   "end": 13.846,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 13.866,
+   "end": 14.006,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 14.026,
+   "end": 14.146,
+   "beat": 2
+  },
+  {
+   "w": "won.",
+   "start": 14.106,
+   "end": 14.71,
+   "beat": 2
+  },
+  {
+   "w": "By",
+   "start": 14.73,
+   "end": 14.886,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 14.906,
+   "end": 15.026,
+   "beat": 3
+  },
+  {
+   "w": "third",
+   "start": 15.02,
+   "end": 15.366,
+   "beat": 3
+  },
+  {
+   "w": "call",
+   "start": 15.386,
+   "end": 15.606,
+   "beat": 3
+  },
+  {
+   "w": "he",
+   "start": 15.626,
+   "end": 15.766,
+   "beat": 3
+  },
+  {
+   "w": "stops",
+   "start": 15.786,
+   "end": 16.086,
+   "beat": 3
+  },
+  {
+   "w": "answering.",
+   "start": 16.106,
+   "end": 16.82,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 16.84,
+   "end": 17.065,
+   "beat": 3
+  },
+  {
+   "w": "fourth",
+   "start": 17.085,
+   "end": 17.385,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 17.405,
+   "end": 17.545,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 17.565,
+   "end": 17.705,
+   "beat": 3
+  },
+  {
+   "w": "real",
+   "start": 17.725,
+   "end": 17.945,
+   "beat": 3
+  },
+  {
+   "w": "customer,",
+   "start": 17.965,
+   "end": 18.64,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 18.66,
+   "end": 18.78,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 18.765,
+   "end": 18.885,
+   "beat": 3
+  },
+  {
+   "w": "whole",
+   "start": 18.845,
+   "end": 19.145,
+   "beat": 3
+  },
+  {
+   "w": "yard",
+   "start": 19.165,
+   "end": 19.51,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 19.53,
+   "end": 19.65,
+   "beat": 3
+  },
+  {
+   "w": "fence.",
+   "start": 19.64,
+   "end": 20.29,
+   "beat": 3
+  },
+  {
+   "w": "She",
+   "start": 20.31,
+   "end": 20.43,
+   "beat": 4
+  },
+  {
+   "w": "leaves",
+   "start": 20.445,
+   "end": 20.745,
+   "beat": 4
+  },
+  {
+   "w": "no",
+   "start": 20.765,
+   "end": 20.985,
+   "beat": 4
+  },
+  {
+   "w": "message.",
+   "start": 21.005,
+   "end": 21.625,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 21.645,
+   "end": 21.785,
+   "beat": 4
+  },
+  {
+   "w": "calls",
+   "start": 21.805,
+   "end": 22.105,
+   "beat": 4
+  },
+  {
+   "w": "someone",
+   "start": 22.125,
+   "end": 22.43,
+   "beat": 4
+  },
+  {
+   "w": "else.",
+   "start": 22.45,
+   "end": 23.06,
+   "beat": 4
+  },
+  {
+   "w": "On",
+   "start": 23.08,
+   "end": 23.225,
+   "beat": 5
+  },
+  {
+   "w": "Wednesday,",
+   "start": 23.245,
+   "end": 24.01,
+   "beat": 5
+  },
+  {
+   "w": "every",
+   "start": 24.03,
+   "end": 24.432,
+   "beat": 5
+  },
+  {
+   "w": "call",
+   "start": 24.452,
+   "end": 24.672,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 24.692,
+   "end": 24.832,
+   "beat": 5
+  },
+  {
+   "w": "answered",
+   "start": 24.852,
+   "end": 25.232,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 25.252,
+   "end": 25.392,
+   "beat": 5
+  },
+  {
+   "w": "him.",
+   "start": 25.412,
+   "end": 25.84,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 25.86,
+   "end": 25.98,
+   "beat": 5
+  },
+  {
+   "w": "recordings",
+   "start": 25.972,
+   "end": 26.432,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 26.452,
+   "end": 26.592,
+   "beat": 5
+  },
+  {
+   "w": "ended",
+   "start": 26.612,
+   "end": 27.03,
+   "beat": 5
+  },
+  {
+   "w": "quickly.",
+   "start": 27.05,
+   "end": 27.75,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 27.77,
+   "end": 27.89,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 27.892,
+   "end": 28.032,
+   "beat": 6
+  },
+  {
+   "w": "real",
+   "start": 28.052,
+   "end": 28.352,
+   "beat": 6
+  },
+  {
+   "w": "caller",
+   "start": 28.372,
+   "end": 28.832,
+   "beat": 6
+  },
+  {
+   "w": "gets",
+   "start": 28.852,
+   "end": 29.072,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 29.092,
+   "end": 29.232,
+   "beat": 6
+  },
+  {
+   "w": "real",
+   "start": 29.252,
+   "end": 29.472,
+   "beat": 6
+  },
+  {
+   "w": "answer,",
+   "start": 29.492,
+   "end": 30.15,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 30.17,
+   "end": 30.29,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.292,
+   "end": 30.432,
+   "beat": 6
+  },
+  {
+   "w": "time",
+   "start": 30.452,
+   "end": 30.592,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 30.612,
+   "end": 30.752,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.772,
+   "end": 30.912,
+   "beat": 6
+  },
+  {
+   "w": "visit.",
+   "start": 30.932,
+   "end": 31.61,
+   "beat": 6
+  },
+  {
+   "w": "Joe",
+   "start": 31.63,
+   "end": 32.032,
+   "beat": 6
+  },
+  {
+   "w": "keeps",
+   "start": 32.052,
+   "end": 32.272,
+   "beat": 6
+  },
+  {
+   "w": "both",
+   "start": 32.292,
+   "end": 32.592,
+   "beat": 6
+  },
+  {
+   "w": "gloves",
+   "start": 32.612,
+   "end": 32.912,
+   "beat": 6
+  },
+  {
+   "w": "on.",
+   "start": 32.932,
+   "end": 33.55,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 33.57,
+   "end": 33.728,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 33.748,
+   "end": 34.53,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 34.55,
+   "end": 34.688,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 34.708,
+   "end": 34.848,
+   "beat": 7
+  },
+  {
+   "w": "stop",
+   "start": 34.868,
+   "end": 35.168,
+   "beat": 7
+  },
+  {
+   "w": "answering",
+   "start": 35.188,
+   "end": 35.648,
+   "beat": 7
+  },
+  {
+   "w": "junk,",
+   "start": 35.668,
+   "end": 36.23,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 36.25,
+   "end": 36.448,
+   "beat": 7
+  },
+  {
+   "w": "stop",
+   "start": 36.468,
+   "end": 36.768,
+   "beat": 7
+  },
+  {
+   "w": "answering",
+   "start": 36.788,
+   "end": 37.248,
+   "beat": 7
+  },
+  {
+   "w": "customers.",
+   "start": 37.268,
+   "end": 38.26,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 38.28,
+   "end": 38.528,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 38.548,
+   "end": 38.688,
+   "beat": 8
+  },
+  {
+   "w": "of",
+   "start": 38.708,
+   "end": 38.828,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 38.788,
+   "end": 38.928,
+   "beat": 8
+  },
+  {
+   "w": "calls",
+   "start": 38.948,
+   "end": 39.248,
+   "beat": 8
+  },
+  {
+   "w": "are",
+   "start": 39.268,
+   "end": 39.408,
+   "beat": 8
+  },
+  {
+   "w": "worth",
+   "start": 39.428,
+   "end": 39.648,
+   "beat": 8
+  },
+  {
+   "w": "taking",
+   "start": 39.668,
+   "end": 39.968,
+   "beat": 8
+  },
+  {
+   "w": "off",
+   "start": 39.988,
+   "end": 40.128,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.148,
+   "end": 40.268,
+   "beat": 8
+  },
+  {
+   "w": "glove?",
+   "start": 40.228,
+   "end": 41.08,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 41.1,
+   "end": 41.223,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.243,
+   "end": 41.383,
+   "beat": 8
+  },
+  {
+   "w": "contractor,",
+   "start": 41.403,
+   "end": 42.18,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 42.2,
+   "end": 42.823,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 42.843,
+   "end": 42.983,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 43.003,
+   "end": 43.223,
+   "beat": 8
+  },
+  {
+   "w": "system",
+   "start": 43.243,
+   "end": 43.623,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 43.643,
+   "end": 43.783,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 43.803,
+   "end": 44.343,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 44.363,
+   "end": 44.59,
+   "beat": 8
+  },
+  {
+   "w": "call",
+   "start": 44.61,
+   "end": 44.903,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 44.923,
+   "end": 45.063,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 45.083,
+   "end": 45.203,
+   "beat": 8
+  },
+  {
+   "w": "business's",
+   "start": 45.163,
+   "end": 45.703,
+   "beat": 8
+  },
+  {
+   "w": "name,",
+   "start": 45.723,
+   "end": 46.25,
+   "beat": 8
+  },
+  {
+   "w": "ends",
+   "start": 46.27,
+   "end": 46.503,
+   "beat": 8
+  },
+  {
+   "w": "robocalls",
+   "start": 46.523,
+   "end": 47.27,
+   "beat": 8
+  },
+  {
+   "w": "quickly,",
+   "start": 47.29,
+   "end": 47.73,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 47.75,
+   "end": 48.103,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 48.123,
+   "end": 48.263,
+   "beat": 8
+  },
+  {
+   "w": "work,",
+   "start": 48.283,
+   "end": 48.71,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.73,
+   "end": 48.903,
+   "beat": 8
+  },
+  {
+   "w": "sends",
+   "start": 48.923,
+   "end": 49.143,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 49.163,
+   "end": 49.283,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 49.243,
+   "end": 49.383,
+   "beat": 8
+  },
+  {
+   "w": "summary.",
+   "start": 49.403,
+   "end": 50.04,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.06,
+   "end": 51.26,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a house front in morning light, Joe working by his van, phone ringing, tag Example"
+   },
+   "end": 4.9
+  },
+  {
+   "i": 1,
+   "start": 4.9,
+   "word0": 14,
+   "v": {
+    "show": "Joe on the phone, his face falling; a call screen"
+   },
+   "end": 11.02
+  },
+  {
+   "i": 2,
+   "start": 11.02,
+   "word0": 32,
+   "v": {
+    "show": "the same, he answers again, hangs up faster"
+   },
+   "end": 14.73
+  },
+  {
+   "i": 3,
+   "start": 14.73,
+   "word0": 43,
+   "v": {
+    "show": "the phone ringing on the ground unanswered while he works; a woman in her kitchen calling"
+   },
+   "end": 20.31
+  },
+  {
+   "i": 4,
+   "start": 20.31,
+   "word0": 62,
+   "v": {
+    "show": "her call screen going to voicemail, she hangs up and taps the next result"
+   },
+   "end": 23.08
+  },
+  {
+   "i": 5,
+   "start": 23.08,
+   "word0": 70,
+   "v": {
+    "show": "the AI receptionist call screen: a junk call answered and ended at once"
+   },
+   "end": 27.77
+  },
+  {
+   "i": 6,
+   "start": 27.77,
+   "word0": 83,
+   "v": {
+    "show": "the AI receptionist books the visit; Joe working, both gloves on, a booking notice on his phone"
+   },
+   "end": 33.57
+  },
+  {
+   "i": 7,
+   "start": 33.57,
+   "word0": 102,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 38.28
+  },
+  {
+   "i": 8,
+   "start": 38.28,
+   "word0": 113,
+   "v": {
+    "show": "feature visuals: a call answered in the business's name, a robocall ended, the work booked, the summary; then the Busier lockup"
+   },
+   "end": 51.762
+  }
+ ],
+ "hook": "Three junk calls taught him to stop answering. The fourth was a customer.",
+ "series": "After hours",
+ "title": "Both gloves on",
+ "end": {}
+}

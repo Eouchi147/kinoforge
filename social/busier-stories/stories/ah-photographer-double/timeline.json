@@ -1,0 +1,944 @@
+{
+ "duration": 53.888,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "Saturday,",
+   "start": 0.62,
+   "end": 1.26,
+   "beat": 0
+  },
+  {
+   "w": "10:00,",
+   "start": 1.28,
+   "end": 2.09,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 2.11,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "front",
+   "start": 2.3,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 2.46,
+   "end": 2.63,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.65,
+   "end": 2.77,
+   "beat": 0
+  },
+  {
+   "w": "small",
+   "start": 2.7,
+   "end": 3.01,
+   "beat": 0
+  },
+  {
+   "w": "photo",
+   "start": 3.03,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "studio.",
+   "start": 3.42,
+   "end": 4.32,
+   "beat": 0
+  },
+  {
+   "w": "Two",
+   "start": 4.34,
+   "end": 4.6,
+   "beat": 1
+  },
+  {
+   "w": "families",
+   "start": 4.62,
+   "end": 5.08,
+   "beat": 1
+  },
+  {
+   "w": "arrive,",
+   "start": 5.1,
+   "end": 5.52,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 5.54,
+   "end": 5.66,
+   "beat": 1
+  },
+  {
+   "w": "matching",
+   "start": 5.66,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "sweaters,",
+   "start": 6.14,
+   "end": 6.7,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 6.72,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 6.86,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "same",
+   "start": 7.02,
+   "end": 7.3,
+   "beat": 1
+  },
+  {
+   "w": "session.",
+   "start": 7.32,
+   "end": 8.24,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 8.26,
+   "end": 8.38,
+   "beat": 2
+  },
+  {
+   "w": "photographer",
+   "start": 8.35,
+   "end": 8.97,
+   "beat": 2
+  },
+  {
+   "w": "checks",
+   "start": 8.99,
+   "end": 9.29,
+   "beat": 2
+  },
+  {
+   "w": "her",
+   "start": 9.31,
+   "end": 9.45,
+   "beat": 2
+  },
+  {
+   "w": "notebook.",
+   "start": 9.47,
+   "end": 10.22,
+   "beat": 2
+  },
+  {
+   "w": "One",
+   "start": 10.24,
+   "end": 10.49,
+   "beat": 2
+  },
+  {
+   "w": "booking",
+   "start": 10.51,
+   "end": 10.97,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 10.99,
+   "end": 11.13,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 11.15,
+   "end": 11.29,
+   "beat": 2
+  },
+  {
+   "w": "pen.",
+   "start": 11.31,
+   "end": 11.93,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 11.95,
+   "end": 12.09,
+   "beat": 2
+  },
+  {
+   "w": "other",
+   "start": 12.11,
+   "end": 12.33,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.35,
+   "end": 12.49,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 12.51,
+   "end": 12.65,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.67,
+   "end": 12.82,
+   "beat": 2
+  },
+  {
+   "w": "sticky",
+   "start": 12.84,
+   "end": 13.27,
+   "beat": 2
+  },
+  {
+   "w": "note,",
+   "start": 13.29,
+   "end": 13.53,
+   "beat": 2
+  },
+  {
+   "w": "behind",
+   "start": 13.55,
+   "end": 14.63,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 14.65,
+   "end": 14.77,
+   "beat": 2
+  },
+  {
+   "w": "Somebody",
+   "start": 14.67,
+   "end": 15.05,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 15.07,
+   "end": 15.21,
+   "beat": 3
+  },
+  {
+   "w": "going",
+   "start": 15.23,
+   "end": 15.53,
+   "beat": 3
+  },
+  {
+   "w": "home.",
+   "start": 15.55,
+   "end": 16.1,
+   "beat": 3
+  },
+  {
+   "w": "Nobody",
+   "start": 16.12,
+   "end": 16.65,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 16.67,
+   "end": 16.89,
+   "beat": 3
+  },
+  {
+   "w": "coming",
+   "start": 16.91,
+   "end": 17.13,
+   "beat": 3
+  },
+  {
+   "w": "back.",
+   "start": 17.15,
+   "end": 17.92,
+   "beat": 3
+  },
+  {
+   "w": "It",
+   "start": 17.94,
+   "end": 18.114,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 18.134,
+   "end": 18.274,
+   "beat": 4
+  },
+  {
+   "w": "never",
+   "start": 18.294,
+   "end": 18.594,
+   "beat": 4
+  },
+  {
+   "w": "carelessness.",
+   "start": 18.614,
+   "end": 19.74,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 19.76,
+   "end": 19.88,
+   "beat": 4
+  },
+  {
+   "w": "took",
+   "start": 19.894,
+   "end": 20.194,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 20.214,
+   "end": 20.434,
+   "beat": 4
+  },
+  {
+   "w": "booking",
+   "start": 20.454,
+   "end": 20.834,
+   "beat": 4
+  },
+  {
+   "w": "by",
+   "start": 20.854,
+   "end": 21.074,
+   "beat": 4
+  },
+  {
+   "w": "text,",
+   "start": 21.094,
+   "end": 21.48,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 21.5,
+   "end": 21.634,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 21.654,
+   "end": 21.874,
+   "beat": 4
+  },
+  {
+   "w": "by",
+   "start": 21.894,
+   "end": 22.114,
+   "beat": 4
+  },
+  {
+   "w": "phone,",
+   "start": 22.134,
+   "end": 22.594,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 22.614,
+   "end": 22.88,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.9,
+   "end": 23.02,
+   "beat": 4
+  },
+  {
+   "w": "same",
+   "start": 22.934,
+   "end": 23.154,
+   "beat": 4
+  },
+  {
+   "w": "busy",
+   "start": 23.174,
+   "end": 23.634,
+   "beat": 4
+  },
+  {
+   "w": "day.",
+   "start": 23.654,
+   "end": 24.03,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 24.05,
+   "end": 24.274,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 24.294,
+   "end": 24.45,
+   "beat": 5
+  },
+  {
+   "w": "customers",
+   "start": 24.47,
+   "end": 25.01,
+   "beat": 5
+  },
+  {
+   "w": "book",
+   "start": 25.03,
+   "end": 25.234,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 25.254,
+   "end": 25.394,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 25.414,
+   "end": 25.534,
+   "beat": 5
+  },
+  {
+   "w": "website,",
+   "start": 25.494,
+   "end": 26.24,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 26.26,
+   "end": 26.411,
+   "beat": 5
+  },
+  {
+   "w": "they",
+   "start": 26.431,
+   "end": 26.651,
+   "beat": 5
+  },
+  {
+   "w": "only",
+   "start": 26.671,
+   "end": 26.891,
+   "beat": 5
+  },
+  {
+   "w": "see",
+   "start": 26.911,
+   "end": 27.131,
+   "beat": 5
+  },
+  {
+   "w": "times",
+   "start": 27.151,
+   "end": 27.451,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 27.471,
+   "end": 27.691,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 27.711,
+   "end": 28.011,
+   "beat": 5
+  },
+  {
+   "w": "really",
+   "start": 28.031,
+   "end": 28.34,
+   "beat": 5
+  },
+  {
+   "w": "open.",
+   "start": 28.36,
+   "end": 29.0,
+   "beat": 5
+  },
+  {
+   "w": "Once",
+   "start": 29.02,
+   "end": 29.291,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 29.311,
+   "end": 29.451,
+   "beat": 6
+  },
+  {
+   "w": "time",
+   "start": 29.471,
+   "end": 29.73,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 29.75,
+   "end": 29.87,
+   "beat": 6
+  },
+  {
+   "w": "taken,",
+   "start": 29.871,
+   "end": 30.331,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 30.351,
+   "end": 30.491,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 30.511,
+   "end": 30.651,
+   "beat": 6
+  },
+  {
+   "w": "gone.",
+   "start": 30.671,
+   "end": 31.27,
+   "beat": 6
+  },
+  {
+   "w": "And",
+   "start": 31.29,
+   "end": 31.49,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 31.51,
+   "end": 31.771,
+   "beat": 6
+  },
+  {
+   "w": "booking",
+   "start": 31.791,
+   "end": 32.251,
+   "beat": 6
+  },
+  {
+   "w": "lands",
+   "start": 32.271,
+   "end": 32.571,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 32.591,
+   "end": 32.731,
+   "beat": 6
+  },
+  {
+   "w": "her",
+   "start": 32.751,
+   "end": 32.92,
+   "beat": 6
+  },
+  {
+   "w": "phone",
+   "start": 32.94,
+   "end": 33.291,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 33.311,
+   "end": 33.451,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 33.471,
+   "end": 33.611,
+   "beat": 6
+  },
+  {
+   "w": "her",
+   "start": 33.631,
+   "end": 33.771,
+   "beat": 6
+  },
+  {
+   "w": "calendar.",
+   "start": 33.791,
+   "end": 34.77,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 34.79,
+   "end": 34.993,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 35.013,
+   "end": 35.7,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 35.72,
+   "end": 35.873,
+   "beat": 7
+  },
+  {
+   "w": "calendar",
+   "start": 35.893,
+   "end": 36.433,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 36.453,
+   "end": 36.673,
+   "beat": 7
+  },
+  {
+   "w": "two",
+   "start": 36.693,
+   "end": 36.913,
+   "beat": 7
+  },
+  {
+   "w": "places",
+   "start": 36.933,
+   "end": 37.473,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 37.493,
+   "end": 37.713,
+   "beat": 7
+  },
+  {
+   "w": "two",
+   "start": 37.733,
+   "end": 38.033,
+   "beat": 7
+  },
+  {
+   "w": "calendars.",
+   "start": 38.053,
+   "end": 39.09,
+   "beat": 7
+  },
+  {
+   "w": "Where",
+   "start": 39.11,
+   "end": 39.313,
+   "beat": 8
+  },
+  {
+   "w": "do",
+   "start": 39.333,
+   "end": 39.473,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 39.493,
+   "end": 39.633,
+   "beat": 8
+  },
+  {
+   "w": "bookings",
+   "start": 39.653,
+   "end": 40.193,
+   "beat": 8
+  },
+  {
+   "w": "live?",
+   "start": 40.213,
+   "end": 40.86,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 40.88,
+   "end": 41.0,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.933,
+   "end": 41.073,
+   "beat": 8
+  },
+  {
+   "w": "photographer,",
+   "start": 41.093,
+   "end": 41.99,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 42.01,
+   "end": 42.673,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 42.693,
+   "end": 42.833,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 42.853,
+   "end": 43.153,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 43.173,
+   "end": 43.87,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 43.89,
+   "end": 44.362,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 44.382,
+   "end": 44.8,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 44.82,
+   "end": 44.94,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.862,
+   "end": 45.002,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 45.022,
+   "end": 45.322,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 45.342,
+   "end": 45.722,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 45.742,
+   "end": 46.26,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.28,
+   "end": 46.47,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 46.49,
+   "end": 46.762,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 46.782,
+   "end": 47.21,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 47.23,
+   "end": 47.402,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 47.422,
+   "end": 47.562,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.582,
+   "end": 47.722,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 47.742,
+   "end": 48.122,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.142,
+   "end": 48.362,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 48.382,
+   "end": 48.522,
+   "beat": 8
+  },
+  {
+   "w": "calendar.",
+   "start": 48.542,
+   "end": 49.41,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.43,
+   "end": 50.63,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a street in bright morning, a small studio front, clock 10:00, tag Example"
+   },
+   "end": 4.34
+  },
+  {
+   "i": 1,
+   "start": 4.34,
+   "word0": 11,
+   "v": {
+    "show": "two groups walking in from both sides and stopping at the door, looking at each other"
+   },
+   "end": 8.26
+  },
+  {
+   "i": 2,
+   "start": 8.26,
+   "word0": 21,
+   "v": {
+    "show": "inside at the counter, the photographer startled, flipping a notebook"
+   },
+   "end": 14.67
+  },
+  {
+   "i": 3,
+   "start": 14.67,
+   "word0": 40,
+   "v": {
+    "show": "the street, one family walking away"
+   },
+   "end": 17.94
+  },
+  {
+   "i": 4,
+   "start": 17.94,
+   "word0": 48,
+   "v": {
+    "show": "her at the counter in a rush earlier: a chat with a booking by text, then a call"
+   },
+   "end": 24.05
+  },
+  {
+   "i": 5,
+   "start": 24.05,
+   "word0": 67,
+   "v": {
+    "show": "a customer's phone: the booking page, open times"
+   },
+   "end": 29.02
+  },
+  {
+   "i": 6,
+   "start": 29.02,
+   "word0": 83,
+   "v": {
+    "show": "the booking screen: a slot picked, then shown as taken; her calendar with the entry added"
+   },
+   "end": 34.79
+  },
+  {
+   "i": 7,
+   "start": 34.79,
+   "word0": 102,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 39.11
+  },
+  {
+   "i": 8,
+   "start": 39.11,
+   "word0": 112,
+   "v": {
+    "show": "feature visuals: online booking with real open times, the booking on her phone, the booking in her calendar; then the Busier lockup"
+   },
+   "end": 51.088
+  }
+ ],
+ "hook": "Two families, matching sweaters, one photographer, one time.",
+ "series": "After hours",
+ "title": "Two families",
+ "end": {}
+}

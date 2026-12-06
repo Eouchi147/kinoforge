@@ -1,0 +1,896 @@
+{
+ "duration": 49.726,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "11:20",
+   "start": 0.62,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.34,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.5,
+   "end": 1.62,
+   "beat": 0
+  },
+  {
+   "w": "Wednesday",
+   "start": 1.58,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "night.",
+   "start": 1.98,
+   "end": 2.57,
+   "beat": 0
+  },
+  {
+   "w": "Maya",
+   "start": 2.59,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 3.02,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "booking",
+   "start": 3.18,
+   "end": 3.58,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 3.6,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 3.66,
+   "end": 3.81,
+   "beat": 0
+  },
+  {
+   "w": "driving",
+   "start": 3.83,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "lesson.",
+   "start": 4.3,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "She",
+   "start": 4.78,
+   "end": 4.92,
+   "beat": 1
+  },
+  {
+   "w": "picks",
+   "start": 4.94,
+   "end": 5.16,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.18,
+   "end": 5.32,
+   "beat": 1
+  },
+  {
+   "w": "day.",
+   "start": 5.34,
+   "end": 5.8,
+   "beat": 1
+  },
+  {
+   "w": "She",
+   "start": 5.82,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "types",
+   "start": 5.98,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 6.3,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "name",
+   "start": 6.46,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.7,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 6.94,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "number.",
+   "start": 7.1,
+   "end": 7.82,
+   "beat": 1
+  },
+  {
+   "w": "Then",
+   "start": 7.84,
+   "end": 7.96,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 7.98,
+   "end": 8.12,
+   "beat": 1
+  },
+  {
+   "w": "battery",
+   "start": 8.14,
+   "end": 8.44,
+   "beat": 1
+  },
+  {
+   "w": "dies.",
+   "start": 8.46,
+   "end": 9.14,
+   "beat": 1
+  },
+  {
+   "w": "On",
+   "start": 9.16,
+   "end": 9.301,
+   "beat": 2
+  },
+  {
+   "w": "most",
+   "start": 9.321,
+   "end": 9.541,
+   "beat": 2
+  },
+  {
+   "w": "websites,",
+   "start": 9.561,
+   "end": 10.29,
+   "beat": 2
+  },
+  {
+   "w": "that",
+   "start": 10.31,
+   "end": 10.43,
+   "beat": 2
+  },
+  {
+   "w": "booking",
+   "start": 10.441,
+   "end": 10.901,
+   "beat": 2
+  },
+  {
+   "w": "never",
+   "start": 10.921,
+   "end": 11.17,
+   "beat": 2
+  },
+  {
+   "w": "happened.",
+   "start": 11.19,
+   "end": 11.94,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 11.96,
+   "end": 12.08,
+   "beat": 2
+  },
+  {
+   "w": "instructor",
+   "start": 12.041,
+   "end": 12.661,
+   "beat": 2
+  },
+  {
+   "w": "never",
+   "start": 12.681,
+   "end": 12.901,
+   "beat": 2
+  },
+  {
+   "w": "learns",
+   "start": 12.921,
+   "end": 13.301,
+   "beat": 2
+  },
+  {
+   "w": "she",
+   "start": 13.321,
+   "end": 13.461,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 13.481,
+   "end": 13.701,
+   "beat": 2
+  },
+  {
+   "w": "there.",
+   "start": 13.721,
+   "end": 14.13,
+   "beat": 2
+  },
+  {
+   "w": "By",
+   "start": 14.15,
+   "end": 14.341,
+   "beat": 3
+  },
+  {
+   "w": "morning,",
+   "start": 14.361,
+   "end": 14.99,
+   "beat": 3
+  },
+  {
+   "w": "Maya",
+   "start": 15.01,
+   "end": 15.381,
+   "beat": 3
+  },
+  {
+   "w": "has",
+   "start": 15.401,
+   "end": 15.541,
+   "beat": 3
+  },
+  {
+   "w": "forgotten",
+   "start": 15.561,
+   "end": 15.941,
+   "beat": 3
+  },
+  {
+   "w": "which",
+   "start": 15.961,
+   "end": 16.13,
+   "beat": 3
+  },
+  {
+   "w": "driving",
+   "start": 16.15,
+   "end": 16.581,
+   "beat": 3
+  },
+  {
+   "w": "school",
+   "start": 16.601,
+   "end": 16.901,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 16.921,
+   "end": 17.061,
+   "beat": 3
+  },
+  {
+   "w": "was.",
+   "start": 17.081,
+   "end": 17.69,
+   "beat": 3
+  },
+  {
+   "w": "This",
+   "start": 17.71,
+   "end": 17.907,
+   "beat": 4
+  },
+  {
+   "w": "instructor's",
+   "start": 17.927,
+   "end": 18.467,
+   "beat": 4
+  },
+  {
+   "w": "website",
+   "start": 18.487,
+   "end": 18.947,
+   "beat": 4
+  },
+  {
+   "w": "saved",
+   "start": 18.967,
+   "end": 19.267,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 19.287,
+   "end": 19.507,
+   "beat": 4
+  },
+  {
+   "w": "she",
+   "start": 19.527,
+   "end": 19.747,
+   "beat": 4
+  },
+  {
+   "w": "started.",
+   "start": 19.767,
+   "end": 20.58,
+   "beat": 4
+  },
+  {
+   "w": "In",
+   "start": 20.6,
+   "end": 20.72,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 20.727,
+   "end": 20.847,
+   "beat": 5
+  },
+  {
+   "w": "morning,",
+   "start": 20.807,
+   "end": 21.41,
+   "beat": 5
+  },
+  {
+   "w": "he",
+   "start": 21.43,
+   "end": 21.55,
+   "beat": 5
+  },
+  {
+   "w": "has",
+   "start": 21.527,
+   "end": 21.667,
+   "beat": 5
+  },
+  {
+   "w": "an",
+   "start": 21.687,
+   "end": 21.827,
+   "beat": 5
+  },
+  {
+   "w": "alert:",
+   "start": 21.847,
+   "end": 22.45,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 22.47,
+   "end": 22.59,
+   "beat": 5
+  },
+  {
+   "w": "booking,",
+   "start": 22.567,
+   "end": 23.03,
+   "beat": 5
+  },
+  {
+   "w": "started",
+   "start": 23.05,
+   "end": 23.507,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 23.527,
+   "end": 23.667,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 23.687,
+   "end": 23.907,
+   "beat": 5
+  },
+  {
+   "w": "finished,",
+   "start": 23.927,
+   "end": 24.5,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 24.52,
+   "end": 24.64,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 24.647,
+   "end": 24.787,
+   "beat": 5
+  },
+  {
+   "w": "name",
+   "start": 24.807,
+   "end": 25.107,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 25.127,
+   "end": 25.35,
+   "beat": 5
+  },
+  {
+   "w": "number.",
+   "start": 25.37,
+   "end": 25.99,
+   "beat": 5
+  },
+  {
+   "w": "He",
+   "start": 26.01,
+   "end": 26.147,
+   "beat": 6
+  },
+  {
+   "w": "calls.",
+   "start": 26.167,
+   "end": 26.75,
+   "beat": 6
+  },
+  {
+   "w": "She",
+   "start": 26.77,
+   "end": 27.06,
+   "beat": 6
+  },
+  {
+   "w": "laughs,",
+   "start": 27.08,
+   "end": 27.57,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 27.59,
+   "end": 27.71,
+   "beat": 6
+  },
+  {
+   "w": "books",
+   "start": 27.72,
+   "end": 28.1,
+   "beat": 6
+  },
+  {
+   "w": "Saturday.",
+   "start": 28.12,
+   "end": 28.92,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 28.94,
+   "end": 29.06,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 29.08,
+   "end": 29.87,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 29.89,
+   "end": 30.1,
+   "beat": 7
+  },
+  {
+   "w": "almost",
+   "start": 30.12,
+   "end": 30.66,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 30.68,
+   "end": 31.26,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 31.28,
+   "end": 31.46,
+   "beat": 7
+  },
+  {
+   "w": "still",
+   "start": 31.48,
+   "end": 31.78,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 31.8,
+   "end": 31.94,
+   "beat": 7
+  },
+  {
+   "w": "customer.",
+   "start": 31.96,
+   "end": 32.83,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 32.85,
+   "end": 32.98,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 33.0,
+   "end": 33.14,
+   "beat": 8
+  },
+  {
+   "w": "people",
+   "start": 33.16,
+   "end": 33.38,
+   "beat": 8
+  },
+  {
+   "w": "nearly",
+   "start": 33.4,
+   "end": 33.7,
+   "beat": 8
+  },
+  {
+   "w": "booked",
+   "start": 33.72,
+   "end": 34.02,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 34.04,
+   "end": 34.18,
+   "beat": 8
+  },
+  {
+   "w": "last",
+   "start": 34.2,
+   "end": 34.34,
+   "beat": 8
+  },
+  {
+   "w": "night?",
+   "start": 34.36,
+   "end": 34.91,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 34.93,
+   "end": 35.056,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 35.076,
+   "end": 35.216,
+   "beat": 8
+  },
+  {
+   "w": "instructor,",
+   "start": 35.236,
+   "end": 35.856,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 35.876,
+   "end": 36.496,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 36.516,
+   "end": 36.736,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 36.756,
+   "end": 36.976,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 36.996,
+   "end": 37.64,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 37.66,
+   "end": 38.096,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 38.116,
+   "end": 38.58,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 38.6,
+   "end": 38.72,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 38.676,
+   "end": 38.896,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 38.916,
+   "end": 39.216,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 39.236,
+   "end": 39.536,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 39.556,
+   "end": 40.15,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 40.17,
+   "end": 40.336,
+   "beat": 8
+  },
+  {
+   "w": "bookings",
+   "start": 40.356,
+   "end": 40.816,
+   "beat": 8
+  },
+  {
+   "w": "started",
+   "start": 40.836,
+   "end": 41.216,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 41.236,
+   "end": 41.376,
+   "beat": 8
+  },
+  {
+   "w": "not",
+   "start": 41.396,
+   "end": 41.616,
+   "beat": 8
+  },
+  {
+   "w": "finished",
+   "start": 41.636,
+   "end": 42.096,
+   "beat": 8
+  },
+  {
+   "w": "saved",
+   "start": 42.116,
+   "end": 42.42,
+   "beat": 8
+  },
+  {
+   "w": "too,",
+   "start": 42.44,
+   "end": 42.91,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 42.93,
+   "end": 43.056,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 43.076,
+   "end": 43.196,
+   "beat": 8
+  },
+  {
+   "w": "alert",
+   "start": 43.156,
+   "end": 43.536,
+   "beat": 8
+  },
+  {
+   "w": "so",
+   "start": 43.556,
+   "end": 43.696,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 43.716,
+   "end": 43.856,
+   "beat": 8
+  },
+  {
+   "w": "can",
+   "start": 43.876,
+   "end": 43.996,
+   "beat": 8
+  },
+  {
+   "w": "call",
+   "start": 43.956,
+   "end": 44.096,
+   "beat": 8
+  },
+  {
+   "w": "them",
+   "start": 44.116,
+   "end": 44.256,
+   "beat": 8
+  },
+  {
+   "w": "back.",
+   "start": 44.276,
+   "end": 44.84,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 44.86,
+   "end": 46.06,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a bedroom at night, Maya sitting up with her phone, clock 11:20, tag Example"
+   },
+   "end": 4.78
+  },
+  {
+   "i": 1,
+   "start": 4.78,
+   "word0": 14,
+   "v": {
+    "show": "her phone: the booking page, a day picked, then the screen goes black"
+   },
+   "end": 9.16
+  },
+  {
+   "i": 2,
+   "start": 9.16,
+   "word0": 29,
+   "v": {
+    "show": "the instructor asleep, his phone dark on the nightstand"
+   },
+   "end": 14.15
+  },
+  {
+   "i": 3,
+   "start": 14.15,
+   "word0": 43,
+   "v": {
+    "show": "morning kitchen, Maya with her phone, a search with several schools, she hesitates"
+   },
+   "end": 17.71
+  },
+  {
+   "i": 4,
+   "start": 17.71,
+   "word0": 53,
+   "v": {
+    "show": "the instructor's phone lighting up on the nightstand at dawn"
+   },
+   "end": 20.6
+  },
+  {
+   "i": 5,
+   "start": 20.6,
+   "word0": 60,
+   "v": {
+    "show": "his lock screen: an alert note with her name"
+   },
+   "end": 26.01
+  },
+  {
+   "i": 6,
+   "start": 26.01,
+   "word0": 78,
+   "v": {
+    "show": "both on the phone, pan between them; stamp Booked"
+   },
+   "end": 28.94
+  },
+  {
+   "i": 7,
+   "start": 28.94,
+   "word0": 85,
+   "v": {
+    "show": "open sky at sunrise, the lesson card"
+   },
+   "end": 32.85
+  },
+  {
+   "i": 8,
+   "start": 32.85,
+   "word0": 94,
+   "v": {
+    "show": "feature visuals: online booking with real open times, the unfinished booking saved, the alert on his phone; then the Busier lockup"
+   },
+   "end": 46.926
+  }
+ ],
+ "hook": "Her battery died halfway through booking. He still got her name.",
+ "series": "After hours",
+ "title": "The half booking",
+ "end": {}
+}

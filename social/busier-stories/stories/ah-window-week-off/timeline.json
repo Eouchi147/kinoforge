@@ -1,0 +1,962 @@
+{
+ "duration": 47.506,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.27,
+   "end": 0.39,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.3,
+   "end": 0.58,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 0.6,
+   "end": 0.72,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 0.62,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "Monday",
+   "start": 0.86,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 1.18,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "August,",
+   "start": 1.34,
+   "end": 1.92,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 1.94,
+   "end": 2.06,
+   "beat": 0
+  },
+  {
+   "w": "Dev",
+   "start": 1.98,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 2.38,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 2.54,
+   "end": 2.66,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.62,
+   "end": 2.74,
+   "beat": 0
+  },
+  {
+   "w": "dock,",
+   "start": 2.7,
+   "end": 3.13,
+   "beat": 0
+  },
+  {
+   "w": "with",
+   "start": 3.15,
+   "end": 3.27,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 3.26,
+   "end": 3.45,
+   "beat": 0
+  },
+  {
+   "w": "feet",
+   "start": 3.47,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 3.66,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 3.82,
+   "end": 3.94,
+   "beat": 0
+  },
+  {
+   "w": "lake.",
+   "start": 3.9,
+   "end": 4.5,
+   "beat": 0
+  },
+  {
+   "w": "It",
+   "start": 4.52,
+   "end": 4.64,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 4.62,
+   "end": 4.76,
+   "beat": 1
+  },
+  {
+   "w": "his",
+   "start": 4.78,
+   "end": 4.93,
+   "beat": 1
+  },
+  {
+   "w": "first",
+   "start": 4.95,
+   "end": 5.16,
+   "beat": 1
+  },
+  {
+   "w": "week",
+   "start": 5.18,
+   "end": 5.48,
+   "beat": 1
+  },
+  {
+   "w": "off",
+   "start": 5.5,
+   "end": 5.72,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 5.74,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 5.98,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "years.",
+   "start": 6.3,
+   "end": 6.97,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 6.99,
+   "end": 7.11,
+   "beat": 1
+  },
+  {
+   "w": "cleans",
+   "start": 7.02,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "windows,",
+   "start": 7.34,
+   "end": 8.256,
+   "beat": 1
+  },
+  {
+   "w": "alone,",
+   "start": 8.276,
+   "end": 8.87,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 8.89,
+   "end": 9.17,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.19,
+   "end": 9.31,
+   "beat": 1
+  },
+  {
+   "w": "phone",
+   "start": 9.236,
+   "end": 9.536,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 9.556,
+   "end": 9.696,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.716,
+   "end": 9.856,
+   "beat": 1
+  },
+  {
+   "w": "business.",
+   "start": 9.876,
+   "end": 10.73,
+   "beat": 1
+  },
+  {
+   "w": "Every",
+   "start": 10.75,
+   "end": 11.056,
+   "beat": 2
+  },
+  {
+   "w": "other",
+   "start": 11.076,
+   "end": 11.216,
+   "beat": 2
+  },
+  {
+   "w": "summer,",
+   "start": 11.236,
+   "end": 11.83,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 11.85,
+   "end": 11.97,
+   "beat": 2
+  },
+  {
+   "w": "week",
+   "start": 11.956,
+   "end": 12.256,
+   "beat": 2
+  },
+  {
+   "w": "away",
+   "start": 12.276,
+   "end": 12.576,
+   "beat": 2
+  },
+  {
+   "w": "meant",
+   "start": 12.596,
+   "end": 12.816,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.836,
+   "end": 12.976,
+   "beat": 2
+  },
+  {
+   "w": "week",
+   "start": 12.996,
+   "end": 13.14,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 13.16,
+   "end": 13.296,
+   "beat": 2
+  },
+  {
+   "w": "missed",
+   "start": 13.316,
+   "end": 13.776,
+   "beat": 2
+  },
+  {
+   "w": "calls.",
+   "start": 13.796,
+   "end": 14.44,
+   "beat": 2
+  },
+  {
+   "w": "This",
+   "start": 14.46,
+   "end": 14.58,
+   "beat": 3
+  },
+  {
+   "w": "week,",
+   "start": 14.596,
+   "end": 15.25,
+   "beat": 3
+  },
+  {
+   "w": "every",
+   "start": 15.27,
+   "end": 15.585,
+   "beat": 3
+  },
+  {
+   "w": "call",
+   "start": 15.605,
+   "end": 15.825,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 15.845,
+   "end": 15.985,
+   "beat": 3
+  },
+  {
+   "w": "answered,",
+   "start": 16.005,
+   "end": 16.52,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 16.54,
+   "end": 16.705,
+   "beat": 3
+  },
+  {
+   "w": "his",
+   "start": 16.725,
+   "end": 16.865,
+   "beat": 3
+  },
+  {
+   "w": "business's",
+   "start": 16.885,
+   "end": 17.425,
+   "beat": 3
+  },
+  {
+   "w": "name.",
+   "start": 17.445,
+   "end": 17.92,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 17.94,
+   "end": 18.065,
+   "beat": 4
+  },
+  {
+   "w": "cafe",
+   "start": 18.085,
+   "end": 18.545,
+   "beat": 4
+  },
+  {
+   "w": "wants",
+   "start": 18.565,
+   "end": 18.785,
+   "beat": 4
+  },
+  {
+   "w": "its",
+   "start": 18.805,
+   "end": 18.945,
+   "beat": 4
+  },
+  {
+   "w": "front",
+   "start": 18.965,
+   "end": 19.185,
+   "beat": 4
+  },
+  {
+   "w": "windows",
+   "start": 19.205,
+   "end": 19.585,
+   "beat": 4
+  },
+  {
+   "w": "done.",
+   "start": 19.605,
+   "end": 20.03,
+   "beat": 4
+  },
+  {
+   "w": "An",
+   "start": 20.05,
+   "end": 20.225,
+   "beat": 4
+  },
+  {
+   "w": "office",
+   "start": 20.245,
+   "end": 20.625,
+   "beat": 4
+  },
+  {
+   "w": "wants",
+   "start": 20.645,
+   "end": 20.865,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 20.885,
+   "end": 21.005,
+   "beat": 4
+  },
+  {
+   "w": "monthly",
+   "start": 20.965,
+   "end": 21.265,
+   "beat": 4
+  },
+  {
+   "w": "visit.",
+   "start": 21.285,
+   "end": 21.9,
+   "beat": 4
+  },
+  {
+   "w": "Both",
+   "start": 21.92,
+   "end": 22.225,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 22.245,
+   "end": 22.385,
+   "beat": 5
+  },
+  {
+   "w": "booked",
+   "start": 22.405,
+   "end": 22.705,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 22.725,
+   "end": 22.865,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 22.885,
+   "end": 23.005,
+   "beat": 5
+  },
+  {
+   "w": "week",
+   "start": 22.965,
+   "end": 23.185,
+   "beat": 5
+  },
+  {
+   "w": "he",
+   "start": 23.205,
+   "end": 23.345,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 23.365,
+   "end": 23.505,
+   "beat": 5
+  },
+  {
+   "w": "back.",
+   "start": 23.525,
+   "end": 24.13,
+   "beat": 5
+  },
+  {
+   "w": "After",
+   "start": 24.15,
+   "end": 24.48,
+   "beat": 6
+  },
+  {
+   "w": "each",
+   "start": 24.5,
+   "end": 24.8,
+   "beat": 6
+  },
+  {
+   "w": "call,",
+   "start": 24.82,
+   "end": 25.22,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 25.24,
+   "end": 25.36,
+   "beat": 6
+  },
+  {
+   "w": "summary",
+   "start": 25.38,
+   "end": 25.84,
+   "beat": 6
+  },
+  {
+   "w": "reaches",
+   "start": 25.86,
+   "end": 26.24,
+   "beat": 6
+  },
+  {
+   "w": "his",
+   "start": 26.26,
+   "end": 26.4,
+   "beat": 6
+  },
+  {
+   "w": "phone.",
+   "start": 26.42,
+   "end": 26.99,
+   "beat": 6
+  },
+  {
+   "w": "He",
+   "start": 27.01,
+   "end": 27.13,
+   "beat": 6
+  },
+  {
+   "w": "reads",
+   "start": 27.14,
+   "end": 27.44,
+   "beat": 6
+  },
+  {
+   "w": "it,",
+   "start": 27.46,
+   "end": 27.73,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 27.75,
+   "end": 27.87,
+   "beat": 6
+  },
+  {
+   "w": "puts",
+   "start": 27.86,
+   "end": 28.08,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 28.1,
+   "end": 28.24,
+   "beat": 6
+  },
+  {
+   "w": "phone",
+   "start": 28.26,
+   "end": 28.59,
+   "beat": 6
+  },
+  {
+   "w": "back",
+   "start": 28.61,
+   "end": 28.74,
+   "beat": 6
+  },
+  {
+   "w": "down.",
+   "start": 28.76,
+   "end": 29.22,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 29.24,
+   "end": 29.36,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 29.38,
+   "end": 30.17,
+   "beat": 7
+  },
+  {
+   "w": "time",
+   "start": 30.19,
+   "end": 30.48,
+   "beat": 7
+  },
+  {
+   "w": "off",
+   "start": 30.5,
+   "end": 30.8,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 30.82,
+   "end": 31.04,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 31.06,
+   "end": 31.28,
+   "beat": 7
+  },
+  {
+   "w": "cost",
+   "start": 31.3,
+   "end": 31.52,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 31.54,
+   "end": 31.68,
+   "beat": 7
+  },
+  {
+   "w": "customers.",
+   "start": 31.7,
+   "end": 32.63,
+   "beat": 7
+  },
+  {
+   "w": "When",
+   "start": 32.65,
+   "end": 32.796,
+   "beat": 8
+  },
+  {
+   "w": "did",
+   "start": 32.816,
+   "end": 32.956,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 32.976,
+   "end": 33.096,
+   "beat": 8
+  },
+  {
+   "w": "last",
+   "start": 33.056,
+   "end": 33.276,
+   "beat": 8
+  },
+  {
+   "w": "take",
+   "start": 33.296,
+   "end": 33.436,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 33.456,
+   "end": 33.576,
+   "beat": 8
+  },
+  {
+   "w": "week",
+   "start": 33.536,
+   "end": 34.39,
+   "beat": 8
+  },
+  {
+   "w": "off?",
+   "start": 34.41,
+   "end": 34.53,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 34.43,
+   "end": 34.55,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 34.496,
+   "end": 34.636,
+   "beat": 8
+  },
+  {
+   "w": "business",
+   "start": 34.656,
+   "end": 34.956,
+   "beat": 8
+  },
+  {
+   "w": "of",
+   "start": 34.976,
+   "end": 35.196,
+   "beat": 8
+  },
+  {
+   "w": "one,",
+   "start": 35.216,
+   "end": 35.79,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 35.81,
+   "end": 36.316,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 36.336,
+   "end": 36.556,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 36.576,
+   "end": 36.796,
+   "beat": 8
+  },
+  {
+   "w": "system",
+   "start": 36.816,
+   "end": 37.196,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 37.216,
+   "end": 37.356,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 37.376,
+   "end": 37.836,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 37.856,
+   "end": 38.076,
+   "beat": 8
+  },
+  {
+   "w": "call",
+   "start": 38.096,
+   "end": 38.396,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 38.416,
+   "end": 38.556,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 38.576,
+   "end": 38.696,
+   "beat": 8
+  },
+  {
+   "w": "business's",
+   "start": 38.66,
+   "end": 39.196,
+   "beat": 8
+  },
+  {
+   "w": "name,",
+   "start": 39.216,
+   "end": 39.7,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 39.72,
+   "end": 39.996,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 40.016,
+   "end": 40.156,
+   "beat": 8
+  },
+  {
+   "w": "work,",
+   "start": 40.176,
+   "end": 40.62,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 40.64,
+   "end": 40.796,
+   "beat": 8
+  },
+  {
+   "w": "sends",
+   "start": 40.816,
+   "end": 41.036,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 41.056,
+   "end": 41.196,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 41.216,
+   "end": 41.336,
+   "beat": 8
+  },
+  {
+   "w": "summary,",
+   "start": 41.296,
+   "end": 41.85,
+   "beat": 8
+  },
+  {
+   "w": "day",
+   "start": 41.87,
+   "end": 42.308,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 42.328,
+   "end": 42.468,
+   "beat": 8
+  },
+  {
+   "w": "night.",
+   "start": 42.488,
+   "end": 43.09,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 43.11,
+   "end": 44.31,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "open sky and water in bright day, Dev sitting back, relaxed, tag Example"
+   },
+   "end": 4.52
+  },
+  {
+   "i": 1,
+   "start": 4.52,
+   "word0": 19,
+   "v": {
+    "show": "back in town: his closed shop front on a street with a Closed sign, his van parked"
+   },
+   "end": 10.75
+  },
+  {
+   "i": 2,
+   "start": 10.75,
+   "word0": 38,
+   "v": {
+    "show": "a lock screen filling with voicemail notices"
+   },
+   "end": 14.46
+  },
+  {
+   "i": 3,
+   "start": 14.46,
+   "word0": 50,
+   "v": {
+    "show": "the shop phone rings in the window and is answered; the AI receptionist call screen with his business name"
+   },
+   "end": 17.94
+  },
+  {
+   "i": 4,
+   "start": 17.94,
+   "word0": 60,
+   "v": {
+    "show": "two calls, one after the other, each caller's request as a line in the call screen"
+   },
+   "end": 21.92
+  },
+  {
+   "i": 5,
+   "start": 21.92,
+   "word0": 73,
+   "v": {
+    "show": "a calendar with the two entries added"
+   },
+   "end": 24.15
+  },
+  {
+   "i": 6,
+   "start": 24.15,
+   "word0": 82,
+   "v": {
+    "show": "Dev on the dock, his phone showing two summary notices, he sets it down"
+   },
+   "end": 29.24
+  },
+  {
+   "i": 7,
+   "start": 29.24,
+   "word0": 99,
+   "v": {
+    "show": "open sky over the lake, the lesson card"
+   },
+   "end": 32.65
+  },
+  {
+   "i": 8,
+   "start": 32.65,
+   "word0": 108,
+   "v": {
+    "show": "feature visuals: a call answered in the business's name, the work booked in the calendar, the summary on the phone; then the Busier lockup"
+   },
+   "end": 44.706
+  }
+ ],
+ "hook": "His first week off in three years. The phone still gets answered.",
+ "series": "After hours",
+ "title": "The first week off",
+ "end": {}
+}
