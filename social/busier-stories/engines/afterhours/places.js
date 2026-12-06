@@ -481,7 +481,7 @@ export function street(P) {
   if (s.stop) P.layer(1.01, () => {
     const x = s.stop.x, dk = tc('#141a2c', '#4a4250', '#5b6472', tod), ac = s.stop.color || '#3d5a98';
     fillRR(x - 170, 944, 300, 300, 6, rgba('#cfe6f2', 0.16)); c.strokeStyle = rgba('#ffffff', 0.25); c.lineWidth = 3; rr(x - 170, 944, 300, 300, 6); c.stroke();
-    line(x - 170, 930, x - 170, 1336, dk, 14); line(x + 130, 930, x + 130, 1336, dk, 14); fillRR(x - 200, 906, 370, 30, 10, dk);
+    line(x - 170, 930, x - 170, 1336, dk, 14); line(x + 130, 930, x + 130, 1336, dk, 14); fillRR(x - 200, 902, 370, 34, 10, mix(ac, '#121833', 0.35 * (1 - tod))); c.fillStyle = rgba('#ffffff', 0.18); c.fillRect(x - 196, 904, 362, 6);
     fillRR(x - 130, 1226, 220, 20, 6, tc('#3a3040', '#8a6a52', '#b98a5e', tod)); line(x - 110, 1246, x - 110, 1336, dk, 10); line(x + 70, 1246, x + 70, 1336, dk, 10);
     line(x + 230, 760, x + 230, 1340, dk, 12); circle(x + 230, 740, 52, ac); fillRR(x + 202, 716, 56, 40, 10, '#ffffff'); fillRR(x + 208, 722, 44, 16, 4, ac); circle(x + 214, 760, 7, '#ffffff'); circle(x + 246, 760, 7, '#ffffff');
   });

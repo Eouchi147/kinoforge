@@ -54,9 +54,9 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-fence-robocall` | Both gloves on | fence | D | rendered | that answers every call in your business's name, ends robocalls quickly, books the work, and sends you the summary |
 | `ah-photographer-double` | Two families | photographer | A | rendered | online booking with your real open times, and every booking sent to your phone and your calendar |
 | `ah-driving-half` | The half booking | driving | F | rendered | online booking with your real open times, and bookings started and not finished saved too, with an alert so you can call them back |
-| `ah-tailor-nine-days` | Nine days | tailor | D | voiced | your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours |
-| `ah-handyman-sunday` | Sunday paperwork | handyman | A | voiced | your own website, and free business tools on your own page: quotes and invoices, made in a minute, sent from your phone, marked paid in one tap |
-| `ah-nails-closed-sign` | The closed sign | nail studio | F | voiced | online booking with your real open times, and print-ready QR codes for your bookings, so your window keeps working at night |
+| `ah-tailor-nine-days` | Nine days | tailor | D | built | your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours |
+| `ah-handyman-sunday` | Sunday paperwork | handyman | A | built | your own website, and free business tools on your own page: quotes and invoices, made in a minute, sent from your phone, marked paid in one tap |
+| `ah-nails-closed-sign` | The closed sign | nail studio | F | built | online booking with your real open times, and print-ready QR codes for your bookings, so your window keeps working at night |
 | `ah-tutor-four-places` | Four places | tutor | D | voiced | one record per customer, wherever they came from, new customers first, one tap to call or email, and a weekly summary of who is still waiting for you |
 | `ah-carpet-stain` | The stain by the stairs | carpet cleaner | A | voiced | every customer who books asked for a review after their appointment, the same words for everyone, with a private way to tell you when something went wrong |
 | `ah-appliance-ten-calls` | Ten test calls | appliance repair | F | voiced | an AI receptionist that says it is an AI, answers from information you approved, and gets ten test calls before go-live |
