@@ -1,0 +1,206 @@
+{
+  "episode": "ah-lunch-rush",
+  "accent": "#e0532f",
+  "handheld": 5,
+  "cast": {
+    "leo": { "seed": 3, "hair": "short", "skin": 4, "hairCol": 0, "top": "#efe7d8", "bottom": "#2a3150", "apron": "#e0532f" },
+    "helper": { "seed": 14, "hair": "ponytail", "skin": 0, "hairCol": 4, "top": "#3f8a96", "bottom": "#203049", "apron": "#e0532f" },
+    "caller": { "seed": 33, "hair": "bob", "skin": 6, "hairCol": 0, "top": "#7262d4", "bottom": "#2f3b33" },
+    "q1": { "seed": 41, "hair": "curly", "skin": 2, "top": "#2f9270" },
+    "q2": { "seed": 42, "hair": "buzz", "skin": 5, "top": "#e2ad4b" },
+    "q3": { "seed": 43, "hair": "scarf", "scarf": "#c85a86", "skin": 3, "top": "#3d64b5" },
+    "q4": { "seed": 44, "hair": "waves", "skin": 1, "top": "#d9624a" },
+    "q5": { "seed": 45, "hair": "short", "skin": 6, "top": "#5b8f4e" }
+  },
+  "clock": [
+    { "from0": true, "text": "12:10", "icon": "sun", "dark": false },
+    { "at": "b1:beat", "hide": true },
+    { "at": "b3:Now", "text": "12:10", "icon": "sun", "dark": false, "rollFrom": "b3:again" },
+    { "at": "b4:It", "hide": true }
+  ],
+  "lesson": { "breakBefore": ["Unless"] },
+  "beats": [
+    { "shots": [
+      { "place": "counter", "set": { "tod": "day", "ringing": true, "accent": "#e2a93b", "accent2": "#e0532f", "phoneX": 800, "phoneY": 700, "pace": 1.3 },
+        "people": [
+          { "who": "leo", "x": 300, "y": 1300, "z": 0.95, "pose": "working" },
+          { "who": "helper", "x": 560, "y": 1300, "z": 0.95, "pose": "working", "phase": 1.3 },
+          { "who": "q1", "x": 110, "y": 1640, "z": 1.25, "pose": "back", "scale": 1.05 },
+          { "who": "q2", "x": 980, "y": 1660, "z": 1.25, "pose": "back", "scale": 1.08 } ],
+        "cam": { "from": [0, -40, 1.04], "to": [30, -50, 1.1], "ease": "sine" },
+        "events": [ { "at": "12:10", "do": "kick" } ] },
+      { "at": "line", "place": "street", "in": { "type": "whip", "dir": 1, "dur": 0.45, "wiper": "none" },
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "doorSign": "Open", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "doorSign": "Open", "lit": 1 } ] },
+        "people": [
+          { "who": "q1", "x": 560, "y": 1305, "z": 1.02, "pose": "stand", "flip": -1, "scale": 0.82 },
+          { "who": "q3", "x": 660, "y": 1310, "z": 1.03, "pose": "phone", "flip": -1, "scale": 0.82, "phase": 0.7 },
+          { "who": "q2", "x": 760, "y": 1315, "z": 1.04, "pose": "stand", "flip": -1, "scale": 0.84, "phase": 1.4 },
+          { "who": "q4", "x": 860, "y": 1320, "z": 1.05, "pose": "phone", "flip": -1, "scale": 0.82, "phase": 2.1 },
+          { "who": "q5", "x": 960, "y": 1325, "z": 1.06, "pose": "stand", "flip": -1, "scale": 0.84, "phase": 2.8 } ],
+        "cam": { "from": [-120, 40, 1.12], "to": [160, 40, 1.12], "ease": "inOut" } },
+      { "at": "phone", "place": "counter", "in": { "type": "whip", "dir": -1, "dur": 0.4, "wiper": "none" },
+        "set": { "tod": "day", "ringing": true, "accent": "#e2a93b", "accent2": "#e0532f", "phoneX": 800, "phoneY": 700, "pace": 1.3 },
+        "people": [
+          { "who": "leo", "x": 300, "y": 1300, "z": 0.95, "pose": "working" },
+          { "who": "helper", "x": 560, "y": 1300, "z": 0.95, "pose": "working", "phase": 1.3 } ],
+        "cam": { "from": [240, -80, 1.6], "to": [292, -119, 1.85] },
+        "events": [ { "at": "ringing", "do": "kick" } ] }
+    ] },
+    { "shots": [
+      { "place": "counter", "in": { "type": "dissolve", "dur": 0.25 },
+        "set": { "tod": "day", "ringing": true, "accent": "#e2a93b", "accent2": "#e0532f", "phoneX": 800, "phoneY": 700, "pace": 1.8 },
+        "people": [
+          { "who": "leo", "x": 300, "y": 1300, "z": 0.95, "pose": "working" },
+          { "who": "helper", "x": 560, "y": 1300, "z": 0.95, "pose": "working", "phase": 1.3 } ],
+        "cam": { "from": [40, 60, 1.3], "to": [40, 60, 1.34], "moves": [ { "at": "Every", "to": [0, 150, 1.8], "dur": 0.9 } ] } }
+    ] },
+    { "shots": [
+      { "place": "street", "in": { "type": "pan", "dir": 1, "dur": 0.55, "wiper": "post", "wiperColor": "#3a2a24" },
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "doorSign": "Open", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "doorSign": "Open", "lit": 1 } ] },
+        "people": [
+          { "who": "caller", "x": 240, "y": 1330, "z": 1.08, "pose": "call", "poses": [ { "at": "hangs", "pose": "stand" } ], "move": { "at": "orders", "to": [880, 1330], "dur": 1.5 } } ],
+        "cam": { "from": [-60, 60, 1.25], "to": [180, 60, 1.25], "ease": "inOut" } }
+    ] },
+    { "shots": [
+      { "place": "counter", "in": { "type": "rewind", "to": "b0:12:10", "dur": 1.2 },
+        "set": { "tod": "day", "ringing": true, "accent": "#e2a93b", "accent2": "#e0532f", "phoneX": 800, "phoneY": 700, "pace": 1.3 },
+        "people": [
+          { "who": "leo", "x": 300, "y": 1300, "z": 0.95, "pose": "working" },
+          { "who": "helper", "x": 560, "y": 1300, "z": 0.95, "pose": "working", "phase": 1.3 },
+          { "who": "q1", "x": 110, "y": 1640, "z": 1.25, "pose": "back", "scale": 1.05 },
+          { "who": "q2", "x": 980, "y": 1660, "z": 1.25, "pose": "back", "scale": 1.08 } ],
+        "cam": { "from": [0, 40, 1.04], "to": [20, 30, 1.08], "moves": [ { "at": "Same#2", "to": [292, -119, 1.85], "dur": 0.8 } ] } }
+    ] },
+    { "shots": [
+      { "place": "counter", "set": { "tod": "day", "ringing": true, "accent": "#e2a93b", "accent2": "#e0532f", "phoneX": 800, "phoneY": 700, "pace": 1.3 },
+        "people": [
+          { "who": "leo", "x": 300, "y": 1300, "z": 0.95, "pose": "working" },
+          { "who": "helper", "x": 560, "y": 1300, "z": 0.95, "pose": "working", "phase": 1.3 } ],
+        "cam": { "from": [292, -119, 1.85], "to": [285, -112, 1.9] },
+        "events": [ { "at": "answers", "do": "phone:answer" } ] },
+      { "at": "It", "place": "street", "in": { "type": "dissolve", "dur": 0.3 },
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "doorSign": "Open", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "doorSign": "Open", "lit": 1 } ] },
+        "people": [ { "who": "caller", "x": 240, "y": 1330, "z": 1.08, "pose": "phone" } ],
+        "cam": { "from": [-120, -80, 1.5], "to": [-100, -90, 1.56] },
+        "insert": { "screen": "ai", "hand": "caller", "name": "Leo's sandwich shop", "nameSize": 34, "accent": "#2f7df6", "icon": "sandwich", "answered": true,
+          "lines": [ { "ev": "l1", "who": "ai", "text": "today's hours", "icon": "sun" }, { "ev": "l2", "who": "ai", "text": "order ahead", "icon": "bag" } ] },
+        "events": [ { "at": "hours", "do": "l1" }, { "at": "order", "do": "l2" } ] }
+    ] },
+    { "shots": [
+      { "place": "street",
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "doorSign": "Open", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "doorSign": "Open", "lit": 1 } ] },
+        "people": [ { "who": "caller", "x": 240, "y": 1330, "z": 1.08, "pose": "phone" } ],
+        "cam": { "from": [-100, -90, 1.56], "to": [-80, -100, 1.62] },
+        "insert": { "screen": "menu", "hand": "caller", "title": "Leo's", "accent": "#e0532f" },
+        "events": [ { "at": "orders", "do": "add" }, { "at": "pickup", "do": "order" } ] },
+      { "at": "order", "place": "counter", "in": { "type": "pan", "dir": 1, "dur": 0.55, "wiper": "post", "wiperColor": "#3a2a24" },
+        "set": { "tod": "day", "accent": "#e2a93b", "accent2": "#e0532f", "phoneX": 800, "phoneY": 700, "pace": 1.3 },
+        "people": [
+          { "who": "leo", "x": 300, "y": 1300, "z": 0.95, "pose": "working" },
+          { "who": "helper", "x": 560, "y": 1300, "z": 0.95, "pose": "working", "phase": 1.3 } ],
+        "cam": { "from": [-40, 40, 1.3], "to": [-30, 30, 1.36] },
+        "insert": { "screen": "order", "hand": "leo", "title": "Leo's", "accent": "#e0532f", "fresh": true },
+        "events": [ { "at": "lands", "do": "arrive" }, { "at": "confirm", "do": "confirm" } ] },
+      { "at": "between", "place": "counter",
+        "set": { "tod": "day", "accent": "#e2a93b", "accent2": "#e0532f", "phoneX": 800, "phoneY": 700, "pace": 1.6 },
+        "people": [
+          { "who": "leo", "x": 300, "y": 1300, "z": 0.95, "pose": "working" },
+          { "who": "helper", "x": 560, "y": 1300, "z": 0.95, "pose": "working", "phase": 1.3 } ],
+        "cam": { "from": [-20, 120, 1.6], "to": [0, 140, 1.7] } }
+    ] },
+    { "shots": [
+      { "place": "counter", "in": { "type": "dissolve", "dur": 0.4 },
+        "set": { "tod": "day", "ringing": true, "accent": "#e2a93b", "accent2": "#e0532f", "phoneX": 800, "phoneY": 700, "pace": 1.3 },
+        "people": [
+          { "who": "leo", "x": 300, "y": 1300, "z": 0.95, "pose": "working" },
+          { "who": "helper", "x": 560, "y": 1300, "z": 0.95, "pose": "working", "phase": 1.3 },
+          { "who": "q1", "x": 110, "y": 1640, "z": 1.25, "pose": "back", "scale": 1.05 },
+          { "who": "q2", "x": 980, "y": 1660, "z": 1.25, "pose": "back", "scale": 1.08 } ],
+        "cam": { "from": [0, -250, 0.95], "to": [10, -240, 0.98] },
+        "card": { "type": "lesson", "key": ["unanswered", "answers"], "size": 58 },
+        "events": [ { "at": "answers", "do": "phone:answer" } ] }
+    ] },
+    { "shots": [
+      { "place": "street", "in": { "type": "dissolve", "dur": 0.4 },
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "doorSign": "Open", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "doorSign": "Open", "lit": 1 } ] },
+        "people": [
+          { "who": "q1", "x": 560, "y": 1305, "z": 1.02, "pose": "stand", "flip": -1, "scale": 0.82 },
+          { "who": "q3", "x": 660, "y": 1310, "z": 1.03, "pose": "phone", "flip": -1, "scale": 0.82, "phase": 0.7 },
+          { "who": "q2", "x": 760, "y": 1315, "z": 1.04, "pose": "stand", "flip": -1, "scale": 0.84, "phase": 1.4 },
+          { "who": "q4", "x": 860, "y": 1320, "z": 1.05, "pose": "phone", "flip": -1, "scale": 0.82, "phase": 2.1 },
+          { "who": "q5", "x": 960, "y": 1325, "z": 1.06, "pose": "stand", "flip": -1, "scale": 0.84, "phase": 2.8 } ],
+        "cam": { "from": [0, 40, 1.0], "to": [60, 40, 1.08], "ease": "sine" } },
+      { "at": "Busier", "place": "street", "in": { "type": "dissolve", "dur": 0.3 },
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "doorSign": "Open", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "doorSign": "Open", "lit": 1 } ] },
+        "cam": { "from": [-180, 60, 1.4], "to": [-170, 50, 1.46] },
+        "label": { "at": "system", "text": "one system" } },
+      { "at": "menu", "place": "street",
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "lit": 1 } ] },
+        "cam": { "from": [-180, 430, 1.5], "to": [-170, 440, 1.56] },
+        "insert": { "screen": "menu", "hand": false, "title": "Leo's", "accent": "#e0532f", "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.45 },
+        "label": { "text": "your menu on your own website", "size": 44 },
+        "events": [ { "at": "own", "do": "add" } ] },
+      { "at": "orders", "place": "street",
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "lit": 1 } ] },
+        "cam": { "from": [-170, 440, 1.56], "to": [-160, 450, 1.6] },
+        "insert": { "screen": "order", "hand": false, "title": "Leo's", "accent": "#e0532f", "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.45 },
+        "label": { "text": "orders ahead for pickup" },
+        "events": [ { "at": "orders", "do": "arrive" }, { "at": "pickup", "do": "confirm" } ] },
+      { "at": "AI", "place": "street",
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "lit": 1 } ] },
+        "cam": { "from": [-160, 450, 1.6], "to": [-150, 460, 1.64] },
+        "insert": { "screen": "ai", "hand": false, "name": "Leo's sandwich shop", "nameSize": 34, "accent": "#2f7df6", "icon": "sandwich", "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.45 },
+        "label": { "text": "an AI receptionist" },
+        "events": [ { "at": "AI", "do": "answer" } ] },
+      { "at": "answers#2", "place": "street",
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "lit": 1 } ] },
+        "todKeys": [ { "at": "night", "tod": "night", "dur": 0.6 } ],
+        "cam": { "from": [-150, 460, 1.64], "to": [-140, 440, 1.6] },
+        "insert": { "screen": "ai", "hand": false, "name": "Leo's sandwich shop", "nameSize": 34, "accent": "#2f7df6", "icon": "sandwich", "answered": true, "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.45 },
+        "label": { "text": "answers every call" } },
+      { "at": "day", "place": "street",
+        "set": { "tod": "day", "lamps": [-200, 1300],
+          "shops": [
+            { "id": "leo", "x": 40, "w": 560, "sign": "Leo's", "trade": "sandwich", "awning": "#e0532f", "facade": "#f0cfa0", "lit": 1 },
+            { "id": "cafe", "x": 640, "w": 480, "trade": "cafe", "awning": "#2f9270", "facade": "#a9c4b4", "lit": 1 } ] },
+        "todKeys": [ { "at": "night", "tod": "night", "dur": 0.6 } ],
+        "cam": { "from": [-140, 440, 1.6], "to": [-140, 420, 1.56] },
+        "insert": { "screen": "ai", "hand": false, "name": "Leo's sandwich shop", "nameSize": 34, "accent": "#2f7df6", "icon": "sandwich", "answered": true, "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.45 },
+        "label": { "text": "day and night" } },
+      { "at": "busier.ca", "place": "backdrop", "in": { "type": "dissolve", "dur": 0.45 },
+        "set": { "tod": 0.38, "horizon": 1480, "sunX": 760, "sunY": 1260, "moonX": -2000, "seed": 17 },
+        "cam": { "from": [0, 0, 1.0], "to": [30, -20, 1.06], "shake": 1 },
+        "card": { "type": "lockup" } }
+    ] }
+  ]
+}

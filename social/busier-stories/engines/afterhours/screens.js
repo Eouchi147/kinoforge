@@ -1,0 +1,652 @@
+// screens.js: the phone insert (a big readable phone held in a hand) and its screens.
+// Screens draw in screen-local units (0..SW by 0..SH). Each reads its parameters (o) and its events through S
+// (S.since(name) = seconds since the event, or -1 before it). Every word on a screen goes through text(), which
+// throws on any word the narration does not say (plus the brief's allowed interface labels).
+import {
+  c, TAU, clamp, lerp, mix, rgba, shade, rr, fillRR, poly, circle, ellipse, line, vgrad, softShadow, glow,
+  text, tw, bars, rng, wob, spring, E, FONT,
+} from './core.js';
+
+export const PH = { w: 480, h: 950, r: 66, bez: 16 };
+export const SW = PH.w - PH.bez * 2, SH = PH.h - PH.bez * 2;
+const UI = { bg: '#f7f5f0', ink: '#16192a', sub: '#6b6f80', line: '#e3e0d8', card: '#ffffff', blue: '#2f6bd8', green: '#23a26b', red: '#e0483d' };
+
+// ------------------------------------------------------------------ icons (drawn, never imported)
+export function icon(name, x, y, s, col) {
+  c.save(); c.translate(x, y); c.scale(s / 40, s / 40);
+  c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 4; c.lineCap = 'round'; c.lineJoin = 'round';
+  if (name === 'phone') {
+    c.beginPath(); c.moveTo(-12, -16); c.quadraticCurveTo(-18, -10, -14, 0); c.quadraticCurveTo(-6, 14, 8, 18); c.quadraticCurveTo(16, 20, 18, 12);
+    c.lineTo(10, 6); c.lineTo(4, 10); c.quadraticCurveTo(-4, 6, -8, -4); c.lineTo(-4, -10); c.closePath(); c.fill();
+  } else if (name === 'check') { c.lineWidth = 6; c.beginPath(); c.moveTo(-12, 0); c.lineTo(-3, 9); c.lineTo(14, -10); c.stroke(); }
+  else if (name === 'pin') { c.beginPath(); c.arc(0, -6, 12, Math.PI * 0.85, Math.PI * 0.15); c.lineTo(0, 16); c.closePath(); c.fill(); circle(0, -6, 5, '#ffffff'); }
+  else if (name === 'search') { c.lineWidth = 5; c.beginPath(); c.arc(-3, -3, 10, 0, TAU); c.stroke(); line(5, 5, 14, 14, col, 5); }
+  else if (name === 'voicemail') { c.lineWidth = 5; c.beginPath(); c.arc(-10, 0, 8, 0, TAU); c.stroke(); c.beginPath(); c.arc(10, 0, 8, 0, TAU); c.stroke(); line(-10, 8, 10, 8, col, 5); }
+  else if (name === 'mail') { c.lineWidth = 4; rr(-16, -11, 32, 22, 4); c.stroke(); c.beginPath(); c.moveTo(-15, -9); c.lineTo(0, 3); c.lineTo(15, -9); c.stroke(); }
+  else if (name === 'cal') { c.lineWidth = 4; rr(-15, -12, 30, 28, 4); c.stroke(); line(-15, -3, 15, -3, col, 4); line(-8, -17, -8, -9, col, 4); line(8, -17, 8, -9, col, 4); }
+  else if (name === 'scissors') { c.lineWidth = 4; c.beginPath(); c.arc(-8, 10, 6, 0, TAU); c.stroke(); c.beginPath(); c.arc(8, 10, 6, 0, TAU); c.stroke(); line(-4, 5, 10, -16, col, 4); line(4, 5, -10, -16, col, 4); }
+  else if (name === 'wrench') { c.lineWidth = 7; line(-12, 12, 6, -6, col, 7); c.lineWidth = 5; c.beginPath(); c.arc(9, -9, 8, 2.6, 0.9 + TAU); c.stroke(); }
+  else if (name === 'sandwich') { c.beginPath(); c.moveTo(-16, -2); c.quadraticCurveTo(0, -18, 16, -2); c.closePath(); c.fill(); fillRR(-17, 2, 34, 5, 2, col); fillRR(-16, 9, 32, 6, 3, col); }
+  else if (name === 'moon') { c.beginPath(); c.arc(0, 0, 14, 0, TAU); c.fill(); c.globalCompositeOperation = 'destination-out'; c.beginPath(); c.arc(7, -6, 12, 0, TAU); c.fill(); c.globalCompositeOperation = 'source-over'; }
+  else if (name === 'sun') { circle(0, 0, 8, col); for (let i = 0; i < 8; i++) { const a = (i / 8) * TAU; line(Math.cos(a) * 13, Math.sin(a) * 13, Math.cos(a) * 18, Math.sin(a) * 18, col, 3.5); } }
+  else if (name === 'chat') { c.beginPath(); rr(-16, -14, 32, 22, 8); c.fill(); poly([-8, 6, -12, 16, 2, 7], col); }
+  else if (name === 'bag') { fillRR(-13, -6, 26, 22, 4, col); c.lineWidth = 3.5; c.beginPath(); c.arc(0, -6, 7, Math.PI, 0); c.stroke(); }
+  else if (name === 'up') { c.lineWidth = 5; c.beginPath(); c.moveTo(-10, 6); c.lineTo(0, -6); c.lineTo(10, 6); c.stroke(); }
+  else if (name === 'bolt') { poly([4, -18, -10, 3, 0, 3, -4, 18, 10, -3, 0, -3], col); }
+  else if (name === 'globe') { c.lineWidth = 3.5; c.beginPath(); c.arc(0, 0, 14, 0, TAU); c.stroke(); c.beginPath(); c.ellipse(0, 0, 6, 14, 0, 0, TAU); c.stroke(); line(-14, 0, 14, 0, col, 3); }
+  else throw new Error(`unknown icon: ${name}`);
+  c.restore();
+}
+
+function statusBar(dark) {
+  const col = dark ? '#ffffff' : UI.ink;
+  // signal bars, wifi arc, battery (no clock: no invented time)
+  for (let i = 0; i < 4; i++) fillRR(SW - 150 + i * 11, 40 - i * 4, 7, 10 + i * 4, 2, col);
+  rr(SW - 92, 30, 44, 22, 6); c.strokeStyle = col; c.lineWidth = 2.5; c.stroke(); fillRR(SW - 88, 34, 30, 14, 3, col); fillRR(SW - 46, 37, 4, 8, 2, col);
+  fillRR(30, 34, 64, 16, 8, rgba(col, 0.0));
+}
+function header(title, sub, o = {}) {
+  const col = o.color || UI.ink;
+  if (o.icon) { circle(62, 132, 30, o.iconBg || rgba(UI.blue, 0.12)); icon(o.icon, 62, 132, 30, o.iconCol || UI.blue); }
+  const x = o.icon ? 108 : 34;
+  if (title) text(title, x, sub ? 126 : 144, { size: 36, weight: 700, color: col });
+  if (sub) text(sub, x, 164, { size: 24, weight: 500, color: o.subCol || UI.sub });
+  line(0, 200, SW, 200, o.lineCol || UI.line, 2, 'butt');
+}
+function button(x, y, w, h, label, bg, fg, press = 0) {
+  const s = 1 - 0.06 * Math.sin(Math.PI * clamp(press));
+  c.save(); c.translate(x + w / 2, y + h / 2); c.scale(s, s);
+  fillRR(-w / 2, -h / 2, w, h, h / 2, bg);
+  if (label) text(label, 0, 11, { size: 30, weight: 700, color: fg, align: 'center' });
+  c.restore();
+}
+function ripple(x, y, T, col = '#ffffff') {
+  if (T < 0 || T > 0.7) return;
+  const k = T / 0.7;
+  circle(x, y, 20 + k * 90, rgba(col, 0.35 * (1 - k)));
+  circle(x, y, 26 * (1 - k * 0.5), rgba('#0e1230', 0.25 * (1 - k)));
+}
+// a fingertip that taps at time T (comes in 0.3 s before, lifts after)
+function finger(x, y, T, skin = '#e8b48f') {
+  if (T < -0.35 || T > 0.6) return;
+  const k = T < 0 ? E.out(clamp((T + 0.35) / 0.35)) : 1 - E.inOut(clamp((T - 0.25) / 0.35));
+  const press = T >= 0 && T < 0.18 ? 1 : 0;
+  c.save(); c.translate(x + 30 * (1 - k), y + 60 * (1 - k) + (press ? 4 : 0)); c.globalAlpha = k;
+  softShadow(8, 18, 46, 14, 0.25);
+  rr(-24, -10, 48, 300, 24); c.fillStyle = skin; c.fill();
+  ellipse(0, 6, 15, 18, rgba('#ffffff', 0.35));
+  c.restore();
+}
+function bubble(x, y, w, h, side, col, a = 1) {
+  c.save(); c.globalAlpha *= a;
+  fillRR(x, y, w, h, 26, col);
+  if (side === 'me') poly([x + w - 18, y + h - 16, x + w + 8, y + h + 2, x + w - 34, y + h - 2], col);
+  else poly([x + 18, y + h - 16, x - 8, y + h + 2, x + 34, y + h - 2], col);
+  c.restore();
+}
+function typingDots(x, y, t, col) { for (let i = 0; i < 3; i++) circle(x + i * 26, y - Math.max(0, Math.sin(t * 9 - i * 0.9)) * 8, 8, col); }
+function pop(T, d = 0.32) { return T < 0 ? 0 : spring(T, 2.6, 0.5); }
+function wave(x, y, w, h, t, col, n = 21, amp = 1) {
+  for (let i = 0; i < n; i++) {
+    const p = i / (n - 1), env = Math.sin(p * Math.PI);
+    const hh = Math.max(6, h * env * (0.3 + 0.7 * Math.abs(Math.sin(t * 7 + i * 0.8) * Math.sin(t * 3.1 + i * 0.37))) * amp);
+    fillRR(x + p * w - 5, y - hh / 2, 10, hh, 5, col);
+  }
+}
+function avatar(x, y, r, o) {
+  circle(x, y, r, o.bg || '#2f6bd8');
+  if (o.icon) icon(o.icon, x, y, r * 1.1, o.fg || '#ffffff');
+}
+
+// ------------------------------------------------------------------ the screens
+// search: o.query, o.results [{title, color}], o.tap (index); events type, results, tap
+function search(S, o, k) {
+  const t = S.t, tyT = S.since('type'), rsT = S.since('results'), tapT = S.since('tap');
+  c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
+  // search field
+  fillRR(24, 84, SW - 48, 78, 39, '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(24, 84, SW - 48, 78, 39); c.stroke();
+  icon('search', 66, 123, 30, UI.sub);
+  const q = o.query || '';
+  const n = o.typed === false ? q.length : tyT < 0 ? (o.pretyped ? q.length : 0) : Math.min(q.length, Math.floor(tyT / 0.06) + 1);
+  const shown = q.slice(0, n);
+  if (shown) {
+    // only whole narration words are checked; partial typing is drawn letter by letter from the checked word
+    if (n === q.length) text(q, 98, 134, { size: 32, weight: 500, color: UI.ink });
+    else { text(q, -9999, 0, { size: 1 }); c.font = `500 32px ${FONT.ui}`; c.fillStyle = UI.ink; c.textAlign = 'left'; c.fillText(shown, 98, 134); }
+  }
+  if (Math.floor(t * 2.2) % 2 === 0 && n < q.length + 1) fillRR(100 + tw(shown, 32, 500), 104, 3, 38, 1, UI.blue);
+  // map strip
+  const mapK = rsT < 0 ? (o.results0 ? 1 : 0) : E.out(clamp(rsT / 0.4));
+  c.save(); c.globalAlpha = mapK;
+  c.save(); rr(24, 186, SW - 48, 210, 22); c.clip();
+  c.fillStyle = '#e4efe6'; c.fillRect(24, 186, SW - 48, 210);
+  c.strokeStyle = '#ffffff'; c.lineWidth = 16; line(24, 300, SW, 250, '#ffffff', 16); line(150, 186, 210, 400, '#ffffff', 12); line(300, 186, 360, 400, '#ffffff', 10);
+  c.fillStyle = '#bfdcc8'; ellipse(90, 230, 60, 30); c.fill();
+  c.fillStyle = '#c9dff0'; ellipse(SW - 60, 370, 90, 40); c.fill();
+  c.restore();
+  (o.results || []).forEach((r, i) => { const pk = pop(rsT - 0.12 - i * 0.12); icon('pin', 130 + i * 160, 300 - 20 * pk, 40 * pk + 0.01, r.color || UI.red); });
+  c.restore();
+  // results
+  (o.results || []).forEach((r, i) => {
+    const appear = rsT < 0 ? (o.results0 ? 1 : 0) : E.out(clamp((rsT - 0.18 - i * 0.14) / 0.35));
+    if (appear <= 0) return;
+    const y = 422 + i * 200 + (1 - appear) * 40;
+    c.save(); c.globalAlpha = appear;
+    const tapped = o.tap === i && tapT >= 0;
+    fillRR(24, y, SW - 48, 180, 24, tapped ? mix('#ffffff', r.color || UI.blue, 0.12) : '#ffffff');
+    c.strokeStyle = tapped ? (r.color || UI.blue) : UI.line; c.lineWidth = tapped ? 4 : 2; rr(24, y, SW - 48, 180, 24); c.stroke();
+    circle(78, y + 62, 28, rgba(r.color || UI.blue, 0.16)); icon(r.icon || 'wrench', 78, y + 62, 30, r.color || UI.blue);
+    text(r.title, 122, y + 72, { size: 34, weight: 700, color: UI.ink });
+    bars(122, y + 96, [200, 150], 12, 14, '#dcd8ce');
+    if (r.label) text(r.label, 122, y + 158, { size: 22, weight: 600, color: r.labelCol || UI.sub });
+    // call button
+    circle(SW - 84, y + 90, 36, r.color || UI.green); icon('phone', SW - 84, y + 90, 30, '#ffffff');
+    if (tapped) ripple(SW - 84, y + 90, tapT);
+    c.restore();
+  });
+  if (o.tap != null) finger(SW - 84, 422 + o.tap * 200 + 110, tapT, o.skin);
+}
+
+// call: o.name, o.icon; events voicemail, hangup; o.state 'ringing'|'voicemail'
+function call(S, o, k) {
+  const t = S.t, vmT = S.since('voicemail'), huT = S.since('hangup');
+  const vm = o.state === 'voicemail' || vmT >= 0;
+  const bg = vgrad(0, SH, ['#1f2742', '#0f1426']);
+  c.fillStyle = bg; c.fillRect(0, 0, SW, SH); statusBar(true);
+  text(vm ? 'Voicemail' : 'Calling', SW / 2, 170, { size: 30, weight: 500, color: vm ? '#ffb4a8' : '#a9b4d0', align: 'center' });
+  text(o.name || '', SW / 2, 236, { size: 50, weight: 700, color: '#ffffff', align: 'center' });
+  const ay = 470;
+  if (!vm) {
+    for (let i = 0; i < 3; i++) { const ph = (t * 0.9 + i / 3) % 1; circle(SW / 2, ay, 90 + ph * 120, rgba('#9fb6ff', 0.22 * (1 - ph))); }
+  } else {
+    const kk = E.out(clamp(vmT / 0.4));
+    circle(SW / 2, ay, 130, rgba('#e0483d', 0.15 * kk));
+  }
+  avatar(SW / 2, ay, 90, { bg: vm ? '#5a3a46' : (o.color || '#3a4a7a'), icon: o.icon || 'wrench' });
+  if (vm) {
+    const kk = pop(vmT);
+    c.save(); c.translate(SW / 2, ay + 175); c.scale(kk, kk);
+    fillRR(-120, -40, 240, 80, 40, '#e0483d'); icon('voicemail', 0, 0, 52, '#ffffff'); c.restore();
+  } else {
+    // a ring count in dots, no numbers
+    for (let i = 0; i < 3; i++) circle(SW / 2 - 30 + i * 30, ay + 175, 8, rgba('#ffffff', 0.25 + 0.6 * (Math.floor(t * 2.5) % 3 === i)));
+  }
+  // controls
+  for (let i = 0; i < 3; i++) circle(SW / 2 - 120 + i * 120, 760, 42, rgba('#ffffff', 0.12));
+  const press = huT >= 0 ? clamp(huT / 0.25) : 0;
+  button(SW / 2 - 56, 820, 112, 112, '', '#e0483d', '#fff', press);
+  c.save(); c.translate(SW / 2, 876); c.rotate(2.36); icon('phone', 0, 0, 52, '#ffffff'); c.restore();
+  if (o.hangTap) finger(SW / 2, 876, huT, o.skin);
+  if (huT > 0.25) { c.fillStyle = rgba('#000', clamp((huT - 0.25) / 0.4) * 0.5); c.fillRect(0, 0, SW, SH); }
+}
+
+// ai: the AI receptionist answers a call. o.name (business), o.lines [{ev, who:'ai'|'me', text?, bars?, flag?}]
+// events: answer (avatar wakes), each line's ev, transfer (put straight through to the owner)
+function ai(S, o, k) {
+  const t = S.t, anT = o.answered ? 9 : S.since('answer'), trT = S.since('transfer');
+  const acc = o.accent || '#2f6bd8';
+  c.fillStyle = vgrad(0, SH, ['#14204a', '#0c1230']); c.fillRect(0, 0, SW, SH); statusBar(true);
+  const live = anT >= 0;
+  text(live ? 'AI receptionist' : 'Calling', SW / 2, 150, { size: 28, weight: 600, color: live ? '#9cc4ff' : '#a9b4d0', align: 'center' });
+  text(o.name || '', SW / 2, 210, { size: o.nameSize || 44, weight: 700, color: '#ffffff', align: 'center' });
+  const compact = (o.lines || []).some((l) => S.since(l.ev) >= 0) || trT >= 0;
+  const ay = lerp(430, 320, E.inOut(clamp(compact ? 1 : 0)));
+  const ar = compact ? 64 : 92;
+  if (live) {
+    const kk = E.out(clamp(anT / 0.4));
+    glow(SW / 2, ay, 200, acc, 0.5 * kk);
+    for (let i = 0; i < 2; i++) { const ph = (t * 0.7 + i / 2) % 1; c.strokeStyle = rgba('#9cc4ff', 0.5 * (1 - ph) * kk); c.lineWidth = 3; c.beginPath(); c.arc(SW / 2, ay, ar + 10 + ph * 70, 0, TAU); c.stroke(); }
+  } else for (let i = 0; i < 3; i++) { const ph = (t * 0.9 + i / 3) % 1; circle(SW / 2, ay, ar + ph * 110, rgba('#9fb6ff', 0.2 * (1 - ph))); }
+  avatar(SW / 2, ay, ar, { bg: live ? acc : '#3a4a7a', icon: o.icon || 'phone' });
+  if (live && !compact) wave(60, 640, SW - 120, 110, t, rgba('#9cc4ff', 0.9), 23);
+  if (live && compact) wave(90, ay + ar + 50, SW - 180, 46, t, rgba('#9cc4ff', 0.8), 19, trT >= 0 ? 0.4 : 1);
+  // transcript lines
+  let y = ay + ar + 100;
+  for (const l of o.lines || []) {
+    const T = S.since(l.ev);
+    if (T < 0) continue;
+    const a = E.out(clamp(T / 0.3));
+    const me = l.who === 'me';
+    const ic = l.icon ? 46 : 0;
+    const w = l.text ? Math.min(SW - 70, tw(l.text, 30, 600) + 56 + ic) : (l.w || 260);
+    const x = me ? SW - 30 - w : 30, h = 76;
+    c.save(); c.translate(0, (1 - a) * 24); c.globalAlpha = a;
+    bubble(x, y, w, h, me ? 'me' : 'them', me ? '#ffffff' : rgba('#ffffff', 0.14));
+    if (l.icon) icon(l.icon, x + 46, y + h / 2, 30, me ? UI.ink : '#9cc4ff');
+    if (l.text) text(l.text, x + 28 + ic, y + 49, { size: 30, weight: 600, color: me ? UI.ink : '#ffffff' });
+    else bars(x + 26, y + 32, [w - 52], 12, 0, me ? '#d7d3ca' : rgba('#ffffff', 0.4));
+    if (l.flag) {
+      // the key word, flagged: a highlighted chip
+      const fT = l.flagEv ? S.since(l.flagEv) : T;
+      const fw = tw(l.flag, 32, 700) + 44, fx = me ? x + 26 : x + 26;
+      const pk = pop(fT);
+      c.save(); c.translate(fx + fw / 2, y + h / 2); c.scale(lerp(0.6, 1, pk), lerp(0.6, 1, pk));
+      fillRR(-fw / 2, -26, fw, 52, 26, l.flagCol || '#e0483d');
+      text(l.flag, 0, 11, { size: 32, weight: 700, color: '#ffffff', align: 'center' });
+      c.restore();
+      if (l.tag) { const tg = E.out(clamp((fT - 0.15) / 0.3)); c.globalAlpha = a * tg; const tw2 = tw(l.tag, 24, 700) + 36; fillRR(x + w - tw2 - 8, y - 22, tw2, 40, 20, '#ffcf4a'); text(l.tag, x + w - 8 - tw2 / 2, y + 6, { size: 24, weight: 700, color: '#3a2a10', align: 'center' }); }
+    }
+    c.restore();
+    y += h + 26;
+  }
+  // put through: a line from the receptionist to the owner card
+  if (trT >= 0) {
+    const kk = E.inOut(clamp(trT / 0.6));
+    const cy = SH - 170;
+    c.strokeStyle = rgba('#9cc4ff', 0.9); c.lineWidth = 5; c.setLineDash([12, 12]); c.lineDashOffset = -t * 60;
+    line(SW / 2, y - 6, SW / 2, lerp(y, cy - 60, kk), rgba('#9cc4ff', 0.9), 5); c.setLineDash([]);
+    const pk = pop(trT - 0.35);
+    c.save(); c.translate(SW / 2, cy); c.scale(pk, pk);
+    fillRR(-180, -60, 360, 120, 30, '#23a26b');
+    icon('phone', -112, 0, 44, '#ffffff');
+    text(o.toLabel || 'Owner', 20, 12, { size: 34, weight: 700, color: '#ffffff', align: 'center' });
+    c.restore();
+  }
+}
+
+// chat: o.title, o.sub, o.msgs [{ev, who:'me'|'them', text, kind:'slots', day, pick, others}], events per msg, typing
+function chat(S, o, k) {
+  const t = S.t;
+  const acc = o.accent || '#c8507a';
+  c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
+  header(o.title, o.sub || 'Chat', { icon: o.icon || 'chat', iconBg: rgba(acc, 0.15), iconCol: acc });
+  let y = 236;
+  const msgs = o.msgs || [];
+  for (const m of msgs) {
+    const T = m.ev ? S.since(m.ev) : 9;
+    if (T < 0) continue;
+    if (m.typingEv) {
+      const tyT = S.since(m.typingEv);
+      // typing dots show from typingEv until the message itself
+    }
+    const a = E.out(clamp(T / 0.3));
+    c.save(); c.globalAlpha = a; c.translate(0, (1 - a) * 30);
+    if (m.kind === 'slots') {
+      const h = slotsCard(S, m, 30, y, SW - 60, acc);
+      y += h + 22;
+    } else {
+      const me = m.who === 'me';
+      const lines = wrap(m.text, SW - 140, 31, 600);
+      const w = Math.min(SW - 80, Math.max.apply(null, lines.map((l) => tw(l, 31, 600))) + 54), h = 28 + lines.length * 42;
+      const x = me ? SW - 26 - w : 26;
+      bubble(x, y, w, h, me ? 'me' : 'them', me ? acc : '#ffffff');
+      if (!me) { c.strokeStyle = UI.line; c.lineWidth = 2; rr(x, y, w, h, 26); c.stroke(); }
+      lines.forEach((l, i) => text(l, x + 27, y + 50 + i * 42, { size: 31, weight: 600, color: me ? '#ffffff' : UI.ink }));
+      y += h + 22;
+    }
+    c.restore();
+  }
+  // typing indicator for the next message whose typingEv has started
+  for (const m of msgs) {
+    if (!m.typingEv) continue;
+    const ty = S.since(m.typingEv), T = S.since(m.ev);
+    if (ty >= 0 && T < 0) {
+      const a = E.out(clamp(ty / 0.2));
+      c.save(); c.globalAlpha = a;
+      bubble(26, y, 130, 66, 'them', '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(26, y, 130, 66, 26); c.stroke();
+      typingDots(64, y + 34, t, '#9aa0b0');
+      c.restore();
+    }
+  }
+  // input bar
+  fillRR(20, SH - 110, SW - 40, 76, 38, '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(20, SH - 110, SW - 40, 76, 38); c.stroke();
+  const draft = o.draft ? S.since(o.draft.ev) : -1;
+  if (o.draft && draft >= 0 && S.since(o.draft.send) < 0) {
+    const n = Math.min(o.draft.text.length, Math.floor(draft / 0.05) + 1);
+    text(o.draft.text, -9999, 0, { size: 1 });
+    c.font = `500 28px ${FONT.ui}`; c.fillStyle = UI.ink; c.textAlign = 'left';
+    const sh = o.draft.text.slice(0, n); c.fillText(sh, 48, SH - 62); fillRR(50 + c.measureText(sh).width, SH - 92, 3, 36, 1, acc);
+  } else bars(48, SH - 78, [160], 12, 0, '#e3e0d8');
+  circle(SW - 64, SH - 72, 30, acc); icon('up', SW - 64, SH - 72, 30, '#ffffff');
+}
+function wrap(s, maxW, size, weight) {
+  const words = s.split(' '), out = []; let cur = '';
+  for (const w of words) { const n = cur ? cur + ' ' + w : w; if (tw(n, size, weight) > maxW && cur) { out.push(cur); cur = w; } else cur = n; }
+  if (cur) out.push(cur); return out;
+}
+// a card of open times: day label, a grid of slot pills (abstract, no times) and one named slot
+function slotsCard(S, m, x, y, w, acc) {
+  const pickT = m.pickEv ? S.since(m.pickEv) : -1, tapT = m.tapEv ? S.since(m.tapEv) : -1, bkT = m.bookedEv ? S.since(m.bookedEv) : -1;
+  const h = 300;
+  fillRR(x, y, w, h, 26, '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(x, y, w, h, 26); c.stroke();
+  icon('cal', x + 44, y + 50, 30, acc);
+  if (m.day) text(m.day, x + 76, y + 61, { size: 32, weight: 700, color: UI.ink });
+  const cols = 3, sw = (w - 48 - 2 * 14) / cols, shh = 64;
+  const n = 6, pi = m.pickIndex ?? 4;
+  for (let i = 0; i < n; i++) {
+    const cx = x + 24 + (i % cols) * (sw + 14), cy = y + 100 + Math.floor(i / cols) * (shh + 16);
+    const taken = (m.taken || [1, 3]).includes(i);
+    const isPick = i === pi;
+    const hl = isPick ? (pickT >= 0 ? E.out(clamp(pickT / 0.3)) : 0) : 0;
+    const booked = isPick && bkT >= 0;
+    const bg = booked ? '#23a26b' : taken ? '#efece5' : mix(mix('#ffffff', acc, 0.12), acc, hl);
+    const glowK = isPick && hl > 0 ? 0.5 + 0.5 * Math.sin(S.t * 6) : 0;
+    if (glowK && !booked) { fillRR(cx - 5, cy - 5, sw + 10, shh + 10, 26, rgba(acc, 0.25 * glowK)); }
+    c.save(); const sc = isPick ? 1 + 0.08 * wob(tapT, 18, 6) : 1; c.translate(cx + sw / 2, cy + shh / 2); c.scale(sc, sc);
+    fillRR(-sw / 2, -shh / 2, sw, shh, 22, bg);
+    if (isPick && m.pick) text(booked ? 'Booked' : m.pick, 0, 11, { size: booked ? 26 : 30, weight: 700, color: hl > 0.5 || booked ? '#ffffff' : acc, align: 'center' });
+    else bars(-sw * 0.28, -6, [sw * 0.56], 12, 0, taken ? '#d9d5cb' : rgba(acc, 0.45));
+    c.restore();
+    if (isPick) { ripple(cx + sw / 2, cy + shh / 2, tapT); if (m.tapFinger) finger(cx + sw / 2, cy + shh / 2 + 10, tapT, m.skin); }
+  }
+  return h;
+}
+
+// booking: o.title, o.day, o.pick (the named slot), o.label; events pick, tap, booked
+function booking(S, o, k) {
+  const acc = o.accent || '#2f6bd8';
+  c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
+  header(o.title, o.sub || 'Book', { icon: o.icon || 'cal', iconBg: rgba(acc, 0.15), iconCol: acc });
+  // day strip: pills, the chosen one named
+  const days = 5, dw = (SW - 48 - 4 * 10) / days;
+  const pickT = S.since('pick'), tapT = S.since('tap'), bkT = S.since('booked');
+  for (let i = 0; i < days; i++) {
+    const x = 24 + i * (dw + 10), sel = i === (o.dayIndex ?? 2);
+    fillRR(x, 228, dw, 96, 22, sel ? acc : '#ffffff');
+    if (!sel) { c.strokeStyle = UI.line; c.lineWidth = 2; rr(x, 228, dw, 96, 22); c.stroke(); }
+    bars(x + dw * 0.25, 260, [dw * 0.5, dw * 0.3], 10, 12, sel ? rgba('#ffffff', 0.7) : '#dcd8ce');
+  }
+  if (o.day) text(o.day, 24, 382, { size: 34, weight: 700, color: UI.ink });
+  // open times: three columns of slots; taken ones greyed; the named one is picked, tapped, booked
+  const cols = 2, sw = (SW - 48 - 16) / cols, sh = 80;
+  const n = o.slots || 8, pi = o.pickIndex ?? 5;
+  const openK = o.openEv ? E.out(clamp(S.since(o.openEv) / 0.5)) : 1;
+  for (let i = 0; i < n; i++) {
+    const x = 24 + (i % cols) * (sw + 16), y = 410 + Math.floor(i / cols) * (sh + 16);
+    const taken = (o.taken || [1, 2, 6]).includes(i), isPick = i === pi;
+    const hl = isPick ? (pickT >= 0 ? E.out(clamp(pickT / 0.3)) : o.picked ? 1 : 0) : 0;
+    const booked = isPick && (bkT >= 0 || o.booked);
+    const pulse = !taken ? openK : 0;
+    c.save(); const sc = isPick ? 1 + 0.07 * wob(tapT, 18, 6) : 1; c.translate(x + sw / 2, y + sh / 2); c.scale(sc, sc);
+    const bg = booked ? '#23a26b' : taken ? '#ece9e2' : mix(mix('#ffffff', acc, 0.1 * pulse), acc, hl);
+    fillRR(-sw / 2, -sh / 2, sw, sh, 24, bg);
+    if (!taken && !hl && !booked) { c.strokeStyle = rgba(acc, 0.4 * pulse + 0.1); c.lineWidth = 2.5; rr(-sw / 2, -sh / 2, sw, sh, 24); c.stroke(); }
+    if (isPick && o.pick) text(booked ? 'Booked' : o.pick, booked ? 18 : 0, 11, { size: 30, weight: 700, color: hl > 0.5 || booked ? '#ffffff' : acc, align: 'center' });
+    else bars(-sw * 0.25, -6, [sw * 0.5], 12, 0, taken ? '#d6d2c8' : rgba(acc, 0.5));
+    if (booked) icon('check', -sw / 2 + 40, 0, 30, '#ffffff');
+    c.restore();
+    if (isPick) { ripple(x + sw / 2, y + sh / 2, tapT); if (o.finger !== false) finger(x + sw / 2, y + sh / 2 + 12, tapT, o.skin); }
+  }
+  // the Booked stamp
+  if (bkT >= 0 || o.booked) {
+    const pk = o.booked ? 1 : pop(bkT);
+    c.save(); c.translate(SW / 2, SH - 150); c.scale(pk, pk);
+    fillRR(-170, -54, 340, 108, 54, '#23a26b'); icon('check', -96, 0, 44, '#ffffff');
+    text('Booked', 22, 13, { size: 40, weight: 700, color: '#ffffff', align: 'center' });
+    c.restore();
+  }
+}
+
+// order: an order ahead ticket arriving on the owner's phone. o.title (shop), o.items count; events arrive, confirm
+function order(S, o, k) {
+  const t = S.t, arT = o.arrived ? 9 : S.since('arrive'), cfT = S.since('confirm');
+  const acc = o.accent || '#d9624a';
+  c.fillStyle = vgrad(0, SH, [o.wall1 || '#ffe2b8', o.wall2 || '#ffb38a']); c.fillRect(0, 0, SW, SH); statusBar(false);
+  // lock screen wallpaper: a soft sun
+  glow(SW * 0.7, 240, 260, '#fff4d6', 0.6, 'source-over');
+  if (arT < 0) return;
+  const a = spring(arT, 2.2, 0.6);
+  const y = lerp(-420, 150, a);
+  c.save(); c.translate(0, y);
+  softShadow(SW / 2, 420, 200, 30, 0.25);
+  fillRR(22, 0, SW - 44, 520, 34, '#ffffff');
+  circle(78, 62, 30, rgba(acc, 0.15)); icon('bag', 78, 62, 32, acc);
+  text(o.title || 'Order', 122, 58, { size: 30, weight: 700, color: UI.ink });
+  text('Order', 122, 92, { size: 24, weight: 500, color: UI.sub });
+  fillRR(SW - 170, 40, 128, 44, 22, rgba(acc, 0.14)); text('Pickup', SW - 106, 70, { size: 24, weight: 700, color: acc, align: 'center' });
+  line(44, 128, SW - 44, 128, UI.line, 2);
+  for (let i = 0; i < (o.items || 2); i++) {
+    const iy = 158 + i * 92;
+    fillRR(44, iy, 70, 70, 18, '#fbf1e2'); icon('sandwich', 79, iy + 36, 40, '#d9a54f');
+    bars(134, iy + 16, [180, 120], 12, 14, '#dcd8ce');
+  }
+  const done = cfT >= 0.18;
+  button(44, 380, SW - 88, 96, done ? 'Confirmed' : 'Confirm', done ? '#23a26b' : acc, '#ffffff', cfT >= 0 ? clamp(cfT / 0.3) : 0);
+  if (done) icon('check', 110, 428, 34, '#ffffff');
+  ripple(SW / 2, 428, cfT);
+  c.restore();
+  finger(SW / 2 + 40, y + 440, cfT, o.skin);
+}
+
+// urgent: the urgent call put through to the owner (incoming). o.from, o.word; events accept
+function urgent(S, o, k) {
+  const t = S.t, acT = S.since('accept');
+  c.fillStyle = vgrad(0, SH, ['#3a1420', '#160a14']); c.fillRect(0, 0, SW, SH); statusBar(true);
+  const kk = acT >= 0 ? 1 : 0.5 + 0.5 * Math.sin(t * 8);
+  fillRR(SW / 2 - 110, 110, 220, 56, 28, rgba('#e0483d', 0.9));
+  text(o.tag || 'urgent', SW / 2, 148, { size: 30, weight: 700, color: '#ffffff', align: 'center' });
+  text(o.from || 'AI receptionist', SW / 2, 230, { size: 34, weight: 600, color: '#ffc9c0', align: 'center' });
+  if (o.word) text(o.word, SW / 2, 300, { size: 64, weight: 700, color: '#ffffff', align: 'center' });
+  const ay = 500;
+  for (let i = 0; i < 3; i++) { const ph = (t * 1.3 + i / 3) % 1; circle(SW / 2, ay, 80 + ph * 140, rgba('#ff7a6a', 0.25 * (1 - ph) * (acT >= 0 ? 0.3 : 1))); }
+  avatar(SW / 2, ay, 86, { bg: '#e0483d', icon: o.icon || 'bolt' });
+  if (acT >= 0) wave(70, 720, SW - 140, 90, t, rgba('#ffd2c8', 0.9), 21);
+  else {
+    const sh = Math.sin(t * 40) * 3;
+    button(60 + sh, 800, 120, 120, '', '#e0483d', '#fff'); c.save(); c.translate(120 + sh, 860); c.rotate(2.36); icon('phone', 0, 0, 50, '#ffffff'); c.restore();
+    button(SW - 180 + sh, 800, 120, 120, '', '#23a26b', '#fff'); icon('phone', SW - 120 + sh, 860, 50, '#ffffff');
+  }
+}
+
+// email: inbox with a confirmation arriving. o.from, o.subject, o.badge; events arrive
+function email(S, o, k) {
+  const arT = S.since('arrive');
+  const acc = o.accent || '#c8507a';
+  c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
+  header('Inbox', null, { icon: 'mail', iconBg: rgba(acc, 0.15), iconCol: acc });
+  const a = arT < 0 ? 0 : E.out(clamp(arT / 0.45));
+  const push = a * 196;
+  for (let i = 0; i < 4; i++) {
+    const y = 226 + i * 176 + push;
+    fillRR(24, y, SW - 48, 160, 22, '#ffffff');
+    circle(76, y + 54, 26, '#e6e2d9'); bars(118, y + 34, [180, 260, 210], 12, 16, '#e1ddd3');
+  }
+  if (arT >= 0) {
+    const y = 226 - (1 - a) * 200;
+    c.save(); c.globalAlpha = a;
+    fillRR(24, y, SW - 48, 176, 22, '#ffffff'); c.strokeStyle = acc; c.lineWidth = 3; rr(24, y, SW - 48, 176, 22); c.stroke();
+    circle(76, y + 56, 28, acc); icon(o.icon || 'scissors', 76, y + 56, 30, '#ffffff');
+    text(o.from || '', 118, y + 52, { size: 30, weight: 700, color: UI.ink });
+    text(o.subject || 'confirmation', 118, y + 94, { size: 28, weight: 600, color: acc });
+    const bw = tw(o.badge || 'Booked', 26, 700) + 64;
+    fillRR(118, y + 116, bw, 44, 22, '#23a26b'); icon('check', 144, y + 138, 24, '#ffffff'); text(o.badge || 'Booked', 162, y + 147, { size: 26, weight: 700, color: '#ffffff' });
+    circle(SW - 60, y + 46, 9, acc);
+    c.restore();
+  }
+}
+
+// calendar: a day with the new entry. o.day, o.entry, o.sub; events add
+function calendar(S, o, k) {
+  const adT = o.added ? 9 : S.since('add');
+  const acc = o.accent || '#c8507a';
+  c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
+  header('Calendar', null, { icon: 'cal', iconBg: rgba(acc, 0.15), iconCol: acc });
+  if (o.day) text(o.day, 34, 270, { size: 40, weight: 700, color: UI.ink });
+  for (let i = 0; i < 8; i++) { const y = 310 + i * 76; line(80, y, SW - 24, y, UI.line, 2, 'butt'); bars(26, y - 6, [36], 10, 0, '#dcd8ce'); }
+  // other entries (abstract)
+  fillRR(96, 314, SW - 140, 64, 14, '#e8eef8'); bars(116, 340, [150], 12, 0, '#b9c6dc');
+  fillRR(96, 698, SW - 140, 64, 14, '#e8f2ea'); bars(116, 724, [120], 12, 0, '#b4cdb9');
+  if (adT >= 0) {
+    const pk = pop(adT);
+    c.save(); c.translate(96 + (SW - 140) / 2, 470 + 70); c.scale(lerp(0.85, 1, pk), lerp(0.85, 1, pk)); c.globalAlpha = clamp(adT / 0.2);
+    fillRR(-(SW - 140) / 2, -70, SW - 140, 140, 18, acc);
+    fillRR(-(SW - 140) / 2, -70, 10, 140, 5, shade(acc, -0.3));
+    text(o.entry || 'Booked', -(SW - 140) / 2 + 30, -14, { size: 34, weight: 700, color: '#ffffff' });
+    if (o.sub) text(o.sub, -(SW - 140) / 2 + 30, 30, { size: 26, weight: 600, color: rgba('#ffffff', 0.85) });
+    c.restore();
+  }
+}
+
+// lock: the lock screen in the morning with notifications. o.notes [{ev, icon, title, sub, color}]
+function lock(S, o, k) {
+  const t = S.t;
+  c.fillStyle = vgrad(0, SH, [o.wall1 || '#ffd9a8', o.wall2 || '#f49a8a']); c.fillRect(0, 0, SW, SH); statusBar(true);
+  glow(SW * 0.5, 330, 300, '#fff4d6', 0.7, 'source-over');
+  circle(SW * 0.5, 330, 60, rgba('#fff7e0', 0.95));
+  if (o.big) text(o.big, SW / 2, 200, { size: 44, weight: 700, color: '#ffffff', align: 'center' });
+  let y = 470;
+  for (const n of o.notes || []) {
+    const T = n.ev ? S.since(n.ev) : 9;
+    if (T < 0) continue;
+    const a = spring(T, 2.4, 0.6);
+    c.save(); c.translate(0, (1 - a) * -60); c.globalAlpha = clamp(T / 0.2);
+    fillRR(22, y, SW - 44, 132, 30, rgba('#ffffff', 0.92));
+    circle(78, y + 66, 30, n.color || '#23a26b'); icon(n.icon || 'check', 78, y + 66, 30, '#ffffff');
+    text(n.title, 124, y + 58, { size: 32, weight: 700, color: UI.ink });
+    if (n.sub) text(n.sub, 124, y + 98, { size: 26, weight: 500, color: UI.sub });
+    c.restore();
+    y += 150;
+  }
+}
+
+// website: a shop's own site. o.title, o.trade, o.cta; events chat (the chat bubble pops up)
+function website(S, o, k) {
+  const t = S.t, chT = S.since('chat');
+  const acc = o.accent || '#c8507a';
+  c.fillStyle = '#fffaf4'; c.fillRect(0, 0, SW, SH); statusBar(false);
+  // address bar
+  fillRR(24, 76, SW - 48, 56, 28, '#efebe3'); icon('globe', 56, 104, 26, UI.sub); bars(84, 98, [150], 12, 0, '#cfc9bd');
+  // hero illustration
+  c.save(); rr(24, 152, SW - 48, 300, 26); c.clip();
+  c.fillStyle = o.heroBg || '#f3c9c2'; c.fillRect(24, 152, SW - 48, 300);
+  if (o.trade === 'salon') {
+    circle(SW * 0.62, 260, 80, '#fff1e4'); circle(SW * 0.62, 260, 64, '#bcd3df');
+    fillRR(SW * 0.62 - 60, 330, 120, 80, 30, acc); fillRR(SW * 0.62 - 70, 300, 140, 40, 20, shade(acc, 0.15));
+    plant(SW * 0.2, 430, 0.7);
+  } else if (o.trade === 'sandwich') {
+    for (let i = 0; i < 3; i++) { const x = 90 + i * 130; c.fillStyle = '#e6b866'; ellipse(x, 300, 56, 26); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(x, 312, 58, 8); c.fill(); c.fillStyle = '#d9624a'; ellipse(x, 322, 54, 7); c.fill(); c.fillStyle = '#d9a54f'; ellipse(x, 336, 56, 14); c.fill(); }
+  }
+  c.restore();
+  text(o.title || '', 34, 520, { size: 48, weight: 700, color: UI.ink, fam: FONT.display });
+  bars(34, 548, [300, 240], 14, 16, '#e1dbd0');
+  if (o.cta) button(34, 620, 220, 80, o.cta, acc, '#ffffff');
+  bars(34, 740, [SW - 68, SW - 120, SW - 90], 12, 18, '#ebe6dc');
+  // chat launcher pops up
+  if (chT >= 0) {
+    const pk = pop(chT);
+    c.save(); c.translate(SW - 90, SH - 110); c.scale(pk, pk);
+    softShadow(0, 46, 60, 14, 0.25);
+    circle(0, 0, 54, acc); icon('chat', 0, 2, 44, '#ffffff');
+    c.restore();
+    const bT = chT - 0.25;
+    if (bT > 0) {
+      const a = E.out(clamp(bT / 0.3));
+      c.save(); c.globalAlpha = a; c.translate(0, (1 - a) * 20);
+      const label = o.chatLabel || 'Chat';
+      const w = tw(label, 30, 700) + 50;
+      bubble(SW - 150 - w, SH - 200, w, 70, 'me', '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(SW - 150 - w, SH - 200, w, 70, 26); c.stroke();
+      text(label, SW - 150 - w / 2, SH - 154, { size: 30, weight: 700, color: acc, align: 'center' });
+      c.restore();
+    }
+  }
+}
+function plant(x, y, s) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  for (let i = 0; i < 6; i++) { c.save(); c.rotate(-0.8 + i * 0.32); c.fillStyle = i % 2 ? '#4f9a6a' : '#3f8a5a'; ellipse(0, -60, 18, 60); c.fill(); c.restore(); }
+  poly([-36, -6, 36, -6, 28, 50, -28, 50], '#f0e6da'); c.restore();
+}
+
+// menu: the shop's own website with its menu; o.title, o.items; events add, order (placed)
+function menu(S, o, k) {
+  const t = S.t, adT = S.since('add'), orT = S.since('order');
+  const acc = o.accent || '#d9624a';
+  c.fillStyle = '#fffaf4'; c.fillRect(0, 0, SW, SH); statusBar(false);
+  fillRR(24, 76, SW - 48, 56, 28, '#efebe3'); icon('globe', 56, 104, 26, UI.sub); bars(84, 98, [150], 12, 0, '#cfc9bd');
+  text(o.title || '', 34, 200, { size: 44, weight: 700, color: UI.ink, fam: FONT.display });
+  fillRR(34, 226, 140, 48, 24, acc); text('Menu', 104, 259, { size: 26, weight: 700, color: '#ffffff', align: 'center' });
+  fillRR(186, 226, 150, 48, 24, rgba(acc, 0.12)); text('Pickup', 261, 259, { size: 26, weight: 700, color: acc, align: 'center' });
+  const n = o.items || 3;
+  for (let i = 0; i < n; i++) {
+    const y = 300 + i * 170;
+    fillRR(24, y, SW - 48, 150, 24, '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(24, y, SW - 48, 150, 24); c.stroke();
+    fillRR(40, y + 16, 118, 118, 20, '#fbf1e2');
+    c.fillStyle = '#e6b866'; ellipse(99, y + 66, 44, 20); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(99, y + 76, 46, 6); c.fill(); c.fillStyle = ['#d9624a', '#f2d36b', '#c9805a'][i % 3]; ellipse(99, y + 84, 42, 6); c.fill(); c.fillStyle = '#d9a54f'; ellipse(99, y + 96, 44, 11); c.fill();
+    bars(178, y + 40, [150, 110], 12, 16, '#dcd8ce');
+    const added = i === (o.pickIndex ?? 0) && adT >= 0;
+    const pk = added ? 1 + 0.15 * wob(adT, 18, 6) : 1;
+    c.save(); c.translate(SW - 80, y + 75); c.scale(pk, pk);
+    circle(0, 0, 32, added ? '#23a26b' : rgba(acc, 0.14));
+    if (added) icon('check', 0, 0, 30, '#ffffff'); else { line(-12, 0, 12, 0, acc, 5); line(0, -12, 0, 12, acc, 5); }
+    c.restore();
+    if (i === (o.pickIndex ?? 0)) { ripple(SW - 80, y + 75, adT); finger(SW - 80, y + 85, adT, o.skin); }
+  }
+  // order bar
+  const placed = orT >= 0.15;
+  if (adT >= 0) {
+    const a = E.out(clamp(adT / 0.35));
+    c.save(); c.translate(0, (1 - a) * 160);
+    button(24, SH - 140, SW - 48, 100, placed ? 'Order' : 'Order', placed ? '#23a26b' : acc, '#ffffff', orT >= 0 ? clamp(orT / 0.3) : 0);
+    if (placed) icon('check', 90, SH - 90, 36, '#ffffff');
+    icon('bag', SW - 90, SH - 90, 34, '#ffffff');
+    ripple(SW / 2, SH - 90, orT);
+    c.restore();
+    finger(SW / 2 + 60, SH - 80, orT, o.skin);
+  }
+}
+
+// profile: a plain "Google profile" style card (the words are plain, no logo, no stars, no counts)
+function profile(S, o, k) {
+  c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
+  fillRR(24, 90, SW - 48, 300, 26, o.heroBg || '#d6e4ec');
+  text(o.title || '', 34, 460, { size: 44, weight: 700, color: UI.ink });
+  bars(34, 490, [260, 200], 14, 16, '#dcd8ce');
+  const btn = ['phone', 'pin', 'globe'];
+  btn.forEach((b, i) => { circle(90 + i * 130, 640, 44, rgba(o.accent || UI.blue, 0.14)); icon(b, 90 + i * 130, 640, 36, o.accent || UI.blue); });
+}
+
+export const SCREENS = { search, call, ai, chat, booking, order, urgent, email, calendar, lock, website, menu, profile };
+
+// ------------------------------------------------------------------ the phone body and the hand holding it
+export function phoneBody(draw, o) {
+  // o: x, y (centre), scale, tilt, skin (hand), hand: true|false, glow colour
+  const s = o.scale || 1;
+  c.save(); c.translate(o.x, o.y); c.rotate(o.tilt || 0); c.scale(s, s);
+  const W = PH.w, H = PH.h;
+  softShadow(30, H / 2 + 20, W * 0.62, 40, 0.35);
+  if (o.hand !== false) handBack(o.skin || '#e8b48f', W, H, o.sleeve);
+  // a long soft shadow to the lower right (lit from the upper left)
+  c.save(); c.globalAlpha = 0.22; c.translate(26, 34); fillRR(-W / 2, -H / 2, W, H, PH.r, '#05070f'); c.restore();
+  fillRR(-W / 2, -H / 2, W, H, PH.r, o.body || '#16161c');
+  fillRR(-W / 2 + 3, -H / 2 + 3, W - 6, H - 6, PH.r - 3, shade(o.body || '#16161c', 0.12));
+  fillRR(-W / 2 + 6, -H / 2 + 6, W - 12, H - 12, PH.r - 6, o.body || '#16161c');
+  c.save(); c.translate(-SW / 2, -SH / 2);
+  rr(0, 0, SW, SH, PH.r - PH.bez); c.clip();
+  draw();
+  c.restore();
+  // island and glass sheen
+  fillRR(-60, -H / 2 + 30, 120, 34, 17, '#0b0b10');
+  c.save(); rr(-SW / 2, -SH / 2, SW, SH, PH.r - PH.bez); c.clip();
+  c.fillStyle = rgba('#ffffff', 0.06); poly([-SW / 2, -SH / 2, -SW / 2 + 160, -SH / 2, -SW / 2 - 100, SH / 2, -SW / 2 - 260, SH / 2]);
+  c.restore();
+  if (o.hand !== false) handFront(o.skin || '#e8b48f', W, H);
+  c.restore();
+}
+function handBack(skin, W, H, sleeve) {
+  // the palm and wrist sit behind the phone; the wrist leaves the frame at the bottom
+  const dk = shade(skin, -0.1);
+  c.fillStyle = dk;
+  c.beginPath();
+  c.moveTo(-W / 2 + 10, H / 2 - 150);
+  c.quadraticCurveTo(-W / 2 - 40, H / 2 + 40, -W / 2 + 60, H / 2 + 130);
+  c.quadraticCurveTo(-80, H / 2 + 260, -70, H / 2 + 700);
+  c.lineTo(230, H / 2 + 700);
+  c.quadraticCurveTo(220, H / 2 + 200, W / 2 - 10, H / 2 + 60);
+  c.lineTo(W / 2 - 10, H / 2 - 150); c.closePath(); c.fill();
+  c.fillStyle = rgba('#000', 0.1); c.beginPath(); c.ellipse(60, H / 2 + 40, 200, 40, 0, 0, TAU); c.fill();
+  if (sleeve) {
+    c.fillStyle = sleeve; rr(-110, H / 2 + 330, 380, 500, 50); c.fill();
+    c.fillStyle = shade(sleeve, -0.18); rr(-110, H / 2 + 330, 380, 34, 17); c.fill();
+  }
+}
+function handFront(skin, W, H) {
+  // thumb on the left edge, three finger tips round the right edge
+  c.save(); c.translate(-W / 2 + 8, H / 2 - 140); c.rotate(-0.75);
+  rr(-34, -150, 68, 230, 34); c.fillStyle = skin; c.fill();
+  ellipse(0, -112, 20, 26, rgba('#ffffff', 0.28));
+  c.restore();
+  for (let i = 0; i < 3; i++) {
+    const y = H / 2 - 360 + i * 78;
+    rr(W / 2 - 22, y, 56, 64, 28); c.fillStyle = i === 2 ? skin : shade(skin, -0.06); c.fill();
+    c.fillStyle = rgba('#000', 0.08); c.fillRect(W / 2 - 22, y + 56, 40, 6);
+  }
+}

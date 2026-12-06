@@ -1,0 +1,1519 @@
+{
+ "episode": "ah-salon-midnight",
+ "accent": "#d65f86",
+ "handheld": 2,
+ "cast": {
+  "priya": {
+   "seed": 12,
+   "hair": "long",
+   "skin": 2,
+   "hairCol": 0,
+   "top": "#f2b134",
+   "bottom": "#2a3150"
+  },
+  "owner": {
+   "seed": 21,
+   "hair": "scarf",
+   "scarf": "#3f8a96",
+   "skin": 5,
+   "top": "#efe7d8",
+   "bottom": "#3d2e29"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "11:52",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:opens",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "If"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "blanket": "#e98aa6",
+      "dress": {
+       "x": 1150,
+       "color": "#e8b04b"
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 400,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -90,
+       40,
+       1.42
+      ],
+      "to": [
+       -70,
+       30,
+       1.5
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "wedding",
+        "to": [
+         420,
+         -60,
+         1.4
+        ],
+        "dur": 1.2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#1a1430"
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       140,
+       1150
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -300,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "s1",
+        "x": 280,
+        "w": 560,
+        "sign": "Salon",
+        "trade": "salon",
+        "awning": "#d65f86",
+        "facade": "#8a6a9a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       40,
+       -60,
+       1.28
+      ],
+      "to": [
+       80,
+       -40,
+       1.36
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "closed",
+       "do": "kick"
+      }
+     ]
+    },
+    {
+     "at": "opens",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     },
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "blanket": "#e98aa6",
+      "dress": {
+       "x": 1150,
+       "color": "#e8b04b"
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 400,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       -60,
+       1.4
+      ],
+      "to": [
+       -50,
+       -70,
+       1.46
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "hand": "priya",
+      "title": "Salon",
+      "trade": "salon",
+      "cta": "Book",
+      "accent": "#c8507a"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "blanket": "#e98aa6",
+      "dress": {
+       "x": 1150,
+       "color": "#e8b04b"
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 400,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -50,
+       -70,
+       1.46
+      ],
+      "to": [
+       -40,
+       -70,
+       1.5
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "hand": "priya",
+      "title": "Salon",
+      "trade": "salon",
+      "cta": "Book",
+      "accent": "#c8507a"
+     },
+     "events": [
+      {
+       "at": "pops",
+       "do": "chat"
+      }
+     ]
+    },
+    {
+     "at": "types",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "blanket": "#e98aa6",
+      "dress": {
+       "x": 1150,
+       "color": "#e8b04b"
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 400,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -70,
+       1.5
+      ],
+      "to": [
+       -30,
+       -70,
+       1.54
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "hand": "priya",
+      "title": "Salon",
+      "accent": "#c8507a",
+      "icon": "scissors",
+      "draft": {
+       "ev": "draft",
+       "send": "m1",
+       "text": "do you have anything Friday?"
+      },
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "me",
+        "text": "do you have anything Friday?"
+       },
+       {
+        "ev": "card",
+        "typingEv": "typing",
+        "kind": "slots",
+        "day": "Friday",
+        "pick": "four",
+        "pickEv": "pick",
+        "tapEv": "tap",
+        "bookedEv": "booked",
+        "tapFinger": true
+       },
+       {
+        "ev": "m3",
+        "who": "them",
+        "text": "Friday at four is open."
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "types",
+       "do": "draft"
+      },
+      {
+       "at": "Friday^end",
+       "do": "m1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "blanket": "#e98aa6",
+      "dress": {
+       "x": 1150,
+       "color": "#e8b04b"
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 400,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -30,
+       -70,
+       1.54
+      ],
+      "to": [
+       -10,
+       -70,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "hand": "priya",
+      "title": "Salon",
+      "accent": "#c8507a",
+      "icon": "scissors",
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "me",
+        "text": "do you have anything Friday?"
+       },
+       {
+        "ev": "card",
+        "typingEv": "typing",
+        "kind": "slots",
+        "day": "Friday",
+        "pick": "four",
+        "pickEv": "pick",
+        "tapEv": "tap",
+        "bookedEv": "booked",
+        "tapFinger": true
+       },
+       {
+        "ev": "m3",
+        "who": "them",
+        "text": "Friday at four is open."
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "typing"
+      },
+      {
+       "at": "answers",
+       "do": "card"
+      }
+     ]
+    },
+    {
+     "at": "from",
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       140,
+       1150
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -300,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "s1",
+        "x": 280,
+        "w": 560,
+        "sign": "Salon",
+        "trade": "salon",
+        "awning": "#d65f86",
+        "facade": "#8a6a9a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ],
+        "answerGlow": "#ff9ec4"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       90,
+       60,
+       1.7
+      ],
+      "to": [
+       110,
+       70,
+       1.8
+      ]
+     },
+     "events": [
+      {
+       "at": "from",
+       "do": "s1:answer",
+       "lead": -3
+      }
+     ]
+    },
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "blanket": "#e98aa6",
+      "dress": {
+       "x": 1150,
+       "color": "#e8b04b"
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 400,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -30,
+       -70,
+       1.54
+      ],
+      "to": [
+       -10,
+       -70,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "hand": "priya",
+      "title": "Salon",
+      "accent": "#c8507a",
+      "icon": "scissors",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "do you have anything Friday?"
+       },
+       {
+        "kind": "slots",
+        "day": "Friday",
+        "pick": "four",
+        "pickEv": "pick",
+        "tapEv": "tap",
+        "bookedEv": "booked",
+        "tapFinger": true
+       },
+       {
+        "ev": "m3",
+        "who": "them",
+        "text": "Friday at four is open."
+       }
+      ],
+      "enter": "cut"
+     },
+     "events": [
+      {
+       "at": "Friday",
+       "do": "m3"
+      },
+      {
+       "at": "four",
+       "do": "pick"
+      }
+     ],
+     "at": "Friday",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "blanket": "#e98aa6",
+      "dress": {
+       "x": 1150,
+       "color": "#e8b04b"
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 400,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       -70,
+       1.6
+      ],
+      "to": [
+       0,
+       -70,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "hand": "priya",
+      "title": "Salon",
+      "accent": "#c8507a",
+      "icon": "scissors",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "do you have anything Friday?"
+       },
+       {
+        "kind": "slots",
+        "day": "Friday",
+        "pick": "four",
+        "pickEv": "pick",
+        "tapEv": "tap",
+        "bookedEv": "booked",
+        "tapFinger": true
+       },
+       {
+        "who": "them",
+        "text": "Friday at four is open."
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "taps",
+       "do": "tap"
+      },
+      {
+       "at": "Booked",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "confirmation",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "blanket": "#e98aa6",
+      "dress": {
+       "x": 1150,
+       "color": "#e8b04b"
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 400,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -70,
+       1.64
+      ],
+      "to": [
+       10,
+       -70,
+       1.68
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "hand": "priya",
+      "from": "Salon",
+      "subject": "confirmation",
+      "icon": "scissors",
+      "accent": "#c8507a"
+     },
+     "events": [
+      {
+       "at": "lands",
+       "do": "arrive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "tilt",
+      "dir": 1,
+      "dur": 0.7,
+      "wiperColor": "#0d1a22"
+     },
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1d3a44",
+       "#c9a08a",
+       "#e6e2d2"
+      ],
+      "blanket": "#8fc1b5",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       -170,
+       70,
+       1.5
+      ],
+      "to": [
+       -150,
+       60,
+       1.56
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "morning",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "bedroom",
+      "tod": 0.3,
+      "wall": [
+       "#1d3a44",
+       "#c9a08a",
+       "#e6e2d2"
+      ],
+      "blanket": "#8fc1b5"
+     },
+     "todKeys": [
+      {
+       "at": "morning",
+       "tod": "morning",
+       "dur": 1.6
+      }
+     ],
+     "people": [
+      {
+       "who": "owner",
+       "x": 330,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       20,
+       1.18
+      ],
+      "to": [
+       40,
+       0,
+       1.24
+      ]
+     },
+     "events": [
+      {
+       "at": "morning",
+       "do": "notify"
+      }
+     ]
+    },
+    {
+     "at": "booking",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "morning",
+      "wall": [
+       "#1d3a44",
+       "#c9a08a",
+       "#e6e2d2"
+      ],
+      "blanket": "#8fc1b5"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 330,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       0,
+       1.24
+      ],
+      "to": [
+       30,
+       -10,
+       1.3
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "owner",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Friday at four",
+        "color": "#23a26b"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "booking",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "calendar",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "morning",
+      "wall": [
+       "#1d3a44",
+       "#c9a08a",
+       "#e6e2d2"
+      ],
+      "blanket": "#8fc1b5"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 330,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -10,
+       1.3
+      ],
+      "to": [
+       20,
+       -20,
+       1.34
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "hand": "owner",
+      "day": "Friday",
+      "entry": "haircut",
+      "sub": "Friday at four",
+      "accent": "#d65f86"
+     },
+     "events": [
+      {
+       "at": "calendar",
+       "do": "add"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1500,
+      "moonX": 800,
+      "moonY": 930,
+      "seed": 9
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       20,
+       -10,
+       1.05
+      ],
+      "shake": 1
+     },
+     "insert": {
+      "screen": "calendar",
+      "hand": false,
+      "day": "Friday",
+      "entry": "haircut",
+      "sub": "Friday at four",
+      "accent": "#d65f86",
+      "added": true,
+      "x": 480,
+      "y": 1020,
+      "scale": 0.5,
+      "tilt": 0.03,
+      "scrim": false
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "midnight"
+      ],
+      "size": 56
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1d3a44",
+       "#c9a08a",
+       "#e6e2d2"
+      ],
+      "blanket": "#8fc1b5",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       40,
+       30,
+       1.12
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "salon",
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.7,
+      "wiper": "leaf",
+      "wiperColor": "#1a1430"
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 980,
+      "shops": [
+       {
+        "id": "s1",
+        "x": 20,
+        "w": 520,
+        "sign": "Salon",
+        "trade": "salon",
+        "awning": "#d65f86",
+        "facade": "#8a6a9a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 560,
+        "w": 500,
+        "sign": "Barber",
+        "trade": "barber",
+        "awning": "#3d64b5",
+        "facade": "#6a5a4a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ],
+        "pole": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -200,
+       120,
+       1.5
+      ],
+      "to": [
+       -190,
+       120,
+       1.52
+      ],
+      "moves": [
+       {
+        "at": "barber",
+        "to": [
+         300,
+         120,
+         1.5
+        ],
+        "dur": 0.9
+       },
+       {
+        "at": "Busier",
+        "to": [
+         40,
+         40,
+         1.05
+        ],
+        "dur": 1.0
+       }
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "s1:lit"
+      },
+      {
+       "at": "Busier",
+       "do": "s2:lit",
+       "after": 6
+      }
+     ]
+    },
+    {
+     "at": "online",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 980,
+      "shops": [
+       {
+        "id": "s1",
+        "x": 20,
+        "w": 520,
+        "sign": "Salon",
+        "trade": "salon",
+        "awning": "#d65f86",
+        "facade": "#8a6a9a",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 560,
+        "w": 500,
+        "sign": "Barber",
+        "trade": "barber",
+        "awning": "#3d64b5",
+        "facade": "#6a5a4a",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "pole": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       40,
+       430,
+       1.5
+      ],
+      "to": [
+       60,
+       440,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "hand": false,
+      "title": "Salon",
+      "sub": "online booking",
+      "day": "Friday",
+      "pick": "four",
+      "icon": "scissors",
+      "accent": "#c8507a",
+      "openEv": "openT",
+      "finger": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "online booking"
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "openT"
+      },
+      {
+       "at": "times",
+       "do": "pick"
+      }
+     ]
+    },
+    {
+     "at": "real",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 980,
+      "shops": [
+       {
+        "id": "s1",
+        "x": 20,
+        "w": 520,
+        "sign": "Salon",
+        "trade": "salon",
+        "awning": "#d65f86",
+        "facade": "#8a6a9a",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 560,
+        "w": 500,
+        "sign": "Barber",
+        "trade": "barber",
+        "awning": "#3d64b5",
+        "facade": "#6a5a4a",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "pole": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       60,
+       440,
+       1.56
+      ],
+      "to": [
+       70,
+       450,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "hand": false,
+      "title": "Salon",
+      "sub": "online booking",
+      "day": "Friday",
+      "pick": "four",
+      "icon": "scissors",
+      "accent": "#c8507a",
+      "openEv": "openT",
+      "finger": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "your real open times",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "openT"
+      },
+      {
+       "at": "times",
+       "do": "pick"
+      }
+     ]
+    },
+    {
+     "at": "chat",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 980,
+      "shops": [
+       {
+        "id": "s1",
+        "x": 20,
+        "w": 520,
+        "sign": "Salon",
+        "trade": "salon",
+        "awning": "#d65f86",
+        "facade": "#8a6a9a",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 560,
+        "w": 500,
+        "sign": "Barber",
+        "trade": "barber",
+        "awning": "#3d64b5",
+        "facade": "#6a5a4a",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "pole": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       70,
+       450,
+       1.6
+      ],
+      "to": [
+       80,
+       450,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "hand": false,
+      "title": "Salon",
+      "accent": "#c8507a",
+      "icon": "scissors",
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "msgs": [
+       {
+        "who": "me",
+        "text": "do you have anything Friday?"
+       },
+       {
+        "ev": "m3",
+        "typingEv": "typing",
+        "who": "them",
+        "text": "Friday at four is open."
+       }
+      ]
+     },
+     "label": {
+      "text": "a chat that answers"
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "typing"
+      },
+      {
+       "at": "answers",
+       "do": "m3"
+      }
+     ]
+    },
+    {
+     "at": "day",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 980,
+      "shops": [
+       {
+        "id": "s1",
+        "x": 20,
+        "w": 520,
+        "sign": "Salon",
+        "trade": "salon",
+        "awning": "#d65f86",
+        "facade": "#8a6a9a",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 560,
+        "w": 500,
+        "sign": "Barber",
+        "trade": "barber",
+        "awning": "#3d64b5",
+        "facade": "#6a5a4a",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "pole": true
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.4
+      },
+      {
+       "at": "night",
+       "tod": "night",
+       "dur": 0.5
+      }
+     ],
+     "cam": {
+      "from": [
+       80,
+       450,
+       1.64
+      ],
+      "to": [
+       80,
+       430,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "hand": false,
+      "title": "Salon",
+      "accent": "#c8507a",
+      "icon": "scissors",
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "msgs": [
+       {
+        "who": "me",
+        "text": "do you have anything Friday?"
+       },
+       {
+        "who": "them",
+        "text": "Friday at four is open."
+       }
+      ]
+     },
+     "label": {
+      "text": "day and night"
+     }
+    },
+    {
+     "at": "every",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     },
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1d3a44",
+       "#c9a08a",
+       "#e6e2d2"
+      ],
+      "blanket": "#8fc1b5",
+      "sleeper": true,
+      "nightPhone": "lit"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       200,
+       20,
+       1.3
+      ],
+      "to": [
+       220,
+       10,
+       1.34
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": false,
+      "wall1": "#3a3466",
+      "wall2": "#d68aa0",
+      "x": 480,
+      "y": 880,
+      "scale": 0.78,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Friday at four",
+        "color": "#23a26b"
+       },
+       {
+        "ev": "n2",
+        "icon": "check",
+        "title": "Booked",
+        "color": "#23a26b"
+       }
+      ]
+     },
+     "label": {
+      "text": "sent straight to your phone",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "booking#2",
+       "do": "n1"
+      },
+      {
+       "at": "straight",
+       "do": "n2"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1500,
+      "moonX": 800,
+      "moonY": 330,
+      "seed": 9,
+      "tint": "#b0508a"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

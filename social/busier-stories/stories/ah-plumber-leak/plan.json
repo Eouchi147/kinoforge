@@ -1,0 +1,194 @@
+{
+  "episode": "ah-plumber-leak",
+  "accent": "#2fb6dc",
+  "handheld": 4,
+  "cast": {
+    "maria": { "seed": 5, "hair": "curly", "skin": 3, "hairCol": 0, "top": "#d9624a", "bottom": "#2a3150", "shoe": "#efe9de" },
+    "owner": { "seed": 9, "hair": "short", "skin": 1, "hairCol": 3, "top": "#3f8a96", "bottom": "#203049", "shoe": "#1c1a22" }
+  },
+  "clock": [
+    { "from0": true, "text": "9:47", "icon": "moon" },
+    { "at": "b1:searches", "hide": true },
+    { "at": "b6:10:30", "text": "10:30", "icon": "moon" },
+    { "at": "b7:beat", "hide": true },
+    { "at": "b8:9:47", "text": "9:47", "icon": "moon" },
+    { "at": "b8:Busier", "hide": true }
+  ],
+  "lesson": { "breakBefore": ["Not"] },
+  "beats": [
+    { "shots": [
+      { "place": "room", "set": { "variant": "kitchen", "tod": "night", "leak": "spray" },
+        "people": [ { "who": "maria", "x": 300, "y": 1340, "pose": "startled", "react": "burst" } ],
+        "cam": { "from": [30, 30, 1.06], "to": [90, 70, 1.16], "ease": "sine", "moves": [ { "at": "pipe", "to": [230, 120, 1.55], "dur": 0.7 }, { "at": "Maria's", "to": [-60, 40, 1.3], "dur": 0.9 } ] },
+        "events": [ { "at": "burst", "do": "kick" } ] }
+    ] },
+    { "shots": [
+      { "place": "room", "set": { "variant": "kitchen", "tod": "night", "leak": "spray" },
+        "people": [ { "who": "maria", "x": 300, "y": 1340, "pose": "startled", "poses": [ { "at": "grabs", "pose": "phone" } ] } ],
+        "cam": { "from": [-170, -60, 1.42], "to": [-150, -70, 1.5] } },
+      { "at": "searches", "place": "room", "set": { "variant": "kitchen", "tod": "night", "leak": "spray" },
+        "people": [ { "who": "maria", "x": 300, "y": 1340, "pose": "phone" } ],
+        "cam": { "from": [-150, -70, 1.5], "to": [-120, -60, 1.56] },
+        "insert": { "screen": "search", "hand": "maria", "query": "plumber",
+          "results": [ { "title": "Plumber", "color": "#3d64b5", "icon": "wrench" }, { "title": "Plumber", "color": "#d99a1e", "icon": "wrench" } ] },
+        "events": [ { "at": "searches", "do": "type" }, { "at": "near", "do": "results" } ] }
+    ] },
+    { "shots": [
+      { "place": "room", "set": { "variant": "kitchen", "tod": "night", "leak": "spray" },
+        "people": [ { "who": "maria", "x": 300, "y": 1340, "pose": "phone" } ],
+        "cam": { "from": [-120, -60, 1.56], "to": [-100, -50, 1.6] },
+        "insert": { "screen": "search", "hand": "maria", "query": "plumber", "pretyped": true, "results0": true, "tap": 0,
+          "results": [ { "title": "Plumber", "color": "#3d64b5", "icon": "wrench" }, { "title": "Plumber", "color": "#d99a1e", "icon": "wrench" } ] },
+        "events": [ { "at": "calls", "do": "tap" } ] },
+      { "at": "one", "place": "room", "set": { "variant": "kitchen", "tod": "night", "leak": "spray" },
+        "people": [ { "who": "maria", "x": 300, "y": 1340, "pose": "call" } ],
+        "cam": { "from": [-100, -50, 1.6], "to": [-90, -50, 1.62] },
+        "insert": { "screen": "call", "hand": "maria", "name": "Plumber", "color": "#3d64b5" } },
+      { "at": "rings", "place": "street", "in": { "type": "pan", "dir": 1, "dur": 0.55, "wiper": "post" },
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 0, "upstairs": [0, 1] } ] },
+        "cam": { "from": [-200, 60, 1.6], "to": [-210, 70, 1.66], "moves": [ { "at": "And", "to": [-150, 240, 2.3], "dur": 1.0 } ] },
+        "events": [ { "at": "rings", "do": "p1:ring", "lead": 6 } ] },
+      { "at": "Voicemail", "place": "street",
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0], "ringing": true },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 0, "upstairs": [0, 1] } ] },
+        "cam": { "from": [-150, 240, 2.3], "to": [-150, 240, 2.36] },
+        "insert": { "screen": "call", "hand": "maria", "name": "Plumber", "color": "#3d64b5", "enter": "cut", "hangTap": true },
+        "events": [ { "at": "Voicemail", "do": "voicemail" } ] }
+    ] },
+    { "shots": [
+      { "place": "street",
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 0, "upstairs": [0, 1] } ] },
+        "cam": { "from": [-150, 240, 2.36], "to": [-150, 240, 2.4] },
+        "insert": { "screen": "call", "hand": "maria", "name": "Plumber", "color": "#3d64b5", "state": "voicemail", "hangTap": true },
+        "events": [ { "at": "not", "do": "hangup" } ] },
+      { "at": "calls", "place": "room", "in": { "type": "dissolve", "dur": 0.3 }, "set": { "variant": "kitchen", "tod": "night", "leak": "spray" },
+        "people": [ { "who": "maria", "x": 300, "y": 1340, "pose": "phone" } ],
+        "cam": { "from": [-110, -50, 1.58], "to": [-100, -50, 1.62] },
+        "insert": { "screen": "search", "hand": "maria", "query": "plumber", "pretyped": true, "results0": true, "tap": 1,
+          "results": [ { "title": "Plumber", "color": "#3d64b5", "icon": "wrench" }, { "title": "Plumber", "color": "#d99a1e", "icon": "wrench" } ] },
+        "events": [ { "at": "next", "do": "tap" } ] }
+    ] },
+    { "shots": [
+      { "place": "street", "in": { "type": "pan", "dir": 1, "dur": 0.55, "wiper": "post" },
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 0, "upstairs": [0, 1], "ringing": true } ] },
+        "cam": { "from": [-180, 90, 1.6], "to": [-180, 90, 1.6], "moves": [ { "at": "time", "to": [300, 90, 1.6], "dur": 1.0 }, { "at": "answers", "to": [330, 240, 2.2], "dur": 0.9 } ] },
+        "events": [ { "at": "answers", "do": "p2:answer" }, { "at": "answers", "do": "kick" } ] },
+      { "at": "It", "place": "street",
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 0, "upstairs": [0, 1], "answered": true } ] },
+        "cam": { "from": [330, 240, 2.2], "to": [330, 240, 2.26] },
+        "insert": { "screen": "ai", "hand": "maria", "name": "Plumber", "accent": "#2f7df6", "icon": "wrench" },
+        "events": [ { "at": "It", "do": "answer" } ] }
+    ] },
+    { "shots": [
+      { "place": "street",
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 0, "upstairs": [0, 1], "answered": true } ] },
+        "cam": { "from": [330, 240, 2.26], "to": [330, 240, 2.34] },
+        "insert": { "screen": "ai", "hand": "maria", "name": "Plumber", "accent": "#2f7df6", "icon": "wrench", "answered": true,
+          "lines": [
+            { "ev": "l1", "who": "ai", "text": "What is wrong?" },
+            { "ev": "l2", "who": "me", "w": 330, "flag": "burst", "flagEv": "flag", "tag": "urgent" } ] },
+        "events": [ { "at": "asks", "do": "l1" }, { "at": "hears", "do": "l2" }, { "at": "burst", "do": "flag" }, { "at": "puts", "do": "transfer" } ] },
+      { "at": "straight", "place": "room", "in": { "type": "pan", "dir": 1, "dur": 0.6, "wiper": "wall" },
+        "set": { "variant": "living", "tod": "night" },
+        "people": [ { "who": "owner", "x": 640, "y": 1350, "pose": "phone", "poses": [ { "at": "owner", "pose": "call" } ] } ],
+        "cam": { "from": [80, -20, 1.2], "to": [110, -40, 1.32] } }
+    ] },
+    { "shots": [
+      { "place": "street", "in": { "type": "dissolve", "dur": 0.35 },
+        "set": { "tod": "night", "lamps": [-160], "van": { "word": "Plumber", "x": 560, "y": 1560, "arrive": true, "stripe": "#d99a1e" },
+          "shops": [ { "kind": "house", "x": 120, "w": 640, "lit": 1, "door": "#c8553d" } ] },
+        "cam": { "from": [0, 40, 1.0], "to": [40, 60, 1.08] },
+        "events": [ { "at": "By", "do": "van:arrive", "lead": 10 } ] },
+      { "at": "water", "place": "room", "in": { "type": "dissolve", "dur": 0.3 },
+        "set": { "variant": "kitchen", "tod": "night", "leak": "spray", "puddle": 0.7 },
+        "people": [
+          { "who": "maria", "x": 250, "y": 1350, "pose": "stand" },
+          { "who": "owner", "x": 1000, "y": 1360, "flip": -1, "pose": "working", "z": 1.02 } ],
+        "cam": { "from": [60, 30, 1.08], "to": [80, 30, 1.14] },
+        "stamp": { "at": "booked", "text": "Booked", "x": 560, "y": 600 },
+        "events": [ { "at": "off", "do": "off" } ] }
+    ] },
+    { "shots": [
+      { "place": "street", "in": { "type": "dissolve", "dur": 0.4 },
+        "set": { "tod": "night", "moonX": 980, "lamps": [-200, 1240], "van": { "word": "Plumber", "x": 700, "y": 1610, "stripe": "#d99a1e", "z": 1.1 },
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 1, "upstairs": [1, 1], "answered": true } ] },
+        "cam": { "from": [0, -190, 0.92], "to": [10, -200, 0.95] },
+        "card": { "type": "lesson", "key": ["answers"] } }
+    ] },
+    { "shots": [
+      { "place": "street", "in": { "type": "dissolve", "dur": 0.4 },
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0], "ringing": true },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 0, "upstairs": [0, 1], "ringing": true } ] },
+        "cam": { "from": [0, 40, 1.0], "to": [40, 80, 1.14] } },
+      { "at": "Busier", "place": "street", "in": { "type": "dissolve", "dur": 0.3 },
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "doorSign": "Closed", "lit": 0, "upstairs": [1, 1] } ] },
+        "cam": { "from": [300, 80, 1.55], "to": [310, 70, 1.62] },
+        "label": { "at": "system", "text": "one system" },
+        "events": [ { "at": "Busier", "do": "p2:lit", "lead": -4 } ] },
+      { "at": "answers", "place": "street",
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "lit": 1, "upstairs": [1, 1], "answered": true } ] },
+        "cam": { "from": [320, 300, 1.9], "to": [330, 310, 1.94] },
+        "insert": { "screen": "ai", "hand": false, "name": "Plumber", "accent": "#2f7df6", "icon": "wrench", "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.5 },
+        "label": { "text": "answers every call" },
+        "events": [ { "at": "answers", "do": "answer" } ] },
+      { "at": "books", "place": "street",
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "lit": 1, "upstairs": [1, 1], "answered": true } ] },
+        "cam": { "from": [330, 310, 1.94], "to": [340, 320, 1.98] },
+        "insert": { "screen": "booking", "hand": false, "title": "Plumber", "day": "Tuesday", "pick": "Tuesday", "accent": "#2f7df6", "icon": "wrench", "finger": false, "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.5 },
+        "label": { "text": "books the work" },
+        "events": [ { "at": "books", "do": "pick" }, { "at": "work", "do": "booked" } ] },
+      { "at": "puts", "place": "street",
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "lit": 1, "upstairs": [1, 1], "answered": true } ] },
+        "cam": { "from": [340, 320, 1.98], "to": [350, 330, 2.02] },
+        "insert": { "screen": "urgent", "hand": false, "from": "AI receptionist", "word": "burst", "tag": "urgent", "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.5 },
+        "label": { "text": "puts the urgent ones through" , "size": 46 },
+        "events": [ { "at": "you", "do": "accept" } ] },
+      { "at": "day", "place": "street",
+        "set": { "tod": "night", "lamps": [-120, 1180],
+          "shops": [
+            { "id": "p1", "x": 40, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#3d64b5", "facade": "#9a5a48", "doorSign": "Closed", "lit": 0, "upstairs": [0, 0] },
+            { "id": "p2", "x": 560, "w": 480, "sign": "Plumber", "trade": "plumber", "awning": "#d99a1e", "facade": "#5a7a6a", "awning2": "#2b2433", "lit": 1, "upstairs": [1, 1], "answered": true } ] },
+        "todKeys": [ { "at": "day", "tod": "day", "dur": 0.45 }, { "at": "night", "tod": "night", "dur": 0.6 } ],
+        "cam": { "from": [350, 330, 2.02], "to": [350, 300, 1.9] },
+        "insert": { "screen": "ai", "hand": false, "name": "Plumber", "accent": "#2f7df6", "icon": "wrench", "answered": true, "x": 480, "y": 860, "scale": 0.8, "tilt": 0.0, "scrim": 0.5 },
+        "label": { "text": "day and night" } },
+      { "at": "busier.ca", "place": "backdrop", "in": { "type": "dissolve", "dur": 0.45 },
+        "set": { "tod": "night", "horizon": 1360 },
+        "cam": { "from": [0, 0, 1.0], "to": [30, -20, 1.06], "shake": 1 },
+        "card": { "type": "lockup" } }
+    ] }
+  ]
+}

@@ -1,0 +1,179 @@
+# After hours: the episode engine
+
+A reusable 2D canvas engine for Busier's "After hours" series: short invented example scenes, one trade per episode,
+each showing Busier's real features doing the work. A new episode costs a script, its timeline and a `plan.json`.
+No new code.
+
+Look: a flat illustrated editorial world with depth. Layered scenery (sky, skyline, walls, props, cast, foreground),
+warm lamp light against cool night, soft gradient shadows, a parallax camera, light grain and a mood grade. Type is
+Instrument Sans (display) and Inter (phone interfaces).
+
+## Files
+
+| File | What |
+| --- | --- |
+| `engine.js` | boot, plan compiler (word cues), events, camera, transitions, overlays, grade, `window.KF` |
+| `core.js` | context, easing, springs, seeded random, colour, shapes, soft light and shadow, checked text, grain |
+| `places.js` | the places (scenery components) |
+| `people.js` | the figures (seeded looks, poses, sleeper) |
+| `screens.js` | the phone insert, the hand, every screen, icons |
+| `overlays.js` | Example tag, clock stamp, feature label, lesson card, stamp, rewind effect, Busier mark and lockup |
+
+## A story folder
+
+```
+stories/<id>/script.json      the words (do not change "say")
+stories/<id>/timeline.json    every word's time (from lib/voice.py and lib/asr.py)
+stories/<id>/plan.json        the shot plan (this engine's input)
+stories/<id>/render.json      {"mood": "warm"|"tense"|"bright", "hi": "RRGGBB", "captions": true, "chunks": 3}
+stories/<id>/video/index.html the stub below
+```
+
+```html
+<script type="module">
+import { boot } from '../../../engines/afterhours/engine.js';
+boot({ base: '../' });
+</script>
+```
+
+Render as any story (`node harness/render.cjs social/busier-stories/stories/<id>/video --w 1080 --h 1920 --fps 30 --jpg --out <scratch> --mp4`).
+`window.KF.marks` lists useful still times (frame 0, every beat start and middle, every feature, the lockup, the last frame).
+
+## The shot plan (`plan.json`)
+
+Each beat of the timeline has an ordered list of shots. Each shot starts on a word of the narration and runs until
+the next shot. Inside a shot, events, pose changes, camera moves, labels and stamps are also keyed to words.
+Seconds never appear: re-voice the story and the film re-times itself.
+
+### Cue syntax (every `at`)
+
+| Cue | Means |
+| --- | --- |
+| `"burst"` | the first word "burst" in the current beat (case and punctuation ignored, so `"Maria's"`, `"10:30"` work) |
+| `"answers#2"` | the second match in the beat |
+| `"b6:10:30"` | a word in beat 6 (beats count from 0) |
+| `"Friday^end"` | the end of the word instead of its start |
+| `"beat"`, `"beat^end"` | the start or end of the current beat |
+
+Every cue lands 2 frames early (anticipation); override with `"lead": N` frames (negative = after) or add
+`"after": N` frames on events. A missing word throws at load with the word, the beat and what the beat says.
+
+### Top level
+
+| Field | What |
+| --- | --- |
+| `accent` | episode accent (lesson card key words, kicker dot) |
+| `handheld` | default camera drift amplitude (2 calm, 5 busy) |
+| `cast` | `{ name: look }`, see People |
+| `clock` | list of `{ at, text, icon: "moon"|"sun", dark, hide, from0, rollFrom }`: the time stamp track. `text` must be a word the narration says. `from0: true` shows it on frame 0; `hide: true` hides it at its cue; `rollFrom` spins the digits (motion blur) until 0.6 s after that cue |
+| `example` | optional `{ until }`; by default the Example tag shows from frame 0 until the lesson beat starts |
+| `lesson` | `{ breakBefore: [word] }` line breaks in the lesson card |
+| `beats` | one entry per timeline beat: `{ shots: [shot] }` |
+
+### Shot
+
+| Field | What |
+| --- | --- |
+| `at` | cue (default `"beat"`; the very first shot always starts at frame 0) |
+| `place` | a place component (below) |
+| `set` | that place's parameters, plus `tod`: `"night"`, `"dusk"`, `"dawn"`, `"morning"`, `"day"` or 0..1 |
+| `todKeys` | `[{ at, tod, dur }]` animate the time of day inside the shot (sunrise, day and night) |
+| `people` | `[{ who, x, y, z, pose, flip, scale, phase, poses: [{at, pose, eyes, mouth}], move: {at, to: [x, y], dur}, react }]`; `y` is the feet line, `z` the depth (1 = focal plane) |
+| `cam` | `{ from: [x, y, zoom], to: [x, y, zoom], ease, shake, moves: [{ at, to: [x, y, zoom], dur, ease }] }`; x and y shift the focal plane, zoom scales about the frame centre; layers move by their depth (parallax) |
+| `in` | the transition into this shot, see Transitions |
+| `insert` | a phone insert: `{ screen, hand: castName or false, x, y, scale, tilt, scrim, enter: "cut", fresh, slide, plus the screen's params }` |
+| `events` | `[{ at, do }]`: named events read by the place and the screen (`kick` shakes the camera) |
+| `label` | `{ text, at, size, y }` the feature label above the phone (last beat) |
+| `stamp` | `{ at, text, x, y, color }` a stamp that springs onto the picture (for example `Booked`) |
+| `card` | `{ type: "lesson", key: [words], size }` or `{ type: "lockup" }` |
+| `dim` | 0..1 darkens the world behind everything |
+
+Consecutive shots with an insert form a run: the phone enters once (spring from below), the screen slides when it
+changes, events are shared across the run, and the phone drops out when the run ends. `fresh: true` starts a new run.
+Events are scoped to their shot (and to the insert run for screens): a state that began earlier is set with a parameter
+(for example `leak: "spray"`, `answered: true`, `results0: true`).
+
+### Transitions (`in`)
+
+| Type | Params | Use |
+| --- | --- | --- |
+| `cut` | | default |
+| `dissolve` | `dur` | soft time jumps |
+| `pan` | `dur, dir (1 or -1), wiper: "wall" "post" "leaf" "none", wiperColor` | a parallax camera move between places; a foreground occluder hides the seam |
+| `whip` | same as pan | a fast pan with motion streaks (busy days) |
+| `tilt` | `dur, dir, wiperColor` | vertical move (night to the next place, sky to street) |
+| `push` | `dur, focus: [x, y]` | zoom through a point into the next shot |
+| `rewind` | `to` (cue), `dur` | the film itself runs backward to the cue with tracking bands, then cuts in |
+
+## Places
+
+All places take `tod`. Colours are picked for night, dawn and day and blended by `tod`.
+
+| Place | Params |
+| --- | --- |
+| `room` | `variant: "kitchen" "bedroom" "living"`, `wall: [night, dawn, day]`, `lamp: "on" "off"`. Kitchen: `leak: "spray" "drip"`, `puddle` 0..1, `doors: "closed"`, `lampX`, `foreground: false`, `cabinet`; events `spray`, `off`. Bedroom: `blanket`, `sleeper: true` (blanket lump), `dress: {x, color}`, `nightPhone: "lit"`; event `notify` (the phone on the nightstand lights and buzzes). Living: `sofa`, `cushion`, `rug`, `toolbox: false` |
+| `street` | `shops: [shop]`, `lamps: [x]`, `van`, `moonX`, `seed` |
+| shop (in `street.shops`) | `id, x, w, z, sign, trade: "plumber" "salon" "barber" "sandwich" "cafe" "books" "flowers" "none", awning, awning2, facade, signBg, signColor, doorSign: "Open" "Closed", lit 0..1, upstairs: [0/1, 0/1], ringing, answered, answerGlow, pole, brick: false, inside, kind: "house"` (a home front: `door`); events `<id>:lit`, `<id>:ring`, `<id>:quiet`, `<id>:answer` (the phone in the window stops ringing and a voice wave rises) |
+| van (in `street.van`) | `word, x, y, z, body, stripe, wordColor, arrive, fromX`; event `van:arrive` |
+| `counter` | a shop interior in a rush: `accent, accent2, wall, tile, ringing, phoneX, phoneY, answerGlow, builds: [x], pace, caseX`; events `phone:ring`, `phone:quiet`, `phone:answer` |
+| `backdrop` | open sky for the lesson and the lockup: `horizon, hmul, moonX, moonY, sunX, sunY, seed, tint` |
+
+## People
+
+A look comes from a seed (`seed`), every field can be set: `skin` (0..6 or a colour), `hair`: `short bob bun long curly
+ponytail buzz scarf waves`, `hairCol` (0..7 or a colour), `scarf`, `top`, `bottom`, `shoe`, `apron`, `build`, `height`.
+Poses: `stand phone typing call startled working walk point sit back cheer`, plus `asleep` (lying on a pillow, use with
+the bedroom's `sleeper: true`). A `move` walks the figure automatically. `phase` desyncs idle motion between figures.
+
+## Screens (`insert.screen`)
+
+Every word on a screen goes through the text check. Times, prices, ratings and counts never appear: slots and lines
+without narration words are drawn as abstract bars.
+
+| Screen | Params | Events |
+| --- | --- | --- |
+| `search` | `query, results: [{title, color, icon, label}], tap (index), pretyped, results0, skin` | `type`, `results`, `tap` |
+| `call` | `name, icon, color, state: "voicemail", hangTap` | `voicemail`, `hangup` |
+| `ai` | AI receptionist: `name, nameSize, icon, accent, answered, lines: [{ev, who: "ai" "me", text, icon, w, flag, flagEv, tag}], toLabel` | `answer`, each line's `ev`, `transfer` (put through to the owner) |
+| `chat` | `title, sub, icon, accent, draft: {ev, send, text}, msgs: [{ev, typingEv, who, text}` or `{kind: "slots", day, pick, pickIndex, taken, pickEv, tapEv, bookedEv, tapFinger}]` | as named |
+| `booking` | `title, sub, icon, accent, day, dayIndex, pick, pickIndex, slots, taken, openEv, picked, booked, finger` | `pick`, `tap`, `booked` |
+| `order` | order ahead ticket on the owner's phone: `title, items, accent, arrived, wall1, wall2` | `arrive`, `confirm` |
+| `urgent` | urgent call put through: `tag, from, word, icon` | `accept` |
+| `email` | `from, subject, badge, icon, accent` | `arrive` |
+| `calendar` | `day, entry, sub, accent, added` | `add` |
+| `lock` | lock screen notifications (morning summary): `notes: [{ev, icon, title, sub, color}], big, wall1, wall2` | each note's `ev` |
+| `website` | `title, trade, cta, heroBg, accent, chatLabel` | `chat` (chat launcher pops) |
+| `menu` | the shop's own website menu: `title, items, pickIndex, accent` | `add`, `order` |
+| `profile` | a plain "Google profile" style card: `title, heroBg, accent` | |
+
+Icons (`icon`): `phone check pin search voicemail mail cal scissors wrench sandwich moon sun chat bag up bolt globe`.
+
+## Overlays (automatic)
+
+- Example tag: frame 0 until the lesson beat (top left of the safe area).
+- Clock stamp: from the `clock` track, under the tag.
+- Lesson card: the words after "lesson:" in the lesson beat, each landing on its spoken word; `key` words in the accent.
+- Feature label: the shot's `label`, above the phone.
+- Lockup (`card: lockup`): lands on `busier.ca` (2 frames early) and holds with life: the ring draws, the node springs
+  in at 45 degrees upper right, the wordmark rises through a mask, then `More booked customers.` and `busier.ca`.
+  Mark: ring stroke 18% of its diameter in `#2f7df6`, node `#79b4ff`, wordmark Instrument Sans 600, drawn in code.
+
+## The honesty gate
+
+At load the engine renders every shot (start, middle, end, every event) on a tiny canvas. Any unknown place, screen,
+pose, transition, cast member or icon throws with its name. Any on-screen word that is neither a narration word nor one
+of the allowed labels throws with the word (`ALLOWED` in `core.js`: `Example`, `Booked`, `Busier`, `More booked
+customers.`, `busier.ca` and interface labels that state no fact such as `Calling`, `Confirm`, `Inbox`, `Calendar`,
+`Menu`, `Pickup`, `Open`, `Closed`). Em dashes, en dashes and three dots throw too.
+
+## Making episode four
+
+1. Voice it (`lib/voice.py`, `lib/asr.py`) to get `timeline.json`.
+2. Copy the closest plan, then change per beat: the place and its props (trade, sign word, awning, facade, room
+   variant), the cast seeds, the screens and their words, and the cues. Pick a palette accent, a time of day, a
+   transition grammar and a camera energy (`handheld`, pans or whips or dissolves) that differ from the last episode.
+3. Write `render.json` and the stub `video/index.html`.
+4. Stills: `KF.marks`, a contact sheet; fix the plan, not the engine. A new trade usually needs only a new `trade` prop
+   drawing in `places.js` `tradeProps` (about 10 lines) if none of the existing ones fit.
+
+Speed: about 0.05 to 0.07 s per frame at 1080x1920 including the JPEG encode (6 Dec, 4 shared cores).
