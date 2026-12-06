@@ -1,0 +1,1593 @@
+{
+ "episode": "ah-fence-robocall",
+ "accent": "#1e8f8a",
+ "handheld": 2.2,
+ "cast": {
+  "joe": {
+   "seed": 42,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 6,
+   "top": "#c9562f",
+   "bottom": "#3d4a5a",
+   "build": 1.1
+  },
+  "cust": {
+   "seed": 27,
+   "hair": "bob",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#f2d36b",
+   "bottom": "#2a3150"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Tuesday",
+   "icon": "sun"
+  },
+  {
+   "at": "b3:The",
+   "hide": true
+  },
+  {
+   "at": "b5:Wednesday",
+   "text": "Wednesday",
+   "icon": "sun"
+  },
+  {
+   "at": "b7:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 3,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ],
+      "gphone": {
+       "x": 352,
+       "y": 1610,
+       "ringing": false
+      }
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 162,
+       "y": 1540,
+       "z": 1.08,
+       "flip": -1,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -250,
+       170,
+       1.12
+      ],
+      "to": [
+       -220,
+       200,
+       1.22
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "phone",
+        "to": [
+         20,
+         400,
+         1.6
+        ],
+        "dur": 0.9
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "phone",
+       "do": "gp:ring"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 3,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ],
+      "gphone": {
+       "x": 352,
+       "y": 1610,
+       "ringing": false
+      }
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 162,
+       "y": 1540,
+       "z": 1.08,
+       "flip": 1,
+       "pose": "working",
+       "poses": [
+        {
+         "at": "pulls",
+         "pose": "stand"
+        },
+        {
+         "at": "answers",
+         "pose": "call"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       400,
+       1.6
+      ],
+      "to": [
+       -130,
+       260,
+       1.5
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "gp:ring"
+      },
+      {
+       "at": "answers",
+       "do": "gp:quiet"
+      }
+     ]
+    },
+    {
+     "at": "It",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 3,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 162,
+       "y": 1540,
+       "z": 1.08,
+       "flip": 1,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -130,
+       260,
+       1.5
+      ],
+      "to": [
+       -120,
+       250,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "joe",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "name": "a recording",
+      "screen": "call",
+      "icon": "phone",
+      "color": "#8a93a6",
+      "hangTap": true
+     },
+     "events": [
+      {
+       "at": "warranty^end",
+       "do": "hangup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": "morning",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 5,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ],
+      "gphone": {
+       "x": 480,
+       "y": 1610,
+       "ringing": false
+      }
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 290,
+       "y": 1540,
+       "z": 1.08,
+       "flip": -1,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       300,
+       1.3
+      ],
+      "to": [
+       -40,
+       300,
+       1.4
+      ]
+     },
+     "events": [
+      {
+       "at": "rings",
+       "do": "gp:ring"
+      }
+     ]
+    },
+    {
+     "at": "A",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 5,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 290,
+       "y": 1540,
+       "z": 1.08,
+       "flip": 1,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       300,
+       1.5
+      ],
+      "to": [
+       -40,
+       300,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "joe",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "name": "A cruise",
+      "screen": "call",
+      "icon": "phone",
+      "color": "#8a93a6",
+      "hangTap": true
+     },
+     "events": [
+      {
+       "at": "won",
+       "do": "hangup"
+      }
+     ],
+     "lead": 4
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": "morning",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 8,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ],
+      "gphone": {
+       "x": 672,
+       "y": 1610,
+       "ringing": true
+      }
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 482,
+       "y": 1540,
+       "z": 1.08,
+       "flip": -1,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       152,
+       300,
+       1.25
+      ],
+      "to": [
+       102,
+       520,
+       1.75
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "The",
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#ecd3a2"
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "day",
+      "wall": [
+       "#2a3a44",
+       "#c9c0a0",
+       "#e6eedc"
+      ],
+      "lamp": "off",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "cust",
+       "x": 430,
+       "y": 1350,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -110,
+       -110,
+       1.4
+      ],
+      "to": [
+       -90,
+       -124,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "cust",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "name": "Joe",
+      "icon": "phone",
+      "color": "#1e8f8a",
+      "screen": "call"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "day",
+      "wall": [
+       "#2a3a44",
+       "#c9c0a0",
+       "#e6eedc"
+      ],
+      "lamp": "off",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "cust",
+       "x": 430,
+       "y": 1350,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       100,
+       -120,
+       1.45
+      ],
+      "to": [
+       108,
+       -126,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "cust",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "name": "Joe",
+      "icon": "phone",
+      "color": "#1e8f8a",
+      "screen": "call",
+      "hangTap": true
+     },
+     "events": [
+      {
+       "at": "She",
+       "do": "voicemail"
+      },
+      {
+       "at": "message",
+       "do": "hangup"
+      }
+     ]
+    },
+    {
+     "at": "She#2",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "day",
+      "wall": [
+       "#2a3a44",
+       "#c9c0a0",
+       "#e6eedc"
+      ],
+      "lamp": "off",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "cust",
+       "x": 430,
+       "y": 1350,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       108,
+       -126,
+       1.5
+      ],
+      "to": [
+       116,
+       -132,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "cust",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "search",
+      "query": "fence",
+      "results": [
+       {
+        "title": "Joe",
+        "color": "#8a93a6",
+        "icon": "voicemail",
+        "label": "Voicemail"
+       },
+       {
+        "title": "someone else",
+        "color": "#1e8f8a",
+        "icon": "pin",
+        "label": "Open"
+       }
+      ],
+      "pretyped": true,
+      "results0": true,
+      "tap": 1
+     },
+     "events": [
+      {
+       "at": "someone",
+       "do": "tap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": -1,
+      "wiper": "post",
+      "wiperColor": "#ecd3a2"
+     },
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 11,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 674,
+       "y": 1540,
+       "z": 1.08,
+       "flip": -1,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -86,
+       190,
+       1.2
+      ],
+      "to": [
+       -76,
+       200,
+       1.26
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 320,
+      "y": 970,
+      "scale": 0.86,
+      "tilt": -0.03,
+      "scrim": 0.25,
+      "lines": [
+       {
+        "ev": "c1",
+        "who": "me",
+        "text": "a recording"
+       },
+       {
+        "ev": "c2",
+        "who": "ai",
+        "text": "ended quickly",
+        "icon": "check"
+       }
+      ],
+      "screen": "ai",
+      "name": "Fence",
+      "accent": "#1e8f8a",
+      "icon": "phone"
+     },
+     "events": [
+      {
+       "at": "answered",
+       "do": "answer"
+      },
+      {
+       "at": "recordings",
+       "do": "c1"
+      },
+      {
+       "at": "ended",
+       "do": "c2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 11,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 674,
+       "y": 1540,
+       "z": 1.08,
+       "flip": -1,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -76,
+       200,
+       1.26
+      ],
+      "to": [
+       -66,
+       210,
+       1.32
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 320,
+      "y": 970,
+      "scale": 0.86,
+      "tilt": -0.03,
+      "scrim": 0.25,
+      "fresh": true,
+      "answered": true,
+      "lines": [
+       {
+        "ev": "r1",
+        "who": "me",
+        "text": "a whole yard to fence"
+       },
+       {
+        "ev": "r2",
+        "who": "ai",
+        "text": "a time for a visit",
+        "icon": "cal"
+       }
+      ],
+      "screen": "ai",
+      "name": "Fence",
+      "accent": "#1e8f8a",
+      "icon": "phone"
+     },
+     "events": [
+      {
+       "at": "caller",
+       "do": "r1"
+      },
+      {
+       "at": "time",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "Joe",
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 14,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 866,
+       "y": 1540,
+       "z": 1.08,
+       "flip": -1,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       100,
+       150,
+       1.02
+      ],
+      "to": [
+       60,
+       170,
+       1.1
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "gloves",
+      "text": "Booked",
+      "x": 760,
+      "y": 700,
+      "color": "#23a26b"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1420,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 37,
+      "tint": "#1e8f8a"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "junk",
+       "customers"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "dusk",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 17,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0.9,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ],
+      "gphone": {
+       "x": 1248,
+       "y": 1610,
+       "ringing": true
+      }
+     },
+     "people": [
+      {
+       "who": "joe",
+       "x": 1018,
+       "y": 1540,
+       "z": 1.08,
+       "flip": -1,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       200,
+       200,
+       1.1
+      ],
+      "to": [
+       330,
+       330,
+       1.4
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 17,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0.9,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       200,
+       1.1
+      ],
+      "to": [
+       40,
+       270,
+       1.4
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "answers",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 17,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0.9,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       40,
+       270,
+       1.4
+      ],
+      "to": [
+       50,
+       280,
+       1.46
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Fence",
+      "accent": "#1e8f8a",
+      "icon": "phone",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "answers every call in your business's name",
+      "size": 38
+     },
+     "events": [
+      {
+       "at": "every",
+       "do": "answer"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "ends",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 17,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0.9,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       40,
+       270,
+       1.4
+      ],
+      "to": [
+       50,
+       280,
+       1.46
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Fence",
+      "accent": "#1e8f8a",
+      "icon": "phone",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "c1",
+        "who": "me",
+        "text": "robocalls"
+       },
+       {
+        "ev": "c2",
+        "who": "ai",
+        "text": "ended quickly",
+        "icon": "check"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "ends robocalls quickly",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "ends",
+       "do": "c1",
+       "after": 3
+      },
+      {
+       "at": "quickly",
+       "do": "c2"
+      }
+     ]
+    },
+    {
+     "at": "books",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 17,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0.9,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       40,
+       270,
+       1.4
+      ],
+      "to": [
+       50,
+       280,
+       1.46
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "day": "Wednesday",
+      "entry": "a visit",
+      "sub": "a whole yard to fence",
+      "accent": "#1e8f8a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "books the work",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "work",
+       "do": "add"
+      }
+     ]
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lawn": true,
+      "lamps": [],
+      "seed": 83,
+      "moonX": 880,
+      "fence": {
+       "x": -100,
+       "n": 17,
+       "built": 17,
+       "y": 1500
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#d9624a",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 0.9,
+        "door": "#3f8a96",
+        "facade": "#b0a08a"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 520,
+        "lit": 0.9,
+        "door": "#e9b44c",
+        "facade": "#8a94a0"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       40,
+       270,
+       1.4
+      ],
+      "to": [
+       50,
+       280,
+       1.46
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "s1",
+        "icon": "check",
+        "title": "summary",
+        "sub": "a real customer",
+        "color": "#1e8f8a"
+       }
+      ],
+      "wall1": "#cdeeea",
+      "wall2": "#1e8f8a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "sends you the summary",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "summary",
+       "do": "s1"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dusk",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 71,
+      "tint": "#1e8f8a"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

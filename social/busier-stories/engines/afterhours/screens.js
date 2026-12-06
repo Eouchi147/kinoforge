@@ -377,6 +377,43 @@ function booking(S, o, k) {
   }
 }
 
+// form: a booking half filled in. o.title, o.fields (words), o.dayIndex; events pick (a day), f0, f1 (each field is
+// typed), save (a "saved" chip), dead (the battery dies: the screen goes black)
+function form(S, o, k) {
+  const acc = o.accent || '#2f6bd8', t = S.t;
+  c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
+  header(o.title, o.sub || 'Book', { icon: o.icon || 'cal', iconBg: rgba(acc, 0.15), iconCol: acc });
+  const days = 5, dw = (SW - 48 - 4 * 10) / days, pkT = o.picked ? 9 : S.since('pick');
+  for (let i = 0; i < days; i++) {
+    const x = 24 + i * (dw + 10), sel = i === (o.dayIndex ?? 3) && pkT >= 0, hl = sel ? E.out(clamp(pkT / 0.25)) : 0;
+    fillRR(x, 228, dw, 96, 22, mix('#ffffff', acc, hl));
+    if (!sel) { c.strokeStyle = UI.line; c.lineWidth = 2; rr(x, 228, dw, 96, 22); c.stroke(); }
+    bars(x + dw * 0.25, 260, [dw * 0.5, dw * 0.3], 10, 12, sel ? rgba('#ffffff', 0.7) : '#dcd8ce');
+  }
+  ripple(24 + (o.dayIndex ?? 3) * (dw + 10) + dw / 2, 276, o.picked ? -1 : pkT);
+  const fields = o.fields || [];
+  let full = 0;
+  fields.forEach((f, i) => {
+    const y = 380 + i * 150, T = o.typed ? 9 : S.since('f' + i), kk = T >= 0 ? clamp(T / 0.7) : 0;
+    text(f, 28, y + 26, { size: 26, weight: 600, color: UI.sub });
+    fillRR(24, y + 40, SW - 48, 84, 20, '#ffffff'); c.strokeStyle = kk > 0 && kk < 1 ? acc : UI.line; c.lineWidth = kk > 0 && kk < 1 ? 4 : 2; rr(24, y + 40, SW - 48, 84, 20); c.stroke();
+    const w = [200, 250][i % 2];
+    if (kk > 0) fillRR(48, y + 72, w * kk, 20, 8, '#3a3f4a');
+    if (kk > 0 && kk < 1 && Math.sin(t * 16) > 0) fillRR(52 + w * kk, y + 62, 5, 40, 2, acc);
+    full += kk >= 1 ? 1 : 0;
+  });
+  const by = 380 + fields.length * 150 + 30;
+  button(24, by, SW - 48, 96, 'Book', full === fields.length && fields.length ? acc : '#d8d4ca', '#ffffff');
+  const svT = o.saved ? 9 : S.since('save');
+  if (svT >= 0) { const pk = pop(svT); c.save(); c.translate(SW / 2, by + 170); c.scale(pk, pk); const w = tw(o.savedLabel || 'saved', 34, 700) + 110; fillRR(-w / 2, -40, w, 80, 40, '#23a26b'); icon('check', -w / 2 + 44, 0, 32, '#ffffff'); text(o.savedLabel || 'saved', 22, 12, { size: 34, weight: 700, color: '#ffffff', align: 'center' }); c.restore(); }
+  const dT = S.since('dead');
+  if (dT >= 0) {
+    c.fillStyle = rgba('#05060a', clamp(dT / 0.12)); c.fillRect(0, 0, SW, SH);
+    const a = clamp((dT - 0.2) / 0.2) * (0.5 + 0.5 * Math.abs(Math.sin(dT * 4)));
+    c.strokeStyle = rgba('#e0483d', a); c.lineWidth = 6; rr(SW / 2 - 60, SH / 2 - 30, 110, 60, 12); c.stroke(); fillRR(SW / 2 + 54, SH / 2 - 12, 10, 24, 4, rgba('#e0483d', a)); fillRR(SW / 2 - 50, SH / 2 - 20, 16, 40, 5, rgba('#e0483d', a));
+  }
+}
+
 // order: an order ahead ticket arriving on the owner's phone. o.title (shop), o.items count; events arrive, confirm
 function order(S, o, k) {
   const t = S.t, arT = o.arrived ? 9 : S.since('arrive'), cfT = S.since('confirm');
@@ -639,7 +676,7 @@ function profile(S, o, k) {
   btn.forEach((b, i) => { circle(90 + i * 130, 640, 44, rgba(o.accent || UI.blue, 0.14)); icon(b, 90 + i * 130, 640, 36, o.accent || UI.blue); });
 }
 
-export const SCREENS = { search, call, ai, chat, booking, order, urgent, email, calendar, lock, website, menu, profile };
+export const SCREENS = { search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile };
 
 // ------------------------------------------------------------------ the phone body and the hand holding it
 export function phoneBody(draw, o) {

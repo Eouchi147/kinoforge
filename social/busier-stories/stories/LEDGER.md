@@ -51,6 +51,6 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-cafe-four-minutes` | Four minutes | cafe | D | built | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
 | `ah-mover-coming-soon` | Coming soon | mover | A | built | a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you |
 | `ah-window-week-off` | The first week off | window | F | built | that answers every call in your business's name, books the work, and sends you the summary, day and night |
-| `ah-fence-robocall` | Both gloves on | fence | D | voiced | that answers every call in your business's name, ends robocalls quickly, books the work, and sends you the summary |
-| `ah-photographer-double` | Two families | photographer | A | voiced | online booking with your real open times, and every booking sent to your phone and your calendar |
-| `ah-driving-half` | The half booking | driving | F | voiced | online booking with your real open times, and bookings started and not finished saved too, with an alert so you can call them back |
+| `ah-fence-robocall` | Both gloves on | fence | D | built | that answers every call in your business's name, ends robocalls quickly, books the work, and sends you the summary |
+| `ah-photographer-double` | Two families | photographer | A | built | online booking with your real open times, and every booking sent to your phone and your calendar |
+| `ah-driving-half` | The half booking | driving | F | built | online booking with your real open times, and bookings started and not finished saved too, with an alert so you can call them back |

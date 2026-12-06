@@ -1,0 +1,1656 @@
+{
+ "episode": "ah-photographer-double",
+ "accent": "#a8479a",
+ "handheld": 2.5,
+ "cast": {
+  "photog": {
+   "seed": 14,
+   "hair": "waves",
+   "skin": 2,
+   "hairCol": 5,
+   "top": "#22283a",
+   "bottom": "#3d2e29"
+  },
+  "a1": {
+   "seed": 3,
+   "hair": "short",
+   "skin": 1,
+   "top": "#d9483b",
+   "bottom": "#2a3150"
+  },
+  "a2": {
+   "seed": 9,
+   "hair": "long",
+   "skin": 0,
+   "top": "#d9483b",
+   "bottom": "#2a3150"
+  },
+  "a3": {
+   "seed": 17,
+   "hair": "bob",
+   "skin": 1,
+   "top": "#d9483b",
+   "bottom": "#2a3150"
+  },
+  "b1": {
+   "seed": 23,
+   "hair": "buzz",
+   "skin": 5,
+   "top": "#2f9270",
+   "bottom": "#2a3150"
+  },
+  "b2": {
+   "seed": 29,
+   "hair": "curly",
+   "skin": 4,
+   "top": "#2f9270",
+   "bottom": "#2a3150"
+  },
+  "b3": {
+   "seed": 31,
+   "hair": "ponytail",
+   "skin": 5,
+   "top": "#2f9270",
+   "bottom": "#2a3150"
+  },
+  "c1": {
+   "seed": 64,
+   "hair": "scarf",
+   "skin": 3,
+   "top": "#e9b44c",
+   "bottom": "#2a3150"
+  },
+  "c2": {
+   "seed": 58,
+   "hair": "short",
+   "skin": 6,
+   "top": "#3f8a96",
+   "bottom": "#2a3150"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "10:00",
+   "icon": "sun"
+  },
+  {
+   "at": "b2:beat",
+   "hide": true
+  },
+  {
+   "at": "b4:She",
+   "text": "busy day",
+   "icon": "sun"
+  },
+  {
+   "at": "b5:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "seed": 26,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -360,
+        "w": 580,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#8a7a70",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "p",
+        "x": 250,
+        "w": 580,
+        "sign": "Photo studio",
+        "trade": "photo",
+        "awning": "#a8479a",
+        "awning2": "#f6eef4",
+        "facade": "#6f6a80",
+        "doorSign": "Open",
+        "lit": 0.6,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#3f8a96",
+        "facade": "#7a8078",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -10,
+       30,
+       1.05
+      ],
+      "to": [
+       10,
+       70,
+       1.3
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "seed": 26,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -360,
+        "w": 580,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#8a7a70",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "p",
+        "x": 250,
+        "w": 580,
+        "sign": "Photo studio",
+        "trade": "photo",
+        "awning": "#a8479a",
+        "awning2": "#f6eef4",
+        "facade": "#6f6a80",
+        "doorSign": "Open",
+        "lit": 0.6,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#3f8a96",
+        "facade": "#7a8078",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "a1",
+       "x": -760,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": 1,
+       "move": [
+        {
+         "at": "Two",
+         "to": [
+          300,
+          1345
+         ],
+         "dur": 1.7,
+         "ease": "out"
+        }
+       ],
+       "poses": [
+        {
+         "at": "session",
+         "pose": "startled"
+        }
+       ]
+      },
+      {
+       "who": "a2",
+       "x": -900,
+       "y": 1360,
+       "z": 1.04,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": 1,
+       "move": [
+        {
+         "at": "Two",
+         "to": [
+          170,
+          1360
+         ],
+         "dur": 1.7,
+         "ease": "out"
+        }
+       ]
+      },
+      {
+       "who": "a3",
+       "x": -660,
+       "y": 1385,
+       "z": 1.06,
+       "scale": 0.6,
+       "pose": "stand",
+       "flip": 1,
+       "move": [
+        {
+         "at": "Two",
+         "to": [
+          410,
+          1385
+         ],
+         "dur": 1.7,
+         "ease": "out"
+        }
+       ]
+      },
+      {
+       "who": "b1",
+       "x": 1900,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": -1,
+       "move": [
+        {
+         "at": "Two",
+         "to": [
+          900,
+          1345
+         ],
+         "dur": 1.7,
+         "ease": "out"
+        }
+       ],
+       "poses": [
+        {
+         "at": "session",
+         "pose": "startled"
+        }
+       ]
+      },
+      {
+       "who": "b2",
+       "x": 2040,
+       "y": 1360,
+       "z": 1.04,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": -1,
+       "move": [
+        {
+         "at": "Two",
+         "to": [
+          1030,
+          1360
+         ],
+         "dur": 1.7,
+         "ease": "out"
+        }
+       ]
+      },
+      {
+       "who": "b3",
+       "x": 1800,
+       "y": 1385,
+       "z": 1.06,
+       "scale": 0.6,
+       "pose": "stand",
+       "flip": -1,
+       "move": [
+        {
+         "at": "Two",
+         "to": [
+          790,
+          1385
+         ],
+         "dur": 1.7,
+         "ease": "out"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       60,
+       1.16
+      ],
+      "to": [
+       20,
+       80,
+       1.24
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "in": {
+      "type": "push",
+      "dur": 0.45,
+      "focus": [
+       700,
+       1060
+      ]
+     },
+     "set": {
+      "variant": "studio",
+      "tod": "day",
+      "accent": "#3a3348",
+      "accent2": "#a8479a",
+      "wall": "#e8e0e6",
+      "tile": "#f4f0f2",
+      "caseX": 760,
+      "notebook": 300,
+      "phoneX": 620,
+      "phoneY": 700,
+      "outside": 0,
+      "builds": []
+     },
+     "people": [
+      {
+       "who": "photog",
+       "x": 560,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "beat",
+         "pose": "startled"
+        },
+        {
+         "at": "checks",
+         "pose": "working"
+        }
+       ],
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -190,
+       1.25
+      ],
+      "to": [
+       -30,
+       -200,
+       1.3
+      ],
+      "moves": [
+       {
+        "at": "One",
+        "to": [
+         -150,
+         0,
+         1.9
+        ],
+        "dur": 1.0
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "behind",
+       "do": "note:flip"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "seed": 26,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -360,
+        "w": 580,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#8a7a70",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "p",
+        "x": 250,
+        "w": 580,
+        "sign": "Photo studio",
+        "trade": "photo",
+        "awning": "#a8479a",
+        "awning2": "#f6eef4",
+        "facade": "#6f6a80",
+        "doorSign": "Open",
+        "lit": 0.6,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#3f8a96",
+        "facade": "#7a8078",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "a1",
+       "x": 300,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": 1
+      },
+      {
+       "who": "a2",
+       "x": 170,
+       "y": 1360,
+       "z": 1.04,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": 1
+      },
+      {
+       "who": "a3",
+       "x": 410,
+       "y": 1385,
+       "z": 1.06,
+       "scale": 0.6,
+       "pose": "stand",
+       "flip": 1
+      },
+      {
+       "who": "b1",
+       "x": 900,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": -1,
+       "move": [
+        {
+         "at": "going",
+         "to": [
+          2400,
+          1345
+         ],
+         "dur": 2.2,
+         "ease": "in"
+        }
+       ]
+      },
+      {
+       "who": "b2",
+       "x": 1030,
+       "y": 1360,
+       "z": 1.04,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": -1,
+       "move": [
+        {
+         "at": "going",
+         "to": [
+          2530,
+          1360
+         ],
+         "dur": 2.2,
+         "ease": "in"
+        }
+       ]
+      },
+      {
+       "who": "b3",
+       "x": 790,
+       "y": 1385,
+       "z": 1.06,
+       "scale": 0.6,
+       "pose": "stand",
+       "flip": -1,
+       "move": [
+        {
+         "at": "going",
+         "to": [
+          2290,
+          1385
+         ],
+         "dur": 2.2,
+         "ease": "in"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       80,
+       1.24
+      ],
+      "to": [
+       30,
+       80,
+       1.24
+      ],
+      "moves": [
+       {
+        "at": "Nobody",
+        "to": [
+         330,
+         70,
+         1.3
+        ],
+        "dur": 1.4,
+        "ease": "sine"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "in": {
+      "type": "pan",
+      "dur": 0.6,
+      "dir": -1,
+      "wiper": "wall",
+      "wiperColor": "#e8e0e6"
+     },
+     "set": {
+      "variant": "studio",
+      "tod": "day",
+      "accent": "#3a3348",
+      "accent2": "#a8479a",
+      "wall": "#e8e0e6",
+      "tile": "#f4f0f2",
+      "caseX": 760,
+      "notebook": 300,
+      "phoneX": 620,
+      "phoneY": 700,
+      "outside": 0,
+      "builds": [],
+      "ringing": false
+     },
+     "people": [
+      {
+       "who": "photog",
+       "x": 560,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -190,
+       1.25
+      ],
+      "to": [
+       -20,
+       -200,
+       1.34
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "She",
+     "place": "counter",
+     "set": {
+      "variant": "studio",
+      "tod": "day",
+      "accent": "#3a3348",
+      "accent2": "#a8479a",
+      "wall": "#e8e0e6",
+      "tile": "#f4f0f2",
+      "caseX": 760,
+      "notebook": 300,
+      "phoneX": 620,
+      "phoneY": 700,
+      "outside": 0,
+      "builds": []
+     },
+     "people": [
+      {
+       "who": "photog",
+       "x": 560,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "typing"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -200,
+       1.4
+      ],
+      "to": [
+       50,
+       -208,
+       1.46
+      ]
+     },
+     "insert": {
+      "hand": "photog",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "booking",
+      "icon": "chat",
+      "accent": "#a8479a",
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "them",
+        "text": "Saturday, 10:00?"
+       },
+       {
+        "ev": "m2",
+        "who": "me",
+        "text": "Booked"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "took",
+       "do": "m1"
+      },
+      {
+       "at": "text",
+       "do": "m2"
+      }
+     ]
+    },
+    {
+     "at": "and",
+     "place": "counter",
+     "set": {
+      "variant": "studio",
+      "tod": "day",
+      "accent": "#3a3348",
+      "accent2": "#a8479a",
+      "wall": "#e8e0e6",
+      "tile": "#f4f0f2",
+      "caseX": 760,
+      "notebook": 300,
+      "phoneX": 620,
+      "phoneY": 700,
+      "outside": 0,
+      "builds": []
+     },
+     "people": [
+      {
+       "who": "photog",
+       "x": 560,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       50,
+       -208,
+       1.46
+      ],
+      "to": [
+       60,
+       -214,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "photog",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "call",
+      "name": "Saturday, 10:00",
+      "icon": "phone",
+      "color": "#a8479a"
+     },
+     "events": [
+      {
+       "at": "and",
+       "do": "phone:ring"
+      },
+      {
+       "at": "phone",
+       "do": "phone:quiet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "day",
+      "wall": [
+       "#33283a",
+       "#d9b8c0",
+       "#f4e6ea"
+      ],
+      "lamp": "off",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "c1",
+       "x": 430,
+       "y": 1350,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       100,
+       -120,
+       1.42
+      ],
+      "to": [
+       112,
+       -130,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "c1",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "openEv": "open",
+      "screen": "booking",
+      "title": "Photo studio",
+      "icon": "cal",
+      "accent": "#a8479a",
+      "day": "Saturday",
+      "pick": "10:00",
+      "pickIndex": 2,
+      "taken": [
+       0,
+       1,
+       5,
+       6
+      ]
+     },
+     "events": [
+      {
+       "at": "only",
+       "do": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "day",
+      "wall": [
+       "#33283a",
+       "#d9b8c0",
+       "#f4e6ea"
+      ],
+      "lamp": "off",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "c1",
+       "x": 430,
+       "y": 1350,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       112,
+       -130,
+       1.5
+      ],
+      "to": [
+       120,
+       -138,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "c1",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "booking",
+      "title": "Photo studio",
+      "icon": "cal",
+      "accent": "#a8479a",
+      "day": "Saturday",
+      "pick": "10:00",
+      "pickIndex": 2,
+      "taken": [
+       0,
+       1,
+       5,
+       6
+      ]
+     },
+     "events": [
+      {
+       "at": "Once",
+       "do": "pick"
+      },
+      {
+       "at": "time",
+       "do": "tap"
+      },
+      {
+       "at": "taken",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "it",
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.4,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#2a2a40"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "dusk",
+      "wall": [
+       "#2a2a40",
+       "#b9a0b0",
+       "#e6dce8"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#f2d36b",
+      "rug": "#3a3050",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "c2",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       -120,
+       1.45
+      ],
+      "to": [
+       156,
+       -126,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "c2",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "fresh": true,
+      "screen": "booking",
+      "title": "Photo studio",
+      "icon": "cal",
+      "accent": "#a8479a",
+      "day": "Saturday",
+      "pick": null,
+      "pickIndex": 4,
+      "taken": [
+       0,
+       1,
+       2,
+       5,
+       6
+      ]
+     }
+    },
+    {
+     "at": "And",
+     "place": "counter",
+     "in": {
+      "type": "pan",
+      "dur": 0.5,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#e8e0e6"
+     },
+     "set": {
+      "variant": "studio",
+      "tod": "day",
+      "accent": "#3a3348",
+      "accent2": "#a8479a",
+      "wall": "#e8e0e6",
+      "tile": "#f4f0f2",
+      "caseX": 760,
+      "notebook": null,
+      "phoneX": 620,
+      "phoneY": 700,
+      "outside": 0,
+      "builds": []
+     },
+     "people": [
+      {
+       "who": "photog",
+       "x": 560,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -200,
+       1.4
+      ],
+      "to": [
+       48,
+       -206,
+       1.45
+      ]
+     },
+     "insert": {
+      "hand": "photog",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Saturday, 10:00",
+        "color": "#23a26b"
+       }
+      ],
+      "wall1": "#f0d6ec",
+      "wall2": "#a8479a"
+     },
+     "events": [
+      {
+       "at": "lands",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "in",
+     "place": "counter",
+     "set": {
+      "variant": "studio",
+      "tod": "day",
+      "accent": "#3a3348",
+      "accent2": "#a8479a",
+      "wall": "#e8e0e6",
+      "tile": "#f4f0f2",
+      "caseX": 760,
+      "notebook": null,
+      "phoneX": 620,
+      "phoneY": 700,
+      "outside": 0,
+      "builds": []
+     },
+     "people": [
+      {
+       "who": "photog",
+       "x": 560,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       48,
+       -206,
+       1.45
+      ],
+      "to": [
+       56,
+       -212,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "photog",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "calendar",
+      "day": "Saturday",
+      "entry": "10:00",
+      "sub": "booking",
+      "accent": "#a8479a"
+     },
+     "events": [
+      {
+       "at": "calendar",
+       "do": "add"
+      }
+     ],
+     "lead": 4
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "morning",
+      "horizon": 1420,
+      "sunX": 780,
+      "sunY": 460,
+      "seed": 5,
+      "tint": "#a8479a"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "two",
+       "calendars"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "seed": 26,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -360,
+        "w": 580,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#8a7a70",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "p",
+        "x": 250,
+        "w": 580,
+        "sign": "Photo studio",
+        "trade": "photo",
+        "awning": "#a8479a",
+        "awning2": "#f6eef4",
+        "facade": "#6f6a80",
+        "doorSign": "Open",
+        "lit": 0.6,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#3f8a96",
+        "facade": "#7a8078",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "a1",
+       "x": 300,
+       "y": 1345,
+       "z": 1.03,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": 1
+      },
+      {
+       "who": "a2",
+       "x": 170,
+       "y": 1360,
+       "z": 1.04,
+       "scale": 0.94,
+       "pose": "stand",
+       "flip": 1
+      },
+      {
+       "who": "a3",
+       "x": 410,
+       "y": 1385,
+       "z": 1.06,
+       "scale": 0.6,
+       "pose": "stand",
+       "flip": 1
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.0
+      ],
+      "to": [
+       -20,
+       90,
+       1.14
+      ]
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "seed": 26,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -360,
+        "w": 580,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#8a7a70",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "p",
+        "x": 250,
+        "w": 580,
+        "sign": "Photo studio",
+        "trade": "photo",
+        "awning": "#a8479a",
+        "awning2": "#f6eef4",
+        "facade": "#6f6a80",
+        "doorSign": "Open",
+        "lit": 0.6,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#3f8a96",
+        "facade": "#7a8078",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -20,
+       90,
+       1.14
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "online",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "seed": 26,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -360,
+        "w": 580,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#8a7a70",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "p",
+        "x": 250,
+        "w": 580,
+        "sign": "Photo studio",
+        "trade": "photo",
+        "awning": "#a8479a",
+        "awning2": "#f6eef4",
+        "facade": "#6f6a80",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#3f8a96",
+        "facade": "#7a8078",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Photo studio",
+      "icon": "cal",
+      "accent": "#a8479a",
+      "day": "Saturday",
+      "pick": "10:00",
+      "pickIndex": 2,
+      "taken": [
+       0,
+       1,
+       5,
+       6
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "online booking with your real open times",
+      "size": 40
+     },
+     "events": [
+      {
+       "at": "real",
+       "do": "pick"
+      },
+      {
+       "at": "open",
+       "do": "tap"
+      },
+      {
+       "at": "times",
+       "do": "booked"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "every",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "seed": 26,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -360,
+        "w": 580,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#8a7a70",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "p",
+        "x": 250,
+        "w": 580,
+        "sign": "Photo studio",
+        "trade": "photo",
+        "awning": "#a8479a",
+        "awning2": "#f6eef4",
+        "facade": "#6f6a80",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#3f8a96",
+        "facade": "#7a8078",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Saturday, 10:00",
+        "color": "#23a26b"
+       }
+      ],
+      "wall1": "#f0d6ec",
+      "wall2": "#a8479a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "every booking sent to your phone and your calendar",
+      "size": 34
+     },
+     "events": [
+      {
+       "at": "every",
+       "do": "n1",
+       "after": 6
+      }
+     ],
+     "lead": 4
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1500
+      ],
+      "seed": 26,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -360,
+        "w": 580,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#8a7a70",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "p",
+        "x": 250,
+        "w": 580,
+        "sign": "Photo studio",
+        "trade": "photo",
+        "awning": "#a8479a",
+        "awning2": "#f6eef4",
+        "facade": "#6f6a80",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#3f8a96",
+        "facade": "#7a8078",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "day": "Saturday",
+      "entry": "10:00",
+      "sub": "booking",
+      "accent": "#a8479a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "every booking sent to your phone and your calendar",
+      "size": 34
+     },
+     "events": [
+      {
+       "at": "and#2",
+       "do": "add",
+       "after": 6
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "morning",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 52,
+      "tint": "#a8479a",
+      "sunX": 300,
+      "sunY": 560
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

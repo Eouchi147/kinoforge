@@ -111,13 +111,17 @@ export function compile(plan, tl) {
     return Object.assign({}, k, { t, roll: k.rollFrom ? R(k.rollFrom, k.beat ?? 0, `(clock ${i})`) : null });
   });
   // Example tag: from frame 0 to the lesson beat (or plan.example.until)
-  const lessonBeat = tl.beats.findIndex((b, i) => tl.words.some((w) => w.beat === i && norm(w.w) === 'lesson'));
+  // the lesson beat says "lesson:" with its colon; a story may use the plain word earlier (a driving lesson)
+  const isLesson = (w) => /^lesson:$/i.test(String(w.w).trim());
+  let lessonBeat = tl.beats.findIndex((b, i) => tl.words.some((w) => w.beat === i && isLesson(w)));
+  const lessonAny = lessonBeat < 0;
+  if (lessonAny) lessonBeat = tl.beats.findIndex((b, i) => tl.words.some((w) => w.beat === i && norm(w.w) === 'lesson'));
   const exUntil = plan.example && plan.example.until ? R(plan.example.until, plan.example.beat ?? 0, '(example)') : tl.beats[lessonBeat >= 0 ? lessonBeat : tl.beats.length - 2].start;
   // lesson words: everything after "lesson:" in the lesson beat
   let lessonWords = [];
   if (lessonBeat >= 0) {
     const bw = tl.words.filter((w) => w.beat === lessonBeat);
-    const li = bw.findIndex((w) => norm(w.w) === 'lesson');
+    const li = bw.findIndex((w) => (lessonAny ? norm(w.w) === 'lesson' : isLesson(w)));
     lessonWords = bw.slice(li + 1).map((w) => ({ w: w.w, t: w.start }));
     for (const br of (plan.lesson && plan.lesson.breakBefore) || []) { const k = lessonWords.findIndex((w) => norm(w.w).replace(/[.']/g, '') === br.toLowerCase()); if (k < 0) throw new Error(`lesson break word not found: ${br}`); lessonWords[k].br = true; }
   }
