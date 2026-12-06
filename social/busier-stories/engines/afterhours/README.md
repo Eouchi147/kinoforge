@@ -84,7 +84,7 @@ Every cue lands 2 frames early (anticipation); override with `"lead": N` frames 
 | `insert` | a phone insert: `{ screen, hand: castName or false, x, y, scale, tilt, scrim, enter: "cut", fresh, slide, plus the screen's params }` |
 | `events` | `[{ at, do }]`: named events read by the place and the screen (`kick` shakes the camera) |
 | `label` | `{ text, at, size, y }` the feature label above the phone (last beat) |
-| `stamp` | `{ at, text, x, y, color }` a stamp that springs onto the picture (for example `Booked`) |
+| `stamp` | `{ at, text, x, y, color, size, icon }` a stamp that springs onto the picture (for example `Booked`); `icon: false` drops the tick (a caller's question) |
 | `card` | `{ type: "lesson", key: [words], size }` or `{ type: "lockup" }` |
 | `dim` | 0..1 darkens the world behind everything |
 
@@ -113,9 +113,9 @@ All places take `tod`. Colours are picked for night, dawn and day and blended by
 | --- | --- |
 | `room` | `variant: "kitchen" "bedroom" "living"`, `wall: [night, dawn, day]`, `lamp: "on" "off"`. Kitchen: `leak: "spray" "drip"`, `puddle` 0..1, `doors: "closed"`, `lampX`, `foreground: false`, `cabinet`; events `spray`, `off`. Bedroom: `blanket`, `sleeper: true` (blanket lump), `dress: {x, color}`, `nightPhone: "lit"`; event `notify` (the phone on the nightstand lights and buzzes). Living: `sofa`, `cushion`, `rug`, `toolbox: false` |
 | `street` | `shops: [shop]`, `lamps: [x]`, `van`, `moonX`, `seed` |
-| shop (in `street.shops`) | `id, x, w, z, sign, trade: "plumber" "salon" "barber" "sandwich" "cafe" "books" "flowers" "none", awning, awning2, facade, signBg, signColor, doorSign: "Open" "Closed", lit 0..1, upstairs: [0/1, 0/1], ringing, answered, answerGlow, pole, brick: false, inside, kind: "house"` (a home front: `door`); events `<id>:lit`, `<id>:ring`, `<id>:quiet`, `<id>:answer` (the phone in the window stops ringing and a voice wave rises) |
-| van (in `street.van`) | `word, x, y, z, body, stripe, wordColor, arrive, fromX`; event `van:arrive` |
-| `counter` | a shop interior in a rush: `accent, accent2, wall, tile, ringing, phoneX, phoneY, answerGlow, builds: [x], pace, caseX`; events `phone:ring`, `phone:quiet`, `phone:answer` |
+| shop (in `street.shops`) | `id, x, w, z, sign, trade: "plumber" "salon" "barber" "sandwich" "cafe" "books" "flowers" "groomer" "groomed" "bakery" "cleaner" "roofer" "electrician" "landscaper" "garage" "painter" "detailer" "none", awning, awning2, facade, signBg, signColor, doorSign: "Open" "Closed", lit 0..1, upstairs: [0/1, 0/1], ringing, answered, answerGlow, pole, brick: false, inside, kind: "house"` (a home front: `door`); events `<id>:lit`, `<id>:ring`, `<id>:quiet`, `<id>:answer` (the phone in the window stops ringing and a voice wave rises) |
+| van (in `street.van`) | `word, x, y, z, body, stripe, wordColor, arrive, fromX, leave, toX`; events `van:arrive`, `van:leave` (drives off to the right) |
+| `counter` | a shop interior in a rush (a sandwich shop, or `variant: "flowers"` for a flower shop: wreath board, plant shelf, vases, buckets, bouquets on the counter; `pace: 0` leaves the bouquets waiting half made): `accent, accent2, wall, tile, ringing, phoneX, phoneY, answerGlow, builds: [x], pace, caseX`; events `phone:ring`, `phone:quiet`, `phone:answer` |
 | `backdrop` | open sky for the lesson and the lockup: `horizon, hmul, moonX, moonY, sunX, sunY, seed, tint` |
 
 ## People

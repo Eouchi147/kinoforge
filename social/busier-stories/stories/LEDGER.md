@@ -45,9 +45,9 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-groomer-saturday` | Wet hands | groomer | A | rendered | an AI receptionist that answers every call, online booking with your real open times, and every booking sent to your phone and your calendar |
 | `ah-bakery-order` | The cake request | bakery | D | rendered | your own website, where every request is saved and sent to you, and a chat that answers questions day and night |
 | `ah-new-barber` | Empty chairs | new | A | rendered | a website built for you, your Google profile completed, and online booking with your real open times |
-| `ah-painter-compliment` | The compliment | painter | D | voiced | online booking on your own website, and every customer who books asked for a review after their appointment, the same fair way, every time |
-| `ah-detailer-phone-tag` | Phone tag | detailer | A | voiced | online booking with your real open times, and every booking sent to your phone and your calendar |
-| `ah-florist-question` | The same question | florist | F | voiced | your own website, with a chat that answers day and night from your own information, and takes a message when it needs you |
+| `ah-painter-compliment` | The compliment | painter | D | built | online booking on your own website, and every customer who books asked for a review after their appointment, the same fair way, every time |
+| `ah-detailer-phone-tag` | Phone tag | detailer | A | built | online booking with your real open times, and every booking sent to your phone and your calendar |
+| `ah-florist-question` | The same question | florist | F | built | your own website, with a chat that answers day and night from your own information, and takes a message when it needs you |
 | `ah-cafe-four-minutes` | Four minutes | cafe | D | voiced | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
 | `ah-mover-coming-soon` | Coming soon | mover | A | voiced | a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you |
 | `ah-window-week-off` | The first week off | window | F | voiced | that answers every call in your business's name, books the work, and sends you the summary, day and night |

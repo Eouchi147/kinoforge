@@ -1,0 +1,1378 @@
+{
+ "episode": "ah-florist-question",
+ "accent": "#e0567a",
+ "handheld": 3,
+ "cast": {
+  "lena": {
+   "seed": 15,
+   "hair": "bun",
+   "skin": 1,
+   "hairCol": 3,
+   "top": "#f3ead6",
+   "bottom": "#3d2e29",
+   "apron": "#2f6a5a"
+  },
+  "cust": {
+   "seed": 77,
+   "hair": "curly",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#e9b44c",
+   "bottom": "#2a3150"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Mother's Day",
+   "icon": "sun"
+  },
+  {
+   "at": "b0:phone",
+   "hide": true
+  },
+  {
+   "at": "b3:beat",
+   "text": "Thursday",
+   "icon": "moon"
+  },
+  {
+   "at": "b4:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470
+      ],
+      "pace": 0.9,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -235,
+       1.05
+      ],
+      "to": [
+       -36,
+       -240,
+       1.09
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "phone",
+        "to": [
+         240,
+         -230,
+         1.55
+        ],
+        "dur": 1.1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470
+      ],
+      "pace": 0.9,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "startled"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -210,
+       1.55
+      ],
+      "to": [
+       -40,
+       -210,
+       1.62
+      ]
+     },
+     "stamp": {
+      "at": "Do",
+      "text": "Do you deliver?",
+      "x": 620,
+      "y": 430,
+      "color": "#e0567a",
+      "icon": false,
+      "size": 52
+     }
+    },
+    {
+     "at": "Are",
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470
+      ],
+      "pace": 0.9,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "startled"
+      }
+     ],
+     "cam": {
+      "from": [
+       260,
+       -250,
+       1.7
+      ],
+      "to": [
+       260,
+       -250,
+       1.78
+      ]
+     },
+     "stamp": {
+      "at": "Are",
+      "text": "Are you open Sunday?",
+      "x": 440,
+      "y": 470,
+      "color": "#e0567a",
+      "icon": false,
+      "size": 52
+     }
+    },
+    {
+     "at": "Do#2",
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470
+      ],
+      "pace": 0.9,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -210,
+       1.85
+      ],
+      "to": [
+       -40,
+       -210,
+       1.93
+      ]
+     },
+     "stamp": {
+      "at": "Do#2",
+      "text": "Do you deliver?",
+      "x": 640,
+      "y": 400,
+      "color": "#e0567a",
+      "icon": false,
+      "size": 52
+     }
+    },
+    {
+     "at": "Are#2",
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470
+      ],
+      "pace": 0.9,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       260,
+       -250,
+       2.05
+      ],
+      "to": [
+       260,
+       -250,
+       2.14
+      ]
+     },
+     "stamp": {
+      "at": "Are#2",
+      "text": "Are you open Sunday?",
+      "x": 430,
+      "y": 500,
+      "color": "#e0567a",
+      "icon": false,
+      "size": 52
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470,
+       250
+      ],
+      "pace": 0,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       10,
+       1.3
+      ],
+      "to": [
+       -100,
+       10,
+       1.32
+      ]
+     }
+    },
+    {
+     "at": "Each#2",
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470,
+       250,
+       40
+      ],
+      "pace": 0,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -100,
+       10,
+       1.32
+      ],
+      "to": [
+       -150,
+       10,
+       1.34
+      ]
+     }
+    },
+    {
+     "at": "bouquet",
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470,
+       250,
+       40,
+       -170
+      ],
+      "pace": 0,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       10,
+       1.34
+      ],
+      "to": [
+       -210,
+       10,
+       1.36
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "flowers",
+      "tod": "dusk",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": true,
+      "builds": [
+       470,
+       250,
+       40,
+       -170
+      ],
+      "pace": 0,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call",
+       "poses": [
+        {
+         "at": "sixty",
+         "pose": "call",
+         "eyes": "closed"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       -150,
+       1.3
+      ],
+      "to": [
+       -95,
+       -175,
+       1.5
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.7
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#3a2440",
+       "#d0a8a8",
+       "#f4e0dc"
+      ],
+      "sofa": "#5a9a8a",
+      "cushion": "#e0567a",
+      "rug": "#3a3050",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "cust",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -60,
+       1.1
+      ],
+      "to": [
+       120,
+       -110,
+       1.4
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "website",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#3a2440",
+       "#d0a8a8",
+       "#f4e0dc"
+      ],
+      "sofa": "#5a9a8a",
+      "cushion": "#e0567a",
+      "rug": "#3a3050",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "cust",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       -120,
+       1.45
+      ],
+      "to": [
+       160,
+       -128,
+       1.52
+      ]
+     },
+     "insert": {
+      "hand": "cust",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "website",
+      "title": "Flower shop",
+      "cta": "Book",
+      "accent": "#e0567a",
+      "heroBg": "#f8d6df",
+      "chatLabel": "Chat"
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "chat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#3a2440",
+       "#d0a8a8",
+       "#f4e0dc"
+      ],
+      "sofa": "#5a9a8a",
+      "cushion": "#e0567a",
+      "rug": "#3a3050",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "cust",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       160,
+       -128,
+       1.52
+      ],
+      "to": [
+       172,
+       -138,
+       1.6
+      ]
+     },
+     "insert": {
+      "hand": "cust",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "Flower shop",
+      "icon": "chat",
+      "accent": "#e0567a",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Do you deliver?",
+        "ev": "q1"
+       },
+       {
+        "who": "them",
+        "text": "Every day.",
+        "ev": "a1",
+        "typingEv": "t1"
+       },
+       {
+        "who": "me",
+        "text": "Are you open Sunday?",
+        "ev": "q2"
+       },
+       {
+        "who": "them",
+        "text": "Open Sunday.",
+        "ev": "a2",
+        "typingEv": "t2"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "q1"
+      },
+      {
+       "at": "answers",
+       "do": "t1"
+      },
+      {
+       "at": "own",
+       "do": "a1"
+      },
+      {
+       "at": "information",
+       "do": "q2",
+       "after": 8
+      },
+      {
+       "at": "hours",
+       "do": "t2"
+      },
+      {
+       "at": "areas",
+       "do": "a2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#3a2440",
+       "#d0a8a8",
+       "#f4e0dc"
+      ],
+      "sofa": "#5a9a8a",
+      "cushion": "#e0567a",
+      "rug": "#3a3050",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "cust",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       172,
+       -138,
+       1.6
+      ],
+      "to": [
+       180,
+       -144,
+       1.66
+      ]
+     },
+     "insert": {
+      "hand": "cust",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "Flower shop",
+      "icon": "chat",
+      "accent": "#e0567a",
+      "slide": "force",
+      "msgs": [
+       {
+        "who": "them",
+        "text": "Open Sunday."
+       },
+       {
+        "ev": "q3",
+        "who": "me",
+        "text": "A question for Lena."
+       },
+       {
+        "ev": "a3",
+        "typingEv": "t3",
+        "who": "them",
+        "text": "Message for Lena."
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "question",
+       "do": "q3"
+      },
+      {
+       "at": "it",
+       "do": "t3"
+      },
+      {
+       "at": "message",
+       "do": "a3"
+      }
+     ]
+    },
+    {
+     "at": "Her",
+     "place": "counter",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.6
+     },
+     "set": {
+      "variant": "flowers",
+      "tod": "day",
+      "accent": "#2f6a5a",
+      "accent2": "#e0567a",
+      "ringing": false,
+      "builds": [
+       470
+      ],
+      "pace": 0.9,
+      "caseX": 640,
+      "phoneX": 800,
+      "answerGlow": "#ffb3c6"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 500,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       -60,
+       1.12
+      ],
+      "to": [
+       -90,
+       -50,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": false,
+      "x": 290,
+      "y": 660,
+      "scale": 0.5,
+      "tilt": -0.03,
+      "scrim": false,
+      "notes": [
+       {
+        "icon": "chat",
+        "title": "Message",
+        "sub": "a question",
+        "color": "#e0567a"
+       }
+      ],
+      "wall1": "#ffd6e0",
+      "wall2": "#b83a5e"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1420,
+      "sunX": 760,
+      "sunY": 560,
+      "seed": 41,
+      "tint": "#e0567a"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "every",
+       "once"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 900,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "f",
+        "x": 260,
+        "w": 560,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#e0567a",
+        "awning2": "#fbeef2",
+        "facade": "#4f6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#ffb3c6"
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a5a7a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.0
+      ],
+      "to": [
+       -40,
+       100,
+       1.16
+      ]
+     },
+     "events": [
+      {
+       "at": "ten",
+       "do": "f:ring"
+      }
+     ]
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 900,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "f",
+        "x": 260,
+        "w": 560,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#e0567a",
+        "awning2": "#fbeef2",
+        "facade": "#4f6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#ffb3c6"
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a5a7a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -40,
+       100,
+       1.16
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "f:lit"
+      }
+     ]
+    },
+    {
+     "at": "system",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 900,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "f",
+        "x": 260,
+        "w": 560,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#e0567a",
+        "awning2": "#fbeef2",
+        "facade": "#4f6a5a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#ffb3c6"
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a5a7a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       280,
+       1.5
+      ],
+      "to": [
+       6,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Flower shop",
+      "cta": "Book",
+      "accent": "#e0567a",
+      "heroBg": "#f8d6df",
+      "chatLabel": "Chat",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your own website",
+      "at": "your",
+      "lead": 6
+     },
+     "events": [
+      {
+       "at": "website",
+       "do": "chat"
+      }
+     ],
+     "lead": 0
+    },
+    {
+     "at": "chat",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 900,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "f",
+        "x": 260,
+        "w": 560,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#e0567a",
+        "awning2": "#fbeef2",
+        "facade": "#4f6a5a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#ffb3c6"
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a5a7a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       280,
+       1.5
+      ],
+      "to": [
+       6,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Flower shop",
+      "icon": "chat",
+      "accent": "#e0567a",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Do you deliver?"
+       },
+       {
+        "who": "them",
+        "text": "Every day.",
+        "ev": "a1",
+        "typingEv": "t1"
+       },
+       {
+        "who": "me",
+        "text": "Are you open Sunday?",
+        "ev": "q2"
+       },
+       {
+        "who": "them",
+        "text": "Open Sunday.",
+        "ev": "a2",
+        "typingEv": "t2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a chat that answers day and night",
+      "size": 44
+     },
+     "events": [
+      {
+       "at": "that",
+       "do": "t1"
+      },
+      {
+       "at": "answers",
+       "do": "a1"
+      },
+      {
+       "at": "night",
+       "do": "q2"
+      },
+      {
+       "at": "from",
+       "do": "t2"
+      },
+      {
+       "at": "own#2",
+       "do": "a2"
+      }
+     ],
+     "lead": 8,
+     "todKeys": [
+      {
+       "at": "day#2",
+       "tod": "day",
+       "dur": 0.35
+      },
+      {
+       "at": "night",
+       "tod": "night",
+       "dur": 0.45
+      }
+     ]
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 900,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "f",
+        "x": 260,
+        "w": 560,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#e0567a",
+        "awning2": "#fbeef2",
+        "facade": "#4f6a5a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#ffb3c6"
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a5a7a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       280,
+       1.5
+      ],
+      "to": [
+       6,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "notes": [
+       {
+        "icon": "chat",
+        "title": "Message",
+        "sub": "a question",
+        "color": "#e0567a",
+        "ev": "n1"
+       }
+      ],
+      "wall1": "#ffd6e0",
+      "wall2": "#b83a5e",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "takes a message when it needs you",
+      "size": 44
+     },
+     "events": [
+      {
+       "at": "message",
+       "do": "n1"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 29,
+      "tint": "#e0567a"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

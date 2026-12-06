@@ -1,0 +1,1391 @@
+{
+ "episode": "ah-painter-compliment",
+ "accent": "#e2664a",
+ "handheld": 1.5,
+ "cast": {
+  "grace": {
+   "seed": 11,
+   "hair": "waves",
+   "skin": 3,
+   "hairCol": 2,
+   "top": "#3f6a8a",
+   "bottom": "#2a3150"
+  },
+  "painter": {
+   "seed": 31,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 4,
+   "top": "#f3ead6",
+   "bottom": "#e2dccf",
+   "apron": "#f6f0e6"
+  },
+  "neighbour": {
+   "seed": 52,
+   "hair": "buzz",
+   "skin": 5,
+   "top": "#5a9a8a",
+   "bottom": "#3d2e29"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "4:30",
+   "icon": "sun"
+  },
+  {
+   "at": "b2:beat",
+   "hide": true
+  },
+  {
+   "at": "b6:On",
+   "text": "Saturday",
+   "icon": "sun"
+  },
+  {
+   "at": "b7:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": 0.82,
+      "wall": [
+       "#1c3a36",
+       "#b9c8a8",
+       "#bfe0cc"
+      ],
+      "lamp": "off",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "painter",
+       "x": 300,
+       "y": 1350,
+       "pose": "working"
+      },
+      {
+       "who": "grace",
+       "x": 660,
+       "y": 1350,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       10,
+       -50,
+       1.05
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "Grace",
+        "to": [
+         110,
+         -130,
+         1.42
+        ],
+        "dur": 1.3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": 0.82,
+      "wall": [
+       "#1c3a36",
+       "#b9c8a8",
+       "#bfe0cc"
+      ],
+      "lamp": "off",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "painter",
+       "x": 400,
+       "y": 1350,
+       "pose": "stand"
+      },
+      {
+       "who": "grace",
+       "x": 660,
+       "y": 1350,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "best",
+         "pose": "point"
+        },
+        {
+         "at": "paid",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -150,
+       1.5
+      ],
+      "to": [
+       10,
+       -160,
+       1.6
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.6,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#bfe0cc"
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e2664a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e9b44c",
+        "facade": "#6a7a8a"
+       }
+      ],
+      "van": {
+       "word": "Painter",
+       "x": 620,
+       "toX": 2400,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f3ead6",
+       "stripe": "#e2664a",
+       "leave": true
+      }
+     },
+     "people": [
+      {
+       "who": "painter",
+       "x": 380,
+       "y": 1330,
+       "z": 1.02,
+       "scale": 0.86,
+       "pose": "walk",
+       "move": {
+        "at": "loads",
+        "to": [
+         640,
+         1345
+        ],
+        "dur": 1.0
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       60,
+       1.15
+      ],
+      "to": [
+       20,
+       70,
+       1.2
+      ]
+     }
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e2664a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e9b44c",
+        "facade": "#6a7a8a"
+       }
+      ],
+      "van": {
+       "word": "Painter",
+       "x": 620,
+       "toX": 2400,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f3ead6",
+       "stripe": "#e2664a",
+       "leave": true
+      }
+     },
+     "todKeys": [
+      {
+       "at": "And#2",
+       "tod": "night",
+       "dur": 1.8
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       70,
+       1.2
+      ],
+      "to": [
+       40,
+       60,
+       1.16
+      ],
+      "moves": [
+       {
+        "at": "And#2",
+        "to": [
+         0,
+         -120,
+         0.98
+        ],
+        "dur": 2.0,
+        "ease": "sine"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "drives",
+       "do": "van:leave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 61,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e2664a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e9b44c",
+        "facade": "#6a7a8a"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       -120,
+       0.98
+      ],
+      "to": [
+       0,
+       -60,
+       1.0
+      ],
+      "moves": [
+       {
+        "at": "Not",
+        "to": [
+         420,
+         40,
+         1.4
+        ],
+        "dur": 1.1
+       }
+      ]
+     }
+    },
+    {
+     "at": "comparing",
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#2a2440"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#2a2440",
+       "#c9a890",
+       "#f0dcc4"
+      ],
+      "sofa": "#3f6a8a",
+      "cushion": "#e9b44c",
+      "rug": "#4a3a5a",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "neighbour",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       -120,
+       1.45
+      ],
+      "to": [
+       165,
+       -130,
+       1.55
+      ]
+     },
+     "insert": {
+      "hand": "neighbour",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "search",
+      "query": "painters",
+      "results": [
+       {
+        "title": "Painter",
+        "color": "#8a93a6",
+        "icon": "pin",
+        "label": "Open"
+       },
+       {
+        "title": "Painter",
+        "color": "#9a8f86",
+        "icon": "pin",
+        "label": "Open"
+       },
+       {
+        "title": "Painter",
+        "color": "#7f8c94",
+        "icon": "pin",
+        "label": "Open"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "comparing",
+       "do": "type"
+      },
+      {
+       "at": "three",
+       "do": "results"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": -1,
+      "wiper": "wall",
+      "wiperColor": "#1c3a36"
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#1c3a36",
+       "#b9c8a8",
+       "#bfe0cc"
+      ],
+      "lamp": "on",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "grace",
+       "x": 430,
+       "y": 1350,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       -120,
+       1.45
+      ],
+      "to": [
+       160,
+       -128,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "grace",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "booking",
+      "title": "Painter",
+      "icon": "cal",
+      "accent": "#e2664a",
+      "day": "Friday",
+      "pick": "4:30",
+      "pickIndex": 3,
+      "taken": [
+       0,
+       5
+      ],
+      "picked": true,
+      "booked": true
+     }
+    },
+    {
+     "at": "So",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#1c3a36",
+       "#b9c8a8",
+       "#bfe0cc"
+      ],
+      "lamp": "on",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "grace",
+       "x": 430,
+       "y": 1350,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       160,
+       -128,
+       1.5
+      ],
+      "to": [
+       172,
+       -138,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "grace",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "email",
+      "from": "Painter",
+      "subject": "review request",
+      "badge": "review",
+      "icon": "mail",
+      "accent": "#e2664a"
+     },
+     "events": [
+      {
+       "at": "reaches",
+       "do": "arrive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#1c3a36",
+       "#b9c8a8",
+       "#bfe0cc"
+      ],
+      "lamp": "on",
+      "cabinet": "#f3ead6"
+     },
+     "people": [
+      {
+       "who": "grace",
+       "x": 430,
+       "y": 1350,
+       "pose": "typing"
+      }
+     ],
+     "cam": {
+      "from": [
+       172,
+       -138,
+       1.56
+      ],
+      "to": [
+       185,
+       -148,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": "grace",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "review",
+      "icon": "chat",
+      "accent": "#e2664a",
+      "msgs": [
+       {
+        "ev": "l0",
+        "who": "me",
+        "text": "The best work."
+       },
+       {
+        "ev": "l1",
+        "who": "me",
+        "text": "Dry on Friday."
+       },
+       {
+        "ev": "l2",
+        "who": "me",
+        "text": "A new kitchen."
+       },
+       {
+        "ev": "l3",
+        "who": "me",
+        "text": "Booked on his website."
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "writes",
+       "do": "l0"
+      },
+      {
+       "at": "four",
+       "do": "l1"
+      },
+      {
+       "at": "lines",
+       "do": "l2"
+      },
+      {
+       "at": "It",
+       "do": "l3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.55,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#f0dcc4"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "wall": [
+       "#2a2440",
+       "#c9a890",
+       "#f0dcc4"
+      ],
+      "sofa": "#3f6a8a",
+      "cushion": "#e9b44c",
+      "rug": "#4a3a5a",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "neighbour",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       -120,
+       1.45
+      ],
+      "to": [
+       160,
+       -128,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "neighbour",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "search",
+      "query": "painters",
+      "results": [
+       {
+        "title": "Painter",
+        "color": "#e2664a",
+        "icon": "pin",
+        "label": "best work"
+       },
+       {
+        "title": "Painter",
+        "color": "#9a8f86",
+        "icon": "pin",
+        "label": "Open"
+       },
+       {
+        "title": "Painter",
+        "color": "#7f8c94",
+        "icon": "pin",
+        "label": "Open"
+       }
+      ],
+      "pretyped": true,
+      "results0": true,
+      "tap": 0
+     },
+     "events": [
+      {
+       "at": "reads",
+       "do": "tap"
+      }
+     ]
+    },
+    {
+     "at": "and",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "wall": [
+       "#2a2440",
+       "#c9a890",
+       "#f0dcc4"
+      ],
+      "sofa": "#3f6a8a",
+      "cushion": "#e9b44c",
+      "rug": "#4a3a5a",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "neighbour",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       160,
+       -128,
+       1.5
+      ],
+      "to": [
+       170,
+       -136,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "neighbour",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "booking",
+      "title": "Painter",
+      "icon": "cal",
+      "accent": "#e2664a",
+      "day": "Saturday",
+      "pick": "4:30",
+      "pickIndex": 3,
+      "taken": [
+       1,
+       2,
+       5
+      ]
+     },
+     "events": [
+      {
+       "at": "and",
+       "do": "pick"
+      },
+      {
+       "at": "books",
+       "do": "tap"
+      },
+      {
+       "at": "books^end",
+       "do": "booked"
+      }
+     ],
+     "stamp": {
+      "at": "books^end",
+      "text": "Booked",
+      "x": 300,
+      "y": 560,
+      "color": "#23a26b"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "morning",
+      "horizon": 1420,
+      "sunX": 300,
+      "sunY": 520,
+      "seed": 17,
+      "tint": "#e2664a"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "compliment",
+       "nobody"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 23,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "p",
+        "x": 260,
+        "w": 560,
+        "sign": "Painter",
+        "trade": "painter",
+        "awning": "#e2664a",
+        "awning2": "#f6efe2",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#5a9a8a",
+        "facade": "#6a5a5a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.0
+      ],
+      "to": [
+       -40,
+       100,
+       1.16
+      ]
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 23,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "p",
+        "x": 260,
+        "w": 560,
+        "sign": "Painter",
+        "trade": "painter",
+        "awning": "#e2664a",
+        "awning2": "#f6efe2",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#5a9a8a",
+        "facade": "#6a5a5a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -40,
+       100,
+       1.16
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "p:lit"
+      }
+     ]
+    },
+    {
+     "at": "online",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 23,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "p",
+        "x": 260,
+        "w": 560,
+        "sign": "Painter",
+        "trade": "painter",
+        "awning": "#e2664a",
+        "awning2": "#f6efe2",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#5a9a8a",
+        "facade": "#6a5a5a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Painter",
+      "icon": "cal",
+      "accent": "#e2664a",
+      "day": "Saturday",
+      "pick": "4:30",
+      "pickIndex": 3,
+      "taken": [
+       1,
+       2,
+       5
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "online booking on your own website",
+      "size": 42
+     },
+     "events": [
+      {
+       "at": "booking",
+       "do": "pick"
+      },
+      {
+       "at": "own",
+       "do": "tap"
+      },
+      {
+       "at": "website",
+       "do": "booked"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "asked",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 23,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "p",
+        "x": 260,
+        "w": 560,
+        "sign": "Painter",
+        "trade": "painter",
+        "awning": "#e2664a",
+        "awning2": "#f6efe2",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#5a9a8a",
+        "facade": "#6a5a5a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "from": "Painter",
+      "subject": "review request",
+      "badge": "review",
+      "icon": "mail",
+      "accent": "#e2664a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "asked for a review after their appointment",
+      "size": 38
+     },
+     "events": [
+      {
+       "at": "asked",
+       "do": "arrive",
+       "after": 4
+      }
+     ],
+     "lead": 10
+    },
+    {
+     "at": "the",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       220,
+       860
+      ],
+      "moonX": 880,
+      "seed": 23,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "p",
+        "x": 260,
+        "w": 560,
+        "sign": "Painter",
+        "trade": "painter",
+        "awning": "#e2664a",
+        "awning2": "#f6efe2",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "c",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#5a9a8a",
+        "facade": "#6a5a5a",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "notes": [
+       {
+        "ev": "r0",
+        "icon": "mail",
+        "title": "review request",
+        "sub": "every time",
+        "color": "#e2664a"
+       },
+       {
+        "ev": "r1",
+        "icon": "mail",
+        "title": "review request",
+        "sub": "every time",
+        "color": "#e2664a"
+       },
+       {
+        "ev": "r2",
+        "icon": "mail",
+        "title": "review request",
+        "sub": "every time",
+        "color": "#e2664a"
+       }
+      ],
+      "wall1": "#ffd9c4",
+      "wall2": "#e2664a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "the same fair way, every time",
+      "size": 46
+     },
+     "events": [
+      {
+       "at": "same",
+       "do": "r0"
+      },
+      {
+       "at": "fair",
+       "do": "r1"
+      },
+      {
+       "at": "every#2",
+       "do": "r2"
+      }
+     ],
+     "lead": 4
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dusk",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 31,
+      "tint": "#e2664a"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

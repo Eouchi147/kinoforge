@@ -173,11 +173,11 @@ export function rewindFx(k, t, W, H, S0) {
 export function stamp(o, T, t) {
   if (T < 0) return;
   const k = spring(T, 2.4, 0.5), a = clamp(T / 0.12);
-  const size = o.size || 58, w = tw(o.text, size, 600, FONT.display) + 130;
+  const ic = o.icon !== false, size = o.size || 58, w = tw(o.text, size, 600, FONT.display) + (ic ? 130 : 84);
   c.save(); c.globalAlpha = a; c.translate(o.x || 480, o.y || 560); c.rotate((o.rot ?? -0.05) * (1 - k * 0.3)); c.scale(lerp(1.6, 1, k), lerp(1.6, 1, k));
   c.save(); c.globalAlpha = a * 0.25; fillRR(-w / 2 + 12, -size * 0.9 + 18, w, size * 1.8, size * 0.9, '#05070f'); c.restore();
   fillRR(-w / 2, -size * 0.9, w, size * 1.8, size * 0.9, o.color || '#23a26b');
-  icon('check', -w / 2 + 62, 0, size * 0.7, '#ffffff');
-  text(o.text, 30, size * 0.36, { size, weight: 600, fam: FONT.display, color: '#ffffff', align: 'center' });
+  if (ic) icon('check', -w / 2 + 62, 0, size * 0.7, '#ffffff');
+  text(o.text, ic ? 30 : 0, size * 0.36, { size, weight: 600, fam: FONT.display, color: '#ffffff', align: 'center' });
   c.restore();
 }
