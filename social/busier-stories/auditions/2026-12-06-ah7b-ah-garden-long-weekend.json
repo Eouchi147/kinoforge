@@ -1,0 +1,15 @@
+{
+ "story": "ah-garden-long-weekend",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f3"
+  },
+  {
+   "narrator": "f",
+   "label": "f4"
+  }
+ ]
+}

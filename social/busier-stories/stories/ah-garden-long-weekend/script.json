@@ -23,9 +23,9 @@
    }
   },
   {
-   "say": "Her nephew built it four years ago. Nobody has touched it since. // He is at a cottage, with no signal.",
+   "say": "Her nephew built it four years ago, in high school. // Nobody has touched it since.",
    "v": {
-    "show": "a lake and a dock far away, a phone face down on a towel"
+    "show": "a memory picture: a teenager at a laptop in a bedroom; then the same laptop closed under a layer of dust"
    }
   },
   {
@@ -35,7 +35,7 @@
    }
   },
   {
-   "say": "On Tuesday, he finds the cause: one old piece of software, never updated.",
+   "say": "On Tuesday, the nephew finds the cause: one old piece of software, never updated.",
    "v": {
     "show": "the nephew at a laptop, one dusty gear among clean ones"
    }
