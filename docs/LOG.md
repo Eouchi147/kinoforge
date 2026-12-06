@@ -2,6 +2,10 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 6 Dec 2026
+
+- `social/busier-library/`: Front Desk Pro plan ad updated to the launch price (first 10 clients), and the held receptionist ads (electrical, languages, after hours) added, feed and story; "never pretends to be a person" replaces "says it is an AI". Rendered in code, no cost.
+
 ## 3 Dec 2026
 - `social/busier-launch-v3/`: launch posts 2, 3, 6, 8 and the Facebook cover re-rendered for the final Busier offer (plans text from the live pricing page, no in-image AI or Example tags, owner's call); `social/busier-library/` adds the 3 plan ads. No cost.
 - `social/busier-library/`: 76 ad images (38 designs, feed 1080x1350 and story 1080x1920) for the Busier Facebook and Instagram post library, rendered in code from the owner-approved v3 ad template; served from here so the Meta composers can load them. No cost.
