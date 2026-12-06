@@ -1,0 +1,968 @@
+{
+ "duration": 49.512,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.27,
+   "end": 0.39,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "8:40",
+   "start": 0.62,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.26,
+   "end": 1.42,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.44,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "Thursday",
+   "start": 1.5,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "night.",
+   "start": 1.9,
+   "end": 2.53,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 2.55,
+   "end": 2.67,
+   "beat": 0
+  },
+  {
+   "w": "nail",
+   "start": 2.57,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "studio",
+   "start": 3.02,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 3.34,
+   "end": 3.46,
+   "beat": 0
+  },
+  {
+   "w": "Main",
+   "start": 3.42,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "Street",
+   "start": 3.74,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "closed",
+   "start": 4.06,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 4.38,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "six.",
+   "start": 4.54,
+   "end": 5.14,
+   "beat": 0
+  },
+  {
+   "w": "Dana",
+   "start": 5.16,
+   "end": 5.64,
+   "beat": 1
+  },
+  {
+   "w": "walks",
+   "start": 5.66,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "past,",
+   "start": 5.9,
+   "end": 6.45,
+   "beat": 1
+  },
+  {
+   "w": "sees",
+   "start": 6.47,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 6.78,
+   "end": 6.9,
+   "beat": 1
+  },
+  {
+   "w": "colours",
+   "start": 6.86,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.26,
+   "end": 7.38,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.34,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "window,",
+   "start": 7.5,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 8.06,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "stops.",
+   "start": 8.3,
+   "end": 9.0,
+   "beat": 1
+  },
+  {
+   "w": "She",
+   "start": 9.02,
+   "end": 9.22,
+   "beat": 2
+  },
+  {
+   "w": "would",
+   "start": 9.24,
+   "end": 9.38,
+   "beat": 2
+  },
+  {
+   "w": "book",
+   "start": 9.4,
+   "end": 9.7,
+   "beat": 2
+  },
+  {
+   "w": "right",
+   "start": 9.72,
+   "end": 10.22,
+   "beat": 2
+  },
+  {
+   "w": "now.",
+   "start": 10.24,
+   "end": 10.36,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 10.26,
+   "end": 10.38,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 10.36,
+   "end": 10.5,
+   "beat": 2
+  },
+  {
+   "w": "sign",
+   "start": 10.52,
+   "end": 10.82,
+   "beat": 2
+  },
+  {
+   "w": "says",
+   "start": 10.84,
+   "end": 11.14,
+   "beat": 2
+  },
+  {
+   "w": "closed,",
+   "start": 11.16,
+   "end": 11.71,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 11.73,
+   "end": 11.86,
+   "beat": 2
+  },
+  {
+   "w": "tomorrow",
+   "start": 11.88,
+   "end": 12.42,
+   "beat": 2
+  },
+  {
+   "w": "she",
+   "start": 12.44,
+   "end": 12.58,
+   "beat": 2
+  },
+  {
+   "w": "will",
+   "start": 12.6,
+   "end": 12.74,
+   "beat": 2
+  },
+  {
+   "w": "be",
+   "start": 12.76,
+   "end": 12.88,
+   "beat": 2
+  },
+  {
+   "w": "busy.",
+   "start": 12.84,
+   "end": 13.51,
+   "beat": 2
+  },
+  {
+   "w": "Most",
+   "start": 13.53,
+   "end": 13.78,
+   "beat": 3
+  },
+  {
+   "w": "shop",
+   "start": 13.8,
+   "end": 14.1,
+   "beat": 3
+  },
+  {
+   "w": "windows",
+   "start": 14.12,
+   "end": 14.5,
+   "beat": 3
+  },
+  {
+   "w": "stop",
+   "start": 14.52,
+   "end": 14.74,
+   "beat": 3
+  },
+  {
+   "w": "working",
+   "start": 14.76,
+   "end": 15.06,
+   "beat": 3
+  },
+  {
+   "w": "when",
+   "start": 15.08,
+   "end": 15.2,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 15.16,
+   "end": 15.3,
+   "beat": 3
+  },
+  {
+   "w": "lights",
+   "start": 15.32,
+   "end": 15.62,
+   "beat": 3
+  },
+  {
+   "w": "go",
+   "start": 15.64,
+   "end": 16.24,
+   "beat": 3
+  },
+  {
+   "w": "off.",
+   "start": 16.26,
+   "end": 16.38,
+   "beat": 3
+  },
+  {
+   "w": "This",
+   "start": 16.28,
+   "end": 16.431,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 16.451,
+   "end": 16.671,
+   "beat": 4
+  },
+  {
+   "w": "has",
+   "start": 16.691,
+   "end": 16.831,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 16.851,
+   "end": 16.971,
+   "beat": 4
+  },
+  {
+   "w": "small",
+   "start": 16.931,
+   "end": 17.231,
+   "beat": 4
+  },
+  {
+   "w": "card",
+   "start": 17.251,
+   "end": 17.551,
+   "beat": 4
+  },
+  {
+   "w": "by",
+   "start": 17.571,
+   "end": 17.711,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 17.731,
+   "end": 17.871,
+   "beat": 4
+  },
+  {
+   "w": "door,",
+   "start": 17.891,
+   "end": 18.23,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 18.25,
+   "end": 18.37,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 18.371,
+   "end": 18.511,
+   "beat": 4
+  },
+  {
+   "w": "code",
+   "start": 18.531,
+   "end": 18.831,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 18.851,
+   "end": 19.35,
+   "beat": 4
+  },
+  {
+   "w": "it.",
+   "start": 19.37,
+   "end": 19.49,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 19.39,
+   "end": 19.51,
+   "beat": 5
+  },
+  {
+   "w": "points",
+   "start": 19.491,
+   "end": 19.791,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 19.811,
+   "end": 19.951,
+   "beat": 5
+  },
+  {
+   "w": "phone",
+   "start": 19.971,
+   "end": 20.191,
+   "beat": 5
+  },
+  {
+   "w": "at",
+   "start": 20.211,
+   "end": 20.91,
+   "beat": 5
+  },
+  {
+   "w": "it.",
+   "start": 20.93,
+   "end": 21.05,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 20.95,
+   "end": 21.07,
+   "beat": 5
+  },
+  {
+   "w": "booking",
+   "start": 21.011,
+   "end": 21.391,
+   "beat": 5
+  },
+  {
+   "w": "page",
+   "start": 21.411,
+   "end": 21.711,
+   "beat": 5
+  },
+  {
+   "w": "opens,",
+   "start": 21.731,
+   "end": 22.27,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 22.29,
+   "end": 22.431,
+   "beat": 5
+  },
+  {
+   "w": "Saturday's",
+   "start": 22.451,
+   "end": 23.071,
+   "beat": 5
+  },
+  {
+   "w": "real",
+   "start": 23.091,
+   "end": 23.391,
+   "beat": 5
+  },
+  {
+   "w": "open",
+   "start": 23.411,
+   "end": 23.711,
+   "beat": 5
+  },
+  {
+   "w": "times.",
+   "start": 23.731,
+   "end": 24.63,
+   "beat": 5
+  },
+  {
+   "w": "She",
+   "start": 24.65,
+   "end": 24.77,
+   "beat": 6
+  },
+  {
+   "w": "picks",
+   "start": 24.771,
+   "end": 24.991,
+   "beat": 6
+  },
+  {
+   "w": "two",
+   "start": 25.011,
+   "end": 25.28,
+   "beat": 6
+  },
+  {
+   "w": "o'clock,",
+   "start": 25.3,
+   "end": 25.83,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 25.85,
+   "end": 26.148,
+   "beat": 6
+  },
+  {
+   "w": "walks",
+   "start": 26.168,
+   "end": 26.468,
+   "beat": 6
+  },
+  {
+   "w": "on.",
+   "start": 26.488,
+   "end": 26.98,
+   "beat": 6
+  },
+  {
+   "w": "Inside,",
+   "start": 27.0,
+   "end": 27.908,
+   "beat": 6
+  },
+  {
+   "w": "nobody",
+   "start": 27.928,
+   "end": 28.388,
+   "beat": 6
+  },
+  {
+   "w": "had",
+   "start": 28.408,
+   "end": 28.55,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 28.57,
+   "end": 28.69,
+   "beat": 6
+  },
+  {
+   "w": "be",
+   "start": 28.648,
+   "end": 28.788,
+   "beat": 6
+  },
+  {
+   "w": "there.",
+   "start": 28.808,
+   "end": 29.3,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 29.32,
+   "end": 29.44,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 29.448,
+   "end": 30.15,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 30.17,
+   "end": 30.308,
+   "beat": 7
+  },
+  {
+   "w": "closed",
+   "start": 30.328,
+   "end": 30.788,
+   "beat": 7
+  },
+  {
+   "w": "sign",
+   "start": 30.808,
+   "end": 31.268,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 31.288,
+   "end": 31.508,
+   "beat": 7
+  },
+  {
+   "w": "still",
+   "start": 31.528,
+   "end": 31.748,
+   "beat": 7
+  },
+  {
+   "w": "tell",
+   "start": 31.768,
+   "end": 31.908,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 31.928,
+   "end": 32.148,
+   "beat": 7
+  },
+  {
+   "w": "how",
+   "start": 32.168,
+   "end": 32.308,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 32.328,
+   "end": 33.03,
+   "beat": 7
+  },
+  {
+   "w": "book.",
+   "start": 33.05,
+   "end": 33.17,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 33.07,
+   "end": 33.19,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 33.208,
+   "end": 33.348,
+   "beat": 8
+  },
+  {
+   "w": "people",
+   "start": 33.368,
+   "end": 33.588,
+   "beat": 8
+  },
+  {
+   "w": "walk",
+   "start": 33.608,
+   "end": 33.908,
+   "beat": 8
+  },
+  {
+   "w": "past",
+   "start": 33.928,
+   "end": 34.148,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 34.168,
+   "end": 34.308,
+   "beat": 8
+  },
+  {
+   "w": "door",
+   "start": 34.328,
+   "end": 34.65,
+   "beat": 8
+  },
+  {
+   "w": "after",
+   "start": 34.67,
+   "end": 34.868,
+   "beat": 8
+  },
+  {
+   "w": "hours?",
+   "start": 34.888,
+   "end": 35.76,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 35.78,
+   "end": 35.9,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 35.873,
+   "end": 35.993,
+   "beat": 8
+  },
+  {
+   "w": "nail",
+   "start": 35.953,
+   "end": 36.333,
+   "beat": 8
+  },
+  {
+   "w": "studio,",
+   "start": 36.353,
+   "end": 36.89,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 36.91,
+   "end": 37.533,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 37.553,
+   "end": 37.773,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 37.793,
+   "end": 38.013,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 38.033,
+   "end": 38.6,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 38.62,
+   "end": 39.053,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 39.073,
+   "end": 39.453,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 39.473,
+   "end": 39.613,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 39.633,
+   "end": 39.773,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 39.793,
+   "end": 40.093,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 40.113,
+   "end": 40.413,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 40.433,
+   "end": 41.01,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 41.03,
+   "end": 41.15,
+   "beat": 8
+  },
+  {
+   "w": "print-ready",
+   "start": 41.153,
+   "end": 42.013,
+   "beat": 8
+  },
+  {
+   "w": "QR",
+   "start": 42.033,
+   "end": 42.253,
+   "beat": 8
+  },
+  {
+   "w": "codes",
+   "start": 42.273,
+   "end": 42.58,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 42.6,
+   "end": 42.733,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 42.753,
+   "end": 42.893,
+   "beat": 8
+  },
+  {
+   "w": "bookings,",
+   "start": 42.913,
+   "end": 43.48,
+   "beat": 8
+  },
+  {
+   "w": "so",
+   "start": 43.5,
+   "end": 43.62,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.633,
+   "end": 43.773,
+   "beat": 8
+  },
+  {
+   "w": "window",
+   "start": 43.793,
+   "end": 44.093,
+   "beat": 8
+  },
+  {
+   "w": "keeps",
+   "start": 44.113,
+   "end": 44.333,
+   "beat": 8
+  },
+  {
+   "w": "working",
+   "start": 44.353,
+   "end": 44.61,
+   "beat": 8
+  },
+  {
+   "w": "at",
+   "start": 44.63,
+   "end": 44.75,
+   "beat": 8
+  },
+  {
+   "w": "night.",
+   "start": 44.673,
+   "end": 45.11,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 45.13,
+   "end": 46.33,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a main street at night, a nail studio dark with a Closed sign, clock 8:40, tag Example"
+   },
+   "end": 5.16
+  },
+  {
+   "i": 1,
+   "start": 5.16,
+   "word0": 16,
+   "v": {
+    "show": "Dana walking by, the window with rows of polish bottles lit by a street lamp, she stops"
+   },
+   "end": 9.02
+  },
+  {
+   "i": 2,
+   "start": 9.02,
+   "word0": 27,
+   "v": {
+    "show": "close on the Closed sign; Dana looks at her watch"
+   },
+   "end": 13.53
+  },
+  {
+   "i": 3,
+   "start": 13.53,
+   "word0": 43,
+   "v": {
+    "show": "the row of dark shop fronts along the street"
+   },
+   "end": 16.28
+  },
+  {
+   "i": 4,
+   "start": 16.28,
+   "word0": 53,
+   "v": {
+    "show": "close on the door: a small printed card with a square code"
+   },
+   "end": 19.39
+  },
+  {
+   "i": 5,
+   "start": 19.39,
+   "word0": 67,
+   "v": {
+    "show": "her phone over the card; then the booking page, Saturday, open times"
+   },
+   "end": 24.65
+  },
+  {
+   "i": 6,
+   "start": 24.65,
+   "word0": 82,
+   "v": {
+    "show": "the time picked, stamp Booked; Dana walks away, the dark studio behind her"
+   },
+   "end": 29.32
+  },
+  {
+   "i": 7,
+   "start": 29.32,
+   "word0": 95,
+   "v": {
+    "show": "night sky over the street, the lesson card"
+   },
+   "end": 33.07
+  },
+  {
+   "i": 8,
+   "start": 33.07,
+   "word0": 107,
+   "v": {
+    "show": "feature visuals: online booking with real open times, the printed code card in the window; then the Busier lockup"
+   },
+   "end": 46.712
+  }
+ ],
+ "hook": "The shop closed at six. At 8:40 that night, it took a booking anyway.",
+ "series": "After hours",
+ "title": "The closed sign",
+ "end": {}
+}

@@ -1,0 +1,998 @@
+{
+ "duration": 53.403,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.53,
+   "beat": 0
+  },
+  {
+   "w": "Thursday",
+   "start": 0.55,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "night.",
+   "start": 1.02,
+   "end": 1.57,
+   "beat": 0
+  },
+  {
+   "w": "Hank",
+   "start": 1.59,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "has",
+   "start": 1.9,
+   "end": 2.02,
+   "beat": 0
+  },
+  {
+   "w": "fixed",
+   "start": 2.01,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "washing",
+   "start": 2.3,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "machines",
+   "start": 2.62,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 3.18,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "thirty",
+   "start": 3.5,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "years,",
+   "start": 3.82,
+   "end": 4.27,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 4.29,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "does",
+   "start": 4.46,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "not",
+   "start": 4.7,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "trust",
+   "start": 4.94,
+   "end": 5.24,
+   "beat": 0
+  },
+  {
+   "w": "robots.",
+   "start": 5.26,
+   "end": 6.11,
+   "beat": 0
+  },
+  {
+   "w": "His",
+   "start": 6.13,
+   "end": 6.25,
+   "beat": 1
+  },
+  {
+   "w": "daughter",
+   "start": 6.22,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "wants",
+   "start": 6.54,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "an",
+   "start": 6.78,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "AI",
+   "start": 6.94,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "receptionist",
+   "start": 7.34,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 7.9,
+   "end": 8.02,
+   "beat": 1
+  },
+  {
+   "w": "answer",
+   "start": 7.98,
+   "end": 8.2,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 8.22,
+   "end": 8.34,
+   "beat": 1
+  },
+  {
+   "w": "shop's",
+   "start": 8.3,
+   "end": 8.68,
+   "beat": 1
+  },
+  {
+   "w": "phone.",
+   "start": 8.7,
+   "end": 9.31,
+   "beat": 1
+  },
+  {
+   "w": "Hank",
+   "start": 9.33,
+   "end": 9.603,
+   "beat": 1
+  },
+  {
+   "w": "wants",
+   "start": 9.623,
+   "end": 9.922,
+   "beat": 1
+  },
+  {
+   "w": "proof.",
+   "start": 9.942,
+   "end": 10.56,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 10.58,
+   "end": 10.722,
+   "beat": 2
+  },
+  {
+   "w": "before",
+   "start": 10.742,
+   "end": 10.962,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 10.982,
+   "end": 11.122,
+   "beat": 2
+  },
+  {
+   "w": "goes",
+   "start": 11.142,
+   "end": 11.362,
+   "beat": 2
+  },
+  {
+   "w": "live,",
+   "start": 11.382,
+   "end": 11.88,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 11.9,
+   "end": 12.02,
+   "beat": 2
+  },
+  {
+   "w": "calls",
+   "start": 12.023,
+   "end": 12.242,
+   "beat": 2
+  },
+  {
+   "w": "his",
+   "start": 12.262,
+   "end": 12.482,
+   "beat": 2
+  },
+  {
+   "w": "own",
+   "start": 12.502,
+   "end": 12.722,
+   "beat": 2
+  },
+  {
+   "w": "number.",
+   "start": 12.742,
+   "end": 13.39,
+   "beat": 2
+  },
+  {
+   "w": "Ten",
+   "start": 13.41,
+   "end": 13.762,
+   "beat": 2
+  },
+  {
+   "w": "times.",
+   "start": 13.782,
+   "end": 14.47,
+   "beat": 2
+  },
+  {
+   "w": "Call",
+   "start": 14.49,
+   "end": 14.802,
+   "beat": 3
+  },
+  {
+   "w": "one:",
+   "start": 14.822,
+   "end": 15.36,
+   "beat": 3
+  },
+  {
+   "w": "he",
+   "start": 15.38,
+   "end": 15.523,
+   "beat": 3
+  },
+  {
+   "w": "asks",
+   "start": 15.543,
+   "end": 15.842,
+   "beat": 3
+  },
+  {
+   "w": "if",
+   "start": 15.862,
+   "end": 16.003,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 16.023,
+   "end": 16.143,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 16.102,
+   "end": 16.242,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.262,
+   "end": 16.382,
+   "beat": 3
+  },
+  {
+   "w": "real",
+   "start": 16.342,
+   "end": 16.562,
+   "beat": 3
+  },
+  {
+   "w": "person.",
+   "start": 16.582,
+   "end": 17.06,
+   "beat": 3
+  },
+  {
+   "w": "It",
+   "start": 17.08,
+   "end": 17.202,
+   "beat": 3
+  },
+  {
+   "w": "says",
+   "start": 17.222,
+   "end": 17.442,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 17.462,
+   "end": 17.602,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 17.622,
+   "end": 17.742,
+   "beat": 3
+  },
+  {
+   "w": "an",
+   "start": 17.702,
+   "end": 17.843,
+   "beat": 3
+  },
+  {
+   "w": "AI.",
+   "start": 17.863,
+   "end": 18.63,
+   "beat": 3
+  },
+  {
+   "w": "Call",
+   "start": 18.65,
+   "end": 19.201,
+   "beat": 4
+  },
+  {
+   "w": "four:",
+   "start": 19.221,
+   "end": 19.62,
+   "beat": 4
+  },
+  {
+   "w": "he",
+   "start": 19.64,
+   "end": 19.76,
+   "beat": 4
+  },
+  {
+   "w": "invents",
+   "start": 19.701,
+   "end": 20.081,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 20.101,
+   "end": 20.221,
+   "beat": 4
+  },
+  {
+   "w": "smoking",
+   "start": 20.181,
+   "end": 20.561,
+   "beat": 4
+  },
+  {
+   "w": "dryer.",
+   "start": 20.581,
+   "end": 21.1,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 21.12,
+   "end": 21.281,
+   "beat": 4
+  },
+  {
+   "w": "puts",
+   "start": 21.301,
+   "end": 21.521,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 21.541,
+   "end": 21.661,
+   "beat": 4
+  },
+  {
+   "w": "call",
+   "start": 21.621,
+   "end": 21.841,
+   "beat": 4
+  },
+  {
+   "w": "through",
+   "start": 21.861,
+   "end": 22.001,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 22.021,
+   "end": 22.161,
+   "beat": 4
+  },
+  {
+   "w": "his",
+   "start": 22.181,
+   "end": 22.321,
+   "beat": 4
+  },
+  {
+   "w": "phone.",
+   "start": 22.341,
+   "end": 22.79,
+   "beat": 4
+  },
+  {
+   "w": "Call",
+   "start": 22.81,
+   "end": 23.281,
+   "beat": 5
+  },
+  {
+   "w": "seven:",
+   "start": 23.301,
+   "end": 23.71,
+   "beat": 5
+  },
+  {
+   "w": "he",
+   "start": 23.73,
+   "end": 23.85,
+   "beat": 5
+  },
+  {
+   "w": "asks",
+   "start": 23.861,
+   "end": 24.18,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 24.2,
+   "end": 24.321,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 24.341,
+   "end": 24.481,
+   "beat": 5
+  },
+  {
+   "w": "price",
+   "start": 24.501,
+   "end": 24.801,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 24.821,
+   "end": 24.961,
+   "beat": 5
+  },
+  {
+   "w": "was",
+   "start": 24.981,
+   "end": 25.121,
+   "beat": 5
+  },
+  {
+   "w": "never",
+   "start": 25.141,
+   "end": 25.281,
+   "beat": 5
+  },
+  {
+   "w": "given.",
+   "start": 25.301,
+   "end": 25.82,
+   "beat": 5
+  },
+  {
+   "w": "It",
+   "start": 25.84,
+   "end": 26.001,
+   "beat": 5
+  },
+  {
+   "w": "does",
+   "start": 26.021,
+   "end": 26.241,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 26.261,
+   "end": 26.401,
+   "beat": 5
+  },
+  {
+   "w": "guess.",
+   "start": 26.421,
+   "end": 27.21,
+   "beat": 5
+  },
+  {
+   "w": "It",
+   "start": 27.23,
+   "end": 27.422,
+   "beat": 5
+  },
+  {
+   "w": "takes",
+   "start": 27.442,
+   "end": 27.582,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 27.602,
+   "end": 27.742,
+   "beat": 5
+  },
+  {
+   "w": "message.",
+   "start": 27.762,
+   "end": 28.62,
+   "beat": 5
+  },
+  {
+   "w": "Call",
+   "start": 28.64,
+   "end": 29.022,
+   "beat": 6
+  },
+  {
+   "w": "ten:",
+   "start": 29.042,
+   "end": 29.5,
+   "beat": 6
+  },
+  {
+   "w": "he",
+   "start": 29.52,
+   "end": 29.64,
+   "beat": 6
+  },
+  {
+   "w": "books",
+   "start": 29.602,
+   "end": 29.902,
+   "beat": 6
+  },
+  {
+   "w": "himself",
+   "start": 29.922,
+   "end": 30.142,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.162,
+   "end": 30.31,
+   "beat": 6
+  },
+  {
+   "w": "repair,",
+   "start": 30.33,
+   "end": 30.94,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 30.96,
+   "end": 31.08,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 31.042,
+   "end": 31.162,
+   "beat": 6
+  },
+  {
+   "w": "summary",
+   "start": 31.122,
+   "end": 31.582,
+   "beat": 6
+  },
+  {
+   "w": "arrives.",
+   "start": 31.602,
+   "end": 32.35,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 32.37,
+   "end": 32.49,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 32.482,
+   "end": 33.24,
+   "beat": 7
+  },
+  {
+   "w": "trust",
+   "start": 33.26,
+   "end": 33.662,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 33.682,
+   "end": 33.902,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 33.922,
+   "end": 34.062,
+   "beat": 7
+  },
+  {
+   "w": "promised.",
+   "start": 34.082,
+   "end": 34.82,
+   "beat": 7
+  },
+  {
+   "w": "It",
+   "start": 34.84,
+   "end": 35.05,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 35.07,
+   "end": 35.19,
+   "beat": 7
+  },
+  {
+   "w": "tested.",
+   "start": 35.193,
+   "end": 35.99,
+   "beat": 7
+  },
+  {
+   "w": "Would",
+   "start": 36.01,
+   "end": 36.133,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 36.153,
+   "end": 36.31,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 36.33,
+   "end": 36.613,
+   "beat": 8
+  },
+  {
+   "w": "pass",
+   "start": 36.633,
+   "end": 37.013,
+   "beat": 8
+  },
+  {
+   "w": "ten",
+   "start": 37.033,
+   "end": 37.173,
+   "beat": 8
+  },
+  {
+   "w": "test",
+   "start": 37.193,
+   "end": 37.493,
+   "beat": 8
+  },
+  {
+   "w": "calls",
+   "start": 37.513,
+   "end": 37.813,
+   "beat": 8
+  },
+  {
+   "w": "tonight?",
+   "start": 37.833,
+   "end": 38.56,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 38.58,
+   "end": 38.7,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 38.633,
+   "end": 38.773,
+   "beat": 8
+  },
+  {
+   "w": "repair",
+   "start": 38.793,
+   "end": 39.173,
+   "beat": 8
+  },
+  {
+   "w": "shop,",
+   "start": 39.193,
+   "end": 39.71,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 39.73,
+   "end": 40.373,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 40.393,
+   "end": 40.533,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 40.553,
+   "end": 40.933,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 40.953,
+   "end": 41.76,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 41.78,
+   "end": 42.013,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 42.033,
+   "end": 42.333,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 42.353,
+   "end": 42.98,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 43.0,
+   "end": 43.133,
+   "beat": 8
+  },
+  {
+   "w": "says",
+   "start": 43.153,
+   "end": 43.453,
+   "beat": 8
+  },
+  {
+   "w": "it",
+   "start": 43.473,
+   "end": 43.613,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 43.633,
+   "end": 43.753,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 43.713,
+   "end": 43.853,
+   "beat": 8
+  },
+  {
+   "w": "AI,",
+   "start": 43.873,
+   "end": 44.49,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 44.51,
+   "end": 44.893,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 44.913,
+   "end": 45.053,
+   "beat": 8
+  },
+  {
+   "w": "information",
+   "start": 45.073,
+   "end": 45.453,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 45.473,
+   "end": 45.693,
+   "beat": 8
+  },
+  {
+   "w": "approved,",
+   "start": 45.713,
+   "end": 46.32,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.34,
+   "end": 46.493,
+   "beat": 8
+  },
+  {
+   "w": "gets",
+   "start": 46.513,
+   "end": 46.893,
+   "beat": 8
+  },
+  {
+   "w": "ten",
+   "start": 46.913,
+   "end": 47.133,
+   "beat": 8
+  },
+  {
+   "w": "test",
+   "start": 47.153,
+   "end": 47.453,
+   "beat": 8
+  },
+  {
+   "w": "calls",
+   "start": 47.473,
+   "end": 47.773,
+   "beat": 8
+  },
+  {
+   "w": "before",
+   "start": 47.793,
+   "end": 48.093,
+   "beat": 8
+  },
+  {
+   "w": "go-live.",
+   "start": 48.113,
+   "end": 48.43,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.45,
+   "end": 49.65,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a repair shop at night, washing machines in a row, Hank with his arms crossed, tag Example"
+   },
+   "end": 6.13
+  },
+  {
+   "i": 1,
+   "start": 6.13,
+   "word0": 17,
+   "v": {
+    "show": "his daughter at the counter holding up the shop phone; Hank frowns"
+   },
+   "end": 10.58
+  },
+  {
+   "i": 2,
+   "start": 10.58,
+   "word0": 31,
+   "v": {
+    "show": "Hank sits on an upturned bucket with his own phone; a tally of ten begins"
+   },
+   "end": 14.49
+  },
+  {
+   "i": 3,
+   "start": 14.49,
+   "word0": 43,
+   "v": {
+    "show": "his phone: the call, the answer; tally one"
+   },
+   "end": 18.65
+  },
+  {
+   "i": 4,
+   "start": 18.65,
+   "word0": 59,
+   "v": {
+    "show": "tally four; the shop phone on the counter rings while he is still on the line"
+   },
+   "end": 22.81
+  },
+  {
+   "i": 5,
+   "start": 22.81,
+   "word0": 74,
+   "v": {
+    "show": "tally seven; a message note arrives"
+   },
+   "end": 28.64
+  },
+  {
+   "i": 6,
+   "start": 28.64,
+   "word0": 93,
+   "v": {
+    "show": "tally ten; a booking and a summary on the shop phone; Hank almost smiles"
+   },
+   "end": 32.37
+  },
+  {
+   "i": 7,
+   "start": 32.37,
+   "word0": 104,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 36.01
+  },
+  {
+   "i": 8,
+   "start": 36.01,
+   "word0": 113,
+   "v": {
+    "show": "feature visuals: the AI receptionist answering, information you approved, the ten test calls; then the Busier lockup"
+   },
+   "end": 50.603
+  }
+ ],
+ "hook": "He did not trust a machine with his phone. So he called it ten times.",
+ "series": "After hours",
+ "title": "Ten test calls",
+ "end": {}
+}

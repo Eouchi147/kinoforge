@@ -256,7 +256,11 @@ function kitchen(P, wall, floorY) {
     fillRR(830, 1600, 280, 30, 12, shade(tcol, -0.2));
     // a mug and a fruit bowl on the table, catching the lamp
     fillRR(80, 1630, 70, 66, 16, '#efe7d8'); c.strokeStyle = '#efe7d8'; c.lineWidth = 10; c.beginPath(); c.arc(156, 1662, 18, -1.3, 1.3); c.stroke();
-    ellipse(380, 1690, 120, 26, shade(tcol, -0.3)); circle(330, 1660, 34, '#e2ad4b'); circle(392, 1652, 36, '#d9624a'); circle(450, 1664, 30, '#7bbf6a');
+    if (s.papers) {
+      // `papers: true`: invoices and receipts spread on the table, a pen
+      [[250, 1668, -0.12], [400, 1660, 0.08], [540, 1672, -0.04]].forEach(([px, py, a], i) => { c.save(); c.translate(px, py); c.rotate(a); c.transform(1, 0, -0.3, 0.42, 0, 0); fillRR(-80, -110, 160, 210, 6, i === 1 ? '#fbf6ec' : '#efe7d8'); bars(-60, -84, [90, 110, 70, 100], 10, 22, '#c9bfae'); fillRR(-60, 50, 60, 14, 5, '#3a3f4a'); c.restore(); });
+      line(600, 1650, 668, 1676, '#22314f', 8);
+    } else { ellipse(380, 1690, 120, 26, shade(tcol, -0.3)); circle(330, 1660, 34, '#e2ad4b'); circle(392, 1652, 36, '#d9624a'); circle(450, 1664, 30, '#7bbf6a'); }
   });
   // water: spray from the trap joint, puddle spreading on the floor
   const leak = s.leak; // 'spray' (from event spray or steady), 'drip', 'off'
@@ -432,7 +436,7 @@ function living(P, wall, floorY) {
 }
 
 // ------------------------------------------------------------------ street: a row of shops, lamp posts, a van
-const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage', 'painter', 'detailer', 'windows', 'mover', 'photo', 'driving'];
+const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage', 'painter', 'detailer', 'windows', 'mover', 'photo', 'driving', 'tailor', 'nails'];
 export function street(P) {
   const s = P.set, tod = P.tod, t = P.t, S = P.S;
   const shops = s.shops || [];
@@ -473,6 +477,14 @@ export function street(P) {
       if (night > 0) { ellipse(lx + 90, 548, 30, 8, rgba('#ffe0a0', night)); beam(lx + 90, 550, 50, 700, 820, '#ffd590', 0.2 * night); glow(lx + 90, 560, 300, '#ffd590', 0.4 * night); glow(lx + 90, 1300, 380, '#ffc978', 0.22 * night); }
     });
   }
+  // a bus stop: `stop: {x, color}` a glass shelter with a bench and a round sign on a pole
+  if (s.stop) P.layer(1.01, () => {
+    const x = s.stop.x, dk = tc('#141a2c', '#4a4250', '#5b6472', tod), ac = s.stop.color || '#3d5a98';
+    fillRR(x - 170, 944, 300, 300, 6, rgba('#cfe6f2', 0.16)); c.strokeStyle = rgba('#ffffff', 0.25); c.lineWidth = 3; rr(x - 170, 944, 300, 300, 6); c.stroke();
+    line(x - 170, 930, x - 170, 1336, dk, 14); line(x + 130, 930, x + 130, 1336, dk, 14); fillRR(x - 200, 906, 370, 30, 10, dk);
+    fillRR(x - 130, 1226, 220, 20, 6, tc('#3a3040', '#8a6a52', '#b98a5e', tod)); line(x - 110, 1246, x - 110, 1336, dk, 10); line(x + 70, 1246, x + 70, 1336, dk, 10);
+    line(x + 230, 760, x + 230, 1340, dk, 12); circle(x + 230, 740, 52, ac); fillRR(x + 202, 716, 56, 40, 10, '#ffffff'); fillRR(x + 208, 722, 44, 16, 4, ac); circle(x + 214, 760, 7, '#ffffff'); circle(x + 246, 760, 7, '#ffffff');
+  });
   if (s.van) van(P, s.van);
   if (s.car) car(P, s.car);
   boxes(P);
@@ -503,7 +515,7 @@ export function car(P, o) {
     c.fillStyle = o.stripe || '#3f8a96'; c.fillRect(-300, -124, 606, 22);
     c.fillStyle = rgba('#000', 0.12); c.fillRect(-300, -60, 606, 20); line(-10, -180, -10, -60, rgba('#000', 0.16), 4);
     for (const wx of [-184, 192]) { circle(wx, -32, 56, '#1b1b22'); circle(wx, -32, 23, '#9aa4ae'); }
-    fillRR(-56, -348, 112, 50, 10, o.sign || '#f2d36b'); fillRR(-30, -300, 60, 10, 3, '#2b2f3c');
+    if (o.sign !== false) { fillRR(-56, -348, 112, 50, 10, o.sign || '#f2d36b'); fillRR(-30, -300, 60, 10, 3, '#2b2f3c'); }
     fillRR(288, -130, 20, 30, 6, '#fff3cf'); fillRR(-304, -130, 12, 30, 5, '#d9483b');
     const night = 1 - clamp(tod * 1.8); if (night > 0) glow(306, -112, 160, '#fff3cf', 0.4 * night);
     c.restore();
@@ -613,6 +625,14 @@ export function shopfront(P, o) {
       fillRR(-sw2 / 2, 40, sw2, 56, 10, o.doorSign === 'Open' ? '#f3ead6' : '#d9483b');
       text(o.doorSign, 0, 79, { size: 30, weight: 700, color: o.doorSign === 'Open' ? '#22314f' : '#fff4ec', align: 'center' });
       c.restore();
+    }
+    if (o.card) {
+      // a small printed card on the door with a square code (`card: true`; event `<id>:card` makes it glow)
+      const cx = dx + dw / 2, cy = dy + 262, gT = S.since(o.id + ':card'), g = gT >= 0 ? 0.5 + 0.5 * Math.sin(gT * 5) : 0;
+      if (gT >= 0) glow(cx, cy, 150, '#ffffff', 0.25 + 0.2 * g);
+      c.save(); c.translate(cx, cy); c.rotate(-0.03); c.scale(0.8, 0.8); fillRR(-44, -56, 88, 112, 8, mix('#fbf6ec', '#3a4060', gT >= 0 ? 0 : 0.45 * (1 - tod)));
+      for (let i = 0; i < 6; i++) for (let j = 0; j < 6; j++) { const cor = (i < 2 && j < 2) || (i < 2 && j > 3) || (i > 3 && j < 2); if (cor || (i * 5 + j * 3 + i * j) % 3 === 0) fillRR(-33 + j * 11, -46 + i * 11, 10, 10, 2, '#16192a'); }
+      fillRR(-28, 30, 56, 8, 4, '#c9bfae'); c.restore();
     }
     if (o.pole) {
       // a turning barber pole by the door
@@ -756,6 +776,21 @@ function tradeProps(trade, x, y, w, h, lit, tod, t) {
     for (let i = 0; i < 3; i++) { const cx = x + 50 + i * 64, cy = y + h - 22; poly([cx - 26, cy, cx - 8, cy - 92, cx + 8, cy - 92, cx + 26, cy], col('#f08a3c')); c.fillStyle = col('#fbf6ec'); c.fillRect(cx - 17, cy - 56, 34, 14); fillRR(cx - 34, cy - 6, 68, 12, 4, col('#f08a3c')); }
     const sx = x + w * 0.76, sy = y + 130; c.strokeStyle = col('#2b2f3c'); c.lineWidth = 16; c.beginPath(); c.arc(sx, sy, 62, 0, TAU); c.stroke();
     circle(sx, sy, 18, col('#2b2f3c')); for (const a of [-2.6, -0.54, 1.57]) line(sx, sy, sx + Math.cos(a) * 58, sy + Math.sin(a) * 58, col('#2b2f3c'), 11);
+  } else if (trade === 'tailor') {
+    // a tailor: a dress form in a jacket, a rail of thread spools, a tape measure
+    c.fillStyle = col('#ece4d6'); c.fillRect(x, y, w, h);
+    const fx = x + w * 0.3, fy = y + h - 20;
+    line(fx, fy, fx, fy - 110, col('#7a5a44'), 8); line(fx - 40, fy, fx + 40, fy, col('#7a5a44'), 8);
+    poly([fx - 52, fy - 110, fx - 62, fy - 230, fx - 30, fy - 262, fx + 30, fy - 262, fx + 62, fy - 230, fx + 52, fy - 110], col('#3d5a98'));
+    poly([fx - 30, fy - 262, fx, fy - 190, fx + 30, fy - 262], col('#f6f0e6')); line(fx, fy - 190, fx, fy - 112, col('#2a3f70'), 4); circle(fx, fy - 276, 12, col('#d9cbb4'));
+    for (let i = 0; i < 8; i++) { const sx = x + w * 0.56 + (i % 4) * 44, sy = y + 70 + Math.floor(i / 4) * 76; fillRR(sx, sy, 30, 44, 4, col(['#d9624a', '#e2ad4b', '#3f8a96', '#7262d4', '#5a9a8a', '#c8507a', '#3d5a98', '#f6f0e6'][i])); fillRR(sx - 4, sy - 6, 38, 8, 3, col('#b9a98c')); fillRR(sx - 4, sy + 42, 38, 8, 3, col('#b9a98c')); }
+    c.strokeStyle = col('#e2ad4b'); c.lineWidth = 9; c.beginPath(); c.moveTo(x + w * 0.56, y + h - 40); c.bezierCurveTo(x + w * 0.66, y + h - 110, x + w * 0.76, y + h + 10, x + w * 0.9, y + h - 60); c.stroke();
+  } else if (trade === 'nails') {
+    // a nail studio: shelves of polish bottles and a small lamp on a table
+    c.fillStyle = col('#f3e6ea'); c.fillRect(x, y, w, h);
+    const pc = ['#d9508f', '#e0483d', '#f2b134', '#7262d4', '#3f8a96', '#f08a3c', '#b23a5a', '#5a9a8a', '#f6c1d0', '#2b2f3c'];
+    for (let r2 = 0; r2 < 2; r2++) { const sy = y + 110 + r2 * 96; fillRR(x + 24, sy, w - 48, 10, 4, col('#d9c2c8')); for (let i = 0; i < 9; i++) { const bx = x + 40 + i * ((w - 80) / 9) + 6; fillRR(bx, sy - 44, 24, 44, 7, col(pc[(i + r2 * 3) % 10])); fillRR(bx + 6, sy - 66, 12, 24, 3, col('#2b2f3c')); } }
+    fillRR(x + w * 0.2, y + h - 34, w * 0.6, 14, 6, col('#d9c2c8')); line(x + w * 0.62, y + h - 34, x + w * 0.62, y + h - 96, col('#2b2f3c'), 6); c.strokeStyle = col('#2b2f3c'); c.lineWidth = 6; c.beginPath(); c.arc(x + w * 0.62 - 34, y + h - 96, 34, -Math.PI / 2 - 0.9, 0); c.stroke(); fillRR(x + w * 0.62 - 86, y + h - 132, 56, 20, 8, col('#2b2f3c'));
   } else if (trade === 'books') {
     c.fillStyle = col('#e9dcc5'); c.fillRect(x, y, w, h);
     const r = rng(4);
@@ -865,12 +900,22 @@ export function counter(P) {
     c.strokeStyle = rgba('#000', 0.08); c.lineWidth = 2;
     for (let y = 640, r = 0; y < 1060; y += 34, r++) { c.beginPath(); c.moveTo(-600, y); c.lineTo(1700, y); c.stroke(); for (let x = -600 + (r % 2) * 40; x < 1700; x += 80) { c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + 34); c.stroke(); } }
     const fl = s.variant === 'flowers', cafe = s.variant === 'cafe';
-    const studio = s.variant === 'studio';
+    const studio = s.variant === 'studio', tailor = s.variant === 'tailor';
     if (studio) {
       // a photo studio: framed portraits, a paper backdrop roll and a softbox on its stand
       for (let i = 0; i < 4; i++) { const fx = 300 + i * 170, fy = 320 + (i % 2) * 50, fw = 130, fh = 170; fillRR(fx, fy, fw, fh, 6, '#fbf6ec'); fillRR(fx + 12, fy + 12, fw - 24, fh - 24, 3, ['#e7c1c8', '#bcd3df', '#f0d9a8', '#c9d9c0'][i]); circle(fx + fw / 2, fy + 74, 24, '#fbf6ec'); fillRR(fx + fw / 2 - 36, fy + 104, 72, 54, 22, '#fbf6ec'); }
       fillRR(960, 300, 30, 760, 8, '#2b2f3c'); fillRR(1280, 300, 30, 760, 8, '#2b2f3c'); fillRR(940, 286, 390, 40, 18, '#d9d2c6'); fillRR(990, 326, 290, 734, 0, tc('#4a5068', '#d9cdbd', '#f3ede2', tod));
       line(840, 1060, 840, 560, '#2b2f3c', 12); c.save(); c.translate(840, 520); c.rotate(0.2); fillRR(-90, -110, 180, 220, 14, '#2b2f3c'); fillRR(-76, -96, 152, 192, 8, tod < 0.4 ? '#8a93a6' : '#fff6dc'); c.restore(); glow(820, 520, 300, '#fff1c8', 0.22);
+    } else if (tailor) {
+      // a tailor: a rail of hanging garments, a board of thread spools, a dress form
+      line(230, 330, 790, 330, '#8d97a3', 10);
+      const gc = ['#3d5a98', '#b98a8f', '#2b2f3c', '#c9a24a', '#5a9a8a', '#7a4e34'];
+      for (let i = 0; i < 5; i++) { const len = 300 - (i % 2) * 70; c.save(); c.translate(284 + i * 112, 330); c.rotate(Math.sin(t * 0.8 + i) * 0.012); line(0, 0, 0, 30, '#8d97a3', 5); poly([-58, 62, -18, 28, 18, 28, 58, 62, 50, len, -50, len], gc[i]); poly([-18, 28, 0, 90, 18, 28], shade(gc[i], 0.35)); line(0, 90, 0, len, shade(gc[i], -0.3), 3); c.restore(); }
+      fillRR(830, 300, 270, 250, 12, '#7a5a44');
+      for (let i = 0; i < 12; i++) { const sx = 858 + (i % 4) * 60, sy = 330 + Math.floor(i / 4) * 72; fillRR(sx, sy, 34, 46, 5, ['#d9624a', '#e2ad4b', '#3f8a96', '#7262d4', '#5a9a8a', '#c8507a', '#3d5a98', '#f6f0e6'][i % 8]); fillRR(sx - 5, sy - 6, 44, 8, 3, '#d9cbb4'); fillRR(sx - 5, sy + 44, 44, 8, 3, '#d9cbb4'); }
+      const fx = s.formX ?? 960; line(fx, 1060, fx, 900, '#7a5a44', 10);
+      poly([fx - 60, 900, fx - 72, 740, fx - 36, 700, fx + 36, 700, fx + 72, 740, fx + 60, 900], tc('#8a8478', '#e2d6c0', '#efe6d4', tod)); circle(fx, 684, 14, '#b9a98c');
+      c.strokeStyle = '#e2ad4b'; c.lineWidth = 8; c.beginPath(); c.moveTo(fx - 40, 704); c.quadraticCurveTo(fx - 10, 800, fx - 56, 880); c.stroke();
     } else if (fl) flowerWall(t, tod); else if (cafe) {
       // menu board: cups and bars, no words or prices
       fillRR(260, 300, 700, 300, 16, '#232733');
@@ -916,7 +961,7 @@ export function counter(P) {
     c.strokeStyle = '#f3ead6'; c.lineWidth = 18; rr(wx, wy, ww, wh, 10); c.stroke();
     if (tod > 0.6) beam(wx + ww * 0.6, wy, ww, ww * 2.2, 1000, '#fff1c8', 0.08);
     // shelves of bread on the right (the flower shop has its own wall)
-    for (let sh = 0; sh < (fl || studio ? 0 : 2); sh++) {
+    for (let sh = 0; sh < (fl || studio || s.variant === 'tailor' ? 0 : 2); sh++) {
       const y = 360 + sh * 150;
       fillRR(1000, y + 90, 360, 14, 4, '#7a5a44');
       for (let i = 0; i < 4; i++) { c.fillStyle = sh ? '#d9a54f' : '#e6b866'; ellipse(1040 + i * 80, y + 66, 36, 26); c.fill(); c.strokeStyle = rgba('#7a4a20', 0.4); c.lineWidth = 3; for (let j = -1; j <= 1; j++) { c.beginPath(); c.moveTo(1030 + i * 80 + j * 12, y + 52); c.lineTo(1040 + i * 80 + j * 12, y + 80); c.stroke(); } }
@@ -953,7 +998,7 @@ export function counter(P) {
     for (let x = -540; x < 1700; x += 360) { rr(x, cy + 110, 300, 230, 14); c.stroke(); }
     c.fillStyle = shade(acc, -0.45); c.fillRect(-600, cy + 380, 2300, 400);
     c.fillStyle = rgba('#ffffff', 0.08); c.fillRect(-600, cy + 380, 2300, 8);
-    const fl = s.variant === 'flowers', cafe = s.variant === 'cafe', studio = s.variant === 'studio';
+    const fl = s.variant === 'flowers', cafe = s.variant === 'cafe', studio = s.variant === 'studio', tailor = s.variant === 'tailor';
     // a glass display case on the counter with sandwiches inside
     const gx = s.caseX ?? 760;
     if (studio) {
@@ -970,6 +1015,12 @@ export function counter(P) {
         line(0, -222, 0, 0, rgba('#000', 0.2), 4);
         c.restore();
       }
+    } else if (tailor) {
+      // a sewing machine on the counter, cloth under the needle
+      const mc = '#f3ead6', bob = Math.abs(Math.sin(t * 14)) * 10 * (s.pace === 0 ? 0 : 1);
+      fillRR(gx - 130, cy - 14, 330, 16, 6, acc2); fillRR(gx, cy - 40, 280, 40, 10, mc); fillRR(gx + 196, cy - 200, 84, 170, 16, mc); fillRR(gx + 10, cy - 200, 270, 60, 22, mc); fillRR(gx + 10, cy - 200, 66, 112, 16, mc);
+      line(gx + 43, cy - 90, gx + 43, cy - 44 + bob, '#8d97a3', 5); fillRR(gx + 28, cy - 96, 30, 12, 4, '#8d97a3');
+      circle(gx + 292, cy - 150, 34, '#2b2f3c'); circle(gx + 292, cy - 150, 12, '#8d97a3'); fillRR(gx + 120, cy - 244, 30, 44, 6, acc); fillRR(gx + 114, cy - 250, 42, 8, 3, '#d9cbb4');
     } else if (fl) flowerBuckets(gx, cy, t); else {
     fillRR(gx - 10, cy - 150, 280, 160, 14, rgba('#dff3f4', 0.35));
     c.strokeStyle = rgba('#ffffff', 0.7); c.lineWidth = 4; rr(gx - 10, cy - 150, 280, 160, 14); c.stroke();
@@ -984,7 +1035,7 @@ export function counter(P) {
       const ph = ((t * (s.pace ?? 0.9)) + i * 0.37) % 1;
       if (fl) { bouquet(bx, cy + 2, s.pace === 0 ? 2 + (i * 2) % 4 : Math.floor(ph * 7), i); return; }
       if (cafe) { paperCup(bx, cy, acc2, ph > 0.55, t + i); return; }
-      if (studio) return;
+      if (studio || tailor) return;
       const layers = Math.floor(ph * 6);
       const by = cy + 4;
       c.fillStyle = '#e6b866'; ellipse(bx, by - 6, 70, 16); c.fill();
@@ -1003,8 +1054,8 @@ export function counter(P) {
       }
     }
     // order tickets on a rail (the flower shop keeps this wall for its buckets)
-    if (!fl && !studio) line(780, cy - 230, 1100, cy - 230, '#9aa4ae', 6);
-    for (let i = 0; i < (fl || studio ? 0 : 4); i++) { const sw = Math.sin(t * 2 + i) * 0.05; c.save(); c.translate(810 + i * 80, cy - 228); c.rotate(sw); fillRR(-28, 0, 56, 90, 4, '#fbf6ec'); bars(-18, 16, [36, 26, 32], 6, 10, '#c9bfae'); c.restore(); }
+    if (!fl && !studio && !tailor) line(780, cy - 230, 1100, cy - 230, '#9aa4ae', 6);
+    for (let i = 0; i < (fl || studio || tailor ? 0 : 4); i++) { const sw = Math.sin(t * 2 + i) * 0.05; c.save(); c.translate(810 + i * 80, cy - 228); c.rotate(sw); fillRR(-28, 0, 56, 90, 4, '#fbf6ec'); bars(-18, 16, [36, 26, 32], 6, 10, '#c9bfae'); c.restore(); }
   });
 }
 // a paper cup on the counter: sleeve in the accent, a lid once it is made, steam before
@@ -1104,10 +1155,41 @@ function lake(P) {
     for (let k = 0; k < 3; k++) { const ph = (t * 0.45 + k / 3) % 1; c.strokeStyle = rgba('#ffffff', 0.5 * (1 - ph)); c.lineWidth = 4; c.beginPath(); c.ellipse(x, wl + 6, 60 + ph * 150, 8 + ph * 16, 0, 0, Math.PI * 2); c.stroke(); }
   });
 }
+// the beach: sea to the horizon, sand, a striped umbrella, a deck chair with a hat, a phone face down in the sand
+// (`beach: true`, `umbrella` colour; event `bp:buzz` makes the phone buzz, unanswered)
+function beach(P) {
+  const s = P.set, tod = P.tod, t = P.t, S = P.S, hy = s.horizon ?? 1040, ac = s.umbrella || '#e0483d';
+  P.layer(0.4, () => {
+    c.fillStyle = vgrad(hy, hy + 460, [tc('#1c2c58', '#e9a98a', '#58b8d8', tod), tc('#0d1430', '#b98a90', '#8fdcea', tod)]); c.fillRect(-700, hy, 2500, 480);
+    const r = rng(5); for (let i = 0; i < 40; i++) { const d = r(), y = hy + 10 + d * 380, x = -600 + r() * 2200, sx = Math.sin(t * 0.7 + i) * 14; line(x + sx, y, x + 30 + d * 110 + sx, y, rgba('#ffffff', 0.12 + 0.25 * Math.abs(Math.sin(t * 1.2 + i))), 3 + d * 3); }
+  });
+  P.layer(0.8, () => {
+    const sy = hy + 400, sw = Math.sin(t * 0.9) * 16;
+    c.fillStyle = rgba('#ffffff', 0.75); c.beginPath(); c.moveTo(-700, sy - 14 + sw); c.bezierCurveTo(100, sy - 60 + sw, 700, sy + 30 + sw, 1800, sy - 30 + sw); c.lineTo(1800, 2100); c.lineTo(-700, 2100); c.fill();
+    c.fillStyle = vgrad(sy, 1920, [tc('#3a3a4a', '#e8c79a', '#f6e3b4', tod), tc('#2a2a38', '#c9a070', '#e6c88e', tod)]); c.beginPath(); c.moveTo(-700, sy + 6); c.bezierCurveTo(100, sy - 40, 700, sy + 50, 1800, sy - 10); c.lineTo(1800, 2100); c.lineTo(-700, 2100); c.fill();
+  });
+  P.layer(1.0, () => {
+    const ux = s.umbrellaX ?? 640, uy = 900, cx = ux - 150, cy = 1560;
+    softShadow(ux - 60, 1640, 330, 40, 0.25);
+    line(ux, uy, ux + 26, 1640, '#f6f0e6', 14);
+    for (let i = 0; i < 6; i++) { c.fillStyle = i % 2 ? '#f6f0e6' : ac; c.beginPath(); c.moveTo(ux, uy - 150); c.lineTo(ux - 330 + i * 110, uy + 10); c.quadraticCurveTo(ux - 275 + i * 110, uy - 26, ux - 220 + i * 110, uy + 10); c.fill(); }
+    circle(ux, uy - 152, 12, '#f6f0e6');
+    // the deck chair: a striped sling on a wooden frame, a straw hat left on it
+    line(cx - 150, cy + 70, cx + 110, cy - 250, '#a07858', 16); line(cx - 60, cy - 120, cx + 170, cy + 70, '#a07858', 16); line(cx - 150, cy + 70, cx + 30, cy + 70, '#8a6648', 12);
+    c.save(); c.beginPath(); c.moveTo(cx + 100, cy - 236); c.quadraticCurveTo(cx - 30, cy - 40, cx - 130, cy + 40); c.lineTo(cx - 96, cy + 56); c.quadraticCurveTo(cx + 10, cy - 20, cx + 136, cy - 216); c.closePath(); c.fillStyle = '#fbf6ec'; c.fill(); c.clip();
+    c.strokeStyle = ac; c.lineWidth = 14; for (let i = 0; i < 9; i++) { c.beginPath(); c.moveTo(cx + 130 - i * 34, cy - 250 + i * 36); c.lineTo(cx + 70 - i * 34, cy - 290 + i * 36); c.stroke(); } c.restore();
+    ellipse(cx + 20, cy - 96, 70, 20, '#e2c07a'); ellipse(cx + 22, cy - 112, 38, 24, '#e9cc8c'); fillRR(cx - 14, cy - 110, 72, 8, 4, ac);
+    // the phone, face down, buzzing in the sand
+    const px = s.phoneX ?? ux + 200, py = 1700, bT = S.since('bp:buzz'), bz = bT >= 0 ? Math.sin(t * 50) * 4 : 0;
+    c.save(); c.translate(px + bz, py); c.rotate(-0.2 + bz * 0.004); c.transform(1, 0, -0.5, 0.5, 0, 0); fillRR(-60, -110, 120, 220, 22, '#22262f'); circle(-30, -78, 12, '#3a3f4a'); circle(-30, -48, 8, '#3a3f4a'); c.restore();
+    if (bT >= 0) for (let k = 0; k < 3; k++) { const ph = (t * 1.6 + k / 3) % 1; c.strokeStyle = rgba('#ffffff', 0.7 * (1 - ph)); c.lineWidth = 5; c.beginPath(); c.ellipse(px, py, 80 + ph * 110, 26 + ph * 34, 0, 0, Math.PI * 2); c.stroke(); }
+  });
+}
 export function backdrop(P) {
   const s = P.set, tod = P.tod;
   sky(P, { moonX: s.moonX ?? 760, moonY: s.moonY ?? 360, sunX: s.sunX, sunY: s.sunY });
   if (s.lake) { lake(P); return; }
+  if (s.beach) { beach(P); return; }
   skyline(P, s.horizon ?? 1320, { seed: s.seed || 44, z: 0.2, hmul: s.hmul ?? 0.5 });
   if (s.tint) P.layer(0.45, () => { c.save(); c.globalCompositeOperation = 'soft-light'; c.fillStyle = rgba(s.tint, 0.7); c.fillRect(-600, -400, 2300, 2700); c.restore(); });
   P.layer(0.5, () => {

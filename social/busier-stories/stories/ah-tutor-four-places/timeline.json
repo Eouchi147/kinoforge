@@ -1,0 +1,980 @@
+{
+ "duration": 55.975,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.46,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.48,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 0.7,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "week",
+   "start": 0.94,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 1.18,
+   "end": 1.3,
+   "beat": 0
+  },
+  {
+   "w": "September.",
+   "start": 1.26,
+   "end": 2.1,
+   "beat": 0
+  },
+  {
+   "w": "Everyone",
+   "start": 2.12,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "wants",
+   "start": 2.46,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.7,
+   "end": 2.82,
+   "beat": 0
+  },
+  {
+   "w": "math",
+   "start": 2.78,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "tutor",
+   "start": 3.1,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 3.5,
+   "end": 3.63,
+   "beat": 0
+  },
+  {
+   "w": "once.",
+   "start": 3.65,
+   "end": 4.29,
+   "beat": 0
+  },
+  {
+   "w": "Theo's",
+   "start": 4.31,
+   "end": 4.76,
+   "beat": 1
+  },
+  {
+   "w": "requests",
+   "start": 4.78,
+   "end": 5.24,
+   "beat": 1
+  },
+  {
+   "w": "arrive",
+   "start": 5.26,
+   "end": 5.56,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 5.58,
+   "end": 5.8,
+   "beat": 1
+  },
+  {
+   "w": "four",
+   "start": 5.82,
+   "end": 6.04,
+   "beat": 1
+  },
+  {
+   "w": "places:",
+   "start": 6.06,
+   "end": 6.81,
+   "beat": 1
+  },
+  {
+   "w": "texts,",
+   "start": 6.83,
+   "end": 7.6,
+   "beat": 1
+  },
+  {
+   "w": "emails,",
+   "start": 7.62,
+   "end": 8.403,
+   "beat": 1
+  },
+  {
+   "w": "voicemail,",
+   "start": 8.423,
+   "end": 9.27,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 9.29,
+   "end": 9.41,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 9.383,
+   "end": 9.503,
+   "beat": 1
+  },
+  {
+   "w": "sticky",
+   "start": 9.463,
+   "end": 9.843,
+   "beat": 1
+  },
+  {
+   "w": "note",
+   "start": 9.863,
+   "end": 10.083,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 10.103,
+   "end": 10.223,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 10.19,
+   "end": 10.31,
+   "beat": 1
+  },
+  {
+   "w": "fridge.",
+   "start": 10.264,
+   "end": 11.06,
+   "beat": 1
+  },
+  {
+   "w": "By",
+   "start": 11.08,
+   "end": 11.203,
+   "beat": 2
+  },
+  {
+   "w": "October",
+   "start": 11.223,
+   "end": 11.843,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 11.863,
+   "end": 12.004,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.024,
+   "end": 12.17,
+   "beat": 2
+  },
+  {
+   "w": "fully",
+   "start": 12.19,
+   "end": 12.484,
+   "beat": 2
+  },
+  {
+   "w": "booked,",
+   "start": 12.504,
+   "end": 13.06,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 13.08,
+   "end": 13.283,
+   "beat": 2
+  },
+  {
+   "w": "three",
+   "start": 13.303,
+   "end": 13.603,
+   "beat": 2
+  },
+  {
+   "w": "families",
+   "start": 13.623,
+   "end": 14.163,
+   "beat": 2
+  },
+  {
+   "w": "are",
+   "start": 14.183,
+   "end": 14.323,
+   "beat": 2
+  },
+  {
+   "w": "still",
+   "start": 14.343,
+   "end": 14.563,
+   "beat": 2
+  },
+  {
+   "w": "waiting",
+   "start": 14.583,
+   "end": 14.92,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 14.94,
+   "end": 15.06,
+   "beat": 2
+  },
+  {
+   "w": "an",
+   "start": 15.063,
+   "end": 15.203,
+   "beat": 2
+  },
+  {
+   "w": "answer.",
+   "start": 15.223,
+   "end": 15.98,
+   "beat": 2
+  },
+  {
+   "w": "One",
+   "start": 16.0,
+   "end": 16.244,
+   "beat": 3
+  },
+  {
+   "w": "mother",
+   "start": 16.264,
+   "end": 16.563,
+   "beat": 3
+  },
+  {
+   "w": "asked",
+   "start": 16.583,
+   "end": 16.963,
+   "beat": 3
+  },
+  {
+   "w": "twice.",
+   "start": 16.983,
+   "end": 17.63,
+   "beat": 3
+  },
+  {
+   "w": "She",
+   "start": 17.65,
+   "end": 17.843,
+   "beat": 3
+  },
+  {
+   "w": "found",
+   "start": 17.863,
+   "end": 18.083,
+   "beat": 3
+  },
+  {
+   "w": "another",
+   "start": 18.103,
+   "end": 18.323,
+   "beat": 3
+  },
+  {
+   "w": "tutor.",
+   "start": 18.343,
+   "end": 19.1,
+   "beat": 3
+  },
+  {
+   "w": "He",
+   "start": 19.12,
+   "end": 19.24,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 19.223,
+   "end": 19.363,
+   "beat": 4
+  },
+  {
+   "w": "not",
+   "start": 19.383,
+   "end": 19.603,
+   "beat": 4
+  },
+  {
+   "w": "rude.",
+   "start": 19.623,
+   "end": 20.33,
+   "beat": 4
+  },
+  {
+   "w": "He",
+   "start": 20.35,
+   "end": 20.47,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 20.423,
+   "end": 20.563,
+   "beat": 4
+  },
+  {
+   "w": "just",
+   "start": 20.583,
+   "end": 20.723,
+   "beat": 4
+  },
+  {
+   "w": "looking",
+   "start": 20.743,
+   "end": 21.043,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 21.063,
+   "end": 21.203,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 21.223,
+   "end": 21.363,
+   "beat": 4
+  },
+  {
+   "w": "wrong",
+   "start": 21.383,
+   "end": 21.763,
+   "beat": 4
+  },
+  {
+   "w": "place.",
+   "start": 21.783,
+   "end": 22.3,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 22.32,
+   "end": 22.643,
+   "beat": 5
+  },
+  {
+   "w": "every",
+   "start": 22.663,
+   "end": 22.883,
+   "beat": 5
+  },
+  {
+   "w": "request",
+   "start": 22.903,
+   "end": 23.523,
+   "beat": 5
+  },
+  {
+   "w": "lands",
+   "start": 23.543,
+   "end": 23.923,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 23.943,
+   "end": 24.083,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 24.103,
+   "end": 24.323,
+   "beat": 5
+  },
+  {
+   "w": "list:",
+   "start": 24.343,
+   "end": 25.02,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 25.04,
+   "end": 25.21,
+   "beat": 5
+  },
+  {
+   "w": "form,",
+   "start": 25.23,
+   "end": 25.866,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 25.886,
+   "end": 26.106,
+   "beat": 5
+  },
+  {
+   "w": "booking",
+   "start": 26.126,
+   "end": 26.426,
+   "beat": 5
+  },
+  {
+   "w": "page,",
+   "start": 26.446,
+   "end": 26.93,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 26.95,
+   "end": 27.146,
+   "beat": 5
+  },
+  {
+   "w": "chat.",
+   "start": 27.166,
+   "end": 27.96,
+   "beat": 5
+  },
+  {
+   "w": "One",
+   "start": 27.98,
+   "end": 28.346,
+   "beat": 5
+  },
+  {
+   "w": "record",
+   "start": 28.366,
+   "end": 28.746,
+   "beat": 5
+  },
+  {
+   "w": "per",
+   "start": 28.766,
+   "end": 28.986,
+   "beat": 5
+  },
+  {
+   "w": "customer.",
+   "start": 29.006,
+   "end": 29.88,
+   "beat": 5
+  },
+  {
+   "w": "New",
+   "start": 29.9,
+   "end": 30.186,
+   "beat": 6
+  },
+  {
+   "w": "ones",
+   "start": 30.206,
+   "end": 30.426,
+   "beat": 6
+  },
+  {
+   "w": "sit",
+   "start": 30.446,
+   "end": 30.746,
+   "beat": 6
+  },
+  {
+   "w": "at",
+   "start": 30.766,
+   "end": 30.886,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 30.846,
+   "end": 30.986,
+   "beat": 6
+  },
+  {
+   "w": "top.",
+   "start": 31.006,
+   "end": 31.5,
+   "beat": 6
+  },
+  {
+   "w": "One",
+   "start": 31.52,
+   "end": 31.786,
+   "beat": 6
+  },
+  {
+   "w": "tap",
+   "start": 31.806,
+   "end": 32.186,
+   "beat": 6
+  },
+  {
+   "w": "calls",
+   "start": 32.206,
+   "end": 32.506,
+   "beat": 6
+  },
+  {
+   "w": "them",
+   "start": 32.526,
+   "end": 32.666,
+   "beat": 6
+  },
+  {
+   "w": "back.",
+   "start": 32.686,
+   "end": 33.25,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 33.27,
+   "end": 33.43,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 33.45,
+   "end": 34.16,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 34.18,
+   "end": 34.391,
+   "beat": 7
+  },
+  {
+   "w": "cannot",
+   "start": 34.411,
+   "end": 34.79,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 34.81,
+   "end": 35.19,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 35.21,
+   "end": 35.35,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 35.37,
+   "end": 35.83,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 35.85,
+   "end": 36.07,
+   "beat": 7
+  },
+  {
+   "w": "cannot",
+   "start": 36.09,
+   "end": 36.63,
+   "beat": 7
+  },
+  {
+   "w": "find.",
+   "start": 36.65,
+   "end": 37.24,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 37.26,
+   "end": 37.431,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 37.451,
+   "end": 37.59,
+   "beat": 8
+  },
+  {
+   "w": "places",
+   "start": 37.61,
+   "end": 37.991,
+   "beat": 8
+  },
+  {
+   "w": "do",
+   "start": 38.011,
+   "end": 38.15,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 38.17,
+   "end": 38.29,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 38.25,
+   "end": 38.71,
+   "beat": 8
+  },
+  {
+   "w": "hide",
+   "start": 38.73,
+   "end": 39.03,
+   "beat": 8
+  },
+  {
+   "w": "in?",
+   "start": 39.05,
+   "end": 39.56,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 39.58,
+   "end": 39.7,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 39.61,
+   "end": 39.75,
+   "beat": 8
+  },
+  {
+   "w": "tutor,",
+   "start": 39.77,
+   "end": 40.45,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 40.47,
+   "end": 41.11,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 41.13,
+   "end": 41.27,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 41.29,
+   "end": 41.67,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 41.69,
+   "end": 42.28,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 42.3,
+   "end": 42.651,
+   "beat": 8
+  },
+  {
+   "w": "record",
+   "start": 42.671,
+   "end": 42.971,
+   "beat": 8
+  },
+  {
+   "w": "per",
+   "start": 42.991,
+   "end": 43.211,
+   "beat": 8
+  },
+  {
+   "w": "customer,",
+   "start": 43.231,
+   "end": 43.77,
+   "beat": 8
+  },
+  {
+   "w": "wherever",
+   "start": 43.79,
+   "end": 44.171,
+   "beat": 8
+  },
+  {
+   "w": "they",
+   "start": 44.191,
+   "end": 44.331,
+   "beat": 8
+  },
+  {
+   "w": "came",
+   "start": 44.351,
+   "end": 44.651,
+   "beat": 8
+  },
+  {
+   "w": "from,",
+   "start": 44.671,
+   "end": 45.14,
+   "beat": 8
+  },
+  {
+   "w": "new",
+   "start": 45.16,
+   "end": 45.371,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 45.391,
+   "end": 46.011,
+   "beat": 8
+  },
+  {
+   "w": "first,",
+   "start": 46.031,
+   "end": 46.49,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 46.51,
+   "end": 46.811,
+   "beat": 8
+  },
+  {
+   "w": "tap",
+   "start": 46.831,
+   "end": 47.131,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 47.151,
+   "end": 47.371,
+   "beat": 8
+  },
+  {
+   "w": "call",
+   "start": 47.391,
+   "end": 47.611,
+   "beat": 8
+  },
+  {
+   "w": "or",
+   "start": 47.631,
+   "end": 47.771,
+   "beat": 8
+  },
+  {
+   "w": "email,",
+   "start": 47.791,
+   "end": 48.45,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.47,
+   "end": 48.59,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 48.591,
+   "end": 48.711,
+   "beat": 8
+  },
+  {
+   "w": "weekly",
+   "start": 48.671,
+   "end": 49.051,
+   "beat": 8
+  },
+  {
+   "w": "summary",
+   "start": 49.071,
+   "end": 49.451,
+   "beat": 8
+  },
+  {
+   "w": "of",
+   "start": 49.471,
+   "end": 49.611,
+   "beat": 8
+  },
+  {
+   "w": "who",
+   "start": 49.631,
+   "end": 49.851,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 49.871,
+   "end": 50.011,
+   "beat": 8
+  },
+  {
+   "w": "still",
+   "start": 50.031,
+   "end": 50.171,
+   "beat": 8
+  },
+  {
+   "w": "waiting",
+   "start": 50.191,
+   "end": 50.491,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 50.511,
+   "end": 50.651,
+   "beat": 8
+  },
+  {
+   "w": "you.",
+   "start": 50.671,
+   "end": 51.19,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.21,
+   "end": 52.41,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a study with a desk and a whiteboard of sums, Theo the tutor, a wall calendar on September, tag Example"
+   },
+   "end": 4.31
+  },
+  {
+   "i": 1,
+   "start": 4.31,
+   "word0": 14,
+   "v": {
+    "show": "four things appear around him one by one: a text, an email, a voicemail, a sticky note"
+   },
+   "end": 11.08
+  },
+  {
+   "i": 2,
+   "start": 11.08,
+   "word0": 30,
+   "v": {
+    "show": "the calendar turns to October; three small notes left unanswered"
+   },
+   "end": 16.0
+  },
+  {
+   "i": 3,
+   "start": 16.0,
+   "word0": 45,
+   "v": {
+    "show": "a mother at home with her phone, two sent messages, she puts the phone down"
+   },
+   "end": 19.12
+  },
+  {
+   "i": 4,
+   "start": 19.12,
+   "word0": 53,
+   "v": {
+    "show": "Theo searching his phone, then the fridge, then his laptop"
+   },
+   "end": 22.32
+  },
+  {
+   "i": 5,
+   "start": 22.32,
+   "word0": 65,
+   "v": {
+    "show": "his phone: one customers list, three sources flowing into it"
+   },
+   "end": 29.9
+  },
+  {
+   "i": 6,
+   "start": 29.9,
+   "word0": 83,
+   "v": {
+    "show": "the list with a New mark at the top; he taps Call"
+   },
+   "end": 33.27
+  },
+  {
+   "i": 7,
+   "start": 33.27,
+   "word0": 94,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 37.26
+  },
+  {
+   "i": 8,
+   "start": 37.26,
+   "word0": 104,
+   "v": {
+    "show": "feature visuals: the single customers list, new first, one tap to call, the weekly summary; then the Busier lockup"
+   },
+   "end": 53.175
+  }
+ ],
+ "hook": "His customers wrote to him in four places. Three families never got an answer.",
+ "series": "After hours",
+ "title": "Four places",
+ "end": {}
+}

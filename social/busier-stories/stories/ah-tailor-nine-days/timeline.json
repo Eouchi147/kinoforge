@@ -1,0 +1,932 @@
+{
+ "duration": 52.99,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.3,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "Tuesday",
+   "start": 0.7,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "before",
+   "start": 1.18,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.42,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "long",
+   "start": 1.58,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "weekend.",
+   "start": 1.82,
+   "end": 2.77,
+   "beat": 0
+  },
+  {
+   "w": "Rosa's",
+   "start": 2.79,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "tailor",
+   "start": 3.26,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "shop",
+   "start": 3.58,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "will",
+   "start": 3.82,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "close",
+   "start": 4.06,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 4.3,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "Monday.",
+   "start": 4.46,
+   "end": 5.17,
+   "beat": 0
+  },
+  {
+   "w": "Her",
+   "start": 5.19,
+   "end": 5.31,
+   "beat": 1
+  },
+  {
+   "w": "website",
+   "start": 5.26,
+   "end": 5.8,
+   "beat": 1
+  },
+  {
+   "w": "still",
+   "start": 5.82,
+   "end": 6.04,
+   "beat": 1
+  },
+  {
+   "w": "says:",
+   "start": 6.06,
+   "end": 6.53,
+   "beat": 1
+  },
+  {
+   "w": "open",
+   "start": 6.55,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "Monday.",
+   "start": 6.94,
+   "end": 7.69,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 7.71,
+   "end": 7.881,
+   "beat": 1
+  },
+  {
+   "w": "she",
+   "start": 7.901,
+   "end": 8.041,
+   "beat": 1
+  },
+  {
+   "w": "emails",
+   "start": 8.061,
+   "end": 8.441,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 8.461,
+   "end": 8.581,
+   "beat": 1
+  },
+  {
+   "w": "man",
+   "start": 8.541,
+   "end": 8.681,
+   "beat": 1
+  },
+  {
+   "w": "who",
+   "start": 8.701,
+   "end": 8.841,
+   "beat": 1
+  },
+  {
+   "w": "built",
+   "start": 8.861,
+   "end": 9.161,
+   "beat": 1
+  },
+  {
+   "w": "it.",
+   "start": 9.181,
+   "end": 9.58,
+   "beat": 1
+  },
+  {
+   "w": "Wednesday,",
+   "start": 9.6,
+   "end": 10.35,
+   "beat": 2
+  },
+  {
+   "w": "nothing.",
+   "start": 10.37,
+   "end": 11.12,
+   "beat": 2
+  },
+  {
+   "w": "Friday,",
+   "start": 11.14,
+   "end": 11.75,
+   "beat": 2
+  },
+  {
+   "w": "nothing.",
+   "start": 11.77,
+   "end": 12.65,
+   "beat": 2
+  },
+  {
+   "w": "He",
+   "start": 12.67,
+   "end": 12.79,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.781,
+   "end": 12.921,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 12.941,
+   "end": 13.081,
+   "beat": 2
+  },
+  {
+   "w": "holiday",
+   "start": 13.101,
+   "end": 13.561,
+   "beat": 2
+  },
+  {
+   "w": "too.",
+   "start": 13.581,
+   "end": 14.17,
+   "beat": 2
+  },
+  {
+   "w": "On",
+   "start": 14.19,
+   "end": 14.361,
+   "beat": 3
+  },
+  {
+   "w": "Monday,",
+   "start": 14.381,
+   "end": 15.18,
+   "beat": 3
+  },
+  {
+   "w": "three",
+   "start": 15.2,
+   "end": 15.496,
+   "beat": 3
+  },
+  {
+   "w": "customers",
+   "start": 15.516,
+   "end": 15.976,
+   "beat": 3
+  },
+  {
+   "w": "drive",
+   "start": 15.996,
+   "end": 16.296,
+   "beat": 3
+  },
+  {
+   "w": "across",
+   "start": 16.316,
+   "end": 16.616,
+   "beat": 3
+  },
+  {
+   "w": "town",
+   "start": 16.636,
+   "end": 16.936,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 16.956,
+   "end": 17.096,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 17.116,
+   "end": 17.236,
+   "beat": 3
+  },
+  {
+   "w": "locked",
+   "start": 17.196,
+   "end": 17.576,
+   "beat": 3
+  },
+  {
+   "w": "door.",
+   "start": 17.596,
+   "end": 18.22,
+   "beat": 3
+  },
+  {
+   "w": "One",
+   "start": 18.24,
+   "end": 18.376,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 18.396,
+   "end": 18.516,
+   "beat": 4
+  },
+  {
+   "w": "them",
+   "start": 18.476,
+   "end": 18.616,
+   "beat": 4
+  },
+  {
+   "w": "needed",
+   "start": 18.636,
+   "end": 18.936,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 18.956,
+   "end": 19.076,
+   "beat": 4
+  },
+  {
+   "w": "suit",
+   "start": 19.036,
+   "end": 19.336,
+   "beat": 4
+  },
+  {
+   "w": "by",
+   "start": 19.356,
+   "end": 19.496,
+   "beat": 4
+  },
+  {
+   "w": "Tuesday.",
+   "start": 19.516,
+   "end": 20.37,
+   "beat": 4
+  },
+  {
+   "w": "His",
+   "start": 20.39,
+   "end": 20.536,
+   "beat": 5
+  },
+  {
+   "w": "reply",
+   "start": 20.556,
+   "end": 20.936,
+   "beat": 5
+  },
+  {
+   "w": "arrives",
+   "start": 20.956,
+   "end": 21.496,
+   "beat": 5
+  },
+  {
+   "w": "nine",
+   "start": 21.516,
+   "end": 21.736,
+   "beat": 5
+  },
+  {
+   "w": "days",
+   "start": 21.756,
+   "end": 21.976,
+   "beat": 5
+  },
+  {
+   "w": "later.",
+   "start": 21.996,
+   "end": 22.63,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 22.65,
+   "end": 22.847,
+   "beat": 5
+  },
+  {
+   "w": "hours",
+   "start": 22.867,
+   "end": 23.087,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 23.107,
+   "end": 23.247,
+   "beat": 5
+  },
+  {
+   "w": "fixed.",
+   "start": 23.267,
+   "end": 23.83,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 23.85,
+   "end": 23.97,
+   "beat": 5
+  },
+  {
+   "w": "long",
+   "start": 23.987,
+   "end": 24.207,
+   "beat": 5
+  },
+  {
+   "w": "weekend",
+   "start": 24.227,
+   "end": 24.687,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 24.707,
+   "end": 24.927,
+   "beat": 5
+  },
+  {
+   "w": "over.",
+   "start": 24.947,
+   "end": 25.44,
+   "beat": 5
+  },
+  {
+   "w": "Now",
+   "start": 25.46,
+   "end": 25.727,
+   "beat": 6
+  },
+  {
+   "w": "Rosa",
+   "start": 25.747,
+   "end": 26.207,
+   "beat": 6
+  },
+  {
+   "w": "changes",
+   "start": 26.227,
+   "end": 26.607,
+   "beat": 6
+  },
+  {
+   "w": "her",
+   "start": 26.627,
+   "end": 26.767,
+   "beat": 6
+  },
+  {
+   "w": "own",
+   "start": 26.787,
+   "end": 26.927,
+   "beat": 6
+  },
+  {
+   "w": "hours,",
+   "start": 26.947,
+   "end": 27.5,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 27.52,
+   "end": 27.8,
+   "beat": 6
+  },
+  {
+   "w": "her",
+   "start": 27.82,
+   "end": 27.94,
+   "beat": 6
+  },
+  {
+   "w": "phone,",
+   "start": 27.907,
+   "end": 28.36,
+   "beat": 6
+  },
+  {
+   "w": "at",
+   "start": 28.38,
+   "end": 28.527,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 28.547,
+   "end": 28.667,
+   "beat": 6
+  },
+  {
+   "w": "bus",
+   "start": 28.627,
+   "end": 28.927,
+   "beat": 6
+  },
+  {
+   "w": "stop.",
+   "start": 28.947,
+   "end": 29.58,
+   "beat": 6
+  },
+  {
+   "w": "It",
+   "start": 29.6,
+   "end": 29.727,
+   "beat": 6
+  },
+  {
+   "w": "takes",
+   "start": 29.747,
+   "end": 30.047,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 30.067,
+   "end": 30.287,
+   "beat": 6
+  },
+  {
+   "w": "minute.",
+   "start": 30.307,
+   "end": 30.99,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.01,
+   "end": 31.19,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 31.21,
+   "end": 31.87,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 31.89,
+   "end": 32.01,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 32.01,
+   "end": 32.55,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 32.57,
+   "end": 32.79,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 32.81,
+   "end": 32.95,
+   "beat": 7
+  },
+  {
+   "w": "need",
+   "start": 32.97,
+   "end": 33.11,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 33.13,
+   "end": 33.25,
+   "beat": 7
+  },
+  {
+   "w": "middleman",
+   "start": 33.21,
+   "end": 33.75,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 33.77,
+   "end": 33.91,
+   "beat": 7
+  },
+  {
+   "w": "tell",
+   "start": 33.93,
+   "end": 34.07,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 34.09,
+   "end": 34.21,
+   "beat": 7
+  },
+  {
+   "w": "truth.",
+   "start": 34.17,
+   "end": 34.84,
+   "beat": 7
+  },
+  {
+   "w": "Who",
+   "start": 34.86,
+   "end": 35.03,
+   "beat": 8
+  },
+  {
+   "w": "changes",
+   "start": 35.05,
+   "end": 35.43,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 35.45,
+   "end": 35.59,
+   "beat": 8
+  },
+  {
+   "w": "hours",
+   "start": 35.61,
+   "end": 35.91,
+   "beat": 8
+  },
+  {
+   "w": "when",
+   "start": 35.93,
+   "end": 36.07,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 36.09,
+   "end": 36.23,
+   "beat": 8
+  },
+  {
+   "w": "close",
+   "start": 36.25,
+   "end": 36.47,
+   "beat": 8
+  },
+  {
+   "w": "early?",
+   "start": 36.49,
+   "end": 37.29,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.31,
+   "end": 37.43,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.37,
+   "end": 37.51,
+   "beat": 8
+  },
+  {
+   "w": "tailor,",
+   "start": 37.53,
+   "end": 38.19,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.21,
+   "end": 38.87,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.89,
+   "end": 39.03,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.05,
+   "end": 39.35,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.37,
+   "end": 39.99,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 40.01,
+   "end": 40.32,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 40.34,
+   "end": 40.48,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 40.5,
+   "end": 41.06,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 41.08,
+   "end": 41.2,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 41.22,
+   "end": 41.36,
+   "beat": 8
+  },
+  {
+   "w": "change",
+   "start": 41.38,
+   "end": 41.6,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 41.62,
+   "end": 41.84,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 41.86,
+   "end": 42.45,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 42.47,
+   "end": 43.35,
+   "beat": 8
+  },
+  {
+   "w": "prices",
+   "start": 43.37,
+   "end": 43.92,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 43.94,
+   "end": 44.11,
+   "beat": 8
+  },
+  {
+   "w": "photos",
+   "start": 44.13,
+   "end": 44.56,
+   "beat": 8
+  },
+  {
+   "w": "yourself,",
+   "start": 44.58,
+   "end": 45.13,
+   "beat": 8
+  },
+  {
+   "w": "any",
+   "start": 45.15,
+   "end": 45.44,
+   "beat": 8
+  },
+  {
+   "w": "time,",
+   "start": 45.46,
+   "end": 46.14,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.16,
+   "end": 46.28,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.26,
+   "end": 46.48,
+   "beat": 8
+  },
+  {
+   "w": "domain",
+   "start": 46.5,
+   "end": 46.88,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.9,
+   "end": 47.04,
+   "beat": 8
+  },
+  {
+   "w": "content",
+   "start": 47.06,
+   "end": 47.52,
+   "beat": 8
+  },
+  {
+   "w": "stay",
+   "start": 47.54,
+   "end": 47.92,
+   "beat": 8
+  },
+  {
+   "w": "yours.",
+   "start": 47.94,
+   "end": 48.47,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.49,
+   "end": 49.69,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a tailor shop on a street in spring, Rosa at the counter with a calendar, tag Example"
+   },
+   "end": 5.19
+  },
+  {
+   "i": 1,
+   "start": 5.19,
+   "word0": 15,
+   "v": {
+    "show": "her phone: her website with the hours, Monday marked open; she writes an email"
+   },
+   "end": 9.6
+  },
+  {
+   "i": 2,
+   "start": 9.6,
+   "word0": 29,
+   "v": {
+    "show": "an empty inbox, day after day; a beach chair far away with a phone face down in the sand"
+   },
+   "end": 14.19
+  },
+  {
+   "i": 3,
+   "start": 14.19,
+   "word0": 38,
+   "v": {
+    "show": "the street on Monday, the shop dark, a car pulls up, a customer reads the door"
+   },
+   "end": 18.24
+  },
+  {
+   "i": 4,
+   "start": 18.24,
+   "word0": 49,
+   "v": {
+    "show": "a customer holding a suit bag at the locked door, looking at his phone"
+   },
+   "end": 20.39
+  },
+  {
+   "i": 5,
+   "start": 20.39,
+   "word0": 57,
+   "v": {
+    "show": "her inbox: one reply; a wall calendar with nine days crossed off"
+   },
+   "end": 25.46
+  },
+  {
+   "i": 6,
+   "start": 25.46,
+   "word0": 72,
+   "v": {
+    "show": "a bus stop, Rosa with her phone: the hours screen, Monday switched to closed, saved"
+   },
+   "end": 31.01
+  },
+  {
+   "i": 7,
+   "start": 31.01,
+   "word0": 89,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 34.86
+  },
+  {
+   "i": 8,
+   "start": 34.86,
+   "word0": 102,
+   "v": {
+    "show": "feature visuals: the hours changed from a phone, services and photos edited, the owner holds the site; then the Busier lockup"
+   },
+   "end": 50.19
+  }
+ ],
+ "hook": "She asked for new holiday hours on her website. The answer took nine days.",
+ "series": "After hours",
+ "title": "Nine days",
+ "end": {}
+}

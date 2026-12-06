@@ -45,21 +45,21 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-groomer-saturday` | Wet hands | groomer | A | rendered | an AI receptionist that answers every call, online booking with your real open times, and every booking sent to your phone and your calendar |
 | `ah-bakery-order` | The cake request | bakery | D | rendered | your own website, where every request is saved and sent to you, and a chat that answers questions day and night |
 | `ah-new-barber` | Empty chairs | new | A | rendered | a website built for you, your Google profile completed, and online booking with your real open times |
-| `ah-painter-compliment` | The compliment | painter | D | built | online booking on your own website, and every customer who books asked for a review after their appointment, the same fair way, every time |
-| `ah-detailer-phone-tag` | Phone tag | detailer | A | built | online booking with your real open times, and every booking sent to your phone and your calendar |
-| `ah-florist-question` | The same question | florist | F | built | your own website, with a chat that answers day and night from your own information, and takes a message when it needs you |
-| `ah-cafe-four-minutes` | Four minutes | cafe | D | built | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
-| `ah-mover-coming-soon` | Coming soon | mover | A | built | a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you |
-| `ah-window-week-off` | The first week off | window | F | built | that answers every call in your business's name, books the work, and sends you the summary, day and night |
-| `ah-fence-robocall` | Both gloves on | fence | D | built | that answers every call in your business's name, ends robocalls quickly, books the work, and sends you the summary |
-| `ah-photographer-double` | Two families | photographer | A | built | online booking with your real open times, and every booking sent to your phone and your calendar |
-| `ah-driving-half` | The half booking | driving | F | built | online booking with your real open times, and bookings started and not finished saved too, with an alert so you can call them back |
-| `ah-tailor-nine-days` | Nine days | tailor | D | script | your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours |
-| `ah-handyman-sunday` | Sunday paperwork | handyman | A | script | your own website, and free business tools on your own page: quotes and invoices, made in a minute, sent from your phone, marked paid in one tap |
-| `ah-nails-closed-sign` | The closed sign | nail studio | F | script | online booking with your real open times, and print-ready QR codes for your bookings, so your window keeps working at night |
-| `ah-tutor-four-places` | Four places | tutor | D | script | one record per customer, wherever they came from, new customers first, one tap to call or email, and a weekly summary of who is still waiting for you |
-| `ah-carpet-stain` | The stain by the stairs | carpet cleaner | A | script | every customer who books asked for a review after their appointment, the same words for everyone, with a private way to tell you when something went wrong |
-| `ah-appliance-ten-calls` | Ten test calls | appliance repair | F | script | an AI receptionist that says it is an AI, answers from information you approved, and gets ten test calls before go-live |
-| `ah-pool-quiet-month` | The quiet month | pool service | D | script | an AI receptionist that answers every call and books the work, and a one page report on the first of every month |
-| `ah-caterer-address` | Whose name is it | caterer | A | script | a website built for you, where you own your domain, your content and your customer list from day one |
-| `ah-heating-two-ten` | Two ten in January | heating | F | script | a chat on your website that answers day and night from your own information, takes bookings, and gives urgent problems your phone number at once |
+| `ah-painter-compliment` | The compliment | painter | D | rendered | online booking on your own website, and every customer who books asked for a review after their appointment, the same fair way, every time |
+| `ah-detailer-phone-tag` | Phone tag | detailer | A | rendered | online booking with your real open times, and every booking sent to your phone and your calendar |
+| `ah-florist-question` | The same question | florist | F | rendered | your own website, with a chat that answers day and night from your own information, and takes a message when it needs you |
+| `ah-cafe-four-minutes` | Four minutes | cafe | D | rendered | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
+| `ah-mover-coming-soon` | Coming soon | mover | A | rendered | a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you |
+| `ah-window-week-off` | The first week off | window | F | rendered | that answers every call in your business's name, books the work, and sends you the summary, day and night |
+| `ah-fence-robocall` | Both gloves on | fence | D | rendered | that answers every call in your business's name, ends robocalls quickly, books the work, and sends you the summary |
+| `ah-photographer-double` | Two families | photographer | A | rendered | online booking with your real open times, and every booking sent to your phone and your calendar |
+| `ah-driving-half` | The half booking | driving | F | rendered | online booking with your real open times, and bookings started and not finished saved too, with an alert so you can call them back |
+| `ah-tailor-nine-days` | Nine days | tailor | D | voiced | your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours |
+| `ah-handyman-sunday` | Sunday paperwork | handyman | A | voiced | your own website, and free business tools on your own page: quotes and invoices, made in a minute, sent from your phone, marked paid in one tap |
+| `ah-nails-closed-sign` | The closed sign | nail studio | F | voiced | online booking with your real open times, and print-ready QR codes for your bookings, so your window keeps working at night |
+| `ah-tutor-four-places` | Four places | tutor | D | voiced | one record per customer, wherever they came from, new customers first, one tap to call or email, and a weekly summary of who is still waiting for you |
+| `ah-carpet-stain` | The stain by the stairs | carpet cleaner | A | voiced | every customer who books asked for a review after their appointment, the same words for everyone, with a private way to tell you when something went wrong |
+| `ah-appliance-ten-calls` | Ten test calls | appliance repair | F | voiced | an AI receptionist that says it is an AI, answers from information you approved, and gets ten test calls before go-live |
+| `ah-pool-quiet-month` | The quiet month | pool service | D | voiced | an AI receptionist that answers every call and books the work, and a one page report on the first of every month |
+| `ah-caterer-address` | Whose name is it | caterer | A | voiced | a website built for you, where you own your domain, your content and your customer list from day one |
+| `ah-heating-two-ten` | Two ten in January | heating | F | voiced | a chat on your website that answers day and night from your own information, takes bookings, and gives urgent problems your phone number at once |

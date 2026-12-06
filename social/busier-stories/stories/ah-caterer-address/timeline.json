@@ -1,0 +1,992 @@
+{
+ "duration": 55.083,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "Monday",
+   "start": 0.7,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 1.18,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "March.",
+   "start": 1.34,
+   "end": 2.07,
+   "beat": 0
+  },
+  {
+   "w": "A",
+   "start": 2.09,
+   "end": 2.21,
+   "beat": 0
+  },
+  {
+   "w": "caterer",
+   "start": 2.14,
+   "end": 2.86,
+   "beat": 0
+  },
+  {
+   "w": "opens",
+   "start": 2.88,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 3.1,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "laptop",
+   "start": 3.26,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 3.82,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "change",
+   "start": 3.98,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "one",
+   "start": 4.3,
+   "end": 4.56,
+   "beat": 0
+  },
+  {
+   "w": "photo",
+   "start": 4.58,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 4.94,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 5.1,
+   "end": 5.24,
+   "beat": 0
+  },
+  {
+   "w": "website.",
+   "start": 5.26,
+   "end": 6.16,
+   "beat": 0
+  },
+  {
+   "w": "She",
+   "start": 6.18,
+   "end": 6.38,
+   "beat": 1
+  },
+  {
+   "w": "cannot",
+   "start": 6.4,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "log",
+   "start": 6.86,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "in.",
+   "start": 7.1,
+   "end": 7.82,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 7.84,
+   "end": 7.96,
+   "beat": 1
+  },
+  {
+   "w": "man",
+   "start": 7.934,
+   "end": 8.154,
+   "beat": 1
+  },
+  {
+   "w": "who",
+   "start": 8.174,
+   "end": 8.314,
+   "beat": 1
+  },
+  {
+   "w": "built",
+   "start": 8.334,
+   "end": 8.634,
+   "beat": 1
+  },
+  {
+   "w": "it",
+   "start": 8.654,
+   "end": 8.874,
+   "beat": 1
+  },
+  {
+   "w": "has",
+   "start": 8.894,
+   "end": 9.034,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.054,
+   "end": 9.194,
+   "beat": 1
+  },
+  {
+   "w": "password,",
+   "start": 9.214,
+   "end": 9.834,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.854,
+   "end": 10.01,
+   "beat": 1
+  },
+  {
+   "w": "files,",
+   "start": 10.03,
+   "end": 10.634,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 10.654,
+   "end": 10.874,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 10.894,
+   "end": 11.034,
+   "beat": 1
+  },
+  {
+   "w": "web",
+   "start": 11.054,
+   "end": 11.274,
+   "beat": 1
+  },
+  {
+   "w": "address.",
+   "start": 11.294,
+   "end": 12.13,
+   "beat": 1
+  },
+  {
+   "w": "Her",
+   "start": 12.15,
+   "end": 12.314,
+   "beat": 2
+  },
+  {
+   "w": "name",
+   "start": 12.334,
+   "end": 12.554,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.574,
+   "end": 12.714,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 12.734,
+   "end": 12.874,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 12.894,
+   "end": 13.034,
+   "beat": 2
+  },
+  {
+   "w": "van.",
+   "start": 13.054,
+   "end": 13.514,
+   "beat": 2
+  },
+  {
+   "w": "On",
+   "start": 13.534,
+   "end": 13.654,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 13.614,
+   "end": 13.754,
+   "beat": 2
+  },
+  {
+   "w": "aprons.",
+   "start": 13.774,
+   "end": 14.5,
+   "beat": 2
+  },
+  {
+   "w": "On",
+   "start": 14.52,
+   "end": 14.794,
+   "beat": 2
+  },
+  {
+   "w": "five",
+   "start": 14.814,
+   "end": 15.12,
+   "beat": 2
+  },
+  {
+   "w": "hundred",
+   "start": 15.14,
+   "end": 15.53,
+   "beat": 2
+  },
+  {
+   "w": "business",
+   "start": 15.55,
+   "end": 15.92,
+   "beat": 2
+  },
+  {
+   "w": "cards.",
+   "start": 15.94,
+   "end": 16.74,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 16.76,
+   "end": 16.943,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 16.963,
+   "end": 17.103,
+   "beat": 3
+  },
+  {
+   "w": "paper,",
+   "start": 17.123,
+   "end": 17.75,
+   "beat": 3
+  },
+  {
+   "w": "her",
+   "start": 17.77,
+   "end": 17.89,
+   "beat": 3
+  },
+  {
+   "w": "web",
+   "start": 17.843,
+   "end": 18.143,
+   "beat": 3
+  },
+  {
+   "w": "address",
+   "start": 18.163,
+   "end": 18.623,
+   "beat": 3
+  },
+  {
+   "w": "belongs",
+   "start": 18.643,
+   "end": 19.11,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 19.13,
+   "end": 19.94,
+   "beat": 3
+  },
+  {
+   "w": "him.",
+   "start": 19.96,
+   "end": 20.08,
+   "beat": 3
+  },
+  {
+   "w": "He",
+   "start": 19.98,
+   "end": 20.1,
+   "beat": 4
+  },
+  {
+   "w": "wants",
+   "start": 20.003,
+   "end": 20.303,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 20.323,
+   "end": 20.47,
+   "beat": 4
+  },
+  {
+   "w": "fee",
+   "start": 20.49,
+   "end": 20.72,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 20.74,
+   "end": 20.863,
+   "beat": 4
+  },
+  {
+   "w": "hand",
+   "start": 20.883,
+   "end": 21.103,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 21.123,
+   "end": 21.28,
+   "beat": 4
+  },
+  {
+   "w": "over.",
+   "start": 21.3,
+   "end": 21.82,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 21.84,
+   "end": 22.063,
+   "beat": 4
+  },
+  {
+   "w": "pays.",
+   "start": 22.083,
+   "end": 22.67,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 22.69,
+   "end": 22.943,
+   "beat": 4
+  },
+  {
+   "w": "has",
+   "start": 22.963,
+   "end": 23.103,
+   "beat": 4
+  },
+  {
+   "w": "no",
+   "start": 23.123,
+   "end": 23.263,
+   "beat": 4
+  },
+  {
+   "w": "choice.",
+   "start": 23.283,
+   "end": 23.94,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 23.96,
+   "end": 24.184,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 24.204,
+   "end": 24.37,
+   "beat": 5
+  },
+  {
+   "w": "an",
+   "start": 24.39,
+   "end": 24.51,
+   "beat": 5
+  },
+  {
+   "w": "old",
+   "start": 24.524,
+   "end": 24.744,
+   "beat": 5
+  },
+  {
+   "w": "story,",
+   "start": 24.764,
+   "end": 25.384,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 25.404,
+   "end": 25.544,
+   "beat": 5
+  },
+  {
+   "w": "nobody",
+   "start": 25.564,
+   "end": 26.024,
+   "beat": 5
+  },
+  {
+   "w": "warns",
+   "start": 26.044,
+   "end": 26.504,
+   "beat": 5
+  },
+  {
+   "w": "you.",
+   "start": 26.524,
+   "end": 27.13,
+   "beat": 5
+  },
+  {
+   "w": "Her",
+   "start": 27.15,
+   "end": 27.304,
+   "beat": 6
+  },
+  {
+   "w": "next",
+   "start": 27.324,
+   "end": 27.56,
+   "beat": 6
+  },
+  {
+   "w": "website",
+   "start": 27.58,
+   "end": 28.184,
+   "beat": 6
+  },
+  {
+   "w": "comes",
+   "start": 28.204,
+   "end": 28.424,
+   "beat": 6
+  },
+  {
+   "w": "with",
+   "start": 28.444,
+   "end": 28.664,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 28.684,
+   "end": 28.904,
+   "beat": 6
+  },
+  {
+   "w": "line",
+   "start": 28.924,
+   "end": 29.224,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 29.244,
+   "end": 29.384,
+   "beat": 6
+  },
+  {
+   "w": "writing:",
+   "start": 29.404,
+   "end": 30.09,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 30.11,
+   "end": 30.23,
+   "beat": 6
+  },
+  {
+   "w": "domain,",
+   "start": 30.204,
+   "end": 30.904,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 30.924,
+   "end": 31.064,
+   "beat": 6
+  },
+  {
+   "w": "content",
+   "start": 31.084,
+   "end": 31.624,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 31.644,
+   "end": 31.784,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 31.804,
+   "end": 31.944,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 31.964,
+   "end": 32.424,
+   "beat": 6
+  },
+  {
+   "w": "list",
+   "start": 32.444,
+   "end": 32.744,
+   "beat": 6
+  },
+  {
+   "w": "are",
+   "start": 32.764,
+   "end": 32.95,
+   "beat": 6
+  },
+  {
+   "w": "hers,",
+   "start": 32.97,
+   "end": 33.51,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 33.53,
+   "end": 33.908,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 33.928,
+   "end": 34.228,
+   "beat": 6
+  },
+  {
+   "w": "one.",
+   "start": 34.248,
+   "end": 34.9,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 34.92,
+   "end": 35.04,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 35.048,
+   "end": 35.74,
+   "beat": 7
+  },
+  {
+   "w": "never",
+   "start": 35.76,
+   "end": 36.148,
+   "beat": 7
+  },
+  {
+   "w": "build",
+   "start": 36.168,
+   "end": 36.468,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 36.488,
+   "end": 36.628,
+   "beat": 7
+  },
+  {
+   "w": "business",
+   "start": 36.648,
+   "end": 37.028,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 37.048,
+   "end": 37.32,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 37.34,
+   "end": 37.46,
+   "beat": 7
+  },
+  {
+   "w": "address",
+   "start": 37.448,
+   "end": 37.908,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 37.928,
+   "end": 38.148,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 38.168,
+   "end": 38.388,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 38.408,
+   "end": 38.628,
+   "beat": 7
+  },
+  {
+   "w": "own.",
+   "start": 38.648,
+   "end": 39.35,
+   "beat": 7
+  },
+  {
+   "w": "Who",
+   "start": 39.37,
+   "end": 39.508,
+   "beat": 8
+  },
+  {
+   "w": "owns",
+   "start": 39.528,
+   "end": 39.748,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 39.768,
+   "end": 39.908,
+   "beat": 8
+  },
+  {
+   "w": "web",
+   "start": 39.928,
+   "end": 40.148,
+   "beat": 8
+  },
+  {
+   "w": "address",
+   "start": 40.168,
+   "end": 40.548,
+   "beat": 8
+  },
+  {
+   "w": "tonight?",
+   "start": 40.568,
+   "end": 41.38,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 41.4,
+   "end": 41.52,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.469,
+   "end": 41.609,
+   "beat": 8
+  },
+  {
+   "w": "caterer,",
+   "start": 41.629,
+   "end": 42.27,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 42.29,
+   "end": 42.969,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 42.989,
+   "end": 43.129,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 43.149,
+   "end": 43.53,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 43.55,
+   "end": 44.09,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 44.11,
+   "end": 44.249,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 44.269,
+   "end": 44.729,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 44.749,
+   "end": 45.049,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 45.069,
+   "end": 45.209,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 45.229,
+   "end": 45.64,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 45.66,
+   "end": 45.849,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 45.869,
+   "end": 46.089,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 46.109,
+   "end": 46.329,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.349,
+   "end": 46.489,
+   "beat": 8
+  },
+  {
+   "w": "domain,",
+   "start": 46.509,
+   "end": 47.129,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.149,
+   "end": 47.369,
+   "beat": 8
+  },
+  {
+   "w": "content",
+   "start": 47.389,
+   "end": 48.009,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.029,
+   "end": 48.249,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 48.269,
+   "end": 48.409,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 48.429,
+   "end": 48.889,
+   "beat": 8
+  },
+  {
+   "w": "list",
+   "start": 48.909,
+   "end": 49.209,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 49.229,
+   "end": 49.449,
+   "beat": 8
+  },
+  {
+   "w": "day",
+   "start": 49.469,
+   "end": 49.689,
+   "beat": 8
+  },
+  {
+   "w": "one.",
+   "start": 49.709,
+   "end": 50.38,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.4,
+   "end": 51.6,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a catering kitchen in the morning, trays on the steel table, the caterer at a laptop, tag Example"
+   },
+   "end": 6.18
+  },
+  {
+   "i": 1,
+   "start": 6.18,
+   "word0": 18,
+   "v": {
+    "show": "the laptop: a locked page; a key far away in someone else's hand"
+   },
+   "end": 12.15
+  },
+  {
+   "i": 2,
+   "start": 12.15,
+   "word0": 36,
+   "v": {
+    "show": "the van outside with her name, an apron on a hook, a box of cards"
+   },
+   "end": 16.76
+  },
+  {
+   "i": 3,
+   "start": 16.76,
+   "word0": 50,
+   "v": {
+    "show": "close on the laptop: her address with a lock on it"
+   },
+   "end": 19.98
+  },
+  {
+   "i": 4,
+   "start": 19.98,
+   "word0": 59,
+   "v": {
+    "show": "an email with a fee; she closes her eyes and pays"
+   },
+   "end": 23.96
+  },
+  {
+   "i": 5,
+   "start": 23.96,
+   "word0": 73,
+   "v": {
+    "show": "the row of other small shops on the street, each with its own address"
+   },
+   "end": 27.15
+  },
+  {
+   "i": 6,
+   "start": 27.15,
+   "word0": 82,
+   "v": {
+    "show": "a page with one line marked; the key now in her own hand"
+   },
+   "end": 34.92
+  },
+  {
+   "i": 7,
+   "start": 34.92,
+   "word0": 104,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 39.37
+  },
+  {
+   "i": 8,
+   "start": 39.37,
+   "word0": 117,
+   "v": {
+    "show": "feature visuals: the website built for her, the domain, content and customer list marked as hers; then the Busier lockup"
+   },
+   "end": 52.283
+  }
+ ],
+ "hook": "Her name was on the van and the aprons. Her web address belonged to someone else.",
+ "series": "After hours",
+ "title": "Whose name is it",
+ "end": {}
+}

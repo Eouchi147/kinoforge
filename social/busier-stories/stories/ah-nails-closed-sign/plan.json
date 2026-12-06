@@ -1,0 +1,1384 @@
+{
+ "episode": "ah-nails-closed-sign",
+ "accent": "#d9508f",
+ "handheld": 1.0,
+ "cast": {
+  "dana": {
+   "seed": 19,
+   "hair": "ponytail",
+   "skin": 4,
+   "hairCol": 3,
+   "top": "#3f8a96",
+   "bottom": "#2a3150"
+  },
+  "p2": {
+   "seed": 73,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 5,
+   "top": "#e9b44c",
+   "bottom": "#3a3f4a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "8:40",
+   "icon": "moon"
+  },
+  {
+   "at": "b2:But",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -140,
+       150,
+       1.1
+      ],
+      "to": [
+       0,
+       110,
+       1.26
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": -180,
+       "y": 1340,
+       "pose": "stand",
+       "move": {
+        "at": "walks",
+        "to": [
+         470,
+         1340
+        ],
+        "dur": 2.3
+       },
+       "poses": [
+        {
+         "at": "stops",
+         "pose": "point"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -220,
+       60,
+       1.36
+      ],
+      "to": [
+       -120,
+       30,
+       1.5
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": 470,
+       "y": 1340,
+       "pose": "point"
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       30,
+       1.5
+      ],
+      "to": [
+       -110,
+       24,
+       1.58
+      ]
+     }
+    },
+    {
+     "at": "But",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": 470,
+       "y": 1340,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "tomorrow",
+         "pose": "phone"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       165,
+       60,
+       2.0
+      ],
+      "to": [
+       170,
+       50,
+       2.15
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": 470,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -330,
+       130,
+       1.3
+      ],
+      "to": [
+       330,
+       130,
+       1.3
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": 470,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       120,
+       90,
+       1.7
+      ],
+      "to": [
+       165,
+       190,
+       2.5
+      ],
+      "ease": "inOut"
+     },
+     "events": [
+      {
+       "at": "card",
+       "do": "n:card"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": 560,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       20,
+       1.5
+      ],
+      "to": [
+       -10,
+       14,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "dana",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "scan",
+      "label": "booking page"
+     },
+     "events": [
+      {
+       "at": "at",
+       "do": "found"
+      }
+     ]
+    },
+    {
+     "at": "The",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": 560,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       14,
+       1.56
+      ],
+      "to": [
+       0,
+       8,
+       1.62
+      ]
+     },
+     "insert": {
+      "hand": "dana",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "booking",
+      "title": "Nail studio",
+      "icon": "cal",
+      "accent": "#d9508f",
+      "pickIndex": 2,
+      "taken": [
+       0,
+       4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": 560,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       8,
+       1.62
+      ],
+      "to": [
+       6,
+       4,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": "dana",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "booking",
+      "title": "Nail studio",
+      "icon": "cal",
+      "accent": "#d9508f",
+      "pickIndex": 2,
+      "taken": [
+       0,
+       4
+      ]
+     },
+     "events": [
+      {
+       "at": "picks",
+       "do": "pick"
+      },
+      {
+       "at": "two",
+       "do": "tap"
+      },
+      {
+       "at": "o'clock",
+       "do": "booked"
+      }
+     ],
+     "stamp": {
+      "at": "o'clock",
+      "text": "Booked",
+      "x": 300,
+      "y": 620,
+      "color": "#23a26b",
+      "after": 6
+     }
+    },
+    {
+     "at": "walks",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dana",
+       "x": 560,
+       "y": 1340,
+       "pose": "walk",
+       "move": {
+        "at": "walks",
+        "to": [
+         1400,
+         1340
+        ],
+        "dur": 2.6
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       100,
+       1.3
+      ],
+      "to": [
+       20,
+       90,
+       1.34
+      ],
+      "moves": [
+       {
+        "at": "Inside",
+        "to": [
+         -10,
+         40,
+         1.7
+        ],
+        "dur": 1.4
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1420,
+      "moonX": 720,
+      "moonY": 430,
+      "seed": 29,
+      "tint": "#d9508f"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "closed",
+       "book"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "p2",
+       "x": -200,
+       "y": 1345,
+       "pose": "walk",
+       "move": {
+        "at": "beat",
+        "to": [
+         1300,
+         1345
+        ],
+        "dur": 4.6
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       140,
+       1.2
+      ],
+      "to": [
+       -60,
+       120,
+       1.14
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       120,
+       1.14
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "online",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Nail studio",
+      "icon": "cal",
+      "accent": "#d9508f",
+      "pickIndex": 2,
+      "taken": [
+       0,
+       4
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "online booking with your real open times",
+      "size": 40
+     },
+     "events": [
+      {
+       "at": "real",
+       "do": "pick"
+      },
+      {
+       "at": "open",
+       "do": "tap"
+      },
+      {
+       "at": "times",
+       "do": "booked"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "scan",
+      "label": "booking page",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "print-ready QR codes for your bookings",
+      "size": 42
+     },
+     "events": [
+      {
+       "at": "codes",
+       "do": "found"
+      }
+     ]
+    },
+    {
+     "at": "so",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       170,
+       1010
+      ],
+      "moonX": 900,
+      "seed": 47,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#4f5a6a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "n",
+        "x": 260,
+        "w": 560,
+        "sign": "Nail studio",
+        "trade": "nails",
+        "awning": "#d9508f",
+        "awning2": "#fbeef4",
+        "facade": "#5a5068",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "card": true
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       150,
+       150,
+       1.7
+      ],
+      "to": [
+       165,
+       185,
+       2.3
+      ],
+      "ease": "inOut"
+     },
+     "label": {
+      "text": "your window keeps working at night",
+      "size": 44
+     },
+     "events": [
+      {
+       "at": "so",
+       "do": "n:card"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 41,
+      "tint": "#d9508f"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

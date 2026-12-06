@@ -87,7 +87,8 @@ export function compile(plan, tl) {
       const todKeysT = (sh.todKeys || []).map((k) => Object.assign({}, k, { tod: todVal(k.tod, ctx), t: R(k.at, bi, ctx) - lead(k) }));
       const stamp = sh.stamp ? Object.assign({}, sh.stamp, { t: R(sh.stamp.at, bi, ctx) - lead(sh.stamp) }) : null;
       const card = sh.card ? Object.assign({}, sh.card, { t: sh.card.at ? R(sh.card.at, bi, ctx) - lead(sh.card) : null }) : null;
-      shots.push(Object.assign({}, sh, { beat: bi, idx: shots.length, t0, in: Object.assign({ dur: 0.5 }, tin, { to: rewindTo }), insert: ins, events, people, moves, label, card, todKeysT, stamp }));
+      const stamps = (sh.stamps || []).map((q) => Object.assign({}, q, { t: R(q.at, bi, ctx) - lead(q) }));
+      shots.push(Object.assign({}, sh, { beat: bi, idx: shots.length, t0, in: Object.assign({ dur: 0.5 }, tin, { to: rewindTo }), insert: ins, events, people, moves, label, card, todKeysT, stamp, stamps }));
     });
   });
   for (let i = 0; i < shots.length; i++) {
@@ -259,6 +260,7 @@ function drawShot(sh, t, extra) {
     featureLabel(sh.label.text, t - sh.label.t, { out: keep ? -1 : t - sh.t1, y: sh.label.y || 330, size: sh.label.size || 54 });
   }
   if (sh.stamp) stamp(sh.stamp, t - sh.stamp.t, t);
+  for (const q of sh.stamps || []) stamp(q, t - q.t, t);
   if (sh.card && sh.card.type === 'lesson') lessonCard({ t0: sh.card.t, words: CP.lessonWords, accent: PLAN.accent, key: sh.card.key, size: sh.card.size }, t);
   if (sh.card && sh.card.type === 'lockup') lockup(t - (CP.url - 2 / FPS), t, sh.card);
 }

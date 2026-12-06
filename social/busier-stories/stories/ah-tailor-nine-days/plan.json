@@ -1,0 +1,1330 @@
+{
+ "episode": "ah-tailor-nine-days",
+ "accent": "#4a6fb5",
+ "handheld": 1.5,
+ "cast": {
+  "rosa": {
+   "seed": 12,
+   "hair": "bun",
+   "skin": 3,
+   "hairCol": 1,
+   "top": "#b98a8f",
+   "bottom": "#2f3a55",
+   "apron": "#f4efe6"
+  },
+  "c1": {
+   "seed": 44,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 0,
+   "top": "#5a9a8a",
+   "bottom": "#2b2f3c"
+  },
+  "c2": {
+   "seed": 51,
+   "hair": "long",
+   "skin": 5,
+   "hairCol": 2,
+   "top": "#e2ad4b",
+   "bottom": "#3a4660"
+  },
+  "c3": {
+   "seed": 67,
+   "hair": "buzz",
+   "skin": 2,
+   "hairCol": 0,
+   "top": "#d9624a",
+   "bottom": "#3d4a5a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Tuesday",
+   "icon": "sun"
+  },
+  {
+   "at": "b1:So",
+   "hide": true
+  },
+  {
+   "at": "b2:beat",
+   "text": "Wednesday",
+   "icon": "sun"
+  },
+  {
+   "at": "b2:Friday",
+   "text": "Friday",
+   "icon": "sun"
+  },
+  {
+   "at": "b2:He",
+   "hide": true
+  },
+  {
+   "at": "b3:beat",
+   "text": "Monday",
+   "icon": "sun"
+  },
+  {
+   "at": "b4:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "tailor",
+      "tod": "day",
+      "accent": "#34425f",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 520,
+      "phoneX": 650,
+      "outside": 2
+     },
+     "people": [
+      {
+       "who": "rosa",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -235,
+       1.05
+      ],
+      "to": [
+       -36,
+       -240,
+       1.09
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "tailor",
+        "to": [
+         -60,
+         -215,
+         1.4
+        ],
+        "dur": 1.2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "tailor",
+      "tod": "day",
+      "accent": "#34425f",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 520,
+      "phoneX": 650,
+      "outside": 2
+     },
+     "people": [
+      {
+       "who": "rosa",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -160,
+       -210,
+       1.5
+      ],
+      "to": [
+       -152,
+       -216,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "rosa",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "hours",
+      "title": "Tailor shop",
+      "sub": "hours",
+      "row": 0,
+      "rowLabel": "Monday",
+      "accent": "#4a6fb5"
+     }
+    },
+    {
+     "at": "So",
+     "place": "counter",
+     "set": {
+      "variant": "tailor",
+      "tod": "day",
+      "accent": "#34425f",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 520,
+      "phoneX": 650,
+      "outside": 2
+     },
+     "people": [
+      {
+       "who": "rosa",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -100,
+       -215,
+       1.45
+      ],
+      "to": [
+       -150,
+       -205,
+       1.68
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "tailor",
+      "tod": "dusk",
+      "accent": "#34425f",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 520,
+      "phoneX": 650,
+      "outside": 2
+     },
+     "people": [
+      {
+       "who": "rosa",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -160,
+       -210,
+       1.5
+      ],
+      "to": [
+       -152,
+       -216,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "rosa",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "email",
+      "from": "His reply",
+      "subject": "nine days later",
+      "badge": "fixed",
+      "icon": "mail",
+      "accent": "#4a6fb5"
+     },
+     "stamps": [
+      {
+       "at": "nothing",
+       "text": "nothing",
+       "x": 270,
+       "y": 640,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 50
+      },
+      {
+       "at": "nothing#2",
+       "text": "nothing",
+       "x": 300,
+       "y": 790,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 50
+      }
+     ]
+    },
+    {
+     "at": "He",
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "beach": true,
+      "tod": "day",
+      "horizon": 1040,
+      "sunX": 280,
+      "sunY": 420,
+      "umbrella": "#e0483d"
+     },
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.0
+      ],
+      "to": [
+       120,
+       260,
+       1.3
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "holiday",
+       "do": "bp:buzz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "t",
+        "x": 260,
+        "w": 560,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#4a6fb5",
+        "awning2": "#f4efe6",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ],
+      "car": {
+       "x": -40,
+       "y": 1650,
+       "z": 1.12,
+       "body": "#c9d2dc",
+       "stripe": "#8a93a6",
+       "sign": false
+      }
+     },
+     "people": [
+      {
+       "who": "c1",
+       "x": 120,
+       "y": 1330,
+       "pose": "stand",
+       "move": {
+        "at": "three",
+        "to": [
+         560,
+         1330
+        ],
+        "dur": 2.2
+       }
+      },
+      {
+       "who": "c2",
+       "x": -60,
+       "y": 1342,
+       "pose": "stand",
+       "phase": 1.3,
+       "move": {
+        "at": "customers",
+        "to": [
+         400,
+         1342
+        ],
+        "dur": 2.4
+       }
+      },
+      {
+       "who": "c3",
+       "x": 1260,
+       "y": 1336,
+       "pose": "stand",
+       "flip": 1,
+       "phase": 2.1,
+       "move": {
+        "at": "drive",
+        "to": [
+         880,
+         1336
+        ],
+        "dur": 2.0
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       130,
+       1.12
+      ],
+      "to": [
+       40,
+       100,
+       1.3
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "t",
+        "x": 260,
+        "w": 560,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#4a6fb5",
+        "awning2": "#f4efe6",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "c1",
+       "x": 560,
+       "y": 1330,
+       "pose": "phone"
+      },
+      {
+       "who": "c2",
+       "x": 400,
+       "y": 1342,
+       "pose": "stand",
+       "phase": 1.3
+      },
+      {
+       "who": "c3",
+       "x": 880,
+       "y": 1336,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 2.1
+      }
+     ],
+     "cam": {
+      "from": [
+       130,
+       -10,
+       1.7
+      ],
+      "to": [
+       150,
+       -20,
+       1.85
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "tailor",
+      "tod": "day",
+      "accent": "#34425f",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 520,
+      "phoneX": 650,
+      "outside": 2
+     },
+     "people": [
+      {
+       "who": "rosa",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "over",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -160,
+       -210,
+       1.5
+      ],
+      "to": [
+       -152,
+       -216,
+       1.58
+      ]
+     },
+     "insert": {
+      "hand": "rosa",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "email",
+      "from": "His reply",
+      "subject": "nine days later",
+      "badge": "fixed",
+      "icon": "mail",
+      "accent": "#4a6fb5"
+     },
+     "events": [
+      {
+       "at": "reply",
+       "do": "arrive"
+      }
+     ],
+     "stamp": {
+      "at": "nine",
+      "text": "nine days later",
+      "x": 300,
+      "y": 620,
+      "color": "#4a6fb5",
+      "icon": false,
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.6,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#141a2c"
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       1040
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "u0",
+        "x": -330,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5a5560",
+        "doorSign": "Open",
+        "lit": 0.8
+       },
+       {
+        "id": "u1",
+        "x": 260,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#4f5a66",
+        "doorSign": "Closed",
+        "lit": 0.2
+       },
+       {
+        "id": "u2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.8
+       }
+      ],
+      "stop": {
+       "x": 300,
+       "color": "#4a6fb5"
+      }
+     },
+     "people": [
+      {
+       "who": "rosa",
+       "x": 250,
+       "y": 1345,
+       "z": 1.03,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -300,
+       60,
+       1.25
+      ],
+      "to": [
+       -250,
+       40,
+       1.4
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "from",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       1040
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "u0",
+        "x": -330,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#5a5560",
+        "doorSign": "Open",
+        "lit": 0.8
+       },
+       {
+        "id": "u1",
+        "x": 260,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#c8507a",
+        "facade": "#4f5a66",
+        "doorSign": "Closed",
+        "lit": 0.2
+       },
+       {
+        "id": "u2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.8
+       }
+      ],
+      "stop": {
+       "x": 300,
+       "color": "#4a6fb5"
+      }
+     },
+     "people": [
+      {
+       "who": "rosa",
+       "x": 250,
+       "y": 1345,
+       "z": 1.03,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "minute",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -250,
+       40,
+       1.4
+      ],
+      "to": [
+       -240,
+       30,
+       1.48
+      ]
+     },
+     "insert": {
+      "hand": "rosa",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "hours",
+      "title": "Tailor shop",
+      "sub": "hours",
+      "row": 0,
+      "rowLabel": "Monday",
+      "accent": "#4a6fb5",
+      "savedLabel": "one minute"
+     },
+     "events": [
+      {
+       "at": "phone",
+       "do": "flip"
+      },
+      {
+       "at": "one",
+       "do": "save"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "dusk",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 12,
+      "tint": "#4a6fb5"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "middleman",
+       "truth"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0
+       },
+       {
+        "id": "t",
+        "x": 260,
+        "w": 560,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#4a6fb5",
+        "awning2": "#f4efe6",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -120,
+       140,
+       1.2
+      ],
+      "to": [
+       -60,
+       120,
+       1.14
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0
+       },
+       {
+        "id": "t",
+        "x": 260,
+        "w": 560,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#4a6fb5",
+        "awning2": "#f4efe6",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "dawn",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       120,
+       1.14
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "t:lit"
+      }
+     ]
+    },
+    {
+     "at": "your#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0
+       },
+       {
+        "id": "t",
+        "x": 260,
+        "w": 560,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#4a6fb5",
+        "awning2": "#f4efe6",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "hours",
+      "title": "Tailor shop",
+      "sub": "hours",
+      "row": 0,
+      "rowLabel": "Monday",
+      "accent": "#4a6fb5",
+      "savedLabel": "any time",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your own website, where you change your hours",
+      "size": 38
+     },
+     "events": [
+      {
+       "at": "hours#2",
+       "do": "flip"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "services",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0
+       },
+       {
+        "id": "t",
+        "x": 260,
+        "w": 560,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#4a6fb5",
+        "awning2": "#f4efe6",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "Tailor shop",
+      "icon": "globe",
+      "accent": "#4a6fb5",
+      "rows": [
+       {
+        "label": "services",
+        "ev": "r0"
+       },
+       {
+        "label": "prices",
+        "ev": "r1"
+       },
+       {
+        "label": "photos",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "services, prices and photos, any time",
+      "size": 40
+     },
+     "events": [
+      {
+       "at": "services",
+       "do": "r0",
+       "after": 4
+      },
+      {
+       "at": "prices",
+       "do": "r1"
+      },
+      {
+       "at": "photos",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0
+       },
+       {
+        "id": "t",
+        "x": 260,
+        "w": 560,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#4a6fb5",
+        "awning2": "#f4efe6",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "Tailor shop",
+      "icon": "globe",
+      "accent": "#4a6fb5",
+      "rows": [
+       {
+        "label": "domain",
+        "ev": "r0"
+       },
+       {
+        "label": "content",
+        "ev": "r1"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your domain and content stay yours",
+      "size": 44
+     },
+     "events": [
+      {
+       "at": "domain",
+       "do": "r0"
+      },
+      {
+       "at": "content",
+       "do": "r1"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 31,
+      "tint": "#4a6fb5",
+      "sunX": 760,
+      "sunY": 640
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

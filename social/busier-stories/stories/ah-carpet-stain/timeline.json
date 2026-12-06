@@ -1,0 +1,998 @@
+{
+ "duration": 56.722,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "Friday",
+   "start": 0.62,
+   "end": 1.14,
+   "beat": 0
+  },
+  {
+   "w": "afternoon.",
+   "start": 1.16,
+   "end": 2.02,
+   "beat": 0
+  },
+  {
+   "w": "A",
+   "start": 2.04,
+   "end": 2.16,
+   "beat": 0
+  },
+  {
+   "w": "carpet",
+   "start": 2.15,
+   "end": 2.58,
+   "beat": 0
+  },
+  {
+   "w": "cleaner",
+   "start": 2.6,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "packs",
+   "start": 2.94,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "up",
+   "start": 3.26,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 3.42,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "hoses",
+   "start": 3.58,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 4.06,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "says:",
+   "start": 4.22,
+   "end": 4.63,
+   "beat": 0
+  },
+  {
+   "w": "all",
+   "start": 4.65,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "done.",
+   "start": 4.94,
+   "end": 5.7,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 5.72,
+   "end": 5.84,
+   "beat": 1
+  },
+  {
+   "w": "customer",
+   "start": 5.82,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "smiles",
+   "start": 6.38,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.86,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "pays.",
+   "start": 7.02,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "Then",
+   "start": 7.82,
+   "end": 8.158,
+   "beat": 1
+  },
+  {
+   "w": "she",
+   "start": 8.178,
+   "end": 8.318,
+   "beat": 1
+  },
+  {
+   "w": "finds",
+   "start": 8.338,
+   "end": 8.638,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 8.658,
+   "end": 8.878,
+   "beat": 1
+  },
+  {
+   "w": "stain",
+   "start": 8.898,
+   "end": 9.438,
+   "beat": 1
+  },
+  {
+   "w": "he",
+   "start": 9.458,
+   "end": 9.598,
+   "beat": 1
+  },
+  {
+   "w": "missed,",
+   "start": 9.618,
+   "end": 10.078,
+   "beat": 1
+  },
+  {
+   "w": "by",
+   "start": 10.098,
+   "end": 10.238,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 10.258,
+   "end": 10.398,
+   "beat": 1
+  },
+  {
+   "w": "stairs.",
+   "start": 10.418,
+   "end": 11.26,
+   "beat": 1
+  },
+  {
+   "w": "She",
+   "start": 11.28,
+   "end": 11.518,
+   "beat": 2
+  },
+  {
+   "w": "does",
+   "start": 11.538,
+   "end": 11.82,
+   "beat": 2
+  },
+  {
+   "w": "not",
+   "start": 11.84,
+   "end": 11.96,
+   "beat": 2
+  },
+  {
+   "w": "call.",
+   "start": 11.938,
+   "end": 12.48,
+   "beat": 2
+  },
+  {
+   "w": "Most",
+   "start": 12.5,
+   "end": 12.9,
+   "beat": 2
+  },
+  {
+   "w": "people",
+   "start": 12.92,
+   "end": 13.118,
+   "beat": 2
+  },
+  {
+   "w": "never",
+   "start": 13.138,
+   "end": 13.438,
+   "beat": 2
+  },
+  {
+   "w": "do.",
+   "start": 13.458,
+   "end": 14.01,
+   "beat": 2
+  },
+  {
+   "w": "They",
+   "start": 14.03,
+   "end": 14.158,
+   "beat": 3
+  },
+  {
+   "w": "tell",
+   "start": 14.178,
+   "end": 14.398,
+   "beat": 3
+  },
+  {
+   "w": "their",
+   "start": 14.418,
+   "end": 14.57,
+   "beat": 3
+  },
+  {
+   "w": "sister.",
+   "start": 14.59,
+   "end": 15.17,
+   "beat": 3
+  },
+  {
+   "w": "They",
+   "start": 15.19,
+   "end": 15.31,
+   "beat": 3
+  },
+  {
+   "w": "tell",
+   "start": 15.31,
+   "end": 15.438,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 15.458,
+   "end": 15.598,
+   "beat": 3
+  },
+  {
+   "w": "neighbours.",
+   "start": 15.618,
+   "end": 16.42,
+   "beat": 3
+  },
+  {
+   "w": "Or",
+   "start": 16.44,
+   "end": 16.765,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 16.785,
+   "end": 16.925,
+   "beat": 3
+  },
+  {
+   "w": "tell",
+   "start": 16.945,
+   "end": 17.085,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.105,
+   "end": 17.245,
+   "beat": 3
+  },
+  {
+   "w": "whole",
+   "start": 17.265,
+   "end": 17.565,
+   "beat": 3
+  },
+  {
+   "w": "internet.",
+   "start": 17.585,
+   "end": 18.58,
+   "beat": 3
+  },
+  {
+   "w": "After",
+   "start": 18.6,
+   "end": 18.845,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 18.865,
+   "end": 19.005,
+   "beat": 4
+  },
+  {
+   "w": "appointment,",
+   "start": 19.025,
+   "end": 19.65,
+   "beat": 4
+  },
+  {
+   "w": "an",
+   "start": 19.67,
+   "end": 19.885,
+   "beat": 4
+  },
+  {
+   "w": "email",
+   "start": 19.905,
+   "end": 20.285,
+   "beat": 4
+  },
+  {
+   "w": "asks",
+   "start": 20.305,
+   "end": 20.64,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 20.66,
+   "end": 20.78,
+   "beat": 4
+  },
+  {
+   "w": "her",
+   "start": 20.785,
+   "end": 21.005,
+   "beat": 4
+  },
+  {
+   "w": "review.",
+   "start": 21.025,
+   "end": 21.78,
+   "beat": 4
+  },
+  {
+   "w": "Beside",
+   "start": 21.8,
+   "end": 22.125,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.145,
+   "end": 22.285,
+   "beat": 4
+  },
+  {
+   "w": "link,",
+   "start": 22.305,
+   "end": 22.685,
+   "beat": 4
+  },
+  {
+   "w": "there",
+   "start": 22.705,
+   "end": 22.845,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 22.865,
+   "end": 22.985,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 23.0,
+   "end": 23.12,
+   "beat": 4
+  },
+  {
+   "w": "private",
+   "start": 23.13,
+   "end": 23.485,
+   "beat": 4
+  },
+  {
+   "w": "way",
+   "start": 23.505,
+   "end": 23.66,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 23.68,
+   "end": 23.805,
+   "beat": 4
+  },
+  {
+   "w": "say",
+   "start": 23.825,
+   "end": 24.05,
+   "beat": 4
+  },
+  {
+   "w": "something",
+   "start": 24.07,
+   "end": 24.445,
+   "beat": 4
+  },
+  {
+   "w": "went",
+   "start": 24.465,
+   "end": 24.685,
+   "beat": 4
+  },
+  {
+   "w": "wrong.",
+   "start": 24.705,
+   "end": 25.28,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 25.3,
+   "end": 25.605,
+   "beat": 5
+  },
+  {
+   "w": "writes",
+   "start": 25.625,
+   "end": 25.925,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 25.945,
+   "end": 26.165,
+   "beat": 5
+  },
+  {
+   "w": "line:",
+   "start": 26.185,
+   "end": 26.8,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 26.82,
+   "end": 27.045,
+   "beat": 5
+  },
+  {
+   "w": "missed",
+   "start": 27.065,
+   "end": 27.4,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 27.42,
+   "end": 27.54,
+   "beat": 5
+  },
+  {
+   "w": "spot.",
+   "start": 27.545,
+   "end": 28.45,
+   "beat": 5
+  },
+  {
+   "w": "He",
+   "start": 28.47,
+   "end": 28.59,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 28.585,
+   "end": 28.805,
+   "beat": 6
+  },
+  {
+   "w": "back",
+   "start": 28.825,
+   "end": 28.97,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 28.99,
+   "end": 29.205,
+   "beat": 6
+  },
+  {
+   "w": "Monday",
+   "start": 29.225,
+   "end": 29.605,
+   "beat": 6
+  },
+  {
+   "w": "morning.",
+   "start": 29.625,
+   "end": 30.19,
+   "beat": 6
+  },
+  {
+   "w": "Ten",
+   "start": 30.21,
+   "end": 30.485,
+   "beat": 6
+  },
+  {
+   "w": "minutes.",
+   "start": 30.505,
+   "end": 31.27,
+   "beat": 6
+  },
+  {
+   "w": "Her",
+   "start": 31.29,
+   "end": 31.445,
+   "beat": 6
+  },
+  {
+   "w": "review",
+   "start": 31.465,
+   "end": 31.845,
+   "beat": 6
+  },
+  {
+   "w": "says:",
+   "start": 31.865,
+   "end": 32.35,
+   "beat": 6
+  },
+  {
+   "w": "he",
+   "start": 32.37,
+   "end": 32.565,
+   "beat": 6
+  },
+  {
+   "w": "came",
+   "start": 32.585,
+   "end": 33.04,
+   "beat": 6
+  },
+  {
+   "w": "back.",
+   "start": 33.06,
+   "end": 33.67,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 33.69,
+   "end": 33.861,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 33.881,
+   "end": 34.57,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 34.59,
+   "end": 34.741,
+   "beat": 7
+  },
+  {
+   "w": "complaint",
+   "start": 34.761,
+   "end": 35.221,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 35.241,
+   "end": 35.381,
+   "beat": 7
+  },
+  {
+   "w": "hear",
+   "start": 35.401,
+   "end": 35.74,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 35.76,
+   "end": 35.941,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 35.961,
+   "end": 36.101,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 36.121,
+   "end": 36.341,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 36.361,
+   "end": 36.501,
+   "beat": 7
+  },
+  {
+   "w": "can",
+   "start": 36.521,
+   "end": 36.67,
+   "beat": 7
+  },
+  {
+   "w": "fix.",
+   "start": 36.69,
+   "end": 37.56,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 37.58,
+   "end": 37.781,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 37.801,
+   "end": 38.021,
+   "beat": 8
+  },
+  {
+   "w": "unhappy",
+   "start": 38.041,
+   "end": 38.581,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 38.601,
+   "end": 39.301,
+   "beat": 8
+  },
+  {
+   "w": "never",
+   "start": 39.321,
+   "end": 39.621,
+   "beat": 8
+  },
+  {
+   "w": "told",
+   "start": 39.641,
+   "end": 39.98,
+   "beat": 8
+  },
+  {
+   "w": "you?",
+   "start": 40.0,
+   "end": 40.56,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 40.58,
+   "end": 40.7,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.601,
+   "end": 40.76,
+   "beat": 8
+  },
+  {
+   "w": "carpet",
+   "start": 40.78,
+   "end": 41.221,
+   "beat": 8
+  },
+  {
+   "w": "cleaner,",
+   "start": 41.241,
+   "end": 41.701,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 41.721,
+   "end": 42.341,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 42.361,
+   "end": 42.581,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 42.601,
+   "end": 42.821,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 42.841,
+   "end": 43.59,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 43.61,
+   "end": 43.921,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 43.941,
+   "end": 44.401,
+   "beat": 8
+  },
+  {
+   "w": "who",
+   "start": 44.421,
+   "end": 44.561,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 44.581,
+   "end": 45.041,
+   "beat": 8
+  },
+  {
+   "w": "asked",
+   "start": 45.061,
+   "end": 45.441,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 45.461,
+   "end": 45.581,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 45.541,
+   "end": 45.681,
+   "beat": 8
+  },
+  {
+   "w": "review",
+   "start": 45.701,
+   "end": 46.161,
+   "beat": 8
+  },
+  {
+   "w": "after",
+   "start": 46.181,
+   "end": 46.401,
+   "beat": 8
+  },
+  {
+   "w": "their",
+   "start": 46.421,
+   "end": 46.58,
+   "beat": 8
+  },
+  {
+   "w": "appointment,",
+   "start": 46.6,
+   "end": 47.34,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 47.36,
+   "end": 47.57,
+   "beat": 8
+  },
+  {
+   "w": "same",
+   "start": 47.59,
+   "end": 47.841,
+   "beat": 8
+  },
+  {
+   "w": "words",
+   "start": 47.861,
+   "end": 48.161,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 48.181,
+   "end": 48.401,
+   "beat": 8
+  },
+  {
+   "w": "everyone,",
+   "start": 48.421,
+   "end": 49.12,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 49.14,
+   "end": 49.281,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 49.301,
+   "end": 49.46,
+   "beat": 8
+  },
+  {
+   "w": "private",
+   "start": 49.48,
+   "end": 49.841,
+   "beat": 8
+  },
+  {
+   "w": "way",
+   "start": 49.861,
+   "end": 50.001,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 50.021,
+   "end": 50.161,
+   "beat": 8
+  },
+  {
+   "w": "tell",
+   "start": 50.181,
+   "end": 50.321,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 50.341,
+   "end": 50.561,
+   "beat": 8
+  },
+  {
+   "w": "when",
+   "start": 50.581,
+   "end": 50.721,
+   "beat": 8
+  },
+  {
+   "w": "something",
+   "start": 50.741,
+   "end": 51.041,
+   "beat": 8
+  },
+  {
+   "w": "went",
+   "start": 51.061,
+   "end": 51.281,
+   "beat": 8
+  },
+  {
+   "w": "wrong.",
+   "start": 51.301,
+   "end": 51.94,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.96,
+   "end": 53.16,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a hallway with stairs and a pale carpet, the cleaner coiling a hose, the customer at the door, tag Example"
+   },
+   "end": 5.72
+  },
+  {
+   "i": 1,
+   "start": 5.72,
+   "word0": 15,
+   "v": {
+    "show": "he leaves; she looks down: one dark stain at the foot of the stairs"
+   },
+   "end": 11.28
+  },
+  {
+   "i": 2,
+   "start": 11.28,
+   "word0": 30,
+   "v": {
+    "show": "her phone on the hall table, untouched; she folds her arms"
+   },
+   "end": 14.03
+  },
+  {
+   "i": 3,
+   "start": 14.03,
+   "word0": 38,
+   "v": {
+    "show": "three small scenes: a call, a chat over a fence, a star rating being picked"
+   },
+   "end": 18.6
+  },
+  {
+   "i": 4,
+   "start": 18.6,
+   "word0": 52,
+   "v": {
+    "show": "her phone: the review request with two choices, the review link and a private note"
+   },
+   "end": 25.3
+  },
+  {
+   "i": 5,
+   "start": 25.3,
+   "word0": 74,
+   "v": {
+    "show": "she types the line and sends it"
+   },
+   "end": 28.47
+  },
+  {
+   "i": 6,
+   "start": 28.47,
+   "word0": 82,
+   "v": {
+    "show": "the hallway on Monday, the cleaner kneeling at the stairs, the stain gone; a review being written"
+   },
+   "end": 33.69
+  },
+  {
+   "i": 7,
+   "start": 33.69,
+   "word0": 96,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 37.58
+  },
+  {
+   "i": 8,
+   "start": 37.58,
+   "word0": 108,
+   "v": {
+    "show": "feature visuals: the review request sent after a booking, the private note beside the review link; then the Busier lockup"
+   },
+   "end": 53.922
+  }
+ ],
+ "hook": "She found the stain he missed. She was never going to call him about it.",
+ "series": "After hours",
+ "title": "The stain by the stairs",
+ "end": {}
+}

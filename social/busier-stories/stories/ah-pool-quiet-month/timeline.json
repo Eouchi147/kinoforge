@@ -1,0 +1,914 @@
+{
+ "duration": 48.273,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 0.7,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 0.94,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "June.",
+   "start": 1.1,
+   "end": 1.82,
+   "beat": 0
+  },
+  {
+   "w": "Ali",
+   "start": 1.84,
+   "end": 2.21,
+   "beat": 0
+  },
+  {
+   "w": "opens",
+   "start": 2.23,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "pools",
+   "start": 2.54,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 2.94,
+   "end": 3.06,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 3.02,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "living,",
+   "start": 3.18,
+   "end": 3.55,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.57,
+   "end": 3.69,
+   "beat": 0
+  },
+  {
+   "w": "May",
+   "start": 3.66,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "felt",
+   "start": 4.06,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "slow.",
+   "start": 4.38,
+   "end": 5.17,
+   "beat": 0
+  },
+  {
+   "w": "He",
+   "start": 5.19,
+   "end": 5.31,
+   "beat": 1
+  },
+  {
+   "w": "was",
+   "start": 5.26,
+   "end": 5.4,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 5.42,
+   "end": 5.54,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 5.5,
+   "end": 5.64,
+   "beat": 1
+  },
+  {
+   "w": "water",
+   "start": 5.66,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "all",
+   "start": 5.98,
+   "end": 6.2,
+   "beat": 1
+  },
+  {
+   "w": "day.",
+   "start": 6.22,
+   "end": 6.75,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 6.77,
+   "end": 6.89,
+   "beat": 1
+  },
+  {
+   "w": "phone",
+   "start": 6.91,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "barely",
+   "start": 7.18,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "rang.",
+   "start": 7.5,
+   "end": 8.21,
+   "beat": 1
+  },
+  {
+   "w": "Or",
+   "start": 8.23,
+   "end": 8.381,
+   "beat": 1
+  },
+  {
+   "w": "so",
+   "start": 8.401,
+   "end": 8.621,
+   "beat": 1
+  },
+  {
+   "w": "he",
+   "start": 8.641,
+   "end": 8.781,
+   "beat": 1
+  },
+  {
+   "w": "thought.",
+   "start": 8.801,
+   "end": 9.37,
+   "beat": 1
+  },
+  {
+   "w": "A",
+   "start": 9.39,
+   "end": 9.51,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 9.521,
+   "end": 9.76,
+   "beat": 2
+  },
+  {
+   "w": "page",
+   "start": 9.78,
+   "end": 10.061,
+   "beat": 2
+  },
+  {
+   "w": "report",
+   "start": 10.081,
+   "end": 10.461,
+   "beat": 2
+  },
+  {
+   "w": "lands",
+   "start": 10.481,
+   "end": 10.781,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 10.801,
+   "end": 10.98,
+   "beat": 2
+  },
+  {
+   "w": "his",
+   "start": 11.0,
+   "end": 11.12,
+   "beat": 2
+  },
+  {
+   "w": "phone.",
+   "start": 11.121,
+   "end": 11.71,
+   "beat": 2
+  },
+  {
+   "w": "He",
+   "start": 11.73,
+   "end": 11.85,
+   "beat": 2
+  },
+  {
+   "w": "reads",
+   "start": 11.841,
+   "end": 12.061,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 12.081,
+   "end": 12.301,
+   "beat": 2
+  },
+  {
+   "w": "standing",
+   "start": 12.321,
+   "end": 12.621,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 12.641,
+   "end": 12.781,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.801,
+   "end": 12.921,
+   "beat": 2
+  },
+  {
+   "w": "diving",
+   "start": 12.881,
+   "end": 13.261,
+   "beat": 2
+  },
+  {
+   "w": "board.",
+   "start": 13.281,
+   "end": 13.91,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 13.93,
+   "end": 14.061,
+   "beat": 3
+  },
+  {
+   "w": "this",
+   "start": 14.081,
+   "end": 14.301,
+   "beat": 3
+  },
+  {
+   "w": "example:",
+   "start": 14.321,
+   "end": 15.04,
+   "beat": 3
+  },
+  {
+   "w": "41",
+   "start": 15.06,
+   "end": 15.581,
+   "beat": 3
+  },
+  {
+   "w": "calls.",
+   "start": 15.601,
+   "end": 16.33,
+   "beat": 3
+  },
+  {
+   "w": "29",
+   "start": 16.35,
+   "end": 16.861,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 16.881,
+   "end": 17.021,
+   "beat": 3
+  },
+  {
+   "w": "them",
+   "start": 17.041,
+   "end": 17.181,
+   "beat": 3
+  },
+  {
+   "w": "after",
+   "start": 17.201,
+   "end": 17.501,
+   "beat": 3
+  },
+  {
+   "w": "six",
+   "start": 17.521,
+   "end": 17.741,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 17.761,
+   "end": 17.901,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.921,
+   "end": 18.041,
+   "beat": 3
+  },
+  {
+   "w": "evening.",
+   "start": 18.001,
+   "end": 18.67,
+   "beat": 3
+  },
+  {
+   "w": "Every",
+   "start": 18.69,
+   "end": 19.021,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 19.041,
+   "end": 19.341,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 19.361,
+   "end": 19.501,
+   "beat": 4
+  },
+  {
+   "w": "answered.",
+   "start": 19.521,
+   "end": 20.26,
+   "beat": 4
+  },
+  {
+   "w": "Eleven",
+   "start": 20.28,
+   "end": 20.781,
+   "beat": 4
+  },
+  {
+   "w": "booked",
+   "start": 20.801,
+   "end": 21.101,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 21.121,
+   "end": 21.261,
+   "beat": 4
+  },
+  {
+   "w": "visit.",
+   "start": 21.281,
+   "end": 22.0,
+   "beat": 4
+  },
+  {
+   "w": "May",
+   "start": 22.02,
+   "end": 22.461,
+   "beat": 5
+  },
+  {
+   "w": "was",
+   "start": 22.481,
+   "end": 22.621,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 22.641,
+   "end": 22.781,
+   "beat": 5
+  },
+  {
+   "w": "slow.",
+   "start": 22.801,
+   "end": 23.44,
+   "beat": 5
+  },
+  {
+   "w": "May",
+   "start": 23.46,
+   "end": 23.874,
+   "beat": 5
+  },
+  {
+   "w": "was",
+   "start": 23.894,
+   "end": 24.034,
+   "beat": 5
+  },
+  {
+   "w": "busy",
+   "start": 24.054,
+   "end": 24.354,
+   "beat": 5
+  },
+  {
+   "w": "while",
+   "start": 24.374,
+   "end": 24.594,
+   "beat": 5
+  },
+  {
+   "w": "he",
+   "start": 24.614,
+   "end": 24.754,
+   "beat": 5
+  },
+  {
+   "w": "was",
+   "start": 24.774,
+   "end": 24.914,
+   "beat": 5
+  },
+  {
+   "w": "busy.",
+   "start": 24.934,
+   "end": 25.56,
+   "beat": 5
+  },
+  {
+   "w": "So",
+   "start": 25.58,
+   "end": 25.714,
+   "beat": 6
+  },
+  {
+   "w": "he",
+   "start": 25.734,
+   "end": 25.874,
+   "beat": 6
+  },
+  {
+   "w": "moves",
+   "start": 25.894,
+   "end": 26.194,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 26.214,
+   "end": 26.434,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 26.454,
+   "end": 26.674,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 26.694,
+   "end": 26.814,
+   "beat": 6
+  },
+  {
+   "w": "week",
+   "start": 26.774,
+   "end": 27.074,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 27.094,
+   "end": 27.234,
+   "beat": 6
+  },
+  {
+   "w": "evening",
+   "start": 27.254,
+   "end": 27.634,
+   "beat": 6
+  },
+  {
+   "w": "visits.",
+   "start": 27.654,
+   "end": 28.57,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 28.59,
+   "end": 28.71,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 28.694,
+   "end": 29.56,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 29.58,
+   "end": 29.794,
+   "beat": 7
+  },
+  {
+   "w": "cannot",
+   "start": 29.814,
+   "end": 30.34,
+   "beat": 7
+  },
+  {
+   "w": "plan",
+   "start": 30.36,
+   "end": 30.674,
+   "beat": 7
+  },
+  {
+   "w": "around",
+   "start": 30.694,
+   "end": 30.914,
+   "beat": 7
+  },
+  {
+   "w": "calls",
+   "start": 30.934,
+   "end": 31.394,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 31.414,
+   "end": 31.554,
+   "beat": 7
+  },
+  {
+   "w": "never",
+   "start": 31.574,
+   "end": 31.794,
+   "beat": 7
+  },
+  {
+   "w": "saw.",
+   "start": 31.814,
+   "end": 32.66,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 32.68,
+   "end": 32.821,
+   "beat": 8
+  },
+  {
+   "w": "did",
+   "start": 32.841,
+   "end": 32.981,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 33.001,
+   "end": 33.141,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 33.161,
+   "end": 33.381,
+   "beat": 8
+  },
+  {
+   "w": "do",
+   "start": 33.401,
+   "end": 33.621,
+   "beat": 8
+  },
+  {
+   "w": "last",
+   "start": 33.641,
+   "end": 33.861,
+   "beat": 8
+  },
+  {
+   "w": "month?",
+   "start": 33.881,
+   "end": 34.64,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 34.66,
+   "end": 34.78,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 34.681,
+   "end": 34.822,
+   "beat": 8
+  },
+  {
+   "w": "pool",
+   "start": 34.842,
+   "end": 35.221,
+   "beat": 8
+  },
+  {
+   "w": "service,",
+   "start": 35.241,
+   "end": 35.701,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 35.721,
+   "end": 36.341,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 36.361,
+   "end": 36.501,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 36.521,
+   "end": 36.822,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 36.842,
+   "end": 37.42,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 37.44,
+   "end": 37.56,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 37.561,
+   "end": 37.941,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 37.961,
+   "end": 38.661,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 38.681,
+   "end": 38.822,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 38.842,
+   "end": 39.221,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 39.241,
+   "end": 39.461,
+   "beat": 8
+  },
+  {
+   "w": "call",
+   "start": 39.481,
+   "end": 39.701,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 39.721,
+   "end": 39.941,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 39.961,
+   "end": 40.261,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 40.281,
+   "end": 40.401,
+   "beat": 8
+  },
+  {
+   "w": "work,",
+   "start": 40.361,
+   "end": 40.99,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 41.01,
+   "end": 41.147,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.167,
+   "end": 41.307,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 41.327,
+   "end": 41.55,
+   "beat": 8
+  },
+  {
+   "w": "page",
+   "start": 41.57,
+   "end": 41.94,
+   "beat": 8
+  },
+  {
+   "w": "report",
+   "start": 41.96,
+   "end": 42.267,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 42.287,
+   "end": 42.49,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 42.51,
+   "end": 42.63,
+   "beat": 8
+  },
+  {
+   "w": "first",
+   "start": 42.607,
+   "end": 42.827,
+   "beat": 8
+  },
+  {
+   "w": "of",
+   "start": 42.847,
+   "end": 42.987,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 43.007,
+   "end": 43.147,
+   "beat": 8
+  },
+  {
+   "w": "month.",
+   "start": 43.167,
+   "end": 43.75,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 43.77,
+   "end": 44.97,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a back yard pool in morning light, Ali with a long net, a calendar on June 1, tag Example"
+   },
+   "end": 5.19
+  },
+  {
+   "i": 1,
+   "start": 5.19,
+   "word0": 16,
+   "v": {
+    "show": "Ali working at the pool edge, his phone silent on a deck chair"
+   },
+   "end": 9.39
+  },
+  {
+   "i": 2,
+   "start": 9.39,
+   "word0": 31,
+   "v": {
+    "show": "Ali on the diving board with his phone; the report opens"
+   },
+   "end": 13.93
+  },
+  {
+   "i": 3,
+   "start": 13.93,
+   "word0": 47,
+   "v": {
+    "show": "the report: 41 calls, 29 after six, a small bar for each evening"
+   },
+   "end": 18.69
+  },
+  {
+   "i": 4,
+   "start": 18.69,
+   "word0": 60,
+   "v": {
+    "show": "the report: answered, then 11 booked"
+   },
+   "end": 22.02
+  },
+  {
+   "i": 5,
+   "start": 22.02,
+   "word0": 68,
+   "v": {
+    "show": "the pool at dusk, his phone lighting up again and again on the chair"
+   },
+   "end": 25.58
+  },
+  {
+   "i": 6,
+   "start": 25.58,
+   "word0": 79,
+   "v": {
+    "show": "his calendar: one day moved to the evening"
+   },
+   "end": 28.59
+  },
+  {
+   "i": 7,
+   "start": 28.59,
+   "word0": 89,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 32.68
+  },
+  {
+   "i": 8,
+   "start": 32.68,
+   "word0": 99,
+   "v": {
+    "show": "feature visuals: the AI receptionist answering, a booking, the one page report; then the Busier lockup"
+   },
+   "end": 45.473
+  }
+ ],
+ "hook": "He thought May was slow. Then he read one page on the first of June.",
+ "series": "After hours",
+ "title": "The quiet month",
+ "end": {}
+}

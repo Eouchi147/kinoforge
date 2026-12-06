@@ -1,0 +1,1231 @@
+{
+ "episode": "ah-handyman-sunday",
+ "accent": "#5a9a3a",
+ "handheld": 1.2,
+ "cast": {
+  "marco": {
+   "seed": 28,
+   "hair": "short",
+   "skin": 2,
+   "hairCol": 0,
+   "top": "#c98a2b",
+   "bottom": "#3a4660"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "9:30",
+   "icon": "moon"
+  },
+  {
+   "at": "b2:beat",
+   "hide": true
+  },
+  {
+   "at": "b4:beat",
+   "text": "next week",
+   "icon": "sun"
+  },
+  {
+   "at": "b6:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#26303a",
+       "#c9b8a0",
+       "#efe6d2"
+      ],
+      "lamp": "on",
+      "lampX": 360,
+      "papers": true,
+      "cabinet": "#e6e0d0"
+     },
+     "people": [
+      {
+       "who": "marco",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       300,
+       1.05
+      ],
+      "to": [
+       -200,
+       420,
+       1.22
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#26303a",
+       "#c9b8a0",
+       "#efe6d2"
+      ],
+      "lamp": "on",
+      "lampX": 360,
+      "papers": true,
+      "cabinet": "#e6e0d0"
+     },
+     "people": [
+      {
+       "who": "marco",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -200,
+       420,
+       1.22
+      ],
+      "to": [
+       -205,
+       425,
+       1.3
+      ]
+     },
+     "stamps": [
+      {
+       "at": "door",
+       "text": "a door",
+       "x": 250,
+       "y": 620,
+       "color": "#3a4a5a",
+       "icon": false,
+       "size": 50
+      },
+      {
+       "at": "deck",
+       "text": "a deck",
+       "x": 720,
+       "y": 540,
+       "color": "#3a4a5a",
+       "icon": false,
+       "size": 50
+      },
+      {
+       "at": "faucet",
+       "text": "a faucet",
+       "x": 500,
+       "y": 740,
+       "color": "#3a4a5a",
+       "icon": false,
+       "size": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -260,
+       300,
+       1.3
+      ],
+      "to": [
+       -230,
+       310,
+       1.42
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "The#2",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#26303a",
+       "#c9b8a0",
+       "#efe6d2"
+      ],
+      "lamp": "on",
+      "lampX": 360,
+      "papers": true,
+      "cabinet": "#e6e0d0"
+     },
+     "people": [
+      {
+       "who": "marco",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -205,
+       425,
+       1.3
+      ],
+      "to": [
+       -200,
+       430,
+       1.36
+      ]
+     },
+     "insert": {
+      "hand": "marco",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "texts",
+      "icon": "chat",
+      "accent": "#5a9a3a",
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "them",
+        "text": "Tuesday"
+       },
+       {
+        "ev": "m2",
+        "who": "them",
+        "text": "Thursday"
+       },
+       {
+        "ev": "m3",
+        "who": "them",
+        "text": "somewhere in between"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "addresses",
+       "do": "m1"
+      },
+      {
+       "at": "in#2",
+       "do": "m2"
+      },
+      {
+       "at": "texts",
+       "do": "m3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#26303a",
+       "#c9b8a0",
+       "#efe6d2"
+      ],
+      "lamp": "on",
+      "lampX": 360,
+      "papers": true,
+      "cabinet": "#e6e0d0"
+     },
+     "people": [
+      {
+       "who": "marco",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "working",
+       "poses": [
+        {
+         "at": "free",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -205,
+       425,
+       1.3
+      ],
+      "to": [
+       -215,
+       450,
+       1.5
+      ],
+      "ease": "sine"
+     },
+     "stamps": [
+      {
+       "at": "beat",
+       "text": "a door",
+       "x": 250,
+       "y": 620,
+       "color": "#3a4a5a",
+       "icon": false,
+       "size": 50
+      },
+      {
+       "at": "beat",
+       "text": "a deck",
+       "x": 720,
+       "y": 540,
+       "color": "#3a4a5a",
+       "icon": false,
+       "size": 50
+      },
+      {
+       "at": "never",
+       "text": "never billed",
+       "x": 500,
+       "y": 740,
+       "color": "#d9483b",
+       "icon": false,
+       "size": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.6
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "marco",
+       "x": 560,
+       "y": 1345,
+       "pose": "stand",
+       "move": {
+        "at": "job",
+        "to": [
+         720,
+         1345
+        ],
+        "dur": 1.6
+       },
+       "poses": [
+        {
+         "at": "invoice",
+         "pose": "phone"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       130,
+       1.12
+      ],
+      "to": [
+       60,
+       90,
+       1.32
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "marco",
+       "x": 720,
+       "y": 1345,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       -60,
+       1.55
+      ],
+      "to": [
+       158,
+       -66,
+       1.62
+      ]
+     },
+     "insert": {
+      "hand": "marco",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "invoice",
+      "title": "invoice",
+      "lines": 2,
+      "sentLabel": "sent",
+      "paidLabel": "paid",
+      "accent": "#5a9a3a"
+     },
+     "events": [
+      {
+       "at": "One",
+       "do": "l0"
+      },
+      {
+       "at": "minute",
+       "do": "l1"
+      },
+      {
+       "at": "on",
+       "do": "total"
+      },
+      {
+       "at": "sent",
+       "do": "send"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "marco",
+       "x": 720,
+       "y": 1345,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "paid",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       158,
+       -66,
+       1.62
+      ],
+      "to": [
+       164,
+       -72,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": "marco",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "invoice",
+      "title": "invoice",
+      "lines": 2,
+      "sentLabel": "sent",
+      "paidLabel": "paid",
+      "accent": "#5a9a3a",
+      "sent": true
+     },
+     "events": [
+      {
+       "at": "marks",
+       "do": "paid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 17,
+      "tint": "#5a9a3a"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "before",
+       "drive"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -120,
+       140,
+       1.2
+      ],
+      "to": [
+       -60,
+       120,
+       1.14
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "dawn",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       120,
+       1.14
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "your#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Handyman",
+      "cta": "Book",
+      "accent": "#5a9a3a",
+      "heroBg": "#dcebd0",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your own website"
+     },
+     "events": [],
+     "lead": 6
+    },
+    {
+     "at": "free",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "business tools",
+      "accent": "#5a9a3a",
+      "rows": [
+       {
+        "label": "quotes",
+        "ev": "r0"
+       },
+       {
+        "label": "invoices",
+        "ev": "r1"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "free business tools on your own page",
+      "size": 42
+     },
+     "events": [
+      {
+       "at": "quotes",
+       "do": "r0"
+      },
+      {
+       "at": "invoices",
+       "do": "r1"
+      }
+     ]
+    },
+    {
+     "at": "made",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "invoice",
+      "title": "invoice",
+      "lines": 2,
+      "sentLabel": "sent",
+      "paidLabel": "paid",
+      "accent": "#5a9a3a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "made in a minute, sent from your phone",
+      "size": 42
+     },
+     "events": [
+      {
+       "at": "made",
+       "do": "l0",
+       "after": 3
+      },
+      {
+       "at": "a#2",
+       "do": "l1"
+      },
+      {
+       "at": "minute",
+       "do": "total"
+      },
+      {
+       "at": "sent",
+       "do": "send"
+      }
+     ]
+    },
+    {
+     "at": "marked",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 83,
+      "van": {
+       "word": "Handyman",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#5a9a3a"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#7a8a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0,
+        "door": "#5a9a3a",
+        "facade": "#9a8a74"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f8a96",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "invoice",
+      "title": "invoice",
+      "lines": 2,
+      "sentLabel": "sent",
+      "paidLabel": "paid",
+      "accent": "#5a9a3a",
+      "sent": true,
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "marked paid in one tap",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "paid",
+       "do": "paid"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 23,
+      "tint": "#5a9a3a",
+      "sunX": 760,
+      "sunY": 640
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

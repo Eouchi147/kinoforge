@@ -34,6 +34,11 @@ export function icon(name, x, y, s, col) {
   else if (name === 'up') { c.lineWidth = 5; c.beginPath(); c.moveTo(-10, 6); c.lineTo(0, -6); c.lineTo(10, 6); c.stroke(); }
   else if (name === 'bolt') { poly([4, -18, -10, 3, 0, 3, -4, 18, 10, -3, 0, -3], col); }
   else if (name === 'globe') { c.lineWidth = 3.5; c.beginPath(); c.arc(0, 0, 14, 0, TAU); c.stroke(); c.beginPath(); c.ellipse(0, 0, 6, 14, 0, 0, TAU); c.stroke(); line(-14, 0, 14, 0, col, 3); }
+  else if (name === 'doc') { c.lineWidth = 4; c.beginPath(); c.moveTo(-11, -16); c.lineTo(5, -16); c.lineTo(12, -9); c.lineTo(12, 16); c.lineTo(-11, 16); c.closePath(); c.stroke(); line(-5, -3, 6, -3, col, 3.5); line(-5, 5, 6, 5, col, 3.5); }
+  else if (name === 'user') { circle(0, -7, 8, col); c.beginPath(); c.arc(0, 18, 16, Math.PI, 0); c.closePath(); c.fill(); }
+  else if (name === 'star') { c.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 7.5 : 17; c.lineTo(Math.cos(a) * r, Math.sin(a) * r); } c.closePath(); c.fill(); }
+  else if (name === 'lock') { fillRR(-13, -2, 26, 20, 5, col); c.lineWidth = 4.5; c.beginPath(); c.arc(0, -3, 8, Math.PI, 0); c.stroke(); }
+  else if (name === 'key') { c.lineWidth = 4.5; c.beginPath(); c.arc(-8, 0, 7, 0, TAU); c.stroke(); line(-1, 0, 16, 0, col, 4.5); line(10, 0, 10, 7, col, 4); line(16, 0, 16, 6, col, 4); }
   else throw new Error(`unknown icon: ${name}`);
   c.restore();
 }
@@ -676,7 +681,160 @@ function profile(S, o, k) {
   btn.forEach((b, i) => { circle(90 + i * 130, 640, 44, rgba(o.accent || UI.blue, 0.14)); icon(b, 90 + i * 130, 640, 36, o.accent || UI.blue); });
 }
 
-export const SCREENS = { search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile };
+// ---- owner tools (set 6): hours, invoice, customers, review, report, scan, list, locked
+function page(o, ic, acc) {
+  c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
+  header(o.title, o.sub, { icon: o.icon || ic, iconBg: rgba(acc, 0.15), iconCol: acc });
+}
+function pill(label, y, T, col = '#23a26b') {
+  if (T < 0) return;
+  const pk = pop(T), w = tw(label, 34, 700) + 110;
+  c.save(); c.translate(SW / 2, y); c.scale(pk, pk); fillRR(-w / 2, -40, w, 80, 40, col); icon('check', -w / 2 + 44, 0, 32, '#ffffff'); text(label, 22, 12, { size: 34, weight: 700, color: '#ffffff', align: 'center' }); c.restore();
+}
+// hours: the owner's own hours page. o.title, o.sub, o.row (the day that flips), o.rowLabel, o.closed, o.savedLabel; events flip, save
+function hours(S, o, k) {
+  const acc = o.accent || '#2f6bd8', fT = o.closed ? 9 : S.since('flip'), svT = o.closed ? 9 : S.since('save');
+  page(o, 'cal', acc);
+  for (let i = 0; i < 5; i++) {
+    const y = 226 + i * 104, me = i === (o.row ?? 0), kk = me && fT >= 0 ? E.out(clamp(fT / 0.25)) : 0, sx = SW - 150;
+    fillRR(24, y, SW - 48, 90, 22, '#ffffff');
+    if (me && o.rowLabel) text(o.rowLabel, 48, y + 56, { size: 32, weight: 700, color: UI.ink }); else bars(48, y + 38, [150 + (i % 3) * 30], 16, 0, '#dcd8ce');
+    fillRR(sx, y + 22, 102, 46, 23, mix('#23a26b', '#c9c5bb', kk)); circle(sx + 79 - 56 * kk, y + 45, 18, '#ffffff');
+    if (me) { text(kk > 0.5 ? 'Closed' : 'Open', sx - 18, y + 55, { size: 26, weight: 700, color: kk > 0.5 ? UI.red : '#23a26b', align: 'right' }); if (!o.closed) { ripple(sx + 51, y + 45, fT); finger(sx + 70, y + 60, fT, o.skin); } }
+  }
+  pill(o.savedLabel || 'Confirmed', 226 + 5 * 104 + 60, svT);
+}
+// invoice: an invoice made on the phone. o.title, o.sub, o.lines, o.sentLabel, o.paidLabel, o.sent, o.paid; events l0.., total, send, paid
+function invoice(S, o, k) {
+  const acc = o.accent || '#2f6bd8', done = o.sent || o.paid, n = o.lines ?? 2;
+  page(o, 'doc', acc);
+  fillRR(24, 226, SW - 48, 300 + n * 74, 22, '#ffffff');
+  bars(48, 258, [170], 18, 0, '#3a3f4a'); bars(48, 296, [240, 200], 10, 12, '#dcd8ce'); line(48, 356, SW - 48, 356, UI.line, 2, 'butt');
+  for (let i = 0; i < n; i++) {
+    const T = done ? 9 : S.since('l' + i), kk = T < 0 ? 0 : clamp(T / 0.5), y = 386 + i * 74;
+    if (kk > 0) { fillRR(48, y, 210 * kk, 16, 8, '#3a3f4a'); fillRR(48, y + 28, 140 * kk, 10, 5, '#dcd8ce'); }
+    if (kk >= 1) fillRR(SW - 48 - 70, y, 70, 16, 8, '#6b6f80');
+    if (kk > 0 && kk < 1 && Math.sin(S.t * 16) > 0) fillRR(52 + 210 * kk, y - 8, 5, 32, 2, acc);
+  }
+  const yT = 386 + n * 74 + 30, tT = done ? 9 : S.since('total');
+  line(48, yT - 20, SW - 48, yT - 20, UI.line, 2, 'butt'); fillRR(48, yT + 8, 90, 20, 8, UI.ink);
+  if (tT >= 0) { const pk = pop(tT); fillRR(SW - 48 - 130 * pk, yT, 130 * pk, 34, 12, acc); }
+  const sdT = done ? 9 : S.since('send'), sent = sdT >= 0.25, by = yT + 110, lab = sent ? (o.sentLabel || '') : '';
+  button(24, by, SW - 48, 96, lab, sent ? '#23a26b' : acc, '#ffffff', sdT >= 0 ? clamp(sdT / 0.3) : 0);
+  icon(sent ? 'check' : 'up', sent && lab ? SW / 2 - tw(lab, 30, 700) / 2 - 34 : SW / 2, by + 48, 34, '#ffffff');
+  if (!done) { ripple(SW / 2, by + 48, sdT); finger(SW / 2 + 40, by + 70, sdT, o.skin); }
+  const pdT = o.paid ? 9 : S.since('paid');
+  if (pdT >= 0) {
+    const pk = pop(pdT), lb = o.paidLabel || 'paid', w = tw(lb, 64, 800) + 60;
+    c.save(); c.translate(SW / 2 + 40, 470); c.rotate(-0.16); c.scale(lerp(1.6, 1, clamp(pdT / 0.18)) * (pk > 0 ? 1 : 0), lerp(1.6, 1, clamp(pdT / 0.18))); c.globalAlpha = clamp(pdT / 0.12);
+    fillRR(-w / 2, -54, w, 108, 18, rgba('#ffffff', 0.9)); c.strokeStyle = '#23a26b'; c.lineWidth = 8; rr(-w / 2, -54, w, 108, 18); c.stroke(); text(lb, 0, 22, { size: 64, weight: 800, color: '#23a26b', align: 'center' }); c.restore();
+    if (!o.paid) ripple(SW / 2, 470, pdT, '#23a26b');
+  }
+}
+// customers: one list of customers. o.title, o.sub, o.rows [{icon, ev, isNew}], o.old (rows already there); events: each row's ev, call
+function customers(S, o, k) {
+  const acc = o.accent || '#2f6bd8', rows = o.rows || [], clT = S.since('call');
+  page(o, 'user', acc);
+  const total = rows.length + (o.old ?? 2);
+  for (let i = 0; i < total; i++) {
+    const r = rows[i], y = 226 + i * 138, T = r && r.ev ? S.since(r.ev) : 9;
+    if (T < 0) continue;
+    const a = E.out(clamp(T / 0.4));
+    c.save(); c.globalAlpha = a; c.translate((1 - a) * -80, 0);
+    fillRR(24, y, SW - 48, 122, 22, '#ffffff'); if (r && r.isNew) { c.strokeStyle = acc; c.lineWidth = 3; rr(24, y, SW - 48, 122, 22); c.stroke(); }
+    circle(78, y + 61, 30, r ? rgba(acc, 0.16) : '#e6e2d9'); if (r) icon(r.icon || 'user', 78, y + 61, 30, acc);
+    bars(124, y + 36, [150 + (i % 2) * 40, 210 - (i % 3) * 30], 13, 18, r ? '#3a3f4a' : '#dcd8ce');
+    if (r && r.isNew) { const w = tw('New', 22, 700) + 28; fillRR(44, y - 16, w, 34, 17, acc); text('New', 58, y + 9, { size: 22, weight: 700, color: '#ffffff' }); }
+    if (r) { circle(SW - 76, y + 61, 30, i === 0 && clT >= 0 ? '#23a26b' : rgba('#23a26b', 0.14)); icon('phone', SW - 76, y + 61, 28, i === 0 && clT >= 0 ? '#ffffff' : '#23a26b'); }
+    c.restore();
+  }
+  ripple(SW - 76, 226 + 61, clT); finger(SW - 56, 226 + 80, clT, o.skin);
+}
+// review: the review request a customer gets. o.title, o.sub, o.reviewLabel, o.privateLabel, o.typed; events private, type, send
+function review(S, o, k) {
+  const acc = o.accent || '#2f6bd8', pvT = S.since('private'), tyT = S.since('type'), sdT = S.since('send');
+  page(o, 'mail', acc);
+  fillRR(24, 226, SW - 48, 420, 22, '#ffffff');
+  for (let i = 0; i < 5; i++) icon('star', SW / 2 - 124 + i * 62, 296, 44, '#e9c46a');
+  bars(74, 350, [SW - 148], 12, 0, '#e1ddd3'); bars(114, 376, [SW - 228], 12, 0, '#e1ddd3');
+  button(48, 420, SW - 96, 86, o.reviewLabel || '', acc, '#ffffff');
+  const hl = pvT >= 0 ? E.out(clamp(pvT / 0.25)) : 0;
+  fillRR(48, 530, SW - 96, 86, 43, mix('#ffffff', UI.ink, hl)); c.strokeStyle = UI.ink; c.lineWidth = 3; rr(48, 530, SW - 96, 86, 43); c.stroke();
+  text(o.privateLabel || '', SW / 2, 584, { size: 28, weight: 700, color: mix(UI.ink, '#ffffff', hl), align: 'center' });
+  ripple(SW / 2, 573, pvT); finger(SW / 2 + 60, 596, pvT, o.skin);
+  if (pvT >= 0.3) {
+    const a = E.out(clamp((pvT - 0.3) / 0.35)), sent = sdT >= 0.2;
+    c.save(); c.globalAlpha = a; c.translate(0, (1 - a) * 40);
+    fillRR(24, 676, SW - 48, 150, 22, '#ffffff'); c.strokeStyle = sent ? '#23a26b' : UI.ink; c.lineWidth = 3; rr(24, 676, SW - 48, 150, 22); c.stroke();
+    const full = o.typed || '', n = tyT < 0 ? 0 : Math.min(full.length, Math.floor(tyT * 16)), shown = full.slice(0, n);
+    text(shown, 48, 742, { size: 32, weight: 600, color: UI.ink });
+    if (tyT >= 0 && n < full.length && Math.sin(S.t * 16) > 0) fillRR(52 + tw(shown, 32, 600), 712, 4, 40, 2, acc);
+    circle(SW - 76, 782, 28, sent ? '#23a26b' : acc); icon(sent ? 'check' : 'up', SW - 76, 782, 28, '#ffffff'); ripple(SW - 76, 782, sdT);
+    c.restore();
+  }
+}
+// report: the one page monthly report. o.title, o.sub, o.stats [{big, label, ev}] (up to 3), o.bars, o.late (bars lit with the second stat)
+function report(S, o, k) {
+  const acc = o.accent || '#2f6bd8', st = o.stats || [], T = (i) => (st[i] ? (st[i].ev ? S.since(st[i].ev) : 9) : -1);
+  page(o, 'doc', acc);
+  fillRR(24, 226, SW - 48, SH - 270, 22, '#ffffff');
+  if (T(0) >= 0) { const pk = pop(T(0)); c.save(); c.translate(52, 350); c.scale(pk, pk); text(st[0].big, 0, 0, { size: 104, weight: 800, color: acc }); text(st[0].label, tw(st[0].big, 104, 800) + 18, 0, { size: 36, weight: 700, color: UI.ink }); c.restore(); }
+  const nb = o.bars ?? 12, late = o.late ?? 8, bw = (SW - 104) / nb, gT = T(0);
+  for (let i = 0; i < nb; i++) {
+    const h = (30 + ((i * 37) % 50) + (i >= nb - late ? 60 : 0)) * (gT < 0 ? 0 : E.out(clamp((gT - 0.2 - i * 0.03) / 0.4))), lit = i >= nb - late && T(1) >= 0 ? E.out(clamp(T(1) / 0.3)) : 0;
+    fillRR(52 + i * bw, 560 - h, bw - 8, h, 6, mix('#d5dae6', acc, lit));
+  }
+  line(52, 562, SW - 52, 562, UI.line, 2, 'butt');
+  [1, 2].forEach((i) => {
+    if (T(i) < 0) return; const pk = pop(T(i)), y = 668 + (i - 1) * 110, col = i === 2 ? '#23a26b' : acc;
+    c.save(); c.translate(52, y); c.scale(pk, pk); text(st[i].big, 0, 0, { size: 72, weight: 800, color: col }); text(st[i].label, tw(st[i].big, 72, 800) + 16, -4, { size: 32, weight: 700, color: UI.ink }); c.restore();
+  });
+}
+// scan: the phone camera over a printed code card. o.label; events found
+function scan(S, o, k) {
+  const fT = S.since('found'), f = fT >= 0 ? E.out(clamp(fT / 0.25)) : 0, x0 = 109, y0 = 300, m = 14, n = 15;
+  c.fillStyle = '#14161d'; c.fillRect(0, 0, SW, SH); statusBar(true);
+  c.fillStyle = '#3a3128'; c.fillRect(0, 150, SW, 620);
+  c.save(); c.translate(SW / 2, 420); c.rotate(Math.sin(S.t * 1.3) * 0.012); c.translate(-SW / 2, -420);
+  fillRR(74, 236, 300, 400, 18, '#f6f1e6');
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+    const corner = (i < 5 && j < 5) || (i < 5 && j >= n - 5) || (i >= n - 5 && j < 5);
+    if (!corner && ((i * 7 + j * 13 + i * j * 3 + (i ^ j)) % 5 < 2)) fillRR(x0 + j * m, y0 + i * m, m, m, 2, '#16192a');
+  }
+  [[0, 0], [0, n - 5], [n - 5, 0]].forEach(([i, j]) => { fillRR(x0 + j * m, y0 + i * m, 5 * m, 5 * m, 8, '#16192a'); fillRR(x0 + (j + 1) * m, y0 + (i + 1) * m, 3 * m, 3 * m, 5, '#f6f1e6'); fillRR(x0 + (j + 1.6) * m, y0 + (i + 1.6) * m, 1.8 * m, 1.8 * m, 3, '#16192a'); });
+  bars(144, 560, [160, 110], 12, 14, '#cfc6b4');
+  c.restore();
+  const col = mix('#ffffff', '#3ddc84', f), b = 40, L = x0 - 26 + (1 - f) * -10, Tp = y0 - 26 - (1 - f) * 10, Rr = x0 + n * m + 26 + (1 - f) * 10, B = y0 + n * m + 26 + (1 - f) * 10;
+  [[L, Tp, 1, 1], [Rr, Tp, -1, 1], [L, B, 1, -1], [Rr, B, -1, -1]].forEach(([x, y, dx, dy]) => { line(x, y, x + b * dx, y, col, 7); line(x, y, x, y + b * dy, col, 7); });
+  if (fT < 0) { const yy = y0 + (0.5 + 0.5 * Math.sin(S.t * 3)) * n * m; line(x0 - 10, yy, x0 + n * m + 10, yy, rgba('#ffffff', 0.7), 4); }
+  pill(o.label || 'Open', 820, fT);
+}
+// list: a short page whose lines get a check. o.title, o.sub, o.icon, o.rows [{label, ev}]
+function list(S, o, k) {
+  const acc = o.accent || '#2f6bd8';
+  page(o, 'doc', acc);
+  (o.rows || []).forEach((r, i) => {
+    const y = 236 + i * 136, T = r.ev ? S.since(r.ev) : 9, pk = T < 0 ? 0 : pop(T);
+    fillRR(24, y, SW - 48, 118, 22, '#ffffff'); if (pk > 0) { c.strokeStyle = rgba('#23a26b', clamp(pk)); c.lineWidth = 3; rr(24, y, SW - 48, 118, 22); c.stroke(); }
+    circle(78, y + 59, 28, '#e6e2d9'); if (pk > 0) { c.save(); c.translate(78, y + 59); c.scale(pk, pk); circle(0, 0, 28, '#23a26b'); icon('check', 0, 0, 30, '#ffffff'); c.restore(); }
+    if (r.label) text(r.label, 124, y + 71, { size: 34, weight: 700, color: UI.ink }); else bars(124, y + 40, [220, 160], 13, 16, '#dcd8ce');
+  });
+}
+// locked: a login that will not open. o.title; events try (the field shakes and turns red)
+function locked(S, o, k) {
+  const acc = o.accent || '#2f6bd8', tT = S.since('try'), sh = tT >= 0 && tT < 0.5 ? Math.sin(tT * 40) * 14 * (1 - tT / 0.5) : 0, bad = tT >= 0;
+  c.fillStyle = '#ece8df'; c.fillRect(0, 0, SW, SH); statusBar(false);
+  if (o.title) text(o.title, SW / 2, 190, { size: 40, weight: 700, color: UI.ink, align: 'center', fam: FONT.display });
+  circle(SW / 2, 360, 84, bad ? rgba(UI.red, 0.14) : '#ffffff'); icon('lock', SW / 2, 356, 92, bad ? UI.red : '#6b6f80');
+  c.save(); c.translate(sh, 0);
+  fillRR(40, 500, SW - 80, 92, 22, '#ffffff'); c.strokeStyle = bad ? UI.red : UI.line; c.lineWidth = bad ? 4 : 2; rr(40, 500, SW - 80, 92, 22); c.stroke();
+  for (let i = 0; i < 7; i++) circle(78 + i * 30, 546, 8, '#3a3f4a');
+  c.restore();
+  button(40, 624, SW - 80, 92, '', bad ? '#b9b4a8' : acc, '#ffffff', tT >= 0 ? clamp(tT / 0.3) : 0); icon('key', SW / 2, 670, 40, '#ffffff');
+  ripple(SW / 2, 670, tT);
+}
+
+export const SCREENS = { search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile, hours, invoice, customers, review, report, scan, list, locked };
 
 // ------------------------------------------------------------------ the phone body and the hand holding it
 export function phoneBody(draw, o) {
