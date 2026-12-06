@@ -1,0 +1,5 @@
+{ "story": "dominos", "paid": false, "cap_usd": 0,
+  "takes": [ { "label": "heygen-free-nadine", "model": "heygen/heygen-voice-1-turbo:free", "voice": "nadine" },
+             { "label": "heygen-free-meredith", "model": "heygen/heygen-voice-1-turbo:free", "voice": "meredith" },
+             { "label": "heygen-free-gareth", "model": "heygen/heygen-voice-1-turbo:free", "voice": "gareth" },
+             { "label": "fish-s21-free", "model": "fish-audio/s2.1-pro-free:free" } ] }
