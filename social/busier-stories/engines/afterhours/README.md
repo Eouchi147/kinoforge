@@ -124,6 +124,8 @@ More on the `street` (set 10): `nursery: true` is a garden centre (greenhouse, h
 
 Set 11: `van2: {...}` is a second van with its own events `van2:arrive`, `van2:leave` (a van `z` under 1 puts people in front of it). `car.hood: true` lifts the bonnet. `stump: {x, y, z}` is a tree stump on a lawn. The counter takes `variant: "upholstery"` (fabric rolls on a rack, a board of swatches, an armchair on the bench at `caseX`). The study takes `boardKind: "calls"` (a call board instead of sums, for an answering service).
 
+Set 12: the counter takes `variant: "flooring"` (a wall of plank samples, a board of tile and carpet squares, rolls of carpet at the right edge, a laptop on the counter at `caseX`, `laptopOn: false` for dark) and `variant: "butcher"` (white tiles, a rail of sausages and hams, a chalk board with no words, a scale and the order notebook with its pencil at `caseX`); move the wall phone with `phoneX` so it does not cover the planks or the rail. Shop trade `icecream` (three cones in the window under a striped valance).
+
 ## People
 
 A look comes from a seed (`seed`), every field can be set: `skin` (0..6 or a colour), `hair`: `short bob bun long curly

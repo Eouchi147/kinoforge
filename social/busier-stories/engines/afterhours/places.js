@@ -635,7 +635,7 @@ export function bicycle(x, y, sc, col, o = {}) {
   c.restore();
 }
 let P_t = 0;
-const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage', 'painter', 'detailer', 'windows', 'mover', 'photo', 'driving', 'tailor', 'nails', 'repair', 'bike'];
+const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage', 'painter', 'detailer', 'windows', 'mover', 'photo', 'driving', 'tailor', 'nails', 'repair', 'bike', 'icecream'];
 export function street(P) {
   const s = P.set, tod = P.tod, t = P.t, S = P.S;
   const shops = s.shops || [];
@@ -1196,6 +1196,13 @@ function tradeProps(trade, x, y, w, h, lit, tod, t) {
     // an appliance repair shop: two washing machines in the window
     c.fillStyle = col('#e4e8ea'); c.fillRect(x, y, w, h);
     for (let i = 0; i < 2; i++) { const mx = x + w * 0.12 + i * w * 0.42, mw = w * 0.34, my = y + h - mw * 1.25 - 8; fillRR(mx, my, mw, mw * 1.25, 8, col('#f8f6f1')); fillRR(mx, my, mw, mw * 0.2, 6, col('#c9ced6')); circle(mx + mw / 2, my + mw * 0.72, mw * 0.34, col('#8d97a3')); circle(mx + mw / 2, my + mw * 0.72, mw * 0.26, col('#33506a')); }
+  } else if (trade === 'icecream') {
+    // an ice cream shop: three big cones in the window under a striped valance
+    c.fillStyle = col('#fbeee6'); c.fillRect(x, y, w, h);
+    for (let i = 0; i < 6; i++) { c.fillStyle = col(i % 2 ? '#f7c6cf' : '#fbf6ec'); c.fillRect(x + i * w / 6, y, w / 6 + 1, 26); }
+    ['#f4a6b8', '#f2e2b0', '#9ad4c0'].forEach((sc, i) => { const cx = x + w * (0.22 + i * 0.28), cy = y + h - 26;
+      poly([cx - 30, cy - 120, cx + 30, cy - 120, cx, cy], col('#d9a25f')); line(cx - 18, cy - 100, cx + 10, cy - 40, col('#b9844a'), 3); line(cx + 18, cy - 100, cx - 10, cy - 40, col('#b9844a'), 3);
+      circle(cx, cy - 140, 38, col(sc)); circle(cx - 12, cy - 152, 9, col('#ffffff')); });
   } else if (trade === 'bike') {
     // a bike shop: one bicycle on a stand, wheels hanging above
     c.fillStyle = col('#e9e4d8'); c.fillRect(x, y, w, h);
@@ -1535,7 +1542,48 @@ function upholBench(P, gx, cy) {
   c.restore();
   fillRR(gx + 300, cy - 18, 90, 18, 6, '#d9c7a6'); fillRR(gx + 330, cy - 60, 16, 44, 4, wood); fillRR(gx + 312, cy - 84, 52, 30, 8, '#8d97a3');
 }
-const WALLS = { pest: pestWall, upholstery: upholWall }, BENCH = { pest: pestBench, upholstery: upholBench };
+// a flooring store (`variant: "flooring"`): a wall of plank samples, a board of tile and carpet squares, rolls of carpet in the corner
+function flooringWall(P) {
+  const tod = P.tod, on = 1 - clamp(tod * 1.3) * 0.8;
+  pendant(P, 380, -400, 500, on); pendant(P, 940, -400, 500, on * 0.8);
+  ['#c9a06a', '#a8743f', '#e0c08e', '#7a5236', '#b98a52', '#d8b27a', '#8f6a4c'].forEach((col, i) => { const x = 110 + i * 70, k = tc(shade(col, -0.5), shade(col, -0.12), col, tod);
+    fillRR(x, 340, 62, 470, 6, k); for (let j = 0; j < 3; j++) line(x + 8, 420 + j * 130 + (i % 2) * 40, x + 54, 420 + j * 130 + (i % 2) * 40, shade(k, -0.16), 3);
+    circle(x + 31, 362, 5, shade(k, -0.3)); });
+  fillRR(640, 360, 250, 330, 12, tc('#2c2622', '#6a5140', '#7d5f49', tod));
+  ['#8d97a3', '#d9c7a6', '#5a7a8a', '#b5542f', '#e9e4d8', '#6b7a5a'].forEach((col, i) => fillRR(660 + (i % 2) * 110, 380 + Math.floor(i / 2) * 102, 100, 92, 8, tc(shade(col, -0.5), shade(col, -0.12), col, tod)));
+  ['#3f6a8a', '#b0566b', '#5a9a78'].forEach((col, i) => { const x = 950 + i * 70, h = 520 - i * 50, k = tc(shade(col, -0.5), shade(col, -0.12), col, tod);
+    fillRR(x, 880 - h, 62, h, 26, k); ellipse(x + 31, 880 - h + 14, 31, 14, shade(k, 0.16)); ellipse(x + 31, 880 - h + 14, 12, 5, shade(k, -0.3)); });
+}
+// its counter top: an open laptop (`laptopOn: false` for dark) and a fan of sample boards
+function flooringBench(P, gx, cy) {
+  const on = P.set.laptopOn !== false;
+  fillRR(gx + 20, cy - 12, 200, 12, 4, '#8d97a3'); c.save(); c.translate(gx + 30, cy - 12); fillRR(0, -124, 180, 124, 8, '#2b2f3c'); fillRR(8, -116, 164, 104, 4, on ? '#eaf2fb' : '#3a3f4a');
+  if (on) { fillRR(18, -106, 144, 40, 4, '#c9a06a'); bars(18, -56, [110, 80], 8, 14, '#9aa4ae'); } c.restore();
+  ['#a8743f', '#e0c08e', '#7a5236'].forEach((col, i) => { c.save(); c.translate(gx + 320 + i * 26, cy - 4); c.rotate(-0.25 + i * 0.22); fillRR(-22, -120, 44, 120, 5, col); c.restore(); });
+}
+// a butcher shop (`variant: "butcher"`): white tiles, a rail of sausages and hams on hooks, a chalk board with no words
+function butcherWall(P) {
+  const tod = P.tod, t = P.t, on = 1 - clamp(tod * 1.3) * 0.8;
+  pendant(P, 380, -400, 500, on); pendant(P, 940, -400, 500, on * 0.8);
+  const tile = tc('#2f3340', '#d8d2c6', '#f1ede4', tod), grout = shade(tile, -0.1);
+  fillRR(90, 330, 1080, 380, 0, tile); for (let x = 90; x <= 1170; x += 90) line(x, 330, x, 710, grout, 3); for (let y = 330; y <= 710; y += 76) line(90, y, 1170, y, grout, 3);
+  line(90, 330, 1170, 330, tc('#3a2c28', '#8a3a34', '#a8433f', tod), 14);
+  line(120, 400, 700, 400, '#8d97a3', 8);
+  for (let i = 0; i < 6; i++) { const x = 160 + i * 96, sw = Math.sin(t * 1.2 + i) * 0.03; c.save(); c.translate(x, 400); c.rotate(sw); line(0, 0, 0, 30, '#8d97a3', 5);
+    if (i % 3 === 2) { const ham = tc('#4a2a2a', '#a8554a', '#c46a5a', tod); ellipse(0, 120, 46, 80, ham); fillRR(-10, 30, 20, 30, 6, tc('#5a4a3a', '#d9c7a6', '#efe2c8', tod)); ellipse(-12, 110, 14, 40, shade(ham, 0.12)); }
+    else { const sau = tc('#4a2420', '#9a4034', '#b5503f', tod); for (let j = 0; j < 3; j++) { fillRR(-14, 34 + j * 66, 28, 60, 14, sau); line(-10, 34 + j * 66, 10, 34 + j * 66, '#efe2c8', 3); } }
+    c.restore(); }
+  fillRR(780, 370, 340, 250, 12, tc('#1c2028', '#2b3038', '#333a44', tod)); bars(812, 410, [220, 160, 250, 190], 12, 34, rgba('#f3ead6', 0.75));
+  for (let i = 0; i < 4; i++) circle(1090, 416 + i * 46, 7, rgba('#e2ad4b', 0.9));
+}
+// its counter top: a scale, and the order notebook with its pencil
+function butcherBench(P, gx, cy) {
+  fillRR(gx + 10, cy - 30, 150, 30, 8, '#c9ced6'); fillRR(gx + 76, cy - 56, 18, 28, 2, '#8d97a3'); circle(gx + 85, cy - 110, 58, '#fbf6ec');
+  c.strokeStyle = '#8d97a3'; c.lineWidth = 6; c.beginPath(); c.arc(gx + 85, cy - 110, 58, 0, TAU); c.stroke(); line(gx + 85, cy - 110, gx + 110, cy - 142, '#d9483b', 5); circle(gx + 85, cy - 110, 6, '#2b2f3c');
+  c.save(); c.translate(gx + 300, cy - 4); c.transform(1, 0, -0.3, 0.55, 0, 0); fillRR(-90, -110, 180, 130, 6, '#fbf6ec'); line(0, -110, 0, 20, '#c9bfae', 4); bars(-78, -92, [64, 50, 70, 44, 60], 6, 16, '#9aa4ae'); bars(12, -92, [60, 70, 40, 66], 6, 16, '#9aa4ae'); c.restore();
+  c.save(); c.translate(gx + 410, cy - 10); c.rotate(-0.5); fillRR(-50, -5, 100, 10, 3, '#e2ad4b'); poly([50, -5, 66, 0, 50, 5], '#2b2f3c'); c.restore();
+}
+const WALLS = { pest: pestWall, upholstery: upholWall, flooring: flooringWall, butcher: butcherWall }, BENCH = { pest: pestBench, upholstery: upholBench, flooring: flooringBench, butcher: butcherBench };
 // a repair shop wall: a slate where test calls are tallied (events `tally:1`, `tally:4`, `tally:7`, `tally:10`, or
 // `tally: n`), a pegboard of tools, washing machines behind the counter (one drum turning)
 function repairWall(P) {
