@@ -141,7 +141,7 @@ function search(S, o, k) {
     fillRR(24, y, SW - 48, 180, 24, tapped ? mix('#ffffff', r.color || UI.blue, 0.12) : '#ffffff');
     c.strokeStyle = tapped ? (r.color || UI.blue) : UI.line; c.lineWidth = tapped ? 4 : 2; rr(24, y, SW - 48, 180, 24); c.stroke();
     circle(78, y + 62, 28, rgba(r.color || UI.blue, 0.16)); icon(r.icon || 'wrench', 78, y + 62, 30, r.color || UI.blue);
-    text(r.title, 122, y + 72, { size: 34, weight: 700, color: UI.ink });
+    text(r.title, 122, y + 72, { size: Math.min(34, Math.floor(34 * (SW - 256) / tw(r.title, 34, 700))), weight: 700, color: UI.ink }); // a long title shrinks to fit
     bars(122, y + 96, [200, 150], 12, 14, '#dcd8ce');
     if (r.label) text(r.label, 122, y + 158, { size: 22, weight: 600, color: r.labelCol || UI.sub });
     // call button
@@ -629,6 +629,13 @@ function website(S, o, k) {
     // pots of plants on a bench
     fillRR(60, 410, SW - 120, 18, 6, '#a67c52');
     for (let i = 0; i < 4; i++) { const x = 110 + i * 82, g = ['#4fa35a', '#3f8a4f', '#5ab56a', '#4a9a58'][i]; poly([x - 26, 350, x + 26, 350, x + 20, 410, x - 20, 410], '#c9714f'); fillRR(x - 30, 342, 60, 14, 4, '#d98a5f'); circle(x, 300, 38, g); circle(x - 22, 320, 24, shade(g, 0.08)); circle(x + 22, 322, 22, shade(g, -0.06)); if (i % 2 === 0) { circle(x - 8, 290, 9, '#f6d36b'); circle(x + 14, 304, 9, '#e86a8a'); } }
+  } else if (o.trade === 'chair') {
+    // an armchair
+    c.save(); c.translate(SW / 2, 424);
+    fillRR(-92, -30, 14, 30, 3, '#7a5a44'); fillRR(78, -30, 14, 30, 3, '#7a5a44');
+    fillRR(-90, -232, 180, 172, 34, acc); fillRR(-72, -216, 144, 126, 24, shade(acc, 0.1));
+    fillRR(-116, -142, 44, 118, 18, shade(acc, -0.1)); fillRR(72, -142, 44, 118, 18, shade(acc, -0.1));
+    fillRR(-82, -94, 164, 50, 18, shade(acc, 0.18)); fillRR(-102, -50, 204, 24, 8, shade(acc, -0.2)); c.restore();
   } else if (o.trade === 'bike') {
     // a bicycle
     c.save(); c.translate(SW / 2, 418); c.strokeStyle = '#2b2f3c'; c.lineWidth = 12;

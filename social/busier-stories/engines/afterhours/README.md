@@ -122,6 +122,8 @@ All places take `tod`. Colours are picked for night, dawn and day and blended by
 
 More on the `street` (set 10): `nursery: true` is a garden centre (greenhouse, hanging `sign` at `signX`, gravel, plant benches, `water: x` a watering can; people stand at `y 1450, z 1.03`; leave `sign` out when a feature label sits on top). `park: true` with `lawn: true` is a park with no buildings; `trees: [{x, s, color}]`, `leaves: colour` (falling leaves). `deck: {x, w, y, built, rail, z}` is a wooden deck on a lawn (`built` 0..1, figures stand at `y + 8`). `truck: {x, y, z, sc, word, open, body, stripe, awning}` is a food truck (`z` is only the layer: 0.97 puts people in front; `sc` is the size, 1.25 makes it taller than a person), event `truck:open`. A figure's `z` is both its size and its layer, so a figure under 0.95 is drawn behind a lawn. The kitchen also takes `tin: true` and `shoebox: true` (`shoeboxX`), events `tin:glow`, `box:glow`.
 
+Set 11: `van2: {...}` is a second van with its own events `van2:arrive`, `van2:leave` (a van `z` under 1 puts people in front of it). `car.hood: true` lifts the bonnet. `stump: {x, y, z}` is a tree stump on a lawn. The counter takes `variant: "upholstery"` (fabric rolls on a rack, a board of swatches, an armchair on the bench at `caseX`). The study takes `boardKind: "calls"` (a call board instead of sums, for an answering service).
+
 ## People
 
 A look comes from a seed (`seed`), every field can be set: `skin` (0..6 or a colour), `hair`: `short bob bun long curly
@@ -136,7 +138,7 @@ without narration words are drawn as abstract bars.
 
 | Screen | Params | Events |
 | --- | --- | --- |
-| `search` | `query, results: [{title, color, icon, label}], tap (index), pretyped, results0, skin` | `type`, `results`, `tap` |
+| `search` | `query, results: [{title, color, icon, label}]` (a long title shrinks to fit) `, tap (index), pretyped, results0, skin` | `type`, `results`, `tap` |
 | `call` | `name, icon, color, state: "voicemail", hangTap` | `voicemail`, `hangup` |
 | `ai` | AI receptionist: `name, nameSize, icon, accent, answered, lines: [{ev, who: "ai" "me", text, icon, w, flag, flagEv, tag}], toLabel` | `answer`, each line's `ev`, `transfer` (put through to the owner) |
 | `chat` | `title, sub, icon, accent, draft: {ev, send, text}, msgs: [{ev, typingEv, who, text}` or `{kind: "slots", day, pick, pickIndex, taken, pickEv, tapEv, bookedEv, tapFinger}` or `{kind: "number", ev, text, tapEv}` (a phone number handed over with a Call button, no digits)]` | as named |
@@ -147,7 +149,7 @@ without narration words are drawn as abstract bars.
 | `email` | `from, subject, badge, icon, accent` | `arrive` |
 | `calendar` | `day, entry, sub, accent, added, entry2, sub2, accent2` | `add`, `add2` |
 | `lock` | lock screen notifications (morning summary): `notes: [{ev, icon, title, sub, color}], big, wall1, wall2` | each note's `ev` |
-| `website` | `title, trade ("salon" "sandwich" "mover" "cafe" "heating" "bike" "garden"), cta, heroBg, accent, chatLabel`; `soon: "two words"` an unfinished page; `draft: true` a site builder, nearly empty `loading: true` a heavy page that never finishes (a grey block, a turning ring, a stuck bar); `blank: true` a white page with one line of error; trade `bike`; `chips: [words]` plain facts under the title; `ctaW` button width, event `cta` presses it. | `chat` (chat launcher pops); draft: `template`, `write` |
+| `website` | `title, trade ("salon" "sandwich" "mover" "cafe" "heating" "bike" "garden" "chair"), cta, heroBg, accent, chatLabel`; `soon: "two words"` an unfinished page; `draft: true` a site builder, nearly empty `loading: true` a heavy page that never finishes (a grey block, a turning ring, a stuck bar); `blank: true` a white page with one line of error; trade `bike`; `chips: [words]` plain facts under the title; `ctaW` button width, event `cta` presses it. | `chat` (chat launcher pops); draft: `template`, `write` |
 | `menu` | the shop's own website menu: `title, items, pickIndex, accent, kind: "cup"` | `add`, `order` |
 | `profile` | a plain "Google profile" style card: `title, heroBg, accent` | |
 | `hours` | the owner's own hours page: `title, sub, row, rowLabel, closed, savedLabel` | `flip` (the day switches to Closed), `save` |

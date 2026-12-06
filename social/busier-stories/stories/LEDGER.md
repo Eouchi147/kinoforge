@@ -69,6 +69,6 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-garden-long-weekend` | The long weekend | garden centre | F | built | a website built for you, with hosting, security updates and backups |
 | `ah-deck-april-price` | The April price | deck builder | D | built | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
 | `ah-foodtruck-shoebox` | The shoebox | food truck | A | built | your menu on your own website, and free business tools on your own page: money in and out, with a clean file for your accountant |
-| `ah-tree-wrong-yes` | The wrong yes | tree service | F | scripted | an AI receptionist that answers every call in your business's name, only from information you approved: services, prices, hours, areas |
-| `ah-mechanic-two-vans` | Two vans | mobile mechanic | D | scripted | online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar |
-| `ah-upholsterer-home` | A page called Home | upholsterer | A | scripted | a website built for you, with search basics done right: titles, structured data and a sitemap, and your Google Business Profile set up once |
+| `ah-tree-wrong-yes` | The wrong yes | tree service | F | built | an AI receptionist that answers every call in your business's name, only from information you approved: services, prices, hours, areas |
+| `ah-mechanic-two-vans` | Two vans | mobile mechanic | D | built | online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar |
+| `ah-upholsterer-home` | A page called Home | upholsterer | A | built | a website built for you, with search basics done right: titles, structured data and a sitemap, and your Google Business Profile set up once |

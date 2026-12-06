@@ -495,12 +495,17 @@ function study(P, wall, floorY) {
     // whiteboard
     fillRR(230, 330, 560, 380, 12, '#c9c3b8'); fillRR(244, 344, 532, 352, 6, '#fbf9f3');
     c.strokeStyle = ink; c.lineWidth = 6; c.lineCap = 'round'; c.lineJoin = 'round';
+    if (s.boardKind === 'calls') {
+      // `boardKind: "calls"`: a call board instead of sums (an answering service): rows of a dot and two bars
+      for (let i = 0; i < 5; i++) { const y = 392 + i * 58; circle(300, y + 10, 13, i === 1 ? (s.accent || '#e07a2f') : rgba(ink, 0.5)); bars(336, y, [150 + (i * 37) % 90], 20, 0, rgba(ink, 0.5)); bars(560, y, [110 + (i * 53) % 80], 20, 0, rgba(ink, 0.28)); }
+    } else {
     c.beginPath(); c.moveTo(290, 640); c.lineTo(290, 400); c.moveTo(290, 640); c.lineTo(500, 640); c.stroke();
     c.strokeStyle = s.accent || '#e07a2f'; c.beginPath(); c.moveTo(300, 420); c.quadraticCurveTo(390, 800, 490, 420); c.stroke();
     c.strokeStyle = ink; c.beginPath(); c.moveTo(560, 620); c.lineTo(740, 620); c.lineTo(740, 470); c.closePath(); c.stroke();
     c.strokeRect(718, 598, 22, 22);
     bars(560, 392, [150, 110], 10, 22, rgba(ink, 0.55));
     line(600, 530, 624, 530, s.accent || '#e07a2f', 6); line(612, 518, 612, 542, s.accent || '#e07a2f', 6);
+    }
     fillRR(250, 700, 520, 14, 4, '#b0a99c'); fillRR(300, 688, 60, 12, 4, '#d9483b'); fillRR(380, 688, 60, 12, 4, ink);
     // wall calendar: the page lifts and the next month shows
     const fT = S.since('cal:flip'), fk = fT >= 0 ? E.inOut(clamp(fT / 0.6)) : 0;
@@ -745,7 +750,15 @@ export function street(P) {
     line(x + 230, 760, x + 230, 1340, dk, 12); circle(x + 230, 740, 52, ac); fillRR(x + 202, 716, 56, 40, 10, '#ffffff'); fillRR(x + 208, 722, 44, 16, 4, ac); circle(x + 214, 760, 7, '#ffffff'); circle(x + 246, 760, 7, '#ffffff');
   });
   if (s.van) van(P, s.van);
+  if (s.van2) van(P, { id: 'van2', ...s.van2 }); // a second van with its own events `van2:arrive`, `van2:leave`
   if (s.car) car(P, s.car);
+  // `stump: {x, y, z}` a tree stump on the grass, rings on top
+  if (s.stump) P.layer(s.stump.z ?? 0.99, () => {
+    const q = s.stump, x = q.x ?? 700, y = q.y ?? 1440, w = tc('#3a2c28', '#7a5a44', '#8f6a4c', P.tod);
+    softShadow(x, y, 130, 18, 0.35); fillRR(x - 70, y - 92, 140, 94, 10, w); poly([x - 68, y - 26, x - 108, y + 4, x - 56, y + 2], w); poly([x + 68, y - 26, x + 110, y + 2, x + 56, y + 2], w);
+    ellipse(x, y - 92, 70, 20, tc('#6a5444', '#c9a57a', '#e0bf90', P.tod)); c.strokeStyle = rgba('#7a5a44', 0.7); c.lineWidth = 3;
+    for (const r of [48, 28, 9]) { c.beginPath(); c.ellipse(x, y - 92, r, r * 0.28, 0, 0, TAU); c.stroke(); }
+  });
   if (s.truck) foodtruck(P, s.truck);
   // `bike: {x, y, z, sc, color, upside, flat, spin, toX, dur}`: a bicycle; event `bike:go` rolls it to `toX`
   if (s.bike) P.layer(s.bike.z ?? 1.03, () => {
@@ -898,6 +911,7 @@ export function car(P, o) {
     c.fillStyle = o.stripe || '#3f8a96'; c.fillRect(-300, -124, 606, 22);
     c.fillStyle = rgba('#000', 0.12); c.fillRect(-300, -60, 606, 20); line(-10, -180, -10, -60, rgba('#000', 0.16), 4);
     for (const wx of [-184, 192]) { circle(wx, -32, 56, '#1b1b22'); circle(wx, -32, 23, '#9aa4ae'); }
+    if (o.hood) { poly([172, -190, 296, -178, 262, -338, 246, -336], shade(body, -0.12)); line(232, -180, 250, -300, '#2b2f3c', 5); } // `hood: true` the bonnet is up
     if (o.sign !== false) { fillRR(-56, -348, 112, 50, 10, o.sign || '#f2d36b'); fillRR(-30, -300, 60, 10, 3, '#2b2f3c'); }
     fillRR(288, -130, 20, 30, 6, '#fff3cf'); fillRR(-304, -130, 12, 30, 5, '#d9483b');
     const night = 1 - clamp(tod * 1.8); if (night > 0) glow(306, -112, 160, '#fff3cf', 0.4 * night);
@@ -1274,10 +1288,10 @@ export function van(P, o) {
   const tod = P.tod, t = P.t, S = P.S;
   const z = o.z ?? 1.08;
   // arrives on event `van:arrive` from the left (or sits parked)
-  const aT = S.since('van:arrive');
+  const aT = S.since((o.id || 'van') + ':arrive');
   const arr = o.arrive ? (aT >= 0 ? E.outQuart(clamp(aT / 1.1)) : 0) : 1;
   // leaves on event `van:leave` to the right (`leave: true`, `toX`)
-  const lT = o.leave ? S.since('van:leave') : -1, lv = lT >= 0 ? clamp(lT / 1.4) ** 2 : 0;
+  const lT = o.leave ? S.since((o.id || 'van') + ':leave') : -1, lv = lT >= 0 ? clamp(lT / 1.4) ** 2 : 0;
   const x = lerp(lerp(o.fromX ?? -900, o.x ?? 420, arr), o.toX ?? 2300, lv), y = o.y ?? 1500;
   const body = o.body || '#f3ead6';
   P.layer(z, () => {
@@ -1499,7 +1513,29 @@ function pestBench(P, gx, cy) {
   c.strokeStyle = '#8d97a3'; c.lineWidth = 5; for (let i = 0; i < 4; i++) { c.beginPath(); c.arc(gx + 30 + i * 44, cy - 72, 16, Math.PI, 0); c.stroke(); }
   c.save(); c.translate(gx + 290, cy - 6); c.transform(1, 0, -0.25, 0.6, 0, 0); fillRR(-60, -120, 120, 150, 8, '#7a5a44'); fillRR(-50, -104, 100, 126, 4, '#fbf6ec'); bars(-36, -84, [70, 52, 64, 40], 8, 18, '#c9bfae'); fillRR(-24, -128, 48, 20, 6, '#8d97a3'); c.restore();
 }
-const WALLS = { pest: pestWall }, BENCH = { pest: pestBench };
+// an upholstery workshop (`variant: "upholstery"`): fabric rolls on a rack, a board of swatches, an armchair on the bench
+function upholWall(P) {
+  const tod = P.tod, on = 1 - clamp(tod * 1.3) * 0.8;
+  pendant(P, 380, -400, 500, on); pendant(P, 940, -400, 500, on * 0.8);
+  const wood = tc('#3a2c28', '#7a5a44', '#8f6a4c', tod), cols = ['#b5542f', '#3f6a8a', '#e2ad4b', '#5a9a78', '#8a5a7a', '#d9c7a6'];
+  fillRR(92, 350, 16, 500, 4, wood); fillRR(492, 350, 16, 500, 4, wood);
+  cols.forEach((col, i) => { const y = 376 + i * 78, k = tc(shade(col, -0.5), shade(col, -0.12), col, tod);
+    fillRR(112, y, 376, 58, 29, k); circle(459, y + 29, 29, shade(k, -0.14)); circle(459, y + 29, 9, tc('#2a2430', '#c9bfae', '#f3ead6', tod)); });
+  fillRR(640, 380, 300, 300, 12, wood); 
+  for (let i = 0; i < 9; i++) { const col = cols[(i * 5 + 1) % 6]; fillRR(660 + (i % 3) * 92, 400 + Math.floor(i / 3) * 92, 78, 78, 8, tc(shade(col, -0.5), shade(col, -0.12), col, tod)); }
+}
+function upholBench(P, gx, cy) {
+  const a = P.set.accent2 || '#3f6a8a', wood = '#7a5a44';
+  c.save(); c.translate(gx + 150, cy);
+  fillRR(-96, -28, 14, 28, 3, wood); fillRR(82, -28, 14, 28, 3, wood);
+  fillRR(-92, -250, 184, 180, 34, a); fillRR(-74, -232, 148, 130, 24, shade(a, 0.1));
+  for (const bx of [-38, 0, 38]) circle(bx, -180, 5, shade(a, -0.25));
+  fillRR(-118, -150, 44, 124, 18, shade(a, -0.1)); fillRR(74, -150, 44, 124, 18, shade(a, -0.1));
+  fillRR(-84, -96, 168, 50, 18, shade(a, 0.18)); fillRR(-104, -52, 208, 26, 8, shade(a, -0.2));
+  c.restore();
+  fillRR(gx + 300, cy - 18, 90, 18, 6, '#d9c7a6'); fillRR(gx + 330, cy - 60, 16, 44, 4, wood); fillRR(gx + 312, cy - 84, 52, 30, 8, '#8d97a3');
+}
+const WALLS = { pest: pestWall, upholstery: upholWall }, BENCH = { pest: pestBench, upholstery: upholBench };
 // a repair shop wall: a slate where test calls are tallied (events `tally:1`, `tally:4`, `tally:7`, `tally:10`, or
 // `tally: n`), a pegboard of tools, washing machines behind the counter (one drum turning)
 function repairWall(P) {
