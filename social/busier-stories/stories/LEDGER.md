@@ -63,9 +63,9 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-pool-quiet-month` | The quiet month | pool service | D | built | an AI receptionist that answers every call and books the work, and a one page report on the first of every month |
 | `ah-caterer-address` | Whose name is it | caterer | A | built | a website built for you, where you own your domain, your content and your customer list from day one |
 | `ah-heating-two-ten` | Two ten in January | heating | F | built | a chat on your website that answers day and night from your own information, takes bookings, and gives urgent problems your phone number at once |
-| `ah-locksmith-fridge` | The number on the fridge | locksmith | F | scripted | an AI receptionist that answers every call, day and night, on your existing number, forwarded, or a new local number, and books the work |
-| `ah-pest-wasps-mice` | Wasps or mice | pest control | D | scripted | an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends |
-| `ah-bike-one-bar` | One bar | bike shop | A | scripted | a website that is fast on phones and checked for accessibility, and online booking with your real open times |
+| `ah-locksmith-fridge` | The number on the fridge | locksmith | F | built | an AI receptionist that answers every call, day and night, on your existing number, forwarded, or a new local number, and books the work |
+| `ah-pest-wasps-mice` | Wasps or mice | pest control | D | built | an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends |
+| `ah-bike-one-bar` | One bar | bike shop | A | built | a website that is fast on phones and checked for accessibility, and online booking with your real open times |
 | `ah-garden-long-weekend` | The long weekend | garden centre | F | scripted | a website built for you, with hosting, security updates and backups |
 | `ah-deck-april-price` | The April price | deck builder | D | scripted | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
 | `ah-foodtruck-shoebox` | The shoebox | food truck | A | scripted | your menu on your own website, and free business tools on your own page: money in and out, with a clean file for your accountant |

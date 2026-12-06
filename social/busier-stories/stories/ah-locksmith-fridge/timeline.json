@@ -1,0 +1,998 @@
+{
+ "duration": 53.951,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.3,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "eleven",
+   "start": 0.54,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 0.94,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "night.",
+   "start": 1.1,
+   "end": 1.73,
+   "beat": 0
+  },
+  {
+   "w": "Priya",
+   "start": 1.75,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 2.22,
+   "end": 2.34,
+   "beat": 0
+  },
+  {
+   "w": "locked",
+   "start": 2.3,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "out,",
+   "start": 2.7,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.02,
+   "end": 3.14,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 3.1,
+   "end": 3.25,
+   "beat": 0
+  },
+  {
+   "w": "keys",
+   "start": 3.27,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 3.58,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 3.74,
+   "end": 3.92,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 3.94,
+   "end": 4.06,
+   "beat": 0
+  },
+  {
+   "w": "kitchen",
+   "start": 3.98,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "counter.",
+   "start": 4.3,
+   "end": 4.93,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 4.95,
+   "end": 5.07,
+   "beat": 1
+  },
+  {
+   "w": "locksmith's",
+   "start": 5.02,
+   "end": 5.72,
+   "beat": 1
+  },
+  {
+   "w": "number",
+   "start": 5.74,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 5.98,
+   "end": 6.1,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 6.06,
+   "end": 6.31,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 6.33,
+   "end": 6.45,
+   "beat": 1
+  },
+  {
+   "w": "fridge.",
+   "start": 6.38,
+   "end": 7.04,
+   "beat": 1
+  },
+  {
+   "w": "On",
+   "start": 7.06,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.26,
+   "end": 7.38,
+   "beat": 1
+  },
+  {
+   "w": "wrong",
+   "start": 7.34,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "side",
+   "start": 7.66,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 7.9,
+   "end": 8.02,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.98,
+   "end": 8.1,
+   "beat": 1
+  },
+  {
+   "w": "door.",
+   "start": 8.06,
+   "end": 8.79,
+   "beat": 1
+  },
+  {
+   "w": "But",
+   "start": 8.81,
+   "end": 8.964,
+   "beat": 2
+  },
+  {
+   "w": "she",
+   "start": 8.984,
+   "end": 9.124,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 9.144,
+   "end": 9.284,
+   "beat": 2
+  },
+  {
+   "w": "called",
+   "start": 9.304,
+   "end": 9.524,
+   "beat": 2
+  },
+  {
+   "w": "that",
+   "start": 9.544,
+   "end": 9.684,
+   "beat": 2
+  },
+  {
+   "w": "number",
+   "start": 9.704,
+   "end": 10.004,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 10.024,
+   "end": 10.3,
+   "beat": 2
+  },
+  {
+   "w": "twenty",
+   "start": 10.32,
+   "end": 10.724,
+   "beat": 2
+  },
+  {
+   "w": "years.",
+   "start": 10.744,
+   "end": 11.31,
+   "beat": 2
+  },
+  {
+   "w": "She",
+   "start": 11.33,
+   "end": 11.524,
+   "beat": 2
+  },
+  {
+   "w": "knows",
+   "start": 11.544,
+   "end": 11.81,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 11.83,
+   "end": 11.95,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 11.944,
+   "end": 12.084,
+   "beat": 2
+  },
+  {
+   "w": "heart.",
+   "start": 12.104,
+   "end": 12.87,
+   "beat": 2
+  },
+  {
+   "w": "Felix,",
+   "start": 12.89,
+   "end": 13.53,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 13.55,
+   "end": 13.684,
+   "beat": 3
+  },
+  {
+   "w": "locksmith,",
+   "start": 13.704,
+   "end": 14.42,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 14.44,
+   "end": 14.564,
+   "beat": 3
+  },
+  {
+   "w": "across",
+   "start": 14.584,
+   "end": 14.964,
+   "beat": 3
+  },
+  {
+   "w": "town,",
+   "start": 14.984,
+   "end": 15.49,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 15.51,
+   "end": 15.804,
+   "beat": 3
+  },
+  {
+   "w": "both",
+   "start": 15.824,
+   "end": 15.964,
+   "beat": 3
+  },
+  {
+   "w": "hands",
+   "start": 15.984,
+   "end": 16.284,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 16.304,
+   "end": 16.424,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.384,
+   "end": 16.524,
+   "beat": 3
+  },
+  {
+   "w": "lock.",
+   "start": 16.544,
+   "end": 17.44,
+   "beat": 3
+  },
+  {
+   "w": "For",
+   "start": 17.46,
+   "end": 17.724,
+   "beat": 4
+  },
+  {
+   "w": "years,",
+   "start": 17.744,
+   "end": 18.29,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 18.31,
+   "end": 18.43,
+   "beat": 4
+  },
+  {
+   "w": "call",
+   "start": 18.41,
+   "end": 18.684,
+   "beat": 4
+  },
+  {
+   "w": "like",
+   "start": 18.704,
+   "end": 18.844,
+   "beat": 4
+  },
+  {
+   "w": "hers",
+   "start": 18.864,
+   "end": 19.244,
+   "beat": 4
+  },
+  {
+   "w": "went",
+   "start": 19.264,
+   "end": 19.404,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 19.424,
+   "end": 19.544,
+   "beat": 4
+  },
+  {
+   "w": "voicemail.",
+   "start": 19.504,
+   "end": 20.48,
+   "beat": 4
+  },
+  {
+   "w": "He",
+   "start": 20.5,
+   "end": 20.62,
+   "beat": 5
+  },
+  {
+   "w": "thought",
+   "start": 20.544,
+   "end": 20.764,
+   "beat": 5
+  },
+  {
+   "w": "an",
+   "start": 20.784,
+   "end": 20.924,
+   "beat": 5
+  },
+  {
+   "w": "AI",
+   "start": 20.944,
+   "end": 21.324,
+   "beat": 5
+  },
+  {
+   "w": "receptionist",
+   "start": 21.344,
+   "end": 21.884,
+   "beat": 5
+  },
+  {
+   "w": "meant",
+   "start": 21.904,
+   "end": 22.124,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 22.144,
+   "end": 22.284,
+   "beat": 5
+  },
+  {
+   "w": "new",
+   "start": 22.304,
+   "end": 22.444,
+   "beat": 5
+  },
+  {
+   "w": "number.",
+   "start": 22.464,
+   "end": 23.06,
+   "beat": 5
+  },
+  {
+   "w": "New",
+   "start": 23.08,
+   "end": 23.244,
+   "beat": 5
+  },
+  {
+   "w": "magnets.",
+   "start": 23.264,
+   "end": 24.1,
+   "beat": 5
+  },
+  {
+   "w": "A",
+   "start": 24.12,
+   "end": 24.24,
+   "beat": 5
+  },
+  {
+   "w": "new",
+   "start": 24.224,
+   "end": 24.444,
+   "beat": 5
+  },
+  {
+   "w": "van.",
+   "start": 24.464,
+   "end": 25.24,
+   "beat": 5
+  },
+  {
+   "w": "It",
+   "start": 25.26,
+   "end": 25.484,
+   "beat": 5
+  },
+  {
+   "w": "did",
+   "start": 25.504,
+   "end": 25.77,
+   "beat": 5
+  },
+  {
+   "w": "not.",
+   "start": 25.79,
+   "end": 26.16,
+   "beat": 5
+  },
+  {
+   "w": "His",
+   "start": 26.18,
+   "end": 26.37,
+   "beat": 6
+  },
+  {
+   "w": "old",
+   "start": 26.39,
+   "end": 26.684,
+   "beat": 6
+  },
+  {
+   "w": "number",
+   "start": 26.704,
+   "end": 27.004,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 27.024,
+   "end": 27.19,
+   "beat": 6
+  },
+  {
+   "w": "forwarded.",
+   "start": 27.21,
+   "end": 28.11,
+   "beat": 6
+  },
+  {
+   "w": "Tonight",
+   "start": 28.13,
+   "end": 28.524,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 28.544,
+   "end": 28.684,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 28.704,
+   "end": 28.844,
+   "beat": 6
+  },
+  {
+   "w": "answered",
+   "start": 28.864,
+   "end": 29.164,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 29.184,
+   "end": 29.44,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 29.46,
+   "end": 29.58,
+   "beat": 6
+  },
+  {
+   "w": "first",
+   "start": 29.504,
+   "end": 29.724,
+   "beat": 6
+  },
+  {
+   "w": "ring,",
+   "start": 29.744,
+   "end": 30.3,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 30.32,
+   "end": 30.44,
+   "beat": 6
+  },
+  {
+   "w": "Priya",
+   "start": 30.384,
+   "end": 30.924,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 30.944,
+   "end": 31.084,
+   "beat": 6
+  },
+  {
+   "w": "booked.",
+   "start": 31.104,
+   "end": 31.86,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.88,
+   "end": 32.0,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 31.904,
+   "end": 32.77,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 32.79,
+   "end": 32.91,
+   "beat": 7
+  },
+  {
+   "w": "number",
+   "start": 32.894,
+   "end": 33.194,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 33.214,
+   "end": 33.354,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 33.374,
+   "end": 33.834,
+   "beat": 7
+  },
+  {
+   "w": "know",
+   "start": 33.854,
+   "end": 34.074,
+   "beat": 7
+  },
+  {
+   "w": "by",
+   "start": 34.094,
+   "end": 34.234,
+   "beat": 7
+  },
+  {
+   "w": "heart",
+   "start": 34.254,
+   "end": 34.554,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 34.574,
+   "end": 34.794,
+   "beat": 7
+  },
+  {
+   "w": "worth",
+   "start": 34.814,
+   "end": 35.114,
+   "beat": 7
+  },
+  {
+   "w": "keeping.",
+   "start": 35.134,
+   "end": 36.01,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 36.03,
+   "end": 36.154,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 36.174,
+   "end": 36.314,
+   "beat": 8
+  },
+  {
+   "w": "fridges",
+   "start": 36.334,
+   "end": 36.794,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 36.814,
+   "end": 36.934,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 36.894,
+   "end": 37.034,
+   "beat": 8
+  },
+  {
+   "w": "number",
+   "start": 37.054,
+   "end": 37.99,
+   "beat": 8
+  },
+  {
+   "w": "on?",
+   "start": 38.01,
+   "end": 38.13,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 38.03,
+   "end": 38.15,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 38.05,
+   "end": 38.17,
+   "beat": 8
+  },
+  {
+   "w": "locksmith,",
+   "start": 38.174,
+   "end": 38.91,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.93,
+   "end": 39.594,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 39.614,
+   "end": 39.754,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.774,
+   "end": 40.074,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 40.094,
+   "end": 40.89,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 40.91,
+   "end": 41.092,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 41.112,
+   "end": 41.492,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 41.512,
+   "end": 42.132,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 42.152,
+   "end": 42.292,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 42.312,
+   "end": 43.012,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 43.032,
+   "end": 43.332,
+   "beat": 8
+  },
+  {
+   "w": "call,",
+   "start": 43.352,
+   "end": 43.65,
+   "beat": 8
+  },
+  {
+   "w": "day",
+   "start": 43.67,
+   "end": 43.972,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 43.992,
+   "end": 44.132,
+   "beat": 8
+  },
+  {
+   "w": "night,",
+   "start": 44.152,
+   "end": 44.57,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 44.59,
+   "end": 44.772,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.792,
+   "end": 44.932,
+   "beat": 8
+  },
+  {
+   "w": "existing",
+   "start": 44.952,
+   "end": 45.412,
+   "beat": 8
+  },
+  {
+   "w": "number,",
+   "start": 45.432,
+   "end": 46.04,
+   "beat": 8
+  },
+  {
+   "w": "forwarded,",
+   "start": 46.06,
+   "end": 46.84,
+   "beat": 8
+  },
+  {
+   "w": "or",
+   "start": 46.86,
+   "end": 47.012,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 47.032,
+   "end": 47.172,
+   "beat": 8
+  },
+  {
+   "w": "new",
+   "start": 47.192,
+   "end": 47.332,
+   "beat": 8
+  },
+  {
+   "w": "local",
+   "start": 47.352,
+   "end": 47.652,
+   "beat": 8
+  },
+  {
+   "w": "number,",
+   "start": 47.672,
+   "end": 48.22,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.24,
+   "end": 48.372,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 48.392,
+   "end": 48.692,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 48.712,
+   "end": 48.852,
+   "beat": 8
+  },
+  {
+   "w": "work.",
+   "start": 48.872,
+   "end": 49.4,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.42,
+   "end": 50.62,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a front door at night, Priya on the step in a coat, a lit kitchen window with keys on the counter, clock 11:00, tag Example"
+   },
+   "end": 4.95
+  },
+  {
+   "i": 1,
+   "start": 4.95,
+   "word0": 17,
+   "v": {
+    "show": "through the window: the fridge with one magnet; Priya outside with her forehead on the glass"
+   },
+   "end": 8.81
+  },
+  {
+   "i": 2,
+   "start": 8.81,
+   "word0": 31,
+   "v": {
+    "show": "Priya dials from memory, the phone at her ear"
+   },
+   "end": 12.89
+  },
+  {
+   "i": 3,
+   "start": 12.89,
+   "word0": 45,
+   "v": {
+    "show": "another doorway under a lamp, Felix kneeling at a lock, his phone buzzing in his pocket"
+   },
+   "end": 17.46
+  },
+  {
+   "i": 4,
+   "start": 17.46,
+   "word0": 57,
+   "v": {
+    "show": "his phone: a voicemail mark; Felix in his van looking at the number painted on its side"
+   },
+   "end": 20.5
+  },
+  {
+   "i": 5,
+   "start": 20.5,
+   "word0": 66,
+   "v": {
+    "show": "the van, a box of magnets, each with a question mark that fades away"
+   },
+   "end": 26.18
+  },
+  {
+   "i": 6,
+   "start": 26.18,
+   "word0": 83,
+   "v": {
+    "show": "Priya's phone: the call answered, a time confirmed, stamp Booked; the van's headlights turn into her street"
+   },
+   "end": 31.88
+  },
+  {
+   "i": 7,
+   "start": 31.88,
+   "word0": 100,
+   "v": {
+    "show": "night sky over the street, the lesson card"
+   },
+   "end": 36.03
+  },
+  {
+   "i": 8,
+   "start": 36.03,
+   "word0": 112,
+   "v": {
+    "show": "feature visuals: the AI receptionist answering at night, the existing number forwarded, the booking; then the Busier lockup"
+   },
+   "end": 51.151
+  }
+ ],
+ "hook": "His phone number was on a thousand fridges. He thought a new system meant a new number.",
+ "series": "After hours",
+ "title": "The number on the fridge",
+ "end": {}
+}

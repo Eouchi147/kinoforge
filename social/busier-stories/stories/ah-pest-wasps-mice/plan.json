@@ -1,0 +1,1531 @@
+{
+ "episode": "ah-pest-wasps-mice",
+ "accent": "#d9960f",
+ "handheld": 1.6,
+ "cast": {
+  "anton": {
+   "seed": 5,
+   "hair": "short",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#3f8a96",
+   "bottom": "#2b2f3c",
+   "build": 1.08
+  },
+  "luis": {
+   "seed": 28,
+   "hair": "curly",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#e2ad4b",
+   "bottom": "#3a4660"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Monday",
+   "icon": "sun"
+  },
+  {
+   "at": "b0:Two",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 300,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "arguing",
+         "pose": "point"
+        }
+       ]
+      },
+      {
+       "who": "luis",
+       "x": 640,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 1.4,
+       "poses": [
+        {
+         "at": "they",
+         "pose": "point"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       -262,
+       1.2
+      ],
+      "to": [
+       -56,
+       -266,
+       1.24
+      ],
+      "moves": [
+       {
+        "at": "Two",
+        "to": [
+         -70,
+         -215,
+         1.42
+        ],
+        "dur": 1.0,
+        "ease": "inOut"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 300,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "Anton",
+         "pose": "point"
+        }
+       ]
+      },
+      {
+       "who": "luis",
+       "x": 640,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 1.4,
+       "poses": [
+        {
+         "at": "Luis",
+         "pose": "point"
+        },
+        {
+         "at": "Anton",
+         "pose": "stand"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -70,
+       -215,
+       1.42
+      ],
+      "to": [
+       -66,
+       -220,
+       1.48
+      ]
+     },
+     "stamps": [
+      {
+       "at": "wasps",
+       "text": "wasps",
+       "x": 800,
+       "y": 770,
+       "color": "#d9960f",
+       "icon": false,
+       "size": 64
+      },
+      {
+       "at": "mice",
+       "text": "mice",
+       "x": 270,
+       "y": 770,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 64
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 29,
+      "van": {
+       "word": "Pest control",
+       "x": 620,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d9960f",
+       "ladder": true
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "q",
+        "x": 260,
+        "w": 560,
+        "sign": "Pest control",
+        "trade": "none",
+        "awning": "#d9960f",
+        "awning2": "#f4efe6",
+        "facade": "#5f6a62",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       60,
+       330,
+       1.3
+      ],
+      "to": [
+       80,
+       322,
+       1.38
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "ladder",
+      "text": "a ladder and a suit",
+      "x": 350,
+      "y": 720,
+      "color": "#d9960f",
+      "icon": false,
+      "size": 54
+     }
+    },
+    {
+     "at": "Mice",
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "cam": {
+      "from": [
+       330,
+       -330,
+       1.5
+      ],
+      "to": [
+       340,
+       -300,
+       1.6
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "traps",
+      "text": "traps and patience",
+      "x": 540,
+      "y": 1180,
+      "color": "#6b6f80",
+      "icon": false,
+      "size": 54
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 300,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "cheer",
+       "poses": [
+        {
+         "at": "The",
+         "pose": "point"
+        }
+       ]
+      },
+      {
+       "who": "luis",
+       "x": 640,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "cheer",
+       "flip": -1,
+       "phase": 1.4,
+       "poses": [
+        {
+         "at": "wrong",
+         "pose": "stand"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -70,
+       -215,
+       1.42
+      ],
+      "to": [
+       -70,
+       -215,
+       1.5
+      ],
+      "shake": 3
+     },
+     "events": [
+      {
+       "at": "loud",
+       "do": "kick"
+      }
+     ],
+     "stamps": [
+      {
+       "at": "loud",
+       "text": "loud",
+       "x": 540,
+       "y": 690,
+       "color": "#d9960f",
+       "icon": false,
+       "size": 80
+      },
+      {
+       "at": "wrong",
+       "text": "usually wrong",
+       "x": 540,
+       "y": 810,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 300,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand"
+      },
+      {
+       "who": "luis",
+       "x": 640,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 1.4
+      }
+     ],
+     "cam": {
+      "from": [
+       -70,
+       -215,
+       1.5
+      ],
+      "to": [
+       -66,
+       -220,
+       1.54
+      ]
+     },
+     "stamp": {
+      "at": "AI",
+      "text": "AI receptionist",
+      "x": 540,
+      "y": 740,
+      "color": "#d9960f",
+      "icon": false,
+      "size": 56
+     }
+    },
+    {
+     "at": "It",
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 300,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone"
+      },
+      {
+       "who": "luis",
+       "x": 640,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone",
+       "flip": -1,
+       "phase": 1.4
+      }
+     ],
+     "cam": {
+      "from": [
+       -66,
+       -220,
+       1.54
+      ],
+      "to": [
+       -62,
+       -224,
+       1.58
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": false,
+      "x": 540,
+      "y": 600,
+      "scale": 0.52,
+      "tilt": -0.02,
+      "scrim": false,
+      "wall1": "#3f5f52",
+      "wall2": "#22332c",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "doc",
+        "title": "a summary",
+        "color": "#d9960f"
+       },
+       {
+        "ev": "n2",
+        "icon": "doc",
+        "title": "a transcript",
+        "color": "#d9960f"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "summary",
+       "do": "n1"
+      },
+      {
+       "at": "transcript",
+       "do": "n2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 300,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       -215,
+       1.45
+      ],
+      "to": [
+       -76,
+       -220,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "anton",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "transcript",
+      "title": "transcript",
+      "accent": "#d9960f",
+      "lines": [
+       {
+        "ev": "t1",
+        "text": "Wasps",
+        "text2": "in the garage wall",
+        "mark": true
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "Wasps",
+       "do": "t1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 300,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -76,
+       -220,
+       1.5
+      ],
+      "to": [
+       -72,
+       -224,
+       1.54
+      ]
+     },
+     "insert": {
+      "hand": "anton",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "transcript",
+      "title": "transcript",
+      "accent": "#d9960f",
+      "lines": [
+       {
+        "ev": null,
+        "text": "Wasps",
+        "text2": "in the garage wall",
+        "mark": true
+       },
+       {
+        "ev": "t2",
+        "text": "And mice",
+        "text2": "in the attic",
+        "mark": true
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "mice",
+       "do": "t2"
+      }
+     ]
+    },
+    {
+     "at": "The",
+     "place": "counter",
+     "set": {
+      "variant": "pest",
+      "tod": "morning",
+      "accent": "#3f5f52",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 820,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 300,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "startled"
+      },
+      {
+       "who": "luis",
+       "x": 640,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "startled",
+       "flip": -1,
+       "phase": 1.4
+      }
+     ],
+     "cam": {
+      "from": [
+       -70,
+       -215,
+       1.42
+      ],
+      "to": [
+       -70,
+       -215,
+       1.5
+      ]
+     },
+     "stamp": {
+      "at": "both",
+      "text": "both",
+      "x": 540,
+      "y": 720,
+      "color": "#d9960f",
+      "icon": false,
+      "size": 84
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 29,
+      "van": {
+       "word": "Pest control",
+       "x": 620,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d9960f",
+       "ladder": true
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "q",
+        "x": 260,
+        "w": 560,
+        "sign": "Pest control",
+        "trade": "none",
+        "awning": "#d9960f",
+        "awning2": "#f4efe6",
+        "facade": "#5f6a62",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "anton",
+       "x": 600,
+       "y": 1345,
+       "z": 1,
+       "pose": "walk",
+       "move": {
+        "at": "beat",
+        "to": [
+         800,
+         1345
+        ],
+        "dur": 2.0
+       }
+      },
+      {
+       "who": "luis",
+       "x": 440,
+       "y": 1350,
+       "z": 1,
+       "pose": "walk",
+       "flip": 1,
+       "phase": 1.4,
+       "move": {
+        "at": "beat",
+        "to": [
+         640,
+         1350
+        ],
+        "dur": 2.0
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       330,
+       1.25
+      ],
+      "to": [
+       70,
+       322,
+       1.32
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "morning",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 31,
+      "tint": "#d9960f"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "argues",
+       "answers"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 29,
+      "van": {
+       "word": "Pest control",
+       "x": 620,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d9960f",
+       "ladder": true,
+       "leave": true
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "q",
+        "x": 260,
+        "w": 560,
+        "sign": "Pest control",
+        "trade": "none",
+        "awning": "#d9960f",
+        "awning2": "#f4efe6",
+        "facade": "#5f6a62",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       40,
+       230,
+       1.3
+      ],
+      "to": [
+       -20,
+       160,
+       1.16
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "remembers",
+       "do": "van:leave"
+      }
+     ]
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 29,
+      "van": null,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "q",
+        "x": 260,
+        "w": 560,
+        "sign": "Pest control",
+        "trade": "none",
+        "awning": "#d9960f",
+        "awning2": "#f4efe6",
+        "facade": "#5f6a62",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "day",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       160,
+       1.16
+      ],
+      "to": [
+       -60,
+       130,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "an",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 29,
+      "van": {
+       "word": "Pest control",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d9960f",
+       "ladder": true
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "q",
+        "x": 260,
+        "w": 560,
+        "sign": "Pest control",
+        "trade": "none",
+        "awning": "#d9960f",
+        "awning2": "#f4efe6",
+        "facade": "#5f6a62",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Pest control",
+      "nameSize": 44,
+      "accent": "#d9960f",
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "answers"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "an AI receptionist that answers every call",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "answers",
+       "do": "answer"
+      },
+      {
+       "at": "every",
+       "do": "l1"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "books",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 29,
+      "van": {
+       "word": "Pest control",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d9960f",
+       "ladder": true
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "q",
+        "x": 260,
+        "w": 560,
+        "sign": "Pest control",
+        "trade": "none",
+        "awning": "#d9960f",
+        "awning2": "#f4efe6",
+        "facade": "#5f6a62",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Pest control",
+      "icon": "cal",
+      "accent": "#d9960f",
+      "pickIndex": 2,
+      "taken": [
+       0,
+       4
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "books the work",
+      "size": 56
+     },
+     "events": [
+      {
+       "at": "books",
+       "do": "pick"
+      },
+      {
+       "at": "the",
+       "do": "tap"
+      },
+      {
+       "at": "work",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 29,
+      "van": {
+       "word": "Pest control",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d9960f",
+       "ladder": true
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "q",
+        "x": 260,
+        "w": 560,
+        "sign": "Pest control",
+        "trade": "none",
+        "awning": "#d9960f",
+        "awning2": "#f4efe6",
+        "facade": "#5f6a62",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#3f5f52",
+      "wall2": "#22332c",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "doc",
+        "title": "a summary",
+        "color": "#d9960f"
+       },
+       {
+        "ev": "n2",
+        "icon": "doc",
+        "title": "transcript",
+        "color": "#d9960f"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a summary and transcript of every call",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "summary",
+       "do": "n1"
+      },
+      {
+       "at": "transcript",
+       "do": "n2"
+      }
+     ]
+    },
+    {
+     "at": "right",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 29,
+      "van": {
+       "word": "Pest control",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d9960f",
+       "ladder": true
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "q",
+        "x": 260,
+        "w": 560,
+        "sign": "Pest control",
+        "trade": "none",
+        "awning": "#d9960f",
+        "awning2": "#f4efe6",
+        "facade": "#5f6a62",
+        "doorSign": "Open",
+        "lit": 0.8,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "transcript",
+      "title": "transcript",
+      "accent": "#d9960f",
+      "lines": [
+       {
+        "ev": "t1",
+        "w": 280
+       },
+       {
+        "ev": "t2",
+        "w": 240,
+        "who": "ai"
+       },
+       {
+        "ev": "t3",
+        "w": 300
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "right after it ends",
+      "size": 56
+     },
+     "events": [
+      {
+       "at": "right",
+       "do": "t1"
+      },
+      {
+       "at": "after",
+       "do": "t2"
+      },
+      {
+       "at": "ends",
+       "do": "t3"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 33,
+      "tint": "#d9960f",
+      "sunX": 760,
+      "sunY": 520
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

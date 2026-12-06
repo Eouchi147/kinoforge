@@ -1165,7 +1165,7 @@
      },
      "label": {
       "text": "online booking with your real open times",
-      "size": 40
+      "size": 52
      },
      "events": [
       {
@@ -1258,7 +1258,7 @@
      },
      "label": {
       "text": "print-ready QR codes for your bookings",
-      "size": 42
+      "size": 52
      },
      "events": [
       {
@@ -1333,7 +1333,7 @@
      },
      "label": {
       "text": "your window keeps working at night",
-      "size": 44
+      "size": 52
      },
      "events": [
       {

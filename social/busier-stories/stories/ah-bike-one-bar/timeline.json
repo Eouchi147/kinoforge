@@ -1,0 +1,968 @@
+{
+ "duration": 54.224,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "Saturday",
+   "start": 0.62,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "morning",
+   "start": 1.1,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.42,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.58,
+   "end": 1.7,
+   "beat": 0
+  },
+  {
+   "w": "trailhead,",
+   "start": 1.66,
+   "end": 2.45,
+   "beat": 0
+  },
+  {
+   "w": "twenty",
+   "start": 2.47,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "minutes",
+   "start": 2.7,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "out",
+   "start": 3.02,
+   "end": 3.17,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 3.19,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "town.",
+   "start": 3.34,
+   "end": 4.09,
+   "beat": 0
+  },
+  {
+   "w": "Mei",
+   "start": 4.11,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "has",
+   "start": 4.46,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.62,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "flat",
+   "start": 4.78,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "tire",
+   "start": 5.1,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 5.5,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "one",
+   "start": 5.74,
+   "end": 5.96,
+   "beat": 0
+  },
+  {
+   "w": "bar",
+   "start": 5.98,
+   "end": 6.28,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 6.3,
+   "end": 6.44,
+   "beat": 0
+  },
+  {
+   "w": "signal.",
+   "start": 6.46,
+   "end": 7.28,
+   "beat": 0
+  },
+  {
+   "w": "She",
+   "start": 7.3,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "searches:",
+   "start": 7.5,
+   "end": 8.33,
+   "beat": 1
+  },
+  {
+   "w": "bike",
+   "start": 8.35,
+   "end": 8.6,
+   "beat": 1
+  },
+  {
+   "w": "shop",
+   "start": 8.62,
+   "end": 9.0,
+   "beat": 1
+  },
+  {
+   "w": "near",
+   "start": 9.02,
+   "end": 9.16,
+   "beat": 1
+  },
+  {
+   "w": "me.",
+   "start": 9.18,
+   "end": 9.75,
+   "beat": 1
+  },
+  {
+   "w": "Two",
+   "start": 9.77,
+   "end": 10.03,
+   "beat": 1
+  },
+  {
+   "w": "shops",
+   "start": 10.05,
+   "end": 10.51,
+   "beat": 1
+  },
+  {
+   "w": "come",
+   "start": 10.53,
+   "end": 11.24,
+   "beat": 1
+  },
+  {
+   "w": "up.",
+   "start": 11.26,
+   "end": 11.38,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 11.28,
+   "end": 11.41,
+   "beat": 2
+  },
+  {
+   "w": "first",
+   "start": 11.43,
+   "end": 11.71,
+   "beat": 2
+  },
+  {
+   "w": "website",
+   "start": 11.73,
+   "end": 12.19,
+   "beat": 2
+  },
+  {
+   "w": "opens",
+   "start": 12.21,
+   "end": 12.51,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 12.53,
+   "end": 12.67,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.69,
+   "end": 12.83,
+   "beat": 2
+  },
+  {
+   "w": "big",
+   "start": 12.85,
+   "end": 13.07,
+   "beat": 2
+  },
+  {
+   "w": "video.",
+   "start": 13.09,
+   "end": 13.77,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 13.79,
+   "end": 14.05,
+   "beat": 2
+  },
+  {
+   "w": "spins.",
+   "start": 14.07,
+   "end": 14.77,
+   "beat": 2
+  },
+  {
+   "w": "And",
+   "start": 14.79,
+   "end": 15.07,
+   "beat": 2
+  },
+  {
+   "w": "spins.",
+   "start": 15.09,
+   "end": 16.11,
+   "beat": 2
+  },
+  {
+   "w": "She",
+   "start": 16.13,
+   "end": 16.27,
+   "beat": 3
+  },
+  {
+   "w": "waits",
+   "start": 16.29,
+   "end": 16.67,
+   "beat": 3
+  },
+  {
+   "w": "long",
+   "start": 16.69,
+   "end": 16.83,
+   "beat": 3
+  },
+  {
+   "w": "enough",
+   "start": 16.85,
+   "end": 17.07,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 17.09,
+   "end": 17.23,
+   "beat": 3
+  },
+  {
+   "w": "read",
+   "start": 17.25,
+   "end": 17.39,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.41,
+   "end": 17.53,
+   "beat": 3
+  },
+  {
+   "w": "back",
+   "start": 17.49,
+   "end": 17.66,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 17.68,
+   "end": 17.8,
+   "beat": 3
+  },
+  {
+   "w": "her",
+   "start": 17.73,
+   "end": 17.87,
+   "beat": 3
+  },
+  {
+   "w": "granola",
+   "start": 17.89,
+   "end": 18.43,
+   "beat": 3
+  },
+  {
+   "w": "bar.",
+   "start": 18.45,
+   "end": 18.81,
+   "beat": 3
+  },
+  {
+   "w": "Twice.",
+   "start": 18.83,
+   "end": 19.85,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 19.87,
+   "end": 20.02,
+   "beat": 4
+  },
+  {
+   "w": "second",
+   "start": 20.04,
+   "end": 20.35,
+   "beat": 4
+  },
+  {
+   "w": "website",
+   "start": 20.37,
+   "end": 20.83,
+   "beat": 4
+  },
+  {
+   "w": "opens",
+   "start": 20.85,
+   "end": 21.15,
+   "beat": 4
+  },
+  {
+   "w": "at",
+   "start": 21.17,
+   "end": 21.31,
+   "beat": 4
+  },
+  {
+   "w": "once.",
+   "start": 21.33,
+   "end": 21.95,
+   "beat": 4
+  },
+  {
+   "w": "Hours,",
+   "start": 21.97,
+   "end": 22.63,
+   "beat": 4
+  },
+  {
+   "w": "address,",
+   "start": 22.65,
+   "end": 23.27,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 23.29,
+   "end": 23.55,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 23.57,
+   "end": 23.79,
+   "beat": 4
+  },
+  {
+   "w": "button:",
+   "start": 23.81,
+   "end": 24.45,
+   "beat": 4
+  },
+  {
+   "w": "book",
+   "start": 24.47,
+   "end": 24.67,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 24.69,
+   "end": 24.83,
+   "beat": 4
+  },
+  {
+   "w": "repair.",
+   "start": 24.85,
+   "end": 25.51,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 25.53,
+   "end": 25.71,
+   "beat": 5
+  },
+  {
+   "w": "books",
+   "start": 25.73,
+   "end": 26.11,
+   "beat": 5
+  },
+  {
+   "w": "eleven",
+   "start": 26.13,
+   "end": 26.51,
+   "beat": 5
+  },
+  {
+   "w": "o'clock,",
+   "start": 26.53,
+   "end": 26.94,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 26.96,
+   "end": 27.15,
+   "beat": 5
+  },
+  {
+   "w": "starts",
+   "start": 27.17,
+   "end": 27.42,
+   "beat": 5
+  },
+  {
+   "w": "pushing",
+   "start": 27.44,
+   "end": 27.79,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.81,
+   "end": 27.93,
+   "beat": 5
+  },
+  {
+   "w": "bike.",
+   "start": 27.89,
+   "end": 28.73,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 28.75,
+   "end": 28.91,
+   "beat": 6
+  },
+  {
+   "w": "first",
+   "start": 28.93,
+   "end": 29.173,
+   "beat": 6
+  },
+  {
+   "w": "shop",
+   "start": 29.193,
+   "end": 29.493,
+   "beat": 6
+  },
+  {
+   "w": "was",
+   "start": 29.513,
+   "end": 29.653,
+   "beat": 6
+  },
+  {
+   "w": "closer.",
+   "start": 29.673,
+   "end": 30.27,
+   "beat": 6
+  },
+  {
+   "w": "It",
+   "start": 30.29,
+   "end": 30.533,
+   "beat": 6
+  },
+  {
+   "w": "never",
+   "start": 30.553,
+   "end": 30.773,
+   "beat": 6
+  },
+  {
+   "w": "knew",
+   "start": 30.793,
+   "end": 31.093,
+   "beat": 6
+  },
+  {
+   "w": "she",
+   "start": 31.113,
+   "end": 31.333,
+   "beat": 6
+  },
+  {
+   "w": "was",
+   "start": 31.353,
+   "end": 31.573,
+   "beat": 6
+  },
+  {
+   "w": "there.",
+   "start": 31.593,
+   "end": 32.18,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 32.2,
+   "end": 32.32,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 32.313,
+   "end": 33.05,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 33.07,
+   "end": 33.253,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 33.273,
+   "end": 33.813,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 33.833,
+   "end": 34.053,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 34.073,
+   "end": 34.293,
+   "beat": 7
+  },
+  {
+   "w": "at",
+   "start": 34.313,
+   "end": 34.453,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 34.473,
+   "end": 34.613,
+   "beat": 7
+  },
+  {
+   "w": "desk.",
+   "start": 34.633,
+   "end": 35.17,
+   "beat": 7
+  },
+  {
+   "w": "She",
+   "start": 35.19,
+   "end": 35.333,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 35.353,
+   "end": 35.493,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 35.513,
+   "end": 35.8,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 35.82,
+   "end": 35.94,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 35.84,
+   "end": 36.293,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 36.313,
+   "end": 36.533,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 36.553,
+   "end": 36.853,
+   "beat": 7
+  },
+  {
+   "w": "bar.",
+   "start": 36.873,
+   "end": 37.77,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 37.79,
+   "end": 37.91,
+   "beat": 8
+  },
+  {
+   "w": "long",
+   "start": 37.927,
+   "end": 38.147,
+   "beat": 8
+  },
+  {
+   "w": "does",
+   "start": 38.167,
+   "end": 38.307,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 38.327,
+   "end": 38.447,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 38.407,
+   "end": 38.947,
+   "beat": 8
+  },
+  {
+   "w": "take",
+   "start": 38.967,
+   "end": 39.107,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 39.127,
+   "end": 39.27,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 39.29,
+   "end": 39.41,
+   "beat": 8
+  },
+  {
+   "w": "bad",
+   "start": 39.367,
+   "end": 39.59,
+   "beat": 8
+  },
+  {
+   "w": "signal?",
+   "start": 39.61,
+   "end": 40.43,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 40.45,
+   "end": 40.57,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.487,
+   "end": 40.627,
+   "beat": 8
+  },
+  {
+   "w": "bike",
+   "start": 40.647,
+   "end": 40.947,
+   "beat": 8
+  },
+  {
+   "w": "shop,",
+   "start": 40.967,
+   "end": 41.427,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 41.447,
+   "end": 42.067,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 42.087,
+   "end": 42.227,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 42.247,
+   "end": 42.547,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 42.567,
+   "end": 43.22,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 43.24,
+   "end": 43.36,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 43.367,
+   "end": 43.827,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 43.847,
+   "end": 44.16,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 44.18,
+   "end": 44.3,
+   "beat": 8
+  },
+  {
+   "w": "fast",
+   "start": 44.2,
+   "end": 44.467,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 44.487,
+   "end": 44.707,
+   "beat": 8
+  },
+  {
+   "w": "phones",
+   "start": 44.727,
+   "end": 45.12,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.14,
+   "end": 45.28,
+   "beat": 8
+  },
+  {
+   "w": "checked",
+   "start": 45.3,
+   "end": 45.667,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 45.687,
+   "end": 45.88,
+   "beat": 8
+  },
+  {
+   "w": "accessibility,",
+   "start": 45.9,
+   "end": 46.8,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.82,
+   "end": 47.075,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 47.095,
+   "end": 47.475,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 47.495,
+   "end": 47.795,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 47.815,
+   "end": 47.955,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.975,
+   "end": 48.115,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 48.135,
+   "end": 48.435,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 48.455,
+   "end": 48.915,
+   "beat": 8
+  },
+  {
+   "w": "times.",
+   "start": 48.935,
+   "end": 49.58,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.6,
+   "end": 50.8,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a trailhead among pines in morning light, a bike upside down, Mei with her phone, tag Example"
+   },
+   "end": 7.3
+  },
+  {
+   "i": 1,
+   "start": 7.3,
+   "word0": 22,
+   "v": {
+    "show": "her phone: a search with two results"
+   },
+   "end": 11.28
+  },
+  {
+   "i": 2,
+   "start": 11.28,
+   "word0": 32,
+   "v": {
+    "show": "her phone: a page that never fills in, a loading ring turning"
+   },
+   "end": 16.13
+  },
+  {
+   "i": 3,
+   "start": 16.13,
+   "word0": 44,
+   "v": {
+    "show": "Mei sitting on a log reading a snack wrapper, the phone still loading beside her"
+   },
+   "end": 19.87
+  },
+  {
+   "i": 4,
+   "start": 19.87,
+   "word0": 57,
+   "v": {
+    "show": "her phone: a clean page with hours and a Book button"
+   },
+   "end": 25.53
+  },
+  {
+   "i": 5,
+   "start": 25.53,
+   "word0": 71,
+   "v": {
+    "show": "the time picked, stamp Booked; Mei walks the bike down the trail"
+   },
+   "end": 28.75
+  },
+  {
+   "i": 6,
+   "start": 28.75,
+   "word0": 80,
+   "v": {
+    "show": "a bike shop on a street, open and empty, the owner at the counter looking at the door"
+   },
+   "end": 32.2
+  },
+  {
+   "i": 7,
+   "start": 32.2,
+   "word0": 91,
+   "v": {
+    "show": "open sky over the pines, the lesson card"
+   },
+   "end": 37.79
+  },
+  {
+   "i": 8,
+   "start": 37.79,
+   "word0": 108,
+   "v": {
+    "show": "feature visuals: the website fast on a phone, checked for accessibility, online booking with real open times; then the Busier lockup"
+   },
+   "end": 51.424
+  }
+ ],
+ "hook": "She had a flat tire and one bar of signal. The first website never finished loading.",
+ "series": "After hours",
+ "title": "One bar",
+ "end": {}
+}

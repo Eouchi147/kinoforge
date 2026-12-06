@@ -1,0 +1,1001 @@
+{
+ "duration": 55.774,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "Monday",
+   "start": 0.62,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "morning",
+   "start": 0.94,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.34,
+   "end": 1.46,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.42,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "pest",
+   "start": 1.58,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "control",
+   "start": 1.9,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "shop.",
+   "start": 2.3,
+   "end": 2.94,
+   "beat": 0
+  },
+  {
+   "w": "Two",
+   "start": 2.96,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "brothers",
+   "start": 3.18,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 3.58,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "it,",
+   "start": 3.82,
+   "end": 4.0,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 4.02,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "they",
+   "start": 4.22,
+   "end": 4.34,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 4.3,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "arguing.",
+   "start": 4.46,
+   "end": 5.25,
+   "beat": 0
+  },
+  {
+   "w": "A",
+   "start": 5.27,
+   "end": 5.39,
+   "beat": 1
+  },
+  {
+   "w": "caller",
+   "start": 5.34,
+   "end": 5.72,
+   "beat": 1
+  },
+  {
+   "w": "booked",
+   "start": 5.74,
+   "end": 6.04,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 6.06,
+   "end": 6.18,
+   "beat": 1
+  },
+  {
+   "w": "visit",
+   "start": 6.14,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "Friday",
+   "start": 6.54,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "night.",
+   "start": 6.86,
+   "end": 7.44,
+   "beat": 1
+  },
+  {
+   "w": "Luis",
+   "start": 7.46,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "says:",
+   "start": 7.9,
+   "end": 8.65,
+   "beat": 1
+  },
+  {
+   "w": "he",
+   "start": 8.67,
+   "end": 8.835,
+   "beat": 1
+  },
+  {
+   "w": "said",
+   "start": 8.855,
+   "end": 9.075,
+   "beat": 1
+  },
+  {
+   "w": "wasps.",
+   "start": 9.095,
+   "end": 9.91,
+   "beat": 1
+  },
+  {
+   "w": "Anton",
+   "start": 9.93,
+   "end": 10.515,
+   "beat": 1
+  },
+  {
+   "w": "says:",
+   "start": 10.535,
+   "end": 11.1,
+   "beat": 1
+  },
+  {
+   "w": "he",
+   "start": 11.12,
+   "end": 11.24,
+   "beat": 1
+  },
+  {
+   "w": "said",
+   "start": 11.255,
+   "end": 11.475,
+   "beat": 1
+  },
+  {
+   "w": "mice.",
+   "start": 11.495,
+   "end": 12.23,
+   "beat": 1
+  },
+  {
+   "w": "Wasps",
+   "start": 12.25,
+   "end": 12.755,
+   "beat": 2
+  },
+  {
+   "w": "need",
+   "start": 12.775,
+   "end": 12.915,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.935,
+   "end": 13.075,
+   "beat": 2
+  },
+  {
+   "w": "ladder",
+   "start": 13.095,
+   "end": 13.475,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 13.495,
+   "end": 13.635,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.655,
+   "end": 13.795,
+   "beat": 2
+  },
+  {
+   "w": "suit.",
+   "start": 13.815,
+   "end": 14.48,
+   "beat": 2
+  },
+  {
+   "w": "Mice",
+   "start": 14.5,
+   "end": 14.915,
+   "beat": 2
+  },
+  {
+   "w": "need",
+   "start": 14.935,
+   "end": 15.155,
+   "beat": 2
+  },
+  {
+   "w": "traps",
+   "start": 15.175,
+   "end": 15.635,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 15.655,
+   "end": 15.795,
+   "beat": 2
+  },
+  {
+   "w": "patience.",
+   "start": 15.815,
+   "end": 16.86,
+   "beat": 2
+  },
+  {
+   "w": "They",
+   "start": 16.88,
+   "end": 17.028,
+   "beat": 3
+  },
+  {
+   "w": "used",
+   "start": 17.048,
+   "end": 17.188,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 17.208,
+   "end": 17.328,
+   "beat": 3
+  },
+  {
+   "w": "settle",
+   "start": 17.288,
+   "end": 17.588,
+   "beat": 3
+  },
+  {
+   "w": "this",
+   "start": 17.608,
+   "end": 17.748,
+   "beat": 3
+  },
+  {
+   "w": "by",
+   "start": 17.768,
+   "end": 17.908,
+   "beat": 3
+  },
+  {
+   "w": "being",
+   "start": 17.928,
+   "end": 18.148,
+   "beat": 3
+  },
+  {
+   "w": "loud.",
+   "start": 18.168,
+   "end": 18.81,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 18.83,
+   "end": 18.95,
+   "beat": 3
+  },
+  {
+   "w": "loud",
+   "start": 18.888,
+   "end": 19.188,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 19.208,
+   "end": 19.428,
+   "beat": 3
+  },
+  {
+   "w": "was",
+   "start": 19.448,
+   "end": 19.588,
+   "beat": 3
+  },
+  {
+   "w": "usually",
+   "start": 19.608,
+   "end": 19.908,
+   "beat": 3
+  },
+  {
+   "w": "wrong.",
+   "start": 19.928,
+   "end": 20.64,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 20.66,
+   "end": 20.78,
+   "beat": 4
+  },
+  {
+   "w": "their",
+   "start": 20.728,
+   "end": 20.868,
+   "beat": 4
+  },
+  {
+   "w": "AI",
+   "start": 20.888,
+   "end": 21.268,
+   "beat": 4
+  },
+  {
+   "w": "receptionist",
+   "start": 21.288,
+   "end": 21.908,
+   "beat": 4
+  },
+  {
+   "w": "answered",
+   "start": 21.928,
+   "end": 22.33,
+   "beat": 4
+  },
+  {
+   "w": "that",
+   "start": 22.35,
+   "end": 22.47,
+   "beat": 4
+  },
+  {
+   "w": "call.",
+   "start": 22.488,
+   "end": 22.98,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 23.0,
+   "end": 23.12,
+   "beat": 4
+  },
+  {
+   "w": "sent",
+   "start": 23.128,
+   "end": 23.348,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 23.368,
+   "end": 23.488,
+   "beat": 4
+  },
+  {
+   "w": "summary",
+   "start": 23.448,
+   "end": 23.908,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 23.928,
+   "end": 24.068,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 24.088,
+   "end": 24.228,
+   "beat": 4
+  },
+  {
+   "w": "transcript",
+   "start": 24.248,
+   "end": 24.788,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 24.808,
+   "end": 24.948,
+   "beat": 4
+  },
+  {
+   "w": "both",
+   "start": 24.968,
+   "end": 25.188,
+   "beat": 4
+  },
+  {
+   "w": "phones.",
+   "start": 25.208,
+   "end": 26.0,
+   "beat": 4
+  },
+  {
+   "w": "Anton",
+   "start": 26.02,
+   "end": 26.478,
+   "beat": 5
+  },
+  {
+   "w": "reads",
+   "start": 26.498,
+   "end": 26.718,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 26.738,
+   "end": 27.4,
+   "beat": 5
+  },
+  {
+   "w": "out.",
+   "start": 27.42,
+   "end": 27.54,
+   "beat": 5
+  },
+  {
+   "w": "Wasps,",
+   "start": 27.458,
+   "end": 28.16,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 28.18,
+   "end": 28.318,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.338,
+   "end": 28.458,
+   "beat": 5
+  },
+  {
+   "w": "garage",
+   "start": 28.418,
+   "end": 28.798,
+   "beat": 5
+  },
+  {
+   "w": "wall.",
+   "start": 28.818,
+   "end": 29.32,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 29.34,
+   "end": 29.46,
+   "beat": 6
+  },
+  {
+   "w": "mice,",
+   "start": 29.458,
+   "end": 30.07,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 30.09,
+   "end": 30.21,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 30.178,
+   "end": 30.318,
+   "beat": 6
+  },
+  {
+   "w": "attic.",
+   "start": 30.338,
+   "end": 31.06,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.08,
+   "end": 31.2,
+   "beat": 6
+  },
+  {
+   "w": "caller",
+   "start": 31.138,
+   "end": 31.518,
+   "beat": 6
+  },
+  {
+   "w": "had",
+   "start": 31.538,
+   "end": 31.678,
+   "beat": 6
+  },
+  {
+   "w": "both.",
+   "start": 31.698,
+   "end": 32.25,
+   "beat": 6
+  },
+  {
+   "w": "They",
+   "start": 32.27,
+   "end": 32.398,
+   "beat": 7
+  },
+  {
+   "w": "load",
+   "start": 32.418,
+   "end": 32.718,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 32.738,
+   "end": 32.878,
+   "beat": 7
+  },
+  {
+   "w": "ladder",
+   "start": 32.898,
+   "end": 33.278,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 33.298,
+   "end": 33.438,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 33.458,
+   "end": 33.598,
+   "beat": 7
+  },
+  {
+   "w": "traps.",
+   "start": 33.618,
+   "end": 34.62,
+   "beat": 7
+  },
+  {
+   "w": "The",
+   "start": 34.64,
+   "end": 34.76,
+   "beat": 8
+  },
+  {
+   "w": "lesson:",
+   "start": 34.717,
+   "end": 35.37,
+   "beat": 8
+  },
+  {
+   "w": "memory",
+   "start": 35.39,
+   "end": 35.897,
+   "beat": 8
+  },
+  {
+   "w": "argues.",
+   "start": 35.917,
+   "end": 36.77,
+   "beat": 8
+  },
+  {
+   "w": "A",
+   "start": 36.79,
+   "end": 36.91,
+   "beat": 8
+  },
+  {
+   "w": "transcript",
+   "start": 36.877,
+   "end": 37.577,
+   "beat": 8
+  },
+  {
+   "w": "just",
+   "start": 37.597,
+   "end": 37.737,
+   "beat": 8
+  },
+  {
+   "w": "answers.",
+   "start": 37.757,
+   "end": 38.56,
+   "beat": 8
+  },
+  {
+   "w": "Who",
+   "start": 38.58,
+   "end": 38.7,
+   "beat": 9
+  },
+  {
+   "w": "remembers",
+   "start": 38.717,
+   "end": 39.097,
+   "beat": 9
+  },
+  {
+   "w": "what",
+   "start": 39.117,
+   "end": 39.237,
+   "beat": 9
+  },
+  {
+   "w": "your",
+   "start": 39.197,
+   "end": 39.337,
+   "beat": 9
+  },
+  {
+   "w": "callers",
+   "start": 39.357,
+   "end": 39.817,
+   "beat": 9
+  },
+  {
+   "w": "said?",
+   "start": 39.837,
+   "end": 40.41,
+   "beat": 9
+  },
+  {
+   "w": "For",
+   "start": 40.43,
+   "end": 40.55,
+   "beat": 9
+  },
+  {
+   "w": "a",
+   "start": 40.477,
+   "end": 40.617,
+   "beat": 9
+  },
+  {
+   "w": "pest",
+   "start": 40.637,
+   "end": 40.937,
+   "beat": 9
+  },
+  {
+   "w": "control",
+   "start": 40.957,
+   "end": 41.337,
+   "beat": 9
+  },
+  {
+   "w": "company,",
+   "start": 41.357,
+   "end": 41.88,
+   "beat": 9
+  },
+  {
+   "w": "Busier",
+   "start": 41.9,
+   "end": 42.457,
+   "beat": 9
+  },
+  {
+   "w": "is",
+   "start": 42.477,
+   "end": 42.617,
+   "beat": 9
+  },
+  {
+   "w": "one",
+   "start": 42.637,
+   "end": 42.937,
+   "beat": 9
+  },
+  {
+   "w": "system:",
+   "start": 42.957,
+   "end": 43.6,
+   "beat": 9
+  },
+  {
+   "w": "an",
+   "start": 43.62,
+   "end": 43.794,
+   "beat": 9
+  },
+  {
+   "w": "AI",
+   "start": 43.814,
+   "end": 44.194,
+   "beat": 9
+  },
+  {
+   "w": "receptionist",
+   "start": 44.214,
+   "end": 44.834,
+   "beat": 9
+  },
+  {
+   "w": "that",
+   "start": 44.854,
+   "end": 44.994,
+   "beat": 9
+  },
+  {
+   "w": "answers",
+   "start": 45.014,
+   "end": 45.474,
+   "beat": 9
+  },
+  {
+   "w": "every",
+   "start": 45.494,
+   "end": 45.714,
+   "beat": 9
+  },
+  {
+   "w": "call,",
+   "start": 45.734,
+   "end": 46.17,
+   "beat": 9
+  },
+  {
+   "w": "books",
+   "start": 46.19,
+   "end": 46.594,
+   "beat": 9
+  },
+  {
+   "w": "the",
+   "start": 46.614,
+   "end": 46.754,
+   "beat": 9
+  },
+  {
+   "w": "work,",
+   "start": 46.774,
+   "end": 47.17,
+   "beat": 9
+  },
+  {
+   "w": "and",
+   "start": 47.19,
+   "end": 47.314,
+   "beat": 9
+  },
+  {
+   "w": "sends",
+   "start": 47.334,
+   "end": 47.554,
+   "beat": 9
+  },
+  {
+   "w": "a",
+   "start": 47.574,
+   "end": 47.714,
+   "beat": 9
+  },
+  {
+   "w": "summary",
+   "start": 47.734,
+   "end": 48.114,
+   "beat": 9
+  },
+  {
+   "w": "and",
+   "start": 48.134,
+   "end": 48.274,
+   "beat": 9
+  },
+  {
+   "w": "transcript",
+   "start": 48.294,
+   "end": 48.914,
+   "beat": 9
+  },
+  {
+   "w": "of",
+   "start": 48.934,
+   "end": 49.154,
+   "beat": 9
+  },
+  {
+   "w": "every",
+   "start": 49.174,
+   "end": 49.394,
+   "beat": 9
+  },
+  {
+   "w": "call,",
+   "start": 49.414,
+   "end": 49.86,
+   "beat": 9
+  },
+  {
+   "w": "right",
+   "start": 49.88,
+   "end": 50.194,
+   "beat": 9
+  },
+  {
+   "w": "after",
+   "start": 50.214,
+   "end": 50.434,
+   "beat": 9
+  },
+  {
+   "w": "it",
+   "start": 50.454,
+   "end": 50.594,
+   "beat": 9
+  },
+  {
+   "w": "ends.",
+   "start": 50.614,
+   "end": 51.17,
+   "beat": 9
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.19,
+   "end": 52.39,
+   "beat": 9
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a pest control shop counter in morning light, two brothers face to face, tag Example"
+   },
+   "end": 5.27
+  },
+  {
+   "i": 1,
+   "start": 5.27,
+   "word0": 17,
+   "v": {
+    "show": "a wasp picture over one brother, a mouse picture over the other"
+   },
+   "end": 12.25
+  },
+  {
+   "i": 2,
+   "start": 12.25,
+   "word0": 35,
+   "v": {
+    "show": "the van outside: a ladder and a bee suit on one side, a box of traps on the other"
+   },
+   "end": 16.88
+  },
+  {
+   "i": 3,
+   "start": 16.88,
+   "word0": 47,
+   "v": {
+    "show": "both brothers talking at once, arms up"
+   },
+   "end": 20.66
+  },
+  {
+   "i": 4,
+   "start": 20.66,
+   "word0": 61,
+   "v": {
+    "show": "two phones on the counter light up with the same message"
+   },
+   "end": 26.02
+  },
+  {
+   "i": 5,
+   "start": 26.02,
+   "word0": 78,
+   "v": {
+    "show": "the phone: the transcript, one line marked; Luis grins"
+   },
+   "end": 29.34
+  },
+  {
+   "i": 6,
+   "start": 29.34,
+   "word0": 87,
+   "v": {
+    "show": "the next line marked; both brothers go quiet"
+   },
+   "end": 32.27
+  },
+  {
+   "i": 7,
+   "start": 32.27,
+   "word0": 96,
+   "v": {
+    "show": "the van being loaded with everything"
+   },
+   "end": 34.64
+  },
+  {
+   "i": 8,
+   "start": 34.64,
+   "word0": 103,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 38.58
+  },
+  {
+   "i": 9,
+   "start": 38.58,
+   "word0": 111,
+   "v": {
+    "show": "feature visuals: the call answered, the work booked, the summary and transcript on the phone; then the Busier lockup"
+   },
+   "end": 52.974
+  }
+ ],
+ "hook": "Two brothers argued all morning about what one caller said. The transcript settled it in ten seconds.",
+ "series": "After hours",
+ "title": "Wasps or mice",
+ "end": {}
+}

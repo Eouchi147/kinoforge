@@ -1,0 +1,1232 @@
+{
+ "episode": "ah-bike-one-bar",
+ "accent": "#1f9d8b",
+ "handheld": 1.6,
+ "cast": {
+  "mei": {
+   "seed": 66,
+   "hair": "ponytail",
+   "skin": 0,
+   "hairCol": 0,
+   "top": "#f2b134",
+   "bottom": "#2b2f3c"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Saturday",
+   "icon": "sun"
+  },
+  {
+   "at": "b0:Mei",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "trail": true,
+      "lamps": [],
+      "board": 930,
+      "log": 180,
+      "seed": 57,
+      "shops": [],
+      "sunX": 300,
+      "sunY": 420,
+      "accent": "#1f9d8b",
+      "bike": {
+       "x": 700,
+       "y": 1500,
+       "sc": 0.92,
+       "upside": true,
+       "flat": true,
+       "color": "#e0483d",
+       "spin": true
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": 360,
+       "y": 1480,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "Mei",
+         "pose": "phone"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       120,
+       1.0
+      ],
+      "to": [
+       -20,
+       200,
+       1.16
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "Mei",
+        "to": [
+         -40,
+         300,
+         1.42
+        ],
+        "dur": 1.2,
+        "ease": "inOut"
+       }
+      ]
+     },
+     "stamps": [
+      {
+       "at": "flat",
+       "text": "a flat tire",
+       "x": 800,
+       "y": 1400,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 54
+      },
+      {
+       "at": "bar",
+       "text": "one bar",
+       "x": 720,
+       "y": 600,
+       "color": "#1f9d8b",
+       "icon": false,
+       "size": 62
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "trail": true,
+      "lamps": [],
+      "board": 930,
+      "log": 180,
+      "seed": 57,
+      "shops": [],
+      "sunX": 300,
+      "sunY": 420,
+      "accent": "#1f9d8b",
+      "bike": {
+       "x": 700,
+       "y": 1500,
+       "sc": 0.92,
+       "upside": true,
+       "flat": true,
+       "color": "#e0483d",
+       "spin": true
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": 360,
+       "y": 1480,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       290,
+       1.5
+      ],
+      "to": [
+       -14,
+       286,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "mei",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "search",
+      "query": "bike shop near me",
+      "results": [
+       {
+        "title": "bike shop",
+        "color": "#8a93a6",
+        "icon": "pin",
+        "label": "Open"
+       },
+       {
+        "title": "bike shop",
+        "color": "#1f9d8b",
+        "icon": "pin",
+        "label": "Open"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "searches",
+       "do": "type"
+      },
+      {
+       "at": "Two",
+       "do": "results"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "trail": true,
+      "lamps": [],
+      "board": 930,
+      "log": 180,
+      "seed": 57,
+      "shops": [],
+      "sunX": 300,
+      "sunY": 420,
+      "accent": "#1f9d8b",
+      "bike": {
+       "x": 700,
+       "y": 1500,
+       "sc": 0.92,
+       "upside": true,
+       "flat": true,
+       "color": "#e0483d",
+       "spin": true
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": 360,
+       "y": 1480,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -14,
+       286,
+       1.56
+      ],
+      "to": [
+       -8,
+       282,
+       1.62
+      ]
+     },
+     "insert": {
+      "hand": "mei",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "fresh": true,
+      "screen": "website",
+      "loading": true,
+      "accent": "#8a93a6"
+     },
+     "stamps": [
+      {
+       "at": "spins",
+       "text": "It spins",
+       "x": 290,
+       "y": 440,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 54
+      },
+      {
+       "at": "spins#2",
+       "text": "And spins",
+       "x": 300,
+       "y": 550,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "morning",
+      "trail": true,
+      "lamps": [],
+      "board": 930,
+      "log": 180,
+      "seed": 57,
+      "shops": [],
+      "sunX": 300,
+      "sunY": 420,
+      "accent": "#1f9d8b",
+      "bike": {
+       "x": 700,
+       "y": 1500,
+       "sc": 0.92,
+       "upside": true,
+       "flat": true,
+       "color": "#e0483d",
+       "spin": true
+      },
+      "sitter": {
+       "x": 180,
+       "pants": "#2b2f3c"
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": 180,
+       "y": 1650,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -260,
+       250,
+       1.45
+      ],
+      "to": [
+       -250,
+       246,
+       1.55
+      ],
+      "ease": "sine"
+     },
+     "insert": {
+      "screen": "website",
+      "loading": true,
+      "accent": "#8a93a6",
+      "hand": false,
+      "x": 790,
+      "y": 760,
+      "scale": 0.5,
+      "tilt": 0.06,
+      "scrim": false,
+      "fresh": true
+     },
+     "stamp": {
+      "at": "Twice",
+      "text": "Twice",
+      "x": 330,
+      "y": 520,
+      "color": "#1f9d8b",
+      "icon": false,
+      "size": 72
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     },
+     "set": {
+      "tod": "morning",
+      "trail": true,
+      "lamps": [],
+      "board": 930,
+      "log": 180,
+      "seed": 57,
+      "shops": [],
+      "sunX": 300,
+      "sunY": 420,
+      "accent": "#1f9d8b",
+      "bike": {
+       "x": 700,
+       "y": 1500,
+       "sc": 0.92,
+       "upside": true,
+       "flat": true,
+       "color": "#e0483d",
+       "spin": true
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": 360,
+       "y": 1480,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "book",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       290,
+       1.5
+      ],
+      "to": [
+       -14,
+       286,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "mei",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "fresh": true,
+      "screen": "website",
+      "title": "Bike shop",
+      "trade": "bike",
+      "chips": [
+       "Hours",
+       "Address"
+      ],
+      "cta": "Book a repair",
+      "ctaW": 310,
+      "accent": "#1f9d8b",
+      "heroBg": "#d5efe9"
+     },
+     "events": [
+      {
+       "at": "book",
+       "do": "cta"
+      }
+     ],
+     "stamp": {
+      "at": "once",
+      "text": "at once",
+      "x": 290,
+      "y": 470,
+      "color": "#1f9d8b",
+      "icon": false,
+      "size": 62
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "trail": true,
+      "lamps": [],
+      "board": 930,
+      "log": 180,
+      "seed": 57,
+      "shops": [],
+      "sunX": 300,
+      "sunY": 420,
+      "accent": "#1f9d8b",
+      "bike": {
+       "x": 700,
+       "y": 1500,
+       "sc": 0.92,
+       "upside": true,
+       "flat": true,
+       "color": "#e0483d",
+       "spin": true
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": 360,
+       "y": 1480,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -14,
+       286,
+       1.56
+      ],
+      "to": [
+       -10,
+       284,
+       1.6
+      ]
+     },
+     "insert": {
+      "hand": "mei",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "fresh": true,
+      "screen": "booking",
+      "title": "Bike shop",
+      "icon": "cal",
+      "accent": "#1f9d8b",
+      "pickIndex": 1,
+      "taken": [
+       0,
+       4
+      ]
+     },
+     "events": [
+      {
+       "at": "books",
+       "do": "pick"
+      },
+      {
+       "at": "eleven",
+       "do": "tap"
+      },
+      {
+       "at": "o'clock",
+       "do": "booked"
+      }
+     ],
+     "stamp": {
+      "at": "o'clock^end",
+      "text": "Booked",
+      "x": 290,
+      "y": 470,
+      "color": "#23a26b",
+      "size": 60
+     }
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "trail": true,
+      "lamps": [],
+      "board": 930,
+      "log": 180,
+      "seed": 57,
+      "shops": [],
+      "sunX": 300,
+      "sunY": 420,
+      "accent": "#1f9d8b",
+      "bike": {
+       "x": 520,
+       "y": 1500,
+       "flat": true,
+       "color": "#e0483d",
+       "toX": 1500,
+       "dur": 3.2
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": 360,
+       "y": 1480,
+       "pose": "walk",
+       "move": {
+        "at": "starts",
+        "to": [
+         1340,
+         1480
+        ],
+        "dur": 3.2
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       240,
+       1.2
+      ],
+      "to": [
+       40,
+       230,
+       1.26
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "starts",
+       "do": "bike:go"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.5,
+      "dir": 1,
+      "wiper": "leaf",
+      "wiperColor": "#2f6a4a"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 61,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "k",
+        "x": 260,
+        "w": 560,
+        "sign": "Bike shop",
+        "trade": "bike",
+        "awning": "#8a93a6",
+        "awning2": "#f4efe6",
+        "facade": "#5f5a66",
+        "doorSign": "Open",
+        "lit": 0.9,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       120,
+       1.14
+      ],
+      "to": [
+       0,
+       60,
+       1.5
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "never",
+      "text": "never knew",
+      "x": 540,
+      "y": 1250,
+      "color": "#6b6f80",
+      "icon": false,
+      "size": 60
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "morning",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 59,
+      "tint": "#1f9d8b"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "phone",
+       "bar"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 67,
+      "shops": [
+       {
+        "id": "s2",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "k",
+        "x": 260,
+        "w": 560,
+        "sign": "Bike shop",
+        "trade": "bike",
+        "awning": "#1f9d8b",
+        "awning2": "#f4efe6",
+        "facade": "#5a6a6a",
+        "doorSign": "Open",
+        "lit": 0.9,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s0",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ],
+      "bike": {
+       "x": -420,
+       "y": 1420,
+       "flat": true,
+       "color": "#e0483d",
+       "toX": 330,
+       "dur": 2.6,
+       "z": 1.02
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": -580,
+       "y": 1400,
+       "pose": "walk",
+       "move": {
+        "at": "beat",
+        "to": [
+         170,
+         1400
+        ],
+        "dur": 2.6
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -140,
+       150,
+       1.2
+      ],
+      "to": [
+       -60,
+       130,
+       1.16
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "bike:go"
+      }
+     ]
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 67,
+      "shops": [
+       {
+        "id": "s2",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "k",
+        "x": 260,
+        "w": 560,
+        "sign": "Bike shop",
+        "trade": "bike",
+        "awning": "#1f9d8b",
+        "awning2": "#f4efe6",
+        "facade": "#5a6a6a",
+        "doorSign": "Open",
+        "lit": 0.9,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s0",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ],
+      "bike": {
+       "x": 330,
+       "y": 1420,
+       "flat": true,
+       "color": "#e0483d",
+       "z": 1.02
+      }
+     },
+     "people": [
+      {
+       "who": "mei",
+       "x": 170,
+       "y": 1400,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       130,
+       1.16
+      ],
+      "to": [
+       -80,
+       130,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "a#3",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 67,
+      "shops": [
+       {
+        "id": "s2",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "k",
+        "x": 260,
+        "w": 560,
+        "sign": "Bike shop",
+        "trade": "bike",
+        "awning": "#1f9d8b",
+        "awning2": "#f4efe6",
+        "facade": "#5a6a6a",
+        "doorSign": "Open",
+        "lit": 0.9,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s0",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Bike shop",
+      "trade": "bike",
+      "chips": [
+       "Hours",
+       "Address"
+      ],
+      "cta": "Book a repair",
+      "ctaW": 310,
+      "accent": "#1f9d8b",
+      "heroBg": "#d5efe9",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a website that is fast on phones",
+      "size": 52
+     },
+     "events": [],
+     "lead": 6
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 67,
+      "shops": [
+       {
+        "id": "s2",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "k",
+        "x": 260,
+        "w": 560,
+        "sign": "Bike shop",
+        "trade": "bike",
+        "awning": "#1f9d8b",
+        "awning2": "#f4efe6",
+        "facade": "#5a6a6a",
+        "doorSign": "Open",
+        "lit": 0.9,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s0",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "accessibility",
+      "icon": "doc",
+      "accent": "#1f9d8b",
+      "rows": [
+       {
+        "label": "checked",
+        "ev": "r0"
+       },
+       {
+        "label": "checked",
+        "ev": "r1"
+       },
+       {
+        "label": "checked",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "checked for accessibility",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "checked",
+       "do": "r0"
+      },
+      {
+       "at": "for#2",
+       "do": "r1"
+      },
+      {
+       "at": "accessibility",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "seed": 67,
+      "shops": [
+       {
+        "id": "s2",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.6
+       },
+       {
+        "id": "k",
+        "x": 260,
+        "w": 560,
+        "sign": "Bike shop",
+        "trade": "bike",
+        "awning": "#1f9d8b",
+        "awning2": "#f4efe6",
+        "facade": "#5a6a6a",
+        "doorSign": "Open",
+        "lit": 0.9,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "s0",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#e9b44c",
+        "facade": "#6a6058",
+        "doorSign": "Open",
+        "lit": 0.6
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Bike shop",
+      "icon": "cal",
+      "accent": "#1f9d8b",
+      "pickIndex": 1,
+      "taken": [
+       0,
+       4
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "online booking with your real open times",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "real",
+       "do": "pick"
+      },
+      {
+       "at": "open",
+       "do": "tap"
+      },
+      {
+       "at": "times",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 53,
+      "tint": "#1f9d8b",
+      "sunX": 760,
+      "sunY": 520
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -50,12 +50,20 @@ export function featureLabel(s, T, o = {}) {
   const a = E.out(clamp(T / 0.25)), out = o.out != null && o.out >= 0 ? 1 - E.in(clamp(o.out / 0.2)) : 1;
   if (a * out <= 0) return;
   let size = o.size || 54; const cx = o.x || 480, y = o.y || 330;
-  let w = tw(s, size, 600, FONT.display) + 70;
-  if (w > 700) { size = Math.floor(size * 630 / (w - 70)); w = tw(s, size, 600, FONT.display) + 70; }   // a long label shrinks to stay inside the safe width
+  let w = tw(s, size, 600, FONT.display) + 70, lines = [s];
+  if (w > 700) {
+    // a long label breaks into two lines near its middle, then shrinks only as far as the safe width asks
+    const ws = s.split(' '); let best = 0, bd = 1e9;
+    for (let i = 1; i < ws.length; i++) { const d = Math.abs(ws.slice(0, i).join(' ').length - s.length / 2); if (d < bd) { bd = d; best = i; } }
+    if (best) lines = [ws.slice(0, best).join(' '), ws.slice(best).join(' ')];
+    const mw = Math.max(...lines.map((l) => tw(l, size, 600, FONT.display)));
+    if (mw > 630) size = Math.floor(size * 630 / mw);
+    w = Math.max(...lines.map((l) => tw(l, size, 600, FONT.display))) + 70;
+  }
+  const lh = size * 1.14, h = size * 1.6 + (lines.length - 1) * lh;
   c.save(); c.globalAlpha = a * out; c.translate(cx, y + (1 - a) * 24);
-  fillRR(-w / 2, -size * 0.9, w, size * 1.6, size * 0.8, o.bg || '#fffaf0');
-  if (o.dot) circle(-w / 2 - 10, 0, 0, o.dot);
-  text(s, 0, size * 0.18, { size, weight: 600, fam: FONT.display, color: o.color || '#141a33', align: 'center' });
+  fillRR(-w / 2, -size * 0.9, w, h, Math.min(size * 0.8, h / 2), o.bg || '#fffaf0');
+  lines.forEach((l, i) => text(l, 0, size * 0.18 + i * lh, { size, weight: 600, fam: FONT.display, color: o.color || '#141a33', align: 'center' }));
   c.restore();
 }
 

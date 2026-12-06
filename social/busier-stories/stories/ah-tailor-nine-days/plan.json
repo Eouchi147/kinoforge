@@ -1069,7 +1069,7 @@
      },
      "label": {
       "text": "your own website, where you change your hours",
-      "size": 38
+      "size": 52
      },
      "events": [
       {
@@ -1169,7 +1169,7 @@
      },
      "label": {
       "text": "services, prices and photos, any time",
-      "size": 40
+      "size": 52
      },
      "events": [
       {
@@ -1273,7 +1273,7 @@
      },
      "label": {
       "text": "your domain and content stay yours",
-      "size": 44
+      "size": 52
      },
      "events": [
       {

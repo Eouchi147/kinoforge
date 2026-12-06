@@ -1,0 +1,1477 @@
+{
+ "episode": "ah-locksmith-fridge",
+ "accent": "#d99a2b",
+ "handheld": 1.5,
+ "cast": {
+  "priya": {
+   "seed": 41,
+   "hair": "long",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#b5542f",
+   "bottom": "#2b2f3c"
+  },
+  "felix": {
+   "seed": 12,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 1,
+   "top": "#2f5f8a",
+   "bottom": "#3a3f4a"
+  }
+ },
+ "clock": [],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 666,
+       "y": 1345,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "locked",
+         "pose": "startled"
+        },
+        {
+         "at": "keys",
+         "pose": "back"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       40,
+       1.05
+      ],
+      "to": [
+       20,
+       80,
+       1.4
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "her",
+        "to": [
+         -112,
+         60,
+         2.3
+        ],
+        "dur": 1.1,
+        "ease": "inOut"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "keys",
+       "do": "p:keys"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 640,
+       "y": 1345,
+       "pose": "back"
+      }
+     ],
+     "cam": {
+      "from": [
+       -112,
+       60,
+       2.3
+      ],
+      "to": [
+       -104,
+       40,
+       2.4
+      ],
+      "moves": [
+       {
+        "at": "On#2",
+        "to": [
+         70,
+         90,
+         1.7
+        ],
+        "dur": 1.0,
+        "ease": "inOut"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "number",
+       "do": "p:magnet"
+      }
+     ],
+     "stamp": {
+      "at": "wrong",
+      "text": "the wrong side",
+      "x": 330,
+      "y": 560,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 54
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 666,
+       "y": 1345,
+       "pose": "typing",
+       "poses": [
+        {
+         "at": "She",
+         "pose": "call"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       70,
+       90,
+       1.7
+      ],
+      "to": [
+       80,
+       84,
+       1.8
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "twenty",
+      "text": "twenty years",
+      "x": 330,
+      "y": 600,
+      "color": "#d99a2b",
+      "icon": false,
+      "size": 60
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.5,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#141a2c"
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -300,
+       1000
+      ],
+      "moonX": 300,
+      "seed": 37,
+      "van": {
+       "word": "Locksmith",
+       "x": 0,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0,
+        "door": "#7262d4",
+        "facade": "#7a6f66"
+       },
+       {
+        "id": "j",
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.5,
+        "door": "#2f9270",
+        "facade": "#9a6f5c"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#6f7684"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "felix",
+       "x": 560,
+       "y": 1345,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       130,
+       1.15
+      ],
+      "to": [
+       10,
+       110,
+       1.6
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -300,
+       1000
+      ],
+      "moonX": 300,
+      "seed": 37,
+      "van": {
+       "word": "Locksmith",
+       "x": 0,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0,
+        "door": "#7262d4",
+        "facade": "#7a6f66"
+       },
+       {
+        "id": "j",
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.5,
+        "door": "#2f9270",
+        "facade": "#9a6f5c"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#6f7684"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "felix",
+       "x": 560,
+       "y": 1345,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       110,
+       1.6
+      ],
+      "to": [
+       158,
+       104,
+       1.66
+      ]
+     },
+     "insert": {
+      "screen": "call",
+      "name": "a call",
+      "icon": "phone",
+      "color": "#d99a2b",
+      "hand": false,
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "went",
+       "do": "voicemail"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -300,
+       1000
+      ],
+      "moonX": 300,
+      "seed": 37,
+      "van": {
+       "word": "Locksmith",
+       "x": 0,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0,
+        "door": "#7262d4",
+        "facade": "#7a6f66"
+       },
+       {
+        "id": "j",
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.5,
+        "door": "#2f9270",
+        "facade": "#9a6f5c"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#6f7684"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "felix",
+       "x": 420,
+       "y": 1345,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       -330,
+       250,
+       1.3
+      ],
+      "to": [
+       -320,
+       246,
+       1.36
+      ]
+     },
+     "stamps": [
+      {
+       "at": "new",
+       "text": "a new number",
+       "x": 300,
+       "y": 500,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 54
+      },
+      {
+       "at": "magnets",
+       "text": "new magnets",
+       "x": 300,
+       "y": 620,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 54
+      },
+      {
+       "at": "van",
+       "text": "a new van",
+       "x": 300,
+       "y": 740,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 54
+      }
+     ]
+    },
+    {
+     "at": "It",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -300,
+       1000
+      ],
+      "moonX": 300,
+      "seed": 37,
+      "van": {
+       "word": "Locksmith",
+       "x": 0,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0,
+        "door": "#7262d4",
+        "facade": "#7a6f66"
+       },
+       {
+        "id": "j",
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.5,
+        "door": "#2f9270",
+        "facade": "#9a6f5c"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#6f7684"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "felix",
+       "x": 420,
+       "y": 1345,
+       "pose": "cheer"
+      }
+     ],
+     "cam": {
+      "from": [
+       -320,
+       246,
+       1.36
+      ],
+      "to": [
+       -314,
+       242,
+       1.42
+      ]
+     },
+     "stamp": {
+      "at": "It",
+      "text": "It did not",
+      "x": 320,
+      "y": 620,
+      "color": "#d99a2b",
+      "icon": false,
+      "size": 68
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dur": 0.5,
+      "dir": -1,
+      "wiper": "post",
+      "wiperColor": "#141a2c"
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 666,
+       "y": 1345,
+       "pose": "call",
+       "poses": [
+        {
+         "at": "booked",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       286,
+       70,
+       1.5
+      ],
+      "to": [
+       292,
+       66,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "priya",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "ai",
+      "name": "his old number",
+      "nameSize": 36,
+      "accent": "#d99a2b",
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "answered"
+       },
+       {
+        "ev": "l2",
+        "who": "ai",
+        "text": "booked"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "answered",
+       "do": "answer"
+      },
+      {
+       "at": "ring",
+       "do": "l1"
+      },
+      {
+       "at": "booked",
+       "do": "l2"
+      }
+     ],
+     "stamp": {
+      "at": "booked^end",
+      "text": "Booked",
+      "x": 300,
+      "y": 560,
+      "color": "#23a26b",
+      "size": 60
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 93,
+      "tint": "#d99a2b"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "heart",
+       "keeping"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Locksmith",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b",
+       "arrive": true,
+       "fromX": -1000
+      }
+     },
+     "people": [
+      {
+       "who": "priya",
+       "x": 666,
+       "y": 1345,
+       "pose": "cheer"
+      }
+     ],
+     "cam": {
+      "from": [
+       -100,
+       150,
+       1.2
+      ],
+      "to": [
+       -60,
+       130,
+       1.16
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "van:arrive"
+      }
+     ]
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Locksmith",
+       "x": 250,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      }
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "dawn",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       130,
+       1.16
+      ],
+      "to": [
+       -80,
+       130,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "an",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Locksmith",
+       "x": 40,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Locksmith",
+      "nameSize": 44,
+      "accent": "#d99a2b",
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "answers"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "an AI receptionist that answers every call",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "answers",
+       "do": "answer"
+      },
+      {
+       "at": "every",
+       "do": "l1"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "day",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Locksmith",
+       "x": 40,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Locksmith",
+      "nameSize": 44,
+      "accent": "#d99a2b",
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "answers"
+       }
+      ],
+      "answered": true,
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "day and night",
+      "size": 56
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "l1"
+      }
+     ]
+    },
+    {
+     "at": "on#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Locksmith",
+       "x": 40,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "your number",
+      "icon": "phone",
+      "accent": "#d99a2b",
+      "rows": [
+       {
+        "label": "existing number",
+        "ev": "r0"
+       },
+       {
+        "label": "forwarded",
+        "ev": "r1"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "on your existing number, forwarded",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "existing",
+       "do": "r0"
+      },
+      {
+       "at": "forwarded",
+       "do": "r1"
+      }
+     ]
+    },
+    {
+     "at": "or",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Locksmith",
+       "x": 40,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "your number",
+      "icon": "phone",
+      "accent": "#d99a2b",
+      "rows": [
+       {
+        "label": "new local number",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "or a new local number",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "local",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -380,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -270,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "p",
+        "kind": "house",
+        "x": 250,
+        "w": 560,
+        "lit": 1,
+        "door": "#3d5a98",
+        "facade": "#8a7f76",
+        "kitchen": true,
+        "magnet": "#e0483d"
+       },
+       {
+        "kind": "house",
+        "x": 870,
+        "w": 460,
+        "lit": 0,
+        "door": "#b5542f",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Locksmith",
+       "x": 40,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#d99a2b"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Locksmith",
+      "icon": "cal",
+      "accent": "#d99a2b",
+      "pickIndex": 1,
+      "taken": [
+       0,
+       3
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "and books the work",
+      "size": 56
+     },
+     "events": [
+      {
+       "at": "and#2",
+       "do": "pick"
+      },
+      {
+       "at": "books",
+       "do": "tap"
+      },
+      {
+       "at": "work",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 95,
+      "tint": "#d99a2b",
+      "sunX": 760,
+      "sunY": 640
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -576,6 +576,16 @@ function website(S, o, k) {
     bars(SW / 2 - 60, SH * 0.5, [120], 10, 0, '#d8d2c6');
     return;
   }
+  if (o.loading) {
+    // a heavy page that never finishes: a grey video block, a ring that keeps turning, a loading bar stuck near the start
+    c.fillStyle = '#f1eee8'; c.fillRect(0, 150, SW, SH - 150);
+    fillRR(24, 134, SW - 48, 6, 3, '#e1dbd0'); fillRR(24, 134, (SW - 48) * (0.16 + 0.05 * Math.abs(Math.sin(t * 0.7))), 6, 3, acc);
+    fillRR(24, 162, SW - 48, 420, 26, '#d9d4ca');
+    c.save(); c.translate(SW / 2, 372); c.strokeStyle = rgba('#ffffff', 0.55); c.lineWidth = 14; c.beginPath(); c.arc(0, 0, 58, 0, TAU); c.stroke();
+    c.rotate(t * 4.2); c.strokeStyle = '#6b6f80'; c.lineCap = 'round'; c.beginPath(); c.arc(0, 0, 58, 0, 1.5); c.stroke(); c.restore();
+    bars(34, 630, [SW - 160, SW - 240], 20, 22, '#e4dfd5'); bars(34, 760, [SW - 68, SW - 120, SW - 90], 12, 18, '#e9e4da');
+    return;
+  }
   if (o.draft) {
     // a site builder, nearly empty: events template (a hero block drops in), write (one line is typed)
     const tpT = S.since('template'), wrT = S.since('write');
@@ -608,13 +618,23 @@ function website(S, o, k) {
     fillRR(SW * 0.5 - 150, 344, 300, 12, 6, '#e6dfd2'); fillRR(SW * 0.5 - 150, 396, 300, 12, 6, '#e6dfd2');
     c.strokeStyle = rgba(acc, 0.55); c.lineWidth = 7; c.lineCap = 'round';
     for (let i = 0; i < 3; i++) { const x = SW * 0.5 - 90 + i * 90; c.beginPath(); c.moveTo(x, 310); c.quadraticCurveTo(x - 16, 296, x, 282); c.stroke(); }
+  } else if (o.trade === 'bike') {
+    // a bicycle
+    c.save(); c.translate(SW / 2, 418); c.strokeStyle = '#2b2f3c'; c.lineWidth = 12;
+    for (const wx of [-120, 120]) { c.beginPath(); c.arc(wx, -76, 70, 0, TAU); c.stroke(); circle(wx, -76, 8, '#2b2f3c'); }
+    c.strokeStyle = acc; c.lineWidth = 13; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(-120, -76); c.lineTo(-42, -166); c.lineTo(76, -166); c.lineTo(-8, -76); c.closePath(); c.stroke();
+    c.beginPath(); c.moveTo(-42, -166); c.lineTo(-8, -76); c.moveTo(76, -166); c.lineTo(120, -76); c.moveTo(76, -166); c.lineTo(66, -198); c.stroke();
+    fillRR(-82, -200, 64, 14, 7, '#2b2f3c'); line(-42, -166, -50, -190, '#2b2f3c', 8); line(48, -200, 92, -200, '#2b2f3c', 9); c.restore();
   } else if (o.trade === 'sandwich') {
     for (let i = 0; i < 3; i++) { const x = 90 + i * 130; c.fillStyle = '#e6b866'; ellipse(x, 300, 56, 26); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(x, 312, 58, 8); c.fill(); c.fillStyle = '#d9624a'; ellipse(x, 322, 54, 7); c.fill(); c.fillStyle = '#d9a54f'; ellipse(x, 336, 56, 14); c.fill(); }
   }
   c.restore();
   text(o.title || '', 34, 520, { size: 48, weight: 700, color: UI.ink, fam: FONT.display });
-  bars(34, 548, [300, 240], 14, 16, '#e1dbd0');
-  if (o.cta) button(34, 620, 220, 80, o.cta, acc, '#ffffff');
+  if (!o.chips) bars(34, 548, [300, 240], 14, 16, '#e1dbd0');
+  // `chips: [words]`: plain facts under the title (hours, address); `ctaW` widens the button; event `cta` presses it
+  if (o.chips) { let cx = 34; for (const w of o.chips) { const ww = tw(w, 30, 700) + 44; fillRR(cx, 548, ww, 54, 27, '#efebe3'); text(w, cx + ww / 2, 585, { size: 30, weight: 700, color: UI.ink, align: 'center' }); cx += ww + 14; } }
+  const ctaT = S.since('cta');
+  if (o.cta) { button(34, 620, o.ctaW || 220, 80, o.cta, acc, '#ffffff', ctaT >= 0 ? clamp(ctaT / 0.25) : 0); ripple(34 + (o.ctaW || 220) / 2, 660, ctaT); }
   bars(34, 740, [SW - 68, SW - 120, SW - 90], 12, 18, '#ebe6dc');
   // chat launcher pops up
   if (chT >= 0) {
@@ -854,7 +874,29 @@ function locked(S, o, k) {
   ripple(SW / 2, 670, tT);
 }
 
-export const SCREENS = { search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile, hours, invoice, customers, review, report, scan, list, locked };
+// transcript: the written record of one call. o.title, o.lines: [{ev, text, who: "ai"|"caller", mark}]; each line
+// appears on its event; `mark: true` runs a highlighter under it
+function transcript(S, o, k) {
+  const acc = o.accent || '#2f6bd8';
+  page(o, 'doc', acc);
+  fillRR(24, 226, SW - 48, 96, 22, '#ffffff'); icon('phone', 74, 274, 34, acc);
+  for (let i = 0; i < 22; i++) { const hh = 10 + Math.abs(Math.sin(i * 1.7) * Math.sin(i * 0.6 + 1)) * 50; fillRR(116 + i * 17, 274 - hh / 2, 8, hh, 4, i < 22 * clamp(S.t / 2 % 1.4) ? acc : '#d8d3c8'); }
+  let y = 356;
+  (o.lines || []).forEach((r) => {
+    const T = r.ev ? S.since(r.ev) : 9; if (T < 0) return;
+    const a = clamp(T / 0.25), me = r.who !== 'ai', big = r.size || 56, h = r.text ? (r.text2 ? 150 : 100) : 80;
+    c.save(); c.globalAlpha = a; c.translate(0, (1 - a) * 16);
+    if (r.text) {
+      // a line of the caller's own words: the key word large with a highlighter run under it, the rest below
+      fillRR(24, y, SW - 48, h, 22, '#ffffff'); fillRR(24, y + 18, 8, h - 36, 4, me ? '#cfc9bd' : acc);
+      if (r.mark) { const mk = clamp((T - 0.25) / 0.45); fillRR(50, y + 28, (tw(r.text, big, 700) + 20) * mk, big * 0.86, 10, rgba(o.markColor || '#ffd84a', 0.8)); }
+      text(r.text, 60, y + 24 + big * 0.74, { size: big, weight: 700, color: UI.ink });
+      if (r.text2) text(r.text2, 60, y + 124, { size: 34, weight: 600, color: UI.sub });
+    } else { circle(58, y + h / 2, 22, me ? '#e6e2d9' : acc); if (!me) icon('chat', 58, y + h / 2, 24, '#ffffff'); bars(104, y + h / 2 - 16, [r.w || 300, (r.w || 300) * 0.6], 12, 20, '#dcd8ce'); }
+    c.restore(); y += h + 14;
+  });
+}
+export const SCREENS = { transcript, search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile, hours, invoice, customers, review, report, scan, list, locked };
 
 // ------------------------------------------------------------------ the phone body and the hand holding it
 export function phoneBody(draw, o) {
