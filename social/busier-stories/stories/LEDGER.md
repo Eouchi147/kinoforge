@@ -60,6 +60,6 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-tutor-four-places` | Four places | tutor | D | built | one record per customer, wherever they came from, new customers first, one tap to call or email, and a weekly summary of who is still waiting for you |
 | `ah-carpet-stain` | The stain by the stairs | carpet cleaner | A | built | every customer who books asked for a review after their appointment, the same words for everyone, with a private way to tell you when something went wrong |
 | `ah-appliance-ten-calls` | Ten test calls | appliance repair | F | built | an AI receptionist that says it is an AI, answers from information you approved, and gets ten test calls before go-live |
-| `ah-pool-quiet-month` | The quiet month | pool service | D | voiced | an AI receptionist that answers every call and books the work, and a one page report on the first of every month |
-| `ah-caterer-address` | Whose name is it | caterer | A | voiced | a website built for you, where you own your domain, your content and your customer list from day one |
-| `ah-heating-two-ten` | Two ten in January | heating | F | voiced | a chat on your website that answers day and night from your own information, takes bookings, and gives urgent problems your phone number at once |
+| `ah-pool-quiet-month` | The quiet month | pool service | D | built | an AI receptionist that answers every call and books the work, and a one page report on the first of every month |
+| `ah-caterer-address` | Whose name is it | caterer | A | built | a website built for you, where you own your domain, your content and your customer list from day one |
+| `ah-heating-two-ten` | Two ten in January | heating | F | built | a chat on your website that answers day and night from your own information, takes bookings, and gives urgent problems your phone number at once |

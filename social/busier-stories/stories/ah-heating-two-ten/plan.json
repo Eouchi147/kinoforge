@@ -1,0 +1,1432 @@
+{
+ "episode": "ah-heating-two-ten",
+ "accent": "#e0483d",
+ "handheld": 1.4,
+ "cast": {
+  "ines": {
+   "seed": 37,
+   "hair": "long",
+   "skin": 2,
+   "hairCol": 0,
+   "top": "#7262d4",
+   "bottom": "#3a3f4a"
+  },
+  "omar": {
+   "seed": 88,
+   "hair": "short",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#e0483d",
+   "bottom": "#2b2f3c"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "2:10",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:beat",
+   "hide": true
+  },
+  {
+   "at": "b6:beat",
+   "text": "3:30",
+   "icon": "moon"
+  },
+  {
+   "at": "b7:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -380,
+       1100
+      ],
+      "moonX": 860,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 0.7,
+        "door": "#e0483d",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#767a86"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       80,
+       1.08
+      ],
+      "to": [
+       -20,
+       50,
+       1.24
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "The#2",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#232c48",
+       "#b98a76",
+       "#eadfcd"
+      ],
+      "sofa": "#56648c",
+      "cushion": "#e9c46a",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "on",
+      "thermo": true
+     },
+     "people": [
+      {
+       "who": "ines",
+       "x": 380,
+       "y": 1340,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       240,
+       -320,
+       1.7
+      ],
+      "to": [
+       244,
+       -316,
+       1.74
+      ],
+      "moves": [
+       {
+        "at": "house",
+        "to": [
+         -40,
+         -40,
+         1.25
+        ],
+        "dur": 1.2,
+        "ease": "inOut"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#232c48",
+       "#b98a76",
+       "#eadfcd"
+      ],
+      "sofa": "#56648c",
+      "cushion": "#e9c46a",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "on",
+      "thermo": true
+     },
+     "people": [
+      {
+       "who": "ines",
+       "x": 380,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -40,
+       1.25
+      ],
+      "to": [
+       -60,
+       0,
+       1.4
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "So",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#232c48",
+       "#b98a76",
+       "#eadfcd"
+      ],
+      "sofa": "#56648c",
+      "cushion": "#e9c46a",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "on",
+      "thermo": true
+     },
+     "people": [
+      {
+       "who": "ines",
+       "x": 380,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       0,
+       1.4
+      ],
+      "to": [
+       -52,
+       -6,
+       1.46
+      ]
+     },
+     "insert": {
+      "hand": "ines",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "website",
+      "title": "Heating company",
+      "trade": "heating",
+      "cta": "Book",
+      "accent": "#e0483d",
+      "heroBg": "#f6d6d0",
+      "chatLabel": "Chat"
+     },
+     "events": [
+      {
+       "at": "website",
+       "do": "chat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#232c48",
+       "#b98a76",
+       "#eadfcd"
+      ],
+      "sofa": "#56648c",
+      "cushion": "#e9c46a",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "on",
+      "thermo": true
+     },
+     "people": [
+      {
+       "who": "ines",
+       "x": 380,
+       "y": 1340,
+       "pose": "typing"
+      }
+     ],
+     "cam": {
+      "from": [
+       -52,
+       -6,
+       1.46
+      ],
+      "to": [
+       -46,
+       -10,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "ines",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "Heating company",
+      "icon": "chat",
+      "accent": "#e0483d",
+      "draft": {
+       "ev": "d",
+       "send": "s",
+       "text": "no heat, baby in the house"
+      },
+      "msgs": [
+       {
+        "ev": "s",
+        "who": "me",
+        "text": "no heat, baby in the house"
+       },
+       {
+        "ev": "n",
+        "kind": "number",
+        "text": "the owner's phone number",
+        "tapEv": "tap"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "types",
+       "do": "d"
+      },
+      {
+       "at": "house^end",
+       "do": "s"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#232c48",
+       "#b98a76",
+       "#eadfcd"
+      ],
+      "sofa": "#56648c",
+      "cushion": "#e9c46a",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "on",
+      "thermo": true
+     },
+     "people": [
+      {
+       "who": "ines",
+       "x": 380,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -46,
+       -10,
+       1.5
+      ],
+      "to": [
+       -40,
+       -14,
+       1.54
+      ]
+     },
+     "insert": {
+      "hand": "ines",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "Heating company",
+      "icon": "chat",
+      "accent": "#e0483d",
+      "draft": {
+       "ev": "d",
+       "send": "s",
+       "text": "no heat, baby in the house"
+      },
+      "msgs": [
+       {
+        "ev": "s",
+        "who": "me",
+        "text": "no heat, baby in the house"
+       },
+       {
+        "ev": "n",
+        "kind": "number",
+        "text": "the owner's phone number",
+        "tapEv": "tap"
+       }
+      ]
+     },
+     "stamps": [
+      {
+       "at": "form",
+       "text": "not a form",
+       "x": 280,
+       "y": 500,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 48
+      },
+      {
+       "at": "Thursday",
+       "text": "not Thursday",
+       "x": 300,
+       "y": 640,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#232c48",
+       "#b98a76",
+       "#eadfcd"
+      ],
+      "sofa": "#56648c",
+      "cushion": "#e9c46a",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "on",
+      "thermo": true
+     },
+     "people": [
+      {
+       "who": "ines",
+       "x": 380,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -14,
+       1.54
+      ],
+      "to": [
+       -34,
+       -18,
+       1.58
+      ]
+     },
+     "insert": {
+      "hand": "ines",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "Heating company",
+      "icon": "chat",
+      "accent": "#e0483d",
+      "draft": {
+       "ev": "d",
+       "send": "s",
+       "text": "no heat, baby in the house"
+      },
+      "msgs": [
+       {
+        "ev": "s",
+        "who": "me",
+        "text": "no heat, baby in the house"
+       },
+       {
+        "ev": "n",
+        "kind": "number",
+        "text": "the owner's phone number",
+        "tapEv": "tap"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "gives",
+       "do": "n"
+      }
+     ],
+     "stamp": {
+      "at": "at",
+      "text": "at once",
+      "x": 290,
+      "y": 540,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 54
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#232c48",
+       "#b98a76",
+       "#eadfcd"
+      ],
+      "sofa": "#56648c",
+      "cushion": "#e9c46a",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "on",
+      "thermo": true
+     },
+     "people": [
+      {
+       "who": "ines",
+       "x": 380,
+       "y": 1340,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -34,
+       -18,
+       1.58
+      ],
+      "to": [
+       -30,
+       -20,
+       1.6
+      ]
+     },
+     "insert": {
+      "hand": "ines",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "chat",
+      "title": "Heating company",
+      "icon": "chat",
+      "accent": "#e0483d",
+      "draft": {
+       "ev": "d",
+       "send": "s",
+       "text": "no heat, baby in the house"
+      },
+      "msgs": [
+       {
+        "ev": "s",
+        "who": "me",
+        "text": "no heat, baby in the house"
+       },
+       {
+        "ev": "n",
+        "kind": "number",
+        "text": "the owner's phone number",
+        "tapEv": "tap"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "tap"
+      }
+     ]
+    },
+    {
+     "at": "He",
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dur": 0.5,
+      "dir": 1,
+      "wiper": "wall",
+      "wiperColor": "#141a2c"
+     },
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "lamp": "on",
+      "blanket": "#7a8ab0"
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 420,
+       "y": 1340,
+       "pose": "call",
+       "poses": [
+        {
+         "at": "reaching",
+         "pose": "walk"
+        }
+       ],
+       "move": {
+        "at": "reaching",
+        "to": [
+         760,
+         1340
+        ],
+        "dur": 1.4
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       -10,
+       1.3
+      ],
+      "to": [
+       -20,
+       -10,
+       1.36
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#232c48",
+       "#b98a76",
+       "#eadfcd"
+      ],
+      "sofa": "#56648c",
+      "cushion": "#e9c46a",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "on",
+      "thermo": true
+     },
+     "people": [
+      {
+       "who": "ines",
+       "x": 380,
+       "y": 1340,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "back",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "omar",
+       "x": 880,
+       "y": 1340,
+       "pose": "point",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       240,
+       -320,
+       1.7
+      ],
+      "to": [
+       244,
+       -316,
+       1.72
+      ],
+      "moves": [
+       {
+        "at": "heat",
+        "to": [
+         60,
+         -120,
+         1.25
+        ],
+        "dur": 0.9,
+        "ease": "inOut"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "3:30",
+       "do": "thermo:warm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 71,
+      "tint": "#e0483d"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "wait",
+       "cannot"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -380,
+       1100
+      ],
+      "moonX": 860,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e0483d",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Heating",
+       "x": 330,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#e0483d"
+      }
+     },
+     "cam": {
+      "from": [
+       -120,
+       140,
+       1.2
+      ],
+      "to": [
+       -60,
+       120,
+       1.14
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -380,
+       1100
+      ],
+      "moonX": 860,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e0483d",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Heating",
+       "x": 330,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#e0483d"
+      }
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "dawn",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       120,
+       1.14
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "a#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "snow": true,
+      "lamps": [
+       -380,
+       1100
+      ],
+      "moonX": 860,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e0483d",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Heating",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#e0483d"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Heating company",
+      "trade": "heating",
+      "cta": "Book",
+      "accent": "#e0483d",
+      "heroBg": "#f6d6d0",
+      "chatLabel": "Chat",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a chat on your website, day and night",
+      "size": 44
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "chat"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "from",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "snow": true,
+      "lamps": [
+       -380,
+       1100
+      ],
+      "moonX": 860,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e0483d",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Heating",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#e0483d"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Heating company",
+      "trade": "heating",
+      "cta": "Book",
+      "accent": "#e0483d",
+      "heroBg": "#f6d6d0",
+      "chatLabel": "Chat",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "from your own information",
+      "size": 48
+     },
+     "events": []
+    },
+    {
+     "at": "takes",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "snow": true,
+      "lamps": [
+       -380,
+       1100
+      ],
+      "moonX": 860,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e0483d",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Heating",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#e0483d"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Heating company",
+      "icon": "chat",
+      "accent": "#e0483d",
+      "msgs": [
+       {
+        "kind": "slots",
+        "ev": "sl",
+        "pickIndex": 1,
+        "taken": [
+         0,
+         3
+        ],
+        "pickEv": "pk",
+        "tapEv": "tp",
+        "bookedEv": "bk"
+       },
+       {
+        "ev": "n",
+        "kind": "number",
+        "text": "your phone number"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "takes bookings",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "takes",
+       "do": "sl"
+      },
+      {
+       "at": "takes",
+       "do": "pk",
+       "after": 8
+      },
+      {
+       "at": "bookings",
+       "do": "tp"
+      },
+      {
+       "at": "bookings",
+       "do": "bk",
+       "after": 8
+      }
+     ],
+     "lead": 8
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "snow": true,
+      "lamps": [
+       -380,
+       1100
+      ],
+      "moonX": 860,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e0483d",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Heating",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#e0483d"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Heating company",
+      "icon": "chat",
+      "accent": "#e0483d",
+      "msgs": [
+       {
+        "kind": "slots",
+        "ev": "sl",
+        "pickIndex": 1,
+        "taken": [
+         0,
+         3
+        ],
+        "pickEv": "pk",
+        "tapEv": "tp",
+        "bookedEv": "bk"
+       },
+       {
+        "ev": "n",
+        "kind": "number",
+        "text": "your phone number"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "gives urgent problems",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "urgent",
+       "do": "n"
+      }
+     ]
+    },
+    {
+     "at": "your#4",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "snow": true,
+      "lamps": [
+       -380,
+       1100
+      ],
+      "moonX": 860,
+      "seed": 73,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#6f7a8c"
+       },
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#e0483d",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#5a9a8a",
+        "facade": "#767a86"
+       }
+      ],
+      "van": {
+       "word": "Heating",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#e0483d"
+      }
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Heating company",
+      "icon": "chat",
+      "accent": "#e0483d",
+      "msgs": [
+       {
+        "kind": "slots",
+        "ev": "sl",
+        "pickIndex": 1,
+        "taken": [
+         0,
+         3
+        ],
+        "pickEv": "pk",
+        "tapEv": "tp",
+        "bookedEv": "bk"
+       },
+       {
+        "ev": "n",
+        "kind": "number",
+        "text": "your phone number"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your phone number at once",
+      "size": 48
+     },
+     "events": []
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 79,
+      "tint": "#e0483d",
+      "sunX": 760,
+      "sunY": 640
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

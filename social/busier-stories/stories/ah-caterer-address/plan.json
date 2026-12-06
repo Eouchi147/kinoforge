@@ -1,0 +1,1308 @@
+{
+ "episode": "ah-caterer-address",
+ "accent": "#b5542f",
+ "handheld": 1.3,
+ "cast": {
+  "maya": {
+   "seed": 26,
+   "hair": "bun",
+   "skin": 3,
+   "hairCol": 1,
+   "top": "#b5542f",
+   "bottom": "#2f3a55",
+   "apron": "#f4efe6"
+  },
+  "dev": {
+   "seed": 81,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 5,
+   "top": "#3a3f4a",
+   "bottom": "#2b2f3c"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Monday",
+   "icon": "sun"
+  },
+  {
+   "at": "b1:The",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "day",
+      "wall": [
+       "#2a2a3a",
+       "#d0a890",
+       "#f2e6d4"
+      ],
+      "lamp": "off",
+      "lampX": 360,
+      "laptop": true,
+      "cabinet": "#dfe6dc"
+     },
+     "people": [
+      {
+       "who": "maya",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       300,
+       1.05
+      ],
+      "to": [
+       -120,
+       380,
+       1.22
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "day",
+      "wall": [
+       "#2a2a3a",
+       "#d0a890",
+       "#f2e6d4"
+      ],
+      "lamp": "off",
+      "lampX": 360,
+      "laptop": true,
+      "cabinet": "#dfe6dc"
+     },
+     "people": [
+      {
+       "who": "maya",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "working",
+       "poses": [
+        {
+         "at": "in",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       380,
+       1.3
+      ],
+      "to": [
+       -74,
+       376,
+       1.34
+      ]
+     },
+     "insert": {
+      "screen": "locked",
+      "title": "website",
+      "accent": "#b5542f",
+      "hand": false,
+      "x": 760,
+      "y": 840,
+      "scale": 0.8,
+      "tilt": 0.03,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "log",
+       "do": "try"
+      }
+     ]
+    },
+    {
+     "at": "The",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "tod": "dusk",
+      "wall": [
+       "#22283a",
+       "#8a8f9a",
+       "#cfd3da"
+      ],
+      "sofa": "#3a3f4a",
+      "cushion": "#e0483d",
+      "rug": "#2b3040",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "dev",
+       "x": 380,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       0,
+       1.4
+      ],
+      "to": [
+       -52,
+       -6,
+       1.46
+      ]
+     },
+     "insert": {
+      "hand": "dev",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "list",
+      "title": "website",
+      "icon": "key",
+      "accent": "#3a3f4a",
+      "rows": [
+       {
+        "label": "password",
+        "ev": "r0"
+       },
+       {
+        "label": "files",
+        "ev": "r1"
+       },
+       {
+        "label": "web address",
+        "ev": "r2"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "password",
+       "do": "r0"
+      },
+      {
+       "at": "files",
+       "do": "r1"
+      },
+      {
+       "at": "web",
+       "do": "r2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 39,
+      "van": {
+       "word": "Caterer",
+       "x": 330,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#b5542f"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#5a9a8a",
+        "facade": "#66605a",
+        "doorSign": "Open",
+        "lit": 0.5
+       },
+       {
+        "id": "c",
+        "x": 260,
+        "w": 560,
+        "sign": "Caterer",
+        "trade": "bakery",
+        "awning": "#b5542f",
+        "awning2": "#f4efe6",
+        "facade": "#5a5560",
+        "doorSign": "Open",
+        "lit": 0.6,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.5
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -220,
+       300,
+       1.45
+      ],
+      "to": [
+       -200,
+       304,
+       1.52
+      ]
+     }
+    },
+    {
+     "at": "On#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 39,
+      "van": {
+       "word": "Caterer",
+       "x": 330,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#b5542f"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#5a9a8a",
+        "facade": "#66605a",
+        "doorSign": "Open",
+        "lit": 0.5
+       },
+       {
+        "id": "c",
+        "x": 260,
+        "w": 560,
+        "sign": "Caterer",
+        "trade": "bakery",
+        "awning": "#b5542f",
+        "awning2": "#f4efe6",
+        "facade": "#5a5560",
+        "doorSign": "Open",
+        "lit": 0.6,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Open",
+        "lit": 0.5
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "maya",
+       "x": 705,
+       "y": 1345,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       165,
+       30,
+       1.9
+      ],
+      "to": [
+       165,
+       60,
+       2.05
+      ]
+     }
+    },
+    {
+     "at": "On#3",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "day",
+      "wall": [
+       "#2a2a3a",
+       "#d0a890",
+       "#f2e6d4"
+      ],
+      "lamp": "off",
+      "lampX": 360,
+      "laptop": "off",
+      "cabinet": "#dfe6dc",
+      "cards": true
+     },
+     "cam": {
+      "from": [
+       -70,
+       470,
+       1.8
+      ],
+      "to": [
+       -50,
+       480,
+       1.95
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "living",
+      "tod": "dusk",
+      "wall": [
+       "#22283a",
+       "#8a8f9a",
+       "#cfd3da"
+      ],
+      "sofa": "#3a3f4a",
+      "cushion": "#e0483d",
+      "rug": "#2b3040",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "dev",
+       "x": 380,
+       "y": 1340,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       -10,
+       1.35
+      ],
+      "to": [
+       -70,
+       -20,
+       1.48
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "belongs",
+      "text": "belongs to him",
+      "x": 620,
+      "y": 540,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 48
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "dusk",
+      "wall": [
+       "#2a2a3a",
+       "#d0a890",
+       "#f2e6d4"
+      ],
+      "lamp": "on",
+      "lampX": 360,
+      "laptop": true,
+      "cabinet": "#dfe6dc"
+     },
+     "people": [
+      {
+       "who": "maya",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       380,
+       1.3
+      ],
+      "to": [
+       -54,
+       376,
+       1.35
+      ]
+     },
+     "insert": {
+      "hand": "maya",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "invoice",
+      "title": "a fee",
+      "lines": 1,
+      "sentLabel": "fee",
+      "paidLabel": "pays",
+      "sent": true,
+      "accent": "#6b6f80"
+     },
+     "events": [
+      {
+       "at": "wants",
+       "do": "l0"
+      },
+      {
+       "at": "fee",
+       "do": "total"
+      },
+      {
+       "at": "pays",
+       "do": "paid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "wall": [
+       "#2a2a3a",
+       "#d0a890",
+       "#f2e6d4"
+      ],
+      "lamp": "on",
+      "lampX": 360,
+      "laptop": "off",
+      "cabinet": "#dfe6dc"
+     },
+     "people": [
+      {
+       "who": "maya",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "rest"
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       390,
+       1.4
+      ],
+      "to": [
+       -190,
+       340,
+       1.16
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "morning",
+      "wall": [
+       "#2a2a3a",
+       "#d0a890",
+       "#f2e6d4"
+      ],
+      "lamp": "off",
+      "lampX": 360,
+      "laptop": true,
+      "cabinet": "#dfe6dc"
+     },
+     "people": [
+      {
+       "who": "maya",
+       "x": 340,
+       "y": 1880,
+       "z": 1.15,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "day",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       380,
+       1.3
+      ],
+      "to": [
+       -54,
+       376,
+       1.35
+      ]
+     },
+     "insert": {
+      "hand": "maya",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "list",
+      "title": "in writing",
+      "icon": "doc",
+      "accent": "#b5542f",
+      "rows": [
+       {
+        "label": "domain",
+        "ev": "r0"
+       },
+       {
+        "label": "content",
+        "ev": "r1"
+       },
+       {
+        "label": "customer list",
+        "ev": "r2"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "domain",
+       "do": "r0"
+      },
+      {
+       "at": "content",
+       "do": "r1"
+      },
+      {
+       "at": "customer",
+       "do": "r2"
+      }
+     ],
+     "stamp": {
+      "at": "hers",
+      "text": "hers",
+      "x": 300,
+      "y": 620,
+      "size": 56
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 61,
+      "tint": "#b5542f"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "address",
+       "own"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 39,
+      "van": {
+       "word": "Caterer",
+       "x": 330,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#b5542f"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#5a9a8a",
+        "facade": "#66605a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 260,
+        "w": 560,
+        "sign": "Caterer",
+        "trade": "bakery",
+        "awning": "#b5542f",
+        "awning2": "#f4efe6",
+        "facade": "#5a5560",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -120,
+       140,
+       1.2
+      ],
+      "to": [
+       -60,
+       120,
+       1.14
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 39,
+      "van": {
+       "word": "Caterer",
+       "x": 330,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#b5542f"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#5a9a8a",
+        "facade": "#66605a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 260,
+        "w": 560,
+        "sign": "Caterer",
+        "trade": "bakery",
+        "awning": "#b5542f",
+        "awning2": "#f4efe6",
+        "facade": "#5a5560",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "dawn",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       120,
+       1.14
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "c:lit"
+      }
+     ]
+    },
+    {
+     "at": "a#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 39,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#5a9a8a",
+        "facade": "#66605a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 260,
+        "w": 560,
+        "sign": "Caterer",
+        "trade": "bakery",
+        "awning": "#b5542f",
+        "awning2": "#f4efe6",
+        "facade": "#5a5560",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Caterer",
+      "trade": "cafe",
+      "cta": "Book",
+      "accent": "#b5542f",
+      "heroBg": "#f0d9c8",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a website built for you",
+      "size": 48
+     },
+     "events": [],
+     "lead": 6
+    },
+    {
+     "at": "where",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 39,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#5a9a8a",
+        "facade": "#66605a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 260,
+        "w": 560,
+        "sign": "Caterer",
+        "trade": "bakery",
+        "awning": "#b5542f",
+        "awning2": "#f4efe6",
+        "facade": "#5a5560",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "you own",
+      "icon": "key",
+      "accent": "#b5542f",
+      "rows": [
+       {
+        "label": "your domain",
+        "ev": "r0"
+       },
+       {
+        "label": "your content",
+        "ev": "r1"
+       },
+       {
+        "label": "your customer list",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "where you own your domain",
+      "size": 46
+     },
+     "events": [
+      {
+       "at": "domain",
+       "do": "r0"
+      }
+     ]
+    },
+    {
+     "at": "your#3",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 39,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#5a9a8a",
+        "facade": "#66605a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 260,
+        "w": 560,
+        "sign": "Caterer",
+        "trade": "bakery",
+        "awning": "#b5542f",
+        "awning2": "#f4efe6",
+        "facade": "#5a5560",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "you own",
+      "icon": "key",
+      "accent": "#b5542f",
+      "rows": [
+       {
+        "label": "your domain",
+        "ev": "r0"
+       },
+       {
+        "label": "your content",
+        "ev": "r1"
+       },
+       {
+        "label": "your customer list",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your content and your customer list",
+      "size": 42
+     },
+     "events": [
+      {
+       "at": "content",
+       "do": "r1"
+      },
+      {
+       "at": "customer",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "from",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 39,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#5a9a8a",
+        "facade": "#66605a",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "c",
+        "x": 260,
+        "w": 560,
+        "sign": "Caterer",
+        "trade": "bakery",
+        "awning": "#b5542f",
+        "awning2": "#f4efe6",
+        "facade": "#5a5560",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "books",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "you own",
+      "icon": "key",
+      "accent": "#b5542f",
+      "rows": [
+       {
+        "label": "your domain",
+        "ev": "r0"
+       },
+       {
+        "label": "your content",
+        "ev": "r1"
+       },
+       {
+        "label": "your customer list",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "from day one",
+      "size": 56
+     },
+     "events": []
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 67,
+      "tint": "#b5542f",
+      "sunX": 760,
+      "sunY": 640
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

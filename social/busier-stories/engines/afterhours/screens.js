@@ -269,6 +269,16 @@ function chat(S, o, k) {
     if (m.kind === 'slots') {
       const h = slotsCard(S, m, 30, y, SW - 60, acc);
       y += h + 22;
+    } else if (m.kind === 'number') {
+      // a phone number handed over at once: no digits, a Call button (`text` label, `tapEv`)
+      const h = 196, tp = m.tapEv ? S.since(m.tapEv) : -1;
+      fillRR(30, y, SW - 60, h, 26, '#ffffff'); c.strokeStyle = acc; c.lineWidth = 3; rr(30, y, SW - 60, h, 26); c.stroke();
+      circle(84, y + 56, 30, rgba(acc, 0.16)); icon('phone', 84, y + 56, 30, acc);
+      if (m.text) text(m.text, 128, y + 48, { size: 27, weight: 700, color: UI.ink });
+      [0, 1, 2].forEach((i) => fillRR(128 + i * 78, y + 64, i === 2 ? 86 : 64, 14, 7, '#3a3f4a'));
+      button(48, y + 106, SW - 96, 70, 'Call', '#23a26b', '#ffffff', tp >= 0 ? clamp(1 - tp / 0.3) : 0);
+      ripple(SW / 2, y + 141, tp);
+      y += h + 22;
     } else {
       const me = m.who === 'me';
       const lines = wrap(m.text, SW - 140, 31, 600);
@@ -591,6 +601,13 @@ function website(S, o, k) {
     fillRR(50, 320, 86, 70, 4, '#c99a62'); fillRR(64, 262, 66, 58, 4, '#d8ad76');
   } else if (o.trade === 'cafe') {
     for (let i = 0; i < 2; i++) { const x = SW * 0.3 + i * 150, cw = 84 + i * 14; fillRR(x - cw / 2, 400 - cw, cw, cw, 14, '#fbf6ec'); c.strokeStyle = '#fbf6ec'; c.lineWidth = 10; c.beginPath(); c.arc(x + cw / 2 + 4, 400 - cw / 2, cw * 0.22, -1.3, 1.3); c.stroke(); c.fillStyle = '#7a4e34'; ellipse(x, 400 - cw + 10, cw / 2 - 10, 7); c.fill(); }
+  } else if (o.trade === 'heating') {
+    // a radiator under a window, warm air rising
+    fillRR(SW * 0.5 - 150, 196, 300, 90, 10, '#fbf6ec'); fillRR(SW * 0.5 - 138, 208, 276, 66, 6, '#bcd3df'); line(SW * 0.5, 208, SW * 0.5, 274, '#fbf6ec', 8);
+    for (let i = 0; i < 7; i++) fillRR(SW * 0.5 - 140 + i * 41, 320, 32, 110, 14, '#fbf6ec');
+    fillRR(SW * 0.5 - 150, 344, 300, 12, 6, '#e6dfd2'); fillRR(SW * 0.5 - 150, 396, 300, 12, 6, '#e6dfd2');
+    c.strokeStyle = rgba(acc, 0.55); c.lineWidth = 7; c.lineCap = 'round';
+    for (let i = 0; i < 3; i++) { const x = SW * 0.5 - 90 + i * 90; c.beginPath(); c.moveTo(x, 310); c.quadraticCurveTo(x - 16, 296, x, 282); c.stroke(); }
   } else if (o.trade === 'sandwich') {
     for (let i = 0; i < 3; i++) { const x = 90 + i * 130; c.fillStyle = '#e6b866'; ellipse(x, 300, 56, 26); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(x, 312, 58, 8); c.fill(); c.fillStyle = '#d9624a'; ellipse(x, 322, 54, 7); c.fill(); c.fillStyle = '#d9a54f'; ellipse(x, 336, 56, 14); c.fill(); }
   }

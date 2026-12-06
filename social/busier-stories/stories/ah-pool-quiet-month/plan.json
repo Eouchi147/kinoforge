@@ -1,0 +1,1369 @@
+{
+ "episode": "ah-pool-quiet-month",
+ "accent": "#1ea7c9",
+ "handheld": 1.4,
+ "cast": {
+  "ali": {
+   "seed": 45,
+   "hair": "short",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#f4f1ea",
+   "bottom": "#2f5a8a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "June",
+   "icon": "sun"
+  },
+  {
+   "at": "b1:The#2",
+   "hide": true
+  },
+  {
+   "at": "b5:beat",
+   "text": "May",
+   "icon": "sun"
+  },
+  {
+   "at": "b6:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0.55,
+       "lit": false
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ],
+      "gphone": {
+       "x": 960,
+       "y": 1640
+      }
+     },
+     "people": [
+      {
+       "who": "ali",
+       "x": 430,
+       "y": 1385,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       190,
+       1.0
+      ],
+      "to": [
+       -30,
+       200,
+       1.14
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0.3,
+       "lit": false
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ],
+      "gphone": {
+       "x": 960,
+       "y": 1640
+      }
+     },
+     "people": [
+      {
+       "who": "ali",
+       "x": 250,
+       "y": 1385,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       200,
+       1.3
+      ],
+      "to": [
+       -140,
+       204,
+       1.36
+      ]
+     }
+    },
+    {
+     "at": "The#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0.3,
+       "lit": false
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ],
+      "gphone": {
+       "x": 960,
+       "y": 1640
+      }
+     },
+     "people": [
+      {
+       "who": "ali",
+       "x": 250,
+       "y": 1385,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       380,
+       560,
+       1.6
+      ],
+      "to": [
+       410,
+       620,
+       2.0
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": false
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ],
+      "gphone": {
+       "x": 960,
+       "y": 1640
+      }
+     },
+     "cam": {
+      "from": [
+       410,
+       620,
+       2.0
+      ],
+      "to": [
+       414,
+       624,
+       2.08
+      ]
+     },
+     "events": [
+      {
+       "at": "report",
+       "do": "gp:ring"
+      },
+      {
+       "at": "phone^end",
+       "do": "gp:quiet"
+      }
+     ]
+    },
+    {
+     "at": "He",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": false
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "ali",
+       "x": 680,
+       "y": 1386,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       100,
+       190,
+       1.12
+      ],
+      "to": [
+       200,
+       200,
+       1.28
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": false
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "ali",
+       "x": 680,
+       "y": 1386,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       250,
+       200,
+       1.3
+      ],
+      "to": [
+       256,
+       196,
+       1.35
+      ]
+     },
+     "insert": {
+      "hand": "ali",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "report",
+      "title": "report",
+      "accent": "#1ea7c9",
+      "stats": [
+       {
+        "big": "41",
+        "label": "calls",
+        "ev": "s0"
+       },
+       {
+        "big": "29",
+        "label": "after six",
+        "ev": "s1"
+       },
+       {
+        "big": "Eleven",
+        "label": "booked",
+        "ev": "s2"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "41",
+       "do": "s0"
+      },
+      {
+       "at": "29",
+       "do": "s1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": false
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "ali",
+       "x": 680,
+       "y": 1386,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "Eleven",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       256,
+       196,
+       1.35
+      ],
+      "to": [
+       262,
+       192,
+       1.4
+      ]
+     },
+     "insert": {
+      "hand": "ali",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "report",
+      "title": "report",
+      "accent": "#1ea7c9",
+      "stats": [
+       {
+        "big": "41",
+        "label": "calls",
+        "ev": "s0"
+       },
+       {
+        "big": "29",
+        "label": "after six",
+        "ev": "s1"
+       },
+       {
+        "big": "Eleven",
+        "label": "booked",
+        "ev": "s2"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "Eleven",
+       "do": "s2"
+      }
+     ],
+     "stamp": {
+      "at": "answered",
+      "text": "answered",
+      "x": 290,
+      "y": 470,
+      "size": 50
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "day",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0.3,
+       "lit": false
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ],
+      "gphone": {
+       "x": 960,
+       "y": 1640
+      }
+     },
+     "people": [
+      {
+       "who": "ali",
+       "x": 250,
+       "y": 1385,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       200,
+       1.3
+      ],
+      "to": [
+       -140,
+       204,
+       1.34
+      ],
+      "moves": [
+       {
+        "at": "May#2",
+        "to": [
+         330,
+         520,
+         1.5
+        ],
+        "dur": 1.1,
+        "ease": "inOut"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "May#2",
+       "do": "gp:ring"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "dusk",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": true
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.3,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0.8,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "ali",
+       "x": 680,
+       "y": 1386,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       250,
+       200,
+       1.3
+      ],
+      "to": [
+       256,
+       196,
+       1.35
+      ]
+     },
+     "insert": {
+      "hand": "ali",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "calendar",
+      "day": "one day a week",
+      "entry": "evening visits",
+      "accent": "#1ea7c9"
+     },
+     "events": [
+      {
+       "at": "evening",
+       "do": "add"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "dusk",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 53,
+      "tint": "#1ea7c9"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "plan",
+       "saw"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": true
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.3,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0.8,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -40,
+       240,
+       1.08
+      ],
+      "to": [
+       0,
+       220,
+       1.02
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": true
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.3,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0.8,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "dawn",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       220,
+       1.02
+      ],
+      "to": [
+       -20,
+       200,
+       1.2
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "an",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": true
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.3,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0.8,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Pool service",
+      "accent": "#1ea7c9",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "every call",
+        "icon": "phone"
+       },
+       {
+        "ev": "l2",
+        "who": "ai",
+        "text": "books the work",
+        "icon": "cal"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "answers every call",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "every",
+       "do": "l1"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": true
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.3,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0.8,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Pool service",
+      "accent": "#1ea7c9",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "every call",
+        "icon": "phone"
+       },
+       {
+        "ev": "l2",
+        "who": "ai",
+        "text": "books the work",
+        "icon": "cal"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "and books the work",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "books",
+       "do": "l2"
+      }
+     ]
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": true
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.3,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0.8,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "report",
+      "title": "report",
+      "accent": "#1ea7c9",
+      "stats": [
+       {
+        "big": "May",
+        "label": "report",
+        "ev": "s0"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a one page report",
+      "size": 52
+     },
+     "events": [
+      {
+       "at": "page",
+       "do": "s0"
+      }
+     ]
+    },
+    {
+     "at": "on",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lawn": true,
+      "lamps": [],
+      "seed": 67,
+      "moonX": 860,
+      "accent": "#1ea7c9",
+      "pool": {
+       "x": 60,
+       "w": 760,
+       "y": 1440,
+       "cover": 0,
+       "lit": true
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 520,
+        "lit": 0.3,
+        "door": "#e9b44c",
+        "facade": "#8a8f88"
+       },
+       {
+        "kind": "house",
+        "x": 250,
+        "w": 520,
+        "lit": 0.8,
+        "door": "#3f6a8a",
+        "facade": "#a39a86"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 480,
+        "lit": 0,
+        "door": "#b5544f",
+        "facade": "#8a7f74"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "report",
+      "title": "report",
+      "accent": "#1ea7c9",
+      "stats": [
+       {
+        "big": "May",
+        "label": "report",
+        "ev": "s0"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "on the first of every month",
+      "size": 46
+     },
+     "events": []
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 59,
+      "tint": "#1ea7c9",
+      "sunX": 760,
+      "sunY": 640
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}
