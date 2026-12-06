@@ -770,7 +770,7 @@
      },
      "label": {
       "text": "one record per customer",
-      "size": 48
+      "size": 52
      },
      "events": [
       {
@@ -865,7 +865,7 @@
      },
      "label": {
       "text": "wherever they came from",
-      "size": 48
+      "size": 52
      },
      "events": []
     },
@@ -946,7 +946,7 @@
      },
      "label": {
       "text": "new customers first",
-      "size": 50
+      "size": 52
      },
      "events": [],
      "lead": 6
@@ -1028,7 +1028,7 @@
      },
      "label": {
       "text": "one tap to call or email",
-      "size": 48
+      "size": 52
      },
      "events": [
       {
@@ -1103,7 +1103,7 @@
      },
      "label": {
       "text": "a weekly summary of who is still waiting",
-      "size": 40
+      "size": 52
      },
      "events": [
       {

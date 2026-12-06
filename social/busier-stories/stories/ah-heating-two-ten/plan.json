@@ -981,7 +981,7 @@
      },
      "label": {
       "text": "a chat on your website, day and night",
-      "size": 44
+      "size": 52
      },
      "events": [
       {
@@ -1068,7 +1068,7 @@
      },
      "label": {
       "text": "from your own information",
-      "size": 48
+      "size": 52
      },
      "events": []
     },
@@ -1282,7 +1282,7 @@
      },
      "label": {
       "text": "gives urgent problems",
-      "size": 50
+      "size": 52
      },
      "events": [
       {
@@ -1384,7 +1384,7 @@
      },
      "label": {
       "text": "your phone number at once",
-      "size": 48
+      "size": 52
      },
      "events": []
     },

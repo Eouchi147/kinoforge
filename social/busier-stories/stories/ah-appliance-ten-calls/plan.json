@@ -889,7 +889,7 @@
      },
      "label": {
       "text": "an AI receptionist that says it is an AI",
-      "size": 40
+      "size": 52
      },
      "events": [
       {
@@ -989,7 +989,7 @@
      },
      "label": {
       "text": "answers from information you approved",
-      "size": 40
+      "size": 52
      },
      "events": [
       {
@@ -1090,7 +1090,7 @@
      },
      "label": {
       "text": "ten test calls before go-live",
-      "size": 46
+      "size": 52
      },
      "events": [
       {

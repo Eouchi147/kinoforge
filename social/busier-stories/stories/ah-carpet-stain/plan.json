@@ -635,7 +635,7 @@
       ]
      },
      "stamp": {
-      "at": "he",
+      "at": "he#2",
       "text": "he came back",
       "x": 540,
       "y": 600,
@@ -899,7 +899,7 @@
      },
      "label": {
       "text": "every customer who books",
-      "size": 48
+      "size": 52
      },
      "events": [
       {
@@ -992,7 +992,7 @@
      },
      "label": {
       "text": "asked for a review after their appointment",
-      "size": 38
+      "size": 52
      },
      "events": []
     },
@@ -1070,7 +1070,7 @@
      },
      "label": {
       "text": "the same words for everyone",
-      "size": 46
+      "size": 52
      },
      "events": []
     },
@@ -1148,7 +1148,7 @@
      },
      "label": {
       "text": "a private way to tell you",
-      "size": 48
+      "size": 52
      },
      "events": [
       {
