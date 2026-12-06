@@ -46,15 +46,23 @@ def call(path, body=None, timeout=300):
         return 0, '', str(e).encode()
 
 
-def voices_of(m):
+def voices_all(m):
     v = m.get('supported_voices') or (m.get('architecture') or {}).get('supported_voices') or []
     names = []
     for x in v:
         if isinstance(x, str): names.append(x)
         elif isinstance(x, dict): names.append(x.get('id') or x.get('name') or x.get('voice') or '')
-    names = [n for n in names if n]
+    return [n for n in names if n]
+
+
+def voices_of(m):
+    names = voices_all(m)
     en = [n for n in names if re.search(r'(^|[^a-z])en[-_]', n.lower())]
     return en or names
+
+
+def clean(raw):  # an error body may carry the account's id: keep it out of public files and logs
+    return re.sub(r'"user_id"\s*:\s*"[^"]*"', '"user_id":"(removed)"', raw[:400].decode('utf-8', 'replace'))
 
 
 report = {'story': cfg['story'], 'takes': [], 'skipped': []}
@@ -63,27 +71,25 @@ takes = list(cfg.get('takes', []))
 if cfg.get('probe'):  # read-only looks at the API (which models and voices exist); costs nothing
     probes = {}
     for path in cfg['probe']:
+        if not path.startswith('/models'): print('probe refused (models only):', path); continue
         st, ct, raw = call(path, timeout=60)
         probes[path] = {'status': st, 'bytes': len(raw), 'body': raw[:int(cfg.get('probe_bytes', 6000))].decode('utf-8', 'replace')}
         print('probe', path, st, len(raw))
     json.dump(probes, open(os.path.join(out, 'probe.json'), 'w'), indent=1)
 
 if cfg.get('list') or cfg.get('auto_free'):
-    st, ct, raw = call('/models', timeout=60)
+    st, ct, raw = call('/models?output_modalities=speech', timeout=60)
     models = []
     if st == 200:
-        for m in json.loads(raw).get('data', []):
-            arch = m.get('architecture') or {}
-            outm = arch.get('output_modalities') or []
-            blob = (m.get('id', '') + ' ' + m.get('name', '')).lower()
-            if 'audio' in outm or 'speech' in outm or re.search(r'tts|voice|eleven|fish-audio|seed-audio|kokoro|simba|voxtral', blob):
-                models.append(m)
+        models = json.loads(raw).get('data', [])
     else:
         report['models_error'] = [st, raw[:300].decode('utf-8', 'replace')]
-    json.dump(models, open(os.path.join(out, 'models.json'), 'w'), indent=1)
+    slim = [{'id': m.get('id'), 'name': m.get('name'), 'pricing': m.get('pricing'), 'voices': voices_all(m),
+             'description': (m.get('description') or '')[:400]} for m in models]
+    json.dump(slim, open(os.path.join(out, 'models.json'), 'w'), indent=1)
     print('speech models listed:', len(models))
-    for m in models:
-        print(' ', m.get('id'), '|', json.dumps(m.get('pricing'))[:160], '| voices:', voices_of(m)[:8])
+    for m in slim:
+        print(' ', m['id'], '|', json.dumps(m['pricing'])[:120], '| voices:', len(m['voices']))
     n = int(cfg.get('auto_free') or 0)
     if n:
         for m in models:
@@ -137,7 +143,7 @@ for t, text, c in plan:
         rec['file'] = os.path.basename(p); rec['duration'] = float(d) if d else None
         print('ok  ', t['label'], rec['duration'], 's')
     else:
-        rec['error'] = raw[:400].decode('utf-8', 'replace')
+        rec['error'] = clean(raw)
         print('FAIL', t['label'], st, rec['error'][:200])
     report['takes'].append(rec)
 
