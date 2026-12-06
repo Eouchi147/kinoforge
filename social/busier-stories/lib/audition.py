@@ -12,6 +12,7 @@ audition.json:
     "cap_usd": 1.0,                hard cap: the paid takes' estimated cost must fit, or nothing paid runs
     "takes": [ { "label": "eleven-v4-george", "model": "elevenlabs/eleven-v4", "voice": "george",
                  "usd_per_m_chars": 80, "pause": "[pause]", "format": "mp3", "extra": {} } ] }
+"format": "pcm" is raw 16-bit mono at "pcm_rate" (default 24000; HeyGen's free voice sends 44100).
 A take with "usd_per_m_chars" or "est_usd" is a paid take. Results: <label>.mp3 (or .wav) and report.json.
 """
 import json, os, re, subprocess, sys, time, urllib.request, urllib.error
@@ -136,7 +137,7 @@ for t, text, c in plan:
     if st == 200 and len(raw) > 2000 and 'json' not in ct:
         if fmt == 'pcm':
             p = os.path.join(out, t['label'] + '.wav')
-            subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', 'pipe:0', p], input=raw, check=False)
+            subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(t.get('pcm_rate', 24000)), '-ac', '1', '-i', 'pipe:0', p], input=raw, check=False)
         else:
             p = os.path.join(out, t['label'] + '.' + fmt); open(p, 'wb').write(raw)
         d = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout.strip()

@@ -2,8 +2,8 @@
 
 ## Why these exist (read this first)
 
-Sam owns Busier (busier.ca): it gets owner-run businesses more booked customers with a new website and an AI front
-desk that answers and books the job. These videos run on Instagram Reels and Facebook for @busier.ca. The story earns
+Sam owns Busier (busier.ca): one system that gets owner-run businesses found, answers every customer and books the
+job, day and night ("We get you more booked customers."). Never describe it as a website plus AI (Sam, 5 Dec). These videos run on Instagram Reels and Facebook for @busier.ca. The story earns
 the attention; the last beat turns its lesson into a reason to book Busier. **Getting clients for Busier is the goal.**
 
 Sam's bar, his words: "relevant, accurate, well directed and properly done", "premium, not AI slop", "I need to be
@@ -15,8 +15,8 @@ own format with its own visual grammar.** If yours could be mistaken for another
 `stories/<id>/`: `script.json` (beats and sources), `timeline.json` (every word: `w`, `start`, `end`, `beat`; every
 beat: `start`, `end`, `word0`; `duration`), `mix.wav` (voice, score, sound). 30 fps, 1080x1920, length = `duration`.
 
-**Drive everything from `timeline.json`**: load it at start (fetch `../../stories/<id>/timeline.json` relative to your
-page) and key every action to the word it belongs to (look words up by text and beat, not by hard-coded seconds). The
+**Drive everything from `timeline.json`**: load it at start (fetch `../timeline.json` relative to your page in
+`stories/<id>/video/`) and key every action to the word it belongs to (look words up by text and beat, not by hard-coded seconds). The
 narration may be re-voiced later; the video must re-time itself with no code edits. An action lands on its word, never
 late. Anticipation 2 to 6 frames before is good.
 
@@ -26,8 +26,8 @@ late. Anticipation 2 to 6 frames before is good.
    striking, finished image of the hook (no fade from black, no empty set, no logo).
 2. **The story beats**, acted in your format's grammar, one strong idea per beat, cuts or transitions on beat starts.
 3. **The lesson beat** (`The lesson: ...`): the moral, visually distilled.
-4. **The Busier beat** (the last beat, starts with a turn line, then "Busier gives you a new website, and an AI front
-   desk that answers and books the job, day and night. busier.ca"). Stay in your format's grammar while you show it:
+4. **The Busier beat** (the last beat, starts with a turn line, then "Busier is one system that gets you found, answers
+   every customer and books the job, day and night. busier.ca"). Stay in your format's grammar while you show it:
    a small business (generic shop, salon, trades van, cafe) and a phone or website where a booking lands ("Booked").
    Then the Busier lockup lands on the word `busier.ca` and holds to the last frame with life in it:
    - the mark: a ring (stroke about 18% of its diameter) in `#2f7df6`, with a small solid node in `#79b4ff` sitting on
