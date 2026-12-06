@@ -1,0 +1,15 @@
+{
+ "story": "turkey-line",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d5"
+  },
+  {
+   "narrator": "d",
+   "label": "d6"
+  }
+ ]
+}
