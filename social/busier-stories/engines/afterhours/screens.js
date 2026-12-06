@@ -605,6 +605,38 @@ function website(S, o, k) {
     if (Math.sin(t * 7) > 0 || (k2 > 0 && k2 < 1)) fillRR(38 + 330 * k2, 498, 5, 38, 2, acc);
     return;
   }
+  if (o.template) {
+    // a stock template: a blue banner, three boxes and a photo of a handshake; events banner, boxes, shake (`full: true` shows all at once)
+    const on = (ev) => (o.full ? 9 : S.since(ev)), bT = on('banner'), xT = on('boxes'), hT = on('shake');
+    c.fillStyle = '#f3f4f7'; c.fillRect(0, 150, SW, SH - 150);
+    if (bT >= 0) { const a = E.out(clamp(bT / 0.3)); fillRR(24, 162, (SW - 48) * a, 150, 10, '#2f5fb8'); if (a >= 1) bars(48, 214, [200, 130], 16, 22, rgba('#ffffff', 0.85)); }
+    if (xT >= 0) for (let i = 0; i < 3; i++) { const a = pop(xT - i * 0.12); if (a <= 0) continue; const bw = (SW - 72) / 3, x = 24 + i * (bw + 12);
+      c.save(); c.translate(x + bw / 2, 400); c.scale(a, a); fillRR(-bw / 2, -66, bw, 132, 8, '#ffffff'); c.strokeStyle = '#d5dae6'; c.lineWidth = 3; rr(-bw / 2, -66, bw, 132, 8); c.stroke(); circle(0, -24, 18, '#c9d3e8'); bars(-bw / 2 + 14, 14, [bw - 28, bw - 50], 8, 14, '#d5dae6'); c.restore(); }
+    if (hT >= 0) { const a = E.out(clamp(hT / 0.3)), cx = SW / 2, cy = 618; c.save(); c.globalAlpha = a; fillRR(24, 490, SW - 48, 256, 10, '#dfe5f0'); rr(24, 490, SW - 48, 256, 10); c.clip();
+      c.save(); c.translate(cx, cy); c.rotate(-0.1); fillRR(-270, -38, 184, 76, 10, '#2b3a5c'); fillRR(-100, -34, 26, 68, 6, '#ffffff'); fillRR(-78, -28, 104, 56, 24, '#e2b592'); c.restore();
+      c.save(); c.translate(cx, cy); c.rotate(0.1); fillRR(86, -38, 184, 76, 10, '#6b7280'); fillRR(74, -34, 26, 68, 6, '#ffffff'); fillRR(-26, -28, 104, 56, 24, '#c99a78'); for (let i = 0; i < 4; i++) fillRR(-26 + i * 21, -34, 17, 34, 8, '#c99a78'); c.restore();
+      c.restore(); }
+    bars(34, 778, [SW - 120, SW - 200], 10, 16, '#d5dae6');
+    if (o.struck) { c.fillStyle = rgba('#ffffff', 0.45); c.fillRect(0, 150, SW, SH - 150); line(60, 250, SW - 60, 760, UI.red, 16); line(SW - 60, 250, 60, 760, UI.red, 16); } // `struck: true`: crossed out
+    return;
+  }
+  if (o.door) {
+    // a custom page: a blank page with a cursor, event `door` brings a dark page with a locked door, `knock` opens it a crack (`open: true` starts on the door)
+    const dT = o.open ? 9 : S.since('door'), kT = S.since('knock'), a = dT >= 0 ? E.out(clamp(dT / 0.6)) : 0;
+    c.fillStyle = '#ffffff'; c.fillRect(0, 150, SW, SH - 150);
+    if (a < 1 && Math.sin(t * 7) > 0) fillRR(40, 190, 5, 44, 2, acc);
+    if (a > 0) { c.save(); c.globalAlpha = a; c.fillStyle = vgrad(150, SH, ['#14121f', '#2a1f38']); c.fillRect(0, 150, SW, SH - 150);
+      const cx = SW / 2, dw = 190, dh = 360, dy = 250, kk = kT >= 0 ? E.out(clamp(kT / 0.5)) : 0, lw = dw * (1 - 0.3 * kk);
+      glow(cx, dy + dh / 2, 320, '#ffb45e', 0.14 + 0.34 * kk);
+      fillRR(cx - dw / 2 - 16, dy - 16, dw + 32, dh + 16, 10, '#0c0a14');
+      if (kk > 0) fillRR(cx - dw / 2, dy, dw, dh, 4, '#ffcf80');
+      fillRR(cx - dw / 2, dy, lw, dh, 4, '#6a4430'); fillRR(cx - dw / 2 + 18, dy + 22, lw - 36, 130, 4, '#553524'); fillRR(cx - dw / 2 + 18, dy + 178, lw - 36, 156, 4, '#553524');
+      const kx = cx - dw / 2 + lw - 26; circle(kx, dy + 196, 11, '#f2c94c'); fillRR(kx - 4, dy + 196, 8, 24, 2, '#f2c94c'); circle(kx, dy + 196, 4, '#14121f');
+      if (o.title) text(o.title, cx, dy + dh + 96, { size: 46, weight: 700, color: '#f4ecd6', fam: FONT.display, align: 'center' });
+      bars(cx - 90, dy + dh + 130, [180], 10, 0, rgba('#ffffff', 0.25));
+      c.restore(); }
+    return;
+  }
   // hero illustration
   c.save(); rr(24, 152, SW - 48, 300, 26); c.clip();
   c.fillStyle = o.heroBg || '#f3c9c2'; c.fillRect(24, 152, SW - 48, 300);
@@ -636,6 +668,13 @@ function website(S, o, k) {
     fillRR(-90, -232, 180, 172, 34, acc); fillRR(-72, -216, 144, 126, 24, shade(acc, 0.1));
     fillRR(-116, -142, 44, 118, 18, shade(acc, -0.1)); fillRR(72, -142, 44, 118, 18, shade(acc, -0.1));
     fillRR(-82, -94, 164, 50, 18, shade(acc, 0.18)); fillRR(-102, -50, 204, 24, 8, shade(acc, -0.2)); c.restore();
+  } else if (o.trade === 'stone') {
+    // a river stone fireplace: rounded stones, a dark firebox, a small fire (`old: true` a grey, faded photo with no fire)
+    const r = rng(5), cols = o.old ? ['#b9b6b0', '#c6c3bd', '#aeaba5', '#bfbcb5'] : ['#9a958c', '#b8ad9c', '#857f78', '#a69480'];
+    for (let yy = 156; yy < 452; yy += 44) { let x = SW / 2 - 160 - r() * 30; while (x < SW / 2 + 150) { const w = 44 + r() * 40; fillRR(x, yy, Math.min(w - 5, SW / 2 + 160 - x), 38, 16, cols[Math.floor(r() * 4)]); x += w; } }
+    fillRR(SW / 2 - 74, 322, 148, 130, 20, o.old ? '#8f8c86' : '#2b211c');
+    if (!o.old) { glow(SW / 2, 426, 100, '#ff9a3a', 0.6); poly([SW / 2 - 34, 452, SW / 2 - 18, 396 + Math.sin(t * 9) * 5, SW / 2, 428, SW / 2 + 16, 384 + Math.cos(t * 7) * 6, SW / 2 + 36, 452], '#ffb347'); }
+    fillRR(SW / 2 - 176, 300, 352, 20, 6, o.old ? '#a8a49c' : '#6a4a34');
   } else if (o.trade === 'window') {
     // a window, two panes, the sky in it
     fillRR(SW / 2 - 130, 204, 260, 220, 10, '#fbf6ec'); fillRR(SW / 2 - 114, 220, 106, 188, 4, '#bfe0f2'); fillRR(SW / 2 + 8, 220, 106, 188, 4, '#bfe0f2'); line(SW / 2 - 100, 380, SW / 2 - 30, 240, rgba('#ffffff', 0.7), 8); fillRR(SW / 2 - 144, 420, 288, 14, 6, '#e6dfd2');

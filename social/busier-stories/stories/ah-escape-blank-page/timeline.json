@@ -1,0 +1,998 @@
+{
+ "duration": 53.837,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.38,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "Friday",
+   "start": 0.54,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "night.",
+   "start": 0.94,
+   "end": 1.34,
+   "beat": 0
+  },
+  {
+   "w": "Six",
+   "start": 1.36,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "friends",
+   "start": 1.66,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "want",
+   "start": 2.06,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "something",
+   "start": 2.22,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 2.46,
+   "end": 3.06,
+   "beat": 0
+  },
+  {
+   "w": "do.",
+   "start": 3.08,
+   "end": 3.2,
+   "beat": 0
+  },
+  {
+   "w": "An",
+   "start": 3.1,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "escape",
+   "start": 3.34,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "room.",
+   "start": 3.66,
+   "end": 4.01,
+   "beat": 0
+  },
+  {
+   "w": "There",
+   "start": 4.03,
+   "end": 4.22,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 4.24,
+   "end": 4.36,
+   "beat": 1
+  },
+  {
+   "w": "two",
+   "start": 4.38,
+   "end": 4.52,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 4.54,
+   "end": 4.68,
+   "beat": 1
+  },
+  {
+   "w": "town.",
+   "start": 4.7,
+   "end": 5.28,
+   "beat": 1
+  },
+  {
+   "w": "Nico",
+   "start": 5.3,
+   "end": 5.64,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 5.66,
+   "end": 5.78,
+   "beat": 1
+  },
+  {
+   "w": "Tess",
+   "start": 5.74,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "built",
+   "start": 6.14,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "by",
+   "start": 6.54,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "hand.",
+   "start": 6.7,
+   "end": 7.17,
+   "beat": 1
+  },
+  {
+   "w": "Secret",
+   "start": 7.19,
+   "end": 7.6,
+   "beat": 1
+  },
+  {
+   "w": "doors.",
+   "start": 7.62,
+   "end": 8.23,
+   "beat": 1
+  },
+  {
+   "w": "A",
+   "start": 8.25,
+   "end": 8.37,
+   "beat": 1
+  },
+  {
+   "w": "clock",
+   "start": 8.34,
+   "end": 8.64,
+   "beat": 1
+  },
+  {
+   "w": "that",
+   "start": 8.66,
+   "end": 8.8,
+   "beat": 1
+  },
+  {
+   "w": "runs",
+   "start": 8.82,
+   "end": 9.04,
+   "beat": 1
+  },
+  {
+   "w": "backwards.",
+   "start": 9.06,
+   "end": 10.01,
+   "beat": 1
+  },
+  {
+   "w": "Their",
+   "start": 10.03,
+   "end": 10.15,
+   "beat": 2
+  },
+  {
+   "w": "website",
+   "start": 10.1,
+   "end": 10.56,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 10.58,
+   "end": 10.72,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 10.74,
+   "end": 10.86,
+   "beat": 2
+  },
+  {
+   "w": "blue",
+   "start": 10.82,
+   "end": 11.12,
+   "beat": 2
+  },
+  {
+   "w": "banner,",
+   "start": 11.14,
+   "end": 11.62,
+   "beat": 2
+  },
+  {
+   "w": "three",
+   "start": 11.64,
+   "end": 11.92,
+   "beat": 2
+  },
+  {
+   "w": "boxes,",
+   "start": 11.94,
+   "end": 12.61,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 12.63,
+   "end": 12.75,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.74,
+   "end": 12.86,
+   "beat": 2
+  },
+  {
+   "w": "photo",
+   "start": 12.84,
+   "end": 13.12,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 13.14,
+   "end": 13.26,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.22,
+   "end": 13.36,
+   "beat": 2
+  },
+  {
+   "w": "handshake.",
+   "start": 13.38,
+   "end": 14.15,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 14.17,
+   "end": 14.29,
+   "beat": 3
+  },
+  {
+   "w": "looks",
+   "start": 14.26,
+   "end": 14.4,
+   "beat": 3
+  },
+  {
+   "w": "like",
+   "start": 14.42,
+   "end": 14.56,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 14.58,
+   "end": 14.7,
+   "beat": 3
+  },
+  {
+   "w": "tax",
+   "start": 14.66,
+   "end": 15.04,
+   "beat": 3
+  },
+  {
+   "w": "office.",
+   "start": 15.06,
+   "end": 15.74,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 15.76,
+   "end": 15.88,
+   "beat": 3
+  },
+  {
+   "w": "friends",
+   "start": 15.88,
+   "end": 16.177,
+   "beat": 3
+  },
+  {
+   "w": "book",
+   "start": 16.197,
+   "end": 16.497,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 16.517,
+   "end": 16.657,
+   "beat": 3
+  },
+  {
+   "w": "other",
+   "start": 16.677,
+   "end": 16.817,
+   "beat": 3
+  },
+  {
+   "w": "room.",
+   "start": 16.837,
+   "end": 17.34,
+   "beat": 3
+  },
+  {
+   "w": "This",
+   "start": 17.36,
+   "end": 17.617,
+   "beat": 4
+  },
+  {
+   "w": "time,",
+   "start": 17.637,
+   "end": 18.07,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 18.09,
+   "end": 18.21,
+   "beat": 4
+  },
+  {
+   "w": "starts",
+   "start": 18.197,
+   "end": 18.61,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 18.63,
+   "end": 18.75,
+   "beat": 4
+  },
+  {
+   "w": "questions.",
+   "start": 18.757,
+   "end": 19.55,
+   "beat": 4
+  },
+  {
+   "w": "Who",
+   "start": 19.57,
+   "end": 19.777,
+   "beat": 4
+  },
+  {
+   "w": "comes?",
+   "start": 19.797,
+   "end": 20.42,
+   "beat": 4
+  },
+  {
+   "w": "What",
+   "start": 20.44,
+   "end": 20.657,
+   "beat": 4
+  },
+  {
+   "w": "should",
+   "start": 20.677,
+   "end": 20.817,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 20.837,
+   "end": 20.977,
+   "beat": 4
+  },
+  {
+   "w": "feel?",
+   "start": 20.997,
+   "end": 21.66,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 21.68,
+   "end": 21.8,
+   "beat": 5
+  },
+  {
+   "w": "answers",
+   "start": 21.797,
+   "end": 22.177,
+   "beat": 5
+  },
+  {
+   "w": "become",
+   "start": 22.197,
+   "end": 22.417,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 22.437,
+   "end": 22.577,
+   "beat": 5
+  },
+  {
+   "w": "written",
+   "start": 22.597,
+   "end": 22.897,
+   "beat": 5
+  },
+  {
+   "w": "specification,",
+   "start": 22.917,
+   "end": 23.9,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 23.92,
+   "end": 24.04,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 24.037,
+   "end": 24.21,
+   "beat": 5
+  },
+  {
+   "w": "fixed",
+   "start": 24.23,
+   "end": 24.51,
+   "beat": 5
+  },
+  {
+   "w": "quote,",
+   "start": 24.53,
+   "end": 25.01,
+   "beat": 5
+  },
+  {
+   "w": "approved",
+   "start": 25.03,
+   "end": 25.828,
+   "beat": 5
+  },
+  {
+   "w": "before",
+   "start": 25.848,
+   "end": 26.068,
+   "beat": 5
+  },
+  {
+   "w": "work",
+   "start": 26.088,
+   "end": 26.388,
+   "beat": 5
+  },
+  {
+   "w": "starts.",
+   "start": 26.408,
+   "end": 27.14,
+   "beat": 5
+  },
+  {
+   "w": "Then",
+   "start": 27.16,
+   "end": 27.348,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 27.368,
+   "end": 27.488,
+   "beat": 6
+  },
+  {
+   "w": "website,",
+   "start": 27.448,
+   "end": 28.07,
+   "beat": 6
+  },
+  {
+   "w": "built",
+   "start": 28.09,
+   "end": 28.308,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 28.328,
+   "end": 28.468,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 28.488,
+   "end": 28.608,
+   "beat": 6
+  },
+  {
+   "w": "blank",
+   "start": 28.568,
+   "end": 28.868,
+   "beat": 6
+  },
+  {
+   "w": "page.",
+   "start": 28.888,
+   "end": 29.55,
+   "beat": 6
+  },
+  {
+   "w": "It",
+   "start": 29.57,
+   "end": 29.69,
+   "beat": 6
+  },
+  {
+   "w": "opens",
+   "start": 29.688,
+   "end": 29.908,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 29.928,
+   "end": 30.068,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.088,
+   "end": 30.228,
+   "beat": 6
+  },
+  {
+   "w": "locked",
+   "start": 30.248,
+   "end": 30.628,
+   "beat": 6
+  },
+  {
+   "w": "door.",
+   "start": 30.648,
+   "end": 31.27,
+   "beat": 6
+  },
+  {
+   "w": "You",
+   "start": 31.29,
+   "end": 31.428,
+   "beat": 6
+  },
+  {
+   "w": "have",
+   "start": 31.448,
+   "end": 31.588,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 31.608,
+   "end": 31.748,
+   "beat": 6
+  },
+  {
+   "w": "knock.",
+   "start": 31.768,
+   "end": 32.59,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 32.61,
+   "end": 32.774,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 32.794,
+   "end": 33.63,
+   "beat": 7
+  },
+  {
+   "w": "some",
+   "start": 33.65,
+   "end": 33.894,
+   "beat": 7
+  },
+  {
+   "w": "businesses",
+   "start": 33.914,
+   "end": 34.59,
+   "beat": 7
+  },
+  {
+   "w": "fit",
+   "start": 34.61,
+   "end": 34.774,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 34.794,
+   "end": 34.914,
+   "beat": 7
+  },
+  {
+   "w": "good",
+   "start": 34.874,
+   "end": 35.094,
+   "beat": 7
+  },
+  {
+   "w": "template.",
+   "start": 35.114,
+   "end": 35.79,
+   "beat": 7
+  },
+  {
+   "w": "Some",
+   "start": 35.81,
+   "end": 36.054,
+   "beat": 7
+  },
+  {
+   "w": "need",
+   "start": 36.074,
+   "end": 36.214,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.234,
+   "end": 36.374,
+   "beat": 7
+  },
+  {
+   "w": "blank",
+   "start": 36.394,
+   "end": 36.694,
+   "beat": 7
+  },
+  {
+   "w": "page.",
+   "start": 36.714,
+   "end": 37.51,
+   "beat": 7
+  },
+  {
+   "w": "Does",
+   "start": 37.53,
+   "end": 37.654,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 37.674,
+   "end": 37.794,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 37.754,
+   "end": 38.294,
+   "beat": 8
+  },
+  {
+   "w": "feel",
+   "start": 38.314,
+   "end": 38.454,
+   "beat": 8
+  },
+  {
+   "w": "like",
+   "start": 38.474,
+   "end": 38.614,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 38.634,
+   "end": 38.774,
+   "beat": 8
+  },
+  {
+   "w": "business?",
+   "start": 38.794,
+   "end": 39.73,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 39.75,
+   "end": 39.878,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 39.898,
+   "end": 40.038,
+   "beat": 8
+  },
+  {
+   "w": "escape",
+   "start": 40.058,
+   "end": 40.438,
+   "beat": 8
+  },
+  {
+   "w": "room,",
+   "start": 40.458,
+   "end": 40.88,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 40.9,
+   "end": 41.558,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 41.578,
+   "end": 41.798,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 41.818,
+   "end": 42.118,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 42.138,
+   "end": 42.76,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 42.78,
+   "end": 42.918,
+   "beat": 8
+  },
+  {
+   "w": "custom",
+   "start": 42.938,
+   "end": 43.318,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 43.338,
+   "end": 43.93,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 43.95,
+   "end": 44.198,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 44.218,
+   "end": 44.38,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 44.4,
+   "end": 44.52,
+   "beat": 8
+  },
+  {
+   "w": "blank",
+   "start": 44.458,
+   "end": 44.758,
+   "beat": 8
+  },
+  {
+   "w": "page",
+   "start": 44.778,
+   "end": 45.078,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 45.098,
+   "end": 45.238,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 45.258,
+   "end": 45.398,
+   "beat": 8
+  },
+  {
+   "w": "business",
+   "start": 45.418,
+   "end": 45.878,
+   "beat": 8
+  },
+  {
+   "w": "alone,",
+   "start": 45.898,
+   "end": 46.41,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 46.43,
+   "end": 46.598,
+   "beat": 8
+  },
+  {
+   "w": "no",
+   "start": 46.618,
+   "end": 46.838,
+   "beat": 8
+  },
+  {
+   "w": "template,",
+   "start": 46.858,
+   "end": 47.58,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 47.6,
+   "end": 47.72,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 47.738,
+   "end": 47.94,
+   "beat": 8
+  },
+  {
+   "w": "fixed",
+   "start": 47.96,
+   "end": 48.278,
+   "beat": 8
+  },
+  {
+   "w": "written",
+   "start": 48.298,
+   "end": 48.678,
+   "beat": 8
+  },
+  {
+   "w": "quote.",
+   "start": 48.698,
+   "end": 49.36,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.38,
+   "end": 50.58,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a couch of friends with one phone, tag Example"
+   },
+   "end": 4.03
+  },
+  {
+   "i": 1,
+   "start": 4.03,
+   "word0": 13,
+   "v": {
+    "show": "a dim room with a bookcase door and a strange clock; Nico and Tess with tools"
+   },
+   "end": 10.03
+  },
+  {
+   "i": 2,
+   "start": 10.03,
+   "word0": 32,
+   "v": {
+    "show": "a phone: a plain page with three boxes"
+   },
+   "end": 14.17
+  },
+  {
+   "i": 3,
+   "start": 14.17,
+   "word0": 46,
+   "v": {
+    "show": "the friends tap the other result"
+   },
+   "end": 17.36
+  },
+  {
+   "i": 4,
+   "start": 17.36,
+   "word0": 58,
+   "v": {
+    "show": "a call; a sheet filling with lines"
+   },
+   "end": 21.68
+  },
+  {
+   "i": 5,
+   "start": 21.68,
+   "word0": 70,
+   "v": {
+    "show": "the sheet, a signature; a blank page"
+   },
+   "end": 27.16
+  },
+  {
+   "i": 6,
+   "start": 27.16,
+   "word0": 84,
+   "v": {
+    "show": "a phone: a dark page with a door and a keyhole"
+   },
+   "end": 32.61
+  },
+  {
+   "i": 7,
+   "start": 32.61,
+   "word0": 102,
+   "v": {
+    "show": "night sky, the lesson card"
+   },
+   "end": 37.53
+  },
+  {
+   "i": 8,
+   "start": 37.53,
+   "word0": 115,
+   "v": {
+    "show": "feature visuals: the specification, the fixed written quote, the custom website; then the Busier lockup"
+   },
+   "end": 51.037
+  }
+ ],
+ "hook": "They built the best escape room in the city. Their website looked like a tax office.",
+ "series": "After hours",
+ "title": "The locked door",
+ "end": {}
+}

@@ -1,0 +1,986 @@
+{
+ "duration": 55.874,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.3,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "Saturday",
+   "start": 0.54,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "morning,",
+   "start": 1.02,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "moving",
+   "start": 1.5,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "day.",
+   "start": 1.9,
+   "end": 2.58,
+   "beat": 0
+  },
+  {
+   "w": "Dario",
+   "start": 2.6,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "hauls",
+   "start": 3.18,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "junk,",
+   "start": 3.5,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.9,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 4.06,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "phone",
+   "start": 4.3,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "will",
+   "start": 4.7,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "not",
+   "start": 4.94,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "stop.",
+   "start": 5.18,
+   "end": 6.01,
+   "beat": 0
+  },
+  {
+   "w": "Every",
+   "start": 6.03,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "call",
+   "start": 6.38,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "opens",
+   "start": 6.78,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.1,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "same",
+   "start": 7.26,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "way.",
+   "start": 7.5,
+   "end": 8.13,
+   "beat": 1
+  },
+  {
+   "w": "How",
+   "start": 8.15,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "much",
+   "start": 8.3,
+   "end": 8.45,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 8.47,
+   "end": 8.61,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 8.63,
+   "end": 8.76,
+   "beat": 1
+  },
+  {
+   "w": "couch?",
+   "start": 8.78,
+   "end": 9.67,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 9.69,
+   "end": 9.84,
+   "beat": 2
+  },
+  {
+   "w": "answers",
+   "start": 9.86,
+   "end": 10.19,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 10.21,
+   "end": 10.33,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 10.34,
+   "end": 10.46,
+   "beat": 2
+  },
+  {
+   "w": "fridge",
+   "start": 10.44,
+   "end": 10.8,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 10.82,
+   "end": 10.94,
+   "beat": 2
+  },
+  {
+   "w": "his",
+   "start": 10.91,
+   "end": 11.15,
+   "beat": 2
+  },
+  {
+   "w": "back.",
+   "start": 11.17,
+   "end": 11.62,
+   "beat": 2
+  },
+  {
+   "w": "Halfway",
+   "start": 11.64,
+   "end": 12.09,
+   "beat": 2
+  },
+  {
+   "w": "up",
+   "start": 12.11,
+   "end": 12.24,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.26,
+   "end": 12.38,
+   "beat": 2
+  },
+  {
+   "w": "staircase.",
+   "start": 12.34,
+   "end": 13.27,
+   "beat": 2
+  },
+  {
+   "w": "With",
+   "start": 13.29,
+   "end": 13.41,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.38,
+   "end": 13.52,
+   "beat": 2
+  },
+  {
+   "w": "mouth",
+   "start": 13.54,
+   "end": 13.77,
+   "beat": 2
+  },
+  {
+   "w": "full",
+   "start": 13.79,
+   "end": 14.0,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 14.02,
+   "end": 14.16,
+   "beat": 2
+  },
+  {
+   "w": "sandwich.",
+   "start": 14.18,
+   "end": 15.08,
+   "beat": 2
+  },
+  {
+   "w": "Half",
+   "start": 15.1,
+   "end": 15.36,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 15.38,
+   "end": 15.52,
+   "beat": 3
+  },
+  {
+   "w": "callers",
+   "start": 15.54,
+   "end": 15.92,
+   "beat": 3
+  },
+  {
+   "w": "say",
+   "start": 15.94,
+   "end": 16.16,
+   "beat": 3
+  },
+  {
+   "w": "thanks,",
+   "start": 16.18,
+   "end": 16.62,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 16.64,
+   "end": 16.8,
+   "beat": 3
+  },
+  {
+   "w": "hang",
+   "start": 16.82,
+   "end": 17.04,
+   "beat": 3
+  },
+  {
+   "w": "up.",
+   "start": 17.06,
+   "end": 17.52,
+   "beat": 3
+  },
+  {
+   "w": "So",
+   "start": 17.54,
+   "end": 17.66,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 17.62,
+   "end": 17.76,
+   "beat": 4
+  },
+  {
+   "w": "prices",
+   "start": 17.78,
+   "end": 18.16,
+   "beat": 4
+  },
+  {
+   "w": "go",
+   "start": 18.18,
+   "end": 18.32,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 18.34,
+   "end": 18.48,
+   "beat": 4
+  },
+  {
+   "w": "his",
+   "start": 18.5,
+   "end": 18.66,
+   "beat": 4
+  },
+  {
+   "w": "booking",
+   "start": 18.68,
+   "end": 18.96,
+   "beat": 4
+  },
+  {
+   "w": "page.",
+   "start": 18.98,
+   "end": 19.59,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 19.61,
+   "end": 19.84,
+   "beat": 4
+  },
+  {
+   "w": "couch.",
+   "start": 19.86,
+   "end": 20.46,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 20.48,
+   "end": 20.64,
+   "beat": 4
+  },
+  {
+   "w": "fridge.",
+   "start": 20.66,
+   "end": 21.26,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 21.28,
+   "end": 21.44,
+   "beat": 4
+  },
+  {
+   "w": "full",
+   "start": 21.46,
+   "end": 21.76,
+   "beat": 4
+  },
+  {
+   "w": "load.",
+   "start": 21.78,
+   "end": 22.54,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 22.56,
+   "end": 22.8,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 22.82,
+   "end": 22.96,
+   "beat": 5
+  },
+  {
+   "w": "question",
+   "start": 22.98,
+   "end": 23.28,
+   "beat": 5
+  },
+  {
+   "w": "answers",
+   "start": 23.3,
+   "end": 23.76,
+   "beat": 5
+  },
+  {
+   "w": "itself.",
+   "start": 23.78,
+   "end": 24.57,
+   "beat": 5
+  },
+  {
+   "w": "Under",
+   "start": 24.59,
+   "end": 24.8,
+   "beat": 5
+  },
+  {
+   "w": "each",
+   "start": 24.82,
+   "end": 25.05,
+   "beat": 5
+  },
+  {
+   "w": "price,",
+   "start": 25.07,
+   "end": 25.68,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 25.7,
+   "end": 25.84,
+   "beat": 5
+  },
+  {
+   "w": "button,",
+   "start": 25.86,
+   "end": 26.4,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 26.42,
+   "end": 26.56,
+   "beat": 5
+  },
+  {
+   "w": "his",
+   "start": 26.58,
+   "end": 26.8,
+   "beat": 5
+  },
+  {
+   "w": "real",
+   "start": 26.82,
+   "end": 27.12,
+   "beat": 5
+  },
+  {
+   "w": "open",
+   "start": 27.14,
+   "end": 27.44,
+   "beat": 5
+  },
+  {
+   "w": "times.",
+   "start": 27.46,
+   "end": 28.29,
+   "beat": 5
+  },
+  {
+   "w": "By",
+   "start": 28.31,
+   "end": 28.5,
+   "beat": 6
+  },
+  {
+   "w": "noon,",
+   "start": 28.52,
+   "end": 29.21,
+   "beat": 6
+  },
+  {
+   "w": "three",
+   "start": 29.23,
+   "end": 29.48,
+   "beat": 6
+  },
+  {
+   "w": "couches",
+   "start": 29.5,
+   "end": 29.94,
+   "beat": 6
+  },
+  {
+   "w": "have",
+   "start": 29.96,
+   "end": 30.1,
+   "beat": 6
+  },
+  {
+   "w": "booked",
+   "start": 30.12,
+   "end": 30.5,
+   "beat": 6
+  },
+  {
+   "w": "themselves.",
+   "start": 30.52,
+   "end": 31.34,
+   "beat": 6
+  },
+  {
+   "w": "Dario",
+   "start": 31.36,
+   "end": 32.02,
+   "beat": 6
+  },
+  {
+   "w": "has",
+   "start": 32.04,
+   "end": 32.18,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 32.2,
+   "end": 32.34,
+   "beat": 6
+  },
+  {
+   "w": "said",
+   "start": 32.36,
+   "end": 32.58,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 32.6,
+   "end": 32.74,
+   "beat": 6
+  },
+  {
+   "w": "word",
+   "start": 32.76,
+   "end": 33.06,
+   "beat": 6
+  },
+  {
+   "w": "once.",
+   "start": 33.08,
+   "end": 33.89,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 33.91,
+   "end": 34.03,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 34.04,
+   "end": 34.74,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 34.76,
+   "end": 34.98,
+   "beat": 7
+  },
+  {
+   "w": "everyone",
+   "start": 35.0,
+   "end": 35.46,
+   "beat": 7
+  },
+  {
+   "w": "asks",
+   "start": 35.48,
+   "end": 35.78,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 35.8,
+   "end": 35.94,
+   "beat": 7
+  },
+  {
+   "w": "same",
+   "start": 35.96,
+   "end": 36.26,
+   "beat": 7
+  },
+  {
+   "w": "question,",
+   "start": 36.28,
+   "end": 37.01,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 37.03,
+   "end": 37.488,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 37.508,
+   "end": 37.648,
+   "beat": 7
+  },
+  {
+   "w": "once,",
+   "start": 37.668,
+   "end": 38.048,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 38.068,
+   "end": 38.288,
+   "beat": 7
+  },
+  {
+   "w": "writing.",
+   "start": 38.308,
+   "end": 38.94,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 38.96,
+   "end": 39.168,
+   "beat": 8
+  },
+  {
+   "w": "question",
+   "start": 39.188,
+   "end": 39.568,
+   "beat": 8
+  },
+  {
+   "w": "do",
+   "start": 39.588,
+   "end": 39.728,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 39.748,
+   "end": 39.888,
+   "beat": 8
+  },
+  {
+   "w": "answer",
+   "start": 39.908,
+   "end": 40.368,
+   "beat": 8
+  },
+  {
+   "w": "forty",
+   "start": 40.388,
+   "end": 40.688,
+   "beat": 8
+  },
+  {
+   "w": "times",
+   "start": 40.708,
+   "end": 40.928,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.948,
+   "end": 41.088,
+   "beat": 8
+  },
+  {
+   "w": "day?",
+   "start": 41.108,
+   "end": 41.61,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 41.63,
+   "end": 41.75,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.668,
+   "end": 41.808,
+   "beat": 8
+  },
+  {
+   "w": "junk",
+   "start": 41.828,
+   "end": 42.128,
+   "beat": 8
+  },
+  {
+   "w": "removal",
+   "start": 42.148,
+   "end": 42.528,
+   "beat": 8
+  },
+  {
+   "w": "company,",
+   "start": 42.548,
+   "end": 43.11,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 43.13,
+   "end": 43.728,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 43.748,
+   "end": 43.888,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 43.908,
+   "end": 44.208,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 44.228,
+   "end": 44.89,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 44.91,
+   "end": 45.03,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 45.05,
+   "end": 45.43,
+   "beat": 8
+  },
+  {
+   "w": "page",
+   "start": 45.45,
+   "end": 45.67,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 45.69,
+   "end": 45.81,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 45.77,
+   "end": 45.91,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 45.93,
+   "end": 46.39,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 46.41,
+   "end": 46.55,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.57,
+   "end": 46.69,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 46.65,
+   "end": 47.35,
+   "beat": 8
+  },
+  {
+   "w": "prices",
+   "start": 47.37,
+   "end": 47.99,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.01,
+   "end": 48.15,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 48.17,
+   "end": 48.47,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 48.49,
+   "end": 48.87,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 48.89,
+   "end": 49.45,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 49.47,
+   "end": 49.67,
+   "beat": 8
+  },
+  {
+   "w": "each",
+   "start": 49.69,
+   "end": 49.92,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 49.94,
+   "end": 50.31,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 50.33,
+   "end": 50.55,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 50.57,
+   "end": 50.74,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 50.76,
+   "end": 50.88,
+   "beat": 8
+  },
+  {
+   "w": "phone.",
+   "start": 50.89,
+   "end": 51.46,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.48,
+   "end": 52.68,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a street on moving day, a truck, Dario carrying a chair, tag Example"
+   },
+   "end": 6.03
+  },
+  {
+   "i": 1,
+   "start": 6.03,
+   "word0": 15,
+   "v": {
+    "show": "his phone ringing in his pocket; a couch on a lawn"
+   },
+   "end": 9.69
+  },
+  {
+   "i": 2,
+   "start": 9.69,
+   "word0": 26,
+   "v": {
+    "show": "Dario with a fridge on a dolly, the phone at his ear"
+   },
+   "end": 15.1
+  },
+  {
+   "i": 3,
+   "start": 15.1,
+   "word0": 44,
+   "v": {
+    "show": "his phone: call ended, call ended"
+   },
+   "end": 17.54
+  },
+  {
+   "i": 4,
+   "start": 17.54,
+   "word0": 52,
+   "v": {
+    "show": "a phone: three services, three prices"
+   },
+   "end": 22.56
+  },
+  {
+   "i": 5,
+   "start": 22.56,
+   "word0": 67,
+   "v": {
+    "show": "the page: a Book button, times"
+   },
+   "end": 28.31
+  },
+  {
+   "i": 6,
+   "start": 28.31,
+   "word0": 82,
+   "v": {
+    "show": "his phone: three bookings; Dario eating his sandwich in peace"
+   },
+   "end": 33.91
+  },
+  {
+   "i": 7,
+   "start": 33.91,
+   "word0": 96,
+   "v": {
+    "show": "open sky, the lesson card"
+   },
+   "end": 38.96
+  },
+  {
+   "i": 8,
+   "start": 38.96,
+   "word0": 109,
+   "v": {
+    "show": "feature visuals: the booking page with services and prices, real open times, the booking on the phone and calendar; then the Busier lockup"
+   },
+   "end": 53.074
+  }
+ ],
+ "hook": "He answered the same question forty times a day. The answer had not changed in two years.",
+ "series": "After hours",
+ "title": "How much for a couch",
+ "end": {}
+}

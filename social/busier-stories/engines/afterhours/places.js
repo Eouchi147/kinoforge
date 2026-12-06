@@ -151,6 +151,7 @@ const ROOM_WALL = {
   living: ['#233049', '#b98a76', '#eadfcd'],
   study: ['#27324a', '#b9937c', '#e6ddcb'],
   hall: ['#2c3350', '#c9a68e', '#efe6d6'],
+  escape: ['#1b1828', '#2c2540', '#3a3150'],
 };
 export function room(P) {
   const s = P.set, tod = P.tod, t = P.t, v = s.variant || 'kitchen';
@@ -176,6 +177,7 @@ export function room(P) {
   if (v === 'living') living(P, wall, floorY);
   if (v === 'study') study(P, wall, floorY);
   if (v === 'hall') hall(P, wall, floorY);
+  if (v === 'escape') escapeRoom(P, wall, floorY);
   boxes(P);
   // ambient night tint over the whole room, lifted by lamps
   if (s.lamp !== undefined || v) {
@@ -446,10 +448,10 @@ function living(P, wall, floorY) {
       for (let i = 0; i < n; i++) { const u = i / (n - 1), cx = x0 + i * 58, cy = y0 + 60 * u * (1 - u) + 4, k = sT < 0 ? 0 : E.out(clamp((sT - i * 0.22) / 0.35));
         if (k < 1) { c.save(); c.translate(cx, cy); c.rotate(Math.sin(t * 1.3 + i) * 0.05); c.scale(1 - k, 1 - k); fillRR(-20, 0, 40, 54, 4, tc(shade(cols[i % 6], -0.45), shade(cols[i % 6], -0.1), cols[i % 6], tod)); fillRR(-12, 14, 24, 6, 3, rgba('#000', 0.18)); c.restore(); }
         if (k > 0) { c.save(); c.translate(cx, cy + 26); c.scale(k, k); glow(0, 0, 70, '#ffd36b', 0.5); const pts = []; for (let j = 0; j < 10; j++) { const a = -Math.PI / 2 + j * Math.PI / 5, r2 = j % 2 ? 11 : 26; pts.push(Math.cos(a) * r2, Math.sin(a) * r2); } poly(pts, '#f2c94c'); c.restore(); } } }
-    // bookshelf
-    fillRR(820, 360, 300, 820, 10, tc('#3a3040', '#8a6a5a', '#a88468', tod));
+    // bookshelf (a `fireplace` takes its place)
+    if (!s.fireplace) fillRR(820, 360, 300, 820, 10, tc('#3a3040', '#8a6a5a', '#a88468', tod));
     const r = rng(8);
-    for (let sh = 0; sh < 4; sh++) {
+    for (let sh = 0; sh < (s.fireplace ? 0 : 4); sh++) {
       const y = 400 + sh * 190;
       c.fillStyle = rgba('#000', 0.3); c.fillRect(836, y + 150, 268, 14);
       let x = 846;
@@ -461,6 +463,13 @@ function living(P, wall, floorY) {
     poly([500, 520, 620, 520, 595, 440, 525, 440], tc('#e9d9bb', '#f2e0c4', '#f6ecd8', tod));
     if (on) { beam(560, 520, 120, 600, 700, '#ffc978', 0.16); glow(560, 500, 520, '#ffc978', 0.3); }
     frameArt(300, 860, 160, 110, tc('#4a5a8a', '#d98a6a', '#9fd0c8', tod), '#ffd790', tod);
+    // `fireplace: true`: river stone from floor to ceiling, a wood mantel, a fire in the firebox (`fire: false` for a cold one)
+    if (s.fireplace) { const fx = 700, fw = 380, rs = rng(17), cols = [tc('#3c3a44', '#8a8378', '#a39c90', tod), tc('#46424a', '#a39684', '#beb09c', tod), tc('#34323c', '#787068', '#8d867e', tod), tc('#403a40', '#94826e', '#ad9880', tod)];
+      fillRR(fx - 8, -400, fw + 16, floorY + 400, 6, tc('#22202a', '#5a544e', '#6e6860', tod));
+      for (let yy = -390; yy < floorY - 20; yy += 62) { let x = fx - rs() * 30; while (x < fx + fw - 10) { const w = 64 + rs() * 64, ww = Math.min(w - 8, fx + fw - x - 2); if (ww > 18) fillRR(Math.max(fx, x), yy, ww - Math.max(0, fx - x), 52, 22, cols[Math.floor(rs() * 4)]); x += w; } }
+      fillRR(fx + 70, 960, fw - 140, floorY - 960, 26, '#16110f'); fillRR(fx + 70, floorY - 30, fw - 140, 30, 0, '#16110f');
+      if (s.fire !== false) { glow(fx + fw / 2, floorY - 60, 300, '#ff9a3a', 0.5 + 0.08 * Math.sin(t * 6)); for (let i = 0; i < 3; i++) { const bx = fx + fw / 2 - 60 + i * 60, hh = 110 + 30 * Math.sin(t * (7 + i * 2) + i); poly([bx - 40, floorY - 14, bx - 14, floorY - 14 - hh * 0.6, bx, floorY - 14 - hh, bx + 16, floorY - 14 - hh * 0.55, bx + 40, floorY - 14], i === 1 ? '#ffd36b' : '#ff9a3a'); } fillRR(fx + 110, floorY - 26, fw - 220, 22, 10, '#3a2a22'); }
+      fillRR(fx - 34, 880, fw + 68, 44, 8, tc('#2e221c', '#6a4a34', '#7d5a40', tod)); fillRR(fx - 34, 880, fw + 68, 12, 6, tc('#3a2c24', '#84603f', '#9a7450', tod)); }
     // `thermo: true`: a round thermostat, blue while the house is cold (`cold`), orange after `thermo:warm`
     if (s.thermo) {
       const wT = S.since('thermo:warm'), wk = s.warm ? 1 : wT >= 0 ? E.inOut(clamp(wT / 1.4)) : 0, col = mix('#5aa0ff', '#ff8a3a', wk);
@@ -473,7 +482,7 @@ function living(P, wall, floorY) {
     c.fillStyle = rgba('#6fa0ff', 0.13 * (1 - wk)); c.fillRect(-600, -400, 2300, 2700);
     if (wk > 0) { c.fillStyle = rgba('#ffb060', 0.09 * wk); c.fillRect(-600, -400, 2300, 2700); }
   });
-  P.layer(0.96, () => {
+  if (!s.noSofa) P.layer(0.96, () => {
     softShadow(560, floorY + 20, 420, 24, 0.4);
     fillRR(240, 1000, 640, 240, 40, sofa);
     fillRR(200, 1060, 100, 190, 34, shade(sofa, -0.1)); fillRR(820, 1060, 100, 190, 34, shade(sofa, -0.1));
@@ -766,6 +775,23 @@ export function street(P) {
   if (s.van) van(P, s.van);
   if (s.van2) van(P, { id: 'van2', ...s.van2 }); // a second van with its own events `van2:arrive`, `van2:leave`
   if (s.car) car(P, s.car);
+  // `junk: [{kind: "couch" "fridge", x, y, z, color, tilt}]`: things at the kerb on moving day (a fridge with `dolly: true` leans on a hand truck)
+  for (const q of s.junk || []) P.layer(q.z ?? 0.99, () => { const x = q.x, y = q.y ?? 1640;
+    if (q.kind === 'couch') { const col = q.color || '#8a6f8f', cc = tc(shade(col, -0.5), shade(col, -0.12), col, tod); softShadow(x, y + 4, 230, 16, 0.3);
+      fillRR(x - 190, y - 190, 380, 150, 34, cc); fillRR(x - 220, y - 140, 80, 140, 28, shade(cc, -0.1)); fillRR(x + 140, y - 140, 80, 140, 28, shade(cc, -0.1)); fillRR(x - 150, y - 110, 150, 62, 20, shade(cc, 0.08)); fillRR(x, y - 110, 150, 62, 20, shade(cc, 0.08)); fillRR(x - 190, y - 50, 380, 44, 12, shade(cc, -0.16)); fillRR(x - 176, y - 10, 22, 14, 3, '#2b2f3c'); fillRR(x + 154, y - 10, 22, 14, 3, '#2b2f3c'); }
+    else { const w = tc('#7d8698', '#d6dae2', '#f1f3f6', tod); c.save(); c.translate(x, y); c.rotate(q.tilt ?? (q.dolly ? -0.16 : 0)); softShadow(0, 4, 110, 12, 0.3);
+      if (q.dolly) { line(96, 0, 96, -330, '#d9483b', 10); line(60, -2, 110, -2, '#d9483b', 12); circle(98, -14, 22, '#2b2f3c'); circle(98, -14, 8, '#8d97a3'); }
+      fillRR(-84, -350, 168, 350, 12, w); fillRR(-84, -350, 168, 112, 12, shade(w, 0.04)); line(-84, -238, 84, -238, shade(w, -0.2), 4); fillRR(-66, -290, 10, 40, 4, shade(w, -0.3)); fillRR(-66, -220, 10, 70, 4, shade(w, -0.3)); c.restore(); } });
+  // `scaffold: {x, y, w, h, stack}`: two bays of scaffolding with a plank deck at `y - h` (a figure stands there); `stack: true` adds a stone chimney up the wall beside it
+  if (s.scaffold) P.layer(s.scaffold.z ?? 1, () => { const q = s.scaffold, x = q.x ?? 260, y = q.y ?? 1640, w = q.w ?? 420, h = q.h ?? 420, pole = tc('#4a5060', '#8d97a3', '#a9b2bd', tod), wood = tc('#5a4636', '#b98a5e', '#d6a56e', tod);
+    if (q.stack) { const sx = x + w + 20, sw = 190, rs = rng(23), cols = [tc('#3c3a44', '#8a8378', '#a39c90', tod), tc('#46424a', '#a39684', '#beb09c', tod), tc('#34323c', '#787068', '#8d867e', tod)]; fillRR(sx - 6, 250, sw + 12, y - 250, 6, tc('#22202a', '#5a544e', '#6e6860', tod));
+      for (let yy = 258; yy < y - 30; yy += 56) { let xx = sx - rs() * 20; while (xx < sx + sw - 8) { const ww = 56 + rs() * 50, w2 = Math.min(ww - 7, sx + sw - xx); if (w2 > 16) fillRR(Math.max(sx, xx), yy, w2 - Math.max(0, sx - xx), 48, 20, cols[Math.floor(rs() * 3)]); xx += ww; } } fillRR(sx - 16, 232, sw + 32, 30, 6, tc('#22202a', '#5a544e', '#6e6860', tod)); }
+    for (const px of [x, x + w / 2, x + w]) line(px, y, px, y - h - 190, pole, 12);
+    const tiers = Math.max(1, Math.round(h / 380)), th = h / tiers; // one cross-braced tier for every 380 or so of height
+    for (let k2 = 0; k2 < tiers; k2++) { const y1 = y - k2 * th - 20, y2 = y - (k2 + 1) * th + 30; for (const [x1, x2] of [[x, x + w / 2], [x + w / 2, x + w]]) { line(x1, y1, x2, y2, rgba(pole, 0.8), 7); line(x2, y1, x1, y2, rgba(pole, 0.8), 7); } if (k2) line(x - 10, y - k2 * th, x + w + 10, y - k2 * th, pole, 8); }
+    line(x - 10, y - h - 180, x + w + 10, y - h - 180, pole, 9); line(x - 10, y - h - 96, x + w + 10, y - h - 96, pole, 7);
+    fillRR(x - 26, y - h, w + 52, 22, 5, wood); fillRR(x - 26, y - h, w + 52, 7, 4, shade(wood, 0.1));
+    for (const px of [x, x + w]) fillRR(px - 22, y - 8, 44, 12, 3, shade(pole, -0.3)); });
   // `stump: {x, y, z}` a tree stump on the grass, rings on top
   if (s.stump) P.layer(s.stump.z ?? 0.99, () => {
     const q = s.stump, x = q.x ?? 700, y = q.y ?? 1440, w = tc('#3a2c28', '#7a5a44', '#8f6a4c', P.tod);
@@ -1535,6 +1561,29 @@ function pestBench(P, gx, cy) {
   fillRR(gx, cy - 70, 190, 70, 8, '#c9a57a'); fillRR(gx, cy - 70, 190, 16, 6, shade('#c9a57a', -0.2));
   c.strokeStyle = '#8d97a3'; c.lineWidth = 5; for (let i = 0; i < 4; i++) { c.beginPath(); c.arc(gx + 30 + i * 44, cy - 72, 16, Math.PI, 0); c.stroke(); }
   c.save(); c.translate(gx + 290, cy - 6); c.transform(1, 0, -0.25, 0.6, 0, 0); fillRR(-60, -120, 120, 150, 8, '#7a5a44'); fillRR(-50, -104, 100, 126, 4, '#fbf6ec'); bars(-36, -84, [70, 52, 64, 40], 8, 18, '#c9bfae'); fillRR(-24, -128, 48, 20, 6, '#8d97a3'); c.restore();
+}
+// an escape room (`room` `variant: "escape"`): a bookcase that is a secret door (ajar, light behind it; event `door:open` swings it), a wall clock whose hands run backwards, a chest with a padlock, a key on a hook, one hanging bulb
+function escapeRoom(P, wall, floorY) {
+  const s = P.set, tod = P.tod, t = P.t, S = P.S;
+  P.layer(0.9, () => {
+    const oT = S.since('door:open'), ok = oT >= 0 ? E.inOut(clamp(oT / 1.2)) : 0, gap = 26 + 90 * ok, wood = '#3a2a24';
+    // light from behind the bookcase door
+    glow(470 + gap / 2, 820, 420, '#ffb45e', 0.25 + 0.3 * ok); fillRR(470, 420, gap, floorY - 420, 4, '#ffcf80');
+    fillRR(140, 400, 330, floorY - 400, 8, wood); const r = rng(14);
+    for (let sh = 0; sh < 4; sh++) { const y = 440 + sh * 196; c.fillStyle = rgba('#000', 0.35); c.fillRect(158, y + 150, 294, 14); let x = 166;
+      while (x < 430) { const w = 18 + r() * 22, h = 84 + r() * 54; fillRR(x, y + 150 - h, w, h, 3, r.pick(['#6a3a3a', '#8a6a3a', '#2f5a5a', '#c9bfae', '#4a3a6a', '#3a5a3a'])); x += w + 4; } }
+    fillRR(134, 392, 342, 16, 5, shade(wood, 0.2));
+    // the clock that runs backwards
+    const cx = 700, cy = 520; circle(cx, cy, 124, '#0e0c16'); circle(cx, cy, 112, '#efe6d0'); for (let i = 0; i < 12; i++) { const a = i * TAU / 12; line(cx + Math.cos(a) * 92, cy + Math.sin(a) * 92, cx + Math.cos(a) * 104, cy + Math.sin(a) * 104, '#2b2f3c', i % 3 ? 4 : 8); }
+    const am = -t * 1.6, ah = -t * 0.14 + 1; line(cx, cy, cx + Math.cos(ah) * 56, cy + Math.sin(ah) * 56, '#2b2f3c', 10); line(cx, cy, cx + Math.cos(am) * 88, cy + Math.sin(am) * 88, '#b5443a', 6); circle(cx, cy, 9, '#2b2f3c');
+    // a key on a hook
+    circle(930, 640, 7, '#8d97a3'); line(930, 640, 930, 690, '#8d97a3', 3); c.strokeStyle = '#f2c94c'; c.lineWidth = 7; c.beginPath(); c.arc(930, 708, 16, 0, TAU); c.stroke(); line(930, 724, 930, 780, '#f2c94c', 7); line(930, 760, 946, 760, '#f2c94c', 6); line(930, 778, 944, 778, '#f2c94c', 6);
+    // the chest and its padlock
+    softShadow(900, floorY + 6, 170, 14, 0.4); fillRR(780, floorY - 150, 240, 150, 12, '#5a3a2a'); fillRR(780, floorY - 150, 240, 56, 12, '#6a4430'); fillRR(800, floorY - 150, 18, 150, 0, '#8a6a3a'); fillRR(982, floorY - 150, 18, 150, 0, '#8a6a3a');
+    c.strokeStyle = '#c9c9cf'; c.lineWidth = 8; c.beginPath(); c.arc(900, floorY - 98, 16, Math.PI, 0); c.stroke(); fillRR(878, floorY - 98, 44, 38, 6, '#f2c94c'); circle(900, floorY - 80, 5, '#2b2f3c');
+    // one hanging bulb
+    line(560, -400, 560, 250, '#0e0c16', 5); glow(560, 280, 380, '#ffd9a0', 0.32 + 0.04 * Math.sin(t * 3)); circle(560, 280, 24, '#fff2c8');
+  });
 }
 // an upholstery workshop (`variant: "upholstery"`): fabric rolls on a rack, a board of swatches, an armchair on the bench
 function upholWall(P) {

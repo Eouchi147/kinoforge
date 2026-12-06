@@ -78,6 +78,6 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-autoglass-guess` | The guess | auto glass | D | built | an AI receptionist that answers every call and books the work, and the calls, chats and bookings caught for you each month, shown as an estimated dollar value in your report |
 | `ah-chimney-four-reviews` | Twenty years, four reviews | chimney sweep | F | built | every customer who books asked for a review after their appointment, and your past customers asked the same way, once, by email |
 | `ah-windows-caller-three` | Caller number three | window and door installer | A | built | your own website, where every request is saved and sent to you, and your customer list stays yours: deleted on request, never sold or shared |
-| `ah-junk-how-much` | How much for a couch | junk removal | D | script | a booking page on your website with your services, prices and real open times, and each booking sent to your phone |
-| `ah-escape-blank-page` | The locked door | escape room | F | script | a custom website, built from a blank page for your business alone, with no template, from a fixed written quote |
-| `ah-mason-one-photo` | One photo | stonemason | A | script | a website built for you, with your services, photos and words, and small website changes made for you on request, up to two a month |
+| `ah-junk-how-much` | How much for a couch | junk removal | D | built | a booking page on your website with your services, prices and real open times, and each booking sent to your phone |
+| `ah-escape-blank-page` | The locked door | escape room | F | built | a custom website, built from a blank page for your business alone, with no template, from a fixed written quote |
+| `ah-mason-one-photo` | One photo | stonemason | A | built | a website built for you, with your services, photos and words, and small website changes made for you on request, up to two a month |
