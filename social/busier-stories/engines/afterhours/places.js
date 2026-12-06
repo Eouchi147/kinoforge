@@ -84,7 +84,7 @@ function floor(P, y0, cols, z = 0.98, pattern = 'planks') {
         }
         y += h; h *= 1.28; row++;
       }
-    } else {
+    } else if (pattern !== 'plain') {
       c.strokeStyle = rgba('#000000', 0.12); c.lineWidth = 3;
       for (let k = -14; k <= 14; k++) { c.beginPath(); c.moveTo(540 + k * 70, y0); c.lineTo(540 + k * 230, 1980); c.stroke(); }
     }
@@ -147,6 +147,8 @@ const ROOM_WALL = {
   kitchen: ['#22385a', '#c98f7f', '#e9dccb'],
   bedroom: ['#2a2148', '#c88aa0', '#f0dcd2'],
   living: ['#233049', '#b98a76', '#eadfcd'],
+  study: ['#27324a', '#b9937c', '#e6ddcb'],
+  hall: ['#2c3350', '#c9a68e', '#efe6d6'],
 };
 export function room(P) {
   const s = P.set, tod = P.tod, t = P.t, v = s.variant || 'kitchen';
@@ -165,10 +167,13 @@ export function room(P) {
     c.fillStyle = shade(wall, -0.3); c.fillRect(-600, floorY - 34, 2300, 34);
   });
   const fl = v === 'kitchen' ? [tc('#2a3a52', '#9a8a7e', '#e6ddd0', tod), tc('#1a2236', '#5e4e4a', '#c9bba8', tod)] : [tc('#2a2f48', '#7d5a4e', '#c7a27e', tod), tc('#161a2c', '#4e3a37', '#a57e5d', tod)];
-  floor(P, floorY, fl, 0.92, v === 'kitchen' ? 'checker' : 'planks');
+  if (v === 'hall') floor(P, floorY, [tc('#3a4060', '#cdb9a6', s.carpet || '#e7ddcd', tod), tc('#22263c', '#9d8a7a', shade(s.carpet || '#e7ddcd', -0.14), tod)], 0.92, 'plain');
+  else floor(P, floorY, fl, 0.92, v === 'kitchen' ? 'checker' : 'planks');
   if (v === 'kitchen') kitchen(P, wall, floorY);
   if (v === 'bedroom') bedroom(P, wall, floorY);
   if (v === 'living') living(P, wall, floorY);
+  if (v === 'study') study(P, wall, floorY);
+  if (v === 'hall') hall(P, wall, floorY);
   boxes(P);
   // ambient night tint over the whole room, lifted by lamps
   if (s.lamp !== undefined || v) {
@@ -435,8 +440,132 @@ function living(P, wall, floorY) {
   });
 }
 
+// a tutor's study: a whiteboard of sums (shapes, no figures), a wall calendar whose page turns (`month`, `month2`,
+// event `cal:flip`), sticky notes that land on the wall (`notes`, events `note:0`..), a desk in front of the figure
+// (a figure at `y: 1300, z: 0.95` stands behind it), a laptop and a phone that light up (`laptop:on`, `dphone:on`)
+function study(P, wall, floorY) {
+  const s = P.set, tod = P.tod, t = P.t, S = P.S;
+  const ink = '#33415f';
+  P.layer(0.9, () => {
+    windowView(P, -160, 380, 300, 420, { seed: 44 });
+    // whiteboard
+    fillRR(230, 330, 560, 380, 12, '#c9c3b8'); fillRR(244, 344, 532, 352, 6, '#fbf9f3');
+    c.strokeStyle = ink; c.lineWidth = 6; c.lineCap = 'round'; c.lineJoin = 'round';
+    c.beginPath(); c.moveTo(290, 640); c.lineTo(290, 400); c.moveTo(290, 640); c.lineTo(500, 640); c.stroke();
+    c.strokeStyle = s.accent || '#e07a2f'; c.beginPath(); c.moveTo(300, 420); c.quadraticCurveTo(390, 800, 490, 420); c.stroke();
+    c.strokeStyle = ink; c.beginPath(); c.moveTo(560, 620); c.lineTo(740, 620); c.lineTo(740, 470); c.closePath(); c.stroke();
+    c.strokeRect(718, 598, 22, 22);
+    bars(560, 392, [150, 110], 10, 22, rgba(ink, 0.55));
+    line(600, 530, 624, 530, s.accent || '#e07a2f', 6); line(612, 518, 612, 542, s.accent || '#e07a2f', 6);
+    fillRR(250, 700, 520, 14, 4, '#b0a99c'); fillRR(300, 688, 60, 12, 4, '#d9483b'); fillRR(380, 688, 60, 12, 4, ink);
+    // wall calendar: the page lifts and the next month shows
+    const fT = S.since('cal:flip'), fk = fT >= 0 ? E.inOut(clamp(fT / 0.6)) : 0;
+    const cx = 850, cy = 360, cw = 200, ch = 250;
+    const pageOf = (label) => {
+      fillRR(cx, cy, cw, ch, 8, '#fbf6ec'); fillRR(cx, cy, cw, 62, 8, '#d9483b');
+      if (label) text(label, cx + cw / 2, cy + 42, { size: 28, weight: 700, color: '#ffffff', align: 'center' });
+      for (let i = 0; i < 20; i++) fillRR(cx + 18 + (i % 5) * 35, cy + 82 + Math.floor(i / 5) * 40, 24, 24, 5, '#e4ded2');
+    };
+    pageOf(fk > 0 ? s.month2 : s.month);
+    if (fk > 0 && fk < 1) { c.save(); c.translate(cx, cy); c.transform(1, 0, 0, 1 - fk * 1.6, 0, 0); c.translate(-cx, -cy); c.globalAlpha = 1 - fk * 0.4; pageOf(s.month); c.restore(); }
+    circle(cx + cw / 2, cy - 8, 8, '#8d97a3');
+    // sticky notes left waiting on the wall
+    for (let i = 0; i < (s.notes || 0); i++) {
+      const nT = s.notesUp || i < (s.notes0 || 0) ? 9 : S.since('note:' + i); if (nT < 0) continue;
+      const pk = spring(nT, 2.6, 0.5), nx = 770 + i * 84, ny = 650 + (i % 2) * 30;
+      c.save(); c.translate(nx + 40, ny + 40); c.rotate((i - 1) * 0.07); c.scale(pk, pk);
+      fillRR(-40, -40, 80, 80, 3, '#f6d84a'); bars(-26, -20, [52, 38, 46], 7, 12, '#8a7420'); c.restore();
+    }
+    pendant(P, 520, -400, 560, s.lamp === 'off' ? 0 : 1 - clamp(tod * 1.4) * 0.7);
+  });
+  // the desk in front of the tutor
+  P.layer(1.0, () => {
+    const dy = 1040, wood = tc('#4a3a34', '#9a7458', '#b98a62', tod);
+    softShadow(540, 1520, 560, 30, 0.35);
+    fillRR(120, dy + 30, 840, 470, 10, shade(wood, -0.2)); fillRR(150, dy + 70, 380, 180, 10, shade(wood, -0.08)); fillRR(550, dy + 70, 380, 180, 10, shade(wood, -0.08));
+    fillRR(310, dy + 150, 60, 14, 7, '#d9cbb4'); fillRR(710, dy + 150, 60, 14, 7, '#d9cbb4');
+    fillRR(90, dy, 900, 40, 8, wood);
+    // a stack of books, a mug of pens
+    [['#3f8a96', 170], ['#d9624a', 150], ['#e2ad4b', 160]].forEach(([col, w], i) => fillRR(150, dy - 34 - i * 34, w, 32, 5, col));
+    fillRR(900, dy - 70, 56, 70, 8, '#f3ead6'); line(916, dy - 70, 910, dy - 120, '#d9483b', 7); line(932, dy - 70, 938, dy - 126, ink, 7);
+    // laptop seen from behind; its rim glows when mail lands
+    const lT = S.since('laptop:on'), lk = lT >= 0 ? clamp(lT / 0.3) : (s.laptopOn ? 1 : 0);
+    if (lk > 0) glow(760, dy - 100, 260, '#9cc4ff', 0.4 * lk);
+    poly([660, dy, 670, dy - 170, 850, dy - 170, 860, dy], tc('#3a4050', '#7d8494', '#9aa3b2', tod)); circle(760, dy - 86, 14, rgba('#ffffff', 0.5));
+    if (lk > 0) { c.strokeStyle = rgba('#bfe0ff', 0.9 * lk); c.lineWidth = 5; c.beginPath(); c.moveTo(670, dy - 170); c.lineTo(850, dy - 170); c.stroke(); }
+    fillRR(630, dy - 8, 260, 12, 5, tc('#2b3040', '#666e7e', '#828b9a', tod));
+    // a phone lying on the desk
+    const pT = S.since('dphone:on'), pk = pT >= 0 ? clamp(pT / 0.3) : (s.phoneOn ? 1 : 0), sh = pT >= 0 && pT < 1.2 ? Math.sin(t * 50) * 3 : 0;
+    const phx = s.phoneX ?? 570;
+    if (pk > 0) glow(phx, dy - 10, 150, '#a8f0c8', 0.4 * pk);
+    c.save(); c.translate(phx + sh, dy - 6); c.transform(1, 0, -0.5, 0.35, 0, 0); fillRR(-36, -70, 72, 140, 12, '#1d1f29'); fillRR(-30, -62, 60, 124, 8, mix('#2b3040', '#d8ffe8', pk)); c.restore();
+  });
+}
+// a hallway: a front door, a hall table with a phone on it, a staircase with a runner, pictures up the wall;
+// `stain` 0..1 a dark mark at the foot of the stairs (event `stain:gone` lifts it), `machine: x` a carpet machine
+// and its coiled hose, `doorOpen` 0..1
+function hall(P, wall, floorY) {
+  const s = P.set, tod = P.tod, t = P.t, S = P.S;
+  const wood = tc('#3a2f33', '#8a6a55', '#a67c5b', tod), white = tc('#5a6078', '#e2d3c2', '#f6f1e8', tod);
+  const run = s.runner || tc('#3a3a5c', '#9a6a66', '#b5544f', tod);
+  P.layer(0.9, () => {
+    // front door on the left, daylight in its glass
+    fillRR(-150, 500, 320, 760, 8, white); fillRR(-126, 524, 272, 716, 6, s.door || tc('#2a3f52', '#4f7a80', '#3f8a96', tod));
+    c.save(); rr(-70, 580, 160, 200, 80); c.clip(); c.fillStyle = vgrad(580, 780, [tc('#1d2a50', '#f0b08a', '#bfe2f2', tod), tc('#2f3f6e', '#ffd9a0', '#f7ecd4', tod)]); c.fillRect(-70, 580, 160, 200); c.restore();
+    line(10, 580, 10, 780, white, 8); circle(110, 920, 14, '#e2ad4b');
+    if (tod > 0.6) beam(10, 780, 150, 520, 520, '#fff1c8', 0.1);
+    // coat hooks and a mirror
+    fillRR(230, 560, 250, 16, 6, wood); for (let i = 0; i < 3; i++) circle(270 + i * 86, 584, 9, '#8d97a3');
+    poly([252, 590, 300, 590, 318, 800, 240, 800], tc('#3a4a6a', '#7a7a9a', '#5b6ee1', tod));
+    if (tod < 0.75) pendant(P, 380, -400, 540, 1 - clamp(tod * 1.3));
+    // pictures climbing with the stairs
+    for (let i = 0; i < 3; i++) frameArt(700 + i * 150, 560 - i * 110, 96, 76, ['#9fd0c8', '#e7c1c8', '#f0d9a8'][i], '#fff3d0', tod);
+  });
+  P.layer(0.94, () => {
+    // staircase rising to the right
+    const x0 = 600, sw = 86, sh = 76, n = 9;
+    for (let i = n - 1; i >= 0; i--) {
+      const x = x0 + i * sw, y = floorY - (i + 1) * sh + 10;
+      c.fillStyle = shade(white, -0.1 - (i % 2) * 0.03); c.fillRect(x, y, 1700 - x, sh + 4);
+      c.fillStyle = shade(run, -0.18); c.fillRect(x, y + 12, 1700 - x, sh - 8);
+      c.fillStyle = run; c.fillRect(x, y, 1700 - x, 16);
+      c.fillStyle = rgba('#ffffff', 0.1); c.fillRect(x, y, 1700 - x, 4);
+    }
+    // newel post, handrail and balusters
+    for (let i = 0; i < n; i++) line(x0 + i * sw + 43, floorY - (i + 1) * sh + 10, x0 + i * sw + 43, floorY - (i + 1) * sh - 250, white, 9);
+    c.strokeStyle = wood; c.lineWidth = 22; c.lineCap = 'round'; c.beginPath(); c.moveTo(x0 - 10, floorY - 330); c.lineTo(x0 + n * sw, floorY - 330 - n * sh); c.stroke();
+    fillRR(x0 - 36, floorY - 350, 52, 364, 8, wood); circle(x0 - 10, floorY - 362, 30, wood);
+  });
+  P.layer(0.97, () => {
+    // hall table with a phone lying on it and a small plant
+    softShadow(360, floorY + 70, 170, 16, 0.3);
+    fillRR(260, 1040, 220, 24, 6, wood); line(280, 1064, 274, floorY + 60, wood, 12); line(460, 1064, 466, floorY + 60, wood, 12); fillRR(276, 1064, 188, 50, 4, shade(wood, -0.15));
+    plant(430, 980, 0.55, '#3f8a5a', '#f3ead6');
+    const hT = S.since('hp:on'), hk = hT >= 0 ? clamp(hT / 0.3) : 0;
+    if (hk > 0) glow(320, 1030, 120, '#a8c8ff', 0.4 * hk);
+    c.save(); c.translate(320, 1036); c.transform(1, 0, -0.5, 0.3, 0, 0); fillRR(-32, -60, 64, 120, 10, '#1d1f29'); fillRR(-26, -52, 52, 104, 6, mix('#2b3040', '#dfeaff', hk)); c.restore();
+    // the stain at the foot of the stairs
+    const gT = S.since('stain:gone'), st = (s.stain ?? 0) * (gT >= 0 ? 1 - E.inOut(clamp(gT / 1.4)) : 1);
+    if (st > 0) {
+      c.save(); c.translate(s.stainX ?? 500, floorY + 150); c.scale(1, 0.34);
+      c.fillStyle = rgba('#5a3a26', 0.62 * st); c.beginPath(); c.arc(0, 0, 58, 0, TAU); c.arc(46, 22, 34, 0, TAU); c.arc(-40, 30, 26, 0, TAU); c.fill();
+      c.fillStyle = rgba('#3d2414', 0.5 * st); c.beginPath(); c.arc(4, 6, 30, 0, TAU); c.fill(); c.restore();
+    }
+    if (gT > 0.9 && gT < 2.6) { const k = (gT - 0.9) / 1.7; for (let i = 0; i < 4; i++) { const a = i * 1.7 + 0.4, r2 = 30 + k * 50; star4((s.stainX ?? 500) + Math.cos(a) * r2, floorY + 140 + Math.sin(a) * r2 * 0.4 - k * 30, 12 * (1 - k), rgba('#ffffff', 0.9 * (1 - k))); } }
+    // the carpet machine and its coiled hose
+    if (s.machine !== undefined) {
+      const mx = s.machine, my = floorY + 110;
+      softShadow(mx, my + 8, 150, 16, 0.3);
+      fillRR(mx - 90, my - 190, 180, 180, 26, '#2a9d8f'); fillRR(mx - 90, my - 190, 180, 50, 22, shade('#2a9d8f', -0.2)); fillRR(mx - 30, my - 240, 60, 60, 12, '#2b2f3c');
+      circle(mx - 60, my - 6, 26, '#2b2f3c'); circle(mx + 60, my - 6, 26, '#2b2f3c'); circle(mx - 60, my - 6, 9, '#8d97a3'); circle(mx + 60, my - 6, 9, '#8d97a3');
+      c.strokeStyle = '#3a3f4a'; c.lineWidth = 14; for (let k = 0; k < 3; k++) { c.beginPath(); c.ellipse(mx + 190, my - 20 - k * 12, 78 - k * 8, 24 - k * 3, 0, 0, TAU); c.stroke(); }
+    }
+  });
+}
+function star4(x, y, r, col) { c.fillStyle = col; c.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, rr2 = i % 2 ? r * 0.35 : r; c.lineTo(x + Math.cos(a) * rr2, y + Math.sin(a) * rr2); } c.closePath(); c.fill(); }
+
 // ------------------------------------------------------------------ street: a row of shops, lamp posts, a van
-const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage', 'painter', 'detailer', 'windows', 'mover', 'photo', 'driving', 'tailor', 'nails'];
+const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage', 'painter', 'detailer', 'windows', 'mover', 'photo', 'driving', 'tailor', 'nails', 'repair'];
 export function street(P) {
   const s = P.set, tod = P.tod, t = P.t, S = P.S;
   const shops = s.shops || [];
@@ -776,6 +905,10 @@ function tradeProps(trade, x, y, w, h, lit, tod, t) {
     for (let i = 0; i < 3; i++) { const cx = x + 50 + i * 64, cy = y + h - 22; poly([cx - 26, cy, cx - 8, cy - 92, cx + 8, cy - 92, cx + 26, cy], col('#f08a3c')); c.fillStyle = col('#fbf6ec'); c.fillRect(cx - 17, cy - 56, 34, 14); fillRR(cx - 34, cy - 6, 68, 12, 4, col('#f08a3c')); }
     const sx = x + w * 0.76, sy = y + 130; c.strokeStyle = col('#2b2f3c'); c.lineWidth = 16; c.beginPath(); c.arc(sx, sy, 62, 0, TAU); c.stroke();
     circle(sx, sy, 18, col('#2b2f3c')); for (const a of [-2.6, -0.54, 1.57]) line(sx, sy, sx + Math.cos(a) * 58, sy + Math.sin(a) * 58, col('#2b2f3c'), 11);
+  } else if (trade === 'repair') {
+    // an appliance repair shop: two washing machines in the window
+    c.fillStyle = col('#e4e8ea'); c.fillRect(x, y, w, h);
+    for (let i = 0; i < 2; i++) { const mx = x + w * 0.12 + i * w * 0.42, mw = w * 0.34, my = y + h - mw * 1.25 - 8; fillRR(mx, my, mw, mw * 1.25, 8, col('#f8f6f1')); fillRR(mx, my, mw, mw * 0.2, 6, col('#c9ced6')); circle(mx + mw / 2, my + mw * 0.72, mw * 0.34, col('#8d97a3')); circle(mx + mw / 2, my + mw * 0.72, mw * 0.26, col('#33506a')); }
   } else if (trade === 'tailor') {
     // a tailor: a dress form in a jacket, a rail of thread spools, a tape measure
     c.fillStyle = col('#ece4d6'); c.fillRect(x, y, w, h);
@@ -901,7 +1034,7 @@ export function counter(P) {
     for (let y = 640, r = 0; y < 1060; y += 34, r++) { c.beginPath(); c.moveTo(-600, y); c.lineTo(1700, y); c.stroke(); for (let x = -600 + (r % 2) * 40; x < 1700; x += 80) { c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + 34); c.stroke(); } }
     const fl = s.variant === 'flowers', cafe = s.variant === 'cafe';
     const studio = s.variant === 'studio', tailor = s.variant === 'tailor';
-    if (studio) {
+    if (s.variant === 'repair') repairWall(P); else if (studio) {
       // a photo studio: framed portraits, a paper backdrop roll and a softbox on its stand
       for (let i = 0; i < 4; i++) { const fx = 300 + i * 170, fy = 320 + (i % 2) * 50, fw = 130, fh = 170; fillRR(fx, fy, fw, fh, 6, '#fbf6ec'); fillRR(fx + 12, fy + 12, fw - 24, fh - 24, 3, ['#e7c1c8', '#bcd3df', '#f0d9a8', '#c9d9c0'][i]); circle(fx + fw / 2, fy + 74, 24, '#fbf6ec'); fillRR(fx + fw / 2 - 36, fy + 104, 72, 54, 22, '#fbf6ec'); }
       fillRR(960, 300, 30, 760, 8, '#2b2f3c'); fillRR(1280, 300, 30, 760, 8, '#2b2f3c'); fillRR(940, 286, 390, 40, 18, '#d9d2c6'); fillRR(990, 326, 290, 734, 0, tc('#4a5068', '#d9cdbd', '#f3ede2', tod));
@@ -961,7 +1094,7 @@ export function counter(P) {
     c.strokeStyle = '#f3ead6'; c.lineWidth = 18; rr(wx, wy, ww, wh, 10); c.stroke();
     if (tod > 0.6) beam(wx + ww * 0.6, wy, ww, ww * 2.2, 1000, '#fff1c8', 0.08);
     // shelves of bread on the right (the flower shop has its own wall)
-    for (let sh = 0; sh < (fl || studio || s.variant === 'tailor' ? 0 : 2); sh++) {
+    for (let sh = 0; sh < (fl || studio || s.variant === 'tailor' || s.variant === 'repair' ? 0 : 2); sh++) {
       const y = 360 + sh * 150;
       fillRR(1000, y + 90, 360, 14, 4, '#7a5a44');
       for (let i = 0; i < 4; i++) { c.fillStyle = sh ? '#d9a54f' : '#e6b866'; ellipse(1040 + i * 80, y + 66, 36, 26); c.fill(); c.strokeStyle = rgba('#7a4a20', 0.4); c.lineWidth = 3; for (let j = -1; j <= 1; j++) { c.beginPath(); c.moveTo(1030 + i * 80 + j * 12, y + 52); c.lineTo(1040 + i * 80 + j * 12, y + 80); c.stroke(); } }
@@ -998,7 +1131,7 @@ export function counter(P) {
     for (let x = -540; x < 1700; x += 360) { rr(x, cy + 110, 300, 230, 14); c.stroke(); }
     c.fillStyle = shade(acc, -0.45); c.fillRect(-600, cy + 380, 2300, 400);
     c.fillStyle = rgba('#ffffff', 0.08); c.fillRect(-600, cy + 380, 2300, 8);
-    const fl = s.variant === 'flowers', cafe = s.variant === 'cafe', studio = s.variant === 'studio', tailor = s.variant === 'tailor';
+    const fl = s.variant === 'flowers', cafe = s.variant === 'cafe', studio = s.variant === 'studio', tailor = s.variant === 'tailor' || s.variant === 'repair', repair = s.variant === 'repair';
     // a glass display case on the counter with sandwiches inside
     const gx = s.caseX ?? 760;
     if (studio) {
@@ -1015,6 +1148,10 @@ export function counter(P) {
         line(0, -222, 0, 0, rgba('#000', 0.2), 4);
         c.restore();
       }
+    } else if (repair) {
+      // a motor on the bench, a red toolbox
+      fillRR(gx, cy - 80, 170, 80, 10, '#d9483b'); fillRR(gx, cy - 80, 170, 24, 8, shade('#d9483b', -0.2)); c.strokeStyle = '#2b2f3c'; c.lineWidth = 8; c.beginPath(); c.moveTo(gx + 50, cy - 80); c.lineTo(gx + 50, cy - 104); c.lineTo(gx + 120, cy - 104); c.lineTo(gx + 120, cy - 80); c.stroke();
+      circle(gx + 270, cy - 46, 46, '#8d97a3'); circle(gx + 270, cy - 46, 20, '#2b2f3c'); fillRR(gx + 310, cy - 60, 50, 28, 6, '#5b6472');
     } else if (tailor) {
       // a sewing machine on the counter, cloth under the needle
       const mc = '#f3ead6', bob = Math.abs(Math.sin(t * 14)) * 10 * (s.pace === 0 ? 0 : 1);
@@ -1057,6 +1194,44 @@ export function counter(P) {
     if (!fl && !studio && !tailor) line(780, cy - 230, 1100, cy - 230, '#9aa4ae', 6);
     for (let i = 0; i < (fl || studio || tailor ? 0 : 4); i++) { const sw = Math.sin(t * 2 + i) * 0.05; c.save(); c.translate(810 + i * 80, cy - 228); c.rotate(sw); fillRR(-28, 0, 56, 90, 4, '#fbf6ec'); bars(-18, 16, [36, 26, 32], 6, 10, '#c9bfae'); c.restore(); }
   });
+}
+// a repair shop wall: a slate where test calls are tallied (events `tally:1`, `tally:4`, `tally:7`, `tally:10`, or
+// `tally: n`), a pegboard of tools, washing machines behind the counter (one drum turning)
+function repairWall(P) {
+  const s = P.set, tod = P.tod, t = P.t, S = P.S;
+  // two work lamps keep the shop warm at night
+  const on = 1 - clamp(tod * 1.3) * 0.8;
+  pendant(P, 400, -400, 520, on); pendant(P, 960, -400, 520, on * 0.8);
+  // pegboard
+  c.save(); c.translate(50, 0);
+  fillRR(640, 290, 470, 250, 10, tc('#3d3a36', '#a68a6a', '#c9a57a', tod));
+  c.fillStyle = rgba('#000', 0.14); for (let i = 0; i < 60; i++) circle(662 + (i % 12) * 39, 312 + Math.floor(i / 12) * 48, 3, rgba('#000', 0.16));
+  c.lineCap = 'round';
+  line(700, 330, 700, 480, '#8d97a3', 14); circle(700, 322, 22, '#8d97a3'); circle(700, 314, 10, tc('#3d3a36', '#a68a6a', '#c9a57a', tod));
+  line(790, 330, 790, 430, '#8d97a3', 8); fillRR(774, 420, 32, 80, 10, '#d9483b');
+  line(870, 330, 852, 440, '#5b6472', 9); line(870, 330, 888, 440, '#5b6472', 9); fillRR(840, 430, 22, 70, 8, '#e2ad4b'); fillRR(878, 430, 22, 70, 8, '#e2ad4b');
+  c.strokeStyle = '#2b2f3c'; c.lineWidth = 12; c.beginPath(); c.arc(1010, 410, 60, 0, TAU); c.stroke(); c.restore();
+  // the slate
+  const cnt = [[1, 'tally:1'], [4, 'tally:4'], [7, 'tally:7'], [10, 'tally:10']];
+  let marks = s.tally || 0, last = 0;
+  for (const [n, ev] of cnt) { const T = S.since(ev); if (T >= 0) marks = Math.max(marks, Math.min(n, last + T / 0.22)); last = n; }
+  if (s.slate !== false) {
+    fillRR(196, 380, 330, 230, 10, '#7a5a44'); fillRR(210, 394, 302, 202, 6, '#252a33');
+    c.strokeStyle = '#f3ead6'; c.lineWidth = 8;
+    for (let i = 0; i < Math.floor(marks + 0.001); i++) {
+      const g = Math.floor(i / 5), k = i % 5, gx = 244 + g * 138, gy = 440;
+      c.beginPath(); if (k < 4) { c.moveTo(gx + k * 24, gy); c.lineTo(gx + k * 24 - 4, gy + 110); } else { c.moveTo(gx - 20, gy + 84); c.lineTo(gx + 92, gy + 26); } c.stroke();
+    }
+  }
+  // washing machines
+  for (let i = 0; i < 3; i++) {
+    const mx = 650 + i * 250, my = 700, on = i === (s.spin ?? 1);
+    fillRR(mx, my, 230, 380, 14, tc('#7c8494', '#dcd6cc', '#f4f1ea', tod)); fillRR(mx, my, 230, 64, 12, tc('#636b7c', '#c4bdb2', '#dcd8cf', tod));
+    circle(mx + 40, my + 32, 15, '#2b2f3c'); fillRR(mx + 90, my + 22, 100, 20, 8, tc('#2b3040', '#56606e', '#6c7684', tod)); if (on) circle(mx + 200, my + 32, 6, '#5fe08a');
+    circle(mx + 115, my + 210, 92, '#8d97a3'); circle(mx + 115, my + 210, 76, tc('#141a2c', '#2b3a52', '#33506a', tod));
+    c.save(); c.translate(mx + 115, my + 210); if (on) c.rotate(t * 3); c.strokeStyle = rgba('#ffffff', 0.22); c.lineWidth = 10; for (let k = 0; k < 3; k++) { c.rotate(TAU / 3); c.beginPath(); c.arc(0, 0, 50, 0, 1.1); c.stroke(); } c.restore();
+    c.strokeStyle = rgba('#ffffff', 0.3); c.lineWidth = 5; c.beginPath(); c.arc(mx + 115, my + 210, 64, -2.4, -1.5); c.stroke();
+  }
 }
 // a paper cup on the counter: sleeve in the accent, a lid once it is made, steam before
 function paperCup(bx, cy, col, lid, t, k = 1) {

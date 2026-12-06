@@ -1,0 +1,1143 @@
+{
+ "episode": "ah-appliance-ten-calls",
+ "accent": "#5b6ee1",
+ "handheld": 1.5,
+ "cast": {
+  "hank": {
+   "seed": 9,
+   "hair": "buzz",
+   "skin": 1,
+   "hairCol": "#b9bcc4",
+   "top": "#3d5a98",
+   "bottom": "#2b2f3c",
+   "apron": "#5b6472"
+  },
+  "mia": {
+   "seed": 73,
+   "hair": "ponytail",
+   "skin": 1,
+   "hairCol": 2,
+   "top": "#e2ad4b",
+   "bottom": "#3a4660"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Thursday",
+   "icon": "moon"
+  },
+  {
+   "at": "b2:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "repair",
+      "tod": "night",
+      "accent": "#3a4a6a",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 720,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0,
+      "tally": 0
+     },
+     "people": [
+      {
+       "who": "hank",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       -262,
+       1.2
+      ],
+      "to": [
+       -56,
+       -266,
+       1.24
+      ],
+      "moves": [
+       {
+        "at": "washing",
+        "to": [
+         340,
+         -150,
+         1.3
+        ],
+        "dur": 1.0,
+        "ease": "inOut"
+       },
+       {
+        "at": "does",
+        "to": [
+         -150,
+         -215,
+         1.45
+        ],
+        "dur": 0.9,
+        "ease": "inOut"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "repair",
+      "tod": "night",
+      "accent": "#3a4a6a",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 720,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0,
+      "tally": 0
+     },
+     "people": [
+      {
+       "who": "hank",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "stand"
+      },
+      {
+       "who": "mia",
+       "x": 610,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "AI",
+         "pose": "point"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -262,
+       1.2
+      ],
+      "to": [
+       6,
+       -266,
+       1.24
+      ],
+      "moves": [
+       {
+        "at": "Hank",
+        "to": [
+         -150,
+         -215,
+         1.45
+        ],
+        "dur": 0.7,
+        "ease": "inOut"
+       }
+      ]
+     },
+     "stamp": {
+      "at": "AI",
+      "text": "AI receptionist",
+      "x": 700,
+      "y": 640,
+      "color": "#5b6ee1",
+      "icon": false,
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "repair",
+      "tod": "night",
+      "accent": "#3a4a6a",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 720,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0,
+      "tally": 0
+     },
+     "people": [
+      {
+       "who": "hank",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "calls",
+         "pose": "call"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       -215,
+       1.45
+      ],
+      "to": [
+       -20,
+       -255,
+       1.4
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "repair",
+      "tod": "night",
+      "accent": "#3a4a6a",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 720,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0,
+      "tally": 0
+     },
+     "people": [
+      {
+       "who": "hank",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       -260,
+       1.4
+      ],
+      "to": [
+       -6,
+       -264,
+       1.45
+      ]
+     },
+     "insert": {
+      "hand": "hank",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "ai",
+      "name": "his own number",
+      "nameSize": 34,
+      "accent": "#5b6ee1",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "me",
+        "text": "a real person"
+       },
+       {
+        "ev": "l2",
+        "who": "ai",
+        "text": "an AI"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "one",
+       "do": "tally:1"
+      },
+      {
+       "at": "real",
+       "do": "l1"
+      },
+      {
+       "at": "AI",
+       "do": "l2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "repair",
+      "tod": "night",
+      "accent": "#3a4a6a",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 720,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0,
+      "tally": 1
+     },
+     "people": [
+      {
+       "who": "hank",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       -255,
+       1.4
+      ],
+      "to": [
+       -50,
+       -262,
+       1.24
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "four",
+       "do": "tally:4"
+      }
+     ],
+     "stamp": {
+      "at": "smoking",
+      "text": "a smoking dryer",
+      "x": 660,
+      "y": 760,
+      "color": "#e0483d",
+      "icon": false,
+      "size": 46
+     }
+    },
+    {
+     "at": "It",
+     "place": "counter",
+     "set": {
+      "variant": "repair",
+      "tod": "night",
+      "accent": "#3a4a6a",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 720,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0,
+      "tally": 4
+     },
+     "people": [
+      {
+       "who": "hank",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call",
+       "poses": [
+        {
+         "at": "his",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       -260,
+       1.4
+      ],
+      "to": [
+       -6,
+       -264,
+       1.45
+      ]
+     },
+     "insert": {
+      "hand": "hank",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "ai",
+      "name": "his own number",
+      "nameSize": 34,
+      "accent": "#5b6ee1",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "me",
+        "text": "a smoking dryer"
+       }
+      ],
+      "toLabel": "his phone"
+     },
+     "events": [
+      {
+       "at": "It",
+       "do": "l1"
+      },
+      {
+       "at": "through",
+       "do": "transfer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "repair",
+      "tod": "night",
+      "accent": "#3a4a6a",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 720,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0,
+      "tally": 4
+     },
+     "people": [
+      {
+       "who": "hank",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       -260,
+       1.4
+      ],
+      "to": [
+       -6,
+       -264,
+       1.45
+      ]
+     },
+     "insert": {
+      "hand": "hank",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "fresh": true,
+      "screen": "ai",
+      "name": "his own number",
+      "nameSize": 34,
+      "accent": "#5b6ee1",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "me",
+        "text": "a price"
+       },
+       {
+        "ev": "l2",
+        "who": "ai",
+        "text": "does not guess"
+       },
+       {
+        "ev": "l3",
+        "who": "ai",
+        "text": "takes a message",
+        "icon": "mail"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "seven",
+       "do": "tally:7"
+      },
+      {
+       "at": "price",
+       "do": "l1"
+      },
+      {
+       "at": "guess",
+       "do": "l2"
+      },
+      {
+       "at": "message",
+       "do": "l3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "repair",
+      "tod": "night",
+      "accent": "#3a4a6a",
+      "accent2": "#e2ad4b",
+      "ringing": false,
+      "builds": [],
+      "caseX": 720,
+      "phoneX": 585,
+      "phoneY": 470,
+      "outside": 0,
+      "tally": 7
+     },
+     "people": [
+      {
+       "who": "hank",
+       "x": 330,
+       "y": 1300,
+       "z": 0.95,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "arrives",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       -260,
+       1.4
+      ],
+      "to": [
+       -6,
+       -264,
+       1.45
+      ]
+     },
+     "insert": {
+      "hand": "hank",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "fresh": true,
+      "screen": "lock",
+      "wall1": "#3a4a8a",
+      "wall2": "#1c2450",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "cal",
+        "title": "a repair",
+        "sub": "Booked",
+        "color": "#5b6ee1"
+       },
+       {
+        "ev": "n2",
+        "icon": "doc",
+        "title": "summary",
+        "color": "#23a26b"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "ten",
+       "do": "tally:10"
+      },
+      {
+       "at": "books",
+       "do": "n1"
+      },
+      {
+       "at": "summary",
+       "do": "n2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 33,
+      "tint": "#5b6ee1"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "promised",
+       "tested"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 63,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Repair shop",
+        "trade": "repair",
+        "awning": "#5b6ee1",
+        "awning2": "#f4efe6",
+        "facade": "#6a6058",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -120,
+       140,
+       1.2
+      ],
+      "to": [
+       -60,
+       120,
+       1.14
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 63,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Repair shop",
+        "trade": "repair",
+        "awning": "#5b6ee1",
+        "awning2": "#f4efe6",
+        "facade": "#6a6058",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "dawn",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       120,
+       1.14
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "r:lit"
+      }
+     ]
+    },
+    {
+     "at": "an",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 63,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Repair shop",
+        "trade": "repair",
+        "awning": "#5b6ee1",
+        "awning2": "#f4efe6",
+        "facade": "#6a6058",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Repair shop",
+      "nameSize": 44,
+      "accent": "#5b6ee1",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l2",
+        "who": "ai",
+        "text": "an AI"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "an AI receptionist that says it is an AI",
+      "size": 40
+     },
+     "events": [
+      {
+       "at": "says",
+       "do": "l2"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "answers",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 63,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Repair shop",
+        "trade": "repair",
+        "awning": "#5b6ee1",
+        "awning2": "#f4efe6",
+        "facade": "#6a6058",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "information",
+      "icon": "doc",
+      "accent": "#5b6ee1",
+      "rows": [
+       {
+        "label": "approved",
+        "ev": "r0"
+       },
+       {
+        "label": "approved",
+        "ev": "r1"
+       },
+       {
+        "label": "approved",
+        "ev": "r2"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "answers from information you approved",
+      "size": 40
+     },
+     "events": [
+      {
+       "at": "information",
+       "do": "r0"
+      },
+      {
+       "at": "you",
+       "do": "r1"
+      },
+      {
+       "at": "approved",
+       "do": "r2"
+      }
+     ]
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 880,
+      "seed": 63,
+      "shops": [
+       {
+        "id": "s0",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#5a9a8a",
+        "facade": "#5f5a66",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Repair shop",
+        "trade": "repair",
+        "awning": "#5b6ee1",
+        "awning2": "#f4efe6",
+        "facade": "#6a6058",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "s2",
+        "x": 860,
+        "w": 520,
+        "trade": "bakery",
+        "awning": "#e9b44c",
+        "facade": "#6a5f58",
+        "doorSign": "Closed",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "report",
+      "title": "test calls",
+      "accent": "#5b6ee1",
+      "bars": 10,
+      "late": 0,
+      "stats": [
+       {
+        "big": "ten",
+        "label": "test calls",
+        "ev": "s0"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "ten test calls before go-live",
+      "size": 46
+     },
+     "events": [
+      {
+       "at": "ten#2",
+       "do": "s0"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 47,
+      "tint": "#5b6ee1",
+      "sunX": 760,
+      "sunY": 640
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

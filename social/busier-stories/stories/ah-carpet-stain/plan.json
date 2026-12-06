@@ -1,0 +1,1205 @@
+{
+ "episode": "ah-carpet-stain",
+ "accent": "#2a9d8f",
+ "handheld": 1.4,
+ "cast": {
+  "ben": {
+   "seed": 21,
+   "hair": "short",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#2a9d8f",
+   "bottom": "#2f3a55"
+  },
+  "lena": {
+   "seed": 62,
+   "hair": "bob",
+   "skin": 2,
+   "hairCol": 4,
+   "top": "#e9c46a",
+   "bottom": "#5a4a6a"
+  },
+  "n1": {
+   "seed": 14,
+   "hair": "bun",
+   "skin": 3,
+   "hairCol": 1,
+   "top": "#c8507a",
+   "bottom": "#3a4660"
+  },
+  "n2": {
+   "seed": 39,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 5,
+   "top": "#5b6ee1",
+   "bottom": "#3d4a5a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Friday",
+   "icon": "sun"
+  },
+  {
+   "at": "b1:Then",
+   "hide": true
+  },
+  {
+   "at": "b6:beat",
+   "text": "Monday",
+   "icon": "sun"
+  },
+  {
+   "at": "b6:Her",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "day",
+      "stain": 0,
+      "door": "#b5544f",
+      "machine": 250
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 40,
+       "y": 1345,
+       "pose": "stand"
+      },
+      {
+       "who": "ben",
+       "x": 470,
+       "y": 1345,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -250,
+       10,
+       1.24
+      ],
+      "to": [
+       -225,
+       20,
+       1.34
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "all",
+      "text": "all done",
+      "x": 720,
+      "y": 560,
+      "size": 50
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "day",
+      "stain": 0,
+      "door": "#b5544f",
+      "machine": 250
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 40,
+       "y": 1345,
+       "pose": "stand"
+      },
+      {
+       "who": "ben",
+       "x": 470,
+       "y": 1345,
+       "pose": "stand",
+       "flip": -1,
+       "move": {
+        "at": "pays",
+        "to": [
+         -260,
+         1345
+        ],
+        "dur": 1.5
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -225,
+       20,
+       1.34
+      ],
+      "to": [
+       -240,
+       26,
+       1.38
+      ]
+     }
+    },
+    {
+     "at": "Then",
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "day",
+      "stain": 1,
+      "door": "#b5544f"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 380,
+       "y": 1345,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "stain",
+         "pose": "stand",
+         "mouth": "o"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       120,
+       1.25
+      ],
+      "to": [
+       -30,
+       300,
+       1.6
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "hall",
+      "tod": "dusk",
+      "stain": 1,
+      "door": "#b5544f"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 560,
+       "y": 1345,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -225,
+       75,
+       1.7
+      ],
+      "to": [
+       -150,
+       50,
+       1.4
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     },
+     "set": {
+      "variant": "living",
+      "tod": "dusk",
+      "wall": [
+       "#2a2a40",
+       "#c9b0a0",
+       "#efe6d6"
+      ],
+      "sofa": "#b5544f",
+      "cushion": "#e9c46a",
+      "rug": "#3a5a5a",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 420,
+       "y": 1340,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       -10,
+       1.35
+      ],
+      "to": [
+       -70,
+       -16,
+       1.42
+      ]
+     }
+    },
+    {
+     "at": "They#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0.4,
+        "door": "#e9b44c",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#b5544f",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 420,
+       "y": 1345,
+       "pose": "point"
+      },
+      {
+       "who": "n2",
+       "x": 650,
+       "y": 1345,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       100,
+       1.4
+      ],
+      "to": [
+       0,
+       96,
+       1.47
+      ]
+     }
+    },
+    {
+     "at": "Or",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#2a2a40",
+       "#c9b0a0",
+       "#efe6d6"
+      ],
+      "sofa": "#b5544f",
+      "cushion": "#e9c46a",
+      "rug": "#3a5a5a",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.2
+      ],
+      "to": [
+       6,
+       -4,
+       1.26
+      ]
+     },
+     "dim": 0.3,
+     "insert": {
+      "screen": "review",
+      "title": "review",
+      "reviewLabel": "review",
+      "single": true,
+      "accent": "#5b6472",
+      "hand": false,
+      "x": 540,
+      "y": 900,
+      "scale": 0.9,
+      "tilt": 0.03,
+      "scrim": 0.45
+     },
+     "events": [
+      {
+       "at": "whole",
+       "do": "rate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "hall",
+      "tod": "dusk",
+      "stain": 1,
+      "door": "#b5544f"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 560,
+       "y": 1345,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -230,
+       80,
+       1.75
+      ],
+      "to": [
+       -226,
+       76,
+       1.82
+      ]
+     },
+     "events": [
+      {
+       "at": "email",
+       "do": "hp:on"
+      }
+     ]
+    },
+    {
+     "at": "her",
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "dusk",
+      "stain": 1,
+      "door": "#b5544f"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 330,
+       "y": 1345,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -140,
+       40,
+       1.45
+      ],
+      "to": [
+       -134,
+       36,
+       1.5
+      ]
+     },
+     "insert": {
+      "hand": "lena",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "review",
+      "title": "review",
+      "reviewLabel": "review",
+      "privateLabel": "private",
+      "typed": "you missed a spot",
+      "accent": "#2a9d8f"
+     },
+     "events": [
+      {
+       "at": "private",
+       "do": "private"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "dusk",
+      "stain": 1,
+      "door": "#b5544f"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 330,
+       "y": 1345,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -134,
+       36,
+       1.5
+      ],
+      "to": [
+       -128,
+       32,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "lena",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "review",
+      "title": "review",
+      "reviewLabel": "review",
+      "privateLabel": "private",
+      "typed": "you missed a spot",
+      "accent": "#2a9d8f",
+      "opened": true
+     },
+     "events": [
+      {
+       "at": "one",
+       "do": "type"
+      },
+      {
+       "at": "spot^end",
+       "do": "send"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "variant": "hall",
+      "tod": "morning",
+      "stain": 1,
+      "door": "#b5544f",
+      "machine": 250
+     },
+     "people": [
+      {
+       "who": "ben",
+       "x": 400,
+       "y": 1345,
+       "pose": "working",
+       "flip": 1
+      }
+     ],
+     "cam": {
+      "from": [
+       -230,
+       150,
+       1.3
+      ],
+      "to": [
+       -200,
+       230,
+       1.42
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "Ten",
+       "do": "stain:gone"
+      }
+     ]
+    },
+    {
+     "at": "Her",
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "morning",
+      "stain": 0,
+      "door": "#b5544f",
+      "machine": 250
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 200,
+       "y": 1345,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "back",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "ben",
+       "x": 560,
+       "y": 1345,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -200,
+       40,
+       1.2
+      ],
+      "to": [
+       -185,
+       48,
+       1.28
+      ]
+     },
+     "stamp": {
+      "at": "he",
+      "text": "he came back",
+      "x": 540,
+      "y": 600,
+      "color": "#2a9d8f",
+      "size": 50
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 27,
+      "tint": "#2a9d8f"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "hear",
+       "fix"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "van": {
+       "word": "Carpet cleaner",
+       "x": 330,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2a9d8f"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0.4,
+        "door": "#e9b44c",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#b5544f",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -120,
+       140,
+       1.2
+      ],
+      "to": [
+       -60,
+       120,
+       1.14
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "van": {
+       "word": "Carpet cleaner",
+       "x": 330,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2a9d8f"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0.4,
+        "door": "#e9b44c",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#b5544f",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "Busier",
+       "tod": "dawn",
+       "dur": 1.2
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       120,
+       1.14
+      ],
+      "to": [
+       -80,
+       120,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "every",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "van": {
+       "word": "Carpet cleaner",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2a9d8f"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0.4,
+        "door": "#e9b44c",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#b5544f",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Carpet cleaner",
+      "icon": "cal",
+      "accent": "#2a9d8f",
+      "pickIndex": 2,
+      "taken": [
+       0,
+       4
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "every customer who books",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "every",
+       "do": "pick",
+       "after": 3
+      },
+      {
+       "at": "customer",
+       "do": "tap"
+      },
+      {
+       "at": "books",
+       "do": "booked"
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "asked",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "van": {
+       "word": "Carpet cleaner",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2a9d8f"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0.4,
+        "door": "#e9b44c",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#b5544f",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "review",
+      "title": "review",
+      "reviewLabel": "review",
+      "privateLabel": "private",
+      "typed": "you missed a spot",
+      "accent": "#2a9d8f",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "asked for a review after their appointment",
+      "size": 38
+     },
+     "events": []
+    },
+    {
+     "at": "the",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "van": {
+       "word": "Carpet cleaner",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2a9d8f"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0.4,
+        "door": "#e9b44c",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#b5544f",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "review",
+      "title": "review",
+      "reviewLabel": "review",
+      "privateLabel": "private",
+      "typed": "you missed a spot",
+      "accent": "#2a9d8f",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "the same words for everyone",
+      "size": 46
+     },
+     "events": []
+    },
+    {
+     "at": "with",
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "lamps": [
+       -420,
+       1120
+      ],
+      "moonX": 860,
+      "seed": 91,
+      "van": {
+       "word": "Carpet cleaner",
+       "x": 60,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2a9d8f"
+      },
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 0.4,
+        "door": "#e9b44c",
+        "facade": "#8a8078"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#b5544f",
+        "facade": "#9a9a8a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 0,
+        "door": "#3f6a8a",
+        "facade": "#8a7a70"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "review",
+      "title": "review",
+      "reviewLabel": "review",
+      "privateLabel": "private",
+      "typed": "something went wrong",
+      "accent": "#2a9d8f",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a private way to tell you",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "private",
+       "do": "private"
+      },
+      {
+       "at": "something",
+       "do": "type"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "dawn",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 43,
+      "tint": "#2a9d8f",
+      "sunX": 760,
+      "sunY": 640
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

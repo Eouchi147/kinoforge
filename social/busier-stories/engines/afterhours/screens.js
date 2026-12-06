@@ -752,12 +752,14 @@ function customers(S, o, k) {
 }
 // review: the review request a customer gets. o.title, o.sub, o.reviewLabel, o.privateLabel, o.typed; events private, type, send
 function review(S, o, k) {
-  const acc = o.accent || '#2f6bd8', pvT = S.since('private'), tyT = S.since('type'), sdT = S.since('send');
+  const acc = o.accent || '#2f6bd8', pvT = o.opened ? 9 : S.since('private'), tyT = S.since('type'), sdT = S.since('send');
   page(o, 'mail', acc);
   fillRR(24, 226, SW - 48, 420, 22, '#ffffff');
-  for (let i = 0; i < 5; i++) icon('star', SW / 2 - 124 + i * 62, 296, 44, '#e9c46a');
+  const rtT = S.since('rate'), low = rtT >= 0 ? E.out(clamp(rtT / 0.3)) : 0;
+  for (let i = 0; i < 5; i++) icon('star', SW / 2 - 124 + i * 62, 296, 44, i ? mix('#e9c46a', '#dedad0', low) : mix('#e9c46a', '#e0483d', low));
   bars(74, 350, [SW - 148], 12, 0, '#e1ddd3'); bars(114, 376, [SW - 228], 12, 0, '#e1ddd3');
   button(48, 420, SW - 96, 86, o.reviewLabel || '', acc, '#ffffff');
+  if (o.single) return;
   const hl = pvT >= 0 ? E.out(clamp(pvT / 0.25)) : 0;
   fillRR(48, 530, SW - 96, 86, 43, mix('#ffffff', UI.ink, hl)); c.strokeStyle = UI.ink; c.lineWidth = 3; rr(48, 530, SW - 96, 86, 43); c.stroke();
   text(o.privateLabel || '', SW / 2, 584, { size: 28, weight: 700, color: mix(UI.ink, '#ffffff', hl), align: 'center' });
@@ -767,7 +769,8 @@ function review(S, o, k) {
     c.save(); c.globalAlpha = a; c.translate(0, (1 - a) * 40);
     fillRR(24, 676, SW - 48, 150, 22, '#ffffff'); c.strokeStyle = sent ? '#23a26b' : UI.ink; c.lineWidth = 3; rr(24, 676, SW - 48, 150, 22); c.stroke();
     const full = o.typed || '', n = tyT < 0 ? 0 : Math.min(full.length, Math.floor(tyT * 16)), shown = full.slice(0, n);
-    text(shown, 48, 742, { size: 32, weight: 600, color: UI.ink });
+    if (n === full.length) text(full, 48, 742, { size: 32, weight: 600, color: UI.ink });
+    else if (n) { text(full, -9999, 0, { size: 1 }); c.font = `600 32px ${FONT.ui}`; c.fillStyle = UI.ink; c.textAlign = 'left'; c.fillText(shown, 48, 742); }
     if (tyT >= 0 && n < full.length && Math.sin(S.t * 16) > 0) fillRR(52 + tw(shown, 32, 600), 712, 4, 40, 2, acc);
     circle(SW - 76, 782, 28, sent ? '#23a26b' : acc); icon(sent ? 'check' : 'up', SW - 76, 782, 28, '#ffffff'); ripple(SW - 76, 782, sdT);
     c.restore();
