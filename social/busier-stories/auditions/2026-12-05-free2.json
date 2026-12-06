@@ -1,0 +1,7 @@
+{ "story": "dominos", "paid": false, "cap_usd": 0, "probe_bytes": 12000,
+  "probe": ["/models?output_modalities=speech", "/models?output_modalities=audio&input_modalities=text", "/models?category=text-to-speech",
+            "/models/fish-audio/s3-pro:free/endpoints", "/models/heygen/heygen-voice-turbo:free/endpoints", "/models/elevenlabs/eleven-v4/endpoints",
+            "/models/microsoft/mai-voice-2.1/endpoints", "/models/google/gemini-3.8-flash-tts/endpoints", "/credits"],
+  "takes": [ { "label": "free-fish-s3-pro", "model": "fish-audio/s3-pro:free" },
+             { "label": "free-heygen-turbo", "model": "heygen/heygen-voice-turbo:free" },
+             { "label": "free-fish-s21-pro", "model": "fish-audio/s2.1-pro:free" } ] }

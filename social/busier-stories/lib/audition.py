@@ -5,6 +5,7 @@ The key comes from the environment (OPENROUTER_API_KEY, a GitHub secret); it is 
 audition.json:
   { "story": "dominos",            story folder under stories/
     "beats": [0, 1, 5, 6],         optional: only these beats (default: all)
+    "probe": ["/models?output_modalities=speech"],   optional read-only API paths to save in probe.json
     "list": true,                  also write models.json: every speech model OpenRouter lists, with its voices
     "auto_free": 2,                try every model whose id ends with ":free", with up to N of its voices
     "paid": false,                 paid takes run only when this is true
@@ -58,6 +59,14 @@ def voices_of(m):
 
 report = {'story': cfg['story'], 'takes': [], 'skipped': []}
 takes = list(cfg.get('takes', []))
+
+if cfg.get('probe'):  # read-only looks at the API (which models and voices exist); costs nothing
+    probes = {}
+    for path in cfg['probe']:
+        st, ct, raw = call(path, timeout=60)
+        probes[path] = {'status': st, 'bytes': len(raw), 'body': raw[:int(cfg.get('probe_bytes', 6000))].decode('utf-8', 'replace')}
+        print('probe', path, st, len(raw))
+    json.dump(probes, open(os.path.join(out, 'probe.json'), 'w'), indent=1)
 
 if cfg.get('list') or cfg.get('auto_free'):
     st, ct, raw = call('/models', timeout=60)
