@@ -107,7 +107,7 @@
       "at": "biggest",
       "text": "the biggest day of the year",
       "x": 540,
-      "y": 1450,
+      "y": 1535,
       "color": "#3f9a4f",
       "icon": false,
       "size": 54
@@ -173,7 +173,7 @@
       "at": "line",
       "text": "one line of error",
       "x": 290,
-      "y": 1380,
+      "y": 1535,
       "color": "#e0483d",
       "icon": false,
       "size": 54
@@ -324,8 +324,8 @@
      "stamp": {
       "at": "nothing",
       "text": "nothing",
-      "x": 540,
-      "y": 1320,
+      "x": 480,
+      "y": 1540,
       "color": "#e0483d",
       "icon": false,
       "size": 70
@@ -627,7 +627,7 @@
        "at": "greenhouse",
        "text": "a greenhouse",
        "x": 540,
-       "y": 1400,
+       "y": 1535,
        "color": "#3f9a4f",
        "icon": false,
        "size": 64
@@ -635,8 +635,8 @@
       {
        "at": "alive",
        "text": "keep it alive",
-       "x": 540,
-       "y": 1520,
+       "x": 230,
+       "y": 1180,
        "color": "#3f9a4f",
        "icon": false,
        "size": 54

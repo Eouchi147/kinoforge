@@ -169,6 +169,7 @@ Icons (`icon`): `phone check pin search voicemail mail cal scissors wrench sandw
 
 A feature label wider than the safe width breaks into two lines near its middle and only then shrinks, so a long feature line stays readable (ask for `size` 52 to 56 and let it wrap).
 
+- Captions are burned in by the render, not the engine, so local stills do not show them: one line centred at about y 1380 to 1440. A stamp must stay out of y 1335 to 1490 (use 1320 or higher, or about 1535), and nothing goes under 1600.
 - Example tag: frame 0 until the lesson beat (top left of the safe area).
 - Clock stamp: from the `clock` track, under the tag.
 - Lesson card: the words after "lesson:" (with its colon; a story may say the plain word earlier) in the lesson beat, each landing on its spoken word; `key` words in the accent.

@@ -471,7 +471,7 @@
        "at": "two",
        "text": "two months ago",
        "x": 540,
-       "y": 1440,
+       "y": 1535,
        "color": "#6b6f80",
        "icon": false,
        "size": 54
@@ -671,7 +671,7 @@
        "at": "less",
        "text": "less than I remembered",
        "x": 540,
-       "y": 1500,
+       "y": 1540,
        "color": "#23a26b",
        "icon": false,
        "size": 50
