@@ -1,0 +1,14 @@
+{
+ "story": "ben-jerry",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "meredith",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "d"
+  }
+ ]
+}

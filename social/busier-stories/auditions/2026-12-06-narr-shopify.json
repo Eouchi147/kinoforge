@@ -1,0 +1,11 @@
+{
+ "story": "shopify",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "model": "fish-audio/s3-pro:free",
+   "label": "a"
+  }
+ ]
+}

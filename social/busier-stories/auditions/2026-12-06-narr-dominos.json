@@ -1,0 +1,14 @@
+{
+ "story": "dominos",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "lucian",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "f"
+  }
+ ]
+}

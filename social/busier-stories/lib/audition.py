@@ -12,6 +12,7 @@ audition.json:
     "cap_usd": 1.0,                hard cap: the paid takes' estimated cost must fit, or nothing paid runs
     "takes": [ { "label": "eleven-v4-george", "model": "elevenlabs/eleven-v4", "voice": "george",
                  "usd_per_m_chars": 80, "pause": "[pause]", "format": "mp3", "extra": {} } ] }
+"replace": {"Busier": "Bizzy er"} on a take respells words in the spoken text (pronunciation tests).
 "format": "pcm" is raw 16-bit mono at "pcm_rate" (default 24000; HeyGen's free voice sends 44100).
 A take with "usd_per_m_chars" or "est_usd" is a paid take. Results: <label>.mp3 (or .wav) and report.json.
 """
@@ -24,13 +25,14 @@ here = os.path.dirname(os.path.abspath(__file__))
 story = json.load(open(os.path.join(here, '..', 'stories', cfg['story'], 'script.json')))
 
 
-def spoken(pause):
+def spoken(pause, repl=None):
     beats = story['beats']
     if cfg.get('beats') is not None: beats = [beats[i] for i in cfg['beats']]
     lines = []
     for b in beats:
         t = re.sub(r'\{[^|}]*\|([^}]*)\}', r'\1', b['say'])
         t = re.sub(r'\s*//\s*', ' ' + pause + ' ' if pause else ' ', t)
+        for k, v in (repl or {}).items(): t = t.replace(k, v)   # say a word another way, for this take only
         lines.append(re.sub(r'\s+', ' ', t).strip())
     return '\n\n'.join(lines)
 
@@ -109,7 +111,7 @@ def est(t, chars):
 
 plan, total = [], 0.0
 for t in takes:
-    text = spoken(t.get('pause', ''))
+    text = spoken(t.get('pause', ''), t.get('replace'))
     c = est(t, len(text))
     if c > 0 and not cfg.get('paid'):
         report['skipped'].append({'label': t['label'], 'why': 'paid take, audition is free only', 'est_usd': round(c, 4)}); continue

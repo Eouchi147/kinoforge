@@ -1,0 +1,74 @@
+{
+ "story": "dominos",
+ "beats": [
+  6
+ ],
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "lucian",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "plain"
+  },
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "lucian",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "plain2"
+  },
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "lucian",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "bizzy-er",
+   "replace": {
+    "Busier": "Bizzy er"
+   }
+  },
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "lucian",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "bizzier",
+   "replace": {
+    "Busier": "Bizzier"
+   }
+  },
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "lucian",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "busy-er",
+   "replace": {
+    "Busier": "Busy er"
+   }
+  },
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "lucian",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "bizzy-hyphen",
+   "replace": {
+    "Busier": "Bizzy-er"
+   }
+  },
+  {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "lucian",
+   "format": "pcm",
+   "pcm_rate": 44100,
+   "label": "busyer",
+   "replace": {
+    "Busier": "Busyer"
+   }
+  }
+ ]
+}
