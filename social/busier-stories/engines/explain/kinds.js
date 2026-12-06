@@ -956,7 +956,7 @@ K.dm = (s, T0, t, th) => {
     total += h * Math.min(1, grow) + gap;
   }
   c.save(); rr(X0 - 20, top + 110, 760, floor - top - 110, 0); c.clip();
-  let y = Math.max(top + 140, floor - total);
+  let y = Math.min(top + 140, floor - total);
   for (const b of shown) {
     const { m, Tk, typing, h, grow } = b;
     const w = typing ? 150 : m.size.w;
