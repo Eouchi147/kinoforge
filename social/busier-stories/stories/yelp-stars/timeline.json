@@ -1,0 +1,817 @@
+{
+ "duration": 51.979,
+ "words": [
+  {
+   "w": "One",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "more",
+   "start": 0.54,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "star",
+   "start": 0.78,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.1,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "Yelp",
+   "start": 1.26,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "meant",
+   "start": 1.82,
+   "end": 2.05,
+   "beat": 0
+  },
+  {
+   "w": "five",
+   "start": 2.07,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 2.38,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "nine",
+   "start": 2.62,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "percent",
+   "start": 2.94,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "more",
+   "start": 3.26,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "revenue",
+   "start": 3.5,
+   "end": 3.98,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 4.0,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "an",
+   "start": 4.14,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "independent",
+   "start": 4.3,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "restaurant.",
+   "start": 4.86,
+   "end": 6.06,
+   "beat": 0
+  },
+  {
+   "w": "Harvard",
+   "start": 6.11,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "Business",
+   "start": 6.54,
+   "end": 6.86,
+   "beat": 1
+  },
+  {
+   "w": "School",
+   "start": 6.88,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "professor",
+   "start": 7.1,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "Michael",
+   "start": 7.5,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "Luca",
+   "start": 7.9,
+   "end": 8.52,
+   "beat": 1
+  },
+  {
+   "w": "studied",
+   "start": 8.54,
+   "end": 8.76,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 8.78,
+   "end": 8.9,
+   "beat": 1
+  },
+  {
+   "w": "restaurants",
+   "start": 8.86,
+   "end": 9.32,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 9.34,
+   "end": 9.51,
+   "beat": 1
+  },
+  {
+   "w": "Seattle.",
+   "start": 9.53,
+   "end": 10.48,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 10.5,
+   "end": 10.62,
+   "beat": 2
+  },
+  {
+   "w": "matched",
+   "start": 10.54,
+   "end": 10.92,
+   "beat": 2
+  },
+  {
+   "w": "Yelp",
+   "start": 10.94,
+   "end": 11.4,
+   "beat": 2
+  },
+  {
+   "w": "ratings",
+   "start": 11.42,
+   "end": 11.72,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 11.74,
+   "end": 11.88,
+   "beat": 2
+  },
+  {
+   "w": "Washington",
+   "start": 11.9,
+   "end": 12.44,
+   "beat": 2
+  },
+  {
+   "w": "State",
+   "start": 12.46,
+   "end": 12.76,
+   "beat": 2
+  },
+  {
+   "w": "revenue",
+   "start": 12.78,
+   "end": 13.16,
+   "beat": 2
+  },
+  {
+   "w": "data",
+   "start": 13.18,
+   "end": 13.48,
+   "beat": 2
+  },
+  {
+   "w": "from",
+   "start": 13.5,
+   "end": 13.88,
+   "beat": 2
+  },
+  {
+   "w": "2003",
+   "start": 13.9,
+   "end": 14.56,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 14.58,
+   "end": 14.92,
+   "beat": 2
+  },
+  {
+   "w": "2009.",
+   "start": 14.94,
+   "end": 16.06,
+   "beat": 2
+  },
+  {
+   "w": "One",
+   "start": 16.08,
+   "end": 16.36,
+   "beat": 3
+  },
+  {
+   "w": "extra",
+   "start": 16.38,
+   "end": 16.84,
+   "beat": 3
+  },
+  {
+   "w": "star",
+   "start": 16.86,
+   "end": 17.16,
+   "beat": 3
+  },
+  {
+   "w": "went",
+   "start": 17.18,
+   "end": 17.4,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 17.42,
+   "end": 17.72,
+   "beat": 3
+  },
+  {
+   "w": "5 to 9 percent",
+   "start": 17.74,
+   "end": 18.84,
+   "beat": 3
+  },
+  {
+   "w": "more",
+   "start": 18.86,
+   "end": 19.08,
+   "beat": 3
+  },
+  {
+   "w": "revenue.",
+   "start": 19.1,
+   "end": 19.88,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 19.9,
+   "end": 20.143,
+   "beat": 4
+  },
+  {
+   "w": "only",
+   "start": 20.163,
+   "end": 20.383,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 20.403,
+   "end": 20.623,
+   "beat": 4
+  },
+  {
+   "w": "independent",
+   "start": 20.643,
+   "end": 21.263,
+   "beat": 4
+  },
+  {
+   "w": "restaurants.",
+   "start": 21.283,
+   "end": 22.28,
+   "beat": 4
+  },
+  {
+   "w": "For",
+   "start": 22.3,
+   "end": 22.42,
+   "beat": 4
+  },
+  {
+   "w": "chains,",
+   "start": 22.44,
+   "end": 23.07,
+   "beat": 4
+  },
+  {
+   "w": "ratings",
+   "start": 23.09,
+   "end": 23.6,
+   "beat": 4
+  },
+  {
+   "w": "barely",
+   "start": 23.62,
+   "end": 23.983,
+   "beat": 4
+  },
+  {
+   "w": "mattered.",
+   "start": 24.003,
+   "end": 24.58,
+   "beat": 4
+  },
+  {
+   "w": "As",
+   "start": 24.6,
+   "end": 24.783,
+   "beat": 5
+  },
+  {
+   "w": "Yelp",
+   "start": 24.803,
+   "end": 25.343,
+   "beat": 5
+  },
+  {
+   "w": "spread,",
+   "start": 25.363,
+   "end": 25.88,
+   "beat": 5
+  },
+  {
+   "w": "he",
+   "start": 25.9,
+   "end": 26.063,
+   "beat": 5
+  },
+  {
+   "w": "also",
+   "start": 26.083,
+   "end": 26.303,
+   "beat": 5
+  },
+  {
+   "w": "found",
+   "start": 26.323,
+   "end": 26.623,
+   "beat": 5
+  },
+  {
+   "w": "demand",
+   "start": 26.643,
+   "end": 27.103,
+   "beat": 5
+  },
+  {
+   "w": "shifting",
+   "start": 27.123,
+   "end": 27.583,
+   "beat": 5
+  },
+  {
+   "w": "away",
+   "start": 27.603,
+   "end": 27.88,
+   "beat": 5
+  },
+  {
+   "w": "from",
+   "start": 27.9,
+   "end": 28.02,
+   "beat": 5
+  },
+  {
+   "w": "chains,",
+   "start": 28.003,
+   "end": 28.74,
+   "beat": 5
+  },
+  {
+   "w": "toward",
+   "start": 28.76,
+   "end": 29.239,
+   "beat": 5
+  },
+  {
+   "w": "independents.",
+   "start": 29.259,
+   "end": 30.41,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 30.43,
+   "end": 30.55,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 30.539,
+   "end": 31.38,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 31.4,
+   "end": 31.52,
+   "beat": 6
+  },
+  {
+   "w": "an",
+   "start": 31.499,
+   "end": 31.65,
+   "beat": 6
+  },
+  {
+   "w": "owner",
+   "start": 31.67,
+   "end": 32.06,
+   "beat": 6
+  },
+  {
+   "w": "run",
+   "start": 32.08,
+   "end": 32.4,
+   "beat": 6
+  },
+  {
+   "w": "business,",
+   "start": 32.42,
+   "end": 32.95,
+   "beat": 6
+  },
+  {
+   "w": "what",
+   "start": 32.97,
+   "end": 33.159,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 33.179,
+   "end": 33.49,
+   "beat": 6
+  },
+  {
+   "w": "find",
+   "start": 33.51,
+   "end": 33.799,
+   "beat": 6
+  },
+  {
+   "w": "online",
+   "start": 33.819,
+   "end": 34.439,
+   "beat": 6
+  },
+  {
+   "w": "decides",
+   "start": 34.459,
+   "end": 34.919,
+   "beat": 6
+  },
+  {
+   "w": "who",
+   "start": 34.939,
+   "end": 35.159,
+   "beat": 6
+  },
+  {
+   "w": "walks",
+   "start": 35.179,
+   "end": 35.479,
+   "beat": 6
+  },
+  {
+   "w": "in.",
+   "start": 35.499,
+   "end": 36.26,
+   "beat": 6
+  },
+  {
+   "w": "When",
+   "start": 36.28,
+   "end": 36.478,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 36.498,
+   "end": 36.958,
+   "beat": 7
+  },
+  {
+   "w": "look",
+   "start": 36.978,
+   "end": 37.198,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 37.218,
+   "end": 37.38,
+   "beat": 7
+  },
+  {
+   "w": "up",
+   "start": 37.4,
+   "end": 37.52,
+   "beat": 7
+  },
+  {
+   "w": "tonight,",
+   "start": 37.538,
+   "end": 37.91,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 37.93,
+   "end": 38.158,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 38.178,
+   "end": 38.38,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 38.4,
+   "end": 38.64,
+   "beat": 7
+  },
+  {
+   "w": "find?",
+   "start": 38.66,
+   "end": 39.29,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 39.31,
+   "end": 39.918,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.938,
+   "end": 40.078,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 40.098,
+   "end": 40.318,
+   "beat": 7
+  },
+  {
+   "w": "system",
+   "start": 40.338,
+   "end": 40.558,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 40.578,
+   "end": 40.718,
+   "beat": 7
+  },
+  {
+   "w": "builds",
+   "start": 40.738,
+   "end": 41.118,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 41.138,
+   "end": 41.278,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 41.298,
+   "end": 41.438,
+   "beat": 7
+  },
+  {
+   "w": "see:",
+   "start": 41.458,
+   "end": 41.96,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.98,
+   "end": 42.158,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 42.178,
+   "end": 42.798,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.818,
+   "end": 42.97,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 42.99,
+   "end": 43.358,
+   "beat": 7
+  },
+  {
+   "w": "profile,",
+   "start": 43.378,
+   "end": 43.918,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.938,
+   "end": 44.078,
+   "beat": 7
+  },
+  {
+   "w": "review",
+   "start": 44.098,
+   "end": 44.398,
+   "beat": 7
+  },
+  {
+   "w": "requests,",
+   "start": 44.418,
+   "end": 45.21,
+   "beat": 7
+  },
+  {
+   "w": "so",
+   "start": 45.23,
+   "end": 45.429,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 45.449,
+   "end": 45.589,
+   "beat": 7
+  },
+  {
+   "w": "best",
+   "start": 45.609,
+   "end": 45.829,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 45.849,
+   "end": 46.47,
+   "beat": 7
+  },
+  {
+   "w": "speak",
+   "start": 46.49,
+   "end": 46.789,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 46.809,
+   "end": 46.949,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 46.969,
+   "end": 47.47,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.49,
+   "end": 48.69,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 6.11
+  },
+  {
+   "i": 1,
+   "start": 6.11,
+   "word0": 16,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 10.5
+  },
+  {
+   "i": 2,
+   "start": 10.5,
+   "word0": 27,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 16.08
+  },
+  {
+   "i": 3,
+   "start": 16.08,
+   "word0": 40,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 19.9
+  },
+  {
+   "i": 4,
+   "start": 19.9,
+   "word0": 48,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 24.6
+  },
+  {
+   "i": 5,
+   "start": 24.6,
+   "word0": 58,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 30.43
+  },
+  {
+   "i": 6,
+   "start": 30.43,
+   "word0": 71,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 36.28
+  },
+  {
+   "i": 7,
+   "start": 36.28,
+   "word0": 86,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 49.179
+  }
+ ],
+ "hook": "One more Yelp star meant 5 to 9 percent more revenue",
+ "series": "",
+ "title": "One more star",
+ "end": {}
+}

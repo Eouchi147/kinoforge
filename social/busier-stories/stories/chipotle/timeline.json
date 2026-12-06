@@ -1,802 +1,844 @@
 {
- "duration": 46.797,
+ "duration": 47.196,
  "words": [
   {
    "w": "A",
-   "start": 0.15,
-   "end": 0.29,
+   "start": 0.26,
+   "end": 0.38,
    "beat": 0
   },
   {
    "w": "burrito",
-   "start": 0.31,
-   "end": 1.09,
+   "start": 0.3,
+   "end": 0.84,
    "beat": 0
   },
   {
    "w": "shop",
-   "start": 1.11,
-   "end": 1.41,
+   "start": 0.86,
+   "end": 1.08,
    "beat": 0
   },
   {
    "w": "that",
-   "start": 1.43,
-   "end": 1.65,
+   "start": 1.1,
+   "end": 1.22,
    "beat": 0
   },
   {
    "w": "needed",
-   "start": 1.67,
-   "end": 1.97,
+   "start": 1.18,
+   "end": 1.4,
    "beat": 0
   },
   {
    "w": "about",
-   "start": 1.99,
-   "end": 2.13,
+   "start": 1.42,
+   "end": 1.56,
    "beat": 0
   },
   {
    "w": "a",
-   "start": 2.15,
-   "end": 2.29,
+   "start": 1.58,
+   "end": 1.72,
    "beat": 0
   },
   {
    "w": "hundred",
-   "start": 2.31,
-   "end": 2.69,
+   "start": 1.74,
+   "end": 2.04,
    "beat": 0
   },
   {
    "w": "sales",
-   "start": 2.71,
-   "end": 3.41,
+   "start": 2.06,
+   "end": 2.44,
    "beat": 0
   },
   {
    "w": "a",
-   "start": 3.43,
-   "end": 3.57,
+   "start": 2.46,
+   "end": 2.58,
    "beat": 0
   },
   {
    "w": "day",
-   "start": 3.59,
-   "end": 3.81,
+   "start": 2.54,
+   "end": 2.68,
    "beat": 0
   },
   {
    "w": "to",
-   "start": 3.83,
-   "end": 4.05,
+   "start": 2.7,
+   "end": 2.82,
    "beat": 0
   },
   {
    "w": "break",
-   "start": 4.07,
-   "end": 4.69,
+   "start": 2.78,
+   "end": 3.08,
    "beat": 0
   },
   {
    "w": "even",
-   "start": 4.71,
-   "end": 4.93,
+   "start": 3.1,
+   "end": 3.59,
    "beat": 0
   },
   {
    "w": "ended",
-   "start": 4.95,
-   "end": 5.25,
+   "start": 3.61,
+   "end": 3.88,
    "beat": 0
   },
   {
    "w": "up",
-   "start": 5.27,
-   "end": 5.41,
+   "start": 3.9,
+   "end": 4.04,
    "beat": 0
   },
   {
    "w": "selling",
-   "start": 5.43,
-   "end": 5.81,
+   "start": 4.06,
+   "end": 4.36,
    "beat": 0
   },
   {
    "w": "about",
-   "start": 5.83,
-   "end": 6.05,
+   "start": 4.38,
+   "end": 4.62,
    "beat": 0
   },
   {
    "w": "a",
-   "start": 6.07,
-   "end": 6.21,
+   "start": 4.64,
+   "end": 4.76,
    "beat": 0
   },
   {
    "w": "thousand.",
-   "start": 6.23,
-   "end": 6.99,
+   "start": 4.7,
+   "end": 5.46,
    "beat": 0
   },
   {
    "w": "In",
-   "start": 7.01,
-   "end": 7.39,
+   "start": 5.48,
+   "end": 5.72,
    "beat": 1
   },
   {
    "w": "1993,",
-   "start": 7.41,
-   "end": 8.35,
+   "start": 5.74,
+   "end": 6.79,
    "beat": 1
   },
   {
    "w": "chef",
-   "start": 8.37,
-   "end": 8.75,
+   "start": 6.81,
+   "end": 7.16,
    "beat": 1
   },
   {
    "w": "Steve",
-   "start": 8.77,
-   "end": 9.07,
+   "start": 7.18,
+   "end": 7.48,
    "beat": 1
   },
   {
    "w": "Ells",
-   "start": 9.09,
-   "end": 9.47,
+   "start": 7.5,
+   "end": 7.96,
    "beat": 1
   },
   {
    "w": "opened",
-   "start": 9.49,
-   "end": 9.71,
+   "start": 7.98,
+   "end": 8.32,
    "beat": 1
   },
   {
    "w": "the",
-   "start": 9.73,
-   "end": 9.85,
+   "start": 8.34,
+   "end": 8.46,
    "beat": 1
   },
   {
    "w": "first",
-   "start": 9.81,
-   "end": 10.03,
+   "start": 8.36,
+   "end": 8.52,
    "beat": 1
   },
   {
    "w": "Chipotle",
-   "start": 10.05,
-   "end": 10.99,
+   "start": 8.54,
+   "end": 9.32,
    "beat": 1
   },
   {
    "w": "in",
-   "start": 11.01,
-   "end": 11.15,
+   "start": 9.34,
+   "end": 9.48,
    "beat": 1
   },
   {
    "w": "Denver,",
-   "start": 11.17,
-   "end": 11.71,
+   "start": 9.5,
+   "end": 10.13,
    "beat": 1
   },
   {
    "w": "in",
-   "start": 11.73,
-   "end": 11.87,
+   "start": 10.15,
+   "end": 10.36,
    "beat": 1
   },
   {
    "w": "an",
-   "start": 11.89,
-   "end": 12.03,
+   "start": 10.38,
+   "end": 10.5,
    "beat": 1
   },
   {
    "w": "old",
-   "start": 12.05,
-   "end": 12.27,
+   "start": 10.46,
+   "end": 10.6,
    "beat": 1
   },
   {
    "w": "ice",
-   "start": 12.29,
-   "end": 12.51,
+   "start": 10.62,
+   "end": 10.84,
    "beat": 1
   },
   {
    "w": "cream",
-   "start": 12.53,
-   "end": 12.83,
+   "start": 10.86,
+   "end": 11.16,
    "beat": 1
   },
   {
    "w": "shop.",
-   "start": 12.85,
-   "end": 13.43,
+   "start": 11.18,
+   "end": 11.89,
    "beat": 1
   },
   {
    "w": "His",
-   "start": 13.45,
-   "end": 13.75,
+   "start": 11.91,
+   "end": 12.04,
    "beat": 2
   },
   {
    "w": "father",
-   "start": 13.77,
-   "end": 13.99,
+   "start": 12.06,
+   "end": 12.28,
    "beat": 2
   },
   {
    "w": "helped",
-   "start": 14.01,
-   "end": 14.31,
+   "start": 12.3,
+   "end": 12.6,
    "beat": 2
   },
   {
    "w": "pay",
-   "start": 14.33,
-   "end": 14.55,
+   "start": 12.62,
+   "end": 12.76,
    "beat": 2
   },
   {
    "w": "for",
-   "start": 14.57,
-   "end": 14.71,
+   "start": 12.78,
+   "end": 12.92,
    "beat": 2
   },
   {
    "w": "it.",
-   "start": 14.73,
-   "end": 15.19,
+   "start": 12.94,
+   "end": 13.29,
    "beat": 2
   },
   {
    "w": "On",
-   "start": 15.21,
-   "end": 15.43,
+   "start": 13.31,
+   "end": 13.48,
    "beat": 2
   },
   {
    "w": "day",
-   "start": 15.45,
-   "end": 15.67,
+   "start": 13.5,
+   "end": 13.8,
    "beat": 2
   },
   {
    "w": "one,",
-   "start": 15.69,
-   "end": 16.07,
+   "start": 13.82,
+   "end": 14.24,
    "beat": 2
   },
   {
    "w": "it",
-   "start": 16.09,
-   "end": 16.23,
+   "start": 14.26,
+   "end": 14.38,
    "beat": 2
   },
   {
    "w": "took",
-   "start": 16.25,
-   "end": 16.39,
+   "start": 14.38,
+   "end": 14.52,
    "beat": 2
   },
   {
    "w": "in",
-   "start": 16.41,
-   "end": 16.55,
+   "start": 14.54,
+   "end": 14.69,
    "beat": 2
   },
   {
    "w": "a",
-   "start": 16.57,
-   "end": 16.69,
+   "start": 14.71,
+   "end": 14.83,
    "beat": 2
   },
   {
    "w": "few",
-   "start": 16.65,
-   "end": 16.87,
+   "start": 14.78,
+   "end": 15.0,
    "beat": 2
   },
   {
    "w": "hundred",
-   "start": 16.89,
-   "end": 17.19,
+   "start": 15.02,
+   "end": 15.32,
    "beat": 2
   },
   {
    "w": "dollars.",
-   "start": 17.21,
-   "end": 17.886,
+   "start": 15.34,
+   "end": 16.13,
    "beat": 2
   },
   {
    "w": "That",
-   "start": 17.906,
-   "end": 18.206,
+   "start": 16.15,
+   "end": 16.36,
    "beat": 3
   },
   {
    "w": "October,",
-   "start": 18.226,
-   "end": 18.846,
+   "start": 16.38,
+   "end": 17.09,
    "beat": 3
   },
   {
    "w": "the",
-   "start": 18.866,
-   "end": 19.006,
+   "start": 17.11,
+   "end": 17.23,
    "beat": 3
   },
   {
    "w": "Rocky",
-   "start": 19.026,
-   "end": 19.406,
+   "start": 17.18,
+   "end": 17.56,
    "beat": 3
   },
   {
    "w": "Mountain",
-   "start": 19.426,
-   "end": 19.806,
+   "start": 17.58,
+   "end": 17.96,
    "beat": 3
   },
   {
    "w": "News",
-   "start": 19.826,
-   "end": 20.126,
+   "start": 17.98,
+   "end": 18.28,
    "beat": 3
   },
   {
    "w": "gave",
-   "start": 20.146,
-   "end": 20.286,
+   "start": 18.3,
+   "end": 18.44,
    "beat": 3
   },
   {
    "w": "it",
-   "start": 20.306,
-   "end": 20.426,
+   "start": 18.46,
+   "end": 18.58,
    "beat": 3
   },
   {
    "w": "an",
-   "start": 20.386,
-   "end": 20.526,
+   "start": 18.54,
+   "end": 18.76,
    "beat": 3
   },
   {
    "w": "A.",
-   "start": 20.546,
-   "end": 21.05,
+   "start": 18.78,
+   "end": 19.47,
    "beat": 3
   },
   {
    "w": "A",
-   "start": 21.07,
-   "end": 21.29,
+   "start": 19.49,
+   "end": 19.645,
    "beat": 4
   },
   {
    "w": "long",
-   "start": 21.31,
-   "end": 21.53,
+   "start": 19.665,
+   "end": 19.885,
    "beat": 4
   },
   {
    "w": "line",
-   "start": 21.55,
-   "end": 21.93,
+   "start": 19.905,
+   "end": 20.205,
    "beat": 4
   },
   {
    "w": "ran",
-   "start": 21.95,
-   "end": 22.17,
+   "start": 20.225,
+   "end": 20.445,
    "beat": 4
   },
   {
    "w": "out",
-   "start": 22.19,
-   "end": 22.33,
+   "start": 20.465,
+   "end": 20.605,
    "beat": 4
   },
   {
    "w": "the",
-   "start": 22.35,
-   "end": 22.49,
+   "start": 20.625,
+   "end": 20.765,
    "beat": 4
   },
   {
    "w": "door",
-   "start": 22.51,
-   "end": 22.73,
+   "start": 20.785,
+   "end": 21.005,
    "beat": 4
   },
   {
    "w": "and",
-   "start": 22.75,
-   "end": 22.89,
+   "start": 21.025,
+   "end": 21.165,
    "beat": 4
   },
   {
    "w": "down",
-   "start": 22.91,
-   "end": 23.13,
+   "start": 21.185,
+   "end": 21.325,
    "beat": 4
   },
   {
    "w": "the",
-   "start": 23.15,
-   "end": 23.27,
+   "start": 21.345,
+   "end": 21.485,
    "beat": 4
   },
   {
    "w": "block.",
-   "start": 23.23,
-   "end": 23.867,
+   "start": 21.505,
+   "end": 22.14,
    "beat": 4
   },
   {
    "w": "Soon",
-   "start": 23.887,
-   "end": 24.267,
+   "start": 22.16,
+   "end": 22.525,
    "beat": 5
   },
   {
    "w": "it",
-   "start": 24.287,
-   "end": 24.407,
+   "start": 22.545,
+   "end": 22.665,
    "beat": 5
   },
   {
    "w": "was",
-   "start": 24.367,
-   "end": 24.507,
+   "start": 22.625,
+   "end": 22.765,
    "beat": 5
   },
   {
    "w": "selling",
-   "start": 24.527,
-   "end": 24.987,
+   "start": 22.785,
+   "end": 23.085,
    "beat": 5
   },
   {
    "w": "about",
-   "start": 25.007,
-   "end": 25.227,
+   "start": 23.105,
+   "end": 23.43,
    "beat": 5
   },
   {
    "w": "a",
-   "start": 25.247,
-   "end": 25.387,
+   "start": 23.45,
+   "end": 23.57,
    "beat": 5
   },
   {
    "w": "thousand",
-   "start": 25.407,
-   "end": 25.787,
+   "start": 23.505,
+   "end": 23.805,
    "beat": 5
   },
   {
    "w": "burritos",
-   "start": 25.807,
-   "end": 26.587,
+   "start": 23.825,
+   "end": 24.525,
    "beat": 5
   },
   {
    "w": "a",
-   "start": 26.607,
-   "end": 26.727,
+   "start": 24.545,
+   "end": 24.665,
    "beat": 5
   },
   {
    "w": "day,",
-   "start": 26.687,
-   "end": 26.907,
+   "start": 24.625,
+   "end": 25.01,
    "beat": 5
   },
   {
    "w": "and",
-   "start": 26.927,
-   "end": 27.067,
+   "start": 25.03,
+   "end": 25.18,
    "beat": 5
   },
   {
    "w": "at",
-   "start": 27.087,
-   "end": 27.227,
+   "start": 25.2,
+   "end": 25.325,
    "beat": 5
   },
   {
    "w": "times",
-   "start": 27.247,
-   "end": 27.547,
+   "start": 25.345,
+   "end": 25.565,
    "beat": 5
   },
   {
    "w": "it",
-   "start": 27.567,
-   "end": 27.707,
+   "start": 25.585,
+   "end": 25.725,
    "beat": 5
   },
   {
    "w": "ran",
-   "start": 27.727,
-   "end": 28.027,
+   "start": 25.745,
+   "end": 25.965,
    "beat": 5
   },
   {
    "w": "out",
-   "start": 28.047,
-   "end": 28.187,
+   "start": 25.985,
+   "end": 26.15,
    "beat": 5
   },
   {
    "w": "of",
-   "start": 28.207,
-   "end": 28.327,
+   "start": 26.17,
+   "end": 26.29,
    "beat": 5
   },
   {
    "w": "food.",
-   "start": 28.287,
-   "end": 28.867,
+   "start": 26.225,
+   "end": 26.93,
    "beat": 5
   },
   {
    "w": "The",
-   "start": 28.887,
-   "end": 29.107,
+   "start": 26.95,
+   "end": 27.129,
    "beat": 6
   },
   {
    "w": "lesson:",
-   "start": 29.127,
-   "end": 29.747,
+   "start": 27.149,
+   "end": 27.87,
    "beat": 6
   },
   {
    "w": "customers",
-   "start": 29.767,
-   "end": 30.387,
+   "start": 27.89,
+   "end": 28.409,
    "beat": 6
   },
   {
    "w": "can",
-   "start": 30.407,
-   "end": 30.627,
+   "start": 28.429,
+   "end": 28.569,
    "beat": 6
   },
   {
    "w": "arrive",
-   "start": 30.647,
-   "end": 31.027,
+   "start": 28.589,
+   "end": 28.969,
    "beat": 6
   },
   {
    "w": "faster",
-   "start": 31.047,
-   "end": 31.347,
+   "start": 28.989,
+   "end": 29.369,
    "beat": 6
   },
   {
    "w": "than",
-   "start": 31.367,
-   "end": 31.507,
+   "start": 29.389,
+   "end": 29.529,
    "beat": 6
   },
   {
    "w": "you",
-   "start": 31.527,
-   "end": 31.667,
+   "start": 29.549,
+   "end": 29.689,
    "beat": 6
   },
   {
    "w": "planned.",
-   "start": 31.687,
-   "end": 32.307,
+   "start": 29.709,
+   "end": 30.19,
    "beat": 6
   },
   {
    "w": "Be",
-   "start": 32.327,
-   "end": 32.467,
+   "start": 30.21,
+   "end": 30.409,
    "beat": 6
   },
   {
    "w": "ready",
-   "start": 32.487,
-   "end": 32.787,
+   "start": 30.429,
+   "end": 30.649,
    "beat": 6
   },
   {
    "w": "for",
-   "start": 32.807,
-   "end": 33.056,
+   "start": 30.669,
+   "end": 30.809,
    "beat": 6
   },
   {
    "w": "every",
-   "start": 33.076,
-   "end": 33.363,
+   "start": 30.829,
+   "end": 31.03,
    "beat": 6
   },
   {
    "w": "one.",
-   "start": 33.383,
-   "end": 33.823,
+   "start": 31.05,
+   "end": 31.66,
    "beat": 6
   },
   {
    "w": "When",
-   "start": 33.843,
-   "end": 34.063,
+   "start": 31.68,
+   "end": 31.8,
    "beat": 7
   },
   {
    "w": "your",
-   "start": 34.083,
-   "end": 34.223,
+   "start": 31.789,
+   "end": 31.929,
    "beat": 7
   },
   {
    "w": "rush",
-   "start": 34.243,
-   "end": 34.543,
+   "start": 31.949,
+   "end": 32.329,
    "beat": 7
   },
   {
    "w": "comes,",
-   "start": 34.563,
-   "end": 35.023,
+   "start": 32.349,
+   "end": 32.78,
    "beat": 7
   },
   {
    "w": "who",
-   "start": 35.043,
-   "end": 35.183,
+   "start": 32.8,
+   "end": 32.969,
    "beat": 7
   },
   {
    "w": "answers",
-   "start": 35.203,
-   "end": 35.663,
+   "start": 32.989,
+   "end": 33.289,
    "beat": 7
   },
   {
    "w": "the",
-   "start": 35.683,
-   "end": 35.823,
+   "start": 33.309,
+   "end": 33.449,
    "beat": 7
   },
   {
    "w": "phone?",
-   "start": 35.843,
-   "end": 36.383,
+   "start": 33.469,
+   "end": 34.09,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 34.11,
+   "end": 34.238,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 34.258,
+   "end": 34.378,
+   "beat": 7
+  },
+  {
+   "w": "restaurant,",
+   "start": 34.338,
+   "end": 35.04,
    "beat": 7
   },
   {
    "w": "Busier",
-   "start": 36.403,
-   "end": 37.103,
+   "start": 35.06,
+   "end": 35.598,
    "beat": 7
   },
   {
    "w": "is",
-   "start": 37.123,
-   "end": 37.263,
+   "start": 35.618,
+   "end": 35.758,
    "beat": 7
   },
   {
    "w": "one",
-   "start": 37.283,
-   "end": 37.503,
+   "start": 35.778,
+   "end": 35.918,
    "beat": 7
   },
   {
-   "w": "system",
-   "start": 37.523,
-   "end": 37.823,
+   "w": "system:",
+   "start": 35.938,
+   "end": 36.48,
    "beat": 7
   },
   {
-   "w": "that",
-   "start": 37.843,
-   "end": 37.983,
+   "w": "customers",
+   "start": 36.5,
+   "end": 36.958,
    "beat": 7
   },
   {
-   "w": "gets",
-   "start": 38.003,
-   "end": 38.223,
+   "w": "order",
+   "start": 36.978,
+   "end": 37.278,
    "beat": 7
   },
   {
-   "w": "you",
-   "start": 38.243,
-   "end": 38.383,
+   "w": "ahead",
+   "start": 37.298,
+   "end": 37.518,
    "beat": 7
   },
   {
-   "w": "found,",
-   "start": 38.403,
-   "end": 38.943,
+   "w": "on",
+   "start": 37.538,
+   "end": 37.678,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 37.698,
+   "end": 37.818,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 37.778,
+   "end": 38.45,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 38.47,
+   "end": 38.638,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 38.658,
+   "end": 39.038,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 39.058,
+   "end": 39.678,
    "beat": 7
   },
   {
    "w": "answers",
-   "start": 38.963,
-   "end": 39.423,
+   "start": 39.698,
+   "end": 40.158,
    "beat": 7
   },
   {
    "w": "every",
-   "start": 39.443,
-   "end": 39.663,
+   "start": 40.178,
+   "end": 40.398,
    "beat": 7
   },
   {
-   "w": "customer",
-   "start": 39.683,
-   "end": 40.303,
-   "beat": 7
-  },
-  {
-   "w": "and",
-   "start": 40.323,
-   "end": 40.463,
-   "beat": 7
-  },
-  {
-   "w": "books",
-   "start": 40.483,
-   "end": 40.783,
-   "beat": 7
-  },
-  {
-   "w": "the",
-   "start": 40.803,
-   "end": 40.943,
-   "beat": 7
-  },
-  {
-   "w": "job,",
-   "start": 40.963,
-   "end": 41.423,
-   "beat": 7
-  },
-  {
-   "w": "day",
-   "start": 41.443,
-   "end": 41.663,
+   "w": "call,",
+   "start": 40.418,
+   "end": 40.92,
    "beat": 7
   },
   {
    "w": "and",
-   "start": 41.683,
-   "end": 41.823,
+   "start": 40.94,
+   "end": 41.118,
    "beat": 7
   },
   {
-   "w": "night.",
-   "start": 41.843,
-   "end": 42.383,
+   "w": "every",
+   "start": 41.138,
+   "end": 41.358,
+   "beat": 7
+  },
+  {
+   "w": "order",
+   "start": 41.378,
+   "end": 41.678,
+   "beat": 7
+  },
+  {
+   "w": "reaches",
+   "start": 41.698,
+   "end": 41.998,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.018,
+   "end": 42.158,
+   "beat": 7
+  },
+  {
+   "w": "phone.",
+   "start": 42.178,
+   "end": 42.7,
    "beat": 7
   },
   {
    "w": "busier.ca",
-   "start": 42.403,
-   "end": 43.603,
+   "start": 42.72,
+   "end": 43.92,
    "beat": 7
   }
  ],
@@ -809,77 +851,77 @@
     "k": "words",
     "t": ""
    },
-   "end": 7.11
+   "end": 5.48
   },
   {
    "i": 1,
-   "start": 7.11,
+   "start": 5.48,
    "word0": 20,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 13.55
+   "end": 11.91
   },
   {
    "i": 2,
-   "start": 13.55,
+   "start": 11.91,
    "word0": 37,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 18.006
+   "end": 16.15
   },
   {
    "i": 3,
-   "start": 18.006,
+   "start": 16.15,
    "word0": 53,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 21.17
+   "end": 19.49
   },
   {
    "i": 4,
-   "start": 21.17,
+   "start": 19.49,
    "word0": 63,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 23.987
+   "end": 22.16
   },
   {
    "i": 5,
-   "start": 23.987,
+   "start": 22.16,
    "word0": 74,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 28.987
+   "end": 26.95
   },
   {
    "i": 6,
-   "start": 28.987,
+   "start": 26.95,
    "word0": 92,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 33.943
+   "end": 31.68
   },
   {
    "i": 7,
-   "start": 33.943,
+   "start": 31.68,
    "word0": 106,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 43.997
+   "end": 44.396
   }
  ],
  "hook": "",

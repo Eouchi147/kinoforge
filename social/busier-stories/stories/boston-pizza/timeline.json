@@ -1,0 +1,837 @@
+{
+ "duration": 48.625,
+ "words": [
+  {
+   "w": "A",
+   "start": 0.26,
+   "end": 0.39,
+   "beat": 0
+  },
+  {
+   "w": "Mountie",
+   "start": 0.41,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "ate",
+   "start": 0.86,
+   "end": 1.11,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 1.13,
+   "end": 1.25,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 1.18,
+   "end": 1.36,
+   "beat": 0
+  },
+  {
+   "w": "pizza",
+   "start": 1.38,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 1.74,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 1.9,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "life,",
+   "start": 2.06,
+   "end": 2.49,
+   "beat": 0
+  },
+  {
+   "w": "then",
+   "start": 2.51,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "helped",
+   "start": 2.78,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "build",
+   "start": 3.02,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "Boston",
+   "start": 3.26,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "Pizza",
+   "start": 3.74,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "into",
+   "start": 4.22,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.38,
+   "end": 4.5,
+   "beat": 0
+  },
+  {
+   "w": "national",
+   "start": 4.46,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "chain.",
+   "start": 4.86,
+   "end": 5.55,
+   "beat": 0
+  },
+  {
+   "w": "RCMP",
+   "start": 5.57,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "officer",
+   "start": 6.38,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "Jim",
+   "start": 6.78,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "Treliving",
+   "start": 7.1,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "had",
+   "start": 7.66,
+   "end": 7.78,
+   "beat": 1
+  },
+  {
+   "w": "his",
+   "start": 7.74,
+   "end": 8.119,
+   "beat": 1
+  },
+  {
+   "w": "first",
+   "start": 8.139,
+   "end": 8.359,
+   "beat": 1
+  },
+  {
+   "w": "pizza",
+   "start": 8.379,
+   "end": 8.679,
+   "beat": 1
+  },
+  {
+   "w": "at",
+   "start": 8.699,
+   "end": 8.839,
+   "beat": 1
+  },
+  {
+   "w": "Boston",
+   "start": 8.859,
+   "end": 9.239,
+   "beat": 1
+  },
+  {
+   "w": "Pizza",
+   "start": 9.259,
+   "end": 9.639,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 9.659,
+   "end": 9.779,
+   "beat": 1
+  },
+  {
+   "w": "Edmonton,",
+   "start": 9.739,
+   "end": 10.45,
+   "beat": 1
+  },
+  {
+   "w": "open",
+   "start": 10.47,
+   "end": 10.919,
+   "beat": 1
+  },
+  {
+   "w": "since",
+   "start": 10.939,
+   "end": 11.33,
+   "beat": 1
+  },
+  {
+   "w": "1964.",
+   "start": 11.35,
+   "end": 12.55,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 12.65,
+   "end": 12.77,
+   "beat": 2
+  },
+  {
+   "w": "left",
+   "start": 12.699,
+   "end": 12.999,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 13.019,
+   "end": 13.159,
+   "beat": 2
+  },
+  {
+   "w": "force,",
+   "start": 13.179,
+   "end": 13.84,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 13.86,
+   "end": 13.98,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 13.979,
+   "end": 14.199,
+   "beat": 2
+  },
+  {
+   "w": "1968",
+   "start": 14.219,
+   "end": 15.01,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 15.03,
+   "end": 15.159,
+   "beat": 2
+  },
+  {
+   "w": "opened",
+   "start": 15.179,
+   "end": 15.399,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 15.419,
+   "end": 15.57,
+   "beat": 2
+  },
+  {
+   "w": "Boston",
+   "start": 15.59,
+   "end": 16.06,
+   "beat": 2
+  },
+  {
+   "w": "Pizza",
+   "start": 16.08,
+   "end": 16.519,
+   "beat": 2
+  },
+  {
+   "w": "franchise",
+   "start": 16.539,
+   "end": 16.919,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 16.939,
+   "end": 17.079,
+   "beat": 2
+  },
+  {
+   "w": "Penticton,",
+   "start": 17.099,
+   "end": 18.14,
+   "beat": 2
+  },
+  {
+   "w": "B",
+   "start": 18.16,
+   "end": 18.35,
+   "beat": 2
+  },
+  {
+   "w": "C.",
+   "start": 18.37,
+   "end": 19.19,
+   "beat": 2
+  },
+  {
+   "w": "There",
+   "start": 19.21,
+   "end": 19.483,
+   "beat": 3
+  },
+  {
+   "w": "he",
+   "start": 19.503,
+   "end": 19.643,
+   "beat": 3
+  },
+  {
+   "w": "met",
+   "start": 19.663,
+   "end": 19.883,
+   "beat": 3
+  },
+  {
+   "w": "an",
+   "start": 19.903,
+   "end": 20.043,
+   "beat": 3
+  },
+  {
+   "w": "accountant,",
+   "start": 20.063,
+   "end": 20.62,
+   "beat": 3
+  },
+  {
+   "w": "George",
+   "start": 20.64,
+   "end": 20.923,
+   "beat": 3
+  },
+  {
+   "w": "Melville.",
+   "start": 20.943,
+   "end": 21.75,
+   "beat": 3
+  },
+  {
+   "w": "They",
+   "start": 21.77,
+   "end": 21.963,
+   "beat": 3
+  },
+  {
+   "w": "became",
+   "start": 21.983,
+   "end": 22.203,
+   "beat": 3
+  },
+  {
+   "w": "partners.",
+   "start": 22.223,
+   "end": 23.24,
+   "beat": 3
+  },
+  {
+   "w": "In",
+   "start": 23.26,
+   "end": 23.483,
+   "beat": 4
+  },
+  {
+   "w": "1983,",
+   "start": 23.503,
+   "end": 24.59,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 24.61,
+   "end": 24.73,
+   "beat": 4
+  },
+  {
+   "w": "bought",
+   "start": 24.703,
+   "end": 25.003,
+   "beat": 4
+  },
+  {
+   "w": "into",
+   "start": 25.023,
+   "end": 25.243,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 25.263,
+   "end": 25.383,
+   "beat": 4
+  },
+  {
+   "w": "parent",
+   "start": 25.343,
+   "end": 25.643,
+   "beat": 4
+  },
+  {
+   "w": "company,",
+   "start": 25.663,
+   "end": 26.195,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 26.215,
+   "end": 26.435,
+   "beat": 4
+  },
+  {
+   "w": "later",
+   "start": 26.455,
+   "end": 26.75,
+   "beat": 4
+  },
+  {
+   "w": "took",
+   "start": 26.77,
+   "end": 26.94,
+   "beat": 4
+  },
+  {
+   "w": "control.",
+   "start": 26.96,
+   "end": 27.5,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 27.52,
+   "end": 27.64,
+   "beat": 5
+  },
+  {
+   "w": "lesson:",
+   "start": 27.655,
+   "end": 28.38,
+   "beat": 5
+  },
+  {
+   "w": "big",
+   "start": 28.4,
+   "end": 28.675,
+   "beat": 5
+  },
+  {
+   "w": "brands",
+   "start": 28.695,
+   "end": 29.075,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 29.095,
+   "end": 29.235,
+   "beat": 5
+  },
+  {
+   "w": "built",
+   "start": 29.255,
+   "end": 29.555,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 29.575,
+   "end": 29.875,
+   "beat": 5
+  },
+  {
+   "w": "local",
+   "start": 29.895,
+   "end": 30.195,
+   "beat": 5
+  },
+  {
+   "w": "customer",
+   "start": 30.215,
+   "end": 30.675,
+   "beat": 5
+  },
+  {
+   "w": "at",
+   "start": 30.695,
+   "end": 30.835,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 30.855,
+   "end": 30.975,
+   "beat": 5
+  },
+  {
+   "w": "time.",
+   "start": 30.935,
+   "end": 31.4,
+   "beat": 5
+  },
+  {
+   "w": "Every",
+   "start": 31.42,
+   "end": 31.635,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 31.655,
+   "end": 32.115,
+   "beat": 6
+  },
+  {
+   "w": "who",
+   "start": 32.135,
+   "end": 32.355,
+   "beat": 6
+  },
+  {
+   "w": "calls",
+   "start": 32.375,
+   "end": 32.69,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 32.71,
+   "end": 32.835,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 32.855,
+   "end": 32.995,
+   "beat": 6
+  },
+  {
+   "w": "chance",
+   "start": 33.015,
+   "end": 33.235,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 33.255,
+   "end": 33.375,
+   "beat": 6
+  },
+  {
+   "w": "grow.",
+   "start": 33.335,
+   "end": 33.87,
+   "beat": 6
+  },
+  {
+   "w": "Answer",
+   "start": 33.89,
+   "end": 34.355,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 34.375,
+   "end": 34.54,
+   "beat": 6
+  },
+  {
+   "w": "one.",
+   "start": 34.56,
+   "end": 35.2,
+   "beat": 6
+  },
+  {
+   "w": "Busier",
+   "start": 35.22,
+   "end": 35.846,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 35.866,
+   "end": 36.006,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 36.026,
+   "end": 36.246,
+   "beat": 6
+  },
+  {
+   "w": "system",
+   "start": 36.266,
+   "end": 36.486,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 36.506,
+   "end": 36.726,
+   "beat": 6
+  },
+  {
+   "w": "does:",
+   "start": 36.746,
+   "end": 37.29,
+   "beat": 6
+  },
+  {
+   "w": "an",
+   "start": 37.31,
+   "end": 37.446,
+   "beat": 6
+  },
+  {
+   "w": "AI",
+   "start": 37.466,
+   "end": 37.846,
+   "beat": 6
+  },
+  {
+   "w": "receptionist",
+   "start": 37.866,
+   "end": 38.486,
+   "beat": 6
+  },
+  {
+   "w": "answers",
+   "start": 38.506,
+   "end": 38.806,
+   "beat": 6
+  },
+  {
+   "w": "each",
+   "start": 38.826,
+   "end": 39.126,
+   "beat": 6
+  },
+  {
+   "w": "call",
+   "start": 39.146,
+   "end": 39.366,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 39.386,
+   "end": 39.526,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 39.546,
+   "end": 39.666,
+   "beat": 6
+  },
+  {
+   "w": "business's",
+   "start": 39.626,
+   "end": 40.166,
+   "beat": 6
+  },
+  {
+   "w": "name,",
+   "start": 40.186,
+   "end": 40.566,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 40.586,
+   "end": 40.726,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 40.746,
+   "end": 40.866,
+   "beat": 6
+  },
+  {
+   "w": "caller's",
+   "start": 40.826,
+   "end": 41.286,
+   "beat": 6
+  },
+  {
+   "w": "own",
+   "start": 41.306,
+   "end": 41.446,
+   "beat": 6
+  },
+  {
+   "w": "language,",
+   "start": 41.466,
+   "end": 42.06,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 42.08,
+   "end": 42.2,
+   "beat": 6
+  },
+  {
+   "w": "books",
+   "start": 42.186,
+   "end": 42.566,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 42.586,
+   "end": 42.726,
+   "beat": 6
+  },
+  {
+   "w": "work,",
+   "start": 42.746,
+   "end": 43.126,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 43.146,
+   "end": 43.286,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 43.306,
+   "end": 43.446,
+   "beat": 6
+  },
+  {
+   "w": "night.",
+   "start": 43.466,
+   "end": 43.99,
+   "beat": 6
+  },
+  {
+   "w": "busier.ca",
+   "start": 44.01,
+   "end": 45.21,
+   "beat": 6
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 5.57
+  },
+  {
+   "i": 1,
+   "start": 5.57,
+   "word0": 18,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 12.65
+  },
+  {
+   "i": 2,
+   "start": 12.65,
+   "word0": 34,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 19.21
+  },
+  {
+   "i": 3,
+   "start": 19.21,
+   "word0": 51,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 23.26
+  },
+  {
+   "i": 4,
+   "start": 23.26,
+   "word0": 61,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 27.52
+  },
+  {
+   "i": 5,
+   "start": 27.52,
+   "word0": 73,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 31.42
+  },
+  {
+   "i": 6,
+   "start": 31.42,
+   "word0": 85,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 45.825
+  }
+ ],
+ "hook": "A Mountie ate his first pizza, then helped build Boston Pizza",
+ "series": "",
+ "title": "The Mountie's pizza",
+ "end": {}
+}

@@ -1,0 +1,819 @@
+{
+ "duration": 50.641,
+ "words": [
+  {
+   "w": "The",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 0.54,
+   "end": 0.82,
+   "beat": 0
+  },
+  {
+   "w": "phone",
+   "start": 0.84,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "book",
+   "start": 1.1,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "had",
+   "start": 1.42,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "fifty",
+   "start": 1.74,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "names,",
+   "start": 2.06,
+   "end": 2.5,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 2.52,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "not",
+   "start": 2.78,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "one",
+   "start": 3.02,
+   "end": 3.39,
+   "beat": 0
+  },
+  {
+   "w": "phone",
+   "start": 3.41,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "number.",
+   "start": 3.82,
+   "end": 4.53,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 4.55,
+   "end": 4.84,
+   "beat": 1
+  },
+  {
+   "w": "1878,",
+   "start": 4.86,
+   "end": 6.01,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 6.03,
+   "end": 6.18,
+   "beat": 1
+  },
+  {
+   "w": "phone",
+   "start": 6.2,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "company",
+   "start": 6.46,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 6.86,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "New",
+   "start": 7.02,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "Haven,",
+   "start": 7.26,
+   "end": 7.56,
+   "beat": 1
+  },
+  {
+   "w": "Connecticut,",
+   "start": 7.58,
+   "end": 8.27,
+   "beat": 1
+  },
+  {
+   "w": "printed",
+   "start": 8.29,
+   "end": 8.775,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 8.795,
+   "end": 8.935,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 8.955,
+   "end": 9.21,
+   "beat": 1
+  },
+  {
+   "w": "page",
+   "start": 9.23,
+   "end": 9.495,
+   "beat": 1
+  },
+  {
+   "w": "list",
+   "start": 9.515,
+   "end": 9.735,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 9.755,
+   "end": 9.94,
+   "beat": 1
+  },
+  {
+   "w": "its",
+   "start": 9.96,
+   "end": 10.32,
+   "beat": 1
+  },
+  {
+   "w": "fifty",
+   "start": 10.34,
+   "end": 10.535,
+   "beat": 1
+  },
+  {
+   "w": "subscribers.",
+   "start": 10.555,
+   "end": 11.755,
+   "beat": 1
+  },
+  {
+   "w": "In",
+   "start": 11.81,
+   "end": 12.14,
+   "beat": 2
+  },
+  {
+   "w": "1886,",
+   "start": 12.16,
+   "end": 13.27,
+   "beat": 2
+  },
+  {
+   "w": "Reuben",
+   "start": 13.29,
+   "end": 13.87,
+   "beat": 2
+  },
+  {
+   "w": "Donnelley",
+   "start": 13.89,
+   "end": 14.36,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 14.38,
+   "end": 14.5,
+   "beat": 2
+  },
+  {
+   "w": "credited",
+   "start": 14.475,
+   "end": 14.855,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 14.875,
+   "end": 15.16,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 15.18,
+   "end": 15.3,
+   "beat": 2
+  },
+  {
+   "w": "first",
+   "start": 15.2,
+   "end": 15.45,
+   "beat": 2
+  },
+  {
+   "w": "Yellow",
+   "start": 15.47,
+   "end": 15.895,
+   "beat": 2
+  },
+  {
+   "w": "Pages:",
+   "start": 15.915,
+   "end": 16.69,
+   "beat": 2
+  },
+  {
+   "w": "businesses",
+   "start": 16.71,
+   "end": 17.255,
+   "beat": 2
+  },
+  {
+   "w": "listed",
+   "start": 17.275,
+   "end": 17.575,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 17.595,
+   "end": 17.735,
+   "beat": 2
+  },
+  {
+   "w": "trade,",
+   "start": 17.755,
+   "end": 18.29,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 18.31,
+   "end": 18.615,
+   "beat": 2
+  },
+  {
+   "w": "ads.",
+   "start": 18.635,
+   "end": 19.54,
+   "beat": 2
+  },
+  {
+   "w": "For",
+   "start": 19.56,
+   "end": 19.68,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 19.675,
+   "end": 19.91,
+   "beat": 3
+  },
+  {
+   "w": "century,",
+   "start": 19.93,
+   "end": 20.54,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 20.56,
+   "end": 20.68,
+   "beat": 3
+  },
+  {
+   "w": "book",
+   "start": 20.635,
+   "end": 20.935,
+   "beat": 3
+  },
+  {
+   "w": "was",
+   "start": 20.955,
+   "end": 21.095,
+   "beat": 3
+  },
+  {
+   "w": "how",
+   "start": 21.115,
+   "end": 21.335,
+   "beat": 3
+  },
+  {
+   "w": "businesses",
+   "start": 21.355,
+   "end": 21.895,
+   "beat": 3
+  },
+  {
+   "w": "got",
+   "start": 21.915,
+   "end": 22.135,
+   "beat": 3
+  },
+  {
+   "w": "found.",
+   "start": 22.155,
+   "end": 22.76,
+   "beat": 3
+  },
+  {
+   "w": "Then",
+   "start": 22.78,
+   "end": 23.095,
+   "beat": 4
+  },
+  {
+   "w": "came",
+   "start": 23.115,
+   "end": 23.335,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.355,
+   "end": 23.495,
+   "beat": 4
+  },
+  {
+   "w": "internet",
+   "start": 23.515,
+   "end": 23.975,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 23.995,
+   "end": 24.135,
+   "beat": 4
+  },
+  {
+   "w": "mobile",
+   "start": 24.155,
+   "end": 24.535,
+   "beat": 4
+  },
+  {
+   "w": "phones,",
+   "start": 24.555,
+   "end": 25.16,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 25.18,
+   "end": 25.335,
+   "beat": 4
+  },
+  {
+   "w": "people",
+   "start": 25.355,
+   "end": 25.67,
+   "beat": 4
+  },
+  {
+   "w": "stopped",
+   "start": 25.69,
+   "end": 25.975,
+   "beat": 4
+  },
+  {
+   "w": "reaching",
+   "start": 25.995,
+   "end": 26.375,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 26.395,
+   "end": 26.535,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 26.555,
+   "end": 27.49,
+   "beat": 4
+  },
+  {
+   "w": "book.",
+   "start": 27.51,
+   "end": 27.63,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 27.53,
+   "end": 27.746,
+   "beat": 5
+  },
+  {
+   "w": "lesson:",
+   "start": 27.766,
+   "end": 28.43,
+   "beat": 5
+  },
+  {
+   "w": "customers",
+   "start": 28.45,
+   "end": 29.026,
+   "beat": 5
+  },
+  {
+   "w": "look",
+   "start": 29.046,
+   "end": 29.266,
+   "beat": 5
+  },
+  {
+   "w": "wherever",
+   "start": 29.286,
+   "end": 29.746,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 29.766,
+   "end": 29.99,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 30.01,
+   "end": 30.13,
+   "beat": 5
+  },
+  {
+   "w": "easiest.",
+   "start": 30.086,
+   "end": 30.98,
+   "beat": 5
+  },
+  {
+   "w": "Today,",
+   "start": 31.0,
+   "end": 31.586,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 31.606,
+   "end": 31.826,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 31.846,
+   "end": 31.986,
+   "beat": 5
+  },
+  {
+   "w": "their",
+   "start": 32.006,
+   "end": 32.226,
+   "beat": 5
+  },
+  {
+   "w": "phone.",
+   "start": 32.246,
+   "end": 33.08,
+   "beat": 5
+  },
+  {
+   "w": "When",
+   "start": 33.1,
+   "end": 33.3,
+   "beat": 6
+  },
+  {
+   "w": "someone",
+   "start": 33.32,
+   "end": 33.666,
+   "beat": 6
+  },
+  {
+   "w": "searches",
+   "start": 33.686,
+   "end": 34.066,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 34.086,
+   "end": 34.226,
+   "beat": 6
+  },
+  {
+   "w": "what",
+   "start": 34.246,
+   "end": 34.386,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 34.406,
+   "end": 34.546,
+   "beat": 6
+  },
+  {
+   "w": "do",
+   "start": 34.566,
+   "end": 34.706,
+   "beat": 6
+  },
+  {
+   "w": "tonight,",
+   "start": 34.726,
+   "end": 35.27,
+   "beat": 6
+  },
+  {
+   "w": "do",
+   "start": 35.29,
+   "end": 35.426,
+   "beat": 6
+  },
+  {
+   "w": "they",
+   "start": 35.446,
+   "end": 35.586,
+   "beat": 6
+  },
+  {
+   "w": "find",
+   "start": 35.606,
+   "end": 35.826,
+   "beat": 6
+  },
+  {
+   "w": "you?",
+   "start": 35.846,
+   "end": 36.59,
+   "beat": 6
+  },
+  {
+   "w": "Busier",
+   "start": 36.61,
+   "end": 37.134,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 37.154,
+   "end": 37.294,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 37.314,
+   "end": 37.534,
+   "beat": 6
+  },
+  {
+   "w": "system",
+   "start": 37.554,
+   "end": 37.87,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 37.89,
+   "end": 38.014,
+   "beat": 6
+  },
+  {
+   "w": "today's",
+   "start": 38.034,
+   "end": 38.37,
+   "beat": 6
+  },
+  {
+   "w": "phone",
+   "start": 38.39,
+   "end": 38.654,
+   "beat": 6
+  },
+  {
+   "w": "book:",
+   "start": 38.674,
+   "end": 39.11,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 39.13,
+   "end": 39.31,
+   "beat": 6
+  },
+  {
+   "w": "fast",
+   "start": 39.33,
+   "end": 39.614,
+   "beat": 6
+  },
+  {
+   "w": "website,",
+   "start": 39.634,
+   "end": 40.26,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 40.28,
+   "end": 40.494,
+   "beat": 6
+  },
+  {
+   "w": "Google",
+   "start": 40.514,
+   "end": 40.894,
+   "beat": 6
+  },
+  {
+   "w": "profile",
+   "start": 40.914,
+   "end": 41.374,
+   "beat": 6
+  },
+  {
+   "w": "completed,",
+   "start": 41.394,
+   "end": 42.01,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 42.03,
+   "end": 42.174,
+   "beat": 6
+  },
+  {
+   "w": "review",
+   "start": 42.194,
+   "end": 42.61,
+   "beat": 6
+  },
+  {
+   "w": "requests.",
+   "start": 42.63,
+   "end": 43.42,
+   "beat": 6
+  },
+  {
+   "w": "Then",
+   "start": 43.44,
+   "end": 43.694,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 43.714,
+   "end": 43.854,
+   "beat": 6
+  },
+  {
+   "w": "answers",
+   "start": 43.874,
+   "end": 44.28,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 44.3,
+   "end": 44.494,
+   "beat": 6
+  },
+  {
+   "w": "books,",
+   "start": 44.514,
+   "end": 44.96,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 44.98,
+   "end": 45.294,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 45.314,
+   "end": 45.454,
+   "beat": 6
+  },
+  {
+   "w": "night.",
+   "start": 45.474,
+   "end": 46.19,
+   "beat": 6
+  },
+  {
+   "w": "busier.ca",
+   "start": 46.21,
+   "end": 47.41,
+   "beat": 6
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 4.55
+  },
+  {
+   "i": 1,
+   "start": 4.55,
+   "word0": 12,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 11.81
+  },
+  {
+   "i": 2,
+   "start": 11.81,
+   "word0": 30,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 19.56
+  },
+  {
+   "i": 3,
+   "start": 19.56,
+   "word0": 47,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 22.78
+  },
+  {
+   "i": 4,
+   "start": 22.78,
+   "word0": 57,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 27.53
+  },
+  {
+   "i": 5,
+   "start": 27.53,
+   "word0": 71,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 33.1
+  },
+  {
+   "i": 6,
+   "start": 33.1,
+   "word0": 84,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 47.841
+  }
+ ],
+ "hook": "The first phone book had fifty names and no numbers",
+ "series": "",
+ "title": "Fifty names, no numbers",
+ "end": {}
+}

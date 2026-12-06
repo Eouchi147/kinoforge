@@ -1,0 +1,865 @@
+{
+ "duration": 51.606,
+ "words": [
+  {
+   "w": "A",
+   "start": 0.26,
+   "end": 0.48,
+   "beat": 0
+  },
+  {
+   "w": "steakhouse",
+   "start": 0.5,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "met",
+   "start": 1.1,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.26,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "customer",
+   "start": 1.5,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.74,
+   "end": 1.91,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 1.93,
+   "end": 2.05,
+   "beat": 0
+  },
+  {
+   "w": "airport",
+   "start": 1.98,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "with",
+   "start": 2.46,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "dinner",
+   "start": 2.7,
+   "end": 3.19,
+   "beat": 0
+  },
+  {
+   "w": "after",
+   "start": 3.21,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "one",
+   "start": 3.42,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "joking",
+   "start": 3.66,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "tweet.",
+   "start": 4.14,
+   "end": 5.05,
+   "beat": 0
+  },
+  {
+   "w": "August",
+   "start": 5.07,
+   "end": 5.56,
+   "beat": 1
+  },
+  {
+   "w": "2011.",
+   "start": 5.58,
+   "end": 6.54,
+   "beat": 1
+  },
+  {
+   "w": "Peter",
+   "start": 6.56,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "Shankman,",
+   "start": 6.78,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 7.5,
+   "end": 7.72,
+   "beat": 1
+  },
+  {
+   "w": "regular",
+   "start": 7.74,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "at",
+   "start": 8.06,
+   "end": 8.18,
+   "beat": 1
+  },
+  {
+   "w": "Morton's",
+   "start": 8.14,
+   "end": 8.68,
+   "beat": 1
+  },
+  {
+   "w": "steakhouse,",
+   "start": 8.7,
+   "end": 9.43,
+   "beat": 1
+  },
+  {
+   "w": "flew",
+   "start": 9.45,
+   "end": 9.72,
+   "beat": 1
+  },
+  {
+   "w": "Newark",
+   "start": 9.74,
+   "end": 10.21,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 10.23,
+   "end": 10.35,
+   "beat": 1
+  },
+  {
+   "w": "Tampa",
+   "start": 10.3,
+   "end": 10.76,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 10.78,
+   "end": 11.0,
+   "beat": 1
+  },
+  {
+   "w": "back",
+   "start": 11.02,
+   "end": 11.24,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 11.26,
+   "end": 11.48,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 11.5,
+   "end": 11.8,
+   "beat": 1
+  },
+  {
+   "w": "day.",
+   "start": 11.82,
+   "end": 12.44,
+   "beat": 1
+  },
+  {
+   "w": "Before",
+   "start": 12.46,
+   "end": 12.79,
+   "beat": 2
+  },
+  {
+   "w": "flying",
+   "start": 12.81,
+   "end": 13.16,
+   "beat": 2
+  },
+  {
+   "w": "home,",
+   "start": 13.18,
+   "end": 13.67,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 13.69,
+   "end": 13.81,
+   "beat": 2
+  },
+  {
+   "w": "joked",
+   "start": 13.74,
+   "end": 14.12,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 14.14,
+   "end": 14.28,
+   "beat": 2
+  },
+  {
+   "w": "Twitter.",
+   "start": 14.3,
+   "end": 15.0,
+   "beat": 2
+  },
+  {
+   "w": "Could",
+   "start": 15.02,
+   "end": 15.177,
+   "beat": 2
+  },
+  {
+   "w": "Morton's",
+   "start": 15.197,
+   "end": 15.737,
+   "beat": 2
+  },
+  {
+   "w": "meet",
+   "start": 15.757,
+   "end": 15.897,
+   "beat": 2
+  },
+  {
+   "w": "him",
+   "start": 15.917,
+   "end": 16.037,
+   "beat": 2
+  },
+  {
+   "w": "at",
+   "start": 15.997,
+   "end": 16.117,
+   "beat": 2
+  },
+  {
+   "w": "Newark",
+   "start": 16.077,
+   "end": 16.537,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 16.557,
+   "end": 16.677,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 16.67,
+   "end": 16.79,
+   "beat": 2
+  },
+  {
+   "w": "porterhouse?",
+   "start": 16.717,
+   "end": 17.81,
+   "beat": 2
+  },
+  {
+   "w": "Morton's",
+   "start": 17.83,
+   "end": 18.377,
+   "beat": 3
+  },
+  {
+   "w": "saw",
+   "start": 18.397,
+   "end": 19.11,
+   "beat": 3
+  },
+  {
+   "w": "it.",
+   "start": 19.13,
+   "end": 19.25,
+   "beat": 3
+  },
+  {
+   "w": "When",
+   "start": 19.15,
+   "end": 19.27,
+   "beat": 4
+  },
+  {
+   "w": "he",
+   "start": 19.277,
+   "end": 19.417,
+   "beat": 4
+  },
+  {
+   "w": "landed,",
+   "start": 19.437,
+   "end": 20.07,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 20.09,
+   "end": 20.217,
+   "beat": 4
+  },
+  {
+   "w": "man",
+   "start": 20.237,
+   "end": 20.377,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 20.397,
+   "end": 20.537,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 20.557,
+   "end": 20.677,
+   "beat": 4
+  },
+  {
+   "w": "tuxedo",
+   "start": 20.65,
+   "end": 21.337,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 21.357,
+   "end": 21.497,
+   "beat": 4
+  },
+  {
+   "w": "waiting",
+   "start": 21.517,
+   "end": 21.817,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 21.837,
+   "end": 21.957,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 21.917,
+   "end": 22.037,
+   "beat": 4
+  },
+  {
+   "w": "Morton's",
+   "start": 21.997,
+   "end": 22.537,
+   "beat": 4
+  },
+  {
+   "w": "bag.",
+   "start": 22.557,
+   "end": 23.0,
+   "beat": 4
+  },
+  {
+   "w": "Inside:",
+   "start": 23.02,
+   "end": 23.87,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 23.89,
+   "end": 24.211,
+   "beat": 5
+  },
+  {
+   "w": "24 ounce",
+   "start": 24.231,
+   "end": 25.06,
+   "beat": 5
+  },
+  {
+   "w": "porterhouse,",
+   "start": 25.08,
+   "end": 25.82,
+   "beat": 5
+  },
+  {
+   "w": "shrimp,",
+   "start": 25.84,
+   "end": 26.5,
+   "beat": 5
+  },
+  {
+   "w": "potatoes",
+   "start": 26.52,
+   "end": 27.251,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 27.271,
+   "end": 27.411,
+   "beat": 5
+  },
+  {
+   "w": "bread.",
+   "start": 27.431,
+   "end": 28.28,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 28.3,
+   "end": 28.451,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 28.471,
+   "end": 29.29,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 29.31,
+   "end": 29.571,
+   "beat": 6
+  },
+  {
+   "w": "message",
+   "start": 29.591,
+   "end": 30.06,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 30.08,
+   "end": 30.27,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.29,
+   "end": 30.41,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 30.391,
+   "end": 30.851,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 30.871,
+   "end": 31.05,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 31.07,
+   "end": 31.19,
+   "beat": 6
+  },
+  {
+   "w": "chance.",
+   "start": 31.191,
+   "end": 31.88,
+   "beat": 6
+  },
+  {
+   "w": "Answer",
+   "start": 31.9,
+   "end": 32.48,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 32.5,
+   "end": 32.62,
+   "beat": 6
+  },
+  {
+   "w": "fast.",
+   "start": 32.579,
+   "end": 33.39,
+   "beat": 6
+  },
+  {
+   "w": "You",
+   "start": 33.41,
+   "end": 33.53,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 33.539,
+   "end": 33.759,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 33.779,
+   "end": 33.919,
+   "beat": 7
+  },
+  {
+   "w": "need",
+   "start": 33.939,
+   "end": 34.079,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 34.099,
+   "end": 34.239,
+   "beat": 7
+  },
+  {
+   "w": "deliver",
+   "start": 34.259,
+   "end": 34.719,
+   "beat": 7
+  },
+  {
+   "w": "steak.",
+   "start": 34.739,
+   "end": 35.33,
+   "beat": 7
+  },
+  {
+   "w": "You",
+   "start": 35.35,
+   "end": 35.599,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 35.619,
+   "end": 35.839,
+   "beat": 7
+  },
+  {
+   "w": "need",
+   "start": 35.859,
+   "end": 35.999,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 36.019,
+   "end": 36.159,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 36.179,
+   "end": 36.559,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 36.579,
+   "end": 36.879,
+   "beat": 7
+  },
+  {
+   "w": "message.",
+   "start": 36.899,
+   "end": 37.89,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.91,
+   "end": 38.479,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 38.499,
+   "end": 38.639,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 38.659,
+   "end": 38.879,
+   "beat": 7
+  },
+  {
+   "w": "system",
+   "start": 38.899,
+   "end": 39.199,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 39.219,
+   "end": 39.359,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 39.379,
+   "end": 39.76,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 39.78,
+   "end": 39.919,
+   "beat": 7
+  },
+  {
+   "w": "you:",
+   "start": 39.939,
+   "end": 40.45,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.47,
+   "end": 40.63,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 40.65,
+   "end": 40.95,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 40.97,
+   "end": 41.09,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.05,
+   "end": 41.19,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 41.21,
+   "end": 41.86,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 41.88,
+   "end": 42.07,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 42.09,
+   "end": 42.47,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 42.49,
+   "end": 43.11,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 43.13,
+   "end": 43.33,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.35,
+   "end": 43.47,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 43.45,
+   "end": 43.89,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.91,
+   "end": 44.15,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 44.17,
+   "end": 44.47,
+   "beat": 7
+  },
+  {
+   "w": "conversation",
+   "start": 44.49,
+   "end": 45.23,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 45.25,
+   "end": 45.51,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 45.53,
+   "end": 45.67,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 45.69,
+   "end": 45.93,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 45.95,
+   "end": 46.25,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.27,
+   "end": 46.47,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 46.49,
+   "end": 47.17,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.19,
+   "end": 48.39,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 5.07
+  },
+  {
+   "i": 1,
+   "start": 5.07,
+   "word0": 14,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 12.46
+  },
+  {
+   "i": 2,
+   "start": 12.46,
+   "word0": 32,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 17.83
+  },
+  {
+   "i": 3,
+   "start": 17.83,
+   "word0": 48,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 19.15
+  },
+  {
+   "i": 4,
+   "start": 19.15,
+   "word0": 51,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 23.02
+  },
+  {
+   "i": 5,
+   "start": 23.02,
+   "word0": 65,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 28.3
+  },
+  {
+   "i": 6,
+   "start": 28.3,
+   "word0": 73,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 33.41
+  },
+  {
+   "i": 7,
+   "start": 33.41,
+   "word0": 86,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 48.806
+  }
+ ],
+ "hook": "A steakhouse met a customer at the airport after one joking tweet",
+ "series": "",
+ "title": "Steak at arrivals",
+ "end": {}
+}

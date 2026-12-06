@@ -1,0 +1,849 @@
+{
+ "duration": 51.735,
+ "words": [
+  {
+   "w": "Reply",
+   "start": 0.26,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 0.7,
+   "end": 0.82,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.78,
+   "end": 0.9,
+   "beat": 0
+  },
+  {
+   "w": "lead",
+   "start": 0.86,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "within",
+   "start": 1.18,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "an",
+   "start": 1.5,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "hour,",
+   "start": 1.66,
+   "end": 2.18,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 2.2,
+   "end": 2.32,
+   "beat": 0
+  },
+  {
+   "w": "you're",
+   "start": 2.3,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "nearly",
+   "start": 2.54,
+   "end": 2.84,
+   "beat": 0
+  },
+  {
+   "w": "seven",
+   "start": 2.86,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "times",
+   "start": 3.34,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "as",
+   "start": 3.58,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "likely",
+   "start": 3.74,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 4.06,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "reach",
+   "start": 4.22,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 4.46,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "decision",
+   "start": 4.62,
+   "end": 5.04,
+   "beat": 0
+  },
+  {
+   "w": "maker.",
+   "start": 5.06,
+   "end": 5.62,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 5.64,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "2011,",
+   "start": 5.9,
+   "end": 6.7,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 6.72,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "Harvard",
+   "start": 6.86,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "Business",
+   "start": 7.26,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "Review",
+   "start": 7.66,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "study",
+   "start": 8.06,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "sent",
+   "start": 8.3,
+   "end": 8.52,
+   "beat": 1
+  },
+  {
+   "w": "web",
+   "start": 8.54,
+   "end": 8.76,
+   "beat": 1
+  },
+  {
+   "w": "inquiries",
+   "start": 8.78,
+   "end": 9.24,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 9.26,
+   "end": 9.967,
+   "beat": 1
+  },
+  {
+   "w": "2,241",
+   "start": 9.987,
+   "end": 11.187,
+   "beat": 1
+  },
+  {
+   "w": "companies.",
+   "start": 11.507,
+   "end": 12.39,
+   "beat": 1
+  },
+  {
+   "w": "Only",
+   "start": 12.41,
+   "end": 13.007,
+   "beat": 2
+  },
+  {
+   "w": "37 percent",
+   "start": 13.027,
+   "end": 13.91,
+   "beat": 2
+  },
+  {
+   "w": "replied",
+   "start": 13.93,
+   "end": 14.287,
+   "beat": 2
+  },
+  {
+   "w": "within",
+   "start": 14.307,
+   "end": 14.607,
+   "beat": 2
+  },
+  {
+   "w": "an",
+   "start": 14.627,
+   "end": 14.767,
+   "beat": 2
+  },
+  {
+   "w": "hour.",
+   "start": 14.787,
+   "end": 15.39,
+   "beat": 2
+  },
+  {
+   "w": "23 percent",
+   "start": 15.41,
+   "end": 16.61,
+   "beat": 2
+  },
+  {
+   "w": "never",
+   "start": 16.707,
+   "end": 17.007,
+   "beat": 2
+  },
+  {
+   "w": "replied.",
+   "start": 17.027,
+   "end": 18.07,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 18.09,
+   "end": 18.21,
+   "beat": 3
+  },
+  {
+   "w": "over",
+   "start": 18.199,
+   "end": 18.499,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 18.519,
+   "end": 18.659,
+   "beat": 3
+  },
+  {
+   "w": "million",
+   "start": 18.679,
+   "end": 19.059,
+   "beat": 3
+  },
+  {
+   "w": "leads,",
+   "start": 19.079,
+   "end": 19.77,
+   "beat": 3
+  },
+  {
+   "w": "replying",
+   "start": 19.79,
+   "end": 20.259,
+   "beat": 3
+  },
+  {
+   "w": "within",
+   "start": 20.279,
+   "end": 20.499,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 20.519,
+   "end": 20.659,
+   "beat": 3
+  },
+  {
+   "w": "hour",
+   "start": 20.679,
+   "end": 20.979,
+   "beat": 3
+  },
+  {
+   "w": "made",
+   "start": 20.999,
+   "end": 21.139,
+   "beat": 3
+  },
+  {
+   "w": "reaching",
+   "start": 21.159,
+   "end": 21.539,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 21.559,
+   "end": 21.679,
+   "beat": 3
+  },
+  {
+   "w": "decision",
+   "start": 21.639,
+   "end": 22.019,
+   "beat": 3
+  },
+  {
+   "w": "maker",
+   "start": 22.039,
+   "end": 22.419,
+   "beat": 3
+  },
+  {
+   "w": "nearly",
+   "start": 22.439,
+   "end": 22.739,
+   "beat": 3
+  },
+  {
+   "w": "seven",
+   "start": 22.759,
+   "end": 23.219,
+   "beat": 3
+  },
+  {
+   "w": "times",
+   "start": 23.239,
+   "end": 23.459,
+   "beat": 3
+  },
+  {
+   "w": "likelier",
+   "start": 23.479,
+   "end": 24.019,
+   "beat": 3
+  },
+  {
+   "w": "than",
+   "start": 24.039,
+   "end": 24.259,
+   "beat": 3
+  },
+  {
+   "w": "waiting",
+   "start": 24.279,
+   "end": 24.579,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 24.599,
+   "end": 24.819,
+   "beat": 3
+  },
+  {
+   "w": "more",
+   "start": 24.839,
+   "end": 25.059,
+   "beat": 3
+  },
+  {
+   "w": "hour.",
+   "start": 25.079,
+   "end": 25.82,
+   "beat": 3
+  },
+  {
+   "w": "Against",
+   "start": 25.84,
+   "end": 26.244,
+   "beat": 4
+  },
+  {
+   "w": "waiting",
+   "start": 26.264,
+   "end": 26.564,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 26.584,
+   "end": 26.724,
+   "beat": 4
+  },
+  {
+   "w": "day",
+   "start": 26.744,
+   "end": 26.964,
+   "beat": 4
+  },
+  {
+   "w": "or",
+   "start": 26.984,
+   "end": 27.124,
+   "beat": 4
+  },
+  {
+   "w": "more,",
+   "start": 27.144,
+   "end": 27.63,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 27.65,
+   "end": 27.83,
+   "beat": 4
+  },
+  {
+   "w": "first",
+   "start": 27.85,
+   "end": 28.084,
+   "beat": 4
+  },
+  {
+   "w": "hour",
+   "start": 28.104,
+   "end": 28.404,
+   "beat": 4
+  },
+  {
+   "w": "did",
+   "start": 28.424,
+   "end": 28.644,
+   "beat": 4
+  },
+  {
+   "w": "more",
+   "start": 28.664,
+   "end": 28.804,
+   "beat": 4
+  },
+  {
+   "w": "than",
+   "start": 28.824,
+   "end": 29.044,
+   "beat": 4
+  },
+  {
+   "w": "sixty",
+   "start": 29.064,
+   "end": 29.604,
+   "beat": 4
+  },
+  {
+   "w": "times",
+   "start": 29.624,
+   "end": 30.004,
+   "beat": 4
+  },
+  {
+   "w": "better.",
+   "start": 30.024,
+   "end": 30.7,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 30.72,
+   "end": 30.84,
+   "beat": 5
+  },
+  {
+   "w": "lesson:",
+   "start": 30.824,
+   "end": 31.69,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 31.71,
+   "end": 31.844,
+   "beat": 5
+  },
+  {
+   "w": "lead",
+   "start": 31.864,
+   "end": 32.244,
+   "beat": 5
+  },
+  {
+   "w": "goes",
+   "start": 32.264,
+   "end": 32.51,
+   "beat": 5
+  },
+  {
+   "w": "cold",
+   "start": 32.53,
+   "end": 32.884,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 32.904,
+   "end": 33.124,
+   "beat": 5
+  },
+  {
+   "w": "hours,",
+   "start": 33.144,
+   "end": 33.764,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 33.784,
+   "end": 34.084,
+   "beat": 5
+  },
+  {
+   "w": "days.",
+   "start": 34.104,
+   "end": 34.91,
+   "beat": 5
+  },
+  {
+   "w": "How",
+   "start": 34.93,
+   "end": 35.221,
+   "beat": 6
+  },
+  {
+   "w": "fast",
+   "start": 35.241,
+   "end": 35.461,
+   "beat": 6
+  },
+  {
+   "w": "do",
+   "start": 35.481,
+   "end": 35.601,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 35.561,
+   "end": 35.681,
+   "beat": 6
+  },
+  {
+   "w": "answer",
+   "start": 35.641,
+   "end": 35.941,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 35.961,
+   "end": 36.081,
+   "beat": 6
+  },
+  {
+   "w": "new",
+   "start": 36.041,
+   "end": 36.181,
+   "beat": 6
+  },
+  {
+   "w": "inquiry?",
+   "start": 36.201,
+   "end": 37.01,
+   "beat": 6
+  },
+  {
+   "w": "Busier",
+   "start": 37.03,
+   "end": 37.621,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 37.641,
+   "end": 37.781,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 37.801,
+   "end": 38.021,
+   "beat": 6
+  },
+  {
+   "w": "system",
+   "start": 38.041,
+   "end": 38.341,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 38.361,
+   "end": 38.581,
+   "beat": 6
+  },
+  {
+   "w": "answers",
+   "start": 38.601,
+   "end": 39.061,
+   "beat": 6
+  },
+  {
+   "w": "right",
+   "start": 39.081,
+   "end": 39.301,
+   "beat": 6
+  },
+  {
+   "w": "away:",
+   "start": 39.321,
+   "end": 39.87,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 39.89,
+   "end": 40.021,
+   "beat": 6
+  },
+  {
+   "w": "chat",
+   "start": 40.041,
+   "end": 40.341,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 40.361,
+   "end": 40.501,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 40.521,
+   "end": 40.641,
+   "beat": 6
+  },
+  {
+   "w": "website,",
+   "start": 40.601,
+   "end": 41.28,
+   "beat": 6
+  },
+  {
+   "w": "an",
+   "start": 41.3,
+   "end": 41.461,
+   "beat": 6
+  },
+  {
+   "w": "AI",
+   "start": 41.481,
+   "end": 41.781,
+   "beat": 6
+  },
+  {
+   "w": "receptionist",
+   "start": 41.801,
+   "end": 42.421,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 42.441,
+   "end": 42.63,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 42.65,
+   "end": 42.77,
+   "beat": 6
+  },
+  {
+   "w": "phone,",
+   "start": 42.681,
+   "end": 43.27,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 43.29,
+   "end": 43.7,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 43.72,
+   "end": 44.02,
+   "beat": 6
+  },
+  {
+   "w": "inquiry",
+   "start": 44.04,
+   "end": 44.66,
+   "beat": 6
+  },
+  {
+   "w": "saved",
+   "start": 44.68,
+   "end": 45.06,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 45.08,
+   "end": 45.22,
+   "beat": 6
+  },
+  {
+   "w": "sent",
+   "start": 45.24,
+   "end": 45.46,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 45.48,
+   "end": 45.7,
+   "beat": 6
+  },
+  {
+   "w": "you,",
+   "start": 45.72,
+   "end": 46.02,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 46.04,
+   "end": 46.34,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 46.36,
+   "end": 46.5,
+   "beat": 6
+  },
+  {
+   "w": "night.",
+   "start": 46.52,
+   "end": 47.12,
+   "beat": 6
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.14,
+   "end": 48.34,
+   "beat": 6
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 5.64
+  },
+  {
+   "i": 1,
+   "start": 5.64,
+   "word0": 19,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 12.41
+  },
+  {
+   "i": 2,
+   "start": 12.41,
+   "word0": 32,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 18.09
+  },
+  {
+   "i": 3,
+   "start": 18.09,
+   "word0": 41,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 25.84
+  },
+  {
+   "i": 4,
+   "start": 25.84,
+   "word0": 64,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 30.72
+  },
+  {
+   "i": 5,
+   "start": 30.72,
+   "word0": 79,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 34.93
+  },
+  {
+   "i": 6,
+   "start": 34.93,
+   "word0": 89,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 48.935
+  }
+ ],
+ "hook": "Reply within an hour and you're nearly 7 times as likely to reach the decision maker",
+ "series": "",
+ "title": "The first hour",
+ "end": {}
+}

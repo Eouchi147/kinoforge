@@ -1,0 +1,853 @@
+{
+ "duration": 49.296,
+ "words": [
+  {
+   "w": "Hawaiian",
+   "start": 0.26,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "pizza",
+   "start": 0.78,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "was",
+   "start": 1.26,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "not",
+   "start": 1.42,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "invented",
+   "start": 1.66,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 2.14,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "Hawaii.",
+   "start": 2.3,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "It",
+   "start": 3.1,
+   "end": 3.22,
+   "beat": 0
+  },
+  {
+   "w": "was",
+   "start": 3.18,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "invented",
+   "start": 3.34,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 3.82,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "Chatham,",
+   "start": 3.98,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "Ontario.",
+   "start": 4.7,
+   "end": 5.8,
+   "beat": 0
+  },
+  {
+   "w": "Sam",
+   "start": 5.82,
+   "end": 6.09,
+   "beat": 1
+  },
+  {
+   "w": "Panopoulos",
+   "start": 6.11,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "came",
+   "start": 6.86,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 7.02,
+   "end": 7.14,
+   "beat": 1
+  },
+  {
+   "w": "Canada",
+   "start": 7.1,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "from",
+   "start": 7.42,
+   "end": 7.56,
+   "beat": 1
+  },
+  {
+   "w": "Greece",
+   "start": 7.58,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 8.06,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "1954.",
+   "start": 8.3,
+   "end": 9.5,
+   "beat": 1
+  },
+  {
+   "w": "With",
+   "start": 9.58,
+   "end": 9.7,
+   "beat": 2
+  },
+  {
+   "w": "his",
+   "start": 9.698,
+   "end": 9.918,
+   "beat": 2
+  },
+  {
+   "w": "brothers,",
+   "start": 9.938,
+   "end": 10.51,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 10.53,
+   "end": 10.65,
+   "beat": 2
+  },
+  {
+   "w": "ran",
+   "start": 10.578,
+   "end": 10.798,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 10.818,
+   "end": 10.958,
+   "beat": 2
+  },
+  {
+   "w": "Satellite",
+   "start": 10.978,
+   "end": 11.518,
+   "beat": 2
+  },
+  {
+   "w": "Restaurant",
+   "start": 11.538,
+   "end": 11.918,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 11.938,
+   "end": 12.078,
+   "beat": 2
+  },
+  {
+   "w": "Chatham.",
+   "start": 12.098,
+   "end": 12.92,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 12.94,
+   "end": 13.198,
+   "beat": 3
+  },
+  {
+   "w": "1962,",
+   "start": 13.218,
+   "end": 14.36,
+   "beat": 3
+  },
+  {
+   "w": "he",
+   "start": 14.38,
+   "end": 14.5,
+   "beat": 3
+  },
+  {
+   "w": "put",
+   "start": 14.418,
+   "end": 14.718,
+   "beat": 3
+  },
+  {
+   "w": "canned",
+   "start": 14.738,
+   "end": 15.118,
+   "beat": 3
+  },
+  {
+   "w": "pineapple",
+   "start": 15.138,
+   "end": 15.678,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 15.698,
+   "end": 15.838,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 15.858,
+   "end": 15.978,
+   "beat": 3
+  },
+  {
+   "w": "pizza.",
+   "start": 15.938,
+   "end": 16.7,
+   "beat": 3
+  },
+  {
+   "w": "He",
+   "start": 16.72,
+   "end": 16.872,
+   "beat": 3
+  },
+  {
+   "w": "already",
+   "start": 16.892,
+   "end": 17.272,
+   "beat": 3
+  },
+  {
+   "w": "served",
+   "start": 17.292,
+   "end": 17.592,
+   "beat": 3
+  },
+  {
+   "w": "sweet",
+   "start": 17.612,
+   "end": 17.992,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 18.012,
+   "end": 18.152,
+   "beat": 3
+  },
+  {
+   "w": "sour",
+   "start": 18.172,
+   "end": 18.552,
+   "beat": 3
+  },
+  {
+   "w": "dishes,",
+   "start": 18.572,
+   "end": 19.12,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 19.14,
+   "end": 19.272,
+   "beat": 3
+  },
+  {
+   "w": "bet",
+   "start": 19.292,
+   "end": 19.592,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 19.612,
+   "end": 19.752,
+   "beat": 3
+  },
+  {
+   "w": "sweet",
+   "start": 19.772,
+   "end": 20.072,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 20.092,
+   "end": 20.232,
+   "beat": 3
+  },
+  {
+   "w": "savory.",
+   "start": 20.252,
+   "end": 21.17,
+   "beat": 3
+  },
+  {
+   "w": "He",
+   "start": 21.19,
+   "end": 21.31,
+   "beat": 4
+  },
+  {
+   "w": "named",
+   "start": 21.292,
+   "end": 21.592,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 21.612,
+   "end": 21.752,
+   "beat": 4
+  },
+  {
+   "w": "after",
+   "start": 21.772,
+   "end": 21.912,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 21.932,
+   "end": 22.072,
+   "beat": 4
+  },
+  {
+   "w": "brand",
+   "start": 22.092,
+   "end": 22.392,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 22.412,
+   "end": 22.552,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.572,
+   "end": 22.712,
+   "beat": 4
+  },
+  {
+   "w": "can.",
+   "start": 22.732,
+   "end": 23.35,
+   "beat": 4
+  },
+  {
+   "w": "People",
+   "start": 23.37,
+   "end": 23.592,
+   "beat": 4
+  },
+  {
+   "w": "told",
+   "start": 23.612,
+   "end": 23.832,
+   "beat": 4
+  },
+  {
+   "w": "him",
+   "start": 23.852,
+   "end": 23.992,
+   "beat": 4
+  },
+  {
+   "w": "he",
+   "start": 24.012,
+   "end": 24.132,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 24.092,
+   "end": 24.232,
+   "beat": 4
+  },
+  {
+   "w": "crazy.",
+   "start": 24.252,
+   "end": 25.1,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 25.12,
+   "end": 25.356,
+   "beat": 5
+  },
+  {
+   "w": "caught",
+   "start": 25.376,
+   "end": 25.596,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 25.616,
+   "end": 25.836,
+   "beat": 5
+  },
+  {
+   "w": "far",
+   "start": 25.856,
+   "end": 26.076,
+   "beat": 5
+  },
+  {
+   "w": "beyond",
+   "start": 26.096,
+   "end": 26.476,
+   "beat": 5
+  },
+  {
+   "w": "Chatham.",
+   "start": 26.496,
+   "end": 27.4,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 27.42,
+   "end": 27.54,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 27.536,
+   "end": 28.37,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 28.39,
+   "end": 28.556,
+   "beat": 6
+  },
+  {
+   "w": "new",
+   "start": 28.576,
+   "end": 28.796,
+   "beat": 6
+  },
+  {
+   "w": "idea",
+   "start": 28.816,
+   "end": 29.436,
+   "beat": 6
+  },
+  {
+   "w": "only",
+   "start": 29.456,
+   "end": 29.676,
+   "beat": 6
+  },
+  {
+   "w": "works",
+   "start": 29.696,
+   "end": 30.076,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 30.096,
+   "end": 30.316,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 30.336,
+   "end": 30.556,
+   "beat": 6
+  },
+  {
+   "w": "get",
+   "start": 30.576,
+   "end": 30.716,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 30.736,
+   "end": 30.956,
+   "beat": 6
+  },
+  {
+   "w": "try",
+   "start": 30.976,
+   "end": 32.05,
+   "beat": 6
+  },
+  {
+   "w": "it.",
+   "start": 32.07,
+   "end": 32.19,
+   "beat": 6
+  },
+  {
+   "w": "Customers",
+   "start": 32.09,
+   "end": 32.396,
+   "beat": 7
+  },
+  {
+   "w": "can",
+   "start": 32.416,
+   "end": 32.99,
+   "beat": 7
+  },
+  {
+   "w": "only",
+   "start": 33.01,
+   "end": 33.31,
+   "beat": 7
+  },
+  {
+   "w": "try",
+   "start": 33.33,
+   "end": 33.55,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 33.57,
+   "end": 33.81,
+   "beat": 7
+  },
+  {
+   "w": "if",
+   "start": 33.83,
+   "end": 33.95,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 33.97,
+   "end": 34.11,
+   "beat": 7
+  },
+  {
+   "w": "can",
+   "start": 34.13,
+   "end": 34.35,
+   "beat": 7
+  },
+  {
+   "w": "find",
+   "start": 34.37,
+   "end": 34.59,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 34.61,
+   "end": 34.83,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 34.85,
+   "end": 35.07,
+   "beat": 7
+  },
+  {
+   "w": "reach",
+   "start": 35.09,
+   "end": 35.47,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 35.49,
+   "end": 36.12,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 36.14,
+   "end": 36.26,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.21,
+   "end": 36.35,
+   "beat": 7
+  },
+  {
+   "w": "restaurant,",
+   "start": 36.37,
+   "end": 37.06,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.08,
+   "end": 37.71,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 37.73,
+   "end": 37.95,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 37.97,
+   "end": 38.19,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 38.21,
+   "end": 38.92,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 38.94,
+   "end": 39.07,
+   "beat": 7
+  },
+  {
+   "w": "menu",
+   "start": 39.09,
+   "end": 39.47,
+   "beat": 7
+  },
+  {
+   "w": "online,",
+   "start": 39.49,
+   "end": 40.21,
+   "beat": 7
+  },
+  {
+   "w": "pickup",
+   "start": 40.23,
+   "end": 40.61,
+   "beat": 7
+  },
+  {
+   "w": "orders",
+   "start": 40.63,
+   "end": 40.93,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 40.95,
+   "end": 41.17,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 41.19,
+   "end": 41.32,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.34,
+   "end": 41.46,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 41.43,
+   "end": 41.99,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 42.01,
+   "end": 42.13,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 42.15,
+   "end": 42.29,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 42.31,
+   "end": 42.61,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 42.63,
+   "end": 42.77,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 42.79,
+   "end": 43.34,
+   "beat": 7
+  },
+  {
+   "w": "questions",
+   "start": 43.36,
+   "end": 43.81,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 43.83,
+   "end": 44.05,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.07,
+   "end": 44.21,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 44.23,
+   "end": 44.83,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 44.85,
+   "end": 46.05,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 5.82
+  },
+  {
+   "i": 1,
+   "start": 5.82,
+   "word0": 13,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 9.58
+  },
+  {
+   "i": 2,
+   "start": 9.58,
+   "word0": 22,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 12.94
+  },
+  {
+   "i": 3,
+   "start": 12.94,
+   "word0": 32,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 21.19
+  },
+  {
+   "i": 4,
+   "start": 21.19,
+   "word0": 54,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 25.12
+  },
+  {
+   "i": 5,
+   "start": 25.12,
+   "word0": 69,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 27.42
+  },
+  {
+   "i": 6,
+   "start": 27.42,
+   "word0": 75,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 32.09
+  },
+  {
+   "i": 7,
+   "start": 32.09,
+   "word0": 88,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 46.496
+  }
+ ],
+ "hook": "Hawaiian pizza was invented in Chatham, Ontario",
+ "series": "",
+ "title": "Pineapple in Chatham",
+ "end": {}
+}

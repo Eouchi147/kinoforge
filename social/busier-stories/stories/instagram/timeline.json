@@ -1,628 +1,670 @@
 {
- "duration": 44.547,
+ "duration": 47.796,
  "words": [
   {
    "w": "Instagram",
-   "start": 0.15,
-   "end": 0.93,
+   "start": 0.26,
+   "end": 0.92,
    "beat": 0
   },
   {
    "w": "started",
-   "start": 0.95,
-   "end": 1.25,
+   "start": 0.94,
+   "end": 1.16,
    "beat": 0
   },
   {
    "w": "as",
-   "start": 1.27,
-   "end": 1.41,
+   "start": 1.18,
+   "end": 1.32,
    "beat": 0
   },
   {
    "w": "an",
-   "start": 1.43,
-   "end": 1.57,
+   "start": 1.34,
+   "end": 1.48,
    "beat": 0
   },
   {
    "w": "app",
-   "start": 1.59,
-   "end": 1.81,
+   "start": 1.5,
+   "end": 1.72,
    "beat": 0
   },
   {
    "w": "that",
-   "start": 1.83,
-   "end": 2.05,
+   "start": 1.74,
+   "end": 1.88,
    "beat": 0
   },
   {
    "w": "did",
-   "start": 2.07,
-   "end": 2.21,
+   "start": 1.9,
+   "end": 2.12,
    "beat": 0
   },
   {
    "w": "too",
-   "start": 2.23,
-   "end": 2.45,
+   "start": 2.14,
+   "end": 2.4,
    "beat": 0
   },
   {
    "w": "much.",
-   "start": 2.47,
-   "end": 2.972,
+   "start": 2.42,
+   "end": 2.97,
    "beat": 0
   },
   {
    "w": "It",
-   "start": 2.992,
-   "end": 3.212,
+   "start": 2.99,
+   "end": 3.11,
    "beat": 1
   },
   {
    "w": "was",
-   "start": 3.232,
-   "end": 3.372,
+   "start": 3.1,
+   "end": 3.22,
    "beat": 1
   },
   {
    "w": "called",
-   "start": 3.392,
-   "end": 3.821,
+   "start": 3.18,
+   "end": 3.4,
    "beat": 1
   },
   {
    "w": "Burbn:",
-   "start": 3.841,
-   "end": 4.332,
+   "start": 3.42,
+   "end": 4.24,
    "beat": 1
   },
   {
    "w": "check-ins,",
-   "start": 4.352,
-   "end": 5.132,
+   "start": 4.26,
+   "end": 5.13,
    "beat": 1
   },
   {
    "w": "plans,",
-   "start": 5.152,
-   "end": 5.852,
+   "start": 5.15,
+   "end": 5.85,
    "beat": 1
   },
   {
    "w": "points",
-   "start": 5.872,
-   "end": 6.332,
+   "start": 5.87,
+   "end": 6.36,
    "beat": 1
   },
   {
    "w": "and",
-   "start": 6.352,
-   "end": 6.492,
+   "start": 6.38,
+   "end": 6.52,
    "beat": 1
   },
   {
    "w": "photos.",
-   "start": 6.512,
-   "end": 7.292,
+   "start": 6.54,
+   "end": 7.33,
    "beat": 1
   },
   {
    "w": "It",
-   "start": 7.312,
-   "end": 7.532,
+   "start": 7.35,
+   "end": 7.48,
    "beat": 1
   },
   {
    "w": "even",
-   "start": 7.552,
-   "end": 7.772,
+   "start": 7.5,
+   "end": 7.64,
    "beat": 1
   },
   {
    "w": "raised",
-   "start": 7.792,
-   "end": 8.142,
+   "start": 7.66,
+   "end": 8.2,
    "beat": 1
   },
   {
    "w": "five",
-   "start": 8.162,
-   "end": 8.41,
+   "start": 8.22,
+   "end": 8.4,
    "beat": 1
   },
   {
    "w": "hundred",
-   "start": 8.43,
-   "end": 8.811,
+   "start": 8.42,
+   "end": 8.75,
    "beat": 1
   },
   {
    "w": "thousand",
-   "start": 8.831,
-   "end": 9.256,
+   "start": 8.77,
+   "end": 9.1,
    "beat": 1
   },
   {
    "w": "dollars.",
-   "start": 9.276,
-   "end": 9.897,
+   "start": 9.12,
+   "end": 9.93,
    "beat": 1
   },
   {
    "w": "But",
-   "start": 9.917,
-   "end": 10.137,
+   "start": 9.95,
+   "end": 10.07,
    "beat": 2
   },
   {
    "w": "Kevin",
-   "start": 10.157,
-   "end": 10.539,
+   "start": 10.07,
+   "end": 10.367,
    "beat": 2
   },
   {
    "w": "Systrom",
-   "start": 10.559,
-   "end": 11.177,
+   "start": 10.387,
+   "end": 10.847,
    "beat": 2
   },
   {
    "w": "and",
-   "start": 11.197,
-   "end": 11.317,
+   "start": 10.867,
+   "end": 10.987,
    "beat": 2
   },
   {
    "w": "Mike",
-   "start": 11.277,
-   "end": 11.497,
+   "start": 10.947,
+   "end": 11.09,
    "beat": 2
   },
   {
    "w": "Krieger",
-   "start": 11.517,
-   "end": 12.137,
+   "start": 11.11,
+   "end": 11.647,
    "beat": 2
   },
   {
    "w": "found",
-   "start": 12.157,
-   "end": 12.297,
+   "start": 11.667,
+   "end": 11.84,
    "beat": 2
   },
   {
    "w": "it",
-   "start": 12.317,
-   "end": 12.457,
+   "start": 11.86,
+   "end": 11.98,
    "beat": 2
   },
   {
    "w": "cluttered.",
-   "start": 12.477,
-   "end": 13.097,
+   "start": 11.987,
+   "end": 12.74,
    "beat": 2
   },
   {
    "w": "In",
-   "start": 13.117,
-   "end": 13.337,
+   "start": 12.76,
+   "end": 12.927,
    "beat": 2
   },
   {
    "w": "August",
-   "start": 13.357,
-   "end": 13.817,
+   "start": 12.947,
+   "end": 13.407,
    "beat": 2
   },
   {
    "w": "2010,",
-   "start": 13.837,
-   "end": 14.457,
+   "start": 13.427,
+   "end": 14.12,
    "beat": 2
   },
   {
    "w": "they",
-   "start": 14.477,
-   "end": 14.617,
+   "start": 14.14,
+   "end": 14.287,
    "beat": 2
   },
   {
    "w": "cut",
-   "start": 14.637,
-   "end": 15.017,
+   "start": 14.307,
+   "end": 14.607,
    "beat": 2
   },
   {
    "w": "almost",
-   "start": 15.037,
-   "end": 15.577,
+   "start": 14.627,
+   "end": 15.37,
    "beat": 2
   },
   {
    "w": "everything.",
-   "start": 15.597,
-   "end": 16.217,
+   "start": 15.39,
+   "end": 16.0,
    "beat": 2
   },
   {
    "w": "Photos,",
-   "start": 16.237,
-   "end": 17.097,
+   "start": 16.02,
+   "end": 16.767,
    "beat": 2
   },
   {
    "w": "comments,",
-   "start": 17.117,
-   "end": 17.897,
+   "start": 16.787,
+   "end": 17.58,
    "beat": 2
   },
   {
    "w": "likes.",
-   "start": 17.917,
-   "end": 18.697,
+   "start": 17.6,
+   "end": 18.36,
    "beat": 2
   },
   {
    "w": "That's",
-   "start": 18.717,
-   "end": 19.097,
+   "start": 18.38,
+   "end": 18.669,
    "beat": 2
   },
   {
    "w": "it.",
-   "start": 19.117,
-   "end": 19.605,
+   "start": 18.689,
+   "end": 19.14,
    "beat": 2
   },
   {
    "w": "They",
-   "start": 19.625,
-   "end": 19.845,
+   "start": 19.16,
+   "end": 19.28,
    "beat": 3
   },
   {
    "w": "launched",
-   "start": 19.865,
-   "end": 20.245,
+   "start": 19.249,
+   "end": 19.629,
    "beat": 3
   },
   {
    "w": "on",
-   "start": 20.265,
-   "end": 20.405,
+   "start": 19.649,
+   "end": 19.789,
    "beat": 3
   },
   {
    "w": "October",
-   "start": 20.425,
-   "end": 20.913,
+   "start": 19.809,
+   "end": 20.429,
    "beat": 3
   },
   {
    "w": "sixth,",
-   "start": 20.933,
-   "end": 21.525,
+   "start": 20.449,
+   "end": 20.74,
    "beat": 3
   },
   {
    "w": "2010.",
-   "start": 21.545,
-   "end": 22.325,
+   "start": 20.76,
+   "end": 21.7,
    "beat": 3
   },
   {
    "w": "iPhone",
-   "start": 22.345,
-   "end": 22.965,
+   "start": 21.72,
+   "end": 22.269,
    "beat": 3
   },
   {
    "w": "only.",
-   "start": 22.985,
-   "end": 23.667,
+   "start": 22.289,
+   "end": 22.89,
    "beat": 3
   },
   {
    "w": "Ten",
-   "start": 23.687,
-   "end": 23.92,
+   "start": 22.91,
+   "end": 23.28,
    "beat": 4
   },
   {
    "w": "thousand",
-   "start": 23.94,
-   "end": 24.367,
+   "start": 23.3,
+   "end": 23.709,
    "beat": 4
   },
   {
    "w": "users",
-   "start": 24.387,
-   "end": 24.767,
+   "start": 23.729,
+   "end": 24.109,
    "beat": 4
   },
   {
    "w": "within",
-   "start": 24.787,
-   "end": 25.167,
+   "start": 24.129,
+   "end": 24.429,
    "beat": 4
   },
   {
    "w": "hours.",
-   "start": 25.187,
-   "end": 25.882,
+   "start": 24.449,
+   "end": 25.16,
    "beat": 4
   },
   {
    "w": "One",
-   "start": 25.902,
-   "end": 26.127,
+   "start": 25.18,
+   "end": 25.549,
    "beat": 4
   },
   {
    "w": "million",
-   "start": 26.147,
-   "end": 26.527,
+   "start": 25.569,
+   "end": 25.949,
    "beat": 4
   },
   {
    "w": "by",
-   "start": 26.547,
-   "end": 26.687,
+   "start": 25.969,
+   "end": 26.109,
    "beat": 4
   },
   {
    "w": "late",
-   "start": 26.707,
-   "end": 27.007,
+   "start": 26.129,
+   "end": 26.349,
    "beat": 4
   },
   {
    "w": "December.",
-   "start": 27.027,
-   "end": 27.695,
+   "start": 26.369,
+   "end": 27.3,
    "beat": 4
   },
   {
    "w": "The",
-   "start": 27.715,
-   "end": 27.935,
+   "start": 27.32,
+   "end": 27.471,
    "beat": 5
   },
   {
    "w": "lesson:",
-   "start": 27.955,
-   "end": 28.575,
+   "start": 27.491,
+   "end": 28.15,
    "beat": 5
   },
   {
    "w": "do",
-   "start": 28.595,
-   "end": 28.815,
+   "start": 28.17,
+   "end": 28.591,
    "beat": 5
   },
   {
    "w": "one",
-   "start": 28.835,
-   "end": 29.055,
+   "start": 28.611,
+   "end": 28.831,
    "beat": 5
   },
   {
    "w": "thing",
-   "start": 29.075,
-   "end": 29.295,
+   "start": 28.851,
+   "end": 29.311,
    "beat": 5
   },
   {
    "w": "so",
-   "start": 29.315,
-   "end": 29.455,
+   "start": 29.331,
+   "end": 29.551,
    "beat": 5
   },
   {
    "w": "well",
-   "start": 29.475,
-   "end": 29.855,
+   "start": 29.571,
+   "end": 29.871,
    "beat": 5
   },
   {
    "w": "that",
-   "start": 29.875,
-   "end": 30.095,
+   "start": 29.891,
+   "end": 30.111,
    "beat": 5
   },
   {
    "w": "people",
-   "start": 30.115,
-   "end": 30.415,
+   "start": 30.131,
+   "end": 30.351,
    "beat": 5
   },
   {
    "w": "tell",
-   "start": 30.435,
-   "end": 30.655,
+   "start": 30.371,
+   "end": 30.591,
    "beat": 5
   },
   {
    "w": "their",
-   "start": 30.675,
-   "end": 30.815,
+   "start": 30.611,
+   "end": 30.751,
    "beat": 5
   },
   {
    "w": "friends.",
-   "start": 30.835,
-   "end": 31.494,
+   "start": 30.771,
+   "end": 31.59,
    "beat": 5
   },
   {
    "w": "Your",
-   "start": 31.514,
-   "end": 31.814,
+   "start": 31.61,
+   "end": 32.031,
    "beat": 6
   },
   {
    "w": "one",
-   "start": 31.834,
-   "end": 32.054,
+   "start": 32.051,
+   "end": 32.271,
    "beat": 6
   },
   {
    "w": "thing",
-   "start": 32.074,
-   "end": 32.294,
+   "start": 32.291,
+   "end": 32.66,
    "beat": 6
   },
   {
    "w": "is",
-   "start": 32.314,
-   "end": 32.454,
+   "start": 32.68,
+   "end": 32.831,
    "beat": 6
   },
   {
    "w": "the",
-   "start": 32.474,
-   "end": 32.614,
+   "start": 32.851,
+   "end": 32.991,
    "beat": 6
   },
   {
    "w": "work.",
-   "start": 32.634,
-   "end": 33.174,
+   "start": 33.011,
+   "end": 33.58,
    "beat": 6
   },
   {
    "w": "Let",
-   "start": 33.194,
-   "end": 33.334,
+   "start": 33.6,
+   "end": 33.72,
    "beat": 6
   },
   {
    "w": "Busier",
-   "start": 33.354,
-   "end": 33.974,
+   "start": 33.731,
+   "end": 34.351,
    "beat": 6
   },
   {
    "w": "handle",
-   "start": 33.994,
-   "end": 34.294,
+   "start": 34.371,
+   "end": 34.671,
    "beat": 6
   },
   {
    "w": "the",
-   "start": 34.314,
-   "end": 34.434,
+   "start": 34.691,
+   "end": 34.811,
    "beat": 6
   },
   {
-   "w": "rest:",
-   "start": 34.394,
-   "end": 34.934,
+   "w": "rest.",
+   "start": 34.771,
+   "end": 35.46,
    "beat": 6
   },
   {
-   "w": "one",
-   "start": 34.954,
-   "end": 35.254,
+   "w": "One",
+   "start": 35.48,
+   "end": 35.907,
    "beat": 6
   },
   {
    "w": "system",
-   "start": 35.274,
-   "end": 35.574,
+   "start": 35.927,
+   "end": 36.147,
    "beat": 6
   },
   {
    "w": "that",
-   "start": 35.594,
-   "end": 35.814,
+   "start": 36.167,
+   "end": 36.387,
    "beat": 6
   },
   {
-   "w": "gets",
-   "start": 35.834,
-   "end": 36.054,
+   "w": "builds",
+   "start": 36.407,
+   "end": 36.707,
    "beat": 6
   },
   {
-   "w": "you",
-   "start": 36.074,
-   "end": 36.214,
+   "w": "your",
+   "start": 36.727,
+   "end": 36.847,
    "beat": 6
   },
   {
-   "w": "found,",
-   "start": 36.234,
-   "end": 36.694,
+   "w": "website,",
+   "start": 36.807,
+   "end": 37.52,
+   "beat": 6
+  },
+  {
+   "w": "sets",
+   "start": 37.54,
+   "end": 37.827,
+   "beat": 6
+  },
+  {
+   "w": "up",
+   "start": 37.847,
+   "end": 37.967,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 37.927,
+   "end": 38.067,
+   "beat": 6
+  },
+  {
+   "w": "Google",
+   "start": 38.087,
+   "end": 38.467,
+   "beat": 6
+  },
+  {
+   "w": "profile,",
+   "start": 38.487,
+   "end": 39.24,
    "beat": 6
   },
   {
    "w": "answers",
-   "start": 36.714,
-   "end": 37.174,
+   "start": 39.26,
+   "end": 39.667,
    "beat": 6
   },
   {
-   "w": "every",
-   "start": 37.194,
-   "end": 37.414,
+   "w": "your",
+   "start": 39.687,
+   "end": 39.827,
    "beat": 6
   },
   {
-   "w": "customer",
-   "start": 37.434,
-   "end": 38.054,
+   "w": "calls",
+   "start": 39.847,
+   "end": 40.067,
    "beat": 6
   },
   {
    "w": "and",
-   "start": 38.074,
-   "end": 38.214,
+   "start": 40.087,
+   "end": 40.227,
+   "beat": 6
+  },
+  {
+   "w": "chats,",
+   "start": 40.247,
+   "end": 40.89,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 40.91,
+   "end": 41.03,
    "beat": 6
   },
   {
    "w": "books",
-   "start": 38.234,
-   "end": 38.534,
+   "start": 41.047,
+   "end": 41.427,
    "beat": 6
   },
   {
    "w": "the",
-   "start": 38.554,
-   "end": 38.694,
+   "start": 41.447,
+   "end": 41.587,
    "beat": 6
   },
   {
    "w": "job,",
-   "start": 38.714,
-   "end": 39.174,
+   "start": 41.607,
+   "end": 42.067,
    "beat": 6
   },
   {
    "w": "day",
-   "start": 39.194,
-   "end": 39.414,
+   "start": 42.087,
+   "end": 42.307,
    "beat": 6
   },
   {
    "w": "and",
-   "start": 39.434,
-   "end": 39.574,
+   "start": 42.327,
+   "end": 42.467,
    "beat": 6
   },
   {
    "w": "night.",
-   "start": 39.594,
-   "end": 40.134,
+   "start": 42.487,
+   "end": 43.16,
    "beat": 6
   },
   {
    "w": "busier.ca",
-   "start": 40.154,
-   "end": 41.354,
+   "start": 43.18,
+   "end": 44.38,
    "beat": 6
   }
  ],
@@ -635,67 +677,67 @@
     "k": "words",
     "t": ""
    },
-   "end": 3.092
+   "end": 2.99
   },
   {
    "i": 1,
-   "start": 3.092,
+   "start": 2.99,
    "word0": 9,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 10.017
+   "end": 9.95
   },
   {
    "i": 2,
-   "start": 10.017,
+   "start": 9.95,
    "word0": 25,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 19.725
+   "end": 19.16
   },
   {
    "i": 3,
-   "start": 19.725,
+   "start": 19.16,
    "word0": 46,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 23.687
+   "end": 22.91
   },
   {
    "i": 4,
-   "start": 23.687,
+   "start": 22.91,
    "word0": 54,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 27.815
+   "end": 27.32
   },
   {
    "i": 5,
-   "start": 27.815,
+   "start": 27.32,
    "word0": 64,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 31.614
+   "end": 31.61
   },
   {
    "i": 6,
-   "start": 31.614,
+   "start": 31.61,
    "word0": 76,
    "v": {
     "k": "words",
     "t": ""
    },
-   "end": 41.747
+   "end": 44.996
   }
  ],
  "hook": "",

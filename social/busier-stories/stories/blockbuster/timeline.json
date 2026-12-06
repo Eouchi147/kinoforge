@@ -1,0 +1,781 @@
+{
+ "duration": 49.876,
+ "words": [
+  {
+   "w": "In",
+   "start": 0.26,
+   "end": 0.62,
+   "beat": 0
+  },
+  {
+   "w": "2000,",
+   "start": 0.64,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "Blockbuster",
+   "start": 1.5,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "could",
+   "start": 2.14,
+   "end": 2.3,
+   "beat": 0
+  },
+  {
+   "w": "have",
+   "start": 2.32,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "bought",
+   "start": 2.38,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "Netflix",
+   "start": 2.62,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 3.18,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "$50 million.",
+   "start": 3.58,
+   "end": 4.78,
+   "beat": 0
+  },
+  {
+   "w": "Netflix",
+   "start": 5.09,
+   "end": 5.56,
+   "beat": 1
+  },
+  {
+   "w": "founders",
+   "start": 5.58,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "Reed",
+   "start": 5.98,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "Hastings",
+   "start": 6.38,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.86,
+   "end": 6.98,
+   "beat": 1
+  },
+  {
+   "w": "Marc",
+   "start": 6.94,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "Randolph",
+   "start": 7.26,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "went",
+   "start": 7.82,
+   "end": 7.96,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 7.98,
+   "end": 8.1,
+   "beat": 1
+  },
+  {
+   "w": "Dallas",
+   "start": 8.06,
+   "end": 8.44,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 8.46,
+   "end": 8.58,
+   "beat": 1
+  },
+  {
+   "w": "meet",
+   "start": 8.54,
+   "end": 8.78,
+   "beat": 1
+  },
+  {
+   "w": "Blockbuster.",
+   "start": 8.8,
+   "end": 9.88,
+   "beat": 1
+  },
+  {
+   "w": "Blockbuster",
+   "start": 9.9,
+   "end": 10.537,
+   "beat": 2
+  },
+  {
+   "w": "had",
+   "start": 10.557,
+   "end": 10.697,
+   "beat": 2
+  },
+  {
+   "w": "almost",
+   "start": 10.717,
+   "end": 11.257,
+   "beat": 2
+  },
+  {
+   "w": "nine",
+   "start": 11.277,
+   "end": 11.51,
+   "beat": 2
+  },
+  {
+   "w": "thousand",
+   "start": 11.53,
+   "end": 11.897,
+   "beat": 2
+  },
+  {
+   "w": "stores.",
+   "start": 11.917,
+   "end": 12.74,
+   "beat": 2
+  },
+  {
+   "w": "Netflix",
+   "start": 12.76,
+   "end": 13.417,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 13.437,
+   "end": 13.577,
+   "beat": 2
+  },
+  {
+   "w": "small",
+   "start": 13.597,
+   "end": 13.977,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 13.997,
+   "end": 14.137,
+   "beat": 2
+  },
+  {
+   "w": "losing",
+   "start": 14.157,
+   "end": 14.537,
+   "beat": 2
+  },
+  {
+   "w": "money.",
+   "start": 14.557,
+   "end": 15.1,
+   "beat": 2
+  },
+  {
+   "w": "They",
+   "start": 15.12,
+   "end": 15.257,
+   "beat": 3
+  },
+  {
+   "w": "offered",
+   "start": 15.277,
+   "end": 15.577,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 15.597,
+   "end": 15.737,
+   "beat": 3
+  },
+  {
+   "w": "sell",
+   "start": 15.757,
+   "end": 16.057,
+   "beat": 3
+  },
+  {
+   "w": "for",
+   "start": 16.077,
+   "end": 16.377,
+   "beat": 3
+  },
+  {
+   "w": "$50 million.",
+   "start": 16.397,
+   "end": 17.597,
+   "beat": 3
+  },
+  {
+   "w": "Blockbuster's",
+   "start": 18.02,
+   "end": 18.777,
+   "beat": 3
+  },
+  {
+   "w": "chief",
+   "start": 18.797,
+   "end": 19.017,
+   "beat": 3
+  },
+  {
+   "w": "executive,",
+   "start": 19.037,
+   "end": 19.7,
+   "beat": 3
+  },
+  {
+   "w": "John",
+   "start": 19.72,
+   "end": 20.013,
+   "beat": 3
+  },
+  {
+   "w": "Antioco,",
+   "start": 20.033,
+   "end": 20.973,
+   "beat": 3
+  },
+  {
+   "w": "said",
+   "start": 20.993,
+   "end": 21.213,
+   "beat": 3
+  },
+  {
+   "w": "no.",
+   "start": 21.233,
+   "end": 21.89,
+   "beat": 3
+  },
+  {
+   "w": "Netflix",
+   "start": 21.91,
+   "end": 22.493,
+   "beat": 4
+  },
+  {
+   "w": "later",
+   "start": 22.513,
+   "end": 22.733,
+   "beat": 4
+  },
+  {
+   "w": "said",
+   "start": 22.753,
+   "end": 22.973,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 22.993,
+   "end": 23.133,
+   "beat": 4
+  },
+  {
+   "w": "were",
+   "start": 23.153,
+   "end": 23.293,
+   "beat": 4
+  },
+  {
+   "w": "nearly",
+   "start": 23.313,
+   "end": 23.693,
+   "beat": 4
+  },
+  {
+   "w": "laughed",
+   "start": 23.713,
+   "end": 24.093,
+   "beat": 4
+  },
+  {
+   "w": "out",
+   "start": 24.113,
+   "end": 24.253,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 24.273,
+   "end": 24.393,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.353,
+   "end": 24.473,
+   "beat": 4
+  },
+  {
+   "w": "room.",
+   "start": 24.433,
+   "end": 25.03,
+   "beat": 4
+  },
+  {
+   "w": "Netflix",
+   "start": 25.05,
+   "end": 25.613,
+   "beat": 5
+  },
+  {
+   "w": "kept",
+   "start": 25.633,
+   "end": 25.853,
+   "beat": 5
+  },
+  {
+   "w": "growing.",
+   "start": 25.873,
+   "end": 26.79,
+   "beat": 5
+  },
+  {
+   "w": "In",
+   "start": 26.81,
+   "end": 27.093,
+   "beat": 5
+  },
+  {
+   "w": "2010,",
+   "start": 27.113,
+   "end": 27.91,
+   "beat": 5
+  },
+  {
+   "w": "Blockbuster",
+   "start": 27.93,
+   "end": 28.613,
+   "beat": 5
+  },
+  {
+   "w": "filed",
+   "start": 28.633,
+   "end": 28.933,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 28.953,
+   "end": 29.093,
+   "beat": 5
+  },
+  {
+   "w": "bankruptcy.",
+   "start": 29.113,
+   "end": 29.99,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 30.01,
+   "end": 30.133,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 30.153,
+   "end": 30.9,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 30.92,
+   "end": 31.493,
+   "beat": 6
+  },
+  {
+   "w": "move",
+   "start": 31.513,
+   "end": 31.813,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 31.833,
+   "end": 31.973,
+   "beat": 6
+  },
+  {
+   "w": "whatever",
+   "start": 31.993,
+   "end": 32.373,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 32.393,
+   "end": 32.533,
+   "beat": 6
+  },
+  {
+   "w": "easiest.",
+   "start": 32.553,
+   "end": 33.54,
+   "beat": 6
+  },
+  {
+   "w": "Can",
+   "start": 33.56,
+   "end": 33.68,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 33.673,
+   "end": 33.813,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 33.833,
+   "end": 34.293,
+   "beat": 7
+  },
+  {
+   "w": "reach",
+   "start": 34.313,
+   "end": 34.613,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 34.633,
+   "end": 34.773,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 34.793,
+   "end": 34.933,
+   "beat": 7
+  },
+  {
+   "w": "book",
+   "start": 34.953,
+   "end": 35.173,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 35.193,
+   "end": 35.333,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 35.353,
+   "end": 35.493,
+   "beat": 7
+  },
+  {
+   "w": "their",
+   "start": 35.513,
+   "end": 35.653,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 35.673,
+   "end": 36.16,
+   "beat": 7
+  },
+  {
+   "w": "at",
+   "start": 36.18,
+   "end": 36.424,
+   "beat": 7
+  },
+  {
+   "w": "night?",
+   "start": 36.444,
+   "end": 37.04,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.06,
+   "end": 37.624,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 37.644,
+   "end": 37.784,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 37.804,
+   "end": 38.024,
+   "beat": 7
+  },
+  {
+   "w": "system",
+   "start": 38.044,
+   "end": 38.344,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 38.364,
+   "end": 38.504,
+   "beat": 7
+  },
+  {
+   "w": "makes",
+   "start": 38.524,
+   "end": 38.744,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 38.764,
+   "end": 38.904,
+   "beat": 7
+  },
+  {
+   "w": "easy:",
+   "start": 38.924,
+   "end": 39.51,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.53,
+   "end": 39.65,
+   "beat": 7
+  },
+  {
+   "w": "fast",
+   "start": 39.67,
+   "end": 39.944,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 39.964,
+   "end": 40.81,
+   "beat": 7
+  },
+  {
+   "w": "online",
+   "start": 40.83,
+   "end": 41.224,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 41.244,
+   "end": 41.624,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 41.644,
+   "end": 41.784,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.804,
+   "end": 41.944,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 41.964,
+   "end": 42.344,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 42.364,
+   "end": 42.584,
+   "beat": 7
+  },
+  {
+   "w": "times,",
+   "start": 42.604,
+   "end": 43.34,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.36,
+   "end": 43.48,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 43.484,
+   "end": 43.604,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 43.564,
+   "end": 43.864,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 43.884,
+   "end": 44.024,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 44.044,
+   "end": 44.344,
+   "beat": 7
+  },
+  {
+   "w": "while",
+   "start": 44.364,
+   "end": 44.584,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 44.604,
+   "end": 44.724,
+   "beat": 7
+  },
+  {
+   "w": "sleep.",
+   "start": 44.684,
+   "end": 45.27,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 45.29,
+   "end": 46.49,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 5.09
+  },
+  {
+   "i": 1,
+   "start": 5.09,
+   "word0": 9,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 9.9
+  },
+  {
+   "i": 2,
+   "start": 9.9,
+   "word0": 22,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 15.12
+  },
+  {
+   "i": 3,
+   "start": 15.12,
+   "word0": 34,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 21.91
+  },
+  {
+   "i": 4,
+   "start": 21.91,
+   "word0": 47,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 25.05
+  },
+  {
+   "i": 5,
+   "start": 25.05,
+   "word0": 58,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 30.01
+  },
+  {
+   "i": 6,
+   "start": 30.01,
+   "word0": 67,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 33.56
+  },
+  {
+   "i": 7,
+   "start": 33.56,
+   "word0": 75,
+   "v": {
+    "k": "words",
+    "t": ""
+   },
+   "end": 47.076
+  }
+ ],
+ "hook": "Blockbuster could have bought Netflix for $50 million",
+ "series": "",
+ "title": "Fifty million, no thanks",
+ "end": {}
+}

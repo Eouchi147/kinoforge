@@ -26,9 +26,15 @@ late. Anticipation 2 to 6 frames before is good.
    striking, finished image of the hook (no fade from black, no empty set, no logo).
 2. **The story beats**, acted in your format's grammar, one strong idea per beat, cuts or transitions on beat starts.
 3. **The lesson beat** (`The lesson: ...`): the moral, visually distilled.
-4. **The Busier beat** (the last beat, starts with a turn line, then "Busier is one system that gets you found, answers
-   every customer and books the job, day and night. busier.ca"). Stay in your format's grammar while you show it:
-   a small business (generic shop, salon, trades van, cafe) and a phone or website where a booking lands ("Booked").
+4. **The Busier beat** (the last beat, 14 to 17 s): a turn line, then one sentence that says what Busier does for the
+   trade in the story, in the site's own feature words (for example "For a restaurant, Busier is one system: your menu
+   on your own website, orders ahead for pickup, and an AI receptionist that answers every call, day and night."), then
+   `busier.ca`. Sam, 6 Dec: the story must be worth watching on its own, and this beat must really advertise what
+   Busier does. So show every named feature as its own clear visual, landing on its words, for the trade the sentence
+   names, in your format's grammar: a phone ringing and the AI receptionist answering it, a booking page with a time
+   picked and "Booked", an order arriving on the owner's phone, a Google profile card, a review request. Simple
+   invented interface drawings are fine; no real logos (plain words "Google profile"), no invented numbers or star
+   counts, no fake customer quotes. On-screen feature labels use the narration's own words.
    Then the Busier lockup lands on the word `busier.ca` and holds to the last frame with life in it:
    - the mark: a ring (stroke about 18% of its diameter) in `#2f7df6`, with a small solid node in `#79b4ff` sitting on
      the ring at the upper right (45 degrees); draw it in code, do not import an image;
