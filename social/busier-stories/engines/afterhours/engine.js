@@ -81,7 +81,7 @@ export function compile(plan, tl) {
         return Object.assign({}, p, { look: cast[p.who], poses, move, reactT: react });
       });
       const moves = (sh.cam && sh.cam.moves || []).map((m) => Object.assign({}, m, { t: R(m.at, bi, ctx) - lead(m) }));
-      const label = sh.label ? { text: sh.label.text, t: sh.label.at ? R(sh.label.at, bi, ctx) - lead(sh.label) : null } : null;
+      const label = sh.label ? { text: sh.label.text, size: sh.label.size, y: sh.label.y, t: sh.label.at ? R(sh.label.at, bi, ctx) - lead(sh.label) : null } : null;
       const rewindTo = tin.type === 'rewind' ? R(tin.to, bi, ctx + ' rewind') : null;
       todVal((sh.set || {}).tod, ctx);
       const todKeysT = (sh.todKeys || []).map((k) => Object.assign({}, k, { tod: todVal(k.tod, ctx), t: R(k.at, bi, ctx) - lead(k) }));

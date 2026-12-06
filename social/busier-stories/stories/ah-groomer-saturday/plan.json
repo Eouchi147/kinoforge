@@ -1,0 +1,2263 @@
+{
+ "episode": "ah-groomer-saturday",
+ "accent": "#3fa34d",
+ "handheld": 4,
+ "cast": {
+  "nina": {
+   "seed": 11,
+   "hair": "ponytail",
+   "skin": 1,
+   "hairCol": 4,
+   "top": "#7262d4",
+   "bottom": "#2f3b33",
+   "apron": "#3fa34d"
+  },
+  "caller": {
+   "seed": 38,
+   "hair": "waves",
+   "skin": 5,
+   "hairCol": 1,
+   "top": "#e2ad4b",
+   "bottom": "#203049",
+   "shoe": "#efe9de"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Saturday",
+   "icon": "sun",
+   "dark": false
+  },
+  {
+   "at": "b0:grooming",
+   "hide": true
+  },
+  {
+   "at": "b3:Now",
+   "text": "Saturday",
+   "icon": "sun",
+   "dark": false,
+   "rollFrom": "b3:same"
+  },
+  {
+   "at": "b3:one",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       -60,
+       1.04
+      ],
+      "to": [
+       -20,
+       -40,
+       1.1
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "grooming",
+        "to": [
+         -150,
+         90,
+         2.0
+        ],
+        "dur": 0.8
+       },
+       {
+        "at": "rings",
+        "to": [
+         -90,
+         90,
+         2.6
+        ],
+        "dur": 0.35,
+        "ease": "out"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "phone",
+       "do": "g:ring"
+      },
+      {
+       "at": "rings",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "ringing": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -90,
+       90,
+       2.6
+      ],
+      "to": [
+       -86,
+       86,
+       2.75
+      ]
+     }
+    },
+    {
+     "at": "Her",
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": 1,
+      "dur": 0.4,
+      "wiperColor": "#1f3a2a"
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "ringing": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -190,
+       70,
+       3.2
+      ],
+      "to": [
+       -188,
+       66,
+       3.35
+      ],
+      "moves": [
+       {
+        "at": "dog",
+        "to": [
+         -170,
+         80,
+         2.9
+        ],
+        "dur": 0.45,
+        "ease": "out"
+       },
+       {
+        "at": "not",
+        "to": [
+         -120,
+         90,
+         2.4
+        ],
+        "dur": 0.7
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "dog",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "ringing": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -40,
+       40,
+       1.45
+      ],
+      "to": [
+       -20,
+       20,
+       1.3
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "stops",
+        "to": [
+         -60,
+         60,
+         1.7
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "stops",
+       "do": "g:quiet"
+      },
+      {
+       "at": "stops",
+       "do": "kick"
+      }
+     ]
+    },
+    {
+     "at": "That",
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": -1,
+      "dur": 0.45,
+      "wiperColor": "#1f3a2a"
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "caller",
+       "x": 1000,
+       "y": 1320,
+       "z": 1.06,
+       "pose": "call",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "customer",
+         "pose": "stand"
+        }
+       ],
+       "move": {
+        "at": "two",
+        "to": [
+         1500,
+         1320
+        ],
+        "dur": 1.6
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       340,
+       40,
+       1.45
+      ],
+      "to": [
+       380,
+       40,
+       1.45
+      ],
+      "moves": [
+       {
+        "at": "two",
+        "to": [
+         620,
+         40,
+         1.45
+        ],
+        "dur": 1.4
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "rewind",
+      "to": "b0:phone",
+      "dur": 1.1
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -150,
+       90,
+       2.0
+      ],
+      "to": [
+       -145,
+       85,
+       2.15
+      ],
+      "moves": [
+       {
+        "at": "change",
+        "to": [
+         -90,
+         90,
+         2.6
+        ],
+        "dur": 0.35,
+        "ease": "out"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -90,
+       -150,
+       2.2
+      ],
+      "to": [
+       -90,
+       -150,
+       2.2
+      ],
+      "moves": [
+       {
+        "at": "rings",
+        "to": [
+         -90,
+         90,
+         2.6
+        ],
+        "dur": 0.5,
+        "ease": "out"
+       },
+       {
+        "at": "answers",
+        "to": [
+         -70,
+         80,
+         3.0
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "rings",
+       "do": "g:ring"
+      },
+      {
+       "at": "answers",
+       "do": "g:answer"
+      },
+      {
+       "at": "answers",
+       "do": "kick"
+      }
+     ]
+    },
+    {
+     "at": "in",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "answered": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "caller",
+       "x": 1000,
+       "y": 1320,
+       "z": 1.06,
+       "pose": "phone",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       630,
+       40,
+       1.5
+      ],
+      "to": [
+       640,
+       30,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "dog grooming salon",
+      "nameSize": 34,
+      "accent": "#2f7df6",
+      "icon": "phone",
+      "hand": "caller",
+      "x": 720,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": -0.03,
+      "scrim": 0.25
+     },
+     "events": [
+      {
+       "at": "in",
+       "do": "answer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "answered": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "caller",
+       "x": 1000,
+       "y": 1320,
+       "z": 1.06,
+       "pose": "phone",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       640,
+       30,
+       1.56
+      ],
+      "to": [
+       645,
+       20,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "dog grooming salon",
+      "nameSize": 34,
+      "accent": "#2f7df6",
+      "icon": "phone",
+      "hand": "caller",
+      "answered": true,
+      "x": 720,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": -0.03,
+      "scrim": 0.25,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "next open time",
+        "icon": "cal"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "next",
+       "do": "l1"
+      }
+     ]
+    },
+    {
+     "at": "Thursday",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "answered": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "caller",
+       "x": 1000,
+       "y": 1320,
+       "z": 1.06,
+       "pose": "phone",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       645,
+       20,
+       1.6
+      ],
+      "to": [
+       650,
+       10,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Grooming",
+      "sub": "both dogs",
+      "icon": "cal",
+      "accent": "#2f8f43",
+      "day": "Thursday",
+      "pick": "two",
+      "pickIndex": 4,
+      "taken": [
+       0,
+       1,
+       5
+      ],
+      "hand": "caller",
+      "x": 720,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": -0.03,
+      "scrim": 0.25
+     },
+     "events": [
+      {
+       "at": "two",
+       "do": "pick"
+      },
+      {
+       "at": "books",
+       "do": "tap"
+      },
+      {
+       "at": "dogs",
+       "do": "booked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -195,
+       74,
+       3.4
+      ],
+      "to": [
+       -188,
+       70,
+       3.2
+      ]
+     }
+    },
+    {
+     "at": "The",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -150,
+       90,
+       2.2
+      ],
+      "to": [
+       -145,
+       90,
+       2.15
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#d6f2c8",
+      "wall2": "#3fa34d",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Thursday at two",
+        "color": "#23a26b"
+       }
+      ],
+      "hand": false,
+      "x": 800,
+      "y": 700,
+      "scale": 0.5,
+      "tilt": -0.04,
+      "scrim": false
+     },
+     "events": [
+      {
+       "at": "booking",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "calendar",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -145,
+       90,
+       2.15
+      ],
+      "to": [
+       -140,
+       90,
+       2.1
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "day": "Thursday",
+      "entry": "both dogs",
+      "sub": "Thursday at two",
+      "accent": "#3fa34d",
+      "hand": false,
+      "x": 800,
+      "y": 700,
+      "scale": 0.5,
+      "tilt": -0.04,
+      "scrim": false
+     },
+     "events": [
+      {
+       "at": "calendar",
+       "do": "add"
+      }
+     ]
+    },
+    {
+     "at": "looks",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "nina",
+       "x": 700,
+       "y": 1262,
+       "z": 1.0,
+       "scale": 0.82,
+       "pose": "working",
+       "poses": [
+        {
+         "at": "up",
+         "pose": "phone"
+        }
+       ],
+       "react": "up"
+      }
+     ],
+     "cam": {
+      "from": [
+       150,
+       40,
+       1.9
+      ],
+      "to": [
+       160,
+       30,
+       1.96
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": 1,
+      "dur": 0.55,
+      "wiperColor": "#1f3a2a"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomed",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -163,
+       -150,
+       1.35
+      ],
+      "to": [
+       -163,
+       -165,
+       1.45
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "busy"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": -1,
+      "dur": 0.5,
+      "wiperColor": "#1f3a2a"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -195,
+       74,
+       3.4
+      ],
+      "to": [
+       -180,
+       70,
+       3.0
+      ]
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a"
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.05
+      ],
+      "to": [
+       -30,
+       20,
+       1.2
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "an",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "answered": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       84,
+       280,
+       1.5
+      ],
+      "to": [
+       92,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "dog grooming salon",
+      "nameSize": 34,
+      "accent": "#2f7df6",
+      "icon": "phone",
+      "hand": false,
+      "x": 500,
+      "y": 880,
+      "scale": 0.78,
+      "tilt": 0.0,
+      "scrim": 0.4
+     },
+     "label": {
+      "text": "answers every call"
+     },
+     "events": [
+      {
+       "at": "an",
+       "do": "answer"
+      }
+     ]
+    },
+    {
+     "at": "online",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "answered": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       84,
+       280,
+       1.5
+      ],
+      "to": [
+       92,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Grooming",
+      "sub": "both dogs",
+      "icon": "cal",
+      "accent": "#2f8f43",
+      "day": "Thursday",
+      "pick": "two",
+      "pickIndex": 4,
+      "taken": [
+       0,
+       1,
+       5
+      ],
+      "openEv": "openT",
+      "finger": false,
+      "hand": false,
+      "x": 500,
+      "y": 880,
+      "scale": 0.78,
+      "tilt": 0.0,
+      "scrim": 0.4
+     },
+     "label": {
+      "text": "online booking, real open times"
+     },
+     "events": [
+      {
+       "at": "online",
+       "do": "openT"
+      },
+      {
+       "at": "times",
+       "do": "pick"
+      }
+     ]
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -200,
+       1330
+      ],
+      "seed": 8,
+      "sunX": 820,
+      "sunY": 300,
+      "van": {
+       "x": 820,
+       "y": 1780,
+       "z": 1.12,
+       "body": "#f6f0dc",
+       "stripe": "#e07f3e"
+      },
+      "shops": [
+       {
+        "id": "fl",
+        "x": -520,
+        "w": 620,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#9fb3c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "g",
+        "x": 140,
+        "w": 700,
+        "sign": "Grooming",
+        "trade": "groomer",
+        "awning": "#3fa34d",
+        "awning2": "#f6f0dc",
+        "facade": "#f0c97a",
+        "signBg": "#1f3a2a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "inside": "#e9f6ee",
+        "answerGlow": "#8af09a",
+        "ringGlow": "#ffe38a",
+        "answered": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#3d64b5",
+        "facade": "#c98a6a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       84,
+       280,
+       1.5
+      ],
+      "to": [
+       92,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#d6f2c8",
+      "wall2": "#3fa34d",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Thursday at two",
+        "color": "#23a26b"
+       },
+       {
+        "ev": "n2",
+        "icon": "cal",
+        "title": "Calendar",
+        "sub": "both dogs",
+        "color": "#3fa34d"
+       }
+      ],
+      "hand": false,
+      "x": 500,
+      "y": 880,
+      "scale": 0.78,
+      "tilt": 0.0,
+      "scrim": 0.4
+     },
+     "label": {
+      "text": "sent to your phone and calendar"
+     },
+     "events": [
+      {
+       "at": "and",
+       "do": "n1",
+       "lead": 0,
+       "after": 4
+      },
+      {
+       "at": "calendar",
+       "do": "n2"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dir": 1,
+      "dur": 0.55,
+      "wiperColor": "#1f3a2a"
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1440,
+      "sunX": 780,
+      "sunY": 360,
+      "moonX": -2000,
+      "seed": 15,
+      "tint": "#3fa34d"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -49,8 +49,9 @@ export function featureLabel(s, T, o = {}) {
   if (T < 0 || !s) return;
   const a = E.out(clamp(T / 0.25)), out = o.out != null && o.out >= 0 ? 1 - E.in(clamp(o.out / 0.2)) : 1;
   if (a * out <= 0) return;
-  const size = o.size || 54, cx = o.x || 480, y = o.y || 330;
-  const w = tw(s, size, 600, FONT.display) + 70;
+  let size = o.size || 54; const cx = o.x || 480, y = o.y || 330;
+  let w = tw(s, size, 600, FONT.display) + 70;
+  if (w > 700) { size = Math.floor(size * 630 / (w - 70)); w = tw(s, size, 600, FONT.display) + 70; }   // a long label shrinks to stay inside the safe width
   c.save(); c.globalAlpha = a * out; c.translate(cx, y + (1 - a) * 24);
   fillRR(-w / 2, -size * 0.9, w, size * 1.6, size * 0.8, o.bg || '#fffaf0');
   if (o.dot) circle(-w / 2 - 10, 0, 0, o.dot);

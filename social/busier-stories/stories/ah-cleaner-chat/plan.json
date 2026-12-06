@@ -1,0 +1,1748 @@
+{
+ "episode": "ah-cleaner-chat",
+ "accent": "#8a6cf0",
+ "handheld": 1.5,
+ "cast": {
+  "sofia": {
+   "seed": 4,
+   "hair": "bun",
+   "skin": 2,
+   "hairCol": 1,
+   "top": "#3fb8a0",
+   "bottom": "#2a3150"
+  },
+  "owner": {
+   "seed": 27,
+   "hair": "ponytail",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#e2ad4b",
+   "bottom": "#3d2e29"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "10:05",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:opens",
+   "hide": true
+  },
+  {
+   "at": "b2:this",
+   "text": "10:05",
+   "icon": "moon",
+   "rollFrom": "b2:expects"
+  },
+  {
+   "at": "b3:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#1c2a4a",
+       "#a98aa8",
+       "#e2dcea"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#3fb8a0",
+      "rug": "#2c3560",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "sofia",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -40,
+       1.02
+      ],
+      "to": [
+       30,
+       -40,
+       1.08
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "Sofia",
+        "to": [
+         20,
+         -120,
+         1.5
+        ],
+        "dur": 1.4
+       },
+       {
+        "at": "house",
+        "to": [
+         -40,
+         -60,
+         1.18
+        ],
+        "dur": 1.2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#1c2a4a",
+       "#a98aa8",
+       "#e2dcea"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#3fb8a0",
+      "rug": "#2c3560",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "sofia",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -60,
+       1.18
+      ],
+      "to": [
+       -20,
+       -120,
+       1.5
+      ]
+     }
+    },
+    {
+     "at": "opens",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#1c2a4a",
+       "#a98aa8",
+       "#e2dcea"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#3fb8a0",
+      "rug": "#2c3560",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "sofia",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       160,
+       -120,
+       1.5
+      ],
+      "to": [
+       170,
+       -130,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Cleaning",
+      "cta": "Book",
+      "accent": "#7a5ce0",
+      "heroBg": "#d9d2f5",
+      "chatLabel": "Chat",
+      "hand": "sofia",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "question",
+       "do": "chat"
+      }
+     ]
+    },
+    {
+     "at": "Do",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#1c2a4a",
+       "#a98aa8",
+       "#e2dcea"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#3fb8a0",
+      "rug": "#2c3560",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "sofia",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       170,
+       -130,
+       1.56
+      ],
+      "to": [
+       180,
+       -140,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Cleaning",
+      "icon": "chat",
+      "accent": "#7a5ce0",
+      "draft": {
+       "ev": "draft",
+       "send": "m1",
+       "text": "Do you bring your own supplies?"
+      },
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Do you bring your own supplies?",
+        "ev": "m1"
+       }
+      ],
+      "hand": "sofia",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "Do",
+       "do": "draft"
+      },
+      {
+       "at": "supplies^end",
+       "do": "m1",
+       "lead": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "push",
+      "dur": 0.45,
+      "focus": [
+       470,
+       760
+      ]
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#1c2a4a",
+       "#a98aa8",
+       "#e2dcea"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#3fb8a0",
+      "rug": "#2c3560",
+      "toolbox": false,
+      "lamp": "off"
+     },
+     "people": [
+      {
+       "who": "sofia",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -330,
+       2.5
+      ],
+      "to": [
+       40,
+       -340,
+       2.75
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#1c2a4a",
+       "#a98aa8",
+       "#e2dcea"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#3fb8a0",
+      "rug": "#2c3560",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "sofia",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       170,
+       -130,
+       1.56
+      ],
+      "to": [
+       180,
+       -140,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Cleaning",
+      "icon": "chat",
+      "accent": "#7a5ce0",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Do you bring your own supplies?"
+       },
+       {
+        "who": "them",
+        "text": "Yes. Supplies are included.",
+        "ev": "m2",
+        "typingEv": "typing"
+       }
+      ],
+      "fresh": true,
+      "hand": "sofia",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "typing"
+      }
+     ]
+    },
+    {
+     "at": "from",
+     "place": "street",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       735,
+       700
+      ]
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff"
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -20,
+       -40,
+       1.25
+      ],
+      "to": [
+       -170,
+       70,
+       1.9
+      ],
+      "ease": "inOut"
+     },
+     "events": [
+      {
+       "at": "company's",
+       "do": "cl:answer"
+      }
+     ]
+    },
+    {
+     "at": "Yes",
+     "place": "room",
+     "in": {
+      "type": "push",
+      "dur": 0.4,
+      "focus": [
+       330,
+       1050
+      ]
+     },
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#1c2a4a",
+       "#a98aa8",
+       "#e2dcea"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#3fb8a0",
+      "rug": "#2c3560",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "sofia",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       180,
+       -140,
+       1.6
+      ],
+      "to": [
+       190,
+       -150,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Cleaning",
+      "icon": "chat",
+      "accent": "#7a5ce0",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Do you bring your own supplies?"
+       },
+       {
+        "who": "them",
+        "text": "Yes. Supplies are included.",
+        "ev": "m2"
+       }
+      ],
+      "enter": "cut",
+      "hand": "sofia",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "Yes",
+       "do": "m2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "wall": [
+       "#1c2a4a",
+       "#a98aa8",
+       "#e2dcea"
+      ],
+      "sofa": "#5a4a8a",
+      "cushion": "#3fb8a0",
+      "rug": "#2c3560",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "sofia",
+       "x": 560,
+       "y": 1342,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       190,
+       -150,
+       1.64
+      ],
+      "to": [
+       200,
+       -160,
+       1.7
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Cleaning",
+      "icon": "chat",
+      "accent": "#7a5ce0",
+      "slide": "force",
+      "msgs": [
+       {
+        "who": "them",
+        "text": "Yes. Supplies are included."
+       },
+       {
+        "ev": "m3",
+        "who": "me",
+        "text": "Friday?"
+       },
+       {
+        "kind": "slots",
+        "day": "Friday",
+        "pick": "ten",
+        "pickIndex": 2,
+        "taken": [
+         0,
+         4
+        ],
+        "pickEv": "pick",
+        "tapEv": "tap",
+        "bookedEv": "booked",
+        "tapFinger": true,
+        "ev": "card",
+        "typingEv": "typing"
+       }
+      ],
+      "hand": "sofia",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "Friday",
+       "do": "m3"
+      },
+      {
+       "at": "Friday^end",
+       "do": "typing"
+      },
+      {
+       "at": "Friday#2",
+       "do": "card"
+      },
+      {
+       "at": "ten",
+       "do": "pick"
+      },
+      {
+       "at": "takes",
+       "do": "tap"
+      },
+      {
+       "at": "it",
+       "do": "booked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       735,
+       830
+      ]
+     },
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#16303c",
+       "#9ab0b0",
+       "#dfe8e4"
+      ],
+      "blanket": "#b9a6f0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       -90,
+       1.3
+      ],
+      "to": [
+       0,
+       -140,
+       1.36
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "booking",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#16303c",
+       "#9ab0b0",
+       "#dfe8e4"
+      ],
+      "blanket": "#b9a6f0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -140,
+       1.36
+      ],
+      "to": [
+       10,
+       -150,
+       1.4
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": false,
+      "x": 740,
+      "y": 560,
+      "scale": 0.52,
+      "tilt": 0.03,
+      "scrim": false,
+      "wall1": "#2c2a5a",
+      "wall2": "#8a6cf0",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Friday at ten",
+        "color": "#23a26b"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "booking",
+       "do": "notify"
+      },
+      {
+       "at": "already",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "calendar",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#16303c",
+       "#9ab0b0",
+       "#dfe8e4"
+      ],
+      "blanket": "#b9a6f0",
+      "sleeper": true,
+      "nightPhone": "lit"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       -150,
+       1.4
+      ],
+      "to": [
+       20,
+       -155,
+       1.43
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "hand": false,
+      "x": 740,
+      "y": 560,
+      "scale": 0.52,
+      "tilt": 0.03,
+      "scrim": false,
+      "day": "Friday",
+      "entry": "cleaning",
+      "sub": "Friday at ten",
+      "accent": "#8a6cf0"
+     },
+     "events": [
+      {
+       "at": "calendar",
+       "do": "add"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff",
+        "answered": true
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       -260,
+       0.94
+      ],
+      "to": [
+       0,
+       -150,
+       1.0
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "unanswered"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff"
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       60,
+       1.0
+      ],
+      "to": [
+       -60,
+       100,
+       1.18
+      ]
+     },
+     "events": [
+      {
+       "at": "ten",
+       "do": "cl:ring"
+      }
+     ]
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff"
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       100,
+       1.18
+      ],
+      "to": [
+       -100,
+       120,
+       1.4
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "cl:lit"
+      }
+     ]
+    },
+    {
+     "at": "a#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff",
+        "answered": true
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Cleaning",
+      "cta": "Book",
+      "accent": "#7a5ce0",
+      "heroBg": "#d9d2f5",
+      "chatLabel": "Chat",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a chat on your website",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "chat"
+      }
+     ],
+     "lead": 10
+    },
+    {
+     "at": "that",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff",
+        "answered": true
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Cleaning",
+      "icon": "chat",
+      "accent": "#7a5ce0",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Do you bring your own supplies?"
+       },
+       {
+        "who": "them",
+        "text": "Yes. Supplies are included.",
+        "ev": "m2",
+        "typingEv": "typing"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "answers from your own information",
+      "size": 44
+     },
+     "events": [
+      {
+       "at": "that",
+       "do": "typing",
+       "after": 6
+      },
+      {
+       "at": "answers#2",
+       "do": "m2"
+      }
+     ]
+    },
+    {
+     "at": "takes",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff",
+        "answered": true
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Cleaning",
+      "icon": "chat",
+      "accent": "#7a5ce0",
+      "msgs": [
+       {
+        "who": "them",
+        "text": "Yes. Supplies are included."
+       },
+       {
+        "who": "me",
+        "text": "Friday?"
+       },
+       {
+        "kind": "slots",
+        "day": "Friday",
+        "pick": "ten",
+        "pickIndex": 2,
+        "taken": [
+         0,
+         4
+        ],
+        "pickEv": "pick",
+        "tapEv": "tap",
+        "bookedEv": "booked",
+        "tapFinger": true,
+        "ev": "card"
+       }
+      ],
+      "slide": "force",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "takes the booking"
+     },
+     "events": [
+      {
+       "at": "takes",
+       "do": "card",
+       "lead": 10
+      },
+      {
+       "at": "takes",
+       "do": "pick"
+      },
+      {
+       "at": "booking",
+       "do": "booked"
+      }
+     ],
+     "lead": 10
+    },
+    {
+     "at": "sends",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff",
+        "answered": true
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#2c2a5a",
+      "wall2": "#8a6cf0",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Friday at ten",
+        "color": "#23a26b"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "sends it straight to your phone",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "straight",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "day",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1220
+      ],
+      "moonX": 860,
+      "seed": 44,
+      "van": {
+       "x": 300,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#3a3f5e",
+       "stripe": "#8a6cf0"
+      },
+      "shops": [
+       {
+        "id": "s0",
+        "x": -420,
+        "w": 600,
+        "trade": "books",
+        "awning": "#2f6a76",
+        "facade": "#4a4a66",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "cl",
+        "x": 260,
+        "w": 580,
+        "sign": "Cleaning",
+        "trade": "cleaner",
+        "awning": "#8a6cf0",
+        "awning2": "#efe7f8",
+        "facade": "#5a6a8a",
+        "signBg": "#1d1a3a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ],
+        "answerGlow": "#b9a6ff",
+        "answered": true
+       },
+       {
+        "id": "s2",
+        "x": 900,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#a8506e",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#2c2a5a",
+      "wall2": "#8a6cf0",
+      "notes": [
+       {
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Friday at ten",
+        "color": "#23a26b"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "day and night"
+     },
+     "events": [],
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.4
+      },
+      {
+       "at": "night#2",
+       "tod": "night",
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "night",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 29,
+      "tint": "#6a4ad0"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

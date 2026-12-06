@@ -1,0 +1,2542 @@
+{
+ "episode": "ah-new-barber",
+ "accent": "#3b6fe0",
+ "handheld": 2.5,
+ "cast": {
+  "amir": {
+   "seed": 7,
+   "hair": "short",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#efe7d8",
+   "bottom": "#2a3150",
+   "apron": "#22314f",
+   "shoe": "#1c1a22"
+  },
+  "man": {
+   "seed": 19,
+   "hair": "curly",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#e07f3e",
+   "bottom": "#4a5262",
+   "shoe": "#efe9de"
+  }
+ },
+ "clock": [],
+ "lesson": {
+  "breakBefore": [
+   "People"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -60,
+       1.12
+      ],
+      "to": [
+       60,
+       -40,
+       1.18
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "cuts",
+        "to": [
+         -140,
+         80,
+         1.9
+        ],
+        "dur": 1.1
+       },
+       {
+        "at": "chairs",
+        "to": [
+         -120,
+         70,
+         2.5
+        ],
+        "dur": 1.2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.7,
+      "wiper": "wall",
+      "wiperColor": "#22314f"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       80,
+       1120
+      ],
+      "seed": 31,
+      "van": {
+       "x": 380,
+       "y": 1750,
+       "z": 1.12,
+       "body": "#3f8a96",
+       "stripe": "#efe7d8"
+      },
+      "shops": [
+       {
+        "id": "bk",
+        "x": -60,
+        "w": 560,
+        "trade": "books",
+        "awning": "#7262d4",
+        "facade": "#c9a27a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       },
+       {
+        "id": "cf2",
+        "x": 540,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#2f9270",
+        "facade": "#d6c2a0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "man",
+       "x": 420,
+       "y": 1320,
+       "z": 1.05,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "man",
+         "pose": "phone"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       60,
+       1.3
+      ],
+      "to": [
+       60,
+       40,
+       1.55
+      ],
+      "ease": "inOut"
+     }
+    },
+    {
+     "at": "searches",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       80,
+       1120
+      ],
+      "seed": 31,
+      "van": {
+       "x": 380,
+       "y": 1750,
+       "z": 1.12,
+       "body": "#3f8a96",
+       "stripe": "#efe7d8"
+      },
+      "shops": [
+       {
+        "id": "bk",
+        "x": -60,
+        "w": 560,
+        "trade": "books",
+        "awning": "#7262d4",
+        "facade": "#c9a27a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       },
+       {
+        "id": "cf2",
+        "x": 540,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#2f9270",
+        "facade": "#d6c2a0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "man",
+       "x": 420,
+       "y": 1320,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       40,
+       1.55
+      ],
+      "to": [
+       64,
+       30,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "search",
+      "hand": "man",
+      "query": "barber",
+      "results": [
+       {
+        "title": "Barber",
+        "color": "#d9483b",
+        "icon": "scissors",
+        "label": "Open"
+       },
+       {
+        "title": "Barber",
+        "color": "#2f9270",
+        "icon": "scissors"
+       }
+      ],
+      "x": 720,
+      "scale": 0.82,
+      "tilt": 0.04
+     },
+     "events": [
+      {
+       "at": "searches",
+       "do": "type"
+      },
+      {
+       "at": "near",
+       "do": "results"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       80,
+       1120
+      ],
+      "seed": 31,
+      "van": {
+       "x": 380,
+       "y": 1750,
+       "z": 1.12,
+       "body": "#3f8a96",
+       "stripe": "#efe7d8"
+      },
+      "shops": [
+       {
+        "id": "bk",
+        "x": -60,
+        "w": 560,
+        "trade": "books",
+        "awning": "#7262d4",
+        "facade": "#c9a27a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       },
+       {
+        "id": "cf2",
+        "x": 540,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#2f9270",
+        "facade": "#d6c2a0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "man",
+       "x": 420,
+       "y": 1320,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       64,
+       30,
+       1.6
+      ],
+      "to": [
+       70,
+       20,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "search",
+      "hand": "man",
+      "query": "barber",
+      "results": [
+       {
+        "title": "Barber",
+        "color": "#d9483b",
+        "icon": "scissors",
+        "label": "Open"
+       },
+       {
+        "title": "Barber",
+        "color": "#2f9270",
+        "icon": "scissors"
+       }
+      ],
+      "pretyped": true,
+      "results0": true,
+      "x": 720,
+      "scale": 0.82,
+      "tilt": 0.04
+     }
+    },
+    {
+     "at": "No",
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": -1,
+      "dur": 0.5,
+      "wiper": "wall",
+      "wiperColor": "#22314f"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 0.4,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "dim": 0.12,
+     "cam": {
+      "from": [
+       -60,
+       60,
+       1.6
+      ],
+      "to": [
+       -50,
+       40,
+       1.5
+      ]
+     }
+    },
+    {
+     "at": "No#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 0.2,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "dim": 0.3,
+     "cam": {
+      "from": [
+       -40,
+       30,
+       1.38
+      ],
+      "to": [
+       -30,
+       20,
+       1.3
+      ]
+     }
+    },
+    {
+     "at": "No#3",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "dim": 0.48,
+     "cam": {
+      "from": [
+       -20,
+       10,
+       1.2
+      ],
+      "to": [
+       -10,
+       0,
+       1.12
+      ]
+     }
+    },
+    {
+     "at": "To",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "dim": 0.55,
+     "cam": {
+      "from": [
+       120,
+       40,
+       1.12
+      ],
+      "to": [
+       130,
+       40,
+       1.16
+      ]
+     },
+     "insert": {
+      "screen": "search",
+      "hand": false,
+      "query": "barber",
+      "results": [
+       {
+        "title": "Barber",
+        "color": "#d9483b",
+        "icon": "scissors",
+        "label": "Open"
+       },
+       {
+        "title": "Barber",
+        "color": "#2f9270",
+        "icon": "scissors"
+       }
+      ],
+      "pretyped": true,
+      "results0": true,
+      "x": 760,
+      "y": 900,
+      "scale": 0.7,
+      "tilt": 0.03,
+      "scrim": false
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1560
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "rv",
+        "x": 900,
+        "w": 560,
+        "sign": "Barber",
+        "trade": "barber",
+        "awning": "#d9483b",
+        "awning2": "#f3ead6",
+        "facade": "#6a5a4a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ],
+        "pole": true
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "man",
+       "x": 60,
+       "y": 1320,
+       "z": 1.08,
+       "pose": "walk",
+       "move": {
+        "at": "walks",
+        "to": [
+         1080,
+         1320
+        ],
+        "dur": 1.7
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       40,
+       1.15
+      ],
+      "to": [
+       -80,
+       40,
+       1.15
+      ],
+      "moves": [
+       {
+        "at": "walks",
+        "to": [
+         380,
+         40,
+         1.15
+        ],
+        "dur": 1.7
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "stand",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "see",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       20,
+       1.2
+      ],
+      "to": [
+       -160,
+       60,
+       1.4
+      ],
+      "ease": "inOut"
+     },
+     "events": [
+      {
+       "at": "give",
+       "do": "am:lit"
+      }
+     ]
+    },
+    {
+     "at": "A#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -240,
+       60,
+       1.4
+      ],
+      "to": [
+       -250,
+       60,
+       1.44
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Amir's",
+      "trade": "salon",
+      "cta": "Book",
+      "accent": "#3b6fe0",
+      "heroBg": "#cfdcf5",
+      "hand": false,
+      "x": 720,
+      "y": 880,
+      "scale": 0.74,
+      "tilt": 0.03,
+      "scrim": 0.25
+     }
+    },
+    {
+     "at": "Google",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -250,
+       60,
+       1.44
+      ],
+      "to": [
+       -260,
+       60,
+       1.48
+      ]
+     },
+     "insert": {
+      "screen": "profile",
+      "title": "Amir's",
+      "heroBg": "#d6e4ec",
+      "accent": "#3b6fe0",
+      "hand": false,
+      "x": 720,
+      "y": 880,
+      "scale": 0.74,
+      "tilt": 0.03,
+      "scrim": 0.25
+     },
+     "stamp": {
+      "at": "completed",
+      "text": "completed",
+      "x": 720,
+      "y": 1180,
+      "color": "#23a26b"
+     }
+    },
+    {
+     "at": "Real",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "stand",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -260,
+       60,
+       1.48
+      ],
+      "to": [
+       -270,
+       60,
+       1.52
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Amir's",
+      "icon": "scissors",
+      "accent": "#3b6fe0",
+      "day": "Today",
+      "pickIndex": 3,
+      "taken": [
+       0,
+       5,
+       6
+      ],
+      "openEv": "openT",
+      "finger": false,
+      "hand": false,
+      "x": 720,
+      "y": 880,
+      "scale": 0.74,
+      "tilt": 0.03,
+      "scrim": 0.25
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "openT"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "wall",
+      "wiperColor": "#22314f"
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       80,
+       1120
+      ],
+      "seed": 31,
+      "van": {
+       "x": 380,
+       "y": 1750,
+       "z": 1.12,
+       "body": "#3f8a96",
+       "stripe": "#efe7d8"
+      },
+      "shops": [
+       {
+        "id": "bk",
+        "x": -60,
+        "w": 560,
+        "trade": "books",
+        "awning": "#7262d4",
+        "facade": "#c9a27a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       },
+       {
+        "id": "cf2",
+        "x": 540,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#2f9270",
+        "facade": "#d6c2a0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "man",
+       "x": 420,
+       "y": 1320,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       64,
+       30,
+       1.6
+      ],
+      "to": [
+       70,
+       20,
+       1.66
+      ]
+     },
+     "insert": {
+      "screen": "search",
+      "hand": "man",
+      "query": "barber",
+      "pretyped": true,
+      "results": [
+       {
+        "title": "Amir's",
+        "color": "#3b6fe0",
+        "icon": "scissors",
+        "label": "Open"
+       },
+       {
+        "title": "Barber",
+        "color": "#d9483b",
+        "icon": "scissors"
+       }
+      ],
+      "tap": 0,
+      "x": 720,
+      "scale": 0.82,
+      "tilt": 0.04,
+      "fresh": true
+     },
+     "events": [
+      {
+       "at": "finds",
+       "do": "results"
+      },
+      {
+       "at": "it",
+       "do": "tap"
+      }
+     ]
+    },
+    {
+     "at": "He",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       80,
+       1120
+      ],
+      "seed": 31,
+      "van": {
+       "x": 380,
+       "y": 1750,
+       "z": 1.12,
+       "body": "#3f8a96",
+       "stripe": "#efe7d8"
+      },
+      "shops": [
+       {
+        "id": "bk",
+        "x": -60,
+        "w": 560,
+        "trade": "books",
+        "awning": "#7262d4",
+        "facade": "#c9a27a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       },
+       {
+        "id": "cf2",
+        "x": 540,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#2f9270",
+        "facade": "#d6c2a0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "man",
+       "x": 420,
+       "y": 1320,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       70,
+       20,
+       1.66
+      ],
+      "to": [
+       76,
+       10,
+       1.72
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Amir's",
+      "icon": "scissors",
+      "accent": "#3b6fe0",
+      "day": "Today",
+      "pick": "4:30",
+      "pickIndex": 3,
+      "taken": [
+       0,
+       5,
+       6
+      ],
+      "hand": "man",
+      "x": 720,
+      "scale": 0.82,
+      "tilt": 0.04
+     },
+     "events": [
+      {
+       "at": "4:30",
+       "do": "pick"
+      },
+      {
+       "at": "taps",
+       "do": "tap"
+      },
+      {
+       "at": "Booked",
+       "do": "booked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "working",
+       "flip": -1,
+       "react": "hears",
+       "poses": [
+        {
+         "at": "hears",
+         "pose": "stand"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       40,
+       1.5
+      ],
+      "to": [
+       80,
+       30,
+       1.56
+      ]
+     }
+    },
+    {
+     "at": "phone",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "phone",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       140,
+       30,
+       1.56
+      ],
+      "to": [
+       150,
+       20,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "amir",
+      "x": 760,
+      "y": 900,
+      "scale": 0.7,
+      "tilt": 0.05,
+      "scrim": 0.2,
+      "wall1": "#bcd0f5",
+      "wall2": "#3b6fe0",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "scissors",
+        "title": "Booked",
+        "sub": "4:30",
+        "color": "#3b6fe0"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "phone",
+       "do": "n1",
+       "after": 4
+      }
+     ]
+    },
+    {
+     "at": "sets",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "amir",
+       "x": 700,
+       "y": 1310,
+       "z": 1.06,
+       "pose": "walk",
+       "flip": -1,
+       "move": {
+        "at": "sets",
+        "to": [
+         640,
+         1300
+        ],
+        "dur": 0.6
+       },
+       "poses": [
+        {
+         "at": "cape",
+         "pose": "point"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       20,
+       1.6
+      ],
+      "to": [
+       -60,
+       40,
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "people": [
+      {
+       "who": "man",
+       "x": 1100,
+       "y": 1320,
+       "z": 1.08,
+       "pose": "walk",
+       "flip": -1,
+       "move": {
+        "at": "being",
+        "to": [
+         720,
+         1320
+        ],
+        "dur": 1.8
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -150,
+       1.0
+      ],
+      "to": [
+       20,
+       -120,
+       1.06
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "find"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       80,
+       1120
+      ],
+      "seed": 31,
+      "van": {
+       "x": 380,
+       "y": 1750,
+       "z": 1.12,
+       "body": "#3f8a96",
+       "stripe": "#efe7d8"
+      },
+      "shops": [
+       {
+        "id": "bk",
+        "x": -60,
+        "w": 560,
+        "trade": "books",
+        "awning": "#7262d4",
+        "facade": "#c9a27a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       },
+       {
+        "id": "cf2",
+        "x": 540,
+        "w": 560,
+        "trade": "cafe",
+        "awning": "#2f9270",
+        "facade": "#d6c2a0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "man",
+       "x": 420,
+       "y": 1320,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -100,
+       20,
+       1.35
+      ],
+      "to": [
+       -140,
+       0,
+       1.5
+      ]
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": -1,
+      "dur": 0.6,
+      "wiper": "wall",
+      "wiperColor": "#22314f"
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "cam": {
+      "from": [
+       40,
+       -40,
+       1.08
+      ],
+      "to": [
+       -40,
+       60,
+       1.3
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "is",
+       "do": "am:lit"
+      }
+     ]
+    },
+    {
+     "at": "a#3",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "cam": {
+      "from": [
+       119,
+       280,
+       1.5
+      ],
+      "to": [
+       127,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Amir's",
+      "trade": "salon",
+      "cta": "Book",
+      "accent": "#3b6fe0",
+      "heroBg": "#cfdcf5",
+      "hand": false,
+      "x": 520,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a website built for you"
+     },
+     "events": [],
+     "lead": 8
+    },
+    {
+     "at": "your#2",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "cam": {
+      "from": [
+       119,
+       280,
+       1.5
+      ],
+      "to": [
+       127,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "profile",
+      "title": "Amir's",
+      "heroBg": "#d6e4ec",
+      "accent": "#3b6fe0",
+      "hand": false,
+      "x": 520,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your Google profile completed"
+     },
+     "events": []
+    },
+    {
+     "at": "online",
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1340
+      ],
+      "seed": 12,
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "fl",
+        "x": -460,
+        "w": 600,
+        "trade": "flowers",
+        "awning": "#5b8f4e",
+        "facade": "#b9a48a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "am",
+        "x": 200,
+        "w": 620,
+        "sign": "Amir's",
+        "trade": "barber",
+        "awning": "#3b6fe0",
+        "awning2": "#f3ead6",
+        "facade": "#e8dcc6",
+        "signBg": "#22314f",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "pole": true
+       },
+       {
+        "id": "cf",
+        "x": 880,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#9fb3b0",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1760,
+       "z": 1.12,
+       "body": "#efe7d8",
+       "stripe": "#5b8f4e"
+      }
+     },
+     "cam": {
+      "from": [
+       119,
+       280,
+       1.5
+      ],
+      "to": [
+       127,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Amir's",
+      "icon": "scissors",
+      "accent": "#3b6fe0",
+      "day": "Today",
+      "pick": "4:30",
+      "pickIndex": 3,
+      "taken": [
+       0,
+       5,
+       6
+      ],
+      "openEv": "openT",
+      "finger": false,
+      "hand": false,
+      "x": 520,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "online booking, real open times"
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "openT"
+      },
+      {
+       "at": "times",
+       "do": "pick"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": "dusk",
+      "horizon": 1460,
+      "sunX": 300,
+      "sunY": 1200,
+      "moonX": -2000,
+      "seed": 23,
+      "tint": "#3b6fe0"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

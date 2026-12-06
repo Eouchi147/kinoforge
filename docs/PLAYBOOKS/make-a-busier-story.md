@@ -1,0 +1,80 @@
+# Make a Busier story video (true story or After hours episode)
+
+Narrated 9:16 videos of 45 to 60 s for Busier's Instagram and Facebook. The story earns the attention; the last beat
+says what Busier does for the trade in the story. **The goal is clients for Busier.** Two kinds:
+
+| Kind | What | Cost |
+| --- | --- | --- |
+| True story | a sourced story about a real company or study, directed by hand in one of six formats | a full build per video |
+| After hours | an invented example, marked Example on screen, made by the shot-plan engine | a script and a `plan.json` |
+
+Read first, in this order: `social/busier-stories/stories/BRIEF.md` (the bar, the structure, the hard limits, the build
+contract), `social/busier-stories/engines/afterhours/README.md` (episodes), `social/busier-stories/stories/LEDGER.md`
+(what already exists), `films/director/CRAFT.md`, `docs/SOUL.md`. Any agent may do this job (Claude Code, Muse Code,
+Codex, Cursor): the files and the checks below are the whole method.
+
+## What Sam has already judged (do not relearn these)
+
+| Verdict | Rule it earned |
+| --- | --- |
+| Text-only shorts: rejected | A narrated story with a hook, a turn and a payoff, acted on screen |
+| Colour themes on one template: rejected as "a reskin" | A new video must differ in grammar, never only in palette |
+| "The same scene in different skins": rejected | Each true story is directed afresh, in a format with its own visual language |
+| The Kokoro narrator: "too AI", robotic cadence | Narrators A, D and F only (`voices.json`), two takes, the better one kept |
+| "Enough value to be educational and entertaining" so platforms do not read it as a pure ad, "but really advertise what Busier can do" | Story beats stay brand free; the last beat names concrete features for that trade, each one shown |
+| "Entertaining, educational, hooking, even funny at times but above all, professional" | One clear idea per video; humour from the situation, never from mocking a trade |
+| AI video clips with pop-ins and odd physics: "AI slop" | Motion is made in code. Generated pictures only as stills, checked at full size, with no words in them |
+
+The six formats he approved: paper collage explainer, motion graphics, words on screen (kinetic type), pixel game,
+1930s cartoon, cut paper theatre. The After hours series is the seventh look and shares one world by design.
+
+## The sameness rule (the reason this playbook exists)
+
+Before you build, open `stories/LEDGER.md` and write down, for the last five videos in your format (or the last five
+episodes): the opening image, the palette, the camera and transition grammar, how the lesson is staged, how the
+features are staged. Yours must differ from each of them in at least three of those five. Also:
+
+- The hook image on frame 0 must not repeat any earlier frame 0 (compare the `<id>-cover.jpg` files in the release).
+- No two videos in a row in the posting order share a format, a narrator or a trade.
+- An episode must not reuse a place with the same props, time of day and camera as the episode before it. A new trade
+  gets its own prop drawing. If the engine cannot give an episode its own world, extend the engine (a new place, a new
+  screen) and document it in the engine README; do not ship a near copy.
+- A feature already shown in the last three videos needs a new staging (a different screen state, place or moment).
+
+## Steps
+
+1. **Topic.** True story: a story with a turn that an owner of a small business can use, from at least two reliable
+   sources, kept in `script.json` `sources`. Living private people are not named; no health claims; no politics.
+   After hours: one trade, one moment, one or two features, and a situation the owner will recognise at once.
+2. **Script** (`stories/<id>/script.json`, copy the shape of an existing one). 8 to 10 beats, 135 to 155 spoken words.
+   Beat 1 is the hook with a time or a place. The second last beat starts `The lesson:`. The last beat is a question,
+   then one sentence `For a <trade>, Busier is one system ...` naming features in the site's own words, then
+   `{busier.ca|Busier dot C A.}`. Feature words come only from the site's configuration (`site.config.js` in the site
+   repository, or `harness/shots/policies/unmissed.md`). Never: prices, earnings promises, "website plus AI", a
+   feature the site does not sell, "guaranteed", a named competitor. Numbers the voice should read differently use
+   `{shown|spoken}`; `//` marks a pause. Each beat's `v.show` says in plain words what the picture does.
+3. **Voice.** Push `auditions/<date>-<id>.json` with two takes of one narrator (rotate A, D, F). The `busier-voices`
+   workflow puts the takes in release `busier-stories`. Word-check both with `lib/align.py` (it prints what the
+   recogniser heard and every difference); keep the take with no wrong words as `narration.mp3`, with `narration.json`
+   and the `timeline.json` that align writes. A take under 90 percent heard as written is a wrong take.
+4. **Direct.** True story: build `stories/<id>/video/` in your format, following `BRIEF.md` to the letter. Episode:
+   write `plan.json`, `render.json` and the stub page, following the engine README. Every action lands on its
+   narration word; nothing is timed in seconds.
+5. **Stills before any render.** Frame 0, every beat start and middle, every feature, the lesson, the lockup, then one
+   frame every 2 s. Look at every one at full size and fix: an empty or frozen frame, a subject behind a card or a
+   phone, text cut or overlapping, a dead lower third, a feature on screen for under 1.5 s, two beats that look alike.
+6. **Render on GitHub.** Push `queue/<date>-<name>.json` (`{"stories": [ids]}`); `busier-stories.yml` renders, mixes
+   and uploads the video, a 720p copy, the cover, a contact sheet and a speech report to release `busier-stories`.
+7. **Check the render** with `check-before-showing-sam.md`: the contact sheet at full size, the speech report, the
+   length against `timeline.json`. Say plainly what you could not check (most agents cannot hear or watch motion).
+8. **Write it down.** Add the video's row to `stories/LEDGER.md`, a dated line to `docs/LOG.md`, and keep
+   `docs/STATUS.md` true, in the same push.
+
+## Definition of done
+
+- Facts sourced (true story) or the video marked Example (episode); every feature claim in the site's own words.
+- The sameness rule passed, with your five comparisons written in the story's `NOTES.md` or the hand-back.
+- Narration word-checked; every on-screen word is a narration word or an allowed label; no logo, no likeness.
+- Stills and the rendered contact sheet looked at, weak spots named; the run id and its `success` recorded.
+- `bash tools/verify.sh` passes; LEDGER, LOG and STATUS updated; committed and pushed.
+- Shown to Sam as a page he can open on his phone. Nothing is posted or scheduled without his yes.

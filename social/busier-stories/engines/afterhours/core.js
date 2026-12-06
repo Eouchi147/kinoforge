@@ -125,7 +125,7 @@ const okCache = new Set();
 export const ALLOWED = [
   'Example', 'Booked', 'Busier', 'More booked customers.', 'busier.ca',
   'Search', 'Calling', 'Call', 'Confirm', 'Confirmed', 'Open', 'Closed', 'Chat', 'Inbox', 'Calendar', 'Menu', 'Order',
-  'Pickup', 'Today', 'Owner', 'Accept', 'Message', 'Reply', 'New', 'Book', 'Website', 'Map',
+  'Pickup', 'Today', 'Owner', 'Accept', 'Message', 'Reply', 'New', 'Book', 'Website', 'Map', 'Voicemail', 'AI receptionist',
 ];
 export const norm = (s) => s.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9:'.]/g, '').replace(/^[.']+|[.']+$/g, '').replace(/:$/, '');
 export function setNarration(words) {

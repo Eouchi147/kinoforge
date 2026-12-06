@@ -1,0 +1,2468 @@
+{
+ "episode": "ah-electrician-quote",
+ "accent": "#c28a00",
+ "handheld": 2,
+ "cast": {
+  "marc": {
+   "seed": 71,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 3,
+   "top": "#3d64b5",
+   "bottom": "#4a5262",
+   "shoe": "#efe9de"
+  },
+  "elena": {
+   "seed": 72,
+   "hair": "ponytail",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#c0392b",
+   "bottom": "#203049",
+   "shoe": "#1c1a22"
+  },
+  "s1": {
+   "seed": 81,
+   "hair": "curly",
+   "skin": 5,
+   "top": "#c0392b"
+  },
+  "s2": {
+   "seed": 82,
+   "hair": "buzz",
+   "skin": 2,
+   "top": "#efe7d8"
+  },
+  "s3": {
+   "seed": 83,
+   "hair": "bun",
+   "skin": 0,
+   "top": "#c0392b"
+  },
+  "s4": {
+   "seed": 84,
+   "hair": "waves",
+   "skin": 4,
+   "top": "#3d64b5"
+  },
+  "s5": {
+   "seed": 85,
+   "hair": "short",
+   "skin": 6,
+   "top": "#c0392b"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Sunday",
+   "icon": "sun",
+   "dark": false
+  },
+  {
+   "at": "b1:finds",
+   "hide": true
+  },
+  {
+   "at": "b2:opens",
+   "text": "Wednesday",
+   "icon": "sun",
+   "dark": false,
+   "rollFrom": "b2:Wednesday"
+  },
+  {
+   "at": "b3:beat",
+   "hide": true
+  },
+  {
+   "at": "b4:Monday",
+   "text": "Monday",
+   "icon": "sun",
+   "dark": false
+  },
+  {
+   "at": "b4:quote",
+   "hide": true
+  },
+  {
+   "at": "b6:Friday",
+   "text": "Friday",
+   "icon": "sun",
+   "dark": false
+  },
+  {
+   "at": "b6:and",
+   "hide": true
+  }
+ ],
+ "lesson": {},
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -220
+      ],
+      "sunX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 140,
+        "w": 660,
+        "lit": 0.3,
+        "door": "#3f8a96",
+        "facade": "#d9c7a8"
+       }
+      ],
+      "van": {
+       "x": 700,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2b2b33",
+       "arrive": true
+      }
+     },
+     "people": [
+      {
+       "who": "marc",
+       "x": 250,
+       "y": 1440,
+       "z": 1.1,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "charger",
+         "pose": "point"
+        },
+        {
+         "at": "home",
+         "pose": "stand"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -40,
+       0.98
+      ],
+      "to": [
+       10,
+       -20,
+       1.02
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "new",
+        "to": [
+         120,
+         120,
+         1.25
+        ],
+        "dur": 1.2
+       },
+       {
+        "at": "charger",
+        "to": [
+         -120,
+         60,
+         1.45
+        ],
+        "dur": 0.8
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "Marc",
+       "do": "van:arrive",
+       "lead": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -220
+      ],
+      "sunX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 140,
+        "w": 660,
+        "lit": 0.3,
+        "door": "#3f8a96",
+        "facade": "#d9c7a8"
+       }
+      ],
+      "van": {
+       "x": 700,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2b2b33"
+      }
+     },
+     "people": [
+      {
+       "who": "marc",
+       "x": 300,
+       "y": 1350,
+       "z": 1.04,
+       "pose": "phone"
+      }
+     ],
+     "in": {
+      "type": "push",
+      "dur": 0.45,
+      "focus": [
+       300,
+       1000
+      ]
+     },
+     "cam": {
+      "from": [
+       -190,
+       -40,
+       1.5
+      ],
+      "to": [
+       -180,
+       -50,
+       1.54
+      ]
+     },
+     "insert": {
+      "screen": "search",
+      "hand": "marc",
+      "query": "electricians",
+      "results": [
+       {
+        "title": "Electrician",
+        "color": "#3d64b5",
+        "icon": "bolt"
+       },
+       {
+        "title": "Electrician",
+        "color": "#2f9270",
+        "icon": "bolt"
+       },
+       {
+        "title": "Electrician",
+        "color": "#c28a00",
+        "icon": "bolt"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "finds",
+       "do": "type"
+      },
+      {
+       "at": "three",
+       "do": "results"
+      }
+     ]
+    },
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -220
+      ],
+      "sunX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 140,
+        "w": 660,
+        "lit": 0.3,
+        "door": "#3f8a96",
+        "facade": "#d9c7a8"
+       }
+      ],
+      "van": {
+       "x": 700,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2b2b33"
+      }
+     },
+     "people": [
+      {
+       "who": "marc",
+       "x": 300,
+       "y": 1350,
+       "z": 1.04,
+       "pose": "phone"
+      }
+     ],
+     "at": "sends",
+     "cam": {
+      "from": [
+       -180,
+       -50,
+       1.54
+      ],
+      "to": [
+       -176,
+       -52,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Electrician",
+      "cta": "request",
+      "chatLabel": "request",
+      "accent": "#c28a00",
+      "heroBg": "#cfe0f2",
+      "hand": "marc"
+     },
+     "events": [
+      {
+       "at": "each",
+       "do": "chat"
+      }
+     ]
+    },
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -220
+      ],
+      "sunX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 140,
+        "w": 660,
+        "lit": 0.3,
+        "door": "#3f8a96",
+        "facade": "#d9c7a8"
+       }
+      ],
+      "van": {
+       "x": 700,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2b2b33"
+      }
+     },
+     "people": [
+      {
+       "who": "marc",
+       "x": 300,
+       "y": 1350,
+       "z": 1.04,
+       "pose": "phone"
+      }
+     ],
+     "at": "one",
+     "cam": {
+      "from": [
+       -176,
+       -52,
+       1.56
+      ],
+      "to": [
+       -172,
+       -54,
+       1.58
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Electrician",
+      "cta": "request",
+      "chatLabel": "request",
+      "accent": "#c28a00",
+      "heroBg": "#cfe8dc",
+      "hand": "marc",
+      "slide": "force"
+     },
+     "events": [
+      {
+       "at": "request",
+       "do": "chat"
+      }
+     ]
+    },
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -220
+      ],
+      "sunX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 140,
+        "w": 660,
+        "lit": 0.3,
+        "door": "#3f8a96",
+        "facade": "#d9c7a8"
+       }
+      ],
+      "van": {
+       "x": 700,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2b2b33"
+      }
+     },
+     "people": [
+      {
+       "who": "marc",
+       "x": 300,
+       "y": 1350,
+       "z": 1.04,
+       "pose": "phone"
+      }
+     ],
+     "at": "from",
+     "cam": {
+      "from": [
+       -172,
+       -54,
+       1.58
+      ],
+      "to": [
+       -168,
+       -56,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Electrician",
+      "cta": "request",
+      "chatLabel": "request",
+      "accent": "#c28a00",
+      "heroBg": "#f6e2b0",
+      "hand": "marc",
+      "slide": "force"
+     },
+     "events": [
+      {
+       "at": "website",
+       "do": "chat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "push",
+      "dur": 0.45,
+      "focus": [
+       540,
+       700
+      ]
+     },
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -260,
+       -100,
+       1.15
+      ],
+      "to": [
+       -220,
+       -90,
+       1.2
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "from": "Marc",
+      "subject": "request",
+      "badge": "New",
+      "icon": "bolt",
+      "accent": "#c28a00",
+      "hand": false,
+      "x": 740,
+      "y": 1020,
+      "scale": 0.6,
+      "tilt": 0.03,
+      "scrim": 0.25
+     },
+     "events": [
+      {
+       "at": "land",
+       "do": "arrive"
+      }
+     ]
+    },
+    {
+     "at": "nobody",
+     "place": "street",
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -220,
+       -90,
+       1.2
+      ],
+      "to": [
+       -200,
+       -90,
+       1.22
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "day": "Sunday",
+      "accent": "#8a8f9c",
+      "hand": false,
+      "x": 740,
+      "y": 1020,
+      "scale": 0.6,
+      "tilt": 0.03,
+      "scrim": 0.25
+     }
+    },
+    {
+     "at": "Wednesday",
+     "place": "street",
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "Wednesday",
+       "tod": 0.9,
+       "dur": 0.6
+      }
+     ],
+     "cam": {
+      "from": [
+       -200,
+       -90,
+       1.22
+      ],
+      "to": [
+       -190,
+       -90,
+       1.24
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "day": "Wednesday",
+      "accent": "#8a8f9c",
+      "slide": "force",
+      "hand": false,
+      "x": 740,
+      "y": 1020,
+      "scale": 0.6,
+      "tilt": 0.03,
+      "scrim": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "push",
+      "dur": 0.45,
+      "focus": [
+       900,
+       900
+      ]
+     },
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       500,
+       120,
+       1.3
+      ],
+      "to": [
+       520,
+       160,
+       1.5
+      ]
+     },
+     "events": [
+      {
+       "at": "saved",
+       "do": "e3:lit"
+      }
+     ]
+    },
+    {
+     "at": "sent",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.4,
+      "focus": [
+       700,
+       1000
+      ]
+     },
+     "set": {
+      "tod": 0.82,
+      "horizon": 1180,
+      "hmul": 0.9,
+      "sunX": 800,
+      "sunY": 420,
+      "seed": 14
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 560,
+       "y": 1330,
+       "z": 1.0,
+       "scale": 0.95,
+       "pose": "phone",
+       "flip": -1
+      },
+      {
+       "who": "s1",
+       "x": 120,
+       "y": 1680,
+       "z": 1.25,
+       "pose": "back",
+       "scale": 1.05,
+       "poses": [
+        {
+         "at": "game",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "s2",
+       "x": 420,
+       "y": 1720,
+       "z": 1.3,
+       "pose": "back",
+       "scale": 1.1,
+       "phase": 0.8
+      },
+      {
+       "who": "s3",
+       "x": 980,
+       "y": 1690,
+       "z": 1.26,
+       "pose": "back",
+       "scale": 1.05,
+       "phase": 1.6,
+       "poses": [
+        {
+         "at": "game",
+         "pose": "cheer",
+         "lead": -4
+        }
+       ]
+      },
+      {
+       "who": "s4",
+       "x": 250,
+       "y": 1300,
+       "z": 0.98,
+       "pose": "back",
+       "scale": 0.82,
+       "phase": 2.2
+      },
+      {
+       "who": "s5",
+       "x": 860,
+       "y": 1300,
+       "z": 0.98,
+       "pose": "back",
+       "scale": 0.82,
+       "phase": 0.4,
+       "poses": [
+        {
+         "at": "game",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -60,
+       1.45
+      ],
+      "to": [
+       40,
+       -70,
+       1.5
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "elena",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "mail",
+        "title": "request",
+        "sub": "Marc",
+        "color": "#c28a00"
+       }
+      ],
+      "wall1": "#ffe7a8",
+      "wall2": "#e0a23a"
+     },
+     "events": [
+      {
+       "at": "straight",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "She",
+     "place": "backdrop",
+     "set": {
+      "tod": 0.82,
+      "horizon": 1180,
+      "hmul": 0.9,
+      "sunX": 800,
+      "sunY": 420,
+      "seed": 14
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 560,
+       "y": 1330,
+       "z": 1.0,
+       "scale": 0.95,
+       "pose": "stand",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "game",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "s1",
+       "x": 120,
+       "y": 1680,
+       "z": 1.25,
+       "pose": "back",
+       "scale": 1.05,
+       "poses": [
+        {
+         "at": "hockey",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "s2",
+       "x": 420,
+       "y": 1720,
+       "z": 1.3,
+       "pose": "back",
+       "scale": 1.1,
+       "phase": 0.8
+      },
+      {
+       "who": "s3",
+       "x": 980,
+       "y": 1690,
+       "z": 1.26,
+       "pose": "back",
+       "scale": 1.05,
+       "phase": 1.6,
+       "poses": [
+        {
+         "at": "hockey",
+         "pose": "cheer",
+         "lead": -4
+        }
+       ]
+      },
+      {
+       "who": "s4",
+       "x": 250,
+       "y": 1300,
+       "z": 0.98,
+       "pose": "back",
+       "scale": 0.82,
+       "phase": 2.2
+      },
+      {
+       "who": "s5",
+       "x": 860,
+       "y": 1300,
+       "z": 0.98,
+       "pose": "back",
+       "scale": 0.82,
+       "phase": 0.4,
+       "poses": [
+        {
+         "at": "hockey",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       40,
+       1.15
+      ],
+      "to": [
+       0,
+       20,
+       0.98
+      ],
+      "ease": "out"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "set": {
+      "tod": 0.82,
+      "horizon": 1180,
+      "hmul": 0.9,
+      "sunX": 800,
+      "sunY": 420,
+      "seed": 14
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 560,
+       "y": 1330,
+       "z": 1.0,
+       "scale": 0.95,
+       "pose": "phone",
+       "flip": -1
+      },
+      {
+       "who": "s1",
+       "x": 120,
+       "y": 1680,
+       "z": 1.25,
+       "pose": "back",
+       "scale": 1.05,
+       "poses": [
+        {
+         "at": "it",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "s2",
+       "x": 420,
+       "y": 1720,
+       "z": 1.3,
+       "pose": "back",
+       "scale": 1.1,
+       "phase": 0.8
+      },
+      {
+       "who": "s3",
+       "x": 980,
+       "y": 1690,
+       "z": 1.26,
+       "pose": "back",
+       "scale": 1.05,
+       "phase": 1.6,
+       "poses": [
+        {
+         "at": "it",
+         "pose": "cheer",
+         "lead": -4
+        }
+       ]
+      },
+      {
+       "who": "s4",
+       "x": 250,
+       "y": 1300,
+       "z": 0.98,
+       "pose": "back",
+       "scale": 0.82,
+       "phase": 2.2
+      },
+      {
+       "who": "s5",
+       "x": 860,
+       "y": 1300,
+       "z": 0.98,
+       "pose": "back",
+       "scale": 0.82,
+       "phase": 0.4,
+       "poses": [
+        {
+         "at": "it",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -70,
+       1.5
+      ],
+      "to": [
+       40,
+       -80,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "hand": "elena",
+      "title": "Marc",
+      "sub": "request",
+      "icon": "mail",
+      "accent": "#c28a00",
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "them",
+        "text": "new electric car, no charger at home"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "reads",
+       "do": "m1"
+      }
+     ]
+    },
+    {
+     "at": "On",
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": 0.42,
+      "lamps": [
+       -220
+      ],
+      "sunX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 140,
+        "w": 660,
+        "lit": 0.3,
+        "door": "#3f8a96",
+        "facade": "#d9c7a8"
+       }
+      ],
+      "van": {
+       "x": 700,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#2b2b33"
+      }
+     },
+     "todKeys": [
+      {
+       "at": "Monday",
+       "tod": 0.8,
+       "dur": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -260,
+       0.95
+      ],
+      "to": [
+       40,
+       -120,
+       1.05
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "quote",
+     "place": "room",
+     "in": {
+      "type": "push",
+      "dur": 0.4,
+      "focus": [
+       560,
+       900
+      ]
+     },
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#5f7fa8",
+      "cushion": "#c28a00",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "marc",
+       "x": 560,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       -40,
+       1.35
+      ],
+      "to": [
+       70,
+       -50,
+       1.4
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "hand": "marc",
+      "from": "Electrician",
+      "subject": "quote",
+      "badge": "New",
+      "icon": "bolt",
+      "accent": "#c28a00"
+     },
+     "events": [
+      {
+       "at": "quote",
+       "do": "arrive",
+       "lead": -4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#5f7fa8",
+      "cushion": "#c28a00",
+      "toolbox": false
+     },
+     "people": [
+      {
+       "who": "marc",
+       "x": 560,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       70,
+       -50,
+       1.4
+      ],
+      "to": [
+       80,
+       -55,
+       1.44
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "hand": "marc",
+      "title": "Electrician",
+      "sub": "quote",
+      "icon": "bolt",
+      "accent": "#c28a00",
+      "draft": {
+       "ev": "draft",
+       "send": "m2",
+       "text": "yes"
+      },
+      "msgs": [
+       {
+        "who": "them",
+        "text": "quote"
+       },
+       {
+        "ev": "m2",
+        "who": "me",
+        "text": "yes"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "says",
+       "do": "draft"
+      },
+      {
+       "at": "yes^end",
+       "do": "m2"
+      }
+     ]
+    },
+    {
+     "at": "other",
+     "place": "street",
+     "in": {
+      "type": "push",
+      "dur": 0.4,
+      "focus": [
+       300,
+       900
+      ]
+     },
+     "set": {
+      "tod": 0.6,
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -280,
+       -120,
+       1.05
+      ],
+      "to": [
+       -260,
+       -100,
+       1.15
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "push",
+      "dur": 0.45,
+      "focus": [
+       540,
+       1000
+      ]
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -220
+      ],
+      "sunX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 140,
+        "w": 660,
+        "lit": 0.3,
+        "door": "#3f8a96",
+        "facade": "#d9c7a8"
+       }
+      ],
+      "van": {
+       "word": "Electrician",
+       "x": 760,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#c28a00"
+      }
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 330,
+       "y": 1300,
+       "z": 1.0,
+       "scale": 0.9,
+       "pose": "back",
+       "poses": [
+        {
+         "at": "charger",
+         "pose": "working"
+        }
+       ]
+      },
+      {
+       "who": "marc",
+       "x": 120,
+       "y": 1420,
+       "z": 1.1,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "wall",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       40,
+       1.05
+      ],
+      "to": [
+       -80,
+       60,
+       1.18
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -220
+      ],
+      "sunX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 140,
+        "w": 660,
+        "lit": 0.3,
+        "door": "#3f8a96",
+        "facade": "#d9c7a8"
+       }
+      ],
+      "van": {
+       "word": "Electrician",
+       "x": 760,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f4f1ea",
+       "stripe": "#c28a00"
+      }
+     },
+     "people": [
+      {
+       "who": "marc",
+       "x": 120,
+       "y": 1420,
+       "z": 1.1,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -260,
+       40,
+       1.4
+      ],
+      "to": [
+       -250,
+       30,
+       1.44
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "hand": "marc",
+      "from": "Electrician",
+      "subject": "invoice",
+      "badge": "paid",
+      "icon": "bolt",
+      "accent": "#c28a00"
+     },
+     "events": [
+      {
+       "at": "invoice",
+       "do": "arrive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 980,
+       "y": 1660,
+       "z": 1.16,
+       "body": "#f4f1ea",
+       "stripe": "#2b2b33",
+       "arrive": true
+      }
+     },
+     "cam": {
+      "from": [
+       0,
+       -230,
+       0.92
+      ],
+      "to": [
+       20,
+       -240,
+       0.95
+      ]
+     },
+     "events": [
+      {
+       "at": "request",
+       "do": "van:arrive"
+      }
+     ],
+     "card": {
+      "type": "lesson",
+      "key": [
+       "never",
+       "saw"
+      ],
+      "size": 64
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -300,
+       -100,
+       1.1
+      ],
+      "to": [
+       -280,
+       -100,
+       1.12
+      ],
+      "moves": [
+       {
+        "at": "requests",
+        "to": [
+         0,
+         -80,
+         1.2
+        ],
+        "dur": 0.7
+       },
+       {
+        "at": "Sunday",
+        "to": [
+         -60,
+         160,
+         1.5
+        ],
+        "dur": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "in": {
+      "type": "push",
+      "dur": 0.4,
+      "focus": [
+       900,
+       900
+      ]
+     },
+     "set": {
+      "tod": 0.82,
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 1020,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f4f1ea",
+       "stripe": "#c28a00"
+      }
+     },
+     "cam": {
+      "from": [
+       500,
+       100,
+       1.25
+      ],
+      "to": [
+       520,
+       120,
+       1.3
+      ]
+     },
+     "label": {
+      "at": "Busier",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "e3:lit"
+      }
+     ]
+    },
+    {
+     "at": "a#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 1020,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f4f1ea",
+       "stripe": "#c28a00"
+      }
+     },
+     "cam": {
+      "from": [
+       560,
+       360,
+       1.6
+      ],
+      "to": [
+       566,
+       364,
+       1.62
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "website",
+      "title": "Electrician",
+      "cta": "request",
+      "chatLabel": "request",
+      "accent": "#c28a00",
+      "heroBg": "#f6e2b0"
+     },
+     "label": {
+      "text": "a website"
+     },
+     "events": [
+      {
+       "at": "request",
+       "do": "chat"
+      }
+     ]
+    },
+    {
+     "at": "saved",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 1020,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f4f1ea",
+       "stripe": "#c28a00"
+      }
+     },
+     "cam": {
+      "from": [
+       566,
+       364,
+       1.62
+      ],
+      "to": [
+       572,
+       368,
+       1.6400000000000001
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "lock",
+      "big": "saved",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "mail",
+        "title": "request",
+        "sub": "Marc",
+        "color": "#c28a00"
+       }
+      ],
+      "wall1": "#ffe7a8",
+      "wall2": "#e0a23a"
+     },
+     "label": {
+      "text": "every request saved and sent to you",
+      "size": 42
+     },
+     "events": [
+      {
+       "at": "saved",
+       "do": "n1",
+       "after": 4
+      }
+     ],
+     "lead": 6
+    },
+    {
+     "at": "quotes",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 1020,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f4f1ea",
+       "stripe": "#c28a00"
+      }
+     },
+     "cam": {
+      "from": [
+       572,
+       368,
+       1.6400000000000001
+      ],
+      "to": [
+       578,
+       372,
+       1.6600000000000001
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "email",
+      "from": "Electrician",
+      "subject": "quotes and invoices",
+      "badge": "paid",
+      "icon": "bolt",
+      "accent": "#c28a00"
+     },
+     "label": {
+      "text": "quotes and invoices"
+     },
+     "events": [
+      {
+       "at": "quotes",
+       "do": "arrive"
+      }
+     ],
+     "lead": 5
+    },
+    {
+     "at": "and#3",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 1020,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f4f1ea",
+       "stripe": "#c28a00"
+      }
+     },
+     "cam": {
+      "from": [
+       578,
+       372,
+       1.6600000000000001
+      ],
+      "to": [
+       584,
+       376,
+       1.6800000000000002
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "ai",
+      "name": "Electrician",
+      "accent": "#2f7df6",
+      "icon": "bolt"
+     },
+     "label": {
+      "text": "an AI receptionist"
+     },
+     "events": [
+      {
+       "at": "AI",
+       "do": "answer"
+      }
+     ],
+     "lead": 4
+    },
+    {
+     "at": "for#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -360,
+       1420
+      ],
+      "sunX": 780,
+      "seed": 8,
+      "shops": [
+       {
+        "id": "e1",
+        "x": -330,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#3d64b5",
+        "facade": "#8a7a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e2",
+        "x": 230,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#2f9270",
+        "facade": "#7a6a8a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "e3",
+        "x": 790,
+        "w": 520,
+        "sign": "Electrician",
+        "trade": "electrician",
+        "awning": "#c28a00",
+        "awning2": "#2b2b33",
+        "facade": "#5a6a7a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "van": {
+       "x": 1020,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f4f1ea",
+       "stripe": "#c28a00"
+      }
+     },
+     "cam": {
+      "from": [
+       584,
+       376,
+       1.6800000000000002
+      ],
+      "to": [
+       590,
+       380,
+       1.7000000000000002
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "ai",
+      "name": "Electrician",
+      "accent": "#2f7df6",
+      "icon": "bolt",
+      "answered": true
+     },
+     "label": {
+      "text": "for the calls you cannot take",
+      "size": 46
+     },
+     "events": []
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": 0.62,
+      "horizon": 1440,
+      "sunX": 780,
+      "sunY": 1180,
+      "moonX": -2000,
+      "seed": 29,
+      "tint": "#d9a020"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       20,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

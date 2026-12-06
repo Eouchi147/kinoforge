@@ -16,6 +16,7 @@ work as written, fix the playbook in the same commit as your fix (and log it).
 | Check a render before showing Sam | [check-before-showing-sam.md](check-before-showing-sam.md) |
 | Deliver to Sam's Mac | [deliver-to-sams-mac.md](deliver-to-sams-mac.md) |
 | Make a business ad or social video (paused lane) | [make-a-business-ad.md](make-a-business-ad.md) |
+| Make a Busier story video (true story or After hours episode) | [make-a-busier-story.md](make-a-busier-story.md) |
 
 Shared rules for every playbook: a hard cap per film and pay only for results that pass (`docs/decisions/0013`; free tools wherever they are as good); words set in code; one stills run in flight per
 builder on the shared runner queue; dispatch through the REST API (`gh api -X POST ...`), because `gh workflow run` and

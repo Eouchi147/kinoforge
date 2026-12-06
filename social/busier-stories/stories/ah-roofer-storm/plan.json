@@ -1,0 +1,2424 @@
+{
+ "episode": "ah-roofer-storm",
+ "accent": "#7b5cf0",
+ "handheld": 5,
+ "cast": {
+  "roofer": {
+   "seed": 51,
+   "hair": "buzz",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#f08a24",
+   "bottom": "#2a3150",
+   "shoe": "#1c1a22"
+  },
+  "n1": {
+   "seed": 61,
+   "hair": "bob",
+   "skin": 1,
+   "hairCol": 2,
+   "top": "#3f8a96",
+   "bottom": "#203049"
+  },
+  "n2": {
+   "seed": 62,
+   "hair": "short",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#e2ad4b",
+   "bottom": "#3d2e29"
+  },
+  "n3": {
+   "seed": 63,
+   "hair": "waves",
+   "skin": 2,
+   "hairCol": 4,
+   "top": "#cf5f8d",
+   "bottom": "#2a3150"
+  },
+  "lena": {
+   "seed": 64,
+   "hair": "curly",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#5b8f4e",
+   "bottom": "#2f3b33"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "6:40",
+   "icon": "moon",
+   "dark": true
+  },
+  {
+   "at": "b1:7:00",
+   "text": "7:00",
+   "icon": "moon",
+   "rollFrom": "b1:six",
+   "dark": true
+  },
+  {
+   "at": "b1:He",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "someone"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.42,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ],
+      "van": {
+       "x": 540,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#3f8a96",
+       "stripe": "#2b2433"
+      }
+     },
+     "todKeys": [
+      {
+       "at": "evening",
+       "tod": 0.26,
+       "dur": 1.2
+      },
+      {
+       "at": "hail",
+       "tod": 0.14,
+       "dur": 0.3
+      }
+     ],
+     "people": [
+      {
+       "who": "n2",
+       "x": 470,
+       "y": 1310,
+       "z": 1.05,
+       "scale": 0.82,
+       "pose": "stand",
+       "flip": -1,
+       "react": "hits",
+       "poses": [
+        {
+         "at": "hits",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -780,
+       1.0
+      ],
+      "to": [
+       0,
+       -560,
+       1.08
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "hail",
+        "to": [
+         0,
+         -40,
+         1.12
+        ],
+        "dur": 0.45,
+        "ease": "in"
+       },
+       {
+        "at": "whole",
+        "to": [
+         0,
+         60,
+         0.92
+        ],
+        "dur": 0.9
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "hail",
+       "do": "kick",
+       "lead": -10
+      },
+      {
+       "at": "hits",
+       "do": "kick"
+      },
+      {
+       "at": "street",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.16,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 130,
+       "y": 1440,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 0.3,
+       "poses": [
+        {
+         "at": "six",
+         "pose": "call"
+        }
+       ]
+      },
+      {
+       "who": "n2",
+       "x": 520,
+       "y": 1470,
+       "z": 1.12,
+       "scale": 0.9,
+       "pose": "stand",
+       "phase": 1.1,
+       "flip": -1,
+       "poses": [
+        {
+         "at": "neighbours",
+         "pose": "call"
+        }
+       ]
+      },
+      {
+       "who": "n3",
+       "x": 950,
+       "y": 1450,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 2.0,
+       "flip": -1,
+       "poses": [
+        {
+         "at": "called",
+         "pose": "call"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -260,
+       120,
+       1.25
+      ],
+      "to": [
+       -260,
+       120,
+       1.25
+      ],
+      "moves": [
+       {
+        "at": "neighbours",
+        "to": [
+         0,
+         120,
+         1.2
+        ],
+        "dur": 0.5
+       },
+       {
+        "at": "called",
+        "to": [
+         300,
+         120,
+         1.25
+        ],
+        "dur": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "at": "same",
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": 1,
+      "dur": 0.5,
+      "wiperColor": "#120e26"
+     },
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff",
+        "ringing": true
+       },
+       {
+        "id": "f",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#6a5a5a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       150,
+       1.5
+      ],
+      "to": [
+       40,
+       200,
+       1.75
+      ]
+     },
+     "events": [
+      {
+       "at": "roofer",
+       "do": "kick"
+      }
+     ]
+    },
+    {
+     "at": "He",
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": -1,
+      "dur": 0.5,
+      "wiperColor": "#120e26"
+     },
+     "set": {
+      "tod": 0.3,
+      "lamps": [
+       -200
+      ],
+      "moonX": 940,
+      "seed": 77,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 200,
+        "w": 600,
+        "lit": 1,
+        "door": "#3f6a8a",
+        "facade": "#9a8a74"
+       }
+      ],
+      "van": {
+       "word": "Roofer",
+       "x": 650,
+       "y": 1600,
+       "z": 1.12,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "people": [
+      {
+       "who": "roofer",
+       "x": 330,
+       "y": 418,
+       "z": 1.01,
+       "scale": 0.55,
+       "pose": "working"
+      }
+     ],
+     "cam": {
+      "from": [
+       -180,
+       -470,
+       1.9
+      ],
+      "to": [
+       -170,
+       -460,
+       1.95
+      ],
+      "moves": [
+       {
+        "at": "two",
+        "to": [
+         0,
+         -80,
+         0.95
+        ],
+        "dur": 1.0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.28,
+      "lamps": [
+       -200
+      ],
+      "moonX": 940,
+      "seed": 77,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 200,
+        "w": 600,
+        "lit": 1,
+        "door": "#3f6a8a",
+        "facade": "#9a8a74"
+       }
+      ],
+      "van": {
+       "word": "Roofer",
+       "x": 650,
+       "y": 1600,
+       "z": 1.12,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "people": [
+      {
+       "who": "roofer",
+       "x": 330,
+       "y": 418,
+       "z": 1.01,
+       "scale": 0.55,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -170,
+       -420,
+       1.8
+      ],
+      "to": [
+       -150,
+       -400,
+       1.86
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "roofer",
+      "big": "Most days",
+      "notes": [
+       {
+        "ev": "v1",
+        "icon": "voicemail",
+        "title": "Voicemail",
+        "color": "#e0483d"
+       },
+       {
+        "ev": "v2",
+        "icon": "voicemail",
+        "title": "Voicemail",
+        "color": "#e0483d"
+       },
+       {
+        "ev": "v3",
+        "icon": "voicemail",
+        "title": "five voicemails",
+        "color": "#e0483d"
+       }
+      ],
+      "wall1": "#2a2350",
+      "wall2": "#8f6cf2"
+     },
+     "events": [
+      {
+       "at": "that",
+       "do": "v1"
+      },
+      {
+       "at": "five",
+       "do": "v2"
+      },
+      {
+       "at": "voicemails",
+       "do": "v3"
+      }
+     ]
+    },
+    {
+     "at": "And",
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": 1,
+      "dur": 0.5,
+      "wiperColor": "#120e26"
+     },
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "c1",
+        "x": -300,
+        "w": 520,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#3d64b5",
+        "facade": "#7a5a48",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff"
+       },
+       {
+        "id": "c2",
+        "x": 860,
+        "w": 520,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#2f9270",
+        "facade": "#5a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 120,
+       "y": 1420,
+       "z": 1.12,
+       "scale": 0.9,
+       "pose": "call",
+       "flip": 1,
+       "move": {
+        "at": "whoever",
+        "to": [
+         -60,
+         1420
+        ],
+        "dur": 1.2
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       40,
+       0.98
+      ],
+      "to": [
+       0,
+       40,
+       1.0
+      ],
+      "moves": [
+       {
+        "at": "jobs",
+        "to": [
+         -360,
+         80,
+         1.15
+        ],
+        "dur": 0.6
+       },
+       {
+        "at": "back",
+        "to": [
+         380,
+         80,
+         1.15
+        ],
+        "dur": 0.7
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "jobs",
+       "do": "c1:lit"
+      },
+      {
+       "at": "jobs",
+       "do": "c1:answer",
+       "after": 8
+      },
+      {
+       "at": "back",
+       "do": "c2:lit"
+      },
+      {
+       "at": "back",
+       "do": "c2:answer",
+       "after": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff",
+        "ringing": true
+       },
+       {
+        "id": "f",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#6a5a5a",
+        "lit": 0
+       }
+      ],
+      "van": {
+       "x": 640,
+       "y": 1660,
+       "z": 1.16,
+       "body": "#3f8a96",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -30,
+       150,
+       1.4
+      ],
+      "to": [
+       20,
+       230,
+       1.7
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "answered",
+       "do": "r:answer"
+      }
+     ]
+    },
+    {
+     "at": "in",
+     "place": "street",
+     "set": {
+      "tod": 0.16,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 130,
+       "y": 1440,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 0.3,
+       "poses": []
+      },
+      {
+       "who": "n2",
+       "x": 520,
+       "y": 1470,
+       "z": 1.12,
+       "scale": 0.9,
+       "pose": "call",
+       "phase": 1.1,
+       "flip": -1,
+       "poses": []
+      }
+     ],
+     "cam": {
+      "from": [
+       -200,
+       60,
+       1.35
+      ],
+      "to": [
+       -180,
+       50,
+       1.4
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": "n1",
+      "name": "Roofer",
+      "accent": "#2f7df6",
+      "icon": "up"
+     },
+     "events": [
+      {
+       "at": "in",
+       "do": "answer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.16,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 130,
+       "y": 1440,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 0.3,
+       "poses": []
+      }
+     ],
+     "cam": {
+      "from": [
+       -180,
+       50,
+       1.4
+      ],
+      "to": [
+       -170,
+       50,
+       1.42
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "hand": "n1",
+      "title": "Roofer",
+      "sub": "inspection",
+      "icon": "up",
+      "accent": "#7b5cf0",
+      "pick": "inspection",
+      "pickIndex": 5,
+      "slots": 8,
+      "taken": [
+       1
+      ],
+      "finger": false,
+      "slide": "none"
+     }
+    },
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.16,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 130,
+       "y": 1440,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 0.3,
+       "poses": []
+      }
+     ],
+     "at": "callers",
+     "cam": {
+      "from": [
+       -170,
+       50,
+       1.42
+      ],
+      "to": [
+       -160,
+       50,
+       1.44
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "hand": "n1",
+      "title": "Roofer",
+      "sub": "inspection",
+      "icon": "up",
+      "accent": "#7b5cf0",
+      "pick": "inspection",
+      "pickIndex": 5,
+      "slots": 8,
+      "taken": [
+       1,
+       2
+      ],
+      "finger": false,
+      "slide": "none"
+     }
+    },
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.16,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 130,
+       "y": 1440,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 0.3,
+       "poses": []
+      }
+     ],
+     "at": "time",
+     "cam": {
+      "from": [
+       -160,
+       50,
+       1.44
+      ],
+      "to": [
+       -150,
+       50,
+       1.46
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "hand": "n1",
+      "title": "Roofer",
+      "sub": "inspection",
+      "icon": "up",
+      "accent": "#7b5cf0",
+      "pick": "inspection",
+      "pickIndex": 5,
+      "slots": 8,
+      "taken": [
+       1,
+       2,
+       4
+      ],
+      "finger": false,
+      "slide": "none"
+     }
+    },
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.16,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 130,
+       "y": 1440,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 0.3,
+       "poses": []
+      }
+     ],
+     "at": "an",
+     "cam": {
+      "from": [
+       -150,
+       50,
+       1.46
+      ],
+      "to": [
+       -140,
+       50,
+       1.48
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "hand": "n1",
+      "title": "Roofer",
+      "sub": "inspection",
+      "icon": "up",
+      "accent": "#7b5cf0",
+      "pick": "inspection",
+      "pickIndex": 5,
+      "slots": 8,
+      "taken": [
+       1,
+       2,
+       4,
+       6
+      ],
+      "finger": false,
+      "slide": "none"
+     },
+     "events": [
+      {
+       "at": "inspection",
+       "do": "pick"
+      },
+      {
+       "at": "inspection^end",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "sixth",
+     "place": "room",
+     "in": {
+      "type": "tilt",
+      "dir": 1,
+      "dur": 0.45,
+      "wiperColor": "#120e26"
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "leak": "drip",
+      "puddle": 0.45,
+      "doors": "closed"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 330,
+       "y": 1340,
+       "pose": "phone",
+       "react": "water",
+       "poses": [
+        {
+         "at": "water",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       60,
+       1.25
+      ],
+      "to": [
+       -30,
+       50,
+       1.3
+      ],
+      "moves": [
+       {
+        "at": "ceiling",
+        "to": [
+         -20,
+         -420,
+         1.35
+        ],
+        "dur": 0.6
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "ceiling",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "leak": "drip",
+      "puddle": 0.5,
+      "doors": "closed"
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 330,
+       "y": 1340,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       -40,
+       1.5
+      ],
+      "to": [
+       -140,
+       -40,
+       1.54
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": "lena",
+      "name": "Roofer",
+      "accent": "#2f7df6",
+      "icon": "up",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "me",
+        "w": 330,
+        "flag": "ceiling",
+        "flagEv": "flag",
+        "tag": "urgent"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "That",
+       "do": "l1"
+      },
+      {
+       "at": "call",
+       "do": "flag"
+      },
+      {
+       "at": "goes",
+       "do": "transfer"
+      }
+     ]
+    },
+    {
+     "at": "through",
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": -1,
+      "dur": 0.4,
+      "wiperColor": "#120e26"
+     },
+     "set": {
+      "tod": 0.24,
+      "lamps": [
+       -200
+      ],
+      "moonX": 940,
+      "seed": 77,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 200,
+        "w": 600,
+        "lit": 1,
+        "door": "#3f6a8a",
+        "facade": "#9a8a74"
+       }
+      ],
+      "van": {
+       "word": "Roofer",
+       "x": 650,
+       "y": 1600,
+       "z": 1.12,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "people": [
+      {
+       "who": "roofer",
+       "x": 330,
+       "y": 418,
+       "z": 1.01,
+       "scale": 0.55,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "phone",
+         "pose": "call"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -170,
+       -430,
+       1.8
+      ],
+      "to": [
+       -160,
+       -420,
+       1.85
+      ]
+     },
+     "insert": {
+      "screen": "urgent",
+      "hand": "roofer",
+      "word": "ceiling",
+      "fresh": true
+     },
+     "events": [
+      {
+       "at": "phone",
+       "do": "accept"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.18,
+      "lamps": [
+       -200
+      ],
+      "moonX": 940,
+      "seed": 77,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 200,
+        "w": 600,
+        "lit": 1,
+        "door": "#3f6a8a",
+        "facade": "#9a8a74"
+       }
+      ],
+      "van": {
+       "word": "Roofer",
+       "x": 650,
+       "y": 1600,
+       "z": 1.12,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "people": [
+      {
+       "who": "roofer",
+       "x": 330,
+       "y": 418,
+       "z": 1.01,
+       "scale": 0.55,
+       "pose": "stand",
+       "move": {
+        "at": "climbs",
+        "to": [
+         420,
+         1330
+        ],
+        "dur": 0.9
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       -300,
+       1.35
+      ],
+      "to": [
+       -100,
+       -280,
+       1.38
+      ],
+      "moves": [
+       {
+        "at": "climbs",
+        "to": [
+         -60,
+         120,
+         1.15
+        ],
+        "dur": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "at": "a",
+     "place": "street",
+     "set": {
+      "tod": 0.16,
+      "lamps": [
+       -200
+      ],
+      "moonX": 940,
+      "seed": 77,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 200,
+        "w": 600,
+        "lit": 1,
+        "door": "#3f6a8a",
+        "facade": "#9a8a74"
+       }
+      ],
+      "van": {
+       "x": 650,
+       "y": 1600,
+       "z": 1.12,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "people": [
+      {
+       "who": "roofer",
+       "x": 380,
+       "y": 1340,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       40,
+       1.35
+      ],
+      "to": [
+       -110,
+       30,
+       1.4
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "roofer",
+      "big": "summary",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "phone",
+        "title": "six calls",
+        "color": "#7b5cf0"
+       },
+       {
+        "ev": "n2",
+        "icon": "check",
+        "title": "six names",
+        "color": "#23a26b"
+       },
+       {
+        "ev": "n3",
+        "icon": "bolt",
+        "title": "urgent",
+        "sub": "ceiling",
+        "color": "#e0483d"
+       }
+      ],
+      "wall1": "#2a2350",
+      "wall2": "#8f6cf2"
+     },
+     "events": [
+      {
+       "at": "calls",
+       "do": "n1"
+      },
+      {
+       "at": "names",
+       "do": "n2"
+      },
+      {
+       "at": "urgent",
+       "do": "n3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": -1,
+      "dur": 0.6,
+      "wiperColor": "#120e26"
+     },
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ],
+      "van": {
+       "word": "Roofer",
+       "x": 600,
+       "y": 1640,
+       "z": 1.14,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de",
+       "arrive": true
+      }
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 110,
+       "y": 1500,
+       "z": 1.12,
+       "scale": 0.9,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "answer",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "n3",
+       "x": 980,
+       "y": 1500,
+       "z": 1.12,
+       "scale": 0.9,
+       "pose": "stand",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "answer",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -170,
+       0.94
+      ],
+      "to": [
+       10,
+       -180,
+       0.97
+      ]
+     },
+     "events": [
+      {
+       "at": "someone",
+       "do": "van:arrive",
+       "lead": 6
+      }
+     ],
+     "card": {
+      "type": "lesson",
+      "key": [
+       "answer"
+      ],
+      "size": 60
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "tilt",
+      "dir": 1,
+      "dur": 0.5,
+      "wiperColor": "#120e26"
+     },
+     "set": {
+      "tod": 0.16,
+      "lamps": [
+       -330,
+       1330
+      ],
+      "moonX": 900,
+      "seed": 31,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -250,
+        "w": 460,
+        "lit": 1,
+        "door": "#3f8a96",
+        "facade": "#7a6a8a"
+       },
+       {
+        "kind": "house",
+        "x": 270,
+        "w": 500,
+        "lit": 1,
+        "door": "#c8553d",
+        "facade": "#8a7a6a"
+       },
+       {
+        "kind": "house",
+        "x": 830,
+        "w": 460,
+        "lit": 1,
+        "door": "#e2ad4b",
+        "facade": "#5a6a8a"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "n1",
+       "x": 130,
+       "y": 1440,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 0.3,
+       "poses": [
+        {
+         "at": "answers",
+         "pose": "call"
+        }
+       ]
+      },
+      {
+       "who": "n2",
+       "x": 520,
+       "y": 1470,
+       "z": 1.12,
+       "scale": 0.9,
+       "pose": "stand",
+       "phase": 1.1,
+       "flip": -1,
+       "poses": [
+        {
+         "at": "street",
+         "pose": "call"
+        }
+       ]
+      },
+      {
+       "who": "n3",
+       "x": 950,
+       "y": 1450,
+       "z": 1.1,
+       "scale": 0.86,
+       "pose": "stand",
+       "phase": 2.0,
+       "flip": -1,
+       "poses": [
+        {
+         "at": "calls",
+         "pose": "call"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       80,
+       1.0
+      ],
+      "to": [
+       0,
+       100,
+       1.08
+      ]
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff",
+        "ringing": true
+       },
+       {
+        "id": "f",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#6a5a5a",
+        "lit": 0
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1650,
+       "z": 1.16,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "cam": {
+      "from": [
+       40,
+       120,
+       1.15
+      ],
+      "to": [
+       50,
+       130,
+       1.2
+      ]
+     },
+     "label": {
+      "at": "Busier",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "r:lit"
+      },
+      {
+       "at": "Busier",
+       "do": "r:answer",
+       "after": 6
+      }
+     ]
+    },
+    {
+     "at": "answers#2",
+     "place": "street",
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff",
+        "answered": true
+       },
+       {
+        "id": "f",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#6a5a5a",
+        "lit": 0
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1650,
+       "z": 1.16,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "cam": {
+      "from": [
+       10,
+       330,
+       1.75
+      ],
+      "to": [
+       20,
+       340,
+       1.8
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "ai",
+      "name": "Roofer",
+      "accent": "#2f7df6",
+      "icon": "up"
+     },
+     "label": {
+      "text": "answers every call"
+     },
+     "events": [
+      {
+       "at": "answers#2",
+       "do": "answer"
+      }
+     ]
+    },
+    {
+     "at": "books",
+     "place": "street",
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff",
+        "answered": true
+       },
+       {
+        "id": "f",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#6a5a5a",
+        "lit": 0
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1650,
+       "z": 1.16,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "cam": {
+      "from": [
+       20,
+       340,
+       1.8
+      ],
+      "to": [
+       30,
+       345,
+       1.83
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "booking",
+      "title": "Roofer",
+      "sub": "inspection",
+      "icon": "up",
+      "accent": "#7b5cf0",
+      "pick": "inspection",
+      "pickIndex": 5,
+      "slots": 8,
+      "taken": [
+       1,
+       2,
+       4,
+       6
+      ],
+      "finger": false
+     },
+     "label": {
+      "text": "books the work"
+     },
+     "events": [
+      {
+       "at": "books",
+       "do": "pick"
+      },
+      {
+       "at": "work",
+       "do": "booked"
+      }
+     ],
+     "lead": 9
+    },
+    {
+     "at": "puts",
+     "place": "street",
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff",
+        "answered": true
+       },
+       {
+        "id": "f",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#6a5a5a",
+        "lit": 0
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1650,
+       "z": 1.16,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "cam": {
+      "from": [
+       30,
+       345,
+       1.83
+      ],
+      "to": [
+       40,
+       350,
+       1.86
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "urgent",
+      "word": "ceiling"
+     },
+     "label": {
+      "text": "puts the urgent ones through",
+      "size": 46
+     },
+     "events": [
+      {
+       "at": "you",
+       "do": "accept"
+      }
+     ]
+    },
+    {
+     "at": "sends",
+     "place": "street",
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff",
+        "answered": true
+       },
+       {
+        "id": "f",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#6a5a5a",
+        "lit": 0
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1650,
+       "z": 1.16,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "cam": {
+      "from": [
+       40,
+       350,
+       1.86
+      ],
+      "to": [
+       45,
+       352,
+       1.88
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "lock",
+      "big": "summary",
+      "notes": [
+       {
+        "icon": "phone",
+        "title": "six calls",
+        "color": "#7b5cf0"
+       },
+       {
+        "icon": "check",
+        "title": "six names",
+        "color": "#23a26b"
+       },
+       {
+        "icon": "bolt",
+        "title": "urgent",
+        "sub": "ceiling",
+        "color": "#e0483d"
+       }
+      ],
+      "wall1": "#2a2350",
+      "wall2": "#8f6cf2"
+     },
+     "label": {
+      "text": "sends you the summary"
+     },
+     "events": [],
+     "lead": 5
+    },
+    {
+     "at": "day",
+     "place": "street",
+     "set": {
+      "tod": 0.12,
+      "lamps": [
+       -120,
+       1200
+      ],
+      "moonX": 880,
+      "seed": 12,
+      "shops": [
+       {
+        "id": "b",
+        "x": -330,
+        "w": 560,
+        "trade": "books",
+        "awning": "#3f8a96",
+        "facade": "#5a6a8a",
+        "lit": 0
+       },
+       {
+        "id": "r",
+        "x": 260,
+        "w": 560,
+        "sign": "Roofer",
+        "trade": "roofer",
+        "awning": "#7b5cf0",
+        "awning2": "#e9e2f4",
+        "facade": "#6a5a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b39dff",
+        "answered": true
+       },
+       {
+        "id": "f",
+        "x": 860,
+        "w": 520,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#6a5a5a",
+        "lit": 0
+       }
+      ],
+      "van": {
+       "x": 760,
+       "y": 1650,
+       "z": 1.16,
+       "stripe": "#7b5cf0",
+       "body": "#efe9de"
+      }
+     },
+     "cam": {
+      "from": [
+       45,
+       352,
+       1.88
+      ],
+      "to": [
+       45,
+       320,
+       1.8
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "lock",
+      "big": "summary",
+      "notes": [
+       {
+        "icon": "phone",
+        "title": "six calls",
+        "color": "#7b5cf0"
+       },
+       {
+        "icon": "check",
+        "title": "six names",
+        "color": "#23a26b"
+       },
+       {
+        "icon": "bolt",
+        "title": "urgent",
+        "sub": "ceiling",
+        "color": "#e0483d"
+       }
+      ],
+      "wall1": "#2a2350",
+      "wall2": "#8f6cf2"
+     },
+     "label": {
+      "text": "day and night"
+     },
+     "events": [],
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.4
+      },
+      {
+       "at": "night",
+       "tod": 0.12,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": 0.14,
+      "horizon": 1440,
+      "moonX": 820,
+      "moonY": 360,
+      "seed": 23,
+      "tint": "#6a50d0"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       20,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

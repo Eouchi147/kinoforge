@@ -1,0 +1,1794 @@
+{
+ "episode": "ah-landscaper-language",
+ "accent": "#4f9d2f",
+ "handheld": 3,
+ "cast": {
+  "chen": {
+   "seed": 91,
+   "hair": "bun",
+   "skin": 0,
+   "hairCol": 6,
+   "top": "#c0504d",
+   "bottom": "#3d2e29",
+   "shoe": "#1c1a22"
+  },
+  "owner": {
+   "seed": 92,
+   "hair": "short",
+   "skin": 4,
+   "hairCol": 1,
+   "top": "#4f9d2f",
+   "bottom": "#6a4a3a",
+   "shoe": "#1c1a22"
+  },
+  "p1": {
+   "seed": 93,
+   "hair": "scarf",
+   "scarf": "#3d64b5",
+   "skin": 3,
+   "top": "#e2ad4b"
+  },
+  "p2": {
+   "seed": 94,
+   "hair": "long",
+   "skin": 1,
+   "hairCol": 0,
+   "top": "#7262d4"
+  },
+  "p3": {
+   "seed": 95,
+   "hair": "curly",
+   "skin": 5,
+   "top": "#d9624a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Saturday",
+   "icon": "sun",
+   "dark": false
+  },
+  {
+   "at": "b1:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "business"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -280
+      ],
+      "sunX": 820,
+      "seed": 52,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 200,
+        "w": 640,
+        "lit": 0.2,
+        "door": "#c0504d",
+        "facade": "#e8dcc4"
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "April",
+       "tod": 0.86,
+       "dur": 2.0
+      }
+     ],
+     "people": [
+      {
+       "who": "chen",
+       "x": 430,
+       "y": 1620,
+       "z": 1.2,
+       "scale": 1.1,
+       "pose": "back",
+       "poses": [
+        {
+         "at": "life",
+         "pose": "phone",
+         "lead": 10
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -420,
+       0.98
+      ],
+      "to": [
+       0,
+       -380,
+       1.0
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "Saturday",
+        "to": [
+         0,
+         -250,
+         1.02
+        ],
+        "dur": 1.4
+       },
+       {
+        "at": "Chen",
+        "to": [
+         0,
+         -80,
+         1.0
+        ],
+        "dur": 1.2
+       },
+       {
+        "at": "hedge",
+        "to": [
+         -230,
+         120,
+         1.35
+        ],
+        "dur": 0.8
+       },
+       {
+        "at": "lawn",
+        "to": [
+         180,
+         240,
+         1.3
+        ],
+        "dur": 0.8
+       },
+       {
+        "at": "life",
+        "to": [
+         0,
+         140,
+         1.15
+        ],
+        "dur": 0.9
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#2f5a22"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#b8705a",
+      "cushion": "#4f9d2f",
+      "toolbox": false,
+      "rug": "#7a9a5a"
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 600,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "phone",
+         "pose": "phone"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       60,
+       1.15
+      ],
+      "to": [
+       70,
+       40,
+       1.22
+      ],
+      "moves": [
+       {
+        "at": "phone",
+        "to": [
+         60,
+         -80,
+         1.5
+        ],
+        "dur": 0.9
+       }
+      ]
+     },
+     "stamp": {
+      "at": "Mandarin",
+      "text": "Mandarin",
+      "x": 540,
+      "y": 620,
+      "color": "#4f9d2f"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#b8705a",
+      "cushion": "#4f9d2f",
+      "toolbox": false,
+      "rug": "#7a9a5a"
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 600,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       -60,
+       1.45
+      ],
+      "to": [
+       70,
+       -70,
+       1.5
+      ]
+     },
+     "insert": {
+      "screen": "search",
+      "hand": "chen",
+      "query": "landscaper",
+      "pretyped": true,
+      "results0": true,
+      "tap": 0,
+      "results": [
+       {
+        "title": "Landscaper",
+        "color": "#8a6a3a",
+        "icon": "scissors"
+       },
+       {
+        "title": "Landscaper",
+        "color": "#4f9d2f",
+        "icon": "scissors"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "first",
+       "do": "tap"
+      }
+     ]
+    },
+    {
+     "at": "landscaper",
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#2f5a22"
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "ringing": true
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b6f08a"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -260,
+       140,
+       1.5
+      ],
+      "to": [
+       -250,
+       220,
+       1.75
+      ]
+     }
+    },
+    {
+     "at": "voicemail",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "ringing": true
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b6f08a"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -250,
+       220,
+       1.75
+      ],
+      "to": [
+       -250,
+       230,
+       1.8
+      ]
+     },
+     "insert": {
+      "screen": "call",
+      "hand": "chen",
+      "name": "Landscaper",
+      "icon": "scissors",
+      "color": "#8a6a3a",
+      "enter": "cut"
+     },
+     "events": [
+      {
+       "at": "voicemail",
+       "do": "voicemail"
+      }
+     ]
+    },
+    {
+     "at": "only",
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dir": -1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#2f5a22"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#b8705a",
+      "cushion": "#4f9d2f",
+      "toolbox": false,
+      "rug": "#7a9a5a"
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 600,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       80,
+       -150,
+       1.6
+      ],
+      "to": [
+       90,
+       -170,
+       1.75
+      ]
+     }
+    },
+    {
+     "at": "She#3",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#b8705a",
+      "cushion": "#4f9d2f",
+      "toolbox": false,
+      "rug": "#7a9a5a"
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 600,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       -70,
+       1.5
+      ],
+      "to": [
+       60,
+       -70,
+       1.52
+      ]
+     },
+     "insert": {
+      "screen": "call",
+      "hand": "chen",
+      "name": "Landscaper",
+      "icon": "scissors",
+      "state": "voicemail",
+      "hangTap": true,
+      "fresh": true
+     },
+     "events": [
+      {
+       "at": "hangs",
+       "do": "hangup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#b8705a",
+      "cushion": "#4f9d2f",
+      "toolbox": false,
+      "rug": "#7a9a5a"
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 600,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       -60,
+       1.45
+      ],
+      "to": [
+       70,
+       -70,
+       1.5
+      ]
+     },
+     "insert": {
+      "screen": "search",
+      "hand": "chen",
+      "query": "landscaper",
+      "pretyped": true,
+      "results0": true,
+      "tap": 1,
+      "results": [
+       {
+        "title": "Landscaper",
+        "color": "#8a6a3a",
+        "icon": "scissors"
+       },
+       {
+        "title": "Landscaper",
+        "color": "#4f9d2f",
+        "icon": "scissors"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "calls",
+       "do": "tap"
+      }
+     ]
+    },
+    {
+     "at": "second",
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#2f5a22"
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "ringing": true,
+        "answerGlow": "#b6f08a"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       380,
+       140,
+       1.5
+      ],
+      "to": [
+       390,
+       230,
+       1.8
+      ]
+     },
+     "events": [
+      {
+       "at": "AI",
+       "do": "l2:answer"
+      }
+     ]
+    },
+    {
+     "at": "answers",
+     "place": "room",
+     "in": {
+      "type": "pan",
+      "dir": -1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#2f5a22"
+     },
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#b8705a",
+      "cushion": "#4f9d2f",
+      "toolbox": false,
+      "rug": "#7a9a5a"
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 600,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       -70,
+       1.5
+      ],
+      "to": [
+       70,
+       -80,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Landscaper",
+      "accent": "#2f7df6",
+      "icon": "scissors",
+      "hand": "chen",
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "me",
+        "w": 300,
+        "flag": "Mandarin",
+        "flagEv": "l1",
+        "flagCol": "#4f9d2f"
+       },
+       {
+        "ev": "l2",
+        "who": "ai",
+        "w": 300,
+        "flag": "Mandarin",
+        "flagEv": "l2",
+        "flagCol": "#2f7df6"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "answers",
+       "do": "answer"
+      },
+      {
+       "at": "starts",
+       "do": "l1"
+      },
+      {
+       "at": "answers#2",
+       "do": "l2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#b8705a",
+      "cushion": "#4f9d2f",
+      "toolbox": false,
+      "rug": "#7a9a5a"
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 600,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       70,
+       -80,
+       1.56
+      ],
+      "to": [
+       80,
+       -85,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "name": "Landscaper",
+      "accent": "#2f7df6",
+      "icon": "scissors",
+      "hand": "chen",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "me",
+        "w": 300,
+        "flag": "Mandarin",
+        "flagEv": "l1",
+        "flagCol": "#4f9d2f"
+       },
+       {
+        "ev": "l2",
+        "who": "ai",
+        "w": 300,
+        "flag": "Mandarin",
+        "flagEv": "l2",
+        "flagCol": "#2f7df6"
+       },
+       {
+        "ev": "l3",
+        "who": "ai",
+        "w": 240
+       },
+       {
+        "ev": "l4",
+        "who": "me",
+        "w": 280
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "asks",
+       "do": "l3"
+      },
+      {
+       "at": "needs",
+       "do": "l4"
+      }
+     ]
+    },
+    {
+     "at": "books",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "morning",
+      "sofa": "#b8705a",
+      "cushion": "#4f9d2f",
+      "toolbox": false,
+      "rug": "#7a9a5a"
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 600,
+       "y": 1360,
+       "z": 1.05,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       80,
+       -85,
+       1.6
+      ],
+      "to": [
+       90,
+       -90,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Landscaper",
+      "sub": "visit",
+      "icon": "scissors",
+      "accent": "#4f9d2f",
+      "day": "Tuesday",
+      "pick": "morning",
+      "pickIndex": 1,
+      "taken": [
+       2,
+       5,
+       6
+      ],
+      "hand": "chen"
+     },
+     "events": [
+      {
+       "at": "Tuesday",
+       "do": "pick"
+      },
+      {
+       "at": "Tuesday",
+       "do": "tap",
+       "after": 12
+      },
+      {
+       "at": "morning",
+       "do": "booked",
+       "after": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#2f5a22"
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       1260
+      ],
+      "sunX": 260,
+      "seed": 63,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 420,
+        "w": 600,
+        "lit": 0.1,
+        "door": "#3f6a8a",
+        "facade": "#cdb8a0"
+       }
+      ],
+      "van": {
+       "word": "Landscaper",
+       "x": 470,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f3ead6",
+       "stripe": "#4f9d2f"
+      }
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 720,
+       "y": 1330,
+       "z": 1.02,
+       "pose": "working",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       40,
+       1.3
+      ],
+      "to": [
+       80,
+       50,
+       1.34
+      ],
+      "moves": [
+       {
+        "at": "across",
+        "to": [
+         0,
+         -40,
+         0.98
+        ],
+        "dur": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "at": "His",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       1260
+      ],
+      "sunX": 260,
+      "seed": 63,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 420,
+        "w": 600,
+        "lit": 0.1,
+        "door": "#3f6a8a",
+        "facade": "#cdb8a0"
+       }
+      ],
+      "van": {
+       "x": 470,
+       "y": 1640,
+       "z": 1.14,
+       "body": "#f3ead6",
+       "stripe": "#4f9d2f"
+      }
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 720,
+       "y": 1330,
+       "z": 1.02,
+       "pose": "phone",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       200,
+       -40,
+       1.45
+      ],
+      "to": [
+       210,
+       -50,
+       1.5
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "owner",
+      "big": "summary",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "scissors",
+        "title": "hedge",
+        "color": "#4f9d2f"
+       },
+       {
+        "ev": "n2",
+        "icon": "sun",
+        "title": "lawn",
+        "color": "#7fae3a"
+       },
+       {
+        "ev": "n3",
+        "icon": "cal",
+        "title": "Tuesday at nine",
+        "color": "#2f7df6"
+       }
+      ],
+      "wall1": "#2f6a2a",
+      "wall2": "#a8d878"
+     },
+     "events": [
+      {
+       "at": "hedge",
+       "do": "n1"
+      },
+      {
+       "at": "lawn",
+       "do": "n2"
+      },
+      {
+       "at": "Tuesday",
+       "do": "n3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#2f5a22"
+     },
+     "set": {
+      "tod": 0.86,
+      "lamps": [
+       -280
+      ],
+      "sunX": 820,
+      "seed": 52,
+      "shops": [
+       {
+        "kind": "house",
+        "x": 200,
+        "w": 640,
+        "lit": 0.2,
+        "door": "#c0504d",
+        "facade": "#e8dcc4"
+       }
+      ],
+      "van": {
+       "word": "Landscaper",
+       "x": 720,
+       "y": 1650,
+       "z": 1.14,
+       "body": "#f3ead6",
+       "stripe": "#4f9d2f",
+       "arrive": true
+      }
+     },
+     "people": [
+      {
+       "who": "chen",
+       "x": 260,
+       "y": 1470,
+       "z": 1.1,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "talk",
+         "pose": "point"
+        }
+       ]
+      },
+      {
+       "who": "owner",
+       "x": 500,
+       "y": 1480,
+       "z": 1.1,
+       "pose": "walk",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "business",
+         "pose": "stand"
+        }
+       ],
+       "move": {
+        "at": "hire",
+        "to": [
+         470,
+         1480
+        ],
+        "dur": 0.6
+       }
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -200,
+       0.94
+      ],
+      "to": [
+       10,
+       -210,
+       0.97
+      ]
+     },
+     "events": [
+      {
+       "at": "lesson",
+       "do": "van:arrive",
+       "lead": 4
+      }
+     ],
+     "card": {
+      "type": "lesson",
+      "key": [
+       "talk"
+      ],
+      "size": 62
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.8,
+      "wiper": "leaf",
+      "wiperColor": "#2f5a22"
+     },
+     "set": {
+      "tod": 0.9,
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answerGlow": "#b6f08a"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "p1",
+       "x": 120,
+       "y": 1600,
+       "z": 1.2,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "callers",
+         "pose": "call"
+        }
+       ]
+      },
+      {
+       "who": "p2",
+       "x": 540,
+       "y": 1640,
+       "z": 1.22,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 1.0,
+       "poses": [
+        {
+         "at": "speak",
+         "pose": "call"
+        }
+       ]
+      },
+      {
+       "who": "p3",
+       "x": 960,
+       "y": 1610,
+       "z": 1.2,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 2.0,
+       "poses": [
+        {
+         "at": "language",
+         "pose": "call"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       120,
+       1.08
+      ],
+      "to": [
+       120,
+       120,
+       1.08
+      ],
+      "ease": "inOut"
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": 0.9,
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "ringing": true,
+        "answerGlow": "#b6f08a"
+       }
+      ],
+      "van": {
+       "x": 860,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f3ead6",
+       "stripe": "#4f9d2f"
+      }
+     },
+     "cam": {
+      "from": [
+       380,
+       160,
+       1.3
+      ],
+      "to": [
+       390,
+       170,
+       1.34
+      ]
+     },
+     "label": {
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "l2:lit"
+      },
+      {
+       "at": "system",
+       "do": "l2:answer"
+      }
+     ]
+    },
+    {
+     "at": "answers",
+     "place": "street",
+     "set": {
+      "tod": 0.9,
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true,
+        "answerGlow": "#b6f08a"
+       }
+      ],
+      "van": {
+       "x": 860,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f3ead6",
+       "stripe": "#4f9d2f"
+      }
+     },
+     "cam": {
+      "from": [
+       380,
+       380,
+       1.62
+      ],
+      "to": [
+       386,
+       384,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.4,
+      "screen": "ai",
+      "name": "Landscaper",
+      "accent": "#2f7df6",
+      "icon": "scissors"
+     },
+     "label": {
+      "text": "answers every call"
+     },
+     "events": [
+      {
+       "at": "answers",
+       "do": "answer"
+      }
+     ]
+    },
+    {
+     "at": "in#2",
+     "place": "street",
+     "set": {
+      "tod": 0.9,
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true,
+        "answerGlow": "#b6f08a"
+       }
+      ],
+      "van": {
+       "x": 860,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f3ead6",
+       "stripe": "#4f9d2f"
+      }
+     },
+     "cam": {
+      "from": [
+       386,
+       384,
+       1.6400000000000001
+      ],
+      "to": [
+       392,
+       388,
+       1.66
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.4,
+      "screen": "ai",
+      "name": "Landscaper",
+      "accent": "#2f7df6",
+      "icon": "scissors",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "me",
+        "w": 300,
+        "flag": "Mandarin",
+        "flagEv": "l1",
+        "flagCol": "#4f9d2f"
+       },
+       {
+        "ev": "l2",
+        "who": "ai",
+        "w": 300,
+        "flag": "Mandarin",
+        "flagEv": "l2",
+        "flagCol": "#2f7df6"
+       }
+      ]
+     },
+     "label": {
+      "text": "in your caller's own language",
+      "size": 46
+     },
+     "events": [
+      {
+       "at": "in#2",
+       "do": "l1",
+       "after": 3
+      },
+      {
+       "at": "caller's",
+       "do": "l2"
+      }
+     ]
+    },
+    {
+     "at": "books",
+     "place": "street",
+     "set": {
+      "tod": 0.9,
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true,
+        "answerGlow": "#b6f08a"
+       }
+      ],
+      "van": {
+       "x": 860,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f3ead6",
+       "stripe": "#4f9d2f"
+      }
+     },
+     "cam": {
+      "from": [
+       392,
+       388,
+       1.6600000000000001
+      ],
+      "to": [
+       398,
+       392,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.4,
+      "screen": "booking",
+      "title": "Landscaper",
+      "sub": "visit",
+      "icon": "scissors",
+      "accent": "#4f9d2f",
+      "day": "Tuesday",
+      "pick": "morning",
+      "pickIndex": 1,
+      "taken": [
+       2,
+       5,
+       6
+      ],
+      "finger": false
+     },
+     "label": {
+      "text": "books the work"
+     },
+     "events": [
+      {
+       "at": "books",
+       "do": "pick"
+      },
+      {
+       "at": "work",
+       "do": "booked"
+      }
+     ],
+     "lead": 8
+    },
+    {
+     "at": "sends",
+     "place": "street",
+     "set": {
+      "tod": 0.9,
+      "lamps": [
+       -140,
+       1240
+      ],
+      "sunX": 300,
+      "seed": 19,
+      "shops": [
+       {
+        "id": "l1",
+        "x": -40,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#8a6a3a",
+        "facade": "#9a8a6a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ]
+       },
+       {
+        "id": "l2",
+        "x": 560,
+        "w": 540,
+        "sign": "Landscaper",
+        "trade": "landscaper",
+        "awning": "#4f9d2f",
+        "awning2": "#f3ead6",
+        "facade": "#6a8a7a",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true,
+        "answerGlow": "#b6f08a"
+       }
+      ],
+      "van": {
+       "x": 860,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#f3ead6",
+       "stripe": "#4f9d2f"
+      }
+     },
+     "cam": {
+      "from": [
+       398,
+       392,
+       1.6800000000000002
+      ],
+      "to": [
+       404,
+       396,
+       1.7
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.4,
+      "screen": "lock",
+      "big": "summary",
+      "notes": [
+       {
+        "icon": "scissors",
+        "title": "hedge",
+        "color": "#4f9d2f"
+       },
+       {
+        "icon": "sun",
+        "title": "lawn",
+        "color": "#7fae3a"
+       },
+       {
+        "icon": "cal",
+        "title": "Tuesday at nine",
+        "color": "#2f7df6"
+       }
+      ],
+      "wall1": "#2f6a2a",
+      "wall2": "#a8d878"
+     },
+     "label": {
+      "text": "sends you the summary"
+     },
+     "events": [],
+     "lead": 4
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": 0.8,
+      "horizon": 1460,
+      "sunX": 300,
+      "sunY": 420,
+      "moonX": -2000,
+      "seed": 41,
+      "tint": "#4f9d2f"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       20,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

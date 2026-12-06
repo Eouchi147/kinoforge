@@ -1,0 +1,2233 @@
+{
+ "episode": "ah-garage-found",
+ "accent": "#14a38b",
+ "handheld": 4,
+ "cast": {
+  "dana": {
+   "seed": 101,
+   "hair": "bob",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#e07f3e",
+   "bottom": "#2a3150"
+  },
+  "mech": {
+   "seed": 102,
+   "hair": "buzz",
+   "skin": 2,
+   "hairCol": 1,
+   "top": "#14a38b",
+   "bottom": "#1f6a5c",
+   "shoe": "#1c1a22"
+  },
+  "cust": {
+   "seed": 103,
+   "hair": "waves",
+   "skin": 1,
+   "hairCol": 4,
+   "top": "#7262d4",
+   "bottom": "#2a3150"
+  },
+  "p1": {
+   "seed": 104,
+   "hair": "curly",
+   "skin": 6,
+   "top": "#e2ad4b"
+  },
+  "p2": {
+   "seed": 105,
+   "hair": "ponytail",
+   "skin": 3,
+   "hairCol": 2,
+   "top": "#cf5f8d"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "7:20",
+   "icon": "sun",
+   "dark": false
+  },
+  {
+   "at": "b1:beat",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "they"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.5,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "sunX": 820,
+      "sunY": 520,
+      "seed": 33,
+      "van": {
+       "x": 600,
+       "y": 1610,
+       "z": 1.14,
+       "body": "#d9483b",
+       "stripe": "#2b2433",
+       "arrive": true
+      },
+      "shops": [
+       {
+        "x": -260,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#8a6a5a",
+        "lit": 1,
+        "doorSign": "Open"
+       },
+       {
+        "x": 320,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3d64b5",
+        "facade": "#6a6a8a",
+        "lit": 0
+       },
+       {
+        "x": 880,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#7a6a6a",
+        "lit": 0
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "morning",
+       "tod": 0.58,
+       "dur": 1.5
+      }
+     ],
+     "people": [
+      {
+       "who": "p1",
+       "x": 120,
+       "y": 1470,
+       "z": 1.1,
+       "pose": "phone",
+       "move": {
+        "at": "beat",
+        "to": [
+         700,
+         1470
+        ],
+        "dur": 3.5
+       }
+      },
+      {
+       "who": "p2",
+       "x": 260,
+       "y": 1640,
+       "z": 1.22,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 1.0,
+       "react": "brakes",
+       "poses": [
+        {
+         "at": "brakes",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -60,
+       1.0
+      ],
+      "to": [
+       20,
+       -40,
+       1.04
+      ],
+      "moves": [
+       {
+        "at": "brakes",
+        "to": [
+         230,
+         400,
+         1.85
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "morning",
+       "do": "van:arrive",
+       "lead": 2
+      },
+      {
+       "at": "brakes",
+       "do": "kick"
+      },
+      {
+       "at": "squealing",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.6,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "sunX": 820,
+      "sunY": 520,
+      "seed": 33,
+      "van": {
+       "x": 600,
+       "y": 1610,
+       "z": 1.14,
+       "body": "#d9483b",
+       "stripe": "#2b2433"
+      },
+      "shops": [
+       {
+        "x": -260,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#8a6a5a",
+        "lit": 1,
+        "doorSign": "Open"
+       },
+       {
+        "x": 320,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3d64b5",
+        "facade": "#6a6a8a",
+        "lit": 0
+       },
+       {
+        "x": 880,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#7a6a6a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       60,
+       360,
+       1.5
+      ],
+      "to": [
+       70,
+       370,
+       1.55
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.88,
+      "tilt": 0.0,
+      "scrim": 0.35,
+      "screen": "search",
+      "query": "garage",
+      "results": [
+       {
+        "title": "Garage",
+        "color": "#14a38b",
+        "icon": "wrench",
+        "label": "photos, hours"
+       },
+       {
+        "title": "Garage",
+        "color": "#8a8f9c",
+        "icon": "pin"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "searches",
+       "do": "type"
+      },
+      {
+       "at": "near",
+       "do": "results"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       -120,
+       0.98
+      ],
+      "to": [
+       0,
+       -120,
+       1.0
+      ],
+      "moves": [
+       {
+        "at": "two",
+        "to": [
+         -260,
+         160,
+         1.4
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       },
+       {
+        "at": "street",
+        "to": [
+         0,
+         -120,
+         1.0
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       }
+      ]
+     }
+    },
+    {
+     "at": "One",
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -260,
+       220,
+       1.5
+      ],
+      "to": [
+       -250,
+       230,
+       1.55
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.88,
+      "tilt": 0.0,
+      "scrim": 0.35,
+      "screen": "profile",
+      "title": "Garage",
+      "heroBg": "#9fd8cc",
+      "accent": "#14a38b"
+     },
+     "stamp": {
+      "at": "photos",
+      "text": "photos",
+      "x": 760,
+      "y": 560,
+      "color": "#14a38b"
+     }
+    },
+    {
+     "at": "hours",
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -250,
+       230,
+       1.55
+      ],
+      "to": [
+       -245,
+       235,
+       1.57
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.88,
+      "tilt": 0.0,
+      "scrim": 0.35,
+      "screen": "profile",
+      "title": "Garage",
+      "heroBg": "#9fd8cc",
+      "accent": "#14a38b"
+     },
+     "stamp": {
+      "at": "hours",
+      "text": "hours",
+      "x": 320,
+      "y": 720,
+      "color": "#14a38b"
+     }
+    },
+    {
+     "at": "people",
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "p1",
+       "x": 120,
+       "y": 1450,
+       "z": 1.1,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "talking",
+         "pose": "point"
+        }
+       ]
+      },
+      {
+       "who": "p2",
+       "x": 400,
+       "y": 1460,
+       "z": 1.1,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 1.2,
+       "poses": [
+        {
+         "at": "it",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -240,
+       140,
+       1.3
+      ],
+      "to": [
+       -230,
+       150,
+       1.34
+      ]
+     }
+    },
+    {
+     "at": "The#2",
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       300,
+       -120,
+       1.15
+      ],
+      "to": [
+       300,
+       -120,
+       1.15
+      ],
+      "moves": [
+       {
+        "at": "name",
+        "to": [
+         300,
+         -150,
+         1.8
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       },
+       {
+        "at": "pin",
+        "to": [
+         300,
+         -20,
+         1.5
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "pin",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 560,
+       "y": 1660,
+       "z": 1.16,
+       "body": "#d9483b",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       0,
+       -100,
+       1.05
+      ],
+      "to": [
+       0,
+       -100,
+       1.05
+      ],
+      "moves": [
+       {
+        "at": "which",
+        "to": [
+         -280,
+         140,
+         1.35
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       },
+       {
+        "at": "better",
+        "to": [
+         300,
+         140,
+         1.35
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       }
+      ]
+     }
+    },
+    {
+     "at": "She#2",
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "sunX": 820,
+      "sunY": 520,
+      "seed": 33,
+      "van": {
+       "x": 600,
+       "y": 1610,
+       "z": 1.14,
+       "body": "#d9483b",
+       "stripe": "#2b2433"
+      },
+      "shops": [
+       {
+        "x": -260,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#8a6a5a",
+        "lit": 1,
+        "doorSign": "Open"
+       },
+       {
+        "x": 320,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3d64b5",
+        "facade": "#6a6a8a",
+        "lit": 0
+       },
+       {
+        "x": 880,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#7a6a6a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       60,
+       360,
+       1.5
+      ],
+      "to": [
+       70,
+       370,
+       1.55
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.88,
+      "tilt": 0.0,
+      "scrim": 0.35,
+      "screen": "search",
+      "query": "garage",
+      "results": [
+       {
+        "title": "Garage",
+        "color": "#14a38b",
+        "icon": "wrench",
+        "label": "photos, hours"
+       },
+       {
+        "title": "Garage",
+        "color": "#8a8f9c",
+        "icon": "pin"
+       }
+      ],
+      "pretyped": true,
+      "results0": true,
+      "tap": 0
+     },
+     "events": [
+      {
+       "at": "picks",
+       "do": "tap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "people": [
+      {
+       "who": "mech",
+       "x": 470,
+       "y": 1300,
+       "z": 1.02,
+       "pose": "working",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "clever",
+         "pose": "stand"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -200,
+       160,
+       1.25
+      ],
+      "to": [
+       -190,
+       170,
+       1.28
+      ],
+      "moves": [
+       {
+        "at": "nothing",
+        "to": [
+         -120,
+         120,
+         1.5
+        ],
+        "dur": 0.3,
+        "ease": "out"
+       }
+      ]
+     }
+    },
+    {
+     "at": "After",
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "people": [
+      {
+       "who": "mech",
+       "x": 470,
+       "y": 1300,
+       "z": 1.02,
+       "pose": "phone",
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       40,
+       1.45
+      ],
+      "to": [
+       -50,
+       30,
+       1.5
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Garage",
+      "icon": "wrench",
+      "accent": "#14a38b",
+      "hand": "mech",
+      "draft": {
+       "ev": "draft",
+       "send": "m1",
+       "text": "review request"
+      },
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "me",
+        "text": "review request"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "review",
+       "do": "draft"
+      },
+      {
+       "at": "goes",
+       "do": "m1"
+      }
+     ]
+    },
+    {
+     "at": "Happy",
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 1000,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "people": [
+      {
+       "who": "cust",
+       "x": 560,
+       "y": 1480,
+       "z": 1.1,
+       "pose": "phone",
+       "poses": [
+        {
+         "at": "customers",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "p1",
+       "x": 120,
+       "y": 1450,
+       "z": 1.1,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "rest",
+         "pose": "point"
+        }
+       ]
+      },
+      {
+       "who": "p2",
+       "x": 400,
+       "y": 1460,
+       "z": 1.1,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 1.2,
+       "poses": [
+        {
+         "at": "rest",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       160,
+       1.2
+      ],
+      "to": [
+       -110,
+       170,
+       1.24
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -240,
+       220,
+       1.5
+      ],
+      "to": [
+       -230,
+       230,
+       1.55
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "profile",
+      "title": "Garage",
+      "heroBg": "#9fd8cc",
+      "accent": "#14a38b"
+     },
+     "stamp": {
+      "at": "complete",
+      "text": "complete",
+      "x": 700,
+      "y": 1180,
+      "color": "#14a38b"
+     }
+    },
+    {
+     "at": "Its#2",
+     "place": "street",
+     "set": {
+      "tod": 0.62,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -230,
+       230,
+       1.55
+      ],
+      "to": [
+       -225,
+       235,
+       1.57
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "website",
+      "title": "Garage",
+      "cta": "Book",
+      "accent": "#14a38b",
+      "heroBg": "#bfe6dc",
+      "slide": "force"
+     },
+     "stamp": {
+      "at": "fast",
+      "text": "fast",
+      "x": 720,
+      "y": 1180,
+      "color": "#14a38b"
+     }
+    },
+    {
+     "at": "So",
+     "place": "street",
+     "set": {
+      "tod": 0.7,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "sunX": 820,
+      "sunY": 520,
+      "seed": 33,
+      "van": {
+       "x": 600,
+       "y": 1610,
+       "z": 1.14,
+       "body": "#d9483b",
+       "stripe": "#2b2433"
+      },
+      "shops": [
+       {
+        "x": -260,
+        "w": 540,
+        "trade": "cafe",
+        "awning": "#c8553d",
+        "facade": "#8a6a5a",
+        "lit": 1,
+        "doorSign": "Open"
+       },
+       {
+        "x": 320,
+        "w": 520,
+        "trade": "books",
+        "awning": "#3d64b5",
+        "facade": "#6a6a8a",
+        "lit": 0
+       },
+       {
+        "x": 880,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#cf5f8d",
+        "facade": "#7a6a6a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       60,
+       360,
+       1.5
+      ],
+      "to": [
+       70,
+       370,
+       1.55
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 540,
+      "y": 880,
+      "scale": 0.88,
+      "tilt": 0.0,
+      "scrim": 0.35,
+      "screen": "search",
+      "query": "garage",
+      "results": [
+       {
+        "title": "Garage",
+        "color": "#14a38b",
+        "icon": "wrench",
+        "label": "photos, hours"
+       },
+       {
+        "title": "Garage",
+        "color": "#8a8f9c",
+        "icon": "pin"
+       }
+      ],
+      "fresh": true
+     },
+     "events": [
+      {
+       "at": "when",
+       "do": "type"
+      },
+      {
+       "at": "something",
+       "do": "results"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.7,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 300,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#d9483b",
+       "stripe": "#2b2433",
+       "arrive": true
+      }
+     },
+     "people": [
+      {
+       "who": "mech",
+       "x": 470,
+       "y": 1300,
+       "z": 1.02,
+       "pose": "stand",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "see",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -220,
+       0.94
+      ],
+      "to": [
+       10,
+       -230,
+       0.97
+      ]
+     },
+     "events": [
+      {
+       "at": "choose",
+       "do": "van:arrive"
+      }
+     ],
+     "card": {
+      "type": "lesson",
+      "key": [
+       "see"
+      ],
+      "size": 62
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.75,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       300,
+       120,
+       1.3
+      ],
+      "to": [
+       310,
+       160,
+       1.5
+      ],
+      "ease": "sine"
+     },
+     "people": [
+      {
+       "who": "p1",
+       "x": 1100,
+       "y": 1480,
+       "z": 1.14,
+       "pose": "phone",
+       "flip": -1,
+       "move": {
+        "at": "stranger",
+        "to": [
+         500,
+         1480
+        ],
+        "dur": 2.0
+       }
+      }
+     ]
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": 0.75,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 0.0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       0,
+       -130,
+       1.0
+      ],
+      "to": [
+       10,
+       -120,
+       1.04
+      ]
+     },
+     "people": [
+      {
+       "who": "p1",
+       "x": 720,
+       "y": 1450,
+       "z": 1.1,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "Busier",
+         "pose": "point"
+        }
+       ]
+      },
+      {
+       "who": "p2",
+       "x": 1000,
+       "y": 1460,
+       "z": 1.1,
+       "pose": "stand",
+       "flip": -1,
+       "phase": 1.2,
+       "poses": [
+        {
+         "at": "system",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "label": {
+      "at": "Busier",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "g2:lit"
+      }
+     ]
+    },
+    {
+     "at": "a#3",
+     "place": "street",
+     "set": {
+      "tod": 0.8,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -240,
+       380,
+       1.62
+      ],
+      "to": [
+       -234,
+       384,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "website",
+      "title": "Garage",
+      "cta": "Book",
+      "accent": "#14a38b",
+      "heroBg": "#bfe6dc"
+     },
+     "label": {
+      "text": "a fast website"
+     },
+     "events": [],
+     "lead": 10
+    },
+    {
+     "at": "your",
+     "place": "street",
+     "set": {
+      "tod": 0.8,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -234,
+       384,
+       1.6400000000000001
+      ],
+      "to": [
+       -228,
+       388,
+       1.66
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "profile",
+      "title": "Garage",
+      "heroBg": "#9fd8cc",
+      "accent": "#14a38b"
+     },
+     "label": {
+      "text": "your Google profile completed",
+      "size": 44
+     },
+     "events": [],
+     "lead": 4,
+     "stamp": {
+      "at": "completed",
+      "text": "completed",
+      "x": 480,
+      "y": 1150,
+      "color": "#14a38b"
+     }
+    },
+    {
+     "at": "and",
+     "place": "street",
+     "set": {
+      "tod": 0.8,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -228,
+       388,
+       1.6600000000000001
+      ],
+      "to": [
+       -222,
+       392,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "chat",
+      "title": "Garage",
+      "icon": "wrench",
+      "accent": "#14a38b",
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "me",
+        "text": "review request"
+       }
+      ]
+     },
+     "label": {
+      "text": "review requests"
+     },
+     "events": [
+      {
+       "at": "review",
+       "do": "m1"
+      }
+     ],
+     "lead": 4
+    },
+    {
+     "at": "so",
+     "place": "street",
+     "set": {
+      "tod": 0.8,
+      "lamps": [
+       -160,
+       1300
+      ],
+      "sunX": 860,
+      "sunY": 480,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "g1",
+        "x": -20,
+        "w": 540,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#14a38b",
+        "awning2": "#e6f4ef",
+        "facade": "#6a7a8a",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ],
+        "inside": "#f4ecd8"
+       },
+       {
+        "id": "g2",
+        "x": 580,
+        "w": 520,
+        "sign": "Garage",
+        "trade": "garage",
+        "awning": "#6a6f7a",
+        "awning2": "#4a4e58",
+        "facade": "#5a5a62",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "signColor": "#9aa0aa"
+       }
+      ],
+      "van": {
+       "x": 330,
+       "y": 1650,
+       "z": 1.16,
+       "body": "#7262d4",
+       "stripe": "#2b2433"
+      }
+     },
+     "cam": {
+      "from": [
+       -222,
+       392,
+       1.6800000000000002
+      ],
+      "to": [
+       -216,
+       396,
+       1.7
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.45,
+      "screen": "lock",
+      "wall1": "#0f4f46",
+      "wall2": "#5fd0bc",
+      "notes": [
+       {
+        "ev": "r1",
+        "icon": "chat",
+        "title": "review",
+        "sub": "Happy customers",
+        "color": "#14a38b"
+       },
+       {
+        "ev": "r2",
+        "icon": "chat",
+        "title": "review",
+        "sub": "best customers",
+        "color": "#14a38b"
+       }
+      ]
+     },
+     "label": {
+      "text": "so your best customers speak for you",
+      "size": 42
+     },
+     "events": [
+      {
+       "at": "so",
+       "do": "r1",
+       "after": 6
+      },
+      {
+       "at": "speak",
+       "do": "r2"
+      }
+     ],
+     "people": [
+      {
+       "who": "cust",
+       "x": 1000,
+       "y": 1500,
+       "z": 1.2,
+       "pose": "stand",
+       "flip": -1,
+       "poses": [
+        {
+         "at": "customers",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": 0.55,
+      "horizon": 1440,
+      "sunX": 760,
+      "sunY": 1240,
+      "moonX": -2000,
+      "seed": 57,
+      "tint": "#14a38b"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       20,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

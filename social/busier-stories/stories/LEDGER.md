@@ -1,0 +1,56 @@
+# Busier stories: the ledger
+
+Every story video, in the order it was made. Read it before you build (`docs/PLAYBOOKS/make-a-busier-story.md`, the
+sameness rule) and add or update your row in the same push. State: script, voiced, built, rendered, shown, posted.
+
+## True stories (hand directed)
+
+| Id | Title | Format | Narrator | State | Features named in the ending |
+| --- | --- | --- | --- | --- | --- |
+| `dominos` | Tastes like cardboard | Paper collage | F | rendered | your menu on your own website, orders ahead for pickup, and an AI receptionist that answers every call, day and night |
+| `mailchimp` | Two new customers | Motion graphics | A | rendered | online booking with your real open times, a chat that answers day and night, and every booking sent straight to your phone |
+| `instagram` | The app that did too much | Words on screen | D | rendered |  |
+| `shopify` | The snowboard shop | Pixel game | A | rendered | built and run for you: your website, online booking, quotes and invoices, and an AI receptionist that answers every call |
+| `dollar-shave` | The $4,500 video | 1930s cartoon | F | rendered | that answers every one: a chat on your website, an AI receptionist on your phone, and online booking, open day and night |
+| `ben-jerry` | The five dollar course | Cut paper theatre | D | rendered | that never closes: customers order ahead on your website, a chat answers their questions, and an AI receptionist picks up every call, day and night |
+| `long-call` | The 10 hour call | Words on screen | A | rendered | that picks up: an AI receptionist answers every call in your business's name, books the work, and puts urgent calls through to you |
+| `chipotle` | A line out the door | Paper collage | F | rendered | customers order ahead on your website, an AI receptionist answers every call, and every order reaches your phone |
+| `nike` | Out of the trunk | Pixel game | D | rendered | that puts you there: a fast website, your Google profile completed, and review requests. Then it answers every customer and books the job, day and night |
+| `warby-parker` | Sold out in three weeks | Motion graphics | A | rendered | that answers them all: an AI receptionist on the phone, in your caller's own language, a chat on your website, and online booking, day and night |
+| `tim-hortons` | Ten cents in a garage | 1930s cartoon | F | rendered | that answers at any hour: it takes the call, books the job, and sends you the summary |
+| `lululemon` | Up a flight of stairs | Cut paper theatre | D | rendered | a website that shows what you do, your Google profile completed, and online booking, so the people who find you can book on the spot |
+| `cereal` | Saved by cereal | Pixel game | F | rendered | that catches each one: every form, chat and call is answered, saved and sent to your phone, so you can follow up on every one |
+| `pantyhose` | The bathroom pitch | Paper collage | A | rendered | that shows your work: a website with your photos and services, your Google profile completed, and review requests, so happy customers say it for you |
+| `strowger` | The undertaker and the operator | 1930s cartoon | F | rendered | that answers every call in your business's name, day and night, books the work, and puts the urgent ones through to you |
+| `yellow-pages` | Fifty names, no numbers | Paper collage | A | rendered | for today's phone book: a fast website, your Google profile completed, and review requests. Then it answers and books, day and night |
+| `first-hour` | The first hour | Words on screen | D | rendered | that answers right away: a chat on your website, an AI receptionist on your phone, and every inquiry saved and sent to you, day and night |
+| `yelp-stars` | One more star | Motion graphics | A | rendered | that builds what they see: your website, your Google profile, and review requests, so your best customers speak for you |
+| `hawaiian-pizza` | Pineapple in Chatham | Cut paper theatre | D | rendered | your menu online, pickup orders sent to your phone, and a chat that answers questions day and night |
+| `boston-pizza` | The Mountie's pizza | 1930s cartoon | F | rendered | that does: an AI receptionist answers each call in your business's name, in your caller's own language, and books the work, day and night |
+| `mortons-steak` | Steak at arrivals | Paper collage | A | rendered | that answers for you: a chat on your website, an AI receptionist on your phone, and every conversation sent to you, day and night |
+| `blockbuster` | Fifty million, no thanks | Pixel game | D | rendered | that makes it easy: a fast website, online booking with your real open times, and a chat that answers while you sleep |
+
+## After hours (engine episodes, invented examples)
+
+| Id | Title | Trade and look | Narrator | State | Features named in the ending |
+| --- | --- | --- | --- | --- | --- |
+| `ah-plumber-leak` | The 9:47 leak | plumber | F | rendered | that answers every call in your business's name, books the work, and puts the urgent ones through to you, day and night |
+| `ah-salon-midnight` | Booked at midnight | salon | D | rendered | online booking with your real open times, a chat that answers day and night, and every booking sent straight to your phone |
+| `ah-lunch-rush` | The lunch rush | lunch | A | rendered | your menu on your own website, orders ahead for pickup, and an AI receptionist that answers every call, day and night |
+| `ah-roofer-storm` | The hailstorm | roofer | F | built | that answers every call in your business's name, books the work, puts the urgent ones through to you, and sends you the summary, day and night |
+| `ah-landscaper-language` | In her own language | landscaper | A | built | that answers every call in your business's name, in your caller's own language, books the work, and sends you the summary |
+| `ah-garage-found` | The garage nobody could see | garage | D | built | a fast website, your Google profile completed, and review requests, so your best customers speak for you |
+| `ah-electrician-quote` | The Sunday request | electrician | F | built | a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take |
+| `ah-cleaner-chat` | The 10 PM question | cleaner | D | built | a chat on your website that answers from your own information, takes the booking, and sends it straight to your phone, day and night |
+| `ah-groomer-saturday` | Wet hands | groomer | A | built | an AI receptionist that answers every call, online booking with your real open times, and every booking sent to your phone and your calendar |
+| `ah-bakery-order` | The cake request | bakery | D | built | your own website, where every request is saved and sent to you, and a chat that answers questions day and night |
+| `ah-new-barber` | Empty chairs | new | A | built | a website built for you, your Google profile completed, and online booking with your real open times |
+| `ah-painter-compliment` | The compliment | painter | D | voiced | online booking on your own website, and every customer who books asked for a review after their appointment, the same fair way, every time |
+| `ah-detailer-phone-tag` | Phone tag | detailer | A | voiced | online booking with your real open times, and every booking sent to your phone and your calendar |
+| `ah-florist-question` | The same question | florist | F | voiced | your own website, with a chat that answers day and night from your own information, and takes a message when it needs you |
+| `ah-cafe-four-minutes` | Four minutes | cafe | D | voiced | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
+| `ah-mover-coming-soon` | Coming soon | mover | A | voiced | a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you |
+| `ah-window-week-off` | The first week off | window | F | voiced | that answers every call in your business's name, books the work, and sends you the summary, day and night |
+| `ah-fence-robocall` | Both gloves on | fence | D | voiced | that answers every call in your business's name, ends robocalls quickly, books the work, and sends you the summary |
+| `ah-photographer-double` | Two families | photographer | A | voiced | online booking with your real open times, and every booking sent to your phone and your calendar |
+| `ah-driving-half` | The half booking | driving | F | voiced | online booking with your real open times, and bookings started and not finished saved too, with an alert so you can call them back |

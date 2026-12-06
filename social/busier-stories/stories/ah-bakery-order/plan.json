@@ -1,0 +1,2001 @@
+{
+ "episode": "ah-bakery-order",
+ "accent": "#e8823a",
+ "handheld": 2,
+ "cast": {
+  "lena": {
+   "seed": 23,
+   "hair": "long",
+   "skin": 3,
+   "hairCol": 2,
+   "top": "#3f8a96",
+   "bottom": "#2a3150"
+  },
+  "baker": {
+   "seed": 31,
+   "hair": "scarf",
+   "scarf": "#efe7d8",
+   "skin": 4,
+   "top": "#efe7d8",
+   "bottom": "#3d2e29",
+   "apron": "#e8823a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Sunday",
+   "icon": "moon"
+  },
+  {
+   "at": "b0:Saturday",
+   "hide": true
+  },
+  {
+   "at": "b5:5:00",
+   "text": "5:00",
+   "icon": "sun",
+   "dark": true
+  },
+  {
+   "at": "b5:The#3",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "Not"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       -20,
+       1.04
+      ],
+      "to": [
+       40,
+       -40,
+       1.12
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "Saturday",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       70,
+       -60,
+       1.2
+      ],
+      "to": [
+       62,
+       -70,
+       1.24
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "day": "Saturday",
+      "entry": "forty years",
+      "sub": "Lena's parents",
+      "accent": "#e8823a",
+      "hand": "lena",
+      "x": 760,
+      "y": 820,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "Saturday",
+       "do": "add",
+       "after": 6
+      }
+     ]
+    },
+    {
+     "at": "remembered",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "startled",
+       "react": "remembered"
+      }
+     ],
+     "cam": {
+      "from": [
+       -160,
+       -180,
+       1.7
+      ],
+      "to": [
+       -170,
+       -200,
+       1.85
+      ]
+     },
+     "events": [
+      {
+       "at": "cake",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.6
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       120,
+       1.25
+      ],
+      "to": [
+       -40,
+       110,
+       1.4
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "opens",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       70,
+       -60,
+       1.2
+      ],
+      "to": [
+       62,
+       -70,
+       1.24
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Bakery",
+      "cta": "Order",
+      "accent": "#d9702a",
+      "heroBg": "#f6d2a8",
+      "chatLabel": "Chat",
+      "hand": "lena",
+      "x": 760,
+      "y": 820,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       62,
+       -70,
+       1.24
+      ],
+      "to": [
+       54,
+       -80,
+       1.28
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Bakery",
+      "cta": "Order",
+      "accent": "#d9702a",
+      "heroBg": "#f6d2a8",
+      "chatLabel": "Chat",
+      "hand": "lena",
+      "x": 760,
+      "y": 820,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "chat"
+      }
+     ]
+    },
+    {
+     "at": "Can",
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       54,
+       -80,
+       1.28
+      ],
+      "to": [
+       44,
+       -90,
+       1.34
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Bakery",
+      "icon": "chat",
+      "accent": "#d9702a",
+      "draft": {
+       "ev": "draft",
+       "send": "m1",
+       "text": "Can you do a cake for forty people by Saturday?"
+      },
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Can you do a cake for forty people by Saturday?",
+        "ev": "m1"
+       }
+      ],
+      "hand": "lena",
+      "x": 760,
+      "y": 820,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "Can",
+       "do": "draft"
+      },
+      {
+       "at": "Saturday^end",
+       "do": "m1",
+       "lead": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       44,
+       -90,
+       1.34
+      ],
+      "to": [
+       37,
+       -90,
+       1.38
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Bakery",
+      "icon": "chat",
+      "accent": "#d9702a",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Can you do a cake for forty people by Saturday?"
+       },
+       {
+        "who": "them",
+        "text": "Yes, with five days' notice.",
+        "ev": "m2",
+        "typingEv": "typing"
+       }
+      ],
+      "hand": "lena",
+      "x": 760,
+      "y": 820,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "typing"
+      }
+     ]
+    },
+    {
+     "at": "from",
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       80,
+       1.5
+      ],
+      "to": [
+       -150,
+       60,
+       2.3
+      ],
+      "ease": "inOut"
+     },
+     "events": [
+      {
+       "at": "bakery's",
+       "do": "bk:answer"
+      }
+     ]
+    },
+    {
+     "at": "Yes",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       37,
+       -90,
+       1.38
+      ],
+      "to": [
+       28,
+       -100,
+       1.44
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Bakery",
+      "icon": "chat",
+      "accent": "#d9702a",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Can you do a cake for forty people by Saturday?"
+       },
+       {
+        "who": "them",
+        "text": "Yes, with five days' notice.",
+        "ev": "m2"
+       },
+       {
+        "who": "them",
+        "text": "Here is the order form.",
+        "ev": "m3"
+       }
+      ],
+      "enter": "cut",
+      "hand": "lena",
+      "x": 760,
+      "y": 820,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "Yes",
+       "do": "m2"
+      },
+      {
+       "at": "Here",
+       "do": "m3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "kitchen",
+      "tod": "night",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       28,
+       -100,
+       1.44
+      ],
+      "to": [
+       -18,
+       -230,
+       1.85
+      ],
+      "ease": "inOut"
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Bakery",
+      "icon": "chat",
+      "accent": "#d9702a",
+      "slide": "force",
+      "msgs": [
+       {
+        "who": "them",
+        "text": "Yes, with five days' notice."
+       },
+       {
+        "who": "them",
+        "text": "Here is the order form."
+       },
+       {
+        "ev": "m4",
+        "who": "me",
+        "text": "forty people,"
+       },
+       {
+        "ev": "m5",
+        "who": "me",
+        "text": "lemon."
+       }
+      ],
+      "hand": "lena",
+      "x": 760,
+      "y": 820,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "forty",
+       "do": "m4"
+      },
+      {
+       "at": "lemon",
+       "do": "m5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.8
+     },
+     "set": {
+      "tod": 0.18,
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 0.35,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "beat",
+       "tod": 0.5,
+       "dur": 3.2
+      }
+     ],
+     "people": [
+      {
+       "who": "baker",
+       "x": -120,
+       "y": 1320,
+       "z": 1.06,
+       "pose": "walk",
+       "move": {
+        "at": "next",
+        "to": [
+         180,
+         1320
+        ],
+        "dur": 1.4
+       },
+       "poses": [
+        {
+         "at": "checks",
+         "pose": "phone"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -40,
+       1.12
+      ],
+      "to": [
+       -20,
+       60,
+       1.35
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "The#3",
+     "place": "street",
+     "set": {
+      "tod": 0.5,
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 0.35,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "The#3",
+       "tod": 0.62,
+       "dur": 3
+      }
+     ],
+     "people": [
+      {
+       "who": "baker",
+       "x": 180,
+       "y": 1320,
+       "z": 1.06,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -140,
+       60,
+       1.5
+      ],
+      "to": [
+       -150,
+       50,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "baker",
+      "x": 740,
+      "y": 860,
+      "scale": 0.78,
+      "tilt": 0.04,
+      "scrim": 0.22,
+      "wall1": "#ffe0b8",
+      "wall2": "#e8823a",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "bag",
+        "title": "cake",
+        "sub": "forty people, lemon",
+        "color": "#e8823a"
+       },
+       {
+        "ev": "n2",
+        "icon": "check",
+        "title": "saved",
+        "sub": "Saturday",
+        "color": "#23a26b"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "request",
+       "do": "n1"
+      },
+      {
+       "at": "saved",
+       "do": "n2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 0.35,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -40,
+       40,
+       1.2
+      ],
+      "to": [
+       -60,
+       60,
+       1.28
+      ]
+     }
+    },
+    {
+     "at": "opens",
+     "place": "street",
+     "set": {
+      "tod": "morning",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Open",
+        "lit": 0.35,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -60,
+       60,
+       1.28
+      ],
+      "to": [
+       -70,
+       70,
+       1.32
+      ]
+     },
+     "events": [
+      {
+       "at": "opens",
+       "do": "bk:lit"
+      },
+      {
+       "at": "opens",
+       "do": "kick"
+      }
+     ]
+    },
+    {
+     "at": "order",
+     "place": "room",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "variant": "kitchen",
+      "tod": "morning",
+      "doors": "closed",
+      "wall": [
+       "#3a2a40",
+       "#c9957a",
+       "#f1e2cc"
+      ],
+      "cabinet": "#6a4a5a",
+      "lampX": 520
+     },
+     "people": [
+      {
+       "who": "lena",
+       "x": 360,
+       "y": 1350,
+       "z": 1.0,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       70,
+       -60,
+       1.2
+      ],
+      "to": [
+       62,
+       -70,
+       1.24
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "from": "Bakery",
+      "subject": "order",
+      "badge": "confirmed",
+      "icon": "bag",
+      "accent": "#d9702a",
+      "fresh": true,
+      "hand": "lena",
+      "x": 760,
+      "y": 820,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3
+     },
+     "events": [
+      {
+       "at": "order",
+       "do": "arrive",
+       "after": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.6
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -149,
+       -195,
+       1.35
+      ],
+      "to": [
+       -149,
+       -205,
+       1.42
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "orders",
+       "remember"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.6
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       -40,
+       80,
+       1.15
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "arrives",
+       "do": "bk:answer"
+      }
+     ]
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a"
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -40,
+       80,
+       1.15
+      ],
+      "to": [
+       -70,
+       120,
+       1.35
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "bk:lit"
+      }
+     ]
+    },
+    {
+     "at": "your",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a",
+        "answered": true
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       98,
+       280,
+       1.5
+      ],
+      "to": [
+       106,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Bakery",
+      "cta": "Order",
+      "accent": "#d9702a",
+      "heroBg": "#f6d2a8",
+      "chatLabel": "Chat",
+      "hand": false,
+      "x": 500,
+      "y": 870,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your own website"
+     },
+     "events": [
+      {
+       "at": "website",
+       "do": "chat"
+      }
+     ],
+     "lead": 10
+    },
+    {
+     "at": "where",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a",
+        "answered": true
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       98,
+       280,
+       1.5
+      ],
+      "to": [
+       106,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#ffe0b8",
+      "wall2": "#e8823a",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "bag",
+        "title": "cake",
+        "sub": "forty people, lemon",
+        "color": "#e8823a"
+       },
+       {
+        "ev": "n2",
+        "icon": "check",
+        "title": "saved",
+        "sub": "Saturday",
+        "color": "#23a26b"
+       }
+      ],
+      "hand": false,
+      "x": 500,
+      "y": 870,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "every request, saved and sent"
+     },
+     "events": [
+      {
+       "at": "request",
+       "do": "n1"
+      },
+      {
+       "at": "saved",
+       "do": "n2"
+      }
+     ]
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -180,
+       1300
+      ],
+      "seed": 17,
+      "moonX": 860,
+      "sunX": 820,
+      "sunY": 360,
+      "van": {
+       "x": 260,
+       "y": 1790,
+       "z": 1.12,
+       "body": "#fff3e0",
+       "stripe": "#e8823a"
+      },
+      "shops": [
+       {
+        "id": "b0",
+        "x": -520,
+        "w": 640,
+        "trade": "books",
+        "awning": "#3f6a8a",
+        "facade": "#5a5a72",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       },
+       {
+        "id": "bk",
+        "x": 160,
+        "w": 680,
+        "sign": "Bakery",
+        "trade": "bakery",
+        "awning": "#e8823a",
+        "awning2": "#fff3e0",
+        "facade": "#8a5a4a",
+        "signBg": "#3a2418",
+        "signColor": "#ffe9c8",
+        "doorSign": "Closed",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "inside": "#ffd9a0",
+        "answerGlow": "#ffc27a",
+        "answered": true
+       },
+       {
+        "id": "b2",
+        "x": 880,
+        "w": 560,
+        "trade": "flowers",
+        "awning": "#7a9a4a",
+        "facade": "#6a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       98,
+       280,
+       1.5
+      ],
+      "to": [
+       106,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Bakery",
+      "icon": "chat",
+      "accent": "#d9702a",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "Can you do a cake for forty people by Saturday?"
+       },
+       {
+        "who": "them",
+        "text": "Yes, with five days' notice.",
+        "ev": "m2",
+        "typingEv": "typing"
+       }
+      ],
+      "hand": false,
+      "x": 500,
+      "y": 870,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a chat that answers questions"
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "typing"
+      },
+      {
+       "at": "answers",
+       "do": "m2"
+      }
+     ],
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.4
+      },
+      {
+       "at": "night#2",
+       "tod": "night",
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.6
+     },
+     "set": {
+      "tod": 0.5,
+      "horizon": 1460,
+      "sunX": 760,
+      "sunY": 1100,
+      "moonX": -2000,
+      "seed": 41,
+      "tint": "#e8823a"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

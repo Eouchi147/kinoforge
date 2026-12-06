@@ -431,7 +431,7 @@ function living(P, wall, floorY) {
 }
 
 // ------------------------------------------------------------------ street: a row of shops, lamp posts, a van
-const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none'];
+const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage'];
 export function street(P) {
   const s = P.set, tod = P.tod, t = P.t;
   const shops = s.shops || [];
@@ -624,6 +624,53 @@ function tradeProps(trade, x, y, w, h, lit, tod, t) {
     bars(x + 50, y + 54, [w * 0.3, w * 0.22, w * 0.34], 12, 14, col('#f3ead6'));
     fillRR(x, y + h - 90, w, 90, 0, col('#d9624a'));
     for (let i = 0; i < 4; i++) { c.fillStyle = col('#e6b866'); ellipse(x + 70 + i * 90, y + h - 110, 40, 22); c.fill(); }
+  } else if (trade === 'groomer' || trade === 'groomed') {
+    // dog grooming: a soapy dog in a tub with the groomer's wet hands in the suds; groomed: the dry dog with a bow
+    const done = trade === 'groomed', dx = x + w * 0.34, dy = y + h - 118, shk = done ? 0 : Math.sin(t * 15) * 7 * clamp(Math.sin(t * 1.1) * 3 - 1.5);
+    c.fillStyle = col('#4f9488'); c.fillRect(x, y, w, h);
+    for (let yy = y + 36; yy < y + h; yy += 44) line(x, yy, x + w, yy, col('#5fa699'), 3, 'butt');
+    fillRR(x, y + h - 46, w, 46, 0, col('#7a5c4c'));
+    const fur = col(done ? '#f3dfbd' : '#cfa57a'), dark = col('#8a5e3c');
+    if (done) for (let i = 0; i < 9; i++) circle(dx - 60 + (i % 5) * 30, dy - 26 + Math.floor(i / 5) * 34, 26, fur);
+    ellipse(dx, dy, 72, 44, fur); fillRR(dx - 54, dy + 10, 20, 56, 8, fur); fillRR(dx + 36, dy + 10, 20, 56, 8, fur);
+    line(dx - 66, dy - 14, dx - 96, dy - 44 + Math.sin(t * 6) * 8, fur, 14);
+    circle(dx + 62 + shk, dy - 46, done ? 40 : 33, fur); ellipse(dx + 44 + shk, dy - 36, 13, 28, dark);
+    circle(dx + 74 + shk, dy - 54, 5, col('#1b1411')); circle(dx + 98 + shk, dy - 40, 7, col('#1b1411'));
+    if (done) { poly([dx + 40, dy - 92, dx + 62, dy - 80, dx + 40, dy - 68], col('#e0483d')); poly([dx + 84, dy - 92, dx + 62, dy - 80, dx + 84, dy - 68], col('#e0483d')); circle(dx + 62, dy - 80, 7, col('#ff7a6a')); }
+    else {
+      line(x - 20, dy - 130, dx - 70, dy - 50, col('#7262d4'), 30); line(dx - 70, dy - 50, dx - 40, dy + 8, col('#bf845a'), 22);
+      line(x - 20, dy - 70, dx - 30, dy - 24, col('#7262d4'), 30); line(dx - 30, dy - 24, dx + 4, dy + 12, col('#bf845a'), 22);
+      fillRR(dx - 104, dy + 6, 208, 86, 22, col('#8fb8d8')); fillRR(dx - 112, dy, 224, 18, 9, col('#c9dcec'));
+      for (let i = 0; i < 12; i++) circle(dx - 90 + (i * 37) % 180, dy + 2 - (i % 3) * 14 + Math.sin(t * 3 + i) * 3, 13 + (i % 4) * 4, col('#ffffff'));
+      for (let i = 0; i < 6; i++) { const ph = (t * 1.4 + i / 6) % 1; circle(dx - 80 + i * 32, dy - 30 - ph * 120, 6 + i % 3 * 3, rgba('#ffffff', 0.7 * (1 - ph) * k)); }
+      if (shk > 1) for (let i = 0; i < 8; i++) circle(dx + 62 + Math.cos(i * 0.8) * 70, dy - 46 + Math.sin(i * 0.8) * 50, 5, col('#9fd8f0'));
+    }
+  } else if (trade === 'bakery') {
+    // a bakery: shelves of loaves, a tall lemon cake on a stand, the oven glowing on the right
+    c.fillStyle = col('#f2dfc4'); c.fillRect(x, y, w, h);
+    for (let sh = 0; sh < 2; sh++) { fillRR(x + 10, y + 96 + sh * 90, w * 0.5, 10, 3, col('#8a5e3c')); for (let i = 0; i < 3; i++) { ellipse(x + 46 + i * 52, y + 76 + sh * 90, 24, 18, col(sh ? '#c98a4a' : '#e0a95c')); line(x + 38 + i * 52, y + 70 + sh * 90, x + 50 + i * 52, y + 82 + sh * 90, col('#9a6334'), 3); } }
+    const ox = x + w * 0.66, oy = y + 40;
+    fillRR(ox, oy, w * 0.32, 170, 12, col('#4a4040')); fillRR(ox + 14, oy + 30, w * 0.32 - 28, 80, 8, mix(col('#2a1a14'), '#ff9a3c', 0.4 + lit * 0.6));
+    glow(ox + w * 0.16, oy + 70, 120, '#ff9a3c', 0.25 + 0.2 * lit);
+    const cx = x + w * 0.38, cy = y + h - 60;
+    fillRR(cx - 70, cy - 8, 140, 12, 6, col('#efe7d8')); fillRR(cx - 8, cy, 16, 40, 4, col('#efe7d8'));
+    fillRR(cx - 56, cy - 70, 112, 62, 10, col('#f6e27a')); fillRR(cx - 42, cy - 118, 84, 50, 10, col('#f8ea98'));
+    for (let i = 0; i < 6; i++) circle(cx - 40 + i * 16, cy - 118, 7, col('#fffaf0'));
+    circle(cx, cy - 128, 9, col('#e9c23a'));
+  } else if (trade === 'cleaner') {
+    // a cleaning company: a shelf of supply caddies with spray bottles, a mop and a bucket
+    c.fillStyle = col('#dfe4f2'); c.fillRect(x, y, w, h);
+    for (let sh = 0; sh < 2; sh++) {
+      fillRR(x + 14, y + 120 + sh * 100, w * 0.62, 10, 3, col('#6a6f86'));
+      for (let i = 0; i < 2; i++) {
+        const bx = x + 34 + i * w * 0.3, by = y + 120 + sh * 100;
+        fillRR(bx, by - 34, 74, 34, 6, col(['#7a6cf0', '#3fb8a0'][(i + sh) % 2])); line(bx + 37, by - 34, bx + 37, by - 62, col('#4a4f66'), 5);
+        fillRR(bx + 8, by - 70, 18, 40, 5, col('#f6f0e6')); fillRR(bx + 46, by - 64, 18, 34, 5, col('#ffd36b')); fillRR(bx + 6, by - 78, 16, 10, 3, col('#e0483d'));
+      }
+    }
+    line(x + w * 0.82, y + 30, x + w * 0.74, y + h - 40, col('#b8a07a'), 8);
+    ellipse(x + w * 0.74, y + h - 34, 34, 12, col('#cfd6e6'));
+    fillRR(x + w * 0.5, y + h - 90, 80, 70, 10, col('#3f8ad6'));
   } else if (trade === 'cafe') {
     c.fillStyle = col('#d8e6dd'); c.fillRect(x, y, w, h);
     for (let i = 0; i < 3; i++) { fillRR(x + 60 + i * 110, y + 150, 60, 70, 10, col('#efe7d8')); c.strokeStyle = col('#efe7d8'); c.lineWidth = 8; c.beginPath(); c.arc(x + 128 + i * 110, y + 185, 16, -1.2, 1.2); c.stroke(); }
@@ -632,6 +679,42 @@ function tradeProps(trade, x, y, w, h, lit, tod, t) {
     c.fillStyle = col('#e9dcc5'); c.fillRect(x, y, w, h);
     const r = rng(4);
     for (let sh = 0; sh < 2; sh++) { let bx = x + 20; while (bx < x + w - 30) { const bw = 16 + r() * 20, bh = 70 + r() * 40; fillRR(bx, y + 140 + sh * 130 - bh, bw, bh, 3, col(r.pick(['#d9624a', '#3f8a96', '#e2ad4b', '#7262d4']))); bx += bw + 3; } }
+  } else if (trade === 'roofer') {
+    // a shingle sample board, a ladder leaning in the corner, a coil of flashing
+    c.fillStyle = col('#d9d2c4'); c.fillRect(x, y, w, h);
+    for (let r2 = 0; r2 < 4; r2++) for (let i = 0; i < 5; i++) { const sx = x + 24 + i * 36 + (r2 % 2) * 18, sy = y + 40 + r2 * 34; fillRR(sx, sy, 34, 42, 8, col(r2 % 2 ? '#5a6272' : '#b5583e')); }
+    const lx = x + w * 0.74;
+    line(lx, y + h, lx + 40, y + 20, col('#c9a26a'), 10); line(lx + 50, y + h, lx + 90, y + 20, col('#c9a26a'), 10);
+    for (let i = 1; i < 7; i++) { const k2 = i / 7; line(lx + 40 * (1 - k2), y + h - (h - 20) * k2, lx + 50 + 40 * (1 - k2), y + h - (h - 20) * k2, col('#b48a52'), 7); }
+    c.strokeStyle = col('#aab3bd'); c.lineWidth = 9; c.beginPath(); c.arc(x + w * 0.42, y + h - 64, 34, 0, TAU); c.stroke();
+    fillRR(x, y + h - 26, w, 26, 0, col('#5a4a3e'));
+  } else if (trade === 'electrician') {
+    // a breaker panel, a cable reel, a bolt sign that flickers when lit
+    c.fillStyle = col('#e4e6e2'); c.fillRect(x, y, w, h);
+    fillRR(x + 30, y + 40, w * 0.36, 200, 10, col('#9aa4ae')); fillRR(x + 40, y + 52, w * 0.36 - 20, 176, 6, col('#3a4150'));
+    for (let r2 = 0; r2 < 6; r2++) for (let i = 0; i < 2; i++) fillRR(x + 52 + i * (w * 0.16), y + 64 + r2 * 27, w * 0.12, 16, 4, col(r2 === 2 && i === 1 ? '#f2b134' : '#e9edf2'));
+    const bx = x + w * 0.68, by = y + 90, fl = lit > 0.5 ? 0.75 + 0.25 * Math.sin(t * 9) : 0.4;
+    poly([bx + 8, by - 52, bx - 26, by + 6, bx - 2, by + 6, bx - 12, by + 52, bx + 26, by - 8, bx + 2, by - 8], mix('#0a0e1c', '#f2c230', k * fl));
+    if (lit > 0.5) glow(bx, by, 90, '#f2c230', 0.25 * fl);
+    circle(bx, y + h - 62, 44, col('#e07f3e')); circle(bx, y + h - 62, 16, col('#3a4150'));
+    fillRR(x, y + h - 20, w, 20, 0, col('#4a5262'));
+  } else if (trade === 'landscaper') {
+    // round shrubs in pots, hedge shears, a wheelbarrow
+    c.fillStyle = col('#e9efd9'); c.fillRect(x, y, w, h);
+    for (let i = 0; i < 3; i++) { const px = x + 50 + i * 70, ph = 40 + (i % 2) * 30; circle(px, y + h - 90 - ph, 34 + (i % 2) * 8, col(i % 2 ? '#4f9a3a' : '#3f7f34')); poly([px - 24, y + h - 92, px + 24, y + h - 92, px + 18, y + h - 40, px - 18, y + h - 40], col('#c9714f')); }
+    c.save(); c.translate(x + w * 0.78, y + 80); c.rotate(0.5); line(0, 0, 0, 90, col('#aab3bd'), 8); line(14, 0, 14, 90, col('#aab3bd'), 8); fillRR(-8, 90, 14, 60, 6, col('#e07f3e')); fillRR(10, 90, 14, 60, 6, col('#e07f3e')); c.restore();
+    poly([x + w * 0.6, y + h - 120, x + w - 10, y + h - 120, x + w - 40, y + h - 60, x + w * 0.64, y + h - 60], col('#3f8a96'));
+    circle(x + w * 0.7, y + h - 44, 18, col('#2b2b33')); line(x + w * 0.6, y + h - 120, x + w * 0.5, y + h - 160, col('#6a4a3a'), 8);
+    fillRR(x, y + h - 26, w, 26, 0, col('#6a8a3a'));
+  } else if (trade === 'garage') {
+    // a stack of tyres, a pegboard of spanners, a car on the lift in silhouette
+    c.fillStyle = col('#d8dde2'); c.fillRect(x, y, w, h);
+    fillRR(x + 20, y + 30, w * 0.5, 110, 6, col('#c9a77a'));
+    for (let i = 0; i < 5; i++) { c.save(); c.translate(x + 44 + i * (w * 0.09), y + 84); c.rotate(-0.3 + i * 0.15); fillRR(-5, -36, 10, 72, 5, col('#8d97a3')); circle(0, -38, 11, col('#8d97a3')); c.restore(); }
+    fillRR(x + w * 0.58, y + 60, w * 0.36, 70, 24, col('#3f8a96')); fillRR(x + w * 0.62, y + 40, w * 0.22, 36, 14, col('#5aa4b0'));
+    line(x + w * 0.66, y + 130, x + w * 0.66, y + h - 20, col('#e2ad4b'), 10); line(x + w * 0.88, y + 130, x + w * 0.88, y + h - 20, col('#e2ad4b'), 10);
+    for (let i = 0; i < 3; i++) { ellipse(x + 70, y + h - 30 - i * 40, 50, 20, col('#22232a')); ellipse(x + 70, y + h - 30 - i * 40, 22, 8, col('#5a5f6a')); }
+    fillRR(x, y + h - 16, w, 16, 0, col('#4a5262'));
   } else if (trade === 'flowers') {
     c.fillStyle = col('#f2e8e0'); c.fillRect(x, y, w, h);
     const r = rng(2);
