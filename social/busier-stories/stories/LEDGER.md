@@ -54,21 +54,21 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-fence-robocall` | Both gloves on | fence | D | rendered | that answers every call in your business's name, ends robocalls quickly, books the work, and sends you the summary |
 | `ah-photographer-double` | Two families | photographer | A | rendered | online booking with your real open times, and every booking sent to your phone and your calendar |
 | `ah-driving-half` | The half booking | driving | F | rendered | online booking with your real open times, and bookings started and not finished saved too, with an alert so you can call them back |
-| `ah-tailor-nine-days` | Nine days | tailor | D | built | your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours |
-| `ah-handyman-sunday` | Sunday paperwork | handyman | A | built | your own website, and free business tools on your own page: quotes and invoices, made in a minute, sent from your phone, marked paid in one tap |
-| `ah-nails-closed-sign` | The closed sign | nail studio | F | built | online booking with your real open times, and print-ready QR codes for your bookings, so your window keeps working at night |
-| `ah-tutor-four-places` | Four places | tutor | D | built | one record per customer, wherever they came from, new customers first, one tap to call or email, and a weekly summary of who is still waiting for you |
-| `ah-carpet-stain` | The stain by the stairs | carpet cleaner | A | built | every customer who books asked for a review after their appointment, the same words for everyone, with a private way to tell you when something went wrong |
-| `ah-appliance-ten-calls` | Ten test calls | appliance repair | F | built | an AI receptionist that says it is an AI, answers from information you approved, and gets ten test calls before go-live |
-| `ah-pool-quiet-month` | The quiet month | pool service | D | built | an AI receptionist that answers every call and books the work, and a one page report on the first of every month |
-| `ah-caterer-address` | Whose name is it | caterer | A | built | a website built for you, where you own your domain, your content and your customer list from day one |
-| `ah-heating-two-ten` | Two ten in January | heating | F | built | a chat on your website that answers day and night from your own information, takes bookings, and gives urgent problems your phone number at once |
-| `ah-locksmith-fridge` | The number on the fridge | locksmith | F | built | an AI receptionist that answers every call, day and night, on your existing number, forwarded, or a new local number, and books the work |
-| `ah-pest-wasps-mice` | Wasps or mice | pest control | D | built | an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends |
-| `ah-bike-one-bar` | One bar | bike shop | A | built | a website that is fast on phones and checked for accessibility, and online booking with your real open times |
-| `ah-garden-long-weekend` | The long weekend | garden centre | F | built | a website built for you, with hosting, security updates and backups |
-| `ah-deck-april-price` | The April price | deck builder | D | built | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
-| `ah-foodtruck-shoebox` | The shoebox | food truck | A | built | your menu on your own website, and free business tools on your own page: money in and out, with a clean file for your accountant |
-| `ah-tree-wrong-yes` | The wrong yes | tree service | F | built | an AI receptionist that answers every call in your business's name, only from information you approved: services, prices, hours, areas |
-| `ah-mechanic-two-vans` | Two vans | mobile mechanic | D | built | online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar |
-| `ah-upholsterer-home` | A page called Home | upholsterer | A | built | a website built for you, with search basics done right: titles, structured data and a sitemap, and your Google Business Profile set up once |
+| `ah-tailor-nine-days` | Nine days | tailor | D | rendered | your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours |
+| `ah-handyman-sunday` | Sunday paperwork | handyman | A | rendered | your own website, and free business tools on your own page: quotes and invoices, made in a minute, sent from your phone, marked paid in one tap |
+| `ah-nails-closed-sign` | The closed sign | nail studio | F | rendered | online booking with your real open times, and print-ready QR codes for your bookings, so your window keeps working at night |
+| `ah-tutor-four-places` | Four places | tutor | D | rendered | one record per customer, wherever they came from, new customers first, one tap to call or email, and a weekly summary of who is still waiting for you |
+| `ah-carpet-stain` | The stain by the stairs | carpet cleaner | A | rendered | every customer who books asked for a review after their appointment, the same words for everyone, with a private way to tell you when something went wrong |
+| `ah-appliance-ten-calls` | Ten test calls | appliance repair | F | rendered | an AI receptionist that says it is an AI, answers from information you approved, and gets ten test calls before go-live |
+| `ah-pool-quiet-month` | The quiet month | pool service | D | rendered | an AI receptionist that answers every call and books the work, and a one page report on the first of every month |
+| `ah-caterer-address` | Whose name is it | caterer | A | rendered | a website built for you, where you own your domain, your content and your customer list from day one |
+| `ah-heating-two-ten` | Two ten in January | heating | F | rendered | a chat on your website that answers day and night from your own information, takes bookings, and gives urgent problems your phone number at once |
+| `ah-locksmith-fridge` | The number on the fridge | locksmith | F | rendered | an AI receptionist that answers every call, day and night, on your existing number, forwarded, or a new local number, and books the work |
+| `ah-pest-wasps-mice` | Wasps or mice | pest control | D | rendered | an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends |
+| `ah-bike-one-bar` | One bar | bike shop | A | rendered | a website that is fast on phones and checked for accessibility, and online booking with your real open times |
+| `ah-garden-long-weekend` | The long weekend | garden centre | F | rendered | a website built for you, with hosting, security updates and backups |
+| `ah-deck-april-price` | The April price | deck builder | D | rendered | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
+| `ah-foodtruck-shoebox` | The shoebox | food truck | A | rendered | your menu on your own website, and free business tools on your own page: money in and out, with a clean file for your accountant |
+| `ah-tree-wrong-yes` | The wrong yes | tree service | F | rendered | an AI receptionist that answers every call in your business's name, only from information you approved: services, prices, hours, areas |
+| `ah-mechanic-two-vans` | Two vans | mobile mechanic | D | rendered | online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar |
+| `ah-upholsterer-home` | A page called Home | upholsterer | A | rendered | a website built for you, with search basics done right: titles, structured data and a sitemap, and your Google Business Profile set up once |
