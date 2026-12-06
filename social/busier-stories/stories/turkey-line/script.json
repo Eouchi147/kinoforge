@@ -1,0 +1,64 @@
+{
+ "id": "turkey-line",
+ "title": "Six phones and a turkey",
+ "hook": "In 1981, six people sat down beside six phones. Eleven thousand strangers called.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "MIT Sloan, 15 Nov 2018, The enduring business case for the Butterball Turkey Talk-Line: started 1981, six home economists, 11,000 questions the first season, more than 50 experts, more than 100,000 questions a season. https://mitsloan.mit.edu/ideas-made-to-matter/enduring-business-case-butterball-turkey-talk-line",
+  "Salon, 21 Nov 2022, A brief history of the Butterball Turkey Talk-Line: toll-free line created in 1981, six operators, 11,000 calls, 50-plus experts, more than 100,000 questions through November and December, text added in 2016; the car overnight and suntan lotion questions. https://www.salon.com/2022/11/21/a-brief-history-of-thebutterball-turkey-talk-line-including-the-most-bizarre-questions-ever-asked",
+  "Axios Chicago, 20 Nov 2026: open from the start of November to Christmas Eve, the most common question is a thawing question, the line now texts and chats. https://www.axios.com/local/chicago/2026/11/20/butterball-turkey-hotline-1800butterball-thanksgiving"
+ ],
+ "note": "True story. No logo, no likeness: the home economists are generic paper figures. Format: cut paper theatre.",
+ "beats": [
+  {
+   "say": "In {1981,|nineteen eighty one,} a turkey company called Butterball did something odd. // It sat six home economists beside six phones.",
+   "v": {
+    "show": "the hook: six paper figures at six phones on a long table, a paper turkey centre stage, the year 1981"
+   }
+  },
+  {
+   "say": "Anyone could call, for free, and ask anything about cooking a turkey.",
+   "v": {
+    "show": "phone cords running out of the set to paper houses; a first phone rings and is picked up"
+   }
+  },
+  {
+   "say": "That first season, they answered {11,000|eleven thousand} questions.",
+   "v": {
+    "show": "the six answering faster and faster, a paper counter flipping up to 11,000"
+   }
+  },
+  {
+   "say": "The most common question, then and now, is how to thaw it. // Some are stranger. // One caller had left the turkey in the car overnight. // Another asked about basting it with suntan lotion.",
+   "v": {
+    "show": "a frozen paper turkey; then two quick gags played straight: a turkey on a car seat under a paper moon, a turkey beside a bottle and a paper sun"
+   }
+  },
+  {
+   "say": "The people on the line had one job: answer.",
+   "v": {
+    "show": "one home economist close up, calm, receiver at her ear, the turkey behind her now golden"
+   }
+  },
+  {
+   "say": "More than forty years later, the line still opens every November. // Now more than fifty experts answer more than {100,000|a hundred thousand} questions a season, by phone, by text, and by chat.",
+   "v": {
+    "show": "the stage widens: the six become rows of many, phones joined by paper speech bubbles for text and chat, the number 100,000"
+   }
+  },
+  {
+   "say": "The lesson: people remember the business that answered.",
+   "v": {
+    "show": "the lesson, distilled: one phone, one answer, one lit window"
+   }
+  },
+  {
+   "say": "Who answers your customers' questions tonight? Busier is one system: a chat on your website that answers day and night from your own information, and an AI receptionist that answers every call in your business's name. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals in the paper grammar: a website chat answering at night, a phone answered by the AI receptionist in the business's name; then the Busier lockup"
+   }
+  }
+ ]
+}
