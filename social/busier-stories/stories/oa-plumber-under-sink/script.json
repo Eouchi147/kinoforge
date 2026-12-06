@@ -1,0 +1,41 @@
+{
+ "id": "oa-plumber-under-sink",
+ "title": "Under the sink",
+ "hook": "I miss calls when I am under a sink. Do I need to hire someone?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run my plumbing business alone. I miss calls when I am under a sink. // Do I need to hire someone?"
+  },
+  {
+   "say": "Good question. First, count what you miss. Your call log already knows."
+  },
+  {
+   "say": "Then ask who those callers were. A call at night is often an emergency, and emergencies go to whoever answers."
+  },
+  {
+   "say": "Option one: voicemail. Free, but many callers will not wait."
+  },
+  {
+   "say": "Option two: hire someone to answer. It works, but only during their hours."
+  },
+  {
+   "say": "Option three: an AI receptionist that answers every call, day and night, and books the job."
+  },
+  {
+   "say": "Whatever you pick, remember: the first business to answer often gets the job."
+  },
+  {
+   "say": "The lesson: a missed call is a customer choosing someone else."
+  },
+  {
+   "say": "What should we answer next? For a plumber, Busier is one system: an AI receptionist that answers every call and books the work, and each booking sent to your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

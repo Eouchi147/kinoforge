@@ -81,3 +81,13 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `ah-junk-how-much` | How much for a couch | junk removal | D | rendered | a booking page on your website with your services, prices and real open times, and each booking sent to your phone |
 | `ah-escape-blank-page` | The locked door | escape room | F | rendered | a custom website, built from a blank page for your business alone, with no template, from a fixed written quote |
 | `ah-mason-one-photo` | One photo | stonemason | A | rendered | a website built for you, with your services, photos and words, and small website changes made for you on request, up to two a month |
+
+## New series (samples, 6 Dec; Sam judges one of each before any volume)
+
+| Id | Title | Series | Narrator | State | Features named in the ending |
+| --- | --- | --- | --- | --- | --- |
+| `zf-google-profile` | Step one: be found | Zero to found | A | script | your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones |
+| `fw-landscaper-front-door` | Three fixes | Fix this website | F | script | a free website audit, twenty seven checks in about fifteen seconds, no email needed, and a website built for you, fast on phones |
+| `mf-reviews-nobody-reads` | Nobody reads reviews | Myth or fact | D | script | every customer who books asked for a review after their appointment, and your past customers asked the same way, once, by email |
+| `bn-two-in-five-phones` | Two in five | By the numbers | F | script | a website built for you, fast on phones, and small website changes made for you on request, up to two a month |
+| `oa-plumber-under-sink` | Under the sink | Owner asks | A | script | an AI receptionist that answers every call and books the work, and each booking sent to your phone |

@@ -1,0 +1,41 @@
+{
+ "id": "zf-google-profile",
+ "title": "Step one: be found",
+ "hook": "Your side hustle is great. Search for it, and nothing comes up.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You bake cakes on weekends. Everyone at work loves them. // But search for your business, and nothing comes up."
+  },
+  {
+   "say": "Here is step one, and it is free: a Google Business Profile."
+  },
+  {
+   "say": "Pick your category. Be exact, so the right people find you."
+  },
+  {
+   "say": "Add the area you serve. Working from home? You can keep your address hidden."
+  },
+  {
+   "say": "Add your hours. Then photos: your best work, in good light."
+  },
+  {
+   "say": "Describe what you sell in plain words, the way a customer would search for it."
+  },
+  {
+   "say": "Google asks you to verify the business. Do it the same day."
+  },
+  {
+   "say": "The lesson: nobody can book what they cannot find."
+  },
+  {
+   "say": "Is your side hustle easy to find yet? For a side hustle, Busier is one system: your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

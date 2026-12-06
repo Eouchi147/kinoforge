@@ -1,0 +1,43 @@
+{
+ "id": "bn-two-in-five-phones",
+ "title": "Two in five",
+ "hook": "Two in five business websites in Canada were not built for phones.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/220913/dq220913b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // Two in five."
+  },
+  {
+   "say": "In {2021|twenty twenty one}, Statistics Canada asked businesses with five or more employees about their websites."
+  },
+  {
+   "say": "{78%|Seventy eight percent} had one. // Good."
+  },
+  {
+   "say": "But of those websites, only {59%|fifty nine percent} were built to work on a phone."
+  },
+  {
+   "say": "That leaves about two in five that were not."
+  },
+  {
+   "say": "Now think about where your customers search. On the couch. On the bus. On a phone."
+  },
+  {
+   "say": "A website that is hard to use on a phone sends them back to the search, and on to the next name."
+  },
+  {
+   "say": "The lesson: a website that only works on a computer is half a website."
+  },
+  {
+   "say": "When did you last open your own website on a phone? For any business, Busier is one system: a website built for you, fast on phones, and small website changes made for you on request, up to two a month. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "fw-landscaper-front-door",
+ "title": "Three fixes",
+ "hook": "This company does great work. Its website is losing it customers.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This company does great work. Its website is losing it customers. // Three fixes."
+  },
+  {
+   "say": "Problem one. On a phone, the menu is tiny, and the phone number is a picture. // You cannot tap it."
+  },
+  {
+   "say": "Fix: one big button at the top. Call, or book."
+  },
+  {
+   "say": "Problem two. The first thing you see is a video that takes ages to load. Every second is a second to leave."
+  },
+  {
+   "say": "Fix: one sharp photo of real work. It loads in a blink."
+  },
+  {
+   "say": "Problem three. The contact form asks twelve questions. // Budget. Fax number."
+  },
+  {
+   "say": "Fix: three questions. Name, phone, and what you need."
+  },
+  {
+   "say": "The lesson: a website has one job. Turn a visitor into a booking."
+  },
+  {
+   "say": "How does your website do on a phone? For a growing company, Busier is one system: a free website audit, twenty seven checks in about fifteen seconds, no email needed, and a website built for you, fast on phones. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
