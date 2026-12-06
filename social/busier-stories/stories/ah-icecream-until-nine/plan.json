@@ -1,0 +1,1475 @@
+{
+ "episode": "ah-icecream-until-nine",
+ "accent": "#e0668a",
+ "handheld": 1.5,
+ "cast": {
+  "dad": {
+   "seed": 33,
+   "hair": "short",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#3f8a96",
+   "bottom": "#2b2f3c"
+  },
+  "k1": {
+   "seed": 4,
+   "hair": "ponytail",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#e2ad4b",
+   "bottom": "#3a4660"
+  },
+  "k2": {
+   "seed": 11,
+   "hair": "curly",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#d9624a",
+   "bottom": "#3a4660"
+  },
+  "rosa": {
+   "seed": 44,
+   "hair": "bun",
+   "skin": 2,
+   "hairCol": 1,
+   "top": "#fbf6ec",
+   "bottom": "#3a3f4a",
+   "apron": "#e0668a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "Friday",
+   "icon": "moon"
+  },
+  {
+   "at": "b0:father",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": []
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 21,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70"
+       }
+      ],
+      "car": {
+       "x": 880,
+       "y": 1640,
+       "z": 0.99,
+       "body": "#3f6a8a",
+       "stripe": "#33506a",
+       "sign": false
+      }
+     },
+     "people": [
+      {
+       "who": "dad",
+       "x": 220,
+       "y": 1660,
+       "pose": "stand"
+      },
+      {
+       "who": "k1",
+       "x": 420,
+       "y": 1665,
+       "scale": 0.62,
+       "pose": "stand",
+       "phase": 0.7,
+       "poses": [
+        {
+         "at": "ice",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "k2",
+       "x": 540,
+       "y": 1668,
+       "scale": 0.55,
+       "pose": "stand",
+       "phase": 1.9,
+       "poses": [
+        {
+         "at": "ice",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       150,
+       1.0
+      ],
+      "to": [
+       -40,
+       200,
+       1.16
+      ],
+      "ease": "sine"
+     },
+     "stamp": {
+      "at": "promised",
+      "text": "promised",
+      "x": 540,
+      "y": 600,
+      "color": "#e0668a",
+      "icon": false,
+      "size": 64
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 21,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70"
+       }
+      ],
+      "car": {
+       "x": 880,
+       "y": 1640,
+       "z": 0.99,
+       "body": "#3f6a8a",
+       "stripe": "#33506a",
+       "sign": false
+      }
+     },
+     "people": [
+      {
+       "who": "dad",
+       "x": 220,
+       "y": 1660,
+       "pose": "phone"
+      },
+      {
+       "who": "k1",
+       "x": 420,
+       "y": 1665,
+       "scale": 0.62,
+       "pose": "stand",
+       "phase": 0.7
+      },
+      {
+       "who": "k2",
+       "x": 540,
+       "y": 1668,
+       "scale": 0.55,
+       "pose": "stand",
+       "phase": 1.9
+      }
+     ],
+     "cam": {
+      "from": [
+       -160,
+       260,
+       1.5
+      ],
+      "to": [
+       -156,
+       256,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "dad",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "profile",
+      "title": "ice cream",
+      "heroBg": "#fbe3ea",
+      "accent": "#e0668a"
+     },
+     "stamp": {
+      "at": "Open",
+      "text": "Open until nine",
+      "x": 290,
+      "y": 520,
+      "color": "#23a26b",
+      "icon": false,
+      "size": 50
+     }
+    },
+    {
+     "at": "They",
+     "place": "street",
+     "in": {
+      "type": "whip",
+      "dur": 0.5,
+      "dir": 1,
+      "wiper": "post",
+      "wiperColor": "#2b2f3c"
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Closed",
+        "lit": 0,
+        "sign": "ice cream"
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -120,
+       170,
+       1.0
+      ],
+      "to": [
+       -20,
+       190,
+       1.08
+      ],
+      "ease": "sine"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Closed",
+        "lit": 0,
+        "sign": "ice cream"
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dad",
+       "x": 330,
+       "y": 1660,
+       "pose": "stand"
+      },
+      {
+       "who": "k1",
+       "x": 520,
+       "y": 1665,
+       "scale": 0.62,
+       "pose": "stand",
+       "phase": 0.7
+      },
+      {
+       "who": "k2",
+       "x": 630,
+       "y": 1668,
+       "scale": 0.55,
+       "pose": "stand",
+       "phase": 1.9
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       190,
+       1.08
+      ],
+      "to": [
+       10,
+       310,
+       1.3
+      ],
+      "ease": "sine"
+     },
+     "stamps": [
+      {
+       "at": "fall",
+       "text": "fall hours",
+       "x": 300,
+       "y": 470,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 52
+      },
+      {
+       "at": "closed",
+       "text": "closed at six",
+       "x": 300,
+       "y": 580,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Closed",
+        "lit": 0,
+        "sign": "ice cream"
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dad",
+       "x": 330,
+       "y": 1660,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "lie",
+         "pose": "rest"
+        }
+       ]
+      },
+      {
+       "who": "k1",
+       "x": 520,
+       "y": 1665,
+       "scale": 0.62,
+       "pose": "stand",
+       "phase": 0.7,
+       "poses": [
+        {
+         "at": "lie",
+         "pose": "startled"
+        }
+       ]
+      },
+      {
+       "who": "k2",
+       "x": 630,
+       "y": 1668,
+       "scale": 0.55,
+       "pose": "stand",
+       "phase": 1.9,
+       "poses": [
+        {
+         "at": "lie",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       390,
+       1.5
+      ],
+      "to": [
+       40,
+       400,
+       1.62
+      ],
+      "ease": "sine"
+     },
+     "stamps": [
+      {
+       "at": "well",
+       "text": "take it well",
+       "x": 620,
+       "y": 690,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 54
+      },
+      {
+       "at": "lie",
+       "text": "That is a lie",
+       "x": 620,
+       "y": 805,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": null,
+        "lit": 0
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "rosa",
+       "x": 230,
+       "y": 1640,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       250,
+       1.5
+      ],
+      "to": [
+       -146,
+       246,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "rosa",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "website",
+      "title": "ice cream",
+      "trade": "icecream",
+      "cta": "Open",
+      "accent": "#e0668a",
+      "heroBg": "#fbe3ea"
+     },
+     "stamps": [
+      {
+       "at": "changed",
+       "text": "her website",
+       "x": 290,
+       "y": 520,
+       "color": "#e0668a",
+       "icon": false,
+       "size": 52
+      },
+      {
+       "at": "August",
+       "text": "in August",
+       "x": 290,
+       "y": 630,
+       "color": "#6b6f80",
+       "icon": false,
+       "size": 52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "dusk",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Closed",
+        "lit": 0
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "dim": 0.3,
+     "insert": {
+      "screen": "profile",
+      "title": "ice cream",
+      "heroBg": "#fbe3ea",
+      "accent": "#e0668a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "stamps": [
+      {
+       "at": "other",
+       "text": "the other place",
+       "x": 480,
+       "y": 412,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 56
+      },
+      {
+       "at": "first",
+       "text": "people check first",
+       "x": 480,
+       "y": 1535,
+       "color": "#e0668a",
+       "icon": false,
+       "size": 54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -380,
+       1160
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 21,
+      "shops": [
+       {
+        "kind": "house",
+        "x": -330,
+        "w": 480,
+        "lit": 0.6,
+        "door": "#3f6a8a",
+        "facade": "#8a94a8"
+       },
+       {
+        "kind": "house",
+        "x": 210,
+        "w": 540,
+        "lit": 0.9,
+        "door": "#b5542f",
+        "facade": "#a89a8a"
+       },
+       {
+        "kind": "house",
+        "x": 810,
+        "w": 480,
+        "lit": 0.4,
+        "door": "#5a9a8a",
+        "facade": "#8a7a70"
+       }
+      ],
+      "car": {
+       "x": 880,
+       "y": 1640,
+       "z": 0.99,
+       "body": "#3f6a8a",
+       "stripe": "#33506a",
+       "sign": false
+      }
+     },
+     "people": [
+      {
+       "who": "dad",
+       "x": 220,
+       "y": 1660,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -160,
+       260,
+       1.5
+      ],
+      "to": [
+       -156,
+       256,
+       1.56
+      ]
+     },
+     "insert": {
+      "hand": "dad",
+      "x": 770,
+      "y": 830,
+      "scale": 0.8,
+      "tilt": 0.04,
+      "scrim": 0.3,
+      "screen": "review",
+      "title": "one star",
+      "reviewLabel": "four words",
+      "single": true,
+      "accent": "#e0668a"
+     },
+     "events": [
+      {
+       "at": "one",
+       "do": "rate"
+      }
+     ],
+     "stamps": [
+      {
+       "at": "Google",
+       "text": "Google said",
+       "x": 290,
+       "y": 520,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 54
+      },
+      {
+       "at": "nine",
+       "text": "nine o'clock",
+       "x": 290,
+       "y": 630,
+       "color": "#e0483d",
+       "icon": false,
+       "size": 54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "in": {
+      "type": "tilt",
+      "dur": 0.5,
+      "dir": -1
+     },
+     "set": {
+      "tod": "dusk",
+      "horizon": 1420,
+      "moonX": 760,
+      "moonY": 420,
+      "sunX": 300,
+      "sunY": 480,
+      "seed": 25,
+      "tint": "#e0668a"
+     },
+     "cam": {
+      "from": [
+       0,
+       -40,
+       1.0
+      ],
+      "to": [
+       0,
+       10,
+       1.05
+      ],
+      "ease": "sine"
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "two",
+       "match"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     },
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Open",
+        "lit": 1,
+        "sign": "ice cream"
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dad",
+       "x": 330,
+       "y": 1660,
+       "pose": "cheer"
+      },
+      {
+       "who": "k1",
+       "x": 520,
+       "y": 1665,
+       "scale": 0.62,
+       "pose": "cheer",
+       "phase": 0.7
+      },
+      {
+       "who": "k2",
+       "x": 630,
+       "y": 1668,
+       "scale": 0.55,
+       "pose": "cheer",
+       "phase": 1.9
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       240,
+       1.2
+      ],
+      "to": [
+       20,
+       250,
+       1.28
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "For",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Open",
+        "lit": 1
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "dad",
+       "x": 330,
+       "y": 1660,
+       "pose": "stand"
+      },
+      {
+       "who": "k1",
+       "x": 520,
+       "y": 1665,
+       "scale": 0.62,
+       "pose": "cheer",
+       "phase": 0.7
+      },
+      {
+       "who": "k2",
+       "x": 630,
+       "y": 1668,
+       "scale": 0.55,
+       "pose": "stand",
+       "phase": 1.9
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       330,
+       1.4
+      ],
+      "to": [
+       24,
+       336,
+       1.48
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     }
+    },
+    {
+     "at": "a",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Open",
+        "lit": 1
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "ice cream",
+      "trade": "icecream",
+      "cta": "Open",
+      "accent": "#e0668a",
+      "heroBg": "#fbe3ea",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "a website built for you",
+      "size": 54
+     },
+     "events": [],
+     "lead": 6
+    },
+    {
+     "at": "and#2",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Open",
+        "lit": 1
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "profile",
+      "title": "ice cream",
+      "heroBg": "#fbe3ea",
+      "accent": "#e0668a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "your Google Business Profile completed",
+      "size": 54
+     },
+     "events": []
+    },
+    {
+     "at": "with",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Open",
+        "lit": 1
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "profile",
+      "icon": "doc",
+      "accent": "#e0668a",
+      "rows": [
+       {
+        "label": "services",
+        "ev": "r0"
+       },
+       {
+        "label": "hours",
+        "ev": "r1"
+       },
+       {
+        "label": "areas",
+        "ev": "r2"
+       },
+       {
+        "label": "photos",
+        "ev": "r3"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "services, hours, areas and photos",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "services",
+       "do": "r0"
+      },
+      {
+       "at": "hours",
+       "do": "r1"
+      },
+      {
+       "at": "areas",
+       "do": "r2"
+      },
+      {
+       "at": "photos",
+       "do": "r3"
+      }
+     ]
+    },
+    {
+     "at": "checked",
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -300,
+       1120
+      ],
+      "moonX": 860,
+      "sunX": 300,
+      "sunY": 420,
+      "seed": 23,
+      "shops": [
+       {
+        "x": -360,
+        "w": 520,
+        "trade": "books",
+        "awning": "#5a7a8a",
+        "facade": "#7a7486",
+        "lit": 0
+       },
+       {
+        "id": "ice",
+        "x": 220,
+        "w": 600,
+        "trade": "icecream",
+        "awning": "#f4a6b8",
+        "facade": "#f3e3d3",
+        "doorSign": "Open",
+        "lit": 1
+       },
+       {
+        "x": 880,
+        "w": 480,
+        "trade": "none",
+        "awning": "#8a9a7a",
+        "facade": "#86807a",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       160,
+       280,
+       1.5
+      ],
+      "to": [
+       168,
+       290,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "list",
+      "title": "the same",
+      "icon": "doc",
+      "accent": "#e0668a",
+      "rows": [
+       {
+        "label": "your website",
+        "ev": "r0"
+       },
+       {
+        "label": "your Google profile",
+        "ev": "r1"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.42
+     },
+     "label": {
+      "text": "checked against your website, so both say the same",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "website#3",
+       "do": "r0"
+      },
+      {
+       "at": "same",
+       "do": "r1"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "in": {
+      "type": "push",
+      "dur": 0.5,
+      "focus": [
+       480,
+       860
+      ]
+     },
+     "set": {
+      "tod": "day",
+      "horizon": 1500,
+      "moonX": 760,
+      "moonY": 420,
+      "seed": 27,
+      "tint": "#e0668a",
+      "sunX": 760,
+      "sunY": 520
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     }
+    }
+   ]
+  }
+ ]
+}

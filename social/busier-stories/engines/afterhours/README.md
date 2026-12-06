@@ -124,7 +124,7 @@ More on the `street` (set 10): `nursery: true` is a garden centre (greenhouse, h
 
 Set 11: `van2: {...}` is a second van with its own events `van2:arrive`, `van2:leave` (a van `z` under 1 puts people in front of it). `car.hood: true` lifts the bonnet. `stump: {x, y, z}` is a tree stump on a lawn. The counter takes `variant: "upholstery"` (fabric rolls on a rack, a board of swatches, an armchair on the bench at `caseX`). The study takes `boardKind: "calls"` (a call board instead of sums, for an answering service).
 
-Set 12: the counter takes `variant: "flooring"` (a wall of plank samples, a board of tile and carpet squares, rolls of carpet at the right edge, a laptop on the counter at `caseX`, `laptopOn: false` for dark) and `variant: "butcher"` (white tiles, a rail of sausages and hams, a chalk board with no words, a scale and the order notebook with its pencil at `caseX`); move the wall phone with `phoneX` so it does not cover the planks or the rail. Shop trade `icecream` (three cones in the window under a striped valance).
+Set 12: the counter takes `variant: "flooring"` (a wall of plank samples, a board of tile and carpet squares, rolls of carpet at the right edge, a laptop on the counter at `caseX`, `laptopOn: false` for dark) and `variant: "butcher"` (white tiles, a rail of sausages and hams, a chalk board with no words, a scale and the order notebook with its pencil at `caseX`; for a close shot of the notebook set `nb: 2.4` (its size), `scale: false` and `smudge: true` (one number rubbed out), and aim the camera at about `[caseX - 240, -70, 1.5]`); move the wall phone with `phoneX` so it does not cover the planks or the rail. Shop trade `icecream` (three cones in the window under a striped valance). The `menu` and `order` screens take `kind: "roast"` or `"loaf"`.
 
 ## People
 
@@ -151,7 +151,7 @@ without narration words are drawn as abstract bars.
 | `email` | `from, subject, badge, icon, accent` | `arrive` |
 | `calendar` | `day, entry, sub, accent, added, entry2, sub2, accent2` | `add`, `add2` |
 | `lock` | lock screen notifications (morning summary): `notes: [{ev, icon, title, sub, color}], big, wall1, wall2` | each note's `ev` |
-| `website` | `title, trade ("salon" "sandwich" "mover" "cafe" "heating" "bike" "garden" "chair"), cta, heroBg, accent, chatLabel`; `soon: "two words"` an unfinished page; `draft: true` a site builder, nearly empty `loading: true` a heavy page that never finishes (a grey block, a turning ring, a stuck bar); `blank: true` a white page with one line of error; trade `bike`; `chips: [words]` plain facts under the title; `ctaW` button width, event `cta` presses it. | `chat` (chat launcher pops); draft: `template`, `write` |
+| `website` | `title, trade ("salon" "sandwich" "mover" "cafe" "heating" "bike" "garden" "chair" "floor" "icecream"), cta, heroBg, accent, chatLabel`; `soon: "two words"` an unfinished page; `draft: true` a site builder, nearly empty `loading: true` a heavy page that never finishes (a grey block, a turning ring, a stuck bar); `blank: true` a white page with one line of error; trade `bike`; `chips: [words]` plain facts under the title; `ctaW` button width, event `cta` presses it. | `chat` (chat launcher pops); draft: `template`, `write` |
 | `menu` | the shop's own website menu: `title, items, pickIndex, accent, kind: "cup"` | `add`, `order` |
 | `profile` | a plain "Google profile" style card: `title, heroBg, accent` | |
 | `hours` | the owner's own hours page: `title, sub, row, rowLabel, closed, savedLabel` | `flip` (the day switches to Closed), `save` |

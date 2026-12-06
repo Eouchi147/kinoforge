@@ -1,0 +1,992 @@
+{
+ "duration": 58.266,
+ "words": [
+  {
+   "w": "It",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "Tuesday",
+   "start": 0.62,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "night",
+   "start": 1.1,
+   "end": 1.33,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.35,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.5,
+   "end": 1.62,
+   "beat": 0
+  },
+  {
+   "w": "flooring",
+   "start": 1.64,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "store.",
+   "start": 2.14,
+   "end": 2.75,
+   "beat": 0
+  },
+  {
+   "w": "Greta",
+   "start": 2.77,
+   "end": 3.31,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 3.33,
+   "end": 3.45,
+   "beat": 0
+  },
+  {
+   "w": "closing",
+   "start": 3.42,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "up,",
+   "start": 3.82,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "proud",
+   "start": 4.14,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 4.46,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 4.62,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "website.",
+   "start": 4.78,
+   "end": 5.81,
+   "beat": 0
+  },
+  {
+   "w": "On",
+   "start": 5.83,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 5.98,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "big",
+   "start": 6.14,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "screen",
+   "start": 6.38,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 6.7,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 6.86,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "office,",
+   "start": 7.02,
+   "end": 7.49,
+   "beat": 1
+  },
+  {
+   "w": "it",
+   "start": 7.51,
+   "end": 7.72,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.74,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "beautiful.",
+   "start": 7.9,
+   "end": 8.92,
+   "beat": 1
+  },
+  {
+   "w": "Oak,",
+   "start": 8.94,
+   "end": 9.43,
+   "beat": 1
+  },
+  {
+   "w": "maple,",
+   "start": 9.45,
+   "end": 10.113,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 10.133,
+   "end": 10.273,
+   "beat": 1
+  },
+  {
+   "w": "her",
+   "start": 10.293,
+   "end": 10.513,
+   "beat": 1
+  },
+  {
+   "w": "dog.",
+   "start": 10.533,
+   "end": 11.45,
+   "beat": 1
+  },
+  {
+   "w": "Her",
+   "start": 11.47,
+   "end": 11.59,
+   "beat": 2
+  },
+  {
+   "w": "customers",
+   "start": 11.58,
+   "end": 12.193,
+   "beat": 2
+  },
+  {
+   "w": "are",
+   "start": 12.213,
+   "end": 12.353,
+   "beat": 2
+  },
+  {
+   "w": "not",
+   "start": 12.373,
+   "end": 12.593,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 12.613,
+   "end": 12.753,
+   "beat": 2
+  },
+  {
+   "w": "her",
+   "start": 12.773,
+   "end": 12.97,
+   "beat": 2
+  },
+  {
+   "w": "office.",
+   "start": 12.99,
+   "end": 13.56,
+   "beat": 2
+  },
+  {
+   "w": "They",
+   "start": 13.58,
+   "end": 13.7,
+   "beat": 2
+  },
+  {
+   "w": "are",
+   "start": 13.653,
+   "end": 13.793,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 13.813,
+   "end": 14.0,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.02,
+   "end": 14.14,
+   "beat": 2
+  },
+  {
+   "w": "couch,",
+   "start": 14.133,
+   "end": 14.61,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 14.63,
+   "end": 14.89,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.91,
+   "end": 15.03,
+   "beat": 2
+  },
+  {
+   "w": "phone.",
+   "start": 15.013,
+   "end": 15.84,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 15.86,
+   "end": 15.98,
+   "beat": 3
+  },
+  {
+   "w": "she",
+   "start": 15.973,
+   "end": 16.113,
+   "beat": 3
+  },
+  {
+   "w": "runs",
+   "start": 16.133,
+   "end": 16.433,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.453,
+   "end": 16.64,
+   "beat": 3
+  },
+  {
+   "w": "free",
+   "start": 16.66,
+   "end": 16.833,
+   "beat": 3
+  },
+  {
+   "w": "audit.",
+   "start": 16.853,
+   "end": 17.63,
+   "beat": 3
+  },
+  {
+   "w": "Twenty",
+   "start": 17.65,
+   "end": 18.12,
+   "beat": 3
+  },
+  {
+   "w": "seven",
+   "start": 18.14,
+   "end": 18.345,
+   "beat": 3
+  },
+  {
+   "w": "checks,",
+   "start": 18.365,
+   "end": 18.78,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 18.8,
+   "end": 18.985,
+   "beat": 3
+  },
+  {
+   "w": "about",
+   "start": 19.005,
+   "end": 19.41,
+   "beat": 3
+  },
+  {
+   "w": "fifteen",
+   "start": 19.43,
+   "end": 19.785,
+   "beat": 3
+  },
+  {
+   "w": "seconds.",
+   "start": 19.805,
+   "end": 20.66,
+   "beat": 3
+  },
+  {
+   "w": "In",
+   "start": 20.68,
+   "end": 20.92,
+   "beat": 4
+  },
+  {
+   "w": "plain",
+   "start": 20.94,
+   "end": 21.225,
+   "beat": 4
+  },
+  {
+   "w": "words:",
+   "start": 21.245,
+   "end": 21.85,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 21.87,
+   "end": 22.025,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 22.045,
+   "end": 22.185,
+   "beat": 4
+  },
+  {
+   "w": "phone,",
+   "start": 22.205,
+   "end": 22.665,
+   "beat": 4
+  },
+  {
+   "w": "this",
+   "start": 22.685,
+   "end": 22.905,
+   "beat": 4
+  },
+  {
+   "w": "page",
+   "start": 22.925,
+   "end": 23.225,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 23.245,
+   "end": 23.465,
+   "beat": 4
+  },
+  {
+   "w": "slow.",
+   "start": 23.485,
+   "end": 24.15,
+   "beat": 4
+  },
+  {
+   "w": "And",
+   "start": 24.17,
+   "end": 24.29,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.285,
+   "end": 24.505,
+   "beat": 4
+  },
+  {
+   "w": "number",
+   "start": 24.525,
+   "end": 24.825,
+   "beat": 4
+  },
+  {
+   "w": "cannot",
+   "start": 24.845,
+   "end": 25.305,
+   "beat": 4
+  },
+  {
+   "w": "be",
+   "start": 25.325,
+   "end": 25.465,
+   "beat": 4
+  },
+  {
+   "w": "tapped.",
+   "start": 25.485,
+   "end": 25.79,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 25.81,
+   "end": 26.17,
+   "beat": 5
+  },
+  {
+   "w": "tries",
+   "start": 26.19,
+   "end": 27.26,
+   "beat": 5
+  },
+  {
+   "w": "it.",
+   "start": 27.28,
+   "end": 27.4,
+   "beat": 5
+  },
+  {
+   "w": "Pinch,",
+   "start": 27.3,
+   "end": 28.016,
+   "beat": 5
+  },
+  {
+   "w": "zoom,",
+   "start": 28.036,
+   "end": 28.416,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 28.436,
+   "end": 28.576,
+   "beat": 5
+  },
+  {
+   "w": "copy",
+   "start": 28.596,
+   "end": 28.976,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.996,
+   "end": 29.136,
+   "beat": 5
+  },
+  {
+   "w": "number",
+   "start": 29.156,
+   "end": 29.376,
+   "beat": 5
+  },
+  {
+   "w": "by",
+   "start": 29.396,
+   "end": 29.616,
+   "beat": 5
+  },
+  {
+   "w": "hand.",
+   "start": 29.636,
+   "end": 30.33,
+   "beat": 5
+  },
+  {
+   "w": "Nobody",
+   "start": 30.35,
+   "end": 30.816,
+   "beat": 6
+  },
+  {
+   "w": "had",
+   "start": 30.836,
+   "end": 30.976,
+   "beat": 6
+  },
+  {
+   "w": "told",
+   "start": 30.996,
+   "end": 31.296,
+   "beat": 6
+  },
+  {
+   "w": "her.",
+   "start": 31.316,
+   "end": 31.81,
+   "beat": 6
+  },
+  {
+   "w": "Customers",
+   "start": 31.83,
+   "end": 32.416,
+   "beat": 6
+  },
+  {
+   "w": "do",
+   "start": 32.436,
+   "end": 32.576,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 32.596,
+   "end": 32.816,
+   "beat": 6
+  },
+  {
+   "w": "complain",
+   "start": 32.836,
+   "end": 33.216,
+   "beat": 6
+  },
+  {
+   "w": "about",
+   "start": 33.236,
+   "end": 33.376,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 33.396,
+   "end": 33.536,
+   "beat": 6
+  },
+  {
+   "w": "website.",
+   "start": 33.556,
+   "end": 34.23,
+   "beat": 6
+  },
+  {
+   "w": "They",
+   "start": 34.25,
+   "end": 34.416,
+   "beat": 6
+  },
+  {
+   "w": "leave.",
+   "start": 34.436,
+   "end": 35.38,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 35.4,
+   "end": 35.574,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 35.594,
+   "end": 36.19,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 36.21,
+   "end": 36.454,
+   "beat": 7
+  },
+  {
+   "w": "cannot",
+   "start": 36.474,
+   "end": 36.9,
+   "beat": 7
+  },
+  {
+   "w": "fix",
+   "start": 36.92,
+   "end": 37.254,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 37.274,
+   "end": 37.414,
+   "beat": 7
+  },
+  {
+   "w": "nobody",
+   "start": 37.434,
+   "end": 37.894,
+   "beat": 7
+  },
+  {
+   "w": "tells",
+   "start": 37.914,
+   "end": 38.134,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 38.154,
+   "end": 38.6,
+   "beat": 7
+  },
+  {
+   "w": "So",
+   "start": 38.62,
+   "end": 38.854,
+   "beat": 7
+  },
+  {
+   "w": "ask.",
+   "start": 38.874,
+   "end": 39.79,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 39.81,
+   "end": 39.974,
+   "beat": 8
+  },
+  {
+   "w": "would",
+   "start": 39.994,
+   "end": 40.38,
+   "beat": 8
+  },
+  {
+   "w": "fifteen",
+   "start": 40.4,
+   "end": 40.694,
+   "beat": 8
+  },
+  {
+   "w": "seconds",
+   "start": 40.714,
+   "end": 41.094,
+   "beat": 8
+  },
+  {
+   "w": "say",
+   "start": 41.114,
+   "end": 41.254,
+   "beat": 8
+  },
+  {
+   "w": "about",
+   "start": 41.274,
+   "end": 41.494,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 41.514,
+   "end": 41.634,
+   "beat": 8
+  },
+  {
+   "w": "website?",
+   "start": 41.594,
+   "end": 42.59,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 42.61,
+   "end": 42.73,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 42.68,
+   "end": 42.86,
+   "beat": 8
+  },
+  {
+   "w": "flooring",
+   "start": 42.88,
+   "end": 43.3,
+   "beat": 8
+  },
+  {
+   "w": "store,",
+   "start": 43.32,
+   "end": 43.75,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 43.77,
+   "end": 44.42,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 44.44,
+   "end": 44.58,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 44.6,
+   "end": 44.98,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 45.0,
+   "end": 45.5,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 45.52,
+   "end": 45.73,
+   "beat": 8
+  },
+  {
+   "w": "free",
+   "start": 45.75,
+   "end": 45.94,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 45.96,
+   "end": 46.42,
+   "beat": 8
+  },
+  {
+   "w": "audit,",
+   "start": 46.44,
+   "end": 47.02,
+   "beat": 8
+  },
+  {
+   "w": "twenty",
+   "start": 47.04,
+   "end": 47.5,
+   "beat": 8
+  },
+  {
+   "w": "seven",
+   "start": 47.52,
+   "end": 47.7,
+   "beat": 8
+  },
+  {
+   "w": "checks",
+   "start": 47.72,
+   "end": 48.02,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 48.04,
+   "end": 48.18,
+   "beat": 8
+  },
+  {
+   "w": "about",
+   "start": 48.2,
+   "end": 48.61,
+   "beat": 8
+  },
+  {
+   "w": "fifteen",
+   "start": 48.63,
+   "end": 48.9,
+   "beat": 8
+  },
+  {
+   "w": "seconds,",
+   "start": 48.92,
+   "end": 49.56,
+   "beat": 8
+  },
+  {
+   "w": "no",
+   "start": 49.58,
+   "end": 49.97,
+   "beat": 8
+  },
+  {
+   "w": "email",
+   "start": 49.99,
+   "end": 50.37,
+   "beat": 8
+  },
+  {
+   "w": "needed,",
+   "start": 50.39,
+   "end": 50.85,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 50.87,
+   "end": 51.01,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 51.03,
+   "end": 51.15,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 51.11,
+   "end": 51.57,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 51.59,
+   "end": 51.89,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 51.91,
+   "end": 52.05,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 52.07,
+   "end": 52.46,
+   "beat": 8
+  },
+  {
+   "w": "fast",
+   "start": 52.48,
+   "end": 52.85,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 52.87,
+   "end": 53.09,
+   "beat": 8
+  },
+  {
+   "w": "phones.",
+   "start": 53.11,
+   "end": 53.78,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 53.8,
+   "end": 55.0,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "a flooring store at night, plank samples on the wall, Greta at the counter with a laptop, clock, tag Example"
+   },
+   "end": 5.83
+  },
+  {
+   "i": 1,
+   "start": 5.83,
+   "word0": 16,
+   "v": {
+    "show": "the laptop: a wide handsome page with wood planks and a dog"
+   },
+   "end": 11.47
+  },
+  {
+   "i": 2,
+   "start": 11.47,
+   "word0": 31,
+   "v": {
+    "show": "a living room: a customer on a couch with a phone"
+   },
+   "end": 15.86
+  },
+  {
+   "i": 3,
+   "start": 15.86,
+   "word0": 46,
+   "v": {
+    "show": "her phone: a list of checks ticking through, a counter of seconds"
+   },
+   "end": 20.68
+  },
+  {
+   "i": 4,
+   "start": 20.68,
+   "word0": 59,
+   "v": {
+    "show": "the audit list: two lines marked"
+   },
+   "end": 25.81
+  },
+  {
+   "i": 5,
+   "start": 25.81,
+   "word0": 75,
+   "v": {
+    "show": "Greta squinting at her phone, the tiny page"
+   },
+   "end": 30.35
+  },
+  {
+   "i": 6,
+   "start": 30.35,
+   "word0": 86,
+   "v": {
+    "show": "the couch customer puts the phone down and walks off"
+   },
+   "end": 35.4
+  },
+  {
+   "i": 7,
+   "start": 35.4,
+   "word0": 99,
+   "v": {
+    "show": "night sky, the lesson card"
+   },
+   "end": 39.81
+  },
+  {
+   "i": 8,
+   "start": 39.81,
+   "word0": 110,
+   "v": {
+    "show": "feature visuals: the free audit, the checks, the website fast on a phone; then the Busier lockup"
+   },
+   "end": 55.466
+  }
+ ],
+ "hook": "She thought her website was fine. It took fifteen seconds to see what her customers saw.",
+ "series": "After hours",
+ "title": "Fifteen seconds",
+ "end": {}
+}

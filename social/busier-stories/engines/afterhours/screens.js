@@ -449,7 +449,7 @@ function order(S, o, k) {
   line(44, 128, SW - 44, 128, UI.line, 2);
   for (let i = 0; i < (o.items || 2); i++) {
     const iy = 158 + i * 92;
-    fillRR(44, iy, 70, 70, 18, '#fbf1e2'); if (o.kind === 'cup') cupIcon(79, iy + 40, 0.5, acc); else icon('sandwich', 79, iy + 36, 40, '#d9a54f');
+    fillRR(44, iy, 70, 70, 18, '#fbf1e2'); if (o.kind === 'cup') cupIcon(79, iy + 40, 0.5, acc); else if (o.kind === 'roast' || o.kind === 'loaf') foodIcon(79, iy + 36, 0.52, o.kind); else icon('sandwich', 79, iy + 36, 40, '#d9a54f');
     bars(134, iy + 16, [180, 120], 12, 14, '#dcd8ce');
   }
   const done = cfT >= 0.18;
@@ -636,6 +636,12 @@ function website(S, o, k) {
     fillRR(-90, -232, 180, 172, 34, acc); fillRR(-72, -216, 144, 126, 24, shade(acc, 0.1));
     fillRR(-116, -142, 44, 118, 18, shade(acc, -0.1)); fillRR(72, -142, 44, 118, 18, shade(acc, -0.1));
     fillRR(-82, -94, 164, 50, 18, shade(acc, 0.18)); fillRR(-102, -50, 204, 24, 8, shade(acc, -0.2)); c.restore();
+  } else if (o.trade === 'floor') {
+    // sample planks, side by side
+    ['#c9a06a', '#a8743f', '#e0c08e', '#7a5236', '#b98a52'].forEach((col, i) => { fillRR(SW / 2 - 190 + i * 78, 214 + (i % 2) * 22, 68, 196, 8, col); line(SW / 2 - 180 + i * 78, 300 + (i % 2) * 40, SW / 2 - 132 + i * 78, 300 + (i % 2) * 40, shade(col, -0.16), 3); });
+  } else if (o.trade === 'icecream') {
+    // three cones
+    ['#f4a6b8', '#f2e2b0', '#9ad4c0'].forEach((sc, i) => { const x = SW / 2 - 130 + i * 130; poly([x - 36, 306, x + 36, 306, x, 430], '#d9a25f'); circle(x, 276, 46, sc); circle(x - 14, 262, 10, '#ffffff'); });
   } else if (o.trade === 'bike') {
     // a bicycle
     c.save(); c.translate(SW / 2, 418); c.strokeStyle = '#2b2f3c'; c.lineWidth = 12;
@@ -687,6 +693,13 @@ function cupIcon(x, y, k, col) {
   c.restore();
 }
 // menu: the shop's own website with its menu; o.title, o.items; events add, order (placed)
+// a roast on a plate (`kind: "roast"`) or a loaf (`kind: "loaf"`) for the menu and the order ticket
+function foodIcon(x, y, s, kind) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  if (kind === 'loaf') { fillRR(-46, -28, 92, 54, 27, '#d9a25f'); for (const d of [-22, 0, 22]) line(d - 6, -20, d + 6, -2, '#b9844a', 5); }
+  else { c.fillStyle = '#e6dfd2'; ellipse(0, 22, 54, 10); c.fill(); c.fillStyle = '#c9803f'; ellipse(-4, -4, 40, 26); c.fill(); c.fillStyle = '#dba05c'; ellipse(-14, -12, 16, 9); c.fill(); line(30, -6, 48, -24, '#c9803f', 12); circle(50, -26, 7, '#fbf6ec'); }
+  c.restore();
+}
 function menu(S, o, k) {
   const t = S.t, adT = S.since('add'), orT = S.since('order');
   const acc = o.accent || '#d9624a';
@@ -700,7 +713,7 @@ function menu(S, o, k) {
     const y = 300 + i * 170;
     fillRR(24, y, SW - 48, 150, 24, '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(24, y, SW - 48, 150, 24); c.stroke();
     fillRR(40, y + 16, 118, 118, 20, '#fbf1e2');
-    if (o.kind === 'cup') cupIcon(99, y + 84, 0.7 + i * 0.12, acc); else {
+    if (o.kind === 'cup') cupIcon(99, y + 84, 0.7 + i * 0.12, acc); else if (o.kind === 'roast' || o.kind === 'loaf') foodIcon(99, y + 78, 0.9, o.kind); else {
       c.fillStyle = '#e6b866'; ellipse(99, y + 66, 44, 20); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(99, y + 76, 46, 6); c.fill(); c.fillStyle = ['#d9624a', '#f2d36b', '#c9805a'][i % 3]; ellipse(99, y + 84, 42, 6); c.fill(); c.fillStyle = '#d9a54f'; ellipse(99, y + 96, 44, 11); c.fill();
     }
     bars(178, y + 40, [150, 110], 12, 16, '#dcd8ce');

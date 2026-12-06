@@ -1568,20 +1568,23 @@ function butcherWall(P) {
   const tile = tc('#2f3340', '#d8d2c6', '#f1ede4', tod), grout = shade(tile, -0.1);
   fillRR(90, 330, 1080, 380, 0, tile); for (let x = 90; x <= 1170; x += 90) line(x, 330, x, 710, grout, 3); for (let y = 330; y <= 710; y += 76) line(90, y, 1170, y, grout, 3);
   line(90, 330, 1170, 330, tc('#3a2c28', '#8a3a34', '#a8433f', tod), 14);
-  line(120, 400, 700, 400, '#8d97a3', 8);
-  for (let i = 0; i < 6; i++) { const x = 160 + i * 96, sw = Math.sin(t * 1.2 + i) * 0.03; c.save(); c.translate(x, 400); c.rotate(sw); line(0, 0, 0, 30, '#8d97a3', 5);
-    if (i % 3 === 2) { const ham = tc('#4a2a2a', '#a8554a', '#c46a5a', tod); ellipse(0, 120, 46, 80, ham); fillRR(-10, 30, 20, 30, 6, tc('#5a4a3a', '#d9c7a6', '#efe2c8', tod)); ellipse(-12, 110, 14, 40, shade(ham, 0.12)); }
+  line(120, 400, 620, 400, '#8d97a3', 8);
+  for (let i = 0; i < 5; i++) { const x = 160 + i * 100, sw = Math.sin(t * 1.2 + i) * 0.03; c.save(); c.translate(x, 400); c.rotate(sw); line(0, 0, 0, 30, '#8d97a3', 5);
+    if (i % 3 === 1) { const ham = tc('#4a2a2a', '#a8554a', '#c46a5a', tod); ellipse(0, 120, 46, 80, ham); fillRR(-10, 30, 20, 30, 6, tc('#5a4a3a', '#d9c7a6', '#efe2c8', tod)); ellipse(-12, 110, 14, 40, shade(ham, 0.12)); }
     else { const sau = tc('#4a2420', '#9a4034', '#b5503f', tod); for (let j = 0; j < 3; j++) { fillRR(-14, 34 + j * 66, 28, 60, 14, sau); line(-10, 34 + j * 66, 10, 34 + j * 66, '#efe2c8', 3); } }
     c.restore(); }
-  fillRR(780, 370, 340, 250, 12, tc('#1c2028', '#2b3038', '#333a44', tod)); bars(812, 410, [220, 160, 250, 190], 12, 34, rgba('#f3ead6', 0.75));
-  for (let i = 0; i < 4; i++) circle(1090, 416 + i * 46, 7, rgba('#e2ad4b', 0.9));
+  fillRR(830, 370, 300, 250, 12, tc('#1c2028', '#2b3038', '#333a44', tod)); bars(858, 410, [180, 130, 200, 150], 12, 34, rgba('#f3ead6', 0.75));
+  for (let i = 0; i < 4; i++) circle(1096, 416 + i * 46, 7, rgba('#e2ad4b', 0.9));
 }
 // its counter top: a scale, and the order notebook with its pencil
 function butcherBench(P, gx, cy) {
-  fillRR(gx + 10, cy - 30, 150, 30, 8, '#c9ced6'); fillRR(gx + 76, cy - 56, 18, 28, 2, '#8d97a3'); circle(gx + 85, cy - 110, 58, '#fbf6ec');
-  c.strokeStyle = '#8d97a3'; c.lineWidth = 6; c.beginPath(); c.arc(gx + 85, cy - 110, 58, 0, TAU); c.stroke(); line(gx + 85, cy - 110, gx + 110, cy - 142, '#d9483b', 5); circle(gx + 85, cy - 110, 6, '#2b2f3c');
-  c.save(); c.translate(gx + 300, cy - 4); c.transform(1, 0, -0.3, 0.55, 0, 0); fillRR(-90, -110, 180, 130, 6, '#fbf6ec'); line(0, -110, 0, 20, '#c9bfae', 4); bars(-78, -92, [64, 50, 70, 44, 60], 6, 16, '#9aa4ae'); bars(12, -92, [60, 70, 40, 66], 6, 16, '#9aa4ae'); c.restore();
-  c.save(); c.translate(gx + 410, cy - 10); c.rotate(-0.5); fillRR(-50, -5, 100, 10, 3, '#e2ad4b'); poly([50, -5, 66, 0, 50, 5], '#2b2f3c'); c.restore();
+  const s = P.set, nb = s.nb || 1, fy = nb > 1 ? 0.85 : 0.55;
+  if (s.scale !== false) { fillRR(gx + 10, cy - 30, 150, 30, 8, '#c9ced6'); fillRR(gx + 76, cy - 56, 18, 28, 2, '#8d97a3'); circle(gx + 85, cy - 110, 58, '#fbf6ec');
+    c.strokeStyle = '#8d97a3'; c.lineWidth = 6; c.beginPath(); c.arc(gx + 85, cy - 110, 58, 0, TAU); c.stroke(); line(gx + 85, cy - 110, gx + 110, cy - 142, '#d9483b', 5); circle(gx + 85, cy - 110, 6, '#2b2f3c'); }
+  c.save(); c.translate(gx + 300, cy - 4); c.scale(nb, nb); c.transform(1, 0, -0.3, fy, 0, 0); fillRR(-94, -114, 188, 138, 8, '#7a5a44'); fillRR(-90, -110, 180, 130, 6, '#fbf6ec'); line(0, -110, 0, 20, '#c9bfae', 4); bars(-78, -92, [64, 50, 70, 44, 60], 6, 16, '#9aa4ae'); bars(12, -92, [60, 70, 40, 66], 6, 16, '#9aa4ae');
+  if (s.smudge) { ellipse(62, -37, 22, 9, rgba('#2b2f3c', 0.5)); ellipse(54, -33, 14, 6, rgba('#2b2f3c', 0.4)); }
+  c.restore();
+  c.save(); c.translate(gx + 300 + 110 * nb, cy - 10); c.scale(nb, nb); c.rotate(-0.5); fillRR(-50, -5, 100, 10, 3, '#e2ad4b'); poly([50, -5, 66, 0, 50, 5], '#2b2f3c'); c.restore();
 }
 const WALLS = { pest: pestWall, upholstery: upholWall, flooring: flooringWall, butcher: butcherWall }, BENCH = { pest: pestBench, upholstery: upholBench, flooring: flooringBench, butcher: butcherBench };
 // a repair shop wall: a slate where test calls are tallied (events `tally:1`, `tally:4`, `tally:7`, `tally:10`, or
