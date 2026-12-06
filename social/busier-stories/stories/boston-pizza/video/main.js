@@ -1,0 +1,24 @@
+// main.js (copied from stories/dollar-shave/video/main.js, fonts changed): boots the page for harness/render.cjs (window.KF contract). Loads timeline.json and the fonts first, then
+// builds the film. ?mode=sheet shows the model sheet (sheet.js), ?raw=1 skips the film pass.
+import { makeTL } from './tl.js';
+const q = new URLSearchParams(location.search);
+const W = +(q.get('w') || 1080), H = +(q.get('h') || 1920);
+const cv = document.createElement('canvas'); cv.width = W; cv.height = H; document.body.appendChild(cv);
+const FS = '/harness/node_modules/@fontsource/';
+const FONTS = [
+  ['Oswald', FS + 'oswald/files/oswald-latin-700-normal.woff2', { weight: '700' }],
+  ['Oswald', FS + 'oswald/files/oswald-latin-500-normal.woff2', { weight: '500' }],
+  ['Bangers', FS + 'bangers/files/bangers-latin-400-normal.woff2', { weight: '400' }],
+  ['IM Fell English', FS + 'im-fell-english/files/im-fell-english-latin-400-italic.woff2', { weight: '400', style: 'italic' }],
+  ['Instrument Sans', '/social/busier-stories/fonts/instrument-sans-latin-wght-normal.woff2', { weight: '400 700' }],
+]
+await Promise.all(FONTS.map(async ([fam, url, d]) => { const f = new FontFace(fam, `url(${url})`, d); await f.load(); document.fonts.add(f); }));
+await document.fonts.ready;
+const T = await (await fetch('../timeline.json')).json();
+const tl = makeTL(T);
+const mode = q.get('mode') || 'film';
+const mod = await import(mode === 'sheet' ? './sheet.js' : './scene.js');
+const film = await mod.create(cv, W, H, q, tl);
+if (tl.missing.length) throw new Error('timeline words not found: ' + tl.missing.join(', '));
+window.KF = { width: W, height: H, fps: 30, duration: T.duration, canvas: cv, render: (i, t) => film.render(i, t) };
+window.KF_READY = true;
