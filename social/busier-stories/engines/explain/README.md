@@ -30,11 +30,6 @@ Samples (6 Dec): `zf-google-profile`, `fw-landscaper-front-door`, `mf-reviews-no
 `oa-plumber-under-sink`. Plans are written by a small Python generator (one dict per story); a new episode of a series
 is a new script plus a new plan with the same kinds.
 
-## A still of one frame can come out empty
-
-`ahstills.cjs` renders the first frame after the page loads before the engine is warm, so a run with a single `--times`
-value gives a blank background. Always ask for a throwaway early time first (`--times 1,<the time you want>`).
-
 ## Where the closing feature list can be read
 
 The `features` scene fades into `lockup` well before the `lockup` mark (the mark is the spoken `busier.ca`). Read the
