@@ -19,7 +19,8 @@
    {
     "who": "ai",
     "voice": "matilda",
-    "text": "Hi, you've reached Halden Barber Co.. I'm the AI assistant, and this call is recorded. How can I help?"
+    "text": "Hi, you've reached Halden Barber Co. I'm the AI assistant, and this call is recorded. How can I help?",
+    "say": "Hi, you've reached Halden Barber Co.. I'm the AI assistant, and this call is recorded. How can I help?"
    },
    {
     "who": "caller",
@@ -102,7 +103,7 @@
    {
     "file": "audio/dialogue/line0.mp3",
     "start": 1.63,
-    "text": "Hi, you've reached Halden Barber Co.. I'm the AI assistant, and this call is recorded. How can I help?"
+    "text": "Hi, you've reached Halden Barber Co. I'm the AI assistant, and this call is recorded. How can I help?"
    },
    {
     "file": "audio/dialogue/line1.mp3",
@@ -216,7 +217,7 @@
    "who": "ai",
    "start": 1.63,
    "end": 8.161,
-   "text": "Hi, you've reached Halden Barber Co.. I'm the AI assistant, and this call is recorded. How can I help?",
+   "text": "Hi, you've reached Halden Barber Co. I'm the AI assistant, and this call is recorded. How can I help?",
    "words": [
     {
      "w": "Hi,",
@@ -244,7 +245,7 @@
      "end": 3.425
     },
     {
-     "w": "Co..",
+     "w": "Co.",
      "start": 3.425,
      "end": 3.53
     },

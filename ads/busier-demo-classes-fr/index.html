@@ -183,6 +183,25 @@ function buildCaptions() {
       cur.push(i); const nx = cap.words[i + 1];
       if (!nx || (/[.!?]$/.test(w.w) && nx.start - w.end >= 0.45)) { groups.push(cur); cur = []; }
     });
+    // tall: a page that needs more than MAXL lines at 100 px is split where the voice breathes (a sentence end, then a
+    // comma, near the middle), so no page drops to small type
+    if (TALL) {
+      const wOf = (i) => widthAt100(cap.words[i].w.replace(/'/g, '\u2019'), 'font-weight:650;letter-spacing:-.025em;');
+      const nLines = (idx, s) => { const k = s / 100; let L = 1, w = 0;
+        idx.forEach((i, j) => { const add = wOf(i) * k + (j ? GAP * s : 0); if (j && w + add > MAXW) { L++; w = wOf(i) * k; } else w += add; }); return L; };
+      const split = (idx) => {
+        if (idx.length < 4 || nLines(idx, 100) <= MAXL) return [idx];
+        let best = null;
+        for (let c = 2; c <= idx.length - 2; c++) {
+          const a = cap.words[idx[c - 1]], b = cap.words[idx[c]], gap = b.start - a.end; if (gap < 0.12 && !/[.!?,;:]$/.test(a.w)) continue;
+          const sc = Math.abs(c - idx.length / 2) - (/[.!?]$/.test(a.w) ? 4 : /[,;:]$/.test(a.w) ? 2.5 : 0) - gap * 3;
+          if (!best || sc < best.sc) best = { c, sc };
+        }
+        if (!best) return [idx];
+        return [...split(idx.slice(0, best.c)), ...split(idx.slice(best.c))].map((g, j, arr) => { if (j < arr.length - 1) g.cut = true; return g; });
+      };
+      const sg = []; groups.forEach((g) => sg.push(...split(g))); groups.length = 0; groups.push(...sg);
+    }
     groups.forEach((idx, gi) => {
       const ws = idx.map((i) => widthAt100(cap.words[i].w.replace(/'/g, '\u2019'), 'font-weight:650;letter-spacing:-.025em;'));
       const sentEnd = idx.map((i) => /[.!?]$/.test(cap.words[i].w));
@@ -220,7 +239,14 @@ function buildCaptions() {
       const WIPE = 0.14; let tOut;
       if (!nxtWord) tOut = Infinity;                                   // the last page is held until the hang-up cut
       else tOut = Math.max(last + 0.04, Math.min(last + 0.26, nxtWord.start - WIPE - 0.05));
-      pages.push({ el, who: cap.who, words: wrec, tIn: first, tOut, wipe: WIPE, size });
+      let wipe = WIPE, stag = 1;
+      if (idx.cut) {   // a split page: wipe out fast so it is gone before the next page's first word
+        const g = Math.max(0, nxtWord.start - last), ms = (lines.length - 1) * 0.04 + (wrec.length - 1) * 0.006;
+        wipe = Math.max(0.05, Math.min(WIPE, g * 0.5));
+        tOut = Math.max(first + 0.3, Math.min(last + 0.01, nxtWord.start - wipe - 0.02));
+        stag = ms > 0 ? Math.max(0, Math.min(1, (nxtWord.start - 0.02 - wipe - tOut) / ms)) : 0;
+      }
+      pages.push({ el, who: cap.who, words: wrec, tIn: first, tOut, wipe, stag, size });
     });
   });
 }
@@ -336,7 +362,7 @@ function draw(t) {
       const hold = Math.max(w.end, w.start + 0.14);
       const a = ease.outCubic(c01(dt / 0.05)) * (1 - ease.outCubic(c01((t - hold) / 0.11)));
       sc *= 1 + 0.035 * a;
-      const po = ease.inCubic(c01((t - (pg.tOut + wr.line * 0.04 + wr.k * 0.006)) / pg.wipe));
+      const po = ease.inCubic(c01((t - (pg.tOut + (wr.line * 0.04 + wr.k * 0.006) * pg.stag)) / pg.wipe));
       y -= po * 90; op *= 1 - po;
       el.style.opacity = op.toFixed(3);
       el.style.transform = `translate3d(0,${y.toFixed(2)}px,0) scale(${sc.toFixed(4)})`;

@@ -84,6 +84,26 @@ html, body { margin:0; background:#000; overflow:hidden; }
 #etag .w { display:inline-block; will-change:transform; }
 #eurl { position:absolute; left:0; right:0; top:872px; text-align:center; font:600 46px/1 Mono, monospace; color:var(--accent); letter-spacing:.02em; }
 #flash { position:absolute; inset:0; background:#9cc4ff; opacity:0; pointer-events:none; }
+/* tall (9:16, 1080x1920) for phones, Reels and /try: everything inside the Reels safe area (top 200, bottom 420, sides 60) */
+#stage.tall { width:1080px; height:1920px; }
+#stage.tall #clock { top:530px; font-size:170px; }
+#stage.tall #ph { left:440px; top:860px; }
+#stage.tall #inc { top:1150px; }
+#stage.tall #biz { top:1212px; font-size:74px; padding:0 60px; line-height:1.08; }
+#stage.tall #chip { left:60px; top:210px; }
+#stage.tall #sig { left:440px; top:699px; }
+#stage.tall #wave { left:60px; top:1390px; width:960px; height:99px; }
+#stage.tall #card { left:60px; top:1360px; width:960px; height:190px; gap:24px; padding:0 26px 0 24px; border-radius:36px; }
+#stage.tall #card .ct { width:104px; height:104px; border-radius:26px; }
+#stage.tall #card .c1 { font-size:54px; }
+#stage.tall #card .c2 { font-size:32px; line-height:1.15; margin-top:10px; }
+#stage.tall #card .cp { height:70px; font-size:34px; padding:0 26px 0 18px; gap:10px; }
+#stage.tall .sup .sb { padding:0 60px; }
+#stage.tall #eglow { left:-210px; top:390px; }
+#stage.tall #eshock, #stage.tall #elogo { left:390px; top:580px; }
+#stage.tall #ename { top:900px; font-size:190px; }
+#stage.tall #etag { top:1150px; font-size:60px; padding:0 70px; line-height:1.18; text-wrap:balance; }
+#stage.tall #eurl { top:1350px; }
 </style></head><body>
 <div id="stage">
   <div id="cam">
@@ -153,7 +173,7 @@ document.body.appendChild(probe);
 const widthAt100 = (text, css) => { probe.innerHTML = `<span style="display:inline-block;font-size:100px;${css}">${text}</span>`; return probe.firstChild.getBoundingClientRect().width; };
 
 // ------------------------------------------------------------------ captions: pages of at most two lines, from the aligned words
-const MAXW = 1640, CY = 522, LH = 1.05, GAP = 0.26;   // 1640: leaves the 96 px margin even at the end-of-call camera push
+let MAXW = 1640, CY = 522, MAXL = 2, SW = 1920, SH = 1080, TALL = false; const LH = 1.05, GAP = 0.26;   // wide: 1640 leaves the 96 px margin even at the end-of-call camera push; tall values set in boot
 function buildCaptions() {
   const host = $('#caps'); const hang = C.hangup;
   CAPS.forEach((cap, li) => {
@@ -163,12 +183,39 @@ function buildCaptions() {
       cur.push(i); const nx = cap.words[i + 1];
       if (!nx || (/[.!?]$/.test(w.w) && nx.start - w.end >= 0.45)) { groups.push(cur); cur = []; }
     });
+    // tall: a page that needs more than MAXL lines at 100 px is split where the voice breathes (a sentence end, then a
+    // comma, near the middle), so no page drops to small type
+    if (TALL) {
+      const wOf = (i) => widthAt100(cap.words[i].w.replace(/'/g, '\u2019'), 'font-weight:650;letter-spacing:-.025em;');
+      const nLines = (idx, s) => { const k = s / 100; let L = 1, w = 0;
+        idx.forEach((i, j) => { const add = wOf(i) * k + (j ? GAP * s : 0); if (j && w + add > MAXW) { L++; w = wOf(i) * k; } else w += add; }); return L; };
+      const split = (idx) => {
+        if (idx.length < 4 || nLines(idx, 100) <= MAXL) return [idx];
+        let best = null;
+        for (let c = 2; c <= idx.length - 2; c++) {
+          const a = cap.words[idx[c - 1]], b = cap.words[idx[c]], gap = b.start - a.end; if (gap < 0.12 && !/[.!?,;:]$/.test(a.w)) continue;
+          const sc = Math.abs(c - idx.length / 2) - (/[.!?]$/.test(a.w) ? 4 : /[,;:]$/.test(a.w) ? 2.5 : 0) - gap * 3;
+          if (!best || sc < best.sc) best = { c, sc };
+        }
+        if (!best) return [idx];
+        return [...split(idx.slice(0, best.c)), ...split(idx.slice(best.c))].map((g, j, arr) => { if (j < arr.length - 1) g.cut = true; return g; });
+      };
+      const sg = []; groups.forEach((g) => sg.push(...split(g))); groups.length = 0; groups.push(...sg);
+    }
     groups.forEach((idx, gi) => {
       const ws = idx.map((i) => widthAt100(cap.words[i].w.replace(/'/g, '\u2019'), 'font-weight:650;letter-spacing:-.025em;'));
       const sentEnd = idx.map((i) => /[.!?]$/.test(cap.words[i].w));
       const n = idx.length, lw = (a, b) => { let s = 0; for (let i = a; i < b; i++) s += ws[i]; return s + GAP * 100 * (b - a - 1); };
       let size = 96, lines = [idx.map((_, i) => i)];
-      if (n === 1) { size = Math.min(236, MAXW / (ws[0] / 100)); }
+      if (n === 1) { size = Math.min(TALL ? 190 : 236, MAXW / (ws[0] / 100)); }
+      else if (TALL) {
+        for (let s = 128; s >= 76; s -= 2) {
+          const k = s / 100, out = []; let cur = [], w = 0;
+          for (let i = 0; i < n; i++) { const add = ws[i] * k + (cur.length ? GAP * s : 0);
+            if (cur.length && w + add > MAXW) { out.push(cur); cur = [i]; w = ws[i] * k; } else { cur.push(i); w += add; } }
+          out.push(cur); size = s; lines = out; if (out.length <= MAXL) break;
+        }
+      }
       else {
         for (let s = 140; s >= 96; s -= 2) {
           const k = s / 100, fits = (w) => w * k <= MAXW;
@@ -178,7 +225,7 @@ function buildCaptions() {
           if (best) { size = s; lines = [idx.slice(0, best.c).map((_, i) => i), idx.slice(best.c).map((_, i) => i + best.c)]; break; }
         }
       }
-      const el = document.createElement('div'); el.className = 'pg'; el.style.fontSize = size + 'px';
+      const el = document.createElement('div'); el.className = 'pg'; el.style.fontSize = size + 'px'; el.style.width = SW + 'px';
       el.style.top = (CY - lines.length * size * LH / 2) + 'px';
       const wrec = [];
       lines.forEach((ln, lj) => {
@@ -192,7 +239,14 @@ function buildCaptions() {
       const WIPE = 0.14; let tOut;
       if (!nxtWord) tOut = Infinity;                                   // the last page is held until the hang-up cut
       else tOut = Math.max(last + 0.04, Math.min(last + 0.26, nxtWord.start - WIPE - 0.05));
-      pages.push({ el, who: cap.who, words: wrec, tIn: first, tOut, wipe: WIPE, size });
+      let wipe = WIPE, stag = 1;
+      if (idx.cut) {   // a split page: wipe out fast so it is gone before the next page's first word
+        const g = Math.max(0, nxtWord.start - last), ms = (lines.length - 1) * 0.04 + (wrec.length - 1) * 0.006;
+        wipe = Math.max(0.05, Math.min(WIPE, g * 0.5));
+        tOut = Math.max(first + 0.3, Math.min(last + 0.01, nxtWord.start - wipe - 0.02));
+        stag = ms > 0 ? Math.max(0, Math.min(1, (nxtWord.start - 0.02 - wipe - tOut) / ms)) : 0;
+      }
+      pages.push({ el, who: cap.who, words: wrec, tIn: first, tOut, wipe, stag, size });
     });
   });
 }
@@ -232,14 +286,14 @@ function draw(t) {
 
   // ---------- background light follows the speaker and the beat
   const L = levelAt(t), aiLit = lit('ai', t), jmLit = lit('caller', t), both = aiLit + jmLit + 1e-4;
-  const share = jmLit / both, gx = mix(960 - 190, 960 + 190, share) - 750, gy = 40;
+  const share = jmLit / both, gx = mix(SW / 2 - 190, SW / 2 + 190, share) - 750, gy = TALL ? 400 : 40;
   let beatPulse = 0; for (const b of C.beats) { const d = t - b; if (d >= 0 && d < 0.35) beatPulse = Math.max(beatPulse, Math.exp(-d * 9)); }
   const talk = Math.max(aiLit, jmLit), ga = (0.10 + 0.26 * L.v * talk + 0.08 * talk + 0.05 * beatPulse) * ease.outCubic(c01((t - ans) / 0.6));
   const gc = rmix(BLUE, [196, 210, 240], share).replace('rgb(', '').replace(')', '');
   $('#glow').style.left = gx + 'px'; $('#glow').style.top = gy + 'px';
   $('#glow').style.background = `radial-gradient(closest-side, rgba(${gc},${ga.toFixed(3)}) 0%, rgba(${gc},${(ga * 0.35).toFixed(3)}) 55%, rgba(${gc},0) 100%)`;
   $('#glow').style.opacity = onCall ? 1 : (t < ans ? 0 : 1);
-  dustEls.forEach((d, i) => { const s = dustSpecs[i]; const y = ((s.y - s.v * t) % 1180 + 1180) % 1180 - 50, x = s.x + s.sw * Math.sin(t * 0.35 + s.ph);
+  dustEls.forEach((d, i) => { const s = dustSpecs[i]; const y = ((s.y * SH / 1080 - s.v * t) % (SH + 100) + SH + 100) % (SH + 100) - 50, x = s.x * SW / 1920 + s.sw * Math.sin(t * 0.35 + s.ph);
     d.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`; d.style.opacity = (s.a * (0.6 + 0.4 * Math.sin(t * 0.9 + s.ph)) * c01((t - 0.2) / 1.0)).toFixed(3); });
 
   // ---------- intro: it rings twice, then it is answered
@@ -262,7 +316,7 @@ function draw(t) {
   const chipP = ease.outExpo(c01((t - (ans + 0.05)) / 0.45));
   $('#chip').style.transform = `translate3d(${((1 - chipP) * -90).toFixed(1)}px,0,0)`; $('#chip').style.opacity = c01(chipP * 1.5).toFixed(3);
   $('#timer').textContent = fmt(Math.max(0, Math.min(t, hang) - ans));
-  const orbY = 258, ax = 960 - 200, jx = 960 + 200;
+  const orbY = TALL ? 700 : 258, ax = SW / 2 - 200, jx = SW / 2 + 200;
   const popA = ease.spring(c01((t - (ans + 0.1)) / 0.55), 0.5, 13), popJ = ease.spring(c01((t - (ans + 0.17)) / 0.55), 0.5, 13);
   const aiV = L.who === 'ai' ? L.v : 0, jmV = L.who === 'caller' ? L.v : 0;
   const oa = $('#orbAI'), oj = $('#orbJM');
@@ -308,7 +362,7 @@ function draw(t) {
       const hold = Math.max(w.end, w.start + 0.14);
       const a = ease.outCubic(c01(dt / 0.05)) * (1 - ease.outCubic(c01((t - hold) / 0.11)));
       sc *= 1 + 0.035 * a;
-      const po = ease.inCubic(c01((t - (pg.tOut + wr.line * 0.04 + wr.k * 0.006)) / pg.wipe));
+      const po = ease.inCubic(c01((t - (pg.tOut + (wr.line * 0.04 + wr.k * 0.006) * pg.stag)) / pg.wipe));
       y -= po * 90; op *= 1 - po;
       el.style.opacity = op.toFixed(3);
       el.style.transform = `translate3d(0,${y.toFixed(2)}px,0) scale(${sc.toFixed(4)})`;
@@ -388,10 +442,19 @@ async function boot() {
   await document.fonts.ready;
   await Promise.all([document.fonts.load('650 100px Inst'), document.fonts.load('700 100px Inst'), document.fonts.load('500 30px Inst'), document.fonts.load('600 30px Mono'), document.fonts.load('700 100px Mono')]);
   // fit the supers to the frame: each row is scaled so its width fills the safe area (capped at 420 px)
+  TALL = (AD.h || 1080) > (AD.w || 1920); SW = AD.w || 1920; SH = AD.h || 1080;
+  if (TALL) { $('#stage').classList.add('tall'); MAXW = 880; CY = 1080; MAXL = 4; }
+  fitStage($('#stage'), { w: SW, h: SH });
   const fit = (id, target, cap) => { const el = $(id); const w = widthAt100(el.textContent, `font-weight:${getComputedStyle(el).fontWeight};letter-spacing:-.045em;`); return Math.min(cap, target / w * 100); };
-  $('#s1b').parentElement.style.fontSize = fit('#s1b', 1728, 420) + 'px';
-  $('#s2a').parentElement.style.fontSize = fit('#s2a', 1500, 420) + 'px';
-  $('#s3b').parentElement.style.fontSize = fit('#s3b', 1500, 420) + 'px';
+  if (TALL) {   // every row fits the 960 px safe width
+    [['#s1a', 880, 200], ['#s1b', 900, 330], ['#s2a', 900, 330], ['#s2b', 880, 130], ['#s3a', 880, 170], ['#s3b', 900, 330]]
+      .forEach(([id, w, c]) => { $(id).parentElement.style.fontSize = fit(id, w, c) + 'px'; });
+  } else {
+    $('#s1b').parentElement.style.fontSize = fit('#s1b', 1728, 420) + 'px';
+    $('#s2a').parentElement.style.fontSize = fit('#s2a', 1500, 420) + 'px';
+    $('#s3b').parentElement.style.fontSize = fit('#s3b', 1500, 420) + 'px';
+    [['#s1a', 1728, 230], ['#s2b', 1500, 150], ['#s3a', 1728, 190]].forEach(([id, w, c]) => { $(id).parentElement.style.fontSize = fit(id, w, c) + 'px'; });
+  }
   $('#s3bar').style.width = $('#s3b').getBoundingClientRect().width + 'px';
   // tagline words for the end card
   const tag = $('#etag'); tag.innerHTML = tag.textContent.trim().split(/\s+/).map((w) => `<span class="m"><span class="w">${w}</span></span>`).join(' ');

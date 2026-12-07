@@ -15,6 +15,20 @@ def norm(w):
     w = unicodedata.normalize('NFD', w.lower())
     return ''.join(c for c in w if c.isalnum() and not unicodedata.combining(c))
 
+DIGITS = {'fr': 'zéro un deux trois quatre cinq six sept huit neuf', 'es': 'cero uno dos tres cuatro cinco seis siete ocho nueve',
+          'en': 'zero one two three four five six seven eight nine'}
+
+def spell(ws, lang):
+    """Whisper writes a number read digit by digit as digits ("416", "-555"): spell each digit as the word the voice
+    said, sharing the token's time, so the letters match the script's words."""
+    names = DIGITS.get(lang, DIGITS['en']).split(); out = []
+    for w in ws:
+        d = [c for c in w['w'] if c.isdigit()]
+        if not d or any(c.isalpha() for c in w['w']): out.append(w); continue
+        step = (w['end'] - w['start']) / len(d)
+        out += [{'w': names[int(c)], 'start': w['start'] + i * step, 'end': w['start'] + (i + 1) * step} for i, c in enumerate(d)]
+    return out
+
 def align(script, ws):
     """Script words timed from Whisper's tokens by matching their letters (Whisper splits "l'assistante", writes "40" for
     "quarante"); a script word with no matched letters is placed between its neighbours."""
@@ -88,7 +102,7 @@ def main(adir):
         if kept:
             o = old_caps[oi]; rel = [{'w': w['w'], 'start': w['start'] - o['start'], 'end': w['end'] - o['start']} for w in o['words']]
         else:
-            rel = shown(script, align(voiced, L['words']))
+            rel = shown(script, align(voiced, spell(L['words'], L.get('lang', 'en')) if script != voiced else L['words']))
         if k: t = max(t, prev_end + GAP - rel[0]['start'])
         start = round(t, 3)
         words = [{'w': w['w'], 'start': round(start + w['start'], 3), 'end': round(start + w['end'], 3)} for w in rel]
