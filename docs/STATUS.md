@@ -2,6 +2,7 @@
 
 ## Busier educational shorts (Sam, 3 Dec; samples waiting on his pick)
 - 7 Dec (05:25 UTC): New series batch 2 (ten scripts, rows in LEDGER with state `voicing`) is written and in the voice lane. Next: pick the take with no wrong words per story, time it, direct the ten plans (new website scenes for a plumber and a photographer), queue them.
+- 7 Dec (05:42 UTC): Sam disliked the recorded swoosh in the new sound (paper, out of place). `lib/sound.py` now plays effects on instruments only; three samples are with him. The 84 videos still carry the recorded effects until he has heard the fix; then the re-sound lane runs on all of them. Batch 2 (ten episodes) is voiced, its scenes are being built.
 - 7 Dec (05:21 UTC): 84 Busier videos exist and all carry the new sound Sam approved (`lib/sound.py`; re-sound lane `social/busier-stories/resound/`). New series batch 1 (ten episodes) is rendered, checked and shown to Sam. Next: batch 2 of the five series (two per series), then the turkey-line true story by hand. Nothing is posted.
 - 7 Dec (04:44 UTC): Sam approved the new sound. The render workflow uses `lib/sound.py`; a re-sound lane (`social/busier-stories/resound/*.json`) is being tested on three stories, then all 84 videos get the new sound and the pages for Sam are refreshed.
 - 7 Dec (04:36 UTC): New series batch 1 is rendered and checked; three of the ten are re-rendering with two layout fixes (`queue/2026-12-07-series5.json`). Next: check those three, make 720p copies, show Sam one page, set LEDGER rows to `rendered`.

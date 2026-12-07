@@ -1,5 +1,7 @@
 # Sound effects: sources and licence
 
+Not used since 7 Dec 2026: Sam found the recorded whooshes and page turns unpleasant ("like someone is flipping through newspaper"), so `lib/sound.py` now plays every effect on the VSCO instruments. The files stay here for reference only.
+
 Every file here is a real recording from BigSoundBank (Joseph Sardin), released CC0 (public domain dedication). No attribution is required; we list the sources anyway. The music in lib/sound.py uses the VSCO-2 Community Edition samples (CC0), fetched at render time, not stored here.
 
 | File | Source |

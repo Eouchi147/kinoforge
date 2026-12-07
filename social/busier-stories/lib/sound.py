@@ -10,10 +10,12 @@ MUSIC    played from real recorded instruments, VSCO-2 CE (CC0): upright piano, 
          A steady bar grid (the music never jumps with the cuts), arranged by the story's beats: the hook is piano
          alone, the body adds strings, pizzicato and a quiet shaker, the lesson breathes (piano and strings), the ending
          lifts, and the Busier lockup lands on a resolved chord. Humanised timing and velocity, room reverb.
-EFFECTS  real CC0 recordings (BigSoundBank, in sound/sfx with sound/sfx/LICENCE.md): air whooshes, page turns, a marker
-         on paper, a soft book thud. Placed only on events the picture makes (a new scene, a stamp, a mark drawn, a
-         verdict, the lockup), never on every cut, and kept under the voice. Interface moments (a message arrives, a
-         feature lands, a figure appears) are single marimba or glockenspiel notes tuned to the chord playing.
+EFFECTS  played on the same instruments, in the key of the music (Sam, 7 Dec, on the recorded whooshes and page
+         turns: "like someone is flipping through newspaper", "not in its place"; he asked for "something simple and not
+         hurting the ears", "more pleasant than accurate"). So nothing here imitates a real noise. A scene that moves gets
+         a quiet three note harp run up the chord; a stamp, a mark or a verdict gets a soft bass drum with a marimba or
+         piano note; a message, a feature or a figure gets one marimba or glockenspiel note. Placed only on events the
+         picture makes, never on every cut, and kept under the voice. The recordings in sound/sfx are no longer used.
 Event times are read from plan.json (Explain and After hours engines) and timeline.json, always as spoken words.
 """
 import json, os, re, subprocess, sys
@@ -22,7 +24,6 @@ from scipy.signal import fftconvolve, butter, sosfilt, resample_poly
 
 SR = 48000
 HERE = os.path.dirname(os.path.abspath(__file__))
-SFX = os.path.join(HERE, '..', 'sound', 'sfx')
 VSCO = os.environ.get('VSCO_DIR') or os.path.expanduser('~/.cache/kinoforge/vsco')
 a = sys.argv[1:]
 d, mood = a[0], a[1]
@@ -251,33 +252,32 @@ else:                              # hand-built true stories: the turns of the s
     for i in (1, len(beats) - 2, len(beats) - 1):
         if 0 < i < len(beats): ev(beats[i]['start'] - 0.1, 'air')
 
-def sfxf(name): return load(os.path.join(SFX, name + '.flac'))
 def hp(x, f):
     return sosfilt(butter(2, f, 'highpass', fs=SR, output='sos'), x, axis=0).astype(np.float32)
 def lp(x, f):
     return sosfilt(butter(2, f, 'lowpass', fs=SR, output='sos'), x, axis=0).astype(np.float32)
-AIR = ['whoosh_4', 'whoosh_7', 'whoosh_8', 'whoosh_3']
 last = {}
 def tuned(b, t, high=False, g=-16, pan=0.3):
     ch = chord_at(t); m = ch[5] + (12 if high else 0)
     put(sfx, note(b, m), t, g, pan=pan, fo=0.4)
+def strum(t, g=-21, pan=0.25, n=3):   # the picture moves: a quiet harp run up the chord, ending on the move itself
+    ch = chord_at(t)
+    for j, m in enumerate(ch[5 - n:5]):
+        put(sfx, lp(note(HARP, m), 6000), t - 0.06 * (n - 1 - j), g + j, pan=pan, fo=0.6)
+def drum(t, g): put(sfx, load(BDRUM), t - 0.02, g)
+MOVES = ('air', 'whip', 'page', 'flip')
 for i, (t, k) in enumerate(sorted(EV)):
     if k is None or t >= T_LOCK - 0.3 and k not in ('feature',): continue
-    gap = {'air': 2.5, 'whip': 2.5, 'page': 1.2, 'flip': 1.2}.get(k, 0.25)
-    grp = 'move' if k in ('air', 'whip', 'page', 'flip') else k
+    gap = 2.5 if k in MOVES else 0.25
+    grp = 'move' if k in MOVES else k
     if t - last.get(grp, -9) < gap: continue
     last[grp] = t
-    if k in ('air', 'whip'):
-        x = lp(hp(sfxf(AIR[i % len(AIR)]), 180), 7000)
-        put(sfx, x, t - 0.25, -15 if k == 'air' else -11, pan=rng.uniform(-0.3, 0.3), fo=0.15)
-    elif k == 'page': put(sfx, hp(sfxf(['page_turned', 'great_page_2', 'great_page_1'][i % 3]), 200), t - 0.05, -13, pan=0.2)
-    elif k == 'flip': put(sfx, hp(sfxf('great_page_1'), 250), t - 0.05, -14, pan=-0.1)
-    elif k == 'marker': put(sfx, hp(sfxf(['pencil_sig_2', 'pencil_sig_1'][i % 2]), 300), t, -13, pan=0.15, length=0.9, fo=0.3)
-    elif k in ('thud', 'stamp'):
-        put(sfx, lp(sfxf(['book_closed_2', 'book_closed_3'][i % 2]), 4000), t - 0.02, -12 if k == 'thud' else -16)
-        if k == 'stamp': tuned(MARIMBA, t, False, -22)
+    if k in MOVES: strum(t, -19 if k == 'whip' else -21, pan=(0.25 if i % 2 else -0.2), n=4 if k == 'whip' else 3)
+    elif k == 'marker': tuned(MARIMBA, t, False, -22, 0.15)
+    elif k == 'thud': drum(t, -14); tuned(MARIMBA, t, False, -23, 0.1)
+    elif k == 'stamp': drum(t, -18); tuned(MARIMBA, t, False, -21)
     elif k == 'verdict':
-        put(sfx, lp(sfxf('book_closed_1'), 5000), t - 0.02, -11)
+        drum(t, -13)
         put(sfx, note(PIANO[2], chord_at(t)[0] + 12), t, -12, fo=1.2)
     elif k == 'low': put(sfx, note(PIANO[1], chord_at(t)[0]), t, -16, fo=1.0)
     elif k == 'tap': tuned(MARIMBA, t, True, -21, 0.35)
