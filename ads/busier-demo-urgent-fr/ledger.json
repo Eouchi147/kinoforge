@@ -1,8 +1,8 @@
 {
  "cap": 0.6,
- "total": 0.04564,
+ "total": 0.05244,
  "by_seat": {
-  "voice": 0.03944,
+  "voice": 0.04624,
   "ears": 0.0062
  },
  "calls": [
@@ -113,6 +113,24 @@
    "s": 10.0,
    "ok": true,
    "note": null
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 5",
+   "usd": 0.00272,
+   "s": 1.7,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 7",
+   "usd": 0.00408,
+   "s": 2.7,
+   "ok": true,
+   "note": "estimated from characters"
   }
  ]
 }
