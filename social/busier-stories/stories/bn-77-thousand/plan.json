@@ -1,0 +1,162 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@77,170",
+   "big": "@77,170",
+   "size": 72,
+   "bigSize": 230,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@food",
+    "@lodging"
+   ],
+   "year": [
+    "@2024",
+    "@2024"
+   ],
+   "sub": [
+    "@businesses",
+    "@employees"
+   ],
+   "key": [
+    "employees"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "trio",
+   "beat": 2,
+   "items": [
+    {
+     "at": "@Restaurants",
+     "to": "@Restaurants",
+     "icon": "pot"
+    },
+    {
+     "at": "@cafes",
+     "to": "@cafes",
+     "icon": "store"
+    },
+    {
+     "at": "@caterers",
+     "to": "@hotels",
+     "icon": "house"
+    }
+   ]
+  },
+  {
+   "kind": "bounce",
+   "beat": 3,
+   "next": "@another"
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@They",
+   "to": "@things",
+   "key": [
+    "three"
+   ],
+   "size": 110,
+   "y": 640,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 4,
+   "at": "@The",
+   "items": [
+    {
+     "at": "@menu",
+     "to": "@menu",
+     "icon": "card"
+    },
+    {
+     "at": "@hours",
+     "to": "@hours",
+     "icon": "clock"
+    },
+    {
+     "at": "@A",
+     "to": "@order",
+     "icon": "bag"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@The",
+   "to": "@not",
+   "key": [
+    "order",
+    "hunt"
+   ],
+   "size": 92,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@with",
+   "to": "@one",
+   "key": [
+    "easy"
+   ],
+   "size": 120,
+   "y": 820,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Can",
+    "@minute"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@online"
+    },
+    {
+     "from": "@pickup",
+     "to": "@phone"
+    },
+    {
+     "from": "@and#2",
+     "to": "@night"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

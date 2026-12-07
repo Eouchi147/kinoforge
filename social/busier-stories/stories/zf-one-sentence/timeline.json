@@ -1,0 +1,817 @@
+{
+ "duration": 50.74,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.27,
+   "end": 0.39,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 0.38,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "alterations",
+   "start": 0.54,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.18,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "home,",
+   "start": 1.42,
+   "end": 1.95,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 1.97,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 2.14,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "evenings.",
+   "start": 2.3,
+   "end": 3.28,
+   "beat": 0
+  },
+  {
+   "w": "Someone",
+   "start": 3.3,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "asks",
+   "start": 3.58,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "what",
+   "start": 3.98,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "you",
+   "start": 4.14,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "do.",
+   "start": 4.3,
+   "end": 4.67,
+   "beat": 0
+  },
+  {
+   "w": "You",
+   "start": 4.69,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "say:",
+   "start": 4.94,
+   "end": 5.61,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 5.63,
+   "end": 5.75,
+   "beat": 0
+  },
+  {
+   "w": "bit",
+   "start": 5.74,
+   "end": 5.88,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 5.9,
+   "end": 6.12,
+   "beat": 0
+  },
+  {
+   "w": "everything.",
+   "start": 6.14,
+   "end": 6.77,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 6.79,
+   "end": 6.94,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 6.96,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.1,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 7.26,
+   "end": 7.79,
+   "beat": 1
+  },
+  {
+   "w": "People",
+   "start": 7.81,
+   "end": 8.281,
+   "beat": 1
+  },
+  {
+   "w": "cannot",
+   "start": 8.301,
+   "end": 8.681,
+   "beat": 1
+  },
+  {
+   "w": "recommend",
+   "start": 8.701,
+   "end": 9.321,
+   "beat": 1
+  },
+  {
+   "w": "what",
+   "start": 9.341,
+   "end": 9.561,
+   "beat": 1
+  },
+  {
+   "w": "they",
+   "start": 9.581,
+   "end": 9.721,
+   "beat": 1
+  },
+  {
+   "w": "cannot",
+   "start": 9.741,
+   "end": 10.201,
+   "beat": 1
+  },
+  {
+   "w": "repeat.",
+   "start": 10.221,
+   "end": 10.97,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 10.99,
+   "end": 11.161,
+   "beat": 2
+  },
+  {
+   "w": "write",
+   "start": 11.181,
+   "end": 11.481,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 11.501,
+   "end": 11.721,
+   "beat": 2
+  },
+  {
+   "w": "sentence,",
+   "start": 11.741,
+   "end": 12.45,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 12.47,
+   "end": 12.71,
+   "beat": 2
+  },
+  {
+   "w": "three",
+   "start": 12.73,
+   "end": 12.921,
+   "beat": 2
+  },
+  {
+   "w": "parts.",
+   "start": 12.941,
+   "end": 13.67,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 13.69,
+   "end": 14.42,
+   "beat": 2
+  },
+  {
+   "w": "what",
+   "start": 14.44,
+   "end": 14.681,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 14.701,
+   "end": 14.841,
+   "beat": 2
+  },
+  {
+   "w": "do.",
+   "start": 14.861,
+   "end": 15.5,
+   "beat": 2
+  },
+  {
+   "w": "Hems,",
+   "start": 15.52,
+   "end": 16.281,
+   "beat": 2
+  },
+  {
+   "w": "zippers",
+   "start": 16.301,
+   "end": 16.762,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 16.782,
+   "end": 16.93,
+   "beat": 2
+  },
+  {
+   "w": "fitting.",
+   "start": 16.95,
+   "end": 17.77,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 17.79,
+   "end": 18.5,
+   "beat": 3
+  },
+  {
+   "w": "where.",
+   "start": 18.52,
+   "end": 19.4,
+   "beat": 3
+  },
+  {
+   "w": "Your",
+   "start": 19.42,
+   "end": 19.641,
+   "beat": 3
+  },
+  {
+   "w": "town,",
+   "start": 19.661,
+   "end": 20.201,
+   "beat": 3
+  },
+  {
+   "w": "by",
+   "start": 20.221,
+   "end": 20.441,
+   "beat": 3
+  },
+  {
+   "w": "name.",
+   "start": 20.461,
+   "end": 21.25,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 21.27,
+   "end": 21.92,
+   "beat": 4
+  },
+  {
+   "w": "when.",
+   "start": 21.94,
+   "end": 22.72,
+   "beat": 4
+  },
+  {
+   "w": "Evenings",
+   "start": 22.74,
+   "end": 23.241,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 23.261,
+   "end": 23.401,
+   "beat": 4
+  },
+  {
+   "w": "Saturdays.",
+   "start": 23.421,
+   "end": 24.3,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 24.32,
+   "end": 24.601,
+   "beat": 5
+  },
+  {
+   "w": "put",
+   "start": 24.621,
+   "end": 24.841,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 24.861,
+   "end": 25.001,
+   "beat": 5
+  },
+  {
+   "w": "at",
+   "start": 25.021,
+   "end": 25.141,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 25.101,
+   "end": 25.221,
+   "beat": 5
+  },
+  {
+   "w": "top",
+   "start": 25.181,
+   "end": 25.401,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 25.421,
+   "end": 25.57,
+   "beat": 5
+  },
+  {
+   "w": "everything.",
+   "start": 25.59,
+   "end": 26.13,
+   "beat": 5
+  },
+  {
+   "w": "Your",
+   "start": 26.15,
+   "end": 26.426,
+   "beat": 5
+  },
+  {
+   "w": "profile,",
+   "start": 26.446,
+   "end": 27.146,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 27.166,
+   "end": 27.386,
+   "beat": 5
+  },
+  {
+   "w": "page,",
+   "start": 27.406,
+   "end": 28.04,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 28.06,
+   "end": 28.266,
+   "beat": 5
+  },
+  {
+   "w": "card.",
+   "start": 28.286,
+   "end": 29.18,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 29.2,
+   "end": 29.32,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 29.326,
+   "end": 30.17,
+   "beat": 6
+  },
+  {
+   "w": "if",
+   "start": 30.19,
+   "end": 30.346,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 30.366,
+   "end": 30.586,
+   "beat": 6
+  },
+  {
+   "w": "can",
+   "start": 30.606,
+   "end": 30.746,
+   "beat": 6
+  },
+  {
+   "w": "say",
+   "start": 30.766,
+   "end": 30.906,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 30.926,
+   "end": 31.066,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 31.086,
+   "end": 31.306,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 31.326,
+   "end": 31.546,
+   "beat": 6
+  },
+  {
+   "w": "line,",
+   "start": 31.566,
+   "end": 32.15,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 32.17,
+   "end": 32.346,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 32.366,
+   "end": 32.906,
+   "beat": 6
+  },
+  {
+   "w": "can",
+   "start": 32.926,
+   "end": 33.066,
+   "beat": 6
+  },
+  {
+   "w": "pass",
+   "start": 33.086,
+   "end": 33.306,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 33.326,
+   "end": 33.466,
+   "beat": 6
+  },
+  {
+   "w": "on.",
+   "start": 33.486,
+   "end": 34.11,
+   "beat": 6
+  },
+  {
+   "w": "Can",
+   "start": 34.13,
+   "end": 34.366,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 34.386,
+   "end": 34.506,
+   "beat": 7
+  },
+  {
+   "w": "say",
+   "start": 34.466,
+   "end": 34.606,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 34.626,
+   "end": 34.766,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 34.786,
+   "end": 34.926,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 34.946,
+   "end": 35.166,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 35.186,
+   "end": 35.327,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 35.347,
+   "end": 35.566,
+   "beat": 7
+  },
+  {
+   "w": "sentence?",
+   "start": 35.586,
+   "end": 36.57,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 36.59,
+   "end": 36.71,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.626,
+   "end": 36.766,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 36.786,
+   "end": 37.006,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 37.026,
+   "end": 37.63,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.65,
+   "end": 38.206,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 38.226,
+   "end": 38.367,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 38.387,
+   "end": 38.686,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 38.706,
+   "end": 39.24,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.26,
+   "end": 39.407,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 39.427,
+   "end": 39.887,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 39.907,
+   "end": 40.206,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 40.226,
+   "end": 40.366,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 40.386,
+   "end": 40.73,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 40.75,
+   "end": 40.927,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 40.947,
+   "end": 41.086,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 41.106,
+   "end": 41.94,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.96,
+   "end": 42.13,
+   "beat": 7
+  },
+  {
+   "w": "photos",
+   "start": 42.15,
+   "end": 42.767,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 42.787,
+   "end": 42.927,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.947,
+   "end": 43.086,
+   "beat": 7
+  },
+  {
+   "w": "words,",
+   "start": 43.106,
+   "end": 43.72,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.74,
+   "end": 44.126,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 44.146,
+   "end": 44.39,
+   "beat": 7
+  },
+  {
+   "w": "request",
+   "start": 44.41,
+   "end": 44.926,
+   "beat": 7
+  },
+  {
+   "w": "saved",
+   "start": 44.946,
+   "end": 45.246,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.266,
+   "end": 45.406,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 45.426,
+   "end": 45.726,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 45.746,
+   "end": 45.866,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 45.826,
+   "end": 46.2,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 46.22,
+   "end": 47.42,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.79
+  },
+  {
+   "i": 1,
+   "start": 6.79,
+   "word0": 19,
+   "v": {},
+   "end": 10.99
+  },
+  {
+   "i": 2,
+   "start": 10.99,
+   "word0": 30,
+   "v": {},
+   "end": 17.79
+  },
+  {
+   "i": 3,
+   "start": 17.79,
+   "word0": 45,
+   "v": {},
+   "end": 21.27
+  },
+  {
+   "i": 4,
+   "start": 21.27,
+   "word0": 51,
+   "v": {},
+   "end": 24.32
+  },
+  {
+   "i": 5,
+   "start": 24.32,
+   "word0": 56,
+   "v": {},
+   "end": 29.2
+  },
+  {
+   "i": 6,
+   "start": 29.2,
+   "word0": 70,
+   "v": {},
+   "end": 34.13
+  },
+  {
+   "i": 7,
+   "start": 34.13,
+   "word0": 86,
+   "v": {},
+   "end": 47.94
+  }
+ ],
+ "hook": "Someone asks what you do. You say: a bit of everything. They forget you by dinner.",
+ "series": "Zero to found",
+ "title": "One sentence",
+ "end": {}
+}

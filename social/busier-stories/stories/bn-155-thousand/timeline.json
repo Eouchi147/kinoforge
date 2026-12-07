@@ -1,0 +1,889 @@
+{
+ "duration": 55.285,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.78,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.18,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.42,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.98,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.14,
+   "end": 2.75,
+   "beat": 0
+  },
+  {
+   "w": "155,709",
+   "start": 2.77,
+   "end": 3.97,
+   "beat": 0
+  },
+  {
+   "w": "That",
+   "start": 6.91,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.1,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 7.34,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 7.5,
+   "end": 7.72,
+   "beat": 1
+  },
+  {
+   "w": "construction",
+   "start": 7.74,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "businesses",
+   "start": 8.3,
+   "end": 8.84,
+   "beat": 1
+  },
+  {
+   "w": "with",
+   "start": 8.86,
+   "end": 9.0,
+   "beat": 1
+  },
+  {
+   "w": "employees",
+   "start": 9.02,
+   "end": 9.89,
+   "beat": 1
+  },
+  {
+   "w": "Canada",
+   "start": 9.91,
+   "end": 10.37,
+   "beat": 1
+  },
+  {
+   "w": "had",
+   "start": 10.39,
+   "end": 10.62,
+   "beat": 1
+  },
+  {
+   "w": "at",
+   "start": 10.64,
+   "end": 10.77,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 10.79,
+   "end": 10.91,
+   "beat": 1
+  },
+  {
+   "w": "end",
+   "start": 10.87,
+   "end": 11.01,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 11.03,
+   "end": 11.33,
+   "beat": 1
+  },
+  {
+   "w": "2024,",
+   "start": 11.35,
+   "end": 12.33,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 12.35,
+   "end": 12.77,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 12.79,
+   "end": 12.91,
+   "beat": 1
+  },
+  {
+   "w": "federal",
+   "start": 12.93,
+   "end": 13.33,
+   "beat": 1
+  },
+  {
+   "w": "statistics.",
+   "start": 13.35,
+   "end": 14.42,
+   "beat": 1
+  },
+  {
+   "w": "More",
+   "start": 14.44,
+   "end": 14.69,
+   "beat": 2
+  },
+  {
+   "w": "than",
+   "start": 14.71,
+   "end": 14.93,
+   "beat": 2
+  },
+  {
+   "w": "any",
+   "start": 14.95,
+   "end": 15.25,
+   "beat": 2
+  },
+  {
+   "w": "other",
+   "start": 15.27,
+   "end": 15.49,
+   "beat": 2
+  },
+  {
+   "w": "industry.",
+   "start": 15.51,
+   "end": 16.66,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 16.68,
+   "end": 16.8,
+   "beat": 3
+  },
+  {
+   "w": "when",
+   "start": 16.79,
+   "end": 16.95,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.97,
+   "end": 17.09,
+   "beat": 3
+  },
+  {
+   "w": "customer",
+   "start": 17.03,
+   "end": 17.41,
+   "beat": 3
+  },
+  {
+   "w": "needs",
+   "start": 17.43,
+   "end": 17.57,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 17.59,
+   "end": 17.71,
+   "beat": 3
+  },
+  {
+   "w": "roof,",
+   "start": 17.67,
+   "end": 18.27,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 18.29,
+   "end": 18.531,
+   "beat": 3
+  },
+  {
+   "w": "deck",
+   "start": 18.551,
+   "end": 18.931,
+   "beat": 3
+  },
+  {
+   "w": "or",
+   "start": 18.951,
+   "end": 19.091,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 19.111,
+   "end": 19.231,
+   "beat": 3
+  },
+  {
+   "w": "renovation,",
+   "start": 19.191,
+   "end": 20.01,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 20.03,
+   "end": 20.211,
+   "beat": 3
+  },
+  {
+   "w": "ask",
+   "start": 20.231,
+   "end": 20.531,
+   "beat": 3
+  },
+  {
+   "w": "more",
+   "start": 20.551,
+   "end": 20.771,
+   "beat": 3
+  },
+  {
+   "w": "than",
+   "start": 20.791,
+   "end": 20.931,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 20.951,
+   "end": 21.171,
+   "beat": 3
+  },
+  {
+   "w": "company.",
+   "start": 21.191,
+   "end": 21.95,
+   "beat": 3
+  },
+  {
+   "w": "And",
+   "start": 21.97,
+   "end": 22.09,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 22.071,
+   "end": 22.211,
+   "beat": 4
+  },
+  {
+   "w": "compare",
+   "start": 22.231,
+   "end": 22.691,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 22.711,
+   "end": 22.931,
+   "beat": 4
+  },
+  {
+   "w": "comes",
+   "start": 22.951,
+   "end": 23.251,
+   "beat": 4
+  },
+  {
+   "w": "back.",
+   "start": 23.271,
+   "end": 23.86,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 23.88,
+   "end": 24.0,
+   "beat": 4
+  },
+  {
+   "w": "number",
+   "start": 23.991,
+   "end": 24.371,
+   "beat": 4
+  },
+  {
+   "w": "said",
+   "start": 24.391,
+   "end": 24.611,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 24.631,
+   "end": 24.771,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.791,
+   "end": 24.911,
+   "beat": 4
+  },
+  {
+   "w": "phone.",
+   "start": 24.871,
+   "end": 25.36,
+   "beat": 4
+  },
+  {
+   "w": "Or",
+   "start": 25.38,
+   "end": 25.5,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 25.511,
+   "end": 25.651,
+   "beat": 4
+  },
+  {
+   "w": "clear",
+   "start": 25.671,
+   "end": 26.08,
+   "beat": 4
+  },
+  {
+   "w": "quote,",
+   "start": 26.1,
+   "end": 26.49,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 26.51,
+   "end": 26.691,
+   "beat": 4
+  },
+  {
+   "w": "writing.",
+   "start": 26.711,
+   "end": 27.33,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 27.35,
+   "end": 27.592,
+   "beat": 5
+  },
+  {
+   "w": "written",
+   "start": 27.612,
+   "end": 27.992,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 28.012,
+   "end": 28.152,
+   "beat": 5
+  },
+  {
+   "w": "looks",
+   "start": 28.172,
+   "end": 28.392,
+   "beat": 5
+  },
+  {
+   "w": "like",
+   "start": 28.412,
+   "end": 28.552,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.572,
+   "end": 28.712,
+   "beat": 5
+  },
+  {
+   "w": "professional.",
+   "start": 28.732,
+   "end": 29.61,
+   "beat": 5
+  },
+  {
+   "w": "It",
+   "start": 29.63,
+   "end": 29.82,
+   "beat": 5
+  },
+  {
+   "w": "says",
+   "start": 29.84,
+   "end": 30.072,
+   "beat": 5
+  },
+  {
+   "w": "what",
+   "start": 30.092,
+   "end": 30.312,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 30.332,
+   "end": 30.472,
+   "beat": 5
+  },
+  {
+   "w": "included,",
+   "start": 30.492,
+   "end": 31.192,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 31.212,
+   "end": 31.59,
+   "beat": 5
+  },
+  {
+   "w": "when.",
+   "start": 31.61,
+   "end": 32.25,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.27,
+   "end": 32.392,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.412,
+   "end": 33.17,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 33.19,
+   "end": 33.352,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 33.372,
+   "end": 33.512,
+   "beat": 6
+  },
+  {
+   "w": "biggest",
+   "start": 33.532,
+   "end": 33.912,
+   "beat": 6
+  },
+  {
+   "w": "industry",
+   "start": 33.932,
+   "end": 34.392,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 34.412,
+   "end": 34.532,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.53,
+   "end": 34.65,
+   "beat": 6
+  },
+  {
+   "w": "country,",
+   "start": 34.652,
+   "end": 35.28,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 35.3,
+   "end": 35.57,
+   "beat": 6
+  },
+  {
+   "w": "clear",
+   "start": 35.59,
+   "end": 35.95,
+   "beat": 6
+  },
+  {
+   "w": "quote",
+   "start": 35.97,
+   "end": 36.337,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 36.357,
+   "end": 36.497,
+   "beat": 6
+  },
+  {
+   "w": "how",
+   "start": 36.517,
+   "end": 36.657,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 36.677,
+   "end": 36.897,
+   "beat": 6
+  },
+  {
+   "w": "stand",
+   "start": 36.917,
+   "end": 37.377,
+   "beat": 6
+  },
+  {
+   "w": "out.",
+   "start": 37.397,
+   "end": 38.03,
+   "beat": 6
+  },
+  {
+   "w": "How",
+   "start": 38.05,
+   "end": 38.177,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 38.197,
+   "end": 38.337,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 38.357,
+   "end": 38.6,
+   "beat": 7
+  },
+  {
+   "w": "quotes",
+   "start": 38.62,
+   "end": 39.77,
+   "beat": 7
+  },
+  {
+   "w": "look?",
+   "start": 39.79,
+   "end": 39.91,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 39.81,
+   "end": 39.93,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.877,
+   "end": 40.017,
+   "beat": 7
+  },
+  {
+   "w": "contractor,",
+   "start": 40.037,
+   "end": 40.817,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 40.837,
+   "end": 41.457,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 41.477,
+   "end": 41.617,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 41.637,
+   "end": 41.937,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 41.957,
+   "end": 42.63,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 42.65,
+   "end": 42.788,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 42.808,
+   "end": 43.348,
+   "beat": 7
+  },
+  {
+   "w": "where",
+   "start": 43.368,
+   "end": 43.588,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 43.608,
+   "end": 43.828,
+   "beat": 7
+  },
+  {
+   "w": "request",
+   "start": 43.848,
+   "end": 44.308,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 44.328,
+   "end": 44.548,
+   "beat": 7
+  },
+  {
+   "w": "saved",
+   "start": 44.568,
+   "end": 44.948,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.968,
+   "end": 45.14,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 45.16,
+   "end": 45.348,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 45.368,
+   "end": 45.508,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 45.528,
+   "end": 45.92,
+   "beat": 7
+  },
+  {
+   "w": "quotes",
+   "start": 45.94,
+   "end": 46.388,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.408,
+   "end": 46.548,
+   "beat": 7
+  },
+  {
+   "w": "invoices,",
+   "start": 46.568,
+   "end": 47.43,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.45,
+   "end": 47.588,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 47.608,
+   "end": 47.748,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 47.768,
+   "end": 48.148,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 48.168,
+   "end": 48.868,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 48.888,
+   "end": 49.028,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 49.048,
+   "end": 49.168,
+   "beat": 7
+  },
+  {
+   "w": "calls",
+   "start": 49.128,
+   "end": 49.428,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 49.448,
+   "end": 49.588,
+   "beat": 7
+  },
+  {
+   "w": "cannot",
+   "start": 49.608,
+   "end": 50.068,
+   "beat": 7
+  },
+  {
+   "w": "take.",
+   "start": 50.088,
+   "end": 50.66,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.68,
+   "end": 51.88,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.91
+  },
+  {
+   "i": 1,
+   "start": 6.91,
+   "word0": 9,
+   "v": {},
+   "end": 14.44
+  },
+  {
+   "i": 2,
+   "start": 14.44,
+   "word0": 28,
+   "v": {},
+   "end": 16.68
+  },
+  {
+   "i": 3,
+   "start": 16.68,
+   "word0": 33,
+   "v": {},
+   "end": 21.97
+  },
+  {
+   "i": 4,
+   "start": 21.97,
+   "word0": 51,
+   "v": {},
+   "end": 27.35
+  },
+  {
+   "i": 5,
+   "start": 27.35,
+   "word0": 69,
+   "v": {},
+   "end": 32.27
+  },
+  {
+   "i": 6,
+   "start": 32.27,
+   "word0": 83,
+   "v": {},
+   "end": 38.05
+  },
+  {
+   "i": 7,
+   "start": 38.05,
+   "word0": 100,
+   "v": {},
+   "end": 52.485
+  }
+ ],
+ "hook": "Construction has more businesses with employees than any other industry in Canada.",
+ "series": "By the numbers",
+ "title": "The biggest industry",
+ "end": {}
+}

@@ -1,0 +1,902 @@
+{
+ "duration": 53.078,
+ "words": [
+  {
+   "w": "This",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "moving",
+   "start": 0.46,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "company",
+   "start": 0.78,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 1.18,
+   "end": 1.33,
+   "beat": 0
+  },
+  {
+   "w": "careful",
+   "start": 1.35,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 1.82,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 2.06,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "time.",
+   "start": 2.22,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 2.78,
+   "end": 2.9,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 2.86,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "makes",
+   "start": 3.34,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "you",
+   "start": 3.5,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "work",
+   "start": 3.66,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 3.82,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "find",
+   "start": 3.98,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "that",
+   "start": 4.14,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "out.",
+   "start": 4.38,
+   "end": 4.89,
+   "beat": 0
+  },
+  {
+   "w": "Three",
+   "start": 4.91,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "fixes.",
+   "start": 5.18,
+   "end": 5.85,
+   "beat": 0
+  },
+  {
+   "w": "Problem",
+   "start": 5.87,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "one.",
+   "start": 6.3,
+   "end": 6.99,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 7.01,
+   "end": 7.13,
+   "beat": 1
+  },
+  {
+   "w": "first",
+   "start": 7.12,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "page",
+   "start": 7.42,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.82,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "nine",
+   "start": 8.06,
+   "end": 8.52,
+   "beat": 1
+  },
+  {
+   "w": "paragraphs.",
+   "start": 8.54,
+   "end": 9.41,
+   "beat": 1
+  },
+  {
+   "w": "No",
+   "start": 9.43,
+   "end": 9.685,
+   "beat": 1
+  },
+  {
+   "w": "button",
+   "start": 9.705,
+   "end": 9.925,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 9.945,
+   "end": 10.085,
+   "beat": 1
+  },
+  {
+   "w": "sight.",
+   "start": 10.105,
+   "end": 10.55,
+   "beat": 1
+  },
+  {
+   "w": "Fix:",
+   "start": 10.57,
+   "end": 11.21,
+   "beat": 2
+  },
+  {
+   "w": "three",
+   "start": 11.23,
+   "end": 11.445,
+   "beat": 2
+  },
+  {
+   "w": "lines,",
+   "start": 11.465,
+   "end": 11.925,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 11.945,
+   "end": 12.085,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 12.105,
+   "end": 12.325,
+   "beat": 2
+  },
+  {
+   "w": "button.",
+   "start": 12.345,
+   "end": 12.79,
+   "beat": 2
+  },
+  {
+   "w": "Get",
+   "start": 12.81,
+   "end": 13.02,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.04,
+   "end": 13.16,
+   "beat": 2
+  },
+  {
+   "w": "quote.",
+   "start": 13.145,
+   "end": 13.48,
+   "beat": 2
+  },
+  {
+   "w": "Problem",
+   "start": 13.5,
+   "end": 13.925,
+   "beat": 3
+  },
+  {
+   "w": "two.",
+   "start": 13.945,
+   "end": 14.55,
+   "beat": 3
+  },
+  {
+   "w": "On",
+   "start": 14.57,
+   "end": 14.8,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 14.82,
+   "end": 14.94,
+   "beat": 3
+  },
+  {
+   "w": "phone,",
+   "start": 14.905,
+   "end": 15.41,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 15.43,
+   "end": 15.55,
+   "beat": 3
+  },
+  {
+   "w": "text",
+   "start": 15.545,
+   "end": 15.845,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 15.865,
+   "end": 16.005,
+   "beat": 3
+  },
+  {
+   "w": "tiny,",
+   "start": 16.025,
+   "end": 16.67,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 16.69,
+   "end": 16.81,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 16.825,
+   "end": 16.945,
+   "beat": 3
+  },
+  {
+   "w": "page",
+   "start": 16.905,
+   "end": 17.285,
+   "beat": 3
+  },
+  {
+   "w": "slides",
+   "start": 17.305,
+   "end": 17.685,
+   "beat": 3
+  },
+  {
+   "w": "sideways.",
+   "start": 17.705,
+   "end": 18.65,
+   "beat": 3
+  },
+  {
+   "w": "Fix:",
+   "start": 18.67,
+   "end": 19.32,
+   "beat": 4
+  },
+  {
+   "w": "build",
+   "start": 19.34,
+   "end": 19.72,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 19.74,
+   "end": 19.86,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 19.865,
+   "end": 19.985,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 19.945,
+   "end": 20.085,
+   "beat": 4
+  },
+  {
+   "w": "phone",
+   "start": 20.105,
+   "end": 20.405,
+   "beat": 4
+  },
+  {
+   "w": "first.",
+   "start": 20.425,
+   "end": 20.84,
+   "beat": 4
+  },
+  {
+   "w": "Big",
+   "start": 20.86,
+   "end": 21.205,
+   "beat": 4
+  },
+  {
+   "w": "text.",
+   "start": 21.225,
+   "end": 21.8,
+   "beat": 4
+  },
+  {
+   "w": "Nothing",
+   "start": 21.82,
+   "end": 22.085,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 22.105,
+   "end": 22.245,
+   "beat": 4
+  },
+  {
+   "w": "pinch.",
+   "start": 22.265,
+   "end": 23.04,
+   "beat": 4
+  },
+  {
+   "w": "Problem",
+   "start": 23.06,
+   "end": 23.445,
+   "beat": 5
+  },
+  {
+   "w": "three.",
+   "start": 23.465,
+   "end": 24.01,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 24.03,
+   "end": 24.15,
+   "beat": 5
+  },
+  {
+   "w": "reviews",
+   "start": 24.105,
+   "end": 24.645,
+   "beat": 5
+  },
+  {
+   "w": "say:",
+   "start": 24.665,
+   "end": 25.11,
+   "beat": 5
+  },
+  {
+   "w": "great",
+   "start": 25.13,
+   "end": 25.365,
+   "beat": 5
+  },
+  {
+   "w": "service.",
+   "start": 25.385,
+   "end": 26.04,
+   "beat": 5
+  },
+  {
+   "w": "Signed,",
+   "start": 26.06,
+   "end": 26.68,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 26.7,
+   "end": 26.82,
+   "beat": 5
+  },
+  {
+   "w": "customer.",
+   "start": 26.825,
+   "end": 27.62,
+   "beat": 5
+  },
+  {
+   "w": "Fix:",
+   "start": 27.64,
+   "end": 28.36,
+   "beat": 6
+  },
+  {
+   "w": "real",
+   "start": 28.38,
+   "end": 28.682,
+   "beat": 6
+  },
+  {
+   "w": "reviews,",
+   "start": 28.702,
+   "end": 29.39,
+   "beat": 6
+  },
+  {
+   "w": "with",
+   "start": 29.41,
+   "end": 29.53,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 29.502,
+   "end": 29.642,
+   "beat": 6
+  },
+  {
+   "w": "first",
+   "start": 29.662,
+   "end": 29.962,
+   "beat": 6
+  },
+  {
+   "w": "name",
+   "start": 29.982,
+   "end": 30.33,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 30.35,
+   "end": 30.47,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.462,
+   "end": 30.602,
+   "beat": 6
+  },
+  {
+   "w": "month.",
+   "start": 30.622,
+   "end": 31.38,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.4,
+   "end": 31.52,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 31.502,
+   "end": 32.25,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 32.27,
+   "end": 32.602,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 32.622,
+   "end": 32.842,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 32.862,
+   "end": 33.082,
+   "beat": 7
+  },
+  {
+   "w": "read",
+   "start": 33.102,
+   "end": 33.322,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 33.342,
+   "end": 33.462,
+   "beat": 7
+  },
+  {
+   "w": "website.",
+   "start": 33.422,
+   "end": 34.07,
+   "beat": 7
+  },
+  {
+   "w": "They",
+   "start": 34.09,
+   "end": 34.282,
+   "beat": 7
+  },
+  {
+   "w": "scan",
+   "start": 34.302,
+   "end": 34.602,
+   "beat": 7
+  },
+  {
+   "w": "it.",
+   "start": 34.622,
+   "end": 35.15,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 35.17,
+   "end": 35.29,
+   "beat": 8
+  },
+  {
+   "w": "does",
+   "start": 35.262,
+   "end": 35.402,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 35.422,
+   "end": 35.542,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 35.502,
+   "end": 35.882,
+   "beat": 8
+  },
+  {
+   "w": "see",
+   "start": 35.902,
+   "end": 36.16,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 36.18,
+   "end": 36.3,
+   "beat": 8
+  },
+  {
+   "w": "five",
+   "start": 36.302,
+   "end": 36.56,
+   "beat": 8
+  },
+  {
+   "w": "seconds?",
+   "start": 36.58,
+   "end": 37.33,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.35,
+   "end": 37.47,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.435,
+   "end": 37.575,
+   "beat": 8
+  },
+  {
+   "w": "mover,",
+   "start": 37.595,
+   "end": 38.21,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.23,
+   "end": 38.855,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.875,
+   "end": 39.015,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.035,
+   "end": 39.335,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.355,
+   "end": 39.93,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 39.95,
+   "end": 40.07,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 40.075,
+   "end": 40.535,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 40.555,
+   "end": 40.855,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 40.875,
+   "end": 41.015,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 41.035,
+   "end": 41.37,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 41.39,
+   "end": 41.575,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 41.595,
+   "end": 41.735,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 41.755,
+   "end": 42.46,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 42.48,
+   "end": 42.64,
+   "beat": 8
+  },
+  {
+   "w": "photos",
+   "start": 42.66,
+   "end": 43.095,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 43.115,
+   "end": 43.255,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.275,
+   "end": 43.415,
+   "beat": 8
+  },
+  {
+   "w": "words,",
+   "start": 43.435,
+   "end": 44.13,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.15,
+   "end": 44.295,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 44.315,
+   "end": 44.695,
+   "beat": 8
+  },
+  {
+   "w": "profile",
+   "start": 44.715,
+   "end": 45.175,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 45.195,
+   "end": 45.81,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.83,
+   "end": 46.241,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 46.261,
+   "end": 46.481,
+   "beat": 8
+  },
+  {
+   "w": "request",
+   "start": 46.501,
+   "end": 47.121,
+   "beat": 8
+  },
+  {
+   "w": "saved",
+   "start": 47.141,
+   "end": 47.601,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 47.621,
+   "end": 47.761,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 47.781,
+   "end": 48.001,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 48.021,
+   "end": 48.161,
+   "beat": 8
+  },
+  {
+   "w": "you.",
+   "start": 48.181,
+   "end": 48.64,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.66,
+   "end": 49.86,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.87
+  },
+  {
+   "i": 1,
+   "start": 5.87,
+   "word0": 19,
+   "v": {},
+   "end": 10.57
+  },
+  {
+   "i": 2,
+   "start": 10.57,
+   "word0": 31,
+   "v": {},
+   "end": 13.5
+  },
+  {
+   "i": 3,
+   "start": 13.5,
+   "word0": 40,
+   "v": {},
+   "end": 18.67
+  },
+  {
+   "i": 4,
+   "start": 18.67,
+   "word0": 54,
+   "v": {},
+   "end": 23.06
+  },
+  {
+   "i": 5,
+   "start": 23.06,
+   "word0": 66,
+   "v": {},
+   "end": 27.64
+  },
+  {
+   "i": 6,
+   "start": 27.64,
+   "word0": 76,
+   "v": {},
+   "end": 31.4
+  },
+  {
+   "i": 7,
+   "start": 31.4,
+   "word0": 86,
+   "v": {},
+   "end": 35.17
+  },
+  {
+   "i": 8,
+   "start": 35.17,
+   "word0": 97,
+   "v": {},
+   "end": 50.278
+  }
+ ],
+ "hook": "This moving company is careful and on time. The website makes you work to find that out.",
+ "series": "Fix this website",
+ "title": "Nine paragraphs",
+ "end": {}
+}

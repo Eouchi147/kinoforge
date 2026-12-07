@@ -1,0 +1,161 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "sewing",
+   "beat": 0,
+   "eve": "@evenings",
+   "ask": "@Someone",
+   "askWords": [
+    "@what",
+    "@do#2"
+   ],
+   "say": "@a",
+   "sayWords": [
+    "@a",
+    "@everything"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@People",
+   "from": "@People",
+   "to": "@repeat",
+   "key": [
+    "recommend",
+    "repeat"
+   ],
+   "size": 80,
+   "y": 640
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "One sentence",
+   "intro": [
+    "@b2:one",
+    "@b2:parts"
+   ],
+   "introSize": 84,
+   "introBars": false,
+   "key": [
+    "three"
+   ],
+   "steps": [
+    {
+     "at": "@b2:one#2",
+     "title": "What you do",
+     "panel": "answers",
+     "icons": [
+      "scissors",
+      "zip",
+      "shirt"
+     ],
+     "a1": "@b2:Hems",
+     "a1w": [
+      "@b2:Hems",
+      "@b2:Hems"
+     ],
+     "a2": "@b2:zippers",
+     "a2w": [
+      "@b2:zippers",
+      "@b2:zippers"
+     ],
+     "a3": "@b2:fitting",
+     "a3w": [
+      "@b2:fitting",
+      "@b2:fitting"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "Where",
+     "panel": "town",
+     "pin": "@b3:Your",
+     "pinWords": [
+      "@b3:Your",
+      "@b3:name"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "When",
+     "panel": "week",
+     "eve": "@b4:Evenings",
+     "sat": "@b4:Saturdays",
+     "words": [
+      "@b4:Evenings",
+      "@b4:Saturdays"
+     ]
+    },
+    {
+     "at": "@b5:Then",
+     "title": "At the top",
+     "panel": "top",
+     "a1": "@b5:profile",
+     "a1w": [
+      "@b5:profile",
+      "@b5:profile"
+     ],
+     "a2": "@b5:page",
+     "a2w": [
+      "@b5:page",
+      "@b5:page"
+     ],
+     "a3": "@b5:card",
+     "a3w": [
+      "@b5:card",
+      "@b5:card"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@if",
+   "to": "@on",
+   "key": [
+    "one",
+    "line"
+   ],
+   "size": 84,
+   "y": 800,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Can",
+    "@sentence"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you#3"
+    },
+    {
+     "from": "@with",
+     "to": "@words"
+    },
+    {
+     "from": "@and#2",
+     "to": "@you#4"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

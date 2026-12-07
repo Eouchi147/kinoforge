@@ -6,9 +6,9 @@ companies. One engine, five series, each with its own look so they never read as
 
 | Theme (`plan.theme`) | Series chip | Look | Scene kinds made for it |
 | --- | --- | --- | --- |
-| `found` | Zero to found | warm notebook, ink and orange, Playfair; scenes turn like pages | `kitchen`, `profile` (steps `category`, `area`, `hours`, `photos`, `describe`, `verify`) |
-| `fix` | Fix this website | blueprint table, red marker for problems, green for fixes, Oswald and Permanent Marker; scenes rise | `site` (states, zoom, scroll, marker circles, tap, tag, notes) |
-| `myth` | Myth or fact | deep teal halftone, cream paper cards, Bebas verdicts; scenes flip | `quote`, `guess` (ring, Myth and Fact, verdict stamp), `dots` (100 dots, two phases, source line), `listing` |
+| `found` | Zero to found | warm notebook, ink and orange, Playfair; scenes turn like pages | `kitchen` (`subject: 'dresser'` draws a garage instead), `sewing` (an evening workroom: a question bubble, then the answer), `profile` (steps `category`, `area`, `hours`, `photos`, `describe`, `verify`, `answers` with `icons`, `town`, `week`, `top`, `beforeafter`, `daylight`, `hands`, `lines`) |
+| `fix` | Fix this website | blueprint table, red marker for problems, green for fixes, Oswald and Permanent Marker; scenes rise | `site` (states, zoom, scroll, marker circles, tap, tag, notes). Trades: `plumber`, `photographer`, `landscaper`, `salon`, `electrician` (fixes `plain`, `trust`, `call`), `mover` (fixes `lines`, `phone`, `reviews`) |
+| `myth` | Myth or fact | deep teal halftone, cream paper cards, Bebas verdicts; scenes flip | `quote`, `guess` (ring, Myth and Fact, verdict stamp), `dots` (100 dots, two phases, source line), `listing`, `reach` (far and near cards, both roads ending at one phone) |
 | `numbers` | By the numbers | charcoal, lime figures in Bebas, mono labels; scenes rise | `doc`, `bars`, `sites`, `trio`, `bounce` |
 | `asks` | Owner asks | a messaging app, violet replies; one thread that scrolls | `dm` (bubbles, typing, rich `log`, `night`, `option`) |
 
@@ -29,6 +29,16 @@ How it works (same contract as After hours: `window.KF`, frames a pure function 
 Samples (6 Dec): `zf-google-profile`, `fw-landscaper-front-door`, `mf-reviews-nobody-reads`, `bn-two-in-five-phones`,
 `oa-plumber-under-sink`. Plans are written by a small Python generator (one dict per story); a new episode of a series
 is a new script plus a new plan with the same kinds.
+
+## A still of one frame can come out empty
+
+`ahstills.cjs` renders the first frame after the page loads before the engine is warm, so a run with a single `--times`
+value gives a blank background. Always ask for a throwaway early time first (`--times 1,<the time you want>`).
+
+## Where the closing feature list can be read
+
+The `features` scene fades into `lockup` well before the `lockup` mark (the mark is the spoken `busier.ca`). Read the
+finished list at about `lockup - 2` seconds; closer than that and the frame is mid fade or already the brand screen.
 
 ## Charts must be checked at their last second
 

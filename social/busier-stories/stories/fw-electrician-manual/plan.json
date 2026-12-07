@@ -1,0 +1,330 @@
+{
+ "theme": "fix",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "electrician"
+   },
+   "beat": 0,
+   "view": [
+    0.86,
+    330
+   ],
+   "down": "@manual",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 130,
+     "y": 505,
+     "size": 100,
+     "color": "#ff4d4d",
+     "rot": -0.03,
+     "maxW": 720
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "electrician"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    0.86,
+    330
+   ],
+   "view2": [
+    1.4,
+    300
+   ],
+   "zoom": "@list",
+   "scroll": [
+    "@list",
+    0,
+    110,
+    0.9
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      370,
+      382,
+      94
+     ],
+     "at": "@codes"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "electrician",
+    "fix": "plain"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    110,
+    110,
+    0.1
+   ],
+   "fixAt": "@My",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      26,
+      374,
+      378,
+      52
+     ],
+     "at": "@tripping",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "electrician",
+    "fixed": [
+     "plain"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Nothing",
+    110,
+    290,
+    0.9
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      502,
+      382,
+      176
+     ],
+     "at": "@No"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "electrician",
+    "fixed": [
+     "plain"
+    ],
+    "fix": "trust"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    290,
+    290,
+    0.1
+   ],
+   "fixAt": "@licence",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      500,
+      390,
+      182
+     ],
+     "at": "@reviews",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "electrician",
+    "fixed": [
+     "plain",
+     "trust"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@only",
+    290,
+    640,
+    1.6
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      22,
+      1152,
+      280,
+      60
+     ],
+     "at": "@email"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "electrician",
+    "fixed": [
+     "plain",
+     "trust"
+    ],
+    "fix": "call"
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "view2": [
+    1.4,
+    215
+   ],
+   "zoom": "@Fix",
+   "scroll": [
+    "@Fix",
+    640,
+    0,
+    0.9
+   ],
+   "fixAt": "@one",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      84,
+      8,
+      310,
+      70
+     ],
+     "at": "@Call",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@write",
+   "to": "@inspector",
+   "key": [
+    "problem"
+   ],
+   "size": 76,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Would",
+    "@page"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you"
+    },
+    {
+     "from": "@with",
+     "to": "@words"
+    },
+    {
+     "from": "@and#2",
+     "to": "@call"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

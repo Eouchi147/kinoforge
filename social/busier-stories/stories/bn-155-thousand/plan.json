@@ -1,0 +1,152 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@155,709",
+   "big": "@155,709",
+   "size": 72,
+   "bigSize": 230,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@construction",
+    "@businesses"
+   ],
+   "year": [
+    "@2024",
+    "@2024"
+   ],
+   "sub": [
+    "@with",
+    "@employees"
+   ],
+   "key": [
+    "employees"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@More",
+   "to": "@industry",
+   "key": [
+    "any"
+   ],
+   "size": 170,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 3,
+   "items": [
+    {
+     "at": "@roof",
+     "to": "@roof",
+     "icon": "house"
+    },
+    {
+     "at": "@deck",
+     "to": "@deck",
+     "icon": "sun"
+    },
+    {
+     "at": "@renovation",
+     "to": "@renovation",
+     "icon": "wrench"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@And",
+   "to": "@writing",
+   "key": [
+    "phone",
+    "writing"
+   ],
+   "size": 88,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "doc",
+   "beat": 5,
+   "head": [
+    "@The",
+    "@one"
+   ],
+   "sub": [
+    "@It",
+    "@when"
+   ],
+   "key": [
+    "included",
+    "when"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@in",
+   "to": "@out",
+   "key": [
+    "clear",
+    "quote"
+   ],
+   "size": 92,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@How",
+    "@look"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you"
+    },
+    {
+     "from": "@quotes#2",
+     "to": "@invoices"
+    },
+    {
+     "from": "@an",
+     "to": "@take"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Only",
+    "@export"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Only",
+    "@b0:export"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "chip": [
+    "@In",
+    "@2024"
+   ],
+   "source": "Source: ISED, 2025",
+   "phases": [
+    {
+     "at": "@65.7%",
+     "n": 66,
+     "num": "65.7%",
+     "from": "@of",
+     "to": "@small",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@Big",
+   "to": "@small",
+   "key": [
+    "value",
+    "sellers"
+   ],
+   "size": 84,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@only",
+   "key": [
+    "local"
+   ],
+   "size": 110,
+   "y": 640,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "reach",
+   "beat": 6,
+   "far": "@three",
+   "farWords": [
+    "@three",
+    "@away"
+   ],
+   "near": "@one",
+   "nearWords": [
+    "@three#2",
+    "@away#2"
+   ],
+   "same": "@same",
+   "online": "@Online",
+   "onlineWords": [
+    "@Online",
+    "@Online"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@your",
+   "to": "@limit",
+   "key": [
+    "limit"
+   ],
+   "size": 100,
+   "y": 780,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Could",
+    "@today"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@website"
+    },
+    {
+     "from": "@with",
+     "to": "@information"
+    },
+    {
+     "from": "@and#2",
+     "to": "@you#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

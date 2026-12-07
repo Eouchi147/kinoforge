@@ -1,0 +1,782 @@
+{
+ "duration": 50.788,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.7,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 0.94,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "Only",
+   "start": 1.74,
+   "end": 2.17,
+   "beat": 0
+  },
+  {
+   "w": "big",
+   "start": 2.19,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "companies",
+   "start": 2.46,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "export.",
+   "start": 3.02,
+   "end": 4.17,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 4.19,
+   "end": 4.36,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 4.38,
+   "end": 4.52,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 4.54,
+   "end": 5.13,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 5.15,
+   "end": 6.35,
+   "beat": 1
+  },
+  {
+   "w": "Myth.",
+   "start": 6.37,
+   "end": 7.41,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 7.43,
+   "end": 7.68,
+   "beat": 3
+  },
+  {
+   "w": "2024,",
+   "start": 7.7,
+   "end": 8.7,
+   "beat": 3
+  },
+  {
+   "w": "65.7%",
+   "start": 8.72,
+   "end": 9.92,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 10.42,
+   "end": 10.56,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 10.58,
+   "end": 10.7,
+   "beat": 3
+  },
+  {
+   "w": "Canadian",
+   "start": 10.67,
+   "end": 11.2,
+   "beat": 3
+  },
+  {
+   "w": "businesses",
+   "start": 11.22,
+   "end": 11.68,
+   "beat": 3
+  },
+  {
+   "w": "that",
+   "start": 11.7,
+   "end": 11.95,
+   "beat": 3
+  },
+  {
+   "w": "exported",
+   "start": 11.97,
+   "end": 12.48,
+   "beat": 3
+  },
+  {
+   "w": "goods",
+   "start": 12.5,
+   "end": 12.88,
+   "beat": 3
+  },
+  {
+   "w": "were",
+   "start": 12.9,
+   "end": 13.12,
+   "beat": 3
+  },
+  {
+   "w": "small,",
+   "start": 13.14,
+   "end": 13.75,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 13.77,
+   "end": 14.08,
+   "beat": 3
+  },
+  {
+   "w": "1 to 99",
+   "start": 14.1,
+   "end": 15.04,
+   "beat": 3
+  },
+  {
+   "w": "employees,",
+   "start": 15.06,
+   "end": 15.72,
+   "beat": 3
+  },
+  {
+   "w": "according",
+   "start": 15.74,
+   "end": 16.28,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 16.3,
+   "end": 16.42,
+   "beat": 3
+  },
+  {
+   "w": "federal",
+   "start": 16.321,
+   "end": 16.701,
+   "beat": 3
+  },
+  {
+   "w": "statistics.",
+   "start": 16.721,
+   "end": 17.921,
+   "beat": 3
+  },
+  {
+   "w": "Big",
+   "start": 17.98,
+   "end": 18.221,
+   "beat": 4
+  },
+  {
+   "w": "companies",
+   "start": 18.241,
+   "end": 18.74,
+   "beat": 4
+  },
+  {
+   "w": "still",
+   "start": 18.76,
+   "end": 18.941,
+   "beat": 4
+  },
+  {
+   "w": "ship",
+   "start": 18.961,
+   "end": 19.341,
+   "beat": 4
+  },
+  {
+   "w": "most",
+   "start": 19.361,
+   "end": 19.581,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 19.601,
+   "end": 19.721,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 19.681,
+   "end": 19.821,
+   "beat": 4
+  },
+  {
+   "w": "value.",
+   "start": 19.841,
+   "end": 20.44,
+   "beat": 4
+  },
+  {
+   "w": "But",
+   "start": 20.46,
+   "end": 20.621,
+   "beat": 4
+  },
+  {
+   "w": "most",
+   "start": 20.641,
+   "end": 20.81,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 20.83,
+   "end": 20.95,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 20.961,
+   "end": 21.12,
+   "beat": 4
+  },
+  {
+   "w": "sellers",
+   "start": 21.14,
+   "end": 21.581,
+   "beat": 4
+  },
+  {
+   "w": "are",
+   "start": 21.601,
+   "end": 21.741,
+   "beat": 4
+  },
+  {
+   "w": "small.",
+   "start": 21.761,
+   "end": 22.55,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 22.57,
+   "end": 22.781,
+   "beat": 5
+  },
+  {
+   "w": "small",
+   "start": 22.801,
+   "end": 23.261,
+   "beat": 5
+  },
+  {
+   "w": "does",
+   "start": 23.281,
+   "end": 23.501,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 23.521,
+   "end": 23.661,
+   "beat": 5
+  },
+  {
+   "w": "mean",
+   "start": 23.681,
+   "end": 23.981,
+   "beat": 5
+  },
+  {
+   "w": "local",
+   "start": 24.001,
+   "end": 24.461,
+   "beat": 5
+  },
+  {
+   "w": "only.",
+   "start": 24.481,
+   "end": 24.94,
+   "beat": 5
+  },
+  {
+   "w": "A",
+   "start": 24.96,
+   "end": 25.194,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 25.214,
+   "end": 25.754,
+   "beat": 6
+  },
+  {
+   "w": "three",
+   "start": 25.774,
+   "end": 25.994,
+   "beat": 6
+  },
+  {
+   "w": "provinces",
+   "start": 26.014,
+   "end": 26.634,
+   "beat": 6
+  },
+  {
+   "w": "away",
+   "start": 26.654,
+   "end": 27.034,
+   "beat": 6
+  },
+  {
+   "w": "finds",
+   "start": 27.054,
+   "end": 27.274,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 27.294,
+   "end": 27.62,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 27.64,
+   "end": 27.76,
+   "beat": 6
+  },
+  {
+   "w": "same",
+   "start": 27.694,
+   "end": 27.914,
+   "beat": 6
+  },
+  {
+   "w": "way",
+   "start": 27.934,
+   "end": 28.154,
+   "beat": 6
+  },
+  {
+   "w": "as",
+   "start": 28.174,
+   "end": 28.394,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 28.414,
+   "end": 28.634,
+   "beat": 6
+  },
+  {
+   "w": "three",
+   "start": 28.654,
+   "end": 28.954,
+   "beat": 6
+  },
+  {
+   "w": "streets",
+   "start": 28.974,
+   "end": 29.434,
+   "beat": 6
+  },
+  {
+   "w": "away.",
+   "start": 29.454,
+   "end": 30.05,
+   "beat": 6
+  },
+  {
+   "w": "Online.",
+   "start": 30.07,
+   "end": 31.18,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.2,
+   "end": 31.32,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 31.294,
+   "end": 32.02,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 32.04,
+   "end": 32.314,
+   "beat": 7
+  },
+  {
+   "w": "street",
+   "start": 32.334,
+   "end": 32.794,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 32.814,
+   "end": 33.034,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 33.054,
+   "end": 33.274,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 33.294,
+   "end": 33.434,
+   "beat": 7
+  },
+  {
+   "w": "limit.",
+   "start": 33.454,
+   "end": 34.36,
+   "beat": 7
+  },
+  {
+   "w": "Could",
+   "start": 34.38,
+   "end": 34.57,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 34.59,
+   "end": 34.71,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 34.723,
+   "end": 35.184,
+   "beat": 8
+  },
+  {
+   "w": "far",
+   "start": 35.204,
+   "end": 35.424,
+   "beat": 8
+  },
+  {
+   "w": "away",
+   "start": 35.444,
+   "end": 35.76,
+   "beat": 8
+  },
+  {
+   "w": "buy",
+   "start": 35.78,
+   "end": 36.064,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 36.084,
+   "end": 36.223,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 36.243,
+   "end": 36.544,
+   "beat": 8
+  },
+  {
+   "w": "today?",
+   "start": 36.564,
+   "end": 37.27,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.29,
+   "end": 37.41,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.363,
+   "end": 37.503,
+   "beat": 8
+  },
+  {
+   "w": "small",
+   "start": 37.523,
+   "end": 37.823,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 37.843,
+   "end": 38.303,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.323,
+   "end": 38.944,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.964,
+   "end": 39.183,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.203,
+   "end": 39.423,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.443,
+   "end": 40.02,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 40.04,
+   "end": 40.24,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 40.26,
+   "end": 40.463,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 40.483,
+   "end": 41.09,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 41.11,
+   "end": 41.383,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.403,
+   "end": 41.523,
+   "beat": 8
+  },
+  {
+   "w": "chat",
+   "start": 41.483,
+   "end": 41.703,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 41.723,
+   "end": 41.863,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 41.883,
+   "end": 42.343,
+   "beat": 8
+  },
+  {
+   "w": "day",
+   "start": 42.363,
+   "end": 42.503,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 42.523,
+   "end": 42.663,
+   "beat": 8
+  },
+  {
+   "w": "night",
+   "start": 42.683,
+   "end": 42.92,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 42.94,
+   "end": 43.21,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.23,
+   "end": 43.35,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 43.324,
+   "end": 43.544,
+   "beat": 8
+  },
+  {
+   "w": "information,",
+   "start": 43.564,
+   "end": 44.33,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.35,
+   "end": 44.47,
+   "beat": 8
+  },
+  {
+   "w": "takes",
+   "start": 44.443,
+   "end": 44.67,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 44.69,
+   "end": 44.823,
+   "beat": 8
+  },
+  {
+   "w": "message",
+   "start": 44.843,
+   "end": 45.223,
+   "beat": 8
+  },
+  {
+   "w": "when",
+   "start": 45.243,
+   "end": 45.383,
+   "beat": 8
+  },
+  {
+   "w": "it",
+   "start": 45.403,
+   "end": 45.523,
+   "beat": 8
+  },
+  {
+   "w": "needs",
+   "start": 45.484,
+   "end": 45.79,
+   "beat": 8
+  },
+  {
+   "w": "you.",
+   "start": 45.81,
+   "end": 46.29,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 46.31,
+   "end": 47.51,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 4.19
+  },
+  {
+   "i": 1,
+   "start": 4.19,
+   "word0": 7,
+   "v": {},
+   "end": 6.37
+  },
+  {
+   "i": 2,
+   "start": 6.37,
+   "word0": 11,
+   "v": {},
+   "end": 7.43
+  },
+  {
+   "i": 3,
+   "start": 7.43,
+   "word0": 12,
+   "v": {},
+   "end": 17.98
+  },
+  {
+   "i": 4,
+   "start": 17.98,
+   "word0": 31,
+   "v": {},
+   "end": 22.57
+  },
+  {
+   "i": 5,
+   "start": 22.57,
+   "word0": 46,
+   "v": {},
+   "end": 24.96
+  },
+  {
+   "i": 6,
+   "start": 24.96,
+   "word0": 53,
+   "v": {},
+   "end": 31.2
+  },
+  {
+   "i": 7,
+   "start": 31.2,
+   "word0": 69,
+   "v": {},
+   "end": 34.38
+  },
+  {
+   "i": 8,
+   "start": 34.38,
+   "word0": 77,
+   "v": {},
+   "end": 47.988
+  }
+ ],
+ "hook": "Only big companies export. Myth or fact?",
+ "series": "Myth or fact",
+ "title": "Only the big ones export",
+ "end": {}
+}

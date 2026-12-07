@@ -1,0 +1,127 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a painting company. I just got a bad review."
+    },
+    {
+     "at": "@b0:Should",
+     "side": "in",
+     "text": "Should I reply?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: ignore it.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "It is quiet",
+        "at": "@b2:quiet"
+       }
+      ],
+      "cons": [
+       {
+        "text": "the review sits there alone",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: argue.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "It feels fair",
+        "at": "@b3:fair"
+       }
+      ],
+      "cons": [
+       {
+        "text": "you lose the reader",
+        "at": "@b3:lose"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: reply once. Short and calm. Sorry, here is what we did, please call me."
+    },
+    {
+     "at": "@b5:You",
+     "side": "out",
+     "text": "You are not writing to the reviewer. You are writing to everyone who reads it next."
+    },
+    {
+     "at": "@b6:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then ask your happy customers for a review. One bad one, among many good ones, looks human."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@answer",
+   "to": "@it",
+   "key": [
+    "kindly"
+   ],
+   "size": 88,
+   "y": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@website"
+    },
+    {
+     "from": "@your",
+     "to": "@completed"
+    },
+    {
+     "from": "@and",
+     "to": "@you"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

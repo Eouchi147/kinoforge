@@ -1,0 +1,956 @@
+{
+ "duration": 54.501,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.27,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.58,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.6,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.66,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.82,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "painting",
+   "start": 1.98,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "company.",
+   "start": 2.38,
+   "end": 2.8,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 2.82,
+   "end": 2.94,
+   "beat": 0
+  },
+  {
+   "w": "just",
+   "start": 2.94,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "got",
+   "start": 3.1,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 3.26,
+   "end": 3.38,
+   "beat": 0
+  },
+  {
+   "w": "bad",
+   "start": 3.34,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "review.",
+   "start": 3.58,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "Should",
+   "start": 4.22,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 4.46,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "reply?",
+   "start": 4.62,
+   "end": 5.39,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 5.41,
+   "end": 5.72,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 5.74,
+   "end": 6.36,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 6.54,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 6.7,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 6.86,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 7.02,
+   "end": 7.79,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 7.81,
+   "end": 8.2,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 8.22,
+   "end": 8.76,
+   "beat": 2
+  },
+  {
+   "w": "ignore",
+   "start": 8.78,
+   "end": 9.16,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 9.18,
+   "end": 9.57,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 9.59,
+   "end": 9.753,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 9.773,
+   "end": 9.913,
+   "beat": 2
+  },
+  {
+   "w": "quiet.",
+   "start": 9.933,
+   "end": 10.58,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 10.6,
+   "end": 10.72,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 10.653,
+   "end": 10.793,
+   "beat": 2
+  },
+  {
+   "w": "review",
+   "start": 10.813,
+   "end": 11.273,
+   "beat": 2
+  },
+  {
+   "w": "sits",
+   "start": 11.293,
+   "end": 11.513,
+   "beat": 2
+  },
+  {
+   "w": "there",
+   "start": 11.533,
+   "end": 11.753,
+   "beat": 2
+  },
+  {
+   "w": "alone,",
+   "start": 11.773,
+   "end": 12.26,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 12.28,
+   "end": 12.4,
+   "beat": 2
+  },
+  {
+   "w": "speaks",
+   "start": 12.413,
+   "end": 12.873,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 12.893,
+   "end": 13.57,
+   "beat": 2
+  },
+  {
+   "w": "you.",
+   "start": 13.59,
+   "end": 13.71,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 13.61,
+   "end": 14.153,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 14.173,
+   "end": 14.59,
+   "beat": 3
+  },
+  {
+   "w": "argue.",
+   "start": 14.61,
+   "end": 15.53,
+   "beat": 3
+  },
+  {
+   "w": "It",
+   "start": 15.55,
+   "end": 15.673,
+   "beat": 3
+  },
+  {
+   "w": "feels",
+   "start": 15.693,
+   "end": 15.913,
+   "beat": 3
+  },
+  {
+   "w": "fair.",
+   "start": 15.933,
+   "end": 16.8,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 16.82,
+   "end": 16.94,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 16.933,
+   "end": 17.073,
+   "beat": 3
+  },
+  {
+   "w": "win",
+   "start": 17.093,
+   "end": 17.313,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.333,
+   "end": 17.453,
+   "beat": 3
+  },
+  {
+   "w": "argument,",
+   "start": 17.413,
+   "end": 17.93,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 17.95,
+   "end": 18.113,
+   "beat": 3
+  },
+  {
+   "w": "lose",
+   "start": 18.133,
+   "end": 18.353,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 18.373,
+   "end": 18.513,
+   "beat": 3
+  },
+  {
+   "w": "reader.",
+   "start": 18.533,
+   "end": 19.19,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 19.21,
+   "end": 19.713,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 19.733,
+   "end": 20.03,
+   "beat": 4
+  },
+  {
+   "w": "reply",
+   "start": 20.05,
+   "end": 20.513,
+   "beat": 4
+  },
+  {
+   "w": "once.",
+   "start": 20.533,
+   "end": 21.07,
+   "beat": 4
+  },
+  {
+   "w": "Short",
+   "start": 21.09,
+   "end": 21.553,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 21.573,
+   "end": 21.713,
+   "beat": 4
+  },
+  {
+   "w": "calm.",
+   "start": 21.733,
+   "end": 22.53,
+   "beat": 4
+  },
+  {
+   "w": "Sorry,",
+   "start": 22.55,
+   "end": 23.09,
+   "beat": 4
+  },
+  {
+   "w": "here",
+   "start": 23.11,
+   "end": 23.3,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 23.32,
+   "end": 23.44,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 23.413,
+   "end": 23.553,
+   "beat": 4
+  },
+  {
+   "w": "we",
+   "start": 23.573,
+   "end": 23.713,
+   "beat": 4
+  },
+  {
+   "w": "did,",
+   "start": 23.733,
+   "end": 24.04,
+   "beat": 4
+  },
+  {
+   "w": "please",
+   "start": 24.06,
+   "end": 24.433,
+   "beat": 4
+  },
+  {
+   "w": "call",
+   "start": 24.453,
+   "end": 25.03,
+   "beat": 4
+  },
+  {
+   "w": "me.",
+   "start": 25.05,
+   "end": 25.17,
+   "beat": 4
+  },
+  {
+   "w": "You",
+   "start": 25.07,
+   "end": 25.239,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 25.259,
+   "end": 25.399,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 25.419,
+   "end": 25.639,
+   "beat": 5
+  },
+  {
+   "w": "writing",
+   "start": 25.659,
+   "end": 25.959,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 25.979,
+   "end": 26.099,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 26.059,
+   "end": 26.199,
+   "beat": 5
+  },
+  {
+   "w": "reviewer.",
+   "start": 26.219,
+   "end": 26.82,
+   "beat": 5
+  },
+  {
+   "w": "You",
+   "start": 26.84,
+   "end": 26.999,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 27.019,
+   "end": 27.159,
+   "beat": 5
+  },
+  {
+   "w": "writing",
+   "start": 27.179,
+   "end": 27.399,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 27.419,
+   "end": 27.639,
+   "beat": 5
+  },
+  {
+   "w": "everyone",
+   "start": 27.659,
+   "end": 28.119,
+   "beat": 5
+  },
+  {
+   "w": "who",
+   "start": 28.139,
+   "end": 28.279,
+   "beat": 5
+  },
+  {
+   "w": "reads",
+   "start": 28.299,
+   "end": 28.599,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 28.619,
+   "end": 28.839,
+   "beat": 5
+  },
+  {
+   "w": "next.",
+   "start": 28.859,
+   "end": 29.46,
+   "beat": 5
+  },
+  {
+   "w": "Then",
+   "start": 29.48,
+   "end": 29.799,
+   "beat": 6
+  },
+  {
+   "w": "ask",
+   "start": 29.819,
+   "end": 30.119,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 30.139,
+   "end": 30.279,
+   "beat": 6
+  },
+  {
+   "w": "happy",
+   "start": 30.299,
+   "end": 30.599,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 30.619,
+   "end": 31.05,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 31.07,
+   "end": 31.19,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 31.179,
+   "end": 31.319,
+   "beat": 6
+  },
+  {
+   "w": "review.",
+   "start": 31.339,
+   "end": 32.04,
+   "beat": 6
+  },
+  {
+   "w": "One",
+   "start": 32.06,
+   "end": 32.399,
+   "beat": 6
+  },
+  {
+   "w": "bad",
+   "start": 32.419,
+   "end": 32.639,
+   "beat": 6
+  },
+  {
+   "w": "one,",
+   "start": 32.659,
+   "end": 33.039,
+   "beat": 6
+  },
+  {
+   "w": "among",
+   "start": 33.059,
+   "end": 33.36,
+   "beat": 6
+  },
+  {
+   "w": "many",
+   "start": 33.38,
+   "end": 33.599,
+   "beat": 6
+  },
+  {
+   "w": "good",
+   "start": 33.619,
+   "end": 33.839,
+   "beat": 6
+  },
+  {
+   "w": "ones,",
+   "start": 33.859,
+   "end": 34.29,
+   "beat": 6
+  },
+  {
+   "w": "looks",
+   "start": 34.31,
+   "end": 34.559,
+   "beat": 6
+  },
+  {
+   "w": "human.",
+   "start": 34.579,
+   "end": 35.25,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 35.27,
+   "end": 35.39,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 35.379,
+   "end": 36.06,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 36.08,
+   "end": 36.48,
+   "beat": 7
+  },
+  {
+   "w": "once,",
+   "start": 36.5,
+   "end": 37.07,
+   "beat": 7
+  },
+  {
+   "w": "kindly,",
+   "start": 37.09,
+   "end": 37.9,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 37.92,
+   "end": 38.04,
+   "beat": 7
+  },
+  {
+   "w": "let",
+   "start": 38.02,
+   "end": 38.159,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 38.179,
+   "end": 38.319,
+   "beat": 7
+  },
+  {
+   "w": "good",
+   "start": 38.339,
+   "end": 38.48,
+   "beat": 7
+  },
+  {
+   "w": "work",
+   "start": 38.5,
+   "end": 38.719,
+   "beat": 7
+  },
+  {
+   "w": "outnumber",
+   "start": 38.739,
+   "end": 39.67,
+   "beat": 7
+  },
+  {
+   "w": "it.",
+   "start": 39.69,
+   "end": 39.81,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 39.71,
+   "end": 39.839,
+   "beat": 8
+  },
+  {
+   "w": "should",
+   "start": 39.859,
+   "end": 40.0,
+   "beat": 8
+  },
+  {
+   "w": "we",
+   "start": 40.02,
+   "end": 40.14,
+   "beat": 8
+  },
+  {
+   "w": "answer",
+   "start": 40.099,
+   "end": 40.42,
+   "beat": 8
+  },
+  {
+   "w": "next?",
+   "start": 40.44,
+   "end": 41.15,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 41.17,
+   "end": 41.29,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.222,
+   "end": 41.362,
+   "beat": 8
+  },
+  {
+   "w": "painter,",
+   "start": 41.382,
+   "end": 42.0,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 42.02,
+   "end": 42.642,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 42.662,
+   "end": 42.802,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 42.822,
+   "end": 43.122,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 43.142,
+   "end": 43.72,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 43.74,
+   "end": 43.86,
+   "beat": 8
+  },
+  {
+   "w": "fast",
+   "start": 43.87,
+   "end": 44.162,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 44.182,
+   "end": 44.82,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.84,
+   "end": 44.962,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 44.982,
+   "end": 45.362,
+   "beat": 8
+  },
+  {
+   "w": "profile",
+   "start": 45.382,
+   "end": 45.842,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 45.862,
+   "end": 46.48,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.5,
+   "end": 46.642,
+   "beat": 8
+  },
+  {
+   "w": "review",
+   "start": 46.662,
+   "end": 47.042,
+   "beat": 8
+  },
+  {
+   "w": "requests,",
+   "start": 47.062,
+   "end": 47.67,
+   "beat": 8
+  },
+  {
+   "w": "so",
+   "start": 47.69,
+   "end": 47.842,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.862,
+   "end": 48.002,
+   "beat": 8
+  },
+  {
+   "w": "best",
+   "start": 48.022,
+   "end": 48.322,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 48.342,
+   "end": 48.83,
+   "beat": 8
+  },
+  {
+   "w": "speak",
+   "start": 48.85,
+   "end": 49.122,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 49.142,
+   "end": 49.91,
+   "beat": 8
+  },
+  {
+   "w": "you.",
+   "start": 49.93,
+   "end": 50.05,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.033,
+   "end": 51.233,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.41
+  },
+  {
+   "i": 1,
+   "start": 5.41,
+   "word0": 17,
+   "v": {},
+   "end": 7.81
+  },
+  {
+   "i": 2,
+   "start": 7.81,
+   "word0": 24,
+   "v": {},
+   "end": 13.61
+  },
+  {
+   "i": 3,
+   "start": 13.61,
+   "word0": 41,
+   "v": {},
+   "end": 19.21
+  },
+  {
+   "i": 4,
+   "start": 19.21,
+   "word0": 56,
+   "v": {},
+   "end": 25.07
+  },
+  {
+   "i": 5,
+   "start": 25.07,
+   "word0": 72,
+   "v": {},
+   "end": 29.48
+  },
+  {
+   "i": 6,
+   "start": 29.48,
+   "word0": 88,
+   "v": {},
+   "end": 35.27
+  },
+  {
+   "i": 7,
+   "start": 35.27,
+   "word0": 105,
+   "v": {},
+   "end": 39.71
+  },
+  {
+   "i": 8,
+   "start": 39.71,
+   "word0": 117,
+   "v": {},
+   "end": 51.701
+  }
+ ],
+ "hook": "A painter asks: I just got a bad review. Should I reply?",
+ "series": "Owner asks",
+ "title": "One bad review",
+ "end": {}
+}

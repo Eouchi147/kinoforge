@@ -123,6 +123,9 @@ export function ic(name, x, y, s, col, lw = 0.09) {
     case 'mail': c.beginPath(); rr(-40, -28, 80, 56, 8); c.stroke(); P([-40, -22, 0, 8, 40, -22]); break;
     case 'chat': c.beginPath(); rr(-40, -34, 80, 58, 16); c.stroke(); P([-18, 24, -24, 40, -2, 24]); circle(-18, -5, 5, col); circle(0, -5, 5, col); circle(18, -5, 5, col); break;
     case 'camera': c.beginPath(); rr(-40, -22, 80, 56, 10); c.stroke(); P([-16, -22, -10, -34, 10, -34, 16, -22]); c.beginPath(); c.arc(0, 6, 15, 0, TAU); c.stroke(); break;
+    case 'scissors': c.beginPath(); c.arc(-18, 26, 12, 0, TAU); c.stroke(); c.beginPath(); c.arc(18, 26, 12, 0, TAU); c.stroke(); P([-11, 16, 22, -40]); P([11, 16, -22, -40]); break;
+    case 'zip': P([-16, -40, -16, -4, 0, 12]); P([16, -40, 16, -4, 0, 12]); P([-16, -30, -6, -30]); P([16, -22, 6, -22]); P([-16, -14, -6, -14]); c.beginPath(); rr(-8, 12, 16, 28, 6); c.stroke(); break;
+    case 'bolt': poly([10, -44, -24, 6, -3, 6, -12, 44, 24, -10, 3, -10], col); break;
     default: throw new Error(`unknown icon "${name}"`);
   }
   c.restore();
@@ -213,7 +216,8 @@ function card(x, y, w, h, r, col, sh = 0.18, rot = 0) {
 const K = {};
 // big kinetic type. s: from, to (or say [a,b]), size, y, key, kicker, big (a time: words from it are bigger)
 K.type = (s, T0, t, th) => {
-  const ws = words([s.from, s.to]);
+  // a last word the recogniser timed at the very end of the beat still lands before the scene leaves
+  const ws = words([s.from, s.to]).map((w) => (s.t1 != null && w.start > s.t1 - 0.45 ? Object.assign({}, w, { start: s.t1 - 0.45 }) : w));
   const size = s.size || 92, fam = s.fam || th.display, weight = s.weight || (fam === 'Bebas' || fam === 'Marker' ? 400 : 800);
   let y = s.y || 640;
   if (s.kicker) {
@@ -315,6 +319,92 @@ function bike(x, y, s, t, ink = '#1d2733') {
   circle(-30, 80, 26, rgba(ink, 0.85)); circle(-30, 80, 10, '#c9ced6');
   c.restore();
 }
+// a chest of drawers: worn (dull, scratched, a knob missing, a drawer askew) or refinished
+function dresser(x, y, s, fresh) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  const body = fresh ? '#2f7f7a' : '#9a7b5c', top = fresh ? '#c98d4f' : '#86694c', knob = fresh ? '#e9bd55' : '#5e4a36';
+  c.save(); c.globalAlpha *= 0.22; c.beginPath(); c.ellipse(6, 188, 250, 24, 0, 0, TAU); c.fillStyle = '#3a2a14'; c.fill(); c.restore();
+  [-176, 150].forEach((lx) => poly([lx, 140, lx + 26, 140, lx + 19, 188, lx + 7, 188], shade(body, -0.3)));
+  fillRR(-200, -110, 400, 256, 14, body);
+  fillRR(-214, -134, 428, 34, 10, top);
+  for (let i = 0; i < 3; i++) {
+    c.save(); c.translate(0, -53 + i * 76); c.rotate(!fresh && i === 1 ? 0.028 : 0);
+    fillRR(-178, -31, 356, 62, 8, shade(body, fresh ? 0.1 : -0.08));
+    c.strokeStyle = rgba('#000000', 0.14); c.lineWidth = 3; rr(-178, -31, 356, 62, 8); c.stroke();
+    [-90, 90].forEach((kx, j) => {
+      if (!fresh && i === 2 && j === 1) { circle(kx, 0, 5, rgba('#000000', 0.35)); return; }
+      circle(kx, 0, 13, knob); if (fresh) circle(kx - 4, -4, 4, rgba('#ffffff', 0.6));
+    });
+    c.restore();
+  }
+  if (fresh) fillRR(-190, -102, 14, 236, 7, rgba('#ffffff', 0.14));
+  else {
+    c.strokeStyle = rgba('#3a2a14', 0.4); c.lineWidth = 3; c.lineCap = 'round';
+    [[-150, -66, -112, -30], [60, 14, 132, 40], [-40, 92, 12, 116], [118, -92, 152, -70], [-170, 60, -150, 100]].forEach(([a, b, d, e]) => { c.beginPath(); c.moveTo(a, b); c.lineTo(d, e); c.stroke(); });
+  }
+  c.restore();
+}
+// b0 of "One sentence": a sewing machine at home in the evening; someone asks, and the answer says nothing
+K.sewing = (s, T0, t, th) => {
+  const ak = s.ask != null ? E.inOut(clamp((t - s.ask + 0.15) / 0.5)) : 0;
+  const TY = 1180;
+  const g = c.createLinearGradient(0, TY, 0, 1920); g.addColorStop(0, '#d9b98f'); g.addColorStop(1, '#b8915f');
+  c.fillStyle = g; c.fillRect(0, TY, 1080, 840); c.fillStyle = rgba('#000000', 0.08); c.fillRect(0, TY, 1080, 10);
+  // the evening: a window with a moon, top right; it steps back when the question comes
+  if (s.eve != null && t > s.eve - 0.15) {
+    const k = spring(t - s.eve + 0.15, 2, 0.6);
+    c.save(); c.globalAlpha *= clamp((t - s.eve + 0.15) / 0.25) * (1 - ak); c.translate(680, 570); c.scale(k, k);
+    card(-120, -150, 240, 300, 26, '#22314f', 0.16);
+    c.strokeStyle = '#fffdf8'; c.lineWidth = 12; rr(-120, -150, 240, 300, 26); c.stroke(); line(0, -150, 0, 150, '#fffdf8', 8); line(-120, 0, 120, 0, '#fffdf8', 8);
+    ic('moon', 54, -74, 70, '#f3e9b0');
+    for (let i = 0; i < 5; i++) circle(-80 + (i * 67) % 170, -110 + (i * 91) % 230, 3 + (i % 2) * 1.5, rgba('#ffffff', 0.5 + 0.4 * Math.sin(t * 2 + i)));
+    c.restore();
+  }
+  // the machine on the table
+  const ek = spring(T0, 1.7, 0.7), body = '#2f5266', dark = '#1b2a36';
+  c.save(); c.translate(390 + (1 - ek) * -600, TY + 2); c.scale(1.3, 1.3);
+  c.fillStyle = rgba('#000000', 0.12); c.beginPath(); c.ellipse(10, 4, 260, 18, 0, 0, TAU); c.fill();
+  // the cloth under the needle, running off the table edge
+  const run = ak > 0 ? 0 : Math.sin(t * 13) * 7;
+  c.fillStyle = '#9db9d6'; c.beginPath(); c.moveTo(-330, -34); c.lineTo(-60, -52); c.lineTo(40, -52); c.lineTo(40, -40); c.lineTo(-60, -40); c.lineTo(-300, 30); c.lineTo(-360, 40); c.closePath(); c.fill();
+  c.strokeStyle = rgba('#ffffff', 0.75); c.lineWidth = 3; c.setLineDash([10, 8]); c.lineDashOffset = -t * 30 * (ak > 0 ? 0 : 1); c.beginPath(); c.moveTo(-318, -22); c.lineTo(-62, -44); c.lineTo(36, -44); c.stroke(); c.setLineDash([]); c.lineDashOffset = 0;
+  fillRR(-210, -40, 420, 40, 14, body); fillRR(-210, -14, 420, 14, 7, shade(body, -0.12));
+  fillRR(110, -250, 96, 220, 22, body);
+  fillRR(-190, -268, 396, 92, 34, body);
+  fillRR(-200, -268, 104, 170, 26, body);
+  fillRR(-40, -246, 170, 46, 12, '#f1e7d6'); circle(-12, -223, 9, th.accent); fillRR(14, -229, 96, 12, 6, rgba(dark, 0.35)); fillRR(-180, -160, 64, 8, 4, '#e9bd55'); fillRR(124, -60, 68, 8, 4, '#e9bd55');
+  line(-148, -98, -148, -58 + run, '#aab1bb', 6); fillRR(-166, -58, 38, 8, 4, '#aab1bb');
+  circle(214, -206, 46, dark); circle(214, -206, 20, '#e9bd55');
+  fillRR(-8, -322, 54, 54, 8, th.accent); fillRR(-14, -328, 66, 10, 5, dark); fillRR(-14, -274, 66, 10, 5, dark);
+  c.strokeStyle = th.accent; c.lineWidth = 3; c.beginPath(); c.moveTo(-8, -296); c.quadraticCurveTo(-110, -330, -148, -268); c.stroke();
+  c.restore();
+  // folded work waiting, and the scissors
+  c.save(); c.translate(800 + (1 - ek) * 500, TY + 2); c.scale(0.85, 0.85);
+  [['#c97b63', 0], ['#e9d9bf', -38], ['#5f7fa3', -76]].forEach(([col, dy], i) => { fillRR(-110 + i * 8, dy - 38, 220 - i * 16, 38, 16, col); fillRR(-110 + i * 8, dy - 14, 220 - i * 16, 8, 4, shade(col, -0.14)); });
+  c.restore();
+  // the room steps back behind a veil when the question comes (one veil, so overlapping parts stay solid)
+  if (ak > 0) { c.fillStyle = rgba('#f5eee2', 0.42 * ak); c.fillRect(0, 360, 1080, 1560); }
+  // the question, then the answer that says nothing
+  if (s.ask != null && t > s.ask - 0.15) {
+    const k = spring(t - s.ask + 0.15, 2.2, 0.6);
+    c.save(); c.translate(X0, 470); c.scale(k, k); c.globalAlpha *= clamp((t - s.ask + 0.15) / 0.2);
+    circle(48, 60, 48, rgba(th.ink, 0.12)); ic('person', 48, 66, 54, rgba(th.ink, 0.6), 0.09);
+    card(116, 0, 470, 124, 40, '#ffffff', 0.14);
+    kinetic(words(s.askWords), t, { x: 152, y: 80, size: 54, weight: 700, fam: 'InterUI', color: th.ink, align: 'left', style: 'none', cap: true, bare: true });
+    T('?', 152 + TW('What you do', 54, 700) + 6, 80, { size: 54, weight: 700, color: th.accent });
+    c.restore();
+  }
+  if (s.say != null && t > s.say - 0.15) {
+    const Tk = t - s.say + 0.15, k = spring(Tk, 2.2, 0.6);
+    const ws = words(s.sayWords), lines = layout(ws, 54, 700, 'InterUI', 560, false, true, true), bw = lines[0].w + 80;
+    const fade = s.fade != null ? E.inOut(clamp((t - s.fade) / 0.8)) : 0;
+    c.save(); c.translate(X1, 624); c.scale(k, k); c.globalAlpha *= clamp(Tk / 0.2);
+    c.save(); c.globalAlpha *= 1 - fade * 0.75; card(-bw, 0, bw, 124, 40, th.accent, 0.14); c.restore();
+    if (fade > 0) { c.save(); c.globalAlpha *= fade; c.setLineDash([14, 12]); c.strokeStyle = rgba(th.ink, 0.35); c.lineWidth = 4; rr(-bw, 0, bw, 124, 40); c.stroke(); c.setLineDash([]); c.restore(); }
+    kinetic(ws, t, { lines, x: -bw + 40, y: 80, size: 54, weight: 700, fam: 'InterUI', color: mix('#ffffff', th.sub, fade), align: 'left', early: 0.1 });
+    c.restore();
+  }
+};
 function heart(x, y, s, col) {
   c.save(); c.translate(x, y); c.scale(s / 40, s / 40); c.fillStyle = col;
   c.beginPath(); c.moveTo(0, 14); c.bezierCurveTo(-30, -6, -16, -32, 0, -16); c.bezierCurveTo(16, -32, 30, -6, 0, 14); c.fill(); c.restore();
@@ -339,12 +429,31 @@ function searchBar(x, y, w, q, k, th, h = 96) {
 // b0: the cake, the love at work, then the search that finds nothing
 K.kitchen = (s, T0, t, th) => {
   const sk = s.search ? E.inOut(clamp((t - s.search) / 0.6)) : 0;
+  const garage = s.subject === 'dresser';
+  if (garage) {
+    // the garage: a panelled door behind, a concrete floor, a drop cloth
+    c.save(); c.globalAlpha *= 1 - sk;
+    fillRR(170, 470, 740, 620, 18, rgba(th.ink, 0.06));
+    for (let i = 1; i < 5; i++) fillRR(170, 470 + i * 124, 740, 6, 3, rgba(th.ink, 0.08));
+    for (let i = 0; i < 4; i++) fillRR(250 + i * 180, 510, 100, 54, 10, rgba('#ffffff', 0.55));
+    c.restore();
+    const g = c.createLinearGradient(0, 1050, 0, 1920); g.addColorStop(0, '#cfc8bb'); g.addColorStop(1, '#aaa294');
+    c.save(); c.globalAlpha *= 1 - sk * 0.4; c.fillStyle = g; c.fillRect(0, 1090 - sk * 80, 1080, 900); c.fillStyle = rgba('#000000', 0.07); c.fillRect(0, 1090 - sk * 80, 1080, 8); c.restore();
+    c.save(); c.globalAlpha *= 0.9 * (1 - sk * 0.5); c.beginPath(); c.ellipse(CX, lerp(1112, 1200, sk), lerp(400, 250, sk), lerp(46, 28, sk), 0, 0, TAU); c.fillStyle = '#efe6d3'; c.fill(); c.restore();
+  } else {
   // counter
   const g = c.createLinearGradient(0, 1000, 0, 1920); g.addColorStop(0, '#d9b98f'); g.addColorStop(1, '#b8915f');
   c.save(); c.globalAlpha *= 1 - sk * 0.4; c.fillStyle = g; c.fillRect(0, 1050 - sk * 80, 1080, 900); c.restore();
   for (let i = 0; i < 6; i++) { c.strokeStyle = rgba('#8a6435', 0.15); c.lineWidth = 3; c.beginPath(); c.moveTo(0, 1100 + i * 40 - sk * 80); c.lineTo(1080, 1090 + i * 40 - sk * 80 + Math.sin(i) * 10); c.stroke(); }
+  }
   const cy = lerp(880, 1060, sk), cs = lerp(1.2, 0.72, sk) * (1 + Math.sin(t * 1.2) * 0.005);
-  if (s.subject === 'bike') bike(CX, cy, cs, t); else cake(CX, cy, cs, t);
+  if (garage) dresser(CX, cy, cs, true); else if (s.subject === 'bike') bike(CX, cy, cs, t); else cake(CX, cy, cs, t);
+  // the work shines: small stars that twinkle around it
+  if (garage && s.shine != null) for (let i = 0; i < 6; i++) {
+    const Tk = t - s.shine - i * 0.1; if (Tk < 0) continue;
+    const k = spring(Tk, 2.4, 0.5) * (0.75 + 0.25 * Math.sin(t * 4 + i * 2)) * (1 - sk);
+    c.save(); c.translate(CX + [-300, 290, -250, 250, -60, 120][i], cy + [-190, -210, 60, 10, -300, -290][i]); c.scale(k, k); ic('star', 0, 0, 44 + (i % 3) * 14, '#f5b83d', 0.07); c.restore();
+  }
   // hearts rise from the cake on "loves"
   if (s.loves) for (let i = 0; i < 7; i++) {
     const Tk = t - s.loves - i * 0.12;
@@ -610,7 +719,8 @@ function panel(name, T0, t, st, th, x, y, w, h) {
     });
   } else if (name === 'answers') {
     // three answers written once: each appears on its word
-    [['a1', 'card'], ['a2', 'bag'], ['a3', 'calendar']].forEach(([key, icon], j) => {
+    [['a1', 'card'], ['a2', 'bag'], ['a3', 'calendar']].forEach(([key, ic0], j) => {
+      const icon = (st.icons && st.icons[j]) || ic0;
       const Tk = at(key); if (Tk < 0) { c.setLineDash([12, 10]); c.strokeStyle = rgba(th.ink, 0.18); c.lineWidth = 3; rr(x + j * 30, y + 14 + j * 138, w - 60, 112, 28); c.stroke(); c.setLineDash([]); return; }
       const k = spring(Tk, 2.2, 0.6);
       c.save(); c.translate((1 - k) * 90, 0); c.globalAlpha *= clamp(Tk / 0.2);
@@ -645,6 +755,161 @@ function panel(name, T0, t, st, th, x, y, w, h) {
       const hk = spring(Tk - 0.7, 2.2, 0.55);
       if (hk > 0) { c.save(); c.translate(x + 70, y + 380); c.scale(hk, hk); circle(0, 0, 54, rgba(th.ok, 0.16)); ic('person', 0, 4, 56, th.ok, 0.09); circle(44, -40, 24, th.ok); ic('check', 44, -40, 24, '#ffffff', 0.16); c.restore(); }
     }
+  } else if (name === 'town') {
+    // where: a map, a pin that drops, and the town named
+    const mh = h - 20, mx = x + w / 2, my = y + 150;
+    card(x, y, w, mh, 26, '#eef1e8', 0.1);
+    c.save(); rr(x, y, w, mh, 26); c.clip();
+    c.strokeStyle = '#ffffff'; c.lineWidth = 18;
+    for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(x - 40, y + 60 + i * 120); c.lineTo(x + w + 40, y + 20 + i * 120 + 50); c.stroke(); }
+    for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(x + 40 + i * 150, y - 20); c.lineTo(x + 80 + i * 150, y + h); c.stroke(); }
+    fillRR(x + 50, y + 240, 170, 110, 20, '#cfe5c4'); fillRR(x + w - 190, y + 40, 140, 90, 20, '#cfe5c4');
+    c.restore();
+    const Tk = at('pin');
+    if (Tk > -0.1) {
+      const k = spring(Tk + 0.1, 2.2, 0.5);
+      circle(mx, my + 64, 34 * E.out(clamp((Tk - 0.2) / 0.3)), rgba(th.accent, 0.22));
+      c.save(); c.translate(mx, my + 62); c.scale(k, k); c.translate(0, -62 - (1 - clamp((Tk + 0.1) / 0.25)) * 160);
+      c.fillStyle = th.accent; c.beginPath(); c.moveTo(0, 62); c.quadraticCurveTo(-54, 2, -48, -22); c.arc(0, -22, 48, Math.PI, 0); c.quadraticCurveTo(54, 2, 0, 62); c.closePath(); c.fill(); circle(0, -22, 18, '#ffffff');
+      c.restore();
+      const ws = words(st.pinWords), lines = layout(ws, 46, 700, 'InterUI', 560, false, true, true), bw = lines[0].w + 76;
+      const lk = spring(Tk - 0.2, 2.2, 0.55);
+      c.save(); c.translate(mx, y + mh - 96); c.scale(lk, lk); card(-bw / 2, -48, bw, 96, 48, th.ink, 0.2);
+      kinetic(ws, t, { lines, x: 0, y: 16, size: 46, weight: 700, fam: 'InterUI', color: '#fffdf8', align: 'center', style: 'none' });
+      c.restore();
+    }
+  } else if (name === 'week') {
+    // when: five evenings and one whole Saturday
+    const cols = 7, gap = 14, cw = (w - 6 * gap) / cols, ch = h - 170;
+    for (let i = 0; i < cols; i++) {
+      const bx = x + i * (cw + gap);
+      fillRR(bx, y + 10, cw, ch, 16, rgba(th.ink, 0.05));
+      if (i < 5) {
+        const k = E.out(clamp((at('eve') + 0.1 - i * 0.07) / 0.4));
+        if (k > 0) { fillRR(bx + 7, y + 3 + ch - ch * 0.36 * k, cw - 14, ch * 0.36 * k, 11, '#22314f'); c.save(); c.globalAlpha *= k; ic('moon', bx + cw / 2 - 2, y + 3 + ch - ch * 0.18, 30, '#f3e9b0'); c.restore(); }
+      } else if (i === 5) {
+        const k = E.out(clamp((at('sat') + 0.1) / 0.45));
+        if (k > 0) { fillRR(bx + 7, y + 3 + ch - (ch - 14) * k, cw - 14, (ch - 14) * k, 11, th.accent); c.save(); c.globalAlpha *= k; ic('sun', bx + cw / 2, y + 10 + ch * 0.5, 44, '#ffffff', 0.1); c.restore(); }
+      }
+      circle(bx + cw / 2, y + ch + 38, 8, i === 5 && at('sat') > 0 ? th.accent : i < 5 && at('eve') > 0 ? '#22314f' : rgba(th.ink, 0.2));
+    }
+    if (at('eve') > -0.15) kinetic(words(st.words), t, { x: x + w / 2, y: y + h - 34, size: 52, weight: 800, fam: 'InterUI', color: th.ink, align: 'center', cap: true, bare: true, maxW: w });
+  } else if (name === 'top') {
+    // the one sentence as a strip, then the same strip at the top of a profile, a page and a card
+    card(x, y + 6, w, 92, 46, th.accent, 0.12);
+    [['scissors', 150], ['pin', 120], ['clock', 160]].forEach(([n, bw], j) => { const ix = x + 58 + j * 200; ic(n, ix, y + 52, 42, '#ffffff', 0.1); fillRR(ix + 34, y + 44, bw - 50, 16, 8, rgba('#ffffff', 0.9)); });
+    const gw = (w - 2 * 24) / 3, by = y + 138, bh = 226;
+    [['a1'], ['a2'], ['a3']].forEach(([key], j) => {
+      const bx = x + j * (gw + 24), Tk = at(key);
+      card(bx, by, gw, bh, 22, '#ffffff', 0.1);
+      if (j === 0) { circle(bx + 48, by + 112, 28, rgba(th.ink, 0.1)); ic('person', bx + 48, by + 116, 32, rgba(th.ink, 0.45), 0.1); fillRR(bx + 88, by + 98, gw - 110, 14, 7, rgba(th.ink, 0.3)); fillRR(bx + 88, by + 122, gw - 130, 12, 6, rgba(th.ink, 0.15)); fillRR(bx + 18, by + 168, gw - 36, 12, 6, rgba(th.ink, 0.12)); fillRR(bx + 18, by + 190, gw - 70, 12, 6, rgba(th.ink, 0.12)); }
+      else if (j === 1) { fillRR(bx + 18, by + 66, gw - 36, 84, 12, rgba(th.accent, 0.16)); ic('shirt', bx + gw / 2, by + 108, 44, rgba(th.accent, 0.7), 0.09); fillRR(bx + 18, by + 166, gw - 36, 12, 6, rgba(th.ink, 0.12)); fillRR(bx + 18, by + 188, gw - 80, 12, 6, rgba(th.ink, 0.12)); }
+      else { fillRR(bx + 18, by + 66, gw - 36, 138, 12, rgba(th.ink, 0.05)); circle(bx + 50, by + 112, 18, rgba(th.accent, 0.5)); fillRR(bx + 78, by + 104, gw - 110, 14, 7, rgba(th.ink, 0.3)); fillRR(bx + 34, by + 150, gw - 80, 10, 5, rgba(th.ink, 0.15)); fillRR(bx + 34, by + 170, gw - 110, 10, 5, rgba(th.ink, 0.15)); }
+      if (Tk < -0.1) { c.setLineDash([10, 8]); c.strokeStyle = rgba(th.ink, 0.22); c.lineWidth = 3; rr(bx + 16, by + 18, gw - 32, 28, 14); c.stroke(); c.setLineDash([]); return; }
+      fillRR(bx + 16, by + 18, (gw - 32) * E.out(clamp((Tk + 0.1) / 0.35)), 28, 14, th.accent);
+      const k = spring(Tk - 0.15, 2.4, 0.5);
+      c.save(); c.translate(bx + gw - 14, by + 14); c.scale(k, k); circle(0, 0, 22, th.ok); ic('check', 0, 0, 22, '#ffffff', 0.16); c.restore();
+      kinetic(words(st[key + 'w']), t, { x: bx + gw / 2, y: by + bh + 58, size: 44, weight: 700, fam: 'InterUI', color: th.ink, align: 'center', style: 'none', cap: true, bare: true });
+    });
+  } else if (name === 'beforeafter') {
+    // two prints of the same chest from the same spot: worn, then refinished
+    const fw = (w - 30) / 2, fh = 318;
+    const frame = (fx, fresh, k, a) => {
+      c.save(); c.globalAlpha *= a; c.translate(fx + fw / 2, y + 8 + fh / 2); c.scale(k, k); c.rotate((fresh ? 0.02 : -0.02) + (1 - k) * 0.2); c.translate(-fw / 2, -fh / 2);
+      card(0, 0, fw, fh, 14, '#ffffff', 0.16);
+      c.save(); rr(12, 12, fw - 24, fh - 78, 8); c.clip();
+      c.fillStyle = '#e7e1d6'; c.fillRect(0, 0, fw, fh); c.fillStyle = '#c4bcae'; c.fillRect(0, fh - 132, fw, 132);
+      dresser(fw / 2, 118, 0.5, fresh);
+      c.restore();
+      kinetic(words(fresh ? st.w2 : st.w1), t, { x: fw / 2, y: fh - 22, size: 40, weight: 800, fam: 'InterUI', color: fresh ? th.accent : th.sub, align: 'center', style: 'none', cap: true, bare: true });
+      c.restore();
+    };
+    frame(x, false, spring(T0 - 0.1, 2, 0.6), clamp((T0 - 0.1) / 0.2));
+    if (at('after') > -0.1) frame(x + fw + 30, true, spring(at('after') + 0.1, 2, 0.6), clamp((at('after') + 0.1) / 0.2));
+    else { c.setLineDash([12, 10]); c.strokeStyle = rgba(th.ink, 0.2); c.lineWidth = 3; rr(x + fw + 30, y + 8, fw, fh, 14); c.stroke(); c.setLineDash([]); }
+    if (at('same') > -0.1) {
+      const ws = words(st.sameWords), lines = layout(ws, 42, 700, 'InterUI', 560, false, true, true), bw = lines[0].w + 130;
+      const k = spring(at('same') + 0.1, 2.2, 0.55);
+      c.save(); c.translate(x + w / 2, y + fh + 78); c.scale(k, k); card(-bw / 2, -44, bw, 88, 44, th.ink, 0.2); ic('camera', -bw / 2 + 52, 0, 40, '#fffdf8', 0.11);
+      kinetic(ws, t, { lines, x: 30, y: 14, size: 42, weight: 700, fam: 'InterUI', color: '#fffdf8', align: 'center', style: 'none' });
+      c.restore();
+    }
+  } else if (name === 'daylight') {
+    // one print: the finished chest by a window, and the daylight that reaches it
+    const fh = 346, k = spring(T0 - 0.1, 2, 0.6);
+    c.save(); c.globalAlpha *= clamp((T0 - 0.1) / 0.2); c.translate(x + w / 2, y + 8 + fh / 2); c.scale(k, k); c.translate(-w / 2, -fh / 2);
+    card(0, 0, w, fh, 14, '#ffffff', 0.16);
+    c.save(); rr(12, 12, w - 24, fh - 24, 8); c.clip();
+    const lk = st.light != null ? E.inOut(clamp((t - st.light) / 1.2)) : 0;
+    c.fillStyle = mix('#cfc6b6', '#f3ead9', lk); c.fillRect(0, 0, w, fh); c.fillStyle = mix('#a99d88', '#d9c9ae', lk); c.fillRect(0, fh - 96, w, 96);
+    // the window
+    fillRR(46, 44, 176, 190, 10, '#ffffff'); const sg = c.createLinearGradient(0, 54, 0, 224); sg.addColorStop(0, '#8fc7f2'); sg.addColorStop(1, '#dff1fb'); c.fillStyle = sg; c.fillRect(56, 54, 156, 170);
+    line(134, 54, 134, 224, '#ffffff', 8); line(56, 139, 212, 139, '#ffffff', 8); ic('sun', 174, 96, 44, '#ffd45c', 0.12);
+    dresser(w - 190, 170, 0.5, true);
+    if (lk > 0) { c.save(); c.globalAlpha *= 0.34 * lk; c.fillStyle = '#fff3c4'; c.beginPath(); c.moveTo(56, 54); c.lineTo(212, 54); c.lineTo(w - 20, fh - 12); c.lineTo(190, fh - 12); c.closePath(); c.fill(); c.restore(); }
+    c.restore(); c.restore();
+    if (st.near != null && t > st.near - 0.1) {
+      const ws = words(st.nearWords), lines = layout(ws, 42, 700, 'InterUI', 560, false, true, true), bw = lines[0].w + 70;
+      const nk = spring(t - st.near + 0.1, 2.2, 0.55);
+      c.save(); c.translate(x + w / 2, y + fh + 66); c.scale(nk, nk); card(-bw / 2, -44, bw, 88, 44, th.ink, 0.2);
+      kinetic(ws, t, { lines, x: 0, y: 14, size: 42, weight: 700, fam: 'InterUI', color: '#fffdf8', align: 'center', style: 'none' });
+      c.restore();
+    }
+  } else if (name === 'hands') {
+    // one print: a hand and a brush, the colour going on stroke by stroke
+    const fh = 346, k = spring(T0 - 0.1, 2, 0.6), teal = '#2f7f7a';
+    c.save(); c.globalAlpha *= clamp((T0 - 0.1) / 0.2); c.translate(x + w / 2, y + 8 + fh / 2); c.scale(k, k); c.translate(-w / 2, -fh / 2);
+    card(0, 0, w, fh, 14, '#ffffff', 0.16);
+    c.save(); rr(12, 12, w - 24, fh - 24, 8); c.clip();
+    c.fillStyle = '#e6dccb'; c.fillRect(0, 0, w, fh);
+    const pk = clamp((T0 - 0.5) / 3.2), bx0 = 60, bw0 = w - 200, edge = bx0 + bw0 * (0.18 + 0.72 * pk);
+    fillRR(bx0, 70, bw0, 200, 12, '#9a7b5c'); circle(bx0 + bw0 / 2, 170, 15, '#5e4a36');
+    c.save(); rr(bx0, 70, bw0, 200, 12); c.clip(); c.fillStyle = teal; c.fillRect(bx0, 70, edge - bx0, 200);
+    for (let i = 0; i < 5; i++) { c.beginPath(); c.ellipse(edge, 90 + i * 40, 16 + (i % 2) * 10, 22, 0, 0, TAU); c.fill(); }
+    c.fillStyle = rgba('#ffffff', 0.1); for (let i = 0; i < 4; i++) c.fillRect(bx0, 92 + i * 48, edge - bx0 - 10, 6);
+    c.restore();
+    if (pk > 0.5) circle(bx0 + bw0 / 2, 170, 15, bx0 + bw0 / 2 < edge - 20 ? '#e9bd55' : '#5e4a36');
+    // the brush and the hand that holds it
+    const hy = 170 + Math.sin(t * 4.2) * 62;
+    c.save(); c.translate(edge + 6, hy); c.rotate(-0.2 + Math.cos(t * 4.2) * 0.05);
+    c.lineCap = 'round'; c.strokeStyle = '#e0a58a'; c.lineWidth = 78; c.beginPath(); c.moveTo(150, 34); c.lineTo(420, 200); c.stroke();
+    c.strokeStyle = th.accent; c.lineWidth = 92; c.beginPath(); c.moveTo(330, 146); c.lineTo(480, 238); c.stroke();
+    fillRR(-34, -26, 40, 52, 8, '#3a2a1c'); fillRR(-40, -26, 14, 52, 6, teal); fillRR(6, -22, 30, 44, 4, '#b9bec6'); fillRR(36, -11, 150, 22, 11, '#c98d4f');
+    c.fillStyle = '#e0a58a'; c.beginPath(); c.ellipse(128, 12, 56, 44, 0.3, 0, TAU); c.fill();
+    for (let i = 0; i < 4; i++) fillRR(78 + i * 24, -30, 20, 46, 10, shade('#e0a58a', -0.06 - i * 0.02));
+    c.restore();
+    c.restore(); c.restore();
+    if (st.real != null && t > st.real - 0.1) {
+      const ws = words(st.realWords), lines = layout(ws, 42, 700, 'InterUI', 560, false, true, true), bw = lines[0].w + 130;
+      const nk = spring(t - st.real + 0.1, 2.2, 0.55);
+      c.save(); c.translate(x + w / 2, y + fh + 66); c.scale(nk, nk); card(-bw / 2, -44, bw, 88, 44, th.ink, 0.2); ic('person', -bw / 2 + 52, 4, 40, '#fffdf8', 0.11);
+      kinetic(ws, t, { lines, x: 30, y: 14, size: 42, weight: 700, fam: 'InterUI', color: '#fffdf8', align: 'center', style: 'none' });
+      c.restore();
+    }
+  } else if (name === 'lines') {
+    // the three prints, each with one line under it: what it was, and what you did
+    const gw = (w - 40) / 3, gh = 190;
+    const k1 = E.out(clamp((at('was') + 0.1) / 0.4)), k2 = E.out(clamp((at('did') + 0.1) / 0.4));
+    for (let j = 0; j < 3; j++) {
+      const bx = x + j * (gw + 20), ek = spring(T0 - 0.1 - j * 0.1, 2, 0.6);
+      c.save(); c.translate(bx + gw / 2, y + 8 + gh / 2); c.scale(ek, ek); c.translate(-gw / 2, -gh / 2);
+      card(0, 0, gw, gh, 12, '#ffffff', 0.14);
+      c.save(); rr(9, 9, gw - 18, gh - 18, 6); c.clip();
+      c.fillStyle = ['#e7e1d6', '#f3ead9', '#e6dccb'][j]; c.fillRect(0, 0, gw, gh);
+      if (j === 0) { c.fillStyle = '#c4bcae'; c.fillRect(0, gh - 66, gw, 66); dresser(gw / 2 - 43, 90, 0.2, false); dresser(gw / 2 + 45, 90, 0.2, true); }
+      else if (j === 1) { c.fillStyle = '#d9c9ae'; c.fillRect(0, gh - 56, gw, 56); fillRR(18, 26, 52, 66, 4, '#bfe0f5'); dresser(gw / 2 + 30, 96, 0.26, true); }
+      else { fillRR(20, 44, gw - 70, 104, 6, '#2f7f7a'); fillRR(gw - 78, 70, 14, 50, 4, '#3a2a1c'); fillRR(gw - 64, 86, 60, 18, 9, '#c98d4f'); }
+      c.restore(); c.restore();
+      const lw = gw - 16;
+      fillRR(bx + 8, y + gh + 34, lw * [0.8, 0.95, 0.7][j] * k1, 18, 9, rgba(th.ink, 0.4));
+      fillRR(bx + 8, y + gh + 66, lw * [0.95, 0.7, 0.85][j] * k2, 18, 9, th.accent);
+    }
+    [['was', 'wasWords', rgba(th.ink, 0.4), th.ink], ['did', 'didWords', th.accent, th.accent]].forEach(([key, wk, sw, col], i) => {
+      if (at(key) < -0.1) return;
+      const ry = y + gh + 176 + i * 78;
+      fillRR(x + 8, ry - 26, 70, 18, 9, sw);
+      kinetic(words(st[wk]), t, { x: x + 104, y: ry, size: 54, weight: 700, fam: 'InterUI', color: col, align: 'left', style: 'none', cap: true, bare: true });
+    });
   } else if (name === 'verify') {
     const mx = x + w / 2, my = y + 180;
     const k = E.inOut(clamp((at('verify') > 0 ? at('verify') : T0 - 0.5) / 0.8));
@@ -682,8 +947,8 @@ K.profile = (s, T0, t, th) => {
   const px = x + 40, py = y + 210, pw = w - 80, ph = h - 250;
   if (cur < 0) {
     // before the first step: the empty profile, waiting
-    kinetic(words(s.intro), t, { x: CX, y: py + 250, size: 96, fam: th.display, weight: 800, color: th.ink, align: 'center', key: s.key, keyColor: th.accent, maxW: pw, cap: true });
-    bars(px, py + 420, [pw - 100, pw - 220, pw - 300], th);
+    kinetic(words(s.intro), t, { x: CX, y: py + (s.introY || 250), size: s.introSize || 96, fam: th.display, weight: 800, color: th.ink, align: 'center', key: s.key, keyColor: th.accent, maxW: pw, cap: true });
+    if (s.introBars !== false) bars(px, py + 420, [pw - 100, pw - 220, pw - 300], th);
   } else {
     for (let i = Math.max(0, cur - 1); i <= cur; i++) {
       const st = steps[i];
@@ -942,7 +1207,96 @@ function sitePhoto(st, t, th) {
   // footer
   c.fillStyle = ink; c.fillRect(0, 1000, W, 900); circle(48, 1054, 18, '#ffffff'); for (let i = 0; i < 3; i++) fillRR(30, 1100 + i * 30, [200, 250, 150][i], 12, 6, rgba('#ffffff', 0.35));
 }
+// the electrician: services written as codes, nothing that shows the work is safe, and an email at the very bottom
+function siteElectric(st, t, th) {
+  const W = SITE.w, amber = '#f2b01e', ink = '#1c1f26', green = '#2f8f4e';
+  c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, 2400);
+  circle(36, 43, 18, amber);
+  both(fixK(st, 'call'), () => navBars(W, '#b3b8c2'), (k) => {
+    const sc = lerp(0.6, 1, E.outBack(clamp(k)));
+    c.save(); c.translate(W / 2 + 24, 43); c.scale(sc, sc); fillRR(-150, -30, 300, 60, 30, th.ok); ic('phone', -84, 0, 26, '#0b2a14', 0.11); T('Call now', 20, 11, { size: 28, weight: 700, color: '#0b2a14', align: 'center' }); c.restore();
+  });
+  c.fillStyle = ink; c.fillRect(0, 86, W, 214); ic('bolt', W - 92, 192, 140, amber);
+  fillRR(30, 150, 200, 26, 10, '#ffffff'); fillRR(30, 192, 140, 26, 10, '#ffffff'); fillRR(30, 240, 120, 14, 7, rgba('#ffffff', 0.45));
+  T('Services', 30, 342, { size: 30, weight: 800, color: ink });
+  // the services: rows of codes and part names, or one line the way a customer says it
+  both(fixK(st, 'plain'), () => {
+    for (let i = 0; i < 5; i++) {
+      const y = 370 + i * 21;
+      c.strokeStyle = '#8b93a1'; c.lineWidth = 1.5; rr(30, y, 78, 16, 3); c.stroke();
+      for (let j = 0; j < 6; j++) fillRR(35 + j * 12 + (j > 1 ? 4 : 0), y + 4, [8, 8, 6, 8, 8, 6][(i + j) % 6], 8, 1, '#8b93a1');
+      fillRR(118, y + 4, [150, 110, 170, 130, 90][i], 8, 4, '#b9bfc9'); fillRR(118 + [158, 118, 178, 138, 98][i], y + 4, [90, 120, 60, 110, 140][i], 8, 4, '#d3d8df');
+    }
+  }, (k) => {
+    fillRR(30, 368, W - 60, 64, 16, '#fff3d2'); ic('bolt', 60, 400, 34, '#c98a00');
+    T('My breaker keeps tripping', 86, 409, { size: 24, weight: 700, color: ink });
+    for (let i = 0; i < 1; i++) { const kk = clamp(k * 2 - 0.6); c.save(); c.globalAlpha *= kk; fillRR(30, 438, W - 60, 34, 12, '#f3f4f6'); circle(52, 455, 8, amber); fillRR(72, 449, 190, 12, 6, rgba(ink, 0.6)); c.restore(); }
+  });
+  // proof: nothing where a licence and reviews should be, or the licence number and three reviews
+  both(fixK(st, 'trust'), () => {
+    fillRR(30, 510, W - 60, 160, 18, '#f3f4f6');
+    for (let i = 0; i < 5; i++) fillRR(50, 534 + i * 26, [310, 280, 330, 250, 180][i], 10, 5, '#c9ced6');
+  }, (k) => {
+    fillRR(30, 510, W - 60, 66, 16, '#eaf7ee'); ic('shield', 64, 543, 38, green, 0.1);
+    T('Licence', 96, 553, { size: 27, weight: 800, color: '#14532d' });
+    for (let j = 0; j < 7; j++) fillRR(214 + j * 23, 531, 17, 25, 5, rgba('#14532d', 0.7));
+    for (let i = 0; i < 3; i++) {
+      const kk = clamp(k * 2.2 - 0.5 - i * 0.25), x = 30 + i * 126; c.save(); c.globalAlpha *= kk; c.translate(0, (1 - kk) * 16);
+      fillRR(x, 588, 118, 84, 14, '#f3f4f6'); for (let j = 0; j < 5; j++) ic('star', x + 18 + j * 20, 610, 17, '#f5a623', 0.07);
+      fillRR(x + 12, 630, 90, 9, 5, rgba(ink, 0.45)); fillRR(x + 12, 648, 62, 9, 5, rgba(ink, 0.25)); c.restore();
+    }
+  });
+  // about, then the footer: the email address is the last thing on the page
+  fillRR(30, 730, W - 60, 120, 16, '#f3f4f6'); ic('house', 96, 790, 64, '#9aa3b1', 0.08); fillRR(160, 766, 190, 14, 7, '#aeb5c0'); fillRR(160, 794, 150, 12, 6, '#cdd2da'); fillRR(160, 818, 170, 12, 6, '#cdd2da');
+  for (let i = 0; i < 3; i++) fillRR(30, 880 + i * 28, [340, 300, 220][i], 12, 6, '#d3d8df');
+  c.fillStyle = ink; c.fillRect(0, 1000, W, 900); circle(48, 1052, 18, amber); for (let i = 0; i < 2; i++) fillRR(30, 1096 + i * 28, [220, 170][i], 12, 6, rgba('#ffffff', 0.3));
+  ic('mail', 50, 1182, 30, '#ffffff', 0.12); fillRR(78, 1174, 96, 16, 8, rgba('#ffffff', 0.8)); circle(184, 1182, 7, rgba('#ffffff', 0.8)); fillRR(196, 1174, 84, 16, 8, rgba('#ffffff', 0.8));
+}
+// the mover: nine paragraphs before anything, a page that slides sideways on a phone, and reviews signed by nobody
+function siteMover(st, t, th) {
+  const W = SITE.w, orange = '#f26b21', ink = '#14213d';
+  c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, 2400);
+  circle(36, 43, 18, orange); navBars(W, '#b3b8c2');
+  both(fixK(st, 'lines'), () => {
+    for (let p = 0; p < 9; p++) for (let j = 0; j < 3; j++) fillRR(30, 104 + p * 41 + j * 11, j < 2 ? W - 60 - ((p * 7 + j * 13) % 30) : W - 150 - (p * 23) % 110, 6, 3, '#b3b9c4');
+  }, (k) => {
+    c.fillStyle = '#fff1e6'; c.fillRect(0, 86, W, 384); ic('van', W - 120, 176, 170, orange, 0.07);
+    [250, 210, 150].forEach((bw, i) => { const kk = clamp(k * 2.4 - i * 0.3); fillRR(30, 262 + i * 38, bw * kk, 26, 10, ink); });
+    const bk = clamp(k * 2.4 - 1.1), sc = lerp(0.6, 1, E.outBack(bk));
+    c.save(); c.globalAlpha *= bk; c.translate(145, 420); c.scale(sc, sc); fillRR(-115, -32, 230, 64, 32, orange); T('Get a quote', 0, 10, { size: 27, weight: 800, color: '#ffffff', align: 'center' }); c.restore();
+  });
+  // on a phone: a desktop page that slides sideways, or big text that fits
+  both(fixK(st, 'phone'), () => {
+    c.save(); c.translate(-26 + Math.sin(t * 2.3) * 24, 0);
+    fillRR(30, 506, 520, 70, 6, '#dfe3e9');
+    for (let i = 0; i < 24; i++) fillRR(30 + (i % 4) * 134, 590 + Math.floor(i / 4) * 15, 118 - (i * 13) % 30, 5, 2.5, '#b3b9c4');
+    c.restore();
+    fillRR(30, 690, W - 60, 6, 3, '#e3e6eb'); fillRR(30 + (0.5 + 0.5 * Math.sin(t * 2.3)) * 120, 690, 150, 6, 3, '#8b93a1');
+  }, (k) => {
+    fillRR(30, 510, W - 60, 190, 18, '#f3f4f6');
+    [W - 110, W - 170].forEach((bw, i) => fillRR(50, 534 + i * 44, bw * clamp(k * 2 - i * 0.3), 30, 12, ink));
+    for (let i = 0; i < 2; i++) fillRR(50, 634 + i * 28, [W - 120, W - 190][i], 14, 7, '#aeb5c0');
+  });
+  // reviews: "Great service, a customer", or three with a first name and a month
+  T('Reviews', 30, 764, { size: 30, weight: 800, color: ink });
+  both(fixK(st, 'reviews'), () => {
+    fillRR(30, 782, W - 60, 150, 18, '#f3f4f6'); for (let j = 0; j < 5; j++) ic('star', 62 + j * 30, 814, 24, '#c2c8d1', 0.07);
+    T('Great service', 50, 868, { size: 29, weight: 700, color: rgba(ink, 0.8), italic: true });
+    T('A customer', 50, 906, { size: 22, weight: 600, color: '#8b93a1' });
+  }, (k) => {
+    for (let i = 0; i < 3; i++) {
+      const kk = clamp(k * 2.2 - i * 0.3), y = 782 + i * 62; c.save(); c.globalAlpha *= kk; c.translate((1 - kk) * 30, 0);
+      fillRR(30, y, W - 60, 54, 14, '#f3f4f6'); circle(58, y + 27, 18, ['#d98f6a', '#8aa9c4', '#9cc9a3'][i]); ic('person', 58, y + 30, 20, '#ffffff', 0.12);
+      fillRR(86, y + 12, [64, 80, 56][i], 13, 6, ink); ic('calendar', [170, 186, 162][i], y + 19, 15, '#8b93a1', 0.13); fillRR([182, 198, 174][i], y + 13, 46, 11, 5, '#8b93a1');
+      fillRR(86, y + 34, [190, 150, 210][i], 9, 4, '#c2c8d1'); for (let j = 0; j < 5; j++) ic('star', W - 132 + j * 19, y + 19, 15, '#f5a623', 0.07);
+      c.restore();
+    }
+  });
+  c.fillStyle = ink; c.fillRect(0, 1010, W, 900); circle(48, 1064, 18, orange); for (let i = 0; i < 3; i++) fillRR(30, 1110 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
+}
 function site(st, t, th) {
+  if (st.trade === 'electrician') return siteElectric(st, t, th);
+  if (st.trade === 'mover') return siteMover(st, t, th);
   if (st.trade === 'bakery') return siteBakery(st, t, th);
   if (st.trade === 'salon') return siteSalon(st, t, th);
   if (st.trade === 'bike') return siteBike(st, t, th);
@@ -1382,8 +1736,53 @@ K.team = (s, T0, t, th) => {
   }
 };
 
+// a customer far away and a customer near, and the one way both find you: a phone
+K.reach = (s, T0, t, th) => {
+  const cardAt = (x, at, far, wr) => {
+    if (at == null || t < at - 0.15) { fillRR(x, 440, 340, 400, 30, rgba('#ffffff', 0.03)); return; }
+    const Tk = t - at + 0.15, k = spring(Tk, 2.1, 0.6);
+    c.save(); c.translate(x + 170, 640); c.scale(lerp(0.9, 1, clamp(k)), lerp(0.9, 1, clamp(k))); c.translate(-170, -200); c.globalAlpha *= clamp(Tk / 0.2);
+    fillRR(0, 0, 340, 400, 30, rgba('#ffffff', 0.08));
+    circle(60, 62, 36, far ? th.accent : th.ok); ic('person', 60, 67, 40, '#13201f', 0.1);
+    if (far) {
+      // three provinces: three wide tiles, a long dashed road across all of them
+      ['#3f8f88', '#57a39a', '#2f7770'].forEach((col, i) => { const kk = spring(Tk - 0.15 - i * 0.12, 2.2, 0.6); c.save(); c.translate(64 + i * 106, 180); c.scale(kk, kk); fillRR(-48, -52 + (i % 2) * 14, 96, 104 - (i % 2) * 20, 18, col); c.restore(); });
+      const rk = E.inOut(clamp((Tk - 0.5) / 0.8));
+      c.strokeStyle = th.paper; c.lineWidth = 6; c.setLineDash([14, 12]); c.beginPath(); c.moveTo(34, 196); c.lineTo(34 + 272 * rk, 172 + Math.sin(rk * 3) * 8); c.stroke(); c.setLineDash([]);
+    } else {
+      // three streets: three short lines, a few houses, a short dashed walk
+      for (let i = 0; i < 3; i++) { const kk = E.out(clamp((Tk - 0.15 - i * 0.12) / 0.3)); fillRR(40, 140 + i * 44, 260 * kk, 10, 5, rgba(th.paper, 0.5)); }
+      [[70, 118], [200, 118], [260, 162], [120, 206], [230, 250]].forEach(([hx, hy], i) => { const kk = spring(Tk - 0.3 - i * 0.06, 2.2, 0.6); c.save(); c.translate(hx, hy); c.scale(kk, kk); fillRR(-15, -12, 30, 24, 5, rgba(th.paper, 0.85)); c.restore(); });
+      const rk = E.inOut(clamp((Tk - 0.5) / 0.6));
+      c.strokeStyle = th.ok; c.lineWidth = 6; c.setLineDash([10, 9]); c.beginPath(); c.moveTo(170, 126); c.lineTo(170, 126 + 116 * rk); c.stroke(); c.setLineDash([]);
+    }
+    kinetic(words(wr), t, { x: 30, y: 318, size: 56, weight: 400, fam: 'Bebas', color: th.fg, align: 'left', maxW: 290, lh: 56, style: 'none', cap: true, bare: true, key: ['three'], keyColor: far ? th.accent : th.ok });
+    c.restore();
+  };
+  cardAt(X0, s.far, true, s.farWords);
+  cardAt(X0 + 370, s.near, false, s.nearWords);
+  if (s.same != null && t > s.same - 0.15) {
+    const Tk = t - s.same + 0.15, k = spring(Tk, 2, 0.62);
+    // both roads end at the same phone
+    const rk = E.inOut(clamp((Tk - 0.1) / 0.6));
+    c.lineWidth = 6; c.setLineDash([12, 10]); c.lineCap = 'round';
+    [[X0 + 170, th.accent, -1], [X0 + 540, th.ok, 1]].forEach(([x0, col, d]) => { c.strokeStyle = col; c.beginPath(); c.moveTo(x0, 848); c.quadraticCurveTo(x0, 900, lerp(x0, CX + d * 70, rk), lerp(848, 930, rk)); c.stroke(); });
+    c.setLineDash([]);
+    c.save(); c.translate(CX, 1040); c.scale(k, k); c.globalAlpha *= clamp(Tk / 0.2);
+    fillRR(-112, -150, 224, 300, 34, '#13201f'); c.strokeStyle = rgba('#ffffff', 0.3); c.lineWidth = 4; rr(-112, -150, 224, 300, 34); c.stroke();
+    fillRR(-98, -136, 196, 272, 24, th.paper);
+    fillRR(-82, -116, 164, 44, 22, '#e2d8c4'); ic('search', -58, -94, 22, '#7b7466', 0.12);
+    fillRR(-82, -56, 164, 84, 14, '#ffffff'); circle(-50, -14, 22, rgba(th.accent, 0.18)); ic('store', -50, -14, 26, th.accent, 0.11); fillRR(-18, -30, 84, 12, 6, '#13201f'); fillRR(-18, -8, 60, 10, 5, '#b8ae9a');
+    for (let i = 0; i < 2; i++) { fillRR(-82, 40 + i * 44, 164, 34, 10, rgba('#13201f', 0.06)); fillRR(-68, 52 + i * 44, 100 - i * 24, 10, 5, rgba('#13201f', 0.2)); }
+    const ck = spring(Tk - 0.6, 2.4, 0.5); c.save(); c.translate(70, -52); c.scale(ck, ck); circle(0, 0, 22, th.ok); ic('check', 0, 0, 22, '#13201f', 0.18); c.restore();
+    c.restore();
+  }
+  if (s.online != null && t > s.online - 0.1) kinetic(words(s.onlineWords), t, { x: CX, y: 1306, size: 130, weight: 400, fam: 'Bebas', color: th.ok, align: 'center', style: 'slam' });
+};
+
 // ------------------------------------------------------------------ Owner asks
 // one message thread; bubbles arrive on their words, replies after a typing indicator; the thread scrolls up
+const OPT_W = 540;   // the widest a point inside an option bubble may run
 function bubbleSize(m) {
   const maxW = 560;
   const lines = m.text ? layoutText(m.text, 44, 500, maxW) : [];
@@ -1392,9 +1791,12 @@ function bubbleSize(m) {
   let hAt = null;
   if (m.rich && m.rich.kind === 'option') {
     // the bubble grows as each point is said, so it never sits half empty
-    const rows = [...(m.rich.pros || []), ...(m.rich.cons || [])], base = h;
-    h += 40 + rows.length * 66; w = Math.max(w, 620);
-    hAt = (t) => { let a = 0, any = 0; for (const r of rows) { const k = r.at != null ? E.inOut(clamp((t - r.at + 0.25) / 0.3)) : 1; a += 66 * k; any = Math.max(any, k); } return base + 40 * any + a; };
+    // a long point wraps onto a second line instead of running out of the bubble
+    const rows = [...(m.rich.pros || []), ...(m.rich.cons || [])].map((r) => Object.assign({ ls: layoutBal(r.text, 36, 600, OPT_W) }, r)), base = h;
+    const rh = (r) => 66 + (r.ls.length - 1) * 44;
+    h += 40 + rows.reduce((a, r) => a + rh(r), 0);
+    w = Math.max(w, 620, Math.min(690, Math.max(0, ...rows.map((r) => Math.max(...r.ls.map((l) => l.w)))) + 132));
+    hAt = (t) => { let a = 0, any = 0; for (const r of rows) { const k = r.at != null ? E.inOut(clamp((t - r.at + 0.25) / 0.3)) : 1; a += rh(r) * k; any = Math.max(any, k); } return base + 40 * any + a; };
   }
   return { lines, w, h, hAt };
 }
@@ -1403,6 +1805,17 @@ function layoutText(s, size, weight, maxW) {
   for (const w of ws) { const nx = cur ? cur + ' ' + w : w; if (cur && TW(nx, size, weight) > maxW) { out.push({ s: cur, w: TW(cur, size, weight) }); cur = w; } else cur = nx; }
   if (cur) out.push({ s: cur, w: TW(cur, size, weight) });
   return out;
+}
+// two lines of about the same length, the first the longer, so no word is left alone
+function layoutBal(s, size, weight, maxW) {
+  const ls = layoutText(s, size, weight, maxW);
+  if (ls.length !== 2) return ls;
+  const ws = s.split(' '); let best = ls, bd = Math.abs(ls[0].w - ls[1].w);
+  for (let i = 1; i < ws.length; i++) {
+    const a = ws.slice(0, i).join(' '), b = ws.slice(i).join(' '), wa = TW(a, size, weight), wb = TW(b, size, weight);
+    if (wa <= maxW && wb <= maxW && wa >= wb && wa - wb < bd) { bd = wa - wb; best = [{ s: a, w: wa }, { s: b, w: wb }]; }
+  }
+  return best;
 }
 function richBody(m, x, y, w, t, th, ink) {
   const r = m.rich;
@@ -1430,8 +1843,9 @@ function richBody(m, x, y, w, t, th, ink) {
       c.save(); c.globalAlpha *= k;
       circle(x + 30, yy + 26, 22, good ? th.ok : th.bad);
       ic(good ? 'check' : 'x', x + 30, yy + 26, 22, '#ffffff', 0.18);
-      T(txt, x + 68, yy + 40, { size: 36, weight: 600, color: ink });
-      c.restore(); yy += 66;
+      const ls = layoutBal(txt, 36, 600, OPT_W);
+      ls.forEach((l, i) => T(l.s, x + 68, yy + 40 + i * 44, { size: 36, weight: 600, color: ink }));
+      c.restore(); yy += 66 + (ls.length - 1) * 44;
     };
     (r.pros || []).forEach((p) => row(p.text, true, p.at));
     (r.cons || []).forEach((p) => row(p.text, false, p.at));

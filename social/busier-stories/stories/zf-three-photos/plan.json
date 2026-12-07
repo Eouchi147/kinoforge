@@ -1,0 +1,146 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "kitchen",
+   "beat": 0,
+   "subject": "dresser",
+   "shine": "@beautiful",
+   "search": "@Online",
+   "nothing": "@it",
+   "nothingWords": [
+    "@it",
+    "@invisible"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@People",
+   "from": "@People",
+   "to": "@see",
+   "key": [
+    "see"
+   ],
+   "size": 92,
+   "y": 640
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Three photos",
+   "intro": [
+    "@b2:You",
+    "@b2:photos"
+   ],
+   "introSize": 64,
+   "introY": 200,
+   "introBars": false,
+   "key": [
+    "three"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "Before and after",
+     "panel": "beforeafter",
+     "w1": [
+      "@b2:before",
+      "@b2:before"
+     ],
+     "after": "@b2:after",
+     "w2": [
+      "@b2:after",
+      "@b2:after"
+     ],
+     "same": "@b2:from",
+     "sameWords": [
+      "@b2:from",
+      "@b2:spot"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "In daylight",
+     "panel": "daylight",
+     "light": "@b3:daylight",
+     "near": "@b3:near",
+     "nearWords": [
+      "@b3:near",
+      "@b3:window"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "Hands at work",
+     "panel": "hands",
+     "real": "@b4:real",
+     "realWords": [
+      "@b4:a",
+      "@b4:person"
+     ]
+    },
+    {
+     "at": "@b5:Add",
+     "title": "One line each",
+     "panel": "lines",
+     "was": "@b5:was",
+     "wasWords": [
+      "@b5:What",
+      "@b5:was"
+     ],
+     "did": "@b5:did",
+     "didWords": [
+      "@b5:what#2",
+      "@b5:did"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@your",
+   "to": "@finished",
+   "key": [
+    "work"
+   ],
+   "size": 84,
+   "y": 800,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@today"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@website"
+    },
+    {
+     "from": "@where",
+     "to": "@time"
+    },
+    {
+     "from": "@and#2",
+     "to": "@yours"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

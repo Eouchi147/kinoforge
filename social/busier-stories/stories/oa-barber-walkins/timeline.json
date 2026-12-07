@@ -1,0 +1,830 @@
+{
+ "duration": 52.947,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.53,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.55,
+   "end": 1.67,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.66,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.82,
+   "end": 1.94,
+   "beat": 0
+  },
+  {
+   "w": "barbershop.",
+   "start": 1.9,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "Walk-ins",
+   "start": 2.78,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "only,",
+   "start": 3.42,
+   "end": 3.87,
+   "beat": 0
+  },
+  {
+   "w": "always",
+   "start": 3.89,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "have",
+   "start": 4.38,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "been.",
+   "start": 4.54,
+   "end": 5.17,
+   "beat": 0
+  },
+  {
+   "w": "Should",
+   "start": 5.19,
+   "end": 5.32,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.34,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "take",
+   "start": 5.5,
+   "end": 5.68,
+   "beat": 0
+  },
+  {
+   "w": "appointments?",
+   "start": 5.7,
+   "end": 6.6,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 6.62,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 6.86,
+   "end": 7.69,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 7.71,
+   "end": 7.931,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 7.951,
+   "end": 8.071,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 8.031,
+   "end": 8.171,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 8.191,
+   "end": 8.411,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 8.431,
+   "end": 9.32,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 9.34,
+   "end": 9.771,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 9.791,
+   "end": 10.35,
+   "beat": 2
+  },
+  {
+   "w": "walk-ins",
+   "start": 10.37,
+   "end": 11.051,
+   "beat": 2
+  },
+  {
+   "w": "only.",
+   "start": 11.071,
+   "end": 11.54,
+   "beat": 2
+  },
+  {
+   "w": "Simple.",
+   "start": 11.56,
+   "end": 12.33,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 12.35,
+   "end": 12.491,
+   "beat": 2
+  },
+  {
+   "w": "people",
+   "start": 12.511,
+   "end": 12.811,
+   "beat": 2
+  },
+  {
+   "w": "see",
+   "start": 12.831,
+   "end": 12.971,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 12.991,
+   "end": 13.131,
+   "beat": 2
+  },
+  {
+   "w": "line,",
+   "start": 13.151,
+   "end": 13.56,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 13.58,
+   "end": 13.771,
+   "beat": 2
+  },
+  {
+   "w": "keep",
+   "start": 13.791,
+   "end": 14.011,
+   "beat": 2
+  },
+  {
+   "w": "walking.",
+   "start": 14.031,
+   "end": 14.8,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 14.82,
+   "end": 15.291,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 15.311,
+   "end": 15.89,
+   "beat": 3
+  },
+  {
+   "w": "appointments",
+   "start": 15.91,
+   "end": 16.491,
+   "beat": 3
+  },
+  {
+   "w": "only.",
+   "start": 16.511,
+   "end": 17.18,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 17.2,
+   "end": 17.516,
+   "beat": 3
+  },
+  {
+   "w": "full",
+   "start": 17.536,
+   "end": 17.756,
+   "beat": 3
+  },
+  {
+   "w": "book.",
+   "start": 17.776,
+   "end": 18.29,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 18.31,
+   "end": 18.476,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 18.496,
+   "end": 18.636,
+   "beat": 3
+  },
+  {
+   "w": "lose",
+   "start": 18.656,
+   "end": 18.876,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 18.896,
+   "end": 19.036,
+   "beat": 3
+  },
+  {
+   "w": "customer",
+   "start": 19.056,
+   "end": 19.516,
+   "beat": 3
+  },
+  {
+   "w": "passing",
+   "start": 19.536,
+   "end": 19.916,
+   "beat": 3
+  },
+  {
+   "w": "by.",
+   "start": 19.936,
+   "end": 20.52,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 20.54,
+   "end": 21.116,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 21.136,
+   "end": 21.66,
+   "beat": 4
+  },
+  {
+   "w": "both.",
+   "start": 21.68,
+   "end": 22.43,
+   "beat": 4
+  },
+  {
+   "w": "Appointments",
+   "start": 22.45,
+   "end": 23.036,
+   "beat": 4
+  },
+  {
+   "w": "online,",
+   "start": 23.056,
+   "end": 23.79,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 23.81,
+   "end": 23.93,
+   "beat": 4
+  },
+  {
+   "w": "walk-ins",
+   "start": 23.936,
+   "end": 24.69,
+   "beat": 4
+  },
+  {
+   "w": "fill",
+   "start": 24.71,
+   "end": 24.956,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.976,
+   "end": 25.096,
+   "beat": 4
+  },
+  {
+   "w": "gaps.",
+   "start": 25.056,
+   "end": 25.74,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 25.76,
+   "end": 25.923,
+   "beat": 5
+  },
+  {
+   "w": "planners",
+   "start": 25.943,
+   "end": 26.324,
+   "beat": 5
+  },
+  {
+   "w": "book",
+   "start": 26.344,
+   "end": 26.563,
+   "beat": 5
+  },
+  {
+   "w": "ahead,",
+   "start": 26.583,
+   "end": 27.04,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 27.06,
+   "end": 27.203,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 27.223,
+   "end": 27.363,
+   "beat": 5
+  },
+  {
+   "w": "see",
+   "start": 27.383,
+   "end": 27.523,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 27.543,
+   "end": 27.683,
+   "beat": 5
+  },
+  {
+   "w": "day",
+   "start": 27.703,
+   "end": 27.923,
+   "beat": 5
+  },
+  {
+   "w": "before",
+   "start": 27.943,
+   "end": 28.244,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 28.264,
+   "end": 28.403,
+   "beat": 5
+  },
+  {
+   "w": "starts.",
+   "start": 28.423,
+   "end": 29.21,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 29.23,
+   "end": 29.35,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 29.303,
+   "end": 29.443,
+   "beat": 6
+  },
+  {
+   "w": "sign",
+   "start": 29.463,
+   "end": 29.683,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 29.703,
+   "end": 29.843,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 29.863,
+   "end": 29.983,
+   "beat": 6
+  },
+  {
+   "w": "window",
+   "start": 29.943,
+   "end": 30.403,
+   "beat": 6
+  },
+  {
+   "w": "still",
+   "start": 30.423,
+   "end": 30.644,
+   "beat": 6
+  },
+  {
+   "w": "says:",
+   "start": 30.664,
+   "end": 31.35,
+   "beat": 6
+  },
+  {
+   "w": "walk-ins",
+   "start": 31.37,
+   "end": 32.083,
+   "beat": 6
+  },
+  {
+   "w": "welcome.",
+   "start": 32.103,
+   "end": 32.92,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 32.94,
+   "end": 33.083,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 33.103,
+   "end": 33.92,
+   "beat": 7
+  },
+  {
+   "w": "let",
+   "start": 33.94,
+   "end": 34.124,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 34.144,
+   "end": 34.283,
+   "beat": 7
+  },
+  {
+   "w": "planners",
+   "start": 34.303,
+   "end": 34.764,
+   "beat": 7
+  },
+  {
+   "w": "plan,",
+   "start": 34.784,
+   "end": 35.26,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 35.28,
+   "end": 35.403,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 35.423,
+   "end": 35.543,
+   "beat": 7
+  },
+  {
+   "w": "walkers",
+   "start": 35.504,
+   "end": 36.043,
+   "beat": 7
+  },
+  {
+   "w": "walk.",
+   "start": 36.063,
+   "end": 36.89,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 36.91,
+   "end": 37.083,
+   "beat": 8
+  },
+  {
+   "w": "should",
+   "start": 37.103,
+   "end": 37.244,
+   "beat": 8
+  },
+  {
+   "w": "we",
+   "start": 37.264,
+   "end": 37.384,
+   "beat": 8
+  },
+  {
+   "w": "answer",
+   "start": 37.343,
+   "end": 37.803,
+   "beat": 8
+  },
+  {
+   "w": "next?",
+   "start": 37.823,
+   "end": 38.43,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 38.45,
+   "end": 38.57,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 38.47,
+   "end": 38.603,
+   "beat": 8
+  },
+  {
+   "w": "barbershop,",
+   "start": 38.623,
+   "end": 39.41,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 39.43,
+   "end": 40.123,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 40.143,
+   "end": 40.283,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 40.303,
+   "end": 40.523,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 40.543,
+   "end": 41.33,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.35,
+   "end": 41.595,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 41.615,
+   "end": 41.915,
+   "beat": 8
+  },
+  {
+   "w": "page",
+   "start": 41.935,
+   "end": 42.075,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 42.095,
+   "end": 42.235,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 42.255,
+   "end": 42.375,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 42.335,
+   "end": 43.04,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 43.06,
+   "end": 43.195,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.215,
+   "end": 43.355,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 43.375,
+   "end": 44.11,
+   "beat": 8
+  },
+  {
+   "w": "prices",
+   "start": 44.13,
+   "end": 44.795,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.815,
+   "end": 44.955,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 44.975,
+   "end": 45.275,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 45.295,
+   "end": 45.675,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 45.695,
+   "end": 46.28,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.3,
+   "end": 46.5,
+   "beat": 8
+  },
+  {
+   "w": "each",
+   "start": 46.52,
+   "end": 46.77,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 46.79,
+   "end": 47.195,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 47.215,
+   "end": 47.435,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 47.455,
+   "end": 47.595,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.615,
+   "end": 47.755,
+   "beat": 8
+  },
+  {
+   "w": "phone.",
+   "start": 47.775,
+   "end": 48.34,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.36,
+   "end": 49.56,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.62
+  },
+  {
+   "i": 1,
+   "start": 6.62,
+   "word0": 16,
+   "v": {},
+   "end": 9.34
+  },
+  {
+   "i": 2,
+   "start": 9.34,
+   "word0": 23,
+   "v": {},
+   "end": 14.82
+  },
+  {
+   "i": 3,
+   "start": 14.82,
+   "word0": 36,
+   "v": {},
+   "end": 20.54
+  },
+  {
+   "i": 4,
+   "start": 20.54,
+   "word0": 50,
+   "v": {},
+   "end": 25.76
+  },
+  {
+   "i": 5,
+   "start": 25.76,
+   "word0": 60,
+   "v": {},
+   "end": 29.23
+  },
+  {
+   "i": 6,
+   "start": 29.23,
+   "word0": 72,
+   "v": {},
+   "end": 32.94
+  },
+  {
+   "i": 7,
+   "start": 32.94,
+   "word0": 82,
+   "v": {},
+   "end": 36.91
+  },
+  {
+   "i": 8,
+   "start": 36.91,
+   "word0": 92,
+   "v": {},
+   "end": 50.147
+  }
+ ],
+ "hook": "A barber asks: walk-ins only, always have been. Should I take appointments?",
+ "series": "Owner asks",
+ "title": "Walk-ins or appointments",
+ "end": {}
+}

@@ -1,0 +1,829 @@
+{
+ "duration": 51.898,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.29,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.78,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.1,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.42,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.9,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.06,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "77,170",
+   "start": 2.62,
+   "end": 3.82,
+   "beat": 0
+  },
+  {
+   "w": "That",
+   "start": 5.59,
+   "end": 5.8,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 5.82,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 5.98,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 6.14,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "food",
+   "start": 6.46,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 6.78,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "lodging",
+   "start": 6.94,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "businesses",
+   "start": 7.42,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "with",
+   "start": 7.9,
+   "end": 8.02,
+   "beat": 1
+  },
+  {
+   "w": "employees",
+   "start": 7.98,
+   "end": 8.849,
+   "beat": 1
+  },
+  {
+   "w": "Canada",
+   "start": 8.869,
+   "end": 9.249,
+   "beat": 1
+  },
+  {
+   "w": "had",
+   "start": 9.269,
+   "end": 9.489,
+   "beat": 1
+  },
+  {
+   "w": "at",
+   "start": 9.509,
+   "end": 9.629,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.589,
+   "end": 9.709,
+   "beat": 1
+  },
+  {
+   "w": "end",
+   "start": 9.669,
+   "end": 9.809,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 9.829,
+   "end": 10.049,
+   "beat": 1
+  },
+  {
+   "w": "2024,",
+   "start": 10.069,
+   "end": 10.93,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 10.95,
+   "end": 11.329,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 11.349,
+   "end": 11.469,
+   "beat": 1
+  },
+  {
+   "w": "federal",
+   "start": 11.44,
+   "end": 11.889,
+   "beat": 1
+  },
+  {
+   "w": "statistics.",
+   "start": 11.909,
+   "end": 12.87,
+   "beat": 1
+  },
+  {
+   "w": "Restaurants,",
+   "start": 12.89,
+   "end": 13.74,
+   "beat": 2
+  },
+  {
+   "w": "cafes,",
+   "start": 13.76,
+   "end": 14.69,
+   "beat": 2
+  },
+  {
+   "w": "caterers,",
+   "start": 14.71,
+   "end": 15.57,
+   "beat": 2
+  },
+  {
+   "w": "hotels.",
+   "start": 15.59,
+   "end": 16.62,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 16.64,
+   "end": 16.928,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.948,
+   "end": 17.068,
+   "beat": 3
+  },
+  {
+   "w": "hungry",
+   "start": 17.028,
+   "end": 17.328,
+   "beat": 3
+  },
+  {
+   "w": "customer",
+   "start": 17.348,
+   "end": 18.048,
+   "beat": 3
+  },
+  {
+   "w": "always",
+   "start": 18.068,
+   "end": 18.288,
+   "beat": 3
+  },
+  {
+   "w": "has",
+   "start": 18.308,
+   "end": 18.608,
+   "beat": 3
+  },
+  {
+   "w": "another",
+   "start": 18.628,
+   "end": 18.849,
+   "beat": 3
+  },
+  {
+   "w": "choice.",
+   "start": 18.869,
+   "end": 19.7,
+   "beat": 3
+  },
+  {
+   "w": "And",
+   "start": 19.72,
+   "end": 19.84,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 19.828,
+   "end": 19.98,
+   "beat": 3
+  },
+  {
+   "w": "choose",
+   "start": 20.0,
+   "end": 20.368,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 20.388,
+   "end": 20.528,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 20.548,
+   "end": 20.688,
+   "beat": 3
+  },
+  {
+   "w": "phone,",
+   "start": 20.708,
+   "end": 21.11,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 21.13,
+   "end": 21.328,
+   "beat": 3
+  },
+  {
+   "w": "seconds.",
+   "start": 21.348,
+   "end": 22.33,
+   "beat": 3
+  },
+  {
+   "w": "They",
+   "start": 22.35,
+   "end": 22.47,
+   "beat": 4
+  },
+  {
+   "w": "look",
+   "start": 22.468,
+   "end": 22.688,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 22.708,
+   "end": 22.928,
+   "beat": 4
+  },
+  {
+   "w": "three",
+   "start": 22.948,
+   "end": 23.168,
+   "beat": 4
+  },
+  {
+   "w": "things.",
+   "start": 23.188,
+   "end": 23.85,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 23.87,
+   "end": 23.99,
+   "beat": 4
+  },
+  {
+   "w": "menu.",
+   "start": 23.988,
+   "end": 24.76,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 24.78,
+   "end": 24.928,
+   "beat": 4
+  },
+  {
+   "w": "hours.",
+   "start": 24.948,
+   "end": 25.68,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 25.7,
+   "end": 25.883,
+   "beat": 4
+  },
+  {
+   "w": "way",
+   "start": 25.903,
+   "end": 26.043,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 26.063,
+   "end": 26.183,
+   "beat": 4
+  },
+  {
+   "w": "order.",
+   "start": 26.143,
+   "end": 26.82,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 26.84,
+   "end": 27.003,
+   "beat": 5
+  },
+  {
+   "w": "place",
+   "start": 27.023,
+   "end": 27.243,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 27.263,
+   "end": 27.403,
+   "beat": 5
+  },
+  {
+   "w": "shows",
+   "start": 27.423,
+   "end": 27.723,
+   "beat": 5
+  },
+  {
+   "w": "all",
+   "start": 27.743,
+   "end": 27.963,
+   "beat": 5
+  },
+  {
+   "w": "three",
+   "start": 27.983,
+   "end": 28.363,
+   "beat": 5
+  },
+  {
+   "w": "gets",
+   "start": 28.383,
+   "end": 28.603,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.623,
+   "end": 28.763,
+   "beat": 5
+  },
+  {
+   "w": "order.",
+   "start": 28.783,
+   "end": 29.46,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 29.48,
+   "end": 29.6,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 29.583,
+   "end": 29.723,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 29.743,
+   "end": 29.883,
+   "beat": 5
+  },
+  {
+   "w": "makes",
+   "start": 29.903,
+   "end": 30.043,
+   "beat": 5
+  },
+  {
+   "w": "them",
+   "start": 30.063,
+   "end": 30.203,
+   "beat": 5
+  },
+  {
+   "w": "hunt",
+   "start": 30.223,
+   "end": 30.683,
+   "beat": 5
+  },
+  {
+   "w": "does",
+   "start": 30.703,
+   "end": 30.923,
+   "beat": 5
+  },
+  {
+   "w": "not.",
+   "start": 30.943,
+   "end": 31.62,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 31.64,
+   "end": 31.76,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 31.743,
+   "end": 32.65,
+   "beat": 6
+  },
+  {
+   "w": "with",
+   "start": 32.67,
+   "end": 32.843,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 32.863,
+   "end": 33.083,
+   "beat": 6
+  },
+  {
+   "w": "many",
+   "start": 33.103,
+   "end": 33.323,
+   "beat": 6
+  },
+  {
+   "w": "choices,",
+   "start": 33.343,
+   "end": 34.123,
+   "beat": 6
+  },
+  {
+   "w": "be",
+   "start": 34.143,
+   "end": 34.283,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.303,
+   "end": 34.443,
+   "beat": 6
+  },
+  {
+   "w": "easy",
+   "start": 34.463,
+   "end": 34.763,
+   "beat": 6
+  },
+  {
+   "w": "one.",
+   "start": 34.783,
+   "end": 35.57,
+   "beat": 6
+  },
+  {
+   "w": "Can",
+   "start": 35.59,
+   "end": 35.757,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 35.777,
+   "end": 35.897,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 35.857,
+   "end": 36.237,
+   "beat": 7
+  },
+  {
+   "w": "see",
+   "start": 36.257,
+   "end": 36.397,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 36.417,
+   "end": 36.557,
+   "beat": 7
+  },
+  {
+   "w": "menu",
+   "start": 36.577,
+   "end": 36.957,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 36.977,
+   "end": 37.117,
+   "beat": 7
+  },
+  {
+   "w": "order",
+   "start": 37.137,
+   "end": 37.437,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 37.457,
+   "end": 37.597,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 37.617,
+   "end": 37.837,
+   "beat": 7
+  },
+  {
+   "w": "minute?",
+   "start": 37.857,
+   "end": 38.55,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 38.57,
+   "end": 38.69,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.657,
+   "end": 38.797,
+   "beat": 7
+  },
+  {
+   "w": "restaurant,",
+   "start": 38.817,
+   "end": 39.55,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 39.57,
+   "end": 40.237,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 40.257,
+   "end": 40.397,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 40.417,
+   "end": 40.797,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 40.817,
+   "end": 41.46,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.48,
+   "end": 41.6,
+   "beat": 7
+  },
+  {
+   "w": "menu",
+   "start": 41.617,
+   "end": 41.997,
+   "beat": 7
+  },
+  {
+   "w": "online,",
+   "start": 42.017,
+   "end": 42.77,
+   "beat": 7
+  },
+  {
+   "w": "pickup",
+   "start": 42.79,
+   "end": 43.167,
+   "beat": 7
+  },
+  {
+   "w": "orders",
+   "start": 43.187,
+   "end": 43.487,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 43.507,
+   "end": 43.727,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 43.747,
+   "end": 43.91,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.93,
+   "end": 44.05,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 44.067,
+   "end": 44.57,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.59,
+   "end": 44.71,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 44.707,
+   "end": 44.847,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 44.867,
+   "end": 45.17,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 45.19,
+   "end": 45.327,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 45.347,
+   "end": 45.807,
+   "beat": 7
+  },
+  {
+   "w": "questions",
+   "start": 45.827,
+   "end": 46.287,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 46.307,
+   "end": 46.527,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.547,
+   "end": 46.687,
+   "beat": 7
+  },
+  {
+   "w": "night.",
+   "start": 46.707,
+   "end": 47.28,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.3,
+   "end": 48.5,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.59
+  },
+  {
+   "i": 1,
+   "start": 5.59,
+   "word0": 9,
+   "v": {},
+   "end": 12.89
+  },
+  {
+   "i": 2,
+   "start": 12.89,
+   "word0": 30,
+   "v": {},
+   "end": 16.64
+  },
+  {
+   "i": 3,
+   "start": 16.64,
+   "word0": 34,
+   "v": {},
+   "end": 22.35
+  },
+  {
+   "i": 4,
+   "start": 22.35,
+   "word0": 50,
+   "v": {},
+   "end": 26.84
+  },
+  {
+   "i": 5,
+   "start": 26.84,
+   "word0": 63,
+   "v": {},
+   "end": 31.64
+  },
+  {
+   "i": 6,
+   "start": 31.64,
+   "word0": 80,
+   "v": {},
+   "end": 35.59
+  },
+  {
+   "i": 7,
+   "start": 35.59,
+   "word0": 90,
+   "v": {},
+   "end": 49.098
+  }
+ ],
+ "hook": "Canada has more than seventy seven thousand food and lodging businesses. A hungry customer always has another choice.",
+ "series": "By the numbers",
+ "title": "Seventy seven thousand choices",
+ "end": {}
+}
