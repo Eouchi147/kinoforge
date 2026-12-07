@@ -54,7 +54,8 @@
    {
     "who": "caller",
     "voice": "laura",
-    "text": "289 555 0154."
+    "text": "289 555 0154.",
+    "say": "deux huit neuf, cinq cinq cinq, zéro un cinq quatre."
    },
    {
     "who": "ai",

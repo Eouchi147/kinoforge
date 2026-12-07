@@ -44,7 +44,8 @@
    {
     "who": "caller",
     "voice": "jessica",
-    "text": "Priya Shah, 22 avenue Oak."
+    "text": "Priya Shah, 22 avenue Oak.",
+    "say": "Priya Shah, vingt-deux avenue Oak."
    },
    {
     "who": "ai",
@@ -54,7 +55,8 @@
    {
     "who": "caller",
     "voice": "jessica",
-    "text": "647 555 0188."
+    "text": "647 555 0188.",
+    "say": "six quatre sept, cinq cinq cinq, zéro un huit huit."
    },
    {
     "who": "ai",

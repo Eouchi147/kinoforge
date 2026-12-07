@@ -112,10 +112,12 @@ def main(adir):
     if P.get('dialogue'):
         lang = P.get('language', 'en'); dj = os.path.join(out, 'dialogue.json')
         old = (json.load(open(dj)).get('lines') or []) if os.path.exists(dj) else []
-        # a line is kept when an earlier take has the same words, voice and language, wherever it sat before
+        # a line is kept when an earlier take has the same words, voice and language, wherever it sat before.
+        # "say" (optional) is what the voice reads when it differs from the caption "text" (phone numbers in French words)
+        said = lambda line: line.get('say', line['text'])
         def take(line):
             for j, o in enumerate(old):
-                if o.get('text') == plain(line['text']) and o.get('voice') == line['voice'] and o.get('lang', 'en') == line.get('lang', lang) \
+                if o.get('text') == plain(said(line)) and o.get('voice') == line['voice'] and o.get('lang', 'en') == line.get('lang', lang) \
                         and os.path.exists(os.path.join(adir, o['file'])): return j
             return None
         found = [take(line) for line in P['dialogue']]
@@ -138,12 +140,12 @@ def main(adir):
                 if k in held:
                     shutil.copy(held[k], dst); lines.append({**old[found[k]], 'file': f'audio/dialogue/line{k}.mp3', 'reused': True})
                     log('dialogue', k, 'kept from take', found[k]); continue
-                speech(B, line['text'], line['voice'], dst, f'dialogue {k}')
+                speech(B, said(line), line['voice'], dst, f'dialogue {k}')
                 pcm, _sr = librosa.load(dst, sr=16000, mono=True)
                 lg = line.get('lang', lang)
                 segs, _ = wm_for(lg).transcribe(pcm, word_timestamps=True, language=lg)
                 words = [{'w': w.word.strip(), 'start': round(w.start, 3), 'end': round(w.end, 3)} for s in segs for w in (s.words or [])]
-                lines.append({'who': line['who'], 'voice': line['voice'], 'text': plain(line['text']), 'lang': lg, 'file': f'audio/dialogue/line{k}.mp3',
+                lines.append({'who': line['who'], 'voice': line['voice'], 'text': plain(said(line)), 'lang': lg, 'file': f'audio/dialogue/line{k}.mp3',
                               'dur': round(dur_of(dst), 3), 'words': words})
                 log('dialogue', k, line['who'], lines[-1]['dur'], 's,', len(words), 'words')
             json.dump({'lines': lines}, open(dj, 'w'), indent=1)

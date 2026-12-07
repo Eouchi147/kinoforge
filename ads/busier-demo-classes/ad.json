@@ -61,7 +61,8 @@
     "who": "caller",
     "voice": "sarah",
     "text": "Lucía Morales, 416 555 0129.",
-    "lang": "es"
+    "lang": "es",
+    "say": "Lucía Morales, cuatro uno seis, cinco cinco cinco, cero uno dos nueve."
    },
    {
     "who": "ai",

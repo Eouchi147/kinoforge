@@ -39,7 +39,8 @@
    {
     "who": "caller",
     "voice": "chris",
-    "text": "Jordan Miles, 48 rue Elm."
+    "text": "Jordan Miles, 48 rue Elm.",
+    "say": "Jordan Miles, quarante-huit rue Elm."
    },
    {
     "who": "ai",
@@ -49,12 +50,14 @@
    {
     "who": "caller",
     "voice": "chris",
-    "text": "416 555 0142."
+    "text": "416 555 0142.",
+    "say": "quatre un six, cinq cinq cinq, zéro un quatre deux."
    },
    {
     "who": "ai",
     "voice": "matilda",
-    "text": "Merci, Jordan. Traiteur pour quarante, samedi midi, livré au 48 rue Elm. Je le réserve?"
+    "text": "Merci, Jordan. Traiteur pour quarante, samedi midi, livré au 48 rue Elm. Je le réserve?",
+    "say": "Merci, Jordan. Traiteur pour quarante, samedi midi, livré au quarante-huit rue Elm. Je le réserve?"
    },
    {
     "who": "caller",

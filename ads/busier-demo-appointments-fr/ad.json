@@ -54,7 +54,8 @@
    {
     "who": "caller",
     "voice": "chris",
-    "text": "416 555 0163."
+    "text": "416 555 0163.",
+    "say": "quatre un six, cinq cinq cinq, zéro un six trois."
    },
    {
     "who": "ai",

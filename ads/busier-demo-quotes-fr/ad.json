@@ -44,7 +44,8 @@
    {
     "who": "caller",
     "voice": "chris",
-    "text": "Marc Dubois, 9 croissant Birch."
+    "text": "Marc Dubois, 9 croissant Birch.",
+    "say": "Marc Dubois, neuf croissant Birch."
    },
    {
     "who": "ai",
@@ -54,12 +55,14 @@
    {
     "who": "caller",
     "voice": "chris",
-    "text": "905 555 0117."
+    "text": "905 555 0117.",
+    "say": "neuf zéro cinq, cinq cinq cinq, zéro un un sept."
    },
    {
     "who": "ai",
     "voice": "matilda",
-    "text": "Merci, Marc. Une visite pour la soumission du patio, mardi à seize heures, au 9 croissant Birch. Je la réserve?"
+    "text": "Merci, Marc. Une visite pour la soumission du patio, mardi à seize heures, au 9 croissant Birch. Je la réserve?",
+    "say": "Merci, Marc. Une visite pour la soumission du patio, mardi à seize heures, au neuf croissant Birch. Je la réserve?"
    },
    {
     "who": "caller",
