@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 7 Dec 2026
+- 14:24 UTC: Busier stories with re-timed captions, queue 12 of 21 (`queue/2026-12-07-retime-12.json`): `ah-photographer-double`, `ah-plumber-leak`, `ah-tree-wrong-yes`. Cost: 0.
 - 14:24 UTC: Busier stories with re-timed captions, queue 11 of 21 (`queue/2026-12-07-retime-11.json`): `ah-mover-coming-soon`, `ah-nails-closed-sign`, `ah-pest-wasps-mice`. Cost: 0.
 - 14:24 UTC: Busier stories with re-timed captions, queue 10 of 21 (`queue/2026-12-07-retime-10.json`): `ah-locksmith-fridge`, `ah-lunch-rush`, `ah-mason-one-photo`. Cost: 0.
 - 14:23 UTC: Busier stories with re-timed captions, queue 9 of 21 (`queue/2026-12-07-retime-09.json`): `ah-groomer-saturday`, `ah-handyman-sunday`, `ah-landscaper-language`. Cost: 0.
