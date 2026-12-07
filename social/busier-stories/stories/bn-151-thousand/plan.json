@@ -1,0 +1,219 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@151,496",
+   "big": "@151,496",
+   "size": 72,
+   "bigSize": 230,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@services",
+    "@businesses"
+   ],
+   "year": [
+    "@2024",
+    "@2024"
+   ],
+   "sub": [
+    "@professional",
+    "@technical"
+   ],
+   "key": [
+    "professional"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "trio",
+   "beat": 2,
+   "items": [
+    {
+     "at": "@Accountants",
+     "to": "@Accountants",
+     "icon": "calc"
+    },
+    {
+     "at": "@designers",
+     "to": "@designers",
+     "icon": "pencil"
+    },
+    {
+     "at": "@engineers",
+     "to": "@engineers",
+     "icon": "gear"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@The",
+   "to": "@country",
+   "at": "@The",
+   "key": [
+    "second"
+   ],
+   "size": 130,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@They",
+   "to": "@time",
+   "big": "@Their",
+   "size": 84,
+   "bigSize": 230,
+   "y": 560,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "hours",
+   "beat": 4,
+   "head": [
+    "@So",
+    "@on"
+   ],
+   "foot": [
+    "@is",
+    "@for"
+   ],
+   "key": [
+    "nobody"
+   ],
+   "lost": [
+    {
+     "i": 5,
+     "at": "@phone",
+     "icon": "phone",
+     "lab": [
+      "@phone",
+      "@tag"
+     ]
+    },
+    {
+     "i": 6,
+     "at": "@scheduling",
+     "icon": "calendar",
+     "lab": [
+      "@scheduling",
+      "@scheduling"
+     ]
+    },
+    {
+     "i": 7,
+     "at": "@invoices",
+     "icon": "card",
+     "lab": [
+      "@invoices",
+      "@invoices"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "hours",
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "head": [
+    "@Hand",
+    "@off"
+   ],
+   "foot": [
+    "@Let",
+    "@minute"
+   ],
+   "footSize": 70,
+   "footY": 1110,
+   "key": [
+    "itself",
+    "minute"
+   ],
+   "lost": [
+    {
+     "i": 5,
+     "at": 0,
+     "back": "@off",
+     "icon": "phone"
+    },
+    {
+     "i": 6,
+     "at": 0,
+     "back": "@booking",
+     "icon": "calendar"
+    },
+    {
+     "i": 7,
+     "at": 0,
+     "back": "@invoice",
+     "icon": "card"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@when",
+   "to": "@away",
+   "key": [
+    "time"
+   ],
+   "size": 100,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@How",
+    "@week"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@online",
+     "to": "@times"
+    },
+    {
+     "from": "@each",
+     "to": "@calendar"
+    },
+    {
+     "from": "@and#2",
+     "to": "@minute"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

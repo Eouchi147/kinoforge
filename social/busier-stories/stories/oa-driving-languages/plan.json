@@ -1,0 +1,140 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a driving school. Many of my callers are new to Canada, and English is hard on the phone."
+    },
+    {
+     "at": "@b0:What",
+     "side": "in",
+     "text": "What should I do?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: answer in English only.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Simple",
+        "at": "@b2:Simple"
+       }
+      ],
+      "cons": [
+       {
+        "text": "a caller who is not understood tries the next school",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: hire someone for each language.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Friendly",
+        "at": "@b3:Friendly"
+       }
+      ],
+      "cons": [
+       {
+        "text": "which languages, and for how many hours?",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: let the first call happen in the caller's own language.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "The price",
+        "at": "@b4:price"
+       },
+       {
+        "text": "the times",
+        "at": "@b4:times"
+       },
+       {
+        "text": "the booking",
+        "at": "@b4:booking"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then you do what you do best. You teach, in the car, with your hands."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@people",
+   "to": "@them",
+   "key": [
+    "understands"
+   ],
+   "size": 88,
+   "y": 800
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@an",
+     "to": "@name"
+    },
+    {
+     "from": "@in#2",
+     "to": "@language"
+    },
+    {
+     "from": "@and",
+     "to": "@phone"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

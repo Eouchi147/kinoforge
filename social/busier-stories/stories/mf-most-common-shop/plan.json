@@ -1,0 +1,205 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@The",
+    "@shop"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:The",
+    "@b0:shop"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@Stores",
+   "to": "@98,812",
+   "big": "@98,812",
+   "key": [
+    "fifth"
+   ],
+   "size": 84,
+   "bigSize": 210,
+   "y": 560,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "at": "@retail",
+   "chip": [
+    "@retail",
+    "@employees"
+   ],
+   "source": "Source: ISED, 2025",
+   "phases": [
+    {
+     "at": "@9%",
+     "n": 9,
+     "num": "9%",
+     "from": "@of#2",
+     "to": "@total",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "rank",
+   "beat": 4,
+   "items": [
+    {
+     "at": "@construction",
+     "to": "@construction",
+     "v": 155709
+    },
+    {
+     "at": "@professional",
+     "to": "@services",
+     "v": 151496
+    },
+    {
+     "at": "@health",
+     "to": "@care",
+     "v": 122033
+    },
+    {
+     "at": "@other",
+     "to": "@services#2",
+     "v": 104240
+    },
+    {
+     "at": "@b3:Stores",
+     "to": "@b3:Stores",
+     "v": 98812,
+     "hi": true,
+     "tag": [
+      "@b3:fifth",
+      "@b3:fifth"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@street",
+   "key": [
+    "no",
+    "window"
+   ],
+   "size": 92,
+   "y": 620,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@Their",
+   "to": "@screen",
+   "key": [
+    "screen"
+   ],
+   "size": 100,
+   "y": 620,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "trio",
+   "beat": 6,
+   "at": "@a#2",
+   "items": [
+    {
+     "at": "@a#2",
+     "to": "@search",
+     "icon": "search"
+    },
+    {
+     "at": "@a#3",
+     "to": "@profile",
+     "icon": "person"
+    },
+    {
+     "at": "@a#4",
+     "to": "@website",
+     "icon": "mobile"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@if",
+   "to": "@you#2",
+   "key": [
+    "find"
+   ],
+   "size": 84,
+   "y": 780,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@tonight"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@phones"
+    },
+    {
+     "from": "@and",
+     "to": "@completed"
+    },
+    {
+     "from": "@with",
+     "to": "@photos"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
