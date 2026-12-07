@@ -31,8 +31,8 @@ jobs:
       - name: publish to the release
         env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
         run: |
-          gh release view busier-stories > /dev/null 2>&1 || gh release create busier-stories --title "busier-stories" --notes "Busier Stories: narrated true-story videos (9:16) rendered in code. Waiting for Sam's approval; nothing here is posted automatically." || true
+          # the first release is full (1000 files): lib/put.sh sends new names to "busier-stories-2"
           shopt -s nullglob
           for d in out/*/; do n=$(basename "$d")
-            for f in "$d"*; do b=$(basename "$f"); cp "$f" "audition-$n-$b"; gh release upload busier-stories "audition-$n-$b" --clobber; done
+            for f in "$d"*; do b=$(basename "$f"); cp "$f" "audition-$n-$b"; bash social/busier-stories/lib/put.sh "audition-$n-$b"; done
           done

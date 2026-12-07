@@ -4,7 +4,7 @@
 #   voice (the story's narration.mp3 by a narrator Sam picked, timed by Parakeet; else Kokoro af_heart) -> sound design from real
 #   recordings (lib/sound.py, render.json mood; Sam approved it on 7 Dec 2026, the synthetic lib/mix.py is retired) -> frames of
 #   stories/<id>/video/ in parallel chunks (harness/render.cjs, Chromium SwiftShader) -> encode -> captions and sound
-#   (lib/finish.py) -> 720p web copy and cover -> release "busier-stories".
+#   (lib/finish.py) -> 720p web copy and cover -> release "busier-stories" (full at 1000 files since 7 Dec; new names go to "busier-stories-2", see lib/put.sh).
 # Re-sound: push social/busier-stories/resound/*.json (same shape). The picture is not rendered again: the story's two videos
 #   are taken from the release, the new sound replaces the old one (picture copied bit for bit), and both go back to the release.
 # Nothing is posted anywhere: Sam approves every video first.
@@ -139,7 +139,8 @@ jobs:
         run: |
           set -eo pipefail
           mkdir -p "$OUT/old"
-          gh release download busier-stories -p "$ID.mp4" -p "$ID-web.mp4" -D "$OUT/old"
+          gh release download busier-stories-2 -p "$ID.mp4" -p "$ID-web.mp4" -D "$OUT/old" || true
+          [ -f "$OUT/old/$ID.mp4" ] && [ -f "$OUT/old/$ID-web.mp4" ] || gh release download busier-stories -p "$ID.mp4" -p "$ID-web.mp4" -D "$OUT/old" --clobber
           DUR=$(python3 -c "import json;print(json.load(open('$D/timeline.json'))['duration'])")
           for f in "$ID.mp4" "$ID-web.mp4"; do
             VD=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of csv=p=0 "$OUT/old/$f")
@@ -168,8 +169,8 @@ jobs:
       - name: publish to the release
         env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
         run: |
-          gh release view busier-stories > /dev/null 2>&1 || gh release create busier-stories --title "busier-stories" --notes "Busier Stories: narrated true-story videos (9:16) rendered in code. Waiting for Sam's approval; nothing here is posted automatically." || true
-          for f in "$OUT/$ID.mp4" "$OUT/$ID-web.mp4" "$OUT/$ID-cover.jpg" "$OUT/$ID-sheet.jpg" "$OUT/$ID-asr.txt"; do [ -f "$f" ] && gh release upload busier-stories "$f" --clobber; done
+          # the first release is full (1000 files): lib/put.sh sends new names to "busier-stories-2"
+          bash social/busier-stories/lib/put.sh "$OUT/$ID.mp4" "$OUT/$ID-web.mp4" "$OUT/$ID-cover.jpg" "$OUT/$ID-sheet.jpg" "$OUT/$ID-asr.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'logs-${{ matrix.id }}', path: 'out/*.log', if-no-files-found: ignore, retention-days: 7 }

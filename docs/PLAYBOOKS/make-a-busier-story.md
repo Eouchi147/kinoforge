@@ -113,7 +113,7 @@ If you cannot view images or hear audio, say so in your hand-back, and list exac
    with the caption band (y 1335 to 1490) drawn on: one frame every 2 s missed a sign cut by the frame edge for 0.7 s
    in `turkey-line` (7 Dec 2026).
 6. **Render on GitHub.** Push `queue/<date>-<name>.json` (`{"stories": [ids]}`); `busier-stories.yml` renders, mixes
-   and uploads the video, a 720p copy, the cover, a contact sheet and a speech report to release `busier-stories`.
+   and uploads the video, a 720p copy, the cover, a contact sheet and a speech report to release `busier-stories`. That release is full since 7 Dec 2026 (GitHub allows 1000 files), so `lib/put.sh` sends every new name to `busier-stories-2`; `bash social/busier-stories/lib/assets.sh` lists both releases (id, name, updated_at, release) and is how to find a file.
    The sound is `lib/sound.py`: real recorded instruments only (Sam, 7 Dec 2026: synthetic sound is
    "midi gameboy", never again; recorded noises such as whooshes and page turns are out too, he wants effects
    "more pleasant than accurate", so they are played on the instruments in the key of the music). When only the sound engine changes, push `resound/<date>-<name>.json` instead: the
