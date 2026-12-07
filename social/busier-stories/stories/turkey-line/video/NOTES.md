@@ -74,6 +74,14 @@ the shop's sign is a paper tulip drawn here. The six are generic paper figures, 
 Not checked locally: motion between the stills (the ride along the cord, the letter flips at speed), the captions as
 burned in, and the sound. These are read on the rendered sheet and by ear.
 
+Found on the first render (7 Dec, 07:32 UTC), with the captions burned in: when the camera rode the cord up to the
+table at the end of B1 it landed close and to the left (zoom 1.3), so for about 0.7 s the word `Butterball` ran off the
+right edge of the frame and sat under the caption. A check of one frame every 2 s missed it. The arrival is reframed
+(centre 500, 985, zoom 1.18, settling to 540, 935) and B2 holds 35 px lower, so the sign stays whole and above the
+caption band from the first sharp frame; stills at frames 312 to 456 checked with the band drawn on. Rendered again.
+The speech report heard "50 50" where the script says fifty (31.2 s). The sound wave shows four syllables there, with
+a 0.4 s pause before them, which fits "fifty experts" said once; I cannot hear, so that second is for Sam's ear.
+
 Weak spots, named: the six are small in the wide room shots (the table is the picture, not the faces); the lesson stage
 is spare, with dark above and below the two figures; hands are simple mitts; the raw turkey on the stand is pale against
 the cream table.

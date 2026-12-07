@@ -109,6 +109,9 @@ If you cannot view images or hear audio, say so in your hand-back, and list exac
 5. **Stills before any render.** Frame 0, every beat start and middle, every feature, the lesson, the lockup, then one
    frame every 2 s. Look at every one at full size and fix: an empty or frozen frame, a subject behind a card or a
    phone, text cut or overlapping, a dead lower third, a feature on screen for under 1.5 s, two beats that look alike.
+   Where a camera move lands on lettering (a sign, a wall word), also check a still every 0.2 s through the landing,
+   with the caption band (y 1335 to 1490) drawn on: one frame every 2 s missed a sign cut by the frame edge for 0.7 s
+   in `turkey-line` (7 Dec 2026).
 6. **Render on GitHub.** Push `queue/<date>-<name>.json` (`{"stories": [ids]}`); `busier-stories.yml` renders, mixes
    and uploads the video, a 720p copy, the cover, a contact sheet and a speech report to release `busier-stories`.
    The sound is `lib/sound.py`: real recorded instruments only (Sam, 7 Dec 2026: synthetic sound is
