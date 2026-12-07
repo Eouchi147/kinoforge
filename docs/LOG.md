@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 7 Dec 2026
+- 19:19 Busier stories: render queue series9-4 (oa-cell-number oa-gym-posting). Free runners.
 - 19:19 Busier stories: render queue series9-3 (bn-70-percent bn-78-percent). Free runners.
 - 19:19 Busier stories: render queue series9-2 (fw-deck-search mf-cash-gone mf-for-the-money). Free runners.
 - 19:19 Busier stories: render queue series9-1 (zf-photo-first zf-tutor-referral fw-inn-rooms). Free runners.
