@@ -152,13 +152,13 @@ sameness rule) and add or update your row in the same push. State: script, voice
 
 | Id | Title | Series | Narrator | State | Features named in the ending |
 | --- | --- | --- | --- | --- | --- |
-| `zf-three-prices` | The price you make up | Zero to found | A | directed, in the render lane | a website built for you, and a booking page on it with your services, prices and real open times, each booking sent to your phone |
-| `zf-paid-same-day` | The awkward part | Zero to found | F | directed, in the render lane | a website built for you, quotes and invoices made in a minute, and every enquiry, booking and invoice on one card per customer |
-| `fw-dance-levels` | Bronze, silver, gold | Fix this website | D | directed, in the render lane | a website built for you, with your services, your photos and your words, where every request is saved and sent to you |
-| `fw-roofer-coming-soon` | Coming soon | Fix this website | F | directed, in the render lane | a website built for you, with your services, your photos and your words, and small website changes made for you on request, up to two a month |
-| `mf-most-sell-online` | Most businesses sell online | Myth or fact | A | directed, in the render lane | online booking with your real open times, or your menu on your own website with orders ahead for pickup, each one sent to your phone |
-| `mf-one-per-thirty` | One for every thirty | Myth or fact | D | directed, in the render lane | every enquiry, chat and booking saved as a customer you can follow up, and every customer who books asked for a review after their appointment |
-| `bn-93-thousand` | Where their customers go | By the numbers | F | directed, in the render lane | your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones |
-| `bn-42-percent` | Careful readers | By the numbers | A | directed, in the render lane | every customer who books asked for a review after their appointment, and your Google Business Profile completed, with services, hours, areas and photos |
-| `oa-florist-five-apps` | Five different apps | Owner asks | D | directed, in the render lane | your own website, where every request is saved and sent to you, and a chat that answers day and night from your own information |
-| `oa-carpenter-word-of-mouth` | Word of mouth | Owner asks | A | directed, in the render lane | a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos |
+| `zf-three-prices` | The price you make up | Zero to found | A | rendered | a website built for you, and a booking page on it with your services, prices and real open times, each booking sent to your phone |
+| `zf-paid-same-day` | The awkward part | Zero to found | F | rendered | a website built for you, quotes and invoices made in a minute, and every enquiry, booking and invoice on one card per customer |
+| `fw-dance-levels` | Bronze, silver, gold | Fix this website | D | rendered | a website built for you, with your services, your photos and your words, where every request is saved and sent to you |
+| `fw-roofer-coming-soon` | Coming soon | Fix this website | F | rendered | a website built for you, with your services, your photos and your words, and small website changes made for you on request, up to two a month |
+| `mf-most-sell-online` | Most businesses sell online | Myth or fact | A | rendered | online booking with your real open times, or your menu on your own website with orders ahead for pickup, each one sent to your phone |
+| `mf-one-per-thirty` | One for every thirty | Myth or fact | D | rendered | every enquiry, chat and booking saved as a customer you can follow up, and every customer who books asked for a review after their appointment |
+| `bn-93-thousand` | Where their customers go | By the numbers | F | rendered | your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones |
+| `bn-42-percent` | Careful readers | By the numbers | A | rendered | every customer who books asked for a review after their appointment, and your Google Business Profile completed, with services, hours, areas and photos |
+| `oa-florist-five-apps` | Five different apps | Owner asks | D | rendered | your own website, where every request is saved and sent to you, and a chat that answers day and night from your own information |
+| `oa-carpenter-word-of-mouth` | Word of mouth | Owner asks | A | rendered | a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos |
