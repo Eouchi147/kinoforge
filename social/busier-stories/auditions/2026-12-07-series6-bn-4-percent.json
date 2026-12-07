@@ -1,0 +1,15 @@
+{
+ "story": "bn-4-percent",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1"
+  },
+  {
+   "narrator": "a",
+   "label": "a2"
+  }
+ ]
+}

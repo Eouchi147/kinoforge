@@ -1,0 +1,46 @@
+{
+ "id": "mf-pay-for-ads",
+ "title": "Most businesses pay for ads",
+ "hook": "Most Canadian businesses pay for online ads. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/220913/dq220913b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most Canadian businesses pay for online ads."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In {2021|twenty twenty one}, Statistics Canada asked businesses with five or more employees. About one in four, {24%|twenty four percent}, used paid online advertising."
+  },
+  {
+   "say": "Two years earlier, it was {23%|twenty three percent}. // Barely a change."
+  },
+  {
+   "say": "So about three out of four bought no ads online."
+  },
+  {
+   "say": "An ad buys attention. It does not fix where the attention lands."
+  },
+  {
+   "say": "A slow page. No prices. No way to book. // An ad only sends more people there."
+  },
+  {
+   "say": "The lesson: before you pay for attention, fix what it lands on."
+  },
+  {
+   "say": "Where would your ad send people? For a local business, Busier is one system: a website built for you, fast on phones, and a booking page on it with your services, prices and real open times. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

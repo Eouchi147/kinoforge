@@ -1,0 +1,46 @@
+{
+ "id": "mf-nine-in-ten",
+ "title": "Nine in ten are online",
+ "hook": "About nine in ten Canadian businesses are online in some way. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/220913/dq220913b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // About nine in ten Canadian businesses are online in some way."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Fact."
+  },
+  {
+   "say": "In {2021|twenty twenty one}, Statistics Canada asked businesses with five or more employees. {89%|Eighty nine percent} had at least one kind of web presence."
+  },
+  {
+   "say": "A website. A social media account. Email marketing."
+  },
+  {
+   "say": "Two years earlier, it was {85%|eighty five percent}."
+  },
+  {
+   "say": "So being online does not set you apart any more. // Almost everyone is there."
+  },
+  {
+   "say": "What sets you apart is what people find. A page that loads. Real answers. A way to book."
+  },
+  {
+   "say": "The lesson: being online is not the advantage. Being good online is."
+  },
+  {
+   "say": "How good is yours? For a local business, Busier is one system. Start with the free website audit: {27|twenty seven} checks in about {15|fifteen} seconds, no email needed. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "bn-45-percent",
+ "title": "The office in your pocket",
+ "hook": "Forty five percent of Canadian businesses used cloud computing in 2021. More than half were not there yet.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/220913/dq220913b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {45%|Forty five percent.}"
+  },
+  {
+   "say": "In {2021|twenty twenty one}, that is how many Canadian businesses with five or more employees used cloud computing, according to Statistics Canada."
+  },
+  {
+   "say": "Two years earlier, it was six points lower. // So what is the cloud?"
+  },
+  {
+   "say": "In plain words: your files and your tools live online. Not on one computer in the back office."
+  },
+  {
+   "say": "So the quote, the calendar and the invoice are wherever you are. In the truck. At the kitchen table."
+  },
+  {
+   "say": "And more than half of businesses were not there yet."
+  },
+  {
+   "say": "The lesson: your office should go where the work goes."
+  },
+  {
+   "say": "Where does your paperwork wait for you? For a local business, Busier is one system: quotes and invoices made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

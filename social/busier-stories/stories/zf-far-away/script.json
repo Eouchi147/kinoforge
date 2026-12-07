@@ -1,0 +1,38 @@
+{
+ "id": "zf-far-away",
+ "title": "Ninety minutes away",
+ "hook": "You assemble furniture on weekends. A job comes in, ninety minutes away. You say yes. There goes Saturday.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You assemble furniture on weekends. A job comes in, ninety minutes away. // You say yes. There goes Saturday."
+  },
+  {
+   "say": "Here is the thing. Three hours of driving for one wardrobe is not a job. It is a road trip you paid for."
+  },
+  {
+   "say": "So draw a line. One: choose it. Half an hour from home, in every direction."
+  },
+  {
+   "say": "Two: say it first. On your page and on your Google profile, before anyone has to ask."
+  },
+  {
+   "say": "Three: past the line, a travel fee. Said up front."
+  },
+  {
+   "say": "Now a far request is not awkward. It already has an answer."
+  },
+  {
+   "say": "The lesson: every yes far away is a no to someone close."
+  },
+  {
+   "say": "Where does your line go? For a side hustle, Busier is one system: a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

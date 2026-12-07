@@ -1,0 +1,38 @@
+{
+ "id": "oa-quiet-quote",
+ "title": "Then they go quiet",
+ "hook": "A renovator asks: customers ask for a quote, and then go quiet. Should I follow up?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a small renovation company. Customers ask for a quote, and then go quiet. // Should I follow up?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: wait. Polite. But silence can mean busy. It does not have to mean no."
+  },
+  {
+   "say": "Option two: call every day. Keen. But now you are the reason they do not pick up."
+  },
+  {
+   "say": "Option three: follow up once. Two days later, in writing, with the date your quote is good until."
+  },
+  {
+   "say": "Then they have a reason to answer. And you have a date to move on."
+  },
+  {
+   "say": "The lesson: a quote is a question. Follow up for the answer."
+  },
+  {
+   "say": "What should we answer next? For a renovation company, Busier is one system: quotes made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer, with reminders to follow up. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

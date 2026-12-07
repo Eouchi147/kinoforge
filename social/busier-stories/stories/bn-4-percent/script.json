@@ -1,0 +1,40 @@
+{
+ "id": "bn-4-percent",
+ "title": "A big company tool",
+ "hook": "In 2021, four percent of Canadian businesses used artificial intelligence. Among large ones, twenty percent.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/220913/dq220913b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {4%|Four percent.}"
+  },
+  {
+   "say": "In {2021|twenty twenty one}, that is how many Canadian businesses with five or more employees used artificial intelligence, according to Statistics Canada."
+  },
+  {
+   "say": "Among large businesses, it was {20%|twenty percent}. // Five times more."
+  },
+  {
+   "say": "So AI started out as a big company tool."
+  },
+  {
+   "say": "Not any more. A shop of two can now have what the big ones had first: // an answer at any hour."
+  },
+  {
+   "say": "The phone picked up at midnight. A question answered on the website while you sleep."
+  },
+  {
+   "say": "The lesson: the tools big companies had first now come in your size."
+  },
+  {
+   "say": "Which question could be answered without you? For a local business, Busier is one system: an AI receptionist that answers every call, day and night, and a chat on your website that answers from information you approved. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

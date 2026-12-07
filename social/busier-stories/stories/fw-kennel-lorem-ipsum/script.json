@@ -1,0 +1,41 @@
+{
+ "id": "fw-kennel-lorem-ipsum",
+ "title": "Lorem ipsum",
+ "hook": "This kennel is clean, calm and full of happy dogs. Its website makes owners nervous.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This kennel is clean, calm and full of happy dogs. Its website makes owners nervous. // Three fixes."
+  },
+  {
+   "say": "Problem one. The first page still says: Lorem ipsum. Filler words that nobody replaced."
+  },
+  {
+   "say": "Fix: three true lines. Who you are, where you are, what you do."
+  },
+  {
+   "say": "Problem two. Not one photo of where the dogs sleep."
+  },
+  {
+   "say": "Fix: real photos. The yard, the rooms, the people."
+  },
+  {
+   "say": "Problem three. The social links go to accounts that no longer exist."
+  },
+  {
+   "say": "Fix: link only what is alive."
+  },
+  {
+   "say": "The lesson: people are handing you their dog. Show them where it sleeps."
+  },
+  {
+   "say": "What would a nervous owner see on your website? For a kennel, Busier is one system: a website built for you, with your services, your photos and your words, and a chat that answers day and night from your own information. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
