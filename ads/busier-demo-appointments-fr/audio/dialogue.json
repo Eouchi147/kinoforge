@@ -108,7 +108,8 @@
      "start": 6.68,
      "end": 6.78
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -183,7 +184,8 @@
      "start": 2.62,
      "end": 2.62
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -283,7 +285,8 @@
      "start": 5.92,
      "end": 6.06
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -308,7 +311,8 @@
      "start": 1.02,
      "end": 1.24
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -373,7 +377,8 @@
      "start": 2.8,
      "end": 2.86
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -393,7 +398,8 @@
      "start": 0.28,
      "end": 0.58
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -433,30 +439,66 @@
      "start": 1.02,
      "end": 1.46
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
    "voice": "chris",
-   "text": "416 555 0163.",
+   "text": "quatre un six, cinq cinq cinq, z\u00e9ro un six trois.",
    "lang": "fr",
    "file": "audio/dialogue/line7.mp3",
-   "dur": 3.396,
+   "dur": 3.553,
    "words": [
     {
-     "w": "416",
+     "w": "4",
      "start": 0.0,
-     "end": 0.6
+     "end": 0.2
     },
     {
-     "w": "-555",
-     "start": 0.6,
-     "end": 1.56
+     "w": "en",
+     "start": 0.2,
+     "end": 0.5
     },
     {
-     "w": "-0163.",
-     "start": 1.56,
-     "end": 3.22
+     "w": "6,",
+     "start": 0.5,
+     "end": 0.78
+    },
+    {
+     "w": "5",
+     "start": 1.16,
+     "end": 1.42
+    },
+    {
+     "w": "en",
+     "start": 1.42,
+     "end": 1.6
+    },
+    {
+     "w": "5,",
+     "start": 1.6,
+     "end": 1.86
+    },
+    {
+     "w": "0",
+     "start": 2.22,
+     "end": 2.64
+    },
+    {
+     "w": "en",
+     "start": 2.64,
+     "end": 2.96
+    },
+    {
+     "w": "6,",
+     "start": 2.96,
+     "end": 3.12
+    },
+    {
+     "w": "3.",
+     "start": 3.26,
+     "end": 3.44
     }
    ]
   },
@@ -533,7 +575,8 @@
      "start": 5.02,
      "end": 5.38
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -568,7 +611,8 @@
      "start": 0.68,
      "end": 0.96
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -608,7 +652,8 @@
      "start": 1.72,
      "end": 1.9
     }
-   ]
+   ],
+   "reused": true
   }
  ]
 }
