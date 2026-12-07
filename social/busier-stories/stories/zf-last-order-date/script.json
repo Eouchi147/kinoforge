@@ -1,0 +1,38 @@
+{
+ "id": "zf-last-order-date",
+ "title": "Can I still get one?",
+ "hook": "You make holiday wreaths in your garage. On December twenty third, twenty messages: can I still get one?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You make holiday wreaths in your garage. On December twenty third, twenty messages: // can I still get one?"
+  },
+  {
+   "say": "Here is the thing. They are not late on purpose. Nobody told them when the last day was."
+  },
+  {
+   "say": "So give them a deadline. One: a last order date. Said in November, not on the twenty third."
+  },
+  {
+   "say": "Two: a number. How many you can make. When they are gone, the page says so."
+  },
+  {
+   "say": "Three: one week before the date, a note to everyone who bought last year."
+  },
+  {
+   "say": "Now the rush comes early, and the twenty third is quiet. You get Christmas Eve back."
+  },
+  {
+   "say": "The lesson: say the last day out loud, or every day becomes the last day."
+  },
+  {
+   "say": "When is your last order date this year? For a side hustle, Busier is one system: your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and every enquiry, booking and invoice on one card per customer, with reminders to follow up. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

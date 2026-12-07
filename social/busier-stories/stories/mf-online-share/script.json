@@ -1,0 +1,43 @@
+{
+ "id": "mf-online-share",
+ "title": "It all moved online",
+ "hook": "Myth or fact? Most shopping in Canada has moved online.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/250221/dq250221a-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most shopping in Canada has moved online."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In December {2024|twenty twenty four}, online sales made up {6.1%|six point one percent} of retail sales in Canada, according to Statistics Canada."
+  },
+  {
+   "say": "About ninety four dollars of every hundred were still spent the other way. // In stores."
+  },
+  {
+   "say": "So the counter is not dead. Most of the money still changes hands there."
+  },
+  {
+   "say": "But before anyone walks in, they need to know you exist, where you are, and when you are open."
+  },
+  {
+   "say": "The lesson: most sales still happen at a counter. Make the road to yours easy."
+  },
+  {
+   "say": "How easy is the road to yours? For a local business, Busier is one system: your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "zf-cat-sitter",
+ "title": "Keys to a stranger",
+ "hook": "You look after cats while their owners travel. A new client has to hand you their keys. And their cat.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You look after cats while their owners travel. A new client has to hand you their keys. // And their cat."
+  },
+  {
+   "say": "Here is the thing. Nobody worries about the feeding. They worry about the stranger."
+  },
+  {
+   "say": "So make trust easy to see. One: meet first. Ten minutes, before the first booking. The cat decides too."
+  },
+  {
+   "say": "Two: a written checklist. Food, water, litter, the plant by the window."
+  },
+  {
+   "say": "Three: a photo after every visit. One picture. A full bowl, a calm cat."
+  },
+  {
+   "say": "Now the owner relaxes on the beach. And books you again before the flight home."
+  },
+  {
+   "say": "The lesson: people do not pay for the feeding. They pay to stop worrying."
+  },
+  {
+   "say": "What would a nervous owner want to see from you? For a side hustle, Busier is one system: a website built for you, with your services, your photos and your words, a booking page on it with your real open times, and every customer who books asked for a review after their appointment. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "mf-over-sixty-five",
+ "title": "Not at that age",
+ "hook": "Myth or fact? Most Canadians over sixty five do not shop online.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/240321/dq240321b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most Canadians over sixty five do not shop online."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In {2022|twenty twenty two}, {59%|fifty nine percent} of Canadian internet users aged sixty five and older bought something online, according to Statistics Canada."
+  },
+  {
+   "say": "Among internet users aged thirty five to forty four, it was {89%|eighty nine percent}."
+  },
+  {
+   "say": "So older customers buy online less often. // But most of them do."
+  },
+  {
+   "say": "So build for them too. Big text. A phone number you can tap. Prices in plain words."
+  },
+  {
+   "say": "The lesson: the customer you think is offline is often one tap away."
+  },
+  {
+   "say": "Could your oldest customer book you on a phone? For a local business, Busier is one system: a website built for you, fast on phones, and a booking page on it with your services, prices and real open times. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

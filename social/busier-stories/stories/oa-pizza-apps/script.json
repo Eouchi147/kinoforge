@@ -1,0 +1,38 @@
+{
+ "id": "oa-pizza-apps",
+ "title": "The apps take a cut",
+ "hook": "An owner asks: I run a pizzeria. Most orders come through delivery apps, and they take a big cut. Should I leave them?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a pizzeria. Most orders come through delivery apps, and they take a big cut. // Should I leave them?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: stay on the apps for everything. Easy. But you pay the cut on your regulars too, every single time."
+  },
+  {
+   "say": "Option two: leave the apps. You keep it all. But new customers who only look there stop finding you."
+  },
+  {
+   "say": "Option three: let the apps find new people, and give regulars a better way. Your own order page, for pickup."
+  },
+  {
+   "say": "Then the app brings new faces. And a card in every box points the regulars to your own page."
+  },
+  {
+   "say": "The lesson: pay the app for new customers, not for the ones you already have."
+  },
+  {
+   "say": "What should we answer next? For a pizzeria, Busier is one system: your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

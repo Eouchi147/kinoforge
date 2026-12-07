@@ -1,0 +1,37 @@
+{
+ "id": "bn-744-thousand",
+ "title": "New neighbours",
+ "hook": "Here is a number every owner should know. 744,324",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/250319/dq250319a-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {744,324|Seven hundred and forty four thousand, three hundred and twenty four.}"
+  },
+  {
+   "say": "That is how much Canada's population grew in {2024|twenty twenty four}, according to Statistics Canada. // Almost all of it, {97.3%|ninety seven point three percent}, from people moving here from other countries."
+  },
+  {
+   "say": "That is a lot of new neighbours. With no regular barber yet. No favourite bakery. No mechanic they trust."
+  },
+  {
+   "say": "Someone new in town cannot ask a friend for a name. // So they search, and choose from what they find."
+  },
+  {
+   "say": "Clear hours. Real photos. Prices in plain words. And someone who answers the phone."
+  },
+  {
+   "say": "The lesson: new neighbours arrive every day. Be easy to find on their first one."
+  },
+  {
+   "say": "Would a newcomer find you tonight? For a local business, Busier is one system: your Google Business Profile completed, with services, hours, areas and photos, and an AI receptionist that answers every call, in your caller's own language. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

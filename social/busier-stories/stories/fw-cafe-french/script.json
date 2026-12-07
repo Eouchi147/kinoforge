@@ -1,0 +1,41 @@
+{
+ "id": "fw-cafe-french",
+ "title": "Half in English",
+ "hook": "This cafe is the warmest room on the street. Its website leaves half the neighbourhood out. Three fixes.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This cafe is the warmest room on the street. Its website leaves half the neighbourhood out. // Three fixes."
+  },
+  {
+   "say": "Problem one. Switch to French, and half the page stays in English."
+  },
+  {
+   "say": "Fix: both languages, complete. Checked by someone who speaks them."
+  },
+  {
+   "say": "Problem two. Is there dairy in the soup? Nuts in the muffins? // The page does not say."
+  },
+  {
+   "say": "Fix: what is in each item, written right under it."
+  },
+  {
+   "say": "Problem three. This week's specials: see our Facebook page. // Not everyone has Facebook."
+  },
+  {
+   "say": "Fix: the specials on your own page. Share them from there."
+  },
+  {
+   "say": "The lesson: every customer should feel the page was written for them."
+  },
+  {
+   "say": "Could a French speaking customer order from your website? For a cafe, Busier is one system: a website built for you, in English, in French, or both, and your menu on it, where customers choose what they want and a pickup day. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

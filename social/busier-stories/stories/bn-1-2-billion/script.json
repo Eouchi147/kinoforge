@@ -1,0 +1,37 @@
+{
+ "id": "bn-1-2-billion",
+ "title": "The scam at the door",
+ "hook": "Here is a number every owner should know. $1.2 billion",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/241021/dq241021a-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {$1.2 billion|One point two billion dollars.}"
+  },
+  {
+   "say": "That is how much Canadian businesses with ten or more employees spent in {2023|twenty twenty three} to recover from cyber security incidents, according to Statistics Canada. // Double what they spent two years earlier."
+  },
+  {
+   "say": "About one in six of those businesses was hit that year. And the most common way in was not a genius hacker. // It was a scam."
+  },
+  {
+   "say": "A fake invoice. A message that looks like it came from the bank. A link that asks for your password."
+  },
+  {
+   "say": "So the best defence costs nothing. A pause. Check who sent it. Call the number you already know."
+  },
+  {
+   "say": "The lesson: when a message rushes you to pay or log in, slow down."
+  },
+  {
+   "say": "Who in your business would click that link? For a local business, Busier is one system, built and run for you: your website hosted and looked after, and every enquiry, booking and invoice on one card per customer. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

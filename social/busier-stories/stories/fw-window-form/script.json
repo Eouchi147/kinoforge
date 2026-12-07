@@ -1,0 +1,41 @@
+{
+ "id": "fw-window-form",
+ "title": "Message sent",
+ "hook": "This window cleaning company is careful on every ladder. Its website quietly loses customers. Three fixes.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This window cleaning company is careful on every ladder. Its website quietly loses customers. // Three fixes."
+  },
+  {
+   "say": "Problem one. The contact form says: thank you, we will be in touch. // The message goes to an old inbox nobody opens."
+  },
+  {
+   "say": "Fix: send yourself a test message. Every month."
+  },
+  {
+   "say": "Problem two. You book a date, and nothing comes back. No email. No text. // Did it work?"
+  },
+  {
+   "say": "Fix: a confirmation right away, with the date and the time."
+  },
+  {
+   "say": "Problem three. The email on the page is a free address, with numbers in it. // For a company you let up to your bedroom window."
+  },
+  {
+   "say": "Fix: an email address at your own website's name."
+  },
+  {
+   "say": "The lesson: a website can look fine and still be broken. Test it like a stranger."
+  },
+  {
+   "say": "When did you last fill in your own contact form? For a window cleaning company, Busier is one system: a website built for you, where every request is saved and sent to you, and online booking with your real open times, with a confirmation email to your customer when they give their email address. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
