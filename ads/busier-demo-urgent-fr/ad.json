@@ -19,7 +19,8 @@
    {
     "who": "ai",
     "voice": "matilda",
-    "text": "Bonjour, ici Plomberie Larkspur. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider?"
+    "text": "Bonjour, ici Plomberie Larkspur. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider?",
+    "say": "Bonjour, ici Plomberie Larkspur. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider ?"
    },
    {
     "who": "caller",
