@@ -1,0 +1,15 @@
+{
+ "story": "michelin-guide",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1"
+  },
+  {
+   "narrator": "f",
+   "label": "f2"
+  }
+ ]
+}

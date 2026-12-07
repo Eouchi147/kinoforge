@@ -1,0 +1,65 @@
+{
+ "id": "michelin-guide",
+ "title": "The free red guide",
+ "hook": "The Michelin that gives stars to restaurants is the Michelin that makes tires.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "MICHELIN Guide, History of the MICHELIN Guide (the company's own account): fewer than 3,000 cars in the country; a small red guide to help motorists develop their trips and so boost car and tyre sales; maps, how to change a tyre, where to fill up, places to eat or take shelter for the night; no cost for two decades; Andre Michelin found guides propping up a workbench at a tyre shop; relaunched in 1920 and sold for seven francs; stars for fine dining from 1926. https://guide.michelin.com/th/en/history-of-the-michelin-guide-th and https://guide.michelin.com/dk/en/about-us",
+  "MICHELIN Guide, 14 June 2019, History of the Michelin Guide: 'In 1900, the very first edition of the Michelin Guide was published and 35,000 copies were given out for free'; a charge was introduced in 1920. https://guide.michelin.com/kr/en/article/features/history-michelin-guide",
+  "Guide MICHELIN (France), 9 January 2020, Le Guide MICHELIN, une longue histoire: 'L'aventure du Guide MICHELIN commence en 1900'; 'Tire a 35 000 exemplaires'; 'distribue gratuitement'. https://guide.michelin.com/fr/fr/article/features/le-guide-michelin-une-longue-histoire",
+  "L'argus, 7 February 2014, La saga du Guide Michelin (independent of Michelin): 'En 1900, le parc automobile ne compte que 2 897 voitures'; 'diffuser gratuitement un tirage de 35 000 exemplaires'; 'il n'est plus gratuit a partir de 1920 en raison de ses couts d'impression. Il vaut desormais 7 francs'. It does not tell the workbench story, which is Michelin's own account; the narration says so. https://www.largus.fr/actualite-automobile/la-saga-du-guide-michelin-3690383.html"
+ ],
+ "note": "True story. No logo, no mascot, no likeness: plain five point stars, a plain red book, the brothers never drawn as people. Format: motion graphics.",
+ "beats": [
+  {
+   "say": "The Michelin that gives stars to restaurants is the Michelin that makes tires. // It started in France, in {1900.|nineteen hundred.}",
+   "v": {
+    "show": "the hook: a star that is also a wheel. A big five point star sits inside a tire; it turns; the year 1900"
+   }
+  },
+  {
+   "say": "France had fewer than {3,000|three thousand} cars. // Few cars, few tires.",
+   "v": {
+    "show": "a field of dots for the cars of France, the number 3,000; a short stack of tires beside it that does not grow"
+   }
+  },
+  {
+   "say": "So Michelin gave drivers a reason to drive: a small red guide. // Maps, how to change a tire, where to eat, where to sleep.",
+   "v": {
+    "show": "a road draws itself across the frame and a small red book opens along it; four pages turn, one per item, each a simple pictogram"
+   }
+  },
+  {
+   "say": "They printed {35,000|thirty five thousand} copies and gave them away.",
+   "v": {
+    "show": "the one book multiplies into a grid far larger than the field of cars: 35,000 against 3,000"
+   }
+  },
+  {
+   "say": "Twenty years later, as the company tells it, one of its founders found his guides propping up a workbench.",
+   "v": {
+    "show": "a workbench with one short leg, level only because a stack of red books is under it; a spirit level bubble settles"
+   }
+  },
+  {
+   "say": "So in {1920,|nineteen twenty,} they put a price on it: seven francs. // In {1926,|nineteen twenty six,} the guide began to give restaurants stars.",
+   "v": {
+    "show": "a price tag lands on the book: seven francs; then the book opens and a star lifts out of the page over a plate, the year 1926"
+   }
+  },
+  {
+   "say": "The lesson: be useful first. The sale follows.",
+   "v": {
+    "show": "the lesson, distilled: the road again, the book at its start, the tire rolling after it"
+   }
+  },
+  {
+   "say": "What do you give people before they buy? // For a garage, Busier is one system: a fast website, your Google profile completed, and a chat that answers day and night from your own information. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals in the motion graphics grammar: a garage website loading at once on a phone, a Google profile card filling in, a chat answering at night; then the Busier lockup"
+   }
+  }
+ ]
+}
