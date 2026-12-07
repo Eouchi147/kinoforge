@@ -1,0 +1,204 @@
+{
+ "_": "The Call, Busier edition (7 Dec 2026, from ads/unmissed-v3). Claims only in the words of sovereign-studio site.config.js (Front Desk Pro and the AI receptionist system). No em/en dashes, no ellipsis on screen. Timeline: captions, cues, audio and sfx share one clock (seconds); built from audio/dialogue.json by tools in this folder's NOTES.md; levels is the voice level per line at 60 fps.",
+ "id": "busier-call-fr",
+ "scene": "ads/busier-call-fr",
+ "w": 1920,
+ "h": 1080,
+ "fps": 30,
+ "cap_usd": 0.6,
+ "prep": {
+  "music": {
+   "prompt": "Instrumental only, no vocals, no guitar. 100 BPM. Minimal, warm, modern electronic. Very sparse and quiet for the first 15 seconds so a phone conversation can sit on top: a soft pulse and gentle pads only. Then it opens up with a confident beat and bright synth chords for the final 6 seconds, ending on a clean final hit."
+  },
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Bonjour, ici Cuisine Safran. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "[casual] Salut! Vous faites du traiteur? Quarante personnes, samedi."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Oui. Midi est libre samedi. Je vous le réserve?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "[relieved] Parfait. Oui, s'il vous plaît."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "C'est réservé! À samedi midi. Bonne soirée!"
+   }
+  ],
+  "language": "fr"
+ },
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "duration": 26.8,
+ "cues": {
+  "ring1": 0.43,
+  "ring2": 1.03,
+  "answer": 1.33,
+  "line0": 1.63,
+  "line1": 8.455,
+  "line2": 11.915,
+  "line3": 15.865,
+  "line4": 17.77,
+  "done": 17.81,
+  "check": 18.05,
+  "hangup": 21.432,
+  "s1": 21.432,
+  "s2": 22.013,
+  "s3": 23.22,
+  "s3_out": 24.0,
+  "ring_draw": 24.1,
+  "logo": 24.404,
+  "tagline": 25.008,
+  "made_with_ai": 25.612,
+  "music_drop": 21.411,
+  "beats": [
+   20.226,
+   20.83,
+   21.411,
+   22.014,
+   22.618,
+   23.222,
+   23.825,
+   24.429,
+   25.01,
+   25.613,
+   26.217,
+   26.821,
+   27.425,
+   28.005,
+   28.632,
+   29.213,
+   29.816,
+   30.42,
+   31.024,
+   31.604,
+   32.208,
+   32.812,
+   33.415,
+   34.019,
+   34.623
+  ]
+ },
+ "audio": {
+  "music": "audio/music_late.mp3",
+  "music_src": "audio/music.mp3",
+  "music_delay_s": 7.2,
+  "music_offset": 0,
+  "music_gain_db": -6,
+  "duck_ratio": 6,
+  "music_fade_s": 1.5,
+  "dialogue": [
+   {
+    "file": "audio/dialogue/line0.mp3",
+    "start": 1.63,
+    "text": "Hi, you've reached Saffron Hearth Kitchen. I'm the AI assistant, and this call is recorded. How can I help?"
+   },
+   {
+    "file": "audio/dialogue/line1.mp3",
+    "start": 8.455,
+    "text": "Hey! Do you do catering? Forty people, this Saturday."
+   },
+   {
+    "file": "audio/dialogue/line2.mp3",
+    "start": 11.915,
+    "text": "We do. Noon is open on Saturday. Shall I book it for you?"
+   },
+   {
+    "file": "audio/dialogue/line3.mp3",
+    "start": 15.865,
+    "text": "Perfect. Yes, please."
+   },
+   {
+    "file": "audio/dialogue/line4.mp3",
+    "start": 17.77,
+    "text": "Done. You'll get a text to confirm. Have a great night!"
+   }
+  ]
+ },
+ "sfx": [
+  {
+   "t": 0.43,
+   "kind": "ring"
+  },
+  {
+   "t": 1.03,
+   "kind": "ring"
+  },
+  {
+   "t": 1.33,
+   "kind": "click"
+  },
+  {
+   "t": 17.76,
+   "kind": "whoosh"
+  },
+  {
+   "t": 17.81,
+   "kind": "pop"
+  },
+  {
+   "t": 18.05,
+   "kind": "check"
+  },
+  {
+   "t": 21.432,
+   "kind": "click"
+  },
+  {
+   "t": 21.451999999999998,
+   "kind": "pop"
+  },
+  {
+   "t": 22.0,
+   "kind": "whoosh"
+  },
+  {
+   "t": 22.013,
+   "kind": "pop"
+  },
+  {
+   "t": 22.313,
+   "kind": "check"
+  },
+  {
+   "t": 22.9,
+   "kind": "riser"
+  },
+  {
+   "t": 23.2,
+   "kind": "whoosh"
+  },
+  {
+   "t": 23.22,
+   "kind": "pop"
+  },
+  {
+   "t": 23.98,
+   "kind": "whoosh"
+  },
+  {
+   "t": 24.404,
+   "kind": "impact"
+  },
+  {
+   "t": 25.0,
+   "kind": "chime"
+  }
+ ]
+}

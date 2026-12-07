@@ -9,3 +9,10 @@
   only claims the client can prove in writing. Halal-friendly restaurants: no alcohol, no pork, nothing that looks like
   either. Modest wardrobe.
 - **Status:** Active. Read `harness/shots/policies/unmissed.md` before any Unmissed or client piece.
+
+## Amendment, 7 Dec 2026 (Sam, Busier project thread "Make receptionist demo videos per industry")
+- Unmissed is now Busier. For Busier's ads and demo videos, two clauses above are superseded: the on-screen line "Demo with
+  an invented business" and the end-card line "Made with AI, checked by a person" are dropped, on Sam's word. Still in force:
+  claims only in the site's own words (sovereign-studio `site.config.js`); the receptionist says on the call that it is an AI
+  and that the call is recorded (as the live product does); the platform's own AI label is switched on when a realistic
+  AI video or voice is posted where the platform asks for it; no results, client counts or earnings on screen.

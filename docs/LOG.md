@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 7 Dec 2026
+- The Call, Busier edition: `ads/busier-call` (English) and `ads/busier-call-fr` (French) copied from `ads/unmissed-v3` for Sam's ask (project thread "Make receptionist demo videos per industry"): rebrand to Busier, keep the paid voices, drop the demo and Made with AI labels (Sam, 7 Dec; decision 0012 amended), fix the last line (the receptionist confirms on the call, it sends no text). `harness/shots/prep.py` now voices only the dialogue lines whose text changed and takes `language` (Whisper small for French). Prep cost estimate under US$0.03. Nothing published.
+
 ## 27 Nov 2026
 - Board `site-samples-v34-lath`, result (run 46089922321, success): 7 of 7 stills, US$0.63 by the ledger. Read in the website repo: all seven kept in the century home renovation sample (an Edwardian brick semi with a porch, a wall opened to its lath, a kitchen with its brick wall kept, a restored oak staircase, a bathroom with a clawfoot tub, a room open to the studs for a rewire, a restored front room); two house numbers on the porch retouched off there. US$19.26 of the list's US$30 is spent after twenty-seven runs.
 - Board `site-samples-v34-lath`: 7 AI stills for the century home renovation sample business in the website template library, for Lath, renovation's second look (an Edwardian brick semi with a porch, a wall opened to its lath, a kitchen with its brick wall kept, a restored oak staircase, a bathroom with a clawfoot tub, a room open to the studs for a rewire, a restored front room with its fireplace), dispatched alone under the owner's standing go (cap US$1.00, inside the US$30 already paid). Result to follow.

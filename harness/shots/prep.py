@@ -106,21 +106,30 @@ def main(adir):
                 json.dump({'voice': best, 'lines': lines}, open(os.path.join(out, 'vo.json'), 'w'), indent=1)
             except Exception as e: log('word timings failed:', str(e)[:200])
 
-    # 3. dialogue: fixed voices, then word timestamps for kinetic captions
-    if P.get('dialogue') and not os.path.exists(os.path.join(out, 'dialogue.json')):
-        from faster_whisper import WhisperModel
-        wm = WhisperModel('base.en', device='cpu', compute_type='int8'); lines = []
-        for k, line in enumerate(P['dialogue']):
-            dst = os.path.join(out, 'dialogue', f'line{k}.mp3'); os.makedirs(os.path.dirname(dst), exist_ok=True)
-            speech(B, line['text'], line['voice'], dst, f'dialogue {k}')
+    # 3. dialogue: fixed voices, then word timestamps for kinetic captions. "language" in the prep block (default en)
+    #    picks the Whisper model and language. Lines already voiced with the same text and voice are kept (no new fees):
+    #    change one line's text and only that line is voiced again.
+    if P.get('dialogue'):
+        lang = P.get('language', 'en'); dj = os.path.join(out, 'dialogue.json')
+        old = (json.load(open(dj)).get('lines') or []) if os.path.exists(dj) else []
+        keep = lambda k, line: k < len(old) and old[k].get('text') == plain(line['text']) and old[k].get('voice') == line['voice'] \
+            and old[k].get('lang', 'en') == lang and os.path.exists(os.path.join(adir, old[k]['file']))
+        todo = [k for k, line in enumerate(P['dialogue']) if not keep(k, line)]
+        if todo or len(old) != len(P['dialogue']):
+            from faster_whisper import WhisperModel
             import librosa   # decode ourselves: newer PyAV breaks faster-whisper's own decoder
-            pcm, _sr = librosa.load(dst, sr=16000, mono=True)
-            segs, _ = wm.transcribe(pcm, word_timestamps=True, language='en')
-            words = [{'w': w.word.strip(), 'start': round(w.start, 3), 'end': round(w.end, 3)} for s in segs for w in (s.words or [])]
-            lines.append({'who': line['who'], 'voice': line['voice'], 'text': plain(line['text']), 'file': f'audio/dialogue/line{k}.mp3',
-                          'dur': round(dur_of(dst), 3), 'words': words})
-            log('dialogue', k, line['who'], lines[-1]['dur'], 's,', len(words), 'words')
-        json.dump({'lines': lines}, open(os.path.join(out, 'dialogue.json'), 'w'), indent=1)
+            wm = WhisperModel('base.en' if lang == 'en' else 'small', device='cpu', compute_type='int8'); lines = []
+            for k, line in enumerate(P['dialogue']):
+                if k not in todo: lines.append(old[k]); log('dialogue', k, 'kept'); continue
+                dst = os.path.join(out, 'dialogue', f'line{k}.mp3'); os.makedirs(os.path.dirname(dst), exist_ok=True)
+                speech(B, line['text'], line['voice'], dst, f'dialogue {k}')
+                pcm, _sr = librosa.load(dst, sr=16000, mono=True)
+                segs, _ = wm.transcribe(pcm, word_timestamps=True, language=lang)
+                words = [{'w': w.word.strip(), 'start': round(w.start, 3), 'end': round(w.end, 3)} for s in segs for w in (s.words or [])]
+                lines.append({'who': line['who'], 'voice': line['voice'], 'text': plain(line['text']), 'lang': lang, 'file': f'audio/dialogue/line{k}.mp3',
+                              'dur': round(dur_of(dst), 3), 'words': words})
+                log('dialogue', k, line['who'], lines[-1]['dur'], 's,', len(words), 'words')
+            json.dump({'lines': lines}, open(dj, 'w'), indent=1)
     log('prep done | spent', f'${B.led.total:.3f}')
 
 if __name__ == '__main__':
