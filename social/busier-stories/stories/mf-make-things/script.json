@@ -1,0 +1,43 @@
+{
+ "id": "mf-make-things",
+ "title": "Makers or services",
+ "hook": "Most businesses in Canada make or build things. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most businesses in Canada make or build things."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "{76.6%|Seventy six point six percent} of Canadian businesses with employees are in services, according to federal statistics."
+  },
+  {
+   "say": "Shops, restaurants, salons, repairs. Fewer than one in four make, grow or build things."
+  },
+  {
+   "say": "So most owners sell something a customer cannot hold before buying."
+  },
+  {
+   "say": "They judge what they can see. Your reviews, your answers, how easy it is to book."
+  },
+  {
+   "say": "The lesson: when you sell a service, the proof is the product."
+  },
+  {
+   "say": "What can a new customer see before they buy from you? For a service business, Busier is one system: review requests, a chat that answers day and night from your own information, and online booking with your real open times. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

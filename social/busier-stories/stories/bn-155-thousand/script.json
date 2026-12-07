@@ -1,0 +1,40 @@
+{
+ "id": "bn-155-thousand",
+ "title": "The biggest industry",
+ "hook": "Construction has more businesses with employees than any other industry in Canada.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {155,709|One hundred and fifty five thousand, seven hundred and nine.}"
+  },
+  {
+   "say": "That is how many construction businesses with employees Canada had at the end of {2024|twenty twenty four}, according to federal statistics."
+  },
+  {
+   "say": "More than any other industry."
+  },
+  {
+   "say": "So when a customer needs a roof, a deck or a renovation, they ask more than one company."
+  },
+  {
+   "say": "And they compare what comes back. A number said on the phone. Or a clear quote, in writing."
+  },
+  {
+   "say": "The written one looks like the professional. It says what is included, and when."
+  },
+  {
+   "say": "The lesson: in the biggest industry in the country, a clear quote is how you stand out."
+  },
+  {
+   "say": "How do your quotes look? For a contractor, Busier is one system: a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

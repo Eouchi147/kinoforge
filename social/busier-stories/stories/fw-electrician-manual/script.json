@@ -1,0 +1,41 @@
+{
+ "id": "fw-electrician-manual",
+ "title": "Reads like a manual",
+ "hook": "This electrician is licensed and careful. The website reads like a manual.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This electrician is licensed and careful. The website reads like a manual. // Three fixes."
+  },
+  {
+   "say": "Problem one. The services are a list of codes and part names."
+  },
+  {
+   "say": "Fix: say it the way a customer does. My breaker keeps tripping."
+  },
+  {
+   "say": "Problem two. Nothing shows the work is safe. No licence, no reviews."
+  },
+  {
+   "say": "Fix: the licence number and three reviews, near the top."
+  },
+  {
+   "say": "Problem three. The only way to reach anyone is an email address at the very bottom."
+  },
+  {
+   "say": "Fix: one button at the top. Call now."
+  },
+  {
+   "say": "The lesson: write for the person with the problem, not for the inspector."
+  },
+  {
+   "say": "Would a customer understand your services page? For an electrician, Busier is one system: a website built for you, with your services, your photos and your words, and an AI receptionist that answers every call. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

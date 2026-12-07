@@ -1,0 +1,38 @@
+{
+ "id": "zf-three-photos",
+ "title": "Three photos",
+ "hook": "The work is beautiful. Online, it is invisible. Three photos fix that.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You refinish old furniture in your garage. The work is beautiful. // Online, it is invisible."
+  },
+  {
+   "say": "Here is the thing. People believe what they can see."
+  },
+  {
+   "say": "You do not need a photographer. You need three photos. One: before and after, from the same spot."
+  },
+  {
+   "say": "Two: the finished piece, in daylight, near a window."
+  },
+  {
+   "say": "Three: your hands at work. It shows a real person does this."
+  },
+  {
+   "say": "Add one line under each. What it was, and what you did."
+  },
+  {
+   "say": "The lesson: your best ad is the work you already finished."
+  },
+  {
+   "say": "What would a stranger see of your work today? For a side hustle, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

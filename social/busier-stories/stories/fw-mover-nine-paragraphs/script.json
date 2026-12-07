@@ -1,0 +1,41 @@
+{
+ "id": "fw-mover-nine-paragraphs",
+ "title": "Nine paragraphs",
+ "hook": "This moving company is careful and on time. The website makes you work to find that out.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This moving company is careful and on time. The website makes you work to find that out. // Three fixes."
+  },
+  {
+   "say": "Problem one. The first page is nine paragraphs. No button in sight."
+  },
+  {
+   "say": "Fix: three lines, and one button. Get a quote."
+  },
+  {
+   "say": "Problem two. On a phone, the text is tiny, and the page slides sideways."
+  },
+  {
+   "say": "Fix: build it for the phone first. Big text. Nothing to pinch."
+  },
+  {
+   "say": "Problem three. The reviews say: great service. Signed, a customer."
+  },
+  {
+   "say": "Fix: real reviews, with a first name and a month."
+  },
+  {
+   "say": "The lesson: people do not read a website. They scan it."
+  },
+  {
+   "say": "What does a customer see in five seconds? For a mover, Busier is one system: a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

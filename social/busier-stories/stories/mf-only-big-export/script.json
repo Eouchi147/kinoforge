@@ -1,0 +1,43 @@
+{
+ "id": "mf-only-big-export",
+ "title": "Only the big ones export",
+ "hook": "Only big companies export. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Only big companies export."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In {2024|twenty twenty four}, {65.7%|sixty five point seven percent} of the Canadian businesses that exported goods were small, with {1 to 99|one to ninety nine} employees, according to federal statistics."
+  },
+  {
+   "say": "Big companies still ship most of the value. But most of the sellers are small."
+  },
+  {
+   "say": "So small does not mean local only."
+  },
+  {
+   "say": "A customer three provinces away finds you the same way as one three streets away. // Online."
+  },
+  {
+   "say": "The lesson: your street is not your limit."
+  },
+  {
+   "say": "Could a customer far away buy from you today? For a small business, Busier is one system: your own website, with a chat that answers day and night from your own information, and takes a message when it needs you. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "oa-painter-bad-review",
+ "title": "One bad review",
+ "hook": "A painter asks: I just got a bad review. Should I reply?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a painting company. I just got a bad review. // Should I reply?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: ignore it. It is quiet. But the review sits there alone, and speaks for you."
+  },
+  {
+   "say": "Option two: argue. It feels fair. But you win the argument, and lose the reader."
+  },
+  {
+   "say": "Option three: reply once. Short and calm. Sorry, here is what we did, please call me."
+  },
+  {
+   "say": "You are not writing to the reviewer. You are writing to everyone who reads it next."
+  },
+  {
+   "say": "Then ask your happy customers for a review. One bad one, among many good ones, looks human."
+  },
+  {
+   "say": "The lesson: answer once, kindly, and let your good work outnumber it."
+  },
+  {
+   "say": "What should we answer next? For a painter, Busier is one system: a fast website, your Google profile completed, and review requests, so your best customers speak for you. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

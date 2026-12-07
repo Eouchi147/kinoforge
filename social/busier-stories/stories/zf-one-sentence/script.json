@@ -1,0 +1,38 @@
+{
+ "id": "zf-one-sentence",
+ "title": "One sentence",
+ "hook": "Someone asks what you do. You say: a bit of everything. They forget you by dinner.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You do alterations at home, in the evenings. Someone asks what you do. // You say: a bit of everything."
+  },
+  {
+   "say": "Here is the thing. People cannot recommend what they cannot repeat."
+  },
+  {
+   "say": "So write one sentence, in three parts. One: what you do. Hems, zippers and fitting."
+  },
+  {
+   "say": "Two: where. Your town, by name."
+  },
+  {
+   "say": "Three: when. Evenings and Saturdays."
+  },
+  {
+   "say": "Then put it at the top of everything. Your profile, your page, your card."
+  },
+  {
+   "say": "The lesson: if you can say it in one line, your customers can pass it on."
+  },
+  {
+   "say": "Can you say what you do in one sentence? For a side hustle, Busier is one system: a website built for you, with your services, your photos and your words, and every request saved and sent to you. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

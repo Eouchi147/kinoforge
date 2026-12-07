@@ -1,0 +1,41 @@
+{
+ "id": "oa-barber-walkins",
+ "title": "Walk-ins or appointments",
+ "hook": "A barber asks: walk-ins only, always have been. Should I take appointments?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a barbershop. Walk-ins only, always have been. // Should I take appointments?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: walk-ins only. Simple. But people see the line, and keep walking."
+  },
+  {
+   "say": "Option two: appointments only. A full book. But you lose the customer passing by."
+  },
+  {
+   "say": "Option three: both. Appointments online, and walk-ins fill the gaps."
+  },
+  {
+   "say": "The planners book ahead, and you see your day before it starts."
+  },
+  {
+   "say": "And the sign in the window still says: walk-ins welcome."
+  },
+  {
+   "say": "The lesson: let the planners plan, and the walkers walk."
+  },
+  {
+   "say": "What should we answer next? For a barbershop, Busier is one system: a booking page on your website, with your services, prices and real open times, and each booking sent to your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

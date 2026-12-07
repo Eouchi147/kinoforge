@@ -122,3 +122,18 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `bn-a-third` | A third of the economy | By the numbers | A | queued | an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends |
 | `oa-nails-booking` | Messages or online booking | Owner asks | F | queued | online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar |
 | `oa-caterer-instagram` | Instagram or a website | Owner asks | D | queued | your own website, where every request is saved and sent to you, and your customer list stays yours: deleted on request, never sold or shared |
+
+## New series, batch 3 (7 Dec)
+
+| Id | Title | Series | Narrator | State | Features named in the ending |
+| --- | --- | --- | --- | --- | --- |
+| `zf-one-sentence` | One sentence | Zero to found | F | scripted, in the voice lane | a website built for you, with your services, your photos and your words, and every request saved and sent to you |
+| `zf-three-photos` | Three photos | Zero to found | A | scripted, in the voice lane | your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours |
+| `fw-electrician-manual` | Reads like a manual | Fix this website | D | scripted, in the voice lane | a website built for you, with your services, your photos and your words, and an AI receptionist that answers every call |
+| `fw-mover-nine-paragraphs` | Nine paragraphs | Fix this website | F | scripted, in the voice lane | a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you |
+| `mf-make-things` | Makers or services | Myth or fact | F | scripted, in the voice lane | review requests, a chat that answers day and night from your own information, and online booking with your real open times |
+| `mf-only-big-export` | Only the big ones export | Myth or fact | A | scripted, in the voice lane | your own website, with a chat that answers day and night from your own information, and takes a message when it needs you |
+| `bn-77-thousand` | Seventy seven thousand choices | By the numbers | D | scripted, in the voice lane | your menu online, pickup orders sent to your phone, and a chat that answers questions day and night |
+| `bn-155-thousand` | The biggest industry | By the numbers | A | scripted, in the voice lane | a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take |
+| `oa-barber-walkins` | Walk-ins or appointments | Owner asks | D | scripted, in the voice lane | a booking page on your website, with your services, prices and real open times, and each booking sent to your phone |
+| `oa-painter-bad-review` | One bad review | Owner asks | F | scripted, in the voice lane | a fast website, your Google profile completed, and review requests, so your best customers speak for you |

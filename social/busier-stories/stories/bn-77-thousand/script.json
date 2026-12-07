@@ -1,0 +1,40 @@
+{
+ "id": "bn-77-thousand",
+ "title": "Seventy seven thousand choices",
+ "hook": "Canada has more than seventy seven thousand food and lodging businesses. A hungry customer always has another choice.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {77,170|Seventy seven thousand, one hundred and seventy.}"
+  },
+  {
+   "say": "That is how many food and lodging businesses with employees Canada had at the end of {2024|twenty twenty four}, according to federal statistics."
+  },
+  {
+   "say": "Restaurants, cafes, caterers, hotels."
+  },
+  {
+   "say": "So a hungry customer always has another choice. And they choose on a phone, in seconds."
+  },
+  {
+   "say": "They look for three things. The menu. The hours. A way to order."
+  },
+  {
+   "say": "The place that shows all three gets the order. The one that makes them hunt does not."
+  },
+  {
+   "say": "The lesson: with that many choices, be the easy one."
+  },
+  {
+   "say": "Can a customer see your menu and order in one minute? For a restaurant, Busier is one system: your menu online, pickup orders sent to your phone, and a chat that answers questions day and night. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
