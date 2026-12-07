@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 7 Dec 2026
+- Busier Stories, 17:55 UTC: series batch 8 render queue 3 of 4 (`queue/2026-12-07-series8-3.json`: fw-window-form, mf-over-sixty-five). Cost: 0.
 - Busier Stories, 17:55 UTC: series batch 8 render queue 2 of 4 (`queue/2026-12-07-series8-2.json`: bn-1-2-billion, oa-pizza-apps, zf-last-order-date). Cost: 0.
 - Busier Stories, 17:55 UTC: series batch 8 render queue 1 of 4 (`queue/2026-12-07-series8-1.json`: zf-cat-sitter, fw-cafe-french, mf-online-share). Cost: 0.
 - Busier Stories, 17:54 UTC: batch 8 directed. Takes picked after the word check (zf-cat-sitter d1, zf-last-order-date a1, fw-cafe-french d1, fw-window-form f1, mf-online-share a2, mf-over-sixty-five d2, bn-1-2-billion f2 (f1 dropped "dollars"), bn-744-thousand a1 (a2 blurred "Busier"), oa-pizza-apps f2, oa-dj-deposit d1; 51 to 63 s). New Explain scenes in kinds.js: cat hallway (`K.cat`, catSit, keyRing), wreath garage (`K.wreath`), panels `trust` and `deadline`, sample sites `cafe` (EN/FR switch, menu items, specials) and `window` (contact form to an old inbox, booking with no confirmation, free email address); the cafe plan allows EN and FR. Every beat checked on stills; fixed: two step pills and a step title too wide, unknown icons doc and key, window site title clipped. Also: bn-4-percent (2023 figures, run 47871434557) rendered, render sheet checked, swapped into the batch 6 page and project files. Cost: 0.
