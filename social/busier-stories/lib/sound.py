@@ -215,11 +215,17 @@ if PLAN.get('scenes'):            # Explain engine
         if not s.get('over'): base.append((t0, s))
         k = s['kind']
         if k == 'kitchen': ev(at(s.get('search')), 'tap'); ev(at(s.get('nothing')), 'low')
+        if k == 'candles':
+            for key in ('text', 'insta', 'email'): ev(at(s.get(key)), 'msg_in')
+            ev(at(s.get('wait')), 'low')
+        if k == 'match':
+            ev(at(s.get('none')), 'low')
+            for st in s.get('steps', []): ev(at(st.get('at')), 'rise')
         if k == 'profile':
             ev(at(s.get('free')), 'thud')
             for st in s.get('steps', []):
                 ev(at(st.get('at')), 'page')
-                for key in ('exact', 'hidden', 'search', 'verify', 'same', 'light'): ev(at(st.get(key)), 'tap')
+                for key in ('exact', 'hidden', 'search', 'verify', 'same', 'light', 'a1', 'a2', 'a3', 'say'): ev(at(st.get(key)), 'tap')
         if k == 'site':
             for m in s.get('marks', []): ev(at(m.get('at')), 'marker')
             ev(at(s.get('tap')), 'tap'); ev(at(s.get('fixAt')), 'rise')

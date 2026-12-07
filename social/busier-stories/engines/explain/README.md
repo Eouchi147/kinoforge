@@ -29,3 +29,7 @@ How it works (same contract as After hours: `window.KF`, frames a pure function 
 Samples (6 Dec): `zf-google-profile`, `fw-landscaper-front-door`, `mf-reviews-nobody-reads`, `bn-two-in-five-phones`,
 `oa-plumber-under-sink`. Plans are written by a small Python generator (one dict per story); a new episode of a series
 is a new script plus a new plan with the same kinds.
+
+## Charts must be checked at their last second
+
+A chart that fills over time (dots, bars) can end its scene half filled if the fill is slower than the beat. On 7 Dec two shown videos said 82% and 98.2% over a grid with about 20 dots lit. For every chart scene, render a still at the last second of the scene and count what is lit against the number on screen.
