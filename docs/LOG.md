@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 7 Dec 2026
+- 14:25 UTC: Busier stories with re-timed captions, queue 19 of 21 (`queue/2026-12-07-retime-19.json`): `oa-carpenter-word-of-mouth`, `oa-cleaner-prices`, `oa-driving-languages`. Cost: 0.
 - 14:24 UTC: Busier stories with re-timed captions, queue 18 of 21 (`queue/2026-12-07-retime-18.json`): `mf-make-things`, `mf-most-sell-online`, `mf-reviews-nobody-reads`. Cost: 0.
 - 14:24 UTC: Busier stories with re-timed captions, queue 17 of 21 (`queue/2026-12-07-retime-17.json`): `fw-plumber-area`, `fw-roofer-coming-soon`, `fw-salon-booking`. Cost: 0.
 - 14:24 UTC: Busier stories with re-timed captions, queue 16 of 21 (`queue/2026-12-07-retime-16.json`): `fw-bakery-menu`, `fw-garage-welcome`, `fw-landscaper-front-door`. Cost: 0.
