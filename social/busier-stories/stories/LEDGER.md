@@ -31,7 +31,7 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `blockbuster` | Fifty million, no thanks | Pixel game | D | rendered | that makes it easy: a fast website, online booking with your real open times, and a chat that answers while you sleep |
 | `turkey-line` | Six phones and a turkey | Cut paper theatre | D | rendered | a chat on your website that answers day and night from your own information, and an AI receptionist that answers every call in your business's name |
 | `michelin-guide` | The free red guide | Motion graphics | F | rendered | a fast website, your Google profile completed, and a chat that answers day and night from your own information |
-| `bean-boots` | Ninety came back | Words on screen | A | script |  |
+| `bean-boots` | Ninety came back | Words on screen | A | built | online booking with your real open times, a chat that answers day and night, and review requests, so happy customers say it for you |
 
 ## After hours (engine episodes, invented examples)
 
