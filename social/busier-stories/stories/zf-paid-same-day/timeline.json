@@ -1,0 +1,889 @@
+{
+ "duration": 48.067,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.27,
+   "end": 0.39,
+   "beat": 0
+  },
+  {
+   "w": "detail",
+   "start": 0.38,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "cars",
+   "start": 0.86,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.18,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "Sundays.",
+   "start": 1.34,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 2.06,
+   "end": 2.18,
+   "beat": 0
+  },
+  {
+   "w": "job",
+   "start": 2.14,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 2.46,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "done.",
+   "start": 2.62,
+   "end": 3.03,
+   "beat": 0
+  },
+  {
+   "w": "Now",
+   "start": 3.05,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 3.26,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "awkward",
+   "start": 3.42,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "part:",
+   "start": 3.82,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "asking",
+   "start": 4.3,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 4.78,
+   "end": 4.9,
+   "beat": 0
+  },
+  {
+   "w": "be",
+   "start": 4.86,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "paid.",
+   "start": 5.02,
+   "end": 5.82,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 5.84,
+   "end": 6.0,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 6.02,
+   "end": 6.14,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 6.14,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 6.3,
+   "end": 6.69,
+   "beat": 1
+  },
+  {
+   "w": "Most",
+   "start": 6.71,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "people",
+   "start": 7.02,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 7.26,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "happy",
+   "start": 7.42,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 7.66,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "pay.",
+   "start": 7.82,
+   "end": 8.26,
+   "beat": 1
+  },
+  {
+   "w": "They",
+   "start": 8.28,
+   "end": 8.491,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.511,
+   "end": 8.651,
+   "beat": 1
+  },
+  {
+   "w": "waiting",
+   "start": 8.671,
+   "end": 8.92,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 8.94,
+   "end": 9.06,
+   "beat": 1
+  },
+  {
+   "w": "you",
+   "start": 9.071,
+   "end": 9.211,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 9.231,
+   "end": 9.371,
+   "beat": 1
+  },
+  {
+   "w": "say",
+   "start": 9.391,
+   "end": 9.611,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 9.631,
+   "end": 9.851,
+   "beat": 1
+  },
+  {
+   "w": "much,",
+   "start": 9.871,
+   "end": 10.3,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 10.32,
+   "end": 10.491,
+   "beat": 1
+  },
+  {
+   "w": "how.",
+   "start": 10.511,
+   "end": 11.03,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 11.05,
+   "end": 11.211,
+   "beat": 2
+  },
+  {
+   "w": "make",
+   "start": 11.231,
+   "end": 11.371,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 11.391,
+   "end": 11.531,
+   "beat": 2
+  },
+  {
+   "w": "normal.",
+   "start": 11.551,
+   "end": 12.27,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 12.29,
+   "end": 13.15,
+   "beat": 2
+  },
+  {
+   "w": "agree",
+   "start": 13.17,
+   "end": 13.531,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 13.551,
+   "end": 13.671,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 13.631,
+   "end": 13.771,
+   "beat": 2
+  },
+  {
+   "w": "price",
+   "start": 13.791,
+   "end": 14.091,
+   "beat": 2
+  },
+  {
+   "w": "before",
+   "start": 14.111,
+   "end": 14.411,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 14.431,
+   "end": 14.571,
+   "beat": 2
+  },
+  {
+   "w": "start.",
+   "start": 14.591,
+   "end": 15.0,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 15.02,
+   "end": 15.211,
+   "beat": 2
+  },
+  {
+   "w": "writing.",
+   "start": 15.231,
+   "end": 15.96,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 15.98,
+   "end": 16.69,
+   "beat": 3
+  },
+  {
+   "w": "send",
+   "start": 16.71,
+   "end": 16.967,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 16.987,
+   "end": 17.127,
+   "beat": 3
+  },
+  {
+   "w": "invoice",
+   "start": 17.147,
+   "end": 17.687,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.707,
+   "end": 17.847,
+   "beat": 3
+  },
+  {
+   "w": "same",
+   "start": 17.867,
+   "end": 18.007,
+   "beat": 3
+  },
+  {
+   "w": "day.",
+   "start": 18.027,
+   "end": 18.47,
+   "beat": 3
+  },
+  {
+   "w": "While",
+   "start": 18.49,
+   "end": 18.647,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 18.667,
+   "end": 18.807,
+   "beat": 3
+  },
+  {
+   "w": "car",
+   "start": 18.827,
+   "end": 19.127,
+   "beat": 3
+  },
+  {
+   "w": "still",
+   "start": 19.147,
+   "end": 19.37,
+   "beat": 3
+  },
+  {
+   "w": "shines.",
+   "start": 19.39,
+   "end": 20.38,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 20.4,
+   "end": 21.07,
+   "beat": 4
+  },
+  {
+   "w": "say",
+   "start": 21.09,
+   "end": 21.287,
+   "beat": 4
+  },
+  {
+   "w": "how",
+   "start": 21.307,
+   "end": 21.47,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 21.49,
+   "end": 21.61,
+   "beat": 4
+  },
+  {
+   "w": "pay,",
+   "start": 21.627,
+   "end": 22.04,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 22.06,
+   "end": 22.18,
+   "beat": 4
+  },
+  {
+   "w": "by",
+   "start": 22.187,
+   "end": 22.487,
+   "beat": 4
+  },
+  {
+   "w": "when.",
+   "start": 22.507,
+   "end": 22.88,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 22.9,
+   "end": 23.207,
+   "beat": 5
+  },
+  {
+   "w": "nobody",
+   "start": 23.227,
+   "end": 23.527,
+   "beat": 5
+  },
+  {
+   "w": "has",
+   "start": 23.547,
+   "end": 23.687,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 23.707,
+   "end": 23.847,
+   "beat": 5
+  },
+  {
+   "w": "guess.",
+   "start": 23.867,
+   "end": 24.65,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 24.67,
+   "end": 24.903,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 24.923,
+   "end": 25.063,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 25.083,
+   "end": 25.223,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 25.243,
+   "end": 25.463,
+   "beat": 5
+  },
+  {
+   "w": "have",
+   "start": 25.483,
+   "end": 25.623,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 25.643,
+   "end": 25.783,
+   "beat": 5
+  },
+  {
+   "w": "chase.",
+   "start": 25.803,
+   "end": 26.45,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 26.47,
+   "end": 26.59,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 26.603,
+   "end": 27.47,
+   "beat": 6
+  },
+  {
+   "w": "getting",
+   "start": 27.49,
+   "end": 27.863,
+   "beat": 6
+  },
+  {
+   "w": "paid",
+   "start": 27.883,
+   "end": 28.183,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 28.203,
+   "end": 28.343,
+   "beat": 6
+  },
+  {
+   "w": "part",
+   "start": 28.363,
+   "end": 28.503,
+   "beat": 6
+  },
+  {
+   "w": "of",
+   "start": 28.523,
+   "end": 28.663,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 28.683,
+   "end": 28.823,
+   "beat": 6
+  },
+  {
+   "w": "job.",
+   "start": 28.843,
+   "end": 29.26,
+   "beat": 6
+  },
+  {
+   "w": "Not",
+   "start": 29.28,
+   "end": 29.463,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 29.483,
+   "end": 29.623,
+   "beat": 6
+  },
+  {
+   "w": "favour.",
+   "start": 29.643,
+   "end": 30.46,
+   "beat": 6
+  },
+  {
+   "w": "How",
+   "start": 30.48,
+   "end": 30.663,
+   "beat": 7
+  },
+  {
+   "w": "long",
+   "start": 30.683,
+   "end": 30.823,
+   "beat": 7
+  },
+  {
+   "w": "does",
+   "start": 30.843,
+   "end": 30.983,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 31.003,
+   "end": 31.143,
+   "beat": 7
+  },
+  {
+   "w": "invoice",
+   "start": 31.163,
+   "end": 31.543,
+   "beat": 7
+  },
+  {
+   "w": "take",
+   "start": 31.563,
+   "end": 31.703,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 31.723,
+   "end": 31.863,
+   "beat": 7
+  },
+  {
+   "w": "go",
+   "start": 31.883,
+   "end": 32.023,
+   "beat": 7
+  },
+  {
+   "w": "out?",
+   "start": 32.043,
+   "end": 32.63,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 32.65,
+   "end": 32.796,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 32.816,
+   "end": 32.936,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 32.896,
+   "end": 33.196,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 33.216,
+   "end": 33.68,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 33.7,
+   "end": 34.396,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 34.416,
+   "end": 34.556,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 34.576,
+   "end": 34.876,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 34.896,
+   "end": 35.5,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 35.52,
+   "end": 35.64,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 35.616,
+   "end": 36.156,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 36.176,
+   "end": 36.396,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 36.416,
+   "end": 36.556,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 36.576,
+   "end": 36.95,
+   "beat": 7
+  },
+  {
+   "w": "quotes",
+   "start": 36.97,
+   "end": 37.356,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 37.376,
+   "end": 37.516,
+   "beat": 7
+  },
+  {
+   "w": "invoices",
+   "start": 37.536,
+   "end": 38.076,
+   "beat": 7
+  },
+  {
+   "w": "made",
+   "start": 38.096,
+   "end": 38.236,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 38.256,
+   "end": 38.396,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.416,
+   "end": 38.536,
+   "beat": 7
+  },
+  {
+   "w": "minute,",
+   "start": 38.496,
+   "end": 38.98,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 39.0,
+   "end": 39.196,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 39.216,
+   "end": 39.516,
+   "beat": 7
+  },
+  {
+   "w": "enquiry,",
+   "start": 39.536,
+   "end": 40.598,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 40.618,
+   "end": 40.998,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 41.018,
+   "end": 41.158,
+   "beat": 7
+  },
+  {
+   "w": "invoice",
+   "start": 41.178,
+   "end": 41.718,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 41.738,
+   "end": 41.958,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 41.978,
+   "end": 42.198,
+   "beat": 7
+  },
+  {
+   "w": "card",
+   "start": 42.218,
+   "end": 42.598,
+   "beat": 7
+  },
+  {
+   "w": "per",
+   "start": 42.618,
+   "end": 42.838,
+   "beat": 7
+  },
+  {
+   "w": "customer.",
+   "start": 42.858,
+   "end": 43.58,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 43.6,
+   "end": 44.8,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.84
+  },
+  {
+   "i": 1,
+   "start": 5.84,
+   "word0": 17,
+   "v": {},
+   "end": 11.05
+  },
+  {
+   "i": 2,
+   "start": 11.05,
+   "word0": 38,
+   "v": {},
+   "end": 15.98
+  },
+  {
+   "i": 3,
+   "start": 15.98,
+   "word0": 52,
+   "v": {},
+   "end": 20.4
+  },
+  {
+   "i": 4,
+   "start": 20.4,
+   "word0": 64,
+   "v": {},
+   "end": 22.9
+  },
+  {
+   "i": 5,
+   "start": 22.9,
+   "word0": 72,
+   "v": {},
+   "end": 26.47
+  },
+  {
+   "i": 6,
+   "start": 26.47,
+   "word0": 84,
+   "v": {},
+   "end": 30.48
+  },
+  {
+   "i": 7,
+   "start": 30.48,
+   "word0": 96,
+   "v": {},
+   "end": 45.267
+  }
+ ],
+ "hook": "You detail cars on Sundays. The job is done. Now the awkward part: asking to be paid.",
+ "series": "Zero to found",
+ "title": "The awkward part",
+ "end": {}
+}

@@ -1,0 +1,140 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I am a carpenter. All my work comes from word of mouth."
+    },
+    {
+     "at": "@b0:Do",
+     "side": "in",
+     "text": "Do I need to be online at all?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: stay offline.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "It has worked for years",
+        "at": "@b2:It"
+       }
+      ],
+      "cons": [
+       {
+        "text": "today, a recommendation ends with a search",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: buy ads.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Fast",
+        "at": "@b3:Fast"
+       }
+      ],
+      "cons": [
+       {
+        "text": "the day you stop paying, they stop",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: make your word of mouth easy to check.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Your name",
+        "at": "@b4:Your#2"
+       },
+       {
+        "text": "your work",
+        "at": "@b4:your#3"
+       },
+       {
+        "text": "what customers say",
+        "at": "@b4:what"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:So",
+     "side": "out",
+     "hi": true,
+     "text": "So when a friend says your name, the search agrees."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@word",
+   "to": "@it",
+   "key": [
+    "found"
+   ],
+   "size": 84,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you"
+    },
+    {
+     "from": "@with",
+     "to": "@words"
+    },
+    {
+     "from": "@and#2",
+     "to": "@photos#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

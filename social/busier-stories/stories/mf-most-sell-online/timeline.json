@@ -1,0 +1,824 @@
+{
+ "duration": 55.116,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.78,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 1.02,
+   "end": 1.77,
+   "beat": 0
+  },
+  {
+   "w": "Most",
+   "start": 1.79,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "Canadian",
+   "start": 2.14,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "businesses",
+   "start": 2.7,
+   "end": 3.26,
+   "beat": 0
+  },
+  {
+   "w": "sell",
+   "start": 3.28,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "online.",
+   "start": 3.66,
+   "end": 4.65,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 4.67,
+   "end": 4.84,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 4.86,
+   "end": 5.0,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 5.02,
+   "end": 5.53,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 5.55,
+   "end": 6.69,
+   "beat": 1
+  },
+  {
+   "w": "Myth.",
+   "start": 6.71,
+   "end": 7.7,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 7.72,
+   "end": 7.995,
+   "beat": 3
+  },
+  {
+   "w": "2021,",
+   "start": 8.015,
+   "end": 9.06,
+   "beat": 3
+  },
+  {
+   "w": "Statistics",
+   "start": 9.08,
+   "end": 9.675,
+   "beat": 3
+  },
+  {
+   "w": "Canada",
+   "start": 9.695,
+   "end": 10.155,
+   "beat": 3
+  },
+  {
+   "w": "asked",
+   "start": 10.175,
+   "end": 10.555,
+   "beat": 3
+  },
+  {
+   "w": "businesses",
+   "start": 10.575,
+   "end": 11.035,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 11.055,
+   "end": 11.28,
+   "beat": 3
+  },
+  {
+   "w": "five",
+   "start": 11.3,
+   "end": 11.595,
+   "beat": 3
+  },
+  {
+   "w": "or",
+   "start": 11.615,
+   "end": 11.755,
+   "beat": 3
+  },
+  {
+   "w": "more",
+   "start": 11.775,
+   "end": 11.995,
+   "beat": 3
+  },
+  {
+   "w": "employees.",
+   "start": 12.015,
+   "end": 12.92,
+   "beat": 3
+  },
+  {
+   "w": "One",
+   "start": 12.94,
+   "end": 13.15,
+   "beat": 3
+  },
+  {
+   "w": "third,",
+   "start": 13.17,
+   "end": 13.49,
+   "beat": 3
+  },
+  {
+   "w": "33%,",
+   "start": 13.51,
+   "end": 14.71,
+   "beat": 3
+  },
+  {
+   "w": "had",
+   "start": 15.17,
+   "end": 15.43,
+   "beat": 3
+  },
+  {
+   "w": "sales",
+   "start": 15.45,
+   "end": 15.755,
+   "beat": 3
+  },
+  {
+   "w": "over",
+   "start": 15.775,
+   "end": 15.995,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 16.015,
+   "end": 16.155,
+   "beat": 3
+  },
+  {
+   "w": "internet.",
+   "start": 16.175,
+   "end": 17.14,
+   "beat": 3
+  },
+  {
+   "w": "Two",
+   "start": 17.16,
+   "end": 17.434,
+   "beat": 4
+  },
+  {
+   "w": "years",
+   "start": 17.454,
+   "end": 17.674,
+   "beat": 4
+  },
+  {
+   "w": "earlier,",
+   "start": 17.694,
+   "end": 18.234,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 18.254,
+   "end": 18.394,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 18.414,
+   "end": 18.714,
+   "beat": 4
+  },
+  {
+   "w": "25%.",
+   "start": 18.734,
+   "end": 19.89,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 19.91,
+   "end": 20.15,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 20.17,
+   "end": 20.29,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 20.254,
+   "end": 20.43,
+   "beat": 4
+  },
+  {
+   "w": "growing",
+   "start": 20.45,
+   "end": 20.874,
+   "beat": 4
+  },
+  {
+   "w": "fast.",
+   "start": 20.894,
+   "end": 21.73,
+   "beat": 4
+  },
+  {
+   "w": "And",
+   "start": 21.75,
+   "end": 21.95,
+   "beat": 5
+  },
+  {
+   "w": "small",
+   "start": 21.97,
+   "end": 22.314,
+   "beat": 5
+  },
+  {
+   "w": "businesses",
+   "start": 22.334,
+   "end": 22.8,
+   "beat": 5
+  },
+  {
+   "w": "were",
+   "start": 22.82,
+   "end": 23.08,
+   "beat": 5
+  },
+  {
+   "w": "close",
+   "start": 23.1,
+   "end": 23.354,
+   "beat": 5
+  },
+  {
+   "w": "behind",
+   "start": 23.374,
+   "end": 23.754,
+   "beat": 5
+  },
+  {
+   "w": "large",
+   "start": 23.774,
+   "end": 24.074,
+   "beat": 5
+  },
+  {
+   "w": "ones.",
+   "start": 24.094,
+   "end": 24.74,
+   "beat": 5
+  },
+  {
+   "w": "32%,",
+   "start": 24.76,
+   "end": 25.82,
+   "beat": 5
+  },
+  {
+   "w": "against",
+   "start": 25.84,
+   "end": 26.434,
+   "beat": 5
+  },
+  {
+   "w": "38%.",
+   "start": 26.454,
+   "end": 27.3,
+   "beat": 5
+  },
+  {
+   "w": "Still,",
+   "start": 27.32,
+   "end": 27.9,
+   "beat": 6
+  },
+  {
+   "w": "two",
+   "start": 27.92,
+   "end": 28.194,
+   "beat": 6
+  },
+  {
+   "w": "out",
+   "start": 28.214,
+   "end": 28.45,
+   "beat": 6
+  },
+  {
+   "w": "of",
+   "start": 28.47,
+   "end": 28.674,
+   "beat": 6
+  },
+  {
+   "w": "three",
+   "start": 28.694,
+   "end": 28.834,
+   "beat": 6
+  },
+  {
+   "w": "took",
+   "start": 28.854,
+   "end": 29.155,
+   "beat": 6
+  },
+  {
+   "w": "no",
+   "start": 29.175,
+   "end": 29.394,
+   "beat": 6
+  },
+  {
+   "w": "orders",
+   "start": 29.414,
+   "end": 29.874,
+   "beat": 6
+  },
+  {
+   "w": "online.",
+   "start": 29.894,
+   "end": 30.71,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 30.73,
+   "end": 30.85,
+   "beat": 6
+  },
+  {
+   "w": "door",
+   "start": 30.854,
+   "end": 31.235,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 31.255,
+   "end": 31.474,
+   "beat": 6
+  },
+  {
+   "w": "open.",
+   "start": 31.494,
+   "end": 32.35,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 32.37,
+   "end": 32.591,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 32.611,
+   "end": 33.16,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 33.18,
+   "end": 33.391,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 33.411,
+   "end": 33.631,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 33.651,
+   "end": 33.871,
+   "beat": 7
+  },
+  {
+   "w": "have",
+   "start": 33.891,
+   "end": 34.07,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 34.09,
+   "end": 34.21,
+   "beat": 7
+  },
+  {
+   "w": "be",
+   "start": 34.211,
+   "end": 34.431,
+   "beat": 7
+  },
+  {
+   "w": "first.",
+   "start": 34.451,
+   "end": 35.01,
+   "beat": 7
+  },
+  {
+   "w": "You",
+   "start": 35.03,
+   "end": 35.311,
+   "beat": 7
+  },
+  {
+   "w": "only",
+   "start": 35.331,
+   "end": 35.631,
+   "beat": 7
+  },
+  {
+   "w": "have",
+   "start": 35.651,
+   "end": 35.93,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 35.95,
+   "end": 36.24,
+   "beat": 7
+  },
+  {
+   "w": "start.",
+   "start": 36.26,
+   "end": 36.9,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 36.92,
+   "end": 37.09,
+   "beat": 8
+  },
+  {
+   "w": "could",
+   "start": 37.11,
+   "end": 37.311,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 37.331,
+   "end": 37.471,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 37.491,
+   "end": 37.96,
+   "beat": 8
+  },
+  {
+   "w": "book",
+   "start": 37.98,
+   "end": 38.271,
+   "beat": 8
+  },
+  {
+   "w": "or",
+   "start": 38.291,
+   "end": 38.431,
+   "beat": 8
+  },
+  {
+   "w": "order",
+   "start": 38.451,
+   "end": 38.831,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 38.851,
+   "end": 39.37,
+   "beat": 8
+  },
+  {
+   "w": "this",
+   "start": 39.39,
+   "end": 39.51,
+   "beat": 8
+  },
+  {
+   "w": "month?",
+   "start": 39.491,
+   "end": 40.25,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 40.27,
+   "end": 40.398,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.418,
+   "end": 40.538,
+   "beat": 8
+  },
+  {
+   "w": "local",
+   "start": 40.498,
+   "end": 40.798,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 40.818,
+   "end": 41.34,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 41.36,
+   "end": 41.998,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 42.018,
+   "end": 42.238,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 42.258,
+   "end": 42.478,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 42.498,
+   "end": 43.17,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 43.19,
+   "end": 43.678,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 43.698,
+   "end": 43.998,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 44.018,
+   "end": 44.158,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.178,
+   "end": 44.318,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 44.338,
+   "end": 44.638,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 44.658,
+   "end": 44.958,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 44.978,
+   "end": 45.59,
+   "beat": 8
+  },
+  {
+   "w": "or",
+   "start": 45.61,
+   "end": 45.758,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 45.778,
+   "end": 45.918,
+   "beat": 8
+  },
+  {
+   "w": "menu",
+   "start": 45.938,
+   "end": 46.318,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 46.338,
+   "end": 46.478,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.498,
+   "end": 46.638,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 46.658,
+   "end": 46.798,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 46.818,
+   "end": 47.358,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 47.378,
+   "end": 47.518,
+   "beat": 8
+  },
+  {
+   "w": "orders",
+   "start": 47.538,
+   "end": 47.838,
+   "beat": 8
+  },
+  {
+   "w": "ahead",
+   "start": 47.858,
+   "end": 48.12,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 48.14,
+   "end": 48.26,
+   "beat": 8
+  },
+  {
+   "w": "pickup,",
+   "start": 48.27,
+   "end": 48.93,
+   "beat": 8
+  },
+  {
+   "w": "each",
+   "start": 48.95,
+   "end": 49.27,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 49.29,
+   "end": 49.51,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 49.53,
+   "end": 49.75,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 49.77,
+   "end": 49.89,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 49.85,
+   "end": 49.99,
+   "beat": 8
+  },
+  {
+   "w": "phone.",
+   "start": 50.01,
+   "end": 50.66,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.68,
+   "end": 51.88,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 4.67
+  },
+  {
+   "i": 1,
+   "start": 4.67,
+   "word0": 8,
+   "v": {},
+   "end": 6.71
+  },
+  {
+   "i": 2,
+   "start": 6.71,
+   "word0": 12,
+   "v": {},
+   "end": 7.72
+  },
+  {
+   "i": 3,
+   "start": 7.72,
+   "word0": 13,
+   "v": {},
+   "end": 17.16
+  },
+  {
+   "i": 4,
+   "start": 17.16,
+   "word0": 32,
+   "v": {},
+   "end": 21.75
+  },
+  {
+   "i": 5,
+   "start": 21.75,
+   "word0": 43,
+   "v": {},
+   "end": 27.32
+  },
+  {
+   "i": 6,
+   "start": 27.32,
+   "word0": 54,
+   "v": {},
+   "end": 32.37
+  },
+  {
+   "i": 7,
+   "start": 32.37,
+   "word0": 67,
+   "v": {},
+   "end": 36.92
+  },
+  {
+   "i": 8,
+   "start": 36.92,
+   "word0": 81,
+   "v": {},
+   "end": 52.316
+  }
+ ],
+ "hook": "Most Canadian businesses sell online. Myth or fact?",
+ "series": "Myth or fact",
+ "title": "Most businesses sell online",
+ "end": {}
+}

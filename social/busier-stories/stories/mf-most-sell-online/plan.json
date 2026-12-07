@@ -1,0 +1,206 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "2022"
+ ],
+ "allowWhy": "the source (Statistics Canada, The Daily, 13 Sept 2022) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Most",
+    "@online"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Most",
+    "@b0:online"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@In",
+   "to": "@asked",
+   "key": [
+    "2021"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "at": "@businesses",
+   "chip": [
+    "@businesses",
+    "@employees"
+   ],
+   "source": "Source: Statistics Canada, 2022",
+   "phases": [
+    {
+     "at": "@33%",
+     "n": 33,
+     "num": "33%",
+     "from": "@had",
+     "to": "@internet",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@Two",
+   "to": "@25%",
+   "big": "@25%",
+   "size": 84,
+   "bigSize": 230,
+   "y": 560,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@So",
+   "to": "@fast",
+   "at": "@So",
+   "key": [
+    "growing"
+   ],
+   "size": 120,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@And",
+   "to": "@ones",
+   "key": [
+    "close"
+   ],
+   "size": 92,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "bars",
+   "beat": 5,
+   "at": "@32%",
+   "max": 50,
+   "items": [
+    {
+     "at": "@32%",
+     "value": 32,
+     "num": "32%",
+     "from": "@small",
+     "to": "@businesses"
+    },
+    {
+     "at": "@38%",
+     "value": 38,
+     "num": "38%",
+     "from": "@large",
+     "to": "@ones"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@Still",
+   "to": "@online",
+   "key": [
+    "two",
+    "three"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@The",
+   "to": "@open",
+   "at": "@The",
+   "key": [
+    "open"
+   ],
+   "size": 130,
+   "y": 620,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@you",
+   "to": "@start",
+   "key": [
+    "start"
+   ],
+   "size": 84,
+   "y": 780,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@month"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@online#2",
+     "to": "@times"
+    },
+    {
+     "from": "@or#2",
+     "to": "@pickup"
+    },
+    {
+     "from": "@each",
+     "to": "@phone"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

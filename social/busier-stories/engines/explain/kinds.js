@@ -129,6 +129,8 @@ export function ic(name, x, y, s, col, lw = 0.09) {
     case 'pencil': P([-34, 34, -28, 12, 12, -28, 28, -12, -12, 28], true); P([-28, 12, -12, 28]); P([2, -18, 18, -2]); break;
     case 'calc': c.beginPath(); rr(-28, -40, 56, 80, 9); c.stroke(); P([-14, -22, 14, -22]); for (let i = 0; i < 6; i++) { c.beginPath(); c.arc(-14 + (i % 3) * 14, 0 + Math.floor(i / 3) * 18, 3.5, 0, TAU); c.fill(); } break;
     case 'gear': c.beginPath(); c.arc(0, 0, 13, 0, TAU); c.stroke(); c.beginPath(); c.arc(0, 0, 27, 0, TAU); c.stroke(); for (let i = 0; i < 8; i++) { const a = i * TAU / 8; P([Math.cos(a) * 27, Math.sin(a) * 27, Math.cos(a) * 39, Math.sin(a) * 39]); } break;
+    case 'plank': P([-40, -14, 40, -14, 40, 14, -40, 14], true); P([-24, -4, 4, -4]); P([0, 5, 26, 5]); break;
+    case 'brush': P([-9, -42, 9, -42, 9, -10, -9, -10], true); P([-22, -10, 22, -10, 22, 8, -22, 8], true); P([-22, 8, -18, 38]); P([-8, 8, -8, 40]); P([8, 8, 8, 40]); P([22, 8, 18, 38]); break;
     default: throw new Error(`unknown icon "${name}"`);
   }
   c.restore();
@@ -532,6 +534,96 @@ K.lawns = (s, T0, t, th) => {
     const head = s.head != null && t > s.head - 0.15;
     c.save(); c.globalAlpha *= lerp(1, 0.55, hk); pillWords(words(s.whoWords), t, CX, 1138, th, spring(t - s.who + 0.15, 2.2, 0.6), 44); c.restore();
     if (head) pillWords(words(s.headWords), t, CX, 1240, th, spring(t - s.head + 0.15, 2.2, 0.6), 44);
+  }
+};
+// a planter box of wooden slats with green growing out of it; (x, y) is the middle of its base
+function planter(x, y, w, h, t, seed = 0) {
+  c.save(); c.translate(x, y);
+  for (let i = 0; i < 5; i++) { const px = -w / 2 + (i + 0.5) * w / 5, r = h * (0.3 + ((i + seed) % 3) * 0.07); circle(px, -h - r * 0.4 + Math.sin(t * 1.2 + i + seed) * 2, r, ['#7fae5c', '#6b9c4d', '#8fbf6a'][(i + seed) % 3]); }
+  fillRR(-w / 2, -h, w, h, 8, '#c89a6a');
+  const n = Math.max(2, Math.round(h / 34));
+  for (let i = 1; i < n; i++) { c.fillStyle = rgba('#5a3d22', 0.28); c.fillRect(-w / 2, -h + i * h / n - 2, w, 4); }
+  fillRR(-w / 2 - 6, -h - 6, w + 12, 16, 6, '#a97c50');
+  c.restore();
+}
+function priceTag(wBar, th) {
+  c.beginPath(); c.moveTo(-150, 0); c.lineTo(-100, -70); c.lineTo(150, -70); c.lineTo(150, 70); c.lineTo(-100, 70); c.closePath();
+  c.fillStyle = '#ffffff'; c.fill(); c.strokeStyle = rgba(th.ink, 0.25); c.lineWidth = 4; c.stroke();
+  circle(-104, 0, 12, rgba(th.ink, 0.25));
+  T('$', -70, 28, { size: 84, weight: 800, color: th.accent });
+  fillRR(-8, -22, wBar, 44, 12, rgba(th.ink, 0.8));
+}
+// b0 of "The price you make up": a workbench with three planter boxes, someone asks the price, and the price changes every time
+K.bench = (s, T0, t, th) => {
+  const ek = spring(T0, 1.7, 0.7);
+  fillRR(150, 520, 780, 12, 6, rgba(th.ink, 0.12));
+  [['wrench', 230], ['pencil', 340], ['plank', 470]].forEach(([n, x]) => ic(n, x, 462, 66, rgba(th.ink, 0.2), 0.08));
+  c.fillStyle = rgba(th.ink, 0.06); c.fillRect(0, 1364, 1080, 600);
+  c.save(); c.translate(0, (1 - ek) * 500);
+  fillRR(120, 1130, 840, 34, 10, '#8a623c'); fillRR(160, 1164, 30, 200, 6, '#6f4d2e'); fillRR(880, 1164, 30, 200, 6, '#6f4d2e'); fillRR(160, 1240, 750, 18, 6, rgba('#6f4d2e', 0.7));
+  [[250, 130, 96], [445, 180, 132], [690, 250, 176]].forEach(([x, w, h], i) => { const k = spring(T0 - 0.2 - i * 0.15, 2, 0.6); c.save(); c.translate(x, 1130); c.scale(k, k); planter(0, 0, w, h, t, i); c.restore(); });
+  c.restore();
+  if (s.ask != null && t > s.ask - 0.15) {
+    const k = spring(t - s.ask + 0.15, 2.2, 0.6);
+    const ws = words(s.askWords), lines = layout(ws, 54, 700, 'InterUI', 600, false, true), bw = lines[0].w + 76;
+    c.save(); c.translate(150, 700); c.scale(k, k); c.globalAlpha *= clamp((t - s.ask + 0.15) / 0.2);
+    poly([70, -8, 130, -8, 78, 58], '#ffffff');
+    card(0, -128, bw, 128, 40, '#ffffff', 0.14);
+    kinetic(ws, t, { lines, x: 38, y: -44, size: 54, weight: 700, fam: 'InterUI', color: th.ink, align: 'left', style: 'none' });
+    c.restore();
+  }
+  if (s.say != null && t > s.say - 0.15) {
+    const Tk = t - s.say + 0.15, k = spring(Tk, 2.2, 0.6), flip = Math.floor(Math.max(0, Tk) / 0.5);
+    c.save(); c.translate(668, 646); c.scale(k * 0.92, k * 0.92); c.rotate(0.06 + Math.sin(t * 2) * 0.02); c.globalAlpha *= clamp(Tk / 0.2);
+    priceTag(54 + (flip * 47) % 78, th);
+    c.restore();
+    pillWords(words(s.sayWords), t, 570, 772, th, spring(Tk - 0.2, 2.2, 0.6), 40);
+  }
+};
+function sparkle(x, y, r, col) { const q = r * 0.26; poly([x, y - r, x + q, y - q, x + r, y, x + q, y + q, x, y + r, x - q, y + q, x - r, y, x - q, y - q], col); }
+// b0 of "The awkward part": a car that shines, the job done, and the owner who has to ask to be paid
+K.shine = (s, T0, t, th) => {
+  const ek = spring(T0, 1.7, 0.7), dk = s.done != null ? E.out(clamp((t - s.done) / 0.6)) : 0;
+  fillRR(220, 470, 740, 330, 18, rgba(th.ink, 0.06)); for (let i = 1; i < 3; i++) fillRR(220, 470 + i * 108, 740, 6, 3, rgba(th.ink, 0.08));
+  for (let i = 0; i < 4; i++) fillRR(300 + i * 180, 506, 100, 50, 10, rgba('#ffffff', 0.55));
+  c.fillStyle = '#d3ccbe'; c.fillRect(0, 1060, 1080, 860); c.fillStyle = rgba('#000000', 0.06); c.fillRect(0, 1060, 1080, 8);
+  c.save(); c.translate(CX + 50 + (1 - ek) * 800, 1090);
+  c.fillStyle = rgba('#000000', 0.16); c.beginPath(); c.ellipse(0, 8, 340, 22, 0, 0, TAU); c.fill();
+  const body = mix('#5b7391', '#6f97c6', dk);
+  c.fillStyle = body; c.beginPath(); c.moveTo(-330, -40); c.lineTo(-324, -118); c.quadraticCurveTo(-300, -150, -232, -156); c.lineTo(-152, -250); c.quadraticCurveTo(-132, -268, -92, -270); c.lineTo(108, -270); c.quadraticCurveTo(150, -268, 180, -240); c.lineTo(250, -160); c.quadraticCurveTo(320, -150, 334, -110); c.lineTo(338, -40); c.closePath(); c.fill();
+  c.fillStyle = mix('#c9d6e0', '#e6f2fa', dk);
+  c.beginPath(); c.moveTo(-205, -160); c.lineTo(-140, -238); c.lineTo(-10, -240); c.lineTo(-10, -160); c.closePath(); c.fill();
+  c.beginPath(); c.moveTo(14, -160); c.lineTo(14, -240); c.lineTo(104, -240); c.quadraticCurveTo(134, -238, 156, -214); c.lineTo(204, -160); c.closePath(); c.fill();
+  fillRR(-336, -72, 676, 22, 8, shade(body, -0.25)); fillRR(-64, -132, 46, 10, 5, shade(body, -0.3));
+  fillRR(318, -122, 22, 26, 8, '#f6e7a8'); fillRR(-334, -124, 16, 30, 6, '#d9534a');
+  [-200, 200].forEach((wx) => { circle(wx, -30, 66, '#1d2126'); circle(wx, -30, 34, '#c9ced6'); circle(wx, -30, 10, '#1d2126'); });
+  if (dk < 1) {
+    // the cloth, still working, and the suds it leaves
+    const wx = Math.sin(t * 2.6) * 150 - 20, wy = -205 + Math.cos(t * 5.2) * 18;
+    for (let i = 0; i < 7; i++) circle(-230 + (i * 71) % 460, -110 - (i * 37) % 110 + Math.sin(t * 1.5 + i) * 4, 12 + (i % 3) * 6, rgba('#ffffff', 0.55 * (1 - dk)));
+    c.save(); c.globalAlpha *= 1 - dk; c.lineCap = 'round';
+    c.strokeStyle = rgba('#ffffff', 0.7); c.lineWidth = 6; [-1, 1].forEach((d) => { c.beginPath(); c.arc(wx + d * 70, wy, 22, d > 0 ? -0.7 : Math.PI - 0.7, d > 0 ? 0.7 : Math.PI + 0.7); c.stroke(); });
+    fillRR(wx - 48, wy - 32, 96, 64, 18, '#f2b01e'); fillRR(wx - 48, wy + 8, 96, 24, 12, '#d9960f'); c.restore();
+  } else {
+    [[-250, -190, 30], [-60, -292, 38], [150, -206, 26], [286, -128, 30], [-150, -96, 22]].forEach(([sx, sy, r], i) => { const a = 0.6 + 0.4 * Math.sin(t * 3 + i * 1.7); sparkle(sx, sy, r * a, rgba('#ffffff', 0.95)); });
+  }
+  c.restore();
+  // the car's owner comes out to look
+  if (s.owner != null && t > s.owner - 0.3) {
+    const wk = E.out(clamp((t - s.owner + 0.3) / 0.7)), nx = lerp(-140, 150, wk), bob = wk < 1 ? Math.abs(Math.sin(t * 9)) * 8 : 0;
+    c.save(); c.translate(nx, 1310 - bob);
+    c.fillStyle = rgba('#000000', 0.14); c.beginPath(); c.ellipse(0, bob + 2, 70, 12, 0, 0, TAU); c.fill();
+    fillRR(-40, -70, 32, 70, 12, '#3b3340'); fillRR(8, -70, 32, 70, 12, '#3b3340');
+    fillRR(-60, -250, 120, 196, 44, '#b86a4b');
+    circle(0, -292, 46, '#c9906e'); c.beginPath(); c.arc(0, -300, 47, Math.PI * 1.05, Math.PI * 1.95); c.lineTo(0, -318); c.closePath(); c.fillStyle = '#2a211c'; c.fill();
+    c.restore();
+  }
+  if (s.part != null && t > s.part - 0.15) pillWords(words(s.partWords), t, CX, 600, th, spring(t - s.part + 0.15, 2.2, 0.6), 46);
+  if (s.ask != null && t > s.ask - 0.15) {
+    const Tk = t - s.ask + 0.15, k = spring(Tk, 2.2, 0.6);
+    c.save(); c.translate(CX, 716); c.scale(k, k); c.globalAlpha *= clamp(Tk / 0.2);
+    kinetic(words(s.askWords), t, { x: 0, y: 0, size: 64, weight: 800, fam: th.display, color: th.accent, align: 'center', maxW: 680, cap: true, bare: true });
+    c.restore();
   }
 };
 function heart(x, y, s, col) {
@@ -1142,6 +1234,89 @@ function panel(name, T0, t, st, th, x, y, w, h) {
       c.restore();
     }
     if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 56, th, spring(t - st.pill + 0.1, 2.2, 0.55), 44);
+  } else if (name === 'menu') {
+    // a price list built in three steps (sizes, a price for each, what is included), then sent
+    const stg = st.stage, late = (key, own) => (stg > own ? 99 : stg === own ? at(key) + 0.1 : -1);
+    if (stg === 4) { const ok = E.out(clamp((T0 - 0.1) / 0.5)); c.save(); c.globalAlpha *= ok; fillRR(x - 6, y - 16, w + 12, 386, 26, rgba('#ffffff', 0.6)); c.strokeStyle = rgba(th.ink, 0.3); c.lineWidth = 4; rr(x - 6, y - 16, w + 12, 386, 26); c.stroke(); c.restore(); }
+    [[92, 62], [124, 86], [156, 110]].forEach(([bw, bh], j) => {
+      const cx = x + w / 6 + j * w / 3, Tk = late('s' + (j + 1), 1);
+      if (Tk <= 0) { c.setLineDash([10, 8]); c.strokeStyle = rgba(th.ink, 0.18); c.lineWidth = 3; rr(cx - bw / 2, y + 150 - bh, bw, bh, 8); c.stroke(); c.setLineDash([]); }
+      else {
+        const k = spring(Tk, 2.2, 0.6);
+        c.save(); c.translate(cx, y + 150); c.scale(k, k); planter(0, 0, bw, bh, t, j); c.restore();
+        kinetic(words(st['w' + (j + 1)]), t, { x: cx, y: y + 196, size: 36, weight: 700, fam: 'InterUI', color: th.ink, align: 'center', style: 'none', cap: true, bare: true });
+      }
+      const Pk = stg > 2 ? 99 : stg === 2 ? at('price') + 0.1 - j * 0.2 : -1;
+      if (Pk > 0) {
+        const k2 = spring(Pk, 2.3, 0.55);
+        c.save(); c.translate(cx, y + 246); c.scale(k2, k2); c.rotate(-0.04 + j * 0.03);
+        c.beginPath(); c.moveTo(-80, 0); c.lineTo(-54, -27); c.lineTo(80, -27); c.lineTo(80, 27); c.lineTo(-54, 27); c.closePath(); c.fillStyle = '#ffffff'; c.fill(); c.strokeStyle = rgba(th.ink, 0.25); c.lineWidth = 3; c.stroke();
+        circle(-56, 0, 6, rgba(th.ink, 0.3)); T('$', -36, 13, { size: 36, weight: 800, color: th.accent }); fillRR(-10, -9, 44 + j * 14, 18, 9, rgba(th.ink, 0.8));
+        c.restore();
+      }
+      const Ak = late('a' + (j + 1), 3);
+      if (Ak > 0) {
+        const k3 = spring(Ak, 2.2, 0.6);
+        c.save(); c.translate(cx, y + 322); c.scale(k3, k3);
+        fillRR(-100, -32, 200, 64, 32, j === 2 ? th.accent : '#ffffff'); ic(st.icons[j], -68, 0, 32, j === 2 ? '#ffffff' : th.accent, 0.11);
+        kinetic(words(st['a' + (j + 1) + 'w']), t, { x: -40, y: 10, size: 28, weight: 700, fam: 'InterUI', color: j === 2 ? '#ffffff' : th.ink, align: 'left', style: 'none', cap: true, bare: true });
+        c.restore();
+      }
+    });
+    if (stg === 4 && at('send') > -0.1) { const k = spring(at('send') + 0.1, 2.4, 0.5); c.save(); c.translate(x + w - 16, y - 6); c.scale(k, k); circle(0, 0, 34, th.ok); ic('check', 0, 0, 34, '#ffffff', 0.15); c.restore(); }
+    if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 48, th, spring(t - st.pill + 0.1, 2.2, 0.55), 42);
+  } else if (name === 'bill') {
+    // one job on paper, in four steps: the price agreed in writing, the invoice sent the same day, how and when to pay, paid
+    const stg = st.stage, k = stg === 1 ? spring(T0 - 0.1, 2, 0.6) : 1, cx = x + 160, cy = y + 196;
+    c.save(); c.translate(cx, cy); c.scale(k, k); c.rotate(-0.03);
+    card(-150, -180, 300, 360, 12, '#ffffff', 0.16);
+    fillRR(-126, -156, 120, 22, 8, rgba(th.ink, 0.8)); circle(108, -145, 16, rgba(th.accent, 0.85));
+    for (let i = 0; i < 3; i++) { fillRR(-126, -112 + i * 28, [150, 120, 170][i], 12, 6, rgba(th.ink, 0.3)); fillRR(80, -112 + i * 28, 46, 12, 6, rgba(th.ink, 0.3)); }
+    line(-126, -30, 126, -30, rgba(th.ink, 0.2), 3);
+    const pk = stg > 1 ? 1 : E.out(clamp((at('price') + 0.1) / 0.35));
+    if (pk > 0) { fillRR(-126, -18, 252, 50, 12, rgba(th.accent, 0.14 * pk)); T('$', -110, 20, { size: 36, weight: 800, color: th.accent, alpha: pk }); fillRR(-76, -2, 96 * pk, 20, 10, th.accent); }
+    const sk = stg > 1 ? 1 : E.inOut(clamp((at('writing') + 0.1) / 0.6));
+    if (sk > 0) { c.strokeStyle = rgba(th.ink, 0.75); c.lineWidth = 5; c.lineCap = 'round'; c.beginPath(); for (let i = 0; i <= Math.floor(30 * sk); i++) { const px = -120 + i * 5, py = 132 + Math.sin(i * 0.9) * 12 * (1 - i / 40); if (i) c.lineTo(px, py); else c.moveTo(px, py); } c.stroke(); line(-126, 152, 40, 152, rgba(th.ink, 0.2), 2); }
+    if (stg >= 3) {
+      [['how', 'card'], ['when', 'calendar']].forEach(([key, icn], i) => { const a = stg > 3 ? 1 : E.out(clamp((at(key) + 0.1) / 0.3)); if (a <= 0) return; c.save(); c.globalAlpha *= a; ic(icn, -106, 60 + i * 32 - 2, 22, th.accent, 0.13); fillRR(-84, 52 + i * 32, [150, 110][i], 12, 6, rgba(th.ink, 0.55)); c.restore(); });
+    }
+    if (stg === 4 && at('paid') > -0.1) {
+      const Tk = at('paid') + 0.1, zk = spring(Tk, 2.4, 0.45);
+      c.save(); c.translate(44, -78); c.rotate(-0.2); c.scale(lerp(1.7, 1, zk), lerp(1.7, 1, zk)); c.globalAlpha *= clamp(Tk / 0.12);
+      c.strokeStyle = th.ok; c.lineWidth = 7; rr(-92, -44, 184, 88, 14); c.stroke();
+      T('Paid', 0, 22, { size: 62, weight: 800, fam: th.display, color: th.ok, align: 'center' });
+      c.restore();
+    }
+    c.restore();
+    const rx = x + 490;
+    if (stg === 1) {
+      // the two of you, agreeing before the work starts
+      [0, 1].forEach((i) => { const kk = spring(T0 - 0.3 - i * 0.2, 2.2, 0.55); c.save(); c.translate(rx - 70 + i * 140, y + 150); c.scale(kk, kk); circle(0, 0, 62, i ? rgba(th.accent, 0.16) : rgba(th.ink, 0.08)); ic('person', 0, 6, 68, i ? th.accent : th.ink, 0.08); c.restore(); });
+      if (at('price') > -0.1) { const kk = spring(at('price') + 0.1, 2.4, 0.5); c.save(); c.translate(rx, y + 150); c.scale(kk, kk); circle(0, 0, 26, th.ok); ic('check', 0, 0, 26, '#ffffff', 0.16); c.restore(); }
+    } else if (stg === 2) {
+      // sent while the car still shines
+      const Tk = at('send') + 0.1, ak = E.out(clamp(Tk / 0.4));
+      if (Tk > 0) { line(x + 344, cy, x + 344 + 60 * ak, cy, th.accent, 9); if (ak > 0.6) poly([x + 400, cy - 22, x + 430, cy, x + 400, cy + 22], th.accent); }
+      const hk = spring(Tk - 0.15, 2.2, 0.55);
+      if (hk > 0) { c.save(); c.translate(rx + 30, cy); c.scale(hk, hk); circle(0, 0, 76, rgba(th.ink, 0.08)); ic('person', 0, 8, 84, th.ink, 0.08); c.restore(); }
+      const ck = spring(T0 - 0.2, 2.2, 0.55);
+      c.save(); c.translate(rx + 30, y + 40); c.scale(ck, ck); ic('car', 0, 0, 86, th.ink, 0.08); [[-52, -30, 16], [48, -34, 20], [8, -52, 12]].forEach(([sx, sy, r], i) => sparkle(sx, sy, r * (0.7 + 0.3 * Math.sin(t * 3 + i * 2)), th.accent)); c.restore();
+    } else if (stg === 3) {
+      [['how', 'card', 'w1'], ['when', 'calendar', 'w2']].forEach(([key, icn, wk], i) => {
+        const Tk = at(key) + 0.1; if (Tk <= 0) { c.setLineDash([12, 10]); c.strokeStyle = rgba(th.ink, 0.18); c.lineWidth = 3; rr(x + 336, y + 60 + i * 140, w - 340, 112, 28); c.stroke(); c.setLineDash([]); return; }
+        const kk = spring(Tk, 2.2, 0.6);
+        c.save(); c.translate((1 - kk) * 90, 0); c.globalAlpha *= clamp(Tk / 0.2);
+        card(x + 336, y + 60 + i * 140, w - 340, 112, 28, i ? th.accent : '#ffffff', 0.12);
+        ic(icn, x + 380, y + 116 + i * 140, 40, i ? '#ffffff' : th.accent, 0.1);
+        kinetic(words(st[wk]), t, { x: x + 420, y: y + 128 + i * 140, size: 33, weight: 700, fam: 'InterUI', color: i ? '#ffffff' : th.ink, align: 'left', style: 'none', cap: true, bare: true });
+        c.restore();
+      });
+    } else if (stg === 4) {
+      const hk = spring(T0 - 0.2, 2.2, 0.55);
+      c.save(); c.translate(rx + 30, cy - 20); c.scale(hk, hk); circle(0, 0, 76, rgba(th.ok, 0.16)); ic('person', 0, 8, 84, th.ok, 0.08); c.restore();
+      if (at('paid') > 0.3) { const kk = spring(at('paid') - 0.3, 2.4, 0.5); c.save(); c.translate(rx + 84, cy - 78); c.scale(kk, kk); circle(0, 0, 28, th.ok); ic('check', 0, 0, 28, '#ffffff', 0.16); c.restore(); }
+    }
+    if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 48, th, spring(t - st.pill + 0.1, 2.2, 0.55), 42);
   } else if (name === 'verify') {
     const mx = x + w / 2, my = y + 180;
     const k = E.inOut(clamp((at('verify') > 0 ? at('verify') : T0 - 0.5) / 0.8));
@@ -1666,7 +1841,114 @@ function siteGroomer(st, t, th) {
     if (k1 > 0) { c.save(); c.globalAlpha *= k1; [st.menuT, st.aboutT, st.contactT].forEach((T1, i) => circle(W / 2 - 36 + i * 36, 606, 12, T1 > 0 ? th.accent : '#d5dade')); c.restore(); }
   }
 }
+function note(x, y, s, col) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = col; c.beginPath(); c.ellipse(-6, 14, 11, 8, -0.4, 0, TAU); c.fill(); c.fillRect(3, -26, 4, 40); c.beginPath(); c.moveTo(7, -26); c.quadraticCurveTo(26, -20, 22, -2); c.quadraticCurveTo(20, -12, 7, -14); c.closePath(); c.fill(); c.restore(); }
+function siteDance(st, t, th) {
+  const W = SITE.w, plum = '#7b3f8f', ink = '#2a2233', green = '#2f8f4e', rose = '#f3d3e2';
+  c.fillStyle = '#fffafc'; c.fillRect(0, 0, W, 2400);
+  circle(36, 43, 18, plum); navBars(W, '#c3b9c9');
+  const g = c.createLinearGradient(0, 86, 0, 360); g.addColorStop(0, '#f6dbe8'); g.addColorStop(1, '#e9c3d8'); c.fillStyle = g; c.fillRect(0, 86, W, 274);
+  // three small dancers: a head, a skirt, an arm up
+  for (let i = 0; i < 3; i++) { const dx = 110 + i * 105, dy = 250 + (i === 1 ? -14 : 0) + Math.sin(t * 2 + i) * 4; circle(dx, dy - 62, 17, ['#d9a184', '#b97a56', '#e7b99c'][i]); poly([dx - 34, dy + 22, dx, dy - 44, dx + 34, dy + 22], ['#c75b8e', plum, '#e08ab2'][i]); line(dx + 8, dy - 34, dx + 34, dy - 74 + Math.sin(t * 2 + i) * 6, ['#d9a184', '#b97a56', '#e7b99c'][i], 7); fillRR(dx - 12, dy + 22, 8, 34, 4, ink); fillRR(dx + 4, dy + 22, 8, 34, 4, ink); }
+  T('Classes', 30, 390, { size: 30, weight: 800, color: ink });
+  both(fixK(st, 'age'), () => {
+    [['Bronze', '#b9783f'], ['Silver', '#9aa3ad'], ['Gold', '#d4a72c']].forEach(([lab, col], i) => {
+      const y = 430 + i * 70; fillRR(30, y, W - 60, 60, 14, '#ffffff'); circle(62, y + 30, 18, col); ic('star', 62, y + 30, 16, '#ffffff', 0.1);
+      T(lab, 92, y + 40, { size: 28, weight: 700, color: ink }); fillRR(206, y + 23, [84, 62, 74][i], 14, 7, '#dcd3de');
+      if (st.qT != null) { const k = spring(st.qT - i * 0.12, 2.4, 0.5); if (k > 0) { c.save(); c.translate(W - 106, y + 30); c.scale(k, k); circle(0, 0, 19, th.accent); T('?', 0, 11, { size: 30, weight: 800, color: '#ffffff', align: 'center' }); c.restore(); } }
+    });
+  }, (k) => {
+    [['Age', 44], ['Day', 164], ['Time', 290]].forEach(([lab, lx]) => T(lab, lx, 438, { size: 25, weight: 800, color: '#5d5068' }));
+    for (let i = 0; i < 3; i++) {
+      const y = 462 + i * 62, a = clamp(k * 3 - i * 0.6); c.save(); c.globalAlpha *= a;
+      fillRR(30, y, W - 60, 54, 14, '#ffffff'); fillRR(42, y + 11, 96, 32, 16, rose); fillRR(58, y + 21, [50, 62, 44][i], 12, 6, plum);
+      fillRR(164, y + 20, [84, 96, 70][i], 14, 7, rgba(ink, 0.6)); ic('clock', 298, y + 27, 22, plum, 0.13); fillRR(318, y + 20, 60, 14, 7, rgba(ink, 0.6));
+      c.restore();
+    }
+  });
+  // signing up: a form to print, or a form on the page
+  fillRR(30, 676, 150, 18, 8, rgba(ink, 0.75));
+  both(fixK(st, 'signup'), () => {
+    fillRR(30, 712, W - 60, 170, 18, '#f3eef5');
+    fillRR(60, 736, 92, 120, 8, '#ffffff'); for (let i = 0; i < 5; i++) fillRR(72, 752 + i * 19, [68, 52, 68, 44, 60][i], 8, 4, '#cfc6d6');
+    fillRR(184, 742, 46, 30, 6, rgba(ink, 0.7)); fillRR(176, 766, 62, 34, 8, rgba(ink, 0.85)); fillRR(190, 790, 34, 22, 3, '#ffffff');
+    // the words wait for the voice: until then the caption would sit over them
+    if (st.printed || (st.printT != null && st.printT > 0)) T('Print a form', 184, 846, { size: 27, weight: 800, color: ink }); else fillRR(184, 828, 150, 16, 8, rgba(ink, 0.3));
+  }, (k) => {
+    fillRR(30, 712, W - 60, 48, 12, '#f1edf4'); fillRR(46, 730, 120, 12, 6, '#bdb2c6');
+    fillRR(30, 770, W - 60, 48, 12, '#f1edf4'); fillRR(46, 788, 90, 12, 6, '#bdb2c6');
+    fillRR(30, 830, W - 60, 56, 28, green); T('Sign up', W / 2, 868, { size: 28, weight: 800, color: '#ffffff', align: 'center' });
+  });
+  c.fillStyle = ink; c.fillRect(0, 940, W, 1500); circle(48, 994, 18, plum); for (let i = 0; i < 3; i++) fillRR(30, 1040 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
+  // the page that stands in front of the site, and its music
+  const fk = fixK(st, 'enter');
+  if (fk < 1) {
+    c.save(); c.globalAlpha *= 1 - fk;
+    const g2 = c.createLinearGradient(0, 0, 0, SITE.h); g2.addColorStop(0, '#3a1d47'); g2.addColorStop(1, '#1f1028'); c.fillStyle = g2; c.fillRect(0, 0, W, 2400);
+    circle(W / 2, 250, 78, rgba('#ffffff', 0.08)); ic('star', W / 2, 250, 84, '#f3c9dd', 0.07);
+    fillRR(W / 2 - 124, 400, 248, 62, 31, '#f3c9dd'); T('Click to enter', W / 2, 441, { size: 28, weight: 800, color: '#3a1d47', align: 'center' });
+    if (st.musicT != null && st.musicT > 0) {
+      for (let i = 0; i < 7; i++) { const a = ((st.musicT * 0.42 + i / 7) % 1), nx = (i % 2 ? 26 + (i * 17) % 40 : 356 + (i * 23) % 40) + Math.sin(st.musicT * 2 + i) * 8; c.save(); c.globalAlpha *= Math.min(1, st.musicT / 0.3) * (1 - a) * 0.95; note(nx, 560 - a * 420, 1.2 + (i % 3) * 0.35, '#ffd9ea'); c.restore(); }
+      const pk = 1 + 0.12 * Math.sin(st.musicT * 9);
+      c.save(); c.translate(W - 52, 60); c.scale(pk, pk); circle(0, 0, 24, rgba('#ffffff', 0.16)); note(2, -2, 0.8, '#ffffff'); c.restore();
+    }
+    c.restore();
+  }
+}
+function siteRoofer(st, t, th) {
+  const W = SITE.w, brick = '#b5523a', ink = '#1c2530', green = '#2f8f4e';
+  c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, 2400);
+  circle(36, 43, 18, brick); navBars(W, '#b3b8c2');
+  const g = c.createLinearGradient(0, 86, 0, 360); g.addColorStop(0, '#cfe3f2'); g.addColorStop(1, '#e9f1f6'); c.fillStyle = g; c.fillRect(0, 86, W, 274);
+  fillRR(120, 250, 200, 110, 4, '#f2e9dc'); fillRR(268, 150, 30, 70, 3, '#8f4636'); poly([90, 256, 220, 150, 350, 256], '#3d4651');
+  for (let i = 1; i < 4; i++) line(220 - i * 30, 150 + i * 25, 220 + i * 30, 150 + i * 25, rgba('#ffffff', 0.18), 3);
+  fillRR(200, 290, 42, 70, 4, shade('#f2e9dc', -0.3)); fillRR(140, 282, 40, 36, 4, '#bcd7ea'); fillRR(262, 282, 40, 36, 4, '#bcd7ea');
+  // the pages: half of them unfinished, or three that are done
+  both(fixK(st, 'finish'), () => {
+    for (let i = 0; i < 6; i++) {
+      const x = 30 + (i % 2) * 190, y = 396 + Math.floor(i / 2) * 132, soon = [1, 2, 5].includes(i);
+      if (soon) {
+        fillRR(x, y, 180, 120, 14, '#f3f4f6'); c.setLineDash([9, 8]); c.strokeStyle = '#b3b8c2'; c.lineWidth = 3; rr(x, y, 180, 120, 14); c.stroke(); c.setLineDash([]);
+        const k = st.soonT != null ? spring(st.soonT - [0, 0.15, 0, 0, 0, 0.3][i], 2.3, 0.55) : 1;
+        if (k > 0) { c.save(); c.translate(x + 90, y + 60); c.scale(k, k); T('Coming', 0, -2, { size: 28, weight: 800, color: '#6d7480', align: 'center' }); T('soon', 0, 30, { size: 28, weight: 800, color: '#6d7480', align: 'center' }); c.restore(); }
+      } else { fillRR(x, y, 180, 120, 14, '#eef1f4'); fillRR(x + 12, y + 12, 156, 58, 8, ['#cfe3f2', '#e9d9c9', '#d5e4d2'][i % 3]); ic('house', x + 90, y + 44, 30, rgba(ink, 0.5), 0.1); fillRR(x + 12, y + 82, 110, 12, 6, rgba(ink, 0.6)); fillRR(x + 12, y + 100, 70, 9, 4, rgba(ink, 0.25)); }
+    }
+  }, (k) => {
+    for (let i = 0; i < 3; i++) {
+      const y = 396 + i * 124, a = clamp(k * 3 - i * 0.6); c.save(); c.globalAlpha *= a;
+      fillRR(30, y, W - 60, 110, 14, '#eef1f4'); fillRR(42, y + 12, 130, 86, 8, ['#cfe3f2', '#e9d9c9', '#d5e4d2'][i]); ic('house', 107, y + 56, 40, rgba(ink, 0.5), 0.1);
+      fillRR(190, y + 26, [120, 100, 130][i], 16, 8, rgba(ink, 0.7)); fillRR(190, y + 54, 110, 11, 5, rgba(ink, 0.3)); fillRR(190, y + 74, 80, 11, 5, rgba(ink, 0.3));
+      circle(W - 88, y + 55, 16, green); ic('check', W - 88, y + 55, 17, '#ffffff', 0.16);
+      c.restore();
+    }
+  });
+  // the words: pale grey on white, or dark
+  const dk = fixK(st, 'dark'), tcol = (a) => mix(mix('#e6e8eb', '#ffffff', 1 - a), ink, dk * (0.35 + a * 0.6));
+  fillRR(30, 826, 240, 24, 10, tcol(1));
+  for (let i = 0; i < 6; i++) fillRR(30, 872 + i * 28, [370, 340, 360, 300, 350, 220][i], 13, 6, tcol(0.75));
+  if (st.sunT != null && st.sunT > 0 && dk < 1) {
+    const a = E.out(clamp(st.sunT / 0.8)) * (1 - dk);
+    const sg = c.createRadialGradient(W - 40, 800, 10, W - 40, 800, 420); sg.addColorStop(0, rgba('#fff7d6', 0.95 * a)); sg.addColorStop(1, rgba('#fff7d6', 0)); c.fillStyle = sg; c.fillRect(0, 780, W, 290);
+    c.save(); c.translate(W - 54, 796); c.rotate(st.sunT * 0.3); ic('sun', 0, 0, 62, rgba('#e0a020', a), 0.1); c.restore();
+  }
+  // asking for a quote: an account first, or just ask
+  c.fillStyle = '#f4f6f8'; c.fillRect(0, 1064, W, 330);
+  T('Ask for a quote', 30, 1112, { size: 30, weight: 800, color: ink });
+  both(fixK(st, 'ask'), () => {
+    fillRR(30, 1134, W - 60, 220, 16, '#ffffff');
+    c.strokeStyle = ink; c.lineWidth = 5; c.beginPath(); c.arc(64, 1168, 10, Math.PI, 0); c.stroke(); fillRR(48, 1168, 32, 26, 6, ink);
+    T('Create an account', 92, 1190, { size: 25, weight: 800, color: ink });
+    fillRR(48, 1214, W - 96, 40, 10, '#eef1f4'); fillRR(62, 1228, 130, 11, 5, '#b3b8c2');
+    fillRR(48, 1264, W - 96, 40, 10, '#eef1f4'); for (let i = 0; i < 8; i++) circle(68 + i * 18, 1284, 5, '#8b939b');
+    fillRR(48, 1314, 150, 14, 7, '#c9ced6');
+  }, (k) => {
+    fillRR(30, 1134, W - 60, 130, 14, '#ffffff'); for (let i = 0; i < 3; i++) fillRR(48, 1156 + i * 28, [250, 300, 180][i] * clamp(k * 2 - i * 0.3), 12, 6, '#c2c8d1');
+    fillRR(30, 1280, W - 60, 60, 30, green); T('Ask', W / 2, 1320, { size: 30, weight: 800, color: '#ffffff', align: 'center' });
+  });
+  c.fillStyle = ink; c.fillRect(0, 1394, W, 1200); circle(48, 1448, 18, brick); for (let i = 0; i < 3; i++) fillRR(30, 1494 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
+}
 function site(st, t, th) {
+  if (st.trade === 'dance') return siteDance(st, t, th);
+  if (st.trade === 'roofer') return siteRoofer(st, t, th);
   if (st.trade === 'garage') return siteGarage(st, t, th);
   if (st.trade === 'groomer') return siteGroomer(st, t, th);
   if (st.trade === 'electrician') return siteElectric(st, t, th);
@@ -1979,7 +2261,7 @@ K.doc = (s, T0, t, th) => {
   c.save(); c.translate(0, (1 - k) * 700); c.rotate((1 - k) * 0.08);
   card(x, y, w, h, 20, '#f5f3ec', 0.4);
   fillRR(x, y, w, 16, 8, th.accent);
-  kinetic(words(s.head), t, { x: x + 50, y: y + 110, size: s.headSize || 58, weight: 700, fam: 'InterUI', color: '#121418', align: 'left', style: 'none', maxW: 420, lh: 64 });
+  kinetic(words(s.head), t, { x: x + 50, y: y + 110, size: s.headSize || 58, weight: 700, fam: 'InterUI', color: '#121418', align: 'left', style: 'none', maxW: 420, lh: 64, bare: true });
   if (s.year) {
     const yk = spring(t - s.year[0] + 0.1, 2.4, 0.5);
     c.save(); c.translate(x + w - 140, y + 100); c.rotate(0.08); c.scale(yk, yk);
@@ -2004,7 +2286,7 @@ K.bars = (s, T0, t, th) => {
     fnt(230, 400, 'Bebas'); c.textAlign = 'left'; c.fillStyle = i ? th.accent : th.fg; c.globalAlpha = clamp(Tk / 0.2); c.fillText(shown, X0, y + 170); c.globalAlpha = 1;
     const lw = words([it.from, it.to]);
     if (s.wide) kinetic(lw, t, { x: X0, y: y + 320, size: 40, weight: 600, fam: 'InterUI', color: th.fg, align: 'left', maxW: 710, lh: 48, bare: true });
-    else kinetic(lw, t, { x: X0 + 340, y: y + 80, size: 42, weight: 600, fam: 'InterUI', color: th.fg, align: 'left', maxW: 370, lh: 50 });
+    else kinetic(lw, t, { x: X0 + 340, y: y + 80, size: 42, weight: 600, fam: 'InterUI', color: th.fg, align: 'left', maxW: 370, lh: 50, bare: true });
     fillRR(X0, y + 210, 710, 44, 22, rgba('#ffffff', 0.08));
     fillRR(X0, y + 210, 710 * v * fk, 44, 22, i ? th.accent : '#f3f3ee');
     if (it.sub) kinetic(words(it.sub), t, { x: X0, y: y - 20, size: 34, weight: 500, fam: 'Mono', color: th.sub, align: 'left', style: 'none' });
@@ -2032,6 +2314,8 @@ K.sites = (s, T0, t, th) => {
   }
 };
 K.trio = (s, T0, t, th) => {
+  // one size for the three lines: 70 px if every line fits the card, else 58 px (on two lines where needed)
+  const big = (s.items || []).every((it) => layout(words([it.at, it.to]), 70, 400, 'Bebas', 425).length === 1);
   (s.items || []).forEach((it, i) => {
     const Tk = t - it.at + 0.15;
     const y = 480 + i * 270;
@@ -2041,7 +2325,11 @@ K.trio = (s, T0, t, th) => {
     fillRR(X0, y, 710, 220, 30, rgba('#ffffff', i === 2 ? 0.12 : 0.06));
     circle(X0 + 120, y + 110, 76, i === 2 ? th.accent : rgba('#ffffff', 0.1));
     ic(it.icon, X0 + 120, y + 110, 90, i === 2 ? '#121418' : th.fg, 0.08);
-    kinetic(words([it.at, it.to]), t, { x: X0 + 240, y: y + 135, size: 70, weight: 400, fam: 'Bebas', color: i === 2 ? th.accent : th.fg, align: 'left', ls: 2, style: 'none', bare: true });
+    // a line too long for the card at 70 px is set smaller, on two lines if it needs them
+    const tw = words([it.at, it.to]), col = i === 2 ? th.accent : th.fg;
+    const full = tw;
+    if (big) kinetic(tw, t, { x: X0 + 240, y: y + 135, size: 70, weight: 400, fam: 'Bebas', color: col, align: 'left', ls: 2, style: 'none', bare: true });
+    else { const two = layout(full, 58, 400, 'Bebas', 420).length > 1; kinetic(tw, t, { x: X0 + 240, y: y + (two ? 104 : 130), size: 58, weight: 400, fam: 'Bebas', color: col, align: 'left', ls: 2, style: 'none', bare: true, maxW: 420, lh: 62 }); }
     c.restore();
   });
 };
@@ -2160,6 +2448,37 @@ K.reach = (s, T0, t, th) => {
 // ------------------------------------------------------------------ Owner asks
 // one message thread; bubbles arrive on their words, replies after a typing indicator; the thread scrolls up
 // a ranking: rows of bars in true proportion, each on its word; the row marked hi is the one the claim was about
+// people in rows, and one business among them (one for about every thirty adults)
+K.crowd = (s, T0, t, th) => {
+  if (s.head) kinetic(words(s.head), t, { x: CX, y: 500, size: 60, weight: 700, fam: 'InterUI', color: th.fg, align: 'center', maxW: 700, lh: 68, bare: true, cap: true });
+  const cols = 6, n = s.n || 30, gx = X0 + 60, gy = 700, cw = 118, rh = 110;
+  for (let i = 0; i < n; i++) {
+    const x = gx + (i % cols) * cw, y = gy + Math.floor(i / cols) * rh, k = spring(T0 - 0.1 - i * 0.03, 2.2, 0.6); if (k <= 0) continue;
+    const ok = i === s.one && s.shop != null ? spring(t - s.shop + 0.1, 2.3, 0.5) : 0;
+    c.save(); c.translate(x, y); c.scale(k, k);
+    if (ok > 0) { c.scale(lerp(0.7, 1.12, ok), lerp(0.7, 1.12, ok)); circle(0, 0, 48, th.ok); ic('store', 0, 0, 50, '#13201f', 0.1); }
+    else { circle(0, 0, 42, rgba('#ffffff', 0.1)); ic('person', 0, 4, 44, th.fg, 0.09); }
+    c.restore();
+  }
+  if (s.foot) kinetic(words(s.foot), t, { x: CX, y: 1284, size: 84, weight: 400, fam: 'Bebas', color: th.ok, align: 'center', maxW: 700, bare: true });
+};
+// one fresh review against twenty old ones
+K.weigh = (s, T0, t, th) => {
+  const k1 = spring(t - s.one + 0.15, 2.2, 0.55);
+  if (k1 > 0) {
+    c.save(); c.translate(CX, 610); c.scale(k1, k1);
+    fillRR(-355, -150, 710, 300, 30, rgba('#ffffff', 0.08));
+    circle(-215, 0, 96, th.accent); ic('star', -215, 0, 110, '#121418', 0.08);
+    c.restore();
+    kinetic(words(s.oneWords), t, { x: CX - 90, y: 562, size: 58, weight: 700, fam: 'InterUI', color: th.fg, align: 'left', maxW: 420, lh: 68, bare: true, cap: true });
+    if (s.more != null) { const pm = t - s.more; if (pm > 0 && pm < 0.9) { c.strokeStyle = rgba(th.accent, 1 - pm / 0.9); c.lineWidth = 8; c.beginPath(); c.arc(CX - 215, 610, 100 + pm * 80, 0, TAU); c.stroke(); } }
+  } else fillRR(X0, 460, 710, 300, 30, rgba('#ffffff', 0.03));
+  if (s.many != null && t > s.many - 0.15) {
+    c.save(); c.globalAlpha *= clamp((t - s.many + 0.15) / 0.2); fillRR(X0, 820, 710, 400, 30, rgba('#ffffff', 0.04)); c.restore();
+    for (let i = 0; i < 20; i++) { const kk = spring(t - s.many + 0.1 - i * 0.04, 2.3, 0.55); if (kk <= 0) continue; c.save(); c.translate(X0 + 82 + (i % 10) * 60.6, 900 + Math.floor(i / 10) * 72); c.scale(kk, kk); ic('star', 0, 0, 48, rgba('#ffffff', 0.26), 0.08); c.restore(); }
+    kinetic(words(s.manyWords), t, { x: X0 + 56, y: 1120, size: 58, weight: 700, fam: 'InterUI', color: th.sub, align: 'left', maxW: 600, bare: true, cap: true });
+  } else fillRR(X0, 820, 710, 400, 30, rgba('#ffffff', 0.03));
+};
 K.rank = (s, T0, t, th) => {
   const max = Math.max(...s.items.map((it) => it.v));
   s.items.forEach((it, i) => {

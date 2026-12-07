@@ -1,0 +1,140 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a flower shop. Customers write to me on five different apps."
+    },
+    {
+     "at": "@b0:How",
+     "side": "in",
+     "text": "How do I keep up?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: answer everywhere.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Friendly",
+        "at": "@b2:Friendly"
+       }
+      ],
+      "cons": [
+       {
+        "text": "one message always slips through",
+        "at": "@b2:But"
+       },
+       {
+        "text": "usually the wedding",
+        "at": "@b2:Usually"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: pick one app, and ignore the rest.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Tidy",
+        "at": "@b3:Tidy"
+       }
+      ],
+      "cons": [
+       {
+        "text": "customers do not read your rules",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: one front desk.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Every profile points to the same place",
+        "at": "@b4:Every"
+       },
+       {
+        "text": "every request lands in one list",
+        "at": "@b4:and"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then nothing depends on which app you opened last."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@many",
+   "to": "@desk",
+   "key": [
+    "one"
+   ],
+   "size": 88,
+   "y": 800
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@website"
+    },
+    {
+     "from": "@where",
+     "to": "@you"
+    },
+    {
+     "from": "@and#2",
+     "to": "@information"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

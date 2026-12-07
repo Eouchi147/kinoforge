@@ -1,0 +1,182 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "BrightLocal"
+ ],
+ "allowWhy": "the source (BrightLocal, Local Consumer Review Survey 2025) is named on screen so viewers can check it; the voice says \"a 2025 survey of American consumers\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@42%",
+   "big": "@42%",
+   "size": 72,
+   "bigSize": 300,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@survey",
+    "@consumers"
+   ],
+   "headSize": 40,
+   "year": [
+    "@2025",
+    "@2025"
+   ],
+   "sub": [
+    "@trust",
+    "@reviews"
+   ],
+   "key": [
+    "trust"
+   ],
+   "source": "Source: BrightLocal, 2025"
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "from": "@as",
+   "to": "@know",
+   "at": "@as",
+   "key": [
+    "recommendation"
+   ],
+   "size": 110,
+   "y": 560,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "bars",
+   "beat": 2,
+   "items": [
+    {
+     "at": "@b0:42%",
+     "value": 42,
+     "num": "42%",
+     "from": "@b1:2025",
+     "to": "@b1:2025"
+    },
+    {
+     "at": "@79%",
+     "value": 79,
+     "num": "79%",
+     "from": "@Five",
+     "to": "@earlier"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@People",
+   "to": "@readers",
+   "at": "@People",
+   "key": [
+    "careful"
+   ],
+   "size": 130,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@So",
+   "to": "@Details",
+   "big": "@Details",
+   "size": 100,
+   "bigSize": 230,
+   "y": 560,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 4,
+   "items": [
+    {
+     "at": "@real",
+     "to": "@job",
+     "icon": "wrench"
+    },
+    {
+     "at": "@recent",
+     "to": "@date",
+     "icon": "calendar"
+    },
+    {
+     "at": "@reply",
+     "to": "@owner",
+     "icon": "chat"
+    }
+   ]
+  },
+  {
+   "kind": "weigh",
+   "beat": 5,
+   "one": "@One",
+   "oneWords": [
+    "@One",
+    "@week"
+   ],
+   "more": "@more",
+   "many": "@twenty",
+   "manyWords": [
+    "@twenty",
+    "@ago"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@trust",
+   "to": "@lately",
+   "key": [
+    "proof"
+   ],
+   "size": 84,
+   "y": 720,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@When",
+    "@written"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@every",
+     "to": "@appointment"
+    },
+    {
+     "from": "@and",
+     "to": "@completed"
+    },
+    {
+     "from": "@with",
+     "to": "@photos"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

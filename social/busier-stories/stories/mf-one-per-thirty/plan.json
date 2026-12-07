@@ -1,0 +1,184 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@In",
+    "@adults"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:In",
+    "@b0:adults"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Fact",
+   "verdictWord": "Fact",
+   "pick": "Fact"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@At",
+   "to": "@32.7",
+   "big": "@32.7",
+   "size": 84,
+   "bigSize": 230,
+   "y": 560,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "doc",
+   "beat": 3,
+   "at": "@small",
+   "head": [
+    "@small",
+    "@businesses"
+   ],
+   "headSize": 44,
+   "year": [
+    "@2024",
+    "@2024"
+   ],
+   "sub": [
+    "@with",
+    "@adults"
+   ],
+   "key": [
+    "thousand"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "crowd",
+   "beat": 4,
+   "head": [
+    "@about",
+    "@thirty"
+   ],
+   "one": 14,
+   "shop": "@one",
+   "foot": [
+    "@Look",
+    "@street"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@choices",
+   "key": [
+    "choices"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@Plenty",
+   "to": "@them",
+   "at": "@Plenty",
+   "size": 130,
+   "y": 620,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@Being",
+   "to": "@rare",
+   "key": [
+    "good"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@Being#2",
+   "to": "@is#2",
+   "at": "@Being#2",
+   "key": [
+    "remembered"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@the#2",
+   "to": "@touch",
+   "key": [
+    "touch"
+   ],
+   "size": 84,
+   "y": 780,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Who",
+    "@month"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@every",
+     "to": "@up"
+    },
+    {
+     "from": "@and#2",
+     "to": "@books"
+    },
+    {
+     "from": "@asked",
+     "to": "@appointment"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

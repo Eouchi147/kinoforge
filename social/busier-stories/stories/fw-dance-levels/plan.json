@@ -1,0 +1,323 @@
+{
+ "theme": "fix",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "dance"
+   },
+   "beat": 0,
+   "view": [
+    0.86,
+    330
+   ],
+   "down": "@keeps",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 130,
+     "y": 505,
+     "size": 100,
+     "color": "#ff4d4d",
+     "rot": -0.03,
+     "maxW": 720
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "dance"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    0.86,
+    330
+   ],
+   "view2": [
+    1.4,
+    300
+   ],
+   "zoom": "@Before",
+   "cues": {
+    "musicT": "@music"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      95,
+      396,
+      240,
+      70
+     ],
+     "at": "@click"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "dance",
+    "fix": "enter"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "fixAt": "@open",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      60,
+      150,
+      310,
+      190
+     ],
+     "at": "@In",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "dance",
+    "fixed": [
+     "enter"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@classes",
+    0,
+    130,
+    0.9
+   ],
+   "cues": {
+    "qT": "@Which"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      4,
+      416,
+      422,
+      244
+     ],
+     "at": "@Bronze"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "dance",
+    "fixed": [
+     "enter"
+    ],
+    "fix": "age"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    130,
+    130,
+    0.1
+   ],
+   "fixAt": "@list",
+   "marks": [
+    {
+     "kind": "under",
+     "box": [
+      36,
+      418,
+      344,
+      28
+     ],
+     "at": "@age",
+     "ok": true,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "dance",
+    "fixed": [
+     "enter",
+     "age"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@To",
+    130,
+    460,
+    0.9
+   ],
+   "cues": {
+    "printT": "@print"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      38,
+      720,
+      354,
+      150
+     ],
+     "at": "@print"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "dance",
+    "fixed": [
+     "enter",
+     "age"
+    ],
+    "fix": "signup",
+    "printed": true
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    460,
+    460,
+    0.1
+   ],
+   "fixAt": "@sign",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      22,
+      822,
+      386,
+      72
+     ],
+     "at": "@page",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@parents",
+   "to": "@lot",
+   "key": [
+    "phone"
+   ],
+   "size": 84,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Could",
+    "@tonight"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#3",
+     "to": "@you"
+    },
+    {
+     "from": "@with",
+     "to": "@words"
+    },
+    {
+     "from": "@where",
+     "to": "@you#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

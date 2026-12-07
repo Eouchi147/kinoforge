@@ -1,0 +1,835 @@
+{
+ "duration": 54.387,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.54,
+   "end": 0.66,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.86,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.18,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.5,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.98,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.22,
+   "end": 2.88,
+   "beat": 0
+  },
+  {
+   "w": "42%",
+   "start": 2.9,
+   "end": 4.1,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 4.64,
+   "end": 4.76,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 4.78,
+   "end": 5.0,
+   "beat": 1
+  },
+  {
+   "w": "2025",
+   "start": 5.02,
+   "end": 5.75,
+   "beat": 1
+  },
+  {
+   "w": "survey",
+   "start": 5.77,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 6.14,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "American",
+   "start": 6.3,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "consumers,",
+   "start": 6.78,
+   "end": 7.63,
+   "beat": 1
+  },
+  {
+   "w": "that",
+   "start": 7.65,
+   "end": 7.893,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.913,
+   "end": 8.133,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 8.153,
+   "end": 8.293,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 8.313,
+   "end": 8.533,
+   "beat": 1
+  },
+  {
+   "w": "trust",
+   "start": 8.553,
+   "end": 8.933,
+   "beat": 1
+  },
+  {
+   "w": "online",
+   "start": 8.953,
+   "end": 9.413,
+   "beat": 1
+  },
+  {
+   "w": "reviews",
+   "start": 9.433,
+   "end": 9.973,
+   "beat": 1
+  },
+  {
+   "w": "as",
+   "start": 9.993,
+   "end": 10.213,
+   "beat": 1
+  },
+  {
+   "w": "much",
+   "start": 10.233,
+   "end": 10.373,
+   "beat": 1
+  },
+  {
+   "w": "as",
+   "start": 10.393,
+   "end": 10.533,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 10.553,
+   "end": 10.693,
+   "beat": 1
+  },
+  {
+   "w": "recommendation",
+   "start": 10.713,
+   "end": 11.413,
+   "beat": 1
+  },
+  {
+   "w": "from",
+   "start": 11.433,
+   "end": 11.61,
+   "beat": 1
+  },
+  {
+   "w": "someone",
+   "start": 11.63,
+   "end": 12.053,
+   "beat": 1
+  },
+  {
+   "w": "they",
+   "start": 12.073,
+   "end": 13.0,
+   "beat": 1
+  },
+  {
+   "w": "know.",
+   "start": 13.02,
+   "end": 13.14,
+   "beat": 1
+  },
+  {
+   "w": "Five",
+   "start": 13.04,
+   "end": 13.333,
+   "beat": 2
+  },
+  {
+   "w": "years",
+   "start": 13.353,
+   "end": 13.573,
+   "beat": 2
+  },
+  {
+   "w": "earlier,",
+   "start": 13.593,
+   "end": 14.133,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 14.153,
+   "end": 14.273,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 14.233,
+   "end": 14.693,
+   "beat": 2
+  },
+  {
+   "w": "79%.",
+   "start": 14.713,
+   "end": 15.913,
+   "beat": 2
+  },
+  {
+   "w": "People",
+   "start": 16.14,
+   "end": 16.463,
+   "beat": 2
+  },
+  {
+   "w": "have",
+   "start": 16.483,
+   "end": 16.623,
+   "beat": 2
+  },
+  {
+   "w": "become",
+   "start": 16.643,
+   "end": 16.943,
+   "beat": 2
+  },
+  {
+   "w": "careful",
+   "start": 16.963,
+   "end": 17.503,
+   "beat": 2
+  },
+  {
+   "w": "readers.",
+   "start": 17.523,
+   "end": 18.42,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 18.44,
+   "end": 18.56,
+   "beat": 3
+  },
+  {
+   "w": "what",
+   "start": 18.563,
+   "end": 18.783,
+   "beat": 3
+  },
+  {
+   "w": "earns",
+   "start": 18.803,
+   "end": 19.183,
+   "beat": 3
+  },
+  {
+   "w": "trust",
+   "start": 19.203,
+   "end": 19.663,
+   "beat": 3
+  },
+  {
+   "w": "now?",
+   "start": 19.683,
+   "end": 20.25,
+   "beat": 3
+  },
+  {
+   "w": "Details.",
+   "start": 20.27,
+   "end": 21.29,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 21.31,
+   "end": 21.43,
+   "beat": 4
+  },
+  {
+   "w": "real",
+   "start": 21.443,
+   "end": 21.743,
+   "beat": 4
+  },
+  {
+   "w": "job.",
+   "start": 21.763,
+   "end": 22.4,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 22.42,
+   "end": 22.543,
+   "beat": 4
+  },
+  {
+   "w": "recent",
+   "start": 22.563,
+   "end": 22.943,
+   "beat": 4
+  },
+  {
+   "w": "date.",
+   "start": 22.963,
+   "end": 23.54,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 23.56,
+   "end": 23.68,
+   "beat": 4
+  },
+  {
+   "w": "reply",
+   "start": 23.683,
+   "end": 24.143,
+   "beat": 4
+  },
+  {
+   "w": "from",
+   "start": 24.163,
+   "end": 24.303,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.323,
+   "end": 24.463,
+   "beat": 4
+  },
+  {
+   "w": "owner.",
+   "start": 24.483,
+   "end": 24.97,
+   "beat": 4
+  },
+  {
+   "w": "One",
+   "start": 24.99,
+   "end": 25.393,
+   "beat": 5
+  },
+  {
+   "w": "honest",
+   "start": 25.413,
+   "end": 25.793,
+   "beat": 5
+  },
+  {
+   "w": "review",
+   "start": 25.813,
+   "end": 26.273,
+   "beat": 5
+  },
+  {
+   "w": "from",
+   "start": 26.293,
+   "end": 26.433,
+   "beat": 5
+  },
+  {
+   "w": "last",
+   "start": 26.453,
+   "end": 26.69,
+   "beat": 5
+  },
+  {
+   "w": "week",
+   "start": 26.71,
+   "end": 27.12,
+   "beat": 5
+  },
+  {
+   "w": "says",
+   "start": 27.14,
+   "end": 27.393,
+   "beat": 5
+  },
+  {
+   "w": "more",
+   "start": 27.413,
+   "end": 27.633,
+   "beat": 5
+  },
+  {
+   "w": "than",
+   "start": 27.653,
+   "end": 28.033,
+   "beat": 5
+  },
+  {
+   "w": "twenty",
+   "start": 28.053,
+   "end": 28.433,
+   "beat": 5
+  },
+  {
+   "w": "from",
+   "start": 28.453,
+   "end": 28.673,
+   "beat": 5
+  },
+  {
+   "w": "years",
+   "start": 28.693,
+   "end": 28.993,
+   "beat": 5
+  },
+  {
+   "w": "ago.",
+   "start": 29.013,
+   "end": 29.75,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 29.77,
+   "end": 29.89,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 29.893,
+   "end": 30.63,
+   "beat": 6
+  },
+  {
+   "w": "trust",
+   "start": 30.65,
+   "end": 31.073,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 31.093,
+   "end": 31.313,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 31.333,
+   "end": 31.553,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 31.573,
+   "end": 31.713,
+   "beat": 6
+  },
+  {
+   "w": "star",
+   "start": 31.733,
+   "end": 32.033,
+   "beat": 6
+  },
+  {
+   "w": "count.",
+   "start": 32.053,
+   "end": 32.66,
+   "beat": 6
+  },
+  {
+   "w": "It",
+   "start": 32.68,
+   "end": 32.97,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 32.99,
+   "end": 33.11,
+   "beat": 6
+  },
+  {
+   "w": "proof",
+   "start": 33.097,
+   "end": 33.477,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 33.497,
+   "end": 33.637,
+   "beat": 6
+  },
+  {
+   "w": "real",
+   "start": 33.657,
+   "end": 33.877,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 33.897,
+   "end": 34.597,
+   "beat": 6
+  },
+  {
+   "w": "were",
+   "start": 34.617,
+   "end": 34.757,
+   "beat": 6
+  },
+  {
+   "w": "here",
+   "start": 34.777,
+   "end": 34.997,
+   "beat": 6
+  },
+  {
+   "w": "lately.",
+   "start": 35.017,
+   "end": 35.96,
+   "beat": 6
+  },
+  {
+   "w": "When",
+   "start": 35.98,
+   "end": 36.197,
+   "beat": 7
+  },
+  {
+   "w": "was",
+   "start": 36.217,
+   "end": 36.357,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 36.377,
+   "end": 36.597,
+   "beat": 7
+  },
+  {
+   "w": "last",
+   "start": 36.617,
+   "end": 36.757,
+   "beat": 7
+  },
+  {
+   "w": "review",
+   "start": 36.777,
+   "end": 37.237,
+   "beat": 7
+  },
+  {
+   "w": "written?",
+   "start": 37.257,
+   "end": 38.04,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 38.06,
+   "end": 38.18,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.137,
+   "end": 38.257,
+   "beat": 7
+  },
+  {
+   "w": "local",
+   "start": 38.217,
+   "end": 38.597,
+   "beat": 7
+  },
+  {
+   "w": "business,",
+   "start": 38.617,
+   "end": 39.1,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 39.12,
+   "end": 39.797,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.817,
+   "end": 39.957,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 39.977,
+   "end": 40.21,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 40.23,
+   "end": 40.98,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 41.0,
+   "end": 41.325,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 41.345,
+   "end": 41.805,
+   "beat": 7
+  },
+  {
+   "w": "who",
+   "start": 41.825,
+   "end": 41.965,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 41.985,
+   "end": 42.445,
+   "beat": 7
+  },
+  {
+   "w": "asked",
+   "start": 42.465,
+   "end": 42.765,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 42.785,
+   "end": 42.925,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 42.945,
+   "end": 43.065,
+   "beat": 7
+  },
+  {
+   "w": "review",
+   "start": 43.025,
+   "end": 43.485,
+   "beat": 7
+  },
+  {
+   "w": "after",
+   "start": 43.505,
+   "end": 43.725,
+   "beat": 7
+  },
+  {
+   "w": "their",
+   "start": 43.745,
+   "end": 43.96,
+   "beat": 7
+  },
+  {
+   "w": "appointment,",
+   "start": 43.98,
+   "end": 44.64,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.66,
+   "end": 44.78,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 44.785,
+   "end": 44.925,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 44.945,
+   "end": 45.325,
+   "beat": 7
+  },
+  {
+   "w": "Business",
+   "start": 45.345,
+   "end": 45.725,
+   "beat": 7
+  },
+  {
+   "w": "Profile",
+   "start": 45.745,
+   "end": 46.205,
+   "beat": 7
+  },
+  {
+   "w": "completed,",
+   "start": 46.225,
+   "end": 46.88,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 46.9,
+   "end": 47.09,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 47.11,
+   "end": 47.77,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 47.79,
+   "end": 48.365,
+   "beat": 7
+  },
+  {
+   "w": "areas",
+   "start": 48.385,
+   "end": 48.845,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 48.865,
+   "end": 49.01,
+   "beat": 7
+  },
+  {
+   "w": "photos.",
+   "start": 49.03,
+   "end": 49.79,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.81,
+   "end": 51.01,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 4.64
+  },
+  {
+   "i": 1,
+   "start": 4.64,
+   "word0": 9,
+   "v": {},
+   "end": 13.04
+  },
+  {
+   "i": 2,
+   "start": 13.04,
+   "word0": 32,
+   "v": {},
+   "end": 18.44
+  },
+  {
+   "i": 3,
+   "start": 18.44,
+   "word0": 43,
+   "v": {},
+   "end": 21.31
+  },
+  {
+   "i": 4,
+   "start": 21.31,
+   "word0": 49,
+   "v": {},
+   "end": 24.99
+  },
+  {
+   "i": 5,
+   "start": 24.99,
+   "word0": 60,
+   "v": {},
+   "end": 29.77
+  },
+  {
+   "i": 6,
+   "start": 29.77,
+   "word0": 73,
+   "v": {},
+   "end": 35.98
+  },
+  {
+   "i": 7,
+   "start": 35.98,
+   "word0": 90,
+   "v": {},
+   "end": 51.587
+  }
+ ],
+ "hook": "Forty two percent of people trust online reviews as much as a personal recommendation. Five years earlier it was seventy nine.",
+ "series": "By the numbers",
+ "title": "Careful readers",
+ "end": {}
+}

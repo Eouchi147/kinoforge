@@ -1,0 +1,150 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@93,240",
+   "big": "@93,240",
+   "size": 72,
+   "bigSize": 230,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@small",
+    "@closed"
+   ],
+   "headSize": 44,
+   "sub": [
+    "@in#2",
+    "@2022"
+   ],
+   "key": [
+    "average"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@More",
+   "to": "@closed#2",
+   "key": [
+    "opened"
+   ],
+   "size": 110,
+   "y": 560,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@Every",
+   "to": "@customers",
+   "at": "@Every",
+   "key": [
+    "customers"
+   ],
+   "size": 130,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 3,
+   "items": [
+    {
+     "at": "@barber's",
+     "to": "@regulars",
+     "icon": "scissors"
+    },
+    {
+     "at": "@mechanic's",
+     "to": "@regulars#2",
+     "icon": "wrench"
+    },
+    {
+     "at": "@bakery's",
+     "to": "@line",
+     "icon": "bag"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@Those",
+   "to": "@bread",
+   "key": [
+    "still"
+   ],
+   "size": 100,
+   "y": 560,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "bounce",
+   "beat": 4,
+   "at": "@So",
+   "next": "@b5:pick"
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@every",
+   "to": "@find",
+   "key": [
+    "easy"
+   ],
+   "size": 100,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Would",
+    "@you"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@completed"
+    },
+    {
+     "from": "@with",
+     "to": "@photos"
+    },
+    {
+     "from": "@and#2",
+     "to": "@phones"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

@@ -1,0 +1,853 @@
+{
+ "duration": 51.577,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "build",
+   "start": 0.46,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "planter",
+   "start": 0.7,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "boxes",
+   "start": 1.18,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.58,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "weekends.",
+   "start": 1.74,
+   "end": 2.56,
+   "beat": 0
+  },
+  {
+   "w": "Someone",
+   "start": 2.58,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 2.94,
+   "end": 3.46,
+   "beat": 0
+  },
+  {
+   "w": "how",
+   "start": 3.48,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "much?",
+   "start": 3.74,
+   "end": 4.41,
+   "beat": 0
+  },
+  {
+   "w": "You",
+   "start": 4.43,
+   "end": 4.55,
+   "beat": 0
+  },
+  {
+   "w": "make",
+   "start": 4.54,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "up",
+   "start": 4.78,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.94,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "number.",
+   "start": 5.18,
+   "end": 5.7,
+   "beat": 0
+  },
+  {
+   "w": "Again.",
+   "start": 5.72,
+   "end": 6.69,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 6.71,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 6.86,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.02,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 7.18,
+   "end": 7.77,
+   "beat": 1
+  },
+  {
+   "w": "A",
+   "start": 7.79,
+   "end": 8.011,
+   "beat": 1
+  },
+  {
+   "w": "price",
+   "start": 8.031,
+   "end": 8.331,
+   "beat": 1
+  },
+  {
+   "w": "you",
+   "start": 8.351,
+   "end": 8.491,
+   "beat": 1
+  },
+  {
+   "w": "invent",
+   "start": 8.511,
+   "end": 8.891,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 8.911,
+   "end": 9.051,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.071,
+   "end": 9.191,
+   "beat": 1
+  },
+  {
+   "w": "spot",
+   "start": 9.16,
+   "end": 9.531,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 9.551,
+   "end": 9.771,
+   "beat": 1
+  },
+  {
+   "w": "usually",
+   "start": 9.791,
+   "end": 10.251,
+   "beat": 1
+  },
+  {
+   "w": "too",
+   "start": 10.271,
+   "end": 10.491,
+   "beat": 1
+  },
+  {
+   "w": "low.",
+   "start": 10.511,
+   "end": 11.09,
+   "beat": 1
+  },
+  {
+   "w": "And",
+   "start": 11.11,
+   "end": 11.291,
+   "beat": 1
+  },
+  {
+   "w": "never",
+   "start": 11.311,
+   "end": 11.691,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 11.711,
+   "end": 11.851,
+   "beat": 1
+  },
+  {
+   "w": "same",
+   "start": 11.871,
+   "end": 12.171,
+   "beat": 1
+  },
+  {
+   "w": "twice.",
+   "start": 12.191,
+   "end": 12.94,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 12.96,
+   "end": 13.131,
+   "beat": 2
+  },
+  {
+   "w": "decide",
+   "start": 13.151,
+   "end": 13.611,
+   "beat": 2
+  },
+  {
+   "w": "once.",
+   "start": 13.631,
+   "end": 14.44,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 14.46,
+   "end": 15.2,
+   "beat": 2
+  },
+  {
+   "w": "three",
+   "start": 15.22,
+   "end": 15.564,
+   "beat": 2
+  },
+  {
+   "w": "sizes.",
+   "start": 15.584,
+   "end": 16.33,
+   "beat": 2
+  },
+  {
+   "w": "Small,",
+   "start": 16.35,
+   "end": 16.924,
+   "beat": 2
+  },
+  {
+   "w": "medium,",
+   "start": 16.944,
+   "end": 17.644,
+   "beat": 2
+  },
+  {
+   "w": "large.",
+   "start": 17.664,
+   "end": 18.44,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 18.46,
+   "end": 19.05,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 19.07,
+   "end": 19.404,
+   "beat": 3
+  },
+  {
+   "w": "price",
+   "start": 19.424,
+   "end": 19.73,
+   "beat": 3
+  },
+  {
+   "w": "for",
+   "start": 19.75,
+   "end": 20.05,
+   "beat": 3
+  },
+  {
+   "w": "each.",
+   "start": 20.07,
+   "end": 20.444,
+   "beat": 3
+  },
+  {
+   "w": "Written",
+   "start": 20.464,
+   "end": 20.844,
+   "beat": 3
+  },
+  {
+   "w": "down.",
+   "start": 20.864,
+   "end": 21.52,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 21.54,
+   "end": 22.1,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 22.12,
+   "end": 22.364,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 22.384,
+   "end": 22.524,
+   "beat": 4
+  },
+  {
+   "w": "included.",
+   "start": 22.544,
+   "end": 23.29,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 23.31,
+   "end": 23.516,
+   "beat": 4
+  },
+  {
+   "w": "wood,",
+   "start": 23.536,
+   "end": 23.996,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.016,
+   "end": 24.17,
+   "beat": 4
+  },
+  {
+   "w": "stain,",
+   "start": 24.19,
+   "end": 24.716,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.736,
+   "end": 24.856,
+   "beat": 4
+  },
+  {
+   "w": "delivery.",
+   "start": 24.816,
+   "end": 25.51,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 25.53,
+   "end": 25.836,
+   "beat": 5
+  },
+  {
+   "w": "when",
+   "start": 25.856,
+   "end": 26.076,
+   "beat": 5
+  },
+  {
+   "w": "someone",
+   "start": 26.096,
+   "end": 26.396,
+   "beat": 5
+  },
+  {
+   "w": "asks,",
+   "start": 26.416,
+   "end": 26.89,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 26.91,
+   "end": 27.116,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 27.136,
+   "end": 27.356,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 27.376,
+   "end": 27.597,
+   "beat": 5
+  },
+  {
+   "w": "guess.",
+   "start": 27.617,
+   "end": 28.19,
+   "beat": 5
+  },
+  {
+   "w": "You",
+   "start": 28.21,
+   "end": 28.5,
+   "beat": 5
+  },
+  {
+   "w": "send",
+   "start": 28.52,
+   "end": 28.796,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.816,
+   "end": 28.956,
+   "beat": 5
+  },
+  {
+   "w": "list.",
+   "start": 28.976,
+   "end": 29.71,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 29.73,
+   "end": 29.85,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 29.856,
+   "end": 30.62,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.64,
+   "end": 30.886,
+   "beat": 6
+  },
+  {
+   "w": "price",
+   "start": 30.906,
+   "end": 31.206,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 31.226,
+   "end": 31.366,
+   "beat": 6
+  },
+  {
+   "w": "can",
+   "start": 31.386,
+   "end": 31.526,
+   "beat": 6
+  },
+  {
+   "w": "say",
+   "start": 31.546,
+   "end": 31.686,
+   "beat": 6
+  },
+  {
+   "w": "out",
+   "start": 31.706,
+   "end": 31.926,
+   "beat": 6
+  },
+  {
+   "w": "loud",
+   "start": 31.946,
+   "end": 32.3,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 32.32,
+   "end": 32.54,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 32.56,
+   "end": 32.68,
+   "beat": 6
+  },
+  {
+   "w": "price",
+   "start": 32.586,
+   "end": 32.966,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 32.986,
+   "end": 33.206,
+   "beat": 6
+  },
+  {
+   "w": "can",
+   "start": 33.226,
+   "end": 33.446,
+   "beat": 6
+  },
+  {
+   "w": "say",
+   "start": 33.466,
+   "end": 33.686,
+   "beat": 6
+  },
+  {
+   "w": "yes",
+   "start": 33.706,
+   "end": 34.006,
+   "beat": 6
+  },
+  {
+   "w": "to.",
+   "start": 34.026,
+   "end": 34.62,
+   "beat": 6
+  },
+  {
+   "w": "Do",
+   "start": 34.64,
+   "end": 34.76,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 34.746,
+   "end": 34.886,
+   "beat": 7
+  },
+  {
+   "w": "know",
+   "start": 34.906,
+   "end": 35.046,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 35.066,
+   "end": 35.286,
+   "beat": 7
+  },
+  {
+   "w": "three",
+   "start": 35.306,
+   "end": 35.526,
+   "beat": 7
+  },
+  {
+   "w": "prices?",
+   "start": 35.546,
+   "end": 36.47,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 36.49,
+   "end": 36.61,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.586,
+   "end": 36.706,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 36.666,
+   "end": 36.966,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 36.986,
+   "end": 37.56,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.58,
+   "end": 38.246,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 38.266,
+   "end": 38.406,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 38.426,
+   "end": 38.65,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 38.67,
+   "end": 39.4,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.42,
+   "end": 39.661,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 39.681,
+   "end": 40.141,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 40.161,
+   "end": 40.381,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 40.401,
+   "end": 40.541,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 40.561,
+   "end": 40.93,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 40.95,
+   "end": 41.101,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.121,
+   "end": 41.241,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 41.201,
+   "end": 41.581,
+   "beat": 7
+  },
+  {
+   "w": "page",
+   "start": 41.601,
+   "end": 41.821,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 41.841,
+   "end": 41.981,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 42.001,
+   "end": 42.141,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 42.161,
+   "end": 42.301,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.321,
+   "end": 42.461,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 42.481,
+   "end": 43.21,
+   "beat": 7
+  },
+  {
+   "w": "prices",
+   "start": 43.23,
+   "end": 43.741,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.761,
+   "end": 43.901,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 43.921,
+   "end": 44.301,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 44.321,
+   "end": 44.621,
+   "beat": 7
+  },
+  {
+   "w": "times,",
+   "start": 44.641,
+   "end": 45.22,
+   "beat": 7
+  },
+  {
+   "w": "each",
+   "start": 45.24,
+   "end": 45.51,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 45.53,
+   "end": 45.91,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 45.93,
+   "end": 46.141,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 46.161,
+   "end": 46.36,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.38,
+   "end": 46.5,
+   "beat": 7
+  },
+  {
+   "w": "phone.",
+   "start": 46.481,
+   "end": 47.08,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.1,
+   "end": 48.3,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.71
+  },
+  {
+   "i": 1,
+   "start": 6.71,
+   "word0": 16,
+   "v": {},
+   "end": 12.96
+  },
+  {
+   "i": 2,
+   "start": 12.96,
+   "word0": 36,
+   "v": {},
+   "end": 18.46
+  },
+  {
+   "i": 3,
+   "start": 18.46,
+   "word0": 45,
+   "v": {},
+   "end": 21.54
+  },
+  {
+   "i": 4,
+   "start": 21.54,
+   "word0": 52,
+   "v": {},
+   "end": 25.53
+  },
+  {
+   "i": 5,
+   "start": 25.53,
+   "word0": 62,
+   "v": {},
+   "end": 29.73
+  },
+  {
+   "i": 6,
+   "start": 29.73,
+   "word0": 74,
+   "v": {},
+   "end": 34.64
+  },
+  {
+   "i": 7,
+   "start": 34.64,
+   "word0": 91,
+   "v": {},
+   "end": 48.777
+  }
+ ],
+ "hook": "You build planter boxes on weekends. Someone asks: how much? You make up a number. Again.",
+ "series": "Zero to found",
+ "title": "The price you make up",
+ "end": {}
+}

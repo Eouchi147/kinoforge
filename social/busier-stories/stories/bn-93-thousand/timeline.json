@@ -1,0 +1,859 @@
+{
+ "duration": 51.601,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.27,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.78,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.18,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.42,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.9,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.14,
+   "end": 2.67,
+   "beat": 0
+  },
+  {
+   "w": "93,240",
+   "start": 2.69,
+   "end": 3.89,
+   "beat": 0
+  },
+  {
+   "w": "That",
+   "start": 5.57,
+   "end": 5.72,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 5.74,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 5.9,
+   "end": 6.04,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 6.06,
+   "end": 6.2,
+   "beat": 1
+  },
+  {
+   "w": "small",
+   "start": 6.22,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "businesses",
+   "start": 6.46,
+   "end": 7.2,
+   "beat": 1
+  },
+  {
+   "w": "closed",
+   "start": 7.22,
+   "end": 7.52,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.54,
+   "end": 7.66,
+   "beat": 1
+  },
+  {
+   "w": "Canada",
+   "start": 7.62,
+   "end": 8.0,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 8.02,
+   "end": 8.16,
+   "beat": 1
+  },
+  {
+   "w": "an",
+   "start": 8.18,
+   "end": 8.3,
+   "beat": 1
+  },
+  {
+   "w": "average",
+   "start": 8.26,
+   "end": 8.72,
+   "beat": 1
+  },
+  {
+   "w": "year,",
+   "start": 8.74,
+   "end": 9.14,
+   "beat": 1
+  },
+  {
+   "w": "from",
+   "start": 9.16,
+   "end": 9.44,
+   "beat": 1
+  },
+  {
+   "w": "2018",
+   "start": 9.46,
+   "end": 10.08,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 10.1,
+   "end": 10.32,
+   "beat": 1
+  },
+  {
+   "w": "2022,",
+   "start": 10.34,
+   "end": 11.28,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 11.3,
+   "end": 11.6,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 11.62,
+   "end": 11.74,
+   "beat": 1
+  },
+  {
+   "w": "federal",
+   "start": 11.7,
+   "end": 12.16,
+   "beat": 1
+  },
+  {
+   "w": "statistics.",
+   "start": 12.18,
+   "end": 13.03,
+   "beat": 1
+  },
+  {
+   "w": "More",
+   "start": 13.05,
+   "end": 13.36,
+   "beat": 2
+  },
+  {
+   "w": "opened",
+   "start": 13.38,
+   "end": 13.76,
+   "beat": 2
+  },
+  {
+   "w": "than",
+   "start": 13.78,
+   "end": 14.0,
+   "beat": 2
+  },
+  {
+   "w": "closed.",
+   "start": 14.02,
+   "end": 14.83,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 14.85,
+   "end": 14.97,
+   "beat": 2
+  },
+  {
+   "w": "think",
+   "start": 14.9,
+   "end": 15.12,
+   "beat": 2
+  },
+  {
+   "w": "about",
+   "start": 15.14,
+   "end": 15.28,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 15.3,
+   "end": 15.42,
+   "beat": 2
+  },
+  {
+   "w": "ones",
+   "start": 15.38,
+   "end": 15.6,
+   "beat": 2
+  },
+  {
+   "w": "that",
+   "start": 15.62,
+   "end": 15.76,
+   "beat": 2
+  },
+  {
+   "w": "closed.",
+   "start": 15.78,
+   "end": 16.55,
+   "beat": 2
+  },
+  {
+   "w": "Every",
+   "start": 16.57,
+   "end": 16.885,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 16.905,
+   "end": 17.045,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 17.065,
+   "end": 17.185,
+   "beat": 2
+  },
+  {
+   "w": "them",
+   "start": 17.145,
+   "end": 17.285,
+   "beat": 2
+  },
+  {
+   "w": "had",
+   "start": 17.305,
+   "end": 17.445,
+   "beat": 2
+  },
+  {
+   "w": "customers.",
+   "start": 17.465,
+   "end": 18.21,
+   "beat": 2
+  },
+  {
+   "w": "A",
+   "start": 18.23,
+   "end": 18.35,
+   "beat": 3
+  },
+  {
+   "w": "barber's",
+   "start": 18.345,
+   "end": 18.805,
+   "beat": 3
+  },
+  {
+   "w": "regulars.",
+   "start": 18.825,
+   "end": 19.49,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 19.51,
+   "end": 19.63,
+   "beat": 3
+  },
+  {
+   "w": "mechanic's",
+   "start": 19.625,
+   "end": 20.165,
+   "beat": 3
+  },
+  {
+   "w": "regulars.",
+   "start": 20.185,
+   "end": 20.9,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 20.92,
+   "end": 21.04,
+   "beat": 3
+  },
+  {
+   "w": "bakery's",
+   "start": 20.985,
+   "end": 21.525,
+   "beat": 3
+  },
+  {
+   "w": "Saturday",
+   "start": 21.545,
+   "end": 21.925,
+   "beat": 3
+  },
+  {
+   "w": "line.",
+   "start": 21.945,
+   "end": 22.46,
+   "beat": 3
+  },
+  {
+   "w": "Those",
+   "start": 22.48,
+   "end": 22.645,
+   "beat": 4
+  },
+  {
+   "w": "people",
+   "start": 22.665,
+   "end": 22.885,
+   "beat": 4
+  },
+  {
+   "w": "still",
+   "start": 22.905,
+   "end": 23.125,
+   "beat": 4
+  },
+  {
+   "w": "need",
+   "start": 23.145,
+   "end": 23.285,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 23.305,
+   "end": 23.425,
+   "beat": 4
+  },
+  {
+   "w": "haircut,",
+   "start": 23.385,
+   "end": 23.9,
+   "beat": 4
+  },
+  {
+   "w": "an",
+   "start": 23.92,
+   "end": 24.085,
+   "beat": 4
+  },
+  {
+   "w": "oil",
+   "start": 24.105,
+   "end": 24.405,
+   "beat": 4
+  },
+  {
+   "w": "change,",
+   "start": 24.425,
+   "end": 25.04,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 25.06,
+   "end": 25.18,
+   "beat": 4
+  },
+  {
+   "w": "loaf",
+   "start": 25.145,
+   "end": 25.47,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 25.49,
+   "end": 25.61,
+   "beat": 4
+  },
+  {
+   "w": "bread.",
+   "start": 25.545,
+   "end": 26.14,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 26.16,
+   "end": 26.407,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 26.427,
+   "end": 26.64,
+   "beat": 4
+  },
+  {
+   "w": "search.",
+   "start": 26.66,
+   "end": 27.33,
+   "beat": 4
+  },
+  {
+   "w": "And",
+   "start": 27.35,
+   "end": 27.47,
+   "beat": 5
+  },
+  {
+   "w": "they",
+   "start": 27.467,
+   "end": 27.587,
+   "beat": 5
+  },
+  {
+   "w": "pick",
+   "start": 27.6,
+   "end": 27.847,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.867,
+   "end": 28.007,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 28.027,
+   "end": 28.167,
+   "beat": 5
+  },
+  {
+   "w": "they",
+   "start": 28.187,
+   "end": 28.44,
+   "beat": 5
+  },
+  {
+   "w": "can",
+   "start": 28.46,
+   "end": 28.647,
+   "beat": 5
+  },
+  {
+   "w": "find,",
+   "start": 28.667,
+   "end": 29.02,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 29.04,
+   "end": 29.287,
+   "beat": 5
+  },
+  {
+   "w": "real",
+   "start": 29.307,
+   "end": 29.527,
+   "beat": 5
+  },
+  {
+   "w": "answers.",
+   "start": 29.547,
+   "end": 30.53,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 30.55,
+   "end": 30.67,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 30.667,
+   "end": 31.55,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 31.57,
+   "end": 31.927,
+   "beat": 6
+  },
+  {
+   "w": "year,",
+   "start": 31.947,
+   "end": 32.43,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 32.45,
+   "end": 32.967,
+   "beat": 6
+  },
+  {
+   "w": "go",
+   "start": 32.987,
+   "end": 33.127,
+   "beat": 6
+  },
+  {
+   "w": "looking",
+   "start": 33.147,
+   "end": 33.367,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 33.387,
+   "end": 33.527,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 33.547,
+   "end": 33.667,
+   "beat": 6
+  },
+  {
+   "w": "new",
+   "start": 33.627,
+   "end": 33.847,
+   "beat": 6
+  },
+  {
+   "w": "place.",
+   "start": 33.867,
+   "end": 34.4,
+   "beat": 6
+  },
+  {
+   "w": "Be",
+   "start": 34.42,
+   "end": 34.567,
+   "beat": 6
+  },
+  {
+   "w": "easy",
+   "start": 34.587,
+   "end": 34.83,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 34.85,
+   "end": 34.97,
+   "beat": 6
+  },
+  {
+   "w": "find.",
+   "start": 34.907,
+   "end": 35.39,
+   "beat": 6
+  },
+  {
+   "w": "Would",
+   "start": 35.41,
+   "end": 35.63,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 35.65,
+   "end": 35.79,
+   "beat": 7
+  },
+  {
+   "w": "find",
+   "start": 35.81,
+   "end": 36.56,
+   "beat": 7
+  },
+  {
+   "w": "you?",
+   "start": 36.58,
+   "end": 36.7,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 36.6,
+   "end": 36.72,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.69,
+   "end": 36.81,
+   "beat": 7
+  },
+  {
+   "w": "local",
+   "start": 36.77,
+   "end": 37.07,
+   "beat": 7
+  },
+  {
+   "w": "business,",
+   "start": 37.09,
+   "end": 37.79,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.81,
+   "end": 38.43,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 38.45,
+   "end": 38.59,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 38.61,
+   "end": 38.91,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 38.93,
+   "end": 39.43,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 39.45,
+   "end": 39.63,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 39.65,
+   "end": 39.95,
+   "beat": 7
+  },
+  {
+   "w": "Business",
+   "start": 39.97,
+   "end": 40.35,
+   "beat": 7
+  },
+  {
+   "w": "Profile",
+   "start": 40.37,
+   "end": 40.83,
+   "beat": 7
+  },
+  {
+   "w": "completed,",
+   "start": 40.85,
+   "end": 41.42,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 41.44,
+   "end": 41.63,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 41.65,
+   "end": 42.47,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 42.49,
+   "end": 43.405,
+   "beat": 7
+  },
+  {
+   "w": "areas",
+   "start": 43.425,
+   "end": 43.725,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.745,
+   "end": 43.885,
+   "beat": 7
+  },
+  {
+   "w": "photos,",
+   "start": 43.905,
+   "end": 44.5,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.52,
+   "end": 44.64,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 44.625,
+   "end": 44.745,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 44.705,
+   "end": 45.165,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 45.185,
+   "end": 45.405,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 45.425,
+   "end": 45.94,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 45.96,
+   "end": 46.08,
+   "beat": 7
+  },
+  {
+   "w": "fast",
+   "start": 45.98,
+   "end": 46.285,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 46.305,
+   "end": 46.525,
+   "beat": 7
+  },
+  {
+   "w": "phones.",
+   "start": 46.545,
+   "end": 47.15,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.17,
+   "end": 48.37,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.57
+  },
+  {
+   "i": 1,
+   "start": 5.57,
+   "word0": 9,
+   "v": {},
+   "end": 13.05
+  },
+  {
+   "i": 2,
+   "start": 13.05,
+   "word0": 30,
+   "v": {},
+   "end": 18.23
+  },
+  {
+   "i": 3,
+   "start": 18.23,
+   "word0": 47,
+   "v": {},
+   "end": 22.48
+  },
+  {
+   "i": 4,
+   "start": 22.48,
+   "word0": 57,
+   "v": {},
+   "end": 27.35
+  },
+  {
+   "i": 5,
+   "start": 27.35,
+   "word0": 73,
+   "v": {},
+   "end": 30.55
+  },
+  {
+   "i": 6,
+   "start": 30.55,
+   "word0": 84,
+   "v": {},
+   "end": 35.41
+  },
+  {
+   "i": 7,
+   "start": 35.41,
+   "word0": 99,
+   "v": {},
+   "end": 48.801
+  }
+ ],
+ "hook": "About ninety three thousand small businesses close in Canada in an average year. Their customers go looking for someone new.",
+ "series": "By the numbers",
+ "title": "Where their customers go",
+ "end": {}
+}

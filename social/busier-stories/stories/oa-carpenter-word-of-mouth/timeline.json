@@ -1,0 +1,889 @@
+{
+ "duration": 56.252,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.54,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.94,
+   "end": 1.61,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.63,
+   "end": 1.75,
+   "beat": 0
+  },
+  {
+   "w": "am",
+   "start": 1.74,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.9,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "carpenter.",
+   "start": 2.06,
+   "end": 2.9,
+   "beat": 0
+  },
+  {
+   "w": "All",
+   "start": 2.92,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "my",
+   "start": 3.1,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "work",
+   "start": 3.34,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "comes",
+   "start": 3.58,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "from",
+   "start": 3.82,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "word",
+   "start": 4.06,
+   "end": 4.29,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 4.31,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "mouth.",
+   "start": 4.46,
+   "end": 5.04,
+   "beat": 0
+  },
+  {
+   "w": "Do",
+   "start": 5.06,
+   "end": 5.18,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.18,
+   "end": 5.32,
+   "beat": 0
+  },
+  {
+   "w": "need",
+   "start": 5.34,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 5.5,
+   "end": 5.62,
+   "beat": 0
+  },
+  {
+   "w": "be",
+   "start": 5.58,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "online",
+   "start": 5.74,
+   "end": 6.28,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 6.3,
+   "end": 7.1,
+   "beat": 0
+  },
+  {
+   "w": "all?",
+   "start": 7.12,
+   "end": 7.24,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 7.14,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 7.5,
+   "end": 8.16,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 8.18,
+   "end": 8.36,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.38,
+   "end": 8.52,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 8.54,
+   "end": 8.68,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 8.7,
+   "end": 9.0,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 9.02,
+   "end": 10.11,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 10.13,
+   "end": 10.679,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 10.699,
+   "end": 11.17,
+   "beat": 2
+  },
+  {
+   "w": "stay",
+   "start": 11.19,
+   "end": 11.48,
+   "beat": 2
+  },
+  {
+   "w": "offline.",
+   "start": 11.5,
+   "end": 12.38,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 12.4,
+   "end": 12.52,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 12.539,
+   "end": 12.759,
+   "beat": 2
+  },
+  {
+   "w": "worked",
+   "start": 12.779,
+   "end": 13.079,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 13.099,
+   "end": 13.319,
+   "beat": 2
+  },
+  {
+   "w": "years.",
+   "start": 13.339,
+   "end": 14.01,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 14.03,
+   "end": 14.199,
+   "beat": 2
+  },
+  {
+   "w": "today,",
+   "start": 14.219,
+   "end": 14.8,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.82,
+   "end": 14.94,
+   "beat": 2
+  },
+  {
+   "w": "recommendation",
+   "start": 14.939,
+   "end": 15.719,
+   "beat": 2
+  },
+  {
+   "w": "ends",
+   "start": 15.739,
+   "end": 16.039,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 16.059,
+   "end": 16.199,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 16.219,
+   "end": 16.359,
+   "beat": 2
+  },
+  {
+   "w": "search.",
+   "start": 16.379,
+   "end": 17.3,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 17.32,
+   "end": 17.759,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 17.779,
+   "end": 18.34,
+   "beat": 3
+  },
+  {
+   "w": "buy",
+   "start": 18.36,
+   "end": 18.799,
+   "beat": 3
+  },
+  {
+   "w": "ads.",
+   "start": 18.819,
+   "end": 19.48,
+   "beat": 3
+  },
+  {
+   "w": "Fast.",
+   "start": 19.5,
+   "end": 20.28,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 20.3,
+   "end": 20.42,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 20.419,
+   "end": 20.559,
+   "beat": 3
+  },
+  {
+   "w": "day",
+   "start": 20.579,
+   "end": 20.719,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 20.739,
+   "end": 20.959,
+   "beat": 3
+  },
+  {
+   "w": "stop",
+   "start": 20.979,
+   "end": 21.199,
+   "beat": 3
+  },
+  {
+   "w": "paying,",
+   "start": 21.219,
+   "end": 21.73,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 21.75,
+   "end": 22.079,
+   "beat": 3
+  },
+  {
+   "w": "stop.",
+   "start": 22.099,
+   "end": 22.98,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 23.0,
+   "end": 23.439,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 23.459,
+   "end": 24.04,
+   "beat": 4
+  },
+  {
+   "w": "make",
+   "start": 24.06,
+   "end": 24.319,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 24.339,
+   "end": 24.479,
+   "beat": 4
+  },
+  {
+   "w": "word",
+   "start": 24.499,
+   "end": 24.719,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 24.739,
+   "end": 24.879,
+   "beat": 4
+  },
+  {
+   "w": "mouth",
+   "start": 24.899,
+   "end": 25.199,
+   "beat": 4
+  },
+  {
+   "w": "easy",
+   "start": 25.219,
+   "end": 25.519,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 25.539,
+   "end": 25.679,
+   "beat": 4
+  },
+  {
+   "w": "check.",
+   "start": 25.699,
+   "end": 26.28,
+   "beat": 4
+  },
+  {
+   "w": "Your",
+   "start": 26.3,
+   "end": 26.613,
+   "beat": 4
+  },
+  {
+   "w": "name,",
+   "start": 26.633,
+   "end": 27.093,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 27.113,
+   "end": 27.253,
+   "beat": 4
+  },
+  {
+   "w": "work,",
+   "start": 27.273,
+   "end": 27.73,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 27.75,
+   "end": 27.973,
+   "beat": 4
+  },
+  {
+   "w": "customers",
+   "start": 27.993,
+   "end": 28.533,
+   "beat": 4
+  },
+  {
+   "w": "say.",
+   "start": 28.553,
+   "end": 29.02,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 29.04,
+   "end": 29.173,
+   "beat": 5
+  },
+  {
+   "w": "when",
+   "start": 29.193,
+   "end": 29.4,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 29.42,
+   "end": 29.54,
+   "beat": 5
+  },
+  {
+   "w": "friend",
+   "start": 29.44,
+   "end": 29.733,
+   "beat": 5
+  },
+  {
+   "w": "says",
+   "start": 29.753,
+   "end": 29.973,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 29.993,
+   "end": 30.133,
+   "beat": 5
+  },
+  {
+   "w": "name,",
+   "start": 30.153,
+   "end": 30.56,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 30.58,
+   "end": 30.73,
+   "beat": 5
+  },
+  {
+   "w": "search",
+   "start": 30.75,
+   "end": 31.093,
+   "beat": 5
+  },
+  {
+   "w": "agrees.",
+   "start": 31.113,
+   "end": 32.09,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.11,
+   "end": 32.23,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.233,
+   "end": 32.93,
+   "beat": 6
+  },
+  {
+   "w": "word",
+   "start": 32.95,
+   "end": 33.253,
+   "beat": 6
+  },
+  {
+   "w": "of",
+   "start": 33.273,
+   "end": 33.413,
+   "beat": 6
+  },
+  {
+   "w": "mouth",
+   "start": 33.433,
+   "end": 33.813,
+   "beat": 6
+  },
+  {
+   "w": "starts",
+   "start": 33.833,
+   "end": 34.133,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.153,
+   "end": 34.293,
+   "beat": 6
+  },
+  {
+   "w": "conversation.",
+   "start": 34.313,
+   "end": 35.28,
+   "beat": 6
+  },
+  {
+   "w": "Being",
+   "start": 35.3,
+   "end": 35.65,
+   "beat": 6
+  },
+  {
+   "w": "found",
+   "start": 35.67,
+   "end": 36.24,
+   "beat": 6
+  },
+  {
+   "w": "finishes",
+   "start": 36.26,
+   "end": 37.4,
+   "beat": 6
+  },
+  {
+   "w": "it.",
+   "start": 37.42,
+   "end": 37.54,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 37.44,
+   "end": 37.57,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 37.59,
+   "end": 37.73,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 37.75,
+   "end": 37.89,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 37.91,
+   "end": 38.37,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 38.39,
+   "end": 39.05,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 39.07,
+   "end": 39.19,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.11,
+   "end": 39.25,
+   "beat": 7
+  },
+  {
+   "w": "carpenter,",
+   "start": 39.27,
+   "end": 40.05,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 40.07,
+   "end": 40.69,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 40.71,
+   "end": 40.85,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 40.87,
+   "end": 41.22,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 41.24,
+   "end": 41.76,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.78,
+   "end": 41.9,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 41.91,
+   "end": 42.45,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 42.47,
+   "end": 42.69,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 42.71,
+   "end": 42.85,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 42.87,
+   "end": 43.193,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 43.213,
+   "end": 43.513,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.533,
+   "end": 43.673,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 43.693,
+   "end": 44.393,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 44.413,
+   "end": 44.69,
+   "beat": 7
+  },
+  {
+   "w": "photos",
+   "start": 44.71,
+   "end": 45.193,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.213,
+   "end": 45.433,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 45.453,
+   "end": 45.593,
+   "beat": 7
+  },
+  {
+   "w": "words,",
+   "start": 45.613,
+   "end": 46.26,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.28,
+   "end": 46.4,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.413,
+   "end": 46.553,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 46.573,
+   "end": 46.953,
+   "beat": 7
+  },
+  {
+   "w": "Business",
+   "start": 46.973,
+   "end": 47.353,
+   "beat": 7
+  },
+  {
+   "w": "Profile",
+   "start": 47.373,
+   "end": 47.833,
+   "beat": 7
+  },
+  {
+   "w": "completed,",
+   "start": 47.853,
+   "end": 48.51,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 48.53,
+   "end": 48.73,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 48.75,
+   "end": 49.48,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 49.5,
+   "end": 50.1,
+   "beat": 7
+  },
+  {
+   "w": "areas",
+   "start": 50.12,
+   "end": 50.633,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 50.653,
+   "end": 50.82,
+   "beat": 7
+  },
+  {
+   "w": "photos.",
+   "start": 50.84,
+   "end": 51.63,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.65,
+   "end": 52.85,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.14
+  },
+  {
+   "i": 1,
+   "start": 7.14,
+   "word0": 23,
+   "v": {},
+   "end": 10.13
+  },
+  {
+   "i": 2,
+   "start": 10.13,
+   "word0": 30,
+   "v": {},
+   "end": 17.32
+  },
+  {
+   "i": 3,
+   "start": 17.32,
+   "word0": 47,
+   "v": {},
+   "end": 23.0
+  },
+  {
+   "i": 4,
+   "start": 23.0,
+   "word0": 60,
+   "v": {},
+   "end": 29.04
+  },
+  {
+   "i": 5,
+   "start": 29.04,
+   "word0": 77,
+   "v": {},
+   "end": 32.11
+  },
+  {
+   "i": 6,
+   "start": 32.11,
+   "word0": 87,
+   "v": {},
+   "end": 37.44
+  },
+  {
+   "i": 7,
+   "start": 37.44,
+   "word0": 99,
+   "v": {},
+   "end": 53.452
+  }
+ ],
+ "hook": "A carpenter asks: all my work comes from word of mouth. Do I need to be online at all?",
+ "series": "Owner asks",
+ "title": "Word of mouth",
+ "end": {}
+}

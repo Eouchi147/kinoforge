@@ -1,0 +1,871 @@
+{
+ "duration": 52.276,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.49,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.51,
+   "end": 1.63,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.58,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.82,
+   "end": 1.94,
+   "beat": 0
+  },
+  {
+   "w": "flower",
+   "start": 1.9,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "shop.",
+   "start": 2.22,
+   "end": 2.81,
+   "beat": 0
+  },
+  {
+   "w": "Customers",
+   "start": 2.83,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "write",
+   "start": 3.34,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 3.58,
+   "end": 3.7,
+   "beat": 0
+  },
+  {
+   "w": "me",
+   "start": 3.66,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 3.82,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "five",
+   "start": 3.98,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "different",
+   "start": 4.3,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "apps.",
+   "start": 4.54,
+   "end": 5.17,
+   "beat": 0
+  },
+  {
+   "w": "How",
+   "start": 5.19,
+   "end": 5.32,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 5.34,
+   "end": 5.49,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.51,
+   "end": 5.65,
+   "beat": 0
+  },
+  {
+   "w": "keep",
+   "start": 5.67,
+   "end": 5.8,
+   "beat": 0
+  },
+  {
+   "w": "up?",
+   "start": 5.82,
+   "end": 6.35,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 6.37,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 6.7,
+   "end": 7.33,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 7.35,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 7.5,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 7.66,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 7.82,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 8.06,
+   "end": 8.91,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 8.93,
+   "end": 9.24,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 9.26,
+   "end": 9.83,
+   "beat": 2
+  },
+  {
+   "w": "answer",
+   "start": 9.85,
+   "end": 10.4,
+   "beat": 2
+  },
+  {
+   "w": "everywhere.",
+   "start": 10.42,
+   "end": 11.14,
+   "beat": 2
+  },
+  {
+   "w": "Friendly.",
+   "start": 11.16,
+   "end": 11.96,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 11.98,
+   "end": 12.16,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 12.18,
+   "end": 12.4,
+   "beat": 2
+  },
+  {
+   "w": "message",
+   "start": 12.42,
+   "end": 12.96,
+   "beat": 2
+  },
+  {
+   "w": "always",
+   "start": 12.98,
+   "end": 13.28,
+   "beat": 2
+  },
+  {
+   "w": "slips",
+   "start": 13.3,
+   "end": 13.84,
+   "beat": 2
+  },
+  {
+   "w": "through.",
+   "start": 13.86,
+   "end": 14.33,
+   "beat": 2
+  },
+  {
+   "w": "Usually",
+   "start": 14.35,
+   "end": 14.8,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 14.82,
+   "end": 14.96,
+   "beat": 2
+  },
+  {
+   "w": "wedding.",
+   "start": 14.98,
+   "end": 15.7,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 15.72,
+   "end": 16.16,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 16.18,
+   "end": 16.67,
+   "beat": 3
+  },
+  {
+   "w": "pick",
+   "start": 16.69,
+   "end": 16.88,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 16.9,
+   "end": 17.12,
+   "beat": 3
+  },
+  {
+   "w": "app,",
+   "start": 17.14,
+   "end": 17.55,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 17.57,
+   "end": 17.69,
+   "beat": 3
+  },
+  {
+   "w": "ignore",
+   "start": 17.7,
+   "end": 18.08,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 18.1,
+   "end": 18.22,
+   "beat": 3
+  },
+  {
+   "w": "rest.",
+   "start": 18.18,
+   "end": 18.72,
+   "beat": 3
+  },
+  {
+   "w": "Tidy.",
+   "start": 18.74,
+   "end": 19.6,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 19.62,
+   "end": 19.771,
+   "beat": 3
+  },
+  {
+   "w": "customers",
+   "start": 19.791,
+   "end": 20.331,
+   "beat": 3
+  },
+  {
+   "w": "do",
+   "start": 20.351,
+   "end": 20.491,
+   "beat": 3
+  },
+  {
+   "w": "not",
+   "start": 20.511,
+   "end": 20.731,
+   "beat": 3
+  },
+  {
+   "w": "read",
+   "start": 20.751,
+   "end": 20.971,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 20.991,
+   "end": 21.131,
+   "beat": 3
+  },
+  {
+   "w": "rules.",
+   "start": 21.151,
+   "end": 22.0,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 22.02,
+   "end": 22.571,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 22.591,
+   "end": 23.06,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 23.08,
+   "end": 23.371,
+   "beat": 4
+  },
+  {
+   "w": "front",
+   "start": 23.391,
+   "end": 23.771,
+   "beat": 4
+  },
+  {
+   "w": "desk.",
+   "start": 23.791,
+   "end": 24.51,
+   "beat": 4
+  },
+  {
+   "w": "Every",
+   "start": 24.53,
+   "end": 24.811,
+   "beat": 4
+  },
+  {
+   "w": "profile",
+   "start": 24.831,
+   "end": 25.371,
+   "beat": 4
+  },
+  {
+   "w": "points",
+   "start": 25.391,
+   "end": 25.691,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 25.711,
+   "end": 25.831,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 25.791,
+   "end": 25.931,
+   "beat": 4
+  },
+  {
+   "w": "same",
+   "start": 25.951,
+   "end": 26.171,
+   "beat": 4
+  },
+  {
+   "w": "place,",
+   "start": 26.191,
+   "end": 26.75,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 26.77,
+   "end": 26.9,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 26.92,
+   "end": 27.211,
+   "beat": 4
+  },
+  {
+   "w": "request",
+   "start": 27.231,
+   "end": 27.691,
+   "beat": 4
+  },
+  {
+   "w": "lands",
+   "start": 27.711,
+   "end": 28.091,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 28.111,
+   "end": 28.251,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 28.271,
+   "end": 28.491,
+   "beat": 4
+  },
+  {
+   "w": "list.",
+   "start": 28.511,
+   "end": 29.34,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 29.36,
+   "end": 29.759,
+   "beat": 5
+  },
+  {
+   "w": "nothing",
+   "start": 29.779,
+   "end": 30.159,
+   "beat": 5
+  },
+  {
+   "w": "depends",
+   "start": 30.179,
+   "end": 30.559,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 30.579,
+   "end": 30.719,
+   "beat": 5
+  },
+  {
+   "w": "which",
+   "start": 30.739,
+   "end": 30.959,
+   "beat": 5
+  },
+  {
+   "w": "app",
+   "start": 30.979,
+   "end": 31.279,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 31.299,
+   "end": 31.439,
+   "beat": 5
+  },
+  {
+   "w": "opened",
+   "start": 31.459,
+   "end": 31.92,
+   "beat": 5
+  },
+  {
+   "w": "last.",
+   "start": 31.94,
+   "end": 32.59,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.61,
+   "end": 32.73,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.739,
+   "end": 33.54,
+   "beat": 6
+  },
+  {
+   "w": "many",
+   "start": 33.56,
+   "end": 33.839,
+   "beat": 6
+  },
+  {
+   "w": "doors",
+   "start": 33.859,
+   "end": 34.159,
+   "beat": 6
+  },
+  {
+   "w": "are",
+   "start": 34.179,
+   "end": 34.319,
+   "beat": 6
+  },
+  {
+   "w": "fine.",
+   "start": 34.339,
+   "end": 34.85,
+   "beat": 6
+  },
+  {
+   "w": "One",
+   "start": 34.87,
+   "end": 35.199,
+   "beat": 6
+  },
+  {
+   "w": "front",
+   "start": 35.219,
+   "end": 35.519,
+   "beat": 6
+  },
+  {
+   "w": "desk.",
+   "start": 35.539,
+   "end": 36.18,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 36.2,
+   "end": 36.439,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 36.459,
+   "end": 36.599,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 36.619,
+   "end": 36.739,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 36.699,
+   "end": 37.079,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 37.099,
+   "end": 37.82,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 37.84,
+   "end": 37.96,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 37.899,
+   "end": 38.04,
+   "beat": 7
+  },
+  {
+   "w": "flower",
+   "start": 38.06,
+   "end": 38.359,
+   "beat": 7
+  },
+  {
+   "w": "shop,",
+   "start": 38.379,
+   "end": 38.91,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 38.93,
+   "end": 39.559,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.579,
+   "end": 39.719,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 39.739,
+   "end": 40.199,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 40.219,
+   "end": 40.88,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 40.9,
+   "end": 41.079,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 41.099,
+   "end": 41.319,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 41.339,
+   "end": 41.98,
+   "beat": 7
+  },
+  {
+   "w": "where",
+   "start": 42.0,
+   "end": 42.199,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 42.219,
+   "end": 42.439,
+   "beat": 7
+  },
+  {
+   "w": "request",
+   "start": 42.459,
+   "end": 42.919,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 42.939,
+   "end": 43.079,
+   "beat": 7
+  },
+  {
+   "w": "saved",
+   "start": 43.099,
+   "end": 43.399,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.419,
+   "end": 43.559,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 43.579,
+   "end": 43.799,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 43.819,
+   "end": 43.939,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 43.899,
+   "end": 44.47,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.49,
+   "end": 44.66,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 44.68,
+   "end": 44.8,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 44.737,
+   "end": 45.037,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 45.057,
+   "end": 45.197,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 45.217,
+   "end": 45.677,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 45.697,
+   "end": 45.837,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.857,
+   "end": 45.997,
+   "beat": 7
+  },
+  {
+   "w": "night",
+   "start": 46.017,
+   "end": 46.317,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 46.337,
+   "end": 46.477,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.497,
+   "end": 46.637,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 46.657,
+   "end": 46.877,
+   "beat": 7
+  },
+  {
+   "w": "information.",
+   "start": 46.897,
+   "end": 47.79,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.81,
+   "end": 49.01,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.37
+  },
+  {
+   "i": 1,
+   "start": 6.37,
+   "word0": 21,
+   "v": {},
+   "end": 8.93
+  },
+  {
+   "i": 2,
+   "start": 8.93,
+   "word0": 28,
+   "v": {},
+   "end": 15.72
+  },
+  {
+   "i": 3,
+   "start": 15.72,
+   "word0": 42,
+   "v": {},
+   "end": 22.02
+  },
+  {
+   "i": 4,
+   "start": 22.02,
+   "word0": 59,
+   "v": {},
+   "end": 29.36
+  },
+  {
+   "i": 5,
+   "start": 29.36,
+   "word0": 78,
+   "v": {},
+   "end": 32.61
+  },
+  {
+   "i": 6,
+   "start": 32.61,
+   "word0": 87,
+   "v": {},
+   "end": 36.2
+  },
+  {
+   "i": 7,
+   "start": 36.2,
+   "word0": 96,
+   "v": {},
+   "end": 49.476
+  }
+ ],
+ "hook": "A florist asks: customers write to me on five different apps. How do I keep up?",
+ "series": "Owner asks",
+ "title": "Five different apps",
+ "end": {}
+}

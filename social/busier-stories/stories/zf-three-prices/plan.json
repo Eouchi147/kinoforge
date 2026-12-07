@@ -1,0 +1,252 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "bench",
+   "beat": 0,
+   "ask": "@how",
+   "askWords": [
+    "@how",
+    "@much"
+   ],
+   "say": "@You#2",
+   "sayWords": [
+    "@make",
+    "@Again"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@A",
+   "from": "@A",
+   "to": "@twice",
+   "key": [
+    "low",
+    "twice"
+   ],
+   "size": 78,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Decide once",
+   "intro": [
+    "@b2:decide",
+    "@b2:once"
+   ],
+   "introSize": 110,
+   "introBars": false,
+   "key": [
+    "once"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "Three sizes",
+     "panel": "menu",
+     "stage": 1,
+     "w1": [
+      "@b2:Small",
+      "@b2:Small"
+     ],
+     "w2": [
+      "@b2:medium",
+      "@b2:medium"
+     ],
+     "w3": [
+      "@b2:large",
+      "@b2:large"
+     ],
+     "a1w": [
+      "@b4:wood",
+      "@b4:wood"
+     ],
+     "a2w": [
+      "@b4:stain",
+      "@b4:stain"
+     ],
+     "a3w": [
+      "@b4:delivery",
+      "@b4:delivery"
+     ],
+     "icons": [
+      "plank",
+      "brush",
+      "van"
+     ],
+     "s1": "@b2:Small",
+     "s2": "@b2:medium",
+     "s3": "@b2:large"
+    },
+    {
+     "at": "@b3:Two",
+     "title": "One price",
+     "panel": "menu",
+     "stage": 2,
+     "w1": [
+      "@b2:Small",
+      "@b2:Small"
+     ],
+     "w2": [
+      "@b2:medium",
+      "@b2:medium"
+     ],
+     "w3": [
+      "@b2:large",
+      "@b2:large"
+     ],
+     "a1w": [
+      "@b4:wood",
+      "@b4:wood"
+     ],
+     "a2w": [
+      "@b4:stain",
+      "@b4:stain"
+     ],
+     "a3w": [
+      "@b4:delivery",
+      "@b4:delivery"
+     ],
+     "icons": [
+      "plank",
+      "brush",
+      "van"
+     ],
+     "price": "@b3:price",
+     "pill": "@b3:Written",
+     "pillWords": [
+      "@b3:Written",
+      "@b3:down"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "What is included",
+     "panel": "menu",
+     "stage": 3,
+     "w1": [
+      "@b2:Small",
+      "@b2:Small"
+     ],
+     "w2": [
+      "@b2:medium",
+      "@b2:medium"
+     ],
+     "w3": [
+      "@b2:large",
+      "@b2:large"
+     ],
+     "a1w": [
+      "@b4:wood",
+      "@b4:wood"
+     ],
+     "a2w": [
+      "@b4:stain",
+      "@b4:stain"
+     ],
+     "a3w": [
+      "@b4:delivery",
+      "@b4:delivery"
+     ],
+     "icons": [
+      "plank",
+      "brush",
+      "van"
+     ],
+     "a1": "@b4:wood",
+     "a2": "@b4:stain",
+     "a3": "@b4:delivery"
+    },
+    {
+     "at": "@b5:Now",
+     "title": "Send the list",
+     "panel": "menu",
+     "stage": 4,
+     "w1": [
+      "@b2:Small",
+      "@b2:Small"
+     ],
+     "w2": [
+      "@b2:medium",
+      "@b2:medium"
+     ],
+     "w3": [
+      "@b2:large",
+      "@b2:large"
+     ],
+     "a1w": [
+      "@b4:wood",
+      "@b4:wood"
+     ],
+     "a2w": [
+      "@b4:stain",
+      "@b4:stain"
+     ],
+     "a3w": [
+      "@b4:delivery",
+      "@b4:delivery"
+     ],
+     "icons": [
+      "plank",
+      "brush",
+      "van"
+     ],
+     "send": "@b5:send",
+     "pill": "@b5:You#2",
+     "pillWords": [
+      "@b5:You#2",
+      "@b5:list"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@to",
+   "key": [
+    "yes",
+    "loud"
+   ],
+   "size": 80,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Do",
+    "@prices"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you#2"
+    },
+    {
+     "from": "@and",
+     "to": "@times"
+    },
+    {
+     "from": "@each",
+     "to": "@phone"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
