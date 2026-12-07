@@ -170,28 +170,28 @@ sameness rule) and add or update your row in the same push. State: script, voice
 
 | Id | Title | Series | Narrator | State | Features named in the ending |
 | --- | --- | --- | --- | --- | --- |
-| `zf-far-away` | Ninety minutes away | Zero to found | D | directed | a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos |
-| `zf-late-cancel` | Ten minutes before | Zero to found | A | directed | a website built for you, a booking page on it with your services, prices and real open times, and a confirmation email to your customer when they give their email address |
-| `fw-kennel-lorem-ipsum` | Lorem ipsum | Fix this website | F | directed | a website built for you, with your services, your photos and your words, and a chat that answers day and night from your own information |
-| `fw-bookkeeper-not-secure` | Not secure | Fix this website | A | directed | a website built for you, and online booking on it with your real open times, each booking sent to your phone and your calendar |
-| `mf-nine-in-ten` | Nine in ten are online | Myth or fact | D | directed | Start with the free website audit: 27 checks in about 15 seconds, no email needed |
-| `mf-pay-for-ads` | Most businesses pay for ads | Myth or fact | F | directed | a website built for you, fast on phones, and a booking page on it with your services, prices and real open times |
-| `bn-4-percent` | A big company tool | By the numbers | A | directed | an AI receptionist that answers every call, day and night, and a chat on your website that answers from information you approved |
-| `bn-45-percent` | The office in your pocket | By the numbers | D | directed | quotes and invoices made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer |
-| `oa-food-truck-spots` | A different spot every day | Owner asks | F | directed | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
-| `oa-quiet-quote` | Then they go quiet | Owner asks | D | directed | quotes made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
+| `zf-far-away` | Ninety minutes away | Zero to found | D | rendered | a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos |
+| `zf-late-cancel` | Ten minutes before | Zero to found | A | rendered | a website built for you, a booking page on it with your services, prices and real open times, and a confirmation email to your customer when they give their email address |
+| `fw-kennel-lorem-ipsum` | Lorem ipsum | Fix this website | F | rendered | a website built for you, with your services, your photos and your words, and a chat that answers day and night from your own information |
+| `fw-bookkeeper-not-secure` | Not secure | Fix this website | A | rendered | a website built for you, and online booking on it with your real open times, each booking sent to your phone and your calendar |
+| `mf-nine-in-ten` | Nine in ten are online | Myth or fact | D | rendered | Start with the free website audit: 27 checks in about 15 seconds, no email needed |
+| `mf-pay-for-ads` | Most businesses pay for ads | Myth or fact | F | rendered | a website built for you, fast on phones, and a booking page on it with your services, prices and real open times |
+| `bn-4-percent` | A big company tool | By the numbers | A | rendered | an AI receptionist that answers every call, day and night, and a chat on your website that answers from information you approved |
+| `bn-45-percent` | The office in your pocket | By the numbers | D | rendered | quotes and invoices made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer |
+| `oa-food-truck-spots` | A different spot every day | Owner asks | F | rendered | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
+| `oa-quiet-quote` | Then they go quiet | Owner asks | D | rendered | quotes made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
 
 ## New series, batch 7 (7 Dec)
 
 | Id | Title | Series | Narrator | State | Features named in the ending |
 | --- | --- | --- | --- | --- | --- |
-| `zf-waiting-list` | Sorry, I am full | Zero to found | F | directed | a website built for you, where every request is saved and sent to you, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
-| `zf-porch-pickup` | Where do I pick it up? | Zero to found | D | directed | your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and paid at pickup: no card is taken online |
-| `fw-print-fonts` | Five fonts | Fix this website | A | directed | a website built for you, with your services, your photos and your words, hosted and looked after |
-| `fw-cobbler-promises` | We are online! | Fix this website | F | directed | a website built for you, a chat on it that answers day and night from your own information, and your Google Business Profile completed |
-| `mf-tech-person` | The tech person | Myth or fact | A | directed | your website hosted and looked after, and small website changes made for you on request |
-| `mf-two-places` | They check twice | Myth or fact | F | directed | your own website, where you change your hours, services, prices and photos yourself, any time, and your Google Business Profile completed, with services, hours, areas and photos |
-| `bn-104-thousand` | Other services | By the numbers | D | directed | online booking with your real open times, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
-| `bn-13-thousand` | Thirteen thousand a year | By the numbers | F | directed | a website built for you, your Google Business Profile completed, and every customer who books asked for a review after their appointment |
-| `oa-tile-discount` | Can you do it for less? | Owner asks | D | directed | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
-| `oa-free-advice` | Can I pick your brain? | Owner asks | A | directed | online booking with your real open times, each booking sent to your phone, and quotes made in a minute |
+| `zf-waiting-list` | Sorry, I am full | Zero to found | F | rendered | a website built for you, where every request is saved and sent to you, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
+| `zf-porch-pickup` | Where do I pick it up? | Zero to found | D | rendered | your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and paid at pickup: no card is taken online |
+| `fw-print-fonts` | Five fonts | Fix this website | A | rendered | a website built for you, with your services, your photos and your words, hosted and looked after |
+| `fw-cobbler-promises` | We are online! | Fix this website | F | rendered | a website built for you, a chat on it that answers day and night from your own information, and your Google Business Profile completed |
+| `mf-tech-person` | The tech person | Myth or fact | A | rendered | your website hosted and looked after, and small website changes made for you on request |
+| `mf-two-places` | They check twice | Myth or fact | F | rendered | your own website, where you change your hours, services, prices and photos yourself, any time, and your Google Business Profile completed, with services, hours, areas and photos |
+| `bn-104-thousand` | Other services | By the numbers | D | rendered | online booking with your real open times, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
+| `bn-13-thousand` | Thirteen thousand a year | By the numbers | F | rendered | a website built for you, your Google Business Profile completed, and every customer who books asked for a review after their appointment |
+| `oa-tile-discount` | Can you do it for less? | Owner asks | D | rendered | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
+| `oa-free-advice` | Can I pick your brain? | Owner asks | A | rendered | online booking with your real open times, each booking sent to your phone, and quotes made in a minute |
