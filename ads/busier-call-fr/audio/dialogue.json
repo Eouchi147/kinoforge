@@ -1,0 +1,329 @@
+{
+ "lines": [
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Bonjour, ici Cuisine Safran. Je suis l'assistante IA, et cet appel est enregistr\u00e9. Comment puis-je vous aider?",
+   "lang": "fr",
+   "file": "audio/dialogue/line0.mp3",
+   "dur": 7.079,
+   "words": [
+    {
+     "w": "Bonjour,",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "w": "ici",
+     "start": 0.88,
+     "end": 1.08
+    },
+    {
+     "w": "Cuisine",
+     "start": 1.08,
+     "end": 1.56
+    },
+    {
+     "w": "Saffran,",
+     "start": 1.56,
+     "end": 1.96
+    },
+    {
+     "w": "je",
+     "start": 2.54,
+     "end": 2.76
+    },
+    {
+     "w": "suis",
+     "start": 2.76,
+     "end": 2.9
+    },
+    {
+     "w": "l",
+     "start": 2.9,
+     "end": 3.04
+    },
+    {
+     "w": "'assistante",
+     "start": 3.04,
+     "end": 3.48
+    },
+    {
+     "w": "IA,",
+     "start": 3.48,
+     "end": 3.82
+    },
+    {
+     "w": "et",
+     "start": 4.18,
+     "end": 4.24
+    },
+    {
+     "w": "cet",
+     "start": 4.24,
+     "end": 4.38
+    },
+    {
+     "w": "appel",
+     "start": 4.38,
+     "end": 4.64
+    },
+    {
+     "w": "est",
+     "start": 4.64,
+     "end": 4.84
+    },
+    {
+     "w": "enregistr\u00e9.",
+     "start": 4.84,
+     "end": 5.44
+    },
+    {
+     "w": "Comment",
+     "start": 6.02,
+     "end": 6.24
+    },
+    {
+     "w": "puis",
+     "start": 6.24,
+     "end": 6.44
+    },
+    {
+     "w": "-je",
+     "start": 6.44,
+     "end": 6.54
+    },
+    {
+     "w": "vous",
+     "start": 6.54,
+     "end": 6.7
+    },
+    {
+     "w": "aider",
+     "start": 6.7,
+     "end": 6.9
+    },
+    {
+     "w": "?",
+     "start": 6.9,
+     "end": 7.02
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Salut! Vous faites du traiteur? Quarante personnes, samedi.",
+   "lang": "fr",
+   "file": "audio/dialogue/line1.mp3",
+   "dur": 3.082,
+   "words": [
+    {
+     "w": "Salut",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "w": "!",
+     "start": 0.34,
+     "end": 0.7
+    },
+    {
+     "w": "Vous",
+     "start": 0.7,
+     "end": 0.84
+    },
+    {
+     "w": "faites",
+     "start": 0.84,
+     "end": 0.98
+    },
+    {
+     "w": "du",
+     "start": 0.98,
+     "end": 1.12
+    },
+    {
+     "w": "traiteur",
+     "start": 1.12,
+     "end": 1.54
+    },
+    {
+     "w": "?",
+     "start": 1.54,
+     "end": 1.92
+    },
+    {
+     "w": "40",
+     "start": 1.92,
+     "end": 2.2
+    },
+    {
+     "w": "personnes,",
+     "start": 2.2,
+     "end": 2.62
+    },
+    {
+     "w": "samedi.",
+     "start": 2.78,
+     "end": 3.02
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Oui. Midi est libre samedi. Je vous le r\u00e9serve?",
+   "lang": "fr",
+   "file": "audio/dialogue/line2.mp3",
+   "dur": 3.082,
+   "words": [
+    {
+     "w": "Oui,",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "midi",
+     "start": 0.6,
+     "end": 1.02
+    },
+    {
+     "w": "et",
+     "start": 1.02,
+     "end": 1.12
+    },
+    {
+     "w": "libre",
+     "start": 1.12,
+     "end": 1.3
+    },
+    {
+     "w": "samedi.",
+     "start": 1.3,
+     "end": 1.8
+    },
+    {
+     "w": "Je",
+     "start": 2.06,
+     "end": 2.28
+    },
+    {
+     "w": "vous",
+     "start": 2.28,
+     "end": 2.42
+    },
+    {
+     "w": "le",
+     "start": 2.42,
+     "end": 2.48
+    },
+    {
+     "w": "r\u00e9serve",
+     "start": 2.48,
+     "end": 2.86
+    },
+    {
+     "w": "?",
+     "start": 2.86,
+     "end": 3.02
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Parfait. Oui, s'il vous pla\u00eet.",
+   "lang": "fr",
+   "file": "audio/dialogue/line3.mp3",
+   "dur": 1.567,
+   "words": [
+    {
+     "w": "Parfait.",
+     "start": 0.0,
+     "end": 0.58
+    },
+    {
+     "w": "Oui,",
+     "start": 0.66,
+     "end": 0.84
+    },
+    {
+     "w": "s",
+     "start": 1.02,
+     "end": 1.06
+    },
+    {
+     "w": "'il",
+     "start": 1.06,
+     "end": 1.1
+    },
+    {
+     "w": "vous",
+     "start": 1.1,
+     "end": 1.22
+    },
+    {
+     "w": "pla\u00eet.",
+     "start": 1.22,
+     "end": 1.5
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "C'est r\u00e9serv\u00e9! \u00c0 samedi midi. Bonne soir\u00e9e!",
+   "lang": "fr",
+   "file": "audio/dialogue/line4.mp3",
+   "dur": 2.926,
+   "words": [
+    {
+     "w": "C",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "w": "'est",
+     "start": 0.18,
+     "end": 0.24
+    },
+    {
+     "w": "r\u00e9serv\u00e9.",
+     "start": 0.24,
+     "end": 0.76
+    },
+    {
+     "w": "\u00c0",
+     "start": 1.0,
+     "end": 1.24
+    },
+    {
+     "w": "samedi",
+     "start": 1.24,
+     "end": 1.58
+    },
+    {
+     "w": "-midi.",
+     "start": 1.58,
+     "end": 1.86
+    },
+    {
+     "w": "Bonne",
+     "start": 2.2,
+     "end": 2.42
+    },
+    {
+     "w": "soir\u00e9e",
+     "start": 2.42,
+     "end": 2.72
+    },
+    {
+     "w": "!",
+     "start": 2.72,
+     "end": 2.86
+    }
+   ]
+  }
+ ]
+}

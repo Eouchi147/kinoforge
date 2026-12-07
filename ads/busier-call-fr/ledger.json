@@ -1,0 +1,54 @@
+{
+ "cap": 0.6,
+ "total": 0.02472,
+ "by_seat": {
+  "voice": 0.02472
+ },
+ "calls": [
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 0",
+   "usd": 0.0088,
+   "s": 2.5,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 1",
+   "usd": 0.00544,
+   "s": 1.7,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 2",
+   "usd": 0.00376,
+   "s": 1.4,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 3",
+   "usd": 0.00328,
+   "s": 1.1,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 4",
+   "usd": 0.00344,
+   "s": 1.1,
+   "ok": true,
+   "note": "estimated from characters"
+  }
+ ]
+}
