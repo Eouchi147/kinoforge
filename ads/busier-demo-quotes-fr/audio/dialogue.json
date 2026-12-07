@@ -108,7 +108,8 @@
      "start": 7.2,
      "end": 7.34
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -198,7 +199,8 @@
      "start": 4.14,
      "end": 4.38
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -298,7 +300,8 @@
      "start": 5.5,
      "end": 5.58
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -333,7 +336,8 @@
      "start": 1.94,
      "end": 2.38
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -403,45 +407,41 @@
      "start": 3.22,
      "end": 3.42
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
    "voice": "chris",
-   "text": "Marc Dubois, 9 croissant Birch.",
+   "text": "Marc Dubois, neuf croissant Birch.",
    "lang": "fr",
    "file": "audio/dialogue/line5.mp3",
-   "dur": 2.194,
+   "dur": 2.273,
    "words": [
     {
      "w": "Marc",
      "start": 0.0,
-     "end": 0.24
+     "end": 0.26
     },
     {
-     "w": "de",
-     "start": 0.24,
-     "end": 0.34
+     "w": "Dubois,",
+     "start": 0.26,
+     "end": 0.74
     },
     {
-     "w": "Bois,",
-     "start": 0.34,
-     "end": 0.62
+     "w": "Neuf",
+     "start": 0.92,
+     "end": 1.26
     },
     {
-     "w": "9",
-     "start": 0.74,
-     "end": 0.96
-    },
-    {
-     "w": "croissant",
-     "start": 0.96,
-     "end": 1.6
+     "w": "-Croissant",
+     "start": 1.26,
+     "end": 1.62
     },
     {
      "w": "Birch.",
-     "start": 1.6,
-     "end": 2.1
+     "start": 1.62,
+     "end": 2.16
     }
    ]
   },
@@ -488,135 +488,176 @@
      "start": 1.32,
      "end": 1.64
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
    "voice": "chris",
-   "text": "905 555 0117.",
+   "text": "neuf z\u00e9ro cinq, cinq cinq cinq, z\u00e9ro un un sept.",
    "lang": "fr",
    "file": "audio/dialogue/line7.mp3",
-   "dur": 4.441,
+   "dur": 4.676,
    "words": [
     {
-     "w": "905",
+     "w": "9",
      "start": 0.0,
-     "end": 0.8
+     "end": 0.2
     },
     {
-     "w": "-555",
-     "start": 0.8,
-     "end": 1.9
+     "w": "0",
+     "start": 0.2,
+     "end": 0.48
     },
     {
-     "w": "-0117.",
-     "start": 1.9,
-     "end": 4.24
+     "w": "5",
+     "start": 0.48,
+     "end": 0.92
+    },
+    {
+     "w": "5",
+     "start": 0.92,
+     "end": 1.58
+    },
+    {
+     "w": "5",
+     "start": 1.58,
+     "end": 2.1
+    },
+    {
+     "w": "5",
+     "start": 2.1,
+     "end": 2.56
+    },
+    {
+     "w": "0",
+     "start": 2.56,
+     "end": 3.4
+    },
+    {
+     "w": "1",
+     "start": 3.4,
+     "end": 3.84
+    },
+    {
+     "w": "1",
+     "start": 3.84,
+     "end": 4.14
+    },
+    {
+     "w": "7",
+     "start": 4.14,
+     "end": 4.42
     }
    ]
   },
   {
    "who": "ai",
    "voice": "matilda",
-   "text": "Merci, Marc. Une visite pour la soumission du patio, mardi \u00e0 seize heures, au 9 croissant Birch. Je la r\u00e9serve?",
+   "text": "Merci, Marc. Une visite pour la soumission du patio, mardi \u00e0 seize heures, au neuf croissant Birch. Je la r\u00e9serve?",
    "lang": "fr",
    "file": "audio/dialogue/line8.mp3",
-   "dur": 7.314,
+   "dur": 7.001,
    "words": [
     {
      "w": "Merci",
      "start": 0.0,
-     "end": 0.34
+     "end": 0.28
     },
     {
      "w": "Marc.",
-     "start": 0.34,
-     "end": 0.74
+     "start": 0.28,
+     "end": 0.64
     },
     {
      "w": "Une",
-     "start": 1.46,
-     "end": 1.58
+     "start": 1.44,
+     "end": 1.54
     },
     {
      "w": "visite",
-     "start": 1.58,
-     "end": 1.98
+     "start": 1.54,
+     "end": 1.96
     },
     {
      "w": "pour",
-     "start": 1.98,
-     "end": 2.12
+     "start": 1.96,
+     "end": 2.1
     },
     {
      "w": "la",
-     "start": 2.12,
-     "end": 2.24
+     "start": 2.1,
+     "end": 2.22
     },
     {
      "w": "soumission",
-     "start": 2.24,
-     "end": 2.64
+     "start": 2.22,
+     "end": 2.56
     },
     {
      "w": "du",
-     "start": 2.64,
-     "end": 2.84
+     "start": 2.56,
+     "end": 2.74
     },
     {
      "w": "patio,",
-     "start": 2.84,
-     "end": 3.1
+     "start": 2.74,
+     "end": 3.02
     },
     {
      "w": "mardi",
-     "start": 3.66,
-     "end": 3.98
+     "start": 3.42,
+     "end": 3.78
     },
     {
      "w": "\u00e0",
-     "start": 3.98,
-     "end": 4.1
+     "start": 3.78,
+     "end": 3.92
     },
     {
      "w": "16h,",
-     "start": 4.1,
-     "end": 4.62
+     "start": 3.92,
+     "end": 4.42
     },
     {
      "w": "au",
-     "start": 4.88,
-     "end": 4.96
+     "start": 4.66,
+     "end": 4.72
     },
     {
      "w": "9",
-     "start": 4.96,
-     "end": 5.2
+     "start": 4.72,
+     "end": 4.94
     },
     {
      "w": "croissant",
-     "start": 5.2,
-     "end": 5.54
+     "start": 4.94,
+     "end": 5.26
     },
     {
-     "w": "Birch.",
-     "start": 5.54,
-     "end": 5.98
+     "w": "Burge.",
+     "start": 5.26,
+     "end": 5.72
     },
     {
      "w": "Je",
-     "start": 6.32,
-     "end": 6.62
+     "start": 6.04,
+     "end": 6.24
     },
     {
      "w": "la",
-     "start": 6.62,
-     "end": 6.74
+     "start": 6.24,
+     "end": 6.38
     },
     {
-     "w": "r\u00e9serve.",
-     "start": 6.74,
-     "end": 7.16
+     "w": "r\u00e9serve",
+     "start": 6.38,
+     "end": 6.8
+    },
+    {
+     "w": "?",
+     "start": 6.8,
+     "end": 6.94
     }
    ]
   },
@@ -658,7 +699,8 @@
      "start": 1.24,
      "end": 1.42
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -703,7 +745,8 @@
      "start": 1.7,
      "end": 1.9
     }
-   ]
+   ],
+   "reused": true
   }
  ]
 }
