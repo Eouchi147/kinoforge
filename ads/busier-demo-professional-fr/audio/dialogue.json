@@ -108,7 +108,8 @@
      "start": 6.76,
      "end": 6.94
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -203,7 +204,8 @@
      "start": 3.9,
      "end": 4.38
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -303,7 +305,8 @@
      "start": 5.12,
      "end": 5.18
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -343,7 +346,8 @@
      "start": 0.96,
      "end": 1.28
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -408,7 +412,8 @@
      "start": 2.72,
      "end": 3.22
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -458,7 +463,8 @@
      "start": 2.4,
      "end": 2.94
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -508,30 +514,61 @@
      "start": 1.56,
      "end": 1.66
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
    "voice": "laura",
-   "text": "289 555 0154.",
+   "text": "deux huit neuf, cinq cinq cinq, z\u00e9ro un cinq quatre.",
    "lang": "fr",
    "file": "audio/dialogue/line7.mp3",
    "dur": 3.866,
    "words": [
     {
-     "w": "289",
+     "w": "Duit,",
      "start": 0.0,
-     "end": 0.78
+     "end": 0.46
     },
     {
-     "w": "-555",
-     "start": 0.78,
-     "end": 1.98
+     "w": "Neuf,",
+     "start": 0.64,
+     "end": 1.1
     },
     {
-     "w": "-0154.",
-     "start": 1.98,
-     "end": 3.6
+     "w": "Sank",
+     "start": 1.38,
+     "end": 1.5
+    },
+    {
+     "w": "Sank",
+     "start": 1.5,
+     "end": 1.74
+    },
+    {
+     "w": "Sank,",
+     "start": 1.74,
+     "end": 2.1
+    },
+    {
+     "w": "Zero",
+     "start": 2.26,
+     "end": 2.56
+    },
+    {
+     "w": "R,",
+     "start": 2.56,
+     "end": 2.92
+    },
+    {
+     "w": "Sank",
+     "start": 3.16,
+     "end": 3.4
+    },
+    {
+     "w": "Gap.",
+     "start": 3.4,
+     "end": 3.72
     }
    ]
   },
@@ -603,7 +640,8 @@
      "start": 4.28,
      "end": 4.38
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -638,7 +676,8 @@
      "start": 0.7,
      "end": 1.04
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -683,7 +722,8 @@
      "start": 2.08,
      "end": 2.48
     }
-   ]
+   ],
+   "reused": true
   }
  ]
 }
