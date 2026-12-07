@@ -1,0 +1,997 @@
+{
+ "duration": 55.901,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.53,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.55,
+   "end": 1.67,
+   "beat": 0
+  },
+  {
+   "w": "am",
+   "start": 1.66,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.82,
+   "end": 1.94,
+   "beat": 0
+  },
+  {
+   "w": "locksmith.",
+   "start": 1.9,
+   "end": 2.79,
+   "beat": 0
+  },
+  {
+   "w": "My",
+   "start": 2.81,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "personal",
+   "start": 3.02,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "cell",
+   "start": 3.34,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 3.66,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 3.9,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 4.06,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "my",
+   "start": 4.22,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "website.",
+   "start": 4.38,
+   "end": 4.98,
+   "beat": 0
+  },
+  {
+   "w": "Should",
+   "start": 5.0,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.18,
+   "end": 5.3,
+   "beat": 0
+  },
+  {
+   "w": "take",
+   "start": 5.295,
+   "end": 5.425,
+   "beat": 0
+  },
+  {
+   "w": "it",
+   "start": 5.445,
+   "end": 5.565,
+   "beat": 0
+  },
+  {
+   "w": "off?",
+   "start": 5.545,
+   "end": 6.19,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 6.21,
+   "end": 6.48,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 6.5,
+   "end": 7.2,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 7.22,
+   "end": 7.355,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 7.375,
+   "end": 7.495,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 7.5,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 7.66,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 7.9,
+   "end": 8.76,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 8.78,
+   "end": 9.16,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 9.18,
+   "end": 9.94,
+   "beat": 2
+  },
+  {
+   "w": "keep",
+   "start": 9.96,
+   "end": 10.26,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 10.28,
+   "end": 10.79,
+   "beat": 2
+  },
+  {
+   "w": "Every",
+   "start": 10.81,
+   "end": 11.061,
+   "beat": 2
+  },
+  {
+   "w": "customer",
+   "start": 11.081,
+   "end": 11.621,
+   "beat": 2
+  },
+  {
+   "w": "reaches",
+   "start": 11.641,
+   "end": 11.935,
+   "beat": 2
+  },
+  {
+   "w": "you.",
+   "start": 11.955,
+   "end": 12.52,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 12.54,
+   "end": 12.661,
+   "beat": 2
+  },
+  {
+   "w": "so",
+   "start": 12.681,
+   "end": 12.816,
+   "beat": 2
+  },
+  {
+   "w": "does",
+   "start": 12.836,
+   "end": 12.966,
+   "beat": 2
+  },
+  {
+   "w": "every",
+   "start": 12.986,
+   "end": 13.141,
+   "beat": 2
+  },
+  {
+   "w": "sales",
+   "start": 13.161,
+   "end": 13.55,
+   "beat": 2
+  },
+  {
+   "w": "call.",
+   "start": 13.57,
+   "end": 14.04,
+   "beat": 2
+  },
+  {
+   "w": "At",
+   "start": 14.06,
+   "end": 14.26,
+   "beat": 2
+  },
+  {
+   "w": "dinner.",
+   "start": 14.28,
+   "end": 14.91,
+   "beat": 2
+  },
+  {
+   "w": "On",
+   "start": 14.93,
+   "end": 15.141,
+   "beat": 2
+  },
+  {
+   "w": "Sunday.",
+   "start": 15.161,
+   "end": 16.09,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 16.11,
+   "end": 16.501,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 16.521,
+   "end": 17.03,
+   "beat": 3
+  },
+  {
+   "w": "take",
+   "start": 17.05,
+   "end": 17.221,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 17.241,
+   "end": 17.381,
+   "beat": 3
+  },
+  {
+   "w": "off,",
+   "start": 17.401,
+   "end": 17.87,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 17.89,
+   "end": 18.122,
+   "beat": 3
+  },
+  {
+   "w": "use",
+   "start": 18.142,
+   "end": 18.362,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 18.382,
+   "end": 18.502,
+   "beat": 3
+  },
+  {
+   "w": "form.",
+   "start": 18.47,
+   "end": 19.03,
+   "beat": 3
+  },
+  {
+   "w": "Quiet.",
+   "start": 19.05,
+   "end": 19.96,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 19.98,
+   "end": 20.13,
+   "beat": 3
+  },
+  {
+   "w": "someone",
+   "start": 20.15,
+   "end": 20.522,
+   "beat": 3
+  },
+  {
+   "w": "locked",
+   "start": 20.542,
+   "end": 20.842,
+   "beat": 3
+  },
+  {
+   "w": "out",
+   "start": 20.862,
+   "end": 21.002,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 21.022,
+   "end": 21.142,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 21.102,
+   "end": 21.222,
+   "beat": 3
+  },
+  {
+   "w": "snow",
+   "start": 21.202,
+   "end": 21.562,
+   "beat": 3
+  },
+  {
+   "w": "will",
+   "start": 21.582,
+   "end": 21.802,
+   "beat": 3
+  },
+  {
+   "w": "not",
+   "start": 21.822,
+   "end": 22.042,
+   "beat": 3
+  },
+  {
+   "w": "fill",
+   "start": 22.062,
+   "end": 22.362,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 22.382,
+   "end": 22.53,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 22.55,
+   "end": 22.72,
+   "beat": 3
+  },
+  {
+   "w": "form.",
+   "start": 22.74,
+   "end": 23.46,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 23.48,
+   "end": 24.042,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 24.062,
+   "end": 24.52,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 24.54,
+   "end": 24.682,
+   "beat": 4
+  },
+  {
+   "w": "business",
+   "start": 24.702,
+   "end": 25.162,
+   "beat": 4
+  },
+  {
+   "w": "number",
+   "start": 25.182,
+   "end": 25.402,
+   "beat": 4
+  },
+  {
+   "w": "that",
+   "start": 25.422,
+   "end": 25.562,
+   "beat": 4
+  },
+  {
+   "w": "answers",
+   "start": 25.582,
+   "end": 26.042,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 26.062,
+   "end": 26.282,
+   "beat": 4
+  },
+  {
+   "w": "time.",
+   "start": 26.302,
+   "end": 27.16,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 27.18,
+   "end": 27.303,
+   "beat": 4
+  },
+  {
+   "w": "takes",
+   "start": 27.323,
+   "end": 27.543,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 27.563,
+   "end": 27.703,
+   "beat": 4
+  },
+  {
+   "w": "details,",
+   "start": 27.723,
+   "end": 28.52,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 28.54,
+   "end": 28.66,
+   "beat": 4
+  },
+  {
+   "w": "puts",
+   "start": 28.64,
+   "end": 28.903,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 28.923,
+   "end": 29.043,
+   "beat": 4
+  },
+  {
+   "w": "urgent",
+   "start": 29.05,
+   "end": 29.543,
+   "beat": 4
+  },
+  {
+   "w": "calls",
+   "start": 29.563,
+   "end": 29.863,
+   "beat": 4
+  },
+  {
+   "w": "through",
+   "start": 29.883,
+   "end": 30.095,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 30.115,
+   "end": 30.235,
+   "beat": 4
+  },
+  {
+   "w": "you.",
+   "start": 30.215,
+   "end": 30.82,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 30.84,
+   "end": 31.063,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 31.083,
+   "end": 31.203,
+   "beat": 5
+  },
+  {
+   "w": "customer",
+   "start": 31.183,
+   "end": 31.623,
+   "beat": 5
+  },
+  {
+   "w": "locked",
+   "start": 31.643,
+   "end": 32.023,
+   "beat": 5
+  },
+  {
+   "w": "out",
+   "start": 32.043,
+   "end": 32.185,
+   "beat": 5
+  },
+  {
+   "w": "gets",
+   "start": 32.205,
+   "end": 32.335,
+   "beat": 5
+  },
+  {
+   "w": "you.",
+   "start": 32.355,
+   "end": 32.89,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 32.91,
+   "end": 33.03,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 33.01,
+   "end": 33.13,
+   "beat": 5
+  },
+  {
+   "w": "sales",
+   "start": 33.11,
+   "end": 33.463,
+   "beat": 5
+  },
+  {
+   "w": "call",
+   "start": 33.483,
+   "end": 33.703,
+   "beat": 5
+  },
+  {
+   "w": "gets",
+   "start": 33.723,
+   "end": 33.943,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 33.963,
+   "end": 34.083,
+   "beat": 5
+  },
+  {
+   "w": "polite",
+   "start": 34.043,
+   "end": 34.423,
+   "beat": 5
+  },
+  {
+   "w": "answer,",
+   "start": 34.443,
+   "end": 34.96,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 34.98,
+   "end": 35.223,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 35.243,
+   "end": 35.383,
+   "beat": 5
+  },
+  {
+   "w": "evening.",
+   "start": 35.403,
+   "end": 36.23,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 36.25,
+   "end": 36.476,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 36.496,
+   "end": 37.1,
+   "beat": 6
+  },
+  {
+   "w": "be",
+   "start": 37.12,
+   "end": 37.436,
+   "beat": 6
+  },
+  {
+   "w": "easy",
+   "start": 37.456,
+   "end": 37.756,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 37.776,
+   "end": 37.916,
+   "beat": 6
+  },
+  {
+   "w": "reach",
+   "start": 37.936,
+   "end": 38.156,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 38.176,
+   "end": 38.316,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 38.336,
+   "end": 38.476,
+   "beat": 6
+  },
+  {
+   "w": "urgent,",
+   "start": 38.496,
+   "end": 39.036,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 39.056,
+   "end": 39.276,
+   "beat": 6
+  },
+  {
+   "w": "protected",
+   "start": 39.296,
+   "end": 39.756,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 39.776,
+   "end": 39.916,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 39.936,
+   "end": 40.076,
+   "beat": 6
+  },
+  {
+   "w": "rest.",
+   "start": 40.096,
+   "end": 40.85,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 40.87,
+   "end": 40.996,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 41.016,
+   "end": 41.196,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 41.216,
+   "end": 41.356,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 41.376,
+   "end": 41.756,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 41.776,
+   "end": 42.43,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 42.45,
+   "end": 42.57,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 42.55,
+   "end": 42.67,
+   "beat": 7
+  },
+  {
+   "w": "locksmith,",
+   "start": 42.61,
+   "end": 43.44,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 43.46,
+   "end": 44.089,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 44.109,
+   "end": 44.249,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 44.269,
+   "end": 44.57,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 44.59,
+   "end": 45.22,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 45.24,
+   "end": 45.369,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 45.389,
+   "end": 45.769,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 45.789,
+   "end": 46.329,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 46.349,
+   "end": 46.489,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 46.509,
+   "end": 46.889,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 46.909,
+   "end": 47.129,
+   "beat": 7
+  },
+  {
+   "w": "call",
+   "start": 47.149,
+   "end": 47.359,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 47.379,
+   "end": 47.499,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.479,
+   "end": 47.609,
+   "beat": 7
+  },
+  {
+   "w": "business's",
+   "start": 47.629,
+   "end": 48.169,
+   "beat": 7
+  },
+  {
+   "w": "name,",
+   "start": 48.189,
+   "end": 48.59,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 48.61,
+   "end": 48.969,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 48.989,
+   "end": 49.12,
+   "beat": 7
+  },
+  {
+   "w": "work,",
+   "start": 49.14,
+   "end": 49.56,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 49.58,
+   "end": 49.7,
+   "beat": 7
+  },
+  {
+   "w": "puts",
+   "start": 49.709,
+   "end": 49.95,
+   "beat": 7
+  },
+  {
+   "w": "urgent",
+   "start": 49.97,
+   "end": 50.329,
+   "beat": 7
+  },
+  {
+   "w": "calls",
+   "start": 50.349,
+   "end": 50.57,
+   "beat": 7
+  },
+  {
+   "w": "through",
+   "start": 50.59,
+   "end": 50.795,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 50.815,
+   "end": 50.935,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 50.915,
+   "end": 51.45,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.47,
+   "end": 52.67,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.21
+  },
+  {
+   "i": 1,
+   "start": 6.21,
+   "word0": 20,
+   "v": {},
+   "end": 8.78
+  },
+  {
+   "i": 2,
+   "start": 8.78,
+   "word0": 27,
+   "v": {},
+   "end": 16.11
+  },
+  {
+   "i": 3,
+   "start": 16.11,
+   "word0": 45,
+   "v": {},
+   "end": 23.48
+  },
+  {
+   "i": 4,
+   "start": 23.48,
+   "word0": 68,
+   "v": {},
+   "end": 30.84
+  },
+  {
+   "i": 5,
+   "start": 30.84,
+   "word0": 89,
+   "v": {},
+   "end": 36.25
+  },
+  {
+   "i": 6,
+   "start": 36.25,
+   "word0": 107,
+   "v": {},
+   "end": 40.87
+  },
+  {
+   "i": 7,
+   "start": 40.87,
+   "word0": 121,
+   "v": {},
+   "end": 53.101
+  }
+ ],
+ "hook": "An owner asks: I am a locksmith. My personal cell number is on my website. Should I take it off?",
+ "series": "Owner asks",
+ "title": "My own cell number",
+ "end": {}
+}

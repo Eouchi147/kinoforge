@@ -1,0 +1,136 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a small training studio. Everyone says I should post every day."
+    },
+    {
+     "at": "@b0:Do",
+     "side": "in",
+     "text": "Do I have to?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: post every day.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "You stay visible",
+        "at": "@b2:You"
+       }
+      ],
+      "cons": [
+       {
+        "text": "your evenings go to your phone, and it shows",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: stop posting.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Quiet evenings",
+        "at": "@b3:Quiet"
+       }
+      ],
+      "cons": [
+       {
+        "text": "an account that went silent in March looks closed",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: a rhythm you can keep.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Once a week",
+        "at": "@b4:Once"
+       },
+       {
+        "text": "Real clients, real sessions",
+        "at": "@b4:Real"
+       },
+       {
+        "text": "every post points to one page",
+        "at": "@b4:every"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then the page does the work. Your hours, your prices, a way to book. It never goes stale."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@post",
+   "to": "@somewhere",
+   "key": [
+    "somewhere"
+   ],
+   "size": 80,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@time"
+    },
+    {
+     "from": "@and#2",
+     "to": "@times"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

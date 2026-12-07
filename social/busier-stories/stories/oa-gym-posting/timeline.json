@@ -1,0 +1,949 @@
+{
+ "duration": 61.21,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.54,
+   "end": 0.81,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.83,
+   "end": 1.62,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.64,
+   "end": 1.76,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.74,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.98,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "small",
+   "start": 2.14,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "training",
+   "start": 2.46,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "studio.",
+   "start": 2.94,
+   "end": 3.66,
+   "beat": 0
+  },
+  {
+   "w": "Everyone",
+   "start": 3.68,
+   "end": 4.13,
+   "beat": 0
+  },
+  {
+   "w": "says",
+   "start": 4.15,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 4.38,
+   "end": 4.5,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 4.5,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "post",
+   "start": 4.7,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 5.1,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "day.",
+   "start": 5.42,
+   "end": 5.99,
+   "beat": 0
+  },
+  {
+   "w": "Do",
+   "start": 6.01,
+   "end": 6.2,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 6.22,
+   "end": 6.36,
+   "beat": 0
+  },
+  {
+   "w": "have",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 0
+  },
+  {
+   "w": "to?",
+   "start": 6.54,
+   "end": 7.46,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 7.48,
+   "end": 7.76,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 7.78,
+   "end": 8.53,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 8.55,
+   "end": 8.72,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.74,
+   "end": 8.88,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 8.9,
+   "end": 9.12,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 9.14,
+   "end": 9.44,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 9.46,
+   "end": 10.63,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 10.65,
+   "end": 11.04,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 11.06,
+   "end": 11.65,
+   "beat": 2
+  },
+  {
+   "w": "post",
+   "start": 11.67,
+   "end": 12.16,
+   "beat": 2
+  },
+  {
+   "w": "every",
+   "start": 12.18,
+   "end": 12.4,
+   "beat": 2
+  },
+  {
+   "w": "day.",
+   "start": 12.42,
+   "end": 12.9,
+   "beat": 2
+  },
+  {
+   "w": "You",
+   "start": 12.92,
+   "end": 13.13,
+   "beat": 2
+  },
+  {
+   "w": "stay",
+   "start": 13.15,
+   "end": 13.36,
+   "beat": 2
+  },
+  {
+   "w": "visible.",
+   "start": 13.38,
+   "end": 14.1,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 14.12,
+   "end": 14.24,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 14.26,
+   "end": 14.4,
+   "beat": 2
+  },
+  {
+   "w": "evenings",
+   "start": 14.42,
+   "end": 14.88,
+   "beat": 2
+  },
+  {
+   "w": "go",
+   "start": 14.9,
+   "end": 15.04,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 15.06,
+   "end": 15.21,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 15.23,
+   "end": 15.36,
+   "beat": 2
+  },
+  {
+   "w": "phone,",
+   "start": 15.38,
+   "end": 15.77,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 15.79,
+   "end": 15.92,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 15.94,
+   "end": 16.16,
+   "beat": 2
+  },
+  {
+   "w": "shows.",
+   "start": 16.18,
+   "end": 17.22,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 17.24,
+   "end": 17.755,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 17.775,
+   "end": 18.31,
+   "beat": 3
+  },
+  {
+   "w": "stop",
+   "start": 18.33,
+   "end": 18.714,
+   "beat": 3
+  },
+  {
+   "w": "posting.",
+   "start": 18.734,
+   "end": 19.4,
+   "beat": 3
+  },
+  {
+   "w": "Quiet",
+   "start": 19.42,
+   "end": 19.914,
+   "beat": 3
+  },
+  {
+   "w": "evenings.",
+   "start": 19.934,
+   "end": 20.65,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 20.67,
+   "end": 20.794,
+   "beat": 3
+  },
+  {
+   "w": "an",
+   "start": 20.814,
+   "end": 20.954,
+   "beat": 3
+  },
+  {
+   "w": "account",
+   "start": 20.974,
+   "end": 21.274,
+   "beat": 3
+  },
+  {
+   "w": "that",
+   "start": 21.294,
+   "end": 21.434,
+   "beat": 3
+  },
+  {
+   "w": "went",
+   "start": 21.454,
+   "end": 21.674,
+   "beat": 3
+  },
+  {
+   "w": "silent",
+   "start": 21.694,
+   "end": 22.074,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 22.094,
+   "end": 22.234,
+   "beat": 3
+  },
+  {
+   "w": "March",
+   "start": 22.254,
+   "end": 22.714,
+   "beat": 3
+  },
+  {
+   "w": "looks",
+   "start": 22.734,
+   "end": 23.07,
+   "beat": 3
+  },
+  {
+   "w": "closed.",
+   "start": 23.09,
+   "end": 24.19,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 24.21,
+   "end": 24.665,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 24.685,
+   "end": 25.28,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 25.3,
+   "end": 25.42,
+   "beat": 4
+  },
+  {
+   "w": "rhythm",
+   "start": 25.414,
+   "end": 25.86,
+   "beat": 4
+  },
+  {
+   "w": "you",
+   "start": 25.88,
+   "end": 26.0,
+   "beat": 4
+  },
+  {
+   "w": "can",
+   "start": 26.005,
+   "end": 26.125,
+   "beat": 4
+  },
+  {
+   "w": "keep.",
+   "start": 26.13,
+   "end": 26.74,
+   "beat": 4
+  },
+  {
+   "w": "Once",
+   "start": 26.76,
+   "end": 27.015,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 27.035,
+   "end": 27.155,
+   "beat": 4
+  },
+  {
+   "w": "week.",
+   "start": 27.11,
+   "end": 27.7,
+   "beat": 4
+  },
+  {
+   "w": "Real",
+   "start": 27.72,
+   "end": 28.034,
+   "beat": 4
+  },
+  {
+   "w": "clients,",
+   "start": 28.054,
+   "end": 28.68,
+   "beat": 4
+  },
+  {
+   "w": "real",
+   "start": 28.7,
+   "end": 29.074,
+   "beat": 4
+  },
+  {
+   "w": "sessions.",
+   "start": 29.094,
+   "end": 29.81,
+   "beat": 4
+  },
+  {
+   "w": "And",
+   "start": 29.83,
+   "end": 30.034,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 30.054,
+   "end": 30.354,
+   "beat": 4
+  },
+  {
+   "w": "post",
+   "start": 30.374,
+   "end": 30.79,
+   "beat": 4
+  },
+  {
+   "w": "points",
+   "start": 30.81,
+   "end": 31.154,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 31.174,
+   "end": 31.314,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 31.334,
+   "end": 31.634,
+   "beat": 4
+  },
+  {
+   "w": "page.",
+   "start": 31.654,
+   "end": 32.38,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 32.4,
+   "end": 32.67,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 32.69,
+   "end": 32.83,
+   "beat": 5
+  },
+  {
+   "w": "page",
+   "start": 32.85,
+   "end": 33.125,
+   "beat": 5
+  },
+  {
+   "w": "does",
+   "start": 33.145,
+   "end": 33.275,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 33.295,
+   "end": 33.415,
+   "beat": 5
+  },
+  {
+   "w": "work.",
+   "start": 33.42,
+   "end": 34.04,
+   "beat": 5
+  },
+  {
+   "w": "Your",
+   "start": 34.06,
+   "end": 34.27,
+   "beat": 5
+  },
+  {
+   "w": "hours,",
+   "start": 34.29,
+   "end": 34.91,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 34.93,
+   "end": 35.12,
+   "beat": 5
+  },
+  {
+   "w": "prices,",
+   "start": 35.14,
+   "end": 35.81,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 35.83,
+   "end": 35.95,
+   "beat": 5
+  },
+  {
+   "w": "way",
+   "start": 35.97,
+   "end": 36.09,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 36.1,
+   "end": 36.22,
+   "beat": 5
+  },
+  {
+   "w": "book.",
+   "start": 36.2,
+   "end": 36.82,
+   "beat": 5
+  },
+  {
+   "w": "It",
+   "start": 36.84,
+   "end": 37.07,
+   "beat": 5
+  },
+  {
+   "w": "never",
+   "start": 37.09,
+   "end": 37.39,
+   "beat": 5
+  },
+  {
+   "w": "goes",
+   "start": 37.41,
+   "end": 37.71,
+   "beat": 5
+  },
+  {
+   "w": "stale.",
+   "start": 37.73,
+   "end": 38.69,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 38.71,
+   "end": 38.83,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 38.81,
+   "end": 39.54,
+   "beat": 6
+  },
+  {
+   "w": "post",
+   "start": 39.56,
+   "end": 39.99,
+   "beat": 6
+  },
+  {
+   "w": "less,",
+   "start": 40.01,
+   "end": 40.52,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 40.54,
+   "end": 40.711,
+   "beat": 6
+  },
+  {
+   "w": "make",
+   "start": 40.731,
+   "end": 40.95,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 40.97,
+   "end": 41.27,
+   "beat": 6
+  },
+  {
+   "w": "post",
+   "start": 41.29,
+   "end": 41.67,
+   "beat": 6
+  },
+  {
+   "w": "lead",
+   "start": 41.69,
+   "end": 42.115,
+   "beat": 6
+  },
+  {
+   "w": "somewhere.",
+   "start": 42.135,
+   "end": 43.18,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 43.2,
+   "end": 43.32,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 43.33,
+   "end": 43.51,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 43.53,
+   "end": 43.67,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 43.69,
+   "end": 44.27,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 44.29,
+   "end": 44.86,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 44.88,
+   "end": 45.0,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 44.98,
+   "end": 45.11,
+   "beat": 7
+  },
+  {
+   "w": "training",
+   "start": 45.13,
+   "end": 45.52,
+   "beat": 7
+  },
+  {
+   "w": "studio,",
+   "start": 45.54,
+   "end": 46.07,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 46.09,
+   "end": 46.71,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 46.73,
+   "end": 46.87,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 46.89,
+   "end": 47.11,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 47.13,
+   "end": 47.76,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.78,
+   "end": 48.1,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 48.12,
+   "end": 48.34,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 48.36,
+   "end": 48.99,
+   "beat": 7
+  },
+  {
+   "w": "where",
+   "start": 49.01,
+   "end": 49.14,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 49.16,
+   "end": 49.3,
+   "beat": 7
+  },
+  {
+   "w": "change",
+   "start": 49.32,
+   "end": 49.62,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 49.64,
+   "end": 49.78,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 49.8,
+   "end": 50.4,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 50.42,
+   "end": 51.16,
+   "beat": 7
+  },
+  {
+   "w": "prices",
+   "start": 51.18,
+   "end": 51.62,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 51.64,
+   "end": 51.82,
+   "beat": 7
+  },
+  {
+   "w": "photos",
+   "start": 51.84,
+   "end": 52.26,
+   "beat": 7
+  },
+  {
+   "w": "yourself,",
+   "start": 52.28,
+   "end": 52.87,
+   "beat": 7
+  },
+  {
+   "w": "any",
+   "start": 52.89,
+   "end": 53.16,
+   "beat": 7
+  },
+  {
+   "w": "time,",
+   "start": 53.18,
+   "end": 53.78,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 53.8,
+   "end": 54.02,
+   "beat": 7
+  },
+  {
+   "w": "online",
+   "start": 54.04,
+   "end": 54.42,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 54.44,
+   "end": 54.82,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 54.84,
+   "end": 54.98,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 55.0,
+   "end": 55.14,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 55.16,
+   "end": 55.47,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 55.49,
+   "end": 55.86,
+   "beat": 7
+  },
+  {
+   "w": "times.",
+   "start": 55.88,
+   "end": 56.56,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 56.58,
+   "end": 57.78,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.48
+  },
+  {
+   "i": 1,
+   "start": 7.48,
+   "word0": 20,
+   "v": {},
+   "end": 10.65
+  },
+  {
+   "i": 2,
+   "start": 10.65,
+   "word0": 27,
+   "v": {},
+   "end": 17.24
+  },
+  {
+   "i": 3,
+   "start": 17.24,
+   "word0": 45,
+   "v": {},
+   "end": 24.21
+  },
+  {
+   "i": 4,
+   "start": 24.21,
+   "word0": 61,
+   "v": {},
+   "end": 32.4
+  },
+  {
+   "i": 5,
+   "start": 32.4,
+   "word0": 82,
+   "v": {},
+   "end": 38.71
+  },
+  {
+   "i": 6,
+   "start": 38.71,
+   "word0": 100,
+   "v": {},
+   "end": 43.2
+  },
+  {
+   "i": 7,
+   "start": 43.2,
+   "word0": 110,
+   "v": {},
+   "end": 58.41
+  }
+ ],
+ "hook": "An owner asks: I run a small training studio. Everyone says I should post every day. Do I have to?",
+ "series": "Owner asks",
+ "title": "Post every day?",
+ "end": {}
+}

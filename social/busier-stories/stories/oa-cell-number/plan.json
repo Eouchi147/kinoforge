@@ -1,0 +1,132 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I am a locksmith. My personal cell number is on my website."
+    },
+    {
+     "at": "@b0:Should",
+     "side": "in",
+     "text": "Should I take it off?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: keep it.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Every customer reaches you",
+        "at": "@b2:Every"
+       }
+      ],
+      "cons": [
+       {
+        "text": "so does every sales call, at dinner, on Sunday",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: take it off, and use a form.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Quiet",
+        "at": "@b3:Quiet"
+       }
+      ],
+      "cons": [
+       {
+        "text": "someone locked out in the snow will not fill in a form",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: a business number that answers every time.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "It takes the details",
+        "at": "@b4:It"
+       },
+       {
+        "text": "puts the urgent calls through to you",
+        "at": "@b4:puts"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then the customer locked out gets you. And the sales call gets a polite answer, not your evening."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@be",
+   "to": "@rest",
+   "key": [
+    "urgent"
+   ],
+   "size": 76,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@an",
+     "to": "@work"
+    },
+    {
+     "from": "@and",
+     "to": "@you"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

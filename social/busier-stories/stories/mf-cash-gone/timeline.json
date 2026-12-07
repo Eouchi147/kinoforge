@@ -1,0 +1,842 @@
+{
+ "duration": 48.843,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.87,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.89,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 1.18,
+   "end": 2.01,
+   "beat": 0
+  },
+  {
+   "w": "Most",
+   "start": 2.03,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "Canadians",
+   "start": 2.22,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "have",
+   "start": 2.78,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "stopped",
+   "start": 2.94,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "using",
+   "start": 3.26,
+   "end": 3.49,
+   "beat": 0
+  },
+  {
+   "w": "cash.",
+   "start": 3.51,
+   "end": 4.16,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 4.18,
+   "end": 4.305,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 4.325,
+   "end": 4.445,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 4.4,
+   "end": 4.88,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 4.9,
+   "end": 5.52,
+   "beat": 1
+  },
+  {
+   "w": "Myth.",
+   "start": 5.54,
+   "end": 6.31,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 6.33,
+   "end": 6.47,
+   "beat": 3
+  },
+  {
+   "w": "2024,",
+   "start": 6.49,
+   "end": 7.53,
+   "beat": 3
+  },
+  {
+   "w": "only",
+   "start": 7.55,
+   "end": 8.112,
+   "beat": 3
+  },
+  {
+   "w": "11%",
+   "start": 8.132,
+   "end": 8.752,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 8.772,
+   "end": 8.892,
+   "beat": 3
+  },
+  {
+   "w": "Canadians",
+   "start": 8.852,
+   "end": 9.392,
+   "beat": 3
+  },
+  {
+   "w": "had",
+   "start": 9.412,
+   "end": 9.552,
+   "beat": 3
+  },
+  {
+   "w": "gone",
+   "start": 9.572,
+   "end": 9.792,
+   "beat": 3
+  },
+  {
+   "w": "cashless,",
+   "start": 9.812,
+   "end": 10.512,
+   "beat": 3
+  },
+  {
+   "w": "according",
+   "start": 10.532,
+   "end": 10.812,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 10.832,
+   "end": 10.952,
+   "beat": 3
+  },
+  {
+   "w": "Payments",
+   "start": 10.932,
+   "end": 11.37,
+   "beat": 3
+  },
+  {
+   "w": "Canada.",
+   "start": 11.39,
+   "end": 12.08,
+   "beat": 3
+  },
+  {
+   "w": "And",
+   "start": 12.1,
+   "end": 12.272,
+   "beat": 4
+  },
+  {
+   "w": "almost",
+   "start": 12.292,
+   "end": 12.592,
+   "beat": 4
+  },
+  {
+   "w": "half,",
+   "start": 12.612,
+   "end": 13.31,
+   "beat": 4
+  },
+  {
+   "w": "48%,",
+   "start": 13.33,
+   "end": 14.31,
+   "beat": 4
+  },
+  {
+   "w": "still",
+   "start": 14.33,
+   "end": 14.672,
+   "beat": 4
+  },
+  {
+   "w": "used",
+   "start": 14.692,
+   "end": 14.992,
+   "beat": 4
+  },
+  {
+   "w": "cash",
+   "start": 15.012,
+   "end": 15.312,
+   "beat": 4
+  },
+  {
+   "w": "often.",
+   "start": 15.332,
+   "end": 15.89,
+   "beat": 4
+  },
+  {
+   "w": "About",
+   "start": 15.91,
+   "end": 16.121,
+   "beat": 4
+  },
+  {
+   "w": "three",
+   "start": 16.141,
+   "end": 16.296,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 16.316,
+   "end": 16.436,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 16.441,
+   "end": 16.561,
+   "beat": 4
+  },
+  {
+   "w": "half",
+   "start": 16.52,
+   "end": 16.65,
+   "beat": 4
+  },
+  {
+   "w": "times",
+   "start": 16.67,
+   "end": 16.825,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 16.845,
+   "end": 16.965,
+   "beat": 4
+  },
+  {
+   "w": "week.",
+   "start": 16.92,
+   "end": 17.58,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 17.6,
+   "end": 17.72,
+   "beat": 5
+  },
+  {
+   "w": "cash",
+   "start": 17.721,
+   "end": 18.101,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 18.121,
+   "end": 18.261,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 18.281,
+   "end": 18.421,
+   "beat": 5
+  },
+  {
+   "w": "gone.",
+   "start": 18.441,
+   "end": 18.91,
+   "beat": 5
+  },
+  {
+   "w": "It",
+   "start": 18.93,
+   "end": 19.061,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 19.081,
+   "end": 19.221,
+   "beat": 5
+  },
+  {
+   "w": "just",
+   "start": 19.241,
+   "end": 19.381,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 19.401,
+   "end": 19.576,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 19.596,
+   "end": 19.716,
+   "beat": 5
+  },
+  {
+   "w": "only",
+   "start": 19.721,
+   "end": 19.941,
+   "beat": 5
+  },
+  {
+   "w": "way",
+   "start": 19.961,
+   "end": 20.181,
+   "beat": 5
+  },
+  {
+   "w": "any",
+   "start": 20.201,
+   "end": 20.34,
+   "beat": 5
+  },
+  {
+   "w": "more.",
+   "start": 20.36,
+   "end": 20.97,
+   "beat": 5
+  },
+  {
+   "w": "Tell",
+   "start": 20.99,
+   "end": 21.141,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 21.161,
+   "end": 21.381,
+   "beat": 6
+  },
+  {
+   "w": "how",
+   "start": 21.401,
+   "end": 21.541,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 21.561,
+   "end": 21.701,
+   "beat": 6
+  },
+  {
+   "w": "take",
+   "start": 21.721,
+   "end": 21.861,
+   "beat": 6
+  },
+  {
+   "w": "payment",
+   "start": 21.881,
+   "end": 22.301,
+   "beat": 6
+  },
+  {
+   "w": "before",
+   "start": 22.321,
+   "end": 22.501,
+   "beat": 6
+  },
+  {
+   "w": "they",
+   "start": 22.521,
+   "end": 22.661,
+   "beat": 6
+  },
+  {
+   "w": "show",
+   "start": 22.681,
+   "end": 22.91,
+   "beat": 6
+  },
+  {
+   "w": "up.",
+   "start": 22.93,
+   "end": 23.29,
+   "beat": 6
+  },
+  {
+   "w": "Cash,",
+   "start": 23.31,
+   "end": 24.291,
+   "beat": 6
+  },
+  {
+   "w": "card,",
+   "start": 24.311,
+   "end": 24.71,
+   "beat": 6
+  },
+  {
+   "w": "transfer.",
+   "start": 24.73,
+   "end": 25.77,
+   "beat": 6
+  },
+  {
+   "w": "On",
+   "start": 25.79,
+   "end": 25.971,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 25.991,
+   "end": 26.211,
+   "beat": 6
+  },
+  {
+   "w": "page,",
+   "start": 26.231,
+   "end": 26.83,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 26.85,
+   "end": 26.97,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 26.951,
+   "end": 27.091,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 27.111,
+   "end": 27.251,
+   "beat": 6
+  },
+  {
+   "w": "profile.",
+   "start": 27.271,
+   "end": 27.97,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 27.99,
+   "end": 28.131,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 28.151,
+   "end": 28.91,
+   "beat": 7
+  },
+  {
+   "w": "never",
+   "start": 28.93,
+   "end": 29.411,
+   "beat": 7
+  },
+  {
+   "w": "make",
+   "start": 29.431,
+   "end": 29.651,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 29.671,
+   "end": 29.791,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 29.751,
+   "end": 30.131,
+   "beat": 7
+  },
+  {
+   "w": "guess",
+   "start": 30.151,
+   "end": 30.415,
+   "beat": 7
+  },
+  {
+   "w": "how",
+   "start": 30.435,
+   "end": 30.555,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 30.56,
+   "end": 30.68,
+   "beat": 7
+  },
+  {
+   "w": "pay",
+   "start": 30.66,
+   "end": 30.78,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 30.785,
+   "end": 31.57,
+   "beat": 7
+  },
+  {
+   "w": "Does",
+   "start": 31.59,
+   "end": 31.71,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 31.71,
+   "end": 31.844,
+   "beat": 8
+  },
+  {
+   "w": "page",
+   "start": 31.864,
+   "end": 32.164,
+   "beat": 8
+  },
+  {
+   "w": "say",
+   "start": 32.184,
+   "end": 32.404,
+   "beat": 8
+  },
+  {
+   "w": "how",
+   "start": 32.424,
+   "end": 32.544,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 32.564,
+   "end": 32.684,
+   "beat": 8
+  },
+  {
+   "w": "pay",
+   "start": 32.664,
+   "end": 32.805,
+   "beat": 8
+  },
+  {
+   "w": "you?",
+   "start": 32.825,
+   "end": 33.48,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 33.5,
+   "end": 33.62,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 33.6,
+   "end": 33.72,
+   "beat": 8
+  },
+  {
+   "w": "local",
+   "start": 33.704,
+   "end": 34.004,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 34.024,
+   "end": 34.62,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 34.64,
+   "end": 35.204,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 35.224,
+   "end": 35.444,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 35.464,
+   "end": 35.684,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 35.704,
+   "end": 36.29,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 36.31,
+   "end": 36.53,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 36.55,
+   "end": 36.804,
+   "beat": 8
+  },
+  {
+   "w": "Business",
+   "start": 36.824,
+   "end": 37.204,
+   "beat": 8
+  },
+  {
+   "w": "Profile",
+   "start": 37.224,
+   "end": 37.684,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 37.704,
+   "end": 38.26,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 38.28,
+   "end": 38.404,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 38.424,
+   "end": 39.456,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 39.476,
+   "end": 40.04,
+   "beat": 8
+  },
+  {
+   "w": "areas",
+   "start": 40.06,
+   "end": 40.496,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 40.516,
+   "end": 40.656,
+   "beat": 8
+  },
+  {
+   "w": "photos,",
+   "start": 40.676,
+   "end": 41.34,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 41.36,
+   "end": 41.48,
+   "beat": 8
+  },
+  {
+   "w": "quotes",
+   "start": 41.476,
+   "end": 41.856,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 41.876,
+   "end": 41.996,
+   "beat": 8
+  },
+  {
+   "w": "invoices",
+   "start": 41.976,
+   "end": 42.496,
+   "beat": 8
+  },
+  {
+   "w": "made",
+   "start": 42.516,
+   "end": 42.665,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 42.685,
+   "end": 42.805,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 42.785,
+   "end": 42.905,
+   "beat": 8
+  },
+  {
+   "w": "minute,",
+   "start": 42.86,
+   "end": 43.31,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 43.33,
+   "end": 43.595,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 43.615,
+   "end": 43.745,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.765,
+   "end": 43.895,
+   "beat": 8
+  },
+  {
+   "w": "phone.",
+   "start": 43.915,
+   "end": 44.59,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 44.61,
+   "end": 45.683,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 4.18
+  },
+  {
+   "i": 1,
+   "start": 4.18,
+   "word0": 9,
+   "v": {},
+   "end": 5.54
+  },
+  {
+   "i": 2,
+   "start": 5.54,
+   "word0": 13,
+   "v": {},
+   "end": 6.33
+  },
+  {
+   "i": 3,
+   "start": 6.33,
+   "word0": 14,
+   "v": {},
+   "end": 12.1
+  },
+  {
+   "i": 4,
+   "start": 12.1,
+   "word0": 27,
+   "v": {},
+   "end": 17.6
+  },
+  {
+   "i": 5,
+   "start": 17.6,
+   "word0": 43,
+   "v": {},
+   "end": 20.99
+  },
+  {
+   "i": 6,
+   "start": 20.99,
+   "word0": 57,
+   "v": {},
+   "end": 27.99
+  },
+  {
+   "i": 7,
+   "start": 27.99,
+   "word0": 77,
+   "v": {},
+   "end": 31.59
+  },
+  {
+   "i": 8,
+   "start": 31.59,
+   "word0": 88,
+   "v": {},
+   "end": 46.043
+  }
+ ],
+ "hook": "Myth or fact? Most Canadians have stopped using cash.",
+ "series": "Myth or fact",
+ "title": "Nobody carries cash",
+ "end": {}
+}

@@ -1,0 +1,968 @@
+{
+ "duration": 62.595,
+ "words": [
+  {
+   "w": "This",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "deck",
+   "start": 0.54,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "builder",
+   "start": 0.86,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "does",
+   "start": 1.34,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "beautiful",
+   "start": 1.5,
+   "end": 2.02,
+   "beat": 0
+  },
+  {
+   "w": "work.",
+   "start": 2.04,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "Search",
+   "start": 2.78,
+   "end": 3.06,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 3.08,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "it,",
+   "start": 3.26,
+   "end": 3.41,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 3.43,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "you",
+   "start": 3.66,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "would",
+   "start": 3.82,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "never",
+   "start": 4.06,
+   "end": 4.26,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 4.28,
+   "end": 5.06,
+   "beat": 0
+  },
+  {
+   "w": "Three",
+   "start": 5.08,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "fixes.",
+   "start": 5.42,
+   "end": 6.42,
+   "beat": 0
+  },
+  {
+   "w": "Problem",
+   "start": 6.44,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "one.",
+   "start": 6.86,
+   "end": 7.6,
+   "beat": 1
+  },
+  {
+   "w": "In",
+   "start": 7.62,
+   "end": 7.74,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.74,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "search",
+   "start": 7.9,
+   "end": 8.195,
+   "beat": 1
+  },
+  {
+   "w": "results,",
+   "start": 8.215,
+   "end": 8.72,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 8.74,
+   "end": 8.92,
+   "beat": 1
+  },
+  {
+   "w": "page",
+   "start": 8.94,
+   "end": 9.24,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 9.26,
+   "end": 9.38,
+   "beat": 1
+  },
+  {
+   "w": "called:",
+   "start": 9.4,
+   "end": 9.8,
+   "beat": 1
+  },
+  {
+   "w": "Home.",
+   "start": 9.82,
+   "end": 10.67,
+   "beat": 1
+  },
+  {
+   "w": "Home",
+   "start": 10.69,
+   "end": 10.92,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 10.94,
+   "end": 11.16,
+   "beat": 1
+  },
+  {
+   "w": "what?",
+   "start": 11.18,
+   "end": 12.04,
+   "beat": 1
+  },
+  {
+   "w": "Fix:",
+   "start": 12.06,
+   "end": 12.73,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.75,
+   "end": 12.92,
+   "beat": 2
+  },
+  {
+   "w": "page",
+   "start": 12.94,
+   "end": 13.24,
+   "beat": 2
+  },
+  {
+   "w": "title",
+   "start": 13.26,
+   "end": 13.56,
+   "beat": 2
+  },
+  {
+   "w": "that",
+   "start": 13.58,
+   "end": 13.73,
+   "beat": 2
+  },
+  {
+   "w": "says",
+   "start": 13.75,
+   "end": 14.04,
+   "beat": 2
+  },
+  {
+   "w": "what",
+   "start": 14.06,
+   "end": 14.2,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 14.22,
+   "end": 14.36,
+   "beat": 2
+  },
+  {
+   "w": "do,",
+   "start": 14.38,
+   "end": 14.72,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 14.74,
+   "end": 14.92,
+   "beat": 2
+  },
+  {
+   "w": "where.",
+   "start": 14.94,
+   "end": 15.73,
+   "beat": 2
+  },
+  {
+   "w": "Decks",
+   "start": 15.75,
+   "end": 16.157,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 16.177,
+   "end": 16.297,
+   "beat": 2
+  },
+  {
+   "w": "fences,",
+   "start": 16.302,
+   "end": 16.79,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 16.81,
+   "end": 17.082,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 17.102,
+   "end": 17.322,
+   "beat": 2
+  },
+  {
+   "w": "town.",
+   "start": 17.342,
+   "end": 18.09,
+   "beat": 2
+  },
+  {
+   "w": "Problem",
+   "start": 18.11,
+   "end": 18.522,
+   "beat": 3
+  },
+  {
+   "w": "two.",
+   "start": 18.542,
+   "end": 19.19,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 19.21,
+   "end": 19.33,
+   "beat": 3
+  },
+  {
+   "w": "towns",
+   "start": 19.342,
+   "end": 19.722,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 19.742,
+   "end": 19.882,
+   "beat": 3
+  },
+  {
+   "w": "serves",
+   "start": 19.902,
+   "end": 20.202,
+   "beat": 3
+  },
+  {
+   "w": "are",
+   "start": 20.222,
+   "end": 20.362,
+   "beat": 3
+  },
+  {
+   "w": "written",
+   "start": 20.382,
+   "end": 20.762,
+   "beat": 3
+  },
+  {
+   "w": "only",
+   "start": 20.782,
+   "end": 21.002,
+   "beat": 3
+  },
+  {
+   "w": "inside",
+   "start": 21.022,
+   "end": 21.44,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 21.46,
+   "end": 21.58,
+   "beat": 3
+  },
+  {
+   "w": "picture.",
+   "start": 21.582,
+   "end": 22.38,
+   "beat": 3
+  },
+  {
+   "w": "Search",
+   "start": 22.4,
+   "end": 22.762,
+   "beat": 3
+  },
+  {
+   "w": "cannot",
+   "start": 22.782,
+   "end": 23.082,
+   "beat": 3
+  },
+  {
+   "w": "read",
+   "start": 23.102,
+   "end": 23.322,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 23.342,
+   "end": 23.462,
+   "beat": 3
+  },
+  {
+   "w": "picture.",
+   "start": 23.422,
+   "end": 24.29,
+   "beat": 3
+  },
+  {
+   "w": "Fix:",
+   "start": 24.31,
+   "end": 24.95,
+   "beat": 4
+  },
+  {
+   "w": "write",
+   "start": 24.97,
+   "end": 25.235,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 25.255,
+   "end": 25.395,
+   "beat": 4
+  },
+  {
+   "w": "towns",
+   "start": 25.415,
+   "end": 25.795,
+   "beat": 4
+  },
+  {
+   "w": "as",
+   "start": 25.815,
+   "end": 26.035,
+   "beat": 4
+  },
+  {
+   "w": "words",
+   "start": 26.055,
+   "end": 26.435,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 26.455,
+   "end": 26.575,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 26.57,
+   "end": 26.69,
+   "beat": 4
+  },
+  {
+   "w": "page.",
+   "start": 26.695,
+   "end": 27.36,
+   "beat": 4
+  },
+  {
+   "w": "Problem",
+   "start": 27.38,
+   "end": 27.875,
+   "beat": 5
+  },
+  {
+   "w": "three.",
+   "start": 27.895,
+   "end": 28.64,
+   "beat": 5
+  },
+  {
+   "w": "Decks,",
+   "start": 28.66,
+   "end": 29.26,
+   "beat": 5
+  },
+  {
+   "w": "fences,",
+   "start": 29.28,
+   "end": 29.875,
+   "beat": 5
+  },
+  {
+   "w": "sheds",
+   "start": 29.895,
+   "end": 30.355,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 30.375,
+   "end": 30.515,
+   "beat": 5
+  },
+  {
+   "w": "railings,",
+   "start": 30.535,
+   "end": 31.14,
+   "beat": 5
+  },
+  {
+   "w": "all",
+   "start": 31.16,
+   "end": 31.475,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 31.495,
+   "end": 31.715,
+   "beat": 5
+  },
+  {
+   "w": "one",
+   "start": 31.735,
+   "end": 32.115,
+   "beat": 5
+  },
+  {
+   "w": "long",
+   "start": 32.135,
+   "end": 32.435,
+   "beat": 5
+  },
+  {
+   "w": "paragraph.",
+   "start": 32.455,
+   "end": 33.64,
+   "beat": 5
+  },
+  {
+   "w": "Fix:",
+   "start": 33.66,
+   "end": 34.32,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 34.34,
+   "end": 34.672,
+   "beat": 6
+  },
+  {
+   "w": "short",
+   "start": 34.692,
+   "end": 35.072,
+   "beat": 6
+  },
+  {
+   "w": "page",
+   "start": 35.092,
+   "end": 35.392,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 35.412,
+   "end": 35.58,
+   "beat": 6
+  },
+  {
+   "w": "each",
+   "start": 35.6,
+   "end": 35.872,
+   "beat": 6
+  },
+  {
+   "w": "main",
+   "start": 35.892,
+   "end": 36.245,
+   "beat": 6
+  },
+  {
+   "w": "service.",
+   "start": 36.265,
+   "end": 37.15,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 37.17,
+   "end": 37.312,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 37.332,
+   "end": 38.12,
+   "beat": 7
+  },
+  {
+   "w": "search",
+   "start": 38.14,
+   "end": 38.512,
+   "beat": 7
+  },
+  {
+   "w": "reads",
+   "start": 38.532,
+   "end": 38.752,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 38.772,
+   "end": 38.912,
+   "beat": 7
+  },
+  {
+   "w": "page",
+   "start": 38.932,
+   "end": 39.36,
+   "beat": 7
+  },
+  {
+   "w": "before",
+   "start": 39.38,
+   "end": 39.632,
+   "beat": 7
+  },
+  {
+   "w": "any",
+   "start": 39.652,
+   "end": 39.872,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 39.892,
+   "end": 40.33,
+   "beat": 7
+  },
+  {
+   "w": "does.",
+   "start": 40.35,
+   "end": 40.9,
+   "beat": 7
+  },
+  {
+   "w": "Write",
+   "start": 40.92,
+   "end": 41.235,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 41.255,
+   "end": 41.375,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 41.355,
+   "end": 41.475,
+   "beat": 7
+  },
+  {
+   "w": "both.",
+   "start": 41.48,
+   "end": 42.37,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 42.39,
+   "end": 42.55,
+   "beat": 8
+  },
+  {
+   "w": "does",
+   "start": 42.57,
+   "end": 42.787,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 42.807,
+   "end": 42.947,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 42.967,
+   "end": 43.44,
+   "beat": 8
+  },
+  {
+   "w": "say",
+   "start": 43.46,
+   "end": 43.587,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 43.607,
+   "end": 43.775,
+   "beat": 8
+  },
+  {
+   "w": "search",
+   "start": 43.795,
+   "end": 43.975,
+   "beat": 8
+  },
+  {
+   "w": "results?",
+   "start": 43.995,
+   "end": 44.9,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 44.92,
+   "end": 45.04,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 45.02,
+   "end": 45.14,
+   "beat": 8
+  },
+  {
+   "w": "deck",
+   "start": 45.14,
+   "end": 45.427,
+   "beat": 8
+  },
+  {
+   "w": "builder,",
+   "start": 45.447,
+   "end": 45.907,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 45.927,
+   "end": 46.547,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 46.567,
+   "end": 46.707,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 46.727,
+   "end": 47.14,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 47.16,
+   "end": 47.71,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 47.73,
+   "end": 47.85,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 47.847,
+   "end": 48.387,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 48.407,
+   "end": 48.627,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 48.647,
+   "end": 48.787,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 48.807,
+   "end": 49.307,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 49.327,
+   "end": 49.547,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 49.567,
+   "end": 49.72,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 49.74,
+   "end": 50.39,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 50.41,
+   "end": 50.76,
+   "beat": 8
+  },
+  {
+   "w": "photos",
+   "start": 50.78,
+   "end": 51.307,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 51.327,
+   "end": 51.547,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 51.567,
+   "end": 51.755,
+   "beat": 8
+  },
+  {
+   "w": "words,",
+   "start": 51.775,
+   "end": 52.47,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 52.49,
+   "end": 52.667,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 52.687,
+   "end": 52.907,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 52.927,
+   "end": 53.307,
+   "beat": 8
+  },
+  {
+   "w": "Business",
+   "start": 53.327,
+   "end": 53.707,
+   "beat": 8
+  },
+  {
+   "w": "Profile",
+   "start": 53.727,
+   "end": 54.187,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 54.207,
+   "end": 54.9,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 54.92,
+   "end": 55.13,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 55.15,
+   "end": 55.85,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 55.87,
+   "end": 56.5,
+   "beat": 8
+  },
+  {
+   "w": "areas",
+   "start": 56.52,
+   "end": 57.067,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 57.087,
+   "end": 57.227,
+   "beat": 8
+  },
+  {
+   "w": "photos.",
+   "start": 57.247,
+   "end": 58.09,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 58.11,
+   "end": 59.31,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.44
+  },
+  {
+   "i": 1,
+   "start": 6.44,
+   "word0": 16,
+   "v": {},
+   "end": 12.06
+  },
+  {
+   "i": 2,
+   "start": 12.06,
+   "word0": 30,
+   "v": {},
+   "end": 18.11
+  },
+  {
+   "i": 3,
+   "start": 18.11,
+   "word0": 47,
+   "v": {},
+   "end": 24.31
+  },
+  {
+   "i": 4,
+   "start": 24.31,
+   "word0": 64,
+   "v": {},
+   "end": 27.38
+  },
+  {
+   "i": 5,
+   "start": 27.38,
+   "word0": 73,
+   "v": {},
+   "end": 33.66
+  },
+  {
+   "i": 6,
+   "start": 33.66,
+   "word0": 85,
+   "v": {},
+   "end": 37.17
+  },
+  {
+   "i": 7,
+   "start": 37.17,
+   "word0": 93,
+   "v": {},
+   "end": 42.39
+  },
+  {
+   "i": 8,
+   "start": 42.39,
+   "word0": 107,
+   "v": {},
+   "end": 59.795
+  }
+ ],
+ "hook": "This deck builder does beautiful work. Search for it, and you would never know. Three fixes.",
+ "series": "Fix this website",
+ "title": "Home of what?",
+ "end": {}
+}

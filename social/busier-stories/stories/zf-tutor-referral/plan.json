@@ -1,0 +1,143 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "tutor",
+   "beat": 0,
+   "math": "@math",
+   "told": "@told",
+   "never": "@never",
+   "neverWords": [
+    "@You#2",
+    "@asked"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "from": "@Happy",
+   "to": "@number",
+   "at": "@Happy",
+   "key": [
+    "forget"
+   ],
+   "size": 80,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Make it easy to pass on",
+   "intro": [
+    "@b2:So",
+    "@b2:on"
+   ],
+   "introSize": 96,
+   "introBars": false,
+   "key": [
+    "easy"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "The good moment",
+     "panel": "referral",
+     "stage": 1,
+     "mark": "@b2:better",
+     "ask": "@b2:ask",
+     "pill": "@b2:a#2",
+     "pillWords": [
+      "@b2:a#2",
+      "@b2:mark"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "Something to send",
+     "panel": "referral",
+     "stage": 2,
+     "teach": "@b3:teach",
+     "where": "@b3:where",
+     "book": "@b3:book",
+     "pill": "@b3:One",
+     "pillWords": [
+      "@b3:One",
+      "@b3:link"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "Say thank you",
+     "panel": "referral",
+     "stage": 3,
+     "signs": "@b4:signs",
+     "note": "@b4:note",
+     "free": "@b4:free",
+     "pill": "@b4:Maybe",
+     "pillWords": [
+      "@b4:Maybe",
+      "@b4:session"
+     ]
+    },
+    {
+     "at": "@b5:Now",
+     "title": "Right there",
+     "panel": "referral",
+     "stage": 4,
+     "nobody": "@b5:nobody",
+     "send": "@b5:send",
+     "pill": "@b5:They",
+     "pillWords": [
+      "@b5:They",
+      "@b5:link"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@you",
+   "key": [
+    "favour"
+   ],
+   "size": 80,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Who",
+    "@work"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@words"
+    },
+    {
+     "from": "@a#3",
+     "to": "@times"
+    },
+    {
+     "from": "@and#2",
+     "to": "@up"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "2023"
+ ],
+ "allowWhy": "the source (Statistics Canada, The Daily) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@70%",
+   "big": "@70%",
+   "size": 72,
+   "bigSize": 260,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@cyber",
+    "@incident"
+   ],
+   "headSize": 50,
+   "year": [
+    "@2022",
+    "@2022"
+   ],
+   "sub": [
+    "@how",
+    "@Canadians"
+   ],
+   "key": [
+    "Canadians"
+   ],
+   "source": "Source: Statistics Canada, 2023"
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "from": "@Up",
+   "to": "@earlier",
+   "at": "@Up",
+   "key": [
+    "58%"
+   ],
+   "size": 110,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@Six",
+   "to": "@fraudulent",
+   "key": [
+    "spam",
+    "fraudulent"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@So",
+   "to": "@doubt",
+   "key": [
+    "doubt"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 3,
+   "at": "@A",
+   "items": [
+    {
+     "at": "@A",
+     "to": "@link",
+     "icon": "eyeoff"
+    },
+    {
+     "at": "@An",
+     "to": "@address",
+     "icon": "mail"
+    },
+    {
+     "at": "@A#3",
+     "to": "@it",
+     "icon": "house"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@Before",
+   "to": "@check",
+   "key": [
+    "check"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@Is",
+   "to": "@there",
+   "at": "@Is",
+   "key": [
+    "real"
+   ],
+   "size": 130,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@proof",
+   "key": [
+    "proof"
+   ],
+   "size": 130,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 5,
+   "at": "@Your",
+   "items": [
+    {
+     "at": "@Your",
+     "to": "@email",
+     "icon": "mail"
+    },
+    {
+     "at": "@Recent",
+     "to": "@reviews",
+     "icon": "star"
+    },
+    {
+     "at": "@A",
+     "to": "@answers",
+     "icon": "phone"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@your",
+   "to": "@doubt#2",
+   "key": [
+    "nothing"
+   ],
+   "size": 92,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@you"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@after"
+    },
+    {
+     "from": "@your#2",
+     "to": "@photos"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

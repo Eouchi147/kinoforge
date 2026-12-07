@@ -1,0 +1,931 @@
+{
+ "duration": 59.969,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.78,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.1,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.42,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.9,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.14,
+   "end": 2.81,
+   "beat": 0
+  },
+  {
+   "w": "70%",
+   "start": 2.83,
+   "end": 4.03,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 4.39,
+   "end": 4.68,
+   "beat": 1
+  },
+  {
+   "w": "2022,",
+   "start": 4.7,
+   "end": 5.74,
+   "beat": 1
+  },
+  {
+   "w": "that",
+   "start": 5.76,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 5.98,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 6.14,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 6.3,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "Canadians",
+   "start": 6.54,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "ran",
+   "start": 7.18,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "into",
+   "start": 7.5,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 7.66,
+   "end": 7.82,
+   "beat": 1
+  },
+  {
+   "w": "cyber",
+   "start": 7.84,
+   "end": 8.2,
+   "beat": 1
+  },
+  {
+   "w": "security",
+   "start": 8.22,
+   "end": 8.68,
+   "beat": 1
+  },
+  {
+   "w": "incident,",
+   "start": 8.7,
+   "end": 9.448,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 9.468,
+   "end": 9.76,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 9.78,
+   "end": 9.9,
+   "beat": 1
+  },
+  {
+   "w": "Statistics",
+   "start": 9.88,
+   "end": 10.47,
+   "beat": 1
+  },
+  {
+   "w": "Canada.",
+   "start": 10.49,
+   "end": 11.24,
+   "beat": 1
+  },
+  {
+   "w": "Up",
+   "start": 11.26,
+   "end": 11.47,
+   "beat": 1
+  },
+  {
+   "w": "from",
+   "start": 11.49,
+   "end": 11.91,
+   "beat": 1
+  },
+  {
+   "w": "58%",
+   "start": 11.93,
+   "end": 12.808,
+   "beat": 1
+  },
+  {
+   "w": "two",
+   "start": 12.828,
+   "end": 13.048,
+   "beat": 1
+  },
+  {
+   "w": "years",
+   "start": 13.068,
+   "end": 13.288,
+   "beat": 1
+  },
+  {
+   "w": "earlier.",
+   "start": 13.308,
+   "end": 14.3,
+   "beat": 1
+  },
+  {
+   "w": "Six",
+   "start": 14.32,
+   "end": 14.568,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 14.588,
+   "end": 14.808,
+   "beat": 2
+  },
+  {
+   "w": "ten",
+   "start": 14.828,
+   "end": 15.048,
+   "beat": 2
+  },
+  {
+   "w": "got",
+   "start": 15.068,
+   "end": 15.288,
+   "beat": 2
+  },
+  {
+   "w": "spam.",
+   "start": 15.308,
+   "end": 16.12,
+   "beat": 2
+  },
+  {
+   "w": "Four",
+   "start": 16.14,
+   "end": 16.328,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 16.348,
+   "end": 16.648,
+   "beat": 2
+  },
+  {
+   "w": "ten",
+   "start": 16.668,
+   "end": 16.84,
+   "beat": 2
+  },
+  {
+   "w": "saw",
+   "start": 16.86,
+   "end": 17.128,
+   "beat": 2
+  },
+  {
+   "w": "something",
+   "start": 17.148,
+   "end": 17.42,
+   "beat": 2
+  },
+  {
+   "w": "fraudulent.",
+   "start": 17.44,
+   "end": 18.44,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 18.46,
+   "end": 18.653,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 18.673,
+   "end": 18.813,
+   "beat": 3
+  },
+  {
+   "w": "customers",
+   "start": 18.833,
+   "end": 19.293,
+   "beat": 3
+  },
+  {
+   "w": "have",
+   "start": 19.313,
+   "end": 19.453,
+   "beat": 3
+  },
+  {
+   "w": "learned",
+   "start": 19.473,
+   "end": 19.773,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 19.793,
+   "end": 19.933,
+   "beat": 3
+  },
+  {
+   "w": "doubt.",
+   "start": 19.953,
+   "end": 20.61,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 20.63,
+   "end": 20.83,
+   "beat": 3
+  },
+  {
+   "w": "strange",
+   "start": 20.85,
+   "end": 21.213,
+   "beat": 3
+  },
+  {
+   "w": "link.",
+   "start": 21.233,
+   "end": 21.84,
+   "beat": 3
+  },
+  {
+   "w": "An",
+   "start": 21.86,
+   "end": 22.013,
+   "beat": 3
+  },
+  {
+   "w": "email",
+   "start": 22.033,
+   "end": 22.423,
+   "beat": 3
+  },
+  {
+   "w": "from",
+   "start": 22.443,
+   "end": 22.573,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 22.593,
+   "end": 22.733,
+   "beat": 3
+  },
+  {
+   "w": "free",
+   "start": 22.753,
+   "end": 23.045,
+   "beat": 3
+  },
+  {
+   "w": "address.",
+   "start": 23.065,
+   "end": 23.74,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 23.76,
+   "end": 23.88,
+   "beat": 3
+  },
+  {
+   "w": "website",
+   "start": 23.873,
+   "end": 24.42,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 24.44,
+   "end": 24.573,
+   "beat": 3
+  },
+  {
+   "w": "no",
+   "start": 24.593,
+   "end": 24.813,
+   "beat": 3
+  },
+  {
+   "w": "name",
+   "start": 24.833,
+   "end": 24.973,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 24.993,
+   "end": 25.113,
+   "beat": 3
+  },
+  {
+   "w": "it.",
+   "start": 25.093,
+   "end": 25.79,
+   "beat": 3
+  },
+  {
+   "w": "Before",
+   "start": 25.81,
+   "end": 26.093,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 26.113,
+   "end": 26.333,
+   "beat": 4
+  },
+  {
+   "w": "call",
+   "start": 26.353,
+   "end": 26.573,
+   "beat": 4
+  },
+  {
+   "w": "you,",
+   "start": 26.593,
+   "end": 26.9,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 26.92,
+   "end": 27.07,
+   "beat": 4
+  },
+  {
+   "w": "check.",
+   "start": 27.09,
+   "end": 27.8,
+   "beat": 4
+  },
+  {
+   "w": "Is",
+   "start": 27.82,
+   "end": 28.066,
+   "beat": 4
+  },
+  {
+   "w": "this",
+   "start": 28.086,
+   "end": 28.306,
+   "beat": 4
+  },
+  {
+   "w": "real?",
+   "start": 28.326,
+   "end": 28.78,
+   "beat": 4
+  },
+  {
+   "w": "Is",
+   "start": 28.8,
+   "end": 28.946,
+   "beat": 4
+  },
+  {
+   "w": "anyone",
+   "start": 28.966,
+   "end": 29.426,
+   "beat": 4
+  },
+  {
+   "w": "there?",
+   "start": 29.446,
+   "end": 29.96,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 29.98,
+   "end": 30.226,
+   "beat": 5
+  },
+  {
+   "w": "give",
+   "start": 30.246,
+   "end": 30.386,
+   "beat": 5
+  },
+  {
+   "w": "them",
+   "start": 30.406,
+   "end": 30.626,
+   "beat": 5
+  },
+  {
+   "w": "proof.",
+   "start": 30.646,
+   "end": 31.34,
+   "beat": 5
+  },
+  {
+   "w": "Your",
+   "start": 31.36,
+   "end": 31.586,
+   "beat": 5
+  },
+  {
+   "w": "own",
+   "start": 31.606,
+   "end": 31.906,
+   "beat": 5
+  },
+  {
+   "w": "email.",
+   "start": 31.926,
+   "end": 32.58,
+   "beat": 5
+  },
+  {
+   "w": "Recent",
+   "start": 32.6,
+   "end": 33.026,
+   "beat": 5
+  },
+  {
+   "w": "reviews.",
+   "start": 33.046,
+   "end": 33.79,
+   "beat": 5
+  },
+  {
+   "w": "A",
+   "start": 33.81,
+   "end": 34.01,
+   "beat": 5
+  },
+  {
+   "w": "phone",
+   "start": 34.03,
+   "end": 34.306,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 34.326,
+   "end": 34.546,
+   "beat": 5
+  },
+  {
+   "w": "answers.",
+   "start": 34.566,
+   "end": 35.54,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 35.56,
+   "end": 35.777,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 35.797,
+   "end": 36.41,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 36.43,
+   "end": 36.657,
+   "beat": 6
+  },
+  {
+   "w": "customers",
+   "start": 36.677,
+   "end": 37.217,
+   "beat": 6
+  },
+  {
+   "w": "have",
+   "start": 37.237,
+   "end": 37.377,
+   "beat": 6
+  },
+  {
+   "w": "learned",
+   "start": 37.397,
+   "end": 37.777,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 37.797,
+   "end": 37.937,
+   "beat": 6
+  },
+  {
+   "w": "doubt.",
+   "start": 37.957,
+   "end": 38.58,
+   "beat": 6
+  },
+  {
+   "w": "Give",
+   "start": 38.6,
+   "end": 38.897,
+   "beat": 6
+  },
+  {
+   "w": "them",
+   "start": 38.917,
+   "end": 39.137,
+   "beat": 6
+  },
+  {
+   "w": "nothing",
+   "start": 39.157,
+   "end": 39.457,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 39.477,
+   "end": 39.617,
+   "beat": 6
+  },
+  {
+   "w": "doubt.",
+   "start": 39.637,
+   "end": 40.46,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 40.48,
+   "end": 40.657,
+   "beat": 7
+  },
+  {
+   "w": "would",
+   "start": 40.677,
+   "end": 40.897,
+   "beat": 7
+  },
+  {
+   "w": "make",
+   "start": 40.917,
+   "end": 41.11,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.13,
+   "end": 41.25,
+   "beat": 7
+  },
+  {
+   "w": "careful",
+   "start": 41.19,
+   "end": 41.617,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 41.637,
+   "end": 42.177,
+   "beat": 7
+  },
+  {
+   "w": "trust",
+   "start": 42.197,
+   "end": 42.497,
+   "beat": 7
+  },
+  {
+   "w": "you?",
+   "start": 42.517,
+   "end": 43.24,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 43.26,
+   "end": 43.38,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 43.36,
+   "end": 43.48,
+   "beat": 7
+  },
+  {
+   "w": "local",
+   "start": 43.478,
+   "end": 43.778,
+   "beat": 7
+  },
+  {
+   "w": "business,",
+   "start": 43.798,
+   "end": 44.39,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 44.41,
+   "end": 45.138,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 45.158,
+   "end": 45.298,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 45.318,
+   "end": 45.71,
+   "beat": 7
+  },
+  {
+   "w": "system,",
+   "start": 45.73,
+   "end": 46.13,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 46.15,
+   "end": 46.578,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.598,
+   "end": 46.818,
+   "beat": 7
+  },
+  {
+   "w": "run",
+   "start": 46.838,
+   "end": 47.1,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 47.12,
+   "end": 47.378,
+   "beat": 7
+  },
+  {
+   "w": "you:",
+   "start": 47.398,
+   "end": 47.94,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.96,
+   "end": 48.098,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 48.118,
+   "end": 48.658,
+   "beat": 7
+  },
+  {
+   "w": "hosted",
+   "start": 48.678,
+   "end": 49.058,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 49.078,
+   "end": 49.218,
+   "beat": 7
+  },
+  {
+   "w": "looked",
+   "start": 49.238,
+   "end": 49.458,
+   "beat": 7
+  },
+  {
+   "w": "after,",
+   "start": 49.478,
+   "end": 50.08,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 50.1,
+   "end": 50.298,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 50.318,
+   "end": 50.458,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 50.478,
+   "end": 50.778,
+   "beat": 7
+  },
+  {
+   "w": "Business",
+   "start": 50.798,
+   "end": 51.178,
+   "beat": 7
+  },
+  {
+   "w": "Profile",
+   "start": 51.198,
+   "end": 51.738,
+   "beat": 7
+  },
+  {
+   "w": "completed,",
+   "start": 51.758,
+   "end": 52.36,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 52.38,
+   "end": 52.6,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 52.62,
+   "end": 53.338,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 53.358,
+   "end": 53.89,
+   "beat": 7
+  },
+  {
+   "w": "areas",
+   "start": 53.91,
+   "end": 54.458,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 54.478,
+   "end": 54.618,
+   "beat": 7
+  },
+  {
+   "w": "photos.",
+   "start": 54.638,
+   "end": 55.34,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 55.36,
+   "end": 56.56,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 4.39
+  },
+  {
+   "i": 1,
+   "start": 4.39,
+   "word0": 9,
+   "v": {},
+   "end": 14.32
+  },
+  {
+   "i": 2,
+   "start": 14.32,
+   "word0": 32,
+   "v": {},
+   "end": 18.46
+  },
+  {
+   "i": 3,
+   "start": 18.46,
+   "word0": 43,
+   "v": {},
+   "end": 25.81
+  },
+  {
+   "i": 4,
+   "start": 25.81,
+   "word0": 66,
+   "v": {},
+   "end": 29.98
+  },
+  {
+   "i": 5,
+   "start": 29.98,
+   "word0": 78,
+   "v": {},
+   "end": 35.56
+  },
+  {
+   "i": 6,
+   "start": 35.56,
+   "word0": 91,
+   "v": {},
+   "end": 40.48
+  },
+  {
+   "i": 7,
+   "start": 40.48,
+   "word0": 104,
+   "v": {},
+   "end": 57.169
+  }
+ ],
+ "hook": "Here is a number every owner should know. 70%",
+ "series": "By the numbers",
+ "title": "Learned to doubt",
+ "end": {}
+}

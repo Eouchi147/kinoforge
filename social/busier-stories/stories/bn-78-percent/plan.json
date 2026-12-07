@@ -1,0 +1,175 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "2023"
+ ],
+ "allowWhy": "the source (Statistics Canada, The Daily) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@78%",
+   "big": "@78%",
+   "size": 72,
+   "bigSize": 260,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@Statistics",
+    "@Canada"
+   ],
+   "year": [
+    "@2022",
+    "@2022"
+   ],
+   "sub": [
+    "@banking",
+    "@online"
+   ],
+   "key": [
+    "online"
+   ],
+   "source": "Source: Statistics Canada, 2023"
+  },
+  {
+   "kind": "dots",
+   "beat": 1,
+   "at": "@More",
+   "chip": [
+    "@three",
+    "@four"
+   ],
+   "source": "Source: Statistics Canada, 2023",
+   "phases": [
+    {
+     "at": "@More",
+     "n": 78,
+     "num": "78%",
+     "from": "@More",
+     "to": "@four",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@Think",
+   "to": "@that",
+   "key": [
+    "think"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 2,
+   "at": "@People",
+   "items": [
+    {
+     "at": "@their",
+     "to": "@money",
+     "icon": "card"
+    },
+    {
+     "at": "@Their#2",
+     "to": "@savings",
+     "icon": "bag"
+    },
+    {
+     "at": "@Their#3",
+     "to": "@bills",
+     "icon": "mail"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@Then",
+   "to": "@day",
+   "key": [
+    "call"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@Booking",
+   "to": "@them",
+   "key": [
+    "big"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@They",
+   "to": "@phone",
+   "at": "@They",
+   "key": [
+    "harder"
+   ],
+   "size": 100,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "kicker": "The lesson",
+   "from": "@if",
+   "to": "@it",
+   "key": [
+    "book"
+   ],
+   "size": 92,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 6,
+   "q": [
+    "@Can",
+    "@tonight"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#3",
+     "to": "@phones"
+    },
+    {
+     "from": "@and",
+     "to": "@phone#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 6,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

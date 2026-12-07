@@ -1,0 +1,312 @@
+{
+ "theme": "fix",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "deck"
+   },
+   "beat": 0,
+   "view": [
+    0.86,
+    330
+   ],
+   "down": "@know",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 130,
+     "y": 505,
+     "size": 100,
+     "color": "#ff4d4d",
+     "rot": -0.03,
+     "maxW": 720
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "deck"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    0.86,
+    330
+   ],
+   "view2": [
+    1.4,
+    300
+   ],
+   "zoom": "@In",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      146,
+      390,
+      146
+     ],
+     "at": "@Home"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "deck",
+    "fix": "title"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "fixAt": "@page",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      146,
+      390,
+      146
+     ],
+     "at": "@where",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "deck",
+    "fixed": [
+     "title"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@The",
+    0,
+    290,
+    0.9
+   ],
+   "cues": {
+    "picT": "@Search"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      494,
+      394,
+      150
+     ],
+     "at": "@picture"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "deck",
+    "fixed": [
+     "title"
+    ],
+    "fix": "towns"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    290,
+    290,
+    0.1
+   ],
+   "fixAt": "@write",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      494,
+      394,
+      150
+     ],
+     "at": "@page",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "deck",
+    "fixed": [
+     "title",
+     "towns"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Decks",
+    290,
+    470,
+    0.9
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      670,
+      394,
+      250
+     ],
+     "at": "@paragraph"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "deck",
+    "fixed": [
+     "title",
+     "towns"
+    ],
+    "fix": "services"
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    470,
+    470,
+    0.1
+   ],
+   "fixAt": "@one",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      672,
+      394,
+      240
+     ],
+     "at": "@service",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@search",
+   "to": "@both",
+   "key": [
+    "both"
+   ],
+   "size": 84,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@results"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@words"
+    },
+    {
+     "from": "@your#5",
+     "to": "@photos#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

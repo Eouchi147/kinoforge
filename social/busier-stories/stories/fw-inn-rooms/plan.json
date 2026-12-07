@@ -1,0 +1,316 @@
+{
+ "theme": "fix",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "inn"
+   },
+   "beat": 0,
+   "view": [
+    0.86,
+    330
+   ],
+   "down": "@guessing",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 130,
+     "y": 505,
+     "size": 100,
+     "color": "#ff4d4d",
+     "rot": -0.03,
+     "maxW": 720
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "inn"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    0.86,
+    330
+   ],
+   "view2": [
+    1.4,
+    300
+   ],
+   "zoom": "@Every",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      316,
+      394,
+      254
+     ],
+     "at": "@sleep"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "inn",
+    "fix": "rooms"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "fixAt": "@one",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      316,
+      394,
+      254
+     ],
+     "at": "@view",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "inn",
+    "fixed": [
+     "rooms"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Check",
+    0,
+    300,
+    0.9
+   ],
+   "cues": {
+    "mailT": "@email",
+    "waitT": "@wait"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      584,
+      394,
+      232
+     ],
+     "at": "@days"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "inn",
+    "fixed": [
+     "rooms"
+    ],
+    "fix": "dates"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    300,
+    300,
+    0.1
+   ],
+   "fixAt": "@show",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      584,
+      394,
+      232
+     ],
+     "at": "@book",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "inn",
+    "fixed": [
+     "rooms",
+     "dates"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Nothing",
+    300,
+    300,
+    0.1
+   ],
+   "cues": {
+    "cancelT": "@cancel"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      708,
+      382,
+      64
+     ],
+     "at": "@cancel"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "inn",
+    "fixed": [
+     "rooms",
+     "dates"
+    ],
+    "fix": "cancel"
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    300,
+    300,
+    0.1
+   ],
+   "fixAt": "@cancellation",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      708,
+      382,
+      64
+     ],
+     "at": "@button",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@people",
+   "to": "@surprise",
+   "key": [
+    "surprise"
+   ],
+   "size": 84,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Could",
+    "@midnight"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#4",
+     "to": "@words"
+    },
+    {
+     "from": "@and#3",
+     "to": "@address"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
