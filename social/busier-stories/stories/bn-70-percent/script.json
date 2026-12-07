@@ -1,0 +1,40 @@
+{
+ "id": "bn-70-percent",
+ "title": "Learned to doubt",
+ "hook": "Here is a number every owner should know. 70%",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/230720/dq230720b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {70%|Seventy percent.}"
+  },
+  {
+   "say": "In {2022|twenty twenty two}, that is how many Canadians ran into a cyber security incident, according to Statistics Canada. // Up from {58%|fifty eight percent} two years earlier."
+  },
+  {
+   "say": "Six in ten got spam. Four in ten saw something fraudulent."
+  },
+  {
+   "say": "So your customers have learned to doubt. A strange link. An email from a free address. A website with no name on it."
+  },
+  {
+   "say": "Before they call you, they check. Is this real? Is anyone there?"
+  },
+  {
+   "say": "So give them proof. Your own email. Recent reviews. A phone that answers."
+  },
+  {
+   "say": "The lesson: your customers have learned to doubt. Give them nothing to doubt."
+  },
+  {
+   "say": "What would make a careful customer trust you? For a local business, Busier is one system, built and run for you: your website hosted and looked after, and your Google Business Profile completed, with services, hours, areas and photos. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

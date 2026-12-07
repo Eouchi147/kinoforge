@@ -1,0 +1,38 @@
+{
+ "id": "zf-photo-first",
+ "title": "Send me a photo",
+ "hook": "You do small repairs on weekends. Every request means a drive to go and look. Most of them, you could have priced from home.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You do small repairs on weekends. Every request means a drive to go and look. // Most of them, you could have priced from home."
+  },
+  {
+   "say": "Here is the thing. Driving over to look is free for the customer. For you, it costs a whole afternoon."
+  },
+  {
+   "say": "So look before you drive. One: ask for a photo with every request. Two, if you can."
+  },
+  {
+   "say": "Two: ask for something next to it, for size. A hand. A shoe. A door frame."
+  },
+  {
+   "say": "Three: send a price range by message. If it fits, then you go."
+  },
+  {
+   "say": "Now Saturday is for jobs, not for looking. And the customer has an answer the same evening."
+  },
+  {
+   "say": "The lesson: a photo is the cheapest drive you will ever take."
+  },
+  {
+   "say": "What would a photo save you this week? For a side hustle, Busier is one system: a website built for you, where every request is saved and sent to you, and quotes and invoices made in a minute, sent from your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

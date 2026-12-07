@@ -1,0 +1,43 @@
+{
+ "id": "mf-cash-gone",
+ "title": "Nobody carries cash",
+ "hook": "Myth or fact? Most Canadians have stopped using cash.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www.payments.ca/insights/research/canada-reaches-122-trillion-payment-transactions-2024-credit-cards-accounting-1-3"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most Canadians have stopped using cash."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In {2024|twenty twenty four}, only {11%|eleven percent} of Canadians had gone cashless, according to Payments Canada."
+  },
+  {
+   "say": "And almost half, {48%|forty eight percent}, still used cash often. About three and a half times a week."
+  },
+  {
+   "say": "So cash is not gone. // It is just not the only way any more."
+  },
+  {
+   "say": "Tell people how you take payment before they show up. Cash, card, transfer. On your page, and on your profile."
+  },
+  {
+   "say": "The lesson: never make a customer guess how to pay you."
+  },
+  {
+   "say": "Does your page say how to pay you? For a local business, Busier is one system: your Google Business Profile completed, with services, hours, areas and photos, and quotes and invoices made in a minute, sent from your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

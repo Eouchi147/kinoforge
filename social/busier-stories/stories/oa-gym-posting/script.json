@@ -1,0 +1,38 @@
+{
+ "id": "oa-gym-posting",
+ "title": "Post every day?",
+ "hook": "An owner asks: I run a small training studio. Everyone says I should post every day. Do I have to?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a small training studio. Everyone says I should post every day. // Do I have to?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: post every day. You stay visible. But your evenings go to your phone, and it shows."
+  },
+  {
+   "say": "Option two: stop posting. Quiet evenings. But an account that went silent in March looks closed."
+  },
+  {
+   "say": "Option three: a rhythm you can keep. Once a week. Real clients, real sessions. And every post points to one page."
+  },
+  {
+   "say": "Then the page does the work. Your hours, your prices, a way to book. It never goes stale."
+  },
+  {
+   "say": "The lesson: post less, and make every post lead somewhere."
+  },
+  {
+   "say": "What should we answer next? For a training studio, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and online booking with your real open times. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

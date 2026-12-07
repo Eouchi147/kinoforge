@@ -1,0 +1,38 @@
+{
+ "id": "zf-tutor-referral",
+ "title": "Tell a friend",
+ "hook": "You tutor math after school. Every new student came because one parent told another. You never asked.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You tutor math after school. Every new student came because one parent told another. // You never asked."
+  },
+  {
+   "say": "Here is the thing. Happy parents are glad to recommend you. They just forget, or cannot find your number."
+  },
+  {
+   "say": "So make it easy to pass on. One: ask at the good moment. The day a test comes back with a better mark."
+  },
+  {
+   "say": "Two: give them something to send. One link, with what you teach, where, and how to book."
+  },
+  {
+   "say": "Three: when a friend signs up, say thank you. A note. Maybe a free session."
+  },
+  {
+   "say": "Now at pickup, nobody says: I think there is a tutor somewhere. They send the link, right there."
+  },
+  {
+   "say": "The lesson: a referral is a favour. Make it easy, and say thank you."
+  },
+  {
+   "say": "Who already loves your work? For a side hustle, Busier is one system: a website built for you, with your services, your photos and your words, a booking page on it with your real open times, and every enquiry, booking and invoice on one card per customer, with reminders to follow up. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

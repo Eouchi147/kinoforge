@@ -1,0 +1,37 @@
+{
+ "id": "bn-78-percent",
+ "title": "The bank in their pocket",
+ "hook": "Here is a number every owner should know. 78%",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/230720/dq230720b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {78%|Seventy eight percent.}"
+  },
+  {
+   "say": "In {2022|twenty twenty two}, that is how many Canadians did their banking online, according to Statistics Canada. // More than three in four."
+  },
+  {
+   "say": "Think about that. People trust a phone with their money. Their savings. Their bills."
+  },
+  {
+   "say": "Then they want to book a haircut, and the only way is to call during the day."
+  },
+  {
+   "say": "Booking online is not a big step for them. They already do harder things on that phone."
+  },
+  {
+   "say": "The lesson: if people trust their phone with their money, let them book you on it."
+  },
+  {
+   "say": "Can a customer book you from their phone tonight? For a local business, Busier is one system: a website built for you, fast on phones, and online booking with your real open times, each booking sent to your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

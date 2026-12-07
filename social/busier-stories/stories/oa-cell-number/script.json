@@ -1,0 +1,38 @@
+{
+ "id": "oa-cell-number",
+ "title": "My own cell number",
+ "hook": "An owner asks: I am a locksmith. My personal cell number is on my website. Should I take it off?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I am a locksmith. My personal cell number is on my website. // Should I take it off?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: keep it. Every customer reaches you. But so does every sales call. At dinner. On Sunday."
+  },
+  {
+   "say": "Option two: take it off, and use a form. Quiet. But someone locked out in the snow will not fill in a form."
+  },
+  {
+   "say": "Option three: a business number that answers every time. It takes the details, and puts the urgent calls through to you."
+  },
+  {
+   "say": "Then the customer locked out gets you. And the sales call gets a polite answer, not your evening."
+  },
+  {
+   "say": "The lesson: be easy to reach for the urgent, and protected from the rest."
+  },
+  {
+   "say": "What should we answer next? For a locksmith, Busier is one system: an AI receptionist that answers every call in your business's name, books the work, and puts urgent calls through to you. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
