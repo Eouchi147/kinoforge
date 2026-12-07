@@ -1,0 +1,38 @@
+{
+ "id": "oa-carpenter-word-of-mouth",
+ "title": "Word of mouth",
+ "hook": "A carpenter asks: all my work comes from word of mouth. Do I need to be online at all?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I am a carpenter. All my work comes from word of mouth. // Do I need to be online at all?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: stay offline. It has worked for years. But today, a recommendation ends with a search."
+  },
+  {
+   "say": "Option two: buy ads. Fast. But the day you stop paying, they stop."
+  },
+  {
+   "say": "Option three: make your word of mouth easy to check. Your name, your work, what customers say."
+  },
+  {
+   "say": "So when a friend says your name, the search agrees."
+  },
+  {
+   "say": "The lesson: word of mouth starts the conversation. Being found finishes it."
+  },
+  {
+   "say": "What should we answer next? For a carpenter, Busier is one system: a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

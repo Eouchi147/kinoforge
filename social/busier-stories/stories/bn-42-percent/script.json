@@ -1,0 +1,40 @@
+{
+ "id": "bn-42-percent",
+ "title": "Careful readers",
+ "hook": "Forty two percent of people trust online reviews as much as a personal recommendation. Five years earlier it was seventy nine.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www.brightlocal.com/research/local-consumer-review-survey-2025/"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {42%|Forty two percent.}"
+  },
+  {
+   "say": "In a {2025|twenty twenty five} survey of American consumers, that is how many trust online reviews as much as a recommendation from someone they know."
+  },
+  {
+   "say": "Five years earlier, it was {79%|seventy nine percent}. // People have become careful readers."
+  },
+  {
+   "say": "So what earns trust now? Details."
+  },
+  {
+   "say": "A real job. A recent date. A reply from the owner."
+  },
+  {
+   "say": "One honest review from last week says more than twenty from years ago."
+  },
+  {
+   "say": "The lesson: trust is not a star count. It is proof that real customers were here lately."
+  },
+  {
+   "say": "When was your last review written? For a local business, Busier is one system: every customer who books asked for a review after their appointment, and your Google Business Profile completed, with services, hours, areas and photos. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

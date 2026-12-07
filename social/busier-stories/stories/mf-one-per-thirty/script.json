@@ -1,0 +1,43 @@
+{
+ "id": "mf-one-per-thirty",
+ "title": "One for every thirty",
+ "hook": "In Canada, there is one business for about every thirty adults. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // In Canada, there is one business for about every thirty adults."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Fact."
+  },
+  {
+   "say": "At the end of {2024|twenty twenty four}, federal statistics counted {32.7|thirty two point seven} small and medium businesses with employees for every thousand adults."
+  },
+  {
+   "say": "That is about one for every thirty. // Look down your street."
+  },
+  {
+   "say": "So a customer who needs you has choices. Plenty of them."
+  },
+  {
+   "say": "Being good is not rare. // Being remembered is."
+  },
+  {
+   "say": "The lesson: the business people remember is the one that stays in touch."
+  },
+  {
+   "say": "Who remembers you this month? For a local business, Busier is one system: every enquiry, chat and booking saved as a customer you can follow up, and every customer who books asked for a review after their appointment. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

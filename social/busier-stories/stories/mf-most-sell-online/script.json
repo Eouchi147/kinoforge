@@ -1,0 +1,43 @@
+{
+ "id": "mf-most-sell-online",
+ "title": "Most businesses sell online",
+ "hook": "Most Canadian businesses sell online. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/220913/dq220913b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most Canadian businesses sell online."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In {2021|twenty twenty one}, Statistics Canada asked businesses with five or more employees. One third, {33%|thirty three percent}, had sales over the internet."
+  },
+  {
+   "say": "Two years earlier, it was {25%|twenty five percent}. So it is growing fast."
+  },
+  {
+   "say": "And small businesses were close behind large ones. {32%|Thirty two percent}, against {38%|thirty eight}."
+  },
+  {
+   "say": "Still, two out of three took no orders online. // The door is open."
+  },
+  {
+   "say": "The lesson: you do not have to be first. You only have to start."
+  },
+  {
+   "say": "What could your customers book or order online this month? For a local business, Busier is one system: online booking with your real open times, or your menu on your own website with orders ahead for pickup, each one sent to your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

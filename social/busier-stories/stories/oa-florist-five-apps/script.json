@@ -1,0 +1,38 @@
+{
+ "id": "oa-florist-five-apps",
+ "title": "Five different apps",
+ "hook": "A florist asks: customers write to me on five different apps. How do I keep up?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a flower shop. Customers write to me on five different apps. // How do I keep up?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: answer everywhere. Friendly. But one message always slips through. Usually the wedding."
+  },
+  {
+   "say": "Option two: pick one app, and ignore the rest. Tidy. But customers do not read your rules."
+  },
+  {
+   "say": "Option three: one front desk. Every profile points to the same place, and every request lands in one list."
+  },
+  {
+   "say": "Then nothing depends on which app you opened last."
+  },
+  {
+   "say": "The lesson: many doors are fine. One front desk."
+  },
+  {
+   "say": "What should we answer next? For a flower shop, Busier is one system: your own website, where every request is saved and sent to you, and a chat that answers day and night from your own information. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

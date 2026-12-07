@@ -147,3 +147,18 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `bn-17-thousand` | The rare middle | By the numbers | D | rendered | an AI receptionist that answers every call, online booking, and a one-page report on the first of every month |
 | `oa-driving-languages` | Callers in other languages | Owner asks | F | rendered | an AI receptionist that answers every call in your business's name, in your caller's own language, and books the work, with each booking sent to your phone |
 | `oa-nephew-website` | My nephew built it | Owner asks | D | rendered | a free website audit, twenty seven checks in about fifteen seconds, no email needed, and a website built for you, fast on phones |
+
+## New series, batch 5 (7 Dec)
+
+| Id | Title | Series | Narrator | State | Features named in the ending |
+| --- | --- | --- | --- | --- | --- |
+| `zf-three-prices` | The price you make up | Zero to found | A | script, in the voice lane | a website built for you, and a booking page on it with your services, prices and real open times, each booking sent to your phone |
+| `zf-paid-same-day` | The awkward part | Zero to found | F | script, in the voice lane | a website built for you, quotes and invoices made in a minute, and every enquiry, booking and invoice on one card per customer |
+| `fw-dance-levels` | Bronze, silver, gold | Fix this website | D | script, in the voice lane | a website built for you, with your services, your photos and your words, where every request is saved and sent to you |
+| `fw-roofer-coming-soon` | Coming soon | Fix this website | F | script, in the voice lane | a website built for you, with your services, your photos and your words, and small website changes made for you on request, up to two a month |
+| `mf-most-sell-online` | Most businesses sell online | Myth or fact | A | script, in the voice lane | online booking with your real open times, or your menu on your own website with orders ahead for pickup, each one sent to your phone |
+| `mf-one-per-thirty` | One for every thirty | Myth or fact | D | script, in the voice lane | every enquiry, chat and booking saved as a customer you can follow up, and every customer who books asked for a review after their appointment |
+| `bn-93-thousand` | Where their customers go | By the numbers | F | script, in the voice lane | your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones |
+| `bn-42-percent` | Careful readers | By the numbers | A | script, in the voice lane | every customer who books asked for a review after their appointment, and your Google Business Profile completed, with services, hours, areas and photos |
+| `oa-florist-five-apps` | Five different apps | Owner asks | D | script, in the voice lane | your own website, where every request is saved and sent to you, and a chat that answers day and night from your own information |
+| `oa-carpenter-word-of-mouth` | Word of mouth | Owner asks | A | script, in the voice lane | a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos |

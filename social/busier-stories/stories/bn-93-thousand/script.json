@@ -1,0 +1,40 @@
+{
+ "id": "bn-93-thousand",
+ "title": "Where their customers go",
+ "hook": "About ninety three thousand small businesses close in Canada in an average year. Their customers go looking for someone new.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {93,240|Ninety three thousand, two hundred and forty.}"
+  },
+  {
+   "say": "That is how many small businesses closed in Canada in an average year, from {2018|twenty eighteen} to {2022|twenty twenty two}, according to federal statistics."
+  },
+  {
+   "say": "More opened than closed. But think about the ones that closed. // Every one of them had customers."
+  },
+  {
+   "say": "A barber's regulars. A mechanic's regulars. A bakery's Saturday line."
+  },
+  {
+   "say": "Those people still need a haircut, an oil change, a loaf of bread. // So they search."
+  },
+  {
+   "say": "And they pick the one they can find, with real answers."
+  },
+  {
+   "say": "The lesson: every year, customers go looking for a new place. Be easy to find."
+  },
+  {
+   "say": "Would they find you? For a local business, Busier is one system: your Google Business Profile completed, with services, hours, areas and photos, and a website built for you, fast on phones. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

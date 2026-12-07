@@ -1,0 +1,41 @@
+{
+ "id": "fw-dance-levels",
+ "title": "Bronze, silver, gold",
+ "hook": "This dance school is full of happy kids. Its website keeps new families out.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This dance school is full of happy kids. Its website keeps new families out. // Three fixes."
+  },
+  {
+   "say": "Problem one. Before the site opens, a page says: click to enter. And music starts playing."
+  },
+  {
+   "say": "Fix: open on the real page. In silence."
+  },
+  {
+   "say": "Problem two. The classes are listed by level. Bronze, silver, gold. // Which one is for a six year old?"
+  },
+  {
+   "say": "Fix: list them by age first. Then day and time."
+  },
+  {
+   "say": "Problem three. To sign up, you print a form and bring it in."
+  },
+  {
+   "say": "Fix: sign up on the page, in a minute."
+  },
+  {
+   "say": "The lesson: parents decide on a phone, in the parking lot."
+  },
+  {
+   "say": "Could a new family sign up tonight? For a dance school, Busier is one system: a website built for you, with your services, your photos and your words, where every request is saved and sent to you. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

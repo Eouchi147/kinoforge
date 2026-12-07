@@ -1,0 +1,38 @@
+{
+ "id": "zf-paid-same-day",
+ "title": "The awkward part",
+ "hook": "You detail cars on Sundays. The job is done. Now the awkward part: asking to be paid.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You detail cars on Sundays. The job is done. Now the awkward part: // asking to be paid."
+  },
+  {
+   "say": "Here is the thing. Most people are happy to pay. They are waiting for you to say how much, and how."
+  },
+  {
+   "say": "So make it normal. One: agree on the price before you start. In writing."
+  },
+  {
+   "say": "Two: send the invoice the same day. While the car still shines."
+  },
+  {
+   "say": "Three: say how to pay, and by when."
+  },
+  {
+   "say": "Now nobody has to guess. And you do not have to chase."
+  },
+  {
+   "say": "The lesson: getting paid is part of the job. Not a favour."
+  },
+  {
+   "say": "How long does your invoice take to go out? For a side hustle, Busier is one system: a website built for you, quotes and invoices made in a minute, and every enquiry, booking and invoice on one card per customer. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
