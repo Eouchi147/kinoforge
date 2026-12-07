@@ -1,0 +1,920 @@
+{
+ "duration": 56.435,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.94,
+   "end": 1.62,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.64,
+   "end": 1.76,
+   "beat": 0
+  },
+  {
+   "w": "am",
+   "start": 1.74,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.98,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "landscaper.",
+   "start": 2.14,
+   "end": 3.03,
+   "beat": 0
+  },
+  {
+   "w": "My",
+   "start": 3.05,
+   "end": 3.3,
+   "beat": 0
+  },
+  {
+   "w": "season",
+   "start": 3.32,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "ends",
+   "start": 3.66,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 3.9,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "November.",
+   "start": 4.06,
+   "end": 4.86,
+   "beat": 0
+  },
+  {
+   "w": "What",
+   "start": 4.88,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 5.1,
+   "end": 5.22,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.18,
+   "end": 5.32,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 5.34,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "with",
+   "start": 5.5,
+   "end": 5.64,
+   "beat": 0
+  },
+  {
+   "w": "my",
+   "start": 5.66,
+   "end": 5.8,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 5.82,
+   "end": 6.28,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 6.3,
+   "end": 6.44,
+   "beat": 0
+  },
+  {
+   "w": "winter?",
+   "start": 6.46,
+   "end": 7.43,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 7.45,
+   "end": 7.76,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 7.78,
+   "end": 8.48,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 8.5,
+   "end": 8.64,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.66,
+   "end": 8.8,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 8.82,
+   "end": 9.04,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 9.06,
+   "end": 9.36,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 9.38,
+   "end": 10.4,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 10.42,
+   "end": 10.88,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 10.9,
+   "end": 11.4,
+   "beat": 2
+  },
+  {
+   "w": "leave",
+   "start": 11.42,
+   "end": 11.68,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 11.7,
+   "end": 11.84,
+   "beat": 2
+  },
+  {
+   "w": "alone.",
+   "start": 11.86,
+   "end": 12.52,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 12.54,
+   "end": 12.66,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.66,
+   "end": 12.81,
+   "beat": 2
+  },
+  {
+   "w": "page",
+   "start": 12.83,
+   "end": 13.12,
+   "beat": 2
+  },
+  {
+   "w": "full",
+   "start": 13.14,
+   "end": 13.28,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 13.3,
+   "end": 13.48,
+   "beat": 2
+  },
+  {
+   "w": "summer",
+   "start": 13.5,
+   "end": 13.84,
+   "beat": 2
+  },
+  {
+   "w": "photos",
+   "start": 13.86,
+   "end": 14.24,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 14.26,
+   "end": 14.4,
+   "beat": 2
+  },
+  {
+   "w": "January",
+   "start": 14.42,
+   "end": 15.04,
+   "beat": 2
+  },
+  {
+   "w": "looks",
+   "start": 15.06,
+   "end": 15.39,
+   "beat": 2
+  },
+  {
+   "w": "closed.",
+   "start": 15.41,
+   "end": 16.48,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 16.5,
+   "end": 16.925,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 16.945,
+   "end": 17.52,
+   "beat": 3
+  },
+  {
+   "w": "take",
+   "start": 17.54,
+   "end": 17.805,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 17.825,
+   "end": 17.965,
+   "beat": 3
+  },
+  {
+   "w": "down.",
+   "start": 17.985,
+   "end": 18.54,
+   "beat": 3
+  },
+  {
+   "w": "Then",
+   "start": 18.56,
+   "end": 18.845,
+   "beat": 3
+  },
+  {
+   "w": "nobody",
+   "start": 18.865,
+   "end": 19.165,
+   "beat": 3
+  },
+  {
+   "w": "finds",
+   "start": 19.185,
+   "end": 19.405,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 19.425,
+   "end": 19.565,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 19.585,
+   "end": 19.725,
+   "beat": 3
+  },
+  {
+   "w": "spring",
+   "start": 19.745,
+   "end": 20.205,
+   "beat": 3
+  },
+  {
+   "w": "either.",
+   "start": 20.225,
+   "end": 21.07,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 21.09,
+   "end": 21.565,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 21.585,
+   "end": 22.16,
+   "beat": 4
+  },
+  {
+   "w": "change",
+   "start": 22.18,
+   "end": 22.55,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.57,
+   "end": 22.69,
+   "beat": 4
+  },
+  {
+   "w": "message.",
+   "start": 22.705,
+   "end": 23.49,
+   "beat": 4
+  },
+  {
+   "w": "We",
+   "start": 23.51,
+   "end": 23.645,
+   "beat": 4
+  },
+  {
+   "w": "are",
+   "start": 23.665,
+   "end": 23.81,
+   "beat": 4
+  },
+  {
+   "w": "booking",
+   "start": 23.83,
+   "end": 24.205,
+   "beat": 4
+  },
+  {
+   "w": "spring",
+   "start": 24.225,
+   "end": 24.605,
+   "beat": 4
+  },
+  {
+   "w": "now.",
+   "start": 24.625,
+   "end": 25.05,
+   "beat": 4
+  },
+  {
+   "w": "Ask",
+   "start": 25.07,
+   "end": 25.445,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 25.465,
+   "end": 25.605,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 25.625,
+   "end": 25.765,
+   "beat": 4
+  },
+  {
+   "w": "spot.",
+   "start": 25.785,
+   "end": 26.21,
+   "beat": 4
+  },
+  {
+   "w": "Winter",
+   "start": 26.23,
+   "end": 26.645,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 26.665,
+   "end": 26.885,
+   "beat": 5
+  },
+  {
+   "w": "when",
+   "start": 26.905,
+   "end": 27.125,
+   "beat": 5
+  },
+  {
+   "w": "people",
+   "start": 27.145,
+   "end": 27.365,
+   "beat": 5
+  },
+  {
+   "w": "plan.",
+   "start": 27.385,
+   "end": 28.18,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 28.2,
+   "end": 28.35,
+   "beat": 5
+  },
+  {
+   "w": "early",
+   "start": 28.37,
+   "end": 28.725,
+   "beat": 5
+  },
+  {
+   "w": "requests",
+   "start": 28.745,
+   "end": 29.38,
+   "beat": 5
+  },
+  {
+   "w": "fill",
+   "start": 29.4,
+   "end": 29.605,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 29.625,
+   "end": 29.9,
+   "beat": 5
+  },
+  {
+   "w": "spring",
+   "start": 29.92,
+   "end": 30.245,
+   "beat": 5
+  },
+  {
+   "w": "calendar.",
+   "start": 30.265,
+   "end": 31.29,
+   "beat": 5
+  },
+  {
+   "w": "Save",
+   "start": 31.31,
+   "end": 31.61,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 31.63,
+   "end": 31.925,
+   "beat": 6
+  },
+  {
+   "w": "request,",
+   "start": 31.945,
+   "end": 32.74,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 32.76,
+   "end": 32.885,
+   "beat": 6
+  },
+  {
+   "w": "call",
+   "start": 32.905,
+   "end": 33.125,
+   "beat": 6
+  },
+  {
+   "w": "them",
+   "start": 33.145,
+   "end": 33.365,
+   "beat": 6
+  },
+  {
+   "w": "back",
+   "start": 33.385,
+   "end": 33.7,
+   "beat": 6
+  },
+  {
+   "w": "first",
+   "start": 33.72,
+   "end": 34.005,
+   "beat": 6
+  },
+  {
+   "w": "thing",
+   "start": 34.025,
+   "end": 34.245,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 34.265,
+   "end": 34.405,
+   "beat": 6
+  },
+  {
+   "w": "March.",
+   "start": 34.425,
+   "end": 35.27,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 35.29,
+   "end": 35.445,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 35.465,
+   "end": 36.12,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 36.14,
+   "end": 36.42,
+   "beat": 7
+  },
+  {
+   "w": "season",
+   "start": 36.44,
+   "end": 36.885,
+   "beat": 7
+  },
+  {
+   "w": "ends.",
+   "start": 36.905,
+   "end": 37.44,
+   "beat": 7
+  },
+  {
+   "w": "Your",
+   "start": 37.46,
+   "end": 37.605,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 37.625,
+   "end": 38.325,
+   "beat": 7
+  },
+  {
+   "w": "does",
+   "start": 38.345,
+   "end": 38.77,
+   "beat": 7
+  },
+  {
+   "w": "not.",
+   "start": 38.79,
+   "end": 39.39,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 39.41,
+   "end": 39.605,
+   "beat": 8
+  },
+  {
+   "w": "should",
+   "start": 39.625,
+   "end": 39.765,
+   "beat": 8
+  },
+  {
+   "w": "we",
+   "start": 39.785,
+   "end": 39.925,
+   "beat": 8
+  },
+  {
+   "w": "answer",
+   "start": 39.945,
+   "end": 40.48,
+   "beat": 8
+  },
+  {
+   "w": "next?",
+   "start": 40.5,
+   "end": 41.09,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 41.11,
+   "end": 41.23,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 41.145,
+   "end": 41.285,
+   "beat": 8
+  },
+  {
+   "w": "landscaper,",
+   "start": 41.305,
+   "end": 42.161,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 42.181,
+   "end": 42.88,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 42.9,
+   "end": 43.04,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 43.06,
+   "end": 43.41,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 43.43,
+   "end": 43.9,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.92,
+   "end": 44.161,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 44.181,
+   "end": 44.401,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 44.421,
+   "end": 45.14,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 45.16,
+   "end": 45.37,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 45.39,
+   "end": 45.68,
+   "beat": 8
+  },
+  {
+   "w": "request",
+   "start": 45.7,
+   "end": 46.161,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 46.181,
+   "end": 46.41,
+   "beat": 8
+  },
+  {
+   "w": "saved",
+   "start": 46.43,
+   "end": 46.8,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.82,
+   "end": 46.99,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 47.01,
+   "end": 47.28,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 47.3,
+   "end": 47.44,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 47.46,
+   "end": 47.81,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 47.83,
+   "end": 48.02,
+   "beat": 8
+  },
+  {
+   "w": "small",
+   "start": 48.04,
+   "end": 48.32,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 48.34,
+   "end": 48.8,
+   "beat": 8
+  },
+  {
+   "w": "changes",
+   "start": 48.82,
+   "end": 49.28,
+   "beat": 8
+  },
+  {
+   "w": "made",
+   "start": 49.3,
+   "end": 49.46,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 49.48,
+   "end": 49.601,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 49.621,
+   "end": 49.77,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 49.79,
+   "end": 50.03,
+   "beat": 8
+  },
+  {
+   "w": "request,",
+   "start": 50.05,
+   "end": 50.6,
+   "beat": 8
+  },
+  {
+   "w": "up",
+   "start": 50.62,
+   "end": 50.8,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 50.82,
+   "end": 50.961,
+   "beat": 8
+  },
+  {
+   "w": "two",
+   "start": 50.981,
+   "end": 51.2,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 51.22,
+   "end": 51.34,
+   "beat": 8
+  },
+  {
+   "w": "month.",
+   "start": 51.3,
+   "end": 51.92,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.94,
+   "end": 53.14,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.45
+  },
+  {
+   "i": 1,
+   "start": 7.45,
+   "word0": 21,
+   "v": {},
+   "end": 10.42
+  },
+  {
+   "i": 2,
+   "start": 10.42,
+   "word0": 28,
+   "v": {},
+   "end": 16.5
+  },
+  {
+   "i": 3,
+   "start": 16.5,
+   "word0": 44,
+   "v": {},
+   "end": 21.09
+  },
+  {
+   "i": 4,
+   "start": 21.09,
+   "word0": 56,
+   "v": {},
+   "end": 26.23
+  },
+  {
+   "i": 5,
+   "start": 26.23,
+   "word0": 70,
+   "v": {},
+   "end": 31.31
+  },
+  {
+   "i": 6,
+   "start": 31.31,
+   "word0": 82,
+   "v": {},
+   "end": 35.29
+  },
+  {
+   "i": 7,
+   "start": 35.29,
+   "word0": 93,
+   "v": {},
+   "end": 39.41
+  },
+  {
+   "i": 8,
+   "start": 39.41,
+   "word0": 102,
+   "v": {},
+   "end": 53.635
+  }
+ ],
+ "hook": "My season ends in November. What do I do with my website in winter?",
+ "series": "Owner asks",
+ "title": "Winter website",
+ "end": {}
+}

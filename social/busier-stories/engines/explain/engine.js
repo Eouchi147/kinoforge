@@ -129,7 +129,7 @@ export async function boot(opt = {}) {
     if (!TH) throw new Error(`unknown theme "${plan.theme}"; known: ${Object.keys(THEMES).join(', ')}`);
     // on-screen words: the narration, the brief's allowed labels, the series chip, and the plan's own short
     // list (each with its reason in plan.allowWhy, for example a source name that the voice does not read out)
-    setNarration(tl.words.map((w) => w.w).concat((PLAN.chip || TH.chip).split(' '), plan.allow || []));
+    setNarration(tl.words.flatMap((w) => w.w.split(' ')).concat((PLAN.chip || TH.chip).split(' '), plan.allow || []));
     setTL(tl);
     makeGrain();
     SC = compile(plan, tl);

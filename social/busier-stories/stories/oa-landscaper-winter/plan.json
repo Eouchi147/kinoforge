@@ -1,0 +1,127 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I am a landscaper. My season ends in November."
+    },
+    {
+     "at": "@b0:What",
+     "side": "in",
+     "text": "What do I do with my website in winter?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: leave it alone.",
+     "rich": {
+      "kind": "option",
+      "pros": [],
+      "cons": [
+       {
+        "text": "looks closed in January",
+        "at": "@b2:looks"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: take it down.",
+     "rich": {
+      "kind": "option",
+      "pros": [],
+      "cons": [
+       {
+        "text": "nobody finds you in spring",
+        "at": "@b3:nobody"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: change the message.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "We are booking spring now",
+        "at": "@b4:We"
+       },
+       {
+        "text": "Ask for a spot",
+        "at": "@b4:Ask"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Winter",
+     "side": "out",
+     "text": "Winter is when people plan. The early requests fill your spring calendar."
+    },
+    {
+     "at": "@b6:Save",
+     "side": "out",
+     "hi": true,
+     "text": "Save every request, and call them back first thing in March."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@your",
+   "to": "@not",
+   "key": [
+    "not"
+   ],
+   "size": 100,
+   "y": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@you"
+    },
+    {
+     "from": "@small",
+     "to": "@month"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

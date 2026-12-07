@@ -1,0 +1,313 @@
+{
+ "theme": "fix",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "bakery"
+   },
+   "beat": 0,
+   "view": [
+    1.0,
+    430
+   ],
+   "down": "@away",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 150,
+     "y": 760,
+     "size": 110,
+     "color": "#ff4d4d",
+     "rot": -0.06
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "bakery"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    1.0,
+    430
+   ],
+   "view2": [
+    1.45,
+    300
+   ],
+   "zoom": "@scanned",
+   "scroll": [
+    "@scanned",
+    0,
+    330,
+    0.9
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      70,
+      525,
+      290,
+      300
+     ],
+     "at": "@pinch"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "bakery",
+    "fix": "menu"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.45,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    330,
+    330,
+    0.1
+   ],
+   "fixAt": "@real",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      30,
+      512,
+      370,
+      330
+     ],
+     "at": "@photo",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "bakery",
+    "fixed": [
+     "menu"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.45,
+    300
+   ],
+   "scroll": [
+    "@hours",
+    330,
+    0,
+    0.9
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      22,
+      92,
+      386,
+      52
+     ],
+     "at": "@summer"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "bakery",
+    "fixed": [
+     "menu"
+    ],
+    "fix": "hours"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.45,
+    300
+   ],
+   "fixAt": "@match",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      22,
+      92,
+      386,
+      52
+     ],
+     "at": "@door",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "bakery",
+    "fixed": [
+     "menu",
+     "hours"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.45,
+    300
+   ],
+   "scroll": [
+    "@order",
+    0,
+    520,
+    1.2
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      30,
+      880,
+      370,
+      250
+     ],
+     "at": "@call"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "bakery",
+    "fixed": [
+     "menu",
+     "hours"
+    ],
+    "fix": "order"
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.45,
+    300
+   ],
+   "fixAt": "@ahead",
+   "scroll": [
+    "@Fix",
+    520,
+    520,
+    0.1
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      890,
+      382,
+      280
+     ],
+     "at": "@day",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@your",
+   "to": "@bread",
+   "key": [
+    "fresh"
+   ],
+   "size": 80,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Can",
+    "@midnight"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@day"
+    },
+    {
+     "from": "@each",
+     "to": "@online"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

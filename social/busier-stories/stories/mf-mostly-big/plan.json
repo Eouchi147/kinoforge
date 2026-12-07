@@ -1,0 +1,133 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice does not read it out",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Most",
+    "@companies"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Most",
+    "@b0:companies"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@As",
+   "to": "@employees",
+   "big": "@1.1 million",
+   "size": 60,
+   "bigSize": 150,
+   "y": 560,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "dots",
+   "beat": 4,
+   "source": "Source: ISED, 2025",
+   "phases": [
+    {
+     "at": "@98.2%",
+     "n": 98,
+     "num": "98.2%",
+     "from": "@of",
+     "to": "@people",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "bounce",
+   "beat": 5,
+   "next": "@owners"
+  },
+  {
+   "kind": "trio",
+   "beat": 6,
+   "items": [
+    {
+     "at": "@easy",
+     "to": "@find",
+     "icon": "search"
+    },
+    {
+     "at": "@answers",
+     "to": "@first",
+     "icon": "phone"
+    },
+    {
+     "at": "@gets",
+     "to": "@call",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@you",
+   "to": "@market",
+   "key": [
+    "market"
+   ],
+   "size": 100,
+   "y": 800,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Who",
+    "@calls"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@invoices"
+    },
+    {
+     "from": "@an#2",
+     "to": "@call"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

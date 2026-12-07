@@ -1,0 +1,145 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@$84.4 billion",
+   "big": "@$84.4 billion",
+   "size": 72,
+   "bigSize": 210,
+   "y": 500,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@Statistics",
+    "@Canada"
+   ],
+   "year": [
+    "@2020",
+    "@2020"
+   ],
+   "sub": [
+    "@Canadians",
+    "@online"
+   ],
+   "key": [
+    "online"
+   ]
+  },
+  {
+   "kind": "bars",
+   "beat": 2,
+   "wide": true,
+   "items": [
+    {
+     "at": "@$57.4 billion",
+     "value": 57.4,
+     "num": "$57.4",
+     "pre": "$",
+     "suf": "B",
+     "dp": 1,
+     "from": "@Two",
+     "to": "@was"
+    },
+    {
+     "at": "@b3:That",
+     "value": 84.4,
+     "num": "$84.4",
+     "pre": "$",
+     "suf": "B",
+     "dp": 1,
+     "from": "@b3:That",
+     "to": "@b3:years"
+    }
+   ]
+  },
+  {
+   "kind": "trio",
+   "beat": 4,
+   "items": [
+    {
+     "at": "@Food",
+     "to": "@Food",
+     "icon": "pot"
+    },
+    {
+     "at": "@clothes",
+     "to": "@clothes",
+     "icon": "shirt"
+    },
+    {
+     "at": "@services",
+     "to": "@services",
+     "icon": "wrench"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@And",
+   "to": "@back",
+   "key": [
+    "back"
+   ],
+   "size": 130,
+   "y": 760,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "bounce",
+   "beat": 6,
+   "hard": "@cannot",
+   "back": "@spent",
+   "next": "@else"
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@money",
+   "to": "@easy",
+   "key": [
+    "easy"
+   ],
+   "size": 130,
+   "y": 840,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Can",
+    "@tonight"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@pickup"
+    },
+    {
+     "from": "@every",
+     "to": "@confirm"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

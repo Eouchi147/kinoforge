@@ -1,0 +1,146 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source"
+ ],
+ "allowWhy": "the word Source labels the agency the voice names",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Most",
+    "@online"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Most",
+    "@b0:online"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "chip": [
+    "@In",
+    "@that"
+   ],
+   "source": "Source: Statistics Canada, 2020",
+   "phases": [
+    {
+     "at": "@82%",
+     "n": 82,
+     "num": "82%",
+     "from": "@of",
+     "to": "@online",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "beat": 4,
+   "items": [
+    {
+     "at": "@Two",
+     "value": 77,
+     "num": "77%",
+     "from": "@Two",
+     "to": "@was"
+    },
+    {
+     "at": "@climbing",
+     "value": 82,
+     "num": "82%",
+     "from": "@The",
+     "to": "@climbing"
+    }
+   ]
+  },
+  {
+   "kind": "trio",
+   "beat": 5,
+   "items": [
+    {
+     "at": "@order",
+     "to": "@order",
+     "icon": "cart"
+    },
+    {
+     "at": "@book",
+     "to": "@book",
+     "icon": "calendar"
+    },
+    {
+     "at": "@pay",
+     "to": "@pay",
+     "icon": "card"
+    }
+   ]
+  },
+  {
+   "kind": "bounce",
+   "beat": 6,
+   "hard": "@cannot",
+   "back": "@someone",
+   "next": "@else"
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@be",
+   "to": "@use",
+   "key": [
+    "easy"
+   ],
+   "size": 80,
+   "y": 780,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Can",
+    "@calling"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#3",
+     "to": "@times"
+    },
+    {
+     "from": "@each",
+     "to": "@phone"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

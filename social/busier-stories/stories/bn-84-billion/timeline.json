@@ -1,0 +1,770 @@
+{
+ "duration": 50.386,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.27,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.78,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.18,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.5,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.98,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.22,
+   "end": 2.77,
+   "beat": 0
+  },
+  {
+   "w": "$84.4 billion",
+   "start": 2.79,
+   "end": 3.99,
+   "beat": 0
+  },
+  {
+   "w": "That",
+   "start": 5.73,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 5.9,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 6.14,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "much",
+   "start": 6.3,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "Canadians",
+   "start": 6.46,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "spent",
+   "start": 7.02,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "online",
+   "start": 7.34,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.82,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "2020,",
+   "start": 8.06,
+   "end": 8.804,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 8.824,
+   "end": 9.044,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 9.064,
+   "end": 9.204,
+   "beat": 1
+  },
+  {
+   "w": "Statistics",
+   "start": 9.224,
+   "end": 9.764,
+   "beat": 1
+  },
+  {
+   "w": "Canada.",
+   "start": 9.784,
+   "end": 10.5,
+   "beat": 1
+  },
+  {
+   "w": "Two",
+   "start": 10.52,
+   "end": 10.804,
+   "beat": 2
+  },
+  {
+   "w": "years",
+   "start": 10.824,
+   "end": 11.044,
+   "beat": 2
+  },
+  {
+   "w": "earlier,",
+   "start": 11.064,
+   "end": 11.68,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 11.7,
+   "end": 11.844,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 11.864,
+   "end": 12.164,
+   "beat": 2
+  },
+  {
+   "w": "$57.4 billion.",
+   "start": 12.184,
+   "end": 13.384,
+   "beat": 2
+  },
+  {
+   "w": "That",
+   "start": 14.37,
+   "end": 14.564,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 14.584,
+   "end": 14.724,
+   "beat": 3
+  },
+  {
+   "w": "about",
+   "start": 14.744,
+   "end": 15.204,
+   "beat": 3
+  },
+  {
+   "w": "$27 billion",
+   "start": 15.224,
+   "end": 16.424,
+   "beat": 3
+  },
+  {
+   "w": "more,",
+   "start": 16.904,
+   "end": 17.44,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 17.46,
+   "end": 17.756,
+   "beat": 3
+  },
+  {
+   "w": "just",
+   "start": 17.776,
+   "end": 18.076,
+   "beat": 3
+  },
+  {
+   "w": "two",
+   "start": 18.096,
+   "end": 18.556,
+   "beat": 3
+  },
+  {
+   "w": "years.",
+   "start": 18.576,
+   "end": 19.26,
+   "beat": 3
+  },
+  {
+   "w": "Food,",
+   "start": 19.28,
+   "end": 19.91,
+   "beat": 4
+  },
+  {
+   "w": "clothes,",
+   "start": 19.93,
+   "end": 20.796,
+   "beat": 4
+  },
+  {
+   "w": "services.",
+   "start": 20.816,
+   "end": 21.86,
+   "beat": 4
+  },
+  {
+   "w": "People",
+   "start": 21.88,
+   "end": 22.076,
+   "beat": 4
+  },
+  {
+   "w": "got",
+   "start": 22.096,
+   "end": 22.236,
+   "beat": 4
+  },
+  {
+   "w": "used",
+   "start": 22.256,
+   "end": 22.396,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 22.416,
+   "end": 22.556,
+   "beat": 4
+  },
+  {
+   "w": "ordering",
+   "start": 22.576,
+   "end": 22.956,
+   "beat": 4
+  },
+  {
+   "w": "from",
+   "start": 22.976,
+   "end": 23.18,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 23.2,
+   "end": 23.32,
+   "beat": 4
+  },
+  {
+   "w": "phone.",
+   "start": 23.296,
+   "end": 23.92,
+   "beat": 4
+  },
+  {
+   "w": "And",
+   "start": 23.94,
+   "end": 24.076,
+   "beat": 5
+  },
+  {
+   "w": "habits",
+   "start": 24.096,
+   "end": 24.476,
+   "beat": 5
+  },
+  {
+   "w": "like",
+   "start": 24.496,
+   "end": 24.636,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 24.656,
+   "end": 24.956,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 24.976,
+   "end": 25.196,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 25.216,
+   "end": 25.436,
+   "beat": 5
+  },
+  {
+   "w": "go",
+   "start": 25.456,
+   "end": 25.676,
+   "beat": 5
+  },
+  {
+   "w": "back.",
+   "start": 25.696,
+   "end": 26.45,
+   "beat": 5
+  },
+  {
+   "w": "If",
+   "start": 26.47,
+   "end": 26.59,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 26.507,
+   "end": 26.647,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 26.667,
+   "end": 27.127,
+   "beat": 6
+  },
+  {
+   "w": "cannot",
+   "start": 27.147,
+   "end": 27.527,
+   "beat": 6
+  },
+  {
+   "w": "order",
+   "start": 27.547,
+   "end": 27.847,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 27.867,
+   "end": 28.007,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 28.027,
+   "end": 28.167,
+   "beat": 6
+  },
+  {
+   "w": "online,",
+   "start": 28.187,
+   "end": 28.95,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 28.97,
+   "end": 29.09,
+   "beat": 6
+  },
+  {
+   "w": "money",
+   "start": 29.067,
+   "end": 29.447,
+   "beat": 6
+  },
+  {
+   "w": "still",
+   "start": 29.467,
+   "end": 29.687,
+   "beat": 6
+  },
+  {
+   "w": "gets",
+   "start": 29.707,
+   "end": 29.927,
+   "beat": 6
+  },
+  {
+   "w": "spent.",
+   "start": 29.947,
+   "end": 30.54,
+   "beat": 6
+  },
+  {
+   "w": "Just",
+   "start": 30.56,
+   "end": 30.807,
+   "beat": 6
+  },
+  {
+   "w": "somewhere",
+   "start": 30.827,
+   "end": 31.27,
+   "beat": 6
+  },
+  {
+   "w": "else.",
+   "start": 31.29,
+   "end": 31.89,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.91,
+   "end": 32.03,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 32.027,
+   "end": 32.85,
+   "beat": 7
+  },
+  {
+   "w": "money",
+   "start": 32.87,
+   "end": 33.287,
+   "beat": 7
+  },
+  {
+   "w": "goes",
+   "start": 33.307,
+   "end": 33.527,
+   "beat": 7
+  },
+  {
+   "w": "where",
+   "start": 33.547,
+   "end": 33.767,
+   "beat": 7
+  },
+  {
+   "w": "buying",
+   "start": 33.787,
+   "end": 34.167,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 34.187,
+   "end": 34.407,
+   "beat": 7
+  },
+  {
+   "w": "easy.",
+   "start": 34.427,
+   "end": 35.11,
+   "beat": 7
+  },
+  {
+   "w": "Can",
+   "start": 35.13,
+   "end": 35.286,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 35.306,
+   "end": 35.446,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 35.466,
+   "end": 35.846,
+   "beat": 8
+  },
+  {
+   "w": "order",
+   "start": 35.866,
+   "end": 36.166,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 36.186,
+   "end": 36.326,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 36.346,
+   "end": 36.486,
+   "beat": 8
+  },
+  {
+   "w": "tonight?",
+   "start": 36.506,
+   "end": 37.16,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.18,
+   "end": 37.3,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.306,
+   "end": 37.426,
+   "beat": 8
+  },
+  {
+   "w": "restaurant,",
+   "start": 37.386,
+   "end": 38.006,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.026,
+   "end": 38.646,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.666,
+   "end": 38.806,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 38.826,
+   "end": 39.046,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.066,
+   "end": 39.65,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 39.67,
+   "end": 39.846,
+   "beat": 8
+  },
+  {
+   "w": "menu",
+   "start": 39.866,
+   "end": 40.246,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 40.266,
+   "end": 40.406,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 40.426,
+   "end": 40.566,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 40.586,
+   "end": 40.726,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 40.746,
+   "end": 41.5,
+   "beat": 8
+  },
+  {
+   "w": "orders",
+   "start": 41.52,
+   "end": 41.846,
+   "beat": 8
+  },
+  {
+   "w": "ahead",
+   "start": 41.866,
+   "end": 42.086,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 42.106,
+   "end": 42.246,
+   "beat": 8
+  },
+  {
+   "w": "pickup,",
+   "start": 42.266,
+   "end": 42.91,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 42.93,
+   "end": 43.312,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 43.332,
+   "end": 43.552,
+   "beat": 8
+  },
+  {
+   "w": "order",
+   "start": 43.572,
+   "end": 43.872,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 43.892,
+   "end": 44.112,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 44.132,
+   "end": 44.252,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.212,
+   "end": 44.352,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 44.372,
+   "end": 44.592,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 44.612,
+   "end": 44.752,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 44.772,
+   "end": 44.892,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 44.852,
+   "end": 44.992,
+   "beat": 8
+  },
+  {
+   "w": "confirm.",
+   "start": 45.012,
+   "end": 45.78,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 45.8,
+   "end": 47.0,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.73
+  },
+  {
+   "i": 1,
+   "start": 5.73,
+   "word0": 9,
+   "v": {},
+   "end": 10.52
+  },
+  {
+   "i": 2,
+   "start": 10.52,
+   "word0": 22,
+   "v": {},
+   "end": 14.37
+  },
+  {
+   "i": 3,
+   "start": 14.37,
+   "word0": 28,
+   "v": {},
+   "end": 19.28
+  },
+  {
+   "i": 4,
+   "start": 19.28,
+   "word0": 37,
+   "v": {},
+   "end": 23.94
+  },
+  {
+   "i": 5,
+   "start": 23.94,
+   "word0": 48,
+   "v": {},
+   "end": 26.47
+  },
+  {
+   "i": 6,
+   "start": 26.47,
+   "word0": 56,
+   "v": {},
+   "end": 31.91
+  },
+  {
+   "i": 7,
+   "start": 31.91,
+   "word0": 72,
+   "v": {},
+   "end": 35.13
+  },
+  {
+   "i": 8,
+   "start": 35.13,
+   "word0": 80,
+   "v": {},
+   "end": 47.586
+  }
+ ],
+ "hook": "Canadians spent eighty four point four billion dollars online in one year.",
+ "series": "By the numbers",
+ "title": "Eighty four billion",
+ "end": {}
+}

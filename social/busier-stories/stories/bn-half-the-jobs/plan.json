@@ -1,0 +1,138 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice does not read it out",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@5.8 million",
+   "big": "@5.8 million",
+   "size": 72,
+   "bigSize": 230,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@small",
+    "@businesses"
+   ],
+   "year": [
+    "@2024",
+    "@2024"
+   ],
+   "sub": [
+    "@employed",
+    "@Canada"
+   ],
+   "key": [
+    "canada"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "bars",
+   "beat": 2,
+   "wide": true,
+   "items": [
+    {
+     "at": "@46.6%",
+     "value": 46.6,
+     "num": "46.6%",
+     "dp": 1,
+     "from": "@of",
+     "to": "@sector"
+    }
+   ]
+  },
+  {
+   "kind": "trio",
+   "beat": 3,
+   "at": "@In",
+   "items": [
+    {
+     "at": "@shops",
+     "to": "@shops",
+     "icon": "store"
+    },
+    {
+     "at": "@vans",
+     "to": "@vans",
+     "icon": "van"
+    },
+    {
+     "at": "@kitchens",
+     "to": "@kitchens",
+     "icon": "pot"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "beat": 4,
+   "team": "@Big",
+   "teamWords": [
+    "@answer",
+    "@invoices"
+   ],
+   "owner": "@b5:owner",
+   "ownerWords": [
+    "@b5:After",
+    "@b5:work"
+   ],
+   "night": "@b5:After",
+   "paper": "@b6:paperwork"
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@the#2",
+   "to": "@tools",
+   "key": [
+    "tools"
+   ],
+   "size": 120,
+   "y": 840,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@How",
+    "@week"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@quotes",
+     "to": "@phone"
+    },
+    {
+     "from": "@one#2",
+     "to": "@quoted"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

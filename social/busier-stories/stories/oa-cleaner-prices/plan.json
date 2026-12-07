@@ -1,0 +1,123 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a cleaning company."
+    },
+    {
+     "at": "@b0:Should",
+     "side": "in",
+     "text": "Should I put my prices on my website?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: no prices. Call for a quote.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Some people will",
+        "at": "@b2:Some"
+       }
+      ],
+      "cons": [
+       {
+        "text": "Many will not bother",
+        "at": "@b2:Many"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: exact prices for everything.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Clear",
+        "at": "@b3:Clear"
+       }
+      ],
+      "cons": [
+       {
+        "text": "every home is different",
+        "at": "@b3:every"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: starting prices, and what changes them. Size, how often, extras."
+    },
+    {
+     "at": "@b5:Option",
+     "side": "out",
+     "text": "Option three tells people if you are a fit, before they call."
+    },
+    {
+     "at": "@b6:And",
+     "side": "out",
+     "hi": true,
+     "text": "And when they do call, a fast written quote wins the job."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@it",
+   "key": [
+    "trust"
+   ],
+   "size": 92,
+   "y": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@quotes",
+     "to": "@phone"
+    },
+    {
+     "from": "@one#2",
+     "to": "@quoted"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

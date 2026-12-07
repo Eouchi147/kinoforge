@@ -1,0 +1,878 @@
+{
+ "duration": 50.813,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.29,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.58,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.7,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 0.94,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.26,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.74,
+   "end": 2.71,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.73,
+   "end": 2.85,
+   "beat": 0
+  },
+  {
+   "w": "5.8 million",
+   "start": 2.86,
+   "end": 4.06,
+   "beat": 0
+  },
+  {
+   "w": "That",
+   "start": 4.32,
+   "end": 4.44,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 4.46,
+   "end": 4.6,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 4.62,
+   "end": 4.76,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 4.78,
+   "end": 4.92,
+   "beat": 1
+  },
+  {
+   "w": "people",
+   "start": 4.94,
+   "end": 5.24,
+   "beat": 1
+  },
+  {
+   "w": "small",
+   "start": 5.26,
+   "end": 5.56,
+   "beat": 1
+  },
+  {
+   "w": "businesses",
+   "start": 5.58,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "employed",
+   "start": 6.14,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 6.54,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "Canada",
+   "start": 6.7,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.1,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "2024.",
+   "start": 7.34,
+   "end": 8.54,
+   "beat": 1
+  },
+  {
+   "w": "46.6%",
+   "start": 8.57,
+   "end": 9.77,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 10.248,
+   "end": 10.468,
+   "beat": 2
+  },
+  {
+   "w": "everyone",
+   "start": 10.488,
+   "end": 10.948,
+   "beat": 2
+  },
+  {
+   "w": "working",
+   "start": 10.968,
+   "end": 11.268,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 11.288,
+   "end": 11.408,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 11.368,
+   "end": 11.488,
+   "beat": 2
+  },
+  {
+   "w": "private",
+   "start": 11.448,
+   "end": 11.88,
+   "beat": 2
+  },
+  {
+   "w": "sector.",
+   "start": 11.9,
+   "end": 12.47,
+   "beat": 2
+  },
+  {
+   "w": "Almost",
+   "start": 12.49,
+   "end": 12.868,
+   "beat": 3
+  },
+  {
+   "w": "half.",
+   "start": 12.888,
+   "end": 13.71,
+   "beat": 3
+  },
+  {
+   "w": "Not",
+   "start": 13.73,
+   "end": 13.908,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 13.928,
+   "end": 14.069,
+   "beat": 3
+  },
+  {
+   "w": "towers.",
+   "start": 14.089,
+   "end": 14.81,
+   "beat": 3
+  },
+  {
+   "w": "In",
+   "start": 14.83,
+   "end": 15.028,
+   "beat": 3
+  },
+  {
+   "w": "shops,",
+   "start": 15.048,
+   "end": 15.78,
+   "beat": 3
+  },
+  {
+   "w": "vans,",
+   "start": 15.8,
+   "end": 16.71,
+   "beat": 3
+  },
+  {
+   "w": "kitchens",
+   "start": 16.73,
+   "end": 17.255,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 17.275,
+   "end": 17.415,
+   "beat": 3
+  },
+  {
+   "w": "garages.",
+   "start": 17.435,
+   "end": 18.39,
+   "beat": 3
+  },
+  {
+   "w": "Big",
+   "start": 18.41,
+   "end": 18.615,
+   "beat": 4
+  },
+  {
+   "w": "companies",
+   "start": 18.635,
+   "end": 19.095,
+   "beat": 4
+  },
+  {
+   "w": "have",
+   "start": 19.115,
+   "end": 19.255,
+   "beat": 4
+  },
+  {
+   "w": "whole",
+   "start": 19.275,
+   "end": 19.66,
+   "beat": 4
+  },
+  {
+   "w": "teams",
+   "start": 19.68,
+   "end": 19.975,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 19.995,
+   "end": 20.115,
+   "beat": 4
+  },
+  {
+   "w": "answer",
+   "start": 20.075,
+   "end": 20.42,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 20.44,
+   "end": 20.56,
+   "beat": 4
+  },
+  {
+   "w": "phone,",
+   "start": 20.555,
+   "end": 21.095,
+   "beat": 4
+  },
+  {
+   "w": "send",
+   "start": 21.115,
+   "end": 21.34,
+   "beat": 4
+  },
+  {
+   "w": "quotes",
+   "start": 21.36,
+   "end": 21.815,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 21.835,
+   "end": 21.975,
+   "beat": 4
+  },
+  {
+   "w": "chase",
+   "start": 21.995,
+   "end": 22.295,
+   "beat": 4
+  },
+  {
+   "w": "invoices.",
+   "start": 22.315,
+   "end": 23.3,
+   "beat": 4
+  },
+  {
+   "w": "Most",
+   "start": 23.32,
+   "end": 23.575,
+   "beat": 5
+  },
+  {
+   "w": "small",
+   "start": 23.595,
+   "end": 23.815,
+   "beat": 5
+  },
+  {
+   "w": "businesses",
+   "start": 23.835,
+   "end": 24.295,
+   "beat": 5
+  },
+  {
+   "w": "have",
+   "start": 24.315,
+   "end": 24.455,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 24.475,
+   "end": 24.615,
+   "beat": 5
+  },
+  {
+   "w": "owner.",
+   "start": 24.635,
+   "end": 25.15,
+   "beat": 5
+  },
+  {
+   "w": "After",
+   "start": 25.17,
+   "end": 25.415,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 25.435,
+   "end": 25.555,
+   "beat": 5
+  },
+  {
+   "w": "full",
+   "start": 25.54,
+   "end": 25.735,
+   "beat": 5
+  },
+  {
+   "w": "day",
+   "start": 25.755,
+   "end": 25.895,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 25.915,
+   "end": 26.035,
+   "beat": 5
+  },
+  {
+   "w": "work.",
+   "start": 25.995,
+   "end": 26.7,
+   "beat": 5
+  },
+  {
+   "w": "That",
+   "start": 26.72,
+   "end": 26.951,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 26.971,
+   "end": 27.111,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 27.131,
+   "end": 27.271,
+   "beat": 6
+  },
+  {
+   "w": "lot",
+   "start": 27.291,
+   "end": 27.431,
+   "beat": 6
+  },
+  {
+   "w": "of",
+   "start": 27.451,
+   "end": 27.591,
+   "beat": 6
+  },
+  {
+   "w": "evenings",
+   "start": 27.611,
+   "end": 28.071,
+   "beat": 6
+  },
+  {
+   "w": "spent",
+   "start": 28.091,
+   "end": 28.311,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 28.331,
+   "end": 28.48,
+   "beat": 6
+  },
+  {
+   "w": "paperwork",
+   "start": 28.5,
+   "end": 29.111,
+   "beat": 6
+  },
+  {
+   "w": "instead",
+   "start": 29.131,
+   "end": 29.351,
+   "beat": 6
+  },
+  {
+   "w": "of",
+   "start": 29.371,
+   "end": 29.491,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 29.451,
+   "end": 29.591,
+   "beat": 6
+  },
+  {
+   "w": "next",
+   "start": 29.611,
+   "end": 29.751,
+   "beat": 6
+  },
+  {
+   "w": "job.",
+   "start": 29.771,
+   "end": 30.42,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 30.44,
+   "end": 30.56,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 30.571,
+   "end": 31.45,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 31.47,
+   "end": 31.62,
+   "beat": 7
+  },
+  {
+   "w": "backbone",
+   "start": 31.64,
+   "end": 32.151,
+   "beat": 7
+  },
+  {
+   "w": "of",
+   "start": 32.171,
+   "end": 32.311,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 32.331,
+   "end": 32.451,
+   "beat": 7
+  },
+  {
+   "w": "economy",
+   "start": 32.411,
+   "end": 32.951,
+   "beat": 7
+  },
+  {
+   "w": "deserves",
+   "start": 32.971,
+   "end": 33.431,
+   "beat": 7
+  },
+  {
+   "w": "better",
+   "start": 33.451,
+   "end": 33.671,
+   "beat": 7
+  },
+  {
+   "w": "tools.",
+   "start": 33.691,
+   "end": 34.39,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 34.41,
+   "end": 34.551,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 34.571,
+   "end": 34.711,
+   "beat": 8
+  },
+  {
+   "w": "evenings",
+   "start": 34.731,
+   "end": 35.111,
+   "beat": 8
+  },
+  {
+   "w": "did",
+   "start": 35.131,
+   "end": 35.271,
+   "beat": 8
+  },
+  {
+   "w": "paperwork",
+   "start": 35.291,
+   "end": 35.831,
+   "beat": 8
+  },
+  {
+   "w": "take",
+   "start": 35.851,
+   "end": 35.991,
+   "beat": 8
+  },
+  {
+   "w": "this",
+   "start": 36.011,
+   "end": 36.151,
+   "beat": 8
+  },
+  {
+   "w": "week?",
+   "start": 36.171,
+   "end": 36.9,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 36.92,
+   "end": 37.04,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 36.971,
+   "end": 37.111,
+   "beat": 8
+  },
+  {
+   "w": "small",
+   "start": 37.131,
+   "end": 37.431,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 37.451,
+   "end": 38.06,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.08,
+   "end": 38.631,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.651,
+   "end": 38.791,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 38.811,
+   "end": 39.111,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.131,
+   "end": 39.66,
+   "beat": 8
+  },
+  {
+   "w": "quotes",
+   "start": 39.68,
+   "end": 40.071,
+   "beat": 8
+  },
+  {
+   "w": "made",
+   "start": 40.091,
+   "end": 40.231,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 40.251,
+   "end": 40.391,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.411,
+   "end": 40.531,
+   "beat": 8
+  },
+  {
+   "w": "minute",
+   "start": 40.491,
+   "end": 40.711,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 40.731,
+   "end": 40.871,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 40.891,
+   "end": 41.111,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 41.131,
+   "end": 41.271,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 41.291,
+   "end": 41.511,
+   "beat": 8
+  },
+  {
+   "w": "phone,",
+   "start": 41.531,
+   "end": 42.0,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 42.02,
+   "end": 42.231,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 42.251,
+   "end": 42.471,
+   "beat": 8
+  },
+  {
+   "w": "record",
+   "start": 42.491,
+   "end": 42.871,
+   "beat": 8
+  },
+  {
+   "w": "per",
+   "start": 42.891,
+   "end": 43.111,
+   "beat": 8
+  },
+  {
+   "w": "customer,",
+   "start": 43.131,
+   "end": 43.73,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 43.75,
+   "end": 43.911,
+   "beat": 8
+  },
+  {
+   "w": "what",
+   "start": 43.931,
+   "end": 44.071,
+   "beat": 8
+  },
+  {
+   "w": "they",
+   "start": 44.091,
+   "end": 44.231,
+   "beat": 8
+  },
+  {
+   "w": "asked",
+   "start": 44.251,
+   "end": 44.551,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 44.571,
+   "end": 44.82,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.84,
+   "end": 44.96,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 44.971,
+   "end": 45.111,
+   "beat": 8
+  },
+  {
+   "w": "price",
+   "start": 45.131,
+   "end": 45.431,
+   "beat": 8
+  },
+  {
+   "w": "when",
+   "start": 45.451,
+   "end": 45.591,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 45.611,
+   "end": 45.751,
+   "beat": 8
+  },
+  {
+   "w": "was",
+   "start": 45.771,
+   "end": 45.911,
+   "beat": 8
+  },
+  {
+   "w": "quoted.",
+   "start": 45.931,
+   "end": 46.48,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 46.5,
+   "end": 47.653,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 4.32
+  },
+  {
+   "i": 1,
+   "start": 4.32,
+   "word0": 9,
+   "v": {},
+   "end": 8.57
+  },
+  {
+   "i": 2,
+   "start": 8.57,
+   "word0": 21,
+   "v": {},
+   "end": 12.49
+  },
+  {
+   "i": 3,
+   "start": 12.49,
+   "word0": 29,
+   "v": {},
+   "end": 18.41
+  },
+  {
+   "i": 4,
+   "start": 18.41,
+   "word0": 40,
+   "v": {},
+   "end": 23.32
+  },
+  {
+   "i": 5,
+   "start": 23.32,
+   "word0": 54,
+   "v": {},
+   "end": 26.72
+  },
+  {
+   "i": 6,
+   "start": 26.72,
+   "word0": 66,
+   "v": {},
+   "end": 30.44
+  },
+  {
+   "i": 7,
+   "start": 30.44,
+   "word0": 80,
+   "v": {},
+   "end": 34.41
+  },
+  {
+   "i": 8,
+   "start": 34.41,
+   "word0": 90,
+   "v": {},
+   "end": 48.013
+  }
+ ],
+ "hook": "Small businesses employ almost half of private sector workers in Canada.",
+ "series": "By the numbers",
+ "title": "Almost half",
+ "end": {}
+}

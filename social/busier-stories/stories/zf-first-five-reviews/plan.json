@@ -1,0 +1,100 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "listing",
+   "beat": 0,
+   "photo": "clean",
+   "zero": true,
+   "empty": true,
+   "none": [
+    "@zero",
+    "@reviews"
+   ]
+  },
+  {
+   "kind": "profile",
+   "beat": 1,
+   "head": "First five reviews",
+   "intro": [
+    "@first",
+    "@five"
+   ],
+   "key": [
+    "five"
+   ],
+   "steps": [
+    {
+     "at": "@b2:Ask",
+     "title": "Right moment",
+     "panel": "moment"
+    },
+    {
+     "at": "@b3:Make",
+     "title": "One tap",
+     "panel": "link",
+     "tap": "@b3:tap"
+    },
+    {
+     "at": "@b4:Ask",
+     "title": "Five happiest",
+     "panel": "five"
+    },
+    {
+     "at": "@b5:Reply",
+     "title": "Reply",
+     "panel": "reply",
+     "reply": "@b5:every"
+    },
+    {
+     "at": "@b6:never",
+     "title": "Never",
+     "panel": "never",
+     "x1": "@b6:pay",
+     "x2": "@b6:write"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@reviews",
+   "to": "@ask",
+   "key": [
+    "ask"
+   ],
+   "size": 96,
+   "y": 800,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Who",
+    "@first"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@every",
+     "to": "@appointment"
+    },
+    {
+     "from": "@your",
+     "to": "@email"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
