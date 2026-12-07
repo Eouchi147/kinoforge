@@ -123,7 +123,8 @@
      "start": 7.86,
      "end": 7.98
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -183,7 +184,8 @@
      "start": 3.92,
      "end": 4.26
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -293,7 +295,8 @@
      "start": 6.6,
      "end": 6.94
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -313,7 +316,8 @@
      "start": 0.32,
      "end": 1.02
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -398,7 +402,8 @@
      "start": 4.32,
      "end": 4.56
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -418,7 +423,8 @@
      "start": 0.72,
      "end": 1.44
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -463,40 +469,41 @@
      "start": 1.5,
      "end": 1.98
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
    "voice": "sarah",
-   "text": "Luc\u00eda Morales, 416 555 0129.",
+   "text": "Luc\u00eda Morales, cuatro uno seis, cinco cinco cinco, cero uno dos nueve.",
    "lang": "es",
    "file": "audio/dialogue/line7.mp3",
-   "dur": 5.486,
+   "dur": 6.609,
    "words": [
     {
-     "w": "Lucia",
+     "w": "Luc\u00eda",
      "start": 0.0,
-     "end": 0.46
+     "end": 0.44
     },
     {
      "w": "Morales,",
-     "start": 0.46,
-     "end": 1.12
+     "start": 0.44,
+     "end": 1.0
     },
     {
      "w": "416",
-     "start": 1.38,
-     "end": 2.14
+     "start": 1.26,
+     "end": 2.18
     },
     {
      "w": "-555",
-     "start": 2.14,
-     "end": 3.46
+     "start": 2.18,
+     "end": 3.9
     },
     {
      "w": "-0129.",
-     "start": 3.46,
-     "end": 5.18
+     "start": 3.9,
+     "end": 5.96
     }
    ]
   },
@@ -573,7 +580,8 @@
      "start": 4.28,
      "end": 4.7
     }
-   ]
+   ],
+   "reused": true
   }
  ]
 }
