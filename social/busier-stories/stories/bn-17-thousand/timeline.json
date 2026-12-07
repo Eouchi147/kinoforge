@@ -1,0 +1,889 @@
+{
+ "duration": 57.806,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.27,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.54,
+   "end": 0.66,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.78,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.18,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.5,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.98,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.22,
+   "end": 2.79,
+   "beat": 0
+  },
+  {
+   "w": "16,953",
+   "start": 2.81,
+   "end": 4.01,
+   "beat": 0
+  },
+  {
+   "w": "That",
+   "start": 6.04,
+   "end": 6.2,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 6.22,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 6.46,
+   "end": 6.6,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 6.62,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "medium",
+   "start": 6.86,
+   "end": 7.26,
+   "beat": 1
+  },
+  {
+   "w": "sized",
+   "start": 7.28,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "businesses",
+   "start": 7.66,
+   "end": 8.491,
+   "beat": 1
+  },
+  {
+   "w": "Canada",
+   "start": 8.511,
+   "end": 8.891,
+   "beat": 1
+  },
+  {
+   "w": "had",
+   "start": 8.911,
+   "end": 9.131,
+   "beat": 1
+  },
+  {
+   "w": "at",
+   "start": 9.151,
+   "end": 9.271,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.25,
+   "end": 9.371,
+   "beat": 1
+  },
+  {
+   "w": "end",
+   "start": 9.391,
+   "end": 9.511,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 9.471,
+   "end": 9.771,
+   "beat": 1
+  },
+  {
+   "w": "2024,",
+   "start": 9.791,
+   "end": 10.651,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 10.671,
+   "end": 10.971,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 10.991,
+   "end": 11.111,
+   "beat": 1
+  },
+  {
+   "w": "federal",
+   "start": 11.1,
+   "end": 11.55,
+   "beat": 1
+  },
+  {
+   "w": "statistics.",
+   "start": 11.57,
+   "end": 12.52,
+   "beat": 1
+  },
+  {
+   "w": "A",
+   "start": 12.54,
+   "end": 12.76,
+   "beat": 1
+  },
+  {
+   "w": "hundred",
+   "start": 12.78,
+   "end": 13.131,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 13.151,
+   "end": 13.451,
+   "beat": 1
+  },
+  {
+   "w": "499",
+   "start": 13.471,
+   "end": 14.491,
+   "beat": 1
+  },
+  {
+   "w": "employees.",
+   "start": 14.511,
+   "end": 15.57,
+   "beat": 1
+  },
+  {
+   "w": "Out",
+   "start": 15.59,
+   "end": 15.811,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 15.831,
+   "end": 15.971,
+   "beat": 2
+  },
+  {
+   "w": "more",
+   "start": 15.991,
+   "end": 16.131,
+   "beat": 2
+  },
+  {
+   "w": "than",
+   "start": 16.151,
+   "end": 16.291,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 16.311,
+   "end": 16.451,
+   "beat": 2
+  },
+  {
+   "w": "million.",
+   "start": 16.471,
+   "end": 17.24,
+   "beat": 2
+  },
+  {
+   "w": "Almost",
+   "start": 17.26,
+   "end": 17.61,
+   "beat": 2
+  },
+  {
+   "w": "all",
+   "start": 17.63,
+   "end": 17.811,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 17.831,
+   "end": 17.971,
+   "beat": 2
+  },
+  {
+   "w": "them",
+   "start": 17.991,
+   "end": 18.131,
+   "beat": 2
+  },
+  {
+   "w": "are",
+   "start": 18.151,
+   "end": 18.291,
+   "beat": 2
+  },
+  {
+   "w": "small.",
+   "start": 18.311,
+   "end": 18.92,
+   "beat": 2
+  },
+  {
+   "w": "1.5%",
+   "start": 18.94,
+   "end": 19.971,
+   "beat": 2
+  },
+  {
+   "w": "are",
+   "start": 19.991,
+   "end": 20.131,
+   "beat": 2
+  },
+  {
+   "w": "medium.",
+   "start": 20.151,
+   "end": 20.93,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 20.95,
+   "end": 21.091,
+   "beat": 3
+  },
+  {
+   "w": "growing",
+   "start": 21.111,
+   "end": 21.491,
+   "beat": 3
+  },
+  {
+   "w": "past",
+   "start": 21.511,
+   "end": 21.811,
+   "beat": 3
+  },
+  {
+   "w": "small",
+   "start": 21.831,
+   "end": 22.211,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 22.231,
+   "end": 22.451,
+   "beat": 3
+  },
+  {
+   "w": "rare.",
+   "start": 22.471,
+   "end": 23.21,
+   "beat": 3
+  },
+  {
+   "w": "Ask",
+   "start": 23.23,
+   "end": 23.474,
+   "beat": 3
+  },
+  {
+   "w": "what",
+   "start": 23.494,
+   "end": 23.634,
+   "beat": 3
+  },
+  {
+   "w": "grows",
+   "start": 23.654,
+   "end": 24.05,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 24.07,
+   "end": 24.194,
+   "beat": 3
+  },
+  {
+   "w": "you,",
+   "start": 24.214,
+   "end": 24.6,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 24.62,
+   "end": 24.754,
+   "beat": 3
+  },
+  {
+   "w": "what",
+   "start": 24.774,
+   "end": 24.994,
+   "beat": 3
+  },
+  {
+   "w": "does",
+   "start": 25.014,
+   "end": 25.29,
+   "beat": 3
+  },
+  {
+   "w": "not.",
+   "start": 25.31,
+   "end": 25.88,
+   "beat": 3
+  },
+  {
+   "w": "Your",
+   "start": 25.9,
+   "end": 26.114,
+   "beat": 4
+  },
+  {
+   "w": "skill",
+   "start": 26.134,
+   "end": 26.514,
+   "beat": 4
+  },
+  {
+   "w": "grows.",
+   "start": 26.534,
+   "end": 27.17,
+   "beat": 4
+  },
+  {
+   "w": "Your",
+   "start": 27.19,
+   "end": 27.394,
+   "beat": 4
+  },
+  {
+   "w": "team",
+   "start": 27.414,
+   "end": 27.794,
+   "beat": 4
+  },
+  {
+   "w": "grows.",
+   "start": 27.814,
+   "end": 28.67,
+   "beat": 4
+  },
+  {
+   "w": "One",
+   "start": 28.69,
+   "end": 28.914,
+   "beat": 4
+  },
+  {
+   "w": "owner",
+   "start": 28.934,
+   "end": 29.314,
+   "beat": 4
+  },
+  {
+   "w": "answering",
+   "start": 29.334,
+   "end": 29.874,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 29.894,
+   "end": 30.194,
+   "beat": 4
+  },
+  {
+   "w": "call",
+   "start": 30.214,
+   "end": 30.59,
+   "beat": 4
+  },
+  {
+   "w": "does",
+   "start": 30.61,
+   "end": 30.834,
+   "beat": 4
+  },
+  {
+   "w": "not.",
+   "start": 30.854,
+   "end": 31.54,
+   "beat": 4
+  },
+  {
+   "w": "At",
+   "start": 31.56,
+   "end": 31.874,
+   "beat": 5
+  },
+  {
+   "w": "ten",
+   "start": 31.894,
+   "end": 32.034,
+   "beat": 5
+  },
+  {
+   "w": "customers",
+   "start": 32.054,
+   "end": 32.434,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 32.454,
+   "end": 32.574,
+   "beat": 5
+  },
+  {
+   "w": "week,",
+   "start": 32.534,
+   "end": 33.04,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 33.06,
+   "end": 33.44,
+   "beat": 5
+  },
+  {
+   "w": "works.",
+   "start": 33.46,
+   "end": 33.95,
+   "beat": 5
+  },
+  {
+   "w": "At",
+   "start": 33.97,
+   "end": 34.274,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 34.294,
+   "end": 34.414,
+   "beat": 5
+  },
+  {
+   "w": "hundred,",
+   "start": 34.36,
+   "end": 34.84,
+   "beat": 5
+  },
+  {
+   "w": "things",
+   "start": 34.86,
+   "end": 35.074,
+   "beat": 5
+  },
+  {
+   "w": "get",
+   "start": 35.094,
+   "end": 35.314,
+   "beat": 5
+  },
+  {
+   "w": "missed.",
+   "start": 35.334,
+   "end": 36.11,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 36.13,
+   "end": 36.274,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 36.294,
+   "end": 37.05,
+   "beat": 6
+  },
+  {
+   "w": "build",
+   "start": 37.07,
+   "end": 37.474,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 37.494,
+   "end": 37.714,
+   "beat": 6
+  },
+  {
+   "w": "system",
+   "start": 37.734,
+   "end": 38.034,
+   "beat": 6
+  },
+  {
+   "w": "before",
+   "start": 38.054,
+   "end": 38.274,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 38.294,
+   "end": 38.514,
+   "beat": 6
+  },
+  {
+   "w": "need",
+   "start": 38.534,
+   "end": 38.674,
+   "beat": 6
+  },
+  {
+   "w": "it.",
+   "start": 38.694,
+   "end": 39.18,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 39.2,
+   "end": 39.394,
+   "beat": 7
+  },
+  {
+   "w": "breaks",
+   "start": 39.414,
+   "end": 39.874,
+   "beat": 7
+  },
+  {
+   "w": "first",
+   "start": 39.894,
+   "end": 40.114,
+   "beat": 7
+  },
+  {
+   "w": "if",
+   "start": 40.134,
+   "end": 40.254,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 40.214,
+   "end": 40.354,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 40.374,
+   "end": 40.834,
+   "beat": 7
+  },
+  {
+   "w": "double?",
+   "start": 40.854,
+   "end": 41.72,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 41.74,
+   "end": 41.86,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.845,
+   "end": 41.965,
+   "beat": 7
+  },
+  {
+   "w": "growing",
+   "start": 41.925,
+   "end": 42.305,
+   "beat": 7
+  },
+  {
+   "w": "company,",
+   "start": 42.325,
+   "end": 42.94,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 42.96,
+   "end": 43.585,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 43.605,
+   "end": 43.825,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 43.845,
+   "end": 44.225,
+   "beat": 7
+  },
+  {
+   "w": "system,",
+   "start": 44.245,
+   "end": 44.705,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 44.725,
+   "end": 45.105,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.125,
+   "end": 45.265,
+   "beat": 7
+  },
+  {
+   "w": "run",
+   "start": 45.285,
+   "end": 45.505,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 45.525,
+   "end": 45.745,
+   "beat": 7
+  },
+  {
+   "w": "you:",
+   "start": 45.765,
+   "end": 46.21,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 46.23,
+   "end": 46.385,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 46.405,
+   "end": 46.785,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 46.805,
+   "end": 47.44,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 47.46,
+   "end": 47.665,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 47.685,
+   "end": 48.065,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 48.085,
+   "end": 48.305,
+   "beat": 7
+  },
+  {
+   "w": "call,",
+   "start": 48.325,
+   "end": 48.96,
+   "beat": 7
+  },
+  {
+   "w": "online",
+   "start": 48.98,
+   "end": 49.508,
+   "beat": 7
+  },
+  {
+   "w": "booking,",
+   "start": 49.528,
+   "end": 50.07,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 50.09,
+   "end": 50.228,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 50.248,
+   "end": 50.388,
+   "beat": 7
+  },
+  {
+   "w": "one-page",
+   "start": 50.408,
+   "end": 50.868,
+   "beat": 7
+  },
+  {
+   "w": "report",
+   "start": 50.888,
+   "end": 51.348,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 51.368,
+   "end": 51.58,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 51.6,
+   "end": 51.72,
+   "beat": 7
+  },
+  {
+   "w": "first",
+   "start": 51.688,
+   "end": 51.908,
+   "beat": 7
+  },
+  {
+   "w": "of",
+   "start": 51.928,
+   "end": 52.068,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 52.088,
+   "end": 52.308,
+   "beat": 7
+  },
+  {
+   "w": "month.",
+   "start": 52.328,
+   "end": 53.13,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 53.15,
+   "end": 54.35,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.04
+  },
+  {
+   "i": 1,
+   "start": 6.04,
+   "word0": 9,
+   "v": {},
+   "end": 15.59
+  },
+  {
+   "i": 2,
+   "start": 15.59,
+   "word0": 32,
+   "v": {},
+   "end": 20.95
+  },
+  {
+   "i": 3,
+   "start": 20.95,
+   "word0": 47,
+   "v": {},
+   "end": 25.9
+  },
+  {
+   "i": 4,
+   "start": 25.9,
+   "word0": 62,
+   "v": {},
+   "end": 31.56
+  },
+  {
+   "i": 5,
+   "start": 31.56,
+   "word0": 75,
+   "v": {},
+   "end": 36.13
+  },
+  {
+   "i": 6,
+   "start": 36.13,
+   "word0": 88,
+   "v": {},
+   "end": 39.2
+  },
+  {
+   "i": 7,
+   "start": 39.2,
+   "word0": 97,
+   "v": {},
+   "end": 55.006
+  }
+ ],
+ "hook": "Out of more than a million businesses in Canada, fewer than seventeen thousand are medium sized.",
+ "series": "By the numbers",
+ "title": "The rare middle",
+ "end": {}
+}

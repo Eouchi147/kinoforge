@@ -1,0 +1,979 @@
+{
+ "duration": 52.923,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.5,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.52,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.58,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.74,
+   "end": 1.86,
+   "beat": 0
+  },
+  {
+   "w": "driving",
+   "start": 1.82,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "school.",
+   "start": 2.3,
+   "end": 2.72,
+   "beat": 0
+  },
+  {
+   "w": "Many",
+   "start": 2.74,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "of",
+   "start": 2.94,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "my",
+   "start": 3.1,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "callers",
+   "start": 3.26,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 3.58,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "new",
+   "start": 3.74,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 3.9,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "Canada,",
+   "start": 4.06,
+   "end": 4.59,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 4.61,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "English",
+   "start": 4.78,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 5.1,
+   "end": 5.24,
+   "beat": 0
+  },
+  {
+   "w": "hard",
+   "start": 5.26,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 5.5,
+   "end": 5.62,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 5.58,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "phone.",
+   "start": 5.74,
+   "end": 6.16,
+   "beat": 0
+  },
+  {
+   "w": "What",
+   "start": 6.18,
+   "end": 6.36,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 6.54,
+   "end": 6.66,
+   "beat": 0
+  },
+  {
+   "w": "do?",
+   "start": 6.62,
+   "end": 7.19,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 7.21,
+   "end": 7.52,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 7.54,
+   "end": 8.05,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 8.07,
+   "end": 8.24,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.26,
+   "end": 8.38,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 8.34,
+   "end": 8.48,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 8.5,
+   "end": 8.64,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 8.66,
+   "end": 9.27,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 9.29,
+   "end": 9.68,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 9.7,
+   "end": 10.12,
+   "beat": 2
+  },
+  {
+   "w": "answer",
+   "start": 10.14,
+   "end": 10.48,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 10.5,
+   "end": 10.64,
+   "beat": 2
+  },
+  {
+   "w": "English",
+   "start": 10.66,
+   "end": 10.96,
+   "beat": 2
+  },
+  {
+   "w": "only.",
+   "start": 10.98,
+   "end": 11.36,
+   "beat": 2
+  },
+  {
+   "w": "Simple.",
+   "start": 11.38,
+   "end": 12.22,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 12.24,
+   "end": 12.36,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.34,
+   "end": 12.48,
+   "beat": 2
+  },
+  {
+   "w": "caller",
+   "start": 12.5,
+   "end": 12.8,
+   "beat": 2
+  },
+  {
+   "w": "who",
+   "start": 12.82,
+   "end": 12.96,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.98,
+   "end": 13.2,
+   "beat": 2
+  },
+  {
+   "w": "not",
+   "start": 13.22,
+   "end": 13.36,
+   "beat": 2
+  },
+  {
+   "w": "understood",
+   "start": 13.38,
+   "end": 13.93,
+   "beat": 2
+  },
+  {
+   "w": "tries",
+   "start": 13.95,
+   "end": 14.24,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 14.26,
+   "end": 14.38,
+   "beat": 2
+  },
+  {
+   "w": "next",
+   "start": 14.34,
+   "end": 14.6,
+   "beat": 2
+  },
+  {
+   "w": "school.",
+   "start": 14.62,
+   "end": 15.36,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 15.38,
+   "end": 15.95,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 15.97,
+   "end": 16.3,
+   "beat": 3
+  },
+  {
+   "w": "hire",
+   "start": 16.32,
+   "end": 16.59,
+   "beat": 3
+  },
+  {
+   "w": "someone",
+   "start": 16.61,
+   "end": 16.91,
+   "beat": 3
+  },
+  {
+   "w": "for",
+   "start": 16.93,
+   "end": 17.07,
+   "beat": 3
+  },
+  {
+   "w": "each",
+   "start": 17.09,
+   "end": 17.31,
+   "beat": 3
+  },
+  {
+   "w": "language.",
+   "start": 17.33,
+   "end": 17.94,
+   "beat": 3
+  },
+  {
+   "w": "Friendly.",
+   "start": 17.96,
+   "end": 18.53,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 18.55,
+   "end": 18.75,
+   "beat": 3
+  },
+  {
+   "w": "which",
+   "start": 18.77,
+   "end": 18.99,
+   "beat": 3
+  },
+  {
+   "w": "languages,",
+   "start": 19.01,
+   "end": 19.71,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 19.73,
+   "end": 19.95,
+   "beat": 3
+  },
+  {
+   "w": "for",
+   "start": 19.97,
+   "end": 20.11,
+   "beat": 3
+  },
+  {
+   "w": "how",
+   "start": 20.13,
+   "end": 20.27,
+   "beat": 3
+  },
+  {
+   "w": "many",
+   "start": 20.29,
+   "end": 20.51,
+   "beat": 3
+  },
+  {
+   "w": "hours?",
+   "start": 20.53,
+   "end": 21.3,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 21.32,
+   "end": 21.87,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 21.89,
+   "end": 22.26,
+   "beat": 4
+  },
+  {
+   "w": "let",
+   "start": 22.28,
+   "end": 22.43,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.45,
+   "end": 22.59,
+   "beat": 4
+  },
+  {
+   "w": "first",
+   "start": 22.61,
+   "end": 22.83,
+   "beat": 4
+  },
+  {
+   "w": "call",
+   "start": 22.85,
+   "end": 23.15,
+   "beat": 4
+  },
+  {
+   "w": "happen",
+   "start": 23.17,
+   "end": 23.39,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 23.41,
+   "end": 23.55,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.57,
+   "end": 23.71,
+   "beat": 4
+  },
+  {
+   "w": "caller's",
+   "start": 23.73,
+   "end": 24.11,
+   "beat": 4
+  },
+  {
+   "w": "own",
+   "start": 24.13,
+   "end": 24.35,
+   "beat": 4
+  },
+  {
+   "w": "language.",
+   "start": 24.37,
+   "end": 25.17,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 25.19,
+   "end": 25.469,
+   "beat": 4
+  },
+  {
+   "w": "price,",
+   "start": 25.489,
+   "end": 26.09,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 26.11,
+   "end": 26.269,
+   "beat": 4
+  },
+  {
+   "w": "times,",
+   "start": 26.289,
+   "end": 27.1,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 27.12,
+   "end": 27.24,
+   "beat": 4
+  },
+  {
+   "w": "booking.",
+   "start": 27.249,
+   "end": 28.11,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 28.13,
+   "end": 28.349,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 28.369,
+   "end": 28.509,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 28.529,
+   "end": 28.669,
+   "beat": 5
+  },
+  {
+   "w": "what",
+   "start": 28.689,
+   "end": 28.829,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 28.849,
+   "end": 28.989,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 29.009,
+   "end": 29.149,
+   "beat": 5
+  },
+  {
+   "w": "best.",
+   "start": 29.169,
+   "end": 29.73,
+   "beat": 5
+  },
+  {
+   "w": "You",
+   "start": 29.75,
+   "end": 29.95,
+   "beat": 5
+  },
+  {
+   "w": "teach,",
+   "start": 29.97,
+   "end": 30.51,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 30.53,
+   "end": 30.669,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 30.689,
+   "end": 30.829,
+   "beat": 5
+  },
+  {
+   "w": "car,",
+   "start": 30.849,
+   "end": 31.38,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 31.4,
+   "end": 31.55,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 31.57,
+   "end": 31.789,
+   "beat": 5
+  },
+  {
+   "w": "hands.",
+   "start": 31.809,
+   "end": 32.52,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.54,
+   "end": 32.762,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.782,
+   "end": 33.4,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 33.42,
+   "end": 33.642,
+   "beat": 6
+  },
+  {
+   "w": "book",
+   "start": 33.662,
+   "end": 33.962,
+   "beat": 6
+  },
+  {
+   "w": "with",
+   "start": 33.982,
+   "end": 34.122,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.142,
+   "end": 34.282,
+   "beat": 6
+  },
+  {
+   "w": "business",
+   "start": 34.302,
+   "end": 34.682,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 34.702,
+   "end": 34.922,
+   "beat": 6
+  },
+  {
+   "w": "understands",
+   "start": 34.942,
+   "end": 35.81,
+   "beat": 6
+  },
+  {
+   "w": "them.",
+   "start": 35.83,
+   "end": 35.95,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 35.902,
+   "end": 36.042,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 36.062,
+   "end": 36.182,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 36.142,
+   "end": 36.282,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 36.302,
+   "end": 36.682,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 36.702,
+   "end": 37.41,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 37.43,
+   "end": 37.55,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 37.502,
+   "end": 37.622,
+   "beat": 7
+  },
+  {
+   "w": "driving",
+   "start": 37.582,
+   "end": 38.042,
+   "beat": 7
+  },
+  {
+   "w": "school,",
+   "start": 38.062,
+   "end": 38.53,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 38.55,
+   "end": 39.162,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.182,
+   "end": 39.322,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 39.342,
+   "end": 39.562,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 39.582,
+   "end": 40.29,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 40.31,
+   "end": 40.462,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 40.482,
+   "end": 40.862,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 40.882,
+   "end": 41.502,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 41.522,
+   "end": 41.662,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 41.682,
+   "end": 42.062,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 42.082,
+   "end": 42.32,
+   "beat": 7
+  },
+  {
+   "w": "call",
+   "start": 42.34,
+   "end": 42.702,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 42.722,
+   "end": 42.842,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.802,
+   "end": 42.922,
+   "beat": 7
+  },
+  {
+   "w": "business's",
+   "start": 42.882,
+   "end": 43.422,
+   "beat": 7
+  },
+  {
+   "w": "name,",
+   "start": 43.442,
+   "end": 43.86,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 43.88,
+   "end": 44.0,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 44.002,
+   "end": 44.142,
+   "beat": 7
+  },
+  {
+   "w": "caller's",
+   "start": 44.162,
+   "end": 44.622,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 44.642,
+   "end": 44.862,
+   "beat": 7
+  },
+  {
+   "w": "language,",
+   "start": 44.882,
+   "end": 45.44,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.46,
+   "end": 45.582,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 45.602,
+   "end": 45.902,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 45.922,
+   "end": 46.062,
+   "beat": 7
+  },
+  {
+   "w": "work,",
+   "start": 46.082,
+   "end": 46.42,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 46.44,
+   "end": 46.622,
+   "beat": 7
+  },
+  {
+   "w": "each",
+   "start": 46.642,
+   "end": 46.862,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 46.882,
+   "end": 47.262,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 47.282,
+   "end": 47.502,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 47.522,
+   "end": 47.642,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.602,
+   "end": 47.822,
+   "beat": 7
+  },
+  {
+   "w": "phone.",
+   "start": 47.842,
+   "end": 48.37,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.39,
+   "end": 49.59,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.21
+  },
+  {
+   "i": 1,
+   "start": 7.21,
+   "word0": 27,
+   "v": {},
+   "end": 9.29
+  },
+  {
+   "i": 2,
+   "start": 9.29,
+   "word0": 34,
+   "v": {},
+   "end": 15.38
+  },
+  {
+   "i": 3,
+   "start": 15.38,
+   "word0": 52,
+   "v": {},
+   "end": 21.32
+  },
+  {
+   "i": 4,
+   "start": 21.32,
+   "word0": 68,
+   "v": {},
+   "end": 28.13
+  },
+  {
+   "i": 5,
+   "start": 28.13,
+   "word0": 86,
+   "v": {},
+   "end": 32.54
+  },
+  {
+   "i": 6,
+   "start": 32.54,
+   "word0": 101,
+   "v": {},
+   "end": 35.902
+  },
+  {
+   "i": 7,
+   "start": 35.902,
+   "word0": 111,
+   "v": {},
+   "end": 50.123
+  }
+ ],
+ "hook": "A driving instructor asks: many of my callers are new to Canada, and English is hard on the phone. What should I do?",
+ "series": "Owner asks",
+ "title": "Callers in other languages",
+ "end": {}
+}

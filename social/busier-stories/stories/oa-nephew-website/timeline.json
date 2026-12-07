@@ -1,0 +1,980 @@
+{
+ "duration": 55.244,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.61,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.63,
+   "end": 1.75,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.66,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.9,
+   "end": 2.02,
+   "beat": 0
+  },
+  {
+   "w": "hardware",
+   "start": 1.98,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "store.",
+   "start": 2.46,
+   "end": 2.86,
+   "beat": 0
+  },
+  {
+   "w": "My",
+   "start": 2.88,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "nephew",
+   "start": 3.02,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "built",
+   "start": 3.42,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "our",
+   "start": 3.66,
+   "end": 3.78,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 3.74,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "eight",
+   "start": 4.22,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "years",
+   "start": 4.46,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "ago.",
+   "start": 4.62,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "Is",
+   "start": 5.1,
+   "end": 5.25,
+   "beat": 0
+  },
+  {
+   "w": "it",
+   "start": 5.27,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "still",
+   "start": 5.42,
+   "end": 5.56,
+   "beat": 0
+  },
+  {
+   "w": "good",
+   "start": 5.58,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "enough?",
+   "start": 5.74,
+   "end": 6.41,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 6.43,
+   "end": 6.76,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 6.78,
+   "end": 7.43,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 7.45,
+   "end": 7.57,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 7.58,
+   "end": 7.72,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 7.74,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 7.9,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 8.06,
+   "end": 8.72,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 8.74,
+   "end": 9.131,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 9.151,
+   "end": 9.611,
+   "beat": 2
+  },
+  {
+   "w": "leave",
+   "start": 9.631,
+   "end": 9.931,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 9.951,
+   "end": 10.27,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 10.29,
+   "end": 10.491,
+   "beat": 2
+  },
+  {
+   "w": "costs",
+   "start": 10.511,
+   "end": 10.891,
+   "beat": 2
+  },
+  {
+   "w": "nothing.",
+   "start": 10.911,
+   "end": 11.64,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 11.66,
+   "end": 11.78,
+   "beat": 2
+  },
+  {
+   "w": "eight",
+   "start": 11.791,
+   "end": 12.091,
+   "beat": 2
+  },
+  {
+   "w": "years",
+   "start": 12.111,
+   "end": 12.331,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.351,
+   "end": 12.571,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.591,
+   "end": 12.811,
+   "beat": 2
+  },
+  {
+   "w": "long",
+   "start": 12.831,
+   "end": 12.971,
+   "beat": 2
+  },
+  {
+   "w": "time",
+   "start": 12.991,
+   "end": 13.211,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 13.231,
+   "end": 13.451,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.471,
+   "end": 13.611,
+   "beat": 2
+  },
+  {
+   "w": "phone.",
+   "start": 13.631,
+   "end": 14.27,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 14.29,
+   "end": 14.651,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 14.671,
+   "end": 15.2,
+   "beat": 3
+  },
+  {
+   "w": "start",
+   "start": 15.22,
+   "end": 15.611,
+   "beat": 3
+  },
+  {
+   "w": "over.",
+   "start": 15.631,
+   "end": 16.06,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 16.08,
+   "end": 16.2,
+   "beat": 3
+  },
+  {
+   "w": "fresh",
+   "start": 16.191,
+   "end": 16.571,
+   "beat": 3
+  },
+  {
+   "w": "look.",
+   "start": 16.591,
+   "end": 17.35,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 17.37,
+   "end": 17.49,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 17.483,
+   "end": 17.623,
+   "beat": 3
+  },
+  {
+   "w": "may",
+   "start": 17.643,
+   "end": 17.783,
+   "beat": 3
+  },
+  {
+   "w": "throw",
+   "start": 17.803,
+   "end": 18.023,
+   "beat": 3
+  },
+  {
+   "w": "out",
+   "start": 18.043,
+   "end": 18.22,
+   "beat": 3
+  },
+  {
+   "w": "what",
+   "start": 18.24,
+   "end": 18.423,
+   "beat": 3
+  },
+  {
+   "w": "still",
+   "start": 18.443,
+   "end": 18.583,
+   "beat": 3
+  },
+  {
+   "w": "works.",
+   "start": 18.603,
+   "end": 19.32,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 19.34,
+   "end": 19.783,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 19.803,
+   "end": 20.25,
+   "beat": 4
+  },
+  {
+   "w": "test",
+   "start": 20.27,
+   "end": 20.663,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 20.683,
+   "end": 20.903,
+   "beat": 4
+  },
+  {
+   "w": "first.",
+   "start": 20.923,
+   "end": 21.5,
+   "beat": 4
+  },
+  {
+   "w": "Open",
+   "start": 21.52,
+   "end": 21.783,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 21.803,
+   "end": 21.943,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 21.963,
+   "end": 22.103,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 22.123,
+   "end": 22.243,
+   "beat": 4
+  },
+  {
+   "w": "own",
+   "start": 22.203,
+   "end": 22.343,
+   "beat": 4
+  },
+  {
+   "w": "phone.",
+   "start": 22.363,
+   "end": 22.82,
+   "beat": 4
+  },
+  {
+   "w": "Count",
+   "start": 22.84,
+   "end": 23.063,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.083,
+   "end": 23.223,
+   "beat": 4
+  },
+  {
+   "w": "seconds.",
+   "start": 23.243,
+   "end": 23.9,
+   "beat": 4
+  },
+  {
+   "w": "Try",
+   "start": 23.92,
+   "end": 24.103,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 24.123,
+   "end": 24.263,
+   "beat": 4
+  },
+  {
+   "w": "find",
+   "start": 24.283,
+   "end": 24.423,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 24.443,
+   "end": 24.583,
+   "beat": 4
+  },
+  {
+   "w": "hours.",
+   "start": 24.603,
+   "end": 25.2,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 25.22,
+   "end": 25.75,
+   "beat": 5
+  },
+  {
+   "w": "fix",
+   "start": 25.77,
+   "end": 25.943,
+   "beat": 5
+  },
+  {
+   "w": "what",
+   "start": 25.963,
+   "end": 26.103,
+   "beat": 5
+  },
+  {
+   "w": "failed,",
+   "start": 26.123,
+   "end": 26.83,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 26.85,
+   "end": 27.144,
+   "beat": 5
+  },
+  {
+   "w": "order.",
+   "start": 27.164,
+   "end": 27.7,
+   "beat": 5
+  },
+  {
+   "w": "Slow",
+   "start": 27.72,
+   "end": 28.264,
+   "beat": 5
+  },
+  {
+   "w": "first.",
+   "start": 28.284,
+   "end": 28.85,
+   "beat": 5
+  },
+  {
+   "w": "Then",
+   "start": 28.87,
+   "end": 29.144,
+   "beat": 5
+  },
+  {
+   "w": "hard",
+   "start": 29.164,
+   "end": 29.384,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 29.404,
+   "end": 29.624,
+   "beat": 5
+  },
+  {
+   "w": "read.",
+   "start": 29.644,
+   "end": 30.15,
+   "beat": 5
+  },
+  {
+   "w": "Then",
+   "start": 30.17,
+   "end": 30.504,
+   "beat": 5
+  },
+  {
+   "w": "out",
+   "start": 30.524,
+   "end": 30.744,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 30.764,
+   "end": 30.904,
+   "beat": 5
+  },
+  {
+   "w": "date.",
+   "start": 30.924,
+   "end": 31.7,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 31.72,
+   "end": 31.84,
+   "beat": 6
+  },
+  {
+   "w": "thank",
+   "start": 31.804,
+   "end": 32.024,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 32.044,
+   "end": 32.184,
+   "beat": 6
+  },
+  {
+   "w": "nephew.",
+   "start": 32.204,
+   "end": 32.82,
+   "beat": 6
+  },
+  {
+   "w": "He",
+   "start": 32.84,
+   "end": 32.96,
+   "beat": 6
+  },
+  {
+   "w": "got",
+   "start": 32.924,
+   "end": 33.064,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 33.084,
+   "end": 33.224,
+   "beat": 6
+  },
+  {
+   "w": "eight",
+   "start": 33.244,
+   "end": 33.544,
+   "beat": 6
+  },
+  {
+   "w": "years.",
+   "start": 33.564,
+   "end": 34.26,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 34.28,
+   "end": 34.478,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 34.498,
+   "end": 35.27,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 35.29,
+   "end": 35.518,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 35.538,
+   "end": 35.77,
+   "beat": 7
+  },
+  {
+   "w": "guess",
+   "start": 35.79,
+   "end": 36.079,
+   "beat": 7
+  },
+  {
+   "w": "about",
+   "start": 36.099,
+   "end": 36.319,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 36.339,
+   "end": 36.478,
+   "beat": 7
+  },
+  {
+   "w": "website.",
+   "start": 36.498,
+   "end": 37.14,
+   "beat": 7
+  },
+  {
+   "w": "Measure",
+   "start": 37.16,
+   "end": 37.598,
+   "beat": 7
+  },
+  {
+   "w": "it.",
+   "start": 37.618,
+   "end": 38.02,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 38.04,
+   "end": 38.16,
+   "beat": 8
+  },
+  {
+   "w": "should",
+   "start": 38.178,
+   "end": 38.318,
+   "beat": 8
+  },
+  {
+   "w": "we",
+   "start": 38.338,
+   "end": 38.479,
+   "beat": 8
+  },
+  {
+   "w": "answer",
+   "start": 38.499,
+   "end": 38.878,
+   "beat": 8
+  },
+  {
+   "w": "next?",
+   "start": 38.898,
+   "end": 39.56,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 39.58,
+   "end": 39.7,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 39.618,
+   "end": 39.758,
+   "beat": 8
+  },
+  {
+   "w": "hardware",
+   "start": 39.778,
+   "end": 40.238,
+   "beat": 8
+  },
+  {
+   "w": "store,",
+   "start": 40.258,
+   "end": 40.76,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 40.78,
+   "end": 41.438,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 41.458,
+   "end": 41.598,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 41.618,
+   "end": 41.918,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 41.938,
+   "end": 42.5,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 42.52,
+   "end": 42.7,
+   "beat": 8
+  },
+  {
+   "w": "free",
+   "start": 42.72,
+   "end": 42.903,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 42.923,
+   "end": 43.383,
+   "beat": 8
+  },
+  {
+   "w": "audit,",
+   "start": 43.403,
+   "end": 43.91,
+   "beat": 8
+  },
+  {
+   "w": "twenty",
+   "start": 43.93,
+   "end": 44.28,
+   "beat": 8
+  },
+  {
+   "w": "seven",
+   "start": 44.3,
+   "end": 44.503,
+   "beat": 8
+  },
+  {
+   "w": "checks",
+   "start": 44.523,
+   "end": 44.903,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 44.923,
+   "end": 45.063,
+   "beat": 8
+  },
+  {
+   "w": "about",
+   "start": 45.083,
+   "end": 45.463,
+   "beat": 8
+  },
+  {
+   "w": "fifteen",
+   "start": 45.483,
+   "end": 45.783,
+   "beat": 8
+  },
+  {
+   "w": "seconds,",
+   "start": 45.803,
+   "end": 46.423,
+   "beat": 8
+  },
+  {
+   "w": "no",
+   "start": 46.443,
+   "end": 46.663,
+   "beat": 8
+  },
+  {
+   "w": "email",
+   "start": 46.683,
+   "end": 47.143,
+   "beat": 8
+  },
+  {
+   "w": "needed,",
+   "start": 47.163,
+   "end": 47.7,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 47.72,
+   "end": 47.84,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 47.803,
+   "end": 47.923,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 47.883,
+   "end": 48.423,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 48.443,
+   "end": 48.663,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 48.683,
+   "end": 48.823,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 48.843,
+   "end": 49.36,
+   "beat": 8
+  },
+  {
+   "w": "fast",
+   "start": 49.38,
+   "end": 49.703,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 49.723,
+   "end": 49.943,
+   "beat": 8
+  },
+  {
+   "w": "phones.",
+   "start": 49.963,
+   "end": 50.62,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.64,
+   "end": 51.84,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.43
+  },
+  {
+   "i": 1,
+   "start": 6.43,
+   "word0": 21,
+   "v": {},
+   "end": 8.74
+  },
+  {
+   "i": 2,
+   "start": 8.74,
+   "word0": 28,
+   "v": {},
+   "end": 14.29
+  },
+  {
+   "i": 3,
+   "start": 14.29,
+   "word0": 45,
+   "v": {},
+   "end": 19.34
+  },
+  {
+   "i": 4,
+   "start": 19.34,
+   "word0": 60,
+   "v": {},
+   "end": 25.22
+  },
+  {
+   "i": 5,
+   "start": 25.22,
+   "word0": 79,
+   "v": {},
+   "end": 31.72
+  },
+  {
+   "i": 6,
+   "start": 31.72,
+   "word0": 95,
+   "v": {},
+   "end": 34.28
+  },
+  {
+   "i": 7,
+   "start": 34.28,
+   "word0": 104,
+   "v": {},
+   "end": 38.04
+  },
+  {
+   "i": 8,
+   "start": 38.04,
+   "word0": 114,
+   "v": {},
+   "end": 52.444
+  }
+ ],
+ "hook": "A hardware store owner asks: my nephew built our website eight years ago. Is it still good enough?",
+ "series": "Owner asks",
+ "title": "My nephew built it",
+ "end": {}
+}
