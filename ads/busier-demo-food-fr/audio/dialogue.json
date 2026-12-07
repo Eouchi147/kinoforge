@@ -225,7 +225,8 @@
      "start": 2.64,
      "end": 2.78
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
@@ -250,7 +251,8 @@
      "start": 0.94,
      "end": 1.3
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "ai",
@@ -320,40 +322,41 @@
      "start": 3.04,
      "end": 3.44
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
    "voice": "chris",
-   "text": "Jordan Miles, 48 rue Elm.",
+   "text": "Jordan Miles, quarante-huit rue Elm.",
    "lang": "fr",
    "file": "audio/dialogue/line5.mp3",
-   "dur": 2.273,
+   "dur": 2.586,
    "words": [
     {
      "w": "Jordan",
      "start": 0.0,
-     "end": 0.28
+     "end": 0.26
     },
     {
      "w": "Miles,",
-     "start": 0.28,
-     "end": 0.64
+     "start": 0.26,
+     "end": 0.7
     },
     {
      "w": "48",
-     "start": 1.02,
-     "end": 1.46
+     "start": 1.0,
+     "end": 1.5
     },
     {
      "w": "rue",
-     "start": 1.46,
-     "end": 1.8
+     "start": 1.5,
+     "end": 2.04
     },
     {
      "w": "Elm",
-     "start": 1.8,
-     "end": 2.22
+     "start": 2.04,
+     "end": 2.54
     }
    ]
   },
@@ -405,115 +408,151 @@
      "start": 1.56,
      "end": 1.66
     }
-   ]
+   ],
+   "reused": true
   },
   {
    "who": "caller",
    "voice": "chris",
-   "text": "416 555 0142.",
+   "text": "quatre un six, cinq cinq cinq, z\u00e9ro un quatre deux.",
    "lang": "fr",
    "file": "audio/dialogue/line7.mp3",
-   "dur": 3.553,
+   "dur": 4.362,
    "words": [
     {
-     "w": "416",
+     "w": "4",
      "start": 0.0,
-     "end": 0.66
+     "end": 0.24
     },
     {
-     "w": "-555",
-     "start": 0.66,
-     "end": 1.74
+     "w": "-1",
+     "start": 0.24,
+     "end": 0.62
     },
     {
-     "w": "-0142.",
-     "start": 1.74,
-     "end": 3.42
+     "w": "-6",
+     "start": 0.62,
+     "end": 0.98
+    },
+    {
+     "w": "-5",
+     "start": 0.98,
+     "end": 1.76
+    },
+    {
+     "w": "-5",
+     "start": 1.76,
+     "end": 2.06
+    },
+    {
+     "w": "-5",
+     "start": 2.06,
+     "end": 2.48
+    },
+    {
+     "w": "-01",
+     "start": 2.48,
+     "end": 3.32
+    },
+    {
+     "w": "-4",
+     "start": 3.32,
+     "end": 3.92
+    },
+    {
+     "w": "-2",
+     "start": 3.92,
+     "end": 4.24
     }
    ]
   },
   {
    "who": "ai",
    "voice": "matilda",
-   "text": "Merci, Jordan. Traiteur pour quarante, samedi midi, livr\u00e9 au 48 rue Elm. Je le r\u00e9serve?",
+   "text": "Merci, Jordan. Traiteur pour quarante, samedi midi, livr\u00e9 au quarante-huit rue Elm. Je le r\u00e9serve?",
    "lang": "fr",
    "file": "audio/dialogue/line8.mp3",
-   "dur": 7.158,
+   "dur": 7.001,
    "words": [
     {
      "w": "Merci",
      "start": 0.0,
-     "end": 0.26
+     "end": 0.28
     },
     {
-     "w": "Jordan,",
-     "start": 0.26,
-     "end": 0.58
+     "w": "Jordan.",
+     "start": 0.28,
+     "end": 0.6
     },
     {
-     "w": "traiteur",
-     "start": 1.24,
-     "end": 1.8
+     "w": "Traiteur",
+     "start": 1.6,
+     "end": 2.04
     },
     {
      "w": "pour",
-     "start": 1.8,
-     "end": 1.98
+     "start": 2.04,
+     "end": 2.22
     },
     {
      "w": "40,",
-     "start": 1.98,
-     "end": 2.38
+     "start": 2.22,
+     "end": 2.6
     },
     {
      "w": "samedi",
-     "start": 2.7,
-     "end": 3.1
+     "start": 2.96,
+     "end": 3.34
     },
     {
-     "w": "midi,",
-     "start": 3.1,
-     "end": 3.5
+     "w": "-midi,",
+     "start": 3.34,
+     "end": 3.66
     },
     {
      "w": "livr\u00e9",
-     "start": 3.84,
-     "end": 4.3
+     "start": 4.04,
+     "end": 4.44
     },
     {
-     "w": "aux",
-     "start": 4.3,
-     "end": 4.5
+     "w": "au",
+     "start": 4.44,
+     "end": 4.58
     },
     {
      "w": "48",
-     "start": 4.5,
-     "end": 5.0
+     "start": 4.58,
+     "end": 4.98
     },
     {
-     "w": "rues",
-     "start": 5.0,
-     "end": 5.36
+     "w": "rue",
+     "start": 4.98,
+     "end": 5.3
     },
     {
      "w": "Helm.",
-     "start": 5.36,
-     "end": 5.78
+     "start": 5.3,
+     "end": 5.62
     },
     {
      "w": "Je",
-     "start": 6.1,
-     "end": 6.44
+     "start": 6.04,
+     "end": 6.2
     },
     {
      "w": "le",
-     "start": 6.44,
-     "end": 6.56
+     "start": 6.2,
+     "end": 6.32
     },
     {
-     "w": "r\u00e9serve.",
-     "start": 6.56,
-     "end": 7.0
+     "w": "r\u00e9serve",
+     "start": 6.32,
+     "end": 6.78
+    },
+    {
+     "w": "?",
+     "start": 6.78,
+     "end": 6.94
     }
    ]
   },
@@ -591,7 +630,8 @@
      "start": 1.38,
      "end": 1.7
     }
-   ]
+   ],
+   "reused": true
   }
  ]
 }
