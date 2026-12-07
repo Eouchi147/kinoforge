@@ -40,6 +40,12 @@ value gives a blank background. Always ask for a throwaway early time first (`--
 The `features` scene fades into `lockup` well before the `lockup` mark (the mark is the spoken `busier.ca`). Read the
 finished list at about `lockup - 2` seconds; closer than that and the frame is mid fade or already the brand screen.
 
+## A mark that draws itself must be checked after it has finished
+
+On 7 Dec the strike through a Myth claim was found to keep growing past its card until the scene ended (its progress was
+never clamped), in six rendered videos. A still at the middle of the beat showed it finished and inside the card. For any
+mark that animates (strike, circle, underline), look at a still about 0.3 s before the scene ends as well.
+
 ## Charts must be checked at their last second
 
 A chart that fills over time (dots, bars) can end its scene half filled if the fill is slower than the beat. On 7 Dec two shown videos said 82% and 98.2% over a grid with about 20 dots lit. For every chart scene, render a still at the last second of the scene and count what is lit against the number on screen.

@@ -1369,7 +1369,7 @@ function marker(kind, box, k, col) {
     const k1 = clamp(k * 2), k2 = clamp(k * 2 - 1);
     c.beginPath(); c.moveTo(x, y); c.lineTo(x + w * k1, y + h * k1); c.stroke();
     if (k2 > 0) { c.beginPath(); c.moveTo(x + w, y); c.lineTo(x + w - w * k2, y + h * k2); c.stroke(); }
-  } else if (kind === 'strike') { c.beginPath(); c.moveTo(x, y + h / 2); c.lineTo(x + w * k, y + h / 2 - 4); c.stroke(); }
+  } else if (kind === 'strike') { const ks = clamp(k); c.beginPath(); c.moveTo(x, y + h / 2); c.lineTo(x + w * ks, y + h / 2 - 4 * ks); c.stroke(); }
   c.restore();
 }
 K.site = (s, T0, t, th) => {
@@ -1612,7 +1612,7 @@ K.doc = (s, T0, t, th) => {
   }
   for (let i = 0; i < 2; i++) fillRR(x + 50, y + 220 + i * 40, w - 140 - i * 90, 16, 8, '#d9d6cc');
   kinetic(words(s.sub), t, { x: x + 50, y: y + 380, size: 52, weight: 700, fam: 'InterUI', color: '#121418', align: 'left', maxW: w - 100, lh: 62, key: s.key, keyColor: '#5a7a00', bare: true });
-  for (let i = 0; i < 3; i++) fillRR(x + 50, y + 560 + i * 40, w - 120 - i * 120, 16, 8, '#d9d6cc');
+  for (let i = 0; i < (s.source ? 2 : 3); i++) fillRR(x + 50, y + 560 + i * 40, w - 120 - i * 120, 16, 8, '#d9d6cc'); // with a source line the third bar would run through it
   if (s.source) T(s.source, x + 50, y + h - 30, { size: 26, weight: 500, fam: 'Mono', color: '#5b5e66' });
   c.restore();
 };
