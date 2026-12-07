@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 7 Dec 2026
+- 16:39 UTC: Busier stories, caption re-timing finished: all 62 re-timed videos rendered (21 runs, `queue/2026-12-07-retime-01..21.json`; run 47841606663 needed a re-run after a GitHub cache restore error), 720p copies on all eight review pages and in `/mnt/project-files/busier-social/edu-videos/`. Checked on frames 0.15 s into a phrase-final word in five videos: the word is lit. Series batches 6 and 7 rendered (all eight queues success); batch 6 render frames checked, middle and end of every beat. Cost: 0.
 - 15:45 UTC: Busier stories, series batch 7 to the render lane, queue 4 of 4 (`queue/2026-12-07-series7-4.json`): `oa-free-advice`. Cost: 0.
 - 15:44 UTC: Busier stories, series batch 7 to the render lane, queue 3 of 4 (`queue/2026-12-07-series7-3.json`): `mf-two-places`, `bn-13-thousand`, `oa-tile-discount`. Cost: 0.
 - 15:44 UTC: Busier stories, series batch 7 to the render lane, queue 2 of 4 (`queue/2026-12-07-series7-2.json`): `zf-porch-pickup`, `fw-cobbler-promises`, `bn-104-thousand`. Cost: 0.
