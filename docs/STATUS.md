@@ -2,7 +2,7 @@
 
 
 ## The Call, Busier edition (7 Dec 2026, in progress on branch claude/project-thread-ei7kjq)
-- `ads/busier-call` (EN) and `ads/busier-call-fr` (FR): the Unmissed v3 call ad rebranded to Busier for Sam. Prep (voices) then render on `codead.yml`; Sam sees the finished video as a page before any use. Nothing published.
+- `ads/busier-call` (EN) and `ads/busier-call-fr` (FR): the Unmissed v3 call ad rebranded to Busier for Sam. Rendered 7 Dec (run 47754910789, release `ads`); shown to Sam with the demo plan (6 family demo videos, tall 9:16, EN and FR, for /try). Waiting on his verdict. Nothing published.
 ## Private test series in clay (the owner, 23 Nov; content kept off the public repos, decision 0009)
 - Another test phase of the studio, at series scale: 10 episodes of 2.5 to 3 min plus 10 shorts, French and English
   scripts narrated by the owner against prompter videos, clay scenes in Blender on the free character and set kit, public
