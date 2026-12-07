@@ -1,0 +1,41 @@
+{
+ "id": "fw-groomer-popup",
+ "title": "Before you see anything",
+ "hook": "This dog groomer is gentle and loved by regulars. The website scares off everyone new.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This dog groomer is gentle, and loved by regulars. The website scares off everyone new. // Three fixes."
+  },
+  {
+   "say": "Problem one. Before you see anything, a box jumps up. Join our newsletter."
+  },
+  {
+   "say": "Fix: let people look first. Ask later."
+  },
+  {
+   "say": "Problem two. You tap the link in the search results, and land on: page not found."
+  },
+  {
+   "say": "Fix: check every link. Point the old ones to the first page."
+  },
+  {
+   "say": "Problem three. The opening hours are three taps deep. Menu, about, contact."
+  },
+  {
+   "say": "Fix: today's hours on the first screen. Open until six."
+  },
+  {
+   "say": "The lesson: a new customer is a guest. Do not make them work to get in."
+  },
+  {
+   "say": "How many taps does it take to find your hours? For a dog groomer, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and small website changes made for you on request, up to two a month. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

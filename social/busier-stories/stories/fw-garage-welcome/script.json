@@ -1,0 +1,41 @@
+{
+ "id": "fw-garage-welcome",
+ "title": "Welcome to what?",
+ "hook": "This repair shop is honest and busy. Its website never says what it does.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This repair shop is honest and busy. Its website never says what it does. // Three fixes."
+  },
+  {
+   "say": "Problem one. The headline says: welcome to our website. // Welcome to what?"
+  },
+  {
+   "say": "Fix: say what you do, and where. Brakes, tires and oil changes, in your town."
+  },
+  {
+   "say": "Problem two. A banner that changes every two seconds. You never finish reading it."
+  },
+  {
+   "say": "Fix: one message, and it stays still."
+  },
+  {
+   "say": "Problem three. Everyone calls to ask the same two things. How much, and how long? The website answers neither."
+  },
+  {
+   "say": "Fix: the usual questions, answered on the page."
+  },
+  {
+   "say": "The lesson: a good website answers before the phone rings."
+  },
+  {
+   "say": "What does your website say in its first line? For a repair shop, Busier is one system: a website built for you, with your services, your photos and your words, and a chat that answers day and night from your own information. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

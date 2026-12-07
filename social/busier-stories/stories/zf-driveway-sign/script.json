@@ -1,0 +1,38 @@
+{
+ "id": "zf-driveway-sign",
+ "title": "The sign by the driveway",
+ "hook": "A neighbour stops to watch you work. Do you have a card? You do not.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You pressure wash driveways on weekends. A neighbour stops to watch. They ask: do you have a card? // You do not."
+  },
+  {
+   "say": "Here is the thing. People who watch you work are already interested. Most never ask twice."
+  },
+  {
+   "say": "So give them a way. One: a small sign by the driveway while you work, with a code they can scan."
+  },
+  {
+   "say": "Two: the code opens one page. Your work, your area, how to book."
+  },
+  {
+   "say": "Three: the same code on every invoice you hand over."
+  },
+  {
+   "say": "Now the neighbour who walked by can book you on Tuesday. From the couch."
+  },
+  {
+   "say": "The lesson: do not let a good conversation end on the sidewalk."
+  },
+  {
+   "say": "Could a neighbour book you without asking for a card? For a side hustle, Busier is one system: a website built for you, with your services, your photos and your words, and print-ready {QR|Q R} codes for your bookings and your Google reviews. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
