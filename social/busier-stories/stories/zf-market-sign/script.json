@@ -1,0 +1,38 @@
+{
+ "id": "zf-market-sign",
+ "title": "The sign on your table",
+ "hook": "People love your mugs. Then they walk away, and cannot find you again.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You make mugs, and sell them at a Saturday market. People stop. They ask: do you have a card? // You do not."
+  },
+  {
+   "say": "Here is the thing. A market customer decides twice. Once at your table. Once at home."
+  },
+  {
+   "say": "So give them a way back. One: a small sign on your table, with a code they can scan."
+  },
+  {
+   "say": "Two: the code opens one page. Your work, your next market, how to order."
+  },
+  {
+   "say": "Three: the same code on every bag, and every box."
+  },
+  {
+   "say": "Now the person who walked away can come back on Tuesday. From the couch."
+  },
+  {
+   "say": "The lesson: do not let a good conversation end at the table."
+  },
+  {
+   "say": "Could a customer find you again tomorrow? For a side hustle, Busier is one system: a website built for you, with your services, your photos and your words, and print-ready {QR|Q R} codes for your bookings and your Google reviews. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

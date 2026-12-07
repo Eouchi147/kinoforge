@@ -1,0 +1,38 @@
+{
+ "id": "oa-driving-languages",
+ "title": "Callers in other languages",
+ "hook": "A driving instructor asks: many of my callers are new to Canada, and English is hard on the phone. What should I do?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a driving school. Many of my callers are new to Canada, and English is hard on the phone. // What should I do?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: answer in English only. Simple. But a caller who is not understood tries the next school."
+  },
+  {
+   "say": "Option two: hire someone for each language. Friendly. But which languages, and for how many hours?"
+  },
+  {
+   "say": "Option three: let the first call happen in the caller's own language. The price, the times, the booking."
+  },
+  {
+   "say": "Then you do what you do best. You teach, in the car, with your hands."
+  },
+  {
+   "say": "The lesson: people book with the business that understands them."
+  },
+  {
+   "say": "What should we answer next? For a driving school, Busier is one system: an AI receptionist that answers every call in your business's name, in your caller's own language, and books the work, with each booking sent to your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "zf-first-list",
+ "title": "The list in your head",
+ "hook": "You cut lawns for nine neighbours. Who is due this week? It is all in your head.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You cut lawns for nine neighbours. Who is due this week? // It is all in your head."
+  },
+  {
+   "say": "Here is the thing. A side hustle grows on customers who come back. And memory runs out."
+  },
+  {
+   "say": "So start a list. One: every customer's name and number, in one place."
+  },
+  {
+   "say": "Two: what you did, and what you charged."
+  },
+  {
+   "say": "Three: when they are due again. A date, not a feeling."
+  },
+  {
+   "say": "Now in spring, you do not wait and hope. You write to nine people, by name."
+  },
+  {
+   "say": "The lesson: the easiest customer to win is the one you already had."
+  },
+  {
+   "say": "When did you last write to your first customer? For a side hustle, Busier is one system: a website built for you, and every enquiry, booking and invoice on one card per customer, with reminders to follow up. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

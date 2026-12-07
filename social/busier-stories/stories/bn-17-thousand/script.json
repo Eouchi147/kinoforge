@@ -1,0 +1,40 @@
+{
+ "id": "bn-17-thousand",
+ "title": "The rare middle",
+ "hook": "Out of more than a million businesses in Canada, fewer than seventeen thousand are medium sized.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {16,953|Sixteen thousand, nine hundred and fifty three.}"
+  },
+  {
+   "say": "That is how many medium sized businesses Canada had at the end of {2024|twenty twenty four}, according to federal statistics. A hundred to {499|four hundred and ninety nine} employees."
+  },
+  {
+   "say": "Out of more than a million. Almost all of them are small. // {1.5%|One and a half percent} are medium."
+  },
+  {
+   "say": "So growing past small is rare. Ask what grows with you, and what does not."
+  },
+  {
+   "say": "Your skill grows. Your team grows. One owner answering every call does not."
+  },
+  {
+   "say": "At ten customers a week, it works. At a hundred, things get missed."
+  },
+  {
+   "say": "The lesson: build the system before you need it."
+  },
+  {
+   "say": "What breaks first if your customers double? For a growing company, Busier is one system, built and run for you: an AI receptionist that answers every call, online booking, and a one-page report on the first of every month. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

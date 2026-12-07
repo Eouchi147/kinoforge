@@ -1,0 +1,41 @@
+{
+ "id": "oa-nephew-website",
+ "title": "My nephew built it",
+ "hook": "A hardware store owner asks: my nephew built our website eight years ago. Is it still good enough?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a hardware store. My nephew built our website eight years ago. // Is it still good enough?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: leave it. It costs nothing. But eight years is a long time on a phone."
+  },
+  {
+   "say": "Option two: start over. A fresh look. But you may throw out what still works."
+  },
+  {
+   "say": "Option three: test it first. Open it on your own phone. Count the seconds. Try to find your hours."
+  },
+  {
+   "say": "Then fix what failed, in order. Slow first. Then hard to read. Then out of date."
+  },
+  {
+   "say": "And thank your nephew. He got you eight years."
+  },
+  {
+   "say": "The lesson: do not guess about your website. Measure it."
+  },
+  {
+   "say": "What should we answer next? For a hardware store, Busier is one system: a free website audit, twenty seven checks in about fifteen seconds, no email needed, and a website built for you, fast on phones. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

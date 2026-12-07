@@ -1,0 +1,41 @@
+{
+ "id": "fw-groomer-twelve-boxes",
+ "title": "Twelve boxes",
+ "hook": "This dog groomer is gentle and loved by regulars. The website scares off everyone new.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This dog groomer is gentle, and loved by regulars. The website scares off everyone new. // Three fixes."
+  },
+  {
+   "say": "Problem one. Before you see anything, a box jumps up. Join our newsletter."
+  },
+  {
+   "say": "Fix: let people look first. Ask later."
+  },
+  {
+   "say": "Problem two. To ask one question, you fill in twelve boxes. Even the dog's birthday."
+  },
+  {
+   "say": "Fix: three boxes. Name, phone, message."
+  },
+  {
+   "say": "Problem three. The prices page says: call for prices."
+  },
+  {
+   "say": "Fix: starting prices, by size of dog. Small, medium, large."
+  },
+  {
+   "say": "The lesson: a new customer is a guest. Do not hand them homework."
+  },
+  {
+   "say": "How much work is it to ask you a question? For a dog groomer, Busier is one system: a booking page on your website, with your services, prices and real open times, and a chat that answers day and night from your own information. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

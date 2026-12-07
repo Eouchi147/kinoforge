@@ -1,0 +1,43 @@
+{
+ "id": "mf-twenty-one-years",
+ "title": "Still open in twenty years",
+ "hook": "Only about one small business in four lasts twenty years. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Only about one small business in four lasts twenty years."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Fact."
+  },
+  {
+   "say": "Federal statistics followed new small businesses for {21|twenty one} years. Of those that sell services, {23%|twenty three percent} were still open."
+  },
+  {
+   "say": "Of those that make, grow or build things, {28.5%|twenty eight point five percent}."
+  },
+  {
+   "say": "So lasting is rare. What helps? Customers who come back, and tell their friends."
+  },
+  {
+   "say": "Remember them. Follow up. Ask for the review."
+  },
+  {
+   "say": "The lesson: a business that lasts is built one returning customer at a time."
+  },
+  {
+   "say": "How many of your customers came back this year? For a small business, Busier is one system: every enquiry, chat and booking saved as a customer you can follow up, review requests, and a one-page report on the first of every month. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

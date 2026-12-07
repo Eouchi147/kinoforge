@@ -1,0 +1,40 @@
+{
+ "id": "bn-151-thousand",
+ "title": "The second biggest industry",
+ "hook": "Canada has more than a hundred and fifty thousand professional services businesses. They all sell the same thing: their time.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {151,496|One hundred and fifty one thousand, four hundred and ninety six.}"
+  },
+  {
+   "say": "That is how many professional, scientific and technical services businesses with employees Canada had at the end of {2024|twenty twenty four}, according to federal statistics."
+  },
+  {
+   "say": "Accountants, designers, engineers, consultants. // The second biggest industry in the country."
+  },
+  {
+   "say": "They all sell the same thing. // Their time."
+  },
+  {
+   "say": "So every hour spent on phone tag, scheduling and invoices is an hour nobody pays for."
+  },
+  {
+   "say": "Hand that work off. Let booking run itself. Let an invoice take a minute."
+  },
+  {
+   "say": "The lesson: when time is what you sell, stop giving it away."
+  },
+  {
+   "say": "How many hours did you give away this week? For a professional, Busier is one system: online booking with your real open times, each booking sent to your phone and your calendar, and quotes and invoices made in a minute. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

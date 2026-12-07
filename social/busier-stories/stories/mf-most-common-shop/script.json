@@ -1,0 +1,43 @@
+{
+ "id": "mf-most-common-shop",
+ "title": "The most common business",
+ "hook": "The most common business in Canada is a shop. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // The most common business in Canada is a shop."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "Stores are fifth. At the end of {2024|twenty twenty four}, Canada had {98,812|ninety eight thousand, eight hundred and twelve} retail businesses with employees, {9%|nine percent} of the total, according to federal statistics."
+  },
+  {
+   "say": "Ahead of them: construction, professional services, health care, and other services, like repairs and salons."
+  },
+  {
+   "say": "So most businesses have no shop window on a busy street."
+  },
+  {
+   "say": "Their window is a screen. // A search, a profile, a website."
+  },
+  {
+   "say": "The lesson: if customers cannot walk past you, they have to be able to find you."
+  },
+  {
+   "say": "What does your window look like tonight? For a service business, Busier is one system: a website built for you, fast on phones, and your Google Business Profile completed, with services, hours, areas and photos. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
