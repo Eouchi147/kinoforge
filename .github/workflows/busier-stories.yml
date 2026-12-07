@@ -37,6 +37,7 @@ jobs:
           else:
               out = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', 'HEAD~1', 'HEAD', '--', 'social/busier-stories/queue/'],
                                    capture_output=True, text=True).stdout.split()
+              out = [f for f in out if f.endswith('.json')]
               if not out:
                   # no render asked for: a re-sound list (never both in one push: a render already carries the new sound)
                   out = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', 'HEAD~1', 'HEAD', '--', 'social/busier-stories/resound/'],
