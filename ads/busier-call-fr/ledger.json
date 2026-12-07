@@ -1,8 +1,8 @@
 {
  "cap": 0.6,
- "total": 0.03013,
+ "total": 0.05605,
  "by_seat": {
-  "voice": 0.02472,
+  "voice": 0.05064,
   "ears": 0.00541
  },
  "calls": [
@@ -77,6 +77,78 @@
    "s": 10.7,
    "ok": true,
    "note": null
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 2",
+   "usd": 0.00384,
+   "s": 2.2,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 3",
+   "usd": 0.00168,
+   "s": 1.2,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 4",
+   "usd": 0.00496,
+   "s": 2.2,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 5",
+   "usd": 0.002,
+   "s": 1.2,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 6",
+   "usd": 0.0032,
+   "s": 1.4,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 7",
+   "usd": 0.00104,
+   "s": 1.7,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 8",
+   "usd": 0.00696,
+   "s": 2.3,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 10",
+   "usd": 0.00224,
+   "s": 1.1,
+   "ok": true,
+   "note": "estimated from characters"
   }
  ]
 }
