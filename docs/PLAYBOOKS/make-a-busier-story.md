@@ -109,6 +109,9 @@ If you cannot view images or hear audio, say so in your hand-back, and list exac
    phone, text cut or overlapping, a dead lower third, a feature on screen for under 1.5 s, two beats that look alike.
 6. **Render on GitHub.** Push `queue/<date>-<name>.json` (`{"stories": [ids]}`); `busier-stories.yml` renders, mixes
    and uploads the video, a 720p copy, the cover, a contact sheet and a speech report to release `busier-stories`.
+   The sound is `lib/sound.py`: real recorded instruments and effects only (Sam, 7 Dec 2026: synthetic sound is
+   "midi gameboy", never again). When only the sound engine changes, push `resound/<date>-<name>.json` instead: the
+   picture is kept and the sound replaced (`social/busier-stories/resound/README.md`).
 7. **Check the render** with `check-before-showing-sam.md`: the contact sheet at full size, the speech report, the
    length against `timeline.json`. Say plainly what you could not check (most agents cannot hear or watch motion).
 8. **Write it down.** Add the video's row to `stories/LEDGER.md`, a dated line to `docs/LOG.md`, and keep

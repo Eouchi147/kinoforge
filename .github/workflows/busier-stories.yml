@@ -1,9 +1,12 @@
 # Busier Stories: narrated true-story videos (9:16), rendered in code on free runners.
 # Trigger: push a queue file social/busier-stories/queue/*.json ({"stories": ["dominos", ...]}) on any branch, or run
 # by hand with a comma-separated list. One job per story:
-#   voice (the story's narration.mp3 by a narrator Sam picked, timed by Parakeet; else Kokoro af_heart) -> score mix (render.json mood) -> frames of
+#   voice (the story's narration.mp3 by a narrator Sam picked, timed by Parakeet; else Kokoro af_heart) -> sound design from real
+#   recordings (lib/sound.py, render.json mood; Sam approved it on 7 Dec 2026, the synthetic lib/mix.py is retired) -> frames of
 #   stories/<id>/video/ in parallel chunks (harness/render.cjs, Chromium SwiftShader) -> encode -> captions and sound
 #   (lib/finish.py) -> 720p web copy and cover -> release "busier-stories".
+# Re-sound: push social/busier-stories/resound/*.json (same shape). The picture is not rendered again: the story's two videos
+#   are taken from the release, the new sound replaces the old one (picture copied bit for bit), and both go back to the release.
 # Nothing is posted anywhere: Sam approves every video first.
 name: busier-stories
 on:
@@ -11,7 +14,7 @@ on:
     inputs:
       stories: { description: 'story ids under social/busier-stories/stories/, comma-separated', required: true }
   push:
-    paths: ['social/busier-stories/queue/*.json']
+    paths: ['social/busier-stories/queue/*.json', 'social/busier-stories/resound/*.json']
 permissions:
   contents: write
 concurrency: { group: 'busier-stories-${{ github.run_id }}', cancel-in-progress: false }
@@ -19,7 +22,7 @@ jobs:
   plan:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
-    outputs: { ids: '${{ steps.p.outputs.ids }}' }
+    outputs: { ids: '${{ steps.p.outputs.ids }}', mode: '${{ steps.p.outputs.mode }}' }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
@@ -28,12 +31,17 @@ jobs:
         env: { INPUT: '${{ github.event.inputs.stories }}', EVENT: '${{ github.event_name }}' }
         run: |
           import json, os, subprocess
-          ids = []
+          ids = []; mode = 'render'
           if os.environ['EVENT'] == 'workflow_dispatch':
               ids = [s.strip() for s in os.environ['INPUT'].split(',') if s.strip()]
           else:
               out = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', 'HEAD~1', 'HEAD', '--', 'social/busier-stories/queue/'],
                                    capture_output=True, text=True).stdout.split()
+              if not out:
+                  # no render asked for: a re-sound list (never both in one push: a render already carries the new sound)
+                  out = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', 'HEAD~1', 'HEAD', '--', 'social/busier-stories/resound/'],
+                                       capture_output=True, text=True).stdout.split()
+                  mode = 'resound'
               for f in out:
                   if f.endswith('.json'):
                       ids += json.load(open(f))['stories']
@@ -45,22 +53,42 @@ jobs:
               else:
                   print(f'::warning::skipped {i}: no script.json or video/index.html')
           if not ok: raise SystemExit('nothing to render')
-          print('stories:', ok)
-          open(os.environ['GITHUB_OUTPUT'], 'a').write('ids=' + json.dumps(ok) + '\n')
+          print(mode, 'stories:', ok)
+          open(os.environ['GITHUB_OUTPUT'], 'a').write('ids=' + json.dumps(ok) + '\nmode=' + mode + '\n')
+  samples:
+    # the recorded instruments (VSCO-2 CE, CC0), fetched once and kept in the cache so the story jobs do not each clone them
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/cache@v4
+        id: c
+        with: { path: vsco, key: vsco-busier-v1 }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/sgossner/VSCO-2-CE vsco
+          cd vsco
+          git sparse-checkout set "Keys/Upright Piano" "Percussion/Glock" "Percussion/Marimba" "Strings/Cello Section/susvib" "Strings/Harp" \
+            "Strings/Solo Contrabass/Pizz" "Strings/Viola Section/susvib" "Strings/Violin Section" "VSCO 1 Percussion/drums/bass" \
+            "VSCO 1 Percussion/varMetal/Cymbals/susp" "VSCO 1 Percussion/varWood/Camo's Shaker"
+          rm -rf .git; du -sh .
   story:
-    needs: plan
+    needs: [plan, samples]
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     strategy: { fail-fast: false, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
-    env: { ID: '${{ matrix.id }}', D: 'social/busier-stories/stories/${{ matrix.id }}', OUT: '${{ github.workspace }}/out' }
+    env: { ID: '${{ matrix.id }}', D: 'social/busier-stories/stories/${{ matrix.id }}', OUT: '${{ github.workspace }}/out', MODE: '${{ needs.plan.outputs.mode }}', VSCO_DIR: '${{ github.workspace }}/vsco' }
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with: { path: vsco, key: vsco-busier-v1, fail-on-cache-miss: true }
       - uses: actions/setup-node@v4
+        if: needs.plan.outputs.mode == 'render'
         with: { node-version: '22', cache: 'npm', cache-dependency-path: harness/package-lock.json }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter > /dev/null
       - name: renderer
+        if: needs.plan.outputs.mode == 'render'
         run: |
           npm ci --prefix harness --no-audit --no-fund
           cd harness && npx playwright install --with-deps chromium > /dev/null
@@ -86,9 +114,10 @@ jobs:
             if [ -d "$M" ]; then python3 lib/asr.py "stories/$ID" --model "$M" 2>&1 | tee "$OUT/$ID-asr.txt" || true; fi
           fi
           MOOD=$(python3 -c "import json;print(json.load(open('stories/$ID/render.json')).get('mood','bright'))")
-          python3 lib/mix.py "stories/$ID" "$MOOD"
+          python3 lib/sound.py "stories/$ID" "$MOOD"
           python3 -c "import json;print('duration', json.load(open('stories/$ID/timeline.json'))['duration'])"
       - name: render frames (parallel chunks) and encode
+        if: needs.plan.outputs.mode == 'render'
         run: |
           set -o pipefail
           read N CH < <(python3 -c "import json,math;t=json.load(open('$D/timeline.json'));r=json.load(open('$D/render.json'));print(round(t['duration']*30), r.get('chunks',3))")
@@ -103,7 +132,25 @@ jobs:
           [ $fail = 0 ] || { echo "::error::a render chunk failed"; cat "$OUT"/render-*.log | tail -n 60; exit 1; }
           got=$(ls "$OUT/r/frames" | wc -l); echo "frames $got of $N"; [ "$got" -ge "$N" ] || exit 1
           ffmpeg -nostdin -y -loglevel error -framerate 30 -i "$OUT/r/frames/%05d.jpg" -frames:v $N -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p "$OUT/silent.mp4"
+      - name: re-sound (the picture stays, the sound is replaced)
+        if: needs.plan.outputs.mode == 'resound'
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          set -eo pipefail
+          mkdir -p "$OUT/old"
+          gh release download busier-stories -p "$ID.mp4" -p "$ID-web.mp4" -D "$OUT/old"
+          DUR=$(python3 -c "import json;print(json.load(open('$D/timeline.json'))['duration'])")
+          for f in "$ID.mp4" "$ID-web.mp4"; do
+            VD=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of csv=p=0 "$OUT/old/$f")
+            python3 -c "import sys;d=abs($VD-$DUR);print('$f picture', $VD, 'timeline', $DUR);sys.exit(0 if d < 0.2 else 1)" \
+              || { echo "::error::$f: the picture and the new timeline differ in length; render this story again instead"; exit 1; }
+          done
+          ffmpeg -nostdin -y -loglevel error -i "$OUT/old/$ID.mp4" -i "$D/mix.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -t "$DUR" -movflags +faststart "$OUT/$ID.mp4"
+          ffmpeg -nostdin -y -loglevel error -i "$OUT/old/$ID-web.mp4" -i "$D/mix.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 128k -t "$DUR" -movflags +faststart "$OUT/$ID-web.mp4"
+          ffmpeg -nostdin -i "$OUT/$ID-web.mp4" -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -n 2
+          ls -la "$OUT/$ID"*
       - name: captions and sound, web copy, cover
+        if: needs.plan.outputs.mode == 'render'
         working-directory: social/busier-stories
         run: |
           set -o pipefail
