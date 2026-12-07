@@ -1,0 +1,941 @@
+{
+ "duration": 54.386,
+ "words": [
+  {
+   "w": "The",
+   "start": 0.27,
+   "end": 0.39,
+   "beat": 0
+  },
+  {
+   "w": "Michelin",
+   "start": 0.3,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "that",
+   "start": 0.86,
+   "end": 0.98,
+   "beat": 0
+  },
+  {
+   "w": "gives",
+   "start": 0.94,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "stars",
+   "start": 1.18,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 1.5,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "restaurants",
+   "start": 1.66,
+   "end": 2.35,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 2.37,
+   "end": 2.49,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 2.39,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "Michelin",
+   "start": 2.54,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "that",
+   "start": 3.1,
+   "end": 3.22,
+   "beat": 0
+  },
+  {
+   "w": "makes",
+   "start": 3.18,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "tires.",
+   "start": 3.42,
+   "end": 4.22,
+   "beat": 0
+  },
+  {
+   "w": "It",
+   "start": 4.24,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "started",
+   "start": 4.38,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 4.7,
+   "end": 4.85,
+   "beat": 0
+  },
+  {
+   "w": "France,",
+   "start": 4.87,
+   "end": 5.45,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 5.47,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "1900.",
+   "start": 5.74,
+   "end": 6.85,
+   "beat": 0
+  },
+  {
+   "w": "France",
+   "start": 6.87,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "had",
+   "start": 7.18,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "fewer",
+   "start": 7.42,
+   "end": 7.72,
+   "beat": 1
+  },
+  {
+   "w": "than",
+   "start": 7.74,
+   "end": 7.97,
+   "beat": 1
+  },
+  {
+   "w": "3,000",
+   "start": 7.99,
+   "end": 8.76,
+   "beat": 1
+  },
+  {
+   "w": "cars.",
+   "start": 8.78,
+   "end": 9.56,
+   "beat": 1
+  },
+  {
+   "w": "Few",
+   "start": 9.58,
+   "end": 9.883,
+   "beat": 1
+  },
+  {
+   "w": "cars,",
+   "start": 9.903,
+   "end": 10.52,
+   "beat": 1
+  },
+  {
+   "w": "few",
+   "start": 10.54,
+   "end": 10.763,
+   "beat": 1
+  },
+  {
+   "w": "tires.",
+   "start": 10.783,
+   "end": 11.62,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 11.64,
+   "end": 11.76,
+   "beat": 2
+  },
+  {
+   "w": "Michelin",
+   "start": 11.743,
+   "end": 12.283,
+   "beat": 2
+  },
+  {
+   "w": "gave",
+   "start": 12.303,
+   "end": 12.443,
+   "beat": 2
+  },
+  {
+   "w": "drivers",
+   "start": 12.463,
+   "end": 12.763,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.783,
+   "end": 12.923,
+   "beat": 2
+  },
+  {
+   "w": "reason",
+   "start": 12.943,
+   "end": 13.163,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 13.183,
+   "end": 13.323,
+   "beat": 2
+  },
+  {
+   "w": "drive:",
+   "start": 13.343,
+   "end": 13.95,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.97,
+   "end": 14.123,
+   "beat": 2
+  },
+  {
+   "w": "small",
+   "start": 14.143,
+   "end": 14.523,
+   "beat": 2
+  },
+  {
+   "w": "red",
+   "start": 14.543,
+   "end": 14.843,
+   "beat": 2
+  },
+  {
+   "w": "guide.",
+   "start": 14.863,
+   "end": 15.47,
+   "beat": 2
+  },
+  {
+   "w": "Maps,",
+   "start": 15.49,
+   "end": 16.2,
+   "beat": 2
+  },
+  {
+   "w": "how",
+   "start": 16.22,
+   "end": 16.363,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 16.383,
+   "end": 16.503,
+   "beat": 2
+  },
+  {
+   "w": "change",
+   "start": 16.463,
+   "end": 16.69,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 16.71,
+   "end": 16.843,
+   "beat": 2
+  },
+  {
+   "w": "tire,",
+   "start": 16.863,
+   "end": 17.5,
+   "beat": 2
+  },
+  {
+   "w": "where",
+   "start": 17.52,
+   "end": 17.643,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 17.663,
+   "end": 17.783,
+   "beat": 2
+  },
+  {
+   "w": "eat,",
+   "start": 17.743,
+   "end": 18.35,
+   "beat": 2
+  },
+  {
+   "w": "where",
+   "start": 18.37,
+   "end": 18.672,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 18.692,
+   "end": 18.812,
+   "beat": 2
+  },
+  {
+   "w": "sleep.",
+   "start": 18.772,
+   "end": 19.28,
+   "beat": 2
+  },
+  {
+   "w": "They",
+   "start": 19.3,
+   "end": 19.42,
+   "beat": 3
+  },
+  {
+   "w": "printed",
+   "start": 19.43,
+   "end": 20.032,
+   "beat": 3
+  },
+  {
+   "w": "35,000",
+   "start": 20.052,
+   "end": 20.912,
+   "beat": 3
+  },
+  {
+   "w": "copies",
+   "start": 20.932,
+   "end": 21.392,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 21.412,
+   "end": 21.552,
+   "beat": 3
+  },
+  {
+   "w": "gave",
+   "start": 21.572,
+   "end": 21.792,
+   "beat": 3
+  },
+  {
+   "w": "them",
+   "start": 21.812,
+   "end": 21.952,
+   "beat": 3
+  },
+  {
+   "w": "away.",
+   "start": 21.972,
+   "end": 22.57,
+   "beat": 3
+  },
+  {
+   "w": "Twenty",
+   "start": 22.59,
+   "end": 22.992,
+   "beat": 4
+  },
+  {
+   "w": "years",
+   "start": 23.012,
+   "end": 23.152,
+   "beat": 4
+  },
+  {
+   "w": "later,",
+   "start": 23.172,
+   "end": 23.61,
+   "beat": 4
+  },
+  {
+   "w": "as",
+   "start": 23.63,
+   "end": 23.75,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.75,
+   "end": 23.872,
+   "beat": 4
+  },
+  {
+   "w": "company",
+   "start": 23.892,
+   "end": 24.21,
+   "beat": 4
+  },
+  {
+   "w": "tells",
+   "start": 24.23,
+   "end": 24.512,
+   "beat": 4
+  },
+  {
+   "w": "it,",
+   "start": 24.532,
+   "end": 24.89,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 24.91,
+   "end": 25.03,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 25.012,
+   "end": 25.152,
+   "beat": 4
+  },
+  {
+   "w": "its",
+   "start": 25.172,
+   "end": 25.312,
+   "beat": 4
+  },
+  {
+   "w": "founders",
+   "start": 25.332,
+   "end": 25.792,
+   "beat": 4
+  },
+  {
+   "w": "found",
+   "start": 25.812,
+   "end": 26.032,
+   "beat": 4
+  },
+  {
+   "w": "his",
+   "start": 26.052,
+   "end": 26.192,
+   "beat": 4
+  },
+  {
+   "w": "guides",
+   "start": 26.212,
+   "end": 26.67,
+   "beat": 4
+  },
+  {
+   "w": "propping",
+   "start": 26.69,
+   "end": 26.992,
+   "beat": 4
+  },
+  {
+   "w": "up",
+   "start": 27.012,
+   "end": 27.152,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 27.172,
+   "end": 27.292,
+   "beat": 4
+  },
+  {
+   "w": "workbench.",
+   "start": 27.252,
+   "end": 28.07,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 28.09,
+   "end": 28.26,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 28.28,
+   "end": 28.5,
+   "beat": 5
+  },
+  {
+   "w": "1920,",
+   "start": 28.52,
+   "end": 29.32,
+   "beat": 5
+  },
+  {
+   "w": "they",
+   "start": 29.34,
+   "end": 29.46,
+   "beat": 5
+  },
+  {
+   "w": "put",
+   "start": 29.4,
+   "end": 29.54,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 29.56,
+   "end": 29.7,
+   "beat": 5
+  },
+  {
+   "w": "price",
+   "start": 29.72,
+   "end": 29.94,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 29.96,
+   "end": 30.46,
+   "beat": 5
+  },
+  {
+   "w": "it:",
+   "start": 30.48,
+   "end": 30.6,
+   "beat": 5
+  },
+  {
+   "w": "7",
+   "start": 30.6,
+   "end": 30.9,
+   "beat": 5
+  },
+  {
+   "w": "francs.",
+   "start": 30.92,
+   "end": 31.95,
+   "beat": 5
+  },
+  {
+   "w": "In",
+   "start": 31.97,
+   "end": 32.18,
+   "beat": 5
+  },
+  {
+   "w": "1926,",
+   "start": 32.2,
+   "end": 33.29,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 33.31,
+   "end": 33.43,
+   "beat": 5
+  },
+  {
+   "w": "guide",
+   "start": 33.4,
+   "end": 33.78,
+   "beat": 5
+  },
+  {
+   "w": "began",
+   "start": 33.8,
+   "end": 34.02,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 34.04,
+   "end": 34.16,
+   "beat": 5
+  },
+  {
+   "w": "give",
+   "start": 34.12,
+   "end": 34.34,
+   "beat": 5
+  },
+  {
+   "w": "restaurants",
+   "start": 34.36,
+   "end": 34.98,
+   "beat": 5
+  },
+  {
+   "w": "stars.",
+   "start": 35.0,
+   "end": 35.71,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 35.73,
+   "end": 35.86,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 35.88,
+   "end": 36.51,
+   "beat": 6
+  },
+  {
+   "w": "be",
+   "start": 36.53,
+   "end": 36.82,
+   "beat": 6
+  },
+  {
+   "w": "useful",
+   "start": 36.84,
+   "end": 37.3,
+   "beat": 6
+  },
+  {
+   "w": "first.",
+   "start": 37.32,
+   "end": 37.99,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 38.01,
+   "end": 38.18,
+   "beat": 6
+  },
+  {
+   "w": "sale",
+   "start": 38.2,
+   "end": 38.5,
+   "beat": 6
+  },
+  {
+   "w": "follows.",
+   "start": 38.52,
+   "end": 39.27,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 39.29,
+   "end": 39.41,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 39.4,
+   "end": 39.52,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 39.48,
+   "end": 39.62,
+   "beat": 7
+  },
+  {
+   "w": "give",
+   "start": 39.64,
+   "end": 39.78,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 39.8,
+   "end": 40.02,
+   "beat": 7
+  },
+  {
+   "w": "before",
+   "start": 40.04,
+   "end": 40.26,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 40.28,
+   "end": 40.5,
+   "beat": 7
+  },
+  {
+   "w": "buy?",
+   "start": 40.52,
+   "end": 41.36,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 41.38,
+   "end": 41.5,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.4,
+   "end": 41.54,
+   "beat": 7
+  },
+  {
+   "w": "garage,",
+   "start": 41.56,
+   "end": 42.27,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 42.29,
+   "end": 42.98,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 43.0,
+   "end": 43.14,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 43.16,
+   "end": 43.46,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 43.48,
+   "end": 44.0,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 44.02,
+   "end": 44.18,
+   "beat": 7
+  },
+  {
+   "w": "fast",
+   "start": 44.2,
+   "end": 44.42,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 44.44,
+   "end": 45.1,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 45.12,
+   "end": 45.405,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 45.425,
+   "end": 45.725,
+   "beat": 7
+  },
+  {
+   "w": "profile",
+   "start": 45.745,
+   "end": 46.205,
+   "beat": 7
+  },
+  {
+   "w": "completed,",
+   "start": 46.225,
+   "end": 46.92,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.94,
+   "end": 47.11,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 47.13,
+   "end": 47.25,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 47.185,
+   "end": 47.485,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 47.505,
+   "end": 47.645,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 47.665,
+   "end": 48.045,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 48.065,
+   "end": 48.285,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 48.305,
+   "end": 48.425,
+   "beat": 7
+  },
+  {
+   "w": "night",
+   "start": 48.385,
+   "end": 48.685,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 48.705,
+   "end": 48.845,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 48.865,
+   "end": 49.005,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 49.025,
+   "end": 49.245,
+   "beat": 7
+  },
+  {
+   "w": "information.",
+   "start": 49.265,
+   "end": 49.9,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.92,
+   "end": 51.12,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "the hook: a star that is also a wheel. A big five point star sits inside a tire; it turns; the year 1900"
+   },
+   "end": 6.87
+  },
+  {
+   "i": 1,
+   "start": 6.87,
+   "word0": 19,
+   "v": {
+    "show": "a field of dots for the cars of France, the number 3,000; a short stack of tires beside it that does not grow"
+   },
+   "end": 11.64
+  },
+  {
+   "i": 2,
+   "start": 11.64,
+   "word0": 29,
+   "v": {
+    "show": "a road draws itself across the frame and a small red book opens along it; four pages turn, one per item, each a simple pictogram"
+   },
+   "end": 19.3
+  },
+  {
+   "i": 3,
+   "start": 19.3,
+   "word0": 53,
+   "v": {
+    "show": "the one book multiplies into a grid far larger than the field of cars: 35,000 against 3,000"
+   },
+   "end": 22.59
+  },
+  {
+   "i": 4,
+   "start": 22.59,
+   "word0": 61,
+   "v": {
+    "show": "a workbench with one short leg, level only because a stack of red books is under it; a spirit level bubble settles"
+   },
+   "end": 28.09
+  },
+  {
+   "i": 5,
+   "start": 28.09,
+   "word0": 80,
+   "v": {
+    "show": "a price tag lands on the book: seven francs; then the book opens and a star lifts out of the page over a plate, the year 1926"
+   },
+   "end": 35.73
+  },
+  {
+   "i": 6,
+   "start": 35.73,
+   "word0": 100,
+   "v": {
+    "show": "the lesson, distilled: the road again, the book at its start, the tire rolling after it"
+   },
+   "end": 39.29
+  },
+  {
+   "i": 7,
+   "start": 39.29,
+   "word0": 108,
+   "v": {
+    "show": "feature visuals in the motion graphics grammar: a garage website loading at once on a phone, a Google profile card filling in, a chat answering at night; then the Busier lockup"
+   },
+   "end": 51.586
+  }
+ ],
+ "hook": "The Michelin that gives stars to restaurants is the Michelin that makes tires.",
+ "series": "",
+ "title": "The free red guide",
+ "end": {}
+}

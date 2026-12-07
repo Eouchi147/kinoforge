@@ -44,7 +44,7 @@
    }
   },
   {
-   "say": "So in {1920,|nineteen twenty,} they put a price on it: seven francs. // In {1926,|nineteen twenty six,} the guide began to give restaurants stars.",
+   "say": "So in {1920,|nineteen twenty,} they put a price on it: {7|seven} francs. // In {1926,|nineteen twenty six,} the guide began to give restaurants stars.",
    "v": {
     "show": "a price tag lands on the book: seven francs; then the book opens and a star lifts out of the page over a plate, the year 1926"
    }
