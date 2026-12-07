@@ -233,7 +233,10 @@ K.type = (s, T0, t, th) => {
   const small = s.big ? ws.filter((w) => w.start < s.big - 0.02) : ws, big = s.big ? ws.filter((w) => w.start >= s.big - 0.02) : [];
   const style = s.style || (th.display === 'Bebas' ? 'slam' : 'rise');
   const align = s.align || 'left', x = align === 'left' ? X0 + 4 : CX;
-  y += kinetic(small, t, { x, y, size, fam, weight, color: s.color || th.fg, key: s.key, keyColor: s.keyColor || th.accent, align, maxW: 700, style, under: s.under, italic: s.italic, cap: s.cap, zero: s.zero });
+  const ko = { x, size, fam, weight, color: s.color || th.fg, key: s.key, keyColor: s.keyColor || th.accent, align, maxW: 700, style, under: s.under, italic: s.italic, cap: s.cap, zero: s.zero };
+  // split: every sentence starts its own line (a short list reads as a list)
+  if (s.split) { let grp = []; small.forEach((w, i) => { grp.push(w); if (/[.?!]$/.test(w.w) || i === small.length - 1) { y += kinetic(grp, t, Object.assign({ y }, ko)) + size * 0.18; grp = []; } }); }
+  else y += kinetic(small, t, Object.assign({ y }, ko));
   if (big.length) {
     const bs = s.bigSize || size * 2;
     kinetic(big, t, { x, y: y + bs * 0.75, size: bs, fam, weight, color: s.keyColor || th.accent, align, maxW: 710, style: 'slam', lh: bs * 0.95 });
@@ -623,6 +626,120 @@ K.shine = (s, T0, t, th) => {
     const Tk = t - s.ask + 0.15, k = spring(Tk, 2.2, 0.6);
     c.save(); c.translate(CX, 716); c.scale(k, k); c.globalAlpha *= clamp(Tk / 0.2);
     kinetic(words(s.askWords), t, { x: 0, y: 0, size: 64, weight: 800, fam: th.display, color: th.accent, align: 'center', maxW: 680, cap: true, bare: true });
+    c.restore();
+  }
+};
+// a small van from the side, a flat pack strapped to its roof
+function vanSide(x, y, s, col, t, moving) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  const bob = moving ? Math.sin(t * 14) * 2 : 0;
+  c.fillStyle = rgba('#000000', 0.16); c.beginPath(); c.ellipse(10, 8, 210, 14, 0, 0, TAU); c.fill();
+  c.translate(0, bob);
+  fillRR(-150, -226, 220, 32, 6, '#c89a6a'); fillRR(-150, -214, 220, 5, 2, rgba('#5a3d22', 0.3));
+  line(-96, -228, -96, -190, '#3b3340', 6); line(16, -228, 16, -190, '#3b3340', 6);
+  fillRR(-184, -192, 300, 152, 18, col);
+  c.fillStyle = col; c.beginPath(); c.moveTo(108, -152); c.lineTo(150, -152); c.quadraticCurveTo(188, -148, 198, -98); c.lineTo(204, -40); c.lineTo(108, -40); c.closePath(); c.fill();
+  c.fillStyle = '#dcebf3'; c.beginPath(); c.moveTo(124, -138); c.lineTo(150, -138); c.quadraticCurveTo(172, -134, 181, -98); c.lineTo(124, -98); c.closePath(); c.fill();
+  fillRR(-188, -64, 396, 24, 8, shade(col, -0.25)); fillRR(190, -88, 14, 20, 5, '#f6e7a8');
+  for (let i = 0; i < 3; i++) fillRR(-150 + i * 20, -150, 8, 60, 4, rgba('#ffffff', 0.16));
+  c.translate(0, -bob);
+  [-112, 132].forEach((wx) => { circle(wx, -30, 40, '#1d2126'); circle(wx, -30, 19, '#c9ced6'); const a = moving ? t * 12 : 0.6; line(wx - Math.cos(a) * 16, -30 - Math.sin(a) * 16, wx + Math.cos(a) * 16, -30 + Math.sin(a) * 16, '#1d2126', 4); });
+  c.restore();
+}
+// b0 of "Ninety minutes away": a job far down the road, a yes, and the Saturday that leaves with it
+K.road = (s, T0, t, th) => {
+  const ek = spring(T0, 1.7, 0.7), go = s.say != null ? Math.max(0, t - s.say - 0.25) : 0, d = 520 * Math.pow(go, 1.35);
+  // how far it is: home, a long dashed way, the job
+  const sy = 520, jk = s.job != null ? E.inOut(clamp((t - s.job + 0.1) / 0.9)) : 0;
+  circle(178, sy, 40, th.paper); ic('house', 178, sy, 44, th.ink, 0.1);
+  if (jk > 0) {
+    c.strokeStyle = rgba(th.ink, 0.55); c.lineWidth = 7; c.lineCap = 'round'; c.setLineDash([4, 22]); c.beginPath(); c.moveTo(236, sy); c.lineTo(236 + 494 * jk, sy); c.stroke(); c.setLineDash([]);
+    const pk = spring(t - s.job - 0.55, 2.3, 0.5);
+    if (pk > 0) { c.save(); c.translate(778, sy); c.scale(pk, pk); circle(0, 0, 44, th.accent); ic('pin', 0, 0, 46, '#ffffff', 0.11); c.restore(); }
+    const bk = spring(t - s.job - 0.1, 2.2, 0.6), ws = words(s.jobWords), lines = layout(ws, 54, 700, 'InterUI', 600, false, true, true), bw = lines[0].w + 76;
+    c.save(); c.translate(808, 716); c.scale(bk, bk); c.globalAlpha *= clamp((t - s.job + 0.1) / 0.2);
+    poly([-90, -126, -30, -126, -44, -186], '#ffffff'); card(-bw, -128, bw, 128, 40, '#ffffff', 0.14);
+    kinetic(ws, t, { lines, x: -bw + 38, y: -44, size: 54, weight: 700, fam: 'InterUI', color: th.ink, align: 'left', style: 'none' });
+    c.restore();
+  }
+  // the ground, the road and what slides past
+  c.fillStyle = '#d9cfbb'; c.fillRect(0, 1150, 1080, 800);
+  c.fillStyle = '#6a655e'; c.fillRect(0, 1196, 1080, 120);
+  for (let i = 0; i < 9; i++) { const dx = ((i * 170 - d) % 1530 + 1530) % 1530 - 220; fillRR(dx, 1250, 90, 10, 5, rgba('#fff7dd', 0.7)); }
+  c.fillStyle = rgba('#000000', 0.07); c.fillRect(0, 1150, 1080, 8);
+  for (let i = 0; i < 10; i++) { const tx = 1180 + i * 520 - d * 0.8; if (tx > -120 && tx < 1200) { fillRR(tx - 8, 1060, 16, 92, 6, '#7a5a3c'); circle(tx, 1030, 56, '#86b06a'); circle(tx - 34, 1060, 36, '#74a058'); circle(tx + 36, 1064, 34, '#93bd78'); } }
+  c.save(); c.translate(0, (1 - ek) * 500);
+  // home: the house and one finished wardrobe, left behind when the van goes
+  const hx = 250 - d;
+  if (hx > -400) {
+    fillRR(hx - 130, 960, 260, 192, 6, '#f2e6d2'); poly([hx - 160, 966, hx, 856, hx + 160, 966], '#b5523a'); fillRR(hx - 26, 1052, 52, 100, 6, '#8a623c'); fillRR(hx + 50, 1010, 54, 50, 6, '#bcd7ea'); fillRR(hx - 104, 1010, 54, 50, 6, '#bcd7ea');
+    const wx = 800 - d; fillRR(wx - 70, 936, 140, 216, 8, '#c89a6a'); line(wx, 944, wx, 1144, rgba('#5a3d22', 0.4), 4); circle(wx - 12, 1046, 6, '#5a3d22'); circle(wx + 12, 1046, 6, '#5a3d22'); fillRR(wx - 76, 928, 152, 14, 6, '#a97c50');
+  }
+  vanSide(500, 1240, 0.9, '#3f6f8f', t, go > 0);
+  c.restore();
+  if (s.say != null && t > s.say - 0.15) pillWords(words(s.sayWords), t, 330, 852, th, spring(t - s.say + 0.15, 2.2, 0.6), 46);
+  // the calendar leaf that leaves
+  if (s.gone != null && t > s.gone - 0.15) {
+    const Tk = t - s.gone + 0.15, k = spring(Tk, 2.2, 0.6), fl = s.fly != null ? E.in(clamp((t - s.fly - 0.3) / 0.9)) : 0;
+    c.save(); c.translate(680 + fl * 420, 916 - fl * 520); c.rotate(-0.05 + fl * 1.1); c.scale(k, k); c.globalAlpha *= clamp(Tk / 0.2) * (1 - fl * fl);
+    card(-140, -100, 280, 200, 18, '#ffffff', 0.18); fillRR(-140, -100, 280, 56, 18, th.accent); c.fillStyle = th.accent; c.fillRect(-140, -70, 280, 26);
+    circle(-70, -72, 9, '#ffffff'); circle(70, -72, 9, '#ffffff');
+    kinetic(words(s.goneWords), t, { x: 0, y: 44, size: 50, weight: 800, fam: 'InterUI', color: th.ink, align: 'center', style: 'none', bare: true });
+    c.restore();
+  }
+};
+function guitar(x, y, s, rot = 0) {
+  c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s);
+  fillRR(-12, -330, 24, 200, 4, '#5a3d22'); fillRR(-19, -384, 38, 62, 9, '#3b2a1a');
+  [-27, 27].forEach((dx) => [0, 1, 2].forEach((i) => circle(dx, -370 + i * 18, 6, '#d8c9a8')));
+  circle(0, -92, 56, '#c98a3c'); circle(0, 0, 78, '#c98a3c'); fillRR(-40, -92, 80, 60, 20, '#c98a3c');
+  circle(0, -52, 24, '#3b2a1a'); c.strokeStyle = '#e9c98c'; c.lineWidth = 4; c.beginPath(); c.arc(0, -52, 30, 0, TAU); c.stroke();
+  fillRR(-30, 22, 60, 12, 4, '#3b2a1a');
+  for (let i = 0; i < 6; i++) line(-7.5 + i * 3, -330, -15 + i * 6, 26, rgba('#fff5dc', 0.85), 1.6);
+  c.restore();
+}
+function chairSide(x, y, col, flip = 1) {
+  c.save(); c.translate(x, y); c.scale(flip, 1);
+  fillRR(-70, -150, 140, 22, 8, col); fillRR(-70, -150, 18, 150, 6, col); fillRR(52, -150, 18, 150, 6, col); fillRR(-70, -330, 18, 190, 6, col); fillRR(-70, -330, 140, 60, 12, col);
+  c.restore();
+}
+// b0 of "Ten minutes before": the lesson room in the evening, one chair waiting, and the text that empties it
+K.lesson = (s, T0, t, th) => {
+  const ek = spring(T0, 1.7, 0.7), tk = s.text != null ? t - s.text + 0.15 : -1;
+  // the evening window (it gives way to the text) and the clock at ten to
+  const wk = tk > 0 ? 1 - clamp(tk / 0.25) : 1;
+  if (wk > 0) {
+    c.save(); c.globalAlpha *= wk;
+    fillRR(560, 470, 270, 250, 16, '#243049'); circle(760, 540, 34, '#f6e9b8'); circle(774, 532, 30, '#243049');
+    [[610, 520], [660, 590], [730, 650], [600, 670]].forEach(([sx, sy2], i) => sparkle(sx, sy2, 8 + 3 * Math.sin(t * 2 + i), rgba('#ffffff', 0.8)));
+    c.strokeStyle = '#fffdf8'; c.lineWidth = 10; rr(560, 470, 270, 250, 16); c.stroke(); line(695, 470, 695, 720, '#fffdf8', 8); line(560, 595, 830, 595, '#fffdf8', 8);
+    c.restore();
+  }
+  const ck = s.ten != null ? clamp((t - s.ten + 0.2) / 0.3) : 0, qx = 250, qy = 596, qr = 100;
+  circle(qx, qy, qr, '#ffffff'); c.strokeStyle = th.ink; c.lineWidth = 8; c.beginPath(); c.arc(qx, qy, qr, 0, TAU); c.stroke();
+  for (let i = 0; i < 12; i++) { const a = i * TAU / 12; line(qx + Math.cos(a) * (qr - 22), qy + Math.sin(a) * (qr - 22), qx + Math.cos(a) * (qr - 11), qy + Math.sin(a) * (qr - 11), rgba(th.ink, 0.45), 4); }
+  if (ck > 0) { c.fillStyle = rgba(th.accent, 0.3 * ck); c.beginPath(); c.moveTo(qx, qy); c.arc(qx, qy, qr - 12, -Math.PI / 2 - TAU / 6, -Math.PI / 2); c.closePath(); c.fill(); }
+  { const am = -Math.PI / 2 - TAU / 6, ah = -Math.PI / 2 - TAU / 12 * 0.17; line(qx, qy, qx + Math.cos(ah) * 48, qy + Math.sin(ah) * 48, th.ink, 9); line(qx, qy, qx + Math.cos(am) * 74, qy + Math.sin(am) * 74, ck > 0 ? th.accent : th.ink, 7); circle(qx, qy, 8, th.ink); }
+  if (s.ten != null && t > s.ten - 0.15) pillWords(words(s.tenWords), t, CX, 786, th, spring(t - s.ten + 0.15, 2.2, 0.6), 38);
+  // the floor, the rug, two chairs, the stand and the guitar
+  c.fillStyle = '#e4d6bd'; c.fillRect(0, 1250, 1080, 700); c.fillStyle = rgba('#000000', 0.06); c.fillRect(0, 1250, 1080, 8);
+  c.fillStyle = rgba(th.accent, 0.2); c.beginPath(); c.ellipse(CX, 1282, 360, 30, 0, 0, TAU); c.fill();
+  c.save(); c.translate(0, (1 - ek) * 500);
+  chairSide(350, 1262, '#7a5a3c'); chairSide(700, 1262, '#7a5a3c', -1);
+  guitar(214, 1166, 0.66, 0.1);
+  line(524, 1262, 524, 1010, '#3b3340', 8); line(484, 1262, 524, 1200, '#3b3340', 6); line(564, 1262, 524, 1200, '#3b3340', 6);
+  c.save(); c.translate(524, 990); c.rotate(-0.08); fillRR(-62, -52, 124, 86, 8, '#fffdf8'); for (let i = 0; i < 4; i++) line(-48, -34 + i * 16, 48, -34 + i * 16, rgba(th.ink, 0.3), 2); note(-20, -14, 0.5, th.ink); note(18, -6, 0.5, th.ink); c.restore();
+  // the student who was coming: an outline that fades when the text arrives
+  const gk = tk > 0 ? 1 - E.out(clamp(tk / 0.6)) : 1;
+  if (gk > 0) { c.save(); c.globalAlpha *= gk * 0.6; c.setLineDash([12, 10]); c.strokeStyle = th.ink; c.lineWidth = 5; c.beginPath(); c.arc(700, 884, 44, 0, TAU); c.stroke(); rr(646, 940, 108, 172, 40); c.stroke(); c.setLineDash([]); c.restore(); }
+  c.restore();
+  // the text
+  if (tk > 0) {
+    const k = spring(tk, 2.3, 0.5), buzz = Math.sin(tk * 60) * 7 * Math.max(0, 1 - tk / 0.5);
+    const ws = words(s.textWords), lines = layout(ws, 48, 700, 'InterUI', 330, false, true, true), bw = Math.max(...lines.map((l) => l.w)) + 150, bh = 70 + lines.length * 56;
+    c.save(); c.translate(832 - bw / 2 + buzz, 470 + bh / 2); c.scale(k, k); c.globalAlpha *= clamp(tk / 0.2);
+    card(-bw / 2, -bh / 2, bw, bh, 34, '#ffffff', 0.22); circle(-bw / 2 + 58, 0, 34, th.accent); ic('chat', -bw / 2 + 58, 2, 38, '#ffffff', 0.11);
+    kinetic(ws, t, { lines, x: -bw / 2 + 112, y: -bh / 2 + 76, size: 48, weight: 700, fam: 'InterUI', color: th.ink, align: 'left', style: 'none', lh: 56 });
     c.restore();
   }
 };
@@ -1317,6 +1434,109 @@ function panel(name, T0, t, st, th, x, y, w, h) {
       if (at('paid') > 0.3) { const kk = spring(at('paid') - 0.3, 2.4, 0.5); c.save(); c.translate(rx + 84, cy - 78); c.scale(kk, kk); circle(0, 0, 28, th.ok); ic('check', 0, 0, 28, '#ffffff', 0.16); c.restore(); }
     }
     if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 48, th, spring(t - st.pill + 0.1, 2.2, 0.55), 42);
+  } else if (name === 'line') {
+    // a road from home with one line across it: the distance chosen, said first, a fee past it, and an answer for the far request
+    const stg = st.stage, sy = y + 56, x0 = x + 44, x1 = x + w - 20, lx = x + w * 0.47, fx = x + w * 0.86;
+    line(x0, sy, x1, sy, rgba(th.ink, 0.13), 18);
+    const lk = stg > 1 ? 1 : E.out(clamp((at('line') + 0.1) / 0.6));
+    if (lk > 0) line(x0, sy, lerp(x0, lx, lk), sy, th.accent, 18);
+    if (stg >= 3) { const pk = stg > 3 ? 1 : E.out(clamp((at('past') + 0.1) / 0.5)); if (pk > 0) { c.strokeStyle = rgba(th.ink, 0.6); c.lineWidth = 8; c.lineCap = 'round'; c.setLineDash([2, 20]); c.beginPath(); c.moveTo(lx + 22, sy); c.lineTo(lerp(lx + 22, fx - 40, pk), sy); c.stroke(); c.setLineDash([]); } }
+    circle(x0, sy, 38, '#ffffff'); ic('house', x0, sy, 42, th.ink, 0.1);
+    if (lk > 0.5) { const k = spring((stg > 1 ? 9 : at('line')) - 0.2, 2.4, 0.5); c.save(); c.translate(lx, sy); c.scale(1, k); fillRR(-5, -50, 10, 100, 5, th.ink); poly([5, -50, 52, -36, 5, -22], th.accent); c.restore(); }
+    if (stg >= 3) { const k = stg > 3 ? 1 : spring(at('past') - 0.3, 2.3, 0.5); if (k > 0) { c.save(); c.translate(fx, sy); c.scale(k, k); circle(0, 0, 36, th.ink); ic('pin', 0, 0, 38, '#ffffff', 0.12); c.restore(); } }
+    const my = y + 232;
+    if (stg === 1) {
+      // half an hour: half the clock face
+      const cx = x + w / 2, r = 92;
+      circle(cx, my, r, '#ffffff'); c.strokeStyle = rgba(th.ink, 0.8); c.lineWidth = 7; c.beginPath(); c.arc(cx, my, r, 0, TAU); c.stroke();
+      for (let i = 0; i < 12; i++) { const a = i * TAU / 12; line(cx + Math.cos(a) * (r - 20), my + Math.sin(a) * (r - 20), cx + Math.cos(a) * (r - 10), my + Math.sin(a) * (r - 10), rgba(th.ink, 0.4), 4); }
+      if (lk > 0) { c.fillStyle = rgba(th.accent, 0.85); c.beginPath(); c.moveTo(cx, my); c.arc(cx, my, r - 14, -Math.PI / 2, -Math.PI / 2 + Math.PI * lk); c.closePath(); c.fill(); }
+      circle(cx, my, 8, th.ink);
+      const dk = at('dir') + 0.1;
+      if (dk > 0) [0, 1, 2, 3].forEach((i) => { const a = i * TAU / 4 - Math.PI / 4, k = spring(dk - i * 0.08, 2.4, 0.5); if (k <= 0) return; c.save(); c.translate(cx + Math.cos(a) * (r + 46), my + Math.sin(a) * (r + 46)); c.rotate(a); c.scale(k, k); poly([-18, -20, 22, 0, -18, 20], th.ink); c.restore(); });
+    } else if (stg === 2) {
+      [['k1', 'mobile', 'w1'], ['k2', 'store', 'w2']].forEach(([key, icn, wk], i) => {
+        const bx = x + i * (w / 2 + 8), bw = w / 2 - 8, by = y + 128, Tk = at(key) + 0.1;
+        if (Tk <= 0) { c.setLineDash([12, 10]); c.strokeStyle = rgba(th.ink, 0.18); c.lineWidth = 3; rr(bx, by, bw, 216, 26); c.stroke(); c.setLineDash([]); return; }
+        const kk = spring(Tk, 2.2, 0.6);
+        c.save(); c.translate(bx + bw / 2, by + 108); c.scale(kk, kk); c.globalAlpha *= clamp(Tk / 0.2);
+        card(-bw / 2, -108, bw, 216, 26, '#ffffff', 0.12);
+        circle(-bw / 2 + 56, -58, 34, rgba(th.accent, 0.14)); ic(icn, -bw / 2 + 56, -58, 40, th.accent, 0.1);
+        kinetic(words(st[wk]), t, { x: -bw / 2 + 104, y: -62, size: 36, weight: 700, fam: 'InterUI', color: th.ink, align: 'left', style: 'none', cap: true, bare: true, maxW: bw - 120, lh: 42 });
+        // the same small road, with its line, on each of them
+        const mk = spring(Tk - 0.35, 2.3, 0.5);
+        if (mk > 0) { c.save(); c.translate(0, 56); c.scale(mk, mk); line(-bw / 2 + 34, 0, bw / 2 - 34, 0, rgba(th.ink, 0.14), 14); line(-bw / 2 + 34, 0, 0, 0, th.accent, 14); circle(-bw / 2 + 34, 0, 15, th.ink); fillRR(-4, -30, 8, 60, 4, th.ink); poly([4, -30, 34, -20, 4, -10], th.accent); c.restore(); }
+        c.restore();
+      });
+    } else if (stg === 3) {
+      // the van that goes past the line, and what that costs, said before it leaves
+      const loop = (t * 0.32) % 1, vx = lerp(x0 + 60, fx - 30, E.inOut(loop));
+      c.save(); c.globalAlpha *= Math.sin(Math.PI * loop) > 0.15 ? 1 : Math.sin(Math.PI * loop) / 0.15; ic('van', vx, sy + 92, 88, vx > lx ? th.accent : th.ink, 0.09); c.restore();
+      const Tk = at('fee') + 0.1;
+      if (Tk > 0) { const k = spring(Tk, 2.3, 0.55); c.save(); c.translate(x + w * 0.56, my + 62); c.scale(k * 1.05, k * 1.05); c.rotate(-0.05); priceTag(96, th); c.restore(); }
+    } else if (stg === 4) {
+      const qk = spring(T0 - 0.25, 2.2, 0.6);
+      c.save(); c.translate(x + 150, my + 30); c.scale(qk, qk); card(-140, -76, 280, 152, 36, '#ffffff', 0.14); poly([60, 70, 110, 70, 104, 116], '#ffffff'); circle(-70, 0, 40, th.ink); ic('pin', -70, 0, 42, '#ffffff', 0.12); T('?', 52, 34, { size: 104, weight: 800, fam: th.display, color: th.ink, align: 'center' }); c.restore();
+      const Tk = at('answer') + 0.1;
+      if (Tk > 0) { const k = spring(Tk, 2.3, 0.55); c.save(); c.translate(x + w - 150, my + 56); c.scale(k, k); card(-140, -76, 280, 152, 36, th.accent, 0.16); poly([-110, 70, -60, 70, -104, 116], th.accent); circle(-68, 0, 40, '#ffffff'); ic('check', -68, 0, 42, th.ok, 0.16); T('$', 14, 30, { size: 84, weight: 800, color: '#ffffff' }); fillRR(64, -16, 56, 34, 12, rgba('#ffffff', 0.9)); c.restore(); }
+    }
+    if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 48, th, spring(t - st.pill + 0.1, 2.2, 0.55), 42);
+  } else if (name === 'rule') {
+    // one rule on one sheet: chosen, written before the first lesson, repeated with every confirmation, agreed by both
+    const stg = st.stage, leaf = (lx, ly, sc, mark, k = 1) => {
+      c.save(); c.translate(lx, ly); c.scale(sc, sc);
+      card(-70, -80, 140, 160, 16, '#ffffff', 0.14); fillRR(-70, -80, 140, 44, 16, mark === 'ahead' ? th.ok : th.accent); c.fillStyle = mark === 'ahead' ? th.ok : th.accent; c.fillRect(-70, -56, 140, 20);
+      circle(-34, -60, 6, '#ffffff'); circle(34, -60, 6, '#ffffff');
+      if (mark === 'ahead') { c.save(); c.translate(0, 22); c.scale(k, k); if (k > 0) { circle(0, 0, 36, rgba(th.ok, 0.16)); ic('check', 0, 0, 44, th.ok, 0.16); } c.restore(); }
+      else note(-4, 14, 1.25, th.ink);
+      c.restore();
+    };
+    const my = y + 170;
+    if (stg === 1) {
+      const k0 = spring(T0 - 0.1, 2.1, 0.6);
+      c.save(); c.translate(0, (1 - k0) * 40); c.globalAlpha *= clamp(T0 / 0.25);
+      leaf(x + 150, my, 1.2, 'ahead', spring(at('ahead') + 0.1, 2.4, 0.5)); leaf(x + w - 150, my, 1.2, 'day');
+      line(x + 258, my, x + w - 268, my, rgba(th.ink, 0.35), 6); poly([x + w - 268, my - 16, x + w - 240, my, x + w - 268, my + 16], rgba(th.ink, 0.35));
+      c.restore();
+      const Ck = at('charged') + 0.1;
+      if (Ck > 0) { const k = spring(Ck, 2.3, 0.5); c.save(); c.translate(x + w - 62, my - 96); c.scale(k, k); c.rotate(0.1); circle(0, 0, 46, th.accent); T('$', 0, 26, { size: 70, weight: 800, color: '#ffffff', align: 'center' }); c.restore(); }
+    } else if (stg === 2) {
+      // the sheet, written
+      const sx = x + w / 2 - 20;
+      c.save(); c.translate(sx, my + 14); c.rotate(-0.03);
+      card(-170, -150, 340, 300, 14, '#ffffff', 0.16); fillRR(-170, -150, 340, 14, 7, th.accent);
+      leaf(-106, -76, 0.5, 'ahead'); leaf(-34, -76, 0.5, 'day');
+      const wk = E.inOut(clamp((at('writing') + 0.3) / 1.1));
+      for (let i = 0; i < 4; i++) { const a = clamp(wk * 4 - i); if (a > 0) fillRR(-140, -10 + i * 34, [270, 240, 280, 170][i] * a, 13, 6, rgba(th.ink, 0.7)); }
+      if (wk > 0 && wk < 1) { const i = Math.min(3, Math.floor(wk * 4)), a = wk * 4 - i; c.save(); c.translate(-140 + [270, 240, 280, 170][i] * a, -4 + i * 34); c.rotate(-0.5); ic('pencil', 26, -26, 72, th.accent, 0.1); c.restore(); }
+      c.restore();
+      const fk = spring(T0 - 0.2, 2.2, 0.55);
+      c.save(); c.translate(x + w - 86, my - 70); c.scale(fk, fk); guitar(0, 96, 0.34, 0.2); c.restore();
+    } else if (stg === 3) {
+      // every confirmation carries it
+      [0, 1, 2].forEach((i) => {
+        const Tk = at('every') + 0.1 - i * 0.22, cx = x + 116 + i * 199, k = spring(T0 - 0.1 - i * 0.1, 2.1, 0.6);
+        c.save(); c.translate(cx, my + 10); c.scale(k, k); c.rotate([-0.05, 0.02, 0.06][i]);
+        card(-88, -100, 176, 200, 18, '#ffffff', 0.14); circle(0, -42, 36, rgba(th.ok, 0.16)); ic('check', 0, -42, 40, th.ok, 0.15);
+        fillRR(-60, 14, 120, 12, 6, rgba(th.ink, 0.3)); fillRR(-60, 38, 86, 12, 6, rgba(th.ink, 0.3));
+        if (Tk > 0) { const kk = spring(Tk, 2.4, 0.5); c.save(); c.translate(52, 70); c.scale(kk, kk); leaf(0, 0, 0.52, 'ahead'); c.restore(); }
+        c.restore();
+      });
+    } else if (stg === 4) {
+      // the same sheet, with two names under it
+      c.save(); c.translate(x + w / 2, my + 14); c.rotate(0.02); const k = spring(T0 - 0.1, 2.1, 0.6); c.scale(k, k);
+      card(-210, -150, 420, 300, 14, '#ffffff', 0.16); fillRR(-210, -150, 420, 14, 7, th.accent);
+      leaf(-140, -70, 0.56, 'ahead'); leaf(-60, -70, 0.56, 'day');
+      for (let i = 0; i < 3; i++) fillRR(10, -104 + i * 30, [170, 140, 110][i], 12, 6, rgba(th.ink, 0.55));
+      [0, 1].forEach((i) => {
+        const bx = -180 + i * 200; line(bx, 110, bx + 160, 110, rgba(th.ink, 0.25), 3);
+        const sk = E.inOut(clamp((at('both') + 0.1 - i * 0.35) / 0.5));
+        if (sk > 0) { c.strokeStyle = i ? th.accent : rgba(th.ink, 0.85); c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); for (let j = 0; j <= Math.floor(26 * sk); j++) { const px = bx + 6 + j * 5.6, py = 86 + Math.sin(j * (i ? 1.3 : 0.85) + i) * 16 * (1 - j / 40); if (j) c.lineTo(px, py); else c.moveTo(px, py); } c.stroke(); }
+      });
+      c.restore();
+      if (at('both') > 0.75) { const kk = spring(at('both') - 0.75, 2.4, 0.5); c.save(); c.translate(x + w / 2 + 196, my - 124); c.scale(kk, kk); circle(0, 0, 36, th.ok); ic('check', 0, 0, 36, '#ffffff', 0.16); c.restore(); }
+    }
+    if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 48, th, spring(t - st.pill + 0.1, 2.2, 0.55), 42);
   } else if (name === 'verify') {
     const mx = x + w / 2, my = y + 180;
     const k = E.inOut(clamp((at('verify') > 0 ? at('verify') : T0 - 0.5) / 0.8));
@@ -1946,7 +2166,127 @@ function siteRoofer(st, t, th) {
   });
   c.fillStyle = ink; c.fillRect(0, 1394, W, 1200); circle(48, 1448, 18, brick); for (let i = 0; i < 3; i++) fillRR(30, 1494 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
 }
+function siteKennel(st, t, th) {
+  const W = SITE.w, rust = '#c7773a', ink = '#2b2620', green = '#2f8f4e', sand = '#f6efe4';
+  c.fillStyle = '#fffcf7'; c.fillRect(0, 0, W, 2400);
+  circle(36, 43, 18, rust); navBars(W, '#c9bfb2');
+  // the yard: sky, grass, a fence, the kennel building with its three doors
+  const g = c.createLinearGradient(0, 86, 0, 300); g.addColorStop(0, '#cfe6f3'); g.addColorStop(1, '#eaf3ee'); c.fillStyle = g; c.fillRect(0, 86, W, 214);
+  c.fillStyle = '#9cc47a'; c.fillRect(0, 286, W, 74);
+  for (let i = 0; i < 12; i++) fillRR(8 + i * 37, 248, 12, 56, 4, '#ffffff'); fillRR(0, 262, W, 9, 4, '#ffffff'); fillRR(0, 284, W, 9, 4, '#ffffff');
+  fillRR(120, 176, 250, 132, 6, '#f2e2c8'); poly([104, 182, 245, 116, 386, 182], '#a5522f');
+  for (let i = 0; i < 3; i++) { const dx = 150 + i * 72; fillRR(dx, 228, 46, 80, 23, '#4a3a2c'); c.fillStyle = '#4a3a2c'; c.fillRect(dx, 262, 46, 46); }
+  dogFace(62, 318, 30 + Math.sin(t * 2.2) * 1.5, '#c98d5b'); dogFace(404, 326, 24, '#8d6a4a');
+  // the first lines: filler that nobody replaced, or three true lines
+  both(fixK(st, 'lines'), () => {
+    const k = st.loremT != null ? spring(st.loremT, 2.3, 0.55) : 1;
+    c.save(); c.translate(30, 420); c.scale(lerp(0.9, 1, k), lerp(0.9, 1, k)); T('Lorem ipsum', 0, 0, { size: 42, weight: 800, color: '#a59c90', italic: true }); c.restore();
+    for (let i = 0; i < 4; i++) fillRR(30, 448 + i * 26, [370, 350, 362, 230][i], 12, 6, '#e3dcd0');
+    c.setLineDash([8, 7]); c.strokeStyle = '#cfc5b6'; c.lineWidth = 2.5; rr(18, 378, W - 36, 182, 12); c.stroke(); c.setLineDash([]);
+  }, (k) => {
+    [['Who you are', 'person'], ['Where you are', 'pin'], ['What you do', 'check']].forEach(([lab, icn], i) => {
+      const y = 384 + i * 60, a = clamp(k * 3 - i * 0.6); c.save(); c.globalAlpha *= a;
+      fillRR(24, y, W - 48, 52, 14, sand); circle(54, y + 26, 18, '#ffffff'); ic(icn, 54, y + 26, 22, rust, 0.13);
+      T(lab, 84, y + 35, { size: 26, weight: 800, color: ink });
+      c.restore();
+    });
+  });
+  // where the dogs sleep: no photo at all, or the yard, the rooms and the people
+  T('Where the dogs sleep', 30, 622, { size: 29, weight: 800, color: ink });
+  both(fixK(st, 'photos'), () => {
+    for (let i = 0; i < 3; i++) {
+      const x = 24 + i * 130, k = st.noT != null ? clamp((st.noT - i * 0.12) / 0.25) : 1;
+      fillRR(x, 646, 122, 150, 12, '#f1ede6'); c.setLineDash([8, 7]); c.strokeStyle = '#c9bfb2'; c.lineWidth = 2.5; rr(x, 646, 122, 150, 12); c.stroke(); c.setLineDash([]);
+      ic('camera', x + 61, 716, 44, mix('#c9bfb2', '#b5aa9b', k), 0.09); if (k > 0) { c.save(); c.globalAlpha *= k; line(x + 34, 744, x + 88, 690, '#b5aa9b', 5); c.restore(); }
+    }
+  }, (k) => {
+    ['The yard', 'The rooms', 'The people'].forEach((lab, i) => {
+      const x = 24 + i * 130, a = clamp(k * 3 - i * 0.6); c.save(); c.globalAlpha *= a;
+      c.save(); rr(x, 646, 122, 118, 12); c.clip();
+      if (i === 0) { c.fillStyle = '#cfe6f3'; c.fillRect(x, 646, 122, 118); c.fillStyle = '#8fbf6a'; c.fillRect(x, 716, 122, 60); for (let j = 0; j < 5; j++) fillRR(x + 6 + j * 25, 694, 8, 34, 3, '#ffffff'); fillRR(x, 704, 122, 6, 3, '#ffffff'); dogFace(x + 78, 738, 17, '#c98d5b'); }
+      else if (i === 1) { c.fillStyle = '#f3e7d3'; c.fillRect(x, 646, 122, 118); c.fillStyle = '#d9c3a0'; c.fillRect(x, 730, 122, 40); fillRR(x + 14, 712, 94, 30, 15, '#7fa6c9'); fillRR(x + 24, 706, 74, 20, 10, '#a9c7e0'); fillRR(x + 78, 664, 30, 30, 4, '#cfe6f3'); circle(x + 30, 676, 8, '#f6d58a'); }
+      else { c.fillStyle = '#e9f0e4'; c.fillRect(x, 646, 122, 118); circle(x + 46, 694, 18, '#c9906e'); fillRR(x + 22, 714, 48, 60, 18, rust); dogFace(x + 90, 736, 17, '#8d6a4a'); }
+      c.restore();
+      T(lab, x + 61, 792, { size: 23, weight: 800, color: ink, align: 'center' });
+      c.restore();
+    });
+  });
+  // the round links at the bottom: most lead nowhere, or only the ones that are alive
+  c.fillStyle = sand; c.fillRect(0, 830, W, 190);
+  fillRR(30, 856, 150, 16, 8, rgba(ink, 0.7));
+  const lk = fixK(st, 'links'), dead = [0, 2, 3];
+  ['chat', 'camera', 'play', 'mail'].forEach((icn, i) => {
+    const isDead = dead.includes(i), dk = isDead && st.deadT != null ? clamp((st.deadT - dead.indexOf(i) * 0.18) / 0.25) : 0;
+    const x0 = 66 + i * 100, x = isDead ? x0 : lerp(x0, W / 2, lk), a = isDead ? 1 - lk : 1;
+    if (a <= 0) return;
+    c.save(); c.globalAlpha *= a; c.translate(x, 940); const s2 = isDead ? 1 : lerp(1, 1.25, lk); c.scale(s2, s2);
+    circle(0, 0, 36, isDead ? mix('#ffffff', '#ece6dc', dk) : '#ffffff'); ic(icn, 0, 0, 34, isDead ? mix(rust, '#b5aa9b', dk) : rust, 0.1);
+    if (dk > 0) { const kk = spring(st.deadT - dead.indexOf(i) * 0.18, 2.4, 0.5); c.save(); c.translate(26, -26); c.scale(kk, kk); circle(0, 0, 16, th.accent); ic('x', 0, 0, 15, '#ffffff', 0.2); c.restore(); }
+    if (!isDead && lk > 0.5) { const kk = clamp((lk - 0.5) * 2); c.save(); c.translate(26, -26); c.scale(kk, kk); circle(0, 0, 14, green); ic('check', 0, 0, 14, '#ffffff', 0.2); c.restore(); }
+    c.restore();
+  });
+  c.fillStyle = ink; c.fillRect(0, 1020, W, 1500); circle(48, 1074, 18, rust); for (let i = 0; i < 3; i++) fillRR(30, 1120 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
+}
+function siteBooks(st, t, th) {
+  const W = SITE.w, navy = '#1f3a5f', ink = '#1b2430', green = '#2f8f4e', mint = '#e7f1ee';
+  c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, 2400);
+  // the address bar: the browser's warning, or the little lock
+  c.fillStyle = '#eef0f3'; c.fillRect(0, 0, W, 70);
+  fillRR(60, 14, W - 120, 44, 22, '#ffffff');
+  both(fixK(st, 'secure'), () => {
+    const k = st.warnT != null ? spring(st.warnT, 2.4, 0.5) : 1, sc2 = lerp(0.9, 1.06, k);
+    c.save(); c.translate(W / 2 - 44, 36); c.scale(sc2, sc2);
+    fillRR(-102, -19, 204, 38, 19, '#fde3e1'); ic('warn', -78, -1, 24, '#d5342b', 0.14); T('Not secure', -56, 9, { size: 25, weight: 800, color: '#b3261e' });
+    c.restore(); fillRR(W / 2 + 70, 30, 74, 12, 6, '#c9ced6');
+  }, (k) => {
+    c.save(); c.translate(86, 36); c.fillStyle = green; fillRR(-11, -3, 22, 18, 5, green); c.strokeStyle = green; c.lineWidth = 4; c.beginPath(); c.arc(0, -4, 7, Math.PI, 0); c.stroke(); c.restore();
+    fillRR(108, 30, 190 * k, 12, 6, '#8b939b');
+  });
+  c.save(); c.translate(0, 70);
+  circle(36, 43, 18, navy); navBars(W, '#b3b8c2');
+  const g = c.createLinearGradient(0, 86, 0, 330); g.addColorStop(0, '#dfe9f3'); g.addColorStop(1, '#eef4f1'); c.fillStyle = g; c.fillRect(0, 86, W, 244);
+  // a ledger: a tidy page of figures, a pencil, a calculator
+  fillRR(50, 122, 210, 180, 10, '#ffffff'); fillRR(50, 122, 210, 30, 10, navy);
+  for (let i = 0; i < 5; i++) { fillRR(66, 168 + i * 26, [110, 90, 120, 80, 100][i], 9, 4, rgba(ink, 0.35)); fillRR(204, 168 + i * 26, 40, 9, 4, rgba(ink, i === 4 ? 0.85 : 0.5)); }
+  line(66, 286, 244, 286, rgba(ink, 0.3), 2);
+  fillRR(292, 150, 92, 132, 12, navy); fillRR(304, 162, 68, 30, 6, '#cfe0f1'); for (let i = 0; i < 9; i++) fillRR(304 + (i % 3) * 24, 202 + Math.floor(i / 3) * 24, 20, 18, 4, rgba('#ffffff', i === 8 ? 0.9 : 0.35));
+  // the banner: a tax deadline from a year that has passed
+  const bk = fixK(st, 'dates'), bh = 96 * (1 - E.inOut(clamp(bk * 1.6 - 0.6)));
+  if (bk < 1) {
+    c.save(); c.globalAlpha *= 1 - clamp(bk * 1.6); rr(0, 330, W, 96, 0); c.clip();
+    c.fillStyle = '#fff1c9'; c.fillRect(0, 330, W, 96); c.fillStyle = '#e0a020'; c.fillRect(0, 330, 8, 96);
+    ic('calendar', 48, 378, 40, '#8a5a00', 0.1); T('Tax deadline', 82, 372, { size: 28, weight: 800, color: '#5c3d00' });
+    const yk = st.yearT != null ? spring(st.yearT, 2.4, 0.5) : 1;
+    fillRR(82, 386, 120, 11, 5, rgba('#5c3d00', 0.35));
+    c.save(); c.translate(W - 86, 378); c.scale(lerp(0.85, 1.12, yk), lerp(0.85, 1.12, yk)); fillRR(-58, -30, 116, 60, 12, '#5c3d00'); T('2023', 0, 14, { size: 40, weight: 800, color: '#fff1c9', align: 'center' }); c.restore();
+    c.restore();
+  }
+  c.translate(0, bh - 96);
+  // what the firm does
+  fillRR(30, 452, 220, 22, 9, rgba(ink, 0.85));
+  for (let i = 0; i < 3; i++) { const y = 492 + i * 66; fillRR(24, y, W - 48, 56, 14, mint); circle(56, y + 28, 18, '#ffffff'); ic(['calc', 'pencil', 'mail'][i], 56, y + 28, 22, navy, 0.12); fillRR(88, y + 16, [190, 230, 160][i], 12, 6, rgba(ink, 0.7)); fillRR(88, y + 34, [130, 110, 150][i], 9, 4, rgba(ink, 0.3)); }
+  // booking a call: write in and wait, or pick an open time
+  c.fillStyle = '#f4f6f8'; c.fillRect(0, 706, W, 330);
+  T('Book a call', 30, 756, { size: 31, weight: 800, color: ink });
+  both(fixK(st, 'book'), () => {
+    fillRR(30, 778, W - 60, 216, 16, '#ffffff'); ic('mail', 74, 832, 44, navy, 0.1);
+    T('Email your', 112, 826, { size: 26, weight: 800, color: ink }); T('availability', 112, 858, { size: 26, weight: 800, color: ink });
+    fillRR(48, 892, W - 96, 40, 10, '#eef1f4'); fillRR(62, 906, 170, 11, 5, '#b3b8c2');
+    if (st.waitT != null && st.waitT > 0) { const a = clamp(st.waitT / 0.3); c.save(); c.globalAlpha *= a; ic('clock', 66, 962, 32, '#8b939b', 0.11); for (let i = 0; i < 3; i++) circle(104 + i * 24, 962, 6 + 3 * Math.max(0, Math.sin(st.waitT * 4 - i * 0.9)), '#8b939b'); c.restore(); }
+  }, (k) => {
+    for (let i = 0; i < 6; i++) {
+      const x = 30 + (i % 3) * 126, y = 780 + Math.floor(i / 3) * 62, a = clamp(k * 3 - i * 0.3), pick = i === 4 && k > 0.8;
+      c.save(); c.globalAlpha *= a; fillRR(x, y, 116, 52, 26, pick ? green : '#ffffff'); if (!pick) { c.strokeStyle = '#c9ced6'; c.lineWidth = 2.5; rr(x, y, 116, 52, 26); c.stroke(); }
+      ic('clock', x + 30, y + 26, 24, pick ? '#ffffff' : navy, 0.12); fillRR(x + 50, y + 20, 46, 12, 6, pick ? '#ffffff' : rgba(ink, 0.6)); c.restore();
+    }
+    fillRR(30, 916, W - 60, 60, 30, green); T('Pick one', W / 2, 956, { size: 29, weight: 800, color: '#ffffff', align: 'center' });
+  });
+  c.fillStyle = ink; c.fillRect(0, 1036, W, 1500); circle(48, 1090, 18, '#8fb3dc'); for (let i = 0; i < 3; i++) fillRR(30, 1136 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
+  c.restore();
+}
 function site(st, t, th) {
+  if (st.trade === 'kennel') return siteKennel(st, t, th);
+  if (st.trade === 'books') return siteBooks(st, t, th);
   if (st.trade === 'dance') return siteDance(st, t, th);
   if (st.trade === 'roofer') return siteRoofer(st, t, th);
   if (st.trade === 'garage') return siteGarage(st, t, th);
@@ -2548,6 +2888,144 @@ K.grow = (s, T0, t, th) => {
   });
 };
 const OPT_W = 540;   // the widest a point inside an option bubble may run
+// an ad that sends people to a page that is not ready: a slow page, no prices, no way to book; then the ad sends more
+K.lands = (s, T0, t, th) => {
+  const ek = spring(T0, 1.8, 0.7), more = s.more != null && t > s.more ? E.out(clamp((t - s.more) / 0.6)) : 0;
+  const ax = 300, ay = 524, px = 125, py = 790, pw = 350, ph = 520;
+  // the ad
+  c.save(); c.translate(ax, ay); c.scale(ek * (1 + 0.04 * Math.sin(t * 5) * more), ek * (1 + 0.04 * Math.sin(t * 5) * more));
+  c.scale(1.12, 1.12); card(-150, -66, 300, 132, 22, th.ok, 0.3);
+  poly([-112, -12, -112, 14, -84, 14, -40, 40, -40, -38, -84, -12], th.ink); fillRR(-100, 14, 20, 30, 6, th.ink);
+  for (let i = 0; i < 3; i++) { c.strokeStyle = rgba(th.ink, 0.75); c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.arc(-40, 0, 26 + i * 18, -0.6, 0.6); c.stroke(); }
+  T('Ad', 96, 22, { size: 62, weight: 400, fam: 'Bebas', color: th.ink, align: 'center' });
+  c.restore();
+  // the phone it sends them to
+  c.save(); c.translate(0, (1 - ek) * 700);
+  fillRR(px, py, pw, ph, 44, '#1d2026'); c.strokeStyle = rgba('#ffffff', 0.3); c.lineWidth = 4; rr(px, py, pw, ph, 44); c.stroke();
+  c.save(); rr(px + 14, py + 14, pw - 28, ph - 28, 32); c.clip(); c.fillStyle = '#f4ead8'; c.fillRect(px, py, pw, ph);
+  const k1 = s.a1 != null ? clamp((t - s.a1 + 0.1) / 0.3) : 0, k2 = s.a2 != null ? clamp((t - s.a2 + 0.1) / 0.3) : 0, k3 = s.a3 != null ? clamp((t - s.a3 + 0.1) / 0.3) : 0;
+  // 1: the page that is still loading
+  fillRR(px + 34, py + 44, pw - 68, 150, 16, mix('#e6dcc8', '#d9cdb6', k1));
+  for (let i = 0; i < 10; i++) { const a = t * 3.2 + i * TAU / 10; circle(px + pw / 2 + Math.cos(a) * 30, py + 119 + Math.sin(a) * 30, 6, rgba(th.ink, 0.12 + 0.07 * ((i + Math.floor(t * 5)) % 10))); }
+  // 2: the list with no prices
+  for (let i = 0; i < 3; i++) { const y = py + 226 + i * 50; fillRR(px + 34, y, 150 - i * 18, 16, 8, rgba(th.ink, 0.55)); c.setLineDash([7, 7]); c.strokeStyle = mix(rgba(th.ink, 0.25), th.accent, k2); c.lineWidth = 3; rr(px + pw - 110, y - 8, 76, 32, 10); c.stroke(); c.setLineDash([]); }
+  // 3: no way to book
+  c.setLineDash([10, 9]); c.strokeStyle = mix(rgba(th.ink, 0.25), th.accent, k3); c.lineWidth = 4; rr(px + 34, py + 392, pw - 68, 76, 38); c.stroke(); c.setLineDash([]);
+  c.restore();
+  [[k1, py + 119], [k2, py + 276], [k3, py + 430]].forEach(([k, y], i) => { if (k <= 0) return; const kk = spring((t - [s.a1, s.a2, s.a3][i]) + 0.1, 2.4, 0.5); c.save(); c.translate(px + pw - 6, y); c.scale(kk, kk); circle(0, 0, 32, th.accent); ic('x', 0, 0, 30, '#ffffff', 0.17); c.restore(); });
+  c.restore();
+  // what is wrong, in the narrator's words
+  [['a1', 'w1', py + 119], ['a2', 'w2', py + 276], ['a3', 'w3', py + 430]].forEach(([key, wk, y]) => {
+    if (s[key] == null || t < s[key] - 0.1) return;
+    const kk = spring(t - s[key] + 0.1, 2.2, 0.6);
+    c.save(); c.translate(524 + (1 - kk) * 80, y); c.globalAlpha *= clamp((t - s[key] + 0.1) / 0.2);
+    kinetic(words(s[wk]), t, { x: 0, y: 22, size: 64, weight: 400, fam: 'Bebas', color: th.fg, align: 'left', style: 'none', bare: true, cap: true, maxW: 340, lh: 64 });
+    c.restore();
+  });
+  // the people the ad sends: they reach the page and turn away
+  const n = 7 + Math.round(9 * more);
+  for (let i = 0; i < n; i++) {
+    const p = ((t * (0.34 + 0.1 * more) + i / n) % 1), q = clamp(p / 0.55), r = clamp((p - 0.55) / 0.45);
+    const sx = lerp(ax - 40 + (i % 4) * 34, px + pw / 2 + ((i * 37) % 160) - 80, E.inOut(q)), sy2 = lerp(ay + 96, py - 30, q);
+    const dir = i % 2 ? 1 : -1, x = r > 0 ? sx + dir * r * (120 + (i % 4) * 26) : sx, y = r > 0 ? py - 30 - Math.sin(r * Math.PI) * 60 - r * 30 : sy2;
+    if (x < 70) continue;
+    circle(x, y, 15, r > 0 ? rgba(th.accent, 1 - r) : rgba(th.fg, Math.min(1, p * 8)));
+  }
+  if (s.more != null && t > s.more - 0.1) {
+    c.save(); c.globalAlpha *= clamp((t - s.more + 0.1) / 0.25);
+    kinetic(words(s.moreWords), t, { x: 660, y: 500, size: 64, weight: 400, fam: 'Bebas', color: th.ok, align: 'center', bare: true, cap: true, maxW: 380, lh: 60 });
+    c.restore();
+  }
+};
+// a tower and a small shop: the tool that started in the tower, the answer that now lives in the shop, and the night it works through
+K.skyline = (s, T0, t, th) => {
+  const ek = spring(T0, 1.6, 0.72), gy = 1210;
+  const hop = s.shop != null ? E.inOut(clamp((t - s.shop) / 0.9)) : 0, nk = s.night != null ? E.inOut(clamp((t - s.night + 0.2) / 0.9)) : 0;
+  // night comes down
+  if (nk > 0) { c.fillStyle = rgba('#05070a', 0.5 * nk); c.fillRect(0, 0, 1080, 1920); c.save(); c.globalAlpha *= nk; ic('moon', 770, 650, 100, '#f3f3ee', 0.07); [[560, 640], [660, 720], [470, 700], [640, 600]].forEach(([sx, sy2], i) => sparkle(sx, sy2, 9 + 3 * Math.sin(t * 2 + i), rgba('#ffffff', 0.8))); c.restore(); }
+  c.fillStyle = rgba('#ffffff', 0.08); c.fillRect(60, gy, 960, 6);
+  c.save(); c.translate(0, (1 - ek) * 800);
+  // the tower
+  const tx = 130, tw = 250, ty = 660;
+  fillRR(tx, ty, tw, gy - ty, 10, '#262a32'); fillRR(tx + tw / 2 - 5, ty - 70, 10, 70, 4, '#262a32'); circle(tx + tw / 2, ty - 74, 9, th.bad || '#ff6b4a');
+  for (let i = 0; i < 40; i++) { const r = Math.floor(i / 4), cI = i % 4, lit = ((i * 7 + 3) % 5) < 3 && T0 > 0.3 + ((i * 13) % 40) * 0.02; fillRR(tx + 26 + cI * 54, ty + 30 + r * 56, 36, 34, 5, lit ? mix(th.accent, '#262a32', 0.25 + 0.5 * nk) : rgba('#ffffff', 0.07)); }
+  // the shop
+  const sx0 = 470, sw = 270, sy0 = 940;
+  fillRR(sx0, sy0, sw, gy - sy0, 8, '#e9e2d2'); fillRR(sx0 + 150, sy0 + 110, 80, gy - sy0 - 110, 6, '#6f4d2e'); circle(sx0 + 166, sy0 + 196, 6, '#e9c98c');
+  const glowK = Math.max(hop > 0.9 ? 1 : 0, 0) * (0.75 + 0.25 * Math.sin(t * 3));
+  fillRR(sx0 + 30, sy0 + 110, 96, 90, 8, hop > 0.9 ? mix('#bcd7ea', th.accent, 0.75) : '#8fa9bd');
+  if (glowK > 0) glow(sx0 + 78, sy0 + 155, 150, th.accent, 0.3 * glowK, 'lighter');
+  for (let i = 0; i < 6; i++) { c.fillStyle = i % 2 ? '#f3f3ee' : (th.bad || '#ff6b4a'); c.beginPath(); c.moveTo(sx0 - 16 + i * 50.3, sy0 + 20); c.lineTo(sx0 - 16 + (i + 1) * 50.3, sy0 + 20); c.lineTo(sx0 - 26 + (i + 1) * 53.7, sy0 + 86); c.lineTo(sx0 - 26 + i * 53.7, sy0 + 86); c.closePath(); c.fill(); }
+  fillRR(sx0 - 10, sy0 - 4, sw + 20, 28, 8, '#c9c2b2');
+  c.restore();
+  // the answer: a spark that starts on the tower and hops to the shop
+  if (s.spark != null && t > s.spark - 0.1) {
+    const k = spring(t - s.spark + 0.1, 2.3, 0.5), bx = lerp(tx + tw / 2 + 96, sx0 + sw / 2, hop), by = lerp(ty + 20, sy0 - 96, hop) - Math.sin(Math.PI * hop) * 170;
+    c.save(); c.translate(bx, by); c.scale(k, k);
+    glow(0, 0, 120, th.accent, 0.35, 'lighter');
+    card(-62, -52, 124, 96, 30, th.accent, 0.3); poly([-26, 40, 10, 40, -22, 72], th.accent);
+    sparkle(0, -4, 34 + 4 * Math.sin(t * 6), '#121418');
+    c.restore();
+  }
+  // words
+  if (s.top) {
+    const cur = [...s.top].reverse().find((x) => t >= x.at - 0.1);
+    if (cur) kinetic(words([cur.from, cur.to]), t, { x: CX, y: 470, size: cur.size || 84, weight: 400, fam: 'Bebas', color: th.fg, align: 'center', key: cur.key, keyColor: th.accent, bare: true, cap: true, maxW: 700, lh: (cur.size || 84) * 1.0 });
+  }
+  if (s.label && t > s.label[0] - 0.1) kinetic(words(s.label), t, { x: sx0 + sw / 2, y: gy + 70, size: 54, weight: 400, fam: 'Bebas', color: th.accent, align: 'center', bare: true, cap: true });
+  // the two things it does at night
+  (s.badges || []).forEach((b, i) => {
+    if (t < b.at - 0.1) return;
+    const k = spring(t - b.at + 0.1, 2.3, 0.5), bx = [sx0 - 20, sx0 + sw + 30][i], by = sy0 - 70 + i * 20;
+    c.save(); c.translate(bx, by); c.scale(k, k); circle(0, 0, 60, '#f3f3ee'); ic(b.icon, 0, 0, 62, '#121418', 0.1); circle(42, -42, 26, th.accent); ic('check', 42, -42, 26, '#121418', 0.18); c.restore();
+  });
+};
+function cloudShape(x, y, s, fill, stroke) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  const blobs = [[-120, 20, 70], [-50, -40, 90], [50, -30, 80], [125, 20, 66], [0, 30, 80]];
+  if (stroke) { c.fillStyle = stroke; blobs.forEach(([bx, by, r]) => { c.beginPath(); c.arc(bx, by, r + 7, 0, TAU); c.fill(); }); fillRR(-127, 20, 259, 74, 30, stroke); }
+  c.fillStyle = fill; blobs.forEach(([bx, by, r]) => { c.beginPath(); c.arc(bx, by, r, 0, TAU); c.fill(); }); fillRR(-120, 20, 245, 66, 26, fill);
+  c.restore();
+}
+// the cloud in plain pictures: three things leave the one computer in the back office, live online, and are there in the truck and at the kitchen table
+K.cloud = (s, T0, t, th) => {
+  const ek = spring(T0, 1.6, 0.72), up = s.lift != null ? E.inOut(clamp((t - s.lift) / 1.0)) : 0, away = s.away != null ? E.inOut(clamp((t - s.away) / 0.6)) : 0;
+  const cx = CX, cy = 760, by = 1150, files = ['pencil', 'calendar', 'card'];
+  // the cloud
+  c.save(); c.globalAlpha *= clamp(T0 / 0.3); cloudShape(cx, cy + Math.sin(t * 1.1) * 4, 1.55, '#1d2026', up > 0.6 ? th.accent : rgba('#ffffff', 0.25)); c.restore();
+  // the computer in the back office
+  if (away < 1) {
+    c.save(); c.globalAlpha *= (1 - away) * clamp(T0 / 0.3); c.translate(-away * 200, (1 - ek) * 600);
+    fillRR(170, by + 60, 420, 22, 8, '#3a3f49'); fillRR(200, by + 82, 22, 80, 6, '#2c3038'); fillRR(540, by + 82, 22, 80, 6, '#2c3038');
+    fillRR(250, by - 190, 280, 200, 16, '#cfc8b8'); fillRR(270, by - 172, 240, 150, 8, up > 0.5 ? '#2a2e36' : '#3b4f63'); fillRR(350, by + 10, 80, 30, 6, '#b3ac9c'); fillRR(310, by + 36, 160, 24, 8, '#cfc8b8');
+    if (s.not != null && t > s.not - 0.05) { const k = spring(t - s.not + 0.05, 2.4, 0.5); c.save(); c.translate(548, by - 150); c.scale(k, k); circle(0, 0, 40, th.bad || '#ff6b4a'); ic('x', 0, 0, 38, '#121418', 0.17); c.restore(); }
+    c.restore();
+  }
+  // the three files: on the screen, then up in the cloud
+  files.forEach((icn, i) => {
+    const d = clamp((up * 1.3 - i * 0.15)), k = E.inOut(d), x0 = 320 + i * 70, y0 = by - 98, x1 = cx - 160 + i * 160, y1 = cy - 14;
+    const x = lerp(x0, x1, k), y = lerp(y0, y1, k) - Math.sin(Math.PI * k) * 90, sc = lerp(0.5, 1, k);
+    c.save(); c.globalAlpha *= clamp(T0 / 0.3 - 0.5 - i * 0.2) * (away > 0 && k < 0.05 ? 1 - away : 1); c.translate(x, y); c.scale(sc, sc);
+    fillRR(-52, -52, 104, 104, 22, k > 0.9 ? th.accent : '#f3f3ee'); ic(icn, 0, 0, 60, '#121418', 0.1);
+    c.restore();
+    const lab = s.names && s.names[i];
+    if (lab != null && t > lab - 0.1) kinetic(words([lab, lab]), t, { x: x1, y: y1 + 104, size: 42, weight: 400, fam: 'Bebas', color: th.fg, align: 'center', bare: true, cap: true });
+  });
+  // where they are now
+  (s.places || []).forEach((p, i) => {
+    if (t < p.at - 0.1) return;
+    const k = spring(t - p.at + 0.1, 2.2, 0.55), px = [280, 680][i], py = by - 20;
+    const lk = E.out(clamp((t - p.at) / 0.5));
+    c.strokeStyle = rgba(th.accent, 0.8); c.lineWidth = 6; c.lineCap = 'round'; c.setLineDash([4, 18]); c.beginPath(); c.moveTo(lerp(cx, px, 0.25), cy + 150); c.lineTo(lerp(lerp(cx, px, 0.25), px, lk), lerp(cy + 150, py - 110, lk)); c.stroke(); c.setLineDash([]);
+    const dp = (t * 0.9 + i * 0.4) % 1; circle(lerp(lerp(cx, px, 0.25), px, dp), lerp(cy + 150, py - 110, dp), 9, th.accent);
+    c.save(); c.translate(px, py); c.scale(k, k); circle(0, 0, 96, '#f3f3ee'); ic(p.icon, 0, 0, 104, '#121418', 0.075); c.restore();
+    kinetic(words([p.from, p.to]), t, { x: px, y: py + 160, size: 46, weight: 400, fam: 'Bebas', color: th.accent, align: 'center', bare: true, cap: true, style: 'none' });
+  });
+  if (s.top) {
+    const cur = [...s.top].reverse().find((x) => t >= x.at - 0.1);
+    if (cur) kinetic(words([cur.from, cur.to]), t, { x: CX, y: 462, size: cur.size || 64, weight: 400, fam: 'Bebas', color: th.fg, align: 'center', key: cur.key, keyColor: th.accent, bare: true, cap: true, maxW: 700, lh: (cur.size || 64) * 1.0 });
+  }
+};
 function bubbleSize(m) {
   const maxW = 560;
   const lines = m.text ? layoutText(m.text, 44, 500, maxW) : [];

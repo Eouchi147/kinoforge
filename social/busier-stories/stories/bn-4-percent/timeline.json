@@ -1,0 +1,871 @@
+{
+ "duration": 54.776,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.86,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.26,
+   "end": 1.49,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.51,
+   "end": 1.92,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.94,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.14,
+   "end": 2.86,
+   "beat": 0
+  },
+  {
+   "w": "4%",
+   "start": 2.88,
+   "end": 4.08,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 4.35,
+   "end": 4.68,
+   "beat": 1
+  },
+  {
+   "w": "2021,",
+   "start": 4.7,
+   "end": 5.7,
+   "beat": 1
+  },
+  {
+   "w": "that",
+   "start": 5.72,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 5.9,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 6.14,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 6.3,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "Canadian",
+   "start": 6.54,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "businesses",
+   "start": 7.02,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "with",
+   "start": 7.42,
+   "end": 8.051,
+   "beat": 1
+  },
+  {
+   "w": "five",
+   "start": 8.071,
+   "end": 8.291,
+   "beat": 1
+  },
+  {
+   "w": "or",
+   "start": 8.311,
+   "end": 8.431,
+   "beat": 1
+  },
+  {
+   "w": "more",
+   "start": 8.391,
+   "end": 8.611,
+   "beat": 1
+  },
+  {
+   "w": "employees",
+   "start": 8.631,
+   "end": 9.331,
+   "beat": 1
+  },
+  {
+   "w": "used",
+   "start": 9.351,
+   "end": 9.61,
+   "beat": 1
+  },
+  {
+   "w": "artificial",
+   "start": 9.63,
+   "end": 10.211,
+   "beat": 1
+  },
+  {
+   "w": "intelligence,",
+   "start": 10.231,
+   "end": 11.12,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 11.14,
+   "end": 11.571,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 11.591,
+   "end": 11.75,
+   "beat": 1
+  },
+  {
+   "w": "Statistics",
+   "start": 11.77,
+   "end": 12.38,
+   "beat": 1
+  },
+  {
+   "w": "Canada.",
+   "start": 12.4,
+   "end": 13.31,
+   "beat": 1
+  },
+  {
+   "w": "Among",
+   "start": 13.33,
+   "end": 13.651,
+   "beat": 2
+  },
+  {
+   "w": "large",
+   "start": 13.671,
+   "end": 14.051,
+   "beat": 2
+  },
+  {
+   "w": "businesses,",
+   "start": 14.071,
+   "end": 14.771,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 14.791,
+   "end": 14.94,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 14.96,
+   "end": 15.331,
+   "beat": 2
+  },
+  {
+   "w": "20%.",
+   "start": 15.351,
+   "end": 16.38,
+   "beat": 2
+  },
+  {
+   "w": "Five",
+   "start": 16.4,
+   "end": 16.771,
+   "beat": 2
+  },
+  {
+   "w": "times",
+   "start": 16.791,
+   "end": 17.171,
+   "beat": 2
+  },
+  {
+   "w": "more.",
+   "start": 17.191,
+   "end": 18.13,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 18.15,
+   "end": 18.34,
+   "beat": 3
+  },
+  {
+   "w": "AI",
+   "start": 18.36,
+   "end": 18.85,
+   "beat": 3
+  },
+  {
+   "w": "started",
+   "start": 18.87,
+   "end": 19.17,
+   "beat": 3
+  },
+  {
+   "w": "out",
+   "start": 19.19,
+   "end": 19.33,
+   "beat": 3
+  },
+  {
+   "w": "as",
+   "start": 19.35,
+   "end": 19.49,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 19.51,
+   "end": 19.65,
+   "beat": 3
+  },
+  {
+   "w": "big",
+   "start": 19.67,
+   "end": 19.89,
+   "beat": 3
+  },
+  {
+   "w": "company",
+   "start": 19.91,
+   "end": 20.45,
+   "beat": 3
+  },
+  {
+   "w": "tool.",
+   "start": 20.47,
+   "end": 21.1,
+   "beat": 3
+  },
+  {
+   "w": "Not",
+   "start": 21.12,
+   "end": 21.41,
+   "beat": 4
+  },
+  {
+   "w": "any",
+   "start": 21.43,
+   "end": 21.61,
+   "beat": 4
+  },
+  {
+   "w": "more.",
+   "start": 21.63,
+   "end": 22.27,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 22.29,
+   "end": 22.41,
+   "beat": 4
+  },
+  {
+   "w": "shop",
+   "start": 22.39,
+   "end": 22.69,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 22.71,
+   "end": 22.93,
+   "beat": 4
+  },
+  {
+   "w": "two",
+   "start": 22.95,
+   "end": 23.28,
+   "beat": 4
+  },
+  {
+   "w": "can",
+   "start": 23.3,
+   "end": 23.49,
+   "beat": 4
+  },
+  {
+   "w": "now",
+   "start": 23.51,
+   "end": 23.73,
+   "beat": 4
+  },
+  {
+   "w": "have",
+   "start": 23.75,
+   "end": 23.89,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 23.91,
+   "end": 24.05,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.07,
+   "end": 24.23,
+   "beat": 4
+  },
+  {
+   "w": "big",
+   "start": 24.25,
+   "end": 24.45,
+   "beat": 4
+  },
+  {
+   "w": "ones",
+   "start": 24.47,
+   "end": 24.77,
+   "beat": 4
+  },
+  {
+   "w": "had",
+   "start": 24.79,
+   "end": 25.1,
+   "beat": 4
+  },
+  {
+   "w": "first:",
+   "start": 25.12,
+   "end": 25.64,
+   "beat": 4
+  },
+  {
+   "w": "an",
+   "start": 25.66,
+   "end": 25.89,
+   "beat": 4
+  },
+  {
+   "w": "answer",
+   "start": 25.91,
+   "end": 26.37,
+   "beat": 4
+  },
+  {
+   "w": "at",
+   "start": 26.39,
+   "end": 26.63,
+   "beat": 4
+  },
+  {
+   "w": "any",
+   "start": 26.65,
+   "end": 26.93,
+   "beat": 4
+  },
+  {
+   "w": "hour.",
+   "start": 26.95,
+   "end": 27.57,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 27.59,
+   "end": 27.78,
+   "beat": 5
+  },
+  {
+   "w": "phone",
+   "start": 27.8,
+   "end": 28.093,
+   "beat": 5
+  },
+  {
+   "w": "picked",
+   "start": 28.113,
+   "end": 28.42,
+   "beat": 5
+  },
+  {
+   "w": "up",
+   "start": 28.44,
+   "end": 28.56,
+   "beat": 5
+  },
+  {
+   "w": "at",
+   "start": 28.58,
+   "end": 28.7,
+   "beat": 5
+  },
+  {
+   "w": "midnight.",
+   "start": 28.68,
+   "end": 29.43,
+   "beat": 5
+  },
+  {
+   "w": "A",
+   "start": 29.45,
+   "end": 29.64,
+   "beat": 5
+  },
+  {
+   "w": "question",
+   "start": 29.66,
+   "end": 30.093,
+   "beat": 5
+  },
+  {
+   "w": "answered",
+   "start": 30.113,
+   "end": 30.493,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 30.513,
+   "end": 30.633,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 30.593,
+   "end": 30.713,
+   "beat": 5
+  },
+  {
+   "w": "website",
+   "start": 30.693,
+   "end": 31.195,
+   "beat": 5
+  },
+  {
+   "w": "while",
+   "start": 31.215,
+   "end": 31.37,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 31.39,
+   "end": 31.51,
+   "beat": 5
+  },
+  {
+   "w": "sleep.",
+   "start": 31.515,
+   "end": 32.39,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.41,
+   "end": 32.53,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.513,
+   "end": 33.31,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 33.33,
+   "end": 33.453,
+   "beat": 6
+  },
+  {
+   "w": "tools",
+   "start": 33.473,
+   "end": 33.933,
+   "beat": 6
+  },
+  {
+   "w": "big",
+   "start": 33.953,
+   "end": 34.173,
+   "beat": 6
+  },
+  {
+   "w": "companies",
+   "start": 34.193,
+   "end": 34.733,
+   "beat": 6
+  },
+  {
+   "w": "had",
+   "start": 34.753,
+   "end": 34.973,
+   "beat": 6
+  },
+  {
+   "w": "first",
+   "start": 34.993,
+   "end": 35.533,
+   "beat": 6
+  },
+  {
+   "w": "now",
+   "start": 35.553,
+   "end": 35.78,
+   "beat": 6
+  },
+  {
+   "w": "come",
+   "start": 35.8,
+   "end": 36.013,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 36.033,
+   "end": 36.253,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 36.273,
+   "end": 36.493,
+   "beat": 6
+  },
+  {
+   "w": "size.",
+   "start": 36.513,
+   "end": 37.34,
+   "beat": 6
+  },
+  {
+   "w": "Which",
+   "start": 37.36,
+   "end": 37.782,
+   "beat": 7
+  },
+  {
+   "w": "question",
+   "start": 37.802,
+   "end": 38.102,
+   "beat": 7
+  },
+  {
+   "w": "could",
+   "start": 38.122,
+   "end": 38.322,
+   "beat": 7
+  },
+  {
+   "w": "be",
+   "start": 38.342,
+   "end": 38.462,
+   "beat": 7
+  },
+  {
+   "w": "answered",
+   "start": 38.442,
+   "end": 38.84,
+   "beat": 7
+  },
+  {
+   "w": "without",
+   "start": 38.86,
+   "end": 39.165,
+   "beat": 7
+  },
+  {
+   "w": "you?",
+   "start": 39.185,
+   "end": 39.85,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 39.87,
+   "end": 39.99,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.97,
+   "end": 40.09,
+   "beat": 7
+  },
+  {
+   "w": "local",
+   "start": 40.042,
+   "end": 40.422,
+   "beat": 7
+  },
+  {
+   "w": "business,",
+   "start": 40.442,
+   "end": 41.01,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 41.03,
+   "end": 41.702,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 41.722,
+   "end": 41.862,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 41.882,
+   "end": 42.26,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 42.28,
+   "end": 42.77,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 42.79,
+   "end": 42.982,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 43.002,
+   "end": 43.382,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 43.402,
+   "end": 44.102,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 44.122,
+   "end": 44.262,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 44.282,
+   "end": 44.742,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 44.762,
+   "end": 44.982,
+   "beat": 7
+  },
+  {
+   "w": "call,",
+   "start": 45.002,
+   "end": 45.51,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 45.53,
+   "end": 45.84,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.86,
+   "end": 45.98,
+   "beat": 7
+  },
+  {
+   "w": "night,",
+   "start": 45.985,
+   "end": 46.47,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.49,
+   "end": 46.68,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 46.7,
+   "end": 46.82,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 46.76,
+   "end": 47.051,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 47.071,
+   "end": 47.211,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.231,
+   "end": 47.351,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 47.351,
+   "end": 47.771,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 47.791,
+   "end": 47.931,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 47.951,
+   "end": 48.331,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 48.351,
+   "end": 48.571,
+   "beat": 7
+  },
+  {
+   "w": "information",
+   "start": 48.591,
+   "end": 49.131,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 49.151,
+   "end": 49.371,
+   "beat": 7
+  },
+  {
+   "w": "approved.",
+   "start": 49.391,
+   "end": 50.2,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.22,
+   "end": 51.42,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 4.35
+  },
+  {
+   "i": 1,
+   "start": 4.35,
+   "word0": 9,
+   "v": {},
+   "end": 13.33
+  },
+  {
+   "i": 2,
+   "start": 13.33,
+   "word0": 29,
+   "v": {},
+   "end": 18.15
+  },
+  {
+   "i": 3,
+   "start": 18.15,
+   "word0": 38,
+   "v": {},
+   "end": 21.12
+  },
+  {
+   "i": 4,
+   "start": 21.12,
+   "word0": 47,
+   "v": {},
+   "end": 27.59
+  },
+  {
+   "i": 5,
+   "start": 27.59,
+   "word0": 68,
+   "v": {},
+   "end": 32.41
+  },
+  {
+   "i": 6,
+   "start": 32.41,
+   "word0": 83,
+   "v": {},
+   "end": 37.36
+  },
+  {
+   "i": 7,
+   "start": 37.36,
+   "word0": 96,
+   "v": {},
+   "end": 51.976
+  }
+ ],
+ "hook": "In 2021, four percent of Canadian businesses used artificial intelligence. Among large ones, twenty percent.",
+ "series": "By the numbers",
+ "title": "A big company tool",
+ "end": {}
+}

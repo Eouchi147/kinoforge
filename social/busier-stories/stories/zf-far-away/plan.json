@@ -1,0 +1,159 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "road",
+   "beat": 0,
+   "job": "@A",
+   "jobWords": [
+    "@ninety",
+    "@away"
+   ],
+   "say": "@You#2",
+   "sayWords": [
+    "@You#2",
+    "@yes"
+   ],
+   "gone": "@There",
+   "goneWords": [
+    "@Saturday",
+    "@Saturday"
+   ],
+   "fly": "@Saturday"
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@Three",
+   "from": "@Three",
+   "to": "@for#2",
+   "key": [
+    "three",
+    "paid"
+   ],
+   "size": 72,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Draw a line",
+   "intro": [
+    "@b2:draw",
+    "@b2:line"
+   ],
+   "introSize": 110,
+   "introBars": false,
+   "key": [
+    "line"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "Pick a distance",
+     "panel": "line",
+     "stage": 1,
+     "line": "@b2:Half",
+     "dir": "@b2:in",
+     "pill": "@b2:Half",
+     "pillWords": [
+      "@b2:Half",
+      "@b2:home"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "Say it first",
+     "panel": "line",
+     "stage": 2,
+     "k1": "@b3:On",
+     "k2": "@b3:and",
+     "w1": [
+      "@b3:your",
+      "@b3:page"
+     ],
+     "w2": [
+      "@b3:your#2",
+      "@b3:profile"
+     ],
+     "pill": "@b3:before",
+     "pillWords": [
+      "@b3:before",
+      "@b3:ask"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "A travel fee",
+     "panel": "line",
+     "stage": 3,
+     "past": "@b4:past",
+     "fee": "@b4:travel",
+     "pill": "@b4:Said",
+     "pillWords": [
+      "@b4:Said",
+      "@b4:front"
+     ]
+    },
+    {
+     "at": "@b5:Now",
+     "title": "Your answer",
+     "panel": "line",
+     "stage": 4,
+     "answer": "@b5:already",
+     "pill": "@b5:already",
+     "pillWords": [
+      "@b5:already",
+      "@b5:answer"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@every",
+   "to": "@close",
+   "key": [
+    "yes",
+    "no"
+   ],
+   "size": 80,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Where",
+    "@go"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you"
+    },
+    {
+     "from": "@with",
+     "to": "@words"
+    },
+    {
+     "from": "@and#2",
+     "to": "@photos#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

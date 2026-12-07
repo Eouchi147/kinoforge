@@ -1,0 +1,913 @@
+{
+ "duration": 53.584,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "teach",
+   "start": 0.46,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "guitar",
+   "start": 0.78,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 1.26,
+   "end": 1.38,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 1.375,
+   "end": 1.495,
+   "beat": 0
+  },
+  {
+   "w": "evenings.",
+   "start": 1.5,
+   "end": 2.3,
+   "beat": 0
+  },
+  {
+   "w": "Ten",
+   "start": 2.32,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "minutes",
+   "start": 2.62,
+   "end": 2.915,
+   "beat": 0
+  },
+  {
+   "w": "before",
+   "start": 2.935,
+   "end": 3.115,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 3.135,
+   "end": 3.255,
+   "beat": 0
+  },
+  {
+   "w": "lesson,",
+   "start": 3.26,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 3.82,
+   "end": 3.94,
+   "beat": 0
+  },
+  {
+   "w": "text:",
+   "start": 3.92,
+   "end": 4.69,
+   "beat": 0
+  },
+  {
+   "w": "cannot",
+   "start": 4.71,
+   "end": 5.125,
+   "beat": 0
+  },
+  {
+   "w": "make",
+   "start": 5.145,
+   "end": 5.275,
+   "beat": 0
+  },
+  {
+   "w": "it",
+   "start": 5.295,
+   "end": 5.415,
+   "beat": 0
+  },
+  {
+   "w": "tonight.",
+   "start": 5.395,
+   "end": 6.5,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 6.52,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 6.7,
+   "end": 6.84,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 6.86,
+   "end": 6.995,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 7.015,
+   "end": 7.54,
+   "beat": 1
+  },
+  {
+   "w": "That",
+   "start": 7.56,
+   "end": 7.878,
+   "beat": 1
+  },
+  {
+   "w": "hour",
+   "start": 7.898,
+   "end": 8.198,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 8.218,
+   "end": 8.438,
+   "beat": 1
+  },
+  {
+   "w": "gone.",
+   "start": 8.458,
+   "end": 9.05,
+   "beat": 1
+  },
+  {
+   "w": "You",
+   "start": 9.07,
+   "end": 9.238,
+   "beat": 1
+  },
+  {
+   "w": "cannot",
+   "start": 9.258,
+   "end": 9.65,
+   "beat": 1
+  },
+  {
+   "w": "offer",
+   "start": 9.67,
+   "end": 9.958,
+   "beat": 1
+  },
+  {
+   "w": "it",
+   "start": 9.978,
+   "end": 10.118,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 10.138,
+   "end": 10.278,
+   "beat": 1
+  },
+  {
+   "w": "anyone",
+   "start": 10.298,
+   "end": 10.758,
+   "beat": 1
+  },
+  {
+   "w": "else",
+   "start": 10.778,
+   "end": 11.035,
+   "beat": 1
+  },
+  {
+   "w": "now.",
+   "start": 11.055,
+   "end": 11.67,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 11.69,
+   "end": 11.958,
+   "beat": 2
+  },
+  {
+   "w": "set",
+   "start": 11.978,
+   "end": 12.198,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 12.218,
+   "end": 12.438,
+   "beat": 2
+  },
+  {
+   "w": "rule.",
+   "start": 12.458,
+   "end": 13.17,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 13.19,
+   "end": 13.88,
+   "beat": 2
+  },
+  {
+   "w": "choose",
+   "start": 13.9,
+   "end": 14.17,
+   "beat": 2
+  },
+  {
+   "w": "it.",
+   "start": 14.19,
+   "end": 14.81,
+   "beat": 2
+  },
+  {
+   "w": "Cancel",
+   "start": 14.83,
+   "end": 15.295,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 15.315,
+   "end": 15.435,
+   "beat": 2
+  },
+  {
+   "w": "day",
+   "start": 15.395,
+   "end": 15.535,
+   "beat": 2
+  },
+  {
+   "w": "ahead,",
+   "start": 15.555,
+   "end": 15.96,
+   "beat": 2
+  },
+  {
+   "w": "or",
+   "start": 15.98,
+   "end": 16.1,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 16.115,
+   "end": 16.255,
+   "beat": 2
+  },
+  {
+   "w": "lesson",
+   "start": 16.275,
+   "end": 16.575,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 16.595,
+   "end": 16.815,
+   "beat": 2
+  },
+  {
+   "w": "charged.",
+   "start": 16.835,
+   "end": 17.73,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 17.75,
+   "end": 18.5,
+   "beat": 3
+  },
+  {
+   "w": "say",
+   "start": 18.52,
+   "end": 18.655,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 18.675,
+   "end": 18.98,
+   "beat": 3
+  },
+  {
+   "w": "before",
+   "start": 19.0,
+   "end": 19.215,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 19.235,
+   "end": 19.375,
+   "beat": 3
+  },
+  {
+   "w": "first",
+   "start": 19.395,
+   "end": 19.615,
+   "beat": 3
+  },
+  {
+   "w": "lesson.",
+   "start": 19.635,
+   "end": 20.175,
+   "beat": 3
+  },
+  {
+   "w": "In",
+   "start": 20.195,
+   "end": 20.365,
+   "beat": 3
+  },
+  {
+   "w": "writing.",
+   "start": 20.385,
+   "end": 21.24,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 21.26,
+   "end": 21.83,
+   "beat": 4
+  },
+  {
+   "w": "repeat",
+   "start": 21.85,
+   "end": 22.255,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 22.275,
+   "end": 22.495,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 22.515,
+   "end": 22.735,
+   "beat": 4
+  },
+  {
+   "w": "time",
+   "start": 22.755,
+   "end": 22.975,
+   "beat": 4
+  },
+  {
+   "w": "you",
+   "start": 22.995,
+   "end": 23.135,
+   "beat": 4
+  },
+  {
+   "w": "confirm.",
+   "start": 23.155,
+   "end": 23.84,
+   "beat": 4
+  },
+  {
+   "w": "Kindly.",
+   "start": 23.86,
+   "end": 24.58,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 24.6,
+   "end": 24.91,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 24.93,
+   "end": 25.07,
+   "beat": 5
+  },
+  {
+   "w": "late",
+   "start": 25.09,
+   "end": 25.39,
+   "beat": 5
+  },
+  {
+   "w": "cancel",
+   "start": 25.41,
+   "end": 25.87,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 25.89,
+   "end": 26.11,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 26.13,
+   "end": 26.27,
+   "beat": 5
+  },
+  {
+   "w": "an",
+   "start": 26.29,
+   "end": 26.51,
+   "beat": 5
+  },
+  {
+   "w": "argument.",
+   "start": 26.53,
+   "end": 27.23,
+   "beat": 5
+  },
+  {
+   "w": "It",
+   "start": 27.25,
+   "end": 27.39,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 27.41,
+   "end": 27.551,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.571,
+   "end": 27.71,
+   "beat": 5
+  },
+  {
+   "w": "rule",
+   "start": 27.73,
+   "end": 28.11,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 28.13,
+   "end": 28.27,
+   "beat": 5
+  },
+  {
+   "w": "both",
+   "start": 28.29,
+   "end": 28.51,
+   "beat": 5
+  },
+  {
+   "w": "agreed",
+   "start": 28.53,
+   "end": 29.05,
+   "beat": 5
+  },
+  {
+   "w": "to.",
+   "start": 29.07,
+   "end": 29.66,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 29.68,
+   "end": 29.8,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 29.81,
+   "end": 30.53,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 30.55,
+   "end": 30.67,
+   "beat": 6
+  },
+  {
+   "w": "rule",
+   "start": 30.69,
+   "end": 31.071,
+   "beat": 6
+  },
+  {
+   "w": "said",
+   "start": 31.091,
+   "end": 31.31,
+   "beat": 6
+  },
+  {
+   "w": "early",
+   "start": 31.33,
+   "end": 31.71,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 31.73,
+   "end": 31.95,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 31.97,
+   "end": 32.09,
+   "beat": 6
+  },
+  {
+   "w": "kindness.",
+   "start": 32.051,
+   "end": 32.95,
+   "beat": 6
+  },
+  {
+   "w": "Said",
+   "start": 32.97,
+   "end": 33.29,
+   "beat": 6
+  },
+  {
+   "w": "late,",
+   "start": 33.31,
+   "end": 33.71,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 33.73,
+   "end": 33.85,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 33.87,
+   "end": 34.095,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 34.115,
+   "end": 34.235,
+   "beat": 6
+  },
+  {
+   "w": "fight.",
+   "start": 34.19,
+   "end": 35.0,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 35.02,
+   "end": 35.14,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 35.15,
+   "end": 35.37,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 35.39,
+   "end": 35.53,
+   "beat": 7
+  },
+  {
+   "w": "rule?",
+   "start": 35.55,
+   "end": 36.1,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 36.12,
+   "end": 36.25,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.27,
+   "end": 36.39,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 36.38,
+   "end": 36.65,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 36.67,
+   "end": 37.24,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.26,
+   "end": 37.93,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 37.95,
+   "end": 38.09,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 38.11,
+   "end": 38.42,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 38.44,
+   "end": 39.02,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.04,
+   "end": 39.16,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 39.15,
+   "end": 39.69,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 39.71,
+   "end": 39.93,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 39.95,
+   "end": 40.09,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 40.11,
+   "end": 40.57,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.59,
+   "end": 40.781,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 40.801,
+   "end": 41.181,
+   "beat": 7
+  },
+  {
+   "w": "page",
+   "start": 41.201,
+   "end": 41.421,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 41.441,
+   "end": 41.581,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 41.601,
+   "end": 41.741,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 41.761,
+   "end": 41.902,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.922,
+   "end": 42.141,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 42.161,
+   "end": 42.92,
+   "beat": 7
+  },
+  {
+   "w": "prices",
+   "start": 42.94,
+   "end": 43.502,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.522,
+   "end": 43.661,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 43.681,
+   "end": 43.981,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 44.001,
+   "end": 44.381,
+   "beat": 7
+  },
+  {
+   "w": "times,",
+   "start": 44.401,
+   "end": 45.04,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.06,
+   "end": 45.21,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 45.23,
+   "end": 45.35,
+   "beat": 7
+  },
+  {
+   "w": "confirmation",
+   "start": 45.29,
+   "end": 45.901,
+   "beat": 7
+  },
+  {
+   "w": "email",
+   "start": 45.921,
+   "end": 46.301,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 46.321,
+   "end": 46.462,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.482,
+   "end": 46.621,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 46.641,
+   "end": 47.101,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 47.121,
+   "end": 47.261,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 47.281,
+   "end": 47.416,
+   "beat": 7
+  },
+  {
+   "w": "give",
+   "start": 47.436,
+   "end": 47.566,
+   "beat": 7
+  },
+  {
+   "w": "their",
+   "start": 47.586,
+   "end": 47.741,
+   "beat": 7
+  },
+  {
+   "w": "email",
+   "start": 47.761,
+   "end": 48.025,
+   "beat": 7
+  },
+  {
+   "w": "address.",
+   "start": 48.045,
+   "end": 48.87,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.89,
+   "end": 50.09,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.52
+  },
+  {
+   "i": 1,
+   "start": 6.52,
+   "word0": 17,
+   "v": {},
+   "end": 11.69
+  },
+  {
+   "i": 2,
+   "start": 11.69,
+   "word0": 33,
+   "v": {},
+   "end": 17.75
+  },
+  {
+   "i": 3,
+   "start": 17.75,
+   "word0": 49,
+   "v": {},
+   "end": 21.26
+  },
+  {
+   "i": 4,
+   "start": 21.26,
+   "word0": 58,
+   "v": {},
+   "end": 24.6
+  },
+  {
+   "i": 5,
+   "start": 24.6,
+   "word0": 66,
+   "v": {},
+   "end": 29.68
+  },
+  {
+   "i": 6,
+   "start": 29.68,
+   "word0": 82,
+   "v": {},
+   "end": 35.02
+  },
+  {
+   "i": 7,
+   "start": 35.02,
+   "word0": 97,
+   "v": {},
+   "end": 50.784
+  }
+ ],
+ "hook": "You teach guitar in the evenings. Ten minutes before the lesson, a text: cannot make it tonight.",
+ "series": "Zero to found",
+ "title": "Ten minutes before",
+ "end": {}
+}

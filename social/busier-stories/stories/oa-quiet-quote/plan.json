@@ -1,0 +1,144 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a small renovation company. Customers ask for a quote, and then go quiet."
+    },
+    {
+     "at": "@b0:Should",
+     "side": "in",
+     "text": "Should I follow up?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: wait.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Polite",
+        "at": "@b2:Polite"
+       }
+      ],
+      "cons": [
+       {
+        "text": "silence can mean busy",
+        "at": "@b2:But"
+       },
+       {
+        "text": "it does not have to mean no",
+        "at": "@b2:It"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: call every day.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Keen",
+        "at": "@b3:Keen"
+       }
+      ],
+      "cons": [
+       {
+        "text": "now you are the reason they do not pick up",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: follow up once.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Two days later",
+        "at": "@b4:Two"
+       },
+       {
+        "text": "in writing",
+        "at": "@b4:in"
+       },
+       {
+        "text": "with the date your quote is good until",
+        "at": "@b4:with"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then they have a reason to answer. And you have a date to move on."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@answer",
+   "key": [
+    "question"
+   ],
+   "size": 84,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@quotes",
+     "to": "@phone"
+    },
+    {
+     "from": "@and",
+     "to": "@customer"
+    },
+    {
+     "from": "@with",
+     "to": "@up"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

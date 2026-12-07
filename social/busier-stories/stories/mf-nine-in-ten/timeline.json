@@ -1,0 +1,831 @@
+{
+ "duration": 54.913,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.89,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.91,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 1.26,
+   "end": 2.0,
+   "beat": 0
+  },
+  {
+   "w": "About",
+   "start": 2.02,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "nine",
+   "start": 2.3,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 2.62,
+   "end": 2.84,
+   "beat": 0
+  },
+  {
+   "w": "ten",
+   "start": 2.86,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "Canadian",
+   "start": 3.1,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "businesses",
+   "start": 3.58,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "are",
+   "start": 4.14,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "online",
+   "start": 4.38,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 4.94,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "some",
+   "start": 5.1,
+   "end": 5.285,
+   "beat": 0
+  },
+  {
+   "w": "way.",
+   "start": 5.305,
+   "end": 5.73,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 5.75,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.98,
+   "end": 6.1,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 6.06,
+   "end": 6.59,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 6.61,
+   "end": 7.33,
+   "beat": 1
+  },
+  {
+   "w": "Fact.",
+   "start": 7.35,
+   "end": 8.07,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 8.09,
+   "end": 8.317,
+   "beat": 3
+  },
+  {
+   "w": "2021,",
+   "start": 8.337,
+   "end": 9.24,
+   "beat": 3
+  },
+  {
+   "w": "Statistics",
+   "start": 9.26,
+   "end": 9.917,
+   "beat": 3
+  },
+  {
+   "w": "Canada",
+   "start": 9.937,
+   "end": 10.397,
+   "beat": 3
+  },
+  {
+   "w": "asked",
+   "start": 10.417,
+   "end": 10.717,
+   "beat": 3
+  },
+  {
+   "w": "businesses",
+   "start": 10.737,
+   "end": 11.197,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 11.217,
+   "end": 11.45,
+   "beat": 3
+  },
+  {
+   "w": "five",
+   "start": 11.47,
+   "end": 11.757,
+   "beat": 3
+  },
+  {
+   "w": "or",
+   "start": 11.777,
+   "end": 11.917,
+   "beat": 3
+  },
+  {
+   "w": "more",
+   "start": 11.937,
+   "end": 12.077,
+   "beat": 3
+  },
+  {
+   "w": "employees.",
+   "start": 12.097,
+   "end": 13.25,
+   "beat": 3
+  },
+  {
+   "w": "89%",
+   "start": 13.27,
+   "end": 14.237,
+   "beat": 3
+  },
+  {
+   "w": "had",
+   "start": 14.257,
+   "end": 14.477,
+   "beat": 3
+  },
+  {
+   "w": "at",
+   "start": 14.497,
+   "end": 14.637,
+   "beat": 3
+  },
+  {
+   "w": "least",
+   "start": 14.657,
+   "end": 14.877,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 14.897,
+   "end": 15.117,
+   "beat": 3
+  },
+  {
+   "w": "kind",
+   "start": 15.137,
+   "end": 15.357,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 15.377,
+   "end": 15.517,
+   "beat": 3
+  },
+  {
+   "w": "web",
+   "start": 15.537,
+   "end": 15.837,
+   "beat": 3
+  },
+  {
+   "w": "presence.",
+   "start": 15.857,
+   "end": 16.64,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 16.66,
+   "end": 16.828,
+   "beat": 4
+  },
+  {
+   "w": "website.",
+   "start": 16.848,
+   "end": 17.62,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 17.64,
+   "end": 17.788,
+   "beat": 4
+  },
+  {
+   "w": "social",
+   "start": 17.808,
+   "end": 18.028,
+   "beat": 4
+  },
+  {
+   "w": "media",
+   "start": 18.048,
+   "end": 18.44,
+   "beat": 4
+  },
+  {
+   "w": "account.",
+   "start": 18.46,
+   "end": 19.09,
+   "beat": 4
+  },
+  {
+   "w": "Email",
+   "start": 19.11,
+   "end": 19.468,
+   "beat": 4
+  },
+  {
+   "w": "marketing.",
+   "start": 19.488,
+   "end": 20.35,
+   "beat": 4
+  },
+  {
+   "w": "Two",
+   "start": 20.37,
+   "end": 20.588,
+   "beat": 5
+  },
+  {
+   "w": "years",
+   "start": 20.608,
+   "end": 20.908,
+   "beat": 5
+  },
+  {
+   "w": "earlier,",
+   "start": 20.928,
+   "end": 21.59,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 21.61,
+   "end": 21.73,
+   "beat": 5
+  },
+  {
+   "w": "was",
+   "start": 21.728,
+   "end": 22.028,
+   "beat": 5
+  },
+  {
+   "w": "85%.",
+   "start": 22.048,
+   "end": 23.248,
+   "beat": 5
+  },
+  {
+   "w": "So",
+   "start": 23.42,
+   "end": 23.548,
+   "beat": 6
+  },
+  {
+   "w": "being",
+   "start": 23.568,
+   "end": 23.868,
+   "beat": 6
+  },
+  {
+   "w": "online",
+   "start": 23.888,
+   "end": 24.428,
+   "beat": 6
+  },
+  {
+   "w": "does",
+   "start": 24.448,
+   "end": 24.668,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 24.688,
+   "end": 24.85,
+   "beat": 6
+  },
+  {
+   "w": "set",
+   "start": 24.87,
+   "end": 25.068,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 25.088,
+   "end": 25.24,
+   "beat": 6
+  },
+  {
+   "w": "apart",
+   "start": 25.26,
+   "end": 25.548,
+   "beat": 6
+  },
+  {
+   "w": "any",
+   "start": 25.568,
+   "end": 25.73,
+   "beat": 6
+  },
+  {
+   "w": "more.",
+   "start": 25.75,
+   "end": 26.31,
+   "beat": 6
+  },
+  {
+   "w": "Almost",
+   "start": 26.33,
+   "end": 26.809,
+   "beat": 6
+  },
+  {
+   "w": "everyone",
+   "start": 26.829,
+   "end": 27.205,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 27.225,
+   "end": 27.345,
+   "beat": 6
+  },
+  {
+   "w": "there.",
+   "start": 27.325,
+   "end": 28.09,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 28.11,
+   "end": 28.25,
+   "beat": 7
+  },
+  {
+   "w": "sets",
+   "start": 28.27,
+   "end": 28.569,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 28.589,
+   "end": 28.76,
+   "beat": 7
+  },
+  {
+   "w": "apart",
+   "start": 28.78,
+   "end": 29.289,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 29.309,
+   "end": 29.49,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 29.51,
+   "end": 29.64,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 29.66,
+   "end": 30.089,
+   "beat": 7
+  },
+  {
+   "w": "find.",
+   "start": 30.109,
+   "end": 30.76,
+   "beat": 7
+  },
+  {
+   "w": "A",
+   "start": 30.78,
+   "end": 30.9,
+   "beat": 7
+  },
+  {
+   "w": "page",
+   "start": 30.909,
+   "end": 31.209,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 31.229,
+   "end": 31.449,
+   "beat": 7
+  },
+  {
+   "w": "loads.",
+   "start": 31.469,
+   "end": 32.36,
+   "beat": 7
+  },
+  {
+   "w": "Real",
+   "start": 32.38,
+   "end": 32.729,
+   "beat": 7
+  },
+  {
+   "w": "answers.",
+   "start": 32.749,
+   "end": 33.69,
+   "beat": 7
+  },
+  {
+   "w": "A",
+   "start": 33.71,
+   "end": 33.83,
+   "beat": 7
+  },
+  {
+   "w": "way",
+   "start": 33.789,
+   "end": 34.009,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 34.029,
+   "end": 34.169,
+   "beat": 7
+  },
+  {
+   "w": "book.",
+   "start": 34.189,
+   "end": 34.9,
+   "beat": 7
+  },
+  {
+   "w": "The",
+   "start": 34.92,
+   "end": 35.049,
+   "beat": 8
+  },
+  {
+   "w": "lesson:",
+   "start": 35.069,
+   "end": 35.81,
+   "beat": 8
+  },
+  {
+   "w": "being",
+   "start": 35.83,
+   "end": 36.268,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 36.288,
+   "end": 36.748,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 36.768,
+   "end": 36.988,
+   "beat": 8
+  },
+  {
+   "w": "not",
+   "start": 37.008,
+   "end": 37.15,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 37.17,
+   "end": 37.308,
+   "beat": 8
+  },
+  {
+   "w": "advantage.",
+   "start": 37.328,
+   "end": 38.22,
+   "beat": 8
+  },
+  {
+   "w": "Being",
+   "start": 38.24,
+   "end": 38.588,
+   "beat": 8
+  },
+  {
+   "w": "good",
+   "start": 38.608,
+   "end": 38.908,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 38.928,
+   "end": 39.468,
+   "beat": 8
+  },
+  {
+   "w": "is.",
+   "start": 39.488,
+   "end": 39.97,
+   "beat": 8
+  },
+  {
+   "w": "How",
+   "start": 39.99,
+   "end": 40.188,
+   "beat": 9
+  },
+  {
+   "w": "good",
+   "start": 40.208,
+   "end": 40.348,
+   "beat": 9
+  },
+  {
+   "w": "is",
+   "start": 40.368,
+   "end": 40.508,
+   "beat": 9
+  },
+  {
+   "w": "yours?",
+   "start": 40.528,
+   "end": 41.34,
+   "beat": 9
+  },
+  {
+   "w": "For",
+   "start": 41.36,
+   "end": 41.48,
+   "beat": 9
+  },
+  {
+   "w": "a",
+   "start": 41.46,
+   "end": 41.58,
+   "beat": 9
+  },
+  {
+   "w": "local",
+   "start": 41.568,
+   "end": 41.868,
+   "beat": 9
+  },
+  {
+   "w": "business,",
+   "start": 41.888,
+   "end": 42.428,
+   "beat": 9
+  },
+  {
+   "w": "Busier",
+   "start": 42.448,
+   "end": 43.148,
+   "beat": 9
+  },
+  {
+   "w": "is",
+   "start": 43.168,
+   "end": 43.308,
+   "beat": 9
+  },
+  {
+   "w": "one",
+   "start": 43.328,
+   "end": 43.708,
+   "beat": 9
+  },
+  {
+   "w": "system.",
+   "start": 43.728,
+   "end": 44.62,
+   "beat": 9
+  },
+  {
+   "w": "Start",
+   "start": 44.64,
+   "end": 44.895,
+   "beat": 9
+  },
+  {
+   "w": "with",
+   "start": 44.915,
+   "end": 45.035,
+   "beat": 9
+  },
+  {
+   "w": "the",
+   "start": 45.035,
+   "end": 45.155,
+   "beat": 9
+  },
+  {
+   "w": "free",
+   "start": 45.14,
+   "end": 45.295,
+   "beat": 9
+  },
+  {
+   "w": "website",
+   "start": 45.315,
+   "end": 45.775,
+   "beat": 9
+  },
+  {
+   "w": "audit:",
+   "start": 45.795,
+   "end": 46.36,
+   "beat": 9
+  },
+  {
+   "w": "27",
+   "start": 46.38,
+   "end": 46.975,
+   "beat": 9
+  },
+  {
+   "w": "checks",
+   "start": 46.995,
+   "end": 47.375,
+   "beat": 9
+  },
+  {
+   "w": "in",
+   "start": 47.395,
+   "end": 47.615,
+   "beat": 9
+  },
+  {
+   "w": "about",
+   "start": 47.635,
+   "end": 48.015,
+   "beat": 9
+  },
+  {
+   "w": "15",
+   "start": 48.035,
+   "end": 48.335,
+   "beat": 9
+  },
+  {
+   "w": "seconds,",
+   "start": 48.355,
+   "end": 48.975,
+   "beat": 9
+  },
+  {
+   "w": "no",
+   "start": 48.995,
+   "end": 49.215,
+   "beat": 9
+  },
+  {
+   "w": "email",
+   "start": 49.235,
+   "end": 49.64,
+   "beat": 9
+  },
+  {
+   "w": "needed.",
+   "start": 49.66,
+   "end": 50.33,
+   "beat": 9
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.35,
+   "end": 51.55,
+   "beat": 9
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.75
+  },
+  {
+   "i": 1,
+   "start": 5.75,
+   "word0": 14,
+   "v": {},
+   "end": 7.35
+  },
+  {
+   "i": 2,
+   "start": 7.35,
+   "word0": 18,
+   "v": {},
+   "end": 8.09
+  },
+  {
+   "i": 3,
+   "start": 8.09,
+   "word0": 19,
+   "v": {},
+   "end": 16.66
+  },
+  {
+   "i": 4,
+   "start": 16.66,
+   "word0": 39,
+   "v": {},
+   "end": 20.37
+  },
+  {
+   "i": 5,
+   "start": 20.37,
+   "word0": 47,
+   "v": {},
+   "end": 23.42
+  },
+  {
+   "i": 6,
+   "start": 23.42,
+   "word0": 53,
+   "v": {},
+   "end": 28.11
+  },
+  {
+   "i": 7,
+   "start": 28.11,
+   "word0": 67,
+   "v": {},
+   "end": 34.92
+  },
+  {
+   "i": 8,
+   "start": 34.92,
+   "word0": 85,
+   "v": {},
+   "end": 39.99
+  },
+  {
+   "i": 9,
+   "start": 39.99,
+   "word0": 97,
+   "v": {},
+   "end": 52.113
+  }
+ ],
+ "hook": "About nine in ten Canadian businesses are online in some way. Myth or fact?",
+ "series": "Myth or fact",
+ "title": "Nine in ten are online",
+ "end": {}
+}

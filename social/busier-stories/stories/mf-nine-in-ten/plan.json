@@ -1,0 +1,215 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "2022"
+ ],
+ "allowWhy": "the source (Statistics Canada, The Daily, 13 Sept 2022) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@About",
+    "@way"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:About",
+    "@b0:way"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Fact",
+   "verdictWord": "Fact",
+   "pick": "Fact"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@In",
+   "to": "@asked",
+   "key": [
+    "2021"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "at": "@businesses",
+   "chip": [
+    "@businesses",
+    "@employees"
+   ],
+   "source": "Source: Statistics Canada, 2022",
+   "phases": [
+    {
+     "at": "@89%",
+     "n": 89,
+     "num": "89%",
+     "from": "@had",
+     "to": "@presence",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@A",
+   "to": "@marketing",
+   "key": [
+    "website",
+    "social",
+    "email"
+   ],
+   "size": 92,
+   "y": 560,
+   "split": true,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "bars",
+   "beat": 5,
+   "items": [
+    {
+     "at": "@b3:89%",
+     "value": 89,
+     "num": "89%",
+     "from": "@b3:2021",
+     "to": "@b3:2021"
+    },
+    {
+     "at": "@85%",
+     "value": 85,
+     "num": "85%",
+     "from": "@Two",
+     "to": "@earlier"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@So",
+   "to": "@more",
+   "key": [
+    "apart"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@Almost",
+   "to": "@there",
+   "at": "@Almost",
+   "key": [
+    "everyone"
+   ],
+   "size": 120,
+   "y": 620,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "from": "@What",
+   "to": "@find",
+   "key": [
+    "find"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "trio",
+   "beat": 7,
+   "at": "@A",
+   "items": [
+    {
+     "at": "@A",
+     "to": "@loads",
+     "icon": "bolt"
+    },
+    {
+     "at": "@Real",
+     "to": "@answers",
+     "icon": "chat"
+    },
+    {
+     "at": "@A#2",
+     "to": "@book",
+     "icon": "calendar"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 8,
+   "kicker": "The lesson",
+   "from": "@being",
+   "to": "@is#2",
+   "key": [
+    "good"
+   ],
+   "size": 84,
+   "y": 780,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 9,
+   "q": [
+    "@How",
+    "@yours"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@Start",
+     "to": "@audit"
+    },
+    {
+     "from": "@27",
+     "to": "@seconds"
+    },
+    {
+     "from": "@no",
+     "to": "@needed"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 9,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

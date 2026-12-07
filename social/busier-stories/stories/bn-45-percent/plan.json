@@ -1,0 +1,177 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "2022"
+ ],
+ "allowWhy": "the source (Statistics Canada, The Daily, 13 Sept 2022) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@45%",
+   "big": "@45%",
+   "size": 72,
+   "bigSize": 300,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@used",
+    "@computing"
+   ],
+   "headSize": 44,
+   "year": [
+    "@2021",
+    "@2021"
+   ],
+   "sub": [
+    "@Canadian",
+    "@employees"
+   ],
+   "key": [
+    "five"
+   ],
+   "source": "Source: Statistics Canada, 2022"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@Two",
+   "to": "@lower",
+   "key": [
+    "six"
+   ],
+   "size": 110,
+   "y": 560,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@So",
+   "to": "@cloud",
+   "at": "@So",
+   "key": [
+    "cloud"
+   ],
+   "size": 130,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "cloud",
+   "beat": 3,
+   "lift": "@b3:live",
+   "away": "@b4:So",
+   "names": [
+    "@b4:quote",
+    "@b4:calendar",
+    "@b4:invoice"
+   ],
+   "top": [
+    {
+     "at": "@b3:your",
+     "from": "@b3:your",
+     "to": "@b3:online",
+     "key": [
+      "online"
+     ]
+    },
+    {
+     "at": "@b3:Not",
+     "from": "@b3:Not",
+     "to": "@b3:office",
+     "size": 56
+    },
+    {
+     "at": "@b4:So",
+     "from": "@b4:wherever",
+     "to": "@b4:are#2",
+     "key": [
+      "wherever"
+     ],
+     "size": 84
+    }
+   ],
+   "places": [
+    {
+     "at": "@b4:In",
+     "icon": "van",
+     "from": "@b4:In",
+     "to": "@b4:truck"
+    },
+    {
+     "at": "@b4:At",
+     "icon": "mobile",
+     "from": "@b4:At",
+     "to": "@b4:table"
+    }
+   ],
+   "not": "@b3:Not"
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@And",
+   "to": "@yet",
+   "key": [
+    "half"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@your",
+   "to": "@goes",
+   "key": [
+    "office"
+   ],
+   "size": 100,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Where",
+    "@you"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@quotes",
+     "to": "@minute"
+    },
+    {
+     "from": "@sent",
+     "to": "@phone"
+    },
+    {
+     "from": "@and#2",
+     "to": "@customer"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

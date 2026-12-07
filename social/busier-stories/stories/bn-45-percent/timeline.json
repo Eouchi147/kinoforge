@@ -1,0 +1,889 @@
+{
+ "duration": 52.013,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.27,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.78,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.02,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.34,
+   "end": 1.66,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.68,
+   "end": 1.86,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 1.88,
+   "end": 2.65,
+   "beat": 0
+  },
+  {
+   "w": "45%",
+   "start": 2.67,
+   "end": 3.87,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 4.33,
+   "end": 4.6,
+   "beat": 1
+  },
+  {
+   "w": "2021,",
+   "start": 4.62,
+   "end": 5.58,
+   "beat": 1
+  },
+  {
+   "w": "that",
+   "start": 5.6,
+   "end": 5.8,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 5.82,
+   "end": 5.96,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 5.98,
+   "end": 6.2,
+   "beat": 1
+  },
+  {
+   "w": "many",
+   "start": 6.22,
+   "end": 6.44,
+   "beat": 1
+  },
+  {
+   "w": "Canadian",
+   "start": 6.46,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "businesses",
+   "start": 6.94,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "with",
+   "start": 7.5,
+   "end": 8.091,
+   "beat": 1
+  },
+  {
+   "w": "five",
+   "start": 8.111,
+   "end": 8.331,
+   "beat": 1
+  },
+  {
+   "w": "or",
+   "start": 8.351,
+   "end": 8.471,
+   "beat": 1
+  },
+  {
+   "w": "more",
+   "start": 8.431,
+   "end": 8.67,
+   "beat": 1
+  },
+  {
+   "w": "employees",
+   "start": 8.69,
+   "end": 9.291,
+   "beat": 1
+  },
+  {
+   "w": "used",
+   "start": 9.311,
+   "end": 9.531,
+   "beat": 1
+  },
+  {
+   "w": "cloud",
+   "start": 9.551,
+   "end": 9.931,
+   "beat": 1
+  },
+  {
+   "w": "computing,",
+   "start": 9.951,
+   "end": 10.571,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 10.591,
+   "end": 10.871,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 10.891,
+   "end": 11.011,
+   "beat": 1
+  },
+  {
+   "w": "Statistics",
+   "start": 10.991,
+   "end": 11.611,
+   "beat": 1
+  },
+  {
+   "w": "Canada.",
+   "start": 11.631,
+   "end": 12.33,
+   "beat": 1
+  },
+  {
+   "w": "Two",
+   "start": 12.35,
+   "end": 12.571,
+   "beat": 2
+  },
+  {
+   "w": "years",
+   "start": 12.591,
+   "end": 12.891,
+   "beat": 2
+  },
+  {
+   "w": "earlier,",
+   "start": 12.911,
+   "end": 13.52,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 13.54,
+   "end": 13.66,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 13.631,
+   "end": 13.851,
+   "beat": 2
+  },
+  {
+   "w": "six",
+   "start": 13.871,
+   "end": 14.171,
+   "beat": 2
+  },
+  {
+   "w": "points",
+   "start": 14.191,
+   "end": 14.491,
+   "beat": 2
+  },
+  {
+   "w": "lower.",
+   "start": 14.511,
+   "end": 15.38,
+   "beat": 2
+  },
+  {
+   "w": "So",
+   "start": 15.4,
+   "end": 15.574,
+   "beat": 2
+  },
+  {
+   "w": "what",
+   "start": 15.594,
+   "end": 15.724,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 15.744,
+   "end": 15.864,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 15.844,
+   "end": 15.984,
+   "beat": 2
+  },
+  {
+   "w": "cloud?",
+   "start": 16.004,
+   "end": 16.89,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 16.91,
+   "end": 17.03,
+   "beat": 3
+  },
+  {
+   "w": "plain",
+   "start": 17.044,
+   "end": 17.344,
+   "beat": 3
+  },
+  {
+   "w": "words:",
+   "start": 17.364,
+   "end": 18.01,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 18.03,
+   "end": 18.26,
+   "beat": 3
+  },
+  {
+   "w": "files",
+   "start": 18.28,
+   "end": 18.704,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 18.724,
+   "end": 18.864,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 18.884,
+   "end": 19.024,
+   "beat": 3
+  },
+  {
+   "w": "tools",
+   "start": 19.044,
+   "end": 19.504,
+   "beat": 3
+  },
+  {
+   "w": "live",
+   "start": 19.524,
+   "end": 19.824,
+   "beat": 3
+  },
+  {
+   "w": "online.",
+   "start": 19.844,
+   "end": 20.53,
+   "beat": 3
+  },
+  {
+   "w": "Not",
+   "start": 20.55,
+   "end": 20.784,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 20.804,
+   "end": 20.944,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 20.964,
+   "end": 21.184,
+   "beat": 3
+  },
+  {
+   "w": "computer",
+   "start": 21.204,
+   "end": 21.584,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 21.604,
+   "end": 21.724,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 21.719,
+   "end": 21.839,
+   "beat": 3
+  },
+  {
+   "w": "back",
+   "start": 21.844,
+   "end": 22.064,
+   "beat": 3
+  },
+  {
+   "w": "office.",
+   "start": 22.084,
+   "end": 22.8,
+   "beat": 3
+  },
+  {
+   "w": "So",
+   "start": 22.82,
+   "end": 22.944,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.964,
+   "end": 23.104,
+   "beat": 4
+  },
+  {
+   "w": "quote,",
+   "start": 23.124,
+   "end": 23.64,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.66,
+   "end": 23.851,
+   "beat": 4
+  },
+  {
+   "w": "calendar",
+   "start": 23.871,
+   "end": 24.34,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 24.36,
+   "end": 24.491,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.511,
+   "end": 24.651,
+   "beat": 4
+  },
+  {
+   "w": "invoice",
+   "start": 24.671,
+   "end": 25.211,
+   "beat": 4
+  },
+  {
+   "w": "are",
+   "start": 25.231,
+   "end": 25.371,
+   "beat": 4
+  },
+  {
+   "w": "wherever",
+   "start": 25.391,
+   "end": 25.771,
+   "beat": 4
+  },
+  {
+   "w": "you",
+   "start": 25.791,
+   "end": 25.925,
+   "beat": 4
+  },
+  {
+   "w": "are.",
+   "start": 25.945,
+   "end": 26.53,
+   "beat": 4
+  },
+  {
+   "w": "In",
+   "start": 26.55,
+   "end": 26.67,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 26.67,
+   "end": 26.79,
+   "beat": 4
+  },
+  {
+   "w": "truck.",
+   "start": 26.795,
+   "end": 27.46,
+   "beat": 4
+  },
+  {
+   "w": "At",
+   "start": 27.48,
+   "end": 27.6,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 27.586,
+   "end": 27.706,
+   "beat": 4
+  },
+  {
+   "w": "kitchen",
+   "start": 27.711,
+   "end": 28.025,
+   "beat": 4
+  },
+  {
+   "w": "table.",
+   "start": 28.045,
+   "end": 28.82,
+   "beat": 4
+  },
+  {
+   "w": "And",
+   "start": 28.84,
+   "end": 28.971,
+   "beat": 5
+  },
+  {
+   "w": "more",
+   "start": 28.991,
+   "end": 29.131,
+   "beat": 5
+  },
+  {
+   "w": "than",
+   "start": 29.151,
+   "end": 29.371,
+   "beat": 5
+  },
+  {
+   "w": "half",
+   "start": 29.391,
+   "end": 29.611,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 29.631,
+   "end": 29.771,
+   "beat": 5
+  },
+  {
+   "w": "businesses",
+   "start": 29.791,
+   "end": 30.411,
+   "beat": 5
+  },
+  {
+   "w": "were",
+   "start": 30.431,
+   "end": 30.651,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 30.671,
+   "end": 30.891,
+   "beat": 5
+  },
+  {
+   "w": "there",
+   "start": 30.911,
+   "end": 31.131,
+   "beat": 5
+  },
+  {
+   "w": "yet.",
+   "start": 31.151,
+   "end": 31.91,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 31.93,
+   "end": 32.05,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.031,
+   "end": 32.78,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 32.8,
+   "end": 33.033,
+   "beat": 6
+  },
+  {
+   "w": "office",
+   "start": 33.053,
+   "end": 33.433,
+   "beat": 6
+  },
+  {
+   "w": "should",
+   "start": 33.453,
+   "end": 33.593,
+   "beat": 6
+  },
+  {
+   "w": "go",
+   "start": 33.613,
+   "end": 33.738,
+   "beat": 6
+  },
+  {
+   "w": "where",
+   "start": 33.758,
+   "end": 33.913,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 33.933,
+   "end": 34.073,
+   "beat": 6
+  },
+  {
+   "w": "work",
+   "start": 34.093,
+   "end": 34.393,
+   "beat": 6
+  },
+  {
+   "w": "goes.",
+   "start": 34.413,
+   "end": 35.15,
+   "beat": 6
+  },
+  {
+   "w": "Where",
+   "start": 35.17,
+   "end": 35.293,
+   "beat": 7
+  },
+  {
+   "w": "does",
+   "start": 35.313,
+   "end": 35.443,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 35.463,
+   "end": 35.593,
+   "beat": 7
+  },
+  {
+   "w": "paperwork",
+   "start": 35.613,
+   "end": 36.13,
+   "beat": 7
+  },
+  {
+   "w": "wait",
+   "start": 36.15,
+   "end": 36.28,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 36.3,
+   "end": 36.42,
+   "beat": 7
+  },
+  {
+   "w": "you?",
+   "start": 36.425,
+   "end": 37.06,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 37.08,
+   "end": 37.2,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 37.18,
+   "end": 37.3,
+   "beat": 7
+  },
+  {
+   "w": "local",
+   "start": 37.293,
+   "end": 37.593,
+   "beat": 7
+  },
+  {
+   "w": "business,",
+   "start": 37.613,
+   "end": 38.25,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 38.27,
+   "end": 38.873,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 38.893,
+   "end": 39.033,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 39.053,
+   "end": 39.273,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 39.293,
+   "end": 39.95,
+   "beat": 7
+  },
+  {
+   "w": "quotes",
+   "start": 39.97,
+   "end": 40.353,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 40.373,
+   "end": 40.513,
+   "beat": 7
+  },
+  {
+   "w": "invoices",
+   "start": 40.533,
+   "end": 41.073,
+   "beat": 7
+  },
+  {
+   "w": "made",
+   "start": 41.093,
+   "end": 41.233,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 41.253,
+   "end": 41.393,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.413,
+   "end": 41.533,
+   "beat": 7
+  },
+  {
+   "w": "minute,",
+   "start": 41.493,
+   "end": 41.98,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 42.0,
+   "end": 42.273,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 42.293,
+   "end": 42.433,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.453,
+   "end": 42.673,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 42.693,
+   "end": 43.18,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.2,
+   "end": 43.473,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 43.493,
+   "end": 43.713,
+   "beat": 7
+  },
+  {
+   "w": "enquiry,",
+   "start": 43.733,
+   "end": 44.61,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 44.63,
+   "end": 45.073,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.093,
+   "end": 45.233,
+   "beat": 7
+  },
+  {
+   "w": "invoice",
+   "start": 45.253,
+   "end": 45.793,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 45.813,
+   "end": 45.953,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 45.973,
+   "end": 46.273,
+   "beat": 7
+  },
+  {
+   "w": "card",
+   "start": 46.293,
+   "end": 46.593,
+   "beat": 7
+  },
+  {
+   "w": "per",
+   "start": 46.613,
+   "end": 46.833,
+   "beat": 7
+  },
+  {
+   "w": "customer.",
+   "start": 46.853,
+   "end": 47.52,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.54,
+   "end": 48.74,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 4.33
+  },
+  {
+   "i": 1,
+   "start": 4.33,
+   "word0": 9,
+   "v": {},
+   "end": 12.35
+  },
+  {
+   "i": 2,
+   "start": 12.35,
+   "word0": 29,
+   "v": {},
+   "end": 16.91
+  },
+  {
+   "i": 3,
+   "start": 16.91,
+   "word0": 42,
+   "v": {},
+   "end": 22.82
+  },
+  {
+   "i": 4,
+   "start": 22.82,
+   "word0": 60,
+   "v": {},
+   "end": 28.84
+  },
+  {
+   "i": 5,
+   "start": 28.84,
+   "word0": 79,
+   "v": {},
+   "end": 31.93
+  },
+  {
+   "i": 6,
+   "start": 31.93,
+   "word0": 89,
+   "v": {},
+   "end": 35.17
+  },
+  {
+   "i": 7,
+   "start": 35.17,
+   "word0": 99,
+   "v": {},
+   "end": 49.213
+  }
+ ],
+ "hook": "Forty five percent of Canadian businesses used cloud computing in 2021. More than half were not there yet.",
+ "series": "By the numbers",
+ "title": "The office in your pocket",
+ "end": {}
+}

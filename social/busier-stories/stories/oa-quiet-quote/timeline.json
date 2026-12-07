@@ -1,0 +1,943 @@
+{
+ "duration": 54.419,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.47,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.49,
+   "end": 1.61,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.58,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.82,
+   "end": 1.94,
+   "beat": 0
+  },
+  {
+   "w": "small",
+   "start": 1.9,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "renovation",
+   "start": 2.22,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "company.",
+   "start": 2.78,
+   "end": 3.45,
+   "beat": 0
+  },
+  {
+   "w": "Customers",
+   "start": 3.47,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "ask",
+   "start": 4.06,
+   "end": 4.23,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 4.25,
+   "end": 4.37,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.38,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "quote,",
+   "start": 4.54,
+   "end": 5.02,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 5.04,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "then",
+   "start": 5.18,
+   "end": 5.32,
+   "beat": 0
+  },
+  {
+   "w": "go",
+   "start": 5.34,
+   "end": 5.56,
+   "beat": 0
+  },
+  {
+   "w": "quiet.",
+   "start": 5.58,
+   "end": 6.29,
+   "beat": 0
+  },
+  {
+   "w": "Should",
+   "start": 6.31,
+   "end": 6.45,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 6.47,
+   "end": 6.6,
+   "beat": 0
+  },
+  {
+   "w": "follow",
+   "start": 6.62,
+   "end": 6.84,
+   "beat": 0
+  },
+  {
+   "w": "up?",
+   "start": 6.86,
+   "end": 7.5,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 7.52,
+   "end": 7.771,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 7.791,
+   "end": 8.5,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 8.52,
+   "end": 8.651,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.671,
+   "end": 8.806,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 8.826,
+   "end": 8.956,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 8.976,
+   "end": 9.131,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 9.151,
+   "end": 9.93,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 9.95,
+   "end": 10.331,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 10.351,
+   "end": 10.95,
+   "beat": 2
+  },
+  {
+   "w": "wait.",
+   "start": 10.97,
+   "end": 11.76,
+   "beat": 2
+  },
+  {
+   "w": "Polite.",
+   "start": 11.78,
+   "end": 12.64,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 12.66,
+   "end": 12.82,
+   "beat": 2
+  },
+  {
+   "w": "silence",
+   "start": 12.84,
+   "end": 13.291,
+   "beat": 2
+  },
+  {
+   "w": "can",
+   "start": 13.311,
+   "end": 13.451,
+   "beat": 2
+  },
+  {
+   "w": "mean",
+   "start": 13.471,
+   "end": 13.691,
+   "beat": 2
+  },
+  {
+   "w": "busy.",
+   "start": 13.711,
+   "end": 14.43,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 14.45,
+   "end": 14.611,
+   "beat": 2
+  },
+  {
+   "w": "does",
+   "start": 14.631,
+   "end": 14.851,
+   "beat": 2
+  },
+  {
+   "w": "not",
+   "start": 14.871,
+   "end": 15.011,
+   "beat": 2
+  },
+  {
+   "w": "have",
+   "start": 15.031,
+   "end": 15.171,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 15.191,
+   "end": 15.331,
+   "beat": 2
+  },
+  {
+   "w": "mean",
+   "start": 15.351,
+   "end": 15.571,
+   "beat": 2
+  },
+  {
+   "w": "no.",
+   "start": 15.591,
+   "end": 16.48,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 16.5,
+   "end": 16.931,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 16.951,
+   "end": 17.53,
+   "beat": 3
+  },
+  {
+   "w": "call",
+   "start": 17.55,
+   "end": 17.971,
+   "beat": 3
+  },
+  {
+   "w": "every",
+   "start": 17.991,
+   "end": 18.291,
+   "beat": 3
+  },
+  {
+   "w": "day.",
+   "start": 18.311,
+   "end": 18.84,
+   "beat": 3
+  },
+  {
+   "w": "Keen.",
+   "start": 18.86,
+   "end": 19.71,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 19.73,
+   "end": 19.891,
+   "beat": 3
+  },
+  {
+   "w": "now",
+   "start": 19.911,
+   "end": 20.291,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 20.311,
+   "end": 20.451,
+   "beat": 3
+  },
+  {
+   "w": "are",
+   "start": 20.471,
+   "end": 20.691,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 20.711,
+   "end": 20.831,
+   "beat": 3
+  },
+  {
+   "w": "reason",
+   "start": 20.811,
+   "end": 21.155,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 21.175,
+   "end": 21.305,
+   "beat": 3
+  },
+  {
+   "w": "do",
+   "start": 21.325,
+   "end": 21.445,
+   "beat": 3
+  },
+  {
+   "w": "not",
+   "start": 21.425,
+   "end": 21.545,
+   "beat": 3
+  },
+  {
+   "w": "pick",
+   "start": 21.55,
+   "end": 21.68,
+   "beat": 3
+  },
+  {
+   "w": "up.",
+   "start": 21.7,
+   "end": 22.45,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 22.47,
+   "end": 22.931,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 22.951,
+   "end": 23.6,
+   "beat": 4
+  },
+  {
+   "w": "follow",
+   "start": 23.62,
+   "end": 24.03,
+   "beat": 4
+  },
+  {
+   "w": "up",
+   "start": 24.05,
+   "end": 24.209,
+   "beat": 4
+  },
+  {
+   "w": "once.",
+   "start": 24.229,
+   "end": 24.73,
+   "beat": 4
+  },
+  {
+   "w": "Two",
+   "start": 24.75,
+   "end": 25.009,
+   "beat": 4
+  },
+  {
+   "w": "days",
+   "start": 25.029,
+   "end": 25.249,
+   "beat": 4
+  },
+  {
+   "w": "later,",
+   "start": 25.269,
+   "end": 25.71,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 25.73,
+   "end": 25.969,
+   "beat": 4
+  },
+  {
+   "w": "writing,",
+   "start": 25.989,
+   "end": 26.48,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 26.5,
+   "end": 26.63,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 26.65,
+   "end": 26.77,
+   "beat": 4
+  },
+  {
+   "w": "date",
+   "start": 26.75,
+   "end": 27.009,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 27.029,
+   "end": 27.169,
+   "beat": 4
+  },
+  {
+   "w": "quote",
+   "start": 27.189,
+   "end": 27.44,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 27.46,
+   "end": 27.58,
+   "beat": 4
+  },
+  {
+   "w": "good",
+   "start": 27.589,
+   "end": 27.729,
+   "beat": 4
+  },
+  {
+   "w": "until.",
+   "start": 27.749,
+   "end": 28.59,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 28.61,
+   "end": 28.849,
+   "beat": 5
+  },
+  {
+   "w": "they",
+   "start": 28.869,
+   "end": 29.009,
+   "beat": 5
+  },
+  {
+   "w": "have",
+   "start": 29.029,
+   "end": 29.169,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 29.189,
+   "end": 29.309,
+   "beat": 5
+  },
+  {
+   "w": "reason",
+   "start": 29.269,
+   "end": 29.569,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 29.589,
+   "end": 29.729,
+   "beat": 5
+  },
+  {
+   "w": "answer.",
+   "start": 29.749,
+   "end": 30.47,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 30.49,
+   "end": 30.61,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 30.629,
+   "end": 30.749,
+   "beat": 5
+  },
+  {
+   "w": "have",
+   "start": 30.729,
+   "end": 30.849,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 30.869,
+   "end": 30.989,
+   "beat": 5
+  },
+  {
+   "w": "date",
+   "start": 30.949,
+   "end": 31.169,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 31.189,
+   "end": 31.329,
+   "beat": 5
+  },
+  {
+   "w": "move",
+   "start": 31.349,
+   "end": 31.569,
+   "beat": 5
+  },
+  {
+   "w": "on.",
+   "start": 31.589,
+   "end": 32.32,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.34,
+   "end": 32.489,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.509,
+   "end": 33.22,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 33.24,
+   "end": 33.449,
+   "beat": 6
+  },
+  {
+   "w": "quote",
+   "start": 33.469,
+   "end": 33.95,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 33.97,
+   "end": 34.169,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 34.189,
+   "end": 34.409,
+   "beat": 6
+  },
+  {
+   "w": "question.",
+   "start": 34.429,
+   "end": 35.11,
+   "beat": 6
+  },
+  {
+   "w": "Follow",
+   "start": 35.13,
+   "end": 35.449,
+   "beat": 6
+  },
+  {
+   "w": "up",
+   "start": 35.469,
+   "end": 35.609,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 35.629,
+   "end": 35.769,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 35.789,
+   "end": 35.929,
+   "beat": 6
+  },
+  {
+   "w": "answer.",
+   "start": 35.949,
+   "end": 36.68,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 36.7,
+   "end": 36.849,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 36.869,
+   "end": 37.049,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 37.069,
+   "end": 37.209,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 37.229,
+   "end": 37.609,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 37.629,
+   "end": 38.27,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 38.29,
+   "end": 38.41,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.39,
+   "end": 38.51,
+   "beat": 7
+  },
+  {
+   "w": "renovation",
+   "start": 38.509,
+   "end": 39.049,
+   "beat": 7
+  },
+  {
+   "w": "company,",
+   "start": 39.069,
+   "end": 39.68,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 39.7,
+   "end": 40.329,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 40.349,
+   "end": 40.489,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 40.509,
+   "end": 40.809,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 40.829,
+   "end": 41.52,
+   "beat": 7
+  },
+  {
+   "w": "quotes",
+   "start": 41.54,
+   "end": 41.925,
+   "beat": 7
+  },
+  {
+   "w": "made",
+   "start": 41.945,
+   "end": 42.075,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 42.095,
+   "end": 42.215,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 42.195,
+   "end": 42.315,
+   "beat": 7
+  },
+  {
+   "w": "minute,",
+   "start": 42.27,
+   "end": 42.65,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 42.67,
+   "end": 42.939,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 42.959,
+   "end": 43.189,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.209,
+   "end": 43.339,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 43.359,
+   "end": 43.84,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.86,
+   "end": 44.139,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 44.159,
+   "end": 44.459,
+   "beat": 7
+  },
+  {
+   "w": "enquiry,",
+   "start": 44.479,
+   "end": 45.28,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 45.3,
+   "end": 45.819,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.839,
+   "end": 45.979,
+   "beat": 7
+  },
+  {
+   "w": "invoice",
+   "start": 45.999,
+   "end": 46.539,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 46.559,
+   "end": 46.779,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 46.799,
+   "end": 47.019,
+   "beat": 7
+  },
+  {
+   "w": "card",
+   "start": 47.039,
+   "end": 47.419,
+   "beat": 7
+  },
+  {
+   "w": "per",
+   "start": 47.439,
+   "end": 47.579,
+   "beat": 7
+  },
+  {
+   "w": "customer,",
+   "start": 47.599,
+   "end": 48.25,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 48.27,
+   "end": 48.459,
+   "beat": 7
+  },
+  {
+   "w": "reminders",
+   "start": 48.479,
+   "end": 48.939,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 48.959,
+   "end": 49.099,
+   "beat": 7
+  },
+  {
+   "w": "follow",
+   "start": 49.119,
+   "end": 49.419,
+   "beat": 7
+  },
+  {
+   "w": "up.",
+   "start": 49.439,
+   "end": 49.88,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.9,
+   "end": 51.1,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.52
+  },
+  {
+   "i": 1,
+   "start": 7.52,
+   "word0": 22,
+   "v": {},
+   "end": 9.95
+  },
+  {
+   "i": 2,
+   "start": 9.95,
+   "word0": 29,
+   "v": {},
+   "end": 16.5
+  },
+  {
+   "i": 3,
+   "start": 16.5,
+   "word0": 45,
+   "v": {},
+   "end": 22.47
+  },
+  {
+   "i": 4,
+   "start": 22.47,
+   "word0": 62,
+   "v": {},
+   "end": 28.61
+  },
+  {
+   "i": 5,
+   "start": 28.61,
+   "word0": 80,
+   "v": {},
+   "end": 32.34
+  },
+  {
+   "i": 6,
+   "start": 32.34,
+   "word0": 95,
+   "v": {},
+   "end": 36.7
+  },
+  {
+   "i": 7,
+   "start": 36.7,
+   "word0": 107,
+   "v": {},
+   "end": 51.619
+  }
+ ],
+ "hook": "A renovator asks: customers ask for a quote, and then go quiet. Should I follow up?",
+ "series": "Owner asks",
+ "title": "Then they go quiet",
+ "end": {}
+}

@@ -1,0 +1,308 @@
+{
+ "theme": "fix",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "books"
+   },
+   "beat": 0,
+   "view": [
+    0.86,
+    330
+   ],
+   "down": "@says",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 130,
+     "y": 505,
+     "size": 100,
+     "color": "#ff4d4d",
+     "rot": -0.03,
+     "maxW": 720
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "books"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    0.86,
+    330
+   ],
+   "view2": [
+    1.4,
+    240
+   ],
+   "zoom": "@The",
+   "cues": {
+    "warnT": "@not"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      64,
+      14,
+      214,
+      44
+     ],
+     "at": "@not"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "books",
+    "fix": "secure"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    240
+   ],
+   "fixAt": "@secure",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      62,
+      12,
+      48,
+      48
+     ],
+     "at": "@lock",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "books",
+    "fixed": [
+     "secure"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.4,
+    240
+   ],
+   "scroll": [
+    "@A",
+    0,
+    170,
+    0.9
+   ],
+   "cues": {
+    "yearT": "@2023"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      8,
+      404,
+      414,
+      88
+     ],
+     "at": "@tax"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "books",
+    "fixed": [
+     "secure"
+    ],
+    "fix": "dates"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    240
+   ],
+   "scroll": [
+    "@Fix",
+    170,
+    170,
+    0.1
+   ],
+   "fixAt": "@take"
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "books",
+    "fixed": [
+     "secure",
+     "dates"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.4,
+    240
+   ],
+   "scroll": [
+    "@To",
+    170,
+    340,
+    0.9
+   ],
+   "cues": {
+    "waitT": "@And"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      40,
+      770,
+      300,
+      76
+     ],
+     "at": "@email"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "books",
+    "fixed": [
+     "secure",
+     "dates"
+    ],
+    "fix": "book"
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    240
+   ],
+   "scroll": [
+    "@Fix",
+    340,
+    340,
+    0.1
+   ],
+   "fixAt": "@show",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      884,
+      382,
+      72
+     ],
+     "at": "@pick",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@people",
+   "to": "@see",
+   "key": [
+    "details"
+   ],
+   "size": 84,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Which",
+    "@date"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you"
+    },
+    {
+     "from": "@and",
+     "to": "@times"
+    },
+    {
+     "from": "@each",
+     "to": "@calendar"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

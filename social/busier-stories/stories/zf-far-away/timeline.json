@@ -1,0 +1,949 @@
+{
+ "duration": 56.279,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "assemble",
+   "start": 0.38,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "furniture",
+   "start": 0.86,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.26,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "weekends.",
+   "start": 1.42,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "A",
+   "start": 2.22,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "job",
+   "start": 2.38,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "comes",
+   "start": 2.7,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "in,",
+   "start": 3.02,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "ninety",
+   "start": 3.5,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "minutes",
+   "start": 3.74,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "away.",
+   "start": 4.06,
+   "end": 4.61,
+   "beat": 0
+  },
+  {
+   "w": "You",
+   "start": 4.63,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "say",
+   "start": 4.78,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "yes.",
+   "start": 5.1,
+   "end": 5.55,
+   "beat": 0
+  },
+  {
+   "w": "There",
+   "start": 5.57,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "goes",
+   "start": 5.74,
+   "end": 5.96,
+   "beat": 0
+  },
+  {
+   "w": "Saturday.",
+   "start": 5.98,
+   "end": 6.86,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 6.88,
+   "end": 7.02,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.04,
+   "end": 7.17,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.19,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 7.34,
+   "end": 8.07,
+   "beat": 1
+  },
+  {
+   "w": "Three",
+   "start": 8.09,
+   "end": 8.417,
+   "beat": 1
+  },
+  {
+   "w": "hours",
+   "start": 8.437,
+   "end": 8.657,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 8.677,
+   "end": 8.817,
+   "beat": 1
+  },
+  {
+   "w": "driving",
+   "start": 8.837,
+   "end": 9.297,
+   "beat": 1
+  },
+  {
+   "w": "for",
+   "start": 9.317,
+   "end": 9.537,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 9.557,
+   "end": 9.777,
+   "beat": 1
+  },
+  {
+   "w": "wardrobe",
+   "start": 9.797,
+   "end": 10.417,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 10.437,
+   "end": 10.577,
+   "beat": 1
+  },
+  {
+   "w": "not",
+   "start": 10.597,
+   "end": 10.737,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 10.757,
+   "end": 10.897,
+   "beat": 1
+  },
+  {
+   "w": "job.",
+   "start": 10.917,
+   "end": 11.58,
+   "beat": 1
+  },
+  {
+   "w": "It",
+   "start": 11.6,
+   "end": 11.72,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 11.717,
+   "end": 11.837,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 11.797,
+   "end": 11.937,
+   "beat": 1
+  },
+  {
+   "w": "road",
+   "start": 11.957,
+   "end": 12.177,
+   "beat": 1
+  },
+  {
+   "w": "trip",
+   "start": 12.197,
+   "end": 12.497,
+   "beat": 1
+  },
+  {
+   "w": "you",
+   "start": 12.517,
+   "end": 12.657,
+   "beat": 1
+  },
+  {
+   "w": "paid",
+   "start": 12.677,
+   "end": 12.945,
+   "beat": 1
+  },
+  {
+   "w": "for.",
+   "start": 12.965,
+   "end": 13.32,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 13.34,
+   "end": 13.537,
+   "beat": 2
+  },
+  {
+   "w": "draw",
+   "start": 13.557,
+   "end": 13.777,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.797,
+   "end": 13.92,
+   "beat": 2
+  },
+  {
+   "w": "line.",
+   "start": 13.94,
+   "end": 14.6,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 14.62,
+   "end": 15.25,
+   "beat": 2
+  },
+  {
+   "w": "pick",
+   "start": 15.27,
+   "end": 15.457,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 15.477,
+   "end": 15.597,
+   "beat": 2
+  },
+  {
+   "w": "distance.",
+   "start": 15.557,
+   "end": 16.23,
+   "beat": 2
+  },
+  {
+   "w": "Half",
+   "start": 16.25,
+   "end": 16.561,
+   "beat": 2
+  },
+  {
+   "w": "an",
+   "start": 16.581,
+   "end": 16.701,
+   "beat": 2
+  },
+  {
+   "w": "hour",
+   "start": 16.661,
+   "end": 16.881,
+   "beat": 2
+  },
+  {
+   "w": "from",
+   "start": 16.901,
+   "end": 17.041,
+   "beat": 2
+  },
+  {
+   "w": "home,",
+   "start": 17.061,
+   "end": 17.521,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 17.541,
+   "end": 17.761,
+   "beat": 2
+  },
+  {
+   "w": "every",
+   "start": 17.781,
+   "end": 18.081,
+   "beat": 2
+  },
+  {
+   "w": "direction.",
+   "start": 18.101,
+   "end": 19.0,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 19.02,
+   "end": 19.72,
+   "beat": 3
+  },
+  {
+   "w": "say",
+   "start": 19.74,
+   "end": 20.001,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 20.021,
+   "end": 20.241,
+   "beat": 3
+  },
+  {
+   "w": "first.",
+   "start": 20.261,
+   "end": 20.85,
+   "beat": 3
+  },
+  {
+   "w": "On",
+   "start": 20.87,
+   "end": 21.041,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 21.061,
+   "end": 21.201,
+   "beat": 3
+  },
+  {
+   "w": "page",
+   "start": 21.221,
+   "end": 21.601,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 21.621,
+   "end": 21.761,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 21.781,
+   "end": 21.921,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 21.941,
+   "end": 22.081,
+   "beat": 3
+  },
+  {
+   "w": "Google",
+   "start": 22.101,
+   "end": 22.481,
+   "beat": 3
+  },
+  {
+   "w": "profile,",
+   "start": 22.501,
+   "end": 23.19,
+   "beat": 3
+  },
+  {
+   "w": "before",
+   "start": 23.21,
+   "end": 23.6,
+   "beat": 3
+  },
+  {
+   "w": "anyone",
+   "start": 23.62,
+   "end": 24.001,
+   "beat": 3
+  },
+  {
+   "w": "has",
+   "start": 24.021,
+   "end": 24.241,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 24.261,
+   "end": 24.401,
+   "beat": 3
+  },
+  {
+   "w": "ask.",
+   "start": 24.421,
+   "end": 25.19,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 25.21,
+   "end": 25.86,
+   "beat": 4
+  },
+  {
+   "w": "past",
+   "start": 25.88,
+   "end": 26.198,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 26.218,
+   "end": 26.358,
+   "beat": 4
+  },
+  {
+   "w": "line,",
+   "start": 26.378,
+   "end": 26.838,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 26.858,
+   "end": 26.998,
+   "beat": 4
+  },
+  {
+   "w": "travel",
+   "start": 27.018,
+   "end": 27.315,
+   "beat": 4
+  },
+  {
+   "w": "fee.",
+   "start": 27.335,
+   "end": 27.85,
+   "beat": 4
+  },
+  {
+   "w": "Said",
+   "start": 27.87,
+   "end": 28.135,
+   "beat": 4
+  },
+  {
+   "w": "up",
+   "start": 28.155,
+   "end": 28.275,
+   "beat": 4
+  },
+  {
+   "w": "front.",
+   "start": 28.255,
+   "end": 28.87,
+   "beat": 4
+  },
+  {
+   "w": "Now,",
+   "start": 28.89,
+   "end": 29.45,
+   "beat": 5
+  },
+  {
+   "w": "when",
+   "start": 29.47,
+   "end": 29.59,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 29.59,
+   "end": 29.76,
+   "beat": 5
+  },
+  {
+   "w": "far",
+   "start": 29.78,
+   "end": 30.118,
+   "beat": 5
+  },
+  {
+   "w": "request",
+   "start": 30.138,
+   "end": 30.518,
+   "beat": 5
+  },
+  {
+   "w": "comes",
+   "start": 30.538,
+   "end": 30.838,
+   "beat": 5
+  },
+  {
+   "w": "in,",
+   "start": 30.858,
+   "end": 31.26,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 31.28,
+   "end": 31.478,
+   "beat": 5
+  },
+  {
+   "w": "already",
+   "start": 31.498,
+   "end": 31.798,
+   "beat": 5
+  },
+  {
+   "w": "have",
+   "start": 31.818,
+   "end": 32.038,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 32.058,
+   "end": 32.198,
+   "beat": 5
+  },
+  {
+   "w": "answer.",
+   "start": 32.218,
+   "end": 33.01,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 33.03,
+   "end": 33.158,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 33.178,
+   "end": 34.01,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 34.03,
+   "end": 34.39,
+   "beat": 6
+  },
+  {
+   "w": "yes",
+   "start": 34.41,
+   "end": 34.87,
+   "beat": 6
+  },
+  {
+   "w": "far",
+   "start": 34.89,
+   "end": 35.11,
+   "beat": 6
+  },
+  {
+   "w": "away",
+   "start": 35.13,
+   "end": 35.43,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 35.45,
+   "end": 35.67,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 35.69,
+   "end": 35.83,
+   "beat": 6
+  },
+  {
+   "w": "no",
+   "start": 35.85,
+   "end": 36.15,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 36.17,
+   "end": 36.31,
+   "beat": 6
+  },
+  {
+   "w": "someone",
+   "start": 36.33,
+   "end": 36.71,
+   "beat": 6
+  },
+  {
+   "w": "close.",
+   "start": 36.73,
+   "end": 37.46,
+   "beat": 6
+  },
+  {
+   "w": "Where",
+   "start": 37.48,
+   "end": 37.6,
+   "beat": 7
+  },
+  {
+   "w": "does",
+   "start": 37.62,
+   "end": 37.75,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 37.77,
+   "end": 37.91,
+   "beat": 7
+  },
+  {
+   "w": "line",
+   "start": 37.93,
+   "end": 38.24,
+   "beat": 7
+  },
+  {
+   "w": "go?",
+   "start": 38.26,
+   "end": 38.94,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 38.96,
+   "end": 39.08,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.06,
+   "end": 39.18,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 39.13,
+   "end": 39.43,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 39.45,
+   "end": 40.02,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 40.04,
+   "end": 40.63,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 40.65,
+   "end": 40.79,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 40.81,
+   "end": 41.11,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 41.13,
+   "end": 41.77,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.79,
+   "end": 41.966,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 41.986,
+   "end": 42.446,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 42.466,
+   "end": 42.686,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 42.706,
+   "end": 42.846,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 42.866,
+   "end": 43.28,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 43.3,
+   "end": 43.42,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.426,
+   "end": 43.646,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 43.666,
+   "end": 44.366,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 44.386,
+   "end": 44.606,
+   "beat": 7
+  },
+  {
+   "w": "photos",
+   "start": 44.626,
+   "end": 45.166,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.186,
+   "end": 45.406,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 45.426,
+   "end": 45.566,
+   "beat": 7
+  },
+  {
+   "w": "words,",
+   "start": 45.586,
+   "end": 46.22,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.24,
+   "end": 46.366,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.386,
+   "end": 46.526,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 46.546,
+   "end": 46.926,
+   "beat": 7
+  },
+  {
+   "w": "Business",
+   "start": 46.946,
+   "end": 47.326,
+   "beat": 7
+  },
+  {
+   "w": "Profile",
+   "start": 47.346,
+   "end": 47.806,
+   "beat": 7
+  },
+  {
+   "w": "completed,",
+   "start": 47.826,
+   "end": 48.48,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 48.5,
+   "end": 48.686,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 48.706,
+   "end": 49.48,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 49.5,
+   "end": 50.22,
+   "beat": 7
+  },
+  {
+   "w": "areas",
+   "start": 50.24,
+   "end": 50.766,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 50.786,
+   "end": 51.006,
+   "beat": 7
+  },
+  {
+   "w": "photos.",
+   "start": 51.026,
+   "end": 51.73,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.75,
+   "end": 52.95,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.88
+  },
+  {
+   "i": 1,
+   "start": 6.88,
+   "word0": 18,
+   "v": {},
+   "end": 13.34
+  },
+  {
+   "i": 2,
+   "start": 13.34,
+   "word0": 41,
+   "v": {},
+   "end": 19.02
+  },
+  {
+   "i": 3,
+   "start": 19.02,
+   "word0": 57,
+   "v": {},
+   "end": 25.21
+  },
+  {
+   "i": 4,
+   "start": 25.21,
+   "word0": 74,
+   "v": {},
+   "end": 28.89
+  },
+  {
+   "i": 5,
+   "start": 28.89,
+   "word0": 84,
+   "v": {},
+   "end": 33.03
+  },
+  {
+   "i": 6,
+   "start": 33.03,
+   "word0": 96,
+   "v": {},
+   "end": 37.48
+  },
+  {
+   "i": 7,
+   "start": 37.48,
+   "word0": 108,
+   "v": {},
+   "end": 53.479
+  }
+ ],
+ "hook": "You assemble furniture on weekends. A job comes in, ninety minutes away. You say yes. There goes Saturday.",
+ "series": "Zero to found",
+ "title": "Ninety minutes away",
+ "end": {}
+}

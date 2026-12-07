@@ -1,0 +1,142 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "lesson",
+   "beat": 0,
+   "ten": "@Ten",
+   "tenWords": [
+    "@Ten",
+    "@lesson"
+   ],
+   "text": "@text",
+   "textWords": [
+    "@cannot",
+    "@tonight"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@That",
+   "from": "@That",
+   "to": "@now",
+   "key": [
+    "gone"
+   ],
+   "size": 84,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "One rule",
+   "intro": [
+    "@b2:set",
+    "@b2:rule"
+   ],
+   "introSize": 110,
+   "introBars": false,
+   "key": [
+    "rule"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "Choose it",
+     "panel": "rule",
+     "stage": 1,
+     "ahead": "@b2:ahead",
+     "charged": "@b2:charged",
+     "pill": "@b2:Cancel",
+     "pillWords": [
+      "@b2:Cancel",
+      "@b2:ahead"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "In writing",
+     "panel": "rule",
+     "stage": 2,
+     "writing": "@b3:In",
+     "pill": "@b3:before",
+     "pillWords": [
+      "@b3:before",
+      "@b3:lesson"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "Every time",
+     "panel": "rule",
+     "stage": 3,
+     "every": "@b4:every",
+     "pill": "@b4:Kindly",
+     "pillWords": [
+      "@b4:Kindly",
+      "@b4:Kindly"
+     ]
+    },
+    {
+     "at": "@b5:Now",
+     "title": "You both agreed",
+     "panel": "rule",
+     "stage": 4,
+     "both": "@b5:both",
+     "pill": "@b5:not",
+     "pillWords": [
+      "@b5:not",
+      "@b5:argument"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@fight",
+   "key": [
+    "early",
+    "late"
+   ],
+   "size": 80,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@rule"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you"
+    },
+    {
+     "from": "@a#3",
+     "to": "@times"
+    },
+    {
+     "from": "@and#2",
+     "to": "@address"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

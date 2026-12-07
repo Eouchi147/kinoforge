@@ -170,13 +170,13 @@ sameness rule) and add or update your row in the same push. State: script, voice
 
 | Id | Title | Series | Narrator | State | Features named in the ending |
 | --- | --- | --- | --- | --- | --- |
-| `zf-far-away` | Ninety minutes away | Zero to found | D | script | a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos |
-| `zf-late-cancel` | Ten minutes before | Zero to found | A | script | a website built for you, a booking page on it with your services, prices and real open times, and a confirmation email to your customer when they give their email address |
-| `fw-kennel-lorem-ipsum` | Lorem ipsum | Fix this website | F | script | a website built for you, with your services, your photos and your words, and a chat that answers day and night from your own information |
-| `fw-bookkeeper-not-secure` | Not secure | Fix this website | A | script | a website built for you, and online booking on it with your real open times, each booking sent to your phone and your calendar |
-| `mf-nine-in-ten` | Nine in ten are online | Myth or fact | D | script | Start with the free website audit: 27 checks in about 15 seconds, no email needed |
-| `mf-pay-for-ads` | Most businesses pay for ads | Myth or fact | F | script | a website built for you, fast on phones, and a booking page on it with your services, prices and real open times |
-| `bn-4-percent` | A big company tool | By the numbers | A | script | an AI receptionist that answers every call, day and night, and a chat on your website that answers from information you approved |
-| `bn-45-percent` | The office in your pocket | By the numbers | D | script | quotes and invoices made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer |
-| `oa-food-truck-spots` | A different spot every day | Owner asks | F | script | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
-| `oa-quiet-quote` | Then they go quiet | Owner asks | D | script | quotes made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
+| `zf-far-away` | Ninety minutes away | Zero to found | D | directed | a website built for you, with your services, your photos and your words, and your Google Business Profile completed, with services, hours, areas and photos |
+| `zf-late-cancel` | Ten minutes before | Zero to found | A | directed | a website built for you, a booking page on it with your services, prices and real open times, and a confirmation email to your customer when they give their email address |
+| `fw-kennel-lorem-ipsum` | Lorem ipsum | Fix this website | F | directed | a website built for you, with your services, your photos and your words, and a chat that answers day and night from your own information |
+| `fw-bookkeeper-not-secure` | Not secure | Fix this website | A | directed | a website built for you, and online booking on it with your real open times, each booking sent to your phone and your calendar |
+| `mf-nine-in-ten` | Nine in ten are online | Myth or fact | D | directed | Start with the free website audit: 27 checks in about 15 seconds, no email needed |
+| `mf-pay-for-ads` | Most businesses pay for ads | Myth or fact | F | directed | a website built for you, fast on phones, and a booking page on it with your services, prices and real open times |
+| `bn-4-percent` | A big company tool | By the numbers | A | directed | an AI receptionist that answers every call, day and night, and a chat on your website that answers from information you approved |
+| `bn-45-percent` | The office in your pocket | By the numbers | D | directed | quotes and invoices made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer |
+| `oa-food-truck-spots` | A different spot every day | Owner asks | F | directed | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
+| `oa-quiet-quote` | Then they go quiet | Owner asks | D | directed | quotes made in a minute, sent from your phone, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |

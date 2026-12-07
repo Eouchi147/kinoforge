@@ -1,0 +1,136 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a food truck. I am in a different spot every day."
+    },
+    {
+     "at": "@b0:How",
+     "side": "in",
+     "text": "How do people find me?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: post your spot every morning.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Easy",
+        "at": "@b2:Easy"
+       }
+      ],
+      "cons": [
+       {
+        "text": "by lunch, the post is buried",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: park in one place, always.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Simple",
+        "at": "@b3:Simple"
+       }
+      ],
+      "cons": [
+       {
+        "text": "you bought wheels for a reason",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: one page with this week's spots.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "The same link everywhere you are",
+        "at": "@b4:The"
+       },
+       {
+        "text": "orders ahead",
+        "at": "@b4:And"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then your regulars stop hunting. They check one page, and order before they walk over."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@you",
+   "to": "@not",
+   "key": [
+    "move"
+   ],
+   "size": 88,
+   "y": 800
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@website"
+    },
+    {
+     "from": "@orders",
+     "to": "@pickup"
+    },
+    {
+     "from": "@and",
+     "to": "@confirm"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
