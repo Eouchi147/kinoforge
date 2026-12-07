@@ -1,0 +1,108 @@
+{
+ "cap": 0.6,
+ "total": 0.05232,
+ "by_seat": {
+  "voice": 0.05232
+ },
+ "calls": [
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 0",
+   "usd": 0.00952,
+   "s": 4.9,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 1",
+   "usd": 0.00792,
+   "s": 3.8,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 2",
+   "usd": 0.00744,
+   "s": 4.1,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 3",
+   "usd": 0.00248,
+   "s": 1.9,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 4",
+   "usd": 0.00464,
+   "s": 3.0,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 5",
+   "usd": 0.00248,
+   "s": 2.2,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 6",
+   "usd": 0.0032,
+   "s": 1.5,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 7",
+   "usd": 0.00104,
+   "s": 3.1,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 8",
+   "usd": 0.00888,
+   "s": 4.2,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 9",
+   "usd": 0.00248,
+   "s": 1.6,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 10",
+   "usd": 0.00224,
+   "s": 1.6,
+   "ok": true,
+   "note": "estimated from characters"
+  }
+ ]
+}
