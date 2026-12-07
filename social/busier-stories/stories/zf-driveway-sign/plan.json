@@ -1,0 +1,152 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "driveway",
+   "beat": 0,
+   "watch": "@neighbour",
+   "ask": "@do",
+   "askWords": [
+    "@do",
+    "@card"
+   ],
+   "say": "@You#3",
+   "sayWords": [
+    "@You#3",
+    "@not"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@People",
+   "from": "@People",
+   "to": "@twice",
+   "key": [
+    "interested",
+    "twice"
+   ],
+   "size": 78,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Give them a way",
+   "intro": [
+    "@b2:give",
+    "@b2:way"
+   ],
+   "introSize": 100,
+   "introBars": false,
+   "key": [
+    "way"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "A small sign",
+     "panel": "sign",
+     "code": "@b2:code",
+     "phone": "@b2:they",
+     "scan": "@b2:scan",
+     "scanWords": [
+      "@b2:code",
+      "@b2:scan"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "One page",
+     "panel": "answers",
+     "icons": [
+      "camera",
+      "pin",
+      "calendar"
+     ],
+     "a1": "@b3:Your",
+     "a1w": [
+      "@b3:Your",
+      "@b3:work"
+     ],
+     "a2": "@b3:your#2",
+     "a2w": [
+      "@b3:your#2",
+      "@b3:area"
+     ],
+     "a3": "@b3:how",
+     "a3w": [
+      "@b3:how",
+      "@b3:book"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "Every invoice",
+     "panel": "invoice",
+     "code": "@b4:code",
+     "hand": "@b4:hand",
+     "sameWords": [
+      "@b4:the",
+      "@b4:code"
+     ]
+    },
+    {
+     "at": "@b5:Now",
+     "title": "From the couch",
+     "panel": "couch",
+     "tue": "@b5:Tuesday",
+     "tueWords": [
+      "@b5:on",
+      "@b5:Tuesday"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@do",
+   "to": "@sidewalk",
+   "key": [
+    "conversation"
+   ],
+   "size": 80,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Could",
+    "@card"
+   ],
+   "head": [
+    "@For#2",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#4",
+     "to": "@you#2"
+    },
+    {
+     "from": "@with",
+     "to": "@words"
+    },
+    {
+     "from": "@and#2",
+     "to": "@reviews"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

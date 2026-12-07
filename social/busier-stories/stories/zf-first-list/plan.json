@@ -1,0 +1,146 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "lawns",
+   "beat": 0,
+   "who": "@Who",
+   "whoWords": [
+    "@Who",
+    "@week"
+   ],
+   "head": "@It",
+   "headWords": [
+    "@It",
+    "@head"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@A",
+   "from": "@A",
+   "to": "@out",
+   "key": [
+    "back",
+    "memory"
+   ],
+   "size": 78,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Start a list",
+   "intro": [
+    "@b2:start",
+    "@b2:list"
+   ],
+   "introSize": 110,
+   "introBars": false,
+   "key": [
+    "list"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "Name and number",
+     "panel": "list",
+     "stage": 1,
+     "name": "@b2:name",
+     "number": "@b2:number",
+     "pill": "@b2:in",
+     "pillWords": [
+      "@b2:in",
+      "@b2:place"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "What you did",
+     "panel": "list",
+     "stage": 2,
+     "did": "@b3:did",
+     "charged": "@b3:charged",
+     "w1": [
+      "@b3:what",
+      "@b3:did"
+     ],
+     "w2": [
+      "@b3:what#2",
+      "@b3:charged"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "Due again",
+     "panel": "list",
+     "stage": 3,
+     "due": "@b4:due",
+     "pill": "@b4:A",
+     "pillWords": [
+      "@b4:A",
+      "@b4:feeling"
+     ]
+    },
+    {
+     "at": "@b5:Now",
+     "title": "By name",
+     "panel": "write",
+     "write": "@b5:write",
+     "pill": "@b5:nine",
+     "pillWords": [
+      "@b5:nine",
+      "@b5:name"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@the#2",
+   "to": "@had",
+   "key": [
+    "already",
+    "had"
+   ],
+   "size": 80,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@When",
+    "@customer"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you#2"
+    },
+    {
+     "from": "@and",
+     "to": "@customer#2"
+    },
+    {
+     "from": "@with",
+     "to": "@up"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

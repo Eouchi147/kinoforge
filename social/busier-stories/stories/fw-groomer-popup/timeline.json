@@ -1,0 +1,914 @@
+{
+ "duration": 59.268,
+ "words": [
+  {
+   "w": "This",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "dog",
+   "start": 0.54,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "groomer",
+   "start": 0.86,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 1.5,
+   "end": 1.62,
+   "beat": 0
+  },
+  {
+   "w": "gentle,",
+   "start": 1.58,
+   "end": 2.08,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 2.1,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "loved",
+   "start": 2.3,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "by",
+   "start": 2.7,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "regulars.",
+   "start": 2.94,
+   "end": 3.85,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 3.87,
+   "end": 3.99,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 3.98,
+   "end": 4.61,
+   "beat": 0
+  },
+  {
+   "w": "scares",
+   "start": 4.63,
+   "end": 5.19,
+   "beat": 0
+  },
+  {
+   "w": "off",
+   "start": 5.21,
+   "end": 5.33,
+   "beat": 0
+  },
+  {
+   "w": "everyone",
+   "start": 5.26,
+   "end": 5.88,
+   "beat": 0
+  },
+  {
+   "w": "new.",
+   "start": 5.9,
+   "end": 6.56,
+   "beat": 0
+  },
+  {
+   "w": "Three",
+   "start": 6.58,
+   "end": 6.86,
+   "beat": 0
+  },
+  {
+   "w": "fixes.",
+   "start": 6.88,
+   "end": 7.89,
+   "beat": 0
+  },
+  {
+   "w": "Problem",
+   "start": 7.91,
+   "end": 8.52,
+   "beat": 1
+  },
+  {
+   "w": "one.",
+   "start": 8.54,
+   "end": 9.0,
+   "beat": 1
+  },
+  {
+   "w": "Before",
+   "start": 9.02,
+   "end": 9.32,
+   "beat": 1
+  },
+  {
+   "w": "you",
+   "start": 9.34,
+   "end": 9.56,
+   "beat": 1
+  },
+  {
+   "w": "see",
+   "start": 9.58,
+   "end": 9.8,
+   "beat": 1
+  },
+  {
+   "w": "anything,",
+   "start": 9.82,
+   "end": 10.45,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 10.47,
+   "end": 10.68,
+   "beat": 1
+  },
+  {
+   "w": "box",
+   "start": 10.7,
+   "end": 11.03,
+   "beat": 1
+  },
+  {
+   "w": "jumps",
+   "start": 11.05,
+   "end": 11.4,
+   "beat": 1
+  },
+  {
+   "w": "up.",
+   "start": 11.42,
+   "end": 11.89,
+   "beat": 1
+  },
+  {
+   "w": "Join",
+   "start": 11.91,
+   "end": 12.2,
+   "beat": 1
+  },
+  {
+   "w": "our",
+   "start": 12.22,
+   "end": 12.36,
+   "beat": 1
+  },
+  {
+   "w": "newsletter.",
+   "start": 12.38,
+   "end": 13.46,
+   "beat": 1
+  },
+  {
+   "w": "Fix:",
+   "start": 13.48,
+   "end": 14.16,
+   "beat": 2
+  },
+  {
+   "w": "let",
+   "start": 14.18,
+   "end": 14.52,
+   "beat": 2
+  },
+  {
+   "w": "people",
+   "start": 14.54,
+   "end": 14.84,
+   "beat": 2
+  },
+  {
+   "w": "look",
+   "start": 14.86,
+   "end": 15.13,
+   "beat": 2
+  },
+  {
+   "w": "first.",
+   "start": 15.15,
+   "end": 15.45,
+   "beat": 2
+  },
+  {
+   "w": "Ask",
+   "start": 15.47,
+   "end": 15.74,
+   "beat": 2
+  },
+  {
+   "w": "later.",
+   "start": 15.76,
+   "end": 16.96,
+   "beat": 2
+  },
+  {
+   "w": "Problem",
+   "start": 17.03,
+   "end": 17.598,
+   "beat": 3
+  },
+  {
+   "w": "two.",
+   "start": 17.618,
+   "end": 18.11,
+   "beat": 3
+  },
+  {
+   "w": "You",
+   "start": 18.13,
+   "end": 18.318,
+   "beat": 3
+  },
+  {
+   "w": "tap",
+   "start": 18.338,
+   "end": 18.638,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 18.658,
+   "end": 18.778,
+   "beat": 3
+  },
+  {
+   "w": "link",
+   "start": 18.738,
+   "end": 18.958,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 18.978,
+   "end": 19.13,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 19.15,
+   "end": 19.27,
+   "beat": 3
+  },
+  {
+   "w": "search",
+   "start": 19.218,
+   "end": 19.438,
+   "beat": 3
+  },
+  {
+   "w": "results,",
+   "start": 19.458,
+   "end": 19.91,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 19.93,
+   "end": 20.158,
+   "beat": 3
+  },
+  {
+   "w": "land",
+   "start": 20.178,
+   "end": 20.398,
+   "beat": 3
+  },
+  {
+   "w": "on:",
+   "start": 20.418,
+   "end": 20.799,
+   "beat": 3
+  },
+  {
+   "w": "page",
+   "start": 20.819,
+   "end": 21.279,
+   "beat": 3
+  },
+  {
+   "w": "not",
+   "start": 21.299,
+   "end": 21.598,
+   "beat": 3
+  },
+  {
+   "w": "found.",
+   "start": 21.618,
+   "end": 22.44,
+   "beat": 3
+  },
+  {
+   "w": "Fix:",
+   "start": 22.46,
+   "end": 23.12,
+   "beat": 4
+  },
+  {
+   "w": "check",
+   "start": 23.14,
+   "end": 23.54,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 23.56,
+   "end": 23.838,
+   "beat": 4
+  },
+  {
+   "w": "link.",
+   "start": 23.858,
+   "end": 24.5,
+   "beat": 4
+  },
+  {
+   "w": "Point",
+   "start": 24.52,
+   "end": 24.799,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.819,
+   "end": 24.958,
+   "beat": 4
+  },
+  {
+   "w": "old",
+   "start": 24.978,
+   "end": 25.198,
+   "beat": 4
+  },
+  {
+   "w": "ones",
+   "start": 25.218,
+   "end": 25.44,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 25.46,
+   "end": 25.599,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 25.619,
+   "end": 25.759,
+   "beat": 4
+  },
+  {
+   "w": "first",
+   "start": 25.779,
+   "end": 26.078,
+   "beat": 4
+  },
+  {
+   "w": "page.",
+   "start": 26.098,
+   "end": 26.77,
+   "beat": 4
+  },
+  {
+   "w": "Problem",
+   "start": 26.79,
+   "end": 27.358,
+   "beat": 5
+  },
+  {
+   "w": "three.",
+   "start": 27.378,
+   "end": 28.01,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 28.03,
+   "end": 28.16,
+   "beat": 5
+  },
+  {
+   "w": "opening",
+   "start": 28.18,
+   "end": 28.638,
+   "beat": 5
+  },
+  {
+   "w": "hours",
+   "start": 28.658,
+   "end": 29.038,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 29.058,
+   "end": 29.198,
+   "beat": 5
+  },
+  {
+   "w": "three",
+   "start": 29.218,
+   "end": 29.518,
+   "beat": 5
+  },
+  {
+   "w": "taps",
+   "start": 29.538,
+   "end": 29.998,
+   "beat": 5
+  },
+  {
+   "w": "deep.",
+   "start": 30.018,
+   "end": 30.56,
+   "beat": 5
+  },
+  {
+   "w": "Menu,",
+   "start": 30.58,
+   "end": 31.29,
+   "beat": 5
+  },
+  {
+   "w": "about,",
+   "start": 31.31,
+   "end": 32.0,
+   "beat": 5
+  },
+  {
+   "w": "contact.",
+   "start": 32.02,
+   "end": 33.21,
+   "beat": 5
+  },
+  {
+   "w": "Fix:",
+   "start": 33.23,
+   "end": 33.86,
+   "beat": 6
+  },
+  {
+   "w": "today's",
+   "start": 33.88,
+   "end": 34.398,
+   "beat": 6
+  },
+  {
+   "w": "hours",
+   "start": 34.418,
+   "end": 34.798,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 34.818,
+   "end": 35.04,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 35.06,
+   "end": 35.18,
+   "beat": 6
+  },
+  {
+   "w": "first",
+   "start": 35.138,
+   "end": 35.42,
+   "beat": 6
+  },
+  {
+   "w": "screen.",
+   "start": 35.44,
+   "end": 36.31,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 36.33,
+   "end": 36.494,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 36.514,
+   "end": 37.15,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 37.17,
+   "end": 37.374,
+   "beat": 7
+  },
+  {
+   "w": "new",
+   "start": 37.394,
+   "end": 37.534,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 37.554,
+   "end": 38.094,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 38.114,
+   "end": 38.254,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.274,
+   "end": 38.414,
+   "beat": 7
+  },
+  {
+   "w": "guest.",
+   "start": 38.434,
+   "end": 39.0,
+   "beat": 7
+  },
+  {
+   "w": "Do",
+   "start": 39.02,
+   "end": 39.294,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 39.314,
+   "end": 39.534,
+   "beat": 7
+  },
+  {
+   "w": "make",
+   "start": 39.554,
+   "end": 39.694,
+   "beat": 7
+  },
+  {
+   "w": "them",
+   "start": 39.714,
+   "end": 39.854,
+   "beat": 7
+  },
+  {
+   "w": "work",
+   "start": 39.874,
+   "end": 40.174,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 40.194,
+   "end": 40.334,
+   "beat": 7
+  },
+  {
+   "w": "get",
+   "start": 40.354,
+   "end": 40.5,
+   "beat": 7
+  },
+  {
+   "w": "in.",
+   "start": 40.52,
+   "end": 41.08,
+   "beat": 7
+  },
+  {
+   "w": "How",
+   "start": 41.1,
+   "end": 41.294,
+   "beat": 8
+  },
+  {
+   "w": "many",
+   "start": 41.314,
+   "end": 41.454,
+   "beat": 8
+  },
+  {
+   "w": "taps",
+   "start": 41.474,
+   "end": 41.89,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 41.91,
+   "end": 42.03,
+   "beat": 8
+  },
+  {
+   "w": "find",
+   "start": 42.034,
+   "end": 42.174,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 42.194,
+   "end": 42.334,
+   "beat": 8
+  },
+  {
+   "w": "hours?",
+   "start": 42.354,
+   "end": 43.11,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 43.13,
+   "end": 43.25,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 43.154,
+   "end": 43.294,
+   "beat": 8
+  },
+  {
+   "w": "dog",
+   "start": 43.314,
+   "end": 43.614,
+   "beat": 8
+  },
+  {
+   "w": "groomer,",
+   "start": 43.634,
+   "end": 44.174,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 44.194,
+   "end": 44.814,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 44.834,
+   "end": 44.974,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 44.994,
+   "end": 45.25,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 45.27,
+   "end": 45.9,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 45.92,
+   "end": 46.186,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 46.206,
+   "end": 46.426,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 46.446,
+   "end": 47.01,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 47.03,
+   "end": 47.226,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 47.246,
+   "end": 47.386,
+   "beat": 8
+  },
+  {
+   "w": "change",
+   "start": 47.406,
+   "end": 47.626,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.646,
+   "end": 47.786,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 47.806,
+   "end": 48.36,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 48.38,
+   "end": 49.06,
+   "beat": 8
+  },
+  {
+   "w": "prices",
+   "start": 49.08,
+   "end": 49.546,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 49.566,
+   "end": 49.72,
+   "beat": 8
+  },
+  {
+   "w": "photos",
+   "start": 49.74,
+   "end": 50.26,
+   "beat": 8
+  },
+  {
+   "w": "yourself,",
+   "start": 50.28,
+   "end": 50.77,
+   "beat": 8
+  },
+  {
+   "w": "any",
+   "start": 50.79,
+   "end": 51.04,
+   "beat": 8
+  },
+  {
+   "w": "time,",
+   "start": 51.06,
+   "end": 51.66,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 51.68,
+   "end": 51.87,
+   "beat": 8
+  },
+  {
+   "w": "small",
+   "start": 51.89,
+   "end": 52.186,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 52.206,
+   "end": 52.666,
+   "beat": 8
+  },
+  {
+   "w": "changes",
+   "start": 52.686,
+   "end": 53.066,
+   "beat": 8
+  },
+  {
+   "w": "made",
+   "start": 53.086,
+   "end": 53.25,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 53.27,
+   "end": 53.39,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 53.406,
+   "end": 53.626,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 53.646,
+   "end": 53.786,
+   "beat": 8
+  },
+  {
+   "w": "request.",
+   "start": 53.806,
+   "end": 54.59,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 54.61,
+   "end": 55.81,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.91
+  },
+  {
+   "i": 1,
+   "start": 7.91,
+   "word0": 17,
+   "v": {},
+   "end": 13.48
+  },
+  {
+   "i": 2,
+   "start": 13.48,
+   "word0": 30,
+   "v": {},
+   "end": 17.03
+  },
+  {
+   "i": 3,
+   "start": 17.03,
+   "word0": 37,
+   "v": {},
+   "end": 22.46
+  },
+  {
+   "i": 4,
+   "start": 22.46,
+   "word0": 53,
+   "v": {},
+   "end": 26.79
+  },
+  {
+   "i": 5,
+   "start": 26.79,
+   "word0": 65,
+   "v": {},
+   "end": 33.23
+  },
+  {
+   "i": 6,
+   "start": 33.23,
+   "word0": 77,
+   "v": {},
+   "end": 36.33
+  },
+  {
+   "i": 7,
+   "start": 36.33,
+   "word0": 84,
+   "v": {},
+   "end": 41.1
+  },
+  {
+   "i": 8,
+   "start": 41.1,
+   "word0": 100,
+   "v": {},
+   "end": 56.468
+  }
+ ],
+ "hook": "This dog groomer is gentle and loved by regulars. The website scares off everyone new.",
+ "series": "Fix this website",
+ "title": "Before you see anything",
+ "end": {}
+}
