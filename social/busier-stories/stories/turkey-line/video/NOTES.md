@@ -1,6 +1,6 @@
 # turkey-line: "Six phones and a turkey", cut paper theatre (three.js)
 
-Status: pass 1 (beat sheet and sameness check), written before any code.
+Status: built (7 Dec 2026). Pass 1 below was written before any code; "As built" at the end says what changed and what was checked.
 
 ## The five sameness comparisons (written before building)
 
@@ -44,3 +44,36 @@ Times are from `../timeline.json` today; in code every action is looked up by it
 | B6 38.29 to 41.81 | blackout, then one spot on a bare plum stage: one small house, one red cord, one phone on a round side table, one economist | `people`: the window lights and a caller appears in it; a ring pulse runs along the cord; `remember`: the phone rings. `answered`: she lifts the receiver; a warm glow runs back along the cord and the window turns gold | still, slow push | on `Who` the camera tilts down along a second cord from the house |
 | B7 41.81 to 53.98 | a small shop at night: counter, a laptop, a phone, a window with the moon, the shop's own sign | `questions`: `?` slips arrive along the cord and pile up beside a ringing phone nobody answers. `Busier`: the cord turns Busier blue from the house to the counter and splits in two; `system`: the laptop and the phone wake. `chat` (close on the laptop, 3.7 s): the chat opens on the shop's website, label `a chat on your website`; `answers`: the reply types; `day and night`: the window sky slides from day to night; `own information`: paper cards of the shop's details slide into the reply, a tick. `AI` (close on the phone, 3.7 s): it rings, label `AI receptionist`; `answers`: picked up, a voice line moves; `business's name`: the reply bubble carries the shop's own sign, label `in your business's name` | push to the laptop, move to the phone | on `busier.ca` the camera pulls back to the counter |
 | Lockup 53.98 to end | the lockup card flips up from the counter on its hinge: ring and node drawn in code, `Busier` in Instrument Sans 600, `More booked customers.`, `busier.ca` | overshoot, settle, the blue cord keeps a slow pulse, the moon and lamp breathe | slow push to the last frame | |
+
+## As built (7 Dec 2026)
+
+Files: `index.html`, `main.js` (page contract, three depth planes with their own defocus, key light that follows the
+camera, motion blur from the camera's own move), `paper.js` (the shared cut paper toolkit, unchanged), `kit.js` (this
+film's stocks and tools: `art` free drawn paper, `lay` one layer of paper inside a drawing, `word` cut letters on a hinge,
+`cord` a coiled phone cord along a spline), `cast.js` (the six, the small experts, phones, turkeys), `places.js` (seven
+places in one world: room, town, kitchen, drive, patio, stage, shop, each with four depth layers pivoted on its own
+centre), `act.js` (every action looked up by its word, the camera path, the lights). Stills:
+`node social/busier-stories/stories/turkey-line/video/stills.cjs --frames 0,300 --w 540 --h 960 --out DIR --sheet 6`.
+
+Changed from pass 1:
+- B3, the car: the turkey on the seat was too small to read in the wide shot. The camera now cuts close to the car
+  window on `turkey` (belt, dome light), then pulls wide for the moon and the frost.
+- B4: framed tighter and to the left (zoom 2.86), so the picture is the golden turkey and one home economist; the
+  neighbours' faces are out of frame and the room dims to a pool of light. `11,000` flips down before the whip (it would
+  be cut by the frame). Her speaking mouth is an open smile, lids calm; the sound arcs leave toward the open side.
+- B5: the tiers are three shelves of small baked figures (8, 9 and 10 experts), not desks on rails.
+- Frozen turkey: the same bird under a thin wrap with a net and a blank label (a first version read as a glass dome).
+
+Checked on stills (local, 324 to 540 px wide; no full local render, by rule): one frame every 2 s of the whole film
+against the caption band (screen y 1335 to 1490: it always falls on the floor, the carpet or the counter front, never on
+a word, a face or a label); frame 0; each beat at its start and middle; the whip, the peel, the tiers, the lesson, both
+feature close-ups and the lockup. Words on screen are only words the narration says (`1981`, `Butterball`, `11,000`,
+`November`, `100,000`, `a chat on your website`, `AI receptionist`, `in your business's name`) plus the lockup. No logo:
+the shop's sign is a paper tulip drawn here. The six are generic paper figures, no likeness.
+
+Not checked locally: motion between the stills (the ride along the cord, the letter flips at speed), the captions as
+burned in, and the sound. These are read on the rendered sheet and by ear.
+
+Weak spots, named: the six are small in the wide room shots (the table is the picture, not the faces); the lesson stage
+is spare, with dark above and below the two figures; hands are simple mitts; the raw turkey on the stand is pale against
+the cream table.

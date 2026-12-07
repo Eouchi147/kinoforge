@@ -29,6 +29,7 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `boston-pizza` | The Mountie's pizza | 1930s cartoon | F | rendered | that does: an AI receptionist answers each call in your business's name, in your caller's own language, and books the work, day and night |
 | `mortons-steak` | Steak at arrivals | Paper collage | A | rendered | that answers for you: a chat on your website, an AI receptionist on your phone, and every conversation sent to you, day and night |
 | `blockbuster` | Fifty million, no thanks | Pixel game | D | rendered | that makes it easy: a fast website, online booking with your real open times, and a chat that answers while you sleep |
+| `turkey-line` | Six phones and a turkey | Cut paper theatre | D | queued | a chat on your website that answers day and night from your own information, and an AI receptionist that answers every call in your business's name |
 
 ## After hours (engine episodes, invented examples)
 
