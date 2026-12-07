@@ -1686,5 +1686,26 @@
     0.0
    ]
   ]
+ },
+ "lang": "en",
+ "text": {
+  "clock": "21:47",
+  "incoming": "Incoming call",
+  "business": "Saffron Hearth Kitchen",
+  "mono": "SH",
+  "caller": "JM",
+  "role": "AI front desk",
+  "card1": "Saturday 12:00",
+  "card2": "Catering for 40",
+  "booked": "Booked",
+  "s1a": "Answered at",
+  "s1b": "9:47 PM.",
+  "s2a": "Booked",
+  "s2b": "on the call.",
+  "s3a": "In your business’s",
+  "s3b": "name.",
+  "name": "Busier",
+  "tagline": "We get you more booked customers.",
+  "url": "busier.ca"
  }
 }

@@ -1,0 +1,74 @@
+"""build.py: time The Call (Busier edition) from its real audio. Reads ads/<id>/audio/dialogue.json and music.json,
+writes ad.json audio, captions, cues, sfx, levels and duration, and a delayed copy of the score so its biggest rise
+lands on the hang-up. Run after prep, before render:   python3 ads/busier-call/build.py ads/<id>
+Lines kept from an earlier build keep their aligned captions and levels; new lines take Whisper's timings with the
+script's own words when the counts match."""
+import json, os, re, subprocess, sys
+import numpy as np
+
+GAP = 0.32          # silence between one speaker's last word and the next speaker's first word
+ANSWER, FIRST = 1.33, 1.63
+
+def plain(t): return re.sub(r'\[[^\]]*\]\s*', '', t).strip()
+
+def levels(path):
+    pcm = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-ac', '1', '-ar', '24000', '-f', 'f32le', '-'], capture_output=True).stdout
+    y = np.frombuffer(pcm, dtype=np.float32); hop = 400
+    n = len(y) // hop; r = np.array([np.sqrt(np.mean(y[max(0, i * hop - hop // 2): i * hop + hop + hop // 2] ** 2)) for i in range(n)])
+    r = np.convolve(r, np.ones(3) / 3, mode='same'); r = r / (np.percentile(r, 97) + 1e-9)
+    return [round(float(v), 2) for v in np.clip(r, 0, 1)]
+
+def main(adir):
+    ad = json.load(open(os.path.join(adir, 'ad.json'))); A = ad.setdefault('audio', {})
+    dj = json.load(open(os.path.join(adir, 'audio', 'dialogue.json')))['lines']
+    mj = json.load(open(os.path.join(adir, 'audio', 'music.json')))
+    old_caps = ad.get('captions') or []; old_lv = (ad.get('levels') or {}).get('lines') or []
+    caps, lv, dlg = [], [], []; t = FIRST
+    for k, L in enumerate(dj):
+        script = plain(ad['prep']['dialogue'][k]['text'])
+        kept = 'lang' not in L and k < len(old_caps) and old_caps[k]['text'] == script
+        if kept:
+            o = old_caps[k]; rel = [{'w': w['w'], 'start': w['start'] - o['start'], 'end': w['end'] - o['start']} for w in o['words']]
+        else:
+            ws = L['words']; sw = script.split()
+            rel = [{'w': (sw[i] if len(sw) == len(ws) else w['w']), 'start': w['start'], 'end': w['end']} for i, w in enumerate(ws)]
+        if k: t = max(t, prev_end + GAP - rel[0]['start'])
+        start = round(t, 3)
+        words = [{'w': w['w'], 'start': round(start + w['start'], 3), 'end': round(start + w['end'], 3)} for w in rel]
+        caps.append({'who': L['who'], 'start': start, 'end': round(start + L['dur'], 3), 'text': script, 'words': words})
+        lv.append(old_lv[k] if kept and k < len(old_lv) else levels(os.path.join(adir, L['file'])))
+        dlg.append({'file': L['file'], 'start': start, 'text': script})
+        prev_end = words[-1]['end']
+    last = caps[-1]
+    done = last['words'][0]['start']; hang = round(prev_end + 0.42, 3)
+    # the score: its biggest rise lands on the hang-up
+    src_beats = mj['beats']; rise = min(src_beats, key=lambda b: abs(b - mj['biggest_rise_s']))
+    delay = round(hang - rise, 3)
+    src = os.path.join(adir, 'audio', 'music.mp3'); late = os.path.join(adir, 'audio', 'music_late.mp3')
+    if delay >= 0:
+        ms = int(round(delay * 1000))
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', f'adelay={ms}|{ms}', '-ar', '48000', '-b:a', '256k', late], check=True)
+        A.update(music='audio/music_late.mp3', music_offset=0)
+    else:
+        A.update(music='audio/music.mp3', music_offset=-delay)
+    A['music_src'] = 'audio/music.mp3'; A['music_delay_s'] = delay; A['dialogue'] = dlg
+    beats = [round(b + delay, 3) for b in src_beats]; k = beats.index(round(rise + delay, 3))
+    b = lambda i: beats[min(k + i, len(beats) - 1)]
+    s2, s3, logo = b(1), b(3), b(5); ring_draw = round(logo - 0.304, 3)
+    C = {'ring1': 0.43, 'ring2': 1.03, 'answer': ANSWER, **{f'line{i}': c['start'] for i, c in enumerate(caps)},
+         'done': done, 'check': round(done + 0.24, 3), 'hangup': hang, 's1': hang, 's2': s2, 's3': s3,
+         's3_out': round(ring_draw - 0.1, 3), 'ring_draw': ring_draw, 'logo': logo, 'tagline': b(6), 'url': b(7),
+         'music_drop': round(rise + delay, 3), 'beats': [x for x in beats if x >= hang - 1.3]}
+    ad['cues'] = C; ad['captions'] = caps; ad['levels'] = {'fps': 60, 'lines': lv}
+    ad['duration'] = round(b(9) + 0.1, 2)
+    ad['sfx'] = [{'t': 0.43, 'kind': 'ring'}, {'t': 1.03, 'kind': 'ring'}, {'t': ANSWER, 'kind': 'click'},
+                 {'t': round(done - 0.05, 3), 'kind': 'whoosh'}, {'t': done, 'kind': 'pop'}, {'t': C['check'], 'kind': 'check'},
+                 {'t': hang, 'kind': 'click'}, {'t': round(hang + 0.02, 3), 'kind': 'pop'},
+                 {'t': round(s2 - 0.013, 3), 'kind': 'whoosh'}, {'t': s2, 'kind': 'pop'}, {'t': round(s2 + 0.3, 3), 'kind': 'check'},
+                 {'t': round(s3 - 0.32, 3), 'kind': 'riser'}, {'t': round(s3 - 0.02, 3), 'kind': 'whoosh'}, {'t': s3, 'kind': 'pop'},
+                 {'t': round(C['s3_out'] - 0.02, 3), 'kind': 'whoosh'}, {'t': logo, 'kind': 'impact'}, {'t': round(C['tagline'] - 0.008, 3), 'kind': 'chime'}]
+    json.dump(ad, open(os.path.join(adir, 'ad.json'), 'w'), indent=1, ensure_ascii=False)
+    print(adir, 'duration', ad['duration'], 'hangup', hang, 'music delay', delay, [(c['who'], c['start'], c['words'][-1]['end']) for c in caps])
+
+if __name__ == '__main__':
+    main(sys.argv[1].rstrip('/'))

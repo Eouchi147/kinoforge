@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: tools for prep
         if: inputs.mode == 'prep'
         run: pip install -q numpy librosa soundfile faster-whisper
