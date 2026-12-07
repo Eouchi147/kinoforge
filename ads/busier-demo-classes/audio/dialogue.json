@@ -455,35 +455,35 @@
   {
    "who": "caller",
    "voice": "sarah",
-   "text": "Luc\u00eda Morales, cuatro uno seis, cinco cinco cinco, cero uno dos nueve.",
+   "text": "Luc\u00eda Morales, cuatro-uno-seis, cinco-cinco-cinco, cero-uno-dos-nueve.",
    "lang": "es",
    "file": "audio/dialogue/line7.mp3",
-   "dur": 6.269,
+   "dur": 6.034,
    "words": [
     {
-     "w": "Lucia",
+     "w": "Luc\u00eda",
      "start": 0.0,
      "end": 0.44
     },
     {
      "w": "Morales,",
      "start": 0.44,
-     "end": 1.06
+     "end": 1.0
     },
     {
      "w": "416",
-     "start": 1.4,
-     "end": 2.3
+     "start": 1.3,
+     "end": 2.34
     },
     {
      "w": "-555",
-     "start": 2.3,
+     "start": 2.34,
      "end": 4.06
     },
     {
-     "w": "-0129",
+     "w": "-0129.",
      "start": 4.06,
-     "end": 5.92
+     "end": 5.88
     }
    ]
   },
