@@ -112,16 +112,28 @@ def main(adir):
     if P.get('dialogue'):
         lang = P.get('language', 'en'); dj = os.path.join(out, 'dialogue.json')
         old = (json.load(open(dj)).get('lines') or []) if os.path.exists(dj) else []
-        keep = lambda k, line: k < len(old) and old[k].get('text') == plain(line['text']) and old[k].get('voice') == line['voice'] \
-            and old[k].get('lang', 'en') == lang and os.path.exists(os.path.join(adir, old[k]['file']))
-        todo = [k for k, line in enumerate(P['dialogue']) if not keep(k, line)]
-        if todo or len(old) != len(P['dialogue']):
+        # a line is kept when an earlier take has the same words, voice and language, wherever it sat before
+        def take(line):
+            for j, o in enumerate(old):
+                if o.get('text') == plain(line['text']) and o.get('voice') == line['voice'] and o.get('lang', 'en') == lang \
+                        and os.path.exists(os.path.join(adir, o['file'])): return j
+            return None
+        found = [take(line) for line in P['dialogue']]
+        todo = [k for k, j in enumerate(found) if j is None]
+        moved = any(j is not None and old[j]['file'] != f'audio/dialogue/line{k}.mp3' for k, j in enumerate(found))
+        if todo or moved or len(old) != len(P['dialogue']):
+            import shutil, tempfile
+            keep_dir = tempfile.mkdtemp(); held = {}
+            for k, j in enumerate(found):
+                if j is not None: held[k] = shutil.copy(os.path.join(adir, old[j]['file']), os.path.join(keep_dir, f'old{j}.mp3'))
             from faster_whisper import WhisperModel
             import librosa   # decode ourselves: newer PyAV breaks faster-whisper's own decoder
             wm = WhisperModel('base.en' if lang == 'en' else 'small', device='cpu', compute_type='int8'); lines = []
             for k, line in enumerate(P['dialogue']):
-                if k not in todo: lines.append(old[k]); log('dialogue', k, 'kept'); continue
                 dst = os.path.join(out, 'dialogue', f'line{k}.mp3'); os.makedirs(os.path.dirname(dst), exist_ok=True)
+                if k in held:
+                    shutil.copy(held[k], dst); lines.append({**old[found[k]], 'file': f'audio/dialogue/line{k}.mp3', 'reused': True})
+                    log('dialogue', k, 'kept from take', found[k]); continue
                 speech(B, line['text'], line['voice'], dst, f'dialogue {k}')
                 pcm, _sr = librosa.load(dst, sr=16000, mono=True)
                 segs, _ = wm.transcribe(pcm, word_timestamps=True, language=lang)

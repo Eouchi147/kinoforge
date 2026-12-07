@@ -24,7 +24,37 @@
    {
     "who": "ai",
     "voice": "matilda",
-    "text": "Oui. Midi est libre samedi. Je vous le réserve?"
+    "text": "Oui. Livraison ou cueillette, et à quelle heure?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Livraison, vers midi."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Samedi midi, c'est libre. Votre nom et l'adresse de livraison?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Jordan Miles, 48 rue Elm."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Et le meilleur numéro pour vous joindre?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "416 555 0142."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Merci, Jordan. Traiteur pour quarante, samedi midi, livré au 48 rue Elm. Je le réserve?"
    },
    {
     "who": "caller",
@@ -34,7 +64,7 @@
    {
     "who": "ai",
     "voice": "matilda",
-    "text": "C'est réservé! À samedi midi. Bonne soirée!"
+    "text": "C'est réservé! Bonne soirée!"
    }
   ],
   "language": "fr"
@@ -210,7 +240,7 @@
   "caller": "JM",
   "role": "Accueil IA",
   "card1": "Samedi 12 h",
-  "card2": "Traiteur pour 40",
+  "card2": "Traiteur pour 40, Jordan Miles",
   "booked": "Réservé",
   "s1a": "Répondu à",
   "s1b": "21 h 47.",

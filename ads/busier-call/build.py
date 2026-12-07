@@ -53,16 +53,17 @@ def main(adir):
     caps, lv, dlg = [], [], []; t = FIRST
     for k, L in enumerate(dj):
         script = plain(ad['prep']['dialogue'][k]['text'])
-        kept = 'lang' not in L and k < len(old_caps) and old_caps[k]['text'] == script
+        oi = next((i for i, o in enumerate(old_caps) if o['text'] == script), None)
+        kept = (L.get('reused') or 'lang' not in L) and oi is not None
         if kept:
-            o = old_caps[k]; rel = [{'w': w['w'], 'start': w['start'] - o['start'], 'end': w['end'] - o['start']} for w in o['words']]
+            o = old_caps[oi]; rel = [{'w': w['w'], 'start': w['start'] - o['start'], 'end': w['end'] - o['start']} for w in o['words']]
         else:
             rel = align(script, L['words'])
         if k: t = max(t, prev_end + GAP - rel[0]['start'])
         start = round(t, 3)
         words = [{'w': w['w'], 'start': round(start + w['start'], 3), 'end': round(start + w['end'], 3)} for w in rel]
         caps.append({'who': L['who'], 'start': start, 'end': round(start + L['dur'], 3), 'text': script, 'words': words})
-        lv.append(old_lv[k] if kept and k < len(old_lv) else levels(os.path.join(adir, L['file'])))
+        lv.append(old_lv[oi] if kept and oi < len(old_lv) else levels(os.path.join(adir, L['file'])))
         dlg.append({'file': L['file'], 'start': start, 'text': script})
         prev_end = words[-1]['end']
     last = caps[-1]
@@ -71,7 +72,22 @@ def main(adir):
     src_beats = mj['beats']; rise = min(src_beats, key=lambda b: abs(b - mj['biggest_rise_s']))
     delay = round(hang - rise, 3)
     src = os.path.join(adir, 'audio', 'music.mp3'); late = os.path.join(adir, 'audio', 'music_late.mp3')
-    if delay >= 0:
+    if delay > 9:
+        # a long call: the quiet opening of the score (its first 16 beats) loops under the call, then the whole score
+        # plays, so the music is never silent for long and its rise still lands on the hang-up
+        period = (src_beats[-1] - src_beats[0]) / (len(src_beats) - 1); xf = 1.0
+        bed = 16 * period + xf; n = int(delay // (bed - xf)) + 1   # 16 beats a pass, so the beat grid runs on unbroken
+        ins = sum([['-t', str(bed), '-i', src] for _ in range(n)], []) + ['-i', src]
+        ch = '[0:a]'; fl = []
+        for i in range(1, n + 1):
+            fl.append(f'{ch}[{i}:a]acrossfade=d={xf}[x{i}]'); ch = f'[x{i}]'
+        # the full score starts at n * (bed - xf); trim the head so it starts at `delay`
+        head = n * bed - n * xf
+        cut = round(head - delay, 3)
+        fl.append(f'{ch}atrim=start={cut},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=2.5[o]')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(fl), '-map', '[o]', '-ar', '48000', '-b:a', '256k', late], check=True)
+        A.update(music='audio/music_late.mp3', music_offset=0)
+    elif delay >= 0:
         ms = int(round(delay * 1000))
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', f'adelay={ms}|{ms}', '-ar', '48000', '-b:a', '256k', late], check=True)
         A.update(music='audio/music_late.mp3', music_offset=0)
