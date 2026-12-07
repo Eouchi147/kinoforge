@@ -1,0 +1,579 @@
+{
+ "lines": [
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Hi, you've reached Halden Barber Co.. I'm the AI assistant, and this call is recorded. How can I help?",
+   "lang": "en",
+   "file": "audio/dialogue/line0.mp3",
+   "dur": 6.531,
+   "words": [
+    {
+     "w": "Hi,",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "w": "you've",
+     "start": 0.7,
+     "end": 0.88
+    },
+    {
+     "w": "reached",
+     "start": 0.88,
+     "end": 1.1
+    },
+    {
+     "w": "Halden",
+     "start": 1.1,
+     "end": 1.48
+    },
+    {
+     "w": "Barberco.",
+     "start": 1.48,
+     "end": 1.9
+    },
+    {
+     "w": "I'm",
+     "start": 2.5,
+     "end": 2.8
+    },
+    {
+     "w": "the",
+     "start": 2.8,
+     "end": 2.88
+    },
+    {
+     "w": "AI",
+     "start": 2.88,
+     "end": 3.08
+    },
+    {
+     "w": "assistant",
+     "start": 3.08,
+     "end": 3.52
+    },
+    {
+     "w": "and",
+     "start": 3.52,
+     "end": 4.16
+    },
+    {
+     "w": "this",
+     "start": 4.16,
+     "end": 4.32
+    },
+    {
+     "w": "call",
+     "start": 4.32,
+     "end": 4.56
+    },
+    {
+     "w": "is",
+     "start": 4.56,
+     "end": 4.74
+    },
+    {
+     "w": "recorded.",
+     "start": 4.74,
+     "end": 5.08
+    },
+    {
+     "w": "How",
+     "start": 5.8,
+     "end": 5.88
+    },
+    {
+     "w": "can",
+     "start": 5.88,
+     "end": 6.0
+    },
+    {
+     "w": "I",
+     "start": 6.0,
+     "end": 6.12
+    },
+    {
+     "w": "help?",
+     "start": 6.12,
+     "end": 6.3
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Hey. How much is a fade with a beard trim?",
+   "lang": "en",
+   "file": "audio/dialogue/line1.mp3",
+   "dur": 2.194,
+   "words": [
+    {
+     "w": "Hey,",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "how",
+     "start": 0.42,
+     "end": 0.58
+    },
+    {
+     "w": "much",
+     "start": 0.58,
+     "end": 0.7
+    },
+    {
+     "w": "is",
+     "start": 0.7,
+     "end": 0.88
+    },
+    {
+     "w": "a",
+     "start": 0.88,
+     "end": 0.98
+    },
+    {
+     "w": "fade",
+     "start": 0.98,
+     "end": 1.2
+    },
+    {
+     "w": "with",
+     "start": 1.2,
+     "end": 1.44
+    },
+    {
+     "w": "a",
+     "start": 1.44,
+     "end": 1.54
+    },
+    {
+     "w": "beard",
+     "start": 1.54,
+     "end": 1.74
+    },
+    {
+     "w": "trim?",
+     "start": 1.74,
+     "end": 1.98
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "A fade with a beard trim is forty-five dollars, and it takes about forty-five minutes. Would you like to book?",
+   "lang": "en",
+   "file": "audio/dialogue/line2.mp3",
+   "dur": 6.269,
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.1
+    },
+    {
+     "w": "fade",
+     "start": 0.1,
+     "end": 0.32
+    },
+    {
+     "w": "with",
+     "start": 0.32,
+     "end": 0.56
+    },
+    {
+     "w": "a",
+     "start": 0.56,
+     "end": 0.66
+    },
+    {
+     "w": "beard",
+     "start": 0.66,
+     "end": 0.82
+    },
+    {
+     "w": "trim",
+     "start": 0.82,
+     "end": 1.1
+    },
+    {
+     "w": "is",
+     "start": 1.1,
+     "end": 1.36
+    },
+    {
+     "w": "$45",
+     "start": 1.36,
+     "end": 1.94
+    },
+    {
+     "w": "and",
+     "start": 1.94,
+     "end": 2.9
+    },
+    {
+     "w": "it",
+     "start": 2.9,
+     "end": 3.02
+    },
+    {
+     "w": "takes",
+     "start": 3.02,
+     "end": 3.18
+    },
+    {
+     "w": "about",
+     "start": 3.18,
+     "end": 3.4
+    },
+    {
+     "w": "45",
+     "start": 3.4,
+     "end": 3.78
+    },
+    {
+     "w": "minutes.",
+     "start": 3.78,
+     "end": 4.3
+    },
+    {
+     "w": "Would",
+     "start": 5.32,
+     "end": 5.46
+    },
+    {
+     "w": "you",
+     "start": 5.46,
+     "end": 5.58
+    },
+    {
+     "w": "like",
+     "start": 5.58,
+     "end": 5.72
+    },
+    {
+     "w": "to",
+     "start": 5.72,
+     "end": 5.86
+    },
+    {
+     "w": "book?",
+     "start": 5.86,
+     "end": 6.0
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Yeah. Saturday morning?",
+   "lang": "en",
+   "file": "audio/dialogue/line3.mp3",
+   "dur": 1.411,
+   "words": [
+    {
+     "w": "Yeah,",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "Saturday",
+     "start": 0.56,
+     "end": 0.78
+    },
+    {
+     "w": "morning.",
+     "start": 0.78,
+     "end": 1.1
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Saturday at ten with Alex is open. Can I get your name?",
+   "lang": "en",
+   "file": "audio/dialogue/line4.mp3",
+   "dur": 3.161,
+   "words": [
+    {
+     "w": "Saturday",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "at",
+     "start": 0.24,
+     "end": 0.58
+    },
+    {
+     "w": "10",
+     "start": 0.58,
+     "end": 0.8
+    },
+    {
+     "w": "with",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "w": "Alex",
+     "start": 0.96,
+     "end": 1.2
+    },
+    {
+     "w": "is",
+     "start": 1.2,
+     "end": 1.46
+    },
+    {
+     "w": "open.",
+     "start": 1.46,
+     "end": 1.72
+    },
+    {
+     "w": "Can",
+     "start": 2.3,
+     "end": 2.38
+    },
+    {
+     "w": "I",
+     "start": 2.38,
+     "end": 2.48
+    },
+    {
+     "w": "get",
+     "start": 2.48,
+     "end": 2.6
+    },
+    {
+     "w": "your",
+     "start": 2.6,
+     "end": 2.72
+    },
+    {
+     "w": "name?",
+     "start": 2.72,
+     "end": 2.88
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Theo Grant.",
+   "lang": "en",
+   "file": "audio/dialogue/line5.mp3",
+   "dur": 1.071,
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "Ogrant.",
+     "start": 0.16,
+     "end": 0.56
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "And a number for your booking?",
+   "lang": "en",
+   "file": "audio/dialogue/line6.mp3",
+   "dur": 1.489,
+   "words": [
+    {
+     "w": "and",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "a",
+     "start": 0.14,
+     "end": 0.22
+    },
+    {
+     "w": "number",
+     "start": 0.22,
+     "end": 0.44
+    },
+    {
+     "w": "for",
+     "start": 0.44,
+     "end": 0.64
+    },
+    {
+     "w": "your",
+     "start": 0.64,
+     "end": 0.74
+    },
+    {
+     "w": "booking.",
+     "start": 0.74,
+     "end": 1.0
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "416 555 0163.",
+   "lang": "en",
+   "file": "audio/dialogue/line7.mp3",
+   "dur": 3.788,
+   "words": [
+    {
+     "w": "416",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "w": "-555",
+     "start": 0.34,
+     "end": 1.48
+    },
+    {
+     "w": "-0163.",
+     "start": 1.48,
+     "end": 3.44
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Thanks, Theo. Fade and beard trim, Saturday at ten, with Alex. Shall I book it?",
+   "lang": "en",
+   "file": "audio/dialogue/line8.mp3",
+   "dur": 5.407,
+   "words": [
+    {
+     "w": "Thanks",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "w": "Theo,",
+     "start": 0.3,
+     "end": 0.52
+    },
+    {
+     "w": "Fade",
+     "start": 1.02,
+     "end": 1.44
+    },
+    {
+     "w": "and",
+     "start": 1.44,
+     "end": 1.62
+    },
+    {
+     "w": "Beardtrim",
+     "start": 1.62,
+     "end": 2.14
+    },
+    {
+     "w": "Saturday",
+     "start": 2.14,
+     "end": 2.64
+    },
+    {
+     "w": "at",
+     "start": 2.64,
+     "end": 3.04
+    },
+    {
+     "w": "10",
+     "start": 3.04,
+     "end": 3.26
+    },
+    {
+     "w": "with",
+     "start": 3.26,
+     "end": 3.64
+    },
+    {
+     "w": "Alex.",
+     "start": 3.64,
+     "end": 3.96
+    },
+    {
+     "w": "Shall",
+     "start": 4.72,
+     "end": 4.74
+    },
+    {
+     "w": "I",
+     "start": 4.74,
+     "end": 4.92
+    },
+    {
+     "w": "book",
+     "start": 4.92,
+     "end": 5.04
+    },
+    {
+     "w": "it?",
+     "start": 5.04,
+     "end": 5.24
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Yes, please.",
+   "lang": "en",
+   "file": "audio/dialogue/line9.mp3",
+   "dur": 1.071,
+   "words": [
+    {
+     "w": "Yes,",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "w": "please.",
+     "start": 0.42,
+     "end": 0.58
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Done. See you Saturday!",
+   "lang": "en",
+   "file": "audio/dialogue/line10.mp3",
+   "dur": 1.567,
+   "words": [
+    {
+     "w": "Done!",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "See",
+     "start": 0.62,
+     "end": 0.76
+    },
+    {
+     "w": "you",
+     "start": 0.76,
+     "end": 0.84
+    },
+    {
+     "w": "Saturday!",
+     "start": 0.84,
+     "end": 1.1
+    }
+   ]
+  }
+ ]
+}
