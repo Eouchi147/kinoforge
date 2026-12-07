@@ -79,6 +79,10 @@ table at the end of B1 it landed close and to the left (zoom 1.3), so for about 
 right edge of the frame and sat under the caption. A check of one frame every 2 s missed it. The arrival is reframed
 (centre 500, 985, zoom 1.18, settling to 540, 935) and B2 holds 35 px lower, so the sign stays whole and above the
 caption band from the first sharp frame; stills at frames 312 to 456 checked with the band drawn on. Rendered again.
+Second render (run 47773434501, 7 Dec 08:13 UTC) checked on frames every 0.2 s from 9.8 to 12.2 s: the sign is whole,
+centred and above the caption from the first sharp frame. Known and kept: as the camera pulls back from the close-up at
+the start of B5 (26.6 to 27.2 s) the sign rises through the bottom of the frame, so for about 0.4 s it is cut by the
+lower edge and then passes behind the caption. It is a move, not a hold, and the caption stays readable.
 The speech report heard "50 50" where the script says fifty (31.2 s). The sound wave shows four syllables there, with
 a 0.4 s pause before them, which fits "fifty experts" said once; I cannot hear, so that second is for Sam's ear.
 
