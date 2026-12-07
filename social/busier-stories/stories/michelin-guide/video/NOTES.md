@@ -57,3 +57,4 @@ theatre with narrator D; this one is motion graphics with narrator F.
 - In beat 4 the stack slides back while the bench is still settling (about three frames).
 - The cards of the last beat are text first; their small pictures are simple.
 - Not checked by ear: tone and pacing of the voice (the recognizer heard every word; digits only differ).
+- Render (run 47811990743): at 28.0 s the book passes behind the caption for about two frames while the camera travels to the 1920 stop; the word Guide stays above the caption.

@@ -49,8 +49,9 @@ subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', src, '-a
 a = pcm(os.path.join(d, 'voice.wav'), SR); n = len(a)
 rec = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=f'{M}/encoder.int8.onnx', decoder=f'{M}/decoder.int8.onnx',
       joiner=f'{M}/joiner.int8.onnx', tokens=f'{M}/tokens.txt', model_type='nemo_transducer', num_threads=4)
-heard, pos = [], 0
+heard, pos, firsts = [], 0, set()
 while pos < n:
+    firsts.add(len(heard))
     end = min(n, pos + 10 * SR)
     if end < n:
         w = np.abs(a[end - 3 * SR:end]); e = np.convolve(w, np.ones(1600) / 1600, 'same'); end = end - 3 * SR + int(np.argmin(e))
@@ -76,12 +77,15 @@ for i, v in enumerate(voiced):
         if quiet >= 20 or i == quiet: onsets.append(((i - quiet) * fr, i * fr))   # (pause start, sound start) after 0.2 s of quiet, or the very first sound
         quiet = 0
     else: quiet += 1
-def out_of_pause(t):   # the recogniser stamps the first word of a piece too early: move a time that falls in a pause to the next sound
+def out_of_pause(t, first):   # the recogniser stamps the first word of a piece too early: move a time that falls in a pause to the next sound
     i = min(len(voiced) - 1, max(0, int(t / fr)))
     if voiced[i]: return t
     j = i + int(np.argmax(voiced[i:])) if voiced[i:].any() else i
+    # ... but a last word with a quiet ending ("back.") is stamped just after its sound stops: it stays with its own phrase
+    before = np.nonzero(voiced[:i])[0]
+    if not first and len(before) and (i - before[-1]) * fr <= 0.2 and (j - i) * fr >= 0.3: return max(0.0, (before[-1] + 1) * fr - 0.15)
     return j * fr
-heard = [(w, out_of_pause(t)) for w, t in heard]
+heard = [(w, out_of_pause(t, k in firsts)) for k, (w, t) in enumerate(heard)]
 
 # 3. line the script up with what was heard
 norm = lambda w: re.sub(r'[^a-z0-9]', '', w.lower())
