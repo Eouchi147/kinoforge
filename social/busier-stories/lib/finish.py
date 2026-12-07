@@ -29,7 +29,8 @@ for gi, g in enumerate(groups):
     g_end = min(W[g[-1]]['end'] + .35, W[groups[gi + 1][0]]['start'] - .04 if gi + 1 < len(groups) else TL['duration'])
     for k, i in enumerate(g):
         a = W[i]['start'] if k else W[g[0]]['start'] - .04
-        b = W[g[k + 1]]['start'] if k + 1 < len(g) else g_end
+        b = min(W[g[k + 1]]['start'] if k + 1 < len(g) else g_end, g_end)   # never past the group's end: two captions must not share a frame
+        if b - a < .03: continue                                            # a word that starts as the next group does keeps the previous highlight
         txt = ' '.join(('{\\c&H' + bgr(HI) + '&}' + W[j]['w'] + '{\\c&HFFFFFF&}') if j == i else W[j]['w'] for j in g)
         lines.append(f'Dialogue: 0,{ts(a)},{ts(b)},Cap,,0,0,0,,{{\\pos(540,{Y})}}{txt}')
 
