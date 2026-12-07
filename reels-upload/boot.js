@@ -1,0 +1,40 @@
+window.__files={}; window.__cfg=null;
+addEventListener('message',e=>{ if(e.origin!=='https://example.com') return; if(e.data&&e.data.blob) window.__files[e.data.name]=e.data.blob; if(e.data&&e.data.cfg) window.__cfg=e.data.cfg; });
+window.__caught=[]; const oc=HTMLInputElement.prototype.click; HTMLInputElement.prototype.click=function(){ if(this.type==='file'){window.__caught.push(this);return;} return oc.call(this); };
+window.__sleep=ms=>new Promise(r=>setTimeout(r,ms));
+window.__btn=t=>[...document.querySelectorAll('div[role=button],button,[role=tab],a,[role=link]')].find(b=>b.innerText&&b.innerText.trim()===t);
+window.__run=async(name)=>{ const sleep=window.__sleep;
+  for(let i=0;i<80&&!(window.__files[name]&&window.__cfg);i++) await sleep(500);
+  const blob=window.__files[name]; if(!blob) return 'no file'; if(!window.__cfg) return 'no cfg';
+  const cfg=window.__cfg.find(c=>c.name===name);
+  const f=new File([blob],name,{type:'video/mp4',lastModified:Date.now()});
+  window.__caught=[]; window.__btn('Add Video').click(); await sleep(800);
+  const inp=window.__caught.pop(); if(!inp) return 'no input';
+  const dt=new DataTransfer(); dt.items.add(f); inp.files=dt.files; inp.dispatchEvent(new Event('input',{bubbles:true})); inp.dispatchEvent(new Event('change',{bubbles:true}));
+  let ok=false; for(let i=0;i<150;i++){ await sleep(1000); const m=document.body.innerText; if(m.includes(name)&&/\n100%\n/.test(m)){ok=true;break;} }
+  if(!ok) return 'upload not 100%';
+  const ed=document.querySelector('[contenteditable=true]'); ed.focus(); const d2=new DataTransfer(); d2.setData('text/plain',cfg.caption); ed.dispatchEvent(new ClipboardEvent('paste',{clipboardData:d2,bubbles:true,cancelable:true})); await sleep(700); ed.blur(); await sleep(300);
+  const capOK = ed.innerText.replace(/\s+/g,' ').trim()===cfg.caption.replace(/\s+/g,' ').trim();
+  [...document.querySelectorAll('[role=button],button')].find(b=>b.innerText.trim()==='Choose frame').click(); await sleep(600);
+  const links=[...document.querySelectorAll('a,[role=link],[role=button]')].filter(a=>a.innerText.trim()==='Choose frame'); links[links.length-1].click(); await sleep(1500);
+  const dlg=[...document.querySelectorAll('[role=dialog]')].pop(); const rg=dlg&&dlg.querySelector('input[type=range]'); if(!rg) return 'no frame slider';
+  const set=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set; set.call(rg,String(Math.round(cfg.frac*1000))); rg.dispatchEvent(new Event('input',{bubbles:true})); rg.dispatchEvent(new Event('change',{bubbles:true})); await sleep(1200);
+  const ft=dlg.innerText.match(/\d\d:\d\d:\d\d/)?.[0];
+  window.__btn('Save thumbnail').click(); await sleep(1500);
+  const nexts=()=>[...document.querySelectorAll('div[role=button],button')].filter(b=>b.innerText.trim()==='Next'&&b.getAttribute('aria-disabled')!=='true');
+  nexts().pop().click(); await sleep(2500); nexts().pop().click(); await sleep(2500);
+  window.__btn('Schedule').click(); await sleep(1500);
+  let a=[...document.querySelectorAll('input')].filter(i=>i.offsetParent&&i.placeholder==='mm/dd/yyyy'); if(a.length!==2) return 'date inputs '+a.length;
+  for(const d of a){ d.focus(); set.call(d,cfg.date); d.dispatchEvent(new Event('input',{bubbles:true})); d.blur(); await sleep(400); }
+  const vals=[...document.querySelectorAll('input')].filter(i=>i.offsetParent&&(i.placeholder==='mm/dd/yyyy'||i.getAttribute('role')==='spinbutton')).map(i=>i.value||i.getAttribute('aria-valuenow')).join('|');
+  const story=document.querySelector('[role=switch][aria-label="Share to Facebook Story"]')?.getAttribute('aria-checked');
+  return JSON.stringify({ok:1, capOK, frame:ft, vals, story});
+};
+window.__final=async()=>{ const v=[...document.querySelectorAll('input')].filter(i=>i.offsetParent&&(i.placeholder==='mm/dd/yyyy'||i.getAttribute('role')==='spinbutton')).map(i=>i.value||i.getAttribute('aria-valuetext')||i.getAttribute('aria-valuenow'));
+  return v.join(' | '); };
+window.__go=async(dateLabel)=>{ const v=[...document.querySelectorAll('input')].filter(i=>i.offsetParent&&(i.placeholder==='mm/dd/yyyy'||i.getAttribute('role')==='spinbutton')).map(i=>i.value||i.getAttribute('aria-valuetext')||i.getAttribute('aria-valuenow'));
+  const want=[dateLabel,'7','0','PM',dateLabel,'7','0','PM']; if(JSON.stringify(v)!==JSON.stringify(want)) return 'MISMATCH '+v.join('|');
+  const b=[...document.querySelectorAll('div[role=button],button')].filter(b=>b.innerText.trim()==='Schedule'); b[b.length-1].click();
+  for(let i=0;i<30;i++){ await window.__sleep(1000); const d=[...document.querySelectorAll('[role=dialog]')].map(x=>x.innerText).find(x=>/Reel scheduled/.test(x)); if(d) return d.replace(/\s+/g,' ').slice(0,160); }
+  return 'no dialog'; };
+'boot ok';
