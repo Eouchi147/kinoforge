@@ -1,0 +1,41 @@
+{
+ "id": "oa-caterer-instagram",
+ "title": "Instagram or a website",
+ "hook": "A caterer asks: I have Instagram. Do I need a website too?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a catering business. I have Instagram. // Do I need a website too?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: Instagram only. Great for photos. But your menu and your prices get buried under new posts."
+  },
+  {
+   "say": "Option two: a page of links. Better. But there is still nowhere to ask for a quote."
+  },
+  {
+   "say": "Option three: a small website that Instagram points to. Your menu, your area, one request form."
+  },
+  {
+   "say": "Instagram brings the attention. The website turns it into a request you can answer."
+  },
+  {
+   "say": "And the customer list is yours, whatever happens to the app."
+  },
+  {
+   "say": "The lesson: rent the attention. Own the address."
+  },
+  {
+   "say": "What should we answer next? For a caterer, Busier is one system: your own website, where every request is saved and sent to you, and your customer list stays yours: deleted on request, never sold or shared. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

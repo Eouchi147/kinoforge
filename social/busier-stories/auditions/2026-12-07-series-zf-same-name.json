@@ -1,0 +1,15 @@
+{
+ "story": "zf-same-name",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1"
+  },
+  {
+   "narrator": "d",
+   "label": "d2"
+  }
+ ]
+}

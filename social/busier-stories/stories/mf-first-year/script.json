@@ -1,0 +1,43 @@
+{
+ "id": "mf-first-year",
+ "title": "Gone in a year",
+ "hook": "Most new businesses close in their first year. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most new businesses close in their first year."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In Canada, {94.8%|ninety four point eight percent} of new businesses with employees are still open after one year, according to federal statistics."
+  },
+  {
+   "say": "After five years, about two in three are still running."
+  },
+  {
+   "say": "So the first year is rarely what ends a business. The long run is."
+  },
+  {
+   "say": "To last, keep three things working: people can find you, reach you, and book you."
+  },
+  {
+   "say": "The lesson: do not just plan to survive. Plan to be found."
+  },
+  {
+   "say": "Where will your business be in year five? For a new business, Busier is one system: a fast website, your Google profile completed, and review requests, so your best customers speak for you. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "story": "zf-answer-first",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1"
+  },
+  {
+   "narrator": "a",
+   "label": "a2"
+  }
+ ]
+}

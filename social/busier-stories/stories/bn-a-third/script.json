@@ -1,0 +1,40 @@
+{
+ "id": "bn-a-third",
+ "title": "A third of the economy",
+ "hook": "Small businesses produced a third of Canada's private sector economy.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {33.2%|Thirty three point two percent.}"
+  },
+  {
+   "say": "That is how much of Canada's private sector economy small businesses produced in {2022|twenty twenty two}, according to federal statistics."
+  },
+  {
+   "say": "About a third. From businesses with fewer than {100|one hundred} people."
+  },
+  {
+   "say": "No head office. No marketing department. Just owners who show up."
+  },
+  {
+   "say": "But showing up is not only the work. It is the phone, the messages, the quotes."
+  },
+  {
+   "say": "And every call you miss is work that goes to someone else."
+  },
+  {
+   "say": "The lesson: you are a third of the economy. Answer like it."
+  },
+  {
+   "say": "How many calls did you miss this week? For a small business, Busier is one system: an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

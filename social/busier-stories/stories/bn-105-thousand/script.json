@@ -1,0 +1,43 @@
+{
+ "id": "bn-105-thousand",
+ "title": "A hundred thousand new",
+ "hook": "About one hundred and five thousand small businesses are created in Canada every year.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {105,000|One hundred and five thousand.}"
+  },
+  {
+   "say": "That is about how many small businesses are created in Canada every year, according to federal statistics."
+  },
+  {
+   "say": "And about {93,000|ninety three thousand} close every year."
+  },
+  {
+   "say": "So every year, the list of who is open changes. New names. Old names gone."
+  },
+  {
+   "say": "Customers cannot keep track. They search, and they trust what looks current."
+  },
+  {
+   "say": "Current hours. Recent photos. Recent reviews."
+  },
+  {
+   "say": "A business that looks alive gets the call. One that looks abandoned does not."
+  },
+  {
+   "say": "The lesson: looking open is part of being open."
+  },
+  {
+   "say": "When did your website last change? For a local business, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

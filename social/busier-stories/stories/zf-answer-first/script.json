@@ -1,0 +1,38 @@
+{
+ "id": "zf-answer-first",
+ "title": "Answer first",
+ "hook": "A side hustle cannot be the biggest. It can be the first to answer.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You bake cakes on weekends. Orders come by text, by Instagram, by email. // You answer when you can."
+  },
+  {
+   "say": "Here is the thing. The first to answer often gets the order."
+  },
+  {
+   "say": "So make answering easy. One: put the same phone number and email everywhere."
+  },
+  {
+   "say": "Two: write your three usual answers once. Price, pickup, how far ahead."
+  },
+  {
+   "say": "Three: check your messages at set times. Morning, lunch, evening."
+  },
+  {
+   "say": "And say when you will reply. People wait, when they know how long."
+  },
+  {
+   "say": "The lesson: you do not need to be bigger. You need to be faster."
+  },
+  {
+   "say": "How long does a new customer wait for you? For a side hustle, Busier is one system: your own website, with a chat that answers day and night from your own information, and takes a message when it needs you. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

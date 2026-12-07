@@ -1,0 +1,43 @@
+{
+ "id": "mf-under-five",
+ "title": "Fewer than five",
+ "hook": "Most businesses in Canada have fewer than five employees. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most businesses in Canada have fewer than five employees."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Fact."
+  },
+  {
+   "say": "{59.1%|Fifty nine point one percent} of Canadian businesses with employees have one to four people, according to federal statistics."
+  },
+  {
+   "say": "Add the ones with five to nine people, and it is {77.3%|seventy seven point three percent}."
+  },
+  {
+   "say": "So the typical business is not a company with departments. It is a few people doing everything."
+  },
+  {
+   "say": "Answering, quoting, booking, invoicing. After the real work is done."
+  },
+  {
+   "say": "The lesson: small is normal. Doing it all by hand does not have to be."
+  },
+  {
+   "say": "Which job would you hand off first? For a small team, Busier is one system: an AI receptionist that answers every call, online booking with your real open times, and every booking sent to your phone and your calendar. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
