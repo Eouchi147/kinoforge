@@ -1,0 +1,145 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "shed",
+   "beat": 0,
+   "may": "@In#2",
+   "mayWords": [
+    "@In#2",
+    "@May"
+   ],
+   "calls": "@everyone",
+   "say": "@You#2",
+   "sayWords": [
+    "@sorry",
+    "@full"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@That",
+   "from": "@That",
+   "to": "@else",
+   "key": [
+    "june"
+   ],
+   "size": 84,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "A waiting list",
+   "intro": [
+    "@b2:So",
+    "@b2:when"
+   ],
+   "introSize": 96,
+   "introBars": false,
+   "key": [
+    "when"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "Give a date",
+     "panel": "queue",
+     "stage": 1,
+     "date": "@b2:date",
+     "pill": "@b2:on",
+     "pillWords": [
+      "@b2:on",
+      "@b2:twentieth"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "A waiting list",
+     "panel": "queue",
+     "stage": 2,
+     "name": "@b3:Name",
+     "number": "@b3:number",
+     "need": "@b3:need",
+     "pill": "@b3:what",
+     "pillWords": [
+      "@b3:what",
+      "@b3:need"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "The next name",
+     "panel": "queue",
+     "stage": 3,
+     "open": "@b4:spot",
+     "write": "@b4:write",
+     "pill": "@b4:the#2",
+     "pillWords": [
+      "@b4:the#2",
+      "@b4:day"
+     ]
+    },
+    {
+     "at": "@b5:Now",
+     "title": "In line",
+     "panel": "queue",
+     "stage": 4,
+     "line": "@b5:in",
+     "know": "@b5:know",
+     "pill": "@b5:nobody",
+     "pillWords": [
+      "@b5:nobody",
+      "@b5:away"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@full",
+   "to": "@later",
+   "key": [
+    "later"
+   ],
+   "size": 84,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Who",
+    "@month"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you#2"
+    },
+    {
+     "from": "@where",
+     "to": "@you#3"
+    },
+    {
+     "from": "@and#2",
+     "to": "@up"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

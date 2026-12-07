@@ -1,0 +1,174 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@13,591",
+   "big": "@13,591",
+   "size": 72,
+   "bigSize": 230,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@owned",
+    "@women"
+   ],
+   "headSize": 58,
+   "sub": [
+    "@an",
+    "@2022"
+   ],
+   "key": [
+    "average"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "tally",
+   "beat": 2,
+   "head": [
+    "@About",
+    "@year"
+   ],
+   "key": [
+    "ten"
+   ],
+   "closed": "@closed",
+   "grow": "@So",
+   "growWords": [
+    "@So",
+    "@growing"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@And",
+   "to": "@men",
+   "key": [
+    "faster"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "bars",
+   "beat": 3,
+   "at": "@11.8%",
+   "wide": true,
+   "max": 15,
+   "items": [
+    {
+     "at": "@11.8%",
+     "value": 11.8,
+     "num": "11.8%",
+     "dp": 1,
+     "from": "@b1:owned",
+     "to": "@b1:women"
+    },
+    {
+     "at": "@9.6%",
+     "value": 9.6,
+     "num": "9.6%",
+     "dp": 1,
+     "from": "@owned",
+     "to": "@men"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@Every",
+   "to": "@way",
+   "key": [
+    "same"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 4,
+   "at": "@A",
+   "items": [
+    {
+     "at": "@A",
+     "to": "@skill",
+     "icon": "wrench"
+    },
+    {
+     "at": "@A#2",
+     "to": "@customer",
+     "icon": "person"
+    },
+    {
+     "at": "@town",
+     "to": "@it",
+     "icon": "eyeoff"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@it",
+   "key": [
+    "secret"
+   ],
+   "size": 100,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 6,
+   "q": [
+    "@Who",
+    "@yours"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you"
+    },
+    {
+     "from": "@your",
+     "to": "@completed"
+    },
+    {
+     "from": "@and",
+     "to": "@appointment"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 6,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

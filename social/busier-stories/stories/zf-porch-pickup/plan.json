@@ -1,0 +1,150 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "sauce",
+   "beat": 0,
+   "love": "@People",
+   "msgs": "@Then",
+   "q": "@where",
+   "qWords": [
+    "@where",
+    "@up"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@Making",
+   "from": "@Making",
+   "to": "@goes",
+   "key": [
+    "fun",
+    "evening"
+   ],
+   "size": 80,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Make pickup boring",
+   "intro": [
+    "@b2:make",
+    "@b2:boring"
+   ],
+   "introSize": 110,
+   "introBars": false,
+   "key": [
+    "boring"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "One window",
+     "panel": "pickup",
+     "stage": 1,
+     "dayWords": [
+      "@b2:Saturday",
+      "@b2:Saturday"
+     ],
+     "win": "@b2:nine",
+     "pill": "@b2:nine",
+     "pillWords": [
+      "@b2:nine",
+      "@b2:noon"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "One spot",
+     "panel": "pickup",
+     "stage": 2,
+     "door": "@b3:The",
+     "mat": "@b3:green",
+     "pill": "@b3:with",
+     "pillWords": [
+      "@b3:with",
+      "@b3:mat"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "Orders ahead",
+     "panel": "pickup",
+     "stage": 3,
+     "many": "@b4:how",
+     "whom": "@b4:for",
+     "pill": "@b4:how",
+     "pillWords": [
+      "@b4:how",
+      "@b4:bottles"
+     ]
+    },
+    {
+     "at": "@b5:Now",
+     "title": "Saturday",
+     "panel": "pickup",
+     "stage": 4,
+     "table": "@b5:table",
+     "list": "@b5:list",
+     "phone": "@b5:quiet",
+     "pill": "@b5:a#3",
+     "pillWords": [
+      "@b5:a#3",
+      "@b5:phone"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@people",
+   "to": "@stop",
+   "key": [
+    "exactly"
+   ],
+   "size": 72,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Do",
+    "@Saturday"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@website"
+    },
+    {
+     "from": "@where#2",
+     "to": "@day"
+    },
+    {
+     "from": "@each",
+     "to": "@phone"
+    },
+    {
+     "from": "@and#2",
+     "to": "@online"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

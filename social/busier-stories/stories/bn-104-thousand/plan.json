@@ -1,0 +1,163 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@104,240",
+   "big": "@104,240",
+   "size": 72,
+   "bigSize": 230,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@other",
+    "@services"
+   ],
+   "headSize": 50,
+   "year": [
+    "@2024",
+    "@2024"
+   ],
+   "sub": [
+    "@businesses",
+    "@employees"
+   ],
+   "key": [
+    "employees"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "grid",
+   "beat": 2,
+   "head": [
+    "@Other",
+    "@Other"
+   ],
+   "items": [
+    {
+     "at": "@Repair",
+     "to": "@shops",
+     "icon": "wrench"
+    },
+    {
+     "at": "@Personal",
+     "to": "@care",
+     "icon": "scissors"
+    },
+    {
+     "at": "@Laundry",
+     "to": "@Laundry",
+     "icon": "shirt"
+    },
+    {
+     "at": "@Pet",
+     "to": "@care#2",
+     "icon": "dog"
+    },
+    {
+     "at": "@community",
+     "to": "@groups",
+     "icon": "people"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@It",
+   "to": "@country",
+   "key": [
+    "fourth"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "again",
+   "beat": 4,
+   "head": [
+    "@Many",
+    "@thing"
+   ],
+   "back": "@back",
+   "w1": [
+    "@Every",
+    "@weeks"
+   ],
+   "w2": [
+    "@Every#2",
+    "@season"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@due",
+   "key": [
+    "next",
+    "due"
+   ],
+   "size": 100,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@when",
+   "to": "@part",
+   "key": [
+    "easy"
+   ],
+   "size": 92,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@How",
+    "@visit"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@online",
+     "to": "@times"
+    },
+    {
+     "from": "@and",
+     "to": "@up"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

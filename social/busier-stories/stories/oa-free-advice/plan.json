@@ -1,0 +1,141 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I design gardens. People keep asking to pick my brain, for free."
+    },
+    {
+     "at": "@b0:Do",
+     "side": "in",
+     "text": "Do I charge for the first talk?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: free advice, whenever asked.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Generous",
+        "at": "@b2:Generous"
+       }
+      ],
+      "cons": [
+       {
+        "text": "your best ideas walk out the door",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: charge from the first minute.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Fair",
+        "at": "@b3:Fair"
+       }
+      ],
+      "cons": [
+       {
+        "text": "a stranger cannot know yet what you are worth",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: a free first call, with edges.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Fifteen minutes",
+        "at": "@b4:Fifteen"
+       },
+       {
+        "text": "booked online",
+        "at": "@b4:booked"
+       },
+       {
+        "text": "it ends with a written quote",
+        "at": "@b4:it"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then people get a real taste. And the full plan stays what they pay for."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@give",
+   "to": "@meal",
+   "key": [
+    "taste",
+    "meal"
+   ],
+   "size": 96,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@online",
+     "to": "@times"
+    },
+    {
+     "from": "@each",
+     "to": "@phone"
+    },
+    {
+     "from": "@and",
+     "to": "@minute"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

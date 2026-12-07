@@ -1,0 +1,872 @@
+{
+ "duration": 53.53,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.78,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 1.1,
+   "end": 1.97,
+   "beat": 0
+  },
+  {
+   "w": "Before",
+   "start": 1.99,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "choosing",
+   "start": 2.22,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.62,
+   "end": 2.74,
+   "beat": 0
+  },
+  {
+   "w": "local",
+   "start": 2.7,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "business,",
+   "start": 3.02,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "most",
+   "start": 3.66,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "people",
+   "start": 3.9,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "read",
+   "start": 4.14,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "reviews",
+   "start": 4.38,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 4.86,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "more",
+   "start": 5.02,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "than",
+   "start": 5.18,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "one",
+   "start": 5.42,
+   "end": 5.64,
+   "beat": 0
+  },
+  {
+   "w": "place.",
+   "start": 5.66,
+   "end": 6.24,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 6.26,
+   "end": 6.415,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 6.435,
+   "end": 6.555,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 6.51,
+   "end": 7.37,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 7.39,
+   "end": 8.47,
+   "beat": 1
+  },
+  {
+   "w": "Fact.",
+   "start": 8.49,
+   "end": 9.44,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 9.46,
+   "end": 9.58,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 9.54,
+   "end": 9.76,
+   "beat": 3
+  },
+  {
+   "w": "2025",
+   "start": 9.78,
+   "end": 10.4,
+   "beat": 3
+  },
+  {
+   "w": "survey",
+   "start": 10.42,
+   "end": 10.8,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 10.82,
+   "end": 10.96,
+   "beat": 3
+  },
+  {
+   "w": "American",
+   "start": 10.98,
+   "end": 11.44,
+   "beat": 3
+  },
+  {
+   "w": "consumers,",
+   "start": 11.46,
+   "end": 12.24,
+   "beat": 3
+  },
+  {
+   "w": "74%",
+   "start": 12.26,
+   "end": 13.28,
+   "beat": 3
+  },
+  {
+   "w": "said",
+   "start": 13.3,
+   "end": 13.52,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 13.54,
+   "end": 13.66,
+   "beat": 3
+  },
+  {
+   "w": "use",
+   "start": 13.66,
+   "end": 14.28,
+   "beat": 3
+  },
+  {
+   "w": "two",
+   "start": 14.3,
+   "end": 14.44,
+   "beat": 3
+  },
+  {
+   "w": "or",
+   "start": 14.46,
+   "end": 14.6,
+   "beat": 3
+  },
+  {
+   "w": "more",
+   "start": 14.62,
+   "end": 14.76,
+   "beat": 3
+  },
+  {
+   "w": "websites",
+   "start": 14.78,
+   "end": 15.32,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 15.34,
+   "end": 15.48,
+   "beat": 3
+  },
+  {
+   "w": "read",
+   "start": 15.5,
+   "end": 15.64,
+   "beat": 3
+  },
+  {
+   "w": "reviews.",
+   "start": 15.66,
+   "end": 16.46,
+   "beat": 3
+  },
+  {
+   "w": "About",
+   "start": 16.48,
+   "end": 16.76,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 16.78,
+   "end": 17.0,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 17.02,
+   "end": 17.16,
+   "beat": 4
+  },
+  {
+   "w": "four",
+   "start": 17.18,
+   "end": 17.56,
+   "beat": 4
+  },
+  {
+   "w": "use",
+   "start": 17.58,
+   "end": 17.8,
+   "beat": 4
+  },
+  {
+   "w": "only",
+   "start": 17.82,
+   "end": 18.04,
+   "beat": 4
+  },
+  {
+   "w": "one.",
+   "start": 18.06,
+   "end": 18.74,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 18.76,
+   "end": 18.94,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 18.96,
+   "end": 19.08,
+   "beat": 5
+  },
+  {
+   "w": "customer",
+   "start": 19.02,
+   "end": 19.4,
+   "beat": 5
+  },
+  {
+   "w": "sees",
+   "start": 19.42,
+   "end": 19.72,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 19.74,
+   "end": 19.88,
+   "beat": 5
+  },
+  {
+   "w": "two",
+   "start": 19.9,
+   "end": 20.12,
+   "beat": 5
+  },
+  {
+   "w": "or",
+   "start": 20.14,
+   "end": 20.28,
+   "beat": 5
+  },
+  {
+   "w": "three",
+   "start": 20.3,
+   "end": 20.52,
+   "beat": 5
+  },
+  {
+   "w": "times",
+   "start": 20.54,
+   "end": 20.84,
+   "beat": 5
+  },
+  {
+   "w": "before",
+   "start": 20.86,
+   "end": 21.07,
+   "beat": 5
+  },
+  {
+   "w": "they",
+   "start": 21.09,
+   "end": 21.22,
+   "beat": 5
+  },
+  {
+   "w": "call.",
+   "start": 21.24,
+   "end": 22.03,
+   "beat": 5
+  },
+  {
+   "w": "A",
+   "start": 22.05,
+   "end": 22.17,
+   "beat": 5
+  },
+  {
+   "w": "search",
+   "start": 22.129,
+   "end": 22.429,
+   "beat": 5
+  },
+  {
+   "w": "result.",
+   "start": 22.449,
+   "end": 23.04,
+   "beat": 5
+  },
+  {
+   "w": "A",
+   "start": 23.06,
+   "end": 23.18,
+   "beat": 5
+  },
+  {
+   "w": "map.",
+   "start": 23.169,
+   "end": 23.69,
+   "beat": 5
+  },
+  {
+   "w": "A",
+   "start": 23.71,
+   "end": 23.869,
+   "beat": 5
+  },
+  {
+   "w": "page",
+   "start": 23.889,
+   "end": 24.029,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 24.049,
+   "end": 24.175,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 24.195,
+   "end": 24.325,
+   "beat": 5
+  },
+  {
+   "w": "own.",
+   "start": 24.345,
+   "end": 24.95,
+   "beat": 5
+  },
+  {
+   "w": "If",
+   "start": 24.97,
+   "end": 25.09,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 25.089,
+   "end": 25.209,
+   "beat": 6
+  },
+  {
+   "w": "hours",
+   "start": 25.189,
+   "end": 25.549,
+   "beat": 6
+  },
+  {
+   "w": "differ,",
+   "start": 25.569,
+   "end": 26.0,
+   "beat": 6
+  },
+  {
+   "w": "or",
+   "start": 26.02,
+   "end": 26.14,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 26.129,
+   "end": 26.249,
+   "beat": 6
+  },
+  {
+   "w": "phone",
+   "start": 26.26,
+   "end": 26.429,
+   "beat": 6
+  },
+  {
+   "w": "number",
+   "start": 26.449,
+   "end": 26.669,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 26.689,
+   "end": 26.829,
+   "beat": 6
+  },
+  {
+   "w": "old,",
+   "start": 26.849,
+   "end": 27.29,
+   "beat": 6
+  },
+  {
+   "w": "they",
+   "start": 27.31,
+   "end": 27.469,
+   "beat": 6
+  },
+  {
+   "w": "notice.",
+   "start": 27.489,
+   "end": 28.13,
+   "beat": 6
+  },
+  {
+   "w": "And",
+   "start": 28.15,
+   "end": 28.37,
+   "beat": 6
+  },
+  {
+   "w": "doubt",
+   "start": 28.39,
+   "end": 28.749,
+   "beat": 6
+  },
+  {
+   "w": "creeps",
+   "start": 28.769,
+   "end": 29.13,
+   "beat": 6
+  },
+  {
+   "w": "in.",
+   "start": 29.15,
+   "end": 29.73,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 29.75,
+   "end": 29.87,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 29.85,
+   "end": 30.49,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 30.51,
+   "end": 30.94,
+   "beat": 7
+  },
+  {
+   "w": "check",
+   "start": 30.96,
+   "end": 31.132,
+   "beat": 7
+  },
+  {
+   "w": "twice.",
+   "start": 31.152,
+   "end": 31.77,
+   "beat": 7
+  },
+  {
+   "w": "Make",
+   "start": 31.79,
+   "end": 31.932,
+   "beat": 7
+  },
+  {
+   "w": "sure",
+   "start": 31.952,
+   "end": 32.172,
+   "beat": 7
+  },
+  {
+   "w": "both",
+   "start": 32.192,
+   "end": 32.412,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 32.432,
+   "end": 32.775,
+   "beat": 7
+  },
+  {
+   "w": "agree.",
+   "start": 32.795,
+   "end": 33.33,
+   "beat": 7
+  },
+  {
+   "w": "Do",
+   "start": 33.35,
+   "end": 33.532,
+   "beat": 8
+  },
+  {
+   "w": "yours?",
+   "start": 33.552,
+   "end": 34.28,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 34.3,
+   "end": 34.42,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 34.4,
+   "end": 34.52,
+   "beat": 8
+  },
+  {
+   "w": "local",
+   "start": 34.512,
+   "end": 34.812,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 34.832,
+   "end": 35.372,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 35.392,
+   "end": 36.092,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 36.112,
+   "end": 36.332,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 36.352,
+   "end": 36.572,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 36.592,
+   "end": 37.23,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 37.25,
+   "end": 37.452,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 37.472,
+   "end": 37.612,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 37.632,
+   "end": 38.21,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 38.23,
+   "end": 38.35,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 38.37,
+   "end": 38.492,
+   "beat": 8
+  },
+  {
+   "w": "change",
+   "start": 38.512,
+   "end": 38.732,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 38.752,
+   "end": 38.892,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 38.912,
+   "end": 39.73,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 39.75,
+   "end": 40.59,
+   "beat": 8
+  },
+  {
+   "w": "prices",
+   "start": 40.61,
+   "end": 41.09,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 41.11,
+   "end": 41.27,
+   "beat": 8
+  },
+  {
+   "w": "photos",
+   "start": 41.29,
+   "end": 41.71,
+   "beat": 8
+  },
+  {
+   "w": "yourself,",
+   "start": 41.73,
+   "end": 42.34,
+   "beat": 8
+  },
+  {
+   "w": "any",
+   "start": 42.36,
+   "end": 42.63,
+   "beat": 8
+  },
+  {
+   "w": "time,",
+   "start": 42.65,
+   "end": 43.31,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 43.33,
+   "end": 43.49,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.51,
+   "end": 43.65,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 43.67,
+   "end": 44.05,
+   "beat": 8
+  },
+  {
+   "w": "Business",
+   "start": 44.07,
+   "end": 44.37,
+   "beat": 8
+  },
+  {
+   "w": "Profile",
+   "start": 44.39,
+   "end": 44.845,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 44.865,
+   "end": 45.37,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 45.39,
+   "end": 45.57,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 45.59,
+   "end": 46.36,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 46.38,
+   "end": 47.14,
+   "beat": 8
+  },
+  {
+   "w": "areas",
+   "start": 47.16,
+   "end": 47.635,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 47.655,
+   "end": 47.795,
+   "beat": 8
+  },
+  {
+   "w": "photos.",
+   "start": 47.815,
+   "end": 48.68,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.7,
+   "end": 49.9,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.26
+  },
+  {
+   "i": 1,
+   "start": 6.26,
+   "word0": 17,
+   "v": {},
+   "end": 8.49
+  },
+  {
+   "i": 2,
+   "start": 8.49,
+   "word0": 21,
+   "v": {},
+   "end": 9.46
+  },
+  {
+   "i": 3,
+   "start": 9.46,
+   "word0": 22,
+   "v": {},
+   "end": 16.48
+  },
+  {
+   "i": 4,
+   "start": 16.48,
+   "word0": 40,
+   "v": {},
+   "end": 18.76
+  },
+  {
+   "i": 5,
+   "start": 18.76,
+   "word0": 47,
+   "v": {},
+   "end": 24.97
+  },
+  {
+   "i": 6,
+   "start": 24.97,
+   "word0": 69,
+   "v": {},
+   "end": 29.75
+  },
+  {
+   "i": 7,
+   "start": 29.75,
+   "word0": 85,
+   "v": {},
+   "end": 33.35
+  },
+  {
+   "i": 8,
+   "start": 33.35,
+   "word0": 95,
+   "v": {},
+   "end": 50.73
+  }
+ ],
+ "hook": "Before choosing a local business, most people read reviews in more than one place. Myth or fact?",
+ "series": "Myth or fact",
+ "title": "They check twice",
+ "end": {}
+}

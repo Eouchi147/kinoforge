@@ -1,0 +1,967 @@
+{
+ "duration": 53.757,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.48,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.5,
+   "end": 1.62,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.58,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.82,
+   "end": 1.94,
+   "beat": 0
+  },
+  {
+   "w": "small",
+   "start": 1.9,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "tile",
+   "start": 2.14,
+   "end": 2.535,
+   "beat": 0
+  },
+  {
+   "w": "company.",
+   "start": 2.555,
+   "end": 3.15,
+   "beat": 0
+  },
+  {
+   "w": "Almost",
+   "start": 3.17,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 3.5,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "customer",
+   "start": 3.74,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 4.3,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "can",
+   "start": 4.94,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "you",
+   "start": 5.1,
+   "end": 5.22,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 5.24,
+   "end": 5.36,
+   "beat": 0
+  },
+  {
+   "w": "it",
+   "start": 5.34,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 5.5,
+   "end": 5.64,
+   "beat": 0
+  },
+  {
+   "w": "less?",
+   "start": 5.66,
+   "end": 6.25,
+   "beat": 0
+  },
+  {
+   "w": "What",
+   "start": 6.27,
+   "end": 6.39,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 6.39,
+   "end": 6.52,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 6.54,
+   "end": 6.68,
+   "beat": 0
+  },
+  {
+   "w": "say?",
+   "start": 6.7,
+   "end": 7.31,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 7.33,
+   "end": 7.6,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 7.62,
+   "end": 8.14,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 8.16,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.29,
+   "end": 8.41,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 8.415,
+   "end": 8.545,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 8.565,
+   "end": 8.72,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 8.74,
+   "end": 9.41,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 9.43,
+   "end": 9.84,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 9.86,
+   "end": 10.25,
+   "beat": 2
+  },
+  {
+   "w": "say",
+   "start": 10.27,
+   "end": 10.56,
+   "beat": 2
+  },
+  {
+   "w": "yes.",
+   "start": 10.58,
+   "end": 11.12,
+   "beat": 2
+  },
+  {
+   "w": "Easy.",
+   "start": 11.14,
+   "end": 12.02,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 12.04,
+   "end": 12.16,
+   "beat": 2
+  },
+  {
+   "w": "now",
+   "start": 12.18,
+   "end": 12.4,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 12.42,
+   "end": 12.56,
+   "beat": 2
+  },
+  {
+   "w": "real",
+   "start": 12.58,
+   "end": 12.8,
+   "beat": 2
+  },
+  {
+   "w": "price",
+   "start": 12.82,
+   "end": 13.2,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 13.22,
+   "end": 13.36,
+   "beat": 2
+  },
+  {
+   "w": "whatever",
+   "start": 13.38,
+   "end": 13.68,
+   "beat": 2
+  },
+  {
+   "w": "people",
+   "start": 13.7,
+   "end": 13.92,
+   "beat": 2
+  },
+  {
+   "w": "talk",
+   "start": 13.94,
+   "end": 14.16,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 14.18,
+   "end": 14.32,
+   "beat": 2
+  },
+  {
+   "w": "down",
+   "start": 14.34,
+   "end": 14.56,
+   "beat": 2
+  },
+  {
+   "w": "to.",
+   "start": 14.58,
+   "end": 15.21,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 15.23,
+   "end": 15.6,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 15.62,
+   "end": 16.25,
+   "beat": 3
+  },
+  {
+   "w": "say",
+   "start": 16.27,
+   "end": 16.756,
+   "beat": 3
+  },
+  {
+   "w": "no,",
+   "start": 16.776,
+   "end": 17.23,
+   "beat": 3
+  },
+  {
+   "w": "flat.",
+   "start": 17.25,
+   "end": 18.08,
+   "beat": 3
+  },
+  {
+   "w": "Firm.",
+   "start": 18.1,
+   "end": 18.82,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 18.84,
+   "end": 18.996,
+   "beat": 3
+  },
+  {
+   "w": "some",
+   "start": 19.016,
+   "end": 19.156,
+   "beat": 3
+  },
+  {
+   "w": "good",
+   "start": 19.176,
+   "end": 19.396,
+   "beat": 3
+  },
+  {
+   "w": "customers",
+   "start": 19.416,
+   "end": 19.876,
+   "beat": 3
+  },
+  {
+   "w": "simply",
+   "start": 19.896,
+   "end": 20.196,
+   "beat": 3
+  },
+  {
+   "w": "have",
+   "start": 20.216,
+   "end": 20.356,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 20.376,
+   "end": 20.496,
+   "beat": 3
+  },
+  {
+   "w": "smaller",
+   "start": 20.456,
+   "end": 20.756,
+   "beat": 3
+  },
+  {
+   "w": "budget.",
+   "start": 20.776,
+   "end": 21.55,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 21.57,
+   "end": 22.085,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 22.105,
+   "end": 22.63,
+   "beat": 4
+  },
+  {
+   "w": "keep",
+   "start": 22.65,
+   "end": 22.791,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.811,
+   "end": 22.931,
+   "beat": 4
+  },
+  {
+   "w": "price,",
+   "start": 22.936,
+   "end": 23.55,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 23.57,
+   "end": 23.791,
+   "beat": 4
+  },
+  {
+   "w": "change",
+   "start": 23.811,
+   "end": 24.066,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.086,
+   "end": 24.206,
+   "beat": 4
+  },
+  {
+   "w": "job.",
+   "start": 24.211,
+   "end": 24.74,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 24.76,
+   "end": 24.88,
+   "beat": 4
+  },
+  {
+   "w": "simpler",
+   "start": 24.851,
+   "end": 25.231,
+   "beat": 4
+  },
+  {
+   "w": "tile.",
+   "start": 25.251,
+   "end": 25.84,
+   "beat": 4
+  },
+  {
+   "w": "One",
+   "start": 25.86,
+   "end": 26.111,
+   "beat": 4
+  },
+  {
+   "w": "wall",
+   "start": 26.131,
+   "end": 26.511,
+   "beat": 4
+  },
+  {
+   "w": "less.",
+   "start": 26.531,
+   "end": 27.17,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 27.19,
+   "end": 27.311,
+   "beat": 4
+  },
+  {
+   "w": "same",
+   "start": 27.331,
+   "end": 27.631,
+   "beat": 4
+  },
+  {
+   "w": "care.",
+   "start": 27.651,
+   "end": 28.39,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 28.41,
+   "end": 28.591,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.611,
+   "end": 28.751,
+   "beat": 5
+  },
+  {
+   "w": "number",
+   "start": 28.771,
+   "end": 28.991,
+   "beat": 5
+  },
+  {
+   "w": "goes",
+   "start": 29.011,
+   "end": 29.311,
+   "beat": 5
+  },
+  {
+   "w": "down",
+   "start": 29.331,
+   "end": 29.551,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 29.571,
+   "end": 29.711,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 29.731,
+   "end": 29.871,
+   "beat": 5
+  },
+  {
+   "w": "reason.",
+   "start": 29.891,
+   "end": 30.56,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 30.58,
+   "end": 30.751,
+   "beat": 5
+  },
+  {
+   "w": "nobody",
+   "start": 30.771,
+   "end": 31.151,
+   "beat": 5
+  },
+  {
+   "w": "learns",
+   "start": 31.171,
+   "end": 31.551,
+   "beat": 5
+  },
+  {
+   "w": "that",
+   "start": 31.571,
+   "end": 31.711,
+   "beat": 5
+  },
+  {
+   "w": "asking",
+   "start": 31.731,
+   "end": 32.111,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 32.131,
+   "end": 32.251,
+   "beat": 5
+  },
+  {
+   "w": "enough.",
+   "start": 32.26,
+   "end": 32.92,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.94,
+   "end": 33.06,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 33.04,
+   "end": 33.76,
+   "beat": 6
+  },
+  {
+   "w": "do",
+   "start": 33.78,
+   "end": 34.111,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 34.131,
+   "end": 34.38,
+   "beat": 6
+  },
+  {
+   "w": "cut",
+   "start": 34.4,
+   "end": 34.671,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 34.691,
+   "end": 34.831,
+   "beat": 6
+  },
+  {
+   "w": "price.",
+   "start": 34.851,
+   "end": 35.43,
+   "beat": 6
+  },
+  {
+   "w": "Cut",
+   "start": 35.45,
+   "end": 35.666,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 35.686,
+   "end": 35.806,
+   "beat": 6
+  },
+  {
+   "w": "job",
+   "start": 35.811,
+   "end": 36.111,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 36.131,
+   "end": 36.271,
+   "beat": 6
+  },
+  {
+   "w": "fit",
+   "start": 36.291,
+   "end": 36.435,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 36.455,
+   "end": 36.575,
+   "beat": 6
+  },
+  {
+   "w": "budget.",
+   "start": 36.58,
+   "end": 37.35,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 37.37,
+   "end": 37.491,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 37.511,
+   "end": 37.691,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 37.711,
+   "end": 37.831,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 37.811,
+   "end": 38.23,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 38.25,
+   "end": 38.96,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 38.98,
+   "end": 39.1,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.08,
+   "end": 39.2,
+   "beat": 7
+  },
+  {
+   "w": "tile",
+   "start": 39.171,
+   "end": 39.631,
+   "beat": 7
+  },
+  {
+   "w": "company,",
+   "start": 39.651,
+   "end": 40.13,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 40.15,
+   "end": 40.751,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 40.771,
+   "end": 40.911,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 40.931,
+   "end": 41.311,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 41.331,
+   "end": 41.99,
+   "beat": 7
+  },
+  {
+   "w": "quotes",
+   "start": 42.01,
+   "end": 42.478,
+   "beat": 7
+  },
+  {
+   "w": "made",
+   "start": 42.498,
+   "end": 42.638,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 42.658,
+   "end": 42.778,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 42.738,
+   "end": 42.858,
+   "beat": 7
+  },
+  {
+   "w": "minute",
+   "start": 42.818,
+   "end": 43.118,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.138,
+   "end": 43.278,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 43.298,
+   "end": 43.438,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 43.458,
+   "end": 43.598,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.618,
+   "end": 43.838,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 43.858,
+   "end": 44.33,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.35,
+   "end": 44.558,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 44.578,
+   "end": 44.878,
+   "beat": 7
+  },
+  {
+   "w": "record",
+   "start": 44.898,
+   "end": 45.278,
+   "beat": 7
+  },
+  {
+   "w": "per",
+   "start": 45.298,
+   "end": 45.438,
+   "beat": 7
+  },
+  {
+   "w": "customer,",
+   "start": 45.458,
+   "end": 46.09,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 46.11,
+   "end": 46.318,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 46.338,
+   "end": 46.478,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 46.498,
+   "end": 46.638,
+   "beat": 7
+  },
+  {
+   "w": "asked",
+   "start": 46.658,
+   "end": 46.958,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 46.978,
+   "end": 47.198,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.218,
+   "end": 47.358,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 47.378,
+   "end": 47.518,
+   "beat": 7
+  },
+  {
+   "w": "price",
+   "start": 47.538,
+   "end": 47.918,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 47.938,
+   "end": 48.158,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 48.178,
+   "end": 48.318,
+   "beat": 7
+  },
+  {
+   "w": "was",
+   "start": 48.338,
+   "end": 48.478,
+   "beat": 7
+  },
+  {
+   "w": "quoted.",
+   "start": 48.498,
+   "end": 49.23,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.25,
+   "end": 50.45,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.33
+  },
+  {
+   "i": 1,
+   "start": 7.33,
+   "word0": 23,
+   "v": {},
+   "end": 9.43
+  },
+  {
+   "i": 2,
+   "start": 9.43,
+   "word0": 30,
+   "v": {},
+   "end": 15.23
+  },
+  {
+   "i": 3,
+   "start": 15.23,
+   "word0": 47,
+   "v": {},
+   "end": 21.57
+  },
+  {
+   "i": 4,
+   "start": 21.57,
+   "word0": 62,
+   "v": {},
+   "end": 28.41
+  },
+  {
+   "i": 5,
+   "start": 28.41,
+   "word0": 80,
+   "v": {},
+   "end": 32.94
+  },
+  {
+   "i": 6,
+   "start": 32.94,
+   "word0": 95,
+   "v": {},
+   "end": 37.37
+  },
+  {
+   "i": 7,
+   "start": 37.37,
+   "word0": 109,
+   "v": {},
+   "end": 50.957
+  }
+ ],
+ "hook": "An owner asks: I run a small tile company. Almost every customer asks: can you do it for less? What do I say?",
+ "series": "Owner asks",
+ "title": "Can you do it for less?",
+ "end": {}
+}

@@ -1,0 +1,889 @@
+{
+ "duration": 54.032,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.82,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.84,
+   "end": 1.62,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.64,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "design",
+   "start": 1.82,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "gardens.",
+   "start": 2.22,
+   "end": 3.03,
+   "beat": 0
+  },
+  {
+   "w": "People",
+   "start": 3.05,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "keep",
+   "start": 3.34,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "asking",
+   "start": 3.58,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 3.9,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "pick",
+   "start": 4.06,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "my",
+   "start": 4.3,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "brain,",
+   "start": 4.46,
+   "end": 4.99,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 5.01,
+   "end": 5.24,
+   "beat": 0
+  },
+  {
+   "w": "free.",
+   "start": 5.26,
+   "end": 5.95,
+   "beat": 0
+  },
+  {
+   "w": "Do",
+   "start": 5.97,
+   "end": 6.12,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 6.14,
+   "end": 6.28,
+   "beat": 0
+  },
+  {
+   "w": "charge",
+   "start": 6.3,
+   "end": 6.6,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 6.62,
+   "end": 6.76,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 6.78,
+   "end": 6.92,
+   "beat": 0
+  },
+  {
+   "w": "first",
+   "start": 6.94,
+   "end": 7.16,
+   "beat": 0
+  },
+  {
+   "w": "talk?",
+   "start": 7.18,
+   "end": 8.12,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 8.14,
+   "end": 8.497,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 8.517,
+   "end": 9.16,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 9.18,
+   "end": 9.378,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 9.398,
+   "end": 9.537,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 9.557,
+   "end": 9.777,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 9.797,
+   "end": 10.017,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 10.037,
+   "end": 11.06,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 11.08,
+   "end": 11.537,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 11.557,
+   "end": 12.15,
+   "beat": 2
+  },
+  {
+   "w": "free",
+   "start": 12.17,
+   "end": 12.4,
+   "beat": 2
+  },
+  {
+   "w": "advice,",
+   "start": 12.42,
+   "end": 12.89,
+   "beat": 2
+  },
+  {
+   "w": "whenever",
+   "start": 12.91,
+   "end": 13.458,
+   "beat": 2
+  },
+  {
+   "w": "asked.",
+   "start": 13.478,
+   "end": 14.23,
+   "beat": 2
+  },
+  {
+   "w": "Generous.",
+   "start": 14.25,
+   "end": 15.09,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 15.11,
+   "end": 15.297,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 15.317,
+   "end": 15.458,
+   "beat": 2
+  },
+  {
+   "w": "best",
+   "start": 15.478,
+   "end": 15.777,
+   "beat": 2
+  },
+  {
+   "w": "ideas",
+   "start": 15.797,
+   "end": 16.337,
+   "beat": 2
+  },
+  {
+   "w": "walk",
+   "start": 16.357,
+   "end": 16.65,
+   "beat": 2
+  },
+  {
+   "w": "out",
+   "start": 16.67,
+   "end": 16.79,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 16.795,
+   "end": 16.915,
+   "beat": 2
+  },
+  {
+   "w": "door.",
+   "start": 16.92,
+   "end": 17.7,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 17.72,
+   "end": 18.255,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 18.275,
+   "end": 18.79,
+   "beat": 3
+  },
+  {
+   "w": "charge",
+   "start": 18.81,
+   "end": 19.238,
+   "beat": 3
+  },
+  {
+   "w": "from",
+   "start": 19.258,
+   "end": 19.513,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 19.533,
+   "end": 19.653,
+   "beat": 3
+  },
+  {
+   "w": "first",
+   "start": 19.658,
+   "end": 19.958,
+   "beat": 3
+  },
+  {
+   "w": "minute.",
+   "start": 19.978,
+   "end": 20.73,
+   "beat": 3
+  },
+  {
+   "w": "Fair.",
+   "start": 20.75,
+   "end": 21.39,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 21.41,
+   "end": 21.53,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 21.51,
+   "end": 21.638,
+   "beat": 3
+  },
+  {
+   "w": "stranger",
+   "start": 21.658,
+   "end": 22.118,
+   "beat": 3
+  },
+  {
+   "w": "cannot",
+   "start": 22.138,
+   "end": 22.598,
+   "beat": 3
+  },
+  {
+   "w": "know",
+   "start": 22.618,
+   "end": 22.838,
+   "beat": 3
+  },
+  {
+   "w": "yet",
+   "start": 22.858,
+   "end": 23.065,
+   "beat": 3
+  },
+  {
+   "w": "what",
+   "start": 23.085,
+   "end": 23.215,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 23.235,
+   "end": 23.355,
+   "beat": 3
+  },
+  {
+   "w": "are",
+   "start": 23.36,
+   "end": 23.48,
+   "beat": 3
+  },
+  {
+   "w": "worth.",
+   "start": 23.485,
+   "end": 24.11,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 24.13,
+   "end": 24.598,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 24.618,
+   "end": 25.21,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 25.23,
+   "end": 25.46,
+   "beat": 4
+  },
+  {
+   "w": "free",
+   "start": 25.48,
+   "end": 25.798,
+   "beat": 4
+  },
+  {
+   "w": "first",
+   "start": 25.818,
+   "end": 26.118,
+   "beat": 4
+  },
+  {
+   "w": "call,",
+   "start": 26.138,
+   "end": 26.56,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 26.58,
+   "end": 26.915,
+   "beat": 4
+  },
+  {
+   "w": "edges.",
+   "start": 26.935,
+   "end": 27.71,
+   "beat": 4
+  },
+  {
+   "w": "Fifteen",
+   "start": 27.73,
+   "end": 28.105,
+   "beat": 4
+  },
+  {
+   "w": "minutes,",
+   "start": 28.125,
+   "end": 28.69,
+   "beat": 4
+  },
+  {
+   "w": "booked",
+   "start": 28.71,
+   "end": 29.078,
+   "beat": 4
+  },
+  {
+   "w": "online,",
+   "start": 29.098,
+   "end": 29.558,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 29.578,
+   "end": 29.81,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 29.83,
+   "end": 29.95,
+   "beat": 4
+  },
+  {
+   "w": "ends",
+   "start": 29.91,
+   "end": 30.118,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 30.138,
+   "end": 30.278,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 30.298,
+   "end": 30.418,
+   "beat": 4
+  },
+  {
+   "w": "written",
+   "start": 30.378,
+   "end": 30.76,
+   "beat": 4
+  },
+  {
+   "w": "quote.",
+   "start": 30.78,
+   "end": 31.53,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 31.55,
+   "end": 31.798,
+   "beat": 5
+  },
+  {
+   "w": "people",
+   "start": 31.818,
+   "end": 32.118,
+   "beat": 5
+  },
+  {
+   "w": "get",
+   "start": 32.138,
+   "end": 32.278,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 32.298,
+   "end": 32.438,
+   "beat": 5
+  },
+  {
+   "w": "real",
+   "start": 32.458,
+   "end": 32.655,
+   "beat": 5
+  },
+  {
+   "w": "taste.",
+   "start": 32.675,
+   "end": 33.05,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 33.07,
+   "end": 33.37,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 33.39,
+   "end": 33.69,
+   "beat": 5
+  },
+  {
+   "w": "full",
+   "start": 33.71,
+   "end": 33.98,
+   "beat": 5
+  },
+  {
+   "w": "plan",
+   "start": 34.0,
+   "end": 34.358,
+   "beat": 5
+  },
+  {
+   "w": "stays",
+   "start": 34.378,
+   "end": 34.778,
+   "beat": 5
+  },
+  {
+   "w": "what",
+   "start": 34.798,
+   "end": 34.928,
+   "beat": 5
+  },
+  {
+   "w": "they",
+   "start": 34.948,
+   "end": 35.078,
+   "beat": 5
+  },
+  {
+   "w": "pay",
+   "start": 35.098,
+   "end": 35.24,
+   "beat": 5
+  },
+  {
+   "w": "for.",
+   "start": 35.26,
+   "end": 35.97,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 35.99,
+   "end": 36.145,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 36.165,
+   "end": 36.84,
+   "beat": 6
+  },
+  {
+   "w": "give",
+   "start": 36.86,
+   "end": 37.04,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 37.06,
+   "end": 37.18,
+   "beat": 6
+  },
+  {
+   "w": "taste.",
+   "start": 37.135,
+   "end": 37.5,
+   "beat": 6
+  },
+  {
+   "w": "Sell",
+   "start": 37.52,
+   "end": 37.9,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 37.92,
+   "end": 38.305,
+   "beat": 6
+  },
+  {
+   "w": "meal.",
+   "start": 38.325,
+   "end": 39.06,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 39.08,
+   "end": 39.225,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 39.245,
+   "end": 39.425,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 39.445,
+   "end": 39.585,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 39.605,
+   "end": 40.15,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 40.17,
+   "end": 40.7,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 40.72,
+   "end": 40.84,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.82,
+   "end": 40.94,
+   "beat": 7
+  },
+  {
+   "w": "garden",
+   "start": 40.885,
+   "end": 41.265,
+   "beat": 7
+  },
+  {
+   "w": "designer,",
+   "start": 41.285,
+   "end": 41.89,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 41.91,
+   "end": 42.465,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 42.485,
+   "end": 42.625,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 42.645,
+   "end": 42.865,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 42.885,
+   "end": 43.58,
+   "beat": 7
+  },
+  {
+   "w": "online",
+   "start": 43.6,
+   "end": 44.18,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 44.2,
+   "end": 44.432,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 44.452,
+   "end": 44.592,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 44.612,
+   "end": 44.752,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 44.772,
+   "end": 45.072,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 45.092,
+   "end": 45.392,
+   "beat": 7
+  },
+  {
+   "w": "times,",
+   "start": 45.412,
+   "end": 46.02,
+   "beat": 7
+  },
+  {
+   "w": "each",
+   "start": 46.04,
+   "end": 46.29,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 46.31,
+   "end": 46.672,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 46.692,
+   "end": 46.912,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 46.932,
+   "end": 47.082,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.102,
+   "end": 47.232,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 47.252,
+   "end": 47.68,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.7,
+   "end": 47.872,
+   "beat": 7
+  },
+  {
+   "w": "quotes",
+   "start": 47.892,
+   "end": 48.352,
+   "beat": 7
+  },
+  {
+   "w": "made",
+   "start": 48.372,
+   "end": 48.592,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 48.612,
+   "end": 48.752,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 48.772,
+   "end": 48.892,
+   "beat": 7
+  },
+  {
+   "w": "minute.",
+   "start": 48.852,
+   "end": 49.51,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.53,
+   "end": 50.73,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 8.14
+  },
+  {
+   "i": 1,
+   "start": 8.14,
+   "word0": 22,
+   "v": {},
+   "end": 11.08
+  },
+  {
+   "i": 2,
+   "start": 11.08,
+   "word0": 29,
+   "v": {},
+   "end": 17.72
+  },
+  {
+   "i": 3,
+   "start": 17.72,
+   "word0": 44,
+   "v": {},
+   "end": 24.13
+  },
+  {
+   "i": 4,
+   "start": 24.13,
+   "word0": 62,
+   "v": {},
+   "end": 31.55
+  },
+  {
+   "i": 5,
+   "start": 31.55,
+   "word0": 81,
+   "v": {},
+   "end": 35.99
+  },
+  {
+   "i": 6,
+   "start": 35.99,
+   "word0": 96,
+   "v": {},
+   "end": 39.08
+  },
+  {
+   "i": 7,
+   "start": 39.08,
+   "word0": 104,
+   "v": {},
+   "end": 51.232
+  }
+ ],
+ "hook": "An owner asks: I design gardens. People keep asking to pick my brain, for free. Do I charge for the first talk?",
+ "series": "Owner asks",
+ "title": "Can I pick your brain?",
+ "end": {}
+}

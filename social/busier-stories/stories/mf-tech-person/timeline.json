@@ -1,0 +1,872 @@
+{
+ "duration": 57.031,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.78,
+   "end": 0.98,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 1.0,
+   "end": 1.82,
+   "beat": 0
+  },
+  {
+   "w": "Most",
+   "start": 1.84,
+   "end": 2.25,
+   "beat": 0
+  },
+  {
+   "w": "small",
+   "start": 2.27,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "businesses",
+   "start": 2.54,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "have",
+   "start": 3.18,
+   "end": 3.36,
+   "beat": 0
+  },
+  {
+   "w": "someone",
+   "start": 3.38,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 3.74,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "staff",
+   "start": 3.98,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 4.3,
+   "end": 4.425,
+   "beat": 0
+  },
+  {
+   "w": "their",
+   "start": 4.445,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "technology.",
+   "start": 4.62,
+   "end": 5.73,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 5.75,
+   "end": 5.965,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.985,
+   "end": 6.105,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 6.06,
+   "end": 6.62,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 6.64,
+   "end": 7.75,
+   "beat": 1
+  },
+  {
+   "w": "Myth.",
+   "start": 7.77,
+   "end": 8.78,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 8.8,
+   "end": 9.055,
+   "beat": 3
+  },
+  {
+   "w": "2021,",
+   "start": 9.075,
+   "end": 10.01,
+   "beat": 3
+  },
+  {
+   "w": "Statistics",
+   "start": 10.03,
+   "end": 10.655,
+   "beat": 3
+  },
+  {
+   "w": "Canada",
+   "start": 10.675,
+   "end": 11.135,
+   "beat": 3
+  },
+  {
+   "w": "asked",
+   "start": 11.155,
+   "end": 11.455,
+   "beat": 3
+  },
+  {
+   "w": "businesses",
+   "start": 11.475,
+   "end": 12.015,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 12.035,
+   "end": 12.19,
+   "beat": 3
+  },
+  {
+   "w": "five",
+   "start": 12.21,
+   "end": 12.495,
+   "beat": 3
+  },
+  {
+   "w": "or",
+   "start": 12.515,
+   "end": 12.655,
+   "beat": 3
+  },
+  {
+   "w": "more",
+   "start": 12.675,
+   "end": 12.895,
+   "beat": 3
+  },
+  {
+   "w": "employees.",
+   "start": 12.915,
+   "end": 13.91,
+   "beat": 3
+  },
+  {
+   "w": "Among",
+   "start": 13.93,
+   "end": 14.175,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 14.195,
+   "end": 14.39,
+   "beat": 3
+  },
+  {
+   "w": "small",
+   "start": 14.41,
+   "end": 14.655,
+   "beat": 3
+  },
+  {
+   "w": "ones,",
+   "start": 14.675,
+   "end": 15.3,
+   "beat": 3
+  },
+  {
+   "w": "7%",
+   "start": 15.32,
+   "end": 16.103,
+   "beat": 3
+  },
+  {
+   "w": "had",
+   "start": 16.123,
+   "end": 16.268,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.288,
+   "end": 16.408,
+   "beat": 3
+  },
+  {
+   "w": "technology",
+   "start": 16.363,
+   "end": 16.98,
+   "beat": 3
+  },
+  {
+   "w": "specialist.",
+   "start": 17.0,
+   "end": 18.02,
+   "beat": 3
+  },
+  {
+   "w": "Among",
+   "start": 18.04,
+   "end": 18.343,
+   "beat": 4
+  },
+  {
+   "w": "large",
+   "start": 18.363,
+   "end": 18.743,
+   "beat": 4
+  },
+  {
+   "w": "businesses,",
+   "start": 18.763,
+   "end": 19.53,
+   "beat": 4
+  },
+  {
+   "w": "just",
+   "start": 19.55,
+   "end": 19.783,
+   "beat": 4
+  },
+  {
+   "w": "over",
+   "start": 19.803,
+   "end": 20.103,
+   "beat": 4
+  },
+  {
+   "w": "half",
+   "start": 20.123,
+   "end": 20.455,
+   "beat": 4
+  },
+  {
+   "w": "did.",
+   "start": 20.475,
+   "end": 21.01,
+   "beat": 4
+  },
+  {
+   "w": "51%",
+   "start": 21.03,
+   "end": 22.23,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 22.6,
+   "end": 22.745,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 22.765,
+   "end": 22.91,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 22.93,
+   "end": 23.05,
+   "beat": 5
+  },
+  {
+   "w": "small",
+   "start": 23.005,
+   "end": 23.305,
+   "beat": 5
+  },
+  {
+   "w": "business,",
+   "start": 23.325,
+   "end": 23.82,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 23.84,
+   "end": 23.96,
+   "beat": 5
+  },
+  {
+   "w": "tech",
+   "start": 23.965,
+   "end": 24.345,
+   "beat": 5
+  },
+  {
+   "w": "person",
+   "start": 24.365,
+   "end": 24.745,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 24.765,
+   "end": 24.905,
+   "beat": 5
+  },
+  {
+   "w": "usually",
+   "start": 24.925,
+   "end": 25.305,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 25.325,
+   "end": 25.465,
+   "beat": 5
+  },
+  {
+   "w": "owner.",
+   "start": 25.485,
+   "end": 26.09,
+   "beat": 5
+  },
+  {
+   "w": "After",
+   "start": 26.11,
+   "end": 26.505,
+   "beat": 5
+  },
+  {
+   "w": "hours.",
+   "start": 26.525,
+   "end": 27.14,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 27.16,
+   "end": 27.305,
+   "beat": 6
+  },
+  {
+   "w": "website.",
+   "start": 27.325,
+   "end": 28.11,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 28.13,
+   "end": 28.265,
+   "beat": 6
+  },
+  {
+   "w": "passwords.",
+   "start": 28.285,
+   "end": 29.12,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 29.14,
+   "end": 29.26,
+   "beat": 6
+  },
+  {
+   "w": "booking",
+   "start": 29.245,
+   "end": 29.625,
+   "beat": 6
+  },
+  {
+   "w": "calendar.",
+   "start": 29.645,
+   "end": 30.46,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 30.48,
+   "end": 30.71,
+   "beat": 6
+  },
+  {
+   "w": "thing",
+   "start": 30.73,
+   "end": 30.87,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 30.89,
+   "end": 31.05,
+   "beat": 6
+  },
+  {
+   "w": "stopped",
+   "start": 31.07,
+   "end": 31.43,
+   "beat": 6
+  },
+  {
+   "w": "working",
+   "start": 31.45,
+   "end": 31.75,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 31.77,
+   "end": 31.99,
+   "beat": 6
+  },
+  {
+   "w": "Friday.",
+   "start": 32.01,
+   "end": 33.0,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 33.02,
+   "end": 33.14,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 33.13,
+   "end": 33.89,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 33.91,
+   "end": 34.15,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 34.17,
+   "end": 34.39,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 34.41,
+   "end": 34.63,
+   "beat": 7
+  },
+  {
+   "w": "need",
+   "start": 34.65,
+   "end": 34.87,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 34.89,
+   "end": 35.11,
+   "beat": 7
+  },
+  {
+   "w": "tech",
+   "start": 35.13,
+   "end": 35.51,
+   "beat": 7
+  },
+  {
+   "w": "person.",
+   "start": 35.53,
+   "end": 36.15,
+   "beat": 7
+  },
+  {
+   "w": "You",
+   "start": 36.17,
+   "end": 36.31,
+   "beat": 7
+  },
+  {
+   "w": "need",
+   "start": 36.33,
+   "end": 36.55,
+   "beat": 7
+  },
+  {
+   "w": "tools",
+   "start": 36.57,
+   "end": 37.03,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 37.05,
+   "end": 37.23,
+   "beat": 7
+  },
+  {
+   "w": "someone",
+   "start": 37.25,
+   "end": 37.6,
+   "beat": 7
+  },
+  {
+   "w": "looks",
+   "start": 37.62,
+   "end": 37.98,
+   "beat": 7
+  },
+  {
+   "w": "after",
+   "start": 38.0,
+   "end": 38.18,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 38.2,
+   "end": 38.32,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 38.33,
+   "end": 39.09,
+   "beat": 7
+  },
+  {
+   "w": "Which",
+   "start": 39.11,
+   "end": 39.39,
+   "beat": 8
+  },
+  {
+   "w": "tool",
+   "start": 39.41,
+   "end": 39.79,
+   "beat": 8
+  },
+  {
+   "w": "are",
+   "start": 39.81,
+   "end": 39.95,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 39.97,
+   "end": 40.19,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 40.21,
+   "end": 40.35,
+   "beat": 8
+  },
+  {
+   "w": "only",
+   "start": 40.37,
+   "end": 40.67,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 40.69,
+   "end": 40.9,
+   "beat": 8
+  },
+  {
+   "w": "who",
+   "start": 40.92,
+   "end": 41.04,
+   "beat": 8
+  },
+  {
+   "w": "knows",
+   "start": 41.045,
+   "end": 41.2,
+   "beat": 8
+  },
+  {
+   "w": "how",
+   "start": 41.22,
+   "end": 41.34,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 41.345,
+   "end": 41.465,
+   "beat": 8
+  },
+  {
+   "w": "fix?",
+   "start": 41.445,
+   "end": 42.51,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 42.53,
+   "end": 42.65,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 42.63,
+   "end": 42.75,
+   "beat": 8
+  },
+  {
+   "w": "small",
+   "start": 42.77,
+   "end": 43.07,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 43.09,
+   "end": 43.64,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 43.66,
+   "end": 44.35,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 44.37,
+   "end": 44.51,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 44.53,
+   "end": 44.83,
+   "beat": 8
+  },
+  {
+   "w": "system,",
+   "start": 44.85,
+   "end": 45.39,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 45.41,
+   "end": 45.79,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.81,
+   "end": 45.95,
+   "beat": 8
+  },
+  {
+   "w": "run",
+   "start": 45.97,
+   "end": 46.31,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 46.33,
+   "end": 46.51,
+   "beat": 8
+  },
+  {
+   "w": "you:",
+   "start": 46.53,
+   "end": 47.18,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.2,
+   "end": 47.396,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 47.416,
+   "end": 47.956,
+   "beat": 8
+  },
+  {
+   "w": "hosted",
+   "start": 47.976,
+   "end": 48.356,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.376,
+   "end": 48.516,
+   "beat": 8
+  },
+  {
+   "w": "looked",
+   "start": 48.536,
+   "end": 48.865,
+   "beat": 8
+  },
+  {
+   "w": "after,",
+   "start": 48.885,
+   "end": 49.32,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 49.34,
+   "end": 49.556,
+   "beat": 8
+  },
+  {
+   "w": "small",
+   "start": 49.576,
+   "end": 49.876,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 49.896,
+   "end": 50.356,
+   "beat": 8
+  },
+  {
+   "w": "changes",
+   "start": 50.376,
+   "end": 50.756,
+   "beat": 8
+  },
+  {
+   "w": "made",
+   "start": 50.776,
+   "end": 50.996,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 51.016,
+   "end": 51.156,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 51.176,
+   "end": 51.396,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 51.416,
+   "end": 51.555,
+   "beat": 8
+  },
+  {
+   "w": "request.",
+   "start": 51.575,
+   "end": 52.53,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 52.55,
+   "end": 53.75,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.75
+  },
+  {
+   "i": 1,
+   "start": 5.75,
+   "word0": 13,
+   "v": {},
+   "end": 7.77
+  },
+  {
+   "i": 2,
+   "start": 7.77,
+   "word0": 17,
+   "v": {},
+   "end": 8.8
+  },
+  {
+   "i": 3,
+   "start": 8.8,
+   "word0": 18,
+   "v": {},
+   "end": 18.04
+  },
+  {
+   "i": 4,
+   "start": 18.04,
+   "word0": 38,
+   "v": {},
+   "end": 22.6
+  },
+  {
+   "i": 5,
+   "start": 22.6,
+   "word0": 46,
+   "v": {},
+   "end": 27.16
+  },
+  {
+   "i": 6,
+   "start": 27.16,
+   "word0": 60,
+   "v": {},
+   "end": 33.02
+  },
+  {
+   "i": 7,
+   "start": 33.02,
+   "word0": 74,
+   "v": {},
+   "end": 39.11
+  },
+  {
+   "i": 8,
+   "start": 39.11,
+   "word0": 92,
+   "v": {},
+   "end": 54.231
+  }
+ ],
+ "hook": "Most small businesses have someone on staff for their technology. Myth or fact?",
+ "series": "Myth or fact",
+ "title": "The tech person",
+ "end": {}
+}

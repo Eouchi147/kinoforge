@@ -185,13 +185,13 @@ sameness rule) and add or update your row in the same push. State: script, voice
 
 | Id | Title | Series | Narrator | State | Features named in the ending |
 | --- | --- | --- | --- | --- | --- |
-| `zf-waiting-list` | Sorry, I am full | Zero to found | F | script | a website built for you, where every request is saved and sent to you, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
-| `zf-porch-pickup` | Where do I pick it up? | Zero to found | D | script | your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and paid at pickup: no card is taken online |
-| `fw-print-fonts` | Five fonts | Fix this website | A | script | a website built for you, with your services, your photos and your words, hosted and looked after |
-| `fw-cobbler-promises` | We are online! | Fix this website | F | script | a website built for you, a chat on it that answers day and night from your own information, and your Google Business Profile completed |
-| `mf-tech-person` | The tech person | Myth or fact | A | script | your website hosted and looked after, and small website changes made for you on request |
-| `mf-two-places` | They check twice | Myth or fact | F | script | your own website, where you change your hours, services, prices and photos yourself, any time, and your Google Business Profile completed, with services, hours, areas and photos |
-| `bn-104-thousand` | Other services | By the numbers | D | script | online booking with your real open times, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
-| `bn-13-thousand` | Thirteen thousand a year | By the numbers | F | script | a website built for you, your Google Business Profile completed, and every customer who books asked for a review after their appointment |
-| `oa-tile-discount` | Can you do it for less? | Owner asks | D | script | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
-| `oa-free-advice` | Can I pick your brain? | Owner asks | A | script | online booking with your real open times, each booking sent to your phone, and quotes made in a minute |
+| `zf-waiting-list` | Sorry, I am full | Zero to found | F | directed | a website built for you, where every request is saved and sent to you, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
+| `zf-porch-pickup` | Where do I pick it up? | Zero to found | D | directed | your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and paid at pickup: no card is taken online |
+| `fw-print-fonts` | Five fonts | Fix this website | A | directed | a website built for you, with your services, your photos and your words, hosted and looked after |
+| `fw-cobbler-promises` | We are online! | Fix this website | F | directed | a website built for you, a chat on it that answers day and night from your own information, and your Google Business Profile completed |
+| `mf-tech-person` | The tech person | Myth or fact | A | directed | your website hosted and looked after, and small website changes made for you on request |
+| `mf-two-places` | They check twice | Myth or fact | F | directed | your own website, where you change your hours, services, prices and photos yourself, any time, and your Google Business Profile completed, with services, hours, areas and photos |
+| `bn-104-thousand` | Other services | By the numbers | D | directed | online booking with your real open times, and every enquiry, booking and invoice on one card per customer, with reminders to follow up |
+| `bn-13-thousand` | Thirteen thousand a year | By the numbers | F | directed | a website built for you, your Google Business Profile completed, and every customer who books asked for a review after their appointment |
+| `oa-tile-discount` | Can you do it for less? | Owner asks | D | directed | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
+| `oa-free-advice` | Can I pick your brain? | Owner asks | A | directed | online booking with your real open times, each booking sent to your phone, and quotes made in a minute |

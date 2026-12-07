@@ -1,0 +1,326 @@
+{
+ "theme": "fix",
+ "allow": [
+  "Proffesional"
+ ],
+ "allowWhy": "the misspelled headline is the fault the narration names (\"a spelling mistake in the headline, in the word professional\"); it is fixed on screen two beats later",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "print"
+   },
+   "beat": 0,
+   "view": [
+    0.86,
+    330
+   ],
+   "down": "@makes",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 130,
+     "y": 505,
+     "size": 100,
+     "color": "#ff4d4d",
+     "rot": -0.03,
+     "maxW": 720
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "print"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    0.86,
+    330
+   ],
+   "view2": [
+    1.4,
+    300
+   ],
+   "zoom": "@A",
+   "cues": {
+    "typoT": "@professional"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      22,
+      106,
+      290,
+      54
+     ],
+     "at": "@headline"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "print",
+    "fix": "spell"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "fixAt": "@read",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      22,
+      106,
+      290,
+      54
+     ],
+     "at": "@ask",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "print",
+    "fixed": [
+     "spell"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Five",
+    0,
+    150,
+    0.9
+   ],
+   "cues": {
+    "fontsT": "@Five"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      366,
+      390,
+      250
+     ],
+     "at": "@colours"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "print",
+    "fixed": [
+     "spell"
+    ],
+    "fix": "fonts"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    150,
+    150,
+    0.1
+   ],
+   "fixAt": "@two",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      380,
+      390,
+      240
+     ],
+     "at": "@Calm",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "print",
+    "fixed": [
+     "spell",
+     "fonts"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@The",
+    150,
+    300,
+    0.9
+   ],
+   "cues": {
+    "wideT": "@everyone"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      712,
+      382,
+      196
+     ],
+     "at": "@stretched"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "print",
+    "fixed": [
+     "spell",
+     "fonts"
+    ],
+    "fix": "photos"
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    300,
+    300,
+    0.1
+   ],
+   "fixAt": "@crop",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      712,
+      382,
+      196
+     ],
+     "at": "@Never",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@your",
+   "to": "@first",
+   "key": [
+    "sample"
+   ],
+   "size": 84,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Would",
+    "@website"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you#2"
+    },
+    {
+     "from": "@with",
+     "to": "@words"
+    },
+    {
+     "from": "@hosted",
+     "to": "@after"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
