@@ -112,12 +112,12 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | Id | Title | Series | Narrator | State | Features named in the ending |
 | --- | --- | --- | --- | --- | --- |
 | `zf-answer-first` | Answer first | Zero to found | A | voicing | your own website, with a chat that answers day and night from your own information, and takes a message when it needs you |
-| `zf-same-name` | One name, everywhere | Zero to found | D | voicing | a website built for you, and your Google Business Profile completed, with services, hours, areas and photos, and checked against your website, so both say the same |
-| `fw-plumber-phone` | The number you cannot tap | Fix this website | F | voicing | a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take |
-| `fw-photographer-slideshow` | The slow slideshow | Fix this website | A | voicing | a custom website, built from a blank page for your business alone, with no template, from a fixed written quote |
+| `zf-same-name` | One name, everywhere | Zero to found | D | voicing | a website built for you, with your services, your photos and your words, your Google profile completed, and every request saved and sent to you |
+| `fw-plumber-area` | Which area? | Fix this website | F | voicing | a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take |
+| `fw-photographer-thumbnails` | Forty thumbnails | Fix this website | A | voicing | a custom website, built from a blank page for your business alone, with no template, from a fixed written quote |
 | `mf-first-year` | Gone in a year | Myth or fact | A | voicing | a fast website, your Google profile completed, and review requests, so your best customers speak for you |
 | `mf-under-five` | Fewer than five | Myth or fact | D | voicing | an AI receptionist that answers every call, online booking with your real open times, and every booking sent to your phone and your calendar |
 | `bn-105-thousand` | A hundred thousand new | By the numbers | F | voicing | your own website, where you change your hours, services, prices and photos yourself, any time, and your domain and content stay yours |
 | `bn-a-third` | A third of the economy | By the numbers | A | voicing | an AI receptionist that answers every call, books the work, and sends a summary and transcript of every call, right after it ends |
-| `oa-electrician-calls` | Answer on the job | Owner asks | F | voicing | that answers every call in your business's name, books the work, and puts the urgent ones through to you, day and night |
+| `oa-nails-booking` | Messages or online booking | Owner asks | F | voicing | online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar |
 | `oa-caterer-instagram` | Instagram or a website | Owner asks | D | voicing | your own website, where every request is saved and sent to you, and your customer list stays yours: deleted on request, never sold or shared |

@@ -1,0 +1,41 @@
+{
+ "id": "oa-nails-booking",
+ "title": "Messages or online booking",
+ "hook": "A nail studio owner asks: clients book by message. Should I switch to online booking?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a nail studio. Clients book by sending me messages. // Should I switch to online booking?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: keep the messages. It feels personal. But you answer at midnight, and double bookings happen."
+  },
+  {
+   "say": "Option two: a booking app with its own marketplace. Easy to start. But your studio sits beside every competitor."
+  },
+  {
+   "say": "Option three: booking on your own website. Your times, your prices, your clients."
+  },
+  {
+   "say": "Clients book while you work, and you both get it in writing."
+  },
+  {
+   "say": "And messages stay, for the questions that really need you."
+  },
+  {
+   "say": "The lesson: let people book while you work. Talk when it matters."
+  },
+  {
+   "say": "What should we answer next? For a nail studio, Busier is one system: online booking with your real open times, a confirmation email to your customer when they give their email address, and each booking sent to your phone and your calendar. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

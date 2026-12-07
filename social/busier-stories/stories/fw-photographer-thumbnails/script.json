@@ -1,0 +1,41 @@
+{
+ "id": "fw-photographer-thumbnails",
+ "title": "Forty thumbnails",
+ "hook": "This photographer takes beautiful pictures. On the website, you can barely see them.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This photographer takes beautiful pictures. On the website, you can barely see them. // Three fixes."
+  },
+  {
+   "say": "Problem one. Every photo is tiny. A wall of forty thumbnails."
+  },
+  {
+   "say": "Fix: six photos, large. Only the best ones."
+  },
+  {
+   "say": "Problem two. No prices anywhere. Only: contact for rates."
+  },
+  {
+   "say": "Fix: packages with starting prices, so the right clients write."
+  },
+  {
+   "say": "Problem three. The last post is from three years ago. // Is this studio still open?"
+  },
+  {
+   "say": "Fix: recent work on top, and no dates that go stale."
+  },
+  {
+   "say": "The lesson: show less, and show it bigger."
+  },
+  {
+   "say": "What does your website show first? For a photographer, Busier is one system: a custom website, built from a blank page for your business alone, with no template, from a fixed written quote. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

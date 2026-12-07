@@ -30,6 +30,8 @@ The six formats he approved: paper collage explainer, motion graphics, words on 
 
 ## The sameness rule (the reason this playbook exists)
 
+Before you write a script for a series, read the `script.json` of every earlier episode of that series (problems,
+questions, trades and opening lines must not repeat; 7 Dec 2026: four scripts repeated the samples and were rewritten).
 Before you build, open `stories/LEDGER.md` and write down, for the last five videos in your format (or the last five
 episodes): the opening image, the palette, the camera and transition grammar, how the lesson is staged, how the
 features are staged. Yours must differ from each of them in at least three of those five. Also:

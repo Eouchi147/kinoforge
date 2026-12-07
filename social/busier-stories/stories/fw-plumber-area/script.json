@@ -1,0 +1,41 @@
+{
+ "id": "fw-plumber-area",
+ "title": "Which area?",
+ "hook": "This plumber is good and busy. The website does not say where, or when, or what happens next.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This plumber does great work. The website makes people in a hurry give up. // Three fixes."
+  },
+  {
+   "say": "Problem one. It says: serving the area. // Which area?"
+  },
+  {
+   "say": "Fix: the towns you cover, by name."
+  },
+  {
+   "say": "Problem two. A pipe has burst. The page says: we reply within two business days."
+  },
+  {
+   "say": "Fix: say what to do right now. For an emergency, call this number, day or night."
+  },
+  {
+   "say": "Problem three. You send the form, and nothing happens. // Did it go through?"
+  },
+  {
+   "say": "Fix: a clear message. We got it, and here is when you will hear from us."
+  },
+  {
+   "say": "The lesson: a customer with a leak will not solve a puzzle first."
+  },
+  {
+   "say": "What happens after someone writes to you? For a plumber, Busier is one system: a website where every request is saved and sent to you, quotes and invoices, and an AI receptionist for the calls you cannot take. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
