@@ -60,6 +60,9 @@ typed below (the answer is now set large on the leather); the Busier headline sa
   boot." read mostly from their cream lower halves.
 - Not checked by ear: tone and pacing of the voice (the recognizer heard every word; it wrote 1912 as digits).
 
+## Render
+Run 47817724531 (7 Dec 2026), 55.7 s, speech report 96%. Looked at 18 frames of the finished file: as on the stills, captions clear of all lettering.
+
 ## Re-render
 Stills: `node <ahstills> bean-boots --times 0,5.3,19.2,25.5 --out DIR --w 540 --h 960` from the repository root.
 On GitHub: push a queue file with `bean-boots`.

@@ -1,0 +1,989 @@
+{
+ "duration": 56.773,
+ "words": [
+  {
+   "w": "In",
+   "start": 0.27,
+   "end": 0.39,
+   "beat": 0
+  },
+  {
+   "w": "Mumbai,",
+   "start": 0.38,
+   "end": 1.31,
+   "beat": 0
+  },
+  {
+   "w": "5,000",
+   "start": 1.33,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "lunch",
+   "start": 2.14,
+   "end": 2.46,
+   "beat": 0
+  },
+  {
+   "w": "carriers",
+   "start": 2.48,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "once",
+   "start": 2.94,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "delivered",
+   "start": 3.18,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "200,000",
+   "start": 3.82,
+   "end": 4.62,
+   "beat": 0
+  },
+  {
+   "w": "home",
+   "start": 4.64,
+   "end": 4.82,
+   "beat": 0
+  },
+  {
+   "w": "cooked",
+   "start": 4.84,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "lunches",
+   "start": 5.18,
+   "end": 5.56,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 5.58,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "day,",
+   "start": 5.74,
+   "end": 6.07,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 6.09,
+   "end": 6.21,
+   "beat": 0
+  },
+  {
+   "w": "almost",
+   "start": 6.22,
+   "end": 6.6,
+   "beat": 0
+  },
+  {
+   "w": "never",
+   "start": 6.62,
+   "end": 6.84,
+   "beat": 0
+  },
+  {
+   "w": "lost",
+   "start": 6.86,
+   "end": 7.16,
+   "beat": 0
+  },
+  {
+   "w": "one.",
+   "start": 7.18,
+   "end": 7.8,
+   "beat": 0
+  },
+  {
+   "w": "They",
+   "start": 7.82,
+   "end": 7.94,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 7.932,
+   "end": 8.072,
+   "beat": 1
+  },
+  {
+   "w": "called",
+   "start": 8.092,
+   "end": 8.42,
+   "beat": 1
+  },
+  {
+   "w": "dabbawalas.",
+   "start": 8.44,
+   "end": 9.47,
+   "beat": 1
+  },
+  {
+   "w": "They",
+   "start": 9.49,
+   "end": 9.672,
+   "beat": 1
+  },
+  {
+   "w": "began",
+   "start": 9.692,
+   "end": 9.912,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 9.932,
+   "end": 10.152,
+   "beat": 1
+  },
+  {
+   "w": "1890,",
+   "start": 10.172,
+   "end": 10.91,
+   "beat": 1
+  },
+  {
+   "w": "with",
+   "start": 10.93,
+   "end": 11.112,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 11.132,
+   "end": 11.352,
+   "beat": 1
+  },
+  {
+   "w": "customer.",
+   "start": 11.372,
+   "end": 12.24,
+   "beat": 1
+  },
+  {
+   "w": "A",
+   "start": 12.26,
+   "end": 12.38,
+   "beat": 2
+  },
+  {
+   "w": "lunch",
+   "start": 12.332,
+   "end": 12.712,
+   "beat": 2
+  },
+  {
+   "w": "leaves",
+   "start": 12.732,
+   "end": 12.952,
+   "beat": 2
+  },
+  {
+   "w": "home",
+   "start": 12.972,
+   "end": 13.112,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 13.132,
+   "end": 13.272,
+   "beat": 2
+  },
+  {
+   "w": "bicycle,",
+   "start": 13.292,
+   "end": 13.97,
+   "beat": 2
+  },
+  {
+   "w": "then",
+   "start": 13.99,
+   "end": 14.232,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 14.252,
+   "end": 14.392,
+   "beat": 2
+  },
+  {
+   "w": "train,",
+   "start": 14.412,
+   "end": 14.84,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 14.86,
+   "end": 14.98,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.972,
+   "end": 15.092,
+   "beat": 2
+  },
+  {
+   "w": "crate",
+   "start": 15.052,
+   "end": 15.352,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 15.372,
+   "end": 15.56,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 15.58,
+   "end": 15.7,
+   "beat": 2
+  },
+  {
+   "w": "carrier's",
+   "start": 15.612,
+   "end": 15.992,
+   "beat": 2
+  },
+  {
+   "w": "head.",
+   "start": 16.012,
+   "end": 16.63,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 16.65,
+   "end": 16.809,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 16.829,
+   "end": 16.99,
+   "beat": 3
+  },
+  {
+   "w": "carries",
+   "start": 17.01,
+   "end": 17.289,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 17.309,
+   "end": 17.449,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.469,
+   "end": 17.609,
+   "beat": 3
+  },
+  {
+   "w": "whole",
+   "start": 17.629,
+   "end": 17.749,
+   "beat": 3
+  },
+  {
+   "w": "way.",
+   "start": 17.66,
+   "end": 18.32,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 18.34,
+   "end": 18.46,
+   "beat": 3
+  },
+  {
+   "w": "short",
+   "start": 18.429,
+   "end": 18.729,
+   "beat": 3
+  },
+  {
+   "w": "code",
+   "start": 18.749,
+   "end": 19.049,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 19.069,
+   "end": 19.209,
+   "beat": 3
+  },
+  {
+   "w": "each",
+   "start": 19.229,
+   "end": 19.449,
+   "beat": 3
+  },
+  {
+   "w": "box",
+   "start": 19.469,
+   "end": 19.849,
+   "beat": 3
+  },
+  {
+   "w": "names",
+   "start": 19.869,
+   "end": 20.169,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 20.189,
+   "end": 20.329,
+   "beat": 3
+  },
+  {
+   "w": "station,",
+   "start": 20.349,
+   "end": 20.89,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 20.91,
+   "end": 21.049,
+   "beat": 3
+  },
+  {
+   "w": "building,",
+   "start": 21.069,
+   "end": 21.689,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 21.709,
+   "end": 21.94,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 21.96,
+   "end": 22.08,
+   "beat": 3
+  },
+  {
+   "w": "floor.",
+   "start": 22.029,
+   "end": 22.74,
+   "beat": 3
+  },
+  {
+   "w": "At",
+   "start": 22.76,
+   "end": 22.889,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.909,
+   "end": 23.029,
+   "beat": 4
+  },
+  {
+   "w": "station,",
+   "start": 22.989,
+   "end": 23.74,
+   "beat": 4
+  },
+  {
+   "w": "crates",
+   "start": 23.76,
+   "end": 24.161,
+   "beat": 4
+  },
+  {
+   "w": "are",
+   "start": 24.181,
+   "end": 24.301,
+   "beat": 4
+  },
+  {
+   "w": "loaded",
+   "start": 24.261,
+   "end": 24.561,
+   "beat": 4
+  },
+  {
+   "w": "onto",
+   "start": 24.581,
+   "end": 24.801,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.821,
+   "end": 24.941,
+   "beat": 4
+  },
+  {
+   "w": "train",
+   "start": 24.901,
+   "end": 25.201,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 25.221,
+   "end": 25.361,
+   "beat": 4
+  },
+  {
+   "w": "under",
+   "start": 25.381,
+   "end": 25.761,
+   "beat": 4
+  },
+  {
+   "w": "40",
+   "start": 25.781,
+   "end": 26.081,
+   "beat": 4
+  },
+  {
+   "w": "seconds.",
+   "start": 26.101,
+   "end": 26.89,
+   "beat": 4
+  },
+  {
+   "w": "By",
+   "start": 26.91,
+   "end": 27.041,
+   "beat": 4
+  },
+  {
+   "w": "evening,",
+   "start": 27.061,
+   "end": 27.71,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 27.73,
+   "end": 27.85,
+   "beat": 4
+  },
+  {
+   "w": "empty",
+   "start": 27.781,
+   "end": 28.161,
+   "beat": 4
+  },
+  {
+   "w": "box",
+   "start": 28.181,
+   "end": 28.481,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 28.501,
+   "end": 28.641,
+   "beat": 4
+  },
+  {
+   "w": "back",
+   "start": 28.661,
+   "end": 28.881,
+   "beat": 4
+  },
+  {
+   "w": "home.",
+   "start": 28.901,
+   "end": 29.53,
+   "beat": 4
+  },
+  {
+   "w": "Harvard",
+   "start": 29.55,
+   "end": 29.841,
+   "beat": 5
+  },
+  {
+   "w": "Business",
+   "start": 29.861,
+   "end": 30.19,
+   "beat": 5
+  },
+  {
+   "w": "School",
+   "start": 30.21,
+   "end": 30.561,
+   "beat": 5
+  },
+  {
+   "w": "studied",
+   "start": 30.581,
+   "end": 30.801,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 30.821,
+   "end": 30.961,
+   "beat": 5
+  },
+  {
+   "w": "system.",
+   "start": 30.981,
+   "end": 31.57,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 31.59,
+   "end": 31.71,
+   "beat": 5
+  },
+  {
+   "w": "case",
+   "start": 31.668,
+   "end": 31.968,
+   "beat": 5
+  },
+  {
+   "w": "study's",
+   "start": 31.988,
+   "end": 32.368,
+   "beat": 5
+  },
+  {
+   "w": "subtitle:",
+   "start": 32.388,
+   "end": 33.21,
+   "beat": 5
+  },
+  {
+   "w": "On",
+   "start": 33.23,
+   "end": 33.42,
+   "beat": 5
+  },
+  {
+   "w": "time",
+   "start": 33.44,
+   "end": 33.728,
+   "beat": 5
+  },
+  {
+   "w": "delivery,",
+   "start": 33.748,
+   "end": 34.48,
+   "beat": 5
+  },
+  {
+   "w": "every",
+   "start": 34.5,
+   "end": 34.82,
+   "beat": 5
+  },
+  {
+   "w": "time.",
+   "start": 34.84,
+   "end": 35.69,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 35.71,
+   "end": 35.83,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 35.828,
+   "end": 36.46,
+   "beat": 6
+  },
+  {
+   "w": "nothing",
+   "start": 36.48,
+   "end": 36.928,
+   "beat": 6
+  },
+  {
+   "w": "gets",
+   "start": 36.948,
+   "end": 37.248,
+   "beat": 6
+  },
+  {
+   "w": "lost",
+   "start": 37.268,
+   "end": 37.648,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 37.668,
+   "end": 37.888,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 37.908,
+   "end": 38.208,
+   "beat": 6
+  },
+  {
+   "w": "hand",
+   "start": 38.228,
+   "end": 38.54,
+   "beat": 6
+  },
+  {
+   "w": "follows",
+   "start": 38.56,
+   "end": 39.008,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 39.028,
+   "end": 39.328,
+   "beat": 6
+  },
+  {
+   "w": "system.",
+   "start": 39.348,
+   "end": 40.26,
+   "beat": 6
+  },
+  {
+   "w": "How",
+   "start": 40.28,
+   "end": 40.4,
+   "beat": 7
+  },
+  {
+   "w": "many",
+   "start": 40.379,
+   "end": 40.599,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 40.619,
+   "end": 41.079,
+   "beat": 7
+  },
+  {
+   "w": "get",
+   "start": 41.099,
+   "end": 41.239,
+   "beat": 7
+  },
+  {
+   "w": "lost",
+   "start": 41.259,
+   "end": 41.559,
+   "beat": 7
+  },
+  {
+   "w": "between",
+   "start": 41.579,
+   "end": 41.99,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.01,
+   "end": 42.13,
+   "beat": 7
+  },
+  {
+   "w": "phone",
+   "start": 42.059,
+   "end": 42.439,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 42.459,
+   "end": 42.599,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.619,
+   "end": 42.839,
+   "beat": 7
+  },
+  {
+   "w": "calendar?",
+   "start": 42.859,
+   "end": 43.74,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 43.76,
+   "end": 44.359,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 44.379,
+   "end": 44.519,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 44.539,
+   "end": 44.839,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 44.859,
+   "end": 45.52,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 45.54,
+   "end": 45.66,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 45.659,
+   "end": 46.039,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 46.059,
+   "end": 46.679,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 46.699,
+   "end": 46.839,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 46.859,
+   "end": 47.159,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 47.179,
+   "end": 47.319,
+   "beat": 7
+  },
+  {
+   "w": "call,",
+   "start": 47.339,
+   "end": 47.85,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 47.87,
+   "end": 48.065,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 48.085,
+   "end": 48.305,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 48.325,
+   "end": 48.445,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 48.405,
+   "end": 48.545,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 48.565,
+   "end": 49.16,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 49.18,
+   "end": 49.425,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 49.445,
+   "end": 49.665,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 49.685,
+   "end": 50.145,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 50.165,
+   "end": 50.385,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 50.405,
+   "end": 50.525,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 50.485,
+   "end": 50.625,
+   "beat": 7
+  },
+  {
+   "w": "phone",
+   "start": 50.645,
+   "end": 50.945,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 50.965,
+   "end": 51.185,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 51.205,
+   "end": 51.345,
+   "beat": 7
+  },
+  {
+   "w": "calendar.",
+   "start": 51.365,
+   "end": 52.19,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 52.21,
+   "end": 53.41,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": ""
+   },
+   "end": 7.82
+  },
+  {
+   "i": 1,
+   "start": 7.82,
+   "word0": 18,
+   "v": {
+    "show": ""
+   },
+   "end": 12.26
+  },
+  {
+   "i": 2,
+   "start": 12.26,
+   "word0": 29,
+   "v": {
+    "show": ""
+   },
+   "end": 16.65
+  },
+  {
+   "i": 3,
+   "start": 16.65,
+   "word0": 45,
+   "v": {
+    "show": ""
+   },
+   "end": 22.76
+  },
+  {
+   "i": 4,
+   "start": 22.76,
+   "word0": 66,
+   "v": {
+    "show": ""
+   },
+   "end": 29.55
+  },
+  {
+   "i": 5,
+   "start": 29.55,
+   "word0": 87,
+   "v": {
+    "show": ""
+   },
+   "end": 35.71
+  },
+  {
+   "i": 6,
+   "start": 35.71,
+   "word0": 102,
+   "v": {
+    "show": ""
+   },
+   "end": 40.28
+  },
+  {
+   "i": 7,
+   "start": 40.28,
+   "word0": 113,
+   "v": {
+    "show": ""
+   },
+   "end": 53.973
+  }
+ ],
+ "hook": "In Mumbai, 5,000 lunch carriers once delivered 200,000 home cooked lunches a day, and almost never lost one.",
+ "series": "",
+ "title": "The lunch relay",
+ "end": {}
+}
