@@ -1,0 +1,649 @@
+{
+ "lines": [
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Hi, you've reached Fieldstone Landscapes. I'm the AI assistant, and this call is recorded. How can I help?",
+   "lang": "en",
+   "file": "audio/dialogue/line0.mp3",
+   "dur": 6.609,
+   "words": [
+    {
+     "w": "Hi,",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "you've",
+     "start": 0.62,
+     "end": 0.92
+    },
+    {
+     "w": "reached",
+     "start": 0.92,
+     "end": 1.16
+    },
+    {
+     "w": "Fieldstone",
+     "start": 1.16,
+     "end": 1.62
+    },
+    {
+     "w": "landscapes.",
+     "start": 1.62,
+     "end": 2.06
+    },
+    {
+     "w": "I'm",
+     "start": 2.88,
+     "end": 3.02
+    },
+    {
+     "w": "the",
+     "start": 3.02,
+     "end": 3.1
+    },
+    {
+     "w": "AI",
+     "start": 3.1,
+     "end": 3.3
+    },
+    {
+     "w": "assistant",
+     "start": 3.3,
+     "end": 3.76
+    },
+    {
+     "w": "and",
+     "start": 3.76,
+     "end": 4.16
+    },
+    {
+     "w": "this",
+     "start": 4.16,
+     "end": 4.32
+    },
+    {
+     "w": "call",
+     "start": 4.32,
+     "end": 4.56
+    },
+    {
+     "w": "is",
+     "start": 4.56,
+     "end": 4.76
+    },
+    {
+     "w": "recorded.",
+     "start": 4.76,
+     "end": 5.04
+    },
+    {
+     "w": "How",
+     "start": 5.88,
+     "end": 5.92
+    },
+    {
+     "w": "can",
+     "start": 5.92,
+     "end": 6.06
+    },
+    {
+     "w": "I",
+     "start": 6.06,
+     "end": 6.18
+    },
+    {
+     "w": "help?",
+     "start": 6.18,
+     "end": 6.36
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Hi. I'd like a quote for a new stone patio, about twelve by sixteen.",
+   "lang": "en",
+   "file": "audio/dialogue/line1.mp3",
+   "dur": 3.709,
+   "words": [
+    {
+     "w": "Hi,",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "I'd",
+     "start": 0.76,
+     "end": 0.88
+    },
+    {
+     "w": "like",
+     "start": 0.88,
+     "end": 0.96
+    },
+    {
+     "w": "a",
+     "start": 0.96,
+     "end": 1.1
+    },
+    {
+     "w": "quote",
+     "start": 1.1,
+     "end": 1.26
+    },
+    {
+     "w": "for",
+     "start": 1.26,
+     "end": 1.46
+    },
+    {
+     "w": "a",
+     "start": 1.46,
+     "end": 1.52
+    },
+    {
+     "w": "new",
+     "start": 1.52,
+     "end": 1.62
+    },
+    {
+     "w": "Stone",
+     "start": 1.62,
+     "end": 1.84
+    },
+    {
+     "w": "patio,",
+     "start": 1.84,
+     "end": 2.1
+    },
+    {
+     "w": "about",
+     "start": 2.52,
+     "end": 2.66
+    },
+    {
+     "w": "12",
+     "start": 2.66,
+     "end": 2.94
+    },
+    {
+     "w": "by",
+     "start": 2.94,
+     "end": 3.18
+    },
+    {
+     "w": "16.",
+     "start": 3.18,
+     "end": 3.42
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "We can do that. The first step is a free measuring visit. Are you free Tuesday afternoon?",
+   "lang": "en",
+   "file": "audio/dialogue/line2.mp3",
+   "dur": 5.721,
+   "words": [
+    {
+     "w": "We",
+     "start": 0.0,
+     "end": 0.1
+    },
+    {
+     "w": "can",
+     "start": 0.1,
+     "end": 0.24
+    },
+    {
+     "w": "do",
+     "start": 0.24,
+     "end": 0.38
+    },
+    {
+     "w": "that.",
+     "start": 0.38,
+     "end": 0.64
+    },
+    {
+     "w": "The",
+     "start": 1.38,
+     "end": 1.42
+    },
+    {
+     "w": "first",
+     "start": 1.42,
+     "end": 1.64
+    },
+    {
+     "w": "step",
+     "start": 1.64,
+     "end": 1.94
+    },
+    {
+     "w": "is",
+     "start": 1.94,
+     "end": 2.16
+    },
+    {
+     "w": "a",
+     "start": 2.16,
+     "end": 2.26
+    },
+    {
+     "w": "free",
+     "start": 2.26,
+     "end": 2.48
+    },
+    {
+     "w": "measuring",
+     "start": 2.48,
+     "end": 2.78
+    },
+    {
+     "w": "visit.",
+     "start": 2.78,
+     "end": 3.24
+    },
+    {
+     "w": "Are",
+     "start": 4.14,
+     "end": 4.26
+    },
+    {
+     "w": "you",
+     "start": 4.26,
+     "end": 4.38
+    },
+    {
+     "w": "free",
+     "start": 4.38,
+     "end": 4.56
+    },
+    {
+     "w": "Tuesday",
+     "start": 4.56,
+     "end": 4.84
+    },
+    {
+     "w": "afternoon?",
+     "start": 4.84,
+     "end": 5.32
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Tuesday works. After three?",
+   "lang": "en",
+   "file": "audio/dialogue/line3.mp3",
+   "dur": 1.881,
+   "words": [
+    {
+     "w": "Tuesday",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "works.",
+     "start": 0.32,
+     "end": 0.6
+    },
+    {
+     "w": "After",
+     "start": 1.24,
+     "end": 1.34
+    },
+    {
+     "w": "three...",
+     "start": 1.34,
+     "end": 1.82
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Tuesday at four is open. Can I get your name and the address?",
+   "lang": "en",
+   "file": "audio/dialogue/line4.mp3",
+   "dur": 3.318,
+   "words": [
+    {
+     "w": "Tuesday",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "at",
+     "start": 0.32,
+     "end": 0.46
+    },
+    {
+     "w": "4",
+     "start": 0.46,
+     "end": 0.62
+    },
+    {
+     "w": "is",
+     "start": 0.62,
+     "end": 0.82
+    },
+    {
+     "w": "open.",
+     "start": 0.82,
+     "end": 1.06
+    },
+    {
+     "w": "Can",
+     "start": 1.8,
+     "end": 1.82
+    },
+    {
+     "w": "I",
+     "start": 1.82,
+     "end": 1.94
+    },
+    {
+     "w": "get",
+     "start": 1.94,
+     "end": 2.08
+    },
+    {
+     "w": "your",
+     "start": 2.08,
+     "end": 2.22
+    },
+    {
+     "w": "name",
+     "start": 2.22,
+     "end": 2.42
+    },
+    {
+     "w": "in",
+     "start": 2.42,
+     "end": 2.56
+    },
+    {
+     "w": "the",
+     "start": 2.56,
+     "end": 2.64
+    },
+    {
+     "w": "address?",
+     "start": 2.64,
+     "end": 2.86
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Marc Dubois, 9 Birch Crescent.",
+   "lang": "en",
+   "file": "audio/dialogue/line5.mp3",
+   "dur": 2.508,
+   "words": [
+    {
+     "w": "Mark",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "w": "Dubois,",
+     "start": 0.18,
+     "end": 0.58
+    },
+    {
+     "w": "9",
+     "start": 0.84,
+     "end": 1.2
+    },
+    {
+     "w": "Birch",
+     "start": 1.2,
+     "end": 1.76
+    },
+    {
+     "w": "Crescent.",
+     "start": 1.76,
+     "end": 2.18
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "And the best number for you?",
+   "lang": "en",
+   "file": "audio/dialogue/line6.mp3",
+   "dur": 1.489,
+   "words": [
+    {
+     "w": "And",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "the",
+     "start": 0.16,
+     "end": 0.26
+    },
+    {
+     "w": "best",
+     "start": 0.26,
+     "end": 0.44
+    },
+    {
+     "w": "number",
+     "start": 0.44,
+     "end": 0.72
+    },
+    {
+     "w": "for",
+     "start": 0.72,
+     "end": 0.94
+    },
+    {
+     "w": "you?",
+     "start": 0.94,
+     "end": 1.12
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "905 555 0117.",
+   "lang": "en",
+   "file": "audio/dialogue/line7.mp3",
+   "dur": 3.239,
+   "words": [
+    {
+     "w": "905",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "w": "-5550",
+     "start": 0.38,
+     "end": 1.88
+    },
+    {
+     "w": "-1117",
+     "start": 1.88,
+     "end": 3.06
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Thanks, Marc. A patio quote visit, Tuesday at four, at 9 Birch Crescent. Shall I book it?",
+   "lang": "en",
+   "file": "audio/dialogue/line8.mp3",
+   "dur": 6.687,
+   "words": [
+    {
+     "w": "Thanks,",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "w": "Mark.",
+     "start": 0.36,
+     "end": 0.46
+    },
+    {
+     "w": "A",
+     "start": 1.26,
+     "end": 1.26
+    },
+    {
+     "w": "patio",
+     "start": 1.26,
+     "end": 1.5
+    },
+    {
+     "w": "quote",
+     "start": 1.5,
+     "end": 1.86
+    },
+    {
+     "w": "visit,",
+     "start": 1.86,
+     "end": 2.18
+    },
+    {
+     "w": "Tuesday",
+     "start": 2.7,
+     "end": 2.9
+    },
+    {
+     "w": "at",
+     "start": 2.9,
+     "end": 3.24
+    },
+    {
+     "w": "4",
+     "start": 3.24,
+     "end": 3.44
+    },
+    {
+     "w": "at",
+     "start": 3.44,
+     "end": 4.02
+    },
+    {
+     "w": "9",
+     "start": 4.02,
+     "end": 4.28
+    },
+    {
+     "w": "Birch",
+     "start": 4.28,
+     "end": 4.58
+    },
+    {
+     "w": "Crescent.",
+     "start": 4.58,
+     "end": 4.88
+    },
+    {
+     "w": "Shall",
+     "start": 5.68,
+     "end": 5.94
+    },
+    {
+     "w": "I",
+     "start": 5.94,
+     "end": 6.12
+    },
+    {
+     "w": "book",
+     "start": 6.12,
+     "end": 6.26
+    },
+    {
+     "w": "it?",
+     "start": 6.26,
+     "end": 6.44
+    },
+    {
+     "w": "Good.",
+     "start": 6.44,
+     "end": 6.5
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Yes, please.",
+   "lang": "en",
+   "file": "audio/dialogue/line9.mp3",
+   "dur": 1.489,
+   "words": [
+    {
+     "w": "Yes,",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "please.",
+     "start": 0.5,
+     "end": 0.68
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Done. It's booked. Have a good evening!",
+   "lang": "en",
+   "file": "audio/dialogue/line10.mp3",
+   "dur": 2.429,
+   "words": [
+    {
+     "w": "Done!",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "It's",
+     "start": 0.54,
+     "end": 0.68
+    },
+    {
+     "w": "booked!",
+     "start": 0.68,
+     "end": 0.9
+    },
+    {
+     "w": "Have",
+     "start": 1.42,
+     "end": 1.54
+    },
+    {
+     "w": "a",
+     "start": 1.54,
+     "end": 1.6
+    },
+    {
+     "w": "good",
+     "start": 1.6,
+     "end": 1.76
+    },
+    {
+     "w": "evening!",
+     "start": 1.76,
+     "end": 1.94
+    }
+   ]
+  }
+ ]
+}
