@@ -1,8 +1,8 @@
 {
  "cap": 0.6,
- "total": 0.05244,
+ "total": 0.05652,
  "by_seat": {
-  "voice": 0.04624,
+  "voice": 0.05032,
   "ears": 0.0062
  },
  "calls": [
@@ -129,6 +129,15 @@
    "task": "dialogue 7",
    "usd": 0.00408,
    "s": 2.7,
+   "ok": true,
+   "note": "estimated from characters"
+  },
+  {
+   "seat": "voice",
+   "model": "elevenlabs/eleven-v3",
+   "task": "dialogue 7",
+   "usd": 0.00408,
+   "s": 2.2,
    "ok": true,
    "note": "estimated from characters"
   }
