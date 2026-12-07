@@ -3,16 +3,16 @@
  "example": false,
  "allow": [
   "Source",
-  "2022"
+  "2024"
  ],
- "allowWhy": "the source (Statistics Canada, The Daily, 13 Sept 2022) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "allowWhy": "the source (Statistics Canada, The Daily, 17 Sept 2024) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
  "scenes": [
   {
    "kind": "type",
    "beat": 0,
    "from": "@Here",
-   "to": "@4%",
-   "big": "@4%",
+   "to": "@7%",
+   "big": "@7%",
    "size": 72,
    "bigSize": 300,
    "y": 520,
@@ -28,8 +28,8 @@
    ],
    "headSize": 44,
    "year": [
-    "@2021",
-    "@2021"
+    "@2023",
+    "@2023"
    ],
    "sub": [
     "@Canadian",
@@ -38,7 +38,7 @@
    "key": [
     "five"
    ],
-   "source": "Source: Statistics Canada, 2022"
+   "source": "Source: Statistics Canada, 2024"
   },
   {
    "kind": "bars",
@@ -46,16 +46,16 @@
    "max": 30,
    "items": [
     {
-     "at": "@b0:4%",
-     "value": 4,
-     "num": "4%",
+     "at": "@b0:7%",
+     "value": 7,
+     "num": "7%",
      "from": "@b1:Canadian",
      "to": "@b1:businesses"
     },
     {
-     "at": "@20%",
-     "value": 20,
-     "num": "20%",
+     "at": "@26%",
+     "value": 26,
+     "num": "26%",
      "from": "@large",
      "to": "@businesses"
     }
@@ -64,11 +64,11 @@
   {
    "kind": "type",
    "beat": 2,
-   "from": "@Five",
+   "from": "@Almost",
    "to": "@more",
-   "at": "@Five",
+   "at": "@Almost",
    "key": [
-    "five"
+    "four"
    ],
    "size": 130,
    "y": 620,
