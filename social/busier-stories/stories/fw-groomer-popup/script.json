@@ -29,13 +29,13 @@
    "say": "Problem three. The opening hours are three taps deep. Menu, about, contact."
   },
   {
-   "say": "Fix: today's hours on the first screen. Open until six."
+   "say": "Fix: today's hours on the first screen."
   },
   {
    "say": "The lesson: a new customer is a guest. Do not make them work to get in."
   },
   {
-   "say": "How many taps does it take to find your hours? For a dog groomer, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and small website changes made for you on request, up to two a month. {busier.ca|Busier dot C A.}"
+   "say": "How many taps to find your hours? For a dog groomer, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and small website changes made for you on request. {busier.ca|Busier dot C A.}"
   }
  ]
 }

@@ -1,0 +1,967 @@
+{
+ "duration": 52.933,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "pressure",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "wash",
+   "start": 0.86,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "driveways",
+   "start": 1.18,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 1.66,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "weekends.",
+   "start": 1.82,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "A",
+   "start": 2.7,
+   "end": 2.82,
+   "beat": 0
+  },
+  {
+   "w": "neighbour",
+   "start": 2.78,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "stops",
+   "start": 3.18,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 3.42,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "watch.",
+   "start": 3.58,
+   "end": 4.07,
+   "beat": 0
+  },
+  {
+   "w": "They",
+   "start": 4.09,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "ask:",
+   "start": 4.3,
+   "end": 5.02,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 5.04,
+   "end": 5.16,
+   "beat": 0
+  },
+  {
+   "w": "you",
+   "start": 5.1,
+   "end": 5.24,
+   "beat": 0
+  },
+  {
+   "w": "have",
+   "start": 5.26,
+   "end": 5.38,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 5.34,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "card?",
+   "start": 5.5,
+   "end": 6.12,
+   "beat": 0
+  },
+  {
+   "w": "You",
+   "start": 6.14,
+   "end": 6.36,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 0
+  },
+  {
+   "w": "not.",
+   "start": 6.54,
+   "end": 7.3,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 7.32,
+   "end": 7.49,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.51,
+   "end": 7.72,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.74,
+   "end": 7.86,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 7.88,
+   "end": 8.39,
+   "beat": 1
+  },
+  {
+   "w": "People",
+   "start": 8.41,
+   "end": 8.651,
+   "beat": 1
+  },
+  {
+   "w": "who",
+   "start": 8.671,
+   "end": 8.891,
+   "beat": 1
+  },
+  {
+   "w": "watch",
+   "start": 8.911,
+   "end": 9.131,
+   "beat": 1
+  },
+  {
+   "w": "you",
+   "start": 9.151,
+   "end": 9.371,
+   "beat": 1
+  },
+  {
+   "w": "work",
+   "start": 9.391,
+   "end": 9.63,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 9.65,
+   "end": 9.931,
+   "beat": 1
+  },
+  {
+   "w": "already",
+   "start": 9.951,
+   "end": 10.331,
+   "beat": 1
+  },
+  {
+   "w": "interested.",
+   "start": 10.351,
+   "end": 11.15,
+   "beat": 1
+  },
+  {
+   "w": "Most",
+   "start": 11.17,
+   "end": 11.611,
+   "beat": 1
+  },
+  {
+   "w": "never",
+   "start": 11.631,
+   "end": 12.011,
+   "beat": 1
+  },
+  {
+   "w": "ask",
+   "start": 12.031,
+   "end": 12.411,
+   "beat": 1
+  },
+  {
+   "w": "twice.",
+   "start": 12.431,
+   "end": 13.05,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 13.07,
+   "end": 13.211,
+   "beat": 2
+  },
+  {
+   "w": "give",
+   "start": 13.231,
+   "end": 13.451,
+   "beat": 2
+  },
+  {
+   "w": "them",
+   "start": 13.471,
+   "end": 13.611,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.631,
+   "end": 13.751,
+   "beat": 2
+  },
+  {
+   "w": "way.",
+   "start": 13.76,
+   "end": 14.27,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 14.29,
+   "end": 15.0,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 15.02,
+   "end": 15.171,
+   "beat": 2
+  },
+  {
+   "w": "small",
+   "start": 15.191,
+   "end": 15.411,
+   "beat": 2
+  },
+  {
+   "w": "sign",
+   "start": 15.431,
+   "end": 15.811,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 15.831,
+   "end": 15.971,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 15.991,
+   "end": 16.111,
+   "beat": 2
+  },
+  {
+   "w": "driveway",
+   "start": 16.071,
+   "end": 16.531,
+   "beat": 2
+  },
+  {
+   "w": "while",
+   "start": 16.551,
+   "end": 16.771,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 16.791,
+   "end": 16.931,
+   "beat": 2
+  },
+  {
+   "w": "work,",
+   "start": 16.951,
+   "end": 17.32,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 17.34,
+   "end": 17.5,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 17.52,
+   "end": 17.64,
+   "beat": 2
+  },
+  {
+   "w": "code",
+   "start": 17.591,
+   "end": 17.91,
+   "beat": 2
+  },
+  {
+   "w": "they",
+   "start": 17.93,
+   "end": 18.051,
+   "beat": 2
+  },
+  {
+   "w": "can",
+   "start": 18.071,
+   "end": 18.211,
+   "beat": 2
+  },
+  {
+   "w": "scan.",
+   "start": 18.231,
+   "end": 18.99,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 19.01,
+   "end": 19.63,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 19.65,
+   "end": 19.77,
+   "beat": 3
+  },
+  {
+   "w": "code",
+   "start": 19.751,
+   "end": 20.051,
+   "beat": 3
+  },
+  {
+   "w": "opens",
+   "start": 20.071,
+   "end": 20.371,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 20.391,
+   "end": 20.611,
+   "beat": 3
+  },
+  {
+   "w": "page.",
+   "start": 20.631,
+   "end": 21.18,
+   "beat": 3
+  },
+  {
+   "w": "Your",
+   "start": 21.2,
+   "end": 21.491,
+   "beat": 3
+  },
+  {
+   "w": "work,",
+   "start": 21.511,
+   "end": 21.93,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 21.95,
+   "end": 22.211,
+   "beat": 3
+  },
+  {
+   "w": "area,",
+   "start": 22.231,
+   "end": 22.771,
+   "beat": 3
+  },
+  {
+   "w": "how",
+   "start": 22.791,
+   "end": 22.931,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 22.951,
+   "end": 23.091,
+   "beat": 3
+  },
+  {
+   "w": "book.",
+   "start": 23.111,
+   "end": 23.9,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 23.92,
+   "end": 24.55,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.57,
+   "end": 24.69,
+   "beat": 4
+  },
+  {
+   "w": "same",
+   "start": 24.704,
+   "end": 24.924,
+   "beat": 4
+  },
+  {
+   "w": "code",
+   "start": 24.944,
+   "end": 25.324,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 25.344,
+   "end": 25.564,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 25.584,
+   "end": 25.804,
+   "beat": 4
+  },
+  {
+   "w": "invoice",
+   "start": 25.824,
+   "end": 26.364,
+   "beat": 4
+  },
+  {
+   "w": "you",
+   "start": 26.384,
+   "end": 26.504,
+   "beat": 4
+  },
+  {
+   "w": "hand",
+   "start": 26.464,
+   "end": 26.764,
+   "beat": 4
+  },
+  {
+   "w": "over.",
+   "start": 26.784,
+   "end": 27.34,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 27.36,
+   "end": 27.564,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.584,
+   "end": 27.704,
+   "beat": 5
+  },
+  {
+   "w": "neighbour",
+   "start": 27.664,
+   "end": 28.044,
+   "beat": 5
+  },
+  {
+   "w": "who",
+   "start": 28.064,
+   "end": 28.204,
+   "beat": 5
+  },
+  {
+   "w": "walked",
+   "start": 28.224,
+   "end": 28.444,
+   "beat": 5
+  },
+  {
+   "w": "by",
+   "start": 28.464,
+   "end": 28.684,
+   "beat": 5
+  },
+  {
+   "w": "can",
+   "start": 28.704,
+   "end": 28.844,
+   "beat": 5
+  },
+  {
+   "w": "book",
+   "start": 28.864,
+   "end": 29.084,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 29.104,
+   "end": 29.224,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 29.184,
+   "end": 29.324,
+   "beat": 5
+  },
+  {
+   "w": "Tuesday.",
+   "start": 29.344,
+   "end": 30.2,
+   "beat": 5
+  },
+  {
+   "w": "From",
+   "start": 30.22,
+   "end": 30.364,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 30.384,
+   "end": 30.504,
+   "beat": 5
+  },
+  {
+   "w": "couch.",
+   "start": 30.464,
+   "end": 31.2,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 31.22,
+   "end": 31.355,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 31.375,
+   "end": 32.15,
+   "beat": 6
+  },
+  {
+   "w": "do",
+   "start": 32.17,
+   "end": 32.475,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 32.495,
+   "end": 32.715,
+   "beat": 6
+  },
+  {
+   "w": "let",
+   "start": 32.735,
+   "end": 32.955,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 32.975,
+   "end": 33.115,
+   "beat": 6
+  },
+  {
+   "w": "good",
+   "start": 33.135,
+   "end": 33.275,
+   "beat": 6
+  },
+  {
+   "w": "conversation",
+   "start": 33.295,
+   "end": 33.995,
+   "beat": 6
+  },
+  {
+   "w": "end",
+   "start": 34.015,
+   "end": 34.235,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 34.255,
+   "end": 34.395,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.415,
+   "end": 34.535,
+   "beat": 6
+  },
+  {
+   "w": "sidewalk.",
+   "start": 34.495,
+   "end": 35.4,
+   "beat": 6
+  },
+  {
+   "w": "Could",
+   "start": 35.42,
+   "end": 35.54,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 35.535,
+   "end": 35.655,
+   "beat": 7
+  },
+  {
+   "w": "neighbour",
+   "start": 35.615,
+   "end": 35.915,
+   "beat": 7
+  },
+  {
+   "w": "book",
+   "start": 35.935,
+   "end": 36.155,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 36.175,
+   "end": 36.315,
+   "beat": 7
+  },
+  {
+   "w": "without",
+   "start": 36.335,
+   "end": 36.555,
+   "beat": 7
+  },
+  {
+   "w": "asking",
+   "start": 36.575,
+   "end": 36.795,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 36.815,
+   "end": 36.955,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.975,
+   "end": 37.115,
+   "beat": 7
+  },
+  {
+   "w": "card?",
+   "start": 37.135,
+   "end": 37.89,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 37.91,
+   "end": 38.03,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.015,
+   "end": 38.135,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 38.095,
+   "end": 38.315,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 38.335,
+   "end": 38.92,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 38.94,
+   "end": 39.568,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.588,
+   "end": 39.728,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 39.748,
+   "end": 40.048,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 40.068,
+   "end": 40.63,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.65,
+   "end": 40.77,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 40.788,
+   "end": 41.248,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 41.268,
+   "end": 41.488,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 41.508,
+   "end": 41.728,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 41.748,
+   "end": 42.05,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 42.07,
+   "end": 42.208,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.228,
+   "end": 42.368,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 42.388,
+   "end": 43.168,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.188,
+   "end": 43.34,
+   "beat": 7
+  },
+  {
+   "w": "photos",
+   "start": 43.36,
+   "end": 43.888,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 43.908,
+   "end": 44.048,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 44.068,
+   "end": 44.208,
+   "beat": 7
+  },
+  {
+   "w": "words,",
+   "start": 44.228,
+   "end": 44.92,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.94,
+   "end": 45.06,
+   "beat": 7
+  },
+  {
+   "w": "print-ready",
+   "start": 45.028,
+   "end": 45.808,
+   "beat": 7
+  },
+  {
+   "w": "QR",
+   "start": 45.828,
+   "end": 46.048,
+   "beat": 7
+  },
+  {
+   "w": "codes",
+   "start": 46.068,
+   "end": 46.368,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 46.388,
+   "end": 46.528,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.548,
+   "end": 46.688,
+   "beat": 7
+  },
+  {
+   "w": "bookings",
+   "start": 46.708,
+   "end": 47.18,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.2,
+   "end": 47.32,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.268,
+   "end": 47.408,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 47.428,
+   "end": 47.808,
+   "beat": 7
+  },
+  {
+   "w": "reviews.",
+   "start": 47.828,
+   "end": 48.5,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.52,
+   "end": 49.72,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.32
+  },
+  {
+   "i": 1,
+   "start": 7.32,
+   "word0": 21,
+   "v": {},
+   "end": 13.07
+  },
+  {
+   "i": 2,
+   "start": 13.07,
+   "word0": 37,
+   "v": {},
+   "end": 19.01
+  },
+  {
+   "i": 3,
+   "start": 19.01,
+   "word0": 58,
+   "v": {},
+   "end": 23.92
+  },
+  {
+   "i": 4,
+   "start": 23.92,
+   "word0": 71,
+   "v": {},
+   "end": 27.36
+  },
+  {
+   "i": 5,
+   "start": 27.36,
+   "word0": 81,
+   "v": {},
+   "end": 31.22
+  },
+  {
+   "i": 6,
+   "start": 31.22,
+   "word0": 95,
+   "v": {},
+   "end": 35.42
+  },
+  {
+   "i": 7,
+   "start": 35.42,
+   "word0": 107,
+   "v": {},
+   "end": 50.133
+  }
+ ],
+ "hook": "A neighbour stops to watch you work. Do you have a card? You do not.",
+ "series": "Zero to found",
+ "title": "The sign by the driveway",
+ "end": {}
+}
