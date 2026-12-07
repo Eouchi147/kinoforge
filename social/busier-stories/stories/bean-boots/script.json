@@ -1,0 +1,63 @@
+{
+ "id": "bean-boots",
+ "title": "Ninety came back",
+ "hook": "In 1912, a man in Maine sold 100 pairs of hunting boots by mail. 90 came back.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "The Associated Press (David Sharp), 16 January 2012, as carried by Global News: 'Bean obtained the state's list of out-of-staters with hunting licenses, and sent mailings'; 'He backed them with a money-back satisfaction guarantee'; '90 of the first 100 pairs sold in 1912 were returned after the leather separated'; 'he returned customers' money, earning goodwill. He borrowed more money and enlisted a cobbler to make improvements'; customers 'showing up at all hours'; 'Bean always answered the doorbell'; 'the tradition of the flagship store being open 24/7, 365 days a year'. https://globalnews.ca/news/199986/brand-that-started-with-ll-beans-famous-boot-celebrates-its-100th-anniversary-on-wheels-2",
+  "Entrepreneur, 10 October 2008, Leon L. Bean: 'tired of getting his feet soaked while hunting deer'; Freeport, Maine; all 100 pairs sold and '90 pairs were returned'; 'The stitching that held the leather tops pulled out of the soft rubber soles'; 'Bean promptly refunded everyone's money'. https://www.entrepreneur.com/article/197606"
+ ],
+ "note": "True story. Leon Leonwood Bean died in 1967; no likeness, no logo, the company's name is not shown. Format: words on screen.",
+ "beats": [
+  {
+   "say": "In {1912,|nineteen twelve,} a man in Maine sold {100|a hundred} pairs of hunting boots by mail. // {90|Ninety} came back.",
+   "v": {
+    "show": "the hook as a finished poster: 100 pairs, and 90 of them turned upside down"
+   }
+  },
+  {
+   "say": "His name was Leon Leonwood Bean, and he was tired of wet feet.",
+   "v": {
+    "show": "the name set large; the words wet feet drip"
+   }
+  },
+  {
+   "say": "He mailed his offer to hunters from out of state, with a promise: // satisfaction, or your money back.",
+   "v": {
+    "show": "the words fold into an envelope and fly; the promise is set like a stamped seal"
+   }
+  },
+  {
+   "say": "Then the leather tops came apart from the rubber soles.",
+   "v": {
+    "show": "the line itself splits: the top half of the words lifts off the bottom half"
+   }
+  },
+  {
+   "say": "He kept the promise. // He refunded every one, borrowed more money, and fixed the boot.",
+   "v": {
+    "show": "the seal holds while 90 tick back one by one; the split line is stitched together again"
+   }
+  },
+  {
+   "say": "Customers came back, at all hours. // Bean always answered the doorbell. // That became a store open day and night.",
+   "v": {
+    "show": "the word hours runs round a clock; a doorbell button rings on its word; day and night as a light that never goes out"
+   }
+  },
+  {
+   "say": "The lesson: keep the promise, even when it costs you. // People remember.",
+   "v": {
+    "show": "the lesson, two lines, the seal under it"
+   }
+  },
+  {
+   "say": "Who answers your door at all hours? // For a shop, Busier is one system: online booking with your real open times, a chat that answers day and night, and review requests, so happy customers say it for you. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals in the type grammar: a booking time picked and Booked, a chat answering at night, a review request sent after the job; then the Busier lockup"
+   }
+  }
+ ]
+}
