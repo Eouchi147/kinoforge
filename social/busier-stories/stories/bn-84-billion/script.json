@@ -1,0 +1,43 @@
+{
+ "id": "bn-84-billion",
+ "title": "Eighty four billion",
+ "hook": "Canadians spent eighty four point four billion dollars online in one year.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2021048-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {$84.4 billion|Eighty four point four billion dollars.}"
+  },
+  {
+   "say": "That is how much Canadians spent online in {2020|twenty twenty}, according to Statistics Canada."
+  },
+  {
+   "say": "Two years earlier, it was {$57.4 billion|fifty seven point four billion}."
+  },
+  {
+   "say": "That is about {$27 billion|twenty seven billion dollars} more, in just two years."
+  },
+  {
+   "say": "Food, clothes, services. People got used to ordering from a phone."
+  },
+  {
+   "say": "And habits like that do not go back."
+  },
+  {
+   "say": "If a customer cannot order from you online, the money still gets spent. Just somewhere else."
+  },
+  {
+   "say": "The lesson: money goes where buying is easy."
+  },
+  {
+   "say": "Can your customers order from you tonight? For a restaurant, Busier is one system: your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

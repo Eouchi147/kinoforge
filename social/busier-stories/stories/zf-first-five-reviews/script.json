@@ -1,0 +1,41 @@
+{
+ "id": "zf-first-five-reviews",
+ "title": "Your first five reviews",
+ "hook": "Nobody trusts a business with zero reviews. Here is how to get your first five.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You started cleaning homes on weekends. Your clients love you. // But online, you have zero reviews."
+  },
+  {
+   "say": "Here is how to get your first five, honestly."
+  },
+  {
+   "say": "Ask at the right moment: the minute the job is done and the client is smiling."
+  },
+  {
+   "say": "Make it one tap. Send the review link by text, not a long email."
+  },
+  {
+   "say": "Ask your five happiest clients this week. Many are glad to help, if you ask."
+  },
+  {
+   "say": "Reply to every review, even the short ones. New clients read the replies too."
+  },
+  {
+   "say": "And never pay for reviews or write your own. It breaks the rules, and people can tell."
+  },
+  {
+   "say": "The lesson: reviews come to the owners who ask."
+  },
+  {
+   "say": "Who will you ask first? For a side hustle, Busier is one system: every customer who books asked for a review after their appointment, and your past customers asked the same way, once, by email. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

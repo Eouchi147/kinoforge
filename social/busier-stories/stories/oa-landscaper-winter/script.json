@@ -1,0 +1,41 @@
+{
+ "id": "oa-landscaper-winter",
+ "title": "Winter website",
+ "hook": "My season ends in November. What do I do with my website in winter?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I am a landscaper. My season ends in November. // What do I do with my website in winter?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: leave it alone. But a page full of summer photos in January looks closed."
+  },
+  {
+   "say": "Option two: take it down. Then nobody finds you in spring either."
+  },
+  {
+   "say": "Option three: change the message. We are booking spring now. Ask for a spot."
+  },
+  {
+   "say": "Winter is when people plan. The early requests fill your spring calendar."
+  },
+  {
+   "say": "Save every request, and call them back first thing in March."
+  },
+  {
+   "say": "The lesson: your season ends. Your website does not."
+  },
+  {
+   "say": "What should we answer next? For a landscaper, Busier is one system: your own website, where every request is saved and sent to you, and small website changes made for you on request, up to two a month. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

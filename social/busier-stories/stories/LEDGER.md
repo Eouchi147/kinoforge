@@ -91,3 +91,18 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | `mf-reviews-nobody-reads` | Nobody reads reviews | Myth or fact | D | rendered | every customer who books asked for a review after their appointment, and your past customers asked the same way, once, by email |
 | `bn-two-in-five-phones` | Two in five | By the numbers | F | rendered | a website built for you, fast on phones, and small website changes made for you on request, up to two a month |
 | `oa-plumber-under-sink` | Under the sink | Owner asks | A | rendered | an AI receptionist that answers every call and books the work, and each booking sent to your phone |
+
+## New series, batch 1 (Sam chose all five at volume, 7 Dec 03:36 UTC)
+
+| Id | Title | Series | Narrator | State | Features named in the ending |
+| --- | --- | --- | --- | --- | --- |
+| `zf-first-five-reviews` | Your first five reviews | Zero to found | D | voicing | every customer who books asked for a review after their appointment, and your past customers asked the same way, once, by email |
+| `zf-one-page` | One page is enough | Zero to found | F | voicing | a website built for you, with your services, photos and words, and small website changes made for you on request, up to two a month |
+| `fw-bakery-menu` | The menu you cannot read | Fix this website | A | voicing | your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and paid at pickup: no card is taken online |
+| `fw-salon-booking` | Book by message only | Fix this website | D | voicing | online booking with your real open times, a chat that answers day and night, and every booking sent straight to your phone |
+| `mf-nobody-buys-online` | Nobody buys online | Myth or fact | F | voicing | a booking page on your website with your services, prices and real open times, and each booking sent to your phone |
+| `mf-mostly-big` | Mostly big companies | Myth or fact | A | voicing | built and run for you: your website, online booking, quotes and invoices, and an AI receptionist that answers every call |
+| `bn-84-billion` | Eighty four billion | By the numbers | D | voicing | your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm |
+| `bn-half-the-jobs` | Almost half | By the numbers | F | voicing | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
+| `oa-cleaner-prices` | Should I show my prices | Owner asks | D | voicing | quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted |
+| `oa-landscaper-winter` | Winter website | Owner asks | A | voicing | your own website, where every request is saved and sent to you, and small website changes made for you on request, up to two a month |

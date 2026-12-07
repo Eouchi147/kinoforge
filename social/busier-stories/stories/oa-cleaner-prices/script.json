@@ -1,0 +1,41 @@
+{
+ "id": "oa-cleaner-prices",
+ "title": "Should I show my prices",
+ "hook": "Should I put my prices on my website?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a cleaning company. // Should I put my prices on my website?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: no prices. Call for a quote. Some people will. Many will not bother."
+  },
+  {
+   "say": "Option two: exact prices for everything. Clear, but every home is different."
+  },
+  {
+   "say": "Option three: starting prices, and what changes them. Size, how often, extras."
+  },
+  {
+   "say": "Option three tells people if you are a fit, before they call."
+  },
+  {
+   "say": "And when they do call, a fast written quote wins the job."
+  },
+  {
+   "say": "The lesson: a clear price builds trust. A surprise price breaks it."
+  },
+  {
+   "say": "What should we answer next? For a cleaning company, Busier is one system: quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

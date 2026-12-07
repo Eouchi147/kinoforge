@@ -1,0 +1,41 @@
+{
+ "id": "zf-one-page",
+ "title": "One page is enough",
+ "hook": "You do not need a big website to start. You need one good page.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You fix bikes from your garage. Friends keep sending people your way. // Strangers cannot find you."
+  },
+  {
+   "say": "You do not need a big website. You need one good page."
+  },
+  {
+   "say": "First line: what you do, and where. Bike repair, west end."
+  },
+  {
+   "say": "Then one photo of your real work. Not a stock photo. Yours."
+  },
+  {
+   "say": "Then how to reach you: a phone number you can tap, and one button to book."
+  },
+  {
+   "say": "Add the questions people always ask. How long? Do you pick up?"
+  },
+  {
+   "say": "That is it. One page, and it works on a phone."
+  },
+  {
+   "say": "The lesson: start small, but start where people look."
+  },
+  {
+   "say": "What would your one page say? For a side hustle, Busier is one system: a website built for you, with your services, photos and words, and small website changes made for you on request, up to two a month. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

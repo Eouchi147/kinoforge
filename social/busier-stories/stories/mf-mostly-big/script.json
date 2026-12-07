@@ -1,0 +1,43 @@
+{
+ "id": "mf-mostly-big",
+ "title": "Mostly big companies",
+ "hook": "Most businesses in Canada are big companies. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most businesses in Canada are big companies."
+  },
+  {
+   "say": "Take a second. Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "As of December {2024|twenty twenty four}, Canada had about {1.1 million|one point one million} businesses with employees."
+  },
+  {
+   "say": "And {98.2%|ninety eight point two percent} of them were small, with fewer than one hundred people."
+  },
+  {
+   "say": "So when a customer searches, they are choosing between owners like you."
+  },
+  {
+   "say": "The one who is easy to find, and answers first, often gets the call."
+  },
+  {
+   "say": "The lesson: you are not small. You are the market."
+  },
+  {
+   "say": "Who answers when your customer calls? For an owner run business, Busier is one system, built and run for you: your website, online booking, quotes and invoices, and an AI receptionist that answers every call. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

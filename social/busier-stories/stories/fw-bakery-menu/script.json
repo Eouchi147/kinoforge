@@ -1,0 +1,41 @@
+{
+ "id": "fw-bakery-menu",
+ "title": "The menu you cannot read",
+ "hook": "This bakery sells out every Saturday. Its website sends customers away.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This bakery sells out every Saturday. Its website sends customers away. // Three fixes."
+  },
+  {
+   "say": "Problem one. The menu is a scanned page. On a phone, you pinch and squint."
+  },
+  {
+   "say": "Fix: the menu as real text, with a photo for each item."
+  },
+  {
+   "say": "Problem two. The hours still say summer hours. // It is December."
+  },
+  {
+   "say": "Fix: hours that match the door, changed the day they change."
+  },
+  {
+   "say": "Problem three. To order a birthday cake, you have to call during the morning rush."
+  },
+  {
+   "say": "Fix: order ahead online. Pick the cake, pick the day."
+  },
+  {
+   "say": "The lesson: your website is your shop window. Keep it as fresh as the bread."
+  },
+  {
+   "say": "Can your customers order from you at midnight? For a bakery, Busier is one system: your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and paid at pickup: no card is taken online. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

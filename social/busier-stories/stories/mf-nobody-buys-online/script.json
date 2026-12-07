@@ -1,0 +1,43 @@
+{
+ "id": "mf-nobody-buys-online",
+ "title": "Nobody buys online",
+ "hook": "Most Canadians do not buy online. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2021048-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most Canadians do not buy online."
+  },
+  {
+   "say": "Take a second. Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In {2020|twenty twenty}, Statistics Canada found that {82%|eighty two percent} of Canadians who use the internet shopped online."
+  },
+  {
+   "say": "Two years earlier, it was {77%|seventy seven percent}. // The number keeps climbing."
+  },
+  {
+   "say": "So your customers already order, book and pay from their phones."
+  },
+  {
+   "say": "If they cannot do that with you, they will do it with someone else."
+  },
+  {
+   "say": "The lesson: be as easy to buy from as the apps your customers already use."
+  },
+  {
+   "say": "Can a customer book you without calling? For a new business, Busier is one system: a booking page on your website with your services, prices and real open times, and each booking sent to your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

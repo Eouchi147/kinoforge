@@ -1,0 +1,41 @@
+{
+ "id": "fw-salon-booking",
+ "title": "Book by message only",
+ "hook": "This salon is fully booked. Its website makes new clients give up.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This salon is great with hair. Its website makes new clients give up. // Three fixes."
+  },
+  {
+   "say": "Problem one. To book, you have to send a message and wait. // Hours later, still waiting."
+  },
+  {
+   "say": "Fix: book online, with the real open times, any time of day."
+  },
+  {
+   "say": "Problem two. There is no address on the page. // Where is it?"
+  },
+  {
+   "say": "Fix: the address, a map, and where to park."
+  },
+  {
+   "say": "Problem three. The photos are from a stock website. Nobody looks like that."
+  },
+  {
+   "say": "Fix: photos of real clients' hair, with their permission."
+  },
+  {
+   "say": "The lesson: every step you remove is a client you keep."
+  },
+  {
+   "say": "How many steps does it take to book with you? For a hair salon, Busier is one system: online booking with your real open times, a chat that answers day and night, and every booking sent straight to your phone. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

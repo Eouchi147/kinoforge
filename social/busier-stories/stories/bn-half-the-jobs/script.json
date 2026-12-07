@@ -1,0 +1,43 @@
+{
+ "id": "bn-half-the-jobs",
+ "title": "Almost half",
+ "hook": "Small businesses employ almost half of private sector workers in Canada.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {5.8 million|Five point eight million.}"
+  },
+  {
+   "say": "That is how many people small businesses employed in Canada in {2024|twenty twenty four}."
+  },
+  {
+   "say": "{46.6%|Forty six point six percent} of everyone working in the private sector."
+  },
+  {
+   "say": "Almost half. // Not in towers. In shops, vans, kitchens and garages."
+  },
+  {
+   "say": "Big companies have whole teams to answer the phone, send quotes and chase invoices."
+  },
+  {
+   "say": "Most small businesses have the owner. After a full day of work."
+  },
+  {
+   "say": "That is a lot of evenings spent on paperwork instead of the next job."
+  },
+  {
+   "say": "The lesson: the backbone of the economy deserves better tools."
+  },
+  {
+   "say": "How many evenings did paperwork take this week? For a small business, Busier is one system: quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
