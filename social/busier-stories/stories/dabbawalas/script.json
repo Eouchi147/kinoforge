@@ -1,0 +1,64 @@
+{
+ "id": "dabbawalas",
+ "title": "The lunch relay",
+ "hook": "In Mumbai, 5,000 lunch carriers once delivered 200,000 home cooked lunches a day, and almost never lost one.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "sources": [
+  "Atlas Obscura (Gastro Obscura), How Mumbai's Dabbawalas Deliver 200,000 Meals a Day: 'officially started in 1890'; 'an army of close to 5,000 others'; 'deliver 200,000 lunches per day with near-perfect accuracy'; 'each typically cooked at the recipient's home'; 'arrives by bicycle at Borivali Station'; crates 'balanced on a dabbawala's head'; 'in less than 40 seconds, the crates are loaded into the luggage compartment of the destination train'; 'Since dabbas change hands multiple times'; 'each one is assigned a string of numbers and letters, not unlike a postcode'; 'The 5 refers to the destination station'; 'N represents the building where it's to be delivered, and 2 is for the floor number'; the empty box 'dropped back home again', 'nearing six in the evening'. https://atlasobscura.com/articles/how-mumbais-dabbawalas-deliver-200000-meals",
+  "Knowledge at Wharton (Wharton School, University of Pennsylvania), 12 October 2011: 'since we began with one customer and one dabba [lunchbox] in 1890'; 'It has 5,000 dabbawalas'; 'takes cooked food from people's homes and supply centers'; 'the dabbawalas are very close to a no-mistake regime'; 'Stefan H. Thomke, a professor of business administration at Harvard Business School and author of a case study titled, The Dabbawala System: On Time Delivery, Every Time'. https://knowledge.wharton.upenn.edu/article/importing-efficiency-can-lessons-from-mumbais-dabbawalas-help-its-taxi-drivers/",
+  "The Pioneer (Press Trust of India), 8 June 2026, for today's size, which is why the hook says once: 'The service, which started in 1890'; 'The number of dabbawalas has come down from 5000 before the pandemic to around 3000 now'; 'currently deliver more than 50,000 lunchboxes daily'. https://dailypioneer.com/news/the-dabbawalas-who-once-fed-mumbai-now-battle-changing-times"
+ ],
+ "note": "True story. No one is named and no one is drawn as a likeness: the carriers are small generic pixel figures. The one in sixteen million error figure that circulates is not used (it was never formally certified); the script says almost never, as both sources do. The code on screen is invented and states no fact. Format: pixel game (a relay and sorting puzzle).",
+ "beats": [
+  {
+   "say": "In Mumbai, {5,000|five thousand} lunch carriers once delivered {200,000|two hundred thousand} home cooked lunches a day, // and almost never lost one.",
+   "v": {
+    "show": ""
+   }
+  },
+  {
+   "say": "They are called {dabbawalas.|dubba wallas.} They began in {1890,|eighteen ninety,} with one customer.",
+   "v": {
+    "show": ""
+   }
+  },
+  {
+   "say": "A lunch leaves home by bicycle, then by train, in a crate on a carrier's head.",
+   "v": {
+    "show": ""
+   }
+  },
+  {
+   "say": "No one carries it the whole way. // A short code on each box names the station, the building, and the floor.",
+   "v": {
+    "show": ""
+   }
+  },
+  {
+   "say": "At the station, crates are loaded onto the train in under {40|forty} seconds. // By evening, the empty box is back home.",
+   "v": {
+    "show": ""
+   }
+  },
+  {
+   "say": "Harvard Business School studied the system. // The case study's subtitle: On time delivery, every time.",
+   "v": {
+    "show": ""
+   }
+  },
+  {
+   "say": "The lesson: nothing gets lost when every hand follows one system.",
+   "v": {
+    "show": ""
+   }
+  },
+  {
+   "say": "How many customers get lost between your phone and your calendar? // Busier is one system: an AI receptionist that answers every call, a chat on your website, and every booking sent to your phone and your calendar. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": ""
+   }
+  }
+ ]
+}
