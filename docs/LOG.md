@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 7 Dec 2026
+- 15:45 UTC: Busier stories, series batch 7 to the render lane, queue 4 of 4 (`queue/2026-12-07-series7-4.json`): `oa-free-advice`. Cost: 0.
 - 15:44 UTC: Busier stories, series batch 7 to the render lane, queue 3 of 4 (`queue/2026-12-07-series7-3.json`): `mf-two-places`, `bn-13-thousand`, `oa-tile-discount`. Cost: 0.
 - 15:44 UTC: Busier stories, series batch 7 to the render lane, queue 2 of 4 (`queue/2026-12-07-series7-2.json`): `zf-porch-pickup`, `fw-cobbler-promises`, `bn-104-thousand`. Cost: 0.
 - 15:44 UTC: Busier stories, series batch 7 to the render lane, queue 1 of 4 (`queue/2026-12-07-series7-1.json`): `zf-waiting-list`, `fw-print-fonts`, `mf-tech-person`. Cost: 0.
