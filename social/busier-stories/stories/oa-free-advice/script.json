@@ -1,0 +1,38 @@
+{
+ "id": "oa-free-advice",
+ "title": "Can I pick your brain?",
+ "hook": "An owner asks: I design gardens. People keep asking to pick my brain, for free. Do I charge for the first talk?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I design gardens. People keep asking to pick my brain, for free. // Do I charge for the first talk?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: free advice, whenever asked. Generous. But your best ideas walk out the door."
+  },
+  {
+   "say": "Option two: charge from the first minute. Fair. But a stranger cannot know yet what you are worth."
+  },
+  {
+   "say": "Option three: a free first call, with edges. Fifteen minutes, booked online, and it ends with a written quote."
+  },
+  {
+   "say": "Then people get a real taste. And the full plan stays what they pay for."
+  },
+  {
+   "say": "The lesson: give a taste. Sell the meal."
+  },
+  {
+   "say": "What should we answer next? For a garden designer, Busier is one system: online booking with your real open times, each booking sent to your phone, and quotes made in a minute. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

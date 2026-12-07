@@ -1,0 +1,41 @@
+{
+ "id": "fw-cobbler-promises",
+ "title": "We are online!",
+ "hook": "This shoe repair shop has saved the neighbourhood's boots for thirty years. Its website makes promises nobody keeps.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This shoe repair shop has saved the neighbourhood's boots for thirty years. Its website makes promises nobody keeps. // Three fixes."
+  },
+  {
+   "say": "Problem one. A chat bubble says: we are online! // You write. Nobody answers."
+  },
+  {
+   "say": "Fix: if nobody is there, say so. Or use a chat that really answers."
+  },
+  {
+   "say": "Problem two. The map points to the old address. The shop moved two years ago."
+  },
+  {
+   "say": "Fix: one address. The same on the page, on the map, and on Google."
+  },
+  {
+   "say": "Problem three. The page still lists key cutting and engraving. Both stopped years ago."
+  },
+  {
+   "say": "Fix: list only what you do today."
+  },
+  {
+   "say": "The lesson: your website makes promises. Keep every one."
+  },
+  {
+   "say": "What does your website promise that you no longer do? For a shoe repair shop, Busier is one system: a website built for you, a chat on it that answers day and night from your own information, and your Google Business Profile completed. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "zf-porch-pickup",
+ "title": "Where do I pick it up?",
+ "hook": "You make hot sauce in small batches. People love it. Then come forty messages: where do I pick it up?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You make hot sauce in small batches. People love it. // Then come forty messages: where do I pick it up?"
+  },
+  {
+   "say": "Here is the thing. Making it is the fun part. Handing it over is where the evening goes."
+  },
+  {
+   "say": "So make pickup boring. One: one window. Saturday, nine to noon."
+  },
+  {
+   "say": "Two: one spot, said exactly. The side door, with the green mat."
+  },
+  {
+   "say": "Three: orders ahead. So you know how many bottles, and for whom."
+  },
+  {
+   "say": "Now Saturday is a table, a list of names, and a quiet phone."
+  },
+  {
+   "say": "The lesson: people will cross town for something good. Tell them exactly where to stop."
+  },
+  {
+   "say": "Do your customers know where to find you on Saturday? For a side hustle, Busier is one system: your menu on your website, where customers choose what they want and a pickup day, each order sent to your phone, and paid at pickup: no card is taken online. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

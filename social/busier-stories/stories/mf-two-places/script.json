@@ -1,0 +1,43 @@
+{
+ "id": "mf-two-places",
+ "title": "They check twice",
+ "hook": "Before choosing a local business, most people read reviews in more than one place. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www.brightlocal.com/research/local-consumer-review-survey-2025/"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Before choosing a local business, most people read reviews in more than one place."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Fact."
+  },
+  {
+   "say": "In a {2025|twenty twenty five} survey of American consumers, {74%|seventy four percent} said they use two or more websites to read reviews."
+  },
+  {
+   "say": "About one in four use only one."
+  },
+  {
+   "say": "So a customer sees you two or three times before they call. A search result. A map. A page of your own."
+  },
+  {
+   "say": "If the hours differ, or the phone number is old, they notice. // And doubt creeps in."
+  },
+  {
+   "say": "The lesson: people check twice. Make sure both answers agree."
+  },
+  {
+   "say": "Do yours? For a local business, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and your Google Business Profile completed, with services, hours, areas and photos. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

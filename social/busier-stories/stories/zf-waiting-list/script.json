@@ -1,0 +1,38 @@
+{
+ "id": "zf-waiting-list",
+ "title": "Sorry, I am full",
+ "hook": "You tune up lawn mowers in your shed. In May, everyone calls at once. You say: sorry, I am full.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You tune up lawn mowers in your shed. In May, everyone calls at once. // You say: sorry, I am full."
+  },
+  {
+   "say": "Here is the thing. That customer does not call back in June. They found someone else."
+  },
+  {
+   "say": "So do not say no. Say when. One: give a date. I can take yours on the twentieth."
+  },
+  {
+   "say": "Two: keep a waiting list. Name, number, and what they need."
+  },
+  {
+   "say": "Three: when a spot opens, write to the next name the same day."
+  },
+  {
+   "say": "Now when May gets busy, nobody is turned away. They are in line, and they know it."
+  },
+  {
+   "say": "The lesson: full is not no. Full is later."
+  },
+  {
+   "say": "Who did you turn away last month? For a side hustle, Busier is one system: a website built for you, where every request is saved and sent to you, and every enquiry, booking and invoice on one card per customer, with reminders to follow up. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

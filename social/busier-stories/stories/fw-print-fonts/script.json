@@ -1,0 +1,41 @@
+{
+ "id": "fw-print-fonts",
+ "title": "Five fonts",
+ "hook": "This print shop makes everything look sharp. Except its own website.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This print shop makes everything look sharp. Except its own website. // Three fixes."
+  },
+  {
+   "say": "Problem one. A spelling mistake in the headline. In the word professional."
+  },
+  {
+   "say": "Fix: read every word out loud. Then ask someone else to."
+  },
+  {
+   "say": "Problem two. Five fonts and six colours on one page. // It looks like a ransom note."
+  },
+  {
+   "say": "Fix: two fonts. Two colours. Calm."
+  },
+  {
+   "say": "Problem three. The photos are stretched. In the team picture, everyone is two metres wide."
+  },
+  {
+   "say": "Fix: crop a photo. Never stretch it."
+  },
+  {
+   "say": "The lesson: your website is a sample of your work. People see it first."
+  },
+  {
+   "say": "Would you hire the business behind your own website? For a print shop, Busier is one system: a website built for you, with your services, your photos and your words, hosted and looked after. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

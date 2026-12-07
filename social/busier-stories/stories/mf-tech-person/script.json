@@ -1,0 +1,43 @@
+{
+ "id": "mf-tech-person",
+ "title": "The tech person",
+ "hook": "Most small businesses have someone on staff for their technology. Myth or fact?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/220913/dq220913b-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most small businesses have someone on staff for their technology."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In {2021|twenty twenty one}, Statistics Canada asked businesses with five or more employees. Among the small ones, {7%|seven percent} had a technology specialist."
+  },
+  {
+   "say": "Among large businesses, just over half did. // {51%|Fifty one percent.}"
+  },
+  {
+   "say": "So in a small business, the tech person is usually the owner. // After hours."
+  },
+  {
+   "say": "The website. The passwords. The booking calendar. The thing that stopped working on Friday."
+  },
+  {
+   "say": "The lesson: you do not need a tech person. You need tools that someone looks after for you."
+  },
+  {
+   "say": "Which tool are you the only one who knows how to fix? For a small business, Busier is one system, built and run for you: your website hosted and looked after, and small website changes made for you on request. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

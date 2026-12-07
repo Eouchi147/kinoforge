@@ -1,0 +1,41 @@
+{
+ "id": "bn-104-thousand",
+ "title": "Other services",
+ "hook": "Here is a number every owner should know. 104,240.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025",
+  "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=1&CPV=81&CST=27012022&CVD=1369826&Function=getVD&MLV=5&TVD=1369825"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {104,240|One hundred and four thousand, two hundred and forty.}"
+  },
+  {
+   "say": "That is how many businesses with employees Canada had at the end of {2024|twenty twenty four} in a group called other services."
+  },
+  {
+   "say": "Other? // Repair shops. Personal care. Laundry. Pet care. And community groups too."
+  },
+  {
+   "say": "It is the fourth biggest group in the country."
+  },
+  {
+   "say": "Many share one thing. Their customers come back. Every six weeks. Every season."
+  },
+  {
+   "say": "So the next visit matters more than the first. Know when each customer is due."
+  },
+  {
+   "say": "The lesson: when customers need you again and again, make coming back the easy part."
+  },
+  {
+   "say": "How does a regular book their next visit? For a local business, Busier is one system: online booking with your real open times, and every enquiry, booking and invoice on one card per customer, with reminders to follow up. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "oa-tile-discount",
+ "title": "Can you do it for less?",
+ "hook": "An owner asks: I run a small tile company. Almost every customer asks: can you do it for less? What do I say?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I run a small tile company. Almost every customer asks: can you do it for less? // What do I say?"
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: say yes. Easy. But now your real price is whatever people talk you down to."
+  },
+  {
+   "say": "Option two: say no, flat. Firm. But some good customers simply have a smaller budget."
+  },
+  {
+   "say": "Option three: keep the price, and change the job. A simpler tile. One wall less. The same care."
+  },
+  {
+   "say": "Then the number goes down for a reason. And nobody learns that asking is enough."
+  },
+  {
+   "say": "The lesson: do not cut your price. Cut the job to fit the budget."
+  },
+  {
+   "say": "What should we answer next? For a tile company, Busier is one system: quotes made in a minute and sent from your phone, and one record per customer, with what they asked for and the price when one was quoted. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

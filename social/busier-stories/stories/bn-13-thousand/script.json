@@ -1,0 +1,37 @@
+{
+ "id": "bn-13-thousand",
+ "title": "Thirteen thousand a year",
+ "hook": "Here is a number every owner should know. 13,591.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {13,591|Thirteen thousand, five hundred and ninety one.}"
+  },
+  {
+   "say": "That is how many small businesses owned mostly by women were created in Canada in an average year, from {2018|twenty eighteen} to {2022|twenty twenty two}, according to federal statistics."
+  },
+  {
+   "say": "About ten thousand closed each year. // So the count keeps growing."
+  },
+  {
+   "say": "And they start at a faster rate than those owned mostly by men. {11.8%|Eleven point eight percent} a year, against {9.6%|nine point six}."
+  },
+  {
+   "say": "Every one starts the same way. A skill. A first customer. // And a town that has not heard of it."
+  },
+  {
+   "say": "The lesson: a new business is a secret. Do not keep it."
+  },
+  {
+   "say": "Who has heard of yours? For a new business, Busier is one system: a website built for you, your Google Business Profile completed, and every customer who books asked for a review after their appointment. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
