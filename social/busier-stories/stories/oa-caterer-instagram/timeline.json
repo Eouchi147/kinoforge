@@ -1,0 +1,950 @@
+{
+ "duration": 55.474,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.27,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.78,
+   "end": 1.58,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.6,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.66,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.82,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "catering",
+   "start": 1.98,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "business.",
+   "start": 2.38,
+   "end": 2.88,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 2.9,
+   "end": 3.02,
+   "beat": 0
+  },
+  {
+   "w": "have",
+   "start": 3.02,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "Instagram.",
+   "start": 3.18,
+   "end": 3.9,
+   "beat": 0
+  },
+  {
+   "w": "Do",
+   "start": 3.92,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 4.06,
+   "end": 4.18,
+   "beat": 0
+  },
+  {
+   "w": "need",
+   "start": 4.14,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.3,
+   "end": 4.42,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 4.38,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "too?",
+   "start": 4.86,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 5.42,
+   "end": 5.8,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 5.82,
+   "end": 6.5,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 6.52,
+   "end": 6.68,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 6.7,
+   "end": 6.82,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 6.78,
+   "end": 6.93,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 6.95,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 7.18,
+   "end": 8.02,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 8.04,
+   "end": 8.498,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 8.518,
+   "end": 9.06,
+   "beat": 2
+  },
+  {
+   "w": "Instagram",
+   "start": 9.08,
+   "end": 9.698,
+   "beat": 2
+  },
+  {
+   "w": "only.",
+   "start": 9.718,
+   "end": 10.22,
+   "beat": 2
+  },
+  {
+   "w": "Great",
+   "start": 10.24,
+   "end": 10.498,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 10.518,
+   "end": 10.658,
+   "beat": 2
+  },
+  {
+   "w": "photos.",
+   "start": 10.678,
+   "end": 11.51,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 11.53,
+   "end": 11.65,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 11.638,
+   "end": 11.778,
+   "beat": 2
+  },
+  {
+   "w": "menu",
+   "start": 11.798,
+   "end": 12.258,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 12.278,
+   "end": 12.418,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 12.438,
+   "end": 12.578,
+   "beat": 2
+  },
+  {
+   "w": "prices",
+   "start": 12.598,
+   "end": 13.058,
+   "beat": 2
+  },
+  {
+   "w": "get",
+   "start": 13.078,
+   "end": 13.26,
+   "beat": 2
+  },
+  {
+   "w": "buried",
+   "start": 13.28,
+   "end": 13.698,
+   "beat": 2
+  },
+  {
+   "w": "under",
+   "start": 13.718,
+   "end": 13.938,
+   "beat": 2
+  },
+  {
+   "w": "new",
+   "start": 13.958,
+   "end": 14.178,
+   "beat": 2
+  },
+  {
+   "w": "posts.",
+   "start": 14.198,
+   "end": 15.07,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 15.09,
+   "end": 15.658,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 15.678,
+   "end": 16.08,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.1,
+   "end": 16.22,
+   "beat": 3
+  },
+  {
+   "w": "page",
+   "start": 16.238,
+   "end": 16.458,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 16.478,
+   "end": 16.618,
+   "beat": 3
+  },
+  {
+   "w": "links.",
+   "start": 16.638,
+   "end": 17.33,
+   "beat": 3
+  },
+  {
+   "w": "Better.",
+   "start": 17.35,
+   "end": 18.1,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 18.12,
+   "end": 18.24,
+   "beat": 3
+  },
+  {
+   "w": "there",
+   "start": 18.238,
+   "end": 18.378,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 18.398,
+   "end": 18.538,
+   "beat": 3
+  },
+  {
+   "w": "still",
+   "start": 18.558,
+   "end": 18.778,
+   "beat": 3
+  },
+  {
+   "w": "nowhere",
+   "start": 18.798,
+   "end": 19.178,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 19.198,
+   "end": 19.318,
+   "beat": 3
+  },
+  {
+   "w": "ask",
+   "start": 19.278,
+   "end": 19.418,
+   "beat": 3
+  },
+  {
+   "w": "for",
+   "start": 19.438,
+   "end": 19.578,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 19.598,
+   "end": 19.738,
+   "beat": 3
+  },
+  {
+   "w": "quote.",
+   "start": 19.758,
+   "end": 20.6,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 20.62,
+   "end": 21.178,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 21.198,
+   "end": 21.64,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 21.66,
+   "end": 21.78,
+   "beat": 4
+  },
+  {
+   "w": "small",
+   "start": 21.758,
+   "end": 22.058,
+   "beat": 4
+  },
+  {
+   "w": "website",
+   "start": 22.078,
+   "end": 22.538,
+   "beat": 4
+  },
+  {
+   "w": "that",
+   "start": 22.558,
+   "end": 22.698,
+   "beat": 4
+  },
+  {
+   "w": "Instagram",
+   "start": 22.718,
+   "end": 23.258,
+   "beat": 4
+  },
+  {
+   "w": "points",
+   "start": 23.278,
+   "end": 23.498,
+   "beat": 4
+  },
+  {
+   "w": "to.",
+   "start": 23.518,
+   "end": 24.03,
+   "beat": 4
+  },
+  {
+   "w": "Your",
+   "start": 24.05,
+   "end": 24.17,
+   "beat": 4
+  },
+  {
+   "w": "menu,",
+   "start": 24.158,
+   "end": 24.858,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 24.878,
+   "end": 25.178,
+   "beat": 4
+  },
+  {
+   "w": "area,",
+   "start": 25.198,
+   "end": 25.738,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 25.758,
+   "end": 26.058,
+   "beat": 4
+  },
+  {
+   "w": "request",
+   "start": 26.078,
+   "end": 26.458,
+   "beat": 4
+  },
+  {
+   "w": "form.",
+   "start": 26.478,
+   "end": 27.06,
+   "beat": 4
+  },
+  {
+   "w": "Instagram",
+   "start": 27.08,
+   "end": 27.658,
+   "beat": 5
+  },
+  {
+   "w": "brings",
+   "start": 27.678,
+   "end": 27.898,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.918,
+   "end": 28.058,
+   "beat": 5
+  },
+  {
+   "w": "attention.",
+   "start": 28.078,
+   "end": 28.94,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 28.96,
+   "end": 29.08,
+   "beat": 5
+  },
+  {
+   "w": "website",
+   "start": 29.038,
+   "end": 29.578,
+   "beat": 5
+  },
+  {
+   "w": "turns",
+   "start": 29.598,
+   "end": 29.818,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 29.838,
+   "end": 29.958,
+   "beat": 5
+  },
+  {
+   "w": "into",
+   "start": 29.918,
+   "end": 30.138,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 30.158,
+   "end": 30.278,
+   "beat": 5
+  },
+  {
+   "w": "request",
+   "start": 30.238,
+   "end": 30.698,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 30.718,
+   "end": 30.838,
+   "beat": 5
+  },
+  {
+   "w": "can",
+   "start": 30.798,
+   "end": 30.938,
+   "beat": 5
+  },
+  {
+   "w": "answer.",
+   "start": 30.958,
+   "end": 31.59,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 31.61,
+   "end": 31.738,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 31.758,
+   "end": 31.878,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 31.838,
+   "end": 32.218,
+   "beat": 6
+  },
+  {
+   "w": "list",
+   "start": 32.238,
+   "end": 32.538,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 32.558,
+   "end": 32.698,
+   "beat": 6
+  },
+  {
+   "w": "yours,",
+   "start": 32.718,
+   "end": 33.19,
+   "beat": 6
+  },
+  {
+   "w": "whatever",
+   "start": 33.21,
+   "end": 33.578,
+   "beat": 6
+  },
+  {
+   "w": "happens",
+   "start": 33.598,
+   "end": 33.898,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 33.918,
+   "end": 34.038,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 33.998,
+   "end": 34.138,
+   "beat": 6
+  },
+  {
+   "w": "app.",
+   "start": 34.158,
+   "end": 34.78,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 34.8,
+   "end": 34.973,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 34.993,
+   "end": 35.58,
+   "beat": 7
+  },
+  {
+   "w": "rent",
+   "start": 35.6,
+   "end": 36.013,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 36.033,
+   "end": 36.173,
+   "beat": 7
+  },
+  {
+   "w": "attention.",
+   "start": 36.193,
+   "end": 36.9,
+   "beat": 7
+  },
+  {
+   "w": "Own",
+   "start": 36.92,
+   "end": 37.213,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 37.233,
+   "end": 37.453,
+   "beat": 7
+  },
+  {
+   "w": "address.",
+   "start": 37.473,
+   "end": 38.28,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 38.3,
+   "end": 38.493,
+   "beat": 8
+  },
+  {
+   "w": "should",
+   "start": 38.513,
+   "end": 38.653,
+   "beat": 8
+  },
+  {
+   "w": "we",
+   "start": 38.673,
+   "end": 38.813,
+   "beat": 8
+  },
+  {
+   "w": "answer",
+   "start": 38.833,
+   "end": 39.213,
+   "beat": 8
+  },
+  {
+   "w": "next?",
+   "start": 39.233,
+   "end": 39.89,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 39.91,
+   "end": 40.03,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 39.953,
+   "end": 40.093,
+   "beat": 8
+  },
+  {
+   "w": "caterer,",
+   "start": 40.113,
+   "end": 40.88,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 40.9,
+   "end": 41.453,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 41.473,
+   "end": 41.693,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 41.713,
+   "end": 41.933,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 41.953,
+   "end": 42.62,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 42.64,
+   "end": 42.87,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 42.89,
+   "end": 43.03,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 43.05,
+   "end": 43.71,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 43.73,
+   "end": 43.91,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 43.93,
+   "end": 44.15,
+   "beat": 8
+  },
+  {
+   "w": "request",
+   "start": 44.17,
+   "end": 44.63,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 44.65,
+   "end": 44.79,
+   "beat": 8
+  },
+  {
+   "w": "saved",
+   "start": 44.81,
+   "end": 45.11,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.13,
+   "end": 45.27,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 45.29,
+   "end": 45.51,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 45.53,
+   "end": 45.67,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 45.69,
+   "end": 46.1,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.12,
+   "end": 46.24,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.25,
+   "end": 46.39,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 46.41,
+   "end": 46.79,
+   "beat": 8
+  },
+  {
+   "w": "list",
+   "start": 46.81,
+   "end": 47.11,
+   "beat": 8
+  },
+  {
+   "w": "stays",
+   "start": 47.13,
+   "end": 47.51,
+   "beat": 8
+  },
+  {
+   "w": "yours:",
+   "start": 47.53,
+   "end": 48.09,
+   "beat": 8
+  },
+  {
+   "w": "deleted",
+   "start": 48.11,
+   "end": 48.63,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 48.65,
+   "end": 48.79,
+   "beat": 8
+  },
+  {
+   "w": "request,",
+   "start": 48.81,
+   "end": 49.43,
+   "beat": 8
+  },
+  {
+   "w": "never",
+   "start": 49.45,
+   "end": 49.75,
+   "beat": 8
+  },
+  {
+   "w": "sold",
+   "start": 49.77,
+   "end": 50.07,
+   "beat": 8
+  },
+  {
+   "w": "or",
+   "start": 50.09,
+   "end": 50.23,
+   "beat": 8
+  },
+  {
+   "w": "shared.",
+   "start": 50.25,
+   "end": 50.87,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.89,
+   "end": 52.09,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.42
+  },
+  {
+   "i": 1,
+   "start": 5.42,
+   "word0": 17,
+   "v": {},
+   "end": 8.04
+  },
+  {
+   "i": 2,
+   "start": 8.04,
+   "word0": 24,
+   "v": {},
+   "end": 15.09
+  },
+  {
+   "i": 3,
+   "start": 15.09,
+   "word0": 42,
+   "v": {},
+   "end": 20.62
+  },
+  {
+   "i": 4,
+   "start": 20.62,
+   "word0": 59,
+   "v": {},
+   "end": 27.08
+  },
+  {
+   "i": 5,
+   "start": 27.08,
+   "word0": 75,
+   "v": {},
+   "end": 31.61
+  },
+  {
+   "i": 6,
+   "start": 31.61,
+   "word0": 89,
+   "v": {},
+   "end": 34.8
+  },
+  {
+   "i": 7,
+   "start": 34.8,
+   "word0": 100,
+   "v": {},
+   "end": 38.3
+  },
+  {
+   "i": 8,
+   "start": 38.3,
+   "word0": 108,
+   "v": {},
+   "end": 52.674
+  }
+ ],
+ "hook": "A caterer asks: I have Instagram. Do I need a website too?",
+ "series": "Owner asks",
+ "title": "Instagram or a website",
+ "end": {}
+}

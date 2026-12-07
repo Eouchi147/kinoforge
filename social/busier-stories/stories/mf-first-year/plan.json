@@ -1,0 +1,167 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Most",
+    "@year"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Most",
+    "@b0:year"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "chip": [
+    "@In",
+    "@Canada"
+   ],
+   "source": "Source: ISED, 2025",
+   "phases": [
+    {
+     "at": "@94.8%",
+     "n": 95,
+     "num": "94.8%",
+     "from": "@of",
+     "to": "@year",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@After",
+   "to": "@running",
+   "key": [
+    "two",
+    "three"
+   ],
+   "size": 104,
+   "y": 640,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@is#2",
+   "key": [
+    "long",
+    "run"
+   ],
+   "size": 80,
+   "y": 640,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@To",
+   "to": "@working",
+   "key": [
+    "three"
+   ],
+   "size": 100,
+   "y": 640,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "trio",
+   "beat": 6,
+   "at": "@people",
+   "items": [
+    {
+     "at": "@find",
+     "to": "@you",
+     "icon": "search"
+    },
+    {
+     "at": "@reach",
+     "to": "@you#2",
+     "icon": "phone"
+    },
+    {
+     "at": "@book",
+     "to": "@you#3",
+     "icon": "calendar"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@do",
+   "to": "@found",
+   "key": [
+    "found"
+   ],
+   "size": 84,
+   "y": 780,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Where",
+    "@five"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@website"
+    },
+    {
+     "from": "@your#2",
+     "to": "@completed"
+    },
+    {
+     "from": "@and",
+     "to": "@you"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

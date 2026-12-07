@@ -1,0 +1,144 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Most",
+    "@employees"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Most",
+    "@b0:employees"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Fact",
+   "verdictWord": "Fact",
+   "pick": "Fact"
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "source": "Source: ISED, 2025",
+   "phases": [
+    {
+     "at": "@59.1%",
+     "n": 59,
+     "num": "59.1%",
+     "from": "@of",
+     "to": "@people",
+     "color": "b"
+    },
+    {
+     "at": "@b4:77.3%",
+     "lab": "@b4:Add",
+     "n": 77,
+     "num": "77.3%",
+     "from": "@b4:Add",
+     "to": "@b4:people",
+     "color": "w"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "beat": 5,
+   "team": "@So",
+   "teamWords": [
+    "@a",
+    "@departments"
+   ],
+   "owner": "@It",
+   "ownerWords": [
+    "@a#2",
+    "@everything"
+   ]
+  },
+  {
+   "kind": "trio",
+   "beat": 6,
+   "items": [
+    {
+     "at": "@Answering",
+     "to": "@Answering",
+     "icon": "phone"
+    },
+    {
+     "at": "@quoting",
+     "to": "@quoting",
+     "icon": "mail"
+    },
+    {
+     "at": "@booking",
+     "to": "@invoicing",
+     "icon": "calendar"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@small",
+   "to": "@be",
+   "key": [
+    "normal"
+   ],
+   "size": 76,
+   "y": 760,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Which",
+    "@first"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@an",
+     "to": "@call"
+    },
+    {
+     "from": "@online",
+     "to": "@times"
+    },
+    {
+     "from": "@every#2",
+     "to": "@calendar"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

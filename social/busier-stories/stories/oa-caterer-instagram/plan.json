@@ -1,0 +1,127 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a catering business. I have Instagram."
+    },
+    {
+     "at": "@b0:Do",
+     "side": "in",
+     "text": "Do I need a website too?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: Instagram only.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Great for photos",
+        "at": "@b2:Great"
+       }
+      ],
+      "cons": [
+       {
+        "text": "menu and prices get buried",
+        "at": "@b2:buried"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: a page of links.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Better",
+        "at": "@b3:Better"
+       }
+      ],
+      "cons": [
+       {
+        "text": "nowhere to ask for a quote",
+        "at": "@b3:nowhere"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: a small website that Instagram points to. Your menu, your area, one request form."
+    },
+    {
+     "at": "@b5:Instagram",
+     "side": "out",
+     "text": "Instagram brings the attention. The website turns it into a request you can answer."
+    },
+    {
+     "at": "@b6:And",
+     "side": "out",
+     "hi": true,
+     "text": "And the customer list is yours, whatever happens to the app."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@rent",
+   "to": "@address",
+   "key": [
+    "own"
+   ],
+   "size": 100,
+   "y": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@you"
+    },
+    {
+     "from": "@and#2",
+     "to": "@yours"
+    },
+    {
+     "from": "@deleted",
+     "to": "@shared"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

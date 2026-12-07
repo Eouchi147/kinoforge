@@ -1,0 +1,136 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "candles",
+   "beat": 0,
+   "text": "@text",
+   "insta": "@Instagram",
+   "email": "@email",
+   "wait": "@when"
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "at": "@People",
+   "from": "@People",
+   "to": "@wins",
+   "key": [
+    "fast",
+    "clear"
+   ],
+   "size": 80,
+   "y": 640
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Answer faster",
+   "intro": [
+    "@b2:So",
+    "@b2:easy"
+   ],
+   "key": [
+    "easy"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "Same everywhere",
+     "panel": "same"
+    },
+    {
+     "at": "@b3:Two",
+     "title": "Three answers",
+     "panel": "answers",
+     "a1": "@b3:Price",
+     "a1w": [
+      "@b3:Price",
+      "@b3:Price"
+     ],
+     "a2": "@b3:pickup",
+     "a2w": [
+      "@b3:pickup",
+      "@b3:pickup"
+     ],
+     "a3": "@b3:how",
+     "a3w": [
+      "@b3:how",
+      "@b3:ahead"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "Set times",
+     "panel": "times",
+     "a1": "@b4:Morning",
+     "a1w": [
+      "@b4:Morning",
+      "@b4:Morning"
+     ],
+     "a2": "@b4:lunch",
+     "a2w": [
+      "@b4:lunch",
+      "@b4:lunch"
+     ],
+     "a3": "@b4:evening",
+     "a3w": [
+      "@b4:evening",
+      "@b4:evening"
+     ]
+    },
+    {
+     "at": "@b5:And",
+     "title": "Say when",
+     "panel": "when",
+     "say": "@b5:reply"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@you",
+   "to": "@faster",
+   "key": [
+    "faster"
+   ],
+   "size": 96,
+   "y": 800,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@How",
+    "@you"
+   ],
+   "head": [
+    "@For#2",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@website"
+    },
+    {
+     "from": "@with",
+     "to": "@information"
+    },
+    {
+     "from": "@and#2",
+     "to": "@you#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

@@ -1,0 +1,992 @@
+{
+ "duration": 55.842,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.55,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.57,
+   "end": 1.69,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.66,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.82,
+   "end": 1.94,
+   "beat": 0
+  },
+  {
+   "w": "nail",
+   "start": 1.9,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "studio.",
+   "start": 2.3,
+   "end": 2.81,
+   "beat": 0
+  },
+  {
+   "w": "Clients",
+   "start": 2.83,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "book",
+   "start": 3.26,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "by",
+   "start": 3.58,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "sending",
+   "start": 3.74,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "me",
+   "start": 3.98,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "messages.",
+   "start": 4.14,
+   "end": 4.88,
+   "beat": 0
+  },
+  {
+   "w": "Should",
+   "start": 4.9,
+   "end": 5.02,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.02,
+   "end": 5.14,
+   "beat": 0
+  },
+  {
+   "w": "switch",
+   "start": 5.1,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 5.42,
+   "end": 5.54,
+   "beat": 0
+  },
+  {
+   "w": "online",
+   "start": 5.5,
+   "end": 5.88,
+   "beat": 0
+  },
+  {
+   "w": "booking?",
+   "start": 5.9,
+   "end": 6.53,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 6.55,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 6.94,
+   "end": 7.51,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 7.53,
+   "end": 7.65,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 7.66,
+   "end": 7.78,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 7.74,
+   "end": 7.88,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 7.9,
+   "end": 8.12,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 8.14,
+   "end": 8.82,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 8.84,
+   "end": 9.26,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 9.28,
+   "end": 9.78,
+   "beat": 2
+  },
+  {
+   "w": "keep",
+   "start": 9.8,
+   "end": 9.98,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 10.0,
+   "end": 10.141,
+   "beat": 2
+  },
+  {
+   "w": "messages.",
+   "start": 10.161,
+   "end": 10.86,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 10.88,
+   "end": 11.021,
+   "beat": 2
+  },
+  {
+   "w": "feels",
+   "start": 11.041,
+   "end": 11.34,
+   "beat": 2
+  },
+  {
+   "w": "personal.",
+   "start": 11.36,
+   "end": 12.17,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 12.19,
+   "end": 12.31,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 12.24,
+   "end": 12.38,
+   "beat": 2
+  },
+  {
+   "w": "answer",
+   "start": 12.4,
+   "end": 12.7,
+   "beat": 2
+  },
+  {
+   "w": "at",
+   "start": 12.72,
+   "end": 12.86,
+   "beat": 2
+  },
+  {
+   "w": "midnight,",
+   "start": 12.88,
+   "end": 13.39,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 13.41,
+   "end": 13.53,
+   "beat": 2
+  },
+  {
+   "w": "double",
+   "start": 13.52,
+   "end": 13.82,
+   "beat": 2
+  },
+  {
+   "w": "bookings",
+   "start": 13.84,
+   "end": 14.38,
+   "beat": 2
+  },
+  {
+   "w": "happen.",
+   "start": 14.4,
+   "end": 14.98,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 15.0,
+   "end": 15.42,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 15.44,
+   "end": 16.05,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.07,
+   "end": 16.19,
+   "beat": 3
+  },
+  {
+   "w": "booking",
+   "start": 16.16,
+   "end": 16.54,
+   "beat": 3
+  },
+  {
+   "w": "app",
+   "start": 16.56,
+   "end": 16.78,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 16.8,
+   "end": 16.94,
+   "beat": 3
+  },
+  {
+   "w": "its",
+   "start": 16.96,
+   "end": 17.18,
+   "beat": 3
+  },
+  {
+   "w": "own",
+   "start": 17.2,
+   "end": 17.34,
+   "beat": 3
+  },
+  {
+   "w": "marketplace.",
+   "start": 17.36,
+   "end": 18.27,
+   "beat": 3
+  },
+  {
+   "w": "Easy",
+   "start": 18.29,
+   "end": 18.63,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 18.65,
+   "end": 18.79,
+   "beat": 3
+  },
+  {
+   "w": "start.",
+   "start": 18.81,
+   "end": 19.34,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 19.36,
+   "end": 19.48,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 19.45,
+   "end": 19.59,
+   "beat": 3
+  },
+  {
+   "w": "studio",
+   "start": 19.61,
+   "end": 20.07,
+   "beat": 3
+  },
+  {
+   "w": "sits",
+   "start": 20.09,
+   "end": 20.39,
+   "beat": 3
+  },
+  {
+   "w": "beside",
+   "start": 20.41,
+   "end": 20.79,
+   "beat": 3
+  },
+  {
+   "w": "every",
+   "start": 20.81,
+   "end": 21.03,
+   "beat": 3
+  },
+  {
+   "w": "competitor.",
+   "start": 21.05,
+   "end": 22.08,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 22.1,
+   "end": 22.63,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 22.65,
+   "end": 23.0,
+   "beat": 4
+  },
+  {
+   "w": "booking",
+   "start": 23.02,
+   "end": 23.43,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 23.45,
+   "end": 23.59,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 23.61,
+   "end": 23.75,
+   "beat": 4
+  },
+  {
+   "w": "own",
+   "start": 23.77,
+   "end": 23.91,
+   "beat": 4
+  },
+  {
+   "w": "website.",
+   "start": 23.93,
+   "end": 24.6,
+   "beat": 4
+  },
+  {
+   "w": "Your",
+   "start": 24.62,
+   "end": 24.87,
+   "beat": 4
+  },
+  {
+   "w": "times,",
+   "start": 24.89,
+   "end": 25.64,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 25.66,
+   "end": 25.79,
+   "beat": 4
+  },
+  {
+   "w": "prices,",
+   "start": 25.81,
+   "end": 26.7,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 26.72,
+   "end": 26.87,
+   "beat": 4
+  },
+  {
+   "w": "clients.",
+   "start": 26.89,
+   "end": 27.77,
+   "beat": 4
+  },
+  {
+   "w": "Clients",
+   "start": 27.79,
+   "end": 28.251,
+   "beat": 5
+  },
+  {
+   "w": "book",
+   "start": 28.271,
+   "end": 28.491,
+   "beat": 5
+  },
+  {
+   "w": "while",
+   "start": 28.511,
+   "end": 28.731,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 28.751,
+   "end": 28.9,
+   "beat": 5
+  },
+  {
+   "w": "work,",
+   "start": 28.92,
+   "end": 29.15,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 29.17,
+   "end": 29.291,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 29.311,
+   "end": 29.451,
+   "beat": 5
+  },
+  {
+   "w": "both",
+   "start": 29.471,
+   "end": 29.611,
+   "beat": 5
+  },
+  {
+   "w": "get",
+   "start": 29.631,
+   "end": 29.771,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 29.791,
+   "end": 29.931,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 29.951,
+   "end": 30.091,
+   "beat": 5
+  },
+  {
+   "w": "writing.",
+   "start": 30.111,
+   "end": 30.51,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 30.53,
+   "end": 30.731,
+   "beat": 6
+  },
+  {
+   "w": "messages",
+   "start": 30.751,
+   "end": 31.371,
+   "beat": 6
+  },
+  {
+   "w": "stay,",
+   "start": 31.391,
+   "end": 31.94,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 31.96,
+   "end": 32.08,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 32.031,
+   "end": 32.171,
+   "beat": 6
+  },
+  {
+   "w": "questions",
+   "start": 32.191,
+   "end": 32.651,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 32.671,
+   "end": 32.891,
+   "beat": 6
+  },
+  {
+   "w": "really",
+   "start": 32.911,
+   "end": 33.211,
+   "beat": 6
+  },
+  {
+   "w": "need",
+   "start": 33.231,
+   "end": 33.451,
+   "beat": 6
+  },
+  {
+   "w": "you.",
+   "start": 33.471,
+   "end": 34.07,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 34.09,
+   "end": 34.21,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 34.191,
+   "end": 35.04,
+   "beat": 7
+  },
+  {
+   "w": "let",
+   "start": 35.06,
+   "end": 35.291,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 35.311,
+   "end": 35.531,
+   "beat": 7
+  },
+  {
+   "w": "book",
+   "start": 35.551,
+   "end": 35.851,
+   "beat": 7
+  },
+  {
+   "w": "while",
+   "start": 35.871,
+   "end": 36.091,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 36.111,
+   "end": 36.33,
+   "beat": 7
+  },
+  {
+   "w": "work.",
+   "start": 36.35,
+   "end": 36.67,
+   "beat": 7
+  },
+  {
+   "w": "Talk",
+   "start": 36.69,
+   "end": 36.971,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 36.991,
+   "end": 37.131,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 37.151,
+   "end": 37.271,
+   "beat": 7
+  },
+  {
+   "w": "matters.",
+   "start": 37.231,
+   "end": 38.08,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 38.1,
+   "end": 38.251,
+   "beat": 8
+  },
+  {
+   "w": "should",
+   "start": 38.271,
+   "end": 38.411,
+   "beat": 8
+  },
+  {
+   "w": "we",
+   "start": 38.431,
+   "end": 38.551,
+   "beat": 8
+  },
+  {
+   "w": "answer",
+   "start": 38.511,
+   "end": 38.9,
+   "beat": 8
+  },
+  {
+   "w": "next?",
+   "start": 38.92,
+   "end": 39.52,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 39.54,
+   "end": 39.66,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 39.56,
+   "end": 39.691,
+   "beat": 8
+  },
+  {
+   "w": "nail",
+   "start": 39.711,
+   "end": 40.091,
+   "beat": 8
+  },
+  {
+   "w": "studio,",
+   "start": 40.111,
+   "end": 40.78,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 40.8,
+   "end": 41.371,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 41.391,
+   "end": 41.611,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 41.631,
+   "end": 41.851,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 41.871,
+   "end": 42.5,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 42.52,
+   "end": 42.971,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 42.991,
+   "end": 43.371,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 43.391,
+   "end": 43.531,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.551,
+   "end": 43.691,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 43.711,
+   "end": 44.011,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 44.031,
+   "end": 44.251,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 44.271,
+   "end": 45.0,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 45.02,
+   "end": 45.171,
+   "beat": 8
+  },
+  {
+   "w": "confirmation",
+   "start": 45.191,
+   "end": 45.811,
+   "beat": 8
+  },
+  {
+   "w": "email",
+   "start": 45.831,
+   "end": 46.211,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 46.231,
+   "end": 46.351,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.311,
+   "end": 46.451,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 46.471,
+   "end": 46.931,
+   "beat": 8
+  },
+  {
+   "w": "when",
+   "start": 46.951,
+   "end": 47.071,
+   "beat": 8
+  },
+  {
+   "w": "they",
+   "start": 47.031,
+   "end": 47.171,
+   "beat": 8
+  },
+  {
+   "w": "give",
+   "start": 47.191,
+   "end": 47.331,
+   "beat": 8
+  },
+  {
+   "w": "their",
+   "start": 47.351,
+   "end": 47.491,
+   "beat": 8
+  },
+  {
+   "w": "email",
+   "start": 47.511,
+   "end": 47.891,
+   "beat": 8
+  },
+  {
+   "w": "address,",
+   "start": 47.911,
+   "end": 48.7,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 48.72,
+   "end": 48.851,
+   "beat": 8
+  },
+  {
+   "w": "each",
+   "start": 48.871,
+   "end": 49.091,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 49.111,
+   "end": 49.491,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 49.511,
+   "end": 49.731,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 49.751,
+   "end": 49.871,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 49.831,
+   "end": 49.971,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 49.991,
+   "end": 50.291,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 50.311,
+   "end": 50.451,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 50.471,
+   "end": 50.691,
+   "beat": 8
+  },
+  {
+   "w": "calendar.",
+   "start": 50.711,
+   "end": 51.42,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.44,
+   "end": 52.64,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.55
+  },
+  {
+   "i": 1,
+   "start": 6.55,
+   "word0": 20,
+   "v": {},
+   "end": 8.84
+  },
+  {
+   "i": 2,
+   "start": 8.84,
+   "word0": 27,
+   "v": {},
+   "end": 15.0
+  },
+  {
+   "i": 3,
+   "start": 15.0,
+   "word0": 44,
+   "v": {},
+   "end": 22.1
+  },
+  {
+   "i": 4,
+   "start": 22.1,
+   "word0": 63,
+   "v": {},
+   "end": 27.79
+  },
+  {
+   "i": 5,
+   "start": 27.79,
+   "word0": 76,
+   "v": {},
+   "end": 30.53
+  },
+  {
+   "i": 6,
+   "start": 30.53,
+   "word0": 88,
+   "v": {},
+   "end": 34.09
+  },
+  {
+   "i": 7,
+   "start": 34.09,
+   "word0": 98,
+   "v": {},
+   "end": 38.1
+  },
+  {
+   "i": 8,
+   "start": 38.1,
+   "word0": 110,
+   "v": {},
+   "end": 53.042
+  }
+ ],
+ "hook": "A nail studio owner asks: clients book by message. Should I switch to online booking?",
+ "series": "Owner asks",
+ "title": "Messages or online booking",
+ "end": {}
+}

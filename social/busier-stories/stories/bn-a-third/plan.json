@@ -1,0 +1,157 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "ISED",
+  "2025"
+ ],
+ "allowWhy": "the source (ISED, Key Small Business Statistics 2025) is named on screen so viewers can check it; the voice says \"federal statistics\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@33.2%",
+   "big": "@33.2%",
+   "size": 72,
+   "bigSize": 250,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@small",
+    "@businesses"
+   ],
+   "year": [
+    "@2022",
+    "@2022"
+   ],
+   "sub": [
+    "@Canada's",
+    "@economy"
+   ],
+   "key": [
+    "economy"
+   ],
+   "source": "Source: ISED, 2025"
+  },
+  {
+   "kind": "dots",
+   "beat": 2,
+   "source": "Source: ISED, 2025",
+   "phases": [
+    {
+     "at": "@About",
+     "n": 33,
+     "num": "33.2%",
+     "from": "@About",
+     "to": "@people",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "team",
+   "beat": 3,
+   "team": "@No",
+   "teamWords": [
+    "@No",
+    "@department"
+   ],
+   "owner": "@Just",
+   "ownerWords": [
+    "@Just",
+    "@up"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@But",
+   "to": "@work",
+   "key": [
+    "only"
+   ],
+   "size": 110,
+   "y": 640,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 4,
+   "at": "@It",
+   "items": [
+    {
+     "at": "@phone",
+     "to": "@phone",
+     "icon": "phone"
+    },
+    {
+     "at": "@messages",
+     "to": "@messages",
+     "icon": "chat"
+    },
+    {
+     "at": "@quotes",
+     "to": "@quotes",
+     "icon": "card"
+    }
+   ]
+  },
+  {
+   "kind": "bounce",
+   "beat": 5,
+   "next": "@else"
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@you",
+   "to": "@it",
+   "key": [
+    "third"
+   ],
+   "size": 120,
+   "y": 820,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@How",
+    "@week"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@an",
+     "to": "@call"
+    },
+    {
+     "from": "@books",
+     "to": "@work"
+    },
+    {
+     "from": "@and",
+     "to": "@ends"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

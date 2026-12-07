@@ -1,0 +1,97 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "match",
+   "beat": 0,
+   "a": "@Instagram",
+   "b": "@Facebook",
+   "c": "@Google",
+   "none": "@nothing",
+   "say": [
+    "@b1:A",
+    "@b1:none"
+   ],
+   "steps": [
+    {
+     "at": "@b2:First",
+     "to": "@b2:everywhere",
+     "row": "name",
+     "key": [
+      "one",
+      "name"
+     ]
+    },
+    {
+     "at": "@b3:Second",
+     "to": "@b3:email",
+     "row": "contact",
+     "key": [
+      "one"
+     ]
+    },
+    {
+     "at": "@b4:Third",
+     "to": "@b4:word#2",
+     "row": "hours",
+     "key": [
+      "same"
+     ]
+    },
+    {
+     "at": "@b5:Fourth",
+     "to": "@b5:you",
+     "row": "photo",
+     "key": [
+      "photo"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@be",
+   "to": "@famous",
+   "key": [
+    "recognise"
+   ],
+   "size": 88,
+   "y": 800,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Does",
+    "@everywhere"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@words"
+    },
+    {
+     "from": "@your#5",
+     "to": "@completed"
+    },
+    {
+     "from": "@every",
+     "to": "@you#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "theme": "fix",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "plumber"
+   },
+   "beat": 0,
+   "view": [
+    0.86,
+    330
+   ],
+   "down": "@up",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 130,
+     "y": 505,
+     "size": 100,
+     "color": "#ff4d4d",
+     "rot": -0.03,
+     "maxW": 720
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "plumber"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    0.86,
+    330
+   ],
+   "view2": [
+    1.4,
+    300
+   ],
+   "zoom": "@serving",
+   "scroll": [
+    "@serving",
+    0,
+    110,
+    0.9
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      322,
+      382,
+      136
+     ],
+     "at": "@Which"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "plumber",
+    "fix": "area"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    110,
+    110,
+    0.1
+   ],
+   "fixAt": "@towns",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      20,
+      320,
+      390,
+      142
+     ],
+     "at": "@name",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "plumber",
+    "fixed": [
+     "area"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@page",
+    110,
+    290,
+    0.9
+   ],
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      502,
+      382,
+      176
+     ],
+     "at": "@business"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "plumber",
+    "fixed": [
+     "area"
+    ],
+    "fix": "urgent"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    290,
+    290,
+    0.1
+   ],
+   "fixAt": "@right",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      502,
+      382,
+      176
+     ],
+     "at": "@call",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "plumber",
+    "fixed": [
+     "area",
+     "urgent"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@send",
+    290,
+    500,
+    0.9
+   ],
+   "sentAt": "@nothing",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      862,
+      382,
+      130
+     ],
+     "at": "@Did"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "plumber",
+    "fixed": [
+     "area",
+     "urgent"
+    ],
+    "fix": "form"
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    500,
+    500,
+    0.1
+   ],
+   "fixAt": "@We",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      24,
+      722,
+      382,
+      246
+     ],
+     "at": "@hear",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@first",
+   "key": [
+    "leak"
+   ],
+   "size": 80,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@you"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#2",
+     "to": "@you#2"
+    },
+    {
+     "from": "@quotes",
+     "to": "@invoices"
+    },
+    {
+     "from": "@an",
+     "to": "@take"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

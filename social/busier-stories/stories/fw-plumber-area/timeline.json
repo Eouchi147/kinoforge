@@ -1,0 +1,938 @@
+{
+ "duration": 52.157,
+ "words": [
+  {
+   "w": "This",
+   "start": 0.27,
+   "end": 0.39,
+   "beat": 0
+  },
+  {
+   "w": "plumber",
+   "start": 0.38,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "does",
+   "start": 0.94,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "great",
+   "start": 1.1,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "work.",
+   "start": 1.26,
+   "end": 1.81,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 1.83,
+   "end": 1.95,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 1.9,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "makes",
+   "start": 2.38,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "people",
+   "start": 2.62,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 2.78,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.94,
+   "end": 3.06,
+   "beat": 0
+  },
+  {
+   "w": "hurry",
+   "start": 3.02,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "give",
+   "start": 3.34,
+   "end": 3.63,
+   "beat": 0
+  },
+  {
+   "w": "up.",
+   "start": 3.65,
+   "end": 4.05,
+   "beat": 0
+  },
+  {
+   "w": "Three",
+   "start": 4.07,
+   "end": 4.3,
+   "beat": 0
+  },
+  {
+   "w": "fixes.",
+   "start": 4.32,
+   "end": 5.04,
+   "beat": 0
+  },
+  {
+   "w": "Problem",
+   "start": 5.06,
+   "end": 5.4,
+   "beat": 1
+  },
+  {
+   "w": "one.",
+   "start": 5.42,
+   "end": 5.81,
+   "beat": 1
+  },
+  {
+   "w": "It",
+   "start": 5.83,
+   "end": 6.04,
+   "beat": 1
+  },
+  {
+   "w": "says:",
+   "start": 6.06,
+   "end": 6.67,
+   "beat": 1
+  },
+  {
+   "w": "serving",
+   "start": 6.69,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.18,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "area.",
+   "start": 7.34,
+   "end": 7.86,
+   "beat": 1
+  },
+  {
+   "w": "Which",
+   "start": 7.88,
+   "end": 8.12,
+   "beat": 1
+  },
+  {
+   "w": "area?",
+   "start": 8.14,
+   "end": 8.84,
+   "beat": 1
+  },
+  {
+   "w": "Fix:",
+   "start": 8.86,
+   "end": 9.38,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 9.4,
+   "end": 9.528,
+   "beat": 2
+  },
+  {
+   "w": "towns",
+   "start": 9.548,
+   "end": 9.848,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 9.868,
+   "end": 10.008,
+   "beat": 2
+  },
+  {
+   "w": "cover,",
+   "start": 10.028,
+   "end": 10.39,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 10.41,
+   "end": 10.648,
+   "beat": 2
+  },
+  {
+   "w": "name.",
+   "start": 10.668,
+   "end": 11.14,
+   "beat": 2
+  },
+  {
+   "w": "Problem",
+   "start": 11.16,
+   "end": 11.528,
+   "beat": 3
+  },
+  {
+   "w": "two.",
+   "start": 11.548,
+   "end": 12.01,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 12.03,
+   "end": 12.168,
+   "beat": 3
+  },
+  {
+   "w": "pipe",
+   "start": 12.188,
+   "end": 12.52,
+   "beat": 3
+  },
+  {
+   "w": "has",
+   "start": 12.54,
+   "end": 12.66,
+   "beat": 3
+  },
+  {
+   "w": "burst.",
+   "start": 12.67,
+   "end": 13.28,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 13.3,
+   "end": 13.448,
+   "beat": 3
+  },
+  {
+   "w": "page",
+   "start": 13.468,
+   "end": 13.768,
+   "beat": 3
+  },
+  {
+   "w": "says:",
+   "start": 13.788,
+   "end": 14.42,
+   "beat": 3
+  },
+  {
+   "w": "we",
+   "start": 14.44,
+   "end": 14.568,
+   "beat": 3
+  },
+  {
+   "w": "reply",
+   "start": 14.588,
+   "end": 15.048,
+   "beat": 3
+  },
+  {
+   "w": "within",
+   "start": 15.068,
+   "end": 15.368,
+   "beat": 3
+  },
+  {
+   "w": "two",
+   "start": 15.388,
+   "end": 15.528,
+   "beat": 3
+  },
+  {
+   "w": "business",
+   "start": 15.548,
+   "end": 15.928,
+   "beat": 3
+  },
+  {
+   "w": "days.",
+   "start": 15.948,
+   "end": 16.64,
+   "beat": 3
+  },
+  {
+   "w": "Fix:",
+   "start": 16.66,
+   "end": 17.39,
+   "beat": 4
+  },
+  {
+   "w": "say",
+   "start": 17.41,
+   "end": 17.711,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 17.731,
+   "end": 17.871,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 17.891,
+   "end": 18.031,
+   "beat": 4
+  },
+  {
+   "w": "do",
+   "start": 18.051,
+   "end": 18.191,
+   "beat": 4
+  },
+  {
+   "w": "right",
+   "start": 18.211,
+   "end": 18.431,
+   "beat": 4
+  },
+  {
+   "w": "now.",
+   "start": 18.451,
+   "end": 18.97,
+   "beat": 4
+  },
+  {
+   "w": "For",
+   "start": 18.99,
+   "end": 19.11,
+   "beat": 4
+  },
+  {
+   "w": "an",
+   "start": 19.091,
+   "end": 19.231,
+   "beat": 4
+  },
+  {
+   "w": "emergency,",
+   "start": 19.251,
+   "end": 19.951,
+   "beat": 4
+  },
+  {
+   "w": "call",
+   "start": 19.971,
+   "end": 20.191,
+   "beat": 4
+  },
+  {
+   "w": "this",
+   "start": 20.211,
+   "end": 20.431,
+   "beat": 4
+  },
+  {
+   "w": "number,",
+   "start": 20.451,
+   "end": 20.91,
+   "beat": 4
+  },
+  {
+   "w": "day",
+   "start": 20.93,
+   "end": 21.231,
+   "beat": 4
+  },
+  {
+   "w": "or",
+   "start": 21.251,
+   "end": 21.391,
+   "beat": 4
+  },
+  {
+   "w": "night.",
+   "start": 21.411,
+   "end": 22.17,
+   "beat": 4
+  },
+  {
+   "w": "Problem",
+   "start": 22.19,
+   "end": 22.671,
+   "beat": 5
+  },
+  {
+   "w": "three.",
+   "start": 22.691,
+   "end": 23.27,
+   "beat": 5
+  },
+  {
+   "w": "You",
+   "start": 23.29,
+   "end": 23.41,
+   "beat": 5
+  },
+  {
+   "w": "send",
+   "start": 23.411,
+   "end": 23.77,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 23.79,
+   "end": 23.951,
+   "beat": 5
+  },
+  {
+   "w": "form,",
+   "start": 23.971,
+   "end": 24.36,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 24.38,
+   "end": 24.511,
+   "beat": 5
+  },
+  {
+   "w": "nothing",
+   "start": 24.531,
+   "end": 24.911,
+   "beat": 5
+  },
+  {
+   "w": "happens.",
+   "start": 24.931,
+   "end": 25.49,
+   "beat": 5
+  },
+  {
+   "w": "Did",
+   "start": 25.51,
+   "end": 25.631,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 25.651,
+   "end": 25.791,
+   "beat": 5
+  },
+  {
+   "w": "go",
+   "start": 25.811,
+   "end": 25.951,
+   "beat": 5
+  },
+  {
+   "w": "through?",
+   "start": 25.971,
+   "end": 26.63,
+   "beat": 5
+  },
+  {
+   "w": "Fix:",
+   "start": 26.65,
+   "end": 27.19,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 27.21,
+   "end": 27.33,
+   "beat": 6
+  },
+  {
+   "w": "clear",
+   "start": 27.331,
+   "end": 27.631,
+   "beat": 6
+  },
+  {
+   "w": "message.",
+   "start": 27.651,
+   "end": 28.43,
+   "beat": 6
+  },
+  {
+   "w": "We",
+   "start": 28.45,
+   "end": 28.591,
+   "beat": 6
+  },
+  {
+   "w": "got",
+   "start": 28.611,
+   "end": 28.831,
+   "beat": 6
+  },
+  {
+   "w": "it,",
+   "start": 28.851,
+   "end": 29.2,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 29.22,
+   "end": 29.471,
+   "beat": 6
+  },
+  {
+   "w": "here",
+   "start": 29.491,
+   "end": 29.631,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 29.651,
+   "end": 29.791,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 29.811,
+   "end": 30.031,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 30.051,
+   "end": 30.191,
+   "beat": 6
+  },
+  {
+   "w": "will",
+   "start": 30.211,
+   "end": 30.331,
+   "beat": 6
+  },
+  {
+   "w": "hear",
+   "start": 30.291,
+   "end": 30.511,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 30.531,
+   "end": 30.671,
+   "beat": 6
+  },
+  {
+   "w": "us.",
+   "start": 30.691,
+   "end": 31.08,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 31.1,
+   "end": 31.231,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 31.251,
+   "end": 32.01,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 32.03,
+   "end": 32.15,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 32.15,
+   "end": 32.591,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 32.611,
+   "end": 32.751,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 32.771,
+   "end": 32.891,
+   "beat": 7
+  },
+  {
+   "w": "leak",
+   "start": 32.851,
+   "end": 33.311,
+   "beat": 7
+  },
+  {
+   "w": "will",
+   "start": 33.331,
+   "end": 33.551,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 33.571,
+   "end": 33.791,
+   "beat": 7
+  },
+  {
+   "w": "solve",
+   "start": 33.811,
+   "end": 34.111,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 34.131,
+   "end": 34.271,
+   "beat": 7
+  },
+  {
+   "w": "puzzle",
+   "start": 34.291,
+   "end": 34.671,
+   "beat": 7
+  },
+  {
+   "w": "first.",
+   "start": 34.691,
+   "end": 35.55,
+   "beat": 7
+  },
+  {
+   "w": "What",
+   "start": 35.57,
+   "end": 35.69,
+   "beat": 8
+  },
+  {
+   "w": "happens",
+   "start": 35.686,
+   "end": 36.066,
+   "beat": 8
+  },
+  {
+   "w": "after",
+   "start": 36.086,
+   "end": 36.306,
+   "beat": 8
+  },
+  {
+   "w": "someone",
+   "start": 36.326,
+   "end": 36.626,
+   "beat": 8
+  },
+  {
+   "w": "writes",
+   "start": 36.646,
+   "end": 36.946,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 36.966,
+   "end": 37.68,
+   "beat": 8
+  },
+  {
+   "w": "you?",
+   "start": 37.7,
+   "end": 37.82,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.72,
+   "end": 37.84,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.74,
+   "end": 37.86,
+   "beat": 8
+  },
+  {
+   "w": "plumber,",
+   "start": 37.87,
+   "end": 38.47,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.49,
+   "end": 39.106,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 39.126,
+   "end": 39.266,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.286,
+   "end": 39.666,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.686,
+   "end": 40.19,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.21,
+   "end": 40.33,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 40.326,
+   "end": 40.866,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 40.886,
+   "end": 41.026,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 41.046,
+   "end": 41.266,
+   "beat": 8
+  },
+  {
+   "w": "request",
+   "start": 41.286,
+   "end": 41.746,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 41.766,
+   "end": 41.906,
+   "beat": 8
+  },
+  {
+   "w": "saved",
+   "start": 41.926,
+   "end": 42.306,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 42.326,
+   "end": 42.446,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 42.406,
+   "end": 42.64,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 42.66,
+   "end": 42.78,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 42.726,
+   "end": 43.24,
+   "beat": 8
+  },
+  {
+   "w": "quotes",
+   "start": 43.26,
+   "end": 43.736,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 43.756,
+   "end": 43.876,
+   "beat": 8
+  },
+  {
+   "w": "invoices,",
+   "start": 43.836,
+   "end": 44.59,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 44.61,
+   "end": 44.776,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 44.796,
+   "end": 44.936,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 44.956,
+   "end": 45.256,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 45.276,
+   "end": 45.896,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 45.916,
+   "end": 46.056,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 46.076,
+   "end": 46.216,
+   "beat": 8
+  },
+  {
+   "w": "calls",
+   "start": 46.236,
+   "end": 46.54,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 46.56,
+   "end": 46.696,
+   "beat": 8
+  },
+  {
+   "w": "cannot",
+   "start": 46.716,
+   "end": 47.096,
+   "beat": 8
+  },
+  {
+   "w": "take.",
+   "start": 47.116,
+   "end": 47.65,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.67,
+   "end": 48.87,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.06
+  },
+  {
+   "i": 1,
+   "start": 5.06,
+   "word0": 16,
+   "v": {},
+   "end": 8.86
+  },
+  {
+   "i": 2,
+   "start": 8.86,
+   "word0": 25,
+   "v": {},
+   "end": 11.16
+  },
+  {
+   "i": 3,
+   "start": 11.16,
+   "word0": 32,
+   "v": {},
+   "end": 16.66
+  },
+  {
+   "i": 4,
+   "start": 16.66,
+   "word0": 47,
+   "v": {},
+   "end": 22.19
+  },
+  {
+   "i": 5,
+   "start": 22.19,
+   "word0": 63,
+   "v": {},
+   "end": 26.65
+  },
+  {
+   "i": 6,
+   "start": 26.65,
+   "word0": 76,
+   "v": {},
+   "end": 31.1
+  },
+  {
+   "i": 7,
+   "start": 31.1,
+   "word0": 92,
+   "v": {},
+   "end": 35.57
+  },
+  {
+   "i": 8,
+   "start": 35.57,
+   "word0": 105,
+   "v": {},
+   "end": 49.357
+  }
+ ],
+ "hook": "This plumber is good and busy. The website does not say where, or when, or what happens next.",
+ "series": "Fix this website",
+ "title": "Which area?",
+ "end": {}
+}

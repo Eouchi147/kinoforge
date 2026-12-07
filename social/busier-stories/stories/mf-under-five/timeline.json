@@ -1,0 +1,830 @@
+{
+ "duration": 53.036,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.78,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 1.02,
+   "end": 1.9,
+   "beat": 0
+  },
+  {
+   "w": "Most",
+   "start": 1.92,
+   "end": 2.21,
+   "beat": 0
+  },
+  {
+   "w": "businesses",
+   "start": 2.23,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 2.7,
+   "end": 2.84,
+   "beat": 0
+  },
+  {
+   "w": "Canada",
+   "start": 2.86,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "have",
+   "start": 3.26,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "fewer",
+   "start": 3.5,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "than",
+   "start": 3.82,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "five",
+   "start": 3.98,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "employees.",
+   "start": 4.3,
+   "end": 5.27,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 5.29,
+   "end": 5.48,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.5,
+   "end": 5.66,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 5.68,
+   "end": 6.09,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 6.11,
+   "end": 6.94,
+   "beat": 1
+  },
+  {
+   "w": "Fact.",
+   "start": 6.96,
+   "end": 7.92,
+   "beat": 2
+  },
+  {
+   "w": "59.1%",
+   "start": 7.94,
+   "end": 9.14,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 9.528,
+   "end": 9.669,
+   "beat": 3
+  },
+  {
+   "w": "Canadian",
+   "start": 9.689,
+   "end": 10.149,
+   "beat": 3
+  },
+  {
+   "w": "businesses",
+   "start": 10.169,
+   "end": 10.628,
+   "beat": 3
+  },
+  {
+   "w": "with",
+   "start": 10.648,
+   "end": 10.788,
+   "beat": 3
+  },
+  {
+   "w": "employees",
+   "start": 10.808,
+   "end": 11.588,
+   "beat": 3
+  },
+  {
+   "w": "have",
+   "start": 11.608,
+   "end": 11.829,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 11.849,
+   "end": 12.148,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 12.168,
+   "end": 12.309,
+   "beat": 3
+  },
+  {
+   "w": "four",
+   "start": 12.329,
+   "end": 12.72,
+   "beat": 3
+  },
+  {
+   "w": "people,",
+   "start": 12.74,
+   "end": 13.07,
+   "beat": 3
+  },
+  {
+   "w": "according",
+   "start": 13.09,
+   "end": 13.429,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 13.449,
+   "end": 13.569,
+   "beat": 3
+  },
+  {
+   "w": "federal",
+   "start": 13.57,
+   "end": 14.0,
+   "beat": 3
+  },
+  {
+   "w": "statistics.",
+   "start": 14.02,
+   "end": 14.94,
+   "beat": 3
+  },
+  {
+   "w": "Add",
+   "start": 14.96,
+   "end": 15.259,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 15.279,
+   "end": 15.399,
+   "beat": 4
+  },
+  {
+   "w": "ones",
+   "start": 15.359,
+   "end": 15.579,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 15.599,
+   "end": 15.819,
+   "beat": 4
+  },
+  {
+   "w": "five",
+   "start": 15.839,
+   "end": 16.139,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 16.159,
+   "end": 16.299,
+   "beat": 4
+  },
+  {
+   "w": "nine",
+   "start": 16.319,
+   "end": 16.699,
+   "beat": 4
+  },
+  {
+   "w": "people,",
+   "start": 16.719,
+   "end": 17.18,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 17.2,
+   "end": 17.339,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 17.359,
+   "end": 17.499,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 17.519,
+   "end": 17.899,
+   "beat": 4
+  },
+  {
+   "w": "77.3%.",
+   "start": 17.919,
+   "end": 19.119,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 19.78,
+   "end": 19.9,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 19.919,
+   "end": 20.039,
+   "beat": 5
+  },
+  {
+   "w": "typical",
+   "start": 20.02,
+   "end": 20.379,
+   "beat": 5
+  },
+  {
+   "w": "business",
+   "start": 20.399,
+   "end": 20.859,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 20.879,
+   "end": 21.099,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 21.119,
+   "end": 21.29,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 21.31,
+   "end": 21.43,
+   "beat": 5
+  },
+  {
+   "w": "company",
+   "start": 21.359,
+   "end": 21.739,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 21.759,
+   "end": 21.92,
+   "beat": 5
+  },
+  {
+   "w": "departments.",
+   "start": 21.94,
+   "end": 22.75,
+   "beat": 5
+  },
+  {
+   "w": "It",
+   "start": 22.77,
+   "end": 22.89,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 22.879,
+   "end": 23.019,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 23.039,
+   "end": 23.179,
+   "beat": 5
+  },
+  {
+   "w": "few",
+   "start": 23.199,
+   "end": 23.51,
+   "beat": 5
+  },
+  {
+   "w": "people",
+   "start": 23.53,
+   "end": 23.739,
+   "beat": 5
+  },
+  {
+   "w": "doing",
+   "start": 23.759,
+   "end": 24.059,
+   "beat": 5
+  },
+  {
+   "w": "everything.",
+   "start": 24.079,
+   "end": 24.68,
+   "beat": 5
+  },
+  {
+   "w": "Answering,",
+   "start": 24.7,
+   "end": 25.627,
+   "beat": 6
+  },
+  {
+   "w": "quoting,",
+   "start": 25.647,
+   "end": 26.43,
+   "beat": 6
+  },
+  {
+   "w": "booking,",
+   "start": 26.45,
+   "end": 27.227,
+   "beat": 6
+  },
+  {
+   "w": "invoicing.",
+   "start": 27.247,
+   "end": 28.3,
+   "beat": 6
+  },
+  {
+   "w": "After",
+   "start": 28.32,
+   "end": 28.587,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 28.607,
+   "end": 28.747,
+   "beat": 6
+  },
+  {
+   "w": "real",
+   "start": 28.767,
+   "end": 28.987,
+   "beat": 6
+  },
+  {
+   "w": "work",
+   "start": 29.007,
+   "end": 29.25,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 29.27,
+   "end": 29.467,
+   "beat": 6
+  },
+  {
+   "w": "done.",
+   "start": 29.487,
+   "end": 30.04,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 30.06,
+   "end": 30.187,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 30.207,
+   "end": 30.79,
+   "beat": 7
+  },
+  {
+   "w": "small",
+   "start": 30.81,
+   "end": 31.307,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 31.327,
+   "end": 31.467,
+   "beat": 7
+  },
+  {
+   "w": "normal.",
+   "start": 31.487,
+   "end": 32.0,
+   "beat": 7
+  },
+  {
+   "w": "Doing",
+   "start": 32.02,
+   "end": 32.347,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 32.367,
+   "end": 32.507,
+   "beat": 7
+  },
+  {
+   "w": "all",
+   "start": 32.527,
+   "end": 32.667,
+   "beat": 7
+  },
+  {
+   "w": "by",
+   "start": 32.687,
+   "end": 32.907,
+   "beat": 7
+  },
+  {
+   "w": "hand",
+   "start": 32.927,
+   "end": 33.23,
+   "beat": 7
+  },
+  {
+   "w": "does",
+   "start": 33.25,
+   "end": 33.467,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 33.487,
+   "end": 33.707,
+   "beat": 7
+  },
+  {
+   "w": "have",
+   "start": 33.727,
+   "end": 33.867,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 33.887,
+   "end": 34.027,
+   "beat": 7
+  },
+  {
+   "w": "be.",
+   "start": 34.047,
+   "end": 34.6,
+   "beat": 7
+  },
+  {
+   "w": "Which",
+   "start": 34.62,
+   "end": 34.906,
+   "beat": 8
+  },
+  {
+   "w": "job",
+   "start": 34.926,
+   "end": 35.226,
+   "beat": 8
+  },
+  {
+   "w": "would",
+   "start": 35.246,
+   "end": 35.386,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 35.406,
+   "end": 35.546,
+   "beat": 8
+  },
+  {
+   "w": "hand",
+   "start": 35.566,
+   "end": 35.95,
+   "beat": 8
+  },
+  {
+   "w": "off",
+   "start": 35.97,
+   "end": 36.186,
+   "beat": 8
+  },
+  {
+   "w": "first?",
+   "start": 36.206,
+   "end": 36.94,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 36.96,
+   "end": 37.08,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.087,
+   "end": 37.226,
+   "beat": 8
+  },
+  {
+   "w": "small",
+   "start": 37.246,
+   "end": 37.55,
+   "beat": 8
+  },
+  {
+   "w": "team,",
+   "start": 37.57,
+   "end": 38.14,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.16,
+   "end": 38.826,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.846,
+   "end": 38.987,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.007,
+   "end": 39.386,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.406,
+   "end": 40.06,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 40.08,
+   "end": 40.2,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 40.206,
+   "end": 40.666,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 40.686,
+   "end": 41.306,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 41.326,
+   "end": 41.466,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 41.486,
+   "end": 41.866,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 41.886,
+   "end": 42.106,
+   "beat": 8
+  },
+  {
+   "w": "call,",
+   "start": 42.126,
+   "end": 42.78,
+   "beat": 8
+  },
+  {
+   "w": "online",
+   "start": 42.8,
+   "end": 43.36,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 43.38,
+   "end": 43.68,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 43.7,
+   "end": 43.84,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.86,
+   "end": 44.0,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 44.02,
+   "end": 44.32,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 44.34,
+   "end": 44.64,
+   "beat": 8
+  },
+  {
+   "w": "times,",
+   "start": 44.66,
+   "end": 45.31,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.33,
+   "end": 45.52,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 45.54,
+   "end": 45.76,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 45.78,
+   "end": 46.24,
+   "beat": 8
+  },
+  {
+   "w": "sent",
+   "start": 46.26,
+   "end": 46.48,
+   "beat": 8
+  },
+  {
+   "w": "to",
+   "start": 46.5,
+   "end": 46.64,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.66,
+   "end": 46.8,
+   "beat": 8
+  },
+  {
+   "w": "phone",
+   "start": 46.82,
+   "end": 47.17,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 47.19,
+   "end": 47.36,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 47.38,
+   "end": 47.6,
+   "beat": 8
+  },
+  {
+   "w": "calendar.",
+   "start": 47.62,
+   "end": 48.36,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.38,
+   "end": 49.58,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.29
+  },
+  {
+   "i": 1,
+   "start": 5.29,
+   "word0": 12,
+   "v": {},
+   "end": 6.96
+  },
+  {
+   "i": 2,
+   "start": 6.96,
+   "word0": 16,
+   "v": {},
+   "end": 7.94
+  },
+  {
+   "i": 3,
+   "start": 7.94,
+   "word0": 17,
+   "v": {},
+   "end": 14.96
+  },
+  {
+   "i": 4,
+   "start": 14.96,
+   "word0": 32,
+   "v": {},
+   "end": 19.78
+  },
+  {
+   "i": 5,
+   "start": 19.78,
+   "word0": 44,
+   "v": {},
+   "end": 24.7
+  },
+  {
+   "i": 6,
+   "start": 24.7,
+   "word0": 61,
+   "v": {},
+   "end": 30.06
+  },
+  {
+   "i": 7,
+   "start": 30.06,
+   "word0": 71,
+   "v": {},
+   "end": 34.62
+  },
+  {
+   "i": 8,
+   "start": 34.62,
+   "word0": 86,
+   "v": {},
+   "end": 50.236
+  }
+ ],
+ "hook": "Most businesses in Canada have fewer than five employees. Myth or fact?",
+ "series": "Myth or fact",
+ "title": "Fewer than five",
+ "end": {}
+}

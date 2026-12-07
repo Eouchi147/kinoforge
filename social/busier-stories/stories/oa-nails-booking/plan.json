@@ -1,0 +1,131 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a nail studio. Clients book by sending me messages."
+    },
+    {
+     "at": "@b0:Should",
+     "side": "in",
+     "text": "Should I switch to online booking?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: keep the messages.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "It feels personal",
+        "at": "@b2:It"
+       }
+      ],
+      "cons": [
+       {
+        "text": "you answer at midnight",
+        "at": "@b2:But"
+       },
+       {
+        "text": "double bookings happen",
+        "at": "@b2:double"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: a booking app with its own marketplace.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Easy to start",
+        "at": "@b3:Easy"
+       }
+      ],
+      "cons": [
+       {
+        "text": "beside every competitor",
+        "at": "@b3:beside"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: booking on your own website. Your times, your prices, your clients."
+    },
+    {
+     "at": "@b5:Clients",
+     "side": "out",
+     "text": "Clients book while you work, and you both get it in writing."
+    },
+    {
+     "at": "@b6:And",
+     "side": "out",
+     "hi": true,
+     "text": "And messages stay, for the questions that really need you."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@let",
+   "to": "@matters",
+   "key": [
+    "work"
+   ],
+   "size": 92,
+   "y": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@online",
+     "to": "@times"
+    },
+    {
+     "from": "@a#2",
+     "to": "@address"
+    },
+    {
+     "from": "@and",
+     "to": "@calendar"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
