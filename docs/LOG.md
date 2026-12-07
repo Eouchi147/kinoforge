@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 7 Dec 2026
+- Busier Stories, 18:49 UTC: series batch 8 rendered (runs 47884480556, 47884509121, 47884528995, 47884557740, all success; 52 to 63 s, -14.4 to -15.0 LUFS), middle and end frame of every beat checked with captions on, review page https://claude.ai/artifact/M3LjyHjsMQ19jHn6HzGjBY, copies in project files (new-series-batch8), LEDGER rows added. 158 videos now. Cost: 0.
 - Busier Stories, 17:55 UTC: series batch 8 render queue 4 of 4 (`queue/2026-12-07-series8-4.json`: bn-744-thousand, oa-dj-deposit). Cost: 0.
 - Busier Stories, 17:55 UTC: series batch 8 render queue 3 of 4 (`queue/2026-12-07-series8-3.json`: fw-window-form, mf-over-sixty-five). Cost: 0.
 - Busier Stories, 17:55 UTC: series batch 8 render queue 2 of 4 (`queue/2026-12-07-series8-2.json`: bn-1-2-billion, oa-pizza-apps, zf-last-order-date). Cost: 0.
