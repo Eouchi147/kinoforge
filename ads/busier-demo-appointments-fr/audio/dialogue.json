@@ -1,0 +1,614 @@
+{
+ "lines": [
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Bonjour, ici Barbier Halden. Je suis l'assistante IA, et cet appel est enregistr\u00e9. Comment puis-je vous aider?",
+   "lang": "fr",
+   "file": "audio/dialogue/line0.mp3",
+   "dur": 6.844,
+   "words": [
+    {
+     "w": "Bonjour,",
+     "start": 0.0,
+     "end": 0.44
+    },
+    {
+     "w": "ici",
+     "start": 0.82,
+     "end": 1.2
+    },
+    {
+     "w": "Barbier",
+     "start": 1.2,
+     "end": 1.68
+    },
+    {
+     "w": "Alden,",
+     "start": 1.68,
+     "end": 2.06
+    },
+    {
+     "w": "je",
+     "start": 2.46,
+     "end": 2.68
+    },
+    {
+     "w": "suis",
+     "start": 2.68,
+     "end": 2.84
+    },
+    {
+     "w": "l",
+     "start": 2.84,
+     "end": 2.96
+    },
+    {
+     "w": "'assistante",
+     "start": 2.96,
+     "end": 3.4
+    },
+    {
+     "w": "IA",
+     "start": 3.4,
+     "end": 3.74
+    },
+    {
+     "w": "et",
+     "start": 3.74,
+     "end": 4.12
+    },
+    {
+     "w": "cet",
+     "start": 4.12,
+     "end": 4.3
+    },
+    {
+     "w": "appel",
+     "start": 4.3,
+     "end": 4.58
+    },
+    {
+     "w": "est",
+     "start": 4.58,
+     "end": 4.76
+    },
+    {
+     "w": "enregistr\u00e9.",
+     "start": 4.76,
+     "end": 5.34
+    },
+    {
+     "w": "Comment",
+     "start": 5.8,
+     "end": 6.08
+    },
+    {
+     "w": "puis",
+     "start": 6.08,
+     "end": 6.28
+    },
+    {
+     "w": "-je",
+     "start": 6.28,
+     "end": 6.36
+    },
+    {
+     "w": "vous",
+     "start": 6.36,
+     "end": 6.48
+    },
+    {
+     "w": "aider",
+     "start": 6.48,
+     "end": 6.68
+    },
+    {
+     "w": "?",
+     "start": 6.68,
+     "end": 6.78
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Salut. C'est combien, un d\u00e9grad\u00e9 avec la taille de barbe?",
+   "lang": "fr",
+   "file": "audio/dialogue/line1.mp3",
+   "dur": 2.691,
+   "words": [
+    {
+     "w": "Salut",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "!",
+     "start": 0.32,
+     "end": 0.58
+    },
+    {
+     "w": "C",
+     "start": 0.58,
+     "end": 0.66
+    },
+    {
+     "w": "'est",
+     "start": 0.66,
+     "end": 0.72
+    },
+    {
+     "w": "combien,",
+     "start": 0.72,
+     "end": 1.0
+    },
+    {
+     "w": "un",
+     "start": 1.26,
+     "end": 1.3
+    },
+    {
+     "w": "d\u00e9grad\u00e9",
+     "start": 1.3,
+     "end": 1.78
+    },
+    {
+     "w": "avec",
+     "start": 1.78,
+     "end": 1.92
+    },
+    {
+     "w": "la",
+     "start": 1.92,
+     "end": 2.08
+    },
+    {
+     "w": "taille",
+     "start": 2.08,
+     "end": 2.3
+    },
+    {
+     "w": "de",
+     "start": 2.3,
+     "end": 2.38
+    },
+    {
+     "w": "barbe",
+     "start": 2.38,
+     "end": 2.62
+    },
+    {
+     "w": "?",
+     "start": 2.62,
+     "end": 2.62
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Un d\u00e9grad\u00e9 avec la taille de barbe, c'est quarante-cinq dollars, environ quarante-cinq minutes. Voulez-vous r\u00e9server?",
+   "lang": "fr",
+   "file": "audio/dialogue/line2.mp3",
+   "dur": 6.113,
+   "words": [
+    {
+     "w": "Un",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "d\u00e9grad\u00e9",
+     "start": 0.2,
+     "end": 0.7
+    },
+    {
+     "w": "avec",
+     "start": 0.7,
+     "end": 0.82
+    },
+    {
+     "w": "la",
+     "start": 0.82,
+     "end": 1.02
+    },
+    {
+     "w": "taille",
+     "start": 1.02,
+     "end": 1.26
+    },
+    {
+     "w": "de",
+     "start": 1.26,
+     "end": 1.34
+    },
+    {
+     "w": "barbe,",
+     "start": 1.34,
+     "end": 1.72
+    },
+    {
+     "w": "c",
+     "start": 1.84,
+     "end": 2.04
+    },
+    {
+     "w": "'est",
+     "start": 2.04,
+     "end": 2.1
+    },
+    {
+     "w": "45",
+     "start": 2.1,
+     "end": 2.56
+    },
+    {
+     "w": "dollars,",
+     "start": 2.56,
+     "end": 2.84
+    },
+    {
+     "w": "environ",
+     "start": 3.3,
+     "end": 3.66
+    },
+    {
+     "w": "45",
+     "start": 3.66,
+     "end": 4.18
+    },
+    {
+     "w": "minutes.",
+     "start": 4.18,
+     "end": 4.52
+    },
+    {
+     "w": "Voulez",
+     "start": 5.08,
+     "end": 5.4
+    },
+    {
+     "w": "-vous",
+     "start": 5.4,
+     "end": 5.5
+    },
+    {
+     "w": "r\u00e9server",
+     "start": 5.5,
+     "end": 5.92
+    },
+    {
+     "w": "?",
+     "start": 5.92,
+     "end": 6.06
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Oui. Samedi matin?",
+   "lang": "fr",
+   "file": "audio/dialogue/line3.mp3",
+   "dur": 1.489,
+   "words": [
+    {
+     "w": "Oui,",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "samedi",
+     "start": 0.62,
+     "end": 1.02
+    },
+    {
+     "w": "matin.",
+     "start": 1.02,
+     "end": 1.24
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Samedi \u00e0 dix heures avec Alex, c'est libre. Votre nom?",
+   "lang": "fr",
+   "file": "audio/dialogue/line4.mp3",
+   "dur": 2.926,
+   "words": [
+    {
+     "w": "Samedi",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "w": "\u00e0",
+     "start": 0.42,
+     "end": 0.48
+    },
+    {
+     "w": "10h",
+     "start": 0.48,
+     "end": 0.82
+    },
+    {
+     "w": "avec",
+     "start": 0.82,
+     "end": 1.0
+    },
+    {
+     "w": "Alex,",
+     "start": 1.0,
+     "end": 1.34
+    },
+    {
+     "w": "c",
+     "start": 1.68,
+     "end": 1.68
+    },
+    {
+     "w": "'est",
+     "start": 1.68,
+     "end": 1.76
+    },
+    {
+     "w": "libre.",
+     "start": 1.76,
+     "end": 2.0
+    },
+    {
+     "w": "Votre",
+     "start": 2.3,
+     "end": 2.62
+    },
+    {
+     "w": "nom",
+     "start": 2.62,
+     "end": 2.8
+    },
+    {
+     "w": "?",
+     "start": 2.8,
+     "end": 2.86
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Th\u00e9o Grant.",
+   "lang": "fr",
+   "file": "audio/dialogue/line5.mp3",
+   "dur": 1.228,
+   "words": [
+    {
+     "w": "Theo",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "Grant",
+     "start": 0.28,
+     "end": 0.58
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Et un num\u00e9ro pour la r\u00e9servation?",
+   "lang": "fr",
+   "file": "audio/dialogue/line6.mp3",
+   "dur": 1.724,
+   "words": [
+    {
+     "w": "et",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "w": "un",
+     "start": 0.18,
+     "end": 0.3
+    },
+    {
+     "w": "num\u00e9ro",
+     "start": 0.3,
+     "end": 0.62
+    },
+    {
+     "w": "pour",
+     "start": 0.62,
+     "end": 0.9
+    },
+    {
+     "w": "la",
+     "start": 0.9,
+     "end": 1.02
+    },
+    {
+     "w": "r\u00e9servation.",
+     "start": 1.02,
+     "end": 1.46
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "416 555 0163.",
+   "lang": "fr",
+   "file": "audio/dialogue/line7.mp3",
+   "dur": 3.396,
+   "words": [
+    {
+     "w": "416",
+     "start": 0.0,
+     "end": 0.6
+    },
+    {
+     "w": "-555",
+     "start": 0.6,
+     "end": 1.56
+    },
+    {
+     "w": "-0163.",
+     "start": 1.56,
+     "end": 3.22
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Merci, Th\u00e9o. D\u00e9grad\u00e9 et barbe, samedi \u00e0 dix heures, avec Alex. Je le r\u00e9serve?",
+   "lang": "fr",
+   "file": "audio/dialogue/line8.mp3",
+   "dur": 5.486,
+   "words": [
+    {
+     "w": "Merci",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "w": "Th\u00e9o.",
+     "start": 0.3,
+     "end": 0.8
+    },
+    {
+     "w": "D\u00e9grad\u00e9",
+     "start": 1.38,
+     "end": 1.86
+    },
+    {
+     "w": "et",
+     "start": 1.86,
+     "end": 2.02
+    },
+    {
+     "w": "barbe,",
+     "start": 2.02,
+     "end": 2.44
+    },
+    {
+     "w": "samedi",
+     "start": 2.64,
+     "end": 3.1
+    },
+    {
+     "w": "\u00e0",
+     "start": 3.1,
+     "end": 3.22
+    },
+    {
+     "w": "10h",
+     "start": 3.22,
+     "end": 3.62
+    },
+    {
+     "w": "avec",
+     "start": 3.62,
+     "end": 3.98
+    },
+    {
+     "w": "Alex.",
+     "start": 3.98,
+     "end": 4.3
+    },
+    {
+     "w": "Je",
+     "start": 4.8,
+     "end": 4.92
+    },
+    {
+     "w": "le",
+     "start": 4.92,
+     "end": 5.02
+    },
+    {
+     "w": "r\u00e9serve.",
+     "start": 5.02,
+     "end": 5.38
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Oui, s'il vous pla\u00eet.",
+   "lang": "fr",
+   "file": "audio/dialogue/line9.mp3",
+   "dur": 1.567,
+   "words": [
+    {
+     "w": "Oui,",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "w": "s",
+     "start": 0.38,
+     "end": 0.46
+    },
+    {
+     "w": "'il",
+     "start": 0.46,
+     "end": 0.54
+    },
+    {
+     "w": "vous",
+     "start": 0.54,
+     "end": 0.68
+    },
+    {
+     "w": "pla\u00eet.",
+     "start": 0.68,
+     "end": 0.96
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "C'est r\u00e9serv\u00e9. \u00c0 samedi!",
+   "lang": "fr",
+   "file": "audio/dialogue/line10.mp3",
+   "dur": 1.959,
+   "words": [
+    {
+     "w": "C",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "w": "'est",
+     "start": 0.18,
+     "end": 0.24
+    },
+    {
+     "w": "r\u00e9serv\u00e9.",
+     "start": 0.24,
+     "end": 0.82
+    },
+    {
+     "w": "\u00c0",
+     "start": 1.08,
+     "end": 1.34
+    },
+    {
+     "w": "samedi",
+     "start": 1.34,
+     "end": 1.72
+    },
+    {
+     "w": "!",
+     "start": 1.72,
+     "end": 1.9
+    }
+   ]
+  }
+ ]
+}
