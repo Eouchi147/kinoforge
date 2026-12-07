@@ -75,7 +75,7 @@
   },
   {
    "w": "he",
-   "start": 3.74,
+   "start": 3.76,
    "end": 3.88,
    "beat": 0
   },
@@ -130,18 +130,18 @@
   {
    "w": "did",
    "start": 5.9,
-   "end": 6.04,
+   "end": 6.02,
    "beat": 0
   },
   {
    "w": "not",
-   "start": 6.06,
-   "end": 6.2,
+   "start": 6.025,
+   "end": 6.145,
    "beat": 0
   },
   {
    "w": "book.",
-   "start": 6.22,
+   "start": 6.15,
    "end": 6.81,
    "beat": 0
   },
@@ -160,36 +160,36 @@
   {
    "w": "service",
    "start": 7.42,
-   "end": 7.72,
+   "end": 7.64,
    "beat": 1
   },
   {
    "w": "booked",
-   "start": 7.74,
-   "end": 8.37,
+   "start": 7.66,
+   "end": 7.84,
    "beat": 1
   },
   {
    "w": "it.",
-   "start": 8.39,
-   "end": 8.51,
+   "start": 7.86,
+   "end": 8.37,
    "beat": 1
   },
   {
    "w": "The",
-   "start": 8.41,
+   "start": 8.39,
    "end": 8.602,
    "beat": 1
   },
   {
    "w": "caller",
    "start": 8.622,
-   "end": 8.922,
+   "end": 8.825,
    "beat": 1
   },
   {
    "w": "asked:",
-   "start": 8.942,
+   "start": 8.845,
    "end": 9.58,
    "beat": 1
   },
@@ -201,7 +201,7 @@
   },
   {
    "w": "you",
-   "start": 9.662,
+   "start": 9.68,
    "end": 9.802,
    "beat": 1
   },
@@ -238,19 +238,19 @@
   {
    "w": "Kofi",
    "start": 12.14,
-   "end": 12.522,
+   "end": 12.487,
    "beat": 2
   },
   {
    "w": "does",
-   "start": 12.542,
-   "end": 12.72,
+   "start": 12.507,
+   "end": 12.637,
    "beat": 2
   },
   {
    "w": "not",
-   "start": 12.74,
-   "end": 12.86,
+   "start": 12.657,
+   "end": 12.777,
    "beat": 2
   },
   {
@@ -298,12 +298,12 @@
   {
    "w": "stump",
    "start": 14.702,
-   "end": 15.082,
+   "end": 15.065,
    "beat": 2
   },
   {
    "w": "grinder.",
-   "start": 15.102,
+   "start": 15.085,
    "end": 15.74,
    "beat": 2
   },
@@ -352,24 +352,24 @@
   {
    "w": "apologizing",
    "start": 17.519,
-   "end": 18.139,
+   "end": 18.11,
    "beat": 3
   },
   {
    "w": "to",
-   "start": 18.159,
-   "end": 18.279,
+   "start": 18.13,
+   "end": 18.25,
    "beat": 3
   },
   {
    "w": "a",
-   "start": 18.239,
-   "end": 18.379,
+   "start": 18.23,
+   "end": 18.35,
    "beat": 3
   },
   {
    "w": "stump.",
-   "start": 18.399,
+   "start": 18.305,
    "end": 19.1,
    "beat": 3
   },
@@ -550,12 +550,12 @@
   {
    "w": "Ask",
    "start": 30.78,
-   "end": 31.019,
+   "end": 31.004,
    "beat": 6
   },
   {
    "w": "about",
-   "start": 31.039,
+   "start": 31.024,
    "end": 31.179,
    "beat": 6
   },
@@ -724,31 +724,31 @@
   {
    "w": "yes",
    "start": 39.716,
-   "end": 40.016,
+   "end": 39.9,
    "beat": 8
   },
   {
    "w": "for",
-   "start": 40.036,
-   "end": 40.72,
+   "start": 39.92,
+   "end": 40.04,
    "beat": 8
   },
   {
    "w": "you?",
+   "start": 40.045,
+   "end": 40.72,
+   "beat": 8
+  },
+  {
+   "w": "For",
    "start": 40.74,
    "end": 40.86,
    "beat": 8
   },
   {
-   "w": "For",
-   "start": 40.76,
-   "end": 40.88,
-   "beat": 8
-  },
-  {
    "w": "a",
-   "start": 40.78,
-   "end": 40.9,
+   "start": 40.84,
+   "end": 40.96,
    "beat": 8
   },
   {
@@ -826,30 +826,30 @@
   {
    "w": "call",
    "start": 45.689,
-   "end": 45.909,
+   "end": 45.899,
    "beat": 8
   },
   {
    "w": "in",
-   "start": 45.929,
-   "end": 46.069,
+   "start": 45.919,
+   "end": 46.039,
    "beat": 8
   },
   {
    "w": "your",
-   "start": 46.089,
-   "end": 46.209,
+   "start": 46.019,
+   "end": 46.149,
    "beat": 8
   },
   {
    "w": "business's",
    "start": 46.169,
-   "end": 46.789,
+   "end": 46.75,
    "beat": 8
   },
   {
    "w": "name,",
-   "start": 46.809,
+   "start": 46.77,
    "end": 47.24,
    "beat": 8
   },
@@ -874,12 +874,12 @@
   {
    "w": "you",
    "start": 48.409,
-   "end": 48.6,
+   "end": 48.529,
    "beat": 8
   },
   {
    "w": "approved:",
-   "start": 48.62,
+   "start": 48.54,
    "end": 49.18,
    "beat": 8
   },

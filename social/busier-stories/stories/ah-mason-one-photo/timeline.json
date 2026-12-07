@@ -220,12 +220,12 @@
   {
    "w": "Something",
    "start": 15.29,
-   "end": 15.64,
+   "end": 15.6,
    "beat": 3
   },
   {
    "w": "called",
-   "start": 15.66,
+   "start": 15.62,
    "end": 15.8,
    "beat": 3
   },
@@ -304,24 +304,24 @@
   {
    "w": "He",
    "start": 19.99,
-   "end": 20.235,
+   "end": 20.115,
    "beat": 4
   },
   {
    "w": "lasts",
-   "start": 20.255,
+   "start": 20.135,
    "end": 20.55,
    "beat": 4
   },
   {
    "w": "nine",
    "start": 20.57,
-   "end": 21.035,
+   "end": 20.925,
    "beat": 4
   },
   {
    "w": "minutes.",
-   "start": 21.055,
+   "start": 20.945,
    "end": 21.86,
    "beat": 4
   },
@@ -400,12 +400,12 @@
   {
    "w": "add",
    "start": 25.375,
-   "end": 25.595,
+   "end": 25.54,
    "beat": 5
   },
   {
    "w": "this.",
-   "start": 25.615,
+   "start": 25.56,
    "end": 26.2,
    "beat": 5
   },
@@ -484,12 +484,12 @@
   {
    "w": "under",
    "start": 29.747,
-   "end": 30.03,
+   "end": 29.97,
    "beat": 6
   },
   {
    "w": "it.",
-   "start": 30.05,
+   "start": 29.99,
    "end": 30.64,
    "beat": 6
   },
@@ -514,13 +514,13 @@
   {
    "w": "on",
    "start": 31.507,
-   "end": 31.76,
+   "end": 31.733,
    "beat": 7
   },
   {
    "w": "a",
-   "start": 31.78,
-   "end": 31.9,
+   "start": 31.753,
+   "end": 31.873,
    "beat": 7
   },
   {
@@ -634,24 +634,24 @@
   {
    "w": "never",
    "start": 38.428,
-   "end": 38.647,
+   "end": 38.625,
    "beat": 8
   },
   {
    "w": "touch",
-   "start": 38.667,
-   "end": 39.55,
+   "start": 38.645,
+   "end": 38.8,
    "beat": 8
   },
   {
    "w": "it.",
-   "start": 39.57,
-   "end": 39.69,
+   "start": 38.82,
+   "end": 39.55,
    "beat": 8
   },
   {
    "w": "What",
-   "start": 39.59,
+   "start": 39.57,
    "end": 39.767,
    "beat": 9
   },
@@ -838,13 +838,13 @@
   {
    "w": "made",
    "start": 50.837,
-   "end": 51.02,
+   "end": 51.012,
    "beat": 9
   },
   {
    "w": "for",
-   "start": 51.04,
-   "end": 51.16,
+   "start": 51.032,
+   "end": 51.152,
    "beat": 9
   },
   {
@@ -868,37 +868,37 @@
   {
    "w": "up",
    "start": 52.21,
-   "end": 52.51,
+   "end": 52.475,
    "beat": 9
   },
   {
    "w": "to",
-   "start": 52.53,
-   "end": 52.657,
+   "start": 52.495,
+   "end": 52.615,
    "beat": 9
   },
   {
    "w": "two",
-   "start": 52.677,
-   "end": 52.897,
+   "start": 52.595,
+   "end": 52.715,
    "beat": 9
   },
   {
    "w": "a",
-   "start": 52.917,
-   "end": 53.51,
+   "start": 52.72,
+   "end": 52.84,
    "beat": 9
   },
   {
    "w": "month.",
-   "start": 53.53,
-   "end": 53.65,
+   "start": 52.795,
+   "end": 53.51,
    "beat": 9
   },
   {
    "w": "busier.ca",
-   "start": 53.557,
-   "end": 54.757,
+   "start": 53.53,
+   "end": 54.73,
    "beat": 9
   }
  ],
@@ -982,11 +982,11 @@
    "v": {
     "show": "morning sky, the lesson card"
    },
-   "end": 39.59
+   "end": 39.57
   },
   {
    "i": 9,
-   "start": 39.59,
+   "start": 39.57,
    "word0": 108,
    "v": {
     "show": "feature visuals: the website, the photo and the words, the change made on request; then the Busier lockup"

@@ -34,25 +34,25 @@
   {
    "w": "owner",
    "start": 1.26,
-   "end": 1.72,
+   "end": 1.51,
    "beat": 0
   },
   {
    "w": "should",
-   "start": 1.74,
-   "end": 2.71,
+   "start": 1.53,
+   "end": 1.71,
    "beat": 0
   },
   {
    "w": "know.",
-   "start": 2.73,
-   "end": 2.85,
+   "start": 1.73,
+   "end": 2.71,
    "beat": 0
   },
   {
    "w": "5.8 million",
-   "start": 2.86,
-   "end": 4.06,
+   "start": 2.73,
+   "end": 3.93,
    "beat": 0
   },
   {
@@ -148,30 +148,30 @@
   {
    "w": "working",
    "start": 10.968,
-   "end": 11.268,
+   "end": 11.203,
    "beat": 2
   },
   {
    "w": "in",
-   "start": 11.288,
-   "end": 11.408,
+   "start": 11.223,
+   "end": 11.343,
    "beat": 2
   },
   {
    "w": "the",
-   "start": 11.368,
-   "end": 11.488,
+   "start": 11.323,
+   "end": 11.443,
    "beat": 2
   },
   {
    "w": "private",
    "start": 11.448,
-   "end": 11.88,
+   "end": 11.75,
    "beat": 2
   },
   {
    "w": "sector.",
-   "start": 11.9,
+   "start": 11.77,
    "end": 12.47,
    "beat": 2
   },
@@ -340,24 +340,24 @@
   {
    "w": "businesses",
    "start": 23.835,
-   "end": 24.295,
+   "end": 24.24,
    "beat": 5
   },
   {
    "w": "have",
-   "start": 24.315,
-   "end": 24.455,
+   "start": 24.26,
+   "end": 24.39,
    "beat": 5
   },
   {
    "w": "the",
-   "start": 24.475,
-   "end": 24.615,
+   "start": 24.41,
+   "end": 24.53,
    "beat": 5
   },
   {
    "w": "owner.",
-   "start": 24.635,
+   "start": 24.535,
    "end": 25.15,
    "beat": 5
   },
@@ -376,24 +376,24 @@
   {
    "w": "full",
    "start": 25.54,
-   "end": 25.735,
+   "end": 25.715,
    "beat": 5
   },
   {
    "w": "day",
-   "start": 25.755,
-   "end": 25.895,
+   "start": 25.735,
+   "end": 25.855,
    "beat": 5
   },
   {
    "w": "of",
-   "start": 25.915,
-   "end": 26.035,
+   "start": 25.86,
+   "end": 25.98,
    "beat": 5
   },
   {
    "w": "work.",
-   "start": 25.995,
+   "start": 25.96,
    "end": 26.7,
    "beat": 5
   },
@@ -448,19 +448,19 @@
   {
    "w": "paperwork",
    "start": 28.5,
-   "end": 29.111,
+   "end": 29.106,
    "beat": 6
   },
   {
    "w": "instead",
-   "start": 29.131,
-   "end": 29.351,
+   "start": 29.126,
+   "end": 29.331,
    "beat": 6
   },
   {
    "w": "of",
-   "start": 29.371,
-   "end": 29.491,
+   "start": 29.351,
+   "end": 29.471,
    "beat": 6
   },
   {
@@ -519,7 +519,7 @@
   },
   {
    "w": "economy",
-   "start": 32.411,
+   "start": 32.431,
    "end": 32.951,
    "beat": 7
   },
@@ -568,24 +568,24 @@
   {
    "w": "paperwork",
    "start": 35.291,
-   "end": 35.831,
+   "end": 35.78,
    "beat": 8
   },
   {
    "w": "take",
-   "start": 35.851,
-   "end": 35.991,
+   "start": 35.8,
+   "end": 35.93,
    "beat": 8
   },
   {
    "w": "this",
-   "start": 36.011,
-   "end": 36.151,
+   "start": 35.95,
+   "end": 36.08,
    "beat": 8
   },
   {
    "w": "week?",
-   "start": 36.171,
+   "start": 36.1,
    "end": 36.9,
    "beat": 8
   },
@@ -597,8 +597,8 @@
   },
   {
    "w": "a",
-   "start": 36.971,
-   "end": 37.111,
+   "start": 37.02,
+   "end": 37.14,
    "beat": 8
   },
   {
@@ -628,12 +628,12 @@
   {
    "w": "one",
    "start": 38.811,
-   "end": 39.111,
+   "end": 39.11,
    "beat": 8
   },
   {
    "w": "system:",
-   "start": 39.131,
+   "start": 39.13,
    "end": 39.66,
    "beat": 8
   },
@@ -718,12 +718,12 @@
   {
    "w": "per",
    "start": 42.891,
-   "end": 43.111,
+   "end": 43.11,
    "beat": 8
   },
   {
    "w": "customer,",
-   "start": 43.131,
+   "start": 43.13,
    "end": 43.73,
    "beat": 8
   },

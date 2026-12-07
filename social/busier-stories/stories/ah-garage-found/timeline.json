@@ -16,13 +16,13 @@
   {
    "w": "7:20",
    "start": 0.7,
-   "end": 1.32,
+   "end": 1.3,
    "beat": 0
   },
   {
    "w": "on",
-   "start": 1.34,
-   "end": 1.46,
+   "start": 1.32,
+   "end": 1.44,
    "beat": 0
   },
   {
@@ -51,7 +51,7 @@
   },
   {
    "w": "Dana's",
-   "start": 2.54,
+   "start": 2.58,
    "end": 3.0,
    "beat": 0
   },
@@ -106,13 +106,13 @@
   {
    "w": "searches",
    "start": 5.82,
-   "end": 6.21,
+   "end": 6.155,
    "beat": 1
   },
   {
    "w": "for",
-   "start": 6.23,
-   "end": 6.35,
+   "start": 6.175,
+   "end": 6.295,
    "beat": 1
   },
   {
@@ -130,12 +130,12 @@
   {
    "w": "near",
    "start": 6.94,
-   "end": 7.16,
+   "end": 7.125,
    "beat": 1
   },
   {
    "w": "her.",
-   "start": 7.18,
+   "start": 7.145,
    "end": 7.67,
    "beat": 1
   },
@@ -220,18 +220,18 @@
   {
    "w": "talking",
    "start": 12.161,
-   "end": 12.461,
+   "end": 12.455,
    "beat": 2
   },
   {
    "w": "about",
-   "start": 12.481,
-   "end": 12.701,
+   "start": 12.475,
+   "end": 12.63,
    "beat": 2
   },
   {
    "w": "it.",
-   "start": 12.721,
+   "start": 12.65,
    "end": 13.33,
    "beat": 2
   },
@@ -243,7 +243,7 @@
   },
   {
    "w": "other",
-   "start": 13.441,
+   "start": 13.45,
    "end": 13.661,
    "beat": 2
   },
@@ -297,8 +297,8 @@
   },
   {
    "w": "not",
-   "start": 15.677,
-   "end": 15.817,
+   "start": 15.717,
+   "end": 15.837,
    "beat": 3
   },
   {
@@ -322,12 +322,12 @@
   {
    "w": "is",
    "start": 16.717,
-   "end": 16.857,
+   "end": 16.84,
    "beat": 3
   },
   {
    "w": "better.",
-   "start": 16.877,
+   "start": 16.86,
    "end": 17.41,
    "beat": 3
   },
@@ -340,13 +340,13 @@
   {
    "w": "picks",
    "start": 17.6,
-   "end": 17.897,
+   "end": 17.852,
    "beat": 3
   },
   {
    "w": "the",
-   "start": 17.917,
-   "end": 18.037,
+   "start": 17.872,
+   "end": 17.992,
    "beat": 3
   },
   {
@@ -364,12 +364,12 @@
   {
    "w": "can",
    "start": 18.397,
-   "end": 18.617,
+   "end": 18.517,
    "beat": 3
   },
   {
    "w": "see.",
-   "start": 18.637,
+   "start": 18.525,
    "end": 19.19,
    "beat": 3
   },
@@ -442,12 +442,12 @@
   {
    "w": "goes",
    "start": 23.277,
-   "end": 23.497,
+   "end": 23.495,
    "beat": 4
   },
   {
    "w": "out.",
-   "start": 23.517,
+   "start": 23.515,
    "end": 23.92,
    "beat": 4
   },
@@ -472,12 +472,12 @@
   {
    "w": "the",
    "start": 24.971,
-   "end": 25.111,
+   "end": 25.091,
    "beat": 4
   },
   {
    "w": "rest.",
-   "start": 25.131,
+   "start": 25.11,
    "end": 25.77,
    "beat": 4
   },
@@ -634,18 +634,18 @@
   {
    "w": "cannot",
    "start": 34.536,
-   "end": 35.736,
+   "end": 34.92,
    "beat": 6
   },
   {
    "w": "see.",
-   "start": 35.76,
-   "end": 35.88,
+   "start": 34.94,
+   "end": 35.74,
    "beat": 6
   },
   {
    "w": "What",
-   "start": 35.78,
+   "start": 35.76,
    "end": 35.956,
    "beat": 7
   },
@@ -688,18 +688,18 @@
   {
    "w": "search",
    "start": 37.336,
-   "end": 37.637,
+   "end": 37.58,
    "beat": 7
   },
   {
    "w": "for",
-   "start": 37.657,
-   "end": 37.796,
+   "start": 37.6,
+   "end": 37.72,
    "beat": 7
   },
   {
    "w": "you?",
-   "start": 37.816,
+   "start": 37.725,
    "end": 38.43,
    "beat": 7
   },
@@ -711,8 +711,8 @@
   },
   {
    "w": "a",
-   "start": 38.536,
-   "end": 38.656,
+   "start": 38.55,
+   "end": 38.67,
    "beat": 7
   },
   {
@@ -832,18 +832,18 @@
   {
    "w": "speak",
    "start": 46.26,
-   "end": 46.48,
+   "end": 46.44,
    "beat": 7
   },
   {
    "w": "for",
-   "start": 46.5,
-   "end": 46.64,
+   "start": 46.46,
+   "end": 46.58,
    "beat": 7
   },
   {
    "w": "you.",
-   "start": 46.66,
+   "start": 46.585,
    "end": 47.05,
    "beat": 7
   },
@@ -916,11 +916,11 @@
    "v": {
     "show": "the two garages again; cars turning into the bright one"
    },
-   "end": 35.78
+   "end": 35.76
   },
   {
    "i": 7,
-   "start": 35.78,
+   "start": 35.76,
    "word0": 107,
    "v": {
     "show": "feature visuals: fast website, Google profile completed, review requests; then the Busier lockup"

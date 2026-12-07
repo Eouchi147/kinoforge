@@ -64,12 +64,12 @@
   {
    "w": "phone",
    "start": 3.26,
-   "end": 3.56,
+   "end": 3.495,
    "beat": 0
   },
   {
    "w": "rings.",
-   "start": 3.58,
+   "start": 3.515,
    "end": 4.28,
    "beat": 0
   },
@@ -88,12 +88,12 @@
   {
    "w": "pick",
    "start": 5.18,
-   "end": 5.4,
+   "end": 5.31,
    "beat": 1
   },
   {
    "w": "up.",
-   "start": 5.42,
+   "start": 5.33,
    "end": 5.94,
    "beat": 1
   },
@@ -129,7 +129,7 @@
   },
   {
    "w": "the",
-   "start": 7.18,
+   "start": 7.19,
    "end": 7.32,
    "beat": 1
   },
@@ -153,7 +153,7 @@
   },
   {
    "w": "tub",
-   "start": 7.9,
+   "start": 7.92,
    "end": 8.28,
    "beat": 1
   },
@@ -202,12 +202,12 @@
   {
    "w": "then",
    "start": 11.06,
-   "end": 11.311,
+   "end": 11.305,
    "beat": 2
   },
   {
    "w": "stops.",
-   "start": 11.331,
+   "start": 11.325,
    "end": 12.2,
    "beat": 2
   },
@@ -352,24 +352,24 @@
   {
    "w": "in",
    "start": 20.038,
-   "end": 20.178,
+   "end": 20.158,
    "beat": 4
   },
   {
    "w": "the",
-   "start": 20.198,
-   "end": 20.318,
+   "start": 20.175,
+   "end": 20.295,
    "beat": 4
   },
   {
    "w": "salon's",
    "start": 20.3,
-   "end": 20.94,
+   "end": 20.87,
    "beat": 4
   },
   {
    "w": "name.",
-   "start": 20.96,
+   "start": 20.89,
    "end": 21.45,
    "beat": 4
   },
@@ -466,18 +466,18 @@
   {
    "w": "dries",
    "start": 26.618,
-   "end": 27.02,
+   "end": 27.0,
    "beat": 6
   },
   {
    "w": "her",
-   "start": 27.04,
-   "end": 27.16,
+   "start": 27.02,
+   "end": 27.14,
    "beat": 6
   },
   {
    "w": "hands.",
-   "start": 27.178,
+   "start": 27.145,
    "end": 27.76,
    "beat": 6
   },
@@ -550,25 +550,25 @@
   {
    "w": "she",
    "start": 30.218,
-   "end": 30.358,
+   "end": 30.338,
    "beat": 6
   },
   {
    "w": "looks",
-   "start": 30.378,
-   "end": 31.32,
+   "start": 30.355,
+   "end": 30.51,
    "beat": 6
   },
   {
    "w": "up.",
-   "start": 31.34,
-   "end": 31.46,
+   "start": 30.53,
+   "end": 31.32,
    "beat": 6
   },
   {
    "w": "The",
-   "start": 31.36,
-   "end": 31.48,
+   "start": 31.34,
+   "end": 31.478,
    "beat": 7
   },
   {
@@ -646,36 +646,36 @@
   {
    "w": "up",
    "start": 35.722,
-   "end": 35.862,
+   "end": 35.86,
    "beat": 8
   },
   {
    "w": "when",
-   "start": 35.882,
-   "end": 36.022,
+   "start": 35.88,
+   "end": 36.01,
    "beat": 8
   },
   {
    "w": "your",
-   "start": 36.042,
-   "end": 36.182,
+   "start": 36.03,
+   "end": 36.16,
    "beat": 8
   },
   {
    "w": "hands",
-   "start": 36.202,
-   "end": 36.342,
+   "start": 36.18,
+   "end": 36.335,
    "beat": 8
   },
   {
    "w": "are",
-   "start": 36.362,
-   "end": 36.502,
+   "start": 36.355,
+   "end": 36.475,
    "beat": 8
   },
   {
    "w": "full?",
-   "start": 36.522,
+   "start": 36.48,
    "end": 37.27,
    "beat": 8
   },
@@ -687,8 +687,8 @@
   },
   {
    "w": "a",
-   "start": 37.322,
-   "end": 37.462,
+   "start": 37.39,
+   "end": 37.51,
    "beat": 8
   },
   {
@@ -736,13 +736,13 @@
   {
    "w": "receptionist",
    "start": 40.602,
-   "end": 41.26,
+   "end": 41.232,
    "beat": 8
   },
   {
    "w": "that",
-   "start": 41.28,
-   "end": 41.4,
+   "start": 41.252,
+   "end": 41.382,
    "beat": 8
   },
   {
@@ -783,7 +783,7 @@
   },
   {
    "w": "your",
-   "start": 43.732,
+   "start": 43.75,
    "end": 43.872,
    "beat": 8
   },
@@ -843,7 +843,7 @@
   },
   {
    "w": "phone",
-   "start": 46.612,
+   "start": 46.69,
    "end": 46.95,
    "beat": 8
   },
@@ -934,11 +934,11 @@
    "v": {
     "show": "she keeps washing; her phone on the shelf shows the booking; a calendar entry"
    },
-   "end": 31.36
+   "end": 31.34
   },
   {
    "i": 7,
-   "start": 31.36,
+   "start": 31.34,
    "word0": 94,
    "v": {
     "show": "the finished dog, fluffy, with a bow; the calendar filling"

@@ -77,15 +77,34 @@ for i, v in enumerate(voiced):
         if quiet >= 20 or i == quiet: onsets.append(((i - quiet) * fr, i * fr))   # (pause start, sound start) after 0.2 s of quiet, or the very first sound
         quiet = 0
     else: quiet += 1
-def out_of_pause(t, first):   # the recogniser stamps the first word of a piece too early: move a time that falls in a pause to the next sound
+runs, r0 = [], None                                       # every stretch of sound as (first frame, frame after the last)
+for i, v in enumerate(list(voiced) + [False]):
+    if v and r0 is None: r0 = i
+    if not v and r0 is not None: runs.append((r0, i)); r0 = None
+stamps = [t for _, t in heard]; FOUND = []
+def out_of_pause(t, first, n_letters=3, short_before=False):   # the recogniser stamps the first word of a piece too early: move a time that falls in a pause to the next sound
     i = min(len(voiced) - 1, max(0, int(t / fr)))
     if voiced[i]: return t
     j = i + int(np.argmax(voiced[i:])) if voiced[i:].any() else i
+    # ... but a word stamped just after a stretch of sound that holds no word of its own ("up," said short), with the next
+    # sound not right there, is that sound (a voiced one, not the hiss that ends a word); it does not reach further back
+    # than a word of its length can last. Only after
+    # a short word with no comma or stop: a long word or a number is several stretches of sound, and after a comma the
+    # word starts the next phrase
+    prev = [r for r in runs if r[1] <= i]
+    if not first and short_before and prev and (j - i) * fr >= 0.1:
+        a, b = prev[-1]
+        if (i - b) * fr <= 0.2 and (b - a) * fr >= 0.06 and envf[a:b].max() >= 0.05 and not any(a * fr - 0.05 <= s <= b * fr for s in stamps if s != t):
+            v = max(a * fr, t - 0.06 * (n_letters + 2)); FOUND.append((round(t, 2), round(v, 2))); return v
     # ... but a last word with a quiet ending ("back.") is stamped just after its sound stops: it stays with its own phrase
     before = np.nonzero(voiced[:i])[0]
     if not first and len(before) and (i - before[-1]) * fr <= 0.2 and (j - i) * fr >= 0.3: return max(0.0, (before[-1] + 1) * fr - 0.15)
     return j * fr
-heard = [(w, out_of_pause(t, k in firsts)) for k, (w, t) in enumerate(heard)]
+for k, (w, t) in enumerate(heard):
+    pw = heard[k - 1][0] if k else '.'
+    short = pw[-1:].isalnum() and not re.search(r'\d', pw) and len(re.sub(r'[^a-z]', '', pw.lower())) <= 5
+    heard[k] = (w, out_of_pause(t, k in firsts, len(re.sub(r'[^a-z0-9]', '', w.lower())), short))
+    stamps[k] = heard[k][1]                                # where a word went counts for the words after it
 
 # 3. line the script up with what was heard
 norm = lambda w: re.sub(r'[^a-z0-9]', '', w.lower())
@@ -102,7 +121,18 @@ for tag, a1, a2, b1, b2 in sm.get_opcodes():
     if tag == 'equal':
         for k in range(a2 - a1): when[a1 + k] = heard[b1 + k][1]
     else:
-        if a2 > a1 and b2 > b1: when[a1] = heard[b1][1]   # a respelled stretch starts where the recogniser's version starts
+        if a2 > a1 and b2 > b1:
+            when[a1] = heard[b1][1]   # a respelled stretch starts where the recogniser's version starts
+            # ... and inside it, a script word that starts where a heard word starts, counted in letters, and with the
+            # same letter ("thirty" in "thirtythree", "busier" in "busierca" after "go live") takes that word's time
+            sa, ga = sum(len(x) for x in said[a1:a2]) or 1, sum(len(x) for x in got[b1:b2]) or 1
+            qs, c = [], 0
+            for k in range(b1, b2): qs.append((c / ga, k)); c += len(got[k])
+            c = len(said[a1]); used = {b1}
+            for j in range(a1 + 1, a2):
+                near = [(abs(q - c / sa), k) for q, k in qs if k not in used and k > max(used) and got[k][:1] == said[j][:1]]
+                if near and min(near)[0] <= 0.1: when[j] = heard[min(near)[1]][1]; used.add(min(near)[1])
+                c += len(said[j])
         diffs.append((' '.join(said[a1:a2]), ' '.join(got[b1:b2])))
 # fill the gaps between known times, each word weighted by its length
 known = [i for i, t in enumerate(when) if t is not None]
@@ -133,6 +163,25 @@ for q, o in onsets:   # a phrase starts exactly where its sound starts
     else:               # no word there: one stamped in the pause (or on the tail of the last word) belongs to this phrase
         late = [i for i, w in enumerate(words) if q - 0.05 <= w['start'] < o - 0.08]
         if late and (late[-1] + 1 == len(words) or words[late[-1] + 1]['start'] > o): words[late[-1]]['start'] = round(o, 3)
+# the recogniser stamps the last words of a phrase late, often as the sound stops ("come" and "up." in the same tenth of a
+# second): walking back from where the phrase's sound ends, every word keeps at least a short time of its own
+letters = [0] * len(words)
+for i, k in enumerate(owner): letters[k] += len(said[i])
+need = lambda k: min(0.5, 0.025 * (letters[k] + 2))
+for E in [q for q, o in onsets if q > 0] + [speech_end]:
+    ks = [i for i, w in enumerate(words) if w['start'] < E]
+    if not ks: continue
+    o0 = max([o for q, o in onsets if o < E] or [LEAD])   # where this phrase's sound starts
+    limit = E
+    for i in range(ks[-1], -1, -1):
+        cap = round(limit - need(i), 3)
+        if words[i]['start'] <= o0 + 0.02: break
+        if words[i]['start'] > cap: words[i]['start'] = max(cap, round(o0, 3))
+        elif words[i]['start'] < E - 1.0: break          # past the tail of the phrase and in order: the rest is as heard
+        limit = words[i]['start']
+# ... and going forward no word is cut to a frame or two by the next one (the first words after a pause are stamped close together)
+for i in range(1, len(words)):
+    words[i]['start'] = round(max(words[i]['start'], words[i - 1]['start'] + min(0.2, 0.02 * (letters[i - 1] + 2))), 3)
 for i, w in enumerate(words):
     nxt = words[i + 1]['start'] if i + 1 < len(words) else speech_end
     w['end'] = round(min(max(w['start'] + .12, nxt - .02), w['start'] + 1.2), 3)
@@ -149,6 +198,7 @@ json.dump({'duration': duration, 'words': words, 'beats': beats, 'hook': S.get('
 for bi, b in enumerate(beats):
     e = b['end']; print(f"[{bi}] {b['start']:.2f} " + ' '.join(w for w, t in heard if b['start'] - .05 <= t < e - .05))
 for s_, g_ in diffs: print(f'   script: {s_!r} -> heard: {g_!r}')
+if FOUND: print('   words stamped after their own sound (stamp, moved to):', FOUND)
 ratio = sum(1 for t in sm.get_opcodes() if t[0] == 'equal' for _ in range(t[2] - t[1])) / len(said)
 print(f'{d}: {len(words)} words, {len(beats)} beats, {duration} s; {ratio:.0%} of the spoken words heard as written')
 if ratio < MIN: print(f'::error::only {ratio:.0%} of the words line up (need {MIN:.0%}): wrong or broken take'); sys.exit(2)

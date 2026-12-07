@@ -51,6 +51,7 @@ Add a line the day you hit a trap; if a lesson can be checked by code, add the c
 - Whisper words differ from the script: show the script's words, timed by alignment.
 - Encode a mix to a temp file and verify it before replacing the old one: checkpoint commits once caught half-written mixes (22 Oct).
 - Finished films get new sound with rc-render `remux.yml`; never re-render the picture for a sound change.
+- A speech recognizer's word times are not word starts: it stamps the last words of a phrase late (often after the sound has stopped), the words right after a pause close together, and a short word in the quiet after its own sound. Before trusting them for captions or cues, compare old and new times on every story and look at the sound level around each word that moves (`social/busier-stories/lib/align.py`, 7 Dec).
 
 ## AI models (paid models allowed inside a cap per film since 22 Oct 20:50, `docs/decisions/0013`)
 - OpenRouter key `usage` lags by hours; per-call `usage.cost` is the reliable figure.

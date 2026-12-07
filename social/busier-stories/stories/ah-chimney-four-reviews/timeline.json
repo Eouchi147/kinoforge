@@ -9,7 +9,7 @@
   },
   {
    "w": "is",
-   "start": 0.3,
+   "start": 0.34,
    "end": 0.52,
    "beat": 0
   },
@@ -34,12 +34,12 @@
   {
    "w": "cold",
    "start": 1.66,
-   "end": 1.96,
+   "end": 1.935,
    "beat": 0
   },
   {
    "w": "night.",
-   "start": 1.98,
+   "start": 1.955,
    "end": 2.59,
    "beat": 0
   },
@@ -76,13 +76,13 @@
   {
    "w": "searching",
    "start": 3.98,
-   "end": 4.28,
+   "end": 4.235,
    "beat": 0
   },
   {
    "w": "for",
-   "start": 4.3,
-   "end": 4.42,
+   "start": 4.255,
+   "end": 4.375,
    "beat": 0
   },
   {
@@ -94,12 +94,12 @@
   {
    "w": "chimney",
    "start": 4.54,
-   "end": 4.95,
+   "end": 4.875,
    "beat": 0
   },
   {
    "w": "sweep.",
-   "start": 4.97,
+   "start": 4.895,
    "end": 5.46,
    "beat": 0
   },
@@ -117,7 +117,7 @@
   },
   {
    "w": "swept",
-   "start": 5.98,
+   "start": 6.0,
    "end": 6.2,
    "beat": 1
   },
@@ -159,7 +159,7 @@
   },
   {
    "w": "customers",
-   "start": 8.14,
+   "start": 8.15,
    "end": 8.6,
    "beat": 1
   },
@@ -178,13 +178,13 @@
   {
    "w": "cards",
    "start": 9.02,
-   "end": 9.35,
+   "end": 9.3,
    "beat": 1
   },
   {
    "w": "at",
-   "start": 9.37,
-   "end": 9.49,
+   "start": 9.32,
+   "end": 9.44,
    "beat": 1
   },
   {
@@ -226,13 +226,13 @@
   {
    "w": "One",
    "start": 12.44,
-   "end": 12.6,
+   "end": 12.58,
    "beat": 2
   },
   {
    "w": "is",
-   "start": 12.62,
-   "end": 12.74,
+   "start": 12.6,
+   "end": 12.72,
    "beat": 2
   },
   {
@@ -244,12 +244,12 @@
   {
    "w": "his",
    "start": 12.86,
-   "end": 13.0,
+   "end": 12.99,
    "beat": 2
   },
   {
    "w": "mother.",
-   "start": 13.02,
+   "start": 13.01,
    "end": 13.49,
    "beat": 2
   },
@@ -285,7 +285,7 @@
   },
   {
    "w": "river",
-   "start": 14.54,
+   "start": 14.56,
    "end": 14.84,
    "beat": 3
   },
@@ -346,18 +346,18 @@
   {
    "w": "picks",
    "start": 17.865,
-   "end": 18.165,
+   "end": 18.125,
    "beat": 4
   },
   {
    "w": "the",
-   "start": 18.185,
-   "end": 18.325,
+   "start": 18.145,
+   "end": 18.265,
    "beat": 4
   },
   {
    "w": "ninety.",
-   "start": 18.345,
+   "start": 18.27,
    "end": 18.92,
    "beat": 4
   },
@@ -369,26 +369,26 @@
   },
   {
    "w": "never",
-   "start": 19.065,
+   "start": 19.06,
    "end": 19.205,
    "beat": 4
   },
   {
    "w": "scroll",
    "start": 19.225,
-   "end": 19.525,
+   "end": 19.515,
    "beat": 4
   },
   {
    "w": "down",
-   "start": 19.545,
-   "end": 19.685,
+   "start": 19.535,
+   "end": 19.665,
    "beat": 4
   },
   {
    "w": "to",
-   "start": 19.705,
-   "end": 19.825,
+   "start": 19.685,
+   "end": 19.805,
    "beat": 4
   },
   {
@@ -406,12 +406,12 @@
   {
    "w": "customers",
    "start": 20.585,
-   "end": 21.045,
+   "end": 21.03,
    "beat": 5
   },
   {
    "w": "would",
-   "start": 21.065,
+   "start": 21.05,
    "end": 21.205,
    "beat": 5
   },
@@ -442,25 +442,25 @@
   {
    "w": "ever",
    "start": 22.585,
-   "end": 22.805,
+   "end": 22.745,
    "beat": 5
   },
   {
    "w": "asked",
-   "start": 22.825,
-   "end": 23.62,
+   "start": 22.765,
+   "end": 22.92,
    "beat": 5
   },
   {
    "w": "them.",
-   "start": 23.64,
-   "end": 23.76,
+   "start": 22.94,
+   "end": 23.62,
    "beat": 5
   },
   {
    "w": "So",
-   "start": 23.66,
-   "end": 23.78,
+   "start": 23.64,
+   "end": 23.765,
    "beat": 6
   },
   {
@@ -579,7 +579,7 @@
   },
   {
    "w": "Christmas",
-   "start": 29.977,
+   "start": 30.05,
    "end": 30.517,
    "beat": 7
   },
@@ -754,12 +754,12 @@
   {
    "w": "one",
    "start": 40.931,
-   "end": 41.311,
+   "end": 41.25,
    "beat": 9
   },
   {
    "w": "system:",
-   "start": 41.331,
+   "start": 41.27,
    "end": 41.91,
    "beat": 9
   },
@@ -801,25 +801,25 @@
   },
   {
    "w": "a",
-   "start": 43.651,
+   "start": 43.671,
    "end": 43.791,
    "beat": 9
   },
   {
    "w": "review",
    "start": 43.811,
-   "end": 44.191,
+   "end": 44.161,
    "beat": 9
   },
   {
    "w": "after",
-   "start": 44.211,
-   "end": 44.351,
+   "start": 44.181,
+   "end": 44.336,
    "beat": 9
   },
   {
    "w": "their",
-   "start": 44.371,
+   "start": 44.356,
    "end": 44.511,
    "beat": 9
   },
@@ -862,18 +862,18 @@
   {
    "w": "the",
    "start": 46.834,
-   "end": 46.974,
+   "end": 46.965,
    "beat": 9
   },
   {
    "w": "same",
-   "start": 46.994,
-   "end": 47.214,
+   "start": 46.985,
+   "end": 47.115,
    "beat": 9
   },
   {
    "w": "way,",
-   "start": 47.234,
+   "start": 47.135,
    "end": 47.49,
    "beat": 9
   },
@@ -955,11 +955,11 @@
    "v": {
     "show": "the shelf of Christmas cards"
    },
-   "end": 23.66
+   "end": 23.64
   },
   {
    "i": 6,
-   "start": 23.66,
+   "start": 23.64,
    "word0": 76,
    "v": {
     "show": "a phone: one email, a review link"

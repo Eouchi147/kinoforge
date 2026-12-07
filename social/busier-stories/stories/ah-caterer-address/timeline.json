@@ -45,7 +45,7 @@
   },
   {
    "w": "caterer",
-   "start": 2.14,
+   "start": 2.15,
    "end": 2.86,
    "beat": 0
   },
@@ -141,7 +141,7 @@
   },
   {
    "w": "man",
-   "start": 7.934,
+   "start": 7.94,
    "end": 8.154,
    "beat": 1
   },
@@ -208,12 +208,12 @@
   {
    "w": "web",
    "start": 11.054,
-   "end": 11.274,
+   "end": 11.185,
    "beat": 1
   },
   {
    "w": "address.",
-   "start": 11.294,
+   "start": 11.205,
    "end": 12.13,
    "beat": 1
   },
@@ -250,13 +250,13 @@
   {
    "w": "van.",
    "start": 13.054,
-   "end": 13.514,
+   "end": 13.494,
    "beat": 2
   },
   {
    "w": "On",
-   "start": 13.534,
-   "end": 13.654,
+   "start": 13.514,
+   "end": 13.634,
    "beat": 2
   },
   {
@@ -327,7 +327,7 @@
   },
   {
    "w": "web",
-   "start": 17.843,
+   "start": 17.87,
    "end": 18.143,
    "beat": 3
   },
@@ -340,30 +340,30 @@
   {
    "w": "belongs",
    "start": 18.643,
-   "end": 19.11,
+   "end": 19.03,
    "beat": 3
   },
   {
    "w": "to",
-   "start": 19.13,
-   "end": 19.94,
+   "start": 19.05,
+   "end": 19.17,
    "beat": 3
   },
   {
    "w": "him.",
-   "start": 19.96,
-   "end": 20.08,
+   "start": 19.15,
+   "end": 19.94,
    "beat": 3
   },
   {
    "w": "He",
-   "start": 19.98,
-   "end": 20.1,
+   "start": 19.96,
+   "end": 20.08,
    "beat": 4
   },
   {
    "w": "wants",
-   "start": 20.003,
+   "start": 20.04,
    "end": 20.303,
    "beat": 4
   },
@@ -394,12 +394,12 @@
   {
    "w": "it",
    "start": 21.123,
-   "end": 21.28,
+   "end": 21.243,
    "beat": 4
   },
   {
    "w": "over.",
-   "start": 21.3,
+   "start": 21.26,
    "end": 21.82,
    "beat": 4
   },
@@ -430,12 +430,12 @@
   {
    "w": "no",
    "start": 23.123,
-   "end": 23.263,
+   "end": 23.243,
    "beat": 4
   },
   {
    "w": "choice.",
-   "start": 23.283,
+   "start": 23.23,
    "end": 23.94,
    "beat": 4
   },
@@ -484,12 +484,12 @@
   {
    "w": "warns",
    "start": 26.044,
-   "end": 26.504,
+   "end": 26.445,
    "beat": 5
   },
   {
    "w": "you.",
-   "start": 26.524,
+   "start": 26.465,
    "end": 27.13,
    "beat": 5
   },
@@ -555,7 +555,7 @@
   },
   {
    "w": "domain,",
-   "start": 30.204,
+   "start": 30.21,
    "end": 30.904,
    "beat": 6
   },
@@ -730,12 +730,12 @@
   {
    "w": "address",
    "start": 40.168,
-   "end": 40.548,
+   "end": 40.445,
    "beat": 8
   },
   {
    "w": "tonight?",
-   "start": 40.568,
+   "start": 40.465,
    "end": 41.38,
    "beat": 8
   },
@@ -747,8 +747,8 @@
   },
   {
    "w": "a",
-   "start": 41.469,
-   "end": 41.609,
+   "start": 41.5,
+   "end": 41.62,
    "beat": 8
   },
   {
@@ -937,11 +937,11 @@
    "v": {
     "show": "close on the laptop: her address with a lock on it"
    },
-   "end": 19.98
+   "end": 19.96
   },
   {
    "i": 4,
-   "start": 19.98,
+   "start": 19.96,
    "word0": 59,
    "v": {
     "show": "an email with a fee; she closes her eyes and pays"

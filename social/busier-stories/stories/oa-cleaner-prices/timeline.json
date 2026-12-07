@@ -40,25 +40,25 @@
   {
    "w": "cleaning",
    "start": 1.9,
-   "end": 2.36,
+   "end": 2.265,
    "beat": 0
   },
   {
    "w": "company.",
-   "start": 2.38,
+   "start": 2.285,
    "end": 2.96,
    "beat": 0
   },
   {
    "w": "Should",
    "start": 2.98,
-   "end": 3.1,
+   "end": 3.12,
    "beat": 0
   },
   {
    "w": "I",
-   "start": 3.1,
-   "end": 3.24,
+   "start": 3.14,
+   "end": 3.26,
    "beat": 0
   },
   {
@@ -69,7 +69,7 @@
   },
   {
    "w": "my",
-   "start": 3.34,
+   "start": 3.36,
    "end": 3.48,
    "beat": 0
   },
@@ -82,13 +82,13 @@
   {
    "w": "on",
    "start": 3.82,
-   "end": 3.96,
+   "end": 3.94,
    "beat": 0
   },
   {
    "w": "my",
-   "start": 3.98,
-   "end": 4.1,
+   "start": 3.96,
+   "end": 4.08,
    "beat": 0
   },
   {
@@ -118,18 +118,18 @@
   {
    "w": "are",
    "start": 5.98,
-   "end": 6.12,
+   "end": 6.115,
    "beat": 1
   },
   {
    "w": "your",
-   "start": 6.14,
-   "end": 6.28,
+   "start": 6.135,
+   "end": 6.265,
    "beat": 1
   },
   {
    "w": "three",
-   "start": 6.3,
+   "start": 6.285,
    "end": 6.44,
    "beat": 1
   },
@@ -166,24 +166,24 @@
   {
    "w": "Call",
    "start": 9.49,
-   "end": 9.72,
+   "end": 9.715,
    "beat": 2
   },
   {
    "w": "for",
-   "start": 9.74,
-   "end": 9.86,
+   "start": 9.735,
+   "end": 9.855,
    "beat": 2
   },
   {
    "w": "a",
    "start": 9.86,
-   "end": 10.0,
+   "end": 9.985,
    "beat": 2
   },
   {
    "w": "quote.",
-   "start": 10.02,
+   "start": 10.005,
    "end": 10.45,
    "beat": 2
   },
@@ -286,30 +286,30 @@
   {
    "w": "home",
    "start": 16.885,
-   "end": 17.28,
+   "end": 17.275,
    "beat": 3
   },
   {
    "w": "is",
-   "start": 17.3,
-   "end": 17.505,
+   "start": 17.295,
+   "end": 17.415,
    "beat": 3
   },
   {
    "w": "different.",
-   "start": 17.525,
+   "start": 17.395,
    "end": 18.19,
    "beat": 3
   },
   {
    "w": "Option",
    "start": 18.21,
-   "end": 18.785,
+   "end": 18.755,
    "beat": 4
   },
   {
    "w": "three:",
-   "start": 18.805,
+   "start": 18.775,
    "end": 19.25,
    "beat": 4
   },
@@ -340,12 +340,12 @@
   {
    "w": "changes",
    "start": 20.805,
-   "end": 21.185,
+   "end": 21.14,
    "beat": 4
   },
   {
    "w": "them.",
-   "start": 21.205,
+   "start": 21.16,
    "end": 21.64,
    "beat": 4
   },
@@ -400,25 +400,25 @@
   {
    "w": "if",
    "start": 25.485,
-   "end": 25.705,
+   "end": 25.66,
    "beat": 5
   },
   {
    "w": "you",
-   "start": 25.725,
-   "end": 25.845,
+   "start": 25.68,
+   "end": 25.8,
    "beat": 5
   },
   {
    "w": "are",
    "start": 25.805,
-   "end": 26.07,
+   "end": 26.03,
    "beat": 5
   },
   {
    "w": "a",
-   "start": 26.09,
-   "end": 26.21,
+   "start": 26.05,
+   "end": 26.17,
    "beat": 5
   },
   {
@@ -436,12 +436,12 @@
   {
    "w": "they",
    "start": 27.005,
-   "end": 27.225,
+   "end": 27.15,
    "beat": 5
   },
   {
    "w": "call.",
-   "start": 27.245,
+   "start": 27.17,
    "end": 27.83,
    "beat": 5
   },
@@ -574,48 +574,48 @@
   {
    "w": "price",
    "start": 35.016,
-   "end": 35.316,
+   "end": 35.28,
    "beat": 7
   },
   {
    "w": "breaks",
-   "start": 35.336,
-   "end": 36.08,
+   "start": 35.3,
+   "end": 35.48,
    "beat": 7
   },
   {
    "w": "it.",
-   "start": 36.1,
-   "end": 36.22,
+   "start": 35.5,
+   "end": 36.08,
    "beat": 7
   },
   {
    "w": "What",
-   "start": 36.12,
-   "end": 36.276,
+   "start": 36.1,
+   "end": 36.22,
    "beat": 8
   },
   {
    "w": "should",
-   "start": 36.296,
-   "end": 36.436,
+   "start": 36.236,
+   "end": 36.416,
    "beat": 8
   },
   {
    "w": "we",
-   "start": 36.456,
-   "end": 36.576,
+   "start": 36.436,
+   "end": 36.556,
    "beat": 8
   },
   {
    "w": "answer",
    "start": 36.536,
-   "end": 36.996,
+   "end": 36.99,
    "beat": 8
   },
   {
    "w": "next?",
-   "start": 37.016,
+   "start": 37.01,
    "end": 37.65,
    "beat": 8
   },
@@ -627,13 +627,13 @@
   },
   {
    "w": "a",
-   "start": 37.736,
-   "end": 37.856,
+   "start": 37.77,
+   "end": 37.89,
    "beat": 8
   },
   {
    "w": "cleaning",
-   "start": 37.816,
+   "start": 37.83,
    "end": 38.276,
    "beat": 8
   },
@@ -891,11 +891,11 @@
    "start": 31.4,
    "word0": 86,
    "v": {},
-   "end": 36.12
+   "end": 36.1
   },
   {
    "i": 8,
-   "start": 36.12,
+   "start": 36.1,
    "word0": 98,
    "v": {},
    "end": 49.863

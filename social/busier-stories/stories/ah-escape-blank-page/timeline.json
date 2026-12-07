@@ -16,12 +16,12 @@
   {
    "w": "Friday",
    "start": 0.54,
-   "end": 0.92,
+   "end": 0.805,
    "beat": 0
   },
   {
    "w": "night.",
-   "start": 0.94,
+   "start": 0.825,
    "end": 1.34,
    "beat": 0
   },
@@ -34,48 +34,48 @@
   {
    "w": "friends",
    "start": 1.66,
-   "end": 2.04,
+   "end": 1.935,
    "beat": 0
   },
   {
    "w": "want",
-   "start": 2.06,
-   "end": 2.2,
+   "start": 1.955,
+   "end": 2.085,
    "beat": 0
   },
   {
    "w": "something",
-   "start": 2.22,
-   "end": 2.44,
+   "start": 2.105,
+   "end": 2.36,
    "beat": 0
   },
   {
    "w": "to",
-   "start": 2.46,
-   "end": 3.06,
+   "start": 2.38,
+   "end": 2.5,
    "beat": 0
   },
   {
    "w": "do.",
-   "start": 3.08,
-   "end": 3.2,
+   "start": 2.48,
+   "end": 3.06,
    "beat": 0
   },
   {
    "w": "An",
-   "start": 3.1,
+   "start": 3.08,
    "end": 3.32,
    "beat": 0
   },
   {
    "w": "escape",
    "start": 3.34,
-   "end": 3.64,
+   "end": 3.56,
    "beat": 0
   },
   {
    "w": "room.",
-   "start": 3.66,
+   "start": 3.58,
    "end": 4.01,
    "beat": 0
   },
@@ -123,7 +123,7 @@
   },
   {
    "w": "Tess",
-   "start": 5.74,
+   "start": 5.76,
    "end": 6.12,
    "beat": 1
   },
@@ -201,7 +201,7 @@
   },
   {
    "w": "website",
-   "start": 10.1,
+   "start": 10.17,
    "end": 10.56,
    "beat": 2
   },
@@ -238,13 +238,13 @@
   {
    "w": "boxes,",
    "start": 11.94,
-   "end": 12.61,
+   "end": 12.595,
    "beat": 2
   },
   {
    "w": "and",
-   "start": 12.63,
-   "end": 12.75,
+   "start": 12.615,
+   "end": 12.735,
    "beat": 2
   },
   {
@@ -256,24 +256,24 @@
   {
    "w": "photo",
    "start": 12.84,
-   "end": 13.12,
+   "end": 13.1,
    "beat": 2
   },
   {
    "w": "of",
-   "start": 13.14,
-   "end": 13.26,
+   "start": 13.12,
+   "end": 13.24,
    "beat": 2
   },
   {
    "w": "a",
    "start": 13.22,
-   "end": 13.36,
+   "end": 13.34,
    "beat": 2
   },
   {
    "w": "handshake.",
-   "start": 13.38,
+   "start": 13.355,
    "end": 14.15,
    "beat": 2
   },
@@ -285,7 +285,7 @@
   },
   {
    "w": "looks",
-   "start": 14.26,
+   "start": 14.25,
    "end": 14.4,
    "beat": 3
   },
@@ -328,24 +328,24 @@
   {
    "w": "book",
    "start": 16.197,
-   "end": 16.497,
+   "end": 16.39,
    "beat": 3
   },
   {
    "w": "the",
-   "start": 16.517,
-   "end": 16.657,
+   "start": 16.41,
+   "end": 16.53,
    "beat": 3
   },
   {
    "w": "other",
-   "start": 16.677,
-   "end": 16.817,
+   "start": 16.535,
+   "end": 16.69,
    "beat": 3
   },
   {
    "w": "room.",
-   "start": 16.837,
+   "start": 16.71,
    "end": 17.34,
    "beat": 3
   },
@@ -370,13 +370,13 @@
   {
    "w": "starts",
    "start": 18.197,
-   "end": 18.61,
+   "end": 18.587,
    "beat": 4
   },
   {
    "w": "with",
-   "start": 18.63,
-   "end": 18.75,
+   "start": 18.607,
+   "end": 18.737,
    "beat": 4
   },
   {
@@ -400,12 +400,12 @@
   {
    "w": "What",
    "start": 20.44,
-   "end": 20.657,
+   "end": 20.617,
    "beat": 4
   },
   {
    "w": "should",
-   "start": 20.677,
+   "start": 20.637,
    "end": 20.817,
    "beat": 4
   },
@@ -454,13 +454,13 @@
   {
    "w": "specification,",
    "start": 22.917,
-   "end": 23.9,
+   "end": 23.892,
    "beat": 5
   },
   {
    "w": "and",
-   "start": 23.92,
-   "end": 24.04,
+   "start": 23.912,
+   "end": 24.032,
    "beat": 5
   },
   {
@@ -496,12 +496,12 @@
   {
    "w": "work",
    "start": 26.088,
-   "end": 26.388,
+   "end": 26.38,
    "beat": 5
   },
   {
    "w": "starts.",
-   "start": 26.408,
+   "start": 26.4,
    "end": 27.14,
    "beat": 5
   },
@@ -580,12 +580,12 @@
   {
    "w": "locked",
    "start": 30.248,
-   "end": 30.628,
+   "end": 30.52,
    "beat": 6
   },
   {
    "w": "door.",
-   "start": 30.648,
+   "start": 30.54,
    "end": 31.27,
    "beat": 6
   },
@@ -604,12 +604,12 @@
   {
    "w": "to",
    "start": 31.608,
-   "end": 31.748,
+   "end": 31.745,
    "beat": 6
   },
   {
    "w": "knock.",
-   "start": 31.768,
+   "start": 31.765,
    "end": 32.59,
    "beat": 6
   },
@@ -705,7 +705,7 @@
   },
   {
    "w": "website",
-   "start": 37.754,
+   "start": 37.794,
    "end": 38.294,
    "beat": 8
   },
@@ -819,7 +819,7 @@
   },
   {
    "w": "blank",
-   "start": 44.458,
+   "start": 44.46,
    "end": 44.758,
    "beat": 8
   },

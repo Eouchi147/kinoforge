@@ -178,24 +178,24 @@
   {
    "w": "shops",
    "start": 10.05,
-   "end": 10.51,
+   "end": 10.32,
    "beat": 1
   },
   {
    "w": "come",
-   "start": 10.53,
-   "end": 11.24,
+   "start": 10.34,
+   "end": 10.47,
    "beat": 1
   },
   {
    "w": "up.",
-   "start": 11.26,
-   "end": 11.38,
+   "start": 10.49,
+   "end": 11.24,
    "beat": 1
   },
   {
    "w": "The",
-   "start": 11.28,
+   "start": 11.26,
    "end": 11.41,
    "beat": 2
   },
@@ -292,31 +292,31 @@
   {
    "w": "to",
    "start": 17.09,
-   "end": 17.23,
+   "end": 17.21,
    "beat": 3
   },
   {
    "w": "read",
-   "start": 17.25,
-   "end": 17.39,
+   "start": 17.205,
+   "end": 17.335,
    "beat": 3
   },
   {
    "w": "the",
-   "start": 17.41,
-   "end": 17.53,
+   "start": 17.355,
+   "end": 17.475,
    "beat": 3
   },
   {
    "w": "back",
-   "start": 17.49,
-   "end": 17.66,
+   "start": 17.48,
+   "end": 17.61,
    "beat": 3
   },
   {
    "w": "of",
-   "start": 17.68,
-   "end": 17.8,
+   "start": 17.63,
+   "end": 17.75,
    "beat": 3
   },
   {
@@ -328,12 +328,12 @@
   {
    "w": "granola",
    "start": 17.89,
-   "end": 18.43,
+   "end": 18.415,
    "beat": 3
   },
   {
    "w": "bar.",
-   "start": 18.45,
+   "start": 18.435,
    "end": 18.81,
    "beat": 3
   },
@@ -364,18 +364,18 @@
   {
    "w": "opens",
    "start": 20.85,
-   "end": 21.15,
+   "end": 21.12,
    "beat": 4
   },
   {
    "w": "at",
-   "start": 21.17,
-   "end": 21.31,
+   "start": 21.14,
+   "end": 21.26,
    "beat": 4
   },
   {
    "w": "once.",
-   "start": 21.33,
+   "start": 21.24,
    "end": 21.95,
    "beat": 4
   },
@@ -442,12 +442,12 @@
   {
    "w": "eleven",
    "start": 26.13,
-   "end": 26.51,
+   "end": 26.49,
    "beat": 5
   },
   {
    "w": "o'clock,",
-   "start": 26.53,
+   "start": 26.51,
    "end": 26.94,
    "beat": 5
   },
@@ -466,18 +466,18 @@
   {
    "w": "pushing",
    "start": 27.44,
-   "end": 27.79,
+   "end": 27.725,
    "beat": 5
   },
   {
    "w": "the",
-   "start": 27.81,
-   "end": 27.93,
+   "start": 27.745,
+   "end": 27.865,
    "beat": 5
   },
   {
    "w": "bike.",
-   "start": 27.89,
+   "start": 27.87,
    "end": 28.73,
    "beat": 5
   },
@@ -532,18 +532,18 @@
   {
    "w": "she",
    "start": 31.113,
-   "end": 31.333,
+   "end": 31.28,
    "beat": 6
   },
   {
    "w": "was",
-   "start": 31.353,
-   "end": 31.573,
+   "start": 31.3,
+   "end": 31.42,
    "beat": 6
   },
   {
    "w": "there.",
-   "start": 31.593,
+   "start": 31.425,
    "end": 32.18,
    "beat": 6
   },
@@ -592,12 +592,12 @@
   {
    "w": "a",
    "start": 34.473,
-   "end": 34.613,
+   "end": 34.593,
    "beat": 7
   },
   {
    "w": "desk.",
-   "start": 34.633,
+   "start": 34.56,
    "end": 35.17,
    "beat": 7
   },
@@ -627,7 +627,7 @@
   },
   {
    "w": "phone,",
-   "start": 35.84,
+   "start": 35.88,
    "end": 36.293,
    "beat": 7
   },
@@ -675,7 +675,7 @@
   },
   {
    "w": "website",
-   "start": 38.407,
+   "start": 38.447,
    "end": 38.947,
    "beat": 8
   },
@@ -717,8 +717,8 @@
   },
   {
    "w": "a",
-   "start": 40.487,
-   "end": 40.627,
+   "start": 40.55,
+   "end": 40.67,
    "beat": 8
   },
   {
@@ -766,12 +766,12 @@
   {
    "w": "website",
    "start": 43.367,
-   "end": 43.827,
+   "end": 43.81,
    "beat": 8
   },
   {
    "w": "that",
-   "start": 43.847,
+   "start": 43.83,
    "end": 44.16,
    "beat": 8
   },
@@ -783,7 +783,7 @@
   },
   {
    "w": "fast",
-   "start": 44.2,
+   "start": 44.26,
    "end": 44.467,
    "beat": 8
   },
@@ -862,12 +862,12 @@
   {
    "w": "open",
    "start": 48.455,
-   "end": 48.915,
+   "end": 48.905,
    "beat": 8
   },
   {
    "w": "times.",
-   "start": 48.935,
+   "start": 48.925,
    "end": 49.58,
    "beat": 8
   },
@@ -895,11 +895,11 @@
    "v": {
     "show": "her phone: a search with two results"
    },
-   "end": 11.28
+   "end": 11.26
   },
   {
    "i": 2,
-   "start": 11.28,
+   "start": 11.26,
    "word0": 32,
    "v": {
     "show": "her phone: a page that never fills in, a loading ring turning"

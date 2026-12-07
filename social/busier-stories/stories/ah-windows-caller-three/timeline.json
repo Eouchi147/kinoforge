@@ -58,13 +58,13 @@
   {
    "w": "draft",
    "start": 3.1,
-   "end": 3.56,
+   "end": 3.54,
    "beat": 0
   },
   {
    "w": "at",
-   "start": 3.58,
-   "end": 3.7,
+   "start": 3.56,
+   "end": 3.68,
    "beat": 0
   },
   {
@@ -136,13 +136,13 @@
   {
    "w": "website",
    "start": 6.86,
-   "end": 7.37,
+   "end": 7.33,
    "beat": 1
   },
   {
    "w": "that",
-   "start": 7.39,
-   "end": 7.51,
+   "start": 7.35,
+   "end": 7.48,
    "beat": 1
   },
   {
@@ -154,12 +154,12 @@
   {
    "w": "three",
    "start": 7.98,
-   "end": 8.33,
+   "end": 8.26,
    "beat": 1
   },
   {
    "w": "quotes.",
-   "start": 8.35,
+   "start": 8.28,
    "end": 9.26,
    "beat": 1
   },
@@ -196,12 +196,12 @@
   {
    "w": "rung",
    "start": 10.742,
-   "end": 11.122,
+   "end": 11.045,
    "beat": 2
   },
   {
    "w": "six",
-   "start": 11.142,
+   "start": 11.065,
    "end": 11.37,
    "beat": 2
   },
@@ -232,18 +232,18 @@
   {
    "w": "racing",
    "start": 13.302,
-   "end": 13.762,
+   "end": 13.755,
    "beat": 2
   },
   {
    "w": "each",
-   "start": 13.782,
-   "end": 14.002,
+   "start": 13.775,
+   "end": 13.905,
    "beat": 2
   },
   {
    "w": "other.",
-   "start": 14.022,
+   "start": 13.925,
    "end": 14.55,
    "beat": 2
   },
@@ -256,24 +256,24 @@
   {
    "w": "is",
    "start": 15.062,
-   "end": 15.202,
+   "end": 15.185,
    "beat": 3
   },
   {
    "w": "one",
-   "start": 15.222,
-   "end": 15.362,
+   "start": 15.205,
+   "end": 15.325,
    "beat": 3
   },
   {
    "w": "of",
-   "start": 15.382,
-   "end": 15.502,
+   "start": 15.33,
+   "end": 15.45,
    "beat": 3
   },
   {
    "w": "them.",
-   "start": 15.52,
+   "start": 15.43,
    "end": 15.97,
    "beat": 3
   },
@@ -291,7 +291,7 @@
   },
   {
    "w": "is",
-   "start": 16.662,
+   "start": 16.67,
    "end": 16.802,
    "beat": 3
   },
@@ -304,48 +304,48 @@
   {
    "w": "number",
    "start": 17.222,
-   "end": 17.522,
+   "end": 17.515,
    "beat": 3
   },
   {
    "w": "three.",
-   "start": 17.542,
+   "start": 17.535,
    "end": 18.34,
    "beat": 3
   },
   {
    "w": "Ruth",
    "start": 18.36,
-   "end": 18.88,
+   "end": 18.61,
    "beat": 4
   },
   {
    "w": "has",
-   "start": 18.9,
-   "end": 19.02,
+   "start": 18.63,
+   "end": 18.936,
    "beat": 4
   },
   {
    "w": "stopped",
    "start": 18.956,
-   "end": 19.256,
+   "end": 19.175,
    "beat": 4
   },
   {
    "w": "picking",
-   "start": 19.276,
-   "end": 20.16,
+   "start": 19.195,
+   "end": 19.4,
    "beat": 4
   },
   {
    "w": "up.",
-   "start": 20.18,
-   "end": 20.3,
+   "start": 19.42,
+   "end": 20.16,
    "beat": 4
   },
   {
    "w": "Pavel",
-   "start": 20.2,
+   "start": 20.18,
    "end": 20.616,
    "beat": 4
   },
@@ -382,12 +382,12 @@
   {
    "w": "never",
    "start": 21.756,
-   "end": 22.056,
+   "end": 21.98,
    "beat": 4
   },
   {
    "w": "hear.",
-   "start": 22.076,
+   "start": 22.0,
    "end": 22.83,
    "beat": 4
   },
@@ -454,13 +454,13 @@
   {
    "w": "fills",
    "start": 26.1,
-   "end": 26.376,
+   "end": 26.356,
    "beat": 5
   },
   {
    "w": "in",
-   "start": 26.396,
-   "end": 26.516,
+   "start": 26.376,
+   "end": 26.496,
    "beat": 5
   },
   {
@@ -472,24 +472,24 @@
   {
    "w": "form",
    "start": 26.636,
-   "end": 26.936,
+   "end": 26.865,
    "beat": 5
   },
   {
    "w": "there.",
-   "start": 26.956,
+   "start": 26.885,
    "end": 27.46,
    "beat": 5
   },
   {
    "w": "That",
    "start": 27.48,
-   "end": 27.9,
+   "end": 27.68,
    "beat": 6
   },
   {
    "w": "request",
-   "start": 27.92,
+   "start": 27.7,
    "end": 28.276,
    "beat": 6
   },
@@ -568,24 +568,24 @@
   {
    "w": "picks",
    "start": 33.416,
-   "end": 34.34,
+   "end": 33.62,
    "beat": 7
   },
   {
    "w": "up.",
-   "start": 34.36,
-   "end": 34.48,
+   "start": 33.64,
+   "end": 34.34,
    "beat": 7
   },
   {
    "w": "The",
-   "start": 34.38,
-   "end": 34.5,
+   "start": 34.36,
+   "end": 34.48,
    "beat": 8
   },
   {
    "w": "lesson:",
-   "start": 34.456,
+   "start": 34.46,
    "end": 35.24,
    "beat": 8
   },
@@ -693,20 +693,20 @@
   },
   {
    "w": "a",
-   "start": 41.28,
-   "end": 41.42,
+   "start": 41.34,
+   "end": 41.46,
    "beat": 9
   },
   {
    "w": "window",
    "start": 41.44,
-   "end": 41.82,
+   "end": 41.775,
    "beat": 9
   },
   {
    "w": "and",
-   "start": 41.84,
-   "end": 41.96,
+   "start": 41.795,
+   "end": 41.915,
    "beat": 9
   },
   {
@@ -808,12 +808,12 @@
   {
    "w": "to",
    "start": 47.988,
-   "end": 48.128,
+   "end": 48.108,
    "beat": 9
   },
   {
    "w": "you,",
-   "start": 48.148,
+   "start": 48.115,
    "end": 48.54,
    "beat": 9
   },
@@ -973,11 +973,11 @@
    "v": {
     "show": "the neighbour on the phone at her window, smiling"
    },
-   "end": 34.38
+   "end": 34.36
   },
   {
    "i": 8,
-   "start": 34.38,
+   "start": 34.36,
    "word0": 96,
    "v": {
     "show": "clearing sky, the lesson card"

@@ -58,12 +58,12 @@
   {
    "w": "behind",
    "start": 2.7,
-   "end": 3.0,
+   "end": 2.95,
    "beat": 0
   },
   {
    "w": "it.",
-   "start": 3.02,
+   "start": 2.97,
    "end": 3.41,
    "beat": 0
   },
@@ -82,24 +82,24 @@
   {
    "w": "gets",
    "start": 4.06,
-   "end": 4.28,
+   "end": 4.21,
    "beat": 0
   },
   {
    "w": "in",
-   "start": 4.3,
-   "end": 4.42,
+   "start": 4.23,
+   "end": 4.35,
    "beat": 0
   },
   {
    "w": "the",
-   "start": 4.38,
-   "end": 4.52,
+   "start": 4.33,
+   "end": 4.45,
    "beat": 0
   },
   {
    "w": "way.",
-   "start": 4.54,
+   "start": 4.455,
    "end": 5.0,
    "beat": 0
   },
@@ -190,24 +190,24 @@
   {
    "w": "or",
    "start": 11.41,
-   "end": 11.587,
+   "end": 11.56,
    "beat": 2
   },
   {
    "w": "remove",
-   "start": 11.607,
-   "end": 12.43,
+   "start": 11.58,
+   "end": 11.76,
    "beat": 2
   },
   {
    "w": "it.",
-   "start": 12.45,
-   "end": 12.57,
+   "start": 11.78,
+   "end": 12.43,
    "beat": 2
   },
   {
    "w": "Three",
-   "start": 12.47,
+   "start": 12.45,
    "end": 12.707,
    "beat": 2
   },
@@ -238,24 +238,24 @@
   {
    "w": "empty",
    "start": 13.927,
-   "end": 14.33,
+   "end": 14.27,
    "beat": 2
   },
   {
    "w": "ones.",
-   "start": 14.35,
+   "start": 14.29,
    "end": 15.01,
    "beat": 2
   },
   {
    "w": "Problem",
    "start": 15.03,
-   "end": 15.427,
+   "end": 15.405,
    "beat": 3
   },
   {
    "w": "two.",
-   "start": 15.447,
+   "start": 15.425,
    "end": 16.33,
    "beat": 3
   },
@@ -340,18 +340,18 @@
   {
    "w": "read",
    "start": 21.047,
-   "end": 21.31,
+   "end": 21.28,
    "beat": 3
   },
   {
    "w": "a",
-   "start": 21.33,
-   "end": 21.507,
+   "start": 21.3,
+   "end": 21.42,
    "beat": 3
   },
   {
    "w": "thing.",
-   "start": 21.527,
+   "start": 21.375,
    "end": 22.14,
    "beat": 3
   },
@@ -424,31 +424,31 @@
   {
    "w": "Problem",
    "start": 26.1,
-   "end": 27.21,
+   "end": 26.475,
    "beat": 5
   },
   {
    "w": "three.",
-   "start": 27.23,
-   "end": 27.35,
+   "start": 26.495,
+   "end": 27.21,
    "beat": 5
   },
   {
    "w": "To",
-   "start": 27.25,
+   "start": 27.23,
    "end": 27.391,
    "beat": 5
   },
   {
    "w": "ask",
    "start": 27.411,
-   "end": 27.68,
+   "end": 27.666,
    "beat": 5
   },
   {
    "w": "for",
-   "start": 27.7,
-   "end": 27.82,
+   "start": 27.686,
+   "end": 27.806,
    "beat": 5
   },
   {
@@ -532,19 +532,19 @@
   {
    "w": "signing",
    "start": 32.051,
-   "end": 32.41,
+   "end": 32.366,
    "beat": 6
   },
   {
    "w": "up",
-   "start": 32.43,
-   "end": 32.55,
+   "start": 32.386,
+   "end": 32.506,
    "beat": 6
   },
   {
    "w": "for",
-   "start": 32.531,
-   "end": 32.651,
+   "start": 32.486,
+   "end": 32.606,
    "beat": 6
   },
   {
@@ -657,31 +657,31 @@
   },
   {
    "w": "website",
-   "start": 37.92,
+   "start": 37.96,
    "end": 38.38,
    "beat": 8
   },
   {
    "w": "is",
    "start": 38.4,
-   "end": 38.54,
+   "end": 38.525,
    "beat": 8
   },
   {
    "w": "still",
-   "start": 38.56,
+   "start": 38.545,
    "end": 38.7,
    "beat": 8
   },
   {
    "w": "coming",
    "start": 38.72,
-   "end": 39.02,
+   "end": 39.0,
    "beat": 8
   },
   {
    "w": "soon?",
-   "start": 39.04,
+   "start": 39.02,
    "end": 39.74,
    "beat": 8
   },
@@ -693,8 +693,8 @@
   },
   {
    "w": "a",
-   "start": 39.78,
-   "end": 39.9,
+   "start": 39.86,
+   "end": 39.98,
    "beat": 8
   },
   {
@@ -784,13 +784,13 @@
   {
    "w": "photos",
    "start": 45.2,
-   "end": 45.734,
+   "end": 45.689,
    "beat": 8
   },
   {
    "w": "and",
-   "start": 45.754,
-   "end": 45.874,
+   "start": 45.709,
+   "end": 45.829,
    "beat": 8
   },
   {
@@ -868,30 +868,30 @@
   {
    "w": "to",
    "start": 49.434,
-   "end": 49.574,
+   "end": 49.554,
    "beat": 8
   },
   {
    "w": "two",
-   "start": 49.594,
-   "end": 49.814,
+   "start": 49.555,
+   "end": 49.675,
    "beat": 8
   },
   {
    "w": "a",
-   "start": 49.834,
-   "end": 50.5,
+   "start": 49.68,
+   "end": 49.8,
    "beat": 8
   },
   {
    "w": "month.",
-   "start": 50.52,
-   "end": 50.64,
+   "start": 49.755,
+   "end": 50.5,
    "beat": 8
   },
   {
    "w": "busier.ca",
-   "start": 50.54,
+   "start": 50.52,
    "end": 51.691,
    "beat": 8
   }
