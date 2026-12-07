@@ -1,0 +1,559 @@
+{
+ "lines": [
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Hi, you've reached Brightwater Swim School. I'm the AI assistant, and this call is recorded. How can I help?",
+   "lang": "en",
+   "file": "audio/dialogue/line0.mp3",
+   "dur": 6.609,
+   "words": [
+    {
+     "w": "Hi,",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "you've",
+     "start": 0.62,
+     "end": 0.92
+    },
+    {
+     "w": "reached",
+     "start": 0.92,
+     "end": 1.16
+    },
+    {
+     "w": "Brightwater",
+     "start": 1.16,
+     "end": 1.64
+    },
+    {
+     "w": "Swim",
+     "start": 1.64,
+     "end": 1.88
+    },
+    {
+     "w": "School.",
+     "start": 1.88,
+     "end": 2.14
+    },
+    {
+     "w": "I'm",
+     "start": 2.96,
+     "end": 3.1
+    },
+    {
+     "w": "the",
+     "start": 3.1,
+     "end": 3.2
+    },
+    {
+     "w": "AI",
+     "start": 3.2,
+     "end": 3.42
+    },
+    {
+     "w": "assistant",
+     "start": 3.42,
+     "end": 3.84
+    },
+    {
+     "w": "and",
+     "start": 3.84,
+     "end": 4.32
+    },
+    {
+     "w": "this",
+     "start": 4.32,
+     "end": 4.46
+    },
+    {
+     "w": "call",
+     "start": 4.46,
+     "end": 4.68
+    },
+    {
+     "w": "is",
+     "start": 4.68,
+     "end": 4.86
+    },
+    {
+     "w": "recorded.",
+     "start": 4.86,
+     "end": 5.18
+    },
+    {
+     "w": "How",
+     "start": 5.92,
+     "end": 5.96
+    },
+    {
+     "w": "can",
+     "start": 5.96,
+     "end": 6.08
+    },
+    {
+     "w": "I",
+     "start": 6.08,
+     "end": 6.2
+    },
+    {
+     "w": "help?",
+     "start": 6.2,
+     "end": 6.38
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "sarah",
+   "text": "Hola, \u00bfhabla espa\u00f1ol? Busco clases de nataci\u00f3n para mi hija.",
+   "lang": "es",
+   "file": "audio/dialogue/line1.mp3",
+   "dur": 4.206,
+   "words": [
+    {
+     "w": "Hola,",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "w": "habla",
+     "start": 0.66,
+     "end": 0.86
+    },
+    {
+     "w": "espa\u00f1ol?",
+     "start": 0.86,
+     "end": 1.3
+    },
+    {
+     "w": "Busco",
+     "start": 2.04,
+     "end": 2.34
+    },
+    {
+     "w": "clases",
+     "start": 2.34,
+     "end": 2.78
+    },
+    {
+     "w": "de",
+     "start": 2.78,
+     "end": 2.92
+    },
+    {
+     "w": "nataci\u00f3n",
+     "start": 2.92,
+     "end": 3.42
+    },
+    {
+     "w": "para",
+     "start": 3.42,
+     "end": 3.66
+    },
+    {
+     "w": "mi",
+     "start": 3.66,
+     "end": 3.86
+    },
+    {
+     "w": "hija.",
+     "start": 3.86,
+     "end": 4.14
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Claro, le atiendo en espa\u00f1ol. Soy una asistente de IA y esta llamada se graba. \u00bfQu\u00e9 edad tiene su hija?",
+   "lang": "es",
+   "file": "audio/dialogue/line2.mp3",
+   "dur": 7.001,
+   "words": [
+    {
+     "w": "\u00a1Claro!",
+     "start": 0.0,
+     "end": 0.46
+    },
+    {
+     "w": "Le",
+     "start": 0.58,
+     "end": 0.74
+    },
+    {
+     "w": "atiendo",
+     "start": 0.74,
+     "end": 1.02
+    },
+    {
+     "w": "en",
+     "start": 1.02,
+     "end": 1.1
+    },
+    {
+     "w": "espa\u00f1ol.",
+     "start": 1.1,
+     "end": 1.42
+    },
+    {
+     "w": "Soy",
+     "start": 2.1,
+     "end": 2.42
+    },
+    {
+     "w": "un",
+     "start": 2.42,
+     "end": 2.58
+    },
+    {
+     "w": "asistente",
+     "start": 2.58,
+     "end": 3.08
+    },
+    {
+     "w": "de",
+     "start": 3.08,
+     "end": 3.22
+    },
+    {
+     "w": "IA",
+     "start": 3.22,
+     "end": 3.54
+    },
+    {
+     "w": "y",
+     "start": 3.54,
+     "end": 3.9
+    },
+    {
+     "w": "esta",
+     "start": 3.9,
+     "end": 4.12
+    },
+    {
+     "w": "llamada",
+     "start": 4.12,
+     "end": 4.48
+    },
+    {
+     "w": "se",
+     "start": 4.48,
+     "end": 4.64
+    },
+    {
+     "w": "graba.",
+     "start": 4.64,
+     "end": 5.0
+    },
+    {
+     "w": "\u00bfQu\u00e9",
+     "start": 5.74,
+     "end": 5.92
+    },
+    {
+     "w": "edad",
+     "start": 5.92,
+     "end": 6.16
+    },
+    {
+     "w": "tiene",
+     "start": 6.16,
+     "end": 6.34
+    },
+    {
+     "w": "su",
+     "start": 6.34,
+     "end": 6.56
+    },
+    {
+     "w": "hija?",
+     "start": 6.56,
+     "end": 6.84
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "sarah",
+   "text": "Siete a\u00f1os.",
+   "lang": "es",
+   "file": "audio/dialogue/line3.mp3",
+   "dur": 1.724,
+   "words": [
+    {
+     "w": "siete",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "w": "a\u00f1os.",
+     "start": 0.4,
+     "end": 0.88
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Tenemos una clase de prueba gratis el s\u00e1bado a las nueve. \u00bfLe reservo un lugar?",
+   "lang": "es",
+   "file": "audio/dialogue/line4.mp3",
+   "dur": 4.519,
+   "words": [
+    {
+     "w": "Tenemos",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "una",
+     "start": 0.28,
+     "end": 0.58
+    },
+    {
+     "w": "clase",
+     "start": 0.58,
+     "end": 0.86
+    },
+    {
+     "w": "de",
+     "start": 0.86,
+     "end": 1.02
+    },
+    {
+     "w": "prueba",
+     "start": 1.02,
+     "end": 1.24
+    },
+    {
+     "w": "gratis",
+     "start": 1.24,
+     "end": 1.8
+    },
+    {
+     "w": "el",
+     "start": 1.8,
+     "end": 1.9
+    },
+    {
+     "w": "s\u00e1bado",
+     "start": 1.9,
+     "end": 2.3
+    },
+    {
+     "w": "a",
+     "start": 2.3,
+     "end": 2.42
+    },
+    {
+     "w": "las",
+     "start": 2.42,
+     "end": 2.54
+    },
+    {
+     "w": "9.",
+     "start": 2.54,
+     "end": 2.76
+    },
+    {
+     "w": "\u00bfLe",
+     "start": 3.38,
+     "end": 3.56
+    },
+    {
+     "w": "reserva",
+     "start": 3.56,
+     "end": 4.0
+    },
+    {
+     "w": "un",
+     "start": 4.0,
+     "end": 4.06
+    },
+    {
+     "w": "lugar?",
+     "start": 4.06,
+     "end": 4.28
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "sarah",
+   "text": "S\u00ed, perfecto.",
+   "lang": "es",
+   "file": "audio/dialogue/line5.mp3",
+   "dur": 1.802,
+   "words": [
+    {
+     "w": "S\u00ed,",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "perfecto.",
+     "start": 0.62,
+     "end": 1.3
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "\u00bfSu nombre y un n\u00famero de tel\u00e9fono?",
+   "lang": "es",
+   "file": "audio/dialogue/line6.mp3",
+   "dur": 2.038,
+   "words": [
+    {
+     "w": "su",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "nombre",
+     "start": 0.22,
+     "end": 0.56
+    },
+    {
+     "w": "y",
+     "start": 0.56,
+     "end": 0.86
+    },
+    {
+     "w": "un",
+     "start": 0.86,
+     "end": 1.0
+    },
+    {
+     "w": "n\u00famero",
+     "start": 1.0,
+     "end": 1.26
+    },
+    {
+     "w": "de",
+     "start": 1.26,
+     "end": 1.4
+    },
+    {
+     "w": "tel\u00e9fono.",
+     "start": 1.4,
+     "end": 1.88
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "sarah",
+   "text": "Luc\u00eda Morales, 416 555 0129.",
+   "lang": "es",
+   "file": "audio/dialogue/line7.mp3",
+   "dur": 5.721,
+   "words": [
+    {
+     "w": "Lucia",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "w": "Morales,",
+     "start": 0.42,
+     "end": 1.02
+    },
+    {
+     "w": "416",
+     "start": 1.14,
+     "end": 2.12
+    },
+    {
+     "w": "-555",
+     "start": 2.12,
+     "end": 3.66
+    },
+    {
+     "w": "-0129.",
+     "start": 3.66,
+     "end": 5.4
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Listo, Luc\u00eda. Clase de prueba, el s\u00e1bado a las nueve. \u00a1Hasta el s\u00e1bado!",
+   "lang": "es",
+   "file": "audio/dialogue/line8.mp3",
+   "dur": 4.754,
+   "words": [
+    {
+     "w": "Listo",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "w": "Lucia,",
+     "start": 0.34,
+     "end": 0.76
+    },
+    {
+     "w": "clase",
+     "start": 1.16,
+     "end": 1.52
+    },
+    {
+     "w": "de",
+     "start": 1.52,
+     "end": 1.74
+    },
+    {
+     "w": "prueba,",
+     "start": 1.74,
+     "end": 2.02
+    },
+    {
+     "w": "el",
+     "start": 2.36,
+     "end": 2.48
+    },
+    {
+     "w": "s\u00e1bado",
+     "start": 2.48,
+     "end": 2.92
+    },
+    {
+     "w": "a",
+     "start": 2.92,
+     "end": 3.0
+    },
+    {
+     "w": "las",
+     "start": 3.0,
+     "end": 3.12
+    },
+    {
+     "w": "nueve.",
+     "start": 3.12,
+     "end": 3.52
+    },
+    {
+     "w": "Hasta",
+     "start": 3.78,
+     "end": 4.12
+    },
+    {
+     "w": "el",
+     "start": 4.12,
+     "end": 4.26
+    },
+    {
+     "w": "s\u00e1bado...",
+     "start": 4.26,
+     "end": 4.7
+    }
+   ]
+  }
+ ]
+}
