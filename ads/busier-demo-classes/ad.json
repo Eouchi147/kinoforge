@@ -1,0 +1,95 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-classes",
+ "scene": "ads/busier-demo-classes",
+ "w": 1080,
+ "h": 1920,
+ "lang": "en",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "en",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Hi, you've reached Brightwater Swim School. I'm the AI assistant, and this call is recorded. How can I help?"
+   },
+   {
+    "who": "caller",
+    "voice": "sarah",
+    "text": "[warm] Hola, ¿habla español? Busco clases de natación para mi hija.",
+    "lang": "es"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Claro, le atiendo en español. Soy una asistente de IA y esta llamada se graba. ¿Qué edad tiene su hija?",
+    "lang": "es"
+   },
+   {
+    "who": "caller",
+    "voice": "sarah",
+    "text": "Siete años.",
+    "lang": "es"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Tenemos una clase de prueba gratis el sábado a las nueve. ¿Le reservo un lugar?",
+    "lang": "es"
+   },
+   {
+    "who": "caller",
+    "voice": "sarah",
+    "text": "[pleased] Sí, perfecto.",
+    "lang": "es"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "¿Su nombre y un número de teléfono?",
+    "lang": "es"
+   },
+   {
+    "who": "caller",
+    "voice": "sarah",
+    "text": "Lucía Morales, 416 555 0129.",
+    "lang": "es"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Listo, Lucía. Clase de prueba, el sábado a las nueve. ¡Hasta el sábado!",
+    "lang": "es"
+   }
+  ]
+ },
+ "done_word": "listo",
+ "text": {
+  "clock": "19:40",
+  "incoming": "Incoming call",
+  "business": "Brightwater Swim School",
+  "mono": "BS",
+  "caller": "LM",
+  "role": "AI front desk",
+  "card1": "Saturday 9:00",
+  "card2": "Trial class, Lucía Morales",
+  "booked": "Booked",
+  "s1a": "Answered at",
+  "s1b": "7:40 PM.",
+  "s2a": "En español.",
+  "s2b": "Or in 90+ other languages.",
+  "s3a": "Booked",
+  "s3b": "on the call.",
+  "name": "Busier",
+  "tagline": "We get you more booked customers.",
+  "url": "busier.ca"
+ }
+}

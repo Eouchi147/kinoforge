@@ -1,0 +1,87 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-urgent-fr",
+ "scene": "ads/busier-demo-urgent-fr",
+ "w": 1080,
+ "h": 1920,
+ "lang": "fr",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "fr",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Bonjour, ici Plomberie Larkspur. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider?"
+   },
+   {
+    "who": "caller",
+    "voice": "jessica",
+    "text": "[panicked] Bonjour, un tuyau vient d'éclater sous mon évier. Il y a de l'eau partout."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Je suis désolée. L'eau coule encore?"
+   },
+   {
+    "who": "caller",
+    "voice": "jessica",
+    "text": "[stressed] Oui, et je ne trouve pas la valve."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "On va vous aider. Votre nom et votre adresse?"
+   },
+   {
+    "who": "caller",
+    "voice": "jessica",
+    "text": "Priya Shah, 22 avenue Oak."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Et un numéro, au cas où la ligne coupe?"
+   },
+   {
+    "who": "caller",
+    "voice": "jessica",
+    "text": "647 555 0188."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Merci, Priya. C'est urgent, alors je vous transfère à Dave tout de suite. Restez en ligne."
+   }
+  ]
+ },
+ "done_word": "transfère",
+ "text": {
+  "clock": "23:12",
+  "incoming": "Appel entrant",
+  "business": "Plomberie Larkspur",
+  "mono": "PL",
+  "caller": "PS",
+  "role": "Accueil IA",
+  "card1": "Transféré à Dave",
+  "card2": "Tuyau éclaté, Priya Shah",
+  "booked": "En direct",
+  "s1a": "Répondu à",
+  "s1b": "23 h 12.",
+  "s2a": "Transféré",
+  "s2b": "à vous, en direct.",
+  "s3a": "Avant qu’ils appellent",
+  "s3b": "ailleurs.",
+  "name": "Busier",
+  "tagline": "On vous amène plus de clients qui réservent.",
+  "url": "busier.ca"
+ }
+}

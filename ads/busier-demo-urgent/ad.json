@@ -1,0 +1,87 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-urgent",
+ "scene": "ads/busier-demo-urgent",
+ "w": 1080,
+ "h": 1920,
+ "lang": "en",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "en",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Hi, you've reached Larkspur Plumbing. I'm the AI assistant, and this call is recorded. How can I help?"
+   },
+   {
+    "who": "caller",
+    "voice": "jessica",
+    "text": "[panicked] Hi, a pipe just burst under my kitchen sink. There's water everywhere."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "I'm sorry. Is the water still running?"
+   },
+   {
+    "who": "caller",
+    "voice": "jessica",
+    "text": "[stressed] Yes, and I can't find the shut-off."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Let me get you help. Your name and address?"
+   },
+   {
+    "who": "caller",
+    "voice": "jessica",
+    "text": "Priya Shah, 22 Oak Avenue."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "And a number, in case we get cut off?"
+   },
+   {
+    "who": "caller",
+    "voice": "jessica",
+    "text": "647 555 0188."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Thanks, Priya. This is urgent, so I'm putting you through to Dave right now. Stay on the line."
+   }
+  ]
+ },
+ "done_word": "putting",
+ "text": {
+  "clock": "23:12",
+  "incoming": "Incoming call",
+  "business": "Larkspur Plumbing",
+  "mono": "LP",
+  "caller": "PS",
+  "role": "AI front desk",
+  "card1": "Put through to Dave",
+  "card2": "Burst pipe, Priya Shah",
+  "booked": "Live",
+  "s1a": "Answered at",
+  "s1b": "11:12 PM.",
+  "s2a": "Put through",
+  "s2b": "to you, live.",
+  "s3a": "Before they call",
+  "s3b": "someone else.",
+  "name": "Busier",
+  "tagline": "We get you more booked customers.",
+  "url": "busier.ca"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-quotes-fr",
+ "scene": "ads/busier-demo-quotes-fr",
+ "w": 1080,
+ "h": 1920,
+ "lang": "fr",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "fr",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Bonjour, ici Aménagements Fieldstone. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "[casual] Bonjour. J'aimerais une soumission pour un patio en pierre, environ douze pieds par seize."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Avec plaisir. On commence par une visite gratuite pour mesurer. Mardi après-midi, ça vous va?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Mardi, oui. Après trois heures?"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Mardi à seize heures, c'est libre. Votre nom et l'adresse?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Marc Dubois, 9 croissant Birch."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Et le meilleur numéro pour vous joindre?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "905 555 0117."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Merci, Marc. Une visite pour la soumission du patio, mardi à seize heures, au 9 croissant Birch. Je la réserve?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "[pleased] Oui, s'il vous plaît."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "C'est réservé. Bonne soirée!"
+   }
+  ]
+ },
+ "text": {
+  "clock": "20:31",
+  "incoming": "Appel entrant",
+  "business": "Aménagements Fieldstone",
+  "mono": "AF",
+  "caller": "MD",
+  "role": "Accueil IA",
+  "card1": "Mardi 16 h",
+  "card2": "Soumission patio, Marc Dubois",
+  "booked": "Réservé",
+  "s1a": "Répondu à",
+  "s1b": "20 h 31.",
+  "s2a": "Réservé",
+  "s2b": "dans votre agenda.",
+  "s3a": "Même un",
+  "s3b": "dimanche.",
+  "name": "Busier",
+  "tagline": "On vous amène plus de clients qui réservent.",
+  "url": "busier.ca"
+ }
+}

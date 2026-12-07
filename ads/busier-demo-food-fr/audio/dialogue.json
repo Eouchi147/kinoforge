@@ -1,0 +1,597 @@
+{
+ "lines": [
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Bonjour, ici Cuisine Safran. Je suis l'assistante IA, et cet appel est enregistr\u00e9. Comment puis-je vous aider?",
+   "lang": "fr",
+   "file": "audio/dialogue/line0.mp3",
+   "dur": 7.079,
+   "words": [
+    {
+     "w": "Bonjour,",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "w": "ici",
+     "start": 0.88,
+     "end": 1.08
+    },
+    {
+     "w": "Cuisine",
+     "start": 1.08,
+     "end": 1.56
+    },
+    {
+     "w": "Saffran,",
+     "start": 1.56,
+     "end": 1.96
+    },
+    {
+     "w": "je",
+     "start": 2.54,
+     "end": 2.76
+    },
+    {
+     "w": "suis",
+     "start": 2.76,
+     "end": 2.9
+    },
+    {
+     "w": "l",
+     "start": 2.9,
+     "end": 3.04
+    },
+    {
+     "w": "'assistante",
+     "start": 3.04,
+     "end": 3.48
+    },
+    {
+     "w": "IA,",
+     "start": 3.48,
+     "end": 3.82
+    },
+    {
+     "w": "et",
+     "start": 4.18,
+     "end": 4.24
+    },
+    {
+     "w": "cet",
+     "start": 4.24,
+     "end": 4.38
+    },
+    {
+     "w": "appel",
+     "start": 4.38,
+     "end": 4.64
+    },
+    {
+     "w": "est",
+     "start": 4.64,
+     "end": 4.84
+    },
+    {
+     "w": "enregistr\u00e9.",
+     "start": 4.84,
+     "end": 5.44
+    },
+    {
+     "w": "Comment",
+     "start": 6.02,
+     "end": 6.24
+    },
+    {
+     "w": "puis",
+     "start": 6.24,
+     "end": 6.44
+    },
+    {
+     "w": "-je",
+     "start": 6.44,
+     "end": 6.54
+    },
+    {
+     "w": "vous",
+     "start": 6.54,
+     "end": 6.7
+    },
+    {
+     "w": "aider",
+     "start": 6.7,
+     "end": 6.9
+    },
+    {
+     "w": "?",
+     "start": 6.9,
+     "end": 7.02
+    }
+   ],
+   "reused": true
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Salut! Vous faites du traiteur? Quarante personnes, samedi.",
+   "lang": "fr",
+   "file": "audio/dialogue/line1.mp3",
+   "dur": 3.082,
+   "words": [
+    {
+     "w": "Salut",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "w": "!",
+     "start": 0.34,
+     "end": 0.7
+    },
+    {
+     "w": "Vous",
+     "start": 0.7,
+     "end": 0.84
+    },
+    {
+     "w": "faites",
+     "start": 0.84,
+     "end": 0.98
+    },
+    {
+     "w": "du",
+     "start": 0.98,
+     "end": 1.12
+    },
+    {
+     "w": "traiteur",
+     "start": 1.12,
+     "end": 1.54
+    },
+    {
+     "w": "?",
+     "start": 1.54,
+     "end": 1.92
+    },
+    {
+     "w": "40",
+     "start": 1.92,
+     "end": 2.2
+    },
+    {
+     "w": "personnes,",
+     "start": 2.2,
+     "end": 2.62
+    },
+    {
+     "w": "samedi.",
+     "start": 2.78,
+     "end": 3.02
+    }
+   ],
+   "reused": true
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Oui. Livraison ou cueillette, et \u00e0 quelle heure?",
+   "lang": "fr",
+   "file": "audio/dialogue/line2.mp3",
+   "dur": 2.847,
+   "words": [
+    {
+     "w": "Oui,",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "livraison",
+     "start": 0.7,
+     "end": 1.34
+    },
+    {
+     "w": "ou",
+     "start": 1.34,
+     "end": 1.5
+    },
+    {
+     "w": "cueillette",
+     "start": 1.5,
+     "end": 1.96
+    },
+    {
+     "w": "et",
+     "start": 1.96,
+     "end": 2.2
+    },
+    {
+     "w": "\u00e0",
+     "start": 2.2,
+     "end": 2.3
+    },
+    {
+     "w": "quelle",
+     "start": 2.3,
+     "end": 2.44
+    },
+    {
+     "w": "heure",
+     "start": 2.44,
+     "end": 2.64
+    },
+    {
+     "w": "?",
+     "start": 2.64,
+     "end": 2.78
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Livraison, vers midi.",
+   "lang": "fr",
+   "file": "audio/dialogue/line3.mp3",
+   "dur": 1.802,
+   "words": [
+    {
+     "w": "Livraison",
+     "start": 0.0,
+     "end": 0.56
+    },
+    {
+     "w": "vers",
+     "start": 0.56,
+     "end": 0.94
+    },
+    {
+     "w": "midi.",
+     "start": 0.94,
+     "end": 1.3
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Samedi midi, c'est libre. Votre nom et l'adresse de livraison?",
+   "lang": "fr",
+   "file": "audio/dialogue/line4.mp3",
+   "dur": 3.553,
+   "words": [
+    {
+     "w": "Samedi",
+     "start": 0.0,
+     "end": 0.44
+    },
+    {
+     "w": "midi,",
+     "start": 0.44,
+     "end": 0.78
+    },
+    {
+     "w": "c",
+     "start": 0.92,
+     "end": 1.02
+    },
+    {
+     "w": "'est",
+     "start": 1.02,
+     "end": 1.1
+    },
+    {
+     "w": "libre.",
+     "start": 1.1,
+     "end": 1.36
+    },
+    {
+     "w": "Votre",
+     "start": 1.8,
+     "end": 2.18
+    },
+    {
+     "w": "nom",
+     "start": 2.18,
+     "end": 2.38
+    },
+    {
+     "w": "est",
+     "start": 2.38,
+     "end": 2.58
+    },
+    {
+     "w": "l",
+     "start": 2.58,
+     "end": 2.66
+    },
+    {
+     "w": "'adresse",
+     "start": 2.66,
+     "end": 2.88
+    },
+    {
+     "w": "de",
+     "start": 2.88,
+     "end": 3.04
+    },
+    {
+     "w": "livraison.",
+     "start": 3.04,
+     "end": 3.44
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Jordan Miles, 48 rue Elm.",
+   "lang": "fr",
+   "file": "audio/dialogue/line5.mp3",
+   "dur": 2.273,
+   "words": [
+    {
+     "w": "Jordan",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "Miles,",
+     "start": 0.28,
+     "end": 0.64
+    },
+    {
+     "w": "48",
+     "start": 1.02,
+     "end": 1.46
+    },
+    {
+     "w": "rue",
+     "start": 1.46,
+     "end": 1.8
+    },
+    {
+     "w": "Elm",
+     "start": 1.8,
+     "end": 2.22
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Et le meilleur num\u00e9ro pour vous joindre?",
+   "lang": "fr",
+   "file": "audio/dialogue/line6.mp3",
+   "dur": 1.724,
+   "words": [
+    {
+     "w": "Et",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "le",
+     "start": 0.14,
+     "end": 0.24
+    },
+    {
+     "w": "meilleur",
+     "start": 0.24,
+     "end": 0.48
+    },
+    {
+     "w": "num\u00e9ro",
+     "start": 0.48,
+     "end": 0.86
+    },
+    {
+     "w": "pour",
+     "start": 0.86,
+     "end": 1.08
+    },
+    {
+     "w": "vous",
+     "start": 1.08,
+     "end": 1.22
+    },
+    {
+     "w": "joindre",
+     "start": 1.22,
+     "end": 1.56
+    },
+    {
+     "w": "?",
+     "start": 1.56,
+     "end": 1.66
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "416 555 0142.",
+   "lang": "fr",
+   "file": "audio/dialogue/line7.mp3",
+   "dur": 3.553,
+   "words": [
+    {
+     "w": "416",
+     "start": 0.0,
+     "end": 0.66
+    },
+    {
+     "w": "-555",
+     "start": 0.66,
+     "end": 1.74
+    },
+    {
+     "w": "-0142.",
+     "start": 1.74,
+     "end": 3.42
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Merci, Jordan. Traiteur pour quarante, samedi midi, livr\u00e9 au 48 rue Elm. Je le r\u00e9serve?",
+   "lang": "fr",
+   "file": "audio/dialogue/line8.mp3",
+   "dur": 7.158,
+   "words": [
+    {
+     "w": "Merci",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "w": "Jordan,",
+     "start": 0.26,
+     "end": 0.58
+    },
+    {
+     "w": "traiteur",
+     "start": 1.24,
+     "end": 1.8
+    },
+    {
+     "w": "pour",
+     "start": 1.8,
+     "end": 1.98
+    },
+    {
+     "w": "40,",
+     "start": 1.98,
+     "end": 2.38
+    },
+    {
+     "w": "samedi",
+     "start": 2.7,
+     "end": 3.1
+    },
+    {
+     "w": "midi,",
+     "start": 3.1,
+     "end": 3.5
+    },
+    {
+     "w": "livr\u00e9",
+     "start": 3.84,
+     "end": 4.3
+    },
+    {
+     "w": "aux",
+     "start": 4.3,
+     "end": 4.5
+    },
+    {
+     "w": "48",
+     "start": 4.5,
+     "end": 5.0
+    },
+    {
+     "w": "rues",
+     "start": 5.0,
+     "end": 5.36
+    },
+    {
+     "w": "Helm.",
+     "start": 5.36,
+     "end": 5.78
+    },
+    {
+     "w": "Je",
+     "start": 6.1,
+     "end": 6.44
+    },
+    {
+     "w": "le",
+     "start": 6.44,
+     "end": 6.56
+    },
+    {
+     "w": "r\u00e9serve.",
+     "start": 6.56,
+     "end": 7.0
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "chris",
+   "text": "Parfait. Oui, s'il vous pla\u00eet.",
+   "lang": "fr",
+   "file": "audio/dialogue/line9.mp3",
+   "dur": 1.567,
+   "words": [
+    {
+     "w": "Parfait.",
+     "start": 0.0,
+     "end": 0.58
+    },
+    {
+     "w": "Oui,",
+     "start": 0.66,
+     "end": 0.84
+    },
+    {
+     "w": "s",
+     "start": 1.02,
+     "end": 1.06
+    },
+    {
+     "w": "'il",
+     "start": 1.06,
+     "end": 1.1
+    },
+    {
+     "w": "vous",
+     "start": 1.1,
+     "end": 1.22
+    },
+    {
+     "w": "pla\u00eet.",
+     "start": 1.22,
+     "end": 1.5
+    }
+   ],
+   "reused": true
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "C'est r\u00e9serv\u00e9! Bonne soir\u00e9e!",
+   "lang": "fr",
+   "file": "audio/dialogue/line10.mp3",
+   "dur": 1.881,
+   "words": [
+    {
+     "w": "C",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "w": "'est",
+     "start": 0.12,
+     "end": 0.2
+    },
+    {
+     "w": "r\u00e9serv\u00e9.",
+     "start": 0.2,
+     "end": 0.78
+    },
+    {
+     "w": "Bonne",
+     "start": 1.04,
+     "end": 1.38
+    },
+    {
+     "w": "soir\u00e9e.",
+     "start": 1.38,
+     "end": 1.7
+    }
+   ]
+  }
+ ]
+}

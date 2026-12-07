@@ -45,7 +45,12 @@ def levels(path):
     r = np.convolve(r, np.ones(3) / 3, mode='same'); r = r / (np.percentile(r, 97) + 1e-9)
     return [round(float(v), 2) for v in np.clip(r, 0, 1)]
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+
 def main(adir):
+    # every Busier call ad shares this folder's scene: copy it in so the render uses the current one
+    if os.path.abspath(adir) != HERE:
+        import shutil; shutil.copy(os.path.join(HERE, 'index.html'), os.path.join(adir, 'index.html'))
     ad = json.load(open(os.path.join(adir, 'ad.json'))); A = ad.setdefault('audio', {})
     dj = json.load(open(os.path.join(adir, 'audio', 'dialogue.json')))['lines']
     mj = json.load(open(os.path.join(adir, 'audio', 'music.json')))
@@ -67,7 +72,9 @@ def main(adir):
         dlg.append({'file': L['file'], 'start': start, 'text': script})
         prev_end = words[-1]['end']
     last = caps[-1]
-    done = last['words'][0]['start']; hang = round(prev_end + 0.42, 3)
+    # the card slams in on the first word of the last line, or on ad.json "done_word" in it ("putting" in a transfer)
+    dw = ad.get('done_word'); hit = [w for w in last['words'] if dw and norm(w['w']).startswith(norm(dw))]
+    done = (hit[0] if hit else last['words'][0])['start']; hang = round(prev_end + 0.42, 3)
     # the score: its biggest rise lands on the hang-up
     src_beats = mj['beats']; rise = min(src_beats, key=lambda b: abs(b - mj['biggest_rise_s']))
     delay = round(hang - rise, 3)

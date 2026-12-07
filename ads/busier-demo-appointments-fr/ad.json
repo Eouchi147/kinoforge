@@ -1,0 +1,96 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-appointments-fr",
+ "scene": "ads/busier-demo-appointments-fr",
+ "w": 1080,
+ "h": 1920,
+ "lang": "fr",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "fr",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Bonjour, ici Barbier Halden. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "[casual] Salut. C'est combien, un dégradé avec la taille de barbe?"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Un dégradé avec la taille de barbe, c'est quarante-cinq dollars, environ quarante-cinq minutes. Voulez-vous réserver?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Oui. Samedi matin?"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Samedi à dix heures avec Alex, c'est libre. Votre nom?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Théo Grant."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Et un numéro pour la réservation?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "416 555 0163."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Merci, Théo. Dégradé et barbe, samedi à dix heures, avec Alex. Je le réserve?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Oui, s'il vous plaît."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "C'est réservé. À samedi!"
+   }
+  ]
+ },
+ "text": {
+  "clock": "22:05",
+  "incoming": "Appel entrant",
+  "business": "Barbier Halden",
+  "mono": "BH",
+  "caller": "TG",
+  "role": "Accueil IA",
+  "card1": "Samedi 10 h",
+  "card2": "Dégradé et barbe, Théo Grant",
+  "booked": "Réservé",
+  "s1a": "Répondu à",
+  "s1b": "22 h 05.",
+  "s2a": "Vos prix.",
+  "s2b": "Jamais au hasard.",
+  "s3a": "Et réservé",
+  "s3b": "sur-le-champ.",
+  "name": "Busier",
+  "tagline": "On vous amène plus de clients qui réservent.",
+  "url": "busier.ca"
+ }
+}

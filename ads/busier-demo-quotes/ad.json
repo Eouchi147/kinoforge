@@ -1,0 +1,96 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-quotes",
+ "scene": "ads/busier-demo-quotes",
+ "w": 1080,
+ "h": 1920,
+ "lang": "en",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "en",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Hi, you've reached Fieldstone Landscapes. I'm the AI assistant, and this call is recorded. How can I help?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "[casual] Hi. I'd like a quote for a new stone patio, about twelve by sixteen."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "We can do that. The first step is a free measuring visit. Are you free Tuesday afternoon?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Tuesday works. After three?"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Tuesday at four is open. Can I get your name and the address?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Marc Dubois, 9 Birch Crescent."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "And the best number for you?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "905 555 0117."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Thanks, Marc. A patio quote visit, Tuesday at four, at 9 Birch Crescent. Shall I book it?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "[pleased] Yes, please."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Done. It's booked. Have a good evening!"
+   }
+  ]
+ },
+ "text": {
+  "clock": "20:31",
+  "incoming": "Incoming call",
+  "business": "Fieldstone Landscapes",
+  "mono": "FL",
+  "caller": "MD",
+  "role": "AI front desk",
+  "card1": "Tuesday 16:00",
+  "card2": "Patio quote, Marc Dubois",
+  "booked": "Booked",
+  "s1a": "Answered at",
+  "s1b": "8:31 PM.",
+  "s2a": "Booked",
+  "s2b": "into your calendar.",
+  "s3a": "Even on a",
+  "s3b": "Sunday.",
+  "name": "Busier",
+  "tagline": "We get you more booked customers.",
+  "url": "busier.ca"
+ }
+}

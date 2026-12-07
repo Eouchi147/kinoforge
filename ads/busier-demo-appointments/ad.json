@@ -1,0 +1,96 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-appointments",
+ "scene": "ads/busier-demo-appointments",
+ "w": 1080,
+ "h": 1920,
+ "lang": "en",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "en",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Hi, you've reached Halden Barber Co.. I'm the AI assistant, and this call is recorded. How can I help?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "[casual] Hey. How much is a fade with a beard trim?"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "A fade with a beard trim is forty-five dollars, and it takes about forty-five minutes. Would you like to book?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Yeah. Saturday morning?"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Saturday at ten with Alex is open. Can I get your name?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Theo Grant."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "And a number for your booking?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "416 555 0163."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Thanks, Theo. Fade and beard trim, Saturday at ten, with Alex. Shall I book it?"
+   },
+   {
+    "who": "caller",
+    "voice": "chris",
+    "text": "Yes, please."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Done. See you Saturday!"
+   }
+  ]
+ },
+ "text": {
+  "clock": "22:05",
+  "incoming": "Incoming call",
+  "business": "Halden Barber Co.",
+  "mono": "HB",
+  "caller": "TG",
+  "role": "AI front desk",
+  "card1": "Saturday 10:00",
+  "card2": "Fade and beard trim, Theo Grant",
+  "booked": "Booked",
+  "s1a": "Answered at",
+  "s1b": "10:05 PM.",
+  "s2a": "Your prices.",
+  "s2b": "Never a guess.",
+  "s3a": "And booked",
+  "s3b": "on the spot.",
+  "name": "Busier",
+  "tagline": "We get you more booked customers.",
+  "url": "busier.ca"
+ }
+}

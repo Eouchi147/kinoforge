@@ -1,0 +1,96 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-professional",
+ "scene": "ads/busier-demo-professional",
+ "w": 1080,
+ "h": 1920,
+ "lang": "en",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "en",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Hi, you've reached Merrow Tax and Bookkeeping. I'm the AI assistant, and this call is recorded. How can I help?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "Hi. I just started a small business, and I need help with my taxes."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "We can help. The first step is a thirty-minute consultation. Would Thursday work?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "Thursday morning, if possible."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Thursday at ten is open. Can I get your name and your business?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "Nadia Khan. I run a cleaning company."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "And the best number for you?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "289 555 0154."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Thanks, Nadia. A tax consultation, Thursday at ten. Shall I book it?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "[pleased] Yes, please."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Done. See you Thursday. Have a good night!"
+   }
+  ]
+ },
+ "text": {
+  "clock": "21:18",
+  "incoming": "Incoming call",
+  "business": "Merrow Tax and Bookkeeping",
+  "mono": "MT",
+  "caller": "NK",
+  "role": "AI front desk",
+  "card1": "Thursday 10:00",
+  "card2": "Tax consultation, Nadia Khan",
+  "booked": "Booked",
+  "s1a": "Answered at",
+  "s1b": "9:18 PM.",
+  "s2a": "Summary",
+  "s2b": "sent to your phone.",
+  "s3a": "Booked",
+  "s3b": "on the call.",
+  "name": "Busier",
+  "tagline": "We get you more booked customers.",
+  "url": "busier.ca"
+ }
+}

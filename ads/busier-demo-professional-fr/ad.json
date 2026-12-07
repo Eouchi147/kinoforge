@@ -1,0 +1,96 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-professional-fr",
+ "scene": "ads/busier-demo-professional-fr",
+ "w": 1080,
+ "h": 1920,
+ "lang": "fr",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "fr",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Bonjour, ici Fiscalité Merrow. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "Bonjour. Je viens de lancer ma petite entreprise et j'ai besoin d'aide pour mes impôts."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "On peut vous aider. On commence par une consultation de trente minutes. Jeudi, ça vous va?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "Jeudi matin, si possible."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Jeudi à dix heures, c'est libre. Votre nom et votre entreprise?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "Nadia Khan. J'ai une entreprise de ménage."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Et le meilleur numéro pour vous joindre?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "289 555 0154."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Merci, Nadia. Une consultation fiscale, jeudi à dix heures. Je la réserve?"
+   },
+   {
+    "who": "caller",
+    "voice": "laura",
+    "text": "[pleased] Oui, s'il vous plaît."
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "C'est réservé. À jeudi, bonne soirée!"
+   }
+  ]
+ },
+ "text": {
+  "clock": "21:18",
+  "incoming": "Appel entrant",
+  "business": "Fiscalité Merrow",
+  "mono": "FM",
+  "caller": "NK",
+  "role": "Accueil IA",
+  "card1": "Jeudi 10 h",
+  "card2": "Consultation fiscale, Nadia Khan",
+  "booked": "Réservé",
+  "s1a": "Répondu à",
+  "s1b": "21 h 18.",
+  "s2a": "Résumé",
+  "s2b": "envoyé sur votre téléphone.",
+  "s3a": "Réservé pendant",
+  "s3b": "l’appel.",
+  "name": "Busier",
+  "tagline": "On vous amène plus de clients qui réservent.",
+  "url": "busier.ca"
+ }
+}

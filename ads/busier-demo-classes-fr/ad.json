@@ -1,0 +1,95 @@
+{
+ "fps": 30,
+ "cap_usd": 0.6,
+ "render": {
+  "sub": 2
+ },
+ "post": {
+  "grain": 5
+ },
+ "id": "busier-demo-classes-fr",
+ "scene": "ads/busier-demo-classes-fr",
+ "w": 1080,
+ "h": 1920,
+ "lang": "fr",
+ "_": "Busier receptionist demo, tall (9:16) for /try and Reels. Scene shared with ads/busier-call (build.py copies it in). Claims only in site.config.js words (Front Desk Pro).",
+ "prep": {
+  "language": "fr",
+  "dialogue": [
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Bonjour, ici l'École de natation Brightwater. Je suis l'assistante IA, et cet appel est enregistré. Comment puis-je vous aider?"
+   },
+   {
+    "who": "caller",
+    "voice": "sarah",
+    "text": "[warm] Hola, ¿habla español? Busco clases de natación para mi hija.",
+    "lang": "es"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Claro, le atiendo en español. Soy una asistente de IA y esta llamada se graba. ¿Qué edad tiene su hija?",
+    "lang": "es"
+   },
+   {
+    "who": "caller",
+    "voice": "sarah",
+    "text": "Siete años.",
+    "lang": "es"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Tenemos una clase de prueba gratis el sábado a las nueve. ¿Le reservo un lugar?",
+    "lang": "es"
+   },
+   {
+    "who": "caller",
+    "voice": "sarah",
+    "text": "[pleased] Sí, perfecto.",
+    "lang": "es"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "¿Su nombre y un número de teléfono?",
+    "lang": "es"
+   },
+   {
+    "who": "caller",
+    "voice": "sarah",
+    "text": "Lucía Morales, 416 555 0129.",
+    "lang": "es"
+   },
+   {
+    "who": "ai",
+    "voice": "matilda",
+    "text": "Listo, Lucía. Clase de prueba, el sábado a las nueve. ¡Hasta el sábado!",
+    "lang": "es"
+   }
+  ]
+ },
+ "done_word": "listo",
+ "text": {
+  "clock": "19:40",
+  "incoming": "Appel entrant",
+  "business": "École de natation Brightwater",
+  "mono": "EB",
+  "caller": "LM",
+  "role": "Accueil IA",
+  "card1": "Samedi 9 h",
+  "card2": "Cours d’essai, Lucía Morales",
+  "booked": "Réservé",
+  "s1a": "Répondu à",
+  "s1b": "19 h 40.",
+  "s2a": "En español.",
+  "s2b": "Ou dans plus de 90 langues.",
+  "s3a": "Réservé pendant",
+  "s3b": "l’appel.",
+  "name": "Busier",
+  "tagline": "On vous amène plus de clients qui réservent.",
+  "url": "busier.ca"
+ }
+}
