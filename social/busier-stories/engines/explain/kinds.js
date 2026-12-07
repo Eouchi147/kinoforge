@@ -1563,7 +1563,10 @@ function siteGarage(st, t, th) {
     ic('phone', 84, 636, 58, red, 0.09);
     for (let i = 0; i < 3; i++) { const a = (t * 1.6 + i / 3) % 1; c.strokeStyle = rgba(red, 0.5 * (1 - a)); c.lineWidth = 4; c.beginPath(); c.arc(84, 636, 42 + a * 40, -0.9, 0.2); c.stroke(); }
     [['How much?', st.muchT], ['How long?', st.longT]].forEach(([q, T1], i) => {
-      const k = T1 != null ? spring(T1 + 0.1, 2.3, 0.55) : 1; if (k <= 0) return;
+      // before the questions are spoken the bubbles are plain bars: no lettering waits behind the caption
+      const bar = () => fillRR(180 + i * 26, 584 + i * 74, 150 - i * 30, 22, 11, '#dfe3e8');
+      if (T1 == null && !st.asked) { bar(); return; }
+      const k = T1 != null ? spring(T1 + 0.1, 2.3, 0.55) : 1; if (k <= 0) { bar(); return; }
       c.save(); c.translate(180 + i * 26, 600 + i * 74); c.scale(k, k);
       poly([0, 0, -20, 14, 6, 18], '#ffffff'); fillRR(0, -30, 176, 60, 22, '#ffffff'); T(q, 20, 10, { size: 28, weight: 700, color: ink }); c.restore();
     });

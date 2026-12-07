@@ -233,7 +233,8 @@
      "head",
      "banner"
     ],
-    "fix": "faq"
+    "fix": "faq",
+    "asked": true
    },
    "beat": 6,
    "in": {
