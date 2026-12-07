@@ -1,0 +1,539 @@
+{
+ "lines": [
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Hi, you've reached Larkspur Plumbing. I'm the AI assistant, and this call is recorded. How can I help?",
+   "lang": "en",
+   "file": "audio/dialogue/line0.mp3",
+   "dur": 6.034,
+   "words": [
+    {
+     "w": "Hi.",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "You've",
+     "start": 0.48,
+     "end": 0.66
+    },
+    {
+     "w": "reached",
+     "start": 0.66,
+     "end": 0.86
+    },
+    {
+     "w": "Larkspur",
+     "start": 0.86,
+     "end": 1.4
+    },
+    {
+     "w": "plumbing.",
+     "start": 1.4,
+     "end": 1.68
+    },
+    {
+     "w": "I'm",
+     "start": 2.46,
+     "end": 2.64
+    },
+    {
+     "w": "the",
+     "start": 2.64,
+     "end": 2.72
+    },
+    {
+     "w": "AI",
+     "start": 2.72,
+     "end": 2.92
+    },
+    {
+     "w": "assistant",
+     "start": 2.92,
+     "end": 3.36
+    },
+    {
+     "w": "and",
+     "start": 3.36,
+     "end": 3.78
+    },
+    {
+     "w": "this",
+     "start": 3.78,
+     "end": 3.92
+    },
+    {
+     "w": "call",
+     "start": 3.92,
+     "end": 4.14
+    },
+    {
+     "w": "is",
+     "start": 4.14,
+     "end": 4.32
+    },
+    {
+     "w": "recorded.",
+     "start": 4.32,
+     "end": 4.62
+    },
+    {
+     "w": "How",
+     "start": 5.28,
+     "end": 5.34
+    },
+    {
+     "w": "can",
+     "start": 5.34,
+     "end": 5.46
+    },
+    {
+     "w": "I",
+     "start": 5.46,
+     "end": 5.58
+    },
+    {
+     "w": "help?",
+     "start": 5.58,
+     "end": 5.8
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "jessica",
+   "text": "Hi, a pipe just burst under my kitchen sink. There's water everywhere.",
+   "lang": "en",
+   "file": "audio/dialogue/line1.mp3",
+   "dur": 4.441,
+   "words": [
+    {
+     "w": "Hi,",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "w": "a",
+     "start": 0.7,
+     "end": 0.8
+    },
+    {
+     "w": "pipe",
+     "start": 0.8,
+     "end": 0.94
+    },
+    {
+     "w": "just",
+     "start": 0.94,
+     "end": 1.2
+    },
+    {
+     "w": "burst",
+     "start": 1.2,
+     "end": 1.36
+    },
+    {
+     "w": "under",
+     "start": 1.36,
+     "end": 1.64
+    },
+    {
+     "w": "my",
+     "start": 1.64,
+     "end": 1.84
+    },
+    {
+     "w": "kitchen",
+     "start": 1.84,
+     "end": 2.0
+    },
+    {
+     "w": "sink.",
+     "start": 2.0,
+     "end": 2.36
+    },
+    {
+     "w": "There's",
+     "start": 2.72,
+     "end": 2.88
+    },
+    {
+     "w": "water",
+     "start": 2.88,
+     "end": 3.14
+    },
+    {
+     "w": "everywhere.",
+     "start": 3.14,
+     "end": 3.66
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "I'm sorry. Is the water still running?",
+   "lang": "en",
+   "file": "audio/dialogue/line2.mp3",
+   "dur": 2.194,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "sorry,",
+     "start": 0.2,
+     "end": 0.56
+    },
+    {
+     "w": "is",
+     "start": 0.88,
+     "end": 1.0
+    },
+    {
+     "w": "the",
+     "start": 1.0,
+     "end": 1.12
+    },
+    {
+     "w": "water",
+     "start": 1.12,
+     "end": 1.3
+    },
+    {
+     "w": "still",
+     "start": 1.3,
+     "end": 1.62
+    },
+    {
+     "w": "running?",
+     "start": 1.62,
+     "end": 1.88
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "jessica",
+   "text": "Yes, and I can't find the shut-off.",
+   "lang": "en",
+   "file": "audio/dialogue/line3.mp3",
+   "dur": 2.769,
+   "words": [
+    {
+     "w": "Yes!",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "w": "And",
+     "start": 1.14,
+     "end": 1.22
+    },
+    {
+     "w": "I",
+     "start": 1.22,
+     "end": 1.36
+    },
+    {
+     "w": "can't",
+     "start": 1.36,
+     "end": 1.68
+    },
+    {
+     "w": "find",
+     "start": 1.68,
+     "end": 1.9
+    },
+    {
+     "w": "the",
+     "start": 1.9,
+     "end": 2.04
+    },
+    {
+     "w": "shut",
+     "start": 2.04,
+     "end": 2.22
+    },
+    {
+     "w": "off.",
+     "start": 2.22,
+     "end": 2.48
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Let me get you help. Your name and address?",
+   "lang": "en",
+   "file": "audio/dialogue/line4.mp3",
+   "dur": 2.586,
+   "words": [
+    {
+     "w": "Let",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "me",
+     "start": 0.14,
+     "end": 0.22
+    },
+    {
+     "w": "get",
+     "start": 0.22,
+     "end": 0.4
+    },
+    {
+     "w": "you",
+     "start": 0.4,
+     "end": 0.54
+    },
+    {
+     "w": "help.",
+     "start": 0.54,
+     "end": 0.78
+    },
+    {
+     "w": "Your",
+     "start": 1.4,
+     "end": 1.54
+    },
+    {
+     "w": "name",
+     "start": 1.54,
+     "end": 1.74
+    },
+    {
+     "w": "and",
+     "start": 1.74,
+     "end": 1.88
+    },
+    {
+     "w": "address?",
+     "start": 1.88,
+     "end": 2.14
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "jessica",
+   "text": "Priya Shah, 22 Oak Avenue.",
+   "lang": "en",
+   "file": "audio/dialogue/line5.mp3",
+   "dur": 2.508,
+   "words": [
+    {
+     "w": "Priya",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "w": "Shah,",
+     "start": 0.38,
+     "end": 0.58
+    },
+    {
+     "w": "22",
+     "start": 1.0,
+     "end": 1.38
+    },
+    {
+     "w": "Oak",
+     "start": 1.38,
+     "end": 1.74
+    },
+    {
+     "w": "Avenue.",
+     "start": 1.74,
+     "end": 2.14
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "And a number, in case we get cut off?",
+   "lang": "en",
+   "file": "audio/dialogue/line6.mp3",
+   "dur": 1.881,
+   "words": [
+    {
+     "w": "and",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "a",
+     "start": 0.16,
+     "end": 0.24
+    },
+    {
+     "w": "number",
+     "start": 0.24,
+     "end": 0.48
+    },
+    {
+     "w": "in",
+     "start": 0.48,
+     "end": 0.7
+    },
+    {
+     "w": "case",
+     "start": 0.7,
+     "end": 0.88
+    },
+    {
+     "w": "we",
+     "start": 0.88,
+     "end": 1.06
+    },
+    {
+     "w": "get",
+     "start": 1.06,
+     "end": 1.18
+    },
+    {
+     "w": "cut",
+     "start": 1.18,
+     "end": 1.36
+    },
+    {
+     "w": "off.",
+     "start": 1.36,
+     "end": 1.58
+    }
+   ]
+  },
+  {
+   "who": "caller",
+   "voice": "jessica",
+   "text": "647 555 0188.",
+   "lang": "en",
+   "file": "audio/dialogue/line7.mp3",
+   "dur": 4.362,
+   "words": [
+    {
+     "w": "647",
+     "start": 0.0,
+     "end": 0.5
+    },
+    {
+     "w": "-555",
+     "start": 0.5,
+     "end": 1.68
+    },
+    {
+     "w": "-0188.",
+     "start": 1.68,
+     "end": 3.8
+    }
+   ]
+  },
+  {
+   "who": "ai",
+   "voice": "matilda",
+   "text": "Thanks, Priya. This is urgent, so I'm putting you through to Dave right now. Stay on the line.",
+   "lang": "en",
+   "file": "audio/dialogue/line8.mp3",
+   "dur": 7.158,
+   "words": [
+    {
+     "w": "Thanks,",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "Priya.",
+     "start": 0.36,
+     "end": 0.62
+    },
+    {
+     "w": "This",
+     "start": 1.12,
+     "end": 1.24
+    },
+    {
+     "w": "is",
+     "start": 1.24,
+     "end": 1.36
+    },
+    {
+     "w": "urgent,",
+     "start": 1.36,
+     "end": 1.56
+    },
+    {
+     "w": "so",
+     "start": 1.98,
+     "end": 2.06
+    },
+    {
+     "w": "I'm",
+     "start": 2.06,
+     "end": 2.42
+    },
+    {
+     "w": "putting",
+     "start": 2.42,
+     "end": 2.6
+    },
+    {
+     "w": "you",
+     "start": 2.6,
+     "end": 2.78
+    },
+    {
+     "w": "through",
+     "start": 2.78,
+     "end": 2.94
+    },
+    {
+     "w": "to",
+     "start": 2.94,
+     "end": 3.06
+    },
+    {
+     "w": "Dave",
+     "start": 3.06,
+     "end": 3.22
+    },
+    {
+     "w": "right",
+     "start": 3.22,
+     "end": 3.42
+    },
+    {
+     "w": "now.",
+     "start": 3.42,
+     "end": 3.72
+    },
+    {
+     "w": "Stay",
+     "start": 4.24,
+     "end": 4.44
+    },
+    {
+     "w": "on",
+     "start": 4.44,
+     "end": 4.62
+    },
+    {
+     "w": "the",
+     "start": 4.62,
+     "end": 4.72
+    },
+    {
+     "w": "line.",
+     "start": 4.72,
+     "end": 5.0
+    }
+   ]
+  }
+ ]
+}
