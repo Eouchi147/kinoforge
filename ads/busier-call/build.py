@@ -3,13 +3,40 @@ writes ad.json audio, captions, cues, sfx, levels and duration, and a delayed co
 lands on the hang-up. Run after prep, before render:   python3 ads/busier-call/build.py ads/<id>
 Lines kept from an earlier build keep their aligned captions and levels; new lines take Whisper's timings with the
 script's own words when the counts match."""
-import json, os, re, subprocess, sys
+import difflib, json, os, re, subprocess, sys, unicodedata
 import numpy as np
 
 GAP = 0.32          # silence between one speaker's last word and the next speaker's first word
 ANSWER, FIRST = 1.33, 1.63
 
 def plain(t): return re.sub(r'\[[^\]]*\]\s*', '', t).strip()
+
+def norm(w):
+    w = unicodedata.normalize('NFD', w.lower())
+    return ''.join(c for c in w if c.isalnum() and not unicodedata.combining(c))
+
+def align(script, ws):
+    """Script words timed from Whisper's tokens by matching their letters (Whisper splits "l'assistante", writes "40" for
+    "quarante"); a script word with no matched letters is placed between its neighbours."""
+    wc = []
+    for w in ws:
+        n = norm(w['w']); d = (w['end'] - w['start']) / max(1, len(n))
+        wc += [(c, w['start'] + i * d, w['start'] + (i + 1) * d) for i, c in enumerate(n)]
+    sw = script.split(); sc = []
+    for k, w in enumerate(sw): sc += [(c, k) for c in norm(w)]
+    sm = difflib.SequenceMatcher(None, ''.join(c for c, _ in sc), ''.join(c for c, _, _ in wc), autojunk=False)
+    got = [[] for _ in sw]
+    for a, b, n in sm.get_matching_blocks():
+        for i in range(n): got[sc[a + i][1]].append(wc[b + i])
+    out = [{'w': w, 'start': min(x[1] for x in g), 'end': max(x[2] for x in g)} if g else {'w': w, 'start': None, 'end': None} for w, g in zip(sw, got)]
+    for i, o in enumerate(out):
+        if o['start'] is None:
+            j = i
+            while j < len(out) and out[j]['start'] is None: j += 1
+            a = out[i - 1]['end'] if i else ws[0]['start']; b = out[j]['start'] if j < len(out) else ws[-1]['end']
+            step = (b - a) / (j - i)
+            for m in range(i, j): out[m]['start'], out[m]['end'] = a + (m - i) * step, a + (m - i + 1) * step
+    return out
 
 def levels(path):
     pcm = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-ac', '1', '-ar', '24000', '-f', 'f32le', '-'], capture_output=True).stdout
@@ -30,8 +57,7 @@ def main(adir):
         if kept:
             o = old_caps[k]; rel = [{'w': w['w'], 'start': w['start'] - o['start'], 'end': w['end'] - o['start']} for w in o['words']]
         else:
-            ws = L['words']; sw = script.split()
-            rel = [{'w': (sw[i] if len(sw) == len(ws) else w['w']), 'start': w['start'], 'end': w['end']} for i, w in enumerate(ws)]
+            rel = align(script, L['words'])
         if k: t = max(t, prev_end + GAP - rel[0]['start'])
         start = round(t, 3)
         words = [{'w': w['w'], 'start': round(start + w['start'], 3), 'end': round(start + w['end'], 3)} for w in rel]
