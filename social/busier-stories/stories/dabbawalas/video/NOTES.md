@@ -68,6 +68,9 @@ clasp); empty flat ground (paving rows).
 - In the question, the lost customers are small grey marks.
 - Not checked by ear: how the narrator says "dabbawalas" (the recognizer heard one word).
 
+## Render
+Run 47823409258 (7 Dec 2026), 56.8 s, speech report 90% (the figures are heard as digits, "dabbawalas" as one word). Looked at 18 frames of the finished file and six more through the station scene: as on the stills, captions clear of all lettering.
+
 ## Re-render
 Stills: `node <ahstills> dabbawalas --times 0,6,19,36 --out DIR --w 540 --h 960` from the repository root.
 On GitHub: push a queue file with `dabbawalas`.
