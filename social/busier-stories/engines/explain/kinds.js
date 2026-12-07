@@ -938,15 +938,15 @@ K.dots = (s, T0, t, th) => {
     const target = parseFloat(cur.num), dp = (String(cur.num).split('.')[1] || '').replace(/[^0-9]/g, '').length;
     const shown = target < 20 ? target : (target * E.out(clamp(Tk / 0.9))).toFixed(dp);
     const numS = shown + '%';
-    c.save(); c.translate(CX, 540); const k = spring(Tk, 2.2, 0.5); c.scale(lerp(0.6, 1, k), lerp(0.6, 1, k));
+    c.save(); c.translate(CX, 580); const k = spring(Tk, 2.2, 0.5); c.scale(lerp(0.6, 1, k), lerp(0.6, 1, k));
     // the counting figure is drawn digit by digit from the final figure's glyphs, so only the spoken number is checked
     checkText(cur.num);
     fnt(260, 400, 'Bebas'); c.textAlign = 'center'; c.fillStyle = cur.color === 'a' ? th.accent : th.ok; c.fillText(numS, 0, 0);
     c.restore();
     const lw = words([cur.from, cur.to]);
-    kinetic(lw, t, { x: CX, y: 640, size: 44, weight: 600, fam: 'InterUI', color: '#ffffff', align: 'center', maxW: 680, lh: 52 });
+    kinetic(lw, t, { x: CX, y: 676, size: 44, weight: 600, fam: 'InterUI', color: '#ffffff', align: 'center', maxW: 680, lh: 52 });
   }
-  const gx = CX - 9 * 30, gy = 800;
+  const gx = CX - 9 * 30, gy = 826;
   for (let i = 0; i < 100; i++) {
     const r = Math.floor(i / 10), cI = i % 10;
     let col = rgba('#ffffff', 0.16), sc = 1;
@@ -957,7 +957,7 @@ K.dots = (s, T0, t, th) => {
       const k = clamp((t - p.at - d) / 0.25);
       if (k > 0) { col = mix(rgba('#ffffff', 0.16), p.color === 'a' ? th.accent : th.ok, k); sc = 1 + 0.4 * Math.sin(Math.PI * k); }
     }
-    circle(gx + cI * 60, gy + r * 50, 19 * sc, col);
+    circle(gx + cI * 60, gy + r * 47, 19 * sc, col);
   }
   if (s.source) T(s.source, CX, 1300, { size: 26, weight: 500, fam: 'Mono', color: rgba('#ffffff', 0.6), align: 'center' });
 };
