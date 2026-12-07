@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 7 Dec 2026
+- 19:19 Busier stories: render queue series9-3 (bn-70-percent bn-78-percent). Free runners.
 - 19:19 Busier stories: render queue series9-2 (fw-deck-search mf-cash-gone mf-for-the-money). Free runners.
 - 19:19 Busier stories: render queue series9-1 (zf-photo-first zf-tutor-referral fw-inn-rooms). Free runners.
 - 19:18 Busier stories: series batch 9 directed (10 episodes; takes A1 F1 D1 A2 F1 D2 A1 F1 D1 A1 picked by word check; new explain scenes repair, tutor, photo and referral panels, inn and deck sites; stills checked, deck scroll fixed so no title is cut). Free, no run yet.
