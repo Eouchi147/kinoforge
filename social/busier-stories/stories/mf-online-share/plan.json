@@ -1,0 +1,189 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "2025"
+ ],
+ "allowWhy": "the source (Statistics Canada, The Daily) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Most",
+    "@online"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Most",
+    "@b0:online"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@In",
+   "to": "@2024",
+   "key": [
+    "2024"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "at": "@online",
+   "chip": [
+    "@retail",
+    "@sales#2"
+   ],
+   "source": "Source: Statistics Canada, 2025",
+   "phases": [
+    {
+     "at": "@6.1%",
+     "n": 6,
+     "num": "6.1%",
+     "from": "@online",
+     "to": "@sales",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@About",
+   "to": "@way",
+   "key": [
+    "ninety",
+    "four"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@In",
+   "to": "@stores",
+   "at": "@In",
+   "key": [
+    "stores"
+   ],
+   "size": 150,
+   "y": 640,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@there",
+   "key": [
+    "counter"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@But",
+   "to": "@to",
+   "key": [
+    "know"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "trio",
+   "beat": 6,
+   "at": "@know",
+   "items": [
+    {
+     "at": "@know",
+     "to": "@exist",
+     "icon": "search"
+    },
+    {
+     "at": "@where",
+     "to": "@are",
+     "icon": "pin"
+    },
+    {
+     "at": "@when",
+     "to": "@open",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@most",
+   "to": "@easy",
+   "key": [
+    "counter"
+   ],
+   "size": 76,
+   "y": 760,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@How",
+    "@yours"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@photos"
+    },
+    {
+     "from": "@and#2",
+     "to": "@phones"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

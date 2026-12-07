@@ -1,0 +1,1002 @@
+{
+ "duration": 57.608,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.27,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.54,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.7,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.86,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.26,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.58,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.9,
+   "end": 2.08,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.1,
+   "end": 2.95,
+   "beat": 0
+  },
+  {
+   "w": "$1.2 billion",
+   "start": 2.97,
+   "end": 4.17,
+   "beat": 0
+  },
+  {
+   "w": "That",
+   "start": 5.75,
+   "end": 5.88,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 5.9,
+   "end": 6.12,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 6.14,
+   "end": 6.28,
+   "beat": 1
+  },
+  {
+   "w": "much",
+   "start": 6.3,
+   "end": 6.52,
+   "beat": 1
+  },
+  {
+   "w": "Canadian",
+   "start": 6.54,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "businesses",
+   "start": 7.02,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "with",
+   "start": 7.5,
+   "end": 8.045,
+   "beat": 1
+  },
+  {
+   "w": "ten",
+   "start": 8.065,
+   "end": 8.185,
+   "beat": 1
+  },
+  {
+   "w": "or",
+   "start": 8.165,
+   "end": 8.285,
+   "beat": 1
+  },
+  {
+   "w": "more",
+   "start": 8.305,
+   "end": 8.445,
+   "beat": 1
+  },
+  {
+   "w": "employees",
+   "start": 8.465,
+   "end": 9.085,
+   "beat": 1
+  },
+  {
+   "w": "spent",
+   "start": 9.105,
+   "end": 9.325,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 9.345,
+   "end": 9.565,
+   "beat": 1
+  },
+  {
+   "w": "2023",
+   "start": 9.585,
+   "end": 10.6,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 10.62,
+   "end": 10.765,
+   "beat": 1
+  },
+  {
+   "w": "recover",
+   "start": 10.785,
+   "end": 11.18,
+   "beat": 1
+  },
+  {
+   "w": "from",
+   "start": 11.2,
+   "end": 11.405,
+   "beat": 1
+  },
+  {
+   "w": "cyber",
+   "start": 11.425,
+   "end": 11.8,
+   "beat": 1
+  },
+  {
+   "w": "security",
+   "start": 11.82,
+   "end": 12.365,
+   "beat": 1
+  },
+  {
+   "w": "incidents,",
+   "start": 12.385,
+   "end": 13.03,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 13.05,
+   "end": 13.305,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 13.325,
+   "end": 13.445,
+   "beat": 1
+  },
+  {
+   "w": "Statistics",
+   "start": 13.425,
+   "end": 13.965,
+   "beat": 1
+  },
+  {
+   "w": "Canada.",
+   "start": 13.985,
+   "end": 14.72,
+   "beat": 1
+  },
+  {
+   "w": "Double",
+   "start": 14.74,
+   "end": 15.245,
+   "beat": 1
+  },
+  {
+   "w": "what",
+   "start": 15.265,
+   "end": 15.405,
+   "beat": 1
+  },
+  {
+   "w": "they",
+   "start": 15.425,
+   "end": 15.565,
+   "beat": 1
+  },
+  {
+   "w": "spent",
+   "start": 15.585,
+   "end": 15.885,
+   "beat": 1
+  },
+  {
+   "w": "two",
+   "start": 15.905,
+   "end": 16.03,
+   "beat": 1
+  },
+  {
+   "w": "years",
+   "start": 16.05,
+   "end": 16.205,
+   "beat": 1
+  },
+  {
+   "w": "earlier.",
+   "start": 16.225,
+   "end": 16.98,
+   "beat": 1
+  },
+  {
+   "w": "About",
+   "start": 17.0,
+   "end": 17.374,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 17.394,
+   "end": 17.614,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 17.634,
+   "end": 17.854,
+   "beat": 2
+  },
+  {
+   "w": "six",
+   "start": 17.874,
+   "end": 18.174,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 18.194,
+   "end": 18.334,
+   "beat": 2
+  },
+  {
+   "w": "those",
+   "start": 18.354,
+   "end": 18.574,
+   "beat": 2
+  },
+  {
+   "w": "businesses",
+   "start": 18.594,
+   "end": 19.054,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 19.074,
+   "end": 19.214,
+   "beat": 2
+  },
+  {
+   "w": "hit",
+   "start": 19.234,
+   "end": 19.454,
+   "beat": 2
+  },
+  {
+   "w": "that",
+   "start": 19.474,
+   "end": 19.62,
+   "beat": 2
+  },
+  {
+   "w": "year.",
+   "start": 19.64,
+   "end": 20.1,
+   "beat": 2
+  },
+  {
+   "w": "And",
+   "start": 20.12,
+   "end": 20.334,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 20.354,
+   "end": 20.494,
+   "beat": 2
+  },
+  {
+   "w": "most",
+   "start": 20.514,
+   "end": 20.654,
+   "beat": 2
+  },
+  {
+   "w": "common",
+   "start": 20.674,
+   "end": 20.974,
+   "beat": 2
+  },
+  {
+   "w": "way",
+   "start": 20.994,
+   "end": 21.294,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 21.314,
+   "end": 21.534,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 21.554,
+   "end": 21.774,
+   "beat": 2
+  },
+  {
+   "w": "not",
+   "start": 21.794,
+   "end": 21.934,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 21.954,
+   "end": 22.074,
+   "beat": 2
+  },
+  {
+   "w": "genius",
+   "start": 22.034,
+   "end": 22.494,
+   "beat": 2
+  },
+  {
+   "w": "hacker.",
+   "start": 22.514,
+   "end": 23.29,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 23.31,
+   "end": 23.43,
+   "beat": 2
+  },
+  {
+   "w": "was",
+   "start": 23.394,
+   "end": 23.534,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 23.554,
+   "end": 23.694,
+   "beat": 2
+  },
+  {
+   "w": "scam.",
+   "start": 23.714,
+   "end": 24.54,
+   "beat": 2
+  },
+  {
+   "w": "A",
+   "start": 24.56,
+   "end": 24.777,
+   "beat": 3
+  },
+  {
+   "w": "fake",
+   "start": 24.797,
+   "end": 25.097,
+   "beat": 3
+  },
+  {
+   "w": "invoice.",
+   "start": 25.117,
+   "end": 25.89,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 25.91,
+   "end": 26.057,
+   "beat": 3
+  },
+  {
+   "w": "message",
+   "start": 26.077,
+   "end": 26.457,
+   "beat": 3
+  },
+  {
+   "w": "that",
+   "start": 26.477,
+   "end": 26.617,
+   "beat": 3
+  },
+  {
+   "w": "looks",
+   "start": 26.637,
+   "end": 26.847,
+   "beat": 3
+  },
+  {
+   "w": "like",
+   "start": 26.867,
+   "end": 26.997,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 27.017,
+   "end": 27.137,
+   "beat": 3
+  },
+  {
+   "w": "came",
+   "start": 27.117,
+   "end": 27.267,
+   "beat": 3
+  },
+  {
+   "w": "from",
+   "start": 27.287,
+   "end": 27.417,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 27.437,
+   "end": 27.577,
+   "beat": 3
+  },
+  {
+   "w": "bank.",
+   "start": 27.597,
+   "end": 28.32,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 28.34,
+   "end": 28.46,
+   "beat": 3
+  },
+  {
+   "w": "link",
+   "start": 28.477,
+   "end": 28.777,
+   "beat": 3
+  },
+  {
+   "w": "that",
+   "start": 28.797,
+   "end": 28.937,
+   "beat": 3
+  },
+  {
+   "w": "asks",
+   "start": 28.957,
+   "end": 29.27,
+   "beat": 3
+  },
+  {
+   "w": "for",
+   "start": 29.29,
+   "end": 29.417,
+   "beat": 3
+  },
+  {
+   "w": "your",
+   "start": 29.437,
+   "end": 29.577,
+   "beat": 3
+  },
+  {
+   "w": "password.",
+   "start": 29.597,
+   "end": 30.46,
+   "beat": 3
+  },
+  {
+   "w": "So",
+   "start": 30.48,
+   "end": 30.617,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 30.637,
+   "end": 30.757,
+   "beat": 4
+  },
+  {
+   "w": "best",
+   "start": 30.737,
+   "end": 31.017,
+   "beat": 4
+  },
+  {
+   "w": "defence",
+   "start": 31.037,
+   "end": 31.497,
+   "beat": 4
+  },
+  {
+   "w": "costs",
+   "start": 31.517,
+   "end": 31.755,
+   "beat": 4
+  },
+  {
+   "w": "nothing.",
+   "start": 31.775,
+   "end": 32.41,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 32.43,
+   "end": 32.55,
+   "beat": 4
+  },
+  {
+   "w": "pause.",
+   "start": 32.557,
+   "end": 33.21,
+   "beat": 4
+  },
+  {
+   "w": "Check",
+   "start": 33.23,
+   "end": 33.557,
+   "beat": 4
+  },
+  {
+   "w": "who",
+   "start": 33.577,
+   "end": 33.717,
+   "beat": 4
+  },
+  {
+   "w": "sent",
+   "start": 33.737,
+   "end": 34.13,
+   "beat": 4
+  },
+  {
+   "w": "it.",
+   "start": 34.15,
+   "end": 34.27,
+   "beat": 4
+  },
+  {
+   "w": "Call",
+   "start": 34.23,
+   "end": 34.392,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 34.412,
+   "end": 34.532,
+   "beat": 4
+  },
+  {
+   "w": "number",
+   "start": 34.537,
+   "end": 34.757,
+   "beat": 4
+  },
+  {
+   "w": "you",
+   "start": 34.777,
+   "end": 34.917,
+   "beat": 4
+  },
+  {
+   "w": "already",
+   "start": 34.937,
+   "end": 35.21,
+   "beat": 4
+  },
+  {
+   "w": "know.",
+   "start": 35.23,
+   "end": 35.97,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 35.99,
+   "end": 36.117,
+   "beat": 5
+  },
+  {
+   "w": "lesson:",
+   "start": 36.137,
+   "end": 36.82,
+   "beat": 5
+  },
+  {
+   "w": "when",
+   "start": 36.84,
+   "end": 36.997,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 37.017,
+   "end": 37.137,
+   "beat": 5
+  },
+  {
+   "w": "message",
+   "start": 37.097,
+   "end": 37.477,
+   "beat": 5
+  },
+  {
+   "w": "rushes",
+   "start": 37.497,
+   "end": 37.877,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 37.897,
+   "end": 38.017,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 38.037,
+   "end": 38.157,
+   "beat": 5
+  },
+  {
+   "w": "pay",
+   "start": 38.137,
+   "end": 38.437,
+   "beat": 5
+  },
+  {
+   "w": "or",
+   "start": 38.457,
+   "end": 38.597,
+   "beat": 5
+  },
+  {
+   "w": "log",
+   "start": 38.617,
+   "end": 38.917,
+   "beat": 5
+  },
+  {
+   "w": "in,",
+   "start": 38.937,
+   "end": 39.36,
+   "beat": 5
+  },
+  {
+   "w": "slow",
+   "start": 39.38,
+   "end": 39.84,
+   "beat": 5
+  },
+  {
+   "w": "down.",
+   "start": 39.86,
+   "end": 40.69,
+   "beat": 5
+  },
+  {
+   "w": "Who",
+   "start": 40.71,
+   "end": 40.871,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 40.891,
+   "end": 41.031,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 41.051,
+   "end": 41.171,
+   "beat": 6
+  },
+  {
+   "w": "business",
+   "start": 41.171,
+   "end": 41.496,
+   "beat": 6
+  },
+  {
+   "w": "would",
+   "start": 41.516,
+   "end": 41.671,
+   "beat": 6
+  },
+  {
+   "w": "click",
+   "start": 41.691,
+   "end": 41.85,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 41.87,
+   "end": 42.0,
+   "beat": 6
+  },
+  {
+   "w": "link?",
+   "start": 42.02,
+   "end": 42.8,
+   "beat": 6
+  },
+  {
+   "w": "For",
+   "start": 42.82,
+   "end": 42.94,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 42.92,
+   "end": 43.04,
+   "beat": 6
+  },
+  {
+   "w": "local",
+   "start": 42.98,
+   "end": 43.271,
+   "beat": 6
+  },
+  {
+   "w": "business,",
+   "start": 43.291,
+   "end": 43.89,
+   "beat": 6
+  },
+  {
+   "w": "Busier",
+   "start": 43.91,
+   "end": 44.551,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 44.571,
+   "end": 44.711,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 44.731,
+   "end": 45.06,
+   "beat": 6
+  },
+  {
+   "w": "system,",
+   "start": 45.08,
+   "end": 45.57,
+   "beat": 6
+  },
+  {
+   "w": "built",
+   "start": 45.59,
+   "end": 45.911,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 45.931,
+   "end": 46.071,
+   "beat": 6
+  },
+  {
+   "w": "run",
+   "start": 46.091,
+   "end": 46.25,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 46.27,
+   "end": 46.39,
+   "beat": 6
+  },
+  {
+   "w": "you:",
+   "start": 46.395,
+   "end": 46.81,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 46.83,
+   "end": 47.031,
+   "beat": 6
+  },
+  {
+   "w": "website",
+   "start": 47.051,
+   "end": 47.511,
+   "beat": 6
+  },
+  {
+   "w": "hosted",
+   "start": 47.531,
+   "end": 47.911,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 47.931,
+   "end": 48.08,
+   "beat": 6
+  },
+  {
+   "w": "looked",
+   "start": 48.1,
+   "end": 48.35,
+   "beat": 6
+  },
+  {
+   "w": "after,",
+   "start": 48.37,
+   "end": 48.83,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 48.85,
+   "end": 49.031,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 49.051,
+   "end": 49.271,
+   "beat": 6
+  },
+  {
+   "w": "enquiry,",
+   "start": 49.291,
+   "end": 50.228,
+   "beat": 6
+  },
+  {
+   "w": "booking",
+   "start": 50.248,
+   "end": 50.628,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 50.648,
+   "end": 50.868,
+   "beat": 6
+  },
+  {
+   "w": "invoice",
+   "start": 50.888,
+   "end": 51.428,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 51.448,
+   "end": 51.668,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 51.688,
+   "end": 51.908,
+   "beat": 6
+  },
+  {
+   "w": "card",
+   "start": 51.928,
+   "end": 52.308,
+   "beat": 6
+  },
+  {
+   "w": "per",
+   "start": 52.328,
+   "end": 52.468,
+   "beat": 6
+  },
+  {
+   "w": "customer.",
+   "start": 52.488,
+   "end": 53.23,
+   "beat": 6
+  },
+  {
+   "w": "busier.ca",
+   "start": 53.25,
+   "end": 54.448,
+   "beat": 6
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.75
+  },
+  {
+   "i": 1,
+   "start": 5.75,
+   "word0": 9,
+   "v": {},
+   "end": 17.0
+  },
+  {
+   "i": 2,
+   "start": 17.0,
+   "word0": 40,
+   "v": {},
+   "end": 24.56
+  },
+  {
+   "i": 3,
+   "start": 24.56,
+   "word0": 66,
+   "v": {},
+   "end": 30.48
+  },
+  {
+   "i": 4,
+   "start": 30.48,
+   "word0": 86,
+   "v": {},
+   "end": 35.99
+  },
+  {
+   "i": 5,
+   "start": 35.99,
+   "word0": 104,
+   "v": {},
+   "end": 40.71
+  },
+  {
+   "i": 6,
+   "start": 40.71,
+   "word0": 118,
+   "v": {},
+   "end": 54.808
+  }
+ ],
+ "hook": "Here is a number every owner should know. $1.2 billion",
+ "series": "By the numbers",
+ "title": "The scam at the door",
+ "end": {}
+}

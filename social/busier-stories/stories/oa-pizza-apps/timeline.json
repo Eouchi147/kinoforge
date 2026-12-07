@@ -1,0 +1,1015 @@
+{
+ "duration": 53.203,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.51,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.53,
+   "end": 1.65,
+   "beat": 0
+  },
+  {
+   "w": "run",
+   "start": 1.59,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.74,
+   "end": 1.86,
+   "beat": 0
+  },
+  {
+   "w": "pizzeria.",
+   "start": 1.82,
+   "end": 2.71,
+   "beat": 0
+  },
+  {
+   "w": "Most",
+   "start": 2.73,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "orders",
+   "start": 2.94,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "come",
+   "start": 3.34,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "through",
+   "start": 3.5,
+   "end": 3.66,
+   "beat": 0
+  },
+  {
+   "w": "delivery",
+   "start": 3.68,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "apps,",
+   "start": 4.14,
+   "end": 4.555,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 4.575,
+   "end": 4.695,
+   "beat": 0
+  },
+  {
+   "w": "they",
+   "start": 4.7,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "take",
+   "start": 4.86,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 5.02,
+   "end": 5.14,
+   "beat": 0
+  },
+  {
+   "w": "big",
+   "start": 5.1,
+   "end": 5.32,
+   "beat": 0
+  },
+  {
+   "w": "cut.",
+   "start": 5.34,
+   "end": 5.77,
+   "beat": 0
+  },
+  {
+   "w": "Should",
+   "start": 5.79,
+   "end": 5.93,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.95,
+   "end": 6.07,
+   "beat": 0
+  },
+  {
+   "w": "leave",
+   "start": 6.025,
+   "end": 6.18,
+   "beat": 0
+  },
+  {
+   "w": "them?",
+   "start": 6.2,
+   "end": 6.76,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 6.78,
+   "end": 7.05,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 7.07,
+   "end": 7.62,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 7.64,
+   "end": 7.76,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 7.775,
+   "end": 7.895,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 7.9,
+   "end": 8.04,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 8.06,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 8.3,
+   "end": 8.87,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 8.89,
+   "end": 9.24,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 9.26,
+   "end": 9.63,
+   "beat": 2
+  },
+  {
+   "w": "stay",
+   "start": 9.65,
+   "end": 9.879,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 9.899,
+   "end": 10.019,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 9.999,
+   "end": 10.119,
+   "beat": 2
+  },
+  {
+   "w": "apps",
+   "start": 10.124,
+   "end": 10.424,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 10.444,
+   "end": 10.564,
+   "beat": 2
+  },
+  {
+   "w": "everything.",
+   "start": 10.57,
+   "end": 11.08,
+   "beat": 2
+  },
+  {
+   "w": "Easy.",
+   "start": 11.1,
+   "end": 11.83,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 11.85,
+   "end": 11.97,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 11.964,
+   "end": 12.104,
+   "beat": 2
+  },
+  {
+   "w": "pay",
+   "start": 12.124,
+   "end": 12.344,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 12.364,
+   "end": 12.484,
+   "beat": 2
+  },
+  {
+   "w": "cut",
+   "start": 12.464,
+   "end": 12.654,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 12.674,
+   "end": 12.794,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 12.774,
+   "end": 12.904,
+   "beat": 2
+  },
+  {
+   "w": "regulars",
+   "start": 12.924,
+   "end": 13.425,
+   "beat": 2
+  },
+  {
+   "w": "too,",
+   "start": 13.445,
+   "end": 13.93,
+   "beat": 2
+  },
+  {
+   "w": "every",
+   "start": 13.95,
+   "end": 14.424,
+   "beat": 2
+  },
+  {
+   "w": "single",
+   "start": 14.444,
+   "end": 15.07,
+   "beat": 2
+  },
+  {
+   "w": "time.",
+   "start": 15.09,
+   "end": 15.81,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 15.83,
+   "end": 16.264,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 16.284,
+   "end": 16.76,
+   "beat": 3
+  },
+  {
+   "w": "leave",
+   "start": 16.78,
+   "end": 17.064,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.084,
+   "end": 17.224,
+   "beat": 3
+  },
+  {
+   "w": "apps.",
+   "start": 17.244,
+   "end": 17.75,
+   "beat": 3
+  },
+  {
+   "w": "You",
+   "start": 17.77,
+   "end": 17.944,
+   "beat": 3
+  },
+  {
+   "w": "keep",
+   "start": 17.964,
+   "end": 18.104,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 18.124,
+   "end": 18.244,
+   "beat": 3
+  },
+  {
+   "w": "all.",
+   "start": 18.224,
+   "end": 18.96,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 18.98,
+   "end": 19.134,
+   "beat": 3
+  },
+  {
+   "w": "new",
+   "start": 19.154,
+   "end": 19.374,
+   "beat": 3
+  },
+  {
+   "w": "customers",
+   "start": 19.394,
+   "end": 19.854,
+   "beat": 3
+  },
+  {
+   "w": "who",
+   "start": 19.874,
+   "end": 20.014,
+   "beat": 3
+  },
+  {
+   "w": "only",
+   "start": 20.034,
+   "end": 20.254,
+   "beat": 3
+  },
+  {
+   "w": "look",
+   "start": 20.274,
+   "end": 20.494,
+   "beat": 3
+  },
+  {
+   "w": "there",
+   "start": 20.514,
+   "end": 20.814,
+   "beat": 3
+  },
+  {
+   "w": "stop",
+   "start": 20.834,
+   "end": 21.115,
+   "beat": 3
+  },
+  {
+   "w": "finding",
+   "start": 21.135,
+   "end": 21.34,
+   "beat": 3
+  },
+  {
+   "w": "you.",
+   "start": 21.36,
+   "end": 22.11,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 22.13,
+   "end": 22.654,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 22.674,
+   "end": 23.17,
+   "beat": 4
+  },
+  {
+   "w": "let",
+   "start": 23.19,
+   "end": 23.374,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 23.394,
+   "end": 23.534,
+   "beat": 4
+  },
+  {
+   "w": "apps",
+   "start": 23.554,
+   "end": 23.854,
+   "beat": 4
+  },
+  {
+   "w": "find",
+   "start": 23.874,
+   "end": 24.254,
+   "beat": 4
+  },
+  {
+   "w": "new",
+   "start": 24.274,
+   "end": 24.43,
+   "beat": 4
+  },
+  {
+   "w": "people,",
+   "start": 24.45,
+   "end": 24.92,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 24.94,
+   "end": 25.06,
+   "beat": 4
+  },
+  {
+   "w": "give",
+   "start": 25.074,
+   "end": 25.214,
+   "beat": 4
+  },
+  {
+   "w": "regulars",
+   "start": 25.234,
+   "end": 25.74,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 25.76,
+   "end": 25.88,
+   "beat": 4
+  },
+  {
+   "w": "better",
+   "start": 25.835,
+   "end": 26.015,
+   "beat": 4
+  },
+  {
+   "w": "way.",
+   "start": 26.035,
+   "end": 26.58,
+   "beat": 4
+  },
+  {
+   "w": "Your",
+   "start": 26.6,
+   "end": 26.734,
+   "beat": 4
+  },
+  {
+   "w": "own",
+   "start": 26.754,
+   "end": 26.894,
+   "beat": 4
+  },
+  {
+   "w": "order",
+   "start": 26.914,
+   "end": 27.214,
+   "beat": 4
+  },
+  {
+   "w": "page,",
+   "start": 27.234,
+   "end": 27.82,
+   "beat": 4
+  },
+  {
+   "w": "for",
+   "start": 27.84,
+   "end": 27.96,
+   "beat": 4
+  },
+  {
+   "w": "pickup.",
+   "start": 27.98,
+   "end": 28.52,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 28.54,
+   "end": 28.88,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.9,
+   "end": 29.04,
+   "beat": 5
+  },
+  {
+   "w": "app",
+   "start": 29.06,
+   "end": 29.36,
+   "beat": 5
+  },
+  {
+   "w": "brings",
+   "start": 29.38,
+   "end": 29.68,
+   "beat": 5
+  },
+  {
+   "w": "new",
+   "start": 29.7,
+   "end": 29.84,
+   "beat": 5
+  },
+  {
+   "w": "faces.",
+   "start": 29.86,
+   "end": 30.6,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 30.62,
+   "end": 30.74,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 30.74,
+   "end": 30.88,
+   "beat": 5
+  },
+  {
+   "w": "card",
+   "start": 30.9,
+   "end": 31.2,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 31.22,
+   "end": 31.36,
+   "beat": 5
+  },
+  {
+   "w": "every",
+   "start": 31.38,
+   "end": 31.6,
+   "beat": 5
+  },
+  {
+   "w": "box",
+   "start": 31.62,
+   "end": 32.06,
+   "beat": 5
+  },
+  {
+   "w": "points",
+   "start": 32.08,
+   "end": 32.32,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 32.34,
+   "end": 32.46,
+   "beat": 5
+  },
+  {
+   "w": "regulars",
+   "start": 32.44,
+   "end": 32.88,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 32.9,
+   "end": 33.04,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 33.06,
+   "end": 33.2,
+   "beat": 5
+  },
+  {
+   "w": "own",
+   "start": 33.22,
+   "end": 33.36,
+   "beat": 5
+  },
+  {
+   "w": "page.",
+   "start": 33.38,
+   "end": 34.2,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 34.22,
+   "end": 34.34,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 34.34,
+   "end": 35.15,
+   "beat": 6
+  },
+  {
+   "w": "pay",
+   "start": 35.17,
+   "end": 35.492,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 35.512,
+   "end": 35.652,
+   "beat": 6
+  },
+  {
+   "w": "app",
+   "start": 35.672,
+   "end": 35.812,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 35.832,
+   "end": 35.972,
+   "beat": 6
+  },
+  {
+   "w": "new",
+   "start": 35.992,
+   "end": 36.132,
+   "beat": 6
+  },
+  {
+   "w": "customers,",
+   "start": 36.152,
+   "end": 36.852,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 36.872,
+   "end": 37.002,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 37.022,
+   "end": 37.142,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 37.147,
+   "end": 37.267,
+   "beat": 6
+  },
+  {
+   "w": "ones",
+   "start": 37.272,
+   "end": 37.492,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 37.512,
+   "end": 37.652,
+   "beat": 6
+  },
+  {
+   "w": "already",
+   "start": 37.672,
+   "end": 37.91,
+   "beat": 6
+  },
+  {
+   "w": "have.",
+   "start": 37.93,
+   "end": 38.76,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 38.78,
+   "end": 38.9,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 38.912,
+   "end": 39.092,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 39.112,
+   "end": 39.252,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 39.272,
+   "end": 39.58,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 39.6,
+   "end": 40.34,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 40.36,
+   "end": 40.48,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.46,
+   "end": 40.58,
+   "beat": 7
+  },
+  {
+   "w": "pizzeria,",
+   "start": 40.52,
+   "end": 41.35,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 41.37,
+   "end": 42.052,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 42.072,
+   "end": 42.212,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 42.232,
+   "end": 42.532,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 42.552,
+   "end": 43.12,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.14,
+   "end": 43.26,
+   "beat": 7
+  },
+  {
+   "w": "menu",
+   "start": 43.272,
+   "end": 43.642,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 43.662,
+   "end": 43.782,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.762,
+   "end": 43.892,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 43.912,
+   "end": 44.052,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 44.072,
+   "end": 44.73,
+   "beat": 7
+  },
+  {
+   "w": "orders",
+   "start": 44.75,
+   "end": 45.125,
+   "beat": 7
+  },
+  {
+   "w": "ahead",
+   "start": 45.145,
+   "end": 45.32,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 45.34,
+   "end": 45.46,
+   "beat": 7
+  },
+  {
+   "w": "pickup,",
+   "start": 45.465,
+   "end": 46.02,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.04,
+   "end": 46.325,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 46.345,
+   "end": 46.565,
+   "beat": 7
+  },
+  {
+   "w": "order",
+   "start": 46.585,
+   "end": 47.045,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 47.065,
+   "end": 47.205,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 47.225,
+   "end": 47.365,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.385,
+   "end": 47.525,
+   "beat": 7
+  },
+  {
+   "w": "phone",
+   "start": 47.545,
+   "end": 47.755,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 47.775,
+   "end": 47.895,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 47.9,
+   "end": 48.02,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 48.025,
+   "end": 48.165,
+   "beat": 7
+  },
+  {
+   "w": "confirm.",
+   "start": 48.185,
+   "end": 48.87,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.89,
+   "end": 50.043,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.78
+  },
+  {
+   "i": 1,
+   "start": 6.78,
+   "word0": 23,
+   "v": {},
+   "end": 8.89
+  },
+  {
+   "i": 2,
+   "start": 8.89,
+   "word0": 30,
+   "v": {},
+   "end": 15.83
+  },
+  {
+   "i": 3,
+   "start": 15.83,
+   "word0": 51,
+   "v": {},
+   "end": 22.13
+  },
+  {
+   "i": 4,
+   "start": 22.13,
+   "word0": 70,
+   "v": {},
+   "end": 28.54
+  },
+  {
+   "i": 5,
+   "start": 28.54,
+   "word0": 90,
+   "v": {},
+   "end": 34.22
+  },
+  {
+   "i": 6,
+   "start": 34.22,
+   "word0": 109,
+   "v": {},
+   "end": 38.78
+  },
+  {
+   "i": 7,
+   "start": 38.78,
+   "word0": 124,
+   "v": {},
+   "end": 50.403
+  }
+ ],
+ "hook": "An owner asks: I run a pizzeria. Most orders come through delivery apps, and they take a big cut. Should I leave them?",
+ "series": "Owner asks",
+ "title": "The apps take a cut",
+ "end": {}
+}

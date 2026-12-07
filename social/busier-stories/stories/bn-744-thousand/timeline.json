@@ -1,0 +1,906 @@
+{
+ "duration": 63.449,
+ "words": [
+  {
+   "w": "Here",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 0.46,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "number",
+   "start": 0.78,
+   "end": 1.16,
+   "beat": 0
+  },
+  {
+   "w": "every",
+   "start": 1.18,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 1.42,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "should",
+   "start": 1.9,
+   "end": 2.08,
+   "beat": 0
+  },
+  {
+   "w": "know.",
+   "start": 2.1,
+   "end": 2.96,
+   "beat": 0
+  },
+  {
+   "w": "744,324",
+   "start": 2.98,
+   "end": 4.18,
+   "beat": 0
+  },
+  {
+   "w": "That",
+   "start": 7.38,
+   "end": 7.6,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.62,
+   "end": 7.84,
+   "beat": 1
+  },
+  {
+   "w": "how",
+   "start": 7.86,
+   "end": 8.0,
+   "beat": 1
+  },
+  {
+   "w": "much",
+   "start": 8.02,
+   "end": 8.28,
+   "beat": 1
+  },
+  {
+   "w": "Canada's",
+   "start": 8.3,
+   "end": 8.8,
+   "beat": 1
+  },
+  {
+   "w": "population",
+   "start": 8.82,
+   "end": 9.36,
+   "beat": 1
+  },
+  {
+   "w": "grew",
+   "start": 9.38,
+   "end": 9.76,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 9.78,
+   "end": 10.08,
+   "beat": 1
+  },
+  {
+   "w": "2024,",
+   "start": 10.1,
+   "end": 11.15,
+   "beat": 1
+  },
+  {
+   "w": "according",
+   "start": 11.17,
+   "end": 11.52,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 11.54,
+   "end": 11.68,
+   "beat": 1
+  },
+  {
+   "w": "Statistics",
+   "start": 11.7,
+   "end": 12.4,
+   "beat": 1
+  },
+  {
+   "w": "Canada.",
+   "start": 12.42,
+   "end": 13.38,
+   "beat": 1
+  },
+  {
+   "w": "Almost",
+   "start": 13.4,
+   "end": 13.86,
+   "beat": 1
+  },
+  {
+   "w": "all",
+   "start": 13.88,
+   "end": 14.0,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 14.02,
+   "end": 14.16,
+   "beat": 1
+  },
+  {
+   "w": "it,",
+   "start": 14.18,
+   "end": 14.56,
+   "beat": 1
+  },
+  {
+   "w": "97.3%,",
+   "start": 14.58,
+   "end": 15.78,
+   "beat": 1
+  },
+  {
+   "w": "from",
+   "start": 16.8,
+   "end": 17.055,
+   "beat": 1
+  },
+  {
+   "w": "people",
+   "start": 17.075,
+   "end": 17.295,
+   "beat": 1
+  },
+  {
+   "w": "moving",
+   "start": 17.315,
+   "end": 17.695,
+   "beat": 1
+  },
+  {
+   "w": "here",
+   "start": 17.715,
+   "end": 17.935,
+   "beat": 1
+  },
+  {
+   "w": "from",
+   "start": 17.955,
+   "end": 18.175,
+   "beat": 1
+  },
+  {
+   "w": "other",
+   "start": 18.195,
+   "end": 18.415,
+   "beat": 1
+  },
+  {
+   "w": "countries.",
+   "start": 18.435,
+   "end": 19.49,
+   "beat": 1
+  },
+  {
+   "w": "That",
+   "start": 19.51,
+   "end": 19.695,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 19.715,
+   "end": 19.935,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 19.955,
+   "end": 20.175,
+   "beat": 2
+  },
+  {
+   "w": "lot",
+   "start": 20.195,
+   "end": 20.42,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 20.44,
+   "end": 20.575,
+   "beat": 2
+  },
+  {
+   "w": "new",
+   "start": 20.595,
+   "end": 20.815,
+   "beat": 2
+  },
+  {
+   "w": "neighbours.",
+   "start": 20.835,
+   "end": 21.49,
+   "beat": 2
+  },
+  {
+   "w": "With",
+   "start": 21.51,
+   "end": 21.775,
+   "beat": 2
+  },
+  {
+   "w": "no",
+   "start": 21.795,
+   "end": 21.935,
+   "beat": 2
+  },
+  {
+   "w": "regular",
+   "start": 21.955,
+   "end": 22.415,
+   "beat": 2
+  },
+  {
+   "w": "barber",
+   "start": 22.435,
+   "end": 22.895,
+   "beat": 2
+  },
+  {
+   "w": "yet.",
+   "start": 22.915,
+   "end": 23.42,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 23.44,
+   "end": 23.76,
+   "beat": 2
+  },
+  {
+   "w": "favourite",
+   "start": 23.78,
+   "end": 24.16,
+   "beat": 2
+  },
+  {
+   "w": "bakery.",
+   "start": 24.18,
+   "end": 24.86,
+   "beat": 2
+  },
+  {
+   "w": "No",
+   "start": 24.88,
+   "end": 25.12,
+   "beat": 2
+  },
+  {
+   "w": "mechanic",
+   "start": 25.14,
+   "end": 25.645,
+   "beat": 2
+  },
+  {
+   "w": "they",
+   "start": 25.665,
+   "end": 25.795,
+   "beat": 2
+  },
+  {
+   "w": "trust.",
+   "start": 25.815,
+   "end": 26.77,
+   "beat": 2
+  },
+  {
+   "w": "Someone",
+   "start": 26.79,
+   "end": 27.12,
+   "beat": 3
+  },
+  {
+   "w": "new",
+   "start": 27.14,
+   "end": 27.36,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 27.38,
+   "end": 27.52,
+   "beat": 3
+  },
+  {
+   "w": "town",
+   "start": 27.54,
+   "end": 27.92,
+   "beat": 3
+  },
+  {
+   "w": "cannot",
+   "start": 27.94,
+   "end": 28.32,
+   "beat": 3
+  },
+  {
+   "w": "ask",
+   "start": 28.34,
+   "end": 28.48,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 28.5,
+   "end": 28.67,
+   "beat": 3
+  },
+  {
+   "w": "friend",
+   "start": 28.69,
+   "end": 28.97,
+   "beat": 3
+  },
+  {
+   "w": "for",
+   "start": 28.99,
+   "end": 29.12,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 29.14,
+   "end": 29.28,
+   "beat": 3
+  },
+  {
+   "w": "name.",
+   "start": 29.3,
+   "end": 29.87,
+   "beat": 3
+  },
+  {
+   "w": "So",
+   "start": 29.89,
+   "end": 30.01,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 30.02,
+   "end": 30.24,
+   "beat": 3
+  },
+  {
+   "w": "search,",
+   "start": 30.26,
+   "end": 30.82,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 30.84,
+   "end": 30.97,
+   "beat": 3
+  },
+  {
+   "w": "choose",
+   "start": 30.99,
+   "end": 31.37,
+   "beat": 3
+  },
+  {
+   "w": "from",
+   "start": 31.39,
+   "end": 31.55,
+   "beat": 3
+  },
+  {
+   "w": "what",
+   "start": 31.57,
+   "end": 31.7,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 31.72,
+   "end": 31.85,
+   "beat": 3
+  },
+  {
+   "w": "find.",
+   "start": 31.87,
+   "end": 32.4,
+   "beat": 3
+  },
+  {
+   "w": "Clear",
+   "start": 32.42,
+   "end": 32.891,
+   "beat": 4
+  },
+  {
+   "w": "hours.",
+   "start": 32.911,
+   "end": 33.45,
+   "beat": 4
+  },
+  {
+   "w": "Real",
+   "start": 33.47,
+   "end": 33.89,
+   "beat": 4
+  },
+  {
+   "w": "photos.",
+   "start": 33.91,
+   "end": 34.64,
+   "beat": 4
+  },
+  {
+   "w": "Prices",
+   "start": 34.66,
+   "end": 35.211,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 35.231,
+   "end": 35.42,
+   "beat": 4
+  },
+  {
+   "w": "plain",
+   "start": 35.44,
+   "end": 35.725,
+   "beat": 4
+  },
+  {
+   "w": "words.",
+   "start": 35.745,
+   "end": 36.41,
+   "beat": 4
+  },
+  {
+   "w": "And",
+   "start": 36.43,
+   "end": 36.66,
+   "beat": 4
+  },
+  {
+   "w": "someone",
+   "start": 36.68,
+   "end": 36.971,
+   "beat": 4
+  },
+  {
+   "w": "who",
+   "start": 36.991,
+   "end": 37.131,
+   "beat": 4
+  },
+  {
+   "w": "answers",
+   "start": 37.151,
+   "end": 37.646,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 37.666,
+   "end": 37.786,
+   "beat": 4
+  },
+  {
+   "w": "phone.",
+   "start": 37.791,
+   "end": 38.58,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 38.6,
+   "end": 38.72,
+   "beat": 5
+  },
+  {
+   "w": "lesson:",
+   "start": 38.7,
+   "end": 39.46,
+   "beat": 5
+  },
+  {
+   "w": "new",
+   "start": 39.48,
+   "end": 39.811,
+   "beat": 5
+  },
+  {
+   "w": "neighbours",
+   "start": 39.831,
+   "end": 40.291,
+   "beat": 5
+  },
+  {
+   "w": "arrive",
+   "start": 40.311,
+   "end": 40.771,
+   "beat": 5
+  },
+  {
+   "w": "every",
+   "start": 40.791,
+   "end": 41.011,
+   "beat": 5
+  },
+  {
+   "w": "day.",
+   "start": 41.031,
+   "end": 41.59,
+   "beat": 5
+  },
+  {
+   "w": "Be",
+   "start": 41.61,
+   "end": 41.811,
+   "beat": 5
+  },
+  {
+   "w": "easy",
+   "start": 41.831,
+   "end": 42.131,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 42.151,
+   "end": 42.291,
+   "beat": 5
+  },
+  {
+   "w": "find",
+   "start": 42.311,
+   "end": 42.531,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 42.551,
+   "end": 42.691,
+   "beat": 5
+  },
+  {
+   "w": "their",
+   "start": 42.711,
+   "end": 42.931,
+   "beat": 5
+  },
+  {
+   "w": "first",
+   "start": 42.951,
+   "end": 43.171,
+   "beat": 5
+  },
+  {
+   "w": "one.",
+   "start": 43.191,
+   "end": 43.87,
+   "beat": 5
+  },
+  {
+   "w": "Would",
+   "start": 43.89,
+   "end": 44.051,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 44.071,
+   "end": 44.191,
+   "beat": 6
+  },
+  {
+   "w": "newcomer",
+   "start": 44.151,
+   "end": 44.691,
+   "beat": 6
+  },
+  {
+   "w": "find",
+   "start": 44.711,
+   "end": 44.92,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 44.94,
+   "end": 45.06,
+   "beat": 6
+  },
+  {
+   "w": "tonight?",
+   "start": 45.065,
+   "end": 45.9,
+   "beat": 6
+  },
+  {
+   "w": "For",
+   "start": 45.92,
+   "end": 46.04,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 46.02,
+   "end": 46.14,
+   "beat": 6
+  },
+  {
+   "w": "local",
+   "start": 46.151,
+   "end": 46.451,
+   "beat": 6
+  },
+  {
+   "w": "business,",
+   "start": 46.471,
+   "end": 46.97,
+   "beat": 6
+  },
+  {
+   "w": "Busier",
+   "start": 46.99,
+   "end": 47.651,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 47.671,
+   "end": 47.811,
+   "beat": 6
+  },
+  {
+   "w": "one",
+   "start": 47.831,
+   "end": 48.08,
+   "beat": 6
+  },
+  {
+   "w": "system:",
+   "start": 48.1,
+   "end": 48.8,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 48.82,
+   "end": 49.057,
+   "beat": 6
+  },
+  {
+   "w": "Google",
+   "start": 49.077,
+   "end": 49.457,
+   "beat": 6
+  },
+  {
+   "w": "Business",
+   "start": 49.477,
+   "end": 49.777,
+   "beat": 6
+  },
+  {
+   "w": "Profile",
+   "start": 49.797,
+   "end": 50.415,
+   "beat": 6
+  },
+  {
+   "w": "completed,",
+   "start": 50.435,
+   "end": 51.02,
+   "beat": 6
+  },
+  {
+   "w": "with",
+   "start": 51.04,
+   "end": 51.25,
+   "beat": 6
+  },
+  {
+   "w": "services,",
+   "start": 51.27,
+   "end": 52.017,
+   "beat": 6
+  },
+  {
+   "w": "hours,",
+   "start": 52.037,
+   "end": 52.657,
+   "beat": 6
+  },
+  {
+   "w": "areas",
+   "start": 52.677,
+   "end": 53.137,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 53.157,
+   "end": 53.377,
+   "beat": 6
+  },
+  {
+   "w": "photos,",
+   "start": 53.397,
+   "end": 54.07,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 54.09,
+   "end": 54.257,
+   "beat": 6
+  },
+  {
+   "w": "an",
+   "start": 54.277,
+   "end": 54.417,
+   "beat": 6
+  },
+  {
+   "w": "AI",
+   "start": 54.437,
+   "end": 54.817,
+   "beat": 6
+  },
+  {
+   "w": "receptionist",
+   "start": 54.837,
+   "end": 55.537,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 55.557,
+   "end": 55.697,
+   "beat": 6
+  },
+  {
+   "w": "answers",
+   "start": 55.717,
+   "end": 56.257,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 56.277,
+   "end": 56.577,
+   "beat": 6
+  },
+  {
+   "w": "call,",
+   "start": 56.597,
+   "end": 57.03,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 57.05,
+   "end": 57.217,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 57.237,
+   "end": 57.377,
+   "beat": 6
+  },
+  {
+   "w": "caller's",
+   "start": 57.397,
+   "end": 57.937,
+   "beat": 6
+  },
+  {
+   "w": "own",
+   "start": 57.957,
+   "end": 58.097,
+   "beat": 6
+  },
+  {
+   "w": "language.",
+   "start": 58.117,
+   "end": 58.98,
+   "beat": 6
+  },
+  {
+   "w": "busier.ca",
+   "start": 59.0,
+   "end": 60.2,
+   "beat": 6
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.38
+  },
+  {
+   "i": 1,
+   "start": 7.38,
+   "word0": 9,
+   "v": {},
+   "end": 19.51
+  },
+  {
+   "i": 2,
+   "start": 19.51,
+   "word0": 34,
+   "v": {},
+   "end": 26.79
+  },
+  {
+   "i": 3,
+   "start": 26.79,
+   "word0": 53,
+   "v": {},
+   "end": 32.42
+  },
+  {
+   "i": 4,
+   "start": 32.42,
+   "word0": 73,
+   "v": {},
+   "end": 38.6
+  },
+  {
+   "i": 5,
+   "start": 38.6,
+   "word0": 87,
+   "v": {},
+   "end": 43.89
+  },
+  {
+   "i": 6,
+   "start": 43.89,
+   "word0": 102,
+   "v": {},
+   "end": 60.649
+  }
+ ],
+ "hook": "Here is a number every owner should know. 744,324",
+ "series": "By the numbers",
+ "title": "New neighbours",
+ "end": {}
+}

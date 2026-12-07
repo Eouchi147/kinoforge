@@ -1,0 +1,193 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "2024"
+ ],
+ "allowWhy": "the source (Statistics Canada, The Daily) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@$1.2 billion",
+   "big": "@$1.2 billion",
+   "size": 72,
+   "bigSize": 200,
+   "y": 500,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@cyber",
+    "@incidents"
+   ],
+   "headSize": 50,
+   "year": [
+    "@2023",
+    "@2023"
+   ],
+   "sub": [
+    "@businesses",
+    "@employees"
+   ],
+   "key": [
+    "employees"
+   ],
+   "source": "Source: Statistics Canada, 2024"
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "from": "@Double",
+   "to": "@earlier",
+   "at": "@Double",
+   "key": [
+    "double"
+   ],
+   "size": 110,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@About",
+   "to": "@year",
+   "key": [
+    "one",
+    "six"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@And",
+   "to": "@hacker",
+   "at": "@And",
+   "key": [
+    "hacker"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@It",
+   "to": "@scam",
+   "at": "@It",
+   "key": [
+    "scam"
+   ],
+   "size": 170,
+   "y": 640,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 3,
+   "items": [
+    {
+     "at": "@A",
+     "to": "@invoice",
+     "icon": "card"
+    },
+    {
+     "at": "@A#2",
+     "to": "@bank",
+     "icon": "mail"
+    },
+    {
+     "at": "@A#3",
+     "to": "@password",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@So",
+   "to": "@nothing",
+   "key": [
+    "nothing"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 4,
+   "at": "@A",
+   "items": [
+    {
+     "at": "@A",
+     "to": "@pause",
+     "icon": "clock"
+    },
+    {
+     "at": "@Check",
+     "to": "@it",
+     "icon": "search"
+    },
+    {
+     "at": "@Call",
+     "to": "@know",
+     "icon": "phone"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "kicker": "The lesson",
+   "from": "@when",
+   "to": "@down",
+   "key": [
+    "slow",
+    "down"
+   ],
+   "size": 100,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 6,
+   "q": [
+    "@Who",
+    "@link"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@after"
+    },
+    {
+     "from": "@and#3",
+     "to": "@customer"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 6,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

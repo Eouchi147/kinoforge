@@ -1,0 +1,997 @@
+{
+ "duration": 56.817,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.46,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.86,
+   "end": 1.51,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.53,
+   "end": 1.65,
+   "beat": 0
+  },
+  {
+   "w": "am",
+   "start": 1.66,
+   "end": 1.78,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.74,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "DJ",
+   "start": 1.9,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 2.38,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "weddings",
+   "start": 2.54,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 2.94,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "parties.",
+   "start": 3.1,
+   "end": 3.77,
+   "beat": 0
+  },
+  {
+   "w": "People",
+   "start": 3.79,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "book",
+   "start": 4.06,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.3,
+   "end": 4.42,
+   "beat": 0
+  },
+  {
+   "w": "date,",
+   "start": 4.38,
+   "end": 4.77,
+   "beat": 0
+  },
+  {
+   "w": "then",
+   "start": 4.79,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "cancel",
+   "start": 5.02,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 5.5,
+   "end": 5.62,
+   "beat": 0
+  },
+  {
+   "w": "month",
+   "start": 5.58,
+   "end": 5.88,
+   "beat": 0
+  },
+  {
+   "w": "before.",
+   "start": 5.9,
+   "end": 6.44,
+   "beat": 0
+  },
+  {
+   "w": "Should",
+   "start": 6.46,
+   "end": 6.68,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 6.7,
+   "end": 6.82,
+   "beat": 0
+  },
+  {
+   "w": "ask",
+   "start": 6.78,
+   "end": 6.94,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 6.96,
+   "end": 7.08,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 7.1,
+   "end": 7.22,
+   "beat": 0
+  },
+  {
+   "w": "deposit?",
+   "start": 7.18,
+   "end": 8.26,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 8.28,
+   "end": 8.5,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 8.52,
+   "end": 9.19,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 9.21,
+   "end": 9.362,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 9.382,
+   "end": 9.522,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 9.542,
+   "end": 9.682,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 9.702,
+   "end": 9.922,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 9.942,
+   "end": 10.66,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 10.68,
+   "end": 11.122,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 11.142,
+   "end": 11.58,
+   "beat": 2
+  },
+  {
+   "w": "no",
+   "start": 11.6,
+   "end": 11.922,
+   "beat": 2
+  },
+  {
+   "w": "deposit.",
+   "start": 11.942,
+   "end": 12.73,
+   "beat": 2
+  },
+  {
+   "w": "Friendly.",
+   "start": 12.75,
+   "end": 13.63,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 13.65,
+   "end": 13.77,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.75,
+   "end": 13.87,
+   "beat": 2
+  },
+  {
+   "w": "cancelled",
+   "start": 13.862,
+   "end": 14.322,
+   "beat": 2
+  },
+  {
+   "w": "Saturday",
+   "start": 14.342,
+   "end": 14.722,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 14.742,
+   "end": 14.882,
+   "beat": 2
+  },
+  {
+   "w": "June",
+   "start": 14.902,
+   "end": 15.202,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 15.222,
+   "end": 15.362,
+   "beat": 2
+  },
+  {
+   "w": "hard",
+   "start": 15.382,
+   "end": 15.602,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 15.622,
+   "end": 15.762,
+   "beat": 2
+  },
+  {
+   "w": "fill.",
+   "start": 15.782,
+   "end": 16.49,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 16.51,
+   "end": 16.945,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 16.965,
+   "end": 17.58,
+   "beat": 3
+  },
+  {
+   "w": "full",
+   "start": 17.6,
+   "end": 17.785,
+   "beat": 3
+  },
+  {
+   "w": "payment",
+   "start": 17.805,
+   "end": 18.185,
+   "beat": 3
+  },
+  {
+   "w": "when",
+   "start": 18.205,
+   "end": 18.345,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 18.365,
+   "end": 18.505,
+   "beat": 3
+  },
+  {
+   "w": "book.",
+   "start": 18.525,
+   "end": 18.96,
+   "beat": 3
+  },
+  {
+   "w": "Safe.",
+   "start": 18.98,
+   "end": 19.79,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 19.81,
+   "end": 19.93,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 19.91,
+   "end": 20.03,
+   "beat": 3
+  },
+  {
+   "w": "scares",
+   "start": 20.045,
+   "end": 20.345,
+   "beat": 3
+  },
+  {
+   "w": "off",
+   "start": 20.365,
+   "end": 20.585,
+   "beat": 3
+  },
+  {
+   "w": "people",
+   "start": 20.605,
+   "end": 20.815,
+   "beat": 3
+  },
+  {
+   "w": "who",
+   "start": 20.835,
+   "end": 20.955,
+   "beat": 3
+  },
+  {
+   "w": "are",
+   "start": 20.96,
+   "end": 21.08,
+   "beat": 3
+  },
+  {
+   "w": "still",
+   "start": 21.085,
+   "end": 21.305,
+   "beat": 3
+  },
+  {
+   "w": "deciding.",
+   "start": 21.325,
+   "end": 22.09,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 22.11,
+   "end": 22.635,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 22.655,
+   "end": 23.11,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 23.13,
+   "end": 23.25,
+   "beat": 4
+  },
+  {
+   "w": "deposit",
+   "start": 23.245,
+   "end": 23.685,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 23.705,
+   "end": 23.825,
+   "beat": 4
+  },
+  {
+   "w": "hold",
+   "start": 23.805,
+   "end": 23.98,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.0,
+   "end": 24.12,
+   "beat": 4
+  },
+  {
+   "w": "date.",
+   "start": 24.125,
+   "end": 24.93,
+   "beat": 4
+  },
+  {
+   "w": "Part",
+   "start": 24.95,
+   "end": 25.117,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 25.137,
+   "end": 25.257,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 25.237,
+   "end": 25.377,
+   "beat": 4
+  },
+  {
+   "w": "price,",
+   "start": 25.397,
+   "end": 25.93,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 25.95,
+   "end": 26.177,
+   "beat": 4
+  },
+  {
+   "w": "writing,",
+   "start": 26.197,
+   "end": 26.7,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 26.72,
+   "end": 26.897,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 26.917,
+   "end": 27.057,
+   "beat": 4
+  },
+  {
+   "w": "happens",
+   "start": 27.077,
+   "end": 27.42,
+   "beat": 4
+  },
+  {
+   "w": "if",
+   "start": 27.44,
+   "end": 27.56,
+   "beat": 4
+  },
+  {
+   "w": "they",
+   "start": 27.567,
+   "end": 27.697,
+   "beat": 4
+  },
+  {
+   "w": "cancel.",
+   "start": 27.717,
+   "end": 28.52,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 28.54,
+   "end": 28.91,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 28.93,
+   "end": 29.057,
+   "beat": 5
+  },
+  {
+   "w": "booking",
+   "start": 29.077,
+   "end": 29.537,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 29.557,
+   "end": 29.71,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 29.73,
+   "end": 29.85,
+   "beat": 5
+  },
+  {
+   "w": "promise",
+   "start": 29.797,
+   "end": 30.177,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 30.197,
+   "end": 30.337,
+   "beat": 5
+  },
+  {
+   "w": "both",
+   "start": 30.357,
+   "end": 30.577,
+   "beat": 5
+  },
+  {
+   "w": "sides.",
+   "start": 30.597,
+   "end": 31.32,
+   "beat": 5
+  },
+  {
+   "w": "Your",
+   "start": 31.34,
+   "end": 31.537,
+   "beat": 5
+  },
+  {
+   "w": "Saturday",
+   "start": 31.557,
+   "end": 31.937,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 31.957,
+   "end": 32.097,
+   "beat": 5
+  },
+  {
+   "w": "held,",
+   "start": 32.117,
+   "end": 32.68,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 32.7,
+   "end": 32.961,
+   "beat": 5
+  },
+  {
+   "w": "so",
+   "start": 32.981,
+   "end": 33.15,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 33.17,
+   "end": 33.29,
+   "beat": 5
+  },
+  {
+   "w": "theirs.",
+   "start": 33.301,
+   "end": 34.03,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 34.05,
+   "end": 34.17,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 34.181,
+   "end": 35.0,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 35.02,
+   "end": 35.14,
+   "beat": 6
+  },
+  {
+   "w": "deposit",
+   "start": 35.08,
+   "end": 35.681,
+   "beat": 6
+  },
+  {
+   "w": "does",
+   "start": 35.701,
+   "end": 35.921,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 35.941,
+   "end": 36.161,
+   "beat": 6
+  },
+  {
+   "w": "say",
+   "start": 36.181,
+   "end": 36.481,
+   "beat": 6
+  },
+  {
+   "w": "I",
+   "start": 36.501,
+   "end": 36.641,
+   "beat": 6
+  },
+  {
+   "w": "do",
+   "start": 36.661,
+   "end": 36.801,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 36.821,
+   "end": 37.041,
+   "beat": 6
+  },
+  {
+   "w": "trust",
+   "start": 37.061,
+   "end": 37.361,
+   "beat": 6
+  },
+  {
+   "w": "you.",
+   "start": 37.381,
+   "end": 37.85,
+   "beat": 6
+  },
+  {
+   "w": "It",
+   "start": 37.87,
+   "end": 38.001,
+   "beat": 6
+  },
+  {
+   "w": "says",
+   "start": 38.021,
+   "end": 38.401,
+   "beat": 6
+  },
+  {
+   "w": "this",
+   "start": 38.421,
+   "end": 38.641,
+   "beat": 6
+  },
+  {
+   "w": "date",
+   "start": 38.661,
+   "end": 39.041,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 39.061,
+   "end": 39.281,
+   "beat": 6
+  },
+  {
+   "w": "real.",
+   "start": 39.301,
+   "end": 40.06,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 40.08,
+   "end": 40.201,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 40.221,
+   "end": 40.401,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 40.421,
+   "end": 40.561,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 40.581,
+   "end": 40.881,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 40.901,
+   "end": 41.74,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 41.76,
+   "end": 41.88,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.86,
+   "end": 41.98,
+   "beat": 7
+  },
+  {
+   "w": "DJ,",
+   "start": 41.971,
+   "end": 42.74,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 42.76,
+   "end": 43.391,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 43.411,
+   "end": 43.551,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 43.571,
+   "end": 43.951,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 43.971,
+   "end": 44.65,
+   "beat": 7
+  },
+  {
+   "w": "quotes",
+   "start": 44.67,
+   "end": 45.071,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.091,
+   "end": 45.231,
+   "beat": 7
+  },
+  {
+   "w": "invoices",
+   "start": 45.251,
+   "end": 45.791,
+   "beat": 7
+  },
+  {
+   "w": "made",
+   "start": 45.811,
+   "end": 45.995,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 46.015,
+   "end": 46.135,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 46.115,
+   "end": 46.235,
+   "beat": 7
+  },
+  {
+   "w": "minute,",
+   "start": 46.19,
+   "end": 46.63,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 46.65,
+   "end": 46.991,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 47.011,
+   "end": 47.151,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.171,
+   "end": 47.311,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 47.331,
+   "end": 47.83,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.85,
+   "end": 48.111,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 48.131,
+   "end": 48.351,
+   "beat": 7
+  },
+  {
+   "w": "enquiry,",
+   "start": 48.371,
+   "end": 49.2,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 49.22,
+   "end": 49.702,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 49.722,
+   "end": 49.862,
+   "beat": 7
+  },
+  {
+   "w": "invoice",
+   "start": 49.882,
+   "end": 50.422,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 50.442,
+   "end": 50.662,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 50.682,
+   "end": 50.902,
+   "beat": 7
+  },
+  {
+   "w": "card",
+   "start": 50.922,
+   "end": 51.302,
+   "beat": 7
+  },
+  {
+   "w": "per",
+   "start": 51.322,
+   "end": 51.542,
+   "beat": 7
+  },
+  {
+   "w": "customer.",
+   "start": 51.562,
+   "end": 52.26,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 52.28,
+   "end": 53.48,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 8.28
+  },
+  {
+   "i": 1,
+   "start": 8.28,
+   "word0": 26,
+   "v": {},
+   "end": 10.68
+  },
+  {
+   "i": 2,
+   "start": 10.68,
+   "word0": 33,
+   "v": {},
+   "end": 16.51
+  },
+  {
+   "i": 3,
+   "start": 16.51,
+   "word0": 48,
+   "v": {},
+   "end": 22.11
+  },
+  {
+   "i": 4,
+   "start": 22.11,
+   "word0": 65,
+   "v": {},
+   "end": 28.54
+  },
+  {
+   "i": 5,
+   "start": 28.54,
+   "word0": 85,
+   "v": {},
+   "end": 34.05
+  },
+  {
+   "i": 6,
+   "start": 34.05,
+   "word0": 102,
+   "v": {},
+   "end": 40.08
+  },
+  {
+   "i": 7,
+   "start": 40.08,
+   "word0": 120,
+   "v": {},
+   "end": 54.017
+  }
+ ],
+ "hook": "An owner asks: I am a DJ for weddings and parties. People book a date, then cancel a month before. Should I ask for a deposit?",
+ "series": "Owner asks",
+ "title": "Then they cancel",
+ "end": {}
+}

@@ -1,0 +1,854 @@
+{
+ "duration": 51.765,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.78,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 1.02,
+   "end": 1.85,
+   "beat": 0
+  },
+  {
+   "w": "Most",
+   "start": 1.87,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "Canadians",
+   "start": 2.14,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "over",
+   "start": 2.7,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "sixty",
+   "start": 3.1,
+   "end": 3.36,
+   "beat": 0
+  },
+  {
+   "w": "five",
+   "start": 3.38,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 3.58,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "not",
+   "start": 3.82,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "shop",
+   "start": 4.06,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "online.",
+   "start": 4.46,
+   "end": 5.2,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 5.22,
+   "end": 5.4,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.42,
+   "end": 5.56,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 5.58,
+   "end": 6.05,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 6.07,
+   "end": 6.75,
+   "beat": 1
+  },
+  {
+   "w": "Myth.",
+   "start": 6.77,
+   "end": 7.79,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 7.81,
+   "end": 8.128,
+   "beat": 3
+  },
+  {
+   "w": "2022,",
+   "start": 8.148,
+   "end": 9.21,
+   "beat": 3
+  },
+  {
+   "w": "59%",
+   "start": 9.23,
+   "end": 10.128,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 10.148,
+   "end": 10.3,
+   "beat": 3
+  },
+  {
+   "w": "Canadian",
+   "start": 10.32,
+   "end": 10.848,
+   "beat": 3
+  },
+  {
+   "w": "internet",
+   "start": 10.868,
+   "end": 11.328,
+   "beat": 3
+  },
+  {
+   "w": "users",
+   "start": 11.348,
+   "end": 11.728,
+   "beat": 3
+  },
+  {
+   "w": "aged",
+   "start": 11.748,
+   "end": 12.208,
+   "beat": 3
+  },
+  {
+   "w": "sixty",
+   "start": 12.228,
+   "end": 12.44,
+   "beat": 3
+  },
+  {
+   "w": "five",
+   "start": 12.46,
+   "end": 12.608,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 12.628,
+   "end": 12.768,
+   "beat": 3
+  },
+  {
+   "w": "older",
+   "start": 12.788,
+   "end": 13.2,
+   "beat": 3
+  },
+  {
+   "w": "bought",
+   "start": 13.22,
+   "end": 13.488,
+   "beat": 3
+  },
+  {
+   "w": "something",
+   "start": 13.508,
+   "end": 13.808,
+   "beat": 3
+  },
+  {
+   "w": "online,",
+   "start": 13.828,
+   "end": 14.368,
+   "beat": 3
+  },
+  {
+   "w": "according",
+   "start": 14.388,
+   "end": 14.668,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 14.688,
+   "end": 14.808,
+   "beat": 3
+  },
+  {
+   "w": "Statistics",
+   "start": 14.788,
+   "end": 15.328,
+   "beat": 3
+  },
+  {
+   "w": "Canada.",
+   "start": 15.348,
+   "end": 16.29,
+   "beat": 3
+  },
+  {
+   "w": "Among",
+   "start": 16.31,
+   "end": 16.558,
+   "beat": 4
+  },
+  {
+   "w": "internet",
+   "start": 16.578,
+   "end": 17.039,
+   "beat": 4
+  },
+  {
+   "w": "users",
+   "start": 17.059,
+   "end": 17.438,
+   "beat": 4
+  },
+  {
+   "w": "aged",
+   "start": 17.458,
+   "end": 17.919,
+   "beat": 4
+  },
+  {
+   "w": "thirty",
+   "start": 17.939,
+   "end": 18.15,
+   "beat": 4
+  },
+  {
+   "w": "five",
+   "start": 18.17,
+   "end": 18.32,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 18.34,
+   "end": 18.639,
+   "beat": 4
+  },
+  {
+   "w": "forty",
+   "start": 18.659,
+   "end": 18.95,
+   "beat": 4
+  },
+  {
+   "w": "four,",
+   "start": 18.97,
+   "end": 19.38,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 19.4,
+   "end": 19.52,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 19.538,
+   "end": 19.919,
+   "beat": 4
+  },
+  {
+   "w": "89%.",
+   "start": 19.939,
+   "end": 21.139,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 21.18,
+   "end": 21.39,
+   "beat": 5
+  },
+  {
+   "w": "older",
+   "start": 21.41,
+   "end": 21.758,
+   "beat": 5
+  },
+  {
+   "w": "customers",
+   "start": 21.778,
+   "end": 22.25,
+   "beat": 5
+  },
+  {
+   "w": "buy",
+   "start": 22.27,
+   "end": 22.558,
+   "beat": 5
+  },
+  {
+   "w": "online",
+   "start": 22.578,
+   "end": 22.958,
+   "beat": 5
+  },
+  {
+   "w": "less",
+   "start": 22.978,
+   "end": 23.198,
+   "beat": 5
+  },
+  {
+   "w": "often.",
+   "start": 23.218,
+   "end": 23.88,
+   "beat": 5
+  },
+  {
+   "w": "But",
+   "start": 23.9,
+   "end": 24.02,
+   "beat": 5
+  },
+  {
+   "w": "most",
+   "start": 24.008,
+   "end": 24.138,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 24.158,
+   "end": 24.278,
+   "beat": 5
+  },
+  {
+   "w": "them",
+   "start": 24.258,
+   "end": 24.398,
+   "beat": 5
+  },
+  {
+   "w": "do.",
+   "start": 24.418,
+   "end": 24.87,
+   "beat": 5
+  },
+  {
+   "w": "So",
+   "start": 24.89,
+   "end": 25.104,
+   "beat": 6
+  },
+  {
+   "w": "build",
+   "start": 25.124,
+   "end": 25.424,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 25.444,
+   "end": 25.584,
+   "beat": 6
+  },
+  {
+   "w": "them",
+   "start": 25.604,
+   "end": 25.744,
+   "beat": 6
+  },
+  {
+   "w": "too.",
+   "start": 25.764,
+   "end": 26.25,
+   "beat": 6
+  },
+  {
+   "w": "Big",
+   "start": 26.27,
+   "end": 26.624,
+   "beat": 6
+  },
+  {
+   "w": "text.",
+   "start": 26.644,
+   "end": 27.28,
+   "beat": 6
+  },
+  {
+   "w": "A",
+   "start": 27.3,
+   "end": 27.42,
+   "beat": 6
+  },
+  {
+   "w": "phone",
+   "start": 27.364,
+   "end": 27.664,
+   "beat": 6
+  },
+  {
+   "w": "number",
+   "start": 27.684,
+   "end": 27.904,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 27.924,
+   "end": 28.064,
+   "beat": 6
+  },
+  {
+   "w": "can",
+   "start": 28.084,
+   "end": 28.224,
+   "beat": 6
+  },
+  {
+   "w": "tap.",
+   "start": 28.244,
+   "end": 28.67,
+   "beat": 6
+  },
+  {
+   "w": "Prices",
+   "start": 28.69,
+   "end": 29.104,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 29.124,
+   "end": 29.344,
+   "beat": 6
+  },
+  {
+   "w": "plain",
+   "start": 29.364,
+   "end": 29.584,
+   "beat": 6
+  },
+  {
+   "w": "words.",
+   "start": 29.604,
+   "end": 30.22,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 30.24,
+   "end": 30.384,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 30.404,
+   "end": 31.11,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 31.13,
+   "end": 31.25,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 31.23,
+   "end": 31.664,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 31.684,
+   "end": 31.824,
+   "beat": 7
+  },
+  {
+   "w": "think",
+   "start": 31.844,
+   "end": 31.984,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 32.004,
+   "end": 32.144,
+   "beat": 7
+  },
+  {
+   "w": "offline",
+   "start": 32.164,
+   "end": 32.704,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 32.724,
+   "end": 32.944,
+   "beat": 7
+  },
+  {
+   "w": "often",
+   "start": 32.964,
+   "end": 33.264,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 33.284,
+   "end": 33.584,
+   "beat": 7
+  },
+  {
+   "w": "tap",
+   "start": 33.604,
+   "end": 33.904,
+   "beat": 7
+  },
+  {
+   "w": "away.",
+   "start": 33.924,
+   "end": 34.64,
+   "beat": 7
+  },
+  {
+   "w": "Could",
+   "start": 34.66,
+   "end": 34.889,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 34.909,
+   "end": 35.049,
+   "beat": 8
+  },
+  {
+   "w": "oldest",
+   "start": 35.069,
+   "end": 35.369,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 35.389,
+   "end": 35.769,
+   "beat": 8
+  },
+  {
+   "w": "book",
+   "start": 35.789,
+   "end": 36.009,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 36.029,
+   "end": 36.15,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 36.17,
+   "end": 36.29,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 36.27,
+   "end": 36.39,
+   "beat": 8
+  },
+  {
+   "w": "phone?",
+   "start": 36.385,
+   "end": 37.21,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 37.23,
+   "end": 37.35,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.33,
+   "end": 37.45,
+   "beat": 8
+  },
+  {
+   "w": "local",
+   "start": 37.39,
+   "end": 37.769,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 37.789,
+   "end": 38.37,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 38.39,
+   "end": 38.969,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 38.989,
+   "end": 39.209,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 39.229,
+   "end": 39.449,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 39.469,
+   "end": 40.13,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.15,
+   "end": 40.27,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 40.269,
+   "end": 40.729,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 40.749,
+   "end": 40.969,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 40.989,
+   "end": 41.109,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 41.125,
+   "end": 41.47,
+   "beat": 8
+  },
+  {
+   "w": "fast",
+   "start": 41.49,
+   "end": 41.769,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 41.789,
+   "end": 42.009,
+   "beat": 8
+  },
+  {
+   "w": "phones,",
+   "start": 42.029,
+   "end": 42.63,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 42.65,
+   "end": 42.812,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 42.832,
+   "end": 42.972,
+   "beat": 8
+  },
+  {
+   "w": "booking",
+   "start": 42.992,
+   "end": 43.212,
+   "beat": 8
+  },
+  {
+   "w": "page",
+   "start": 43.232,
+   "end": 43.452,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 43.472,
+   "end": 43.63,
+   "beat": 8
+  },
+  {
+   "w": "it",
+   "start": 43.65,
+   "end": 43.772,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 43.792,
+   "end": 43.932,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 43.952,
+   "end": 44.092,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 44.112,
+   "end": 44.76,
+   "beat": 8
+  },
+  {
+   "w": "prices",
+   "start": 44.78,
+   "end": 45.452,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 45.472,
+   "end": 45.692,
+   "beat": 8
+  },
+  {
+   "w": "real",
+   "start": 45.712,
+   "end": 46.012,
+   "beat": 8
+  },
+  {
+   "w": "open",
+   "start": 46.032,
+   "end": 46.412,
+   "beat": 8
+  },
+  {
+   "w": "times.",
+   "start": 46.432,
+   "end": 47.09,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 47.11,
+   "end": 48.31,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.22
+  },
+  {
+   "i": 1,
+   "start": 5.22,
+   "word0": 12,
+   "v": {},
+   "end": 6.77
+  },
+  {
+   "i": 2,
+   "start": 6.77,
+   "word0": 16,
+   "v": {},
+   "end": 7.81
+  },
+  {
+   "i": 3,
+   "start": 7.81,
+   "word0": 17,
+   "v": {},
+   "end": 16.31
+  },
+  {
+   "i": 4,
+   "start": 16.31,
+   "word0": 36,
+   "v": {},
+   "end": 21.18
+  },
+  {
+   "i": 5,
+   "start": 21.18,
+   "word0": 48,
+   "v": {},
+   "end": 24.89
+  },
+  {
+   "i": 6,
+   "start": 24.89,
+   "word0": 60,
+   "v": {},
+   "end": 30.24
+  },
+  {
+   "i": 7,
+   "start": 30.24,
+   "word0": 77,
+   "v": {},
+   "end": 34.66
+  },
+  {
+   "i": 8,
+   "start": 34.66,
+   "word0": 90,
+   "v": {},
+   "end": 48.965
+  }
+ ],
+ "hook": "Myth or fact? Most Canadians over sixty five do not shop online.",
+ "series": "Myth or fact",
+ "title": "Not at that age",
+ "end": {}
+}

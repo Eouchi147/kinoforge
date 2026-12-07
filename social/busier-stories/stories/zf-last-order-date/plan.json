@@ -1,0 +1,158 @@
+{
+ "theme": "found",
+ "scenes": [
+  {
+   "kind": "wreath",
+   "beat": 0,
+   "date": "@December",
+   "dateWords": [
+    "@December",
+    "@third"
+   ],
+   "msgs": "@twenty#2",
+   "q": "@can",
+   "qWords": [
+    "@can",
+    "@one"
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 1,
+   "from": "@They",
+   "to": "@was",
+   "at": "@They",
+   "key": [
+    "last",
+    "day"
+   ],
+   "size": 84,
+   "y": 600
+  },
+  {
+   "kind": "profile",
+   "beat": 2,
+   "head": "Give them a deadline",
+   "intro": [
+    "@b2:So",
+    "@b2:deadline"
+   ],
+   "introSize": 96,
+   "introBars": false,
+   "key": [
+    "deadline"
+   ],
+   "steps": [
+    {
+     "at": "@b2:One",
+     "title": "A last order date",
+     "panel": "deadline",
+     "stage": 1,
+     "nov": "@b2:November",
+     "novWords": [
+      "@b2:November",
+      "@b2:November"
+     ],
+     "not": "@b2:not",
+     "lateWords": [
+      "@b2:twenty",
+      "@b2:third"
+     ],
+     "pill": "@b2:Said",
+     "pillWords": [
+      "@b2:Said",
+      "@b2:November"
+     ]
+    },
+    {
+     "at": "@b3:Two",
+     "title": "A number",
+     "panel": "deadline",
+     "stage": 2,
+     "many": "@b3:How",
+     "gone": "@b3:gone",
+     "page": "@b3:page",
+     "pill": "@b3:the",
+     "pillWords": [
+      "@b3:the",
+      "@b3:so"
+     ]
+    },
+    {
+     "at": "@b4:Three",
+     "title": "A note",
+     "panel": "deadline",
+     "stage": 3,
+     "note": "@b4:note",
+     "pill": "@b4:who",
+     "pillWords": [
+      "@b4:who",
+      "@b4:year"
+     ]
+    },
+    {
+     "at": "@b5:Now",
+     "title": "Quiet",
+     "panel": "deadline",
+     "stage": 4,
+     "quiet": "@b5:quiet",
+     "eve": "@b5:Christmas",
+     "pill": "@b5:You",
+     "pillWords": [
+      "@b5:You",
+      "@b5:back"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@say",
+   "to": "@day#3",
+   "key": [
+    "loud"
+   ],
+   "size": 72,
+   "y": 760,
+   "under": true
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@When",
+    "@year"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@website"
+    },
+    {
+     "from": "@where",
+     "to": "@day"
+    },
+    {
+     "from": "@each",
+     "to": "@phone"
+    },
+    {
+     "from": "@and#2",
+     "to": "@up"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

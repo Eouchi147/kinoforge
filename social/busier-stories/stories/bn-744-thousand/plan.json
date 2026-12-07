@@ -1,0 +1,194 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "2025"
+ ],
+ "allowWhy": "the source (Statistics Canada, The Daily) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@744,324",
+   "big": "@744,324",
+   "size": 72,
+   "bigSize": 230,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@Statistics",
+    "@Canada"
+   ],
+   "year": [
+    "@2024",
+    "@2024"
+   ],
+   "sub": [
+    "@population",
+    "@grew"
+   ],
+   "key": [
+    "grew"
+   ],
+   "source": "Source: Statistics Canada, 2025"
+  },
+  {
+   "kind": "dots",
+   "beat": 1,
+   "at": "@Almost",
+   "chip": [
+    "@Almost",
+    "@it"
+   ],
+   "source": "Source: Statistics Canada, 2025",
+   "phases": [
+    {
+     "at": "@97.3%",
+     "n": 97,
+     "num": "97.3%",
+     "from": "@other",
+     "to": "@countries",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@That",
+   "to": "@neighbours",
+   "key": [
+    "new",
+    "neighbours"
+   ],
+   "size": 100,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 2,
+   "at": "@With",
+   "items": [
+    {
+     "at": "@With",
+     "to": "@yet",
+     "icon": "scissors"
+    },
+    {
+     "at": "@No#2",
+     "to": "@bakery",
+     "icon": "store"
+    },
+    {
+     "at": "@No#3",
+     "to": "@trust",
+     "icon": "wrench"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@Someone",
+   "to": "@name",
+   "key": [
+    "name"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@So",
+   "to": "@find",
+   "at": "@So",
+   "key": [
+    "search"
+   ],
+   "size": 110,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "grid",
+   "beat": 4,
+   "head": [
+    "@b3:what",
+    "@b3:find"
+   ],
+   "items": [
+    {
+     "at": "@Clear",
+     "to": "@hours",
+     "icon": "clock"
+    },
+    {
+     "at": "@Real",
+     "to": "@photos",
+     "icon": "camera"
+    },
+    {
+     "at": "@Prices",
+     "to": "@words",
+     "icon": "card"
+    },
+    {
+     "at": "@answers",
+     "to": "@phone",
+     "icon": "phone"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "kicker": "The lesson",
+   "from": "@new",
+   "to": "@one",
+   "key": [
+    "easy"
+   ],
+   "size": 92,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 6,
+   "q": [
+    "@Would",
+    "@tonight"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@photos"
+    },
+    {
+     "from": "@an",
+     "to": "@language"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 6,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

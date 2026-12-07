@@ -1,0 +1,950 @@
+{
+ "duration": 54.808,
+ "words": [
+  {
+   "w": "This",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "cafe",
+   "start": 0.46,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 1.1,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 1.26,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "warmest",
+   "start": 1.42,
+   "end": 1.88,
+   "beat": 0
+  },
+  {
+   "w": "room",
+   "start": 1.9,
+   "end": 2.12,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 2.14,
+   "end": 2.26,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 2.245,
+   "end": 2.365,
+   "beat": 0
+  },
+  {
+   "w": "street.",
+   "start": 2.37,
+   "end": 2.97,
+   "beat": 0
+  },
+  {
+   "w": "Its",
+   "start": 2.99,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 3.18,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "leaves",
+   "start": 3.66,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "half",
+   "start": 3.98,
+   "end": 4.155,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 4.175,
+   "end": 4.295,
+   "beat": 0
+  },
+  {
+   "w": "neighbourhood",
+   "start": 4.3,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "out.",
+   "start": 4.86,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "Three",
+   "start": 5.42,
+   "end": 5.65,
+   "beat": 0
+  },
+  {
+   "w": "fixes.",
+   "start": 5.67,
+   "end": 6.55,
+   "beat": 0
+  },
+  {
+   "w": "Problem",
+   "start": 6.57,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "one.",
+   "start": 7.02,
+   "end": 7.55,
+   "beat": 1
+  },
+  {
+   "w": "Switch",
+   "start": 7.57,
+   "end": 7.948,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 7.968,
+   "end": 8.108,
+   "beat": 1
+  },
+  {
+   "w": "French,",
+   "start": 8.128,
+   "end": 8.55,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 8.57,
+   "end": 8.748,
+   "beat": 1
+  },
+  {
+   "w": "half",
+   "start": 8.768,
+   "end": 8.99,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 9.01,
+   "end": 9.148,
+   "beat": 1
+  },
+  {
+   "w": "page",
+   "start": 9.168,
+   "end": 9.468,
+   "beat": 1
+  },
+  {
+   "w": "stays",
+   "start": 9.488,
+   "end": 9.708,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 9.728,
+   "end": 9.948,
+   "beat": 1
+  },
+  {
+   "w": "English.",
+   "start": 9.968,
+   "end": 10.62,
+   "beat": 1
+  },
+  {
+   "w": "Fix:",
+   "start": 10.64,
+   "end": 11.23,
+   "beat": 2
+  },
+  {
+   "w": "both",
+   "start": 11.25,
+   "end": 11.628,
+   "beat": 2
+  },
+  {
+   "w": "languages,",
+   "start": 11.648,
+   "end": 12.348,
+   "beat": 2
+  },
+  {
+   "w": "complete.",
+   "start": 12.368,
+   "end": 13.31,
+   "beat": 2
+  },
+  {
+   "w": "Checked",
+   "start": 13.33,
+   "end": 13.708,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 13.728,
+   "end": 13.868,
+   "beat": 2
+  },
+  {
+   "w": "someone",
+   "start": 13.888,
+   "end": 14.188,
+   "beat": 2
+  },
+  {
+   "w": "who",
+   "start": 14.208,
+   "end": 14.428,
+   "beat": 2
+  },
+  {
+   "w": "speaks",
+   "start": 14.448,
+   "end": 14.66,
+   "beat": 2
+  },
+  {
+   "w": "them.",
+   "start": 14.68,
+   "end": 15.28,
+   "beat": 2
+  },
+  {
+   "w": "Problem",
+   "start": 15.3,
+   "end": 15.708,
+   "beat": 3
+  },
+  {
+   "w": "two.",
+   "start": 15.728,
+   "end": 16.54,
+   "beat": 3
+  },
+  {
+   "w": "Is",
+   "start": 16.56,
+   "end": 16.696,
+   "beat": 3
+  },
+  {
+   "w": "there",
+   "start": 16.716,
+   "end": 16.871,
+   "beat": 3
+  },
+  {
+   "w": "dairy",
+   "start": 16.891,
+   "end": 17.125,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 17.145,
+   "end": 17.265,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.245,
+   "end": 17.365,
+   "beat": 3
+  },
+  {
+   "w": "soup?",
+   "start": 17.37,
+   "end": 18.06,
+   "beat": 3
+  },
+  {
+   "w": "Nuts",
+   "start": 18.08,
+   "end": 18.391,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 18.411,
+   "end": 18.531,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 18.526,
+   "end": 18.646,
+   "beat": 3
+  },
+  {
+   "w": "muffins?",
+   "start": 18.651,
+   "end": 19.35,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 19.37,
+   "end": 19.511,
+   "beat": 3
+  },
+  {
+   "w": "page",
+   "start": 19.531,
+   "end": 19.831,
+   "beat": 3
+  },
+  {
+   "w": "does",
+   "start": 19.851,
+   "end": 20.071,
+   "beat": 3
+  },
+  {
+   "w": "not",
+   "start": 20.091,
+   "end": 20.231,
+   "beat": 3
+  },
+  {
+   "w": "say.",
+   "start": 20.251,
+   "end": 20.97,
+   "beat": 3
+  },
+  {
+   "w": "Fix:",
+   "start": 20.99,
+   "end": 21.69,
+   "beat": 4
+  },
+  {
+   "w": "what",
+   "start": 21.71,
+   "end": 21.911,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 21.931,
+   "end": 22.071,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 22.091,
+   "end": 22.231,
+   "beat": 4
+  },
+  {
+   "w": "each",
+   "start": 22.251,
+   "end": 22.471,
+   "beat": 4
+  },
+  {
+   "w": "item,",
+   "start": 22.491,
+   "end": 22.951,
+   "beat": 4
+  },
+  {
+   "w": "written",
+   "start": 22.971,
+   "end": 23.351,
+   "beat": 4
+  },
+  {
+   "w": "right",
+   "start": 23.371,
+   "end": 23.576,
+   "beat": 4
+  },
+  {
+   "w": "under",
+   "start": 23.596,
+   "end": 23.751,
+   "beat": 4
+  },
+  {
+   "w": "it.",
+   "start": 23.771,
+   "end": 24.46,
+   "beat": 4
+  },
+  {
+   "w": "Problem",
+   "start": 24.48,
+   "end": 24.935,
+   "beat": 5
+  },
+  {
+   "w": "three.",
+   "start": 24.955,
+   "end": 25.57,
+   "beat": 5
+  },
+  {
+   "w": "This",
+   "start": 25.59,
+   "end": 25.758,
+   "beat": 5
+  },
+  {
+   "w": "week's",
+   "start": 25.778,
+   "end": 26.158,
+   "beat": 5
+  },
+  {
+   "w": "specials:",
+   "start": 26.178,
+   "end": 26.78,
+   "beat": 5
+  },
+  {
+   "w": "see",
+   "start": 26.8,
+   "end": 27.038,
+   "beat": 5
+  },
+  {
+   "w": "our",
+   "start": 27.058,
+   "end": 27.198,
+   "beat": 5
+  },
+  {
+   "w": "Facebook",
+   "start": 27.218,
+   "end": 27.678,
+   "beat": 5
+  },
+  {
+   "w": "page.",
+   "start": 27.698,
+   "end": 28.31,
+   "beat": 5
+  },
+  {
+   "w": "Not",
+   "start": 28.33,
+   "end": 28.558,
+   "beat": 5
+  },
+  {
+   "w": "everyone",
+   "start": 28.578,
+   "end": 28.958,
+   "beat": 5
+  },
+  {
+   "w": "has",
+   "start": 28.978,
+   "end": 29.118,
+   "beat": 5
+  },
+  {
+   "w": "Facebook.",
+   "start": 29.138,
+   "end": 30.02,
+   "beat": 5
+  },
+  {
+   "w": "Fix:",
+   "start": 30.04,
+   "end": 30.62,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 30.64,
+   "end": 30.76,
+   "beat": 6
+  },
+  {
+   "w": "specials",
+   "start": 30.74,
+   "end": 31.278,
+   "beat": 6
+  },
+  {
+   "w": "on",
+   "start": 31.298,
+   "end": 31.438,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 31.458,
+   "end": 31.598,
+   "beat": 6
+  },
+  {
+   "w": "own",
+   "start": 31.618,
+   "end": 31.838,
+   "beat": 6
+  },
+  {
+   "w": "page.",
+   "start": 31.858,
+   "end": 32.38,
+   "beat": 6
+  },
+  {
+   "w": "Share",
+   "start": 32.4,
+   "end": 32.718,
+   "beat": 6
+  },
+  {
+   "w": "them",
+   "start": 32.738,
+   "end": 32.878,
+   "beat": 6
+  },
+  {
+   "w": "from",
+   "start": 32.898,
+   "end": 33.038,
+   "beat": 6
+  },
+  {
+   "w": "there.",
+   "start": 33.058,
+   "end": 33.61,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 33.63,
+   "end": 33.781,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 33.801,
+   "end": 34.48,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 34.5,
+   "end": 34.821,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 34.841,
+   "end": 35.301,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 35.321,
+   "end": 35.541,
+   "beat": 7
+  },
+  {
+   "w": "feel",
+   "start": 35.561,
+   "end": 35.781,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 35.801,
+   "end": 35.941,
+   "beat": 7
+  },
+  {
+   "w": "page",
+   "start": 35.961,
+   "end": 36.181,
+   "beat": 7
+  },
+  {
+   "w": "was",
+   "start": 36.201,
+   "end": 36.341,
+   "beat": 7
+  },
+  {
+   "w": "written",
+   "start": 36.361,
+   "end": 36.585,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 36.605,
+   "end": 36.725,
+   "beat": 7
+  },
+  {
+   "w": "them.",
+   "start": 36.73,
+   "end": 37.29,
+   "beat": 7
+  },
+  {
+   "w": "Could",
+   "start": 37.31,
+   "end": 37.461,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.481,
+   "end": 37.601,
+   "beat": 8
+  },
+  {
+   "w": "French",
+   "start": 37.57,
+   "end": 37.81,
+   "beat": 8
+  },
+  {
+   "w": "speaking",
+   "start": 37.83,
+   "end": 38.181,
+   "beat": 8
+  },
+  {
+   "w": "customer",
+   "start": 38.201,
+   "end": 38.581,
+   "beat": 8
+  },
+  {
+   "w": "order",
+   "start": 38.601,
+   "end": 38.901,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 38.921,
+   "end": 39.061,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 39.081,
+   "end": 39.221,
+   "beat": 8
+  },
+  {
+   "w": "website?",
+   "start": 39.241,
+   "end": 40.09,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 40.11,
+   "end": 40.23,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 40.21,
+   "end": 40.341,
+   "beat": 8
+  },
+  {
+   "w": "cafe,",
+   "start": 40.361,
+   "end": 41.17,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 41.19,
+   "end": 41.781,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 41.801,
+   "end": 41.941,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 41.961,
+   "end": 42.261,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 42.281,
+   "end": 42.82,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 42.84,
+   "end": 42.974,
+   "beat": 8
+  },
+  {
+   "w": "website",
+   "start": 42.994,
+   "end": 43.454,
+   "beat": 8
+  },
+  {
+   "w": "built",
+   "start": 43.474,
+   "end": 43.694,
+   "beat": 8
+  },
+  {
+   "w": "for",
+   "start": 43.714,
+   "end": 43.854,
+   "beat": 8
+  },
+  {
+   "w": "you,",
+   "start": 43.874,
+   "end": 44.23,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 44.25,
+   "end": 44.494,
+   "beat": 8
+  },
+  {
+   "w": "English,",
+   "start": 44.514,
+   "end": 45.054,
+   "beat": 8
+  },
+  {
+   "w": "in",
+   "start": 45.074,
+   "end": 45.214,
+   "beat": 8
+  },
+  {
+   "w": "French,",
+   "start": 45.234,
+   "end": 45.774,
+   "beat": 8
+  },
+  {
+   "w": "or",
+   "start": 45.794,
+   "end": 45.914,
+   "beat": 8
+  },
+  {
+   "w": "both,",
+   "start": 45.93,
+   "end": 46.53,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 46.55,
+   "end": 46.67,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 46.674,
+   "end": 46.814,
+   "beat": 8
+  },
+  {
+   "w": "menu",
+   "start": 46.834,
+   "end": 47.19,
+   "beat": 8
+  },
+  {
+   "w": "on",
+   "start": 47.21,
+   "end": 47.61,
+   "beat": 8
+  },
+  {
+   "w": "it,",
+   "start": 47.63,
+   "end": 47.75,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 47.71,
+   "end": 47.83,
+   "beat": 8
+  },
+  {
+   "w": "customers",
+   "start": 47.85,
+   "end": 48.254,
+   "beat": 8
+  },
+  {
+   "w": "choose",
+   "start": 48.274,
+   "end": 48.574,
+   "beat": 8
+  },
+  {
+   "w": "what",
+   "start": 48.594,
+   "end": 48.734,
+   "beat": 8
+  },
+  {
+   "w": "they",
+   "start": 48.754,
+   "end": 48.894,
+   "beat": 8
+  },
+  {
+   "w": "want",
+   "start": 48.914,
+   "end": 49.249,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 49.269,
+   "end": 49.389,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 49.394,
+   "end": 49.534,
+   "beat": 8
+  },
+  {
+   "w": "pickup",
+   "start": 49.554,
+   "end": 49.875,
+   "beat": 8
+  },
+  {
+   "w": "day.",
+   "start": 49.895,
+   "end": 50.36,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 50.38,
+   "end": 51.58,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.57
+  },
+  {
+   "i": 1,
+   "start": 6.57,
+   "word0": 18,
+   "v": {},
+   "end": 10.64
+  },
+  {
+   "i": 2,
+   "start": 10.64,
+   "word0": 30,
+   "v": {},
+   "end": 15.3
+  },
+  {
+   "i": 3,
+   "start": 15.3,
+   "word0": 40,
+   "v": {},
+   "end": 20.99
+  },
+  {
+   "i": 4,
+   "start": 20.99,
+   "word0": 57,
+   "v": {},
+   "end": 24.48
+  },
+  {
+   "i": 5,
+   "start": 24.48,
+   "word0": 67,
+   "v": {},
+   "end": 30.04
+  },
+  {
+   "i": 6,
+   "start": 30.04,
+   "word0": 80,
+   "v": {},
+   "end": 33.63
+  },
+  {
+   "i": 7,
+   "start": 33.63,
+   "word0": 91,
+   "v": {},
+   "end": 37.31
+  },
+  {
+   "i": 8,
+   "start": 37.31,
+   "word0": 103,
+   "v": {},
+   "end": 52.008
+  }
+ ],
+ "hook": "This cafe is the warmest room on the street. Its website leaves half the neighbourhood out. Three fixes.",
+ "series": "Fix this website",
+ "title": "Half in English",
+ "end": {}
+}

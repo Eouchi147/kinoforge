@@ -1,0 +1,1081 @@
+{
+ "duration": 60.28,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "make",
+   "start": 0.46,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "holiday",
+   "start": 0.7,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "wreaths",
+   "start": 1.1,
+   "end": 1.54,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 1.56,
+   "end": 1.68,
+   "beat": 0
+  },
+  {
+   "w": "your",
+   "start": 1.66,
+   "end": 1.8,
+   "beat": 0
+  },
+  {
+   "w": "garage.",
+   "start": 1.82,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "On",
+   "start": 2.62,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "December",
+   "start": 2.78,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "twenty",
+   "start": 3.34,
+   "end": 3.575,
+   "beat": 0
+  },
+  {
+   "w": "third,",
+   "start": 3.595,
+   "end": 3.95,
+   "beat": 0
+  },
+  {
+   "w": "twenty",
+   "start": 3.97,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "messages:",
+   "start": 4.38,
+   "end": 5.23,
+   "beat": 0
+  },
+  {
+   "w": "can",
+   "start": 5.25,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.42,
+   "end": 5.56,
+   "beat": 0
+  },
+  {
+   "w": "still",
+   "start": 5.58,
+   "end": 5.8,
+   "beat": 0
+  },
+  {
+   "w": "get",
+   "start": 5.82,
+   "end": 6.005,
+   "beat": 0
+  },
+  {
+   "w": "one?",
+   "start": 6.025,
+   "end": 6.93,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 6.95,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.1,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.26,
+   "end": 7.4,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 7.42,
+   "end": 8.01,
+   "beat": 1
+  },
+  {
+   "w": "They",
+   "start": 8.03,
+   "end": 8.181,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.201,
+   "end": 8.421,
+   "beat": 1
+  },
+  {
+   "w": "not",
+   "start": 8.441,
+   "end": 8.581,
+   "beat": 1
+  },
+  {
+   "w": "late",
+   "start": 8.601,
+   "end": 8.901,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 8.921,
+   "end": 9.125,
+   "beat": 1
+  },
+  {
+   "w": "purpose.",
+   "start": 9.145,
+   "end": 9.89,
+   "beat": 1
+  },
+  {
+   "w": "Nobody",
+   "start": 9.91,
+   "end": 10.341,
+   "beat": 1
+  },
+  {
+   "w": "told",
+   "start": 10.361,
+   "end": 10.661,
+   "beat": 1
+  },
+  {
+   "w": "them",
+   "start": 10.681,
+   "end": 10.821,
+   "beat": 1
+  },
+  {
+   "w": "when",
+   "start": 10.841,
+   "end": 10.981,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 11.001,
+   "end": 11.141,
+   "beat": 1
+  },
+  {
+   "w": "last",
+   "start": 11.161,
+   "end": 11.461,
+   "beat": 1
+  },
+  {
+   "w": "day",
+   "start": 11.481,
+   "end": 11.655,
+   "beat": 1
+  },
+  {
+   "w": "was.",
+   "start": 11.675,
+   "end": 12.46,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 12.48,
+   "end": 12.671,
+   "beat": 2
+  },
+  {
+   "w": "give",
+   "start": 12.691,
+   "end": 12.821,
+   "beat": 2
+  },
+  {
+   "w": "them",
+   "start": 12.841,
+   "end": 13.061,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.081,
+   "end": 13.201,
+   "beat": 2
+  },
+  {
+   "w": "deadline.",
+   "start": 13.161,
+   "end": 14.08,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 14.1,
+   "end": 14.75,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.77,
+   "end": 14.901,
+   "beat": 2
+  },
+  {
+   "w": "last",
+   "start": 14.921,
+   "end": 15.32,
+   "beat": 2
+  },
+  {
+   "w": "order",
+   "start": 15.34,
+   "end": 15.61,
+   "beat": 2
+  },
+  {
+   "w": "date.",
+   "start": 15.63,
+   "end": 16.28,
+   "beat": 2
+  },
+  {
+   "w": "Said",
+   "start": 16.3,
+   "end": 16.556,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 16.576,
+   "end": 16.716,
+   "beat": 2
+  },
+  {
+   "w": "November,",
+   "start": 16.736,
+   "end": 17.23,
+   "beat": 2
+  },
+  {
+   "w": "not",
+   "start": 17.25,
+   "end": 17.596,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 17.616,
+   "end": 17.76,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 17.78,
+   "end": 17.996,
+   "beat": 2
+  },
+  {
+   "w": "twenty",
+   "start": 18.016,
+   "end": 18.99,
+   "beat": 2
+  },
+  {
+   "w": "third.",
+   "start": 19.01,
+   "end": 19.19,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 19.21,
+   "end": 19.55,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 19.57,
+   "end": 19.756,
+   "beat": 3
+  },
+  {
+   "w": "number.",
+   "start": 19.776,
+   "end": 20.39,
+   "beat": 3
+  },
+  {
+   "w": "How",
+   "start": 20.41,
+   "end": 20.636,
+   "beat": 3
+  },
+  {
+   "w": "many",
+   "start": 20.656,
+   "end": 20.82,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 20.84,
+   "end": 20.96,
+   "beat": 3
+  },
+  {
+   "w": "can",
+   "start": 20.965,
+   "end": 21.085,
+   "beat": 3
+  },
+  {
+   "w": "make.",
+   "start": 21.09,
+   "end": 21.71,
+   "beat": 3
+  },
+  {
+   "w": "When",
+   "start": 21.73,
+   "end": 21.916,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 21.936,
+   "end": 22.056,
+   "beat": 3
+  },
+  {
+   "w": "are",
+   "start": 22.056,
+   "end": 22.176,
+   "beat": 3
+  },
+  {
+   "w": "gone,",
+   "start": 22.176,
+   "end": 22.636,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 22.656,
+   "end": 22.796,
+   "beat": 3
+  },
+  {
+   "w": "page",
+   "start": 22.816,
+   "end": 23.16,
+   "beat": 3
+  },
+  {
+   "w": "says",
+   "start": 23.18,
+   "end": 23.436,
+   "beat": 3
+  },
+  {
+   "w": "so.",
+   "start": 23.456,
+   "end": 24.29,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 24.31,
+   "end": 24.9,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 24.92,
+   "end": 25.212,
+   "beat": 4
+  },
+  {
+   "w": "week",
+   "start": 25.232,
+   "end": 25.532,
+   "beat": 4
+  },
+  {
+   "w": "before",
+   "start": 25.552,
+   "end": 25.772,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 25.792,
+   "end": 25.932,
+   "beat": 4
+  },
+  {
+   "w": "date,",
+   "start": 25.952,
+   "end": 26.412,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 26.432,
+   "end": 26.572,
+   "beat": 4
+  },
+  {
+   "w": "note",
+   "start": 26.592,
+   "end": 26.812,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 26.832,
+   "end": 26.972,
+   "beat": 4
+  },
+  {
+   "w": "everyone",
+   "start": 26.992,
+   "end": 27.452,
+   "beat": 4
+  },
+  {
+   "w": "who",
+   "start": 27.472,
+   "end": 27.612,
+   "beat": 4
+  },
+  {
+   "w": "bought",
+   "start": 27.632,
+   "end": 28.01,
+   "beat": 4
+  },
+  {
+   "w": "last",
+   "start": 28.03,
+   "end": 28.16,
+   "beat": 4
+  },
+  {
+   "w": "year.",
+   "start": 28.18,
+   "end": 28.62,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 28.64,
+   "end": 28.892,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.912,
+   "end": 29.052,
+   "beat": 5
+  },
+  {
+   "w": "rush",
+   "start": 29.072,
+   "end": 29.452,
+   "beat": 5
+  },
+  {
+   "w": "comes",
+   "start": 29.472,
+   "end": 29.692,
+   "beat": 5
+  },
+  {
+   "w": "early,",
+   "start": 29.712,
+   "end": 30.19,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 30.21,
+   "end": 30.332,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 30.352,
+   "end": 30.53,
+   "beat": 5
+  },
+  {
+   "w": "twenty",
+   "start": 30.55,
+   "end": 30.812,
+   "beat": 5
+  },
+  {
+   "w": "third",
+   "start": 30.832,
+   "end": 31.38,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 31.4,
+   "end": 31.52,
+   "beat": 5
+  },
+  {
+   "w": "quiet.",
+   "start": 31.48,
+   "end": 32.09,
+   "beat": 5
+  },
+  {
+   "w": "You",
+   "start": 32.11,
+   "end": 32.252,
+   "beat": 5
+  },
+  {
+   "w": "get",
+   "start": 32.272,
+   "end": 32.412,
+   "beat": 5
+  },
+  {
+   "w": "Christmas",
+   "start": 32.432,
+   "end": 32.892,
+   "beat": 5
+  },
+  {
+   "w": "Eve",
+   "start": 32.912,
+   "end": 33.1,
+   "beat": 5
+  },
+  {
+   "w": "back.",
+   "start": 33.12,
+   "end": 33.99,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 34.01,
+   "end": 34.134,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 34.154,
+   "end": 34.98,
+   "beat": 6
+  },
+  {
+   "w": "say",
+   "start": 35.0,
+   "end": 35.174,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 35.194,
+   "end": 35.414,
+   "beat": 6
+  },
+  {
+   "w": "last",
+   "start": 35.434,
+   "end": 35.654,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 35.674,
+   "end": 35.974,
+   "beat": 6
+  },
+  {
+   "w": "out",
+   "start": 35.994,
+   "end": 36.134,
+   "beat": 6
+  },
+  {
+   "w": "loud,",
+   "start": 36.154,
+   "end": 36.694,
+   "beat": 6
+  },
+  {
+   "w": "or",
+   "start": 36.714,
+   "end": 36.934,
+   "beat": 6
+  },
+  {
+   "w": "every",
+   "start": 36.954,
+   "end": 37.174,
+   "beat": 6
+  },
+  {
+   "w": "day",
+   "start": 37.194,
+   "end": 37.494,
+   "beat": 6
+  },
+  {
+   "w": "becomes",
+   "start": 37.514,
+   "end": 37.814,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 37.834,
+   "end": 37.974,
+   "beat": 6
+  },
+  {
+   "w": "last",
+   "start": 37.994,
+   "end": 38.205,
+   "beat": 6
+  },
+  {
+   "w": "day.",
+   "start": 38.225,
+   "end": 38.94,
+   "beat": 6
+  },
+  {
+   "w": "When",
+   "start": 38.96,
+   "end": 39.174,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.194,
+   "end": 39.334,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 39.354,
+   "end": 39.494,
+   "beat": 7
+  },
+  {
+   "w": "last",
+   "start": 39.514,
+   "end": 39.734,
+   "beat": 7
+  },
+  {
+   "w": "order",
+   "start": 39.754,
+   "end": 40.054,
+   "beat": 7
+  },
+  {
+   "w": "date",
+   "start": 40.074,
+   "end": 40.384,
+   "beat": 7
+  },
+  {
+   "w": "this",
+   "start": 40.404,
+   "end": 40.534,
+   "beat": 7
+  },
+  {
+   "w": "year?",
+   "start": 40.554,
+   "end": 41.04,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 41.06,
+   "end": 41.191,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.211,
+   "end": 41.331,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 41.32,
+   "end": 41.591,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 41.611,
+   "end": 42.16,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 42.18,
+   "end": 42.791,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 42.811,
+   "end": 42.951,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 42.971,
+   "end": 43.271,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 43.291,
+   "end": 43.94,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.96,
+   "end": 44.151,
+   "beat": 7
+  },
+  {
+   "w": "menu",
+   "start": 44.171,
+   "end": 44.551,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 44.571,
+   "end": 44.711,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 44.731,
+   "end": 44.851,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 44.851,
+   "end": 45.36,
+   "beat": 7
+  },
+  {
+   "w": "where",
+   "start": 45.38,
+   "end": 45.591,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 45.611,
+   "end": 46.071,
+   "beat": 7
+  },
+  {
+   "w": "choose",
+   "start": 46.091,
+   "end": 46.391,
+   "beat": 7
+  },
+  {
+   "w": "what",
+   "start": 46.411,
+   "end": 46.551,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 46.571,
+   "end": 46.711,
+   "beat": 7
+  },
+  {
+   "w": "want",
+   "start": 46.731,
+   "end": 47.066,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.086,
+   "end": 47.206,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 47.211,
+   "end": 47.331,
+   "beat": 7
+  },
+  {
+   "w": "pickup",
+   "start": 47.31,
+   "end": 47.725,
+   "beat": 7
+  },
+  {
+   "w": "day,",
+   "start": 47.745,
+   "end": 48.23,
+   "beat": 7
+  },
+  {
+   "w": "each",
+   "start": 48.25,
+   "end": 48.586,
+   "beat": 7
+  },
+  {
+   "w": "order",
+   "start": 48.606,
+   "end": 48.906,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 48.926,
+   "end": 49.066,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 49.086,
+   "end": 49.226,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 49.246,
+   "end": 49.386,
+   "beat": 7
+  },
+  {
+   "w": "phone,",
+   "start": 49.406,
+   "end": 49.87,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 49.89,
+   "end": 50.106,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 50.126,
+   "end": 50.43,
+   "beat": 7
+  },
+  {
+   "w": "enquiry,",
+   "start": 50.45,
+   "end": 51.16,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 51.18,
+   "end": 51.626,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 51.646,
+   "end": 51.786,
+   "beat": 7
+  },
+  {
+   "w": "invoice",
+   "start": 51.806,
+   "end": 52.346,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 52.366,
+   "end": 52.506,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 52.526,
+   "end": 52.826,
+   "beat": 7
+  },
+  {
+   "w": "card",
+   "start": 52.846,
+   "end": 53.146,
+   "beat": 7
+  },
+  {
+   "w": "per",
+   "start": 53.166,
+   "end": 53.386,
+   "beat": 7
+  },
+  {
+   "w": "customer,",
+   "start": 53.406,
+   "end": 53.99,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 54.01,
+   "end": 54.186,
+   "beat": 7
+  },
+  {
+   "w": "reminders",
+   "start": 54.206,
+   "end": 54.74,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 54.76,
+   "end": 54.88,
+   "beat": 7
+  },
+  {
+   "w": "follow",
+   "start": 54.86,
+   "end": 55.05,
+   "beat": 7
+  },
+  {
+   "w": "up.",
+   "start": 55.07,
+   "end": 55.78,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 55.8,
+   "end": 57.0,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.95
+  },
+  {
+   "i": 1,
+   "start": 6.95,
+   "word0": 18,
+   "v": {},
+   "end": 12.48
+  },
+  {
+   "i": 2,
+   "start": 12.48,
+   "word0": 36,
+   "v": {},
+   "end": 19.21
+  },
+  {
+   "i": 3,
+   "start": 19.21,
+   "word0": 54,
+   "v": {},
+   "end": 24.31
+  },
+  {
+   "i": 4,
+   "start": 24.31,
+   "word0": 70,
+   "v": {},
+   "end": 28.64
+  },
+  {
+   "i": 5,
+   "start": 28.64,
+   "word0": 84,
+   "v": {},
+   "end": 34.01
+  },
+  {
+   "i": 6,
+   "start": 34.01,
+   "word0": 100,
+   "v": {},
+   "end": 38.96
+  },
+  {
+   "i": 7,
+   "start": 38.96,
+   "word0": 115,
+   "v": {},
+   "end": 57.48
+  }
+ ],
+ "hook": "You make holiday wreaths in your garage. On December twenty third, twenty messages: can I still get one?",
+ "series": "Zero to found",
+ "title": "Can I still get one?",
+ "end": {}
+}

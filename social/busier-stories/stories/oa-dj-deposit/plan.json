@@ -1,0 +1,136 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I am a DJ for weddings and parties. People book a date, then cancel a month before."
+    },
+    {
+     "at": "@b0:Should",
+     "side": "in",
+     "text": "Should I ask for a deposit?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: no deposit.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Friendly",
+        "at": "@b2:Friendly"
+       }
+      ],
+      "cons": [
+       {
+        "text": "a cancelled Saturday in June is hard to fill",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: full payment when they book.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Safe",
+        "at": "@b3:Safe"
+       }
+      ],
+      "cons": [
+       {
+        "text": "it scares off people who are still deciding",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: a deposit to hold the date.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Part of the price",
+        "at": "@b4:Part"
+       },
+       {
+        "text": "in writing",
+        "at": "@b4:in"
+       },
+       {
+        "text": "with what happens if they cancel",
+        "at": "@b4:with"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then a booking is a promise on both sides. Your Saturday is held, and so is theirs."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@real",
+   "key": [
+    "real"
+   ],
+   "size": 76,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@quotes",
+     "to": "@phone"
+    },
+    {
+     "from": "@and#2",
+     "to": "@customer"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

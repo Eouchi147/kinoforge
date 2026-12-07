@@ -1,0 +1,136 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I run a pizzeria. Most orders come through delivery apps, and they take a big cut."
+    },
+    {
+     "at": "@b0:Should",
+     "side": "in",
+     "text": "Should I leave them?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: stay on the apps for everything.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Easy",
+        "at": "@b2:Easy"
+       }
+      ],
+      "cons": [
+       {
+        "text": "you pay the cut on your regulars too, every single time",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: leave the apps.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "You keep it all",
+        "at": "@b3:You"
+       }
+      ],
+      "cons": [
+       {
+        "text": "new customers who only look there stop finding you",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: let the apps find new people, and give regulars a better way.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Your own order page",
+        "at": "@b4:Your"
+       },
+       {
+        "text": "for pickup",
+        "at": "@b4:for"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then the app brings new faces. And a card in every box points the regulars to your own page."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@pay",
+   "to": "@have",
+   "key": [
+    "new"
+   ],
+   "size": 80,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@website"
+    },
+    {
+     "from": "@orders",
+     "to": "@pickup"
+    },
+    {
+     "from": "@and",
+     "to": "@confirm"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

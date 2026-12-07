@@ -1,0 +1,1039 @@
+{
+ "duration": 60.17,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "look",
+   "start": 0.46,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "after",
+   "start": 0.7,
+   "end": 0.85,
+   "beat": 0
+  },
+  {
+   "w": "cats",
+   "start": 0.87,
+   "end": 1.29,
+   "beat": 0
+  },
+  {
+   "w": "while",
+   "start": 1.31,
+   "end": 1.465,
+   "beat": 0
+  },
+  {
+   "w": "their",
+   "start": 1.485,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "owners",
+   "start": 1.66,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "travel.",
+   "start": 2.06,
+   "end": 2.71,
+   "beat": 0
+  },
+  {
+   "w": "A",
+   "start": 2.73,
+   "end": 2.85,
+   "beat": 0
+  },
+  {
+   "w": "new",
+   "start": 2.86,
+   "end": 3.0,
+   "beat": 0
+  },
+  {
+   "w": "client",
+   "start": 3.02,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "has",
+   "start": 3.5,
+   "end": 3.62,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 3.64,
+   "end": 3.76,
+   "beat": 0
+  },
+  {
+   "w": "hand",
+   "start": 3.74,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "you",
+   "start": 3.98,
+   "end": 4.105,
+   "beat": 0
+  },
+  {
+   "w": "their",
+   "start": 4.125,
+   "end": 4.28,
+   "beat": 0
+  },
+  {
+   "w": "keys.",
+   "start": 4.3,
+   "end": 5.15,
+   "beat": 0
+  },
+  {
+   "w": "And",
+   "start": 5.17,
+   "end": 5.4,
+   "beat": 0
+  },
+  {
+   "w": "their",
+   "start": 5.42,
+   "end": 5.64,
+   "beat": 0
+  },
+  {
+   "w": "cat.",
+   "start": 5.66,
+   "end": 6.69,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 6.71,
+   "end": 6.86,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 6.88,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.01,
+   "end": 7.13,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 7.135,
+   "end": 7.79,
+   "beat": 1
+  },
+  {
+   "w": "Nobody",
+   "start": 7.81,
+   "end": 8.2,
+   "beat": 1
+  },
+  {
+   "w": "worries",
+   "start": 8.22,
+   "end": 8.52,
+   "beat": 1
+  },
+  {
+   "w": "about",
+   "start": 8.54,
+   "end": 8.7,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 8.72,
+   "end": 8.9,
+   "beat": 1
+  },
+  {
+   "w": "feeding.",
+   "start": 8.92,
+   "end": 9.55,
+   "beat": 1
+  },
+  {
+   "w": "They",
+   "start": 9.57,
+   "end": 9.849,
+   "beat": 1
+  },
+  {
+   "w": "worry",
+   "start": 9.869,
+   "end": 10.154,
+   "beat": 1
+  },
+  {
+   "w": "about",
+   "start": 10.174,
+   "end": 10.329,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 10.349,
+   "end": 10.489,
+   "beat": 1
+  },
+  {
+   "w": "stranger.",
+   "start": 10.509,
+   "end": 11.27,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 11.29,
+   "end": 11.449,
+   "beat": 2
+  },
+  {
+   "w": "make",
+   "start": 11.469,
+   "end": 11.689,
+   "beat": 2
+  },
+  {
+   "w": "trust",
+   "start": 11.709,
+   "end": 12.089,
+   "beat": 2
+  },
+  {
+   "w": "easy",
+   "start": 12.109,
+   "end": 12.409,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 12.429,
+   "end": 12.549,
+   "beat": 2
+  },
+  {
+   "w": "see.",
+   "start": 12.535,
+   "end": 13.0,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 13.02,
+   "end": 13.63,
+   "beat": 2
+  },
+  {
+   "w": "meet",
+   "start": 13.65,
+   "end": 14.169,
+   "beat": 2
+  },
+  {
+   "w": "first.",
+   "start": 14.189,
+   "end": 14.84,
+   "beat": 2
+  },
+  {
+   "w": "Ten",
+   "start": 14.86,
+   "end": 15.129,
+   "beat": 2
+  },
+  {
+   "w": "minutes,",
+   "start": 15.149,
+   "end": 15.64,
+   "beat": 2
+  },
+  {
+   "w": "before",
+   "start": 15.66,
+   "end": 15.849,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 15.869,
+   "end": 16.01,
+   "beat": 2
+  },
+  {
+   "w": "first",
+   "start": 16.03,
+   "end": 16.26,
+   "beat": 2
+  },
+  {
+   "w": "booking.",
+   "start": 16.28,
+   "end": 16.94,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 16.96,
+   "end": 17.08,
+   "beat": 2
+  },
+  {
+   "w": "cat",
+   "start": 17.069,
+   "end": 17.369,
+   "beat": 2
+  },
+  {
+   "w": "decides",
+   "start": 17.389,
+   "end": 17.769,
+   "beat": 2
+  },
+  {
+   "w": "too.",
+   "start": 17.789,
+   "end": 18.48,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 18.5,
+   "end": 19.11,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 19.13,
+   "end": 19.25,
+   "beat": 3
+  },
+  {
+   "w": "written",
+   "start": 19.223,
+   "end": 19.603,
+   "beat": 3
+  },
+  {
+   "w": "checklist.",
+   "start": 19.623,
+   "end": 20.48,
+   "beat": 3
+  },
+  {
+   "w": "Food,",
+   "start": 20.5,
+   "end": 21.04,
+   "beat": 3
+  },
+  {
+   "w": "water,",
+   "start": 21.06,
+   "end": 21.72,
+   "beat": 3
+  },
+  {
+   "w": "litter,",
+   "start": 21.74,
+   "end": 22.46,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 22.48,
+   "end": 22.6,
+   "beat": 3
+  },
+  {
+   "w": "plant",
+   "start": 22.583,
+   "end": 22.883,
+   "beat": 3
+  },
+  {
+   "w": "by",
+   "start": 22.903,
+   "end": 23.023,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 23.018,
+   "end": 23.138,
+   "beat": 3
+  },
+  {
+   "w": "window.",
+   "start": 23.143,
+   "end": 23.85,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 23.87,
+   "end": 24.52,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 24.54,
+   "end": 24.69,
+   "beat": 4
+  },
+  {
+   "w": "photo",
+   "start": 24.71,
+   "end": 25.043,
+   "beat": 4
+  },
+  {
+   "w": "after",
+   "start": 25.063,
+   "end": 25.363,
+   "beat": 4
+  },
+  {
+   "w": "every",
+   "start": 25.383,
+   "end": 25.603,
+   "beat": 4
+  },
+  {
+   "w": "visit.",
+   "start": 25.623,
+   "end": 26.24,
+   "beat": 4
+  },
+  {
+   "w": "One",
+   "start": 26.26,
+   "end": 26.563,
+   "beat": 4
+  },
+  {
+   "w": "picture.",
+   "start": 26.583,
+   "end": 27.28,
+   "beat": 4
+  },
+  {
+   "w": "A",
+   "start": 27.3,
+   "end": 27.49,
+   "beat": 4
+  },
+  {
+   "w": "full",
+   "start": 27.51,
+   "end": 27.683,
+   "beat": 4
+  },
+  {
+   "w": "bowl,",
+   "start": 27.703,
+   "end": 28.29,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 28.31,
+   "end": 28.563,
+   "beat": 4
+  },
+  {
+   "w": "calm",
+   "start": 28.583,
+   "end": 28.883,
+   "beat": 4
+  },
+  {
+   "w": "cat.",
+   "start": 28.903,
+   "end": 29.5,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 29.52,
+   "end": 29.763,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 29.783,
+   "end": 29.923,
+   "beat": 5
+  },
+  {
+   "w": "owner",
+   "start": 29.943,
+   "end": 30.243,
+   "beat": 5
+  },
+  {
+   "w": "relaxes",
+   "start": 30.263,
+   "end": 30.723,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 30.743,
+   "end": 30.883,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 30.903,
+   "end": 31.06,
+   "beat": 5
+  },
+  {
+   "w": "beach.",
+   "start": 31.08,
+   "end": 31.59,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 31.61,
+   "end": 31.73,
+   "beat": 5
+  },
+  {
+   "w": "books",
+   "start": 31.71,
+   "end": 32.083,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 32.103,
+   "end": 32.243,
+   "beat": 5
+  },
+  {
+   "w": "again",
+   "start": 32.263,
+   "end": 32.483,
+   "beat": 5
+  },
+  {
+   "w": "before",
+   "start": 32.503,
+   "end": 32.705,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 32.725,
+   "end": 32.845,
+   "beat": 5
+  },
+  {
+   "w": "flight",
+   "start": 32.85,
+   "end": 33.19,
+   "beat": 5
+  },
+  {
+   "w": "home.",
+   "start": 33.21,
+   "end": 33.86,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 33.88,
+   "end": 34.003,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 34.023,
+   "end": 35.0,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 35.02,
+   "end": 35.363,
+   "beat": 6
+  },
+  {
+   "w": "do",
+   "start": 35.383,
+   "end": 35.523,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 35.543,
+   "end": 35.8,
+   "beat": 6
+  },
+  {
+   "w": "pay",
+   "start": 35.82,
+   "end": 36.003,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 36.023,
+   "end": 36.163,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 36.183,
+   "end": 36.33,
+   "beat": 6
+  },
+  {
+   "w": "feeding.",
+   "start": 36.35,
+   "end": 37.06,
+   "beat": 6
+  },
+  {
+   "w": "They",
+   "start": 37.08,
+   "end": 37.228,
+   "beat": 6
+  },
+  {
+   "w": "pay",
+   "start": 37.248,
+   "end": 37.468,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 37.488,
+   "end": 37.628,
+   "beat": 6
+  },
+  {
+   "w": "stop",
+   "start": 37.648,
+   "end": 37.948,
+   "beat": 6
+  },
+  {
+   "w": "worrying.",
+   "start": 37.968,
+   "end": 38.99,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 39.01,
+   "end": 39.148,
+   "beat": 7
+  },
+  {
+   "w": "would",
+   "start": 39.168,
+   "end": 39.308,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.328,
+   "end": 39.448,
+   "beat": 7
+  },
+  {
+   "w": "nervous",
+   "start": 39.408,
+   "end": 39.868,
+   "beat": 7
+  },
+  {
+   "w": "owner",
+   "start": 39.888,
+   "end": 40.188,
+   "beat": 7
+  },
+  {
+   "w": "want",
+   "start": 40.208,
+   "end": 40.348,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 40.368,
+   "end": 40.508,
+   "beat": 7
+  },
+  {
+   "w": "see",
+   "start": 40.528,
+   "end": 40.648,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 40.665,
+   "end": 40.795,
+   "beat": 7
+  },
+  {
+   "w": "you?",
+   "start": 40.815,
+   "end": 41.44,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 41.46,
+   "end": 41.58,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.568,
+   "end": 41.688,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 41.648,
+   "end": 41.948,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 41.968,
+   "end": 42.45,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 42.47,
+   "end": 43.148,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 43.168,
+   "end": 43.308,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 43.328,
+   "end": 43.548,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 43.568,
+   "end": 44.28,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 44.3,
+   "end": 44.446,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 44.466,
+   "end": 44.926,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 44.946,
+   "end": 45.166,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 45.186,
+   "end": 45.326,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 45.346,
+   "end": 45.73,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 45.75,
+   "end": 45.886,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 45.906,
+   "end": 46.126,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 46.146,
+   "end": 46.89,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.91,
+   "end": 47.11,
+   "beat": 7
+  },
+  {
+   "w": "photos",
+   "start": 47.13,
+   "end": 47.646,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.666,
+   "end": 47.806,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.826,
+   "end": 47.966,
+   "beat": 7
+  },
+  {
+   "w": "words,",
+   "start": 47.986,
+   "end": 48.82,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 48.84,
+   "end": 48.96,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 48.946,
+   "end": 49.326,
+   "beat": 7
+  },
+  {
+   "w": "page",
+   "start": 49.346,
+   "end": 49.566,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 49.586,
+   "end": 49.726,
+   "beat": 7
+  },
+  {
+   "w": "it",
+   "start": 49.746,
+   "end": 49.89,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 49.91,
+   "end": 50.046,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 50.066,
+   "end": 50.206,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 50.226,
+   "end": 50.446,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 50.466,
+   "end": 50.846,
+   "beat": 7
+  },
+  {
+   "w": "times,",
+   "start": 50.866,
+   "end": 51.74,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 51.76,
+   "end": 52.035,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 52.055,
+   "end": 52.28,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 52.3,
+   "end": 52.755,
+   "beat": 7
+  },
+  {
+   "w": "who",
+   "start": 52.775,
+   "end": 52.915,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 52.935,
+   "end": 53.475,
+   "beat": 7
+  },
+  {
+   "w": "asked",
+   "start": 53.495,
+   "end": 53.73,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 53.75,
+   "end": 53.875,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 53.895,
+   "end": 54.015,
+   "beat": 7
+  },
+  {
+   "w": "review",
+   "start": 53.975,
+   "end": 54.435,
+   "beat": 7
+  },
+  {
+   "w": "after",
+   "start": 54.455,
+   "end": 54.66,
+   "beat": 7
+  },
+  {
+   "w": "their",
+   "start": 54.68,
+   "end": 54.835,
+   "beat": 7
+  },
+  {
+   "w": "appointment.",
+   "start": 54.855,
+   "end": 55.74,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 55.76,
+   "end": 56.96,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.71
+  },
+  {
+   "i": 1,
+   "start": 6.71,
+   "word0": 20,
+   "v": {},
+   "end": 11.29
+  },
+  {
+   "i": 2,
+   "start": 11.29,
+   "word0": 34,
+   "v": {},
+   "end": 18.5
+  },
+  {
+   "i": 3,
+   "start": 18.5,
+   "word0": 53,
+   "v": {},
+   "end": 23.87
+  },
+  {
+   "i": 4,
+   "start": 23.87,
+   "word0": 65,
+   "v": {},
+   "end": 29.52
+  },
+  {
+   "i": 5,
+   "start": 29.52,
+   "word0": 79,
+   "v": {},
+   "end": 33.88
+  },
+  {
+   "i": 6,
+   "start": 33.88,
+   "word0": 94,
+   "v": {},
+   "end": 39.01
+  },
+  {
+   "i": 7,
+   "start": 39.01,
+   "word0": 108,
+   "v": {},
+   "end": 57.37
+  }
+ ],
+ "hook": "You look after cats while their owners travel. A new client has to hand you their keys. And their cat.",
+ "series": "Zero to found",
+ "title": "Keys to a stranger",
+ "end": {}
+}
