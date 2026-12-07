@@ -1,8 +1,9 @@
 {
  "cap": 0.6,
- "total": 0.04072,
+ "total": 0.04603,
  "by_seat": {
-  "voice": 0.04072
+  "voice": 0.04072,
+  "ears": 0.00531
  },
  "calls": [
   {
@@ -103,6 +104,33 @@
    "s": 1.6,
    "ok": true,
    "note": "estimated from characters"
+  },
+  {
+   "seat": "ears",
+   "model": "meta/muse-ember",
+   "task": "listen to the mix",
+   "usd": 0,
+   "s": 6.0,
+   "ok": false,
+   "note": "ValueError"
+  },
+  {
+   "seat": "ears",
+   "model": "xiaomi/mimo-v2.6-pro",
+   "task": "listen to the mix",
+   "usd": 0,
+   "s": 29.9,
+   "ok": false,
+   "note": "ValueError"
+  },
+  {
+   "seat": "ears",
+   "model": "google/gemini-3.8-flash",
+   "task": "listen to the mix",
+   "usd": 0.005306,
+   "s": 9.3,
+   "ok": true,
+   "note": null
   }
  ]
 }
