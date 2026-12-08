@@ -69,12 +69,12 @@
   {
    "kind": "bars",
    "beat": 4,
-   "at": "@6.1%",
+   "at": "@Two",
    "wide": true,
    "max": 25,
    "items": [
     {
-     "at": "@6.1%",
+     "at": "@Two",
      "value": 6.1,
      "num": "6.1%",
      "dp": 1,
@@ -82,7 +82,7 @@
      "to": "@earlier"
     },
     {
-     "at": "@6.1%",
+     "at": "@earlier",
      "value": 19.2,
      "num": "19.2%",
      "dp": 1,
@@ -96,7 +96,7 @@
    "beat": 4,
    "from": "@It#2",
    "to": "@tripled",
-   "at": "@It#2",
+   "at": "@tripled",
    "key": [
     "tripled"
    ],

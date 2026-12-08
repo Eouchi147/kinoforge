@@ -3640,7 +3640,7 @@ function siteMusic(st, t, th) {
   const bk = fixK(st, 'booking');
   const ok = st.openT != null ? E.inOut(clamp(st.openT / 0.6)) : (bk > 0 ? 1 : 0);
   if (ok > 0) {
-    const sy = lerp(880, 120, ok);
+    const sy = lerp(880, 90, ok);
     c.save(); c.globalAlpha *= 0.35 * ok; c.fillStyle = '#000000'; c.fillRect(0, 0, W, 1000); c.restore();
     fillRR(0, sy, W, 900, 30, '#ffffff');
     both(bk, () => {

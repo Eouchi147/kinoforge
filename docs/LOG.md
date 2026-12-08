@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 8 Dec 2026
+- 04:17 Busier stories: batch 10 fixes from the render sheets: mf-ai-most bars start at "Two" so both counts finish before "It tripled"; fw-music-lessons booking sheet rises to y 90 so it no longer slices the school name. Re-render by dispatch. Free runners.
 - 03:49 Busier stories: series batch 10 directed (10 episodes; takes picked by word check; new explain scenes: pottery studio and bike garage openers, gift and ask panels, garden centre and music school sites); every beat checked as local stills; render by workflow dispatch. Free runners.
 - 03:32 Busier stories: series batch 10 scripts to the voice lane (10 episodes, the last of the six months; facts: StatCan landline 2021, StatCan AI use Q2 2026, StatCan sell or transfer Q3 2026, CIRA Internet Trends 2026). Free voices.
 - 02:20 Busier stories: series batch 9 rendered and checked (run 47965731836, a fresh dispatch: the push run 47900177937 sat queued 6 h and the verify run hit startup_failure); 10 page copies, every scene's middle and end frame read; page https://claude.ai/artifact/2aXWEcJJGntRfFnQB3g13T; LEDGER rows rendered. 168 videos. Free runners.
