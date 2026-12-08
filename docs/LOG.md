@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 8 Dec 2026
+- 02:20 Busier stories: series batch 9 rendered and checked (run 47965731836, a fresh dispatch: the push run 47900177937 sat queued 6 h and the verify run hit startup_failure); 10 page copies, every scene's middle and end frame read; page https://claude.ai/artifact/2aXWEcJJGntRfFnQB3g13T; LEDGER rows rendered. 168 videos. Free runners.
+
 ## 7 Dec 2026
 - 19:19 Busier stories: render queue series9-4 (oa-cell-number oa-gym-posting). Free runners.
 - 19:19 Busier stories: render queue series9-3 (bn-70-percent bn-78-percent). Free runners.
