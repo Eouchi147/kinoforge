@@ -1,0 +1,41 @@
+{
+ "id": "fw-music-lessons",
+ "title": "Thirty dollars for what?",
+ "hook": "This music school has patient, brilliant teachers. Its website scares beginners away. Three fixes.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This music school has patient, brilliant teachers. Its website scares beginners away. // Three fixes."
+  },
+  {
+   "say": "Problem one. Lessons: {$30|thirty dollars}. // For half an hour? An hour?"
+  },
+  {
+   "say": "Fix: the price, the length, and what is included. In one line."
+  },
+  {
+   "say": "Problem two. Nothing for a first timer. // Do I need my own guitar? What do I bring?"
+  },
+  {
+   "say": "Fix: a short section about the first lesson. What to bring. Where to park. How long it lasts."
+  },
+  {
+   "say": "Problem three. Book a trial opens a page with another company's name on it. // Is this a scam?"
+  },
+  {
+   "say": "Fix: booking on your own page, under your own name."
+  },
+  {
+   "say": "The lesson: a beginner is nervous. Answer the questions they are too shy to ask."
+  },
+  {
+   "say": "Would a nervous beginner book on your website? For a music school, Busier is one system: a website built for you, with your services, your photos and your words, and online booking with your real open times, with a confirmation email to your customer when they give their email address. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

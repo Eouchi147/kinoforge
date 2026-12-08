@@ -1,0 +1,40 @@
+{
+ "id": "bn-59-percent",
+ "title": "Proof you are real",
+ "hook": "Here is a number every owner should know. {59%|Fifty nine percent.}",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www.cira.ca/uploads/2026/07/2026-Internet-Trends-by-CIRA_Full-survey-results.pdf"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // {59%|Fifty nine percent.}"
+  },
+  {
+   "say": "In {2026|twenty twenty six}, that is how many Canadian internet users said they are more likely to do business with a company that has a website. From a survey done for CIRA, the group that manages {.ca|dot C A} addresses."
+  },
+  {
+   "say": "And about one in three, {34%|thirty four percent}, said they do not trust a business without one."
+  },
+  {
+   "say": "So think about a business that lives only on social media. Or only on a phone number passed around."
+  },
+  {
+   "say": "A website is not decoration. It is where people go to check that you are real."
+  },
+  {
+   "say": "Your name. What you do. Where. How to reach you. Even one page can carry that."
+  },
+  {
+   "say": "The lesson: for many customers, no website means no proof. Give them the proof."
+  },
+  {
+   "say": "What does a stranger find when they look you up? For a local business, Busier is one system: a website built for you, with your services, your photos and your words, and your website hosted and looked after. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

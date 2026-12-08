@@ -1,0 +1,43 @@
+{
+ "id": "mf-landline",
+ "title": "Everyone has a landline",
+ "hook": "Myth or fact? Most Canadian homes still have a landline.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www.statcan.gc.ca/o1/en/plus/5289-landline-use-decreases-amid-growing-cellphone-ownership"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most Canadian homes still have a landline."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In {2021|twenty twenty one}, {47.4%|forty seven point four percent} of Canadian households had a landline, according to Statistics Canada. In {2017|twenty seventeen}, it was almost two in three."
+  },
+  {
+   "say": "More than half, {52.2%|fifty two point two percent}, had cellphones only."
+  },
+  {
+   "say": "So your customer calls you from a parking lot. Between two errands. With one hand free."
+  },
+  {
+   "say": "If nobody answers, they do not wait by the phone. // They call the next name."
+  },
+  {
+   "say": "The lesson: people call from anywhere now. Be there when they do."
+  },
+  {
+   "say": "Who answers when they call you? For a local business, Busier is one system: an AI receptionist that answers every call, day and night, and a website built for you, fast on phones. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

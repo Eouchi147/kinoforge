@@ -1,0 +1,40 @@
+{
+ "id": "bn-one-in-five",
+ "title": "One in five",
+ "hook": "Here is a number every owner should know. One in five.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "By the numbers",
+ "example": false,
+ "sources": [
+  "https://www.statcan.gc.ca/o1/en/plus/9331-one-five-canadian-businesses-intends-sell-or-transfer-how-many-will-change-hands"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Here is a number every owner should know. // One in five."
+  },
+  {
+   "say": "In {2026|twenty twenty six}, that is how many Canadian businesses said they plan to sell or hand over the business within ten years, according to Statistics Canada. {20.3%|Twenty point three percent.}"
+  },
+  {
+   "say": "And of those, only half expect to find a qualified buyer."
+  },
+  {
+   "say": "So what does a buyer pay for? Not the owner's memory. // What keeps running without them."
+  },
+  {
+   "say": "A customer list. Reviews. A website. Bookings in a calendar, not in one person's head."
+  },
+  {
+   "say": "Build that, and the business is easier to sell. // And easier to run on a Tuesday, if you never sell."
+  },
+  {
+   "say": "The lesson: a business worth buying runs without you. Build it that way now."
+  },
+  {
+   "say": "Could your business run a week without you? For a local business, Busier is one system, built and run for you: your website hosted and looked after, and every enquiry, booking and invoice on one card per customer. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

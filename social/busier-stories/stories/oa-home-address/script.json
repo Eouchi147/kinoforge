@@ -1,0 +1,38 @@
+{
+ "id": "oa-home-address",
+ "title": "My home address",
+ "hook": "An owner asks: I do alterations from home. Should my home address be on my website? It feels like a lot.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Owner asks",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "An owner asks: I do alterations from home. Should my home address be on my website? // It feels like a lot."
+  },
+  {
+   "say": "Good question. Here are your three options."
+  },
+  {
+   "say": "Option one: the full address, on every page. Easy to find. But so is your front door, at any hour."
+  },
+  {
+   "say": "Option two: no address at all. Private. But search cannot place you, and customers wonder if you are real."
+  },
+  {
+   "say": "Option three: show your area, not your street. On your page and on your profile. The exact address goes out with each confirmed booking."
+  },
+  {
+   "say": "Then people nearby find you. And only the ones with an appointment knock on your door."
+  },
+  {
+   "say": "The lesson: be easy to find, and open your door by appointment."
+  },
+  {
+   "say": "What should we answer next? For an alterations business, Busier is one system: your Google Business Profile completed, with services, hours, areas and photos, and online booking with your real open times, with a confirmation email to your customer when they give their email address. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

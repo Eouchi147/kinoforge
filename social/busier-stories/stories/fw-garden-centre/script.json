@@ -1,0 +1,41 @@
+{
+ "id": "fw-garden-centre",
+ "title": "A locked gate",
+ "hook": "This garden centre has the best plants in town. Its website sends people to a locked gate. Three fixes.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Fix this website",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "This garden centre has the best plants in town. Its website sends people to a locked gate. // Three fixes."
+  },
+  {
+   "say": "Problem one. The holiday hours are nowhere. // People drive over on Boxing Day, and the gate is shut."
+  },
+  {
+   "say": "Fix: holiday hours at the top of the page, and on your Google profile, the day you decide them."
+  },
+  {
+   "say": "Problem two. The page still shows the poinsettias. // They sold out last week."
+  },
+  {
+   "say": "Fix: take sold out items off the page, or mark them sold out."
+  },
+  {
+   "say": "Problem three. Fourteen buttons on the first screen. // Where do you even tap?"
+  },
+  {
+   "say": "Fix: two buttons. Hours and directions. What is in stock."
+  },
+  {
+   "say": "The lesson: an out of date website costs your customer a trip. They remember that."
+  },
+  {
+   "say": "Do your holiday hours show online? For a garden centre, Busier is one system: your own website, where you change your hours, services, prices and photos yourself, any time, and your Google Business Profile completed, with services, hours, areas and photos. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

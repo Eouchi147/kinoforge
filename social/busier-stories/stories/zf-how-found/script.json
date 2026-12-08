@@ -1,0 +1,38 @@
+{
+ "id": "zf-how-found",
+ "title": "How did you find me?",
+ "hook": "You fix bikes in your garage. Customers keep coming. You have no idea where from.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You fix bikes in your garage. Customers keep coming. // You have no idea where from."
+  },
+  {
+   "say": "Here is the thing. Your name is in five places. Some bring work every week. Some bring nothing. // And you cannot tell which."
+  },
+  {
+   "say": "So ask. One: ask every new customer the same question. How did you find me?"
+  },
+  {
+   "say": "Two: write the answer down, next to their name. Not in your head."
+  },
+  {
+   "say": "Three: once a month, count. Then spend your time where your customers come from."
+  },
+  {
+   "say": "Now you stop guessing. And the place that sends you nothing stops eating your evenings."
+  },
+  {
+   "say": "The lesson: your customers already know what works. Ask them."
+  },
+  {
+   "say": "Where do your customers find you? For a side hustle, Busier is one system: a website built for you, where every request is saved and sent to you, and every enquiry, booking and invoice on one card per customer, with reminders to follow up. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

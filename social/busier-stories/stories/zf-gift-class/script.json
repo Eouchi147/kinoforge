@@ -1,0 +1,38 @@
+{
+ "id": "zf-gift-class",
+ "title": "Can I give it as a gift?",
+ "hook": "You teach pottery in your basement studio. In December, the same message, again and again: can I give a class as a gift?",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Zero to found",
+ "example": true,
+ "sources": [],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "You teach pottery in your basement studio. In December, the same message, again and again: // can I give a class as a gift?"
+  },
+  {
+   "say": "Here is the thing. A gift is a sale you did not have to look for. But a vague promise in a card helps nobody."
+  },
+  {
+   "say": "So make it a real gift. One: a gift note with a name and a code. Something to put under the tree."
+  },
+  {
+   "say": "Two: a date range. Classes from January to April. No forever promises."
+  },
+  {
+   "say": "Three: one page that says how to book with the code. The person who opens it books alone."
+  },
+  {
+   "say": "Now December brings you January students. And nobody has to call to ask how it works."
+  },
+  {
+   "say": "The lesson: when people want to give your work as a gift, make it easy to give and easy to use."
+  },
+  {
+   "say": "Who would give your work as a gift? For a side hustle, Busier is one system: a website built for you, where you change your hours, services, prices and photos yourself, any time, and online booking with your real open times. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "mf-ai-most",
+ "title": "Everyone uses AI now",
+ "hook": "Myth or fact? Most Canadian businesses already use AI.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "Myth or fact",
+ "example": false,
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm"
+ ],
+ "note": "An invented example, marked Example on screen where a business is shown. Feature claims in the words of busier.ca (sovereign-studio site.config.js).",
+ "beats": [
+  {
+   "say": "Myth or fact? // Most Canadian businesses already use AI."
+  },
+  {
+   "say": "Take a second. // Guess."
+  },
+  {
+   "say": "Myth."
+  },
+  {
+   "say": "In the spring of {2026|twenty twenty six}, {19.2%|nineteen point two percent} of Canadian businesses said they had used AI to make their products or deliver their services in the past year, according to Statistics Canada."
+  },
+  {
+   "say": "Two years earlier, it was {6.1%|six point one percent}. // It tripled."
+  },
+  {
+   "say": "So you are not behind. But it is moving fast, and a lot of it is noise."
+  },
+  {
+   "say": "Do not start with the tool. Start with the job you hate. The call you miss at dinner. The same question, twenty times a week."
+  },
+  {
+   "say": "The lesson: buy AI for a problem you have, not for a trend you heard about."
+  },
+  {
+   "say": "Which job would you hand over first? For a local business, Busier is one system: an AI receptionist that answers every call, day and night, from your own information, and books the work. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
