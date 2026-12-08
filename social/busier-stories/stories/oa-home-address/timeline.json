@@ -1,0 +1,1057 @@
+{
+ "duration": 64.527,
+ "words": [
+  {
+   "w": "An",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "owner",
+   "start": 0.54,
+   "end": 0.89,
+   "beat": 0
+  },
+  {
+   "w": "asks:",
+   "start": 0.91,
+   "end": 1.61,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 1.63,
+   "end": 1.75,
+   "beat": 0
+  },
+  {
+   "w": "do",
+   "start": 1.74,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "w": "alterations",
+   "start": 1.98,
+   "end": 2.64,
+   "beat": 0
+  },
+  {
+   "w": "from",
+   "start": 2.66,
+   "end": 2.84,
+   "beat": 0
+  },
+  {
+   "w": "home.",
+   "start": 2.86,
+   "end": 3.49,
+   "beat": 0
+  },
+  {
+   "w": "Should",
+   "start": 3.51,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "my",
+   "start": 3.74,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "home",
+   "start": 3.9,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "address",
+   "start": 4.14,
+   "end": 4.54,
+   "beat": 0
+  },
+  {
+   "w": "be",
+   "start": 4.56,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 4.7,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "my",
+   "start": 4.86,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "website?",
+   "start": 5.02,
+   "end": 5.81,
+   "beat": 0
+  },
+  {
+   "w": "It",
+   "start": 5.83,
+   "end": 5.98,
+   "beat": 0
+  },
+  {
+   "w": "feels",
+   "start": 6.0,
+   "end": 6.2,
+   "beat": 0
+  },
+  {
+   "w": "like",
+   "start": 6.22,
+   "end": 6.36,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 6.38,
+   "end": 6.52,
+   "beat": 0
+  },
+  {
+   "w": "lot.",
+   "start": 6.54,
+   "end": 7.59,
+   "beat": 0
+  },
+  {
+   "w": "Good",
+   "start": 7.61,
+   "end": 7.99,
+   "beat": 1
+  },
+  {
+   "w": "question.",
+   "start": 8.01,
+   "end": 8.65,
+   "beat": 1
+  },
+  {
+   "w": "Here",
+   "start": 8.67,
+   "end": 8.88,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 8.9,
+   "end": 9.04,
+   "beat": 1
+  },
+  {
+   "w": "your",
+   "start": 9.06,
+   "end": 9.2,
+   "beat": 1
+  },
+  {
+   "w": "three",
+   "start": 9.22,
+   "end": 9.52,
+   "beat": 1
+  },
+  {
+   "w": "options.",
+   "start": 9.54,
+   "end": 10.67,
+   "beat": 1
+  },
+  {
+   "w": "Option",
+   "start": 10.69,
+   "end": 11.12,
+   "beat": 2
+  },
+  {
+   "w": "one:",
+   "start": 11.14,
+   "end": 11.66,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 11.68,
+   "end": 11.89,
+   "beat": 2
+  },
+  {
+   "w": "full",
+   "start": 11.91,
+   "end": 12.16,
+   "beat": 2
+  },
+  {
+   "w": "address,",
+   "start": 12.18,
+   "end": 12.8,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 12.82,
+   "end": 13.12,
+   "beat": 2
+  },
+  {
+   "w": "every",
+   "start": 13.14,
+   "end": 13.37,
+   "beat": 2
+  },
+  {
+   "w": "page.",
+   "start": 13.39,
+   "end": 14.08,
+   "beat": 2
+  },
+  {
+   "w": "Easy",
+   "start": 14.1,
+   "end": 14.47,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 14.49,
+   "end": 14.61,
+   "beat": 2
+  },
+  {
+   "w": "find.",
+   "start": 14.61,
+   "end": 15.16,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 15.18,
+   "end": 15.34,
+   "beat": 2
+  },
+  {
+   "w": "so",
+   "start": 15.36,
+   "end": 15.48,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 15.5,
+   "end": 15.64,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 15.66,
+   "end": 15.8,
+   "beat": 2
+  },
+  {
+   "w": "front",
+   "start": 15.82,
+   "end": 16.12,
+   "beat": 2
+  },
+  {
+   "w": "door,",
+   "start": 16.14,
+   "end": 16.52,
+   "beat": 2
+  },
+  {
+   "w": "at",
+   "start": 16.54,
+   "end": 16.68,
+   "beat": 2
+  },
+  {
+   "w": "any",
+   "start": 16.7,
+   "end": 16.94,
+   "beat": 2
+  },
+  {
+   "w": "hour.",
+   "start": 16.96,
+   "end": 17.87,
+   "beat": 2
+  },
+  {
+   "w": "Option",
+   "start": 17.89,
+   "end": 18.36,
+   "beat": 3
+  },
+  {
+   "w": "two:",
+   "start": 18.38,
+   "end": 18.89,
+   "beat": 3
+  },
+  {
+   "w": "no",
+   "start": 18.91,
+   "end": 19.16,
+   "beat": 3
+  },
+  {
+   "w": "address",
+   "start": 19.18,
+   "end": 19.695,
+   "beat": 3
+  },
+  {
+   "w": "at",
+   "start": 19.715,
+   "end": 19.835,
+   "beat": 3
+  },
+  {
+   "w": "all.",
+   "start": 19.815,
+   "end": 20.32,
+   "beat": 3
+  },
+  {
+   "w": "Private.",
+   "start": 20.34,
+   "end": 21.12,
+   "beat": 3
+  },
+  {
+   "w": "But",
+   "start": 21.14,
+   "end": 21.36,
+   "beat": 3
+  },
+  {
+   "w": "search",
+   "start": 21.38,
+   "end": 21.68,
+   "beat": 3
+  },
+  {
+   "w": "cannot",
+   "start": 21.7,
+   "end": 22.08,
+   "beat": 3
+  },
+  {
+   "w": "place",
+   "start": 22.1,
+   "end": 22.32,
+   "beat": 3
+  },
+  {
+   "w": "you,",
+   "start": 22.34,
+   "end": 22.64,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 22.66,
+   "end": 22.8,
+   "beat": 3
+  },
+  {
+   "w": "customers",
+   "start": 22.82,
+   "end": 23.28,
+   "beat": 3
+  },
+  {
+   "w": "wonder",
+   "start": 23.3,
+   "end": 23.71,
+   "beat": 3
+  },
+  {
+   "w": "if",
+   "start": 23.73,
+   "end": 23.85,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 23.84,
+   "end": 23.96,
+   "beat": 3
+  },
+  {
+   "w": "are",
+   "start": 23.965,
+   "end": 24.085,
+   "beat": 3
+  },
+  {
+   "w": "real.",
+   "start": 24.09,
+   "end": 25.02,
+   "beat": 3
+  },
+  {
+   "w": "Option",
+   "start": 25.04,
+   "end": 25.565,
+   "beat": 4
+  },
+  {
+   "w": "three:",
+   "start": 25.585,
+   "end": 26.08,
+   "beat": 4
+  },
+  {
+   "w": "show",
+   "start": 26.1,
+   "end": 26.4,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 26.42,
+   "end": 26.56,
+   "beat": 4
+  },
+  {
+   "w": "area,",
+   "start": 26.58,
+   "end": 27.2,
+   "beat": 4
+  },
+  {
+   "w": "not",
+   "start": 27.22,
+   "end": 27.41,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 27.43,
+   "end": 27.56,
+   "beat": 4
+  },
+  {
+   "w": "street.",
+   "start": 27.58,
+   "end": 28.22,
+   "beat": 4
+  },
+  {
+   "w": "On",
+   "start": 28.24,
+   "end": 28.4,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 28.42,
+   "end": 28.64,
+   "beat": 4
+  },
+  {
+   "w": "page",
+   "start": 28.66,
+   "end": 29.0,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 29.02,
+   "end": 29.2,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 29.22,
+   "end": 29.36,
+   "beat": 4
+  },
+  {
+   "w": "your",
+   "start": 29.38,
+   "end": 29.6,
+   "beat": 4
+  },
+  {
+   "w": "profile.",
+   "start": 29.62,
+   "end": 30.35,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 30.37,
+   "end": 30.598,
+   "beat": 4
+  },
+  {
+   "w": "exact",
+   "start": 30.618,
+   "end": 30.998,
+   "beat": 4
+  },
+  {
+   "w": "address",
+   "start": 31.018,
+   "end": 31.41,
+   "beat": 4
+  },
+  {
+   "w": "goes",
+   "start": 31.43,
+   "end": 31.718,
+   "beat": 4
+  },
+  {
+   "w": "out",
+   "start": 31.738,
+   "end": 31.99,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 32.01,
+   "end": 32.13,
+   "beat": 4
+  },
+  {
+   "w": "each",
+   "start": 32.13,
+   "end": 32.278,
+   "beat": 4
+  },
+  {
+   "w": "confirmed",
+   "start": 32.298,
+   "end": 32.838,
+   "beat": 4
+  },
+  {
+   "w": "booking.",
+   "start": 32.858,
+   "end": 33.49,
+   "beat": 4
+  },
+  {
+   "w": "Then",
+   "start": 33.51,
+   "end": 33.878,
+   "beat": 5
+  },
+  {
+   "w": "people",
+   "start": 33.898,
+   "end": 34.118,
+   "beat": 5
+  },
+  {
+   "w": "nearby",
+   "start": 34.138,
+   "end": 34.678,
+   "beat": 5
+  },
+  {
+   "w": "find",
+   "start": 34.698,
+   "end": 34.918,
+   "beat": 5
+  },
+  {
+   "w": "you.",
+   "start": 34.938,
+   "end": 35.37,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 35.39,
+   "end": 35.558,
+   "beat": 5
+  },
+  {
+   "w": "only",
+   "start": 35.578,
+   "end": 35.798,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 35.818,
+   "end": 35.958,
+   "beat": 5
+  },
+  {
+   "w": "ones",
+   "start": 35.978,
+   "end": 36.198,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 36.218,
+   "end": 36.358,
+   "beat": 5
+  },
+  {
+   "w": "an",
+   "start": 36.378,
+   "end": 36.56,
+   "beat": 5
+  },
+  {
+   "w": "appointment",
+   "start": 36.58,
+   "end": 37.078,
+   "beat": 5
+  },
+  {
+   "w": "knock",
+   "start": 37.098,
+   "end": 37.378,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 37.398,
+   "end": 37.518,
+   "beat": 5
+  },
+  {
+   "w": "your",
+   "start": 37.498,
+   "end": 37.638,
+   "beat": 5
+  },
+  {
+   "w": "door.",
+   "start": 37.658,
+   "end": 38.49,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 38.51,
+   "end": 38.649,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 38.669,
+   "end": 39.42,
+   "beat": 6
+  },
+  {
+   "w": "be",
+   "start": 39.44,
+   "end": 39.689,
+   "beat": 6
+  },
+  {
+   "w": "easy",
+   "start": 39.709,
+   "end": 40.149,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 40.169,
+   "end": 40.289,
+   "beat": 6
+  },
+  {
+   "w": "find,",
+   "start": 40.269,
+   "end": 40.68,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 40.7,
+   "end": 40.889,
+   "beat": 6
+  },
+  {
+   "w": "open",
+   "start": 40.909,
+   "end": 41.209,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 41.229,
+   "end": 41.369,
+   "beat": 6
+  },
+  {
+   "w": "door",
+   "start": 41.389,
+   "end": 41.689,
+   "beat": 6
+  },
+  {
+   "w": "by",
+   "start": 41.709,
+   "end": 41.829,
+   "beat": 6
+  },
+  {
+   "w": "appointment.",
+   "start": 41.845,
+   "end": 43.045,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 43.09,
+   "end": 43.249,
+   "beat": 7
+  },
+  {
+   "w": "should",
+   "start": 43.269,
+   "end": 43.449,
+   "beat": 7
+  },
+  {
+   "w": "we",
+   "start": 43.469,
+   "end": 43.609,
+   "beat": 7
+  },
+  {
+   "w": "answer",
+   "start": 43.629,
+   "end": 43.99,
+   "beat": 7
+  },
+  {
+   "w": "next?",
+   "start": 44.01,
+   "end": 44.83,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 44.85,
+   "end": 44.97,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 44.95,
+   "end": 45.07,
+   "beat": 7
+  },
+  {
+   "w": "alterations",
+   "start": 45.069,
+   "end": 45.75,
+   "beat": 7
+  },
+  {
+   "w": "business,",
+   "start": 45.77,
+   "end": 46.39,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 46.41,
+   "end": 47.049,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 47.069,
+   "end": 47.209,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 47.229,
+   "end": 47.529,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 47.549,
+   "end": 48.19,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 48.21,
+   "end": 48.489,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 48.509,
+   "end": 48.809,
+   "beat": 7
+  },
+  {
+   "w": "Business",
+   "start": 48.829,
+   "end": 49.209,
+   "beat": 7
+  },
+  {
+   "w": "Profile",
+   "start": 49.229,
+   "end": 49.689,
+   "beat": 7
+  },
+  {
+   "w": "completed,",
+   "start": 49.709,
+   "end": 50.39,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 50.41,
+   "end": 50.62,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 50.64,
+   "end": 51.35,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 51.37,
+   "end": 51.96,
+   "beat": 7
+  },
+  {
+   "w": "areas",
+   "start": 51.98,
+   "end": 52.489,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 52.509,
+   "end": 52.649,
+   "beat": 7
+  },
+  {
+   "w": "photos,",
+   "start": 52.669,
+   "end": 53.34,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 53.36,
+   "end": 53.53,
+   "beat": 7
+  },
+  {
+   "w": "online",
+   "start": 53.55,
+   "end": 54.009,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 54.029,
+   "end": 54.46,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 54.48,
+   "end": 54.6,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 54.6,
+   "end": 54.72,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 54.72,
+   "end": 55.049,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 55.069,
+   "end": 55.369,
+   "beat": 7
+  },
+  {
+   "w": "times,",
+   "start": 55.389,
+   "end": 56.02,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 56.04,
+   "end": 56.28,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 56.3,
+   "end": 56.42,
+   "beat": 7
+  },
+  {
+   "w": "confirmation",
+   "start": 56.38,
+   "end": 57.0,
+   "beat": 7
+  },
+  {
+   "w": "email",
+   "start": 57.02,
+   "end": 57.32,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 57.34,
+   "end": 57.5,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 57.52,
+   "end": 57.64,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 57.66,
+   "end": 58.04,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 58.06,
+   "end": 58.205,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 58.225,
+   "end": 58.355,
+   "beat": 7
+  },
+  {
+   "w": "give",
+   "start": 58.375,
+   "end": 58.505,
+   "beat": 7
+  },
+  {
+   "w": "their",
+   "start": 58.525,
+   "end": 58.68,
+   "beat": 7
+  },
+  {
+   "w": "email",
+   "start": 58.7,
+   "end": 58.975,
+   "beat": 7
+  },
+  {
+   "w": "address.",
+   "start": 58.995,
+   "end": 59.96,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 59.98,
+   "end": 61.18,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.61
+  },
+  {
+   "i": 1,
+   "start": 7.61,
+   "word0": 21,
+   "v": {},
+   "end": 10.69
+  },
+  {
+   "i": 2,
+   "start": 10.69,
+   "word0": 28,
+   "v": {},
+   "end": 17.89
+  },
+  {
+   "i": 3,
+   "start": 17.89,
+   "word0": 48,
+   "v": {},
+   "end": 25.04
+  },
+  {
+   "i": 4,
+   "start": 25.04,
+   "word0": 67,
+   "v": {},
+   "end": 33.51
+  },
+  {
+   "i": 5,
+   "start": 33.51,
+   "word0": 91,
+   "v": {},
+   "end": 38.51
+  },
+  {
+   "i": 6,
+   "start": 38.51,
+   "word0": 107,
+   "v": {},
+   "end": 43.09
+  },
+  {
+   "i": 7,
+   "start": 43.09,
+   "word0": 119,
+   "v": {},
+   "end": 61.727
+  }
+ ],
+ "hook": "An owner asks: I do alterations from home. Should my home address be on my website? It feels like a lot.",
+ "series": "Owner asks",
+ "title": "My home address",
+ "end": {}
+}

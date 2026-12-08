@@ -1182,6 +1182,101 @@ K.match = (s, T0, t, th) => {
   });
 };
 function miniCake(x, y, s, hue) { c.save(); c.translate(x, y); c.scale(s, s); cake(0, 0, 1, 0, hue); c.restore(); }
+function giftBox(x, y, s, col, rib) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  fillRR(-30, -12, 60, 44, 5, col); fillRR(-35, -24, 70, 16, 4, mix(col, '#ffffff', 0.18));
+  c.fillStyle = rib; c.fillRect(-5, -24, 10, 56);
+  c.strokeStyle = rib; c.lineWidth = 6; c.lineCap = 'round';
+  c.beginPath(); c.ellipse(-11, -31, 11, 7, -0.5, 0, TAU); c.stroke(); c.beginPath(); c.ellipse(11, -31, 11, 7, 0.5, 0, TAU); c.stroke();
+  c.restore();
+}
+function potShape(x, y, s, col) {
+  c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = col;
+  c.beginPath(); c.moveTo(-16, -60); c.lineTo(16, -60); c.quadraticCurveTo(12, -48, 22, -34); c.quadraticCurveTo(38, -10, 22, 0); c.lineTo(-22, 0); c.quadraticCurveTo(-38, -10, -22, -34); c.quadraticCurveTo(-12, -48, -16, -60); c.closePath(); c.fill();
+  fillRR(-19, -64, 38, 8, 4, mix(col, '#000000', 0.18));
+  c.restore();
+}
+// b0 of "Can I give it as a gift?": a basement pottery studio, the wheel turning, and the same message arriving again and again
+K.pottery = (s, T0, t, th) => {
+  c.fillStyle = '#efe6dc'; c.fillRect(0, 300, 1080, 1100);
+  c.fillStyle = '#ddd0bf'; c.fillRect(0, 1110, 1080, 300);
+  // a shelf of finished pots
+  const sk = spring(T0 - 0.05, 2.0, 0.65);
+  c.save(); c.translate(0, (1 - sk) * -60); c.globalAlpha *= clamp(T0 / 0.3);
+  fillRR(140, 480, 680, 16, 6, '#a77b55'); line(180, 496, 180, 540, '#a77b55', 8); line(780, 496, 780, 540, '#a77b55', 8);
+  [[210, '#b8a48c', 1], [320, '#6f8fa8', 0.8], [430, '#c9744a', 1.15], [560, '#8aa86f', 0.9], [690, '#d8c3a0', 1.05]].forEach(([px, col, sc]) => potShape(px, 480, sc, col));
+  c.restore();
+  // the wheel: a turning disc and a bowl rising on it
+  const wx = 290, wy = 1000, ek = spring(T0 - 0.15, 1.9, 0.7);
+  c.save(); c.translate(0, (1 - ek) * 300);
+  fillRR(wx - 120, wy + 10, 240, 110, 26, '#5b6470');
+  c.fillStyle = '#7d8794'; c.beginPath(); c.ellipse(wx, wy, 160, 40, 0, 0, TAU); c.fill();
+  c.fillStyle = '#9aa3ad'; c.beginPath(); c.ellipse(wx, wy - 6, 144, 33, 0, 0, TAU); c.fill();
+  for (let i = 0; i < 3; i++) { const a = t * 5 + i * 2.1; if (Math.sin(a) > 0) fillRR(wx + Math.cos(a) * 118 - 12, wy - 6 + Math.sin(a) * 25 - 3, 24, 6, 3, rgba('#ffffff', 0.55)); }
+  const bk = E.out(clamp((T0 - 0.4) / 1.4)), bh = lerp(26, 96, bk), by = wy - 10;
+  c.fillStyle = '#b88a64'; c.beginPath(); c.moveTo(wx - 70, by); c.quadraticCurveTo(wx - 96, by - bh * 0.7, wx - 60, by - bh); c.lineTo(wx + 60, by - bh); c.quadraticCurveTo(wx + 96, by - bh * 0.7, wx + 70, by); c.closePath(); c.fill();
+  c.fillStyle = '#9c7350'; c.beginPath(); c.ellipse(wx, by - bh, 60, 12, 0, 0, TAU); c.fill();
+  for (let i = 0; i < 3; i++) { const ly = by - bh * (0.25 + i * 0.22), sh = Math.sin(t * 5 + i) * 6; line(wx - 66 + i * 4 + sh, ly, wx + 66 - i * 4 + sh, ly, rgba('#7a5638', 0.35), 3); }
+  c.restore();
+  // messages: the same question, again and again
+  const m0 = s.msg != null ? t - s.msg : -1;
+  for (let i = 0; i < 4; i++) {
+    const k = spring(m0 - i * 0.42, 2.4, 0.55); if (k <= 0) continue;
+    c.save(); c.translate(610 + (i % 2) * 24, 600 + i * 100); c.scale(k, k);
+    card(-150, -40, 300, 80, 26, '#ffffff', 0.12);
+    circle(-104, 0, 26, rgba(th.accent, 0.15)); giftBox(-104, 6, 0.55, th.accent, '#ffffff');
+    fillRR(-66, -14, 170, 11, 5, rgba(th.ink, 0.45)); fillRR(-66, 6, 120, 9, 4, rgba(th.ink, 0.25));
+    c.restore();
+  }
+  if (s.gift != null && s.giftWords && t > s.gift - 0.1) pillWords(words(s.giftWords), t, CX, 1230, th, spring(t - s.gift + 0.1, 2.2, 0.55), 46);
+};
+function bikeAt(x, y, s, col, spin) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  [-70, 70].forEach((wx) => {
+    c.strokeStyle = '#2b2f36'; c.lineWidth = 8; c.beginPath(); c.arc(wx, 0, 48, 0, TAU); c.stroke();
+    for (let i = 0; i < 4; i++) { const a = spin + i * Math.PI / 4; line(wx - Math.cos(a) * 44, -Math.sin(a) * 44, wx + Math.cos(a) * 44, Math.sin(a) * 44, rgba('#2b2f36', 0.45), 2); }
+    circle(wx, 0, 6, '#2b2f36');
+  });
+  c.strokeStyle = col; c.lineWidth = 9; c.lineJoin = 'round'; c.lineCap = 'round';
+  c.beginPath(); c.moveTo(-70, 0); c.lineTo(-18, -60); c.lineTo(40, -60); c.lineTo(70, 0); c.moveTo(-70, 0); c.lineTo(0, 0); c.lineTo(-18, -60); c.moveTo(0, 0); c.lineTo(40, -60); c.stroke();
+  line(-18, -60, -26, -80, '#2b2f36', 8); fillRR(-46, -88, 38, 10, 5, '#2b2f36'); line(40, -60, 46, -86, '#2b2f36', 7); line(34, -88, 60, -92, '#2b2f36', 7);
+  c.restore();
+}
+// b0 of "How did you find me?": a bike repair garage, customers arriving from every side, and nobody knows from where
+K.bikeshop = (s, T0, t, th) => {
+  c.fillStyle = '#e9edf1'; c.fillRect(0, 300, 1080, 1100);
+  c.fillStyle = '#d5dbe2'; c.fillRect(0, 1040, 1080, 400);
+  const gk = spring(T0 - 0.05, 1.9, 0.68);
+  c.save(); c.translate(0, (1 - gk) * 120); c.globalAlpha *= clamp(T0 / 0.3);
+  poly([180, 560, 480, 400, 780, 560], '#8a96a3');
+  fillRR(210, 540, 540, 500, 6, '#c8cfd7');
+  fillRR(262, 610, 436, 430, 6, '#3b424c');
+  for (let i = 0; i < 4; i++) fillRR(262, 582 + i * 14, 436, 10, 3, i % 2 ? '#a9b3bd' : '#b8c0c9');
+  fillRR(262, 1000, 436, 40, 0, '#4a525d');
+  // the bike on its stand, wheels turning while the work goes on
+  line(480, 960, 480, 1030, '#6b7480', 8); line(440, 1030, 520, 1030, '#6b7480', 8);
+  const wk = s.fix != null ? clamp((t - s.fix) / 0.4) : 0;
+  bikeAt(480, 930, 1.25, '#e8643b', t * 2.5 * wk);
+  if (s.fix != null && t > s.fix - 0.1) { const k = spring(t - s.fix + 0.1, 2.3, 0.55); c.save(); c.translate(640, 760); c.scale(k, k); circle(0, 0, 44, '#ffffff'); ic('wrench', 0, 0, 44, th.ink, 0.1); c.restore(); }
+  c.restore();
+  // customers arrive from every side; then a question mark where each one came from
+  const from = [[150, 760], [810, 820], [170, 1200]], to = [[340, 1110], [620, 1110], [480, 1180]];
+  const a0 = s.come != null ? t - s.come : -1;
+  from.forEach(([fx, fy], i) => {
+    const m = E.inOut(clamp((a0 - i * 0.45) / 1.0)); if (m <= 0) return;
+    const [tx, ty] = to[i], mx = (fx + tx) / 2, my = Math.min(fy, ty) - 40;
+    c.save(); c.setLineDash([12, 14]); c.strokeStyle = rgba(th.ink, 0.3); c.lineWidth = 5; c.beginPath(); c.moveTo(fx, fy);
+    for (let u = 0.05; u <= m + 0.001; u += 0.05) { const qx = lerp(lerp(fx, mx, u), lerp(mx, tx, u), u), qy = lerp(lerp(fy, my, u), lerp(my, ty, u), u); c.lineTo(qx, qy); }
+    c.stroke(); c.setLineDash([]); c.restore();
+    const px = lerp(lerp(fx, mx, m), lerp(mx, tx, m), m), py = lerp(lerp(fy, my, m), lerp(my, ty, m), m);
+    c.save(); c.translate(px, py); circle(0, 0, 52, '#ffffff'); ic('person', 0, 6, 64, th.ink, 0.09); c.restore();
+    if (s.where != null && t > s.where - 0.1 + i * 0.25) {
+      const k = spring(t - s.where + 0.1 - i * 0.25, 2.4, 0.5);
+      c.save(); c.translate(fx, fy); c.scale(k, k); circle(0, 0, 40, th.accent); T('?', -10, 15, { size: 46, weight: 800, color: '#ffffff' }); c.restore();
+    }
+  });
+  if (s.where != null && s.whereWords && t > s.where - 0.1) pillWords(words(s.whereWords), t, CX, 1262, th, spring(t - s.where + 0.1, 2.2, 0.55), 44);
+};
 function panel(name, T0, t, st, th, x, y, w, h) {
   const at = (k) => (st[k] != null ? t - st[k] : -1);
   if (name === 'category') {
@@ -2045,6 +2140,160 @@ function panel(name, T0, t, st, th, x, y, w, h) {
       });
       const ek = spring(at('eve') + 0.1, 2.3, 0.5);
       if (ek > 0) { c.save(); c.translate(x + w - 92, y + 66); c.scale(ek, ek); circle(0, 0, 40, '#2f3a4a'); ic('moon', 0, 0, 46, '#f3e9b0', 0.1); ic('star', 22, -18, 18, '#f3e9b0', 0.1); c.restore(); }
+    }
+    if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 48, th, spring(t - st.pill + 0.1, 2.2, 0.55), st.pillSize || 42);
+  } else if (name === 'gift') {
+    // a real gift: a note with a name and a code, a date range, one page to book with the code, January students
+    const stg = st.stage;
+    const chip = (cx, cy, s, n) => {
+      c.save(); c.translate(cx, cy); c.scale(s, s);
+      fillRR(-120, -30, 240, 60, 14, '#ffffff'); c.strokeStyle = th.accent; c.lineWidth = 4; c.setLineDash([10, 8]); rr(-120, -30, 240, 60, 14); c.stroke(); c.setLineDash([]);
+      if (n > 0) { c.save(); c.beginPath(); c.rect(-100, -30, 200 * n / 9, 60); c.clip(); T('GIFT 4821', -92, 13, { size: 34, weight: 800, color: th.ink }); c.restore(); }
+      c.restore();
+    };
+    if (stg === 1) {
+      const tk = at('tree');
+      if (tk > -0.1) {
+        const k = spring(tk + 0.1, 2.0, 0.65), tx = x + 120, ty = y + 300;
+        c.save(); c.translate(tx, ty); c.scale(k, k);
+        fillRR(-12, -10, 24, 40, 4, '#8a5a3a');
+        [[0, -230, 70], [0, -160, 95], [0, -80, 120]].forEach(([dx, dy, r]) => poly([dx - r, dy + 90, dx, dy, dx + r, dy + 90], '#3f7d54'));
+        circle(-30, -100, 7, '#f2c14e'); circle(34, -60, 7, '#e86a6a'); circle(10, -170, 7, '#f2c14e');
+        c.restore();
+      }
+      const nk = spring(T0 - 0.05, 2.1, 0.6), nx = x + 260, ny = y + 50;
+      c.save(); c.translate(nx + 170, ny + 120); c.rotate(-0.04); c.scale(nk, nk); c.translate(-170, -120); c.globalAlpha *= clamp(T0 / 0.25);
+      card(0, 0, 340, 240, 18, '#fffaf0', 0.14);
+      c.fillStyle = th.accent; c.fillRect(290, 0, 22, 240);
+      giftBox(301, 34, 0.75, th.accent, '#ffffff');
+      T('Gift', 30, 62, { size: 46, weight: 800, fam: th.display, color: th.ink });
+      const ak = at('name');
+      if (ak > -0.1) {
+        const m = clamp((ak + 0.1) / 0.7);
+        c.strokeStyle = '#2f4a6b'; c.lineWidth = 5; c.lineCap = 'round'; c.beginPath();
+        for (let px = 0; px <= 200 * m; px += 5) { const yy = 110 + Math.sin(px * 0.2) * 8 - Math.abs(Math.sin(px * 0.07)) * 6; px ? c.lineTo(32 + px, yy) : c.moveTo(32 + px, yy); }
+        c.stroke(); line(30, 128, 250, 128, rgba(th.ink, 0.15), 3);
+      }
+      const ck = at('code');
+      if (ck > -0.1) chip(150, 186, 0.8, Math.round(clamp((ck + 0.1) / 0.6) * 9));
+      c.restore();
+    } else if (stg === 2) {
+      const bk = spring(T0 - 0.05, 2.1, 0.6), tw = 92, gap = 12, tx0 = x + (w - (6 * tw + 5 * gap)) / 2, ty = y + 40;
+      c.save(); c.translate(0, (1 - bk) * 30); c.globalAlpha *= clamp(T0 / 0.25);
+      const j = at('January'), a = at('April');
+      const ext = j < -0.05 ? 0 : a < -0.05 ? 1 : lerp(1, 4, E.inOut(clamp((a + 0.1) / 0.6)));
+      for (let i = 0; i < 6; i++) {
+        const xx = tx0 + i * (tw + gap), on = i < Math.ceil(ext - 0.001) && ext > 0;
+        card(xx, ty, tw, 120, 14, on ? th.accent : '#ffffff', 0.1);
+        fillRR(xx, ty, tw, 30, 14, on ? mix(th.accent, '#000000', 0.15) : rgba(th.ink, 0.08));
+        for (let r = 0; r < 3; r++) for (let q = 0; q < 4; q++) circle(xx + 18 + q * 19, ty + 54 + r * 22, 4, on ? rgba('#ffffff', 0.7) : rgba(th.ink, 0.18));
+      }
+      if (ext > 0) {
+        const x1 = tx0 + 10, x2 = tx0 + (ext - 1) * (tw + gap) + tw - 10;
+        line(x1, ty + 160, x2, ty + 160, th.accent, 10); circle(x1, ty + 160, 14, th.accent); circle(x2, ty + 160, 14, th.accent);
+        T('January', x1 - 10, ty + 214, { size: 32, weight: 700, color: th.ink, alpha: clamp((j + 0.1) / 0.3) });
+        if (a > -0.1) T('April', tx0 + 3 * (tw + gap) + tw / 2, ty + 214, { size: 32, weight: 700, color: th.ink, align: 'center', alpha: clamp((a + 0.1) / 0.3) });
+      }
+      c.restore();
+      const fk = at('forever');
+      if (fk > -0.1) {
+        const k = spring(fk + 0.1, 2.3, 0.55);
+        c.save(); c.translate(x + w / 2, y + 322); c.scale(k * 0.8, k * 0.8);
+        c.strokeStyle = rgba(th.ink, 0.55); c.lineWidth = 12; c.beginPath();
+        for (let u = 0; u <= TAU + 0.01; u += 0.08) { const d = 1 + Math.sin(u) ** 2, px = 80 * Math.cos(u) / d, py = 80 * Math.sin(u) * Math.cos(u) / d; u ? c.lineTo(px, py) : c.moveTo(px, py); }
+        c.stroke();
+        const sk2 = E.out(clamp((fk - 0.15) / 0.3)); line(-90, 50, lerp(-90, 90, sk2), lerp(50, -50, sk2), '#d64545', 12);
+        c.restore();
+      }
+    } else if (stg === 3) {
+      const pk = spring(T0 - 0.05, 2.1, 0.6), px = x + w / 2 - 130, py = y + 4;
+      c.save(); c.translate(0, (1 - pk) * 40); c.globalAlpha *= clamp(T0 / 0.25);
+      fillRR(px, py, 260, 330, 30, '#1d2126'); fillRR(px + 10, py + 12, 240, 306, 22, '#f4f5f7');
+      fillRR(px + 28, py + 34, 110, 12, 6, rgba(th.ink, 0.5));
+      const ck = at('code');
+      chip(px + 130, py + 92, 0.82, ck < -0.1 ? 0 : Math.round(clamp((ck + 0.1) / 0.6) * 9));
+      const ak = at('alone');
+      for (let i = 0; i < 6; i++) {
+        const gx = px + 32 + (i % 3) * 68, gy = py + 150 + Math.floor(i / 3) * 62, pick = i === 4 && ak > -0.1;
+        fillRR(gx, gy, 58, 50, 12, pick ? th.accent : (i === 1 ? '#f1f2f3' : rgba(th.accent, 0.12)));
+        if (pick) { const k = spring(ak + 0.1, 2.4, 0.5); c.save(); c.translate(gx + 29, gy + 25); c.scale(k, k); ic('check', 0, 0, 26, '#ffffff', 0.2); c.restore(); }
+      }
+      c.restore();
+      if (ak > -0.1) { const k = spring(ak + 0.1, 2.2, 0.6); c.save(); c.translate(px + 330, py + 230); c.scale(k, k); circle(0, 0, 60, rgba(th.accent, 0.14)); ic('person', 0, 6, 74, th.ink, 0.08); c.restore(); }
+    } else if (stg === 4) {
+      const ck = spring(T0 - 0.05, 2.1, 0.6), cx2 = x + 40, cw = 330;
+      c.save(); c.translate(0, (1 - ck) * 30); c.globalAlpha *= clamp(T0 / 0.25);
+      card(cx2, y + 10, cw, 310, 18, '#ffffff', 0.12); fillRR(cx2, y + 10, cw, 64, 18, th.accent); c.fillStyle = th.accent; c.fillRect(cx2, y + 50, cw, 24);
+      T('January', cx2 + 26, y + 56, { size: 34, weight: 800, color: '#ffffff' });
+      [0, 1, 2].forEach((i) => { const jk = spring(at('students') + 0.1 - i * 0.18, 2.3, 0.55); if (jk <= 0) return; c.save(); c.translate(cx2 + cw / 2, y + 124 + i * 66); c.scale(jk, jk); fillRR(-140, -26, 280, 52, 14, rgba(th.accent, 0.1)); circle(-110, 0, 18, th.accent); ic('person', -110, 2, 22, '#ffffff', 0.12); fillRR(-80, -6, 130, 12, 6, rgba(th.ink, 0.45)); giftBox(110, 4, 0.4, th.accent, '#ffffff'); c.restore(); });
+      c.restore();
+      const pk = at('call');
+      if (pk > -0.1) { const k = spring(pk + 0.1, 2.3, 0.55); c.save(); c.translate(x + w - 120, y + 150); c.scale(k, k); circle(0, 0, 70, '#ffffff'); ic('phone', 0, 0, 56, rgba(th.ink, 0.5), 0.1); line(-46, 46, 46, -46, '#d64545', 10); c.restore(); }
+    }
+    if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 48, th, spring(t - st.pill + 0.1, 2.2, 0.55), st.pillSize || 42);
+  } else if (name === 'ask') {
+    // one question: ask every new customer, write it next to their name, count once a month, stop guessing
+    const stg = st.stage, SRC = [['search', 0.82], ['person', 0.58], ['camera', 0.26], ['store', 0.04]];
+    if (stg === 1) {
+      const pk = at('customer');
+      if (pk > -0.1) { const k = spring(pk + 0.1, 2.2, 0.6); c.save(); c.translate(x + 110, y + 230); c.scale(k, k); circle(0, 0, 86, rgba(th.accent, 0.14)); ic('person', 0, 8, 104, th.ink, 0.08); c.restore(); }
+      const hk = at('How');
+      if (hk > -0.1) {
+        const k = spring(hk + 0.1, 2.3, 0.55), bx = x + 230, by = y + 40;
+        c.save(); c.translate(bx, by + 70); c.scale(k, k); c.translate(-bx, -(by + 70));
+        card(bx, by, 380, 140, 30, th.accent, 0.14); poly([bx + 40, by + 136, bx + 10, by + 186, bx + 90, by + 136], th.accent);
+        T('How did you', bx + 30, by + 60, { size: 40, weight: 800, color: '#ffffff' }); T('find me?', bx + 30, by + 110, { size: 40, weight: 800, color: '#ffffff' });
+        c.restore();
+      }
+    } else if (stg === 2) {
+      const bk = spring(T0 - 0.05, 2.1, 0.6), lx = x + 30, lw = w - 60;
+      c.save(); c.translate(0, (1 - bk) * 30); c.globalAlpha *= clamp(T0 / 0.25);
+      card(lx, y + 10, lw, 300, 20, '#ffffff', 0.12);
+      SRC.slice(0, 3).forEach(([icn], i) => {
+        const ry = y + 44 + i * 88;
+        circle(lx + 50, ry + 30, 26, rgba(th.ink, 0.1)); ic('person', lx + 50, ry + 33, 30, rgba(th.ink, 0.55), 0.1);
+        fillRR(lx + 92, ry + 16, [150, 120, 170][i], 12, 6, rgba(th.ink, 0.5)); fillRR(lx + 92, ry + 38, 90, 9, 4, rgba(th.ink, 0.22));
+        const k = spring(at('answer') + 0.1 - i * 0.22, 2.3, 0.55);
+        if (k > 0) { c.save(); c.translate(lx + lw - 110, ry + 30); c.scale(k, k); fillRR(-80, -24, 160, 48, 24, rgba(th.accent, 0.14)); circle(-52, 0, 16, th.accent); ic(icn, -52, 0, 16, '#ffffff', 0.13); fillRR(-26, -5, 76, 10, 5, rgba(th.ink, 0.5)); c.restore(); }
+        if (i < 2) line(lx + 24, ry + 74, lx + lw - 24, ry + 74, rgba(th.ink, 0.07), 2);
+      });
+      c.restore();
+      const hk = at('head');
+      if (hk > -0.1) {
+        const k = spring(hk + 0.1, 2.3, 0.55);
+        c.save(); c.translate(x + w - 90, y + 336); c.scale(k, k);
+        [[-30, 4, 30], [0, -12, 36], [32, 4, 28], [0, 18, 30]].forEach(([dx, dy, r]) => circle(dx, dy, r, '#dde2e9'));
+        circle(-60, 46, 10, '#dde2e9'); circle(-74, 64, 6, '#dde2e9');
+        line(-56, 40, 56, -40, '#d64545', 9);
+        c.restore();
+      }
+    } else if (stg === 3) {
+      const ck = at('count'), sp = at('spend'), bx = x + 110, bwm = w - 170;
+      SRC.forEach(([icn, v], i) => {
+        const ry = y + 40 + i * 86, gk = E.inOut(clamp((ck + 0.1 - i * 0.12) / 0.7)), dim = sp > -0.1 && i > 0 ? 1 - 0.6 * clamp((sp + 0.1) / 0.4) : 1;
+        c.save(); c.globalAlpha *= clamp(T0 / 0.25) * dim;
+        circle(x + 50, ry + 28, 30, i === 0 && sp > -0.1 ? th.accent : rgba(th.ink, 0.1)); ic(icn, x + 50, ry + 28, 30, i === 0 && sp > -0.1 ? '#ffffff' : th.ink, 0.11);
+        fillRR(bx, ry + 10, bwm, 36, 18, rgba(th.ink, 0.06));
+        if (gk > 0) fillRR(bx, ry + 10, Math.max(36, bwm * v * gk), 36, 18, i === 0 ? th.accent : mix(th.accent, '#ffffff', 0.45));
+        c.restore();
+      });
+      if (sp > -0.1) { const k = spring(sp + 0.1, 2.3, 0.55); c.save(); c.translate(bx + bwm * 0.82 + 40, y + 68); c.scale(k, k); circle(0, 0, 26, th.ok); ic('check', 0, 0, 24, '#ffffff', 0.2); c.restore(); }
+    } else if (stg === 4) {
+      const gk = at('guessing'), nk = at('nothing'), ek = at('evenings');
+      if (gk > -0.1) {
+        const k = spring(gk + 0.1, 2.2, 0.6), fade = nk > -0.1 ? 1 - 0.55 * clamp((nk + 0.1) / 0.4) : 1;
+        c.save(); c.translate(x + 150, y + 160); c.scale(k, k); c.globalAlpha *= fade;
+        card(-120, -120, 240, 240, 24, '#ffffff', 0.12); circle(0, -30, 46, rgba(th.ink, 0.1)); ic('store', 0, -30, 50, th.ink, 0.1);
+        fillRR(-80, 50, 160, 22, 11, rgba(th.ink, 0.07)); fillRR(-80, 50, 22, 22, 11, rgba(th.ink, 0.3));
+        c.restore();
+        if (nk > -0.1) { const k2 = spring(nk + 0.1, 2.4, 0.5); c.save(); c.translate(x + 250, y + 60); c.scale(k2, k2); circle(0, 0, 32, '#d64545'); ic('x', 0, 0, 26, '#ffffff', 0.18); c.restore(); }
+      }
+      if (ek > -0.1) {
+        const k = spring(ek + 0.1, 2.2, 0.6);
+        c.save(); c.translate(x + w - 150, y + 160); c.scale(k, k);
+        circle(0, 0, 120, '#1f2a44'); ic('moon', -14, -10, 64, '#f2d27a', 0.1); circle(70, 70, 36, th.ok); ic('check', 70, 70, 34, '#ffffff', 0.2);
+        c.restore();
+      }
     }
     if (st.pill != null && t > st.pill - 0.1) pillWords(words(st.pillWords), t, x + w / 2, y + h - 48, th, spring(t - st.pill + 0.1, 2.2, 0.55), st.pillSize || 42);
   } else if (name === 'photo') {
@@ -3250,7 +3499,168 @@ function siteDeck(st, t, th) {
   });
   c.fillStyle = ink; c.fillRect(0, 930, W, 1500); circle(48, 984, 18, wd); for (let i = 0; i < 3; i++) fillRR(30, 1030 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
 }
+function poinsettia(x, y, s) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  for (let i = 0; i < 7; i++) { const a = (i - 3) * 0.48; c.save(); c.rotate(a); c.fillStyle = i % 2 ? '#c62f3a' : '#e04550'; c.beginPath(); c.ellipse(0, -28, 11, 28, 0, 0, TAU); c.fill(); c.restore(); }
+  circle(0, -2, 7, '#f2c14e');
+  poly([-24, 8, 24, 8, 18, 44, -18, 44], '#c9744a');
+  c.restore();
+}
+function gcWreath(x, y, s) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  c.strokeStyle = '#3f7d54'; c.lineWidth = 16; c.beginPath(); c.arc(0, 0, 34, 0, TAU); c.stroke();
+  for (let i = 0; i < 8; i++) { const a = i * TAU / 8; circle(Math.cos(a) * 34, Math.sin(a) * 34, 5, i % 2 ? '#e04550' : '#5f9e57'); }
+  poly([-14, 30, 0, 40, -6, 54], '#c62f3a'); poly([14, 30, 0, 40, 6, 54], '#c62f3a'); circle(0, 38, 7, '#e04550');
+  c.restore();
+}
+function firTree(x, y, s) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  fillRR(-6, 20, 12, 22, 3, '#8a5a3a');
+  [[-62, 12, 0, -24], [-48, -14, 0, -46], [-34, -36, 0, -64]].forEach(([l, b, cx2, top]) => poly([l, b + 12, cx2, top, -l, b + 12], '#2f6b46'));
+  c.restore();
+}
+function bulbFlower(x, y, s) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  line(0, 40, 0, -20, '#5f9e57', 6); line(0, 20, -16, -4, '#5f9e57', 5);
+  [[-18, -30], [16, -34], [0, -50]].forEach(([dx, dy]) => { circle(dx, dy, 14, '#e86a6a'); circle(dx, dy, 5, '#f7d36b'); });
+  poly([-18, 40, 18, 40, 14, 62, -14, 62], '#d8c3a0');
+  c.restore();
+}
+function siteGarden(st, t, th) {
+  const W = SITE.w, gr = '#2f6b46', pale = '#f3f7f0', ink = '#1f2d24', green = '#2f8f4e', red = '#d64545';
+  c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, 2400);
+  circle(36, 43, 18, gr); navBars(W, '#c4cdc6');
+  const g = c.createLinearGradient(0, 86, 0, 340); g.addColorStop(0, '#e2eedd'); g.addColorStop(1, '#f5f9f2'); c.fillStyle = g; c.fillRect(0, 86, W, 254);
+  T('Garden', 30, 132, { size: 36, weight: 800, color: ink }); T('centre', 30, 170, { size: 36, weight: 800, color: ink });
+  firTree(330, 150, 0.9); poinsettia(380, 150, 0.55);
+  // the first screen: fourteen buttons, then two
+  const bk = fixK(st, 'buttons');
+  both(bk, () => {
+    const cols = ['#2f6b46', '#e04550', '#f2c14e', '#6f8fa8', '#8aa86f', '#c9744a', '#a77bb5'];
+    let px = 24, py = 196; const ws = [96, 70, 110, 80, 64, 120, 88, 74, 100, 66, 92, 84, 112, 70];
+    ws.forEach((bw, i) => { if (px + bw > W - 24) { px = 24; py += 36; } fillRR(px, py, bw, 28, 14, cols[i % cols.length]); fillRR(px + 12, py + 11, bw - 24, 6, 3, rgba('#ffffff', 0.7)); px += bw + 8; });
+    const qk = st.tapT != null ? spring(st.tapT, 2.4, 0.5) : 0;
+    if (qk > 0) { c.save(); c.translate(W - 50, 214); c.scale(qk, qk); circle(0, 0, 22, th.accent); T('?', -7, 10, { size: 28, weight: 800, color: '#ffffff' }); c.restore(); }
+  }, () => {
+    fillRR(24, 204, W - 48, 54, 27, gr); T('Hours and directions', W / 2, 239, { size: 22, weight: 800, color: '#ffffff', align: 'center' });
+    c.strokeStyle = gr; c.lineWidth = 3; rr(24, 270, W - 48, 54, 27); c.stroke(); T('What is in stock', W / 2, 305, { size: 22, weight: 800, color: gr, align: 'center' });
+  });
+  // hours: no word about the holidays, then the holiday hours on top
+  const hk = fixK(st, 'hours'), hy = 352;
+  card(24, hy, W - 48, 128, 16, '#ffffff', 0.1);
+  both(hk, () => {
+    ic('clock', 54, hy + 34, 24, gr, 0.12); T('Hours', 78, hy + 43, { size: 24, weight: 800, color: ink });
+    for (let i = 0; i < 2; i++) { fillRR(44, hy + 70 + i * 26, 110, 10, 5, rgba(ink, 0.3)); fillRR(W - 154, hy + 70 + i * 26, 110, 10, 5, rgba(ink, 0.3)); }
+    const qk = st.shutT != null ? spring(st.shutT, 2.4, 0.5) : 0;
+    if (qk > 0) { c.save(); c.translate(W - 60, hy + 34); c.scale(qk, qk); circle(0, 0, 22, th.accent); T('?', -7, 10, { size: 28, weight: 800, color: '#ffffff' }); c.restore(); }
+  }, () => {
+    fillRR(24, hy, W - 48, 50, 16, red); c.fillStyle = red; c.fillRect(24, hy + 34, W - 48, 16);
+    T('Holiday hours', 44, hy + 34, { size: 24, weight: 800, color: '#ffffff' });
+    [['Dec 25', 0], ['Dec 26', 1]].forEach(([d, i]) => { T(d, 44, hy + 84 + i * 30, { size: 20, weight: 700, color: ink }); T('Closed', W - 44, hy + 84 + i * 30, { size: 20, weight: 700, color: red, align: 'right' }); });
+  });
+  // in stock: the poinsettias still listed, then marked sold out
+  const sk = fixK(st, 'stock'), sy = 500;
+  c.fillStyle = pale; c.fillRect(0, sy - 12, W, 300);
+  [[24, sy], [219, sy], [24, sy + 140], [219, sy + 140]].forEach(([x, y], i) => {
+    card(x, y, 187, 128, 14, '#ffffff', 0.08);
+    if (i === 0) poinsettia(x + 94, y + 50, 0.9);
+    else if (i === 1) gcWreath(x + 94, y + 54, 0.8);
+    else if (i === 2) firTree(x + 94, y + 74, 0.75);
+    else bulbFlower(x + 94, y + 54, 0.8);
+    if (i === 0) T('Poinsettias', x + 94, y + 118, { size: 18, weight: 700, color: ink, align: 'center' });
+    else fillRR(x + 54, y + 108, 80, 10, 5, rgba(ink, 0.35));
+    if (i === 0 && sk > 0) {
+      c.save(); c.globalAlpha *= sk; fillRR(x, y, 187, 128, 14, rgba('#ffffff', 0.62));
+      fillRR(x + 24, y + 42, 139, 40, 20, ink); T('Sold out', x + 94, y + 70, { size: 20, weight: 800, color: '#ffffff', align: 'center' }); c.restore();
+    }
+  });
+  const qk = st.soldT != null && sk === 0 ? spring(st.soldT, 2.4, 0.5) : 0;
+  if (qk > 0) { c.save(); c.translate(190, sy + 20); c.scale(qk, qk); circle(0, 0, 22, th.accent); T('?', -7, 10, { size: 28, weight: 800, color: '#ffffff' }); c.restore(); }
+  c.fillStyle = ink; c.fillRect(0, 796, W, 1500); circle(48, 850, 18, gr); for (let i = 0; i < 3; i++) fillRR(30, 896 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
+}
+function keysArt(x, y, w, h) {
+  fillRR(x, y, w, h, 10, '#2a2236'); const n = 7, kw = (w - 16) / n;
+  for (let i = 0; i < n; i++) fillRR(x + 8 + i * kw, y + 8, kw - 3, h - 16, 3, '#ffffff');
+  [0, 1, 3, 4, 5].forEach((i) => fillRR(x + 8 + (i + 1) * kw - kw * 0.3, y + 8, kw * 0.55, (h - 16) * 0.6, 2, '#2a2236'));
+}
+function guitarArt(x, y, s, col) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  c.fillStyle = col; c.beginPath(); c.ellipse(0, 20, 26, 24, 0, 0, TAU); c.fill(); c.beginPath(); c.ellipse(0, -10, 19, 18, 0, 0, TAU); c.fill();
+  circle(0, 12, 8, '#2a2236'); fillRR(-4, -70, 8, 60, 3, '#6b4a2e'); fillRR(-7, -84, 14, 16, 3, '#6b4a2e');
+  c.restore();
+}
+function drumArt(x, y, s, col) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  fillRR(-34, -10, 68, 40, 6, col); c.fillStyle = '#f4f1ea'; c.beginPath(); c.ellipse(0, -10, 34, 10, 0, 0, TAU); c.fill();
+  line(-30, -36, 6, -14, '#6b4a2e', 5); line(30, -36, -6, -14, '#6b4a2e', 5);
+  c.restore();
+}
+function siteMusic(st, t, th) {
+  const W = SITE.w, pr = '#5a3d8a', pale = '#f5f1fa', ink = '#251d33', green = '#2f8f4e';
+  c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, 2400);
+  circle(36, 43, 18, pr); navBars(W, '#cdc4d8');
+  const g = c.createLinearGradient(0, 86, 0, 330); g.addColorStop(0, '#ece4f6'); g.addColorStop(1, '#faf7fd'); c.fillStyle = g; c.fillRect(0, 86, W, 244);
+  T('Music', 30, 134, { size: 36, weight: 800, color: ink }); T('school', 30, 172, { size: 36, weight: 800, color: ink });
+  keysArt(236, 112, 170, 110);
+  fillRR(30, 200, 190, 46, 23, pr); T('Book a trial', 125, 230, { size: 20, weight: 800, color: '#ffffff', align: 'center' });
+  for (let i = 0; i < 2; i++) fillRR(30, 270 + i * 20, [240, 180][i], 10, 5, rgba(ink, 0.25));
+  // lessons: a price, then the price with its length and what is included
+  const pk = fixK(st, 'price'), ly = 350;
+  card(24, ly, W - 48, 156, 16, '#ffffff', 0.1);
+  T('Lessons', 44, ly + 42, { size: 24, weight: 800, color: ink });
+  T('$30', 44, ly + 100, { size: 46, weight: 800, color: pr });
+  both(pk, () => {
+    fillRR(44, ly + 124, 150, 10, 5, rgba(ink, 0.2));
+    const qk = st.lenT != null ? spring(st.lenT, 2.4, 0.5) : 0;
+    if (qk > 0) { c.save(); c.translate(200, ly + 84); c.scale(qk, qk); circle(0, 0, 24, th.accent); T('?', -8, 11, { size: 30, weight: 800, color: '#ffffff' }); c.restore(); }
+  }, () => {
+    fillRR(150, ly + 64, 170, 44, 22, pale); ic('clock', 176, ly + 86, 20, pr, 0.13); T('Half an hour', 196, ly + 93, { size: 19, weight: 700, color: ink });
+    [0, 1].forEach((i) => { circle(54 + i * 160, ly + 130, 10, green); ic('check', 54 + i * 160, ly + 130, 10, '#ffffff', 0.24); fillRR(72 + i * 160, ly + 125, 110, 10, 5, rgba(ink, 0.4)); });
+  });
+  // the first lesson: nothing for a first timer, then what to bring, where to park, how long it lasts
+  const fk = fixK(st, 'first'), fy = 526;
+  c.fillStyle = pale; c.fillRect(0, fy - 6, W, 262);
+  both(fk, () => {
+    [[24, guitarArt, '#c9744a'], [155, drumArt, '#6f8fa8'], [286, guitarArt, '#8aa86f']].forEach(([x, art, col], i) => {
+      card(x, fy + 16, 120, 150, 14, '#ffffff', 0.08); art(x + 60, fy + 100, 0.9, col);
+    });
+    for (let i = 0; i < 2; i++) fillRR(24, fy + 190 + i * 22, [300, 220][i], 10, 5, rgba(ink, 0.25));
+    const qk = st.bringT != null ? spring(st.bringT, 2.4, 0.5) : 0;
+    if (qk > 0) { c.save(); c.translate(W - 50, fy + 30); c.scale(qk, qk); circle(0, 0, 24, th.accent); T('?', -8, 11, { size: 30, weight: 800, color: '#ffffff' }); c.restore(); }
+  }, () => {
+    card(24, fy + 12, W - 48, 232, 16, '#ffffff', 0.1);
+    T('The first lesson', 44, fy + 52, { size: 24, weight: 800, color: ink });
+    [['bag', 'What to bring'], ['car', 'Where to park'], ['clock', 'How long it lasts']].forEach(([icn, txt], i) => {
+      const ry = fy + 76 + i * 54; fillRR(40, ry, W - 80, 44, 14, pale); circle(66, ry + 22, 16, pr); ic(icn, 66, ry + 22, 16, '#ffffff', 0.13);
+      T(txt, 94, ry + 29, { size: 20, weight: 700, color: ink });
+    });
+  });
+  c.fillStyle = ink; c.fillRect(0, 800, W, 1500); circle(48, 854, 18, pr); for (let i = 0; i < 3; i++) fillRR(30, 900 + i * 30, [220, 170, 250][i], 12, 6, rgba('#ffffff', 0.35));
+  // booking a trial: a sheet under another company's look, then the school's own booking page
+  const bk = fixK(st, 'booking');
+  const ok = st.openT != null ? E.inOut(clamp(st.openT / 0.6)) : (bk > 0 ? 1 : 0);
+  if (ok > 0) {
+    const sy = lerp(880, 120, ok);
+    c.save(); c.globalAlpha *= 0.35 * ok; c.fillStyle = '#000000'; c.fillRect(0, 0, W, 1000); c.restore();
+    fillRR(0, sy, W, 900, 30, '#ffffff');
+    both(bk, () => {
+      fillRR(0, sy, W, 90, 30, '#0f766e'); c.fillStyle = '#0f766e'; c.fillRect(0, sy + 60, W, 30);
+      fillRR(30, sy + 26, 38, 38, 8, '#f2c14e'); fillRR(84, sy + 34, 120, 12, 6, rgba('#ffffff', 0.85)); fillRR(84, sy + 54, 80, 9, 4, rgba('#ffffff', 0.5));
+      for (let i = 0; i < 9; i++) fillRR(30 + (i % 3) * 126, sy + 120 + Math.floor(i / 3) * 62, 114, 50, 10, '#eef4f3');
+      const qk = st.scamT != null ? spring(st.scamT, 2.4, 0.5) : 0;
+      if (qk > 0) { c.save(); c.translate(W - 56, sy + 45); c.scale(qk, qk); circle(0, 0, 26, th.accent); ic('warn', 0, -2, 28, '#ffffff', 0.12); c.restore(); }
+    }, () => {
+      fillRR(0, sy, W, 90, 30, pr); c.fillStyle = pr; c.fillRect(0, sy + 60, W, 30);
+      circle(50, sy + 45, 19, '#ffffff'); circle(50, sy + 45, 12, pr);
+      T('Book a trial', 84, sy + 54, { size: 24, weight: 800, color: '#ffffff' });
+      for (let i = 0; i < 9; i++) { const open = [1, 3, 4, 7].includes(i), gx = 30 + (i % 3) * 126, gy = sy + 120 + Math.floor(i / 3) * 62; fillRR(gx, gy, 114, 50, 10, open ? '#ece4f6' : '#f3f3f5'); if (open) circle(gx + 57, gy + 25, 7, pr); }
+      circle(54, sy + 340, 14, green); ic('check', 54, sy + 340, 14, '#ffffff', 0.22); fillRR(78, sy + 334, 180, 11, 5, rgba(ink, 0.45));
+    });
+  }
+}
 function site(st, t, th) {
+  if (st.trade === 'garden') return siteGarden(st, t, th);
+  if (st.trade === 'music') return siteMusic(st, t, th);
   if (st.trade === 'inn') return siteInn(st, t, th);
   if (st.trade === 'deck') return siteDeck(st, t, th);
   if (st.trade === 'cafe') return siteCafe(st, t, th);

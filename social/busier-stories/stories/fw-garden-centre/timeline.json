@@ -1,0 +1,1046 @@
+{
+ "duration": 65.425,
+ "words": [
+  {
+   "w": "This",
+   "start": 0.26,
+   "end": 0.54,
+   "beat": 0
+  },
+  {
+   "w": "garden",
+   "start": 0.56,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "centre",
+   "start": 0.94,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "has",
+   "start": 1.34,
+   "end": 1.56,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 1.58,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "best",
+   "start": 1.74,
+   "end": 2.06,
+   "beat": 0
+  },
+  {
+   "w": "plants",
+   "start": 2.08,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 2.54,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "town.",
+   "start": 2.7,
+   "end": 3.36,
+   "beat": 0
+  },
+  {
+   "w": "Its",
+   "start": 3.38,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "website",
+   "start": 3.58,
+   "end": 4.14,
+   "beat": 0
+  },
+  {
+   "w": "sends",
+   "start": 4.16,
+   "end": 4.44,
+   "beat": 0
+  },
+  {
+   "w": "people",
+   "start": 4.46,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "to",
+   "start": 4.7,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 4.86,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "locked",
+   "start": 5.02,
+   "end": 5.48,
+   "beat": 0
+  },
+  {
+   "w": "gate.",
+   "start": 5.5,
+   "end": 6.28,
+   "beat": 0
+  },
+  {
+   "w": "Three",
+   "start": 6.3,
+   "end": 6.61,
+   "beat": 0
+  },
+  {
+   "w": "fixes.",
+   "start": 6.63,
+   "end": 7.63,
+   "beat": 0
+  },
+  {
+   "w": "Problem",
+   "start": 7.65,
+   "end": 8.195,
+   "beat": 1
+  },
+  {
+   "w": "one.",
+   "start": 8.215,
+   "end": 8.69,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 8.71,
+   "end": 8.834,
+   "beat": 1
+  },
+  {
+   "w": "holiday",
+   "start": 8.854,
+   "end": 9.314,
+   "beat": 1
+  },
+  {
+   "w": "hours",
+   "start": 9.334,
+   "end": 9.714,
+   "beat": 1
+  },
+  {
+   "w": "are",
+   "start": 9.734,
+   "end": 9.954,
+   "beat": 1
+  },
+  {
+   "w": "nowhere.",
+   "start": 9.974,
+   "end": 10.73,
+   "beat": 1
+  },
+  {
+   "w": "People",
+   "start": 10.75,
+   "end": 10.994,
+   "beat": 1
+  },
+  {
+   "w": "drive",
+   "start": 11.014,
+   "end": 11.394,
+   "beat": 1
+  },
+  {
+   "w": "over",
+   "start": 11.414,
+   "end": 11.634,
+   "beat": 1
+  },
+  {
+   "w": "on",
+   "start": 11.654,
+   "end": 11.874,
+   "beat": 1
+  },
+  {
+   "w": "Boxing",
+   "start": 11.894,
+   "end": 12.354,
+   "beat": 1
+  },
+  {
+   "w": "Day,",
+   "start": 12.374,
+   "end": 12.594,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 12.614,
+   "end": 12.754,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 12.774,
+   "end": 12.914,
+   "beat": 1
+  },
+  {
+   "w": "gate",
+   "start": 12.934,
+   "end": 13.154,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 13.174,
+   "end": 13.32,
+   "beat": 1
+  },
+  {
+   "w": "shut.",
+   "start": 13.34,
+   "end": 14.23,
+   "beat": 1
+  },
+  {
+   "w": "Fix:",
+   "start": 14.25,
+   "end": 14.96,
+   "beat": 2
+  },
+  {
+   "w": "holiday",
+   "start": 14.98,
+   "end": 15.454,
+   "beat": 2
+  },
+  {
+   "w": "hours",
+   "start": 15.474,
+   "end": 15.854,
+   "beat": 2
+  },
+  {
+   "w": "at",
+   "start": 15.874,
+   "end": 15.994,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 15.989,
+   "end": 16.109,
+   "beat": 2
+  },
+  {
+   "w": "top",
+   "start": 16.114,
+   "end": 16.33,
+   "beat": 2
+  },
+  {
+   "w": "of",
+   "start": 16.35,
+   "end": 16.47,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 16.45,
+   "end": 16.574,
+   "beat": 2
+  },
+  {
+   "w": "page,",
+   "start": 16.594,
+   "end": 17.07,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 17.09,
+   "end": 17.214,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 17.234,
+   "end": 17.374,
+   "beat": 2
+  },
+  {
+   "w": "your",
+   "start": 17.394,
+   "end": 17.534,
+   "beat": 2
+  },
+  {
+   "w": "Google",
+   "start": 17.554,
+   "end": 17.934,
+   "beat": 2
+  },
+  {
+   "w": "profile,",
+   "start": 17.954,
+   "end": 18.494,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 18.514,
+   "end": 18.654,
+   "beat": 2
+  },
+  {
+   "w": "day",
+   "start": 18.674,
+   "end": 18.894,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 18.914,
+   "end": 19.1,
+   "beat": 2
+  },
+  {
+   "w": "decide",
+   "start": 19.12,
+   "end": 19.4,
+   "beat": 2
+  },
+  {
+   "w": "them.",
+   "start": 19.42,
+   "end": 20.07,
+   "beat": 2
+  },
+  {
+   "w": "Problem",
+   "start": 20.09,
+   "end": 20.494,
+   "beat": 3
+  },
+  {
+   "w": "two.",
+   "start": 20.514,
+   "end": 21.12,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 21.14,
+   "end": 21.294,
+   "beat": 3
+  },
+  {
+   "w": "page",
+   "start": 21.314,
+   "end": 21.73,
+   "beat": 3
+  },
+  {
+   "w": "still",
+   "start": 21.75,
+   "end": 21.934,
+   "beat": 3
+  },
+  {
+   "w": "shows",
+   "start": 21.954,
+   "end": 22.174,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 22.194,
+   "end": 22.4,
+   "beat": 3
+  },
+  {
+   "w": "poinsettias.",
+   "start": 22.42,
+   "end": 23.33,
+   "beat": 3
+  },
+  {
+   "w": "They",
+   "start": 23.35,
+   "end": 23.54,
+   "beat": 3
+  },
+  {
+   "w": "sold",
+   "start": 23.56,
+   "end": 23.854,
+   "beat": 3
+  },
+  {
+   "w": "out",
+   "start": 23.874,
+   "end": 24.02,
+   "beat": 3
+  },
+  {
+   "w": "last",
+   "start": 24.04,
+   "end": 24.17,
+   "beat": 3
+  },
+  {
+   "w": "week.",
+   "start": 24.19,
+   "end": 24.99,
+   "beat": 3
+  },
+  {
+   "w": "Fix:",
+   "start": 25.01,
+   "end": 25.65,
+   "beat": 4
+  },
+  {
+   "w": "take",
+   "start": 25.67,
+   "end": 25.98,
+   "beat": 4
+  },
+  {
+   "w": "sold",
+   "start": 26.0,
+   "end": 26.25,
+   "beat": 4
+  },
+  {
+   "w": "out",
+   "start": 26.27,
+   "end": 26.494,
+   "beat": 4
+  },
+  {
+   "w": "items",
+   "start": 26.514,
+   "end": 26.894,
+   "beat": 4
+  },
+  {
+   "w": "off",
+   "start": 26.914,
+   "end": 27.15,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 27.17,
+   "end": 27.294,
+   "beat": 4
+  },
+  {
+   "w": "page,",
+   "start": 27.314,
+   "end": 27.7,
+   "beat": 4
+  },
+  {
+   "w": "or",
+   "start": 27.72,
+   "end": 27.854,
+   "beat": 4
+  },
+  {
+   "w": "mark",
+   "start": 27.874,
+   "end": 28.174,
+   "beat": 4
+  },
+  {
+   "w": "them",
+   "start": 28.194,
+   "end": 28.414,
+   "beat": 4
+  },
+  {
+   "w": "sold",
+   "start": 28.434,
+   "end": 28.755,
+   "beat": 4
+  },
+  {
+   "w": "out.",
+   "start": 28.775,
+   "end": 29.16,
+   "beat": 4
+  },
+  {
+   "w": "Problem",
+   "start": 29.18,
+   "end": 29.694,
+   "beat": 5
+  },
+  {
+   "w": "three.",
+   "start": 29.714,
+   "end": 30.43,
+   "beat": 5
+  },
+  {
+   "w": "Fourteen",
+   "start": 30.45,
+   "end": 30.974,
+   "beat": 5
+  },
+  {
+   "w": "buttons",
+   "start": 30.994,
+   "end": 31.454,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 31.474,
+   "end": 31.649,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 31.669,
+   "end": 31.789,
+   "beat": 5
+  },
+  {
+   "w": "first",
+   "start": 31.794,
+   "end": 32.06,
+   "beat": 5
+  },
+  {
+   "w": "screen.",
+   "start": 32.08,
+   "end": 32.63,
+   "beat": 5
+  },
+  {
+   "w": "Where",
+   "start": 32.65,
+   "end": 32.874,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 32.894,
+   "end": 33.014,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 32.994,
+   "end": 33.134,
+   "beat": 5
+  },
+  {
+   "w": "even",
+   "start": 33.154,
+   "end": 33.374,
+   "beat": 5
+  },
+  {
+   "w": "tap?",
+   "start": 33.394,
+   "end": 34.38,
+   "beat": 5
+  },
+  {
+   "w": "Fix:",
+   "start": 34.4,
+   "end": 35.03,
+   "beat": 6
+  },
+  {
+   "w": "two",
+   "start": 35.05,
+   "end": 35.311,
+   "beat": 6
+  },
+  {
+   "w": "buttons.",
+   "start": 35.331,
+   "end": 36.03,
+   "beat": 6
+  },
+  {
+   "w": "Hours",
+   "start": 36.05,
+   "end": 36.55,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 36.57,
+   "end": 36.751,
+   "beat": 6
+  },
+  {
+   "w": "directions.",
+   "start": 36.771,
+   "end": 37.57,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 37.59,
+   "end": 37.871,
+   "beat": 6
+  },
+  {
+   "w": "is",
+   "start": 37.891,
+   "end": 38.031,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 38.051,
+   "end": 38.235,
+   "beat": 6
+  },
+  {
+   "w": "stock.",
+   "start": 38.255,
+   "end": 39.06,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 39.08,
+   "end": 39.2,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 39.18,
+   "end": 39.89,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 39.91,
+   "end": 40.111,
+   "beat": 7
+  },
+  {
+   "w": "out",
+   "start": 40.131,
+   "end": 40.29,
+   "beat": 7
+  },
+  {
+   "w": "of",
+   "start": 40.31,
+   "end": 40.46,
+   "beat": 7
+  },
+  {
+   "w": "date",
+   "start": 40.48,
+   "end": 40.671,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 40.691,
+   "end": 41.231,
+   "beat": 7
+  },
+  {
+   "w": "costs",
+   "start": 41.251,
+   "end": 41.631,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.651,
+   "end": 41.791,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 41.811,
+   "end": 42.191,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 42.211,
+   "end": 42.351,
+   "beat": 7
+  },
+  {
+   "w": "trip.",
+   "start": 42.371,
+   "end": 43.0,
+   "beat": 7
+  },
+  {
+   "w": "They",
+   "start": 43.02,
+   "end": 43.231,
+   "beat": 7
+  },
+  {
+   "w": "remember",
+   "start": 43.251,
+   "end": 43.63,
+   "beat": 7
+  },
+  {
+   "w": "that.",
+   "start": 43.65,
+   "end": 44.39,
+   "beat": 7
+  },
+  {
+   "w": "Do",
+   "start": 44.41,
+   "end": 44.671,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 44.691,
+   "end": 44.831,
+   "beat": 8
+  },
+  {
+   "w": "holiday",
+   "start": 44.851,
+   "end": 45.231,
+   "beat": 8
+  },
+  {
+   "w": "hours",
+   "start": 45.251,
+   "end": 45.631,
+   "beat": 8
+  },
+  {
+   "w": "show",
+   "start": 45.651,
+   "end": 45.871,
+   "beat": 8
+  },
+  {
+   "w": "online?",
+   "start": 45.891,
+   "end": 46.78,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 46.8,
+   "end": 46.92,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 46.9,
+   "end": 47.02,
+   "beat": 8
+  },
+  {
+   "w": "garden",
+   "start": 47.011,
+   "end": 47.391,
+   "beat": 8
+  },
+  {
+   "w": "centre,",
+   "start": 47.411,
+   "end": 47.871,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 47.891,
+   "end": 48.511,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 48.531,
+   "end": 48.751,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 48.771,
+   "end": 48.991,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 49.011,
+   "end": 49.58,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 49.6,
+   "end": 49.871,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 49.891,
+   "end": 50.031,
+   "beat": 8
+  },
+  {
+   "w": "website,",
+   "start": 50.051,
+   "end": 50.8,
+   "beat": 8
+  },
+  {
+   "w": "where",
+   "start": 50.82,
+   "end": 50.94,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 50.96,
+   "end": 51.08,
+   "beat": 8
+  },
+  {
+   "w": "change",
+   "start": 51.091,
+   "end": 51.311,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 51.331,
+   "end": 51.53,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 51.55,
+   "end": 52.21,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 52.23,
+   "end": 52.95,
+   "beat": 8
+  },
+  {
+   "w": "prices",
+   "start": 52.97,
+   "end": 53.475,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 53.495,
+   "end": 53.635,
+   "beat": 8
+  },
+  {
+   "w": "photos",
+   "start": 53.655,
+   "end": 54.04,
+   "beat": 8
+  },
+  {
+   "w": "yourself,",
+   "start": 54.06,
+   "end": 54.7,
+   "beat": 8
+  },
+  {
+   "w": "any",
+   "start": 54.72,
+   "end": 54.98,
+   "beat": 8
+  },
+  {
+   "w": "time,",
+   "start": 55.0,
+   "end": 55.62,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 55.64,
+   "end": 55.76,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 55.74,
+   "end": 55.875,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 55.895,
+   "end": 56.275,
+   "beat": 8
+  },
+  {
+   "w": "Business",
+   "start": 56.295,
+   "end": 56.675,
+   "beat": 8
+  },
+  {
+   "w": "Profile",
+   "start": 56.695,
+   "end": 57.285,
+   "beat": 8
+  },
+  {
+   "w": "completed,",
+   "start": 57.305,
+   "end": 57.9,
+   "beat": 8
+  },
+  {
+   "w": "with",
+   "start": 57.92,
+   "end": 58.12,
+   "beat": 8
+  },
+  {
+   "w": "services,",
+   "start": 58.14,
+   "end": 58.835,
+   "beat": 8
+  },
+  {
+   "w": "hours,",
+   "start": 58.855,
+   "end": 59.42,
+   "beat": 8
+  },
+  {
+   "w": "areas",
+   "start": 59.44,
+   "end": 59.955,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 59.975,
+   "end": 60.13,
+   "beat": 8
+  },
+  {
+   "w": "photos.",
+   "start": 60.15,
+   "end": 60.86,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 60.88,
+   "end": 62.08,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.65
+  },
+  {
+   "i": 1,
+   "start": 7.65,
+   "word0": 19,
+   "v": {},
+   "end": 14.25
+  },
+  {
+   "i": 2,
+   "start": 14.25,
+   "word0": 37,
+   "v": {},
+   "end": 20.09
+  },
+  {
+   "i": 3,
+   "start": 20.09,
+   "word0": 56,
+   "v": {},
+   "end": 25.01
+  },
+  {
+   "i": 4,
+   "start": 25.01,
+   "word0": 69,
+   "v": {},
+   "end": 29.18
+  },
+  {
+   "i": 5,
+   "start": 29.18,
+   "word0": 82,
+   "v": {},
+   "end": 34.4
+  },
+  {
+   "i": 6,
+   "start": 34.4,
+   "word0": 95,
+   "v": {},
+   "end": 39.08
+  },
+  {
+   "i": 7,
+   "start": 39.08,
+   "word0": 105,
+   "v": {},
+   "end": 44.41
+  },
+  {
+   "i": 8,
+   "start": 44.41,
+   "word0": 120,
+   "v": {},
+   "end": 62.625
+  }
+ ],
+ "hook": "This garden centre has the best plants in town. Its website sends people to a locked gate. Three fixes.",
+ "series": "Fix this website",
+ "title": "A locked gate",
+ "end": {}
+}

@@ -1,0 +1,231 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source",
+  "50.1%"
+ ],
+ "allowWhy": "the source (Statistics Canada, 2026) is named on screen; 50.1% is the exact figure behind the spoken \"only half\"",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@know",
+   "size": 72,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@One",
+   "to": "@five",
+   "at": "@One",
+   "key": [
+    "five"
+   ],
+   "size": 200,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@Statistics",
+    "@Canada"
+   ],
+   "year": [
+    "@2026",
+    "@2026"
+   ],
+   "sub": [
+    "@sell",
+    "@over"
+   ],
+   "key": [
+    "sell"
+   ],
+   "source": "Source: Statistics Canada, 2026"
+  },
+  {
+   "kind": "dots",
+   "beat": 1,
+   "at": "@20.3%",
+   "chip": [
+    "@within",
+    "@years"
+   ],
+   "source": "Source: Statistics Canada, 2026",
+   "phases": [
+    {
+     "at": "@20.3%",
+     "n": 20,
+     "num": "20.3%",
+     "from": "@sell",
+     "to": "@years",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 2,
+   "from": "@And",
+   "to": "@buyer",
+   "key": [
+    "half"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "dots",
+   "beat": 2,
+   "at": "@half",
+   "chip": [
+    "@qualified",
+    "@buyer"
+   ],
+   "source": "Source: Statistics Canada, 2026",
+   "phases": [
+    {
+     "at": "@half",
+     "n": 50,
+     "num": "50.1%",
+     "from": "@expect",
+     "to": "@buyer",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@So",
+   "to": "@for",
+   "key": [
+    "buyer"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@Not",
+   "to": "@memory",
+   "at": "@Not",
+   "key": [
+    "memory"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@What#2",
+   "to": "@them",
+   "at": "@What#2",
+   "key": [
+    "without"
+   ],
+   "size": 120,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 4,
+   "items": [
+    {
+     "at": "@A",
+     "to": "@list",
+     "icon": "person"
+    },
+    {
+     "at": "@Reviews",
+     "to": "@Reviews",
+     "icon": "star"
+    },
+    {
+     "at": "@Bookings",
+     "to": "@calendar",
+     "icon": "calendar"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@Build",
+   "to": "@sell",
+   "key": [
+    "sell"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@And#2",
+   "to": "@sell#2",
+   "at": "@And#2",
+   "key": [
+    "Tuesday"
+   ],
+   "size": 100,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@now",
+   "key": [
+    "without"
+   ],
+   "size": 92,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@Could",
+    "@you"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@after"
+    },
+    {
+     "from": "@and#2",
+     "to": "@customer"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

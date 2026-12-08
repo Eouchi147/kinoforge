@@ -1,0 +1,132 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I do alterations from home. Should my home address be on my website?"
+    },
+    {
+     "at": "@b0:It",
+     "side": "in",
+     "text": "It feels like a lot."
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: the full address, on every page.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Easy to find",
+        "at": "@b2:Easy"
+       }
+      ],
+      "cons": [
+       {
+        "text": "so is your front door, at any hour",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: no address at all.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Private",
+        "at": "@b3:Private"
+       }
+      ],
+      "cons": [
+       {
+        "text": "search cannot place you, and customers wonder if you are real",
+        "at": "@b3:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: show your area, not your street.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "On your page and on your profile",
+        "at": "@b4:On"
+       },
+       {
+        "text": "The exact address goes out with each confirmed booking",
+        "at": "@b4:The"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then people nearby find you. And only the ones with an appointment knock on your door."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@be",
+   "to": "@appointment",
+   "key": [
+    "appointment"
+   ],
+   "size": 76,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@photos"
+    },
+    {
+     "from": "@and#2",
+     "to": "@address"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

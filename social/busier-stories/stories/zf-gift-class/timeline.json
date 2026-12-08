@@ -1,0 +1,1141 @@
+{
+ "duration": 60.905,
+ "words": [
+  {
+   "w": "You",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "teach",
+   "start": 0.38,
+   "end": 0.6,
+   "beat": 0
+  },
+  {
+   "w": "pottery",
+   "start": 0.62,
+   "end": 1.06,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 1.08,
+   "end": 1.2,
+   "beat": 0
+  },
+  {
+   "w": "your",
+   "start": 1.18,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "basement",
+   "start": 1.34,
+   "end": 1.71,
+   "beat": 0
+  },
+  {
+   "w": "studio.",
+   "start": 1.73,
+   "end": 2.29,
+   "beat": 0
+  },
+  {
+   "w": "In",
+   "start": 2.31,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "December,",
+   "start": 2.46,
+   "end": 3.12,
+   "beat": 0
+  },
+  {
+   "w": "the",
+   "start": 3.14,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "same",
+   "start": 3.34,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "message,",
+   "start": 3.58,
+   "end": 4.36,
+   "beat": 0
+  },
+  {
+   "w": "again",
+   "start": 4.38,
+   "end": 4.76,
+   "beat": 0
+  },
+  {
+   "w": "and",
+   "start": 4.78,
+   "end": 5.0,
+   "beat": 0
+  },
+  {
+   "w": "again:",
+   "start": 5.02,
+   "end": 5.59,
+   "beat": 0
+  },
+  {
+   "w": "can",
+   "start": 5.61,
+   "end": 5.73,
+   "beat": 0
+  },
+  {
+   "w": "I",
+   "start": 5.74,
+   "end": 5.86,
+   "beat": 0
+  },
+  {
+   "w": "give",
+   "start": 5.82,
+   "end": 5.96,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 5.98,
+   "end": 6.1,
+   "beat": 0
+  },
+  {
+   "w": "class",
+   "start": 6.06,
+   "end": 6.34,
+   "beat": 0
+  },
+  {
+   "w": "as",
+   "start": 6.36,
+   "end": 6.48,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 6.46,
+   "end": 6.58,
+   "beat": 0
+  },
+  {
+   "w": "gift?",
+   "start": 6.56,
+   "end": 7.27,
+   "beat": 0
+  },
+  {
+   "w": "Here",
+   "start": 7.29,
+   "end": 7.41,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.42,
+   "end": 7.54,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.52,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "thing.",
+   "start": 7.645,
+   "end": 8.23,
+   "beat": 1
+  },
+  {
+   "w": "A",
+   "start": 8.25,
+   "end": 8.37,
+   "beat": 1
+  },
+  {
+   "w": "gift",
+   "start": 8.34,
+   "end": 8.72,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 8.74,
+   "end": 8.86,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 8.82,
+   "end": 8.96,
+   "beat": 1
+  },
+  {
+   "w": "sale",
+   "start": 8.98,
+   "end": 9.36,
+   "beat": 1
+  },
+  {
+   "w": "you",
+   "start": 9.38,
+   "end": 9.52,
+   "beat": 1
+  },
+  {
+   "w": "did",
+   "start": 9.54,
+   "end": 9.76,
+   "beat": 1
+  },
+  {
+   "w": "not",
+   "start": 9.78,
+   "end": 10.0,
+   "beat": 1
+  },
+  {
+   "w": "have",
+   "start": 10.02,
+   "end": 10.16,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 10.18,
+   "end": 10.33,
+   "beat": 1
+  },
+  {
+   "w": "look",
+   "start": 10.35,
+   "end": 10.48,
+   "beat": 1
+  },
+  {
+   "w": "for.",
+   "start": 10.5,
+   "end": 11.02,
+   "beat": 1
+  },
+  {
+   "w": "But",
+   "start": 11.04,
+   "end": 11.16,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 11.14,
+   "end": 11.28,
+   "beat": 1
+  },
+  {
+   "w": "vague",
+   "start": 11.3,
+   "end": 11.68,
+   "beat": 1
+  },
+  {
+   "w": "promise",
+   "start": 11.7,
+   "end": 12.08,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 12.1,
+   "end": 12.24,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 12.26,
+   "end": 12.38,
+   "beat": 1
+  },
+  {
+   "w": "card",
+   "start": 12.34,
+   "end": 12.72,
+   "beat": 1
+  },
+  {
+   "w": "helps",
+   "start": 12.74,
+   "end": 13.2,
+   "beat": 1
+  },
+  {
+   "w": "nobody.",
+   "start": 13.22,
+   "end": 13.99,
+   "beat": 1
+  },
+  {
+   "w": "So",
+   "start": 14.01,
+   "end": 14.16,
+   "beat": 2
+  },
+  {
+   "w": "make",
+   "start": 14.18,
+   "end": 14.32,
+   "beat": 2
+  },
+  {
+   "w": "it",
+   "start": 14.34,
+   "end": 14.48,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.5,
+   "end": 14.62,
+   "beat": 2
+  },
+  {
+   "w": "real",
+   "start": 14.58,
+   "end": 14.8,
+   "beat": 2
+  },
+  {
+   "w": "gift.",
+   "start": 14.82,
+   "end": 15.7,
+   "beat": 2
+  },
+  {
+   "w": "One:",
+   "start": 15.72,
+   "end": 16.48,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 16.5,
+   "end": 16.62,
+   "beat": 2
+  },
+  {
+   "w": "gift",
+   "start": 16.601,
+   "end": 16.901,
+   "beat": 2
+  },
+  {
+   "w": "note",
+   "start": 16.921,
+   "end": 17.141,
+   "beat": 2
+  },
+  {
+   "w": "with",
+   "start": 17.161,
+   "end": 17.301,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 17.321,
+   "end": 17.441,
+   "beat": 2
+  },
+  {
+   "w": "name",
+   "start": 17.401,
+   "end": 17.621,
+   "beat": 2
+  },
+  {
+   "w": "and",
+   "start": 17.641,
+   "end": 17.79,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 17.81,
+   "end": 17.941,
+   "beat": 2
+  },
+  {
+   "w": "code.",
+   "start": 17.961,
+   "end": 18.61,
+   "beat": 2
+  },
+  {
+   "w": "Something",
+   "start": 18.63,
+   "end": 18.881,
+   "beat": 2
+  },
+  {
+   "w": "to",
+   "start": 18.901,
+   "end": 19.021,
+   "beat": 2
+  },
+  {
+   "w": "put",
+   "start": 19.001,
+   "end": 19.13,
+   "beat": 2
+  },
+  {
+   "w": "under",
+   "start": 19.15,
+   "end": 19.305,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 19.325,
+   "end": 19.445,
+   "beat": 2
+  },
+  {
+   "w": "tree.",
+   "start": 19.45,
+   "end": 20.33,
+   "beat": 2
+  },
+  {
+   "w": "Two:",
+   "start": 20.35,
+   "end": 20.98,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 21.0,
+   "end": 21.12,
+   "beat": 3
+  },
+  {
+   "w": "date",
+   "start": 21.081,
+   "end": 21.381,
+   "beat": 3
+  },
+  {
+   "w": "range.",
+   "start": 21.401,
+   "end": 21.94,
+   "beat": 3
+  },
+  {
+   "w": "Classes",
+   "start": 21.96,
+   "end": 22.421,
+   "beat": 3
+  },
+  {
+   "w": "from",
+   "start": 22.441,
+   "end": 22.581,
+   "beat": 3
+  },
+  {
+   "w": "January",
+   "start": 22.601,
+   "end": 23.061,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 23.081,
+   "end": 23.201,
+   "beat": 3
+  },
+  {
+   "w": "April.",
+   "start": 23.215,
+   "end": 23.69,
+   "beat": 3
+  },
+  {
+   "w": "No",
+   "start": 23.71,
+   "end": 23.941,
+   "beat": 3
+  },
+  {
+   "w": "forever",
+   "start": 23.961,
+   "end": 24.421,
+   "beat": 3
+  },
+  {
+   "w": "promises.",
+   "start": 24.441,
+   "end": 25.47,
+   "beat": 3
+  },
+  {
+   "w": "Three:",
+   "start": 25.49,
+   "end": 26.13,
+   "beat": 4
+  },
+  {
+   "w": "one",
+   "start": 26.15,
+   "end": 26.466,
+   "beat": 4
+  },
+  {
+   "w": "page",
+   "start": 26.486,
+   "end": 26.786,
+   "beat": 4
+  },
+  {
+   "w": "that",
+   "start": 26.806,
+   "end": 27.026,
+   "beat": 4
+  },
+  {
+   "w": "says",
+   "start": 27.046,
+   "end": 27.266,
+   "beat": 4
+  },
+  {
+   "w": "how",
+   "start": 27.286,
+   "end": 27.486,
+   "beat": 4
+  },
+  {
+   "w": "to",
+   "start": 27.506,
+   "end": 27.626,
+   "beat": 4
+  },
+  {
+   "w": "book",
+   "start": 27.606,
+   "end": 27.835,
+   "beat": 4
+  },
+  {
+   "w": "with",
+   "start": 27.855,
+   "end": 27.985,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 28.005,
+   "end": 28.125,
+   "beat": 4
+  },
+  {
+   "w": "code.",
+   "start": 28.13,
+   "end": 28.75,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 28.77,
+   "end": 28.89,
+   "beat": 4
+  },
+  {
+   "w": "person",
+   "start": 28.886,
+   "end": 29.106,
+   "beat": 4
+  },
+  {
+   "w": "who",
+   "start": 29.126,
+   "end": 29.266,
+   "beat": 4
+  },
+  {
+   "w": "opens",
+   "start": 29.286,
+   "end": 29.57,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 29.59,
+   "end": 29.9,
+   "beat": 4
+  },
+  {
+   "w": "books",
+   "start": 29.92,
+   "end": 30.185,
+   "beat": 4
+  },
+  {
+   "w": "alone.",
+   "start": 30.205,
+   "end": 30.79,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 30.81,
+   "end": 31.106,
+   "beat": 5
+  },
+  {
+   "w": "December",
+   "start": 31.126,
+   "end": 31.586,
+   "beat": 5
+  },
+  {
+   "w": "brings",
+   "start": 31.606,
+   "end": 31.906,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 31.926,
+   "end": 32.066,
+   "beat": 5
+  },
+  {
+   "w": "January",
+   "start": 32.086,
+   "end": 32.626,
+   "beat": 5
+  },
+  {
+   "w": "students.",
+   "start": 32.646,
+   "end": 33.39,
+   "beat": 5
+  },
+  {
+   "w": "And",
+   "start": 33.41,
+   "end": 33.53,
+   "beat": 5
+  },
+  {
+   "w": "nobody",
+   "start": 33.537,
+   "end": 33.837,
+   "beat": 5
+  },
+  {
+   "w": "has",
+   "start": 33.857,
+   "end": 33.997,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 34.017,
+   "end": 34.157,
+   "beat": 5
+  },
+  {
+   "w": "call",
+   "start": 34.177,
+   "end": 34.317,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 34.337,
+   "end": 34.477,
+   "beat": 5
+  },
+  {
+   "w": "ask",
+   "start": 34.497,
+   "end": 34.717,
+   "beat": 5
+  },
+  {
+   "w": "how",
+   "start": 34.737,
+   "end": 34.877,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 34.897,
+   "end": 35.065,
+   "beat": 5
+  },
+  {
+   "w": "works.",
+   "start": 35.085,
+   "end": 35.87,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 35.89,
+   "end": 36.01,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 36.017,
+   "end": 36.69,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 36.71,
+   "end": 36.957,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 36.977,
+   "end": 37.117,
+   "beat": 6
+  },
+  {
+   "w": "want",
+   "start": 37.137,
+   "end": 37.277,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 37.297,
+   "end": 37.437,
+   "beat": 6
+  },
+  {
+   "w": "give",
+   "start": 37.457,
+   "end": 37.597,
+   "beat": 6
+  },
+  {
+   "w": "your",
+   "start": 37.617,
+   "end": 37.757,
+   "beat": 6
+  },
+  {
+   "w": "work",
+   "start": 37.777,
+   "end": 37.977,
+   "beat": 6
+  },
+  {
+   "w": "as",
+   "start": 37.997,
+   "end": 38.117,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 38.097,
+   "end": 38.237,
+   "beat": 6
+  },
+  {
+   "w": "gift,",
+   "start": 38.257,
+   "end": 38.82,
+   "beat": 6
+  },
+  {
+   "w": "make",
+   "start": 38.84,
+   "end": 39.037,
+   "beat": 6
+  },
+  {
+   "w": "it",
+   "start": 39.057,
+   "end": 39.197,
+   "beat": 6
+  },
+  {
+   "w": "easy",
+   "start": 39.217,
+   "end": 39.517,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 39.537,
+   "end": 39.757,
+   "beat": 6
+  },
+  {
+   "w": "give",
+   "start": 39.777,
+   "end": 40.03,
+   "beat": 6
+  },
+  {
+   "w": "and",
+   "start": 40.05,
+   "end": 40.237,
+   "beat": 6
+  },
+  {
+   "w": "easy",
+   "start": 40.257,
+   "end": 40.557,
+   "beat": 6
+  },
+  {
+   "w": "to",
+   "start": 40.577,
+   "end": 40.797,
+   "beat": 6
+  },
+  {
+   "w": "use.",
+   "start": 40.817,
+   "end": 41.42,
+   "beat": 6
+  },
+  {
+   "w": "Who",
+   "start": 41.44,
+   "end": 41.564,
+   "beat": 7
+  },
+  {
+   "w": "would",
+   "start": 41.584,
+   "end": 41.739,
+   "beat": 7
+  },
+  {
+   "w": "give",
+   "start": 41.759,
+   "end": 41.899,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.919,
+   "end": 42.059,
+   "beat": 7
+  },
+  {
+   "w": "work",
+   "start": 42.079,
+   "end": 42.245,
+   "beat": 7
+  },
+  {
+   "w": "as",
+   "start": 42.265,
+   "end": 42.385,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 42.365,
+   "end": 42.485,
+   "beat": 7
+  },
+  {
+   "w": "gift?",
+   "start": 42.44,
+   "end": 43.29,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 43.31,
+   "end": 43.43,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 43.41,
+   "end": 43.53,
+   "beat": 7
+  },
+  {
+   "w": "side",
+   "start": 43.519,
+   "end": 43.739,
+   "beat": 7
+  },
+  {
+   "w": "hustle,",
+   "start": 43.759,
+   "end": 44.35,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 44.37,
+   "end": 45.019,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 45.039,
+   "end": 45.259,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 45.279,
+   "end": 45.579,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 45.599,
+   "end": 46.23,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 46.25,
+   "end": 46.379,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 46.399,
+   "end": 46.939,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 46.959,
+   "end": 47.179,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 47.199,
+   "end": 47.415,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 47.435,
+   "end": 47.78,
+   "beat": 7
+  },
+  {
+   "w": "where",
+   "start": 47.8,
+   "end": 47.979,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 47.999,
+   "end": 48.119,
+   "beat": 7
+  },
+  {
+   "w": "change",
+   "start": 48.099,
+   "end": 48.379,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 48.399,
+   "end": 48.539,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 48.559,
+   "end": 49.549,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 49.569,
+   "end": 50.24,
+   "beat": 7
+  },
+  {
+   "w": "prices",
+   "start": 50.26,
+   "end": 50.909,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 50.929,
+   "end": 51.16,
+   "beat": 7
+  },
+  {
+   "w": "photos",
+   "start": 51.18,
+   "end": 51.629,
+   "beat": 7
+  },
+  {
+   "w": "yourself,",
+   "start": 51.649,
+   "end": 52.23,
+   "beat": 7
+  },
+  {
+   "w": "any",
+   "start": 52.25,
+   "end": 52.51,
+   "beat": 7
+  },
+  {
+   "w": "time,",
+   "start": 52.53,
+   "end": 53.13,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 53.15,
+   "end": 53.309,
+   "beat": 7
+  },
+  {
+   "w": "online",
+   "start": 53.329,
+   "end": 53.789,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 53.809,
+   "end": 54.189,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 54.209,
+   "end": 54.349,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 54.369,
+   "end": 54.509,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 54.529,
+   "end": 54.829,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 54.849,
+   "end": 55.309,
+   "beat": 7
+  },
+  {
+   "w": "times.",
+   "start": 55.329,
+   "end": 55.99,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 56.01,
+   "end": 57.21,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.29
+  },
+  {
+   "i": 1,
+   "start": 7.29,
+   "word0": 23,
+   "v": {},
+   "end": 14.01
+  },
+  {
+   "i": 2,
+   "start": 14.01,
+   "word0": 48,
+   "v": {},
+   "end": 20.35
+  },
+  {
+   "i": 3,
+   "start": 20.35,
+   "word0": 70,
+   "v": {},
+   "end": 25.49
+  },
+  {
+   "i": 4,
+   "start": 25.49,
+   "word0": 82,
+   "v": {},
+   "end": 30.81
+  },
+  {
+   "i": 5,
+   "start": 30.81,
+   "word0": 100,
+   "v": {},
+   "end": 35.89
+  },
+  {
+   "i": 6,
+   "start": 35.89,
+   "word0": 116,
+   "v": {},
+   "end": 41.44
+  },
+  {
+   "i": 7,
+   "start": 41.44,
+   "word0": 137,
+   "v": {},
+   "end": 58.105
+  }
+ ],
+ "hook": "You teach pottery in your basement studio. In December, the same message, again and again: can I give a class as a gift?",
+ "series": "Zero to found",
+ "title": "Can I give it as a gift?",
+ "end": {}
+}

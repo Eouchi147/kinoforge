@@ -1,0 +1,319 @@
+{
+ "theme": "fix",
+ "allow": [
+  "Dec",
+  "25",
+  "26",
+  "Closed"
+ ],
+ "allowWhy": "the holiday hours on the sample garden centre website (Boxing Day, the day the narration names)",
+ "scenes": [
+  {
+   "kind": "site",
+   "state": {
+    "trade": "garden"
+   },
+   "beat": 0,
+   "view": [
+    0.86,
+    330
+   ],
+   "down": "@gate",
+   "notes": [
+    {
+     "at": "@Three",
+     "to": "@fixes",
+     "x": 130,
+     "y": 505,
+     "size": 100,
+     "color": "#ff4d4d",
+     "rot": -0.03,
+     "maxW": 720
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "garden"
+   },
+   "beat": 1,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@one"
+   ],
+   "view": [
+    0.86,
+    330
+   ],
+   "view2": [
+    1.4,
+    300
+   ],
+   "zoom": "@The",
+   "cues": {
+    "shutT": "@shut"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      346,
+      394,
+      140
+     ],
+     "at": "@nowhere"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "garden",
+    "fix": "hours"
+   },
+   "beat": 2,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "fixAt": "@holiday",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      346,
+      394,
+      140
+     ],
+     "at": "@decide",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "garden",
+    "fixed": [
+     "hours"
+    ]
+   },
+   "beat": 3,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@two"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@The",
+    0,
+    200,
+    0.9
+   ],
+   "cues": {
+    "soldT": "@sold"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      494,
+      199,
+      140
+     ],
+     "at": "@poinsettias"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "garden",
+    "fixed": [
+     "hours"
+    ],
+    "fix": "stock"
+   },
+   "beat": 4,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Fix",
+    200,
+    200,
+    0.1
+   ],
+   "fixAt": "@mark",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      494,
+      199,
+      140
+     ],
+     "at": "@out#2",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "garden",
+    "fixed": [
+     "hours",
+     "stock"
+    ]
+   },
+   "beat": 5,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Problem",
+    "@three"
+   ],
+   "view": [
+    1.4,
+    300
+   ],
+   "scroll": [
+    "@Problem",
+    200,
+    0,
+    0.9
+   ],
+   "cues": {
+    "tapT": "@tap"
+   },
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      188,
+      394,
+      146
+     ],
+     "at": "@Fourteen"
+    }
+   ]
+  },
+  {
+   "kind": "site",
+   "state": {
+    "trade": "garden",
+    "fixed": [
+     "hours",
+     "stock"
+    ],
+    "fix": "buttons"
+   },
+   "beat": 6,
+   "in": {
+    "type": "cut"
+   },
+   "tag": [
+    "@Fix",
+    "@Fix"
+   ],
+   "ok": true,
+   "view": [
+    1.4,
+    300
+   ],
+   "fixAt": "@two",
+   "marks": [
+    {
+     "kind": "circle",
+     "box": [
+      18,
+      196,
+      394,
+      136
+     ],
+     "at": "@stock",
+     "ok": true,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@an",
+   "to": "@trip",
+   "key": [
+    "trip"
+   ],
+   "size": 84,
+   "y": 760,
+   "fam": "Oswald",
+   "weight": 700
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Do",
+    "@online"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your#2",
+     "to": "@time"
+    },
+    {
+     "from": "@and#2",
+     "to": "@photos#2"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

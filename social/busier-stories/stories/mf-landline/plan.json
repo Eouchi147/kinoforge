@@ -1,0 +1,208 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source",
+  "2023",
+  "63.3%"
+ ],
+ "allowWhy": "the source (Statistics Canada, StatsCAN Plus, 20 Dec 2023) is named on screen; 63.3% is the exact 2017 figure behind the spoken \"almost two in three\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Most",
+    "@landline"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Most",
+    "@b0:landline"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "doc",
+   "beat": 3,
+   "head": [
+    "@Statistics",
+    "@Canada"
+   ],
+   "year": [
+    "@2021",
+    "@2021"
+   ],
+   "sub": [
+    "@households",
+    "@landline"
+   ],
+   "key": [
+    "landline"
+   ],
+   "source": "Source: Statistics Canada, 2023"
+  },
+  {
+   "kind": "bars",
+   "beat": 3,
+   "at": "@2017",
+   "wide": true,
+   "max": 70,
+   "items": [
+    {
+     "at": "@2017",
+     "value": 63.3,
+     "num": "63.3%",
+     "dp": 1,
+     "from": "@In#2",
+     "to": "@2017"
+    },
+    {
+     "at": "@2017",
+     "value": 47.4,
+     "num": "47.4%",
+     "dp": 1,
+     "from": "@In",
+     "to": "@2021"
+    }
+   ]
+  },
+  {
+   "kind": "dots",
+   "beat": 4,
+   "at": "@52.2%",
+   "chip": [
+    "@cellphones",
+    "@only"
+   ],
+   "source": "Source: Statistics Canada, 2023",
+   "phases": [
+    {
+     "at": "@52.2%",
+     "n": 52,
+     "num": "52.2%",
+     "from": "@More",
+     "to": "@half",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@lot",
+   "key": [
+    "parking"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "trio",
+   "beat": 5,
+   "at": "@Between",
+   "items": [
+    {
+     "at": "@parking",
+     "to": "@lot",
+     "icon": "car"
+    },
+    {
+     "at": "@Between",
+     "to": "@errands",
+     "icon": "bag"
+    },
+    {
+     "at": "@With",
+     "to": "@free",
+     "icon": "mobile"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@If",
+   "to": "@phone",
+   "key": [
+    "wait"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@They",
+   "to": "@name",
+   "at": "@They",
+   "key": [
+    "next"
+   ],
+   "size": 120,
+   "y": 620,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@people",
+   "to": "@do",
+   "key": [
+    "anywhere"
+   ],
+   "size": 80,
+   "y": 760,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Who",
+    "@you"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@an",
+     "to": "@night"
+    },
+    {
+     "from": "@a#2",
+     "to": "@phones"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

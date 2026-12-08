@@ -1,0 +1,207 @@
+{
+ "theme": "numbers",
+ "example": false,
+ "allow": [
+  "Source"
+ ],
+ "allowWhy": "the source (CIRA, Trends in Internet Use and Attitudes, 2026) is named on screen so viewers can check it; the voice names CIRA",
+ "scenes": [
+  {
+   "kind": "type",
+   "beat": 0,
+   "from": "@Here",
+   "to": "@59%",
+   "big": "@59%",
+   "size": 72,
+   "bigSize": 260,
+   "y": 520,
+   "fam": "Bebas",
+   "zero": true
+  },
+  {
+   "kind": "doc",
+   "beat": 1,
+   "head": [
+    "@Canadian",
+    "@users"
+   ],
+   "year": [
+    "@2026",
+    "@2026"
+   ],
+   "sub": [
+    "@more",
+    "@website"
+   ],
+   "key": [
+    "website"
+   ],
+   "source": "Source: CIRA, 2026"
+  },
+  {
+   "kind": "dots",
+   "beat": 1,
+   "at": "@From",
+   "chip": [
+    "@more",
+    "@business"
+   ],
+   "source": "Source: CIRA, 2026",
+   "phases": [
+    {
+     "at": "@From",
+     "n": 59,
+     "num": "59%",
+     "from": "@more",
+     "to": "@website",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "dots",
+   "beat": 2,
+   "at": "@34%",
+   "chip": [
+    "@do",
+    "@trust"
+   ],
+   "source": "Source: CIRA, 2026",
+   "phases": [
+    {
+     "at": "@34%",
+     "n": 34,
+     "num": "34%",
+     "from": "@said",
+     "to": "@one#2",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@So",
+   "to": "@media",
+   "key": [
+    "social"
+   ],
+   "size": 100,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@Or",
+   "to": "@around",
+   "at": "@Or",
+   "key": [
+    "phone"
+   ],
+   "size": 100,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@A",
+   "to": "@decoration",
+   "key": [
+    "decoration"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@It",
+   "to": "@real",
+   "at": "@It",
+   "key": [
+    "real"
+   ],
+   "size": 110,
+   "y": 620,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "trio",
+   "beat": 5,
+   "items": [
+    {
+     "at": "@Your",
+     "to": "@name",
+     "icon": "store"
+    },
+    {
+     "at": "@Where",
+     "to": "@Where",
+     "icon": "pin"
+    },
+    {
+     "at": "@How",
+     "to": "@you#2",
+     "icon": "phone"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@Even",
+   "to": "@that",
+   "at": "@Even",
+   "key": [
+    "one"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@for",
+   "to": "@proof#2",
+   "key": [
+    "proof"
+   ],
+   "size": 88,
+   "y": 800,
+   "fam": "Bebas"
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@up"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@a#3",
+     "to": "@words"
+    },
+    {
+     "from": "@and#2",
+     "to": "@after"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

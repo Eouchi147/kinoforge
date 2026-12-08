@@ -1,0 +1,132 @@
+{
+ "theme": "asks",
+ "scenes": [
+  {
+   "kind": "dm",
+   "beat": 0,
+   "msgs": [
+    {
+     "at": "@b0:I",
+     "side": "in",
+     "zero": true,
+     "text": "I teach piano. My costs went up, and my rates have not moved in three years."
+    },
+    {
+     "at": "@b0:How",
+     "side": "in",
+     "text": "How do I raise them?"
+    },
+    {
+     "at": "@b1:Good",
+     "side": "out",
+     "text": "Good question. Here are your three options."
+    },
+    {
+     "at": "@b2:Option",
+     "side": "out",
+     "text": "Option one: raise them quietly, on the next invoice.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Simple",
+        "at": "@b2:Simple"
+       }
+      ],
+      "cons": [
+       {
+        "text": "a surprise on a bill feels like a trick",
+        "at": "@b2:But"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b3:Option",
+     "side": "out",
+     "text": "Option two: never raise them.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Nobody is upset",
+        "at": "@b3:Nobody"
+       }
+      ],
+      "cons": [
+       {
+        "text": "except you, every month",
+        "at": "@b3:Except"
+       }
+      ]
+     }
+    },
+    {
+     "at": "@b4:Option",
+     "side": "out",
+     "text": "Option three: tell families early, in writing, with a date.",
+     "rich": {
+      "kind": "option",
+      "pros": [
+       {
+        "text": "Two months ahead",
+        "at": "@b4:Two"
+       },
+       {
+        "text": "One short note: the new rate, and why",
+        "at": "@b4:One"
+       }
+      ],
+      "cons": []
+     }
+    },
+    {
+     "at": "@b5:Then",
+     "side": "out",
+     "hi": true,
+     "text": "Then families can plan. And nobody hears about it first from a bill."
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "kicker": "The lesson",
+   "from": "@a",
+   "to": "@not",
+   "key": [
+    "surprise"
+   ],
+   "size": 80,
+   "y": 780
+  },
+  {
+   "kind": "features",
+   "beat": 7,
+   "q": [
+    "@What",
+    "@next"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@your",
+     "to": "@time"
+    },
+    {
+     "from": "@and#2",
+     "to": "@phone"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 7,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}

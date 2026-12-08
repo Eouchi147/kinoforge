@@ -1,0 +1,938 @@
+{
+ "duration": 58.534,
+ "words": [
+  {
+   "w": "Myth",
+   "start": 0.26,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "or",
+   "start": 0.78,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "fact?",
+   "start": 1.02,
+   "end": 1.77,
+   "beat": 0
+  },
+  {
+   "w": "Most",
+   "start": 1.79,
+   "end": 2.14,
+   "beat": 0
+  },
+  {
+   "w": "Canadian",
+   "start": 2.16,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "businesses",
+   "start": 2.7,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "already",
+   "start": 3.34,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "use",
+   "start": 3.82,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "AI.",
+   "start": 4.14,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "Take",
+   "start": 5.1,
+   "end": 5.315,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.335,
+   "end": 5.455,
+   "beat": 1
+  },
+  {
+   "w": "second.",
+   "start": 5.41,
+   "end": 5.93,
+   "beat": 1
+  },
+  {
+   "w": "Guess.",
+   "start": 5.95,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "Myth.",
+   "start": 7.02,
+   "end": 7.99,
+   "beat": 2
+  },
+  {
+   "w": "In",
+   "start": 8.01,
+   "end": 8.14,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 8.16,
+   "end": 8.36,
+   "beat": 3
+  },
+  {
+   "w": "spring",
+   "start": 8.38,
+   "end": 8.62,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 8.64,
+   "end": 8.94,
+   "beat": 3
+  },
+  {
+   "w": "2026,",
+   "start": 8.96,
+   "end": 9.94,
+   "beat": 3
+  },
+  {
+   "w": "19.2%",
+   "start": 9.96,
+   "end": 11.16,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 11.44,
+   "end": 11.59,
+   "beat": 3
+  },
+  {
+   "w": "Canadian",
+   "start": 11.61,
+   "end": 12.14,
+   "beat": 3
+  },
+  {
+   "w": "businesses",
+   "start": 12.16,
+   "end": 12.93,
+   "beat": 3
+  },
+  {
+   "w": "said",
+   "start": 12.95,
+   "end": 13.1,
+   "beat": 3
+  },
+  {
+   "w": "they",
+   "start": 13.12,
+   "end": 13.26,
+   "beat": 3
+  },
+  {
+   "w": "had",
+   "start": 13.28,
+   "end": 13.42,
+   "beat": 3
+  },
+  {
+   "w": "used",
+   "start": 13.44,
+   "end": 13.7,
+   "beat": 3
+  },
+  {
+   "w": "AI",
+   "start": 13.72,
+   "end": 14.22,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 14.24,
+   "end": 14.38,
+   "beat": 3
+  },
+  {
+   "w": "make",
+   "start": 14.4,
+   "end": 14.54,
+   "beat": 3
+  },
+  {
+   "w": "their",
+   "start": 14.56,
+   "end": 14.72,
+   "beat": 3
+  },
+  {
+   "w": "products",
+   "start": 14.74,
+   "end": 15.18,
+   "beat": 3
+  },
+  {
+   "w": "or",
+   "start": 15.2,
+   "end": 15.34,
+   "beat": 3
+  },
+  {
+   "w": "deliver",
+   "start": 15.36,
+   "end": 15.74,
+   "beat": 3
+  },
+  {
+   "w": "their",
+   "start": 15.76,
+   "end": 15.9,
+   "beat": 3
+  },
+  {
+   "w": "services",
+   "start": 15.92,
+   "end": 16.46,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 16.48,
+   "end": 16.6,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 16.595,
+   "end": 16.715,
+   "beat": 3
+  },
+  {
+   "w": "past",
+   "start": 16.72,
+   "end": 16.94,
+   "beat": 3
+  },
+  {
+   "w": "year,",
+   "start": 16.96,
+   "end": 17.53,
+   "beat": 3
+  },
+  {
+   "w": "according",
+   "start": 17.55,
+   "end": 17.92,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 17.94,
+   "end": 18.1,
+   "beat": 3
+  },
+  {
+   "w": "Statistics",
+   "start": 18.12,
+   "end": 18.68,
+   "beat": 3
+  },
+  {
+   "w": "Canada.",
+   "start": 18.7,
+   "end": 19.64,
+   "beat": 3
+  },
+  {
+   "w": "Two",
+   "start": 19.66,
+   "end": 19.92,
+   "beat": 4
+  },
+  {
+   "w": "years",
+   "start": 19.94,
+   "end": 20.16,
+   "beat": 4
+  },
+  {
+   "w": "earlier,",
+   "start": 20.18,
+   "end": 20.72,
+   "beat": 4
+  },
+  {
+   "w": "it",
+   "start": 20.74,
+   "end": 20.88,
+   "beat": 4
+  },
+  {
+   "w": "was",
+   "start": 20.9,
+   "end": 21.2,
+   "beat": 4
+  },
+  {
+   "w": "6.1%.",
+   "start": 21.22,
+   "end": 22.42,
+   "beat": 4
+  },
+  {
+   "w": "It",
+   "start": 22.59,
+   "end": 22.8,
+   "beat": 4
+  },
+  {
+   "w": "tripled.",
+   "start": 22.82,
+   "end": 23.72,
+   "beat": 4
+  },
+  {
+   "w": "So",
+   "start": 23.74,
+   "end": 23.92,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 23.94,
+   "end": 24.08,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 24.1,
+   "end": 24.24,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 24.26,
+   "end": 24.48,
+   "beat": 5
+  },
+  {
+   "w": "behind.",
+   "start": 24.5,
+   "end": 25.3,
+   "beat": 5
+  },
+  {
+   "w": "But",
+   "start": 25.32,
+   "end": 25.56,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 25.58,
+   "end": 25.7,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 25.686,
+   "end": 25.906,
+   "beat": 5
+  },
+  {
+   "w": "moving",
+   "start": 25.926,
+   "end": 26.306,
+   "beat": 5
+  },
+  {
+   "w": "fast,",
+   "start": 26.326,
+   "end": 26.866,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 26.886,
+   "end": 27.026,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 27.046,
+   "end": 27.186,
+   "beat": 5
+  },
+  {
+   "w": "lot",
+   "start": 27.206,
+   "end": 27.326,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 27.346,
+   "end": 27.466,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 27.446,
+   "end": 27.586,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 27.606,
+   "end": 27.826,
+   "beat": 5
+  },
+  {
+   "w": "noise.",
+   "start": 27.846,
+   "end": 28.51,
+   "beat": 5
+  },
+  {
+   "w": "Do",
+   "start": 28.53,
+   "end": 28.786,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 28.806,
+   "end": 29.106,
+   "beat": 6
+  },
+  {
+   "w": "start",
+   "start": 29.126,
+   "end": 29.346,
+   "beat": 6
+  },
+  {
+   "w": "with",
+   "start": 29.366,
+   "end": 29.586,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 29.606,
+   "end": 29.746,
+   "beat": 6
+  },
+  {
+   "w": "tool.",
+   "start": 29.766,
+   "end": 30.5,
+   "beat": 6
+  },
+  {
+   "w": "Start",
+   "start": 30.52,
+   "end": 30.866,
+   "beat": 6
+  },
+  {
+   "w": "with",
+   "start": 30.886,
+   "end": 31.026,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 31.046,
+   "end": 31.19,
+   "beat": 6
+  },
+  {
+   "w": "job",
+   "start": 31.21,
+   "end": 31.586,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 31.606,
+   "end": 31.83,
+   "beat": 6
+  },
+  {
+   "w": "hate.",
+   "start": 31.85,
+   "end": 32.54,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 32.56,
+   "end": 32.762,
+   "beat": 6
+  },
+  {
+   "w": "call",
+   "start": 32.782,
+   "end": 33.002,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 33.022,
+   "end": 33.162,
+   "beat": 6
+  },
+  {
+   "w": "miss",
+   "start": 33.182,
+   "end": 33.482,
+   "beat": 6
+  },
+  {
+   "w": "at",
+   "start": 33.502,
+   "end": 33.642,
+   "beat": 6
+  },
+  {
+   "w": "dinner.",
+   "start": 33.662,
+   "end": 34.18,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 34.2,
+   "end": 34.442,
+   "beat": 6
+  },
+  {
+   "w": "same",
+   "start": 34.462,
+   "end": 34.842,
+   "beat": 6
+  },
+  {
+   "w": "question,",
+   "start": 34.862,
+   "end": 35.402,
+   "beat": 6
+  },
+  {
+   "w": "twenty",
+   "start": 35.422,
+   "end": 35.802,
+   "beat": 6
+  },
+  {
+   "w": "times",
+   "start": 35.822,
+   "end": 36.055,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 36.075,
+   "end": 36.195,
+   "beat": 6
+  },
+  {
+   "w": "week.",
+   "start": 36.15,
+   "end": 37.02,
+   "beat": 6
+  },
+  {
+   "w": "The",
+   "start": 37.04,
+   "end": 37.162,
+   "beat": 7
+  },
+  {
+   "w": "lesson:",
+   "start": 37.182,
+   "end": 37.95,
+   "beat": 7
+  },
+  {
+   "w": "buy",
+   "start": 37.97,
+   "end": 38.362,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 38.382,
+   "end": 38.842,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 38.862,
+   "end": 39.12,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 39.14,
+   "end": 39.26,
+   "beat": 7
+  },
+  {
+   "w": "problem",
+   "start": 39.262,
+   "end": 39.562,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 39.582,
+   "end": 39.802,
+   "beat": 7
+  },
+  {
+   "w": "have,",
+   "start": 39.822,
+   "end": 40.36,
+   "beat": 7
+  },
+  {
+   "w": "not",
+   "start": 40.38,
+   "end": 40.71,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 40.73,
+   "end": 40.85,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.862,
+   "end": 41.002,
+   "beat": 7
+  },
+  {
+   "w": "trend",
+   "start": 41.022,
+   "end": 41.322,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 41.342,
+   "end": 41.52,
+   "beat": 7
+  },
+  {
+   "w": "heard",
+   "start": 41.54,
+   "end": 41.695,
+   "beat": 7
+  },
+  {
+   "w": "about.",
+   "start": 41.715,
+   "end": 42.62,
+   "beat": 7
+  },
+  {
+   "w": "Which",
+   "start": 42.64,
+   "end": 42.93,
+   "beat": 8
+  },
+  {
+   "w": "job",
+   "start": 42.95,
+   "end": 43.242,
+   "beat": 8
+  },
+  {
+   "w": "would",
+   "start": 43.262,
+   "end": 43.402,
+   "beat": 8
+  },
+  {
+   "w": "you",
+   "start": 43.422,
+   "end": 43.562,
+   "beat": 8
+  },
+  {
+   "w": "hand",
+   "start": 43.582,
+   "end": 44.04,
+   "beat": 8
+  },
+  {
+   "w": "over",
+   "start": 44.06,
+   "end": 44.235,
+   "beat": 8
+  },
+  {
+   "w": "first?",
+   "start": 44.255,
+   "end": 44.84,
+   "beat": 8
+  },
+  {
+   "w": "For",
+   "start": 44.86,
+   "end": 44.98,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 44.96,
+   "end": 45.082,
+   "beat": 8
+  },
+  {
+   "w": "local",
+   "start": 45.102,
+   "end": 45.402,
+   "beat": 8
+  },
+  {
+   "w": "business,",
+   "start": 45.422,
+   "end": 45.98,
+   "beat": 8
+  },
+  {
+   "w": "Busier",
+   "start": 46.0,
+   "end": 46.602,
+   "beat": 8
+  },
+  {
+   "w": "is",
+   "start": 46.622,
+   "end": 46.762,
+   "beat": 8
+  },
+  {
+   "w": "one",
+   "start": 46.782,
+   "end": 47.082,
+   "beat": 8
+  },
+  {
+   "w": "system:",
+   "start": 47.102,
+   "end": 47.78,
+   "beat": 8
+  },
+  {
+   "w": "an",
+   "start": 47.8,
+   "end": 47.98,
+   "beat": 8
+  },
+  {
+   "w": "AI",
+   "start": 48.0,
+   "end": 48.362,
+   "beat": 8
+  },
+  {
+   "w": "receptionist",
+   "start": 48.382,
+   "end": 49.082,
+   "beat": 8
+  },
+  {
+   "w": "that",
+   "start": 49.102,
+   "end": 49.322,
+   "beat": 8
+  },
+  {
+   "w": "answers",
+   "start": 49.342,
+   "end": 49.802,
+   "beat": 8
+  },
+  {
+   "w": "every",
+   "start": 49.822,
+   "end": 50.122,
+   "beat": 8
+  },
+  {
+   "w": "call,",
+   "start": 50.142,
+   "end": 50.522,
+   "beat": 8
+  },
+  {
+   "w": "day",
+   "start": 50.542,
+   "end": 50.682,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 50.702,
+   "end": 50.842,
+   "beat": 8
+  },
+  {
+   "w": "night,",
+   "start": 50.862,
+   "end": 51.35,
+   "beat": 8
+  },
+  {
+   "w": "from",
+   "start": 51.37,
+   "end": 51.67,
+   "beat": 8
+  },
+  {
+   "w": "your",
+   "start": 51.69,
+   "end": 51.823,
+   "beat": 8
+  },
+  {
+   "w": "own",
+   "start": 51.843,
+   "end": 52.063,
+   "beat": 8
+  },
+  {
+   "w": "information,",
+   "start": 52.083,
+   "end": 52.658,
+   "beat": 8
+  },
+  {
+   "w": "and",
+   "start": 52.678,
+   "end": 52.798,
+   "beat": 8
+  },
+  {
+   "w": "books",
+   "start": 52.803,
+   "end": 53.115,
+   "beat": 8
+  },
+  {
+   "w": "the",
+   "start": 53.135,
+   "end": 53.255,
+   "beat": 8
+  },
+  {
+   "w": "work.",
+   "start": 53.26,
+   "end": 53.94,
+   "beat": 8
+  },
+  {
+   "w": "busier.ca",
+   "start": 53.96,
+   "end": 55.16,
+   "beat": 8
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.1
+  },
+  {
+   "i": 1,
+   "start": 5.1,
+   "word0": 9,
+   "v": {},
+   "end": 7.02
+  },
+  {
+   "i": 2,
+   "start": 7.02,
+   "word0": 13,
+   "v": {},
+   "end": 8.01
+  },
+  {
+   "i": 3,
+   "start": 8.01,
+   "word0": 14,
+   "v": {},
+   "end": 19.66
+  },
+  {
+   "i": 4,
+   "start": 19.66,
+   "word0": 44,
+   "v": {},
+   "end": 23.74
+  },
+  {
+   "i": 5,
+   "start": 23.74,
+   "word0": 52,
+   "v": {},
+   "end": 28.53
+  },
+  {
+   "i": 6,
+   "start": 28.53,
+   "word0": 69,
+   "v": {},
+   "end": 37.04
+  },
+  {
+   "i": 7,
+   "start": 37.04,
+   "word0": 94,
+   "v": {},
+   "end": 42.64
+  },
+  {
+   "i": 8,
+   "start": 42.64,
+   "word0": 110,
+   "v": {},
+   "end": 55.734
+  }
+ ],
+ "hook": "Myth or fact? Most Canadian businesses already use AI.",
+ "series": "Myth or fact",
+ "title": "Everyone uses AI now",
+ "end": {}
+}

@@ -1,0 +1,213 @@
+{
+ "theme": "myth",
+ "example": false,
+ "allow": [
+  "Source"
+ ],
+ "allowWhy": "the source (Statistics Canada, 2026) is named on screen so viewers can check it; the voice says \"Statistics Canada\"",
+ "scenes": [
+  {
+   "kind": "quote",
+   "beat": 0,
+   "head": [
+    "@Myth",
+    "@fact"
+   ],
+   "claim": [
+    "@Most",
+    "@AI"
+   ]
+  },
+  {
+   "kind": "guess",
+   "beat": 1,
+   "claim": [
+    "@b0:Most",
+    "@b0:AI"
+   ],
+   "ring": [
+    "@b1:Take",
+    "@b1:Guess^end"
+   ],
+   "verdict": "@b2:Myth",
+   "verdictWord": "Myth",
+   "pick": "Myth"
+  },
+  {
+   "kind": "type",
+   "beat": 3,
+   "from": "@In",
+   "to": "@2026",
+   "key": [
+    "2026"
+   ],
+   "size": 96,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "dots",
+   "beat": 3,
+   "at": "@19.2%",
+   "chip": [
+    "@used",
+    "@AI"
+   ],
+   "source": "Source: Statistics Canada, 2026",
+   "phases": [
+    {
+     "at": "@19.2%",
+     "n": 19,
+     "num": "19.2%",
+     "from": "@19.2%",
+     "to": "@businesses",
+     "color": "b"
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "beat": 4,
+   "at": "@6.1%",
+   "wide": true,
+   "max": 25,
+   "items": [
+    {
+     "at": "@6.1%",
+     "value": 6.1,
+     "num": "6.1%",
+     "dp": 1,
+     "from": "@Two",
+     "to": "@earlier"
+    },
+    {
+     "at": "@6.1%",
+     "value": 19.2,
+     "num": "19.2%",
+     "dp": 1,
+     "from": "@b3:In",
+     "to": "@b3:2026"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 4,
+   "from": "@It#2",
+   "to": "@tripled",
+   "at": "@It#2",
+   "key": [
+    "tripled"
+   ],
+   "size": 150,
+   "y": 620,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@So",
+   "to": "@behind",
+   "key": [
+    "behind"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 5,
+   "from": "@But",
+   "to": "@noise",
+   "at": "@But",
+   "key": [
+    "noise"
+   ],
+   "size": 96,
+   "y": 620,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "type",
+   "beat": 6,
+   "from": "@Do",
+   "to": "@tool",
+   "key": [
+    "tool"
+   ],
+   "size": 110,
+   "y": 600,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "trio",
+   "beat": 6,
+   "at": "@Start#2",
+   "items": [
+    {
+     "at": "@Start#2",
+     "to": "@hate",
+     "icon": "warn"
+    },
+    {
+     "at": "@call",
+     "to": "@dinner",
+     "icon": "phone"
+    },
+    {
+     "at": "@same",
+     "to": "@week",
+     "icon": "chat"
+    }
+   ]
+  },
+  {
+   "kind": "type",
+   "beat": 7,
+   "kicker": "The lesson",
+   "from": "@buy",
+   "to": "@about",
+   "key": [
+    "problem"
+   ],
+   "size": 76,
+   "y": 760,
+   "fam": "Play",
+   "weight": 800
+  },
+  {
+   "kind": "features",
+   "beat": 8,
+   "q": [
+    "@Which",
+    "@first"
+   ],
+   "head": [
+    "@For",
+    "@system"
+   ],
+   "items": [
+    {
+     "from": "@an",
+     "to": "@information"
+    },
+    {
+     "from": "@and#2",
+     "to": "@work"
+    }
+   ]
+  },
+  {
+   "kind": "lockup",
+   "beat": 8,
+   "at": "@busier.ca",
+   "lead": 0.3
+  }
+ ]
+}
