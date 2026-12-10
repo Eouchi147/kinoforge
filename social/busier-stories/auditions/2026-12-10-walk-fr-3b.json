@@ -1,0 +1,20 @@
+{
+ "story": "walk-fr",
+ "beats": [
+  2
+ ],
+ "takes": [
+  {
+   "label": "f",
+   "narrator": "f"
+  },
+  {
+   "label": "f2",
+   "narrator": "f"
+  },
+  {
+   "label": "a",
+   "narrator": "a"
+  }
+ ]
+}

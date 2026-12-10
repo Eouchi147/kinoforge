@@ -4,6 +4,7 @@ Newest first. One line per change or decision, with the date (UTC). Whoever chan
 
 ## 10 Dec 2026
 - 18:10 Busier: two-minute walkthrough video for the short-call card (EN and FR scripts in social/busier-stories/stories/walk-en, walk-fr; site facts from sovereign-studio site.config.js). Each beat voiced by narrators A, D and F through the voice lane (16 audition files). Free voices.
+- 18:45 Busier walkthrough: narrator F picked for both languages (cleanest word check; D drifts into English in French). French beats 3 and 6 reworded (no spoken numbers that misread) and voiced again. Free voices.
 
 ## 8 Dec 2026
 - 04:36 Busier stories: series batch 10 rendered and checked (runs 47981807687, 47984425967, 47985396486); 10 page copies, every scene's middle and end frame read; page https://claude.ai/artifact/KRj5yMvPAhrmgBdpxnf4zN; LEDGER rows rendered. 178 videos, the six months complete. Free runners.
