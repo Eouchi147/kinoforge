@@ -1,0 +1,32 @@
+{
+ "id": "walk-en",
+ "title": "Your first look, in two minutes",
+ "lang": "en",
+ "about": "Walkthrough for the short-call card on outreach first looks (sovereign-studio PR 113). Facts from site.config.js plans, terms and launch words, 10 Dec 2026. Screen recording composed outside the render lane.",
+ "beats": [
+  {
+   "say": "This is your first look. We made it from your business name, so you can see a new website before you spend a cent. Here is how it works, in two minutes."
+  },
+  {
+   "say": "It opens on a photo of your trade, with your phone number and your services. You can try other designs, and change the words and photos. The photos and wording are samples until you send us yours."
+  },
+  {
+   "say": "Now picture a customer at ten at night. With Front Desk, they pick a service and an open time, right on your site. The booking goes straight to your phone and your calendar, and they can pay a deposit as they book."
+  },
+  {
+   "say": "Front Desk also adds a chat that answers your customers day and night, only from information you approved, and books them in the conversation. After the appointment, each customer is asked for a Google review, with nothing for you to do."
+  },
+  {
+   "say": "Every plan comes with your own client page: your customers, quotes and invoices, money in and out, and QR codes. You can change your hours, services, prices and photos yourself, any time."
+  },
+  {
+   "say": "Starting is simple. You fill in a short form, and your site is live in seven business days, with two rounds of changes before it goes live. And during our launch, our first ten clients pay nothing at the start. You pay only once you have seen it built, and approved it."
+  },
+  {
+   "say": "There is no minimum term. Your domain, your content and your customer list are yours from day one."
+  },
+  {
+   "say": "Ready? Tap Get started on your page. Have a question? Reply to our email, or book ten minutes with us. Thanks for watching."
+  }
+ ]
+}
