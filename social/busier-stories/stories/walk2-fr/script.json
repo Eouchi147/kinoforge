@@ -5,7 +5,7 @@
  "about": "Walkthrough v2 for the short-call card (Sam 11 Dec 2026: several trades, slow booking, show the deposit and card payment, simple). Facts from sovereign-studio site.config.js (Front Desk includes, delivery, minimum term), 11 Dec 2026. Screen recording composed outside the render lane.",
  "beats": [
   {
-   "say": "Voici Busier. Nous créons pour votre entreprise un beau site web, fait pour votre métier : un salon d'ongles, une entreprise de paysagement, un restaurant, un salon de coiffure, ou le vôtre."
+   "say": "Bonjour! Nous créons pour votre entreprise un beau site web, fait pour votre métier : un salon d'ongles, une entreprise de paysagement, un restaurant, un salon de coiffure, ou le vôtre."
   },
   {
    "say": "Voici ce qu'il fait avec notre forfait Front Desk. Une cliente ouvre votre site, à toute heure, et appuie sur le bouton pour réserver."
@@ -32,7 +32,7 @@
    "say": "Rien de technique pour vous. Vous remplissez un court formulaire, et nous construisons tout. Votre site est en ligne en sept jours ouvrables. Aucune durée minimale, et tout reste à vous."
   },
   {
-   "say": "Prêt? Touchez Commencer sur votre page. Une question? Réservez dix minutes avec nous, et nous vous appelons. Merci d'avoir regardé."
+   "say": "Vous êtes prêt? Touchez Commencer sur votre page. Vous avez une question? Choisissez un moment de dix minutes, et nous vous appelons. Merci d'avoir regardé."
   }
  ]
 }
