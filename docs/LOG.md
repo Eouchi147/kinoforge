@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 11 Dec 2026
+- 04:00 Busier walkthrough v2 made: EN 86 s, FR 92 s, narrator F, captions burned in; four trades, booking on a sample hair salon with a CA$60 deposit and an example card payment page (labelled Example). Review page for Sam; the v1 video stays live until he approves.
 - 03:50 Busier walkthrough v2: beat 1 read as short sentences, one trade each, so each site shows long enough on screen (EN f2, FR f3). Free voices.
 - 03:40 Busier walkthrough v2: French beat 10 without the spoken number ("dix" was heard as "1"), take f3. Free voice.
 - 03:20 Busier walkthrough v2: French beats 1 and 10 reworded (the word check heard them drift into English) and English beat 4 (a word dropped), voiced again as take f2. Free voices.
