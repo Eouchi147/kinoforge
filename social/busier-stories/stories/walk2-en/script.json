@@ -5,7 +5,7 @@
  "about": "Walkthrough v2 for the short-call card (Sam 11 Dec 2026: several trades, slow booking, show the deposit and card payment, simple). Facts from sovereign-studio site.config.js (Front Desk includes, delivery, minimum term), 11 Dec 2026. Screen recording composed outside the render lane.",
  "beats": [
   {
-   "say": "This is Busier. We build your business a beautiful website, made for your trade: a nail studio, a landscaping company, a restaurant, a hair salon, or yours."
+   "say": "This is Busier. We build your business a beautiful website, made for your trade. A nail studio. A landscaping company. A restaurant. A hair salon. Or yours."
   },
   {
    "say": "Here is what it does with our Front Desk plan. A customer opens your site, at any hour, and taps Book."

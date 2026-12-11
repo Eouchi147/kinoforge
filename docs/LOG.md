@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 11 Dec 2026
+- 03:50 Busier walkthrough v2: beat 1 read as short sentences, one trade each, so each site shows long enough on screen (EN f2, FR f3). Free voices.
 - 03:40 Busier walkthrough v2: French beat 10 without the spoken number ("dix" was heard as "1"), take f3. Free voice.
 - 03:20 Busier walkthrough v2: French beats 1 and 10 reworded (the word check heard them drift into English) and English beat 4 (a word dropped), voiced again as take f2. Free voices.
 - 02:45 Busier walkthrough v2 (Sam's notes 11 Dec: several trades instead of plumbing, a slower booking, show the deposit and the card payment, simple): scripts walk2-en, walk2-fr (10 beats), narrator F only, 20 voice requests. Free voices.
