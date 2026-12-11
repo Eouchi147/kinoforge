@@ -1,0 +1,38 @@
+{
+ "id": "walk2-en",
+ "title": "What Busier does, in a minute and a half",
+ "lang": "en",
+ "about": "Walkthrough v2 for the short-call card (Sam 11 Dec 2026: several trades, slow booking, show the deposit and card payment, simple). Facts from sovereign-studio site.config.js (Front Desk includes, delivery, minimum term), 11 Dec 2026. Screen recording composed outside the render lane.",
+ "beats": [
+  {
+   "say": "This is Busier. We build your business a beautiful website, made for your trade: a nail studio, a landscaping company, a restaurant, a hair salon, or yours."
+  },
+  {
+   "say": "Here is what it does with our Front Desk plan. A customer opens your site, at any hour, and taps Book."
+  },
+  {
+   "say": "She picks a service, and who she would like. Then a day and a time. Only your real open times show."
+  },
+  {
+   "say": "She adds her name and phone number, checks everything, and taps send. The booking goes straight to your phone and your calendar."
+  },
+  {
+   "say": "You can also have customers pay when they book. You choose: a deposit to hold the time, or the full price. Here, it is a sixty dollar deposit."
+  },
+  {
+   "say": "She pays by card, in a few seconds, and the money goes straight to your own account."
+  },
+  {
+   "say": "A chat on your site answers questions day and night, from information you approved, and books people too. After the visit, each customer is asked for a Google review, with nothing for you to do."
+  },
+  {
+   "say": "You also get your own simple page, to see your customers and your money, and to change your hours, prices and photos any time."
+  },
+  {
+   "say": "Nothing technical for you. Fill in a short form, and we build everything. Your site is live in seven business days. No minimum term, and everything stays yours."
+  },
+  {
+   "say": "Ready? Tap Get started on your page. Have a question? Book ten minutes with us, and we will call you. Thanks for watching."
+  }
+ ]
+}

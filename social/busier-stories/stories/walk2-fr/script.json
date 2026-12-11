@@ -1,0 +1,38 @@
+{
+ "id": "walk2-fr",
+ "title": "Ce que fait Busier, en une minute et demie",
+ "lang": "fr",
+ "about": "Walkthrough v2 for the short-call card (Sam 11 Dec 2026: several trades, slow booking, show the deposit and card payment, simple). Facts from sovereign-studio site.config.js (Front Desk includes, delivery, minimum term), 11 Dec 2026. Screen recording composed outside the render lane.",
+ "beats": [
+  {
+   "say": "Voici Busier. Nous créons pour votre entreprise un beau site web, fait pour votre métier : un salon d'ongles, une entreprise de paysagement, un restaurant, un salon de coiffure, ou le vôtre."
+  },
+  {
+   "say": "Voici ce qu'il fait avec notre forfait Front Desk. Une cliente ouvre votre site, à toute heure, et appuie sur le bouton pour réserver."
+  },
+  {
+   "say": "Elle choisit un service, et la personne qu'elle préfère. Puis un jour et une heure. Seules vos vraies disponibilités s'affichent."
+  },
+  {
+   "say": "Elle ajoute son nom et son numéro de téléphone, vérifie tout, et envoie. La réservation arrive tout de suite sur votre téléphone et dans votre calendrier."
+  },
+  {
+   "say": "Vos clients peuvent aussi payer en réservant. Vous choisissez : un dépôt pour garder la place, ou le prix complet. Ici, c'est un dépôt de soixante dollars."
+  },
+  {
+   "say": "Elle paie par carte, en quelques secondes, et l'argent va directement dans votre propre compte."
+  },
+  {
+   "say": "Un clavardage sur votre site répond aux questions jour et nuit, à partir de l'information que vous avez approuvée, et prend aussi des réservations. Après la visite, chaque client reçoit une demande d'avis Google, sans rien à faire de votre part."
+  },
+  {
+   "say": "Vous avez aussi votre propre page, toute simple, pour voir vos clients et votre argent, et changer vos heures, vos prix et vos photos en tout temps."
+  },
+  {
+   "say": "Rien de technique pour vous. Vous remplissez un court formulaire, et nous construisons tout. Votre site est en ligne en sept jours ouvrables. Aucune durée minimale, et tout reste à vous."
+  },
+  {
+   "say": "Prêt? Touchez Commencer sur votre page. Une question? Réservez dix minutes avec nous, et nous vous appelons. Merci d'avoir regardé."
+  }
+ ]
+}
