@@ -107,7 +107,9 @@ for k, (w, t) in enumerate(heard):
     stamps[k] = heard[k][1]                                # where a word went counts for the words after it
 
 # 3. line the script up with what was heard
-norm = lambda w: re.sub(r'[^a-z0-9]', '', w.lower())
+import unicodedata
+# accents folded first, so French words (à, été, réservé) compare letter for letter
+norm = lambda w: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', w.lower()).encode('ascii', 'ignore').decode())
 shown, said, owner = [], [], []            # said: every spoken word; owner: which shown word it belongs to
 for bi, b in enumerate(S['beats']):
     for sh, sp in tokens(b['say']):
