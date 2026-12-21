@@ -1,0 +1,965 @@
+{
+ "duration": 56.266,
+ "words": [
+  {
+   "w": "At",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "11:58",
+   "start": 0.54,
+   "end": 1.375,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.395,
+   "end": 1.515,
+   "beat": 0
+  },
+  {
+   "w": "night,",
+   "start": 1.495,
+   "end": 2.07,
+   "beat": 0
+  },
+  {
+   "w": "Jason",
+   "start": 2.09,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "gets",
+   "start": 2.54,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 2.7,
+   "end": 2.84,
+   "beat": 0
+  },
+  {
+   "w": "text",
+   "start": 2.86,
+   "end": 3.11,
+   "beat": 0
+  },
+  {
+   "w": "from",
+   "start": 3.13,
+   "end": 3.32,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 3.34,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "landlord.",
+   "start": 3.5,
+   "end": 4.35,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 4.37,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "inspection",
+   "start": 4.54,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 5.1,
+   "end": 5.34,
+   "beat": 0
+  },
+  {
+   "w": "Friday",
+   "start": 5.36,
+   "end": 5.88,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 5.9,
+   "end": 6.04,
+   "beat": 0
+  },
+  {
+   "w": "noon.",
+   "start": 6.06,
+   "end": 6.82,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 6.84,
+   "end": 6.96,
+   "beat": 1
+  },
+  {
+   "w": "apartment",
+   "start": 6.94,
+   "end": 7.24,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.26,
+   "end": 7.9,
+   "beat": 1
+  },
+  {
+   "w": "boxes,",
+   "start": 7.92,
+   "end": 8.495,
+   "beat": 1
+  },
+  {
+   "w": "dust,",
+   "start": 8.515,
+   "end": 8.895,
+   "beat": 1
+  },
+  {
+   "w": "and",
+   "start": 8.915,
+   "end": 9.055,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 9.075,
+   "end": 9.215,
+   "beat": 1
+  },
+  {
+   "w": "week",
+   "start": 9.235,
+   "end": 9.455,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 9.475,
+   "end": 9.615,
+   "beat": 1
+  },
+  {
+   "w": "dishes.",
+   "start": 9.635,
+   "end": 10.41,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 10.43,
+   "end": 10.55,
+   "beat": 1
+  },
+  {
+   "w": "needs",
+   "start": 10.515,
+   "end": 10.735,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 10.755,
+   "end": 10.895,
+   "beat": 1
+  },
+  {
+   "w": "cleaner,",
+   "start": 10.915,
+   "end": 11.53,
+   "beat": 1
+  },
+  {
+   "w": "fast.",
+   "start": 11.55,
+   "end": 12.48,
+   "beat": 1
+  },
+  {
+   "w": "Every",
+   "start": 12.5,
+   "end": 12.735,
+   "beat": 2
+  },
+  {
+   "w": "cleaning",
+   "start": 12.755,
+   "end": 13.215,
+   "beat": 2
+  },
+  {
+   "w": "company",
+   "start": 13.235,
+   "end": 13.615,
+   "beat": 2
+  },
+  {
+   "w": "closed",
+   "start": 13.635,
+   "end": 14.015,
+   "beat": 2
+  },
+  {
+   "w": "hours",
+   "start": 14.035,
+   "end": 14.43,
+   "beat": 2
+  },
+  {
+   "w": "ago.",
+   "start": 14.45,
+   "end": 15.06,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 15.08,
+   "end": 15.215,
+   "beat": 2
+  },
+  {
+   "w": "one",
+   "start": 15.235,
+   "end": 15.455,
+   "beat": 2
+  },
+  {
+   "w": "website",
+   "start": 15.475,
+   "end": 16.015,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 16.035,
+   "end": 16.18,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 16.2,
+   "end": 16.32,
+   "beat": 2
+  },
+  {
+   "w": "chat.",
+   "start": 16.275,
+   "end": 17.06,
+   "beat": 2
+  },
+  {
+   "w": "He",
+   "start": 17.08,
+   "end": 17.211,
+   "beat": 3
+  },
+  {
+   "w": "types:",
+   "start": 17.231,
+   "end": 17.92,
+   "beat": 3
+  },
+  {
+   "w": "can",
+   "start": 17.94,
+   "end": 18.091,
+   "beat": 3
+  },
+  {
+   "w": "you",
+   "start": 18.111,
+   "end": 18.231,
+   "beat": 3
+  },
+  {
+   "w": "do",
+   "start": 18.211,
+   "end": 18.331,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 18.351,
+   "end": 18.471,
+   "beat": 3
+  },
+  {
+   "w": "move",
+   "start": 18.431,
+   "end": 18.731,
+   "beat": 3
+  },
+  {
+   "w": "out",
+   "start": 18.751,
+   "end": 18.93,
+   "beat": 3
+  },
+  {
+   "w": "clean",
+   "start": 18.95,
+   "end": 19.211,
+   "beat": 3
+  },
+  {
+   "w": "on",
+   "start": 19.231,
+   "end": 19.371,
+   "beat": 3
+  },
+  {
+   "w": "Thursday?",
+   "start": 19.391,
+   "end": 20.22,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 20.24,
+   "end": 20.36,
+   "beat": 3
+  },
+  {
+   "w": "answer",
+   "start": 20.351,
+   "end": 20.731,
+   "beat": 3
+  },
+  {
+   "w": "comes",
+   "start": 20.751,
+   "end": 20.971,
+   "beat": 3
+  },
+  {
+   "w": "in",
+   "start": 20.991,
+   "end": 21.175,
+   "beat": 3
+  },
+  {
+   "w": "seconds.",
+   "start": 21.195,
+   "end": 21.88,
+   "beat": 3
+  },
+  {
+   "w": "Yes.",
+   "start": 21.9,
+   "end": 22.67,
+   "beat": 3
+  },
+  {
+   "w": "Thursday",
+   "start": 22.69,
+   "end": 23.051,
+   "beat": 4
+  },
+  {
+   "w": "at",
+   "start": 23.071,
+   "end": 23.291,
+   "beat": 4
+  },
+  {
+   "w": "nine",
+   "start": 23.311,
+   "end": 23.531,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 23.551,
+   "end": 23.72,
+   "beat": 4
+  },
+  {
+   "w": "open.",
+   "start": 23.74,
+   "end": 24.26,
+   "beat": 4
+  },
+  {
+   "w": "He",
+   "start": 24.28,
+   "end": 24.411,
+   "beat": 4
+  },
+  {
+   "w": "takes",
+   "start": 24.431,
+   "end": 24.63,
+   "beat": 4
+  },
+  {
+   "w": "it.",
+   "start": 24.65,
+   "end": 25.16,
+   "beat": 4
+  },
+  {
+   "w": "Booked.",
+   "start": 25.18,
+   "end": 25.93,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 25.95,
+   "end": 26.18,
+   "beat": 5
+  },
+  {
+   "w": "owner",
+   "start": 26.2,
+   "end": 26.5,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 26.52,
+   "end": 26.71,
+   "beat": 5
+  },
+  {
+   "w": "asleep.",
+   "start": 26.73,
+   "end": 27.49,
+   "beat": 5
+  },
+  {
+   "w": "In",
+   "start": 27.51,
+   "end": 27.63,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.64,
+   "end": 27.76,
+   "beat": 5
+  },
+  {
+   "w": "morning,",
+   "start": 27.74,
+   "end": 28.25,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 28.27,
+   "end": 28.39,
+   "beat": 5
+  },
+  {
+   "w": "booking",
+   "start": 28.37,
+   "end": 28.8,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 28.82,
+   "end": 28.94,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 28.92,
+   "end": 29.06,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 29.08,
+   "end": 29.22,
+   "beat": 5
+  },
+  {
+   "w": "phone,",
+   "start": 29.24,
+   "end": 29.78,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 29.8,
+   "end": 29.94,
+   "beat": 5
+  },
+  {
+   "w": "Jason",
+   "start": 29.96,
+   "end": 30.26,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 30.28,
+   "end": 30.66,
+   "beat": 5
+  },
+  {
+   "w": "saved",
+   "start": 30.68,
+   "end": 30.98,
+   "beat": 5
+  },
+  {
+   "w": "as",
+   "start": 31.0,
+   "end": 31.14,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 31.16,
+   "end": 31.3,
+   "beat": 5
+  },
+  {
+   "w": "new",
+   "start": 31.32,
+   "end": 31.46,
+   "beat": 5
+  },
+  {
+   "w": "customer.",
+   "start": 31.48,
+   "end": 32.46,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.48,
+   "end": 32.6,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.6,
+   "end": 33.4,
+   "beat": 6
+  },
+  {
+   "w": "urgent",
+   "start": 33.42,
+   "end": 33.78,
+   "beat": 6
+  },
+  {
+   "w": "jobs",
+   "start": 33.8,
+   "end": 34.18,
+   "beat": 6
+  },
+  {
+   "w": "get",
+   "start": 34.2,
+   "end": 34.39,
+   "beat": 6
+  },
+  {
+   "w": "booked",
+   "start": 34.41,
+   "end": 34.775,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 34.795,
+   "end": 34.915,
+   "beat": 6
+  },
+  {
+   "w": "night",
+   "start": 34.92,
+   "end": 35.22,
+   "beat": 6
+  },
+  {
+   "w": "they",
+   "start": 35.24,
+   "end": 35.38,
+   "beat": 6
+  },
+  {
+   "w": "happen.",
+   "start": 35.4,
+   "end": 36.0,
+   "beat": 6
+  },
+  {
+   "w": "By",
+   "start": 36.02,
+   "end": 36.259,
+   "beat": 6
+  },
+  {
+   "w": "morning,",
+   "start": 36.279,
+   "end": 36.749,
+   "beat": 6
+  },
+  {
+   "w": "they",
+   "start": 36.769,
+   "end": 36.899,
+   "beat": 6
+  },
+  {
+   "w": "are",
+   "start": 36.919,
+   "end": 37.139,
+   "beat": 6
+  },
+  {
+   "w": "gone.",
+   "start": 37.159,
+   "end": 37.94,
+   "beat": 6
+  },
+  {
+   "w": "Who",
+   "start": 37.96,
+   "end": 38.099,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 38.119,
+   "end": 38.499,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 38.519,
+   "end": 38.66,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 38.68,
+   "end": 39.119,
+   "beat": 7
+  },
+  {
+   "w": "at",
+   "start": 39.139,
+   "end": 39.259,
+   "beat": 7
+  },
+  {
+   "w": "midnight?",
+   "start": 39.239,
+   "end": 40.07,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 40.09,
+   "end": 40.21,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.199,
+   "end": 40.319,
+   "beat": 7
+  },
+  {
+   "w": "cleaning",
+   "start": 40.29,
+   "end": 40.739,
+   "beat": 7
+  },
+  {
+   "w": "company,",
+   "start": 40.759,
+   "end": 41.24,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 41.26,
+   "end": 41.86,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 41.88,
+   "end": 42.099,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 42.119,
+   "end": 42.42,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 42.44,
+   "end": 43.06,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 43.08,
+   "end": 43.339,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 43.359,
+   "end": 43.659,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 43.679,
+   "end": 43.979,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 43.999,
+   "end": 44.139,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 44.159,
+   "end": 44.3,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 44.32,
+   "end": 44.779,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 44.799,
+   "end": 44.94,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 44.96,
+   "end": 45.42,
+   "beat": 7
+  },
+  {
+   "w": "questions",
+   "start": 45.44,
+   "end": 45.84,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.86,
+   "end": 45.98,
+   "beat": 7
+  },
+  {
+   "w": "takes",
+   "start": 45.999,
+   "end": 46.299,
+   "beat": 7
+  },
+  {
+   "w": "bookings",
+   "start": 46.319,
+   "end": 46.859,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 46.879,
+   "end": 47.099,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 47.119,
+   "end": 47.259,
+   "beat": 7
+  },
+  {
+   "w": "night,",
+   "start": 47.279,
+   "end": 47.88,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 47.9,
+   "end": 48.219,
+   "beat": 7
+  },
+  {
+   "w": "customer",
+   "start": 48.239,
+   "end": 48.755,
+   "beat": 7
+  },
+  {
+   "w": "saved,",
+   "start": 48.775,
+   "end": 49.29,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 49.31,
+   "end": 49.499,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 49.519,
+   "end": 49.739,
+   "beat": 7
+  },
+  {
+   "w": "booking",
+   "start": 49.759,
+   "end": 50.22,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 50.24,
+   "end": 50.54,
+   "beat": 7
+  },
+  {
+   "w": "straight",
+   "start": 50.56,
+   "end": 50.79,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 50.81,
+   "end": 50.94,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 50.96,
+   "end": 51.1,
+   "beat": 7
+  },
+  {
+   "w": "phone.",
+   "start": 51.12,
+   "end": 51.77,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.79,
+   "end": 52.99,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "apartment of boxes at night, Jason on the floor reading a text, clock 11:58, tag Example"
+   },
+   "end": 6.84
+  },
+  {
+   "i": 1,
+   "start": 6.84,
+   "word0": 17,
+   "v": {
+    "show": "the mess: boxes, dust, a sink of dishes"
+   },
+   "end": 12.5
+  },
+  {
+   "i": 2,
+   "start": 12.5,
+   "word0": 32,
+   "v": {
+    "show": "cleaning company's site on his phone, the chat launcher"
+   },
+   "end": 17.08
+  },
+  {
+   "i": 3,
+   "start": 17.08,
+   "word0": 44,
+   "v": {
+    "show": "his question typed, the chat answers yes"
+   },
+   "end": 22.69
+  },
+  {
+   "i": 4,
+   "start": 22.69,
+   "word0": 61,
+   "v": {
+    "show": "slots, Thursday 9 picked, Booked"
+   },
+   "end": 25.95
+  },
+  {
+   "i": 5,
+   "start": 25.95,
+   "word0": 70,
+   "v": {
+    "show": "owner asleep, sunrise, the booking on her phone, a new customer in her list"
+   },
+   "end": 32.48
+  },
+  {
+   "i": 6,
+   "start": 32.48,
+   "word0": 91,
+   "v": {
+    "show": "lesson card"
+   },
+   "end": 37.96
+  },
+  {
+   "i": 7,
+   "start": 37.96,
+   "word0": 106,
+   "v": {
+    "show": "feature visuals: chat answering on a website, booking taken, customer saved, booking to the owner's phone; lockup"
+   },
+   "end": 53.466
+  }
+ ],
+ "hook": "At 11:58 at night, Jason gets a text from his landlord.",
+ "series": "After hours",
+ "title": "The move-out text",
+ "end": {}
+}

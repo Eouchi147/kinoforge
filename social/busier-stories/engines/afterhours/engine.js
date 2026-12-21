@@ -3,7 +3,7 @@
 // narration, never a second), checks every component and every on-screen word, and exposes window.KF.
 // Frames are a pure function of time: render(i, t) has no state, so any frame renders on its own.
 import {
-  c, setCtx, clamp, lerp, E, spring, rgba, mix, noise1, grain, makeGrain, setNarration, norm, FONT, glow,
+  c, setCtx, setLang, clamp, lerp, E, spring, rgba, mix, noise1, grain, makeGrain, setNarration, norm, FONT, glow,
 } from './core.js';
 import { PLACES } from './places.js';
 import { figure, sleeper, makeLook, POSE_NAMES } from './people.js';
@@ -113,16 +113,16 @@ export function compile(plan, tl) {
   });
   // Example tag: from frame 0 to the lesson beat (or plan.example.until)
   // the lesson beat says "lesson:" with its colon; a story may use the plain word earlier (a driving lesson)
-  const isLesson = (w) => /^lesson:$/i.test(String(w.w).trim());
+  const isLesson = (w) => /^(lesson|leçon):$/i.test(String(w.w).trim());
   let lessonBeat = tl.beats.findIndex((b, i) => tl.words.some((w) => w.beat === i && isLesson(w)));
   const lessonAny = lessonBeat < 0;
-  if (lessonAny) lessonBeat = tl.beats.findIndex((b, i) => tl.words.some((w) => w.beat === i && norm(w.w) === 'lesson'));
+  if (lessonAny) lessonBeat = tl.beats.findIndex((b, i) => tl.words.some((w) => w.beat === i && ['lesson', 'leon'].includes(norm(w.w))));
   const exUntil = plan.example && plan.example.until ? R(plan.example.until, plan.example.beat ?? 0, '(example)') : tl.beats[lessonBeat >= 0 ? lessonBeat : tl.beats.length - 2].start;
   // lesson words: everything after "lesson:" in the lesson beat
   let lessonWords = [];
   if (lessonBeat >= 0) {
     const bw = tl.words.filter((w) => w.beat === lessonBeat);
-    const li = bw.findIndex((w) => (lessonAny ? norm(w.w) === 'lesson' : isLesson(w)));
+    const li = bw.findIndex((w) => (lessonAny ? ['lesson', 'leon'].includes(norm(w.w)) : isLesson(w)));
     lessonWords = bw.slice(li + 1).map((w) => ({ w: w.w, t: w.start }));
     for (const br of (plan.lesson && plan.lesson.breakBefore) || []) { const k = lessonWords.findIndex((w) => norm(w.w).replace(/[.']/g, '') === br.toLowerCase()); if (k < 0) throw new Error(`lesson break word not found: ${br}`); lessonWords[k].br = true; }
   }
@@ -226,7 +226,7 @@ function drawInsert(sh, t, cam) {
       c.save(); c.translate(-SW * sp, 0); drawScreen(prev, t); c.restore();
       c.save(); c.translate(SW * (1 - sp), 0); drawScreen(sh, t); c.restore();
     } else drawScreen(sh, t);
-  }, { x: g.x + drift.x, y: g.y + drift.y + yOff, scale: g.scale, tilt: g.tilt * (1 + (1 - enter) * 4), skin: look ? look.skin : '#e8b48f', hand: ins.hand !== false && !!look, sleeve: look ? look.top : null });
+  }, { x: g.x + drift.x, y: g.y + drift.y + yOff, scale: g.scale, tilt: g.tilt * (1 + (1 - enter) * 4), skin: look ? look.skin : '#e8b48f', hand: ins.hand !== false && !!look, sleeve: look ? look.top : null, nails: ins.nails, chip: ins.chip });
 }
 function drawExitingInsert(t) {
   // a run that ended within the last 0.45 s slides down over the new shot
@@ -238,7 +238,7 @@ function drawExitingInsert(t) {
     if (nx && nx.run && nx.insert.phone === sh.insert.phone && !nx.insert.fresh) continue;
     const ins = sh.insert, g = insertGeom(ins), look = ins.hand && CP.cast[ins.hand];
     const k = E.in(clamp(d / 0.45));
-    phoneBody(() => drawScreen(sh, sh.run.t1), { x: g.x, y: g.y + k * 1300, scale: g.scale, tilt: g.tilt - k * 0.1, skin: look ? look.skin : '#e8b48f', hand: !!look, sleeve: look ? look.top : null });
+    phoneBody(() => drawScreen(sh, sh.run.t1), { x: g.x, y: g.y + k * 1300, scale: g.scale, tilt: g.tilt - k * 0.1, skin: look ? look.skin : '#e8b48f', hand: !!look, sleeve: look ? look.top : null, nails: sh.insert.nails, chip: sh.insert.chip });
   }
 }
 // everything that belongs to a shot: world, insert, label, card (lockup and lesson)
@@ -420,6 +420,7 @@ export async function boot(opt = {}) {
     await loadFonts();
     const [script, tl, plan, rj] = await Promise.all([getJSON(base + 'script.json'), getJSON(base + 'timeline.json'), getJSON(base + 'plan.json'), getJSON(base + 'render.json', true)]);
     TL = tl; PLAN = plan; RJ = rj || { mood: 'warm' };
+    setLang(script.lang);
     setNarration(tl.words.map((w) => w.w));
     makeGrain();
     CP = compile(plan, tl);

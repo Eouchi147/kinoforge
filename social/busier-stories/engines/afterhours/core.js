@@ -127,11 +127,23 @@ export const ALLOWED = [
   'Search', 'Calling', 'Call', 'Confirm', 'Confirmed', 'Open', 'Closed', 'Chat', 'Inbox', 'Calendar', 'Menu', 'Order',
   'Pickup', 'Today', 'Owner', 'Accept', 'Message', 'Reply', 'New', 'Book', 'Website', 'Map', 'Voicemail', 'AI receptionist',
 ];
+// French episodes (script.json "lang": "fr-ca"): the engine's own labels in French, and their French allowed words
+export let LANG = 'en';
+const FR = {
+  'Example': 'Exemple', 'Booked': 'Réservé', 'More booked customers.': 'Plus de clients qui réservent.', 'The lesson': 'La leçon',
+  'Calling': 'Appel', 'Voicemail': 'Boîte vocale', 'AI receptionist': 'Réceptionniste IA', 'Owner': 'Propriétaire', 'Chat': 'Clavardage',
+  'Book': 'Réserver', 'Confirm': 'Confirmer', 'Confirmed': 'Confirmé', 'Inbox': 'Courriel', 'Calendar': 'Calendrier', 'New': 'Nouveau',
+  'Open': 'Ouvert', 'Closed': 'Fermé', 'Menu': 'Menu', 'Order': 'Commande', 'Pickup': 'Ramassage', 'Call': 'Appeler',
+};
+export const L = (s) => (LANG === 'fr' && FR[s] != null ? FR[s] : s);
+export function setLang(l) { LANG = /^fr/i.test(l || '') ? 'fr' : 'en'; }
 export const norm = (s) => s.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9:'.]/g, '').replace(/^[.']+|[.']+$/g, '').replace(/:$/, '');
 export function setNarration(words) {
   wordSet = new Set();
   for (const w of words) wordSet.add(norm(w));
   for (const a of ALLOWED) for (const w of a.split(/\s+/)) wordSet.add(norm(w));
+  if (LANG === 'fr') for (const a of [...Object.values(FR), 'Ouvert', 'Fermé', 'Appeler', 'Message', 'Répondre', 'Accepter', "Aujourd'hui", 'Menu', 'Commande', 'Site Web', 'Carte', 'Recherche'])
+    for (const w of a.split(/\s+/)) wordSet.add(norm(w));
 }
 export function checkText(s) {
   if (okCache.has(s)) return;

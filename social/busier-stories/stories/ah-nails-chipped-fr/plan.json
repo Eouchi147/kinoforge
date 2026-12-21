@@ -1,0 +1,1318 @@
+{
+ "episode": "ah-nails-chipped-fr",
+ "accent": "#c2417a",
+ "handheld": 2,
+ "cast": {
+  "leila": {
+   "seed": 52,
+   "hair": "waves",
+   "skin": 1,
+   "hairCol": 1,
+   "top": "#7fb0a8",
+   "bottom": "#3a2f4a"
+  },
+  "owner": {
+   "seed": 63,
+   "hair": "ponytail",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#f2b134",
+   "bottom": "#2a3150"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "23:36",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:ouvre",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "cest"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       -40,
+       1.42
+      ],
+      "to": [
+       -10,
+       -50,
+       1.48
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "cassé",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -40,
+       1.5
+      ],
+      "to": [
+       60,
+       -50,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#3a2f4a",
+      "wall2": "#d68aa0",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "cal",
+        "title": "samedi",
+        "sub": "photos de fiançailles",
+        "color": "#c2417a"
+       }
+      ],
+      "hand": "leila",
+      "nails": "#c2417a",
+      "chip": true
+     },
+     "events": [
+      {
+       "at": "fiançailles",
+       "do": "n1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1120
+      ],
+      "moonX": 880,
+      "rain": false,
+      "shops": [
+       {
+        "id": "n0",
+        "x": -300,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#3f8a5a",
+        "facade": "#4a5a7a",
+        "lit": 0
+       },
+       {
+        "id": "n1",
+        "x": 260,
+        "w": 600,
+        "sign": "Salon d'ongles",
+        "trade": "nails",
+        "awning": "#c2417a",
+        "facade": "#7a5a7a",
+        "doorSign": "Fermé",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       120,
+       -40,
+       1.3
+      ],
+      "to": [
+       150,
+       -20,
+       1.38
+      ]
+     },
+     "events": [
+      {
+       "at": "fermé",
+       "do": "kick"
+      }
+     ],
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.7,
+      "wiper": "post"
+     }
+    },
+    {
+     "at": "ouvre",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -50,
+       1.5
+      ],
+      "to": [
+       50,
+       -60,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Salon d'ongles",
+      "trade": "salon",
+      "cta": "Réserver",
+      "accent": "#c2417a",
+      "hand": "leila",
+      "nails": "#c2417a",
+      "chip": true
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       50,
+       -60,
+       1.56
+      ],
+      "to": [
+       60,
+       -60,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Salon d'ongles",
+      "trade": "salon",
+      "cta": "Réserver",
+      "accent": "#c2417a",
+      "hand": "leila",
+      "nails": "#c2417a",
+      "chip": true
+     },
+     "events": [
+      {
+       "at": "Réserver",
+       "do": "cta"
+      }
+     ]
+    },
+    {
+     "at": "choisit",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       -60,
+       1.6
+      ],
+      "to": [
+       70,
+       -60,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Salon d'ongles",
+      "sub": "nouvelle pose",
+      "day": "vendredi",
+      "pick": "cinq",
+      "icon": "scissors",
+      "accent": "#c2417a",
+      "openEv": "openT",
+      "finger": true,
+      "hand": "leila",
+      "nails": "#c2417a",
+      "chip": true
+     },
+     "events": [
+      {
+       "at": "libres",
+       "do": "openT"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       70,
+       -60,
+       1.64
+      ],
+      "to": [
+       80,
+       -60,
+       1.68
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Salon d'ongles",
+      "sub": "nouvelle pose",
+      "day": "vendredi",
+      "pick": "cinq",
+      "icon": "scissors",
+      "accent": "#c2417a",
+      "openEv": "openT",
+      "finger": true,
+      "hand": "leila",
+      "nails": "#c2417a",
+      "chip": true,
+      "picked": false
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "openT",
+       "lead": 40
+      },
+      {
+       "at": "cinq",
+       "do": "pick"
+      },
+      {
+       "at": "touche",
+       "do": "tap"
+      }
+     ]
+    },
+    {
+     "at": "paie",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       80,
+       -60,
+       1.68
+      ],
+      "to": [
+       90,
+       -60,
+       1.72
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Salon d'ongles",
+      "sub": "nouvelle pose",
+      "day": "vendredi",
+      "pick": "cinq",
+      "icon": "scissors",
+      "accent": "#c2417a",
+      "openEv": "openT",
+      "finger": true,
+      "hand": "leila",
+      "nails": "#c2417a",
+      "chip": true
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "openT",
+       "lead": 80
+      },
+      {
+       "at": "beat",
+       "do": "pick",
+       "lead": 60
+      },
+      {
+       "at": "beat",
+       "do": "tap",
+       "lead": 40
+      }
+     ],
+     "stamp": {
+      "at": "paie",
+      "text": "paie en ligne",
+      "x": 540,
+      "y": 1320
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       90,
+       -60,
+       1.72
+      ],
+      "to": [
+       90,
+       -60,
+       1.74
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Salon d'ongles",
+      "sub": "nouvelle pose",
+      "day": "vendredi",
+      "pick": "cinq",
+      "icon": "scissors",
+      "accent": "#c2417a",
+      "openEv": "openT",
+      "finger": true,
+      "hand": "leila",
+      "nails": "#c2417a",
+      "chip": true
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "openT",
+       "lead": 80
+      },
+      {
+       "at": "beat",
+       "do": "pick",
+       "lead": 60
+      },
+      {
+       "at": "beat",
+       "do": "tap",
+       "lead": 40
+      },
+      {
+       "at": "Réservé",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "confirmation",
+     "place": "room",
+     "set": {
+      "variant": "living",
+      "tod": "night",
+      "sofa": "#6a4a7a",
+      "cushion": "#c2417a",
+      "toolbox": false,
+      "rug": "#3a2f4a"
+     },
+     "people": [
+      {
+       "who": "leila",
+       "x": 520,
+       "y": 1360,
+       "pose": "sit",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       90,
+       -60,
+       1.74
+      ],
+      "to": [
+       100,
+       -60,
+       1.78
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "from": "Salon d'ongles",
+      "subject": "confirmation",
+      "icon": "scissors",
+      "accent": "#c2417a",
+      "hand": "leila",
+      "nails": "#c2417a",
+      "chip": true
+     },
+     "events": [
+      {
+       "at": "arrive",
+       "do": "arrive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#1f3a2e",
+       "#c9b48a",
+       "#e9e6d2"
+      ],
+      "blanket": "#d98a5a",
+      "tod": "night",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       -140,
+       80,
+       1.44
+      ],
+      "to": [
+       -120,
+       70,
+       1.5
+      ],
+      "ease": "sine"
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.7,
+      "wiper": "wall",
+      "wiperColor": "#14201a"
+     }
+    },
+    {
+     "at": "réveil",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#1f3a2e",
+       "#c9b48a",
+       "#e9e6d2"
+      ],
+      "blanket": "#d98a5a",
+      "tod": 0.3
+     },
+     "todKeys": [
+      {
+       "at": "réveil",
+       "tod": "morning",
+       "dur": 1.4
+      }
+     ],
+     "people": [
+      {
+       "who": "owner",
+       "x": 330,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       20,
+       1.18
+      ],
+      "to": [
+       40,
+       0,
+       1.24
+      ]
+     },
+     "events": [
+      {
+       "at": "réveil",
+       "do": "notify"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    },
+    {
+     "at": "rendez-vous",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#1f3a2e",
+       "#c9b48a",
+       "#e9e6d2"
+      ],
+      "blanket": "#d98a5a",
+      "tod": "morning"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 330,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       0,
+       1.24
+      ],
+      "to": [
+       30,
+       -10,
+       1.3
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "owner",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Réservé",
+        "sub": "vendredi à cinq heures",
+        "color": "#23a26b"
+       },
+       {
+        "ev": "n2",
+        "icon": "check",
+        "title": "déjà payé",
+        "color": "#c2417a"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "rendez-vous",
+       "do": "n1"
+      },
+      {
+       "at": "payé",
+       "do": "n2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "set": {
+      "tod": "night",
+      "lake": true,
+      "dockY": 1500,
+      "moonX": 760,
+      "moonY": 520,
+      "seed": 14
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       20,
+       -10,
+       1.05
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "perdu"
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#1f3a2e",
+       "#c9b48a",
+       "#e9e6d2"
+      ],
+      "blanket": "#d98a5a",
+      "tod": "night",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       40,
+       30,
+       1.12
+      ],
+      "ease": "sine"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1120
+      ],
+      "moonX": 880,
+      "rain": false,
+      "shops": [
+       {
+        "id": "n0",
+        "x": -300,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#3f8a5a",
+        "facade": "#4a5a7a",
+        "lit": 0
+       },
+       {
+        "id": "n1",
+        "x": 260,
+        "w": 600,
+        "sign": "Salon d'ongles",
+        "trade": "nails",
+        "awning": "#c2417a",
+        "facade": "#7a5a7a",
+        "doorSign": "Fermé",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       150,
+       -20,
+       1.3
+      ],
+      "to": [
+       170,
+       -10,
+       1.36
+      ]
+     },
+     "label": {
+      "at": "système",
+      "text": "un seul système"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "n1:lit"
+      }
+     ],
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.7,
+      "wiper": "post"
+     }
+    },
+    {
+     "at": "site",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1120
+      ],
+      "moonX": 880,
+      "rain": false,
+      "shops": [
+       {
+        "id": "n0",
+        "x": -300,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#3f8a5a",
+        "facade": "#4a5a7a",
+        "lit": 0
+       },
+       {
+        "id": "n1",
+        "x": 260,
+        "w": 600,
+        "sign": "Salon d'ongles",
+        "trade": "nails",
+        "awning": "#c2417a",
+        "facade": "#7a5a7a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       170,
+       380,
+       1.6
+      ],
+      "to": [
+       180,
+       390,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Salon d'ongles",
+      "trade": "salon",
+      "cta": "Réserver",
+      "accent": "#c2417a",
+      "hand": false,
+      "nails": "#c2417a",
+      "chip": true,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "un site Web"
+     }
+    },
+    {
+     "at": "réservent",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1120
+      ],
+      "moonX": 880,
+      "rain": false,
+      "shops": [
+       {
+        "id": "n0",
+        "x": -300,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#3f8a5a",
+        "facade": "#4a5a7a",
+        "lit": 0
+       },
+       {
+        "id": "n1",
+        "x": 260,
+        "w": 600,
+        "sign": "Salon d'ongles",
+        "trade": "nails",
+        "awning": "#c2417a",
+        "facade": "#7a5a7a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       180,
+       390,
+       1.64
+      ],
+      "to": [
+       190,
+       400,
+       1.68
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Salon d'ongles",
+      "sub": "nouvelle pose",
+      "day": "vendredi",
+      "pick": "cinq",
+      "icon": "scissors",
+      "accent": "#c2417a",
+      "openEv": "openT",
+      "finger": true,
+      "hand": false,
+      "nails": "#c2417a",
+      "chip": true,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "réservent vos vraies heures libres",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "libres",
+       "do": "openT"
+      },
+      {
+       "at": "heures",
+       "do": "pick"
+      }
+     ]
+    },
+    {
+     "at": "paient",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       120,
+       1120
+      ],
+      "moonX": 880,
+      "rain": false,
+      "shops": [
+       {
+        "id": "n0",
+        "x": -300,
+        "w": 520,
+        "trade": "flowers",
+        "awning": "#3f8a5a",
+        "facade": "#4a5a7a",
+        "lit": 0
+       },
+       {
+        "id": "n1",
+        "x": 260,
+        "w": 600,
+        "sign": "Salon d'ongles",
+        "trade": "nails",
+        "awning": "#c2417a",
+        "facade": "#7a5a7a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       190,
+       400,
+       1.68
+      ],
+      "to": [
+       200,
+       400,
+       1.7
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Salon d'ongles",
+      "sub": "nouvelle pose",
+      "day": "vendredi",
+      "pick": "cinq",
+      "icon": "scissors",
+      "accent": "#c2417a",
+      "openEv": "openT",
+      "finger": true,
+      "hand": false,
+      "nails": "#c2417a",
+      "chip": true,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "paient en ligne"
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "openT",
+       "lead": 200
+      },
+      {
+       "at": "beat",
+       "do": "pick",
+       "lead": 180
+      },
+      {
+       "at": "ligne",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "chaque",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#1f3a2e",
+       "#c9b48a",
+       "#e9e6d2"
+      ],
+      "blanket": "#d98a5a",
+      "tod": "night",
+      "sleeper": true,
+      "nightPhone": "lit"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       200,
+       20,
+       1.3
+      ],
+      "to": [
+       220,
+       10,
+       1.34
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#1f3a2e",
+      "wall2": "#d98a5a",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Réservé",
+        "sub": "vendredi à cinq heures",
+        "color": "#23a26b"
+       }
+      ],
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "envoyé directement à votre téléphone",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "directement",
+       "do": "n1"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     }
+    },
+    {
+     "at": "calendrier",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#1f3a2e",
+       "#c9b48a",
+       "#e9e6d2"
+      ],
+      "blanket": "#d98a5a",
+      "tod": "night",
+      "sleeper": true,
+      "nightPhone": "lit"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       220,
+       10,
+       1.34
+      ],
+      "to": [
+       230,
+       0,
+       1.38
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "day": "vendredi",
+      "entry": "nouvelle pose",
+      "sub": "vendredi à cinq heures",
+      "accent": "#c2417a",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "et à votre calendrier"
+     },
+     "events": [
+      {
+       "at": "calendrier",
+       "do": "add"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "set": {
+      "tod": "night",
+      "horizon": 1480,
+      "moonX": 820,
+      "moonY": 360,
+      "seed": 14,
+      "tint": "#a0507a"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    }
+   ]
+  }
+ ]
+}

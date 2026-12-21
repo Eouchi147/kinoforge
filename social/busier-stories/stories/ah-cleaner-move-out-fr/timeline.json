@@ -1,0 +1,1001 @@
+{
+ "duration": 59.376,
+ "words": [
+  {
+   "w": "\u00c0",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "23:58,",
+   "start": 0.46,
+   "end": 1.66,
+   "beat": 0
+  },
+  {
+   "w": "Jason",
+   "start": 1.94,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "re\u00e7oit",
+   "start": 2.46,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "un",
+   "start": 2.78,
+   "end": 2.9,
+   "beat": 0
+  },
+  {
+   "w": "texto",
+   "start": 2.86,
+   "end": 3.34,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 3.36,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "son",
+   "start": 3.5,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "propri\u00e9taire.",
+   "start": 3.66,
+   "end": 4.65,
+   "beat": 0
+  },
+  {
+   "w": "L'inspection,",
+   "start": 4.67,
+   "end": 5.49,
+   "beat": 0
+  },
+  {
+   "w": "c'est",
+   "start": 5.51,
+   "end": 5.64,
+   "beat": 0
+  },
+  {
+   "w": "vendredi",
+   "start": 5.66,
+   "end": 6.19,
+   "beat": 0
+  },
+  {
+   "w": "midi.",
+   "start": 6.21,
+   "end": 7.02,
+   "beat": 0
+  },
+  {
+   "w": "L'appartement,",
+   "start": 7.04,
+   "end": 7.79,
+   "beat": 1
+  },
+  {
+   "w": "c'est",
+   "start": 7.81,
+   "end": 8.0,
+   "beat": 1
+  },
+  {
+   "w": "des",
+   "start": 8.02,
+   "end": 8.16,
+   "beat": 1
+  },
+  {
+   "w": "bo\u00eetes,",
+   "start": 8.18,
+   "end": 8.62,
+   "beat": 1
+  },
+  {
+   "w": "de",
+   "start": 8.64,
+   "end": 8.76,
+   "beat": 1
+  },
+  {
+   "w": "la",
+   "start": 8.74,
+   "end": 8.88,
+   "beat": 1
+  },
+  {
+   "w": "poussi\u00e8re,",
+   "start": 8.9,
+   "end": 9.61,
+   "beat": 1
+  },
+  {
+   "w": "et",
+   "start": 9.63,
+   "end": 9.84,
+   "beat": 1
+  },
+  {
+   "w": "une",
+   "start": 9.86,
+   "end": 10.0,
+   "beat": 1
+  },
+  {
+   "w": "semaine",
+   "start": 10.02,
+   "end": 10.32,
+   "beat": 1
+  },
+  {
+   "w": "de",
+   "start": 10.34,
+   "end": 10.48,
+   "beat": 1
+  },
+  {
+   "w": "vaisselle.",
+   "start": 10.5,
+   "end": 11.29,
+   "beat": 1
+  },
+  {
+   "w": "Il",
+   "start": 11.31,
+   "end": 11.44,
+   "beat": 1
+  },
+  {
+   "w": "lui",
+   "start": 11.46,
+   "end": 11.6,
+   "beat": 1
+  },
+  {
+   "w": "faut",
+   "start": 11.62,
+   "end": 11.82,
+   "beat": 1
+  },
+  {
+   "w": "un",
+   "start": 11.84,
+   "end": 11.96,
+   "beat": 1
+  },
+  {
+   "w": "m\u00e9nage,",
+   "start": 11.94,
+   "end": 12.48,
+   "beat": 1
+  },
+  {
+   "w": "vite.",
+   "start": 12.5,
+   "end": 13.42,
+   "beat": 1
+  },
+  {
+   "w": "Toutes",
+   "start": 13.44,
+   "end": 13.6,
+   "beat": 2
+  },
+  {
+   "w": "les",
+   "start": 13.62,
+   "end": 13.76,
+   "beat": 2
+  },
+  {
+   "w": "entreprises",
+   "start": 13.78,
+   "end": 14.16,
+   "beat": 2
+  },
+  {
+   "w": "de",
+   "start": 14.18,
+   "end": 14.3,
+   "beat": 2
+  },
+  {
+   "w": "m\u00e9nage",
+   "start": 14.26,
+   "end": 14.755,
+   "beat": 2
+  },
+  {
+   "w": "ont",
+   "start": 14.775,
+   "end": 14.895,
+   "beat": 2
+  },
+  {
+   "w": "ferm\u00e9",
+   "start": 14.9,
+   "end": 15.255,
+   "beat": 2
+  },
+  {
+   "w": "depuis",
+   "start": 15.275,
+   "end": 15.455,
+   "beat": 2
+  },
+  {
+   "w": "des",
+   "start": 15.475,
+   "end": 15.595,
+   "beat": 2
+  },
+  {
+   "w": "heures.",
+   "start": 15.6,
+   "end": 16.35,
+   "beat": 2
+  },
+  {
+   "w": "Mais",
+   "start": 16.37,
+   "end": 16.49,
+   "beat": 2
+  },
+  {
+   "w": "un",
+   "start": 16.49,
+   "end": 16.63,
+   "beat": 2
+  },
+  {
+   "w": "site",
+   "start": 16.65,
+   "end": 16.85,
+   "beat": 2
+  },
+  {
+   "w": "Web",
+   "start": 16.87,
+   "end": 17.081,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 17.101,
+   "end": 17.23,
+   "beat": 2
+  },
+  {
+   "w": "un",
+   "start": 17.25,
+   "end": 17.37,
+   "beat": 2
+  },
+  {
+   "w": "clavardage.",
+   "start": 17.35,
+   "end": 18.39,
+   "beat": 2
+  },
+  {
+   "w": "Il",
+   "start": 18.41,
+   "end": 18.53,
+   "beat": 3
+  },
+  {
+   "w": "\u00e9crit:",
+   "start": 18.541,
+   "end": 19.45,
+   "beat": 3
+  },
+  {
+   "w": "pouvez-vous",
+   "start": 19.47,
+   "end": 19.881,
+   "beat": 3
+  },
+  {
+   "w": "faire",
+   "start": 19.901,
+   "end": 20.041,
+   "beat": 3
+  },
+  {
+   "w": "un",
+   "start": 20.061,
+   "end": 20.181,
+   "beat": 3
+  },
+  {
+   "w": "m\u00e9nage",
+   "start": 20.141,
+   "end": 20.501,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 20.521,
+   "end": 20.641,
+   "beat": 3
+  },
+  {
+   "w": "d\u00e9part",
+   "start": 20.621,
+   "end": 21.001,
+   "beat": 3
+  },
+  {
+   "w": "jeudi?",
+   "start": 21.021,
+   "end": 21.71,
+   "beat": 3
+  },
+  {
+   "w": "La",
+   "start": 21.73,
+   "end": 21.85,
+   "beat": 3
+  },
+  {
+   "w": "r\u00e9ponse",
+   "start": 21.821,
+   "end": 22.201,
+   "beat": 3
+  },
+  {
+   "w": "arrive",
+   "start": 22.221,
+   "end": 22.57,
+   "beat": 3
+  },
+  {
+   "w": "en",
+   "start": 22.59,
+   "end": 22.71,
+   "beat": 3
+  },
+  {
+   "w": "quelques",
+   "start": 22.69,
+   "end": 22.92,
+   "beat": 3
+  },
+  {
+   "w": "secondes.",
+   "start": 22.94,
+   "end": 23.6,
+   "beat": 3
+  },
+  {
+   "w": "Oui.",
+   "start": 23.62,
+   "end": 24.25,
+   "beat": 3
+  },
+  {
+   "w": "Jeudi",
+   "start": 24.27,
+   "end": 24.555,
+   "beat": 4
+  },
+  {
+   "w": "\u00e0",
+   "start": 24.575,
+   "end": 24.695,
+   "beat": 4
+  },
+  {
+   "w": "neuf",
+   "start": 24.65,
+   "end": 24.79,
+   "beat": 4
+  },
+  {
+   "w": "heures,",
+   "start": 24.81,
+   "end": 25.145,
+   "beat": 4
+  },
+  {
+   "w": "c'est",
+   "start": 25.165,
+   "end": 25.295,
+   "beat": 4
+  },
+  {
+   "w": "libre.",
+   "start": 25.315,
+   "end": 25.92,
+   "beat": 4
+  },
+  {
+   "w": "Il",
+   "start": 25.94,
+   "end": 26.075,
+   "beat": 4
+  },
+  {
+   "w": "le",
+   "start": 26.095,
+   "end": 26.215,
+   "beat": 4
+  },
+  {
+   "w": "prend.",
+   "start": 26.195,
+   "end": 26.67,
+   "beat": 4
+  },
+  {
+   "w": "R\u00e9serv\u00e9.",
+   "start": 26.69,
+   "end": 27.41,
+   "beat": 4
+  },
+  {
+   "w": "La",
+   "start": 27.43,
+   "end": 27.598,
+   "beat": 5
+  },
+  {
+   "w": "propri\u00e9taire",
+   "start": 27.618,
+   "end": 28.29,
+   "beat": 5
+  },
+  {
+   "w": "dort.",
+   "start": 28.31,
+   "end": 28.98,
+   "beat": 5
+  },
+  {
+   "w": "Le",
+   "start": 29.0,
+   "end": 29.198,
+   "beat": 5
+  },
+  {
+   "w": "matin,",
+   "start": 29.218,
+   "end": 29.76,
+   "beat": 5
+  },
+  {
+   "w": "le",
+   "start": 29.78,
+   "end": 29.9,
+   "beat": 5
+  },
+  {
+   "w": "rendez-vous",
+   "start": 29.86,
+   "end": 30.355,
+   "beat": 5
+  },
+  {
+   "w": "est",
+   "start": 30.375,
+   "end": 30.495,
+   "beat": 5
+  },
+  {
+   "w": "sur",
+   "start": 30.5,
+   "end": 30.62,
+   "beat": 5
+  },
+  {
+   "w": "son",
+   "start": 30.625,
+   "end": 30.745,
+   "beat": 5
+  },
+  {
+   "w": "t\u00e9l\u00e9phone,",
+   "start": 30.75,
+   "end": 31.57,
+   "beat": 5
+  },
+  {
+   "w": "et",
+   "start": 31.59,
+   "end": 31.747,
+   "beat": 5
+  },
+  {
+   "w": "Jason",
+   "start": 31.767,
+   "end": 32.227,
+   "beat": 5
+  },
+  {
+   "w": "est",
+   "start": 32.247,
+   "end": 32.387,
+   "beat": 5
+  },
+  {
+   "w": "enregistr\u00e9",
+   "start": 32.407,
+   "end": 33.01,
+   "beat": 5
+  },
+  {
+   "w": "comme",
+   "start": 33.03,
+   "end": 33.185,
+   "beat": 5
+  },
+  {
+   "w": "nouveau",
+   "start": 33.205,
+   "end": 33.41,
+   "beat": 5
+  },
+  {
+   "w": "client.",
+   "start": 33.43,
+   "end": 34.25,
+   "beat": 5
+  },
+  {
+   "w": "La",
+   "start": 34.27,
+   "end": 34.39,
+   "beat": 6
+  },
+  {
+   "w": "le\u00e7on:",
+   "start": 34.407,
+   "end": 35.11,
+   "beat": 6
+  },
+  {
+   "w": "les",
+   "start": 35.13,
+   "end": 35.267,
+   "beat": 6
+  },
+  {
+   "w": "urgences",
+   "start": 35.287,
+   "end": 35.827,
+   "beat": 6
+  },
+  {
+   "w": "se",
+   "start": 35.847,
+   "end": 35.967,
+   "beat": 6
+  },
+  {
+   "w": "r\u00e9servent",
+   "start": 35.927,
+   "end": 36.367,
+   "beat": 6
+  },
+  {
+   "w": "le",
+   "start": 36.387,
+   "end": 36.507,
+   "beat": 6
+  },
+  {
+   "w": "soir",
+   "start": 36.487,
+   "end": 36.76,
+   "beat": 6
+  },
+  {
+   "w": "m\u00eame.",
+   "start": 36.78,
+   "end": 37.26,
+   "beat": 6
+  },
+  {
+   "w": "Le",
+   "start": 37.28,
+   "end": 37.427,
+   "beat": 6
+  },
+  {
+   "w": "matin,",
+   "start": 37.447,
+   "end": 37.95,
+   "beat": 6
+  },
+  {
+   "w": "elles",
+   "start": 37.97,
+   "end": 38.145,
+   "beat": 6
+  },
+  {
+   "w": "sont",
+   "start": 38.165,
+   "end": 38.295,
+   "beat": 6
+  },
+  {
+   "w": "parties.",
+   "start": 38.315,
+   "end": 39.41,
+   "beat": 6
+  },
+  {
+   "w": "Qui",
+   "start": 39.43,
+   "end": 39.55,
+   "beat": 7
+  },
+  {
+   "w": "r\u00e9pond",
+   "start": 39.53,
+   "end": 39.907,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 39.927,
+   "end": 40.052,
+   "beat": 7
+  },
+  {
+   "w": "votre",
+   "start": 40.072,
+   "end": 40.227,
+   "beat": 7
+  },
+  {
+   "w": "site",
+   "start": 40.247,
+   "end": 40.5,
+   "beat": 7
+  },
+  {
+   "w": "Web",
+   "start": 40.52,
+   "end": 40.707,
+   "beat": 7
+  },
+  {
+   "w": "\u00e0",
+   "start": 40.727,
+   "end": 40.947,
+   "beat": 7
+  },
+  {
+   "w": "minuit?",
+   "start": 40.967,
+   "end": 41.9,
+   "beat": 7
+  },
+  {
+   "w": "Pour",
+   "start": 41.92,
+   "end": 42.04,
+   "beat": 7
+  },
+  {
+   "w": "une",
+   "start": 42.04,
+   "end": 42.16,
+   "beat": 7
+  },
+  {
+   "w": "entreprise",
+   "start": 42.166,
+   "end": 42.546,
+   "beat": 7
+  },
+  {
+   "w": "de",
+   "start": 42.566,
+   "end": 42.706,
+   "beat": 7
+  },
+  {
+   "w": "m\u00e9nage,",
+   "start": 42.726,
+   "end": 43.39,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 43.41,
+   "end": 44.08,
+   "beat": 7
+  },
+  {
+   "w": "est",
+   "start": 44.1,
+   "end": 44.286,
+   "beat": 7
+  },
+  {
+   "w": "un",
+   "start": 44.306,
+   "end": 44.426,
+   "beat": 7
+  },
+  {
+   "w": "seul",
+   "start": 44.406,
+   "end": 44.675,
+   "beat": 7
+  },
+  {
+   "w": "syst\u00e8me:",
+   "start": 44.695,
+   "end": 45.28,
+   "beat": 7
+  },
+  {
+   "w": "un",
+   "start": 45.3,
+   "end": 45.42,
+   "beat": 7
+  },
+  {
+   "w": "clavardage",
+   "start": 45.38,
+   "end": 46.066,
+   "beat": 7
+  },
+  {
+   "w": "IA",
+   "start": 46.086,
+   "end": 46.546,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 46.566,
+   "end": 46.705,
+   "beat": 7
+  },
+  {
+   "w": "votre",
+   "start": 46.725,
+   "end": 46.88,
+   "beat": 7
+  },
+  {
+   "w": "site",
+   "start": 46.9,
+   "end": 47.47,
+   "beat": 7
+  },
+  {
+   "w": "qui",
+   "start": 47.49,
+   "end": 47.61,
+   "beat": 7
+  },
+  {
+   "w": "r\u00e9pond",
+   "start": 47.606,
+   "end": 47.906,
+   "beat": 7
+  },
+  {
+   "w": "aux",
+   "start": 47.926,
+   "end": 48.066,
+   "beat": 7
+  },
+  {
+   "w": "questions",
+   "start": 48.086,
+   "end": 48.386,
+   "beat": 7
+  },
+  {
+   "w": "et",
+   "start": 48.406,
+   "end": 48.546,
+   "beat": 7
+  },
+  {
+   "w": "prend",
+   "start": 48.566,
+   "end": 48.786,
+   "beat": 7
+  },
+  {
+   "w": "les",
+   "start": 48.806,
+   "end": 48.946,
+   "beat": 7
+  },
+  {
+   "w": "rendez-vous",
+   "start": 48.966,
+   "end": 49.426,
+   "beat": 7
+  },
+  {
+   "w": "jour",
+   "start": 49.446,
+   "end": 49.61,
+   "beat": 7
+  },
+  {
+   "w": "et",
+   "start": 49.63,
+   "end": 49.75,
+   "beat": 7
+  },
+  {
+   "w": "nuit,",
+   "start": 49.73,
+   "end": 50.25,
+   "beat": 7
+  },
+  {
+   "w": "chaque",
+   "start": 50.27,
+   "end": 50.59,
+   "beat": 7
+  },
+  {
+   "w": "client",
+   "start": 50.61,
+   "end": 50.987,
+   "beat": 7
+  },
+  {
+   "w": "enregistr\u00e9,",
+   "start": 51.007,
+   "end": 51.86,
+   "beat": 7
+  },
+  {
+   "w": "et",
+   "start": 51.88,
+   "end": 52.027,
+   "beat": 7
+  },
+  {
+   "w": "chaque",
+   "start": 52.047,
+   "end": 52.267,
+   "beat": 7
+  },
+  {
+   "w": "rendez-vous",
+   "start": 52.287,
+   "end": 52.827,
+   "beat": 7
+  },
+  {
+   "w": "envoy\u00e9",
+   "start": 52.847,
+   "end": 53.307,
+   "beat": 7
+  },
+  {
+   "w": "directement",
+   "start": 53.327,
+   "end": 53.867,
+   "beat": 7
+  },
+  {
+   "w": "\u00e0",
+   "start": 53.887,
+   "end": 54.012,
+   "beat": 7
+  },
+  {
+   "w": "votre",
+   "start": 54.032,
+   "end": 54.187,
+   "beat": 7
+  },
+  {
+   "w": "t\u00e9l\u00e9phone.",
+   "start": 54.207,
+   "end": 55.03,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 55.05,
+   "end": 56.216,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "apartment of boxes at night, Jason on the floor reading a text, clock 11:58, tag Example"
+   },
+   "end": 7.04
+  },
+  {
+   "i": 1,
+   "start": 7.04,
+   "word0": 13,
+   "v": {
+    "show": "the mess: boxes, dust, a sink of dishes"
+   },
+   "end": 13.44
+  },
+  {
+   "i": 2,
+   "start": 13.44,
+   "word0": 31,
+   "v": {
+    "show": "cleaning company's site on his phone, the chat launcher"
+   },
+   "end": 18.41
+  },
+  {
+   "i": 3,
+   "start": 18.41,
+   "word0": 48,
+   "v": {
+    "show": "his question typed, the chat answers yes"
+   },
+   "end": 24.27
+  },
+  {
+   "i": 4,
+   "start": 24.27,
+   "word0": 64,
+   "v": {
+    "show": "slots, Thursday 9 picked, Booked"
+   },
+   "end": 27.43
+  },
+  {
+   "i": 5,
+   "start": 27.43,
+   "word0": 74,
+   "v": {
+    "show": "owner asleep, sunrise, the booking on her phone, a new customer in her list"
+   },
+   "end": 34.27
+  },
+  {
+   "i": 6,
+   "start": 34.27,
+   "word0": 92,
+   "v": {
+    "show": "lesson card"
+   },
+   "end": 39.43
+  },
+  {
+   "i": 7,
+   "start": 39.43,
+   "word0": 106,
+   "v": {
+    "show": "feature visuals: chat answering on a website, booking taken, customer saved, booking to the owner's phone; lockup"
+   },
+   "end": 56.576
+  }
+ ],
+ "hook": "\u00c0 23 h 58, Jason re\u00e7oit un texto de son propri\u00e9taire.",
+ "series": "After hours",
+ "title": "Le texto du propri\u00e9taire",
+ "end": {}
+}

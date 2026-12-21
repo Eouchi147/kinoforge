@@ -1,0 +1,1495 @@
+{
+ "episode": "ah-plumber-cold-shower",
+ "accent": "#3a9ad9",
+ "handheld": 3,
+ "cast": {
+  "omar": {
+   "seed": 31,
+   "hair": "short",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#6f8fa8",
+   "bottom": "#2a3150",
+   "shoe": "#efe9de"
+  },
+  "owner": {
+   "seed": 44,
+   "hair": "bun",
+   "skin": 1,
+   "hairCol": 2,
+   "top": "#efe7d8",
+   "bottom": "#3d2e29"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "12:07",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:Every",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "Not"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "startled",
+       "react": "cold"
+      }
+     ],
+     "cam": {
+      "from": [
+       -210,
+       120,
+       1.18
+      ],
+      "to": [
+       -200,
+       110,
+       1.24
+      ],
+      "ease": "sine",
+      "moves": [
+       {
+        "at": "cold",
+        "to": [
+         -160,
+         60,
+         1.42
+        ],
+        "dur": 0.5
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "cold",
+       "do": "kick"
+      }
+     ]
+    },
+    {
+     "at": "parents",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       -120,
+       -40,
+       1.5
+      ],
+      "to": [
+       -100,
+       -50,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "omar",
+      "wall1": "#2a4a66",
+      "wall2": "#d9a06a",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "cal",
+        "title": "Friday",
+        "sub": "parents",
+        "color": "#3a9ad9"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "Friday",
+       "do": "n1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "stand"
+      }
+     ],
+     "cam": {
+      "from": [
+       380,
+       -40,
+       1.5
+      ],
+      "to": [
+       420,
+       -10,
+       1.62
+      ]
+     },
+     "events": [
+      {
+       "at": "silent",
+       "do": "pilot:off",
+       "lead": 4
+      }
+     ],
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "none"
+     }
+    },
+    {
+     "at": "Every",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       40,
+       0,
+       1.18
+      ],
+      "to": [
+       60,
+       10,
+       1.24
+      ]
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "post"
+     }
+    },
+    {
+     "at": "calls",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -110,
+       -50,
+       1.56
+      ],
+      "to": [
+       -100,
+       -50,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "call",
+      "hand": "omar",
+      "name": "Plumber",
+      "color": "#3a9ad9"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -100,
+       -50,
+       1.6
+      ],
+      "to": [
+       -90,
+       -50,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "call",
+      "hand": "omar",
+      "name": "Plumber",
+      "color": "#3a9ad9"
+     }
+    },
+    {
+     "at": "answers",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "ringing": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       300,
+       120,
+       1.7
+      ],
+      "to": [
+       330,
+       230,
+       2.2
+      ]
+     },
+     "events": [
+      {
+       "at": "answers",
+       "do": "p2:answer",
+       "lead": -3
+      }
+     ],
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.55,
+      "wiper": "post"
+     }
+    },
+    {
+     "at": "plumber's",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -90,
+       -50,
+       1.62
+      ],
+      "to": [
+       -80,
+       -50,
+       1.66
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": "omar",
+      "name": "Plumber",
+      "accent": "#3a9ad9",
+      "icon": "wrench",
+      "enter": "cut",
+      "fresh": true
+     },
+     "events": [
+      {
+       "at": "plumber's",
+       "do": "answer"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -80,
+       -50,
+       1.66
+      ],
+      "to": [
+       -60,
+       -60,
+       1.72
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": "omar",
+      "name": "Plumber",
+      "accent": "#3a9ad9",
+      "icon": "wrench",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "What happened?"
+       },
+       {
+        "ev": "l2",
+        "who": "me",
+        "text": "ice cold"
+       },
+       {
+        "ev": "l3",
+        "who": "ai",
+        "text": "Which morning works?"
+       },
+       {
+        "ev": "l4",
+        "who": "ai",
+        "text": "Thursday at eight is open."
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "asks",
+       "do": "l1"
+      },
+      {
+       "at": "happened^end",
+       "do": "l2",
+       "after": 4
+      },
+      {
+       "at": "which",
+       "do": "l3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       -60,
+       1.72
+      ],
+      "to": [
+       -50,
+       -60,
+       1.76
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": "omar",
+      "name": "Plumber",
+      "accent": "#3a9ad9",
+      "icon": "wrench",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "What happened?"
+       },
+       {
+        "ev": "l2",
+        "who": "me",
+        "text": "ice cold"
+       },
+       {
+        "ev": "l3",
+        "who": "ai",
+        "text": "Which morning works?"
+       },
+       {
+        "ev": "l4",
+        "who": "ai",
+        "text": "Thursday at eight is open."
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "Thursday",
+       "do": "l4"
+      }
+     ]
+    },
+    {
+     "at": "Booked",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": "night",
+      "heater": 860,
+      "mirrorX": 1400,
+      "water": "off",
+      "pilot": "off"
+     },
+     "people": [
+      {
+       "who": "omar",
+       "x": 330,
+       "y": 1290,
+       "pose": "cheer"
+      }
+     ],
+     "cam": {
+      "from": [
+       120,
+       40,
+       1.12
+      ],
+      "to": [
+       140,
+       40,
+       1.18
+      ]
+     },
+     "stamp": {
+      "at": "Booked",
+      "text": "Booked",
+      "x": 560,
+      "y": 560
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#2c2a40",
+       "#d9b48a",
+       "#efe2c8"
+      ],
+      "blanket": "#6f8fd6",
+      "tod": "night",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       -160,
+       60,
+       1.48
+      ],
+      "to": [
+       -140,
+       50,
+       1.54
+      ],
+      "ease": "sine"
+     },
+     "in": {
+      "type": "tilt",
+      "dir": -1,
+      "dur": 0.7,
+      "wiperColor": "#12141e"
+     }
+    },
+    {
+     "at": "morning",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#2c2a40",
+       "#d9b48a",
+       "#efe2c8"
+      ],
+      "blanket": "#6f8fd6",
+      "tod": 0.3
+     },
+     "todKeys": [
+      {
+       "at": "morning",
+       "tod": "morning",
+       "dur": 1.6
+      }
+     ],
+     "people": [
+      {
+       "who": "owner",
+       "x": 330,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       20,
+       1.18
+      ],
+      "to": [
+       40,
+       0,
+       1.24
+      ]
+     },
+     "events": [
+      {
+       "at": "morning",
+       "do": "notify"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    },
+    {
+     "at": "job",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#2c2a40",
+       "#d9b48a",
+       "#efe2c8"
+      ],
+      "blanket": "#6f8fd6",
+      "tod": "morning"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 330,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       0,
+       1.24
+      ],
+      "to": [
+       30,
+       -10,
+       1.3
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "owner",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Thursday at eight",
+        "color": "#23a26b"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "job",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "calendar",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "wall": [
+       "#2c2a40",
+       "#d9b48a",
+       "#efe2c8"
+      ],
+      "blanket": "#6f8fd6",
+      "tod": "morning"
+     },
+     "people": [
+      {
+       "who": "owner",
+       "x": 330,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -10,
+       1.3
+      ],
+      "to": [
+       20,
+       -20,
+       1.34
+      ]
+     },
+     "insert": {
+      "screen": "calendar",
+      "hand": "owner",
+      "day": "Thursday",
+      "entry": "water heater",
+      "sub": "Thursday at eight",
+      "accent": "#3a9ad9"
+     },
+     "events": [
+      {
+       "at": "calendar",
+       "do": "add"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "dawn",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       -190,
+       0.92
+      ],
+      "to": [
+       10,
+       -200,
+       0.95
+      ]
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "happens"
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "ringing": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       40,
+       80,
+       1.14
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       300,
+       80,
+       1.55
+      ],
+      "to": [
+       310,
+       70,
+       1.62
+      ]
+     },
+     "label": {
+      "at": "system",
+      "text": "one system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "p2:lit",
+       "lead": -4
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "AI",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       320,
+       300,
+       1.9
+      ],
+      "to": [
+       330,
+       310,
+       1.94
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": false,
+      "name": "Plumber",
+      "accent": "#3a9ad9",
+      "icon": "wrench",
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "an AI receptionist"
+     },
+     "events": [
+      {
+       "at": "answers#2",
+       "do": "answer"
+      }
+     ]
+    },
+    {
+     "at": "answers#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       330,
+       310,
+       1.94
+      ],
+      "to": [
+       340,
+       310,
+       1.98
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": false,
+      "name": "Plumber",
+      "accent": "#3a9ad9",
+      "icon": "wrench",
+      "answered": true,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "answers every call in your business's name",
+      "size": 50
+     }
+    },
+    {
+     "at": "day",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.45
+      },
+      {
+       "at": "night",
+       "tod": "night",
+       "dur": 0.6
+      }
+     ],
+     "cam": {
+      "from": [
+       340,
+       310,
+       1.98
+      ],
+      "to": [
+       350,
+       300,
+       1.92
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": false,
+      "name": "Plumber",
+      "accent": "#3a9ad9",
+      "icon": "wrench",
+      "answered": true,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "day and night"
+     }
+    },
+    {
+     "at": "books",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       350,
+       300,
+       1.92
+      ],
+      "to": [
+       350,
+       320,
+       1.98
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Plumber",
+      "day": "Thursday",
+      "pick": "eight",
+      "accent": "#3a9ad9",
+      "icon": "wrench",
+      "finger": false,
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "books the work during the call",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "work",
+       "do": "pick"
+      },
+      {
+       "at": "during",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "puts",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 900,
+      "shops": [
+       {
+        "id": "p1",
+        "x": 40,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#c8553d",
+        "facade": "#7a6a5a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       },
+       {
+        "id": "p2",
+        "x": 560,
+        "w": 480,
+        "sign": "Plumber",
+        "trade": "plumber",
+        "awning": "#3a9ad9",
+        "facade": "#5a6a7a",
+        "awning2": "#2b2433",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       350,
+       320,
+       1.98
+      ],
+      "to": [
+       360,
+       330,
+       2.02
+      ]
+     },
+     "insert": {
+      "screen": "urgent",
+      "from": "AI receptionist",
+      "word": "urgent",
+      "tag": "urgent",
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5
+     },
+     "label": {
+      "text": "puts urgent calls through to you",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "you",
+       "do": "accept"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "set": {
+      "tod": "night",
+      "horizon": 1440,
+      "moonX": 780,
+      "moonY": 360,
+      "seed": 4,
+      "tint": "#3a6a9a"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    }
+   ]
+  }
+ ]
+}

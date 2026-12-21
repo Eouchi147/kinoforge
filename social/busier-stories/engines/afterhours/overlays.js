@@ -1,6 +1,6 @@
 // overlays.js: the series furniture drawn in screen space over the world: the Example tag, the clock stamp, the
 // feature label, the lesson card, and the Busier lockup (BRIEF section 4: ring with node, wordmark, two lines).
-import { c, TAU, clamp, lerp, mix, rgba, shade, rr, fillRR, poly, circle, ellipse, line, glow, text, tw, wob, spring, E, FONT, checkText } from './core.js';
+import { c, TAU, clamp, lerp, mix, rgba, shade, rr, fillRR, poly, circle, ellipse, line, glow, text, tw, wob, spring, E, FONT, checkText, L } from './core.js';
 import { icon } from './screens.js';
 
 export const SAFE = { x0: 119, x1: 842, y0: 288, y1: 1250 };
@@ -9,7 +9,7 @@ export const SAFE = { x0: 119, x1: 842, y0: 288, y1: 1250 };
 export function exampleTag(a, t) {
   if (a <= 0) return;
   c.save(); c.globalAlpha = a;
-  const label = 'Example', w = tw(label, 26, 600, FONT.ui, 1) + 62, x = SAFE.x0 + 6, y = SAFE.y0 + 8;
+  const label = L('Example'), w = tw(label, 26, 600, FONT.ui, 1) + 62, x = SAFE.x0 + 6, y = SAFE.y0 + 8;
   fillRR(x, y, w, 50, 25, rgba('#0b1024', 0.62));
   c.strokeStyle = rgba('#ffffff', 0.22); c.lineWidth = 2; rr(x, y, w, 50, 25); c.stroke();
   circle(x + 26, y + 25, 7, '#ffcf4a');
@@ -92,7 +92,7 @@ export function lessonCard(o, t) {
   c.save(); c.globalAlpha = a * 0.25; fillRR(x + 18, y + 26, w, h, 36, '#05070f'); c.restore();
   fillRR(x, y, w, h, 36, o.bg || '#fffaf0');
   fillRR(x + 40, y + 46, 14, 14, 7, o.accent || '#d9624a');
-  text('The lesson', x + 66, y + 62, { size: 30, weight: 600, color: o.kicker || '#6b6f80', ls: 1 });
+  text(L('The lesson'), x + 66, y + 62, { size: 30, weight: 600, color: o.kicker || '#6b6f80', ls: 1 });
   lines.forEach((ln, li) => {
     let lx = x + 40;
     const ly = y + 130 + li * lh + size * 0.5;
@@ -150,7 +150,7 @@ export function lockup(T, t, o = {}) {
   text('Busier', x0 + D + gap, cy + ws * 0.35 + (1 - wk) * 160, { size: ws, weight: 600, fam: FONT.display, color: '#ffffff' });
   c.restore();
   const k2 = E.out(clamp((T - 0.5) / 0.45)), k3 = E.out(clamp((T - 0.7) / 0.45));
-  text('More booked customers.', cx, cy + 170 + (1 - k2) * 20, { size: 52, weight: 500, fam: FONT.display, color: '#ffffff', align: 'center', alpha: k2 });
+  text(L('More booked customers.'), cx, cy + 170 + (1 - k2) * 20, { size: 52, weight: 500, fam: FONT.display, color: '#ffffff', align: 'center', alpha: k2 });
   const uw = tw('busier.ca', 46, 600, FONT.display) + 70;
   c.save(); c.globalAlpha = k3;
   fillRR(cx - uw / 2, cy + 222 + (1 - k3) * 20, uw, 76, 38, rgba('#2f7df6', 0.22));

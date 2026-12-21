@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 21 Dec 2026
+- 03:40 Busier stories: three remakes of the best Reel (Priya, ah-salon-midnight: 1,350 views against 108 to 140 for other stories) for a plumber, a nail studio and a cleaner, each in English and French (Sam's yes, 21 Dec). After hours engine: French episodes (script.json "lang": "fr-ca" puts its own labels in French: Exemple, Réservé, Plus de clients qui réservent.), a bathroom with a shower and a water heater, painted nails on the phone hand, dishes in the kitchen, dust in the air (README set 15). The render workflow uses Parakeet v3 for French word times; lib/align.py folds accents. French takes are read by narrator A: the HeyGen voices D and F drift into English on French text (word check 60 to 81 percent). Plans written by lib/remakes.py. Free voices and runners.
+
 ## 8 Dec 2026
 - 04:36 Busier stories: series batch 10 rendered and checked (runs 47981807687, 47984425967, 47985396486); 10 page copies, every scene's middle and end frame read; page https://claude.ai/artifact/KRj5yMvPAhrmgBdpxnf4zN; LEDGER rows rendered. 178 videos, the six months complete. Free runners.
 - 04:17 Busier stories: batch 10 fixes from the render sheets: mf-ai-most bars start at "Two" so both counts finish before "It tripled"; fw-music-lessons booking sheet rises to y 90 so it no longer slices the school name. Re-render by dispatch. Free runners.

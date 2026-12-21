@@ -152,6 +152,7 @@ const ROOM_WALL = {
   study: ['#27324a', '#b9937c', '#e6ddcb'],
   hall: ['#2c3350', '#c9a68e', '#efe6d6'],
   escape: ['#1b1828', '#2c2540', '#3a3150'],
+  bathroom: ['#1f3a46', '#9fb8b4', '#dfe9e4'],
 };
 export function room(P) {
   const s = P.set, tod = P.tod, t = P.t, v = s.variant || 'kitchen';
@@ -178,7 +179,9 @@ export function room(P) {
   if (v === 'study') study(P, wall, floorY);
   if (v === 'hall') hall(P, wall, floorY);
   if (v === 'escape') escapeRoom(P, wall, floorY);
+  if (v === 'bathroom') bathroom(P, wall, floorY);
   boxes(P);
+  if (s.dust) dust(P);
   // ambient night tint over the whole room, lifted by lamps
   if (s.lamp !== undefined || v) {
     const night = 1 - clamp(tod * 1.7);
@@ -186,6 +189,91 @@ export function room(P) {
       if (night > 0) { c.fillStyle = rgba('#0a1030', 0.08 * night); c.fillRect(-600, -400, 2300, 2700); }
     });
   }
+}
+
+// a bathroom at night (set 15): wall tiles, a shower stall on the left with its head and falling water (`water: "on"`,
+// `"cold"` pale blue with no steam, `"off"`), a curtain pulled back, a vanity and mirror on the right (`mirrorX`), a
+// towel on a hook, and a water heater in an open closet (`heater: x`; `pilot: "off"` dark, event `pilot:off` puts the
+// flame out). The figure stands in front of the stall at `x 330, y 1290`.
+function bathroom(P, wall, floorY) {
+  const s = P.set, tod = P.tod, t = P.t, S = P.S;
+  const tile = tc('#2a4a58', '#b9ccc8', '#eef3ef', tod), grout = rgba('#000', 0.12);
+  P.layer(0.9, () => {
+    c.fillStyle = tile; c.fillRect(-600, 380, 2300, floorY - 380);
+    c.strokeStyle = grout; c.lineWidth = 2;
+    for (let y = 380; y < floorY; y += 70) { c.beginPath(); c.moveTo(-600, y); c.lineTo(1700, y); c.stroke(); }
+    for (let x = -600; x < 1700; x += 70) { c.beginPath(); c.moveTo(x, 380); c.lineTo(x, floorY); c.stroke(); }
+    fillRR(-600, 370, 2300, 14, 4, shade(tile, -0.2));
+    // the water heater closet
+    if (s.heater !== undefined) {
+      const hx = s.heater, pT = S.since('pilot:off'), on = s.pilot === 'off' ? 0 : pT >= 0 ? 1 - clamp(pT / 0.5) : 1;
+      fillRR(hx - 150, 420, 300, floorY - 420, 8, '#0c121a'); fillRR(hx - 164, 406, 328, 18, 6, tc('#3a3f4a', '#c9c0b0', '#e8e1d2', tod));
+      poly([hx + 150, 424, hx + 230, 396, hx + 230, floorY + 10, hx + 150, floorY - 4], tc('#2a3240', '#b5aa98', '#d9d0bf', tod));
+      const tx = hx - 95, tw2 = 190, ty = 560;
+      c.fillStyle = vgrad(ty, floorY, [tc('#5a6672', '#d6d9dc', '#eef0f2', tod), tc('#3a434d', '#a9afb5', '#c9ced3', tod)]);
+      rr(tx, ty, tw2, floorY - ty - 20, 40); c.fill();
+      fillRR(tx + 20, ty - 40, 30, 50, 6, '#8d97a3'); fillRR(tx + tw2 - 50, ty - 40, 30, 50, 6, '#b8a07a');
+      line(tx + 35, ty - 40, tx + 35, 400, '#8d97a3', 14); line(tx + tw2 - 35, ty - 40, tx + tw2 - 35, 400, '#b8a07a', 14);
+      fillRR(tx + 50, floorY - 170, 90, 70, 10, '#1a1f28');
+      if (on > 0) { glow(hx, floorY - 135, 90, '#5aa0ff', 0.5 * on); poly([hx - 12, floorY - 112, hx + 12, floorY - 112, hx, floorY - 150 - 8 * Math.sin(t * 9)], rgba('#7fb8ff', on)); }
+    }
+    // the mirror and vanity on the right
+    const mx = s.mirrorX ?? 820;
+    fillRR(mx - 150, 470, 300, 340, 26, tc('#3a4a56', '#c9d6d6', '#eef4f2', tod));
+    fillRR(mx - 136, 484, 272, 312, 20, tc('#24323e', '#9fb6be', '#cfe2e6', tod));
+    c.fillStyle = rgba('#ffffff', 0.12); poly([mx - 120, 500, mx - 40, 500, mx - 120, 640]);
+    fillRR(mx - 60, 420, 120, 18, 9, '#f3ead6'); glow(mx, 440, 220, '#ffe0a8', 0.18);
+    fillRR(mx - 190, 880, 380, floorY - 900, 14, tc('#3b3446', '#b99a86', '#d9bea0', tod));
+    fillRR(mx - 200, 866, 400, 26, 8, tc('#cfc9c0', '#f2ece2', '#fbf7f0', tod));
+    c.strokeStyle = '#b7c0c9'; c.lineWidth = 10; c.lineCap = 'round'; c.beginPath(); c.moveTo(mx, 866); c.lineTo(mx, 820); c.lineTo(mx + 40, 820); c.stroke();
+    fillRR(mx - 120, 836, 36, 30, 8, '#7fb0a8'); fillRR(mx + 90, 828, 28, 38, 8, '#e2ad4b');
+    // towel on a hook
+    circle(mx + 230, 600, 9, '#8d97a3'); fillRR(mx + 190, 600, 80, 220, 14, s.towel || '#d65f86'); c.fillStyle = rgba('#ffffff', 0.18); c.fillRect(mx + 190, 760, 80, 14);
+  });
+  // the shower stall (z 0.94): tiled back, a pipe and head, the curtain pulled to the left, the water
+  const sx = 120, sw = 420;
+  P.layer(0.94, () => {
+    fillRR(sx, 300, sw, floorY - 300, 6, shade(tile, -0.06));
+    c.strokeStyle = grout; c.lineWidth = 2;
+    for (let y = 320; y < floorY; y += 52) { c.beginPath(); c.moveTo(sx, y); c.lineTo(sx + sw, y); c.stroke(); }
+    line(sx + sw / 2 + 60, 300, sx + sw / 2 + 60, 470, '#b7c0c9', 14);
+    line(sx + sw / 2 + 60, 470, sx + sw / 2 + 10, 500, '#b7c0c9', 14);
+    ellipse(sx + sw / 2 - 4, 512, 52, 18, '#d6dde3'); ellipse(sx + sw / 2 - 4, 518, 44, 10, '#8d97a3');
+    fillRR(sx + sw - 40, 760, 30, 60, 10, '#b7c0c9');
+    const w = s.water || 'cold';
+    if (w !== 'off') {
+      const col = w === 'cold' ? '#bfe4ff' : '#e6f2ff', r = rng(3);
+      for (let i = 0; i < 16; i++) {
+        const x0 = sx + sw / 2 - 40 + r() * 72, sp = 900 + r() * 300, ph = r();
+        for (let k = 0; k < 4; k++) { const u = ((t * sp / 700) + ph + k / 4) % 1, y = 530 + u * (floorY - 560), x = x0 + (x0 - sx - sw / 2) * u * 0.8;
+          line(x, y, x + (x0 - sx - sw / 2) * 0.03, y + 46, rgba(col, 0.75 * (1 - u * 0.4)), 3); }
+      }
+      if (w === 'cold') { glow(sx + sw / 2, 900, 360, '#8fd0ff', 0.16 + 0.03 * Math.sin(t * 4)); for (let i = 0; i < 6; i++) { const a = t * 0.8 + i, x = sx + sw / 2 + Math.sin(a * 1.7) * 140, y = 640 + ((i * 97 + t * 40) % 420); const k = 0.5 + 0.5 * Math.sin(t * 3 + i); star4(x, y, 7 + 5 * k, rgba('#e8f6ff', 0.7 * k)); } }
+      else glow(sx + sw / 2, 700, 380, '#ffffff', 0.12);
+      ellipse(sx + sw / 2, floorY - 12, 150, 16, rgba(col, 0.35));
+    }
+  });
+  // the water also falls in front of the figure standing in the stall (z 1.02)
+  if ((s.water || 'cold') !== 'off') P.layer(1.02, () => {
+    const col = (s.water || 'cold') === 'cold' ? '#d6eeff' : '#eef6ff', r = rng(5);
+    for (let i = 0; i < 12; i++) {
+      const x0 = sx + sw / 2 - 70 + r() * 130, sp = 900 + r() * 300, ph = r();
+      for (let k = 0; k < 3; k++) { const u = ((t * sp / 700) + ph + k / 3) % 1, y = 540 + u * 560, x = x0 + (x0 - sx - sw / 2) * u * 0.9;
+        line(x, y, x + (x0 - sx - sw / 2) * 0.03, y + 40, rgba(col, 0.55 * (1 - u * 0.6)), 3); }
+    }
+    // curtain rail and the curtain pulled to the left
+    fillRR(sx - 10, 286, sw + 20, 12, 6, '#b7c0c9');
+    const cur = s.curtain || tc('#2f5a66', '#8fc1b5', '#a9d8cc', tod);
+    c.fillStyle = cur; c.beginPath(); c.moveTo(sx - 10, 298); c.lineTo(sx + 110, 298);
+    c.quadraticCurveTo(sx + 80 + Math.sin(t * 0.8) * 6, 800, sx + 130, floorY - 30); c.lineTo(sx - 20, floorY - 30); c.closePath(); c.fill();
+    c.fillStyle = rgba('#000', 0.14); for (let i = 0; i < 3; i++) c.fillRect(sx + 6 + i * 34, 300, 8, floorY - 340);
+  });
+  // a bath mat in front
+  P.layer(1.12, () => { fillRR(160, 1330, 420, 70, 30, s.mat || tc('#3a2f4a', '#c97b8e', '#e8a99a', tod)); c.fillStyle = rgba('#ffffff', 0.12); for (let i = 0; i < 8; i++) c.fillRect(190 + i * 48, 1342, 18, 46); });
+}
+// floating dust in the lamp light (`dust: true`)
+function dust(P) {
+  P.layer(1.2, () => { const r = rng(21); for (let i = 0; i < 46; i++) { const x = r() * 1180 - 50, y0 = r() * 1500, sp = 6 + r() * 14, y = (y0 + P.t * sp) % 1500 + 100, k = 0.4 + 0.6 * Math.sin(P.t * (1 + r()) + i); circle(x + Math.sin(P.t * 0.4 + i) * 20, y, 2 + r() * 3, rgba('#ffe9c0', 0.35 * k)); } });
 }
 
 function kitchen(P, wall, floorY) {
@@ -249,6 +337,11 @@ function kitchen(P, wall, floorY) {
     c.strokeStyle = '#b7c0c9'; c.lineWidth = 14; c.lineCap = 'round';
     c.beginPath(); c.moveTo(710, yT); c.lineTo(710, yT - 110); c.quadraticCurveTo(710, yT - 150, 670, yT - 150); c.lineTo(650, yT - 128); c.stroke();
     fillRR(740, yT - 46, 22, 46, 6, '#b7c0c9');
+    // `dishes: true`: a week of dishes piled in and by the sink
+    if (s.dishes) { const pc = ['#efe7d8', '#d9d4ca', '#9fc7c0', '#e2ad4b', '#efe7d8', '#c9714f'];
+      for (let i = 0; i < 7; i++) { const x = 612 + i * 28, y = yT - 10 - i % 3 * 6; c.save(); c.translate(x, y); c.rotate(-0.5 + i * 0.16); fillRR(-12, -90, 24, 96, 10, pc[i % 6]); c.fillStyle = rgba('#000', 0.12); c.fillRect(-12, -24, 24, 4); c.restore(); }
+      for (let j = 0; j < 5; j++) ellipse(890, yT - 8 - j * 14, 66, 12, pc[(j + 2) % 6]);
+      fillRR(840, yT - 120, 50, 60, 10, '#9fc7c0'); fillRR(470, yT - 64, 70, 64, 12, '#c9714f'); line(470, yT - 64, 440, yT - 120, '#8d97a3', 8); }
     // items on the counter
     fillRR(250, yT - 90, 90, 90, 14, tc('#d9624a', '#e98a6a', '#e98a6a', tod)); fillRR(262, yT - 104, 66, 18, 8, '#2b2b33');
     fillRR(950, yT - 140, 60, 140, 20, '#efe7d8'); circle(980, yT - 150, 18, '#3f8a5a');

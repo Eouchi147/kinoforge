@@ -1,0 +1,923 @@
+{
+ "duration": 50.85,
+ "words": [
+  {
+   "w": "At",
+   "start": 0.27,
+   "end": 0.45,
+   "beat": 0
+  },
+  {
+   "w": "12:07",
+   "start": 0.47,
+   "end": 1.065,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.085,
+   "end": 1.205,
+   "beat": 0
+  },
+  {
+   "w": "night,",
+   "start": 1.185,
+   "end": 1.69,
+   "beat": 0
+  },
+  {
+   "w": "Omar's",
+   "start": 1.71,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "shower",
+   "start": 2.22,
+   "end": 2.52,
+   "beat": 0
+  },
+  {
+   "w": "goes",
+   "start": 2.54,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "ice",
+   "start": 2.78,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "cold.",
+   "start": 3.1,
+   "end": 3.74,
+   "beat": 0
+  },
+  {
+   "w": "His",
+   "start": 3.76,
+   "end": 3.88,
+   "beat": 0
+  },
+  {
+   "w": "parents",
+   "start": 3.9,
+   "end": 4.24,
+   "beat": 0
+  },
+  {
+   "w": "fly",
+   "start": 4.26,
+   "end": 4.52,
+   "beat": 0
+  },
+  {
+   "w": "in",
+   "start": 4.54,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 4.7,
+   "end": 4.84,
+   "beat": 0
+  },
+  {
+   "w": "Friday,",
+   "start": 4.86,
+   "end": 5.35,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 5.37,
+   "end": 5.56,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 5.58,
+   "end": 5.7,
+   "beat": 0
+  },
+  {
+   "w": "whole",
+   "start": 5.68,
+   "end": 5.85,
+   "beat": 0
+  },
+  {
+   "w": "week.",
+   "start": 5.87,
+   "end": 6.65,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 6.67,
+   "end": 6.79,
+   "beat": 1
+  },
+  {
+   "w": "water",
+   "start": 6.77,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "heater",
+   "start": 7.02,
+   "end": 7.32,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 7.34,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "silent.",
+   "start": 7.5,
+   "end": 8.27,
+   "beat": 1
+  },
+  {
+   "w": "Every",
+   "start": 8.29,
+   "end": 8.607,
+   "beat": 1
+  },
+  {
+   "w": "plumber",
+   "start": 8.627,
+   "end": 9.087,
+   "beat": 1
+  },
+  {
+   "w": "nearby",
+   "start": 9.107,
+   "end": 9.49,
+   "beat": 1
+  },
+  {
+   "w": "closed",
+   "start": 9.51,
+   "end": 9.887,
+   "beat": 1
+  },
+  {
+   "w": "hours",
+   "start": 9.907,
+   "end": 10.23,
+   "beat": 1
+  },
+  {
+   "w": "ago.",
+   "start": 10.25,
+   "end": 10.72,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 10.74,
+   "end": 10.86,
+   "beat": 1
+  },
+  {
+   "w": "calls",
+   "start": 10.867,
+   "end": 11.087,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 11.107,
+   "end": 11.327,
+   "beat": 1
+  },
+  {
+   "w": "anyway.",
+   "start": 11.347,
+   "end": 11.79,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 11.81,
+   "end": 11.967,
+   "beat": 2
+  },
+  {
+   "w": "expects",
+   "start": 11.987,
+   "end": 12.287,
+   "beat": 2
+  },
+  {
+   "w": "voicemail.",
+   "start": 12.307,
+   "end": 13.26,
+   "beat": 2
+  },
+  {
+   "w": "Instead,",
+   "start": 13.28,
+   "end": 14.06,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.08,
+   "end": 14.207,
+   "beat": 2
+  },
+  {
+   "w": "calm",
+   "start": 14.227,
+   "end": 14.607,
+   "beat": 2
+  },
+  {
+   "w": "voice",
+   "start": 14.627,
+   "end": 14.927,
+   "beat": 2
+  },
+  {
+   "w": "answers,",
+   "start": 14.947,
+   "end": 15.6,
+   "beat": 2
+  },
+  {
+   "w": "in",
+   "start": 15.62,
+   "end": 15.74,
+   "beat": 2
+  },
+  {
+   "w": "the",
+   "start": 15.737,
+   "end": 15.857,
+   "beat": 2
+  },
+  {
+   "w": "plumber's",
+   "start": 15.862,
+   "end": 16.24,
+   "beat": 2
+  },
+  {
+   "w": "name.",
+   "start": 16.26,
+   "end": 17.0,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 17.02,
+   "end": 17.14,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 17.1,
+   "end": 17.22,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 17.24,
+   "end": 17.36,
+   "beat": 3
+  },
+  {
+   "w": "plumber's",
+   "start": 17.34,
+   "end": 17.843,
+   "beat": 3
+  },
+  {
+   "w": "AI",
+   "start": 17.863,
+   "end": 18.162,
+   "beat": 3
+  },
+  {
+   "w": "receptionist.",
+   "start": 18.182,
+   "end": 19.12,
+   "beat": 3
+  },
+  {
+   "w": "It",
+   "start": 19.14,
+   "end": 19.282,
+   "beat": 3
+  },
+  {
+   "w": "asks",
+   "start": 19.302,
+   "end": 19.682,
+   "beat": 3
+  },
+  {
+   "w": "what",
+   "start": 19.702,
+   "end": 19.842,
+   "beat": 3
+  },
+  {
+   "w": "happened,",
+   "start": 19.862,
+   "end": 20.358,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 20.378,
+   "end": 20.498,
+   "beat": 3
+  },
+  {
+   "w": "which",
+   "start": 20.503,
+   "end": 20.722,
+   "beat": 3
+  },
+  {
+   "w": "morning",
+   "start": 20.742,
+   "end": 21.122,
+   "beat": 3
+  },
+  {
+   "w": "works.",
+   "start": 21.142,
+   "end": 22.09,
+   "beat": 3
+  },
+  {
+   "w": "Thursday",
+   "start": 22.11,
+   "end": 22.482,
+   "beat": 4
+  },
+  {
+   "w": "at",
+   "start": 22.502,
+   "end": 22.627,
+   "beat": 4
+  },
+  {
+   "w": "eight",
+   "start": 22.647,
+   "end": 22.802,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 22.822,
+   "end": 23.0,
+   "beat": 4
+  },
+  {
+   "w": "open.",
+   "start": 23.02,
+   "end": 23.52,
+   "beat": 4
+  },
+  {
+   "w": "Booked,",
+   "start": 23.54,
+   "end": 24.192,
+   "beat": 4
+  },
+  {
+   "w": "before",
+   "start": 24.212,
+   "end": 24.432,
+   "beat": 4
+  },
+  {
+   "w": "he",
+   "start": 24.452,
+   "end": 24.572,
+   "beat": 4
+  },
+  {
+   "w": "hangs",
+   "start": 24.585,
+   "end": 24.74,
+   "beat": 4
+  },
+  {
+   "w": "up.",
+   "start": 24.76,
+   "end": 25.4,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 25.42,
+   "end": 25.54,
+   "beat": 5
+  },
+  {
+   "w": "owner",
+   "start": 25.52,
+   "end": 25.792,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 25.812,
+   "end": 25.952,
+   "beat": 5
+  },
+  {
+   "w": "asleep.",
+   "start": 25.972,
+   "end": 26.8,
+   "beat": 5
+  },
+  {
+   "w": "In",
+   "start": 26.82,
+   "end": 26.94,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 26.932,
+   "end": 27.052,
+   "beat": 5
+  },
+  {
+   "w": "morning,",
+   "start": 27.032,
+   "end": 27.55,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.57,
+   "end": 27.69,
+   "beat": 5
+  },
+  {
+   "w": "job",
+   "start": 27.67,
+   "end": 27.872,
+   "beat": 5
+  },
+  {
+   "w": "is",
+   "start": 27.892,
+   "end": 28.032,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 28.052,
+   "end": 28.192,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 28.212,
+   "end": 28.352,
+   "beat": 5
+  },
+  {
+   "w": "phone,",
+   "start": 28.372,
+   "end": 28.787,
+   "beat": 5
+  },
+  {
+   "w": "and",
+   "start": 28.807,
+   "end": 28.927,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 28.932,
+   "end": 29.072,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 29.092,
+   "end": 29.232,
+   "beat": 5
+  },
+  {
+   "w": "calendar.",
+   "start": 29.252,
+   "end": 30.04,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 30.06,
+   "end": 30.192,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 30.212,
+   "end": 31.03,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 31.05,
+   "end": 31.392,
+   "beat": 6
+  },
+  {
+   "w": "call",
+   "start": 31.412,
+   "end": 31.712,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 31.732,
+   "end": 31.872,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 31.892,
+   "end": 32.112,
+   "beat": 6
+  },
+  {
+   "w": "problem",
+   "start": 32.132,
+   "end": 32.47,
+   "beat": 6
+  },
+  {
+   "w": "happens.",
+   "start": 32.49,
+   "end": 33.05,
+   "beat": 6
+  },
+  {
+   "w": "Not",
+   "start": 33.07,
+   "end": 33.328,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 33.348,
+   "end": 33.488,
+   "beat": 6
+  },
+  {
+   "w": "you",
+   "start": 33.508,
+   "end": 33.628,
+   "beat": 6
+  },
+  {
+   "w": "open.",
+   "start": 33.64,
+   "end": 34.41,
+   "beat": 6
+  },
+  {
+   "w": "Who",
+   "start": 34.43,
+   "end": 34.55,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 34.548,
+   "end": 34.928,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 34.948,
+   "end": 35.088,
+   "beat": 7
+  },
+  {
+   "w": "phone",
+   "start": 35.108,
+   "end": 35.29,
+   "beat": 7
+  },
+  {
+   "w": "at",
+   "start": 35.31,
+   "end": 35.43,
+   "beat": 7
+  },
+  {
+   "w": "midnight?",
+   "start": 35.41,
+   "end": 36.3,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 36.32,
+   "end": 36.44,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 36.42,
+   "end": 36.54,
+   "beat": 7
+  },
+  {
+   "w": "plumber,",
+   "start": 36.5,
+   "end": 37.16,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 37.18,
+   "end": 37.808,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 37.828,
+   "end": 37.968,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 37.988,
+   "end": 38.28,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 38.3,
+   "end": 38.86,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 38.88,
+   "end": 39.03,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 39.05,
+   "end": 39.408,
+   "beat": 7
+  },
+  {
+   "w": "receptionist",
+   "start": 39.428,
+   "end": 40.048,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 40.068,
+   "end": 40.208,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 40.228,
+   "end": 40.528,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 40.548,
+   "end": 40.77,
+   "beat": 7
+  },
+  {
+   "w": "call",
+   "start": 40.79,
+   "end": 41.008,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 41.028,
+   "end": 41.168,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.188,
+   "end": 41.308,
+   "beat": 7
+  },
+  {
+   "w": "business's",
+   "start": 41.308,
+   "end": 41.728,
+   "beat": 7
+  },
+  {
+   "w": "name,",
+   "start": 41.748,
+   "end": 42.39,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 42.41,
+   "end": 42.56,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 42.58,
+   "end": 42.7,
+   "beat": 7
+  },
+  {
+   "w": "night,",
+   "start": 42.705,
+   "end": 43.17,
+   "beat": 7
+  },
+  {
+   "w": "books",
+   "start": 43.19,
+   "end": 43.59,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 43.61,
+   "end": 43.75,
+   "beat": 7
+  },
+  {
+   "w": "work",
+   "start": 43.77,
+   "end": 43.91,
+   "beat": 7
+  },
+  {
+   "w": "during",
+   "start": 43.93,
+   "end": 44.15,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 44.17,
+   "end": 44.31,
+   "beat": 7
+  },
+  {
+   "w": "call,",
+   "start": 44.33,
+   "end": 44.76,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 44.78,
+   "end": 44.9,
+   "beat": 7
+  },
+  {
+   "w": "puts",
+   "start": 44.9,
+   "end": 45.15,
+   "beat": 7
+  },
+  {
+   "w": "urgent",
+   "start": 45.17,
+   "end": 45.51,
+   "beat": 7
+  },
+  {
+   "w": "calls",
+   "start": 45.53,
+   "end": 45.685,
+   "beat": 7
+  },
+  {
+   "w": "through",
+   "start": 45.705,
+   "end": 45.91,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 45.93,
+   "end": 46.05,
+   "beat": 7
+  },
+  {
+   "w": "you.",
+   "start": 46.03,
+   "end": 46.61,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 46.63,
+   "end": 47.69,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {
+    "show": "dark bathroom, shower running cold, Omar flinching, clock 12:07, tag Example"
+   },
+   "end": 6.67
+  },
+  {
+   "i": 1,
+   "start": 6.67,
+   "word0": 19,
+   "v": {
+    "show": "water heater in a basement, silent, no flame; plumbers' shops dark on the street; he calls one"
+   },
+   "end": 11.81
+  },
+  {
+   "i": 2,
+   "start": 11.81,
+   "word0": 34,
+   "v": {
+    "show": "phone calling, it is answered, a voice wave"
+   },
+   "end": 17.02
+  },
+  {
+   "i": 3,
+   "start": 17.02,
+   "word0": 46,
+   "v": {
+    "show": "AI receptionist screen, its questions, his answers"
+   },
+   "end": 22.11
+  },
+  {
+   "i": 4,
+   "start": 22.11,
+   "word0": 60,
+   "v": {
+    "show": "slot Thursday 8 picked, Booked stamp during the call"
+   },
+   "end": 25.42
+  },
+  {
+   "i": 5,
+   "start": 25.42,
+   "word0": 70,
+   "v": {
+    "show": "owner asleep, sunrise, the job on her phone, calendar entry"
+   },
+   "end": 30.06
+  },
+  {
+   "i": 6,
+   "start": 30.06,
+   "word0": 87,
+   "v": {
+    "show": "lesson card over a night sky"
+   },
+   "end": 34.43
+  },
+  {
+   "i": 7,
+   "start": 34.43,
+   "word0": 99,
+   "v": {
+    "show": "feature visuals: call answered in the business's name day and night, booking made during the call, urgent call put through; lockup"
+   },
+   "end": 48.05
+  }
+ ],
+ "hook": "At 12:07 at night, Omar's shower goes ice cold.",
+ "series": "After hours",
+ "title": "The cold shower",
+ "end": {}
+}
