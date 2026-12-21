@@ -40,12 +40,12 @@ sameness rule) and add or update your row in the same push. State: script, voice
 | --- | --- | --- | --- | --- | --- |
 | `ah-plumber-leak` | The 9:47 leak | plumber | F | rendered | that answers every call in your business's name, books the work, and puts the urgent ones through to you, day and night |
 | `ah-salon-midnight` | Booked at midnight | salon | D | rendered | online booking with your real open times, a chat that answers day and night, and every booking sent straight to your phone |
-| `ah-plumber-cold-shower` | The cold shower (Priya remake, 21 Dec) | plumber | F | built | an AI receptionist that answers every call in your business's name, day and night, books the work during the call, and puts urgent calls through |
-| `ah-plumber-cold-shower-fr` | La douche froide (French cut) | plumber | A | script | the same, in French |
-| `ah-nails-chipped` | The chipped nail (Priya remake, 21 Dec) | nail studio | D | built | a website where customers book your real open times and pay online, every booking sent to your phone and your calendar |
-| `ah-nails-chipped-fr` | L'ongle cassé (French cut) | nail studio | A | script | the same, in French |
-| `ah-cleaner-move-out` | The move-out text (Priya remake, 21 Dec) | cleaner | A | built | an AI chat on your website that answers questions and takes bookings day and night, every customer saved, every booking sent to your phone |
-| `ah-cleaner-move-out-fr` | Le texto du propriétaire (French cut) | cleaner | A | built | the same, in French |
+| `ah-plumber-cold-shower` | The cold shower (Priya remake, 21 Dec) | plumber | F | rendered, shown 21 Dec | an AI receptionist that answers every call in your business's name, day and night, books the work during the call, and puts urgent calls through |
+| `ah-plumber-cold-shower-fr` | La douche froide (French cut) | plumber | A | rendered, shown 21 Dec | the same, in French |
+| `ah-nails-chipped` | The chipped nail (Priya remake, 21 Dec) | nail studio | D | rendered, shown 21 Dec | a website where customers book your real open times and pay online, every booking sent to your phone and your calendar |
+| `ah-nails-chipped-fr` | L'ongle cassé (French cut) | nail studio | A | rendered, shown 21 Dec | the same, in French |
+| `ah-cleaner-move-out` | The move-out text (Priya remake, 21 Dec) | cleaner | A | rendered, shown 21 Dec | an AI chat on your website that answers questions and takes bookings day and night, every customer saved, every booking sent to your phone |
+| `ah-cleaner-move-out-fr` | Le texto du propriétaire (French cut) | cleaner | A | rendered, shown 21 Dec | the same, in French |
 | `ah-lunch-rush` | The lunch rush | lunch | A | rendered | your menu on your own website, orders ahead for pickup, and an AI receptionist that answers every call, day and night |
 | `ah-roofer-storm` | The hailstorm | roofer | F | rendered | that answers every call in your business's name, books the work, puts the urgent ones through to you, and sends you the summary, day and night |
 | `ah-landscaper-language` | In her own language | landscaper | A | rendered | that answers every call in your business's name, in your caller's own language, books the work, and sends you the summary |
