@@ -225,7 +225,7 @@ def cleaner(fr):
     chatS = dict(screen='chat', title=CO, accent=acc, icon='chat', **H)
     msgs = lambda: [dict(ev='m1', who='me', text=q), dict(ev='m2', typingEv='typing', who='them', text=yes),
                     dict(ev='card', kind='slots', day=W('Thursday', 'Jeudi'), pick=W('nine', 'neuf'), pickEv='pick', tapEv='tap', bookedEv='booked', tapFinger=True)]
-    shops = lambda **k: [dict(id='c0', x=-260, w=520, sign=CO, trade='cleaner', awning='#5a7ad0', facade='#6a5a7a', doorSign=W('Closed', 'Fermé'), lit=0, upstairs=[0, 1]),
+    shops = lambda **k: [dict(id='c0', x=-260, w=520, trade='books', awning='#5a7ad0', facade='#6a5a7a', lit=0, upstairs=[0, 1]),
                          {**dict(id='c1', x=300, w=560, sign=CO, trade='cleaner', awning=acc, facade='#5a6a5a', doorSign=W('Closed', 'Fermé'), lit=0, upstairs=[1, 0]), **k}]
     street = lambda **k: dict(tod='night', snow=True, lamps=[60, 1150], moonX=780, shops=shops(**k))
     bed = dict(variant='bedroom', wall=['#2a2a3e', '#c9a0a0', '#efe0da'], blanket='#2f9270')
