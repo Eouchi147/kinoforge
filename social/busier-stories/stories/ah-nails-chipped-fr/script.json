@@ -1,0 +1,62 @@
+{
+ "id": "ah-nails-chipped-fr",
+ "title": "L'ongle cassé",
+ "hook": "À 23 h 36, Leila remarque un ongle cassé.",
+ "voice": "af_heart",
+ "lang": "fr-ca",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight (Priya, the best Reel: 1,350 views), marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js, api/_kb.js).",
+ "beats": [
+  {
+   "say": "À {23:36|vingt-trois heures trente-six}, Leila remarque un ongle cassé. Les photos de fiançailles de sa sœur sont samedi.",
+   "v": {
+    "show": "bedroom at night, lamp, Leila looks at her hand, chipped nail, clock 11:36, tag Example; a photo of two sisters"
+   }
+  },
+  {
+   "say": "Son salon d'ongles a fermé à sept heures. Elle ouvre son site Web quand même.",
+   "v": {
+    "show": "nail studio front dark, sign Closed; its website on her phone"
+   }
+  },
+  {
+   "say": "Il y a un bouton Réserver. // Elle choisit une nouvelle pose, et voit les vraies heures libres de vendredi.",
+   "v": {
+    "show": "Book button, list of sets, Friday's open times"
+   }
+  },
+  {
+   "say": "Vendredi à cinq heures, c'est libre. // Elle touche l'heure, et paie en ligne, tout de suite.",
+   "v": {
+    "show": "Friday 5 picked, pay on the page"
+   }
+  },
+  {
+   "say": "Réservé. // Une confirmation arrive dans sa boîte courriel avant minuit.",
+   "v": {
+    "show": "Booked, confirmation email lands"
+   }
+  },
+  {
+   "say": "À l'autre bout de la ville, la propriétaire dort. À son réveil, le rendez-vous est sur son téléphone, déjà payé.",
+   "v": {
+    "show": "owner asleep, sunrise, the paid booking on her phone, calendar"
+   }
+  },
+  {
+   "say": "La leçon : un rendez-vous qui doit attendre le matin, c'est souvent un rendez-vous perdu.",
+   "v": {
+    "show": "lesson card"
+   }
+  },
+  {
+   "say": "Vos clients peuvent-ils réserver et payer pendant que vous dormez? Pour un salon d'ongles, Busier est un seul système : un site Web où vos clients réservent vos vraies heures libres et paient en ligne, et chaque rendez-vous envoyé directement à votre téléphone et à votre calendrier. {busier.ca|Busier point C A.}",
+   "v": {
+    "show": "feature visuals: booking page with real open times, pay online, booking to the owner's phone; lockup"
+   }
+  }
+ ]
+}

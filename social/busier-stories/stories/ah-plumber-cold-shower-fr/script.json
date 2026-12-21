@@ -1,0 +1,62 @@
+{
+ "id": "ah-plumber-cold-shower-fr",
+ "title": "La douche froide",
+ "hook": "À 0 h 07, la douche d'Omar devient glacée.",
+ "voice": "af_heart",
+ "lang": "fr-ca",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight (Priya, the best Reel: 1,350 views), marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js, api/_kb.js).",
+ "beats": [
+  {
+   "say": "À {0:07|minuit sept}, la douche d'Omar devient glacée. Ses parents arrivent vendredi, pour toute une semaine.",
+   "v": {
+    "show": "dark bathroom, shower running cold, Omar flinching, clock 12:07, tag Example"
+   }
+  },
+  {
+   "say": "Le chauffe-eau ne fait plus un bruit. Tous les plombiers du coin ont fermé depuis des heures. Il en appelle un quand même.",
+   "v": {
+    "show": "water heater in a basement, silent, no flame; plumbers' shops dark on the street; he calls one"
+   }
+  },
+  {
+   "say": "Il s'attend à la boîte vocale. // Au lieu de ça, une voix calme répond, au nom du plombier.",
+   "v": {
+    "show": "phone calling, it is answered, a voice wave"
+   }
+  },
+  {
+   "say": "C'est la réceptionniste IA du plombier. Elle demande ce qui s'est passé, et quel matin lui convient.",
+   "v": {
+    "show": "AI receptionist screen, its questions, his answers"
+   }
+  },
+  {
+   "say": "Jeudi à huit heures, c'est libre. // Réservé, avant même qu'il raccroche.",
+   "v": {
+    "show": "slot Thursday 8 picked, Booked stamp during the call"
+   }
+  },
+  {
+   "say": "La propriétaire dort. Le matin, le travail est sur son téléphone, et dans son calendrier.",
+   "v": {
+    "show": "owner asleep, sunrise, the job on her phone, calendar entry"
+   }
+  },
+  {
+   "say": "La leçon : les gens appellent quand le problème arrive. Pas quand vous ouvrez.",
+   "v": {
+    "show": "lesson card over a night sky"
+   }
+  },
+  {
+   "say": "Qui répond à votre téléphone à minuit? Pour un plombier, Busier est un seul système : une réceptionniste IA qui répond à chaque appel au nom de votre entreprise, jour et nuit, prend le rendez-vous pendant l'appel, et vous transfère les appels urgents. {busier.ca|Busier point C A.}",
+   "v": {
+    "show": "feature visuals: call answered in the business's name day and night, booking made during the call, urgent call put through; lockup"
+   }
+  }
+ ]
+}

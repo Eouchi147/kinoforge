@@ -1,0 +1,62 @@
+{
+ "id": "ah-cleaner-move-out",
+ "title": "The move-out text",
+ "hook": "At 11:58 at night, Jason gets a text from his landlord.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight (Priya, the best Reel: 1,350 views), marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js, api/_kb.js).",
+ "beats": [
+  {
+   "say": "At {11:58|eleven fifty eight} at night, Jason gets a text from his landlord. The inspection is Friday at noon.",
+   "v": {
+    "show": "apartment of boxes at night, Jason on the floor reading a text, clock 11:58, tag Example"
+   }
+  },
+  {
+   "say": "The apartment is boxes, dust, and a week of dishes. He needs a cleaner, fast.",
+   "v": {
+    "show": "the mess: boxes, dust, a sink of dishes"
+   }
+  },
+  {
+   "say": "Every cleaning company closed hours ago. But one website has a chat.",
+   "v": {
+    "show": "cleaning company's site on his phone, the chat launcher"
+   }
+  },
+  {
+   "say": "He types: can you do a move out clean on Thursday? // The answer comes in seconds. Yes.",
+   "v": {
+    "show": "his question typed, the chat answers yes"
+   }
+  },
+  {
+   "say": "Thursday at nine is open. // He takes it. // Booked.",
+   "v": {
+    "show": "slots, Thursday 9 picked, Booked"
+   }
+  },
+  {
+   "say": "The owner is asleep. In the morning, the booking is on her phone, and Jason is saved as a new customer.",
+   "v": {
+    "show": "owner asleep, sunrise, the booking on her phone, a new customer in her list"
+   }
+  },
+  {
+   "say": "The lesson: urgent jobs get booked the night they happen. By morning, they are gone.",
+   "v": {
+    "show": "lesson card"
+   }
+  },
+  {
+   "say": "Who answers your website at midnight? For a cleaning company, Busier is one system: an AI chat on your website that answers questions and takes bookings day and night, every customer saved, and every booking sent straight to your phone. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: chat answering on a website, booking taken, customer saved, booking to the owner's phone; lockup"
+   }
+  }
+ ]
+}

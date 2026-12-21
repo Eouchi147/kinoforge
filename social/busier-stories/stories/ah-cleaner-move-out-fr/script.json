@@ -1,0 +1,62 @@
+{
+ "id": "ah-cleaner-move-out-fr",
+ "title": "Le texto du propriétaire",
+ "hook": "À 23 h 58, Jason reçoit un texto de son propriétaire.",
+ "voice": "af_heart",
+ "lang": "fr-ca",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight (Priya, the best Reel: 1,350 views), marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js, api/_kb.js).",
+ "beats": [
+  {
+   "say": "À {23:58|vingt-trois heures cinquante-huit}, Jason reçoit un texto de son propriétaire. L'inspection, c'est vendredi midi.",
+   "v": {
+    "show": "apartment of boxes at night, Jason on the floor reading a text, clock 11:58, tag Example"
+   }
+  },
+  {
+   "say": "L'appartement, c'est des boîtes, de la poussière, et une semaine de vaisselle. Il lui faut un ménage, vite.",
+   "v": {
+    "show": "the mess: boxes, dust, a sink of dishes"
+   }
+  },
+  {
+   "say": "Toutes les entreprises de ménage ont fermé depuis des heures. Mais un site Web a un clavardage.",
+   "v": {
+    "show": "cleaning company's site on his phone, the chat launcher"
+   }
+  },
+  {
+   "say": "Il écrit : pouvez-vous faire un ménage de départ jeudi? // La réponse arrive en quelques secondes. Oui.",
+   "v": {
+    "show": "his question typed, the chat answers yes"
+   }
+  },
+  {
+   "say": "Jeudi à neuf heures, c'est libre. // Il le prend. // Réservé.",
+   "v": {
+    "show": "slots, Thursday 9 picked, Booked"
+   }
+  },
+  {
+   "say": "La propriétaire dort. Le matin, le rendez-vous est sur son téléphone, et Jason est enregistré comme nouveau client.",
+   "v": {
+    "show": "owner asleep, sunrise, the booking on her phone, a new customer in her list"
+   }
+  },
+  {
+   "say": "La leçon : les urgences se réservent le soir même. Le matin, elles sont parties.",
+   "v": {
+    "show": "lesson card"
+   }
+  },
+  {
+   "say": "Qui répond sur votre site Web à minuit? Pour une entreprise de ménage, Busier est un seul système : un clavardage IA sur votre site qui répond aux questions et prend les rendez-vous jour et nuit, chaque client enregistré, et chaque rendez-vous envoyé directement à votre téléphone. {busier.ca|Busier point C A.}",
+   "v": {
+    "show": "feature visuals: chat answering on a website, booking taken, customer saved, booking to the owner's phone; lockup"
+   }
+  }
+ ]
+}

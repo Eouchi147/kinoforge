@@ -1,0 +1,62 @@
+{
+ "id": "ah-nails-chipped",
+ "title": "The chipped nail",
+ "hook": "At 11:36 at night, Leila notices a chipped nail.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight (Priya, the best Reel: 1,350 views), marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js, api/_kb.js).",
+ "beats": [
+  {
+   "say": "At {11:36|eleven thirty six} at night, Leila notices a chipped nail. Her sister's engagement photos are on Saturday.",
+   "v": {
+    "show": "bedroom at night, lamp, Leila looks at her hand, chipped nail, clock 11:36, tag Example; a photo of two sisters"
+   }
+  },
+  {
+   "say": "Her nail studio closed at seven. She opens its website anyway.",
+   "v": {
+    "show": "nail studio front dark, sign Closed; its website on her phone"
+   }
+  },
+  {
+   "say": "There is a Book button. // She picks a fresh set, and sees Friday's real open times.",
+   "v": {
+    "show": "Book button, list of sets, Friday's open times"
+   }
+  },
+  {
+   "say": "Friday at five is open. // She taps it, and pays online, right there.",
+   "v": {
+    "show": "Friday 5 picked, pay on the page"
+   }
+  },
+  {
+   "say": "Booked. // A confirmation lands in her inbox before midnight.",
+   "v": {
+    "show": "Booked, confirmation email lands"
+   }
+  },
+  {
+   "say": "Across town, the owner is asleep. When she wakes up, the booking is on her phone, already paid.",
+   "v": {
+    "show": "owner asleep, sunrise, the paid booking on her phone, calendar"
+   }
+  },
+  {
+   "say": "The lesson: a booking that has to wait until morning is often a booking you lose.",
+   "v": {
+    "show": "lesson card"
+   }
+  },
+  {
+   "say": "Can your customers book and pay while you sleep? For a nail studio, Busier is one system: a website where customers book your real open times and pay online, with every booking sent straight to your phone and your calendar. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: booking page with real open times, pay online, booking to the owner's phone; lockup"
+   }
+  }
+ ]
+}

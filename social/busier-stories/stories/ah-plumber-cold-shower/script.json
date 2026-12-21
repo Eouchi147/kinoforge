@@ -1,0 +1,62 @@
+{
+ "id": "ah-plumber-cold-shower",
+ "title": "The cold shower",
+ "hook": "At 12:07 at night, Omar's shower goes ice cold.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "series": "After hours",
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight (Priya, the best Reel: 1,350 views), marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js, api/_kb.js).",
+ "beats": [
+  {
+   "say": "At {12:07|twelve oh seven} at night, Omar's shower goes ice cold. His parents fly in on Friday, for a whole week.",
+   "v": {
+    "show": "dark bathroom, shower running cold, Omar flinching, clock 12:07, tag Example"
+   }
+  },
+  {
+   "say": "The water heater is silent. Every plumber nearby closed hours ago. He calls one anyway.",
+   "v": {
+    "show": "water heater in a basement, silent, no flame; plumbers' shops dark on the street; he calls one"
+   }
+  },
+  {
+   "say": "He expects voicemail. // Instead, a calm voice answers, in the plumber's name.",
+   "v": {
+    "show": "phone calling, it is answered, a voice wave"
+   }
+  },
+  {
+   "say": "It is the plumber's AI receptionist. It asks what happened, and which morning works.",
+   "v": {
+    "show": "AI receptionist screen, its questions, his answers"
+   }
+  },
+  {
+   "say": "Thursday at eight is open. // Booked, before he hangs up.",
+   "v": {
+    "show": "slot Thursday 8 picked, Booked stamp during the call"
+   }
+  },
+  {
+   "say": "The owner is asleep. In the morning, the job is on her phone, and in her calendar.",
+   "v": {
+    "show": "owner asleep, sunrise, the job on her phone, calendar entry"
+   }
+  },
+  {
+   "say": "The lesson: people call when the problem happens. Not when you open.",
+   "v": {
+    "show": "lesson card over a night sky"
+   }
+  },
+  {
+   "say": "Who answers your phone at midnight? For a plumber, Busier is one system: an AI receptionist that answers every call in your business's name, day and night, books the work during the call, and puts urgent calls through to you. {busier.ca|Busier dot C A.}",
+   "v": {
+    "show": "feature visuals: call answered in the business's name day and night, booking made during the call, urgent call put through; lockup"
+   }
+  }
+ ]
+}
