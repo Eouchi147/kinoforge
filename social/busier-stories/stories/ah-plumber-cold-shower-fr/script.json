@@ -11,7 +11,7 @@
  "note": "An invented example in the shape of ah-salon-midnight (Priya, the best Reel: 1,350 views), marked Example on screen. Feature claims in the words of busier.ca (sovereign-studio site.config.js, api/_kb.js).",
  "beats": [
   {
-   "say": "À {0:07|minuit sept}, la douche d'Omar devient glacée. Ses parents arrivent vendredi, pour toute une semaine.",
+   "say": "À {0:07|minuit sept}, la douche d'Omar devient glacée. Et vendredi, ses parents arrivent pour la semaine.",
    "v": {
     "show": "dark bathroom, shower running cold, Omar flinching, clock 12:07, tag Example"
    }

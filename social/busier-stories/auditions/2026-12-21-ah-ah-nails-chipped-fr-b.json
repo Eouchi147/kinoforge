@@ -1,0 +1,23 @@
+{
+ "story": "ah-nails-chipped-fr",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "b1"
+  },
+  {
+   "narrator": "a",
+   "label": "b2"
+  },
+  {
+   "narrator": "a",
+   "label": "b3"
+  },
+  {
+   "narrator": "a",
+   "label": "b4"
+  }
+ ]
+}
