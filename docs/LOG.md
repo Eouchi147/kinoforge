@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 21 Dec 2026
+- 03:24 UTC: French plumber (take b2, 81% heard) and nails (take b4, 85%) narration by A installed, stills checked, render dispatched.
 - 03:40 Busier stories: three remakes of the best Reel (Priya, ah-salon-midnight: 1,350 views against 108 to 140 for other stories) for a plumber, a nail studio and a cleaner, each in English and French (Sam's yes, 21 Dec). After hours engine: French episodes (script.json "lang": "fr-ca" puts its own labels in French: Exemple, Réservé, Plus de clients qui réservent.), a bathroom with a shower and a water heater, painted nails on the phone hand, dishes in the kitchen, dust in the air (README set 15). The render workflow uses Parakeet v3 for French word times; lib/align.py folds accents. French takes are read by narrator A: the HeyGen voices D and F drift into English on French text (word check 60 to 81 percent). Plans written by lib/remakes.py. Free voices and runners.
 
 ## 8 Dec 2026
