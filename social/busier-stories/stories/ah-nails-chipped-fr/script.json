@@ -47,13 +47,13 @@
    }
   },
   {
-   "say": "La leçon : un rendez-vous qui doit attendre le matin, c'est souvent un rendez-vous perdu.",
+   "say": "La leçon: un rendez-vous qui doit attendre le matin, c'est souvent un rendez-vous perdu.",
    "v": {
     "show": "lesson card"
    }
   },
   {
-   "say": "Vos clients peuvent-ils réserver et payer pendant que vous dormez? Pour un salon d'ongles, Busier est un seul système : un site Web où vos clients réservent vos vraies heures libres et paient en ligne, et chaque rendez-vous envoyé directement à votre téléphone et à votre calendrier. {busier.ca|Busier point C A.}",
+   "say": "Vos clients peuvent-ils réserver et payer pendant que vous dormez? Pour un salon d'ongles, Busier est un seul système: un site Web où vos clients réservent vos vraies heures libres et paient en ligne, et chaque rendez-vous envoyé directement à votre téléphone et à votre calendrier. {busier.ca|Busier point C A.}",
    "v": {
     "show": "feature visuals: booking page with real open times, pay online, booking to the owner's phone; lockup"
    }

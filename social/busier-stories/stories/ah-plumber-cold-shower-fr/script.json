@@ -29,7 +29,7 @@
    }
   },
   {
-   "say": "C'est la réceptionniste IA du plombier. Elle demande ce qui s'est passé, et quel matin lui convient.",
+   "say": "C'est la réceptionniste IA du plombier. Elle demande: que se passe-t-il? Et quel matin vous convient?",
    "v": {
     "show": "AI receptionist screen, its questions, his answers"
    }
@@ -47,13 +47,13 @@
    }
   },
   {
-   "say": "La leçon : les gens appellent quand le problème arrive. Pas quand vous ouvrez.",
+   "say": "La leçon: les gens appellent quand le problème arrive. Pas quand vous ouvrez.",
    "v": {
     "show": "lesson card over a night sky"
    }
   },
   {
-   "say": "Qui répond à votre téléphone à minuit? Pour un plombier, Busier est un seul système : une réceptionniste IA qui répond à chaque appel au nom de votre entreprise, jour et nuit, prend le rendez-vous pendant l'appel, et vous transfère les appels urgents. {busier.ca|Busier point C A.}",
+   "say": "Qui répond à votre téléphone à minuit? Pour un plombier, Busier est un seul système: une réceptionniste IA qui répond à chaque appel au nom de votre entreprise, jour et nuit, prend le rendez-vous pendant l'appel, et vous transfère les appels urgents. {busier.ca|Busier point C A.}",
    "v": {
     "show": "feature visuals: call answered in the business's name day and night, booking made during the call, urgent call put through; lockup"
    }

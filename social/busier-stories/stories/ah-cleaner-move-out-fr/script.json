@@ -29,7 +29,7 @@
    }
   },
   {
-   "say": "Il écrit : pouvez-vous faire un ménage de départ jeudi? // La réponse arrive en quelques secondes. Oui.",
+   "say": "Il écrit: pouvez-vous faire un ménage de départ jeudi? // La réponse arrive en quelques secondes. Oui.",
    "v": {
     "show": "his question typed, the chat answers yes"
    }
@@ -47,13 +47,13 @@
    }
   },
   {
-   "say": "La leçon : les urgences se réservent le soir même. Le matin, elles sont parties.",
+   "say": "La leçon: les urgences se réservent le soir même. Le matin, elles sont parties.",
    "v": {
     "show": "lesson card"
    }
   },
   {
-   "say": "Qui répond sur votre site Web à minuit? Pour une entreprise de ménage, Busier est un seul système : un clavardage IA sur votre site qui répond aux questions et prend les rendez-vous jour et nuit, chaque client enregistré, et chaque rendez-vous envoyé directement à votre téléphone. {busier.ca|Busier point C A.}",
+   "say": "Qui répond sur votre site Web à minuit? Pour une entreprise de ménage, Busier est un seul système: un clavardage IA sur votre site qui répond aux questions et prend les rendez-vous jour et nuit, chaque client enregistré, et chaque rendez-vous envoyé directement à votre téléphone. {busier.ca|Busier point C A.}",
    "v": {
     "show": "feature visuals: chat answering on a website, booking taken, customer saved, booking to the owner's phone; lockup"
    }
