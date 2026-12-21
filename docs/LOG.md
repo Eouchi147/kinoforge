@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 21 Dec 2026
+- 11:32 UTC: Sam chose English only for now. Plumber, nails and cleaner imported into HQ posts as drafts for Dec 29, 30, 31 at 7 PM Toronto (upload copies in reels-upload/ on this branch); he approves in HQ.
 - 04:21 UTC: all six Priya remakes rendered (runs 50720067456, 50720972576, 50724232659; word check EN 93 to 95%, FR 81 to 91%) and put on one review page for Sam (artifact YFjYSdVF3K7D7kjtHJvvXs). Nothing scheduled.
 - 03:53 UTC: cleaner remakes: the neighbour shop's sign and Closed tag were cut by the frame edge on the street, lesson and question shots; neighbour is now a signless shop. Re-render both.
 - 03:24 UTC: French plumber (take b2, 81% heard) and nails (take b4, 85%) narration by A installed, stills checked, render dispatched.
