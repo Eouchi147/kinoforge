@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-sphinx-v2-p06",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In a laboratory in New York, in {2023|twenty twenty-three}, three scientists put a lump of clay in running water, and waited for a lion."
+  },
+  {
+   "say": "Inside the clay was one hard piece. The water, playing the part of the wind, ate the soft clay and left the hard bit. First a head. Then a neck. Then paws, and a curved back."
+  },
+  {
+   "say": "Deserts really do this. The wind carves soft rock into long, low hills called yardangs. And some of them look very much like a lion lying down."
+  },
+  {
+   "say": "So some geologists ask a lovely question. What if the hill came first? What if somebody walked past, looked at a rock, and said: that one is already a lion?"
+  },
+  {
+   "say": "It is possible for the head. That hard stone may have stood above the ground before anyone touched it. But the body lies in a ditch with straight sides. And the wind has never dug a straight ditch."
+  }
+ ]
+}

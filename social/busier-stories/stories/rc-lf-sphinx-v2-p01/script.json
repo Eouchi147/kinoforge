@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-sphinx-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In front of the pyramids lies a lion as long as a jumbo jet. And it has no birth certificate."
+  },
+  {
+   "say": "Not one text from the age of the pyramids tells us who made it, or when. The Egyptians who prayed to it a thousand years later had to guess, just like us."
+  },
+  {
+   "say": "So people argue. Was it the pharaohs? Or somebody thousands of years before them?"
+  },
+  {
+   "say": "How old is the Sphinx? We are going to ask five clocks. They do not all agree."
+  }
+ ]
+}

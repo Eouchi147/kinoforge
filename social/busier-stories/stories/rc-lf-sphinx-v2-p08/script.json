@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-sphinx-v2-p08",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In {1978|nineteen seventy-eight}, in a corner of the Sphinx's ditch, two archaeologists found a building site. Zahi Hawass and Mark Lehner. The workers had gone. Their mess had not."
+  },
+  {
+   "say": "Big blocks, abandoned halfway to the temple. Stone hammers, one with specks of copper on it, as if it had just hit a chisel. And half of an ordinary jar."
+  },
+  {
+   "say": "Pots change shape over the years, like phones. Show an expert an old phone, and they can tell you when it was made. This jar comes from the age of the pyramids."
+  },
+  {
+   "say": "And the job was never finished. The temple still has rough lumps that nobody smoothed. It looks as if, one day, everybody just went home."
+  },
+  {
+   "say": "Now try the older date. Seven thousand BCE. Egypt has no farms. The first farmers we know of come more than a thousand years later, beside a lake, with baskets full of grain."
+  }
+ ]
+}

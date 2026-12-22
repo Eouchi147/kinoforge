@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-sphinx-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Fifty million years ago, Giza was the floor of a warm, shallow sea. The stone is still full of shells, shaped like little coins."
+  },
+  {
+   "say": "A Greek traveller called Strabo was told they were lentils, left over from the builders' lunch and turned to stone. He thought that was quite likely."
+  },
+  {
+   "say": "The rock lies in layers, like a cake. Hard at the bottom. Soft and crumbly in the middle. Hard again at the top. The carvers cut a deep ditch around one block, and shaped what was left."
+  },
+  {
+   "say": "That is why the lion has a good head and a terrible body. The head is the good stone."
+  },
+  {
+   "say": "And the stone from the ditch? In {1980|nineteen eighty}, a geologist called Thomas Aigner went to the temple in front of the lion, and read the fossils in its blocks. All {173|one hundred and seventy-three} of them."
+  },
+  {
+   "say": "The layers matched. Most of the blocks carry the same yellow band that runs across the lion's chest. Slices of cake, and they still fit the cake."
+  }
+ ]
+}
