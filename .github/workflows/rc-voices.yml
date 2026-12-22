@@ -27,7 +27,7 @@ jobs:
     env: { ID: '${{ matrix.id }}' }
     steps:
       - uses: actions/checkout@v4
-      - run: for k in 1 2 3; do timeout 150 sudo sh -c 'apt-get update -qq && apt-get install -y -qq ffmpeg > /dev/null' && break; done
+      - run: bash social/busier-stories/rc/apt.sh ffmpeg
       - name: voice the takes, again after a pause when one fails
         env: { OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}' }
         run: |
