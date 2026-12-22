@@ -1,0 +1,29 @@
+{
+ "story": "rc-cocoliztli",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Teposcolula-Yucundaa": "Teh-pos-ko-loo-la Yoo-koon-dah",
+    "Nahuatl": "Nah-wattle",
+    "cocoliztli": "koko-leest-lee",
+    "Mixtec": "Meess-tek",
+    "Oaxaca": "Wa-ha-ka"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Teposcolula-Yucundaa": "Teh-pos-ko-loo-la Yoo-koon-dah",
+    "Nahuatl": "Nah-wattle",
+    "cocoliztli": "koko-leest-lee",
+    "Mixtec": "Meess-tek",
+    "Oaxaca": "Wa-ha-ka"
+   }
+  }
+ ]
+}

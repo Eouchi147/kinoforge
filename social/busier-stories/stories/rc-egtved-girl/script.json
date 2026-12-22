@@ -1,0 +1,30 @@
+{
+ "id": "rc-egtved-girl",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Her bones are gone. Her hair, her nails and her little skirt are still here."
+  },
+  {
+   "say": "Denmark, about {3,400|three thousand four hundred} years ago. A girl of {16|sixteen} to {18|eighteen} is laid in a hollowed oak, on a cowhide. Someone leaves a yarrow flower. So it was summer."
+  },
+  {
+   "say": "In {2015|twenty fifteen}, scientists read her like a travel diary. Hair, tooth and nail hold strontium, a trace of the ground that fed you."
+  },
+  {
+   "say": "Their story: she grew up far away, perhaps in Germany's Black Forest, and kept travelling in her last two years."
+  },
+  {
+   "say": "Then, in {2019|twenty nineteen}, two geologists objected. Farm lime had skewed the map. On clean land, they said, her values turn up within {10|ten} kilometres of her grave."
+  },
+  {
+   "say": "Lime stays in the topsoil, came the answer. Her journey stands. A third voice says: a traveller, but from Scandinavia."
+  },
+  {
+   "say": "So, a girl from the Black Forest? Mixed record. The signal is real. Its meaning is still argued over."
+  },
+  {
+   "say": "One skirt, three possible lives. Which do you believe: the local girl, or the traveller?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-napoleon-hair",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There was arsenic in Napoleon's hair. A lot of it. Murder? First, check his wife's."
+  },
+  {
+   "say": "Saint Helena, {1821|eighteen twenty-one}. The fallen emperor dies in exile, aged {51|fifty-one}."
+  },
+  {
+   "say": "In {1961|nineteen sixty-one}, a lab in Glasgow tests a pinch of hair cut just after his death. Arsenic, about {13|thirteen} times the normal level. A Swedish dentist says: poison."
+  },
+  {
+   "say": "Suspects? The jailers. The friends at his table. Who would you question first?"
+  },
+  {
+   "say": "In {2008|two thousand and eight}, Italian physicists put more hair in a nuclear reactor. Napoleon as a boy: arsenic. His son: arsenic. Josephine: arsenic. All about a hundred times more than people carry today."
+  },
+  {
+   "say": "Not a murder weapon. The air of the age. Green wallpaper dye may be one source."
+  },
+  {
+   "say": "And his doctors had described a stomach diseased almost from end to end."
+  },
+  {
+   "say": "Poisoned on purpose? The hair does not show it. Stomach cancer? Strong evidence, though no tissue was kept for a microscope."
+  },
+  {
+   "say": "The clue was real. It just pointed at everybody. Case closed, or not for you?"
+  }
+ ]
+}

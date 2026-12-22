@@ -1,0 +1,29 @@
+{
+ "story": "rc-iron-mask",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Eustache": "Uh-stash",
+    "Dauger": "Doh-zhay",
+    "Danger": "Don-zhay",
+    "Bastille": "Bass-teel",
+    "Dumas": "Doo-mah"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Eustache": "Uh-stash",
+    "Dauger": "Doh-zhay",
+    "Danger": "Don-zhay",
+    "Bastille": "Bass-teel",
+    "Dumas": "Doo-mah"
+   }
+  }
+ ]
+}

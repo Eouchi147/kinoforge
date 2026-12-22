@@ -1,0 +1,30 @@
+{
+ "id": "rc-pazyryk-tattoos",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Her right arm is a masterpiece. Her left arm looks like practice."
+  },
+  {
+   "say": "The Altai mountains, more than {2,000|two thousand} years ago. A woman of about {50|fifty} is buried beside a man and nine horses. Ice keeps her skin."
+  },
+  {
+   "say": "But it darkened, and her tattoos sank out of sight. In {2025|twenty twenty-five}, a team published what a camera sees in near infrared, light your eyes cannot catch."
+  },
+  {
+   "say": "Right arm: a tiger and a leopard, twisting around two horned animals. Every body bends with the arm. Fine lines, clever depth."
+  },
+  {
+   "say": "Left arm: a stag, drawn more simply. Both its front legs come out of the same side. Can you see it?"
+  },
+  {
+   "say": "All of it was poked in by hand. A tattooer on the team guessed four and a half hours for just the lower half of the right arm."
+  },
+  {
+   "say": "So who held the needle? Two artists? Plausible. One artist, with years of learning between the arms? The team says that fits too."
+  },
+  {
+   "say": "Somebody practised, and she wore it with the masterpiece. Two artists, or one who learned?"
+  }
+ ]
+}

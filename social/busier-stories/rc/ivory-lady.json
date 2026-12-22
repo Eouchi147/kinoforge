@@ -1,0 +1,21 @@
+{
+ "story": "rc-ivory-lady",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Valencina": "Valen-theena"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Valencina": "Valen-theena"
+   }
+  }
+ ]
+}

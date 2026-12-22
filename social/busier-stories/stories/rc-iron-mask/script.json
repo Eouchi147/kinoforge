@@ -1,0 +1,30 @@
+{
+ "id": "rc-iron-mask",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The man in the iron mask was real. The iron is the problem."
+  },
+  {
+   "say": "France, {1669|sixteen sixty-nine}. The war minister of Louis the Fourteenth orders a cell with door behind door, so nobody can hear the prisoner. If he says too much, he dies."
+  },
+  {
+   "say": "The letter gives a name: Eustache Dauger, or perhaps Danger. And a job. He is only a valet."
+  },
+  {
+   "say": "For {34|thirty-four} years he is moved from prison to prison, always with the same jailer. In {1703|seventeen oh three} he dies in the Bastille. Its register says: a mask of black velvet."
+  },
+  {
+   "say": "Then come the storytellers. Voltaire gives him iron, with steel springs so he can eat. Dumas gives him a king's face: a royal twin."
+  },
+  {
+   "say": "But in {1675|sixteen seventy-five}, the minister let this man wait on another prisoner, as a servant. Would you do that with the king's twin?"
+  },
+  {
+   "say": "A real masked prisoner? Established. A royal twin? Nothing in the archives. What he knew? Open question."
+  },
+  {
+   "say": "A servant, a velvet mask, and a secret worth thirty-four years. What do you think he saw?"
+  }
+ ]
+}

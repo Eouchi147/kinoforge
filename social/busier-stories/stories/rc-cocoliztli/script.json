@@ -1,0 +1,33 @@
+{
+ "id": "rc-cocoliztli",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Nearly five hundred years ago, a sickness killed millions in Mexico. We still do not agree on what it was."
+  },
+  {
+   "say": "{1545|Fifteen forty-five}. High fever. Bleeding from the nose. In Nahuatl they called it cocoliztli: the pestilence."
+  },
+  {
+   "say": "One estimate says five to fifteen million died. Some researchers think that is too high. Nobody doubts the disaster."
+  },
+  {
+   "say": "At Teposcolula-Yucundaa, a Mixtec town in Oaxaca, hundreds were buried in the main square. Then the town itself moved away."
+  },
+  {
+   "say": "In {2018|twenty eighteen}, a lab searched their teeth for DNA. Ten of {24|twenty-four} people carried the same Salmonella, one that causes enteric fever."
+  },
+  {
+   "say": "Case closed? You be the judge. Carrying a germ is not the same as dying of it. And a DNA test can miss some viruses."
+  },
+  {
+   "say": "Others suspect a bleeding fever spread by rodents. Drought and forced labour had left people weak."
+  },
+  {
+   "say": "Was Salmonella there? Established. Was it the killer? Plausible."
+  },
+  {
+   "say": "These were families, not a riddle, and their descendants live in Mexico today. One killer, or several at once? What do you think?"
+  }
+ ]
+}

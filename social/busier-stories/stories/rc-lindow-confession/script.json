@@ -1,0 +1,33 @@
+{
+ "id": "rc-lindow-confession",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A skull made a man confess to killing his wife. It was not his wife's skull."
+  },
+  {
+   "say": "Cheshire, England, {1983|nineteen eighty-three}. Two peat workers see something round on a conveyor belt. They wash it. A human skull."
+  },
+  {
+   "say": "Close to that bog, a woman had vanished around {1961|nineteen sixty-one}. Malika de Fernandez, a portrait artist. Police had searched her husband's garden and found nothing."
+  },
+  {
+   "say": "Now they showed him the find, and he confessed. He had killed her, he said, and hidden her in the bog."
+  },
+  {
+   "say": "Then Oxford dated the skull. Take a guess. About {1,700|seventeen hundred} years old. Somebody from Roman Britain."
+  },
+  {
+   "say": "He tried to take it back. That December, a jury found him guilty of murder, eleven votes to one."
+  },
+  {
+   "say": "Was the skull Malika's? No. Established. Where is she? Open question. She has never been found."
+  },
+  {
+   "say": "The next summer, the same bog gave up Lindow Man, now in the British Museum."
+  },
+  {
+   "say": "He has a museum. She has no grave. You are on that jury, and the skull is not hers. Would you have convicted him?"
+  }
+ ]
+}

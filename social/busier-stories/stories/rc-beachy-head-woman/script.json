@@ -1,0 +1,33 @@
+{
+ "id": "rc-beachy-head-woman",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This woman has come from three different places. She never moved. The evidence did."
+  },
+  {
+   "say": "In {2012|twenty twelve}, a box was found in Eastbourne Town Hall. Inside, a young woman from Roman Britain. The label said Beachy Head."
+  },
+  {
+   "say": "First answer. Experts studied her skull, and it seemed to fit African ancestry. She got a new face, and later a plaque."
+  },
+  {
+   "say": "Second answer. In {2017|twenty seventeen}, a little damaged DNA hinted at the Mediterranean, perhaps Cyprus. Too weak to publish."
+  },
+  {
+   "say": "Want to guess the third? In {2025|twenty twenty-five}, far better DNA. Her closest match: country people of Roman Britain."
+  },
+  {
+   "say": "The chemistry of her body fits the south coast of England. She probably had blue eyes and light hair."
+  },
+  {
+   "say": "A local woman? Strong evidence. The skull was the weak clue. People inside one group can differ as much as people from different groups."
+  },
+  {
+   "say": "Africans did live in Roman Britain. Other finds show that. She is simply not one of them."
+  },
+  {
+   "say": "One question, three answers, each time better evidence. Is that science failing, or working?"
+  }
+ ]
+}

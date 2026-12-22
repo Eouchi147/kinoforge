@@ -1,0 +1,23 @@
+{
+ "story": "rc-pazyryk-tattoos",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Pazyryk": "Pah-zih-rick",
+    "Altai": "Al-tie"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Pazyryk": "Pah-zih-rick",
+    "Altai": "Al-tie"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-tarim-mummies",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "They were buried in boats, in a desert, with cheese on their necks."
+  },
+  {
+   "say": "The Tarim Basin, about {4,000|four thousand} years ago. Dry sand kept their faces, their felt and their woven wool."
+  },
+  {
+   "say": "Some looked western. So scholars wrote them a journey: herders from the Black Sea steppe, or farmers from Central Asia."
+  },
+  {
+   "say": "Before the genes speak, your guess: newcomers, or locals?"
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, {13|thirteen} of the oldest mummies gave up their DNA. No trace of those migrants. Most of their ancestry came from an Ice Age people who had nearly vanished elsewhere."
+  },
+  {
+   "say": "Alone in their genes, but not at the table. Wheat came from the west, millet from the east. And in {2024|twenty twenty-four}, that cheese was tested: the oldest known, about {3,600|three thousand six hundred} years old."
+  },
+  {
+   "say": "So, migrants from the far west? The genes say no: a deep local people. Strong evidence. But that is thirteen people, and nobody knows their language."
+  },
+  {
+   "say": "They took their favourite food along for ever. What would you want around your neck?"
+  }
+ ]
+}

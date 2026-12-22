@@ -1,0 +1,33 @@
+{
+ "id": "rc-hazleton-family",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One man. Four women. Five generations. Their family tree was hiding in a heap of stones."
+  },
+  {
+   "say": "Hazleton North, in the English Cotswolds. A tomb built about {5,700|five thousand seven hundred} years ago."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, a team published the DNA of {35|thirty-five} people inside. {27|Twenty-seven} fit on one tree, then the oldest ever rebuilt."
+  },
+  {
+   "say": "Your father's line got you in. But north chamber, or south? At first, that depended on which of the four women you came from."
+  },
+  {
+   "say": "Fourteen grown sons were found. Guess how many grown daughters. None. They may lie with their partners' families."
+  },
+  {
+   "say": "Now the surprise. Some men were not his descendants at all. Their mothers had children with men of the family. They look like stepsons, taken in."
+  },
+  {
+   "say": "One family, one tomb? Established. Four partners at once, or one after another? Open question."
+  },
+  {
+   "say": "The record has since fallen. A cemetery in France gave seven generations, and it is a thousand years older."
+  },
+  {
+   "say": "But this tomb asks the better question. What makes you family: blood, or who brings you up?"
+  }
+ ]
+}

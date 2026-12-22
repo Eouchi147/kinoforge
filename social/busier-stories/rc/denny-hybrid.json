@@ -1,0 +1,23 @@
+{
+ "story": "rc-denny-hybrid",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Denisova": "Deneesova",
+    "Denisovan": "Deneesovan"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Denisova": "Deneesova",
+    "Denisovan": "Deneesovan"
+   }
+  }
+ ]
+}
