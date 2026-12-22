@@ -1,0 +1,30 @@
+{
+ "id": "rc-unpublished-finds-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Much of what archaeologists dig up is never fully published. Hidden on purpose? The real reason is more boring. And more worrying."
+  },
+  {
+   "say": "Egypt, {1896|eighteen ninety-six}. Two Oxford scholars start digging the rubbish heaps of a lost city, Oxyrhynchus. They bring home roughly half a million scraps of papyrus."
+  },
+  {
+   "say": "More than a century later, about five and a half thousand of those texts are in print. Roughly one scrap in a hundred."
+  },
+  {
+   "say": "It is not only Egypt. One famous dig in Jerusalem, in Palestine, ended in {1967|nineteen sixty-seven}. Its reports were still coming out about fifty years later."
+  },
+  {
+   "say": "Some writers say a filter keeps awkward finds out of the textbooks. That is a serious charge. So follow the money."
+  },
+  {
+   "say": "Digging gets funded. Years of writing up do not. New roads and buildings turn up more than the specialists can study. And excavators die with their notes."
+  },
+  {
+   "say": "A huge unpublished past? Strong evidence. Finds hidden because they contradict history? Nobody has shown that."
+  },
+  {
+   "say": "The next great discovery may not need a shovel. It may need somebody to open a box."
+  }
+ ]
+}
