@@ -1,0 +1,30 @@
+{
+ "id": "rc-black-sarcophagus",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A sealed black coffin. Thirty tonnes. Shut for about two thousand years. Would you have opened it?"
+  },
+  {
+   "say": "Alexandria, Egypt, July {2018|twenty eighteen}. Archaeologists checking a building site found it almost five metres under the street. Black granite, nearly three metres long, sealed with mortar."
+  },
+  {
+   "say": "Side one: open it. That is the job. And people were whispering a name. Alexander the Great, whose tomb has never been found."
+  },
+  {
+   "say": "Side two: leave it shut. The internet joked about a curse. Mostly joked."
+  },
+  {
+   "say": "On the {19th|nineteenth} of July, the antiquities ministry opened it. Three skeletons, lying in red water. One had an arrow wound. Perhaps they were soldiers."
+  },
+  {
+   "say": "Then came side three. A petition asked to let people drink the red liquid. It was sewage."
+  },
+  {
+   "say": "So, was it Alexander, or a curse? Established: neither. Three people from about two thousand years ago. And the world went on."
+  },
+  {
+   "say": "Your call. One: open it. Two: keep it sealed forever. Three: pass the glass. Which would you have picked?"
+  }
+ ]
+}

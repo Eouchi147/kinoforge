@@ -1,0 +1,29 @@
+{
+ "story": "rc-lost-maya-2026",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Šprajc": "Shprights",
+    "Minanbé": "Mee-nan-beh",
+    "Suutz'": "Soots",
+    "Calakmul": "Kalak-mool",
+    "Sakil": "Sah-keel"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Šprajc": "Shprights",
+    "Minanbé": "Mee-nan-beh",
+    "Suutz'": "Soots",
+    "Calakmul": "Kalak-mool",
+    "Sakil": "Sah-keel"
+   }
+  }
+ ]
+}

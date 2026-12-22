@@ -1,0 +1,30 @@
+{
+ "id": "rc-bom-jesus",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A man looking for diamonds picked up a strange round rock. It was copper. Under it lay a ship."
+  },
+  {
+   "say": "{2008|Two thousand eight}, the coast of Namibia, where the desert meets the Atlantic. Miners had walled off the sea to dig its dry bed for diamonds."
+  },
+  {
+   "say": "The copper came in round lumps, tonnes of them. Each was stamped with a trident, the mark of Anton Fugger's trading house."
+  },
+  {
+   "say": "Then came more than {2,000|two thousand} gold coins. Over {100|a hundred} elephant tusks. Cannons, swords, and tools for steering by the stars."
+  },
+  {
+   "say": "Archaeologists read the coins. Some were Portuguese gold pieces, struck only between {1525|fifteen twenty-five} and {1538|fifteen thirty-eight}."
+  },
+  {
+   "say": "So: a Portuguese ship bound for India. The best match is the Bom Jesus, which left Lisbon in {1533|fifteen thirty-three} and never came home."
+  },
+  {
+   "say": "A Portuguese India ship of the {1530s|fifteen thirties}? Strong evidence. Her name is a careful guess. Lisbon's records were lost in {1755|seventeen fifty-five}."
+  },
+  {
+   "say": "Almost no bones were found. The crew may have reached that empty shore. What is the best thing you ever found by accident?"
+  }
+ ]
+}

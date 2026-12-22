@@ -1,0 +1,30 @@
+{
+ "id": "rc-black-sea-wreck",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A Greek ship sank in the Black Sea about {2,400|two thousand four hundred} years ago. Her mast is still in place. Guess how deep she lies."
+  },
+  {
+   "say": "She was a trading ship, {23|twenty-three} metres long. Nobody knows her name, her crew, or the day she went down."
+  },
+  {
+   "say": "A survey team sent a robot down. Below about {150|a hundred and fifty} metres, the Black Sea has almost no oxygen. Nothing there eats wood."
+  },
+  {
+   "say": "The robot kept sinking. {1,000|One thousand} metres. {2,000|Two thousand}. Deeper than six Eiffel Towers, end to end."
+  },
+  {
+   "say": "And there she is, on her side. Mast, rudders, even the rowing benches. Ships like this were known only from paintings on Greek vases."
+  },
+  {
+   "say": "A small piece was carbon dated to about {400|four hundred} BCE. But the hold is unexplored. Her cargo and her destination are unknown."
+  },
+  {
+   "say": "So, the oldest intact shipwreck ever found? Strong evidence. One carbon date, and a design that matches the vases."
+  },
+  {
+   "say": "The team left her there, in the dark, just as she fell. Would you raise her, or leave her be?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-port-royal",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "It is {7 June 1692|the seventh of June, sixteen ninety-two}. You live in Port Royal, Jamaica. Sailors call it the wickedest city on Earth."
+  },
+  {
+   "say": "A morning like any other. On your street, one brick building holds a tavern, a pipe shop and a cobbler."
+  },
+  {
+   "say": "Then, just before noon, the ground starts to move."
+  },
+  {
+   "say": "The houses do not simply fall. They slide, street after street, into the sea. Then a great wave comes in."
+  },
+  {
+   "say": "About {2,000|two thousand} people die within minutes. Thousands more will follow, from injuries and disease."
+  },
+  {
+   "say": "How do we know the minute? A brass pocket watch, made in Amsterdam in {1686|sixteen eighty-six}, came up in {1959|nineteen fifty-nine}. Its hands had stopped at {11:43|seventeen minutes to noon}."
+  },
+  {
+   "say": "Later digs found the town still down there: brick houses, a ship in the ruins of one, and people who never got out."
+  },
+  {
+   "say": "Did the town go under at that very minute? Strong evidence. A stopped watch is a witness, not proof."
+  },
+  {
+   "say": "You had no warning. Where would you have run: to the ships, or inland?"
+  }
+ ]
+}

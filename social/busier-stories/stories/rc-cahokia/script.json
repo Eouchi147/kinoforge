@@ -1,0 +1,30 @@
+{
+ "id": "rc-cahokia",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The year is {1250|twelve fifty}. Which city is bigger: London, or Cahokia, in what is now Illinois? Pick now."
+  },
+  {
+   "say": "London. The biggest town in England, packed behind its city walls on the Thames."
+  },
+  {
+   "say": "Cahokia. A city of earth and timber near the Mississippi, with about {120|a hundred and twenty} mounds. The largest stands {30|thirty} metres high."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "London. You may have read the opposite. But by {1250|twelve fifty}, Cahokia had lost half its people or more, and London was still growing."
+  },
+  {
+   "say": "Now go back to about {1100|eleven hundred}. Cahokia, at its peak: {10,000|ten thousand} to {20,000|twenty thousand} people. London, a little earlier: about {18,000|eighteen thousand}. Neck and neck."
+  },
+  {
+   "say": "So was Cahokia ever bigger than London? Mixed record. Nobody counted heads. Some estimates for its peak go as low as {6,000|six thousand}, others as high as {40,000|forty thousand}."
+  },
+  {
+   "say": "A city to rival London, in Illinois, nine centuries ago. Did you get it? Be honest."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-mary-rose",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Henry the Eighth watched his favourite warship sink. Almost five centuries on, we still argue why."
+  },
+  {
+   "say": "{19|The nineteenth of} July, {1545|fifteen forty-five}. A French fleet is in the Solent. The Mary Rose sails out to fight, and the king watches from Southsea Castle."
+  },
+  {
+   "say": "Suspect one: French guns. A French officer claimed the kill. The proof? One granite cannonball, of a stone found in England too."
+  },
+  {
+   "say": "Suspect two: weight. She carried many guns for her size. But studies put her inside the safe limit."
+  },
+  {
+   "say": "Suspect three: an open door. A survivor said she fired, turned, and a gust pushed her over. Her lowest gunports were open. The sea came in."
+  },
+  {
+   "say": "He was one of about {30|thirty} saved, from some {500|five hundred} aboard. Nothing shows the gunports were cut too low. They were open at the wrong moment."
+  },
+  {
+   "say": "So what sank the Mary Rose? Open gunports in a turn: strong evidence. Why nobody shut them, we cannot say."
+  },
+  {
+   "say": "Her admiral reportedly cried that he had men he could not rule. Who would you blame: the wind, the admiral, or the crew?"
+  }
+ ]
+}

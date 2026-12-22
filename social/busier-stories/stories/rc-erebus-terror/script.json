@@ -1,0 +1,30 @@
+{
+ "id": "rc-erebus-terror",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For almost {170|a hundred and seventy} years, the world hunted two lost ships. The people who lived there already knew where they were."
+  },
+  {
+   "say": "{1845|Eighteen forty-five}. Sir John Franklin sails for the Northwest Passage with two ships, Erebus and Terror, and {129|a hundred and twenty-nine} men. Not one comes home."
+  },
+  {
+   "say": "The ships froze fast in the Arctic ice. In {1848|eighteen forty-eight} the crews walked away."
+  },
+  {
+   "say": "Inuit saw it, and passed the story down. One ship sank. The other drifted far south, into shallow water."
+  },
+  {
+   "say": "In Gjoa Haven, the historian Louie Kamookak spent decades gathering those memories. In {2014|twenty fourteen}, Parks Canada searched the south. Sonar found Erebus, {11|eleven} metres down."
+  },
+  {
+   "say": "Two years later, crewman Sammy Kogvik recalled a mast he once saw sticking out of the ice. His ship changed course. Terror lay under that very bay."
+  },
+  {
+   "say": "So did Inuit knowledge find Franklin's ships? Established. Parks Canada itself calls it essential to both discoveries."
+  },
+  {
+   "say": "A century and a half of searching. The answer had been spoken aloud all along. Whose knowledge are we still not listening to?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-lost-maya-2026",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in June {2026|twenty twenty-six}: a lost Maya city, with no sign that looters ever found it."
+  },
+  {
+   "say": "It is in the Calakmul reserve, in Campeche, Mexico. Ivan Šprajc's team cut a path with machetes for {5|five} kilometres to reach it."
+  },
+  {
+   "say": "So they named it Minanbé. In Yucatec Maya, that means: there is no road."
+  },
+  {
+   "say": "A laser scan from the air had shown where to go. On the ground stood a pyramid over {13|thirteen} metres tall, and {14|fourteen} stone monuments."
+  },
+  {
+   "say": "One stone carries a date. In our calendar: {849|eight forty-nine}. That is close to the collapse of the great Maya cities around it."
+  },
+  {
+   "say": "In November, more: the glyphs name a ruler, Bat, and what may be the city's real name. Sakil."
+  },
+  {
+   "say": "Is the city real? Strong evidence. People have stood in it. But the reading of the stones is not peer reviewed yet, and nobody has reported a dig."
+  },
+  {
+   "say": "For a thousand years the forest kept it. So: dig it up, or leave it alone?"
+  }
+ ]
+}

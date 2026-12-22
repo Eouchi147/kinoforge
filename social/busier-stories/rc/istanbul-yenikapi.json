@@ -1,0 +1,23 @@
+{
+ "story": "rc-istanbul-yenikapi",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Yenikapı": "Yeh-nee-kah-puh",
+    "Theodosius": "Thee-oh-DOH-shus"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Yenikapı": "Yeh-nee-kah-puh",
+    "Theodosius": "Thee-oh-DOH-shus"
+   }
+  }
+ ]
+}

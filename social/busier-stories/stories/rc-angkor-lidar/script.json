@@ -1,0 +1,30 @@
+{
+ "id": "rc-angkor-lidar",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Angkor Wat is not a temple in a jungle. It is what is left of a city."
+  },
+  {
+   "say": "Cambodia, about eight hundred years ago. Around these temples lived perhaps {700,000|seven hundred thousand} to {900,000|nine hundred thousand} people."
+  },
+  {
+   "say": "Homes stood on low earth mounds beside ponds, built of light material that rots. Stone was for the gods."
+  },
+  {
+   "say": "So when the city emptied, the houses vanished and the forest moved in. Only the temples stayed, looking alone."
+  },
+  {
+   "say": "In {2012|twenty twelve}, a team led by Damian Evans flew a helicopter over the trees, firing a laser at the ground. Some pulses slip between the leaves."
+  },
+  {
+   "say": "Strip the forest from the data, and there it is. Street grids. Block after block, most with four house mounds and a pond. And in the hills, an even older capital, Mahendraparvata."
+  },
+  {
+   "say": "So was Angkor one of the biggest cities of its age? Strong evidence. The map is solid. The head count is a model, not a census."
+  },
+  {
+   "say": "A whole city, hidden under trees for centuries. Where would you point the laser next?"
+  }
+ ]
+}

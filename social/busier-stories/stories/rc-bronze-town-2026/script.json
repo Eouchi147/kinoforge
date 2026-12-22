@@ -1,0 +1,30 @@
+{
+ "id": "rc-bronze-town-2026",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in December {2026|twenty twenty-six}: part of a Bronze Age port town, found under less than {2|two} metres of sea."
+  },
+  {
+   "say": "This is Tel Nami, on the Carmel coast of Palestine. Around {1300|thirteen hundred} BCE it was a thriving coastal town."
+  },
+  {
+   "say": "Shifting sand uncovered the sea floor beside it. Divers mapped walls with rectangular rooms, {3|three} stone tombs, and {10|ten} stone anchors."
+  },
+  {
+   "say": "The walls look like a building on the hill, from about {2000|two thousand} to {1550|fifteen fifty} BCE. So the town once reached past today's shore."
+  },
+  {
+   "say": "Why is it under water? The sea now stands at least {2|two} metres higher than at the end of the Bronze Age."
+  },
+  {
+   "say": "Now the caution. One structure, a line of square holes running out to sea, has no direct date."
+  },
+  {
+   "say": "So, a drowned quarter of a Bronze Age town? Strong evidence. Walls, tombs and anchors agree. The holes are still a puzzle."
+  },
+  {
+   "say": "The same sand that showed it can hide it again. A town's edge, a few steps from the beach. Too early to call? Tell us."
+  }
+ ]
+}

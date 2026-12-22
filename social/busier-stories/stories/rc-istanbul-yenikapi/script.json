@@ -1,0 +1,33 @@
+{
+ "id": "rc-istanbul-yenikapi",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Istanbul wanted a metro station. It got {37|thirty-seven} shipwrecks. Under the ships, something far older."
+  },
+  {
+   "say": "This is Yenikapı. In {2004|two thousand and four}, builders came to dig a rail and metro hub. Archaeologists went first."
+  },
+  {
+   "say": "First layer: the Ottoman city. A hundred metres of stone road from the {1600s|sixteen hundreds}."
+  },
+  {
+   "say": "Below it, the mud of a lost harbour: the Harbour of Theodosius, port of Byzantine Constantinople, unused for about a thousand years."
+  },
+  {
+   "say": "In that mud lay {37|thirty-seven} ships, from the {5th|fifth} century to the {11th|eleventh}. It is called the largest collection of medieval shipwrecks in the world."
+  },
+  {
+   "say": "Then the dig went deeper. Graves. The floors of huts. And hundreds of human footprints, about {8,500|eight and a half thousand} years old."
+  },
+  {
+   "say": "The rescue dig took nine years. The ships are still in conservation. Their museum is planned, not built."
+  },
+  {
+   "say": "So, were people living here {8,500|eight and a half thousand} years ago? Established. The city's known story grew by thousands of years."
+  },
+  {
+   "say": "A station, standing on a harbour, standing on a village. What is under your street?"
+  }
+ ]
+}

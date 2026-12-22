@@ -1,0 +1,33 @@
+{
+ "id": "rc-petra-clues",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Name this lost city. Three clues. Most people need all of them."
+  },
+  {
+   "say": "Clue one. Its builders were desert traders. In dry country, they caught the rain in hidden channels and cisterns."
+  },
+  {
+   "say": "Clue two. You walk in through a crack in the rock, more than a kilometre long. Europe forgot it for centuries, until a Swiss traveller got in, in disguise, in {1812|eighteen twelve}."
+  },
+  {
+   "say": "Clue three. Half of it was never built. It was carved, straight into rose-red cliffs. And in a film, Indiana Jones found the Holy Grail behind its most famous doorway."
+  },
+  {
+   "say": "Got it? Three. Two. One. Petra, in Jordan."
+  },
+  {
+   "say": "That doorway is called the Treasury. People once shot at the stone urn on top, hoping gold would pour out."
+  },
+  {
+   "say": "But in {2024|twenty twenty-four}, radar found a hidden room beneath it. Inside lay {12|twelve} skeletons, about {2,000|two thousand} years old."
+  },
+  {
+   "say": "So was the Treasury really a tomb? Strong evidence. Whose tomb? No name has been found."
+  },
+  {
+   "say": "Be honest: how many clues did you need?"
+  }
+ ]
+}

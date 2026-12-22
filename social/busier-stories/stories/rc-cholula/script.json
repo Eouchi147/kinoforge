@@ -1,0 +1,30 @@
+{
+ "id": "rc-cholula",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Which is the biggest pyramid on Earth? The Great Pyramid of Giza? Or a grassy hill in Mexico, with a church on top? Pick now."
+  },
+  {
+   "say": "Giza. Built for the pharaoh Khufu. About {137|a hundred and thirty-seven} metres tall today. No pyramid stands taller."
+  },
+  {
+   "say": "Cholula. Only {66|sixty-six} metres high. Covered in soil and grass, it looks like a natural hill."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "It is the hill. Cholula holds about {4.45|four point four five} million cubic metres. Giza, about {2.4|two point four} million. Nearly double."
+  },
+  {
+   "say": "How do we know? From {1931|nineteen thirty-one}, archaeologists dug about eight kilometres of tunnels through it. It was built, then extended, for more than a thousand years."
+  },
+  {
+   "say": "So, the biggest pyramid on Earth? Strong evidence. By volume, yes. But that volume is an estimate, and Giza is still twice as tall."
+  },
+  {
+   "say": "In the {16th|sixteenth} century a church went up on the summit. It is still there. Did you pick the hill? Be honest."
+  }
+ ]
+}
