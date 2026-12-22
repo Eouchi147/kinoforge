@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-egypt-tech-v2-p10",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Now, the box. Something was handed in. In fact, it was handed in about a hundred years ago, and nobody noticed."
+  },
+  {
+   "say": "Archaeologists had opened a grave at Badari, in the south of Egypt. A man was buried there, before the first pharaoh. With him was a bit of copper, about as long as your finger. They called it a little awl, a spike for making holes, with some leather wound round it."
+  },
+  {
+   "say": "It went to a museum in Cambridge. And there it stayed."
+  },
+  {
+   "say": "Then two researchers looked again, much closer. They saw fine scratches, and rounded edges. This thing had been spinning. And the leather was not decoration. It was six turns of a string. The string of a bow."
+  },
+  {
+   "say": "Wind a string around a stick, tie it to a bow, and push the bow back and forth. The stick spins one way, then the other. That is a machine. Wood, string, copper and one good idea. It is about {5,300|five thousand three hundred} years old."
+  }
+ ]
+}

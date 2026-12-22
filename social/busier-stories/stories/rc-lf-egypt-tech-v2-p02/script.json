@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-egypt-tech-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Ticket one. Lost: a lathe. That is a machine that spins a stone, very fast, against a blade. Last seen: inside a jar."
+  },
+  {
+   "say": "Under the oldest pyramid in Egypt, people found more than {30,000|thirty thousand} stone jars, bowls and plates. Some were already antiques when they went in. They carried the names of older kings."
+  },
+  {
+   "say": "Most are soft stone. But some are granite, and that is so hard that a copper knife just slides off. How do you make a jar out of that?"
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, engineers and collectors began to scan jars like these with light. Some were almost perfectly round. The mistakes were smaller than the width of a hair."
+  },
+  {
+   "say": "That sounds like a machine. But look at the form. Where was it found? For those star jars, that line is mostly empty. They come from private collections. And a modern lathe can make a jar that round. On that, both sides agree."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-egypt-tech-v2-p03",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So in {2025|twenty twenty-five}, a researcher tried a fair test. He took nineteen jars from a museum in London, jars with a known history. He scanned them next to new jars, some made by machine and some made by hand."
+  },
+  {
+   "say": "The machine jars all looked alike. The old jars did not look like them. On the outside, they measured like jars made by hand. On the inside they were rounder, but a little off centre, like a hole made with a drill and sand."
+  },
+  {
+   "say": "The collectors do not agree. They say that better jars are in other museums, still waiting for a scan. Fair enough. So we write on ticket one: not found yet. Bring us a perfect jar, from a sealed tomb."
+  }
+ ]
+}
