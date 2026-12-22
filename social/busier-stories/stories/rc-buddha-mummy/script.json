@@ -1,0 +1,30 @@
+{
+ "id": "rc-buddha-mummy",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {2014|twenty fourteen}, a golden Buddha statue went through a hospital scanner. On the screen sat a skeleton."
+  },
+  {
+   "say": "The statue is about a thousand years old, from China. A Dutch museum had borrowed it for a show about mummies."
+  },
+  {
+   "say": "Inside, a monk. Mummified, gilded over, and seated for nine centuries. Researchers think he is a master called Liuquan, who died around {1100|eleven hundred}."
+  },
+  {
+   "say": "A camera on a tube went in. Where his organs had been lay scraps of paper, printed with Chinese characters."
+  },
+  {
+   "say": "Then the story turned. Villagers in Yangchun, in China, saw the pictures. They say he is Zhanggong Zushi, their patriarch, stolen from the temple in {1995|nineteen ninety-five}."
+  },
+  {
+   "say": "A Chinese court ordered the Dutch collector to return him, in {2020|twenty twenty} and again in {2022|twenty twenty-two}. At last report, he had not come home."
+  },
+  {
+   "say": "A monk inside the statue? Established. Who he was, and who he belongs with: still argued."
+  },
+  {
+   "say": "To a scanner, he is a mummy. To a village, he is family. What is he to you?"
+  }
+ ]
+}

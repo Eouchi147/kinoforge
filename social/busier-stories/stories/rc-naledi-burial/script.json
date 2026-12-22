@@ -1,0 +1,30 @@
+{
+ "id": "rc-naledi-burial",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Deep in a South African cave lie the bones of a human relative with a brain about a third the size of yours. Who put them there?"
+  },
+  {
+   "say": "The species is Homo naledi. The cave is Rising Star. The bones are more than {240,000|two hundred and forty thousand} years old."
+  },
+  {
+   "say": "Reading one. In {2023|twenty twenty-three}, Lee Berger's team said these are graves: bodies laid in shallow pits and covered over. Burial, without a big brain."
+  },
+  {
+   "say": "Reading two. Critics said: bodies fall into caves. Water moves them. Mud slumps over them. Show us a pit that somebody dug."
+  },
+  {
+   "say": "The first reviews were blunt: the evidence was inadequate as it stood."
+  },
+  {
+   "say": "So the team rebuilt its case. In {2025|twenty twenty-five}, a revised study. One reviewer was convinced. Another was not, and asked how anyone even reached that chamber."
+  },
+  {
+   "say": "So, did Homo naledi bury its dead? Mixed record. Stronger than it was. Not settled."
+  },
+  {
+   "say": "Grief in the dark, a quarter of a million years ago? Or only water, mud and time? Reading one, or reading two?"
+  }
+ ]
+}

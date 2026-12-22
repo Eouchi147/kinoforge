@@ -1,0 +1,30 @@
+{
+ "id": "rc-birka-warrior",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A sword. An axe. Two shields. {25|Twenty-five} arrows made to pierce armour. And two horses. Whose grave is this?"
+  },
+  {
+   "say": "Birka, Sweden. The grave was opened in {1878|eighteen seventy-eight}, and for over a century it was the textbook Viking warrior. Everyone assumed a man."
+  },
+  {
+   "say": "Some of the bones looked female. That was waved away."
+  },
+  {
+   "say": "So in {2017|twenty seventeen}, a Swedish team read the DNA. Two X chromosomes. No Y."
+  },
+  {
+   "say": "And in her lap lay a full set of gaming pieces. To the team, that means tactics. An officer."
+  },
+  {
+   "say": "Critics pushed back. Mixed-up bones? The team checked: right skeleton, buried alone. Do weapons in a grave make a fighter? That is harder."
+  },
+  {
+   "say": "So, was the warrior of Birka a woman? Established. Did she ever fight? Plausible. The dead do not choose what goes into their graves."
+  },
+  {
+   "say": "But notice. For {139|a hundred and thirty-nine} years, hardly anyone doubted this was a warrior. The doubts began when she turned out to be a woman. Fair, or a double standard? You tell us."
+  }
+ ]
+}

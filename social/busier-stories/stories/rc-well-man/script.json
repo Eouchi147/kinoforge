@@ -1,0 +1,33 @@
+{
+ "id": "rc-well-man",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A saga, {800|eight hundred} years old, says raiders threw a dead man into a castle well and piled stones on top. So archaeologists looked."
+  },
+  {
+   "say": "Norway, {1197|eleven ninety-seven}. King Sverre is away in Bergen. His enemies, the Baglers, storm his castle at Trondheim."
+  },
+  {
+   "say": "The saga gives the dead man one sentence. No name. No reason."
+  },
+  {
+   "say": "In {1938|nineteen thirty-eight}, diggers reached the bottom of that well. Under the boulders lay a skeleton."
+  },
+  {
+   "say": "Radiocarbon puts his death between {1153|eleven fifty-three} and {1277|twelve seventy-seven}. The raid fits. He was thirty to forty years old."
+  },
+  {
+   "say": "Now guess where he was from. In {2024|twenty twenty-four}, a tooth gave up his DNA: probably blue eyes, fair hair, and roots in Norway's far south."
+  },
+  {
+   "say": "The raiders had come up from the south too. They may have thrown one of their own dead down the well."
+  },
+  {
+   "say": "Is he the saga's dead man? Strong evidence. The date, the well and the stones all fit. Certain? The team says no."
+  },
+  {
+   "say": "One sentence, checked after eight centuries. Which old story would you test next?"
+  }
+ ]
+}

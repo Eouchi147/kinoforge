@@ -1,0 +1,23 @@
+{
+ "story": "rc-lady-dai",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Xin Zhui": "Shin Jway",
+    "Dai": "Dye"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Xin Zhui": "Shin Jway",
+    "Dai": "Dye"
+   }
+  }
+ ]
+}

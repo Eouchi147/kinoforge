@@ -1,0 +1,25 @@
+{
+ "story": "rc-buddha-mummy",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Liuquan": "Lyo-chwen",
+    "Yangchun": "Yahng-chwun",
+    "Zhanggong Zushi": "Jahng-gong Zoo-shih"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Liuquan": "Lyo-chwen",
+    "Yangchun": "Yahng-chwun",
+    "Zhanggong Zushi": "Jahng-gong Zoo-shih"
+   }
+  }
+ ]
+}

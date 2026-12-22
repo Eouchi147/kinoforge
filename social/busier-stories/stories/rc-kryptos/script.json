@@ -1,0 +1,33 @@
+{
+ "id": "rc-kryptos",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A coded message stands in a courtyard at the CIA. In {35|thirty-five} years, nobody has cracked the end of it. Not even the spies."
+  },
+  {
+   "say": "It is a sculpture called Kryptos, by the artist Jim Sanborn: a curving wall of copper, cut through with letters."
+  },
+  {
+   "say": "It holds four messages. Three fell in the nineties. One CIA analyst did it with pencil and paper."
+  },
+  {
+   "say": "The fourth is only {97|ninety-seven} letters long. Sanborn has given clues: Berlin. Clock. East north east. Still nothing."
+  },
+  {
+   "say": "Then, in {2025|twenty twenty-five}, he put the answer up for auction. Two writers went to read his papers in a Smithsonian archive."
+  },
+  {
+   "say": "There it was. The plain text, on scraps of paper filed by mistake. No code breaking."
+  },
+  {
+   "say": "Sanborn's reply: they discovered it. They did not decipher it. The archive was sealed. The sale went ahead, for nearly a million dollars."
+  },
+  {
+   "say": "So how does the last cipher work? Open question. A few people now know what it says. Nobody has shown how to get there."
+  },
+  {
+   "say": "{97|Ninety-seven} letters. You have the clues. Want to try?"
+  }
+ ]
+}

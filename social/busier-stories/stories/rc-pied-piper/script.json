@@ -1,0 +1,30 @@
+{
+ "id": "rc-pied-piper",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Pied Piper is not only a fairy tale. It comes with a date: the twenty-sixth of June, {1284|twelve eighty-four}."
+  },
+  {
+   "say": "On that day, says the German town of Hamelin, {130|a hundred and thirty} children were led away. And in the oldest versions, there are no rats."
+  },
+  {
+   "say": "The first witness was a church window, made around {1300|thirteen hundred}. It is gone, but people described it while it stood."
+  },
+  {
+   "say": "Next, a manuscript from about {1440|fourteen forty}. A piper in many colours led the children away, and they were lost. That is all pied means: many-coloured."
+  },
+  {
+   "say": "The rats arrive around {1560|fifteen sixty}. Nearly three centuries late."
+  },
+  {
+   "say": "So what happened? One idea: a recruiter, gathering young settlers for new land in the east. Hamelin family names do turn up there. Others say disease, or a dancing craze."
+  },
+  {
+   "say": "A real loss behind the tale? Plausible. What kind of loss? Open question."
+  },
+  {
+   "say": "In Hamelin, one street still keeps an old rule: no music. They say it is the way the children went. So who do you think the piper was?"
+  }
+ ]
+}

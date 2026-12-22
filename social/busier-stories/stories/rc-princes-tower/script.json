@@ -1,0 +1,30 @@
+{
+ "id": "rc-princes-tower",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Two boys went into the Tower of London in {1483|fourteen eighty-three}. One was the King of England. That summer, they vanished from view."
+  },
+  {
+   "say": "Edward the Fifth was twelve. His brother Richard was nine. Their uncle took the crown, as Richard the Third."
+  },
+  {
+   "say": "The famous version is Thomas More's: smothered in their beds, by men sent by James Tyrell. But More wrote about thirty years later, under the Tudors."
+  },
+  {
+   "say": "In {1674|sixteen seventy-four}, workmen found children's bones under a staircase in the Tower. They rest in Westminster Abbey. Their DNA has never been tested."
+  },
+  {
+   "say": "Now, a new clue. A will from {1516|fifteen sixteen} hands down a chain that had belonged to young King Edward. The family? Tyrell's in-laws."
+  },
+  {
+   "say": "And a counter-clue. In {2023|twenty twenty-three}, Philippa Langley's team published papers from European archives that, they argue, show the boys survived. Many historians are not convinced."
+  },
+  {
+   "say": "Murdered in the Tower? Open question. One test on those bones could change that."
+  },
+  {
+   "say": "Until then, you are the jury. Wicked uncle, or great escape?"
+  }
+ ]
+}

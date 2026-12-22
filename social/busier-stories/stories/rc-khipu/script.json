@@ -1,0 +1,30 @@
+{
+ "id": "rc-khipu",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Inca ran a vast empire with no alphabet. Their records were tied, not written. Knots, on coloured strings."
+  },
+  {
+   "say": "They are called khipus. Over a century ago, Leland Locke worked out the knots: numbers, in tens, hundreds, thousands."
+  },
+  {
+   "say": "So, accounts. Taxes, llamas, people. But could string hold more than numbers?"
+  },
+  {
+   "say": "In {2015|twenty fifteen}, villagers in Collata, high in Peru, showed Sabine Hyland two khipus they had guarded for generations. Letters, they said, from a revolt against Spain."
+  },
+  {
+   "say": "She counted {95|ninety-five} different signs, built from colour, fibre and twist. About the size of a system that writes syllables."
+  },
+  {
+   "say": "Then, in {2025|twenty twenty-five}, another surprise. One khipu's main cord is human hair, about a metre long. Its chemistry says the maker ate like a commoner, not a lord."
+  },
+  {
+   "say": "So ordinary people may have made khipus too. Do some hold words? Plausible. The numbers: Established. Nobody can read a sentence yet."
+  },
+  {
+   "say": "If she is right, some museum drawer holds a message nobody has heard for centuries. What would you want it to say?"
+  }
+ ]
+}

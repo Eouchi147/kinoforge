@@ -1,0 +1,33 @@
+{
+ "id": "rc-lady-dai",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "She died more than {2,100|two thousand one hundred} years ago. When they found her, her skin was soft. Her elbows and knees still bent."
+  },
+  {
+   "say": "Her name was Xin Zhui: Lady Dai, a marquis's wife in Han China. In {1972|nineteen seventy-two}, archaeologists in Changsha opened her tomb."
+  },
+  {
+   "say": "Four coffins, nested like boxes, under charcoal and white clay. Inside, a woman wrapped in twenty layers of clothing."
+  },
+  {
+   "say": "Doctors did what you do with a recent death. An autopsy."
+  },
+  {
+   "say": "They found type A blood. Gallstones. Arteries clogged like a modern patient's. She was about fifty."
+  },
+  {
+   "say": "Then the stomach: {138|a hundred and thirty-eight} melon seeds. She ate melon, and within hours her heart gave out."
+  },
+  {
+   "say": "What kept her like this? Take a guess. Nobody is sure. Probably everything: clay, charcoal, almost no air, and an acidic liquid in the coffin."
+  },
+  {
+   "say": "So, how did Lady Dai live and die? Established. A rich table, a bad heart, a last slice of melon."
+  },
+  {
+   "say": "Most ancient people leave us bones. She left a medical file. What would your last meal say about you?"
+  }
+ ]
+}

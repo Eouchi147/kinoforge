@@ -1,0 +1,30 @@
+{
+ "id": "rc-taung-eagle",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A child died in Africa more than two and a half million years ago. The prime suspect has wings."
+  },
+  {
+   "say": "The Taung Child. Found in a South African lime quarry in {1924|nineteen twenty-four}. About three and a half years old. An early relative of ours."
+  },
+  {
+   "say": "The man who named it, Raymond Dart, came to picture its kind as killer apes, armed with bones."
+  },
+  {
+   "say": "In {1995|nineteen ninety-five}, Lee Berger and Ron Clarke suggested something else. The bones found with the child looked like an eagle's leftovers."
+  },
+  {
+   "say": "Could a bird take a child of twelve kilos? Crowned eagles in Africa still kill monkeys almost that heavy."
+  },
+  {
+   "say": "In {2006|two thousand and six}, Berger looked again at the skull. Inside the eye sockets: punctures and ragged scratches. The same damage eagles leave on monkey skulls."
+  },
+  {
+   "say": "Killed by an eagle? Strong evidence. One caution: some scratches may date from the day it was chipped out of the rock."
+  },
+  {
+   "say": "We cast our early relatives as killers. This one was prey, and the danger came from the sky. Would you have looked up?"
+  }
+ ]
+}
