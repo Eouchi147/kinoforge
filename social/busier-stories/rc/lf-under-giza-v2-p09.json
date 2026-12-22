@@ -1,0 +1,21 @@
+{
+ "story": "rc-lf-under-giza-v2-p09",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Menkaure": "Men-cow-ray"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Menkaure": "Men-cow-ray"
+   }
+  }
+ ]
+}

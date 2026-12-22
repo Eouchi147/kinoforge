@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-under-giza-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "How do you look inside a mountain of stone, without moving a single block? You use rain. Not water. Rain from space."
+  },
+  {
+   "say": "All day and all night, tiny particles called muons fall out of the sky. A few of them are going through your hand right now. They go through rock, too. But thick rock stops more of them than thin rock."
+  },
+  {
+   "say": "So put a detector inside the pyramid, and count. For months. Where more muons arrive than you expected, there is less stone in the way. A hole shows up like a bright patch on an X-ray."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, three teams, with three different kinds of detector, saw the same bright patch. A space, at least {30|thirty} metres long, above the great sloping hall that visitors climb."
+  },
+  {
+   "say": "But a patch is not a room. Could the muons be wrong? In {2023|twenty twenty-three}, they got an exam. Muons pointed to a second, smaller space, just behind the north face. Nine metres long, they said. Two metres wide."
+  }
+ ]
+}
