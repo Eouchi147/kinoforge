@@ -1,0 +1,41 @@
+{
+ "story": "rc-lf-vinland-v2-p08",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Leif Eriksson": "Layf Erikson",
+    "Leif": "Layf",
+    "Gudrid": "Good-rid",
+    "Snorri": "Snorry",
+    "Helge Ingstad": "Hel-geh Ing-stad",
+    "Helge": "Hel-geh",
+    "Anne Stine": "Anna Stee-neh",
+    "Beothuk": "Bee-othuk",
+    "Innu": "In-noo",
+    "Mi'kmaq": "Meeg-mah",
+    "Vinland": "Vin-land"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Leif Eriksson": "Layf Erikson",
+    "Leif": "Layf",
+    "Gudrid": "Good-rid",
+    "Snorri": "Snorry",
+    "Helge Ingstad": "Hel-geh Ing-stad",
+    "Helge": "Hel-geh",
+    "Anne Stine": "Anna Stee-neh",
+    "Beothuk": "Bee-othuk",
+    "Innu": "In-noo",
+    "Mi'kmaq": "Meeg-mah",
+    "Vinland": "Vin-land"
+   }
+  }
+ ]
+}

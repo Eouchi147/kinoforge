@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-vinland-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Lot number one. An old map of the world. On the left, there is an island. And its name is written right next to it. Vinland. That is the Viking name for a land in America."
+  },
+  {
+   "say": "If this is real, then somebody in Europe drew America about fifty years before Columbus. What would you pay for that? A rich collector paid about three hundred thousand dollars. And he gave it to Yale University."
+  },
+  {
+   "say": "Yale showed it to the world in {1965|nineteen sixty-five}. On the day before Columbus Day. You can imagine how that went."
+  },
+  {
+   "say": "But some people did not like the ink. So, in the {1970s|nineteen seventies}, a chemist took a few tiny grains, and looked. He found titanium. A white powder that is in your wall paint, and in your toothpaste. People have made it like this since the {1920s|nineteen twenties}."
+  }
+ ]
+}

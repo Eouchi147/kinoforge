@@ -1,0 +1,12 @@
+{
+ "id": "rc-lf-vinland-v2-p05",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "But wait. There are two more voices. Around {1075|ten seventy-five}, a churchman in Germany writes that the king of Denmark told him about Vinland. And around {1340|thirteen forty}, a friar in Milan, in Italy, writes about a land west of Greenland, full of trees."
+  },
+  {
+   "say": "In Milan! One hundred and fifty years before Columbus. So people talked. But talk is only talk. What we need is something that you can hold in your hand."
+  }
+ ]
+}

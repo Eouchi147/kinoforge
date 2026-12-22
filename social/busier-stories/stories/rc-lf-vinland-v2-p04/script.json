@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-vinland-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Lot number two. You cannot hold this one. It is a story. Around the year {1000|one thousand}, a man in Greenland called Leif Eriksson gets on a ship, and sails west."
+  },
+  {
+   "say": "He finds a land of flat stones. Then a land of forests. And then a green land, where one of his men goes for a walk, and comes back very happy. He has found grapes. So they call it Vinland. Wine land."
+  },
+  {
+   "say": "More people follow. A woman called Gudrid has a baby there, a boy. His name is Snorri. If the story is right, he is the first European baby in America that we know by name."
+  },
+  {
+   "say": "But there is a problem with this lot. It was written down about two hundred years later. And there are two versions. In one, Leif finds the land. In the other, somebody else saw it first. It is like a story at a family wedding. Everybody was there. Nobody agrees."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-vinland-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Ladies and gentlemen, welcome to the auction. Everything here tonight comes from the Vikings in America. Or so they say."
+  },
+  {
+   "say": "One of these things was sold for three hundred thousand dollars. One was sold for ten. And one of them is a piece of garbage that nobody would pay for."
+  },
+  {
+   "say": "Two of them are fake. And the garbage changed history. So take your paddle, and look very closely. Because I am not going to help you. Not yet. Let us begin."
+  }
+ ]
+}
