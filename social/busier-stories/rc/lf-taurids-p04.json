@@ -1,0 +1,18 @@
+{
+ "story": "rc-lf-taurids-p04",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Encke": "Enkuh",
+    "Dryas": "Dryus",
+    "Spurny": "Spoornee",
+    "Kresak": "Kressahk",
+    "Clube": "Kloob"
+   }
+  }
+ ]
+}

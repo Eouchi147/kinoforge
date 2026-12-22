@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-naledi-p12",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In June {2026|twenty twenty-six}, scientists announced what they'd found inside {23|twenty-three} teeth from the Dinaledi Chamber. Or rather, what they hadn't."
+  },
+  {
+   "say": "Tooth enamel holds on to its proteins long after DNA has rotted away. One of them comes in two versions, and the second is made only by males, like an extra name tag sewn into a coat."
+  },
+  {
+   "say": "They tested teeth from at least twenty people. They looked for the male tag. They didn't find it once."
+  },
+  {
+   "say": "Toss a coin twenty times and get twenty heads. The odds are about one in a million. So either something strange happened in the genes, or something strange happened in that cave."
+  },
+  {
+   "say": "The careful answer comes first. A few men alive today have lost the male version of this gene, and a Neanderthal man had too. If all naledi males had lost it, they'd be hiding in plain sight."
+  }
+ ]
+}

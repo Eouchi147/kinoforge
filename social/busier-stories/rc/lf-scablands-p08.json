@@ -1,0 +1,17 @@
+{
+ "story": "rc-lf-scablands-p08",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Waitt": "Wait",
+    "Pardee": "Pardee",
+    "Altai": "Al-tie",
+    "J Harlen Bretz": "Jay Harlen Bretz"
+   }
+  }
+ ]
+}

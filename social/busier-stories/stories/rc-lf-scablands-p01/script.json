@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-scablands-p01",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "This is a waterfall with no water. A cliff more than five kilometres wide, and over {120|one hundred and twenty} metres high. Niagara would look like a garden feature beside it."
+  },
+  {
+   "say": "There is no river here. There is barely a stream. So, a child asks: who turned it off?"
+  },
+  {
+   "say": "In {1923|nineteen twenty-three}, one man said he knew. It took his profession around forty years to agree."
+  },
+  {
+   "say": "The flood too big to believe. A true story about being right too early, and about what it costs to change your mind."
+  }
+ ]
+}

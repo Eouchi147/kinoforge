@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-taurids-p02",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Look up on a clear night in early November, and you may catch a fireball: a slow, bright streak that outshines Venus."
+  },
+  {
+   "say": "These are the Taurids, because they seem to pour out of Taurus, the bull. They turn up around Halloween, which is either a coincidence or excellent marketing."
+  },
+  {
+   "say": "In {1940|nineteen forty}, the American astronomer Fred Whipple took a few Taurids caught on photographs, and worked out their paths. It is like seeing a ball land, and tracing it back to the hand that threw it."
+  },
+  {
+   "say": "The hand belonged to a comet called Encke. It was first spotted in {1786|seventeen eighty-six}, and it races around the Sun every {3.3|three point three} years, one of the shortest trips of any known comet."
+  },
+  {
+   "say": "Its solid heart is less than five kilometres across. Each time it nears the Sun it warms up and sheds dust and grit, like somebody eating a biscuit over a carpet. Do that for thousands of years, and the crumbs go all the way round."
+  }
+ ]
+}

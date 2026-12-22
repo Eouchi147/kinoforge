@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-naledi-p08",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "The journal eLife does something unusual. It publishes the paper and the experts' verdict on it, side by side, for everybody to read."
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, the verdict was blunt. The evidence for burial was graded inadequate. All four reviewers agreed: the methods, the data and the analysis didn't support the main conclusion."
+  },
+  {
+   "say": "Their questions were good ones. How do you know it's a pit, and not a natural dip? Where's the edge, where the digging stopped? Could a body have settled in a hollow, and mud done the rest?"
+  },
+  {
+   "say": "Later that year, a group led by María Martinón-Torres put their answer in the title. No scientific evidence that Homo naledi buried their dead and produced rock art."
+  },
+  {
+   "say": "In {2024|twenty twenty-four}, another team, led by Kimberly Foecke, went back to the soil chemistry. The original paper said the soil in the hollow was different from the soil around it. They ran the numbers again, and found no such difference."
+  }
+ ]
+}

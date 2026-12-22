@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-naledi-p01",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Breathe out. The gap below you is barely {20|twenty} centimetres wide."
+  },
+  {
+   "say": "You slide twelve metres down, in the dark, with your ribs touching rock on both sides. And at the bottom, on the floor, there are bones. Hundreds of them. None belongs to any species you know."
+  },
+  {
+   "say": "No daylight. No tooth marks. The first scientists down here find no sign of a flood. So how did they all get in?"
+  },
+  {
+   "say": "Did a small-brained human bury its dead? It's the most tender idea in the story of our family, and one of its fiercest arguments."
+  }
+ ]
+}

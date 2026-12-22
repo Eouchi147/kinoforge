@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-taurids-p08",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In the autumn of {2015|twenty fifteen}, automatic cameras in central Europe began to catch fireball after fireball. A Czech team led by Pavel Spurny measured {144|one hundred and forty-four} Taurids."
+  },
+  {
+   "say": "When they plotted the orbits, {113|one hundred and thirteen} of them fell into one narrow lane. A new branch of the Taurids, hiding in plain sight."
+  },
+  {
+   "say": "And that lane keeps time. Everything in it goes around the Sun seven times while Jupiter goes around twice. It is like a push on a swing: get the rhythm right, and it all holds together."
+  },
+  {
+   "say": "So the pieces stay in a clump, instead of spreading out like cream in coffee. That clump is the Taurid swarm. Some years, Earth misses it. In {2015|twenty fifteen}, we clipped it."
+  },
+  {
+   "say": "The heaviest one they measured was about {1,300|one thousand three hundred} kilograms, moving at {33|thirty-three} kilometres a second. That is Paris to London in about ten seconds, and no queue for passports."
+  }
+ ]
+}
