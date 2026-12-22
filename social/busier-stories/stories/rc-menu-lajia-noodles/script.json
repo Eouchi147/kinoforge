@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-lajia-noodles",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This bowl sat upside down for {4,000|four thousand} years. And somebody's dinner was still under it."
+  },
+  {
+   "say": "This is Lajia, in north-west China. An earthquake destroyed the village. The bowl lay under three metres of earth, sealed shut."
+  },
+  {
+   "say": "So what was for dinner? Is it A, rice, B, noodles, or C, dumplings?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Noodles. Thin, yellow, and about {50|fifty} centimetres long. The oldest ever found, the team said in {2005|two thousand and five}. And they were made of millet."
+  },
+  {
+   "say": "Then came the trouble. Other scientists tried the recipe. Stretch pure millet dough into noodles? Impossible, they said."
+  },
+  {
+   "say": "So in {2014|twenty fourteen}, the first team tried another way. Don't pull the dough. Press it. With an old Chinese noodle press, out came millet noodles."
+  },
+  {
+   "say": "Noodles in the bowl? Strong evidence. How they were made is still an argument."
+  },
+  {
+   "say": "One bowl, {4,000|four thousand} years, and nobody has settled the big one. Slurp, or no slurp?"
+  }
+ ]
+}

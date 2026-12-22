@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-colosseum-snacks",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Somebody ate this peach at the Colosseum. How do we know? They dropped the stone, and it rolled into the drain."
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, a team began clearing {70|seventy} metres of muddy drains under the arena. The crowd's snacks were still down there."
+  },
+  {
+   "say": "Figs. Grapes. Cherries. Blackberries. Peaches. Olives. Nuts. And bits of barbecued meat. No popcorn, sadly."
+  },
+  {
+   "say": "Now, whose bones lay in the same drains? Is it A, a bear? B, a lion? Or C, a sausage dog?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "All three. Bears and big cats died here, in the hunts. But the tiny dogs, built like dachshunds? Perhaps they were made to fight as well."
+  },
+  {
+   "say": "The crowd lost more than lunch. Dice, for a quick game. A bone pin. Nails from shoes. And {53|fifty-three} bronze coins."
+  },
+  {
+   "say": "So, snacks at the show? Strong evidence. But mud keeps no names. Nobody can say who ate what."
+  },
+  {
+   "say": "Next time you are at a match, look under your seat. What will it say about you in {2,000|two thousand} years?"
+  }
+ ]
+}

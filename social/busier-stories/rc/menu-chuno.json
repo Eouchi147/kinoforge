@@ -1,0 +1,21 @@
+{
+ "story": "rc-menu-chuno",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "chuño": "choon yo"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "chuño": "choon yo"
+   }
+  }
+ ]
+}

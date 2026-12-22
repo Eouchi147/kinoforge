@@ -1,0 +1,23 @@
+{
+ "story": "rc-menu-first-chocolate",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Theobromine": "Theo bro meen",
+    "Zarrillo": "Zarilyo"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Theobromine": "Theo bro meen",
+    "Zarrillo": "Zarilyo"
+   }
+  }
+ ]
+}

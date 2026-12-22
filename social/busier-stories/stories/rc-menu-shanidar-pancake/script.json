@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-shanidar-pancake",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Is this the oldest pancake in the world? All that is left is one burnt crumb, about {70,000|seventy thousand} years old. The cook was probably a Neanderthal."
+  },
+  {
+   "say": "It comes from Shanidar Cave, in northern Iraq. The fireplaces there were a Neanderthal kitchen."
+  },
+  {
+   "say": "Under the microscope, the crumb is a mix: bits of seed from the pea family, and grass."
+  },
+  {
+   "say": "But wild peas are bitter. So what does a good cook do? Is it A, add honey? B, soak and pound them? Or C, peel every one?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Soak, then pound. That is how the team reads the burnt food from this cave. They left some skins on, so a little bitterness stayed. Perhaps they liked it."
+  },
+  {
+   "say": "Then the scientists tried a recipe, with local seeds. One called it a sort of pancake, with a sort of nutty taste."
+  },
+  {
+   "say": "A Neanderthal pancake? Plausible. The mix is real. The flat, round shape is our guess, from a single crumb."
+  },
+  {
+   "say": "So, would you eat one? And what goes on top?"
+  }
+ ]
+}

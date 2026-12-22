@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-pompeii-pizza",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is not a pizza. It was painted on a wall in Pompeii, about {2,000|two thousand} years ago."
+  },
+  {
+   "say": "The news broke in {2023|twenty twenty-three}. A round bread, with toppings. But no tomato: those reached Europe in the {1500s|fifteen hundreds}. And no mozzarella."
+  },
+  {
+   "say": "So what is on top? A pomegranate, the archaeologists say, and maybe a date. The yellow dots could be moretum, a Roman pesto: garlic, herbs and cheese."
+  },
+  {
+   "say": "And what is the bread for? Is it A, the main course, B, the pudding, or C, the plate?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. The plate, it seems: a bread that carries the fruit. In Virgil's Aeneid, hungry Trojans finish the food, then eat the bread tables under it."
+  },
+  {
+   "say": "Silver tray, cup of wine. Pictures like this were called xenia: gifts of food for guests."
+  },
+  {
+   "say": "An ancestor of pizza? Plausible. It could be a distant one, says the park. And this house was joined to a bakery."
+  },
+  {
+   "say": "Fruit on a flatbread. The pineapple people are cheering. So: pizza, or not pizza?"
+  }
+ ]
+}

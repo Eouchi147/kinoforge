@@ -1,0 +1,33 @@
+{
+ "id": "rc-life-oldest-shoe",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One leather shoe. Size {37|thirty-seven}. Right foot only. One careful owner, about {5,500|fifty-five hundred} years ago."
+  },
+  {
+   "say": "It lay in a cave in Armenia, called {Areni-1|Areni One}, upside down in a pit, under a broken pot."
+  },
+  {
+   "say": "The design is clever. One piece of hide, wrapped around the foot and laced with a leather cord. Inside was loose grass, for warmth, or to hold the shape."
+  },
+  {
+   "say": "So what kept it in such good shape? Was it A, ice? B, salt? Or C, sheep dung?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Sheep dung. A thick layer of it sealed the floor like a lid, and the cave stayed cool and dry."
+  },
+  {
+   "say": "Is it the oldest shoe of all? No. Sandals of woven bark, from Oregon, are thousands of years older. The oldest known leather shoe? Strong evidence."
+  },
+  {
+   "say": "Now the odd part. On Ireland's Aran Islands, shoes made the same way typically lasted a month at most."
+  },
+  {
+   "say": "So look down at your own feet. Which of your shoes will they dig up in the year {7500|seventy-five hundred}?"
+  }
+ ]
+}

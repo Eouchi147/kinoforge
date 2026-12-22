@@ -1,0 +1,25 @@
+{
+ "story": "rc-menu-tarim-cheese",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Xiaohe": "Shyow-huh",
+    "Tarim": "Tah-reem",
+    "kefir": "keh-feer"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Xiaohe": "Shyow-huh",
+    "Tarim": "Tah-reem",
+    "kefir": "keh-feer"
+   }
+  }
+ ]
+}

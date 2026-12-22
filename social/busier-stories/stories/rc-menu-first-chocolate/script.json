@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-first-chocolate",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The oldest chocolate we know of is only a trace. It clung to pots like this one for about {5,300|five thousand three hundred} years."
+  },
+  {
+   "say": "So which country do they come from? Is it A, Mexico, B, Ecuador, or C, Switzerland?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Ecuador. The place is Santa Ana-La Florida, up at the top of the Amazon."
+  },
+  {
+   "say": "How do you find chocolate that old? With three clues. Grains of cacao starch. Theobromine, a chemical that points to cacao. And scraps of cacao DNA."
+  },
+  {
+   "say": "Chocolate drinks in Mexico came about {1,500|fifteen hundred} years later. Say one square is a hundred years. That is fifteen squares of chocolate."
+  },
+  {
+   "say": "But do not picture a bar. It may have been food, a drink, a medicine, or a pick-me-up. Nobody left us the recipe."
+  },
+  {
+   "say": "Ecuador before Mexico? Strong evidence. Older pots could still turn up."
+  },
+  {
+   "say": "So the next time you unwrap a bar, thank the Amazon. Now, be honest: dark, milk or white?"
+  }
+ ]
+}

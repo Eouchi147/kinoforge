@@ -1,0 +1,36 @@
+{
+ "id": "rc-menu-babylonian-stew",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is not a letter. It is not a law. It is a recipe for lamb stew, pressed into clay more than {3,700|thirty-seven hundred} years ago."
+  },
+  {
+   "say": "It comes from Babylonia, and Yale keeps it in a tiny set of tablets: the oldest known recipes in the world."
+  },
+  {
+   "say": "Tonight's dish is called tuh'u. Leg meat. Fat. Beer. Onion. Leek and garlic. And one thing that turns the whole pot red."
+  },
+  {
+   "say": "What was it? Is it A, tomato? B, beetroot? Or C, red wine?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Beetroot. Tomatoes were still an ocean away."
+  },
+  {
+   "say": "Now try to cook it. How much beer? It does not say. How long on the fire? It does not say that either."
+  },
+  {
+   "say": "In {2018|twenty eighteen}, a team from Yale and Harvard cooked it to taste. One pot boiled for a while. Then, they said, it suddenly turned into something delicious."
+  },
+  {
+   "say": "The oldest known recipes? Strong evidence. We have the dish. We are guessing the spoonfuls."
+  },
+  {
+   "say": "Be honest. What does your family recipe leave out?"
+  }
+ ]
+}

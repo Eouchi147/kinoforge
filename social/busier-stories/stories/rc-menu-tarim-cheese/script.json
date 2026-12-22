@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-tarim-cheese",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "These mummies were buried with something strange. Pale lumps, smeared on their heads and necks."
+  },
+  {
+   "say": "The place is Xiaohe, a cemetery in China's Tarim Basin. The graves are about {3,500|thirty-five hundred} years old."
+  },
+  {
+   "say": "So what are the lumps? Are they A, candle wax? B, bread dough? Or C, cheese?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Cheese. In {2024|twenty twenty-four}, scientists read the DNA inside. They found cow. They found goat. And the two milks were made in separate batches."
+  },
+  {
+   "say": "The recipe was kefir. Drop living grains of bacteria and yeast into milk, and they do the cooking."
+  },
+  {
+   "say": "Now the twist. One of those bacteria has family. It is closer to the strains of Tibet than to those of Russia, where kefir was long said to begin."
+  },
+  {
+   "say": "Is it the oldest cheese in the world? The oldest lump you can hold: strong evidence. But farmers in Poland were straining cheese thousands of years before."
+  },
+  {
+   "say": "And why send the dead off with cheese? The study does not say. So, which snack would you take with you?"
+  }
+ ]
+}

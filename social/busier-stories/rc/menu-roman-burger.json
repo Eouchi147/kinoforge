@@ -1,0 +1,23 @@
+{
+ "story": "rc-menu-roman-burger",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Apicius": "Apishus",
+    "caul": "call"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Apicius": "Apishus",
+    "caul": "call"
+   }
+  }
+ ]
+}

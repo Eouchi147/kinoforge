@@ -1,0 +1,36 @@
+{
+ "id": "rc-menu-tollund-meal",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This porridge recipe is {2,400|two thousand four hundred} years old. Nobody wrote it down. It was still inside the man who ate it."
+  },
+  {
+   "say": "He is Tollund Man. In {1950|nineteen fifty}, a Danish family found him in a bog, laid down as if asleep."
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, scientists worked out his last meal. Barley, {335|three hundred and thirty-five} grams. Flax seeds, {16|sixteen}. And {29|twenty-nine} grams of a weed called pale persicaria."
+  },
+  {
+   "say": "But one thing in that meal left no seeds. Is it A, honey? B, fish? Or C, beef?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Fish, most likely, and an oily one. Only its proteins were left."
+  },
+  {
+   "say": "The porridge was cooked in a clay pot, and it burnt a little. Tiny black crumbs gave that away."
+  },
+  {
+   "say": "Twelve to twenty-four hours later, he was hanged, perhaps as a sacrifice."
+  },
+  {
+   "say": "The recipe? Strong evidence. But was it a sacred meal, or an ordinary one? That is still unsolved."
+  },
+  {
+   "say": "Somebody stirred that pot for him. What is the last meal somebody cooked for you?"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-menu-tollund-meal",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Tollund": "Tollun",
+    "persicaria": "persi carria"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Tollund": "Tollun",
+    "persicaria": "persi carria"
+   }
+  }
+ ]
+}

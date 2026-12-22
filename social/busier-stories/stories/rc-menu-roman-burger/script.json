@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-roman-burger",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is a Roman burger. There is bread in it. Just not where you would look."
+  },
+  {
+   "say": "The recipe sits in the cookbook of Apicius: minced meat, wrapped in fat. So where does the bread go?"
+  },
+  {
+   "say": "Is it A, on top? B, underneath? Or C, inside the meat?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Inside. White bread, soaked in wine, then pounded into the mince. The bun is in the burger."
+  },
+  {
+   "say": "Now take it apart. Pepper. Fish sauce. Myrtle berries, if you like. In the middle, pine nuts and peppercorns. And around it all, caul: a lacy sheet of fat. Then you cook it, with sweet, boiled-down wine."
+  },
+  {
+   "say": "Which meat? This recipe does not say. But the same chapter ranks its minces, and first place goes to peacock. Young pig comes fifth."
+  },
+  {
+   "say": "So, a burger? Mixed record. The patty is real. But the recipe says to make them small, and never mentions a bun."
+  },
+  {
+   "say": "One peacock burger, extra fish sauce, no bun. Would you order it?"
+  }
+ ]
+}

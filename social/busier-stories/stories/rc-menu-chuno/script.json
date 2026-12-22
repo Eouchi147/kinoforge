@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-chuno",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "These are not stones. They are potatoes, left in a pot in Peru about {500|five hundred} years ago."
+  },
+  {
+   "say": "How does a potato last that long? Is it A, salted? B, smoked? Or C, freeze dried?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Freeze dried. And the machine is a mountain. High in the Andes, the night drops to about minus five, and the potatoes freeze."
+  },
+  {
+   "say": "By day, the sun thaws them. After about three nights, people tread the water out with their feet. Then the sun dries them hard."
+  },
+  {
+   "say": "The result is chuño: small, light, tough, and good for years, sometimes decades."
+  },
+  {
+   "say": "Perfect for an empire. Inca soldiers marched on it. In one valley alone, archaeologists have found {2,573|two thousand five hundred and seventy-three} Inca storehouses."
+  },
+  {
+   "say": "Our two lumps come from near the coast, where this trick does not work. Somebody brought them down from the mountains."
+  },
+  {
+   "say": "So, freeze drying before the space age? Established. And chuño is still made today. Would you eat a potato that someone has walked on?"
+  }
+ ]
+}

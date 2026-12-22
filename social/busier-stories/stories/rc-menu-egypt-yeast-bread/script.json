@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-egypt-yeast-bread",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This loaf was raised with yeast from an ancient Egyptian pot. Or was it?"
+  },
+  {
+   "say": "In {2019|twenty nineteen}, Seamus Blackley, one of the creators of the Xbox, went to two museums with an archaeologist, a biologist and a syringe."
+  },
+  {
+   "say": "They pumped in food for yeast, through sterile cotton, to wake anything asleep in the clay. Then they drew it back out."
+  },
+  {
+   "say": "He kept one sample and baked with it, using barley and einkorn, an early wheat. Light and airy, he said, and much sweeter than sourdough."
+  },
+  {
+   "say": "The headlines said the yeast was {4,500|four thousand five hundred} years old. Was it? A, yes? B, no? Or C, nobody knows?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Nobody knows. Modern yeast could have drifted in from the museum air. Blackley himself suspected it had, and called that loaf practice."
+  },
+  {
+   "say": "Only the genes can tell. In {2021|twenty twenty-one}, the test was still waiting, and we found no published answer since. So: open question."
+  },
+  {
+   "say": "The bread was real. The birthday is not proven. Would you eat a slice?"
+  }
+ ]
+}
