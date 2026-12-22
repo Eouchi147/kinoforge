@@ -1,0 +1,23 @@
+{
+ "story": "rc-sacsayhuaman-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Inca": "Inka",
+    "Cusco": "Kooz-ko"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Inca": "Inka",
+    "Cusco": "Kooz-ko"
+   }
+  }
+ ]
+}

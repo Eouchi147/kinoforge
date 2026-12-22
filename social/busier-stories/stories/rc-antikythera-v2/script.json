@@ -1,0 +1,33 @@
+{
+ "id": "rc-antikythera-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This green lump came up from a shipwreck. It is two thousand years old. And it has gears."
+  },
+  {
+   "say": "Sponge divers found the wreck in {1900|nineteen hundred}, off a small Greek island. It was full of statues. At first, nobody cared about the lump."
+  },
+  {
+   "say": "X-rays found thirty gears inside, with teeth cut by hand. And a manual, in letters two millimetres tall."
+  },
+  {
+   "say": "Turn the handle, and the sky moves. The Sun. The Moon, as it grows and shrinks. It warns of eclipses, years ahead. It even tracks the Olympic Games."
+  },
+  {
+   "say": "Nothing this clever turns up again for more than a thousand years."
+  },
+  {
+   "say": "But did it work? In {2025|twenty twenty-five}, scientists rebuilt it inside a computer. It jammed after about four months."
+  },
+  {
+   "say": "They suspect the damage, not the maker. Two thousand years in the sea can bend any gear."
+  },
+  {
+   "say": "A Greek machine that computed the sky? Established. Who built it? Nobody signed."
+  },
+  {
+   "say": "Only one survived. Bronze was money, and old bronze was melted down. So how many more were there?"
+  }
+ ]
+}

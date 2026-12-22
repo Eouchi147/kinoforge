@@ -1,0 +1,23 @@
+{
+ "story": "rc-knossos-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Knossos": "Nossos",
+    "Ahmose": "Ah-moze"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Knossos": "Nossos",
+    "Ahmose": "Ah-moze"
+   }
+  }
+ ]
+}

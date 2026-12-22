@@ -1,0 +1,33 @@
+{
+ "id": "rc-hypogeum-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Say one low word in this room, and the rock keeps on saying it."
+  },
+  {
+   "say": "This is the Hypogeum, in Malta. Three floors, cut underground by hand, about five thousand years ago. It held the bones of some seven thousand people."
+  },
+  {
+   "say": "In one chamber, somebody carved a niche into the wall. And painted the ceiling with red spirals."
+  },
+  {
+   "say": "Put a deep voice in there, and the whole place wakes up. Sound engineers measured it: around {72|seventy-two} hertz, as low as a double bass. In places, the echo rolls for up to sixteen seconds."
+  },
+  {
+   "say": "So did ancient people do more with sound? Lift stones, even? The most that sound in air has held up is about half a gram."
+  },
+  {
+   "say": "But an echo that long is no small thing. Imagine it in the dark, with a fire, and all those bones."
+  },
+  {
+   "say": "Was it planned? Cut any big smooth cave, and you get an echo for free."
+  },
+  {
+   "say": "A room built for sound? Open question."
+  },
+  {
+   "say": "Lights out. Seven thousand dead. One low voice. Would you answer it?"
+  }
+ ]
+}

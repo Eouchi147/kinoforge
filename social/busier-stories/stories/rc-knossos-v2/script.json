@@ -1,0 +1,33 @@
+{
+ "id": "rc-knossos-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The monster was a story. The maze has an address."
+  },
+  {
+   "say": "It is Knossos, on the island of Crete. A palace of hundreds of rooms, several floors high. Walk in without a guide, and you would tell stories too."
+  },
+  {
+   "say": "And bulls, everywhere. On one wall, young people leap right over one. Stone horns lined the roof."
+  },
+  {
+   "say": "Then there is a small clay tablet. It lists honey. One jar for all the gods. One jar for the Mistress of the Labyrinth."
+  },
+  {
+   "say": "Careful, though. A lot of what you photograph there is concrete. Arthur Evans dug from {1900|nineteen hundred}, and rebuilt what he imagined."
+  },
+  {
+   "say": "And the volcano next door? Santorini blew up around {1600|sixteen hundred} BCE. In {2025|twenty twenty-five}, tests on objects from Egypt put it before King Ahmose. Knossos lived on for generations."
+  },
+  {
+   "say": "The Greeks wrote the story down centuries later, about a palace long in ruins."
+  },
+  {
+   "say": "A real building behind the myth? Plausible. The chain of memory is missing."
+  },
+  {
+   "say": "So who was the monster? The bull, or the king who fed it?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-cart-ruts-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Malta looks as if somebody ran a railway across it, and then took away the rails."
+  },
+  {
+   "say": "These are the cart ruts: pairs of grooves, deep in rock. They cross, they tangle, they run off cliffs."
+  },
+  {
+   "say": "The guesses went wild. Roads from the Ice Age. One geologist dated tracks like these to {12|twelve} million years ago. But he had dated the rock, not the road."
+  },
+  {
+   "say": "Then, in {2026|twenty twenty-six}, a researcher at the University of Malta put them all together. Drones, maps, {228|two hundred and twenty-eight} sites, {2,628|two thousand six hundred and twenty-eight} tracks."
+  },
+  {
+   "say": "Seen all at once, they go places. Quarries. Farms. Harbours."
+  },
+  {
+   "say": "And most seem far younger than people thought: from about {700|seven hundred} BCE to the end of the Byzantine age."
+  },
+  {
+   "say": "But how can a cart cut rock? Wet limestone softens. Each trip bites a little deeper. When the axle scrapes, you start a new line."
+  },
+  {
+   "say": "Old roads, made by carts? Strong evidence. An exact date for each one? Not yet."
+  },
+  {
+   "say": "So what will people make of our roads, in two thousand years?"
+  }
+ ]
+}

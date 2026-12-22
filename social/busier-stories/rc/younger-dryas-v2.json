@@ -1,0 +1,21 @@
+{
+ "story": "rc-younger-dryas-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Dryas": "Dry-us"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Dryas": "Dry-us"
+   }
+  }
+ ]
+}

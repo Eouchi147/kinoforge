@@ -1,0 +1,30 @@
+{
+ "id": "rc-derinkuyu-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1963|nineteen sixty-three}, a man in Turkey knocked down a wall in his basement. Behind it was a city."
+  },
+  {
+   "say": "This is Derinkuyu. It goes down {85|eighty-five} metres. Stables, wells, kitchens, chapels. More than fifty shafts for air."
+  },
+  {
+   "say": "You do not build a city like this. You take away everything that is not a room. The rock is old volcanic ash, soft enough for a hand tool."
+  },
+  {
+   "say": "And it locks, from the inside. A great stone wheel rolls across the tunnel, and only the people behind it can roll it back."
+  },
+  {
+   "say": "Who were they hiding from? From the {700s|seven hundreds}, armies raided these plains again and again. Whole villages went under, with their animals."
+  },
+  {
+   "say": "But how old is the bottom? Some say the Ice Age. The trouble is, you cannot date a hole. Every time somebody widened a room, the old wall was gone."
+  },
+  {
+   "say": "Dug in the Ice Age? Awaiting discovery."
+  },
+  {
+   "say": "People still used it until {1923|nineteen twenty-three}. Forty years later, it was a surprise. So what is behind your wall?"
+  }
+ ]
+}

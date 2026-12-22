@@ -1,0 +1,33 @@
+{
+ "id": "rc-go-fast-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is one of the most famous UFO videos ever. The thing races over the sea. Or does it?"
+  },
+  {
+   "say": "January {2015|twenty fifteen}. A US Navy jet films a small pale dot. The camera locks on, and the crew cheer."
+  },
+  {
+   "say": "Now, sit on a train. A cow shoots past your window. But the cow is standing still. You are moving."
+  },
+  {
+   "say": "The numbers are right there on the screen. The angle. The distance. The height of the jet. Draw the triangle, and you get the height of the dot."
+  },
+  {
+   "say": "It is not down by the water. It is about four kilometres up. Roughly halfway to the jet."
+  },
+  {
+   "say": "So the sea slides past behind it, like that field. And up there, the wind blew at about {110|a hundred and ten} kilometres an hour."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, the Pentagon's UFO office agreed: nothing strange about the speed."
+  },
+  {
+   "say": "Impossible speed? Ruled out. But what was it? A metre across, or less. They could not say."
+  },
+  {
+   "say": "So next time something flies past, ask one thing. Which of us is moving?"
+  }
+ ]
+}

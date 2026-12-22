@@ -1,0 +1,30 @@
+{
+ "id": "rc-other-humans-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Not so long ago, you could have met another kind of human. Some of your ancestors did."
+  },
+  {
+   "say": "Go back {60,000|sixty thousand} years. There were at least five kinds of us, alive at the same time."
+  },
+  {
+   "say": "Neanderthals. In {2026|twenty twenty-six}, one of their teeth turned up with a hole drilled in it. {59,000|Fifty-nine thousand} years ago, somebody treated a toothache."
+  },
+  {
+   "say": "On the island of Flores, people one metre tall. On Luzon, another kind again."
+  },
+  {
+   "say": "And the Denisovans. For years, they were a finger bone and a string of DNA. Then, in {2025|twenty twenty-five}, an old skull from China gave them a face."
+  },
+  {
+   "say": "So where did they all go? Partly, into us. If your family comes from outside Africa, about two percent of your DNA is Neanderthal. In parts of the Pacific, there is Denisovan too."
+  },
+  {
+   "say": "A crowded planet? Strong evidence, from bones, proteins and DNA."
+  },
+  {
+   "say": "Now there is only one. If another kind of human knocked on your door tonight, what would you say first?"
+  }
+ ]
+}

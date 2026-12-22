@@ -1,0 +1,21 @@
+{
+ "story": "rc-other-humans-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Luzon": "Loo-zon"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Luzon": "Loo-zon"
+   }
+  }
+ ]
+}
