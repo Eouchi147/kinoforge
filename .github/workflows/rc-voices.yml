@@ -15,12 +15,15 @@ jobs:
         with: { fetch-depth: 2 }
       - id: p
         run: |
+          # a merge brings in other branches' job files: they already ran there, so a merge commit starts nothing
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'ids=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/busier-stories/rc/jobs/ | tail -1)
           echo "ids=$(python3 -c "import json,sys;print(json.dumps(json.load(open(sys.argv[1]))))" "$f")" >> "$GITHUB_OUTPUT"
       - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
         run: gh release view rc-voices > /dev/null 2>&1 || gh release create rc-voices --title rc-voices --prerelease --notes "Narration takes for the Residual Continuum shorts. Working files." || true
   voice:
     needs: plan
+    if: needs.plan.outputs.ids != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy: { fail-fast: false, max-parallel: 4, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
