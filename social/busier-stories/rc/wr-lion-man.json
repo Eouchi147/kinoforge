@@ -1,0 +1,27 @@
+{
+ "story": "rc-wr-lion-man",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Völzing": "Fultsing",
+    "Hohlenstein-Stadel": "Hole-en-shtine Shtah-del",
+    "Ulm": "Oolm",
+    "Joachim": "Yo-ahkim"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Völzing": "Fultsing",
+    "Hohlenstein-Stadel": "Hole-en-shtine Shtah-del",
+    "Ulm": "Oolm",
+    "Joachim": "Yo-ahkim"
+   }
+  }
+ ]
+}

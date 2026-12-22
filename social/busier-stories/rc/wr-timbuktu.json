@@ -1,0 +1,29 @@
+{
+ "story": "rc-wr-timbuktu",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Timbuktu": "Tim-buck-TOO",
+    "Haidara": "HIGH-da-ra",
+    "Abdel Kader": "AHB-del KAH-der",
+    "Bamako": "BAH-ma-ko",
+    "Niger": "NIGH-jer"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Timbuktu": "Tim-buck-TOO",
+    "Haidara": "HIGH-da-ra",
+    "Abdel Kader": "AHB-del KAH-der",
+    "Bamako": "BAH-ma-ko",
+    "Niger": "NIGH-jer"
+   }
+  }
+ ]
+}

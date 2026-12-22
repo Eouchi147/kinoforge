@@ -1,0 +1,30 @@
+{
+ "id": "rc-wr-silphium",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A single plant stalk is on its way to Rome. It is for Emperor Nero. Nobody can find another."
+  },
+  {
+   "say": "It grew at Cyrene, on the coast of today's Libya, in the first century. Pliny the Elder writes it down."
+  },
+  {
+   "say": "The plant is silphium. People roast the stalk. The juice is medicine. And it sells, Pliny says, for its weight in silver."
+  },
+  {
+   "say": "He even knows how to spot it. A sheep that eats some falls asleep. A goat starts sneezing."
+  },
+  {
+   "say": "That is the trouble. The men who rent the land make more from sheep. The flocks strip it bare, and silphium drops out of sight."
+  },
+  {
+   "say": "{1983|Nineteen eighty-three}. In central Turkey, two village boys lead a scientist, Mahmut Miski, up a dirt road. Behind stone walls, where no flock can graze, stands a rare giant fennel."
+  },
+  {
+   "say": "Its branches grow in opposite pairs, like the plant on Cyrene's coins. The same plant? Open question. Nobody has a piece of ancient silphium to test it against."
+  },
+  {
+   "say": "What remains? The coins, with silphium standing on them in silver. And in Turkey, about {600|six hundred} plants that may be its last family. Would you taste one?"
+  }
+ ]
+}

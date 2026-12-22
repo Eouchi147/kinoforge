@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-cosquer",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A lamp breaks the surface of black water. There is air here. A room, inside the cliff, that is on no map."
+  },
+  {
+   "say": "Near Marseille, France, {1985|nineteen eighty-five}. Henri Cosquer is a professional diver. {37|Thirty-seven} metres down, he has found a hole in the rock, and followed it."
+  },
+  {
+   "say": "The tunnel is longer than a football pitch, narrow, and full of water. Then it climbs, and the water ends."
+  },
+  {
+   "say": "He keeps going back. In July {1991|nineteen ninety-one}, his light finds paint. Hands. Horses. Seals."
+  },
+  {
+   "say": "That September, three other divers swim into the tunnel, and do not come out alive. Two days later, Cosquer reports his cave."
+  },
+  {
+   "say": "But who paints a cave under the sea? Nobody. In the Ice Age, the sea was over {100|a hundred} metres lower. This was a dry cave, kilometres inland."
+  },
+  {
+   "say": "Then the ice melted, and the water climbed. About four fifths of the cave has drowned. The sea is still rising."
+  },
+  {
+   "say": "The record? Established. The oldest hands are more than {30,000|thirty thousand} years old. How much the water took, nobody knows."
+  },
+  {
+   "say": "What remains? The hands and horses above the waterline, closed to the public. Marseille has built a copy. The copy will stay dry."
+  }
+ ]
+}

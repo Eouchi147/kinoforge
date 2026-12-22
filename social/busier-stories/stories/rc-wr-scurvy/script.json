@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-scurvy",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Two sick sailors are handed oranges and lemons. Ten more get cider, or vinegar, or sea water. Now the surgeon waits."
+  },
+  {
+   "say": "May {1747|seventeen forty-seven}, aboard HMS Salisbury. The surgeon is James Lind. The disease is scurvy, and it rots men's gums at sea."
+  },
+  {
+   "say": "In six days, one of the fruit eaters is fit for duty. The other is well enough to nurse the rest."
+  },
+  {
+   "say": "The navy takes {48|forty-eight} years. In {1795|seventeen ninety-five}, it orders lemon juice for the fleet. Scurvy all but disappears."
+  },
+  {
+   "say": "Then comes one small change. Lemons give way to West Indian limes. It looks like the same cure. It has a quarter of the strength."
+  },
+  {
+   "say": "In {1875|eighteen seventy-five}, two navy ships sail for the Arctic with lime juice aboard. After one winter, scurvy is back. Some experts blame bad tinned food."
+  },
+  {
+   "say": "In {1918|nineteen eighteen}, four women scientists test the two juices. A monkey sickens on lime. The same dose of lemon cures it."
+  },
+  {
+   "say": "The record? Established. Though Lind himself never plainly said that citrus was the cure."
+  },
+  {
+   "say": "What remains? His book, printed in {1753|seventeen fifty-three}. The experiment starts on page {191|one hundred and ninety-one}."
+  }
+ ]
+}

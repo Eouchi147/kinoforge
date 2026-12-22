@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-dead-sea-scrolls",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "edh-Dhib": "ed-Deeb",
+    "Kando": "Kahndo",
+    "Qumran": "Koom-rahn"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "edh-Dhib": "ed-Deeb",
+    "Kando": "Kahndo",
+    "Qumran": "Koom-rahn"
+   }
+  }
+ ]
+}

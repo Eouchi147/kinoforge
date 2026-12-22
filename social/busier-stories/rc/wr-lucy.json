@@ -1,0 +1,27 @@
+{
+ "story": "rc-wr-lucy",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Hadar": "Ha-dar",
+    "Johanson": "Joe-hanson",
+    "Dinkinesh": "Din-kin-esh",
+    "Addis Ababa": "Addis Ah-ba-ba"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Hadar": "Ha-dar",
+    "Johanson": "Joe-hanson",
+    "Dinkinesh": "Din-kin-esh",
+    "Addis Ababa": "Addis Ah-ba-ba"
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-warka-vase",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Warka": "WAR-kah",
+    "Uruk": "OO-rook",
+    "Toyota": "Toy-OH-ta"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Warka": "WAR-kah",
+    "Uruk": "OO-rook",
+    "Toyota": "Toy-OH-ta"
+   }
+  }
+ ]
+}

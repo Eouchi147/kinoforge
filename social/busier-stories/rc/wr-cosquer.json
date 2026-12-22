@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-cosquer",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Cosquer": "Kos-care",
+    "Henri": "On-ree",
+    "Marseille": "Mar-say"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Cosquer": "Kos-care",
+    "Henri": "On-ree",
+    "Marseille": "Mar-say"
+   }
+  }
+ ]
+}

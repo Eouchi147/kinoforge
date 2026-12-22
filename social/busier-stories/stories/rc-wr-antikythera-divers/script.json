@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-antikythera-divers",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The diver signals: pull me up. On deck he says there are dead bodies down there. Bodies, and horses."
+  },
+  {
+   "say": "Antikythera, Greece, spring {1900|nineteen hundred}. A storm has driven Captain Dimitrios Kontos and his sponge divers to this island. The diver is Elias Stadiatis."
+  },
+  {
+   "say": "Kontos goes down himself. He comes up with an arm. It is bronze. The bodies are statues."
+  },
+  {
+   "say": "In November the government sends them back, with the navy. It is so deep that each man gets about three minutes on the bottom."
+  },
+  {
+   "say": "Three minutes to rope a marble horse. Then up. And under that pressure, gas is building in their blood."
+  },
+  {
+   "say": "In April {1901|nineteen oh one}, Giorgos Kritikos dies. Two other divers are left paralysed. The work stops. A year later, in Athens, someone spots a gear in a lump of bronze: an ancient machine that followed sun and moon."
+  },
+  {
+   "say": "The record? Established. One detail wobbles. The first reports say thirty-five fathoms, deeper than the wreck is measured today."
+  },
+  {
+   "say": "What remains? The statues, and the broken machine, in the National Archaeological Museum in Athens."
+  },
+  {
+   "say": "Everyone knows the machine. Remember the diver. Giorgos Kritikos."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-timbuktu",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Quiet. The gunmen are asleep. A mule cart creaks through the dark streets of Timbuktu, loaded with metal trunks."
+  },
+  {
+   "say": "Mali, {2012|twenty twelve}. In April, armed groups seize the city. The librarian Abdel Kader Haidara fears for its old books, some from the thirteenth century."
+  },
+  {
+   "say": "He and his helpers buy trunks, nearly {2,500|two and a half thousand} in three months. By day, they pack. By night, they move."
+  },
+  {
+   "say": "Then south, by road and river, to the capital, Bamako. No boat carries more than fifteen trunks."
+  },
+  {
+   "say": "January {2013|twenty thirteen}. On the Niger, gunmen seize twenty boats for ransom. Haidara tells them: \"Trust me on this, we will get you your money.\" They let the boats go."
+  },
+  {
+   "say": "Five days later, a library in Timbuktu burns. About {4,200|four thousand two hundred} manuscripts are lost. Thousands more are already far away."
+  },
+  {
+   "say": "The record? Strong evidence. The rescue happened. But the famous number, about {350,000|three hundred and fifty thousand}, is Haidara's own. The real one may be smaller."
+  },
+  {
+   "say": "What remains? The manuscripts. In August {2025|twenty twenty-five}, crates of them flew home to Timbuktu."
+  },
+  {
+   "say": "If your city fell tonight, what would you carry out first?"
+  }
+ ]
+}

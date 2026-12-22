@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-dead-sea-scrolls",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "He throws a stone into the dark, and something breaks. Not rock. Pottery."
+  },
+  {
+   "say": "Cliffs above the Dead Sea, Palestine, the winter of {1946 to 1947|nineteen forty-six to forty-seven}. Muhammed edh-Dhib, a Bedouin shepherd, is looking for a stray animal."
+  },
+  {
+   "say": "Inside stand tall clay jars. Most are empty. A few still have their lids. In them lie old scrolls, some wrapped in linen."
+  },
+  {
+   "say": "They go to a Bethlehem shoemaker who deals in antiquities, known as Kando. Four of them reach an archbishop in Jerusalem. He takes them to America."
+  },
+  {
+   "say": "There, he struggles to sell them. So on {1 June 1954|the first of June, nineteen fifty-four}, a small advertisement appears in the Wall Street Journal."
+  },
+  {
+   "say": "The Four Dead Sea Scrolls. For sale. It calls them \"an ideal gift\". They go, through a middleman, for {$250,000|two hundred and fifty thousand dollars}."
+  },
+  {
+   "say": "The record? Established. Carbon dating agrees they are about two thousand years old. The weak point is the finding. Even its date is uncertain."
+  },
+  {
+   "say": "What remains? The longest of those four, the Great Isaiah Scroll. More than seven metres of it, in a museum in Jerusalem."
+  },
+  {
+   "say": "Two thousand years in the dark. Then the small ads."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-piltdown",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "An old man, near death, dictates his last book. He calls it The Earliest Englishman. The man it describes never existed."
+  },
+  {
+   "say": "London, {18 December 1912|the eighteenth of December, nineteen twelve}. Arthur Smith Woodward, of the Natural History Museum, presents a skull. Human above, ape below, half a million years old, he says."
+  },
+  {
+   "say": "It comes from a gravel pit at Piltdown, in Sussex, through an amateur, Charles Dawson. More bones turn up. But only when Dawson is there."
+  },
+  {
+   "say": "In {1916|nineteen sixteen}, Dawson dies. The pit gives up nothing more. Woodward believes to the end."
+  },
+  {
+   "say": "{1953|Nineteen fifty-three}. Three scientists look hard at the teeth. They are flat in a way no chewing explains. Someone has ground them down."
+  },
+  {
+   "say": "The bones were stained, to match the gravel. The skull is human, perhaps medieval. The jaw is an orangutan's."
+  },
+  {
+   "say": "The record? Established: a forgery. In {2016|twenty sixteen}, scans found the same gravel and putty inside the pieces. It points to Dawson. Did he act alone? He died before anyone could ask."
+  },
+  {
+   "say": "What remains? The skull and the jaw, still in the museum they fooled for forty years."
+  },
+  {
+   "say": "If you were Woodward, would you want to know?"
+  }
+ ]
+}

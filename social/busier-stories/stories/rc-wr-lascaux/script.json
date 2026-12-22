@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-lascaux",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Four boys slide down a hole in a hillside, into the dark. They have one homemade lamp. One of them will become its guardian."
+  },
+  {
+   "say": "Montignac, France, September {1940|nineteen forty}. Marcel Ravidat, seventeen, goes first. Behind him come Georges, Simon, and Jacques Marsal. Jacques is fifteen."
+  },
+  {
+   "say": "They walk along a gallery. Then the light finds the wall. It is covered in animals."
+  },
+  {
+   "say": "Next day, by rope, Marcel goes down a shaft, eight metres deep. At the bottom, a painted man faces a bison."
+  },
+  {
+   "say": "That winter, Jacques and Marcel guard the entrance. In {1948|nineteen forty-eight} the cave opens to visitors, and they become its guides."
+  },
+  {
+   "say": "For ten years Jacques leads people in. Then he and Marcel notice green algae in the cave. In {1963|nineteen sixty-three} it closes. Now his job is to keep people out."
+  },
+  {
+   "say": "The record? Established. The paintings are usually dated between {17,000|seventeen thousand} and {22,000|twenty-two thousand} years ago. Only the boys' ages shift between accounts."
+  },
+  {
+   "say": "What remains? The painted animals of Lascaux, still inside their hill. The door is shut. They are in the dark again."
+  },
+  {
+   "say": "The boy who crawled in became the man who kept the door."
+  }
+ ]
+}

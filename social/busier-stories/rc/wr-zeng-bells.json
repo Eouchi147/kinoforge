@@ -1,0 +1,31 @@
+{
+ "story": "rc-wr-zeng-bells",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Suizhou": "Sway-joe",
+    "Wang Jiagui": "Wahng Jyah-gway",
+    "Zeng": "Dzung",
+    "Yi": "Ee",
+    "Hubei": "Hoo-bay",
+    "Wuhan": "Woo-hahn"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Suizhou": "Sway-joe",
+    "Wang Jiagui": "Wahng Jyah-gway",
+    "Zeng": "Dzung",
+    "Yi": "Ee",
+    "Hubei": "Hoo-bay",
+    "Wuhan": "Woo-hahn"
+   }
+  }
+ ]
+}

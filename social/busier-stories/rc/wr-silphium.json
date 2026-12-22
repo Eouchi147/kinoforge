@@ -1,0 +1,27 @@
+{
+ "story": "rc-wr-silphium",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Miski": "Misky",
+    "Mahmut": "Mahmoot",
+    "Cyrene": "Sigh-ree-nee",
+    "Cyrene's": "Sigh-ree-neez"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Miski": "Misky",
+    "Mahmut": "Mahmoot",
+    "Cyrene": "Sigh-ree-nee",
+    "Cyrene's": "Sigh-ree-neez"
+   }
+  }
+ ]
+}

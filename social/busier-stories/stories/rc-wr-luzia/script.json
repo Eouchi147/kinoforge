@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-luzia",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The museum is burning. Inside it, in a cabinet, in a metal box, lies a woman who died eleven thousand years ago."
+  },
+  {
+   "say": "Rio de Janeiro, the {2nd of September 2018|second of September, twenty eighteen}. This is Brazil's National Museum. And they call her Luzia."
+  },
+  {
+   "say": "She was found in {1975|nineteen seventy-five}, in a rock shelter called Lapa Vermelha, by a team under the French archaeologist Annette Laming-Emperaire. Few people this old have ever been found in the Americas."
+  },
+  {
+   "say": "Around her, twenty million objects. By morning, most of them are gone, and the old palace is a shell."
+  },
+  {
+   "say": "One thing stands in the ruins. The Bendego meteorite, five tonnes of iron. It has met fire before."
+  },
+  {
+   "say": "Weeks go by. Then, while the walls are being propped up, somebody finds the box."
+  },
+  {
+   "say": "The glue that held her skull has melted. She has come apart. But the pieces are there: about {80%|eighty per cent} of the skull."
+  },
+  {
+   "say": "The record? Established. Only her exact age is uncertain: it comes from charcoal beside her."
+  },
+  {
+   "say": "What remains? Luzia, in fragments, waiting to be mended. The museum hopes to open fully in {2029|twenty twenty-nine}. She is used to waiting."
+  }
+ ]
+}

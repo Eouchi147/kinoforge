@@ -1,0 +1,31 @@
+{
+ "story": "rc-wr-luzia",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Luzia": "Loo-zee-ah",
+    "Bendego": "Ben-deh-go",
+    "Lapa": "Lah-pah",
+    "Vermelha": "Ver-mell-ya",
+    "Laming-Emperaire": "Lah-mang Om-per-air",
+    "Annette": "Ah-net"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Luzia": "Loo-zee-ah",
+    "Bendego": "Ben-deh-go",
+    "Lapa": "Lah-pah",
+    "Vermelha": "Ver-mell-ya",
+    "Laming-Emperaire": "Lah-mang Om-per-air",
+    "Annette": "Ah-net"
+   }
+  }
+ ]
+}

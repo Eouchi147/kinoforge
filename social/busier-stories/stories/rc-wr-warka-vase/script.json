@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-warka-vase",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A red Toyota rolls up to a museum gate in Baghdad. The guards raise their weapons. In the boot, something lies under a blanket."
+  },
+  {
+   "say": "{12 June 2003|The twelfth of June, two thousand and three}. Two months earlier, as the city fell, looters broke into the Iraq Museum."
+  },
+  {
+   "say": "One of the things they took was a stone vase, a metre tall. They wrenched it from its case so hard that it snapped. The foot stayed behind."
+  },
+  {
+   "say": "It comes from Uruk, one of the first cities on Earth. Rows of carved pictures climb its sides. Water, crops, animals, then men in line, carrying gifts to a temple."
+  },
+  {
+   "say": "After the looting comes an offer. Bring things back, no questions asked. Weeks go by."
+  },
+  {
+   "say": "Now one of three young men peels back the blanket. Carved alabaster, in {14|fourteen} pieces."
+  },
+  {
+   "say": "The record? Established. But the three never gave their names. One early report even counts only two."
+  },
+  {
+   "say": "What remains? The Warka Vase, about five thousand years old, mended, and back in the Iraq Museum, Baghdad."
+  },
+  {
+   "say": "For five thousand years, men have walked around it, bringing gifts to a temple. That day, three more joined the line."
+  }
+ ]
+}

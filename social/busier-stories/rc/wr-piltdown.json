@@ -1,0 +1,21 @@
+{
+ "story": "rc-wr-piltdown",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Piltdown": "PILT-down"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Piltdown": "PILT-down"
+   }
+  }
+ ]
+}

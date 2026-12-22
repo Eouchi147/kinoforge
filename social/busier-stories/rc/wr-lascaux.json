@@ -1,0 +1,31 @@
+{
+ "story": "rc-wr-lascaux",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Montignac": "Mon-teen-yack",
+    "Ravidat": "Ravi-dah",
+    "Marsal": "Mar-sahl",
+    "Jacques": "Zhahk",
+    "Georges": "Zhorzh",
+    "Lascaux": "Lass-coe"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Montignac": "Mon-teen-yack",
+    "Ravidat": "Ravi-dah",
+    "Marsal": "Mar-sahl",
+    "Jacques": "Zhahk",
+    "Georges": "Zhorzh",
+    "Lascaux": "Lass-coe"
+   }
+  }
+ ]
+}

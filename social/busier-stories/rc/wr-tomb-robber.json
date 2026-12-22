@@ -1,0 +1,27 @@
+{
+ "story": "rc-wr-tomb-robber",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Amenpanufer": "Ah-men-pa-NOO-fer",
+    "Sobekemsaf": "So-bek-EM-saf",
+    "deben": "DEB-en",
+    "Thebes": "Theebz"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Amenpanufer": "Ah-men-pa-NOO-fer",
+    "Sobekemsaf": "So-bek-EM-saf",
+    "deben": "DEB-en",
+    "Thebes": "Theebz"
+   }
+  }
+ ]
+}
