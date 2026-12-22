@@ -1,0 +1,30 @@
+{
+ "id": "rc-sphinx-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A geologist looked at the Great Sphinx and saw rain damage. In a desert."
+  },
+  {
+   "say": "In {1990|nineteen ninety}, Robert Schoch stood in the pit that was dug to carve the Sphinx. The walls are rounded, and cracked from the top down. To him, that is what rain does."
+  },
+  {
+   "say": "But Egypt has been desert for about five thousand years. So he dated the carving to at least seven thousand years ago."
+  },
+  {
+   "say": "Other geologists saw salt. Damp soaks into this soft limestone, dries, and the crystals flake the rock away. Flakes still blow off on windy days."
+  },
+  {
+   "say": "And the stone cut out of the pit? It became the temple in front. The layers still match. And that temple fits King Khafre's works, around four and a half thousand years ago."
+  },
+  {
+   "say": "Nobody has found older builders. The rubbish in the pit, pottery and stone hammers, is pyramid-age."
+  },
+  {
+   "say": "A Sphinx thousands of years older than the pharaohs? Awaiting discovery. The worn walls are real. But rock is a poor clock."
+  },
+  {
+   "say": "So which do you trust: the weathering, or the rubbish?"
+  }
+ ]
+}

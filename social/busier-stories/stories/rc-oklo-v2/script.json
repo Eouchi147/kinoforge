@@ -1,0 +1,33 @@
+{
+ "id": "rc-oklo-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This uranium had already been through a nuclear reactor. Two billion years ago."
+  },
+  {
+   "say": "It came from Oklo, in Gabon. In {1972|nineteen seventy-two}, a French plant found one number off. Uranium that can split is always {0.7202|zero point seven two} percent. Here: {0.7171|zero point seven one seven}."
+  },
+  {
+   "say": "Something had burned those atoms. Only a chain reaction does that."
+  },
+  {
+   "say": "So who built it? Nobody. Two billion years ago, natural uranium was about five times richer. As rich as reactor fuel today."
+  },
+  {
+   "say": "Then groundwater seeped in. Water slows neutrons, and slow neutrons split atoms better. The rock went critical. By itself."
+  },
+  {
+   "say": "And it pulsed. Heat boiled the water away, and it stopped. Water crept back, and it started again. Thirty minutes on, two and a half hours off, for many thousands of years."
+  },
+  {
+   "say": "The chemist Paul Kuroda predicted it in {1956|nineteen fifty-six}, sixteen years before anyone found one."
+  },
+  {
+   "say": "Built by someone? Not a trace of a builder. A natural reactor? Established."
+  },
+  {
+   "say": "It even locked away some of its own waste. Nature got there first, by two billion years."
+  }
+ ]
+}

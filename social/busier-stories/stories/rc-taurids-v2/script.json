@@ -1,0 +1,33 @@
+{
+ "id": "rc-taurids-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Earth has an appointment with the wreckage of a comet. We already know the date."
+  },
+  {
+   "say": "Twice a year, we cross the dust of comet Encke: the Taurid meteors, slow fireballs around Halloween."
+  },
+  {
+   "say": "Part of that trail is bunched into a swarm, herded by Jupiter. In {2015|twenty fifteen}, cameras caught {144|a hundred and forty-four} fireballs, and two asteroids hundreds of metres wide."
+  },
+  {
+   "say": "In June {1975|nineteen seventy-five}, as it passed, Apollo's seismometers on the Moon recorded a storm of impacts."
+  },
+  {
+   "say": "In June {1908|nineteen oh eight}, something flattened a forest bigger than London at Tunguska. In Taurid season."
+  },
+  {
+   "say": "So is a giant comet breaking up overhead? In {2025|twenty twenty-five}, a survey hunted its big pieces. At most fourteen could be hiding there. That fits a parent ten kilometres wide, not a hundred."
+  },
+  {
+   "say": "A giant comet? Awaiting discovery. The swarm of fireballs is real. Whether big rocks hide in it: open question."
+  },
+  {
+   "say": "It returns in November {2032|twenty thirty-two}, then June {2036|twenty thirty-six}. The odds of a hit stay low. Astronomers want telescopes ready."
+  },
+  {
+   "say": "The next test has a date."
+  }
+ ]
+}

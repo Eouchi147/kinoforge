@@ -1,0 +1,33 @@
+{
+ "id": "rc-rapa-nui-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Easter Island destroyed itself. Everybody knows that. Then scientists read the islanders' DNA."
+  },
+  {
+   "say": "The famous story: islanders raise a thousand stone giants, fell every tree, starve and collapse, before any European ship."
+  },
+  {
+   "say": "The forest did go. People cleared it with fire, and the rats they brought ate the seeds."
+  },
+  {
+   "say": "A crash leaves a scar in the genes. In {2024|twenty twenty-four}, {15|fifteen} islanders' genomes were read. No scar. Numbers kept growing until the {1860s|eighteen sixties}."
+  },
+  {
+   "say": "Satellites mapped the island's rock gardens: food for about {3,000|three thousand} people. About what the first Europeans saw."
+  },
+  {
+   "say": "And a surprise. About a tenth of their ancestry was Native American, from centuries before Europeans came. Somebody crossed the Pacific."
+  },
+  {
+   "say": "The real collapse has a date. In the {1860s|eighteen sixties}, slave raiders from Peru took a third of the islanders. Smallpox followed. By {1877|eighteen seventy-seven}, about {110|a hundred and ten} remained."
+  },
+  {
+   "say": "So, did they destroy themselves? A collapse before the ships: ruled out. The forest lost: established."
+  },
+  {
+   "say": "Their descendants live beside the statues. So why do we tell it backwards?"
+  }
+ ]
+}

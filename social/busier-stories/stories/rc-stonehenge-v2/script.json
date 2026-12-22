@@ -1,0 +1,30 @@
+{
+ "id": "rc-stonehenge-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There is a six-tonne stone at the heart of Stonehenge. And nobody can find where it came from."
+  },
+  {
+   "say": "It is called the Altar Stone. For a hundred years, the books said Wales."
+  },
+  {
+   "say": "Then, in {2024|twenty twenty-four}, geologists dated tiny crystals inside it. Each keeps the age of the rock it was born in, like a date stamp. The closest match: the far north of Scotland, about {750|seven hundred and fifty} kilometres away."
+  },
+  {
+   "say": "So the hunt began. Orkney, land of great stone circles? Tested. No match."
+  },
+  {
+   "say": "Did a glacier carry it south? Early in {2026|twenty twenty-six}, a team sifted river sand near Stonehenge for the grit ice leaves behind. They found none."
+  },
+  {
+   "say": "Then, that November, a wider study checked the stone's whole recipe. Caithness, the best suspect, failed. So did Wales, again. No place tested so far fits."
+  },
+  {
+   "say": "Moved by people, not ice? Strong evidence. From where? Open question."
+  },
+  {
+   "say": "Somewhere there may be a hillside with a hole in it, six tonnes short. Where would you look first?"
+  }
+ ]
+}

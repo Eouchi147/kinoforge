@@ -1,0 +1,30 @@
+{
+ "id": "rc-where-we-stand-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Since this sentence began, you have travelled a hundred kilometres. And you felt nothing."
+  },
+  {
+   "say": "You are riding a rock around the Sun at thirty kilometres a second. The Sun drags it around the galaxy, more than seven times faster. So where is the rock going?"
+  },
+  {
+   "say": "The near road, we can calculate. Next stop: Friday the thirteenth of April, {2029|twenty twenty-nine}. Apophis, an asteroid {340|three hundred and forty} metres wide, passes closer than our TV satellites. It misses."
+  },
+  {
+   "say": "In about a billion years, one model says, the brightening Sun starves the plants, and the oxygen goes."
+  },
+  {
+   "say": "In about five billion, the Sun swells into a red giant."
+  },
+  {
+   "say": "Then it blurs. Andromeda, the nearest big galaxy, is falling towards us. Textbooks called the crash certain. In {2025|twenty twenty-five}, astronomers ran the future thousands of times. Within ten billion years, the galaxies merged in about half."
+  },
+  {
+   "say": "Apophis missing us? Established. A crash with Andromeda? Open question. Even odds."
+  },
+  {
+   "say": "Physics can map the road. It cannot say what the trip is for. So where do you stand?"
+  }
+ ]
+}

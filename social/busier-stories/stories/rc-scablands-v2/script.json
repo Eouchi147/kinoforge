@@ -1,0 +1,33 @@
+{
+ "id": "rc-scablands-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This waterfall is more than five kilometres wide. And it has no water."
+  },
+  {
+   "say": "In {1923|nineteen twenty-three}, geologist J Harlen Bretz said a flood carved this land in days. His colleagues laughed for forty years."
+  },
+  {
+   "say": "He had the scars. Canyons with no river. Beach ripples, but taller than a house."
+  },
+  {
+   "say": "What he lacked was the water. It turned up in Montana: an Ice Age lake behind a wall of ice about six hundred metres tall."
+  },
+  {
+   "say": "But ice floats. The rising lake lifted its dam like a cork, and more than {2,000|two thousand} cubic kilometres of water tore across Washington State."
+  },
+  {
+   "say": "Not once. One canyon wall holds about forty flood beds, stacked like pages. The full count is probably over a hundred."
+  },
+  {
+   "say": "In {1965|nineteen sixty-five}, geologists toured the scars and sent Bretz a telegram: we are all now catastrophists."
+  },
+  {
+   "say": "Floods carved the Scablands? Established. A comet as the trigger? Awaiting discovery. The floods date too early for it."
+  },
+  {
+   "say": "The medal came in his late nineties, fifty-six years after the paper. What are we laughing at today?"
+  }
+ ]
+}
