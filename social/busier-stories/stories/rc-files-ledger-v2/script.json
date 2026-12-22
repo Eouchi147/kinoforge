@@ -1,0 +1,30 @@
+{
+ "id": "rc-files-ledger-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Secret programmes, cover stories, shredded files. Some of it really happened. Here is the ledger."
+  },
+  {
+   "say": "Established. The CIA drugged people who did not know it. The project was called MKUltra, and most of its files were destroyed in {1973|nineteen seventy-three}."
+  },
+  {
+   "say": "Established. At Tuskegee, government doctors watched hundreds of Black men with syphilis go without treatment. For forty years."
+  },
+  {
+   "say": "Also established: Roswell hid a real secret. A string of balloons, built to listen for Soviet bomb tests. And the Pentagon did run a quiet study of UFOs."
+  },
+  {
+   "say": "Now the claims. An alien craft at Roswell? Recovered craft today? Sworn words, but no public evidence. Open."
+  },
+  {
+   "say": "Psychic spies you could rely on? Ruled out. The programme ran for about twenty years, and its own final review closed it."
+  },
+  {
+   "say": "So, the files as a whole: mixed record. Institutions really do hide things. That does not make every story true."
+  },
+  {
+   "say": "It is the reason to ask for evidence. From them, and from their critics."
+  }
+ ]
+}

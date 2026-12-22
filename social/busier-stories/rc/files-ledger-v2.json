@@ -1,0 +1,21 @@
+{
+ "story": "rc-files-ledger-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "MKUltra": "M K Ultra"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "MKUltra": "M K Ultra"
+   }
+  }
+ ]
+}
