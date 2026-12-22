@@ -1,0 +1,21 @@
+{
+ "story": "rc-ness-of-brodgar",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Brodgar": "Brod-gar"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Brodgar": "Brod-gar"
+   }
+  }
+ ]
+}

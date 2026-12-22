@@ -1,0 +1,30 @@
+{
+ "id": "rc-amarna-letters",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Someone digging for fertiliser in Egypt hit a pharaoh's mail. It was more than three thousand years old."
+  },
+  {
+   "say": "Amarna, on the Nile, {1887|eighteen eighty-seven}. Old mud brick rots into rich soil, so farmers dug up the ruins for their fields."
+  },
+  {
+   "say": "Then, out of the dirt: small clay tablets, covered in tiny wedge marks. Nothing like Egyptian writing."
+  },
+  {
+   "say": "They were letters. {382|Three hundred and eighty-two} tablets are known today. Most are in Akkadian, the language kings used to write to each other."
+  },
+  {
+   "say": "And the kings complain. Tushratta of Mitanni wanted statues of gold. He writes: you have sent plated ones of wood. In my brother's country, gold is as plentiful as dust."
+  },
+  {
+   "say": "The finders sold their tablets to dealers. Today they are split between Berlin, London, Cairo and more."
+  },
+  {
+   "say": "So is this really the pharaohs' post? Established. About thirty years of it, from the reigns of Amenhotep the Third and Akhenaten."
+  },
+  {
+   "say": "A king moaning about a cheap present, saved by farmers who wanted better soil. What is the best thing you ever found by accident?"
+  }
+ ]
+}

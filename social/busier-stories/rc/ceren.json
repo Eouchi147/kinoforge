@@ -1,0 +1,25 @@
+{
+ "story": "rc-ceren",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Joya de Cerén": "Hoya deh Seh-ren",
+    "manioc": "manny-ock",
+    "Loma Caldera": "Loh-mah Kal-deh-rah"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Joya de Cerén": "Hoya deh Seh-ren",
+    "manioc": "manny-ock",
+    "Loma Caldera": "Loh-mah Kal-deh-rah"
+   }
+  }
+ ]
+}

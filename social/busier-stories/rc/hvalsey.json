@@ -1,0 +1,25 @@
+{
+ "story": "rc-hvalsey",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Hvalsey": "Kval-say",
+    "Björnsdóttir": "Byurns-doh-teer",
+    "Ólafsson": "Oh-lafs-son"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Hvalsey": "Kval-say",
+    "Björnsdóttir": "Byurns-doh-teer",
+    "Ólafsson": "Oh-lafs-son"
+   }
+  }
+ ]
+}

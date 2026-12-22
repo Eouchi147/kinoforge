@@ -1,0 +1,30 @@
+{
+ "id": "rc-seuthopolis",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A king's city lies at the bottom of a lake in Bulgaria. One architect wants to build a wall around it, and pump the water out."
+  },
+  {
+   "say": "Seuthopolis, capital of the Thracian king Seuthes the Third, {2,300|two thousand three hundred} years old. Found in {1948|nineteen forty-eight} during dam works. They had six years to dig. Then came the lake."
+  },
+  {
+   "say": "Side one: build the ring. A wall {420|four hundred and twenty} metres across. The city dry inside, {20|twenty} metres below the lake. You arrive by boat."
+  },
+  {
+   "say": "Side two: leave it. The ring would cost at least {50 million|fifty million} euros. The walls are only knee high, and the mud is protecting them."
+  },
+  {
+   "say": "Side three: copy it. Rebuild a street on the shore, and let the real city sleep."
+  },
+  {
+   "say": "Where is it today? Architect Zheko Tilev proposed the ring in {2005|two thousand and five}. We found no sign that building has started."
+  },
+  {
+   "say": "Is the city really down there? Established. It was fully dug before the water came."
+  },
+  {
+   "say": "One: ring. Two: leave it. Three: copy it. Your call. Which number?"
+  }
+ ]
+}

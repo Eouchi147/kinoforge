@@ -1,0 +1,21 @@
+{
+ "story": "rc-mercedes-odyssey",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Mercedes": "Mer-seh-dess"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Mercedes": "Mer-seh-dess"
+   }
+  }
+ ]
+}

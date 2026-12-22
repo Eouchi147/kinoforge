@@ -1,0 +1,30 @@
+{
+ "id": "rc-titanic-radio",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The radio that called for help may still be inside the Titanic. A company wanted to cut her open and take it."
+  },
+  {
+   "say": "{1912|Nineteen twelve}. Two Marconi men tap out distress calls as the ship goes down. About {700|seven hundred} people live."
+  },
+  {
+   "say": "Side one: raise it. The roof above is badly corroded. Save the radio, and tell the story of the men who used it."
+  },
+  {
+   "say": "Side two: leave it. The US ocean agency says it probably lies among the remains of more than {1,500|fifteen hundred} people. This is their grave."
+  },
+  {
+   "say": "Side three: film it. Record everything, touch nothing. The dead are left in peace, but the radio is lost in the end."
+  },
+  {
+   "say": "In {2020|twenty twenty}, a judge said yes. Then came the pandemic and a government lawsuit. In {2025|twenty twenty-five}, the company said it had no plans to go back."
+  },
+  {
+   "say": "Is the radio even still there? Plausible. It is believed to be in a deck house near the grand staircase."
+  },
+  {
+   "say": "The roof is still rusting. Your call. {1|One}, raise it. {2|Two}, leave it. {3|Three}, film it?"
+  }
+ ]
+}

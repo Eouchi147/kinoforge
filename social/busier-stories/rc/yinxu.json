@@ -1,0 +1,27 @@
+{
+ "story": "rc-yinxu",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Yinxu": "Yin-shoo",
+    "Wang Yirong": "Wahng Ee-rong",
+    "Anyang": "Ahn-yahng",
+    "Shang": "Shahng"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Yinxu": "Yin-shoo",
+    "Wang Yirong": "Wahng Ee-rong",
+    "Anyang": "Ahn-yahng",
+    "Shang": "Shahng"
+   }
+  }
+ ]
+}

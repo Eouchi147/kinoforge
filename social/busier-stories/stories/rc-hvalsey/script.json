@@ -1,0 +1,30 @@
+{
+ "id": "rc-hvalsey",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "September, {1408|fourteen oh eight}. Hvalsey, on the coast of Greenland. You live here, and today you are going to a wedding."
+  },
+  {
+   "say": "The church is stone, sixteen metres long, with walls a metre and a half thick. Sigrid Björnsdóttir is marrying Thorstein Ólafsson. Perhaps the whole fjord came. We do not know."
+  },
+  {
+   "say": "But people talk. Up the coast there was another settlement. Some time in the last sixty years, it emptied."
+  },
+  {
+   "say": "And look at your plate. Your ancestors came to farm. Now you eat seal. One study says up to {80%|eighty per cent} of the diet."
+  },
+  {
+   "say": "Two years later the couple sail away. In Iceland, the wedding is written down. And then, nothing. It is the last thing anyone wrote about the Norse in Greenland."
+  },
+  {
+   "say": "The church survived too. Its walls still stand beside the same cold water."
+  },
+  {
+   "say": "So why did they go? Open question. Colder years, lost trade, cheap ivory, plague: all are on the list. None has won."
+  },
+  {
+   "say": "Perhaps there was a last one to leave. One boat, one look back at an empty church. Would you have left?"
+  }
+ ]
+}

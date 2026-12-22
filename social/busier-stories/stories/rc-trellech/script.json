@@ -1,0 +1,30 @@
+{
+ "id": "rc-trellech",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Moles dug up a medieval town. So a man spent {£32,000|thirty-two thousand pounds} on their field."
+  },
+  {
+   "say": "Trellech is a small village in south-east Wales. In its fields, moles kept pushing up medieval pottery."
+  },
+  {
+   "say": "Stuart Wilson had a degree in archaeology and a hunch. When the field came up for auction, he took a bank loan and bought it."
+  },
+  {
+   "say": "What was he after? In {1288|twelve eighty-eight}, Trellech had {378|three hundred and seventy-eight} town plots. It was one of the largest towns in Wales."
+  },
+  {
+   "say": "Then came a raid in {1291|twelve ninety-one}, after a row over poached deer. Then the Black Death, twice."
+  },
+  {
+   "say": "Many archaeologists were sceptical. One university team said it had already found the medieval town, in a different spot. Wilson kept digging."
+  },
+  {
+   "say": "So did the moles find a lost city? Mixed record. The great medieval town is real. How it was laid out is still argued over."
+  },
+  {
+   "say": "Lost to a raid and a plague. Found again by the smallest diggers in Wales. What is the best thing you ever found by accident?"
+  }
+ ]
+}

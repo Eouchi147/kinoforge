@@ -1,0 +1,30 @@
+{
+ "id": "rc-ozette",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Ozette, on the Pacific coast. You are Makah. You live in a cedar longhouse by the beach, and the hill behind you is soaked with rain."
+  },
+  {
+   "say": "Your people hunt whales. In your house there are baskets, sleeping mats, fishhooks, and a cradle."
+  },
+  {
+   "say": "Then the wet hill lets go. Perhaps an earthquake shook it loose. We do not know who had time to run."
+  },
+  {
+   "say": "Mud covers six houses and seals them. Even wood does not rot. The cradle stays where it was."
+  },
+  {
+   "say": "The Makah never forget. They tell of a great slide that buried part of the village. In {1970|nineteen seventy}, a storm bites into the beach, and the houses come out."
+  },
+  {
+   "say": "The tribe worked with archaeologists for {11|eleven} years. They recovered {55,000|fifty-five thousand} objects."
+  },
+  {
+   "say": "Did a mudslide bury the village, just as the Makah said? Established. The date is still argued: some time between {1500|fifteen hundred} and {1700|seventeen hundred}."
+  },
+  {
+   "say": "Today the objects are in the Makah's own museum, and weavers have learned from the old baskets. With that hill above your roof, would you have left?"
+  }
+ ]
+}

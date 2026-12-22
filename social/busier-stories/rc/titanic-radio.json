@@ -1,0 +1,21 @@
+{
+ "story": "rc-titanic-radio",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Marconi": "Mar-koh-nee"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Marconi": "Mar-koh-nee"
+   }
+  }
+ ]
+}

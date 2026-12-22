@@ -1,0 +1,30 @@
+{
+ "id": "rc-ness-of-brodgar",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "They spent twenty years digging up one of the great stone age sites of Europe. Then they buried it again. On purpose."
+  },
+  {
+   "say": "The Ness of Brodgar, in Orkney, Scotland. Huge stone buildings, five thousand years old. In one spot lay the shin bones of about {400|four hundred} cattle."
+  },
+  {
+   "say": "Side one: bury it. In the wind and rain, this stone splits into flakes. The diggers say that, left open, the buildings would simply disintegrate."
+  },
+  {
+   "say": "Side two: keep digging. There is more down there, and a buried building teaches nobody."
+  },
+  {
+   "say": "Side three: build a roof, and let people see it. The team says the cost is prohibitive, and its foundations would cut into what is still buried."
+  },
+  {
+   "say": "The team chose. Digging ended in August {2024|twenty twenty-four}. The trenches were filled in, and the gate was closed."
+  },
+  {
+   "say": "Does open air really destroy it? Strong evidence. They showed a wall top cleaned the summer before, already in pieces."
+  },
+  {
+   "say": "Five thousand years safe in the dark. Twenty in the light. Your call: {1|one}, bury it. {2|Two}, keep digging. {3|Three}, build a roof?"
+  }
+ ]
+}

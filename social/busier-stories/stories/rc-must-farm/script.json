@@ -1,0 +1,30 @@
+{
+ "id": "rc-must-farm",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "About {850|eight fifty} BCE. A river in eastern England. You live above it, in a brand new village on stilts."
+  },
+  {
+   "say": "Your round house stands {2|two} metres over the riverbed. Inside: bronze tools, fine linen, glass beads from far away. Tonight's dinner is porridge."
+  },
+  {
+   "say": "Then, smoke. Fire takes one house, then the next. The village is so new that its posts are still green wood."
+  },
+  {
+   "say": "You run. The young lambs indoors do not get out. Perhaps someone grabs an axe. Nobody saves the porridge."
+  },
+  {
+   "say": "The floors give way. Everything you own drops into the river, and the mud closes over it."
+  },
+  {
+   "say": "Almost {3,000|three thousand} years later, archaeologists lift it out. The bowl. The porridge. The wooden spatula, still leaning inside. And no sign that anyone died in the fire."
+  },
+  {
+   "say": "Did the village last less than a year? Strong evidence. Green timber, almost no woodworm. The cause of the fire will probably never be known."
+  },
+  {
+   "say": "A bowl, a spatula, a dinner nobody finished. What would you have grabbed on the way out?"
+  }
+ ]
+}

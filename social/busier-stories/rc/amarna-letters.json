@@ -1,0 +1,27 @@
+{
+ "story": "rc-amarna-letters",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Akhenaten": "Ah-ken-ah-ten",
+    "Akkadian": "Uh-kay-dee-an",
+    "Tushratta": "Tush-rah-ta",
+    "Mitanni": "Mih-tah-nee"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Akhenaten": "Ah-ken-ah-ten",
+    "Akkadian": "Uh-kay-dee-an",
+    "Tushratta": "Tush-rah-ta",
+    "Mitanni": "Mih-tah-nee"
+   }
+  }
+ ]
+}

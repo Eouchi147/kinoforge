@@ -1,0 +1,23 @@
+{
+ "story": "rc-ozette",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Makah": "Muh-kaw",
+    "Ozette": "Oh-zet"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Makah": "Muh-kaw",
+    "Ozette": "Oh-zet"
+   }
+  }
+ ]
+}

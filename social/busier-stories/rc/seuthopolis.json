@@ -1,0 +1,23 @@
+{
+ "story": "rc-seuthopolis",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Seuthopolis": "Soo-thop-olis",
+    "Seuthes": "Soo-theez"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Seuthopolis": "Soo-thop-olis",
+    "Seuthes": "Soo-theez"
+   }
+  }
+ ]
+}

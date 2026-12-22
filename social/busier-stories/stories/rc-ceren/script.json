@@ -1,0 +1,30 @@
+{
+ "id": "rc-ceren",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The year is about {660|six sixty}. You live here. The harvest feast has started. You have minutes left."
+  },
+  {
+   "say": "You farm maize and manioc in what is now El Salvador. About {200|two hundred} people share this village. Tonight there is food and drink for everyone."
+  },
+  {
+   "say": "Then, perhaps, a rumble. Less than {800|eight hundred} metres away, the volcano Loma Caldera tears open."
+  },
+  {
+   "say": "You drop everything. The pots. The food. You run for the raised white road. Dozens of footprints are still pressed into its edge."
+  },
+  {
+   "say": "Ash falls for days. {5|Five} metres of it. It fills every room and wraps every stalk of maize."
+  },
+  {
+   "say": "In {1976|nineteen seventy-six}, a bulldozer uncovers the first trace. Then the diggers find finger marks, still in the food bowls. And so far, not a single body."
+  },
+  {
+   "say": "So did they get out? Strong evidence. {12|Twelve} buildings dug, and nobody left behind. But how far they got, we do not know."
+  },
+  {
+   "say": "The pot is on the fire. The ground is growling. And nobody has told you what it means. Would you have left?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-mercedes-odyssey",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Nearly {600,000|six hundred thousand} coins, lifted off the Atlantic floor. {3|Three} sides want them. You decide."
+  },
+  {
+   "say": "{1804|Eighteen oh four}. British warships fire on the Spanish frigate Mercedes, on her way home from South America. She explodes. More than {250|two hundred and fifty} people die."
+  },
+  {
+   "say": "Side one: the finder. An American company, Odyssey, found the wreck in {2007|two thousand and seven}. It took the risk and brought the coins up."
+  },
+  {
+   "say": "Side two: Spain. She was a navy ship. A warship belongs to its country, even on the sea floor. And people died in her."
+  },
+  {
+   "say": "Side three: Peru. It told the court that the treasure came from there, physically, culturally and historically. Spain ruled that land when the ship sailed."
+  },
+  {
+   "say": "In court, Spain won. American judges sent the coins there in {2012|twenty twelve}. Peru's claim was rejected. So were claims by {25|twenty-five} descendants."
+  },
+  {
+   "say": "Was it really the Mercedes? Established. The courts called it beyond contest. What is fair is another matter."
+  },
+  {
+   "say": "The finder, the flag, or the land it came from. Your call. Comment {1|one}, {2|two} or {3|three}?"
+  }
+ ]
+}
