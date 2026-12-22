@@ -1,0 +1,30 @@
+{
+ "id": "rc-khufu-ship",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1954|nineteen fifty-four}, beside the Great Pyramid, a sealed pit was opened. Inside lay a ship. In {1,224|twelve hundred and twenty-four} pieces."
+  },
+  {
+   "say": "Taken apart about {4,500|four and a half thousand} years ago, and neatly stacked. Cedar, for King Khufu."
+  },
+  {
+   "say": "One restorer, Ahmed Youssef Moustafa, spent years learning how they fit."
+  },
+  {
+   "say": "The secret is rope. The planks are lashed edge to edge, and kept in line by wooden tenons."
+  },
+  {
+   "say": "It was probably designed that way. To come apart, travel, and go back together. A flat-pack ship, about {43|forty-three} metres long."
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, it rode to the Grand Egyptian Museum in a metal cage, on a remote-controlled truck. About {7|seven} kilometres."
+  },
+  {
+   "say": "Did it ever sail? Some see signs it once sat in water, perhaps carrying the king's body. Others say it was built to sail the sky with the sun god. Open question."
+  },
+  {
+   "say": "A second ship lay in the next pit, in {1,650|sixteen hundred and fifty} pieces. Since {2025|twenty twenty-five}, visitors can watch it being rebuilt. Would you have the patience?"
+  }
+ ]
+}

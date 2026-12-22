@@ -1,0 +1,33 @@
+{
+ "id": "rc-obelisk-unfinished",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The biggest obelisk Egypt ever attempted never left the quarry. It cracked. That failure shows how obelisks were made."
+  },
+  {
+   "say": "Aswan, southern Egypt. One piece of granite, nearly {42|forty-two} metres long, still joined to the bedrock."
+  },
+  {
+   "say": "Finished, it would have weighed an estimated {1,168|eleven hundred and sixty-eight} tons, more than twice the largest obelisk that survives."
+  },
+  {
+   "say": "The trench around it is all shallow scoops. And nearby lay the tools: balls of dolerite, a tough dark stone, about five kilos each."
+  },
+  {
+   "say": "The workers pounded the granite to dust. In {1922|nineteen twenty-two}, the engineer Reginald Engelbach tried it. One hour took off five millimetres."
+  },
+  {
+   "say": "By his sums, the trench alone took over seven months."
+  },
+  {
+   "say": "Then cracks opened. The masons marked out a smaller obelisk inside the big one, and gave that up too."
+  },
+  {
+   "say": "It is usually linked to the pharaoh Hatshepsut, though the date is uncertain. So, were obelisks pounded out with balls of stone? Strong evidence."
+  },
+  {
+   "say": "A finished obelisk hides its making. This one shows every blow. What would you do with a thousand ton mistake?"
+  }
+ ]
+}

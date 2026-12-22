@@ -1,0 +1,21 @@
+{
+ "story": "rc-khufu-ship",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Khufu": "Koo-foo"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Khufu": "Koo-foo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-dendra-armor",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This bronze armour is {3,500|three thousand five hundred} years old. For decades, people said nobody could really fight in it."
+  },
+  {
+   "say": "It was found in {1960|nineteen sixty}, in a tomb at Dendra, in Greece. Bronze plates tied with leather, and a helmet of boars' tusks."
+  },
+  {
+   "say": "It looks stiff and heavy. So some researchers decided it was only for ceremony."
+  },
+  {
+   "say": "In {2024|twenty twenty-four}, a Greek-led team tested that. They dressed {13|thirteen} marines in a replica weighing {23|twenty-three} kilos."
+  },
+  {
+   "say": "Then they ran a battle taken from Homer's Iliad. Eleven hours of duels, spear throws and chariot fights, on bread, goat's cheese and red wine."
+  },
+  {
+   "say": "The armour never stopped anyone fighting. And their bodies coped."
+  },
+  {
+   "say": "An archaeologist on the team put it simply. It looks clumsy, but it's actually perfectly practical."
+  },
+  {
+   "say": "So, real battle armour? Strong evidence. It could be worn in a fight all day. Whether this suit ever was, nobody can say."
+  },
+  {
+   "say": "Homer sang of heroes in bronze, and scholars called it poetry. Would you last eleven hours in this?"
+  }
+ ]
+}

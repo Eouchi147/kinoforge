@@ -1,0 +1,30 @@
+{
+ "id": "rc-maya-rubber",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This rubber ball is about {3,600|three thousand six hundred} years old. That is more than {3,000|three thousand} years before Charles Goodyear."
+  },
+  {
+   "say": "It came out of a swamp in Mexico, with over a dozen more. The Olmec left them there as offerings."
+  },
+  {
+   "say": "Rubber starts as latex, the milky sap of a tree. On its own, it does not bounce well."
+  },
+  {
+   "say": "In {1999|nineteen ninety-nine}, a team at MIT tested a traditional recipe: add the juice of a morning glory vine. The sap set into tough, springy rubber."
+  },
+  {
+   "say": "Half sap, half juice gave the most bounce. Three parts sap to one of juice wore longest, good for sandal soles."
+  },
+  {
+   "say": "But in {2024|twenty twenty-four}, a team studied {14|fourteen} of the oldest balls. X-rays showed strips of rubber, wound up like wool. They found no trace of the vine, though it may have washed out."
+  },
+  {
+   "say": "So, did the Olmec have the recipe? Mixed record. The rubber is that old. The recipe may not be."
+  },
+  {
+   "say": "Somebody looked at a tree and saw a ball. Clever chemistry, or a lucky spill? Your guess."
+  }
+ ]
+}

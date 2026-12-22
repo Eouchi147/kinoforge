@@ -1,0 +1,30 @@
+{
+ "id": "rc-pythagoras-cup",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This wine cup has a pillar in the middle and a hole through its foot. Yet it holds wine. What is it?"
+  },
+  {
+   "say": "Is it A, a strainer for the dregs? B, a trap for greedy drinkers? Or C, a cup for pouring wine to the gods? Pick one."
+  },
+  {
+   "say": "It is B. Fill it too full, and the whole cup empties into your lap."
+  },
+  {
+   "say": "The pillar hides a bent tube, a siphon. Once the wine tops the bend, it drains the whole cup, not just the extra."
+  },
+  {
+   "say": "Hero of Alexandria described the trick, probably in the first century. In {2012|twenty twelve}, archaeologists in Croatia found a Roman silver one, over {1,600|sixteen hundred} years old."
+  },
+  {
+   "say": "At its centre sits Tantalus, reaching for a drink that runs away."
+  },
+  {
+   "say": "So, is the greedy cup truly ancient? Established. It is sold as the cup of Pythagoras, but no evidence links it to him."
+  },
+  {
+   "say": "The same trick flushes many toilets today. Who would you hand this cup to?"
+  }
+ ]
+}

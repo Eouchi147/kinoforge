@@ -1,0 +1,33 @@
+{
+ "id": "rc-delhi-iron-pillar",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This iron pillar has stood outdoors for about {1,600|sixteen hundred} years. It should have rusted away. It hasn't."
+  },
+  {
+   "say": "It stands in Delhi: {7|seven} metres of iron, over {6|six} tonnes. Its inscription praises a king called Chandra, around the year {400|four hundred}."
+  },
+  {
+   "say": "It was not cast. Smiths hammered it together, hot, from lumps of about {20|twenty} kilos."
+  },
+  {
+   "say": "Many guessed at a lost super metal. Then an Indian metallurgist studied the rust itself."
+  },
+  {
+   "say": "Here is the surprise: the pillar does rust. But its iron is rich in phosphorus, at least {5|five} times as much as modern iron."
+  },
+  {
+   "say": "So the rust does not flake off. It settles into a thin, tight film that seals the metal."
+  },
+  {
+   "say": "After {1,600|sixteen hundred} years, that film is about a twentieth of a millimetre thick. And the phosphorus is there because the smiths smelted without limestone."
+  },
+  {
+   "say": "So, does its own rust protect it? Strong evidence. A lost super metal? No."
+  },
+  {
+   "say": "The best rust protection in history turned out to be rust. What do we build today that will last {1,600|sixteen hundred} years?"
+  }
+ ]
+}

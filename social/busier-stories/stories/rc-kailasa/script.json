@@ -1,0 +1,33 @@
+{
+ "id": "rc-kailasa",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This temple is {32|thirty-two} metres tall. And nobody laid a single block to build it. It is one piece of rock."
+  },
+  {
+   "say": "This is Kailasa, at Ellora in India, cut in the eighth century. Royal records credit King Krishna the First."
+  },
+  {
+   "say": "The builders started on top of a basalt cliff. First, three trenches, cut straight down, leaving an island of rock in the middle."
+  },
+  {
+   "say": "Then they carved that island from the roof down. Towers first. Then halls, stairs and elephants. Last of all, the floor."
+  },
+  {
+   "say": "Work downward, and you need no scaffolding. You also get no second chances. Nobody can put rock back."
+  },
+  {
+   "say": "You will read that {200,000|two hundred thousand} tonnes of rock came out. That number is everywhere, usually with no source."
+  },
+  {
+   "say": "One Indian archaeologist did the sums. His estimate: {250|two hundred and fifty} workers, about five and a half years."
+  },
+  {
+   "say": "So, one rock, carved from the top down? Established."
+  },
+  {
+   "say": "Legend says a queen swore to fast until she saw the spire. So the architect began with the spire. Where would you have started?"
+  }
+ ]
+}

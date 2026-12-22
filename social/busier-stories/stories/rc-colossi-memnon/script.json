@@ -1,0 +1,33 @@
+{
+ "id": "rc-colossi-memnon",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For two centuries, a broken statue in Egypt made a sound at sunrise. Tourists carved what they heard on its legs."
+  },
+  {
+   "say": "Two seated giants near Luxor, about {18|eighteen} metres tall, showing the pharaoh Amenhotep the Third."
+  },
+  {
+   "say": "Around {27|twenty-seven} BCE, an earthquake seems to have broken one at the waist. After that, at dawn, it made a noise."
+  },
+  {
+   "say": "The geographer Strabo heard a slight blow, and suspected a trick. A later traveller heard a lyre string snapping."
+  },
+  {
+   "say": "The Greeks called it Memnon, a hero greeting his mother, the Dawn. Visitors left {107|a hundred and seven} inscriptions. One came with the emperor Hadrian."
+  },
+  {
+   "say": "The likely cause: morning sun on cracked, damp stone. It warmed, it dried, it creaked."
+  },
+  {
+   "say": "Then, around the year {200|two hundred}, the voice stopped. The Romans had rebuilt it in blocks. Tradition credits the emperor Septimius Severus."
+  },
+  {
+   "say": "So, did a statue really sing at dawn? Strong evidence. Too many people wrote it down. The cause is only plausible."
+  },
+  {
+   "say": "Somebody fixed it, and it never spoke again. Would you have repaired it, or kept the song?"
+  }
+ ]
+}

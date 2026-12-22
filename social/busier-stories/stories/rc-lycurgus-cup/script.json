@@ -1,0 +1,30 @@
+{
+ "id": "rc-lycurgus-cup",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This Roman cup is green. Put a light inside it, and it turns red."
+  },
+  {
+   "say": "The Lycurgus Cup, in the British Museum, is about {1,700|seventeen hundred} years old. On it, a king is trapped in a vine. And for a long time, nobody could explain the colours."
+  },
+  {
+   "say": "In {1990|nineteen ninety}, an electron microscope found the answer: specks of silver and gold in the glass, each about {70|seventy} nanometres across. Less than a thousandth of a grain of salt."
+  },
+  {
+   "say": "Light bouncing off the specks looks green. Light passing through them comes out red."
+  },
+  {
+   "say": "And it took almost nothing: a few hundred parts per million of silver, about {40|forty} of gold."
+  },
+  {
+   "say": "Skill, or luck? One researcher calls it an amazing feat. But only a few broken pieces like it survive, and their colours differ."
+  },
+  {
+   "say": "So, gold and silver nanoparticles in Roman glass? Established. Whether the makers could do it twice, nobody knows."
+  },
+  {
+   "say": "Seventeen centuries before the word nanotechnology, somebody made this, and carved a king into it. Lucky accident, or lost skill? Which do you think?"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-djoser-hydraulic",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Djoser": "Joser",
+    "Saqqara": "Sakkara"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Djoser": "Joser",
+    "Saqqara": "Sakkara"
+   }
+  }
+ ]
+}

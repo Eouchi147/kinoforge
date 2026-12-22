@@ -1,0 +1,33 @@
+{
+ "id": "rc-aeolipile",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The first steam engine on record is nearly {2,000|two thousand} years old. As far as we know, it never did a day's work."
+  },
+  {
+   "say": "Hero of Alexandria described it in Roman Egypt, probably in the first century. A ball that spins on steam."
+  },
+  {
+   "say": "One. A covered cauldron of water boils over a fire."
+  },
+  {
+   "say": "Two. Steam climbs a pipe into a hollow ball that is free to turn."
+  },
+  {
+   "say": "Three. Two bent nozzles point opposite ways. Steam shoots out, and the ball whirls round."
+  },
+  {
+   "say": "We have his description, and models built from it work. Britain's Science Museum holds one made in {1914|nineteen fourteen}."
+  },
+  {
+   "say": "Why no Roman steam age? The ball wastes most of its heat and drives nothing. The engines that finally worked needed pistons, round cylinders and strong boilers."
+  },
+  {
+   "say": "So, did the ancient world have a steam engine? Mixed record. Steam made it spin. Nothing shows it ever did work."
+  },
+  {
+   "say": "The first engine to pay its way pumped water from a coal mine in {1712|seventeen twelve}. What would you have connected Hero's ball to?"
+  }
+ ]
+}

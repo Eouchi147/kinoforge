@@ -1,0 +1,33 @@
+{
+ "id": "rc-damascus-steel",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Legend says this steel could slice a falling silk scarf. Then, around {1750|seventeen fifty}, the recipe stopped working."
+  },
+  {
+   "say": "Damascus steel: sword blades with a pattern like flowing water, forged in the Middle East from cakes of Indian steel called wootz."
+  },
+  {
+   "say": "The pattern is not paint. It is bands of hard carbide, inside the metal."
+  },
+  {
+   "say": "In {2006|two thousand and six}, a German team reported carbon nanotubes in a seventeenth century blade. Other scientists doubt it."
+  },
+  {
+   "say": "A metallurgist and a bladesmith took the slow road. For about {10|ten} years, they forged test blades. The pattern came back."
+  },
+  {
+   "say": "The key was a trace of vanadium in the iron: as little as {40|forty} parts per million. An ingot with it looks exactly like one without."
+  },
+  {
+   "say": "Their idea is simple. The right ore ran out. The smiths did everything as before, and it failed."
+  },
+  {
+   "say": "Has the lost recipe been worked out? Strong evidence. Better than modern steel? No. That part is legend."
+  },
+  {
+   "say": "They knew every step, and never knew the one thing that mattered. Which lost craft would you bring back?"
+  }
+ ]
+}
