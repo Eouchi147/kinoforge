@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-nuclear-war-v2-p10",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In {1972|nineteen seventy-two}, a factory in France was checking uranium from Oklo, a mine in Gabon. And some of the uranium was missing."
+  },
+  {
+   "say": "In every rock on Earth, about seven uranium atoms in a thousand are the kind that splits easily. At Oklo there were fewer. As if somebody had already used them."
+  },
+  {
+   "say": "There is only one way to use them up. This mine had already been a nuclear reactor. Two billion years ago."
+  },
+  {
+   "say": "Two billion years ago, there were no animals. No plants. The cleverest thing on Earth was slime. So who built it?"
+  },
+  {
+   "say": "Nobody. Uranium was richer then, about as rich as the fuel in a modern reactor. All it needed was water, seeping into the rock, to slow the atoms' tiny bullets down."
+  },
+  {
+   "say": "And it switched itself on. Half an hour of heat, until the water boiled away. Then two and a half hours of rest. Then on again. It ran like that for more than a hundred thousand years."
+  }
+ ]
+}
