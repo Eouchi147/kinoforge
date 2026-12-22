@@ -1,0 +1,30 @@
+{
+ "id": "rc-benin-walls",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Have you heard of the walls of Benin? In {1974|nineteen seventy-four}, they went into the Guinness book as the largest earthworks ever made before machines."
+  },
+  {
+   "say": "They stand in southern Nigeria. Not one wall, but a giant web: ditches and banks around a royal city and hundreds of villages."
+  },
+  {
+   "say": "At the city, from the bottom of the ditch to the top of the bank, it was about {17|seventeen} metres. A building of five floors."
+  },
+  {
+   "say": "Then comes the famous number. One archaeologist, Patrick Darling, walked the forest for years. His guess for all of it: {16,000|sixteen thousand} kilometres."
+  },
+  {
+   "say": "But that is a guess, from the parts he measured. Other experts, like the Metropolitan Museum, say about {1,200|twelve hundred}."
+  },
+  {
+   "say": "And beating the Great Wall? That depends on how you measure both of them."
+  },
+  {
+   "say": "So the length has a mixed record. The achievement does not. All that earth was moved by hand."
+  },
+  {
+   "say": "Much of it has been lost since the nineteen sixties, to houses and roads. Did they teach you this at school?"
+  }
+ ]
+}

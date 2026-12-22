@@ -1,0 +1,21 @@
+{
+ "story": "rc-lalibela",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Lalibela": "Lah-lee-beh-lah"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Lalibela": "Lah-lee-beh-lah"
+   }
+  }
+ ]
+}

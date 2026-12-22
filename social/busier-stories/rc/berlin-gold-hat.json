@@ -1,0 +1,23 @@
+{
+ "story": "rc-berlin-gold-hat",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Wilfried": "Vil-freed",
+    "Menghin": "Men-geen"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Wilfried": "Vil-freed",
+    "Menghin": "Men-geen"
+   }
+  }
+ ]
+}

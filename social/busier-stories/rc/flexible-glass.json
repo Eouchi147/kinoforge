@@ -1,0 +1,25 @@
+{
+ "story": "rc-flexible-glass",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Tiberius": "Tie-beer-ee-us",
+    "Petronius": "Peh-tro-nee-us",
+    "Pliny": "Plinny"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Tiberius": "Tie-beer-ee-us",
+    "Petronius": "Peh-tro-nee-us",
+    "Pliny": "Plinny"
+   }
+  }
+ ]
+}

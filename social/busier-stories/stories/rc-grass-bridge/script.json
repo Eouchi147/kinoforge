@@ -1,0 +1,30 @@
+{
+ "id": "rc-grass-bridge",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Every June, in Peru, people cut down their own bridge, and let it fall into the river. Then they weave a new one. Out of grass."
+  },
+  {
+   "say": "This is the Q'eswachaka bridge. It hangs across the Apurímac canyon, about {30|thirty} metres from side to side."
+  },
+  {
+   "say": "One. Every family brings its share of thin rope, twisted by hand from mountain grass."
+  },
+  {
+   "say": "Two. Thin ropes become thick ropes. Thick ropes are braided into six giant cables, as thick as your thigh."
+  },
+  {
+   "say": "Three. The cables are pulled across, and tied to old stone bases. Four make the floor. Two are the handrails. Then the sides are woven in."
+  },
+  {
+   "say": "Four communities. Three days. And on the last day, a party."
+  },
+  {
+   "say": "Has it been done this way since the Incas? Established, for about five centuries. In {2021|twenty twenty-one}, after a year without repairs, it fell. They wove it again."
+  },
+  {
+   "say": "Steel bridges are built to last. This one is built to be made again. Which one is stronger?"
+  }
+ ]
+}

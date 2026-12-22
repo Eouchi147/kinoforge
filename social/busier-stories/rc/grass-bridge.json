@@ -1,0 +1,25 @@
+{
+ "story": "rc-grass-bridge",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Q'eswachaka": "Kess-wah-chah-kah",
+    "Apurímac": "Ah-poo-ree-mack",
+    "Incas": "Ink-uhs"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Q'eswachaka": "Kess-wah-chah-kah",
+    "Apurímac": "Ah-poo-ree-mack",
+    "Incas": "Ink-uhs"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-roman-odometer",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Vitruvius": "Vih-troo-vee-us",
+    "Leonardo": "Lee-oh-nar-doh"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Vitruvius": "Vih-troo-vee-us",
+    "Leonardo": "Lee-oh-nar-doh"
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "story": "rc-chand-baori",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Chand": "Chahnd",
+    "Baori": "Bow-ree",
+    "Rajasthan": "Rah-juh-stahn"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Chand": "Chahnd",
+    "Baori": "Bow-ree",
+    "Rajasthan": "Rah-juh-stahn"
+   }
+  }
+ ]
+}

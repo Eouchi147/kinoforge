@@ -1,0 +1,30 @@
+{
+ "id": "rc-berlin-gold-hat",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is a real hat. It is made of gold, it is three thousand years old, and it may be a calendar."
+  },
+  {
+   "say": "The Berlin Gold Hat. About {74|seventy-four} centimetres tall. One sheet of gold, hammered thin, without a single seam."
+  },
+  {
+   "say": "Only four like it are known, from Germany and France. And nobody knows where this one was buried. A museum bought it from a dealer in {1996|nineteen ninety-six}."
+  },
+  {
+   "say": "Look closer. {21|twenty-one} bands of circles, stamped in rows. Little suns. Crescent moons. Even an eye shape."
+  },
+  {
+   "say": "One archaeologist, Wilfried Menghin, started counting. He found numbers that match the days of the Sun and the Moon, month after month."
+  },
+  {
+   "say": "Why count both? A year of moons is eleven days too short. To keep the seasons in place, someone has to do the sums."
+  },
+  {
+   "say": "So, a calendar you can wear? Plausible. The counts fit. But when you count enough circles, something always fits."
+  },
+  {
+   "say": "Picture it at sunrise, on the head of whoever knew what day it was. Priest, king, or show-off. Who wore it?"
+  }
+ ]
+}

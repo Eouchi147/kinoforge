@@ -1,0 +1,30 @@
+{
+ "id": "rc-parthenon-blue",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Parthenon sculptures look white. Now shine a red light on them, and look with a special camera. They glow."
+  },
+  {
+   "say": "What you are seeing is Egyptian blue. The Egyptians cooked it from sand, lime and copper, more than four thousand years ago."
+  },
+  {
+   "say": "It has a strange habit. Give it visible light, and it gives back infrared, a light your eyes cannot see. A camera can."
+  },
+  {
+   "say": "So in the British Museum, a scientist called Giovanni Verri pointed a camera at the marble."
+  },
+  {
+   "say": "Tiny bright dots. On a belt. On a robe. On the sea around the sun god. He found the blue on eleven figures from the front and back of the temple."
+  },
+  {
+   "say": "Purple and white too. The carvers even left some stone rough, so it would look like wool, or skin."
+  },
+  {
+   "say": "So were they painted? Established. How bright they looked, nobody can say."
+  },
+  {
+   "say": "For two hundred years, we built white banks and white museums to copy them. Would you paint the Parthenon again?"
+  }
+ ]
+}

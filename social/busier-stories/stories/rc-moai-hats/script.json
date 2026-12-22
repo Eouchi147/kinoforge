@@ -1,0 +1,30 @@
+{
+ "id": "rc-moai-hats",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Some statues on Easter Island wear a red stone hat. The biggest weighs about twelve tonnes. So how did it get up there?"
+  },
+  {
+   "say": "The hats are called pukao. They were cut from soft red rock, in a different quarry, far from the statues."
+  },
+  {
+   "say": "First, the road. The hat is a cylinder. So they rolled it."
+  },
+  {
+   "say": "Then the hard part: up. One team thinks they built a ramp of earth and stones, right up to the head."
+  },
+  {
+   "say": "Now the trick. Tie a rope at the top, pass it under the hat, and bring it back up. Pull. The hat rolls, and you lift only half its weight."
+  },
+  {
+   "say": "Sailors call this parbuckling. In {2013|twenty thirteen}, it turned a sunken cruise ship upright."
+  },
+  {
+   "say": "By the team's sums, about fifteen people could do it. And one hat still lies at the foot of a slope."
+  },
+  {
+   "say": "Is that how they did it? Plausible. It fits the clues, but nobody has seen the rope. How would you do it?"
+  }
+ ]
+}

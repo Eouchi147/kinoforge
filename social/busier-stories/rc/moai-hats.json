@@ -1,0 +1,25 @@
+{
+ "story": "rc-moai-hats",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "pukao": "poo-cow",
+    "moai": "mo-eye",
+    "parbuckling": "par-buckling"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "pukao": "poo-cow",
+    "moai": "mo-eye",
+    "parbuckling": "par-buckling"
+   }
+  }
+ ]
+}

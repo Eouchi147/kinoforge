@@ -1,0 +1,30 @@
+{
+ "id": "rc-mexico-wheels",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "You may have heard that ancient America never invented the wheel. So what is this dog doing on four of them?"
+  },
+  {
+   "say": "It is made of clay. It comes from Veracruz, in Mexico, and it is more than a thousand years old."
+  },
+  {
+   "say": "Axles through the feet. Four round wheels. It rolls. And it is not alone: archaeologists have found dogs, deer and jaguars."
+  },
+  {
+   "say": "So they had the idea. Then why no carts? Start with who would pull one. No horses, no oxen. Their biggest farm animals were dogs and turkeys."
+  },
+  {
+   "say": "Then look at the ground. Mountains. Forest. Swamp. A porter with a good pack goes where a cart gets stuck."
+  },
+  {
+   "say": "And maybe they were never toys. Some were buried in special offerings, under mounds. A little animal that moves by itself might have been sacred."
+  },
+  {
+   "say": "Did they know the wheel? Established. Why they never made it bigger is still an open argument."
+  },
+  {
+   "say": "An invention is only as good as the place it lands in. What do we have today that we only use as a toy?"
+  }
+ ]
+}

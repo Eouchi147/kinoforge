@@ -1,0 +1,30 @@
+{
+ "id": "rc-lalibela",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Every church you know was built from the ground up. This one was made from the roof down. Out of one rock."
+  },
+  {
+   "say": "Lalibela, in the mountains of Ethiopia. Eleven churches, and nobody carried in a single block."
+  },
+  {
+   "say": "One. They drew the shape on the bare rock, and dug a deep trench all around it. A giant block was left standing."
+  },
+  {
+   "say": "Two. They carved the block from the top. Roof first. Then windows. Then the door. The floor came last."
+  },
+  {
+   "say": "Three. They went in, and hollowed it out: pillars, arches and all. One wrong blow, and there is no spare stone."
+  },
+  {
+   "say": "They thought of the rain too. Roofs that slope. Drains cut in the rock."
+  },
+  {
+   "say": "Tradition says King Lalibela did it in {24|twenty-four} years, about eight hundred years ago. Angels worked the night shift."
+  },
+  {
+   "say": "Carved from solid rock? Established. In how many years, scholars still argue. People pray there today. Could you build something you can never undo?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-flexible-glass",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A man shows the emperor a glass bowl. Then he throws it on the floor. It does not break. Soon after, he is dead."
+  },
+  {
+   "say": "So goes the story, told in Rome about the emperor Tiberius, two thousand years ago."
+  },
+  {
+   "say": "The bowl has a dent, like a metal pot. The man takes a small hammer, taps it, and the dent is gone."
+  },
+  {
+   "say": "Tiberius asks one question. Does anyone else know how to make this? No, says the man, proudly. Only me."
+  },
+  {
+   "say": "So the emperor has his head cut off. If this got out, he says, gold would be worth no more than mud."
+  },
+  {
+   "say": "Did it happen? Petronius tells it in a comic novel. Pliny repeats it, and adds that it was more often told than true."
+  },
+  {
+   "say": "No bowl. No recipe. No piece of glass that bends. As history, it stays an open question, and most experts smile at it."
+  },
+  {
+   "say": "Today your phone has glass that bends. If you invented something that could ruin the rich, who would you show first?"
+  }
+ ]
+}

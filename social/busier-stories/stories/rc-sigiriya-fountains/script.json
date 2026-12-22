@@ -1,0 +1,30 @@
+{
+ "id": "rc-sigiriya-fountains",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "These fountains were built {1,500|fifteen hundred} years ago. When it rains hard, they still switch on. No pump. No power."
+  },
+  {
+   "say": "Sigiriya, Sri Lanka. A king called Kasyapa put his palace on top of a rock almost two hundred metres high. At the bottom, he made a water garden."
+  },
+  {
+   "say": "One. A pool, a little higher than the garden. Only a little."
+  },
+  {
+   "say": "Two. Pipes of baked clay, hidden under the ground, all the way to the fountain."
+  },
+  {
+   "say": "Three. A small chamber, with a stone lid. And in the lid, a ring of tiny holes."
+  },
+  {
+   "say": "Water always tries to climb back to the height it came from. So it runs down the pipe, fills the chamber, and jumps out of the holes."
+  },
+  {
+   "say": "Do they still work? Established. In the rainy season, visitors see them jump. Not high: about as tall as your hand is wide."
+  },
+  {
+   "say": "The king lost his kingdom after eighteen years. His fountains kept playing. What do you own that will still work in fifteen hundred years?"
+  }
+ ]
+}

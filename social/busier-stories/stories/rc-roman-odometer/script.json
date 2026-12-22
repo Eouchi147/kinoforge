@@ -1,0 +1,30 @@
+{
+ "id": "rc-roman-odometer",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Your car counts the miles. So did a Roman cart. With pebbles."
+  },
+  {
+   "say": "The engineer Vitruvius wrote down the design about two thousand years ago. It is simple, and it is brilliant."
+  },
+  {
+   "say": "One. The wheel is four Roman feet across. Four hundred turns make exactly one Roman mile."
+  },
+  {
+   "say": "Two. On the axle is a single peg. Each turn, it pushes a big gear along by one tooth. That gear has four hundred teeth."
+  },
+  {
+   "say": "Three. So after one mile, the big gear has gone round once. It nudges the next wheel, a hole lines up, and a pebble drops into a bronze box. Clack."
+  },
+  {
+   "say": "At the end of the day, open the box and count. That is how far you came."
+  },
+  {
+   "say": "Leonardo da Vinci tried to make it work, and could not. But in {1981|nineteen eighty-one}, a Dutch engineer built one, with pointed teeth. It worked."
+  },
+  {
+   "say": "Did a Roman ever ride in it? Plausible. We have the words, but no cart. How many pebbles was your trip today?"
+  }
+ ]
+}

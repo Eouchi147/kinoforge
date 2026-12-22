@@ -1,0 +1,27 @@
+{
+ "story": "rc-maya-blue",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Chichén": "Chee-chen",
+    "Itzá": "Eet-sah",
+    "Chaak": "Chahk",
+    "Maya": "My-uh"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Chichén": "Chee-chen",
+    "Itzá": "Eet-sah",
+    "Chaak": "Chahk",
+    "Maya": "My-uh"
+   }
+  }
+ ]
+}
