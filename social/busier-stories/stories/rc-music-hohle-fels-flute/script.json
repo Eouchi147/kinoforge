@@ -1,0 +1,33 @@
+{
+ "id": "rc-music-hohle-fels-flute",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Five finger holes, cut with stone tools, at least {35,000|thirty-five thousand} years ago. This is a flute."
+  },
+  {
+   "say": "It came out of Hohle Fels, a cave in southern Germany, in {2008|two thousand and eight}. In {12|twelve} pieces. Together, nearly {22|twenty-two} centimetres, thin as a pencil."
+  },
+  {
+   "say": "But what is it made of? Is it A, a reed? B, the wing bone of a vulture? Or C, mammoth tusk?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. The wing bone of a griffon vulture. Thin, light, and already hollow."
+  },
+  {
+   "say": "If you said C, you were close. The same cave held scraps of flutes carved from mammoth ivory. Far harder: a tusk is solid."
+  },
+  {
+   "say": "And {70|seventy} centimetres away lay a tiny carved figure of a woman. Art and music, in one corner of one cave."
+  },
+  {
+   "say": "So, one of the oldest instruments we know? Strong evidence. The very oldest? Not settled. Flutes from a cave nearby may be older still."
+  },
+  {
+   "say": "Nobody knows the tune. But somebody sat in that cave, with a vulture's wing, and played. What was the first instrument you ever played?"
+  }
+ ]
+}

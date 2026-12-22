@@ -1,0 +1,23 @@
+{
+ "story": "rc-menu-thermopolium",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "thermopolium": "thermo polium",
+    "Apicius": "Apikius"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "thermopolium": "thermo polium",
+    "Apicius": "Apikius"
+   }
+  }
+ ]
+}

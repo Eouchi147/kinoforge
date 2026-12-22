@@ -1,0 +1,36 @@
+{
+ "id": "rc-cure-egypt-pregnancy-test",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is a pregnancy test. It is more than {3,000|three thousand} years old, and it runs on barley and wheat."
+  },
+  {
+   "say": "The recipe is on an Egyptian papyrus, now in Berlin. Take two bags of grain. Each day, the woman waters both with her urine."
+  },
+  {
+   "say": "If the grain grows, she is pregnant. If nothing grows, she is not. And which bag grows tells you: boy or girl."
+  },
+  {
+   "say": "Would it work? A, never. B, no better than a coin. Or C, seven times in ten."
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. In {1963|nineteen sixty-three}, three researchers tried it. For men, and for women not pregnant, nothing grew."
+  },
+  {
+   "say": "Then {40|forty} pregnant women. For {28|twenty-eight} of them, the seeds sprouted. Seventy per cent."
+  },
+  {
+   "say": "For the other {12|twelve}, bare soil. So green meant yes, but bare proved nothing. And boy or girl? Right {19|nineteen} times in {40|forty}. Toss a coin."
+  },
+  {
+   "say": "An ancient test that works? Mixed record. Half of it was clever. Half was luck."
+  },
+  {
+   "say": "German folklore still had it in {1699|sixteen ninety-nine}. Which old wives' tale does your family swear by?"
+  }
+ ]
+}

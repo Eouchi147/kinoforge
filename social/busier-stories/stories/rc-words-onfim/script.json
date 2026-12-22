@@ -1,0 +1,33 @@
+{
+ "id": "rc-words-onfim",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A rider on a horse, spearing an enemy. This drawing is more than {750|seven hundred and fifty} years old. Who made it?"
+  },
+  {
+   "say": "It is on birch bark, dug from the wet ground of Novgorod, in Russia. A name is written beside the rider."
+  },
+  {
+   "say": "Is it A, a monk? B, a soldier? Or C, a seven year old?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. The name says Onfim. He was about six or seven, and this is his schoolwork. He was meant to be practising letters."
+  },
+  {
+   "say": "Seventeen of his pieces are known, from around {1260|twelve sixty}. The alphabet. Lines from the psalms. Then the lesson drifts: people with hands like rakes, three fingers, or eight."
+  },
+  {
+   "say": "On one sheet, a beast with a curly tail says: I am a wild beast. And beside it: greetings from Onfim to Danilo."
+  },
+  {
+   "say": "Children doodling on their schoolwork, in the Middle Ages? Established. Novgorod's wet soil has kept more than a thousand birch bark letters."
+  },
+  {
+   "say": "Thousands more may still be in the ground. One could be Danilo's reply. What did you draw in your schoolbooks?"
+  }
+ ]
+}

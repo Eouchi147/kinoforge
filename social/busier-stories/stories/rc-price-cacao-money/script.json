@@ -1,0 +1,33 @@
+{
+ "id": "rc-price-cacao-money",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is fake money. A cacao bean, emptied out, and refilled with something like chalk."
+  },
+  {
+   "say": "In Mexico, the beans we make chocolate from were small change. And a price list survives from Tlaxcala, in {1545|fifteen forty-five}."
+  },
+  {
+   "say": "One bean buys a large tomato. Three beans, a turkey egg. Thirty, a small rabbit. So what about a good turkey hen? A, forty beans. B, one hundred. Or C, three hundred?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. One hundred. But only if your beans were full. Shrunken ones? {120|a hundred and twenty}. And three hundred bought you the turkey cock."
+  },
+  {
+   "say": "Where there is money, there are forgers. The Florentine Codex describes the crooked cacao seller. His recipe: amaranth dough, wax, and avocado stones."
+  },
+  {
+   "say": "Some fakes were so good that in {1537|fifteen thirty-seven}, the viceroy sent samples to the king of Spain."
+  },
+  {
+   "say": "Forged chocolate money: Established. Real beans still worked as small change in the early {1800s|eighteen hundreds}."
+  },
+  {
+   "say": "So, money did grow on trees. You have a hundred beans. One turkey, or a hundred tomatoes?"
+  }
+ ]
+}

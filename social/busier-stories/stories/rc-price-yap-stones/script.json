@@ -1,0 +1,33 @@
+{
+ "id": "rc-price-yap-stones",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The biggest money on Earth is a stone disc, {3.6|three point six} metres across. It weighs about four tonnes."
+  },
+  {
+   "say": "It is a rai, the stone money of Yap, in the Pacific. Islanders cut the discs on Palau, {400|four hundred} kilometres away, and brought them home by sea."
+  },
+  {
+   "say": "So how do you pay with it? A, roll it to the seller. B, break a piece off. Or C, leave it where it is?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Leave it. Everyone simply agrees the stone has a new owner."
+  },
+  {
+   "say": "One stone sank in a storm on the way home. Nobody saw it again. It still counted: everyone agreed it was down there."
+  },
+  {
+   "say": "And when German officials wanted the roads mended, they painted black crosses on the best stones. A fine. The roads got mended."
+  },
+  {
+   "say": "Money you never move? Established. William Furness wrote it down in {1910|nineteen ten}, and stones still change hands today."
+  },
+  {
+   "say": "Before you laugh: when did you last see your own money? Is a number in a bank more real than a stone under the sea?"
+  }
+ ]
+}

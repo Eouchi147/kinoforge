@@ -1,0 +1,21 @@
+{
+ "story": "rc-price-yap-stones",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "a rai,": "a rye,"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "a rai,": "a rye,"
+   }
+  }
+ ]
+}

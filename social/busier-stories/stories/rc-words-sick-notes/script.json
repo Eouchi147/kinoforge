@@ -1,0 +1,33 @@
+{
+ "id": "rc-words-sick-notes",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Absent from work. Reason given: drinking with Khonsu. That excuse is more than {3,200|three thousand two hundred} years old."
+  },
+  {
+   "say": "It is on a flake of limestone, now in the British Museum: a register of forty tomb builders. Dates in black, excuses in red."
+  },
+  {
+   "say": "Two of these are really on it. Which one did I make up? A, brewing beer. B, the scorpion stung him. Or C, at a wedding."
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. No wedding. Brewing beer is there, more than once. And a man called Seba really was stung by a scorpion."
+  },
+  {
+   "say": "The top excuse is one word: ill, over a hundred times. Next: away with the boss, doing his private jobs."
+  },
+  {
+   "say": "Ten men stayed home because a wife or daughter had her period. And one man was off building his house."
+  },
+  {
+   "say": "Skipping work to brew beer, in ancient Egypt? Established. Of {280|two hundred and eighty} days on the list, only about {70|seventy} look like full working days."
+  },
+  {
+   "say": "The sick note is three thousand years old. What is the best excuse you have ever used?"
+  }
+ ]
+}

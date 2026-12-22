@@ -1,0 +1,33 @@
+{
+ "id": "rc-animals-bonn-puppy",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "About {14,000|fourteen thousand} years ago, this puppy fell badly ill. It should have been dead within three weeks."
+  },
+  {
+   "say": "In {1914|nineteen fourteen}, quarry workers near Bonn, in Germany, found its grave. It lay with a man and a woman, under blocks of basalt, dusted with red powder."
+  },
+  {
+   "say": "A vet read its teeth. Damaged lines in the enamel suggest distemper, from about {19|nineteen} weeks old."
+  },
+  {
+   "say": "So how long did it live on? Is it A, a few days, B, three weeks, or C, two months?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. About two months. The researchers say that is very unlikely without help."
+  },
+  {
+   "say": "So picture the job. Keep it warm. Wipe it clean. Bring it water. Day after day, for a puppy too sick to be any use."
+  },
+  {
+   "say": "Was it love? Plausible. The teeth suggest distemper, they do not prove it. And nobody knows how the puppy died."
+  },
+  {
+   "say": "But maybe someone sat up all night with a sick puppy, {14,000|fourteen thousand} years before you did. What is the most you have ever done for an animal?"
+  }
+ ]
+}

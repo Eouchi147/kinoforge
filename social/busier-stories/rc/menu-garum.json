@@ -1,0 +1,25 @@
+{
+ "story": "rc-menu-garum",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Apicius": "Apishus",
+    "Pliny": "Plinny",
+    "colatura": "colatoora"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Apicius": "Apishus",
+    "Pliny": "Plinny",
+    "colatura": "colatoora"
+   }
+  }
+ ]
+}

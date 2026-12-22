@@ -1,0 +1,33 @@
+{
+ "id": "rc-play-roman-dice",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Roman dice are a mess. Squashed, stretched, lopsided. And Romans gambled with them."
+  },
+  {
+   "say": "A team measured {28|twenty-eight}, dug up in the Netherlands. {24|Twenty-four} were visibly off. On the worst, one side was half as long again as another."
+  },
+  {
+   "say": "So why? Is it A, to cheat? B, nobody cared? Or C, clumsy tools?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Nobody cared. If it were cheating, the crooked dice would be a type of their own. They are not. They run from nearly square to hopeless."
+  },
+  {
+   "say": "One pattern did show up. On flat dice, the one and the six tend to sit on the big faces. So the team had students mark blank dice. On the usual layout, the six went big {63|sixty-three} times out of {72|seventy-two}."
+  },
+  {
+   "say": "Six dots need room. That is habit, not a trick. And to a Roman, the gods decided the throw."
+  },
+  {
+   "say": "So, nobody cared? Plausible. We can measure the dice. We cannot ask the makers."
+  },
+  {
+   "say": "The mathematics of chance took shape in {1654|sixteen fifty-four}. In Rome, the gods rolled. Would you bet on a wonky die?"
+  }
+ ]
+}

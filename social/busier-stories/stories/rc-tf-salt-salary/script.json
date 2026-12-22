@@ -1,0 +1,33 @@
+{
+ "id": "rc-tf-salt-salary",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "You have heard this one. Roman soldiers were paid in salt, and that is why we say salary."
+  },
+  {
+   "say": "Even old dictionaries tell a version of it. So. Roman soldiers were paid in salt: true, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. No Roman writer says it. Not one."
+  },
+  {
+   "say": "The whole case hangs on one line. Pliny the Elder wrote that salt has to do with public office and service abroad, and that is where we get the word salaries. He does not say how."
+  },
+  {
+   "say": "Army pay is on record. The historian Polybius gives a foot soldier two obols a day: coins. In salt, that would be about twenty pounds. Every single day."
+  },
+  {
+   "say": "So where did it start? Dictionaries guessed at salt money. And around the {1860s|eighteen sixties}, people began to write that soldiers were paid in salt itself."
+  },
+  {
+   "say": "Paid in salt? False. Strong evidence: nothing ancient backs it. But salary really is a salt word."
+  },
+  {
+   "say": "Two thousand years of pay days, and nobody knows what the salt was for. What is your guess?"
+  }
+ ]
+}

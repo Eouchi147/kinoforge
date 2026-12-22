@@ -1,0 +1,30 @@
+{
+ "id": "rc-cure-bald-eyesalve",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Garlic. Onion. Wine. And the bile of a cow. A thousand years ago in England, this was eye medicine."
+  },
+  {
+   "say": "The recipe is in Bald's Leechbook, a healer's handbook. Pound the garlic and onion. Add wine and bile. Leave it nine nights in a brass pot. Then, with a feather, dab it on the eye."
+  },
+  {
+   "say": "In {2015|twenty fifteen}, scientists made it, and tried it on staph, the germ behind most styes. Did it A, do nothing? B, slow the germs? Or C, kill them?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. It killed them. Fresh, the mix left about one germ in a hundred alive. After nine days: one in ten thousand, or fewer."
+  },
+  {
+   "say": "It takes the whole recipe. No ingredient did it alone. Leave out the garlic, or the wine, and it stopped working."
+  },
+  {
+   "say": "So, does it kill germs? Strong evidence, in the lab. But nobody has shown that it cures people, and it may irritate the eye. Do not try it."
+  },
+  {
+   "say": "Someone wrote this down before anyone had seen a germ. What else is waiting in an old book?"
+  }
+ ]
+}

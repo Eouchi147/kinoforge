@@ -1,0 +1,30 @@
+{
+ "id": "rc-menu-thermopolium",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A Roman snack bar, shut in a hurry in {79|seventy-nine} CE. And nobody emptied the pots."
+  },
+  {
+   "say": "Romans called it a thermopolium: a street counter for hot food and drinks, with big jars sunk into the top. Pompeii had {80|eighty}. This is the first dug out complete."
+  },
+  {
+   "say": "The counter is painted. Two ducks, hanging upside down. A rooster. A dog on a lead. So is that A, decoration? B, the owner's pets? Or C, the menu?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. The menu, most likely. Not the dog: he is the beware sign. The jars held a piece of duck bone, pig, goat, fish and land snails, sometimes in the same pot."
+  },
+  {
+   "say": "And the wine jar had crushed beans at the bottom. A Roman cookbook explains why: beans change the taste of wine, and bleach its colour."
+  },
+  {
+   "say": "So, do we know what Roman fast food was? Strong evidence. It comes from the leftovers themselves."
+  },
+  {
+   "say": "Duck, goat, snails, and wine with beans in it. Two thousand years later, you can still read the menu. What are you ordering?"
+  }
+ ]
+}

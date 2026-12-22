@@ -1,0 +1,36 @@
+{
+ "id": "rc-music-marsoulas-conch",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For more than {80|eighty} years this seashell lay forgotten in a museum. Nobody saw what it was."
+  },
+  {
+   "say": "It was dug up in {1931|nineteen thirty-one} at Marsoulas, a painted cave in the Pyrenees. {31|Thirty-one} centimetres long, about {18,000|eighteen thousand} years old."
+  },
+  {
+   "say": "So what was it for? Is it A, a cup for sharing a drink? B, an oil lamp? Or C, a horn?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A horn. But its finders chose A, a loving cup. They saw no sign of human work."
+  },
+  {
+   "say": "Then a team looked again. The tip is the toughest part, and someone had struck it off. Deeper in, a round hole, and traces of what may be glue for a mouthpiece."
+  },
+  {
+   "say": "And inside, red dots the size of fingertips, like those on the cave walls."
+  },
+  {
+   "say": "So they asked a horn player. Three notes came out, close to C, C sharp and D."
+  },
+  {
+   "say": "A horn from the Ice Age? Strong evidence. Only the mouthpiece is missing."
+  },
+  {
+   "say": "{18,000|Eighteen thousand} years of silence, ended by one breath. If you could play one tune on it, what would it be?"
+  }
+ ]
+}

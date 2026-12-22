@@ -1,0 +1,33 @@
+{
+ "id": "rc-play-ur",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is the Royal Game of Ur, about {4,600|four thousand six hundred} years old. And in one minute, you can play it."
+  },
+  {
+   "say": "Seven pieces each. First to bring them all home wins. Come on here, run up your side, then turn down the middle."
+  },
+  {
+   "say": "The middle is shared. Land on a rival, and it goes back to the start."
+  },
+  {
+   "say": "The dice are little pyramids. Count the marked tips on top: that is your move."
+  },
+  {
+   "say": "Land on a flower, and you throw again. And on the middle flower, nobody can touch you."
+  },
+  {
+   "say": "How do we know? In {177 BCE|one seventy-seven B C E}, a Babylonian scribe wrote rules on clay. Irving Finkel, of the British Museum, turned them into a game."
+  },
+  {
+   "say": "One catch: the scribe lived over two thousand years after this board. So are these the original rules? Plausible."
+  },
+  {
+   "say": "Finkel later met Ruby Daniel, from Kochi, in India, who grew up with a game very like it. They played. One win each."
+  },
+  {
+   "say": "Your turn. You threw a two. A, hit the rival? B, take the middle flower? What do you play?"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "rc-words-theon-letter",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This letter is about {1800|eighteen hundred} years old. And its writer is furious."
+  },
+  {
+   "say": "It begins: It was a fine thing of you not to take me with you to the city!"
+  },
+  {
+   "say": "So who is writing? A, a general. B, a jilted lover. Or C, a boy left at home?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A boy called Theon, writing to his father, who has sailed off without him."
+  },
+  {
+   "say": "And he has terms. If you won't take me with you to Alexandria, I won't write you a letter or speak to you or say goodbye to you."
+  },
+  {
+   "say": "Then, the demand. Send me a lyre, I implore you. If you don't, I won't eat, I won't drink. There now!"
+  },
+  {
+   "say": "The papyrus is no bigger than a postcard. It was found at Oxyrhynchus, in Egypt, in {1897|eighteen ninety-seven}. Today it is in Oxford."
+  },
+  {
+   "say": "Is it a real child's letter? Established. Did he get the lyre, or the trip? Nobody knows."
+  },
+  {
+   "say": "The hunger strike has not changed in eighteen centuries. What is the worst sulk you ever pulled?"
+  }
+ ]
+}

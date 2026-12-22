@@ -1,0 +1,36 @@
+{
+ "id": "rc-tf-vomitorium",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Rich Romans ate their fill, slipped off to a special room to be sick, and came back for more."
+  },
+  {
+   "say": "It even has a name: the vomitorium. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. The vomitorium is real. But it is a corridor, not a sick room."
+  },
+  {
+   "say": "It is the passage that lets a crowd pour into a theatre or an arena, and out again. The building does the spewing."
+  },
+  {
+   "say": "The Colosseum had {80|eighty} arches at ground level, for about {50,000|fifty thousand} people. The word turns up in Macrobius, in the fifth century."
+  },
+  {
+   "say": "In {1871|eighteen seventy-one}, a travel writer called a room in a Roman palace a vomitorium. A reviewer called that a delightful blunder. The blunder won."
+  },
+  {
+   "say": "Did some Romans overdo it? Yes. Seneca sneered that they vomit to eat, and eat to vomit. A scolding, not a floor plan."
+  },
+  {
+   "say": "A room for being sick? False. Established. No ancient writer uses the word that way."
+  },
+  {
+   "say": "So next time a stadium squeezes you out into the street, relax. You are being vomited, the Roman way. What should we check next?"
+  }
+ ]
+}

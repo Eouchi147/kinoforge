@@ -1,0 +1,33 @@
+{
+ "id": "rc-guess-chewing-gum",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A dark lump from the mud of a Danish island, {5,700|five thousand seven hundred} years old. What is it?"
+  },
+  {
+   "say": "Is it A, a pebble? B, burnt food? Or C, chewing gum?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Chewing gum. It is birch pitch: a black tar cooked from birch bark. Stone Age people used it as glue. And they chewed it."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, a team in Copenhagen searched this piece for DNA. And they found a whole human genome, at a site where no human bones have turned up."
+  },
+  {
+   "say": "The chewer was female. She probably had dark skin, dark hair and blue eyes. They named her Lola."
+  },
+  {
+   "say": "The gum kept more. Bacteria from her mouth. And DNA from hazelnuts and duck: perhaps what she had just eaten."
+  },
+  {
+   "say": "So, gum with its chewer still in it? Strong evidence. Why she chewed is open: to soften glue, to soothe a tooth, or just because."
+  },
+  {
+   "say": "No bones. No grave. Just one piece of gum, and we can guess the colour of her eyes. What would your gum say about you?"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "rc-cure-trepanation",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Someone cut a hole in this skull while its owner was alive. And the owner lived on."
+  },
+  {
+   "say": "Ancient Peru left more than {800|eight hundred} skulls like it: more than the rest of the world put together."
+  },
+  {
+   "say": "The surgeons scraped, drilled or cut, mostly with stone tools. Often right beside a fracture, from a club or a sling stone."
+  },
+  {
+   "say": "So guess. How many Inca patients lived? Is it A, one in ten? B, half? Or C, about eight in ten?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. About eight in ten. The bone tells us. If the patient lived, the cut edge healed smooth. If not, it stayed sharp."
+  },
+  {
+   "say": "It took practice. In the oldest skulls, about {40|forty} per cent lived. Later, {53|fifty-three}. Under the Inca, {75|seventy-five} to {83|eighty-three}."
+  },
+  {
+   "say": "In the American Civil War, about half of such patients died. Not a fair race: gunshots, filthy tools. But still."
+  },
+  {
+   "say": "Would it work? Strong evidence that most survived it. What it cured, bone cannot say."
+  },
+  {
+   "say": "One person had it done seven times. Seven. Would you go back for a second?"
+  }
+ ]
+}

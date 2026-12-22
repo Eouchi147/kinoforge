@@ -1,0 +1,30 @@
+{
+ "id": "rc-animals-cat-mummies-fertiliser",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1890|eighteen ninety}, a strange cargo reached Liverpool: about {180,000|a hundred and eighty thousand} mummified cats."
+  },
+  {
+   "say": "They came from Beni Hasan in Egypt, where a farm worker fell into a pit and found a cave completely filled with cats. Each was an offering to a lioness goddess, left more than two thousand years ago."
+  },
+  {
+   "say": "So what did Victorian Liverpool do with them? A, build a museum. B, spread them on fields. Or C, grind them into medicine?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Fertiliser. {19.5|Nineteen and a half} tons of cats went to auction, and sold for under four pounds a ton."
+  },
+  {
+   "say": "And the papers reported one more detail. The auctioneer had used a cat's head as his hammer."
+  },
+  {
+   "say": "Did it happen? Established. The sale is in the newspapers of {1890|eighteen ninety}, the count is their estimate, and Liverpool's museum still holds a few cats that were kept back."
+  },
+  {
+   "say": "To Egypt, each cat was a prayer. To Liverpool, it was plant food. Same cat. So who gets to decide what the past is worth?"
+  }
+ ]
+}

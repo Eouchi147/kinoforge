@@ -1,0 +1,30 @@
+{
+ "id": "rc-menu-carmona-wine",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {2019|twenty nineteen}, a family in southern Spain had builders in. Under the house was a Roman tomb, sealed for two thousand years."
+  },
+  {
+   "say": "Inside stood a glass urn, full to the brim: nearly five litres of reddish-brown liquid. At the bottom: a man's burned bones, and a gold ring."
+  },
+  {
+   "say": "So what is the liquid? A, water that seeped in. B, olive oil. Or C, wine?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Wine. The urn next to it was bone dry, so nothing leaked in. And chemists found seven compounds that local wines still have."
+  },
+  {
+   "say": "One thing was missing: an acid that old red wine leaves behind. So this was a white. Time turned it brown."
+  },
+  {
+   "say": "The oldest wine still liquid? Strong evidence. The old record, a bottle from Speyer in Germany, is three centuries younger, and no lab has confirmed what is in it."
+  },
+  {
+   "say": "The lead chemist says it is not toxic, but he said no to a glass. It sat with a dead Roman for two thousand years. His colleague took a sip: salty. Would you taste it?"
+  }
+ ]
+}

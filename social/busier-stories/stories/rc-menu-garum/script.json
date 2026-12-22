@@ -1,0 +1,33 @@
+{
+ "id": "rc-menu-garum",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Fish guts. Salt. Two or three months in the hot sun. Ancient Rome could not get enough of this sauce."
+  },
+  {
+   "say": "They called it garum. The cookbook of Apicius puts fish sauce in nearly {350|three hundred and fifty} recipes: on meat, on vegetables, even in wine."
+  },
+  {
+   "say": "And the best was no bargain. Pliny gives a price: a thousand sesterces for about six litres. A soldier earned less than that in a year."
+  },
+  {
+   "say": "So which fish was in it? Take one vat in Spain, {1,800|eighteen hundred} years old. Is it A, mackerel? B, tuna? Or C, sardine?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Sardine. The bones left in the vat were crushed to crumbs. But in {2025|twenty twenty-five}, a team read their DNA."
+  },
+  {
+   "say": "So, sardine sauce? Strong evidence, for this one vat. Elsewhere, Romans used mackerel, anchovies, even oysters."
+  },
+  {
+   "say": "Not everyone was a fan. The philosopher Seneca said it burned the stomach with its salted rot."
+  },
+  {
+   "say": "Yet in Italy you can still buy a sauce very like it: colatura, from salted anchovies. Would you put it on your dinner?"
+  }
+ ]
+}

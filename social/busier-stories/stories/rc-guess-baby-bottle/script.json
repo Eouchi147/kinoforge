@@ -1,0 +1,33 @@
+{
+ "id": "rc-guess-baby-bottle",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A clay pot that fits in a baby's hand. It has a narrow spout. Some even have little feet. What is it?"
+  },
+  {
+   "say": "Pots like this turn up across Europe, and the oldest are about seven thousand years old."
+  },
+  {
+   "say": "Is it A, an oil lamp? B, a toy? Or C, a baby bottle?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A baby bottle. For a long time that was only a guess. Others said cups for the sick."
+  },
+  {
+   "say": "Then, in {2019|twenty nineteen}, a team tested three of them, from young children's graves in Bavaria, up to three thousand years old. Soaked into the clay, they found fat."
+  },
+  {
+   "say": "It was milk fat, from an animal: a cow, a sheep, or a goat. One pot may have held a little human or pig milk too."
+  },
+  {
+   "say": "So, baby bottles? For these three, strong evidence. Three pots, three children, and animal milk in all three. Nobody had proved it before."
+  },
+  {
+   "say": "And the little feet? Some bottles are shaped like animals nobody has ever seen. Perhaps to make a small child smile. Did you get it?"
+  }
+ ]
+}
