@@ -1,0 +1,30 @@
+{
+ "id": "rc-merv",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The year is {1150|eleven fifty}. Two cities fight for the title of biggest on Earth: Merv, or Constantinople. Pick now."
+  },
+  {
+   "say": "Merv. A desert oasis on the Silk Road, in today's Turkmenistan. One visitor counted ten great libraries."
+  },
+  {
+   "say": "Constantinople. Capital of the Byzantine Empire, on the water between Europe and Asia. Today we call it Istanbul."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "Merv. In the most quoted list, by the historian Tertius Chandler, it takes the crown with {200,000|two hundred thousand} people. A few years later, Constantinople has it."
+  },
+  {
+   "say": "But nobody was counting heads. These are estimates, and other scholars crown other cities. One gives Baghdad a million people."
+  },
+  {
+   "say": "So was Merv really number one? Mixed record."
+  },
+  {
+   "say": "In {1221|twelve twenty-one} it opened its gates to the Mongols, and the city was destroyed. Most people have never heard its name. Did you get it? Be honest."
+  }
+ ]
+}

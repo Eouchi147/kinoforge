@@ -1,0 +1,30 @@
+{
+ "id": "rc-bismarck-titanic",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Two giants on the floor of the Atlantic. Which lies deeper: the Titanic, or the battleship Bismarck? Pick now."
+  },
+  {
+   "say": "The Titanic. A luxury liner, lost to an iceberg in {1912|nineteen twelve}. The most famous wreck in the world."
+  },
+  {
+   "say": "The Bismarck. Germany's giant battleship, battered by the British navy in May {1941|nineteen forty-one}. She sank west of France."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "The Bismarck. She lies at about {4,790|four thousand seven hundred and ninety} metres. The Titanic, at about {3,800|three thousand eight hundred}. That gap is three Eiffel Towers."
+  },
+  {
+   "say": "How do we know? The same man found them both. Robert Ballard searched five hundred square kilometres of seabed, and reached the Bismarck in {1989|nineteen eighty-nine}."
+  },
+  {
+   "say": "So is the Bismarck really deeper? Established. People have been down there in small submarines, and seen her."
+  },
+  {
+   "say": "The Bismarck landed on an undersea volcano, long dead, and slid down its side. She came to rest upright. Did you get it? Be honest."
+  }
+ ]
+}

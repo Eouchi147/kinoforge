@@ -1,0 +1,30 @@
+{
+ "id": "rc-rome-san-clemente",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This church in Rome stands on top of another church. And that one stands on a temple to a different god."
+  },
+  {
+   "say": "Start at street level. San Clemente, near the Colosseum, built in the {12th|twelfth} century. Now take the stairs down."
+  },
+  {
+   "say": "First layer: a whole second church, from the {4th|fourth} century, with paintings still on the walls. Around {1100|eleven hundred} they packed it with rubble, to carry the new one."
+  },
+  {
+   "say": "Next layer: a Roman house. In its underground dining room, around the year {200|two hundred}, people worshipped the god Mithras."
+  },
+  {
+   "say": "And at the bottom, about {20|twenty} metres down, the Rome that burned under Nero in the year {64|sixty-four}. Its ruins became foundations."
+  },
+  {
+   "say": "Who found all this? The head of the priory, Joseph Mullooly. In {1857|eighteen fifty-seven} he guessed the ground had once been much lower. So he dug for thirteen years, under his own church."
+  },
+  {
+   "say": "Is there really a temple of Mithras under the church? Established. The stairs are open to visitors."
+  },
+  {
+   "say": "Every age here used the last one as its floor. What do you think is under your street?"
+  }
+ ]
+}

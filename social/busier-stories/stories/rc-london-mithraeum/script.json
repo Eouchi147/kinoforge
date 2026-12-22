@@ -1,0 +1,30 @@
+{
+ "id": "rc-london-mithraeum",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Under this office block in London, about {12|twelve} metres down, lay a note that says: I owe."
+  },
+  {
+   "say": "Up here: Bloomberg's headquarters. Coffee, traffic, screens full of money."
+  },
+  {
+   "say": "Dig down. In {1954|nineteen fifty-four}, on a building site, a Roman temple to the god Mithras came to light. Today it is back in place, {7|seven} metres below the street."
+  },
+  {
+   "say": "Deeper. Below the temple runs the mud of a lost river, the Walbrook. No air gets in, so wood does not rot."
+  },
+  {
+   "say": "In that mud, from {2010|twenty ten} on, diggers found {405|four hundred and five} Roman writing tablets. The wax was gone. The scratches in the wood were not."
+  },
+  {
+   "say": "One is dated the eighth of January, {57|fifty-seven} CE. A man called Tibullus promises to pay {105|a hundred and five} denarii. Another holds the first known mention of London."
+  },
+  {
+   "say": "Britain's oldest dated document is about a debt? Established, until someone digs up an older one."
+  },
+  {
+   "say": "Romans, builders, bankers. Same spot, same worries about money. So what do you think is under your street?"
+  }
+ ]
+}

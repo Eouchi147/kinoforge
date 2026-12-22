@@ -1,0 +1,30 @@
+{
+ "id": "rc-megiddo",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This hill in Palestine is made of cities. At least {20|twenty} of them, stacked. You already know its name. Armageddon."
+  },
+  {
+   "say": "The ruins pile {21|twenty-one} metres high. On top today: grass and visitors. Nobody has lived here since about {350|three fifty} BCE."
+  },
+  {
+   "say": "Dig down. Iron Age palaces, about {2,800|two thousand eight hundred} years old, and long halls that may have been stables."
+  },
+  {
+   "say": "Deeper. A Bronze Age palace, with carvings in hippopotamus ivory. Around {3,500|thirty-five hundred} years ago, the pharaoh Thutmose the Third took this city."
+  },
+  {
+   "say": "Deeper still. A temple about {5,000|five thousand} years old, the grandest building of its time yet found in this region. People may have come here {9,000|nine thousand} years ago."
+  },
+  {
+   "say": "Archaeologists have dug here since {1903|nineteen oh three}. But the locals dug first: a shaft {35|thirty-five} metres straight down, to reach hidden water."
+  },
+  {
+   "say": "Is this where the Bible's Armageddon gets its name? Strong evidence. In Hebrew, Har Megiddo means Mount Megiddo."
+  },
+  {
+   "say": "The Book of Revelation sets its last battle here. Yet after every ending, people built again. What is under your street?"
+  }
+ ]
+}

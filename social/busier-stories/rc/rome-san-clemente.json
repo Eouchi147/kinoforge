@@ -1,0 +1,25 @@
+{
+ "story": "rc-rome-san-clemente",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Mullooly": "Mul-looly",
+    "Mithras": "Mith-rass",
+    "Clemente": "Cleh-men-teh"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Mullooly": "Mul-looly",
+    "Mithras": "Mith-rass",
+    "Clemente": "Cleh-men-teh"
+   }
+  }
+ ]
+}

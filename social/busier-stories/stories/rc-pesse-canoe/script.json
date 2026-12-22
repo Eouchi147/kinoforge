@@ -1,0 +1,30 @@
+{
+ "id": "rc-pesse-canoe",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Great Pyramid, or a little canoe from a Dutch bog. Which is older? Pick now."
+  },
+  {
+   "say": "The pyramid. A tomb for King Khufu of Egypt, in huge blocks of stone, and still standing."
+  },
+  {
+   "say": "The canoe. One pine log, hollowed out by hand, three metres long. Some critics called it a feeding trough for cows."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "The canoe. By a mile. The pyramid is about {4,600|four thousand six hundred} years old. The canoe is about {10,000|ten thousand}."
+  },
+  {
+   "say": "In {1955|nineteen fifty-five}, diggers were cutting a motorway near the village of Pesse. They dumped an odd log. A farmer, Hendrik Wanders, wheeled it home in a wheelbarrow. Dating did the rest."
+  },
+  {
+   "say": "So the canoe is older? Established. And the trough idea? In {2001|two thousand and one}, a team put an exact copy on a pond. It floated, did a lap, and came back."
+  },
+  {
+   "say": "When someone climbed into it, the Great Pyramid was about five thousand years away. Did you get it? Be honest."
+  }
+ ]
+}

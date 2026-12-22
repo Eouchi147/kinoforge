@@ -1,0 +1,23 @@
+{
+ "story": "rc-thessaloniki-metro",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Thessaloniki": "Thess-ah-loh-nee-kee",
+    "Aphrodite": "Afro-dye-tee"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Thessaloniki": "Thess-ah-loh-nee-kee",
+    "Aphrodite": "Afro-dye-tee"
+   }
+  }
+ ]
+}

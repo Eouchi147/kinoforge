@@ -1,0 +1,23 @@
+{
+ "story": "rc-pompeii-lava",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Pompeii": "Pom-pay",
+    "Vesuvius": "Veh-soo-vee-us"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Pompeii": "Pom-pay",
+    "Vesuvius": "Veh-soo-vee-us"
+   }
+  }
+ ]
+}

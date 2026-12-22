@@ -1,0 +1,30 @@
+{
+ "id": "rc-skara-brae",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Which is older: the great stones of Stonehenge, or a village on a Scottish beach? Pick now."
+  },
+  {
+   "say": "Stonehenge. A ring of giant stones on an English plain. The most famous old stones in the world, perhaps."
+  },
+  {
+   "say": "Skara Brae, in Orkney. Stone houses with stone beds, and a stone dresser facing the front door."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "The village. People settled there from about {3300|thirty-three hundred} BCE. The great stones went up around {2500|twenty-five hundred} BCE."
+  },
+  {
+   "say": "How do we know? Things that once lived, left in the village's rubbish, hold radiocarbon. It is a clock that starts when they die."
+  },
+  {
+   "say": "How sure? Strong evidence. One twist: Stonehenge began as a round ditch, about {3000|three thousand} BCE. Even that is younger than the first homes at Skara Brae."
+  },
+  {
+   "say": "In {1850|eighteen fifty}, a storm tore the grass away and there it was, furniture still in place. Did you get it right? Be honest."
+  }
+ ]
+}

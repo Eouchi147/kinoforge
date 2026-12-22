@@ -1,0 +1,30 @@
+{
+ "id": "rc-pompeii-lava",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Three facts about Pompeii. One is false. Spot it before the clock runs out."
+  },
+  {
+   "say": "One. This Roman town had about {80|eighty} snack bars. On the menu: duck, goat, fish and snails."
+  },
+  {
+   "say": "Two. When Vesuvius erupted, rivers of lava buried the city."
+  },
+  {
+   "say": "Three. Plenty of people got out alive. We even know some of their names."
+  },
+  {
+   "say": "So, which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The lava. What buried Pompeii was falling rock and ash. Then came the killer: waves of hot gas and ash, racing down the mountain."
+  },
+  {
+   "say": "The snack bars are there to count. And the survivors? Strong evidence. Historian Steven Tuck searched other towns for names known only from Pompeii and its neighbour. He traced over {200|two hundred} people."
+  },
+  {
+   "say": "About {1,300|thirteen hundred} bodies have been found. Many more people simply walked away, and opened a new door somewhere else. Did the lava fool you?"
+  }
+ ]
+}

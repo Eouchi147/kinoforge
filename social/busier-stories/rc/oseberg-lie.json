@@ -1,0 +1,21 @@
+{
+ "story": "rc-oseberg-lie",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Oseberg": "Oh-seh-berg"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Oseberg": "Oh-seh-berg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-oseberg-lie",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Three Viking facts. One of them is false. Can you spot it?"
+  },
+  {
+   "say": "One. The great Viking ship grave at Oseberg held no warrior king. It held two women."
+  },
+  {
+   "say": "Two. We know the season they were buried: autumn, in the year {834|eight thirty-four}."
+  },
+  {
+   "say": "Three. Viking warriors rode into battle in helmets with horns."
+  },
+  {
+   "say": "Which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The horns. Not one horned helmet has turned up from the Viking Age. The only preserved helmet, from a warrior's grave in Norway, has none."
+  },
+  {
+   "say": "Oseberg is in Norway. The wood of the grave chamber gave the date. The bones gave the women. One was about {80|eighty}, the other over {50|fifty}."
+  },
+  {
+   "say": "No horns on Viking helmets? Strong evidence. Horned figures do appear in their art. But no text from the time puts horns on a warrior."
+  },
+  {
+   "say": "They went with {14|fourteen} horses, a cart and four sleighs. Who they were, nobody knows. Did the horns fool you?"
+  }
+ ]
+}

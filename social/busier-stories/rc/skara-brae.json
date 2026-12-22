@@ -1,0 +1,23 @@
+{
+ "story": "rc-skara-brae",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Skara Brae": "Skarra Bray",
+    "Orkney": "Awk-nee"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Skara Brae": "Skarra Bray",
+    "Orkney": "Awk-nee"
+   }
+  }
+ ]
+}

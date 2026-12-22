@@ -1,0 +1,33 @@
+{
+ "id": "rc-queen-annes-revenge",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Three facts about Blackbeard's ship. One of them is false. Can you spot it?"
+  },
+  {
+   "say": "Fact one. On board was a syringe for squirting mercury into the last place a sailor wants it."
+  },
+  {
+   "say": "Fact two. Divers found his treasure on the wreck: chests packed with gold coins."
+  },
+  {
+   "say": "Fact three. Pages from a book about a voyage around the world were stuffed inside one of the cannons."
+  },
+  {
+   "say": "Which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The treasure. No chest. The gold so far is about {17,000|seventeen thousand} tiny flakes. Together, they weigh as much as {5|five} sheets of paper."
+  },
+  {
+   "say": "The syringe and the book? Established. Mercury was the treatment for the great pox. And {16|sixteen} scraps of paper from the cannon matched a book printed in {1712|seventeen twelve}."
+  },
+  {
+   "say": "One more truth, rarely told. Before the pirates took her, this ship carried {1,265|one thousand two hundred and sixty-five} enslaved Africans across the ocean."
+  },
+  {
+   "say": "Three facts, one lie. Which one did you pick?"
+  }
+ ]
+}

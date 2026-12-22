@@ -1,0 +1,30 @@
+{
+ "id": "rc-sutton-hoo-lie",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Three facts about Sutton Hoo, England's most famous ship burial. One is false. Spot it."
+  },
+  {
+   "say": "Fact one. The great helmet came out of the ground as hundreds of rusty fragments. Experts put it together, then took it apart and built it again."
+  },
+  {
+   "say": "Fact two. The treasure was found on the land of Edith Pretty. She gave it away, to the British Museum."
+  },
+  {
+   "say": "Fact three. The ship itself, over {24|twenty-four} metres long, was lifted out, and you can see it in the museum too."
+  },
+  {
+   "say": "Which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The ship. The acid soil had eaten the wood. What the diggers uncovered was a ghost: rows of iron rivets, and the shape of a hull pressed into the sand."
+  },
+  {
+   "say": "The helmet and the gift are true, and the ghost ship is in the dig records of {1939|nineteen thirty-nine}. Established."
+  },
+  {
+   "say": "A whole ship, and only its shadow was left. Did the lie fool you?"
+  }
+ ]
+}

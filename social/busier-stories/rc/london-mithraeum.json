@@ -1,0 +1,25 @@
+{
+ "story": "rc-london-mithraeum",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Mithras": "Mith-rass",
+    "denarii": "deh-nair-ee-eye",
+    "Tibullus": "Tib-ull-us"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Mithras": "Mith-rass",
+    "denarii": "deh-nair-ee-eye",
+    "Tibullus": "Tib-ull-us"
+   }
+  }
+ ]
+}

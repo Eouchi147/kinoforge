@@ -1,0 +1,30 @@
+{
+ "id": "rc-thessaloniki-metro",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Under this metro station is a marble street. The trains had to go beneath it."
+  },
+  {
+   "say": "Street level. Thessaloniki, Greece. In {2006|two thousand and six}, crews started digging a metro. It was meant to open in {2012|twenty twelve}."
+  },
+  {
+   "say": "First, the great fire of {1917|nineteen seventeen}. Its layer is still down there, with old pharmacy bottles in it."
+  },
+  {
+   "say": "Then, {5.4|five point four} metres down: marble. The high street of the old city, lined with columns. People used it for about {800|eight hundred} years."
+  },
+  {
+   "say": "And it kept coming. {300,000|Three hundred thousand} finds. {50,000|Fifty thousand} coins. A headless Aphrodite. So the tunnels dived to between {14|fourteen} and {31|thirty-one} metres, under all of it."
+  },
+  {
+   "say": "About {300|three hundred} archaeologists worked here. The builders wanted to take the street apart. The city council said no. It went to a high court."
+  },
+  {
+   "say": "Did the street make the metro twelve years late? Mixed record. The finds cost years. So did Greece's money crisis."
+  },
+  {
+   "say": "It opened in November {2024|twenty twenty-four}. Now you walk past a Byzantine high street to catch a train. What is under your street?"
+  }
+ ]
+}
