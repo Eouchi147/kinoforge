@@ -1,0 +1,33 @@
+{
+ "id": "rc-guess-bone-skates",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is an animal's leg bone. One side has been rubbed flat, until it shines. What is it for?"
+  },
+  {
+   "say": "Is it A, smoothing leather? B, skating on ice? Or C, playing a tune?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Skating. You strapped one bone under each shoe. But a bone has no sharp edge, so your feet cannot push. You held a pole with an iron tip, and shoved."
+  },
+  {
+   "say": "In the {1170s|eleven seventies}, William FitzStephen watched young Londoners do it, on a frozen marsh by the city wall. Quick as a bird, he said, or a bolt from a crossbow."
+  },
+  {
+   "say": "Then they turned it into jousting. Two skaters, poles up, charging. He lists the results: broken arms, broken legs, and heads scraped to the skull."
+  },
+  {
+   "say": "In tests, it was more of a stroll. With copies, scientists went about five kilometres an hour. But across Finland's lakes, it could save ten percent of your energy."
+  },
+  {
+   "say": "Skating on bones? Established. One turned up in Viking York. Who was first? Still argued."
+  },
+  {
+   "say": "No edges, no brakes, one stick. Would you race?"
+  }
+ ]
+}

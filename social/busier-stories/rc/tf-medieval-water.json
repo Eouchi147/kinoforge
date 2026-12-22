@@ -1,0 +1,23 @@
+{
+ "story": "rc-tf-medieval-water",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Tyburn": "Tie burn",
+    "Aegina": "Eejyna"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Tyburn": "Tie burn",
+    "Aegina": "Eejyna"
+   }
+  }
+ ]
+}

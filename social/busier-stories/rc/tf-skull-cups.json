@@ -1,0 +1,21 @@
+{
+ "story": "rc-tf-skull-cups",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Worm": "Vorm"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Worm": "Vorm"
+   }
+  }
+ ]
+}

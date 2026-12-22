@@ -1,0 +1,33 @@
+{
+ "id": "rc-tf-spices-rotten-meat",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Medieval kitchen. The meat has gone off. No problem, says the story: just drown it in spice."
+  },
+  {
+   "say": "So: spices were there to hide rotten meat. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. And the first clue is the price."
+  },
+  {
+   "say": "Pepper bought in India for {3|three} ducats could sell for {80|eighty} in Europe. And spices cost more than meat. If you could afford the disguise, you could afford a fresh dinner."
+  },
+  {
+   "say": "And bad meat got you into trouble. London, {1319|thirteen nineteen}. William Sperlyng is caught with two putrid carcasses of beef. He swears they are fit to eat. Into the pillory he goes, with the meat burning under him."
+  },
+  {
+   "say": "So why all the spice? To show off. Rich cooks wanted food sweet, sour and brightly coloured. And when pepper got common, it began to drop out of the fancy recipes."
+  },
+  {
+   "say": "Hiding rotten meat? False. Strong evidence. The price says no. The pillory says no."
+  },
+  {
+   "say": "Spice was not a cover-up. It was a designer label. So what do we put on the table today, just to show off?"
+  }
+ ]
+}

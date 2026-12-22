@@ -1,0 +1,33 @@
+{
+ "id": "rc-guess-roman-multitool",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One silver handle. Six little tools fold out of it. It was made in the Roman {200s|two hundreds}. What is it?"
+  },
+  {
+   "say": "Is it A, a surgeon's kit? B, a burglar's tools? Or C, a pocket dinner set?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A dinner set. A spoon. A fork, with three prongs. And a knife, but the blade was iron, and it has rusted away."
+  },
+  {
+   "say": "Then it gets fussy. A spike, perhaps for pulling snails out of their shells. A flat spatula, perhaps for scraping sauce from a narrow bottle. And a tiny pick, perhaps for your teeth."
+  },
+  {
+   "say": "Laid open, it is about as long as your phone. And it is silver: pretty, but too soft for rough work. So picture a rich traveller, showing off at dinner."
+  },
+  {
+   "say": "The Fitzwilliam Museum in Cambridge calls it the Roman Swiss Army knife."
+  },
+  {
+   "say": "A folding dinner set? Strong evidence. The snails, the sauce, the teeth? Good guesses. It came with no instructions."
+  },
+  {
+   "say": "Six tools, one pocket. Which one would you use first? And which one would you lose first?"
+  }
+ ]
+}

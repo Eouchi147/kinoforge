@@ -1,0 +1,36 @@
+{
+ "id": "rc-guess-headrest",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "It looks like a tiny stool. But please do not sit on it. Egyptians made them for more than {2,500|two and a half thousand} years. What is it?"
+  },
+  {
+   "say": "A flat foot, a short pillar, a curve on top. Some are wood. Some are solid stone. Tutankhamun had one in ivory, held up by the god Shu."
+  },
+  {
+   "say": "Is it A, a child's seat? B, a wig stand? Or C, a pillow?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A pillow. You lay on your side, and the curve held up your head."
+  },
+  {
+   "say": "Not quite as cruel as it looks. There are signs it was padded with linen."
+  },
+  {
+   "say": "But why so high? Three good guesses. Cool air under the neck. Hair that stays neat. And no soft stuffing for insects to move into."
+  },
+  {
+   "say": "In the tomb it did more. By magic, your head became the sun, rising on the horizon. And a tiny one in your wrappings stopped you losing it."
+  },
+  {
+   "say": "A pillow? Established. The reasons for its shape? Best guesses."
+  },
+  {
+   "say": "So, one night, no swapping. Your pillow, or theirs?"
+  }
+ ]
+}

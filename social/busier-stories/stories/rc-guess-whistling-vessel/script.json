@@ -1,0 +1,33 @@
+{
+ "id": "rc-guess-whistling-vessel",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This clay mother is holding up her child. And she has a secret inside her head."
+  },
+  {
+   "say": "She was made by the Vicús people of northern Peru, more than {1,500|fifteen hundred} years ago. Two round pots, joined together, and one open spout."
+  },
+  {
+   "say": "So what is it? Is it A, a water clock? B, a whistle? Or C, a trick jug?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. A whistle. Pour in water. Tip her forward, and the water runs into her pot. The air has one way out: through her head. She twitters like a bird."
+  },
+  {
+   "say": "And she was not alone. Potters in Ecuador and Peru made whistling pots for some two thousand years."
+  },
+  {
+   "say": "But what for? Many ended up in tombs, so perhaps for ritual. One idea: blow several at once, and the low hum changes your state of mind. Hard to test."
+  },
+  {
+   "say": "Or a spirit's voice. Or just a funny gurgle. What was it for? Open question."
+  },
+  {
+   "say": "She answers to water, not to us. Sacred music, or a party trick? What do you say?"
+  }
+ ]
+}

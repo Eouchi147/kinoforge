@@ -1,0 +1,36 @@
+{
+ "id": "rc-guess-strigil",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A curved bronze blade, hollow down the middle like a gutter. What it scraped off was sold for a fortune. What is it?"
+  },
+  {
+   "say": "This Greek one is about {24|twenty-four} centimetres long. Artists painted it with the rest of the kit: a sponge and a flask of oil."
+  },
+  {
+   "say": "Is it A, a honey scoop? B, a horse comb? Or C, a skin scraper?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A skin scraper: the strigil. Athletes rubbed on olive oil, wrestled in the mud, then scraped the whole lot off."
+  },
+  {
+   "say": "That left a paste of oil, sweat and mud. The Greeks called it gloios. And doctors wanted it, for swollen joints among other things."
+  },
+  {
+   "say": "Pliny was disgusted. But he wrote down a price: the heads of Greek gymnasiums had sold their scrapings for {80,000|eighty thousand} sesterces."
+  },
+  {
+   "say": "And gladiator sweat, sold as a love potion? It is all over the internet. No ancient source backs it up."
+  },
+  {
+   "say": "Athletes' scrapings, sold as medicine? Strong evidence. Pliny, Galen and Dioscorides all describe it."
+  },
+  {
+   "say": "Today we would frame the shirt. So, whose sweat would you pay for?"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "rc-tf-gladiator-vegetarians",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One of the toughest men in the Roman world. What is under the lid? Barley and beans."
+  },
+  {
+   "say": "Gladiators were vegetarians. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "True. Almost. In {1993|nineteen ninety-three}, a gladiators' cemetery was found at Ephesus, in Turkey. Scientists tested the bones of {22|twenty-two} fighters."
+  },
+  {
+   "say": "Bone keeps a record of your dinners. Theirs says: a lot of grain, probably plenty of beans, and only a little meat. It fits their nickname. Romans called them hordearii. The barley men."
+  },
+  {
+   "say": "But here is the twist. Their neighbours in the city ate much the same. No secret fighter's diet. Just dinner."
+  },
+  {
+   "say": "One thing was different. The fighters' bones held almost twice as much strontium, a metal you also find in wood ash. Perhaps from a drink."
+  },
+  {
+   "say": "Pliny the Elder wrote it down: after a fight, gladiators drank ashes from the hearth, in water. A sports drink, made of fireplace."
+  },
+  {
+   "say": "So, barley and beans, with very little meat? Strong evidence. The ash drink? A fair guess."
+  },
+  {
+   "say": "Would you try the ash shake? Be honest."
+  }
+ ]
+}

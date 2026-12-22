@@ -1,0 +1,36 @@
+{
+ "id": "rc-tf-skull-cups",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A Viking raises his cup. And the cup is the skull of an enemy."
+  },
+  {
+   "say": "Vikings drank from skulls. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. It began with a bad translation. In {1636|sixteen thirty-six}, a Danish scholar, Ole Worm, printed an old poem in Latin."
+  },
+  {
+   "say": "In the poem, heroes will drink beer from the curved branches of skulls. It is a riddle. What curved thing grows out of a skull? A horn."
+  },
+  {
+   "say": "The Latin turned the horns into the skulls of men they had killed. And the story spread."
+  },
+  {
+   "say": "But here is the twist. Real skull cups do exist. In Gough's Cave, in England, people shaped three of them, about {14,700|fourteen thousand seven hundred} years ago."
+  },
+  {
+   "say": "Two adults and a child. Cleaned with care, and chipped to an even rim. Probably used as cups, perhaps in a ritual."
+  },
+  {
+   "say": "Norse legend has one vengeful smith who makes such cups. But as a Viking habit? A mistranslation. Established."
+  },
+  {
+   "say": "One old riddle, one wrong word. What is the strangest cup you ever drank from?"
+  }
+ ]
+}

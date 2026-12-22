@@ -1,0 +1,25 @@
+{
+ "story": "rc-guess-strigil",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "gloios": "gloy-oss",
+    "Dioscorides": "Dye-oss-core-id-eez",
+    "strigil": "strijjil"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "gloios": "gloy-oss",
+    "Dioscorides": "Dye-oss-core-id-eez",
+    "strigil": "strijjil"
+   }
+  }
+ ]
+}

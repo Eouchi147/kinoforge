@@ -1,0 +1,36 @@
+{
+ "id": "rc-tf-urine-laundry",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A clean white tunic. And the secret ingredient? It comes from you."
+  },
+  {
+   "say": "The Romans washed their clothes in urine. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "True. Leave urine to go stale, and it makes ammonia. And ammonia lifts grease."
+  },
+  {
+   "say": "The job belonged to the fuller. His workers stood in tubs and trod the cloth with their feet. Then they rinsed it, in cleaner and cleaner water."
+  },
+  {
+   "say": "But the story has grown. Historian Miko Flohr says the usual cleaner was clay, called fuller's earth. And nothing shows that these shops stank more than others."
+  },
+  {
+   "say": "Then came the tax. Emperor Vespasian put one on urine. His son Titus complained."
+  },
+  {
+   "say": "So Vespasian held a coin under his nose. Does it smell? No. And yet, it comes from urine. Hence the saying: money does not stink."
+  },
+  {
+   "say": "Urine in the wash? Strong evidence. A stinking city? Not proven."
+  },
+  {
+   "say": "Paris even named its street urinals after him: vespasiennes. So, would you wear the tunic?"
+  }
+ ]
+}

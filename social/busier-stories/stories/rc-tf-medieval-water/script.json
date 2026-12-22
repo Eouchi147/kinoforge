@@ -1,0 +1,36 @@
+{
+ "id": "rc-tf-medieval-water",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Medieval London. The water will kill you, they say. So everybody drinks beer, all day long."
+  },
+  {
+   "say": "They drank beer because the water was not safe. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. People drank water. They were just picky about it."
+  },
+  {
+   "say": "In {1245|twelve forty-five}, London started work on a pipe, to bring spring water from the Tyburn right into the city. It ended at the Great Conduit, in Cheapside. Fresh water, for free."
+  },
+  {
+   "say": "Well, almost free. By {1312|thirteen twelve}, brewers, cooks and fishmongers had to pay a fee for theirs."
+  },
+  {
+   "say": "Doctors had a test for good water. Paul of Aegina, in the seventh century: no taste, and no smell."
+  },
+  {
+   "say": "So why the beer? They liked it. In a schoolbook from around {990|nine ninety}, a pupil says what he drinks. Beer, if I have any. Or water, if I have no beer."
+  },
+  {
+   "say": "Beer because the water was deadly? False. Strong evidence. Bad water they avoided, just as you would."
+  },
+  {
+   "say": "Beer if there is any, water if there is not. A thousand years later, what is your answer?"
+  }
+ ]
+}

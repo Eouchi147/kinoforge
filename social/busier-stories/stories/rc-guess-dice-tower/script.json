@@ -1,0 +1,36 @@
+{
+ "id": "rc-guess-dice-tower",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A little bronze tower with bells on. And on the front, a boast: the Picts are beaten. What is it?"
+  },
+  {
+   "say": "Is it A, a lantern? B, a money box? Or C, a dice machine?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A dice machine. Drop your dice in at the top. Inside, three sets of slats knock them about. Then they hop down a tiny staircase, and ring the bells."
+  },
+  {
+   "say": "Why bother? Cheats. A clever hand can fix a throw. A tower has no hands. So everybody gets an honest roll."
+  },
+  {
+   "say": "It is about {1,700|seventeen hundred} years old, and it turned up at a Roman villa near Froitzheim, in Germany."
+  },
+  {
+   "say": "Now read the front. The Picts are beaten. The enemy is destroyed. Play safely. The Picts lived in Scotland, far across the sea. That is war news, on a game."
+  },
+  {
+   "say": "And count the letters. Six Latin words, six letters each. For a dice player, a perfect score."
+  },
+  {
+   "say": "A dice machine? Established. Which victory it brags about? It never says."
+  },
+  {
+   "say": "Play safely, it says. So who in your family needs one of these?"
+  }
+ ]
+}
