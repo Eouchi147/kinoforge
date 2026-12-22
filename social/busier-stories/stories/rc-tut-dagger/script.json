@@ -1,0 +1,33 @@
+{
+ "id": "rc-tut-dagger",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Tutankhamun was buried with an iron dagger. In his day, Egypt had probably not learned to smelt iron."
+  },
+  {
+   "say": "Howard Carter found it in {1925|nineteen twenty-five}, in the mummy's wrappings. Gold handle, crystal pommel, hardly any rust."
+  },
+  {
+   "say": "In {2016|twenty sixteen}, scientists read the blade with X-rays. It is {10.8|ten point eight} per cent nickel."
+  },
+  {
+   "say": "Iron smelted from ore held {4|four} per cent at most. Iron meteorites hold more, and the blade's cobalt fits them too."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, a second team saw a criss-cross pattern in the metal. The crystal pattern of an iron meteorite."
+  },
+  {
+   "say": "It survived the forge. So the smith worked gently, below {950|nine hundred and fifty} degrees Celsius."
+  },
+  {
+   "say": "Royal letters on clay list an iron dagger, sent to his probable grandfather by the king of Mitanni. Perhaps this one."
+  },
+  {
+   "say": "So, a blade made from a meteorite? Established. Who forged it, and where? Still argued over."
+  },
+  {
+   "say": "Not long after, Egypt's scribes had a new word for iron. Iron of the sky. Gold, or sky iron. Which would you keep?"
+  }
+ ]
+}

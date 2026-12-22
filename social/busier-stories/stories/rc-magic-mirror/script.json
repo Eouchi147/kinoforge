@@ -1,0 +1,30 @@
+{
+ "id": "rc-magic-mirror",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is a solid bronze mirror. Shine a light on its face, and a Buddha appears on the wall."
+  },
+  {
+   "say": "The face is polished and plain. You could check your hair in it. So where does the Buddha come from?"
+  },
+  {
+   "say": "Is it A, an engraving too fine to see? B, light passing through the bronze? Or C, a surface that is not quite flat? Choose."
+  },
+  {
+   "say": "The Chinese called them mirrors that let light through. That is B. Lovely, and wrong."
+  },
+  {
+   "say": "It is C. There is a raised design at the back. Scraping and polishing leave the face very slightly warped, following that design."
+  },
+  {
+   "say": "You cannot see it. But each tiny dip gathers light, and each bump spreads it. On the wall, that draws a picture."
+  },
+  {
+   "say": "The trick may be two thousand years old. In {2021|twenty twenty-one}, a curator in Cincinnati shone a light on an old mirror from the store. Out came a Buddha."
+  },
+  {
+   "say": "So, a picture made by bumps too small to see? Established. It had sat there since {1961|nineteen sixty-one}. What else is in the storeroom?"
+  }
+ ]
+}

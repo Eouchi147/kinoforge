@@ -1,0 +1,30 @@
+{
+ "id": "rc-sabu-disk",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Carved from stone about {5,000|five thousand} years ago, and buried in an Egyptian tomb. It looks like a machine part. What is it?"
+  },
+  {
+   "say": "Found at Saqqara in {1936|nineteen thirty-six}, in the tomb of an official called Sabu. {61|Sixty-one} centimetres wide. Three thin lobes fold in towards a hollow hub."
+  },
+  {
+   "say": "Is it A, a propeller from a lost machine? B, an oil lamp? Or C, an ornamental bowl? Pick one."
+  },
+  {
+   "say": "Start with A. The stone is thin and fragile. The lobes are folded, not angled like blades. And it lay among dozens of bowls and jars."
+  },
+  {
+   "say": "B, a lamp, was an early guess. Nothing settles it."
+  },
+  {
+   "say": "C was the excavator's answer. Walter Emery called it a bowl, perhaps copying one made in metal, its hub made to fit a stand."
+  },
+  {
+   "say": "So what was it for? Open question. Egyptologists lean to C. Only the machine has nothing behind it."
+  },
+  {
+   "say": "{5,000|Five thousand} years on, it still has no label. Which did you pick?"
+  }
+ ]
+}

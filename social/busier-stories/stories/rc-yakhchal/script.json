@@ -1,0 +1,33 @@
+{
+ "id": "rc-yakhchal",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This mud dome in the Iranian desert is a freezer. It kept ice all summer, with no power."
+  },
+  {
+   "say": "It is called a yakhchal, an ice pit. This one is about {400|four hundred} years old. The idea may be far older."
+  },
+  {
+   "say": "Here is the trick. The ice was made in winter, at night."
+  },
+  {
+   "say": "At dusk, a shallow pool was filled with {10|ten} centimetres of water. A high wall kept the sun off by day."
+  },
+  {
+   "say": "Under a clear, dry sky, that thin sheet of water shed its heat straight into space. By dawn, it was ice."
+  },
+  {
+   "say": "The ice was broken up and packed into a pit under the dome, behind mud walls two metres thick."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, engineers in London ran the numbers. One pool: about three million ice cubes a winter. Four fifths of a full store would last the year."
+  },
+  {
+   "say": "So, ice through a desert summer, with no machine? Established. Some still worked in the {1960s|nineteen sixties}."
+  },
+  {
+   "say": "A wall, a pool, and a clear night sky. Could you keep one ice cube until September?"
+  }
+ ]
+}

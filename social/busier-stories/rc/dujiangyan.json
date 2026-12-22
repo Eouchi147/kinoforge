@@ -1,0 +1,25 @@
+{
+ "story": "rc-dujiangyan",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Dujiangyan": "Doo-jyang-yen",
+    "Chengdu": "Chung-doo",
+    "Li Bing": "Lee Bing"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Dujiangyan": "Doo-jyang-yen",
+    "Chengdu": "Chung-doo",
+    "Li Bing": "Lee Bing"
+   }
+  }
+ ]
+}

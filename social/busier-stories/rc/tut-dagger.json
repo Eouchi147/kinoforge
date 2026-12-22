@@ -1,0 +1,21 @@
+{
+ "story": "rc-tut-dagger",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Mitanni": "Mi-tah-nee"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Mitanni": "Mi-tah-nee"
+   }
+  }
+ ]
+}

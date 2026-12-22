@@ -1,0 +1,33 @@
+{
+ "id": "rc-goujian-sword",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This sword lay in a flooded tomb for nearly {2,500|two thousand five hundred} years. It came out shining. And still sharp."
+  },
+  {
+   "say": "Central China, {1965|nineteen sixty-five}. In a coffin at Wangshan lay a black lacquered scabbard. Inside, a sword just over half a metre long."
+  },
+  {
+   "say": "Eight characters on it, in a script shaped like birds. Six were read first: King of Yue, made for his own use."
+  },
+  {
+   "say": "Which king? The last two signs took over two months of argument. Goujian. A king who lost his war, and came back to win it."
+  },
+  {
+   "say": "Why no rust? Bronze does not rust like iron. And the scabbard fits so tightly that hardly any air got in."
+  },
+  {
+   "say": "The metal is clever too. A softer spine, so it does not snap. More tin in the edges, so they stay hard."
+  },
+  {
+   "say": "Plated with chrome? For the Terracotta Army's weapons, that idea was tested in {2019|twenty nineteen}, and dropped."
+  },
+  {
+   "say": "His sword, saved by its scabbard and its metal? Strong evidence. A magic coating? No."
+  },
+  {
+   "say": "His kingdom is gone. His name is still on the blade. What will still carry yours?"
+  }
+ ]
+}

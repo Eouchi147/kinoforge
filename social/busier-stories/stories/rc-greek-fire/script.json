@@ -1,0 +1,33 @@
+{
+ "id": "rc-greek-fire",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For centuries, one empire had a weapon that burned on water. Nobody could copy it."
+  },
+  {
+   "say": "Constantinople, the {670s|six seventies}. Arab fleets close in. A refugee architect from Syria, Kallinikos, brings the city a new fire."
+  },
+  {
+   "say": "Crews heated a liquid, pumped it, and sprayed it from a bronze tube on a warship's bow. It burned on the sea itself."
+  },
+  {
+   "say": "The Byzantines called it sea fire. One emperor told his son what to tell foreigners: an angel gave it to us, and we may not share it."
+  },
+  {
+   "say": "A chronicle says the Bulgars captured {36|thirty-six} of the tubes, and the liquid too. They still could not use it."
+  },
+  {
+   "say": "The secret was never one recipe. It was a system: mix, heat, pump, and a trained crew."
+  },
+  {
+   "say": "Then it was lost. The best modern guess: crude oil, thickened with pine resin. A historian's team built one. Its flame reached about {15|fifteen} metres."
+  },
+  {
+   "say": "So, was Greek fire oil and resin? Plausible. The exact recipe? Nobody has it."
+  },
+  {
+   "say": "A secret kept so well that its own keepers lost it. Would you want it back?"
+  }
+ ]
+}

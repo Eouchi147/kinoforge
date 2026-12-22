@@ -1,0 +1,33 @@
+{
+ "id": "rc-hero-vending",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Drop in a coin. Out comes what you paid for. Designed almost {2,000|two thousand} years ago."
+  },
+  {
+   "say": "Hero of Alexandria described it, in Roman Egypt, probably in the first century. It sold a splash of water, for washing at a temple."
+  },
+  {
+   "say": "Inside, a jar of water with a plug in its spout. The plug hangs from one end of a beam, like a seesaw."
+  },
+  {
+   "say": "At the other end, a small pan, under the slot. The coin lands. The pan dips, the plug lifts, the water runs."
+  },
+  {
+   "say": "But now the pan is tilted. The coin slides off. The plug drops. The water stops."
+  },
+  {
+   "say": "Hero even names the coin, {5|five} drachmas, and says how heavy to make the plug."
+  },
+  {
+   "say": "None has been found so far. Only the book survives. Museums have rebuilt it from his words."
+  },
+  {
+   "say": "Did the ancient world have a vending machine? Plausible. The design is real. Whether any temple used one, nobody knows."
+  },
+  {
+   "say": "Coin machines only caught on in the {1880s|eighteen eighties}. Hero was about {18|eighteen} centuries early. What would you have sold with it?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-abydos-helicopter",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "High on a beam in an Egyptian temple, there is a helicopter. Beside it, a submarine and a plane. Carved about {3,300|three thousand three hundred} years ago."
+  },
+  {
+   "say": "This is the temple of King Seti the First, at Abydos. The photograph has gone around the internet for years."
+  },
+  {
+   "say": "But these are hieroglyphs. They can be read. Seti's carvers wrote a royal title: he who repulses the nine enemies of Egypt."
+  },
+  {
+   "say": "His son, Ramesses the Second, wanted his own title there. The old signs were filled with plaster, and new ones cut on top: he who protects Egypt and overthrows the foreign countries."
+  },
+  {
+   "say": "Then the plaster fell out. Both carvings show at once. A bow from the father's line, two arms from the son's: a helicopter."
+  },
+  {
+   "say": "And some of the famous pictures were retouched, so the machines look sharper online than on the stone."
+  },
+  {
+   "say": "So, a helicopter? No. Two royal titles, one carved over the other? Established."
+  },
+  {
+   "say": "A son, writing over his father, and the edit shows through. Be honest: what did you see first?"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-zhang-seismoscope",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Zhang Heng": "Jahng Hung",
+    "Longxi": "Loong-shee"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Zhang Heng": "Jahng Hung",
+    "Longxi": "Loong-shee"
+   }
+  }
+ ]
+}

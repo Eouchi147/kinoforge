@@ -1,0 +1,30 @@
+{
+ "id": "rc-archimedes-death-ray",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A death ray made of mirrors, over {2,200|two thousand two hundred} years ago. Archimedes is said to have burned a Roman fleet with sunlight."
+  },
+  {
+   "say": "Rome was besieging his city, Syracuse. Three ancient historians describe his war machines. None mentions mirrors."
+  },
+  {
+   "say": "Burning ships appear over {350|three hundred and fifty} years later. The first clear mention of mirrors, about {700|seven hundred}."
+  },
+  {
+   "say": "Could it work? In {1973|nineteen seventy-three}, dozens of sailors aimed copper mirrors at a tarred plywood ship, {50|fifty} metres away. Within seconds it smoked, then burned."
+  },
+  {
+   "say": "In {2005|two thousand and five}, MIT students lit an oak model with {127|a hundred and twenty-seven} mirrors. It needed clear sky and a still target."
+  },
+  {
+   "say": "A real boat, old and damp, smoked, charred and barely caught. Later, {500|five hundred} people with mirrors could not light a sail."
+  },
+  {
+   "say": "So, did Archimedes burn ships with mirrors? Mixed record. The physics can work, close up, in clear sun. The history is silent."
+  },
+  {
+   "say": "A real fleet never holds still. But mirrors in a sailor's eyes may be a weapon too. Lost weapon, or legend?"
+  }
+ ]
+}

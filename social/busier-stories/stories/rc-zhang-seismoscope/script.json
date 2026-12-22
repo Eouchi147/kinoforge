@@ -1,0 +1,30 @@
+{
+ "id": "rc-zhang-seismoscope",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A bronze ball drops into the mouth of a toad. That was an earthquake alarm, in the year {132|one hundred and thirty-two}."
+  },
+  {
+   "say": "Zhang Heng, a scholar at the Chinese court, built it. A great bronze jar, recorded as eight feet across."
+  },
+  {
+   "say": "Around it, eight dragons, one for each direction. Each held a ball in its jaws. Below each one, a toad, mouth open."
+  },
+  {
+   "say": "Inside hung a kind of pendulum. When the ground shook, it leaned, and knocked one lever. One dragon opened its jaws."
+  },
+  {
+   "say": "Then only that dragon let go. The clang told you when. The dragon told you which way."
+  },
+  {
+   "say": "One day a ball dropped, and nobody at court had felt a thing. They laughed. Days later, a messenger rode in. There had been an earthquake in Longxi, hundreds of kilometres away."
+  },
+  {
+   "say": "So did it work? Mixed record. One old history tells the story. The machine is lost, and no copy yet has matched what it says."
+  },
+  {
+   "say": "Eighteen centuries later, we are still trying to rebuild it. Would you have believed the toad?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-colosseum-lifts",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In the Colosseum, the lions came up through the floor. By lift."
+  },
+  {
+   "say": "Under the arena lay a hidden basement, two storeys deep. At first it held {28|twenty-eight} lifts for wild animals."
+  },
+  {
+   "say": "Each lift was a wooden cage on ropes. Eight men pushed a tall winch round, and up it went."
+  },
+  {
+   "say": "At the top waited a ramp and a trapdoor. Up ran the animal, into the light and the roar."
+  },
+  {
+   "say": "Raising all {28|twenty-eight} at once took {224|two hundred and twenty-four} people, heaving out of sight. Twenty bigger platforms brought up the scenery."
+  },
+  {
+   "say": "The timber is long gone. An archaeologist read the system from holes and grooves in the walls. In {2015|twenty fifteen}, a film crew built a working copy, seven metres tall."
+  },
+  {
+   "say": "The trapdoor opened, and out came a wolf, the first wild animal raised into that arena in over {1,500|fifteen hundred} years. Its reward: a biscuit."
+  },
+  {
+   "say": "So, did the Colosseum have working lifts? Established."
+  },
+  {
+   "say": "Later there were sixty. Picture that sand, not knowing which trapdoor opens next. Would you have watched, or looked away?"
+  }
+ ]
+}

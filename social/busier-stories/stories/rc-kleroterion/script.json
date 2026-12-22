@@ -1,0 +1,33 @@
+{
+ "id": "rc-kleroterion",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A stone slab from ancient Athens. Rows of thin slots, and fixings for a tube. What is it?"
+  },
+  {
+   "say": "Is it A, a board game? B, a calculator? Or C, a lottery machine? Pick one."
+  },
+  {
+   "say": "It is C. A kleroterion. Machines like this picked the juries of Athens, by pure chance."
+  },
+  {
+   "say": "Every juror had a ticket with his name on it. Each morning, the tickets went into the slots."
+  },
+  {
+   "say": "Then black and white balls ran down the tube, one at a time. White: that whole row serves today. Black: that row goes home."
+  },
+  {
+   "say": "Why bother? A jury was {200|two hundred} men or more, picked that same morning. So nobody could be bribed the night before."
+  },
+  {
+   "say": "Aristotle's school wrote the routine down. The stone machines found in Athens came a century or two later."
+  },
+  {
+   "say": "A machine for picking juries by lottery? Established."
+  },
+  {
+   "say": "Athens filled many of its highest offices the same way. No campaigns. Just a white ball. Would you trust it?"
+  }
+ ]
+}

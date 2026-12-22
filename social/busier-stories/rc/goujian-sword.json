@@ -1,0 +1,25 @@
+{
+ "story": "rc-goujian-sword",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Goujian": "Go-jyen",
+    "Yue": "Yweh",
+    "Wangshan": "Wahng-shahn"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Goujian": "Go-jyen",
+    "Yue": "Yweh",
+    "Wangshan": "Wahng-shahn"
+   }
+  }
+ ]
+}
