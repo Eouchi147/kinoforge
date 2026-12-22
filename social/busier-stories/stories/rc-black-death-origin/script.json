@@ -1,0 +1,30 @@
+{
+ "id": "rc-black-death-origin",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Black Death killed up to half of Europe. For almost seven centuries, nobody knew where it began. The answer sat in a graveyard."
+  },
+  {
+   "say": "Kyrgyzstan, near Lake Issyk-Kul. From {1885|eighteen eighty-five}, Russian archaeologists dug up two medieval cemeteries and copied the gravestones."
+  },
+  {
+   "say": "{467|Four hundred and sixty-seven} stones carry a date. More than a hundred come from just two years: {1338|thirteen thirty-eight} and {1339|thirteen thirty-nine}."
+  },
+  {
+   "say": "Ten stones name the cause. One word, in Syriac: pestilence."
+  },
+  {
+   "say": "That is almost a decade before the plague reached Europe. What would you do with that clue? In {2022|twenty twenty-two}, a team took teeth from seven skeletons."
+  },
+  {
+   "say": "Three held plague DNA. On the plague's family tree, this strain sits at the root, just before it split into four branches and spread."
+  },
+  {
+   "say": "So did the Black Death begin here? Strong evidence. Probably not in this exact village, the team says. Somewhere in these mountains, where marmots carry its closest relatives."
+  },
+  {
+   "say": "The clue waited over a century for a DNA test. So what else is sitting in a museum drawer?"
+  }
+ ]
+}

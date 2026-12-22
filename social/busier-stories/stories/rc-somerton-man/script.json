@@ -1,0 +1,33 @@
+{
+ "id": "rc-somerton-man",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A dead man on a beach. Nothing in his pockets says who he is. Every label is gone from his clothes."
+  },
+  {
+   "say": "Adelaide, Australia, December {1948|nineteen forty-eight}. He lies against the sea wall at Somerton."
+  },
+  {
+   "say": "Months later, a scrap of paper turns up in a hidden pocket. Two printed words, in Persian: Tamám Shud. It is finished."
+  },
+  {
+   "say": "It was torn from a book of poems. That very copy turns up. Inside: a nurse's phone number, and five lines of letters nobody has decoded."
+  },
+  {
+   "say": "A spy? A broken heart? For seventy years, your guess was as good as anyone's."
+  },
+  {
+   "say": "Then, the hairs. A few were caught in a plaster cast made of his head. In {2022|twenty twenty-two}, researchers read their DNA, and traced it through family trees."
+  },
+  {
+   "say": "It led to Carl Webb. Born in {1905|nineteen oh five}, in Melbourne. An electrical engineer."
+  },
+  {
+   "say": "Is it him? Strong evidence. Years later, police had still not confirmed it. How he died? Open question."
+  },
+  {
+   "say": "A name, but not a reason. Why remove every label, and keep two words? Tell us."
+  }
+ ]
+}

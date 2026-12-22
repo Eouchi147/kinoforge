@@ -1,0 +1,23 @@
+{
+ "story": "rc-ramesses-throat",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Pentawere": "Penta-ware",
+    "Tiye": "Tee"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Pentawere": "Penta-ware",
+    "Tiye": "Tee"
+   }
+  }
+ ]
+}

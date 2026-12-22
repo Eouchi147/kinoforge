@@ -1,0 +1,33 @@
+{
+ "id": "rc-phaistos-disc",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Somebody stamped this message, sign by sign, about three thousand years before the printing press. Nobody alive can read it."
+  },
+  {
+   "say": "Crete, {1908|nineteen oh eight}. At the palace of Phaistos, the archaeologist Luigi Pernier finds a disc of fired clay, about {16|sixteen} centimetres across."
+  },
+  {
+   "say": "Pictures spiral across both sides. A walking man. A fish. A head with a crest. About {240|two hundred and forty} signs."
+  },
+  {
+   "say": "Look closely. Every fish is identical. The maker pressed {45|forty-five} different stamps into wet clay, one by one."
+  },
+  {
+   "say": "That is the idea behind movable type. It appears here, in the Bronze Age, then vanishes. No second disc has turned up."
+  },
+  {
+   "say": "And that is the trouble. Codebreakers need a lot of text. This is one short message in an unknown script and language."
+  },
+  {
+   "say": "Is it even real? Most archaeologists say yes. But the clay has never been dated in a lab."
+  },
+  {
+   "say": "A prayer? A story? A game? Open question. Every claimed translation says something different."
+  },
+  {
+   "say": "You have now seen as much of this writing as anyone has. What is your reading?"
+  }
+ ]
+}

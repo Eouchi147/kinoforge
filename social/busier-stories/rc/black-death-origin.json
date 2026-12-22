@@ -1,0 +1,21 @@
+{
+ "story": "rc-black-death-origin",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Issyk-Kul": "Issik Kool"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Issyk-Kul": "Issik Kool"
+   }
+  }
+ ]
+}

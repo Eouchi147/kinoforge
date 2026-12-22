@@ -1,0 +1,33 @@
+{
+ "id": "rc-indus-script",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A million dollars is waiting for whoever can read this. So far, nobody has collected."
+  },
+  {
+   "say": "This is the writing of the Indus cities. Four and a half thousand years ago they had straight streets, drains, and a script, cut into small stone seals."
+  },
+  {
+   "say": "We have about {5,000|five thousand} inscriptions and more than {400|four hundred} signs. A fish. A jar."
+  },
+  {
+   "say": "Here is the problem. A typical inscription is five signs long. Barely a name tag."
+  },
+  {
+   "say": "And there is no Rosetta Stone. We do not even know what language these people spoke."
+  },
+  {
+   "say": "Some scholars argue it is not writing at all, only symbols. Others answer that the signs follow one another in patterns, the way words do."
+  },
+  {
+   "say": "So in {2025|twenty twenty-five}, the Indian state of Tamil Nadu put a price on it. One million dollars."
+  },
+  {
+   "say": "Can it be read? Open question. New claims arrive every year, some now made with AI. None has convinced the field."
+  },
+  {
+   "say": "You have the same clues as the experts. So tell us: what would you carve on a seal five signs long?"
+  }
+ ]
+}

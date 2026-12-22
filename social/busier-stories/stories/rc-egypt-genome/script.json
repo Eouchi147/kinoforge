@@ -1,0 +1,33 @@
+{
+ "id": "rc-egypt-genome",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The first complete genome from ancient Egypt is not a pharaoh's. It belongs to a man buried in a pot."
+  },
+  {
+   "say": "He lived as the first pyramids went up, some four thousand seven hundred years ago, at Nuwayrat, south of Cairo."
+  },
+  {
+   "say": "His bones tell a working life. A worn neck, from looking down. A right foot worn as if it drove a wheel."
+  },
+  {
+   "say": "Guess his trade. The team's best guess: a potter. They call the clues circumstantial."
+  },
+  {
+   "say": "Yet he was buried like someone who mattered: in a big pottery jar, inside a rock-cut tomb."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, a team read his genome from his teeth. About four fifths of his ancestry is North African. The rest points east, to Mesopotamia, today's Iraq."
+  },
+  {
+   "say": "Goods and ideas moved between those lands. A body now says people did too."
+  },
+  {
+   "say": "Roots in Mesopotamia? For this man, strong evidence. For all of Egypt? Open question. He is one person."
+  },
+  {
+   "say": "He was dug up in {1902|nineteen oh two}, and survived the bombing of Liverpool. Who else is waiting in a museum drawer?"
+  }
+ ]
+}

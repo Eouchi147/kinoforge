@@ -1,0 +1,30 @@
+{
+ "id": "rc-pompeii-dna",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A mother holding her child as the ash came down. One of Pompeii's best known scenes. And it is wrong."
+  },
+  {
+   "say": "Vesuvius, {79|seventy-nine} CE. Bodies buried in ash decayed and left hollows. Since the {1860s|eighteen sixties}, archaeologists have filled them with plaster."
+  },
+  {
+   "say": "The casts look human, so we gave them stories. An adult with a golden bracelet and a child: a mother. Two people embracing: sisters."
+  },
+  {
+   "say": "But bones are still inside the plaster. In {2024|twenty twenty-four}, a team read DNA from five victims. Guess how many stories held up."
+  },
+  {
+   "say": "The one with the bracelet was a man, and no relation to the child. Of that so-called family of four, three were tested. None were related."
+  },
+  {
+   "say": "And the embracing pair? At least one was male. So, not sisters."
+  },
+  {
+   "say": "So were the stories wrong? Strong evidence. But the team warns against swapping an old story for a new one. Some casts may have been reshaped by restorers."
+  },
+  {
+   "say": "We do not know who he was, or whose child he held. Who were they to each other?"
+  }
+ ]
+}

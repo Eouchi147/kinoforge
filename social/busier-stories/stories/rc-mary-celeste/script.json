@@ -1,0 +1,33 @@
+{
+ "id": "rc-mary-celeste",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A ship is found sailing herself across the Atlantic. Nobody on board. And almost nothing wrong with her."
+  },
+  {
+   "say": "The Mary Celeste left New York in November {1872|eighteen seventy-two}. Ten aboard: Captain Briggs, his wife, their daughter of two, seven crew."
+  },
+  {
+   "say": "Four weeks later she was found adrift, east of the Azores. The cargo was there: {1,701|seventeen hundred and one} barrels of alcohol."
+  },
+  {
+   "say": "Missing: her only boat, the navigation instruments, and everyone. The last log entry was nine days old."
+  },
+  {
+   "say": "The warm breakfast on the table? Not in the record. Fiction added it, after Arthur Conan Doyle made her famous."
+  },
+  {
+   "say": "Why leave a sound ship? Clue one: nine barrels were empty. In {2006|two thousand and six}, a chemist's test showed such fumes can flash, and leave no burns."
+  },
+  {
+   "say": "Clue two: one pump was in pieces, with water in the hold. Sinking, perhaps."
+  },
+  {
+   "say": "They fled a danger that never came? Plausible. Which danger? Open question."
+  },
+  {
+   "say": "A captain with his family aboard chose a small boat over a sound ship. Fumes, or flooding: which would move you?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-alexander-death",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Alexander the Great lay dead in the heat of Babylon. For six days, one ancient account says, his body did not decay."
+  },
+  {
+   "say": "It was {323|three twenty-three} BCE. He was {32|thirty-two}. After a night of drinking came fever, pain, and a growing paralysis."
+  },
+  {
+   "say": "At the end he could not speak. Yet the accounts say his mind stayed clear."
+  },
+  {
+   "say": "His followers took it as a sign that he was a god. What would you call it?"
+  },
+  {
+   "say": "Doctors have offered typhoid, malaria, West Nile virus, and poison. Each fits part of the story."
+  },
+  {
+   "say": "In {2018|twenty eighteen}, a New Zealand doctor, Katherine Hall, proposed Guillain-Barré syndrome. It can paralyse the body from the feet up, and leave the mind awake."
+  },
+  {
+   "say": "Her chilling point: ancient doctors checked for breath, not a pulse. A paralysed man barely breathes. He may have been alive for those six days."
+  },
+  {
+   "say": "Declared dead too soon? Open question. Our accounts were written centuries later. And his tomb is lost."
+  },
+  {
+   "say": "What was it: a god, a poison, a fever, or a living man nobody could hear?"
+  }
+ ]
+}
