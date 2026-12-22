@@ -1,0 +1,33 @@
+{
+ "id": "rc-anastasia",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Two children were missing from the grave of Russia's last royal family. So had Anastasia lived?"
+  },
+  {
+   "say": "July {1918|nineteen eighteen}. The Tsar, his wife, their five children and four people who served them were killed in one night."
+  },
+  {
+   "say": "Two years later, a woman was pulled from a canal in Berlin. Many came to believe she was Anastasia. Courts argued for decades."
+  },
+  {
+   "say": "In {1991|nineteen ninety-one}, the grave was opened. Missing: Alexei, and one sister. Would you have kept hoping?"
+  },
+  {
+   "say": "First, the woman from Berlin. Her DNA did not match the family. It matched a relative of a Polish factory worker, Franziska Schanzkowska."
+  },
+  {
+   "say": "Then, in {2007|two thousand and seven}, seventy metres from the first grave, searchers found a second. A teenage girl, and a boy."
+  },
+  {
+   "say": "Their DNA fits this mother, this father, these sisters."
+  },
+  {
+   "say": "Did anyone escape? No. Established. Which grave held Anastasia, and which her sister Maria, DNA cannot say."
+  },
+  {
+   "say": "More than two hundred people have claimed to be one of those children. Why did so many want to believe them?"
+  }
+ ]
+}

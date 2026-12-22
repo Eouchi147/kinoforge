@@ -5,11 +5,17 @@
  "takes": [
   {
    "narrator": "d",
-   "label": "d1"
+   "label": "d1",
+   "replace": {
+    "Birka": "Beerka"
+   }
   },
   {
    "narrator": "d",
-   "label": "d2"
+   "label": "d2",
+   "replace": {
+    "Birka": "Beerka"
+   }
   }
  ]
 }

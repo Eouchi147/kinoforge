@@ -1,0 +1,23 @@
+{
+ "story": "rc-anastasia",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Schanzkowska": "Shants-kofska",
+    "Alexei": "Alexay"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Schanzkowska": "Shants-kofska",
+    "Alexei": "Alexay"
+   }
+  }
+ ]
+}

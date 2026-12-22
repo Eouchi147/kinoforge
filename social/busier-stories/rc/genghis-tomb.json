@@ -1,0 +1,25 @@
+{
+ "story": "rc-genghis-tomb",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Möngke": "Mongkeh",
+    "Burkhan": "Boorkhan",
+    "Khaldun": "Khaldoon"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Möngke": "Mongkeh",
+    "Burkhan": "Boorkhan",
+    "Khaldun": "Khaldoon"
+   }
+  }
+ ]
+}

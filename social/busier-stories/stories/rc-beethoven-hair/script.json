@@ -1,0 +1,33 @@
+{
+ "id": "rc-beethoven-hair",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The most famous lock of Beethoven's hair came from a woman. It had helped convince the world that lead poisoned him."
+  },
+  {
+   "say": "In {1802|eighteen oh two}, going deaf, he asked that his illness be made public after his death."
+  },
+  {
+   "say": "He died in {1827|eighteen twenty-seven}. In {2023|twenty twenty-three}, geneticists tested eight locks. How many were really his? Take a guess."
+  },
+  {
+   "say": "Five, almost certainly. The famous one, the Hiller lock, was not. Its lead tells us nothing about him."
+  },
+  {
+   "say": "His real hair showed hepatitis B, months before he died, and genes that raise the risk of liver disease. Add alcohol, and a liver is in trouble."
+  },
+  {
+   "say": "Then a twist. In {2024|twenty twenty-four}, two real locks showed high lead after all, {64|sixty-four} and {95|ninety-five} times normal. Not enough to kill him, say the authors."
+  },
+  {
+   "say": "So, his liver? Plausible. His deafness? No simple answer in his genes."
+  },
+  {
+   "say": "One more secret: his Y chromosome does not match five living Beethovens. Somewhere up that line, a father was not the father."
+  },
+  {
+   "say": "He never asked about that. Would you let your hair talk?"
+  }
+ ]
+}

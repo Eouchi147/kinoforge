@@ -1,0 +1,27 @@
+{
+ "story": "rc-cambyses-army",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Cambyses": "Kam-bye-seez",
+    "Petubastis": "Petoo-bastis",
+    "Kaper": "Kahper",
+    "Dakhla": "Dakla"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Cambyses": "Kam-bye-seez",
+    "Petubastis": "Petoo-bastis",
+    "Kaper": "Kahper",
+    "Dakhla": "Dakla"
+   }
+  }
+ ]
+}

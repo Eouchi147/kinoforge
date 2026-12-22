@@ -1,0 +1,21 @@
+{
+ "story": "rc-agatha-christie",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Neele": "Neel"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Neele": "Neel"
+   }
+  }
+ ]
+}

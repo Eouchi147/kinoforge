@@ -1,0 +1,30 @@
+{
+ "id": "rc-agatha-christie",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For {11|eleven} days, the country searched for Agatha Christie. She was in a spa hotel, signed in under the surname of her husband's lover."
+  },
+  {
+   "say": "December {1926|nineteen twenty-six}, a hundred years ago this winter. Her mother had died that spring. Her husband demanded a divorce. That night, she drove away."
+  },
+  {
+   "say": "Morning. Her car is found by a chalk quarry in Surrey, headlights on. Inside: a fur coat, her driving licence."
+  },
+  {
+   "say": "Hundreds of police searched, and thousands of volunteers. Some suspected the husband. Some said publicity stunt."
+  },
+  {
+   "say": "Meanwhile, in Harrogate, a quiet guest played billiards. Mrs Teresa Neele, from Cape Town. Two musicians in the hotel band recognised her."
+  },
+  {
+   "say": "Memory loss, said her husband and two doctors. Revenge, says one author. Others see a woman in deep distress, who fled."
+  },
+  {
+   "say": "Why did she go? Open question. Her autobiography barely mentions it. Her heart was broken, and she did not wish to dwell on it."
+  },
+  {
+   "say": "She owed nobody an answer. But she taught us to weigh the clues. Lost memory, a message to him, or heartbreak?"
+  }
+ ]
+}

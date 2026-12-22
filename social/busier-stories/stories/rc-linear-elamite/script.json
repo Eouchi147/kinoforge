@@ -1,0 +1,30 @@
+{
+ "id": "rc-linear-elamite",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Look at these four signs. The last two are the same. That one detail may have cracked a script silent for four thousand years."
+  },
+  {
+   "say": "Linear Elamite, from ancient Iran. Diggers found it at Susa over a century ago. Only about forty texts are known."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, François Desset studied silver beakers made for kings. Whose name ends in the same sound, twice? Say it with me. Shilhaha."
+  },
+  {
+   "say": "One name gave him sounds. Those sounds opened more names: a king, Eparti. A great god, Napiresha."
+  },
+  {
+   "say": "By {2022|twenty twenty-two}, his team claimed {72|seventy-two} signs, about {96|ninety-six} per cent of the known writing. One beaker says: I am the servant of Napiresha."
+  },
+  {
+   "say": "Not everyone is convinced. Jacob Dahl, at Oxford, says the signs cannot all be sounds. And nobody recorded where the key beakers were dug up."
+  },
+  {
+   "say": "Deciphered? Plausible. Even his team says it is not complete. We can sound out words we do not understand."
+  },
+  {
+   "say": "A king with a double sound in his name may have opened a lost world. Does your name repeat a sound?"
+  }
+ ]
+}

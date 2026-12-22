@@ -1,0 +1,30 @@
+{
+ "id": "rc-flannan-isles",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Three lighthouse keepers vanish. Their logbook tells of a terrible storm, and grown men praying. A chilling page. Somebody made it up."
+  },
+  {
+   "say": "The Flannan Isles, off Scotland, December {1900|nineteen hundred}. A steamer sees no light. On Boxing Day, a relief ship lands. Nobody answers. Beds unmade. The clock stopped."
+  },
+  {
+   "say": "The untouched meal? The overturned chair? A poem made those famous. The official report: clean pots, tidy kitchen."
+  },
+  {
+   "say": "And the praying log? Its earliest known printing is a pulp magazine, in {1929|nineteen twenty-nine}. The real last notes were plain readings, on a slate."
+  },
+  {
+   "say": "Now the real clue. At the west landing, {33|thirty-three} metres above the sea, a box was smashed. Railings bent. A rock of over a ton, moved."
+  },
+  {
+   "say": "The inspector's reading: they went down to save their ropes, and one huge wave took all three."
+  },
+  {
+   "say": "The sea? Plausible. But no body was found, and some damage may be from a later storm."
+  },
+  {
+   "say": "James Ducat. Thomas Marshall. Donald McArthur. One of them left his coat behind. Did he run down to help? Would you?"
+  }
+ ]
+}

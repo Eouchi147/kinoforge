@@ -1,0 +1,21 @@
+{
+ "story": "rc-linear-elamite",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Desset": "Dessay"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Desset": "Dessay"
+   }
+  }
+ ]
+}

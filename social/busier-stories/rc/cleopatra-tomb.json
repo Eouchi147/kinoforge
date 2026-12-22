@@ -1,0 +1,27 @@
+{
+ "story": "rc-cleopatra-tomb",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Taposiris": "Tappo-sigh-ris",
+    "Zahi": "Zahee",
+    "Hawass": "Hah-wahss",
+    "Martínez": "Marteenez"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Taposiris": "Tappo-sigh-ris",
+    "Zahi": "Zahee",
+    "Hawass": "Hah-wahss",
+    "Martínez": "Marteenez"
+   }
+  }
+ ]
+}

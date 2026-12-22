@@ -1,0 +1,30 @@
+{
+ "id": "rc-copiale-cipher",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "To join this secret society, you had to read a blank page. Then they plucked a hair from your eyebrow, and called it an operation."
+  },
+  {
+   "say": "We know, because somebody cracked this. {105|One hundred and five} pages, about {75,000|seventy-five thousand} signs, written in Germany in the {1700s|seventeen hundreds}."
+  },
+  {
+   "say": "In {2011|twenty eleven}, three researchers in America and Sweden treated it as a foreign language, with tools from machine translation."
+  },
+  {
+   "say": "First guess: the ordinary letters carry the message. Nonsense. Those letters were the trap. They are only spaces."
+  },
+  {
+   "say": "The strange signs did the talking. Slowly, they spoke German. Secret. Ceremony. The candidate."
+  },
+  {
+   "say": "The society called itself the Oculists, the eye people. Failed the blank page? They gave you spectacles. Still nothing? They washed your eyes. Then came the plucking."
+  },
+  {
+   "say": "Really cracked? Established. It reads as German. Though when it was solved, a few large signs still hid the names of people and groups."
+  },
+  {
+   "say": "To them, sight meant knowledge. So here is your test, candidate. This page is blank. Look closely. What do you read?"
+  }
+ ]
+}

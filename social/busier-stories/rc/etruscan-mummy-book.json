@@ -1,0 +1,25 @@
+{
+ "story": "rc-etruscan-mummy-book",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Nethuns": "Nethoons",
+    "Barić": "Barich",
+    "Mihajlo": "Mihailo"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Nethuns": "Nethoons",
+    "Barić": "Barich",
+    "Mihajlo": "Mihailo"
+   }
+  }
+ ]
+}

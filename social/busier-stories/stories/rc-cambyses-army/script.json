@@ -1,0 +1,33 @@
+{
+ "id": "rc-cambyses-army",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Fifty thousand soldiers sit down to breakfast in the desert. Nobody ever sees them again."
+  },
+  {
+   "say": "That is how Herodotus tells it. Around {524|five twenty-four} BC, Cambyses of Persia holds Egypt. He sends an army west, to burn a famous oracle."
+  },
+  {
+   "say": "They reach an oasis. Then nothing. The oracle's people said a great south wind buried them in sand. Nobody else, Herodotus admits, knew."
+  },
+  {
+   "say": "In {2009|two thousand and nine}, two Italian brothers announced bones, weapons and jewellery. Egypt's antiquities chief called it unfounded."
+  },
+  {
+   "say": "Egyptologist Olaf Kaper says a sandstorm is highly unlikely to kill anyone. So what stops an army?"
+  },
+  {
+   "say": "At the Dakhla oasis, he read temple blocks carved for a rebel pharaoh, Petubastis. Perhaps the army was marching at him, and he won."
+  },
+  {
+   "say": "Later, King Darius crushed the revolt. The sandstorm, Kaper argues, hid the shame."
+  },
+  {
+   "say": "Beaten by a rebel? Plausible. But the blocks name a king, not a battle. And fifty thousand looks too many."
+  },
+  {
+   "say": "No battlefield. No bones. Two stories. You decide: storm, or cover-up?"
+  }
+ ]
+}

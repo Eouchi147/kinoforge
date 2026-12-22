@@ -1,0 +1,33 @@
+{
+ "id": "rc-genghis-tomb",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "They say everyone who saw Genghis Khan's funeral was killed, to hide the grave. Great story. Nobody at the time wrote it down."
+  },
+  {
+   "say": "He died in {1227|twelve twenty-seven}, on campaign in China. The Mongols' own Secret History gives it one line: he ascended to heaven. No grave."
+  },
+  {
+   "say": "So people filled the gap. A thousand horses trampled the ground flat. A river was turned to run over him. Which one would you believe?"
+  },
+  {
+   "say": "Marco Polo does describe killings on a funeral road. But for a later khan, Möngke."
+  },
+  {
+   "say": "Many look to one mountain: Burkhan Khaldun, where he went to pray. It became the Great Taboo: only the royal family could enter."
+  },
+  {
+   "say": "Modern searchers tried without a spade: satellites, drones, volunteers online. They marked {55|fifty-five} possible ancient sites. None is known to be his."
+  },
+  {
+   "say": "Many Mongolians do not want him dug up. Not superstition, says historian Jack Weatherford. Respect."
+  },
+  {
+   "say": "The tomb? Awaiting discovery. The killings, the horses, the river? Legends."
+  },
+  {
+   "say": "Now imagine you find it, alone, on that mountain. Would you tell anyone?"
+  }
+ ]
+}

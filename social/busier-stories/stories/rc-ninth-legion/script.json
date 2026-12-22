@@ -1,0 +1,30 @@
+{
+ "id": "rc-ninth-legion",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A Roman legion of about {5,000|five thousand} men drops out of history. Legend says Scotland swallowed it. So why is its stamp on a roof tile in the Netherlands?"
+  },
+  {
+   "say": "York, the year {108|one hundred and eight}. The Ninth Legion puts its name on a stone gateway. Its last dated trace in Britain."
+  },
+  {
+   "say": "A {1954|nineteen fifty-four} novel, The Eagle of the Ninth, made the massacre famous. No battlefield has ever been found."
+  },
+  {
+   "say": "In {1959|nineteen fifty-nine}, the tile turns up at Nijmegen, stamped by the Ninth. Later, a harness pendant nearby, with the same name."
+  },
+  {
+   "say": "So the legion moved? Perhaps only part of it. A tile tells you who was there, not how many."
+  },
+  {
+   "say": "Decades later, a column in Rome lists {33|thirty-three} legions. Look for the Ninth. It is gone."
+  },
+  {
+   "say": "How did it end? Open question. Some say a war in the East. A {2021|twenty twenty-one} study says Britain after all, around {122|one twenty-two}: beaten, then disbanded."
+  },
+  {
+   "say": "Three trails: Britain, the Rhine, the East. You have one spade, and one summer. Where do you dig?"
+  }
+ ]
+}

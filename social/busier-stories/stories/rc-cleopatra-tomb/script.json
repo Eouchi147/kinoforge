@@ -1,0 +1,33 @@
+{
+ "id": "rc-cleopatra-tomb",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A tunnel under a temple. A port under the sea. And one woman certain that Cleopatra is close."
+  },
+  {
+   "say": "Ancient writers say Cleopatra was laid beside Mark Antony, in one tomb. Nobody has ever found it."
+  },
+  {
+   "say": "Since {2005|two thousand and five}, Kathleen Martínez has searched Taposiris Magna, a temple west of Alexandria. Her idea: the queen was hidden there from Rome."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, her team announced a tunnel {1,300|thirteen hundred} metres long. In {2025|twenty twenty-five}, divers followed the trail out to sea: anchors, broken jars, a lost port."
+  },
+  {
+   "say": "And a small marble head. Cleopatra, says Martínez. No, says Egypt's former antiquities minister, Zahi Hawass. Roman, and later."
+  },
+  {
+   "say": "The catch? A port tells you the temple was busy. Not who is buried there."
+  },
+  {
+   "say": "Many archaeologists still look near her palace in Alexandria. Part of it is now under water."
+  },
+  {
+   "say": "Is she at the temple? Open question. Coins with her face, yes. A grave with her name, no."
+  },
+  {
+   "say": "You have one team of divers. Do you send them to the temple, or to the drowned palace?"
+  }
+ ]
+}
