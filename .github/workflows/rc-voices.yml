@@ -1,0 +1,42 @@
+# Voices for the Residual Continuum shorts (Eouchi147/rc-render, shorts/), Sam's yes of 22 Dec 2026. Lives on branches only.
+# Push social/busier-stories/rc/jobs/<name>.json (a list of film ids, written by rc-render shorts/tools/takes.py with rc/<id>.json).
+# Free models only. Takes go to the release rc-voices as <id>__<label>.wav or .mp3. The key is the secret; no agent sees it.
+name: rc-voices
+on:
+  push:
+    paths: ['social/busier-stories/rc/jobs/*.json']
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { ids: '${{ steps.p.outputs.ids }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/busier-stories/rc/jobs/ | tail -1)
+          echo "ids=$(python3 -c "import json,sys;print(json.dumps(json.load(open(sys.argv[1]))))" "$f")" >> "$GITHUB_OUTPUT"
+      - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: gh release view rc-voices > /dev/null 2>&1 || gh release create rc-voices --title rc-voices --prerelease --notes "Narration takes for the Residual Continuum shorts. Working files." || true
+  voice:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy: { fail-fast: false, max-parallel: 4, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
+    env: { ID: '${{ matrix.id }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: for k in 1 2 3; do timeout 150 sudo sh -c 'apt-get update -qq && apt-get install -y -qq ffmpeg > /dev/null' && break; done
+      - name: voice the takes, again after a pause when one fails
+        env: { OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}' }
+        run: |
+          for k in 1 2 3 4; do
+            python3 social/busier-stories/lib/audition.py "social/busier-stories/rc/$ID.json" out 2>&1 | tee log.txt
+            grep -q '^FAIL' log.txt || break; sleep $((k * 25))
+          done
+      - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          shopt -s nullglob; cd out; for f in *.wav *.mp3; do mv "$f" "${ID}__$f"; done
+          F=("${ID}__"*); [ ${#F[@]} -gt 0 ] || { echo '::error::no takes'; exit 1; }
+          gh release upload rc-voices "${F[@]}" --clobber
