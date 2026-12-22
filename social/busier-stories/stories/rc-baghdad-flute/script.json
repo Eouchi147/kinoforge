@@ -1,0 +1,30 @@
+{
+ "id": "rc-baghdad-flute",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Before the phone, before the radio, before the record, there was a flute that played by itself. In Baghdad."
+  },
+  {
+   "say": "Around {850|the year eight fifty}, three brothers worked for the caliph. The Banu Musa. They wrote a book of a hundred ingenious machines."
+  },
+  {
+   "say": "Cups that refill themselves. Fountains that change shape. Jugs that pour only when they want to. And the flute."
+  },
+  {
+   "say": "One. Water fills a tank, and pushes the air out, through the flute. That is the breath."
+  },
+  {
+   "say": "Two. A drum turns slowly, driven by water. It is covered with little pins."
+  },
+  {
+   "say": "Three. Each pin lifts a lever, and each lever opens a hole. That is the finger."
+  },
+  {
+   "say": "Now the big idea. Move the pins, and you get another song. Same machine, new music. Some call it the first programmable machine."
+  },
+  {
+   "say": "Did they build it? Strong evidence. The text explains how to set the tune. A music box still works this way. What song would you give it first?"
+  }
+ ]
+}

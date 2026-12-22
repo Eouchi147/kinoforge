@@ -1,0 +1,23 @@
+{
+ "story": "rc-haya-steel",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Haya": "Hah-yah",
+    "Tanzania": "Tan-zuh-nee-uh"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Haya": "Hah-yah",
+    "Tanzania": "Tan-zuh-nee-uh"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-dholavira",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "How do you build a city on an island of salt, where it hardly ever rains? You catch every drop."
+  },
+  {
+   "say": "Dholavira, in India, about {4,500|forty-five hundred} years ago. A city of the Indus people. Around it: a white desert of salt."
+  },
+  {
+   "say": "There were two streams. They ran in the rainy season, and then they were gone."
+  },
+  {
+   "say": "One. Build dams across the streams, and turn the flood towards the city."
+  },
+  {
+   "say": "Two. Lead it into giant tanks. At least sixteen of them. One is cut into the solid rock: {79|seventy-nine} metres long, and seven metres deep."
+  },
+  {
+   "say": "Three. The city slopes, by thirteen metres. So each tank feeds the next one, all the way down."
+  },
+  {
+   "say": "Enough for a city? Strong evidence. People lived here for more than a thousand years."
+  },
+  {
+   "say": "Over one gate hung a sign, three metres long, with ten big white letters. Nobody can read it. Perhaps the first billboard in the world. What do you think it said?"
+  }
+ ]
+}

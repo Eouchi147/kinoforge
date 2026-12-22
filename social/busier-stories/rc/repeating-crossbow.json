@@ -1,0 +1,23 @@
+{
+ "story": "rc-repeating-crossbow",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Zhuge": "Joo-guh",
+    "Liang": "Lee-ahng"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Zhuge": "Joo-guh",
+    "Liang": "Lee-ahng"
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "story": "rc-oldest-needle",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Denisova": "Den-ee-soh-vah",
+    "Denisovans": "Den-ee-soh-vuns",
+    "Denisovan": "Den-ee-soh-vun"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Denisova": "Den-ee-soh-vah",
+    "Denisovans": "Den-ee-soh-vuns",
+    "Denisovan": "Den-ee-soh-vun"
+   }
+  }
+ ]
+}

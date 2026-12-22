@@ -1,0 +1,23 @@
+{
+ "story": "rc-platinum-trick",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Tolita": "Toh-lee-tah",
+    "sintering": "sin-ter-ing"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Tolita": "Toh-lee-tah",
+    "sintering": "sin-ter-ing"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-windcatcher",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "It is over forty degrees in the shade. This house has no electricity. And inside, it is cool."
+  },
+  {
+   "say": "Yazd, in the desert of Iran. The city has about seven hundred of these towers. In Persian they are called badgir: wind catcher."
+  },
+  {
+   "say": "One. High above the roof, the wind is faster, and cleaner. Tall slots catch it."
+  },
+  {
+   "say": "Two. Walls inside the tower send the wind down, into the rooms. It pushes the hot air up, and out of the other side."
+  },
+  {
+   "say": "Three. The clever part. Let the air pass over cool water, from a tunnel under the desert. The water evaporates, and takes the heat with it."
+  },
+  {
+   "say": "No wind today? The tower still works like a chimney, and pulls the hot air out."
+  },
+  {
+   "say": "Does it really cool? Established. By up to ten degrees, engineers say. The tallest here is {33|thirty-three} metres."
+  },
+  {
+   "say": "Today, architects are copying it, from London to Abu Dhabi. No plug. No bill. No noise. Why did we stop building them?"
+  }
+ ]
+}

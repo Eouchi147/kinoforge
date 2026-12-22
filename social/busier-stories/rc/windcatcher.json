@@ -1,0 +1,23 @@
+{
+ "story": "rc-windcatcher",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Yazd": "Yahzd",
+    "badgir": "bahd-geer"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Yazd": "Yahzd",
+    "badgir": "bahd-geer"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-oldest-needle",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Look at this needle. You could sew on a button with it. It is fifty thousand years old. And it was probably not made by our kind of human."
+  },
+  {
+   "say": "It was found in {2016|twenty sixteen}, in Denisova Cave, in the mountains of Siberia."
+  },
+  {
+   "say": "It is about seven centimetres long, made from the bone of a large bird. And at the end: a tiny, perfect hole."
+  },
+  {
+   "say": "Think about that hole. You need a sharp stone, a steady hand, and an idea. Thread."
+  },
+  {
+   "say": "And why sew? A fur over your shoulders lets the wind in. A sewn coat does not. With this, you can live in the cold."
+  },
+  {
+   "say": "It lay in the same layer as bones of Denisovans, a lost kind of human. We knew them first from one finger bone."
+  },
+  {
+   "say": "So did they make it? Plausible. But Neanderthals and our own ancestors used that cave too, and layers can mix."
+  },
+  {
+   "say": "Some people today still carry a little Denisovan in their blood. Who taught whom to sew?"
+  }
+ ]
+}

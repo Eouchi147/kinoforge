@@ -1,0 +1,30 @@
+{
+ "id": "rc-trajan-column",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Tourists walk around this column in Rome and take a photo. Most of them never find out that you can walk up inside it."
+  },
+  {
+   "say": "Trajan's Column. Finished in {113|the year one hundred and thirteen}. Thirty metres of marble, with a war story winding around it like a comic strip."
+  },
+  {
+   "say": "More than two thousand six hundred people are carved on it. The emperor alone appears {58|fifty-eight} times."
+  },
+  {
+   "say": "Now, the inside. The column is a stack of giant round blocks. Each one weighs about thirty tonnes."
+  },
+  {
+   "say": "And into each block, they cut a piece of a spiral staircase. A hundred and eighty-five steps, that had to meet perfectly when the blocks were stacked."
+  },
+  {
+   "say": "{43|forty-three} small slits let in the light. From below, you would never notice them."
+  },
+  {
+   "say": "The top block weighs more than fifty tonnes. No normal crane could reach that high. So they probably built a tower around it."
+  },
+  {
+   "say": "Carved inside solid marble? Established. It is still there, and it is almost always locked. Would you go up, if I had the key?"
+  }
+ ]
+}

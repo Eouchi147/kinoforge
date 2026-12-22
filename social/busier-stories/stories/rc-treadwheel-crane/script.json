@@ -1,0 +1,30 @@
+{
+ "id": "rc-treadwheel-crane",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Who built the great cathedrals? People, walking all day in a giant hamster wheel."
+  },
+  {
+   "say": "Every heavy stone has to go up. And there is no engine. So you need a trick that makes a person stronger."
+  },
+  {
+   "say": "One. Climb inside a big wooden wheel, and walk. Your weight turns it."
+  },
+  {
+   "say": "Two. The wheel is big, the axle is thin. Many steps for you, a few centimetres for the rope. But with enormous force."
+  },
+  {
+   "say": "The Romans knew it. On the tomb of a builder's family in Rome, you can see one, with five men inside."
+  },
+  {
+   "say": "Add pulleys, and a small crew could lift six tonnes."
+  },
+  {
+   "say": "As the walls grew, the crane went up with them. When the roof was finished, some were simply left there. A few are still up in the attic."
+  },
+  {
+   "say": "Did they really build cathedrals like this? Established. And one more thing: hardly any had a brake. Would you walk in it, {30|thirty} metres above the floor?"
+  }
+ ]
+}

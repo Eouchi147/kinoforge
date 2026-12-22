@@ -1,0 +1,30 @@
+{
+ "id": "rc-haya-steel",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In the nineteen seventies, a few old men in Tanzania built a furnace out of mud. They were about to change the history of steel."
+  },
+  {
+   "say": "They were Haya, from the shore of Lake Victoria. As young men, they had seen steel being made. Then cheap metal arrived from Europe, and everybody stopped."
+  },
+  {
+   "say": "An archaeologist, Peter Schmidt, asked them: can you do it again?"
+  },
+  {
+   "say": "One. Dig a pit, and fill it with burned swamp reeds. That is the carbon."
+  },
+  {
+   "say": "Two. Build a cone of clay, as tall as a person. Fill it with charcoal and iron ore."
+  },
+  {
+   "say": "Three. Push clay pipes deep into the fire, and pump. The air heats up inside the pipes, before it touches the coals. So the fire gets far hotter."
+  },
+  {
+   "say": "It took them five tries. The fifth gave good steel."
+  },
+  {
+   "say": "Then they dug, and found thirteen old furnaces just like it, about fifteen hundred years old or more. Steel, that early? Strong evidence. What else did we forget to ask our grandparents?"
+  }
+ ]
+}

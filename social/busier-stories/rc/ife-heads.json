@@ -1,0 +1,25 @@
+{
+ "story": "rc-ife-heads",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Ife": "Ee-fay",
+    "Frobenius": "Froh-bay-nee-us",
+    "Yoruba": "Yor-uh-bah"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Ife": "Ee-fay",
+    "Frobenius": "Froh-bay-nee-us",
+    "Yoruba": "Yor-uh-bah"
+   }
+  }
+ ]
+}

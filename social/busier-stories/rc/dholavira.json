@@ -1,0 +1,23 @@
+{
+ "story": "rc-dholavira",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Dholavira": "Doh-lah-vee-rah",
+    "Indus": "In-duss"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Dholavira": "Doh-lah-vee-rah",
+    "Indus": "In-duss"
+   }
+  }
+ ]
+}

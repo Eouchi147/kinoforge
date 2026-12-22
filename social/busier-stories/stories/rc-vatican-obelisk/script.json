@@ -1,0 +1,30 @@
+{
+ "id": "rc-vatican-obelisk",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Rome, {1586|fifteen eighty-six}. A stone of more than three hundred tonnes is hanging in the air. And they say anyone who speaks will be hanged."
+  },
+  {
+   "say": "It is an obelisk from Egypt. The Pope wants it moved to the front of Saint Peter's. Just {250|two hundred and fifty} metres. Everyone says it is impossible."
+  },
+  {
+   "say": "Hundreds of people send ideas. The winner is Domenico Fontana. He builds a wooden castle around the stone."
+  },
+  {
+   "say": "Forty winches. Ropes as thick as your wrist. Eight or nine hundred men, and teams of horses. Trumpet: pull. Bell: stop."
+  },
+  {
+   "say": "Now the legend. Halfway up, the ropes begin to smoke. They are going to snap. A sailor shouts: water on the ropes!"
+  },
+  {
+   "say": "Wet rope shrinks, and grips. The stone is saved. And instead of hanging him, the Pope gives his town a reward: palm leaves for Easter."
+  },
+  {
+   "say": "The obelisk moved: that part is certain. The shout, and the hanging? Mixed record. The story was only written down much later."
+  },
+  {
+   "say": "You see the smoke. You know the answer. Do you shout?"
+  }
+ ]
+}

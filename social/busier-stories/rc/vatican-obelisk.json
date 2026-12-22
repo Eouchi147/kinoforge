@@ -1,0 +1,23 @@
+{
+ "story": "rc-vatican-obelisk",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Domenico": "Doh-meh-nee-koh",
+    "Fontana": "Fon-tah-nah"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Domenico": "Doh-meh-nee-koh",
+    "Fontana": "Fon-tah-nah"
+   }
+  }
+ ]
+}

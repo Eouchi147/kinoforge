@@ -1,0 +1,25 @@
+{
+ "story": "rc-pont-du-gard",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Pont": "Pawn",
+    "Gard": "Gahr",
+    "Nîmes": "Neem"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Pont": "Pawn",
+    "Gard": "Gahr",
+    "Nîmes": "Neem"
+   }
+  }
+ ]
+}

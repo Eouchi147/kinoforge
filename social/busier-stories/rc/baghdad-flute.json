@@ -1,0 +1,25 @@
+{
+ "story": "rc-baghdad-flute",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Banu": "Bah-noo",
+    "Musa": "Moo-sah",
+    "caliph": "kay-liff"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Banu": "Bah-noo",
+    "Musa": "Moo-sah",
+    "caliph": "kay-liff"
+   }
+  }
+ ]
+}
