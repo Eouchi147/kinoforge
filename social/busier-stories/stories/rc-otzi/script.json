@@ -1,0 +1,30 @@
+{
+ "id": "rc-otzi",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render (shorts/). Not a Busier story.",
+ "beats": [
+  {
+   "say": "The victim is about {45|forty-five}. He has been dead for five thousand three hundred years. And he was shot in the back."
+  },
+  {
+   "say": "Hikers found him in {1991|nineteen ninety-one}, high in the Alps, melting out of the ice. They call him Ötzi."
+  },
+  {
+   "say": "The arrow went in behind his left shoulder and cut an artery. He bled to death. But look at his right hand. It is sliced almost to the bone. Perhaps from blocking a blade."
+  },
+  {
+   "say": "His last meal was still inside him. Ibex, deer, and wheat."
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, his DNA was read again, properly. His skin was darker than most Europeans' today. He was probably going bald. And about {90|ninety} per cent of his ancestry goes back to early farmers from Anatolia, today's Turkey."
+  },
+  {
+   "say": "So for thirty years, we had probably been drawing his face wrong."
+  },
+  {
+   "say": "Killed by an arrow? Established. Who, and why? An open question."
+  },
+  {
+   "say": "Five thousand years of evidence, a body, a weapon. And not one suspect."
+  }
+ ]
+}

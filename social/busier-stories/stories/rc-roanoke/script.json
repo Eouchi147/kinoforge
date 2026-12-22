@@ -1,0 +1,30 @@
+{
+ "id": "rc-roanoke",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render (shorts/). Not a Busier story.",
+ "beats": [
+  {
+   "say": "More than a hundred people vanished, and left one word carved on a post."
+  },
+  {
+   "say": "Roanoke Island, {1587|fifteen eighty-seven}. An English colony, short of supplies. Its governor, John White, sailed home for help. It took him three years to get back."
+  },
+  {
+   "say": "The place was empty. And there, on the post: Croatoan."
+  },
+  {
+   "say": "It sounds like a curse. It was an address. Croatoan was the next island down the coast, home to people the English knew. And they had agreed to carve where they were going."
+  },
+  {
+   "say": "White set out to look. A storm turned him away, and he never got there."
+  },
+  {
+   "say": "Today it is called Hatteras. In {2025|twenty twenty-five}, archaeologists there reported heaps of tiny iron flakes, the kind that fly off a blacksmith's hammer. The layer dates to about the right time."
+  },
+  {
+   "say": "Case closed? Not yet. Sceptics want to see a forge, or a grave. And it hasn't been through peer review."
+  },
+  {
+   "say": "So: they moved in with the neighbours? Plausible. The strangest thing about the lost colony may be that it told us where it went."
+  }
+ ]
+}
