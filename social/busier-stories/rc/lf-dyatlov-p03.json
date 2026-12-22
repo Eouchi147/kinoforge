@@ -1,0 +1,19 @@
+{
+ "story": "rc-lf-dyatlov-p03",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Thibeaux-Brignolle": "Teebo Breen-yoll",
+    "Kholat Syakhl": "Holat Syakhl",
+    "Vozrozhdenny": "Vozrozh-dyonny",
+    "Zolotaryov": "Zolotar-yoff",
+    "Gaume": "Gome",
+    "Puzrin": "Poozrin"
+   }
+  }
+ ]
+}

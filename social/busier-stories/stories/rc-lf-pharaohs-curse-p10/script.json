@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-pharaohs-curse-p10",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In {1973|nineteen seventy-three}, in Krakow, in Poland, about a dozen experts opened the tomb of King Casimir the Fourth."
+  },
+  {
+   "say": "The king had been dead for nearly five hundred years. And then, the story goes, they began to die. Ten of the twelve, within weeks, according to a recent press release from an American university. If you wanted a real curse, it would look exactly like this."
+  },
+  {
+   "say": "A microbiologist, Boleslaw Smyk, tested the tomb. He found a mould, Aspergillus flavus. It can grow in old, damp, closed places. It can infect weak lungs, and it makes poisons. So this is the theory at its strongest: the curse is alive, and it's a fungus."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-pharaohs-curse-p08",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In {2002|two thousand and two}, a doctor in Australia, Mark Nelson, tested the mummy's curse the way you'd test a medicine."
+  },
+  {
+   "say": "He took Howard Carter's own records, and listed {44|forty-four} Westerners who were in Egypt at the time. {25|Twenty-five} of them were in the tomb on the dangerous days: when the burial chamber was opened, or the sarcophagus, or the coffins, or when the mummy was examined. Eleven more were in Egypt, but stayed away. That's his comparison."
+  },
+  {
+   "say": "A curse should make people die sooner. So, did it? On average, the ones who were there lived another {20.8|twenty point eight} years. They died at {70|seventy}. In the nineteen twenties, that was a good long life."
+  },
+  {
+   "say": "But here's the honest part. The eleven who stayed away lived longer. They reached {75|seventy-five}, on average. Five years more. So is that it? Is that the curse?"
+  }
+ ]
+}

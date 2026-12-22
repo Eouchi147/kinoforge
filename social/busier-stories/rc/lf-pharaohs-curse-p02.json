@@ -1,0 +1,14 @@
+{
+ "story": "rc-lf-pharaohs-curse-p02",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "sceptics": "skeptics"
+   }
+  }
+ ]
+}

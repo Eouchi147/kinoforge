@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-tutankhamun-p12",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Line up the suspects, then. The blow to the head? The bone came loose long after death. Ruled out."
+  },
+  {
+   "say": "Malaria? The parasite was in his body. Strong evidence for the infection. As the killer, though, it's a mixed record. The chariot crash? A good film. Mixed record."
+  },
+  {
+   "say": "The broken leg, turning septic, in a young man who may already have been ill? Of all the deaths on offer, that one fits the most evidence. Plausible."
+  },
+  {
+   "say": "And the hippopotamus? No sign of one. But we do like that somebody checked."
+  },
+  {
+   "say": "Our verdict on what killed Tutankhamun: Open question. It's not for lack of science. He was cut apart before the science arrived."
+  },
+  {
+   "say": "What would change our minds? The DNA work done again, with today's methods, in a second laboratory. A close look at that break under a microscope, to see if bone had begun to heal. Or a line of text. For all that gold, not one word in his tomb says how he died."
+  }
+ ]
+}
