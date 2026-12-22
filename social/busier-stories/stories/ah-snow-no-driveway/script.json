@@ -1,0 +1,38 @@
+{
+ "id": "ah-snow-no-driveway",
+ "series": "After hours",
+ "title": "There is no driveway",
+ "hook": "At 5:12 in the morning, Joanne looks out at her driveway.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight, with its own plot; marked Example on screen. Feature claims in the words of busier.ca (site.config.js, checked 22 Dec 2026). No price and no sale named, so it stays true after 31 Dec.",
+ "beats": [
+  {
+   "say": "At {5:12|five twelve} in the morning, Joanne looks out at her driveway. // There is no driveway."
+  },
+  {
+   "say": "Her flight leaves at nine. Her daughter is about to have a baby. // Somewhere under the snow, there is also a car."
+  },
+  {
+   "say": "She calls a snow removal company, and starts apologizing before anyone answers."
+  },
+  {
+   "say": "It is the company's AI receptionist. It asks for her address, and how soon she has to leave."
+  },
+  {
+   "say": "She says: my flight is at nine. // That is urgent, so it puts her straight through to the owner. He is already in his truck."
+  },
+  {
+   "say": "By {6:30|six thirty}, there is a driveway again. // And a car."
+  },
+  {
+   "say": "The lesson: some calls can wait until you open. // Some have a plane to catch."
+  },
+  {
+   "say": "Who answers your phone at five in the morning? For a snow removal company, Busier is one system: an AI receptionist that answers every call in your business's name, day and night, puts urgent calls through to you, and sends you a summary of every call. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

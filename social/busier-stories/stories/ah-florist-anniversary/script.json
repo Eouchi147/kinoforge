@@ -1,0 +1,38 @@
+{
+ "id": "ah-florist-anniversary",
+ "series": "After hours",
+ "title": "Of course I remembered",
+ "hook": "At 11:49 at night, Andre's phone lights up with a reminder.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight, with its own plot; marked Example on screen. Feature claims in the words of busier.ca (site.config.js, checked 22 Dec 2026). No price and no sale named, so it stays true after 31 Dec.",
+ "beats": [
+  {
+   "say": "At {11:49|eleven forty nine} at night, Andre's phone lights up with a reminder. // His anniversary is tomorrow."
+  },
+  {
+   "say": "His wife is asleep beside him. // He does not move. He barely breathes."
+  },
+  {
+   "say": "Very quietly, he searches for a flower shop that opens early."
+  },
+  {
+   "say": "The first one shows no hours. The second one shows no photos. // The third one says: open at seven. With photos of its bouquets."
+  },
+  {
+   "say": "At seven in the morning, Andre is the first customer at the door."
+  },
+  {
+   "say": "At breakfast, there are flowers on the table. // She says: you remembered. // He says: of course."
+  },
+  {
+   "say": "The lesson: when people are in a hurry, they pick the shop that answers their question first."
+  },
+  {
+   "say": "What do people see when they search for you at midnight? For a flower shop, Busier is one system: a website built for you, and your Google Business Profile set up with your services, hours, areas and photos, so both say the same. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

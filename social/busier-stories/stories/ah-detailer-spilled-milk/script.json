@@ -1,0 +1,38 @@
+{
+ "id": "ah-detailer-spilled-milk",
+ "series": "After hours",
+ "title": "Four litres of milk",
+ "hook": "At 6:34 on Thursday evening, four litres of milk tip over in the back of Nora's car.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight, with its own plot; marked Example on screen. Feature claims in the words of busier.ca (site.config.js, checked 22 Dec 2026). No price and no sale named, so it stays true after 31 Dec.",
+ "beats": [
+  {
+   "say": "At {6:34|six thirty four} on Thursday evening, four litres of milk tip over in the back of Nora's car. // The buyer is coming on Saturday."
+  },
+  {
+   "say": "She opens every window. She tries baking soda. // Now it smells like a cake."
+  },
+  {
+   "say": "She finds a detailer's website. Every service is there, with its price, and real open times."
+  },
+  {
+   "say": "She books a deep clean for Friday at eight. // No phone call. // No explaining the milk."
+  },
+  {
+   "say": "On Friday, the detailer opens the car door. // He closes it again. // Then he gets to work."
+  },
+  {
+   "say": "On Saturday, the buyer takes one deep breath, and says yes. // That evening, an email asks Nora for a review. She has a lot to say."
+  },
+  {
+   "say": "The lesson: when booking is easy, people book the embarrassing jobs too."
+  },
+  {
+   "say": "Can people book you without having to explain? For a detailer, Busier is one system: a website with your services, prices and real open times, online booking, and every customer who books asked for a review after their appointment. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

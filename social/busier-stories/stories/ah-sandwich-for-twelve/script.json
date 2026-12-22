@@ -1,0 +1,38 @@
+{
+ "id": "ah-sandwich-for-twelve",
+ "series": "After hours",
+ "title": "Lunch for twelve",
+ "hook": "At 9:26 at night, Owen checks his calendar for tomorrow. Lunch meeting, twelve people.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight, with its own plot; marked Example on screen. Feature claims in the words of busier.ca (site.config.js, checked 22 Dec 2026). No price and no sale named, so it stays true after 31 Dec.",
+ "beats": [
+  {
+   "say": "At {9:26|nine twenty six} at night, Owen checks his calendar for tomorrow. Lunch meeting, twelve people. // Bringing lunch: Owen."
+  },
+  {
+   "say": "He opens his fridge. // He has one lemon."
+  },
+  {
+   "say": "The sandwich shop by his office is closed. But its menu is right there, on its website."
+  },
+  {
+   "say": "He picks twelve sandwiches, and a pickup day. // Tomorrow. // He will pay when he picks them up."
+  },
+  {
+   "say": "Early in the morning, the order is on the owner's phone. // She taps confirm, and slices more bread."
+  },
+  {
+   "say": "At noon, Owen walks in with lunch. // His boss says: you should do this every month. // So he does."
+  },
+  {
+   "say": "The lesson: a big order often starts as a small panic. // Be open for the panic."
+  },
+  {
+   "say": "Can customers order from you tonight, for tomorrow? For a sandwich shop, Busier is one system: your menu on your own website, orders ahead for pickup, and every order sent to your phone for you to confirm. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

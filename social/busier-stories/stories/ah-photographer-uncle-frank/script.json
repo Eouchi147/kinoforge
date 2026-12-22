@@ -1,0 +1,38 @@
+{
+ "id": "ah-photographer-uncle-frank",
+ "series": "After hours",
+ "title": "Even Uncle Frank",
+ "hook": "At 11:08 at night, Elena plans one photo for her mother's eightieth birthday.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight, with its own plot; marked Example on screen. Feature claims in the words of busier.ca (site.config.js, checked 22 Dec 2026). No price and no sale named, so it stays true after 31 Dec.",
+ "beats": [
+  {
+   "say": "At {11:08|eleven oh eight} at night, Elena plans one photo for her mother's eightieth birthday. // The whole family. Nine people."
+  },
+  {
+   "say": "Everyone has promised to come. // Everyone promised last year, too."
+  },
+  {
+   "say": "On a photographer's website, she picks Sunday at two. // It asks for a deposit. She pays it, right there."
+  },
+  {
+   "say": "Then she writes to the family: it is booked, and it is paid. Be there."
+  },
+  {
+   "say": "On Sunday at two, nine people stand in front of the camera. // Even Uncle Frank."
+  },
+  {
+   "say": "The photographer kept her whole afternoon free for them. // She did not spend it waiting."
+  },
+  {
+   "say": "The lesson: a small deposit turns a maybe into a plan."
+  },
+  {
+   "say": "How many of your bookings never show up? For a photographer, Busier is one system: a website where customers book your real open times, and pay in full or leave a deposit when they book, with the money going straight to your account. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

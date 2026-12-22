@@ -1,0 +1,38 @@
+{
+ "id": "ah-barber-own-haircut",
+ "series": "After hours",
+ "title": "He cut it himself",
+ "hook": "At 10:43 on Sunday night, Theo cuts his own hair.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight, with its own plot; marked Example on screen. Feature claims in the words of busier.ca (site.config.js, checked 22 Dec 2026). No price and no sale named, so it stays true after 31 Dec.",
+ "beats": [
+  {
+   "say": "At {10:43|ten forty three} on Sunday night, Theo cuts his own hair. // His job interview is on Tuesday."
+  },
+  {
+   "say": "He followed a video. // The video made it look easy."
+  },
+  {
+   "say": "He tries a hat. The hat is perfect. // He cannot wear a hat to an interview."
+  },
+  {
+   "say": "The barber shop on his street is closed. But its website shows real open times."
+  },
+  {
+   "say": "Monday at five is open. // He takes it. // Booked."
+  },
+  {
+   "say": "On Monday, the barber looks at the left side. Then the right side. // He asks no questions."
+  },
+  {
+   "say": "The lesson: nobody plans a hair emergency. // Be easy to book when it happens."
+  },
+  {
+   "say": "Can a customer book you on a Sunday night? For a barber, Busier is one system: a website with online booking, your real open times, day and night, and every booking sent straight to your phone and your calendar. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}

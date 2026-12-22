@@ -1,0 +1,38 @@
+{
+ "id": "ah-tailor-cello-zipper",
+ "series": "After hours",
+ "title": "Two safety pins",
+ "hook": "At 12:48 at night, Nadia tries on her concert dress one last time.",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "example": true,
+ "sources": [],
+ "note": "An invented example in the shape of ah-salon-midnight, with its own plot; marked Example on screen. Feature claims in the words of busier.ca (site.config.js, checked 22 Dec 2026). No price and no sale named, so it stays true after 31 Dec.",
+ "beats": [
+  {
+   "say": "At {12:48|twelve forty eight} at night, Nadia tries on her concert dress one last time. // The zipper breaks."
+  },
+  {
+   "say": "On Friday, she plays the cello in front of four hundred people. // She owns two safety pins."
+  },
+  {
+   "say": "A tailor's website has a chat. She types: can you replace a zipper by Friday?"
+  },
+  {
+   "say": "The chat answers from the tailor's own information. // Yes. A zipper takes two days."
+  },
+  {
+   "say": "Wednesday at nine is open. // She takes it. // Booked. // Now she can sleep."
+  },
+  {
+   "say": "On Friday, four hundred people listen to the cello. // Nobody thinks about the zipper."
+  },
+  {
+   "say": "The lesson: a worried customer does not want a form. // She wants an answer."
+  },
+  {
+   "say": "Who answers your customers after midnight? For a tailor, Busier is one system: an AI chat on your website that answers from your own information, takes bookings day and night, and saves every customer, so you can follow up. {busier.ca|Busier dot C A.}"
+  }
+ ]
+}
