@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 22 Dec 2026
+- Voice lane, second lend to Residual Continuum: 21 long films as 290 parts of about a minute (`social/busier-stories/rc/lf-*-p*.json`), one take each with narrators D and F, free models, jobs long-voices-11 to 17. On branch claude/project-thread-7fu5d3 only. Cost: 0.
 - Voice lane lent to Residual Continuum (Sam's yes, 22 Dec): 12 narrations, two takes each with narrators A, D, F, free models, stories rc-*. On branch claude/project-thread-xda1aa only.
 
 ## 8 Dec 2026
