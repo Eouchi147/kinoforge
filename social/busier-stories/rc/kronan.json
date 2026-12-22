@@ -1,0 +1,25 @@
+{
+ "story": "rc-kronan",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Kronan": "Kroo-nan",
+    "Creutz": "Kroyts",
+    "Öland": "Er-land"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Kronan": "Kroo-nan",
+    "Creutz": "Kroyts",
+    "Öland": "Er-land"
+   }
+  }
+ ]
+}

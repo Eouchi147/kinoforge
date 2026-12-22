@@ -1,0 +1,30 @@
+{
+ "id": "rc-mohenjo-daro-clues",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One of the first great cities on Earth, and nobody can find its king. Name it. Three clues."
+  },
+  {
+   "say": "Clue one. No palace. No golden tomb. Not one statue of a ruler. After a century of digging, we still cannot say who was in charge."
+  },
+  {
+   "say": "Clue two. It had more than {700|seven hundred} wells, and covered drains along its main streets. More than {4,000|four thousand} years ago."
+  },
+  {
+   "say": "Clue three. It stands in Pakistan. It has a brick pool called the Great Bath, and a script nobody alive can read."
+  },
+  {
+   "say": "Got it? Three. Two. One. Mohenjo-daro."
+  },
+  {
+   "say": "Now the new part. In {2026|twenty twenty-six}, archaeologists compared the sizes of its houses, century by century. The gap between big and small homes shrank."
+  },
+  {
+   "say": "In one district, the inequality score fell from {0.39|point three nine} to {0.23|point two three}. So, richer and fairer at once? Plausible. House size is only a rough measure of wealth."
+  },
+  {
+   "say": "A city of drains, and no throne. How many clues did you need?"
+  }
+ ]
+}

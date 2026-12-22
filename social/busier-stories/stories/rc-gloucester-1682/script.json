@@ -1,0 +1,33 @@
+{
+ "id": "rc-gloucester-1682",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The future king of England survived this shipwreck. Then he demanded that the pilot be hanged at once."
+  },
+  {
+   "say": "May {1682|sixteen eighty-two}. The Gloucester carries James, Duke of York, past the sandbanks of Norfolk. About {330|three hundred and thirty} aboard."
+  },
+  {
+   "say": "That evening, an argument. The pilot, James Ayres, wants to hug the coast. The ship's master wants the deep sea."
+  },
+  {
+   "say": "The Duke picks a third way: straight down the middle."
+  },
+  {
+   "say": "At half past five in the morning she hits a sandbank. Within an hour, she is gone."
+  },
+  {
+   "say": "The Duke left late, trying to save a strongbox of papers. Between {130|a hundred and thirty} and {250|two hundred and fifty} people drowned."
+  },
+  {
+   "say": "He blamed the pilot, who went to prison and walked out after a year. Some whispered about a plot to kill the Duke."
+  },
+  {
+   "say": "Two brothers found her in {2007|two thousand and seven}, with wine still sealed in the bottles. The bell proved her name. Whose fault was it? Open question."
+  },
+  {
+   "say": "Three years later, the Duke was king. So who sank the Gloucester: the pilot, the master, or the Duke?"
+  }
+ ]
+}

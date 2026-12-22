@@ -1,0 +1,30 @@
+{
+ "id": "rc-xanadu-clues",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Name this lost city. You get three clues. Count how many you use."
+  },
+  {
+   "say": "Clue one. Astronomers gave its name to a bright region on Titan, a moon of Saturn."
+  },
+  {
+   "say": "Clue two. An emperor spent his summers here. Marco Polo wrote of a palace that could be taken to pieces and moved wherever he liked."
+  },
+  {
+   "say": "Clue three. In {1797|seventeen ninety-seven}, an English poet said he dreamed of it, on opium: a stately pleasure dome."
+  },
+  {
+   "say": "Got it? Three. Two. One. Xanadu. On the map it is Shangdu, the summer capital of Kublai Khan."
+  },
+  {
+   "say": "What most people miss: it is still being dug. In {2025|twenty twenty-five}, archaeologists reopened a temple there and found glazed green tiles, with dragons."
+  },
+  {
+   "say": "So, was the dream city real? Established. Once, more than {100,000|a hundred thousand} people lived there. Ming troops sacked it in {1369|thirteen sixty-nine}."
+  },
+  {
+   "say": "Now it is grass, sky, and low walls. Be honest: how many clues did you need?"
+  }
+ ]
+}

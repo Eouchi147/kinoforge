@@ -1,0 +1,30 @@
+{
+ "id": "rc-kronan",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One of the biggest warships of her time made one turn. Then she blew apart."
+  },
+  {
+   "say": "The Baltic, {1 June 1676|the first of June, sixteen seventy-six}. Kronan leads Sweden's fleet against the Danes and the Dutch. {850|Eight hundred and fifty} people are aboard. About {40|forty} live."
+  },
+  {
+   "say": "Suspect one: the admiral. Lorentz Creutz came from the royal treasury. He had no experience of commanding at sea."
+  },
+  {
+   "say": "Suspect two: a signal. Some officers said another admiral signalled a turn first. Others said only Creutz could decide."
+  },
+  {
+   "say": "Suspect three: the gunpowder. It was stored in the front of the ship. Something set it off."
+  },
+  {
+   "say": "Now the evidence. She turned left with too much sail up. She leaned until the sea came in through her gunports. Then the powder blew off her front right side."
+  },
+  {
+   "say": "So what destroyed Kronan? A bad turn, then a blast. Established. What lit the powder is still unknown. An inquiry sentenced nobody."
+  },
+  {
+   "say": "Divers have since raised {255|two hundred and fifty-five} gold coins and over {30,000|thirty thousand} objects. You are the judge now. The admiral, the signal, or the powder?"
+  }
+ ]
+}

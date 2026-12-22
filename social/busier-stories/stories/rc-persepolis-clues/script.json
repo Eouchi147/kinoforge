@@ -1,0 +1,30 @@
+{
+ "id": "rc-persepolis-clues",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A palace burned. Its payslips did not. Name the place. Three clues."
+  },
+  {
+   "say": "Clue one. Its clerks wrote on wet clay. Grain, wine, workers, who got what. About {30,000|thirty thousand} tablets and pieces."
+  },
+  {
+   "say": "Clue two. The orders came in the name of a Persian king, Darius, around {500|five hundred} BCE."
+  },
+  {
+   "say": "Clue three. It stands in Iran. And in {330|three thirty} BCE, the army of Alexander the Great set it on fire."
+  },
+  {
+   "say": "Got it? Three. Two. One. Persepolis."
+  },
+  {
+   "say": "People say the fire baked those tablets and saved them. Not the big archive. It lay in two rooms in the outer wall, and the fire never reached it."
+  },
+  {
+   "say": "The payslips show it. Unskilled women got a third less than men. Skilled women, the same. Did any woman out-earn the men? Strong evidence. The top ration went to a female boss."
+  },
+  {
+   "say": "The palace fell. The wage list is still here. How many clues did you need?"
+  }
+ ]
+}

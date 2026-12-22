@@ -1,0 +1,30 @@
+{
+ "id": "rc-kyrenia",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "She went down with thousands of almonds on board and spear points in her hull. Somebody, or something, sank her."
+  },
+  {
+   "say": "The Kyrenia ship, a small Greek trader, about {2,300|two thousand three hundred} years ago. Four crew, nearly {400|four hundred} jars, one mile from a harbour in Cyprus."
+  },
+  {
+   "say": "Suspect one: the storm. This coast has no shelter, and bad weather comes without warning."
+  },
+  {
+   "say": "Suspect two: old age. She had been through four major repairs. Shipworm had riddled her planks, and her hull was wrapped in lead."
+  },
+  {
+   "say": "Suspect three: pirates. Spear points turned up in the hull, and some experts think they were stuck in it when she sank."
+  },
+  {
+   "say": "Now the strange part. The captain's scales, weights and purse were missing. And in the wreck lay a small lead curse tablet."
+  },
+  {
+   "say": "Pirates, then? Open question. The first excavators saw no evidence of piracy. Later researchers looked at the spears again, and disagreed."
+  },
+  {
+   "say": "A diving teacher found her in {1965|nineteen sixty-five}, during a storm. So who would you blame: the storm, old age, or pirates?"
+  }
+ ]
+}

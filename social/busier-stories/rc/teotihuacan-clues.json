@@ -1,0 +1,21 @@
+{
+ "story": "rc-teotihuacan-clues",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Teotihuacan": "Tay-oh-tee-wah-kahn"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Teotihuacan": "Tay-oh-tee-wah-kahn"
+   }
+  }
+ ]
+}

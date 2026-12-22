@@ -1,0 +1,25 @@
+{
+ "story": "rc-xanadu-clues",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Shangdu": "Shahng-doo",
+    "Xanadu": "Zan-a-doo",
+    "Kublai": "Koob-lie"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Shangdu": "Shahng-doo",
+    "Xanadu": "Zan-a-doo",
+    "Kublai": "Koob-lie"
+   }
+  }
+ ]
+}

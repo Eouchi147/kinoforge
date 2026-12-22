@@ -1,0 +1,30 @@
+{
+ "id": "rc-teotihuacan-clues",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Name this lost city. Three clues. Its own name? Nobody alive knows it."
+  },
+  {
+   "say": "Clue one. Around the year {400|four hundred}, at least {125,000|a hundred and twenty-five thousand} people lived here, many of them in {2,000|two thousand} apartment compounds."
+  },
+  {
+   "say": "Clue two. Around {550|five fifty}, its greatest monuments were burned. We do not know who lit the fires."
+  },
+  {
+   "say": "Clue three. It has a Pyramid of the Sun and a Pyramid of the Moon, a short drive from Mexico City."
+  },
+  {
+   "say": "Got it? Three. Two. One. Teotihuacan. The Aztecs called it that, long after. It means the place where men become gods."
+  },
+  {
+   "say": "Here is the news. In {2025|twenty twenty-five}, two researchers said the signs on its painted walls are writing, in a language related to Aztec."
+  },
+  {
+   "say": "So do we know what language they spoke? Open question. The researchers say they need more texts."
+  },
+  {
+   "say": "The city's real name may still be on those walls. How many clues did you need?"
+  }
+ ]
+}

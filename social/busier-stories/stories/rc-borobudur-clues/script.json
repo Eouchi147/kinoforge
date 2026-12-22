@@ -1,0 +1,30 @@
+{
+ "id": "rc-borobudur-clues",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Name this lost temple. Three clues. Answer coming up."
+  },
+  {
+   "say": "Clue one. More than a million blocks of stone, cut and stacked without mortar, about twelve hundred years ago."
+  },
+  {
+   "say": "Clue two. Near the top stand {72|seventy-two} bell-shaped domes of stone lattice. Look through the holes, and somebody is sitting inside."
+  },
+  {
+   "say": "Clue three. It lay for centuries under volcanic ash and jungle, on the island of Java. In {1814|eighteen fourteen}, {200|two hundred} men began cutting the trees away."
+  },
+  {
+   "say": "Got it? Three. Two. One. Borobudur, the largest Buddhist temple in the world."
+  },
+  {
+   "say": "Here is what most visitors never hear. Around its foot, the builders carved {160|a hundred and sixty} scenes. Then they buried them behind a wall of stone."
+  },
+  {
+   "say": "Why hide your own art? One leading idea: the temple was slipping outwards, and the new wall held it in. Plausible. Others say the reason was religious."
+  },
+  {
+   "say": "The hidden scenes were found by accident in {1885|eighteen eighty-five}, photographed, and covered up again. How many clues did you need?"
+  }
+ ]
+}

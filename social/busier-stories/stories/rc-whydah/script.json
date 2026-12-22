@@ -1,0 +1,30 @@
+{
+ "id": "rc-whydah",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This bell reads: {THE WHYDAH GALLY 1716|The Whydah Gally, seventeen sixteen}. It proves a wreck off Cape Cod is a pirate ship. What sank her?"
+  },
+  {
+   "say": "April {26|twenty-sixth}, {1717|seventeen seventeen}. Captain Sam Bellamy has {146|a hundred and forty-six} people aboard, and four tonnes of silver and gold."
+  },
+  {
+   "say": "Suspect one: the storm. Winds of {110 km/h|a hundred and ten kilometres an hour}. Waves at least {9|nine} metres high."
+  },
+  {
+   "say": "Suspect two: the weight. The treasure, plus more than {60|sixty} cannon, in one wooden hull."
+  },
+  {
+   "say": "Suspect three: the wine. That same day, the pirates had captured a ship full of Madeira. Did they drink it? Nobody knows."
+  },
+  {
+   "say": "The evidence. Around midnight she hit a sandbar, {150|a hundred and fifty} metres from the beach. Her mast snapped. She rolled, and her own cannon smashed through the decks."
+  },
+  {
+   "say": "So what sank the Whydah? The storm, using a sandbar. Strong evidence. The weight finished her. The wine is only a hunch."
+  },
+  {
+   "say": "Two of her crew lived. The bell stayed under the sand until {1985|nineteen eighty-five}. Who would you blame: the storm, the weight, or the wine?"
+  }
+ ]
+}

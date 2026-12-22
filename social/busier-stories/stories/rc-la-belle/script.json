@@ -1,0 +1,30 @@
+{
+ "id": "rc-la-belle",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "To dig up this shipwreck, they pumped the sea away. First, guess how deep she lay."
+  },
+  {
+   "say": "The French explorer La Salle was aiming for the Mississippi. He missed, and landed in Texas. In {1686|sixteen eighty-six}, his ship La Belle was blown aground and lost."
+  },
+  {
+   "say": "Now go down. {12|Twelve} feet. That is two people tall. Yet finding her took {17|seventeen} years."
+  },
+  {
+   "say": "In {1995|nineteen ninety-five}, divers felt their way to a bronze cannon. Its handles were shaped like leaping dolphins."
+  },
+  {
+   "say": "Then the bold part. They drove {2|two} rings of steel into the bay, packed sand between them, and pumped out the water."
+  },
+  {
+   "say": "Inside: more than a million objects. Hundreds of brass bells. Glass beads. And in the bow, one sailor, lying in a coil of rope."
+  },
+  {
+   "say": "So, really La Salle's ship? Established. The marks on the cannon match a record from the French royal foundry."
+  },
+  {
+   "say": "{40|Forty} per cent of her hull survived. It stands in a museum in Austin. Would you walk down there, with the sea held back by a steel wall?"
+  }
+ ]
+}

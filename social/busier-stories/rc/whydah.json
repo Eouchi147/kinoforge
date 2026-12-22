@@ -1,0 +1,23 @@
+{
+ "story": "rc-whydah",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Whydah": "Widda",
+    "WHYDAH": "Widda"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Whydah": "Widda",
+    "WHYDAH": "Widda"
+   }
+  }
+ ]
+}
