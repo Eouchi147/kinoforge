@@ -1,0 +1,30 @@
+{
+ "id": "rc-great-wall-space",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Great Wall of China is the only human work visible from the Moon. Real, or not? Take a guess."
+  },
+  {
+   "say": "Ask somebody who stood there. Neil Armstrong couldn't make out anything built by people."
+  },
+  {
+   "say": "So come closer, to low orbit. China's own astronaut Yang Liwei said he couldn't see it either."
+  },
+  {
+   "say": "The trouble is colour. The wall matches the land around it. Desert roads stand out better."
+  },
+  {
+   "say": "In {2004|two thousand and four}, Leroy Chiao photographed what seems to be a piece of it, through a long lens. He wasn't sure."
+  },
+  {
+   "say": "A Ripley's cartoon made the claim in {1932|nineteen thirty-two}, when nobody could go and check."
+  },
+  {
+   "say": "So, from the Moon? Ruled out. From low orbit, a few astronauts say they caught it, in the right light."
+  },
+  {
+   "say": "The easiest human work to spot from orbit is a city at night. We left the lights on."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "rc-mammoth-pyramid",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "When the Great Pyramid went up, there were still woolly mammoths."
+  },
+  {
+   "say": "Giza, about {4,500|four thousand five hundred} years ago. The pyramid of King Khufu is rising."
+  },
+  {
+   "say": "In the Arctic, mammoths walk on Wrangel Island. The sea had cut them off about {10,000|ten thousand} years ago. The herd began with {8|eight} animals at most."
+  },
+  {
+   "say": "They lasted some {6,000|six thousand} years more. From the pyramid to the last mammoth: roughly {500|five hundred} years. From the last mammoth to you: about {4,000|four thousand}."
+  },
+  {
+   "say": "It feels wrong because we file mammoths under ice, and pyramids under kings. One island did not get the message."
+  },
+  {
+   "say": "Alive at the same time? Established. When the last mammoth died, the pyramid was already old."
+  }
+ ]
+}

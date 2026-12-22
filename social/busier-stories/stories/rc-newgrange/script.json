@@ -1,0 +1,33 @@
+{
+ "id": "rc-newgrange",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "On two or three mornings a year, for about seventeen minutes, the Sun shines into the heart of a tomb."
+  },
+  {
+   "say": "This is Newgrange, in Ireland. It is more than five thousand years old."
+  },
+  {
+   "say": "In the roof of its passage sits a stone box, open at the front. Behind it is a slit, for light."
+  },
+  {
+   "say": "At the winter solstice, the rising Sun lines up with the slit. A beam runs eighteen metres, to the floor of the inner chamber."
+  },
+  {
+   "say": "In the {1960s|nineteen sixties}, the archaeologist Michael O'Kelly put the box back together. On {21|the twenty-first of} December {1967|nineteen sixty-seven}, he went in and waited."
+  },
+  {
+   "say": "The light came. His team were the first known to see it since prehistoric times."
+  },
+  {
+   "say": "But today the beam arrives four and a half minutes after sunrise. When the tomb was new, it came at sunrise exactly."
+  },
+  {
+   "say": "So, was it built to catch the midwinter Sun? Established. What it meant to them is open."
+  },
+  {
+   "say": "On the shortest days, somebody made sure the dead got the first light."
+  }
+ ]
+}

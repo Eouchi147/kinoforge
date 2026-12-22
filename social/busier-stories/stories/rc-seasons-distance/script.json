@@ -1,0 +1,30 @@
+{
+ "id": "rc-seasons-distance",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Summer comes when the Earth is closest to the Sun. True, or not? Place your bet."
+  },
+  {
+   "say": "The Earth is closest in early January: about {147|a hundred and forty-seven} million kilometres. In northern winter."
+  },
+  {
+   "say": "In early July it is farthest: about {152|a hundred and fifty-two} million. And Europe goes to the beach."
+  },
+  {
+   "say": "The gap is only about three per cent. Too weak to make the seasons."
+  },
+  {
+   "say": "The Earth leans, by {23.4|twenty-three point four} degrees. In June the north tips towards the Sun, for longer, brighter days. In December, the south does."
+  },
+  {
+   "say": "Fooled? You are in good company. In the {1980s|nineteen eighties}, a film crew quizzed a Harvard graduation about the seasons and the Moon. Most slipped up."
+  },
+  {
+   "say": "So, does distance make summer? Ruled out. It is the tilt."
+  },
+  {
+   "say": "So if you are shivering in early January, that is as close to the Sun as you get."
+  }
+ ]
+}

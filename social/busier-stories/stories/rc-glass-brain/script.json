@@ -1,0 +1,33 @@
+{
+ "id": "rc-glass-brain",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {79|seventy-nine} CE, Vesuvius buried the town of Herculaneum. It may have turned one man's brain to glass."
+  },
+  {
+   "say": "He was about twenty, lying in his bed. Probably the building's guardian."
+  },
+  {
+   "say": "In {2020|twenty twenty}, a team described what was inside his skull. Shiny black fragments. They said it was his brain."
+  },
+  {
+   "say": "To make glass, you need fierce heat, then very fast cooling. Tests in {2025|twenty twenty-five} put the heat above {510|five hundred and ten} degrees Celsius."
+  },
+  {
+   "say": "But the flows that buried the town reached {465|four hundred and sixty-five} at most. Not hot enough."
+  },
+  {
+   "say": "The team says something came first. A thin, searing cloud of ash. It passed, and the glass set, before the burial."
+  },
+  {
+   "say": "Under the microscope, they see networks of nerve cells. Other scientists doubt it. The proteins, they say, are not only found in brains."
+  },
+  {
+   "say": "So, a brain turned to glass? Plausible. The glass is there. What it used to be is still argued."
+  },
+  {
+   "say": "About two thousand victims have been found around Vesuvius. This has turned up in one."
+  }
+ ]
+}

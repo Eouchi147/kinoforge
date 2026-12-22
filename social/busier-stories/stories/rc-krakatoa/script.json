@@ -1,0 +1,30 @@
+{
+ "id": "rc-krakatoa",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{27|Twenty-seventh of} August, {1883|eighteen eighty-three}. A volcano explodes, and it is heard {4,800|four thousand eight hundred} kilometres away."
+  },
+  {
+   "say": "Krakatoa, between Java and Sumatra. The biggest blast came at about {10:02|two minutes past ten} that morning. One ship's captain logged that over half his crew had shattered eardrums."
+  },
+  {
+   "say": "Then the sea came. Waves of thirty metres and more hit the coast. About {36,000|thirty-six thousand} people died."
+  },
+  {
+   "say": "Far across the Indian Ocean, on {Rodrigues|Rodreeguess} island, the chief of police wrote down a sound like heavy guns. It was Krakatoa."
+  },
+  {
+   "say": "The part nobody could hear went further. A wave of pressure rolled around the planet. Glasgow caught it seven times in five days."
+  },
+  {
+   "say": "We know because weather stations were already recording the air pressure on paper."
+  },
+  {
+   "say": "So, heard that far away? Established. The loudest sound ever? Nobody can say. In {2022|twenty twenty-two}, an eruption in Tonga was heard in Alaska, about twice as far."
+  },
+  {
+   "say": "Three months later, the sunset over New York turned so red that many thought a great fire was burning."
+  }
+ ]
+}

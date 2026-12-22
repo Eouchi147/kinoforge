@@ -1,0 +1,33 @@
+{
+ "id": "rc-cascadia-1700",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In January {1700|seventeen hundred}, a tsunami hit Japan in the middle of the night. Nobody there had felt an earthquake."
+  },
+  {
+   "say": "At {Kuwagasaki|Koo-wah-gah-sah-kee}, the flood destroyed {13|thirteen} houses. Fire took {20|twenty} more."
+  },
+  {
+   "say": "The wave came ashore along nearly a thousand kilometres of coast. It became known as the orphan tsunami."
+  },
+  {
+   "say": "The parent was across the Pacific. On the Washington coast stand dead red cedars, killed when the land suddenly sank."
+  },
+  {
+   "say": "Researchers dug up the roots and read the rings. The last one grew in {1699|sixteen ninety-nine}. By spring, the trees were dead."
+  },
+  {
+   "say": "On Vancouver Island, Chief Louis {Nookmis|Nook-miss} told the story in {1964|nineteen sixty-four}. The land shook at night. A big wave came. People on high ground lived."
+  },
+  {
+   "say": "Run the wave back about ten hours, and the Cascadia fault broke around nine in the evening, on the {26th|twenty-sixth} of January."
+  },
+  {
+   "say": "An earthquake dated by a wave an ocean away? Established. Its size, around magnitude nine, is an estimate."
+  },
+  {
+   "say": "The chance of another in the next fifty years? At least one in ten."
+  }
+ ]
+}

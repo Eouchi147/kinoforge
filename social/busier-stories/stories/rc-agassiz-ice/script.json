@@ -1,0 +1,33 @@
+{
+ "id": "rc-agassiz-ice",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This boulder is in the wrong place. It is granite from Mont Blanc, a hundred kilometres away."
+  },
+  {
+   "say": "It lies in a wood near {Neuchâtel|Nuh-shah-tell}, Switzerland. About {350|three hundred and fifty} cubic metres of it."
+  },
+  {
+   "say": "What moves a stone like that? Many blamed a giant rush of water. But water rarely rolls boulders uphill."
+  },
+  {
+   "say": "In {1837|eighteen thirty-seven}, Swiss naturalists came to hear Louis {Agassiz|Ag-uh-see} talk about fossil fish. He talked about ice instead. Glaciers, he said, had moved the stones."
+  },
+  {
+   "say": "It went badly. The explorer Alexander von Humboldt told him to drop the ice, and get back to the fish. Others mocked."
+  },
+  {
+   "say": "He was not even the first to say it. Still, it took about thirty years to be widely accepted."
+  },
+  {
+   "say": "Now the stone has a date. It has stood in the open for about {22,000|twenty-two thousand} years, since the height of the last ice age."
+  },
+  {
+   "say": "So, did ice carry the boulders? Established. It came all this way."
+  },
+  {
+   "say": "The glacier has gone. The stone is still waiting for a lift home."
+  }
+ ]
+}

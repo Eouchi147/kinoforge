@@ -1,0 +1,33 @@
+{
+ "id": "rc-inca-pleiades",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For at least four hundred years, farmers in the Andes have read the coming rains in the stars."
+  },
+  {
+   "say": "They are {Aymara|Eye-mah-rah} and {Quechua|Ketch-wah} farmers, high in Peru and Bolivia. The stars are a cluster, the {Pleiades|Plee-uh-deez}."
+  },
+  {
+   "say": "In late June, before dawn, they look. How bright is the cluster? How big does it seem?"
+  },
+  {
+   "say": "Big and bright means rain, and a good potato crop. Dim means a dry season. So they plant the potatoes later."
+  },
+  {
+   "say": "But how could stars know about rain? In {2000|the year two thousand}, three scientists published an answer, from harvest records and satellites."
+  },
+  {
+   "say": "The stars don't change. The air in front of them does. In {El Niño|El Neen-yo} years, there is more high, thin cloud in June. Almost transparent, but it dims the stars."
+  },
+  {
+   "say": "And months later, {El Niño|El Neen-yo} usually brings these fields less rain."
+  },
+  {
+   "say": "So, can dim stars warn of a dry season? Strong evidence. A warning, not a promise."
+  },
+  {
+   "say": "You can hardly see that cloud. They saw what it did to the stars, centuries before satellites."
+  }
+ ]
+}

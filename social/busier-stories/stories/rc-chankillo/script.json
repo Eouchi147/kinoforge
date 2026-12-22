@@ -1,0 +1,33 @@
+{
+ "id": "rc-chankillo",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In the desert of Peru, thirteen stone towers tell the date, to within three days."
+  },
+  {
+   "say": "This is {Chankillo|Chan-kee-yo}. The towers went up about {2,300|two thousand three hundred} years ago, in a row along a low ridge."
+  },
+  {
+   "say": "West of them, a corridor {40|forty} metres long ends in an opening that faces the towers."
+  },
+  {
+   "say": "Stand there at dawn. In June, the Sun rises at the left end of the row. By December, at the right. Then it turns back."
+  },
+  {
+   "say": "The gaps between them are about five metres wide. See which gap holds the Sun, and you know the time of year."
+  },
+  {
+   "say": "But was that the plan? The other doorways here had fittings for a door. This opening had none. It seems made for looking."
+  },
+  {
+   "say": "To the east are traces of a second viewpoint, for sunset."
+  },
+  {
+   "say": "So, were they built to follow the Sun? Strong evidence. What was it all for? Still open. But nearby, people feasted."
+  },
+  {
+   "say": "The Sun was already walking that ridge. They gave it something to count."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-kraken",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A sea monster, full of arms, that could drag the largest ship down. The kraken. Real, or not? Take a guess."
+  },
+  {
+   "say": "Off Japan, in {2004|two thousand and four}, a camera hung {900|nine hundred} metres down. A giant squid grabbed the bait."
+  },
+  {
+   "say": "It pulled for four hours, then got away, minus {5.5|five and a half} metres of tentacle."
+  },
+  {
+   "say": "One giant squid eye was about {27|twenty-seven} centimetres across. A dinner plate, looking back."
+  },
+  {
+   "say": "In {1752|seventeen fifty-two}, a bishop in Norway described the kraken. Round, flat, full of arms, and {2.5|two and a half} kilometres around."
+  },
+  {
+   "say": "A century later, a giant washed up in Denmark. People cut it up for bait. Only the beak survived. It gave us the giant squid's scientific name."
+  },
+  {
+   "say": "A real animal behind the story? Strong evidence. Sinking ships? Nothing here shows that."
+  },
+  {
+   "say": "The bishop got the size wrong. He was right about the arms."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-continental-drift",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Critics called it moving crust disease. All he had said was that continents move."
+  },
+  {
+   "say": "In {1912|nineteen twelve}, the German weather scientist Alfred {Wegener|Vay-guh-ner} argued that the continents had once been one."
+  },
+  {
+   "say": "South America's coast fits Africa's. The same fossil species turn up on both shores."
+  },
+  {
+   "say": "But what could push a continent? In {1926|nineteen twenty-six}, an American geologist warned that believing it meant forgetting seventy years of learning."
+  },
+  {
+   "say": "In {1930|nineteen thirty}, {Wegener|Vay-guh-ner} died on the Greenland ice, his idea still an outcast."
+  },
+  {
+   "say": "Then, in {1952|nineteen fifty-two}, Marie Tharp charted the Atlantic floor with data from ships she could not join. Down the middle ran a deep cleft, as if the floor were splitting. Her colleague called it girl talk."
+  },
+  {
+   "say": "In {1968|nineteen sixty-eight}, a drill ship sampled the sea floor. Youngest rock at the ridge, older on the way out. She was right."
+  },
+  {
+   "say": "So, do the continents move? Established. {Wegener|Vay-guh-ner} never found the engine. He did find the motion."
+  },
+  {
+   "say": "They are moving now, about as fast as your fingernails grow."
+  }
+ ]
+}

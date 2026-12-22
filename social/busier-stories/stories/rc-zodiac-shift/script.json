@@ -1,0 +1,30 @@
+{
+ "id": "rc-zodiac-shift",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Your star sign is about a month out of step with the sky. Real, or not? Pick a side."
+  },
+  {
+   "say": "Don't blame {NASA|nassa}. It said in {2016|twenty sixteen}: we didn't change any zodiac signs, we did the math."
+  },
+  {
+   "say": "But in late March, when the sign of Aries begins, the real Sun is still in front of Pisces. It needs four more weeks."
+  },
+  {
+   "say": "The Earth did it. It wobbles like a spinning top, once in about {26,000|twenty-six thousand} years. The Greek astronomer Hipparchus caught the drift."
+  },
+  {
+   "say": "Babylonian astronomers had cut the Sun's path into twelve equal slices, like their twelve months."
+  },
+  {
+   "say": "The real Sun crosses Scorpius in a week, then spends {18|eighteen} days in Ophiuchus, who got no slice."
+  },
+  {
+   "say": "So, has the sky slipped away from the signs? Established. What a sign means is not weighed here."
+  },
+  {
+   "say": "Born in early December? Your Sun was in the constellation with no horoscope."
+  }
+ ]
+}

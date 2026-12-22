@@ -1,0 +1,33 @@
+{
+ "id": "rc-pleiades-seven",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The {Pleiades|Ply-uh-deez}, the Seven Sisters. Go out and count them. Most people see six."
+  },
+  {
+   "say": "In Greek tradition they are chased by Orion. And one of them, {Merope|Merra-pee}, faded from sight."
+  },
+  {
+   "say": "Across Aboriginal Australia, many peoples also see sisters there, often chased by the hunter in Orion. And one is missing. She died, or is hiding, or was taken."
+  },
+  {
+   "say": "Same stars, same chase, same empty place. Opposite sides of the world."
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, two astronomers went looking for her. Beside the star Atlas sits a fainter one, {Pleione|Ply-oh-nee}, so close that the glare hides her."
+  },
+  {
+   "say": "But stars drift. Run them back {100,000|a hundred thousand} years, and the gap is about two thirds wider. Enough, they calculate, to count seven."
+  },
+  {
+   "say": "By their timeline, people were leaving Africa then. Perhaps the story went too."
+  },
+  {
+   "say": "So, is this a memory of an older sky? Open question. Stars can change in brightness, and stories can match by chance."
+  },
+  {
+   "say": "Next clear night, count them. If you get six, you are missing the same sister."
+  }
+ ]
+}

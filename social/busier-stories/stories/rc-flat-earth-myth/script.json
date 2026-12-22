@@ -1,0 +1,27 @@
+{
+ "id": "rc-flat-earth-myth",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Before Columbus, people thought a ship could sail off the edge of a flat Earth. True, or not? Lock it in."
+  },
+  {
+   "say": "Medieval students read the opposite. From the foot of a ship's mast, you lose the signal on shore. Climb up, and there it is again. So the sea must curve."
+  },
+  {
+   "say": "That textbook is from the thirteenth century. Long before it, Aristotle had pointed at eclipses of the Moon. The shadow's edge is always curved."
+  },
+  {
+   "say": "The quarrel with Columbus was about distance. By one reckoning, he made the globe a quarter too small."
+  },
+  {
+   "say": "Then, in {1828|eighteen twenty-eight}, Washington Irving published a life of Columbus, with an invented showdown. Later writers made it flatter."
+  },
+  {
+   "say": "So did medieval scholars think the Earth was flat? Ruled out. What farmers pictured, we can't say."
+  },
+  {
+   "say": "Columbus was wrong about the size. A continent he didn't know about saved him."
+  }
+ ]
+}

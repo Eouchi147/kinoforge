@@ -1,0 +1,30 @@
+{
+ "id": "rc-sixty-minutes",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Your clock runs on arithmetic about four thousand years old. Nothing in nature gives an hour sixty minutes."
+  },
+  {
+   "say": "The Sumerians counted in sixties, and the Babylonians inherited it. Sixty splits evenly into halves, thirds, quarters, fifths and sixths."
+  },
+  {
+   "say": "Greek sky watchers borrowed it. Around {150|one hundred and fifty} CE, Ptolemy cut each degree of a circle into sixty small parts, then each part into sixty again."
+  },
+  {
+   "say": "In Latin, the first small parts, partes {minutae|min-oo-tie}, became the minute. A second is called a second because it was the second cut."
+  },
+  {
+   "say": "Here is the odd part. Clocks only began to show minutes near the end of the {1500s|fifteen hundreds}."
+  },
+  {
+   "say": "In {1793|seventeen ninety-three}, France tried to tidy up. Ten hours a day, a hundred minutes an hour. It was suspended in {1795|seventeen ninety-five}. Old habits won."
+  },
+  {
+   "say": "So, sixty minutes from Mesopotamia? Established. But why sixty? Nobody knows for sure."
+  },
+  {
+   "say": "Babylon is in ruins. Its counting is still on your wrist."
+  }
+ ]
+}

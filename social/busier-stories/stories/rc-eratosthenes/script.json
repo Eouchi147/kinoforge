@@ -1,0 +1,33 @@
+{
+ "id": "rc-eratosthenes",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Over two thousand two hundred years ago, a librarian measured the whole Earth. With a shadow."
+  },
+  {
+   "say": "{Eratosthenes|Erra-toss-then-eez} ran the library at Alexandria, in Egypt. The trick starts far south, in {Syene|Sigh-ee-nee}, today's Aswan."
+  },
+  {
+   "say": "At noon on the longest day, sundials there cast no shadow. The Sun is straight overhead."
+  },
+  {
+   "say": "At the same hour in Alexandria, they do. The shadow in the sundial's bowl covers one fiftieth of a circle."
+  },
+  {
+   "say": "So the two cities are one fiftieth of the Earth apart. He took that as {5,000|five thousand} stadia. Times fifty: {250,000|two hundred and fifty thousand}."
+  },
+  {
+   "say": "But nobody is sure how long his stadion was. With a short one, he missed by about two per cent. With a long one, about fifteen."
+  },
+  {
+   "say": "And the famous well, lit to the bottom? Pliny mentions it. The best account of his method never does."
+  },
+  {
+   "say": "So, did he measure the Earth with a shadow? Established. How close? That depends on his ruler."
+  },
+  {
+   "say": "His own book is lost. The shadow still turns up every noon."
+  }
+ ]
+}
