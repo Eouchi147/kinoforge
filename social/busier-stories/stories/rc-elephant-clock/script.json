@@ -1,0 +1,30 @@
+{
+ "id": "rc-elephant-clock",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Every half hour, a bird sings, a ball drops, a snake bows, and a man beats a drum on an elephant. This is a clock."
+  },
+  {
+   "say": "It comes from a book finished around {1206|twelve hundred and six}, by al-Jazari, an engineer at a court in what is now Turkey."
+  },
+  {
+   "say": "One. Hidden in the elephant's belly is a tank of water. On it floats a bowl, with one small hole in the bottom."
+  },
+  {
+   "say": "Water creeps in. After half an hour, the bowl is full. It sinks. And it pulls a string."
+  },
+  {
+   "say": "Two. Up in the tower, the string lets go of a metal ball. The bird turns and sings. The ball falls into a snake's mouth."
+  },
+  {
+   "say": "Three. The snake is now heavy. It swings down. And as it goes, it pulls the bowl up again, empty. The clock has reset itself."
+  },
+  {
+   "say": "Look at who is in it. An Indian elephant. Chinese dragons. Greek waterworks. An Egyptian phoenix. Figures in Arab dress."
+  },
+  {
+   "say": "Did it work? Established. Full-size copies run today, built from his drawings. If you made one now, which animal would you choose?"
+  }
+ ]
+}

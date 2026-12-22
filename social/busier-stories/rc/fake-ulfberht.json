@@ -1,0 +1,21 @@
+{
+ "story": "rc-fake-ulfberht",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Ulfberht": "Oolf-bairt"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Ulfberht": "Oolf-bairt"
+   }
+  }
+ ]
+}

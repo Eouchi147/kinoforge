@@ -1,0 +1,30 @@
+{
+ "id": "rc-marquis-bells",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Strike this bell in the middle. Now strike it near the edge. That is a different note. From the same bell."
+  },
+  {
+   "say": "It hung in the tomb of a small ruler, Marquis Yi of Zeng, in China. He was buried in {433|four thirty-three} BCE, with a whole orchestra of instruments."
+  },
+  {
+   "say": "Sixty-five bronze bells, on three rows. The smallest weighs as much as a couple of bags of sugar. The biggest, over {200|two hundred} kilos."
+  },
+  {
+   "say": "A church bell is round. It rings with one main note, wherever you hit it. These are not round. They are shaped like an almond, with two sharp edges."
+  },
+  {
+   "say": "So the metal can shake in two ways. Hit the middle, one way wakes. Hit the side, the other one does."
+  },
+  {
+   "say": "Luck? No. The names of both notes are written on the bells, in gold."
+  },
+  {
+   "say": "When it was found, in {1978|nineteen seventy-eight}, it could still be played. More than five octaves."
+  },
+  {
+   "say": "So, two notes on purpose? Established. Then the secret was lost for about two thousand years. What would you play on it?"
+  }
+ ]
+}

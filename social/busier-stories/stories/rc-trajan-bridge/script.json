@@ -1,0 +1,30 @@
+{
+ "id": "rc-trajan-bridge",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Rome built a bridge over the Danube that was more than a kilometre long. In about two years."
+  },
+  {
+   "say": "It was the year {103|one hundred and three}. The emperor Trajan wanted his army in Dacia, now Romania. His architect was Apollodorus of Damascus."
+  },
+  {
+   "say": "First, the river. When the water was low, they turned part of it aside, and worked on the bed."
+  },
+  {
+   "say": "Then {20|twenty} piers. Wooden boxes, sunk in the river, packed with stone and Roman concrete that sets under water."
+  },
+  {
+   "say": "On top, arches of oak. Each one leapt about {38|thirty-eight} metres. The road was {15|fifteen} metres wide."
+  },
+  {
+   "say": "It was {1,135|one thousand one hundred and thirty-five} metres from end to end. For more than a thousand years, no arch bridge is known to have beaten it."
+  },
+  {
+   "say": "How do we know? Established. It is carved on Trajan's Column. And in the drought of {1858|eighteen fifty-eight}, all twenty piers came out of the river."
+  },
+  {
+   "say": "The next emperor, Hadrian, took the top off. He was afraid of who might walk back across. Build bridges, or break them: which emperor are you?"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "story": "rc-water-organ",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Ctesibius": "Teh-sibby-us",
+    "Dion": "Dee-on",
+    "Nero": "Neer-oh"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Ctesibius": "Teh-sibby-us",
+    "Dion": "Dee-on",
+    "Nero": "Neer-oh"
+   }
+  }
+ ]
+}

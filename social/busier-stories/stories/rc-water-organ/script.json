@@ -1,0 +1,30 @@
+{
+ "id": "rc-water-organ",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The first keyboard instrument we know of was not a piano. It ran on water. And it was built about {2,200|two thousand two hundred} years ago."
+  },
+  {
+   "say": "Ctesibius was an engineer in Alexandria, Egypt. He had a problem. Pump air into a pipe, and the note wobbles with every push."
+  },
+  {
+   "say": "One. A pump pushes air down into a metal bell, standing in a tank of water."
+  },
+  {
+   "say": "Two. The air pushes the water out, and up the sides. Now the water wants to come back. So it presses on the air, evenly, all the time."
+  },
+  {
+   "say": "Three. Press a key. A slider moves, a hole opens, and one pipe sings. Let go, and a spring shuts it."
+  },
+  {
+   "say": "No wobble. The water does the breathing. It was loud enough for the arena. And the emperor Nero was mad about it."
+  },
+  {
+   "say": "Real, or just a drawing? Established. In {1992|nineteen ninety-two}, archaeologists at Dion, in Greece, dug up one from the first century BCE. Pipes and all."
+  },
+  {
+   "say": "A copy was finished in {1999|nineteen ninety-nine}. It plays. What song would you play on it first?"
+  }
+ ]
+}

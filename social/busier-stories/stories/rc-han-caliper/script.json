@@ -1,0 +1,30 @@
+{
+ "id": "rc-han-caliper",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "It is bronze. It has a handle shaped like a fish. It slides. And there is probably one just like it in a workshop near you."
+  },
+  {
+   "say": "It came out of a tomb in Jiangsu, in China. About two thousand years old, and {13|thirteen} centimetres long."
+  },
+  {
+   "say": "So what is it? A, a key? B, a tool for measuring? Or C, a clip for a silk robe? Take your pick."
+  },
+  {
+   "say": "Watch the jaws. One is fixed. The other slides. Close them on a coin, and they grip it."
+  },
+  {
+   "say": "Now read the marks along the side. It is B. A sliding caliper."
+  },
+  {
+   "say": "Others like it go back to the year {9|nine}, and an emperor called Wang Mang. He made new coins, new weights, new measures. People joke that he came from the future."
+  },
+  {
+   "say": "In Europe, the fine scale was added by Pierre Vernier in {1631|sixteen thirty-one}. That trick, the old one does not have."
+  },
+  {
+   "say": "So, a caliper before the year one hundred? Strong evidence. What old tool do you still use?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-south-chariot",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A small wooden figure stands on a chariot, one arm out. Turn left. Turn right. It keeps pointing south. There is no magnet in it."
+  },
+  {
+   "say": "The legend says it guided an army through fog, thousands of years ago. The first builder we can trust is Ma Jun, in China, around the year {235|two thirty-five}."
+  },
+  {
+   "say": "At court they said it was only a story. Ma Jun said: stop talking, let us test it. And he built one."
+  },
+  {
+   "say": "How? When a cart turns, the outer wheel rolls further than the inner one. Gears can feel that difference."
+  },
+  {
+   "say": "They turn the figure back, by just as much as the cart turned. So the arm stays still."
+  },
+  {
+   "say": "Now the bad news. If one wheel is bigger by just one part in a thousand, the arm drifts nearly twenty degrees in a single kilometre."
+  },
+  {
+   "say": "So, a compass made of gears? Mixed record. It was real, and built again and again. Across a desert, it would have got lost."
+  },
+  {
+   "say": "A brilliant machine for a parade. Would you have followed it into the fog?"
+  }
+ ]
+}

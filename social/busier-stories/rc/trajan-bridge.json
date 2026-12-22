@@ -1,0 +1,27 @@
+{
+ "story": "rc-trajan-bridge",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Dacia": "Day-shuh",
+    "Apollodorus": "Uh-pollo-dor-us",
+    "Trajan": "Tray-jun",
+    "Trajan's": "Tray-juns"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Dacia": "Day-shuh",
+    "Apollodorus": "Uh-pollo-dor-us",
+    "Trajan": "Tray-jun",
+    "Trajan's": "Tray-juns"
+   }
+  }
+ ]
+}

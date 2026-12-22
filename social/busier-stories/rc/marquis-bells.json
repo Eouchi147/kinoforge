@@ -1,0 +1,25 @@
+{
+ "story": "rc-marquis-bells",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Zeng": "Dzung",
+    "Yi": "Ee",
+    "Marquis": "Mar-kwiss"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Zeng": "Dzung",
+    "Yi": "Ee",
+    "Marquis": "Mar-kwiss"
+   }
+  }
+ ]
+}

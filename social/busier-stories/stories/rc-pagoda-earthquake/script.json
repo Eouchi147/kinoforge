@@ -1,0 +1,30 @@
+{
+ "id": "rc-pagoda-earthquake",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This wooden tower stands in one of the shakiest countries on Earth. It has been there for about {1,300|thirteen hundred} years."
+  },
+  {
+   "say": "It is the pagoda of Horyu-ji, in Japan. Five storeys, about {32|thirty-two} metres. One of the oldest wooden buildings in the world."
+  },
+  {
+   "say": "By one count, only two pagodas have ever been brought down by an earthquake, in {1,400|fourteen hundred} years. Why?"
+  },
+  {
+   "say": "Look inside. The floors are stacked like boxes, not fixed to each other. When the ground moves, each one slides a little, and the tower wriggles like a snake."
+  },
+  {
+   "say": "The joints are wood in wood. They creak and rub, and that eats up the shaking."
+  },
+  {
+   "say": "And in the middle, one great pillar, from bottom to top. Its tree was cut in {594|five ninety-four}. It carries no floors at all."
+  },
+  {
+   "say": "So is the pillar the secret? Plausible. It may stop the boxes from swinging too far. Engineers still argue about how much it does."
+  },
+  {
+   "say": "Tokyo's tallest tower has a pillar in the middle too. Would you feel safer in wood, or in steel?"
+  }
+ ]
+}

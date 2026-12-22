@@ -1,0 +1,30 @@
+{
+ "id": "rc-colossus-rhodes",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "You know this picture. A bronze giant, one foot on each side of the harbour, and ships sailing between his legs. It never happened."
+  },
+  {
+   "say": "Rhodes, Greece. Around {280|two eighty} BCE, the sculptor Chares finished a statue of the sun god. About {33|thirty-three} metres tall."
+  },
+  {
+   "say": "Bronze plates on the outside. Iron bars inside, and stones to weigh it down. It took twelve years."
+  },
+  {
+   "say": "Then, after only about {56|fifty-six} years, an earthquake. It snapped at the knees, one ancient writer says."
+  },
+  {
+   "say": "They left it lying there. For centuries, people came to see the ruins. Few could wrap their arms around its thumb."
+  },
+  {
+   "say": "So who opened its legs? Artists and travellers, more than a thousand years later. A figure that wide would have pulled itself apart. And it would have closed the harbour for years."
+  },
+  {
+   "say": "A bronze giant that stood, and fell? Strong evidence. The legs? No ancient source. And nobody has found the spot."
+  },
+  {
+   "say": "Later it was sold for scrap, and the story says it took {900|nine hundred} camels. Would you rebuild it?"
+  }
+ ]
+}

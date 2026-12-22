@@ -1,0 +1,23 @@
+{
+ "story": "rc-colossus-rhodes",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Chares": "Kah-reez",
+    "Rhodes": "Roads"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Chares": "Kah-reez",
+    "Rhodes": "Roads"
+   }
+  }
+ ]
+}

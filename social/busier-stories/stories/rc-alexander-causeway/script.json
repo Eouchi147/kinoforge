@@ -1,0 +1,30 @@
+{
+ "id": "rc-alexander-causeway",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This city used to be an island. Alexander the Great could not sail to it. So he built the land out to it."
+  },
+  {
+   "say": "Tyre, in Lebanon, in {332|three thirty-two} BCE. High walls, and sea on every side. It would not open its gates."
+  },
+  {
+   "say": "So his army built a road across the water. Stone, wood, and the rubble of the old town on the shore. About a kilometre of it."
+  },
+  {
+   "say": "Tyre sent a burning ship into the works. He began again, wider."
+  },
+  {
+   "say": "How did he manage it? In {2007|two thousand and seven}, scientists drilled into the ground. Under the road was a hidden sandbank, only a metre or two below the waves."
+  },
+  {
+   "say": "The island itself had made it. It broke the waves, so the sand settled behind it for thousands of years."
+  },
+  {
+   "say": "After seven months, the city fell. But the road stayed. Sand piled up against it, year after year."
+  },
+  {
+   "say": "So, did he join Tyre to the land? Established. Look at a map today: no island. Did he change the coast, or did the sea do it for him?"
+  }
+ ]
+}

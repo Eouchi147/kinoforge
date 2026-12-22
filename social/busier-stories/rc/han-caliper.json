@@ -1,0 +1,25 @@
+{
+ "story": "rc-han-caliper",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Wang Mang": "Wahng Mahng",
+    "Jiangsu": "Jyang-soo",
+    "Vernier": "Ver-nee-ay"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Wang Mang": "Wahng Mahng",
+    "Jiangsu": "Jyang-soo",
+    "Vernier": "Ver-nee-ay"
+   }
+  }
+ ]
+}
