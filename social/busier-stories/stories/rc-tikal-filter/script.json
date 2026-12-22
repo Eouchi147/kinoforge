@@ -1,0 +1,30 @@
+{
+ "id": "rc-tikal-filter",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Two thousand years ago, a city in the jungle may have filtered its drinking water. With the same kind of mineral we use today."
+  },
+  {
+   "say": "This is Tikal, in Guatemala. A great Maya city, with no river. People drank rain, stored in reservoirs."
+  },
+  {
+   "say": "Warm, still water goes bad quickly. So how did tens of thousands of people drink from it?"
+  },
+  {
+   "say": "In {2020|twenty twenty}, scientists tested the mud of several reservoirs. In just one, Corriental, they found quartz sand and crystals called zeolite."
+  },
+  {
+   "say": "Zeolite is full of tiny holes. It works like a sieve for molecules. It traps metals and microbes as the water runs through."
+  },
+  {
+   "say": "And it does not belong there. The nearest good source is about {30|thirty} kilometres away, where clear, sweet water runs out of the rock."
+  },
+  {
+   "say": "So did they filter it on purpose? Plausible. The team calls it strong, but circumstantial. Nobody has found the filter itself."
+  },
+  {
+   "say": "Perhaps someone tasted that spring, and carried the sand home. Would you have drunk it?"
+  }
+ ]
+}

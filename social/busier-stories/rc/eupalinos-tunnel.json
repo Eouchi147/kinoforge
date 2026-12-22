@@ -1,0 +1,23 @@
+{
+ "story": "rc-eupalinos-tunnel",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Eupalinos": "Yoo-pah-lee-noss",
+    "Samos": "Say-moss"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Eupalinos": "Yoo-pah-lee-noss",
+    "Samos": "Say-moss"
+   }
+  }
+ ]
+}

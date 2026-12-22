@@ -1,0 +1,30 @@
+{
+ "id": "rc-nimrud-lens",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This piece of rock crystal is about {2,700|two thousand seven hundred} years old. Hold it over a page, and the letters grow."
+  },
+  {
+   "say": "In {1850|eighteen fifty}, Austen Henry Layard dug it out of a palace at Nimrud, in Iraq. It is {38|thirty-eight} millimetres wide. One side flat, one side curved."
+  },
+  {
+   "say": "So what is it? A, a magnifying glass? B, a piece of a telescope? Or C, a decoration from furniture? Choose now."
+  },
+  {
+   "say": "It does magnify, about three times. And Assyrian seals carry carving so fine you want a lens to see it."
+  },
+  {
+   "say": "B is the daring one. An Italian scholar pointed out that Assyrians described Saturn as a god inside a ring of snakes. Had they seen the rings?"
+  },
+  {
+   "say": "Then the problems. Snakes are everywhere in Assyrian art. Their star texts never mention a tube or a lens. And the crystal's focus is poor."
+  },
+  {
+   "say": "The British Museum says C. It was found under bits of coloured glass, as if it had fallen off something beautiful."
+  },
+  {
+   "say": "So, an Assyrian telescope? Awaiting discovery. Find one tube, and history changes. Which did you choose?"
+  }
+ ]
+}

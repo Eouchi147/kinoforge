@@ -1,0 +1,30 @@
+{
+ "id": "rc-epidaurus-whisper",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Every guide at Epidaurus does the same trick. They drop a coin on the stage, and say the back row can hear it. So scientists checked."
+  },
+  {
+   "say": "Epidaurus, Greece. A stone theatre about {2,400|two thousand four hundred} years old, and still in use."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, a Dutch team brought loudspeakers, microphones, and patience. They took more than {10,000|ten thousand} measurements in three ancient theatres."
+  },
+  {
+   "say": "The coin? It can be heard about halfway up. Tearing paper, the same."
+  },
+  {
+   "say": "Striking a match? Sit closer. A whisper? You can only make it out from the front."
+  },
+  {
+   "say": "But here is the good news. An actor who throws their voice can be understood in every single seat. No microphone. No speakers."
+  },
+  {
+   "say": "So, whispers in the back row? Mixed record. The sound is superb. The legend is louder."
+  },
+  {
+   "say": "And in ancient times, the stage had a tall building behind it, which may have changed the sound. Have you ever sat in one of these? What did you hear?"
+  }
+ ]
+}

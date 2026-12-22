@@ -1,0 +1,30 @@
+{
+ "id": "rc-archimedes-claw",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A Roman warship sails up to the wall. An iron hand comes down, grabs it by the nose, and stands it on its tail."
+  },
+  {
+   "say": "Syracuse, Sicily, about {213|two thirteen} BCE. Sixty Roman ships attack. Inside the walls is an old man called Archimedes."
+  },
+  {
+   "say": "The historian Polybius describes it. A long beam, swinging out over the wall. A chain. An iron hook."
+  },
+  {
+   "say": "The hook bites the bow. On the inside, the other end of the beam goes down. The ship goes up."
+  },
+  {
+   "say": "Then the hook lets go. The ship falls, rolls, and fills with water."
+  },
+  {
+   "say": "A loaded warship weighed perhaps {100|one hundred} tonnes. Could wood lift that? You do not need to. Lift one end a little, and a narrow ship does the rest."
+  },
+  {
+   "say": "In {2005|two thousand and five}, engineers built one for television, in seven days. It tipped over a model of a Roman ship."
+  },
+  {
+   "say": "So, did the claw exist? Plausible. Three ancient writers, and no remains. The Romans, they say, panicked at any rope on the wall. Wouldn't you?"
+  }
+ ]
+}

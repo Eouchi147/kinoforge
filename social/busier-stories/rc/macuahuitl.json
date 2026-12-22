@@ -1,0 +1,25 @@
+{
+ "story": "rc-macuahuitl",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "macuahuitl": "mah-kwah-weetl",
+    "Morón": "Moh-rohn",
+    "Pedro de Morón": "Pedro day Moh-rohn"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "macuahuitl": "mah-kwah-weetl",
+    "Morón": "Moh-rohn",
+    "Pedro de Morón": "Pedro day Moh-rohn"
+   }
+  }
+ ]
+}

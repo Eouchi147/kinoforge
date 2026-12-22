@@ -1,0 +1,25 @@
+{
+ "story": "rc-archimedes-claw",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Polybius": "Puh-libby-us",
+    "Archimedes": "Arki-mee-deez",
+    "Syracuse": "Sirra-kyooz"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Polybius": "Puh-libby-us",
+    "Archimedes": "Arki-mee-deez",
+    "Syracuse": "Sirra-kyooz"
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "story": "rc-nimrud-lens",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Layard": "Laird",
+    "Nimrud": "Nim-rood",
+    "Assyrians": "Uh-seery-uns",
+    "Assyrian": "Uh-seery-un"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Layard": "Laird",
+    "Nimrud": "Nim-rood",
+    "Assyrians": "Uh-seery-uns",
+    "Assyrian": "Uh-seery-un"
+   }
+  }
+ ]
+}

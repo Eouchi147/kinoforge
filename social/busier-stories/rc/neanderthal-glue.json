@@ -1,0 +1,25 @@
+{
+ "story": "rc-neanderthal-glue",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Königsaue": "Kernigs-ow-uh",
+    "Neanderthals": "Nee-ander-tahls",
+    "Neanderthal": "Nee-ander-tahl"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Königsaue": "Kernigs-ow-uh",
+    "Neanderthals": "Nee-ander-tahls",
+    "Neanderthal": "Nee-ander-tahl"
+   }
+  }
+ ]
+}

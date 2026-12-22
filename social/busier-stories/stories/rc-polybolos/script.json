@@ -1,0 +1,30 @@
+{
+ "id": "rc-polybolos",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Look at these holes in the wall of Pompeii. Small, square, and close together, like a fan. What fires that fast, in {89|eighty-nine} BCE?"
+  },
+  {
+   "say": "An old book describes a machine that could. Its name means many shots. Its inventor was Dionysius, working at Rhodes in the third century BCE."
+  },
+  {
+   "say": "One. Turn a handle. A chain runs round, link by link, and pulls the bowstring back."
+  },
+  {
+   "say": "Two. At the end of the pull, a drum turns, and one bolt drops from a box on top."
+  },
+  {
+   "say": "Three. The string lets go by itself. Keep turning, and it loads and fires again. No one touches the arrow."
+  },
+  {
+   "say": "A television team built one in {2010|twenty ten}. It worked. It also broke, again and again."
+  },
+  {
+   "say": "Now, in {2026|twenty twenty-six}, Italian researchers say the marks at Pompeii fit this machine. The Roman general Sulla attacked that wall."
+  },
+  {
+   "say": "So, an ancient machine gun? Plausible. We have the book and the holes, but never the machine. Would you have stood on that wall?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-visby-lenses",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "These crystals come from a Viking island. Some are lenses. And the best is shaped so well that it surprised physicists."
+  },
+  {
+   "say": "Gotland, a Swedish island in the Baltic. The lenses date from about the {11th|eleventh} or {12th|twelfth} century. Some sit in silver, worn like jewels."
+  },
+  {
+   "say": "A simple round lens has a flaw. Light from its edge and light from its middle meet in different places. The picture blurs."
+  },
+  {
+   "say": "The cure is a special curve, slightly flattened. The mathematics for it came centuries later."
+  },
+  {
+   "say": "In the {1990s|nineteen nineties}, a German team measured the best Visby lens. Fifty millimetres wide. Its curve was very close to that ideal shape."
+  },
+  {
+   "say": "How? No sums. The team think it was trial and error, probably on a turning lathe. Perhaps only a few people ever knew how."
+  },
+  {
+   "say": "What were they for? Reading, lighting fires, fine work, or just showing off. Nobody knows."
+  },
+  {
+   "say": "So, lenses far ahead of their time? Strong evidence. One small secret, held in a few hands, then gone. What would you have looked at first?"
+  }
+ ]
+}

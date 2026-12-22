@@ -1,0 +1,30 @@
+{
+ "id": "rc-sticky-rice",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This wall is held together with dinner. There is sticky rice between the bricks."
+  },
+  {
+   "say": "Nanjing, China. The city wall is about {600|six hundred} years old. Builders in China were already using rice in mortar about {1,500|fifteen hundred} years ago."
+  },
+  {
+   "say": "Normal mortar is lime. It takes carbon dioxide from the air, and slowly turns back into stone. But it shrinks, and cracks."
+  },
+  {
+   "say": "So they cooked sticky rice into a soup, and stirred it in."
+  },
+  {
+   "say": "In {2010|twenty ten}, chemists found out why it works. The starch in the rice keeps the crystals tiny. Tiny crystals pack tightly. Less water gets in."
+  },
+  {
+   "say": "One Ming tomb was so firm that, when workers came to clear it, a bulldozer could do nothing about it."
+  },
+  {
+   "say": "And it is back in use. Restorers mixed it again to repair a bridge about {800|eight hundred} years old."
+  },
+  {
+   "say": "So, stronger with rice? Established. The world's tastiest building material. What else in your kitchen should be holding up a wall?"
+  }
+ ]
+}

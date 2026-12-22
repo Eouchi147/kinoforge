@@ -1,0 +1,25 @@
+{
+ "story": "rc-polybolos",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Dionysius": "Dye-oh-nizz-ee-us",
+    "Sulla": "Sull-uh",
+    "Pompeii": "Pom-pay"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Dionysius": "Dye-oh-nizz-ee-us",
+    "Sulla": "Sull-uh",
+    "Pompeii": "Pom-pay"
+   }
+  }
+ ]
+}

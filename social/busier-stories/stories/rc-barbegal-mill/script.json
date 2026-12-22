@@ -1,0 +1,30 @@
+{
+ "id": "rc-barbegal-mill",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is a factory. It has {16|sixteen} water wheels, and it turned out flour by the tonne. And it is Roman."
+  },
+  {
+   "say": "Barbegal, in the south of France, in the second century. All that stands today is a steep slope of broken walls."
+  },
+  {
+   "say": "An aqueduct brought water to the top of the hill. There it split into two streams."
+  },
+  {
+   "say": "Each stream fell down a staircase of eight wheels. The water that left one wheel turned the next."
+  },
+  {
+   "say": "Every wheel drove a millstone. One estimate says {25|twenty-five} tonnes of flour a day. Enough bread for {27,000|twenty-seven thousand} people."
+  },
+  {
+   "say": "But who ate it? Here the limescale talks. The water left a crust on the wood, layer by layer. It shows the wheels stood still for months, most years, in late summer and autumn."
+  },
+  {
+   "say": "A city eats all year. Ships do not sail all year. So the team suggests it baked for sailors: hard biscuit that keeps."
+  },
+  {
+   "say": "So, a Roman factory? Strong evidence. Sixteen hundred years before the steam age. What else did we think was modern?"
+  }
+ ]
+}

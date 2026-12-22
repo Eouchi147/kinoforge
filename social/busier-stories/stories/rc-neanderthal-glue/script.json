@@ -1,0 +1,30 @@
+{
+ "id": "rc-neanderthal-glue",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This little black lump is glue. It was not found. It was cooked. By a Neanderthal."
+  },
+  {
+   "say": "Two pieces came from a coal mine at Königsaue, in Germany. They are at least {45,000|forty-five thousand} years old. Together they weigh as much as a small coin."
+  },
+  {
+   "say": "It is birch tar. You get it by heating birch bark. It is sticky, waterproof, and perfect for fixing a stone blade to a handle."
+  },
+  {
+   "say": "Now, you can get a little by accident. Burn bark beside a stone, and tar collects on it. So was it luck?"
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, a team in Germany made tar in five different ways. Sixty-one samples. Then they compared the chemistry."
+  },
+  {
+   "say": "The old lumps matched the hard way. Bark heated below ground, where hardly any air could reach it."
+  },
+  {
+   "say": "You cannot watch that happen. You have to plan it, bury it, wait, and trust it."
+  },
+  {
+   "say": "So, a recipe, not an accident? Strong evidence, from two very small lumps. Someone taught someone. Still think they were simple?"
+  }
+ ]
+}

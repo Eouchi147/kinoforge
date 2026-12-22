@@ -1,0 +1,21 @@
+{
+ "story": "rc-sticky-rice",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Nanjing": "Nan-jing"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Nanjing": "Nan-jing"
+   }
+  }
+ ]
+}

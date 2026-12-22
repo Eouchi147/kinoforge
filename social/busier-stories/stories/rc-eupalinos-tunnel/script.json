@@ -1,0 +1,30 @@
+{
+ "id": "rc-eupalinos-tunnel",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Two teams started on opposite sides of a mountain. They dug toward each other, in the dark, for over a kilometre. And they met."
+  },
+  {
+   "say": "The Greek island of Samos, in the sixth century BCE. The town needed water, and the spring was behind a hill. The engineer was Eupalinos."
+  },
+  {
+   "say": "One team would have taken twice as long. But two teams can miss. A tiny mistake at the start, and they pass each other forever."
+  },
+  {
+   "say": "Solid limestone. Hammers and chisels. The rock face had room for only two men at a time."
+  },
+  {
+   "say": "Near the middle, the path stops being straight. Many think that was the trick. Bend one tunnel across the other's line, and they have to cross."
+  },
+  {
+   "say": "They did. The tunnel is {1,036|one thousand and thirty-six} metres long. The two floors met about {60|sixty} centimetres apart in height."
+  },
+  {
+   "say": "Did it really happen? Established. You can walk in today. It carried water for about a thousand years."
+  },
+  {
+   "say": "No compass. No laser. Just geometry, and nerve. Would you have trusted your side of the mountain?"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-visby-lenses",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Visby": "Vizz-bee",
+    "Gotland": "Gott-land"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Visby": "Vizz-bee",
+    "Gotland": "Gott-land"
+   }
+  }
+ ]
+}

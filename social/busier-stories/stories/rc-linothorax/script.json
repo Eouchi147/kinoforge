@@ -1,0 +1,30 @@
+{
+ "id": "rc-linothorax",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Alexander the Great rode into his biggest battle wearing cloth. A breastplate made of linen, says Plutarch."
+  },
+  {
+   "say": "It is all over Greek vases. White armour, stiff shoulders, light enough to run in. Not one piece of linen armour has survived. Cloth rots."
+  },
+  {
+   "say": "So a professor in Wisconsin, Gregory Aldrete, built one with his students. Layers of linen, stuck together with rabbit glue."
+  },
+  {
+   "say": "Then they shot arrows at it. It held. It weighed about half as much as metal. One student even put it on, and was shot at."
+  },
+  {
+   "say": "Case closed? Not quite. In {2021|twenty twenty-one}, a historian asked a simple question. Who said it was glued?"
+  },
+  {
+   "say": "He traced the glue back. Not to a Greek. To a muddled translation, printed in {1869|eighteen sixty-nine}."
+  },
+  {
+   "say": "Other experts think of thick, twisted cloth, or quilted layers. No glue at all."
+  },
+  {
+   "say": "So, armour made of glued linen? Mixed record. The linen, yes. The glue, nobody ancient says so. Would you have stood in front of that arrow?"
+  }
+ ]
+}

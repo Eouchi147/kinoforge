@@ -1,0 +1,21 @@
+{
+ "story": "rc-barbegal-mill",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Barbegal": "Bar-buh-gahl"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Barbegal": "Bar-buh-gahl"
+   }
+  }
+ ]
+}

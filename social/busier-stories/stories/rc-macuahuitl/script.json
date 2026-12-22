@@ -1,0 +1,30 @@
+{
+ "id": "rc-macuahuitl",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Spanish soldiers came to Mexico with steel. Then they wrote home about a sword made of wood and glass."
+  },
+  {
+   "say": "The Aztecs called it the macuahuitl. A flat wooden club, about a metre long, with blades of volcanic glass set in the edges."
+  },
+  {
+   "say": "The glass is obsidian. Break it well, and the edge is thinner than any steel razor. It is also brittle. Hit armour, and it shatters."
+  },
+  {
+   "say": "Several Spanish writers tell the same kind of story. One says a mare's neck was cut so deep that she fell dead under her rider, Pedro de Morón."
+  },
+  {
+   "say": "Could it be true? For a television test, a fighter swung a copy at a model of a horse's head. It came off. But it took three swings."
+  },
+  {
+   "say": "The trick was to strike, then drag, like a saw."
+  },
+  {
+   "say": "We cannot test a real one. The last one known burned in a fire in Madrid, in {1884|eighteen eighty-four}."
+  },
+  {
+   "say": "So, one blow, one horse? Plausible. The men who saw it never forgot it. Steel or glass: which would you carry?"
+  }
+ ]
+}
