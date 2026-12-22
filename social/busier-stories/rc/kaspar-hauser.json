@@ -1,0 +1,21 @@
+{
+ "story": "rc-kaspar-hauser",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Baden": "Bahden"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Baden": "Bahden"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-dancing-plague",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In July {1518|fifteen eighteen}, a woman stepped into a street in Strasbourg and began to dance. No music. She did not stop for days."
+  },
+  {
+   "say": "Her name was Frau Troffea. Within days, more than thirty people had joined in. Within a month, one chronicle says {400|four hundred}."
+  },
+  {
+   "say": "The doctors blamed overheated blood. Their cure? More dancing. The city opened guild halls, put up stages, and paid musicians."
+  },
+  {
+   "say": "It got worse. So the council banned the music, and carted the worst cases to a shrine of Saint Vitus."
+  },
+  {
+   "say": "Now you decide. Theory one: poison. Ergot, a mould on rye, brings spasms and visions. But it starves the limbs of blood. Days of dancing? Unlikely."
+  },
+  {
+   "say": "Theory two: fear. After famine and sickness, people believed Saint Vitus could curse you to dance. Historian John Waller calls it a mass trance."
+  },
+  {
+   "say": "A trance spread by stress? Plausible. The deaths? Later writers say up to fifteen a day. The city's own records mention none."
+  },
+  {
+   "say": "By September it was over. So, was it something they ate, or something they believed?"
+  }
+ ]
+}

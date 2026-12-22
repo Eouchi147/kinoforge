@@ -1,0 +1,33 @@
+{
+ "id": "rc-mary-letters",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For years, a library in Paris listed a stack of coded papers as Italian. The catalogue was wrong."
+  },
+  {
+   "say": "Three codebreakers found them online: a computer scientist, a pianist and a patent expert."
+  },
+  {
+   "say": "A computer program cracked about a third of the cipher. The rest they did by hand. First surprise: the language was French."
+  },
+  {
+   "say": "Then the words gave the writer away. Feminine endings. My freedom. My son. And one name: Walsingham, Queen Elizabeth's spymaster."
+  },
+  {
+   "say": "It was Mary, Queen of Scots, a prisoner in England. {57|Fifty-seven} letters, about {50,000|fifty thousand} words, from {1578|fifteen seventy-eight} to {1584|fifteen eighty-four}."
+  },
+  {
+   "say": "Most went to the French ambassador in London. She bargains for her freedom, and fears for her son, young King James."
+  },
+  {
+   "say": "Really hers? Established. Seven letters match copies in British archives. Walsingham had a spy inside the embassy."
+  },
+  {
+   "say": "About fifty are new to historians. One called it the most important find on Mary in a hundred years."
+  },
+  {
+   "say": "They sat in plain sight, under the wrong label. What do you think is still waiting in a library somewhere?"
+  }
+ ]
+}

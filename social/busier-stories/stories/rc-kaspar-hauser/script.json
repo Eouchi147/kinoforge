@@ -1,0 +1,30 @@
+{
+ "id": "rc-kaspar-hauser",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1828|eighteen twenty-eight}, a teenage boy appeared in Nuremberg. He could barely speak. He carried two letters, and one wish: to be a cavalryman, like his father."
+  },
+  {
+   "say": "He said he had grown up alone, in a dark cell, on bread and water. His name: Kaspar Hauser."
+  },
+  {
+   "say": "Europe fell for the riddle. Then came the rumour. He was the prince of Baden, swapped in the cradle in {1812|eighteen twelve} for a dying baby."
+  },
+  {
+   "say": "Five years on, he came home with a stab wound, and died. A prince, silenced?"
+  },
+  {
+   "say": "Make your guess now. In {1996|nineteen ninety-six}, blood from his clothes said no. A later test, on hair, disagreed."
+  },
+  {
+   "say": "So in {2024|twenty twenty-four}, a team led from Innsbruck read several locks of his hair with newer methods. All carried the same maternal line, called W. The house of Baden carries another."
+  },
+  {
+   "say": "Not the prince? Strong evidence. Who was he, then? Open question."
+  },
+  {
+   "say": "The lab took away the legend, and left the boy. Victim, or brilliant liar: which was he?"
+  }
+ ]
+}

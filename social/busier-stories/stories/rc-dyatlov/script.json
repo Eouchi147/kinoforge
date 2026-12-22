@@ -1,0 +1,30 @@
+{
+ "id": "rc-dyatlov",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Nine experienced hikers slashed their way out of their own tent, and walked into a freezing night, half dressed."
+  },
+  {
+   "say": "The Ural Mountains, {1959|nineteen fifty-nine}. Searchers find the tent, cut open from inside. A mile downhill, the first bodies."
+  },
+  {
+   "say": "Six died of cold. Three had crushed chests or a broken skull, like a car crash, with hardly a mark outside."
+  },
+  {
+   "say": "The Soviet file blamed a compelling natural force. People filled the gap: a weapons test, a yeti, aliens. Your guess?"
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, two scientists in Switzerland offered something plainer. The hikers cut a ledge in the slope for their tent. Wind piled snow above. Hours later, a slab let go."
+  },
+  {
+   "say": "They tested it with snow code written for the film Frozen, and car crash data. A slab the size of a car, landing on sleeping hikers, could break ribs and skulls."
+  },
+  {
+   "say": "A year later, an expedition filmed two fresh slab avalanches nearby."
+  },
+  {
+   "say": "Dyatlov Pass: an avalanche? Plausible. But searchers reported no debris, and the authors never claimed to close the case. Would you?"
+  }
+ ]
+}

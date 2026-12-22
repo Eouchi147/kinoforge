@@ -1,0 +1,33 @@
+{
+ "id": "rc-charlemagne",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "If you have European ancestors, you are almost certainly descended from Charlemagne. Royal blood. Congratulations."
+  },
+  {
+   "say": "Here is the catch. So is everybody else."
+  },
+  {
+   "say": "Count your ancestors. {2|Two} parents. {4|Four} grandparents. {8|Eight}. {16|Sixteen}. It doubles every generation."
+  },
+  {
+   "say": "Charlemagne died in {814|eight fourteen}. That is about {40|forty} generations. Keep doubling, and you need about a trillion ancestors."
+  },
+  {
+   "say": "But only about {117|a hundred and seventeen} billion people have ever lived. So the same people fill your tree, again and again."
+  },
+  {
+   "say": "In {2013|twenty thirteen}, two geneticists checked the DNA of {2,257|two thousand two hundred and fifty-seven} Europeans. Even people from opposite ends of the continent shared millions of ancestors within a thousand years."
+  },
+  {
+   "say": "It fits the mathematics. Everyone in Europe a thousand years ago who left descendants is an ancestor of every European today. And Charlemagne had at least {18|eighteen} children."
+  },
+  {
+   "say": "Descended from Charlemagne? Strong evidence. One caution: an ancestor on paper is not DNA. You may not carry one letter of his."
+  },
+  {
+   "say": "So you are royalty. So is the person next to you. Who will you tell first?"
+  }
+ ]
+}

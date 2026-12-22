@@ -1,0 +1,30 @@
+{
+ "id": "rc-hunley",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Eight men sank an enemy warship. When their submarine was raised, {136|a hundred and thirty-six} years later, they were still at their posts."
+  },
+  {
+   "say": "Charleston, {1864|eighteen sixty-four}. The Hunley, cranked by hand, pushes a keg of gunpowder against the USS Housatonic. The first submarine ever to sink a warship. Then it vanishes."
+  },
+  {
+   "say": "Inside: a puzzle. No broken bones. The pumps never set to work. Nobody at the hatches."
+  },
+  {
+   "say": "Before the lab answers: what stops eight men so fast that not one of them moves?"
+  },
+  {
+   "say": "In {2017|twenty seventeen}, engineer Rachel Lance blamed their own weapon: {135|a hundred and thirty-five} pounds of black powder, on a pole just {16|sixteen} feet long."
+  },
+  {
+   "say": "She blasted a scale model, and found the shock would pass through the hull, into their lungs. Survival chance, each: under {16|sixteen} per cent."
+  },
+  {
+   "say": "The Navy ran its own numbers, and called that unlikely. An examiner found no sign of trauma in the men's brains."
+  },
+  {
+   "say": "Killed by their own torpedo? Plausible, and still argued over. What do you think stopped them?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-tollund-man",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1950|nineteen fifty}, peat cutters in Denmark dug up a dead man. He looked so fresh, they called the police."
+  },
+  {
+   "say": "The police called a museum. He had been dead about {2,400|two thousand four hundred} years. We call him Tollund Man."
+  },
+  {
+   "say": "He lay curled up, as if asleep. Eyes closed. A sheepskin cap, a belt, and round his neck, a rope of plaited leather."
+  },
+  {
+   "say": "Hanged, or strangled? Examiners checked in {1950|nineteen fifty}, and again with a scanner half a century on. Both said hanged."
+  },
+  {
+   "say": "Now guess his last meal. A feast? No. In {2021|twenty twenty-one}, a lab read the recipe: barley porridge with flax, weed seeds from the threshing floor, and probably fish."
+  },
+  {
+   "say": "He ate it {12|twelve} to {24|twenty-four} hours before he died. Then he was laid in the bog like a sleeper."
+  },
+  {
+   "say": "Hanged? Established. A sacrifice to the gods? Plausible. The other reading is an execution."
+  },
+  {
+   "say": "Only his head is original. The calmest face of the Iron Age belongs to a man who was killed. A gift, or a punishment? What do you see?"
+  }
+ ]
+}

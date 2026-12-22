@@ -1,0 +1,30 @@
+{
+ "id": "rc-franklin",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{129|A hundred and twenty-nine} men sailed into the Arctic, and none came home. The people who knew what happened were not believed."
+  },
+  {
+   "say": "{1845|Eighteen forty-five}. Sir John Franklin sails with two ships, Erebus and Terror, to find the Northwest Passage. The ice closes in."
+  },
+  {
+   "say": "A note under a pile of stones tells more. Franklin is dead. The ships are abandoned. {105|A hundred and five} men are walking south."
+  },
+  {
+   "say": "A few years later, Inuit told searchers what they had seen. Starving men, hauling a boat. Then bodies, cut up for food."
+  },
+  {
+   "say": "Victorian Britain would not hear it. Not their sailors."
+  },
+  {
+   "say": "Then came the evidence. Bones with cut marks. And both ships, found in {2014|twenty fourteen} and {2016|twenty sixteen}, guided by Inuit knowledge."
+  },
+  {
+   "say": "In {2024|twenty twenty-four}, DNA gave one jawbone a name: James Fitzjames, captain of Erebus. It carries the marks of a knife. Rank saved nobody."
+  },
+  {
+   "say": "Was the Inuit account true? Strong evidence. It took about {170|a hundred and seventy} years, and a laboratory, to believe them. You tell us: whose word are we ignoring today?"
+  }
+ ]
+}
