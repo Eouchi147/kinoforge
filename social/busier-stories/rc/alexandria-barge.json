@@ -1,0 +1,23 @@
+{
+ "story": "rc-alexandria-barge",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Antirhodos": "Anti-roadoss",
+    "Strabo": "Stray-bo"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Antirhodos": "Anti-roadoss",
+    "Strabo": "Stray-bo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-pavlopetri",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There is a town in Greece where the streets are still laid out. To walk them, you need a snorkel."
+  },
+  {
+   "say": "Pavlopetri, off the southern tip of the Peloponnese. People lived here about {5,000|five thousand} years ago. Its surveyors call it the oldest sunken town ever found."
+  },
+  {
+   "say": "Streets. Courtyards. At least {15|fifteen} buildings. Stone-lined graves. This was a working port."
+  },
+  {
+   "say": "Around {1000|one thousand} BCE, the ground dropped, probably in earthquakes. The town slipped under the waves, and a ridge of rock sheltered it."
+  },
+  {
+   "say": "In {1967|nineteen sixty-seven}, the oceanographer Nicholas Flemming, surveying this coast, found walls on the sea floor."
+  },
+  {
+   "say": "In {2009|two thousand and nine}, a Nottingham team mapped it with sonar. Their pottery finds pushed the town's beginning back by more than a thousand years."
+  },
+  {
+   "say": "So, the oldest sunken town with a plan you can still follow? Strong evidence. Older drowned villages exist, but none laid out like this."
+  },
+  {
+   "say": "It lies {3 to 4|three to four} metres down, in a bay where boats drop anchor. Should swimmers be allowed over it, or kept away to protect it?"
+  }
+ ]
+}

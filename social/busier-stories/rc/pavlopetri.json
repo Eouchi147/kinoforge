@@ -1,0 +1,23 @@
+{
+ "story": "rc-pavlopetri",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Pavlopetri": "Pavlo-petree",
+    "Peloponnese": "Pelo-po-neez"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Pavlopetri": "Pavlo-petree",
+    "Peloponnese": "Pelo-po-neez"
+   }
+  }
+ ]
+}

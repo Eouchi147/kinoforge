@@ -1,0 +1,30 @@
+{
+ "id": "rc-kublai-fleet",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A storm sank Kublai Khan's invasion fleet off Japan. For seven hundred years, nobody could find a single ship."
+  },
+  {
+   "say": "{1281|Twelve eighty-one}. Kublai Khan, ruler of China, sends his second invasion. Old chronicles count {4,400|four thousand four hundred} ships and {140,000|a hundred and forty thousand} men."
+  },
+  {
+   "say": "They carried ceramic bombs packed with gunpowder and iron scraps, among the oldest exploding shells ever found."
+  },
+  {
+   "say": "The fleet gathered in Imari Bay, off the island of Takashima. Then a typhoon struck. Hulls smashed together and sank. Japan called it kamikaze, the divine wind."
+  },
+  {
+   "say": "For centuries, fishermen there hauled up old pots and weapons. Then, in {2011|twenty eleven}, archaeologist Yoshifumi Ikeda found a hull under a metre of seabed."
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, a third wreck turned up, about {30|thirty} metres long. Inside, reported in {2026|twenty twenty-six}: {5|five} dice and {29|twenty-nine} playing cards. Even invaders got bored."
+  },
+  {
+   "say": "Are these really Kublai's ships? Strong evidence. They lie in the very bay where the storm struck."
+  },
+  {
+   "say": "Most of the fleet has never been found. Should Japan raise a ship, or leave them all in the mud?"
+  }
+ ]
+}

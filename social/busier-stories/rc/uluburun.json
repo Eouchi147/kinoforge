@@ -1,0 +1,27 @@
+{
+ "story": "rc-uluburun",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Uluburun": "Oo-loo-boo-ROON",
+    "Çakir": "CHAH-kur",
+    "Bodrum": "BOH-droom",
+    "Nefertiti": "Neh-fer-TEE-tee"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Uluburun": "Oo-loo-boo-ROON",
+    "Çakir": "CHAH-kur",
+    "Bodrum": "BOH-droom",
+    "Nefertiti": "Neh-fer-TEE-tee"
+   }
+  }
+ ]
+}

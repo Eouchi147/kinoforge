@@ -1,0 +1,25 @@
+{
+ "story": "rc-great-zimbabwe",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Mauch": "Mowkh",
+    "Shona": "Show-na",
+    "Caton-Thompson": "Kay-ton Tom-son"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Mauch": "Mowkh",
+    "Shona": "Show-na",
+    "Caton-Thompson": "Kay-ton Tom-son"
+   }
+  }
+ ]
+}

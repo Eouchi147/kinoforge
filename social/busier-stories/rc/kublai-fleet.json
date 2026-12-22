@@ -1,0 +1,29 @@
+{
+ "story": "rc-kublai-fleet",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Kublai": "Koo-bly",
+    "Takashima": "Tah-kah-shee-mah",
+    "Imari": "Ee-mah-ree",
+    "Yoshifumi Ikeda": "Yo-shee-foo-mee Ee-keh-dah",
+    "kamikaze": "kah-mee-kah-zeh"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Kublai": "Koo-bly",
+    "Takashima": "Tah-kah-shee-mah",
+    "Imari": "Ee-mah-ree",
+    "Yoshifumi Ikeda": "Yo-shee-foo-mee Ee-keh-dah",
+    "kamikaze": "kah-mee-kah-zeh"
+   }
+  }
+ ]
+}

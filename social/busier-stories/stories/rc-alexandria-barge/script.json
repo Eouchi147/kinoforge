@@ -1,0 +1,30 @@
+{
+ "id": "rc-alexandria-barge",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in December {2025|twenty twenty-five}: a party boat from Roman Egypt, found under the harbour of Alexandria."
+  },
+  {
+   "say": "The finders are Franck Goddio's underwater team. The wreck lies beside Antirhodos, a sunken island where a royal palace stood."
+  },
+  {
+   "say": "The hull is about {35|thirty-five} metres long. About {7|seven} wide. Flat bottomed. Built for oars. On a central timber, someone scratched words in Greek."
+  },
+  {
+   "say": "Why it matters. The Greek writer Strabo described boats like this: cabins, flute players, dancing day and night. No one had ever found one in Egypt."
+  },
+  {
+   "say": "Now the caution. The Greek words are still unread. And the team itself has a second idea: a sacred barge for the temple of Isis, which stood close by."
+  },
+  {
+   "say": "So far there is a statement from the team. We found no published study of the boat. What would settle it? Reading those Greek words."
+  },
+  {
+   "say": "So, a pleasure barge like the ones Strabo saw? Plausible."
+  },
+  {
+   "say": "By the team's dating it was built decades after Cleopatra died, so it was never hers. Party boat, or sacred barge? Too early to call? Tell us."
+  }
+ ]
+}

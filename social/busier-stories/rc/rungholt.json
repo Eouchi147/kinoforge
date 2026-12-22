@@ -1,0 +1,25 @@
+{
+ "story": "rc-rungholt",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Rungholt": "ROONG-holt",
+    "Frisia": "FREE-zhia",
+    "Grote Mandrenke": "GROH-teh MAHN-dren-keh"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Rungholt": "ROONG-holt",
+    "Frisia": "FREE-zhia",
+    "Grote Mandrenke": "GROH-teh MAHN-dren-keh"
+   }
+  }
+ ]
+}

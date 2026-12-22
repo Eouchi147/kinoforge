@@ -1,0 +1,30 @@
+{
+ "id": "rc-rungholt",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A town went under the North Sea in a single storm. For more than six centuries, nobody could find its church."
+  },
+  {
+   "say": "Its name was Rungholt, a trading place in North Frisia, in what is now Germany. In January {1362|thirteen sixty-two}, a storm tide broke through the dykes."
+  },
+  {
+   "say": "People named that flood the Grote Mandrenke: the great drowning of men. When the water fell back, Rungholt was gone."
+  },
+  {
+   "say": "It became a legend. A rich, proud town, punished by the sea. Sailors said its bells still rang under water."
+  },
+  {
+   "say": "The truth lay in mudflats that only show at low tide. So researchers walked out with magnetic sensors and mapped what the mud was hiding."
+  },
+  {
+   "say": "They found {54|fifty-four} dwelling mounds, one chain of them two kilometres long. Drains. A harbour. And in {2023|twenty twenty-three}, the footings of a church: {40|forty} metres by {15|fifteen}."
+  },
+  {
+   "say": "So, is this Rungholt? Strong evidence. A church that size served a whole district. But nothing in the mud carries the name."
+  },
+  {
+   "say": "And every tide wears a little more away. Dig it all now, or leave it to the sea?"
+  }
+ ]
+}

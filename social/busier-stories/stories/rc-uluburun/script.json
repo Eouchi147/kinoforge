@@ -1,0 +1,33 @@
+{
+ "id": "rc-uluburun",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A sponge diver surfaces and says he saw metal biscuits with ears. Guess how old they were."
+  },
+  {
+   "say": "It is {1982|nineteen eighty-two}, off a cape called Uluburun, in southern Turkey. The diver is Mehmed Çakir. His biscuits are copper ingots."
+  },
+  {
+   "say": "The wreck lies on a steep slope, {44|forty-four} to {52|fifty-two} metres down. About as deep as the Statue of Liberty is tall."
+  },
+  {
+   "say": "The ship sank about {3,300|thirty-three hundred} years ago. She carried ten tonnes of copper and one tonne of tin. Together, that makes bronze."
+  },
+  {
+   "say": "Then the surprises. Blue glass. African ebony. Elephant ivory. Amber from the Baltic. A gold scarab naming Nefertiti, queen of Egypt."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, tests traced about a third of the tin to Central Asia, thousands of kilometres inland."
+  },
+  {
+   "say": "Raising it all took {11|eleven} summers and over {22,000|twenty-two thousand} dives. Who owned her, and why she sank, nobody knows."
+  },
+  {
+   "say": "So, did one Bronze Age ship carry goods from three continents? Established. The cargo is on show in Bodrum."
+  },
+  {
+   "say": "World trade, thirty-three centuries before container ships. What would you have put on board?"
+  }
+ ]
+}

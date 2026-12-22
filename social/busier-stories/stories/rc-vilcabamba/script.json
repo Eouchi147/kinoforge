@@ -1,0 +1,30 @@
+{
+ "id": "rc-vilcabamba",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1911|nineteen eleven}, an explorer walked into the last city of the Incas. He looked around, left, and later decided it was not the one."
+  },
+  {
+   "say": "Vilcabamba. For more than {30|thirty} years after the Spanish took Cusco, Inca kings ruled from here, hidden in hot forest."
+  },
+  {
+   "say": "They even copied their enemy. Some roofs had clay tiles, in the Spanish style. Remember the tiles."
+  },
+  {
+   "say": "In {1572|fifteen seventy-two} the Spanish came. The Incas burned the city and fled. The forest took the rest."
+  },
+  {
+   "say": "Hiram Bingham came looking. He found Machu Picchu first. Weeks later he stood here, at Espiritu Pampa, saw a few ruins and some tiles, and moved on."
+  },
+  {
+   "say": "In {1964|nineteen sixty-four}, Gene Savoy cut through the forest and found a whole city. The historian John Hemming matched it to Spanish reports. And the place itself? Low. Hot. Tiled."
+  },
+  {
+   "say": "So is Espiritu Pampa the lost Vilcabamba? Established. A tomb found there since shows the Wari people lived here centuries earlier."
+  },
+  {
+   "say": "He had the right city under his boots, and a prettier one in his head. What are you walking past?"
+  }
+ ]
+}
