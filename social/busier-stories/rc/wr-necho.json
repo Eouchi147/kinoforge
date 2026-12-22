@@ -1,0 +1,23 @@
+{
+ "story": "rc-wr-necho",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Necho": "Neeko",
+    "Heracles": "Herakleez"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Necho": "Neeko",
+    "Heracles": "Herakleez"
+   }
+  }
+ ]
+}

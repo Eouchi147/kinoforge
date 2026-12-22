@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-white-sands",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A bare foot slips in the mud, twists, and pushes on. The walker is in a hurry, and is carrying a child."
+  },
+  {
+   "say": "White Sands, New Mexico, more than {10,000|ten thousand} years ago. A muddy lakebed. The walker is a woman, or a teenager."
+  },
+  {
+   "say": "The trail runs one and a half kilometres. In three places, tiny prints appear beside it. Someone under three has been set down."
+  },
+  {
+   "say": "Then the child is up again, perhaps on the left hip. The left foot seems to slide more."
+  },
+  {
+   "say": "The walker goes out of sight. Hours pass. A mammoth steps straight across the trail."
+  },
+  {
+   "say": "Then a giant ground sloth. At the human prints it stops, and shuffles in a circle, perhaps rearing up on its hind legs."
+  },
+  {
+   "say": "And then the walker comes back, stepping across the mammoth's print. This time, there are no tiny footprints."
+  },
+  {
+   "say": "The record? Strong evidence. {427|Four hundred and twenty-seven} human prints. But mud cannot say where the walker went, or where the child stayed."
+  },
+  {
+   "say": "What remains? The trail itself, still in the ground at White Sands, visible only when the moisture is just right. Where do you think they were going?"
+  }
+ ]
+}

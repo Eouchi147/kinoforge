@@ -1,0 +1,23 @@
+{
+ "story": "rc-wr-mansa-musa",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Umari": "Oomari",
+    "Mansa Musa": "Mansa Moosa"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Umari": "Oomari",
+    "Mansa Musa": "Mansa Moosa"
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-hokulea",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There is no compass on this canoe. No instruments at all. One man watches the waves, and he is the map."
+  },
+  {
+   "say": "May {1976|nineteen seventy-six}. The canoe is Hokule'a, out of Hawaii, bound for Tahiti. The man is Mau Piailug."
+  },
+  {
+   "say": "He comes from Satawal, a Micronesian island a mile and a half long. When he was one, his grandfather took him to tide pools, to feel the water move."
+  },
+  {
+   "say": "Now he steers by the rising stars, the sun, the swell under the hull. For a week, the wind dies."
+  },
+  {
+   "say": "Then, a month out from Maui, land. An atoll called Mataiva, north of Tahiti."
+  },
+  {
+   "say": "In Papeete, more than {17,000|seventeen thousand} people are waiting. So many children climb aboard that the stern sinks."
+  },
+  {
+   "say": "By custom, this knowledge stays in the family. But later the canoe capsizes, and a man is lost. So Mau tells a young Hawaiian, Nainoa Thompson: \"I will train you to find Tahiti because I don't want you to die\"."
+  },
+  {
+   "say": "The record? Established. In {1980|nineteen eighty}, Nainoa finds it too."
+  },
+  {
+   "say": "What remains? Hokule'a herself, fifty years on, still sailing. Mau died in {2010|twenty ten}. The canoe still knows the way."
+  }
+ ]
+}

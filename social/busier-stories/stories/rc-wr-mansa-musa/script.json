@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-mansa-musa",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "\"Kiss the ground!\" they tell him. The king has crossed a desert to stand in this room. He will not do it."
+  },
+  {
+   "say": "Cairo, {1324|thirteen twenty-four}. He is Mansa Musa, king of Mali, a land of gold, on his way to Mecca."
+  },
+  {
+   "say": "He never wanted this meeting. \"I came for the Pilgrimage and nothing else\", he had said. Now someone whispers in his ear."
+  },
+  {
+   "say": "\"I make obeisance to God who created me!\" he says, and bows. The sultan seats him at his side. Then Musa starts giving."
+  },
+  {
+   "say": "To every officer of the court, a load of gold. In the markets, traders make fortunes from his people."
+  },
+  {
+   "say": "So much gold that gold gets cheap. A coin's weight never cost under twenty-five silver dirhams. Now it brings twenty-two."
+  },
+  {
+   "say": "Twelve years on, a writer, al-Umari, asks around Cairo. The price has still not recovered."
+  },
+  {
+   "say": "The record? Strong evidence, from people who met him. But the richest man who ever lived? Nobody can weigh that."
+  },
+  {
+   "say": "What remains? His portrait, on an atlas from {1375|thirteen seventy-five}, now in Paris. He holds up a round piece of gold. Is he showing it off, or offering it?"
+  }
+ ]
+}

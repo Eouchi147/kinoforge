@@ -1,0 +1,35 @@
+{
+ "story": "rc-wr-altamira",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "María": "Maria",
+    "Marcelino": "Marsellino",
+    "Sautuola": "Sow-too-oh-la",
+    "Altamira": "Alta-meera",
+    "Cartailhac": "Car-tie-yack",
+    "Émile": "Ay-meel",
+    "sceptic": "Skeptic",
+    "Santillana del Mar": "Santee-yana del Mar"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "María": "Maria",
+    "Marcelino": "Marsellino",
+    "Sautuola": "Sow-too-oh-la",
+    "Altamira": "Alta-meera",
+    "Cartailhac": "Car-tie-yack",
+    "Émile": "Ay-meel",
+    "sceptic": "Skeptic",
+    "Santillana del Mar": "Santee-yana del Mar"
+   }
+  }
+ ]
+}

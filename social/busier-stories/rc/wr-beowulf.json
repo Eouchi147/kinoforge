@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-beowulf",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Beowulf": "Bay-oh-wolf",
+    "Grímur Thorkelin": "Greemur Thorkelin",
+    "Alexandrinus": "Alexan-dreenus"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Beowulf": "Bay-oh-wolf",
+    "Grímur Thorkelin": "Greemur Thorkelin",
+    "Alexandrinus": "Alexan-dreenus"
+   }
+  }
+ ]
+}

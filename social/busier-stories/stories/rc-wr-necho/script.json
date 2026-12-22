@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-necho",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The sun is on the wrong side. Sailing west, it always stood to their left. Now, at noon, it stands to the right."
+  },
+  {
+   "say": "About {600 BC|six hundred BC}, the pharaoh Necho sends Phoenician sailors down the Red Sea. The order: come home by the Pillars of Heracles."
+  },
+  {
+   "say": "That is Gibraltar, on the far side of Africa. To get there, they must sail around everything."
+  },
+  {
+   "say": "Each autumn they land. They push seed into a stranger's soil, and wait for it to ripen."
+  },
+  {
+   "say": "Then they cut the grain and sail on. Two years pass. In the third, they reach Egypt."
+  },
+  {
+   "say": "They tell one odd story: going around Africa, the sun stood on their right. The historian Herodotus writes it down, and adds: \"what some may believe, though I do not\"."
+  },
+  {
+   "say": "He was wrong. Sail west past the bottom of Africa, and the noon sun stands in the north. On your right."
+  },
+  {
+   "say": "The record? Plausible. One paragraph, by one man, over a century later. No names. No wreck."
+  },
+  {
+   "say": "What remains? That paragraph, in a copy made a thousand years ago, now in Florence. He doubted the sun, and still wrote it down. Would you?"
+  }
+ ]
+}

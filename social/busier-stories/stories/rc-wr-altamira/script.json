@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-altamira",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A girl of eight crawls into a side chamber and looks up. The rock is crowded with animals."
+  },
+  {
+   "say": "Altamira, northern Spain, {1879|eighteen seventy-nine}. María's father, Marcelino de Sautuola, is an amateur, digging here for traces of ancient people."
+  },
+  {
+   "say": "She comes back out shouting. Look, Papa! Painted oxen!"
+  },
+  {
+   "say": "They are bison, in red and black. Marcelino believes Stone Age people made them. In {1880|eighteen eighty} he publishes, and argues it at a congress in Lisbon."
+  },
+  {
+   "say": "The experts laugh. They will not even go and look. He is accused of forgery. In {1888|eighteen eighty-eight} he dies, a broken man."
+  },
+  {
+   "say": "Then decorated caves turn up in France. In {1902|nineteen oh two} Émile Cartailhac, who led the doubters, prints his mea culpa. Marcelino has been dead for fourteen years."
+  },
+  {
+   "say": "The record? Established. One painted sign in that chamber is at least {35,600|thirty-five thousand, six hundred} years old. Only María's exact words change from telling to telling."
+  },
+  {
+   "say": "What remains? The painted ceiling, still in its cave at Santillana del Mar, closed to the public to protect it. Visitors see a copy."
+  },
+  {
+   "say": "The experts would not go and look. A child looked up."
+  }
+ ]
+}

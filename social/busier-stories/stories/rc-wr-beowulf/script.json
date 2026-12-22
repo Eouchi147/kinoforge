@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-beowulf",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Books are flying out of the windows. Inside, the shelves are on fire."
+  },
+  {
+   "say": "Westminster, London, {23 October 1731|the twenty-third of October, seventeen thirty-one}, about two in the morning. The house holds the Cotton library, one of the treasures of England."
+  },
+  {
+   "say": "Its keeper, Doctor Richard Bentley, gets out in his wig and nightgown, saving the great Codex Alexandrinus."
+  },
+  {
+   "say": "Behind him, in the smoke, is a poem about a man, a monster and a dragon. The only copy. It has never been printed."
+  },
+  {
+   "say": "Beowulf comes through. The list of damaged books does not even mention it. But its edges are scorched and brittle. Turn a page, and letters fall."
+  },
+  {
+   "say": "In the {1780s|seventeen eighties} an Icelander, Grímur Thorkelin, hires a scribe to copy the poem. Then he copies it himself. And the edges go on crumbling."
+  },
+  {
+   "say": "The record? Established. About two thousand letters are gone. Those two copies are how many of them came back. Who made the poem, no copy can say."
+  },
+  {
+   "say": "What remains? The scorched book itself, about a thousand years old, each leaf set in a paper frame, in the British Library."
+  },
+  {
+   "say": "One poem. One copy. One night."
+  }
+ ]
+}

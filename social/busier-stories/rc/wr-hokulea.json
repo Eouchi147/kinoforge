@@ -1,0 +1,31 @@
+{
+ "story": "rc-wr-hokulea",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Hokule'a": "Hoh-koo-leh-ah",
+    "Piailug": "Pee-eye-lug",
+    "Nainoa": "Nye-no-ah",
+    "Papeete": "Pah-peh-eh-teh",
+    "Mataiva": "Mah-tie-vah",
+    "Satawal": "Sah-tah-wahl"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Hokule'a": "Hoh-koo-leh-ah",
+    "Piailug": "Pee-eye-lug",
+    "Nainoa": "Nye-no-ah",
+    "Papeete": "Pah-peh-eh-teh",
+    "Mataiva": "Mah-tie-vah",
+    "Satawal": "Sah-tah-wahl"
+   }
+  }
+ ]
+}

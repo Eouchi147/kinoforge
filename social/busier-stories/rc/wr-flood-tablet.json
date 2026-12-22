@@ -1,0 +1,23 @@
+{
+ "story": "rc-wr-flood-tablet",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Nineveh": "Ninneva",
+    "cuneiform": "kew-nay-i-form"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Nineveh": "Ninneva",
+    "cuneiform": "kew-nay-i-form"
+   }
+  }
+ ]
+}

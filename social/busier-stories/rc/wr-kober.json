@@ -1,0 +1,23 @@
+{
+ "story": "rc-wr-kober",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Kober": "Kohber",
+    "Ventris": "Ventriss"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Kober": "Kohber",
+    "Ventris": "Ventriss"
+   }
+  }
+ ]
+}

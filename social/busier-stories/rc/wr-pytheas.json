@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-pytheas",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Pytheas": "Pithius",
+    "Thule": "Thoolee",
+    "Strabo": "Straybo"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Pytheas": "Pithius",
+    "Thule": "Thoolee",
+    "Strabo": "Straybo"
+   }
+  }
+ ]
+}

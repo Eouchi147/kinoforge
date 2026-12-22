@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-kober",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The cigarette cartons are full, but not of cigarettes. Paper slips, cut by hand, covered in signs nobody alive can read."
+  },
+  {
+   "say": "Brooklyn, the nineteen forties. By day Alice Kober teaches classics. At her dining table, she hunts a lost script from ancient Crete. Linear B."
+  },
+  {
+   "say": "Paper is scarce. She cuts up greeting cards, exam book covers, library slips. In time, {180,000|one hundred and eighty thousand} of them."
+  },
+  {
+   "say": "She does not guess at meanings. She counts. Which signs begin a word. Which end it. Which keep company."
+  },
+  {
+   "say": "Then, a pattern. Some words keep their beginning and change their ending, like Latin. Nobody knows the language, and she has found its grammar."
+  },
+  {
+   "say": "It lets her start a grid: signs that share a consonant, signs that share a vowel. She places ten. In {1950|nineteen fifty} she dies, aged forty-three."
+  },
+  {
+   "say": "Two years later an architect, Michael Ventris, reads it. It is Greek. The record? Established: her work opened the way. How far she would have got, nobody knows."
+  },
+  {
+   "say": "What remains? Her slips, many still in their cigarette cartons, now at the University of Cincinnati."
+  },
+  {
+   "say": "She found the grammar. She never heard the language."
+  }
+ ]
+}

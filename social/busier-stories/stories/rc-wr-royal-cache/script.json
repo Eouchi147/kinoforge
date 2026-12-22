@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-royal-cache",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Women run along the riverbank, tearing their hair. Men fire guns into the air. Out on the Nile, a steamer is carrying dead kings."
+  },
+  {
+   "say": "Ten years earlier, {1871|eighteen seventy-one}. In the cliffs near Luxor, Ahmed Abd el-Rassul finds a shaft. At the bottom, coffins, piled one on another."
+  },
+  {
+   "say": "His family tells no one. Three times in ten years they climb down, always at night. Each winter, tourists buy what they bring up."
+  },
+  {
+   "say": "In April {1881|eighteen eighty-one}, Ahmed is arrested. Held for two months, he admits nothing. Then his eldest brother, Mohammed, talks."
+  },
+  {
+   "say": "Émile Brugsch of the Cairo museum goes down the shaft. These are the great names of Egypt. Thutmose the Third. Ramesses the Second."
+  },
+  {
+   "say": "The secret is out. Three hundred men empty the tomb in two days: over fifty mummies. Nobody stops to draw a plan."
+  },
+  {
+   "say": "The record? Established. But one tale is only a tale: that Cairo customs, finding no entry for mummies, put the kings down as salted fish."
+  },
+  {
+   "say": "What remains? Ramesses the Second himself, over three thousand years old, in the National Museum of Egyptian Civilization, Cairo."
+  },
+  {
+   "say": "Egypt had given its kings a second funeral."
+  }
+ ]
+}

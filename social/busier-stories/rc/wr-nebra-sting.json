@@ -1,0 +1,29 @@
+{
+ "story": "rc-wr-nebra-sting",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Nebra": "NAY-bra",
+    "Mittelberg": "MIT-tel-berk",
+    "Meller": "MEL-ler",
+    "Halle": "HAH-luh",
+    "Basel": "BAH-zel"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Nebra": "NAY-bra",
+    "Mittelberg": "MIT-tel-berk",
+    "Meller": "MEL-ler",
+    "Halle": "HAH-luh",
+    "Basel": "BAH-zel"
+   }
+  }
+ ]
+}

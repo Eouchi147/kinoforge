@@ -1,0 +1,29 @@
+{
+ "story": "rc-wr-royal-cache",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Rassul": "Rah-SOOL",
+    "Brugsch": "Broogsh",
+    "Émile": "Ay-MEEL",
+    "Thutmose": "TOOT-mohz",
+    "Ramesses": "RAM-uh-seez"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Rassul": "Rah-SOOL",
+    "Brugsch": "Broogsh",
+    "Émile": "Ay-MEEL",
+    "Thutmose": "TOOT-mohz",
+    "Ramesses": "RAM-uh-seez"
+   }
+  }
+ ]
+}

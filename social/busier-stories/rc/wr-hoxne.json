@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-hoxne",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Hoxne": "Hoxen",
+    "Whatling": "Wottling",
+    "Lawes": "Laws"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Hoxne": "Hoxen",
+    "Whatling": "Wottling",
+    "Lawes": "Laws"
+   }
+  }
+ ]
+}

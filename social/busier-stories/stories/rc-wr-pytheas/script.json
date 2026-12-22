@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-pytheas",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The sea ahead stops being sea. Not land, not water, not air, but all three at once. No boat can cross it."
+  },
+  {
+   "say": "The man looking at it is Pytheas, about {325 BC|three twenty-five BC}. Home is Marseille, a Greek port on a warm blue sea."
+  },
+  {
+   "say": "He is no admiral. A critic sneers that he was a private man, and poor. Yet he writes that he crossed Britain on foot."
+  },
+  {
+   "say": "The tides there climb eighty cubits, he says. Too much. But he ties them to the moon, and he is right."
+  },
+  {
+   "say": "Then six days' sail north of Britain, to a land he calls Thule. There, at midsummer, the sun does not set."
+  },
+  {
+   "say": "He puts it all in a book, On the Ocean. Three centuries later, the geographer Strabo calls him an arch-falsifier. Nobody, he insists, could live that far north."
+  },
+  {
+   "say": "Then the book is lost. Every copy."
+  },
+  {
+   "say": "The record? Strong evidence. The sun and the moon do what he said. But where Thule was, Iceland or Norway, is still argued."
+  },
+  {
+   "say": "What remains? Only quotations. Many survive in Strabo, repeated to show how Pytheas lied. His enemy kept him alive."
+  }
+ ]
+}
