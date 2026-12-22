@@ -1,0 +1,33 @@
+{
+ "id": "rc-nuclear-war-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Was there a nuclear war before history? Five famous clues. Sixty seconds."
+  },
+  {
+   "say": "One. Yellow glass across the Sahara, as if the desert melted. It did. {29|Twenty-nine} million years ago, by an impact from space."
+  },
+  {
+   "say": "Two. Skeletons in the streets of Mohenjo-daro, said to be radioactive. Excavators recorded about {37|thirty-seven}, at different levels. No radiation reading was ever published."
+  },
+  {
+   "say": "Three. Scottish forts with walls melted into glass. In {1937|nineteen thirty-seven}, researchers built a timber-laced wall and burned it. The stones fused."
+  },
+  {
+   "say": "Four. A nuclear reactor in Gabon, two billion years old. Real. And natural: rich uranium, groundwater, and no one on Earth to build it."
+  },
+  {
+   "say": "Five. Verses in ancient epics that some read as weapons. Those are sacred. We weigh stones, not scripture."
+  },
+  {
+   "say": "So, an ancient nuclear war? Ruled out."
+  },
+  {
+   "say": "Here is why. Bomb tests in the nineteen fifties left plutonium in the ice of both poles. It lasts tens of thousands of years. Nobody has reported it in any ancient layer."
+  },
+  {
+   "say": "Find it, and we weigh it again. Which clue did you believe?"
+  }
+ ]
+}

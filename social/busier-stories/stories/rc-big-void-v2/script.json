@@ -1,0 +1,30 @@
+{
+ "id": "rc-big-void-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There is an empty space inside the Great Pyramid, at least {30|thirty} metres long. Nobody has ever seen it."
+  },
+  {
+   "say": "So how do we know? Something is passing through your hand right now."
+  },
+  {
+   "say": "Muons. Particles made when cosmic rays hit the air. They fall day and night, straight through stone."
+  },
+  {
+   "say": "Thick stone stops some of them. It works like an X-ray: count the muons for months, and a hollow shows up as a bright patch."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, three teams with three kinds of detector saw the same patch, above the Grand Gallery."
+  },
+  {
+   "say": "Then came a test. In {2023|twenty twenty-three}, muons pinned down a smaller space behind the north face. A camera thinner than a pencil slid between the stones. A corridor, nine metres long. Right where the muons said."
+  },
+  {
+   "say": "So, a big hidden space in the Great Pyramid? Strong evidence. What is it for? An open question."
+  },
+  {
+   "say": "In November {2026|twenty twenty-six}, a new test began: sound waves, sent through the stone. One small hole would show us the inside. Would you drill it?"
+  }
+ ]
+}

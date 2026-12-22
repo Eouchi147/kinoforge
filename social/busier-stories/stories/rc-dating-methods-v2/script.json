@@ -1,0 +1,30 @@
+{
+ "id": "rc-dating-methods-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In the year {993|nine ninety-three}, the Sun stamped a date inside every living tree on Earth."
+  },
+  {
+   "say": "A solar storm spiked the carbon in that year's ring. Trees add a ring a year, like a barcode. Count on from the spike, and Viking timber in Canada gives its exact year: {1021|ten twenty-one}."
+  },
+  {
+   "say": "That carbon is a clock too. When a living thing dies, its radioactive carbon fades, half gone every {5,730|fifty-seven hundred and thirty} years, like a candle burning down. Good for about fifty thousand years."
+  },
+  {
+   "say": "But the air's supply has wobbled. So carbon dates are checked against tree rings, counted back almost fourteen thousand years."
+  },
+  {
+   "say": "Buried sand charges up like a battery. Sunlight drains it. The charge tells how long it has sat in the dark."
+  },
+  {
+   "say": "And layers pile up like old newspapers. Deeper is older."
+  },
+  {
+   "say": "The trap: a date dates the sample, not the site. An old beam in a new wall dates the tree."
+  },
+  {
+   "say": "Can we date the past? Established. So when you hear a number, ask one thing. What, exactly, was dated?"
+  }
+ ]
+}

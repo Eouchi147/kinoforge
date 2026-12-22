@@ -1,0 +1,30 @@
+{
+ "id": "rc-arthur-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Britain's most famous king left no inscription, no known grave, and not one witness."
+  },
+  {
+   "say": "The case. Around the year {500|five hundred}, with Rome gone, a war-leader beats the Saxons at Badon. Was his name Arthur?"
+  },
+  {
+   "say": "Witness one: Gildas, a churchman born the year of the battle. He describes the victory. He names a hero called Ambrosius. He never says Arthur."
+  },
+  {
+   "say": "Witness two arrives about three hundred years late. A history written around {829|eight twenty-nine} gives Arthur twelve battles, and {960|nine hundred and sixty} kills in a single charge."
+  },
+  {
+   "say": "Witness three, in the {1130s|eleven thirties}, adds the crown, the court and Merlin. Six centuries after the fact."
+  },
+  {
+   "say": "And the ground? At Tintagel, his birthplace in legend, archaeologists found a rich settlement from the right century, and a slate scratched with a name: Artognou. Close. Not Arthur."
+  },
+  {
+   "say": "So, a real war-leader called Arthur? Open question. Somebody won at Badon. The name is what nobody can pin down."
+  },
+  {
+   "say": "One stone from his own time, carrying his name, would change everything. Do you think it is out there?"
+  }
+ ]
+}

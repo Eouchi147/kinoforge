@@ -1,0 +1,23 @@
+{
+ "story": "rc-babel-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Etemenanki": "Etta-men-ahn-kee",
+    "Nebuchadnezzar": "Neb-you-kad-nezzar"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Etemenanki": "Etta-men-ahn-kee",
+    "Nebuchadnezzar": "Neb-you-kad-nezzar"
+   }
+  }
+ ]
+}

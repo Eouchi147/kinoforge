@@ -1,0 +1,33 @@
+{
+ "id": "rc-ancient-astronauts-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The crew that shipped stone to the Great Pyramid kept a logbook. We have it."
+  },
+  {
+   "say": "It turned up in {2013|twenty thirteen}, by the Red Sea. An inspector, Merer, logged his crew's days, about four and a half thousand years ago: limestone, by boat, to Khufu's pyramid."
+  },
+  {
+   "say": "Did the ancients need visitors from space? Check the receipts."
+  },
+  {
+   "say": "Giant stones? A tomb painting shows a colossal statue on a sledge, a man pouring water in front. Physicists tested it: damp sand halves the pull."
+  },
+  {
+   "say": "The Nazca lines? With AI, a survey found {303|three hundred and three} new figures in six months. Most are small, beside footpaths. Made for walkers, it seems."
+  },
+  {
+   "say": "The Maya astronaut? His lid names him: King Pakal, who died in {683|six eighty-three}. The rocket is the World Tree."
+  },
+  {
+   "say": "Egypt's light bulb? The words beside it describe a lotus flower, and a snake rising from it."
+  },
+  {
+   "say": "Monuments that needed visitors from space? Ruled out. How each stone was raised? Still argued, between human methods."
+  },
+  {
+   "say": "People did this. Some of them signed their work."
+  }
+ ]
+}

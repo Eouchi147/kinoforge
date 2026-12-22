@@ -1,0 +1,30 @@
+{
+ "id": "rc-babel-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Tower of Babel had an address. Today it is a square of mud, ringed by water."
+  },
+  {
+   "say": "It stood in Babylon, in today's Iraq. Its own name was Etemenanki. Excavators traced the base: about {91|ninety-one} metres a side."
+  },
+  {
+   "say": "A Babylonian tablet gives the rest: six terraces, a temple on top, and a height equal to its width."
+  },
+  {
+   "say": "It was wrecked in {689|six eighty-nine} BCE, then rebuilt. The king who finished it, Nebuchadnezzar, left a picture: a black stone, {47|forty-seven} centimetres tall, with himself beside his tower."
+  },
+  {
+   "say": "On it, he says he gathered peoples from sea to sea, and built in baked brick and bitumen. Genesis names the same materials. Exiles from Judah were living in Babylon."
+  },
+  {
+   "say": "Reportedly found at Babylon in the early nineties, the stone left Iraq. In December {2023|twenty twenty-three}, its owner gave it back."
+  },
+  {
+   "say": "A real tower behind the story? Strong evidence. The scattering of languages? That belongs to faith, and we do not rate it."
+  },
+  {
+   "say": "Its fired bricks were carted away long ago. The footprint is still there."
+  }
+ ]
+}

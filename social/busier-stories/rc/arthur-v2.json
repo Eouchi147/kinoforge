@@ -1,0 +1,27 @@
+{
+ "story": "rc-arthur-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Gildas": "Gill-dass",
+    "Badon": "Baydon",
+    "Tintagel": "Tintajel",
+    "Artognou": "Artog-noo"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Gildas": "Gill-dass",
+    "Badon": "Baydon",
+    "Tintagel": "Tintajel",
+    "Artognou": "Artog-noo"
+   }
+  }
+ ]
+}

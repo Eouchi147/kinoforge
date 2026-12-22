@@ -1,0 +1,25 @@
+{
+ "story": "rc-ancient-astronauts-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Merer": "Meh-rare",
+    "Khufu's": "Koo-foo's",
+    "Pakal": "Pah-kahl"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Merer": "Meh-rare",
+    "Khufu's": "Koo-foo's",
+    "Pakal": "Pah-kahl"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-great-year-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Göbekli Tepe": "Go-beck-lee Teh-peh",
+    "Hipparchus": "Hip-par-kus"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Göbekli Tepe": "Go-beck-lee Teh-peh",
+    "Hipparchus": "Hip-par-kus"
+   }
+  }
+ ]
+}
