@@ -1,0 +1,18 @@
+{
+ "story": "rc-first-feast",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1"
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "the Afar": "the Ah-far"
+   }
+  }
+ ]
+}

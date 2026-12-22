@@ -1,0 +1,19 @@
+{
+ "story": "rc-oldest-wreck",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1"
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Kekova": "Keh-ko-va",
+    "Hakan Öniz": "Hah-kahn Er-neez"
+   }
+  }
+ ]
+}

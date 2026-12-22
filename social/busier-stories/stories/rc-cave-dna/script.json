@@ -1,0 +1,30 @@
+{
+ "id": "rc-cave-dna",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render (shorts/). Not a Busier story.",
+ "beats": [
+  {
+   "say": "The people who went into these caves may have left more than paint. They left DNA."
+  },
+  {
+   "say": "A team tested {54|fifty-four} samples from {11|eleven} caves in Spain and Portugal. Hand stencils. Simple marks. Flakes of pigment from Altamira."
+  },
+  {
+   "say": "Five of them held ancient human DNA. And here is the odd part. Four of those five came from bare rock."
+  },
+  {
+   "say": "The bare patches were the control samples. They were taken as the blank, to show what nothing looks like."
+  },
+  {
+   "say": "Two samples held human DNA, and no trace of any animal. The team's suggestion: somebody put it there directly, perhaps with saliva."
+  },
+  {
+   "say": "In one Spanish cave, it points to hunter-gatherers who lived in western Europe before farming arrived."
+  },
+  {
+   "say": "So can DNA last thousands of years on a cave wall? Strong evidence. Is it the artist's? Open question. The one painted panel that worked gave it up from the crust on top of the paint."
+  },
+  {
+   "say": "But somebody stood here, in the dark. And the wall kept a little of them."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "story": "rc-sahura-chamber",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1"
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Sahura": "Sa-hoora",
+    "Abusir": "Aboo-seer"
+   }
+  }
+ ]
+}
