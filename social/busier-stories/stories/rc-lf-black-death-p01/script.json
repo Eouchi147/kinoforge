@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-black-death-p01",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "The carving on this gravestone names the killer. The year is {1338|thirteen thirty-eight}. The place is a green valley in the heart of Asia. The man is called Sanmaq, and the stone says what took him: pestilence."
+  },
+  {
+   "say": "Eight years later, plague is on the Black Sea. Then it is in Italy, in France, in England. Nobody there knows where it came from. For more than six hundred years, nobody will."
+  },
+  {
+   "say": "So where did the Black Death begin? Two graveyards, seven people and one very old germ are about to give us an address."
+  }
+ ]
+}

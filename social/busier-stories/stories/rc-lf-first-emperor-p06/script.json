@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-first-emperor-p06",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "On the First Emperor's hill, in the early {1980s|nineteen eighties}, geochemists drill small holes and test the soil for mercury."
+  },
+  {
+   "say": "Mercury is a metal that behaves badly. It's liquid at room temperature, and it slowly turns to vapour, like perfume in a bottle with a loose cap. If there's a lot of it below, a little should escape."
+  },
+  {
+   "say": "Ordinary soil nearby holds about thirty parts in a billion. Over the tomb, the average is about {205|two hundred and five}. In {2003|two thousand and three}, another team tests again. Same hill, same answer."
+  },
+  {
+   "say": "Then, in {2016|twenty sixteen}, scientists from China and Sweden park a truck near the mound and fire a laser through the air. Mercury atoms swallow one exact colour of ultraviolet. The more light goes missing, the more mercury is in the way."
+  },
+  {
+   "say": "Normal air there holds five to ten nanograms in a cubic metre. Near the tomb, they measure up to {27|twenty-seven}. Tiny amounts. But in the right place."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-black-death-p02",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Caffa, {1346|thirteen forty-six}. A rich port on the Black Sea, run by merchants from Genoa, with a Mongol army camped outside its walls. Then the army starts to die."
+  },
+  {
+   "say": "An Italian notary, Gabriele de' Mussi, tells what happens next. The besiegers load their dead into catapults and throw them over the wall, so that the stench will kill everyone inside."
+  },
+  {
+   "say": "Then ships carry the sickness home to Italy. As stories go, it has everything. A villain, a weapon and a date. It is still told today."
+  },
+  {
+   "say": "There is one problem with the witness. De' Mussi spent those years at home, in Piacenza, in northern Italy. That is about two thousand kilometres from the catapults."
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, the historian Hannah Barker followed the grain instead. In {1346|thirteen forty-six}, Venice, Genoa and the Mongols were in a trade war, so the grain ships stopped. And plague stopped with them. In {1347|thirteen forty-seven} they made peace. The grain moved again. So did the plague."
+  }
+ ]
+}

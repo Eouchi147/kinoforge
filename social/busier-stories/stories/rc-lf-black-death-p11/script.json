@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-black-death-p11",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Not everyone is satisfied. The historians Monica Green and Nahyan Fancy accept that plague struck this valley. But they don't accept that its germ is the mother of all the others. The tree, they argue, may have split as much as a century earlier, in the age of the Mongol conquests."
+  },
+  {
+   "say": "If they are right, this valley is one stop on a much longer road. They also point to a gap that cuts both ways: nobody has yet recovered a single plague genome from the century before."
+  },
+  {
+   "say": "And from the lake to the Black Sea is three thousand kilometres, and eight years. Whoever carried it, traders, soldiers or the animals of the steppe, nobody has yet found a dated plague grave from the road in between."
+  }
+ ]
+}

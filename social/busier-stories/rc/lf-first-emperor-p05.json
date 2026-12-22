@@ -1,0 +1,15 @@
+{
+ "story": "rc-lf-first-emperor-p05",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Qin": "Chin",
+    "Duan Qingbo": "Dwan Chingbo"
+   }
+  }
+ ]
+}

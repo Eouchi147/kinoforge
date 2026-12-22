@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-black-death-p04",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "The Black Death crossed Europe in about six years, from {1347|thirteen forty-seven} to {1353|thirteen fifty-three}. The usual bill is between a third and a half of everyone alive. Walk down your street, and close every second door."
+  },
+  {
+   "say": "But who counted? Most of that world never took a census. So one team asked a stranger witness: pollen. Every summer, fields and forests dust the lakes. The mud keeps it, year after year, like a diary written by plants."
+  },
+  {
+   "say": "If half the farmers die, the wheat should fade from the mud, and the forest should come creeping back. The team checked more than {1,600|sixteen hundred} samples, from {261|two hundred and sixty-one} places across Europe."
+  },
+  {
+   "say": "In southern Sweden, in central Italy, in Greece, that is what the mud shows. Fields shrink. Trees return. Then look at Poland, Ireland and much of Spain. The farms carry on. In places, they grow."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-franklin-p06",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Victory Point, on King William Island, May {1859|eighteen fifty-nine}. A search party paid for by Lady Franklin opens a pile of stones, and finds a tin with a single sheet inside. It's a printed form, and it's been used twice."
+  },
+  {
+   "say": "The first message is from May {1847|eighteen forty-seven}. Sir John Franklin commanding the expedition. All well. And that's more or less it."
+  },
+  {
+   "say": "The second is written eleven months later, around the margins, because there was no room left. Read it like a telegram. Ships stuck in the ice since September {1846|eighteen forty-six}. Sir John Franklin dead since the {11th|eleventh} of June. Twenty-four men dead in all."
+  },
+  {
+   "say": "The ships are abandoned. A hundred and five people are going to walk, towards a river on the mainland. It's signed by the two captains left, Francis Crozier and James Fitzjames."
+  },
+  {
+   "say": "Two weeks after that All well, their leader was dead. Eleven months after it, they were walking. And the only written account of the disaster fits in a coat pocket."
+  }
+ ]
+}
