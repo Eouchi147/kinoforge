@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-pompeii-p06",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Nearly every book will tell you Vesuvius destroyed Pompeii on the {24th|twenty-fourth} of August, in the year {79|seventy-nine}. That date comes from one letter."
+  },
+  {
+   "say": "Its author, Pliny the Younger, was seventeen, and watched from across the bay. He wrote it down for the historian Tacitus nearly thirty years later. We don't have his letter. We have medieval copies of copies, and they don't all agree."
+  },
+  {
+   "say": "And the ground kept whispering autumn. Pomegranates and walnuts. Braziers for heating. New wine, sealed in its jars. Then, in {2018|twenty eighteen}, diggers uncovered a scribble in charcoal on a house wall: sixteen days before the calends of November."
+  },
+  {
+   "say": "The {17th|seventeenth} of October. Charcoal smudges. It should last days, maybe weeks. So the wall was written on just before the end, and the eruption moved to autumn. Case closed. The papers loved it."
+  }
+ ]
+}

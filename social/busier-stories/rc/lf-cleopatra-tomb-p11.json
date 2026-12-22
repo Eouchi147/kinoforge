@@ -1,0 +1,16 @@
+{
+ "story": "rc-lf-cleopatra-tomb-p11",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Antirhodos": "Anti-Rhodos",
+    "Sais": "Say-iss",
+    "Ptolemy": "Tolemy"
+   }
+  }
+ ]
+}

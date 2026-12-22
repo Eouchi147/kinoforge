@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-oklo-p12",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In {1976|nineteen seventy-six}, a young physicist near Leningrad, Alexander Shlyakhter, sees in some very old ore from Gabon a test for the laws of nature."
+  },
+  {
+   "say": "Are the rules of physics the same as two billion years ago? If they drifted, very slowly, how would anybody know?"
+  },
+  {
+   "say": "Ask samarium. One kind of it swallows neutrons greedily, but only near one exact energy, like a radio tuned to a single station. Nudge the rules by a hair, and it slips off."
+  },
+  {
+   "say": "In the Oklo ore, that samarium is nearly all used up, just as in a reactor today. Two billion years ago, the radio was on the same station."
+  },
+  {
+   "say": "In {1996|nineteen ninety-six}, Thibault Damour and Freeman Dyson worked out how tight that is. The number that sets the strength of electricity had moved by no more than about one part in ten million."
+  },
+  {
+   "say": "That's like measuring from London to New York, and being out by less than the length of your arm."
+  }
+ ]
+}

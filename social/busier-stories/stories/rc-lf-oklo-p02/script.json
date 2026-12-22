@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-oklo-p02",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "At Pierrelatte, in the south of France, in {1972|nineteen seventy-two}, Henri Bouzigues is checking a uranium sample. It should be the dullest number in the building."
+  },
+  {
+   "say": "Uranium comes in two main kinds. The rare one, uranium {235|two thirty-five}, splits easily, and runs reactors. Count out a hundred thousand uranium atoms, and seven hundred and twenty will be the rare kind."
+  },
+  {
+   "say": "It's the same in ordinary mines all over the Earth. It's the same in Moon rock, and in meteorites."
+  },
+  {
+   "say": "This sample has seven hundred and seventeen. Three atoms short, in a hundred thousand."
+  },
+  {
+   "say": "Most of us would blame the machine. But the same small hole kept turning up. In about seven hundred tonnes of uranium, some two hundred kilograms of the rare kind had gone missing."
+  },
+  {
+   "say": "On paper, enough for about half a dozen nuclear bombs. Not a thing to lose down the back of the sofa."
+  }
+ ]
+}

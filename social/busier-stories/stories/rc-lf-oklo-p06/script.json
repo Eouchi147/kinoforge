@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-oklo-p06",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In Arkansas, in {1956|nineteen fifty-six}, the chemist Paul Kuroda publishes a recipe for a nuclear reactor with no builder. It fits on two pages."
+  },
+  {
+   "say": "First, rich fuel. The rare kind of uranium fades faster than the common kind, so its share keeps shrinking, like sand leaving the top of an hourglass. Turn it back two billion years, and it climbs from under one per cent to nearly four. Today, that strength comes from a factory."
+  },
+  {
+   "say": "Second, water. Atoms are split by tiny particles called neutrons, and fresh ones move too fast to do it well. Water slows them, like a crowd slowing a runner, and then they hit."
+  },
+  {
+   "say": "Third, a thick, rich seam, half a metre or more, with nothing in it that swallows neutrons. He has the list. He doesn't have the place."
+  },
+  {
+   "say": "So who stocked the kitchen? With oxygen in the water, uranium dissolves and travels. Where the oxygen runs out, it drops, and piles up in one rich layer."
+  }
+ ]
+}

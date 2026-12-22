@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-oklo-p08",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In Saint Louis, in {2004|two thousand and four}, Alexander Meshik's team opens mineral grains from Oklo, the natural reactor in Gabon, and finds a gas locked in for two billion years."
+  },
+  {
+   "say": "The gas is xenon, another piece of split uranium. But its different kinds don't turn up together. One is there in about a minute. Another takes about an hour. Others take days."
+  },
+  {
+   "say": "Now picture a theatre that locks its doors. See who got a seat, and you know when they closed. In these grains, the quick kinds are scarce, and the slow ones plentiful."
+  },
+  {
+   "say": "So while the rock was hot, the gas got away. When it cooled, the doors shut. Work it through, and out comes a rhythm. On for about thirty minutes. Off for about two and a half hours. On again."
+  },
+  {
+   "say": "The reaction heats the water. The water boils away. With no water, the neutrons run too fast, and it stops. The rock cools, water seeps back, and off it goes. A geyser that runs on atoms."
+  }
+ ]
+}

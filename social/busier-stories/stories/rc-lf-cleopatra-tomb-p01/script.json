@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-cleopatra-tomb-p01",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Cleopatra hauls her dying lover into her own tomb, by rope. It is August, {30|thirty} BCE. Rome is at the gates of Alexandria, and the doors of this building, once shut, cannot be opened again."
+  },
+  {
+   "say": "Days later she is dead too, and the two of them are buried together. Then the most famous grave in the world does something odd. It vanishes."
+  },
+  {
+   "say": "No wall, no coffin, no name on a stone. How do you lose Cleopatra?"
+  },
+  {
+   "say": "Where is Cleopatra's tomb? Two rival answers, one drowned, one buried, and exactly what has been found at each."
+  }
+ ]
+}

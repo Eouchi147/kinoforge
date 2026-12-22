@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-oklo-p10",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "The oldest nuclear waste we know of lies in Gabon, and nobody ever wrapped it up."
+  },
+  {
+   "say": "Our own waste stays dangerous for longer than any building has stood, so engineers plan for times nobody can test. Oklo is the test. The same atoms, no canister, two billion years."
+  },
+  {
+   "say": "The good news first. Plutonium formed in there, and it loses half of itself every twenty-four thousand years. It mostly sat still until it was gone."
+  },
+  {
+   "say": "Now the part that tends to be left out. Caesium and strontium: about ninety-five per cent of them went. And those are the very ones people worry about when a reactor leaks."
+  },
+  {
+   "say": "Then, in {2018|twenty eighteen}, researchers in Washington mapped a chip of Oklo ore about the size of a lentil. In specks of ruthenium metal, they found some of the lost caesium."
+  }
+ ]
+}

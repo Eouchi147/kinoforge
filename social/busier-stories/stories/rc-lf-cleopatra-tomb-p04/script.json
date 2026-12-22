@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-cleopatra-tomb-p04",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Alexandria's eastern harbour looks like any city bay, with fishing boats and a noisy road. A few metres under the boats lies a royal quarter."
+  },
+  {
+   "say": "In the {1990s|nineteen nineties}, the French explorer Franck Goddio and his team began to map it, first with instruments, then with divers. Out of the murk came quays, paved ground, fallen columns, sphinxes. A whole lost shoreline."
+  },
+  {
+   "say": "One piece was an island. Ancient visitors called it Antirhodos, and wrote that it had a royal palace and its own little harbour. There it was, on the sea floor."
+  },
+  {
+   "say": "How does a palace become a reef? Stand on wet sand and it holds you. Wiggle your feet, and you sink. Much of this shore rests on soft ground. For centuries earthquakes shook it, while the sea crept up. The great wave of {365|three sixty-five} CE was one blow in a long beating."
+  }
+ ]
+}
