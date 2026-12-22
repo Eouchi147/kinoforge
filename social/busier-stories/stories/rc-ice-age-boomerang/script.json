@@ -1,0 +1,30 @@
+{
+ "id": "rc-ice-age-boomerang",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is a boomerang. It is not from Australia. It is not made of wood. And it may be the oldest one ever found."
+  },
+  {
+   "say": "It is {72|seventy-two} centimetres of mammoth tusk. Somebody split it, and shaved it into a wing: one side round, one side flat."
+  },
+  {
+   "say": "It lay in Obłazowa Cave, in the south of Poland. Inside a ring of stones. Beside it, a human thumb bone."
+  },
+  {
+   "say": "How old? In {2025|twenty twenty-five}, scientists dated the bones around it. Between {39,000|thirty-nine thousand} and {42,000|forty-two thousand} years."
+  },
+  {
+   "say": "That is the ice age. Outside, there were real mammoths."
+  },
+  {
+   "say": "Would it come back? No. Most boomerangs do not. This is the hunting kind: it flies straight, and it hits hard."
+  },
+  {
+   "say": "Or was it ever thrown? It has scratched lines, and traces of red paint. It looks loved, not lost."
+  },
+  {
+   "say": "A boomerang? Strong evidence, by its shape. A weapon, or something sacred? Why would you put a thumb next to it?"
+  }
+ ]
+}

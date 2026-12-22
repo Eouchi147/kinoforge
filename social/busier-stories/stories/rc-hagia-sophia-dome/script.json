@@ -1,0 +1,30 @@
+{
+ "id": "rc-hagia-sophia-dome",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "They built the biggest church in the world in under six years. Twenty years later, the roof fell in."
+  },
+  {
+   "say": "Hagia Sophia, in Constantinople, today Istanbul. It opened in {537|five thirty-seven}. The two designers were experts in geometry."
+  },
+  {
+   "say": "Their problem: a round dome on a square room. Their answer: four curved triangles that carry the circle down to four giant legs."
+  },
+  {
+   "say": "And at the edge of the dome, forty windows. The light pours in, and the dome seems to float."
+  },
+  {
+   "say": "But it was too flat. A flat dome pushes outwards, hard. Then came the earthquakes of {553|five fifty-three} and {557|five fifty-seven}. In {558|five fifty-eight}, down it came."
+  },
+  {
+   "say": "Isidore, nephew of one of the first builders, tried again. He made it about six metres taller, with forty ribs. A steeper dome pushes down, not out."
+  },
+  {
+   "say": "Fell, and rose higher? Established. Writers of the time saw both."
+  },
+  {
+   "say": "Parts have fallen since, and been mended. But his shape still stands, after more than fourteen centuries. Does failing first make you a better builder?"
+  }
+ ]
+}

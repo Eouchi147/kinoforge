@@ -1,0 +1,30 @@
+{
+ "id": "rc-hero-cart",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This little cart drives itself. Forward, stop, turn, back. It has no battery and no chip. Its program is a piece of string."
+  },
+  {
+   "say": "Hero of Alexandria, in Egypt, wrote down how to build it, almost two thousand years ago."
+  },
+  {
+   "say": "One. The engine. A lead weight sits on a pile of grain. The grain runs out slowly through a hole, and the weight sinks."
+  },
+  {
+   "say": "Two. The weight pulls a string. The string is wound around the axle. So the wheels turn."
+  },
+  {
+   "say": "Three. The code. Put a peg in the axle, and wind the string the other way. Now the cart goes backwards."
+  },
+  {
+   "say": "Leave some string loose, and it waits. Give each back wheel its own string, and it turns corners."
+  },
+  {
+   "say": "It was made for the theatre. It rolled out alone, lit a fire, poured wine, and rolled home."
+  },
+  {
+   "say": "Did he describe it? Established. The book survives, and people have built it. Did anyone call it magic? What would you make it do first?"
+  }
+ ]
+}

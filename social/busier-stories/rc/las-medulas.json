@@ -1,0 +1,23 @@
+{
+ "story": "rc-las-medulas",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Médulas": "Meh-doo-lass",
+    "Pliny": "Plinny"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Médulas": "Meh-doo-lass",
+    "Pliny": "Plinny"
+   }
+  }
+ ]
+}

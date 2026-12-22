@@ -1,0 +1,30 @@
+{
+ "id": "rc-qanat",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "From above, it looks like a line of giant ant hills across the desert. Under it runs a river, dug by hand."
+  },
+  {
+   "say": "It is called a qanat. People in Iran have dug them for around three thousand years."
+  },
+  {
+   "say": "One. Find water, high up, near the mountains. Dig down until you reach it."
+  },
+  {
+   "say": "Two. Dig a tunnel towards the town, almost flat, but always a tiny bit downhill. Too flat, and the water stands still. Too steep, and it eats the tunnel."
+  },
+  {
+   "say": "Three. Every few steps, dig a shaft to the surface. For air, and to haul out the earth. That is the line of ant hills."
+  },
+  {
+   "say": "No pump. And no sun on the water, so very little is lost on the way."
+  },
+  {
+   "say": "The one at Gonabad has more than four hundred shafts, and runs for {33|thirty-three} kilometres. It is about {2,500|twenty-five hundred} years old."
+  },
+  {
+   "say": "Does it work? Established. Many still run today. Put all of Iran's tunnels end to end, and they would almost reach the Moon. Would you go down there with a lamp?"
+  }
+ ]
+}

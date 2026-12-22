@@ -1,0 +1,30 @@
+{
+ "id": "rc-carnac-rows",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "More than three thousand stones, standing in rows, like an army that forgot to go home. This is Carnac, in France."
+  },
+  {
+   "say": "At one place, over a thousand stones march for more than a kilometre. Ten rows, side by side. They start small, and grow taller."
+  },
+  {
+   "say": "Legend says it really was an army. Roman soldiers, turned to stone by Merlin."
+  },
+  {
+   "say": "Nice story. But the Romans came more than four thousand years too late."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, a team in Sweden published nearly fifty new dates from a site nearby. Some rows were standing by {4600|forty-six hundred} BCE."
+  },
+  {
+   "say": "That is about sixteen hundred years before the first ditch at Stonehenge. Among the oldest stone monuments in Europe."
+  },
+  {
+   "say": "Next to the rows, they found fire pits. For light? For cooking? For a feast?"
+  },
+  {
+   "say": "A calendar? A road for the dead? A border? What it was for is an open question. You are walking between the rows at night, with fires burning. Where do they lead?"
+  }
+ ]
+}

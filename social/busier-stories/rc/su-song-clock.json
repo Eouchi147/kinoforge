@@ -1,0 +1,23 @@
+{
+ "story": "rc-su-song-clock",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Su Song": "Soo Soong",
+    "Kaifeng": "Kye-fung"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Su Song": "Soo Soong",
+    "Kaifeng": "Kye-fung"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-bamboo-drill",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1835|eighteen thirty-five}, people in China drilled a hole one kilometre deep. With bamboo."
+  },
+  {
+   "say": "They were looking for salt. In Zigong, far from any sea, there is salty water, but it hides very deep under the rock."
+  },
+  {
+   "say": "One. Hang a heavy iron bit from a cable made of bamboo strips. Light, and very strong."
+  },
+  {
+   "say": "Two. Men step on a board, like a seesaw. The bit goes up. They step off. It drops, and smashes the rock."
+  },
+  {
+   "say": "Three. Again. And again. All day, for a few centimetres. One well could take years. Children finished what their fathers began."
+  },
+  {
+   "say": "Then bamboo tubes brought up the salty water. And sometimes gas came too. So they piped it, in bamboo, and burned it to boil the water dry."
+  },
+  {
+   "say": "The Shenhai well: {1,001|a thousand and one} metres. The first ever past a kilometre? Established."
+  },
+  {
+   "say": "The idea was already many centuries old. Who would start a hole that only their children will finish?"
+  }
+ ]
+}

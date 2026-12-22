@@ -1,0 +1,23 @@
+{
+ "story": "rc-caesar-bridge",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Neuwied": "Noy-veed",
+    "Rhine": "Rine"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Neuwied": "Noy-veed",
+    "Rhine": "Rine"
+   }
+  }
+ ]
+}

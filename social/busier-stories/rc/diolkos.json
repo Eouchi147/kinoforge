@@ -1,0 +1,23 @@
+{
+ "story": "rc-diolkos",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Diolkos": "Dee-ol-koss",
+    "Corinth": "Kor-inth"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Diolkos": "Dee-ol-koss",
+    "Corinth": "Kor-inth"
+   }
+  }
+ ]
+}

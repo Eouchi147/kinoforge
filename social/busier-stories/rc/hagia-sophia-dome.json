@@ -1,0 +1,25 @@
+{
+ "story": "rc-hagia-sophia-dome",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Hagia": "Eye-uh",
+    "Sophia": "So-fee-uh",
+    "Isidore": "Iz-ih-door"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Hagia": "Eye-uh",
+    "Sophia": "So-fee-uh",
+    "Isidore": "Iz-ih-door"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-bamboo-drill",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Zigong": "Dzuh-gong",
+    "Shenhai": "Shun-high"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Zigong": "Dzuh-gong",
+    "Shenhai": "Shun-high"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-qanat",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "qanat": "kah-naht",
+    "Gonabad": "Goh-nah-bahd"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "qanat": "kah-naht",
+    "Gonabad": "Goh-nah-bahd"
+   }
+  }
+ ]
+}

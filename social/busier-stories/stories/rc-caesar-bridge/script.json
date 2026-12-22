@@ -1,0 +1,30 @@
+{
+ "id": "rc-caesar-bridge",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Caesar built a bridge over one of the biggest rivers in Europe. In ten days. He used it for eighteen. Then he tore it down."
+  },
+  {
+   "say": "{55|fifty-five} BCE. On the far side of the Rhine live the German tribes. They think the river keeps them safe."
+  },
+  {
+   "say": "Friendly tribes offered him boats. No, said Caesar. Boats are beneath the dignity of Rome."
+  },
+  {
+   "say": "So, piles. Tree trunks, driven into the river bed with a heavy stone, dropped from a raft again and again."
+  },
+  {
+   "say": "And here is the clever part. The piles lean. The harder the river pushes, the tighter the joints lock."
+  },
+  {
+   "say": "More posts upstream, to catch any logs the enemy might send down. Then forty thousand men walked across."
+  },
+  {
+   "say": "Ten days? Strong evidence, but the witness is Caesar himself. Old piles have been found in the river, near Neuwied."
+  },
+  {
+   "say": "He fought no great battle there. The bridge was the message. Two years later, he did it again. Best bluff in history?"
+  }
+ ]
+}

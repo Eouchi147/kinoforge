@@ -1,0 +1,30 @@
+{
+ "id": "rc-diolkos",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Fifty warships are coming. Not by sea. By road."
+  },
+  {
+   "say": "Look at the map of Greece. The south is almost an island. Sail around it, and you meet some of the worst winds in the Mediterranean."
+  },
+  {
+   "say": "But at Corinth, the land is only about six kilometres wide. So around {600|six hundred} BCE, they paved it."
+  },
+  {
+   "say": "It is called the Diolkos. A road of limestone, with two grooves worn or cut into it, always about {1.6|one point six} metres apart."
+  },
+  {
+   "say": "Wheels fit in grooves. So the cart could not slide off. Some historians call it the first railway, just without the train."
+  },
+  {
+   "say": "Ship out of the water, onto the cart. Ropes, oxen, and a lot of swearing. Then down to the other sea."
+  },
+  {
+   "say": "Did ships really cross? Strong evidence. Ancient writers name the battles. In {220|two twenty} BCE, about fifty ships went over."
+  },
+  {
+   "say": "Most days it was probably carrying marble and timber. Today a canal cuts through the same land. Road or canal: which one would you have built?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-su-song-clock",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "It was as tall as a house of four floors. It ran on water. And {133|a hundred and thirty-three} little puppets came out to tell you the time."
+  },
+  {
+   "say": "China, the city of Kaifeng, in {1094|ten ninety-four}. The emperor's clock tower, built by an official called Su Song."
+  },
+  {
+   "say": "One. Inside turns a great wheel with buckets. Water fills one bucket, and only one."
+  },
+  {
+   "say": "Two. When it is heavy enough, it tips a lever. The wheel jumps forward one step. Then a stop catches it. Tick."
+  },
+  {
+   "say": "That stop is the secret of every mechanical clock. Europe's own clocks came about two centuries later."
+  },
+  {
+   "say": "Three. The wheel drives everything. Puppets with bells and drums. A globe of the stars. And on the roof, an instrument that follows the sky."
+  },
+  {
+   "say": "In {1127|eleven twenty-seven}, invaders took the city, and carried the clock away in pieces. Nobody could put it back together."
+  },
+  {
+   "say": "Was it real? Established. His book survives, with drawings. His son thought he had left a secret out on purpose. Would you have?"
+  }
+ ]
+}

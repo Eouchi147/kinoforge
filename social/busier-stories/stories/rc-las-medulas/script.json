@@ -1,0 +1,30 @@
+{
+ "id": "rc-las-medulas",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "These hills are not natural. This is what is left of a mountain, after the Romans were finished with it."
+  },
+  {
+   "say": "Las Médulas, in the north of Spain. The largest open gold mine of the Roman empire."
+  },
+  {
+   "say": "The gold was there, but as dust, spread through millions of tonnes of earth. You cannot pick it out. So they broke the mountain."
+  },
+  {
+   "say": "One. Dig tunnels deep inside, in the dark. Some miners did not see daylight for months, wrote Pliny."
+  },
+  {
+   "say": "Two. High above, fill great tanks with water, brought by canals from far away in the mountains."
+  },
+  {
+   "say": "Three. Open the gates. The water rushes into the tunnels, squeezes the air, and the hillside bursts."
+  },
+  {
+   "say": "Then wash the mud, and catch the gold. Pliny called it the wrecking of mountains. More than ninety million cubic metres were moved."
+  },
+  {
+   "say": "Water did this? Established. You can still walk in the tunnels. Today it is a World Heritage site. Masterpiece, or disaster?"
+  }
+ ]
+}

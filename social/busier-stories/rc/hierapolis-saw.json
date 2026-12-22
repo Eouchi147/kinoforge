@@ -1,0 +1,29 @@
+{
+ "story": "rc-hierapolis-saw",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Ammianos": "Ah-mee-ah-noss",
+    "Hierapolis": "Higher-ap-oh-liss",
+    "Jerash": "Jeh-rahsh",
+    "Aurelius": "Aw-ree-lee-us",
+    "Ephesus": "Eff-ess-us"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Ammianos": "Ah-mee-ah-noss",
+    "Hierapolis": "Higher-ap-oh-liss",
+    "Jerash": "Jeh-rahsh",
+    "Aurelius": "Aw-ree-lee-us",
+    "Ephesus": "Eff-ess-us"
+   }
+  }
+ ]
+}
