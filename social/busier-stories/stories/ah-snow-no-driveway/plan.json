@@ -1,0 +1,1177 @@
+{
+ "episode": "ah-snow-no-driveway",
+ "accent": "#e07f3e",
+ "handheld": 3,
+ "cast": {
+  "joanne": {
+   "seed": 12,
+   "hair": "bob",
+   "skin": 1,
+   "hairCol": 6,
+   "top": "#c8507a",
+   "bottom": "#7a4a6a",
+   "shoe": "#efe9de"
+  },
+  "owner": {
+   "seed": 23,
+   "hair": "short",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#e07f3e",
+   "bottom": "#2a3150",
+   "hat": "#2f7f8a"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "5:12",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:Her",
+   "hide": true
+  },
+  {
+   "at": "b5:6:30",
+   "text": "6:30",
+   "icon": "sun"
+  },
+  {
+   "at": "b6:The",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "Some"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.1,
+      "snow": true,
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 250,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 190,
+        "w": 640,
+        "facade": "#8fa8b8",
+        "door": "#d9483b",
+        "lit": 1,
+        "smoke": true
+       }
+      ],
+      "car": {
+       "x": 560,
+       "y": 1640,
+       "body": "#d9483b",
+       "stripe": "#c03a30",
+       "sign": false
+      },
+      "drive": {
+       "car": 560
+      }
+     },
+     "people": [
+      {
+       "who": "joanne",
+       "x": 684,
+       "y": 1258,
+       "pose": "stand",
+       "scale": 0.8,
+       "z": 1.0,
+       "react": "driveway"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -40,
+       1.0
+      ],
+      "to": [
+       40,
+       10,
+       1.1
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "There",
+     "place": "street",
+     "set": {
+      "tod": 0.1,
+      "snow": true,
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 250,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 190,
+        "w": 640,
+        "facade": "#8fa8b8",
+        "door": "#d9483b",
+        "lit": 1,
+        "smoke": true
+       }
+      ],
+      "car": {
+       "x": 560,
+       "y": 1640,
+       "body": "#d9483b",
+       "stripe": "#c03a30",
+       "sign": false
+      },
+      "drive": {
+       "car": 560
+      }
+     },
+     "people": [
+      {
+       "who": "joanne",
+       "x": 684,
+       "y": 1258,
+       "pose": "startled",
+       "scale": 0.8,
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       60,
+       1.22
+      ],
+      "to": [
+       40,
+       330,
+       1.3
+      ]
+     },
+     "events": [
+      {
+       "at": "no",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "night",
+      "runner": "#c8507a",
+      "carpet": "#cfd6dc"
+     },
+     "people": [
+      {
+       "who": "joanne",
+       "x": 540,
+       "y": 1300,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -40,
+       1.45
+      ],
+      "to": [
+       30,
+       -50,
+       1.5
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "hand": "joanne",
+      "wall1": "#1f3a5a",
+      "wall2": "#d98a5a",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "up",
+        "title": "flight",
+        "sub": "at nine",
+        "color": "#e07f3e"
+       },
+       {
+        "ev": "n2",
+        "icon": "user",
+        "title": "daughter",
+        "sub": "about to have a baby",
+        "color": "#c8507a"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "flight",
+       "do": "n1"
+      },
+      {
+       "at": "daughter",
+       "do": "n2"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "Somewhere",
+     "place": "street",
+     "set": {
+      "tod": 0.1,
+      "snow": true,
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 250,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 190,
+        "w": 640,
+        "facade": "#8fa8b8",
+        "door": "#d9483b",
+        "lit": 1,
+        "smoke": true
+       }
+      ],
+      "car": {
+       "x": 560,
+       "y": 1640,
+       "body": "#d9483b",
+       "stripe": "#c03a30",
+       "sign": false
+      },
+      "drive": {
+       "car": 560
+      }
+     },
+     "cam": {
+      "from": [
+       -60,
+       420,
+       1.35
+      ],
+      "to": [
+       40,
+       430,
+       1.5
+      ]
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "post"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "night",
+      "runner": "#c8507a",
+      "carpet": "#cfd6dc"
+     },
+     "people": [
+      {
+       "who": "joanne",
+       "x": 540,
+       "y": 1300,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -50,
+       1.5
+      ],
+      "to": [
+       40,
+       -60,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "call",
+      "hand": "joanne",
+      "name": "Snow removal",
+      "color": "#e07f3e"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "night",
+      "runner": "#c8507a",
+      "carpet": "#cfd6dc"
+     },
+     "people": [
+      {
+       "who": "joanne",
+       "x": 540,
+       "y": 1300,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -60,
+       1.56
+      ],
+      "to": [
+       50,
+       -60,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": "joanne",
+      "name": "Snow removal",
+      "accent": "#e07f3e",
+      "icon": "phone",
+      "answered": false,
+      "lines": [
+       {
+        "ev": "l1",
+        "who": "ai",
+        "text": "Address?"
+       },
+       {
+        "ev": "l2",
+        "who": "me",
+        "icon": "pin",
+        "w": 250
+       },
+       {
+        "ev": "l3",
+        "who": "ai",
+        "text": "How soon?"
+       },
+       {
+        "ev": "l4",
+        "who": "me",
+        "text": "my flight is at nine"
+       }
+      ],
+      "enter": "cut",
+      "fresh": true
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "answer",
+       "lead": -6
+      },
+      {
+       "at": "address",
+       "do": "l1"
+      },
+      {
+       "at": "address^end",
+       "do": "l2",
+       "after": 6
+      },
+      {
+       "at": "soon",
+       "do": "l3",
+       "lead": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "hall",
+      "tod": "night",
+      "runner": "#c8507a",
+      "carpet": "#cfd6dc"
+     },
+     "people": [
+      {
+       "who": "joanne",
+       "x": 540,
+       "y": 1300,
+       "pose": "call"
+      }
+     ],
+     "cam": {
+      "from": [
+       50,
+       -60,
+       1.6
+      ],
+      "to": [
+       60,
+       -60,
+       1.64
+      ]
+     },
+     "insert": {
+      "screen": "ai",
+      "hand": "joanne",
+      "name": "Snow removal",
+      "accent": "#e07f3e",
+      "icon": "phone",
+      "answered": true,
+      "lines": [
+       {
+        "ev": "l3",
+        "who": "ai",
+        "text": "How soon?"
+       },
+       {
+        "ev": "l4",
+        "who": "me",
+        "text": "my flight is at nine"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "beat",
+       "do": "l3",
+       "lead": 60
+      },
+      {
+       "at": "flight",
+       "do": "l4"
+      },
+      {
+       "at": "puts",
+       "do": "transfer"
+      }
+     ]
+    },
+    {
+     "at": "He",
+     "place": "street",
+     "set": {
+      "tod": 0.14,
+      "snow": true,
+      "lamps": [
+       180,
+       1100
+      ],
+      "moonX": 250,
+      "seed": 8,
+      "drive": {
+       "dur": 4.2,
+       "x0": -700,
+       "x1": 1500
+      },
+      "shops": [
+       {
+        "id": "q",
+        "kind": "house",
+        "x": 300,
+        "w": 560,
+        "facade": "#7a8a6a",
+        "door": "#3f8a96",
+        "lit": 0
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       180,
+       1.0
+      ],
+      "to": [
+       60,
+       200,
+       1.06
+      ]
+     },
+     "events": [
+      {
+       "at": "He",
+       "do": "plow"
+      },
+      {
+       "at": "truck",
+       "do": "accept"
+      }
+     ],
+     "insert": {
+      "screen": "urgent",
+      "hand": "owner",
+      "word": "flight at nine",
+      "tag": "urgent",
+      "icon": "phone",
+      "x": 600,
+      "y": 640,
+      "scale": 0.7
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.5,
+      "wiper": "post"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.3,
+      "snow": true,
+      "lamps": [
+       -160,
+       1240
+      ],
+      "moonX": 250,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "h",
+        "kind": "house",
+        "x": 190,
+        "w": 640,
+        "facade": "#8fa8b8",
+        "door": "#d9483b",
+        "lit": 1,
+        "smoke": true
+       }
+      ],
+      "car": {
+       "x": 560,
+       "y": 1640,
+       "body": "#d9483b",
+       "stripe": "#c03a30",
+       "sign": false
+      },
+      "drive": {
+       "car": 560,
+       "dur": 2.0
+      }
+     },
+     "todKeys": [
+      {
+       "at": "beat",
+       "tod": 0.62,
+       "dur": 3
+      }
+     ],
+     "people": [
+      {
+       "who": "joanne",
+       "x": 684,
+       "y": 1258,
+       "pose": "stand",
+       "scale": 0.8,
+       "z": 1.0,
+       "poses": [
+        {
+         "at": "car",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       180,
+       1.0
+      ],
+      "to": [
+       30,
+       240,
+       1.12
+      ]
+     },
+     "events": [
+      {
+       "at": "there",
+       "do": "plow",
+       "lead": 6
+      },
+      {
+       "at": "And",
+       "do": "dig"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "set": {
+      "tod": "dawn",
+      "plane": true,
+      "planeAt": 31.6,
+      "planeV": 190,
+      "planeY": 1080,
+      "horizon": 1560,
+      "seed": 41,
+      "sunX": 300,
+      "sunY": 1240
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       20,
+       -10,
+       1.05
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "plane"
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "s",
+        "x": 170,
+        "w": 680,
+        "sign": "Snow removal",
+        "trade": "snow",
+        "awning": "#e07f3e",
+        "facade": "#4f6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "ringing": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       30,
+       80,
+       1.14
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "s",
+        "x": 170,
+        "w": 680,
+        "sign": "Snow removal",
+        "trade": "snow",
+        "awning": "#e07f3e",
+        "facade": "#4f6a7a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ],
+        "ringing": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -20,
+       80,
+       1.3
+      ],
+      "to": [
+       -10,
+       70,
+       1.36
+      ]
+     },
+     "label": {
+      "text": "one system",
+      "size": 54,
+      "at": "system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "s:lit"
+      },
+      {
+       "at": "Busier",
+       "do": "s:answer"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "AI",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "s",
+        "x": 170,
+        "w": 680,
+        "sign": "Snow removal",
+        "trade": "snow",
+        "awning": "#e07f3e",
+        "facade": "#4f6a7a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       430,
+       1.6
+      ],
+      "to": [
+       10,
+       440,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "ai",
+      "name": "Snow removal",
+      "accent": "#e07f3e",
+      "icon": "phone",
+      "answered": true
+     },
+     "label": {
+      "text": "an AI receptionist",
+      "size": 54
+     }
+    },
+    {
+     "at": "answers#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "s",
+        "x": 170,
+        "w": 680,
+        "sign": "Snow removal",
+        "trade": "snow",
+        "awning": "#e07f3e",
+        "facade": "#4f6a7a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       440,
+       1.64
+      ],
+      "to": [
+       20,
+       440,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "ai",
+      "name": "Snow removal",
+      "accent": "#e07f3e",
+      "icon": "phone",
+      "answered": true
+     },
+     "label": {
+      "text": "answers every call in your business's name",
+      "size": 50
+     }
+    },
+    {
+     "at": "day",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "s",
+        "x": 170,
+        "w": 680,
+        "sign": "Snow removal",
+        "trade": "snow",
+        "awning": "#e07f3e",
+        "facade": "#4f6a7a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.45
+      },
+      {
+       "at": "night",
+       "tod": "night",
+       "dur": 0.6
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       440,
+       1.68
+      ],
+      "to": [
+       30,
+       430,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "ai",
+      "name": "Snow removal",
+      "accent": "#e07f3e",
+      "icon": "phone",
+      "answered": true
+     },
+     "label": {
+      "text": "day and night",
+      "size": 54
+     }
+    },
+    {
+     "at": "puts",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "s",
+        "x": 170,
+        "w": 680,
+        "sign": "Snow removal",
+        "trade": "snow",
+        "awning": "#e07f3e",
+        "facade": "#4f6a7a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       30,
+       430,
+       1.64
+      ],
+      "to": [
+       30,
+       440,
+       1.7
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "urgent",
+      "word": "urgent",
+      "tag": "urgent",
+      "icon": "phone"
+     },
+     "label": {
+      "text": "puts urgent calls through to you",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "through",
+       "do": "accept"
+      }
+     ]
+    },
+    {
+     "at": "sends",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "snow": true,
+      "lamps": [
+       -120,
+       1180
+      ],
+      "moonX": 860,
+      "seed": 41,
+      "shops": [
+       {
+        "id": "s",
+        "x": 170,
+        "w": 680,
+        "sign": "Snow removal",
+        "trade": "snow",
+        "awning": "#e07f3e",
+        "facade": "#4f6a7a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         0,
+         0
+        ],
+        "answered": true
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       30,
+       440,
+       1.7
+      ],
+      "to": [
+       40,
+       440,
+       1.74
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "email",
+      "accent": "#e07f3e",
+      "subject": "a summary",
+      "badge": "every call",
+      "icon": "phone",
+      "from": "AI receptionist"
+     },
+     "label": {
+      "text": "sends you a summary of every call",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "summary",
+       "do": "arrive",
+       "lead": 6
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "set": {
+      "tod": "dawn",
+      "horizon": 1480,
+      "moonX": 780,
+      "seed": 41,
+      "tint": "#d98a5a",
+      "plane": true,
+      "planeAt": 50,
+      "planeY": 560
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    }
+   ]
+  }
+ ]
+}

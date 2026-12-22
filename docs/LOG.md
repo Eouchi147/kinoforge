@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 22 Dec 2026
+- 15:59 Busier stories: seven January story Reels in the Priya style, English only, each its own trade and story (snow removal, barber, sandwich shop, photographer, detailer, tailor, florist). Voices free ($0, no credit used), takes picked by word check (93 to 97%). After hours engine set 16 (`january.js`, `lib/january.py`; README). All seven checked as local stills, then rendered by dispatch. Nothing scheduled or imported: Sam sees them first.
+
 ## 21 Dec 2026
 - 11:32 UTC: Sam chose English only for now. Plumber, nails and cleaner imported into HQ posts as drafts for Dec 29, 30, 31 at 7 PM Toronto (upload copies in reels-upload/ on this branch); he approves in HQ.
 - 04:21 UTC: all six Priya remakes rendered (runs 50720067456, 50720972576, 50724232659; word check EN 93 to 95%, FR 81 to 91%) and put on one review page for Sam (artifact YFjYSdVF3K7D7kjtHJvvXs). Nothing scheduled.

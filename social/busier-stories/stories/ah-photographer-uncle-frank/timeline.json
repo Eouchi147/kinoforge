@@ -1,0 +1,949 @@
+{
+ "duration": 56.346,
+ "words": [
+  {
+   "w": "At",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "11:08",
+   "start": 0.46,
+   "end": 1.155,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.175,
+   "end": 1.295,
+   "beat": 0
+  },
+  {
+   "w": "night,",
+   "start": 1.275,
+   "end": 1.85,
+   "beat": 0
+  },
+  {
+   "w": "Elena",
+   "start": 1.87,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "w": "plans",
+   "start": 2.38,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "one",
+   "start": 2.78,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "photo",
+   "start": 3.1,
+   "end": 3.46,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 3.48,
+   "end": 3.6,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 3.58,
+   "end": 3.72,
+   "beat": 0
+  },
+  {
+   "w": "mother's",
+   "start": 3.74,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "eightieth",
+   "start": 4.22,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "birthday.",
+   "start": 4.7,
+   "end": 5.53,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 5.55,
+   "end": 5.72,
+   "beat": 0
+  },
+  {
+   "w": "whole",
+   "start": 5.74,
+   "end": 6.05,
+   "beat": 0
+  },
+  {
+   "w": "family.",
+   "start": 6.07,
+   "end": 6.74,
+   "beat": 0
+  },
+  {
+   "w": "Nine",
+   "start": 6.76,
+   "end": 7.32,
+   "beat": 0
+  },
+  {
+   "w": "people.",
+   "start": 7.34,
+   "end": 8.16,
+   "beat": 0
+  },
+  {
+   "w": "Everyone",
+   "start": 8.18,
+   "end": 8.6,
+   "beat": 1
+  },
+  {
+   "w": "has",
+   "start": 8.62,
+   "end": 8.86,
+   "beat": 1
+  },
+  {
+   "w": "promised",
+   "start": 8.88,
+   "end": 9.24,
+   "beat": 1
+  },
+  {
+   "w": "to",
+   "start": 9.26,
+   "end": 9.4,
+   "beat": 1
+  },
+  {
+   "w": "come.",
+   "start": 9.42,
+   "end": 10.06,
+   "beat": 1
+  },
+  {
+   "w": "Everyone",
+   "start": 10.08,
+   "end": 10.554,
+   "beat": 1
+  },
+  {
+   "w": "promised",
+   "start": 10.574,
+   "end": 11.034,
+   "beat": 1
+  },
+  {
+   "w": "last",
+   "start": 11.054,
+   "end": 11.274,
+   "beat": 1
+  },
+  {
+   "w": "year,",
+   "start": 11.294,
+   "end": 11.674,
+   "beat": 1
+  },
+  {
+   "w": "too.",
+   "start": 11.694,
+   "end": 12.44,
+   "beat": 1
+  },
+  {
+   "w": "On",
+   "start": 12.46,
+   "end": 12.58,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.574,
+   "end": 12.694,
+   "beat": 2
+  },
+  {
+   "w": "photographer's",
+   "start": 12.68,
+   "end": 13.354,
+   "beat": 2
+  },
+  {
+   "w": "website,",
+   "start": 13.374,
+   "end": 13.994,
+   "beat": 2
+  },
+  {
+   "w": "she",
+   "start": 14.014,
+   "end": 14.154,
+   "beat": 2
+  },
+  {
+   "w": "picks",
+   "start": 14.174,
+   "end": 14.474,
+   "beat": 2
+  },
+  {
+   "w": "Sunday",
+   "start": 14.494,
+   "end": 14.954,
+   "beat": 2
+  },
+  {
+   "w": "at",
+   "start": 14.974,
+   "end": 15.285,
+   "beat": 2
+  },
+  {
+   "w": "two.",
+   "start": 15.305,
+   "end": 15.87,
+   "beat": 2
+  },
+  {
+   "w": "It",
+   "start": 15.89,
+   "end": 16.074,
+   "beat": 2
+  },
+  {
+   "w": "asks",
+   "start": 16.094,
+   "end": 16.429,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 16.449,
+   "end": 16.569,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 16.574,
+   "end": 16.694,
+   "beat": 2
+  },
+  {
+   "w": "deposit.",
+   "start": 16.654,
+   "end": 17.52,
+   "beat": 2
+  },
+  {
+   "w": "She",
+   "start": 17.54,
+   "end": 17.82,
+   "beat": 2
+  },
+  {
+   "w": "pays",
+   "start": 17.84,
+   "end": 17.97,
+   "beat": 2
+  },
+  {
+   "w": "it,",
+   "start": 17.99,
+   "end": 18.37,
+   "beat": 2
+  },
+  {
+   "w": "right",
+   "start": 18.39,
+   "end": 18.545,
+   "beat": 2
+  },
+  {
+   "w": "there.",
+   "start": 18.565,
+   "end": 19.33,
+   "beat": 2
+  },
+  {
+   "w": "Then",
+   "start": 19.35,
+   "end": 19.512,
+   "beat": 3
+  },
+  {
+   "w": "she",
+   "start": 19.532,
+   "end": 19.672,
+   "beat": 3
+  },
+  {
+   "w": "writes",
+   "start": 19.692,
+   "end": 19.992,
+   "beat": 3
+  },
+  {
+   "w": "to",
+   "start": 20.012,
+   "end": 20.152,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 20.172,
+   "end": 20.312,
+   "beat": 3
+  },
+  {
+   "w": "family:",
+   "start": 20.332,
+   "end": 20.91,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 20.93,
+   "end": 21.05,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 21.052,
+   "end": 21.272,
+   "beat": 3
+  },
+  {
+   "w": "booked,",
+   "start": 21.292,
+   "end": 21.752,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 21.772,
+   "end": 21.912,
+   "beat": 3
+  },
+  {
+   "w": "it",
+   "start": 21.932,
+   "end": 22.132,
+   "beat": 3
+  },
+  {
+   "w": "is",
+   "start": 22.152,
+   "end": 22.272,
+   "beat": 3
+  },
+  {
+   "w": "paid.",
+   "start": 22.252,
+   "end": 22.89,
+   "beat": 3
+  },
+  {
+   "w": "Be",
+   "start": 22.91,
+   "end": 23.055,
+   "beat": 3
+  },
+  {
+   "w": "there.",
+   "start": 23.075,
+   "end": 23.56,
+   "beat": 3
+  },
+  {
+   "w": "On",
+   "start": 23.58,
+   "end": 23.832,
+   "beat": 4
+  },
+  {
+   "w": "Sunday",
+   "start": 23.852,
+   "end": 24.292,
+   "beat": 4
+  },
+  {
+   "w": "at",
+   "start": 24.312,
+   "end": 24.432,
+   "beat": 4
+  },
+  {
+   "w": "two,",
+   "start": 24.412,
+   "end": 24.93,
+   "beat": 4
+  },
+  {
+   "w": "nine",
+   "start": 24.95,
+   "end": 25.44,
+   "beat": 4
+  },
+  {
+   "w": "people",
+   "start": 25.46,
+   "end": 25.83,
+   "beat": 4
+  },
+  {
+   "w": "stand",
+   "start": 25.85,
+   "end": 26.072,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 26.092,
+   "end": 26.212,
+   "beat": 4
+  },
+  {
+   "w": "front",
+   "start": 26.21,
+   "end": 26.365,
+   "beat": 4
+  },
+  {
+   "w": "of",
+   "start": 26.385,
+   "end": 26.505,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 26.485,
+   "end": 26.605,
+   "beat": 4
+  },
+  {
+   "w": "camera.",
+   "start": 26.61,
+   "end": 27.24,
+   "beat": 4
+  },
+  {
+   "w": "Even",
+   "start": 27.26,
+   "end": 27.583,
+   "beat": 4
+  },
+  {
+   "w": "Uncle",
+   "start": 27.603,
+   "end": 27.903,
+   "beat": 4
+  },
+  {
+   "w": "Frank.",
+   "start": 27.923,
+   "end": 28.86,
+   "beat": 4
+  },
+  {
+   "w": "The",
+   "start": 28.88,
+   "end": 29.0,
+   "beat": 5
+  },
+  {
+   "w": "photographer",
+   "start": 28.99,
+   "end": 29.663,
+   "beat": 5
+  },
+  {
+   "w": "kept",
+   "start": 29.683,
+   "end": 29.903,
+   "beat": 5
+  },
+  {
+   "w": "her",
+   "start": 29.923,
+   "end": 30.143,
+   "beat": 5
+  },
+  {
+   "w": "whole",
+   "start": 30.163,
+   "end": 30.383,
+   "beat": 5
+  },
+  {
+   "w": "afternoon",
+   "start": 30.403,
+   "end": 31.02,
+   "beat": 5
+  },
+  {
+   "w": "free",
+   "start": 31.04,
+   "end": 31.263,
+   "beat": 5
+  },
+  {
+   "w": "for",
+   "start": 31.283,
+   "end": 31.42,
+   "beat": 5
+  },
+  {
+   "w": "them.",
+   "start": 31.44,
+   "end": 31.87,
+   "beat": 5
+  },
+  {
+   "w": "She",
+   "start": 31.89,
+   "end": 32.063,
+   "beat": 5
+  },
+  {
+   "w": "did",
+   "start": 32.083,
+   "end": 32.303,
+   "beat": 5
+  },
+  {
+   "w": "not",
+   "start": 32.323,
+   "end": 32.49,
+   "beat": 5
+  },
+  {
+   "w": "spend",
+   "start": 32.51,
+   "end": 32.783,
+   "beat": 5
+  },
+  {
+   "w": "it",
+   "start": 32.803,
+   "end": 32.943,
+   "beat": 5
+  },
+  {
+   "w": "waiting.",
+   "start": 32.963,
+   "end": 33.82,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 33.84,
+   "end": 33.96,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 33.94,
+   "end": 34.69,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 34.71,
+   "end": 34.947,
+   "beat": 6
+  },
+  {
+   "w": "small",
+   "start": 34.967,
+   "end": 35.28,
+   "beat": 6
+  },
+  {
+   "w": "deposit",
+   "start": 35.3,
+   "end": 35.747,
+   "beat": 6
+  },
+  {
+   "w": "turns",
+   "start": 35.767,
+   "end": 35.987,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 36.007,
+   "end": 36.227,
+   "beat": 6
+  },
+  {
+   "w": "maybe",
+   "start": 36.247,
+   "end": 36.707,
+   "beat": 6
+  },
+  {
+   "w": "into",
+   "start": 36.727,
+   "end": 36.947,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 36.967,
+   "end": 37.187,
+   "beat": 6
+  },
+  {
+   "w": "plan.",
+   "start": 37.207,
+   "end": 38.09,
+   "beat": 6
+  },
+  {
+   "w": "How",
+   "start": 38.11,
+   "end": 38.307,
+   "beat": 7
+  },
+  {
+   "w": "many",
+   "start": 38.327,
+   "end": 38.467,
+   "beat": 7
+  },
+  {
+   "w": "of",
+   "start": 38.487,
+   "end": 38.627,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 38.647,
+   "end": 38.787,
+   "beat": 7
+  },
+  {
+   "w": "bookings",
+   "start": 38.807,
+   "end": 39.347,
+   "beat": 7
+  },
+  {
+   "w": "never",
+   "start": 39.367,
+   "end": 39.6,
+   "beat": 7
+  },
+  {
+   "w": "show",
+   "start": 39.62,
+   "end": 39.75,
+   "beat": 7
+  },
+  {
+   "w": "up?",
+   "start": 39.77,
+   "end": 40.63,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 40.65,
+   "end": 40.77,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.75,
+   "end": 40.87,
+   "beat": 7
+  },
+  {
+   "w": "photographer,",
+   "start": 40.887,
+   "end": 41.75,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 41.77,
+   "end": 42.387,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 42.407,
+   "end": 42.627,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 42.647,
+   "end": 42.867,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 42.887,
+   "end": 43.62,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 43.64,
+   "end": 43.833,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 43.853,
+   "end": 44.233,
+   "beat": 7
+  },
+  {
+   "w": "where",
+   "start": 44.253,
+   "end": 44.473,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 44.493,
+   "end": 44.96,
+   "beat": 7
+  },
+  {
+   "w": "book",
+   "start": 44.98,
+   "end": 45.193,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 45.213,
+   "end": 45.433,
+   "beat": 7
+  },
+  {
+   "w": "real",
+   "start": 45.453,
+   "end": 45.753,
+   "beat": 7
+  },
+  {
+   "w": "open",
+   "start": 45.773,
+   "end": 46.073,
+   "beat": 7
+  },
+  {
+   "w": "times,",
+   "start": 46.093,
+   "end": 46.66,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.68,
+   "end": 46.873,
+   "beat": 7
+  },
+  {
+   "w": "pay",
+   "start": 46.893,
+   "end": 47.113,
+   "beat": 7
+  },
+  {
+   "w": "in",
+   "start": 47.133,
+   "end": 47.29,
+   "beat": 7
+  },
+  {
+   "w": "full",
+   "start": 47.31,
+   "end": 47.63,
+   "beat": 7
+  },
+  {
+   "w": "or",
+   "start": 47.65,
+   "end": 47.77,
+   "beat": 7
+  },
+  {
+   "w": "leave",
+   "start": 47.773,
+   "end": 47.993,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 48.013,
+   "end": 48.17,
+   "beat": 7
+  },
+  {
+   "w": "deposit",
+   "start": 48.19,
+   "end": 48.58,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 48.6,
+   "end": 48.73,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 48.75,
+   "end": 48.88,
+   "beat": 7
+  },
+  {
+   "w": "book,",
+   "start": 48.9,
+   "end": 49.42,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 49.44,
+   "end": 49.593,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 49.613,
+   "end": 49.733,
+   "beat": 7
+  },
+  {
+   "w": "money",
+   "start": 49.713,
+   "end": 50.073,
+   "beat": 7
+  },
+  {
+   "w": "going",
+   "start": 50.093,
+   "end": 50.313,
+   "beat": 7
+  },
+  {
+   "w": "straight",
+   "start": 50.333,
+   "end": 50.633,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 50.653,
+   "end": 50.793,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 50.813,
+   "end": 50.98,
+   "beat": 7
+  },
+  {
+   "w": "account.",
+   "start": 51.0,
+   "end": 51.72,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 51.74,
+   "end": 52.94,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 8.18
+  },
+  {
+   "i": 1,
+   "start": 8.18,
+   "word0": 18,
+   "v": {},
+   "end": 12.46
+  },
+  {
+   "i": 2,
+   "start": 12.46,
+   "word0": 28,
+   "v": {},
+   "end": 19.35
+  },
+  {
+   "i": 3,
+   "start": 19.35,
+   "word0": 47,
+   "v": {},
+   "end": 23.58
+  },
+  {
+   "i": 4,
+   "start": 23.58,
+   "word0": 62,
+   "v": {},
+   "end": 28.88
+  },
+  {
+   "i": 5,
+   "start": 28.88,
+   "word0": 77,
+   "v": {},
+   "end": 33.84
+  },
+  {
+   "i": 6,
+   "start": 33.84,
+   "word0": 92,
+   "v": {},
+   "end": 38.11
+  },
+  {
+   "i": 7,
+   "start": 38.11,
+   "word0": 103,
+   "v": {},
+   "end": 53.546
+  }
+ ],
+ "hook": "At 11:08 at night, Elena plans one photo for her mother's eightieth birthday.",
+ "series": "After hours",
+ "title": "Even Uncle Frank",
+ "end": {}
+}

@@ -1,0 +1,1171 @@
+{
+ "episode": "ah-barber-own-haircut",
+ "accent": "#2f8a80",
+ "handheld": 2,
+ "cast": {
+  "theo": {
+   "seed": 34,
+   "skin": 2,
+   "hairCol": 2,
+   "top": "#e2ad4b",
+   "bottom": "#2a3150",
+   "tool": "scissors",
+   "hair": "patchy"
+  },
+  "hat": {
+   "seed": 34,
+   "skin": 2,
+   "hairCol": 2,
+   "top": "#e2ad4b",
+   "bottom": "#2a3150",
+   "tool": "scissors",
+   "hair": "buzz",
+   "hat": "#c8453a"
+  },
+  "barber": {
+   "seed": 45,
+   "hair": "buzz",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#f3ead6",
+   "bottom": "#22314f",
+   "apron": "#2f8a80"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "10:43",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:He",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "Be"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": true,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "theo",
+       "x": 500,
+       "y": 1330,
+       "pose": "cut"
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       -60,
+       1.3
+      ],
+      "to": [
+       -10,
+       -90,
+       1.42
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "interview",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": true,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "theo",
+       "x": 500,
+       "y": 1330,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -80,
+       1.45
+      ],
+      "to": [
+       30,
+       -90,
+       1.5
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#1f4a50",
+      "wall2": "#e2ad4b",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "cal",
+        "title": "job interview",
+        "sub": "on Tuesday",
+        "color": "#2f8a80"
+       }
+      ],
+      "hand": "theo"
+     },
+     "events": [
+      {
+       "at": "interview",
+       "do": "n1",
+       "lead": -3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": true,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "theo",
+       "x": 500,
+       "y": 1330,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -90,
+       1.5
+      ],
+      "to": [
+       40,
+       -90,
+       1.54
+      ]
+     },
+     "insert": {
+      "screen": "video",
+      "hand": "theo"
+     }
+    },
+    {
+     "at": "easy",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": true,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "theo",
+       "x": 500,
+       "y": 1330,
+       "pose": "stand",
+       "mouth": "o"
+      }
+     ],
+     "cam": {
+      "from": [
+       -30,
+       -170,
+       1.9
+      ],
+      "to": [
+       -20,
+       -190,
+       2.1
+      ]
+     },
+     "events": [
+      {
+       "at": "easy",
+       "do": "kick",
+       "lead": -4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": false,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "hat",
+       "x": 500,
+       "y": 1330,
+       "pose": "stand",
+       "poses": [
+        {
+         "at": "perfect",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       -60,
+       1.35
+      ],
+      "to": [
+       -10,
+       -80,
+       1.45
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.25
+     }
+    },
+    {
+     "at": "cannot",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": false,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "hat",
+       "x": 500,
+       "y": 1330,
+       "pose": "stand",
+       "mouth": "none"
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       -160,
+       1.8
+      ],
+      "to": [
+       -20,
+       -180,
+       1.95
+      ]
+     },
+     "events": [
+      {
+       "at": "interview",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 880,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "b",
+        "x": 170,
+        "w": 680,
+        "sign": "Barber shop",
+        "trade": "barber",
+        "pole": true,
+        "awning": "#c8453a",
+        "awning2": "#f3ead6",
+        "facade": "#3f6a70",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -30,
+       0,
+       1.1
+      ],
+      "to": [
+       -10,
+       20,
+       1.2
+      ]
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "post"
+     }
+    },
+    {
+     "at": "But",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": true,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "theo",
+       "x": 500,
+       "y": 1330,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -90,
+       1.5
+      ],
+      "to": [
+       50,
+       -90,
+       1.55
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Barber shop",
+      "trade": "barber",
+      "cta": "Book",
+      "accent": "#2f8a80",
+      "heroBg": "#a9cfc6",
+      "hand": "theo"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "real",
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": true,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "theo",
+       "x": 500,
+       "y": 1330,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       50,
+       -90,
+       1.55
+      ],
+      "to": [
+       55,
+       -90,
+       1.58
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "openEv": "openT",
+      "title": "Barber shop",
+      "day": "Monday",
+      "pick": "five",
+      "icon": "scissors",
+      "accent": "#2f8a80",
+      "dayIndex": 1,
+      "hand": "theo"
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "openT"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bathroom",
+      "tod": 0.12,
+      "stall": false,
+      "mirrorX": 520,
+      "clips": true,
+      "clipsX": 480,
+      "towel": "#c8453a"
+     },
+     "people": [
+      {
+       "who": "theo",
+       "x": 500,
+       "y": 1330,
+       "pose": "phone"
+      }
+     ],
+     "cam": {
+      "from": [
+       55,
+       -90,
+       1.58
+      ],
+      "to": [
+       60,
+       -90,
+       1.62
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Barber shop",
+      "day": "Monday",
+      "pick": "five",
+      "icon": "scissors",
+      "accent": "#2f8a80",
+      "dayIndex": 1,
+      "hand": "theo"
+     },
+     "events": [
+      {
+       "at": "five",
+       "do": "pick"
+      },
+      {
+       "at": "takes",
+       "do": "tap"
+      },
+      {
+       "at": "Booked",
+       "do": "booked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "barbershop",
+     "set": {
+      "tod": 0.9,
+      "accent": "#c8453a",
+      "chairX": 480
+     },
+     "people": [
+      {
+       "who": "theo",
+       "x": 480,
+       "y": 1410,
+       "pose": "rest",
+       "z": 1.0
+      },
+      {
+       "who": "barber",
+       "x": 190,
+       "y": 1490,
+       "pose": "working",
+       "z": 1.06,
+       "move": [
+        {
+         "at": "Then",
+         "to": [
+          800,
+          1490
+         ],
+         "dur": 0.9
+        }
+       ],
+       "poses": [
+        {
+         "at": "right",
+         "pose": "working"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -90,
+       0,
+       1.12
+      ],
+      "to": [
+       -70,
+       -10,
+       1.18
+      ],
+      "moves": [
+       {
+        "at": "Then",
+        "to": [
+         90,
+         -10,
+         1.18
+        ],
+        "dur": 0.9
+       }
+      ]
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "wall"
+     }
+    },
+    {
+     "place": "barbershop",
+     "set": {
+      "tod": 0.9,
+      "accent": "#c8453a",
+      "chairX": 480
+     },
+     "at": "asks",
+     "people": [
+      {
+       "who": "theo",
+       "x": 480,
+       "y": 1410,
+       "pose": "rest",
+       "z": 1.0
+      },
+      {
+       "who": "barber",
+       "x": 800,
+       "y": 1490,
+       "pose": "stand",
+       "z": 1.06,
+       "mouth": "none"
+      }
+     ],
+     "cam": {
+      "from": [
+       60,
+       -40,
+       1.4
+      ],
+      "to": [
+       70,
+       -50,
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "barbershop",
+     "set": {
+      "tod": 0.3,
+      "accent": "#c8453a",
+      "chairX": 480,
+      "cape": false
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       10,
+       -20,
+       1.06
+      ]
+     },
+     "dim": 0.55,
+     "card": {
+      "type": "lesson",
+      "key": [
+       "book"
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 880,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "b",
+        "x": 170,
+        "w": 680,
+        "sign": "Barber shop",
+        "trade": "barber",
+        "pole": true,
+        "awning": "#c8453a",
+        "awning2": "#f3ead6",
+        "facade": "#3f6a70",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       30,
+       70,
+       1.12
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 880,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "b",
+        "x": 170,
+        "w": 680,
+        "sign": "Barber shop",
+        "trade": "barber",
+        "pole": true,
+        "awning": "#c8453a",
+        "awning2": "#f3ead6",
+        "facade": "#3f6a70",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -20,
+       60,
+       1.3
+      ],
+      "to": [
+       -10,
+       60,
+       1.36
+      ]
+     },
+     "label": {
+      "text": "one system",
+      "size": 54,
+      "at": "system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "b:lit"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "website",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 880,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "b",
+        "x": 170,
+        "w": 680,
+        "sign": "Barber shop",
+        "trade": "barber",
+        "pole": true,
+        "awning": "#c8453a",
+        "awning2": "#f3ead6",
+        "facade": "#3f6a70",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       460,
+       1.6
+      ],
+      "to": [
+       10,
+       460,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "website",
+      "title": "Barber shop",
+      "trade": "barber",
+      "cta": "Book",
+      "accent": "#2f8a80",
+      "heroBg": "#a9cfc6"
+     },
+     "label": {
+      "text": "a website with online booking",
+      "size": 50
+     }
+    },
+    {
+     "at": "real",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 880,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "b",
+        "x": 170,
+        "w": 680,
+        "sign": "Barber shop",
+        "trade": "barber",
+        "pole": true,
+        "awning": "#c8453a",
+        "awning2": "#f3ead6",
+        "facade": "#3f6a70",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       460,
+       1.64
+      ],
+      "to": [
+       20,
+       460,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "booking",
+      "finger": false,
+      "openEv": "openT",
+      "title": "Barber shop",
+      "day": "Monday",
+      "pick": "five",
+      "icon": "scissors",
+      "accent": "#2f8a80",
+      "dayIndex": 1
+     },
+     "label": {
+      "text": "your real open times",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "openT"
+      },
+      {
+       "at": "times",
+       "do": "pick"
+      }
+     ]
+    },
+    {
+     "at": "day",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 880,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "b",
+        "x": 170,
+        "w": 680,
+        "sign": "Barber shop",
+        "trade": "barber",
+        "pole": true,
+        "awning": "#c8453a",
+        "awning2": "#f3ead6",
+        "facade": "#3f6a70",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.45
+      },
+      {
+       "at": "night",
+       "tod": "night",
+       "dur": 0.6
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       460,
+       1.68
+      ],
+      "to": [
+       30,
+       450,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "booking",
+      "finger": false,
+      "picked": true,
+      "title": "Barber shop",
+      "day": "Monday",
+      "pick": "five",
+      "icon": "scissors",
+      "accent": "#2f8a80",
+      "dayIndex": 1
+     },
+     "label": {
+      "text": "day and night",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "night",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "every",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 880,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "b",
+        "x": 170,
+        "w": 680,
+        "sign": "Barber shop",
+        "trade": "barber",
+        "pole": true,
+        "awning": "#c8453a",
+        "awning2": "#f3ead6",
+        "facade": "#3f6a70",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       30,
+       450,
+       1.64
+      ],
+      "to": [
+       30,
+       460,
+       1.7
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "lock",
+      "wall1": "#1f4a50",
+      "wall2": "#e2ad4b",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "Booked",
+        "sub": "Monday at five",
+        "color": "#23a26b"
+       }
+      ]
+     },
+     "label": {
+      "text": "sent straight to your phone",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "straight",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "calendar",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 880,
+      "seed": 52,
+      "shops": [
+       {
+        "id": "b",
+        "x": 170,
+        "w": 680,
+        "sign": "Barber shop",
+        "trade": "barber",
+        "pole": true,
+        "awning": "#c8453a",
+        "awning2": "#f3ead6",
+        "facade": "#3f6a70",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       30,
+       460,
+       1.7
+      ],
+      "to": [
+       40,
+       460,
+       1.74
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "calendar",
+      "day": "Monday",
+      "entry": "Theo",
+      "sub": "at five",
+      "accent": "#2f8a80"
+     },
+     "label": {
+      "text": "and your calendar",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "calendar",
+       "do": "add"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "set": {
+      "tod": "night",
+      "horizon": 1480,
+      "moonX": 760,
+      "moonY": 380,
+      "seed": 52,
+      "tint": "#2f8a80"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    }
+   ]
+  }
+ ]
+}

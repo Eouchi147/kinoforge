@@ -1,0 +1,967 @@
+{
+ "duration": 53.797,
+ "words": [
+  {
+   "w": "At",
+   "start": 0.26,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "9:26",
+   "start": 0.54,
+   "end": 1.215,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.235,
+   "end": 1.355,
+   "beat": 0
+  },
+  {
+   "w": "night,",
+   "start": 1.335,
+   "end": 1.84,
+   "beat": 0
+  },
+  {
+   "w": "Owen",
+   "start": 1.86,
+   "end": 2.2,
+   "beat": 0
+  },
+  {
+   "w": "checks",
+   "start": 2.22,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "his",
+   "start": 2.46,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "calendar",
+   "start": 2.62,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "for",
+   "start": 2.94,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "tomorrow.",
+   "start": 3.1,
+   "end": 3.76,
+   "beat": 0
+  },
+  {
+   "w": "Lunch",
+   "start": 3.78,
+   "end": 4.12,
+   "beat": 0
+  },
+  {
+   "w": "meeting,",
+   "start": 4.14,
+   "end": 4.67,
+   "beat": 0
+  },
+  {
+   "w": "twelve",
+   "start": 4.69,
+   "end": 5.07,
+   "beat": 0
+  },
+  {
+   "w": "people.",
+   "start": 5.09,
+   "end": 5.65,
+   "beat": 0
+  },
+  {
+   "w": "Bringing",
+   "start": 5.67,
+   "end": 6.04,
+   "beat": 0
+  },
+  {
+   "w": "lunch:",
+   "start": 6.06,
+   "end": 6.6,
+   "beat": 0
+  },
+  {
+   "w": "Owen.",
+   "start": 6.62,
+   "end": 7.42,
+   "beat": 0
+  },
+  {
+   "w": "He",
+   "start": 7.44,
+   "end": 7.56,
+   "beat": 1
+  },
+  {
+   "w": "opens",
+   "start": 7.54,
+   "end": 7.84,
+   "beat": 1
+  },
+  {
+   "w": "his",
+   "start": 7.86,
+   "end": 8.02,
+   "beat": 1
+  },
+  {
+   "w": "fridge.",
+   "start": 8.04,
+   "end": 8.62,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 8.64,
+   "end": 8.76,
+   "beat": 1
+  },
+  {
+   "w": "has",
+   "start": 8.74,
+   "end": 8.88,
+   "beat": 1
+  },
+  {
+   "w": "one",
+   "start": 8.9,
+   "end": 9.12,
+   "beat": 1
+  },
+  {
+   "w": "lemon.",
+   "start": 9.14,
+   "end": 9.75,
+   "beat": 1
+  },
+  {
+   "w": "The",
+   "start": 9.77,
+   "end": 9.89,
+   "beat": 2
+  },
+  {
+   "w": "sandwich",
+   "start": 9.87,
+   "end": 10.32,
+   "beat": 2
+  },
+  {
+   "w": "shop",
+   "start": 10.34,
+   "end": 10.56,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 10.58,
+   "end": 10.7,
+   "beat": 2
+  },
+  {
+   "w": "his",
+   "start": 10.695,
+   "end": 10.815,
+   "beat": 2
+  },
+  {
+   "w": "office",
+   "start": 10.82,
+   "end": 11.12,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 11.14,
+   "end": 11.36,
+   "beat": 2
+  },
+  {
+   "w": "closed.",
+   "start": 11.38,
+   "end": 12.13,
+   "beat": 2
+  },
+  {
+   "w": "But",
+   "start": 12.15,
+   "end": 12.27,
+   "beat": 2
+  },
+  {
+   "w": "its",
+   "start": 12.26,
+   "end": 12.4,
+   "beat": 2
+  },
+  {
+   "w": "menu",
+   "start": 12.42,
+   "end": 12.8,
+   "beat": 2
+  },
+  {
+   "w": "is",
+   "start": 12.82,
+   "end": 12.96,
+   "beat": 2
+  },
+  {
+   "w": "right",
+   "start": 12.98,
+   "end": 13.2,
+   "beat": 2
+  },
+  {
+   "w": "there,",
+   "start": 13.22,
+   "end": 13.54,
+   "beat": 2
+  },
+  {
+   "w": "on",
+   "start": 13.56,
+   "end": 13.68,
+   "beat": 2
+  },
+  {
+   "w": "its",
+   "start": 13.7,
+   "end": 13.84,
+   "beat": 2
+  },
+  {
+   "w": "website.",
+   "start": 13.86,
+   "end": 14.85,
+   "beat": 2
+  },
+  {
+   "w": "He",
+   "start": 14.87,
+   "end": 14.99,
+   "beat": 3
+  },
+  {
+   "w": "picks",
+   "start": 14.95,
+   "end": 15.36,
+   "beat": 3
+  },
+  {
+   "w": "twelve",
+   "start": 15.38,
+   "end": 15.6,
+   "beat": 3
+  },
+  {
+   "w": "sandwiches,",
+   "start": 15.62,
+   "end": 16.39,
+   "beat": 3
+  },
+  {
+   "w": "and",
+   "start": 16.41,
+   "end": 16.617,
+   "beat": 3
+  },
+  {
+   "w": "a",
+   "start": 16.637,
+   "end": 16.757,
+   "beat": 3
+  },
+  {
+   "w": "pickup",
+   "start": 16.717,
+   "end": 16.975,
+   "beat": 3
+  },
+  {
+   "w": "day.",
+   "start": 16.995,
+   "end": 17.5,
+   "beat": 3
+  },
+  {
+   "w": "Tomorrow.",
+   "start": 17.52,
+   "end": 18.46,
+   "beat": 3
+  },
+  {
+   "w": "He",
+   "start": 18.48,
+   "end": 18.6,
+   "beat": 3
+  },
+  {
+   "w": "will",
+   "start": 18.56,
+   "end": 18.777,
+   "beat": 3
+  },
+  {
+   "w": "pay",
+   "start": 18.797,
+   "end": 18.995,
+   "beat": 3
+  },
+  {
+   "w": "when",
+   "start": 19.015,
+   "end": 19.145,
+   "beat": 3
+  },
+  {
+   "w": "he",
+   "start": 19.165,
+   "end": 19.285,
+   "beat": 3
+  },
+  {
+   "w": "picks",
+   "start": 19.265,
+   "end": 19.42,
+   "beat": 3
+  },
+  {
+   "w": "them",
+   "start": 19.44,
+   "end": 19.57,
+   "beat": 3
+  },
+  {
+   "w": "up.",
+   "start": 19.59,
+   "end": 20.28,
+   "beat": 3
+  },
+  {
+   "w": "Early",
+   "start": 20.3,
+   "end": 20.617,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 20.637,
+   "end": 20.757,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 20.717,
+   "end": 20.837,
+   "beat": 4
+  },
+  {
+   "w": "morning,",
+   "start": 20.817,
+   "end": 21.33,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 21.35,
+   "end": 21.47,
+   "beat": 4
+  },
+  {
+   "w": "order",
+   "start": 21.45,
+   "end": 21.797,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 21.817,
+   "end": 21.937,
+   "beat": 4
+  },
+  {
+   "w": "on",
+   "start": 21.917,
+   "end": 22.057,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 22.077,
+   "end": 22.217,
+   "beat": 4
+  },
+  {
+   "w": "owner's",
+   "start": 22.237,
+   "end": 22.617,
+   "beat": 4
+  },
+  {
+   "w": "phone.",
+   "start": 22.637,
+   "end": 23.19,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 23.21,
+   "end": 23.338,
+   "beat": 4
+  },
+  {
+   "w": "taps",
+   "start": 23.358,
+   "end": 23.737,
+   "beat": 4
+  },
+  {
+   "w": "confirm,",
+   "start": 23.757,
+   "end": 24.48,
+   "beat": 4
+  },
+  {
+   "w": "and",
+   "start": 24.5,
+   "end": 24.62,
+   "beat": 4
+  },
+  {
+   "w": "slices",
+   "start": 24.637,
+   "end": 25.098,
+   "beat": 4
+  },
+  {
+   "w": "more",
+   "start": 25.118,
+   "end": 25.338,
+   "beat": 4
+  },
+  {
+   "w": "bread.",
+   "start": 25.358,
+   "end": 26.06,
+   "beat": 4
+  },
+  {
+   "w": "At",
+   "start": 26.08,
+   "end": 26.395,
+   "beat": 5
+  },
+  {
+   "w": "noon,",
+   "start": 26.415,
+   "end": 26.94,
+   "beat": 5
+  },
+  {
+   "w": "Owen",
+   "start": 26.96,
+   "end": 27.355,
+   "beat": 5
+  },
+  {
+   "w": "walks",
+   "start": 27.375,
+   "end": 27.595,
+   "beat": 5
+  },
+  {
+   "w": "in",
+   "start": 27.615,
+   "end": 27.755,
+   "beat": 5
+  },
+  {
+   "w": "with",
+   "start": 27.775,
+   "end": 27.915,
+   "beat": 5
+  },
+  {
+   "w": "lunch.",
+   "start": 27.935,
+   "end": 28.54,
+   "beat": 5
+  },
+  {
+   "w": "His",
+   "start": 28.56,
+   "end": 28.715,
+   "beat": 5
+  },
+  {
+   "w": "boss",
+   "start": 28.735,
+   "end": 29.115,
+   "beat": 5
+  },
+  {
+   "w": "says:",
+   "start": 29.135,
+   "end": 29.8,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 29.82,
+   "end": 29.94,
+   "beat": 5
+  },
+  {
+   "w": "should",
+   "start": 29.92,
+   "end": 30.075,
+   "beat": 5
+  },
+  {
+   "w": "do",
+   "start": 30.095,
+   "end": 30.235,
+   "beat": 5
+  },
+  {
+   "w": "this",
+   "start": 30.255,
+   "end": 30.39,
+   "beat": 5
+  },
+  {
+   "w": "every",
+   "start": 30.41,
+   "end": 30.565,
+   "beat": 5
+  },
+  {
+   "w": "month.",
+   "start": 30.585,
+   "end": 31.27,
+   "beat": 5
+  },
+  {
+   "w": "So",
+   "start": 31.29,
+   "end": 31.515,
+   "beat": 5
+  },
+  {
+   "w": "he",
+   "start": 31.535,
+   "end": 31.72,
+   "beat": 5
+  },
+  {
+   "w": "does.",
+   "start": 31.74,
+   "end": 32.35,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 32.37,
+   "end": 32.49,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 32.495,
+   "end": 33.29,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 33.31,
+   "end": 33.435,
+   "beat": 6
+  },
+  {
+   "w": "big",
+   "start": 33.455,
+   "end": 33.755,
+   "beat": 6
+  },
+  {
+   "w": "order",
+   "start": 33.775,
+   "end": 34.235,
+   "beat": 6
+  },
+  {
+   "w": "often",
+   "start": 34.255,
+   "end": 34.635,
+   "beat": 6
+  },
+  {
+   "w": "starts",
+   "start": 34.655,
+   "end": 34.955,
+   "beat": 6
+  },
+  {
+   "w": "as",
+   "start": 34.975,
+   "end": 35.115,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 35.135,
+   "end": 35.255,
+   "beat": 6
+  },
+  {
+   "w": "small",
+   "start": 35.215,
+   "end": 35.515,
+   "beat": 6
+  },
+  {
+   "w": "panic.",
+   "start": 35.535,
+   "end": 36.23,
+   "beat": 6
+  },
+  {
+   "w": "Be",
+   "start": 36.25,
+   "end": 36.475,
+   "beat": 6
+  },
+  {
+   "w": "open",
+   "start": 36.495,
+   "end": 36.715,
+   "beat": 6
+  },
+  {
+   "w": "for",
+   "start": 36.735,
+   "end": 36.875,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 36.895,
+   "end": 37.035,
+   "beat": 6
+  },
+  {
+   "w": "panic.",
+   "start": 37.055,
+   "end": 37.7,
+   "beat": 6
+  },
+  {
+   "w": "Can",
+   "start": 37.72,
+   "end": 37.84,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 37.855,
+   "end": 38.315,
+   "beat": 7
+  },
+  {
+   "w": "order",
+   "start": 38.335,
+   "end": 38.565,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 38.585,
+   "end": 38.715,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 38.735,
+   "end": 38.875,
+   "beat": 7
+  },
+  {
+   "w": "tonight,",
+   "start": 38.895,
+   "end": 39.32,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 39.34,
+   "end": 39.515,
+   "beat": 7
+  },
+  {
+   "w": "tomorrow?",
+   "start": 39.535,
+   "end": 40.3,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 40.32,
+   "end": 40.44,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 40.42,
+   "end": 40.54,
+   "beat": 7
+  },
+  {
+   "w": "sandwich",
+   "start": 40.495,
+   "end": 41.035,
+   "beat": 7
+  },
+  {
+   "w": "shop,",
+   "start": 41.055,
+   "end": 41.54,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 41.56,
+   "end": 42.155,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 42.175,
+   "end": 42.315,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 42.335,
+   "end": 42.635,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 42.655,
+   "end": 43.25,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.27,
+   "end": 43.475,
+   "beat": 7
+  },
+  {
+   "w": "menu",
+   "start": 43.495,
+   "end": 43.855,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 43.875,
+   "end": 43.995,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 43.975,
+   "end": 44.115,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 44.135,
+   "end": 44.275,
+   "beat": 7
+  },
+  {
+   "w": "website,",
+   "start": 44.295,
+   "end": 45.04,
+   "beat": 7
+  },
+  {
+   "w": "orders",
+   "start": 45.06,
+   "end": 45.395,
+   "beat": 7
+  },
+  {
+   "w": "ahead",
+   "start": 45.415,
+   "end": 45.635,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 45.655,
+   "end": 45.795,
+   "beat": 7
+  },
+  {
+   "w": "pickup,",
+   "start": 45.815,
+   "end": 46.4,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.42,
+   "end": 46.675,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 46.695,
+   "end": 46.995,
+   "beat": 7
+  },
+  {
+   "w": "order",
+   "start": 47.015,
+   "end": 47.395,
+   "beat": 7
+  },
+  {
+   "w": "sent",
+   "start": 47.415,
+   "end": 47.635,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 47.655,
+   "end": 47.775,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.735,
+   "end": 47.875,
+   "beat": 7
+  },
+  {
+   "w": "phone",
+   "start": 47.895,
+   "end": 48.105,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 48.125,
+   "end": 48.245,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 48.25,
+   "end": 48.37,
+   "beat": 7
+  },
+  {
+   "w": "to",
+   "start": 48.375,
+   "end": 48.515,
+   "beat": 7
+  },
+  {
+   "w": "confirm.",
+   "start": 48.535,
+   "end": 49.24,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 49.26,
+   "end": 50.46,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 7.44
+  },
+  {
+   "i": 1,
+   "start": 7.44,
+   "word0": 17,
+   "v": {},
+   "end": 9.77
+  },
+  {
+   "i": 2,
+   "start": 9.77,
+   "word0": 25,
+   "v": {},
+   "end": 14.87
+  },
+  {
+   "i": 3,
+   "start": 14.87,
+   "word0": 42,
+   "v": {},
+   "end": 20.3
+  },
+  {
+   "i": 4,
+   "start": 20.3,
+   "word0": 59,
+   "v": {},
+   "end": 26.08
+  },
+  {
+   "i": 5,
+   "start": 26.08,
+   "word0": 77,
+   "v": {},
+   "end": 32.37
+  },
+  {
+   "i": 6,
+   "start": 32.37,
+   "word0": 96,
+   "v": {},
+   "end": 37.72
+  },
+  {
+   "i": 7,
+   "start": 37.72,
+   "word0": 112,
+   "v": {},
+   "end": 50.997
+  }
+ ],
+ "hook": "At 9:26 at night, Owen checks his calendar for tomorrow. Lunch meeting, twelve people.",
+ "series": "After hours",
+ "title": "Lunch for twelve",
+ "end": {}
+}

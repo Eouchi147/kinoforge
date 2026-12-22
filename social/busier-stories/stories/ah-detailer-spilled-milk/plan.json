@@ -1,0 +1,1093 @@
+{
+ "episode": "ah-detailer-spilled-milk",
+ "accent": "#1f8fc0",
+ "handheld": 3,
+ "cast": {
+  "nora": {
+   "seed": 121,
+   "hair": "curly",
+   "skin": 4,
+   "hairCol": 1,
+   "top": "#e2ad4b",
+   "bottom": "#3d2e29"
+  },
+  "det": {
+   "seed": 122,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 4,
+   "top": "#1f8fc0",
+   "bottom": "#22314f",
+   "apron": "#22314f"
+  },
+  "buyer": {
+   "seed": 123,
+   "hair": "ponytail",
+   "skin": 0,
+   "hairCol": 5,
+   "top": "#cf5f8d",
+   "bottom": "#2a3150"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "6:34",
+   "icon": "sun"
+  },
+  {
+   "at": "b1:She",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "people"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.42
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "stand",
+       "z": 1.12,
+       "scale": 1.08,
+       "poses": [
+        {
+         "at": "tip",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       10,
+       40,
+       1.08
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "tip",
+       "do": "tip",
+       "lead": 8
+      },
+      {
+       "at": "over",
+       "do": "kick"
+      }
+     ]
+    },
+    {
+     "at": "buyer",
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.42,
+      "milk": true
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "phone",
+       "z": 1.12,
+       "scale": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       0,
+       1.2
+      ],
+      "to": [
+       50,
+       0,
+       1.24
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#5a2a3a",
+      "wall2": "#e8a06a",
+      "x": 430,
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "user",
+        "title": "The buyer",
+        "sub": "is coming on Saturday",
+        "color": "#cf5f8d"
+       }
+      ],
+      "hand": "nora"
+     },
+     "events": [
+      {
+       "at": "buyer",
+       "do": "n1",
+       "lead": -3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.3,
+      "milk": true,
+      "smell": "#c6d68a"
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "startled",
+       "z": 1.12,
+       "scale": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       40,
+       1.05
+      ],
+      "to": [
+       0,
+       40,
+       1.12
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "tries",
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.3,
+      "milk": true,
+      "soda": true,
+      "smell": "#c6d68a"
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "working",
+       "z": 1.12,
+       "scale": 1.08,
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       20,
+       1.2
+      ],
+      "to": [
+       -10,
+       20,
+       1.26
+      ]
+     }
+    },
+    {
+     "at": "Now",
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.3,
+      "milk": true,
+      "soda": true,
+      "smell": "#ff9ac0"
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "stand",
+       "z": 1.12,
+       "scale": 1.08,
+       "mouth": "none"
+      }
+     ],
+     "cam": {
+      "from": [
+       -40,
+       40,
+       1.3
+      ],
+      "to": [
+       40,
+       30,
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.2,
+      "milk": true,
+      "soda": true,
+      "nojug": true
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "phone",
+       "z": 1.12,
+       "scale": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       0,
+       1.25
+      ],
+      "to": [
+       50,
+       0,
+       1.3
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "x": 430,
+      "title": "Detailer",
+      "trade": "detailer",
+      "cta": "Book",
+      "accent": "#1f8fc0",
+      "heroBg": "#a9d9ec",
+      "chips": [
+       "Every service",
+       "its price"
+      ],
+      "hand": "nora"
+     }
+    },
+    {
+     "at": "real",
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.2,
+      "milk": true,
+      "soda": true,
+      "nojug": true
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "phone",
+       "z": 1.12,
+       "scale": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       50,
+       0,
+       1.3
+      ],
+      "to": [
+       55,
+       0,
+       1.32
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "x": 430,
+      "openEv": "openT",
+      "title": "Detailer",
+      "sub": "deep clean",
+      "day": "Friday",
+      "pick": "eight",
+      "icon": "cal",
+      "accent": "#1f8fc0",
+      "dayIndex": 1,
+      "hand": "nora"
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "openT"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.2,
+      "milk": true,
+      "soda": true,
+      "nojug": true
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "phone",
+       "z": 1.12,
+       "scale": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       55,
+       0,
+       1.32
+      ],
+      "to": [
+       60,
+       0,
+       1.38
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "x": 430,
+      "title": "Detailer",
+      "sub": "deep clean",
+      "day": "Friday",
+      "pick": "eight",
+      "icon": "cal",
+      "accent": "#1f8fc0",
+      "dayIndex": 1,
+      "hand": "nora"
+     },
+     "events": [
+      {
+       "at": "eight",
+       "do": "pick"
+      },
+      {
+       "at": "eight",
+       "do": "tap",
+       "after": 9
+      },
+      {
+       "at": "eight^end",
+       "do": "booked",
+       "after": 8
+      }
+     ],
+     "stamp": {
+      "at": "No",
+      "text": "No phone call",
+      "x": 480,
+      "y": 1290,
+      "size": 50,
+      "color": "#1f8fc0"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "day",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 300,
+      "seed": 82,
+      "shops": [
+       {
+        "id": "d",
+        "x": 170,
+        "w": 680,
+        "sign": "Detailer",
+        "trade": "detailer",
+        "awning": "#1f8fc0",
+        "facade": "#4a6a80",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ],
+      "car": {
+       "x": 600,
+       "y": 1640,
+       "body": "#b8472f",
+       "stripe": "#a03a26",
+       "sign": false
+      },
+      "cardoor": {
+       "smell": true
+      }
+     },
+     "people": [
+      {
+       "who": "det",
+       "x": 330,
+       "y": 1650,
+       "pose": "stand",
+       "z": 1.13,
+       "poses": [
+        {
+         "at": "opens",
+         "pose": "working"
+        },
+        {
+         "at": "closes",
+         "pose": "startled"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       260,
+       1.1
+      ],
+      "to": [
+       0,
+       280,
+       1.2
+      ]
+     },
+     "events": [
+      {
+       "at": "opens",
+       "do": "door:open"
+      },
+      {
+       "at": "closes",
+       "do": "door:shut"
+      },
+      {
+       "at": "closes",
+       "do": "kick"
+      }
+     ],
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "post"
+     }
+    },
+    {
+     "at": "Then",
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": "day",
+      "milk": true,
+      "nojug": true
+     },
+     "people": [
+      {
+       "who": "det",
+       "x": 270,
+       "y": 1640,
+       "pose": "working",
+       "z": 1.12,
+       "scale": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       -10,
+       20,
+       1.15
+      ],
+      "to": [
+       10,
+       20,
+       1.22
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": "day",
+      "clean": true
+     },
+     "people": [
+      {
+       "who": "buyer",
+       "x": 260,
+       "y": 1640,
+       "pose": "stand",
+       "z": 1.12,
+       "scale": 1.08,
+       "eyes": "closed",
+       "poses": [
+        {
+         "at": "yes",
+         "pose": "cheer"
+        }
+       ]
+      },
+      {
+       "who": "nora",
+       "x": 820,
+       "y": 1650,
+       "pose": "stand",
+       "z": 1.12,
+       "scale": 1.08,
+       "flip": -1,
+       "poses": [
+        {
+         "at": "yes",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       0,
+       40,
+       1.08
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "evening",
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.42,
+      "clean": true
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "phone",
+       "z": 1.12,
+       "scale": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       0,
+       1.2
+      ],
+      "to": [
+       50,
+       0,
+       1.25
+      ]
+     },
+     "insert": {
+      "screen": "email",
+      "subject": "review",
+      "badge": "review",
+      "icon": "star",
+      "accent": "#1f8fc0",
+      "from": "Detailer",
+      "x": 430,
+      "hand": "nora"
+     },
+     "events": [
+      {
+       "at": "email",
+       "do": "arrive"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "She",
+     "place": "trunk",
+     "set": {
+      "body": "#b8472f",
+      "tod": 0.42,
+      "clean": true
+     },
+     "people": [
+      {
+       "who": "nora",
+       "x": 800,
+       "y": 1650,
+       "pose": "typing",
+       "z": 1.12,
+       "scale": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       50,
+       0,
+       1.25
+      ],
+      "to": [
+       60,
+       0,
+       1.3
+      ]
+     },
+     "insert": {
+      "screen": "review",
+      "title": "Detailer",
+      "sub": "review",
+      "reviewLabel": "review",
+      "single": true,
+      "accent": "#1f8fc0",
+      "x": 430,
+      "hand": "nora"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "backdrop",
+     "set": {
+      "tod": 0.6,
+      "horizon": 1480,
+      "seed": 82,
+      "sunX": 300,
+      "sunY": 700
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       20,
+       -10,
+       1.05
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lesson",
+      "key": [
+       "embarrassing"
+      ],
+      "size": 78
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 300,
+      "seed": 82,
+      "shops": [
+       {
+        "id": "d",
+        "x": 170,
+        "w": 680,
+        "sign": "Detailer",
+        "trade": "detailer",
+        "awning": "#1f8fc0",
+        "facade": "#4a6a80",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       30,
+       70,
+       1.12
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 300,
+      "seed": 82,
+      "shops": [
+       {
+        "id": "d",
+        "x": 170,
+        "w": 680,
+        "sign": "Detailer",
+        "trade": "detailer",
+        "awning": "#1f8fc0",
+        "facade": "#4a6a80",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -20,
+       60,
+       1.3
+      ],
+      "to": [
+       -10,
+       60,
+       1.36
+      ]
+     },
+     "label": {
+      "text": "one system",
+      "size": 54,
+      "at": "system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "d:lit"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "website",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 300,
+      "seed": 82,
+      "shops": [
+       {
+        "id": "d",
+        "x": 170,
+        "w": 680,
+        "sign": "Detailer",
+        "trade": "detailer",
+        "awning": "#1f8fc0",
+        "facade": "#4a6a80",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       460,
+       1.6
+      ],
+      "to": [
+       10,
+       460,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "website",
+      "title": "Detailer",
+      "trade": "detailer",
+      "cta": "Book",
+      "accent": "#1f8fc0",
+      "heroBg": "#a9d9ec",
+      "chips": [
+       "services",
+       "prices"
+      ]
+     },
+     "label": {
+      "text": "your services, prices and real open times",
+      "size": 46
+     }
+    },
+    {
+     "at": "online",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 300,
+      "seed": 82,
+      "shops": [
+       {
+        "id": "d",
+        "x": 170,
+        "w": 680,
+        "sign": "Detailer",
+        "trade": "detailer",
+        "awning": "#1f8fc0",
+        "facade": "#4a6a80",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       460,
+       1.64
+      ],
+      "to": [
+       20,
+       460,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "booking",
+      "finger": false,
+      "picked": true,
+      "title": "Detailer",
+      "sub": "deep clean",
+      "day": "Friday",
+      "pick": "eight",
+      "icon": "cal",
+      "accent": "#1f8fc0",
+      "dayIndex": 1
+     },
+     "label": {
+      "text": "online booking",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "booking",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "every",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 300,
+      "seed": 82,
+      "shops": [
+       {
+        "id": "d",
+        "x": 170,
+        "w": 680,
+        "sign": "Detailer",
+        "trade": "detailer",
+        "awning": "#1f8fc0",
+        "facade": "#4a6a80",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       20,
+       460,
+       1.68
+      ],
+      "to": [
+       30,
+       460,
+       1.74
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "email",
+      "subject": "review",
+      "badge": "review",
+      "icon": "star",
+      "accent": "#1f8fc0",
+      "from": "Detailer"
+     },
+     "label": {
+      "text": "asked for a review after their appointment",
+      "size": 46
+     },
+     "events": [
+      {
+       "at": "asked",
+       "do": "arrive"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "set": {
+      "tod": 0.4,
+      "horizon": 1480,
+      "moonX": 780,
+      "seed": 82,
+      "tint": "#1f8fc0"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    }
+   ]
+  }
+ ]
+}

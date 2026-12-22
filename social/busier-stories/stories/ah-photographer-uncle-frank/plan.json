@@ -1,0 +1,1164 @@
+{
+ "episode": "ah-photographer-uncle-frank",
+ "accent": "#8a63d2",
+ "handheld": 2,
+ "cast": {
+  "elena": {
+   "seed": 101,
+   "hair": "long",
+   "skin": 2,
+   "hairCol": 1,
+   "top": "#3f8a96",
+   "bottom": "#2a3150"
+  },
+  "gran": {
+   "seed": 102,
+   "hair": "bun",
+   "skin": 2,
+   "hairCol": 6,
+   "top": "#cf5f8d",
+   "bottom": "#6a4a3a",
+   "height": 0.88
+  },
+  "frank": {
+   "seed": 103,
+   "hair": "buzz",
+   "skin": 2,
+   "hairCol": 6,
+   "top": "#e07f3e",
+   "bottom": "#4a5262",
+   "build": 1.12
+  },
+  "p1": {
+   "seed": 104,
+   "hair": "short",
+   "skin": 3,
+   "hairCol": 1,
+   "top": "#2f9270"
+  },
+  "p2": {
+   "seed": 105,
+   "hair": "curly",
+   "skin": 1,
+   "hairCol": 2,
+   "top": "#e2ad4b"
+  },
+  "p3": {
+   "seed": 106,
+   "hair": "ponytail",
+   "skin": 2,
+   "hairCol": 3,
+   "top": "#7262d4"
+  },
+  "p4": {
+   "seed": 107,
+   "hair": "bob",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#d9624a"
+  },
+  "p5": {
+   "seed": 108,
+   "hair": "waves",
+   "skin": 1,
+   "hairCol": 4,
+   "top": "#3d64b5"
+  },
+  "p6": {
+   "seed": 109,
+   "hair": "short",
+   "skin": 4,
+   "hairCol": 0,
+   "top": "#5b8f4e"
+  },
+  "shooter": {
+   "seed": 110,
+   "hair": "bun",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#22314f",
+   "bottom": "#4a5262"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "11:08",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:Everyone",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "turns"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "study",
+      "boardKind": "family",
+      "tod": "night",
+      "wall": [
+       "#2a2448",
+       "#b59ac0",
+       "#e6dcec"
+      ]
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 500,
+       "y": 1300,
+       "pose": "phone",
+       "z": 0.95
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       -40,
+       1.35
+      ],
+      "to": [
+       -10,
+       -60,
+       1.45
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "eightieth",
+     "place": "room",
+     "set": {
+      "variant": "study",
+      "boardKind": "family",
+      "tod": "night",
+      "wall": [
+       "#2a2448",
+       "#b59ac0",
+       "#e6dcec"
+      ]
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 500,
+       "y": 1300,
+       "pose": "phone",
+       "z": 0.95
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       -60,
+       1.5
+      ],
+      "to": [
+       20,
+       -70,
+       1.55
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#2a2448",
+      "wall2": "#cf8fb0",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "star",
+        "title": "eightieth birthday",
+        "color": "#cf5f8d"
+       },
+       {
+        "ev": "n2",
+        "icon": "user",
+        "title": "The whole family",
+        "sub": "Nine people",
+        "color": "#8a63d2"
+       }
+      ],
+      "hand": "elena"
+     },
+     "events": [
+      {
+       "at": "eightieth",
+       "do": "n1"
+      },
+      {
+       "at": "whole",
+       "do": "n2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "study",
+      "boardKind": "family",
+      "tod": "night",
+      "wall": [
+       "#2a2448",
+       "#b59ac0",
+       "#e6dcec"
+      ]
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 500,
+       "y": 1300,
+       "pose": "phone",
+       "z": 0.95
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -70,
+       1.55
+      ],
+      "to": [
+       30,
+       -70,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "family",
+      "sub": "Nine people",
+      "icon": "user",
+      "accent": "#8a63d2",
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "them",
+        "text": "promised"
+       },
+       {
+        "ev": "m2",
+        "who": "them",
+        "text": "promised"
+       },
+       {
+        "ev": "m3",
+        "who": "them",
+        "text": "promised"
+       }
+      ],
+      "hand": "elena"
+     },
+     "events": [
+      {
+       "at": "Everyone",
+       "do": "m1"
+      },
+      {
+       "at": "promised",
+       "do": "m2"
+      },
+      {
+       "at": "come",
+       "do": "m3"
+      }
+     ]
+    },
+    {
+     "at": "Everyone#2",
+     "place": "shoot",
+     "set": {
+      "sweep": "#b9aed8",
+      "wall": "#2f3450",
+      "solo": true
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 540,
+       "y": 1520,
+       "pose": "stand",
+       "mouth": "none"
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       0,
+       30,
+       1.14
+      ]
+     },
+     "events": [
+      {
+       "at": "too",
+       "do": "flash"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "study",
+      "boardKind": "family",
+      "tod": "night",
+      "wall": [
+       "#2a2448",
+       "#b59ac0",
+       "#e6dcec"
+      ]
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 500,
+       "y": 1300,
+       "pose": "phone",
+       "z": 0.95
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -70,
+       1.5
+      ],
+      "to": [
+       30,
+       -70,
+       1.54
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Photographer",
+      "trade": "photo",
+      "cta": "Book",
+      "accent": "#8a63d2",
+      "heroBg": "#cbb8ee",
+      "hand": "elena"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "picks",
+     "place": "room",
+     "set": {
+      "variant": "study",
+      "boardKind": "family",
+      "tod": "night",
+      "wall": [
+       "#2a2448",
+       "#b59ac0",
+       "#e6dcec"
+      ]
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 500,
+       "y": 1300,
+       "pose": "phone",
+       "z": 0.95
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -70,
+       1.54
+      ],
+      "to": [
+       40,
+       -70,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "booking",
+      "title": "Photographer",
+      "day": "Sunday",
+      "pick": "two",
+      "icon": "cal",
+      "accent": "#8a63d2",
+      "dayIndex": 4,
+      "hand": "elena"
+     },
+     "events": [
+      {
+       "at": "two",
+       "do": "pick"
+      },
+      {
+       "at": "two",
+       "do": "tap",
+       "after": 10
+      },
+      {
+       "at": "there",
+       "do": "booked"
+      }
+     ],
+     "stamp": {
+      "at": "pays",
+      "text": "a deposit",
+      "x": 500,
+      "y": 1290,
+      "color": "#8a63d2"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "study",
+      "boardKind": "family",
+      "tod": "night",
+      "wall": [
+       "#2a2448",
+       "#b59ac0",
+       "#e6dcec"
+      ]
+     },
+     "people": [
+      {
+       "who": "elena",
+       "x": 500,
+       "y": 1300,
+       "pose": "typing",
+       "z": 0.95
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -70,
+       1.6
+      ],
+      "to": [
+       50,
+       -70,
+       1.66
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "family",
+      "sub": "Nine people",
+      "icon": "user",
+      "accent": "#8a63d2",
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "me",
+        "text": "it is booked"
+       },
+       {
+        "ev": "m2",
+        "who": "me",
+        "text": "and it is paid"
+       },
+       {
+        "ev": "m3",
+        "who": "me",
+        "text": "Be there."
+       }
+      ],
+      "hand": "elena"
+     },
+     "events": [
+      {
+       "at": "booked",
+       "do": "m1"
+      },
+      {
+       "at": "paid",
+       "do": "m2"
+      },
+      {
+       "at": "Be",
+       "do": "m3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "shoot",
+     "set": {
+      "sweep": "#e6b9a0"
+     },
+     "people": [
+      {
+       "who": "p1",
+       "x": 300,
+       "y": 1430,
+       "pose": "stand",
+       "z": 0.985,
+       "scale": 0.86
+      },
+      {
+       "who": "p2",
+       "x": 440,
+       "y": 1430,
+       "pose": "stand",
+       "z": 0.985,
+       "scale": 0.86
+      },
+      {
+       "who": "p5",
+       "x": 580,
+       "y": 1430,
+       "pose": "stand",
+       "z": 0.985,
+       "scale": 0.86
+      },
+      {
+       "who": "p6",
+       "x": 715,
+       "y": 1430,
+       "pose": "stand",
+       "z": 0.985,
+       "scale": 0.86
+      },
+      {
+       "who": "p3",
+       "x": 230,
+       "y": 1530,
+       "pose": "stand",
+       "z": 1.0,
+       "scale": 0.84
+      },
+      {
+       "who": "elena",
+       "x": 385,
+       "y": 1530,
+       "pose": "stand",
+       "z": 1.0,
+       "scale": 0.84
+      },
+      {
+       "who": "gran",
+       "x": 520,
+       "y": 1530,
+       "pose": "stand",
+       "z": 1.01,
+       "scale": 0.88
+      },
+      {
+       "who": "p4",
+       "x": 655,
+       "y": 1530,
+       "pose": "stand",
+       "z": 1.0,
+       "scale": 0.84,
+       "flip": -1
+      },
+      {
+       "who": "frank",
+       "x": 1330,
+       "y": 1530,
+       "pose": "stand",
+       "z": 1.0,
+       "scale": 0.88,
+       "move": [
+        {
+         "at": "Even",
+         "to": [
+          800,
+          1530
+         ],
+         "dur": 1.0,
+         "lead": 10
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       -10,
+       20,
+       1.06
+      ]
+     },
+     "events": [
+      {
+       "at": "Frank^end",
+       "do": "flash",
+       "after": 4
+      }
+     ],
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "wall"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "studio",
+      "tod": "day",
+      "accent": "#5a5078",
+      "accent2": "#8a63d2",
+      "wall": "#e9e2f2",
+      "outside": 0,
+      "notebook": 300
+     },
+     "people": [
+      {
+       "who": "shooter",
+       "x": 520,
+       "y": 1290,
+       "pose": "stand",
+       "z": 0.95
+      }
+     ],
+     "cam": {
+      "from": [
+       -20,
+       -40,
+       1.2
+      ],
+      "to": [
+       -10,
+       -50,
+       1.28
+      ]
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.55,
+      "wiper": "wall"
+     }
+    },
+    {
+     "at": "spend",
+     "place": "counter",
+     "set": {
+      "variant": "studio",
+      "tod": "day",
+      "accent": "#5a5078",
+      "accent2": "#8a63d2",
+      "wall": "#e9e2f2",
+      "outside": 0,
+      "notebook": 300
+     },
+     "people": [
+      {
+       "who": "shooter",
+       "x": 520,
+       "y": 1290,
+       "pose": "cheer",
+       "z": 0.95
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       -80,
+       1.45
+      ],
+      "to": [
+       10,
+       -90,
+       1.52
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "shoot",
+     "set": {
+      "sweep": "#8a78b8",
+      "wall": "#22203a",
+      "camera": false
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       10,
+       -10,
+       1.05
+      ],
+      "shake": 1
+     },
+     "dim": 0.45,
+     "card": {
+      "type": "lesson",
+      "key": [
+       "plan"
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "p",
+        "x": 170,
+        "w": 680,
+        "sign": "Photographer",
+        "trade": "photo",
+        "awning": "#8a63d2",
+        "facade": "#5a5078",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       30,
+       70,
+       1.12
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "p",
+        "x": 170,
+        "w": 680,
+        "sign": "Photographer",
+        "trade": "photo",
+        "awning": "#8a63d2",
+        "facade": "#5a5078",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -20,
+       60,
+       1.3
+      ],
+      "to": [
+       -10,
+       60,
+       1.36
+      ]
+     },
+     "label": {
+      "text": "one system",
+      "size": 54,
+      "at": "system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "p:lit"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "website",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "p",
+        "x": 170,
+        "w": 680,
+        "sign": "Photographer",
+        "trade": "photo",
+        "awning": "#8a63d2",
+        "facade": "#5a5078",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       460,
+       1.6
+      ],
+      "to": [
+       10,
+       460,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "website",
+      "title": "Photographer",
+      "trade": "photo",
+      "cta": "Book",
+      "accent": "#8a63d2",
+      "heroBg": "#cbb8ee"
+     },
+     "label": {
+      "text": "a website",
+      "size": 54
+     }
+    },
+    {
+     "at": "customers",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "p",
+        "x": 170,
+        "w": 680,
+        "sign": "Photographer",
+        "trade": "photo",
+        "awning": "#8a63d2",
+        "facade": "#5a5078",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       460,
+       1.64
+      ],
+      "to": [
+       20,
+       460,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "booking",
+      "finger": false,
+      "openEv": "openT",
+      "title": "Photographer",
+      "day": "Sunday",
+      "pick": "two",
+      "icon": "cal",
+      "accent": "#8a63d2",
+      "dayIndex": 4
+     },
+     "label": {
+      "text": "customers book your real open times",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "openT"
+      },
+      {
+       "at": "times",
+       "do": "pick"
+      }
+     ]
+    },
+    {
+     "at": "pay",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "p",
+        "x": 170,
+        "w": 680,
+        "sign": "Photographer",
+        "trade": "photo",
+        "awning": "#8a63d2",
+        "facade": "#5a5078",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       20,
+       460,
+       1.68
+      ],
+      "to": [
+       30,
+       460,
+       1.72
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "booking",
+      "finger": false,
+      "picked": true,
+      "title": "Photographer",
+      "day": "Sunday",
+      "pick": "two",
+      "icon": "cal",
+      "accent": "#8a63d2",
+      "dayIndex": 4
+     },
+     "label": {
+      "text": "pay in full or leave a deposit",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "deposit",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "money",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 71,
+      "shops": [
+       {
+        "id": "p",
+        "x": 170,
+        "w": 680,
+        "sign": "Photographer",
+        "trade": "photo",
+        "awning": "#8a63d2",
+        "facade": "#5a5078",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       30,
+       460,
+       1.72
+      ],
+      "to": [
+       40,
+       460,
+       1.76
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "lock",
+      "wall1": "#2a2448",
+      "wall2": "#cf8fb0",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "check",
+        "title": "deposit",
+        "sub": "to your account",
+        "color": "#23a26b"
+       }
+      ]
+     },
+     "label": {
+      "text": "straight to your account",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "straight",
+       "do": "n1"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "set": {
+      "tod": "night",
+      "horizon": 1480,
+      "moonX": 780,
+      "moonY": 360,
+      "seed": 71,
+      "tint": "#8a63d2"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    }
+   ]
+  }
+ ]
+}

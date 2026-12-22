@@ -1,0 +1,1045 @@
+{
+ "episode": "ah-tailor-cello-zipper",
+ "accent": "#1f8a66",
+ "handheld": 2,
+ "cast": {
+  "nadia": {
+   "seed": 131,
+   "hair": "bun",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#1f7a5a",
+   "bottom": "#1f7a5a",
+   "gown": true
+  },
+  "shut": {
+   "seed": 131,
+   "hair": "bun",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#1f7a5a",
+   "bottom": "#1f7a5a",
+   "gown": true,
+   "zip": "closed"
+  },
+  "torn": {
+   "seed": 131,
+   "hair": "bun",
+   "skin": 3,
+   "hairCol": 0,
+   "top": "#1f7a5a",
+   "bottom": "#1f7a5a",
+   "gown": true,
+   "zip": "open"
+  },
+  "tail": {
+   "seed": 132,
+   "hair": "short",
+   "skin": 1,
+   "hairCol": 6,
+   "top": "#7a4a6a",
+   "bottom": "#2a3150"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "12:48",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:On",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "She"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#3a2438",
+       "#d9a090",
+       "#f0dcd2"
+      ],
+      "blanket": "#c98a4a",
+      "lamp": "on",
+      "cello": 235
+     },
+     "people": [
+      {
+       "who": "shut",
+       "x": 560,
+       "y": 1420,
+       "pose": "back",
+       "z": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       20,
+       1.15
+      ],
+      "to": [
+       20,
+       -20,
+       1.3
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "breaks",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#3a2438",
+       "#d9a090",
+       "#f0dcd2"
+      ],
+      "blanket": "#c98a4a",
+      "lamp": "on",
+      "cello": 235
+     },
+     "people": [
+      {
+       "who": "torn",
+       "x": 560,
+       "y": 1420,
+       "pose": "back",
+       "z": 1.08,
+       "react": "breaks"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       10,
+       1.7
+      ],
+      "to": [
+       20,
+       0,
+       1.9
+      ]
+     },
+     "events": [
+      {
+       "at": "breaks",
+       "do": "kick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "stage",
+     "set": {
+      "cello": 480
+     },
+     "people": [
+      {
+       "who": "nadia",
+       "x": 480,
+       "y": 1310,
+       "pose": "cello",
+       "z": 1.0
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       0,
+       20,
+       1.08
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.35
+     }
+    },
+    {
+     "at": "owns",
+     "place": "pins",
+     "set": {},
+     "cam": {
+      "from": [
+       0,
+       0,
+       1.0
+      ],
+      "to": [
+       10,
+       20,
+       1.14
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#3a2438",
+       "#d9a090",
+       "#f0dcd2"
+      ],
+      "blanket": "#c98a4a",
+      "lamp": "on",
+      "cello": 235
+     },
+     "people": [
+      {
+       "who": "nadia",
+       "x": 560,
+       "y": 1420,
+       "pose": "phone",
+       "z": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -20,
+       1.4
+      ],
+      "to": [
+       30,
+       -30,
+       1.46
+      ]
+     },
+     "insert": {
+      "screen": "website",
+      "title": "Tailor",
+      "trade": "tailor",
+      "cta": "Book",
+      "accent": "#1f8a66",
+      "heroBg": "#c9e2d6",
+      "chatLabel": "chat",
+      "hand": "nadia"
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "chat"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "types",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#3a2438",
+       "#d9a090",
+       "#f0dcd2"
+      ],
+      "blanket": "#c98a4a",
+      "lamp": "on",
+      "cello": 235
+     },
+     "people": [
+      {
+       "who": "nadia",
+       "x": 560,
+       "y": 1420,
+       "pose": "typing",
+       "z": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -30,
+       1.46
+      ],
+      "to": [
+       40,
+       -30,
+       1.52
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Tailor",
+      "accent": "#1f8a66",
+      "hand": "nadia",
+      "draft": {
+       "ev": "draft",
+       "send": "m1",
+       "text": "can you replace a zipper by Friday?"
+      },
+      "msgs": [
+       {
+        "ev": "m1",
+        "who": "me",
+        "text": "can you replace a zipper by Friday?"
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "can",
+       "do": "draft"
+      },
+      {
+       "at": "Friday^end",
+       "do": "m1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#3a2438",
+       "#d9a090",
+       "#f0dcd2"
+      ],
+      "blanket": "#c98a4a",
+      "lamp": "on",
+      "cello": 235
+     },
+     "people": [
+      {
+       "who": "nadia",
+       "x": 560,
+       "y": 1420,
+       "pose": "phone",
+       "z": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -30,
+       1.52
+      ],
+      "to": [
+       50,
+       -30,
+       1.58
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Tailor",
+      "accent": "#1f8a66",
+      "hand": "nadia",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "can you replace a zipper by Friday?"
+       },
+       {
+        "ev": "m2",
+        "typingEv": "typing",
+        "who": "them",
+        "text": "Yes. A zipper takes two days."
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "answers",
+       "do": "typing"
+      },
+      {
+       "at": "Yes",
+       "do": "m2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#3a2438",
+       "#d9a090",
+       "#f0dcd2"
+      ],
+      "blanket": "#c98a4a",
+      "lamp": "on",
+      "cello": 235
+     },
+     "people": [
+      {
+       "who": "nadia",
+       "x": 560,
+       "y": 1420,
+       "pose": "phone",
+       "z": 1.08
+      }
+     ],
+     "cam": {
+      "from": [
+       50,
+       -30,
+       1.58
+      ],
+      "to": [
+       60,
+       -30,
+       1.62
+      ]
+     },
+     "insert": {
+      "screen": "chat",
+      "title": "Tailor",
+      "accent": "#1f8a66",
+      "hand": "nadia",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "can you replace a zipper by Friday?"
+       },
+       {
+        "who": "them",
+        "text": "Yes. A zipper takes two days."
+       },
+       {
+        "ev": "card",
+        "kind": "slots",
+        "day": "Wednesday",
+        "pick": "nine",
+        "pickEv": "pick",
+        "tapEv": "tap",
+        "bookedEv": "booked",
+        "tapFinger": true
+       }
+      ]
+     },
+     "events": [
+      {
+       "at": "Wednesday",
+       "do": "card"
+      },
+      {
+       "at": "nine",
+       "do": "pick"
+      },
+      {
+       "at": "takes",
+       "do": "tap"
+      },
+      {
+       "at": "Booked",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "Now",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#3a2438",
+       "#d9a090",
+       "#f0dcd2"
+      ],
+      "blanket": "#c98a4a",
+      "lamp": "off",
+      "cello": null,
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "nadia",
+       "x": 250,
+       "y": 958,
+       "pose": "asleep"
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       60,
+       1.2
+      ],
+      "to": [
+       -70,
+       60,
+       1.28
+      ],
+      "ease": "sine"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "stage",
+     "set": {
+      "cello": 480
+     },
+     "people": [
+      {
+       "who": "nadia",
+       "x": 480,
+       "y": 1310,
+       "pose": "cello",
+       "z": 1.0,
+       "eyes": "closed"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -20,
+       1.35
+      ],
+      "to": [
+       0,
+       40,
+       1.0
+      ],
+      "ease": "inOut"
+     },
+     "in": {
+      "type": "tilt",
+      "dir": -1,
+      "dur": 0.7,
+      "wiperColor": "#3a1420"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "stage",
+     "set": {
+      "cello": 480
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       10,
+       10,
+       1.05
+      ],
+      "shake": 1
+     },
+     "dim": 0.6,
+     "card": {
+      "type": "lesson",
+      "key": [
+       "answer"
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "rain": true,
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 93,
+      "shops": [
+       {
+        "id": "t",
+        "x": 170,
+        "w": 680,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#1f8a66",
+        "facade": "#6a4a4a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       30,
+       70,
+       1.12
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "rain": true,
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 93,
+      "shops": [
+       {
+        "id": "t",
+        "x": 170,
+        "w": 680,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#1f8a66",
+        "facade": "#6a4a4a",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -20,
+       60,
+       1.3
+      ],
+      "to": [
+       -10,
+       60,
+       1.36
+      ]
+     },
+     "label": {
+      "text": "one system",
+      "size": 54,
+      "at": "system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "t:lit"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "AI",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "rain": true,
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 93,
+      "shops": [
+       {
+        "id": "t",
+        "x": 170,
+        "w": 680,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#1f8a66",
+        "facade": "#6a4a4a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       460,
+       1.6
+      ],
+      "to": [
+       10,
+       460,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "website",
+      "title": "Tailor",
+      "trade": "tailor",
+      "accent": "#1f8a66",
+      "heroBg": "#c9e2d6",
+      "chatLabel": "AI chat"
+     },
+     "label": {
+      "text": "an AI chat on your website",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "chat",
+       "do": "chat"
+      }
+     ]
+    },
+    {
+     "at": "answers#2",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "rain": true,
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 93,
+      "shops": [
+       {
+        "id": "t",
+        "x": 170,
+        "w": 680,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#1f8a66",
+        "facade": "#6a4a4a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       460,
+       1.64
+      ],
+      "to": [
+       20,
+       460,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "chat",
+      "title": "Tailor",
+      "accent": "#1f8a66",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "can you replace a zipper by Friday?"
+       },
+       {
+        "ev": "m2",
+        "who": "them",
+        "text": "Yes. A zipper takes two days."
+       }
+      ]
+     },
+     "label": {
+      "text": "answers from your own information",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "own",
+       "do": "m2"
+      }
+     ]
+    },
+    {
+     "at": "takes",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "rain": true,
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 93,
+      "shops": [
+       {
+        "id": "t",
+        "x": 170,
+        "w": 680,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#1f8a66",
+        "facade": "#6a4a4a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       20,
+       460,
+       1.68
+      ],
+      "to": [
+       30,
+       460,
+       1.72
+      ]
+     },
+     "todKeys": [
+      {
+       "at": "day",
+       "tod": "day",
+       "dur": 0.4
+      },
+      {
+       "at": "night",
+       "tod": "night",
+       "dur": 0.5
+      }
+     ],
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "chat",
+      "title": "Tailor",
+      "accent": "#1f8a66",
+      "msgs": [
+       {
+        "who": "me",
+        "text": "can you replace a zipper by Friday?"
+       },
+       {
+        "who": "them",
+        "text": "Yes. A zipper takes two days."
+       },
+       {
+        "ev": null,
+        "kind": "slots",
+        "day": "Wednesday",
+        "pick": "nine",
+        "pickEv": "pick",
+        "tapEv": "tap",
+        "bookedEv": "booked",
+        "tapFinger": false
+       }
+      ]
+     },
+     "label": {
+      "text": "takes bookings day and night",
+      "size": 50
+     },
+     "events": [
+      {
+       "at": "bookings",
+       "do": "pick"
+      },
+      {
+       "at": "day",
+       "do": "booked"
+      }
+     ]
+    },
+    {
+     "at": "saves",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "rain": true,
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 93,
+      "shops": [
+       {
+        "id": "t",
+        "x": 170,
+        "w": 680,
+        "sign": "Tailor",
+        "trade": "tailor",
+        "awning": "#1f8a66",
+        "facade": "#6a4a4a",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         0
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       30,
+       460,
+       1.72
+      ],
+      "to": [
+       40,
+       460,
+       1.76
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "customers",
+      "title": "every customer",
+      "accent": "#1f8a66",
+      "rows": [
+       {
+        "icon": "user",
+        "ev": "r1",
+        "isNew": true
+       }
+      ],
+      "old": 3
+     },
+     "label": {
+      "text": "saves every customer",
+      "size": 54
+     },
+     "events": [
+      {
+       "at": "every",
+       "do": "r1"
+      }
+     ]
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "set": {
+      "tod": "night",
+      "horizon": 1480,
+      "moonX": 300,
+      "moonY": 380,
+      "seed": 93,
+      "tint": "#1f8a66"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    }
+   ]
+  }
+ ]
+}

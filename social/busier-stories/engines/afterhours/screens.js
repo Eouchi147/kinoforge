@@ -691,6 +691,20 @@ function website(S, o, k) {
     c.strokeStyle = acc; c.lineWidth = 13; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(-120, -76); c.lineTo(-42, -166); c.lineTo(76, -166); c.lineTo(-8, -76); c.closePath(); c.stroke();
     c.beginPath(); c.moveTo(-42, -166); c.lineTo(-8, -76); c.moveTo(76, -166); c.lineTo(120, -76); c.moveTo(76, -166); c.lineTo(66, -198); c.stroke();
     fillRR(-82, -200, 64, 14, 7, '#2b2f3c'); line(-42, -166, -50, -190, '#2b2f3c', 8); line(48, -200, 92, -200, '#2b2f3c', 9); c.restore();
+  } else if (o.trade === 'barber') {
+    // set 16: a pole, a comb and scissors
+    fillRR(SW * 0.2, 186, 60, 236, 28, '#fbf6ec'); c.save(); rr(SW * 0.2 + 8, 210, 44, 188, 8); c.clip(); for (let k = -2; k < 8; k++) { const y0 = 210 + k * 40 + (t * 30) % 40; poly([SW * 0.2 + 8, y0, SW * 0.2 + 52, y0 - 26, SW * 0.2 + 52, y0 - 8, SW * 0.2 + 8, y0 + 18], k % 2 ? '#c8453a' : '#3d64b5'); } c.restore();
+    icon('scissors', SW * 0.62, 280, 150, '#fbf6ec'); fillRR(SW * 0.42, 392, 220, 18, 6, '#22314f'); for (let i = 0; i < 14; i++) fillRR(SW * 0.42 + 6 + i * 15, 406, 7, 26, 2, '#22314f');
+  } else if (o.trade === 'flowers') {
+    for (let b = 0; b < 3; b++) { const x = 100 + b * 126; for (let i = 0; i < 6; i++) { const a = i * 1.05 + b, r = i ? 34 : 0; for (let q = 0; q < 5; q++) circle(x + Math.cos(a) * r + Math.cos(q * 1.256) * 13, 260 + Math.sin(a) * r + Math.sin(q * 1.256) * 13, 11, ['#e86a8a', '#f2b134', '#b9a6f0', '#d9483b', '#fbf6ec'][(i + b) % 5]); circle(x + Math.cos(a) * r, 260 + Math.sin(a) * r, 8, '#f6d36b'); } poly([x - 38, 312, x + 38, 312, x + 16, 424, x - 16, 424], '#fbf6ec'); }
+  } else if (o.trade === 'photo') {
+    fillRR(SW / 2 - 130, 230, 260, 176, 26, '#22283a'); fillRR(SW / 2 - 46, 200, 92, 44, 12, '#22283a'); circle(SW / 2, 318, 68, '#5b6472'); circle(SW / 2, 318, 46, '#a9d3e6'); circle(SW / 2 - 14, 302, 14, '#ffffff'); circle(SW / 2 + 98, 256, 12, '#e0483d');
+  } else if (o.trade === 'detailer') {
+    c.save(); c.translate(SW / 2, 410); c.scale(0.62, 0.62); c.fillStyle = acc; c.beginPath(); c.moveTo(-300, -40); c.lineTo(-300, -130); c.quadraticCurveTo(-292, -176, -236, -184); c.lineTo(-156, -272); c.quadraticCurveTo(-136, -294, -104, -294); c.lineTo(108, -294); c.quadraticCurveTo(140, -294, 166, -268); c.lineTo(238, -184); c.quadraticCurveTo(306, -172, 306, -112); c.lineTo(306, -40); c.closePath(); c.fill(); poly([-140, -264, -22, -264, -22, -186, -208, -186], '#dff0f7'); poly([4, -264, 110, -264, 186, -186, 4, -186], '#dff0f7'); for (const wx of [-184, 192]) { circle(wx, -32, 56, '#1b1b22'); circle(wx, -32, 23, '#cfd6dc'); } c.restore();
+    for (let i = 0; i < 7; i++) { const k = 0.6 + 0.4 * Math.sin(t * 2 + i); circle(70 + i * 56, 214 + (i % 3) * 26, 12 + (i % 3) * 6, rgba('#ffffff', 0.7 * k)); }
+  } else if (o.trade === 'tailor') {
+    line(SW / 2, 430, SW / 2, 380, '#7a5a44', 10); poly([SW / 2 - 60, 380, SW / 2 - 74, 240, SW / 2 - 34, 200, SW / 2 + 34, 200, SW / 2 + 74, 240, SW / 2 + 60, 380], '#fbf6ec'); circle(SW / 2, 186, 13, '#b9a98c'); c.strokeStyle = '#e2ad4b'; c.lineWidth = 9; c.beginPath(); c.moveTo(SW / 2 - 40, 204); c.quadraticCurveTo(SW / 2 - 8, 300, SW / 2 - 56, 372); c.stroke();
+    for (let i = 0; i < 4; i++) { const x = i < 2 ? 60 + i * 60 : SW - 140 + (i - 2) * 60; fillRR(x, 340, 40, 70, 6, ['#d9624a', '#3f8a96', '#e2ad4b', '#c8507a'][i]); fillRR(x - 6, 332, 52, 10, 4, '#d9cbb4'); fillRR(x - 6, 408, 52, 10, 4, '#d9cbb4'); }
   } else if (o.trade === 'sandwich') {
     for (let i = 0; i < 3; i++) { const x = 90 + i * 130; c.fillStyle = '#e6b866'; ellipse(x, 300, 56, 26); c.fill(); c.fillStyle = '#7bbf6a'; ellipse(x, 312, 58, 8); c.fill(); c.fillStyle = '#d9624a'; ellipse(x, 322, 54, 7); c.fill(); c.fillStyle = '#d9a54f'; ellipse(x, 336, 56, 14); c.fill(); }
   }
@@ -786,9 +800,36 @@ function profile(S, o, k) {
   c.fillStyle = UI.bg; c.fillRect(0, 0, SW, SH); statusBar(false);
   fillRR(24, 90, SW - 48, 300, 26, o.heroBg || '#d6e4ec');
   text(o.title || '', 34, 460, { size: 44, weight: 700, color: UI.ink });
+  if (o.facts) { profileFacts(S, o); return; }
   bars(34, 490, [260, 200], 14, 16, '#dcd8ce');
   const btn = ['phone', 'pin', 'globe'];
   btn.forEach((b, i) => { circle(90 + i * 130, 640, 44, rgba(o.accent || UI.blue, 0.14)); icon(b, 90 + i * 130, 640, 36, o.accent || UI.blue); });
+}
+
+// profile with `facts: true` (set 16): `photos: true` three bouquets in the header (else a grey box with a cross), `hoursText`
+// the hours in words (else a dashed blank with a cross); events `photos`, `hours` bring each one in, `miss` shakes the gap
+function profileFacts(S, o) {
+  const pT = o.shown ? 9 : S.since('photos'), hT = o.shown ? 9 : S.since('hours'), mT = S.since('miss'), acc = o.accent || UI.blue, sx = Math.sin(mT * 50) * 9 * (mT >= 0 ? Math.exp(-mT * 6) : 0);
+  const cross = (x, y, r) => { circle(x, y, r + 12, UI.red); line(x - r * 0.5, y - r * 0.5, x + r * 0.5, y + r * 0.5, '#ffffff', 8); line(x + r * 0.5, y - r * 0.5, x - r * 0.5, y + r * 0.5, '#ffffff', 8); };
+  if (o.photos) { const k = pop(pT); if (pT >= 0) for (let i = 0; i < 3; i++) { const x = 40 + i * ((SW - 80) / 3), w = (SW - 80) / 3 - 10; c.save(); c.translate(x + w / 2, 240); c.scale(k, k); fillRR(-w / 2, -130, w, 260, 18, ['#fbe3df', '#e3eef7', '#f7edcf'][i]); for (let j = 0; j < 7; j++) { const a = j * 0.9 + i, r = j ? 36 : 0; for (let q = 0; q < 5; q++) circle(Math.cos(a) * r + Math.cos(q * 1.256) * 13, -34 + Math.sin(a) * r + Math.sin(q * 1.256) * 13, 11, ['#e86a8a', '#f2b134', '#b9a6f0', '#d9483b', '#ff8a5c'][(j + i) % 5]); circle(Math.cos(a) * r, -34 + Math.sin(a) * r, 8, '#f6d36b'); } poly([-38, 12, 38, 12, 14, 104, -14, 104], '#cdb58a'); c.restore(); } }
+  else { c.save(); c.translate(o.missing === 'photos' ? sx : 0, 0); c.strokeStyle = '#b9b4a8'; c.lineWidth = 5; c.setLineDash([16, 12]); rr(44, 110, SW - 88, 260, 20); c.stroke(); c.setLineDash([]); if (o.missing === 'photos') cross(SW / 2, 240, 34); else { circle(SW * 0.3, 210, 26, '#ffffff'); poly([70, 350, SW * 0.36, 230, SW * 0.55, 310, SW * 0.7, 250, SW - 70, 350], '#ffffff'); } c.restore(); }
+  bars(34, 490, [220], 14, 16, '#dcd8ce');
+  c.save(); c.translate(o.missing === 'hours' ? sx : 0, 0); fillRR(24, 548, SW - 48, 120, 24, '#ffffff'); c.strokeStyle = UI.line; c.lineWidth = 2; rr(24, 548, SW - 48, 120, 24); c.stroke(); circle(82, 608, 32, rgba(acc, 0.14)); c.strokeStyle = acc; c.lineWidth = 5; c.beginPath(); c.arc(82, 608, 18, 0, TAU); c.stroke(); line(82, 608, 82, 596, acc, 5); line(82, 608, 91, 612, acc, 5);
+  if (o.hoursText) { if (hT >= 0) { const k = pop(hT); c.save(); c.translate(134, 608); c.scale(k, k); text(o.hoursText, 0, 14, { size: 40, weight: 700, color: '#23a26b' }); c.restore(); } }
+  else if (o.missing === 'hours') { for (let i = 0; i < 6; i++) fillRR(136 + i * 36, 602, 20, 10, 5, '#b9b4a8'); cross(SW - 80, 608, 24); } else bars(136, 594, [170], 14, 12, '#dcd8ce');
+  c.restore();
+  ['phone', 'pin', 'globe'].forEach((b, i) => { circle(90 + i * 130, 760, 44, rgba(acc, 0.14)); icon(b, 90 + i * 130, 760, 36, acc); });
+}
+
+// video (set 16): a how-to video playing: somebody trims a neat head of hair with one easy snip; no words
+function video(S, o) {
+  const t = S.t; c.fillStyle = '#0f1118'; c.fillRect(0, 0, SW, SH); statusBar(true);
+  fillRR(0, 150, SW, 470, 0, o.bg || '#e2ad4b'); c.save(); c.beginPath(); c.rect(0, 150, SW, 470); c.clip();
+  fillRR(SW / 2 - 130, 520, 260, 200, 70, '#fbf6ec'); fillRR(SW / 2 - 30, 470, 60, 80, 20, '#c98f6a'); ellipse(SW / 2, 400, 82, 92, '#dba583'); c.fillStyle = '#22160f'; c.beginPath(); c.arc(SW / 2, 384, 90, Math.PI, 0); c.quadraticCurveTo(SW / 2 + 40, 350, SW / 2 - 90, 384); c.fill();
+  for (const d of [-28, 28]) circle(SW / 2 + d, 406, 7, '#22160f'); c.strokeStyle = '#6b3028'; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.arc(SW / 2, 428, 26, 0.3, Math.PI - 0.3); c.stroke();
+  c.save(); c.translate(SW / 2 + 118, 330 + Math.sin(t * 3) * 12); c.rotate(-1.2 + Math.sin(t * 8) * 0.08); icon('scissors', 0, 0, 90, '#c8453a'); c.restore(); c.restore();
+  const k = (0.2 + t * 0.03) % 1; fillRR(24, 650, SW - 48, 12, 6, '#3a3f50'); fillRR(24, 650, (SW - 48) * k, 12, 6, '#e0483d'); circle(24 + (SW - 48) * k, 656, 14, '#e0483d');
+  circle(SW / 2, 740, 48, '#ffffff'); fillRR(SW / 2 - 18, 720, 12, 40, 3, '#0f1118'); fillRR(SW / 2 + 6, 720, 12, 40, 3, '#0f1118'); bars(34, 840, [SW - 160, SW - 240], 16, 18, '#3a3f50');
 }
 
 // ---- owner tools (set 6): hours, invoice, customers, review, report, scan, list, locked
@@ -992,7 +1033,7 @@ function money(S, o, k) {
     fillRR(44, y + 112, SW - 88, 26, 13, '#ece8df'); if (g > 0) fillRR(44, y + 112, (SW - 88) * len * g, 26, 13, col);
   });
 }
-export const SCREENS = { money, transcript, search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile, hours, invoice, customers, review, report, scan, list, locked };
+export const SCREENS = { video, money, transcript, search, call, ai, chat, booking, form, order, urgent, email, calendar, lock, website, menu, profile, hours, invoice, customers, review, report, scan, list, locked };
 
 // ------------------------------------------------------------------ the phone body and the hand holding it
 export function phoneBody(draw, o) {

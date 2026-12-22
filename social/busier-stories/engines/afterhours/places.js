@@ -6,6 +6,7 @@ import {
   c, TAU, clamp, lerp, mix, rgba, shade, rr, fillRR, poly, circle, ellipse, line, vgrad, softShadow, glow, beam,
   text, tw, bars, rng, noise1, wob, spring, E, P as prog, FONT,
 } from './core.js';
+import { trunk, fridge, tableplace, shoot, barbershop, stage, pins, buriedDrive, carDoor, cello } from './january.js';
 
 // colour by time of day: night, dawn, day
 export function tc(n, d, y, tod) {
@@ -230,6 +231,10 @@ function bathroom(P, wall, floorY) {
     // towel on a hook
     circle(mx + 230, 600, 9, '#8d97a3'); fillRR(mx + 190, 600, 80, 220, 14, s.towel || '#d65f86'); c.fillStyle = rgba('#ffffff', 0.18); c.fillRect(mx + 190, 760, 80, 14);
   });
+  if (s.stall === false) { // set 16: only the mirror and the vanity; `clips: true` leaves hair on the floor
+    if (s.clips) P.layer(0.99, () => { const r = rng(14); c.lineCap = 'round'; for (let i = 0; i < 22; i++) { const x = (s.clipsX ?? 480) + (r() - 0.5) * 420, y = 1290 + r() * 90, a = r() * 6; c.strokeStyle = s.hair || '#46291c'; c.lineWidth = 7; c.beginPath(); c.arc(x, y, 14 + r() * 10, a, a + 1.9); c.stroke(); } });
+    return;
+  }
   // the shower stall (z 0.94): tiled back, a pipe and head, the curtain pulled to the left, the water
   const sx = 120, sw = 420;
   P.layer(0.94, () => {
@@ -453,6 +458,7 @@ function kitchen(P, wall, floorY) {
 }
 
 function bedroom(P, wall, floorY) {
+  if (P.set.cello) P.layer(1.05, () => { softShadow(P.set.cello, floorY + 100, 110, 14, 0.35); cello(P.set.cello, floorY + 100, 0.92, { tilt: 0.1 }); }); // set 16: a cello standing by the bed
   const s = P.set, tod = P.tod, t = P.t, S = P.S;
   const blanket = s.blanket || '#e9a7a0';
   const lampOn = s.lamp === 'on' ? 1 : 0;
@@ -605,7 +611,10 @@ function study(P, wall, floorY) {
     // whiteboard
     fillRR(230, 330, 560, 380, 12, '#c9c3b8'); fillRR(244, 344, 532, 352, 6, '#fbf9f3');
     c.strokeStyle = ink; c.lineWidth = 6; c.lineCap = 'round'; c.lineJoin = 'round';
-    if (s.boardKind === 'calls') {
+    if (s.boardKind === 'family') {
+      // `boardKind: "family"` (set 16): a pinboard of family photos instead of sums
+      for (let i = 0; i < 6; i++) { const fx = 340 + (i % 3) * 190, fy = 432 + Math.floor(i / 3) * 176; c.save(); c.translate(fx, fy); c.scale(0.92, 0.92); c.rotate([-0.06, 0.04, -0.03, 0.05, -0.04, 0.07][i]); fillRR(-74, -76, 148, 160, 6, '#fbf6ec'); fillRR(-62, -64, 124, 112, 3, ['#cbb8ee', '#f0d9a8', '#bcd3df', '#e7c1c8', '#c9d9c0', '#f2c6a0'][i]); for (let k = 0; k < 2 + (i % 2); k++) { const hx = -26 + k * (i % 2 ? 26 : 50); circle(hx, -14, 15, ['#d9a077', '#bf845a', '#ebbd98'][(k + i) % 3]); fillRR(hx - 18, 2, 36, 46, 14, ['#cf5f8d', '#3f8a96', '#e07f3e', '#7262d4'][(k + i) % 4]); } circle(0, -74, 8, '#d9483b'); c.restore(); }
+    } else if (s.boardKind === 'calls') {
       // `boardKind: "calls"`: a call board instead of sums (an answering service): rows of a dot and two bars
       for (let i = 0; i < 5; i++) { const y = 392 + i * 58; circle(300, y + 10, 13, i === 1 ? (s.accent || '#e07a2f') : rgba(ink, 0.5)); bars(336, y, [150 + (i * 37) % 90], 20, 0, rgba(ink, 0.5)); bars(560, y, [110 + (i * 53) % 80], 20, 0, rgba(ink, 0.28)); }
     } else {
@@ -745,7 +754,7 @@ export function bicycle(x, y, sc, col, o = {}) {
   c.restore();
 }
 let P_t = 0;
-const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage', 'painter', 'detailer', 'windows', 'mover', 'photo', 'driving', 'tailor', 'nails', 'repair', 'bike', 'icecream'];
+const TRADE = ['plumber', 'salon', 'barber', 'sandwich', 'cafe', 'books', 'flowers', 'none', 'groomer', 'groomed', 'bakery', 'cleaner', 'roofer', 'electrician', 'landscaper', 'garage', 'painter', 'detailer', 'windows', 'mover', 'photo', 'driving', 'tailor', 'nails', 'repair', 'bike', 'icecream', 'snow'];
 export function street(P) {
   const s = P.set, tod = P.tod, t = P.t, S = P.S;
   const shops = s.shops || [];
@@ -868,6 +877,8 @@ export function street(P) {
   if (s.van) van(P, s.van);
   if (s.van2) van(P, { id: 'van2', ...s.van2 }); // a second van with its own events `van2:arrive`, `van2:leave`
   if (s.car) car(P, s.car);
+  if (s.drive) buriedDrive(P);  // set 16: a yard buried in snow, a truck with a blade clears it
+  if (s.cardoor) carDoor(P);    // set 16: the parked car's rear door opens and shuts
   // `junk: [{kind: "couch" "fridge", x, y, z, color, tilt}]`: things at the kerb on moving day (a fridge with `dolly: true` leans on a hand truck)
   for (const q of s.junk || []) P.layer(q.z ?? 0.99, () => { const x = q.x, y = q.y ?? 1640;
     if (q.kind === 'couch') { const col = q.color || '#8a6f8f', cc = tc(shade(col, -0.5), shade(col, -0.12), col, tod); softShadow(x, y + 4, 230, 16, 0.3);
@@ -1410,6 +1421,12 @@ function tradeProps(trade, x, y, w, h, lit, tod, t) {
     poly([x + w * 0.6, y + h - 120, x + w - 10, y + h - 120, x + w - 40, y + h - 60, x + w * 0.64, y + h - 60], col('#3f8a96'));
     circle(x + w * 0.7, y + h - 44, 18, col('#2b2b33')); line(x + w * 0.6, y + h - 120, x + w * 0.5, y + h - 160, col('#6a4a3a'), 8);
     fillRR(x, y + h - 26, w, 26, 0, col('#6a8a3a'));
+  } else if (trade === 'snow') {
+    // set 16: a snow blower, two shovels on the wall, a bag of salt
+    c.fillStyle = col('#cfdfea'); c.fillRect(x, y, w, h);
+    for (let i = 0; i < 2; i++) { const sx = x + 50 + i * 74; line(sx, y + 24, sx, y + 150, col('#a67c52'), 9); fillRR(sx - 28, y + 140, 56, 60, 8, col(i ? '#3f8a96' : '#d9483b')); }
+    const bx = x + w * 0.6, by = y + h - 24; fillRR(bx - 50, by - 74, 110, 60, 12, col('#e07f3e')); fillRR(bx - 84, by - 66, 44, 58, 6, col('#2b2f3c')); poly([bx - 62, by - 66, bx - 34, by - 66, bx - 48, by - 134, bx - 76, by - 128], col('#e07f3e')); line(bx + 50, by - 66, bx + 100, by - 128, col('#2b2f3c'), 9); circle(bx + 20, by - 12, 24, col('#1b1b22'));
+    fillRR(x + 24, y + h - 84, 66, 84, 12, col('#fbf6ec')); fillRR(x + 34, y + h - 60, 46, 26, 5, col('#3d7ad0'));
   } else if (trade === 'garage') {
     // a stack of tyres, a pegboard of spanners, a car on the lift in silhouette
     c.fillStyle = col('#d8dde2'); c.fillRect(x, y, w, h);
@@ -1825,7 +1842,7 @@ function boxes(P) {
 }
 // the flower shop: one flower, a bouquet lying on the counter (heads = how far it is made), buckets, the wall
 const PETAL = ['#e86a8a', '#f2b134', '#f6f0e6', '#b9a6f0', '#ff8a5c', '#d9483b'];
-function flower(x, y, r, colr, core = '#f6d36b') { for (let i = 0; i < 5; i++) circle(x + Math.cos(i * 1.2566 - 1.57) * r * 0.62, y + Math.sin(i * 1.2566 - 1.57) * r * 0.62, r * 0.52, colr); circle(x, y, r * 0.36, core); }
+export function flower(x, y, r, colr, core = '#f6d36b') { for (let i = 0; i < 5; i++) circle(x + Math.cos(i * 1.2566 - 1.57) * r * 0.62, y + Math.sin(i * 1.2566 - 1.57) * r * 0.62, r * 0.52, colr); circle(x, y, r * 0.36, core); }
 function bouquet(bx, by, heads, seed) {
   // lying on its side: paper cone to the right, stems to the left, heads fanned at the top
   c.save(); c.translate(bx, by - 10); c.rotate(-0.12); c.scale(1.3, 1.3);
@@ -1932,6 +1949,8 @@ function beach(P) {
   });
 }
 export function backdrop(P) {
+  // `plane: true` (set 16): an airliner climbing across the sky with its trail
+  if (P.set.plane) P.layer(0.35, () => { const t = P.t, k = Math.max(0, t - (P.set.planeAt ?? 0)) * (P.set.planeV ?? 150), x = -160 + k, y = (P.set.planeY ?? 620) - k * 0.2; c.save(); c.translate(x, y); c.rotate(-0.2); line(-620, 0, -70, 0, rgba('#ffffff', 0.35), 9); c.fillStyle = '#fbf6ec'; ellipse(0, 0, 84, 15); c.fill(); poly([-10, 4, 26, 4, -34, 66, -56, 66], '#dfe5ee'); poly([-10, -6, 18, -6, -30, -46, -46, -46], '#c9d2e0'); poly([-80, -4, -58, -6, -76, -48, -94, -48], '#e07f3e'); c.restore(); });
   const s = P.set, tod = P.tod;
   sky(P, { moonX: s.moonX ?? 760, moonY: s.moonY ?? 360, sunX: s.sunX, sunY: s.sunY });
   if (s.lake) { lake(P); return; }
@@ -1947,4 +1966,4 @@ export function backdrop(P) {
   });
 }
 
-export const PLACES = { room, street, counter, backdrop };
+export const PLACES = { room, street, counter, backdrop, trunk, fridge, table: tableplace, shoot, barbershop, stage, pins };

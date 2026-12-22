@@ -6,7 +6,7 @@ import { c, TAU, lerp, rng, mix, rgba, shade, circle, ellipse, rr, glow, softSha
 
 export const SKIN = ['#f5d3b8', '#ebbd98', '#d9a077', '#bf845a', '#9a6342', '#74462d', '#5a3522'];
 export const HAIR = ['#1b1411', '#2c1d16', '#46291c', '#6e4325', '#a8723d', '#d2a865', '#9b9aa2', '#3a2a40'];
-export const HAIR_STYLES = ['short', 'bob', 'bun', 'long', 'curly', 'ponytail', 'buzz', 'scarf', 'waves'];
+export const HAIR_STYLES = ['short', 'bob', 'bun', 'long', 'curly', 'ponytail', 'buzz', 'scarf', 'waves', 'patchy'];
 export const TOPS = ['#d9624a', '#3f8a96', '#e2ad4b', '#7262d4', '#2f9270', '#cf5f8d', '#3d64b5', '#efe7d8', '#e07f3e', '#5b8f4e'];
 export const BOTTOMS = ['#2a3150', '#3d2e29', '#4a5262', '#203049', '#6a4a3a', '#2f3b33'];
 
@@ -44,6 +44,8 @@ const POSES = {
   point: { b: [[-6, 80], [-4, 170]], f: [[70, 34], [140, 6]], head: -0.05, lean: 0, legs: 'stand' },
   sit: { b: [[6, 84], [52, 92]], f: [[30, 80], [-10, 90]], head: 0.22, lean: 0.03, legs: 'none', phone: 'f', two: true },
   rest: { b: [[-44, 70], [-84, 168]], f: [[44, 70], [84, 168]], head: -0.1, lean: -0.05, legs: 'none' },
+  cut: { b: [[-8, 82], [-2, 170]], f: [[78, 14], [22, -92]], head: 0.06, lean: 0, legs: 'stand' }, // cutting your own hair (look `tool: "scissors"`)
+  cello: { b: [[-66, 26], [22, -8]], f: [[64, 76], [104, 116]], head: 0.1, lean: 0, legs: 'none' }, // seated, playing (place `stage`)
   back: { b: [[-6, 80], [-4, 170]], f: [[8, 80], [10, 170]], head: 0, lean: 0, legs: 'stand', back: true },
   cheer: { b: [[-40, 50], [-30, -40]], f: [[60, 10], [70, -90]], head: -0.12, lean: -0.02, legs: 'stand' },
 };
@@ -53,6 +55,8 @@ function limb(x0, y0, x1, y1, x2, y2, w, col) {
   c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo(x1, y1, x2, y2);
   c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.lineJoin = 'round'; c.stroke();
 }
+
+const line2 = (a, b, x, y, col, w) => { c.beginPath(); c.moveTo(a, b); c.lineTo(x, y); c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.stroke(); };
 
 function hairBack(L, hx, hy, R) {
   c.fillStyle = L.hairCol;
@@ -88,6 +92,14 @@ function hairFront(L, hx, hy, R, turn) {
   if (s === 'scarf') {
     c.fillStyle = shade(L.scarf, -0.12);
     c.beginPath(); c.arc(hx, hy - R * 0.05, R * 1.2, Math.PI * 1.05, Math.PI * 1.95); c.arc(hx + turn * 0.4, hy + R * 0.05, R * 0.98, Math.PI * 1.95, Math.PI * 1.05, true); c.fill();
+    return;
+  }
+  if (s === 'patchy') {
+    // a haircut that went wrong: long tufts on one side, bare steps on the other (set 16)
+    c.fillStyle = rgba(L.hairCol, 0.45); c.beginPath(); c.arc(hx, hy, R * 1.02, Math.PI * 1.05, Math.PI * 1.95); c.quadraticCurveTo(hx, hy - R * 0.5, hx - R * 0.98, hy - R * 0.2); c.fill();
+    c.fillStyle = L.hairCol; c.beginPath(); c.arc(hx, hy, R * 1.1, Math.PI * 1.0, Math.PI * 1.52); c.lineTo(hx + R * 0.04, hy - R * 0.62); c.lineTo(hx - R * 0.2, hy - R * 0.44); c.lineTo(hx - R * 0.34, hy - R * 0.66); c.lineTo(hx - R * 0.62, hy - R * 0.2); c.lineTo(hx - R * 1.06, hy + R * 0.3); c.closePath(); c.fill();
+    for (const [a, r] of [[1.12, 0.26], [1.26, 0.32], [1.4, 0.24]]) circle(hx + Math.cos(a * Math.PI) * R * 1.06, hy + Math.sin(a * Math.PI) * R * 1.06, R * r, L.hairCol);
+    for (const [a, w] of [[1.62, 0.09], [1.76, 0.06], [1.86, 0.1]]) { c.beginPath(); c.arc(hx, hy, R * 1.12, Math.PI * a, Math.PI * (a + w)); c.arc(hx, hy, R * 0.8, Math.PI * (a + w), Math.PI * a, true); c.closePath(); c.fill(); }
     return;
   }
   if (s === 'buzz') {
@@ -153,6 +165,10 @@ function head(L, hx, hy, R, turn, o, back) {
   c.restore();
   face(L, hx, hy, R, turn, o);
   hairFront(L, hx, hy, R, turn);
+  if (L.hat) { // a knitted hat (set 16)
+    c.fillStyle = L.hat; c.beginPath(); c.arc(hx, hy - R * 0.2, R * 1.12, Math.PI, 0); c.closePath(); c.fill(); circle(hx, hy - R * 1.36, R * 0.24, shade(L.hat, 0.25));
+    rr(hx - R * 1.18, hy - R * 0.5, R * 2.36, R * 0.42, 12); c.fillStyle = shade(L.hat, -0.16); c.fill(); c.strokeStyle = rgba('#ffffff', 0.18); c.lineWidth = 4; for (let k = -4; k <= 4; k++) { c.beginPath(); c.moveTo(hx + k * R * 0.24, hy - R * 0.46); c.lineTo(hx + k * R * 0.24, hy - R * 0.14); c.stroke(); }
+  }
 }
 
 function phoneProp(x, y, ang, glowOn, t) {
@@ -205,6 +221,8 @@ export function figure(L, o) {
     limb(A[0], A[1], A[2], A[3], A[4], A[5], armW, sleeveB);
     circle(A[4], A[5], armW * 0.62, shade(L.skin, -0.1));
   }
+  // a floor-length gown (`gown: true` in the look): the skirt covers the legs; seated it is wider and shorter
+  if (L.gown) { const sit = o.pose === 'cello', hem = sit ? -10 : -12, wd = sit ? 176 : 128; c.fillStyle = shade(L.top, -0.06); c.beginPath(); c.moveTo(-50 * bw, hipY - 20); c.lineTo(50 * bw, hipY - 20); c.quadraticCurveTo(wd * (sit ? 1.05 : 0.7), hipY + (sit ? 40 : 110), wd, hem); c.quadraticCurveTo(0, hem + 26, -wd, hem); c.quadraticCurveTo(-wd * (sit ? 1.05 : 0.7), hipY + (sit ? 40 : 110), -50 * bw, hipY - 20); c.fill(); c.strokeStyle = rgba('#ffffff', 0.12); c.lineWidth = 7; for (const k of [-0.45, 0.1, 0.55]) { c.beginPath(); c.moveTo(k * 50, hipY + 20); c.quadraticCurveTo(k * wd * 0.7, hipY + 120, k * wd, hem - 4); c.stroke(); } }
   // torso
   c.fillStyle = L.top;
   c.beginPath();
@@ -219,6 +237,10 @@ export function figure(L, o) {
   c.save(); c.clip();
   c.fillStyle = rgba('#000000', 0.12); c.fillRect(hx0 - sw - 10, shY - 20, sw * 0.7, 240);
   c.fillStyle = rgba('#ffffff', 0.08); c.fillRect(hx0 + sw * 0.35, shY - 20, sw, 240);
+  if (L.zip && pose.back) { // the zipper down the back of a gown: 'closed', or 'open' with the back showing
+    const zx = hx0; if (L.zip === 'open') { c.fillStyle = L.skin; c.beginPath(); c.moveTo(zx - 34, shY - 12); c.quadraticCurveTo(zx - 20, shY + 90, zx, shY + 176); c.quadraticCurveTo(zx + 20, shY + 90, zx + 34, shY - 12); c.fill(); c.setLineDash([5, 5]); c.strokeStyle = '#f2e6c8'; c.lineWidth = 6; c.lineCap = 'butt'; for (const k of [-1, 1]) { c.beginPath(); c.moveTo(zx + k * 34, shY - 10); c.quadraticCurveTo(zx + k * 20, shY + 90, zx, shY + 176); c.stroke(); } c.setLineDash([]); rr(zx - 7, shY + 168, 14, 26, 5); c.fillStyle = '#f2e6c8'; c.fill(); }
+    else { c.setLineDash([5, 4]); c.strokeStyle = '#f2e6c8'; c.lineWidth = 6; c.lineCap = 'butt'; c.beginPath(); c.moveTo(zx, shY - 8); c.lineTo(zx, shY + 190); c.stroke(); c.setLineDash([]); rr(zx - 7, shY - 6, 14, 28, 5); c.fillStyle = '#f2e6c8'; c.fill(); }
+  }
   if (L.apron) { c.fillStyle = L.apron; rr(hx0 - sw * 0.62, shY + 60, sw * 1.24, 200, 18); c.fill(); }
   c.restore();
   // neck and head
@@ -240,6 +262,7 @@ export function figure(L, o) {
   if (pose.phone === 'f') phoneProp(B[4] + 6, B[5] - 26, -0.25, o.glow !== false, t);
   if (pose.phone === 'ear') phoneProp(B[4] + 4, B[5] + 8, 0.35, false, t);
   if (pose.two) circle(A[4], A[5], armW * 0.64, L.skin);
+  if (L.tool === 'scissors' && o.pose === 'cut') { c.save(); c.translate(B[4] - 6, B[5] - 10); c.rotate(-1.2); const sn = 0.16 + 0.16 * Math.abs(Math.sin(t * 7)); for (const k of [-1, 1]) { c.save(); c.rotate(k * sn); line2(0, 0, 62, 0, '#dfe6ec', 9); circle(-22, k * 6, 13, '#d9483b'); circle(-22, k * 6, 6, L.skin); c.restore(); } c.restore(); }
   if (o.held) o.held(B[4], B[5]);
   c.restore();
 }

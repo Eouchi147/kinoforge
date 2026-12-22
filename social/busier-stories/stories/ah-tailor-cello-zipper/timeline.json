@@ -1,0 +1,925 @@
+{
+ "duration": 53.209,
+ "words": [
+  {
+   "w": "At",
+   "start": 0.26,
+   "end": 0.44,
+   "beat": 0
+  },
+  {
+   "w": "12:48",
+   "start": 0.46,
+   "end": 1.105,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.125,
+   "end": 1.245,
+   "beat": 0
+  },
+  {
+   "w": "night,",
+   "start": 1.225,
+   "end": 1.74,
+   "beat": 0
+  },
+  {
+   "w": "Nadia",
+   "start": 1.76,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "tries",
+   "start": 2.3,
+   "end": 2.44,
+   "beat": 0
+  },
+  {
+   "w": "on",
+   "start": 2.46,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "her",
+   "start": 2.62,
+   "end": 2.76,
+   "beat": 0
+  },
+  {
+   "w": "concert",
+   "start": 2.78,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "dress",
+   "start": 3.18,
+   "end": 3.48,
+   "beat": 0
+  },
+  {
+   "w": "one",
+   "start": 3.5,
+   "end": 3.8,
+   "beat": 0
+  },
+  {
+   "w": "last",
+   "start": 3.82,
+   "end": 4.04,
+   "beat": 0
+  },
+  {
+   "w": "time.",
+   "start": 4.06,
+   "end": 4.53,
+   "beat": 0
+  },
+  {
+   "w": "The",
+   "start": 4.55,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "zipper",
+   "start": 4.7,
+   "end": 5.08,
+   "beat": 0
+  },
+  {
+   "w": "breaks.",
+   "start": 5.1,
+   "end": 5.76,
+   "beat": 0
+  },
+  {
+   "w": "On",
+   "start": 5.78,
+   "end": 5.97,
+   "beat": 1
+  },
+  {
+   "w": "Friday,",
+   "start": 5.99,
+   "end": 6.63,
+   "beat": 1
+  },
+  {
+   "w": "she",
+   "start": 6.65,
+   "end": 6.77,
+   "beat": 1
+  },
+  {
+   "w": "plays",
+   "start": 6.78,
+   "end": 7.0,
+   "beat": 1
+  },
+  {
+   "w": "the",
+   "start": 7.02,
+   "end": 7.16,
+   "beat": 1
+  },
+  {
+   "w": "cello",
+   "start": 7.18,
+   "end": 7.64,
+   "beat": 1
+  },
+  {
+   "w": "in",
+   "start": 7.66,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "front",
+   "start": 7.82,
+   "end": 8.05,
+   "beat": 1
+  },
+  {
+   "w": "of",
+   "start": 8.07,
+   "end": 8.2,
+   "beat": 1
+  },
+  {
+   "w": "four",
+   "start": 8.22,
+   "end": 8.37,
+   "beat": 1
+  },
+  {
+   "w": "hundred",
+   "start": 8.39,
+   "end": 8.68,
+   "beat": 1
+  },
+  {
+   "w": "people.",
+   "start": 8.7,
+   "end": 9.36,
+   "beat": 1
+  },
+  {
+   "w": "She",
+   "start": 9.38,
+   "end": 9.605,
+   "beat": 1
+  },
+  {
+   "w": "owns",
+   "start": 9.625,
+   "end": 9.925,
+   "beat": 1
+  },
+  {
+   "w": "two",
+   "start": 9.945,
+   "end": 10.165,
+   "beat": 1
+  },
+  {
+   "w": "safety",
+   "start": 10.185,
+   "end": 10.565,
+   "beat": 1
+  },
+  {
+   "w": "pins.",
+   "start": 10.585,
+   "end": 11.21,
+   "beat": 1
+  },
+  {
+   "w": "A",
+   "start": 11.23,
+   "end": 11.35,
+   "beat": 2
+  },
+  {
+   "w": "tailor's",
+   "start": 11.305,
+   "end": 11.765,
+   "beat": 2
+  },
+  {
+   "w": "website",
+   "start": 11.785,
+   "end": 12.18,
+   "beat": 2
+  },
+  {
+   "w": "has",
+   "start": 12.2,
+   "end": 12.325,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 12.345,
+   "end": 12.465,
+   "beat": 2
+  },
+  {
+   "w": "chat.",
+   "start": 12.425,
+   "end": 13.08,
+   "beat": 2
+  },
+  {
+   "w": "She",
+   "start": 13.1,
+   "end": 13.285,
+   "beat": 2
+  },
+  {
+   "w": "types:",
+   "start": 13.305,
+   "end": 14.09,
+   "beat": 2
+  },
+  {
+   "w": "can",
+   "start": 14.11,
+   "end": 14.23,
+   "beat": 2
+  },
+  {
+   "w": "you",
+   "start": 14.21,
+   "end": 14.33,
+   "beat": 2
+  },
+  {
+   "w": "replace",
+   "start": 14.345,
+   "end": 14.565,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 14.585,
+   "end": 14.725,
+   "beat": 2
+  },
+  {
+   "w": "zipper",
+   "start": 14.745,
+   "end": 15.125,
+   "beat": 2
+  },
+  {
+   "w": "by",
+   "start": 15.145,
+   "end": 15.285,
+   "beat": 2
+  },
+  {
+   "w": "Friday?",
+   "start": 15.305,
+   "end": 15.98,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 16.0,
+   "end": 16.12,
+   "beat": 3
+  },
+  {
+   "w": "chat",
+   "start": 16.105,
+   "end": 16.405,
+   "beat": 3
+  },
+  {
+   "w": "answers",
+   "start": 16.425,
+   "end": 16.725,
+   "beat": 3
+  },
+  {
+   "w": "from",
+   "start": 16.745,
+   "end": 16.885,
+   "beat": 3
+  },
+  {
+   "w": "the",
+   "start": 16.905,
+   "end": 17.025,
+   "beat": 3
+  },
+  {
+   "w": "tailor's",
+   "start": 17.005,
+   "end": 17.445,
+   "beat": 3
+  },
+  {
+   "w": "own",
+   "start": 17.465,
+   "end": 17.605,
+   "beat": 3
+  },
+  {
+   "w": "information.",
+   "start": 17.625,
+   "end": 18.67,
+   "beat": 3
+  },
+  {
+   "w": "Yes.",
+   "start": 18.69,
+   "end": 19.32,
+   "beat": 3
+  },
+  {
+   "w": "A",
+   "start": 19.34,
+   "end": 19.48,
+   "beat": 3
+  },
+  {
+   "w": "zipper",
+   "start": 19.5,
+   "end": 19.88,
+   "beat": 3
+  },
+  {
+   "w": "takes",
+   "start": 19.9,
+   "end": 20.12,
+   "beat": 3
+  },
+  {
+   "w": "two",
+   "start": 20.14,
+   "end": 20.36,
+   "beat": 3
+  },
+  {
+   "w": "days.",
+   "start": 20.38,
+   "end": 20.93,
+   "beat": 3
+  },
+  {
+   "w": "Wednesday",
+   "start": 20.95,
+   "end": 21.4,
+   "beat": 4
+  },
+  {
+   "w": "at",
+   "start": 21.42,
+   "end": 21.56,
+   "beat": 4
+  },
+  {
+   "w": "nine",
+   "start": 21.58,
+   "end": 21.88,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 21.9,
+   "end": 22.07,
+   "beat": 4
+  },
+  {
+   "w": "open.",
+   "start": 22.09,
+   "end": 22.53,
+   "beat": 4
+  },
+  {
+   "w": "She",
+   "start": 22.55,
+   "end": 22.76,
+   "beat": 4
+  },
+  {
+   "w": "takes",
+   "start": 22.78,
+   "end": 22.94,
+   "beat": 4
+  },
+  {
+   "w": "it.",
+   "start": 22.96,
+   "end": 23.31,
+   "beat": 4
+  },
+  {
+   "w": "Booked.",
+   "start": 23.33,
+   "end": 24.08,
+   "beat": 4
+  },
+  {
+   "w": "Now",
+   "start": 24.1,
+   "end": 24.36,
+   "beat": 4
+  },
+  {
+   "w": "she",
+   "start": 24.38,
+   "end": 24.52,
+   "beat": 4
+  },
+  {
+   "w": "can",
+   "start": 24.54,
+   "end": 24.68,
+   "beat": 4
+  },
+  {
+   "w": "sleep.",
+   "start": 24.7,
+   "end": 25.39,
+   "beat": 4
+  },
+  {
+   "w": "On",
+   "start": 25.41,
+   "end": 25.68,
+   "beat": 5
+  },
+  {
+   "w": "Friday,",
+   "start": 25.7,
+   "end": 26.45,
+   "beat": 5
+  },
+  {
+   "w": "four",
+   "start": 26.47,
+   "end": 26.75,
+   "beat": 5
+  },
+  {
+   "w": "hundred",
+   "start": 26.77,
+   "end": 27.04,
+   "beat": 5
+  },
+  {
+   "w": "people",
+   "start": 27.06,
+   "end": 27.28,
+   "beat": 5
+  },
+  {
+   "w": "listen",
+   "start": 27.3,
+   "end": 27.535,
+   "beat": 5
+  },
+  {
+   "w": "to",
+   "start": 27.555,
+   "end": 27.675,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 27.655,
+   "end": 27.775,
+   "beat": 5
+  },
+  {
+   "w": "cello.",
+   "start": 27.78,
+   "end": 28.5,
+   "beat": 5
+  },
+  {
+   "w": "Nobody",
+   "start": 28.52,
+   "end": 28.91,
+   "beat": 5
+  },
+  {
+   "w": "thinks",
+   "start": 28.93,
+   "end": 29.12,
+   "beat": 5
+  },
+  {
+   "w": "about",
+   "start": 29.14,
+   "end": 29.3,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 29.32,
+   "end": 29.52,
+   "beat": 5
+  },
+  {
+   "w": "zipper.",
+   "start": 29.54,
+   "end": 30.26,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 30.28,
+   "end": 30.4,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 30.42,
+   "end": 31.25,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 31.27,
+   "end": 31.39,
+   "beat": 6
+  },
+  {
+   "w": "worried",
+   "start": 31.38,
+   "end": 31.84,
+   "beat": 6
+  },
+  {
+   "w": "customer",
+   "start": 31.86,
+   "end": 32.48,
+   "beat": 6
+  },
+  {
+   "w": "does",
+   "start": 32.5,
+   "end": 32.72,
+   "beat": 6
+  },
+  {
+   "w": "not",
+   "start": 32.74,
+   "end": 32.88,
+   "beat": 6
+  },
+  {
+   "w": "want",
+   "start": 32.9,
+   "end": 33.12,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 33.14,
+   "end": 33.28,
+   "beat": 6
+  },
+  {
+   "w": "form.",
+   "start": 33.3,
+   "end": 33.93,
+   "beat": 6
+  },
+  {
+   "w": "She",
+   "start": 33.95,
+   "end": 34.16,
+   "beat": 6
+  },
+  {
+   "w": "wants",
+   "start": 34.18,
+   "end": 34.48,
+   "beat": 6
+  },
+  {
+   "w": "an",
+   "start": 34.5,
+   "end": 34.64,
+   "beat": 6
+  },
+  {
+   "w": "answer.",
+   "start": 34.66,
+   "end": 35.44,
+   "beat": 6
+  },
+  {
+   "w": "Who",
+   "start": 35.46,
+   "end": 35.76,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 35.78,
+   "end": 36.18,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 36.2,
+   "end": 36.32,
+   "beat": 7
+  },
+  {
+   "w": "customers",
+   "start": 36.34,
+   "end": 36.84,
+   "beat": 7
+  },
+  {
+   "w": "after",
+   "start": 36.86,
+   "end": 37.04,
+   "beat": 7
+  },
+  {
+   "w": "midnight?",
+   "start": 37.06,
+   "end": 37.96,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 37.98,
+   "end": 38.1,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 38.08,
+   "end": 38.2,
+   "beat": 7
+  },
+  {
+   "w": "tailor,",
+   "start": 38.18,
+   "end": 38.88,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 38.9,
+   "end": 39.52,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 39.54,
+   "end": 39.68,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 39.7,
+   "end": 40.08,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 40.1,
+   "end": 40.7,
+   "beat": 7
+  },
+  {
+   "w": "an",
+   "start": 40.72,
+   "end": 40.88,
+   "beat": 7
+  },
+  {
+   "w": "AI",
+   "start": 40.9,
+   "end": 41.28,
+   "beat": 7
+  },
+  {
+   "w": "chat",
+   "start": 41.3,
+   "end": 41.52,
+   "beat": 7
+  },
+  {
+   "w": "on",
+   "start": 41.54,
+   "end": 41.68,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 41.7,
+   "end": 41.82,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 41.82,
+   "end": 42.24,
+   "beat": 7
+  },
+  {
+   "w": "that",
+   "start": 42.26,
+   "end": 42.4,
+   "beat": 7
+  },
+  {
+   "w": "answers",
+   "start": 42.42,
+   "end": 42.8,
+   "beat": 7
+  },
+  {
+   "w": "from",
+   "start": 42.82,
+   "end": 42.96,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 42.98,
+   "end": 43.12,
+   "beat": 7
+  },
+  {
+   "w": "own",
+   "start": 43.14,
+   "end": 43.37,
+   "beat": 7
+  },
+  {
+   "w": "information,",
+   "start": 43.39,
+   "end": 44.16,
+   "beat": 7
+  },
+  {
+   "w": "takes",
+   "start": 44.18,
+   "end": 44.59,
+   "beat": 7
+  },
+  {
+   "w": "bookings",
+   "start": 44.61,
+   "end": 45.061,
+   "beat": 7
+  },
+  {
+   "w": "day",
+   "start": 45.081,
+   "end": 45.221,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.241,
+   "end": 45.381,
+   "beat": 7
+  },
+  {
+   "w": "night,",
+   "start": 45.401,
+   "end": 45.86,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 45.88,
+   "end": 46.021,
+   "beat": 7
+  },
+  {
+   "w": "saves",
+   "start": 46.041,
+   "end": 46.501,
+   "beat": 7
+  },
+  {
+   "w": "every",
+   "start": 46.521,
+   "end": 46.741,
+   "beat": 7
+  },
+  {
+   "w": "customer,",
+   "start": 46.761,
+   "end": 47.5,
+   "beat": 7
+  },
+  {
+   "w": "so",
+   "start": 47.52,
+   "end": 47.656,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 47.676,
+   "end": 47.796,
+   "beat": 7
+  },
+  {
+   "w": "can",
+   "start": 47.801,
+   "end": 47.941,
+   "beat": 7
+  },
+  {
+   "w": "follow",
+   "start": 47.961,
+   "end": 48.261,
+   "beat": 7
+  },
+  {
+   "w": "up.",
+   "start": 48.281,
+   "end": 48.72,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 48.74,
+   "end": 49.94,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 5.78
+  },
+  {
+   "i": 1,
+   "start": 5.78,
+   "word0": 16,
+   "v": {},
+   "end": 11.23
+  },
+  {
+   "i": 2,
+   "start": 11.23,
+   "word0": 33,
+   "v": {},
+   "end": 16.0
+  },
+  {
+   "i": 3,
+   "start": 16.0,
+   "word0": 48,
+   "v": {},
+   "end": 20.95
+  },
+  {
+   "i": 4,
+   "start": 20.95,
+   "word0": 62,
+   "v": {},
+   "end": 25.41
+  },
+  {
+   "i": 5,
+   "start": 25.41,
+   "word0": 75,
+   "v": {},
+   "end": 30.28
+  },
+  {
+   "i": 6,
+   "start": 30.28,
+   "word0": 89,
+   "v": {},
+   "end": 35.46
+  },
+  {
+   "i": 7,
+   "start": 35.46,
+   "word0": 103,
+   "v": {},
+   "end": 50.409
+  }
+ ],
+ "hook": "At 12:48 at night, Nadia tries on her concert dress one last time.",
+ "series": "After hours",
+ "title": "Two safety pins",
+ "end": {}
+}

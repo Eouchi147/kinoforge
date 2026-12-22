@@ -1,0 +1,1057 @@
+{
+ "episode": "ah-florist-anniversary",
+ "accent": "#d9527e",
+ "handheld": 2,
+ "cast": {
+  "andre": {
+   "seed": 141,
+   "hair": "short",
+   "skin": 5,
+   "hairCol": 0,
+   "top": "#7fa8c8",
+   "bottom": "#2a3150"
+  },
+  "wife": {
+   "seed": 142,
+   "hair": "waves",
+   "skin": 3,
+   "hairCol": 1,
+   "top": "#f2b8a0",
+   "bottom": "#3a2f4a"
+  },
+  "flo": {
+   "seed": 143,
+   "hair": "ponytail",
+   "skin": 0,
+   "hairCol": 3,
+   "top": "#efe7d8",
+   "bottom": "#3d2e29",
+   "apron": "#2f7a50"
+  }
+ },
+ "clock": [
+  {
+   "from0": true,
+   "text": "11:49",
+   "icon": "moon"
+  },
+  {
+   "at": "b1:His",
+   "hide": true
+  }
+ ],
+ "lesson": {
+  "breakBefore": [
+   "they"
+  ]
+ },
+ "beats": [
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1f2f52",
+       "#a8b0d0",
+       "#e0e4f0"
+      ],
+      "blanket": "#4f6fb0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "wife",
+       "x": 235,
+       "y": 950,
+       "pose": "asleep",
+       "z": 1.0
+      },
+      {
+       "who": "andre",
+       "x": 560,
+       "y": 1290,
+       "pose": "rest"
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       20,
+       1.15
+      ],
+      "to": [
+       120,
+       20,
+       1.3
+      ],
+      "ease": "sine"
+     },
+     "events": [
+      {
+       "at": "lights",
+       "do": "notify"
+      }
+     ]
+    },
+    {
+     "at": "anniversary",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1f2f52",
+       "#a8b0d0",
+       "#e0e4f0"
+      ],
+      "blanket": "#4f6fb0",
+      "sleeper": true,
+      "nightPhone": "lit"
+     },
+     "people": [
+      {
+       "who": "wife",
+       "x": 235,
+       "y": 950,
+       "pose": "asleep",
+       "z": 1.0
+      },
+      {
+       "who": "andre",
+       "x": 560,
+       "y": 1290,
+       "pose": "sit",
+       "mouth": "o"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -30,
+       1.4
+      ],
+      "to": [
+       30,
+       -40,
+       1.46
+      ]
+     },
+     "insert": {
+      "screen": "lock",
+      "wall1": "#1f2f52",
+      "wall2": "#d98aa8",
+      "notes": [
+       {
+        "ev": "n1",
+        "icon": "star",
+        "title": "anniversary",
+        "sub": "tomorrow",
+        "color": "#d9527e"
+       }
+      ],
+      "hand": "andre"
+     },
+     "events": [
+      {
+       "at": "anniversary",
+       "do": "n1",
+       "lead": -3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1f2f52",
+       "#a8b0d0",
+       "#e0e4f0"
+      ],
+      "blanket": "#4f6fb0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "wife",
+       "x": 235,
+       "y": 950,
+       "pose": "asleep",
+       "z": 1.0
+      },
+      {
+       "who": "andre",
+       "x": 560,
+       "y": 1290,
+       "pose": "sit",
+       "mouth": "none"
+      }
+     ],
+     "cam": {
+      "from": [
+       -240,
+       0,
+       1.5
+      ],
+      "to": [
+       -200,
+       0,
+       1.55
+      ],
+      "ease": "sine"
+     }
+    },
+    {
+     "at": "He",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1f2f52",
+       "#a8b0d0",
+       "#e0e4f0"
+      ],
+      "blanket": "#4f6fb0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "wife",
+       "x": 235,
+       "y": 950,
+       "pose": "asleep",
+       "z": 1.0
+      },
+      {
+       "who": "andre",
+       "x": 560,
+       "y": 1290,
+       "pose": "sit",
+       "mouth": "o"
+      }
+     ],
+     "cam": {
+      "from": [
+       10,
+       -90,
+       1.75
+      ],
+      "to": [
+       10,
+       -100,
+       1.85
+      ],
+      "shake": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1f2f52",
+       "#a8b0d0",
+       "#e0e4f0"
+      ],
+      "blanket": "#4f6fb0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "wife",
+       "x": 235,
+       "y": 950,
+       "pose": "asleep",
+       "z": 1.0
+      },
+      {
+       "who": "andre",
+       "x": 560,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       20,
+       -50,
+       1.5
+      ],
+      "to": [
+       30,
+       -60,
+       1.56
+      ]
+     },
+     "insert": {
+      "screen": "search",
+      "query": "flower shop early",
+      "results": [
+       {
+        "title": "Flower shop",
+        "icon": "pin",
+        "color": "#7a8ab0"
+       },
+       {
+        "title": "Flower shop",
+        "icon": "pin",
+        "color": "#e2ad4b"
+       },
+       {
+        "title": "Flower shop",
+        "icon": "pin",
+        "color": "#d9527e"
+       }
+      ],
+      "hand": "andre"
+     },
+     "events": [
+      {
+       "at": "Very",
+       "do": "type"
+      },
+      {
+       "at": "shop",
+       "do": "results"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1f2f52",
+       "#a8b0d0",
+       "#e0e4f0"
+      ],
+      "blanket": "#4f6fb0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "wife",
+       "x": 235,
+       "y": 950,
+       "pose": "asleep",
+       "z": 1.0
+      },
+      {
+       "who": "andre",
+       "x": 560,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       30,
+       -60,
+       1.56
+      ],
+      "to": [
+       35,
+       -60,
+       1.58
+      ]
+     },
+     "insert": {
+      "screen": "profile",
+      "title": "Flower shop",
+      "facts": true,
+      "slide": "force",
+      "missing": "hours",
+      "accent": "#7a8ab0",
+      "heroBg": "#dfe3ec",
+      "hand": "andre"
+     },
+     "events": [
+      {
+       "at": "no",
+       "do": "miss"
+      }
+     ]
+    },
+    {
+     "at": "second",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1f2f52",
+       "#a8b0d0",
+       "#e0e4f0"
+      ],
+      "blanket": "#4f6fb0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "wife",
+       "x": 235,
+       "y": 950,
+       "pose": "asleep",
+       "z": 1.0
+      },
+      {
+       "who": "andre",
+       "x": 560,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       35,
+       -60,
+       1.58
+      ],
+      "to": [
+       40,
+       -60,
+       1.6
+      ]
+     },
+     "insert": {
+      "screen": "profile",
+      "title": "Flower shop",
+      "facts": true,
+      "slide": "force",
+      "missing": "photos",
+      "accent": "#c98a1f",
+      "hand": "andre"
+     },
+     "events": [
+      {
+       "at": "no#2",
+       "do": "miss"
+      }
+     ]
+    },
+    {
+     "at": "third",
+     "place": "room",
+     "set": {
+      "variant": "bedroom",
+      "tod": "night",
+      "wall": [
+       "#1f2f52",
+       "#a8b0d0",
+       "#e0e4f0"
+      ],
+      "blanket": "#4f6fb0",
+      "sleeper": true
+     },
+     "people": [
+      {
+       "who": "wife",
+       "x": 235,
+       "y": 950,
+       "pose": "asleep",
+       "z": 1.0
+      },
+      {
+       "who": "andre",
+       "x": 560,
+       "y": 1290,
+       "pose": "sit"
+      }
+     ],
+     "cam": {
+      "from": [
+       40,
+       -60,
+       1.6
+      ],
+      "to": [
+       50,
+       -60,
+       1.66
+      ]
+     },
+     "insert": {
+      "screen": "profile",
+      "title": "Flower shop",
+      "facts": true,
+      "slide": "force",
+      "photos": true,
+      "hoursText": "open at seven",
+      "accent": "#d9527e",
+      "hand": "andre"
+     },
+     "events": [
+      {
+       "at": "open",
+       "do": "hours"
+      },
+      {
+       "at": "photos#2",
+       "do": "photos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": 0.6,
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 104,
+      "shops": [
+       {
+        "id": "f",
+        "x": 170,
+        "w": 680,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#d9527e",
+        "facade": "#3f6a58",
+        "doorSign": "Open",
+        "lit": 1,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "people": [
+      {
+       "who": "andre",
+       "x": -80,
+       "y": 1330,
+       "pose": "stand",
+       "z": 1.05,
+       "scale": 0.95,
+       "move": [
+        {
+         "at": "beat",
+         "to": [
+          560,
+          1330
+         ],
+         "dur": 2.2,
+         "ease": "out"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       -60,
+       60,
+       1.05
+      ],
+      "to": [
+       20,
+       40,
+       1.2
+      ]
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "post"
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "table",
+     "set": {
+      "kind": "breakfast",
+      "tod": 0.85,
+      "flowers": true,
+      "chairs": [
+       290,
+       790
+      ]
+     },
+     "people": [
+      {
+       "who": "andre",
+       "x": 290,
+       "y": 1420,
+       "pose": "stand",
+       "z": 0.95
+      },
+      {
+       "who": "wife",
+       "x": 790,
+       "y": 1420,
+       "pose": "stand",
+       "z": 0.95,
+       "flip": -1,
+       "poses": [
+        {
+         "at": "She",
+         "pose": "cheer"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "from": [
+       0,
+       20,
+       1.0
+      ],
+      "to": [
+       0,
+       0,
+       1.08
+      ]
+     },
+     "in": {
+      "type": "pan",
+      "dir": 1,
+      "dur": 0.6,
+      "wiper": "wall"
+     }
+    },
+    {
+     "at": "He",
+     "place": "table",
+     "set": {
+      "kind": "breakfast",
+      "tod": 0.85,
+      "flowers": true,
+      "chairs": [
+       290,
+       790
+      ]
+     },
+     "people": [
+      {
+       "who": "andre",
+       "x": 290,
+       "y": 1420,
+       "pose": "stand",
+       "z": 0.95
+      },
+      {
+       "who": "wife",
+       "x": 790,
+       "y": 1420,
+       "pose": "stand",
+       "z": 0.95,
+       "flip": -1
+      }
+     ],
+     "cam": {
+      "from": [
+       -150,
+       -90,
+       1.6
+      ],
+      "to": [
+       -160,
+       -110,
+       1.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "counter",
+     "set": {
+      "variant": "flowers",
+      "tod": 0.5,
+      "accent": "#2f7a50",
+      "accent2": "#d9527e",
+      "outside": 0,
+      "pace": 0
+     },
+     "cam": {
+      "from": [
+       40,
+       -60,
+       1.0
+      ],
+      "to": [
+       60,
+       -70,
+       1.06
+      ]
+     },
+     "dim": 0.55,
+     "card": {
+      "type": "lesson",
+      "key": [
+       "first"
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 104,
+      "shops": [
+       {
+        "id": "f",
+        "x": 170,
+        "w": 680,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#d9527e",
+        "facade": "#3f6a58",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       40,
+       1.0
+      ],
+      "to": [
+       30,
+       70,
+       1.12
+      ]
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.4
+     }
+    },
+    {
+     "at": "Busier",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 104,
+      "shops": [
+       {
+        "id": "f",
+        "x": 170,
+        "w": 680,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#d9527e",
+        "facade": "#3f6a58",
+        "doorSign": "Closed",
+        "lit": 0,
+        "upstairs": [
+         0,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       -20,
+       60,
+       1.3
+      ],
+      "to": [
+       -10,
+       60,
+       1.36
+      ]
+     },
+     "label": {
+      "text": "one system",
+      "size": 54,
+      "at": "system"
+     },
+     "events": [
+      {
+       "at": "Busier",
+       "do": "f:lit"
+      }
+     ],
+     "in": {
+      "type": "dissolve",
+      "dur": 0.3
+     }
+    },
+    {
+     "at": "website",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 104,
+      "shops": [
+       {
+        "id": "f",
+        "x": 170,
+        "w": 680,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#d9527e",
+        "facade": "#3f6a58",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       0,
+       460,
+       1.6
+      ],
+      "to": [
+       10,
+       460,
+       1.64
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "website",
+      "title": "Flower shop",
+      "trade": "flowers",
+      "accent": "#d9527e",
+      "heroBg": "#f7d3dd",
+      "chips": [
+       "open at seven"
+      ]
+     },
+     "label": {
+      "text": "a website built for you",
+      "size": 54
+     }
+    },
+    {
+     "at": "Google",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 104,
+      "shops": [
+       {
+        "id": "f",
+        "x": 170,
+        "w": 680,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#d9527e",
+        "facade": "#3f6a58",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       10,
+       460,
+       1.64
+      ],
+      "to": [
+       20,
+       460,
+       1.68
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "profile",
+      "title": "Flower shop",
+      "facts": true,
+      "photos": true,
+      "hoursText": "open at seven",
+      "accent": "#d9527e"
+     },
+     "label": {
+      "text": "your Google Business Profile set up",
+      "size": 48
+     },
+     "events": [
+      {
+       "at": "Google",
+       "do": "photos",
+       "lead": -8
+      },
+      {
+       "at": "hours",
+       "do": "hours"
+      }
+     ]
+    },
+    {
+     "at": "both",
+     "place": "street",
+     "set": {
+      "tod": "night",
+      "lamps": [
+       -140,
+       1210
+      ],
+      "moonX": 860,
+      "seed": 104,
+      "shops": [
+       {
+        "id": "f",
+        "x": 170,
+        "w": 680,
+        "sign": "Flower shop",
+        "trade": "flowers",
+        "awning": "#d9527e",
+        "facade": "#3f6a58",
+        "doorSign": "",
+        "lit": 1,
+        "upstairs": [
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     "cam": {
+      "from": [
+       20,
+       460,
+       1.68
+      ],
+      "to": [
+       30,
+       460,
+       1.74
+      ]
+     },
+     "insert": {
+      "hand": false,
+      "x": 480,
+      "y": 860,
+      "scale": 0.8,
+      "tilt": 0.0,
+      "scrim": 0.5,
+      "screen": "profile",
+      "title": "Flower shop",
+      "facts": true,
+      "shown": true,
+      "photos": true,
+      "hoursText": "open at seven",
+      "accent": "#d9527e"
+     },
+     "label": {
+      "text": "both say the same",
+      "size": 54
+     }
+    },
+    {
+     "at": "busier.ca",
+     "place": "backdrop",
+     "set": {
+      "tod": 0.3,
+      "horizon": 1480,
+      "moonX": 780,
+      "moonY": 360,
+      "seed": 104,
+      "tint": "#d9527e"
+     },
+     "cam": {
+      "from": [
+       0,
+       0,
+       1
+      ],
+      "to": [
+       30,
+       -20,
+       1.06
+      ],
+      "shake": 1
+     },
+     "card": {
+      "type": "lockup"
+     },
+     "in": {
+      "type": "dissolve",
+      "dur": 0.45
+     }
+    }
+   ]
+  }
+ ]
+}

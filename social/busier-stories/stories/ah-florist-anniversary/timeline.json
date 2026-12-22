@@ -1,0 +1,985 @@
+{
+ "duration": 56.861,
+ "words": [
+  {
+   "w": "At",
+   "start": 0.26,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "11:49",
+   "start": 0.38,
+   "end": 1.355,
+   "beat": 0
+  },
+  {
+   "w": "at",
+   "start": 1.375,
+   "end": 1.495,
+   "beat": 0
+  },
+  {
+   "w": "night,",
+   "start": 1.475,
+   "end": 2.09,
+   "beat": 0
+  },
+  {
+   "w": "Andre's",
+   "start": 2.11,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "phone",
+   "start": 2.7,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "lights",
+   "start": 2.94,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "up",
+   "start": 3.26,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "with",
+   "start": 3.42,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 3.58,
+   "end": 3.7,
+   "beat": 0
+  },
+  {
+   "w": "reminder.",
+   "start": 3.66,
+   "end": 4.45,
+   "beat": 0
+  },
+  {
+   "w": "His",
+   "start": 4.47,
+   "end": 4.68,
+   "beat": 0
+  },
+  {
+   "w": "anniversary",
+   "start": 4.7,
+   "end": 5.32,
+   "beat": 0
+  },
+  {
+   "w": "is",
+   "start": 5.34,
+   "end": 5.56,
+   "beat": 0
+  },
+  {
+   "w": "tomorrow.",
+   "start": 5.58,
+   "end": 6.49,
+   "beat": 0
+  },
+  {
+   "w": "His",
+   "start": 6.51,
+   "end": 6.63,
+   "beat": 1
+  },
+  {
+   "w": "wife",
+   "start": 6.62,
+   "end": 6.92,
+   "beat": 1
+  },
+  {
+   "w": "is",
+   "start": 6.94,
+   "end": 7.08,
+   "beat": 1
+  },
+  {
+   "w": "asleep",
+   "start": 7.1,
+   "end": 7.48,
+   "beat": 1
+  },
+  {
+   "w": "beside",
+   "start": 7.5,
+   "end": 7.8,
+   "beat": 1
+  },
+  {
+   "w": "him.",
+   "start": 7.82,
+   "end": 8.35,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 8.37,
+   "end": 8.592,
+   "beat": 1
+  },
+  {
+   "w": "does",
+   "start": 8.612,
+   "end": 8.752,
+   "beat": 1
+  },
+  {
+   "w": "not",
+   "start": 8.772,
+   "end": 8.94,
+   "beat": 1
+  },
+  {
+   "w": "move.",
+   "start": 8.96,
+   "end": 9.54,
+   "beat": 1
+  },
+  {
+   "w": "He",
+   "start": 9.56,
+   "end": 9.74,
+   "beat": 1
+  },
+  {
+   "w": "barely",
+   "start": 9.76,
+   "end": 10.192,
+   "beat": 1
+  },
+  {
+   "w": "breathes.",
+   "start": 10.212,
+   "end": 11.24,
+   "beat": 1
+  },
+  {
+   "w": "Very",
+   "start": 11.26,
+   "end": 11.632,
+   "beat": 2
+  },
+  {
+   "w": "quietly,",
+   "start": 11.652,
+   "end": 12.45,
+   "beat": 2
+  },
+  {
+   "w": "he",
+   "start": 12.47,
+   "end": 12.59,
+   "beat": 2
+  },
+  {
+   "w": "searches",
+   "start": 12.55,
+   "end": 13.03,
+   "beat": 2
+  },
+  {
+   "w": "for",
+   "start": 13.05,
+   "end": 13.17,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 13.172,
+   "end": 13.292,
+   "beat": 2
+  },
+  {
+   "w": "flower",
+   "start": 13.31,
+   "end": 13.632,
+   "beat": 2
+  },
+  {
+   "w": "shop",
+   "start": 13.652,
+   "end": 13.952,
+   "beat": 2
+  },
+  {
+   "w": "that",
+   "start": 13.972,
+   "end": 14.14,
+   "beat": 2
+  },
+  {
+   "w": "opens",
+   "start": 14.16,
+   "end": 14.512,
+   "beat": 2
+  },
+  {
+   "w": "early.",
+   "start": 14.532,
+   "end": 15.23,
+   "beat": 2
+  },
+  {
+   "w": "The",
+   "start": 15.25,
+   "end": 15.392,
+   "beat": 3
+  },
+  {
+   "w": "first",
+   "start": 15.412,
+   "end": 15.65,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 15.67,
+   "end": 15.952,
+   "beat": 3
+  },
+  {
+   "w": "shows",
+   "start": 15.972,
+   "end": 16.272,
+   "beat": 3
+  },
+  {
+   "w": "no",
+   "start": 16.292,
+   "end": 16.512,
+   "beat": 3
+  },
+  {
+   "w": "hours.",
+   "start": 16.532,
+   "end": 17.25,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 17.27,
+   "end": 17.425,
+   "beat": 3
+  },
+  {
+   "w": "second",
+   "start": 17.445,
+   "end": 17.745,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 17.765,
+   "end": 17.985,
+   "beat": 3
+  },
+  {
+   "w": "shows",
+   "start": 18.005,
+   "end": 18.305,
+   "beat": 3
+  },
+  {
+   "w": "no",
+   "start": 18.325,
+   "end": 18.545,
+   "beat": 3
+  },
+  {
+   "w": "photos.",
+   "start": 18.565,
+   "end": 19.33,
+   "beat": 3
+  },
+  {
+   "w": "The",
+   "start": 19.35,
+   "end": 19.52,
+   "beat": 3
+  },
+  {
+   "w": "third",
+   "start": 19.54,
+   "end": 19.825,
+   "beat": 3
+  },
+  {
+   "w": "one",
+   "start": 19.845,
+   "end": 20.065,
+   "beat": 3
+  },
+  {
+   "w": "says:",
+   "start": 20.085,
+   "end": 20.6,
+   "beat": 3
+  },
+  {
+   "w": "open",
+   "start": 20.62,
+   "end": 20.785,
+   "beat": 3
+  },
+  {
+   "w": "at",
+   "start": 20.805,
+   "end": 21.2,
+   "beat": 3
+  },
+  {
+   "w": "seven.",
+   "start": 21.22,
+   "end": 21.79,
+   "beat": 3
+  },
+  {
+   "w": "With",
+   "start": 21.81,
+   "end": 22.04,
+   "beat": 3
+  },
+  {
+   "w": "photos",
+   "start": 22.06,
+   "end": 22.365,
+   "beat": 3
+  },
+  {
+   "w": "of",
+   "start": 22.385,
+   "end": 22.505,
+   "beat": 3
+  },
+  {
+   "w": "its",
+   "start": 22.485,
+   "end": 22.705,
+   "beat": 3
+  },
+  {
+   "w": "bouquets.",
+   "start": 22.725,
+   "end": 23.73,
+   "beat": 3
+  },
+  {
+   "w": "At",
+   "start": 23.75,
+   "end": 24.0,
+   "beat": 4
+  },
+  {
+   "w": "seven",
+   "start": 24.02,
+   "end": 24.24,
+   "beat": 4
+  },
+  {
+   "w": "in",
+   "start": 24.26,
+   "end": 24.38,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 24.36,
+   "end": 24.48,
+   "beat": 4
+  },
+  {
+   "w": "morning,",
+   "start": 24.485,
+   "end": 25.06,
+   "beat": 4
+  },
+  {
+   "w": "Andre",
+   "start": 25.08,
+   "end": 25.645,
+   "beat": 4
+  },
+  {
+   "w": "is",
+   "start": 25.665,
+   "end": 25.84,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 25.86,
+   "end": 25.98,
+   "beat": 4
+  },
+  {
+   "w": "first",
+   "start": 25.985,
+   "end": 26.15,
+   "beat": 4
+  },
+  {
+   "w": "customer",
+   "start": 26.17,
+   "end": 26.685,
+   "beat": 4
+  },
+  {
+   "w": "at",
+   "start": 26.705,
+   "end": 26.845,
+   "beat": 4
+  },
+  {
+   "w": "the",
+   "start": 26.865,
+   "end": 26.985,
+   "beat": 4
+  },
+  {
+   "w": "door.",
+   "start": 26.99,
+   "end": 27.55,
+   "beat": 4
+  },
+  {
+   "w": "At",
+   "start": 27.57,
+   "end": 27.75,
+   "beat": 5
+  },
+  {
+   "w": "breakfast,",
+   "start": 27.77,
+   "end": 28.4,
+   "beat": 5
+  },
+  {
+   "w": "there",
+   "start": 28.42,
+   "end": 28.54,
+   "beat": 5
+  },
+  {
+   "w": "are",
+   "start": 28.56,
+   "end": 28.73,
+   "beat": 5
+  },
+  {
+   "w": "flowers",
+   "start": 28.75,
+   "end": 29.165,
+   "beat": 5
+  },
+  {
+   "w": "on",
+   "start": 29.185,
+   "end": 29.305,
+   "beat": 5
+  },
+  {
+   "w": "the",
+   "start": 29.3,
+   "end": 29.42,
+   "beat": 5
+  },
+  {
+   "w": "table.",
+   "start": 29.425,
+   "end": 29.98,
+   "beat": 5
+  },
+  {
+   "w": "She",
+   "start": 30.0,
+   "end": 30.21,
+   "beat": 5
+  },
+  {
+   "w": "says:",
+   "start": 30.23,
+   "end": 30.74,
+   "beat": 5
+  },
+  {
+   "w": "you",
+   "start": 30.76,
+   "end": 31.005,
+   "beat": 5
+  },
+  {
+   "w": "remembered.",
+   "start": 31.025,
+   "end": 31.91,
+   "beat": 5
+  },
+  {
+   "w": "He",
+   "start": 31.93,
+   "end": 32.12,
+   "beat": 5
+  },
+  {
+   "w": "says:",
+   "start": 32.14,
+   "end": 32.55,
+   "beat": 5
+  },
+  {
+   "w": "of",
+   "start": 32.57,
+   "end": 32.845,
+   "beat": 5
+  },
+  {
+   "w": "course.",
+   "start": 32.865,
+   "end": 33.76,
+   "beat": 5
+  },
+  {
+   "w": "The",
+   "start": 33.78,
+   "end": 34.019,
+   "beat": 6
+  },
+  {
+   "w": "lesson:",
+   "start": 34.039,
+   "end": 34.65,
+   "beat": 6
+  },
+  {
+   "w": "when",
+   "start": 34.67,
+   "end": 34.899,
+   "beat": 6
+  },
+  {
+   "w": "people",
+   "start": 34.919,
+   "end": 35.059,
+   "beat": 6
+  },
+  {
+   "w": "are",
+   "start": 35.079,
+   "end": 35.219,
+   "beat": 6
+  },
+  {
+   "w": "in",
+   "start": 35.239,
+   "end": 35.379,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 35.399,
+   "end": 35.519,
+   "beat": 6
+  },
+  {
+   "w": "hurry,",
+   "start": 35.479,
+   "end": 35.939,
+   "beat": 6
+  },
+  {
+   "w": "they",
+   "start": 35.959,
+   "end": 36.099,
+   "beat": 6
+  },
+  {
+   "w": "pick",
+   "start": 36.119,
+   "end": 36.339,
+   "beat": 6
+  },
+  {
+   "w": "the",
+   "start": 36.359,
+   "end": 36.499,
+   "beat": 6
+  },
+  {
+   "w": "shop",
+   "start": 36.519,
+   "end": 36.819,
+   "beat": 6
+  },
+  {
+   "w": "that",
+   "start": 36.839,
+   "end": 36.979,
+   "beat": 6
+  },
+  {
+   "w": "answers",
+   "start": 36.999,
+   "end": 37.459,
+   "beat": 6
+  },
+  {
+   "w": "their",
+   "start": 37.479,
+   "end": 37.7,
+   "beat": 6
+  },
+  {
+   "w": "question",
+   "start": 37.72,
+   "end": 38.225,
+   "beat": 6
+  },
+  {
+   "w": "first.",
+   "start": 38.245,
+   "end": 38.96,
+   "beat": 6
+  },
+  {
+   "w": "What",
+   "start": 38.98,
+   "end": 39.139,
+   "beat": 7
+  },
+  {
+   "w": "do",
+   "start": 39.159,
+   "end": 39.379,
+   "beat": 7
+  },
+  {
+   "w": "people",
+   "start": 39.399,
+   "end": 39.68,
+   "beat": 7
+  },
+  {
+   "w": "see",
+   "start": 39.7,
+   "end": 39.859,
+   "beat": 7
+  },
+  {
+   "w": "when",
+   "start": 39.879,
+   "end": 40.019,
+   "beat": 7
+  },
+  {
+   "w": "they",
+   "start": 40.039,
+   "end": 40.179,
+   "beat": 7
+  },
+  {
+   "w": "search",
+   "start": 40.199,
+   "end": 40.45,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 40.47,
+   "end": 40.59,
+   "beat": 7
+  },
+  {
+   "w": "you",
+   "start": 40.599,
+   "end": 40.719,
+   "beat": 7
+  },
+  {
+   "w": "at",
+   "start": 40.739,
+   "end": 40.859,
+   "beat": 7
+  },
+  {
+   "w": "midnight?",
+   "start": 40.839,
+   "end": 41.73,
+   "beat": 7
+  },
+  {
+   "w": "For",
+   "start": 41.75,
+   "end": 41.87,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 41.89,
+   "end": 42.01,
+   "beat": 7
+  },
+  {
+   "w": "flower",
+   "start": 41.99,
+   "end": 42.35,
+   "beat": 7
+  },
+  {
+   "w": "shop,",
+   "start": 42.37,
+   "end": 42.76,
+   "beat": 7
+  },
+  {
+   "w": "Busier",
+   "start": 42.78,
+   "end": 43.39,
+   "beat": 7
+  },
+  {
+   "w": "is",
+   "start": 43.41,
+   "end": 43.55,
+   "beat": 7
+  },
+  {
+   "w": "one",
+   "start": 43.57,
+   "end": 43.79,
+   "beat": 7
+  },
+  {
+   "w": "system:",
+   "start": 43.81,
+   "end": 44.51,
+   "beat": 7
+  },
+  {
+   "w": "a",
+   "start": 44.53,
+   "end": 44.67,
+   "beat": 7
+  },
+  {
+   "w": "website",
+   "start": 44.69,
+   "end": 45.15,
+   "beat": 7
+  },
+  {
+   "w": "built",
+   "start": 45.17,
+   "end": 45.47,
+   "beat": 7
+  },
+  {
+   "w": "for",
+   "start": 45.49,
+   "end": 45.63,
+   "beat": 7
+  },
+  {
+   "w": "you,",
+   "start": 45.65,
+   "end": 46.06,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 46.08,
+   "end": 46.2,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 46.21,
+   "end": 46.35,
+   "beat": 7
+  },
+  {
+   "w": "Google",
+   "start": 46.37,
+   "end": 46.75,
+   "beat": 7
+  },
+  {
+   "w": "Business",
+   "start": 46.77,
+   "end": 47.07,
+   "beat": 7
+  },
+  {
+   "w": "Profile",
+   "start": 47.09,
+   "end": 47.57,
+   "beat": 7
+  },
+  {
+   "w": "set",
+   "start": 47.59,
+   "end": 47.71,
+   "beat": 7
+  },
+  {
+   "w": "up",
+   "start": 47.72,
+   "end": 47.84,
+   "beat": 7
+  },
+  {
+   "w": "with",
+   "start": 47.82,
+   "end": 47.95,
+   "beat": 7
+  },
+  {
+   "w": "your",
+   "start": 47.97,
+   "end": 48.15,
+   "beat": 7
+  },
+  {
+   "w": "services,",
+   "start": 48.17,
+   "end": 48.86,
+   "beat": 7
+  },
+  {
+   "w": "hours,",
+   "start": 48.88,
+   "end": 49.514,
+   "beat": 7
+  },
+  {
+   "w": "areas",
+   "start": 49.534,
+   "end": 49.994,
+   "beat": 7
+  },
+  {
+   "w": "and",
+   "start": 50.014,
+   "end": 50.154,
+   "beat": 7
+  },
+  {
+   "w": "photos,",
+   "start": 50.174,
+   "end": 50.75,
+   "beat": 7
+  },
+  {
+   "w": "so",
+   "start": 50.77,
+   "end": 50.97,
+   "beat": 7
+  },
+  {
+   "w": "both",
+   "start": 50.99,
+   "end": 51.28,
+   "beat": 7
+  },
+  {
+   "w": "say",
+   "start": 51.3,
+   "end": 51.549,
+   "beat": 7
+  },
+  {
+   "w": "the",
+   "start": 51.569,
+   "end": 51.689,
+   "beat": 7
+  },
+  {
+   "w": "same.",
+   "start": 51.694,
+   "end": 52.22,
+   "beat": 7
+  },
+  {
+   "w": "busier.ca",
+   "start": 52.24,
+   "end": 53.44,
+   "beat": 7
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.25,
+   "word0": 0,
+   "v": {},
+   "end": 6.51
+  },
+  {
+   "i": 1,
+   "start": 6.51,
+   "word0": 15,
+   "v": {},
+   "end": 11.26
+  },
+  {
+   "i": 2,
+   "start": 11.26,
+   "word0": 28,
+   "v": {},
+   "end": 15.25
+  },
+  {
+   "i": 3,
+   "start": 15.25,
+   "word0": 39,
+   "v": {},
+   "end": 23.75
+  },
+  {
+   "i": 4,
+   "start": 23.75,
+   "word0": 63,
+   "v": {},
+   "end": 27.57
+  },
+  {
+   "i": 5,
+   "start": 27.57,
+   "word0": 76,
+   "v": {},
+   "end": 33.78
+  },
+  {
+   "i": 6,
+   "start": 33.78,
+   "word0": 92,
+   "v": {},
+   "end": 38.98
+  },
+  {
+   "i": 7,
+   "start": 38.98,
+   "word0": 109,
+   "v": {},
+   "end": 54.061
+  }
+ ],
+ "hook": "At 11:49 at night, Andre's phone lights up with a reminder.",
+ "series": "After hours",
+ "title": "Of course I remembered",
+ "end": {}
+}
