@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 22 Dec 2026
+- Voice lane, Residual Continuum lost worlds batch: jobs lw-batch-01 to 10, 70 narrations usable (two takes each, narrators A, D, F, free models); job 8 stopped on the free models' daily limit (1,000 requests, resets 00:00 UTC), 30 films to record on 23 Dec. On branch claude/project-thread-oou3hf only.
 - Voice lane lent to Residual Continuum (Sam's yes, 22 Dec): 12 narrations, two takes each with narrators A, D, F, free models, stories rc-*. On branch claude/project-thread-xda1aa only.
 
 ## 8 Dec 2026
