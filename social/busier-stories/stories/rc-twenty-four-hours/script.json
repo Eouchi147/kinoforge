@@ -1,0 +1,30 @@
+{
+ "id": "rc-twenty-four-hours",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A day has {24|twenty-four} hours, and nothing in the sky says it should."
+  },
+  {
+   "say": "The trail starts in Egypt, about {4,000|four thousand} years ago, inside a coffin. Painted under the lid is a table of stars."
+  },
+  {
+   "say": "Each column is a ten-day week. Each has twelve rows, one star after another. It is the earliest twelve-part night we know."
+  },
+  {
+   "say": "Daylight got twelve parts too. This sundial from the Valley of the Kings is over three thousand years old. Count the slices."
+  },
+  {
+   "say": "But those hours stretched. A daylight hour was longer in summer. The Greek astronomer {Hipparchus|Hip-ar-kus} proposed equal ones. They became common only with mechanical clocks, from the fourteenth century."
+  },
+  {
+   "say": "Then France tried ten. In {1793|seventeen ninety-three}, the Revolution decreed a ten-hour day. In {1795|seventeen ninety-five}, it was postponed indefinitely."
+  },
+  {
+   "say": "So, do our hours go back to Egypt? Established. Why they chose twelve is still argued."
+  },
+  {
+   "say": "Most clock faces still stop at twelve. So did the coffin lid."
+  }
+ ]
+}

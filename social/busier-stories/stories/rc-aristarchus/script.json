@@ -1,0 +1,33 @@
+{
+ "id": "rc-aristarchus",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Eighteen centuries before Copernicus, a Greek astronomer put the Sun in the middle, with the Earth going round it."
+  },
+  {
+   "say": "{Aristarchus|Arris-tar-kus} of Samos, third century BCE. His book on it is lost. Archimedes described it."
+  },
+  {
+   "say": "One work survives. It uses the half Moon. Just then, Earth, Moon and Sun make a triangle, with a square corner at the Moon."
+  },
+  {
+   "say": "He needed one more angle: how far apart Moon and Sun stand in the sky. He took {87|eighty-seven} degrees."
+  },
+  {
+   "say": "That puts the Sun about nineteen times further than the Moon, and makes it far bigger than the Earth."
+  },
+  {
+   "say": "The geometry is right. But the real angle is almost ninety, and the Sun is about four hundred times further."
+  },
+  {
+   "say": "Few followed him. If the Earth moves, the stars should seem to shift. They do, but so slightly that it was first measured in {1838|eighteen thirty-eight}."
+  },
+  {
+   "say": "Did he put the Sun at the centre? Established. What convinced him is lost with his book."
+  },
+  {
+   "say": "Copernicus mentioned him in his draft. The line was cut before printing."
+  }
+ ]
+}

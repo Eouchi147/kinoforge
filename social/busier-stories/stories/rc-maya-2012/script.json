@@ -1,0 +1,30 @@
+{
+ "id": "rc-maya-2012",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Maya said the world would end on {21 December 2012|the twenty-first of December, twenty twelve}. True, or not? Place your bet."
+  },
+  {
+   "say": "What ended was a count, begun in {3114|thirty-one fourteen} BCE. It rolled over, like a car's mileage."
+  },
+  {
+   "say": "By {2012|twenty twelve}, scholars knew of two ancient texts naming the day. One says a god comes down. Neither says the world ends."
+  },
+  {
+   "say": "The other honours a king fresh from a defeat. His scribe tied a shaky reign to a day thirteen centuries ahead."
+  },
+  {
+   "say": "And at Palenque, one text looks on to a king's anniversary in {4772|forty-seven seventy-two}."
+  },
+  {
+   "say": "So who brought the doom? In {1966|nineteen sixty-six}, a book linked the date to Armageddon. It put it in {2011|twenty eleven}."
+  },
+  {
+   "say": "Did the ancient Maya predict the end? Ruled out, on the texts we have."
+  },
+  {
+   "say": "A king in trouble reached for a very long future. We read it as the end."
+  }
+ ]
+}

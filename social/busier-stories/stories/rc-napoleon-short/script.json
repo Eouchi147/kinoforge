@@ -1,0 +1,27 @@
+{
+ "id": "rc-napoleon-short",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Napoleon was a tiny, furious man with a very big empire. True, or not? Make your call."
+  },
+  {
+   "say": "When he died, his doctor measured him from head to heel. Five feet, two inches, and a bit."
+  },
+  {
+   "say": "But those were French inches, longer than English ones. In English, he was about five foot six. In metres, about {1.69|one point six nine}."
+  },
+  {
+   "say": "And the average Frenchman of his day? About {1.65|one point six five}. Napoleon was slightly taller."
+  },
+  {
+   "say": "So who shrank him? Largely a British cartoonist, James Gillray. In {1798|seventeen ninety-eight}, he drew Napoleon ordinary size. In {1803|eighteen oh three}, with Britain fearing invasion, he drew him small enough to stand on the king's hand."
+  },
+  {
+   "say": "Shorter than average? Ruled out. Tall guards may have helped him look it."
+  },
+  {
+   "say": "Gillray never saw Napoleon in person. We are still looking at his drawing."
+  }
+ ]
+}

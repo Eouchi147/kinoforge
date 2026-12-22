@@ -1,0 +1,33 @@
+{
+ "id": "rc-rogue-waves",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A French explorer reported waves more than {30|thirty} metres high. A leading scientist ridiculed him in public."
+  },
+  {
+   "say": "The explorer was {Dumont d'Urville|Doo-mon Dur-veel}. The scientist was {François Arago|Fran-swah Ah-rah-go}. For a long time, giant waves were filed under sailors' myths."
+  },
+  {
+   "say": "By the usual statistics, such a wave should come about once in {10,000|ten thousand} years."
+  },
+  {
+   "say": "Then, New Year's Day, {1995|nineteen ninety-five}. On the {Draupner|Drowp-ner} gas platform in the North Sea, a laser points down at the water."
+  },
+  {
+   "say": "At three in the afternoon, it measures a wave of {25.6|twenty-five point six} metres. The big waves around it were about twelve."
+  },
+  {
+   "say": "One could be luck. So a European team searched three weeks of radar images from space. They reported more than ten waves over {25|twenty-five} metres."
+  },
+  {
+   "say": "So, can a giant rise from a smaller sea? Established. Why each one forms is still being worked out."
+  },
+  {
+   "say": "Researchers later rebuilt the {Draupner|Drowp-ner} wave in a tank. It took two sets of waves, crossing at a wide angle."
+  },
+  {
+   "say": "And it looked uncannily like {Hokusai's|Hoh-koo-sighs} Great Wave."
+  }
+ ]
+}

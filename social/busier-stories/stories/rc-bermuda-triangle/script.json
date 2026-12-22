@@ -1,0 +1,30 @@
+{
+ "id": "rc-bermuda-triangle",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "More ships and planes vanish in the Bermuda Triangle than anywhere else. True, or not? Place your bet."
+  },
+  {
+   "say": "In the {1970s|nineteen seventies}, a librarian in Arizona checked the records. Ships lost in calm weather, it was said, had sunk in storms."
+  },
+  {
+   "say": "One loss had happened in the Pacific. Some had never happened at all."
+  },
+  {
+   "say": "The American ocean agency finds no sign of more losses there than in other busy seas."
+  },
+  {
+   "say": "This one was real. In December {1945|nineteen forty-five}, five Navy bombers left Florida. The leader's compasses failed. A flying boat went to search. Twenty-seven men, and none came home."
+  },
+  {
+   "say": "A magazine writer named it in {1964|nineteen sixty-four}. Ten years later, a bestseller blamed Atlantis."
+  },
+  {
+   "say": "So, do more vanish there? Ruled out. What happened to those bombers? Officially, cause unknown."
+  },
+  {
+   "say": "And the American board of place names does not recognise the name. The missing thing is the triangle."
+  }
+ ]
+}

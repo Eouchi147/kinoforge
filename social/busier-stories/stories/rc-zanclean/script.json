@@ -1,0 +1,33 @@
+{
+ "id": "rc-zanclean",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A channel {200|two hundred} kilometres long lies buried under the Strait of Gibraltar. It may be where the Atlantic broke back in."
+  },
+  {
+   "say": "About six million years ago, the Mediterranean was being cut off from the ocean. It began to dry out."
+  },
+  {
+   "say": "It trapped some seven to ten per cent of the oceans' salt. How far the sea fell is disputed. Hundreds of metres, at least."
+  },
+  {
+   "say": "Then, {5.33|five point three three} million years ago, the ocean returned. Drilling and seismic surveys found its channel, more than {250|two hundred and fifty} metres deep."
+  },
+  {
+   "say": "In {2009|two thousand and nine}, a team modelled a flood that could carve it. In their model, the sea rises ten metres a day at the peak."
+  },
+  {
+   "say": "Nine tenths of the water arrives within two years."
+  },
+  {
+   "say": "Near Sicily lies a second receipt. More than {300|three hundred} ridges, shaped as if by rushing water."
+  },
+  {
+   "say": "So, did a flood refill the sea? Strong evidence. How sudden? Some geologists argue for two slower steps."
+  },
+  {
+   "say": "The calmest beach there may have had a very loud beginning."
+  }
+ ]
+}

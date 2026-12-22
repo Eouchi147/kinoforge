@@ -1,0 +1,24 @@
+{
+ "id": "rc-oxford-aztec",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Oxford University is older than the Aztec capital. By more than two centuries."
+  },
+  {
+   "say": "{1096|Ten ninety-six}. Somebody is already teaching at Oxford. There is no clear first day."
+  },
+  {
+   "say": "{1325|Thirteen twenty-five}. On an island in a Mexican lake, the Mexica, or Aztecs, found {Tenochtitlan|Teh-notch-teet-lahn}. In their story, an eagle on a cactus marks it."
+  },
+  {
+   "say": "Between those dates: {229|two hundred and twenty-nine} years. From the founding to the fall, in {1521|fifteen twenty-one}: {196|a hundred and ninety-six}. Oxford had been teaching for longer than the Aztec capital would last."
+  },
+  {
+   "say": "It feels wrong. One lies in ruins under Mexico City. The other still sets exams."
+  },
+  {
+   "say": "Oxford first? Established. By the year of the eagle, it already had three colleges, and student riots behind it."
+  }
+ ]
+}

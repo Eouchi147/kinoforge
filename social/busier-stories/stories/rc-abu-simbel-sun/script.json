@@ -1,0 +1,30 @@
+{
+ "id": "rc-abu-simbel-sun",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Twice a year, the Sun lights a king inside this cliff, on his birthday and his coronation day. True, or not? Make your call."
+  },
+  {
+   "say": "The light does come. Around the {22nd|twenty-second} of February and October, sunrise runs {60|sixty} metres into Abu Simbel, the temple of {Ramesses|Ramm-uh-seez} the Second."
+  },
+  {
+   "say": "It falls on the king and two gods. The fourth figure, {Ptah|Tah}, stays in shadow."
+  },
+  {
+   "say": "But a birthday lasts one day. In {1959|nineteen fifty-nine}, the light came ten mornings in a row."
+  },
+  {
+   "say": "And scholars put the day he took the throne in May. Even his birth year is an estimate."
+  },
+  {
+   "say": "A Victorian traveller, Amelia Edwards, described the beam, but mentioned no birthday."
+  },
+  {
+   "say": "So, his birthday? Awaiting discovery. The light we can see. The date needs a document."
+  },
+  {
+   "say": "In the {1960s|nineteen sixties}, the temple was cut up and rebuilt {64|sixty-four} metres higher. The Sun still found him."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "rc-viking-horns",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Vikings charged into battle with horns on their helmets. True, or not? Place your bet."
+  },
+  {
+   "say": "Only two nearly complete Viking helmets are known. The one from Norway has eye guards, like glasses. No horns."
+  },
+  {
+   "say": "But horned helmets are real. In {1942|nineteen forty-two}, a worker cutting peat in Denmark found two."
+  },
+  {
+   "say": "They date to around {900|nine hundred} BCE. Some seventeen hundred years too early for a Viking."
+  },
+  {
+   "say": "So who added the horns? Partly, an opera. In {1875|eighteen seventy-five}, Wagner's costume designer, Carl Emil Doepler, put horned helmets on some of the cast. By {1900|nineteen hundred}, horns were the Viking trademark."
+  },
+  {
+   "say": "Horns as Viking battle gear? Ruled out. Horns for ceremony? A tapestry from a Viking burial keeps that open."
+  },
+  {
+   "say": "They got their horns about eight hundred years late, from the costume department."
+  }
+ ]
+}

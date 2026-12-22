@@ -1,0 +1,33 @@
+{
+ "id": "rc-scurvy",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1747|seventeen forty-seven}, a ship's surgeon found a cure for scurvy. By {1900|nineteen hundred}, doctors were blaming tinned food."
+  },
+  {
+   "say": "James Lind split twelve sick sailors into pairs. Cider. Vinegar. Sea water. And for one pair, two oranges and a lemon a day each."
+  },
+  {
+   "say": "The fruit ran out in six days. By then, one of that pair was fit for duty."
+  },
+  {
+   "say": "In {1795|seventeen ninety-five}, lemon juice became regular navy issue. Scurvy nearly vanished."
+  },
+  {
+   "say": "Later, the navy switched to West Indian limes. It had been calling lemon juice lime juice all along."
+  },
+  {
+   "say": "In {1875|eighteen seventy-five}, two ships took lime juice to the Arctic. The first winter ended in severe scurvy. Was it a poison in the tins?"
+  },
+  {
+   "say": "In {1918|nineteen eighteen}, Harriette Chick's team tested both. Fresh lime had about a quarter of lemon's power. Preserved lime juice was useless."
+  },
+  {
+   "say": "Found, then lost? Established. The reason, vitamin C, was isolated in {1932|nineteen thirty-two}."
+  },
+  {
+   "say": "The cure was not hidden. It just shared a label with a weaker juice."
+  }
+ ]
+}

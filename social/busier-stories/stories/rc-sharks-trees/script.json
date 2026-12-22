@@ -1,0 +1,24 @@
+{
+ "id": "rc-sharks-trees",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The shark family is older than trees."
+  },
+  {
+   "say": "Its oldest known trace is about {450|four hundred and fifty} million years old. Tiny scales, shaped like teeth."
+  },
+  {
+   "say": "The oldest forest we know grew about {390|three hundred and ninety} million years ago, in what is now Somerset, England. Thin trunks, with crowns like parasols."
+  },
+  {
+   "say": "The gap is about sixty million years. The last big dinosaurs are {66|sixty-six} million years behind us."
+  },
+  {
+   "say": "It feels wrong because sharks look modern. And the modern kinds are. They turn up about {195|a hundred and ninety-five} million years ago, long after trees."
+  },
+  {
+   "say": "So, did the family come first? Established. It has come through five mass extinctions. Trees were the new idea."
+  }
+ ]
+}
