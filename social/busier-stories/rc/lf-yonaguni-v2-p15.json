@@ -1,0 +1,31 @@
+{
+ "story": "rc-lf-yonaguni-v2-p15",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Yonaguni": "Yoh-nah-goo-nee",
+    "Kihachiro Aratake": "Kee-hah-chee-ro Ah-rah-tah-keh",
+    "Masaaki Kimura": "Mah-sah-kee Kee-moo-rah",
+    "Kimura": "Kee-moo-rah",
+    "Schoch": "Shock",
+    "Ellora": "El-lora"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Yonaguni": "Yoh-nah-goo-nee",
+    "Kihachiro Aratake": "Kee-hah-chee-ro Ah-rah-tah-keh",
+    "Masaaki Kimura": "Mah-sah-kee Kee-moo-rah",
+    "Kimura": "Kee-moo-rah",
+    "Schoch": "Shock",
+    "Ellora": "El-lora"
+   }
+  }
+ ]
+}

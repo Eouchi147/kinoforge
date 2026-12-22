@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-yonaguni-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "You have ten minutes of air. Below you, giant steps go down into the blue. Flat floors. Straight walls. Sharp corners."
+  },
+  {
+   "say": "Some people say that this is a drowned temple. Some say that it is just a rock. Both of them have been down here. And they are still arguing."
+  },
+  {
+   "say": "So we are going to dive it. Step by step, all the way to the bottom. Because the answer may be down there, in the mud, under your feet. Breathe slowly. Let us go."
+  }
+ ]
+}
