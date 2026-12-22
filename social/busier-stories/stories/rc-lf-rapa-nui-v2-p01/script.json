@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-rapa-nui-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "This is a murder story. It happened on a small island, in the middle of the biggest ocean on Earth. And the victim was not one person. It was a whole people."
+  },
+  {
+   "say": "You may know how it goes. They carved giant statues. They cut down every tree to move them. Then came hunger, and war, and the end. They destroyed themselves."
+  },
+  {
+   "say": "It is a very famous case. There is only one problem with it. The victim is still alive."
+  },
+  {
+   "say": "So let us open the file again. The dead trees. The moving statues. The missing people. Who did what?"
+  }
+ ]
+}

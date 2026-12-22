@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-orion-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Go and get three coins. Two big ones, and a small one. We will wait."
+  },
+  {
+   "say": "Now put the big ones on the table, one below the other, a little to the left. Put the small one next in the row. And now push it to the side, just a bit."
+  },
+  {
+   "say": "Well done. You have just made a map of the pyramids of Giza. And you have also made a map of three stars, in Orion's Belt. Same coins."
+  },
+  {
+   "say": "Is that luck? Or did somebody build the sky on the ground? There is only one fair way to find out. We play a match. The map against luck. Five rounds. Leave your coins on the table, and keep the score."
+  }
+ ]
+}

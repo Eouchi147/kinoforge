@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-orion-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Now pick up the small coin. That is the pyramid of Menkaure. It is sixty-five metres tall. The other two are more than twice as high."
+  },
+  {
+   "say": "And in the belt, one star is dimmer than the other two. It is called Mintaka. And it is the one that steps aside. The right star, in the right place. That is a lovely detail."
+  },
+  {
+   "say": "But be careful. How much dimmer is it? Its light is about two thirds as strong as the others. Most people have to look twice."
+  },
+  {
+   "say": "The pyramid is a different story. It holds about one tenth of the stone of the Great Pyramid. So if this is a portrait of the star, the artist was in a very bad mood."
+  },
+  {
+   "say": "It was not a cheap pyramid, though. The lower part was covered in red granite, and that came by boat, from eight hundred kilometres away. Small was not an accident. Small was a choice."
+  }
+ ]
+}

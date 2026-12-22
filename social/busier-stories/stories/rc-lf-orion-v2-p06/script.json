@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-orion-v2-p06",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "This is the awkward round. Turn your table into a map. The top is north. At Giza, the small pyramid is at the bottom. In the south."
+  },
+  {
+   "say": "Now look at the sky, when Orion is at its highest. The small star is at the top. In the north. To make them fit, you have to turn one of them upside down."
+  },
+  {
+   "say": "An astronomer called Ed Krupp noticed something. In the famous book, the maps were printed with south at the top. And he was not happy. You have to turn Egypt upside down, he said."
+  },
+  {
+   "say": "But hold on. The Egyptians did face south. That is where the Nile comes from. In their language, the word for west was also the word for right. So what looks upside down to us could look perfectly normal to them."
+  },
+  {
+   "say": "And here is one more for the map. The Nile runs past the pyramids, on the east side. And the Milky Way runs past Orion, on the east side too."
+  }
+ ]
+}

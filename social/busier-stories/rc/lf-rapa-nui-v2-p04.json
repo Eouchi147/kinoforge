@@ -1,0 +1,25 @@
+{
+ "story": "rc-lf-rapa-nui-v2-p04",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "moai": "moe-eye",
+    "rongorongo": "rongo rongo",
+    "Rapa Nui": "Rahpa Noo-ee"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "moai": "moe-eye",
+    "rongorongo": "rongo rongo",
+    "Rapa Nui": "Rahpa Noo-ee"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "rc-lf-orion-v2-p03",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Orion's Belt came in at number {1,717|one thousand seven hundred and seventeen}. That is very good. It beats more than ninety-nine percent of the sky. It also means that more than seventeen hundred other groups fit better."
+  },
+  {
+   "say": "But those other groups are not famous. This one is. So the first point goes to the map. One, nil."
+  }
+ ]
+}

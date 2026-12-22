@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-rapa-nui-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "The world calls it Easter Island. The people who live there call it Rapa Nui. It is only twenty-four kilometres long. The nearest neighbours are almost two thousand kilometres away. If you run out of milk here, you have a problem."
+  },
+  {
+   "say": "The first families came around the year {1200|twelve hundred}. They sailed from the islands of Polynesia, in big canoes. They brought plants, and chickens. And some small passengers that nobody had invited. Remember them. They will be back."
+  },
+  {
+   "say": "Then they began to carve. They made about a thousand statues, called moai. A normal one is four metres tall, and weighs about twelve tonnes. The biggest one that they ever put up weighs eighty-two."
+  },
+  {
+   "say": "Almost all of them came out of one hill, an old volcano. In {2025|twenty twenty-five}, a team turned that hill into a {3D|three D} model, from eleven thousand photographs. They found thirty separate workshops. So there was no big boss with a whip. It looks more like thirty families, and each one had its own style."
+  }
+ ]
+}

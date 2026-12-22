@@ -1,0 +1,31 @@
+{
+ "story": "rc-lf-orion-v2-p02",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Bauval": "Boh-vahl",
+    "Mintaka": "Min-tah-kah",
+    "Menkaure": "Men-kow-ray",
+    "Djedefre": "Jed-eff-ray",
+    "Khafre": "Kaff-ray",
+    "Merer": "Merrer"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Bauval": "Boh-vahl",
+    "Mintaka": "Min-tah-kah",
+    "Menkaure": "Men-kow-ray",
+    "Djedefre": "Jed-eff-ray",
+    "Khafre": "Kaff-ray",
+    "Merer": "Merrer"
+   }
+  }
+ ]
+}

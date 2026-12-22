@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-rapa-nui-v2-p08",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So what about the great crash? The old story says that fifteen thousand people lived here, or more. Then most of them died, around the year {1680|sixteen eighty}. Before anyone from Europe had seen the island."
+  },
+  {
+   "say": "In {2024|twenty twenty-four}, a team counted the stone gardens, from space. They found far fewer than people had thought. There was food for about three thousand people. Some experts say that this is too low. But it is close to the number that the first visitors saw."
+  },
+  {
+   "say": "So maybe nobody was missing. Maybe the big crowd was never there."
+  },
+  {
+   "say": "Then came the DNA. The same year, scientists read the genes of fifteen islanders, who died long ago. When most of a people dies at once, it leaves a scar in the genes of the rest. They looked for the scar. It is not there. The number of people went up, slowly, for hundreds of years."
+  }
+ ]
+}

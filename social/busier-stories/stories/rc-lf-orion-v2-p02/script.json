@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-orion-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "First, meet the man who started it. Robert Bauval worked in construction. And the pyramids of Giza bothered him. Two of them stand on one clean line. The third one does not."
+  },
+  {
+   "say": "If you lay out buildings for a living, that hurts. Why would the best builders on Earth miss their own line?"
+  },
+  {
+   "say": "Then, one night, he was camping in the desert in Arabia. A friend showed him Orion's Belt. Look, the friend said. Two stars in a line. And the third one steps aside."
+  },
+  {
+   "say": "He published the idea in {1989|nineteen eighty-nine}. Then came a famous book, and millions of people looked up at the same three stars."
+  },
+  {
+   "say": "So, how good is the match? In {2026|twenty twenty-six}, a researcher tested it. He took {162|a hundred and sixty-two} bright stars, and made every group of three that you can make. That is almost seven hundred thousand groups. He compared every one of them with Giza."
+  }
+ ]
+}
