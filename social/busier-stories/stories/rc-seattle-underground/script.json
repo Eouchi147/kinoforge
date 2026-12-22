@@ -1,0 +1,30 @@
+{
+ "id": "rc-seattle-underground",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In Pioneer Square, Seattle, the pavement is a roof. The old one is still down there, under your shoes."
+  },
+  {
+   "say": "Up here: brick buildings, trees, coffee. And small squares of purple glass set into the ground. Remember those."
+  },
+  {
+   "say": "Now dig. In June {1889|eighteen eighty-nine}, a fire that began in a cabinet shop burned down much of the business district."
+  },
+  {
+   "say": "The town rebuilt in brick, and lifted its streets, in places by a whole storey. But the shops had already opened, down at the old level."
+  },
+  {
+   "say": "So people climbed ladders just to cross the road. Then new pavements closed the gap, and the old ones became tunnels, lit through that glass."
+  },
+  {
+   "say": "In {1907|nineteen oh seven} the city shut them, afraid of plague. They sat in the dark until {1965|nineteen sixty-five}, when a man called Bill Speidel started giving tours."
+  },
+  {
+   "say": "Is there really an older street below? Established. You can stand on it today, next to front doors that open onto a wall."
+  },
+  {
+   "say": "Next time the ground glows purple, look down. What do you think is under your street?"
+  }
+ ]
+}

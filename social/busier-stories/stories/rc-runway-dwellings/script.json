@@ -1,0 +1,30 @@
+{
+ "id": "rc-runway-dwellings",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in December {2026|twenty twenty-six}: about a hundred houses, five and a half thousand years old, where an airport will stand."
+  },
+  {
+   "say": "The place is Frolovskoye, in Russia's North Caucasus. The Russian Academy of Sciences dug from July to December."
+  },
+  {
+   "say": "They opened more than {150,000|a hundred and fifty thousand} square metres. About {20|twenty} football pitches. The homes were small rooms sunk into the ground, some barely four metres across."
+  },
+  {
+   "say": "Why it matters: these were Maykop people, centuries before the first pyramids. Until now, about {20|twenty} of their settlements had given us {62|sixty-two} buildings. In total."
+  },
+  {
+   "say": "And their pots carry signs. The known number jumped from about {30|thirty} to more than {130|a hundred and thirty}. Were they counting something? The team calls that an interpretation."
+  },
+  {
+   "say": "Now the caution. This is an announcement, not a full study. The first dates come from animal bones."
+  },
+  {
+   "say": "So, the biggest group of Maykop houses ever dug? Plausible. Published plans, house by house, would settle it."
+  },
+  {
+   "say": "The finds go to a museum. The airport is due by {2029|twenty twenty-nine}. Would you have moved the airport?"
+  }
+ ]
+}

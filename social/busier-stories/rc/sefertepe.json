@@ -1,0 +1,25 @@
+{
+ "story": "rc-sefertepe",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Sefertepe": "Seh-fair-teh-peh",
+    "Güldoğan": "Gool-doh-ahn",
+    "Gobekli Tepe": "Goh-beck-lee Teh-peh"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Sefertepe": "Seh-fair-teh-peh",
+    "Güldoğan": "Gool-doh-ahn",
+    "Gobekli Tepe": "Goh-beck-lee Teh-peh"
+   }
+  }
+ ]
+}

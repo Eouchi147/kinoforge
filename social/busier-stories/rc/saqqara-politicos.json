@@ -1,0 +1,31 @@
+{
+ "story": "rc-saqqara-politicos",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Saqqara": "Sakkara",
+    "Ptahshepses": "P-tah-shep-sess",
+    "Ikhetnefert": "Ee-ket-nefert",
+    "Ptah": "P-tah",
+    "Khamaat": "Kah-maht",
+    "Sabu": "Sah-boo"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Saqqara": "Sakkara",
+    "Ptahshepses": "P-tah-shep-sess",
+    "Ikhetnefert": "Ee-ket-nefert",
+    "Ptah": "P-tah",
+    "Khamaat": "Kah-maht",
+    "Sabu": "Sah-boo"
+   }
+  }
+ ]
+}

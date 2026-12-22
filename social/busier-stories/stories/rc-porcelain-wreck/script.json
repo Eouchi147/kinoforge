@@ -1,0 +1,30 @@
+{
+ "id": "rc-porcelain-wreck",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in June {2026|twenty twenty-six}: a ship full of Chinese porcelain, {600|six hundred} metres down. A watchmaker found it."
+  },
+  {
+   "say": "This is the Skagerrak, between Norway and Denmark. Espen Saastad makes watches. On the side, he surveys the seabed."
+  },
+  {
+   "say": "In May, an underwater robot went down on a cable {1|one} kilometre long. It filmed a ship with two masts, {22|twenty-two} metres long, sitting almost upright."
+  },
+  {
+   "say": "On board: blue and white porcelain, pieces of chandelier, barrels of grain, and closed crates. A shipment, stopped in time."
+  },
+  {
+   "say": "Now the caution. No name. No flag. No home port. And a fishing trawl has already dragged some cargo away."
+  },
+  {
+   "say": "One clue: a brick from the galley, stamped by a brickworks in Lübeck that closed in {1772|seventeen seventy-two}. Next, DNA tests on the grain."
+  },
+  {
+   "say": "So, a trading ship lost around {1750|seventeen fifty}? Strong evidence. The porcelain, the hull and the brick all fit. The full study is still to come."
+  },
+  {
+   "say": "The exact spot is being kept secret. The crates are still shut. Tea? Cloth? Medicine? What do you think is inside?"
+  }
+ ]
+}

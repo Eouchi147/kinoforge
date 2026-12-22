@@ -1,0 +1,30 @@
+{
+ "id": "rc-kukulkan",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Inside this pyramid is a pyramid. Inside that one, another. And under all of them: water."
+  },
+  {
+   "say": "The top one is El Castillo, in Mexico. {30|Thirty} metres tall, and about a thousand years old."
+  },
+  {
+   "say": "Now go in. In the {1930s|nineteen thirties}, diggers tunnelled inside and hit a second pyramid, {20|twenty} metres tall. In the dark sat a jaguar set with jade."
+  },
+  {
+   "say": "Go deeper. In {2016|twenty sixteen}, a Mexican team announced a third pyramid inside the second. About {10|ten} metres tall. Nobody saw it. They measured it."
+  },
+  {
+   "say": "How? {96|Ninety-six} flat electrodes, stuck down with medical gel, sent a current through the ground. No drilling."
+  },
+  {
+   "say": "And at the bottom: a flooded cave. {35|Thirty-five} metres long, and up to {20|twenty} metres deep. A natural sinkhole."
+  },
+  {
+   "say": "So is the third pyramid real? Strong evidence. A digger may even have touched it in the {1940s|nineteen forties}. But its age is still a guess."
+  },
+  {
+   "say": "Three pyramids, one inside the other, over dark water. What do you think is lying at the bottom?"
+  }
+ ]
+}

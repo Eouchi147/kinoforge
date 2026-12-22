@@ -1,0 +1,30 @@
+{
+ "id": "rc-mes-aynak",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Under this hill in Afghanistan lies a fortune in copper. On top of it stands a Buddhist city."
+  },
+  {
+   "say": "Mes Aynak, about {40|forty} kilometres from Kabul. Monasteries, and more than {400|four hundred} statues of the Buddha. Its best days were about {1,400|fourteen hundred} years ago."
+  },
+  {
+   "say": "Side one: mine it. It is the largest known copper deposit in Afghanistan, perhaps {6 million|six million} tonnes or more. A poor country could use the money."
+  },
+  {
+   "say": "Side two: save it. Below the city, diggers have begun to find an older site, from the Bronze Age. Blast it, and nobody will ever read it."
+  },
+  {
+   "say": "Side three: try both. Tunnel underneath, and leave the city standing. In {2024|twenty twenty-four} the government promised this. But old walls may not survive the shaking."
+  },
+  {
+   "say": "Where is it now? A Chinese company won the rights in {2007|two thousand and seven}. By {2025|twenty twenty-five} it hoped to start soon."
+  },
+  {
+   "say": "Is the city real, and right on top of the copper? Established. What happens next is not."
+  },
+  {
+   "say": "One: mine it. Two: save it. Three: try both. Your call. Which number?"
+  }
+ ]
+}

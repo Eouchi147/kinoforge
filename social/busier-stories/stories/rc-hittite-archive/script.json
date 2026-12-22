@@ -1,0 +1,30 @@
+{
+ "id": "rc-hittite-archive",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in October {2026|twenty twenty-six}: a royal archive of the Hittite empire. One clay tablet records the death of a baby princess."
+  },
+  {
+   "say": "The site is Kayalıpınar in central Turkey, once the Hittite city of Samuha. Çiğdem Maner of Koç University leads the dig."
+  },
+  {
+   "say": "This season: {131|a hundred and thirty-one} tablets and fragments. With last year's {53|fifty-three}, that makes {184|a hundred and eighty-four}. About {3,400|three thousand four hundred} years old, in Hittite and Hurrian."
+  },
+  {
+   "say": "They read like a palace inbox. Generals in the west report enemies all around and ask for soldiers, horses and chariots."
+  },
+  {
+   "say": "And a fever is spreading among the children. Omens are read for a princess still at the breast. Another tablet records her funeral."
+  },
+  {
+   "say": "Now the caution. These are first readings, by the excavators themselves. The full texts are not yet published or checked by others."
+  },
+  {
+   "say": "So, an epidemic at a Hittite court, written down as it happened? Plausible. The tablets are real. The readings must be published."
+  },
+  {
+   "say": "Someone pressed that news into wet clay. Too early to call? Tell us."
+  }
+ ]
+}

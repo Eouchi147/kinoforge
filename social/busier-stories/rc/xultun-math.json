@@ -1,0 +1,23 @@
+{
+ "story": "rc-xultun-math",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Xultun": "Shool-toon",
+    "Sak Tahn Waax": "Sahk Tahn Wahsh"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Xultun": "Shool-toon",
+    "Sak Tahn Waax": "Sahk Tahn Wahsh"
+   }
+  }
+ ]
+}

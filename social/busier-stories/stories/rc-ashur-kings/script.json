@@ -1,0 +1,33 @@
+{
+ "id": "rc-ashur-kings",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Three kings of Assyria have just turned up. Not in a tomb. In the gaps of the official list of kings."
+  },
+  {
+   "say": "The Assyrian King List survives in {3|three} cuneiform copies. Scholars long treated it as the definitive record."
+  },
+  {
+   "say": "In {2026|twenty twenty-six}, Alexander Edmonds of Münster and Eckart Frahm of Yale reread a set of damaged inscriptions. They found rulers the list leaves out."
+  },
+  {
+   "say": "An Ashur-uballit dedicated a ritual vessel to the god Ashur. He was deposed in {912|nine twelve} BCE, and his royal images were smashed."
+  },
+  {
+   "say": "A Tiglath-pileser sealed a land grant, and lasted about a year. A Shalmaneser was named on a stone monument, until someone sloppily erased him."
+  },
+  {
+   "say": "Why it matters: these were not untouchable monarchs. One royal family fought itself for the throne, and the winners edited the record."
+  },
+  {
+   "say": "The caution: each king rests on a few damaged lines, and other specialists still have to test the readings."
+  },
+  {
+   "say": "Three kings, erased from their own history. Real? Plausible."
+  },
+  {
+   "say": "And if these were cut from the list, how many more are still hiding? Give us your number."
+  }
+ ]
+}

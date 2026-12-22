@@ -1,0 +1,21 @@
+{
+ "story": "rc-jerusalem-drain",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "BCE": "B C E"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "BCE": "B C E"
+   }
+  }
+ ]
+}

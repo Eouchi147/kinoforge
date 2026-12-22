@@ -1,0 +1,30 @@
+{
+ "id": "rc-sefertepe",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in {2026|twenty twenty-six}: the oldest staircase in the world. It has five steps."
+  },
+  {
+   "say": "It is at Sefertepe, in Turkey, one of the stone age sites around Gobekli Tepe. Emre Güldoğan leads the dig. Stairs here are so well made, his team still uses them."
+  },
+  {
+   "say": "Five flat stones lead down into a round room. The bottom step is cut with a zigzag. More than {10,000|ten thousand} years ago, somebody decorated a stair."
+  },
+  {
+   "say": "And look where it leads. Pillars shaped like people. A red and white stone floor. A wolf and a crane, carved under your feet."
+  },
+  {
+   "say": "Why it matters: a stair means a planned building, and a way in. This was before pottery, and before the wheel."
+  },
+  {
+   "say": "Now the caution. This is a magazine report, not a full study. And the tower of Jericho, in Palestine, has a stair about as old, with {22|twenty-two} steps."
+  },
+  {
+   "say": "So, the oldest in the world? Plausible. Exact dates for both stairs, side by side, would settle it."
+  },
+  {
+   "say": "Every staircase you ever climbed has an ancestor. This one, or Jericho's? Which gets your vote?"
+  }
+ ]
+}

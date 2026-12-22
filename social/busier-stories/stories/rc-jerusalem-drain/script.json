@@ -1,0 +1,30 @@
+{
+ "id": "rc-jerusalem-drain",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in December {2026|twenty twenty-six}: the stone tunnel under Jerusalem that nobody could explain."
+  },
+  {
+   "say": "Jerusalem, Palestine. Archaeologists have followed the channel for {156|a hundred and fifty-six} metres, along the old valley that runs through the middle of the city."
+  },
+  {
+   "say": "Stone walls. Great slabs for a roof. It is just {1.1|one point one} metres high. You would have to crawl."
+  },
+  {
+   "say": "Somebody did. In {1867|eighteen sixty-seven}, the British explorer Charles Warren crawled in. He could not say how old it was. His team's arrows, drawn in soot, are still there."
+  },
+  {
+   "say": "Now the answer: rain. The team says it was built by the early {8th|eighth} century BCE, to carry rainwater towards a great dam of about {800|eight hundred} BCE."
+  },
+  {
+   "say": "Careful. A royal project? A main street on top? Those are the excavators' ideas. The dates need checking by others."
+  },
+  {
+   "say": "So was this one planned system for a whole city? Plausible. Independent dates would help."
+  },
+  {
+   "say": "A soot arrow waited {159|a hundred and fifty-nine} years in the dark. Convinced, or too early to call?"
+  }
+ ]
+}

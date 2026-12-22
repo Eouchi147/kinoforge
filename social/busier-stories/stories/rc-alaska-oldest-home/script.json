@@ -1,0 +1,30 @@
+{
+ "id": "rc-alaska-oldest-home",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in October {2026|twenty twenty-six}: the oldest home yet found in the Americas. It was smaller than a parking space."
+  },
+  {
+   "say": "A ridge above the Tanana River, in Alaska. Kelly Graf of the University of Kansas led the dig. Two Alaska Native elders are co-authors."
+  },
+  {
+   "say": "What they found: stained soil about {3|three} metres long, the mark of a wooden post, and a hearth. Age: about {13,800|thirteen thousand eight hundred} years."
+  },
+  {
+   "say": "Nearby: a big earth oven, and more than {80,000|eighty thousand} finds. Other early camps were quick hunting stops. Here, people stayed."
+  },
+  {
+   "say": "Now the caution. No walls survive. No roof. Graf herself only says it is probably the earliest."
+  },
+  {
+   "say": "What would settle it? More houses of the same age. The team was still digging this year."
+  },
+  {
+   "say": "So, the oldest home in the Americas? Plausible. The study is published and dated. The house is a shape in the dirt."
+  },
+  {
+   "say": "The elders gave this place its name. It means: they were there. Would you call it a home? Tell us."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "story": "rc-kukulkan",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Chichén Itzá": "Chee-chen Eet-sah",
+    "El Castillo": "El Kas-tee-yo",
+    "cenote": "seh-no-teh"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Chichén Itzá": "Chee-chen Eet-sah",
+    "El Castillo": "El Kas-tee-yo",
+    "cenote": "seh-no-teh"
+   }
+  }
+ ]
+}

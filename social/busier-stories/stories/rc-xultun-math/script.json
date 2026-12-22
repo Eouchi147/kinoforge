@@ -1,0 +1,30 @@
+{
+ "id": "rc-xultun-math",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Announced in July {2026|twenty twenty-six}: after {1,200|twelve hundred} years, a mathematician has his name back. White-chested Fox."
+  },
+  {
+   "say": "The place: Xultun, in the jungle of Guatemala. A small room with painted walls. One of the team calls it an old whiteboard in an abandoned office."
+  },
+  {
+   "say": "On the plaster: more than {50|fifty} tiny texts. Rough sums and tables, squeezed in like notes."
+  },
+  {
+   "say": "One formula, dated to {781|seven eighty-one}, ties the movements of Mars and Venus to the Maya calendar. No telescope. No computer."
+  },
+  {
+   "say": "Next to the sums are {11|eleven} faint signs. Scans brought them back. They read: so says Sak Tahn Waax. White-chested Fox."
+  },
+  {
+   "say": "So far, this is the only Maya mathematician whose work carries a name."
+  },
+  {
+   "say": "Can we trust it? Strong evidence. It is in a peer reviewed journal. But we do not know if Fox held the brush, or if someone was quoting the master."
+  },
+  {
+   "say": "A name on a wall, waiting in the dark for {1,200|twelve hundred} years. What would you want your wall to say about you?"
+  }
+ ]
+}

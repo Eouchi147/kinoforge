@@ -1,0 +1,23 @@
+{
+ "story": "rc-runway-dwellings",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Maykop": "My-kop",
+    "Frolovskoye": "Fra-lov-sko-yeh"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Maykop": "My-kop",
+    "Frolovskoye": "Fra-lov-sko-yeh"
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "story": "rc-ashur-kings",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Ashur-uballit": "Ashur oo-bah-lit",
+    "Tiglath-pileser": "Tiglath pill-ee-zer",
+    "Shalmaneser": "Shal-man-ee-zer",
+    "Münster": "Moon-ster"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Ashur-uballit": "Ashur oo-bah-lit",
+    "Tiglath-pileser": "Tiglath pill-ee-zer",
+    "Shalmaneser": "Shal-man-ee-zer",
+    "Münster": "Moon-ster"
+   }
+  }
+ ]
+}

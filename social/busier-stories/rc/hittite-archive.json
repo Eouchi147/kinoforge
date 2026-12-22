@@ -1,0 +1,31 @@
+{
+ "story": "rc-hittite-archive",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Kayalıpınar": "Kah-yah-luh-puh-nar",
+    "Çiğdem Maner": "Chee-dem Mah-nair",
+    "Koç": "Coach",
+    "Samuha": "Sah-moo-hah",
+    "Hurrian": "Hurry-an",
+    "Hittite": "Hit-ite"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Kayalıpınar": "Kah-yah-luh-puh-nar",
+    "Çiğdem Maner": "Chee-dem Mah-nair",
+    "Koç": "Coach",
+    "Samuha": "Sah-moo-hah",
+    "Hurrian": "Hurry-an",
+    "Hittite": "Hit-ite"
+   }
+  }
+ ]
+}
