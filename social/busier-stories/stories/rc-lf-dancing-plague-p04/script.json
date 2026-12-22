@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-dancing-plague-p04",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In the archives of Strasbourg, there is a note dated the {23rd|twenty-third} of July, {1518|fifteen eighteen}. The council has called in families whose children are dancing. Yes. Children."
+  },
+  {
+   "say": "The rule is simple. Keep your child safe at home, or pay towards the care. One poor servant, Staden Jerg, asks if his son can stay with the others. The money is raised. Fifteen shillings."
+  },
+  {
+   "say": "Two days later, the council writes to the bishop. The physicians have seen the sick, and they are calm. This is a natural illness, they say, brought on by the stars and the hot weather."
+  },
+  {
+   "say": "Think how that could have gone. In that century, a city that saw its people jerking in the street might have gone looking for a witch. Strasbourg asked for a second opinion."
+  },
+  {
+   "say": "And they write a prescription. Barley water, no wine. And music, but only the gentle kind. Lutes, fiddles, a small organ. No drums. No fifes. Somebody had thought hard about this playlist."
+  }
+ ]
+}

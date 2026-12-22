@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-lost-labyrinth-p01",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "A Greek traveller once swore that this building beat the pyramids. He had seen both. And then, he says, he ran out of words."
+  },
+  {
+   "say": "Three thousand rooms, he wrote. Courts inside courts, stone ceilings, carved walls. And a lower floor that the guards refused to show him."
+  },
+  {
+   "say": "Today that spot is a flat stretch of Egyptian desert, covered with stone chips, with a muddy canal cut through the middle. Where do you put three thousand rooms?"
+  },
+  {
+   "say": "Is Egypt's lost Labyrinth still under Hawara? We'll ask a tourist, a man with a measuring tape, a famous scan, and a trench that opened in {2026|twenty twenty-six}."
+  }
+ ]
+}

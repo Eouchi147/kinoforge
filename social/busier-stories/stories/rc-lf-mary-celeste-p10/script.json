@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-mary-celeste-p10",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Every wooden ship leaks, so the Mary Celeste carried a sounding rod. It works like the dipstick in a car. You drop it down beside the pump, pull it up, and read how deep the water is. It was found on deck, next to a pump that had been taken apart."
+  },
+  {
+   "say": "In {2007|two thousand and seven}, the film maker Anne MacGregor asked why. She found that the ship had just been rebuilt, and that the cargo before this one was coal. Sawdust and coal dust are the kind of thing that chokes a pump."
+  },
+  {
+   "say": "Then she redrew the last days from the log. The ship seems to have been about a hundred and twenty miles west of where the captain believed he was. At sea, you find that position with a clock, and his was probably wrong."
+  }
+ ]
+}

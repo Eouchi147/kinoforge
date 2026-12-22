@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-dancing-plague-p01",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "The doctors had a cure for the dancing. More music. It's July {1518|fifteen eighteen}, in the city of Strasbourg, and people are dancing in the streets who can't make themselves stop."
+  },
+  {
+   "say": "They aren't celebrating. Their families are called before the city council. The council sends for physicians, and the physicians send for instruments."
+  },
+  {
+   "say": "So why did hundreds of people dance in {1518|fifteen eighteen}? You've probably heard a version of this one. We went back to the city's own papers, and they tell a stranger story."
+  }
+ ]
+}

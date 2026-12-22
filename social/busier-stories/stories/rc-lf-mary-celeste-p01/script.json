@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-mary-celeste-p01",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "A ship is sailing herself across the Atlantic. It's December {1872|eighteen seventy-two}, between the Azores and Portugal. Some of her sails are set, some hang in rags, and nobody is at the wheel."
+  },
+  {
+   "say": "Sailors from another ship climb aboard. The cargo's there. There's food for six months. The crew's clothes are still in their chests. The one small boat is gone. And so are ten people, one of them two years old."
+  },
+  {
+   "say": "Why did the crew abandon the Mary Celeste? We'll follow the court records. But first we have to throw away the most famous part of the story."
+  }
+ ]
+}

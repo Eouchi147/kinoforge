@@ -1,0 +1,15 @@
+{
+ "story": "rc-lf-lost-labyrinth-p13",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Petrie": "Peetrie",
+    "Amenemhat": "Ah-men-em-hat"
+   }
+  }
+ ]
+}

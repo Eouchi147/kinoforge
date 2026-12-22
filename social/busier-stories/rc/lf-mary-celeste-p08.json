@@ -1,0 +1,16 @@
+{
+ "story": "rc-lf-mary-celeste-p08",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Deveau": "Devoh",
+    "Goudschaal": "Gowt-shahl",
+    "Volkert": "Folkert"
+   }
+  }
+ ]
+}

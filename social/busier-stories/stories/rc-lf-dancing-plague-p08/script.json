@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-dancing-plague-p08",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Fifteen people a day danced themselves to death in Strasbourg. That line is on half the internet. Do the sum for one month, and you get four hundred and fifty funerals."
+  },
+  {
+   "say": "The number is real, in a way. It comes from a later account, and every time it is passed on, it sounds a little more certain. The word perhaps tends to fall off in the post."
+  },
+  {
+   "say": "Now look for those funerals in the city's papers. The note about the parents: nothing. The letter to the bishop: nothing. The dancing ban: nothing. Not one death."
+  },
+  {
+   "say": "This is a city that wrote down fifteen shillings for one servant's boy. You'd think it might have mentioned fifteen funerals a day."
+  },
+  {
+   "say": "That silence isn't an answer. People danced to exhaustion in a hot July, and some may well have died. Specklin says many did. But he's sixty years away again, and much of what the city once kept burned in the war of {1870|eighteen seventy}."
+  }
+ ]
+}
