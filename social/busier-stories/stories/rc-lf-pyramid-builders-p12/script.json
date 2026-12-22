@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-pyramid-builders-p12",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "The Great Pyramid was about {146|a hundred and forty-six} metres high, and holds something like {2.3|two point three} million blocks."
+  },
+  {
+   "say": "Do the sum. Spread that over twenty years, working ten hours a day, and a block has to land every two minutes. Quarried, dragged, lifted and set. This is where every rival theory plants its flag. Fair enough."
+  },
+  {
+   "say": "There are clues. At Hatnub, an alabaster quarry used in Khufu's reign, a steep ramp was announced in {2018|twenty eighteen}. It has steps on both sides, and holes for thick wooden posts. Wrap a rope around a post, and men walking downhill could help to pull a sledge uphill."
+  },
+  {
+   "say": "But that's a quarry, not a pyramid. And in {2026|twenty twenty-six}, a new computer model put the ramps along the pyramid's own edges, then covered them up as it rose. Nobody has found one in the stone."
+  }
+ ]
+}

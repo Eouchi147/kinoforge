@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-babel-p08",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In the Louvre, in Paris, there's a clay tablet about the tower that reads like a maths lesson, with a scribe's name at the bottom."
+  },
+  {
+   "say": "It was copied in {229|two hundred and twenty-nine} BCE, from something older. And it gives the measurements. As long as it's wide, and as high as it's long. In our terms, about ninety metres each way."
+  },
+  {
+   "say": "Ninety metres is a thirty-storey building. It's close to the Statue of Liberty, from the ground to the torch. In mud and brick, on a plain as flat as a table."
+  },
+  {
+   "say": "Can we check the homework? Half of it, yes. The tablet says about ninety metres wide. The trench in the ground says ninety-one. Full marks."
+  },
+  {
+   "say": "The other half is harder. A tower exactly as high as it's wide sounds more like an ideal than a survey. The scholar Andrew George reads the tablet as a mathematical exercise, not a builder's plan."
+  }
+ ]
+}

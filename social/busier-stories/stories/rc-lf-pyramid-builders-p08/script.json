@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-pyramid-builders-p08",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "South of the Sphinx stands a huge old stone wall. Behind it lies a town that once smelled of baking bread."
+  },
+  {
+   "say": "From {1988|nineteen eighty-eight}, the archaeologist Mark Lehner and his team uncovered it. Long buildings, with rows of low platforms at the front, probably for sleeping. By Lehner's estimate, about {1,600|sixteen hundred} people could bed down there. And bakeries, with bread moulds as big as buckets."
+  },
+  {
+   "say": "Then somebody counted the rubbish. Old bones are like a household bin: they tell you who's been eating what. One estimate comes to eleven cattle and thirty-odd sheep and goats. Every day. That's meat for thousands of people."
+  },
+  {
+   "say": "Here's the honest catch. Most of what was dug belongs to the next two pyramids, Khafre's and Menkaure's. Khufu's own town is probably close by, and may lie partly underneath. So this is the sister site, one generation later."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "story": "rc-lf-sunken-egypt-p12",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Heracleion": "Hera-klay-on",
+    "Abu Qir": "Aboo Keer"
+   }
+  }
+ ]
+}
