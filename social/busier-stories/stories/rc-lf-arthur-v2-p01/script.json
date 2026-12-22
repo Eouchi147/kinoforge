@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-arthur-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "This is King Arthur. A gold crown, and shining armour. A magic sword. A castle called Camelot. A round table, and a wizard."
+  },
+  {
+   "say": "He looks like one man. But he was built, piece by piece, by many people, over a thousand years. And nearly every piece has a date on it."
+  },
+  {
+   "say": "So we are going to do something rude. We are going to undress the king. We start with the newest piece, and we work back, all the way to the year {500|five hundred}."
+  },
+  {
+   "say": "If there was a real man inside, that is where he has to be. Is anybody in there?"
+  }
+ ]
+}

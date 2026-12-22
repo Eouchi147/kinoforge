@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-arthur-v2-p06",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "But wait. Don't we have his grave? In {1191|eleven ninety-one}, the monks of Glastonbury said yes."
+  },
+  {
+   "say": "They dug between two old pillars, and found a cross made of lead. It said: here lies the famous King Arthur, in the isle of Avalon. Under it was a hollow tree trunk, with the bones of a huge man, and of a woman."
+  },
+  {
+   "say": "A body, with a name tag. What more could you want? Well, look at the date. Seven years earlier, the abbey had burned down. The monks had to build it again, and that costs money. And nothing brings visitors like a famous king."
+  },
+  {
+   "say": "Then look at the name tag. It calls him a king, and it says Avalon. Those are the pieces that Geoffrey had made famous, only fifty-five years before."
+  },
+  {
+   "say": "Can we test the bones? No. They were moved to a grand tomb, and lost when the abbey was closed, in the {1530s|fifteen thirties}. The cross is gone too. All we have is a drawing."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "story": "rc-lf-arthur-v2-p01",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Gildas": "Gill-dass",
+    "Badon": "Baydon",
+    "Tintagel": "Tintajel",
+    "Artognou": "Artog-noo",
+    "Wace": "Wayce",
+    "Cabal": "Cabbal",
+    "Riothamus": "Rye-othamus"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Gildas": "Gill-dass",
+    "Badon": "Baydon",
+    "Tintagel": "Tintajel",
+    "Artognou": "Artog-noo",
+    "Wace": "Wayce",
+    "Cabal": "Cabbal",
+    "Riothamus": "Rye-othamus"
+   }
+  }
+ ]
+}

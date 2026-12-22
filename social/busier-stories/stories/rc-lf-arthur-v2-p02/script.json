@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-arthur-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Start with the armour. Steel, from head to toe. That is how knights looked in the fourteen hundreds, when Thomas Malory wrote the version most people know. He wrote it in prison, and he asks the reader to pray that he gets out."
+  },
+  {
+   "say": "A fighter from the year {500|five hundred} had a cloak, a shield and a spear. If he was rich, he had a shirt made of iron rings. So the shiny suit comes off."
+  },
+  {
+   "say": "Next, the sword in the stone. A poet put it there, around the year {1200|twelve hundred}. In his story, it was stuck in an anvil, on top of a stone. Take it away."
+  },
+  {
+   "say": "The Grail. The first time we meet it, in the {1180s|eleven eighties}, it is a beautiful serving dish, in a strange castle. A few years later, another writer made it the cup from the Last Supper."
+  }
+ ]
+}

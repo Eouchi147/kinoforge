@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-arthur-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Now, the big one. Around {1136|eleven thirty-six}, a man called Geoffrey of Monmouth wrote a history of the kings of Britain. And he gave Arthur a whole life."
+  },
+  {
+   "say": "A magic birth, at Tintagel. A wizard called Merlin. A court full of lords. A war in which he beats half of Europe. And a last journey, to the isle of Avalon."
+  },
+  {
+   "say": "Geoffrey said he had not made it up. It all came from a very old book, that a friend had given him. Nobody has ever found that book."
+  },
+  {
+   "say": "It was a hit. More than two hundred copies from the Middle Ages still exist. And every one of them was written by hand."
+  },
+  {
+   "say": "Not everybody loved it. Another historian, William of Newburgh, was furious. Only someone who knows nothing about the past, he wrote, could doubt how shamelessly this man lies."
+  }
+ ]
+}

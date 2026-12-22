@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-arthur-v2-p03",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Sir Lancelot, the best knight of all? He arrives in the {1170s|eleven seventies}. And Camelot, the castle that everybody looks for? Same poem. The poet mentions it once, and moves on."
+  },
+  {
+   "say": "And the round table? That is from {1155|eleven fifty-five}. A poet called Wace says that the king's men kept fighting about who should sit at the top. A round table has no top. Problem solved."
+  },
+  {
+   "say": "You can still see one. It hangs on a wall in Winchester, five and a half metres across, and as heavy as a car. For centuries, people said it was the real one. Then scientists counted the rings in the wood. It was made around {1270|twelve seventy}, probably for a king who was a big fan."
+  }
+ ]
+}
