@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-zhang-qian",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Zhang Qian": "Jahng Chyen",
+    "Xiongnu": "Shyong-noo",
+    "Chang'an": "Chahng-ahn"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Zhang Qian": "Jahng Chyen",
+    "Xiongnu": "Shyong-noo",
+    "Chang'an": "Chahng-ahn"
+   }
+  }
+ ]
+}

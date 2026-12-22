@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-nineveh",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The king's library is on fire. For most libraries, this would be the end."
+  },
+  {
+   "say": "Nineveh, capital of Assyria, {612 BC|six hundred and twelve B C}. Babylonians and Medes have broken in. The palaces are burning."
+  },
+  {
+   "say": "Decades earlier, King Ashurbanipal sent agents across his empire to gather writing. Omens. Medicine. The story of Gilgamesh."
+  },
+  {
+   "say": "Most kings could not read. He could, and he boasted of it. He had even studied, he said, inscriptions from before the flood."
+  },
+  {
+   "say": "Now invaders smash his library. The flames reach the pieces. A book of paper burns. But these books are clay, and clay bakes."
+  },
+  {
+   "say": "The palace falls in. For more than two thousand four hundred years, the library lies under a hill, broken, and baked hard."
+  },
+  {
+   "say": "In {1850|eighteen fifty} Austen Henry Layard's diggers hit rooms full of tablets. Soon Hormuzd Rassam finds a second palace, and more. Thousands of pieces."
+  },
+  {
+   "say": "The record? Strong evidence. The British Museum says the fire baked many tablets harder. How many were lost, nobody knows."
+  },
+  {
+   "say": "What remains? More than {30,000|thirty thousand} tablets and fragments, in London. They burned the king's library. That is why we can read it."
+  }
+ ]
+}

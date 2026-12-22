@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-mummy-brown",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Burne-Jones": "Burn Jones",
+    "Roberson": "Robberson",
+    "Roberson's": "Robbersons"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Burne-Jones": "Burn Jones",
+    "Roberson": "Robberson",
+    "Roberson's": "Robbersons"
+   }
+  }
+ ]
+}

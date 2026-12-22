@@ -1,0 +1,30 @@
+{
+ "id": "rc-wr-knorozov",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A friar is burning books. It is {1562|fifteen sixty-two}, in Yucatán, and the books are Maya."
+  },
+  {
+   "say": "His name is Diego de Landa. A few years later, the same man writes down a Maya alphabet, a sign for every letter."
+  },
+  {
+   "say": "It never works. Try to read a Maya text with it, and you get nonsense."
+  },
+  {
+   "say": "Then, in the Soviet Union, a young man named Yuri Knorozov opens Landa's page. He has never seen a Maya city. He has a question. What if the friar misunderstood his own list?"
+  },
+  {
+   "say": "Landa asked for letters. His Maya informant answered with sounds. Not B, but beh. They are not letters. They are syllables."
+  },
+  {
+   "say": "He publishes in {1952|nineteen fifty-two}. Eric Thompson, the great man of the field, fights the idea for decades. Knorozov works on, and names his cat, Asya, co-author of a manuscript."
+  },
+  {
+   "say": "The record? Established. The signs can be read. But forget the tale that he saved a Maya book from burning Berlin. He denied it himself."
+  },
+  {
+   "say": "What remains? Landa's page of signs, in an old copy in Madrid. The man who burned the books left the key."
+  }
+ ]
+}

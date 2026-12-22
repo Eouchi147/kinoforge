@@ -1,0 +1,29 @@
+{
+ "story": "rc-wr-nineveh",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Ashurbanipal": "Ashoor-bah-nipal",
+    "Nineveh": "Ninneva",
+    "Medes": "Meeds",
+    "Layard": "Laird",
+    "Hormuzd Rassam": "Hormuzd Rassahm"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Ashurbanipal": "Ashoor-bah-nipal",
+    "Nineveh": "Ninneva",
+    "Medes": "Meeds",
+    "Layard": "Laird",
+    "Hormuzd Rassam": "Hormuzd Rassahm"
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-archimedes",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A knife scrapes the ink from a page. The priest needs clean parchment, and this old book will do."
+  },
+  {
+   "say": "Jerusalem, {1229|twelve twenty-nine}. The priest is Johannes Myronas. The book is a Greek copy of Archimedes, already more than two centuries old."
+  },
+  {
+   "say": "He takes it apart, washes the pages, and writes prayers across the mathematics. Archimedes disappears."
+  },
+  {
+   "say": "Constantinople, {1906|nineteen oh six}. A Danish scholar, Johan Heiberg, looks past the prayers and sees faint lines underneath. He is reading The Method, a work the world had lost."
+  },
+  {
+   "say": "Then the book itself vanishes. When it comes up for auction in {1998|nineteen ninety-eight}, mould is eating it, and fake medieval pictures cover four pages."
+  },
+  {
+   "say": "A buyer who will not be named pays two million dollars, then lends it to scientists. At Stanford, X-rays find iron under the gold paint. Ink. Line by line, Archimedes comes back."
+  },
+  {
+   "say": "The record? Established. No other copy of The Method survives. Who forged the pictures is not certain."
+  },
+  {
+   "say": "What remains? One battered prayer book, with Archimedes underneath, owned by someone who has never given a name."
+  },
+  {
+   "say": "The prayers buried Archimedes. They also kept him safe."
+  }
+ ]
+}

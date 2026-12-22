@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-lanse",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Helge": "Helgeh",
+    "Anne Stine": "Anna Steena",
+    "L'Anse aux Meadows": "Lance oh Meadows"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Helge": "Helgeh",
+    "Anne Stine": "Anna Steena",
+    "L'Anse aux Meadows": "Lance oh Meadows"
+   }
+  }
+ ]
+}

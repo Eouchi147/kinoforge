@@ -1,0 +1,27 @@
+{
+ "story": "rc-wr-kon-tiki",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Heyerdahl": "Hayerdahl",
+    "Haugland": "Howgland",
+    "Watzinger": "Vatsinger",
+    "Raroia": "Rahroya"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Heyerdahl": "Hayerdahl",
+    "Haugland": "Howgland",
+    "Watzinger": "Vatsinger",
+    "Raroia": "Rahroya"
+   }
+  }
+ ]
+}

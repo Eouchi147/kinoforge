@@ -1,0 +1,27 @@
+{
+ "story": "rc-wr-knorozov",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Knorozov": "Kuh-nor-uh-zoff",
+    "Yucatán": "Yoo-ka-tan",
+    "Asya": "Ah-sya",
+    "Landa": "Lahnda"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Knorozov": "Kuh-nor-uh-zoff",
+    "Yucatán": "Yoo-ka-tan",
+    "Asya": "Ah-sya",
+    "Landa": "Lahnda"
+   }
+  }
+ ]
+}

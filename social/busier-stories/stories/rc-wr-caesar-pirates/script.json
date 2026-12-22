@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-caesar-pirates",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Twenty talents, say the pirates. Their prisoner laughs at them. They have no idea who they have caught. He offers fifty."
+  },
+  {
+   "say": "The island of Pharmacusa, off what is now Turkey, around {75 BC|seventy-five BC}. The prisoner is about twenty-five. His name: Julius Caesar."
+  },
+  {
+   "say": "His men sail off to find the money. He stays, with one friend and two attendants. At bedtime, he orders the pirates to stop talking."
+  },
+  {
+   "say": "For {38|thirty-eight} days he joins their games. He reads them his poems. Anyone unimpressed is called an illiterate barbarian, to his face."
+  },
+  {
+   "say": "And often, laughing, he threatens to hang them all. The pirates are delighted. Just a boy, joking."
+  },
+  {
+   "say": "Then the ransom comes from Miletus. Free, he mans ships there and sails straight back. They are still at anchor."
+  },
+  {
+   "say": "The governor stalls, eyeing their money. So Caesar takes the men and crucifies them. One writer adds that he had their throats cut first."
+  },
+  {
+   "say": "The record? Strong evidence. Plutarch and Suetonius both tell it, more than a century later. One has him carefree. The other has him furious."
+  },
+  {
+   "say": "What remains? Those two books, and the island, now called Farmakonisi. They thought he was joking."
+  }
+ ]
+}

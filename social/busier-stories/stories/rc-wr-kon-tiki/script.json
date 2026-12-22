@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-kon-tiki",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A sleeping bag blows off the raft. Herman Watzinger grabs for it, a wave hits, and he is in the sea."
+  },
+  {
+   "say": "It is July {1947|nineteen forty-seven}, mid Pacific. Six men and a parrot are drifting west from Peru on balsa logs."
+  },
+  {
+   "say": "The rope they throw snags on an oar. So Knut Haugland dives in with a lifebelt and swims. They haul both men back."
+  },
+  {
+   "say": "Their skipper is Thor Heyerdahl. He believes South Americans sailed rafts like this one, and settled Polynesia. Some experts gave it two weeks."
+  },
+  {
+   "say": "It lasts {101|a hundred and one} days, until a reef at Raroia stops it. The world falls in love with them."
+  },
+  {
+   "say": "But Heyerdahl was wrong. Polynesia was settled from the west, island by island, by its own navigators."
+  },
+  {
+   "say": "Then, in {2020|twenty twenty}, scientists read the DNA of {807|eight hundred and seven} people. Polynesians and Native Americans had met, around {AD 1200|the year twelve hundred}."
+  },
+  {
+   "say": "The record? Strong evidence. For a meeting, not for settlers. The researchers' best guess: Polynesians did the sailing."
+  },
+  {
+   "say": "What remains? The raft itself, in a museum in Oslo. It carried the wrong answer across an ocean. And a good question."
+  }
+ ]
+}

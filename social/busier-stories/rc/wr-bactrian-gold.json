@@ -1,0 +1,27 @@
+{
+ "story": "rc-wr-bactrian-gold",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Tillya Tepe": "TIL-ya TEH-peh",
+    "Sarianidi": "Sar-ee-ah-NEE-dee",
+    "Masoudi": "Ma-SOO-dee",
+    "Omara": "Oh-MAH-ra"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Tillya Tepe": "TIL-ya TEH-peh",
+    "Sarianidi": "Sar-ee-ah-NEE-dee",
+    "Masoudi": "Ma-SOO-dee",
+    "Omara": "Oh-MAH-ra"
+   }
+  }
+ ]
+}

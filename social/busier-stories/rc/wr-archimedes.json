@@ -1,0 +1,25 @@
+{
+ "story": "rc-wr-archimedes",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Johannes Myronas": "Yo-hannes Mirronas",
+    "Heiberg": "High-berg",
+    "Archimedes": "Arkimeedeez"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Johannes Myronas": "Yo-hannes Mirronas",
+    "Heiberg": "High-berg",
+    "Archimedes": "Arkimeedeez"
+   }
+  }
+ ]
+}

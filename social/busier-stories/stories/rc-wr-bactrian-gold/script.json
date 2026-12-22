@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-bactrian-gold",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Sparks fly in a vault in Kabul. The keys are lost. A man is cutting the safe open with a circular saw."
+  },
+  {
+   "say": "Go back to {1978|nineteen seventy-eight}. At Tillya Tepe, in northern Afghanistan, a worker clearing earth spots a small gold disc."
+  },
+  {
+   "say": "The archaeologist Viktor Sarianidi opens six graves. They hold {20,578|twenty thousand, five hundred and seventy-eight} objects. One young woman wears a gold crown that folds for travel."
+  },
+  {
+   "say": "Then war. In {1989|nineteen eighty-nine}, Omara Khan Masoudi of the museum helps hide it all in a bank vault at the presidential palace."
+  },
+  {
+   "say": "Governments fall. In {2001|two thousand and one}, the Taliban smash the museum's statues. Where is the gold? The few who know keep silent."
+  },
+  {
+   "say": "Now it is {2004|two thousand and four}. The saw takes {15|fifteen} minutes. The door swings open. All of it is there."
+  },
+  {
+   "say": "The record? Established. But the Taliban returned in {2021|twenty twenty-one}. The museum's director says he has seen the gold since, intact. We only have his word."
+  },
+  {
+   "say": "What remains? The crown, two thousand years old, last reported safe in Kabul. Made to be packed, and carried away."
+  },
+  {
+   "say": "Could you have kept that secret?"
+  }
+ ]
+}

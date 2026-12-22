@@ -1,0 +1,33 @@
+{
+ "id": "rc-wr-magna-carta",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Twenty-seven dollars and fifty cents. For that, Harvard Law School has just bought a stained old copy of Magna Carta."
+  },
+  {
+   "say": "{1946|Nineteen forty-six}. The London auction catalogue had called it a copy from {1327|thirteen twenty-seven}. The seller, a flying ace named Forster Maynard, got forty-two pounds."
+  },
+  {
+   "say": "Harvard files it as manuscript {172|one seventy-two}. And there it stays, for over seventy-five years."
+  },
+  {
+   "say": "Then David Carpenter, a historian in London, is at his screen, studying unofficial copies. He opens Harvard's."
+  },
+  {
+   "say": "He stops. A tall capital E. A whole first line in stretched, narrow letters. He has seen lettering like that before. On the originals."
+  },
+  {
+   "say": "With Nicholas Vincent, another historian, he compares it to the six known originals from {1300|thirteen hundred}. The size fits. Under ultraviolet light, they check the text. The words fit too."
+  },
+  {
+   "say": "The record? Established. This is an original, issued under King Edward the First. Less certain is where it was sent. Perhaps to Appleby, in northern England."
+  },
+  {
+   "say": "What remains? One sheet of parchment, over seven hundred years old, still at Harvard. One of seven known from that year."
+  },
+  {
+   "say": "What else is lying in a drawer, under the wrong label?"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "story": "rc-wr-caesar-pirates",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Pharmacusa": "Farma-KOO-sa",
+    "Miletus": "My-LEE-tus",
+    "Farmakonisi": "Farma-ko-NEE-see",
+    "Suetonius": "Swee-TOH-nee-us",
+    "Plutarch": "PLOO-tark"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Pharmacusa": "Farma-KOO-sa",
+    "Miletus": "My-LEE-tus",
+    "Farmakonisi": "Farma-ko-NEE-see",
+    "Suetonius": "Swee-TOH-nee-us",
+    "Plutarch": "PLOO-tark"
+   }
+  }
+ ]
+}

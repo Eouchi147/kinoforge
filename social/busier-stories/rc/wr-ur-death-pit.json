@@ -1,0 +1,27 @@
+{
+ "story": "rc-wr-ur-death-pit",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Ur": "Oor",
+    "Woolley": "Wully",
+    "Woolley's": "Wullys",
+    "lapis": "lappis"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Ur": "Oor",
+    "Woolley": "Wully",
+    "Woolley's": "Wullys",
+    "lapis": "lappis"
+   }
+  }
+ ]
+}

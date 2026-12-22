@@ -1,0 +1,23 @@
+{
+ "story": "rc-wr-ten-thousand",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Xenophon": "Zenofon",
+    "Anabasis": "Anabbasis"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Xenophon": "Zenofon",
+    "Anabasis": "Anabbasis"
+   }
+  }
+ ]
+}
