@@ -1,0 +1,23 @@
+{
+ "story": "rc-cure-pozzino-pills",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Pozzino": "Pot zeeno",
+    "Pliny": "Plinny"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Pozzino": "Pot zeeno",
+    "Pliny": "Plinny"
+   }
+  }
+ ]
+}

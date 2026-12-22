@@ -1,0 +1,23 @@
+{
+ "story": "rc-cure-borneo-amputation",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Liang": "Lee-ang",
+    "Tebo": "Teh-bo"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Liang": "Lee-ang",
+    "Tebo": "Teh-bo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-first-can-opener",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Here is your dinner. It is inside this. And nobody has invented the can opener."
+  },
+  {
+   "say": "Peter Durand patented the tin can in {1810|eighteen ten}. By {1813|eighteen thirteen}, a London factory was making them."
+  },
+  {
+   "say": "They were built like safes: iron, up to nearly five millimetres thick. The can could weigh more than the food."
+  },
+  {
+   "say": "How long was the wait for an opener? Is it A, five months? B, five years? Or C, {45|forty-five} years?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. {45|Forty-five} years. Robert Yeates made a claw for it in {1855|eighteen fifty-five}. Before that, the instructions said: chisel and hammer. Soldiers, the story goes, used bayonets."
+  },
+  {
+   "say": "In {1858|eighteen fifty-eight}, Ezra Warner added a sickle, to saw round the lid. Shops kept one, and the clerk opened your can before you carried it home."
+  },
+  {
+   "say": "Is the long wait real? Established. The patents are dated. The first cans were too thick for a gadget."
+  },
+  {
+   "say": "The little wheel only came in {1870|eighteen seventy}. So what do you own today that is still waiting for its opener?"
+  }
+ ]
+}

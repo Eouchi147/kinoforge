@@ -1,0 +1,27 @@
+{
+ "story": "rc-cure-sushruta-nose",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Cowasjee": "Kah wahs jee",
+    "Sushruta": "Soo-shroota",
+    "Samhita": "Sum-heeta",
+    "Carpue": "Car-pew"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Cowasjee": "Kah wahs jee",
+    "Sushruta": "Soo-shroota",
+    "Samhita": "Sum-heeta",
+    "Carpue": "Car-pew"
+   }
+  }
+ ]
+}

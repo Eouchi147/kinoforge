@@ -1,0 +1,36 @@
+{
+ "id": "rc-cure-willow-bark",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Around {1757|seventeen fifty-seven}, an English clergyman chewed a tree. It tasted awful. So he gave it to {50|fifty} people."
+  },
+  {
+   "say": "The tree was a willow. Edward Stone believed that cures grow near their causes. Fevers loved wet ground. So did willows."
+  },
+  {
+   "say": "He dried a pound of bark on a baker's oven and dosed the sick every four hours. In {1763|seventeen sixty-three}, he told the Royal Society it hardly ever failed."
+  },
+  {
+   "say": "Did the ancient Greek Hippocrates get there first, with willow for pain? True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False, it seems. In his writings, willow turns up once: burn the leaves, and use the smoke."
+  },
+  {
+   "say": "The bark does hold salicin, a cousin of aspirin. But the name aspirin comes from another plant: meadowsweet, or Spiraea."
+  },
+  {
+   "say": "So, would his bark work? Plausible. A review of trials found moderate evidence that willow extract eases back pain."
+  },
+  {
+   "say": "His toughest fevers only broke when he mixed in Peruvian bark. It holds quinine, which kills malaria."
+  },
+  {
+   "say": "Wrong theory, right tree. Would you have swallowed it?"
+  }
+ ]
+}

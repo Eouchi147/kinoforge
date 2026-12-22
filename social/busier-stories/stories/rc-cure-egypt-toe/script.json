@@ -1,0 +1,36 @@
+{
+ "id": "rc-cure-egypt-toe",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This big toe is wood and leather. It is nearly {3,000|three thousand} years old. And somebody has taken it for a test drive."
+  },
+  {
+   "say": "Well, a copy. The real one was on a woman's mummy, buried near Luxor, in Egypt. It even has a hinge."
+  },
+  {
+   "say": "Here is another: linen, glue and plaster, with signs of wear. So did people really walk on these?"
+  },
+  {
+   "say": "A scientist, Jacky Finch, found {two|two} volunteers with no right big toe. She gave them copies, and Egyptian sandals."
+  },
+  {
+   "say": "Now guess. Which copy bent most like a real toe? Is it A, wood and leather? Or B, linen and glue?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Linen, with {87|eighty-seven} per cent of the bend. Wood got {78|seventy-eight}. The second walker managed less."
+  },
+  {
+   "say": "But for comfort, wood won."
+  },
+  {
+   "say": "So would it work? Strong evidence. Sandals with no toe pushed the pressure up. With the copies, no bad pressure points."
+  },
+  {
+   "say": "So which toe would you wear? The one that bends, or the one that feels good?"
+  }
+ ]
+}

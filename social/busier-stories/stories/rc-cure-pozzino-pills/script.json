@@ -1,0 +1,33 @@
+{
+ "id": "rc-cure-pozzino-pills",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "These pills sank with a ship, more than {2,000|two thousand} years ago. The tin kept them dry."
+  },
+  {
+   "say": "The wreck lies off Tuscany, {18|eighteen} metres down. On board: a bronze cupping vessel, a stone mortar, and {136|a hundred and thirty-six} little wooden vials. Probably a doctor's kit."
+  },
+  {
+   "say": "And one small tin of flat grey tablets, {4|four} centimetres wide. Try swallowing that."
+  },
+  {
+   "say": "So what were they for? Is it A, seasickness? B, sore eyes? Or C, hair loss?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Sore eyes, say the chemists. In {2013|twenty thirteen}, they read the recipe. Mostly zinc. Then starch, beeswax, pine resin, fats, and threads of linen."
+  },
+  {
+   "say": "You did not swallow it. You ground it up with water, and dabbed it on. Pliny himself wrote that zinc ore was good for eyes."
+  },
+  {
+   "say": "Would it work? Plausible. We still put zinc in wound dressings. But one expert calls the eye evidence a little thin. How well it worked, nobody knows."
+  },
+  {
+   "say": "The tin came without instructions. Would you put it in your eye?"
+  }
+ ]
+}

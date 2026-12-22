@@ -1,0 +1,33 @@
+{
+ "id": "rc-cure-honey-wounds",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Do not eat this honey. In ancient Egypt, it went on your wound."
+  },
+  {
+   "say": "It is in a surgeon's scroll, about {3,600|three thousand six hundred} years old. Day one: fresh meat. After that: grease, honey and lint, every day, until the patient recovers."
+  },
+  {
+   "say": "So does honey work? Is it A, never? B, on some wounds? Or C, on every wound?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. On some. In {2015|twenty fifteen}, reviewers weighed {26|twenty-six} trials, with {3,011|three thousand and eleven} patients."
+  },
+  {
+   "say": "In two trials, second degree burns healed four to five days sooner than under ordinary dressings. Infected surgical cuts did better too, in one small trial. Leg ulcers and diabetic feet? Unclear."
+  },
+  {
+   "say": "Why would it work? Honey is mostly sugar. It drags water out of bacteria. And it is acid."
+  },
+  {
+   "say": "Would it work? Mixed record. Good on some burns, unproven on most wounds. And hospitals use sterile honey, not the jar on your toast."
+  },
+  {
+   "say": "So the scroll was on to something. Which of your grandmother's cures deserves a trial?"
+  }
+ ]
+}

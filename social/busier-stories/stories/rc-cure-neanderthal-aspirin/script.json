@@ -1,0 +1,30 @@
+{
+ "id": "rc-cure-neanderthal-aspirin",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This Neanderthal had toothache. More than {40,000|forty thousand} years ago. Did he take something for it?"
+  },
+  {
+   "say": "He lived at El Sidrón cave, in Spain. An abscess had scarred his jaw. He also had a gut bug that causes diarrhoea. Not a good week."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, scientists tested his tartar, the hard crust a dentist scrapes off. It had trapped DNA."
+  },
+  {
+   "say": "Exhibit A: poplar, a tree that holds salicylic acid, the natural painkiller behind aspirin. Exhibit B: Penicillium, the mould that gave us penicillin."
+  },
+  {
+   "say": "So, members of the jury. The case for medicine: he was ill. And the other Neanderthals they tested had no such mould."
+  },
+  {
+   "say": "The case against: the same study found a pine that grows only in East Asia. So some matches look wrong. And mould also grows on old food."
+  },
+  {
+   "say": "Would it work? Mixed record. The DNA is there. The doctor's note is not."
+  },
+  {
+   "say": "So, was it medicine, or a mouldy lunch? One seat is empty. You are the jury."
+  }
+ ]
+}

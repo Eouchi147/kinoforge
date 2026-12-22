@@ -1,0 +1,25 @@
+{
+ "story": "rc-cure-neanderthal-aspirin",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Sidrón": "See dron",
+    "salicylic": "sally sillic",
+    "Penicillium": "Penny sillium"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Sidrón": "See dron",
+    "salicylic": "sally sillic",
+    "Penicillium": "Penny sillium"
+   }
+  }
+ ]
+}

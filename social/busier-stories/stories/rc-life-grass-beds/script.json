@@ -1,0 +1,36 @@
+{
+ "id": "rc-life-grass-beds",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The oldest bed we know of is {200,000|two hundred thousand} years old. And it seems to have come with pest control."
+  },
+  {
+   "say": "It lay in Border Cave, in South Africa. No frame. No pillow. Just bundles of broad grass, at the back of the cave."
+  },
+  {
+   "say": "But under the grass was a layer of ash. Why? Is it A, to hide a smell? B, to stop bugs? Or C, to scare off lions?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Most likely, bugs. Fine ash clogs the parts an insect breathes and bites with, then dries it out."
+  },
+  {
+   "say": "On top were traces of camphor bush. In East Africa, people still use it against insects."
+  },
+  {
+   "say": "And when the bed got old? It seems they burned it. Pests gone, floor clean, fresh ash for the next one."
+  },
+  {
+   "say": "Stone chips in the grass show people made tools there too. Working from bed is nothing new."
+  },
+  {
+   "say": "The bed is real. The bug-proofing is plausible. It all fits, but nobody left instructions."
+  },
+  {
+   "say": "So, how old is your mattress?"
+  }
+ ]
+}

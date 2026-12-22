@@ -1,0 +1,23 @@
+{
+ "story": "rc-life-hair-gel",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Dakhleh": "Dack-luh",
+    "natron": "nay-tron"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Dakhleh": "Dack-luh",
+    "natron": "nay-tron"
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "rc-cure-sushruta-nose",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This man has a new nose. It used to be his forehead."
+  },
+  {
+   "say": "Cowasjee drove bullocks for the British Army in India. Then Tipu Sultan's soldiers caught him, and cut off his nose."
+  },
+  {
+   "say": "A year later, he went to a man from the potters' caste, who made noses."
+  },
+  {
+   "say": "How do you get the shape right? A, a drawing? B, a nose of wax? Or C, a brick mould?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Wax. He shaped it on the face, pressed it flat, and laid it on the forehead."
+  },
+  {
+   "say": "Then he cut round it, left one strip attached, and turned the skin down over the gap."
+  },
+  {
+   "say": "The idea is ancient. The Sushruta Samhita, an old Indian surgery book, measures the nose with a leaf, and borrows skin from the cheek."
+  },
+  {
+   "say": "In {1814|eighteen fourteen}, Joseph Carpue tried it in London. No anaesthetic. The bandage came off. A friend cried: My God, there is a nose!"
+  },
+  {
+   "say": "Would it work? Established. Surgeons still do it today. Would you trust a potter with your face?"
+  }
+ ]
+}

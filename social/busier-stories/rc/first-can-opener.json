@@ -1,0 +1,21 @@
+{
+ "story": "rc-first-can-opener",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Yeates": "Yates"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Yeates": "Yates"
+   }
+  }
+ ]
+}

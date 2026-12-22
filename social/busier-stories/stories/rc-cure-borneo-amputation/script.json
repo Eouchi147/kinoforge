@@ -1,0 +1,33 @@
+{
+ "id": "rc-cure-borneo-amputation",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A child in Borneo once lost a foot. Not to an animal. To a surgeon, {31,000|thirty-one thousand} years ago."
+  },
+  {
+   "say": "The grave is in a cave called Liang Tebo. The left foot is missing, with the end of the leg above it."
+  },
+  {
+   "say": "How long did the patient live? Is it A, a few days? B, a few months? Or C, six years or more?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Six to nine years, at least. The bone healed over, with no sign of infection. The child grew up, to about twenty."
+  },
+  {
+   "say": "An accident? A fall or a bite crushes bone. This cut is clean and slanted: a sharp edge."
+  },
+  {
+   "say": "Then came years of help. In steep limestone hills, the patient rarely walked. Others must have cared for them."
+  },
+  {
+   "say": "Would it work? Strong evidence. One skeleton, but clear bone. The next oldest the team could find is about {24,000|twenty-four thousand} years younger."
+  },
+  {
+   "say": "At the end, someone set stones by the head and arms. No name survives. Only the care. Who would carry you?"
+  }
+ ]
+}

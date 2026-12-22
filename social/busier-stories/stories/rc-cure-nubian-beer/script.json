@@ -1,0 +1,33 @@
+{
+ "id": "rc-cure-nubian-beer",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This bone is about {1,600|sixteen hundred} years old. And it is full of antibiotics."
+  },
+  {
+   "say": "It comes from Nubia, in what is now Sudan. In {1980|nineteen eighty}, George Armelagos found traces of a drug in bones like these: tetracycline."
+  },
+  {
+   "say": "But they had no pills. So where did it come from? Is it A, the river? B, honey? Or C, the beer?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. The beer, most likely. It was more of a gruel. And in its grain lived a soil germ that makes tetracycline."
+  },
+  {
+   "say": "To be sure, a chemist dissolved bone in a terrifying acid. The bones were saturated. These people had been taking it for a long time."
+  },
+  {
+   "say": "Even a four year old was full of it. Perhaps somebody was trying to save that child."
+  },
+  {
+   "say": "So would it work? Open question. A drug in the bone is no proof of a cure. Bones cannot tell us who felt better."
+  },
+  {
+   "say": "The scientists are sure the brewers knew what they were doing. Are you? Doctors, or just lucky drinkers?"
+  }
+ ]
+}
