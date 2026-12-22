@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-stonehenge-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "First, where are we delivering? Salisbury Plain, in the south of England. Open grass, and a lot of sky."
+  },
+  {
+   "say": "People were putting things up here long before the stones. Under the old car park, there were holes for huge pine posts. They are about nine or ten thousand years old. Nobody knows what they were for."
+  },
+  {
+   "say": "Then, around {3000 BCE|three thousand BCE}, people dug a ring. A ditch and a bank, a hundred and ten metres across. That is as wide as a football pitch is long."
+  },
+  {
+   "say": "What did they dig with? Antlers. And when the job was done, they left them at the bottom of the ditch. More than a hundred of them. Everybody has met this builder. The work is finished, and the tools are still in your garden."
+  },
+  {
+   "say": "But we should say thank you. You can carbon date an antler. You cannot carbon date a stone. Those tools are how we know when all this began."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-stonehenge-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Ding dong. Delivery for Stonehenge! About eighty giant stones, from up the road. Dozens of smaller ones, all the way from Wales. And one stone, from somewhere in Scotland."
+  },
+  {
+   "say": "There was no lorry, and no road. And still, they all got here, more than four thousand years ago."
+  },
+  {
+   "say": "So we did what you do with any strange parcel. We looked for the label. And rocks do have labels. Tiny crystals, inside the stone, can say where it was born."
+  },
+  {
+   "say": "We can now read nearly all of them. But one parcel still has no sender. And it is the one right in the middle."
+  }
+ ]
+}

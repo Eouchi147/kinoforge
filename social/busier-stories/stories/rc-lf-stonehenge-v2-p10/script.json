@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-stonehenge-v2-p10",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So, who delivered it all? Other names have been suggested. Merlin, for one. Around {1136|eleven thirty-six}, a writer called Geoffrey said that the wizard brought the stones over from Ireland, where giants had put them. Ruled out. But he did get one thing right. They came from far away, in the west."
+  },
+  {
+   "say": "The ice. This one is serious. Long ago, huge sheets of ice carried rocks across Britain. Maybe they dropped the stones nearby, and people just picked them up?"
+  },
+  {
+   "say": "But ice always leaves a mess. It drops sand from every place it has crossed. In {2026|twenty twenty-six}, a team searched the streams around Stonehenge. They tested more than five hundred grains. They found no sign of the ice."
+  },
+  {
+   "say": "And a lost civilisation? Well, builders leave rubbish. Here we have their picks, their stone hammers, their houses, and their dinner. It all belongs to the farmers. Nobody else left so much as a spoon."
+  },
+  {
+   "say": "So it was people. Rope, wood, and a very long list of friends."
+  }
+ ]
+}
