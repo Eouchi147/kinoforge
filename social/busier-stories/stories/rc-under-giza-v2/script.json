@@ -1,0 +1,33 @@
+{
+ "id": "rc-under-giza-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Thirty metres under Giza, a stone coffin sits on an island."
+  },
+  {
+   "say": "The way in is a shaft, between the Sphinx and Khafre's pyramid. It drops through solid rock, in three levels."
+  },
+  {
+   "say": "On the second: stone coffins, bones and amulets, from around {600|six hundred} BCE."
+  },
+  {
+   "say": "On the third: water. In {1999|nineteen ninety-nine}, a team pumped it out. There was the island, with four pillars around it, and a great granite sarcophagus, its lid pushed aside."
+  },
+  {
+   "say": "Zahi Hawass, who led the dig, dated that room by its objects, to about three and a half thousand years ago."
+  },
+  {
+   "say": "But objects tell you who used a shaft, not who cut it. Could it be far older than the pharaohs?"
+  },
+  {
+   "say": "Every find so far is Egyptian. And the island has a twin at Abydos, a granite hall ringed by water, from around {1290|twelve ninety} BCE."
+  },
+  {
+   "say": "Older than the pharaohs? Awaiting discovery. Nothing down there has been carbon dated."
+  },
+  {
+   "say": "One scrap of charcoal, sealed in when it was cut, could change that. Would you climb down?"
+  }
+ ]
+}

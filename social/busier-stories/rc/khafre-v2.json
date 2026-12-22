@@ -1,0 +1,23 @@
+{
+ "story": "rc-khafre-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Khafre's": "Kaf-ray's",
+    "Khafre": "Kaf-ray"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Khafre's": "Kaf-ray's",
+    "Khafre": "Kaf-ray"
+   }
+  }
+ ]
+}

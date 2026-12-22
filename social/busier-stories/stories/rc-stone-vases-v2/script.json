@@ -1,0 +1,33 @@
+{
+ "id": "rc-stone-vases-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This kind of jar broke the internet. It looks too perfect for human hands."
+  },
+  {
+   "say": "It is carved from hard stone, in a style more than five thousand years old. Under a scanner, a few came out round to less than the width of a hair."
+  },
+  {
+   "say": "So people asked: did early Egypt have a lost machine?"
+  },
+  {
+   "say": "And there are plenty. Under one pyramid alone lay more than forty thousand."
+  },
+  {
+   "say": "But the perfect ones shared a secret. They came from private collections. No tomb. No layer. No date. Some could be modern."
+  },
+  {
+   "say": "So in {2025|twenty twenty-five} came a fairer test. Nineteen jars from a museum, against new ones made by hand, and new ones made by machine."
+  },
+  {
+   "say": "On the outside, the museum jars matched the handmade ones. The machine-made stood apart."
+  },
+  {
+   "say": "And Egyptian art shows a tool: a weighted drill, turned by hand, with a stone bit. One jar may have taken eight hundred hours."
+  },
+  {
+   "say": "A lost machine? Awaiting discovery. Now scan a perfect jar straight from the ground. What would you bet on?"
+  }
+ ]
+}

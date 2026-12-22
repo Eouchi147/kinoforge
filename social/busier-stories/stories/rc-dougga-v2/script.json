@@ -1,0 +1,30 @@
+{
+ "id": "rc-dougga-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A consul wrecked a prince's tomb to take two stones. They cracked a lost alphabet."
+  },
+  {
+   "say": "The tomb stood at Dougga, in Tunisia: a tower {21|twenty-one} metres high, more than two thousand years old."
+  },
+  {
+   "say": "On it, one message in two scripts. Punic, the writing of Carthage, which scholars could read. And Libyan, which nobody could."
+  },
+  {
+   "say": "Around {1842|eighteen forty-two}, the British consul, Thomas Reade, had the stones pulled out. The tower came down."
+  },
+  {
+   "say": "So how do you crack a dead script? With names. A name sounds much the same in any language. Find Ateban in the Punic. Find him in the Libyan. Now you have your first letters, like spotting a friend's name on a foreign postcard."
+  },
+  {
+   "say": "And the script has living family. Tifinagh, the letters of the Tuareg, descends from it."
+  },
+  {
+   "say": "The sounds of the letters? Established. The language behind them? Still mostly silent."
+  },
+  {
+   "say": "By {1910|nineteen ten}, the tomb had been rebuilt, block by block. The two stones are still in London. Should they go home?"
+  }
+ ]
+}

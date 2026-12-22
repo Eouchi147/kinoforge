@@ -1,0 +1,25 @@
+{
+ "story": "rc-under-giza-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Khafre's": "Kaf-ray's",
+    "Abydos": "Uh-bye-doss",
+    "Hawass": "Ha-wahss"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Khafre's": "Kaf-ray's",
+    "Abydos": "Uh-bye-doss",
+    "Hawass": "Ha-wahss"
+   }
+  }
+ ]
+}

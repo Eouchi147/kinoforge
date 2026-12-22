@@ -1,0 +1,23 @@
+{
+ "story": "rc-tritonis-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Chott el Djerid": "Shott el Jereed",
+    "Tritonis": "Try-toh-niss"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Chott el Djerid": "Shott el Jereed",
+    "Tritonis": "Try-toh-niss"
+   }
+  }
+ ]
+}

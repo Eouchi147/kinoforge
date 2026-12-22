@@ -1,0 +1,33 @@
+{
+ "id": "rc-power-plant-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Great Pyramid vibrates. In {2026|twenty twenty-six}, scientists measured it."
+  },
+  {
+   "say": "About twice a second, far too softly to feel. So is it a machine?"
+  },
+  {
+   "say": "In {1998|nineteen ninety-eight}, engineer Christopher Dunn said yes: a power plant. Humming granite. Chemicals in the shafts. A machine leaves fingerprints. Let's look."
+  },
+  {
+   "say": "One. Salt on the walls of the Queen's Chamber. Tested: ordinary rock salt, most likely from the limestone itself."
+  },
+  {
+   "say": "Two. The granite. Squeeze a quartz crystal, and it does give a tiny charge. But in granite, the crystals point every way, and mostly cancel out."
+  },
+  {
+   "say": "Three. The rooms above the King's Chamber, sealed until {1837|eighteen thirty-seven}. Inside, work gangs had painted Khufu's name. More than twelve times."
+  },
+  {
+   "say": "A power plant? Ruled out."
+  },
+  {
+   "say": "But that vibration matters. The ground beneath moves to a slower beat. So when an earthquake comes, the two do not build each other up. That may be one reason it still stands."
+  },
+  {
+   "say": "Did the builders know? Or did they get lucky?"
+  }
+ ]
+}

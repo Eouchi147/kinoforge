@@ -1,0 +1,33 @@
+{
+ "id": "rc-voynich-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "With one die and a deck of cards, you can write like the Voynich manuscript."
+  },
+  {
+   "say": "It is the book nobody can read. About {240|two hundred and forty} pages of calfskin, made in the early {1400s|fourteen hundreds}, full of plants that match nothing for certain."
+  },
+  {
+   "say": "Every codebreaker who tried it has failed. So is there a message at all?"
+  },
+  {
+   "say": "For: its words have habits. Some gather around the plants, others around the stars."
+  },
+  {
+   "say": "Against: it is strangely easy to predict. And the same word can come two or three times in a row."
+  },
+  {
+   "say": "Then, in {2025|twenty twenty-five}, Michael Greshko wrote a recipe. Take a line of Latin. Roll the die, to chop it up. Draw a card, to choose the signs. Out comes something very like it."
+  },
+  {
+   "say": "It decodes nothing. He says the book was almost certainly not made this way. But it shows that a real message could hide behind text this odd."
+  },
+  {
+   "say": "A real language inside? Open question."
+  },
+  {
+   "say": "Someone filled those pages by hand. Would you do that for nonsense?"
+  }
+ ]
+}

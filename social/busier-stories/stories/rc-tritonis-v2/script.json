@@ -1,0 +1,30 @@
+{
+ "id": "rc-tritonis-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In the {1870s|eighteen seventies}, French engineers planned to pour a sea into the Sahara."
+  },
+  {
+   "say": "A canal from the Mediterranean would drown the salt flats of Tunisia and Algeria. Ships would sail to the desert."
+  },
+  {
+   "say": "Why there? Low ground, and a legend. Herodotus wrote of a great lake here, Tritonis, where Jason's ship, the Argo, ran aground."
+  },
+  {
+   "say": "The best match today is the Chott el Djerid: about seven thousand square kilometres of salt. You can drive across it."
+  },
+  {
+   "say": "Then the surveyors measured. Most of it lies above the sea, and water does not climb. The plan sank. Jules Verne made it a novel."
+  },
+  {
+   "say": "So was the lake ever real? The last time the Sahara was green, it ended about five thousand years ago. Herodotus wrote about two and a half thousand years later."
+  },
+  {
+   "say": "Lake Tritonis, right here? Mixed record. Lakes did come and go. A great one in his own day has not been shown."
+  },
+  {
+   "say": "In winter, a thin sheet of water still comes back. Can a story remember a lake?"
+  }
+ ]
+}

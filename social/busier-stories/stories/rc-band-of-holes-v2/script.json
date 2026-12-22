@@ -1,0 +1,33 @@
+{
+ "id": "rc-band-of-holes-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Somebody dug about {5,200|five thousand two hundred} holes in a mountain. In neat rows."
+  },
+  {
+   "say": "They run over a ridge in Peru for a kilometre and a half. Each is wide enough to sit in. For ninety years, nobody could say why."
+  },
+  {
+   "say": "Take a guess. Graves? Defences? Traps for fog? Each idea had its fans. None of them fits well."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, a team flew a drone over all of it. The holes fall into at least sixty blocks, and the counts repeat. Rows of seven. Rows of eight."
+  },
+  {
+   "say": "Then they tested dust from inside. Pollen of maize, and of the reeds used to weave baskets."
+  },
+  {
+   "say": "Their idea: a market. You bring your goods, you fill your holes, and everyone can see what is on offer. That was around the {1300s|thirteen hundreds}."
+  },
+  {
+   "say": "Later, the Inca may have used it to count what people owed."
+  },
+  {
+   "say": "A giant spreadsheet? Plausible. It rests on one date, and soil from nineteen holes."
+  },
+  {
+   "say": "More than five thousand are still unchecked. What would you put in yours?"
+  }
+ ]
+}

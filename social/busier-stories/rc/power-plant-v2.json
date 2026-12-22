@@ -1,0 +1,21 @@
+{
+ "story": "rc-power-plant-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Khufu's": "Koo-foo's"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Khufu's": "Koo-foo's"
+   }
+  }
+ ]
+}
