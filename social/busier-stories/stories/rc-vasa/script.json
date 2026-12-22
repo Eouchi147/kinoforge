@@ -1,0 +1,30 @@
+{
+ "id": "rc-vasa",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The king's most powerful warship sailed {1,300|thirteen hundred} metres. Then she rolled over and sank."
+  },
+  {
+   "say": "Stockholm, {1628|sixteen twenty-eight}. The Vasa sets out with {64|sixty-four} guns. A gust heels her over. Water pours through the open gunports. About {30|thirty} people die."
+  },
+  {
+   "say": "Suspect one: the captain. He left the gunports open. Locked up at once, he swore his crew was sober."
+  },
+  {
+   "say": "Suspect two: the builders. They said the king had approved the design. And the master shipwright was already dead."
+  },
+  {
+   "say": "Suspect three: the king. Under pressure from him, the admiral ordered her to sail."
+  },
+  {
+   "say": "Now the evidence. Before she left, {30|thirty} men ran back and forth across her deck. She rolled so hard the admiral stopped the test."
+  },
+  {
+   "say": "So what sank the Vasa? She was top heavy: too little hull below the water. Established. Nobody was punished. Everyone questioned was later promoted."
+  },
+  {
+   "say": "She lay {32|thirty-two} metres down for {333|three hundred and thirty-three} years. Today she is {98|ninety-eight} per cent original. So who would you blame: the captain, the builders, or the king?"
+  }
+ ]
+}

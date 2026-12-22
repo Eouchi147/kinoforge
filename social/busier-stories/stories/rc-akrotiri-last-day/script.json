@@ -1,0 +1,30 @@
+{
+ "id": "rc-akrotiri-last-day",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "About {3,600|thirty-six hundred} years ago. You live in Akrotiri, on the island of Thera. The ground has been shaking for days."
+  },
+  {
+   "say": "Your street is paved. Your house is three storeys high, its walls painted with blue monkeys. Drains run under the road."
+  },
+  {
+   "say": "Now smoke rises from the mountain. You pack what you can carry. You take the jewellery. You leave the big jars of barley and beans."
+  },
+  {
+   "say": "You go, perhaps by boat. When the shaking eases, some of you return to rebuild. Then it starts again. This time you leave for good."
+  },
+  {
+   "say": "Then Thera explodes. Ash and pumice bury the town, about {60|sixty} metres deep in places."
+  },
+  {
+   "say": "Digging began in {1967|nineteen sixty-seven}. So far: painted rooms, pots, the hollows of wooden beds. Almost no jewellery. And not one victim of the eruption."
+  },
+  {
+   "say": "So, did Akrotiri get out in time? Strong evidence. But only about a tenth of the town has been dug. What became of its people, nobody knows."
+  },
+  {
+   "say": "A whole town read the warning and walked away from everything it had built. Would you have left?"
+  }
+ ]
+}

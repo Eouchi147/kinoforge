@@ -1,0 +1,33 @@
+{
+ "id": "rc-endurance",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A captain watches his ship sink through the ice, and writes down where. {107|A hundred and seven} years later, we learned how close he was. Take a guess."
+  },
+  {
+   "say": "The ship is Endurance. In {1915|nineteen fifteen}, the pack ice of the Weddell Sea crushed her. All {28|twenty-eight} men got home."
+  },
+  {
+   "say": "Her captain, Frank Worsley, recorded the position. Then she went down. {3,008|Three thousand and eight} metres. About {9|nine} Eiffel Towers of black water."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, a search team went back. Underwater robots flew over the sea floor. On the {5th|fifth} of March, they found her."
+  },
+  {
+   "say": "She stands upright. The wheel is still in place. And arced across the stern, you can read her name. Endurance."
+  },
+  {
+   "say": "And the captain? He was about {4|four} miles out. On drifting ice, more than a century ago."
+  },
+  {
+   "say": "What is still inside her? Nobody knows. The Antarctic Treaty protects the wreck. Nothing may be touched."
+  },
+  {
+   "say": "So, is this truly Shackleton's ship? Established. She signed her own name."
+  },
+  {
+   "say": "{4|Four} miles, after {107|a hundred and seven} years. How close was your guess?"
+  }
+ ]
+}

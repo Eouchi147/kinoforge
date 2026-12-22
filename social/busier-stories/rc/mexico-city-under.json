@@ -1,0 +1,23 @@
+{
+ "story": "rc-mexico-city-under",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Coyolxauhqui": "Koy-ol-shau-kee",
+    "Tenochtitlan": "Teh-notch-teet-lahn"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Coyolxauhqui": "Koy-ol-shau-kee",
+    "Tenochtitlan": "Teh-notch-teet-lahn"
+   }
+  }
+ ]
+}

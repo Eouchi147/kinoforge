@@ -1,0 +1,33 @@
+{
+ "id": "rc-terracotta-lie",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Three facts about China's Terracotta Army. One of them is false. Can you spot it?"
+  },
+  {
+   "say": "One. It was found by farmers digging a well, in {1974|nineteen seventy-four}."
+  },
+  {
+   "say": "Two. The grey soldiers were once painted in bright colours. Pink faces. Red, green and purple."
+  },
+  {
+   "say": "Three. Their bronze swords were coated with chrome to stop corrosion, {2,000|two thousand} years ahead of its time."
+  },
+  {
+   "say": "Which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The chrome. For decades it was a widely held belief."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, a team tested {464|four hundred and sixty-four} weapon parts. Chromium turned up on only {37|thirty-seven}, mostly grips and fittings. It leaked from the lacquer. The soil probably kept the blades bright."
+  },
+  {
+   "say": "The well and the paint? Established. Farmers hit the first clay head in March {1974|nineteen seventy-four}. And the colours are real, but once dug up they can flake in {4|four} minutes."
+  },
+  {
+   "say": "So the army's real secret was its paint, not its swords. Did it fool you? Which fact did you pick?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-sudan-pyramids",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Which country has more pyramids? Egypt, or Sudan? Pick now."
+  },
+  {
+   "say": "Egypt. Home of Giza, and the most famous tombs on Earth. Nobody agrees on the exact total, but about {118|a hundred and eighteen} is the usual count."
+  },
+  {
+   "say": "Sudan. Next door, further up the Nile. Once the heart of the kingdom of Kush, whose kings conquered Egypt and ruled it for nearly a century."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "Sudan. Around {255|two hundred and fifty-five} pyramids. More than twice as many."
+  },
+  {
+   "say": "They are smaller and far steeper than Egypt's, about {6|six} to {30|thirty} metres tall, built over centuries for the kings and queens of Kush."
+  },
+  {
+   "say": "More than {200|two hundred} stand at a single place: Meroe, the kingdom's last capital."
+  },
+  {
+   "say": "So, does Sudan really beat Egypt? Established. The exact numbers move, because many are ruined and experts count differently."
+  },
+  {
+   "say": "The country with the most pyramids is not the one on the postcards. Did you pick Sudan? Be honest."
+  }
+ ]
+}

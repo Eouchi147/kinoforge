@@ -1,0 +1,30 @@
+{
+ "id": "rc-valeriana",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A lost Maya city was found on page {16|sixteen} of a Google search."
+  },
+  {
+   "say": "Luke Auld-Thomas was a PhD student at Tulane University. Not in the jungle. Online, hunting for old laser scans."
+  },
+  {
+   "say": "He found one. In {2013|twenty thirteen}, a forest project had scanned part of Campeche, Mexico, by plane, to measure carbon."
+  },
+  {
+   "say": "He stripped the trees from the data. The scan held {6,764|six thousand seven hundred and sixty-four} buildings. One patch was a city: pyramids, plazas, a ballcourt."
+  },
+  {
+   "say": "The team named it Valeriana, after a nearby lagoon. At its peak it may have held {30,000|thirty thousand} to {50,000|fifty thousand} people."
+  },
+  {
+   "say": "Here is the part that stings. It is about {15|fifteen} minutes' walk from a main road. So no, we have not found all the Maya cities."
+  },
+  {
+   "say": "So, a real lost city? Strong evidence. The buildings are plain in the scan. But when the study came out, no archaeologist had walked it."
+  },
+  {
+   "say": "One student, one forgotten file, one search most of us quit on page {1|one}. What is the best thing you ever found by accident?"
+  }
+ ]
+}

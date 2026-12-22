@@ -1,0 +1,30 @@
+{
+ "id": "rc-titanic-depth",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "How deep is the Titanic? Lock in a guess. Now watch the gauge."
+  },
+  {
+   "say": "She sank on the {15th|fifteenth} of April, {1912|nineteen twelve}, about {400|four hundred} nautical miles off Newfoundland. For {73|seventy-three} years, nobody could find her."
+  },
+  {
+   "say": "Keep going. Past {1,000|one thousand} metres. Past {3,000|three thousand}. She lies at about {3,800|three thousand eight hundred} metres. More than {11|eleven} Eiffel Towers, stacked."
+  },
+  {
+   "say": "In {1985|nineteen eighty-five}, Robert Ballard was on a secret Navy mission, surveying two sunken nuclear submarines. He had {12|twelve} days left over. He spent them here."
+  },
+  {
+   "say": "He did not hunt for the ship. He hunted for its debris trail. Just after one in the morning, a towed camera called Argo passed over a boiler."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, a team photographed the whole wreck. More than {715,000|seven hundred and fifteen thousand} images, joined into one model. Two years later, part of the famous bow railing had fallen off."
+  },
+  {
+   "say": "So, is the Titanic falling apart? Strong evidence. How long she has left, nobody can say."
+  },
+  {
+   "say": "{3,800|Three thousand eight hundred} metres of dark water. How close was your guess?"
+  }
+ ]
+}

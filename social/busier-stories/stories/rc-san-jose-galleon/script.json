@@ -1,0 +1,33 @@
+{
+ "id": "rc-san-jose-galleon",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This shipwreck may hold {$17 billion|seventeen billion dollars}. Four groups are claiming it."
+  },
+  {
+   "say": "The San José, a Spanish galleon, sank in battle with British ships off Colombia in {1708|seventeen oh eight}. About {600|six hundred} were aboard. {11|Eleven} lived."
+  },
+  {
+   "say": "Side one: Colombia. Its navy found the wreck in {2015|twenty fifteen}, {600|six hundred} metres down. By its law, the wreck is national heritage."
+  },
+  {
+   "say": "Side two: Spain. She was a warship of the Spanish state, and the grave of her crew."
+  },
+  {
+   "say": "Side three: the Qhara Qhara people of Bolivia. Their ancestors, they say, were forced to mine her silver at Potosí."
+  },
+  {
+   "say": "And an American salvage group says it found her first, in {1981|nineteen eighty-one}. It wants {$10 billion|ten billion dollars}."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, Colombia raised the first objects: a cannon, three coins, a porcelain cup. For research, it says, not treasure."
+  },
+  {
+   "say": "Is it really worth {$17 billion|seventeen billion dollars}? Open question. Nobody has counted it."
+  },
+  {
+   "say": "She still lies in the dark, with her dead. Whose is she? Your call. Comment {1|one}, {2|two} or {3|three}."
+  }
+ ]
+}

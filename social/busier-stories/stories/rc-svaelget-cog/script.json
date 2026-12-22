@@ -1,0 +1,30 @@
+{
+ "id": "rc-svaelget-cog",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The largest ship of its kind ever found lay under a shipping lane off Copenhagen. It is about {600|six hundred} years old."
+  },
+  {
+   "say": "Denmark's Viking Ship Museum revealed it in December {2025|twenty twenty-five}. Divers surveying for a new city district found it {13|thirteen} metres down."
+  },
+  {
+   "say": "It is a cog, the cargo carrier of the Middle Ages. About {28|twenty-eight} metres long, built to carry some {300|three hundred} tons."
+  },
+  {
+   "say": "Tree rings date it to around {1410|fourteen ten}. Oak planks from what is now Poland. Ribs from the Netherlands, where it was built."
+  },
+  {
+   "say": "Sand kept one side whole. And it kept a first: the remains of a stern castle, a timber platform known until now only from old drawings."
+  },
+  {
+   "say": "Now the caution. This is a museum statement, not yet a published study. No cargo was found. No cause for the sinking is given."
+  },
+  {
+   "say": "What would settle it? The full measurements, in print. So, the largest cog ever found? Strong evidence."
+  },
+  {
+   "say": "There was no ballast, so the museum thinks it sailed full. Salt? Cloth? What do you think it was carrying?"
+  }
+ ]
+}

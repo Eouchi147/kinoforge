@@ -1,0 +1,27 @@
+{
+ "story": "rc-thonis-heracleion",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Heracleion": "Hera-clay-on",
+    "Thonis": "Tho-niss",
+    "Hapy": "Hah-pee",
+    "Goddio": "Go-dee-oh"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Heracleion": "Hera-clay-on",
+    "Thonis": "Tho-niss",
+    "Hapy": "Hah-pee",
+    "Goddio": "Go-dee-oh"
+   }
+  }
+ ]
+}

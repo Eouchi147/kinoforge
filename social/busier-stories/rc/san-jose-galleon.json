@@ -1,0 +1,23 @@
+{
+ "story": "rc-san-jose-galleon",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Qhara Qhara": "Kara Kara",
+    "Potosí": "Poto-see"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Qhara Qhara": "Kara Kara",
+    "Potosí": "Poto-see"
+   }
+  }
+ ]
+}

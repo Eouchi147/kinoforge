@@ -1,0 +1,30 @@
+{
+ "id": "rc-pompeii-date",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Every textbook says Pompeii died on the {24th|twenty-fourth} of August. One line of charcoal says: maybe not."
+  },
+  {
+   "say": "Pompeii, {79|seventy-nine} CE. The August date comes from one witness, Pliny the Younger, writing nearly thirty years later."
+  },
+  {
+   "say": "But the ruins argue with him. Chestnuts. Pomegranates. Braziers for heating. Heavy wool clothing. That sounds like autumn."
+  },
+  {
+   "say": "His original letter is lost. We have copies made by medieval scribes, and they do not all agree."
+  },
+  {
+   "say": "Then, in {2018|twenty eighteen}, diggers found a note on a wall, in charcoal, with a date. The {17th|seventeenth} of October. And charcoal should not last."
+  },
+  {
+   "say": "So the park tested it. In {2023|twenty twenty-three}, they wrote a charcoal note on the same wall. Ten months later, it had hardly changed. The old note could be a year older."
+  },
+  {
+   "say": "So, was the famous date wrong? Mixed record. The fruit says autumn. The letter says August. And Pompeii's own archaeologists say they cannot rule August out."
+  },
+  {
+   "say": "A city stopped in one day, and we still cannot agree which day. August or October: which would you bet on?"
+  }
+ ]
+}

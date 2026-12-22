@@ -1,0 +1,23 @@
+{
+ "story": "rc-akrotiri-last-day",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Akrotiri": "Ah-kro-TEE-ree",
+    "Thera": "THEE-ra"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Akrotiri": "Ah-kro-TEE-ree",
+    "Thera": "THEE-ra"
+   }
+  }
+ ]
+}
