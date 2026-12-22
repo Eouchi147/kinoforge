@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 22 Dec 2026
+- 22:40 Voice lane, Residual Continuum batch 22: jobs b22-01 and b22-03 to b22-08, 59 of 100 films voiced (two takes each, narrators A, D, F, free models). Runs 51164174682 and 51164221002 failed for 14 films: the shared 1,000 free requests a day ran out; the rest is queued after 00:00 UTC. On branch claude/project-thread-n0vlhp only. No cost.
 - Voice lane lent to Residual Continuum (Sam's yes, 22 Dec): 12 narrations, two takes each with narrators A, D, F, free models, stories rc-*. On branch claude/project-thread-xda1aa only.
 
 ## 8 Dec 2026
