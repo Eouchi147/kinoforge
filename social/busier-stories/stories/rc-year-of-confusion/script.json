@@ -1,0 +1,30 @@
+{
+ "id": "rc-year-of-confusion",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One year in Rome lasted {445|four hundred and forty-five} days. It was on purpose. Your leap day comes from that repair."
+  },
+  {
+   "say": "The Roman year had {355|three hundred and fifty-five} days, about ten short of the Sun. Priests added a spare month now and then."
+  },
+  {
+   "say": "But some did it for personal reasons. The calendar slipped about ninety days."
+  },
+  {
+   "say": "So in {46|forty-six} BCE, Julius Caesar, advised by the astronomer {Sosigenes|So-sij-in-eez}, put them all back in one year."
+  },
+  {
+   "say": "Then a simpler rule: a leap day every fourth year. The priests misread it, and did it every third. Augustus had to pause it."
+  },
+  {
+   "say": "It still ran eleven minutes a year too long. In {1582|fifteen eighty-two}, Pope Gregory's reform skipped ten days."
+  },
+  {
+   "say": "So, a year of {445|four hundred and forty-five} days? Established. A Roman writer called it the last year of confusion."
+  },
+  {
+   "say": "September still means month seven. Caesar fixed the year. He left the label."
+  }
+ ]
+}

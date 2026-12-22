@@ -1,0 +1,27 @@
+{
+ "id": "rc-gobekli-stonehenge",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "When Stonehenge was brand new, Göbekli Tepe was already older than Stonehenge is today."
+  },
+  {
+   "say": "South east Turkey, around {9500|ninety-five hundred} BCE. Hunter-gatherers raise carved stone pillars, some {5.5|five and a half} metres tall."
+  },
+  {
+   "say": "Southern England, around {3000|three thousand} BCE. Stonehenge begins as a round ditch, dug with antler tools. The giant stones come centuries later."
+  },
+  {
+   "say": "Now count. Pillars to ditch: about {6,500|six thousand five hundred} years. Ditch to you: about {5,000|five thousand}."
+  },
+  {
+   "say": "It feels wrong because both sit in one drawer, marked very old."
+  },
+  {
+   "say": "So is the first gap longer? Established. Shift the dates by centuries and it still holds."
+  },
+  {
+   "say": "The people digging at Stonehenge were closer to your phone than to those pillars."
+  }
+ ]
+}

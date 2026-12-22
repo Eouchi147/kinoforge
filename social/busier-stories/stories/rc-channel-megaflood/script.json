@@ -1,0 +1,30 @@
+{
+ "id": "rc-channel-megaflood",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Under the sea between Dover and Calais, seven giant holes are cut into solid rock. They may mark where Britain broke from Europe."
+  },
+  {
+   "say": "Engineers found them in the {1960s|nineteen sixties}. They were packed with loose sand and gravel, so the planned Channel Tunnel had to move."
+  },
+  {
+   "say": "In {1985|nineteen eighty-five}, the geologist Alec Smith suggested waterfalls. The idea was largely forgotten."
+  },
+  {
+   "say": "Go back about {450,000|four hundred and fifty thousand} years. A chalk ridge, perhaps {100|a hundred} metres high, joined England to France. Ice blocked the north. Between them, a lake."
+  },
+  {
+   "say": "Then the lake spilled. Falling water drilled holes around {100|a hundred} metres deep. In time, the ridge gave way."
+  },
+  {
+   "say": "Later floods carved a channel {80|eighty} kilometres long through the gap. Seabed scans, published in {2017|twenty seventeen}, mapped it all."
+  },
+  {
+   "say": "So did floods cut the bridge? Strong evidence. The exact dates, and why the lake spilled, are still open."
+  },
+  {
+   "say": "The water that cut Britain off left the holes. The tunnel that joined it back had to go around them."
+  }
+ ]
+}

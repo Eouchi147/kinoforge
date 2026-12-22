@@ -1,0 +1,33 @@
+{
+ "id": "rc-al-sufi-andromeda",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The oldest written record we know of another galaxy puts it in the mouth of a fish."
+  },
+  {
+   "say": "Around {964|nine sixty-four}, in Iran, the astronomer {al-Sufi|al Soo-fee} wrote his Book of the Fixed Stars. He took Ptolemy's old list and updated how bright the stars looked."
+  },
+  {
+   "say": "Every constellation got two portraits. One as seen in the sky. One as on a globe, flipped."
+  },
+  {
+   "say": "Where the Greeks saw a woman, {Andromeda|An-drom-eda}, Arab stargazers saw two fish. He drew both, fish across her body."
+  },
+  {
+   "say": "And at a fish's mouth, he marked a little cloud. A smear."
+  },
+  {
+   "say": "In {1923|nineteen twenty-three}, Edwin Hubble found a star in that smear, fading and brightening every {31|thirty-one} days."
+  },
+  {
+   "say": "That beat gave him a distance. Today's figure is two and a half million light years."
+  },
+  {
+   "say": "So, is the little cloud another galaxy? Established. Who noticed it first? We can't say."
+  },
+  {
+   "say": "The light in that smear set out when our ancestors were chipping stone tools. In November, you can go out and meet it."
+  }
+ ]
+}

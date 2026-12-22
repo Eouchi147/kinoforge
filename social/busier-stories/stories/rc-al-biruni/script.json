@@ -1,0 +1,33 @@
+{
+ "id": "rc-al-biruni",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A thousand years ago, a scholar measured the whole Earth from one mountain. That is the story, anyway."
+  },
+  {
+   "say": "He was {al-Biruni|al Bee-roo-nee}. The peak stood near {Nandana|Nun-da-na}, in today's Pakistan, above a flat plain."
+  },
+  {
+   "say": "Its height? He gave {652|six hundred and fifty-two} cubits, a little over three hundred metres."
+  },
+  {
+   "say": "From the top, the horizon sits slightly below level, because the Earth curves. His angle: just over half a degree."
+  },
+  {
+   "say": "Height and angle make one long triangle, down to the centre of the Earth. By one conversion, his radius is {6,340|six thousand three hundred and forty} kilometres. Today's figure is within one per cent."
+  },
+  {
+   "say": "A modern historian checked. The likely peak is over fifty metres too short. And air bends light, which al-Biruni left out."
+  },
+  {
+   "say": "He suspects the angle was worked out backwards, from an older survey."
+  },
+  {
+   "say": "So, did one mountain measure the Earth? Mixed record. The geometry is sound. The angle may never have been seen."
+  },
+  {
+   "say": "Al-Biruni himself sided with the older survey. Those people, he wrote, took greater pains."
+  }
+ ]
+}

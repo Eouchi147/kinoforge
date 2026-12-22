@@ -1,0 +1,33 @@
+{
+ "id": "rc-black-sea",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There are beach dunes on the floor of the Black Sea. Wind built them, in the open air."
+  },
+  {
+   "say": "In the Ice Age, this was a giant freshwater lake, and far lower."
+  },
+  {
+   "say": "Then the Mediterranean rose, and salt water came in through the Bosporus. How fast?"
+  },
+  {
+   "say": "In {1997|nineteen ninety-seven}, William Ryan and Walter Pitman's team read the shells in the mud. Lake species below, sea species on top."
+  },
+  {
+   "say": "Here is the odd part. The first sea shells were about the same age at {49|forty-nine} metres deep and at {123|a hundred and twenty-three}."
+  },
+  {
+   "say": "So they proposed a burst. Up to {60|sixty} centimetres a day. {100,000|A hundred thousand} square kilometres drowned in a year."
+  },
+  {
+   "say": "But a Danube delta core pointed to five or ten metres, if it flooded at all. Others see a gradual rise."
+  },
+  {
+   "say": "So, did it fill in a rush? Mixed record. The drowned shore is real. The speed and the date are still argued."
+  },
+  {
+   "say": "The sea left a receipt. The amount is smudged."
+  }
+ ]
+}

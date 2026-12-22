@@ -1,0 +1,30 @@
+{
+ "id": "rc-storegga",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One autumn, about {8,150|eight thousand one hundred and fifty} years ago, the sea rose up and ran into Stone Age Britain."
+  },
+  {
+   "say": "Off Norway, a slab of seabed had given way. More than {1,000|a thousand} cubic kilometres slid into the deep, and pushed the sea ahead of it."
+  },
+  {
+   "say": "In western Norway, the water climbed at least ten metres. In Shetland, at least twenty."
+  },
+  {
+   "say": "Mainland Scotland got a lower wave, a few metres high. But near Montrose, a computer model runs it {30|thirty} kilometres inland."
+  },
+  {
+   "say": "Doggerland, the low country between Britain and Europe, is often said to have drowned that day. But seabed cores suggest the water drained away. The slowly rising sea took the rest."
+  },
+  {
+   "say": "How do we know it was autumn? Moss. The wave buried it alive, and some was still green when dug up. Its growth points to around late October."
+  },
+  {
+   "say": "So did the wave hit Britain? Established. How many people died? Unknown."
+  },
+  {
+   "say": "The moss kept the season. It could not keep the names."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-star-names-arabic",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In Orion, one star is called Foot. Another is Hand, with a spelling mistake. Both names are Arabic."
+  },
+  {
+   "say": "At least {210|two hundred and ten} easily seen stars have names from Arabic. {Aldebaran|Al-debba-ran}, the follower. Algol, the ghoul."
+  },
+  {
+   "say": "About half are Arabic originals. But many began as Greek labels, in Ptolemy's star list, from around the year {150|one fifty}."
+  },
+  {
+   "say": "By {828|eight twenty-eight}, Baghdad had it in Arabic. The star in the Swan's tail became {Deneb|Den-ebb}, tail. The one in Orion's foot, {Rigel|Rye-jel}, foot."
+  },
+  {
+   "say": "In twelfth-century Toledo, it went from Arabic into Latin. Many star names stayed."
+  },
+  {
+   "say": "Then, it seems, somebody misread a letter. The hand, {yad|yahd}, became bed. That gave us {Betelgeuse|Beetle-juice}. A later scholar read it as the giant's armpit."
+  },
+  {
+   "say": "In {1627|sixteen twenty-seven}, Julius Schiller published new names for all the stars. They didn't catch on."
+  },
+  {
+   "say": "So, did the names come through Arabic? Established. A few are still guesswork."
+  },
+  {
+   "say": "Tonight, somebody will point a telescope at a foot, a tail and a typo."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "rc-trex-stegosaurus",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{T. rex|Tee rex} lived closer in time to you than to Stegosaurus."
+  },
+  {
+   "say": "Stegosaurus lived about {150|a hundred and fifty} million years ago. Nine metres long, with a brain around the size of a plum."
+  },
+  {
+   "say": "{T. rex|Tee rex} arrived about {68|sixty-eight} million years ago. By {66|sixty-six} million, it was gone."
+  },
+  {
+   "say": "Now count. Last Stegosaurus to first {T. rex|Tee rex}: about {77|seventy-seven} million years. Last {T. rex|Tee rex} to you: {66|sixty-six} million."
+  },
+  {
+   "say": "It feels wrong because they share a toy box. In {1940|nineteen forty}, Disney's Fantasia even had them fight."
+  },
+  {
+   "say": "Closer to you? Established. By the time of {T. rex|Tee rex}, Stegosaurus may already have been a fossil."
+  }
+ ]
+}

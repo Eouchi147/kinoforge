@@ -1,0 +1,30 @@
+{
+ "id": "rc-milky-seas",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For centuries, sailors said the sea could glow white at night, right to the horizon. It was mostly filed under folklore."
+  },
+  {
+   "say": "In {1854|eighteen fifty-four}, off Java, the captain of the Shooting Star wrote that the ocean looked like a plain covered with snow."
+  },
+  {
+   "say": "It was hard to check. These seas are rare, remote and brief. And seeing one from space? Experts thought that unlikely, if not impossible."
+  },
+  {
+   "say": "Then a team checked old satellite images against ships' logs. In {1995|nineteen ninety-five}, a British ship reported a glowing sea off Somalia. There it was: {15,400|fifteen thousand four hundred} square kilometres."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, another. Off Java again. About the size of Iceland, glowing for at least {45|forty-five} nights."
+  },
+  {
+   "say": "A yacht had sailed through it. The crew's bucket held steady points of light. When stirred, they went dark."
+  },
+  {
+   "say": "So were the sailors right? Established. Is it bacteria? Probably, but very few samples exist."
+  },
+  {
+   "say": "The captain saw snow on the sea. It took a satellite to back him up."
+  }
+ ]
+}

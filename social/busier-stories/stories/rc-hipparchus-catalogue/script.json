@@ -1,0 +1,33 @@
+{
+ "id": "rc-hipparchus-catalogue",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Somebody scraped star positions off this page, and wrote another book on top. They may be two thousand one hundred years old."
+  },
+  {
+   "say": "It comes from Saint Catherine's Monastery, in Egypt's Sinai. In {2012|twenty twelve}, a student, Jamie Klair, spotted Greek under the Syriac."
+  },
+  {
+   "say": "Photographed in many colours of light, the scraped letters came back. Some were numbers."
+  },
+  {
+   "say": "They describe the Northern Crown, a small arc of stars. Its size, and its outermost stars."
+  },
+  {
+   "say": "The Earth wobbles, so star positions slide, about one degree in {72|seventy-two} years. Run the sky backwards until the numbers fit."
+  },
+  {
+   "say": "The team stopped at about {129 BCE|one twenty-nine B-C-E}, the time of the Greek astronomer {Hipparchus|Hip-ar-kus}. His star catalogue is lost. They put the match within one degree."
+  },
+  {
+   "say": "But in {2024|twenty twenty-four}, two historians answered. The numbers don't fit that date, they said, and the wording isn't his."
+  },
+  {
+   "say": "So, is it his catalogue? Plausible. This copy was made centuries after him, and copies pick up mistakes."
+  },
+  {
+   "say": "Somebody measured the sky. Somebody else needed the page."
+  }
+ ]
+}
