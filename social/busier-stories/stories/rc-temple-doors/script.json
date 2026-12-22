@@ -1,0 +1,30 @@
+{
+ "id": "rc-temple-doors",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The priest lights a fire on the altar. And slowly, with nobody touching them, the doors of the temple open. A miracle?"
+  },
+  {
+   "say": "No. A bucket."
+  },
+  {
+   "say": "Hero of Alexandria, in Egypt, explained the trick almost two thousand years ago. It is all under the floor."
+  },
+  {
+   "say": "One. The fire heats the air inside the hollow altar. Hot air needs more room."
+  },
+  {
+   "say": "Two. So it pushes down into a ball full of water. The water has to go somewhere. It climbs out through a pipe, into a hanging bucket."
+  },
+  {
+   "say": "Three. The bucket gets heavy, and sinks. It pulls two ropes. The ropes are wound around the door posts. Open."
+  },
+  {
+   "say": "Put out the fire. The air cools and shrinks, the water is sucked back, and a weight closes the doors again."
+  },
+  {
+   "say": "Did he design it? Established: his drawing instructions survive. Did a temple ever use it? Nobody knows. If you saw it happen, would you look for the bucket?"
+  }
+ ]
+}

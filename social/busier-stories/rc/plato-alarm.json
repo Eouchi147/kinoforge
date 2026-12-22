@@ -1,0 +1,23 @@
+{
+ "story": "rc-plato-alarm",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Plato's": "Play-toes",
+    "Plato": "Play-toe"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Plato's": "Play-toes",
+    "Plato": "Play-toe"
+   }
+  }
+ ]
+}

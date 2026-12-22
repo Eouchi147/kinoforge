@@ -1,0 +1,27 @@
+{
+ "story": "rc-hanging-gardens",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Sennacherib": "Seh-nack-er-ib",
+    "Nineveh": "Nin-eh-vuh",
+    "Jerwan": "Jer-wahn",
+    "Dalley": "Dal-ee"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Sennacherib": "Seh-nack-er-ib",
+    "Nineveh": "Nin-eh-vuh",
+    "Jerwan": "Jer-wahn",
+    "Dalley": "Dal-ee"
+   }
+  }
+ ]
+}

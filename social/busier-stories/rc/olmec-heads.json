@@ -1,0 +1,25 @@
+{
+ "story": "rc-olmec-heads",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Olmecs": "Ol-mecks",
+    "Olmec": "Ol-meck",
+    "Tuxtla": "Toosht-lah"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Olmecs": "Ol-mecks",
+    "Olmec": "Ol-meck",
+    "Tuxtla": "Toosht-lah"
+   }
+  }
+ ]
+}

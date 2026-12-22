@@ -1,0 +1,21 @@
+{
+ "story": "rc-pharos",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Pharos": "Fair-oss"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Pharos": "Fair-oss"
+   }
+  }
+ ]
+}

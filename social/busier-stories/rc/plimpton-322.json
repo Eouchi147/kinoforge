@@ -1,0 +1,25 @@
+{
+ "story": "rc-plimpton-322",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Plimpton": "Plimp-ton",
+    "Pythagoras": "Pie-thag-or-us",
+    "Babylonian": "Bab-ill-oh-nee-un"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Plimpton": "Plimp-ton",
+    "Pythagoras": "Pie-thag-or-us",
+    "Babylonian": "Bab-ill-oh-nee-un"
+   }
+  }
+ ]
+}

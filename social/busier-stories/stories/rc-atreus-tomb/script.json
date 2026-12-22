@@ -1,0 +1,30 @@
+{
+ "id": "rc-atreus-tomb",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Walk through this door, and look up. This dome was already fourteen hundred years old when the Romans built the Pantheon."
+  },
+  {
+   "say": "Mycenae, in Greece. It is called the Treasury of Atreus. But it is not a treasury. It is a tomb, from about {1300|thirteen hundred} BCE."
+  },
+  {
+   "say": "One. Cut a giant round hole in the hill. Two. Lay a ring of stones. Then another ring, a little further in."
+  },
+  {
+   "say": "Three. Keep going, ring after ring, until the hole closes, thirteen metres above your head. Then bury it all in earth, so the weight holds it tight."
+  },
+  {
+   "say": "Now the door. The stone on top weighs about {120|a hundred and twenty} tonnes. About twenty elephants."
+  },
+  {
+   "say": "And look above it. An empty triangle. It sends the weight to the sides, so the big stone does not crack."
+  },
+  {
+   "say": "The widest for a thousand years? Strong evidence. Then came the Romans."
+  },
+  {
+   "say": "Whose tomb was it? The name on the ticket is a legend. Who would you guess?"
+  }
+ ]
+}

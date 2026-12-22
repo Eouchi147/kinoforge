@@ -1,0 +1,23 @@
+{
+ "story": "rc-flying-throne",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Liutprand": "Lee-oot-prahnd",
+    "Constantinople": "Con-stan-tin-oh-pull"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Liutprand": "Lee-oot-prahnd",
+    "Constantinople": "Con-stan-tin-oh-pull"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-nazca-puquios",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Everyone knows the giant drawings at Nazca. Hardly anyone knows about the spirals. And the spirals kept people alive."
+  },
+  {
+   "say": "In one of the driest places on Earth, in Peru, stone paths wind down into the ground, like the inside of a shell."
+  },
+  {
+   "say": "At the bottom: running water. Cool, clean, and still there today."
+  },
+  {
+   "say": "The water comes from the mountains, hidden under the dry land. A tunnel catches it, and leads it out to the fields."
+  },
+  {
+   "say": "So why the spirals? They are the way in, to clean the tunnel. And one Italian scientist says there is more."
+  },
+  {
+   "say": "Seen from space, she says, they work like funnels. The wind blows in, and helps push the water along. That part is still debated."
+  },
+  {
+   "say": "In the year {2000|two thousand}, {43|forty-three} of them still worked."
+  },
+  {
+   "say": "Are they ancient? Strong evidence. Most experts say around {500|five hundred} CE. A few say the Spanish did it. Which would you rather have: the drawings, or the water?"
+  }
+ ]
+}

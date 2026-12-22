@@ -1,0 +1,25 @@
+{
+ "story": "rc-liangzhu-dams",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Liangzhu": "Lee-ahng-joo",
+    "Hangzhou": "Hahng-joe",
+    "Hangzhou.": "Hahng-joe."
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Liangzhu": "Lee-ahng-joo",
+    "Hangzhou": "Hahng-joe",
+    "Hangzhou.": "Hahng-joe."
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-aksum-stele",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Aksum": "Ahk-soom",
+    "stele": "stee-lee"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Aksum": "Ahk-soom",
+    "stele": "stee-lee"
+   }
+  }
+ ]
+}

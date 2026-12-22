@@ -1,0 +1,21 @@
+{
+ "story": "rc-temple-doors",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Hero": "Heer-oh"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Hero": "Heer-oh"
+   }
+  }
+ ]
+}

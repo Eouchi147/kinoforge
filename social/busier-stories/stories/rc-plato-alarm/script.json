@@ -1,0 +1,30 @@
+{
+ "id": "rc-plato-alarm",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "It is still dark in Athens. Everybody is asleep. Then, from Plato's school, comes a scream. It is his alarm clock."
+  },
+  {
+   "say": "That is the story. The great philosopher wanted his students up at dawn. So he built a clock out of water and air."
+  },
+  {
+   "say": "One. All night long, water drips into a jar. Drop by drop."
+  },
+  {
+   "say": "Two. Inside the jar is a bent pipe, a siphon. When the water reaches the top of the bend, the whole jar empties at once."
+  },
+  {
+   "say": "Three. The water crashes into a closed jar below. The air has only one way out: through a whistle."
+  },
+  {
+   "say": "People have built it, and it works. It is loud."
+  },
+  {
+   "say": "But was it Plato's? Mixed record. We have one short line, from a writer five hundred years later. He says Plato made a night clock, like a water organ. He gives no plan. The rest is clever guessing."
+  },
+  {
+   "say": "So the first man to ring an alarm may have been a philosopher. Would you thank him, or throw a sandal at it?"
+  }
+ ]
+}

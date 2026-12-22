@@ -1,0 +1,23 @@
+{
+ "story": "rc-philo-servant",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Philo": "Fie-loh",
+    "Byzantium": "Biz-an-tee-um"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Philo": "Fie-loh",
+    "Byzantium": "Biz-an-tee-um"
+   }
+  }
+ ]
+}

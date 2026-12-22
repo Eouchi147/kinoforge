@@ -1,0 +1,25 @@
+{
+ "story": "rc-atreus-tomb",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Mycenae": "My-see-nee",
+    "Atreus": "Ay-tree-us",
+    "Pantheon": "Pan-thee-on"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Mycenae": "My-see-nee",
+    "Atreus": "Ay-tree-us",
+    "Pantheon": "Pan-thee-on"
+   }
+  }
+ ]
+}

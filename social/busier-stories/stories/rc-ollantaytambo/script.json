@@ -1,0 +1,30 @@
+{
+ "id": "rc-ollantaytambo",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In a valley in Peru, giant stones lie beside the road, going nowhere. The local people call them the tired stones."
+  },
+  {
+   "say": "They were on their way to Ollantaytambo. At the top of its temple stand six huge slabs of pink rock, side by side."
+  },
+  {
+   "say": "But the quarry is on another mountain, about five kilometres away. On the far side of a river."
+  },
+  {
+   "say": "One. Slide the block down the mountain, on long stone ramps. You can still see them."
+  },
+  {
+   "say": "Two. The river. How? Perhaps they moved the river: dug a new bed, crossed the dry one, then let it back. That is an idea, not a fact."
+  },
+  {
+   "say": "Three. Ropes, hundreds of people, a road of clay and gravel. Then one last ramp, straight up to the temple."
+  },
+  {
+   "say": "Dragged by hand? Established. The road is still there, and so are the stones that never arrived."
+  },
+  {
+   "say": "And then, one day, everybody stopped. Civil war, or the Spanish, nobody is sure. What do you think the last worker said?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-philo-servant",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Put your cup in her hand. She pours the wine. Then the water. Then she stops. She is a robot, and she is more than two thousand years old."
+  },
+  {
+   "say": "Philo of Byzantium described her, in the third century BCE. She is as tall as a real person, and hollow."
+  },
+  {
+   "say": "One. Inside are two tanks. One for wine, one for water. Both are shut tight, so no air can get in."
+  },
+  {
+   "say": "And without air, nothing comes out. Hold a full straw with your finger on top. Same thing."
+  },
+  {
+   "say": "Two. The weight of your cup pulls her hand down. That opens a little pipe. Air gets in, and the wine runs."
+  },
+  {
+   "say": "Three. The cup is heavier now. The hand sinks further. The wine stops, and the water starts. Greeks always mixed their wine."
+  },
+  {
+   "say": "Four. Full. The hand sinks once more, and everything stops."
+  },
+  {
+   "say": "Did he design her? Strong evidence. His book survives in Arabic, and a museum in Greece has built her. What would you teach her to serve?"
+  }
+ ]
+}

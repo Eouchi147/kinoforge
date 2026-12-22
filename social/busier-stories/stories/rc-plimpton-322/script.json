@@ -1,0 +1,30 @@
+{
+ "id": "rc-plimpton-322",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "At school you learned about Pythagoras. This piece of clay knew his rule more than a thousand years before he was born."
+  },
+  {
+   "say": "It is called Plimpton {322|three two two}. It is the size of a postcard, about {3,800|thirty-eight hundred} years old, from Iraq."
+  },
+  {
+   "say": "Fifteen rows of numbers. For a long time it looked like a shopping list."
+  },
+  {
+   "say": "Then two scholars checked the sums. Take the first row. {119|a hundred and nineteen}, and {169|a hundred and sixty-nine}. They are two sides of a perfect right triangle."
+  },
+  {
+   "say": "Every row is another one. Square the short sides, add them, and you get the square of the long side. No decimals. Perfect."
+  },
+  {
+   "say": "Why make it? One mathematician says it is the first table of trigonometry. Others say: a teacher's list of exercises. That fight goes on."
+  },
+  {
+   "say": "But a second tablet shows a real field, divided with the same trick. Straight corners, without a ruler."
+  },
+  {
+   "say": "Did they know the rule? Established. So should we rename it?"
+  }
+ ]
+}

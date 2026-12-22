@@ -1,0 +1,23 @@
+{
+ "story": "rc-ollantaytambo",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Ollantaytambo": "Oh-yahn-tie-tahm-boh",
+    "Incas": "Ink-uhs"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Ollantaytambo": "Oh-yahn-tie-tahm-boh",
+    "Incas": "Ink-uhs"
+   }
+  }
+ ]
+}

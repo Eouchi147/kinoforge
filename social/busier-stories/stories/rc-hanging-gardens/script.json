@@ -1,0 +1,30 @@
+{
+ "id": "rc-hanging-gardens",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One of the Seven Wonders of the World is missing. Not ruined. Missing. And maybe we have been looking in the wrong city."
+  },
+  {
+   "say": "The Hanging Gardens of Babylon. Trees on terraces, high above the desert. Greek writers loved them."
+  },
+  {
+   "say": "But dig in Babylon, and there is no garden. Read the king's own long lists of what he built. Not one word about it."
+  },
+  {
+   "say": "Now go {450|four hundred and fifty} kilometres north, to Nineveh, in Iraq. An earlier king, Sennacherib, boasts of a palace garden: a wonder for all peoples."
+  },
+  {
+   "say": "He says he cast great screws of bronze to lift the water. Centuries before Archimedes."
+  },
+  {
+   "say": "And he brought that water from the mountains, over a bridge of two million stones. It is still there, at Jerwan."
+  },
+  {
+   "say": "A stone carving from Nineveh even showed trees growing on top of a roof with pillars."
+  },
+  {
+   "say": "So, the wrong city? Plausible. The scholar Stephanie Dalley makes a strong case, but the Greeks wrote Babylon. Who do you believe?"
+  }
+ ]
+}

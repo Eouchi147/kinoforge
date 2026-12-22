@@ -1,0 +1,30 @@
+{
+ "id": "rc-aksum-stele",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "It is as long as a building of ten floors, and it is one single stone. It lies broken on the ground. It may have fallen on the very first day."
+  },
+  {
+   "say": "Aksum, in Ethiopia, about {1,700|seventeen hundred} years ago. One of the great powers of its time."
+  },
+  {
+   "say": "Its kings marked their tombs with towers of solid granite. Look closely: they are carved like buildings. A door that does not open. Windows on every floor."
+  },
+  {
+   "say": "The largest: {33|thirty-three} metres. About {520|five hundred and twenty} tonnes. It came from a hill four kilometres away."
+  },
+  {
+   "say": "Perhaps they pulled it up. Perhaps, for one moment, it stood. Then it went over, and smashed the roof of a tomb."
+  },
+  {
+   "say": "Its smaller brother stands {24|twenty-four} metres tall. Italy took it in {1937|nineteen thirty-seven}, and Rome kept it for almost seventy years."
+  },
+  {
+   "say": "In {2005|two thousand and five}, it flew home, in three pieces. Now it stands again."
+  },
+  {
+   "say": "Did the giant ever stand? It is an open question. Would you put it back up?"
+  }
+ ]
+}
