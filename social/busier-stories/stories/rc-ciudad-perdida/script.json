@@ -1,0 +1,30 @@
+{
+ "id": "rc-ciudad-perdida",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{1,200|Twelve hundred} stone steps climb through the jungle in Colombia. At the top is a city older than Machu Picchu."
+  },
+  {
+   "say": "It stands in the Sierra Nevada de Santa Marta. The Tairona are thought to have founded it around {800|eight hundred}, some six centuries before the Incas built theirs."
+  },
+  {
+   "say": "No palace walls. Instead, {169|a hundred and sixty-nine} round terraces cut into the mountain, one above another. Several thousand people lived here."
+  },
+  {
+   "say": "Then the Spanish came. After years of conflict, the Tairona fled, and the forest closed over the city."
+  },
+  {
+   "say": "In the {1970s|nineteen seventies}, treasure hunters found it. Loot turned up on the black market. In {1976|nineteen seventy-six}, archaeologists hiked in."
+  },
+  {
+   "say": "But ask the Kogi, whose ancestors built it. They say they had been visiting all along. The city's own name is Teyuna."
+  },
+  {
+   "say": "So was the Lost City ever lost? Mixed record. To maps and museums, yes. To the Kogi, no."
+  },
+  {
+   "say": "There is still no road. You hike for days, and then come the steps. Would you make the climb?"
+  }
+ ]
+}

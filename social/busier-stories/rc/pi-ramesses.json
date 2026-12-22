@@ -1,0 +1,25 @@
+{
+ "story": "rc-pi-ramesses",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Pi-Ramesses": "Pee-Ramesses",
+    "Qantir": "Kan-teer",
+    "Montet": "Mon-tay"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Pi-Ramesses": "Pee-Ramesses",
+    "Qantir": "Kan-teer",
+    "Montet": "Mon-tay"
+   }
+  }
+ ]
+}

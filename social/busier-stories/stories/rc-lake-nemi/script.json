@@ -1,0 +1,30 @@
+{
+ "id": "rc-lake-nemi",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "To find a Roman emperor's ships, they emptied a lake."
+  },
+  {
+   "say": "Lake Nemi, near Rome. Caligula had {2|two} giant ships on this small lake. The larger was {73|seventy-three} metres long. That is two thirds of a football pitch."
+  },
+  {
+   "say": "On board: hot and cold running water. And a lead pipe stamped with the emperor's own name."
+  },
+  {
+   "say": "The ships went down. For centuries people fished for them. In {1446|fourteen forty-six}, divers tore planks away with hooks."
+  },
+  {
+   "say": "Then Italy tried pumps. {40 million|Forty million} cubic metres of water, gone. In March {1929|nineteen twenty-nine}, the first ship broke the surface."
+  },
+  {
+   "say": "They built a museum around both ships. On the night of {31 May 1944|the thirty-first of May, nineteen forty-four}, with the war at the door, it burned."
+  },
+  {
+   "say": "Who did it? In {1944|nineteen forty-four}, a commission blamed German soldiers. In {2023|twenty twenty-three}, two historians blamed Allied shells: there were {4|four} big holes in the roof. Mixed record."
+  },
+  {
+   "say": "Almost everything turned to ash. Only the bronzes and a few burnt timbers survived. Should they have left the ships in the lake?"
+  }
+ ]
+}

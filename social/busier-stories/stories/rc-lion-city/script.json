@@ -1,0 +1,30 @@
+{
+ "id": "rc-lion-city",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1959|nineteen fifty-nine}, China drowned a whole city. On purpose. And it is still standing."
+  },
+  {
+   "say": "This is Qiandao Lake, in eastern China. Under it lies Shi Cheng, the Lion City, named after Five Lion Mountain beside it."
+  },
+  {
+   "say": "Its walls go back to the {1500s|fifteen hundreds}. It had five gates, not the usual four. And across its streets stood {265|two hundred and sixty-five} stone archways."
+  },
+  {
+   "say": "Then the country needed power. A dam closed, the valley filled, and about {300,000|three hundred thousand} people had to leave their homes."
+  },
+  {
+   "say": "For decades, almost nobody looked. Then in {2001|two thousand and one}, an expedition of divers went down, about {40|forty} metres into the dark. The city was still there."
+  },
+  {
+   "say": "The water that drowned it also kept it. Homes, temples and paved roads survive, out of reach of wind and rain."
+  },
+  {
+   "say": "So is a whole walled city really standing at the bottom of a lake? Established. But only trained deep divers are allowed down."
+  },
+  {
+   "say": "Somewhere under that quiet water, a stone gate still opens onto an empty street. Would you dive down and walk through it?"
+  }
+ ]
+}

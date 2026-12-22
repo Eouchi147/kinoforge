@@ -1,0 +1,30 @@
+{
+ "id": "rc-atlit-yam",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There is a village on the floor of the Mediterranean, with its houses, its dead, and a stone well."
+  },
+  {
+   "say": "Atlit Yam, off the coast of Palestine. People built it about {9,000|nine thousand} years ago, when the sea was lower and this was dry land."
+  },
+  {
+   "say": "They farmed, kept cattle, and fished. Divers have counted more than {6,000|six thousand} fish remains. Nearly all of them grey triggerfish."
+  },
+  {
+   "say": "Then the sea climbed. Salt water may have reached the well first. No fresh water, no village."
+  },
+  {
+   "say": "In {1984|nineteen eighty-four}, marine archaeologist Ehud Galili was looking for shipwrecks. He found houses instead, about ten metres down."
+  },
+  {
+   "say": "In two of the skeletons, a woman and a baby, scientists found traces of tuberculosis. Its DNA. Its waxy fats. After thousands of years in the sea."
+  },
+  {
+   "say": "The oldest confirmed case? Strong evidence. When the study came out, in {2008|two thousand and eight}, no older one had been proved by molecules."
+  },
+  {
+   "say": "Seven standing stones still wait down there, in a half circle, in the green light. What do you think they were for?"
+  }
+ ]
+}

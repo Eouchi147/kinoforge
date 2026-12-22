@@ -1,0 +1,30 @@
+{
+ "id": "rc-turunuelo",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "They held a feast. They killed their horses. Then they set fire to their own building, and buried it."
+  },
+  {
+   "say": "This is Casas del Turuñuelo, near Guareña in western Spain. It was built by the Tartessian culture, and its story ends late in the {5th|fifth} century BCE."
+  },
+  {
+   "say": "In its courtyard lay the bones of {52|fifty-two} animals. {41|Forty-one} were horses, donkeys, or crosses of the two. With them: cattle, pigs, and one dog."
+  },
+  {
+   "say": "They died in three rounds. The last ones were butchered. So there was probably a meal."
+  },
+  {
+   "say": "Then came the fire. And after the fire, earth from the river, piled over everything, until the building was a hill about {6|six} metres high."
+  },
+  {
+   "say": "That hill kept it safe. In {2023|twenty twenty-three}, the diggers met faces. Five carved reliefs. Two are women, wearing large earrings. One fragment still has part of a helmet."
+  },
+  {
+   "say": "So, did they end it on purpose? Strong evidence. Why they did it, nobody knows."
+  },
+  {
+   "say": "A people closed their own great building, and sealed it like a letter. What would make you do that?"
+  }
+ ]
+}

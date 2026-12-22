@@ -1,0 +1,23 @@
+{
+ "story": "rc-baiae",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Baiae": "By-eye",
+    "Baia": "By-ah"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Baiae": "By-eye",
+    "Baia": "By-ah"
+   }
+  }
+ ]
+}

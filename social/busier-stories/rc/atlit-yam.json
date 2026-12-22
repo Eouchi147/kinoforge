@@ -1,0 +1,23 @@
+{
+ "story": "rc-atlit-yam",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Atlit": "Ahtleet",
+    "Galili": "Gah-lee-lee"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Atlit": "Ahtleet",
+    "Galili": "Gah-lee-lee"
+   }
+  }
+ ]
+}

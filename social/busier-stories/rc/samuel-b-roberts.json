@@ -1,0 +1,21 @@
+{
+ "story": "rc-samuel-b-roberts",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Samar": "Sah-mar"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Samar": "Sah-mar"
+   }
+  }
+ ]
+}

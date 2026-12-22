@@ -1,0 +1,30 @@
+{
+ "id": "rc-jamestown-fort",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "For generations, visitors to Jamestown heard the same thing. The first fort is gone. The river took it."
+  },
+  {
+   "say": "Jamestown, Virginia. In {1607|sixteen oh seven}, English settlers built a wooden fort here, on an island in the James River."
+  },
+  {
+   "say": "Inside its walls they dug wells, raised houses, and buried their dead. Then the fort fell out of use, and out of sight."
+  },
+  {
+   "say": "The river kept eating the island. About {20|twenty} acres went. So the story settled: the fort was under water."
+  },
+  {
+   "say": "One archaeologist doubted it. On the {4th|fourth} of April, {1994|nineteen ninety-four}, William Kelso started digging between the old church tower and the river."
+  },
+  {
+   "say": "He was hunting for stains. Dark circles in the soil, where wooden posts had rotted away. Post holes. Then ditches. Then the line of a wall."
+  },
+  {
+   "say": "Since then: wells, graves, foundations, and more than {4 million|four million} objects. So, did the river take the fort? Established: no."
+  },
+  {
+   "say": "Everyone was pointing at the water. The fort was under the grass behind them. Which lost place would you dig for?"
+  }
+ ]
+}

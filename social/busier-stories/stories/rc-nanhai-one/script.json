@@ -1,0 +1,30 @@
+{
+ "id": "rc-nanhai-one",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "China did not dig up this shipwreck. It lifted the seabed around her, in one piece. Guess how deep she lay."
+  },
+  {
+   "say": "A merchant ship of the Song dynasty, about {800|eight hundred} years old, loaded with porcelain and iron. She sank soon after leaving port."
+  },
+  {
+   "say": "Going down. Ten metres. Twenty. She lay at about {24|twenty-four}. An eight-storey building would reach the surface."
+  },
+  {
+   "say": "In {1987|nineteen eighty-seven}, a British company was hunting a Dutch wreck. It hit this one instead. But the silt made her nearly impossible to survey."
+  },
+  {
+   "say": "In {2007|two thousand and seven}, engineers closed a {3,000|three thousand} ton steel cage around ship, cargo and mud. They raised the lot, into a museum."
+  },
+  {
+   "say": "Inside: more than {180,000|a hundred and eighty thousand} objects, most of them porcelain. She was probably bound for Southeast Asia. Nobody knows for sure."
+  },
+  {
+   "say": "Did lifting a whole wreck really work? Established. She came up still packed in her own mud."
+  },
+  {
+   "say": "Eight centuries on the seabed. Now she has her own building. If you could lift one more wreck whole, which would it be?"
+  }
+ ]
+}

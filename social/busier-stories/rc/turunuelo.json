@@ -1,0 +1,23 @@
+{
+ "story": "rc-turunuelo",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Turuñuelo": "Too-roo-nyweh-lo",
+    "Guareña": "Gwah-reh-nya"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Turuñuelo": "Too-roo-nyweh-lo",
+    "Guareña": "Gwah-reh-nya"
+   }
+  }
+ ]
+}

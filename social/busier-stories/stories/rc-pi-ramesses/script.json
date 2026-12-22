@@ -1,0 +1,30 @@
+{
+ "id": "rc-pi-ramesses",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Archaeologists found the lost capital of Ramesses the Great. Then it turned out the city was somewhere else."
+  },
+  {
+   "say": "Pi-Ramesses stood in Egypt's Nile Delta over three thousand years ago. By one estimate, over {300,000|three hundred thousand} people lived there."
+  },
+  {
+   "say": "Its stables had tether points for about {460|four hundred and sixty} horses, each with its own water basin."
+  },
+  {
+   "say": "Then the river failed. Around {1060|ten sixty} BCE its branch of the Nile silted up. The next kings moved the statues and obelisks to a new capital, Tanis."
+  },
+  {
+   "say": "So in the {1930s|nineteen thirties}, digging at Tanis, Pierre Montet found Ramesses carved on stone after stone. For decades, Tanis was taken for Pi-Ramesses."
+  },
+  {
+   "say": "The stones were real. The address was wrong. From the {1960s|nineteen sixties}, Manfred Bietak mapped the Delta's dead river branches, and they pointed to Qantir, a day's walk to the south."
+  },
+  {
+   "say": "Is Qantir the real Pi-Ramesses? Established. Magnetic surveys have since traced its buildings under the fields."
+  },
+  {
+   "say": "A capital moved stone by stone, and it fooled us for decades. If your city had to move, which monument would you carry first?"
+  }
+ ]
+}

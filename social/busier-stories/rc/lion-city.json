@@ -1,0 +1,23 @@
+{
+ "story": "rc-lion-city",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Shi Cheng": "Shur Chung",
+    "Qiandao": "Chyen-dow"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Shi Cheng": "Shur Chung",
+    "Qiandao": "Chyen-dow"
+   }
+  }
+ ]
+}

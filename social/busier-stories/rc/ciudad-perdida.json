@@ -1,0 +1,23 @@
+{
+ "story": "rc-ciudad-perdida",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Teyuna": "Tay-yoo-nah",
+    "Tairona": "Tie-roh-nah"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Teyuna": "Tay-yoo-nah",
+    "Tairona": "Tie-roh-nah"
+   }
+  }
+ ]
+}

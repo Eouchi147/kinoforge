@@ -1,0 +1,30 @@
+{
+ "id": "rc-baiae",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Rome's party town is still there. You need a snorkel to see it."
+  },
+  {
+   "say": "Baiae, on the Bay of Naples. The resort of the richest Romans. Julius Caesar had a villa here. So did Nero."
+  },
+  {
+   "say": "Hot springs. Drunks wandering along the beach. Loud parties on boats. The philosopher Seneca says he left the day after he arrived."
+  },
+  {
+   "say": "But Baiae sits on a volcanic field, where the land slowly sinks and rises. By the {8th|eighth} century, the lower town was under water."
+  },
+  {
+   "say": "In the {1940s|nineteen forties}, a pilot looked down into the bay and saw it. Divers found roads, columns and mosaic floors, about {5|five} metres deep."
+  },
+  {
+   "say": "Statues still stand on the seabed. They are copies. The originals are in a castle museum nearby."
+  },
+  {
+   "say": "So did a volcano sink Rome's playground? Established. And it is not finished. Since {2005|two thousand and five}, the ground nearby has been rising again."
+  },
+  {
+   "say": "Tonight, fish are swimming over floors that Roman guests once walked across. Would you dive into their party?"
+  }
+ ]
+}

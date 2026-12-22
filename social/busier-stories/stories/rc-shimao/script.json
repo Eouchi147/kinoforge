@@ -1,0 +1,33 @@
+{
+ "id": "rc-shimao",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "People took these stone walls for a piece of the Great Wall. They belong to a city nobody remembered."
+  },
+  {
+   "say": "This is Shimao, in northern China. Built about {4,300|four thousand three hundred} years ago. {400|Four hundred} hectares, ringed by stone."
+  },
+  {
+   "say": "Its palace was a stepped pyramid: {11|eleven} platforms, {70|seventy} metres high. And set into the walls, pieces of jade, perhaps for protection."
+  },
+  {
+   "say": "Under the city gate lay about {80|eighty} skulls, mostly of young girls. Archaeologists read it as sacrifice."
+  },
+  {
+   "say": "After some {500|five hundred} years, the city emptied. The leading idea: the climate turned colder and drier, and its people moved away."
+  },
+  {
+   "say": "Then it was forgotten. What gave it away was jade. Pieces kept turning up, and archaeologists came to investigate."
+  },
+  {
+   "say": "Its carvers left serpents, monsters and human faces in stone. Who ruled here, and what they called the place, nobody knows."
+  },
+  {
+   "say": "So, a lost city, not a wall? Established. The dates, the pyramid and the jade all say so."
+  },
+  {
+   "say": "A city of stone and jade, mistaken for a wall. What else are we walking past?"
+  }
+ ]
+}

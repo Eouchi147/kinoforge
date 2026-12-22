@@ -1,0 +1,30 @@
+{
+ "id": "rc-gribshunden",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A king's warship from the age of Columbus lies off Sweden. Guess how deep."
+  },
+  {
+   "say": "Summer, {1495|fourteen ninety-five}. King Hans of Denmark sails for a summit, hoping the Swedes will elect him king too. While he is ashore, his flagship, Gribshunden, goes down at anchor."
+  },
+  {
+   "say": "About {10|ten} metres. A three-storey house. A local diving club found her in the {1970s|nineteen seventies}, not knowing whose she was."
+  },
+  {
+   "say": "The Baltic is not salty enough for shipworm, so her oak survives. In {2015|twenty fifteen}, divers raised the figurehead: a sea monster with a person in its jaws."
+  },
+  {
+   "say": "Then, the king's spices. Ginger. Cloves. Pepper. And saffron that still smells, after {527|five hundred and twenty-seven} years under water."
+  },
+  {
+   "say": "Now the puzzle. Old documents say fire and an explosion sank her. In {2022|twenty twenty-two}, the archaeologists said they had seen no sign of either."
+  },
+  {
+   "say": "So is she the best preserved ship of Columbus's time? Strong evidence. That is Lund University's claim, and they are the ones digging her."
+  },
+  {
+   "say": "A monster, a king and a pinch of saffron, ten metres down. What should they bring up next?"
+  }
+ ]
+}
