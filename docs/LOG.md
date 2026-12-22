@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 22 Dec 2026
+- Voice lane, Residual Continuum people batch: 60 narrations in jobs people-1 to people-5, two takes each with narrators A, D, F, free models, stories rc-*. On branch claude/project-thread-nt1uxf only.
 - Voice lane lent to Residual Continuum (Sam's yes, 22 Dec): 12 narrations, two takes each with narrators A, D, F, free models, stories rc-*. On branch claude/project-thread-xda1aa only.
 
 ## 8 Dec 2026
