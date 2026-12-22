@@ -1,0 +1,33 @@
+{
+ "id": "rc-wadi-sura-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Look closely at these tiny hands on the wall of a cave. They are not human."
+  },
+  {
+   "say": "The cave is in the driest corner of Egypt. It was found in {2002|two thousand and two}, with more than five thousand painted figures inside."
+  },
+  {
+   "say": "Thirteen of the hands are smaller than a newborn's. In {2016|twenty sixteen}, researchers measured real babies to check. No match."
+  },
+  {
+   "say": "The best fit is a reptile. Perhaps the foot of a desert lizard, or of a young crocodile."
+  },
+  {
+   "say": "Not far away is the Cave of Swimmers. Little people, floating, arms out. In a place where it almost never rains."
+  },
+  {
+   "say": "One idea: there was water once, and they swam. The other idea is darker. These are the dead, drifting in the waters before the world began."
+  },
+  {
+   "say": "Egypt's tombs tell that story too, but thousands of years later. Can an idea live that long?"
+  },
+  {
+   "say": "Swimmers, or the dead? Open question."
+  },
+  {
+   "say": "And somebody held a reptile's foot to the rock, blew paint around it, and set it among human hands. What do you think it was for?"
+  }
+ ]
+}

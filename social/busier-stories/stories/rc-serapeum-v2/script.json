@@ -1,0 +1,33 @@
+{
+ "id": "rc-serapeum-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There are twenty-four giant stone boxes in a tunnel under Egypt. And each one, we are told, was for a dead bull."
+  },
+  {
+   "say": "This is the Serapeum, at Saqqara. The biggest box, with its lid, may weigh {62|sixty-two} tonnes. About ten elephants."
+  },
+  {
+   "say": "In {1851|eighteen fifty-one}, a French archaeologist got in. The big boxes had been robbed. So people ask: were they really for bulls? One engineer put a steel edge on the stone. Machine flat, he said."
+  },
+  {
+   "say": "Check one: names. Three boxes carry kings. Amasis, Cambyses, Khabash. Sixth to fourth century BCE."
+  },
+  {
+   "say": "Check two: bulls. In older tombs next door, untouched, lay the bulls themselves, with jars and gold."
+  },
+  {
+   "say": "Check three: flat stone. Rub two slabs together with wet sand, and the high spots vanish. Slow, but it works."
+  },
+  {
+   "say": "And one box never arrived. It is still parked in the corridor."
+  },
+  {
+   "say": "Made for the bulls? Strong evidence. How they turned that weight in there? Still argued."
+  },
+  {
+   "say": "Nobody has published a full scan of all twenty-four. What would you expect it to show?"
+  }
+ ]
+}

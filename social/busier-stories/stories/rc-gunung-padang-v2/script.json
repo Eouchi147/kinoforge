@@ -1,0 +1,33 @@
+{
+ "id": "rc-gunung-padang-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A science journal said this hill hides a pyramid {27,000|twenty-seven thousand} years old. Five months later, it took that back."
+  },
+  {
+   "say": "The hill is Gunung Padang, on Java. The top is real, and lovely: five stone terraces, up some three hundred and seventy steps."
+  },
+  {
+   "say": "A team drilled deep, and dated the soil between the rocks. Some of it came from the Ice Age. So, they said: an Ice Age pyramid."
+  },
+  {
+   "say": "Spot the trap? Soil is often old before anyone arrives. The earth in your garden may be thousands of years old. Your garden is not."
+  },
+  {
+   "say": "And no tool came with it. No hearth. No bone. Even the neat stone columns need no mason: cooling lava cracks into them by itself."
+  },
+  {
+   "say": "But the story moved. In {2025|twenty twenty-five}, a new team dug four metres down, and announced another age: around {6,000|six thousand} BCE."
+  },
+  {
+   "say": "That one has no published paper yet. So we wait."
+  },
+  {
+   "say": "An Ice Age pyramid? Awaiting discovery."
+  },
+  {
+   "say": "So ask it of every ancient date. Did somebody make that thing, or was it just lying there?"
+  }
+ ]
+}

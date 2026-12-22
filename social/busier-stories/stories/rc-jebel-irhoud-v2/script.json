@@ -1,0 +1,30 @@
+{
+ "id": "rc-jebel-irhoud-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The oldest face of our species turned up in a mine. On the wrong side of Africa."
+  },
+  {
+   "say": "The schoolbooks pointed to the east. But in {1961|nineteen sixty-one}, miners at Jebel Irhoud, Morocco, hit a skull. For years, they took it for a Neanderthal."
+  },
+  {
+   "say": "From {2004|two thousand and four}, a team dug again. They found at least five people, and flints that had burned in their fires."
+  },
+  {
+   "say": "A burned flint is a clock. Fire sets it to zero, then it slowly charges up again, underground. It read about {315,000|three hundred and fifteen thousand} years. A hundred thousand more than the record."
+  },
+  {
+   "say": "And the face? You could pass it in the street. The head behind it was long and low."
+  },
+  {
+   "say": "In {2026|twenty twenty-six}, Morocco did it again. Jaws from a quarry in Casablanca: about {773,000|seven hundred and seventy-three thousand} years old, and close to the root of our branch."
+  },
+  {
+   "say": "North Africa, in our story from the start? Strong evidence."
+  },
+  {
+   "say": "So there was no single cradle. More like a whole continent. Where did you think we came from?"
+  }
+ ]
+}

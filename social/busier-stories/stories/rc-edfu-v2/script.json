@@ -1,0 +1,33 @@
+{
+ "id": "rc-edfu-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A sacred island. Its builder gods. Its destruction. All of it carved on a temple in Egypt. Is this Atlantis?"
+  },
+  {
+   "say": "The temple is Edfu, on the Nile. Its walls are a library in stone."
+  },
+  {
+   "say": "The story goes: an island rises from dark water. Reeds grow. A falcon lands. An enemy attacks. The first gods die, and the world begins again."
+  },
+  {
+   "say": "Some call it the first record of Atlantis, older than Plato, who gave us that story."
+  },
+  {
+   "say": "So check the dates. Plato wrote around {360|three sixty} BCE. This temple was begun in {237|two thirty-seven}. The carving is the younger one."
+  },
+  {
+   "say": "But the island is older than both. It is already in the texts inside the pyramids, two thousand years before: the first land, rising from the flood."
+  },
+  {
+   "say": "And you could watch it happen. Every summer, the Nile drowned the valley. Then dark mounds rose, and things grew."
+  },
+  {
+   "say": "A memory of a lost civilisation? Awaiting discovery."
+  },
+  {
+   "say": "Maybe it was never a map. Maybe it was the view from the door. What do you see in it?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-garamantes-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This kingdom sat in the middle of the Sahara, with towns, crops and pyramids. And it ran on rain that had fallen thousands of years before."
+  },
+  {
+   "say": "They were the Garamantes, in today's Libya. Rome called them barbarians."
+  },
+  {
+   "say": "Their trick was under the sand. They dug sloping tunnels, by hand, to where the old water lay. It ran out to the fields by itself. No pump."
+  },
+  {
+   "say": "Archaeologists have traced about {750|seven hundred and fifty} kilometres of them. That is like Paris to Marseille, underground, with a pick."
+  },
+  {
+   "say": "And they were lucky. In {2023|twenty twenty-three}, a water scientist called the rock beneath them a world-class aquifer."
+  },
+  {
+   "say": "But no new rain was filling it. With every harvest, the water sank a little. One by one, the tunnels ran dry. It was a savings account with no salary."
+  },
+  {
+   "say": "Trade moved away too. So the water may not be the only culprit."
+  },
+  {
+   "say": "A kingdom that drank itself dry? Plausible."
+  },
+  {
+   "say": "Today, whole countries pump water just as old. How long do you think our account will last?"
+  }
+ ]
+}

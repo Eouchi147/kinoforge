@@ -1,0 +1,23 @@
+{
+ "story": "rc-serapeum-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Serapeum": "Serra-pee-um",
+    "Khabash": "Kah-bash"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Serapeum": "Serra-pee-um",
+    "Khabash": "Kah-bash"
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-baalbek-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Somebody cut a stone as heavy as {270|two hundred and seventy} elephants. And then they left it there."
+  },
+  {
+   "say": "This is Baalbek, in Lebanon. The block weighs about {1,650|sixteen hundred and fifty} tonnes, and it has never left the quarry."
+  },
+  {
+   "say": "Up the road, three of its little sisters made it. Eight hundred tonnes each, side by side in a temple wall."
+  },
+  {
+   "say": "No Roman writer boasts about them. So, are they older than Rome?"
+  },
+  {
+   "say": "Archaeologists looked. Below the temple is an older terrace, built of ordinary blocks. The giants wrap around the outside. So the giants came later."
+  },
+  {
+   "say": "And how do you move one? You don't lift. You pull. In {1977|nineteen seventy-seven}, an architect did the sums with Roman tools: a wooden track, ropes, six winches, {144|a hundred and forty-four} people."
+  },
+  {
+   "say": "Then somebody wanted a block twice that size. And that is where it stopped."
+  },
+  {
+   "say": "Romans did it? Strong evidence. Roman pottery under the three giants would settle it."
+  },
+  {
+   "say": "One of the biggest stones ever cut is still waiting for its ride. How would you move it?"
+  }
+ ]
+}

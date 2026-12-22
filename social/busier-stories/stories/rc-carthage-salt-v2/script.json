@@ -1,0 +1,33 @@
+{
+ "id": "rc-carthage-salt-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Rome burned Carthage, and salted the earth so nothing would ever grow. Everybody knows that. No ancient writer says it."
+  },
+  {
+   "say": "The city fell in {146|one forty-six} BCE. The ancient accounts have fire, slavery and ruin. And not one grain of salt."
+  },
+  {
+   "say": "So follow the rumour backwards. In {1930|nineteen thirty}, a famous history book has the salt."
+  },
+  {
+   "say": "In {1299|twelve ninety-nine}, a pope has it. He had just destroyed a town called Palestrina. He boasted that he had ploughed it, like Carthage of old, and sown it with salt."
+  },
+  {
+   "say": "Over the centuries, the two stories ran together."
+  },
+  {
+   "say": "The ground never agreed. Within about a century, Rome rebuilt Carthage, and it grew into one of the greatest cities of the empire."
+  },
+  {
+   "say": "What they did find is better. A round harbour, with sheds for about {170|a hundred and seventy} warships. The peace treaty allowed ten."
+  },
+  {
+   "say": "Salted earth? Ruled out."
+  },
+  {
+   "say": "So which story do you know by heart, that nobody ever wrote down?"
+  }
+ ]
+}
