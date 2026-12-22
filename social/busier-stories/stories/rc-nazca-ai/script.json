@@ -1,0 +1,30 @@
+{
+ "id": "rc-nazca-ai",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render (shorts/). Not a Busier story.",
+ "beats": [
+  {
+   "say": "In six months, a computer helped find {303|three hundred and three} new drawings in the Nazca desert. That nearly doubled a century of work."
+  },
+  {
+   "say": "You know the famous ones. A hummingbird, a monkey. Around ninety metres long, best seen from the air."
+  },
+  {
+   "say": "These are different. Small, about nine metres. Faded, on hillsides. The AI searched photographs of the whole desert, and people walked out to check."
+  },
+  {
+   "say": "And they don't show the same things. The giants are mostly wild animals. The small ones are mostly people, llamas, and severed heads."
+  },
+  {
+   "say": "Now look where they sit. About forty metres from an old footpath, on average. You could see them as you walked."
+  },
+  {
+   "say": "So the team has an idea. The giants were for ceremonies. The small ones were for travellers: pictures by the road, with something to say."
+  },
+  {
+   "say": "Roadside pictures? Plausible. Nobody from Nazca left us a caption."
+  },
+  {
+   "say": "For a century we looked for the answer from the sky. Part of it was at the side of the path."
+  }
+ ]
+}

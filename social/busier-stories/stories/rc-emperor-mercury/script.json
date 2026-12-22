@@ -1,0 +1,30 @@
+{
+ "id": "rc-emperor-mercury",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render (shorts/). Not a Busier story.",
+ "beats": [
+  {
+   "say": "There is a tomb in China that nobody has opened. And something is leaking out of it."
+  },
+  {
+   "say": "Under this hill lies China's first emperor. His terracotta army stands guard nearby. Building it all took {38|thirty-eight} years."
+  },
+  {
+   "say": "An ancient historian, Sima Qian, wrote what was inside: rivers and lakes, made of liquid mercury."
+  },
+  {
+   "say": "It sounds like a legend. So in {2016|twenty sixteen}, scientists parked a truck by the mound, and fired a laser through the air above it."
+  },
+  {
+   "say": "Normal air there holds five to ten nanograms of mercury in every cubic metre. Over the tomb, they measured up to {27|twenty-seven}."
+  },
+  {
+   "say": "Earlier teams had found it in the soil as well. The idea: mercury, seeping up through cracks, after more than two thousand years."
+  },
+  {
+   "say": "Rivers of mercury? Plausible. The metal seems to be there. The rivers, nobody has seen."
+  },
+  {
+   "say": "And they are in no hurry. Open it now, and the air could ruin what is inside. So the emperor waits, and the hill breathes out."
+  }
+ ]
+}
