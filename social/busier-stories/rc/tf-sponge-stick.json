@@ -1,0 +1,23 @@
+{
+ "story": "rc-tf-sponge-stick",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Ostia": "Ostya",
+    "Wiplinger": "Vip linger"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Ostia": "Ostya",
+    "Wiplinger": "Vip linger"
+   }
+  }
+ ]
+}

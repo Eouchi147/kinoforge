@@ -1,0 +1,33 @@
+{
+ "id": "rc-tf-carrots-orange",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The carrot is orange because of a prince. That is the story. And it is a lovely one."
+  },
+  {
+   "say": "Dutch farmers, it says, took a purple vegetable and turned it orange, in honour of William of Orange. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. Yes, there is a World Carrot Museum. And its curator says there is no document to prove it."
+  },
+  {
+   "say": "It is true that carrots began in other colours. The first farmed ones, in Persia, were purple and yellow."
+  },
+  {
+   "say": "But Spanish records show orange carrots in the {1300s|thirteen hundreds}. That is about two hundred years before William's revolt. The carrot got there first."
+  },
+  {
+   "say": "So what did the Dutch do? They grew the orange one so well that it caught on in France, Germany and England. They did not invent it, it seems. They made it famous."
+  },
+  {
+   "say": "A carrot bred for a prince? A myth. Strong evidence. The carrot came first, the royals came second."
+  },
+  {
+   "say": "So the carrot is not a royal fan. It just had good timing. Purple, yellow or orange: which one goes on your plate?"
+  }
+ ]
+}

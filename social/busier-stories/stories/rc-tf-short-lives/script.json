@@ -1,0 +1,36 @@
+{
+ "id": "rc-tf-short-lives",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{35|Thirty-five} candles. In the past, that made you old. At least, that is what everyone says."
+  },
+  {
+   "say": "And there is a real number behind it. In {1800|eighteen hundred}, no country on Earth had a life expectancy above {40|forty}."
+  },
+  {
+   "say": "So. In the past, people were old at {35|thirty-five}: true, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. The number is right. We just read it wrong."
+  },
+  {
+   "say": "Put ten people on a seesaw, each at the age they died. Five as babies. Five at {70|seventy}. It balances at {35|thirty-five}. And nobody is sitting there."
+  },
+  {
+   "say": "That is how an average hides its children. Among modern hunter-gatherers, only about six in ten lived to be {15|fifteen}."
+  },
+  {
+   "say": "But the ones who grew up? Their most common age to die was about {72|seventy-two}. Even the Bible gives us threescore years and ten: that is {70|seventy}."
+  },
+  {
+   "say": "Old at {35|thirty-five}? False. Strong evidence. Fewer people reached old age, but it was no miracle."
+  },
+  {
+   "say": "So there were always grandmothers. What did yours teach you?"
+  }
+ ]
+}

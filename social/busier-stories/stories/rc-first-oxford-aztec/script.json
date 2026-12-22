@@ -1,0 +1,36 @@
+{
+ "id": "rc-first-oxford-aztec",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One of these fell five hundred years ago. The other still sets homework. Which one is older?"
+  },
+  {
+   "say": "Tenochtitlan was the Aztec capital: a great city on an island in a lake. Oxford is a university. It is still open."
+  },
+  {
+   "say": "So which came first? Is it A, teaching at Oxford, or B, the Aztec capital?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "A. Oxford. Nobody knows the exact start. But by {1096|ten ninety-six}, someone was teaching there."
+  },
+  {
+   "say": "And the Aztec city? Not there yet. Years go by. By {1264|twelve sixty-four}, Oxford has three colleges. The Aztec capital has not one brick."
+  },
+  {
+   "say": "Then comes {1325|thirteen twenty-five}. The story says the Mexica, the people we call Aztecs, saw an eagle on a cactus, and stopped to build."
+  },
+  {
+   "say": "Oxford first? Established. The eagle is legend, and its year is approximate. But the gap is more than two hundred years."
+  },
+  {
+   "say": "When the Spanish and their allies took the city, in {1521|fifteen twenty-one}, Oxford had been teaching for over four hundred."
+  },
+  {
+   "say": "What else is much older than it has any right to be?"
+  }
+ ]
+}

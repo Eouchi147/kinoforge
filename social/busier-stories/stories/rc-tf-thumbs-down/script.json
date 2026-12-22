@@ -1,0 +1,33 @@
+{
+ "id": "rc-tf-thumbs-down",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Put your thumb up. In ancient Rome, you may have just killed a man."
+  },
+  {
+   "say": "The gladiator is beaten. The crowd points its thumbs down, and he dies. And Roman writers say so. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. The poet Juvenal says the crowd ordered a death with a turned thumb. Turned which way? He never says."
+  },
+  {
+   "say": "The picture in your head was painted in {1872|eighteen seventy-two}, by Jean-Léon Gérôme. A row of Vestal Virgins, thumbs pointing down."
+  },
+  {
+   "say": "Then a classicist, Anthony Corbeill, went back to the Roman texts. His reading is the reverse. Thumb up: kill him. Thumb pressed on a closed fist: let him live."
+  },
+  {
+   "say": "And this clay medallion, found in France, shows a draw. Both men, it says, were released still standing. An official makes a sign. Corbeill sees a pressed thumb."
+  },
+  {
+   "say": "So, thumbs down for death? Open question. The turned thumb was real. The direction is lost."
+  },
+  {
+   "say": "Which leaves your like button. Are you saving this gladiator, or finishing him off? Thumb, or fist? Vote below."
+  }
+ ]
+}

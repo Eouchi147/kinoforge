@@ -1,0 +1,36 @@
+{
+ "id": "rc-tf-olympic-amateurs",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{1913|Nineteen thirteen}. Jim Thorpe, double Olympic champion, loses both his titles. His crime? He had once been paid to play baseball."
+  },
+  {
+   "say": "The modern Games wanted pure amateurs. Just like the ancient Greeks, people said, who ran for a crown of leaves."
+  },
+  {
+   "say": "So, true or false? Ancient Olympic athletes were amateurs, who played only for a wreath."
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. At Olympia, yes, the prize was a wreath of olive. Then the winner went home, and the money came out."
+  },
+  {
+   "say": "By a law of Solon, says Plutarch, Athens paid an Olympic winner {500|five hundred} drachmas. One drachma was worth one sheep. So that is {500|five hundred} sheep."
+  },
+  {
+   "say": "Next, free meals in the city's hall, for life."
+  },
+  {
+   "say": "Other games paid in olive oil. At Athens, the great chariot race could win you {140|a hundred and forty} jars."
+  },
+  {
+   "say": "Established. The Greeks did not even have a word for amateur. Athletics comes from athlon: a prize."
+  },
+  {
+   "say": "Thorpe became sole champion again in {2022|twenty twenty-two}. He had died in {1953|nineteen fifty-three}. So, should Olympic winners be paid?"
+  }
+ ]
+}

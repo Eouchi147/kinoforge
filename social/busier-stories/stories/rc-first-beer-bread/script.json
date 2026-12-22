@@ -1,0 +1,36 @@
+{
+ "id": "rc-first-beer-bread",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In this corner, bread. In that corner, beer. Both are older than farming. But one is older still."
+  },
+  {
+   "say": "So which came first? Is it A, bread, or B, beer?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "A. Bread, on points. In the black desert of Jordan, about {14,400|fourteen thousand four hundred} years ago, somebody burned the flatbread."
+  },
+  {
+   "say": "The crumbs stayed in the fireplace. Wild wheat, and probably roots from a marsh plant. That is four thousand years before farming."
+  },
+  {
+   "say": "Now beer. In Raqefet Cave, in Palestine, stone mortars about {13,000|thirteen thousand} years old hold traces that look like brewing. It is a burial cave."
+  },
+  {
+   "say": "Do not picture a pint. Picture a thin porridge, left to ferment."
+  },
+  {
+   "say": "And the judges are split. One archaeologist looks at those very same traces and says: that is bread."
+  },
+  {
+   "say": "Bread first? Plausible. It leads on today's evidence, and the next dig could change that."
+  },
+  {
+   "say": "So who is in your corner: bread, or beer?"
+  }
+ ]
+}

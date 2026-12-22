@@ -1,0 +1,25 @@
+{
+ "story": "rc-tf-thumbs-down",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Juvenal": "Joo venal",
+    "Gérôme": "Zhay rohm",
+    "Corbeill": "Cor bile"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Juvenal": "Joo venal",
+    "Gérôme": "Zhay rohm",
+    "Corbeill": "Cor bile"
+   }
+  }
+ ]
+}

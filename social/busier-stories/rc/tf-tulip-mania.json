@@ -1,0 +1,23 @@
+{
+ "story": "rc-tf-tulip-mania",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Goldgar": "Gold gar",
+    "Mackay": "Mac eye"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Goldgar": "Gold gar",
+    "Mackay": "Mac eye"
+   }
+  }
+ ]
+}

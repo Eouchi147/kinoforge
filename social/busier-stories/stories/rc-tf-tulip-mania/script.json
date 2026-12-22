@@ -1,0 +1,33 @@
+{
+ "id": "rc-tf-tulip-mania",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Holland, {1637|sixteen thirty-seven}. The dearest tulip bulbs cost around {5,000|five thousand} guilders. For that, you could buy a very good house."
+  },
+  {
+   "say": "Then, the famous story goes, the price fell off a cliff. Chimney sweeps and weavers lost everything. Ruined men, they say, ended up in the canals."
+  },
+  {
+   "say": "So, true or false? Tulip mania ruined Holland."
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. The historian Anne Goldgar searched the Dutch archives for people bankrupted by tulips. She did not find a single one."
+  },
+  {
+   "say": "And the mad crowd? She found just {37|thirty-seven} people who spent more than {300|three hundred} guilders, a craftsman's yearly wage. Mostly merchants, and skilled artisans."
+  },
+  {
+   "say": "So who told us otherwise? Mocking songs and pamphlets from {1637|sixteen thirty-seven}. Then Charles Mackay retold the jokes as history, in {1841|eighteen forty-one}. It was a hit."
+  },
+  {
+   "say": "Strong evidence. The price did crash. But those left unpaid could bear the loss. Holland was fine."
+  },
+  {
+   "say": "We do love a good crash, though. So what is the tulip of our own time?"
+  }
+ ]
+}

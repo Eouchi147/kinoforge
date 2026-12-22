@@ -1,0 +1,23 @@
+{
+ "story": "rc-first-oxford-aztec",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Tenochtitlan": "Tenoch teetlan",
+    "Mexica": "Mesheeka"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Tenochtitlan": "Tenoch teetlan",
+    "Mexica": "Mesheeka"
+   }
+  }
+ ]
+}

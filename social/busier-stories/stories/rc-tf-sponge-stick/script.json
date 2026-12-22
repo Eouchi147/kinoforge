@@ -1,0 +1,36 @@
+{
+ "id": "rc-tf-sponge-stick",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One stick. One sponge. And, so they say, a whole row of Roman bottoms."
+  },
+  {
+   "say": "The story goes that Romans wiped with it, rinsed it, and passed it along. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "Not proven. The sponge on a stick was real. But what was it for? Let us call the witnesses."
+  },
+  {
+   "say": "Witness one: Seneca. In a letter, he says it was kept for the vilest uses. Which ones? He does not say."
+  },
+  {
+   "say": "Witness two: a painted wall in a bath at Ostia. Nobody lectures you, it says, as long as you use the sponge stick. Use it how? No answer."
+  },
+  {
+   "say": "Witness three: a soldier, writing to his father. He paid me no more attention, he says, than a sponge stick."
+  },
+  {
+   "say": "Then the archaeologist Gilbert Wiplinger had an idea. What if nobody wiped with it? What if it was the toilet brush?"
+  },
+  {
+   "say": "A shared wiping sponge? Mixed record. Many scholars still say wiping, and some reject his brush."
+  },
+  {
+   "say": "One day, someone will dig up your toilet brush. What will they think it was for?"
+  }
+ ]
+}

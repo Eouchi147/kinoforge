@@ -1,0 +1,36 @@
+{
+ "id": "rc-first-cheese-milk",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Can you drink this? Most of the adults on Earth cannot digest it properly."
+  },
+  {
+   "say": "Milk is full of a sugar called lactose. Babies have an enzyme that cuts it up. In most people, that switches off as they grow."
+  },
+  {
+   "say": "So which came first? Is it A, adults who can digest milk? Or B, cheese?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Cheese, by thousands of years."
+  },
+  {
+   "say": "Over {7,000|seven thousand} years ago, farmers in Poland made pots full of holes. In {2012|twenty twelve}, chemists found milk fat soaked into the clay. They were cheese strainers."
+  },
+  {
+   "say": "And it is a clever trick. The curds stay in the pot. The whey runs out, and takes a lot of the milk sugar with it."
+  },
+  {
+   "say": "The gene that lets grown ups digest milk was not common until about {1000 BCE|one thousand B C E}, some four thousand years later."
+  },
+  {
+   "say": "Strong evidence. And the odd part? Europeans had been drinking milk all along, gene or no gene."
+  },
+  {
+   "say": "So, be honest. A whole glass of milk: are you fine, or are you running?"
+  }
+ ]
+}
