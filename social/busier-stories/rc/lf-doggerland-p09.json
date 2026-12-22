@@ -1,0 +1,15 @@
+{
+ "story": "rc-lf-doggerland-p09",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Krijn": "Krine",
+    "Storegga": "Stooregga"
+   }
+  }
+ ]
+}

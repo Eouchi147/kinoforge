@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-dating-p04",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In Chicago, in {1949|nineteen forty-nine}, the chemist Willard Libby tests a clock that starts ticking when something dies."
+  },
+  {
+   "say": "Living things take in carbon, and a tiny share of it is radioactive. That's carbon fourteen. While you live, you keep topping it up. When you die, the topping up stops, and it burns down like a candle."
+  },
+  {
+   "say": "After about {5,730|five thousand seven hundred and thirty} years, half is gone. After another {5,730|five thousand seven hundred and thirty}, half of the half. See how much candle is left, and you know how long it's been burning."
+  },
+  {
+   "say": "But how do you test a clock for the dead? You ask it about things you've already dated another way. So Libby tried wood from Egyptian royal tombs. The candle did well."
+  },
+  {
+   "say": "Then, as the measuring improved, it began to slip. For the age of the pyramids, it came out centuries too young. The critics were right. The air hasn't always held the same amount of carbon fourteen."
+  }
+ ]
+}

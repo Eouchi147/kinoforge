@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-great-year-p04",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "On the island of Rhodes, around {130|one hundred and thirty} BCE, an astronomer called Hipparchus measured a bright star called Spica."
+  },
+  {
+   "say": "Then he did what good scientists do. He looked up what somebody else had written. About a hundred and sixty years earlier, in Alexandria, Timocharis had measured the same star."
+  },
+  {
+   "say": "Timocharis put Spica eight degrees from the autumn equinox. Hipparchus found six. Either one of them was careless, or the sky had moved."
+  },
+  {
+   "say": "He checked, and he was careful. At least one degree in a century, he said. The words at least are doing a lot of work. The true figure is about one in {72|seventy-two} years."
+  },
+  {
+   "say": "Nearly three centuries later, Ptolemy took that cautious minimum and used it as the answer. Astronomers argued about the number for a thousand years. Always read the small print."
+  }
+ ]
+}

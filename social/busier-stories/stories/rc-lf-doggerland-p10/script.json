@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-doggerland-p10",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Off the coast of Norway, about {8,150|eight thousand one hundred and fifty} years ago, the edge of the seabed gives way. It's called the Storegga slide, and it's one of the largest landslides we know of on Earth."
+  },
+  {
+   "say": "Some three thousand cubic kilometres of mud and rock go down the slope. Spread over the whole of Scotland, that would lie nearly forty metres deep. The sea above it drops, then rebounds, and a wave sets out in every direction."
+  },
+  {
+   "say": "In Shetland, it climbs more than twenty metres above the shore. On the Scottish mainland, several metres. We know because it left a signature: a sheet of sea sand, slipped into the peat like a bookmark."
+  },
+  {
+   "say": "In Norway, the sand buried moss that was still green. Read the growth on the stems, and you get the season. Late autumn. Late October, or a little after."
+  }
+ ]
+}
