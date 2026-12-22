@@ -1243,7 +1243,16 @@ function tradeProps(trade, x, y, w, h, lit, tod, t) {
     c.restore();
     fillRR(x + w * 0.74, y + 60, w * 0.2, h - 60, 30, col('#e9edf2'));
     fillRR(x, y + h - 50, w, 50, 0, col('#6a4a3a'));
-  } else if (trade === 'salon' || trade === 'barber') {
+  } else if (trade === 'barber') {
+    // two arched mirrors, a bottle shelf and the red leather chair of the `barbershop` place
+    c.fillStyle = col('#cfe0d6'); c.fillRect(x, y, w, h); c.fillStyle = col('#5f9a94'); c.fillRect(x, y + h * 0.56, w, h * 0.44);
+    for (const m of [0.24, 0.78]) { const mx = x + w * m; fillRR(mx - 58, y + 26, 116, h * 0.5, 58, col('#7a4e34')); fillRR(mx - 48, y + 36, 96, h * 0.5 - 20, 48, col('#eaf6f6')); poly([mx - 22, y + 56, mx + 2, y + 56, mx - 24, y + 130, mx - 38, y + 106], col('#ffffff')); }
+    fillRR(x, y + h * 0.54, w, 12, 3, col('#7a4e34'));
+    ['#3f8a96', '#e2ad4b', '#5a9a6a'].forEach((b, i) => fillRR(x + w * 0.8 + i * 26, y + h * 0.54 - 38 - (i % 2) * 8, 18, 38 + (i % 2) * 8, 5, col(b)));
+    const bx = x + w * 0.5, by = y + h - 24;
+    fillRR(bx - 9, by - 50, 18, 46, 4, col('#b7c0c9')); ellipse(bx, by, 60, 10, col('#8d97a3'));
+    fillRR(bx - 50, by - 206, 100, 140, 20, col('#c8453a')); fillRR(bx - 38, by - 194, 76, 100, 14, col('#d8594d')); fillRR(bx - 26, by - 234, 52, 34, 12, col('#a8372e')); fillRR(bx - 66, by - 92, 132, 46, 14, col('#a8372e'));
+  } else if (trade === 'salon') {
     // round mirror, styling chair, plant, dryer
     c.fillStyle = col('#e8c8b8'); c.fillRect(x, y, w, h);
     circle(x + w * 0.38, y + 110, 80, col('#f4e6c8')); circle(x + w * 0.38, y + 110, 66, col('#bcd3df'));

@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 22 Dec 2026
+- 16:10 Busier stories: the shop trade `barber` has its own window (red chair, two mirrors) instead of the salon's pink one; ah-barber-own-haircut rendered again for it.
 - 15:59 Busier stories: seven January story Reels in the Priya style, English only, each its own trade and story (snow removal, barber, sandwich shop, photographer, detailer, tailor, florist). Voices free ($0, no credit used), takes picked by word check (93 to 97%). After hours engine set 16 (`january.js`, `lib/january.py`; README). All seven checked as local stills, then rendered by dispatch. Nothing scheduled or imported: Sam sees them first.
 
 ## 21 Dec 2026
