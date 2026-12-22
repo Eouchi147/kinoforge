@@ -1,0 +1,21 @@
+{
+ "story": "rc-monte-prama",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Cabras": "Kah-brass"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Cabras": "Kah-brass"
+   }
+  }
+ ]
+}

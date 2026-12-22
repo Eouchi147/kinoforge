@@ -1,0 +1,25 @@
+{
+ "story": "rc-zakhiku",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Kemune": "Keh-moo-neh",
+    "Zakhiku": "Zah-kee-koo",
+    "Mittani": "Mih-tah-nee"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Kemune": "Keh-moo-neh",
+    "Zakhiku": "Zah-kee-koo",
+    "Mittani": "Mih-tah-nee"
+   }
+  }
+ ]
+}

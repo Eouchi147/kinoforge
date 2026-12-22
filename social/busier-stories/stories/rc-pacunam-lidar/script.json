@@ -1,0 +1,30 @@
+{
+ "id": "rc-pacunam-lidar",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{61,480|Sixty-one thousand, four hundred and eighty} buildings. All of them under trees. Here is the Maya world by the numbers."
+  },
+  {
+   "say": "{33.5 billion|Thirty-three and a half billion} laser pulses, fired from a plane over northern Guatemala. A few slip between the leaves, touch the ground, and draw it."
+  },
+  {
+   "say": "{2,144|Two thousand, one hundred and forty-four} square kilometres mapped. On average, {29|twenty-nine} ancient buildings in every single one."
+  },
+  {
+   "say": "{106|A hundred and six} kilometres of raised roads. Some run inside the cities. Some run from one city to the next."
+  },
+  {
+   "say": "{362|Three hundred and sixty-two} square kilometres of farmland, reshaped by hand. Terraces cut into slopes. Channels to carry water. That is how you feed a crowd."
+  },
+  {
+   "say": "And the big one. {7 to 11 million|Seven to eleven million} people across the central Maya lowlands, some {1,300|thirteen hundred} years ago."
+  },
+  {
+   "say": "So, did millions really live here? Plausible. The buildings were counted. The people were calculated, and nobody knows how many homes stood empty."
+  },
+  {
+   "say": "From the air, it still looks like untouched forest. It was a crowded land. Which number surprised you most?"
+  }
+ ]
+}

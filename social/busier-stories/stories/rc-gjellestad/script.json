@@ -1,0 +1,30 @@
+{
+ "id": "rc-gjellestad",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A Viking ship lay {15|fifteen} centimetres under a potato field. Farmers had been ploughing right over it."
+  },
+  {
+   "say": "Gjellestad, Norway, {2018|twenty eighteen}. Officials wanted an old burial mound checked. So a team drove a radar across the field next to it."
+  },
+  {
+   "say": "The screen showed ten more mounds nobody could see. And inside one of them, the outline of a ship."
+  },
+  {
+   "say": "She was more than {18|eighteen} metres long, built around the year {800|eight hundred}. A ship grave, for somebody who mattered."
+  },
+  {
+   "say": "But the ship was dying. An old drainage ditch had dried the wood, and a fungus was eating what was left. In {2020|twenty twenty}, an emergency dig began."
+  },
+  {
+   "say": "It was Norway's first dig of a Viking ship grave in over a century. Most of the wood had gone. But about {1,400|fourteen hundred} iron rivets were still there."
+  },
+  {
+   "say": "So, a real Viking ship? Established. Each rivet was mapped where it lay. Together they give back the shape of the hull."
+  },
+  {
+   "say": "The wood forgot. The nails remembered. If it were your field, would you let them dig?"
+  }
+ ]
+}

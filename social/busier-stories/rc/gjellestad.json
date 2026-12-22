@@ -1,0 +1,21 @@
+{
+ "story": "rc-gjellestad",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Gjellestad": "Yellestad"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Gjellestad": "Yellestad"
+   }
+  }
+ ]
+}

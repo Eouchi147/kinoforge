@@ -1,0 +1,30 @@
+{
+ "id": "rc-sinan-wreck",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{28|Twenty-eight} tonnes of coins. That is what one wooden ship was carrying when she went down off Korea."
+  },
+  {
+   "say": "{8 million|Eight million} of them. Chinese coins, most already old when they were packed. And they were not going to be spent in China."
+  },
+  {
+   "say": "{1323|Thirteen twenty-three}. The year she left the port of Ningbo, bound for Japan. She never arrived."
+  },
+  {
+   "say": "{1975|Nineteen seventy-five}. A Korean fisherman pulls up his net and finds {6|six} pieces of pottery. He has caught a museum."
+  },
+  {
+   "say": "{26,000|Twenty-six thousand} objects came up over the next nine years. Most were pots. More than {20,000|twenty thousand} of them."
+  },
+  {
+   "say": "{364|Three hundred and sixty-four} wooden tags hung on the goods. Written with a brush: whose they were, and what was inside. Luggage labels, {700|seven hundred} years old."
+  },
+  {
+   "say": "So who was waiting? Temples in Kyoto, Japan. Established: the ship, the route and the cargo."
+  },
+  {
+   "say": "Somewhere in Kyoto, someone waited for a ship that never came. If you found {8 million|eight million} coins, what would you do first?"
+  }
+ ]
+}

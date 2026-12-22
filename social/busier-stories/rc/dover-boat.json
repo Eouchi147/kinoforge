@@ -1,0 +1,21 @@
+{
+ "story": "rc-dover-boat",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Tutankhamun": "Toot-an-kah-moon"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Tutankhamun": "Toot-an-kah-moon"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-palenque-floor",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A stone floor in the jungle had finger holes in it. Under that floor lay a king."
+  },
+  {
+   "say": "Palenque, Mexico, late {1940s|nineteen forties}. In a temple on top of a pyramid, archaeologist Alberto Ruz looks down. One slab has two rows of holes, plugged with stone."
+  },
+  {
+   "say": "He lifts it. Under it is a staircase, going down into the pyramid. And somebody filled it with rubble, on purpose, right up to the top."
+  },
+  {
+   "say": "Clearing it took four seasons. {25|Twenty-five} metres down, in June {1952|nineteen fifty-two}, they reached the bottom."
+  },
+  {
+   "say": "A vaulted room. A huge stone coffin, under a carved lid of about five tonnes. Inside lay a man in a mask of green jade."
+  },
+  {
+   "say": "It changed what people thought a Maya pyramid was. Not only a platform for a temple. Also a royal tomb."
+  },
+  {
+   "say": "Was he King Pakal? Strong evidence. The carvings say Pakal died at about {80|eighty}. The first bone study said forty years too young. A later team said eighty fits."
+  },
+  {
+   "say": "Plenty of people had walked over that slab. One man looked down. Would you have noticed the holes?"
+  }
+ ]
+}

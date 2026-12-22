@@ -1,0 +1,30 @@
+{
+ "id": "rc-dover-boat",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Road builders were digging in Dover. {6|Six} metres down, they hit a boat {3,500|three thousand five hundred} years old."
+  },
+  {
+   "say": "Dover, England, {28 September 1992|the twenty-eighth of September, nineteen ninety-two}. Builders and archaeologists are at work in the same pit. Then old planks show in the wet clay."
+  },
+  {
+   "say": "The planks were not nailed. They were stitched together with twisted branches of yew. Like a shoe."
+  },
+  {
+   "say": "She was built around {1550|fifteen fifty} BCE. That is about two centuries before Tutankhamun."
+  },
+  {
+   "say": "They had about a month, with the road waiting. So they cut the boat into pieces, lifted her out, and put her back together over years."
+  },
+  {
+   "say": "Could she cross to France? Many think so. Nobody can prove it. But she shows what Bronze Age boatbuilders could do."
+  },
+  {
+   "say": "A Bronze Age boat, found by roadworks? Established. {9.5|Nine and a half} metres of her stand in a museum in Dover."
+  },
+  {
+   "say": "The rest was left down there. Digging on, so close to the buildings, was too dangerous. What is the best thing you ever found by accident?"
+  }
+ ]
+}

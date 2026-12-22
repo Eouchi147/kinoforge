@@ -1,0 +1,30 @@
+{
+ "id": "rc-zakhiku",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A lake in Iraq shrank, and a city came up out of the water. It was {3,400|three thousand four hundred} years old."
+  },
+  {
+   "say": "The Mosul reservoir, on the river Tigris. In a drought, water was drawn off to save the crops. By early {2022|twenty twenty-two}, walls were showing."
+  },
+  {
+   "say": "The water could come back. So Kurdish and German archaeologists dug fast, through January and February."
+  },
+  {
+   "say": "They mapped a palace, a great wall with towers, a workshop district, and a storehouse several floors high."
+  },
+  {
+   "say": "It was all mud brick, and it had spent forty years under water. Yet some walls still stood metres tall. An earthquake had buried them in their own rubble, and the rubble protected them."
+  },
+  {
+   "say": "Then the best find: five clay jars, holding over {100|a hundred} tablets. Some may be letters, still sealed in clay envelopes."
+  },
+  {
+   "say": "Is this Zakhiku, a lost city of the Mittani Empire? Plausible. The diggers think so. The tablets may settle it."
+  },
+  {
+   "say": "They wrapped the ruins in plastic and gravel, and the lake closed over them. What is the best thing you ever found by accident?"
+  }
+ ]
+}
