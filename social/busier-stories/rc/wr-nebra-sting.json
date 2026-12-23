@@ -5,24 +5,15 @@
  "takes": [
   {
    "narrator": "f",
-   "label": "f1",
-   "replace": {
-    "Nebra": "NAY-bra",
-    "Mittelberg": "MIT-tel-berk",
-    "Meller": "MEL-ler",
-    "Halle": "HAH-luh",
-    "Basel": "BAH-zel"
-   }
+   "label": "f3"
   },
   {
    "narrator": "f",
-   "label": "f2",
+   "label": "f4",
    "replace": {
-    "Nebra": "NAY-bra",
-    "Mittelberg": "MIT-tel-berk",
-    "Meller": "MEL-ler",
-    "Halle": "HAH-luh",
-    "Basel": "BAH-zel"
+    "Nebra": "Naybra",
+    "Halle": "Halla",
+    "Basel": "Bahzel"
    }
   }
  ]

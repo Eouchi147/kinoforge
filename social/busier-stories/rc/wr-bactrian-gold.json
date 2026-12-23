@@ -5,22 +5,14 @@
  "takes": [
   {
    "narrator": "d",
-   "label": "d1",
-   "replace": {
-    "Tillya Tepe": "TIL-ya TEH-peh",
-    "Sarianidi": "Sar-ee-ah-NEE-dee",
-    "Masoudi": "Ma-SOO-dee",
-    "Omara": "Oh-MAH-ra"
-   }
+   "label": "d3"
   },
   {
    "narrator": "d",
-   "label": "d2",
+   "label": "d4",
    "replace": {
-    "Tillya Tepe": "TIL-ya TEH-peh",
-    "Sarianidi": "Sar-ee-ah-NEE-dee",
-    "Masoudi": "Ma-SOO-dee",
-    "Omara": "Oh-MAH-ra"
+    "Tillya Tepe": "Tilya Teppeh",
+    "Masoudi": "Masoodi"
    }
   }
  ]

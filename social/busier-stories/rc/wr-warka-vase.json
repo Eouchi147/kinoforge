@@ -5,20 +5,13 @@
  "takes": [
   {
    "narrator": "d",
-   "label": "d1",
-   "replace": {
-    "Warka": "WAR-kah",
-    "Uruk": "OO-rook",
-    "Toyota": "Toy-OH-ta"
-   }
+   "label": "d3"
   },
   {
    "narrator": "d",
-   "label": "d2",
+   "label": "d4",
    "replace": {
-    "Warka": "WAR-kah",
-    "Uruk": "OO-rook",
-    "Toyota": "Toy-OH-ta"
+    "Uruk": "Oorook"
    }
   }
  ]

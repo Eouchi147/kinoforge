@@ -5,24 +5,15 @@
  "takes": [
   {
    "narrator": "f",
-   "label": "f1",
-   "replace": {
-    "Timbuktu": "Tim-buck-TOO",
-    "Haidara": "HIGH-da-ra",
-    "Abdel Kader": "AHB-del KAH-der",
-    "Bamako": "BAH-ma-ko",
-    "Niger": "NIGH-jer"
-   }
+   "label": "f3"
   },
   {
    "narrator": "f",
-   "label": "f2",
+   "label": "f4",
    "replace": {
-    "Timbuktu": "Tim-buck-TOO",
-    "Haidara": "HIGH-da-ra",
-    "Abdel Kader": "AHB-del KAH-der",
-    "Bamako": "BAH-ma-ko",
-    "Niger": "NIGH-jer"
+    "Haidara": "Hydara",
+    "Niger": "Nyjer",
+    "Bamako": "Bamakoh"
    }
   }
  ]
