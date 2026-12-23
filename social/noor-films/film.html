@@ -107,7 +107,7 @@ function frame(t){
  gl.viewport(0,0,ww,wh);gl.uniform2f(U.R,ww,wh);gl.uniform1f(U.T,t+20);gl.uniform1f(U.mixv,m);
  const wt=F.warm??0,cold=K=='culture'?1-sm(wt-.3,wt+1.2,t):K=='thumbcold'?.75:0;gl.uniform1f(U.cold,cold);
  const v=F.verse,vk=v?sm(v.t0-.2,v.t0+.7,t)*(1-sm(v.t1-.5,v.t1,t)):0,e0=F.end;gl.uniform1f(U.ex,(K=='cave'?sm(0,2.2,t):1)*(1-.5*vk));gl.drawArrays(gl.TRIANGLES,0,3);
- if(K=='verse'){const L=F.lines.find(l=>t<l.t1)||F.lines.at(-1),e=$('#q .e'),k=L.t0?sm(L.t0-.05,L.t0+.4,t):1;if(e.textContent!=L.a)e.textContent=L.a;e.style.opacity=k*(L===F.lines.at(-1)?1:1-sm(L.t1-.3,L.t1-.05,t));$('#qf b').style.width=100*cl((t-F.q.from)/(F.q.to-F.q.from))+'%';gl.finish();return}
+ if(K=='verse'){const L=F.lines.find(l=>t<l.t1)||F.lines.at(-1),e=$('#q .e'),k=L.t0?sm(L.t0-.05,L.t0+.4,t):1;if(e.textContent!=L.a){e.textContent=L.a;e.style.fontSize=56*Math.min(1,Math.sqrt(125/L.a.length))+'px'}e.style.opacity=k*(L===F.lines.at(-1)?1:1-sm(L.t1-.3,L.t1-.05,t));$('#qf b').style.width=100*cl((t-F.q.from)/(F.q.to-F.q.from))+'%';gl.finish();return}
  // captions
  const c=$('#cap');const sh=H>W;let L=F.lines.find((l,i)=>t>=(sh&&!i?-1:l.t0-.1)&&t<l.t1);const w0=L&&sh&&L===F.lines[0]?L.w.map(()=>-9):L&&L.w;
  if(L){const o=1-sm(L.t1-.16,L.t1,t),ar=w0===L.w?out((t-L.t0-.15)/.6):1;if(K=='kalima')c.innerHTML=words(L.a,w0,t,L.hl)+`<span class="sub" style="opacity:${ar}">${esc(L.b)}</span>`;else c.innerHTML=`<span class="en">${words(L.a,w0,t,L.hl)}</span>`+(L.b?`<span class="ar" style="opacity:${ar}">${esc(L.b)}</span>`:'');c.style.opacity=o}else c.innerHTML='';

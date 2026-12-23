@@ -1,0 +1,83 @@
+{
+ "style": "Soft gouache storybook painting, smooth gradients, clean rounded shapes, warm light.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "cfg": 1.4,
+ "per": 1,
+ "items": {
+  "jeru-hills": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "An ancient walled stone town on a hill among olive trees at golden sunrise, seen from far away, soft blue hills behind.",
+   "neg": "dome, cross, church, tower, ",
+   "seed": 14
+  },
+  "j-olive": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Rolling green hills with old olive trees above a calm blue lake at sunrise, white flowers in the grass, very peaceful.",
+   "neg": "buildings, boat, cross, ",
+   "seed": 14
+  },
+  "g-camel": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One brown camel with saddle bags and water skins standing calmly beside a lonely acacia tree in the desert, warm golden sunrise light behind it.",
+   "neg": "buildings, rider, ",
+   "seed": 14
+  },
+  "g-door": {
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A simple old wooden door standing half open at the end of a dark corridor, warm bright golden light pouring through it onto the floor.",
+   "neg": "cross, window, ",
+   "seed": 14
+  },
+  "m-harbour": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Tropical Indonesian fishing village, wooden houses on stilts with thatched roofs over calm green water, small boats, coconut palms, tall green volcano behind, golden morning.",
+   "neg": "castle, dome, tower, church, stone building, desert, ",
+   "seed": 31
+  },
+  "f-glass": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One tall glass filled with clear transparent pure water, cold drops on the glass, alone on a bare wooden table, soft blue morning light, a window behind.",
+   "neg": "juice, orange, tea, fruit, wine, bottle, hand, food, ",
+   "seed": 14
+  },
+  "n-party": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A living room at night after a party with nobody inside, a few balloons near the ceiling, one single empty chair facing a dark window with far city lights, lonely, quiet.",
+   "neg": "bottle, wine, table, drinks, cross, ",
+   "seed": 14
+  }
+ }
+}
