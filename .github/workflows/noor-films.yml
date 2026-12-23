@@ -1,0 +1,58 @@
+# Films of the Noor video series: script + look + voice + paintings in, finished mp4 out, all on free runners. Lives on its branch only.
+# Push social/noor-films/go.json {"films": {"<film>": "<voice>"}, "takes": "social/noor-voices/takes"}. Films come back in social/noor-films/done/.
+name: noor-films
+on:
+  push:
+    paths: ['social/noor-films/go.json']
+permissions: { contents: write }
+jobs:
+  prep:
+    runs-on: ubuntu-24.04
+    outputs: { m: '${{ steps.m.outputs.m }}', f: '${{ steps.m.outputs.f }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash social/noor-voices/apt.sh ffmpeg python3-numpy python3-scipy
+      - id: m
+        working-directory: social/noor-films
+        run: |
+          python3 - <<'P'
+          import json, os, subprocess, sys
+          G = json.load(open('go.json')); T = '../../' + G.get('takes', 'social/noor-voices/takes'); m = []
+          for f, v in G['films'].items():
+              subprocess.run([sys.executable, 'build.py', f, v, T, 'work'], check=True); subprocess.run([sys.executable, 'sound.py', f'work/{f}.json', T, f'work/{f}.wav'], check=True)
+              n = 6 if f == 'cave' else 4; m += [{'film': f, 's': s, 'n': n} for s in range(n)]
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f"m={json.dumps(m)}\nf={json.dumps(list(G['films']))}\n")
+          P
+      - uses: actions/upload-artifact@v4
+        with: { name: work, path: social/noor-films/work, retention-days: 7 }
+  frames:
+    needs: prep
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { x: '${{ fromJSON(needs.prep.outputs.m) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: work, path: social/noor-films/work }
+      - run: bash social/noor-voices/apt.sh ffmpeg && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+      - run: cd social/noor-films && node render.mjs work/${{ matrix.x.film }}.json parts ${{ matrix.x.s }} ${{ matrix.x.n }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'part-${{ matrix.x.film }}-${{ matrix.x.s }}', path: social/noor-films/parts, compression-level: 0, retention-days: 7 }
+  join:
+    needs: [prep, frames]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: a }
+      - run: bash social/noor-voices/apt.sh ffmpeg
+      - run: |
+          mkdir -p p social/noor-films/done; cp a/part-*/*.mp4 p/
+          for f in $(echo '${{ needs.prep.outputs.f }}' | jq -r '.[]'); do
+            ls p/$f-*.mp4 | sed "s#^#file '$PWD/#;s#\$#'#" > l.txt
+            ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -i a/work/$f.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart social/noor-films/done/$f.mp4; cp a/work/$f.json social/noor-films/done/
+          done
+          ls -la social/noor-films/done
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add social/noor-films/done; git commit -qm "Noor films of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1

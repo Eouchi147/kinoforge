@@ -1,0 +1,120 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box;margin:0}html,body{background:#F8F2E5;overflow:hidden}
+#s{position:relative;overflow:hidden;color:#F8F2E5;-webkit-font-smoothing:antialiased}
+#s>*{position:absolute}canvas{inset:0;width:100%;height:100%}
+#win{overflow:hidden;inset:0}#shade{inset:0;pointer-events:none}
+.w{display:inline-block;white-space:pre}.ar{direction:rtl}
+#cap{left:0;right:0;text-align:center;text-wrap:balance}#cap .en{display:block;text-wrap:balance}#cap .ar{display:block}
+#fx,#card{inset:0}#tag{display:flex;align-items:center}
+.gold{color:#F6BE4A}
+/* cave: wide, quiet */
+.cave #cap{bottom:78px;font:500 50px/1.25 Newsreader;text-shadow:0 2px 24px #0009,0 1px 3px #0008}.cave .ar{font:600 36px/1.7 'Noto Naskh Arabic';opacity:.9;margin-top:6px}
+.cave #shade{background:linear-gradient(#0000 60%,#1a1d0db0)}
+/* myth: a poster on linen */
+#s.myth{color:#353914}.myth #win{inset:232px 48px 640px;border-radius:64px}.myth #cap{top:1336px;padding:0 70px;font:750 74px/1.06 'Bricolage Grotesque';letter-spacing:-.025em}.myth .ar{font:600 46px/1.5 Alexandria;color:#6b6f3a;margin-top:22px;letter-spacing:0}
+.myth #tag{top:104px;left:48px;right:48px;justify-content:space-between;font:750 46px 'Bricolage Grotesque';letter-spacing:-.02em}
+.myth .gold{color:#A8481F}
+/* culture: cold slabs, then warmth */
+.culture #cap{bottom:560px;padding:0 60px;font:800 82px/1.2 'Bricolage Grotesque';letter-spacing:-.03em}.culture .en .w{background:#F8F2E5;color:#23260f;padding:2px 14px 8px;margin:0 -1px}
+.culture .ar{font:700 47px/1.6 Alexandria;margin-top:24px;letter-spacing:0;text-shadow:0 2px 16px #000b}
+.culture.warm #cap{font:400 74px/1.2 'Young Serif';letter-spacing:-.01em;text-shadow:0 2px 26px #000a,0 1px 4px #0008}.culture.warm .en .w{background:none;color:#fff;padding:0;margin:0}
+.culture #shade{background:linear-gradient(#0006,#0000 26%,#0000 40%,#15170ab8 72%,#15170a66)}
+#sw{top:128px;left:50%;width:640px;height:104px;margin-left:-320px;border-radius:60px;background:#F8F2E5;color:#353914;font:750 44px/104px 'Bricolage Grotesque'}#sw b{position:absolute;width:320px;text-align:center;font-weight:750;z-index:2}#sw i{position:absolute;top:9px;height:86px;width:311px;border-radius:50px}
+/* angels: light */
+.angels #cap{bottom:500px;padding:0 84px;font:400 78px/1.18 'Young Serif';letter-spacing:-.01em;text-shadow:0 0 40px #06112a,0 2px 14px #06112acc}.angels .ar{font:600 52px/1.6 'Noto Naskh Arabic';margin-top:20px;letter-spacing:0}
+.angels #shade{background:linear-gradient(#0a163055,#0000 25%,#0000 42%,#0a1630b0 74%,#0a163066)}
+.angels #tag{top:128px;left:0;right:0;justify-content:center;font:400 42px 'Young Serif'}
+/* kalima: the word itself */
+.kalima #cap{bottom:470px;padding:0 70px;font:600 86px/1.62 'Noto Naskh Arabic';direction:rtl;text-shadow:0 2px 30px #000a,0 1px 5px #0007}.kalima #cap .sub{display:block;direction:ltr;font:500 48px/1.3 Newsreader;margin-top:22px}
+.kalima #shade{background:linear-gradient(#0004,#0000 30%,#0000 40%,#14160ac0 74%,#14160a70)}
+.kalima #tag{top:120px;left:0;right:0;justify-content:center;font:400 76px Lalezar}
+.big{position:absolute;left:0;right:0;text-align:center}
+</style>
+<div id="s"><div id="win"><canvas id="g"></canvas><div id="shade"></div></div><div id="fx"></div><div id="tag"></div><div id="cap"></div><div id="card"></div></div>
+<script>
+const $=q=>document.querySelector(q),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},out=x=>1-Math.pow(1-cl(x),4),back=x=>{x=cl(x)-1;return 1+2.2*x*x*x+1.2*x*x};
+const VS=`#version 300 es
+in vec2 p;out vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0,1);}`;
+const FS=`#version 300 es
+precision highp float;in vec2 v;out vec4 o;
+uniform sampler2D A,Da,B,Db;uniform vec2 R,ia,ib;uniform vec4 ca,cb;uniform vec4 fa,fb,ga,gb;uniform float mixv,T,cold,ex;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.03+7.1;a*=.5;}return s;}
+vec2 cover(vec2 u,vec2 im){float r=R.x/R.y,i=im.x/im.y;vec2 k=r>i?vec2(1,i/r):vec2(r/i,1);return (u-.5)*k+.5;}
+// c: x,y drift, z zoom, w parallax. f: haze, dust, twinkle, water line. g: flicker, rain, rays, warp(heat, flame)
+vec3 scene(sampler2D S,sampler2D D,vec2 im,vec4 c,vec4 f,vec4 g,out float dep){
+ vec2 u=cover(v,im);u.y=1.-u.y;vec2 q=(u-.5)/c.z+.5;vec2 dir=vec2(-c.x,c.y)*c.w;float zf=(c.z-1.)*c.w*3.;
+ vec2 p=q,pt=q;float d=0.,pe=0.,pd=0.;
+ for(int i=0;i<24;i++){float l=1.-float(i)/23.;vec2 t=q+dir*(l-.35)-(q-.5)*zf*(l-.35);float s=texture(D,t).r;if(s>=l){float e=s-l,w=i==0?0.:pe/(pe+e+1e-4);p=mix(pt,t,w);d=mix(pd,s,w);break;}pe=l-s;pt=t;pd=s;p=t;d=s;}
+ if(f.w>0.){float w=smoothstep(f.w,f.w+.1,p.y);float k=mix(60.,16.,cl0(w));p.x+=w*.0035*sin(p.y*k*9.+T*2.1+n(p*20.)*4.);p.y+=w*.0025*sin(p.x*22.+T*1.6+p.y*90.);}
+ if(g.w>0.){float lum=dot(texture(S,p).rgb,vec3(.4,.4,.2));p+=g.w*lum*.006*vec2(fbm(vec2(p.x*9.,p.y*7.+T*1.3))-.5,fbm(vec2(p.x*8.+9.,p.y*6.+T*1.5))-.5)*3.;}
+ vec3 a=texture(S,clamp(p,.001,.999)).rgb;dep=d;float L=dot(a,vec3(.3,.6,.1));
+ if(f.z>0.){float hi=smoothstep(.06,.3,L-dot(textureLod(S,p,5.).rgb,vec3(.3,.6,.1)))*(1.-smoothstep(.12,.35,d));a*=1.+f.z*hi*(n(p*im/5.+T*vec2(.9,1.3))-.4)*1.3;}
+ if(g.x>0.){float hot=smoothstep(.45,.95,L)*smoothstep(-.02,.25,a.r-a.b);a*=1.+g.x*(.35*n(vec2(T*2.3,1.))+.2*n(vec2(T*5.1,8.))-.22)*(.35+hot);}
+ vec2 w=v*vec2(R.x/R.y,1.);
+ if(f.x>0.){float z=fbm(w*vec2(2.2,3.6)+vec2(T*.05,T*.012)+d*.6);vec3 hz=mix(a,vec3(1.,.95,.84),.55)+.05;a=mix(a,hz,f.x*smoothstep(.35,.8,z)*(1.-d)*.65);}
+ if(g.z>0.){vec2 o2=vec2(R.x/R.y*.72,1.08);vec2 e=w-o2;float an=atan(e.x,-e.y);float ry=smoothstep(.3,.95,n(vec2(an*5.+T*.05,1.))*.65+n(vec2(an*12.-T*.07,4.))*.35);a+=vec3(1.,.86,.58)*ry*g.z*.3*(1.-smoothstep(.2,1.5,length(e)))*(1.1-d*.5);}
+ if(g.y>0.){for(int i=0;i<3;i++){float s=float(i);vec2 r=w*vec2(80.-s*18.,5.-s*.8);r.x+=r.y*.5;r.y+=T*(5.5-s*.9)+s*3.;vec2 id=vec2(floor(r.x),floor(r.y+h(vec2(floor(r.x),s))*9.));float k=step(.8,h(id+s));float ln=smoothstep(.5,.0,abs(fract(r.x)-.5)*4.)*pow(fract(-r.y-h(vec2(floor(r.x),s))*9.),3.)*.6;a+=g.y*k*ln*.3;}}
+ return a;}
+vec3 dust(vec2 w,float am){vec3 s=vec3(0);for(int i=0;i<3;i++){float k=float(i),z=5.+k*4.5;vec2 q=w*z+vec2(T*(.1+.05*k)+sin(T*.3+k)*.15,-T*(.13+.04*k));vec2 id=floor(q),f=fract(q)-.5;vec2 r=vec2(h(id+k),h(id+k+5.3))-.5;float t=h(id+9.1);float e=length(f-r*.7);float sz=mix(.012,.07,t*t);s+=vec3(1.,.88,.6)*step(.45,t)*smoothstep(sz,0.,e)*(.45+.55*sin(T*(1.+t*2.)+t*40.))*(.8-.15*k);}return max(s,0.)*am;}
+void main(){float da,db;vec3 a=scene(A,Da,ia,ca,fa,ga,da),c=a;float du=fa.y;
+ if(mixv>0.){vec3 b=scene(B,Db,ib,cb,fb,gb,db);float m=smoothstep(0.,1.,(mixv*1.7-.7*da+ (n(v*5.)-.5)*.25*(1.-abs(mixv*2.-1.))));if(mixv>=1.)m=1.;c=mix(a,b,m);du=mix(fa.y,fb.y,mixv);}
+ c+=dust(v*vec2(R.x/R.y,1.),du);
+ float L=dot(c,vec3(.3,.6,.1));vec3 cd=mix(vec3(L),c,.38)*vec3(.86,.95,1.1);cd=(cd-.5)*1.12+.47;c=mix(c,cd,cold);
+ c=mix(c,c*c*(3.-2.*c),.18);c*=ex;vec2 e=v-.5;c*=1.-.32*dot(e,e)*1.4;o=vec4(c+(h(v*R+fract(T))-.5)*.012,1);}`.replace('vec3 scene(','float cl0(float x){return clamp(x,0.,1.);}\nvec3 scene(');
+let F,gl,P,U={},tex={},W,H,ww,wh,K;
+const load=s=>new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=()=>j(s);i.src=s});
+function T2(i,u){const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,i);for(const[k,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v);gl.generateMipmap(gl.TEXTURE_2D);return t}
+async function init(f,still){F=f;K=f.layout;[W,H]=f.size;const s=$('#s');s.className=K;s.style.width=W+'px';s.style.height=H+'px';
+ const g=$('#g');ww=$('#win').offsetWidth;wh=$('#win').offsetHeight;g.width=ww;g.height=wh;gl=g.getContext('webgl2',{preserveDrawingBuffer:true,antialias:false});
+ P=gl.createProgram();for(const[t,c]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const h=gl.createShader(t);gl.shaderSource(h,c);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(h);gl.attachShader(P,h)}gl.linkProgram(P);gl.useProgram(P);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(P,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+ for(const n of['A','Da','B','Db','R','ia','ib','ca','cb','fa','fb','ga','gb','mixv','T','cold','ex'])U[n]=gl.getUniformLocation(P,n);
+ for(const n of new Set(f.scenes.map(x=>x.img))){const i=await load(`${f.art||'../noor-art/out'}/${n}.webp`),d=await load(`${f.art||'../noor-art/out'}/${n}.depth.webp`);
+  const c=document.createElement('canvas');c.width=d.width/2;c.height=d.height/2;const x=c.getContext('2d');x.filter='blur(2px)';x.drawImage(d,0,0,c.width,c.height);tex[n]=[T2(i),T2(c),i.width,i.height]}
+ const L=[['cave','High'],['x','x']];for(const x of ['Young Serif','Bricolage Grotesque','Newsreader'])await document.fonts.load('700 40px "'+x+'"','Aa');for(const x of['Alexandria','Lalezar','Noto Naskh Arabic','AQ'])await document.fonts.load('600 40px "'+x+'"','ابت');
+ tag();window.ready=1}
+const FXS={still:[.25,.35,0,0,0,0,0,0],stars:[.35,.3,1.3,0,.0,0,0,0],lamp:[.15,.8,.6,0,1,0,0,0],dusty:[.7,1,0,0,0,0,.7,0],sea:[.35,.4,0,.52,0,0,.6,0],cold:[.5,.25,0,0,0,0,0,0],rain:[.4,.1,0,0,0,.8,0,0],fire:[.2,1.4,0,0,.8,0,0,1.6],light:[.7,1.6,0,0,0,0,.9,1.2],sun:[.45,.9,0,0,0,0,1,0]};
+function cam(s,t){const k=cl((t-s.t0)/(s.t1-s.t0)),e=k*.8+.2*sm(0,1,k),m=s.cam||'in',a=s.amt||1,x=e-.5;
+ return m=='in'?[.008*a*x,.01*a*x,1.05+.13*a*e,1]:m=='out'?[-.008*a*x,0,1.2-.13*a*e,1]:m=='left'?[-.075*a*x,.006,1.1+.03*e,1]:m=='right'?[.075*a*x,.006,1.1+.03*e,1]:m=='up'?[0,.07*a*x,1.1+.03*e,1]:[0,-.07*a*x,1.1+.03*e,1]}
+function set(p,s,t){const x=tex[s.img],f=FXS[s.fx||'still'],c=cam(s,t);const u=p=='A'?0:2;[0,1].forEach(i=>{gl.activeTexture(gl.TEXTURE0+u+i);gl.bindTexture(gl.TEXTURE_2D,x[i]);gl.uniform1i(U[i?'D'+p.toLowerCase():p],u+i)});const q=p.toLowerCase();gl.uniform2f(U['i'+q],x[2],x[3]);gl.uniform4f(U['c'+q],...c);gl.uniform4f(U['f'+q],...f.slice(0,4));gl.uniform4f(U['g'+q],...f.slice(4))}
+function tag(){const t=$('#tag');if(K=='myth')t.innerHTML='<span>Myth or Truth?</span>';if(K=='angels')t.innerHTML='<span>Creations of Allah</span>';if(K=='kalima')t.innerHTML='<span class="gold">كلمة</span>';
+ if(K=='culture'){t.outerHTML='<div id="sw"><i></i><b style="left:0">Culture</b><b style="right:0">Faith</b></div>'}}
+const esc=s=>s.replace(/</g,'&lt;');let lastCap;
+function words(txt,ws,t,hl){let i=0;return txt.split(' ').map((w,j)=>{const a=ws[j]??ws[ws.length-1]??0,k=out((t-a+.08)/.42),g=hl&&hl.some(h=>w.replace(/[^\p{L}\d]/gu,'').toLowerCase()==h.toLowerCase());return `<span class="w${g?' gold':''}" style="opacity:${k.toFixed(3)};transform:translateY(${((1-k)*26).toFixed(1)}px)">${esc(w)}</span>`}).join(' ')}
+function frame(t){
+ const S=F.scenes;let i=S.findIndex(s=>t<s.t1);if(i<0)i=S.length-1;const s=S[i],n=S[i+1],X=.55;let m=0;set('A',s,t);if(n&&t>s.t1-X){m=(t-(s.t1-X))/X;set('B',n,t)}else set('B',s,t);
+ gl.viewport(0,0,ww,wh);gl.uniform2f(U.R,ww,wh);gl.uniform1f(U.T,t+20);gl.uniform1f(U.mixv,m);
+ const wt=F.warm??0,cold=K=='culture'?1-sm(wt-.3,wt+1.2,t):K=='thumbcold'?.75:0;gl.uniform1f(U.cold,cold);
+ const v=F.verse,vk=v?sm(v.t0-.2,v.t0+.7,t)*(1-sm(v.t1-.5,v.t1,t)):0,e0=F.end;gl.uniform1f(U.ex,(K=='cave'?sm(0,2.2,t):1)*(1-.5*vk));gl.drawArrays(gl.TRIANGLES,0,3);
+ // captions
+ const c=$('#cap');let L=F.lines.find(l=>t>=l.t0-.1&&t<l.t1);
+ if(L){const o=1-sm(L.t1-.16,L.t1,t),ar=out((t-L.t0-.15)/.6);if(K=='kalima')c.innerHTML=words(L.a,L.w,t,L.hl)+`<span class="sub" style="opacity:${ar}">${esc(L.b)}</span>`;else c.innerHTML=`<span class="en">${words(L.a,L.w,t,L.hl)}</span>`+(L.b?`<span class="ar" style="opacity:${ar}">${esc(L.b)}</span>`:'');c.style.opacity=o}else c.innerHTML='';
+ if(K=='culture')$('#s').classList.toggle('warm',t>=wt);
+ let h='';
+ // devices
+ if(K=='culture'){const k=back((t-wt)/.7),sw=$('#sw i');sw.style.left=(9+311*(t<wt?0:k))+'px';sw.style.background=t<wt?'#C9CFD1':'#EDAD33';$('#sw').style.opacity=1-sm(e0-.2,e0+.2,t)}
+ for(const d of F.dev||[]){const a=t-d.t0,b=d.t1-t;if(a<0||b<0)continue;const o=out(a/.5)*sm(0,.25,b);
+  if(d.k=='pills'){const r=cl(a/ (d.t1-d.t0));h+=`<div style="position:absolute;left:110px;right:110px;top:860px;display:flex;gap:28px;opacity:${o};transform:translateY(${(1-out(a/.6))*60}px)">${['Myth','Truth'].map((x,i)=>`<div style="flex:1;height:170px;border-radius:44px;background:${i?'#4C5022':'#A8481F'};color:#F8F2E5;font:750 78px/160px 'Bricolage Grotesque';text-align:center;letter-spacing:-.03em">${x}</div>`).join('')}</div>`;const left=Math.max(1,3-Math.floor(Math.max(0,a-(d.c||0))));if(a>(d.c||0))h+=`<svg style="position:absolute;left:430px;top:540px" width="220" height="220"><circle cx="110" cy="110" r="96" fill="#F8F2E5" stroke="#d9d0b8" stroke-width="16"/><circle cx="110" cy="110" r="96" fill="none" stroke="#EDAD33" stroke-width="16" stroke-linecap="round" stroke-dasharray="603" stroke-dashoffset="${603*cl((a-d.c)/3)}" transform="rotate(-90 110 110)"/><text x="110" y="146" text-anchor="middle" style="font:800 104px 'Bricolage Grotesque'" fill="#353914">${left}</text></svg>`}
+  if(d.k=='stamp'){const k=cl(a/.22),z=1+(1-k*k)*1.6;h+=`<div style="position:absolute;left:0;right:0;top:600px;text-align:center;opacity:${cl(a/.1)};transform:rotate(-7deg) scale(${z})"><span style="display:inline-block;padding:10px 70px 34px;border:18px solid #A8481F;border-radius:44px;background:#F8F2E5;color:#A8481F;font:800 210px/1 'Bricolage Grotesque';letter-spacing:-.05em">Myth</span></div>`}
+  if(d.k=='count'){const k=sm(0,1,cl(a/(d.d||2))),v=Math.round(d.to*k);h+=`<div class="big" style="top:${d.y||560}px;opacity:${o};color:#fff;font:${K=='angels'?"400 260px/1 'Young Serif'":"800 330px/1 'Bricolage Grotesque'"};letter-spacing:-.05em;text-shadow:0 4px 60px #0a1630aa,0 2px 10px #0006">${v.toLocaleString('en')}</div>`+(d.label?`<div class="big" style="top:${(d.y||560)+ (d.ly||320)}px;opacity:${o};color:#fff;font:600 60px 'Bricolage Grotesque';text-shadow:0 2px 20px #000a">${d.label}</div>`:'')}
+  if(d.k=='word'){const k=out(a/1.1);h+=`<div class="big" style="top:${d.y||470}px;opacity:${o};direction:rtl;font:400 ${d.fs||360}px/1.2 ${d.f||'Lalezar'};color:#F6BE4A;text-shadow:0 8px 80px #0007,0 2px 8px #0005;clip-path:inset(-20% 0 -20% ${100*(1-k)}%)">${d.x}</div>`}
+  if(d.k=='title'){const k=sm(0,1.4,a);h+=`<div class="big" style="top:${d.y}px;opacity:${sm(0,1.2,a)*sm(0,.4,b)};color:#fff;font:${d.f};letter-spacing:${d.ls||'0'};text-shadow:0 4px 70px #0008;transform:scale(${.96+.05*cl(a/5)})">${d.x}</div>`}
+  if(d.k=='note')h+=`<div class="big" style="top:${d.y}px;opacity:${o}"><span style="display:inline-block;background:#F8F2E5;color:#353914;border-radius:40px;padding:22px 44px;font:600 42px 'Bricolage Grotesque'">${d.x}</span></div>`}
+ $('#fx').innerHTML=h;
+ // the verse, in silence; then the mark
+ let q='';if(vk>0){const wide=W>H;q+=`<div style="position:absolute;inset:0;opacity:${vk};background:radial-gradient(closest-side,#1d2010c0,#1d201070 75%,#1d201040);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#F8F2E5;text-align:center;padding:0 60px"><div style="font:400 ${v.fs||(wide?230:118)}px/1.9 AQ;direction:rtl;text-shadow:0 0 60px #EDAD3388">${v.ar}</div><div style="font:500 ${wide?62:58}px/1.3 Newsreader;margin-top:30px">${v.en}</div><div style="font:500 ${wide?30:36}px Newsreader;opacity:.8;margin-top:22px">${v.ref}</div></div>`}
+ const ek=sm(e0,e0+.5,t);if(ek>0){q+=`<div style="position:absolute;inset:0;background:#353914;opacity:${ek};display:flex;flex-direction:column;align-items:center;justify-content:center"><img src="brand/stacked-reverse.svg" style="width:${W>H?460:560}px;transform:translateY(${(1-out((t-e0-.2)/.9))*30}px);opacity:${out((t-e0-.2)/.8)}"><div style="margin-top:56px;font:500 ${W>H?34:44}px Newsreader;color:#F8F2E5;opacity:${out((t-e0-.6)/.8)}">noorcodex.com</div></div>`}
+ $('#card').innerHTML=q;if(K!='culture')$('#tag').style.opacity=1-ek;gl.finish()}
+
+// thumbnails: one painting, a few huge words, one gold accent. The words sit inside the middle 4:5 crop that profile grids show.
+const TH={
+ cave:{img:'cave-mountain',fx:'stars',h:`<div style="position:absolute;left:84px;top:300px;font:400 300px/.88 'Young Serif';letter-spacing:-.035em;color:#fff;text-shadow:0 6px 90px #000a,0 2px 10px #0006">The<br>Cave</div><div style="position:absolute;left:96px;top:890px;font:600 58px Newsreader;color:#F6BE4A;text-shadow:0 2px 20px #000a">The night everything changed</div>`,sh:'linear-gradient(90deg,#0b1220b0,#0000 62%)'},
+ myth:{img:'m-fort',fx:'dusty',h:`<div style="position:absolute;left:70px;right:70px;top:340px;font:800 178px/.92 'Bricolage Grotesque';letter-spacing:-.055em;color:#fff;text-shadow:0 6px 70px #0009,0 2px 8px #0006">Spread<br>by the<br><span style="color:#F6BE4A">sword?</span></div><div style="position:absolute;left:70px;top:1290px;display:flex;gap:24px;font:800 84px/1 'Bricolage Grotesque';letter-spacing:-.03em;color:#F8F2E5"><span style="background:#A8481F;padding:34px 58px 44px;border-radius:40px">Myth</span><span style="background:#4C5022;padding:34px 58px 44px;border-radius:40px">Truth</span></div>`,sh:'linear-gradient(#0000 10%,#15170a80 45%,#15170a40)'},
+ culture:{img:'f-dress',fx:'cold',h:`<div style="position:absolute;left:0;right:0;top:330px;text-align:center;font:800 210px/1.12 'Bricolage Grotesque';letter-spacing:-.05em;color:#23260f"><span style="background:#F8F2E5;padding:0 34px 18px">She said</span><br><span style="background:#EDAD33;padding:0 44px 18px;font-size:330px;line-height:1.1">no.</span></div><div style="position:absolute;left:0;right:0;top:1330px;text-align:center;font:750 66px/1.15 'Bricolage Grotesque';color:#fff;text-shadow:0 2px 30px #000c">Can Islam force her<br>to marry?</div>`,sh:'linear-gradient(#0000 40%,#0f1420a0)'},
+ angels:{img:'angel-horizon',fx:'light',h:`<div style="position:absolute;left:60px;right:60px;top:330px;text-align:center;font:400 158px/1 'Young Serif';letter-spacing:-.03em;color:#fff;text-shadow:0 0 90px #0a1c40,0 4px 24px #0a1c40cc">What are angels<br>made of?</div>`,sh:'linear-gradient(#0a1c4070,#0a1c4030 50%,#0000)'},
+ kalima:{img:'k-tent',fx:'lamp',h:`<div style="position:absolute;left:0;right:0;top:330px;text-align:center;direction:rtl;font:400 400px/1.25 Lalezar;color:#F6BE4A;text-shadow:0 8px 90px #0009,0 2px 8px #0005">الصَّمَد</div><div style="position:absolute;left:0;right:0;top:880px;text-align:center;direction:rtl;font:700 104px/1.4 Alexandria;color:#fff;text-shadow:0 2px 40px #000b">ما معناها؟</div>`,sh:'linear-gradient(#14160a90,#14160a50 50%,#0000)'}};
+async function thumb(k,art){const t=TH[k];await init({layout:'thumb',size:k=='cave'?[1920,1080]:[1080,1920],scenes:[{img:t.img,fx:t.fx,cam:'in',t0:0,t1:10}],lines:[],art,film:k,end:99,dur:9});if(k=='culture')K='thumbcold';frame(6);$('#shade').style.background=t.sh;$('#fx').innerHTML=t.h}
+</script>
