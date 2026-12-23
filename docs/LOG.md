@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 23 Dec 2026
+- Voice lane, Residual Continuum: job long-voices-8 (three corrected parts of two long films) recorded nothing, because the 1,000 free requests of the day were used up. It goes again after 24 Dec 00:00 UTC. Cost: 0.
 - Voice lane, Residual Continuum's 21 long films: all 290 parts recorded and word-checked (jobs long-voices-11 to 17 and their reruns), takes on branch claude/project-thread-7fu5d3. No retakes needed. Cost: 0.
 - Voice lane on branch claude/project-thread-7fu5d3 now commits its takes to the branch (`social/busier-stories/rc/takes/`): rc-voices reached GitHub's limit of 1,000 files, so new takes were recorded and then lost at the upload. A release rc-voices-long was made by mistake at 00:11 UTC (5 takes); it is not used. Cost: 0.
 
