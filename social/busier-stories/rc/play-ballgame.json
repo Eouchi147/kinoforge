@@ -1,0 +1,25 @@
+{
+ "story": "rc-play-ballgame",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Chichen": "Chee-chen",
+    "Itza": "Eetsa",
+    "Manati": "Mana-tee"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Chichen": "Chee-chen",
+    "Itza": "Eetsa",
+    "Manati": "Mana-tee"
+   }
+  }
+ ]
+}

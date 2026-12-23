@@ -1,0 +1,36 @@
+{
+ "id": "rc-animals-tower-polar-bear",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1252|twelve fifty two}, the King of Norway sent the King of England a present. A white bear. Alive."
+  },
+  {
+   "say": "Henry the Third put it in the Tower of London, then sent someone else the bill."
+  },
+  {
+   "say": "So who paid? Is it A, the King, B, Norway, or C, the city of London?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. London. Its sheriffs had to find fourpence a day, and clothes for the bear's keeper."
+  },
+  {
+   "say": "It was hardly enough. Then the King ordered a muzzle, a chain, and a long, strong rope."
+  },
+  {
+   "say": "Now it could catch its own dinner. A white bear on a rope, fishing in the Thames."
+  },
+  {
+   "say": "Then, in {1255|twelve fifty five}, France sent an elephant. It got a house {40|forty} feet long, and lived about two years."
+  },
+  {
+   "say": "Is it true? Established. The King's orders are on record. They say white bear. Polar is our best guess."
+  },
+  {
+   "say": "So picture it. You are washing shirts in the Thames, and a wet white bear comes up beside you with a fish. What do you say?"
+  }
+ ]
+}

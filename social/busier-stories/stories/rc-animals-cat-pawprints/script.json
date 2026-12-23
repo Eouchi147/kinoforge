@@ -1,0 +1,33 @@
+{
+ "id": "rc-animals-cat-pawprints",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This page was written in {1445|fourteen forty-five}. Look closer. Somebody walked across it."
+  },
+  {
+   "say": "A cat. In {2011|twenty eleven}, a historian found these paws in the archives of Dubrovnik. He thinks it pounced on the ink pot first, then the book."
+  },
+  {
+   "say": "It was not alone. Around {1420|fourteen twenty}, in Deventer, a scribe left a book open overnight. By morning, a cat had peed on it."
+  },
+  {
+   "say": "What did he do next? A, tear out the page? B, curse the cat in writing? Or C, blame a colleague?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. He left the rest of the page empty, and drew the cat. Then he wrote: cursed be the pesty cat that urinated over this book. His warning: never leave books open at night."
+  },
+  {
+   "say": "So why keep one? Mice. A book in Cambridge has their tooth marks on every page."
+  },
+  {
+   "say": "Did cats really walk on medieval books? Established. This one left its signature."
+  },
+  {
+   "say": "Nearly six hundred years later, nothing has changed. What has your cat walked on?"
+  }
+ ]
+}

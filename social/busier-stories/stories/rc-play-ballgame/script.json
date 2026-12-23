@@ -1,0 +1,33 @@
+{
+ "id": "rc-play-ballgame",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The ball is solid rubber. It can weigh {4 kilos|four kilos}, like a small dog. And you hit it with your hip."
+  },
+  {
+   "say": "No hands. No feet. Two teams, one long stone court. By Aztec rules, let it bounce more than twice, and you lose a point."
+  },
+  {
+   "say": "At Chichen Itza, in Mexico, there is a stone ring high on the wall. By Aztec rules, one ball through a ring wins the match."
+  },
+  {
+   "say": "So how high is that ring? A, three metres, like basketball? B, six metres? Or C, twelve?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Six metres up. With your hip."
+  },
+  {
+   "say": "And the game is old. Rubber balls from a bog at El Manati are more than {3,600|three thousand six hundred} years old."
+  },
+  {
+   "say": "Did losers lose their heads? Carvings at Chichen Itza do show a player beheaded. But they do not say if he won or lost."
+  },
+  {
+   "say": "Is it still played? Established. In Mexico, it is called ulama. Would you stop that ball with your hip?"
+  }
+ ]
+}

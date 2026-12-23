@@ -1,0 +1,25 @@
+{
+ "story": "rc-play-senet",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Nefertari": "Neffer-tary",
+    "senet": "sennet",
+    "Tutankhamun": "Toot-an-kah-moon"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Nefertari": "Neffer-tary",
+    "senet": "sennet",
+    "Tutankhamun": "Toot-an-kah-moon"
+   }
+  }
+ ]
+}

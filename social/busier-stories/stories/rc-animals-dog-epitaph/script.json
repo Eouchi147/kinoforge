@@ -1,0 +1,36 @@
+{
+ "id": "rc-animals-dog-epitaph",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A Roman gravestone speaks. I was born in Gaul, it says. I was never chained up, and never beaten."
+  },
+  {
+   "say": "I would lie on a soft lap. And when I was tired, I had a cushion, laid out for me."
+  },
+  {
+   "say": "So who is speaking? Is it A, a freed slave? B, a dancer? Or C, a dog?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A dog, called Margarita. It means Pearl, and her coat was as white as snow."
+  },
+  {
+   "say": "She was trained to run without fear in the woods, and to hunt in the hills. And she never barked more than necessary."
+  },
+  {
+   "say": "She died giving birth. Someone gave her marble, and a poem, so she could tell us herself."
+  },
+  {
+   "say": "She was not the only one. In Italy, someone buried Patricus. The stone says: I have carried you here, our puppy, wet with tears."
+  },
+  {
+   "say": "Did Romans mourn their dogs? Established. They carved it in stone."
+  },
+  {
+   "say": "Margarita is in the British Museum now. If your dog could leave one line, what would it say?"
+  }
+ ]
+}

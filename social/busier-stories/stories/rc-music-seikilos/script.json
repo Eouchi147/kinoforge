@@ -1,0 +1,36 @@
+{
+ "id": "rc-music-seikilos",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This stone is a song. The oldest complete one we have: words and music."
+  },
+  {
+   "say": "It turned up near Aydin, in Turkey: Greek, probably first or second century."
+  },
+  {
+   "say": "It is a tombstone, and it talks. I, the stone, am an image. Seikilos placed me here."
+  },
+  {
+   "say": "Then the lyrics. Above them, tiny letters: the notes."
+  },
+  {
+   "say": "In the {1880s|eighteen eighties}, an engineer gave it a garden job. A, a doorstep? B, a flower pot stand? Or C, a bird bath?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. A flower pot stand, for his wife. He had its foot sawn off, so it stood flat. A line of writing went too. Only a rubbing saved it."
+  },
+  {
+   "say": "The song survived. While you live, shine. Let nothing grieve you. Life is only for a little while. And time demands its due."
+  },
+  {
+   "say": "The oldest complete song? Strong evidence. Older tunes exist, but not one is whole. This one you can sing from start to finish."
+  },
+  {
+   "say": "The stone is in Copenhagen. People still sing it. Which song would you carve in stone?"
+  }
+ ]
+}

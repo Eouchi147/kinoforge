@@ -1,0 +1,23 @@
+{
+ "story": "rc-music-seikilos",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Seikilos": "Say-kee-loss",
+    "Aydin": "Eye-din"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Seikilos": "Say-kee-loss",
+    "Aydin": "Eye-din"
+   }
+  }
+ ]
+}

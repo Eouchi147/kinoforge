@@ -1,0 +1,23 @@
+{
+ "story": "rc-animals-cat-pawprints",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Deventer": "Day-venter",
+    "Dubrovnik": "Doo-brov-nick"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Deventer": "Day-venter",
+    "Dubrovnik": "Doo-brov-nick"
+   }
+  }
+ ]
+}

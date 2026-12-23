@@ -1,0 +1,36 @@
+{
+ "id": "rc-play-lewis-chessmen",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This chess piece is so angry, he is biting his own shield."
+  },
+  {
+   "say": "He was carved from walrus tusk, in the {1100s|eleven hundreds}. And found on Lewis, a Scottish island, in {1831|eighteen thirty-one}."
+  },
+  {
+   "say": "He is a berserker, a warrior in a battle fury. And the queen? She has seen enough."
+  },
+  {
+   "say": "{78|Seventy-eight} chess pieces were found. But five were missing: one knight, and four of these soldiers."
+  },
+  {
+   "say": "In {1964|nineteen sixty-four}, a dealer in Edinburgh paid five pounds for a little ivory warrior. His daughter kept it in a drawer, wrapped in cloth."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, it went to auction. The price? A, seven thousand pounds? B, seventy thousand? Or C, over seven hundred thousand?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. {£735,000|Seven hundred and thirty-five thousand pounds}."
+  },
+  {
+   "say": "Is he really one of the missing five? Plausible. He looks the part, right down to the worn skin. But a carbon date puts him over a century later."
+  },
+  {
+   "say": "If he is, one knight and three soldiers are still out there. When did you last check your drawers?"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "rc-play-senet",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Queen Nefertari is playing a game. But nobody is playing against her. So sit down. She is playing you."
+  },
+  {
+   "say": "The game is senet. {30|Thirty} squares, in three rows. Run along the top, come back through the middle, then race along the last row."
+  },
+  {
+   "say": "Four sticks are your dice. Throw them, and count the white sides."
+  },
+  {
+   "say": "Now, watch the end. Square {26|twenty-six} is marked good. Square {27|twenty-seven} is marked water. Fall in, and you go back."
+  },
+  {
+   "say": "Your move. You threw a one. Do you play A, the front piece? Or B, the back piece?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. The front piece was on {26|twenty-six}. One step more, and splash."
+  },
+  {
+   "say": "One catch: no rule book survives. These rules are modern guesses, built from boards, paintings and texts. So is this how they played? Plausible."
+  },
+  {
+   "say": "Tutankhamun was buried with at least five game boxes. The name means passing, and in time, the board became the road to the afterlife."
+  },
+  {
+   "say": "So, did you save your piece? And would you dare to beat a queen?"
+  }
+ ]
+}

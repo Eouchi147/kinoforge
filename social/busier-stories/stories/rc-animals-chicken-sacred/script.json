@@ -1,0 +1,33 @@
+{
+ "id": "rc-animals-chicken-sacred",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In Iron Age Europe, somebody dug a grave for a chicken. A whole chicken. And nobody ate it."
+  },
+  {
+   "say": "Today, it is dinner in a bucket. But when it reached Europe, about {2,800|two thousand eight hundred} years ago, it was a rare and exotic bird."
+  },
+  {
+   "say": "So where did an early chicken end up? Is it A, in a pot, B, in a pie, or C, in a grave?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A grave. Some were buried alone, with no sign of butchering. Others lay beside people: cockerels often with men, hens often with women."
+  },
+  {
+   "say": "The oldest sure chickens are in Thailand, over three thousand years ago. Rice fields may have lured their wild cousins down from the trees."
+  },
+  {
+   "say": "Then Rome made chicken and eggs popular. In Britain, it was not a regular meal until the third century."
+  },
+  {
+   "say": "Were they sacred? Strong evidence that they were special. What people believed, nobody wrote down."
+  },
+  {
+   "say": "Centuries of respect. Then came the nugget. So where did it all go wrong for the chicken?"
+  }
+ ]
+}

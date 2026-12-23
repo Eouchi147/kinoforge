@@ -1,0 +1,23 @@
+{
+ "story": "rc-animals-dog-epitaph",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Patricus": "Pa-tree-kuss",
+    "Gaul": "Gawl"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Patricus": "Pa-tree-kuss",
+    "Gaul": "Gawl"
+   }
+  }
+ ]
+}

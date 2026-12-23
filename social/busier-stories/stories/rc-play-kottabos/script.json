@@ -1,0 +1,33 @@
+{
+ "id": "rc-play-kottabos",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The ancient Greeks had a drinking game where you throw your drink. Miss, and you hit your friends."
+  },
+  {
+   "say": "It is called {kottabos|kottaboss}. Lie on a couch. Drink your wine. But keep the last sip. That is your ammunition."
+  },
+  {
+   "say": "The target: a little disc, balanced on a tall pole. Knock it off. Or sink the tiny dishes, floating in a bowl of water."
+  },
+  {
+   "say": "But how do you throw? A, swirl and flick, as the old vases show? B, overhand, like a baseball? Or C, with both hands?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Art historian Heather Sharpe tested it with her students. One finger through the handle of a {3D|three D} printed cup. Watery grape juice, not wine."
+  },
+  {
+   "say": "Within fifteen minutes, some of them were hitting the target. Women got it first. Some of the men threw too hard."
+  },
+  {
+   "say": "Can you really hit it? Strong evidence. And juice all over the floor."
+  },
+  {
+   "say": "The prize? A sweet, or a kiss. And you dedicated your throw to someone you fancied. So, last sip: who gets yours?"
+  }
+ ]
+}
