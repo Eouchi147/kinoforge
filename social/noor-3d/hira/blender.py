@@ -50,9 +50,10 @@ def build(bpy, ctx):
     for o in old: o.data.energy = 0
     for o in S['stars'].children: o.hide_render = True
     H = Heavens(K, 3000.); P = bpy.data.objects; rock = [m for m in bpy.data.materials if m.get('haze')]; W3 = S['W3']; clay = tile(K, 'hclay', 'clay_plaster', .35, '#cda27a', bump=1.5); lm = K.mat('hl', '#ffab4d', 1, emit=18)
+    S['fl'].hide_render = True; S = dict(S, fl=K.lathe('flame2', [(.0001, 0), (.0078, .008), (.0094, .018), (.0066, .034), (.0026, .050), (0, .060)], K.mat('flame2', '#ff9d3c', 1, emit=26), 32, loc=(-.72, 2.5, IN + .052)))  # a small pointed flame
     x, y, _ = W3(3.9, 43.2, 0); z = S['H'](x, y); yaw = math.atan2(S['side'][1], S['side'][0]); hs = [K.box('hb', (.62, .55, .34), clay, .012, loc=(x, y, z + .13), rot=(0, 0, yaw)), K.box('hw', (.05, .012, .06), lm, 0, loc=tuple(np.array(W3(3.75, 43.485, 0))[:2]) + (z + .2,), rot=(0, 0, yaw)), K.point(tuple(np.array(W3(3.75, 43.6, 0))[:2]) + (z + .18,), .5, '#ffab57', .02)]
     things = [o for o in P if any(o.name.startswith(k) for k in ('jar', 'bowl', 'bread', 'mat', 'oil', 'flame', 'dust'))]; tl = [K.add('tl', bpy.data.meshes['s'] if 's' in bpy.data.meshes else None, lm)] ; K.D.objects.remove(tl[0]); r = np.random.default_rng(8); town = []
-    for i in range(150): a, b = r.normal(0, 1, 2); o = K.lathe('tw', [(0, -.35), (.35, 0), (0, .35)], lm, 8, loc=(-60 + a * 16 + b * 5, 690, IN - 62 + b * 6)); town.append(o)
+    for i in range(150): a, b = r.normal(0, 1, 2); o = K.lathe('tw', [(0, -.28), (.28, 0), (0, .28)], lm, 8, loc=(-60 + a * 44 + 12 * math.sin(b * 9), 690, IN - 92 + b * 4.5)); town.append(o)
     br = K.area((-.35, 3.3, IN + 1.9), (-1.35, 2.1, IN + .95), .5, 0, '#ffe9cc'); br.visible_camera = False; sw = K.sun((0, -1, -1), 0, '#fff0d8', .01)
     return dict(S, HV=H, rock=rock, hs=hs, things=things, town=town, br=br, sw=sw)
 def shot(S, n, u):
@@ -71,8 +72,8 @@ def shot(S, n, u):
         for o, _, _ in S['dust']: o.hide_render = 'dust' not in on and not beam
         S['glow'].data.energy = .55 if 'glow' in on else 0; day = {'day': 1., 'cloud': .5, 'dawn': .35, 'gold': 1.}.get(s['sky'], 0); S['beam'].data.energy = 0 if breath is not None else beam + 260 * day; S['beam'].data.color = lin({'dawn': '#ffd9b0', 'day': '#eef3ff', 'cloud': '#dfe5ea'}.get(s['sky'], '#bcd2ff'))[:3]
         r = bpy_ridge(K); r.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = lin({'dawn': '#7f7f93', 'day': '#9fb4c6', 'cloud': '#7d8890', 'night': '#142a48'}.get(s['sky'], '#25476e'))
-    p = s['lamp'] or 0; p = p * (1 + 7 * ease(0, 1, u) ** 2) if 'grow' in on else p; S['fp'].data.energy = p; S['fl'].hide_render = S['fl'].hide_render if p else True
-    S['fl'].scale = (1, 1, 2.2 * (1 + (.9 * ease(0, 1, u) if 'grow' in on else 0)))
+    p = s['lamp'] or 0; p = p * (1 + 7 * ease(0, 1, u) ** 2) if 'grow' in on else p; S['fp'].data.energy = p; S['fl'].hide_render = not p or not ins or 'bare' in on or 'stone' in on
+    S['fl'].scale = (1, 1, 1. * (1 + (.9 * ease(0, 1, u) if 'grow' in on else 0)))
     if breath is not None: S['br'].data.energy = breath * (6 + 26 * (.5 - .5 * math.cos(2 * math.pi * min(1, u) * 1.5)))
     else: S['br'].data.energy = 0
     S['sw'].data.energy = 5 if 'sweep' in on else 0

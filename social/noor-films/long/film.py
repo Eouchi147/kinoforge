@@ -17,7 +17,7 @@ def lines(f):
         if x.startswith('@verse'): r = x.split()[1]; out.append(('verse', x, r, vsecs(V[r]) if r in V else 22.))
         elif x.startswith('#'): out.append(('chapter', x[1:].strip(), '', 3.5))
         elif not x: out.append(('rest', '', '', .7))
-        elif x[0] != '@' and not x.startswith('src '): e, _, a = x.partition(' | '); out.append(('line', e, a, R[e] if e in R else len(e.split()) * 60 / 138 + .35))
+        elif x[0] != '@' and not x.startswith('src '): e, _, a = x.partition(' | '); out.append(('line', e, a, R[e].pop(0) if R.get(e) else len(e.split()) * 60 / 138 + .35))
     while out and out[0][0] == 'rest': out.pop(0)
     while out and out[-1][0] == 'rest': out.pop()
     return out + [('rest', '', '', 6.)]

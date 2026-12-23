@@ -123,7 +123,7 @@
 "line": "And if you are born",
 "set": "house",
 "move": "in",
-"see": "a small clay house, a doll of cloth on the floor, the lamp burns low",
+"see": "a pair of very small sandals and a string of beads on the floor, the lamp burns low",
 "secs": 8.5,
 "at": 128.6
 },
@@ -163,7 +163,7 @@
 "line": "When a father",
 "set": "house",
 "move": "out",
-"see": "the same doll, now by a bright door, a bowl of milk beside it",
+"see": "the same small sandals, now by a bright door, a bowl of milk beside them",
 "secs": 9.8,
 "at": 183.1
 },
@@ -616,11 +616,11 @@
 "at": 790.1
 },
 {
-"line": "Her name was",
+"line": "Remember her name",
 "set": "house",
 "move": "in",
 "see": "the lamp in the window, seen from the night street",
-"secs": 7.9,
+"secs": 7.5,
 "at": 797.6
 },
 {
@@ -629,7 +629,7 @@
 "move": "side",
 "see": "old leaves of a book, a reed pen, a room of dust and light",
 "secs": 17.1,
-"at": 805.5
+"at": 805.1
 },
 {
 "line": "this is the same",
@@ -637,7 +637,7 @@
 "move": "in",
 "see": "the page, no letter readable",
 "secs": 13.5,
-"at": 822.6
+"at": 822.2
 },
 {
 "line": "They will drive",
@@ -645,7 +645,7 @@
 "move": "glide",
 "see": "the town from the roof, doors shut",
 "secs": 23.1,
-"at": 836.1
+"at": 835.7
 },
 {
 "line": "A short time later",
@@ -653,7 +653,7 @@
 "move": "out",
 "see": "the same table, the pen laid down",
 "secs": 7.2,
-"at": 859.2
+"at": 858.8
 },
 {
 "line": "And then, nothing.",
@@ -661,7 +661,7 @@
 "move": "still",
 "see": "the cave, empty",
 "secs": 3.7,
-"at": 866.4
+"at": 866.0
 },
 {
 "line": "Days. Then more",
@@ -669,7 +669,7 @@
 "move": "still",
 "see": "light crossing the floor, day after day",
 "secs": 2.8,
-"at": 870.1
+"at": 869.7
 },
 {
 "line": "People don't talk",
@@ -677,7 +677,7 @@
 "move": "still",
 "see": "an empty white sky",
 "secs": 11.3,
-"at": 872.9
+"at": 872.5
 },
 {
 "line": "He walks the hills",
@@ -685,7 +685,7 @@
 "move": "glide",
 "see": "bare hills at noon",
 "secs": 5.0,
-"at": 884.2
+"at": 883.8
 },
 {
 "line": "Then, one day",
@@ -693,7 +693,7 @@
 "move": "up",
 "see": "the horizon fills with light from edge to edge, only light",
 "secs": 19.9,
-"at": 889.2
+"at": 888.8
 },
 {
 "line": "But this time",
@@ -701,7 +701,7 @@
 "move": "in",
 "see": "the cloak on the floor, the door open, day outside",
 "secs": 5.4,
-"at": 909.1
+"at": 908.7
 },
 {
 "line": "@verse 74:1-5",
@@ -709,7 +709,7 @@
 "move": "still",
 "see": "the verse in the open sky",
 "secs": 22.7,
-"at": 914.5
+"at": 914.1
 },
 {
 "line": "Stand up. And",
@@ -717,7 +717,7 @@
 "move": "up",
 "see": "the path climbs into morning",
 "secs": 15.8,
-"at": 937.2
+"at": 936.8
 },
 {
 "line": "And there was another",
@@ -725,7 +725,7 @@
 "move": "glide",
 "see": "the town under low cloud",
 "secs": 10.6,
-"at": 953.0
+"at": 952.6
 },
 {
 "line": "Have you ever thought",
@@ -733,7 +733,7 @@
 "move": "in",
 "see": "a dark room, a window, one star",
 "secs": 11.1,
-"at": 963.6
+"at": 963.2
 },
 {
 "line": "@verse 93:1-5",
@@ -741,7 +741,7 @@
 "move": "up",
 "see": "the first sun over the real hills, the verse in it",
 "secs": 22.7,
-"at": 974.7
+"at": 974.3
 },
 {
 "line": "Your Lord has not",
@@ -749,7 +749,7 @@
 "move": "glide",
 "see": "the light comes down the hills to the town",
 "secs": 3.0,
-"at": 997.4
+"at": 997.0
 },
 {
 "line": "Did He not find you an",
@@ -757,7 +757,7 @@
 "move": "out",
 "see": "the cradle, the road, the bowl, each now in full sun",
 "secs": 16.1,
-"at": 1000.4
+"at": 1000.0
 },
 {
 "line": "So now, do the same",
@@ -765,7 +765,7 @@
 "move": "in",
 "see": "the door open, bread on the step",
 "secs": 17.0,
-"at": 1016.5
+"at": 1016.1
 },
 {
 "line": "It starts very",
@@ -773,7 +773,7 @@
 "move": "in",
 "see": "one lamp in the dark",
 "secs": 3.3,
-"at": 1033.5
+"at": 1033.1
 },
 {
 "line": "A boy of about",
@@ -781,7 +781,7 @@
 "move": "out",
 "see": "a second flame, then a third, then a fourth, each lit from the last",
 "secs": 18.7,
-"at": 1036.8
+"at": 1036.4
 },
 {
 "line": "They pray in secret",
@@ -789,7 +789,7 @@
 "move": "glide",
 "see": "a narrow valley at night, a few lamps in it",
 "secs": 9.8,
-"at": 1055.5
+"at": 1055.1
 },
 {
 "line": "A blacksmith. A",
@@ -797,7 +797,7 @@
 "move": "out",
 "see": "a hammer, a shawl, a broken chain, a lamp beside each",
 "secs": 6.3,
-"at": 1065.3
+"at": 1064.9
 },
 {
 "line": "Look who comes",
@@ -805,7 +805,7 @@
 "move": "up",
 "see": "many lamps, from above, like stars",
 "secs": 6.2,
-"at": 1071.6
+"at": 1071.2
 },
 {
 "line": "And then one morning",
@@ -813,7 +813,7 @@
 "move": "up",
 "see": "the small hill by the house, first sun",
 "secs": 9.8,
-"at": 1077.8
+"at": 1077.4
 },
 {
 "line": "They come. Of",
@@ -821,7 +821,7 @@
 "move": "glide",
 "see": "from the hill: the town, every door open",
 "secs": 8.4,
-"at": 1087.6
+"at": 1087.2
 },
 {
 "line": "If I told you",
@@ -829,7 +829,7 @@
 "move": "side",
 "see": "the ridge behind, what is behind it unseen",
 "secs": 9.2,
-"at": 1096.0
+"at": 1095.6
 },
 {
 "line": "And they say: yes",
@@ -837,7 +837,7 @@
 "move": "in",
 "see": "the house in the morning sun",
 "secs": 16.7,
-"at": 1105.2
+"at": 1104.8
 },
 {
 "line": "It is very quiet",
@@ -845,7 +845,7 @@
 "move": "still",
 "see": "dust settles on the empty square",
 "secs": 11.1,
-"at": 1121.9
+"at": 1121.5
 },
 {
 "line": "And they turn",
@@ -853,7 +853,7 @@
 "move": "out",
 "see": "the doors close, the shade comes",
 "secs": 15.9,
-"at": 1133.0
+"at": 1132.6
 },
 {
 "line": "He could have kept",
@@ -861,7 +861,7 @@
 "move": "in",
 "see": "bags of gold on a table, a chair of silk",
 "secs": 11.3,
-"at": 1148.9
+"at": 1148.5
 },
 {
 "line": "He did not stop",
@@ -869,7 +869,7 @@
 "move": "on",
 "see": "the path, on and on, storm light, then clear",
 "secs": 15.1,
-"at": 1160.2
+"at": 1159.8
 },
 {
 "line": "That cave is still",
@@ -877,7 +877,7 @@
 "move": "in",
 "see": "the cave before sunrise",
 "secs": 11.3,
-"at": 1175.3
+"at": 1174.9
 },
 {
 "line": "But think about what",
@@ -885,7 +885,7 @@
 "move": "out",
 "see": "from the dark of the cave to the opening",
 "secs": 3.8,
-"at": 1186.6
+"at": 1186.2
 },
 {
 "line": "A word.",
@@ -893,7 +893,7 @@
 "move": "still",
 "see": "one point of light",
 "secs": 4.6,
-"at": 1190.4
+"at": 1190.0
 },
 {
 "line": "a child is learning",
@@ -901,7 +901,7 @@
 "move": "in",
 "see": "a wooden slate, one letter in ink, still wet",
 "secs": 3.0,
-"at": 1195.0
+"at": 1194.6
 },
 {
 "line": "A mother is",
@@ -909,7 +909,7 @@
 "move": "in",
 "see": "a small bed, a lamp, a hand's width of cloth",
 "secs": 4.7,
-"at": 1198.0
+"at": 1197.6
 },
 {
 "line": "And millions",
@@ -917,7 +917,7 @@
 "move": "out",
 "see": "from above, one light, then thousands, then the whole earth at night",
 "secs": 10.1,
-"at": 1202.7
+"at": 1202.3
 },
 {
 "line": "It was in this month",
@@ -925,7 +925,7 @@
 "move": "up",
 "see": "the thin moon",
 "secs": 5.8,
-"at": 1212.8
+"at": 1212.4
 },
 {
 "line": "@verse 2:185",
@@ -933,7 +933,7 @@
 "move": "still",
 "see": "the verse under the moon",
 "secs": 22.7,
-"at": 1218.6
+"at": 1218.2
 },
 {
 "line": "So here is what",
@@ -941,7 +941,7 @@
 "move": "in",
 "see": "the lamp in the cave, lit",
 "secs": 14.5,
-"at": 1241.3
+"at": 1240.9
 },
 {
 "line": "Be honest, when",
@@ -949,7 +949,7 @@
 "move": "glide",
 "see": "the mountain at first light",
 "secs": 6.4,
-"at": 1255.8
+"at": 1255.4
 },
 {
 "line": "And find a quiet",
@@ -957,7 +957,7 @@
 "move": "out",
 "see": "the small opening, the great sky",
 "secs": 9.7,
-"at": 1262.2
+"at": 1261.8
 },
 {
 "line": "You are holding",
@@ -965,7 +965,7 @@
 "move": "in",
 "see": "a closed book on a cloth, one ribbon",
 "secs": 8.4,
-"at": 1271.9
+"at": 1271.5
 },
 {
 "line": "Turn the light",
@@ -973,7 +973,7 @@
 "move": "in",
 "see": "the lamp grows until it fills the picture",
 "secs": 2.5,
-"at": 1280.3
+"at": 1279.9
 },
 {
 "line": "And read.",
@@ -981,6 +981,6 @@
 "move": "still",
 "see": "the word alone, then the title",
 "secs": 7.9,
-"at": 1282.8
+"at": 1282.4
 }
 ]

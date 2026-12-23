@@ -4,6 +4,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const H = path.dirname(fileURLToPath(import.meta.url)), [film, out, only] = process.argv.slice(2), F = JSON.parse(fs.readFileSync(`${H}/${film}.film.json`)), V = JSON.parse(fs.readFileSync(`${H}/verses-long.json`)), T = { 'film-cave': ['The Cave', 'الغار'] }[film];
 fs.mkdirSync(out, { recursive: true });
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;'), ayahEnd = n => ` <i>\u06DD${String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d])}</i>`;
+const SHOW = { 'Remember her name.': 'Remember her name. Khadijah.' }; // names an English voice should not try to say are only on screen
 const soft = 'text-shadow:0 0 3px #000a,0 2px 14px #000c,0 0 44px #0009';
 const css = `<style>@font-face{font-family:'Amiri Quran';src:url(../fonts/amiri-quran-arabic-400-normal.woff2)}*{margin:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;color:#fff}
 .low{position:absolute;left:180px;right:180px;bottom:64px;text-align:center;text-wrap:balance}.mid{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;text-wrap:balance}
@@ -26,7 +27,7 @@ const black = t => F.shots.filter(s => s.at <= t + .02).pop().set === 'black';
 for (const [i, w] of F.words.entries()) {
   const n = String(i).padStart(4, '0');
   if (w.kind === 'chapter') { await shot(n, `<div class="mid"><div class="ch">${esc(w.text)}</div></div>`); J.push({ ...w, png: [n] }) }
-  else if (w.kind === 'line') { await shot(n, `<div class="${black(w.at) ? 'mid' : 'low'}"><div class="e">${esc(w.text)}</div><div class="a">${esc(w.sub)}</div></div>`); J.push({ ...w, png: [n] }) }
+  else if (w.kind === 'line') { await shot(n, `<div class="${black(w.at) ? 'mid' : 'low'}"><div class="e">${esc(SHOW[w.text] ?? w.text)}</div><div class="a">${esc(w.sub)}</div></div>`); J.push({ ...w, png: [n] }) }
   else { // each line of a verse comes in on its own, the ones before stay
     const v = V[w.sub]; if (!v) { console.log('no verse', w.sub); continue }
     const s0 = +w.sub.split(':')[1].split('-')[0], part = v.ref.startsWith('From'), size = v.ayahs.map(a => a[0]).join(' ').length > 150 ? 60 : 72, on = (j, k) => `<span style="opacity:${j === k ? 1 : 0}">`;

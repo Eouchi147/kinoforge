@@ -1,7 +1,7 @@
 {
 "film": "film-cave",
 "fps": 24,
-"frames": 30296,
+"frames": 30285,
 "shots": [
 {
 "line": "Turn off the light",
@@ -697,39 +697,39 @@
 "frames": 203
 },
 {
-"line": "Her name was",
+"line": "Remember her name",
 "set": "house",
 "scene": "house",
 "shot": 18,
 "at": 784.1782608695663,
 "first": 18808,
-"frames": 214
+"frames": 204
 },
 {
 "line": "She takes him",
 "set": "scroll",
 "scene": "objects",
 "shot": 5,
-"at": 792.1000000000012,
-"first": 18998,
-"frames": 434
+"at": 791.6652173913054,
+"first": 18988,
+"frames": 433
 },
 {
 "line": "this is the same",
 "set": "scroll",
 "scene": "objects",
 "shot": 6,
-"at": 809.1521739130447,
-"first": 19408,
-"frames": 347
+"at": 808.717391304349,
+"first": 19397,
+"frames": 348
 },
 {
 "line": "They will drive",
 "set": "town",
 "scene": "makkah",
 "shot": 16,
-"at": 822.6413043478274,
-"first": 19731,
+"at": 822.2065217391316,
+"first": 19721,
 "frames": 578
 },
 {
@@ -737,17 +737,17 @@
 "set": "scroll",
 "scene": "objects",
 "shot": 7,
-"at": 845.7065217391319,
-"first": 20285,
-"frames": 196
+"at": 845.2717391304361,
+"first": 20275,
+"frames": 195
 },
 {
 "line": "And then, nothing.",
 "set": "inside",
 "scene": "hira",
 "shot": 17,
-"at": 852.8652173913058,
-"first": 20457,
+"at": 852.4304347826101,
+"first": 20446,
 "frames": 114
 },
 {
@@ -755,8 +755,8 @@
 "set": "inside",
 "scene": "hira",
 "shot": 18,
-"at": 856.6086956521754,
-"first": 20547,
+"at": 856.1739130434796,
+"first": 20536,
 "frames": 91
 },
 {
@@ -764,17 +764,17 @@
 "set": "sky",
 "scene": "above",
 "shot": 5,
-"at": 859.397826086958,
-"first": 20614,
-"frames": 295
+"at": 858.9630434782623,
+"first": 20603,
+"frames": 296
 },
 {
 "line": "He walks the hills",
 "set": "mountain",
 "scene": "hira",
 "shot": 1,
-"at": 870.7130434782624,
-"first": 20885,
+"at": 870.2782608695667,
+"first": 20875,
 "frames": 143
 },
 {
@@ -782,8 +782,8 @@
 "set": "sky",
 "scene": "above",
 "shot": 6,
-"at": 875.6760869565234,
-"first": 21004,
+"at": 875.2413043478276,
+"first": 20994,
 "frames": 502
 },
 {
@@ -791,8 +791,8 @@
 "set": "house",
 "scene": "house",
 "shot": 19,
-"at": 895.6021739130452,
-"first": 21482,
+"at": 895.1673913043495,
+"first": 21472,
 "frames": 154
 },
 {
@@ -800,8 +800,8 @@
 "set": "sky",
 "scene": "above",
 "shot": 7,
-"at": 901.0000000000018,
-"first": 21612,
+"at": 900.5652173913061,
+"first": 21602,
 "frames": 362
 },
 {
@@ -809,35 +809,35 @@
 "set": "climb",
 "scene": "hira",
 "shot": 7,
-"at": 915.1000000000018,
-"first": 21950,
-"frames": 405
+"at": 914.6652173913061,
+"first": 21940,
+"frames": 404
 },
 {
 "line": "And there was another",
 "set": "town",
 "scene": "makkah",
 "shot": 17,
-"at": 930.9434782608715,
-"first": 22331,
-"frames": 278
+"at": 930.5086956521758,
+"first": 22320,
+"frames": 279
 },
 {
 "line": "Have you ever thought",
 "set": "house",
 "scene": "house",
 "shot": 20,
-"at": 941.5586956521759,
-"first": 22585,
-"frames": 292
+"at": 941.1239130434801,
+"first": 22575,
+"frames": 291
 },
 {
 "line": "@verse 93:1-5",
 "set": "morning",
 "scene": "hira",
 "shot": 26,
-"at": 952.704347826089,
-"first": 22853,
+"at": 952.2695652173933,
+"first": 22842,
 "frames": 622
 },
 {
@@ -845,8 +845,8 @@
 "set": "morning",
 "scene": "hira",
 "shot": 27,
-"at": 977.6043478260891,
-"first": 23451,
+"at": 977.1695652173934,
+"first": 23440,
 "frames": 95
 },
 {
@@ -854,8 +854,8 @@
 "set": "house",
 "scene": "house",
 "shot": 21,
-"at": 980.563043478263,
-"first": 23522,
+"at": 980.1282608695673,
+"first": 23511,
 "frames": 410
 },
 {
@@ -863,8 +863,8 @@
 "set": "house",
 "scene": "house",
 "shot": 22,
-"at": 996.6608695652195,
-"first": 23908,
+"at": 996.2260869565238,
+"first": 23897,
 "frames": 432
 },
 {
@@ -872,17 +872,17 @@
 "set": "lamps",
 "scene": "objects",
 "shot": 8,
-"at": 1013.6500000000021,
-"first": 24316,
-"frames": 103
+"at": 1013.2152173913064,
+"first": 24305,
+"frames": 104
 },
 {
 "line": "A boy of about",
 "set": "lamps",
 "scene": "objects",
 "shot": 9,
-"at": 1016.9586956521761,
-"first": 24395,
+"at": 1016.5239130434803,
+"first": 24385,
 "frames": 473
 },
 {
@@ -890,35 +890,35 @@
 "set": "valley",
 "scene": "makkah",
 "shot": 1,
-"at": 1035.6652173913067,
-"first": 24844,
-"frames": 260
+"at": 1035.230434782611,
+"first": 24834,
+"frames": 259
 },
 {
 "line": "A blacksmith. A",
 "set": "lamps",
 "scene": "objects",
 "shot": 10,
-"at": 1045.4956521739152,
-"first": 25080,
-"frames": 174
+"at": 1045.0608695652195,
+"first": 25069,
+"frames": 175
 },
 {
 "line": "Look who comes",
 "set": "lamps",
 "scene": "objects",
 "shot": 11,
-"at": 1051.7630434782632,
-"first": 25230,
-"frames": 173
+"at": 1051.3282608695674,
+"first": 25220,
+"frames": 172
 },
 {
 "line": "And then one morning",
 "set": "safa",
 "scene": "makkah",
 "shot": 18,
-"at": 1057.9456521739153,
-"first": 25379,
+"at": 1057.5108695652195,
+"first": 25368,
 "frames": 260
 },
 {
@@ -926,26 +926,26 @@
 "set": "safa",
 "scene": "makkah",
 "shot": 19,
-"at": 1067.776086956524,
-"first": 25615,
-"frames": 224
+"at": 1067.3413043478283,
+"first": 25604,
+"frames": 225
 },
 {
 "line": "If I told you",
 "set": "safa",
 "scene": "makkah",
 "shot": 20,
-"at": 1076.1326086956544,
-"first": 25815,
-"frames": 246
+"at": 1075.6978260869587,
+"first": 25805,
+"frames": 245
 },
 {
 "line": "And they say: yes",
 "set": "safa",
 "scene": "makkah",
 "shot": 21,
-"at": 1085.3586956521763,
-"first": 26037,
+"at": 1084.9239130434805,
+"first": 26026,
 "frames": 425
 },
 {
@@ -953,8 +953,8 @@
 "set": "safa",
 "scene": "makkah",
 "shot": 22,
-"at": 1102.071739130437,
-"first": 26438,
+"at": 1101.6369565217412,
+"first": 26427,
 "frames": 289
 },
 {
@@ -962,8 +962,8 @@
 "set": "safa",
 "scene": "makkah",
 "shot": 23,
-"at": 1113.121739130437,
-"first": 26703,
+"at": 1112.6869565217412,
+"first": 26692,
 "frames": 407
 },
 {
@@ -971,35 +971,35 @@
 "set": "house",
 "scene": "house",
 "shot": 23,
-"at": 1129.071739130437,
-"first": 27086,
-"frames": 295
+"at": 1128.6369565217412,
+"first": 27075,
+"frames": 296
 },
 {
 "line": "He did not stop",
 "set": "climb",
 "scene": "hira",
 "shot": 8,
-"at": 1140.3869565217412,
-"first": 27357,
-"frames": 388
+"at": 1139.9521739130455,
+"first": 27347,
+"frames": 387
 },
 {
 "line": "That cave is still",
 "set": "cave",
 "scene": "hira",
 "shot": 10,
-"at": 1155.5304347826109,
-"first": 27721,
-"frames": 295
+"at": 1155.0956521739151,
+"first": 27710,
+"frames": 296
 },
 {
 "line": "But think about what",
 "set": "inside",
 "scene": "hira",
 "shot": 19,
-"at": 1166.8456521739151,
-"first": 27992,
+"at": 1166.4108695652194,
+"first": 27982,
 "frames": 116
 },
 {
@@ -1007,17 +1007,17 @@
 "set": "sky",
 "scene": "above",
 "shot": 8,
-"at": 1170.6739130434803,
-"first": 28084,
-"frames": 135
+"at": 1170.2391304347846,
+"first": 28074,
+"frames": 134
 },
 {
 "line": "a child is learning",
 "set": "slate",
 "scene": "objects",
 "shot": 13,
-"at": 1175.2869565217413,
-"first": 28195,
+"at": 1174.8521739130456,
+"first": 28184,
 "frames": 95
 },
 {
@@ -1025,8 +1025,8 @@
 "set": "house",
 "scene": "house",
 "shot": 24,
-"at": 1178.2456521739152,
-"first": 28266,
+"at": 1177.8108695652195,
+"first": 28255,
 "frames": 137
 },
 {
@@ -1034,53 +1034,53 @@
 "set": "earth",
 "scene": "above",
 "shot": 13,
-"at": 1182.9434782608716,
-"first": 28379,
-"frames": 266
+"at": 1182.508695652176,
+"first": 28368,
+"frames": 267
 },
 {
 "line": "It was in this month",
 "set": "sky",
 "scene": "above",
 "shot": 9,
-"at": 1193.0391304347847,
-"first": 28621,
-"frames": 164
+"at": 1192.604347826089,
+"first": 28611,
+"frames": 163
 },
 {
 "line": "@verse 2:185",
 "set": "sky",
 "scene": "above",
 "shot": 10,
-"at": 1198.871739130437,
-"first": 28761,
-"frames": 379
+"at": 1198.4369565217412,
+"first": 28750,
+"frames": 380
 },
 {
 "line": "So here is what",
 "set": "inside",
 "scene": "hira",
 "shot": 20,
-"at": 1213.671739130437,
-"first": 29116,
-"frames": 373
+"at": 1213.2369565217411,
+"first": 29106,
+"frames": 372
 },
 {
 "line": "Be honest, when",
 "set": "mountain",
 "scene": "hira",
 "shot": 2,
-"at": 1228.200000000002,
-"first": 29465,
-"frames": 176
+"at": 1227.7652173913064,
+"first": 29454,
+"frames": 177
 },
 {
 "line": "And find a quiet",
 "set": "cave",
 "scene": "hira",
 "shot": 11,
-"at": 1234.5521739130456,
-"first": 29617,
+"at": 1234.11739130435,
+"first": 29607,
 "frames": 256
 },
 {
@@ -1088,27 +1088,27 @@
 "set": "slate",
 "scene": "objects",
 "shot": 14,
-"at": 1244.213043478263,
-"first": 29849,
-"frames": 225
+"at": 1243.7782608695672,
+"first": 29839,
+"frames": 224
 },
 {
 "line": "Turn the light",
 "set": "inside",
 "scene": "hira",
 "shot": 21,
-"at": 1252.5695652173933,
-"first": 30050,
-"frames": 84
+"at": 1252.1347826086976,
+"first": 30039,
+"frames": 85
 },
 {
 "line": "And read.",
 "set": "black",
 "scene": null,
 "shot": null,
-"at": 1255.0934782608715,
-"first": 30110,
-"frames": 186
+"at": 1254.6586956521758,
+"first": 30100,
+"frames": 185
 }
 ],
 "words": [
@@ -2381,744 +2381,744 @@
 },
 {
 "kind": "line",
-"text": "Her name was Khadijah.",
-"sub": "اسمها خديجة.",
+"text": "Remember her name.",
+"sub": "تذكّر اسمها: خديجة.",
 "at": 784.178,
-"secs": 2.089
+"secs": 1.654
 },
 {
 "kind": "line",
 "text": "The first person on earth to believe him was a woman.",
 "sub": "أول من آمن به على وجه الأرض امرأة.",
-"at": 786.267,
+"at": 785.833,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "She takes him to her cousin.",
 "sub": "ثم أخذته إلى ابن عمّها.",
-"at": 792.1,
+"at": 791.665,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "He is very old, and he is blind.",
 "sub": "شيخ كبير قد عمي.",
-"at": 795.059,
+"at": 794.624,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "He is a Christian, who has spent his life copying the old scriptures.",
 "sub": "وكان نصرانيًّا يكتب من الإنجيل.",
-"at": 798.887,
+"at": 798.452,
 "secs": 6.002
 },
 {
 "kind": "line",
 "text": "He listens to the whole story. Then he says:",
 "sub": "سمع القصة كلها، ثم قال:",
-"at": 804.889,
+"at": 804.454,
 "secs": 4.263
 },
 {
 "kind": "line",
 "text": "this is the same one that God sent to Moses.",
 "sub": "هذا الناموس الذي أنزل الله على موسى.",
-"at": 809.152,
+"at": 808.717,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "I wish I were young.",
 "sub": "يا ليتني فيها جذع.",
-"at": 813.85,
+"at": 813.415,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "I wish I could be alive when your people drive you out.",
 "sub": "ليتني أكون حيًّا إذ يخرجك قومك.",
-"at": 816.374,
+"at": 815.939,
 "secs": 5.567
 },
 {
 "kind": "line",
 "text": "They will drive me out?",
 "sub": "قال: أومخرجيّ هم؟",
-"at": 822.641,
+"at": 822.207,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "Me, the one they trust with their gold?",
 "sub": "وهو الذي يأتمنونه على أموالهم.",
-"at": 825.165,
+"at": 824.73,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "And the old man says:",
 "sub": "قال الشيخ:",
-"at": 829.693,
+"at": 829.259,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "nobody has ever brought what you bring,",
 "sub": "لم يأتِ رجل قط بمثل ما جئت به",
-"at": 832.217,
+"at": 831.783,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "without people turning against him.",
 "sub": "إلا عودي.",
-"at": 835.611,
+"at": 835.176,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "If I live to see that day, I will help you with all I have.",
 "sub": "وإن يدركني يومك أنصرك نصرًا مؤزّرًا.",
-"at": 838.135,
+"at": 837.7,
 "secs": 6.872
 },
 {
 "kind": "line",
 "text": "A short time later, he died.",
 "sub": "ثم لم يلبث أن توفّي.",
-"at": 845.707,
+"at": 845.272,
 "secs": 2.959
 },
 {
 "kind": "chapter",
 "text": "The silence",
 "sub": "",
-"at": 849.365,
+"at": 848.93,
 "secs": 3.5
 },
 {
 "kind": "line",
 "text": "And then, nothing.",
 "sub": "ثم، لا شيء.",
-"at": 852.865,
+"at": 852.43,
 "secs": 1.654
 },
 {
 "kind": "line",
 "text": "No angel. No voice.",
 "sub": "لا مَلَك، ولا صوت.",
-"at": 854.52,
+"at": 854.085,
 "secs": 2.089
 },
 {
 "kind": "line",
 "text": "Days. Then more days.",
 "sub": "أيام، ثم أيام أخرى.",
-"at": 856.609,
+"at": 856.174,
 "secs": 2.089
 },
 {
 "kind": "line",
 "text": "People don't talk about this part.",
 "sub": "قليل من يتحدّث عن هذا الجزء.",
-"at": 859.398,
+"at": 858.963,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "The greatest thing in the world has just happened to him.",
 "sub": "لقد حدث له أعظم شيء في الدنيا.",
-"at": 862.357,
+"at": 861.922,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "And then heaven goes quiet.",
 "sub": "ثم سكتت السماء.",
-"at": 867.489,
+"at": 867.054,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "He walks the hills. He looks up. He waits.",
 "sub": "يمشي بين الجبال، وينظر إلى السماء، وينتظر.",
-"at": 870.713,
+"at": 870.278,
 "secs": 4.263
 },
 {
 "kind": "line",
 "text": "Then, one day, he is walking, and he hears a voice from the sky.",
 "sub": "ثم بينما هو يمشي، سمع صوتًا من السماء.",
-"at": 875.676,
+"at": 875.241,
 "secs": 6.437
 },
 {
 "kind": "line",
 "text": "He looks up. It is the same angel,",
 "sub": "فرفع بصره، فإذا المَلَك الذي جاءه بحراء،",
-"at": 882.113,
+"at": 881.678,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "filling the space between the earth and the sky.",
 "sub": "بين السماء والأرض.",
-"at": 885.941,
+"at": 885.507,
 "secs": 4.263
 },
 {
 "kind": "line",
 "text": "And he goes home, and says again: wrap me up.",
 "sub": "فرجع إلى أهله وقال: زمّلوني.",
-"at": 890.204,
+"at": 889.77,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "But this time, he may not stay under the blanket.",
 "sub": "لكن هذه المرة، لن يبقى تحت الغطاء.",
-"at": 895.602,
+"at": 895.167,
 "secs": 4.698
 },
 {
 "kind": "verse",
 "text": "@verse 74:1-5",
 "sub": "74:1-5",
-"at": 901.0,
+"at": 900.565,
 "secs": 13.4
 },
 {
 "kind": "line",
 "text": "Stand up. And warn them.",
 "sub": "قم فأنذر.",
-"at": 915.1,
+"at": 914.665,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "The first word had been: read.",
 "sub": "كانت الكلمة الأولى: اقرأ.",
-"at": 918.324,
+"at": 917.889,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "Now comes the second: stand up.",
 "sub": "ثم جاءت: قم.",
-"at": 921.283,
+"at": 920.848,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "First you learn. Then you get up, and you do something about it.",
 "sub": "تتعلّم أولًا، ثم تقوم فتعمل.",
-"at": 924.241,
+"at": 923.807,
 "secs": 6.002
 },
 {
 "kind": "line",
 "text": "And there was another time of silence,",
 "sub": "ثم فتر الوحي مرة أخرى،",
-"at": 930.943,
+"at": 930.509,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "and people began to laugh at him.",
 "sub": "فسخر منه بعض الناس.",
-"at": 934.337,
+"at": 933.902,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "A woman said: your Lord has left you.",
 "sub": "وقالت امرأة: ما أرى ربك إلا قد تركك.",
-"at": 937.73,
+"at": 937.296,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "Have you ever thought that, late at night?",
 "sub": "هل خطر لك هذا يومًا في آخر الليل؟",
-"at": 941.559,
+"at": 941.124,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "That God has left you?",
 "sub": "أن الله قد تركك؟",
-"at": 945.387,
+"at": 944.952,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "This is the answer that came down.",
 "sub": "هذا هو الجواب الذي نزل.",
-"at": 948.611,
+"at": 948.176,
 "secs": 3.393
 },
 {
 "kind": "verse",
 "text": "@verse 93:1-5",
 "sub": "93:1-5",
-"at": 952.704,
+"at": 952.27,
 "secs": 24.2
 },
 {
 "kind": "line",
 "text": "Your Lord has not left you.",
 "sub": "ما ودّعك ربك وما قلى.",
-"at": 977.604,
+"at": 977.17,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "Did He not find you an orphan, and give you a home?",
 "sub": "ألم يجدك يتيمًا فآوى؟",
-"at": 980.563,
+"at": 980.128,
 "secs": 5.567
 },
 {
 "kind": "line",
 "text": "Did He not find you lost, and show you the way?",
 "sub": "ووجدك ضالًّا فهدى؟",
-"at": 986.13,
+"at": 985.696,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "Did He not find you poor, and give you enough?",
 "sub": "ووجدك عائلًا فأغنى؟",
-"at": 991.263,
+"at": 990.828,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "So now, do the same for them.",
 "sub": "فالآن، افعل مثل ذلك مع الناس.",
-"at": 996.661,
+"at": 996.226,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "As for the orphan, do not push him down.",
 "sub": "فأما اليتيم فلا تقهر.",
-"at": 1000.054,
+"at": 999.62,
 "secs": 4.263
 },
 {
 "kind": "line",
 "text": "As for the one who asks, do not send him away.",
 "sub": "وأما السائل فلا تنهر.",
-"at": 1004.317,
+"at": 1003.883,
 "secs": 5.133
 },
 {
 "kind": "chapter",
 "text": "Seven people",
 "sub": "",
-"at": 1010.15,
+"at": 1009.715,
 "secs": 3.5
 },
 {
 "kind": "line",
 "text": "It starts very small.",
 "sub": "بدأ الأمر صغيرًا جدًّا.",
-"at": 1013.65,
+"at": 1013.215,
 "secs": 2.089
 },
 {
 "kind": "line",
 "text": "A wife.",
 "sub": "زوجة.",
-"at": 1015.739,
+"at": 1015.304,
 "secs": 1.22
 },
 {
 "kind": "line",
 "text": "A boy of about ten, who lives in their house.",
 "sub": "وصبيّ في نحو العاشرة يعيش في بيتهما.",
-"at": 1016.959,
+"at": 1016.524,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "A young man, who had once been a slave, and was now like a son to them.",
 "sub": "وشابّ كان عبدًا، فصار عندهما كالابن.",
-"at": 1021.657,
+"at": 1021.222,
 "secs": 7.741
 },
 {
 "kind": "line",
 "text": "And one friend, a merchant, who did not even stop to think.",
 "sub": "وصديق تاجر، لم يتردّد لحظة.",
-"at": 1029.398,
+"at": 1028.963,
 "secs": 5.567
 },
 {
 "kind": "line",
 "text": "They pray in secret, in the valleys outside the town.",
 "sub": "يصلّون سرًّا في الشعاب خارج مكة.",
-"at": 1035.665,
+"at": 1035.23,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "For three years, it goes from heart to heart, in whispers.",
 "sub": "ثلاث سنوات، من قلب إلى قلب، همسًا.",
-"at": 1040.363,
+"at": 1039.928,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "A blacksmith. A mother. A man who owns nothing, not even himself.",
 "sub": "حدّاد، وأمّ، ورجل لا يملك شيئًا، ولا حتى نفسه.",
-"at": 1045.496,
+"at": 1045.061,
 "secs": 5.567
 },
 {
 "kind": "line",
 "text": "Look who comes first, when the light arrives.",
 "sub": "انظر من يأتي أولًا حين يصل النور.",
-"at": 1051.763,
+"at": 1051.328,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "Not the kings.",
 "sub": "ليسوا الملوك.",
-"at": 1055.591,
+"at": 1055.157,
 "secs": 1.654
 },
 {
 "kind": "line",
 "text": "And then one morning, he climbs a small hill, next to the house of Abraham.",
 "sub": "ثم في صباح، صعد على الصفا، قرب الكعبة.",
-"at": 1057.946,
+"at": 1057.511,
 "secs": 6.872
 },
 {
 "kind": "line",
 "text": "And he calls out to everyone.",
 "sub": "ونادى الناس جميعًا.",
-"at": 1064.817,
+"at": 1064.383,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "They come. Of course they come. It is the trustworthy one.",
 "sub": "فاجتمعوا. وكيف لا، وهو الأمين.",
-"at": 1067.776,
+"at": 1067.341,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "He asks them a question.",
 "sub": "فسألهم سؤالًا.",
-"at": 1073.609,
+"at": 1073.174,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "If I told you there is an army behind this mountain,",
 "sub": "أرأيتم لو أخبرتكم أن خيلًا خلف هذا الجبل",
-"at": 1076.133,
+"at": 1075.698,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "coming for you, would you believe me?",
 "sub": "تريد أن تغير عليكم، أكنتم مصدّقيّ؟",
-"at": 1081.265,
+"at": 1080.83,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "And they say: yes.",
 "sub": "قالوا: نعم.",
-"at": 1085.359,
+"at": 1084.924,
 "secs": 2.089
 },
 {
 "kind": "line",
 "text": "We have never heard you tell a lie.",
 "sub": "ما جرّبنا عليك إلا صدقًا.",
-"at": 1087.448,
+"at": 1087.013,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "Then I am telling you, he says, about something greater.",
 "sub": "قال: فإني نذير لكم بين يدي عذاب شديد.",
-"at": 1091.976,
+"at": 1091.541,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "Turn to the One God, before it is too late.",
 "sub": "فدعاهم إلى الله الواحد.",
-"at": 1096.674,
+"at": 1096.239,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "It is very quiet on that hill.",
 "sub": "ساد الصمت على الصفا.",
-"at": 1102.072,
+"at": 1101.637,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "Then his own uncle shouts:",
 "sub": "ثم صاح عمّه أبو لهب:",
-"at": 1105.465,
+"at": 1105.03,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "may you be ruined! Is this why you called us here?",
 "sub": "تبًّا لك! ألهذا جمعتنا؟",
-"at": 1107.989,
+"at": 1107.554,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "And they turn their backs, and walk away.",
 "sub": "وانصرفوا عنه.",
-"at": 1113.122,
+"at": 1112.687,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "A minute ago, he was the most trusted man in Makkah.",
 "sub": "قبل لحظة، كان أصدق الناس عندهم.",
-"at": 1117.65,
+"at": 1117.215,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "What changed? Not him.",
 "sub": "فما الذي تغيّر؟ ليس هو.",
-"at": 1122.783,
+"at": 1122.348,
 "secs": 2.089
 },
 {
 "kind": "chapter",
 "text": "What came out of the cave",
 "sub": "",
-"at": 1125.572,
+"at": 1125.137,
 "secs": 3.5
 },
 {
 "kind": "line",
 "text": "He could have kept quiet.",
 "sub": "كان يستطيع أن يسكت.",
-"at": 1129.072,
+"at": 1128.637,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "They offered him money. They offered to make him king.",
 "sub": "عرضوا عليه المال، وعرضوا عليه الملك.",
-"at": 1131.596,
+"at": 1131.161,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "All he had to do was stop.",
 "sub": "وكل ما عليه أن يتوقّف.",
-"at": 1136.293,
+"at": 1135.859,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "He did not stop.",
 "sub": "لم يتوقّف.",
-"at": 1140.387,
+"at": 1139.952,
 "secs": 2.089
 },
 {
 "kind": "line",
 "text": "Not when they laughed. Not when they threw dirt on him.",
 "sub": "لا حين سخروا منه، ولا حين آذوه.",
-"at": 1142.476,
+"at": 1142.041,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "Not when they came for his friends.",
 "sub": "ولا حين عذّبوا أصحابه.",
-"at": 1147.609,
+"at": 1147.174,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "For twenty three years, the words kept coming.",
 "sub": "ثلاثًا وعشرين سنة، والوحي ينزل.",
-"at": 1151.002,
+"at": 1150.567,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "That cave is still there.",
 "sub": "ما زال ذلك الغار هناك.",
-"at": 1155.53,
+"at": 1155.096,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "There is no gold in it. No throne.",
 "sub": "لا ذهب فيه، ولا عرش.",
-"at": 1158.054,
+"at": 1157.62,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "It is only a small space between some stones.",
 "sub": "مجرّد فراغ صغير بين الصخور.",
-"at": 1161.883,
+"at": 1161.448,
 "secs": 4.263
 },
 {
 "kind": "line",
 "text": "But think about what came out of it.",
 "sub": "لكن فكّر فيما خرج منه.",
-"at": 1166.846,
+"at": 1166.411,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "A word.",
 "sub": "كلمة.",
-"at": 1170.674,
+"at": 1170.239,
 "secs": 1.22
 },
 {
 "kind": "line",
 "text": "And because of that word, tonight, somewhere,",
 "sub": "وبسبب تلك الكلمة، الليلة، في مكان ما،",
-"at": 1171.893,
+"at": 1171.459,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "a child is learning a letter.",
 "sub": "طفل يتعلّم حرفًا.",
-"at": 1175.287,
+"at": 1174.852,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "A mother is whispering a verse over a sick baby.",
 "sub": "وأمّ تهمس بآية على رضيعها المريض.",
-"at": 1178.246,
+"at": 1177.811,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "And millions of people are standing shoulder to shoulder in the dark,",
 "sub": "والملايين واقفون كتفًا إلى كتف في الليل،",
-"at": 1182.943,
+"at": 1182.509,
 "secs": 5.567
 },
 {
 "kind": "line",
 "text": "to hear the same words that he heard.",
 "sub": "يسمعون الكلمات نفسها التي سمعها.",
-"at": 1188.511,
+"at": 1188.076,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "It was in this month. On a night like this one.",
 "sub": "كان ذلك في هذا الشهر، في ليلة كهذه.",
-"at": 1193.039,
+"at": 1192.604,
 "secs": 5.133
 },
 {
 "kind": "verse",
 "text": "@verse 2:185",
 "sub": "2:185",
-"at": 1198.872,
+"at": 1198.437,
 "secs": 14.1
 },
 {
 "kind": "line",
 "text": "So here is what the cave can teach you.",
 "sub": "فهذا ما يعلّمك إياه الغار.",
-"at": 1213.672,
+"at": 1213.237,
 "secs": 4.263
 },
 {
 "kind": "line",
 "text": "You do not have to be ready. He was not ready.",
 "sub": "لا يلزم أن تكون مستعدًّا لكل شيء.",
-"at": 1217.935,
+"at": 1217.5,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "You do not have to be loud, or rich, or known.",
 "sub": "ولا أن تكون غنيًّا، ولا مشهورًا.",
-"at": 1223.067,
+"at": 1222.633,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "Be honest, when nobody is checking.",
 "sub": "كن صادقًا حين لا يراقبك أحد.",
-"at": 1228.2,
+"at": 1227.765,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "Be kind, when nobody will thank you.",
 "sub": "وكن رحيمًا حين لا يشكرك أحد.",
-"at": 1231.159,
+"at": 1230.724,
 "secs": 3.393
 },
 {
 "kind": "line",
 "text": "And find a quiet place, now and then,",
 "sub": "وابحث عن مكان هادئ من حين إلى حين،",
-"at": 1234.552,
+"at": 1234.117,
 "secs": 3.828
 },
 {
 "kind": "line",
 "text": "where it is only you, and the One who made you.",
 "sub": "ليس فيه إلا أنت، والذي خلقك.",
-"at": 1238.38,
+"at": 1237.946,
 "secs": 5.133
 },
 {
 "kind": "line",
 "text": "You are holding a book that began with one word.",
 "sub": "أنت تملك كتابًا بدأ بكلمة واحدة.",
-"at": 1244.213,
+"at": 1243.778,
 "secs": 4.698
 },
 {
 "kind": "line",
 "text": "You know what the word is.",
 "sub": "وأنت تعرف ما هي.",
-"at": 1248.911,
+"at": 1248.476,
 "secs": 2.959
 },
 {
 "kind": "line",
 "text": "Turn the light back on.",
 "sub": "أعد إشعال النور.",
-"at": 1252.57,
+"at": 1252.135,
 "secs": 2.524
 },
 {
 "kind": "line",
 "text": "And read.",
 "sub": "واقرأ.",
-"at": 1255.093,
+"at": 1254.659,
 "secs": 1.22
 }
 ]
