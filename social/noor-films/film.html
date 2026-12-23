@@ -36,6 +36,10 @@
 /* asked: a loud question on gold, one picture */
 #s.asked{background:#EDAD33;color:#23260f}.asked #win{inset:930px 48px 250px;border-radius:64px}.asked #cap{top:232px;height:650px;padding:0 60px;display:flex;flex-direction:column;justify-content:center;font:800 116px/.98 'Bricolage Grotesque';letter-spacing:-.05em}.asked .ar{font:700 52px/1.5 Alexandria;margin-top:34px;letter-spacing:0;color:#4C4310}
 .asked .gold{color:#8F3412}.asked #tag{top:112px;left:0;right:0;justify-content:center;font:750 44px 'Bricolage Grotesque';letter-spacing:-.02em}.asked #tag span{background:#353914;color:#F8F2E5;border-radius:40px;padding:12px 34px 16px}
+/* verse: the words of Allah, nothing beside them */
+.verse #shade{background:radial-gradient(90% 46% at 50% 42%,#10130cb8,#10130c78 60%,#10130c30),linear-gradient(#0000 60%,#10130ca0)}.verse #cap{display:none}
+#q{left:0;right:0;top:250px;height:1180px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff}#q .a{direction:rtl;font-family:AQ;line-height:1.95;padding:0 74px;text-shadow:0 0 50px #EDAD3355,0 2px 16px #000a;text-wrap:balance}#q .e{height:300px;margin-top:34px;padding:0 96px;font:500 56px/1.28 Newsreader;text-wrap:balance;text-shadow:0 2px 20px #000c,0 1px 4px #0009}#q .r{font:600 40px Newsreader;color:#F6BE4A;margin-top:26px;text-shadow:0 2px 14px #000c}
+#qf{left:0;right:0;bottom:420px;display:flex;flex-direction:column;align-items:center;gap:22px;font:500 36px Newsreader;color:#F8F2E5;text-shadow:0 2px 14px #000c}#qf img{height:74px}#qf i{display:block;width:300px;height:5px;border-radius:9px;background:#fff4;overflow:hidden}#qf i b{display:block;height:100%;background:#EDAD33}
 /* names: the Name over a wide land */
 .names #cap{bottom:480px;padding:0 84px;font:400 80px/1.2 'Young Serif';letter-spacing:-.015em;text-shadow:0 0 40px #14160acc,0 2px 14px #14160acc}.names .ar{font:600 52px/1.6 'Noto Naskh Arabic';margin-top:22px;letter-spacing:0}
 .names #shade{background:linear-gradient(#14160a66,#0000 28%,#0000 42%,#14160ab8 74%,#14160a66)}.names #tag{top:128px;left:0;right:0;justify-content:center;font:400 44px 'Young Serif'}
@@ -88,7 +92,8 @@ async function init(f,still){F=f;K=f.layout;[W,H]=f.size;const s=$('#s');s.class
  for(const n of new Set(f.scenes.map(x=>x.img))){const i=await load(`${f.art||'../noor-art/pics'}/${n}.webp`),d=await load(`${f.art||'../noor-art/pics'}/${n}.depth.webp`);
   const c=document.createElement('canvas');c.width=d.width/2;c.height=d.height/2;const x=c.getContext('2d');x.filter='blur(2px)';x.drawImage(d,0,0,c.width,c.height);tex[n]=[T2(i),T2(c),i.width,i.height]}
  const L=[['cave','High'],['x','x']];for(const x of ['Young Serif','Bricolage Grotesque','Newsreader'])await document.fonts.load('700 40px "'+x+'"','Aa');for(const x of['Alexandria','Lalezar','Noto Naskh Arabic','AQ'])await document.fonts.load('600 40px "'+x+'"','ابت');
- tag();window.ready=1}
+ tag();if(K=='verse'){const q=f.q,d=document.createElement('div');d.id='q';d.innerHTML=`<div class="a">${q.ar}</div><div class="r">${q.ref}</div><div class="e"></div>`;s.append(d);const e=document.createElement('div');e.id='qf';e.innerHTML=`<i><b></b></i><span>Recited by ${q.who}</span><img src="brand/horizontal-reverse.svg">`;s.append(e);let z=136;const A=d.firstChild;A.style.fontSize=z+'px';while(A.offsetHeight>740&&z>44)A.style.fontSize=(z-=3)+'px'}
+ window.ready=1}
 const FXS={still:[.25,.35,0,0,0,0,0,0],stars:[.35,.3,1.3,0,.0,0,0,0],lamp:[.15,.8,.6,0,1,0,0,0],dusty:[.7,1,0,0,0,0,.7,0],sea:[.35,.4,0,.52,0,0,.6,0],cold:[.5,.25,0,0,0,0,0,0],rain:[.4,.1,0,0,0,.8,0,0],fire:[.2,1.4,0,0,.8,0,0,1.6],light:[.7,1.6,0,0,0,0,.9,1.2],sun:[.45,.9,0,0,0,0,1,0]};
 function cam(s,t){const k=cl((t-s.t0)/(s.t1-s.t0)),e=k*.8+.2*sm(0,1,k),m=s.cam||'in',a=s.amt||1,x=e-.5;
  return m=='in'?[.008*a*x,.01*a*x,1.05+.13*a*e,1]:m=='out'?[-.008*a*x,0,1.2-.13*a*e,1]:m=='left'?[-.075*a*x,.006,1.1+.03*e,1]:m=='right'?[.075*a*x,.006,1.1+.03*e,1]:m=='up'?[0,.07*a*x,1.1+.03*e,1]:[0,-.07*a*x,1.1+.03*e,1]}
@@ -102,6 +107,7 @@ function frame(t){
  gl.viewport(0,0,ww,wh);gl.uniform2f(U.R,ww,wh);gl.uniform1f(U.T,t+20);gl.uniform1f(U.mixv,m);
  const wt=F.warm??0,cold=K=='culture'?1-sm(wt-.3,wt+1.2,t):K=='thumbcold'?.75:0;gl.uniform1f(U.cold,cold);
  const v=F.verse,vk=v?sm(v.t0-.2,v.t0+.7,t)*(1-sm(v.t1-.5,v.t1,t)):0,e0=F.end;gl.uniform1f(U.ex,(K=='cave'?sm(0,2.2,t):1)*(1-.5*vk));gl.drawArrays(gl.TRIANGLES,0,3);
+ if(K=='verse'){const L=F.lines.find(l=>t<l.t1)||F.lines.at(-1),e=$('#q .e'),k=L.t0?sm(L.t0-.05,L.t0+.4,t):1;if(e.textContent!=L.a)e.textContent=L.a;e.style.opacity=k*(L===F.lines.at(-1)?1:1-sm(L.t1-.3,L.t1-.05,t));$('#qf b').style.width=100*cl((t-F.q.from)/(F.q.to-F.q.from))+'%';gl.finish();return}
  // captions
  const c=$('#cap');const sh=H>W;let L=F.lines.find((l,i)=>t>=(sh&&!i?-1:l.t0-.1)&&t<l.t1);const w0=L&&sh&&L===F.lines[0]?L.w.map(()=>-9):L&&L.w;
  if(L){const o=1-sm(L.t1-.16,L.t1,t),ar=w0===L.w?out((t-L.t0-.15)/.6):1;if(K=='kalima')c.innerHTML=words(L.a,w0,t,L.hl)+`<span class="sub" style="opacity:${ar}">${esc(L.b)}</span>`;else c.innerHTML=`<span class="en">${words(L.a,w0,t,L.hl)}</span>`+(L.b?`<span class="ar" style="opacity:${ar}">${esc(L.b)}</span>`:'');c.style.opacity=o}else c.innerHTML='';

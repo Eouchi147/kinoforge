@@ -1,0 +1,127 @@
+{
+ "style": "Soft gouache storybook painting, smooth gradients, clean rounded shapes, warm light.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "cfg": 1.4,
+ "per": 1,
+ "items": {
+  "v-seanight": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A calm endless dark blue sea at night under a wide sky full of stars, soft silver path of light on gentle waves, distant faint hills.",
+   "neg": "boat, buildings, sun, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-shore": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Gentle turquoise waves on a wide empty beach at sunrise, soft rocks, pink and gold sky, mist far away.",
+   "neg": "boat, buildings, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-rain": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Soft rain falling over green hills and a dry valley turning green, grey blue clouds opening to warm light, wet grass and small flowers in front.",
+   "neg": "buildings, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-falls": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A tall clear waterfall between green cliffs falling into a calm pool, ferns, mist with soft golden sunbeams.",
+   "neg": "buildings, bridge, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-garden": {
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A lush peaceful garden with a clear stream, fruit trees heavy with fruit, flowers of many colours, soft golden light, empty.",
+   "neg": "buildings, fountain, statue, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-orchard": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Rows of pomegranate and fig trees full of ripe fruit on a green hillside, warm late sunlight, blue mountains behind.",
+   "neg": "buildings, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-stars": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "An immense clear night sky with the milky way above quiet dark mountains, thousands of small stars, a warm thin glow on the horizon.",
+   "neg": "buildings, sun, moon, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-peaks": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "High mountain peaks above a sea of soft clouds at sunrise, warm light on the rock, deep blue shadows, very wide and still.",
+   "neg": "buildings, snow village, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-arch": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A quiet empty stone courtyard at dusk seen through one simple pointed arch, a brass lantern glowing, a small pool with reflections.",
+   "neg": "statue, dome, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-dawn": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "First light over a wide misty green valley with a winding river, layered hills, golden and pale blue sky, birdless and calm.",
+   "neg": "buildings, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-ray": {
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Wide beams of soft golden sunlight breaking through big calm clouds over a quiet open plain, luminous air.",
+   "neg": "buildings, cross, church, moon face, animal, ",
+   "seed": 5
+  },
+  "v-dunes": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Endless smooth golden sand dunes with soft ripples and long shadows at sunrise, clear pale sky.",
+   "neg": "buildings, tent, cross, church, moon face, animal, ",
+   "seed": 5
+  }
+ }
+}
