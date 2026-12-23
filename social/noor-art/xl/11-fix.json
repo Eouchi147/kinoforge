@@ -1,0 +1,104 @@
+{
+ "style": "Soft gouache storybook painting, smooth gradients, clean rounded shapes, warm light.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "cfg": 1.4,
+ "per": 1,
+ "items": {
+  "kb-day": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A vast flat empty floor of polished white marble stretching far to a low horizon, faint reflections, soft desert mountains far away, huge sunrise sky with golden clouds.",
+   "neg": "buildings, tower, dome, tree, pool, water, box, boat, , ",
+   "seed": 5
+  },
+  "kb-night": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A vast flat empty floor of polished white marble at night stretching far to a low horizon, warm reflections of lamplight, dark mountains far away, deep blue starry sky.",
+   "neg": "buildings, tower, dome, tree, pool, water, box, boat, moon, sun, ",
+   "seed": 5
+  },
+  "kb-valley": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A bare flat sandy valley floor between steep rocky desert mountains, completely empty, warm early morning light, clear sky.",
+   "neg": "buildings, tower, dome, tree, pool, water, box, boat, house, village, ",
+   "seed": 9
+  },
+  "e-door": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "Close view of one old weathered blue wooden door with an iron nail, filling the picture, dark night, one warm side light, rough wood grain, uneasy mood.",
+   "neg": "lamp, bulb, window, handle, moon, ",
+   "seed": 5
+  },
+  "f-dress": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One long white wedding veil hangs from a hook on a closed dark wooden door in a dim blue room, rain light from the side, petals on the floor, lonely.",
+   "neg": "dress, bride, chair, ghost, body, window, ",
+   "seed": 5
+  },
+  "c-light": {
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Looking up from inside a narrow rocky mountain cave to its bright opening, soft overwhelming white and gold light pours in, floating golden dust, rough brown rock walls.",
+   "neg": "boulder, round stone, tomb, table, book, building, arch, furniture, ",
+   "seed": 40,
+   "size": [
+    1344,
+    768
+   ]
+  },
+  "j-book": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One large closed ancient book with plain dark green leather and gold corners resting on an open carved wooden folding book stand, seen from the front, warm candle glow behind it, dark blue room.",
+   "neg": "bulb, stack of books, candle on book, letters, open pages, ",
+   "seed": 21
+  },
+  "f-kitchen": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A quiet modern kitchen in the afternoon with nobody inside, fridge slightly open with light inside, a tap, a glass by the sink.",
+   "neg": "bottle, wine, cross, ",
+   "seed": 12
+  },
+  "c-caravan": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A long camel caravan carrying packs crosses golden sand dunes toward rocky mountains, seen from far away, long shadows, dusty glowing air.",
+   "neg": "riders, buildings, ",
+   "seed": 12
+  }
+ }
+}
