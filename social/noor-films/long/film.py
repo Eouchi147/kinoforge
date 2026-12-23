@@ -1,0 +1,79 @@
+"""A long film from its shot plan: plan → shoot (key pictures and the frames between them, on many machines) → finish (cross-fades, words, sound).
+film.py plan film-cave                          writes film-cave.film.json: every shot, its scene, its first frame and length; every line, verse and chapter with its time
+film.py shoot film-cave <shard> <of> <w> <h> <out> [every n-th shot only: one still each]
+Times come from voice/<film>.json (real seconds of each spoken line) when it is there, else from the word count."""
+import bisect, importlib.util, json, math, os, re, subprocess, sys, time
+import numpy as np
+H = os.path.dirname(os.path.abspath(__file__)); D3 = os.path.join(H, '..', '..', 'noor-3d'); FPS, K, FADE = 24, 12, 24  # one second of cross-fade between two shots
+SRC = {'film-cave': 'ramadan1', 'film-road': 'ramadan2', 'film-badr': 'ramadan3', 'film-decree': 'ramadan4'}
+# which scene and which of its shots each set of the plan uses, in order
+SETS = {'film-cave': {'desert': ('desert', 0), 'tracks': ('desert', 4), 'road': ('desert', 6), 'caravan': ('desert', 8), 'hills': ('desert', 10), 'valley': ('makkah', 0), 'kaaba': ('makkah', 2), 'stone': ('makkah', 11), 'town': ('makkah', 14), 'safa': ('makkah', 18), 'house': ('house', 0), 'mountain': ('hira', 0), 'climb': ('hira', 3), 'cave': ('hira', 9), 'inside': ('hira', 12), 'light': ('hira', 22), 'morning': ('hira', 26), 'market': ('objects', 0), 'scroll': ('objects', 5), 'lamps': ('objects', 8), 'hands': ('objects', 12), 'slate': ('objects', 13), 'sky': ('above', 0), 'map': ('above', 11), 'earth': ('above', 13)}}
+def vsecs(v): return round(max(13., 5.5 + sum(len(e.split()) for _, e in v['ayahs']) * .36), 1)
+def lines(f):
+    """Everything that takes time, in order: (kind, text, subtitle, seconds)."""
+    V = json.load(open(f'{H}/verses-long.json')); p = f'{H}/voice/{f}.json'; R = json.load(open(p)) if os.path.exists(p) else {}; out = []; src = next(x for x in open(f'{H}/../scripts/src/{SRC[f]}.txt').read().split('=== ')[1:] if x.startswith(f + ' ')).split('\n')[1:]
+    for x in src:
+        x = x.strip()
+        if x.startswith('@verse'): r = x.split()[1]; out.append(('verse', x, r, vsecs(V[r]) if r in V else 22.))
+        elif x.startswith('#'): out.append(('chapter', x[1:].strip(), '', 3.5))
+        elif not x: out.append(('rest', '', '', .7))
+        elif x[0] != '@' and not x.startswith('src '): e, _, a = x.partition(' | '); out.append(('line', e, a, R[e] if e in R else len(e.split()) * 60 / 138 + .35))
+    while out and out[0][0] == 'rest': out.pop(0)
+    while out and out[-1][0] == 'rest': out.pop()
+    return out + [('rest', '', '', 6.)]
+def plan(f):
+    L = lines(f); T = [0.]
+    for x in L: T.append(T[-1] + x[3])
+    P = [[y.strip() for y in x.split(' | ')] for x in open(f'{H}/{f}.shots') if x.strip() and x[0] != '#']; S, i, used = [], 0, {}
+    for p in P:
+        j = next(j for j in range(i, len(L)) if L[j][1] and L[j][0] != 'chapter' and L[j][1].startswith(p[0])); at = T[j]
+        if S and L[j - 1][0] == 'chapter' or S and L[j - 1][0] == 'rest' and j > 1 and L[j - 2][0] == 'chapter': at = T[j]  # the chapter's name stands on the last picture of the one before
+        n = used[p[1]] = used.get(p[1], -1) + 1; m = SETS[f].get(p[1]); S.append(dict(line=p[0], set=p[1], scene=m and m[0], shot=m and m[1] + n, at=0. if not S else at)); i = j + 1
+    N = round(T[-1] * FPS)
+    for a, b in zip(S, S[1:] + [None]): s = max(0, round(a['at'] * FPS) - FADE // 2); e = min(N, round(b['at'] * FPS) + FADE // 2) if b else N; a['first'], a['frames'] = s, e - s
+    W = [dict(kind=k, text=t, sub=s, at=round(a, 3), secs=round(d, 3)) for (k, t, s, d), a in zip(L, T) if k != 'rest']; json.dump(dict(film=f, fps=FPS, frames=N, shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
+    for s in S:
+        if s['scene']: assert os.path.exists(f"{D3}/{s['scene']}/blender.py"), s
+    u = units(S); print(f'{N / FPS / 60:.1f} min, {len(S)} shots, {len(u)} pieces, {sum(x[4] for x in u)} key pictures; longest shots', sorted((round(s['frames'] / FPS), s['set'], s['line']) for s in S)[-5:])
+def units(S):
+    """Pieces of shots: about 12 key pictures each; the last key of one is the first of the next."""
+    U = []
+    for i, s in enumerate(S):
+        if not s['scene']: continue
+        n = s['frames']; k = max(1, math.ceil((n - 1) / (K * 12)))
+        for q in range(k): a = q * K * 12; b = min(n - 1, a + K * 12); U.append((s['scene'], i, a, b, math.ceil((b - a) / K) + 1, q))
+    return sorted(U, key=lambda x: (x[0], x[1], x[2]))
+def shoot(f, shard, of, w, h, out, still=0):
+    import bpy, OpenEXR, cv2
+    sys.path.insert(0, D3); import between
+    F = json.load(open(f'{H}/{f}.film.json')); S = F['shots']; os.makedirs(out, exist_ok=True); tmp = out + '/tmp'; os.makedirs(tmp, exist_ok=True)
+    U = [(s['scene'], i, s['frames'] // 2, s['frames'] // 2, 1, 0) for i, s in enumerate(S) if s['scene']] if still else units(S); U.sort(key=lambda x: (x[0], x[1], x[2])); t = np.cumsum([x[4] for x in U]); U = [x for x, c in zip(U, t) if int((c - 1) * of / t[-1]) == shard]; scene = None; print(len(U), 'pieces', sum(x[4] for x in U), 'keys', flush=True)
+    for name, i, a, b, _, q in U:
+        if name != scene:
+            scene = name; d = os.path.join(D3, name); sys.path.insert(0, d); sp = importlib.util.spec_from_file_location('scene_' + name, d + '/blender.py'); M = importlib.util.module_from_spec(sp); sp.loader.exec_module(M); sys.path.pop(0)
+            bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; r = sc.render; X = M.SETTINGS; r.resolution_x, r.resolution_y, r.resolution_percentage, r.fps = w, h, 100, FPS; r.engine = 'CYCLES'; r.use_persistent_data = True
+            c = sc.cycles; c.device = 'CPU'; c.samples = X['samples']; c.use_adaptive_sampling = True; c.adaptive_threshold = .02; c.adaptive_min_samples = 8; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = X.get('max_bounces', 4); c.sample_clamp_indirect = X.get('clamp_indirect', 4); c.use_light_tree = True
+            v = sc.view_settings; v.view_transform = 'AgX'; v.look = X['look']; v.exposure = X.get('exposure', 0); sc.view_layers[0].use_pass_z = True; t0 = time.time(); st = M.build(bpy, dict(W=w, H=h, fps=FPS, duration=M.DURATION)); print(name, 'built', round(time.time() - t0), 's', flush=True); I = r.image_settings
+        n = S[i]['frames']; cams = {}
+        def pose(j): M.shot(st, S[i]['shot'], j / max(1, n - 1)); bpy.context.view_layer.update(); o = sc.camera; return np.array(o.matrix_world), o.data.lens / o.data.sensor_width * w
+        def key(j):
+            t1 = time.time(); m, g = pose(j); bpy.ops.render.render(); R = bpy.data.images['Render Result']; p = f'{tmp}/k{j}'
+            I.media_type = 'IMAGE'; I.file_format = 'PNG'; I.color_mode = 'RGB'; I.color_depth = '8'; I.compression = 15; R.save_render(p + '.png', scene=sc)
+            I.media_type = 'MULTI_LAYER_IMAGE'; I.file_format = 'OPEN_EXR_MULTILAYER'; I.color_depth = '32'; I.exr_codec = 'ZIP'; R.save_render(p + '.exr', scene=sc); I.media_type = 'IMAGE'
+            with OpenEXR.File(p + '.exr', separate_channels=True) as x: z = next(np.array(c.pixels) for p_ in x.parts for k, c in p_.channels.items() if 'Depth' in k or 'Depth' in p_.name())
+            os.remove(p + '.exr'); np.savez(p + '.npz', z=np.minimum(z, 1e6).astype(np.float32), m=m, f=g); print(i, S[i]['set'], j, round(time.time() - t1), 's', flush=True); return p
+        if still: p = key(a); os.replace(p + '.png', f'{out}/{i:03d}.png'); continue
+        P = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p10le', '-c:v', 'libx265', '-x265-params', 'log-level=error:keyint=48', '-crf', '12', '-preset', 'fast', f'{out}/{i:03d}-{q:03d}.mkv'], stdin=subprocess.PIPE); ks = sorted(set(list(range(a, b, K)) + [b])); A = between.load(key(ks[0])); last = b == n - 1
+        for x, y in zip(ks, ks[1:]):
+            B = between.load(key(y))
+            for j in range(x, y):
+                if j == x: c = A['c']
+                else: m, g = pose(j); c = between.make(A, B, m, g, (j - x) / (y - x))
+                P.stdin.write(np.clip(c + .5, 0, 255).astype(np.uint8).tobytes())
+            A = B; [os.remove(f'{tmp}/k{x}.{e}') for e in ('png', 'npz')]
+        if last: P.stdin.write(np.clip(A['c'] + .5, 0, 255).astype(np.uint8).tobytes())
+        P.stdin.close(); assert P.wait() == 0
+if __name__ == '__main__':
+    a = sys.argv
+    if a[1] == 'plan': plan(a[2])
+    elif a[1] == 'shoot': shoot(a[2], int(a[3]), int(a[4]), int(a[5]), int(a[6]), os.path.abspath(a[7]), len(a) > 8)

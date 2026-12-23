@@ -1,0 +1,53 @@
+# The long Ramadan films (Blender on free runners, key pictures and the frames between them). Lives on its branch only.
+# Push social/noor-films/long/go.json {"film": "film-cave", "job": "stills" | "film", "w": 1920, "h": 1080, "shards": 60}.
+# stills: one picture of every shot, committed small to social/noor-films/long/stills/<film>/. film: the whole film, kept in the release noor-long.
+name: noor-long
+on:
+  push:
+    paths: ['social/noor-films/long/go.json']
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { m: '${{ steps.m.outputs.m }}', film: '${{ steps.m.outputs.film }}', job: '${{ steps.m.outputs.job }}', w: '${{ steps.m.outputs.w }}', h: '${{ steps.m.outputs.h }}', n: '${{ steps.m.outputs.n }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          g=social/noor-films/long/go.json; for k in film job w h; do echo "$k=$(jq -r .$k $g)" >> "$GITHUB_OUTPUT"; done
+          echo "n=$(jq .shards $g)" >> "$GITHUB_OUTPUT"; echo "m=$(jq -c '.only // [range(.shards)]' $g)" >> "$GITHUB_OUTPUT"
+  shoot:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy: { fail-fast: false, max-parallel: 17, matrix: { s: '${{ fromJSON(needs.plan.outputs.m) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: bash social/noor-films/setup.sh numpy pillow opencv-python-headless OpenEXR numba bpy==5.2.2
+      - run: set -o pipefail; python3 social/noor-films/long/film.py shoot ${{ needs.plan.outputs.film }} ${{ matrix.s }} ${{ needs.plan.outputs.n }} ${{ needs.plan.outputs.w }} ${{ needs.plan.outputs.h }} out ${{ needs.plan.outputs.job == 'stills' && 'still' || '' }} | grep -v Saved; rm -rf out/tmp
+      - uses: actions/upload-artifact@v4
+        with: { name: 'p-${{ matrix.s }}', path: out, compression-level: 0, retention-days: 14 }
+  keep:
+    needs: [plan, shoot]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env: { GH_TOKEN: '${{ github.token }}', F: '${{ needs.plan.outputs.film }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'p-*', path: parts, merge-multiple: true }
+      - run: bash social/noor-films/setup.sh numpy opencv-python-headless
+      - if: needs.plan.outputs.job == 'stills'
+        run: |
+          d=social/noor-films/long/stills/$F; mkdir -p $d; for p in parts/*.png; do ffmpeg -nostdin -y -v error -i $p -vf scale=960:-2 -q:v 4 $d/$(basename $p .png).jpg; done
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f $d; git commit -qm "Noor long film stills of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
+      - if: needs.plan.outputs.job == 'film'
+        run: |
+          cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null; cd ../..
+          node social/noor-films/long/words.mjs $F words; python3 social/noor-films/long/finish.py $F parts words $F.mp4 ${{ needs.plan.outputs.w }} ${{ needs.plan.outputs.h }}
+          gh release view noor-long > /dev/null 2>&1 || gh release create noor-long --title "Noor long films (work in progress)" --notes "Not published yet." --target ${{ github.sha }}
+          gh release upload noor-long $F.mp4 --clobber

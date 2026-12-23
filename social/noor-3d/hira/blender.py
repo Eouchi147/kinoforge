@@ -15,12 +15,12 @@ SHOTS = [
  V('', 'day', ((-40, 60, 6), (-20, 5, -4)), ((-30, 64, 7), (-14, 5, -4)), (30, 31), (60, 900, '#b9c4c8', .85), toward=(.4, -.9), sun=5, height=1.1, sunc='#fff3df', soft=.01),
  V('', 'dawn', ((-50, 70, 0), (-20, 0, -3)), ((-40, 66, 2), (-16, 0, -3)), (31, 33), (40, 700, '#b7a49b', .85), toward=(.95, .3), sun=4, height=.16),
  # the climb
- V('house', 'dusk', ((3.0, 47, ('g', .75)), (0, 12, 4)), ((2.0, 41, ('g', .55)), (0, 10, 5)), (28, 30), toward=SW, sun=.7, height=.10, **NM),
- V('', 'night', ((5.0, 30, ('g', .5)), (1.2, 12, 3)), ((3.6, 25, ('g', .5)), (.8, 9, 2.4)), (28, 30), (30, 620, '#1f3d60', .93), moon=4, moonto='side', **MK),
- V('', 'night', ((8, 52, ('g', .7)), (0, 4, 2)), ((8, 49, ('g', .7)), (0, 4, 13)), (30, 27), (30, 620, '#1f3d60', .93), moon=3, moonto='side', **MK),
+ V('house', 'dusk', ((3.0, 47, ('g', .75)), (0, 12, -3)), ((2.0, 41, ('g', .75)), (0, 10, -2)), (28, 30), toward=SW, sun=.7, height=.10, **NM),
+ V('', 'night', ((5.0, 30, ('g', .5)), (1.2, 12, -3.2)), ((3.6, 25, ('g', .7)), (.8, 9, -2.2)), (28, 30), (30, 620, '#1f3d60', .93), moon=4, moonto='side', **MK),
+ V('', 'night', ((8, 52, ('g', .7)), (0, 4, -5)), ((8, 49, ('g', .7)), (0, 4, 13)), (30, 27), (30, 620, '#1f3d60', .93), moon=3, moonto='side', **MK),
  V('', 'night', ((1.5, 10, ('g', .5)), (4, 26, -9)), ((2.4, 13.5, ('g', .45)), (5, 30, -12)), (27, 28), (30, 620, '#182c48', .95), moon=1.5, moonto='side', power=.8),
- V('', 'dawn', ((5.0, 30, ('g', .45)), (1.0, 12, 1)), ((3.8, 26, ('g', .5)), (.8, 8, 5)), (28, 28), (30, 620, '#b7a49b', .9), toward=(.95, .3), sun=5, height=.3),
- V('', 'cloud', ((6.5, 36, ('g', .5)), (1.4, 14, 2)), ((4.0, 27, ('g', .5)), (.8, 8, 2.6)), (28, 30), (20, 420, '#7f8b94', .95), toward=(.9, .2), sun=1.5, height=.5, soft=.3),
+ V('', 'dawn', ((5.0, 30, ('g', .45)), (1.0, 12, -4)), ((3.8, 26, ('g', .75)), (.8, 8, -1.5)), (28, 28), (30, 620, '#b7a49b', .9), toward=(.95, .3), sun=5, height=.3),
+ V('', 'cloud', ((6.5, 36, ('g', .5)), (1.4, 14, -5)), ((4.0, 27, ('g', .75)), (.8, 8, -2.4)), (28, 30), (20, 420, '#7f8b94', .95), toward=(.9, .2), sun=1.5, height=.5, soft=.3),
  # the cave from outside
  V('glow', 'dusk', ((-1.4, 4.6, .95), (0, -.1, .22)), ((-.5, 2.5, .45), (0, -.1, .14)), (31, 32), toward=SW, sun=.8, height=.10, moon=3.4, moonto='side'),
  V('', 'dawn', ((-1.0, 3.6, .62), (0, -.1, .2)), ((-.3, 1.7, .26), (0, -.1, .11)), (31, 32), (30, 620, '#8f8fa0', .9), toward=(.95, .3), sun=.8, height=.12, moon=1.2, moonto='side'),
@@ -66,6 +66,7 @@ def shot(S, n, u):
         for o in S['HV'].stars: o.location.z = IN if ins else 0
         for o in S['things']: o.hide_render = not ins or 'bare' in on or 'stone' in on
         for o in S['hs']: o.hide_render = 'house' not in on
+        K.D.objects['lamps'].hide_render = s['sky'] not in ('dusk', 'night'); K.D.materials['lamp'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 5  # by day the town far below has no lamps lit
         for o in S['town']: o.hide_render = 'town' not in on
         for o, _, _ in S['dust']: o.hide_render = 'dust' not in on and not beam
         S['glow'].data.energy = .55 if 'glow' in on else 0; day = {'day': 1., 'cloud': .5, 'dawn': .35, 'gold': 1.}.get(s['sky'], 0); S['beam'].data.energy = 0 if breath is not None else beam + 260 * day; S['beam'].data.color = lin({'dawn': '#ffd9b0', 'day': '#eef3ff', 'cloud': '#dfe5ea'}.get(s['sky'], '#bcd2ff'))[:3]
