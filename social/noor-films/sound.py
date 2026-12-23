@@ -26,7 +26,7 @@ def birds(n):
             if a + m < n: x[a:a + m] += s[:, None] * [1 - pan, pan]
     return x
 def crowd(n):
-    fs = sorted(glob.glob(takes + '/*.mp3'))[:14]; x = np.zeros((n, 2))
+    fs = sorted([f for f in glob.glob(takes + '/*.mp3') if os.path.getsize(f) > 4000])[:14]; x = np.zeros((n, 2))
     for f in fs:
         v = load(f)[::-1]; v = np.tile(v, int(np.ceil((n + SR * 4) / len(v)))); o = rng.integers(0, SR * 3); p = rng.random(); x += v[o:o + n, None] * [1 - p, p]
     return band(x, 200, 1300) * .5
@@ -40,7 +40,7 @@ for s in F['scenes']:
 # wordless voices: a held vowel, spread out in time and sung in a slow chord
 def vowel():
     best = None
-    for f in sorted(glob.glob(takes + '/*.mp3'))[:40]:
+    for f in sorted([f for f in glob.glob(takes + '/*.mp3') if os.path.getsize(f) > 4000])[:40]:
         x = load(f); h = 960; m = int(.16 * SR)
         for i in range(0, len(x) - m, h * 2):
             y = x[i:i + m]; e = rms(y)

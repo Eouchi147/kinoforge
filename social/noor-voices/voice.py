@@ -40,7 +40,13 @@ def openrouter(v, text, wav):
 
 def edge(v, text, wav):
     import edge_tts
-    asyncio.run(edge_tts.Communicate(text, v['edge'], rate=v.get('rate', '+0%'), pitch=v.get('pitch', '+0Hz')).save(wav))
+    for k in range(5):
+        try: asyncio.run(edge_tts.Communicate(text, v['edge'], rate=v.get('rate', '+0%'), pitch=v.get('pitch', '+0Hz')).save(wav))
+        except Exception as e: err = e
+        if os.path.exists(wav) and os.path.getsize(wav) > 4000: return
+        time.sleep(5 * (k + 1))
+    if os.path.exists(wav): os.remove(wav)
+    raise RuntimeError(str(err))
 
 _K = {}
 def kokoro(v, text, wav):  # open voices (Apache 2.0) on the runner itself: no key, no daily limit
