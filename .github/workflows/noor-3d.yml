@@ -41,7 +41,7 @@ jobs:
       - run: |
           mkdir -p social/noor-3d/done
           for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do
-            python3 social/noor-films/sfx.py social/noor-3d/$f/sound.json - - parts/$f.wav; ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt
+            python3 social/noor-sound/mix.py social/noor-sound/plans/$f.json $(jq .scenes[\"$f\"].secs social/noor-3d/go.json) parts/$f.wav; ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt
             ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -i parts/$f.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart social/noor-3d/done/$f.mp4
           done
           git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
