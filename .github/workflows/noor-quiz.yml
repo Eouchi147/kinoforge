@@ -1,0 +1,47 @@
+# The fast social formats of the Noor series (quiz.html and its sisters): motion graphics in code, no paintings, free runners only. Lives on its branch only.
+# Push social/noor-films/quiz-go.json {"films": {"<film>": "<voice or ->"}, "takes": "social/noor-voices/takes" or "-"}; "-" makes a preview without the voice. Films come back in social/noor-films/done/.
+name: noor-quiz
+on:
+  push:
+    paths: ['social/noor-films/quiz-go.json']
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { m: '${{ steps.m.outputs.m }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "m=$(jq -c '[.films | keys[] as $f | range(10) as $s | {f: $f, s: $s}]' social/noor-films/quiz-go.json)" >> "$GITHUB_OUTPUT"
+  frames:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy: { max-parallel: 20, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash social/noor-voices/apt.sh ffmpeg && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+      - working-directory: social/noor-films
+        run: |
+          f=${{ matrix.x.f }}; T=$(jq -r .takes quiz-go.json); [ "$T" = - ] || T=../../$T; python3 build.py $f "$(jq -r .films[\"$f\"] quiz-go.json)" "$T" parts
+          node render.mjs parts/$f.json parts ${{ matrix.x.s }} 10; [ ${{ matrix.x.s }} != 0 ] || node render.mjs parts/$f.json parts cues
+      - uses: actions/upload-artifact@v4
+        with: { name: 'q-${{ matrix.x.f }}-${{ matrix.x.s }}', path: 'social/noor-films/parts', compression-level: 0, retention-days: 7 }
+  join:
+    needs: frames
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: social/noor-films/parts, merge-multiple: true }
+      - run: bash social/noor-voices/apt.sh ffmpeg python3-numpy python3-scipy
+      - working-directory: social/noor-films
+        run: |
+          mkdir -p done; T=$(jq -r .takes quiz-go.json); [ "$T" = - ] || T=../../$T
+          for f in $(jq -r '.films | keys[]' quiz-go.json); do
+            python3 sfx.py parts/$f.json parts/$f.cues.json "$T" parts/$f.wav; ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt
+            ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -i parts/$f.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart done/$f.mp4
+          done
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f done; git commit -qm "Noor quiz films of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1

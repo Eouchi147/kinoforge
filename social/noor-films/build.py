@@ -4,13 +4,14 @@ import json, os, sys
 from looks import LOOKS
 here = os.path.dirname(os.path.abspath(__file__)); film, voice, takes, out = sys.argv[1:5]
 D = json.load(open(f'{here}/scripts/{film}.json')); L = LOOKS[film]; ar = D['lang'] == 'ar'; wide = D['size'][0] > D['size'][1]; lay = D.get('layout', film)
-t = {'cave': 4.2, 'kalima': .5}.get(lay, .25); gap = {'cave': 1.15, 'angels': .5, 'kalima': .6, 'names': .55, 'days': .6, 'real': .36}.get(lay, .3)
+rate = 2.9 if lay == 'myth' else 2.3  # words a second, only when the times are guessed
+t = {'cave': 4.2, 'kalima': .5}.get(lay, .25); gap = {'cave': 1.15, 'angels': .5, 'kalima': .6, 'names': .55, 'days': .6, 'real': .36, 'myth': .16}.get(lay, .3)
 hold = {('myth', 0): 3.3, ('culture', 0): .55, ('culture', 1): .5, ('cave', 0): 1.6, ('cave', 4): 1.6, ('cave', 10): 1.4, ('cave', 11): .6, ('angels', 4): .7, ('kalima', 1): 1.6}
 lines, scenes, clips, beats = [], [], [], []; verse = None; ver = D.get('verse')
 if film == 'kalima': ver = {'after': 0, 'ar': 'ٱللَّهُ ٱلصَّمَدُ', 'en': 'Allah, as-Samad.', 'ref': "Qur'an 112:2"}
 for i, b in enumerate(D['beats']):
     n = [len(x[0].split()) for x in b]
-    if takes == '-': dur = sum(n) / 2.3 + .3; ws = [k / 2.3 for k in range(sum(n))]
+    if takes == '-': dur = sum(n) / rate + .2; ws = [k / rate for k in range(sum(n))]
     else:
         f = f'{takes}/{film}-{i:02d}__{voice}'; T = json.load(open(f + '.json')); dur = T['duration']; hw = [w[0] for w in T['words']] or [0]; k = sum(n)
         ends = [w[1] for w in T['words']] or [dur]; dur = min(dur, ends[-1] + .3)
@@ -46,5 +47,7 @@ if film == 'kalima': lines = [l for l in lines if l['beat'] != 1]
 if film == 'cave': dev += [dict(k='title', x='The Cave', f="400 210px 'Young Serif'", ls='-.02em', y=400, t0=title + .4, t1=end + .4)]
 F = {'film': film, 'layout': lay, 'size': D['size'], 'fps': 30 if not wide else 24, 'lines': lines, 'scenes': m, 'verse': verse, 'dev': dev, 'end': round(end, 2), 'dur': round(end + (3.4 if wide else 1.7), 2), 'clips': clips, 'title': D['title'], 'series': D['series']}
 if L.get('ask'): F['ask'] = L['ask']
+if L.get('page'): F['page'] = L['page']
+if takes == '-': F['preview'] = 'PREVIEW · the voice is added next'
 if 'warm' in L: F['warm'] = B[L['warm']][0] - .2
 os.makedirs(out, exist_ok=True); json.dump(F, open(f'{out}/{film}.json', 'w'), ensure_ascii=False, indent=0); print(film, F['dur'], 's', len(m), 'scenes', len(lines), 'lines')
