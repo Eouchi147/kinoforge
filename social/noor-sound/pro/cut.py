@@ -1,7 +1,7 @@
 """The wanted recordings, shortened to the part that matters, in one locked box: the licence forbids sharing them as sounds, and this repo is public. Only the session that holds the key can open it. cut.py <dir of wavs> <out dir>"""
 import glob, os, subprocess, sys
 import numpy as np
-D, O = sys.argv[1:3]; os.makedirs(O, exist_ok=True); T = '/tmp/box'; os.makedirs(T, exist_ok=True); S = 48000; KEEP = 16
+D, O = sys.argv[1:3]; os.makedirs(O, exist_ok=True); T = '/tmp/box'; os.makedirs(T, exist_ok=True); S = 48000; KEEP = 9
 for f in sorted(glob.glob(D + '/*.wav')):
     k = os.path.basename(f)[:-4]; r = subprocess.run(['ffmpeg', '-v', 'error', '-t', '240', '-i', f, '-ac', '2', '-ar', str(S), '-f', 'f32le', '-'], capture_output=True)
     a = np.frombuffer(r.stdout, np.float32).reshape(-1, 2)

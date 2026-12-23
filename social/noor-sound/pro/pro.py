@@ -27,9 +27,11 @@ class Far(io.RawIOBase):
         s.p += k; return out
 def far(z):
     e = None
-    for m in M:
-        try: return zipfile.ZipFile(Far(m + z))
-        except Exception as x: e = x
+    for t in range(6):  # the server answers 504 when it is busy: wait and ask again
+        for m in M:
+            try: return zipfile.ZipFile(Far(m + z))
+            except Exception as x: e = x
+        time.sleep(15 * (t + 1))
     raise e
 def index(i):
     e = None
@@ -46,8 +48,9 @@ if __name__ == '__main__':
         W = json.load(open(sys.argv[2])); os.makedirs(sys.argv[3], exist_ok=True); by = {}
         for k, v in W.items(): i, f = v.split('|', 1); by.setdefault(int(i), []).append((k, f))
         def go(i):
-            z = far(Z[i])
+            try: z = far(Z[i])
+            except Exception as e: print('no pack', i, e, flush=True); return
             for k, f in by[i]:
                 try: open(f'{sys.argv[3]}/{k}.wav', 'wb').write(z.read(f)); print('ok', k, f, flush=True)
                 except Exception as e: print('no', k, f, e, flush=True)
-        with ThreadPoolExecutor(6) as p: list(p.map(go, by))
+        with ThreadPoolExecutor(3) as p: list(p.map(go, by))
