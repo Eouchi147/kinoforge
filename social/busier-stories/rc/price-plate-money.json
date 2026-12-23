@@ -1,0 +1,21 @@
+{
+ "story": "rc-price-plate-money",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "daler": "dahler"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "daler": "dahler"
+   }
+  }
+ ]
+}

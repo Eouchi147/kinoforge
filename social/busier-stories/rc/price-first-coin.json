@@ -1,0 +1,23 @@
+{
+ "story": "rc-price-first-coin",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Lydia": "Liddy-uh",
+    "Ephesus": "Eff-uh-sus"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Lydia": "Liddy-uh",
+    "Ephesus": "Eff-uh-sus"
+   }
+  }
+ ]
+}

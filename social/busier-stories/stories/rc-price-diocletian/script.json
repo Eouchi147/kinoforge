@@ -1,0 +1,36 @@
+{
+ "id": "rc-price-diocletian",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Welcome to a Roman self checkout. Charge one coin too many, and the penalty is death."
+  },
+  {
+   "say": "In {301|three hundred and one}, prices were running away. So the emperor Diocletian fixed some {1,400|fourteen hundred} top prices, for goods and wages, and had the list carved in stone."
+  },
+  {
+   "say": "Let's shop. A haircut: {2|two} denarii. A pound of pork: {12|twelve}. A teacher: {50|fifty} a month, for each pupil. A farm worker's pay: {25|twenty-five} a day."
+  },
+  {
+   "say": "And a lion? {150,000|A hundred and fifty thousand}. So what cost exactly the same? A, a racehorse? B, a pound of purple silk? Or C, ten camels?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Purple silk. Our farm worker would need sixteen years, no days off, to buy one pound."
+  },
+  {
+   "say": "And if a customer agreed to pay extra? Death for the customer, too."
+  },
+  {
+   "say": "Did it work? One Roman writer says it wrecked trade, and led to bloodshed."
+  },
+  {
+   "say": "The price list, and the death penalty: Established. The stones survive, in pieces."
+  },
+  {
+   "say": "You are the emperor. You may fix one price. Which one?"
+  }
+ ]
+}

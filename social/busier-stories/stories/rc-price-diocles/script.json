@@ -1,0 +1,36 @@
+{
+ "id": "rc-price-diocles",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Fifteen billion dollars. That is what this Roman is said to have earned, driving a chariot."
+  },
+  {
+   "say": "{Diocles|Dye oh kleez} raced for {24|twenty-four} years. {4,257|four thousand, two hundred and fifty-seven} races. {1,462|one thousand, four hundred and sixty-two} wins."
+  },
+  {
+   "say": "His prize money was carved on a stone in Rome. {35,863,120|Thirty-five million, eight hundred and sixty-three thousand, one hundred and twenty} sesterces."
+  },
+  {
+   "say": "So how do you turn that into dollars? A, buy grain with it? B, melt it into gold? Or C, hire an army?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. In {2010|twenty ten}, the classicist Peter Struck worked out it would pay Rome's soldiers for a fifth of a year. Then he priced America's forces for as long."
+  },
+  {
+   "say": "But it would also buy Rome a year of grain. At today's prices, that is tens of millions. Not billions."
+  },
+  {
+   "say": "And nobody knows how much of it he kept."
+  },
+  {
+   "say": "Best paid athlete ever? Mixed record. The prize money was carved in stone. The billions were not."
+  },
+  {
+   "say": "So, would you rather be paid in bread, or in soldiers?"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "story": "rc-animals-ibis",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Thoth": "Thohth"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Thoth": "Thohth"
+   }
+  }
+ ]
+}

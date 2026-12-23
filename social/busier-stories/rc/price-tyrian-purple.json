@@ -1,0 +1,23 @@
+{
+ "story": "rc-price-tyrian-purple",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Tyre": "Tire",
+    "denarii": "de nah ree eye"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Tyre": "Tire",
+    "denarii": "de nah ree eye"
+   }
+  }
+ ]
+}

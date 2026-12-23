@@ -1,0 +1,33 @@
+{
+ "id": "rc-animals-cyprus-cat",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "On Cyprus, about {9,500|nine and a half thousand} years ago, a cat was buried beside a person. Small problem. Cyprus had no wild cats."
+  },
+  {
+   "say": "Look at the grave. A person, with polished stones and jewellery. And {40|forty} centimetres away, a cat."
+  },
+  {
+   "say": "Nobody had butchered it. And both of them lay with their heads to the west. Chance? Perhaps."
+  },
+  {
+   "say": "So how does a cat get to an island? Is it A, it swam, B, it walked, or C, it took a boat?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A boat. People must have carried cats across the sea. One small boat. One very cross cat."
+  },
+  {
+   "say": "That was thousands of years before the famous cats of Egypt."
+  },
+  {
+   "say": "So was it a pet? Plausible. It was built like a wildcat. And new DNA says house cats reached Europe much later, about two thousand years ago, from North Africa."
+  },
+  {
+   "say": "So the first cat person we know of may have sailed with a wild one. What is the furthest your cat has ever travelled?"
+  }
+ ]
+}

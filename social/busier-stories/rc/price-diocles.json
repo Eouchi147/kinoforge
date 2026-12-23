@@ -1,0 +1,21 @@
+{
+ "story": "rc-price-diocles",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "sesterces": "sess ter seez"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "sesterces": "sess ter seez"
+   }
+  }
+ ]
+}

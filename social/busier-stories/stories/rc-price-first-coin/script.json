@@ -1,0 +1,33 @@
+{
+ "id": "rc-price-first-coin",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This tiny lump of metal is one of the first coins ever made. Look closely. There is a lion on it."
+  },
+  {
+   "say": "It comes from Lydia, in what is now Turkey, about {2,600|twenty-six hundred} years ago. Under the temple of Artemis at Ephesus, archaeologists found {93|ninety-three} early coins, left as gifts for the goddess."
+  },
+  {
+   "say": "So what could our lion buy? By one estimate, eight sheep."
+  },
+  {
+   "say": "Now check the gold. The state valued this coin as {73|seventy-three} per cent gold. What does the lab say? A, {85|eighty-five} per cent? B, {73|seventy-three}? Or C, {54|fifty-four}?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Fifty-four. The mint had stirred in extra silver, and a pinch of copper."
+  },
+  {
+   "say": "That meant a profit of roughly fifteen to twenty per cent. One expert says the state could not resist the temptation."
+  },
+  {
+   "say": "Short on gold? Strong evidence. The metal was measured. The motive is a modern reading."
+  },
+  {
+   "say": "So: eight of your sheep, for one small lion. Deal, or no deal?"
+  }
+ ]
+}

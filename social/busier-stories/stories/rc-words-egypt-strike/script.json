@@ -1,0 +1,36 @@
+{
+ "id": "rc-words-egypt-strike",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is the first recorded strike in history. And we still have the workers' own words."
+  },
+  {
+   "say": "They cut and painted the tombs of the pharaohs. In year {29|twenty-nine} of Ramesses the Third, about {1157 BCE|eleven fifty-seven B C E}, their pay was late. And their pay was grain."
+  },
+  {
+   "say": "So they stopped work, and said why. We are hungry! For {18|eighteen} days have already passed in this month."
+  },
+  {
+   "say": "What did they do next? A, block the Nile? B, sit down behind a temple? Or C, hide the king's coffin?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. A sit-in. Two days later they marched to another temple, and stayed all night."
+  },
+  {
+   "say": "There, they gave officials the full list. There is neither clothing nor oil, neither fish nor vegetables."
+  },
+  {
+   "say": "It worked. That same day, last month's grain was paid. But the next pay ran late too. So they walked out again. And again."
+  },
+  {
+   "say": "The first recorded strike: Established. It is all on a papyrus, now in Turin."
+  },
+  {
+   "say": "Your turn. You get one placard. What does it say?"
+  }
+ ]
+}

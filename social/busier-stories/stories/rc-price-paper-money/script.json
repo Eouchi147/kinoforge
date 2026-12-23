@@ -1,0 +1,36 @@
+{
+ "id": "rc-price-paper-money",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A thousand years ago, in {Sichuan|Sitch wahn}, shopping was weightlifting. The money was made of iron."
+  },
+  {
+   "say": "Your coins could weigh more than the things you bought with them."
+  },
+  {
+   "say": "So people left their iron with a shop, and took away a paper receipt. Then they paid each other with the receipts. Paper money!"
+  },
+  {
+   "say": "Some of those shops went broke. So by {1024|ten twenty-four}, the state was printing the notes itself."
+  },
+  {
+   "say": "But paper is easy to fake. So what did a later note say, right on the front? A, heaven is watching? B, forgers will be beheaded? Or C, please do not copy?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Beheaded. It is on this Ming note, from around {1375|thirteen seventy-five}. And if you caught a forger? {250|Two hundred and fifty} {taels|tales} of silver, and everything the forger owned."
+  },
+  {
+   "say": "One printer nobody beheaded: the government. It printed too many notes, and they lost their value."
+  },
+  {
+   "say": "Paper money, a thousand years ago? Established."
+  },
+  {
+   "say": "Iron, paper, or a number on your phone. Which one do you trust?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-price-tyrian-purple",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The most luxurious colour in Rome came out of this. A sea snail. And it stank."
+  },
+  {
+   "say": "The chemist Paul {Friedländer|Freed lender} did the sum in {1909|nineteen oh nine}. {12,000|Twelve thousand} snails. He got {1.4|one point four} grams of dye. A pinch."
+  },
+  {
+   "say": "The famous purple came from Tyre, in Lebanon. The writer {Strabo|Stray bow} says the dye works made the city rich, and unpleasant to live in."
+  },
+  {
+   "say": "In {301|three hundred and one}, an emperor capped the price. One pound of purple silk cost as much as: A, half a pound of gold? B, one pound? Or C, two?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Two pounds of gold, and change. {150,000|A hundred and fifty thousand} denarii for the silk. {72,000|Seventy-two thousand} for the gold."
+  },
+  {
+   "say": "And money was not enough. Later emperors kept the finest purple for themselves. By {424|four twenty-four}, keeping a purple silk cloak at home was treason."
+  },
+  {
+   "say": "Worth more than gold? Established, for the best silk. Purple wool cost less."
+  },
+  {
+   "say": "A colour worth more than gold, that smells of dead snail. Would you wear it?"
+  }
+ ]
+}

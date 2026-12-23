@@ -1,0 +1,36 @@
+{
+ "id": "rc-animals-berenice-pets",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This dog was old, with almost no teeth left. And somebody kept feeding it."
+  },
+  {
+   "say": "It lived in {Berenice|Berra nigh see}, a port on Egypt's Red Sea coast, almost two thousand years ago."
+  },
+  {
+   "say": "Outside the town, archaeologists found {585|five hundred and eighty-five} buried animals. {536|Five hundred and thirty-six} cats, {32|thirty-two} dogs, {15|fifteen} monkeys, one fox, and one falcon."
+  },
+  {
+   "say": "So what was this place? A, a rubbish dump? B, gifts to a god? Or C, somebody's pets?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Pets, the excavators say. Many of the cats wore iron collars, or necklaces of beads."
+  },
+  {
+   "say": "One big dog was wrapped in a mat of palm leaves. And a monkey was buried with three kittens."
+  },
+  {
+   "say": "Not everyone agreed. Some experts saw a rubbish dump. Some say the ancient world had no idea of pets."
+  },
+  {
+   "say": "Pets? Strong evidence. Nobody buys a necklace for rubbish."
+  },
+  {
+   "say": "If they had names, the names are lost. So tell us: what is yours called?"
+  }
+ ]
+}

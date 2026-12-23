@@ -1,0 +1,36 @@
+{
+ "id": "rc-price-plate-money",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is one coin. It weighs almost {20|twenty} kilos. Please do not drop your change."
+  },
+  {
+   "say": "It comes from Sweden, {1644|sixteen forty-four}. Ten daler, in solid copper. A Swedish museum calls it the largest coin in the world."
+  },
+  {
+   "say": "Why so big? A coin had to be worth its own metal. Copper is worth less than silver, so you need far more."
+  },
+  {
+   "say": "And Sweden was digging up more copper than it could sell. So it made giant coins, almost {27,000|twenty-seven thousand} like this one. Only eight are left."
+  },
+  {
+   "say": "But try going shopping. What fixed it? A, a hole in the middle? B, a piece of paper? Or C, a wallet with wheels?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Paper. In {1661|sixteen sixty-one}, Stockholms Banco issued the first real banknotes in Europe. The metal stayed behind. The promise fitted in a pocket."
+  },
+  {
+   "say": "People loved them. Then the bank went bust."
+  },
+  {
+   "say": "Did heavy coins bring in light money? Strong evidence. The central bank itself draws that line."
+  },
+  {
+   "say": "How are you paying today? Cash, card, or horse?"
+  }
+ ]
+}
