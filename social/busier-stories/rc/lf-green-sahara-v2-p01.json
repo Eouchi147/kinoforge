@@ -1,0 +1,41 @@
+{
+ "story": "rc-lf-green-sahara-v2-p01",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "László Almásy": "Lahs-loh Ahl-mah-shee",
+    "Almásy": "Ahl-mah-shee",
+    "Gobero": "Goh-beh-roh",
+    "Sereno": "Seh-ray-noh",
+    "Takarkori": "Tah-kar-koh-ree",
+    "Nabta Playa": "Nahb-tah Plah-yah",
+    "Lhote": "Loht",
+    "Henri": "On-ree",
+    "Yoa": "Yoh-ah",
+    "Niger": "Nee-zhair",
+    "Mauritania": "Mor-ih-tay-nee-ah"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "László Almásy": "Lahs-loh Ahl-mah-shee",
+    "Almásy": "Ahl-mah-shee",
+    "Gobero": "Goh-beh-roh",
+    "Sereno": "Seh-ray-noh",
+    "Takarkori": "Tah-kar-koh-ree",
+    "Nabta Playa": "Nahb-tah Plah-yah",
+    "Lhote": "Loht",
+    "Henri": "On-ree",
+    "Yoa": "Yoh-ah",
+    "Niger": "Nee-zhair",
+    "Mauritania": "Mor-ih-tay-nee-ah"
+   }
+  }
+ ]
+}

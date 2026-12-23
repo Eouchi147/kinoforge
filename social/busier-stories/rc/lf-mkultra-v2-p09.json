@@ -1,0 +1,33 @@
+{
+ "story": "rc-lf-mkultra-v2-p09",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "MKUltra": "M K Ultra",
+    "Mulholland": "Mull-holland",
+    "Dulles": "Dull-iss",
+    "Gottlieb": "Got-leeb",
+    "Olson": "Ohl-son",
+    "Ewen": "You-en",
+    "Quebec": "Kwi-beck"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "MKUltra": "M K Ultra",
+    "Mulholland": "Mull-holland",
+    "Dulles": "Dull-iss",
+    "Gottlieb": "Got-leeb",
+    "Olson": "Ohl-son",
+    "Ewen": "You-en",
+    "Quebec": "Kwi-beck"
+   }
+  }
+ ]
+}

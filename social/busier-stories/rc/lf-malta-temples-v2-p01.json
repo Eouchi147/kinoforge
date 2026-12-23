@@ -1,0 +1,41 @@
+{
+ "story": "rc-lf-malta-temples-v2-p01",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Ggantija": "Jih-gan-tee-yah",
+    "Mnajdra": "Im-nigh-drah",
+    "Gozo": "Goh-zoh",
+    "Sansuna": "San-soo-nah",
+    "Mycenae": "My-see-nee",
+    "Latnija": "Lat-nee-yah",
+    "Hypogeum": "High-poh-jee-um",
+    "Paola": "Pow-lah",
+    "Themistocles": "Theh-mis-toh-kleez",
+    "Tarxien": "Tar-shin",
+    "Gaia Blu": "Guy-ah Bloo"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Ggantija": "Jih-gan-tee-yah",
+    "Mnajdra": "Im-nigh-drah",
+    "Gozo": "Goh-zoh",
+    "Sansuna": "San-soo-nah",
+    "Mycenae": "My-see-nee",
+    "Latnija": "Lat-nee-yah",
+    "Hypogeum": "High-poh-jee-um",
+    "Paola": "Pow-lah",
+    "Themistocles": "Theh-mis-toh-kleez",
+    "Tarxien": "Tar-shin",
+    "Gaia Blu": "Guy-ah Bloo"
+   }
+  }
+ ]
+}

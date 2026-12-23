@@ -1,0 +1,31 @@
+{
+ "story": "rc-lf-gunung-padang-v2-p03",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Gunung Padang": "Goo-noong Pah-dahng",
+    "Danny Hilman Natawidjaja": "Danny Hilman Nata-wi-jah-ya",
+    "Lutfi Yondri": "Loot-fee Yon-dree",
+    "Göbekli Tepe": "Guh-beck-lee Teh-peh",
+    "Sulawesi": "Soo-la-way-see",
+    "Dibble": "Dibbel"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Gunung Padang": "Goo-noong Pah-dahng",
+    "Danny Hilman Natawidjaja": "Danny Hilman Nata-wi-jah-ya",
+    "Lutfi Yondri": "Loot-fee Yon-dree",
+    "Göbekli Tepe": "Guh-beck-lee Teh-peh",
+    "Sulawesi": "Soo-la-way-see",
+    "Dibble": "Dibbel"
+   }
+  }
+ ]
+}

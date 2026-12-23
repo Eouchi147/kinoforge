@@ -1,0 +1,37 @@
+{
+ "story": "rc-lf-derinkuyu-v2-p13",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Derinkuyu": "Deh-rin-koo-yoo",
+    "katafygia": "kah-tah-fee-yee-ah",
+    "Sezin Nas": "Seh-zin Nahs",
+    "Matamir": "Mah-tah-meer",
+    "Xenophon": "Zen-uh-fun",
+    "Yima": "Yee-mah",
+    "Phrygians": "Fridge-ee-ans",
+    "Adana": "Ah-dah-nah",
+    "caliph": "kay-lif"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Derinkuyu": "Deh-rin-koo-yoo",
+    "katafygia": "kah-tah-fee-yee-ah",
+    "Sezin Nas": "Seh-zin Nahs",
+    "Matamir": "Mah-tah-meer",
+    "Xenophon": "Zen-uh-fun",
+    "Yima": "Yee-mah",
+    "Phrygians": "Fridge-ee-ans",
+    "Adana": "Ah-dah-nah",
+    "caliph": "kay-lif"
+   }
+  }
+ ]
+}

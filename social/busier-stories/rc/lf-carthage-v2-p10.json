@@ -1,0 +1,37 @@
+{
+ "story": "rc-lf-carthage-v2-p10",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Appian": "Appy-an",
+    "Polybius": "Puh-lib-ee-us",
+    "Byrsa": "Bur-sah",
+    "Dido": "Die-doh",
+    "al-Bakri": "al Bah-kree",
+    "Scipio": "Sip-ee-oh",
+    "Carthago delenda est": "Kar-tah-goh deh-len-dah est",
+    "Numidia": "Noo-mid-ee-ah",
+    "Tyre": "Tire"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Appian": "Appy-an",
+    "Polybius": "Puh-lib-ee-us",
+    "Byrsa": "Bur-sah",
+    "Dido": "Die-doh",
+    "al-Bakri": "al Bah-kree",
+    "Scipio": "Sip-ee-oh",
+    "Carthago delenda est": "Kar-tah-goh deh-len-dah est",
+    "Numidia": "Noo-mid-ee-ah",
+    "Tyre": "Tire"
+   }
+  }
+ ]
+}

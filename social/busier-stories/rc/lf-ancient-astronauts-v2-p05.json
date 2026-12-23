@@ -1,0 +1,43 @@
+{
+ "story": "rc-lf-ancient-astronauts-v2-p05",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "von Däniken": "fon Den-ih-ken",
+    "Erich": "Eh-rik",
+    "Tassili": "Tah-see-lee",
+    "Lhote": "Loht",
+    "Dendera": "Den-deh-rah",
+    "Harsomtus": "Har-som-tus",
+    "Palenque": "Pah-len-kay",
+    "Ruz": "Roose",
+    "Pakal": "Pah-kahl",
+    "Nazca": "Nahz-kah",
+    "Reiche": "Rye-kuh",
+    "Nickell": "Nickel"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "von Däniken": "fon Den-ih-ken",
+    "Erich": "Eh-rik",
+    "Tassili": "Tah-see-lee",
+    "Lhote": "Loht",
+    "Dendera": "Den-deh-rah",
+    "Harsomtus": "Har-som-tus",
+    "Palenque": "Pah-len-kay",
+    "Ruz": "Roose",
+    "Pakal": "Pah-kahl",
+    "Nazca": "Nahz-kah",
+    "Reiche": "Rye-kuh",
+    "Nickell": "Nickel"
+   }
+  }
+ ]
+}

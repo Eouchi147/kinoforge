@@ -1,0 +1,45 @@
+{
+ "story": "rc-lf-amazon-cities-v2-p08",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Orellana": "Oh-reh-yah-nah",
+    "Carvajal": "Kar-vah-hahl",
+    "Fawcett": "Faw-sit",
+    "Kalapalo": "Kah-lah-pah-loh",
+    "Kuikuro": "Kwee-koo-roh",
+    "Kumessi": "Koo-meh-see",
+    "Meggers": "Meg-erz",
+    "terra preta": "teh-rah preh-tah",
+    "acai": "ah-sah-ee",
+    "Cotoca": "Koh-toh-kah",
+    "Upano": "Oo-pah-noh",
+    "Bragança": "Brah-gahn-sah",
+    "Quito": "Kee-toh"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Orellana": "Oh-reh-yah-nah",
+    "Carvajal": "Kar-vah-hahl",
+    "Fawcett": "Faw-sit",
+    "Kalapalo": "Kah-lah-pah-loh",
+    "Kuikuro": "Kwee-koo-roh",
+    "Kumessi": "Koo-meh-see",
+    "Meggers": "Meg-erz",
+    "terra preta": "teh-rah preh-tah",
+    "acai": "ah-sah-ee",
+    "Cotoca": "Koh-toh-kah",
+    "Upano": "Oo-pah-noh",
+    "Bragança": "Brah-gahn-sah",
+    "Quito": "Kee-toh"
+   }
+  }
+ ]
+}

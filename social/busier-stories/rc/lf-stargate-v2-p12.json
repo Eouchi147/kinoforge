@@ -1,0 +1,25 @@
+{
+ "story": "rc-lf-stargate-v2-p12",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Meade": "Meed",
+    "Kammann": "Kam-man",
+    "Utts": "Uts"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Meade": "Meed",
+    "Kammann": "Kam-man",
+    "Utts": "Uts"
+   }
+  }
+ ]
+}
