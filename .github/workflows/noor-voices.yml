@@ -8,14 +8,18 @@ permissions: { contents: write }
 jobs:
   voice:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 100
     strategy: { fail-fast: false, matrix: { s: [0, 1, 2, 3] } }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
       - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
+        with: { python-version: '3.11' }
       - run: bash social/noor-voices/apt.sh ffmpeg && pip install -q edge-tts faster-whisper
+      - run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/noor-voices/jobs/ | tail -1); X=https://download.pytorch.org/whl/cpu
+          if grep -q '"kokoro"' "$f"; then sudo apt-get install -y -qq espeak-ng > /dev/null; pip install -q torch --index-url $X && pip install -q kokoro soundfile; fi
+          if grep -q '"chatterbox"' "$f"; then pip install -q chatterbox-tts soundfile --extra-index-url $X; fi
       - env: { OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}' }
         run: |
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/noor-voices/jobs/ | tail -1)

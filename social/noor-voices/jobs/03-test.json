@@ -1,0 +1,213 @@
+{
+ "texts": {
+  "en": "Imagine the quietest place you have ever been. Now make it quieter. High above the city, on a mountain of bare rock, there is a small cave. One man climbs up to it, night after night. He is looking for an answer. Tonight, the answer comes to him.",
+  "mix": "In Arabic, this is صَبْر. Sabr. Most people think it means waiting. It does not. When Muslims say إِنْ شَاءَ ٱللّٰه, they mean: if Allah wills. When they say ٱلْحَمْدُ لِلّٰه, all praise is for Allah. And one of His Names is ٱلصَّمَد, the One everything depends on.",
+  "ar": {
+   "text": "هَلْ سَأَلْتَ نَفْسَكَ يَوْمًا: مَا مَعْنَى كَلِمَةِ الصَّمَدِ؟ نَقُولُهَا كُلَّ يَوْمٍ، وَقَلِيلٌ مِنَّا يَعْرِفُ مَعْنَاهَا. الصَّمَدُ هُوَ الَّذِي تَقْصِدُهُ الْقُلُوبُ فِي حَاجَاتِهَا. كُلُّ شَيْءٍ يَحْتَاجُ إِلَيْهِ، وَهُوَ لَا يَحْتَاجُ إِلَى أَحَدٍ.",
+   "lang": "ar"
+  },
+  "hard": {
+   "text": "صَبْر. ضُحَى. طَهَارَة. ظُلْم. عِلْم. غَفُور. حَقّ. خُشُوع. قَلْب. قُرْآن. تَقْوَى. رَحْمَة. ذِكْر. ثَوَاب. مُحَمَّد. إِبْرَاهِيم. إِسْمَاعِيل. الْمَدِينَة. الصِّرَاط. الْحَمْدُ لِلَّهِ.",
+   "lang": "ar"
+  }
+ },
+ "voices": {
+  "andrew": {
+   "edge": "en-US-AndrewMultilingualNeural",
+   "rate": "-6%"
+  },
+  "brian": {
+   "edge": "en-US-BrianMultilingualNeural",
+   "rate": "-6%"
+  },
+  "ava": {
+   "edge": "en-US-AvaMultilingualNeural",
+   "rate": "-6%"
+  },
+  "emma": {
+   "edge": "en-US-EmmaMultilingualNeural",
+   "rate": "-6%"
+  },
+  "hamed": {
+   "edge": "ar-SA-HamedNeural",
+   "rate": "-6%"
+  },
+  "zariyah": {
+   "edge": "ar-SA-ZariyahNeural",
+   "rate": "-6%"
+  },
+  "shakir": {
+   "edge": "ar-EG-ShakirNeural",
+   "rate": "-6%"
+  },
+  "laila": {
+   "edge": "ar-LB-LaylaNeural",
+   "rate": "-6%"
+  },
+  "taim": {
+   "edge": "ar-JO-TaimNeural",
+   "rate": "-6%"
+  },
+  "george": {
+   "kokoro": "bm_george"
+  },
+  "fable": {
+   "kokoro": "bm_fable"
+  },
+  "michael": {
+   "kokoro": "am_michael"
+  },
+  "heart": {
+   "kokoro": "af_heart"
+  },
+  "bella": {
+   "kokoro": "af_bella"
+  }
+ },
+ "do": [
+  [
+   "andrew",
+   "en"
+  ],
+  [
+   "andrew",
+   "mix"
+  ],
+  [
+   "andrew",
+   "ar"
+  ],
+  [
+   "andrew",
+   "hard"
+  ],
+  [
+   "brian",
+   "en"
+  ],
+  [
+   "brian",
+   "mix"
+  ],
+  [
+   "brian",
+   "ar"
+  ],
+  [
+   "brian",
+   "hard"
+  ],
+  [
+   "ava",
+   "en"
+  ],
+  [
+   "ava",
+   "mix"
+  ],
+  [
+   "ava",
+   "ar"
+  ],
+  [
+   "ava",
+   "hard"
+  ],
+  [
+   "emma",
+   "en"
+  ],
+  [
+   "emma",
+   "mix"
+  ],
+  [
+   "emma",
+   "ar"
+  ],
+  [
+   "emma",
+   "hard"
+  ],
+  [
+   "hamed",
+   "ar"
+  ],
+  [
+   "hamed",
+   "hard"
+  ],
+  [
+   "zariyah",
+   "ar"
+  ],
+  [
+   "zariyah",
+   "hard"
+  ],
+  [
+   "shakir",
+   "ar"
+  ],
+  [
+   "shakir",
+   "hard"
+  ],
+  [
+   "laila",
+   "ar"
+  ],
+  [
+   "laila",
+   "hard"
+  ],
+  [
+   "taim",
+   "ar"
+  ],
+  [
+   "taim",
+   "hard"
+  ],
+  [
+   "george",
+   "en"
+  ],
+  [
+   "george",
+   "mix"
+  ],
+  [
+   "fable",
+   "en"
+  ],
+  [
+   "fable",
+   "mix"
+  ],
+  [
+   "michael",
+   "en"
+  ],
+  [
+   "michael",
+   "mix"
+  ],
+  [
+   "heart",
+   "en"
+  ],
+  [
+   "heart",
+   "mix"
+  ],
+  [
+   "bella",
+   "en"
+  ],
+  [
+   "bella",
+   "mix"
+  ]
+ ]
+}
