@@ -63,7 +63,7 @@ def build(bpy, ctx):
     RK = [m for m in (prop(K, q) for q in ('namaqualand_boulder_02', 'namaqualand_boulder_05', 'namaqualand_boulder_06', 'rock_09')) if m]
     n = 5200; x, y = rng.normal(0, 210, n), rng.normal(0, 210, n); x[:900], y[:900] = 74 + rng.normal(0, 13, 900), -62 + rng.normal(0, 13, 900); z = on(x, y)
     for i in range(n):
-        if z[i] < .8 and rng.random() < .8 or np.hypot(x[i] - 20, y[i] + 20) > 210: continue  # further off the haze would not reach them
+        if z[i] < .8 and rng.random() < .8 or np.hypot(x[i] - 10, y[i] + 10) > 112: continue  # further off the haze would not reach them
         m = RK[i % len(RK)]; s = .35 * (5 / .35) ** (rng.random() ** 2.4) * (.45 if i < 900 else 1) / max(m['size']); o = K.add('b', m, loc=(x[i], y[i], z[i] - s * m['size'][2] * .25), rot=(rng.uniform(-.4, .4), rng.uniform(-.4, .4), rng.uniform(0, 6.3))); o.scale = (s, s * rng.uniform(.8, 1.2), s * rng.uniform(.8, 1.3))
     for i in range(1500): r = 6.5 + 60 * rng.random() ** 1.6; q = rng.uniform(0, 6.3); px, py = r * math.cos(q), r * math.sin(q); m = RK[i % len(RK)]; s = rng.uniform(.04, .16) / max(m['size']); o = K.add('p', m, loc=(px, py, float(on(px, py)) - .01), rot=(rng.uniform(-.3, .3), rng.uniform(-.3, .3), rng.uniform(0, 6))); o.scale = (s,) * 3
     # the house: rough stones laid in rows, each its own; low, open to the sky
