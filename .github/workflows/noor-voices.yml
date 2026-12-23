@@ -1,0 +1,37 @@
+# Voices for the Noor video series. Lives on its branch only. Push social/noor-voices/jobs/<name>.json (see voice.py).
+# Free models only. Takes are committed to social/noor-voices/takes/. The key is the secret; no agent sees it.
+name: noor-voices
+on:
+  push:
+    paths: ['social/noor-voices/jobs/*.json']
+permissions: { contents: write }
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy: { fail-fast: false, matrix: { s: [0, 1, 2, 3] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: bash social/noor-voices/apt.sh ffmpeg && pip install -q edge-tts faster-whisper
+      - env: { OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}' }
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/noor-voices/jobs/ | tail -1)
+          python3 social/noor-voices/voice.py "$f" out ${{ matrix.s }} 4
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'takes-${{ matrix.s }}', path: out, compression-level: 0, retention-days: 30, if-no-files-found: ignore }
+  keep:
+    needs: voice
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'takes-*', path: social/noor-voices/takes, merge-multiple: true }
+      - run: |
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add social/noor-voices/takes; git commit -qm "Noor voice takes of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
