@@ -1,0 +1,986 @@
+[
+{
+"line": "Turn off the light",
+"set": "black",
+"move": "still",
+"see": "nothing but the words, one at a time",
+"secs": 3.4,
+"at": 0
+},
+{
+"line": "This story begins",
+"set": "desert",
+"move": "up",
+"see": "the last light leaves the dunes, the first stars",
+"secs": 3.7,
+"at": 3.4
+},
+{
+"line": "Fourteen hundred",
+"set": "desert",
+"move": "glide",
+"see": "dunes under the Milky Way, low over the sand",
+"secs": 3.8,
+"at": 7.1
+},
+{
+"line": "In the north,",
+"set": "map",
+"move": "glide",
+"see": "the land from very high at night, two far glows either side",
+"secs": 5.1,
+"at": 10.9
+},
+{
+"line": "And in the south,",
+"set": "map",
+"move": "down",
+"see": "down into the dark part of the land, no lamp in it",
+"secs": 8.4,
+"at": 16.0
+},
+{
+"line": "In the middle of that",
+"set": "valley",
+"move": "down",
+"see": "rock on every side, moonlight, a dry river bed",
+"secs": 9.4,
+"at": 24.4
+},
+{
+"line": "And in the middle of the",
+"set": "kaaba",
+"move": "in",
+"see": "the simple house of stone, no cloth, alone in the valley at dawn",
+"secs": 16.9,
+"at": 33.8
+},
+{
+"line": "And when the walls",
+"set": "kaaba",
+"move": "up",
+"see": "up the wall of rough stones to the open sky",
+"secs": 9.7,
+"at": 50.7
+},
+{
+"line": "@verse 2:129",
+"set": "sky",
+"move": "still",
+"see": "dark sky, the verse, silence",
+"secs": 22.7,
+"at": 60.4
+},
+{
+"line": "Then the centuries",
+"set": "kaaba",
+"move": "side",
+"see": "sand has gathered, the light crosses the wall once",
+"secs": 4.1,
+"at": 83.1
+},
+{
+"line": "They still walked",
+"set": "kaaba",
+"move": "around",
+"see": "a ring of rough standing stones around the house, no faces, half in the dark",
+"secs": 11.9,
+"at": 87.2
+},
+{
+"line": "If you had asked",
+"set": "sky",
+"move": "up",
+"see": "from the stones up to the stars",
+"secs": 11.8,
+"at": 99.1
+},
+{
+"line": "This city is",
+"set": "town",
+"move": "glide",
+"see": "flat clay roofs and small windows at evening",
+"secs": 5.9,
+"at": 110.9
+},
+{
+"line": "There is silk",
+"set": "market",
+"move": "side",
+"see": "rolls of silk, heaps of spice, a brass scale",
+"secs": 4.7,
+"at": 116.8
+},
+{
+"line": "If you are poor",
+"set": "market",
+"move": "in",
+"see": "the end of the same table: an empty bowl, a rope",
+"secs": 7.1,
+"at": 121.5
+},
+{
+"line": "And if you are born",
+"set": "house",
+"move": "in",
+"see": "a small clay house, a doll of cloth on the floor, the lamp burns low",
+"secs": 8.5,
+"at": 128.6
+},
+{
+"line": "Some of them take",
+"set": "tracks",
+"move": "glide",
+"see": "two lines of steps in the sand, large and small, going out",
+"secs": 6.0,
+"at": 137.1
+},
+{
+"line": "and come home",
+"set": "tracks",
+"move": "on",
+"see": "past the last dune: only the large ones come back",
+"secs": 2.8,
+"at": 143.1
+},
+{
+"line": "@verse 81:8-9",
+"set": "sky",
+"move": "still",
+"see": "the verse over the dark sand",
+"secs": 22.7,
+"at": 145.9
+},
+{
+"line": "A few people cannot",
+"set": "kaaba",
+"move": "side",
+"see": "a walking staff leaning on the wall of the house, morning",
+"secs": 14.5,
+"at": 168.6
+},
+{
+"line": "When a father",
+"set": "house",
+"move": "out",
+"see": "the same doll, now by a bright door, a bowl of milk beside it",
+"secs": 9.8,
+"at": 183.1
+},
+{
+"line": "He is looking for",
+"set": "desert",
+"move": "up",
+"see": "a thin line of light under a long night",
+"secs": 6.3,
+"at": 192.9
+},
+{
+"line": "But it is close",
+"set": "desert",
+"move": "in",
+"see": "the line grows",
+"secs": 6.7,
+"at": 199.2
+},
+{
+"line": "In a small house",
+"set": "house",
+"move": "side",
+"see": "a woven cradle, a folded shawl, dawn at the window",
+"secs": 18.6,
+"at": 205.9
+},
+{
+"line": "A boy. They",
+"set": "house",
+"move": "in",
+"see": "the light reaches the cradle, empty, the cloth warm",
+"secs": 6.7,
+"at": 224.5
+},
+{
+"line": "He never sees",
+"set": "road",
+"move": "glide",
+"see": "a camel's saddle beside a road, a small cairn",
+"secs": 11.5,
+"at": 231.2
+},
+{
+"line": "Then he goes to",
+"set": "kaaba",
+"move": "in",
+"see": "a carpet in the shade of the house, one small cushion beside the large one",
+"secs": 8.5,
+"at": 242.7
+},
+{
+"line": "Two years later",
+"set": "kaaba",
+"move": "out",
+"see": "the same carpet, evening, both places empty",
+"secs": 4.1,
+"at": 251.2
+},
+{
+"line": "Three times,",
+"set": "road",
+"move": "out",
+"see": "three small cairns under the evening star",
+"secs": 12.6,
+"at": 255.3
+},
+{
+"line": "His uncle takes",
+"set": "house",
+"move": "side",
+"see": "many bowls around one pot",
+"secs": 11.1,
+"at": 267.9
+},
+{
+"line": "He looks after",
+"set": "hills",
+"move": "glide",
+"see": "sheep on a dry green hill, early sun",
+"secs": 6.7,
+"at": 279.0
+},
+{
+"line": "Think about what",
+"set": "hills",
+"move": "in",
+"see": "one lamb far from the others",
+"secs": 12.7,
+"at": 285.7
+},
+{
+"line": "Years later he said",
+"set": "hills",
+"move": "up",
+"see": "from the flock to the sky",
+"secs": 7.1,
+"at": 298.4
+},
+{
+"line": "He never learned",
+"set": "house",
+"move": "in",
+"see": "a shelf with one closed book, dust in the light",
+"secs": 11.9,
+"at": 305.5
+},
+{
+"line": "He grows into",
+"set": "market",
+"move": "glide",
+"see": "the market from above, morning",
+"secs": 10.7,
+"at": 317.4
+},
+{
+"line": "Not about the price",
+"set": "market",
+"move": "in",
+"see": "the brass scale comes to rest, level",
+"secs": 6.3,
+"at": 328.1
+},
+{
+"line": "They stop using",
+"set": "house",
+"move": "in",
+"see": "a niche in the wall, small bags of gold, each tied with a different thread",
+"secs": 12.3,
+"at": 334.4
+},
+{
+"line": "One day a stranger",
+"set": "market",
+"move": "side",
+"see": "a spilled basket, dates on the ground",
+"secs": 12.0,
+"at": 346.7
+},
+{
+"line": "we will stand",
+"set": "house",
+"move": "around",
+"see": "one table, one bowl of water, many cups around it",
+"secs": 12.7,
+"at": 358.7
+},
+{
+"line": "There is a woman",
+"set": "caravan",
+"move": "glide",
+"see": "saddled loads in a line at first light",
+"secs": 15.4,
+"at": 371.4
+},
+{
+"line": "He comes back",
+"set": "caravan",
+"move": "side",
+"see": "the loads return in gold light, twice as many",
+"secs": 4.7,
+"at": 386.8
+},
+{
+"line": "But that is not",
+"set": "house",
+"move": "in",
+"see": "a door with a lamp beside it, half open",
+"secs": 7.9,
+"at": 391.5
+},
+{
+"line": "She is the one",
+"set": "house",
+"move": "in",
+"see": "two cups side by side, steam",
+"secs": 10.2,
+"at": 399.4
+},
+{
+"line": "They have a warm",
+"set": "house",
+"move": "out",
+"see": "small sandals by the door, four pairs",
+"secs": 7.7,
+"at": 409.6
+},
+{
+"line": "he stands up when",
+"set": "house",
+"move": "in",
+"see": "the door opens, light falls to the smallest pair",
+"secs": 6.7,
+"at": 417.3
+},
+{
+"line": "Then a flood",
+"set": "kaaba",
+"move": "side",
+"see": "wet stones, a broken corner",
+"secs": 8.1,
+"at": 424.0
+},
+{
+"line": "And when it is time",
+"set": "stone",
+"move": "down",
+"see": "the empty place in the corner, swords leaning on the wall",
+"secs": 14.4,
+"at": 432.1
+},
+{
+"line": "An old man says",
+"set": "kaaba",
+"move": "on",
+"see": "the open gate, the light in it",
+"secs": 13.1,
+"at": 446.5
+},
+{
+"line": "He asks for a cloth",
+"set": "stone",
+"move": "down",
+"see": "from straight above: the black stone on a wide cloth, four corners",
+"secs": 5.6,
+"at": 459.6
+},
+{
+"line": "Take a corner",
+"set": "stone",
+"move": "up",
+"see": "the four corners rise together",
+"secs": 8.8,
+"at": 465.2
+},
+{
+"line": "He is thirty five",
+"set": "town",
+"move": "up",
+"see": "the town at peace, evening lamps",
+"secs": 12.7,
+"at": 474.0
+},
+{
+"line": "But something is",
+"set": "climb",
+"move": "on",
+"see": "the last house, its lamp behind us",
+"secs": 8.1,
+"at": 486.7
+},
+{
+"line": "He sees the poor",
+"set": "climb",
+"move": "on",
+"see": "the last wall, then only rock",
+"secs": 11.8,
+"at": 494.8
+},
+{
+"line": "Have you ever felt",
+"set": "climb",
+"move": "up",
+"see": "the dark mountain ahead against the sky",
+"secs": 7.5,
+"at": 506.6
+},
+{
+"line": "Then the dreams",
+"set": "sky",
+"move": "around",
+"see": "stars, then the break of day, once, twice",
+"secs": 11.7,
+"at": 514.1
+},
+{
+"line": "And then he starts",
+"set": "mountain",
+"move": "glide",
+"see": "the mountain, steep and bare, at dusk",
+"secs": 8.5,
+"at": 525.8
+},
+{
+"line": "Near the top",
+"set": "cave",
+"move": "in",
+"see": "the rocks that lean on each other",
+"secs": 13.1,
+"at": 534.3
+},
+{
+"line": "He takes some water",
+"set": "inside",
+"move": "side",
+"see": "a water skin, a little bread, the mat",
+"secs": 7.7,
+"at": 547.4
+},
+{
+"line": "One night. Then",
+"set": "inside",
+"move": "still",
+"see": "the light crosses the floor, night, day, night",
+"secs": 2.8,
+"at": 555.1
+},
+{
+"line": "From the opening",
+"set": "inside",
+"move": "out",
+"see": "the town's lamps far below",
+"secs": 5.6,
+"at": 557.9
+},
+{
+"line": "And above it",
+"set": "sky",
+"move": "up",
+"see": "more stars than you have ever seen",
+"secs": 6.7,
+"at": 563.5
+},
+{
+"line": "When the food runs",
+"set": "house",
+"move": "in",
+"see": "a bag by the door, filled again, tied",
+"secs": 13.8,
+"at": 570.2
+},
+{
+"line": "He is forty",
+"set": "inside",
+"move": "in",
+"see": "the lamp, very small",
+"secs": 5.5,
+"at": 584.0
+},
+{
+"line": "It is night.",
+"set": "black",
+"move": "still",
+"see": "the lamp goes out",
+"secs": 8.8,
+"at": 589.5
+},
+{
+"line": "He is not alone",
+"set": "light",
+"move": "still",
+"see": "black, a very slow breath of light on the stone",
+"secs": 11.5,
+"at": 598.3
+},
+{
+"line": "Read.",
+"set": "light",
+"move": "still",
+"see": "the light a little nearer each time the word returns",
+"secs": 37.8,
+"at": 609.8
+},
+{
+"line": "@verse 96:1-5",
+"set": "black",
+"move": "still",
+"see": "the verse alone, one line at a time, complete silence",
+"secs": 22.7,
+"at": 647.6
+},
+{
+"line": "Read. In the name",
+"set": "light",
+"move": "out",
+"see": "the stone, softly lit from nowhere",
+"secs": 16.6,
+"at": 670.3
+},
+{
+"line": "And it did not say",
+"set": "light",
+"move": "in",
+"see": "dust turning in the light",
+"secs": 18.2,
+"at": 686.9
+},
+{
+"line": "Then he is alone",
+"set": "inside",
+"move": "out",
+"see": "the cave as before, the first grey of morning",
+"secs": 10.1,
+"at": 705.1
+},
+{
+"line": "He does not come",
+"set": "climb",
+"move": "down",
+"see": "the path down in the dark, moon behind clouds",
+"secs": 13.1,
+"at": 715.2
+},
+{
+"line": "Cover me, he says",
+"set": "house",
+"move": "in",
+"see": "the door, the lamp, a cloak",
+"secs": 8.8,
+"at": 728.3
+},
+{
+"line": "He tells her",
+"set": "house",
+"move": "side",
+"see": "the lamp, two shadows of cups, a folded cloak",
+"secs": 6.6,
+"at": 737.1
+},
+{
+"line": "Now, stop here",
+"set": "house",
+"move": "in",
+"see": "the flame alone",
+"secs": 16.9,
+"at": 743.7
+},
+{
+"line": "She looked at",
+"set": "house",
+"move": "side",
+"see": "the lamp burns taller, the room grows warm",
+"secs": 13.1,
+"at": 760.6
+},
+{
+"line": "You keep your family",
+"set": "hands",
+"move": "side",
+"see": "five small pictures: bowls around a pot, a heavy load set down, a full basket at a poor door, an open tent with a lamp, a staff under a leaning wall",
+"secs": 16.4,
+"at": 773.7
+},
+{
+"line": "She did not talk",
+"set": "house",
+"move": "out",
+"see": "the whole room warm, the dark outside",
+"secs": 7.5,
+"at": 790.1
+},
+{
+"line": "Her name was",
+"set": "house",
+"move": "in",
+"see": "the lamp in the window, seen from the night street",
+"secs": 7.9,
+"at": 797.6
+},
+{
+"line": "She takes him",
+"set": "scroll",
+"move": "side",
+"see": "old leaves of a book, a reed pen, a room of dust and light",
+"secs": 17.1,
+"at": 805.5
+},
+{
+"line": "this is the same",
+"set": "scroll",
+"move": "in",
+"see": "the page, no letter readable",
+"secs": 13.5,
+"at": 822.6
+},
+{
+"line": "They will drive",
+"set": "town",
+"move": "glide",
+"see": "the town from the roof, doors shut",
+"secs": 23.1,
+"at": 836.1
+},
+{
+"line": "A short time later",
+"set": "scroll",
+"move": "out",
+"see": "the same table, the pen laid down",
+"secs": 7.2,
+"at": 859.2
+},
+{
+"line": "And then, nothing.",
+"set": "inside",
+"move": "still",
+"see": "the cave, empty",
+"secs": 3.7,
+"at": 866.4
+},
+{
+"line": "Days. Then more",
+"set": "inside",
+"move": "still",
+"see": "light crossing the floor, day after day",
+"secs": 2.8,
+"at": 870.1
+},
+{
+"line": "People don't talk",
+"set": "sky",
+"move": "still",
+"see": "an empty white sky",
+"secs": 11.3,
+"at": 872.9
+},
+{
+"line": "He walks the hills",
+"set": "mountain",
+"move": "glide",
+"see": "bare hills at noon",
+"secs": 5.0,
+"at": 884.2
+},
+{
+"line": "Then, one day",
+"set": "sky",
+"move": "up",
+"see": "the horizon fills with light from edge to edge, only light",
+"secs": 19.9,
+"at": 889.2
+},
+{
+"line": "But this time",
+"set": "house",
+"move": "in",
+"see": "the cloak on the floor, the door open, day outside",
+"secs": 5.4,
+"at": 909.1
+},
+{
+"line": "@verse 74:1-5",
+"set": "sky",
+"move": "still",
+"see": "the verse in the open sky",
+"secs": 22.7,
+"at": 914.5
+},
+{
+"line": "Stand up. And",
+"set": "climb",
+"move": "up",
+"see": "the path climbs into morning",
+"secs": 15.8,
+"at": 937.2
+},
+{
+"line": "And there was another",
+"set": "town",
+"move": "glide",
+"see": "the town under low cloud",
+"secs": 10.6,
+"at": 953.0
+},
+{
+"line": "Have you ever thought",
+"set": "house",
+"move": "in",
+"see": "a dark room, a window, one star",
+"secs": 11.1,
+"at": 963.6
+},
+{
+"line": "@verse 93:1-5",
+"set": "morning",
+"move": "up",
+"see": "the first sun over the real hills, the verse in it",
+"secs": 22.7,
+"at": 974.7
+},
+{
+"line": "Your Lord has not",
+"set": "morning",
+"move": "glide",
+"see": "the light comes down the hills to the town",
+"secs": 3.0,
+"at": 997.4
+},
+{
+"line": "Did He not find you an",
+"set": "house",
+"move": "out",
+"see": "the cradle, the road, the bowl, each now in full sun",
+"secs": 16.1,
+"at": 1000.4
+},
+{
+"line": "So now, do the same",
+"set": "house",
+"move": "in",
+"see": "the door open, bread on the step",
+"secs": 17.0,
+"at": 1016.5
+},
+{
+"line": "It starts very",
+"set": "lamps",
+"move": "in",
+"see": "one lamp in the dark",
+"secs": 3.3,
+"at": 1033.5
+},
+{
+"line": "A boy of about",
+"set": "lamps",
+"move": "out",
+"see": "a second flame, then a third, then a fourth, each lit from the last",
+"secs": 18.7,
+"at": 1036.8
+},
+{
+"line": "They pray in secret",
+"set": "valley",
+"move": "glide",
+"see": "a narrow valley at night, a few lamps in it",
+"secs": 9.8,
+"at": 1055.5
+},
+{
+"line": "A blacksmith. A",
+"set": "lamps",
+"move": "out",
+"see": "a hammer, a shawl, a broken chain, a lamp beside each",
+"secs": 6.3,
+"at": 1065.3
+},
+{
+"line": "Look who comes",
+"set": "lamps",
+"move": "up",
+"see": "many lamps, from above, like stars",
+"secs": 6.2,
+"at": 1071.6
+},
+{
+"line": "And then one morning",
+"set": "safa",
+"move": "up",
+"see": "the small hill by the house, first sun",
+"secs": 9.8,
+"at": 1077.8
+},
+{
+"line": "They come. Of",
+"set": "safa",
+"move": "glide",
+"see": "from the hill: the town, every door open",
+"secs": 8.4,
+"at": 1087.6
+},
+{
+"line": "If I told you",
+"set": "safa",
+"move": "side",
+"see": "the ridge behind, what is behind it unseen",
+"secs": 9.2,
+"at": 1096.0
+},
+{
+"line": "And they say: yes",
+"set": "safa",
+"move": "in",
+"see": "the house in the morning sun",
+"secs": 16.7,
+"at": 1105.2
+},
+{
+"line": "It is very quiet",
+"set": "safa",
+"move": "still",
+"see": "dust settles on the empty square",
+"secs": 11.1,
+"at": 1121.9
+},
+{
+"line": "And they turn",
+"set": "safa",
+"move": "out",
+"see": "the doors close, the shade comes",
+"secs": 15.9,
+"at": 1133.0
+},
+{
+"line": "He could have kept",
+"set": "house",
+"move": "in",
+"see": "bags of gold on a table, a chair of silk",
+"secs": 11.3,
+"at": 1148.9
+},
+{
+"line": "He did not stop",
+"set": "climb",
+"move": "on",
+"see": "the path, on and on, storm light, then clear",
+"secs": 15.1,
+"at": 1160.2
+},
+{
+"line": "That cave is still",
+"set": "cave",
+"move": "in",
+"see": "the cave before sunrise",
+"secs": 11.3,
+"at": 1175.3
+},
+{
+"line": "But think about what",
+"set": "inside",
+"move": "out",
+"see": "from the dark of the cave to the opening",
+"secs": 3.8,
+"at": 1186.6
+},
+{
+"line": "A word.",
+"set": "sky",
+"move": "still",
+"see": "one point of light",
+"secs": 4.6,
+"at": 1190.4
+},
+{
+"line": "a child is learning",
+"set": "slate",
+"move": "in",
+"see": "a wooden slate, one letter in ink, still wet",
+"secs": 3.0,
+"at": 1195.0
+},
+{
+"line": "A mother is",
+"set": "house",
+"move": "in",
+"see": "a small bed, a lamp, a hand's width of cloth",
+"secs": 4.7,
+"at": 1198.0
+},
+{
+"line": "And millions",
+"set": "earth",
+"move": "out",
+"see": "from above, one light, then thousands, then the whole earth at night",
+"secs": 10.1,
+"at": 1202.7
+},
+{
+"line": "It was in this month",
+"set": "sky",
+"move": "up",
+"see": "the thin moon",
+"secs": 5.8,
+"at": 1212.8
+},
+{
+"line": "@verse 2:185",
+"set": "sky",
+"move": "still",
+"see": "the verse under the moon",
+"secs": 22.7,
+"at": 1218.6
+},
+{
+"line": "So here is what",
+"set": "inside",
+"move": "in",
+"see": "the lamp in the cave, lit",
+"secs": 14.5,
+"at": 1241.3
+},
+{
+"line": "Be honest, when",
+"set": "mountain",
+"move": "glide",
+"see": "the mountain at first light",
+"secs": 6.4,
+"at": 1255.8
+},
+{
+"line": "And find a quiet",
+"set": "cave",
+"move": "out",
+"see": "the small opening, the great sky",
+"secs": 9.7,
+"at": 1262.2
+},
+{
+"line": "You are holding",
+"set": "slate",
+"move": "in",
+"see": "a closed book on a cloth, one ribbon",
+"secs": 8.4,
+"at": 1271.9
+},
+{
+"line": "Turn the light",
+"set": "inside",
+"move": "in",
+"see": "the lamp grows until it fills the picture",
+"secs": 2.5,
+"at": 1280.3
+},
+{
+"line": "And read.",
+"set": "black",
+"move": "still",
+"see": "the word alone, then the title",
+"secs": 7.9,
+"at": 1282.8
+}
+]
