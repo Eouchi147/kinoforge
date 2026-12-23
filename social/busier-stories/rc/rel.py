@@ -76,7 +76,7 @@ def send(rid, name, path):
     url = f'https://uploads.github.com/repos/{repo()}/releases/{rid}/assets?name={urllib.parse.quote(name)}'
     for k in range(4):
         r = subprocess.run(['curl', '-sS', '--max-time', '1800', '-K', '-', '-H', 'Content-Type: application/octet-stream', '-H', 'Accept: application/vnd.github+json',
-                            '--data-binary', '@' + path, '-w', '\n%{http_code}', url], input=f'header = "Authorization: Bearer {os.environ["GH_TOKEN"]}"\n', capture_output=True, text=True)
+                            '-X', 'POST', '-T', path, '-w', '\n%{http_code}', url], input=f'header = "Authorization: Bearer {os.environ["GH_TOKEN"]}"\n', capture_output=True, text=True)
         body, _, code = r.stdout.rpartition('\n')
         if code == '201':
             j = json.loads(body); assert j['size'] == os.path.getsize(path) and j['state'] == 'uploaded', j
@@ -125,6 +125,8 @@ def selftest():
         assert put(base, w('f1.thumb.jpg', 'with f1')) == base      # beside its film
         A = assets(base); assert len(A) == 6 and all(r['draft'] for r in family(base)), A
         assert open(get(base, 'f0.txt', d + '/back')).read() == 'two, longer' and open(get(base, 'f4.txt', d + '/back')).read() == 'one 4'
+        with open(f'{d}/big.mp4', 'wb') as o: [o.write(os.urandom(1 << 20)) for _ in range(600)]      # the size of a long film
+        put(base, f'{d}/big.mp4'); get(base, 'big.mp4', d + '/back'); assert subprocess.run(['cmp', f'{d}/big.mp4', f'{d}/back/big.mp4']).returncode == 0
         print('selftest ok')
     finally:
         for r in family(base): api(f"releases/{r['id']}", '-X', 'DELETE')
