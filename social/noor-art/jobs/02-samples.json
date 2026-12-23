@@ -1,0 +1,233 @@
+{
+ "style": "Cinematic matte painting for an animated film, painterly brushwork with fine detail, luminous golden light, palette of olive green, linen cream, warm gold and clear sky blue, strong separation between foreground, middle ground and far background, atmospheric haze, bright and clean, majestic, empty of people, no text, no letters, no logo.",
+ "size": [
+  640,
+  1136
+ ],
+ "items": {
+  "c-stars": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "A silent desert of soft dunes under an immense glowing night sky full of stars, a pale band of the milky way, one distant mountain silhouette, deep blue with warm horizon light."
+  },
+  "c-market": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "An ancient Arabian trading town in a rocky valley at golden hour, mud brick houses, striped cloth awnings, stacks of spice sacks, jars and saddlebags, camels resting in the dusty street, warm dust in the light."
+  },
+  "c-caravan": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "A long camel caravan loaded with goods crossing golden desert dunes toward a rocky valley, seen from far away, long shadows, dust glowing in sunlight."
+  },
+  "c-stones": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "A ring of tall rough standing stones of different shapes in a dark sandy courtyard at night, lit from below by small oil lamps, long shadows, smoke drifting, an uneasy mood."
+  },
+  "c-doll": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "A small handmade cloth doll without a face lying alone on desert sand in evening light, soft wind marks in the sand, distant tents out of focus, tender and sad mood."
+  },
+  "c-path": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "A steep narrow rocky mountain path at night climbing toward a small cave, one small glowing lantern set on a rock beside the path, town lights tiny in the valley far below, starry blue sky."
+  },
+  "c-dawn": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "First morning light breaking over layered desert mountains, a brilliant line of gold splitting a deep blue sky, mist in the valleys, pure and clear."
+  },
+  "c-home": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "A humble ancient mud brick house at night with a warm lit wooden doorway, a folded cloth bundle and a water skin on the doorstep, palm tree beside it, calm blue night."
+  },
+  "c-light": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "The inside of a small rock cave completely filled with overwhelming soft white and gold light pouring in through the opening, dust glittering in the light, rough stone walls glowing, no creature, no figure."
+  },
+  "m-harbour": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "A calm tropical island harbour with wooden houses on stilts, a wooden mosque with a three tiered pyramid roof, coconut palms, green volcano behind, small boats, soft golden morning light."
+  },
+  "m-fort": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "An ancient desert fortress with plain banners in the wind at sunset, tents and campfires outside its walls, dramatic orange clouds, wide plain in front."
+  },
+  "m-persia": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "An old Persian city of turquoise tiles, brick arches and gardens with cypress trees and a long reflecting pool, soft morning haze, mountains behind."
+  },
+  "m-gate": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "A great carved wooden gate standing open in a cream stone wall, warm light and a green garden with a fountain beyond it, petals drifting."
+  },
+  "f-dress": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "An embroidered cream wedding dress hanging alone in a dim bedroom beside a rain covered window, cold grey blue light, empty chair, quiet and sad mood."
+  },
+  "f-hall": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "An empty wedding hall decorated with too many flowers, gold chairs and hanging lamps, cold muted light, a single wilted flower on the floor in the foreground."
+  },
+  "f-masjid": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "The first simple mosque of Madinah, trunks of palm trees as columns, a roof of palm branches, sand floor striped with sunlight, a peaceful courtyard, bright and warm."
+  },
+  "f-rings": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "Two simple wedding rings resting on an open handwritten marriage paper on a wooden table, one ring apart from the other, window light, blurred olive branch, close view."
+  },
+  "f-tea": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "A small table with two glasses of mint tea and an open window onto an olive garden in warm afternoon light, two empty chairs facing each other, gentle and loving mood."
+  },
+  "a-room": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "A cosy bedroom at night with an open notebook and pen on a desk, a small lamp, and a soft mysterious golden glow in the air beside an empty chair, stars through the window."
+  },
+  "a-clay": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "Wet terracotta clay and dark rich earth with water running through it, a small green sprout, close view, warm sunlight."
+  },
+  "a-fire": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "A tall pure smokeless flame of deep orange and blue rising alone in darkness, elegant ribbons of fire, no smoke, close view."
+  },
+  "a-light": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "Pure white and gold light flowing in soft ribbons and rays through blue darkness, glittering particles, elegant and calm, only light, no creature."
+  },
+  "a-heaven": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "Vast shining halls of cloud and light high above the earth, tall luminous arches of pale gold made of light, endless rivers of tiny glowing sparks moving toward them, no creature, no figure."
+  },
+  "k-tent": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "A large black goat hair desert tent with a welcoming fire in front of it at dusk, many footprints in the sand leading to its entrance, carpets and brass coffee pots, warm glow."
+  },
+  "k-embers": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "A dying campfire of grey ash and last orange embers beside an empty folded tent in a cold blue dawn desert, windblown sand, close view."
+  },
+  "k-cloud": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "One great rain cloud pouring silver rain over a dry golden field with the first green shoots, sun rays breaking behind the cloud."
+  },
+  "k-bird": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "One small white bird flying high above a wide calm sea at sunrise, huge open sky, golden path of light on the water."
+  },
+  "k-window": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "One small lit window in a dark sleeping old city at night, countless stars above, deep blue with a warm golden point of light."
+  },
+  "cave-mountain": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "A steep mountain of bare rock rising high above a desert valley at dusk, a small dark cave opening near its summit catching the last sunlight, a tiny ancient Arabian town of mud brick houses far below in the valley, first stars appearing in a glowing sky."
+  },
+  "cave-inside": {
+   "size": [
+    1136,
+    640
+   ],
+   "p": "View from inside a small rough stone cave looking out through its narrow opening at a vast starry night sky over desert mountains, a woven mat, a clay water jug and a little cloth with dates on the cave floor, warm glow of one small clay oil lamp."
+  },
+  "angel-horizon": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "An endless sky above a calm desert horizon filled from edge to edge with immense soft radiance, layered ribbons of white and gold light spreading outward like a sunrise that fills the whole sky, tiny dunes below giving a sense of enormous scale, only light, no creature, no figure, no wings."
+  },
+  "myth-ship": {
+   "size": [
+    640,
+    1136
+   ],
+   "p": "A traditional wooden Arab dhow trading ship with cream sails crossing a turquoise tropical sea toward green volcanic islands with palm trees at golden morning, bundles of cloth and spice sacks on its deck, gentle waves in the foreground."
+  }
+ }
+}

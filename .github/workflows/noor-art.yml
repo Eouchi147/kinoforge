@@ -20,12 +20,12 @@ jobs:
     needs: plan
     runs-on: ubuntu-24.04
     timeout-minutes: 80
-    strategy: { fail-fast: false, max-parallel: 18, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
+    strategy: { fail-fast: false, max-parallel: 14, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
-        with: { path: m, key: noor-art-models-1 }
-      - run: pip install -q --break-system-packages pillow transformers && pip install -q --break-system-packages torch --index-url https://download.pytorch.org/whl/cpu
+        with: { path: m, key: noor-art-models-2 }
+      - run: pip install -q --break-system-packages torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q --break-system-packages pillow transformers spandrel spandrel_extra_arches
       - env: { GH_TOKEN: '${{ github.token }}' }
         run: bash social/noor-art/make.sh "${{ needs.plan.outputs.f }}" "${{ matrix.id }}"
       - uses: actions/upload-artifact@v4

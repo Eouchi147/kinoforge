@@ -76,5 +76,8 @@ q = np.ones(N); t = np.arange(N) / SR
 if F['verse']: v = F['verse']; q = np.interp(t, [v['t0'] - .9, v['t0'] + .1, v['t1'] - .6, v['t1'] + .5], [1, 0, 0, 1])
 if F['film'] == 'culture': q *= np.interp(t, [F['warm'] - 1.2, F['warm'] - .4, F['warm'] + .6], [1, .15, 1])
 mix = nar * 1. + bed * q[:, None]; mix[-SR // 10:] *= np.linspace(1, 0, SR // 10)[:, None]; mix = np.tanh(mix * 1.1) / 1.1
-raw = (np.clip(mix, -1, 1) * 32767).astype('<i2').tobytes(); af = 'loudnorm=I=-14:TP=-1.2:LRA=11'
-subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', '-af', af, '-ar', str(SR), out], input=raw, check=True); print('sound', out, round(N / SR, 1), 's')
+# one steady gain to -14 LUFS (a moving one would lift the wind between sentences), then a true limiter
+import re
+mix = mix / max(1, np.abs(mix).max()); raw = (mix * 32767).astype('<i2').tobytes(); I = ['ffmpeg', '-nostats', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-']
+m = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', subprocess.run([*I, '-af', 'ebur128', '-f', 'null', '-'], input=raw, capture_output=True).stderr.decode())[-1])
+subprocess.run([*I, '-v', 'error', '-af', f'volume={-14 - m:.2f}dB,alimiter=limit=0.87:attack=3:release=80:level=false', out], input=raw, check=True); print('sound', out, round(N / SR, 1), 's, was', m, 'LUFS')
