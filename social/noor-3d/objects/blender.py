@@ -7,7 +7,7 @@ from drape import drape
 SETTINGS = {'samples': 64, 'look': 'AgX - Medium High Contrast', 'exposure': .7, 'max_bounces': 6}; EACH = 10.
 def V(on, light, a, b, lens=(38, 42), lit=0): return dict(on=on, light=light, a=a, b=b, lens=lens, lit=lit)
 # light: (sun power, sun from, sun colour, sky colour, sky power)
-AM, NOON, EVE, DIM, NONE = (6, (-.8, -.45, .55), '#ffd29a', '#8fa8c4', .55), (6.5, (-.35, -.5, .9), '#fff0d8', '#a9c0d8', .7), (4.5, (-.95, .1, .28), '#ff9f5a', '#6f86a6', .4), (2.2, (.9, .5, .5), '#ffe2b8', '#5b6f8a', .22), (0, (0, 0, 1), '#ffffff', '#0e1a30', .05)
+AM, NOON, EVE, DIM, NONE = (5.5, (-.7, -.95, .60), '#ffdcb0', '#a9bccf', 1.5), (5.5, (-.35, -1, .72), '#fff0d8', '#b9c8d6', 1.7), (4.2, (-.95, -.5, .34), '#ffb27a', '#8296b2', 1.0), (3.2, (.9, -.5, .7), '#ffe6c2', '#8496a8', .7), (0, (0, 0, 1), '#ffffff', '#0e1a30', .05)
 SHOTS = [
  V('market', AM, ((-1.35, -1.25, 1.55), (-.25, .1, .82)), ((.75, -1.35, 1.45), (.35, .1, .82)), (34, 34)),                     # silk, spice, the scale
  V('market poor', EVE, ((1.05, -.75, 1.2), (1.42, .02, .82)), ((1.22, -.5, 1.05), (1.45, .02, .80)), (40, 44)),                  # the end of the table: an empty bowl, a rope
@@ -16,7 +16,7 @@ SHOTS = [
  V('market spill', NOON, ((-.95, -2.0, .5), (.1, -1.0, .06)), ((.6, -2.05, .42), (.15, -1.0, .06)), (36, 40)),                   # a spilled basket
  V('scribe', DIM, ((-.75, -.95, 1.25), (0, .05, .8)), ((.2, -1.0, 1.15), (.08, .05, .8)), (36, 40)),
  V('scribe', DIM, ((.05, -.62, 1.12), (.0, .05, .80)), ((-.05, -.4, 1.02), (-.03, .05, .80)), (44, 50)),
- V('scribe away', (1.1, (.9, .5, .28), '#ffb27a', '#40526c', .2), ((.1, -.55, 1.05), (.1, .05, .8)), ((.35, -1.2, 1.35), (.05, .05, .8)), (44, 34)),
+ V('scribe away', (2.0, (.9, -.4, .4), '#ffb27a', '#5f7088', .45), ((.1, -.55, 1.05), (.1, .05, .8)), ((.35, -1.2, 1.35), (.05, .05, .8)), (44, 34)),
  V('lamps', NONE, ((0, -1.1, .42), (0, 0, .07)), ((0, -.75, .30), (0, 0, .07)), (44, 48), (1, 1)),
  V('lamps', NONE, ((.05, -.8, .32), (.05, .05, .06)), ((.35, -1.5, .75), (.35, .2, .04)), (44, 38), (1, 4.6)),                    # a second flame, a third, a fourth
  V('lamps gifts', NONE, ((-.45, -.75, .30), (-.25, .1, .06)), ((.75, -1.0, .42), (.65, .2, .06)), (38, 36), (4, 7)),               # a hammer, a shawl, a broken chain
@@ -28,7 +28,7 @@ DURATION = EACH * len(SHOTS)
 def build(bpy, ctx):
     K = Kit(bpy); G = {}; rng = np.random.default_rng(5); W = K.world('#8fa8c4', .5)
     def g(k, *o): G.setdefault(k, []).extend(x for x in o if x); return o[0]
-    T = lambda n, t, s, c, **k: tile(K, n, t, s, c, **k); wood = T('wood', 'wood_table_worn', 1.1, '#9a7350', bump=1.2); dark = T('dark', 'wood_table_worn', .7, '#5d4430', bump=1.5); linen = T('linen', 'rough_linen', .25, '#e8dcc2', rough=.95); wool = T('wool', 'rough_linen', .18, '#8a5a3a', rough=.98, bump=1.5); earth = T('earth', 'sandy_gravel', 1.8, '#c39c74', bump=.5, sat=.75); clayw = T('wall', 'clay_plaster', 1.8, '#d0a57c', bump=1.5); pot = K.mat('pot', '#a4643f', .75, bump=(18, .3, .006)); pale = K.mat('pale', '#c99a6b', .7, bump=(22, .25, .004)); leather = K.mat('leather', '#7a4b2b', .6, bump=(60, .35, .002)); brass = K.mat('brass', '#c79a45', .24, 1, bump=(30, .06, .002)); iron = K.mat('iron', '#3c3835', .5, .9, bump=(50, .3, .002)); parch = K.mat('parch', '#dcc595', .85, bump=(35, .35, .002))
+    T = lambda n, t, s, c, **k: tile(K, n, t, s, c, **k); wood = T('wood', 'wood_table_worn', 1.1, '#9a7350', bump=1.2); dark = T('dark', 'wood_table_worn', .7, '#5d4430', bump=1.5); linen = T('linen', 'rough_linen', .25, '#e8dcc2', rough=.95); wool = T('wool', 'rough_linen', .18, '#8a5a3a', rough=.98, bump=1.5); earth = T('earth', 'sandy_gravel', 1.8, '#c39c74', bump=.5, sat=.75); clayw = T('wall', 'plastered_wall_04', 2.2, '#d3b48f', bump=1.5, sat=.8); pot = K.mat('pot', '#a4643f', .75, bump=(18, .3, .006)); pale = K.mat('pale', '#c99a6b', .7, bump=(22, .25, .004)); leather = K.mat('leather', '#7a4b2b', .6, bump=(60, .35, .002)); brass = K.mat('brass', '#c79a45', .24, 1, bump=(30, .06, .002)); iron = K.mat('iron', '#3c3835', .5, .9, bump=(50, .3, .002)); parch = K.mat('parch', '#dcc595', .85, bump=(35, .35, .002))
     X, Y = np.meshgrid(np.linspace(-7, 7, 300), np.linspace(-6, 7, 300)); K.grid('ground', X, Y, .012 * (noise(X * 1.5, Y * 1.5, 3, 5) - .5), earth); wl = K.box('back', (9, .3, 3.4), clayw, .05, loc=(0, 1.9, 1.7)); g('_wall', wl)
     fl = K.box('fl', (12, 12, .1), None, 0, loc=(0, 0, -.05)); fl.hide_render = True
     # market: a long table under an awning
@@ -114,6 +114,6 @@ def shot(S, n, u):
             for o in obs: o.hide_render = not (k in on or (k == '_wall' and on & {'market', 'scribe'}))
         S['sun'].data.energy = L[0]; S['sun'].data.color = lin(L[2])[:3]; S['sun'].data.angle = .02; S['sun'].rotation_euler = mathutils.Vector([-q for q in L[1]]).to_track_quat('-Z', 'Y').to_euler(); b = S['W'].node_tree.nodes['Background']; b.inputs[0].default_value = lin(L[3]); b.inputs[1].default_value = L[4]
     c = mix(s['lit'][0], s['lit'][1], ease(.08, .92, u)) if s['lit'] else 0; tot = 0
-    for i, (k, f, p) in enumerate(S['LP']): a = min(1, max(0, c - i)) if k in on else 0; a = a * a * (3 - 2 * a); f.hide_render = a < .02; f.scale = (max(.01, a),) * 3; p.data.energy = (9 if 'many' in on else 14) * a; tot += a
-    S['fill'].data.energy = min(20, 4.5 * tot); e = u * u * (3 - 2 * u) * .35 + u * .65; at = lambda i: tuple(mix(np.array(s['a'][i], float), np.array(s['b'][i], float), e)); K.look(S['cam'], at(0), at(1), lens=mix(*s['lens'], e))
+    for i, (k, f, p) in enumerate(S['LP']): a = min(1, max(0, c - i)) if k in on else 0; a = a * a * (3 - 2 * a); f.hide_render = a < .02; f.scale = (max(.01, a),) * 3; p.data.energy = (2.6 if 'many' in on else 3.6) * a; tot += a
+    S['fill'].data.energy = {'scribe': 16, 'market': 10}.get(s['on'].split()[0], min(7, 1.3 * tot)) * (.5 if 'away' in on else 1); e = u * u * (3 - 2 * u) * .35 + u * .65; at = lambda i: tuple(mix(np.array(s['a'][i], float), np.array(s['b'][i], float), e)); K.look(S['cam'], at(0), at(1), lens=mix(*s['lens'], e))
 def frame(bpy, ctx, S, i, t): n = min(len(SHOTS) - 1, int(t / EACH)); shot(S, n, (t - n * EACH) / EACH)
