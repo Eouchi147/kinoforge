@@ -51,6 +51,7 @@ def kokoro(v, text, wav):  # open voices (Apache 2.0) on the runner itself: no k
 
 def chatterbox(v, text, wav, lang):  # Chatterbox Multilingual (MIT), speaks Arabic, also on the runner
     import torch, soundfile as sf
+    if 'tl' not in _K: _K['tl'] = torch.load; torch.load = lambda *a, **k: _K['tl'](*a, **dict(k, map_location='cpu'))
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     if 'cb' not in _K: _K['cb'] = ChatterboxMultilingualTTS.from_pretrained(device=torch.device('cpu'))
     kw = {'audio_prompt_path': os.path.join(B, v['ref_audio'])} if v.get('ref_audio') else {}; torch.manual_seed(v.get('seed', 3))

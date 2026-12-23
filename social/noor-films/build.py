@@ -14,7 +14,7 @@ for i, b in enumerate(D['beats']):
     else:
         f = f'{takes}/{film}-{i:02d}__{voice}'; T = json.load(open(f + '.json')); dur = T['duration']; hw = [w[0] for w in T['words']] or [0]; k = sum(n)
         ends = [w[1] for w in T['words']] or [dur]; dur = min(dur, ends[-1] + .3)
-        ws = hw if len(hw) == k else [hw[min(len(hw) - 1, round(j * (len(hw) - 1) / max(1, k - 1)))] for j in range(k)]
+        ws = hw if len(hw) == k else [.1 + j * (dur - .5) / k for j in range(k)] if len(hw) < .88 * k else [hw[min(len(hw) - 1, round(j * (len(hw) - 1) / max(1, k - 1)))] for j in range(k)]
         clips.append({'file': f + '.mp3', 'at': round(t, 3), 'dur': dur})
     st, j = [], 0
     for x, m in zip(b, n): st.append((t + ws[j], [round(t + w, 2) for w in ws[j:j + m]])); j += m
