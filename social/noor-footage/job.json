@@ -1,4 +1,76 @@
-{"find": {"sky": ["aurora timelapse", "clouds timelapse sun rays", "milky way timelapse night sky", "sunrise timelapse"],
- "space": ["Solar Dynamics Observatory sun", "nebula flight visualization", "earth from space station night timelapse", "galaxy zoom Hubble"],
- "nature": ["ocean waves aerial drone", "birds flock flying", "waterfall slow motion", "whale underwater", "bee flower slow motion", "mountains aerial drone"],
- "city": ["city street night timelapse", "train window rain", "city crowd walking timelapse", "rain window night", "subway station timelapse"]}}
+{
+ "get": {
+  "cat-a": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Multiwavelength_Flight_into_the_Cat%E2%80%99s_Head_Nebula_%281505697%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 14,
+   "credit": "Multiwavelength Flight into the Cat’s Head Nebula (1505697).webm | Producer: Gregory Bacon (STScI), Frank Summers (STScI); Visualization: Leah Hust | Public domain | https://commons.wikimedia.org/wiki/File:Multiwavelength_Flight_into_the_Cat%E2%80%99s_Head_Nebula_(1505697).webm",
+   "from": 4
+  },
+  "cat-b": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Multiwavelength_Flight_into_the_Cat%E2%80%99s_Head_Nebula_%281505697%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 14,
+   "credit": "Multiwavelength Flight into the Cat’s Head Nebula (1505697).webm | Producer: Gregory Bacon (STScI), Frank Summers (STScI); Visualization: Leah Hust | Public domain | https://commons.wikimedia.org/wiki/File:Multiwavelength_Flight_into_the_Cat%E2%80%99s_Head_Nebula_(1505697).webm",
+   "from": 34
+  },
+  "west": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Flight_to_Star_Cluster_Westerlund_2.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 14,
+   "credit": "Flight to Star Cluster Westerlund 2.ogv | NASA, ESA, Greg Bacon, Lisa Frattare, Zolt Levay, and Frank Summers (Viz3D Team, | Public domain | https://commons.wikimedia.org/wiki/File:Flight_to_Star_Cluster_Westerlund_2.ogv",
+   "from": 8
+  },
+  "sun-a": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20140130_SDO_m11463_Eclipse-Flare/collection.json",
+   "secs": 12,
+   "credit": "SDO Lunar Transit, Prominence Eruption, and M-Class Flare | GSFC | NASA, public domain | https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
+   "from": 15
+  },
+  "sun-b": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20140130_SDO_m11463_Eclipse-Flare/collection.json",
+   "secs": 12,
+   "credit": "SDO Lunar Transit, Prominence Eruption, and M-Class Flare | GSFC | NASA, public domain | https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
+   "from": 45
+  },
+  "spot": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20170804_SDO_m12105_SunSpot/collection.json",
+   "secs": 12,
+   "credit": "Two Weeks in the Life of a Sunspot | GSFC | NASA, public domain | https://images.nasa.gov/details/GSFC_20170804_SDO_m12105_SunSpot",
+   "from": 20
+  },
+  "orion": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Flight_Through_the_Orion_Nebula_in_Visible_Light_%28Dome_Version%29_%28SVS14658%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 12,
+   "credit": "Flight Through the Orion Nebula in Visible Light (Dome Version) (SVS14658).webm | NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Paul Morris, ADN | Public domain | https://commons.wikimedia.org/wiki/File:Flight_Through_the_Orion_Nebula_in_Visible_Light_(Dome_Version)_(SVS14658).webm",
+   "from": 40
+  },
+  "aur-fjord": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Nordlys_i_Kj%C3%A6rfjorden.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 9,
+   "credit": "Nordlys i Kjærfjorden.webm | WarningBrothers Studios | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Nordlys_i_Kj%C3%A6rfjorden.webm",
+   "from": 0
+  },
+  "aur-cloud": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Aurora_borealis_timelapse.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 12,
+   "credit": "Aurora borealis timelapse.webm | Harriniva Hotels&amp;Safaris | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Aurora_borealis_timelapse.webm",
+   "from": 30
+  },
+  "aur-nasa": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Alaskan_Aurora_Time_Lapse_%28SVS15077%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 12,
+   "credit": "Alaskan Aurora Time Lapse (SVS15077).webm | NASA's Scientific Visualization Studio - Amentum Services, Inc./Mike Toillion | Public domain | https://commons.wikimedia.org/wiki/File:Alaskan_Aurora_Time_Lapse_(SVS15077).webm",
+   "from": 6
+  },
+  "bee": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Apis_mellifera_flying_x40_SlowMotion02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 12,
+   "credit": "Apis mellifera flying x40 SlowMotion02.webm | Phonon.b | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Apis_mellifera_flying_x40_SlowMotion02.webm",
+   "from": 2
+  },
+  "grb": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Long_Gamma-Ray_Burst_%28SVS20378_-_GRB_Fly-in_4k_30fps_proRes%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "secs": 10,
+   "credit": "Long Gamma-Ray Burst (SVS20378 - GRB Fly-in 4k 30fps proRes).webm | NASA's Scientific Visualization Studio - Adriana Manrique Gutierrez, Francis Red | Public domain | https://commons.wikimedia.org/wiki/File:Long_Gamma-Ray_Burst_(SVS20378_-_GRB_Fly-in_4k_30fps_proRes).webm",
+   "from": 0
+  }
+ }
+}
