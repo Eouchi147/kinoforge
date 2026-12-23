@@ -1,0 +1,18 @@
+# Finds and cuts real footage with a licence that allows commercial use (public domain, CC0, CC BY). Lives on its branch only. Push social/noor-footage/job.json; see find.py. Results are committed to social/noor-footage/out/.
+name: noor-footage
+on:
+  push:
+    paths: ['social/noor-footage/job.json']
+permissions: { contents: write }
+jobs:
+  go:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash social/noor-films/setup.sh pillow
+      - run: python3 social/noor-footage/find.py social/noor-footage/job.json social/noor-footage/out
+      - run: |
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f social/noor-footage/out; git commit -qm "Noor footage of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
