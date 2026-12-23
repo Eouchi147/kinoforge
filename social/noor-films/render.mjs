@@ -10,6 +10,6 @@ const shot=async(t,q=93)=>{await pg.evaluate(t=>frame(t),t);return pg.screenshot
 if(th){await pg.evaluate(([k,r])=>thumb(k,r),[a,b]);fs.writeFileSync(`${out}/${a}-thumb.jpg`,await pg.screenshot({type:'jpeg',quality:92}))}
 else if(a=='cues')fs.writeFileSync(`${out}/${path.basename(tl,'.json')}.cues.json`,JSON.stringify(await pg.evaluate(()=>window.CUES||[])))
 else if(a=='at'){for(const t of b.split(','))fs.writeFileSync(`${out}/${path.basename(tl,'.json')}-${t}.jpg`,await shot(+t,88))}
-else{const N=Math.ceil(F.dur*F.fps),s=Math.floor(N*a/b),e=Math.floor(N*(+a+1)/b),ff=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate',F.fps,'-i','-','-c:v','libx264','-preset','medium','-crf',process.env.CRF||'17','-pix_fmt','yuv420p',`${out}/${path.basename(tl,'.json')}-${String(a).padStart(2,'0')}.mp4`],{stdio:['pipe','inherit','inherit']})
+else{const N=Math.ceil(F.dur*F.fps),s=Math.floor(N*a/b),e=Math.floor(N*(+a+1)/b),ff=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate',F.fps,'-i','-','-c:v','libx264','-preset','medium','-crf',process.env.CRF||'17','-vf','scale=in_range=pc:out_range=tv,format=yuv420p','-color_range','tv',`${out}/${path.basename(tl,'.json')}-${String(a).padStart(2,'0')}.mp4`],{stdio:['pipe','inherit','inherit']})
  for(let i=s;i<e;i++)if(!ff.stdin.write(await shot(i/F.fps)))await new Promise(r=>ff.stdin.once('drain',r)); ff.stdin.end();await new Promise(r=>ff.on('close',r));console.log('frames',e-s)}
 await br.close();srv.close()

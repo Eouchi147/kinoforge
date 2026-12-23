@@ -60,13 +60,13 @@ class Kit:
         c = k.D.cameras.new('c'); c.lens = lens; c.sensor_fit = 'HORIZONTAL'; c.clip_end = 5000; c.clip_start = .005; o = k.add('cam', c); k.b.context.scene.camera = o
         if fstop: c.dof.use_dof = True; c.dof.aperture_fstop = fstop
         return o
-    def look(k, o, loc, to, roll=0, focus=None, lens=None):
-        import mathutils; l, t = mathutils.Vector(loc), mathutils.Vector(to); o.location = l; q = (t - l).to_track_quat('-Z', 'Y'); o.rotation_euler = (q @ mathutils.Quaternion((0, 0, 1), roll)).to_euler(); o.data.dof.focus_distance = (mathutils.Vector(focus) - l).length if focus else (t - l).length
+    def look(k, o, loc, to, roll=0, focus=None, lens=None, up=(0, 0, 1)):
+        import mathutils; l, t = mathutils.Vector(loc), mathutils.Vector(to); o.location = l; f = (t - l).normalized(); u = mathutils.Vector(up); r = f.cross(u).normalized(); m = mathutils.Matrix((r, r.cross(f), -f)).transposed(); q = m.to_quaternion(); o.rotation_euler = (q @ mathutils.Quaternion((0, 0, 1), roll)).to_euler(); o.data.dof.focus_distance = (mathutils.Vector(focus) - l).length if focus else (t - l).length
         if lens: o.data.lens = lens
     def world(k, col, power=1.):
         w = k.D.worlds.new('w'); k.b.context.scene.world = w; w.use_nodes = True; n = w.node_tree.nodes['Background']; n.inputs[0].default_value = lin(col); n.inputs[1].default_value = power; return w
     def image(k, arr, name='i', data=False):  # HxWx3 uint8, top row first
-        h, w = arr.shape[:2]; i = k.D.images.new(name, w, h); a = np.ones((h, w, 4), np.float32); a[..., :3] = arr[::-1].reshape(h, w, -1) / 255.; i.pixels.foreach_set(a.reshape(-1)); i.colorspace_settings.name = 'Non-Color' if data else 'sRGB'; i.pack(); return i
+        h, w = arr.shape[:2]; i = k.D.images.new(name, w, h); i.colorspace_settings.name = 'Non-Color' if data else 'sRGB'; a = np.ones((h, w, 4), np.float32); a[..., :3] = arr[::-1].reshape(h, w, -1) / 255.; i.pixels.foreach_set(a.reshape(-1)); i.update(); i.pack(); return i
 def noise(X, Y, seed=0, oct=6, gain=.5, lac=2.03, ridge=False):
     """Smooth value noise in octaves; ridge gives sharp crests, as weathered rock has."""
     r = np.random.default_rng(seed); s = np.zeros_like(X, float); a = 1.; f = 1.; tot = 0; w = 1.
