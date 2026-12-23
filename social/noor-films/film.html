@@ -72,7 +72,7 @@ async function init(f,still){F=f;K=f.layout;[W,H]=f.size;const s=$('#s');s.class
  P=gl.createProgram();for(const[t,c]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const h=gl.createShader(t);gl.shaderSource(h,c);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(h);gl.attachShader(P,h)}gl.linkProgram(P);gl.useProgram(P);
  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(P,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
  for(const n of['A','Da','B','Db','R','ia','ib','ca','cb','fa','fb','ga','gb','mixv','T','cold','ex'])U[n]=gl.getUniformLocation(P,n);
- for(const n of new Set(f.scenes.map(x=>x.img))){const i=await load(`${f.art||'../noor-art/out'}/${n}.webp`),d=await load(`${f.art||'../noor-art/out'}/${n}.depth.webp`);
+ for(const n of new Set(f.scenes.map(x=>x.img))){const i=await load(`${f.art||'../noor-art/pics'}/${n}.webp`),d=await load(`${f.art||'../noor-art/pics'}/${n}.depth.webp`);
   const c=document.createElement('canvas');c.width=d.width/2;c.height=d.height/2;const x=c.getContext('2d');x.filter='blur(2px)';x.drawImage(d,0,0,c.width,c.height);tex[n]=[T2(i),T2(c),i.width,i.height]}
  const L=[['cave','High'],['x','x']];for(const x of ['Young Serif','Bricolage Grotesque','Newsreader'])await document.fonts.load('700 40px "'+x+'"','Aa');for(const x of['Alexandria','Lalezar','Noto Naskh Arabic','AQ'])await document.fonts.load('600 40px "'+x+'"','ابت');
  tag();window.ready=1}

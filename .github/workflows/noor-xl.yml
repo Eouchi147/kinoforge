@@ -1,5 +1,5 @@
 # Paintings for the Noor video series with an SDXL Lightning model on free CPU runners. Lives on its branch only.
-# Push social/noor-art/xl/<name>.json {"style","size","steps","items":{id:{"p","seed","size"}},"per":2}. Results: social/noor-art/out/.
+# Push social/noor-art/xl/<name>.json {"style","size","steps","items":{id:{"p","seed","size"}},"per":2}. Results: social/noor-art/pics/.
 name: noor-xl
 on:
   push:
@@ -28,7 +28,7 @@ jobs:
       - run: pip install -q torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q "diffusers<0.36" "transformers<5" accelerate safetensors pillow spandrel
       - run: python3 social/noor-art/xl.py "${{ needs.plan.outputs.f }}" out ${{ matrix.g }}
       - run: |
-          mkdir -p social/noor-art/out; cp out/* social/noor-art/out/
+          mkdir -p social/noor-art/pics; cp out/* social/noor-art/pics/
           git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add social/noor-art/out; git commit -qm "Noor pictures of run ${{ github.run_id }}" || exit 0
+          git add social/noor-art/pics; git commit -qm "Noor pictures of run ${{ github.run_id }}" || exit 0
           for k in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 15 + 3)); done; exit 1
