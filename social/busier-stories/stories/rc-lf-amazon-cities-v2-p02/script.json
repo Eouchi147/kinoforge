@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-amazon-cities-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Round one. In {1541|fifteen forty-one}, a Spanish army walked over the mountains from Quito. They were looking for cinnamon, and for El Dorado. And do you know what that means? It is not a city."
+  },
+  {
+   "say": "It means, the golden one. It was a man. In an old story from Colombia, a new king was covered in gold dust, and he went out on a lake, on a raft."
+  },
+  {
+   "say": "But there was no gold here, and soon there was no food. So about fifty men took a boat down the river, to find some dinner."
+  },
+  {
+   "say": "Their captain was Francisco de Orellana. And the river did not let them come back. Eight months later, they came out at the other end, in the Atlantic Ocean."
+  },
+  {
+   "say": "There was a priest in that boat, Gaspar de Carvajal, and he wrote it all down. Village after village. Good roads. Many, many canoes."
+  }
+ ]
+}

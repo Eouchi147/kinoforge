@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-stargate-v2-p10",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "In {1995|nineteen ninety-five}, the Cold War was over, and somebody asked a very normal question. Does it work? The CIA paid for a review, and two experts read everything from the lab."
+  },
+  {
+   "say": "One was Jessica Utts, who works with statistics. One was Ray Hyman, a psychologist who did not believe in it."
+  },
+  {
+   "say": "The surprise is that they agreed on something. The good scores were too many to be just luck. And then they stopped agreeing. For Utts, it was real."
+  },
+  {
+   "say": "For Hyman, it was too early to say. Other labs had not done it again. It could be the test, and not the mind."
+  },
+  {
+   "say": "But a spy has customers. So somebody asked the customers. You got a psychic report. Did it help?"
+  },
+  {
+   "say": "And they said that some of the big things were right. It is near water. There are buildings. But a spy needs a street, a day, a name."
+  }
+ ]
+}

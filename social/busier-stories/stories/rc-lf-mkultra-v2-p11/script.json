@@ -1,0 +1,12 @@
+{
+ "id": "rc-lf-mkultra-v2-p11",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "And this bill is still open. In July {2025|twenty twenty-five}, a judge in Quebec said that the patients and their families can go to court together."
+  },
+  {
+   "say": "The hospital asked a higher court to stop it. In November, that court said no. So this is not just old paper. The last page is not written yet."
+  }
+ ]
+}

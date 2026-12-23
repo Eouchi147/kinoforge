@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-stargate-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Now the army wanted psychic spies too. From {1977|nineteen seventy-seven}, it had a small team at Fort Meade, near Washington. You think of a secret laboratory, with blue lights. It was an old wooden building, and the roof was leaking."
+  },
+  {
+   "say": "The names were better than the roof. Gondola Wish. Grill Flame. Center Lane. Sun Streak. And then, Star Gate. The job was called remote viewing."
+  },
+  {
+   "say": "You sit in a quiet room. You get a number, and nothing else. You say what you see, and you draw it. Then somebody writes a report."
+  },
+  {
+   "say": "And there is a famous story. A plane was lost in Africa. Years later, Jimmy Carter, the former president, told it to a magazine."
+  },
+  {
+   "say": "A woman went into a trance, he said. She wrote down a place on the map. We sent our satellite there, and there was the plane."
+  }
+ ]
+}

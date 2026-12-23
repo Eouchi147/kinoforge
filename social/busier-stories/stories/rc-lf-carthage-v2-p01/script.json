@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-carthage-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "The phone rings at a newspaper, at the desk where people complain. The caller is a city. She says, my name is Carthage. I died in {146|one forty-six} BCE, and I have just read my obituary. It is full of mistakes."
+  },
+  {
+   "say": "You say that Rome covered my fields with salt. You say that I began with the skin of one cow."
+  },
+  {
+   "say": "And you say that I burned my own children. I would like some corrections, please. So, we took out a red pen. And we checked every line."
+  }
+ ]
+}

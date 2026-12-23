@@ -1,0 +1,12 @@
+{
+ "id": "rc-lf-amazon-cities-v2-p05",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "And under my trees, they found ditches, five metres deep. They found bridges, and ponds, and town squares, and roads up to fifty metres wide."
+  },
+  {
+   "say": "There were towns here, from about {1250|twelve fifty} to {1650|sixteen fifty}. He was looking for stone. But the towns were made of earth, and wood, and grass."
+  }
+ ]
+}

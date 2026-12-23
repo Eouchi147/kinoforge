@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-amazon-cities-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Round two. In {1925|nineteen twenty-five}, an English explorer walked in. Percy Fawcett. He had a hat, a map, and one letter: Z."
+  },
+  {
+   "say": "That was his name for a lost city, made of stone. He read about a place like that in an old Portuguese paper. He took his son, Jack, and Jack's best friend, Raleigh."
+  },
+  {
+   "say": "At the end of May, he wrote to his wife. You need have no fear of any failure. It was his last letter."
+  },
+  {
+   "say": "The Kalapalo people still tell the story. They saw the smoke of his campfire, every evening, for five days. And then, there was no more smoke."
+  },
+  {
+   "say": "So he was looking for me, and now the whole world was looking for him. Nobody found him. He is still hiding, after a hundred years."
+  },
+  {
+   "say": "And now the sad joke. He was very close. Years later, archaeologists came to the same land, together with the Kuikuro people, who live there."
+  }
+ ]
+}

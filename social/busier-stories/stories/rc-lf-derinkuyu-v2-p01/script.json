@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-derinkuyu-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Good morning, and welcome to the lift. Above us, there is a quiet little town in Turkey. Below us, there are maybe eighteen floors."
+  },
+  {
+   "say": "And there is not one brick down there. Nobody built this city. They took the stone out, and lived in the hole."
+  },
+  {
+   "say": "The town is called Derinkuyu, and the bottom is eighty-five metres down. That is a tall building, upside down. But look at the last button."
+  },
+  {
+   "say": "It has no number. Somebody wrote a question mark on it. We will press that one, too. Are you ready? Going down."
+  }
+ ]
+}

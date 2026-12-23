@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-stargate-v2-p08",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Later, the lab made a better test. A judge gets your words, and five pictures. Only one is the real one. So, let us play. These are my five."
+  },
+  {
+   "say": "One of them is in the envelope, and a computer picked it by luck. A lighthouse. A windmill. A waterfall. A big wheel at the fair. A ship with sails. Which one did you see? Choose now. One, two, three."
+  },
+  {
+   "say": "Now look at my three guesses. Something tall. Some water. Something that moves. The lighthouse is tall. The windmill turns. The waterfall? Tall, wet, and it never stops."
+  },
+  {
+   "say": "The wheel, by the river. The ship, on the sea. All five! I am a genius. Or my words are so big that everything fits inside."
+  },
+  {
+   "say": "I must be honest. We chose these five to be alike. In the real lab, they tried to make them different."
+  }
+ ]
+}

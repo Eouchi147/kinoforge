@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-mkultra-v2-p10",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Receipt number five was sent to Canada. A little more than {$60,000|sixty thousand dollars}, in four years, for a hospital in Montreal. The doctor was Ewen Cameron."
+  },
+  {
+   "say": "He was the first president of the World Psychiatric Association. And he had an idea. Clean the mind, like a blackboard. Then write on it again."
+  },
+  {
+   "say": "His patients came for help. Many of them were just very sad. He gave them drugs to sleep, for weeks. He gave them electric shocks, again and again."
+  },
+  {
+   "say": "And he played the same words from a tape, up to sixteen hours a day. Many of them forgot years of their own lives. Some of their children say that they grew up without a mother."
+  },
+  {
+   "say": "Did the doctor know that this was CIA money? Perhaps he never did. And the government of Canada paid much more. About half a million dollars."
+  },
+  {
+   "say": "In {1988|nineteen eighty-eight}, the CIA paid nine of his patients. Later, Canada paid seventy-seven. Hundreds of others asked, and the answer was no."
+  }
+ ]
+}

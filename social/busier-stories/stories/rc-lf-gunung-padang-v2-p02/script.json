@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-gunung-padang-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So, your name? Gunung Padang. And your address? The island of Java, in the green mountains south of Jakarta. I must say, you look wonderful."
+  },
+  {
+   "say": "On top of the hill, there are five terraces, one above the other, like very big steps. And to get there, you climb three hundred and seventy stone stairs. My knees say no, thank you."
+  },
+  {
+   "say": "The terraces are full of long, dark stones. One of them is called the stone lute. If you hit it, it sings. And in one story, a king built all of this in a single night. I love that story. My kitchen took four months."
+  },
+  {
+   "say": "In {1914|nineteen fourteen}, a Dutch archaeologist wrote about the place. Then, for more than fifty years, almost nobody cared. In {1979|nineteen seventy-nine}, three farmers found it again. And today, people come up here to pray, or just to be quiet for a moment."
+  }
+ ]
+}

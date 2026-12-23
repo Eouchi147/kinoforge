@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-mkultra-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Receipt number one. {$3,000|three thousand dollars}, for a magician. His name was John Mulholland, and he was famous in New York. Why does a spy need a magician? To learn how to put something in your drink, while you look at his other hand."
+  },
+  {
+   "say": "To understand it, we need a fear. In {1950|nineteen fifty}, a journalist gave America a new word. Brainwashing."
+  },
+  {
+   "say": "Then, in the Korean War, American pilots signed papers that said that they had used germs as a weapon. America said that it was not true. So, had somebody changed their minds, from the inside?"
+  },
+  {
+   "say": "In April {1953|nineteen fifty-three}, the head of the CIA, Allen Dulles, gave a speech about brain warfare. In this war, he said, the West was somewhat handicapped. Three days later, he said yes to a secret programme of his own. MKUltra."
+  },
+  {
+   "say": "The man in charge was a chemist, Sidney Gottlieb. His favourite tool was a new drug, LSD. A very small amount can change everything that you see and hear, for hours."
+  }
+ ]
+}

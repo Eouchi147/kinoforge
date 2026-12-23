@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-stargate-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "There is a picture in this envelope. I am not going to show it to you. I want you to see it anyway."
+  },
+  {
+   "say": "Close your eyes for three seconds. What comes? A colour? A shape? A place? Say it out loud, even if there are people on the bus."
+  },
+  {
+   "say": "It sounds silly. But for {23|twenty-three} years, the United States paid people to do this for real. The pictures were secret bases. The programme had many names, and the last one was Star Gate. So keep your answer. At the end, we open the envelope."
+  }
+ ]
+}

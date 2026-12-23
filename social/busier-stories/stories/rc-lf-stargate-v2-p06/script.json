@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-stargate-v2-p06",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So, how do you test a psychic? In California, the scientists had a plan. They put more than a hundred places in envelopes, and they locked them in a safe."
+  },
+  {
+   "say": "One team took an envelope and drove to the place. The psychic stayed in the lab, and said what he saw."
+  },
+  {
+   "say": "Then a judge got all the texts, and visited all the places. Which text goes with which place? If it is only luck, the judge will be wrong most of the time."
+  },
+  {
+   "say": "But the judge was right, again and again. In {1974|nineteen seventy-four}, it was in Nature, one of the most famous science magazines in the world."
+  },
+  {
+   "say": "Far away, in New Zealand, two psychologists tried it. David Marks and Richard Kammann. They did thirty-five tests, and they got nothing. So they read the old papers, very slowly."
+  },
+  {
+   "say": "And there it was. In one text, somebody talks about yesterday's two targets. In others, there is a date. You can put them in order, and you do not need any magic."
+  }
+ ]
+}

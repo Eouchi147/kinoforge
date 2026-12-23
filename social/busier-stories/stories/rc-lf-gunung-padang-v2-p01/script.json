@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-gunung-padang-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Good evening, and welcome to the club of the oldest buildings on Earth. I work at the door."
+  },
+  {
+   "say": "It is a quiet job, because most of our guests are made of stone. But I have one rule. Before you come in, I need to see your ID."
+  },
+  {
+   "say": "And tonight, there is a hill at my door. A green hill, from Indonesia. How old are you, please? Twenty-seven thousand years, it says. Twenty-seven thousand!"
+  },
+  {
+   "say": "That is older than everybody inside. It is older than bread. OK. I am not saying no. But I am going to look at this ID very, very carefully."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-green-sahara-v2-p05",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Do you like fishing? Then I can offer you a place at Gobero, in Niger. A quiet lake, three kilometres wide, and never more than three metres deep."
+  },
+  {
+   "say": "There are catfish, and big Nile perch. Please bring your own harpoon. The other guests make theirs from bone."
+  },
+  {
+   "say": "How do we know all this? Because of dinosaurs. In {2000|the year two thousand}, a team led by Paul Sereno was looking for dinosaurs in the desert. And they found people. About {200|two hundred} graves, on an old dune."
+  },
+  {
+   "say": "The first ones came to fish, almost ten thousand years ago. Then the lake dried up, and for about a thousand years, nobody was buried there. And when the water came back, people came back too. Now they also had cattle."
+  },
+  {
+   "say": "Here, I will put the brochure down for a moment. About {5,300|five thousand three hundred} years ago, a woman and two children were buried here together, with their arms around each other."
+  }
+ ]
+}

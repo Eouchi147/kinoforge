@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-green-sahara-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Are you tired? Do you need a holiday? Then look at this one. A warm beach. A blue lake, as big as a sea."
+  },
+  {
+   "say": "Fresh fish, every day. Hippos in the water, and giraffes in the garden. And all of it is in the middle of the Sahara."
+  },
+  {
+   "say": "There is only one small problem. This offer ended about {5,000|five thousand} years ago. But please, sit down. I still have the brochure. I can tell you who stayed there, what the guests painted on the walls, and why we had to close."
+  }
+ ]
+}

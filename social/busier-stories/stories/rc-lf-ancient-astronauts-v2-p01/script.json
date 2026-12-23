@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-ancient-astronauts-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Good evening, and welcome to the Ancient World Awards. Tonight, we give the prizes that these people never got. Best painting. Best carving."
+  },
+  {
+   "say": "Best drawing. And one nominee is on the list for every single prize. He comes from very far away. He is a visitor from space."
+  },
+  {
+   "say": "Since {1968|nineteen sixty-eight}, millions of people have believed that he helped to make the wonders of the ancient world. So tonight, we finally open the envelopes. And there is only one rule. To win, somebody must show that you were there."
+  }
+ ]
+}

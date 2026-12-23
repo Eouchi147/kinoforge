@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-green-sahara-v2-p03",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "You want to know about the weather. At its best, it rained here about ten times more than today. And who paid for that? The Earth did. Our planet wobbles, very slowly, like a spinning top. One turn takes about {20,000|twenty thousand} years."
+  },
+  {
+   "say": "About {10,000|ten thousand} years ago, that wobble brought us closest to the Sun in the northern summer. So the summer sun over North Africa was about seven percent stronger. More sun, and more rain?"
+  },
+  {
+   "say": "Yes. Think of a hot day at the beach. The sand gets hot, but the sea stays cool. Hot air goes up over the land, and wet air comes in from the sea."
+  },
+  {
+   "say": "That is a sea breeze. And the African monsoon is like a sea breeze as big as a continent."
+  },
+  {
+   "say": "The stronger sun pulled it deep into the desert. Then the grass and the lakes helped, because they gave water back to the air. Green made more green."
+  }
+ ]
+}

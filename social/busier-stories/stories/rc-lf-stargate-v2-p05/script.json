@@ -1,0 +1,12 @@
+{
+ "id": "rc-lf-stargate-v2-p05",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Is it true? There is a secret memo from March {1979|nineteen seventy-nine}, maybe about the same plane. It says that the air force found an area like the one that the psychic described, and was checking what looked like a crash."
+  },
+  {
+   "say": "So, something happened. But how many psychics were asked? How many places were wrong? The story does not say. A good story never does. And me? Now I feel some water."
+  }
+ ]
+}

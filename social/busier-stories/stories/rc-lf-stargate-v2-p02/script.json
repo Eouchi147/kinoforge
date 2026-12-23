@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-stargate-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "California, {1974|nineteen seventy-four}. A man called Pat Price is looking at some numbers. They are coordinates, a place on the map."
+  },
+  {
+   "say": "It is a Soviet test base, they tell him, about ten thousand kilometres away. He used to be a police chief. Today he is a psychic spy."
+  },
+  {
+   "say": "That night, he draws a crane. Not the bird. A giant machine, on eight wheels. It is so big, he says, that a person only comes up to the middle of the wheel."
+  },
+  {
+   "say": "And the CIA has photos of that base, from space. They look at his drawing. They look at their photo. There is a crane. A giant one. With eight wheels."
+  },
+  {
+   "say": "How do you feel now? A bit cold? So did they. The CIA had started to pay for this in {1972|nineteen seventy-two}, because America had a fear. An army report said that the Soviets were ahead, in reading minds. Nobody wanted to lose that race."
+  }
+ ]
+}

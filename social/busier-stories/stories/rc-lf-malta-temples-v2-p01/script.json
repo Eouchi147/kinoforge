@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-malta-temples-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "One, two. One, two. Can you hear me at the back? Good. Then let us check the stage."
+  },
+  {
+   "say": "It is on Malta, a small island in the middle of the Mediterranean Sea. And it is a real rock show. The biggest stones here are as heavy as three elephants."
+  },
+  {
+   "say": "This show opened about {5,600|five thousand six hundred} years ago. There were no pyramids at Giza. There were no big stones at Stonehenge."
+  },
+  {
+   "say": "So who is the band? Why did they stop? And is there really a room under the ground that sings? Take your headphones. This is the sound check."
+  }
+ ]
+}

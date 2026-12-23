@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-mkultra-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Today you have a new job. You check receipts. Somebody gives you seven old boxes, a red pen, and a cup of coffee."
+  },
+  {
+   "say": "The first receipt is for a telescope, {$44.04|forty-four dollars and four cents}. The next one is for a magician. Then there is a very big bill for drinks. And the customer is the CIA."
+  },
+  {
+   "say": "The programme was called MKUltra. It tried to control the human mind. In {1973|nineteen seventy-three}, the CIA destroyed the secret files. But somebody forgot the receipts. So, let us do this the right way. There is one rule. We only sign what is on paper."
+  }
+ ]
+}

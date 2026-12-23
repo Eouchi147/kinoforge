@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-amazon-cities-v2-p06",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Round three is my favourite. In {1971|nineteen seventy-one}, the archaeologist Betty Meggers looked at my floor, and said, stop counting. Nobody is hiding in there."
+  },
+  {
+   "say": "And she had a good reason. My soil is poor. The rain washes all the good things out. I keep my money in the trees, not in the bank."
+  },
+  {
+   "say": "So you cut the trees, and you burn them, and you get food for a few years. Then the ground is tired. How can you feed a city like that? You cannot, she said. She called me a counterfeit paradise. A false one."
+  },
+  {
+   "say": "But look at this. In some places, my soil is black. It is full of charcoal, and bones, and broken pots. In Brazil, they call it terra preta, black earth."
+  },
+  {
+   "say": "It can have seventy times more charcoal than the ground next to it. Nature did not make that. People made it, with their rubbish. And the Kuikuro still make it today, on purpose."
+  }
+ ]
+}

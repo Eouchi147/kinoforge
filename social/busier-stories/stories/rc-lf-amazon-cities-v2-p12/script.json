@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-amazon-cities-v2-p12",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Now I have to tell you something. Some people never looked for these towns. They did not have to. The Kuikuro always lived with the old places."
+  },
+  {
+   "say": "And when the scientists wanted to fly over with a laser, the Kuikuro said no. These places are holy, and they are not for everybody."
+  },
+  {
+   "say": "So they talked, and they found another way. A small drone, and a pilot from their own people, Kumessi Kuikuro. And the map belongs to them. They decide who can look. That is the first rule of a good game. You ask, before you play."
+  },
+  {
+   "say": "And how do I hide a town? It is easy. The people go. A seed falls. And then I wait. At that lake in Ecuador, the forest looks very old and very wild."
+  },
+  {
+   "say": "But in the mud, scientists saw that it may be only about {120|one hundred and twenty} years old. That is my best trick. I look like I was always here."
+  }
+ ]
+}

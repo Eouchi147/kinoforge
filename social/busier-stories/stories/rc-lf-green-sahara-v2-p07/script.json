@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-green-sahara-v2-p07",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Can you swim? In {1933|nineteen thirty-three}, an explorer from Hungary, László Almásy, found a cave in the far south-west of Egypt. It almost never rains there."
+  },
+  {
+   "say": "And on the wall, there are little people, and they swim. So he called it the Cave of Swimmers. You may know his name from a film, The English Patient."
+  },
+  {
+   "say": "In {2002|two thousand two}, another cave was found, only ten kilometres away. That one is our guest book. About {8,000|eight thousand} figures, on one long wall. There are people, and animals with no head, and hundreds of hands."
+  },
+  {
+   "say": "Some of the hands are tiny, smaller than the hand of a baby. So a team measured real babies in a hospital. And no, those little hands are not human. They are most likely the feet of a reptile. Somebody signed our guest book with a lizard!"
+  }
+ ]
+}
