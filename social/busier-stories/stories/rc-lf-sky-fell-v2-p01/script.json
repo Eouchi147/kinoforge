@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-sky-fell-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Hello. You called about the heating? Let me look at my notes. The address is planet Earth, the northern half. The problem is that it was getting warm, and then the heating went off. And it stayed off for twelve hundred years."
+  },
+  {
+   "say": "And when was this? About twelve thousand nine hundred years ago. People have been fighting about this for a long time."
+  },
+  {
+   "say": "Some of them say that a comet did it. And six days before we wrote this film, there was a new report. So let me get my tools."
+  }
+ ]
+}

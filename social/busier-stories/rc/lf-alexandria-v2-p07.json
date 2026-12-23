@@ -1,0 +1,37 @@
+{
+ "story": "rc-lf-alexandria-v2-p07",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Callimachus": "Cal-limma-cuss",
+    "Serapis": "Seh-ray-pis",
+    "Hypatia": "High-pay-sha",
+    "Euripides": "You-rippi-deez",
+    "Empedocles": "Em-peddo-cleez",
+    "Bagnall": "Bag-nal",
+    "Cassius Dio": "Cassius Dee-oh",
+    "Strabo": "Stray-bo",
+    "Plutarch": "Ploo-tark"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Callimachus": "Cal-limma-cuss",
+    "Serapis": "Seh-ray-pis",
+    "Hypatia": "High-pay-sha",
+    "Euripides": "You-rippi-deez",
+    "Empedocles": "Em-peddo-cleez",
+    "Bagnall": "Bag-nal",
+    "Cassius Dio": "Cassius Dee-oh",
+    "Strabo": "Stray-bo",
+    "Plutarch": "Ploo-tark"
+   }
+  }
+ ]
+}

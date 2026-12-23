@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-herculaneum-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Now, please, do not try this at home. The first doctors had one idea. Cut it! They cut the rolls in half, with a knife."
+  },
+  {
+   "say": "They copied the page that they saw. Then they scraped it away, to see the next page. To read a page, they had to kill it."
+  },
+  {
+   "say": "Then, in {1753|seventeen fifty-three}, a priest came from Rome. His name was Antonio Piaggio. He was the first good doctor. He built a small machine. He put soft skin on the back of the paper, and thin threads. And he pulled. Very, very slowly."
+  },
+  {
+   "say": "How slowly? A letter from Naples says that one year of work opened half of one book. Half! I have patients who wait less for an appointment."
+  },
+  {
+   "say": "But it worked. And many other people tried other things. They tried gas. They tried chemicals. Sometimes, the patient was mush."
+  },
+  {
+   "say": "So today, there are two groups. There are the ones that somebody opened, and they are in thousands of little pieces."
+  }
+ ]
+}

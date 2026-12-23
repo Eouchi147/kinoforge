@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-antikythera-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Today, we are opening the oldest computer in the world. It has no battery. It has no plug. And it was under the sea for almost two thousand years. So, let us see what is in the box."
+  },
+  {
+   "say": "It is about as big as a shoe box. On the side, there was a handle. You turn it, and the sky moves. The Sun, the Moon, and maybe all the planets that people knew. It even tells you when the next Olympic Games are."
+  },
+  {
+   "say": "So who made a thing like that, more than a thousand years before the first clock with gears?"
+  },
+  {
+   "say": "And does it really do what it says on the box? This is an honest review. And I will read you the manual, too. Because we still have it."
+  }
+ ]
+}

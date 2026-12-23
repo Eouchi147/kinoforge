@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-alexandria-v2-p05",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "There is one more witness, Cassius Dio. He says that the stores at the harbour burned. There was grain in them, and there were books. So maybe the books were in boxes, next to the ships. Books burned, yes. But was that the library?"
+  },
+  {
+   "say": "Because look at this. About twenty-five years after the fire, a traveller called Strabo comes to the city. The scholars are still there. They are having lunch."
+  },
+  {
+   "say": "And about {130|a hundred and thirty} years after the fire, the libraries in Rome burn. So the emperor sends people to Alexandria, to copy the books. You do not send people to copy ash."
+  }
+ ]
+}

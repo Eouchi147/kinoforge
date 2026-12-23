@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-knossos-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Here is the front door. In {1900|nineteen hundred}, an Englishman called Arthur Evans came here to dig. But he was not the first."
+  },
+  {
+   "say": "A man from the town had already found the cellar, more than twenty years before. And his name, believe it or not, was Minos."
+  },
+  {
+   "say": "Now look at what Evans found. Rooms. And behind the rooms, more rooms. Stairs, and corridors, and corners. And one big courtyard in the middle."
+  },
+  {
+   "say": "The whole thing is almost as big as three football fields. He looked at it, and he thought, this is it. This is the Labyrinth."
+  },
+  {
+   "say": "The cellar is wonderful. Long, dark rooms, full of clay jars. Some of them are as tall as you are. They were for oil, and wine, and grain. You will never need to go shopping."
+  }
+ ]
+}

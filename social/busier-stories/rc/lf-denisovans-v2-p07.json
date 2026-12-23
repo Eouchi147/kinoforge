@@ -1,0 +1,21 @@
+{
+ "story": "rc-lf-denisovans-v2-p07",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Bianfu": "Byen-foo"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Bianfu": "Byen-foo"
+   }
+  }
+ ]
+}

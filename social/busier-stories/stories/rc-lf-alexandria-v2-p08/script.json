@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-alexandria-v2-p08",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Number four is a person. In the year {415|four fifteen}, a mob killed Hypatia. She was a teacher of mathematics, and it was a terrible crime. In the film, she saves the books. But no old writer puts her and the library in one story."
+  },
+  {
+   "say": "And number five. In the year {642|six forty-two}, Arab armies took the city. The story says that the caliph burned the books, to heat the baths, for six months."
+  },
+  {
+   "say": "But the first person who tells it lived more than five hundred years later. And the hero of the story was already dead before that war. Historians call it a legend. I call it a late claim."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "story": "rc-lf-antikythera-v2-p01",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Antikythera": "Anti-kith-era",
+    "Hipparchus": "Hip-parkus",
+    "Archimedes": "Arky-meedees",
+    "Cicero": "Sisser-oh",
+    "Corinth": "Corrinth"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Antikythera": "Anti-kith-era",
+    "Hipparchus": "Hip-parkus",
+    "Archimedes": "Arky-meedees",
+    "Cicero": "Sisser-oh",
+    "Corinth": "Corrinth"
+   }
+  }
+ ]
+}

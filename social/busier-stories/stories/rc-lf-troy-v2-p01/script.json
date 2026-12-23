@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-troy-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Good evening, bakers! Tonight, we have only one cake on the table. It is five thousand years old, and it has nine layers. And I am sorry to tell you, somebody burnt the seventh."
+  },
+  {
+   "say": "The cake is called Troy. It is a hill in the north-west of Turkey. You know the story. A queen runs away. A thousand ships. Ten years of war. And a big wooden horse, that nobody should have let in."
+  },
+  {
+   "say": "But was there a war? We have the cake. We have the recipe, and it is a poem. And we have a burnt layer, right in the middle."
+  },
+  {
+   "say": "So take a fork. We are going to eat our way down, and find out who left the oven on."
+  }
+ ]
+}

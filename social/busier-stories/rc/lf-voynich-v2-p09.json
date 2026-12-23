@@ -1,0 +1,33 @@
+{
+ "story": "rc-lf-voynich-v2-p09",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Voynich": "Voy-nitch",
+    "Baresch": "Bah-resh",
+    "Kircher": "Keer-ker",
+    "Greshko": "Gresh-koh",
+    "Elizebeth": "Elizabeth",
+    "Athanasius": "Atha-nay-shus",
+    "A I": "A.I."
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Voynich": "Voy-nitch",
+    "Baresch": "Bah-resh",
+    "Kircher": "Keer-ker",
+    "Greshko": "Gresh-koh",
+    "Elizebeth": "Elizabeth",
+    "Athanasius": "Atha-nay-shus",
+    "A I": "A.I."
+   }
+  }
+ ]
+}

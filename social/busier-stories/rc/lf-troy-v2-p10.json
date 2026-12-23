@@ -1,0 +1,37 @@
+{
+ "story": "rc-lf-troy-v2-p10",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Schliemann": "Shleeman",
+    "Hittites": "Hit-tites",
+    "Hittite": "Hit-tite",
+    "Wilusa": "Willoosa",
+    "Wilios": "Willy-os",
+    "Ilios": "Illy-os",
+    "Alaksandu": "Alak-sandoo",
+    "Alexandros": "Alexan-dross",
+    "Priam": "Pry-am"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Schliemann": "Shleeman",
+    "Hittites": "Hit-tites",
+    "Hittite": "Hit-tite",
+    "Wilusa": "Willoosa",
+    "Wilios": "Willy-os",
+    "Ilios": "Illy-os",
+    "Alaksandu": "Alak-sandoo",
+    "Alexandros": "Alexan-dross",
+    "Priam": "Pry-am"
+   }
+  }
+ ]
+}

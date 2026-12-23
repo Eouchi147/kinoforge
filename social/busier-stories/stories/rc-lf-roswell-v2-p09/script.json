@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-roswell-v2-p09",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So everything fits? Almost. The Air Force said that it was one special flight. Number four. It started on {4 June|the fourth of June}, from a base about {140|a hundred and forty} kilometres away. Ten days later, Mac found the mess."
+  },
+  {
+   "say": "But the people who do not agree have a very good card. It is the diary of the man in charge. For that same day, he wrote, no balloon flight, again, on account of clouds. You see? I told you. It is a weather report."
+  },
+  {
+   "say": "But read the next part. He also wrote that they did fly a microphone that day, up in a cluster of balloons. So, something went up."
+  },
+  {
+   "say": "Was it the big one, with the kites? Or a small one? The diary does not say. And nobody wrote down where it came down."
+  },
+  {
+   "say": "Later, one of the team took the old wind data, and he worked out the path. He said that it goes almost to the farm."
+  }
+ ]
+}

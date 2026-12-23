@@ -1,0 +1,24 @@
+{
+ "id": "rc-lf-alexandria-v2-p06",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "OK. How many books did you lose? You wrote, seven hundred thousand. Do you have a receipt?"
+  },
+  {
+   "say": "A historian called Roger Bagnall did what I do. He checked. He counted all the Greek writers that we know from that time. There are about {625|six hundred and twenty-five}."
+  },
+  {
+   "say": "If every one of them filled fifty rolls, that is about {31,000|thirty-one thousand} rolls. So where do the others come from? Maybe they had many copies. Or maybe somebody was generous with the zeros."
+  },
+  {
+   "say": "And one roll is not one book, like your book. It is more like one chapter. One long history could fill forty of them."
+  },
+  {
+   "say": "So we do not know the number. It was big. Maybe it was the biggest of its time. But probably not seven hundred thousand, sir."
+  },
+  {
+   "say": "I am not saying that you lie. People do this. They lose one old bike, and on the form, it was a very expensive bike. And after a few hundred years, the bike is made of gold."
+  }
+ ]
+}

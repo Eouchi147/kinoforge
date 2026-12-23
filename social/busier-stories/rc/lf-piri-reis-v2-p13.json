@@ -1,0 +1,33 @@
+{
+ "story": "rc-lf-piri-reis-v2-p13",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Piri": "Peer-ee",
+    "Reis": "Ray-iss",
+    "Ornofay": "Orno-fie",
+    "Hispaniola": "Hispan-yola",
+    "Ovo": "Oh-vo",
+    "Oceano": "Oh-chay-ahno",
+    "Mallery": "Mallory"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Piri": "Peer-ee",
+    "Reis": "Ray-iss",
+    "Ornofay": "Orno-fie",
+    "Hispaniola": "Hispan-yola",
+    "Ovo": "Oh-vo",
+    "Oceano": "Oh-chay-ahno",
+    "Mallery": "Mallory"
+   }
+  }
+ ]
+}

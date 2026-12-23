@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-alexandria-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Good morning, this is the insurance company. How can I help? You want to report a fire. Oh, I am so sorry. What burned? A library. Which library? The Library of Alexandria. OK. And who is calling, please? Everybody?"
+  },
+  {
+   "say": "Yes, we get this call a lot. Everybody says the same thing. There was one big fire, and all the books of the old world were gone in one night. It makes people really angry. It makes me angry, too."
+  },
+  {
+   "say": "So let us fill in the form. I need the date. I need the damage. And I have a small problem here. On my screen, I see five fires. So, which fire, sir?"
+  }
+ ]
+}

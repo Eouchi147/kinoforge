@@ -1,0 +1,31 @@
+{
+ "story": "rc-lf-sky-fell-v2-p10",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Dryas": "Dry-us",
+    "Clovis": "Kloh-viss",
+    "Hureyra": "Hoo-ray-ra",
+    "Gobekli Tepe": "Go-beckly Teppay",
+    "Mackenzie": "Muh-kenzie",
+    "Pelée": "Puh-lay"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Dryas": "Dry-us",
+    "Clovis": "Kloh-viss",
+    "Hureyra": "Hoo-ray-ra",
+    "Gobekli Tepe": "Go-beckly Teppay",
+    "Mackenzie": "Muh-kenzie",
+    "Pelée": "Puh-lay"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "story": "rc-lf-impossible-stones-v2-p03",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Baalbek": "Bahl-beck",
+    "Cusco": "Koos-koh"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Baalbek": "Bahl-beck",
+    "Cusco": "Koos-koh"
+   }
+  }
+ ]
+}

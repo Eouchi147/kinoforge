@@ -1,0 +1,35 @@
+{
+ "story": "rc-lf-knossos-v2-p09",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Knossos": "Nossos",
+    "Daedalus": "Dedda-lus",
+    "Theseus": "Thee-see-us",
+    "Ariadne": "Arry-adny",
+    "Minos": "My-noss",
+    "Taurus": "Tor-us",
+    "labrys": "lab-riss",
+    "Labrys": "Lab-riss"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Knossos": "Nossos",
+    "Daedalus": "Dedda-lus",
+    "Theseus": "Thee-see-us",
+    "Ariadne": "Arry-adny",
+    "Minos": "My-noss",
+    "Taurus": "Tor-us",
+    "labrys": "lab-riss",
+    "Labrys": "Lab-riss"
+   }
+  }
+ ]
+}

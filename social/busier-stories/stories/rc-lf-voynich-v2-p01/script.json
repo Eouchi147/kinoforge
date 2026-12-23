@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-voynich-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Welcome to the book club! Sit down, take a biscuit. I have one question. Who has read this month's book? Nobody? Good. Because nobody has read it in about six hundred years."
+  },
+  {
+   "say": "This is the Voynich manuscript. It has about two hundred and forty pages. It has plants that nobody can name for sure. And it has a whole alphabet that you will not find in any other book."
+  },
+  {
+   "say": "The best codebreakers in the world came to this club. And professors, and computers. And they all left with a headache. So tonight, we try again. Is there a message in this book? Or is somebody laughing at us?"
+  }
+ ]
+}

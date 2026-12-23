@@ -1,0 +1,12 @@
+{
+ "id": "rc-lf-sky-fell-v2-p15",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Scientists expect the boiler to slow down in this century. How much? That is a big argument, and they are measuring it right now."
+  },
+  {
+   "say": "So keep your logbook. And tell me. Who turned off the heating? Weigh it yourself."
+  }
+ ]
+}

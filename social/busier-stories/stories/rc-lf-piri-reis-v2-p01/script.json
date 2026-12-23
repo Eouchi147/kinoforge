@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-piri-reis-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Class, sit down, please. Today I am marking one piece of homework. It is late. It is about five hundred years late. The task was simple. Draw the world."
+  },
+  {
+   "say": "Here it is. It is drawn on the skin of a gazelle. Most of it is missing. There are monsters on the left side. And at the bottom, there is a long coast, where our maps have only sea."
+  },
+  {
+   "say": "Some people look at that coast, and they say, this is Antarctica! And they say, it has no ice on it."
+  },
+  {
+   "say": "So somebody mapped it before the ice came. Others say, no. The boy just ran out of paper. So, which is it? Let me get my red pen."
+  }
+ ]
+}

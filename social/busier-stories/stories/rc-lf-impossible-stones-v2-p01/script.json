@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-impossible-stones-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Hello! You called the moving company? Great. I have my clipboard, my belts, and a very good coffee. So, what do we have today? A piano? A big sofa? Just one item, you say. And it is a bit heavy."
+  },
+  {
+   "say": "Oh. That is not a piano. That is a stone. It is almost twenty metres long. And my little book says that it weighs about {1,650|one thousand six hundred and fifty} tonnes. That is more than a thousand cars. In one piece."
+  },
+  {
+   "say": "OK. I will not say no. In my job, we never say no. But I have some questions. Who ordered this? How did they move the other ones? And why does everybody on television say that it was impossible?"
+  }
+ ]
+}

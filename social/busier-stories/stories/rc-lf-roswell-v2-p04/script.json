@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-roswell-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Now we get the storm. The sheriff calls the army base. And this is not a normal base."
+  },
+  {
+   "say": "In {1947|nineteen forty-seven}, it has the only group in the world that is trained to drop the atomic bomb. They send a major, Jesse Marcel, to pick up the mess."
+  },
+  {
+   "say": "And on {8 July|the eighth of July}, this very careful, very secret base sends out the news. We have a flying disc! It goes around the world in a few hours. If you are ever sad about an email that you sent, think about that man."
+  },
+  {
+   "say": "By the evening, it is all over. In Texas, a general shows the pieces to the cameras. The weather officer looks at them, and he says, it is a balloon, with a radar target."
+  },
+  {
+   "say": "That is a kite of foil and sticks, so that the radar can see it. The next day, Mac says that he is sorry that he told anybody."
+  }
+ ]
+}

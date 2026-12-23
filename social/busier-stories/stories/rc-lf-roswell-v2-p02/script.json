@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-roswell-v2-p02",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "We start on a sheep farm, about {100|a hundred} kilometres north-west of Roswell. A man called Mac Brazel looks after the sheep."
+  },
+  {
+   "say": "In June, he is riding out to do his work, and he sees a mess on the ground. It is spread over about two hundred metres. He is busy. He leaves it."
+  },
+  {
+   "say": "Now, look at the big map. On {24 June|the twenty-fourth of June}, a pilot far away in the north-west says that he saw nine shiny things in the sky."
+  },
+  {
+   "say": "The newspapers call them flying saucers. And in two weeks, they are everywhere. It is like the flu. There is even a reward, if you can bring one in."
+  },
+  {
+   "say": "So Mac hears about the saucers, and he thinks, wait. I have some strange stuff at home. He goes to town to sell his wool. And he tells the sheriff, very quietly, that maybe he has one."
+  }
+ ]
+}

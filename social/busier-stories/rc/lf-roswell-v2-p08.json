@@ -1,0 +1,27 @@
+{
+ "story": "rc-lf-roswell-v2-p08",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Brazel": "Brazzle",
+    "Mogul": "Moe-gull",
+    "Haut": "Howt",
+    "Marcel": "Mar-sell"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Brazel": "Brazzle",
+    "Mogul": "Moe-gull",
+    "Haut": "Howt",
+    "Marcel": "Mar-sell"
+   }
+  }
+ ]
+}

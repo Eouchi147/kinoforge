@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-roswell-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Good evening. Here is the weather for Roswell, New Mexico. It is July, {1947|nineteen forty-seven}. It will be hot and dry, with light wind from the south-west. And in the afternoon, there is a very good chance of flying saucers."
+  },
+  {
+   "say": "By the evening, the saucers will go away. There will be a weather balloon. Then it will be quiet, for about thirty years. After that, we expect a big storm. And it will not stop. It is still raining today."
+  },
+  {
+   "say": "So, what really fell out of that sky? Tonight we have the full map. And please stay until the end, because the answer is in a weather report. I am not joking. It is about clouds."
+  }
+ ]
+}

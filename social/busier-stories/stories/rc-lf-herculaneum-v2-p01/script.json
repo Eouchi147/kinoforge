@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-herculaneum-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Next patient, please. Hello. Come in, sit down. Oh. You cannot sit down. You are a piece of charcoal. So, tell me, where does it hurt? Everywhere. And when? When I open up."
+  },
+  {
+   "say": "That is a real problem. Because this patient is a book. It is about two thousand years old. A volcano cooked it. There are words inside. And if you try to open it, it falls apart, like burnt toast."
+  },
+  {
+   "say": "For almost three hundred years, doctors tried to help. Most of them made it worse. But in {2026|twenty twenty-six}, something changed. In the waiting room, one after another, the patients started to talk. So let us read the file."
+  }
+ ]
+}

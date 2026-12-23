@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-antikythera-v2-p12",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So who made it? You can look for a name, but there is nothing. There are only clues. The language is Greek."
+  },
+  {
+   "say": "The names of the months come from the family of Corinth. And on the dial for the games, there is probably a small festival from the island of Rhodes."
+  },
+  {
+   "say": "Rhodes is interesting. A great astronomer called Hipparchus worked there. And a Roman writer called Cicero had a teacher from Rhodes."
+  },
+  {
+   "say": "He says that this man made a ball that shows the Sun, the Moon, and five planets. And he says that Archimedes made one, too. So maybe this was not the only one."
+  },
+  {
+   "say": "Then where are the others? Well, bronze is money. When something breaks, you melt it. And then you have a pot, or a sword, or a coin. We only have this one because it sank."
+  }
+ ]
+}

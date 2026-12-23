@@ -1,0 +1,33 @@
+{
+ "story": "rc-lf-ufo-files-v2-p11",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Grusch": "Grush",
+    "Fravor": "Fray-ver",
+    "Mogul": "Mo-gull",
+    "U-2": "U two",
+    "UFOs": "U F O's",
+    "UFO": "U F O",
+    "CIA": "C I A"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Grusch": "Grush",
+    "Fravor": "Fray-ver",
+    "Mogul": "Mo-gull",
+    "U-2": "U two",
+    "UFOs": "U F O's",
+    "UFO": "U F O",
+    "CIA": "C I A"
+   }
+  }
+ ]
+}

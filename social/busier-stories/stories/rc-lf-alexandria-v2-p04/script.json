@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-alexandria-v2-p04",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So, fire number one. The year is {48 BCE|forty-eight B C E}. And the suspect is Julius Caesar."
+  },
+  {
+   "say": "He is stuck in the palace, in the middle of a war between Cleopatra and her brother. The enemy has ships. So he burns the ships. And the fire jumps to the land."
+  },
+  {
+   "say": "Did the books burn? Let us ask Caesar. He wrote about that day. He says, I burned the ships. He does not say one word about books. That is interesting. When my son breaks a glass, he also tells me about everything else."
+  },
+  {
+   "say": "And one of his men wrote, this city is almost safe from fire, because the houses have no wood in them. Sir, please never write that in a letter. We keep those."
+  },
+  {
+   "say": "So we ask other people. About a hundred years later, Seneca says, forty thousand books burned. Later, Plutarch says, it was the great library. And later again, a Roman writer says, seven hundred thousand! The fire is out, and it is still growing."
+  }
+ ]
+}

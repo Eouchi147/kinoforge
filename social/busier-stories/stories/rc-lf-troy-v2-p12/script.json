@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-troy-v2-p12",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "So what about the recipe? Homer's poem is from about {700 BC|seven hundred B C}. That is almost five hundred years after the fire. Imagine that nobody wrote down your grandmother's cake for five hundred years. People only sang it."
+  },
+  {
+   "say": "And yet, some of the old flavour is still there. The poem tells you about a helmet, made of the teeth of wild pigs."
+  },
+  {
+   "say": "Nobody wore that in Homer's time. But we have found them, in graves that are much older. So the singers remembered something real."
+  },
+  {
+   "say": "But they also added sugar. And the wooden horse? In Homer's war poem, there is no horse. The poem stops before the war is over."
+  },
+  {
+   "say": "The horse comes in other stories, later. And in our cake, we have found no horse. Wood burns, I know. But we still cannot put it on the plate."
+  }
+ ]
+}

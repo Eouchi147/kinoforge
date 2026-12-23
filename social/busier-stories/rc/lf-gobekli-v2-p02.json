@@ -1,0 +1,31 @@
+{
+ "story": "rc-lf-gobekli-v2-p02",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Göbekli": "Go-beckly",
+    "Tepe": "Teppay",
+    "Karahan": "Kara-hahn",
+    "Klaus": "Klowss",
+    "BC": "B C",
+    "Sweatman": "Swett-man"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Göbekli": "Go-beckly",
+    "Tepe": "Teppay",
+    "Karahan": "Kara-hahn",
+    "Klaus": "Klowss",
+    "BC": "B C",
+    "Sweatman": "Swett-man"
+   }
+  }
+ ]
+}

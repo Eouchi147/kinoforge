@@ -1,0 +1,15 @@
+{
+ "id": "rc-lf-gobekli-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "You want a big party. Good! But there are some problems. There are no shops, because there are no towns. There are no plates, because nobody here makes pots."
+  },
+  {
+   "say": "There are no cows, no sheep, and no bread from a field. And the year is about {9,500|nine thousand five hundred} BC."
+  },
+  {
+   "say": "And still, you want stone giants, five and a half metres tall, standing in the middle of the room. Don't worry. I am your party planner. And somebody has done this before."
+  }
+ ]
+}

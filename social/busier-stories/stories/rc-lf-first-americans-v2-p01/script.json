@@ -1,0 +1,18 @@
+{
+ "id": "rc-lf-first-americans-v2-p01",
+ "note": "Voice only, for a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Good evening, everybody, and welcome to the big one! The stadium is full. The prize is the oldest record in America. Who was here first?"
+  },
+  {
+   "say": "For most of the last century, there was only one champion. But tonight, somebody is at the door. And this one has no shoes."
+  },
+  {
+   "say": "Look at this. A footprint, in the mud of an old lake in New Mexico. You can see all five toes. It is small."
+  },
+  {
+   "say": "It is probably a teenager. And if the clock is right, this footprint is about eight thousand years older than the champion. Ladies and gentlemen, we have a problem!"
+  }
+ ]
+}
