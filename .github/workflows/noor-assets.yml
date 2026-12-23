@@ -11,7 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 social/noor-3d/assets/get.py social/noor-3d/assets/want.json social/noor-3d/assets
-      - run: pip install -q OpenEXR numpy pillow && python3 social/noor-3d/assets/sky.py social/noor-3d/assets || true
+      - run: pip install -q OpenEXR numpy pillow; [ -f social/noor-3d/assets/milkyway_2020_4k.jpg ] || python3 social/noor-3d/assets/sky.py social/noor-3d/assets || true
+      - run: python3 social/noor-3d/assets/earth.py social/noor-3d/assets | tee social/noor-3d/assets/earth-log.txt
       - run: |
           git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add -f social/noor-3d/assets; git commit -qm "Noor assets of run ${{ github.run_id }}" || exit 0
