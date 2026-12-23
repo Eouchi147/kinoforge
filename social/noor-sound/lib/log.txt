@@ -1,11 +1,98 @@
 no rpg-audio 'NoneType' object has no attribute 'group'
 no impact-sounds 'NoneType' object has no attribute 'group'
 no interface-sounds 'NoneType' object has no attribute 'group'
-no foley-sounds HTTP Error 404: Not Found
-ok paper | File:Turning a page.ogg | Public domain | 49558 | https://commons.wikimedia.org/wiki/File:Turning_a_page.ogg
-ok paper | File:Old book.ogg | Public domain | 1117992 | https://commons.wikimedia.org/wiki/File:Old_book.ogg
--- paper | File:WWS PrintingmachinetypePhoenix.ogg | CC BY 4.0 | 519869 | https://commons.wikimedia.org/wiki/File:WWS_PrintingmachinetypePhoenix.ogg
--- paper | File:WWS CashregisteratWolkoffHouseMuseum.ogg | CC BY 4.0 | 247437 | https://commons.wikimedia.org/wiki/File:WWS_CashregisteratWolkoffHouseMuseum.ogg
--- paper | File:The World on a Wire Show 1- Beautiful numbers, magic numbers, & illegal numbers (IA ep01 20190910).mp3 | CC BY 4.0 | 18361036 | https://commons.wikimedia.org/wiki/File:The_World_on_a_Wire_Show_1-_Beautiful_numbers,_magic_numbers,_%26_illegal_numbers_(IA_ep01_20190910).mp3
-ok paper | File:"A Bit O' Sunshine", by Daisy Allen (ca. 1907).oga | Public domain | 2671304 | https://commons.wikimedia.org/wiki/File:%22A_Bit_O%27_Sunshine%22,_by_Daisy_Allen_(ca._1907).oga
--- paper | File:NASA podcast Episode 180 Artemis Mission Management.mp3 | Public domain | 65649712 | https://commons.wikimedia.org/wiki/File:NASA_podcast_Episode_180_Artemis_Mission_Management.mp3
+no ui-audio 'NoneType' object has no attribute 'group'
+ok 100-cc0-sfx cc0=True 2921904 https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip
+ok 100-cc0-sfx cc0=True 758400 https://opengameart.org/sites/default/files/audio_preview/sfx_prev_0.ogg.mp3
+ok 100-cc0-sfx cc0=True 1861446 https://opengameart.org/sites/default/files/sfx_prev_0.ogg
+no 100-cc0-sfx HTTP Error 404: Not Found
+ok 100-cc0-sfx-2 cc0=True 1176192 https://opengameart.org/sites/default/files/audio_preview/sfx100v2_prev.ogg.mp3
+ok 100-cc0-sfx-2 cc0=True 2657211 https://opengameart.org/sites/default/files/sfx100v2_prev.ogg
+ok 100-cc0-sfx-2 cc0=True 2367871 https://opengameart.org/sites/default/files/sfx_100_v2.zip
+no 100-cc0-sfx-2 HTTP Error 404: Not Found
+ok 80-cc0-rpg-sfx cc0=True 1845114 https://opengameart.org/sites/default/files/80-CC0-RPG-SFX_0.zip
+ok 80-cc0-rpg-sfx cc0=True 779136 https://opengameart.org/sites/default/files/audio_preview/rpg_sfx_prev_0.ogg.mp3
+ok 80-cc0-rpg-sfx cc0=True 1809083 https://opengameart.org/sites/default/files/rpg_sfx_prev_0.ogg
+no 80-cc0-rpg-sfx HTTP Error 404: Not Found
+ok 100-cc0-metal-and-wood-sfx cc0=True 1990361 https://opengameart.org/sites/default/files/100-CC0-wood-metal-SFX.zip
+ok 100-cc0-metal-and-wood-sfx cc0=True 539520 https://opengameart.org/sites/default/files/audio_preview/metal_wood_prev.ogg.mp3
+ok 100-cc0-metal-and-wood-sfx cc0=True 1275116 https://opengameart.org/sites/default/files/metal_wood_prev.ogg
+no 100-cc0-metal-and-wood-sfx HTTP Error 404: Not Found
+ok 30-cc0-sfx-loops cc0=True 713472 https://opengameart.org/sites/default/files/audio_preview/sfx_loops_prev.ogg.mp3
+ok 30-cc0-sfx-loops cc0=True 3526706 https://opengameart.org/sites/default/files/sfx_loops.zip
+ok 30-cc0-sfx-loops cc0=True 1718160 https://opengameart.org/sites/default/files/sfx_loops_prev.ogg
+no 30-cc0-sfx-loops HTTP Error 404: Not Found
+ok 80-cc0-creature-sfx cc0=True 1885648 https://opengameart.org/sites/default/files/80-CC0-creature-SFX_0.zip
+ok 80-cc0-creature-sfx cc0=True 747648 https://opengameart.org/sites/default/files/audio_preview/creatures_sfx_prev_0.ogg.mp3
+ok 80-cc0-creature-sfx cc0=True 1814041 https://opengameart.org/sites/default/files/creatures_sfx_prev_0.ogg
+no 80-cc0-creature-sfx HTTP Error 404: Not Found
+ok 40-cc0-water-splash-slime-sfx cc0=True 591360 https://opengameart.org/sites/default/files/audio_preview/water_sfx_prev.ogg.mp3
+no 40-cc0-water-splash-slime-sfx HTTP Error 404: Not Found
+ok wind-loop cc0=False 93165 https://opengameart.org/sites/default/files/audio_preview/wind_preview_0.ogg.mp3
+no wind-loop HTTP Error 404: Not Found
+ok wind cc0=True 59861 https://opengameart.org/sites/default/files/Wind.ogg
+ok wind cc0=True 53498 https://opengameart.org/sites/default/files/audio_preview/Wind.ogg.mp3
+no wind HTTP Error 404: Not Found
+ok swishes-sound-pack cc0=True 27156 https://opengameart.org/sites/default/files/audio_preview/swishprev.mp3.ogg
+no swishes-sound-pack HTTP Error 404: Not Found
+no swish-bamboo-stick-weapon-swhoosh HTTP Error 404: Not Found
+no desert-wind HTTP Error 404: Not Found
+no page-flip HTTP Error 404: Not Found
+no night-ambience-loop HTTP Error 404: Not Found
+-- wind | File:Rain and wind in London 2026 08 28.wav | CC BY-SA 4.0 | 6050714 | https://commons.wikimedia.org/wiki/File:Rain_and_wind_in_London_2026_08_28.wav
+-- wind | File:20221229 - Abisko Turiststation at night - Wind and snow.wav | CC BY-SA 4.0 | 7774108 | https://commons.wikimedia.org/wiki/File:20221229_-_Abisko_Turiststation_at_night_-_Wind_and_snow.wav
+-- wind | File:Wind in Swedish pine forest at 25 mps.ogg | CC BY-SA 4.0 | 1909781 | https://commons.wikimedia.org/wiki/File:Wind_in_Swedish_pine_forest_at_25_mps.ogg
+-- wind | File:Strong winds before the Rain.ogg | CC BY-SA 4.0 | 79090 | https://commons.wikimedia.org/wiki/File:Strong_winds_before_the_Rain.ogg
+-- wind | File:En-us-wind farm.oga | CC BY-SA 4.0 | 35416 | https://commons.wikimedia.org/wiki/File:En-us-wind_farm.oga
+ok wind | File:Perseverance rover's SuperCam records wind on Mars.oga | Public domain | 2175337 | https://commons.wikimedia.org/wiki/File:Perseverance_rover%27s_SuperCam_records_wind_on_Mars.oga
+-- wind | File:Wind sounds 2020-05-10 1625.mp3 | CC BY-SA 4.0 | 24253824 | https://commons.wikimedia.org/wiki/File:Wind_sounds_2020-05-10_1625.mp3
+ok wind | File:Wind willows 05 grahame ap.ogg | Public Domain | 19465632 | https://commons.wikimedia.org/wiki/File:Wind_willows_05_grahame_ap.ogg
+ok wind | File:Wind willows 12 grahame ap.ogg | Public Domain | 16667620 | https://commons.wikimedia.org/wiki/File:Wind_willows_12_grahame_ap.ogg
+no wind HTTP Error 429: Too many requests (f061ab2)
+-- whoosh | File:LL-Q1860 (eng)-Vealhurl-swoosh.wav | CC BY-SA 4.0 | 92972 | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-swoosh.wav
+ok whoosh | File:LL-Q1860 (eng)-Wodencafe-swoosh.wav | CC0 | 88876 | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-swoosh.wav
+no whoosh HTTP Error 429: Too many requests (f061ab2)
+ok clock | File:Clock ticking.ogg | Public domain | 504069 | https://commons.wikimedia.org/wiki/File:Clock_ticking.ogg
+ok clock | File:Alarm clock ticking.ogg | Public domain | 273711 | https://commons.wikimedia.org/wiki/File:Alarm_clock_ticking.ogg
+-- clock | File:Grandfather Clock Ticking.ogg | CC BY-SA 4.0 | 304462 | https://commons.wikimedia.org/wiki/File:Grandfather_Clock_Ticking.ogg
+ok clock | File:Clock (tic tac).ogg | CC0 | 150914 | https://commons.wikimedia.org/wiki/File:Clock_(tic_tac).ogg
+ok clock | File:LA2 kitchen clock.ogg | Public domain | 272597 | https://commons.wikimedia.org/wiki/File:LA2_kitchen_clock.ogg
+-- clock | File:En-au-clock is ticking.ogg | CC BY-SA 4.0 | 29592 | https://commons.wikimedia.org/wiki/File:En-au-clock_is_ticking.ogg
+-- clock | File:Alarmclock-mechanical.ogg | CC BY-SA 3.0 | 251772 | https://commons.wikimedia.org/wiki/File:Alarmclock-mechanical.ogg
+-- clock | File:223959 klankbeeld pendulum-slow-ten-o-clock.wav | CC BY 4.0 | 71135578 | https://commons.wikimedia.org/wiki/File:223959_klankbeeld_pendulum-slow-ten-o-clock.wav
+ok clock | File:Tick2.ogg | CC0 | 3030547 | https://commons.wikimedia.org/wiki/File:Tick2.ogg
+ok clock | File:2000 Body's 24 Hour Clock by Bill Nye for National Science Foundation.oga | Public domain | 526236 | https://commons.wikimedia.org/wiki/File:2000_Body%27s_24_Hour_Clock_by_Bill_Nye_for_National_Science_Foundation.oga
+ok clock | File:RAVAG-Pausenzeichen.ogg | Public domain | 321407 | https://commons.wikimedia.org/wiki/File:RAVAG-Pausenzeichen.ogg
+-- clock | File:WWS Alarmclockticking.ogg | CC BY 4.0 | 526843 | https://commons.wikimedia.org/wiki/File:WWS_Alarmclockticking.ogg
+-- clock | File:WWS Wallclockwithweightticking.ogg | CC BY 4.0 | 453191 | https://commons.wikimedia.org/wiki/File:WWS_Wallclockwithweightticking.ogg
+-- clock | File:WWS Quartzclockticking.ogg | CC BY 4.0 | 473538 | https://commons.wikimedia.org/wiki/File:WWS_Quartzclockticking.ogg
+-- cloth | File:Zurciendo Vacíos Soundscape master.wav | CC BY-SA 4.0 | 372148412 | https://commons.wikimedia.org/wiki/File:Zurciendo_Vac%C3%ADos_Soundscape_master.wav
+-- cloth | File:LL-Q1860 (eng)-Vealhurl-cloth-eared.wav | CC BY-SA 4.0 | 109356 | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-cloth-eared.wav
+ok cloth | File:Dag-Labi (cloth).ogg | CC0 | 8236 | https://commons.wikimedia.org/wiki/File:Dag-Labi_(cloth).ogg
+-- cloth | File:En-au-back-cloth star.ogg | CC BY-SA 4.0 | 39845 | https://commons.wikimedia.org/wiki/File:En-au-back-cloth_star.ogg
+ok cloth | File:LL-Q1860 (eng)-Flame, not lame-cloth pad.wav | CC0 | 117292 | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-cloth_pad.wav
+-- cloth | File:SJQ136-xinM—wrapped oneself with cloth blanket-20200906-hc.ogg | CC BY-SA 4.0 | 293175 | https://commons.wikimedia.org/wiki/File:SJQ136-xinM%E2%80%94wrapped_oneself_with_cloth_blanket-20200906-hc.ogg
+-- cloth | File:LL-Q35650 (ken)-Akopoly-ɛbhɔ́kɔ́-ndɛn (flag, qpiece of cloth).wav | CC BY-SA 4.0 | 107796 | https://commons.wikimedia.org/wiki/File:LL-Q35650_(ken)-Akopoly-%C9%9Bbh%C9%94%CC%81k%C9%94%CC%81-nd%C9%9Bn_(flag,_qpiece_of_cloth).wav
+-- cloth | File:LL-Q35650 (ken)-Akopoly-ɛfɛ́rɛ́-ndɛn (piece of cloth from 5-8yards).wav | CC BY-SA 4.0 | 115988 | https://commons.wikimedia.org/wiki/File:LL-Q35650_(ken)-Akopoly-%C9%9Bf%C9%9B%CC%81r%C9%9B%CC%81-nd%C9%9Bn_(piece_of_cloth_from_5-8yards).wav
+-- cloth | File:En-us-cloth.ogg | CC BY-SA 3.0 | 14518 | https://commons.wikimedia.org/wiki/File:En-us-cloth.ogg
+-- cloth | File:En-au-whole cloth.ogg | CC BY-SA 4.0 | 14743 | https://commons.wikimedia.org/wiki/File:En-au-whole_cloth.ogg
+-- cloth | File:En-us-satin.ogg | CC BY-SA 3.0 | 31580 | https://commons.wikimedia.org/wiki/File:En-us-satin.ogg
+-- cloth | File:En-au-touch cloth.ogg | CC BY-SA 4.0 | 24624 | https://commons.wikimedia.org/wiki/File:En-au-touch_cloth.ogg
+-- cloth | File:Akwete.ogg | CC BY 4.0 | 31477 | https://commons.wikimedia.org/wiki/File:Akwete.ogg
+ok cloth | File:Cornhuskers 04 09 Loin Cloth.ogg | Public Domain | 267620 | https://commons.wikimedia.org/wiki/File:Cornhuskers_04_09_Loin_Cloth.ogg
+no cloth HTTP Error 429: Too many requests (f061ab2)
+-- bowl | File:Cuencos tibetanos al ser percutidos.wav | CC BY-SA 4.0 | 179374042 | https://commons.wikimedia.org/wiki/File:Cuencos_tibetanos_al_ser_percutidos.wav
+ok bowl | File:SingingBowl1.ogg | Public domain | 108383 | https://commons.wikimedia.org/wiki/File:SingingBowl1.ogg
+-- bowl | File:The sound of a singing bowl.wav | CC BY 4.0 | 4869680 | https://commons.wikimedia.org/wiki/File:The_sound_of_a_singing_bowl.wav
+-- bowl | File:Tibetan Singing Bowl hit 4.5inch.flac | CC BY-SA 4.0 | 2813697 | https://commons.wikimedia.org/wiki/File:Tibetan_Singing_Bowl_hit_4.5inch.flac
+-- bowl | File:Singing bowl.ogg | CC BY-SA 3.0 | 254314 | https://commons.wikimedia.org/wiki/File:Singing_bowl.ogg
+-- bowl | File:Binaural Cuencos de Cuarzo.ogg | CC BY-SA 4.0 | 1831852 | https://commons.wikimedia.org/wiki/File:Binaural_Cuencos_de_Cuarzo.ogg
+-- bowl | File:Himalayan Atmosphere (MacLeod, Kevin) (ISRC USUAN1100204).oga | CC BY 3.0 us | 12128654 | https://commons.wikimedia.org/wiki/File:Himalayan_Atmosphere_(MacLeod,_Kevin)_(ISRC_USUAN1100204).oga
+-- bowl | File:Japanese rin played as friction idiophone.ogg | CC BY-SA 4.0 | 571661 | https://commons.wikimedia.org/wiki/File:Japanese_rin_played_as_friction_idiophone.ogg
+-- bowl | File:Tibetan Singing Bowl hit 11inch.flac | CC BY-SA 4.0 | 1912075 | https://commons.wikimedia.org/wiki/File:Tibetan_Singing_Bowl_hit_11inch.flac
+-- bowl | File:Himalayan Atmosphere (ISRC USUAN1100204).mp3 | CC BY 3.0 | 9322392 | https://commons.wikimedia.org/wiki/File:Himalayan_Atmosphere_(ISRC_USUAN1100204).mp3
+-- bowl | File:Small tibetan singing bowl.ogg | CC BY-SA 4.0 | 911352 | https://commons.wikimedia.org/wiki/File:Small_tibetan_singing_bowl.ogg
+-- bowl | File:Tibetan Singing Bowl 4.5inch.flac | CC BY-SA 4.0 | 2510806 | https://commons.wikimedia.org/wiki/File:Tibetan_Singing_Bowl_4.5inch.flac
+ok bowl | File:SingingBowl2.ogg | Public domain | 78819 | https://commons.wikimedia.org/wiki/File:SingingBowl2.ogg
+ok bowl | File:Gong55.ogg | CC0 | 148607 | https://commons.wikimedia.org/wiki/File:Gong55.ogg
+ok bowl | File:Mixing spices.ogg | Public domain | 194363 | https://commons.wikimedia.org/wiki/File:Mixing_spices.ogg
