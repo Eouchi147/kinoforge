@@ -1,0 +1,834 @@
+[
+{
+"line": "It is noon",
+"set": "slab",
+"move": "in",
+"see": "white noon in the valley, a large flat stone on the sand, heat",
+"secs": 7.9,
+"at": 0
+},
+{
+"line": "A man is lying",
+"set": "slab",
+"move": "side",
+"see": "the stone from very low, its hard shadow, two ropes beside it",
+"secs": 14.8,
+"at": 7.9
+},
+{
+"line": "All he has to do",
+"set": "slab",
+"move": "down",
+"see": "the edge of the stone pressed into the sand",
+"secs": 9.7,
+"at": 22.7
+},
+{
+"line": "He does say one",
+"set": "black",
+"move": "still",
+"see": "the one word, alone",
+"secs": 10.4,
+"at": 32.4
+},
+{
+"line": "What makes a man",
+"set": "slab",
+"move": "up",
+"see": "from the stone to the white sky",
+"secs": 12.2,
+"at": 42.8
+},
+{
+"line": "It has been five",
+"set": "town",
+"move": "glide",
+"see": "the town by day, shutters closed",
+"secs": 11.5,
+"at": 55.0
+},
+{
+"line": "One day they come",
+"set": "kaaba",
+"move": "in",
+"see": "shade by the wall of the house",
+"secs": 8.4,
+"at": 66.5
+},
+{
+"line": "And he tells them",
+"set": "dunes",
+"move": "glide",
+"see": "one road across the whole land, nothing on it, evening",
+"secs": 19.9,
+"at": 74.9
+},
+{
+"line": "He cannot protect",
+"set": "coast",
+"move": "in",
+"see": "a shore at dusk, the sea beyond it",
+"secs": 17.3,
+"at": 94.8
+},
+{
+"line": "So, one night",
+"set": "boats",
+"move": "in",
+"see": "two small wooden boats at night, one lamp",
+"secs": 11.9,
+"at": 112.1
+},
+{
+"line": "By the time",
+"set": "boats",
+"move": "out",
+"see": "only black water, and the marks of the boats in the sand",
+"secs": 6.3,
+"at": 124.0
+},
+{
+"line": "Later, about eighty",
+"set": "green",
+"move": "glide",
+"see": "a coast of green hills, morning",
+"secs": 8.8,
+"at": 130.3
+},
+{
+"line": "But Makkah does",
+"set": "leather",
+"move": "side",
+"see": "gifts of the best leather on a table, gold",
+"secs": 11.5,
+"at": 139.1
+},
+{
+"line": "some foolish boys",
+"set": "hall",
+"move": "in",
+"see": "a high hall of wood and candles, rows of empty seats",
+"secs": 18.5,
+"at": 150.6
+},
+{
+"line": "So a young man",
+"set": "hall",
+"move": "side",
+"see": "the light of a high window on the floor of the hall",
+"secs": 8.4,
+"at": 169.1
+},
+{
+"line": "O king. We were",
+"set": "hall",
+"move": "in",
+"see": "candles, one after another, in the dark of the hall",
+"secs": 11.9,
+"at": 177.5
+},
+{
+"line": "And the strong",
+"set": "hall",
+"move": "up",
+"see": "up the wooden pillars into the dark roof",
+"secs": 4.5,
+"at": 189.4
+},
+{
+"line": "Until God sent",
+"set": "hall",
+"move": "in",
+"see": "the window grows brighter",
+"secs": 26.4,
+"at": 193.9
+},
+{
+"line": "So we came to you",
+"set": "hall",
+"move": "side",
+"see": "an open door at the end of the hall, day outside",
+"secs": 6.3,
+"at": 220.3
+},
+{
+"line": "It is very quiet",
+"set": "hall",
+"move": "in",
+"see": "an empty chair of carved wood, a closed scroll beside it",
+"secs": 14.3,
+"at": 226.6
+},
+{
+"line": "@verse 19:16-21",
+"set": "palm",
+"move": "still",
+"see": "one palm tree in the evening, far away, the verse",
+"secs": 22.7,
+"at": 240.9
+},
+{
+"line": "And the king cried",
+"set": "hall",
+"move": "in",
+"see": "one candle, wax running down",
+"secs": 10.6,
+"at": 263.6
+},
+{
+"line": "come out of the",
+"set": "lamp",
+"move": "in",
+"see": "one lamp of glass, its light on the wall",
+"secs": 10.0,
+"at": 274.2
+},
+{
+"line": "A Christian king",
+"set": "hall",
+"move": "out",
+"see": "both doors of the hall wide open, morning",
+"secs": 13.5,
+"at": 284.2
+},
+{
+"line": "Back in Makkah",
+"set": "paper",
+"move": "in",
+"see": "a sheet hanging on a wall of rough stone, moving light",
+"secs": 14.9,
+"at": 297.7
+},
+{
+"line": "They are pushed",
+"set": "camp",
+"move": "down",
+"see": "a narrow valley, low tents, no fire",
+"secs": 5.4,
+"at": 312.6
+},
+{
+"line": "For about three",
+"set": "pot",
+"move": "in",
+"see": "an empty cooking pot, dry leaves",
+"secs": 3.7,
+"at": 318.0
+},
+{
+"line": "At night, people",
+"set": "camp",
+"move": "up",
+"see": "the tents at night, the lights of the city behind the rock",
+"secs": 6.6,
+"at": 321.7
+},
+{
+"line": "Then it ends",
+"set": "room",
+"move": "in",
+"see": "a room, two lamps",
+"secs": 8.8,
+"at": 328.3
+},
+{
+"line": "First his uncle",
+"set": "room",
+"move": "in",
+"see": "the first lamp goes out",
+"secs": 10.0,
+"at": 337.1
+},
+{
+"line": "The one who covered",
+"set": "room",
+"move": "side",
+"see": "the folded cloak from the first film",
+"secs": 10.6,
+"at": 347.1
+},
+{
+"line": "And now her side",
+"set": "room",
+"move": "in",
+"see": "the second lamp goes out, one cup of two",
+"secs": 5.0,
+"at": 357.7
+},
+{
+"line": "After that, there",
+"set": "kaaba",
+"move": "side",
+"see": "the empty square, noon, the wall of the house",
+"secs": 20.1,
+"at": 362.7
+},
+{
+"line": "And his little girl",
+"set": "bowl",
+"move": "in",
+"see": "a bowl of clean water, a folded cloth",
+"secs": 11.4,
+"at": 382.8
+},
+{
+"line": "He thinks: maybe",
+"set": "peaks",
+"move": "glide",
+"see": "a green town high in the mountains, far away",
+"secs": 6.8,
+"at": 394.2
+},
+{
+"line": "He walks there",
+"set": "stones",
+"move": "in",
+"see": "a road of sharp stones going up",
+"secs": 6.3,
+"at": 401.0
+},
+{
+"line": "He talks to the",
+"set": "gate",
+"move": "in",
+"see": "the closed gate of the town",
+"secs": 17.2,
+"at": 407.3
+},
+{
+"line": "And as he leaves",
+"set": "stones",
+"move": "side",
+"see": "stones on the road, more and more of them",
+"secs": 11.9,
+"at": 424.5
+},
+{
+"line": "His sandals fill",
+"set": "stones",
+"move": "down",
+"see": "sandals, dark at the edge",
+"secs": 3.2,
+"at": 436.4
+},
+{
+"line": "He gets as far",
+"set": "garden",
+"move": "in",
+"see": "a garden wall, vines over it, shade",
+"secs": 15.2,
+"at": 439.6
+},
+{
+"line": "If you are at the",
+"set": "garden",
+"move": "side",
+"see": "the foot of the wall, evening",
+"secs": 7.9,
+"at": 454.8
+},
+{
+"line": "Inside the garden",
+"set": "grapes",
+"move": "in",
+"see": "a plate of grapes in the last sun",
+"secs": 16.9,
+"at": 462.7
+},
+{
+"line": "The servant looks",
+"set": "grapes",
+"move": "side",
+"see": "the plate from the other side, one grape gone",
+"secs": 23.6,
+"at": 479.6
+},
+{
+"line": "And the servant bent",
+"set": "garden",
+"move": "up",
+"see": "vines, the light through the leaves",
+"secs": 19.8,
+"at": 503.2
+},
+{
+"line": "He walks back",
+"set": "road",
+"move": "in",
+"see": "a grey road, low sky",
+"secs": 8.1,
+"at": 523.0
+},
+{
+"line": "Then there is shade",
+"set": "road",
+"move": "up",
+"see": "one cloud, light around its edge",
+"secs": 4.3,
+"at": 531.1
+},
+{
+"line": "And the angel is",
+"set": "sky",
+"move": "up",
+"see": "only light on the clouds, no form",
+"secs": 4.1,
+"at": 535.4
+},
+{
+"line": "God heard what",
+"set": "mounts",
+"move": "glide",
+"see": "two bare mountains, very large",
+"secs": 16.4,
+"at": 539.5
+},
+{
+"line": "Think about that",
+"set": "stones",
+"move": "in",
+"see": "the sandals, the road, dusk",
+"secs": 8.2,
+"at": 555.9
+},
+{
+"line": "He says: no",
+"set": "mounts",
+"move": "in",
+"see": "the valley between the two mountains, a thin light",
+"secs": 9.1,
+"at": 564.1
+},
+{
+"line": "He looked at the",
+"set": "mounts",
+"move": "down",
+"see": "the same valley, years later: fields, green",
+"secs": 21.9,
+"at": 573.2
+},
+{
+"line": "It was the lowest",
+"set": "roofs",
+"move": "glide",
+"see": "the roofs of the town asleep, moon",
+"secs": 7.9,
+"at": 595.1
+},
+{
+"line": "@verse 17:1",
+"set": "sky",
+"move": "still",
+"see": "the night sky, the verse, silence",
+"secs": 22.7,
+"at": 603.0
+},
+{
+"line": "In one night, God",
+"set": "speed",
+"move": "glide",
+"see": "the desert far below, fast, under the moon",
+"secs": 8.1,
+"at": 625.7
+},
+{
+"line": "And there he prays",
+"set": "stone",
+"move": "in",
+"see": "a wide platform of pale stone under the moon, olive trees, empty",
+"secs": 2.8,
+"at": 633.8
+},
+{
+"line": "Then he is taken",
+"set": "rise",
+"move": "up",
+"see": "stars, then a first layer of light opens",
+"secs": 8.0,
+"at": 636.6
+},
+{
+"line": "Past the second",
+"set": "rise",
+"move": "up",
+"see": "a second layer, a third, each a different light",
+"secs": 20.9,
+"at": 644.6
+},
+{
+"line": "And in the seventh",
+"set": "rise",
+"move": "up",
+"see": "the seventh, white and still",
+"secs": 14.3,
+"at": 665.5
+},
+{
+"line": "And then, further",
+"set": "rise",
+"move": "in",
+"see": "light without edges",
+"secs": 6.6,
+"at": 679.8
+},
+{
+"line": "And he comes back",
+"set": "roofs",
+"move": "in",
+"see": "the roofs again, before dawn",
+"secs": 5.9,
+"at": 686.4
+},
+{
+"line": "Prayer.",
+"set": "mat",
+"move": "in",
+"see": "a prayer mat on clay, first light on it",
+"secs": 16.3,
+"at": 692.3
+},
+{
+"line": "So every time",
+"set": "mat",
+"move": "side",
+"see": "the same mat in a room of today, a window, a city",
+"secs": 8.4,
+"at": 708.6
+},
+{
+"line": "In the morning he",
+"set": "town",
+"move": "in",
+"see": "morning in the town square",
+"secs": 8.4,
+"at": 717.0
+},
+{
+"line": "And God put",
+"set": "stone",
+"move": "glide",
+"see": "the pale platform by day, arches, olive trees",
+"secs": 13.2,
+"at": 725.4
+},
+{
+"line": "Then some visitors",
+"set": "tents",
+"move": "in",
+"see": "a camp at night, a few lamps between the rocks",
+"secs": 19.1,
+"at": 738.6
+},
+{
+"line": "So, family by",
+"set": "doors",
+"move": "side",
+"see": "a street of doors, one after another locked",
+"secs": 13.5,
+"at": 757.7
+},
+{
+"line": "The leaders meet",
+"set": "table",
+"move": "in",
+"see": "a round table, one lamp, many empty seats",
+"secs": 11.8,
+"at": 771.2
+},
+{
+"line": "@verse 8:30",
+"set": "dark",
+"move": "still",
+"see": "the dark street, the verse",
+"secs": 22.7,
+"at": 783.0
+},
+{
+"line": "That day, at noon",
+"set": "doors",
+"move": "in",
+"see": "a wooden door at noon, sharp light",
+"secs": 17.0,
+"at": 805.7
+},
+{
+"line": "His daughter said",
+"set": "room",
+"move": "side",
+"see": "the light through the door reaches the wall",
+"secs": 8.8,
+"at": 822.7
+},
+{
+"line": "There is one more",
+"set": "gold",
+"move": "in",
+"see": "bags of gold and silver on a shelf, each tied with a different thread",
+"secs": 20.3,
+"at": 831.5
+},
+{
+"line": "He could take it",
+"set": "gold",
+"move": "side",
+"see": "the bags set in a row by the door",
+"secs": 13.1,
+"at": 851.8
+},
+{
+"line": "Ali lies down",
+"set": "bed",
+"move": "in",
+"see": "a low bed, a green cloak over it, lamp light",
+"secs": 3.0,
+"at": 864.9
+},
+{
+"line": "And the men stand",
+"set": "under",
+"move": "in",
+"see": "torch light moving under a door",
+"secs": 5.1,
+"at": 867.9
+},
+{
+"line": "And in the morning",
+"set": "bed",
+"move": "side",
+"see": "the cloak thrown aside, the bed empty, day",
+"secs": 7.5,
+"at": 873.0
+},
+{
+"line": "On a hill outside",
+"set": "hill",
+"move": "in",
+"see": "the town from a hill at night, small and quiet",
+"secs": 20.4,
+"at": 880.5
+},
+{
+"line": "If you have ever",
+"set": "hill",
+"move": "out",
+"see": "the town gets smaller, the road ahead",
+"secs": 11.0,
+"at": 900.9
+},
+{
+"line": "Everybody thinks",
+"set": "peaks",
+"move": "in",
+"see": "a dark mountain to the south, stars",
+"secs": 10.4,
+"at": 911.9
+},
+{
+"line": "Three nights.",
+"set": "thawr",
+"move": "in",
+"see": "the mouth of a small cave from inside, night",
+"secs": 11.9,
+"at": 922.3
+},
+{
+"line": "A daughter tears",
+"set": "belt",
+"move": "in",
+"see": "a food bag tied with a torn belt, a bowl of milk",
+"secs": 8.5,
+"at": 934.2
+},
+{
+"line": "And the guide",
+"set": "belt",
+"move": "side",
+"see": "two camels' saddles waiting by a rock",
+"secs": 9.7,
+"at": 942.7
+},
+{
+"line": "Makkah is offering",
+"set": "hills",
+"move": "glide",
+"see": "torches far away on the hills",
+"secs": 8.4,
+"at": 952.4
+},
+{
+"line": "And on one of",
+"set": "thawr",
+"move": "in",
+"see": "dust falls into the light at the mouth of the cave",
+"secs": 20.3,
+"at": 960.8
+},
+{
+"line": "And there, in the",
+"set": "thawr",
+"move": "side",
+"see": "the stone inside the cave, a thin line of day on it",
+"secs": 14.7,
+"at": 981.1
+},
+{
+"line": "@verse 9:40",
+"set": "thawr",
+"move": "still",
+"see": "the dark of the cave, the verse",
+"secs": 26.2,
+"at": 995.8
+},
+{
+"line": "They travel along",
+"set": "shore",
+"move": "glide",
+"see": "the coast at night, wide and white",
+"secs": 18.2,
+"at": 1022.0
+},
+{
+"line": "He is a great",
+"set": "shore",
+"move": "in",
+"see": "three far dots on the white coast, evening haze",
+"secs": 15.6,
+"at": 1040.2
+},
+{
+"line": "Then the horse",
+"set": "sand",
+"move": "down",
+"see": "deep marks of hooves in soft sand, dust hanging over them",
+"secs": 13.8,
+"at": 1055.8
+},
+{
+"line": "And he understands",
+"set": "sand",
+"move": "side",
+"see": "a spear laid down on the sand",
+"secs": 14.3,
+"at": 1069.6
+},
+{
+"line": "In the morning he",
+"set": "shore",
+"move": "out",
+"see": "the empty coast, evening gold",
+"secs": 11.4,
+"at": 1083.9
+},
+{
+"line": "In the town in",
+"set": "palms",
+"move": "in",
+"see": "palm trees in the heat, a long white road",
+"secs": 16.4,
+"at": 1095.3
+},
+{
+"line": "One day they have",
+"set": "palms",
+"move": "up",
+"see": "a high flat roof among the palms",
+"secs": 13.9,
+"at": 1111.7
+},
+{
+"line": "And the whole city",
+"set": "palms",
+"move": "glide",
+"see": "the street under the palms, every door open",
+"secs": 13.4,
+"at": 1125.6
+},
+{
+"line": "A famous scholar",
+"set": "palms",
+"move": "side",
+"see": "sun through the palm leaves",
+"secs": 18.2,
+"at": 1139.0
+},
+{
+"line": "You would expect",
+"set": "square",
+"move": "in",
+"see": "an open place among the palms, quiet",
+"secs": 8.3,
+"at": 1157.2
+},
+{
+"line": "People. Spread",
+"set": "square",
+"move": "side",
+"see": "bread and dates on a mat, room for many",
+"secs": 3.3,
+"at": 1165.5
+},
+{
+"line": "Pray at night",
+"set": "square",
+"move": "up",
+"see": "lamps in the windows, night",
+"secs": 7.5,
+"at": 1168.8
+},
+{
+"line": "They built a mosque",
+"set": "brick",
+"move": "in",
+"see": "mud bricks drying in rows, palm trunks beside them",
+"secs": 7.7,
+"at": 1176.3
+},
+{
+"line": "And the people who",
+"set": "brick",
+"move": "side",
+"see": "two bowls, two cups, two mats",
+"secs": 8.4,
+"at": 1184.0
+},
+{
+"line": "And do you remember",
+"set": "slab",
+"move": "in",
+"see": "the flat stone of the first shot, evening, nobody",
+"secs": 13.8,
+"at": 1192.4
+},
+{
+"line": "The same chest",
+"set": "mosque",
+"move": "up",
+"see": "the first mosque, mud and palm trunks, morning light on its roof",
+"secs": 11.8,
+"at": 1206.2
+},
+{
+"line": "Muslims do not",
+"set": "road",
+"move": "glide",
+"see": "the long road seen from above, sunrise",
+"secs": 16.4,
+"at": 1218.0
+},
+{
+"line": "Whatever you had",
+"set": "road",
+"move": "in",
+"see": "the road goes on into the light",
+"secs": 6.6,
+"at": 1234.4
+},
+{
+"line": "@verse 17:80",
+"set": "road",
+"move": "still",
+"see": "the light at the end of the road, the verse",
+"secs": 28.7,
+"at": 1241.0
+}
+]
