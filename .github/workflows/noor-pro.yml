@@ -1,0 +1,19 @@
+# Professional film sound for the Noor films (sonniss.com GameAudioGDC, royalty free). The raw recordings stay on the runner; only file names and finished mixes are kept. Lives on its branch only. Push social/noor-sound/pro/go.json {"do": "index"} or {"do": "mix"}
+name: noor-pro
+on:
+  push:
+    paths: ['social/noor-sound/pro/go.json']
+permissions: { contents: write }
+jobs:
+  go:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q numpy scipy imageio-ffmpeg && mkdir -p ~/b && ln -sf "$(python3 -c 'import imageio_ffmpeg as f; print(f.get_ffmpeg_exe())')" ~/b/ffmpeg && echo ~/b >> $GITHUB_PATH
+      - run: |
+          cd social/noor-sound/pro; if grep -q index go.json; then python3 pro.py index names.txt; else python3 pro.py fetch picks.json /tmp/pro && python3 cut.py /tmp/pro out; fi
+      - run: |
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f social/noor-sound/pro; git commit -qm "Noor film sound of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
