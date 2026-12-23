@@ -1,0 +1,184 @@
+{
+ "style": "Soft gouache storybook painting, smooth gradients, clean rounded shapes, warm light.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "cfg": 1.4,
+ "per": 1,
+ "items": {
+  "c-caravan": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A long camel caravan carrying packs crosses golden sand dunes toward rocky mountains, seen from far away, long shadows, dusty glowing air.",
+   "neg": "riders, buildings, ",
+   "seed": 21
+  },
+  "c-path": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A steep narrow stone path winds up a bare rocky mountain at night toward a small glowing cave high above, a small lantern on a rock beside the path, stars.",
+   "neg": "castle, tower, dome, houses, sun, ",
+   "seed": 21
+  },
+  "k-embers": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A dying campfire of grey ash and last orange embers in a cold empty blue desert at dawn, windblown sand, a fallen tent pole, lonely, close view.",
+   "neg": "buildings, fountain, tree, dome, ",
+   "seed": 21
+  },
+  "c-doll": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Close view of one small empty wooden cradle with a folded cream blanket, alone on desert sand in evening light, wind ripples in the sand, tender and sad.",
+   "neg": "eggs, food, basket, buildings, ",
+   "seed": 21
+  },
+  "cave-mountain": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "cover-story.webp"
+   ],
+   "p": "One great bare rocky mountain rises to a single peak at blue dusk, a small dark cave opening high in its rock face near the top, tiny flat roofed town lights far below in the desert valley, first stars.",
+   "neg": "castle, tower, dome, palace, beam, volcano, trees, ",
+   "seed": 21
+  },
+  "cave-inside": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "View from inside a small rough rock cave at night through its opening to a starry sky over desert mountains, a woven straw mat, a clay jug and a tiny flat clay oil lamp with a small flame on the rock floor.",
+   "neg": "lantern, glass, blue cloth, house, arch, sun, furniture, ",
+   "seed": 21
+  },
+  "f-masjid": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A simple open prayer hall from ancient Arabia, rough brown palm tree trunks as pillars, flat roof of dry palm branches, low mud brick wall, bare sand floor striped with sunlight, peaceful.",
+   "neg": "stone columns, temple, pagoda, book, dome, arch, modern, door, ",
+   "seed": 21
+  },
+  "f-rings": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Close view of exactly two plain gold wedding rings, one lying far apart from the other on a bare wooden table, one olive branch, soft window light.",
+   "neg": "three rings, book, writing, building, ",
+   "seed": 21
+  },
+  "a-heaven": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Endless glowing white and gold clouds high in the heavens, soft rays of light pouring down, a vast luminous gate of pure light far away between towering clouds, tiny golden sparks everywhere.",
+   "neg": "castle, tower, land, river, trees, moon, crescent, book, ",
+   "seed": 21
+  },
+  "angel-horizon": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A gigantic sky fills the whole picture with radiant fans of white and gold light spreading from horizon to horizon through soft clouds, only a thin line of tiny dark dunes at the very bottom.",
+   "neg": "buildings, trees, bird, sun disk, ",
+   "seed": 21
+  },
+  "a-fire": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A tall bright campfire flame without wood, pure orange and yellow fire tongues burning upward alone in deep blue darkness, glowing sparks, no smoke.",
+   "neg": "ribbon, swirl, buildings, fountain, tree, lamp, candle, ",
+   "seed": 21
+  },
+  "k-tent": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A large black woollen Bedouin tent in the desert at dusk, wide open front, warm lamplight on red carpets and brass coffee pots inside, a welcoming fire in front, many footprints in the sand, stars.",
+   "neg": "goat, animal, small tent, camping, dome, castle, ",
+   "seed": 21
+  },
+  "f-dress": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A modest embroidered cream wedding dress with long sleeves and high neck hangs alone in a dim bedroom beside a tall window covered with rain, cold blue light, one empty chair, quiet sad mood.",
+   "neg": "strapless, bare shoulders, lamp, fountain, tree, sun, ",
+   "seed": 21
+  }
+ }
+}
