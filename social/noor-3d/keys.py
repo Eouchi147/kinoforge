@@ -14,4 +14,4 @@ for i in F:
     I.media_type = 'IMAGE'; I.file_format = 'PNG'; I.color_mode = 'RGB'; I.color_depth = '8'; I.compression = 15; R.save_render(p + '.png', scene=sc)
     I.media_type = 'MULTI_LAYER_IMAGE'; I.file_format = 'OPEN_EXR_MULTILAYER'; I.color_depth = '32'; I.exr_codec = 'ZIP'; R.save_render(p + '.exr', scene=sc); I.media_type = 'IMAGE'
     with OpenEXR.File(p + '.exr', separate_channels=True) as f: z = next(np.array(c.pixels) for p_ in f.parts for k, c in p_.channels.items() if 'Depth' in k or 'Depth' in p_.name())
-    os.remove(p + '.exr'); o = sc.camera; bpy.context.view_layer.update(); np.savez_compressed(p + '.npz', z=np.minimum(z, 1e6).astype(np.float32), m=np.array(o.matrix_world), f=o.data.lens / o.data.sensor_width * w); print(i, round(time.time() - t1), 's', flush=True)
+    os.remove(p + '.exr'); o = sc.camera; bpy.context.view_layer.update(); o.data; np.savez_compressed(p + '.npz', z=np.minimum(z, 1e6).astype(np.float32), m=np.array(o.matrix_world), f=o.data.lens / o.data.sensor_width * w); print(i, round(time.time() - t1), 's', flush=True)
