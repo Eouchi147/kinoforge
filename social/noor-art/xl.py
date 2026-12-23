@@ -12,13 +12,16 @@ P.scheduler = DPMSolverMultistepScheduler.from_config(P.scheduler.config, algori
 NEG = J.get('neg', 'person, people, man, woman, child, face, figure, statue, silhouette, angel, wings, cross, church, star of david, text, letters, watermark, signature, logo, blurry, muddy, dull, low quality, frame, border')
 E = {}
 with torch.inference_mode():
-    for i in ids: E[i] = P.encode_prompt(J['items'][i]['p'] + ' ' + J['style'], negative_prompt=J['items'][i].get('neg', '') + NEG, device='cpu', num_images_per_prompt=1, do_classifier_free_guidance=True)
+    for i in ids: E[i] = P.encode_prompt(J['style'] + ' ' + J['items'][i]['p'], negative_prompt=J['items'][i].get('neg', '') + NEG, device='cpu', num_images_per_prompt=1, do_classifier_free_guidance=True)
 P.text_encoder = P.text_encoder_2 = None; gc.collect(); P.vae.enable_tiling(); log('prompts')
 raw = {}
 for i in ids:
     it = J['items'][i]; w, h = it.get('size') or J['size']; a = E[i]
-    with torch.inference_mode(): im = P(prompt_embeds=a[0], negative_prompt_embeds=a[1], pooled_prompt_embeds=a[2], negative_pooled_prompt_embeds=a[3], width=w, height=h, num_inference_steps=it.get('steps', J.get('steps', 5)), guidance_scale=J.get('cfg', 2.), generator=torch.Generator().manual_seed(it.get('seed', 7)), callback_on_step_end=lambda p, s, t, k: (log(i, 'step', s), k)[1]).images[0]
-    raw[i] = im; im.save(f'{out}/{i}.webp', quality=92); log(i, 'painted')
+    with torch.inference_mode(): im = P(prompt_embeds=a[0], negative_prompt_embeds=a[1], pooled_prompt_embeds=a[2], negative_pooled_prompt_embeds=a[3], width=w, height=h, num_inference_steps=it.get('steps', J.get('steps', 5)), guidance_scale=J.get('cfg', 2.), generator=torch.Generator().manual_seed(it.get('seed', 7)), callback_on_step_end=lambda p, s, t, k: (log(i, 'step', s), k)[1], output_type='latent').images
+    raw[i] = im
+P.unet = None; gc.collect()  # the painter and the decoder do not fit in 16 GB together
+with torch.inference_mode():
+    for i in ids: im = P.vae.decode(raw[i] / P.vae.config.scaling_factor, return_dict=False)[0]; raw[i] = P.image_processor.postprocess(im)[0]; log(i, 'painted')
 del P; gc.collect()
 from spandrel import ModelLoader
 from transformers import pipeline
