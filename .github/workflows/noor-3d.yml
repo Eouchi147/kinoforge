@@ -1,0 +1,49 @@
+# Real 3D scenes for the Noor series (Blender, Cycles on free CPU runners). Lives on its branch only.
+# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}. Finished films are committed to social/noor-3d/done/.
+name: noor-3d
+on:
+  push:
+    paths: ['social/noor-3d/go.json']
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { m: '${{ steps.m.outputs.m }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          echo "m=$(jq -c '[.scenes | to_entries[] as $e | ($e.value.secs * 24 | ceil) as $n | range($e.value.shards) as $s | {f: $e.key, s: $s, w: $e.value.w, h: $e.value.h, a: ($n * $s / $e.value.shards | floor), b: ($n * ($s + 1) / $e.value.shards | floor)}]' social/noor-3d/go.json)" >> "$GITHUB_OUTPUT"
+  frames:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: { max-parallel: 20, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: bash social/noor-films/setup.sh numpy pillow opencv-python-headless bpy==5.2.2 && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+      - run: |
+          f=${{ matrix.x.f }}; python3 harness/blender_render.py social/noor-3d/$f --out out/$f --w ${{ matrix.x.w }} --h ${{ matrix.x.h }} --fps 24 --start ${{ matrix.x.a }} --end ${{ matrix.x.b }} | grep -v Saved | tail -20
+          mkdir -p nm && ln -s $PWD/social/noor-films/node_modules social/noor-3d/node_modules; node social/noor-3d/over.mjs social/noor-3d/$f out/$f/frames out/$f/o ${{ matrix.x.w }} ${{ matrix.x.h }}
+          ffmpeg -nostdin -y -v error -framerate 24 -start_number ${{ matrix.x.a }} -i out/$f/o/%05d.jpg -vf "scale=in_range=pc:out_range=tv,format=yuv420p" -color_range tv -c:v libx264 -crf 16 -preset slow $f-$(printf %03d ${{ matrix.x.s }}).mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: 'd-${{ matrix.x.f }}-${{ matrix.x.s }}', path: '${{ matrix.x.f }}-*.mp4', compression-level: 0, retention-days: 7 }
+  join:
+    needs: frames
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: parts, merge-multiple: true }
+      - run: bash social/noor-films/setup.sh numpy scipy
+      - run: |
+          mkdir -p social/noor-3d/done
+          for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do
+            python3 social/noor-films/sfx.py social/noor-3d/$f/sound.json - - parts/$f.wav; ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt
+            ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -i parts/$f.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart social/noor-3d/done/$f.mp4
+          done
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f social/noor-3d/done; git commit -qm "Noor 3D of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1

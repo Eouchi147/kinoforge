@@ -30,18 +30,6 @@
    "credit": "SDO Lunar Transit, Prominence Eruption, and M-Class Flare | GSFC | NASA, public domain | https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
    "from": 45
   },
-  "spot": {
-   "url": "https://images-assets.nasa.gov/video/GSFC_20170804_SDO_m12105_SunSpot/collection.json",
-   "secs": 12,
-   "credit": "Two Weeks in the Life of a Sunspot | GSFC | NASA, public domain | https://images.nasa.gov/details/GSFC_20170804_SDO_m12105_SunSpot",
-   "from": 20
-  },
-  "orion": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Flight_Through_the_Orion_Nebula_in_Visible_Light_%28Dome_Version%29_%28SVS14658%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "secs": 12,
-   "credit": "Flight Through the Orion Nebula in Visible Light (Dome Version) (SVS14658).webm | NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Paul Morris, ADN | Public domain | https://commons.wikimedia.org/wiki/File:Flight_Through_the_Orion_Nebula_in_Visible_Light_(Dome_Version)_(SVS14658).webm",
-   "from": 40
-  },
   "aur-fjord": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Nordlys_i_Kj%C3%A6rfjorden.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "secs": 9,
@@ -72,5 +60,6 @@
    "credit": "Long Gamma-Ray Burst (SVS20378 - GRB Fly-in 4k 30fps proRes).webm | NASA's Scientific Visualization Studio - Adriana Manrique Gutierrez, Francis Red | Public domain | https://commons.wikimedia.org/wiki/File:Long_Gamma-Ray_Burst_(SVS20378_-_GRB_Fly-in_4k_30fps_proRes).webm",
    "from": 0
   }
- }
+ },
+ "try": 2
 }

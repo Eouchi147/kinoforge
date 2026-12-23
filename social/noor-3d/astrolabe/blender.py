@@ -87,6 +87,12 @@ def frame(bpy, ctx, S, i, t):
     P, K = S['P'], S['K']; ex = ease(1.5, 3.4, t) - ease(7.9, 9.3, t); Z = {'mater': -.95, 'plate': -.3, 'rete': .32, 'rule': .85, 'pin': 1.3}; z0 = {'mater': 0, 'plate': .012, 'rete': .045, 'rule': .075, 'pin': .06}
     for n in P: P[n].location.z = z0[n] + ex * Z[n] * 1.05
     P['rete'].rotation_euler.z = math.radians(-20 + 24 * t + 60 * ease(9.2, 11, t)); P['rule'].rotation_euler.z = math.radians(35 - 40 * ease(3.6, 7.5, t) + 70 * ease(9.2, 10.6, t)); S['root'].rotation_euler = (math.radians(mix(-6, -30, ex)), math.radians(mix(-30 + 24 * ease(0, 1.6, t), 40 - 12 * (t - 3.4) / 4, ex) + 8 * ease(8.6, 11, t)), math.radians(mix(3, -6, ex)))
-    d = mix(mix(2.6, 5.4, ease(0, 2, t)), 6.0, ex); K.look(S['cam'], (0, mix(.05, .1, ex), d), (0, mix(.2, .12, ex), 0), focus=(0, 0, .1 + .3 * ex), up=(0, 1, 0)); S['cam'].data.dof.aperture_fstop = mix(3.2, 6, ex)
+    d = mix(mix(2.6, 5.4, ease(0, 2, t)), 6.0, ex); K.look(S['cam'], (0, mix(.05, .1, ex), d), (0, mix(.2, .12, ex) - .12 * ease(8.4, 9.6, t) + .05 * ease(0, 2, t), 0), focus=(0, 0, .1 + .3 * ex), up=(0, 1, 0)); S['cam'].data.dof.aperture_fstop = mix(3.2, 6, ex)
     S['sw'].location.x = -5 + 10 * ((t * .22) % 1)
     for o, p, a in S['dust']: o.location = (p[0] + .08 * math.sin(t * .5 + a), p[1] + .05 * t - .2, p[2])
+    # where the words may point: the parts, as seen by the camera
+    import json, mathutils; from bpy_extras.object_utils import world_to_camera_view as w2c
+    bpy.context.view_layer.update(); A = {}
+    for n, p in {'mater': (-.93, -.35, 0), 'plate': (-.5, -.6, 0), 'rete': (.62, .55, 0), 'rule': (.8, .01, 0)}.items():
+        o = P[n]; q = mathutils.Vector(p) if n != 'rete' else mathutils.Matrix.Rotation(-o.rotation_euler.z, 3, 'Z') @ mathutils.Vector(p); c = w2c(bpy.context.scene, S['cam'], o.matrix_world @ q); A[n] = [round(c.x, 4), round(1 - c.y, 4)]
+    os.makedirs(ctx['out'] + '/anchors', exist_ok=True); json.dump(A, open(f"{ctx['out']}/anchors/{i:05d}.json", 'w'))
