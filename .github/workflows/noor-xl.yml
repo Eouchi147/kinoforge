@@ -14,7 +14,7 @@ jobs:
         with: { fetch-depth: 2 }
       - id: p
         run: |
-          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/noor-art/xl/ | tail -1); echo "f=$f" >> "$GITHUB_OUTPUT"
+          f=$(git diff --name-only --no-renames --diff-filter=AM HEAD~1 HEAD -- social/noor-art/xl/ | tail -1); echo "f=$f" >> "$GITHUB_OUTPUT"
           echo "g=$(python3 -c "import json,sys;j=json.load(open(sys.argv[1]));i=list(j['items']);n=j.get('per',2);print(json.dumps([' '.join(i[k:k+n]) for k in range(0,len(i),n)]))" "$f")" >> "$GITHUB_OUTPUT"
   paint:
     needs: plan

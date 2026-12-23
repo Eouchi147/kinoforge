@@ -17,12 +17,12 @@ jobs:
         with: { python-version: '3.11' }
       - run: bash social/noor-voices/apt.sh ffmpeg && pip install -q edge-tts faster-whisper
       - run: |
-          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/noor-voices/jobs/ | tail -1); X=https://download.pytorch.org/whl/cpu
+          f=$(git diff --name-only --no-renames --diff-filter=AM HEAD~1 HEAD -- social/noor-voices/jobs/ | tail -1); X=https://download.pytorch.org/whl/cpu
           if grep -q '"kokoro"' "$f"; then sudo apt-get install -y -qq espeak-ng > /dev/null; pip install -q torch==2.7.1 --index-url $X && pip install -q kokoro soundfile; fi
           if grep -q '"chatterbox"' "$f"; then pip install -q chatterbox-tts soundfile --extra-index-url $X; fi
       - env: { OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}' }
         run: |
-          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/noor-voices/jobs/ | tail -1)
+          f=$(git diff --name-only --no-renames --diff-filter=AM HEAD~1 HEAD -- social/noor-voices/jobs/ | tail -1)
           python3 social/noor-voices/voice.py "$f" out ${{ matrix.s }} 4
       - uses: actions/upload-artifact@v4
         if: always()
