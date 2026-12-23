@@ -1,6 +1,6 @@
 # Voices for the Residual Continuum shorts (Eouchi147/rc-render, shorts/), Sam's yes of 22 Dec 2026. Lives on branches only.
 # Push social/busier-stories/rc/jobs/<name>.json (a list of film ids, written by rc-render shorts/tools/takes.py with rc/<id>.json).
-# Free models only. On this branch the takes go to the release rc-voices-23 (rc-voices reached the limit of 1,000 files on 23 Dec 2026) as <id>__<label>.wav or .mp3. The key is the secret; no agent sees it.
+# Free models only. On this branch the takes are run artifacts (takes-<id>), kept 30 days: the release rc-voices is full (1,000 files). The key is the secret; no agent sees it.
 name: rc-voices
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/busier-stories/rc/jobs/ | tail -1)
           echo "ids=$(python3 -c "import json,sys;print(json.dumps(json.load(open(sys.argv[1]))))" "$f")" >> "$GITHUB_OUTPUT"
       - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
-        run: gh release view rc-voices-23 > /dev/null 2>&1 || gh release create rc-voices-23 --title rc-voices-23 --prerelease --notes "Narration takes for the Residual Continuum shorts. Working files." || true
+        run: gh release view rc-voices > /dev/null 2>&1 || gh release create rc-voices --title rc-voices --prerelease --notes "Narration takes for the Residual Continuum shorts. Working files." || true
   voice:
     needs: plan
     if: needs.plan.outputs.ids != '[]'
@@ -38,8 +38,9 @@ jobs:
             python3 social/busier-stories/lib/audition.py "social/busier-stories/rc/$ID.json" out 2>&1 | tee log.txt
             grep -q '^FAIL' log.txt || break; sleep $((k * 25))
           done
-      - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
-        run: |
+      # the release rc-voices is full (1,000 files is GitHub's maximum): this branch keeps its takes as run artifacts instead
+      - run: |
           shopt -s nullglob; cd out; for f in *.wav *.mp3; do mv "$f" "${ID}__$f"; done
           F=("${ID}__"*); [ ${#F[@]} -gt 0 ] || { echo '::error::no takes'; exit 1; }
-          gh release upload rc-voices-23 "${F[@]}" --clobber
+      - uses: actions/upload-artifact@v4
+        with: { name: 'takes-${{ matrix.id }}', path: 'out/${{ matrix.id }}__*', compression-level: 0, retention-days: 30 }
