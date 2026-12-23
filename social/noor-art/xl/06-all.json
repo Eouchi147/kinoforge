@@ -1,0 +1,408 @@
+{
+ "style": "Soft gouache storybook painting, smooth gradients, clean rounded shapes, warm light.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "cfg": 1.4,
+ "per": 1,
+ "items": {
+  "c-stars": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "Endless soft sand dunes at night under a huge deep blue sky full of tiny stars, faint milky way, one far mountain, warm glow on the horizon.",
+   "neg": "sun, buildings, "
+  },
+  "cave-mountain": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One tall steep cone shaped bare rock mountain at night, a small dark cave opening near its peak with a faint warm glow, tiny mud brick town with small lights far below in the valley, stars.",
+   "neg": "castle, tower, dome, sun, palace, trees, "
+  },
+  "c-market": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Ancient Arabian desert town street at golden hour, low mud brick houses, striped cloth awnings, sacks of spice, clay jars, resting camels with saddlebags, dusty warm light.",
+   "neg": "dome, minaret, castle, "
+  },
+  "c-caravan": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A long camel caravan carrying packs crosses golden sand dunes toward rocky mountains, seen from far away, long shadows, dusty glowing air.",
+   "neg": "riders, buildings, "
+  },
+  "c-stones": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A ring of tall rough plain standing stones on dark sand at night, small clay oil lamps burning at their feet, long shadows, drifting smoke, uneasy mood.",
+   "neg": "carving, sun, dome, "
+  },
+  "c-doll": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Close view of a small empty woven baby basket with a folded cream blanket alone on desert sand in evening light, wind ripples in the sand, tender and sad.",
+   "neg": "doll, toy, buildings, "
+  },
+  "c-path": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A steep narrow stone path winds up a bare rocky mountain at night toward a small glowing cave high above, a small lantern on a rock beside the path, stars.",
+   "neg": "castle, tower, dome, houses, sun, "
+  },
+  "c-dawn": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "First light of morning breaks over layers of desert mountains, a bright line of gold under a deep blue sky, mist in the valleys, very calm.",
+   "neg": "buildings, trees, "
+  },
+  "c-home": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A small humble mud brick house at night, warm light in its open wooden doorway, a cloth bundle and a water skin on the step, one palm tree, calm blue night.",
+   "neg": "dome, castle, modern, "
+  },
+  "c-light": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Inside a small rock cave filled with soft overwhelming white and gold light pouring in through the opening, floating dust sparkling, glowing stone walls.",
+   "neg": "table, book, building, arch, furniture, "
+  },
+  "cave-inside": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "Inside a small rough rock cave at night looking out through the opening to a starry sky over desert mountains, a woven mat, a clay water jug and one small oil lamp on the floor.",
+   "neg": "house, arch, building, sun, furniture, "
+  },
+  "angel-horizon": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "An immense sky filled from edge to edge with soft layered ribbons of white and gold light rising from the horizon, tiny desert dunes far below, enormous scale, peaceful.",
+   "neg": "buildings, trees, bird, "
+  },
+  "myth-ship": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A wooden Arab dhow with one great cream sail crosses a turquoise tropical sea toward green volcanic islands with palm trees, golden morning, bundles of cloth on deck, gentle waves.",
+   "neg": "castle, dome, desert, "
+  },
+  "m-harbour": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Tropical Indonesian fishing village, wooden houses on stilts with thatched roofs over calm green water, small boats, coconut palms, tall green volcano behind, golden morning.",
+   "neg": "castle, dome, tower, church, stone building, desert, "
+  },
+  "m-fort": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "An ancient desert fortress of mud brick on a hill at sunset, plain cloth banners in the wind, rows of tents and campfires on the plain in front, dramatic orange clouds.",
+   "neg": "dome, church, "
+  },
+  "m-persia": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Old Persian garden city, a long reflecting pool between tall cypress trees, pointed brick arches with turquoise tiles, one turquoise dome, soft morning haze, mountains behind.",
+   "neg": "church, "
+  },
+  "m-gate": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A great carved wooden double gate stands open in a cream stone wall, warm golden light and a green garden with a fountain beyond it, drifting petals.",
+   "neg": "book, church, "
+  },
+  "f-dress": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "An embroidered cream wedding dress hangs alone on a hanger in a dim bedroom beside a tall window covered with rain, cold blue light, one empty chair, quiet sad mood.",
+   "neg": "fountain, tree, sun, "
+  },
+  "f-hall": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "An empty wedding hall at night, rows of empty gold chairs, far too many white flowers, hanging lamps, one wilted flower on the floor in front, cold blue light.",
+   "neg": "fountain, tree, sun, church, altar, "
+  },
+  "f-masjid": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A simple ancient prayer hall, rows of palm tree trunks as columns holding a roof of palm branches, clean sand floor striped with warm sunlight, peaceful.",
+   "neg": "book, dome, arch, modern, "
+  },
+  "f-rings": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Close view of two simple plain gold wedding rings lying apart on a wooden table beside an olive branch, soft window light, blurred green garden behind.",
+   "neg": "book, writing, building, "
+  },
+  "f-tea": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Two glasses of mint tea on a small round wooden table by an open window, olive trees in warm afternoon light outside, two empty chairs facing each other, loving mood.",
+   "neg": "book, dome, "
+  },
+  "a-room": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A cosy bedroom at night, an open notebook and pen on a wooden desk, a small lamp, a mysterious soft golden glow floating beside an empty chair, stars in the window.",
+   "neg": "fountain, fire, "
+  },
+  "a-clay": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Close view of wet red brown clay and rich earth with a little stream of water running through it, one small green sprout, warm sunlight.",
+   "neg": "buildings, sky, dome, "
+  },
+  "a-fire": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One tall pure flame of orange and gold rises alone in deep blue darkness, elegant smooth ribbons of fire, no smoke, glowing sparks.",
+   "neg": "buildings, fountain, tree, lamp, candle, "
+  },
+  "a-light": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "Flowing ribbons of pure white and gold light rise through deep blue darkness, thousands of tiny glittering sparks, elegant and calm.",
+   "neg": "buildings, fountain, tree, lamp, moon, "
+  },
+  "a-heaven": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Vast shining hall of cloud and pale gold light high in the heavens, tall luminous arches fading into the distance, rivers of tiny glowing sparks flowing toward them.",
+   "neg": "book, table, desert, tree, church, "
+  },
+  "k-tent": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A large black goat hair desert tent at dusk with a welcoming fire in front, carpets and brass coffee pots inside, many footprints in the sand leading to it, warm glow, stars.",
+   "neg": "dome, castle, fountain, "
+  },
+  "k-embers": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A dying campfire of grey ash and last orange embers in a cold empty blue desert at dawn, windblown sand, a fallen tent pole, lonely, close view.",
+   "neg": "buildings, fountain, tree, dome, "
+  },
+  "k-cloud": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One great rain cloud pours silver rain over a dry golden field with fresh green shoots, sun rays breaking from behind the cloud, wide sky.",
+   "neg": "buildings, castle, "
+  },
+  "k-bird": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One small white bird with open wings flies high above a wide calm sea at sunrise, huge open sky, golden path of light on the water.",
+   "neg": "buildings, ship, boat, dove with branch, "
+  },
+  "k-window": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A sleeping old desert city of flat roofed houses at night, only one small window lit warm gold, countless stars above, deep blue calm.",
+   "neg": "fountain, sun, castle, "
+  }
+ }
+}
