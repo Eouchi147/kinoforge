@@ -1,0 +1,33 @@
+{
+ "id": "rc-budj-bim",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In south-east Australia, a living story may be as old as a volcano: about {37,000|thirty-seven thousand} years."
+  },
+  {
+   "say": "This is {Gunditjmara|Gun-ditch-mara} Country. The volcano is {Budj Bim|Budge Bim}. In English: high head."
+  },
+  {
+   "say": "Its people tell how an ancestral creation being revealed himself in this land. The mountain is his forehead. The volcanic stones are his teeth."
+  },
+  {
+   "say": "In {2020|twenty twenty}, geologists dated the lava by its trapped argon gas. {36,900|Thirty-six thousand nine hundred} years, give or take three thousand."
+  },
+  {
+   "say": "Was anyone here to see it? Tower Hill, {40|forty} kilometres away, erupted at about the same time. In the {1940s|nineteen forties}, a post hole dug through its ash turned up a stone axe."
+  },
+  {
+   "say": "So people were probably already here."
+  },
+  {
+   "say": "That is roughly {1,500|fifteen hundred} generations ago. Some researchers urge caution. A date for the lava is not a date for the story."
+  },
+  {
+   "say": "Could a memory reach back that far? Plausible. The dates allow it. Whether it does stays open."
+  },
+  {
+   "say": "The {Gunditjmara|Gun-ditch-mara} later farmed eels with those stones. They are still here. So is the story."
+  }
+ ]
+}

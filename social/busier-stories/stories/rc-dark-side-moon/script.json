@@ -1,0 +1,30 @@
+{
+ "id": "rc-dark-side-moon",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Moon has a dark side, where the Sun never shines. True, or not? Place your bet."
+  },
+  {
+   "say": "The far side gets as much sunlight as ours. Roughly two weeks of day, then two of night."
+  },
+  {
+   "say": "The Moon turns once each time it goes around us, so we see one face. At new Moon that face is dark, and the far side is in full sun."
+  },
+  {
+   "say": "In {1959|nineteen fifty-nine}, a Soviet probe flew behind the Moon and took {29|twenty-nine} photographs. By sunlight."
+  },
+  {
+   "say": "And our side has most of the dark lava plains. The far side is the brighter one."
+  },
+  {
+   "say": "So why dark? It can also mean out of contact. Back there, radio to Earth is cut off."
+  },
+  {
+   "say": "Is one side always dark? Ruled out. The far side has mornings."
+  },
+  {
+   "say": "But stand in the middle of it, and the Earth never rises."
+  }
+ ]
+}

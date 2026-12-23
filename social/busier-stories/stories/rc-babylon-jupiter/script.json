@@ -1,0 +1,33 @@
+{
+ "id": "rc-babylon-jupiter",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "More than two thousand years ago, Babylonians tracked Jupiter with a graph. They wrote it in words."
+  },
+  {
+   "say": "In {2016|twenty sixteen}, Mathieu {Ossendrijver|Oss-en-dry-ver} explained five clay tablets in the British Museum. The key one is about four centimetres across."
+  },
+  {
+   "say": "It begins when Jupiter comes back into view. That day, it moves twelve sixtieths of a degree."
+  },
+  {
+   "say": "But it is slowing down. By day {60|sixty}, only nine and a half."
+  },
+  {
+   "say": "Now draw that. Days along the bottom, speed up the side. The top slopes. The area inside is how far Jupiter went: {10.75|ten and three quarter} degrees."
+  },
+  {
+   "say": "Here is the odd part. The tablets have no drawing. They just describe the shape, and how to cut it."
+  },
+  {
+   "say": "The cut finds when Jupiter was halfway. About day {28|twenty-eight}, not thirty, because it started faster."
+  },
+  {
+   "say": "So, was it geometry? Strong evidence. Europe's version came about fourteen centuries later."
+  },
+  {
+   "say": "Priests read Jupiter for the will of their god Marduk, and for the harvest. All that geometry, for a hint about grain."
+  }
+ ]
+}

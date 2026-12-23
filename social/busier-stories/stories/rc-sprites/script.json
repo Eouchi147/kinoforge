@@ -1,0 +1,33 @@
+{
+ "id": "rc-sprites",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Pilots saw lightning above the storm. And they were reluctant to report it."
+  },
+  {
+   "say": "The airlines, the Air Force and the scientists had doubts. And there was no film."
+  },
+  {
+   "say": "Yet back in {1925|nineteen twenty-five}, a physicist named Wilson had worked out how. After a big strike, the thin air far above can break down, and flash."
+  },
+  {
+   "say": "Then, in July {1989|nineteen eighty-nine}, a team in Minnesota was testing a camera. On the screen: a twin flash, above a storm {250|two hundred and fifty} kilometres away."
+  },
+  {
+   "say": "Four years later, one researcher recorded {248|two hundred and forty-eight} images in one night."
+  },
+  {
+   "say": "We call them sprites. Mostly red, up to {90|ninety} kilometres high, often gone in a few thousandths of a second."
+  },
+  {
+   "say": "People called it upward lightning. But a sprite starts by going down, from around {75|seventy-five} kilometres."
+  },
+  {
+   "say": "So, is there lightning above the storm? Established. Which kind did each pilot see? Still open."
+  },
+  {
+   "say": "The pilots had the best seats. A camera test backed them up."
+  }
+ ]
+}

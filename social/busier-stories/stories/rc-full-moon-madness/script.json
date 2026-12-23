@@ -1,0 +1,30 @@
+{
+ "id": "rc-full-moon-madness",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The full Moon makes people act strangely. In one survey, half the students agreed. True, or not? Make your call."
+  },
+  {
+   "say": "Two researchers pooled {37|thirty-seven} studies. The full Moon's share of odd episodes was {25.7|twenty-five point seven} per cent. Pure chance gives {25|twenty-five}."
+  },
+  {
+   "say": "Babies? In North Carolina, a study checked over half a million births. No full Moon rush."
+  },
+  {
+   "say": "Sleep is less tidy. In {2021|twenty twenty-one}, a study of Toba communities and Seattle students found shorter nights as the Moon filled out."
+  },
+  {
+   "say": "An earlier study, with {1,265|twelve hundred and sixty-five} sleepers, found no link."
+  },
+  {
+   "say": "The idea is ancient. The Roman writer Pliny blamed the full Moon's dew. It left the brain too moist."
+  },
+  {
+   "say": "Does it change us? Mixed record. Madness and births, no good sign. Sleep, perhaps."
+  },
+  {
+   "say": "And those short nights came days before full Moon. We may be blaming the wrong night."
+  }
+ ]
+}

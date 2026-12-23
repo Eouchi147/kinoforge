@@ -1,0 +1,33 @@
+{
+ "id": "rc-substitute-king",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In ancient Assyria, an eclipse could mean the king must die. So they crowned somebody else, for about {100|a hundred} days."
+  },
+  {
+   "say": "This is the seventh century BCE. Some letters from the king's sky watchers survive, pressed in clay."
+  },
+  {
+   "say": "A man is dressed in the king's robes. He gets a throne, and a queen."
+  },
+  {
+   "say": "The real king stays by the river, washing off the omen. For now, he is called the farmer."
+  },
+  {
+   "say": "But the omen wants a dead king. So when the time is up, the substitute is put to death. And his queen."
+  },
+  {
+   "say": "One letter describes the funeral of a substitute called {Damqî|Dahm-kee}, a high temple official's son."
+  },
+  {
+   "say": "Long before, a chronicle says, a king of {Isin|Iss-in} crowned his gardener. Then the king sipped hot soup, and died. The gardener kept the throne."
+  },
+  {
+   "say": "So, did they crown substitutes to die? Strong evidence. The gardener did rule. The soup is a much later story."
+  },
+  {
+   "say": "The plan was to trick the sky. In that story, the sky was not fooled."
+  }
+ ]
+}

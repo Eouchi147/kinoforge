@@ -1,0 +1,30 @@
+{
+ "id": "rc-ten-days-1582",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Saint Teresa of {Ávila|Ah-vee-lah} died in Spain on the night of the fourth of October, {1582|fifteen eighty-two}. The next morning was the fifteenth."
+  },
+  {
+   "say": "Ten dates had been taken out, on purpose. The same fix is why {2000|two thousand} was a leap year, and {2100|twenty-one hundred} will not be."
+  },
+  {
+   "say": "The old calendar ran eleven minutes a year too long. Spring now came ten days early, and Easter is set by spring."
+  },
+  {
+   "say": "So Pope Gregory cut ten days. To stay in step, three leap days are dropped every four hundred years."
+  },
+  {
+   "say": "His order even covered debts. In any dispute, the judge had to add ten days to the deadline."
+  },
+  {
+   "say": "Britain waited until {1752|seventeen fifty-two}, and dropped eleven. Did crowds riot to get them back? A historian searched, and found only a slogan in a satirical print."
+  },
+  {
+   "say": "So, did ten days vanish from the calendar? Established. From anybody's life? No."
+  },
+  {
+   "say": "But Britain's tax year moved from late March to early April to fill the gap. It never moved back."
+  }
+ ]
+}

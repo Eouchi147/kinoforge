@@ -1,0 +1,33 @@
+{
+ "id": "rc-thera-olive",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One olive branch tried to move the Bronze Age by a hundred years."
+  },
+  {
+   "say": "On Thera, today's Santorini, volcanic ash buried it alive. In {2006|two thousand and six}, a team dated the wood, and the eruption: {1627|sixteen twenty-seven} to {1600|sixteen hundred} BCE."
+  },
+  {
+   "say": "But archaeologists had matched pots and styles to Egypt's kings. They usually said around {1500|fifteen hundred} BCE."
+  },
+  {
+   "say": "And olive wood is a tricky witness. Its rings are blurred. A tree may skip a year."
+  },
+  {
+   "say": "Then a team rechecked the radiocarbon clock, using Irish oaks and Californian pines. The likely date slid decades later."
+  },
+  {
+   "say": "Worse, for about {80|eighty} years, that clock almost stands still."
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, a second olive leaned later still. In {2025|twenty twenty-five}, a mudbrick stamped for Pharaoh {Ahmose|Ah-moh-seh} suggested the volcano came before him."
+  },
+  {
+   "say": "So, did the branch settle the date? Mixed record. It shook the old answer. It did not give the year."
+  },
+  {
+   "say": "The ash stopped the olive's clock. We are still learning to read it."
+  }
+ ]
+}

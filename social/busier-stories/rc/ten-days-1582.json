@@ -1,0 +1,15 @@
+{
+ "story": "rc-ten-days-1582",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1"
+  },
+  {
+   "narrator": "f",
+   "label": "f2"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-mars-canals",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There are canals on Mars, dug by a dying civilisation. Real, or not? Trust your eyes."
+  },
+  {
+   "say": "In {1877|eighteen seventy-seven}, Giovanni {Schiaparelli|Skyah-pah-rel-lee}, in Milan, reported {canali|kah-nah-lee}. It means channels. In English, they became canals."
+  },
+  {
+   "say": "Percival Lowell built an observatory in Arizona and listed {183|a hundred and eighty-three}. His idea: Martians, bringing water from the poles."
+  },
+  {
+   "say": "Then, in {1903|nineteen oh three}, a test was published. Schoolboys in Greenwich copied a drawing of Mars. Its canals had been swapped for small, scattered marks."
+  },
+  {
+   "say": "Most of the boys drew canals anyway."
+  },
+  {
+   "say": "In {1965|nineteen sixty-five}, {Mariner 4|Mariner Four} flew past and took {22|twenty-two} photographs. Craters, like the Moon's. No canals."
+  },
+  {
+   "say": "So, canals on Mars? Ruled out. What did astronomers see? Not certain. The eye likes to join dots."
+  },
+  {
+   "say": "Back in Greenwich, three boys had even added a new one. It was named after its discoverer: Allen's Canal."
+  }
+ ]
+}

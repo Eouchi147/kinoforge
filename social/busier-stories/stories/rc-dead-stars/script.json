@@ -1,0 +1,30 @@
+{
+ "id": "rc-dead-stars",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The stars you see tonight are already dead. Only their light is left. True, or not? Pick a side."
+  },
+  {
+   "say": "Start with the brightest, Sirius. Its light left {8.6|eight point six} years ago. You may own shoes older than that."
+  },
+  {
+   "say": "The farthest stars your eyes can pick out are thousands of light years away. Perhaps {10,000|ten thousand}."
+  },
+  {
+   "say": "For a star, that is short. Even giants last a few hundred thousand years. Many stars last billions."
+  },
+  {
+   "say": "One astronomer's estimate: of the stars we can see, one dies about every {10,000|ten thousand} years."
+  },
+  {
+   "say": "The famous suspect is {Betelgeuse|Beetle-juice}, {530|five hundred and thirty} light years away. A {2020|twenty twenty} study's leader gave it around {100,000|a hundred thousand} years more."
+  },
+  {
+   "say": "So, are they already dead? Ruled out. One odd exception? Possible."
+  },
+  {
+   "say": "Starlight is an old letter. The sender is almost certainly still at home."
+  }
+ ]
+}
