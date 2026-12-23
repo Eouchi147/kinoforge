@@ -1,0 +1,27 @@
+{
+ "story": "rc-words-vindolanda-party",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Vindolanda": "Vindo-landa",
+    "Severa": "Sevehra",
+    "Lepidina": "Leppi-deena",
+    "Sulpicia": "Sul-pisha"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Vindolanda": "Vindo-landa",
+    "Severa": "Sevehra",
+    "Lepidina": "Leppi-deena",
+    "Sulpicia": "Sul-pisha"
+   }
+  }
+ ]
+}

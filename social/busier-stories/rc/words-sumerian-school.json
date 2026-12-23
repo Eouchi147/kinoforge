@@ -1,0 +1,21 @@
+{
+ "story": "rc-words-sumerian-school",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Sumer": "Soomer"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Sumer": "Soomer"
+   }
+  }
+ ]
+}

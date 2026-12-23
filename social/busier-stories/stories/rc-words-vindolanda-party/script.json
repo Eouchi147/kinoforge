@@ -1,0 +1,33 @@
+{
+ "id": "rc-words-vindolanda-party",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This party was {1,900|nineteen hundred} years ago. We still have the invitation."
+  },
+  {
+   "say": "It is ink on a thin sheet of wood. It turned up at Vindolanda, a Roman fort in the north of England."
+  },
+  {
+   "say": "Claudia Severa is writing to Sulpicia Lepidina, the commander's wife. On {11|eleven} September, she says, for the day of the celebration of my birthday, I give you a warm invitation."
+  },
+  {
+   "say": "Now look at the last lines. The handwriting changes. So who picked up the pen? A, a secretary? B, her husband? Or C, Severa herself?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Severa herself. Someone else wrote the neat part. Then she added this."
+  },
+  {
+   "say": "I shall expect you, sister. Farewell, sister, my dearest soul, as I hope to prosper, and hail."
+  },
+  {
+   "say": "Is it really her own hand? Strong evidence. The editors say it is almost certainly the earliest known writing in Latin by a woman."
+  },
+  {
+   "say": "Did Lepidina go? The invitation cannot tell us. So, how do you sign off to your dearest friend?"
+  }
+ ]
+}

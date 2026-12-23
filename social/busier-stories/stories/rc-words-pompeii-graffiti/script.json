@@ -1,0 +1,36 @@
+{
+ "id": "rc-words-pompeii-graffiti",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Long before the internet, Pompeii had a comments section. It was the wall."
+  },
+  {
+   "say": "In the Basilica, somebody wrote: I wonder, wall, that you have not collapsed, with the tedious scribbles of so many writers."
+  },
+  {
+   "say": "Same building. A troll. Epaphra, you are bald!"
+  },
+  {
+   "say": "An angry review. Innkeeper! You sell us water, and keep the good wine for yourself!"
+  },
+  {
+   "say": "Lost property. A copper pot has been taken from this shop. Reward: {65|sixty-five} sesterces."
+  },
+  {
+   "say": "At a bar, a whole thread. Successus the weaver loves Iris. She does not care. The reply: You are jealous, and I am better looking! The last word: You love Iris, but she does not love you."
+  },
+  {
+   "say": "Now, one of these is fake. A, On April {19th|nineteenth}, I made bread. B, Stronnius knows nothing! Or C, Gladiators, wipe your feet!"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. We made that up. The bread and the insult are real."
+  },
+  {
+   "say": "Real graffiti? Established. In the year {79|seventy-nine}, Vesuvius buried the walls. Comments closed. So, your turn. What would you scratch on the wall?"
+  }
+ ]
+}

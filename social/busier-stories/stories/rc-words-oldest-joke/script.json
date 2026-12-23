@@ -1,0 +1,36 @@
+{
+ "id": "rc-words-oldest-joke",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "They call this the oldest joke in the world. It is nearly {4,000|four thousand} years old. Can you guess the punchline?"
+  },
+  {
+   "say": "It comes from Sumer, now southern Iraq, pressed into clay around {1900 BCE|nineteen hundred B C E}. Ready? Here is the set-up."
+  },
+  {
+   "say": "Something that has never happened since time began: a young woman did not do this in her husband's lap."
+  },
+  {
+   "say": "Did not what? A, laugh? B, fall asleep? Or C, fart?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Fart. A young woman did not fart in her husband's lap. Never happened, says the joke. Not once."
+  },
+  {
+   "say": "Who gave it the crown? In {2008|two thousand and eight}, a British comedy channel asked the University of Wolverhampton. Their test: a set-up, then a punchline."
+  },
+  {
+   "say": "But the line survives as a proverb. And jokes told aloud, long before writing, left no trace."
+  },
+  {
+   "say": "The oldest joke? Mixed record. The words are real. The crown is shaky."
+  },
+  {
+   "say": "Second place was a joke about a pharaoh. So, what is the oldest joke your family still tells?"
+  }
+ ]
+}

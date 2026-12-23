@@ -1,0 +1,21 @@
+{
+ "story": "rc-words-bath-curses",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Solinus": "So line us"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Solinus": "So line us"
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "rc-words-sumerian-school",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "School report. Handwriting: not good. Punishment: the cane. This story is about {4,000|four thousand} years old."
+  },
+  {
+   "say": "It comes from Sumer, and it is called Schooldays. A boy learns to write on clay. His mother packs two rolls for lunch. Then it all goes wrong."
+  },
+  {
+   "say": "He talked. Caned. His head drooped. Caned. He stood up. Caned. He went out of the gate. Caned."
+  },
+  {
+   "say": "Then the teacher saw his writing. Your hand is not good. Caned again. Nine in all."
+  },
+  {
+   "say": "How does he fix it? A, study harder? B, change schools? Or C, invite the teacher to dinner?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Dinner. Out comes the date wine. His father gives good oil, a new garment, and a ring."
+  },
+  {
+   "say": "Now the report reads: a man of learning."
+  },
+  {
+   "say": "Scholars pieced this together from {21|twenty one} tablets and fragments. Samuel Kramer called it the first recorded case of apple polishing."
+  },
+  {
+   "say": "Was school really like that? Plausible. It is a comic story, not a diary. So, what did you get told off for?"
+  }
+ ]
+}

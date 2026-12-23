@@ -1,0 +1,33 @@
+{
+ "id": "rc-guess-bog-butter",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This lump came out of a bog in Ireland. It weighs about {13|thirteen} kilos, and it is {2,300|twenty-three hundred} years old. What is it?"
+  },
+  {
+   "say": "It is not alone. Up to {500|five hundred} have turned up in Ireland. Pale, waxy lumps. Some in wooden bowls. One in an animal's bladder."
+  },
+  {
+   "say": "So is it A, candle wax? B, soap? Or C, butter?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Butter. Chemists tested {32|thirty-two} lumps. At least {26|twenty-six} were fat from milk."
+  },
+  {
+   "say": "The oldest is more than {3,600|thirty-six hundred} years old. That is butter from the Bronze Age."
+  },
+  {
+   "say": "How does butter last that long? Think of the bog as a fridge. Acid water, and no air. So very little rots."
+  },
+  {
+   "say": "But why bury it? To save it for later? Or as a gift to the gods? The scientists doubt there was one single reason."
+  },
+  {
+   "say": "Is it butter? Established. Why it is there is still an open question. So, one slice of toast, with Bronze Age butter. Would you take a bite?"
+  }
+ ]
+}
