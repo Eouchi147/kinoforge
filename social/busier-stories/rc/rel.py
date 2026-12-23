@@ -97,7 +97,8 @@ def put(base, path, name=None):
         if old:
             r, a = old[0]; api(f"releases/assets/{a['id']}", '-X', 'DELETE')
         else:
-            r = next((r for r, L in held if len(L) < CAP), None)
+            stem = name.split('.')[0]      # the files of one film stay together (film, thumbnail, chapters), as long as they fit
+            r = next((r for r, L in held if len(L) < CAP + 25 and any(a['name'].split('.')[0] == stem for a in L)), None) or next((r for r, L in held if len(L) < CAP), None)
             if not r:
                 n = max(int((re.search(r'-([2-9])$', x['tag'][len(base):]) or [0, 1])[1]) for x in fam) + 1
                 create(f'{base}-{n}', fam[0]['draft']); time.sleep(3); continue
@@ -121,7 +122,8 @@ def selftest():
         tags = [put(base, w(f'f{k}.txt', f'one {k}')) for k in range(5)]
         assert tags == [base, base, base + '-2', base + '-2', base + '-3'], tags
         assert put(base, w('f0.txt', 'two, longer')) == base and put(base, w('f3.txt', 'three')) == base + '-2'      # replaced in a full release
-        A = assets(base); assert len(A) == 5 and all(r['draft'] for r in family(base)), A
+        assert put(base, w('f1.thumb.jpg', 'with f1')) == base      # beside its film
+        A = assets(base); assert len(A) == 6 and all(r['draft'] for r in family(base)), A
         assert open(get(base, 'f0.txt', d + '/back')).read() == 'two, longer' and open(get(base, 'f4.txt', d + '/back')).read() == 'one 4'
         print('selftest ok')
     finally:
