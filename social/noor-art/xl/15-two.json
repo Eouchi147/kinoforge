@@ -1,0 +1,30 @@
+{
+ "style": "Soft gouache storybook painting, smooth gradients, clean rounded shapes, warm light.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "cfg": 1.4,
+ "per": 1,
+ "items": {
+  "f-cage": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One ornate golden birdcage, empty, its small door closed, standing on a table by a rainy window at dusk, dim blue room, white rose petals on the table, lonely.",
+   "neg": "bird, person, dress, lamp, bulb, candle, ",
+   "seed": 6
+  },
+  "j-shelf": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "An old quiet library with tall wooden shelves full of plain leather books in green, brown and gold, a wooden desk with one closed book, warm evening light from a side window, blue shadows.",
+   "neg": "letters, writing, person, bulb, cross, church, ",
+   "seed": 22
+  }
+ }
+}

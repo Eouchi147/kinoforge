@@ -36,7 +36,7 @@ def kaaba(bg, out, cx=.5, base=.72, scale=.5, turn=38.):
         j = int((1 - .62 / h) * n); t[j:] = (np.array([205, 214, 222], np.float32) if not night else np.array([140, 128, 120], np.float32)) * (br * .95)  # marble foot
         return t
     F = [np.float32([pj(a, 0, h), pj(0, 0, h), pj(0, 0, 0), pj(a, 0, 0)]), np.float32([pj(0, 0, h), pj(0, b, h), pj(0, b, 0), pj(0, 0, 0)])]
-    # shadow and a soft reflection on the floor
+    # shadow on the ground (no reflection: it stands on sand here)
     left, right, foot = F[0][3], F[1][2], F[0][2]
     sh = np.zeros((H, W), np.float32); back = pj(a, b, 0); cv2.fillPoly(sh, [np.int32([left, foot, right, back])], 1.); wide = int(W * .03) * 2 + 1; soft = cv2.GaussianBlur(cv2.dilate(sh, np.ones((9, 9))), (wide, wide), 0); long = cv2.GaussianBlur(np.roll(cv2.dilate(sh, np.ones((3, int(W * .16)))), int(H * .012), 0), (wide * 2 + 1,) * 2, 0)
     im *= (1 - .5 * np.clip(soft, 0, 1) - .25 * np.clip(long, 0, 1))[..., None]; Q = np.zeros((H, W), np.float32)
@@ -44,7 +44,6 @@ def kaaba(bg, out, cx=.5, base=.72, scale=.5, turn=38.):
         # order the wall so that its left edge in the picture is its left edge on the texture
         t = tex(q); n, w = t.shape[:2]; src = np.float32([[0, 0], [w, 0], [w, n], [0, n]]); quad = quad if quad[0][0] < quad[1][0] else quad[[1, 0, 3, 2]]
         M = cv2.getPerspectiveTransform(src, quad * S); lay = cv2.warpPerspective(t, M, (W * S, H * S), flags=cv2.INTER_AREA); m = cv2.warpPerspective(np.ones((n, w), np.float32), M, (W * S, H * S))
-        mir = quad.copy(); lo = quad[[3, 2]]; mir[0] = lo[0] + (lo[0] - quad[0]) * [1, 1]; mir[1] = lo[1] + (lo[1] - quad[1]) * [1, 1]; Mr = cv2.getPerspectiveTransform(src, np.float32(mir)); rl = cv2.warpPerspective(t, Mr, (W, H)); rm = cv2.warpPerspective(np.tile((np.linspace(0, 1, n) ** 3)[:, None], (1, w)).astype(np.float32), Mr, (W, H)); im = over(im, cv2.GaussianBlur(rl, (25, 25), 0), cv2.GaussianBlur(rm, (25, 25), 0) * .38)
         lay = cv2.resize(lay, (W, H), interpolation=cv2.INTER_AREA); m = cv2.resize(m, (W, H), interpolation=cv2.INTER_AREA); im = over(im, lay, m); Q = np.maximum(Q, m)
     c = np.array(pj(0, 0, 1.3)); u = abs(pj(0, 0, 1.8)[1] - pj(0, 0, .8)[1])  # the Black Stone in its silver frame, at the near corner
     for q, col in [(.62, (196, 204, 210)), (.36, (30, 24, 22))]: g = np.zeros((H, W), np.float32); cv2.ellipse(g, (int(c[0]), int(c[1])), (int(u * q * .8), int(u * q)), 0, 0, 360, 1., -1, cv2.LINE_AA); im = over(im, np.array(col, np.float32) * (.75 if night else 1), g)
