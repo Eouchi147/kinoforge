@@ -1,0 +1,39 @@
+{
+ "style": "cinematic matte painting, painterly brushwork, luminous golden light, olive green, linen cream, warm gold and clear sky blue palette, layered depth, atmospheric haze, bright, majestic, masterpiece",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 5,
+ "per": 1,
+ "items": {
+  "angel-horizon": {
+   "size": [
+    768,
+    1344
+   ],
+   "p": "An endless sky above a calm desert horizon filled from edge to edge with immense soft radiance, layered ribbons of white and gold light spreading outward like a sunrise that fills the whole sky, tiny dunes below giving a sense of enormous scale, only light, no creature, no figure, no wings."
+  },
+  "cave-mountain": {
+   "size": [
+    1344,
+    768
+   ],
+   "p": "A steep mountain of bare rock rising high above a desert valley at dusk, a small dark cave opening near its summit catching the last sunlight, a tiny ancient Arabian town of mud brick houses far below in the valley, first stars appearing in a glowing sky."
+  },
+  "myth-ship": {
+   "size": [
+    768,
+    1344
+   ],
+   "p": "A traditional wooden Arab dhow trading ship with cream sails crossing a turquoise tropical sea toward green volcanic islands with palm trees at golden morning, bundles of cloth and spice sacks on its deck, gentle waves in the foreground."
+  },
+  "f-dress": {
+   "size": [
+    768,
+    1344
+   ],
+   "p": "An embroidered cream wedding dress hanging alone in a dim bedroom beside a rain covered window, cold grey blue light, empty chair, quiet and sad mood."
+  }
+ }
+}

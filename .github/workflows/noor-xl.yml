@@ -1,0 +1,44 @@
+# Paintings for the Noor video series with an SDXL Lightning model on free CPU runners. Lives on its branch only.
+# Push social/noor-art/xl/<name>.json {"style","size","steps","items":{id:{"p","seed","size"}},"per":2}. Results: social/noor-art/out/.
+name: noor-xl
+on:
+  push:
+    paths: ['social/noor-art/xl/*.json']
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { g: '${{ steps.p.outputs.g }}', f: '${{ steps.p.outputs.f }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/noor-art/xl/ | tail -1); echo "f=$f" >> "$GITHUB_OUTPUT"
+          echo "g=$(python3 -c "import json,sys;j=json.load(open(sys.argv[1]));i=list(j['items']);n=j.get('per',2);print(json.dumps([' '.join(i[k:k+n]) for k in range(0,len(i),n)]))" "$f")" >> "$GITHUB_OUTPUT"
+  paint:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy: { fail-fast: false, max-parallel: 14, matrix: { g: '${{ fromJSON(needs.plan.outputs.g) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q "diffusers<0.36" "transformers<5" accelerate safetensors pillow spandrel
+      - run: python3 social/noor-art/xl.py "${{ needs.plan.outputs.f }}" out ${{ matrix.g }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'xl-${{ strategy.job-index }}', path: out, compression-level: 0, retention-days: 30, if-no-files-found: ignore }
+  keep:
+    needs: paint
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'xl-*', path: social/noor-art/out, merge-multiple: true }
+      - run: |
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add social/noor-art/out; git commit -qm "Noor pictures of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1

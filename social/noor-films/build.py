@@ -42,6 +42,7 @@ if film == 'angels':
 if film == 'kalima': dev = [dict(k='word', x='الصَّمَد', t0=B[1][0], t1=B[1][1] - .1, y=560, fs=400), dict(k='word', x='الصَّمَد', t0=B[4][0] + .4, t1=B[4][1] - .1, y=330, fs=300)]
 if film == 'kalima': lines = [l for l in lines if l['beat'] != 1]
 if film == 'cave': dev = [dict(k='title', x='The Cave', f="400 210px 'Young Serif'", ls='-.02em', y=400, t0=title + .4, t1=end + .4)]
-F = {'film': film, 'layout': film, 'size': D['size'], 'fps': 30 if not wide else 24, 'lines': lines, 'scenes': m, 'verse': verse, 'dev': dev, 'end': round(end, 2), 'dur': round(end + (3.4 if wide else 2.6), 2), 'clips': clips, 'title': D['title'], 'series': D['series']}
+F = {'film': film, 'layout': film, 'size': D['size'], 'fps': 30 if not wide else 24, 'lines': lines, 'scenes': m, 'verse': verse, 'dev': dev, 'end': round(end, 2), 'dur': round(end + (3.4 if wide else 1.7), 2), 'clips': clips, 'title': D['title'], 'series': D['series']}
+if L.get('ask'): F['ask'] = L['ask']
 if 'warm' in L: F['warm'] = B[L['warm']][0] - .2
 os.makedirs(out, exist_ok=True); json.dump(F, open(f'{out}/{film}.json', 'w'), ensure_ascii=False, indent=0); print(film, F['dur'], 's', len(m), 'scenes', len(lines), 'lines')
