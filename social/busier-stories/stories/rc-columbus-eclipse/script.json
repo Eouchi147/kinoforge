@@ -1,0 +1,33 @@
+{
+ "id": "rc-columbus-eclipse",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1504|fifteen oh four}, Christopher Columbus used an eclipse of the Moon to frighten people into feeding him."
+  },
+  {
+   "say": "He was stranded in Jamaica for a year, his ships beached. The {Taíno|Tie-ee-no} people kept his crew alive."
+  },
+  {
+   "say": "They got trinkets for it. His own son wrote that the Spanish ate more in a day than the {Taíno|Tie-ee-no} did in twenty."
+  },
+  {
+   "say": "Then about half the crew mutinied, robbing and killing islanders. The food slowed."
+  },
+  {
+   "say": "But Columbus had an almanac. It listed an eclipse for the {29th|twenty-ninth} of February."
+  },
+  {
+   "say": "He called the chiefs together. His God was angry, he said, and the Moon would show it. That evening, it darkened."
+  },
+  {
+   "say": "People came running with food, crying out in fear, his son wrote. Just before the light returned, Columbus said they were forgiven."
+  },
+  {
+   "say": "Did it happen? Strong evidence. The eclipse is certain. The scene is one side's word."
+  },
+  {
+   "say": "The Moon was dark for {48|forty-eight} minutes. Within a century, {Taíno|Tie-ee-no} society in Jamaica was all but destroyed."
+  }
+ ]
+}

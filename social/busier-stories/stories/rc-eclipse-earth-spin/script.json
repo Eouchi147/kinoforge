@@ -1,0 +1,33 @@
+{
+ "id": "rc-eclipse-earth-spin",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Your day is getting longer. One of the best witnesses is a clay tablet from Babylon."
+  },
+  {
+   "say": "One spring morning in {136|one thirty-six} BCE, the Sun went dark there. A sky watcher wrote it down. Venus and Mercury came out."
+  },
+  {
+   "say": "Eclipses run like clockwork. Wind the sky backwards, and see where the Moon's shadow fell."
+  },
+  {
+   "say": "Try it with the Earth turning at today's speed. The shadow misses Babylon. It crosses {Mallorca|my-yorka}, in Spain."
+  },
+  {
+   "say": "But the tablet says Babylon went dark. The Moon was on time. The Earth was off."
+  },
+  {
+   "say": "The gap is three and a quarter hours. Days were a tiny bit shorter then, and it adds up."
+  },
+  {
+   "say": "Hundreds of old eclipse timings, from Babylon to China, give the rate: {1.8|one point eight} thousandths of a second a century."
+  },
+  {
+   "say": "Is the day getting longer? Established. Tides are the main brake. The rest is still being worked out."
+  },
+  {
+   "say": "One morning, day turned to night, and somebody took notes. We are still using them."
+  }
+ ]
+}

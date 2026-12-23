@@ -1,0 +1,33 @@
+{
+ "id": "rc-sn1054",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1054|ten fifty-four}, a new star could be seen in daylight for {23|twenty-three} days."
+  },
+  {
+   "say": "The emperor's astronomers in China saw it before dawn, in the east. Their record starts on the fourth of July."
+  },
+  {
+   "say": "They called it a guest star. Like Venus, they wrote, reddish white, with rays pointing four ways."
+  },
+  {
+   "say": "They noted where it stood, in Taurus. They watched it fade for nearly two years. Then the guest was gone."
+  },
+  {
+   "say": "In {1731|seventeen thirty-one}, John Bevis found a cloud in that patch of sky, now called the Crab Nebula."
+  },
+  {
+   "say": "The cloud is growing. In {1928|nineteen twenty-eight}, Edwin Hubble ran the growth backwards. It started about nine hundred years earlier."
+  },
+  {
+   "say": "In the middle sits the star's crushed core, spinning thirty times a second."
+  },
+  {
+   "say": "Is the Crab the wreck of the guest star? Established. Is it painted on a rock in Chaco Canyon, New Mexico? Open question."
+  },
+  {
+   "say": "They could not know what it was. They wrote down where it was. That was enough."
+  }
+ ]
+}

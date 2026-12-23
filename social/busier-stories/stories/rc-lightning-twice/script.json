@@ -1,0 +1,30 @@
+{
+ "id": "rc-lightning-twice",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Lightning never strikes the same place twice. True, or not? Answer before the thunder."
+  },
+  {
+   "say": "The Empire State Building is hit about {25|twenty-five} times a year."
+  },
+  {
+   "say": "And one flash is usually three to five strokes, typically down the same path, within about a second. That is the flicker you see."
+  },
+  {
+   "say": "Taller things get hit more often. And they stay tall."
+  },
+  {
+   "say": "Roy Sullivan, a park ranger, was struck seven times between {1942|nineteen forty-two} and {1977|nineteen seventy-seven}. It cost him a toenail, and set his hair on fire."
+  },
+  {
+   "say": "The saying is older. A newspaper quoted a version in {1830|eighteen thirty}."
+  },
+  {
+   "say": "So, never twice? Ruled out. But one square metre of open field in Florida is hit about once in {100,000|a hundred thousand} years."
+  },
+  {
+   "say": "The saying works for a patch of grass. It never worked for a skyscraper."
+  }
+ ]
+}

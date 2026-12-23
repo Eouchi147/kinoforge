@@ -1,0 +1,30 @@
+{
+ "id": "rc-war-worlds-panic",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One radio play about Martians sent America running into the streets. True, or not? Trust your gut."
+  },
+  {
+   "say": "October {1938|nineteen thirty-eight}. Orson Welles told a story as fake radio bulletins. Martians had landed in New Jersey."
+  },
+  {
+   "say": "That night, a ratings service phoned {5,000|five thousand} homes. Only {2|two} per cent named his show. Not one said a news broadcast."
+  },
+  {
+   "say": "His rival was hugely popular. A ventriloquist. On the radio."
+  },
+  {
+   "say": "Some listeners were truly scared. In Trenton, police took about {2,000|two thousand} calls in two hours."
+  },
+  {
+   "say": "But no death was ever firmly pinned on it. Newspapers printed national terror anyway. Radio was after their advertising."
+  },
+  {
+   "say": "So, a nation in panic? Ruled out. Real fear, in places? Yes."
+  },
+  {
+   "say": "Welles thought he had wrecked his career. Then a soup company sponsored the show."
+  }
+ ]
+}

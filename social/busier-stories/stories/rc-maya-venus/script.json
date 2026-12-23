@@ -1,0 +1,33 @@
+{
+ "id": "rc-maya-venus",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A Maya book, painted on bark paper, follows Venus for more than a century. And it can be corrected."
+  },
+  {
+   "say": "It is the Dresden Codex, now in Germany. One of only four Maya books known to survive."
+  },
+  {
+   "say": "The book gives Venus {236|two hundred and thirty-six} days before dawn. Then {90|ninety} hidden. {250|Two hundred and fifty} after sunset. Eight hidden."
+  },
+  {
+   "say": "Together, {584|five hundred and eighty-four} days. Five rounds fill exactly eight years of {365|three hundred and sixty-five} days."
+  },
+  {
+   "say": "But Venus is a touch faster: {583.92|five hundred and eighty-three point nine two}, on average. After {65|sixty-five} rounds, the book runs five days late."
+  },
+  {
+   "say": "The scribes had an answer. The page before the table holds numbers for putting the count right."
+  },
+  {
+   "say": "In the pictures, gods of the morning star strike down their victims."
+  },
+  {
+   "say": "So, did they track Venus? Established. For precision, or for ceremony? Scholars still argue."
+  },
+  {
+   "say": "Venus is still on that count. Every {584|five hundred and eighty-four} days, near enough."
+  }
+ ]
+}

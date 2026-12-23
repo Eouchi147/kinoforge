@@ -1,0 +1,30 @@
+{
+ "id": "rc-newton-apple",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "An apple fell on Newton's head, and he discovered gravity. True, or not? Weigh it up."
+  },
+  {
+   "say": "At {83|eighty-three}, Newton drank tea with a friend under some apple trees. He had been sitting just like this, he said, when an apple fell and gravity came to mind."
+  },
+  {
+   "say": "Why straight down? Why not sideways, or up?"
+  },
+  {
+   "say": "That was some {60|sixty} years earlier. Plague had closed his university, and he had gone home."
+  },
+  {
+   "say": "He told at least four people. He never said it hit his head. A later writer added that."
+  },
+  {
+   "say": "And the full theory took about twenty more years."
+  },
+  {
+   "say": "So, did an apple set him thinking? Strong evidence. His own story, told in old age."
+  },
+  {
+   "say": "Later, gravity got the tree too. It blew down in a storm, took root again, and still grows there."
+  }
+ ]
+}

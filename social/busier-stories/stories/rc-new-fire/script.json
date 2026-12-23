@@ -1,0 +1,33 @@
+{
+ "id": "rc-new-fire",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Once every {52|fifty-two} years, the Aztecs put out their fires, and sat in the dark."
+  },
+  {
+   "say": "The {Mexica|Meh-shee-kah}, as they are also known, ran two calendars: {365|three hundred and sixty-five} days, and {260|two hundred and sixty}. Every {52|fifty-two} years, the two fell back into step."
+  },
+  {
+   "say": "Families swept out the hearth, and broke their own pots."
+  },
+  {
+   "say": "On a hill near the capital, priests watched the {Pleiades|Plee-uh-deez}. If that star cluster stood overhead by midnight, the world would go on."
+  },
+  {
+   "say": "It did. On the chest of a captive they had killed, the priests drilled a new flame."
+  },
+  {
+   "say": "Torches took it to the temples, then to every home."
+  },
+  {
+   "say": "Nahua writers and artists recorded the rite. And at {Chiconautla|Chee-koh-now-tlah}, archaeologists found a patio heaped with ash and broken household pots."
+  },
+  {
+   "say": "So, did the fires go out? Established. How old the ceremony is, scholars still argue."
+  },
+  {
+   "say": "The last before the Spanish came was in {1507|fifteen oh seven}. The hill is in Mexico City now. The cluster still climbs overhead, every November."
+  }
+ ]
+}

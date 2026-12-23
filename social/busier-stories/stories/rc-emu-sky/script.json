@@ -1,0 +1,33 @@
+{
+ "id": "rc-emu-sky",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "There is an emu in the Milky Way with almost no stars in it. It is the dark between them."
+  },
+  {
+   "say": "The {Kamilaroi|Gah-mil-uh-roy} and {Euahlayi|You-ah-lay-eye} peoples of Australia call it {Gawarrgay|Gow-uh-guy}. The fullest account is from Michael Anderson, a {Euahlayi|You-ah-lay-eye} law man."
+  },
+  {
+   "say": "Its head is a dark patch by the Southern Cross. It is dust, blocking the starlight behind."
+  },
+  {
+   "say": "In April and May, the emu has legs, and runs after a mate. On the ground, there are eggs."
+  },
+  {
+   "say": "By June, the legs are gone. Now it is the father, sitting on the nest. Eggs can still be taken."
+  },
+  {
+   "say": "Real emu fathers do that. They sit for about eight weeks, and don't eat."
+  },
+  {
+   "say": "By August the neck fades, and the body looks like an egg. The chicks are hatching. Egg season is over."
+  },
+  {
+   "say": "So, does the sky emu keep time with the bird? Strong evidence. How old is the knowledge? Still open."
+  },
+  {
+   "say": "Most constellations join the dots. This one is the gap."
+  }
+ ]
+}

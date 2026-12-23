@@ -1,0 +1,30 @@
+{
+ "id": "rc-polynesian-stars",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Pacific navigators cross open ocean with no instruments. Yet the stars are hidden about {80|eighty} per cent of the time."
+  },
+  {
+   "say": "In Hawaii, {Nainoa Thompson|Nye-no-ah Thompson} made a star compass you carry in your head. The horizon becomes {32|thirty-two} houses."
+  },
+  {
+   "say": "A star rises in one house, and sets in another of the same name. Navigators learn about {220|two hundred and twenty}."
+  },
+  {
+   "say": "But when cloud comes in, the canoe is the instrument. Swells lift one hull, then the other. A skilled navigator can feel four or five."
+  },
+  {
+   "say": "A low atoll shows from ten miles at best. But noddies fish {40|forty} miles out, and fly home at dusk. Follow them."
+  },
+  {
+   "say": "It is old knowledge. In {1774|seventeen seventy-four}, a visitor wrote that Tahitians split the horizon into sixteen, and steered by a star to a harbour mouth."
+  },
+  {
+   "say": "So, can you find an island without instruments? Established. How the first settlers did it? Still open."
+  },
+  {
+   "say": "One house on the compass is {Noio|No-ee-oh}, the noddy. The bird that goes home."
+  }
+ ]
+}

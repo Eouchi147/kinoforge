@@ -1,0 +1,30 @@
+{
+ "id": "rc-crop-circles",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A neat pattern appears in a wheat field overnight. Made by people, or not? Choose your suspect."
+  },
+  {
+   "say": "In the {1970s|nineteen seventies}, Doug Bower and Dave Chorley left an English pub with a plan. Make it look like a flying saucer had landed."
+  },
+  {
+   "say": "Their tools: a plank, some string, and a wire sight on a cap."
+  },
+  {
+   "say": "Then the weather took the credit. A physicist blamed whirling winds. So the pair added straight lines."
+  },
+  {
+   "say": "In {1991|nineteen ninety-one}, they made one with a reporter watching. A leading circle expert said no human could have done it."
+  },
+  {
+   "say": "Then he met the two humans."
+  },
+  {
+   "say": "So, do people make them? Established. Who made each one? Often unknown. Few makers sign."
+  },
+  {
+   "say": "When the press blamed aliens for one, they laughed so hard they had to stop the car."
+  }
+ ]
+}
