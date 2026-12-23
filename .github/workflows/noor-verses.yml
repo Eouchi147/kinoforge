@@ -1,0 +1,50 @@
+# Daily Qur'an verse reels in the new look: the published recitation, the verse, its meaning, a living painting. Free runners only. Lives on its branch only.
+# Push social/noor-films/verses-go.json {"ids": ["verse-10-10"] or "all", "keep": "repo" (small sets, to look at) or "release" (tag noor-verses), "per": 6}.
+name: noor-verses
+on:
+  push:
+    paths: ['social/noor-films/verses-go.json']
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { g: '${{ steps.p.outputs.g }}', keep: '${{ steps.p.outputs.keep }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        working-directory: social/noor-films
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          keep=$(jq -r .keep verses-go.json); echo "keep=$keep" >> "$GITHUB_OUTPUT"; : > have.txt
+          if [ "$keep" = release ]; then gh release view noor-verses > /dev/null 2>&1 || gh release create noor-verses --prerelease --target "$GITHUB_SHA" --title "Noor verse reels" --notes "One verse each. Recitation, text and meaning as named on screen."; gh release view noor-verses --json assets --jq '.assets[].name' > have.txt; fi
+          python3 - <<'P'
+          import json, os
+          G = json.load(open('verses-go.json')); have = set(open('have.txt').read().split()); ids = list(json.load(open('verses.json'))) if G['ids'] == 'all' else G['ids']; ids = [i for i in ids if i + '.mp4' not in have]; n = G.get('per', 6)
+          n = max(n, -(-len(ids) // 250)); open(os.environ['GITHUB_OUTPUT'], 'a').write('g=' + json.dumps([' '.join(ids[k:k + n]) for k in range(0, len(ids), n)]) + '\n'); print(len(ids), 'verses')
+          P
+  render:
+    needs: plan
+    if: needs.plan.outputs.g != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: { fail-fast: false, max-parallel: 16, matrix: { g: '${{ fromJSON(needs.plan.outputs.g) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash social/noor-voices/apt.sh ffmpeg python3-numpy && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+      - working-directory: social/noor-films
+        env: { GH_TOKEN: '${{ github.token }}', CRF: '21' }
+        run: |
+          mkdir -p ok; bad=0
+          for v in ${{ matrix.g }}; do
+            ( set -e; python3 verse.py work $v; node render.mjs work/$v.json parts 0 1; node render.mjs work/$v.json shots at 0.6
+              ffmpeg -nostdin -y -v error -i parts/$v-00.mp4 -i work/$v.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart ok/$v.mp4; mv shots/$v-0.6.jpg ok/$v-cover.jpg
+              if [ "${{ needs.plan.outputs.keep }}" = release ]; then gh release upload noor-verses ok/$v.mp4 ok/$v-cover.jpg --clobber; fi ) || { echo "::warning::$v failed"; bad=1; }
+            rm -rf work parts
+          done
+          ls -la ok; test -n "$(ls ok)"
+      - if: needs.plan.outputs.keep == 'repo'
+        run: |
+          mkdir -p social/noor-films/done; cp social/noor-films/ok/* social/noor-films/done/
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f social/noor-films/done; git commit -qm "Noor verse reels of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 9 + 2)); done; exit 1
