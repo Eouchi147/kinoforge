@@ -1,5 +1,5 @@
 """Four families of soft sounds for a film: air, water, glow, silk. No hard starts, no rumble, nothing square: every sound swells in, has a rounded top, and fades into the same smooth, wide room.
-Usage: soft.py <family> <events.json> <dur> <out.wav>. events: [[t, "tick"|"move"|"show"|"lift"|"reveal", strength]]"""
+Usage: soft.py <family> <events.json> <dur> <out.wav> [verse t0 t1]. events: [[t, "tick"|"move"|"show"|"lift"|"reveal", strength]]"""
 import json, subprocess, sys
 import numpy as np
 from scipy.signal import butter, sosfiltfilt, fftconvolve
@@ -36,4 +36,5 @@ if __name__ == '__main__':
     for i, (t, k, *g) in enumerate(ev):
         y, room, land = FAM[fam][k](); y = bp(y, 170, 7000, 1) * (g[0] if g else 1); a = int((t - land) * SR); y = y[max(0, -a):]; a = max(0, a); y = y[:len(dry) - a]; dry[a:a + len(y)] += y; wet[a:a + len(y)] += y * room
     m = dry + np.stack([fftconvolve(wet[:, c], IR[:, c])[:len(dry)] for c in (0, 1)], 1) * .8; m = m[:N]; q = np.arange(N) / SR; m *= np.interp(q, [0, .05, D - .6, D], [0, 1, 1, 0])[:, None]; m *= .32 / np.abs(m).max()
+    if len(sys.argv) > 6: a, b = map(float, sys.argv[5:7]); m *= np.interp(q, [a - 1.2, a - .1, b, b + .3], [1, 0, 0, 1])[:, None]  # silence around the verse
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', out], input=(m * 32767).astype('<i2').tobytes(), check=True); X = np.abs(np.fft.rfft(m.mean(1))) ** 2; f = np.fft.rfftfreq(N, 1 / SR); c = np.cumsum(X) / X.sum(); print(fam, 'peak .32, half the energy below', int(f[np.searchsorted(c, .5)]), 'Hz, below 200 Hz:', round(float(c[np.searchsorted(f, 200)]) * 100, 1), '%')
