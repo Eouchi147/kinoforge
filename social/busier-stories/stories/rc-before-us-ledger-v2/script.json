@@ -1,0 +1,30 @@
+{
+ "id": "rc-before-us-ledger-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This is the board of world records. People keep breaking them, with a shovel."
+  },
+  {
+   "say": "Cutting off a leg, and living. The old record: {7,000|seven thousand} years, a farmer in France. The new one: {31,000|thirty-one thousand}, in a cave on Borneo. And the patient lived for six more years, or longer."
+  },
+  {
+   "say": "Footprints in America. The textbooks said {13,000|thirteen thousand}. Now it is more than {21,000|twenty-one thousand}."
+  },
+  {
+   "say": "A wooden statue. It was {9,500|nine and a half thousand}. Now it is about {12,000|twelve thousand}. Five metres tall, from a bog in Russia."
+  },
+  {
+   "say": "Wooden tools for your hand. In January {2026|twenty twenty-six}, two pieces from Greece took the record: {430,000|four hundred and thirty thousand}. That is older than our species."
+  },
+  {
+   "say": "And stone tools on the island of Sulawesi. It was {194,000|a hundred and ninety-four thousand}. Now it is more than a million."
+  },
+  {
+   "say": "Did all this start earlier than we thought? Strong evidence."
+  },
+  {
+   "say": "But read the small print. The board does not say the first. It says the oldest we have found. So which record will fall next?"
+  }
+ ]
+}

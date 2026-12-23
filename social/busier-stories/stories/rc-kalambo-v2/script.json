@@ -1,0 +1,33 @@
+{
+ "id": "rc-kalambo-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Please check the box. Two logs. One notch. This kit is {476,000|four hundred and seventy-six thousand} years old."
+  },
+  {
+   "say": "It comes from Kalambo Falls, in Zambia. Step one. Take a tree trunk, and chop the ends thin."
+  },
+  {
+   "say": "Step two. Cut a notch, shaped like a U. Scrape it, until it fits. Step three. Lay it across the other log."
+  },
+  {
+   "say": "It looks simple. But you have to see the end before you start."
+  },
+  {
+   "say": "Wood like this should rot. This wood stayed wet, all that time. And the sand around it remembers the last time it saw the sun."
+  },
+  {
+   "say": "So who built it? No bones were found there. But the oldest faces of our own species are {315,000|three hundred and fifteen thousand} years old. Somebody was here long before."
+  },
+  {
+   "say": "And what was it? A platform? A path? A dry floor? That page is missing."
+  },
+  {
+   "say": "Two logs, joined on purpose? Strong evidence."
+  },
+  {
+   "say": "So the next time a shelf makes you angry, remember. Somebody did it first, with a stone. What would you have built?"
+  }
+ ]
+}

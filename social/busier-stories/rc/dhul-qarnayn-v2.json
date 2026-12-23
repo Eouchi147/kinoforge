@@ -1,0 +1,25 @@
+{
+ "story": "rc-dhul-qarnayn-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Dhul-Qarnayn": "Dhul Karnine",
+    "Derbent": "Der-bent",
+    "Sallam": "Sal-lahm"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Dhul-Qarnayn": "Dhul Qarnayn",
+    "Derbent": "Der-bent",
+    "Sallam": "Sal-lahm"
+   }
+  }
+ ]
+}

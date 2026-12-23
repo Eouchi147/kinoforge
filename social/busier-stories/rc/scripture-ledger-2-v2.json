@@ -1,0 +1,23 @@
+{
+ "story": "rc-scripture-ledger-2-v2",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "a",
+   "label": "a1",
+   "replace": {
+    "Saba": "Sah-bah",
+    "Marib": "Mah-rib"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a2",
+   "replace": {
+    "Saba": "Sah-bah",
+    "Marib": "Mah-rib"
+   }
+  }
+ ]
+}

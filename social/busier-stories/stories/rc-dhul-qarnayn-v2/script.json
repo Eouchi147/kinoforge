@@ -1,0 +1,30 @@
+{
+ "id": "rc-dhul-qarnayn-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "{1,200|twelve hundred} years ago, a caliph has a bad dream. A great wall is open. He sends fifty men to look."
+  },
+  {
+   "say": "The Quran tells of Dhul-Qarnayn, who closed a pass between two mountains, with iron and molten copper. That is not ours to weigh. We only look at old walls."
+  },
+  {
+   "say": "Their leader is Sallam, the interpreter. After {28|twenty-eight} months he is home, and he tells of a huge gate of iron."
+  },
+  {
+   "say": "Where was he? In Central Asia? In the west of China? Or did he only hear the story?"
+  },
+  {
+   "say": "But real walls do close a pass. In Derbent, on the Caspian Sea, two of them run from the mountain into the water. Across the sea there is another, almost two hundred kilometres long."
+  },
+  {
+   "say": "Kings of Persia built these, about {1,500|fifteen hundred} years ago. But at Derbent, there are older walls below. The first are about {2,700|twenty-seven hundred} years old."
+  },
+  {
+   "say": "Which wall, and whose? Open question."
+  },
+  {
+   "say": "A geographer wrote it all down. We still have the report. We just lost the map. Where would you look?"
+  }
+ ]
+}
