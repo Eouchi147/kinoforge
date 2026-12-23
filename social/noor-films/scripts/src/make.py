@@ -40,7 +40,7 @@ if __name__ == '__main__':
     for p in sorted(glob.glob(H + '/../*.json')):
         i = os.path.basename(p)[:-5]
         if i not in new: d = json.load(open(p)); d['id'] = i; d['ok'] = 1; A.append(d)
-    O = ['Myth or Truth?', 'Faith or Culture?', 'Real Life', 'You Asked', 'كلمة', 'The Last Days', 'Creations of Allah', 'The Names', 'The Story', 'Little Lantern', 'Say It Right', 'Made by Muslims', "Tonight's Juz", 'Ramadan films']; ser = lambda d: 'Ramadan films' if 'Ramadan film' in d['series'] else re.sub(r', part.*', '', d['series']); S = {}
+    O = ['Myth or Truth?', 'Faith or Culture?', 'Real Life', 'You Asked', 'كلمة', 'The Last Days', 'Creations of Allah', 'The Names', 'The Story', 'Little Lantern', 'Say It Right', 'Made by Muslims', "Tonight's Juz", 'Ramadan films']; ser = lambda d: 'The Last Days' if d['series'].startswith('The Last Days') else 'Ramadan films' if 'Ramadan film' in d['series'] else re.sub(r', part.*', '', d['series']); S = {}
     for d in A: S.setdefault(ser(d), []).append(d)
     e = lambda s: html.escape(s, quote=False); h = []
     for s in sorted(S, key=lambda s: O.index(s) if s in O else 99):
