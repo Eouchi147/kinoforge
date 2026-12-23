@@ -12,7 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: m
-        run: echo "m=$(jq -c '[.films | keys[] as $f | range(10) as $s | {f: $f, s: $s}]' social/noor-films/quiz-go.json)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "m=$(jq -c '[.films | keys[] as $f | range(10) as $s | {f: $f, s: $s}]' social/noor-films/quiz-go.json)" >> "$GITHUB_OUTPUT"
   frames:
     needs: plan
     runs-on: ubuntu-24.04
