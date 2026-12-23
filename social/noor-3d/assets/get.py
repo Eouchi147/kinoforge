@@ -14,4 +14,5 @@ for n in W.get('models', []):
     g = json.load(open(f'{out}/{n}/{n}.gltf'))
     for b in g['buffers']: any(get(f'{R}Models/gltf/{q}/{n}/{b["uri"]}', f'{out}/{n}/{b["uri"]}') for q in ('8k', '4k', r))
     for i in g.get('images', []): any(get(u, f'{out}/{n}/{i["uri"]}') for u in (f'{R}Models/jpg/{r}/{n}/{os.path.basename(i["uri"])}', f'{R}Models/gltf/{r}/{n}/{i["uri"]}'))
+for n in W.get('skies', []): get(f'https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/{n}_4k.hdr', f'{out}/skies/{n}.hdr')
 open(f'{out}/log.txt', 'w').write('\n'.join(log)); print('\n'.join(log))
