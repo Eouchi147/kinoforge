@@ -1,0 +1,154 @@
+{
+ "style": "Soft gouache storybook painting, smooth gradients, clean rounded shapes, warm light.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "cfg": 1.4,
+ "per": 1,
+ "items": {
+  "c-stones": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A ring of tall rough plain standing stones on dark sand at night, small clay oil lamps burning at their feet, long shadows, drifting smoke, uneasy mood.",
+   "neg": "carving, sun, dome, "
+  },
+  "c-stars": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "Endless soft sand dunes at night under a huge deep blue sky full of tiny stars, faint milky way, one far mountain, warm glow on the horizon.",
+   "neg": "sun, buildings, "
+  },
+  "c-dawn": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "First light of morning breaks over layers of desert mountains, a bright line of gold under a deep blue sky, mist in the valleys, very calm.",
+   "neg": "buildings, trees, "
+  },
+  "c-home": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A small humble mud brick house at night, warm light in its open wooden doorway, a cloth bundle and a water skin on the step, one palm tree, calm blue night.",
+   "neg": "dome, castle, modern, "
+  },
+  "c-light": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Inside a small rock cave filled with soft overwhelming white and gold light pouring in through the opening, floating dust sparkling, glowing stone walls.",
+   "neg": "table, book, building, arch, furniture, "
+  },
+  "m-harbour": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Tropical Indonesian fishing village, wooden houses on stilts with thatched roofs over calm green water, small boats, coconut palms, tall green volcano behind, golden morning.",
+   "neg": "castle, dome, tower, church, stone building, desert, "
+  },
+  "c-path": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A steep narrow stone path winds up a bare rocky mountain at night toward a small glowing cave high above, a small lantern on a rock beside the path, stars.",
+   "neg": "castle, tower, dome, houses, sun, ",
+   "seed": 21
+  },
+  "a-heaven": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "Endless glowing white and gold clouds high in the heavens, soft rays of light pouring down, a vast luminous gate of pure light far away between towering clouds, tiny golden sparks everywhere.",
+   "neg": "castle, tower, land, river, trees, moon, crescent, book, ",
+   "seed": 21
+  },
+  "k-embers": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One old empty carved wooden chair stands alone, half buried in windblown desert sand at cold blue dawn, long shadow, endless empty dunes, lonely and quiet.",
+   "neg": "tent, fire, buildings, fountain, tree, dome, ",
+   "seed": 33
+  },
+  "cave-inside": {
+   "size": [
+    1344,
+    768
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "View from inside a small rough rock cave at night through its opening to a starry sky over desert mountains, a simple brown straw mat and one small clay water jug on the rock floor, soft warm light on the stone.",
+   "neg": "lamp, lantern, candle, fire, blue cloth, house, arch, sun, plants, ",
+   "seed": 33
+  },
+  "f-dress": {
+   "size": [
+    768,
+    1344
+   ],
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One empty wooden chair with a folded cream embroidered wedding veil laid over it, beside a tall window covered with raindrops at night, cold blue light, dim bare room, quiet sad mood.",
+   "neg": "bride, dress on body, mannequin, lamp, fountain, tree, sun, flowers, ",
+   "seed": 33
+  },
+  "hira": {
+   "src": "hira-src.webp"
+  }
+ }
+}

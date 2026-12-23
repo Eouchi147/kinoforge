@@ -26,6 +26,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q "diffusers<0.36" "transformers<5" accelerate safetensors pillow spandrel
+      - run: sudo fallocate -l 12G /swap2 && sudo chmod 600 /swap2 && sudo mkswap /swap2 > /dev/null && sudo swapon /swap2 && free -g | tail -2
       - run: python3 social/noor-art/xl.py "${{ needs.plan.outputs.f }}" out ${{ matrix.g }}
       - run: |
           mkdir -p social/noor-art/pics; cp out/* social/noor-art/pics/
