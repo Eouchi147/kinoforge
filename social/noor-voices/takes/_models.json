@@ -1,0 +1,70 @@
+{
+ "free": [
+  {
+   "id": "fish-audio/s3-pro:free",
+   "voices": null,
+   "about": "S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro."
+  },
+  {
+   "id": "heygen/heygen-voice-1-turbo:free",
+   "voices": [
+    "nadine",
+    "tabitha",
+    "bram",
+    "gareth",
+    "noelle",
+    "meredith",
+    "sabrina",
+    "lucian",
+    "weston",
+    "vincent"
+   ],
+   "about": "HeyGen Voice Turbo is a lower-latency version of HeyGen Voice, HeyGen's text-to-speech model. It has the same 10 default voices, or bring your own HeyGen key to use voice clones..."
+  },
+  {
+   "id": "fish-audio/s2.1-pro-free:free",
+   "voices": null,
+   "about": "S2.1 Pro Free is the no-cost variant of Fish Audio S2.1 Pro, intended for testing, prototyping, and low-volume applications. It provides the same synthesis capabilities without production latency or availability..."
+  }
+ ],
+ "edge": [
+  "ar-DZ-AminaNeural Female",
+  "ar-DZ-IsmaelNeural Male",
+  "ar-BH-AliNeural Male",
+  "ar-BH-LailaNeural Female",
+  "ar-EG-SalmaNeural Female",
+  "ar-EG-ShakirNeural Male",
+  "ar-IQ-BasselNeural Male",
+  "ar-IQ-RanaNeural Female",
+  "ar-JO-SanaNeural Female",
+  "ar-JO-TaimNeural Male",
+  "ar-KW-FahedNeural Male",
+  "ar-KW-NouraNeural Female",
+  "ar-LB-LaylaNeural Female",
+  "ar-LB-RamiNeural Male",
+  "ar-LY-ImanNeural Female",
+  "ar-LY-OmarNeural Male",
+  "ar-MA-JamalNeural Male",
+  "ar-MA-MounaNeural Female",
+  "ar-OM-AbdullahNeural Male",
+  "ar-OM-AyshaNeural Female",
+  "ar-QA-AmalNeural Female",
+  "ar-QA-MoazNeural Male",
+  "ar-SA-HamedNeural Male",
+  "ar-SA-ZariyahNeural Female",
+  "ar-SY-AmanyNeural Female",
+  "ar-SY-LaithNeural Male",
+  "ar-TN-HediNeural Male",
+  "ar-TN-ReemNeural Female",
+  "ar-AE-FatimaNeural Female",
+  "ar-AE-HamdanNeural Male",
+  "ar-YE-MaryamNeural Female",
+  "ar-YE-SalehNeural Male",
+  "en-AU-WilliamMultilingualNeural Male",
+  "en-US-AndrewMultilingualNeural Male",
+  "en-US-AvaMultilingualNeural Female",
+  "en-US-BrianMultilingualNeural Male",
+  "en-US-EmmaMultilingualNeural Female",
+  "ko-KR-HyunsuMultilingualNeural Male"
+ ]
+}
