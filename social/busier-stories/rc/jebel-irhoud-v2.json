@@ -5,14 +5,14 @@
  "takes": [
   {
    "narrator": "d",
-   "label": "d1",
+   "label": "d3",
    "replace": {
     "Irhoud": "Eer-hood"
    }
   },
   {
    "narrator": "d",
-   "label": "d2",
+   "label": "d4",
    "replace": {
     "Irhoud": "Eer-hood"
    }
