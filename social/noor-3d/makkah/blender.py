@@ -12,12 +12,12 @@ MN = dict(moon=2.6, moonto=(-.8, .35, -.45)); E1 = (-5.9, -5.2)  # the corner of
 SHOTS = [
  V('', 'night', ((-170, -300, 165), (0, 30, 0)), ((-150, -230, 95), (0, 40, 8)), (26, 28), (200, 1700, '#23405f', .85), toward=(.3, 1), milky=(5.229, 5.985, 3.294), **MN),
  V('gorge', 'night', ((-12, 88, 5), (2, 170, 12)), ((2, 92, 4.5), (4, 170, 11)), (28, 30), (120, 900, '#1f3b59', .85), toward=(.6, 1), **MN),
- V('', 'dawn', ((-30, -62, 7), (1, 0, 2.5)), ((-19, -42, 4), (1, 0, 3)), (32, 34), (120, 1300, '#bfa594', .85), toward=(.9, -.5), sun=5, height=.5),
+ V('', 'dawn', ((-30, -62, 7), (1, 0, 4.5)), ((-19, -42, 4), (1, 0, 4)), (32, 34), (120, 1300, '#bfa594', .85), toward=(.9, -.5), sun=5, height=.5),
  V('', 'dawn', ((-9.5, -11.5, 1.5), (-2, -4.5, 2.4)), ((-8.6, -10.5, 1.4), (-2.5, -4.8, 7.6)), (28, 26), (120, 1300, '#bfa594', .85), toward=(-.3, -1), sun=4.5, height=.5),
  V('drift', 'gold', ((-15, -12.5, 2.6), (-1, -4, 1.8)), ((-4, -16, 2.6), (1, -4, 1.8)), (30, 32), toward=(-1, -.45), sun=5.5, height=.42),
  V('idols drift', 'dusk', ((-17, -19, 2.0), (0, -3, 2.4)), ((3, -23, 2.2), (0, -3, 2.4)), (28, 28), (120, 1300, '#5a7490', .85), toward=(-.5, 1), sun=2.0, height=.10, moon=1.2, moonto=(.6, .7, -.4)),
- V('staff', 'gold', ((-8.0, -9.2, 1.3), (-2.8, -5.2, 1.0)), ((-6.2, -8.6, 1.2), (-2.6, -5.2, .95)), (34, 38), toward=(-1, -.35), sun=5, height=.3),
- V('carpet two', 'day', ((-3.4, -9.6, 1.5), (.6, -6.4, .15)), ((-1.6, -9.2, 1.1), (.75, -6.4, .12)), (34, 40), toward=(.5, 1), sun=6, height=.95, sunc='#fff0d6', soft=.01),
+ V('staff', 'gold', ((-8.0, -9.2, 1.3), (-2.8, -5.2, 1.0)), ((-6.2, -8.6, 1.2), (-2.6, -5.2, .95)), (34, 38), toward=(-.6, -1), sun=5.5, height=.55),
+ V('carpet two', 'day', ((-3.4, -9.6, 1.5), (.6, -6.4, .15)), ((-1.6, -9.2, 1.1), (.75, -6.4, .12)), (34, 40), toward=(.75, .5), sun=6, height=.8, sunc='#fff0d6', soft=.01, power=2.),
  V('carpet', 'dusk', ((-1.8, -9.0, 1.1), (.7, -6.4, .15)), ((-3.6, -11.2, 1.9), (.7, -6.0, 1.0)), (40, 32), (120, 1300, '#5a7490', .85), toward=(-1, .3), sun=1.8, height=.12, moon=1.2, moonto=(.3, .8, -.5)),
  V('broken town', 'cloud', ((-13.5, -9.5, 1.4), (-4.8, -4.6, 1.5)), ((-10.5, -12.2, 1.5), (-4.8, -4.6, 1.4)), (32, 34), (80, 900, '#8f979c', .85), toward=(-.6, -1), sun=1.2, height=.8, soft=.5),
  V('gate town', 'dawn', ((-1.5, -13, 1.7), (3, -40, 2.0)), ((.2, -20, 1.8), (3, -40, 2.0)), (32, 38), (60, 700, '#c9ad93', .85), toward=(.06, -1), sun=5.5, height=.42),
@@ -61,9 +61,9 @@ def build(bpy, ctx):
     def on(x, y):  # the height of the land as it is drawn, so that stones lie on it
         i, j = np.clip(np.searchsorted(a, x) - 1, 0, 1498), np.clip(np.searchsorted(a, y) - 1, 0, 1498); u_, v_ = (x - a[i]) / (a[i + 1] - a[i]), (y - a[j]) / (a[j + 1] - a[j]); return (Z[j, i] * (1 - u_) + Z[j, i + 1] * u_) * (1 - v_) + (Z[j + 1, i] * (1 - u_) + Z[j + 1, i + 1] * u_) * v_; t.data.materials.append(hill); me = t.data; idx = ((Z[:-1, :-1] + Z[1:, 1:]) / 2 > 1.4).astype(np.int32).reshape(-1); me.polygons.foreach_set('material_index', idx); me.update()
     RK = [m for m in (prop(K, q) for q in ('namaqualand_boulder_02', 'namaqualand_boulder_05', 'namaqualand_boulder_06', 'rock_09')) if m]
-    n = 5200; x, y = rng.normal(0, 210, n), rng.normal(0, 210, n); x[:900], y[:900] = 74 + rng.normal(0, 13, 900), -62 + rng.normal(0, 13, 900); x[900:1700], y[900:1700] = 300 + rng.normal(0, 45, 800), 238 + rng.normal(0, 35, 800); z = on(x, y)
+    n = 5200; x, y = rng.normal(0, 210, n), rng.normal(0, 210, n); x[:900], y[:900] = 74 + rng.normal(0, 13, 900), -62 + rng.normal(0, 13, 900); z = on(x, y)
     for i in range(n):
-        if z[i] < .8 and rng.random() < .8: continue
+        if z[i] < .8 and rng.random() < .8 or np.hypot(x[i] - 20, y[i] + 20) > 210: continue  # further off the haze would not reach them
         m = RK[i % len(RK)]; s = .35 * (5 / .35) ** (rng.random() ** 2.4) * (.45 if i < 900 else 1) / max(m['size']); o = K.add('b', m, loc=(x[i], y[i], z[i] - s * m['size'][2] * .25), rot=(rng.uniform(-.4, .4), rng.uniform(-.4, .4), rng.uniform(0, 6.3))); o.scale = (s, s * rng.uniform(.8, 1.2), s * rng.uniform(.8, 1.3))
     for i in range(1500): r = 6.5 + 60 * rng.random() ** 1.6; q = rng.uniform(0, 6.3); px, py = r * math.cos(q), r * math.sin(q); m = RK[i % len(RK)]; s = rng.uniform(.04, .16) / max(m['size']); o = K.add('p', m, loc=(px, py, float(on(px, py)) - .01), rot=(rng.uniform(-.3, .3), rng.uniform(-.3, .3), rng.uniform(0, 6))); o.scale = (s,) * 3
     # the house: rough stones laid in rows, each its own; low, open to the sky
