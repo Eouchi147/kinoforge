@@ -1,0 +1,23 @@
+{
+"voice": "emma",
+"text": "It is not.",
+"duration": 1.87,
+"heard": "It is not.",
+"words": [
+[
+0.0,
+0.26,
+"It"
+],
+[
+0.26,
+0.42,
+"is"
+],
+[
+0.42,
+0.7,
+"not."
+]
+]
+}

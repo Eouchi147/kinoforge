@@ -1,0 +1,48 @@
+{
+"voice": "brian",
+"text": "Islam came by boat, with traders and teachers.",
+"duration": 3.41,
+"heard": "Islam came by boat, with traders and teachers.",
+"words": [
+[
+0.0,
+0.42,
+"Islam"
+],
+[
+0.42,
+0.8,
+"came"
+],
+[
+0.8,
+1.06,
+"by"
+],
+[
+1.06,
+1.34,
+"boat,"
+],
+[
+1.56,
+1.72,
+"with"
+],
+[
+1.72,
+2.26,
+"traders"
+],
+[
+2.26,
+2.42,
+"and"
+],
+[
+2.42,
+2.88,
+"teachers."
+]
+]
+}

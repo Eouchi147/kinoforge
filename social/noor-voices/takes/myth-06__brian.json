@@ -1,0 +1,48 @@
+{
+"voice": "brian",
+"text": "And the Qur'an itself says it clearly.",
+"duration": 2.83,
+"heard": "And the Qur 'an itself says it clearly.",
+"words": [
+[
+0.0,
+0.28,
+"And"
+],
+[
+0.28,
+0.42,
+"the"
+],
+[
+0.42,
+0.62,
+"Qur"
+],
+[
+0.62,
+0.84,
+"'an"
+],
+[
+0.84,
+1.2,
+"itself"
+],
+[
+1.2,
+1.6,
+"says"
+],
+[
+1.6,
+1.8,
+"it"
+],
+[
+1.8,
+2.1,
+"clearly."
+]
+]
+}

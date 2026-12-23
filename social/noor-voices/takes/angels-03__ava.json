@@ -1,0 +1,58 @@
+{
+"voice": "ava",
+"text": "They have wings. Two, or three, or four, or more.",
+"duration": 4.75,
+"heard": "They have wings. Two, or three, or four, or more.",
+"words": [
+[
+0.0,
+0.22,
+"They"
+],
+[
+0.22,
+0.46,
+"have"
+],
+[
+0.46,
+0.84,
+"wings."
+],
+[
+1.5,
+1.84,
+"Two,"
+],
+[
+2.14,
+2.38,
+"or"
+],
+[
+2.38,
+2.74,
+"three,"
+],
+[
+3.16,
+3.2,
+"or"
+],
+[
+3.2,
+3.58,
+"four,"
+],
+[
+3.88,
+3.98,
+"or"
+],
+[
+3.98,
+4.2,
+"more."
+]
+]
+}

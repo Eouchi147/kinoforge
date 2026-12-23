@@ -1,0 +1,58 @@
+{
+"voice": "andrew",
+"text": "An angel is there. And the angel says one word.",
+"duration": 3.6,
+"heard": "An angel is there. And the angel says one word.",
+"words": [
+[
+0.0,
+0.24,
+"An"
+],
+[
+0.24,
+0.5,
+"angel"
+],
+[
+0.5,
+0.76,
+"is"
+],
+[
+0.76,
+1.12,
+"there."
+],
+[
+1.32,
+1.7,
+"And"
+],
+[
+1.7,
+1.82,
+"the"
+],
+[
+1.82,
+2.08,
+"angel"
+],
+[
+2.08,
+2.42,
+"says"
+],
+[
+2.42,
+2.78,
+"one"
+],
+[
+2.78,
+3.06,
+"word."
+]
+]
+}

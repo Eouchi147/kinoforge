@@ -1,0 +1,63 @@
+{
+"voice": "brian",
+"text": "Two hundred years. A sword does not take two hundred years.",
+"duration": 4.34,
+"heard": "Two hundred years. A sword does not take two hundred years.",
+"words": [
+[
+0.0,
+0.22,
+"Two"
+],
+[
+0.22,
+0.56,
+"hundred"
+],
+[
+0.56,
+0.9,
+"years."
+],
+[
+1.52,
+1.7,
+"A"
+],
+[
+1.7,
+2.02,
+"sword"
+],
+[
+2.02,
+2.3,
+"does"
+],
+[
+2.3,
+2.5,
+"not"
+],
+[
+2.5,
+2.9,
+"take"
+],
+[
+2.9,
+3.1,
+"two"
+],
+[
+3.1,
+3.38,
+"hundred"
+],
+[
+3.38,
+3.7,
+"years."
+]
+]
+}
