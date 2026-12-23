@@ -54,8 +54,8 @@ def sing(freq, n):
     for i in range(0, n, H):
         j = rng.integers(0, len(v) - W); S = np.fft.rfft(v[j:j + W] * win); o[i:i + W] += np.fft.irfft(np.abs(S) * np.exp(1j * rng.uniform(0, 2 * np.pi, len(S)))) * win
     return o[:n]
-base = {'cave': 98., 'myth': 110., 'culture': 92.5, 'angels': 123.5, 'kalima': 103.8}[F['film']]; pad = np.zeros((N, 2)); seg = int(8 * SR)
-chords = {'culture': [[1, 1.5, 2, 2.4], [.9, 1.35, 1.8, 2.4]]}.get(F['film'], [[1, 1.5, 2, 3], [1, 1.5, 2.25, 3], [.889, 1.333, 2, 2.667]])
+base = {'cave': 98., 'myth': 110., 'culture': 92.5, 'angels': 123.5, 'kalima': 103.8, 'real': 98., 'asked': 116.5, 'names': 110., 'days': 82.4}.get(F['layout'], 98.); pad = np.zeros((N, 2)); seg = int(8 * SR)
+chords = {'culture': [[1, 1.5, 2, 2.4], [.9, 1.35, 1.8, 2.4]]}.get(F['layout'], [[1, 1.5, 2, 3], [1, 1.5, 2.25, 3], [.889, 1.333, 2, 2.667]])
 for c, a in enumerate(range(0, N, seg - 2 * SR)):
     n = min(seg, N - a)
     if n < SR * 3: break
@@ -70,11 +70,11 @@ nar = np.zeros((N, 2)); act = np.zeros(N)
 for c in F['clips']:
     x = load(f"{takes}/{os.path.basename(c['file'])}")[:int(c['dur'] * SR)]; k = int(.02 * SR); x[:k] *= np.linspace(0, 1, k); k = min(len(x), int(.18 * SR)); x[-k:] *= np.linspace(1, 0, k)
     v = x[np.abs(x) > .02]; x *= .13 / (rms(v) if len(v) else 1); a = int(c['at'] * SR); x = x[:N - a]; nar[a:a + len(x)] += x[:, None]; act[a:a + len(x)] = 1
-nar = sosfilt(butter(2, 70, 'highpass', fs=SR, output='sos'), nar, axis=0); wet = {'cave': .16, 'angels': .16, 'kalima': .12}.get(F['film'], .05); nar = nar + rev(nar) * wet
+nar = sosfilt(butter(2, 70, 'highpass', fs=SR, output='sos'), nar, axis=0); wet = {'cave': .16, 'angels': .16, 'kalima': .12, 'names': .14, 'days': .14}.get(F['layout'], .05); nar = nar + rev(nar) * wet
 duck = 1 - .5 * np.convolve(act, np.ones(SR // 3) / (SR // 3), 'same'); bed = (amb + pad) * duck[:, None]
 q = np.ones(N); t = np.arange(N) / SR
 if F['verse']: v = F['verse']; q = np.interp(t, [v['t0'] - .9, v['t0'] + .1, v['t1'] - .6, v['t1'] + .5], [1, 0, 0, 1])
-if F['film'] == 'culture': q *= np.interp(t, [F['warm'] - 1.2, F['warm'] - .4, F['warm'] + .6], [1, .15, 1])
+if F['layout'] == 'culture': q *= np.interp(t, [F['warm'] - 1.2, F['warm'] - .4, F['warm'] + .6], [1, .15, 1])
 mix = nar * 1. + bed * q[:, None]; mix[-SR // 10:] *= np.linspace(1, 0, SR // 10)[:, None]; mix = np.tanh(mix * 1.1) / 1.1
 # one steady gain to -14 LUFS (a moving one would lift the wind between sentences), then a true limiter
 import re
