@@ -1,0 +1,362 @@
+{
+ "style": "Soft gouache storybook painting, smooth gradients, clean rounded shapes, warm light.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "cfg": 1.4,
+ "per": 1,
+ "items": {
+  "kaaba-day": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "The Kaaba in Makkah, one plain cube building fully covered in black cloth with one thin gold band near the top, standing alone in a wide empty white marble courtyard, huge soft sunrise sky.",
+   "neg": "dome, tower, windows, crowd, ",
+   "seed": 11
+  },
+  "kaaba-night": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "The Kaaba in Makkah at night, one plain cube building covered in black cloth with one thin gold band, warm lamplight on empty white marble floor, deep blue starry sky.",
+   "neg": "dome, tower, windows, crowd, ",
+   "seed": 11
+  },
+  "kaaba-old": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One simple ancient cube shaped house of rough grey stone in a bare desert valley between rocky mountains, small mud houses far away, warm morning light.",
+   "neg": "dome, tower, castle, cross, ",
+   "seed": 11
+  },
+  "jeru-hills": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "An ancient walled stone town on a hill among olive trees at golden sunrise, seen from far away, soft blue hills behind.",
+   "neg": "dome, cross, church, tower, ",
+   "seed": 11
+  },
+  "j-book": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A closed thick old book with a plain dark green leather cover on a carved wooden folding stand, one small brass lamp beside it, warm glow, dark blue room.",
+   "neg": "letters, writing, cross, star, open book, ",
+   "seed": 11
+  },
+  "j-palm": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One tall date palm heavy with ripe dates beside a small clear stream in a quiet desert valley, soft golden light, distant hills.",
+   "neg": "buildings, ",
+   "seed": 11
+  },
+  "j-olive": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Rolling green hills with old olive trees above a calm blue lake at sunrise, white flowers in the grass, very peaceful.",
+   "neg": "buildings, boat, cross, ",
+   "seed": 11
+  },
+  "e-bead": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "One round flat blue glass bead with white and light blue rings hanging from a cord on an old wooden door at night, one hard light on it, uneasy mood.",
+   "neg": "lamp, animal, ",
+   "seed": 11
+  },
+  "e-crib": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "An empty wooden baby crib in a dim blue bedroom at night, a small round blue glass bead hanging from a string above it, moonlight from the window.",
+   "neg": "toy, animal, cross, ",
+   "seed": 11
+  },
+  "e-warm": {
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A cosy small bedroom at night, a low bed with a soft white blanket, warm golden bedside lamp, open window with calm stars, gentle and safe.",
+   "neg": "animal, cross, ",
+   "seed": 11
+  },
+  "w-hall": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A gigantic luxury wedding ballroom with no people, hundreds of empty golden chairs, enormous crystal chandeliers, towers of white flowers, cold blue light.",
+   "neg": "bride, cross, altar, ",
+   "seed": 11
+  },
+  "w-gold": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A heap of gold bracelets and coins on dark velvet cloth under one cold hard light, a calculator beside it.",
+   "neg": "cross, ",
+   "seed": 11
+  },
+  "w-ring": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One plain dark iron ring lying on a rough wooden table, soft morning light from a small window, macro view, empty simple room behind.",
+   "neg": "gold, diamond, hand, fingers, ",
+   "seed": 11
+  },
+  "w-yard": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A small simple courtyard at dusk with one long low table, bread, dates and tea, warm string lights and an orange tree, cushions on the ground, joyful and calm.",
+   "neg": "wine, bottle, cross, ",
+   "seed": 11
+  },
+  "r-rug": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A small patterned prayer rug on the wooden floor of a modern city apartment at night, big window with blurred city lights, one warm lamp.",
+   "neg": "cross, animal, bed, ",
+   "seed": 11
+  },
+  "r-keys": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A bunch of house keys and a glowing smartphone lying on the floor next to the edge of a prayer rug, dark room, cold blue light.",
+   "neg": "hand, cross, ",
+   "seed": 11
+  },
+  "r-ray": {
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A prayer rug on a wooden floor in an empty quiet room, one wide beam of golden sunlight falls on it from a tall window, floating dust.",
+   "neg": "cross, furniture, ",
+   "seed": 11
+  },
+  "g-room": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A small messy bedroom at night seen from the door, unmade bed, phone glowing face down on the floor, rain on the window, heavy blue mood.",
+   "neg": "cross, ",
+   "seed": 11
+  },
+  "g-dunes": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "Endless empty desert dunes under a hard white midday sun, one line of camel footprints going away over the sand, heat haze.",
+   "neg": "buildings, tree, ",
+   "seed": 11
+  },
+  "g-tree": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One lonely acacia tree casting a small shadow in an endless empty flat desert, hot pale sky.",
+   "neg": "buildings, animal, ",
+   "seed": 11
+  },
+  "g-camel": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One brown camel with saddle bags and water skins standing calmly beside a lonely acacia tree in the desert, warm golden sunrise light behind it.",
+   "neg": "buildings, rider, ",
+   "seed": 11
+  },
+  "g-door": {
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A simple old wooden door standing half open at the end of a dark corridor, warm bright golden light pouring through it onto the floor.",
+   "neg": "cross, window, ",
+   "seed": 11
+  },
+  "q-river": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A clear sparkling river flowing right past the front door of a small simple white house, stepping stones, green trees, fresh morning light.",
+   "neg": "castle, tower, cross, ",
+   "seed": 11
+  },
+  "q-city": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A busy modern city crossing seen from above at lunch time, yellow taxis, tall glass buildings, long shadows, no people.",
+   "neg": "church, cross, ",
+   "seed": 11
+  },
+  "q-stairs": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A deep night sky opening above a sleeping desert town, a soft column of light rising into endless stars.",
+   "neg": "moon, cross, stairs, tower, ",
+   "seed": 11
+  },
+  "f-glass": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "One tall clear glass of cold water with drops on it, on a wooden kitchen table, low orange sun through the window behind it.",
+   "neg": "wine, bottle, hand, ",
+   "seed": 11
+  },
+  "f-kitchen": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A quiet modern kitchen in the afternoon with nobody inside, fridge slightly open with light inside, a tap, a glass by the sink.",
+   "neg": "bottle, wine, cross, ",
+   "seed": 11
+  },
+  "f-iftar": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A low table at sunset with a bowl of dates, a glass of water and warm soup, window with an orange sky and a small mosque far away.",
+   "neg": "wine, bottle, cross, ",
+   "seed": 11
+  },
+  "n-party": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A big living room after a party with nobody inside, empty chairs, a few balloons, coloured lights far away, one empty chair in front by a dark window, lonely.",
+   "neg": "cross, bottle, ",
+   "seed": 11
+  },
+  "n-nest": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A small bird nest on a blossoming branch, a mother bird feeding her tiny chicks, soft pink and gold morning light.",
+   "neg": "human, ",
+   "seed": 11
+  },
+  "n-valley": {
+   "ref": [
+    "cover-quran.webp",
+    "cover-daily.webp"
+   ],
+   "p": "A wide green valley full of wild flowers after rain, soft golden light through clouds, a calm river, very tender mood.",
+   "neg": "buildings, castle, ",
+   "seed": 11
+  },
+  "d-sky": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "An epic vast sky over an empty desert at dusk, towering clouds lit deep red and gold, a thin line of light on the horizon, tiny lone tent below.",
+   "neg": "buildings, castle, moon, ",
+   "seed": 11
+  },
+  "d-towers": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A row of extremely tall modern glass skyscrapers rising straight out of empty desert dunes at sunset, cranes on top, sand in front.",
+   "neg": "dome, church, cross, ",
+   "seed": 11
+  },
+  "d-sheep": {
+   "ref": [
+    "period-4.webp",
+    "period-5.webp",
+    "period-6.webp"
+   ],
+   "p": "A small flock of sheep and goats beside a poor torn tent in an empty dry desert, a wooden staff leaning on a rock, warm evening light.",
+   "neg": "buildings, cross, ",
+   "seed": 11
+  },
+  "d-road": {
+   "ref": [
+    "cover-house.webp",
+    "cover-story.webp"
+   ],
+   "p": "A quiet ancient mud brick town at dawn, an empty dusty path leads to a small simple courtyard of palm trunks and palm leaves, clear pale sky.",
+   "neg": "dome, minaret, tower, castle, ",
+   "seed": 11
+  },
+  "n-cover-belief": {
+   "src": "cover-belief.webp",
+   "p": ""
+  },
+  "n-cover-worship": {
+   "src": "cover-worship.webp",
+   "p": ""
+  },
+  "n-period-1": {
+   "src": "period-1.webp",
+   "p": ""
+  },
+  "n-period-3": {
+   "src": "period-3.webp",
+   "p": ""
+  },
+  "n-period-7": {
+   "src": "period-7.webp",
+   "p": ""
+  }
+ }
+}
