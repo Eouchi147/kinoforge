@@ -1,0 +1,30 @@
+{
+ "id": "rc-mermaids-manatees",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Columbus reported three mermaids in the Caribbean. Real animals, or a sailor's tale? Make your call."
+  },
+  {
+   "say": "January {1493|fourteen ninety-three}. A summary of his lost journal says they rose well out of the sea."
+  },
+  {
+   "say": "But he was let down. They were not as beautiful as they are painted. Their faces looked a bit like a man's."
+  },
+  {
+   "say": "Now meet the manatee. About three metres long, close to half a tonne."
+  },
+  {
+   "say": "It can turn its head. It has a broad, flat tail. And inside each flipper are bones like fingers."
+  },
+  {
+   "say": "Columbus said he had seen some before, off West Africa. Manatees live there too."
+  },
+  {
+   "say": "So, were his mermaids manatees? Strong evidence. The journal gives us a face, but no drawing."
+  },
+  {
+   "say": "Science calls the manatee's group Sirenia. As in siren. On paper, they are still mermaids."
+  }
+ ]
+}

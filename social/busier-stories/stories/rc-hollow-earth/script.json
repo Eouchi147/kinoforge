@@ -1,0 +1,30 @@
+{
+ "id": "rc-hollow-earth",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Earth is hollow, with smaller worlds nested inside. Real, or not? Make your call."
+  },
+  {
+   "say": "In {1692|sixteen ninety-two}, the Royal Society's journal printed the idea. By Edmond Halley. Yes, the comet one."
+  },
+  {
+   "say": "He had a real puzzle. Compass needles drift, year after year."
+  },
+  {
+   "say": "His answer: more magnets, underneath. A shell {500|five hundred} miles thick, then three smaller spheres, free to turn."
+  },
+  {
+   "say": "Why waste the space? In crowded cities, he pointed out, people build floor over floor."
+  },
+  {
+   "say": "Then, in {1906|nineteen oh six}, earthquake waves gave away a core. In {1936|nineteen thirty-six}, Inge {Lehmann|Lay-man} found signs of a solid centre, inside liquid."
+  },
+  {
+   "say": "So, a hollow Earth? Ruled out. But something down there does move the needle: the liquid core, flowing."
+  },
+  {
+   "say": "In a late portrait, Halley holds a drawing. Not the comet. The hollow Earth."
+  }
+ ]
+}

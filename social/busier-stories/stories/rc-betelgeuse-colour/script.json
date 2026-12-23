@@ -1,0 +1,33 @@
+{
+ "id": "rc-betelgeuse-colour",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "One of the most famous red stars in the sky may have been yellow two thousand years ago."
+  },
+  {
+   "say": "It is {Betelgeuse|Beetle-juice}, Orion's shoulder. Today it glows orange red."
+  },
+  {
+   "say": "Around {100|one hundred} BCE, in China, Sima Qian gave examples of star colours. For red, Antares. For yellow, {Betelgeuse|Beetle-juice}."
+  },
+  {
+   "say": "In a Roman book, {Hyginus|High-jye-nuss} compared it to Saturn, which looks yellowish."
+  },
+  {
+   "say": "By {1572|fifteen seventy-two}, the Danish astronomer Tycho Brahe saw it as redder than Aldebaran. And Antares? Red then, red now."
+  },
+  {
+   "say": "A star can do this. When a giant runs low on fuel, it swells and cools, from yellow to red."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, a team used the change to weigh it. About {14|fourteen} Suns, and more than a million years left before it explodes."
+  },
+  {
+   "say": "So, did it change colour? Plausible. It rests on a few old words, and people name colours differently."
+  },
+  {
+   "say": "Next time you see Orion, write down the colour of that shoulder. Somebody may need it in two thousand years."
+  }
+ ]
+}

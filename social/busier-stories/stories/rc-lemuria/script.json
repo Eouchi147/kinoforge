@@ -1,0 +1,30 @@
+{
+ "id": "rc-lemuria",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "A lost continent lies under the Indian Ocean: Lemuria. Real, or not? Pick a side."
+  },
+  {
+   "say": "It was named after lemurs. They live in Madagascar. But in {1864|eighteen sixty-four}, Philip Sclater, a zoologist, counted cousins in Africa and India. How did they cross?"
+  },
+  {
+   "say": "On dry land, he said, now gone."
+  },
+  {
+   "say": "Then, in {1888|eighteen eighty-eight}, the occult writer Helena {Blavatsky|Bla-vat-skee} moved people in. They had four arms, and laid eggs."
+  },
+  {
+   "say": "But a whole continent can't just sink. Its rock is too light."
+  },
+  {
+   "say": "And the lemurs? Their ancestors came long after Madagascar left Africa. The best idea: they floated over, on plants."
+  },
+  {
+   "say": "So, Lemuria? Ruled out. Tamil tradition has its own story of land taken by the sea. We are not grading that."
+  },
+  {
+   "say": "Sclater built a continent to keep the lemurs dry. It seems they got wet."
+  }
+ ]
+}

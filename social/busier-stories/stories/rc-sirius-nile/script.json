@@ -1,0 +1,33 @@
+{
+ "id": "rc-sirius-nile",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In ancient Egypt, the new year came with a star that had been missing for {70|seventy} days."
+  },
+  {
+   "say": "It is Sirius. The Egyptians called her {Sopdet|Sop-det}. Each year she disappears into the Sun's glare."
+  },
+  {
+   "say": "Then, one July morning, just before sunrise, she is back. At about the same time, the Nile begins to rise."
+  },
+  {
+   "say": "But the official calendar had {365|three hundred and sixty-five} days, and no leap day. It slipped by a day every four years."
+  },
+  {
+   "say": "By {238|two thirty-eight} BCE, the new year star was rising in the tenth month."
+  },
+  {
+   "say": "That year, Egypt's priests ordered a fix: one extra day, every four years. The oldest leap day rule we know of. It didn't catch on."
+  },
+  {
+   "say": "The leap day came back about two centuries later, under Rome."
+  },
+  {
+   "say": "So, did the star mark the flood and the new year? Established. When did that calendar begin? Scholars still argue."
+  },
+  {
+   "say": "The next {29 February|twenty-ninth of February} is the repair those priests asked for."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "rc-saturn-ears",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Saturn seemed to have ears. It took over forty years to work out why."
+  },
+  {
+   "say": "Italy, {1610|sixteen ten}. Through Galileo's telescope, one planet looks like three: a big one, with a small one on each side."
+  },
+  {
+   "say": "For almost two years, they never moved. Then, late in {1612|sixteen twelve}, they were gone."
+  },
+  {
+   "say": "In the old story, the god Saturn ate his children. Galileo asked if it had happened again."
+  },
+  {
+   "say": "He guessed they would be back around midsummer. They were. Years later, he wrote that they looked like ears."
+  },
+  {
+   "say": "In the winter of {1655|sixteen fifty-five}, Christiaan {Huygens|High-guns} worked it out. A thin, flat ring, touching nothing. At a slant, ears. Edge on, it seems to vanish."
+  },
+  {
+   "say": "And when he solved it, the ring was out of sight."
+  },
+  {
+   "say": "So, were the ears a ring? Established. In March {2025|twenty twenty-five}, it turned edge on again."
+  },
+  {
+   "say": "Galileo never knew. But there is a sketch in his notebook. To us, it looks like a ring."
+  }
+ ]
+}

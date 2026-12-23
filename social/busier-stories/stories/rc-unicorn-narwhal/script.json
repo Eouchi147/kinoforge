@@ -1,0 +1,30 @@
+{
+ "id": "rc-unicorn-narwhal",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Kings and queens treasured unicorn horns, as costly as gold. Real, or fake? Name your animal."
+  },
+  {
+   "say": "In Elizabeth the First's day, Windsor Castle had one, valued at over {10,000|ten thousand} pounds."
+  },
+  {
+   "say": "People trusted them to protect against poison."
+  },
+  {
+   "say": "Then, in {1638|sixteen thirty-eight}, a Danish doctor, Ole {Worm|Vorm}, published a skull and its tusk. It was a whale. The narwhal, from the Arctic."
+  },
+  {
+   "say": "The horn is a tooth. It grows through the upper lip, to about {2.7|two point seven} metres."
+  },
+  {
+   "say": "Worm had tried the powder on poisoned pigeons and kittens. He called the result not entirely unsatisfactory."
+  },
+  {
+   "say": "So, a real animal? Established. A horse with a horn? Still missing."
+  },
+  {
+   "say": "Few people believed him. In {1671|sixteen seventy-one}, Denmark anointed its king on a unicorn throne. It is still in a castle there, made with whale teeth."
+  }
+ ]
+}

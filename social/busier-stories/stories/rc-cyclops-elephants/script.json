@@ -1,0 +1,30 @@
+{
+ "id": "rc-cyclops-elephants",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Cyclops: a one-eyed giant who ate sailors. Did an elephant's skull start the story? Keep one eye open."
+  },
+  {
+   "say": "An elephant's skull has one huge hole, right in the middle. That is where the trunk joined."
+  },
+  {
+   "say": "And Sicily, where the Cyclops was said to live, once had its own elephants. One kind stood about a metre tall."
+  },
+  {
+   "say": "In {1914|nineteen fourteen}, the fossil expert {Othenio|Oh-tay-nee-oh} {Abel|Ah-bel} put the two together."
+  },
+  {
+   "say": "But we know of no ancient writer who makes that link."
+  },
+  {
+   "say": "In the {1300s|thirteen hundreds}, {Boccaccio|Bo-kah-choh} wrote of a giant found in a Sicilian cave, and took it for the Cyclops. Perhaps it was an elephant."
+  },
+  {
+   "say": "So, did a skull start it? Plausible. A good match is not a witness."
+  },
+  {
+   "say": "If it did, the terrible giant was about as tall as a kitchen counter."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-pirates-plank",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Pirates made their prisoners walk the plank. Is that history, or just Hollywood? Step carefully."
+  },
+  {
+   "say": "Royal Museums Greenwich says pirates never did it. They threw people overboard, or left them on desert islands."
+  },
+  {
+   "say": "But in {1763|seventeen sixty-three}, a Charleston newspaper said pirates forced a crew to walk off a plank into the sea. One man swam ashore."
+  },
+  {
+   "say": "In {1829|eighteen twenty-nine} came reports of a Dutch crew, with cannonballs tied to their feet."
+  },
+  {
+   "say": "Such reports are rare. These came decades after the golden age of piracy, which ended in the {1720s|seventeen twenties}."
+  },
+  {
+   "say": "Then Treasure Island and Peter Pan made it famous."
+  },
+  {
+   "say": "So, did pirates do it? Mixed record. A few newspaper reports, yes. The usual punishment, no."
+  },
+  {
+   "say": "Buried treasure? Captain Kidd did that, once, in {1699|sixteen ninety-nine}. Probably no map. He expected to remember."
+  }
+ ]
+}

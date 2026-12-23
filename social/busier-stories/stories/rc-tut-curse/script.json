@@ -1,0 +1,30 @@
+{
+ "id": "rc-tut-curse",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Break into Tutankhamun's tomb, and the curse will get you. True, or not? Commit to an answer."
+  },
+  {
+   "say": "In February {1923|nineteen twenty-three}, the burial chamber was opened. By April, Lord {Carnarvon|Car-nar-von}, the patron of the dig, was dead."
+  },
+  {
+   "say": "The cause was an infected mosquito bite."
+  },
+  {
+   "say": "And the curse carved in the tomb? None has been found."
+  },
+  {
+   "say": "But The Times had an exclusive deal. Other reporters were stuck outside. And a novelist, Marie {Corelli|Cor-elly}, had just warned in print of the risks."
+  },
+  {
+   "say": "In {2002|two thousand and two}, a study checked {25|twenty-five} Westerners present at the openings. On average, they lived to seventy. No clear link with an early death."
+  },
+  {
+   "say": "So, a deadly curse? Ruled out."
+  },
+  {
+   "say": "Howard Carter spent about ten years emptying that tomb. He died in {1939|nineteen thirty-nine}. As curses go, slow."
+  }
+ ]
+}

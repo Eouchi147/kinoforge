@@ -1,0 +1,30 @@
+{
+ "id": "rc-nero-fiddle",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Nero fiddled while Rome burned. Fact, or gossip? Pick a string."
+  },
+  {
+   "say": "Bowed instruments would not be popular for another thousand years. The violin came along in about {1550|fifteen fifty}."
+  },
+  {
+   "say": "If Nero played anything, it was probably a {cithara|sith-uh-ruh}. Seven strings, a bit like a harp."
+  },
+  {
+   "say": "And when the fire began, in July {64|sixty-four} CE, he was out of town, at Antium on the coast."
+  },
+  {
+   "say": "He came back. The historian Tacitus says he opened his own gardens to the homeless, and the price of grain was cut."
+  },
+  {
+   "say": "But Tacitus passes on a rumour: as the city burned, Nero sang about the fall of Troy, on his private stage."
+  },
+  {
+   "say": "So, did he fiddle? Ruled out. Did he sing? A rumour. Did he start the fire? Tacitus says it is unknown."
+  },
+  {
+   "say": "The fire lasted about a week. The gossip is still burning."
+  }
+ ]
+}

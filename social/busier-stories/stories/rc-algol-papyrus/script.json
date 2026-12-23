@@ -1,0 +1,33 @@
+{
+ "id": "rc-algol-papyrus",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "An Egyptian calendar, more than three thousand years old, may be hiding a blinking star."
+  },
+  {
+   "say": "The papyrus is called the Cairo Calendar. It gives each day three marks, good or bad."
+  },
+  {
+   "say": "In Helsinki, astronomers searched its all good days for a rhythm. They found two. One is {29.6|twenty-nine point six} days: the Moon."
+  },
+  {
+   "say": "The other is {2.85|two point eight five} days. So what keeps that beat?"
+  },
+  {
+   "say": "One star comes close: Algol, the Demon Star. Every {2.867|two point eight six seven} days, a partner star crosses in front, and it fades for hours."
+  },
+  {
+   "say": "The two numbers are about {25|twenty-five} minutes apart. The team thinks the star has slowed since."
+  },
+  {
+   "say": "But the papyrus never names Algol. One outside astronomer called the link a bit of a leap."
+  },
+  {
+   "say": "So, did the calendar follow the star? Plausible. The rhythm is there. What caused it is still open."
+  },
+  {
+   "say": "If they are right, somebody in Egypt saw it blink almost three thousand years before an Italian astronomer did, in {1669|sixteen sixty-nine}."
+  }
+ ]
+}
