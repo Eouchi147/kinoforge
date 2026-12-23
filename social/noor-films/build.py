@@ -37,13 +37,13 @@ if lay == 'myth':  # the two answers appear when the narrator says "myth", then 
     q0 = [l for l in lines if l['beat'] == 0]; at = next(w for l in q0 for x, w in zip(l['a'].lower().split(), l['w']) if x.startswith('myth')); p = q0[-1]['t1'] - 3.2
     dev = [dict(k='pills', t0=at, t1=B[0][1] - .1, c=max(0, p - at)), dict(k='stamp', t0=lines[-1]['w'][-1], t1=end + .3)]
 for d in L.get('dev', []):  # at: (beat, line) that starts it, to_end: how many beats it stays
-    d = dict(d); b, q = d.pop('at'); s = [l for l in lines if l['beat'] == b][q]['t0']; dev.append(dict(d, t0=s, t1=B[b + d.pop('stay', 0)][1] - .3))
+    d = dict(d); b, q = d.pop('at'); s = [l for l in lines if l['beat'] == b][q]; dev.append(dict(d, t0=s['t0'], t1=max(s['t1'], s['t0'] + 2.2) if d['k'] == 'label' else B[b + d.pop('stay', 0)][1] - .3))
 if L.get('note'): dev.append(dict(k='note', y=1500, t0=end - 2.2, t1=end + .3, x=L['note']))
 if film == 'angels':
-    f = lambda s: next(x for x in lines if s in x['a']); dev = [dict(k='count', to=600, d=1.6, t0=f('Six hundred')['t0'], t1=B[4][1] - .2, y=520), dict(k='count', to=70000, d=2., t0=f('seventy')['t0'], t1=B[6][1] - .2, y=520)]
+    f = lambda s: next(x for x in lines if s in x['a']); dev += [dict(k='count', to=600, d=1.6, t0=f('Six hundred')['t0'], t1=B[4][1] - .2, y=520), dict(k='count', to=70000, d=2., t0=f('seventy')['t0'], t1=B[6][1] - .2, y=520)]
 if film == 'kalima': dev = [dict(k='word', x='الصَّمَد', t0=B[1][0], t1=B[1][1] - .1, y=560, fs=400), dict(k='word', x='الصَّمَد', t0=B[4][0] + .4, t1=B[4][1] - .1, y=330, fs=300)]
 if film == 'kalima': lines = [l for l in lines if l['beat'] != 1]
-if film == 'cave': dev = [dict(k='title', x='The Cave', f="400 210px 'Young Serif'", ls='-.02em', y=400, t0=title + .4, t1=end + .4)]
+if film == 'cave': dev += [dict(k='title', x='The Cave', f="400 210px 'Young Serif'", ls='-.02em', y=400, t0=title + .4, t1=end + .4)]
 F = {'film': film, 'layout': lay, 'size': D['size'], 'fps': 30 if not wide else 24, 'lines': lines, 'scenes': m, 'verse': verse, 'dev': dev, 'end': round(end, 2), 'dur': round(end + (3.4 if wide else 1.7), 2), 'clips': clips, 'title': D['title'], 'series': D['series']}
 if L.get('ask'): F['ask'] = L['ask']
 if 'warm' in L: F['warm'] = B[L['warm']][0] - .2
