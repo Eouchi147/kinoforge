@@ -20,8 +20,13 @@ def pieces(txt, limit=105):
         if out and (len(cur) < 26 or len(out[-1]) < 26) and len(out[-1]) + len(cur) < limit * 1.2: out[-1] += ' ' + cur
         else: out.append(cur)
     return out
+def arabic(s, ref):
+    """The Tanzil text without the section sign; a pause mark sits on the word before it, as in a printed mushaf; a verse end keeps its number and stays with its last word."""
+    n = iter(range(int(re.search(r':(\d+)', ref)[1]), 999)); s = re.sub(r'\s*۝\s*', lambda m: '\u00a0۝' + str(next(n)).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩')) + ' ', s)
+    return re.sub(r'\s+(?=[\u06D6-\u06DC])', '', s.replace('۞', '')).strip()
+def english(s): return s[:-1] if s.count('"') % 2 and s.endswith('"') else s  # a quotation left open is not part of the verse
 def main(out, vid):
-    d = dict(V[vid]); d['ar'] = d['ar'].replace('۞', '').strip(); d['en'] = d['en'][:-1] if d['en'].count('"') % 2 and d['en'].endswith('"') else d['en']  # a section mark and a quotation left open are not part of the verse
+    d = dict(V[vid]); d['ar'] = arabic(d['ar'], d['ref']); d['en'] = english(d['en'])
     os.makedirs(out, exist_ok=True); mp4 = f'{out}/{vid}.src.mp4'
     if not os.path.exists(mp4): subprocess.run(['curl', '-sfL', '--retry', '4', '-o', mp4, d['src']], check=True)
     x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', mp4, '-ac', '1', '-ar', '48000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
