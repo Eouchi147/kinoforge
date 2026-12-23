@@ -5,18 +5,14 @@
  "takes": [
   {
    "narrator": "d",
-   "label": "d1",
-   "replace": {
-    "Kober": "Kohber",
-    "Ventris": "Ventriss"
-   }
+   "label": "d3",
+   "replace": {}
   },
   {
    "narrator": "d",
-   "label": "d2",
+   "label": "d4",
    "replace": {
-    "Kober": "Kohber",
-    "Ventris": "Ventriss"
+    "Kober": "Koe-burr"
    }
   }
  ]
