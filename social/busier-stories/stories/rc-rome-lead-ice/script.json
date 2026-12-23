@@ -1,0 +1,33 @@
+{
+ "id": "rc-rome-lead-ice",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "You can watch Rome boom and crash in a column of ice from Greenland."
+  },
+  {
+   "say": "Roman coins needed silver, and silver came from ore full of lead. Smelting put lead in the air. Some drifted {4,600|four thousand six hundred} kilometres to Greenland."
+  },
+  {
+   "say": "Each year's snow buried the last. In {2018|twenty eighteen}, a team read {423|four hundred and twenty-three} metres of that ice, year by year."
+  },
+  {
+   "say": "An earlier study covered nineteen centuries with eighteen measurements. For the same stretch, this one made over {21,000|twenty-one thousand}."
+  },
+  {
+   "say": "The line starts to climb around {900|nine hundred} BCE, as Phoenician traders push west. In the Republic's last eighty years, it is very low."
+  },
+  {
+   "say": "Then come the emperors. For two centuries, it runs nearly four times higher. Bad air, good business."
+  },
+  {
+   "say": "In {165|one sixty-five} CE, a plague strikes, probably smallpox. It lasts fifteen years. The lead takes over five hundred to recover."
+  },
+  {
+   "say": "So, is Rome's economy in the ice? Strong evidence. But it records smelting, not bread or wine."
+  },
+  {
+   "say": "Rome's smoke outlasted Rome. It is still there, filed by year."
+  }
+ ]
+}

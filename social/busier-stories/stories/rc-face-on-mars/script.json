@@ -1,0 +1,27 @@
+{
+ "id": "rc-face-on-mars",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "This face is on Mars. It is one and a half kilometres wide. Carved, or not? Make your call."
+  },
+  {
+   "say": "In {July 1976|July, nineteen seventy-six}, {Viking 1|Viking One} was scouting a landing site for its twin. The Sun was low. Shadow drew the eyes, the nose and the mouth."
+  },
+  {
+   "say": "Black dots mark where data went missing on the way to Earth. One landed where a nostril should be."
+  },
+  {
+   "say": "{NASA|Nassa} released the picture, and said shadows made the head. Guess which half people remembered."
+  },
+  {
+   "say": "In {2001|two thousand and one}, a camera sharp enough to pick out an airliner looked again. No face. A worn hill, slumped on one side."
+  },
+  {
+   "say": "Did somebody carve it? Ruled out. Did people see a face? Of course. Brains hunt for them."
+  },
+  {
+   "say": "And not only ours. In {2017|twenty seventeen}, monkeys were found to stare longer at objects that seem to have a face."
+  }
+ ]
+}

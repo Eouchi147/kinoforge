@@ -1,0 +1,33 @@
+{
+ "id": "rc-lisbon-1755",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "On the first of November, {1755|seventeen fifty-five}, Lisbon was struck three times. By the ground, by the sea, and by fire."
+  },
+  {
+   "say": "It was All Saints' Day, about twenty to ten in the morning. The shaking lasted several minutes."
+  },
+  {
+   "say": "Within the hour, the sea came up the river {Tagus|Tay-gus}, in waves five to ten metres high."
+  },
+  {
+   "say": "Candles and lamps had fallen. Fire took about half the city. Of {20,000|twenty thousand} buildings, about {3,000|three thousand} stayed habitable."
+  },
+  {
+   "say": "The waves were seen all around the North Atlantic. In Scotland, enclosed waters stirred."
+  },
+  {
+   "say": "Estimates of the dead run from {10,000|ten thousand} to {70,000|seventy thousand}."
+  },
+  {
+   "say": "Then the king's minister, later the Marquis of {Pombal|Pom-bahl}, sent parish priests thirteen questions. When did it begin? How long did it last?"
+  },
+  {
+   "say": "Did it reach the philosophers? Established. Within three months, Voltaire had finished a poem against the idea that all is well. What it changed is harder to measure."
+  },
+  {
+   "say": "The philosophers asked why. The minister asked what time it started. Many trace earthquake science to that question."
+  }
+ ]
+}

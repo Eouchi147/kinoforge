@@ -1,0 +1,27 @@
+{
+ "id": "rc-wow-signal",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Six characters, circled in red. Beside them, one word: Wow. Aliens calling, or not? Pick a side."
+  },
+  {
+   "say": "August {1977|nineteen seventy-seven}. Big Ear, a radio telescope in Ohio, was listening for other worlds. As the Earth turned, its beam crossed each spot in {72|seventy-two} seconds. This signal lasted all of it."
+  },
+  {
+   "say": "The code, {6EQUJ5|six, E, Q, U, J, five}, is not a message. It is loudness, one to nine, then letters. U means thirty times the background."
+  },
+  {
+   "say": "But Big Ear had two ears, aimed about three minutes apart. Only one heard it. Searches since have come back empty."
+  },
+  {
+   "say": "In {2024|twenty twenty-four}, a team suggested a cold cloud of hydrogen, lit up by a flaring star. An idea, not yet shown."
+  },
+  {
+   "say": "Aliens, then? Open question. The source is still unknown."
+  },
+  {
+   "say": "And Big Ear can't check. It was pulled down in {1998|nineteen ninety-eight}. For golf."
+  }
+ ]
+}

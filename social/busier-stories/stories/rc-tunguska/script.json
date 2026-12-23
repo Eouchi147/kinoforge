@@ -1,0 +1,30 @@
+{
+ "id": "rc-tunguska",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "On the {30th|thirtieth} of June, {1908|nineteen oh eight}, something blew up over Siberia. It flattened a forest, and left no obvious crater."
+  },
+  {
+   "say": "About a quarter past seven, a fireball came down, trailing smoke. {65|Sixty-five} kilometres away, a farmer felt as if his shirt had caught fire."
+  },
+  {
+   "say": "It is often told as an empty forest. But at least thirty people were in or near the falling trees. At least three died."
+  },
+  {
+   "say": "Trees came down across {2,150|two thousand one hundred and fifty} square kilometres, most pointing away from the centre."
+  },
+  {
+   "say": "Barometers in England felt the shock wave. In parts of Europe, people could read a newspaper outdoors at midnight."
+  },
+  {
+   "say": "It took {19|nineteen} years for a scientist to reach the middle. The trees there still stood, stripped like telegraph poles. That fits a blast from overhead."
+  },
+  {
+   "say": "Did something from space explode in the air? Established. Asteroid or comet? Still argued. The favourite is a stony asteroid."
+  },
+  {
+   "say": "{NASA|Nassa} researchers put such blasts thousands of years apart, on average. An average is not an appointment."
+  }
+ ]
+}

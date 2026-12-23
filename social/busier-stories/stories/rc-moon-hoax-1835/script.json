@@ -1,0 +1,24 @@
+{
+ "id": "rc-moon-hoax-1835",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {1835|eighteen thirty-five}, a New York paper reported people with bat wings on the Moon. And many readers believed it. Did that happen, or not? Cast your vote."
+  },
+  {
+   "say": "The New York Sun ran six articles. The astronomer John Herschel, it said, had a giant telescope in South Africa. He saw blue goats with one horn, and beavers that walked upright and lit fires."
+  },
+  {
+   "say": "Here is the clever part. Herschel was real, and really in South Africa. There was no quick way to ask him."
+  },
+  {
+   "say": "The likely author was a reporter, Richard Adams Locke. It seems to have been a joke about a science writer, who saw life on every world."
+  },
+  {
+   "say": "Did people fall for it? Established. How many, we can't count. Other papers were laughing within days."
+  },
+  {
+   "say": "Two years later, Herschel complained of being pestered about it from all quarters. He had not seen one beaver."
+  }
+ ]
+}

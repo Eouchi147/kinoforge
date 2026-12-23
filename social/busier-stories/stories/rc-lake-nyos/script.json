@@ -1,0 +1,30 @@
+{
+ "id": "rc-lake-nyos",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "On the {21st|twenty-first} of August, {1986|nineteen eighty-six}, a lake in Cameroon breathed out. More than {1,700|seventeen hundred} people died."
+  },
+  {
+   "say": "Lake {Nyos|Nee-oss} is a blue lake in an old volcanic crater. At about half past nine that evening, it rumbled."
+  },
+  {
+   "say": "What came out was carbon dioxide, up to a cubic kilometre of it. Heavier than air, it ran down into the valleys."
+  },
+  {
+   "say": "It killed as far as ten kilometres away. Cattle on low ground died. Cattle higher up went on grazing."
+  },
+  {
+   "say": "Some people woke again, after as long as {36|thirty-six} hours. The blue lake had turned rusty red, and dropped about a metre."
+  },
+  {
+   "say": "The volcano had not erupted. Gas from deep magma had been collecting in the bottom water. Then something stirred it."
+  },
+  {
+   "say": "So, did the gas come out of the lake? Established. What set it off? Still unknown."
+  },
+  {
+   "say": "Since {2001|two thousand and one}, a pipe has drawn up the deep water, and the gas drives a fountain. The lake lets out a little at a time, instead of all at once."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rc-thames-frost",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In February {1814|eighteen fourteen}, a printer served an eviction notice on the frost. It was printed on the frozen River Thames itself."
+  },
+  {
+   "say": "It accuses {J. Frost|Jay Frost} of taking the river by force, and orders him to quit. It is signed: A Thaw."
+  },
+  {
+   "say": "This was a frost fair. Eight or ten printing presses stood on the ice. A roast sheep was sold as Lapland mutton, a shilling a slice."
+  },
+  {
+   "say": "In about two centuries, the river froze over some {24|twenty-four} times. The usual suspect is the Little Ice Age. But the cold had an accomplice. London Bridge."
+  },
+  {
+   "say": "The old bridge had {19|nineteen} close arches. Ice and debris jammed them, and it worked like a dam. Slow water freezes sooner."
+  },
+  {
+   "say": "In {1831|eighteen thirty-one}, a wider bridge with five arches replaced it. Embankments followed. Cold winters still came. The tidal river is known to have frozen only once since."
+  },
+  {
+   "say": "So, fairs on the Thames? Established. The cold alone? The evidence says the bridge helped."
+  },
+  {
+   "say": "That notice is dated the fifth of February. The same evening, it began to rain."
+  }
+ ]
+}
