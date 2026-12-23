@@ -67,6 +67,34 @@ class Kit:
         w = k.D.worlds.new('w'); k.b.context.scene.world = w; w.use_nodes = True; n = w.node_tree.nodes['Background']; n.inputs[0].default_value = lin(col); n.inputs[1].default_value = power; return w
     def image(k, arr, name='i', data=False):  # HxWx3 uint8, top row first
         h, w = arr.shape[:2]; i = k.D.images.new(name, w, h); i.colorspace_settings.name = 'Non-Color' if data else 'sRGB'; a = np.ones((h, w, 4), np.float32); a[..., :3] = arr[::-1].reshape(h, w, -1) / 255.; i.pixels.foreach_set(a.reshape(-1)); i.update(); i.pack(); return i
+def tile(K, name, tex, size, tint='#ffffff', rough=None, bump=1., coat=0, sat=1.):
+    """A photographed surface (assets/<tex>) laid on from three sides, size metres a tile."""
+    A = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', tex)
+    def f(n, l, p):
+        c = n.new('ShaderNodeTexCoord'); m = n.new('ShaderNodeMapping'); m.inputs['Scale'].default_value = (1 / size,) * 3; l.new(c.outputs['Object'], m.inputs[0])
+        def im(k):
+            q = os.path.join(A, k + '.jpg')
+            if not os.path.exists(q): return None
+            x = n.new('ShaderNodeTexImage'); x.image = K.D.images.load(q, check_existing=True); x.projection = 'BOX'; x.projection_blend = .2; l.new(m.outputs[0], x.inputs[0])
+            if k != 'diff': x.image.colorspace_settings.name = 'Non-Color'
+            return x
+        d, h, r = im('diff'), im('disp'), im('rough'); a = n.new('ShaderNodeMix'); a.data_type = 'RGBA'; a.blend_type = 'MULTIPLY'; a.inputs[0].default_value = 1; a.inputs[7].default_value = lin(tint); u = n.new('ShaderNodeHueSaturation'); u.inputs['Saturation'].default_value = sat; l.new(d.outputs[0], u.inputs['Color']); l.new(u.outputs[0], a.inputs[6]); l.new(a.outputs[2], p.inputs['Base Color'])
+        if h: b = n.new('ShaderNodeBump'); b.inputs['Strength'].default_value = min(1, bump); b.inputs['Distance'].default_value = size * .012 * bump; l.new(h.outputs[0], b.inputs['Height']); l.new(b.outputs[0], p.inputs['Normal'])
+        if r and rough is None: l.new(r.outputs[0], p.inputs['Roughness'])
+    return K.mat(name, '#ffffff', rough if rough is not None else .6, tex=f, Coat_Weight=coat)
+def prop(K, name):
+    """A photoscanned or hand-made CC0 object from assets/, one mesh, standing on z = 0, in metres. None when it is not there."""
+    A = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', name, name + '.gltf'); b = K.b
+    if not os.path.exists(A) or not os.path.exists(A[:-4] + 'bin'): print('missing', name); return None
+    old = set(K.D.objects); b.ops.import_scene.gltf(filepath=A); new = [o for o in K.D.objects if o not in old]; ms = [o for o in new if o.type == 'MESH']
+    b.context.view_layer.update(); b.ops.object.select_all(action='DESELECT')
+    for o in ms: w = o.matrix_world.copy(); o.parent = None; o.data = o.data.copy(); o.data.transform(w); o.matrix_world.identity(); o.select_set(True)
+    b.context.view_layer.objects.active = ms[0]
+    if len(ms) > 1: b.ops.object.join()
+    o = b.context.view_layer.objects.active; me = o.data; v = np.zeros(len(me.vertices) * 3, np.float32); me.vertices.foreach_get('co', v); v = v.reshape(-1, 3); lo, hi = v.min(0), v.max(0); v -= [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, lo[2]]; me.vertices.foreach_set('co', v.reshape(-1)); me.update(); me['size'] = [float(x) for x in hi - lo]; print('prop', name, [round(float(x), 2) for x in hi - lo], len(v))
+    for q in list(K.D.objects):
+        if q not in old: K.D.objects.remove(q)
+    return me
 def noise(X, Y, seed=0, oct=6, gain=.5, lac=2.03, ridge=False):
     """Smooth value noise in octaves; ridge gives sharp crests, as weathered rock has."""
     r = np.random.default_rng(seed); s = np.zeros_like(X, float); a = 1.; f = 1.; tot = 0; w = 1.
