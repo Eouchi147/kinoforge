@@ -4,7 +4,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..')); AS = os.path.join(HERE, '..', 'assets')
 from kit3d import *
 DURATION = 15.; SETTINGS = {'samples': 48, 'denoise': True, 'look': 'AgX - Medium High Contrast', 'max_bounces': 5, 'exposure': .3}
-SKY = ('belfast_sunset_puresky', 'qwantani_dusk_2_puresky'); SUNAZ = math.radians(158)  # the sun stands at the left, just out of the picture
+SKY = ('belfast_sunset_puresky', 'qwantani_dusk_2_puresky'); SUNAZ = math.radians(121)  # the sun is low, at the left edge of the picture, so every footprint has a shadow
 CAMP = np.array([.9, 21.])
 def land(X, Y): d = np.hypot(X, Y - 10); n = noise(X * .011 + 7, Y * .017 + 3, 3, 4, .42); return 15 * (1 - np.abs(2 * n - 1) - .62) * np.clip((d - 26) / 90, 0, 1) ** 1.3 + .22 * (noise(X * .16, Y * .16, 5, 3) - .5)
 def ripple(X, Y): p = 2 * math.pi * (Y * .86 + X * .5) / .145 + 9 * noise(X * .55, Y * .55, 8, 3) + 3 * noise(X * 1.7, Y * 1.7, 9, 2); s = .5 + .5 * np.sin(p); return .011 * s ** .75 * (.45 + .8 * noise(X * .7, Y * .7, 12, 2)) * np.clip((8.6 - np.abs(X)) / 2, 0, 1) * np.clip((24.4 - Y) / 3, 0, 1) + .002 * (noise(X * 30, Y * 30, 13, 3) - .5)
@@ -24,7 +24,7 @@ def plain(bpy, i):  # a drawn sky, only for tests before the photographed ones a
 def build(bpy, ctx):
     K = Kit(bpy); r = np.random.default_rng(11); S = dict(K=K, val=[], haze=[]); W = K.world('#000000', 1.); n, l = W.node_tree.nodes, W.node_tree.links; bg = n['Background']; c = n.new('ShaderNodeTexCoord'); out_ = []
     for i, f in enumerate(SKY):
-        im = bpy.data.images.load(os.path.abspath(f'{AS}/skies/{f}.hdr')) if os.path.exists(f'{AS}/skies/{f}.hdr') else plain(bpy, i); w, h = im.size; a = np.empty(w * h * 4, np.float32); im.pixels.foreach_get(a); L = a.reshape(h, w, 4)[..., :3].sum(-1); y, x = np.unravel_index(L[h // 2:].argmax(), (h - h // 2, w)); az = -2 * math.pi * ((x + .5) / w - .5); print('fall sky', f, 'sun az', round(math.degrees(az)), 'el', round((y / (h / 2)) * 90, 1), 'max', round(float(L.max()))); m = n.new('ShaderNodeMapping'); m.vector_type = 'POINT'; rot = az - SUNAZ; m.inputs['Rotation'].default_value = (0, 0, rot); e = n.new('ShaderNodeTexEnvironment'); e.image = im; l.new(c.outputs['Generated'], m.inputs[0]); l.new(m.outputs[0], e.inputs[0]); q = n.new('ShaderNodeVectorMath'); q.operation = 'SCALE'; mi = n.new('ShaderNodeVectorMath'); mi.operation = 'MINIMUM'; mi.inputs[1].default_value = (9, 9, 9); l.new(e.outputs[0], mi.inputs[0]); l.new(mi.outputs[0], q.inputs[0]); out_.append(q); S['sky%d' % i] = (m, q, rot)
+        im = bpy.data.images.load(os.path.abspath(f'{AS}/skies/{f}.hdr')) if os.path.exists(f'{AS}/skies/{f}.hdr') else plain(bpy, i); w, h = im.size; a = np.empty(w * h * 4, np.float32); im.pixels.foreach_get(a); L = a.reshape(h, w, 4)[..., :3].sum(-1); y, x = np.unravel_index(L[h // 2:].argmax(), (h - h // 2, w)); az = -2 * math.pi * ((x + .5) / w - .5); print('fall sky', f, 'sun az', round(math.degrees(az)), 'el', round((y / (h / 2)) * 90, 1), 'max', round(float(L.max()))); m = n.new('ShaderNodeMapping'); m.vector_type = 'POINT'; rot = az - SUNAZ; m.inputs['Rotation'].default_value = (0, 0, rot); e = n.new('ShaderNodeTexEnvironment'); e.image = im; l.new(c.outputs['Generated'], m.inputs[0]); l.new(m.outputs[0], e.inputs[0]); q = n.new('ShaderNodeVectorMath'); q.operation = 'MULTIPLY'; mi = n.new('ShaderNodeVectorMath'); mi.operation = 'MINIMUM'; mi.inputs[1].default_value = (9, 9, 9); l.new(e.outputs[0], mi.inputs[0]); l.new(mi.outputs[0], q.inputs[0]); out_.append(q); S['sky%d' % i] = (m, q, rot)
     a = n.new('ShaderNodeVectorMath'); l.new(out_[0].outputs[0], a.inputs[0]); l.new(out_[1].outputs[0], a.inputs[1]); l.new(a.outputs[0], bg.inputs[0])
     HZ = (60, 2300, '#c98e5e', .93)
     def sandtex(rip):
@@ -83,7 +83,7 @@ def build(bpy, ctx):
     S['sun'] = K.sun((math.cos(SUNAZ) * -1, math.sin(SUNAZ) * -1, -.16), 5, '#ffb46e', .02); S['moon'] = K.sun((.5, .75, -.7), 0, '#9db8ff', .03); S['city'] = K.area((0, 170, 60), (0, 0, 0), 220, 0, '#ffb877', 90); S['cam'] = K.cam(24, 5.6); return S
 HAZE = [lin('#d29a6a')[:3], lin('#3a3a4c')[:3]]
 def frame(bpy, ctx, S, i, t):
-    K = S['K']; dusk = ease(4.2, 10.2, t); sun = 1 - ease(4.4, 8.6, t); S['sky0'][1].inputs['Scale'].default_value = 1.0 * (1 - dusk); S['sky1'][1].inputs['Scale'].default_value = .55 * dusk * (1 - .45 * ease(8.5, 13, t))
+    K = S['K']; dusk = ease(4.2, 10.2, t); sun = 1 - ease(4.4, 8.6, t); S['sky0'][1].inputs[1].default_value = tuple(q * (1 - dusk) for q in (.23, .175, .15)); S['sky1'][1].inputs[1].default_value = tuple(q * dusk * (1 - .5 * ease(8.5, 13, t)) for q in (.085, .105, .16))
     for j in (0, 1): m, q, a = S['sky%d' % j]; m.inputs['Rotation'].default_value[2] = a + math.radians(2.6 * t)
     S['sun'].data.energy = 5 * sun; import mathutils; el = mix(.21, .05, ease(0, 8, t)); S['sun'].rotation_euler = mathutils.Vector((-math.cos(SUNAZ), -math.sin(SUNAZ), -el)).to_track_quat('-Z', 'Y').to_euler(); S['moon'].data.energy = 1.1 * dusk
     hz = tuple(mix(a, b, dusk) * mix(.75, .8, dusk) for a, b in zip(*HAZE)) + (1,)
