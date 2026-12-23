@@ -4,10 +4,22 @@ W = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=T
 def rd(u, t=90): time.sleep(1); return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t).read()
 for k in W.get('kenney', []):
     try:
-        h = rd(f'https://kenney.nl/assets/{k}').decode('utf8', 'ignore'); z = re.search(r"https?://[^\"']+\.zip", h).group(0); Z = zipfile.ZipFile(io.BytesIO(rd(z)))
+        h = rd(f'https://kenney.nl/assets/{k}').decode('utf8', 'ignore'); z = urllib.parse.urljoin('https://kenney.nl/', re.search(r"[^\"'\s=]+\.zip", h).group(0)); Z = zipfile.ZipFile(io.BytesIO(rd(z)))
         for n in Z.namelist():
             if n.lower().endswith(('.ogg', '.wav')): p = f'{out}/{k}/{os.path.basename(n)}'; os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'wb').write(Z.read(n))
         log.append(f'ok {k} {z}')
+    except Exception as e: log.append(f'no {k} {e}')
+for k in W.get('oga', []):
+    try:
+        h = rd(f'https://opengameart.org/content/{k}').decode('utf8', 'ignore'); cc0 = 'CC0' in h
+        for z in sorted(set(re.findall(r'https?://opengameart\.org/sites/default/files/[^"\']+\.(?:zip|ogg|wav|flac|mp3)', h)))[:4]:
+            b = rd(z); os.makedirs(f'{out}/{k}', exist_ok=True); log.append(f'ok {k} cc0={cc0} {len(b)} {z}')
+            if not cc0: continue
+            if z.endswith('.zip'):
+                Z = zipfile.ZipFile(io.BytesIO(b))
+                for n in Z.namelist():
+                    if n.lower().endswith(('.ogg', '.wav', '.flac', '.mp3')) and Z.getinfo(n).file_size < 9e6: open(f'{out}/{k}/{os.path.basename(n)}', 'wb').write(Z.read(n))
+            elif len(b) < 2e7: open(f'{out}/{k}/{os.path.basename(z)}', 'wb').write(b)
     except Exception as e: log.append(f'no {k} {e}')
 for name, q in W.get('commons', {}).items():
     try:
