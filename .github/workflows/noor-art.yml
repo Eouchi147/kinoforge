@@ -1,0 +1,44 @@
+# Paintings for the Noor video series, made free on the runners. Lives on its branch only.
+# Push social/noor-art/jobs/<name>.json {"style","size","items":{id:{"p","seed","size"}}}. Pictures and depth maps come back in social/noor-art/out/.
+name: noor-art
+on:
+  push:
+    paths: ['social/noor-art/jobs/*.json']
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { ids: '${{ steps.p.outputs.ids }}', f: '${{ steps.p.outputs.f }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/noor-art/jobs/ | tail -1)
+          echo "f=$f" >> "$GITHUB_OUTPUT"; echo "ids=$(python3 -c "import json,sys;print(json.dumps(list(json.load(open(sys.argv[1]))['items'])))" "$f")" >> "$GITHUB_OUTPUT"
+  paint:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    strategy: { fail-fast: false, max-parallel: 18, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: { path: m, key: noor-art-models-1 }
+      - run: pip install -q --break-system-packages pillow transformers && pip install -q --break-system-packages torch --index-url https://download.pytorch.org/whl/cpu
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: bash social/noor-art/make.sh "${{ needs.plan.outputs.f }}" "${{ matrix.id }}"
+      - uses: actions/upload-artifact@v4
+        with: { name: 'art-${{ matrix.id }}', path: out, compression-level: 0, retention-days: 30 }
+  keep:
+    needs: paint
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'art-*', path: social/noor-art/out, merge-multiple: true }
+      - run: |
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add social/noor-art/out; git commit -qm "Noor pictures of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
