@@ -1,0 +1,79 @@
+{
+ "style": "Soft gouache storybook landscape painting, smooth gradients, clean rounded shapes, gentle warm light, calm.",
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 6,
+ "per": 1,
+ "items": {
+  "cave-mountain-t1": {
+   "size": [
+    1344,
+    768
+   ],
+   "p": "A steep mountain of bare rock rising high above a desert valley at dusk, a small dark cave opening near its summit catching the last sunlight, a tiny ancient Arabian town of mud brick houses far below in the valley, first stars appearing in a glowing sky.",
+   "cfg": 1.0
+  },
+  "cave-mountain-t2": {
+   "size": [
+    1344,
+    768
+   ],
+   "p": "A steep mountain of bare rock rising high above a desert valley at dusk, a small dark cave opening near its summit catching the last sunlight, a tiny ancient Arabian town of mud brick houses far below in the valley, first stars appearing in a glowing sky.",
+   "cfg": 1.4,
+   "ref": [
+    "period-4.webp",
+    "period-5.webp"
+   ]
+  },
+  "cave-mountain-t3": {
+   "size": [
+    1344,
+    768
+   ],
+   "p": "A steep mountain of bare rock rising high above a desert valley at dusk, a small dark cave opening near its summit catching the last sunlight, a tiny ancient Arabian town of mud brick houses far below in the valley, first stars appearing in a glowing sky.",
+   "cfg": 1.4,
+   "ref": [
+    "period-4.webp",
+    "period-5.webp"
+   ],
+   "refw": 0.7,
+   "sampler": "sde"
+  },
+  "m-harbour-t1": {
+   "size": [
+    768,
+    1344
+   ],
+   "p": "A calm tropical island harbour with wooden houses on stilts, a wooden mosque with a three tiered pyramid roof, coconut palms, green volcano behind, small boats, soft golden morning light.",
+   "cfg": 1.0
+  },
+  "m-harbour-t2": {
+   "size": [
+    768,
+    1344
+   ],
+   "p": "A calm tropical island harbour with wooden houses on stilts, a wooden mosque with a three tiered pyramid roof, coconut palms, green volcano behind, small boats, soft golden morning light.",
+   "cfg": 1.4,
+   "ref": [
+    "period-4.webp",
+    "period-5.webp"
+   ]
+  },
+  "m-harbour-t3": {
+   "size": [
+    768,
+    1344
+   ],
+   "p": "A calm tropical island harbour with wooden houses on stilts, a wooden mosque with a three tiered pyramid roof, coconut palms, green volcano behind, small boats, soft golden morning light.",
+   "cfg": 1.4,
+   "ref": [
+    "period-4.webp",
+    "period-5.webp"
+   ],
+   "refw": 0.7,
+   "sampler": "sde"
+  }
+ }
+}

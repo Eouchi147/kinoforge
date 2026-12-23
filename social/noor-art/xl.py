@@ -3,21 +3,35 @@ Usage: python3 xl.py <job.json> <out dir> <id> [id ...]"""
 import json, os, sys, time, gc, urllib.request
 import numpy as np, torch
 from PIL import Image
-from diffusers import StableDiffusionXLPipeline, DPMSolverMultistepScheduler
+from diffusers import StableDiffusionXLPipeline, DPMSolverMultistepScheduler, EulerDiscreteScheduler
 J = json.load(open(sys.argv[1])); out = sys.argv[2]; ids = sys.argv[3:]; os.makedirs(out, exist_ok=True); torch.set_num_threads(os.cpu_count()); T0 = time.time()
 log = lambda *a: print(f'{time.time() - T0:6.0f}s', *a, flush=True)
 print(open('/proc/cpuinfo').read().split('model name')[1].split('\n')[0], 'avx512_bf16' in open('/proc/cpuinfo').read(), torch.__version__)
 P = StableDiffusionXLPipeline.from_pretrained(J.get('model', 'Lykon/dreamshaper-xl-lightning'), torch_dtype=torch.float32, variant=J.get('variant', 'fp16'), use_safetensors=True, low_cpu_mem_usage=True)
-P.scheduler = DPMSolverMultistepScheduler.from_config(P.scheduler.config, algorithm_type='sde-dpmsolver++', use_karras_sigmas=True); log('loaded')
+CFG = P.scheduler.config; IT = [J['items'][i] for i in ids]; opt = lambda it, k, d: it.get(k, J.get(k, d)); REF = opt(IT[0], 'ref', None)
+if REF:  # borrow only the brushwork and light of Noor's own paintings (InstantStyle: one block of an IP-Adapter, Apache 2.0)
+    from transformers import CLIPVisionModelWithProjection
+    P.image_encoder = CLIPVisionModelWithProjection.from_pretrained('h94/IP-Adapter', subfolder='models/image_encoder', torch_dtype=torch.float32)
+    from transformers import CLIPImageProcessor; P.feature_extractor = CLIPImageProcessor()
+    P.load_ip_adapter('h94/IP-Adapter', subfolder='sdxl_models', weight_name='ip-adapter_sdxl_vit-h.safetensors', image_encoder_folder=None)
+    P.set_ip_adapter_scale({'up': {'block_0': [0., float(opt(IT[0], 'refw', 1.)), 0.]}}); log('loaded')
 NEG = J.get('neg', 'person, people, man, woman, child, face, figure, statue, silhouette, angel, wings, cross, church, star of david, text, letters, watermark, signature, logo, blurry, muddy, dull, low quality, frame, border')
 E = {}
 with torch.inference_mode():
     for i in ids: E[i] = P.encode_prompt(J['style'] + ' ' + J['items'][i]['p'], negative_prompt=J['items'][i].get('neg', '') + NEG, device='cpu', num_images_per_prompt=1, do_classifier_free_guidance=True)
+IPE = {}
+if REF:
+    im = [[Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ref', r)).convert('RGB') for r in REF]]
+    with torch.inference_mode():
+        for g in {opt(it, 'cfg', 1.) > 1 for it in IT}: IPE[g] = P.prepare_ip_adapter_image_embeds(im, None, 'cpu', 1, g)
+    P.image_encoder = None
 P.text_encoder = P.text_encoder_2 = None; gc.collect(); P.vae.enable_tiling(); log('prompts')
 raw = {}
 for i in ids:
-    it = J['items'][i]; w, h = it.get('size') or J['size']; a = E[i]
-    with torch.inference_mode(): im = P(prompt_embeds=a[0], negative_prompt_embeds=a[1], pooled_prompt_embeds=a[2], negative_pooled_prompt_embeds=a[3], width=w, height=h, num_inference_steps=it.get('steps', J.get('steps', 5)), guidance_scale=J.get('cfg', 2.), generator=torch.Generator().manual_seed(it.get('seed', 7)), callback_on_step_end=lambda p, s, t, k: (log(i, 'step', s), k)[1], output_type='latent').images
+    it = J['items'][i]; w, h = it.get('size') or J['size']; a = E[i]; cfg = opt(it, 'cfg', 1.)
+    P.scheduler = DPMSolverMultistepScheduler.from_config(CFG, algorithm_type='sde-dpmsolver++', use_karras_sigmas=True) if opt(it, 'sampler', 'euler') == 'sde' else EulerDiscreteScheduler.from_config(CFG, timestep_spacing='trailing')
+    kw = {'ip_adapter_image_embeds': IPE[cfg > 1]} if REF else {}
+    with torch.inference_mode(): im = P(prompt_embeds=a[0], negative_prompt_embeds=a[1], pooled_prompt_embeds=a[2], negative_pooled_prompt_embeds=a[3], width=w, height=h, num_inference_steps=it.get('steps', J.get('steps', 5)), guidance_scale=cfg, **kw, generator=torch.Generator().manual_seed(it.get('seed', 7)), callback_on_step_end=lambda p, s, t, k: (log(i, 'step', s), k)[1], output_type='latent').images
     raw[i] = im
 P.unet = None; gc.collect()  # the painter and the decoder do not fit in 16 GB together
 with torch.inference_mode():
