@@ -1,0 +1,11 @@
+no rpg-audio 'NoneType' object has no attribute 'group'
+no impact-sounds 'NoneType' object has no attribute 'group'
+no interface-sounds 'NoneType' object has no attribute 'group'
+no foley-sounds HTTP Error 404: Not Found
+ok paper | File:Turning a page.ogg | Public domain | 49558 | https://commons.wikimedia.org/wiki/File:Turning_a_page.ogg
+ok paper | File:Old book.ogg | Public domain | 1117992 | https://commons.wikimedia.org/wiki/File:Old_book.ogg
+-- paper | File:WWS PrintingmachinetypePhoenix.ogg | CC BY 4.0 | 519869 | https://commons.wikimedia.org/wiki/File:WWS_PrintingmachinetypePhoenix.ogg
+-- paper | File:WWS CashregisteratWolkoffHouseMuseum.ogg | CC BY 4.0 | 247437 | https://commons.wikimedia.org/wiki/File:WWS_CashregisteratWolkoffHouseMuseum.ogg
+-- paper | File:The World on a Wire Show 1- Beautiful numbers, magic numbers, & illegal numbers (IA ep01 20190910).mp3 | CC BY 4.0 | 18361036 | https://commons.wikimedia.org/wiki/File:The_World_on_a_Wire_Show_1-_Beautiful_numbers,_magic_numbers,_%26_illegal_numbers_(IA_ep01_20190910).mp3
+ok paper | File:"A Bit O' Sunshine", by Daisy Allen (ca. 1907).oga | Public domain | 2671304 | https://commons.wikimedia.org/wiki/File:%22A_Bit_O%27_Sunshine%22,_by_Daisy_Allen_(ca._1907).oga
+-- paper | File:NASA podcast Episode 180 Artemis Mission Management.mp3 | Public domain | 65649712 | https://commons.wikimedia.org/wiki/File:NASA_podcast_Episode_180_Artemis_Mission_Management.mp3
