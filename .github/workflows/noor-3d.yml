@@ -28,8 +28,9 @@ jobs:
           f=${{ matrix.x.f }}; python3 harness/blender_render.py social/noor-3d/$f --out out/$f --w ${{ matrix.x.w }} --h ${{ matrix.x.h }} --fps 24 --start ${{ matrix.x.a }} --end ${{ matrix.x.b }} | grep -v Saved | tail -20
           mkdir -p nm && ln -s $PWD/social/noor-films/node_modules social/noor-3d/node_modules; node social/noor-3d/over.mjs social/noor-3d/$f out/$f/frames out/$f/o ${{ matrix.x.w }} ${{ matrix.x.h }}
           ffmpeg -nostdin -y -v error -framerate 24 -start_number ${{ matrix.x.a }} -i out/$f/o/%05d.jpg -vf "scale=in_range=pc:out_range=tv,format=yuv420p" -color_range tv -c:v libx264 -crf 16 -preset slow $f-$(printf %03d ${{ matrix.x.s }}).mp4
+          e=$(ls out/$f/frames | head -1 | sed 's/.*\.//'); ffmpeg -nostdin -y -v error -framerate 24 -start_number ${{ matrix.x.a }} -i out/$f/frames/%05d.$e -vf "scale=in_range=pc:out_range=tv,format=yuv420p" -color_range tv -c:v libx264 -crf 15 -preset slow clean-$f-$(printf %03d ${{ matrix.x.s }}).mp4  # the picture without words, so words can change without a new render
       - uses: actions/upload-artifact@v4
-        with: { name: 'd-${{ matrix.x.f }}-${{ matrix.x.s }}', path: '${{ matrix.x.f }}-*.mp4', compression-level: 0, retention-days: 7 }
+        with: { name: 'd-${{ matrix.x.f }}-${{ matrix.x.s }}', path: '*${{ matrix.x.f }}-*.mp4', compression-level: 0, retention-days: 7 }
   join:
     needs: frames
     runs-on: ubuntu-24.04
@@ -41,6 +42,7 @@ jobs:
       - run: |
           mkdir -p social/noor-3d/done
           for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do
+            ls $PWD/parts/clean-$f-*.mp4 | sed "s/^/file '/;s/$/'/" > c.txt; ffmpeg -nostdin -y -v error -f concat -safe 0 -i c.txt -c copy -movflags +faststart social/noor-3d/done/$f-clean.mp4
             python3 social/noor-sound/mix.py social/noor-sound/plans/$f.json $(jq .scenes[\"$f\"].secs social/noor-3d/go.json) parts/$f.wav; ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt
             o=$(jq ".scenes[\"$f\"].from // 0" social/noor-3d/go.json)
             if [ "$o" != 0 ]; then ffmpeg -nostdin -y -v error -i social/noor-3d/done/$f.mp4 -frames:v $(jq -n "$o * 24 | floor") -an -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p -color_range tv first.mp4; (echo "file '$PWD/first.mp4'"; cat l.txt) > m.txt; mv m.txt l.txt; fi

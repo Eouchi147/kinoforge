@@ -1,0 +1,43 @@
+{
+ "texts": {
+  "lantern-ant-00": {
+   "text": "A little ant felt the ground shake.",
+   "lang": "en"
+  },
+  "lantern-ant-01": {
+   "text": "A whole army was coming!",
+   "lang": "en"
+  },
+  "lantern-ant-02": {
+   "text": "She could hide. But she called her friends.",
+   "lang": "en"
+  },
+  "lantern-ant-03": {
+   "text": "One small voice saved them all.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "d": {
+   "narrator": "d"
+  }
+ },
+ "do": [
+  [
+   "d",
+   "lantern-ant-00"
+  ],
+  [
+   "d",
+   "lantern-ant-01"
+  ],
+  [
+   "d",
+   "lantern-ant-02"
+  ],
+  [
+   "d",
+   "lantern-ant-03"
+  ]
+ ]
+}

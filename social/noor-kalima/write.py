@@ -13,7 +13,7 @@ def order(m):
     """0..1 along the pen's way through one word; right to left, marks just after the letter under them"""
     n, L, st, _ = cv2.connectedComponentsWithStats((m > 90).astype(np.uint8), connectivity=8); big = max(st[i][4] for i in range(1, n)); out = np.full(m.shape, -1, np.float32); body, marks = [], []
     for i in range(1, n):
-        (body if st[i][4] > .17 * big and st[i][3] > .28 * m.shape[0] or st[i][4] > .45 * big else marks).append(i)
+        (body if st[i][4] > .09 * big and st[i][3] > .28 * m.shape[0] or st[i][4] > .45 * big else marks).append(i)
     body.sort(key=lambda i: -(st[i][0] + st[i][2])); t = 0.; k3, kx = np.ones((3, 3), np.uint8), cv2.getStructuringElement(cv2.MORPH_CROSS, (3, 3))
     for i in body:
         c = (L == i).astype(np.uint8); ys, xs = np.nonzero(c); j = np.argmax(xs - .8 * ys); f = np.zeros_like(c); f[ys[j], xs[j]] = 1; d = np.full(m.shape, -1, np.int32); d[f > 0] = 0; s = 0
@@ -54,24 +54,29 @@ tooth = noise(3, 3, .5) + noise(9, 7, .6) + noise(34, 28, .5) + 1.1 * cv2.Gaussi
 PAPER = (.045 * (-gx - 1.2 * gy) + noise(420, 380, .012) + noise(130, 110, .006)).astype(np.float32)
 HT = cv2.GaussianBlur(A, (0, 0), 9) * .75 + cv2.GaussianBlur(A, (0, 0), 3) * .25; NX, NY = cv2.Sobel(HT, cv2.CV_32F, 1, 0) * 3.4, cv2.Sobel(HT, cv2.CV_32F, 0, 1) * 3.4; LEAF = noise(60, 40, 1) * .5 + noise(15, 12, 1) * .5; EDGE = np.clip(1 - cv2.GaussianBlur(A, (0, 0), 7), 0, 1) * A; TONE = noise(70, 30, .5) + noise(22, 16, .4)
 
-def frond(t):
-    """soft shadow of a palm leaf by the window, moving a little"""
-    s = 4; m = np.zeros((Hh // s, W // s), np.uint8); c = np.array([W * .98, -Hh * .05]) / s
-    for q, (a0, r) in enumerate(((2.25, 1250), (1.75, 1500))):
-        a = a0 + .035 * np.sin(t * .8 + q) + .02 * np.sin(t * 1.7 + 2 * q); prev = c
-        for i in range(21):
-            u = i / 20; p = c + np.array([np.cos(a + .32 * u * u), np.sin(a + .32 * u * u)]) * r / s * u; cv2.line(m, np.int32(prev * 16), np.int32(p * 16), 255, 2, cv2.LINE_AA, 4); prev = p
-            if i > 2:
-                for sd in (-1, 1): b = a + .3 * u + sd * (.85 - .4 * u) + .02 * np.sin(t * 2 + i); e = p + np.array([np.cos(b), np.sin(b)]) * (150 * (1 - u) ** .6 + 16); n = np.array([-np.sin(b), np.cos(b)]) * 3.0; h = p * .6 + e * .4; cv2.fillPoly(m, [np.int32(np.array([p, h + n, e, h - n]) * 16)], 255, cv2.LINE_AA, 4)
-    return cv2.resize(cv2.GaussianBlur(m, (0, 0), 3.6), (W, Hh), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255
+def shade():
+    """The window light and the shadow of the palm outside it. They lie ON THE PAPER, in page coordinates, and do not move: the camera travels over them."""
+    s = 4; o = 900; h, w = (PH + 2 * o) // s, (PW + 2 * o) // s; m = np.zeros((h, w), np.uint8); r_ = np.random.default_rng(6); y0 = -500
+    while y0 < PH + 300:
+        c0 = np.array([PW + 330 + r_.uniform(-60, 60) + o, y0 + o]) / s
+        for q, (a0, r) in enumerate(((2.30 + r_.uniform(-.08, .08), 1350), (1.80 + r_.uniform(-.06, .06), 1500))):
+            a = a0; prev = c0
+            for i in range(21):
+                u = i / 20; p = c0 + np.array([np.cos(a + .32 * u * u), np.sin(a + .32 * u * u)]) * r / s * u; cv2.line(m, np.int32(prev * 16), np.int32(p * 16), 255, 2, cv2.LINE_AA, 4); prev = p
+                if i > 2:
+                    for sd in (-1, 1): b = a + .3 * u + sd * (.85 - .4 * u); e = p + np.array([np.cos(b), np.sin(b)]) * (150 * (1 - u) ** .6 + 16); n = np.array([-np.sin(b), np.cos(b)]) * 3.0; k = p * .6 + e * .4; cv2.fillPoly(m, [np.int32(np.array([p, k + n, e, k - n]) * 16)], 255, cv2.LINE_AA, 4)
+        y0 += 1500
+    sh = cv2.GaussianBlur(m, (0, 0), 3.6).astype(np.float32) / 255; y, x = np.mgrid[0:h, 0:w].astype(np.float32); x = (x * s - o) / PW; y = (y * s - o) / PH; li = 1.09 - .20 * np.abs(x - .74) - .07 * y
+    return sh, li, np.array([[s, 0, -o], [0, s, -o], [0, 0, 1.]])
+SHADE, LIGHT, UP = shade()
 
 # camera: x, y of the point looked at, page pixels per screen pixel, tilt, turn; smooth curve through the lines
 from numpy import interp
 def keys():
-    K = []; k = 0; mid = lambda i: sum(ROWS[i]) / 2; hold = {}
-    for i, ws in enumerate(F['lines']): t0, t1 = V[k][0] + LEAD, V[k + len(ws) - 1][1] + LEAD; k += len(ws); z = max(F['width'][i] / 870, 1.12); K += [(t0 + .12, mid(i), z * .93, 1), (t1 - .05, mid(i), z, -1)]
-    K[0] = (K[0][0], K[0][1], .72, 4.4); out = [(-1, PW / 2 + 330, K[0][1] + 60, .62, .42, .06)]
-    for j, (t, y, z, sx) in enumerate(K): out.append((t, PW / 2 + 48 * sx, y + 120 * z, z, .36 + .05 * np.sin(j * .7), .028 * np.cos(j * .55)))
+    K = []; k = 0; EX = [np.where(A[a:b].max(0) > .3)[0][[0, -1]] for a, b in ROWS]; mid = lambda i: sum(ROWS[i]) / 2; hold = {}
+    for i, ws in enumerate(F['lines']): t0, t1 = V[k][0] + LEAD, V[k + len(ws) - 1][1] + LEAD; k += len(ws); xc = EX[i].mean(); z = max((EX[i][1] - EX[i][0]) / 880, 1.12); K += [(t0 + .12, mid(i), z * .97, xc + 26), (t1 - .05, mid(i), z, xc - 26)]
+    K[0] = (K[0][0], K[0][1], .72, EX[0][1] - 250); out = [(-1, PW / 2 + 330, K[0][1] + 60, .62, .42, .06)]
+    for j, (t, y, z, sx) in enumerate(K): out.append((t, sx, y + 120 * z, z, .36 + .05 * np.sin(j * .7), .028 * np.cos(j * .55)))
     v = sum(ROWS[-1]) / 2; g = max(i for i, l in enumerate(F['lines']) if l[0][0] == '*'); zm, zz = (ROWS[g][0] + ROWS[-1][1]) / 2, (ROWS[-1][1] - ROWS[g][0]) / 1520; out += [(END + .9, PW / 2, v + 120, 1.32, .12, 0), (END + 3.3, PW / 2, v + 110, 1.27, .10, 0), (END + 5.0, PW / 2, zm, zz, .05, 0), (TOTAL + 1, PW / 2, zm, zz * .985, .04, 0)]
     return np.array(out)
 KEY = keys(); from scipy.interpolate import PchipInterpolator; _P = PchipInterpolator(KEY[:, 0], KEY[:, 1:]); 
@@ -84,7 +89,7 @@ def frame(t):
     if z > 1.5: a, g = (wp(cv2.GaussianBlur(m, (0, 0), z * .33)) for m in (A, G))
     else: a, g = wp(A, fl=cv2.INTER_CUBIC), wp(G)
     a = np.clip(a, 0, 1); tm = wp(T, 1e3); age = t - tm; on = a * np.clip(age / .05 + .5, 0, 1); pap, nx, ny, ed, tone = wp(PAPER, None), wp(NX), wp(NY), wp(EDGE), wp(TONE)
-    yy, xx = np.mgrid[0:Hh, 0:W].astype(np.float32); lx = xx / W - .72; ly = yy / Hh - .08; light = 1.13 - .26 * np.sqrt(lx * lx * .7 + ly * ly); sh = frond(t); light = light * (1 - .24 * sh); warm = np.stack([light, light * (.985 + .005 * sh), light * (.93 + .05 * sh)], -1)
+    yy, xx = np.mgrid[0:Hh, 0:W].astype(np.float32); sh, light = (cv2.warpPerspective(m, P @ UP, (W, Hh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE) for m in (SHADE, LIGHT)); light = light * (1 - .24 * sh); warm = np.stack([light, light * (.985 + .005 * sh), light * (.93 + .05 * sh)], -1)
     col = (LINEN[None, None] * .985 + pap[..., None]) * warm; wet = np.exp(-np.clip(age, 0, 9) / .85) * on
     # a wet stroke darkens the paper round it, then dries a little lighter with a darker rim
     soak = cv2.GaussianBlur(wet, (0, 0), 7 / z) * (1 - on); col *= (1 - .10 * soak)[..., None]; dens = np.clip(.90 + .05 * tone + .09 * ed + .1 * wet, 0, 1); ink = INK[None, None] * (1 + .55 * (1 - wet) * (.5 + .3 * tone))[..., None] * light[..., None]; k = (on * dens * (1 - g))[..., None]; col = col * (1 - k) + ink * k
