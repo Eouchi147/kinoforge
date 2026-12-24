@@ -4,7 +4,7 @@ import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from kit3d import *
 from heavens import *
-SETTINGS = {'samples': 48, 'look': 'AgX - Medium High Contrast', 'exposure': .5, 'max_bounces': 5}; EACH = 10.; STEP = {0: 3, 1: 3, 2: 3, 3: 3, 4: 4, 5: 4, 8: 4}
+SETTINGS = {'samples': 48, 'look': 'AgX - Medium High Contrast', 'exposure': .5, 'max_bounces': 5}; EACH = 10.; STEP = {0: 3, 1: 3, 2: 3, 3: 3, 4: 4, 5: 4, 8: 4, 9: 4, 10: 3}
 def V(on, sky, a, b, lens=(30, 32), hz=(80, 2200, '#5b7596', .9), **k): return dict(on=on, sky=sky, a=a, b=b, lens=lens, hz=hz, k=k)
 MW = (5.229, 5.985, 3.294); WHITE = (60, 1500, '#e6d3b6', .92)
 SHOTS = [
@@ -16,7 +16,10 @@ SHOTS = [
  V('sand', 'gold', ((-9, -8, 1.9), (170, -7, 3.0)), ((-5, -8, 2.0), (170, -7, 3.2)), (52, 64), (40, 420, '#ecd3ae', .94), toward=(1, .22), sun=5, height=.16),
  V('hoof', 'gold', ((-3.0, -11.4, 1.15), (.1, -9.0, .0)), ((-1.7, -11.2, .85), (.15, -9.0, -.05)), (34, 40), WHITE, toward=(1, .25), sun=6, height=.26),
  V('hoof spear', 'gold', ((1.2, -11.5, 1.05), (2.6, -9.3, .05)), ((3.6, -11.4, .95), (2.7, -9.3, .05)), (36, 40), WHITE, toward=(1, .4), sun=5, height=.2),
- V('sand', 'gold', ((0, -9, 2.0), (120, 2, 2.0)), ((-3, -10, 5.5), (110, 6, 5.5)), (32, 28), (60, 1300, '#e9c79d', .92), toward=(1, .30), sun=5.5, height=.14, sunc='#ffa65a')]
+ V('sand', 'gold', ((0, -9, 2.0), (120, 2, 2.0)), ((-3, -10, 5.5), (110, 6, 5.5)), (32, 28), (60, 1300, '#e9c79d', .92), toward=(1, .30), sun=5.5, height=.14, sunc='#ffa65a'),
+ # for The Wells of Badr: down to the sea; the light over the water; the shore left behind
+ V('sand', 'gold', ((-14, -24, 3.2), (16, 40, 1.0)), ((-9, -15, 2.4), (14, 40, 1.2)), (30, 32), (80, 1600, '#e9c79d', .88), toward=(.35, 1), sun=5, height=.2, sunc='#ffb870'),
+ V('sand', 'dusk', ((-2, -5, 1.8), (9, 40, 2.0)), ((-1.4, -3.6, 2.0), (11, 40, 9.5)), (32, 28), toward=(.35, 1), sun=3, height=.07, moon=.8, moonto=(-.6, -.5, -.5))]
 DURATION = EACH * len(SHOTS)
 def lod(n, far, k): u = np.linspace(-1, 1, n); return far * np.sinh(k * u) / math.sinh(k)
 def shore(x, y):  # the beach: under water at y > 0, a wet step, soft sand, low hills far behind

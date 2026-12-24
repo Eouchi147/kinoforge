@@ -274,5 +274,75 @@
 1.4
 ],
 "secs": 11.96
+},
+"2:183": {
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-002183.mp3",
+0,
+16.91
+]
+],
+"starts": [
+1.4
+],
+"secs": 20.16
+},
+"22:39": {
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-022039.mp3",
+0.54,
+12.7
+]
+],
+"starts": [
+1.4
+],
+"secs": 15.41
+},
+"8:11": {
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-008011.mp3",
+0.58,
+30.34
+]
+],
+"starts": [
+1.4
+],
+"secs": 33.01
+},
+"8:17": {
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-008017.mp3",
+0.86,
+25.86
+]
+],
+"starts": [
+1.4
+],
+"secs": 28.25
+},
+"3:123": {
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-003123.mp3",
+0.6,
+15.26
+]
+],
+"starts": [
+1.4
+],
+"secs": 17.91
 }
 }
