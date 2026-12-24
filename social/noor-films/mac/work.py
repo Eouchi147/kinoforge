@@ -15,10 +15,12 @@ keep = f'{R}/parts/{f}'; os.makedirs(keep, exist_ok=True)
 for s in range(a, b + 1):
     ok = f'{keep}/part-{s:02d}.done'
     if os.path.exists(ok): continue
+    if shutil.disk_usage(R).free < 15e9: sys.exit('less than 15 GB free on this disk: stopped, nothing lost')
     t = time.time(); out = f'{R}/out/{f}-{s:02d}'; shutil.rmtree(out, ignore_errors=True)
     with open(f'{keep}/part-{s:02d}.log', 'w') as log: r = subprocess.run([sys.executable, R + '/social/noor-films/long/film.py', 'shoot', f, str(s), '60', '1920', '1080', out], env=env, stdout=log, stderr=subprocess.STDOUT)
     if r.returncode: print(f'part {s} stopped with an error, see its log', flush=True); continue
     for p in sorted(glob.glob(out + '/*.mkv')):
         q = f'{keep}/{f}.{os.path.basename(p)}'; os.replace(p, q)
         if gh and subprocess.run(['gh', 'release', 'upload', 'noor-parts', q, '--clobber', '-R', REPO]).returncode: print('not sent', q, flush=True)
+        elif gh: os.remove(q)  # the release has it; the Mac's disk stays free
     shutil.rmtree(out, ignore_errors=True); open(ok, 'w').write(str(round(time.time() - t))); print(f'part {s} of {f} done in {(time.time() - t) / 60:.1f} min', flush=True)
