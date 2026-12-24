@@ -74,6 +74,10 @@ def units(S):
         n = s['frames']; st = step(s['scene'], s['shot']); k = max(1, math.ceil((n - 1) / (st * 12)))
         for q in range(k): a = q * st * 12; b = min(n - 1, a + st * 12); U.append((s['scene'], i, a, b, math.ceil((b - a) / st) + 1, q))
     return sorted(U, key=lambda x: (x[0], x[1], x[2]))
+def gpu(bpy):  # NOOR_DEVICE=METAL on a Mac: its graphics chip draws and cleans the picture; the runners have none
+    d = os.environ.get('NOOR_DEVICE', 'CPU')
+    if d == 'CPU': return d
+    p = bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type = d; p.get_devices(); on = [setattr(v, 'use', v.type == d) or v.name for v in p.devices if v.type == d]; print('drawing on', on, flush=True); bpy.context.scene.cycles.denoising_use_gpu = True; return 'GPU' if on else 'CPU'
 def shoot(f, shard, of, w, h, out, still=0):
     import bpy, OpenEXR, cv2
     sys.path.insert(0, D3); import between
@@ -83,7 +87,7 @@ def shoot(f, shard, of, w, h, out, still=0):
         if name != scene:
             scene = name; d = os.path.join(D3, name); sys.path.insert(0, d); sp = importlib.util.spec_from_file_location('scene_' + name, d + '/blender.py'); M = importlib.util.module_from_spec(sp); sp.loader.exec_module(M); sys.path.pop(0)
             bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; r = sc.render; X = M.SETTINGS; r.resolution_x, r.resolution_y, r.resolution_percentage, r.fps = w, h, 100, FPS; r.engine = 'CYCLES'; r.use_persistent_data = True
-            c = sc.cycles; c.device = 'CPU'; c.samples = X['samples']; c.use_adaptive_sampling = True; c.adaptive_threshold = .02; c.adaptive_min_samples = 8; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = X.get('max_bounces', 4); c.sample_clamp_indirect = X.get('clamp_indirect', 4); c.use_light_tree = True
+            c = sc.cycles; c.device = gpu(bpy); c.samples = X['samples']; c.use_adaptive_sampling = True; c.adaptive_threshold = .02; c.adaptive_min_samples = 8; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = X.get('max_bounces', 4); c.sample_clamp_indirect = X.get('clamp_indirect', 4); c.use_light_tree = True
             v = sc.view_settings; v.view_transform = 'AgX'; v.look = X['look']; v.exposure = X.get('exposure', 0); sc.view_layers[0].use_pass_z = True; t0 = time.time(); st = M.build(bpy, dict(W=w, H=h, fps=FPS, duration=M.DURATION)); print(name, 'built', round(time.time() - t0), 's', flush=True); I = r.image_settings
         n = S[i]['frames']; cams = {}
         def pose(j): M.shot(st, S[i]['shot'], j / max(1, n - 1)); bpy.context.view_layer.update(); o = sc.camera; return np.array(o.matrix_world), o.data.lens / o.data.sensor_width * w

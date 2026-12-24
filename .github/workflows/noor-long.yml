@@ -1,5 +1,5 @@
 # The long Ramadan films (Blender on free runners, key pictures and the frames between them). Lives on its branch only.
-# Push social/noor-films/long/go.json {"film": "film-cave", "job": "stills" | "film" | "short", "w": 1920, "h": 1080, "shards": 60}. Only some parts again: "only": [1], "also": <earlier run id>.
+# Push social/noor-films/long/go.json {"film": "film-cave", "job": "stills" | "film" | "short", "w": 1920, "h": 1080, "shards": 60}. Only some parts again: "only": [1], "also": <earlier run id>, "mac": true (pieces a Mac has put in the release noor-parts).
 # short: a film for the phone, silent, committed to long/short/done (narrator and sounds go under it in the session, where the locked recordings are). stills: one picture of every shot, committed small to social/noor-films/long/stills/<film>/. film: the whole film, kept in the release noor-long.
 name: noor-long
 on:
@@ -18,6 +18,7 @@ jobs:
           echo "n=$(jq .shards $g)" >> "$GITHUB_OUTPUT"; echo "m=$(jq -c '.only // [range(.shards)]' $g)" >> "$GITHUB_OUTPUT"
   shoot:
     needs: plan
+    if: needs.plan.outputs.m != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     strategy: { fail-fast: false, max-parallel: 17, matrix: { s: '${{ fromJSON(needs.plan.outputs.m) }}' } }
@@ -31,6 +32,7 @@ jobs:
         with: { name: 'p-${{ matrix.s }}', path: out, compression-level: 0, retention-days: 14 }
   keep:
     needs: [plan, shoot]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && (needs.shoot.result == 'success' || needs.shoot.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     env: { GH_TOKEN: '${{ github.token }}', F: '${{ needs.plan.outputs.film }}' }
@@ -38,6 +40,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { pattern: 'p-*', path: parts, merge-multiple: true }
+      - run: mkdir -p parts; if [ "$(jq -r '.mac // false' social/noor-films/long/go.json)" = true ]; then gh release download noor-parts -R ${{ github.repository }} -p "$F.*.mkv" -D mac; for p in mac/*.mkv; do q=$(basename $p); cp -n $p parts/${q#$F.}; done; fi  # "mac": pieces drawn by social/noor-films/mac/work.py
       - run: a=$(jq -r '.also // empty' social/noor-films/long/go.json); [ -z "$a" ] || { gh run download "$a" -R ${{ github.repository }} -p 'p-*' -D more && cp -rn more/p-*/. parts/; }; ls parts | head  # "also": an earlier run whose finished parts are used again
       - run: bash social/noor-films/setup.sh numpy opencv-python-headless
       - if: needs.plan.outputs.job == 'stills'
