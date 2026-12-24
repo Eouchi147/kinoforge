@@ -29,13 +29,13 @@ SHOTS = [
  V('in things', 'dusk', ((-.25, .75, .52), (.40, 1.9, .06)), ((.05, .65, .46), (.44, 1.9, .10)), (34, 38), lamp=60, toward=(0, 1), milky=CV.SKYIN),
  V('in', 'night', ((.10, -1.2, .75), (.05, 4, .95)), ((.06, -.9, .77), (.05, 4, .98)), (24, 24), lamp=13, toward=(0, 1), beam=60, milky=CV.SKYIN),
  V('in town', 'night', ((.05, 1.5, .62), (-.1, 6, .60)), ((.02, 3.1, .75), (-.15, 7, .5)), (26, 30), lamp=5, toward=(0, 1), milky=CV.SKYIN),
- V('in', 'night', ((-.50, 1.55, .32), (-.70, 2.5, .01)), ((-.62, 1.95, .22), (-.70, 2.5, .015)), (44, 52), lamp=10, toward=(0, 1), milky=CV.SKYIN),
+ V('in', 'night', ((-.50, 1.55, .32), (-.70, 2.5, .01)), ((-.62, 1.95, .22), (-.70, 2.5, .015)), (44, 52), lamp=6, toward=(0, 1), milky=CV.SKYIN),
  V('in', 'dawn', ((.03, .4, .80), (.05, 4, 1.0)), ((.10, -1.3, .74), (.05, 4, .96)), (25, 24), toward=(.3, 1), beam=20, milky=CV.SKYIN),
  V('in bare', 'cloud', ((.10, -1.2, .75), (.05, 4, .95)), ((.08, -1.0, .75), (.05, 4, .95)), (24, 24), toward=(0, 1), milky=CV.SKYIN),
  V('in bare sweep', 'day', ((-.05, -.4, 1.15), (-.1, 2.6, .0)), ((-.0, -.35, 1.12), (-.1, 2.6, .0)), (26, 26), toward=(0, 1), milky=CV.SKYIN),
  V('in bare', 'dawn', ((.10, -1.6, .7), (.05, 4, .85)), ((.0, 2.7, .95), (.05, 9, 1.2)), (24, 26), toward=(.3, 1), beam=10, milky=CV.SKYIN),
  V('in', 'night', ((.12, -.9, .72), (-.2, 3, .55)), ((-.25, .5, .5), (-.6, 2.7, .16)), (26, 32), lamp=13, toward=(0, 1), milky=CV.SKYIN),
- V('in grow', 'night', ((-.45, 1.3, .42), (-.70, 2.5, .05)), ((-.66, 2.05, .20), (-.70, 2.5, .03)), (36, 48), lamp=8, toward=(0, 1), milky=CV.SKYIN),
+ V('in grow', 'night', ((-.45, 1.3, .42), (-.70, 2.5, .05)), ((-.66, 2.05, .20), (-.70, 2.5, .03)), (36, 48), lamp=5, toward=(0, 1), milky=CV.SKYIN),
  # only stone and light
  V('in stone', 'night', ((-.1, 1.2, .9), (-1.4, 2.2, .95)), ((-.25, 1.25, .92), (-1.4, 2.15, .97)), (34, 36), toward=(0, 1), breath=.5),
  V('in stone', 'night', ((-.25, 1.25, .92), (-1.4, 2.15, .97)), ((-.55, 1.4, .95), (-1.4, 2.1, 1.0)), (36, 42), toward=(0, 1), breath=1.),
@@ -55,7 +55,7 @@ def build(bpy, ctx):
             k = z - b > .22; print('land', o.name, N, 'worn', int(k.sum()), round(float((z - b).max()), 2)); z = np.where(k, b + .22 + .2 * (z - b - .22), z); v[:, 2] = z; me.vertices.foreach_set('co', v.reshape(-1)); me.update()
     for o in S['stars'].children: o.hide_render = True
     H = Heavens(K, 3000.); P = bpy.data.objects; rock = [m for m in bpy.data.materials if m.get('haze')]; W3 = S['W3']; clay = tile(K, 'hclay', 'clay_plaster', .35, '#cda27a', bump=1.5); lm = K.mat('hl', '#ffab4d', 1, emit=18)
-    S['fl'].hide_render = True; S = dict(S, fl=K.lathe('flame2', [(.0001, 0), (.0078, .008), (.0094, .018), (.0066, .034), (.0026, .050), (0, .060)], K.mat('flame2', '#ff9d3c', 1, emit=26), 32, loc=(-.72, 2.5, S['fl'].location.z - .028)))  # a small pointed flame
+    S['fl'].name = 'oldfl'; S['fl'].hide_render = True; S = dict(S, fl=K.lathe('flame2', [(.0001, 0), (.0078, .008), (.0094, .018), (.0066, .034), (.0026, .050), (0, .060)], K.mat('flame2', '#ff9d3c', 1, emit=26), 32, loc=(-.628, 2.5, S['fl'].location.z - .014)))  # a small pointed flame
     x, y, _ = W3(3.9, 43.2, 0); z = S['H'](x, y); yaw = math.atan2(S['side'][1], S['side'][0]); hs = [K.box('hb', (.62, .55, .34), clay, .012, loc=(x, y, z + .13), rot=(0, 0, yaw)), K.box('hw', (.05, .012, .06), lm, 0, loc=tuple(np.array(W3(3.75, 43.485, 0))[:2]) + (z + .2,), rot=(0, 0, yaw)), K.point(tuple(np.array(W3(3.75, 43.6, 0))[:2]) + (z + .18,), .5, '#ffab57', .02)]
     things = [o for o in P if any(o.name.startswith(k) for k in ('jar', 'bowl', 'bread', 'foodbag', 'mat', 'oil', 'flame', 'dust'))]; tl = [K.add('tl', bpy.data.meshes['s'] if 's' in bpy.data.meshes else None, lm)] ; K.D.objects.remove(tl[0]); r = np.random.default_rng(8); town = []
     for i in range(150): a, b = r.normal(0, 1, 2); o = K.lathe('tw', [(0, -.28), (.28, 0), (0, .28)], lm, 8, loc=(-60 + a * 44 + 12 * math.sin(b * 9), 690, IN - 92 + b * 4.5)); town.append(o)
