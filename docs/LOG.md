@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, You Asked: pictures of "Not even water?" ready (`social/noor-montage/fast.py`, 63 s, all cut paper, verse 2:183 recited alone); `talk.py` now times any film of this series. Waits for the voice tonight. Free.
 - Noor, Real Life: when a lamp comes on the phone is gone from the bed ("put it in another room"), loose plants stand in clay pots; seconds 2.5 to 14 filmed again. Little Lantern: words moved clear of the horse. `kit3d.prop` takes one piece of a set (`name:a`). Free.
 - Noor, Myth or Truth: the quiz page takes one story file per film (`noor-films/stories/<film>.js`); the moon god film is the first, 78 s, 41:37 recited from the reader's own pause (8.35 s); the black box film renders as before. Free.
 - Noor, You Asked: `noor-montage/white.py`, the two white sheets, 75 s, every object cut from paper (museum pieces found for it carried an internment camp and the Civil War, so none is used). Two lines corrected before recording (`noor-voices/NEXT.md`): 1.7 million pilgrims in 2026, "one of the biggest gatherings". Free.
