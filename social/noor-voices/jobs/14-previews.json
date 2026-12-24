@@ -1,0 +1,73 @@
+{
+ "texts": {
+  "asked-five-00": {
+   "text": "Why do Muslims pray five times a day? Isn't once enough?",
+   "lang": "en"
+  },
+  "asked-five-01": {
+   "text": "Short answer: because we forget. We forget God before lunch.",
+   "lang": "en"
+  },
+  "asked-five-02": {
+   "text": "So the day has five stops. Dawn. Noon. Afternoon. Sunset. Night.",
+   "lang": "en"
+  },
+  "asked-five-03": {
+   "text": "And now, the surprise. It was not always five. First, it was fifty.",
+   "lang": "en"
+  },
+  "story-elephant-00": {
+   "text": "An army is coming to destroy the house of God. And in front of the army walks an elephant.",
+   "lang": "en"
+  },
+  "story-elephant-01": {
+   "text": "The people of Makkah have never seen one. They have no army. No walls.",
+   "lang": "en"
+  },
+  "story-elephant-02": {
+   "text": "Then the sky went dark. Not clouds. Birds.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "a": {
+   "narrator": "a"
+  },
+  "d": {
+   "narrator": "d"
+  },
+  "f": {
+   "narrator": "f"
+  }
+ },
+ "do": [
+  [
+   "d",
+   "asked-five-00"
+  ],
+  [
+   "d",
+   "asked-five-01"
+  ],
+  [
+   "d",
+   "asked-five-02"
+  ],
+  [
+   "d",
+   "asked-five-03"
+  ],
+  [
+   "f",
+   "story-elephant-00"
+  ],
+  [
+   "f",
+   "story-elephant-01"
+  ],
+  [
+   "f",
+   "story-elephant-02"
+  ]
+ ]
+}
