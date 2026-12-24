@@ -1,0 +1,2531 @@
+{
+"film": "film-decree",
+"fps": 24,
+"frames": 16790,
+"fade": 24,
+"shots": [
+{
+"line": "How long is a life",
+"set": "noclock",
+"scene": "d_things",
+"shot": 0,
+"at": 0.0,
+"first": 0,
+"frames": 277
+},
+{
+"line": "In those months",
+"set": "walk",
+"scene": "d_things",
+"shot": 1,
+"at": 11.027999999999999,
+"first": 253,
+"frames": 106
+},
+{
+"line": "You work, you worry",
+"set": "stick",
+"scene": "d_things",
+"shot": 2,
+"at": 14.444999999999999,
+"first": 335,
+"frames": 101
+},
+{
+"line": "And one day",
+"set": "stick",
+"scene": "d_things",
+"shot": 3,
+"at": 17.668999999999997,
+"first": 412,
+"frames": 102
+},
+{
+"line": "Now I am going",
+"set": "sky",
+"scene": "above",
+"shot": 0,
+"at": 20.910999999999998,
+"first": 490,
+"frames": 220
+},
+{
+"line": "And that night is",
+"set": "sky",
+"scene": "above",
+"shot": 1,
+"at": 29.099,
+"first": 686,
+"frames": 167
+},
+{
+"line": "@verse 97:1-5",
+"set": "sky2",
+"scene": "b_city",
+"shot": 7,
+"at": 35.026,
+"first": 829,
+"frames": 984
+},
+{
+"line": "This night comes",
+"set": "sleep",
+"scene": "b_city",
+"shot": 8,
+"at": 75.056,
+"first": 1789,
+"frames": 216
+},
+{
+"line": "What happens in",
+"set": "sleep",
+"scene": "b_city",
+"shot": 12,
+"at": 83.049,
+"first": 1981,
+"frames": 90
+},
+{
+"line": "The angels come",
+"set": "fall",
+"scene": "r_town",
+"shot": 14,
+"at": 85.77400000000002,
+"first": 2047,
+"frames": 110
+},
+{
+"line": "And with them",
+"set": "cave",
+"scene": "hira",
+"shot": 4,
+"at": 89.35900000000002,
+"first": 2133,
+"frames": 172
+},
+{
+"line": "And everything for",
+"set": "fall",
+"scene": "r_town",
+"shot": 9,
+"at": 95.54200000000003,
+"first": 2281,
+"frames": 95
+},
+{
+"line": "Who will be born",
+"set": "cradle",
+"scene": "house",
+"shot": 24,
+"at": 98.52000000000002,
+"first": 2352,
+"frames": 80
+},
+{
+"line": "What you will be",
+"set": "bread",
+"scene": "b_things",
+"shot": 28,
+"at": 100.82200000000003,
+"first": 2408,
+"frames": 133
+},
+{
+"line": "And all that time",
+"set": "fall",
+"scene": "r_town",
+"shot": 13,
+"at": 105.39400000000003,
+"first": 2517,
+"frames": 140
+},
+{
+"line": "until the first",
+"set": "line",
+"scene": "b_plain",
+"shot": 17,
+"at": 110.21400000000003,
+"first": 2633,
+"frames": 90
+},
+{
+"line": "But why this",
+"set": "cave",
+"scene": "hira",
+"shot": 11,
+"at": 112.97500000000004,
+"first": 2699,
+"frames": 181
+},
+{
+"line": "You have heard",
+"set": "road",
+"scene": "desert",
+"shot": 3,
+"at": 119.50900000000004,
+"first": 2856,
+"frames": 136
+},
+{
+"line": "Tonight's story",
+"set": "write",
+"scene": "d_things",
+"shot": 4,
+"at": 124.18200000000004,
+"first": 2968,
+"frames": 252
+},
+{
+"line": "It did not come",
+"set": "rain",
+"scene": "b_plain",
+"shot": 9,
+"at": 133.65600000000003,
+"first": 3196,
+"frames": 146
+},
+{
+"line": "A line, when",
+"set": "rain",
+"scene": "b_plain",
+"shot": 11,
+"at": 138.76900000000003,
+"first": 3318,
+"frames": 163
+},
+{
+"line": "Sometimes it came",
+"set": "cloak",
+"scene": "r_rooms",
+"shot": 18,
+"at": 144.52300000000002,
+"first": 3457,
+"frames": 165
+},
+{
+"line": "One day he was",
+"set": "carpet",
+"scene": "makkah",
+"shot": 7,
+"at": 150.40800000000002,
+"first": 3598,
+"frames": 169
+},
+{
+"line": "And a blind man",
+"set": "cane",
+"scene": "d_things",
+"shot": 33,
+"at": 156.442,
+"first": 3743,
+"frames": 141
+},
+{
+"line": "And he said it",
+"set": "cane",
+"scene": "d_things",
+"shot": 34,
+"at": 161.34,
+"first": 3860,
+"frames": 109
+},
+{
+"line": "He was in the middle",
+"set": "carpet",
+"scene": "makkah",
+"shot": 8,
+"at": 164.886,
+"first": 3945,
+"frames": 164
+},
+{
+"line": "But God saw",
+"set": "light",
+"scene": "r_rooms",
+"shot": 4,
+"at": 170.69,
+"first": 4085,
+"frames": 111
+},
+{
+"line": "@verse 80:1-4",
+"set": "light",
+"scene": "r_rooms",
+"shot": 4,
+"at": 174.32999999999998,
+"first": 4172,
+"frames": 621
+},
+{
+"line": "He could have",
+"set": "light",
+"scene": "r_rooms",
+"shot": 7,
+"at": 199.20999999999998,
+"first": 4769,
+"frames": 99
+},
+{
+"line": "But he read them",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 202.313,
+"first": 4844,
+"frames": 227
+},
+{
+"line": "If you ever wonder",
+"set": "write",
+"scene": "d_things",
+"shot": 5,
+"at": 210.78899999999996,
+"first": 5047,
+"frames": 164
+},
+{
+"line": "Whenever something",
+"set": "write2",
+"scene": "d_things",
+"shot": 6,
+"at": 216.61099999999996,
+"first": 5187,
+"frames": 121
+},
+{
+"line": "So they wrote",
+"set": "write2",
+"scene": "d_things",
+"shot": 5,
+"at": 220.65599999999998,
+"first": 5284,
+"frames": 172
+},
+{
+"line": "But mostly",
+"set": "lamp",
+"scene": "house",
+"shot": 15,
+"at": 226.83899999999997,
+"first": 5432,
+"frames": 135
+},
+{
+"line": "They said it while",
+"set": "field",
+"scene": "r_palms",
+"shot": 1,
+"at": 231.46999999999997,
+"first": 5543,
+"frames": 63
+},
+{
+"line": "They said it to",
+"set": "room",
+"scene": "r_rooms",
+"shot": 11,
+"at": 233.10299999999998,
+"first": 5582,
+"frames": 187
+},
+{
+"line": "One evening",
+"set": "mat",
+"scene": "d_things",
+"shot": 29,
+"at": 239.88699999999997,
+"first": 5745,
+"frames": 130
+},
+{
+"line": "Read to you",
+"set": "mat",
+"scene": "d_things",
+"shot": 30,
+"at": 244.28799999999998,
+"first": 5851,
+"frames": 185
+},
+{
+"line": "So he read",
+"set": "mat",
+"scene": "d_things",
+"shot": 31,
+"at": 251.01499999999996,
+"first": 6012,
+"frames": 140
+},
+{
+"line": "He looked up",
+"set": "mat2",
+"scene": "d_things",
+"shot": 32,
+"at": 255.81399999999996,
+"first": 6128,
+"frames": 134
+},
+{
+"line": "If it makes you",
+"set": "mat2",
+"scene": "d_things",
+"shot": 31,
+"at": 260.40599999999995,
+"first": 6238,
+"frames": 159
+},
+{
+"line": "Every Ramadan",
+"set": "lamps",
+"scene": "objects",
+"shot": 11,
+"at": 266.0609999999999,
+"first": 6373,
+"frames": 154
+},
+{
+"line": "Everything that had",
+"set": "write2",
+"scene": "d_things",
+"shot": 4,
+"at": 271.4669999999999,
+"first": 6503,
+"frames": 170
+},
+{
+"line": "And then, one year",
+"set": "two",
+"scene": "r_rooms",
+"shot": 0,
+"at": 277.5449999999999,
+"first": 6649,
+"frames": 147
+},
+{
+"line": "He told only",
+"set": "two",
+"scene": "r_rooms",
+"shot": 1,
+"at": 282.6789999999999,
+"first": 6772,
+"frames": 190
+},
+{
+"line": "A few months",
+"set": "quiet",
+"scene": "r_town",
+"shot": 10,
+"at": 289.56299999999993,
+"first": 6938,
+"frames": 132
+},
+{
+"line": "Then his oldest",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 10,
+"at": 294.06899999999996,
+"first": 7046,
+"frames": 182
+},
+{
+"line": "If you worship God",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 9,
+"at": 300.662,
+"first": 7204,
+"frames": 142
+},
+{
+"line": "The messenger was",
+"set": "light",
+"scene": "r_rooms",
+"shot": 16,
+"at": 305.58899999999994,
+"first": 7322,
+"frames": 228
+},
+{
+"line": "A year later",
+"set": "iron",
+"scene": "b_things",
+"shot": 11,
+"at": 314.07399999999996,
+"first": 7526,
+"frames": 161
+},
+{
+"line": "And someone is",
+"set": "rows",
+"scene": "r_palms",
+"shot": 16,
+"at": 319.7729999999999,
+"first": 7663,
+"frames": 143
+},
+{
+"line": "They call for",
+"set": "satchel",
+"scene": "d_things",
+"shot": 10,
+"at": 324.7519999999999,
+"first": 7782,
+"frames": 222
+},
+{
+"line": "And he said later",
+"set": "heavy",
+"scene": "hira",
+"shot": 8,
+"at": 332.9809999999999,
+"first": 7980,
+"frames": 162
+},
+{
+"line": "He knows the whole",
+"set": "satchel",
+"scene": "d_things",
+"shot": 35,
+"at": 338.76199999999983,
+"first": 8118,
+"frames": 202
+},
+{
+"line": "He goes from door",
+"set": "doors",
+"scene": "r_town",
+"shot": 12,
+"at": 346.1539999999998,
+"first": 8296,
+"frames": 132
+},
+{
+"line": "Palm ribs",
+"set": "cloth",
+"scene": "d_things",
+"shot": 7,
+"at": 350.6599999999998,
+"first": 8404,
+"frames": 151
+},
+{
+"line": "Near the end",
+"set": "gap",
+"scene": "d_things",
+"shot": 8,
+"at": 355.97399999999976,
+"first": 8531,
+"frames": 200
+},
+{
+"line": "And he finds",
+"set": "gap",
+"scene": "d_things",
+"shot": 9,
+"at": 363.30599999999976,
+"first": 8707,
+"frames": 102
+},
+{
+"line": "@verse 9:128",
+"set": "gap",
+"scene": "d_things",
+"shot": 9,
+"at": 366.52699999999976,
+"first": 8785,
+"frames": 610
+},
+{
+"line": "There has come",
+"set": "cloth",
+"scene": "d_things",
+"shot": 36,
+"at": 390.9469999999997,
+"first": 9371,
+"frames": 184
+},
+{
+"line": "When it was",
+"set": "chest",
+"scene": "d_things",
+"shot": 12,
+"at": 397.61699999999973,
+"first": 9531,
+"frames": 148
+},
+{
+"line": "And then with",
+"set": "chest",
+"scene": "d_things",
+"shot": 11,
+"at": 402.7929999999997,
+"first": 9655,
+"frames": 112
+},
+{
+"line": "Years later",
+"set": "roads",
+"scene": "desert",
+"shot": 6,
+"at": 406.4739999999997,
+"first": 9743,
+"frames": 158
+},
+{
+"line": "So they take",
+"set": "five",
+"scene": "d_things",
+"shot": 13,
+"at": 412.0469999999997,
+"first": 9877,
+"frames": 90
+},
+{
+"line": "and send one",
+"set": "five",
+"scene": "d_things",
+"shot": 37,
+"at": 414.80999999999966,
+"first": 9943,
+"frames": 207
+},
+{
+"line": "In a library",
+"set": "leaves",
+"scene": "d_things",
+"shot": 14,
+"at": 422.4269999999996,
+"first": 10126,
+"frames": 173
+},
+{
+"line": "Then scientists",
+"set": "leaves",
+"scene": "d_things",
+"shot": 15,
+"at": 428.62799999999964,
+"first": 10275,
+"frames": 210
+},
+{
+"line": "You can open",
+"set": "leaves",
+"scene": "d_things",
+"shot": 14,
+"at": 436.3729999999997,
+"first": 10461,
+"frames": 239
+},
+{
+"line": "But books burn",
+"set": "wash",
+"scene": "d_things",
+"shot": 16,
+"at": 445.3129999999997,
+"first": 10676,
+"frames": 168
+},
+{
+"line": "A teacher says",
+"set": "wash",
+"scene": "d_things",
+"shot": 38,
+"at": 451.3129999999997,
+"first": 10820,
+"frames": 183
+},
+{
+"line": "That child becomes",
+"set": "wash2",
+"scene": "d_things",
+"shot": 17,
+"at": 457.9749999999997,
+"first": 10979,
+"frames": 115
+},
+{
+"line": "From that mosque",
+"set": "tree",
+"scene": "r_palms",
+"shot": 11,
+"at": 461.7629999999997,
+"first": 11070,
+"frames": 154
+},
+{
+"line": "Let me tell",
+"set": "bound",
+"scene": "d_things",
+"shot": 43,
+"at": 467.1719999999997,
+"first": 11200,
+"frames": 182
+},
+{
+"line": "Then an army",
+"set": "hold",
+"scene": "d_things",
+"shot": 18,
+"at": 473.74999999999966,
+"first": 11358,
+"frames": 200
+},
+{
+"line": "They took his name",
+"set": "hold",
+"scene": "d_things",
+"shot": 19,
+"at": 481.06299999999965,
+"first": 11534,
+"frames": 146
+},
+{
+"line": "And then, one day",
+"set": "desk",
+"scene": "d_things",
+"shot": 20,
+"at": 486.15499999999963,
+"first": 11656,
+"frames": 203
+},
+{
+"line": "He took the pen",
+"set": "desk",
+"scene": "d_things",
+"shot": 21,
+"at": 493.6149999999996,
+"first": 11835,
+"frames": 103
+},
+{
+"line": "He began with",
+"set": "desk",
+"scene": "d_things",
+"shot": 20,
+"at": 496.9279999999996,
+"first": 11914,
+"frames": 111
+},
+{
+"line": "@verse 67:1",
+"set": "desk",
+"scene": "d_things",
+"shot": 21,
+"at": 500.55699999999956,
+"first": 12001,
+"frames": 351
+},
+{
+"line": "Blessed is",
+"set": "desk",
+"scene": "d_things",
+"shot": 20,
+"at": 514.1569999999996,
+"first": 12328,
+"frames": 197
+},
+{
+"line": "You can see",
+"set": "leaves",
+"scene": "d_things",
+"shot": 15,
+"at": 521.3609999999996,
+"first": 12501,
+"frames": 157
+},
+{
+"line": "@verse 15:9",
+"set": "sky",
+"scene": "above",
+"shot": 4,
+"at": 526.9319999999997,
+"first": 12634,
+"frames": 411
+},
+{
+"line": "So, which night",
+"set": "ten",
+"scene": "d_things",
+"shot": 22,
+"at": 543.0419999999997,
+"first": 13021,
+"frames": 96
+},
+{
+"line": "He came out",
+"set": "mosque2",
+"scene": "r_palms",
+"shot": 12,
+"at": 546.0599999999997,
+"first": 13093,
+"frames": 131
+},
+{
+"line": "And the knowledge",
+"set": "ten",
+"scene": "d_things",
+"shot": 39,
+"at": 550.5029999999997,
+"first": 13200,
+"frames": 124
+},
+{
+"line": "Remember that",
+"set": "ten",
+"scene": "d_things",
+"shot": 40,
+"at": 554.6469999999997,
+"first": 13300,
+"frames": 122
+},
+{
+"line": "But he said",
+"set": "ten2",
+"scene": "d_things",
+"shot": 23,
+"at": 558.7369999999997,
+"first": 13398,
+"frames": 188
+},
+{
+"line": "One year he saw",
+"set": "mud",
+"scene": "d_things",
+"shot": 25,
+"at": 565.5949999999998,
+"first": 13562,
+"frames": 120
+},
+{
+"line": "And on the twenty",
+"set": "mud",
+"scene": "d_things",
+"shot": 26,
+"at": 569.5979999999998,
+"first": 13658,
+"frames": 193
+},
+{
+"line": "One of his",
+"set": "ten2",
+"scene": "d_things",
+"shot": 41,
+"at": 576.6399999999999,
+"first": 13827,
+"frames": 130
+},
+{
+"line": "So nobody can",
+"set": "phone",
+"scene": "b_today",
+"shot": 5,
+"at": 581.0619999999999,
+"first": 13933,
+"frames": 193
+},
+{
+"line": "Why hide it",
+"set": "ten3",
+"scene": "d_things",
+"shot": 24,
+"at": 588.093,
+"first": 14102,
+"frames": 198
+},
+{
+"line": "When those ten",
+"set": "room",
+"scene": "r_rooms",
+"shot": 2,
+"at": 595.3489999999999,
+"first": 14276,
+"frames": 105
+},
+{
+"line": "He woke up",
+"set": "room",
+"scene": "r_rooms",
+"shot": 13,
+"at": 598.704,
+"first": 14357,
+"frames": 125
+},
+{
+"line": "And his wife",
+"set": "room",
+"scene": "r_rooms",
+"shot": 9,
+"at": 602.919,
+"first": 14458,
+"frames": 179
+},
+{
+"line": "One night, worth",
+"set": "sky",
+"scene": "above",
+"shot": 2,
+"at": 609.369,
+"first": 14613,
+"frames": 178
+},
+{
+"line": "He taught her",
+"set": "mat",
+"scene": "d_things",
+"shot": 30,
+"at": 615.801,
+"first": 14767,
+"frames": 86
+},
+{
+"line": "O God, You are",
+"set": "mat",
+"scene": "d_things",
+"shot": 31,
+"at": 618.3620000000001,
+"first": 14829,
+"frames": 173
+},
+{
+"line": "That is all",
+"set": "mat",
+"scene": "d_things",
+"shot": 32,
+"at": 624.5820000000001,
+"first": 14978,
+"frames": 231
+},
+{
+"line": "Maybe you did",
+"set": "today",
+"scene": "b_today",
+"shot": 0,
+"at": 633.2030000000001,
+"first": 15185,
+"frames": 241
+},
+{
+"line": "It is not too",
+"set": "ten3",
+"scene": "d_things",
+"shot": 42,
+"at": 642.2490000000001,
+"first": 15402,
+"frames": 221
+},
+{
+"line": "You don't need",
+"set": "tap",
+"scene": "d_today",
+"shot": 0,
+"at": 650.4780000000002,
+"first": 15599,
+"frames": 146
+},
+{
+"line": "Read one page",
+"set": "page",
+"scene": "d_today",
+"shot": 1,
+"at": 655.5490000000002,
+"first": 15721,
+"frames": 118
+},
+{
+"line": "Give something",
+"set": "coin",
+"scene": "d_things",
+"shot": 28,
+"at": 659.4420000000002,
+"first": 15815,
+"frames": 135
+},
+{
+"line": "If you are a mother",
+"set": "cradle",
+"scene": "house",
+"shot": 24,
+"at": 664.0660000000003,
+"first": 15926,
+"frames": 127
+},
+{
+"line": "If you are at work",
+"set": "cab",
+"scene": "d_today",
+"shot": 2,
+"at": 668.3630000000003,
+"first": 16029,
+"frames": 76
+},
+{
+"line": "If you can't",
+"set": "corridor",
+"scene": "d_today",
+"shot": 3,
+"at": 670.5600000000003,
+"first": 16081,
+"frames": 117
+},
+{
+"line": "And forgive",
+"set": "phone",
+"scene": "b_today",
+"shot": 5,
+"at": 674.3990000000003,
+"first": 16174,
+"frames": 196
+},
+{
+"line": "Somewhere tonight",
+"set": "window",
+"scene": "d_today",
+"shot": 4,
+"at": 681.6030000000004,
+"first": 16346,
+"frames": 125
+},
+{
+"line": "And the angels",
+"set": "fall",
+"scene": "r_town",
+"shot": 15,
+"at": 685.7950000000004,
+"first": 16447,
+"frames": 109
+},
+{
+"line": "It could be",
+"set": "dawn",
+"scene": "above",
+"shot": 3,
+"at": 689.3410000000005,
+"first": 16532,
+"frames": 55
+},
+{
+"line": "Peace. Until",
+"set": "dawn",
+"scene": "above",
+"shot": 6,
+"at": 690.6440000000005,
+"first": 16563,
+"frames": 227
+}
+],
+"words": [
+{
+"kind": "chapter",
+"text": "Eighty three years",
+"sub": "",
+"at": 0.0,
+"secs": 3.5
+},
+{
+"kind": "line",
+"text": "How long is a life?",
+"sub": "كم يبلغ العمر؟",
+"at": 3.5,
+"secs": 1.638
+},
+{
+"kind": "line",
+"text": "If things go well, maybe eighty three years.",
+"sub": "إن طال، فربما ثلاث وثمانون سنة.",
+"at": 5.138,
+"secs": 3.307
+},
+{
+"kind": "line",
+"text": "About a thousand months.",
+"sub": "نحو ألف شهر.",
+"at": 8.445,
+"secs": 1.883
+},
+{
+"kind": "line",
+"text": "In those months you learn to walk, and you fall in love.",
+"sub": "فيها تتعلّم المشي، وتحبّ،",
+"at": 11.028,
+"secs": 3.417
+},
+{
+"kind": "line",
+"text": "You work, you worry, you bury people.",
+"sub": "وتعمل، وتقلق، وتدفن أحباءك.",
+"at": 14.445,
+"secs": 3.224
+},
+{
+"kind": "line",
+"text": "And one day, it is finished.",
+"sub": "ثم ذات يوم، ينتهي كل شيء.",
+"at": 17.669,
+"secs": 2.542
+},
+{
+"kind": "line",
+"text": "Now I am going to tell you about one night.",
+"sub": "والآن سأحدّثك عن ليلة واحدة.",
+"at": 20.911,
+"secs": 3.062
+},
+{
+"kind": "line",
+"text": "It begins at sunset, and it ends at dawn.",
+"sub": "تبدأ عند الغروب، وتنتهي عند الفجر.",
+"at": 23.973,
+"secs": 2.742
+},
+{
+"kind": "line",
+"text": "Maybe ten hours.",
+"sub": "نحو عشر ساعات.",
+"at": 26.715,
+"secs": 1.684
+},
+{
+"kind": "line",
+"text": "And that night is better than a thousand months.",
+"sub": "وهذه الليلة خير من ألف شهر.",
+"at": 29.099,
+"secs": 3.062
+},
+{
+"kind": "line",
+"text": "Not as good. Better.",
+"sub": "ليست مثلها، بل خير منها.",
+"at": 32.161,
+"secs": 2.165
+},
+{
+"kind": "verse",
+"text": "@verse 97:1-5",
+"sub": "97:1-5",
+"at": 35.026,
+"secs": 39.33,
+"starts": [
+1.4,
+10.12,
+16.24,
+21.94,
+32.97
+]
+},
+{
+"kind": "line",
+"text": "This night comes every year.",
+"sub": "هذه الليلة تأتي كل عام.",
+"at": 75.056,
+"secs": 2.266
+},
+{
+"kind": "line",
+"text": "It could be tonight.",
+"sub": "وقد تكون الليلة.",
+"at": 77.322,
+"secs": 1.527
+},
+{
+"kind": "chapter",
+"text": "What comes down",
+"sub": "",
+"at": 79.549,
+"secs": 3.5
+},
+{
+"kind": "line",
+"text": "What happens in that night?",
+"sub": "ماذا يحدث في تلك الليلة؟",
+"at": 83.049,
+"secs": 2.025
+},
+{
+"kind": "line",
+"text": "The angels come down.",
+"sub": "تتنزّل الملائكة.",
+"at": 85.774,
+"secs": 1.575
+},
+{
+"kind": "line",
+"text": "Wave after wave of them.",
+"sub": "أفواجًا أفواجًا.",
+"at": 87.349,
+"secs": 2.01
+},
+{
+"kind": "line",
+"text": "And with them, the greatest of them, Gabriel.",
+"sub": "ومعهم الروح، جبريل.",
+"at": 89.359,
+"secs": 3.244
+},
+{
+"kind": "line",
+"text": "The one who came to the cave.",
+"sub": "الذي جاء إلى الغار.",
+"at": 92.603,
+"secs": 2.239
+},
+{
+"kind": "line",
+"text": "And everything for the year ahead is made clear.",
+"sub": "وفيها يُفرق كل أمر حكيم.",
+"at": 95.542,
+"secs": 2.978
+},
+{
+"kind": "line",
+"text": "Who will be born. Who will die.",
+"sub": "من يولد، ومن يموت.",
+"at": 98.52,
+"secs": 2.302
+},
+{
+"kind": "line",
+"text": "What you will be given.",
+"sub": "وما يُكتب لك من رزق.",
+"at": 100.822,
+"secs": 1.612
+},
+{
+"kind": "line",
+"text": "It is a night when things are written.",
+"sub": "ليلة تُكتب فيها الأقدار.",
+"at": 102.434,
+"secs": 2.26
+},
+{
+"kind": "line",
+"text": "And all that time, there is peace.",
+"sub": "وهي في كل ذلك سلام.",
+"at": 105.394,
+"secs": 2.622
+},
+{
+"kind": "line",
+"text": "Not a little. The whole night is peace,",
+"sub": "الليلة كلها سلام",
+"at": 108.016,
+"secs": 2.198
+},
+{
+"kind": "line",
+"text": "until the first light.",
+"sub": "حتى مطلع الفجر.",
+"at": 110.214,
+"secs": 2.061
+},
+{
+"kind": "line",
+"text": "But why this night?",
+"sub": "لكن لماذا هذه الليلة؟",
+"at": 112.975,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Because of what came down on it, the very first time.",
+"sub": "بسبب ما نزل فيها أول مرة.",
+"at": 114.195,
+"secs": 3.37
+},
+{
+"kind": "line",
+"text": "The Qur'an.",
+"sub": "القرآن.",
+"at": 117.565,
+"secs": 1.244
+},
+{
+"kind": "line",
+"text": "You have heard about the cave.",
+"sub": "لقد سمعت قصة الغار.",
+"at": 119.509,
+"secs": 1.931
+},
+{
+"kind": "line",
+"text": "You know about the road, and the wells.",
+"sub": "وتعرف قصة الهجرة، وبدر.",
+"at": 121.44,
+"secs": 2.742
+},
+{
+"kind": "line",
+"text": "Tonight's story is about the words themselves.",
+"sub": "وقصة الليلة عن الكلمات نفسها.",
+"at": 124.182,
+"secs": 2.868
+},
+{
+"kind": "line",
+"text": "How did they get from that mountain to you?",
+"sub": "كيف وصلت من ذلك الجبل إليك؟",
+"at": 127.05,
+"secs": 2.406
+},
+{
+"kind": "chapter",
+"text": "Twenty three years",
+"sub": "",
+"at": 130.156,
+"secs": 3.5
+},
+{
+"kind": "line",
+"text": "It did not come down as one book.",
+"sub": "لم ينزل عليه كتابًا كاملًا مرة واحدة.",
+"at": 133.656,
+"secs": 2.162
+},
+{
+"kind": "line",
+"text": "It came like rain, over twenty three years.",
+"sub": "بل نزل كالمطر، في ثلاث وعشرين سنة.",
+"at": 135.818,
+"secs": 2.951
+},
+{
+"kind": "line",
+"text": "A line, when someone asked a question.",
+"sub": "آية حين يسأل سائل.",
+"at": 138.769,
+"secs": 2.386
+},
+{
+"kind": "line",
+"text": "A page, when someone was broken.",
+"sub": "وآيات حين ينكسر قلب.",
+"at": 141.155,
+"secs": 2.668
+},
+{
+"kind": "line",
+"text": "Sometimes it came to comfort him.",
+"sub": "أحيانًا نزل يواسيه.",
+"at": 144.523,
+"secs": 1.889
+},
+{
+"kind": "line",
+"text": "And sometimes it came to correct him.",
+"sub": "وأحيانًا نزل يعاتبه.",
+"at": 146.412,
+"secs": 3.296
+},
+{
+"kind": "line",
+"text": "One day he was talking to the most powerful men in Makkah.",
+"sub": "كان ذات يوم يكلّم سادة مكة.",
+"at": 150.408,
+"secs": 3.522
+},
+{
+"kind": "line",
+"text": "If they believed, everything would be easier.",
+"sub": "ولو آمنوا لتغيّر كل شيء.",
+"at": 153.93,
+"secs": 2.512
+},
+{
+"kind": "line",
+"text": "And a blind man came up, and said:",
+"sub": "فجاءه رجل أعمى يقول:",
+"at": 156.442,
+"secs": 2.47
+},
+{
+"kind": "line",
+"text": "teach me something of what God taught you.",
+"sub": "علّمني مما علّمك الله.",
+"at": 158.912,
+"secs": 2.428
+},
+{
+"kind": "line",
+"text": "And he said it again, and again.",
+"sub": "وكرّر ذلك.",
+"at": 161.34,
+"secs": 2.846
+},
+{
+"kind": "line",
+"text": "He was in the middle of a sentence. He frowned, and turned away.",
+"sub": "فعبس النبي وأعرض عنه.",
+"at": 164.886,
+"secs": 3.836
+},
+{
+"kind": "line",
+"text": "The blind man could not even see it.",
+"sub": "والأعمى لم يرَ ذلك.",
+"at": 168.722,
+"secs": 1.968
+},
+{
+"kind": "line",
+"text": "But God saw. And this came down.",
+"sub": "لكن الله رآه، فنزلت:",
+"at": 170.69,
+"secs": 2.94
+},
+{
+"kind": "verse",
+"text": "@verse 80:1-4",
+"sub": "80:1-4",
+"at": 174.33,
+"secs": 24.18,
+"starts": [
+1.4,
+5.44,
+11.31,
+16.63
+]
+},
+{
+"kind": "line",
+"text": "He could have hidden those words.",
+"sub": "لو كان كاتمًا شيئًا لكتم هذا.",
+"at": 199.21,
+"secs": 1.785
+},
+{
+"kind": "line",
+"text": "Nobody else had heard them.",
+"sub": "فلم يسمعه أحد غيره.",
+"at": 200.995,
+"secs": 1.318
+},
+{
+"kind": "line",
+"text": "But he read them out, to everyone.",
+"sub": "لكنه تلاها على الناس جميعًا.",
+"at": 202.313,
+"secs": 2.156
+},
+{
+"kind": "line",
+"text": "And they are still read today.",
+"sub": "وما زالت تُتلى إلى اليوم.",
+"at": 204.469,
+"secs": 1.884
+},
+{
+"kind": "line",
+"text": "And after that he used to welcome the blind man warmly.",
+"sub": "وكان بعد ذلك يكرم ذلك الأعمى.",
+"at": 206.353,
+"secs": 3.736
+},
+{
+"kind": "line",
+"text": "If you ever wonder whether he made it up,",
+"sub": "إن تساءلت يومًا: هل جاء به من عنده؟",
+"at": 210.789,
+"secs": 2.245
+},
+{
+"kind": "line",
+"text": "ask yourself who writes that about himself.",
+"sub": "فاسأل نفسك: من يكتب هذا عن نفسه؟",
+"at": 213.034,
+"secs": 2.877
+},
+{
+"kind": "line",
+"text": "Whenever something came down, he called for a writer.",
+"sub": "وكلما نزل شيء دعا من يكتب.",
+"at": 216.611,
+"secs": 2.852
+},
+{
+"kind": "line",
+"text": "There was very little paper.",
+"sub": "ولم يكن الورق متوفّرًا.",
+"at": 219.463,
+"secs": 1.193
+},
+{
+"kind": "line",
+"text": "So they wrote on flat stones, and leather,",
+"sub": "فكتبوا على الحجارة الرقيقة، والجلود،",
+"at": 220.656,
+"secs": 2.763
+},
+{
+"kind": "line",
+"text": "on the ribs of palm leaves.",
+"sub": "وعُسُب النخل.",
+"at": 223.419,
+"secs": 2.72
+},
+{
+"kind": "line",
+"text": "But mostly, they wrote it somewhere else.",
+"sub": "لكن أكثر ما كتبوه، كان في مكان آخر.",
+"at": 226.839,
+"secs": 2.559
+},
+{
+"kind": "line",
+"text": "Here. In the heart.",
+"sub": "هنا، في الصدور.",
+"at": 229.398,
+"secs": 2.072
+},
+{
+"kind": "line",
+"text": "They said it while they were working.",
+"sub": "يردّدونه وهم يعملون.",
+"at": 231.47,
+"secs": 1.633
+},
+{
+"kind": "line",
+"text": "They said it to their children in the dark.",
+"sub": "ويقرؤونه لأولادهم في الليل.",
+"at": 233.103,
+"secs": 2.584
+},
+{
+"kind": "chapter",
+"text": "Read it to me",
+"sub": "",
+"at": 236.387,
+"secs": 3.5
+},
+{
+"kind": "line",
+"text": "One evening, he said to a friend: read to me.",
+"sub": "وذات يوم قال لأحد أصحابه: اقرأ عليّ.",
+"at": 239.887,
+"secs": 2.936
+},
+{
+"kind": "line",
+"text": "The friend was surprised.",
+"sub": "فتعجّب الرجل.",
+"at": 242.823,
+"secs": 1.465
+},
+{
+"kind": "line",
+"text": "Read to you? It came down to you!",
+"sub": "قال: أقرأ عليك، وعليك أُنزل؟",
+"at": 244.288,
+"secs": 2.575
+},
+{
+"kind": "line",
+"text": "And he said: I love to hear it from someone else.",
+"sub": "قال: إني أحبّ أن أسمعه من غيري.",
+"at": 246.863,
+"secs": 3.452
+},
+{
+"kind": "line",
+"text": "So he read, for a long time.",
+"sub": "فقرأ عليه من سورة النساء.",
+"at": 251.015,
+"secs": 2.329
+},
+{
+"kind": "line",
+"text": "And then he heard: that is enough.",
+"sub": "ثم قال له: حسبك الآن.",
+"at": 253.344,
+"secs": 2.47
+},
+{
+"kind": "line",
+"text": "He looked up. The Prophet's eyes were full of tears.",
+"sub": "قال: فالتفتّ إليه، فإذا عيناه تذرفان.",
+"at": 255.814,
+"secs": 3.892
+},
+{
+"kind": "line",
+"text": "If it makes you cry sometimes, and you don't know why,",
+"sub": "إن أبكاك القرآن يومًا ولم تدرِ لماذا،",
+"at": 260.406,
+"secs": 3.103
+},
+{
+"kind": "line",
+"text": "you are in good company.",
+"sub": "فلست وحدك.",
+"at": 263.509,
+"secs": 1.852
+},
+{
+"kind": "line",
+"text": "Every Ramadan, Gabriel came to him, every night,",
+"sub": "وفي كل رمضان، كان جبريل يلقاه كل ليلة،",
+"at": 266.061,
+"secs": 3.062
+},
+{
+"kind": "line",
+"text": "and they went through the Qur'an together.",
+"sub": "فيدارسه القرآن.",
+"at": 269.123,
+"secs": 2.344
+},
+{
+"kind": "line",
+"text": "Everything that had come down so far.",
+"sub": "كل ما نزل حتى ذلك الحين.",
+"at": 271.467,
+"secs": 1.988
+},
+{
+"kind": "line",
+"text": "Word by word. To be sure.",
+"sub": "كلمة كلمة.",
+"at": 273.455,
+"secs": 3.39
+},
+{
+"kind": "line",
+"text": "And then, one year, they did it twice.",
+"sub": "ثم جاء عام عارضه فيه مرتين.",
+"at": 277.545,
+"secs": 3.48
+},
+{
+"kind": "line",
+"text": "And he understood what that meant.",
+"sub": "ففهم ما معنى ذلك.",
+"at": 281.025,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "He told only his daughter, in her ear.",
+"sub": "فأسرّ به إلى ابنته فاطمة.",
+"at": 282.679,
+"secs": 2.721
+},
+{
+"kind": "line",
+"text": "I think my time has come.",
+"sub": "قال: ولا أراه إلا حضر أجلي.",
+"at": 285.4,
+"secs": 1.947
+},
+{
+"kind": "line",
+"text": "And she cried.",
+"sub": "فبكت.",
+"at": 287.347,
+"secs": 1.516
+},
+{
+"kind": "line",
+"text": "A few months later, the city went silent.",
+"sub": "وبعد شهور، سكتت المدينة.",
+"at": 289.563,
+"secs": 2.831
+},
+{
+"kind": "line",
+"text": "Some of them could not believe it.",
+"sub": "لم يصدّق بعضهم الخبر.",
+"at": 292.394,
+"secs": 1.675
+},
+{
+"kind": "line",
+"text": "Then his oldest friend stood up, in the mosque, and said:",
+"sub": "فقام أبو بكر في المسجد فقال:",
+"at": 294.069,
+"secs": 3.579
+},
+{
+"kind": "line",
+"text": "if you worshipped Muhammad, Muhammad has died.",
+"sub": "من كان يعبد محمدًا فإن محمدًا قد مات.",
+"at": 297.648,
+"secs": 3.014
+},
+{
+"kind": "line",
+"text": "If you worship God, God is alive, and does not die.",
+"sub": "ومن كان يعبد الله فإن الله حيّ لا يموت.",
+"at": 300.662,
+"secs": 4.227
+},
+{
+"kind": "line",
+"text": "The messenger was gone.",
+"sub": "لقد مضى الرسول.",
+"at": 305.589,
+"secs": 1.387
+},
+{
+"kind": "line",
+"text": "But the message was still in the room.",
+"sub": "لكن الرسالة باقية.",
+"at": 306.976,
+"secs": 2.898
+},
+{
+"kind": "chapter",
+"text": "The heaviest job",
+"sub": "",
+"at": 310.574,
+"secs": 3.5
+},
+{
+"kind": "line",
+"text": "A year later there is a terrible battle.",
+"sub": "وبعد نحو عام، وقعت معركة شديدة.",
+"at": 314.074,
+"secs": 2.643
+},
+{
+"kind": "line",
+"text": "Many of the people who know the Qur'an by heart are killed.",
+"sub": "وقُتل كثير من حفظة القرآن.",
+"at": 316.717,
+"secs": 3.056
+},
+{
+"kind": "line",
+"text": "And someone is suddenly afraid.",
+"sub": "فخاف عمر.",
+"at": 319.773,
+"secs": 2.219
+},
+{
+"kind": "line",
+"text": "What if this happens again?",
+"sub": "ماذا لو تكرّر ذلك؟",
+"at": 321.992,
+"secs": 2.06
+},
+{
+"kind": "line",
+"text": "They call for a young man.",
+"sub": "فأرسلوا إلى شابّ.",
+"at": 324.752,
+"secs": 1.952
+},
+{
+"kind": "line",
+"text": "He used to write for the Prophet.",
+"sub": "اسمه زيد، وكان يكتب الوحي للنبي ﷺ.",
+"at": 326.704,
+"secs": 1.57
+},
+{
+"kind": "line",
+"text": "Find all of it, they say. Bring it together in one place.",
+"sub": "قالوا: تتبّع القرآن فاجمعه.",
+"at": 328.274,
+"secs": 4.007
+},
+{
+"kind": "line",
+"text": "And he said later: if they had asked me",
+"sub": "قال: فوالله لو كلّفوني",
+"at": 332.981,
+"secs": 2.287
+},
+{
+"kind": "line",
+"text": "to move a mountain, it would have been lighter.",
+"sub": "نقل جبل من الجبال ما كان أثقل عليّ.",
+"at": 335.268,
+"secs": 2.794
+},
+{
+"kind": "line",
+"text": "He knows the whole thing by heart.",
+"sub": "وهو يحفظه كله.",
+"at": 338.762,
+"secs": 1.785
+},
+{
+"kind": "line",
+"text": "He could just sit down, and write.",
+"sub": "كان يستطيع أن يجلس ويكتب.",
+"at": 340.547,
+"secs": 2.198
+},
+{
+"kind": "line",
+"text": "But he does not trust only himself.",
+"sub": "لكنه لم يكتفِ بنفسه.",
+"at": 342.745,
+"secs": 2.709
+},
+{
+"kind": "line",
+"text": "He goes from door to door.",
+"sub": "تتبّعه من بيت إلى بيت.",
+"at": 346.154,
+"secs": 1.513
+},
+{
+"kind": "line",
+"text": "He wants it in writing, and he wants it from memory.",
+"sub": "يريده مكتوبًا، ويريده محفوظًا.",
+"at": 347.667,
+"secs": 2.993
+},
+{
+"kind": "line",
+"text": "Palm ribs. White stones. The hearts of men.",
+"sub": "من العُسُب، واللخاف، وصدور الرجال.",
+"at": 350.66,
+"secs": 4.614
+},
+{
+"kind": "line",
+"text": "Near the end, there are two lines he knows,",
+"sub": "وقرب النهاية، بقيت آيتان يحفظهما،",
+"at": 355.974,
+"secs": 2.769
+},
+{
+"kind": "line",
+"text": "and everybody knows, but he cannot find them written down.",
+"sub": "لكنه لم يجدهما مكتوبتين.",
+"at": 358.743,
+"secs": 3.265
+},
+{
+"kind": "line",
+"text": "He keeps looking.",
+"sub": "فظلّ يبحث.",
+"at": 362.008,
+"secs": 1.298
+},
+{
+"kind": "line",
+"text": "And he finds them, with one man.",
+"sub": "حتى وجدهما عند رجل واحد.",
+"at": 363.306,
+"secs": 2.521
+},
+{
+"kind": "verse",
+"text": "@verse 9:128",
+"sub": "9:128",
+"at": 366.527,
+"secs": 23.72,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "There has come to you a messenger, from among you.",
+"sub": "لقد جاءكم رسول من أنفسكم.",
+"at": 390.947,
+"secs": 3.564
+},
+{
+"kind": "line",
+"text": "Your pain is heavy on him.",
+"sub": "عزيز عليه ما عنتّم.",
+"at": 394.511,
+"secs": 2.406
+},
+{
+"kind": "line",
+"text": "When it was finished, they gave the pages to be kept.",
+"sub": "ولما اكتمل، حُفظت الصحف.",
+"at": 397.617,
+"secs": 2.81
+},
+{
+"kind": "line",
+"text": "First with one leader, then the next.",
+"sub": "عند أبي بكر، ثم عند عمر.",
+"at": 400.427,
+"secs": 2.366
+},
+{
+"kind": "line",
+"text": "And then with a woman. She guarded it at home.",
+"sub": "ثم عند امرأة: حفصة، حفظتها في بيتها.",
+"at": 402.793,
+"secs": 2.981
+},
+{
+"kind": "line",
+"text": "Years later, the Muslims are spread over half the world,",
+"sub": "ثم انتشر المسلمون في البلاد،",
+"at": 406.474,
+"secs": 3.041
+},
+{
+"kind": "line",
+"text": "and new people are starting to argue about how to read it.",
+"sub": "وبدأ الناس يختلفون في القراءة.",
+"at": 409.515,
+"secs": 2.532
+},
+{
+"kind": "line",
+"text": "So they take her pages, and make perfect copies,",
+"sub": "فأخذوا صحف حفصة، ونسخوا منها المصاحف،",
+"at": 412.047,
+"secs": 2.763
+},
+{
+"kind": "line",
+"text": "and send one to every great city.",
+"sub": "وأرسلوا إلى كل ناحية مصحفًا.",
+"at": 414.81,
+"secs": 2.219
+},
+{
+"kind": "line",
+"text": "And they put away everything else, so that there is only one.",
+"sub": "وأُحرق ما سواها، ليجتمع الناس على مصحف واحد.",
+"at": 417.029,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "In a library in England, there are two old leaves.",
+"sub": "وفي مكتبة في بريطانيا ورقتان قديمتان.",
+"at": 422.427,
+"secs": 3.543
+},
+{
+"kind": "line",
+"text": "For a long time, nobody knew what they were.",
+"sub": "ظلّتا زمنًا دون أن يُعرف قدرهما.",
+"at": 425.97,
+"secs": 2.658
+},
+{
+"kind": "line",
+"text": "Then scientists tested the skin they are written on.",
+"sub": "ثم فحص العلماء الجلد الذي كُتبتا عليه.",
+"at": 428.628,
+"secs": 3.035
+},
+{
+"kind": "line",
+"text": "It comes from an animal that lived in the time of the Prophet,",
+"sub": "فإذا هو يعود إلى زمن النبي ﷺ،",
+"at": 431.663,
+"secs": 2.889
+},
+{
+"kind": "line",
+"text": "or within a few years of it.",
+"sub": "أو بعده بسنوات قليلة.",
+"at": 434.552,
+"secs": 1.821
+},
+{
+"kind": "line",
+"text": "You can open the Qur'an on your phone tonight,",
+"sub": "افتح القرآن في هاتفك الليلة،",
+"at": 436.373,
+"secs": 2.135
+},
+{
+"kind": "line",
+"text": "put it next to them, and read along.",
+"sub": "وضعه بجانبهما، واقرأ.",
+"at": 438.508,
+"secs": 2.605
+},
+{
+"kind": "chapter",
+"text": "The hearts",
+"sub": "",
+"at": 441.813,
+"secs": 3.5
+},
+{
+"kind": "line",
+"text": "But books burn. Books get wet.",
+"sub": "لكن الكتب تحترق، والكتب تبتلّ.",
+"at": 445.313,
+"secs": 2.455
+},
+{
+"kind": "line",
+"text": "So there has always been a second copy.",
+"sub": "لذلك كانت هناك دائمًا نسخة ثانية.",
+"at": 447.768,
+"secs": 2.845
+},
+{
+"kind": "line",
+"text": "A teacher says a line. A child says it back.",
+"sub": "معلّم يقرأ آية، وطفل يعيدها.",
+"at": 451.313,
+"secs": 3.229
+},
+{
+"kind": "line",
+"text": "No, says the teacher. Longer. Again.",
+"sub": "يقول: لا، مُدّها. أعد.",
+"at": 454.542,
+"secs": 3.433
+},
+{
+"kind": "line",
+"text": "That child becomes a teacher. And a new child sits down.",
+"sub": "ثم يصبح الطفل معلّمًا، ويجلس طفل جديد.",
+"at": 457.975,
+"secs": 3.788
+},
+{
+"kind": "line",
+"text": "From that mosque of mud until this morning,",
+"sub": "من ذلك المسجد من اللبن إلى هذا الصباح،",
+"at": 461.763,
+"secs": 2.533
+},
+{
+"kind": "line",
+"text": "that has never stopped.",
+"sub": "لم ينقطع ذلك أبدًا.",
+"at": 464.296,
+"secs": 2.176
+},
+{
+"kind": "line",
+"text": "Let me tell you about one of them.",
+"sub": "دعني أحدّثك عن واحد منهم.",
+"at": 467.172,
+"secs": 1.827
+},
+{
+"kind": "line",
+"text": "He was a scholar in West Africa.",
+"sub": "اسمه عمر بن سعيد، وكان طالب علم في غرب أفريقيا.",
+"at": 468.999,
+"secs": 2.239
+},
+{
+"kind": "line",
+"text": "He had studied for twenty five years.",
+"sub": "درس خمسًا وعشرين سنة.",
+"at": 471.238,
+"secs": 2.512
+},
+{
+"kind": "line",
+"text": "Then an army came, and he was put in chains,",
+"sub": "ثم جاء جيش، فأُسر وقُيّد،",
+"at": 473.75,
+"secs": 2.428
+},
+{
+"kind": "line",
+"text": "and sold, and taken over the ocean, to America.",
+"sub": "وبيع، وحُمل عبر المحيط إلى أمريكا.",
+"at": 476.178,
+"secs": 4.185
+},
+{
+"kind": "line",
+"text": "They took his name. They took his books.",
+"sub": "أخذوا اسمه، وأخذوا كتبه.",
+"at": 481.063,
+"secs": 2.81
+},
+{
+"kind": "line",
+"text": "He was a slave for the rest of his life.",
+"sub": "وبقي عبدًا بقية عمره.",
+"at": 483.873,
+"secs": 2.282
+},
+{
+"kind": "line",
+"text": "And then, one day, after more than twenty years,",
+"sub": "وذات يوم، بعد أكثر من عشرين سنة،",
+"at": 486.155,
+"secs": 3.558
+},
+{
+"kind": "line",
+"text": "someone asked him to write the story of his life.",
+"sub": "طُلب منه أن يكتب قصة حياته.",
+"at": 489.713,
+"secs": 3.202
+},
+{
+"kind": "line",
+"text": "He took the pen.",
+"sub": "فأخذ القلم.",
+"at": 493.615,
+"secs": 1.282
+},
+{
+"kind": "line",
+"text": "And he did not begin with his name.",
+"sub": "ولم يبدأ باسمه.",
+"at": 494.897,
+"secs": 2.031
+},
+{
+"kind": "line",
+"text": "He began with this. From memory.",
+"sub": "بل بدأ بهذا، من حفظه.",
+"at": 496.928,
+"secs": 2.929
+},
+{
+"kind": "verse",
+"text": "@verse 67:1",
+"sub": "67:1",
+"at": 500.557,
+"secs": 12.9,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "Blessed is the One in whose hand is the kingdom.",
+"sub": "تبارك الذي بيده الملك.",
+"at": 514.157,
+"secs": 3.145
+},
+{
+"kind": "line",
+"text": "Written by a man that other people thought they owned.",
+"sub": "كتبها رجل ظنّ الناس أنهم يملكونه.",
+"at": 517.302,
+"secs": 3.359
+},
+{
+"kind": "line",
+"text": "You can see those pages today.",
+"sub": "ويمكنك أن ترى تلك الصفحات اليوم.",
+"at": 521.361,
+"secs": 2.078
+},
+{
+"kind": "line",
+"text": "This is what God had promised.",
+"sub": "وهذا ما وعد الله به.",
+"at": 523.439,
+"secs": 2.793
+},
+{
+"kind": "verse",
+"text": "@verse 15:9",
+"sub": "15:9",
+"at": 526.932,
+"secs": 11.91,
+"starts": [
+1.4
+]
+},
+{
+"kind": "chapter",
+"text": "Looking for it",
+"sub": "",
+"at": 539.542,
+"secs": 3.5
+},
+{
+"kind": "line",
+"text": "So, which night is it?",
+"sub": "فأيّ ليلة هي؟",
+"at": 543.042,
+"secs": 2.318
+},
+{
+"kind": "line",
+"text": "He came out one evening to tell them.",
+"sub": "خرج النبي ﷺ ليخبرهم بها.",
+"at": 546.06,
+"secs": 1.973
+},
+{
+"kind": "line",
+"text": "And in the mosque, two men were arguing.",
+"sub": "فوجد رجلين يتخاصمان.",
+"at": 548.033,
+"secs": 2.47
+},
+{
+"kind": "line",
+"text": "And the knowledge of it was taken away.",
+"sub": "فرُفع العلم بها.",
+"at": 550.503,
+"secs": 2.093
+},
+{
+"kind": "line",
+"text": "Because two people were shouting at each other.",
+"sub": "بسبب خصومة بين اثنين.",
+"at": 552.596,
+"secs": 2.051
+},
+{
+"kind": "line",
+"text": "Remember that, the next time you want to win a fight in Ramadan.",
+"sub": "تذكّر هذا حين تريد أن تنتصر في خصومة في رمضان.",
+"at": 554.647,
+"secs": 3.39
+},
+{
+"kind": "line",
+"text": "But he said: maybe that is better for you.",
+"sub": "لكنه قال: وعسى أن يكون خيرًا لكم.",
+"at": 558.737,
+"secs": 2.957
+},
+{
+"kind": "line",
+"text": "Look for it in the last ten nights. In the odd ones.",
+"sub": "فالتمسوها في العشر الأواخر، في الوتر.",
+"at": 561.694,
+"secs": 3.201
+},
+{
+"kind": "line",
+"text": "One year he saw in a dream",
+"sub": "وفي عام رأى في المنام",
+"at": 565.595,
+"secs": 1.638
+},
+{
+"kind": "line",
+"text": "that he would be praying in mud and water.",
+"sub": "أنه يسجد في ماء وطين.",
+"at": 567.233,
+"secs": 2.365
+},
+{
+"kind": "line",
+"text": "And on the twenty first, it rained. The roof leaked.",
+"sub": "فأمطرت ليلة إحدى وعشرين، وسال السقف.",
+"at": 569.598,
+"secs": 3.768
+},
+{
+"kind": "line",
+"text": "And they saw the mud on his forehead.",
+"sub": "ورأوا أثر الطين على جبهته.",
+"at": 573.366,
+"secs": 2.574
+},
+{
+"kind": "line",
+"text": "One of his students swore it is the twenty seventh.",
+"sub": "وحلف أحد الصحابة أنها ليلة سبع وعشرين.",
+"at": 576.64,
+"secs": 2.873
+},
+{
+"kind": "line",
+"text": "Others heard other things.",
+"sub": "وروى غيره غير ذلك.",
+"at": 579.513,
+"secs": 1.549
+},
+{
+"kind": "line",
+"text": "So nobody can tell you for sure.",
+"sub": "فلا أحد يستطيع أن يجزم.",
+"at": 581.062,
+"secs": 2.177
+},
+{
+"kind": "line",
+"text": "If someone sends you a message with the exact night, be careful.",
+"sub": "وإن أرسل إليك أحد يحدّدها يقينًا، فاحذر.",
+"at": 583.239,
+"secs": 4.154
+},
+{
+"kind": "line",
+"text": "Why hide it?",
+"sub": "فلماذا أُخفيت؟",
+"at": 588.093,
+"secs": 1.261
+},
+{
+"kind": "line",
+"text": "If you knew, you would come for one night.",
+"sub": "لو عرفتها، لجئت ليلة واحدة.",
+"at": 589.354,
+"secs": 2.596
+},
+{
+"kind": "line",
+"text": "He wanted to see you ten times.",
+"sub": "أما الآن، فأنت تأتي عشر ليال.",
+"at": 591.95,
+"secs": 2.699
+},
+{
+"kind": "line",
+"text": "When those ten nights came, he did not sleep much.",
+"sub": "وكان إذا دخلت العشر أحيا الليل.",
+"at": 595.349,
+"secs": 3.355
+},
+{
+"kind": "line",
+"text": "He woke up his family.",
+"sub": "وأيقظ أهله.",
+"at": 598.704,
+"secs": 1.297
+},
+{
+"kind": "line",
+"text": "He did not keep it for himself.",
+"sub": "ولم يحتفظ بها لنفسه.",
+"at": 600.001,
+"secs": 2.218
+},
+{
+"kind": "line",
+"text": "And his wife asked him the question that you would ask.",
+"sub": "وسألته عائشة السؤال الذي كنت ستسأله.",
+"at": 602.919,
+"secs": 2.978
+},
+{
+"kind": "line",
+"text": "If I find it, what do I say?",
+"sub": "أرأيت إن علمت أيّ ليلة هي، ما أقول فيها؟",
+"at": 605.897,
+"secs": 2.772
+},
+{
+"kind": "line",
+"text": "One night, worth a whole life.",
+"sub": "ليلة تعدل عمرًا.",
+"at": 609.369,
+"secs": 2.455
+},
+{
+"kind": "line",
+"text": "You could ask for anything. Money. Health. A house.",
+"sub": "يمكنك أن تسأل أي شيء.",
+"at": 611.824,
+"secs": 3.977
+},
+{
+"kind": "line",
+"text": "He taught her one line.",
+"sub": "فعلّمها جملة واحدة.",
+"at": 615.801,
+"secs": 1.861
+},
+{
+"kind": "line",
+"text": "O God, You are the One who pardons,",
+"sub": "اللهم إنك عفوّ",
+"at": 618.362,
+"secs": 2.664
+},
+{
+"kind": "line",
+"text": "and You love to pardon.",
+"sub": "تحبّ العفو",
+"at": 621.026,
+"secs": 1.444
+},
+{
+"kind": "line",
+"text": "So pardon me.",
+"sub": "فاعفُ عني.",
+"at": 622.47,
+"secs": 1.412
+},
+{
+"kind": "line",
+"text": "That is all.",
+"sub": "هذا كل شيء.",
+"at": 624.582,
+"secs": 1.031
+},
+{
+"kind": "line",
+"text": "Because if He pardons you, you have everything.",
+"sub": "فإن عفا عنك، فقد نلت كل شيء.",
+"at": 625.613,
+"secs": 3.39
+},
+{
+"kind": "chapter",
+"text": "Until the dawn",
+"sub": "",
+"at": 629.703,
+"secs": 3.5
+},
+{
+"kind": "line",
+"text": "Maybe you did not have a good Ramadan.",
+"sub": "ربما لم يكن رمضانك كما تمنّيت.",
+"at": 633.203,
+"secs": 2.099
+},
+{
+"kind": "line",
+"text": "You were tired. You missed days. You got angry.",
+"sub": "تعبت، وفاتتك أيام، وغضبت.",
+"at": 635.302,
+"secs": 3.621
+},
+{
+"kind": "line",
+"text": "You think that it is too late now.",
+"sub": "وتظنّ أن الوقت فات.",
+"at": 638.923,
+"secs": 2.626
+},
+{
+"kind": "line",
+"text": "It is not too late.",
+"sub": "لم يفت.",
+"at": 642.249,
+"secs": 1.596
+},
+{
+"kind": "line",
+"text": "You are inside the last ten.",
+"sub": "فأنت في العشر الأواخر.",
+"at": 643.845,
+"secs": 2.156
+},
+{
+"kind": "line",
+"text": "God kept the best for the end, for people like you and me.",
+"sub": "وقد جعل الله خيره في آخره.",
+"at": 646.001,
+"secs": 3.777
+},
+{
+"kind": "line",
+"text": "You don't need to do something huge.",
+"sub": "لا يلزم أن تفعل شيئًا ضخمًا.",
+"at": 650.478,
+"secs": 1.889
+},
+{
+"kind": "line",
+"text": "Wash. Stand up. Two short prayers.",
+"sub": "توضّأ، وقم، وصلّ ركعتين.",
+"at": 652.367,
+"secs": 3.182
+},
+{
+"kind": "line",
+"text": "Read one page, slowly, like a letter that is addressed to you.",
+"sub": "واقرأ صفحة، ببطء، كأنها رسالة إليك.",
+"at": 655.549,
+"secs": 3.893
+},
+{
+"kind": "line",
+"text": "Give something small, every night of the ten.",
+"sub": "وتصدّق بشيء يسير كل ليلة من العشر.",
+"at": 659.442,
+"secs": 2.491
+},
+{
+"kind": "line",
+"text": "Then you can't miss it.",
+"sub": "فلا تفوتك.",
+"at": 661.933,
+"secs": 1.433
+},
+{
+"kind": "line",
+"text": "If you are a mother, and the baby will not sleep,",
+"sub": "وإن كنتِ أمًّا، ورضيعك لا ينام،",
+"at": 664.066,
+"secs": 2.748
+},
+{
+"kind": "line",
+"text": "say it while you rock him.",
+"sub": "فقوليها وأنت تهزّينه.",
+"at": 666.814,
+"secs": 1.549
+},
+{
+"kind": "line",
+"text": "If you are at work, say it at the wheel.",
+"sub": "وإن كنت في عملك، فقلها خلف المقود.",
+"at": 668.363,
+"secs": 2.197
+},
+{
+"kind": "line",
+"text": "If you can't pray this week, you can still ask.",
+"sub": "وإن لم تستطيعي الصلاة هذا الأسبوع، فالدعاء مفتوح.",
+"at": 670.56,
+"secs": 3.139
+},
+{
+"kind": "line",
+"text": "And forgive somebody.",
+"sub": "واعفُ عن أحد.",
+"at": 674.399,
+"secs": 1.722
+},
+{
+"kind": "line",
+"text": "You are asking to be pardoned.",
+"sub": "فأنت تسأل العفو.",
+"at": 676.121,
+"secs": 2.051
+},
+{
+"kind": "line",
+"text": "Don't come with your hands full of old anger.",
+"sub": "فلا تأتِ ويداك مليئتان بغضب قديم.",
+"at": 678.172,
+"secs": 2.731
+},
+{
+"kind": "line",
+"text": "Somewhere tonight, someone is awake in a room.",
+"sub": "وفي مكان ما الليلة، شخص مستيقظ في غرفته.",
+"at": 681.603,
+"secs": 2.831
+},
+{
+"kind": "line",
+"text": "They think that nobody knows.",
+"sub": "يظنّ أن أحدًا لا يعلم به.",
+"at": 684.434,
+"secs": 1.361
+},
+{
+"kind": "line",
+"text": "And the angels are coming down.",
+"sub": "والملائكة تتنزّل.",
+"at": 685.795,
+"secs": 2.846
+},
+{
+"kind": "line",
+"text": "It could be tonight.",
+"sub": "قد تكون الليلة.",
+"at": 689.341,
+"secs": 1.303
+},
+{
+"kind": "line",
+"text": "Peace. Until the first light.",
+"sub": "سلام هي حتى مطلع الفجر.",
+"at": 690.644,
+"secs": 2.951
+}
+]
+}

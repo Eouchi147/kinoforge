@@ -33,6 +33,14 @@ def shown(t):
     T = F['frames'] / FPS - 5.2; o = sm((t - T) / 1.4) * (1 - sm((t - T - 3.9) / 1.1))
     if o > .003 and W: yield 'title', o
 rng = np.random.default_rng(4); yy, xx = np.mgrid[-1:1:h * 1j, -1:1:w * 1j].astype(np.float32); vig = (1 - .13 * np.clip(xx ** 2 * .7 + yy ** 2 * .6 - .3, 0, 1))[..., None]; G = [np.repeat(rng.normal(0, 1.5, (h, w, 1)).astype(np.float32), 3, 2) for _ in range(6)]
+FL = [(rng.uniform(0, 1), rng.uniform(0, 1), d, rng.uniform(0, 6.3)) for d, m in ((.25, 150), (.5, 90), (1., 34)) for _ in range(m)]; SP = {}
+def falling(t):  # a slow fall of light, like snow that never lands: far and small, or near and soft; nothing has a shape
+    a = np.zeros((h + 200, w + 200), np.float32); H1 = h * .92
+    for x0, y0, d, p in FL:
+        y = (y0 + t * (.012 + .040 * d)) % 1.; x = (x0 + .010 * math.sin(t * .35 + p) * (.5 + d) + .004 * t * d) % 1.; o = min(1., y / .12) * sm((1 - y) / .35) * (.62 + .38 * math.sin(t * (.7 + .5 * d) + p)) * (1.5 if d < .4 else 1.2 if d < .8 else .42); r = max(1.2, h / 1080 * (2.6 if d < .4 else 5. if d < .8 else 15.)); k = round(r, 1)
+        if k not in SP: q = int(4 * r) + 1; g = np.mgrid[-q:q + 1, -q:q + 1].astype(np.float32); u = np.hypot(*g) / r; SP[k] = np.exp(-u * u) + .16 * np.exp(-u * 1.3)
+        z = SP[k]; q = len(z) // 2; X_, Y_ = int(100 + x * w), int(100 + y * H1); a[max(0, Y_ - q):Y_ + q + 1, max(0, X_ - q):X_ + q + 1] += o * z[max(0, q - Y_):, max(0, q - X_):][:a.shape[0] - max(0, Y_ - q), :a.shape[1] - max(0, X_ - q)]
+    a = a[100:-100, 100:-100]; return (a + .55 * cv2.resize(cv2.GaussianBlur(cv2.resize(a, (w // 8, h // 8), interpolation=cv2.INTER_AREA), (0, 0), h / 260), (w, h)))[..., None] * np.array((150, 205, 240), np.float32)
 X = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-movflags', '+faststart', out], stdin=subprocess.PIPE); live = {}
 for n in range(a0, b0):
     t = n / FPS; on = [i for i, s in enumerate(S) if s['first'] <= n < s['first'] + s['frames']]
@@ -44,6 +52,7 @@ for n in range(a0, b0):
         q = live[i].get(n)
         if S[i]['set'] in LAMP and S[i]['scene']:  # the lamp breathes: only the warm, bright parts move
             z = cv2.resize(q, (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32); m = cv2.GaussianBlur(np.clip((z[..., 2] - z[..., 0]) / 90, 0, 1) * np.clip(z[..., 2] / 200, 0, 1), (0, 0), w / 90); k = .022 * math.sin(t * 7.3 + i) + .018 * math.sin(t * 11.9 + 2 * i) + .012 * math.sin(t * 23.1); q = q.astype(np.float32) * (1 + k * cv2.resize(m, (w, h)))[..., None]
+        if S[i]['set'] == 'fall': q = np.asarray(q, np.float32); f_ = falling(t); q = q + f_ * (1 - q / 300)
         k = sm((n - S[i]['first'] + .5) / FADE) if i else 1; c = q.astype(np.float32) if c is None else c * (1 - k) + q * k
     c = c * vig * sm(t / (1.5 if FADE == 24 else .3)) * (1 - sm((t - F['frames'] / FPS + (1.4 if FADE == 24 else .6)) / (1.3 if FADE == 24 else .55))) + G[n % 6]
     for p, o in shown(t): q, al, (y0, y1, x0, x1) = word(p); c[y0:y1, x0:x1] = c[y0:y1, x0:x1] * (1 - al * o) + q * o
