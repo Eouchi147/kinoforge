@@ -1,5 +1,5 @@
 """The Wells of Badr, the place itself: a sandy valley between pale dunes and dark hills, its wells, one tree, two camps at night, the rain, the dawn, the dust of the day, the long evening, and the same plain today. The battle is dust and light only. No person, no shadow of one, no form in the light; metres."""
-import math, os, sys
+import importlib.util, math, os, sys
 import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from kit3d import *
@@ -107,12 +107,10 @@ def build(bpy, ctx):
     # his cloak on the ground, then folded on a stone
     from drape import drape
     cl = tile(K, 'cloak', 'rough_linen', .45, '#3f5a42', rough=.95, bump=1.2)
-    def cloth(name, col):
-        q = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'cloth', name + '.npz')); k = list(q.files); return q, k
-    q, ks = cloth('cloak', None); print('cloak file', ks, [q[k].shape for k in ks]); CF, _ = cloth('cloakf', None); zc = f(-45.2, 28.9)
-    def put(k, d, x, y, z, a): vv = d[d.files[0]].reshape(-1, 3).astype(float); vv = vv - [vv[:, 0].mean(), vv[:, 1].mean(), vv[:, 2].min()]; n2 = d[d.files[0]].shape; F = d[d.files[1]] if len(d.files) > 1 and d[d.files[1]].ndim == 2 and d[d.files[1]].shape[1] == 4 else None; o = K.mesh('cl', vv, F, cl, loc=(x, y, z), rot=(0, 0, a)) if F is not None else K.grid('cl', *[vv[:, i].reshape(n2[0], n2[1]) for i in range(3)], cl, loc=(x, y, z), rot=(0, 0, a)); m = o.modifiers.new('t', 'SOLIDIFY'); m.thickness = .008; return g(k, o)
-    if q[ks[0]].ndim >= 2: put('fallen', q, -45.2, 28.9, zc + .01, .5)
-    m = RK[0]; s = 1.0 / max(m['size']); o = g('folded', K.add('st', m, loc=(-45.0, 28.9, zc - .1), rot=(0, 0, 1))); o.scale = (s, s, s * .7); put('folded', CF, -45.0, 28.9, zc + .27, .2)
+    zc = f(-45.2, 28.9); cx, cy = np.meshgrid(np.linspace(-.62, .62, 260), np.linspace(-.44, .44, 190)); rg = noise(cx * 1.6 + cy * .7, cy * 5.5 - cx * 1.2, 43, 3)  # it lies flat and thin, with a few soft creases: a heap would read as somebody under it
+    fz = np.vectorize(f)(-45.2 + cx, 28.9 + cy); o = g('fallen', K.grid('cl', cx * (1 + .04 * np.sin(cy * 9)) + .015 * noise(cx * 3, cy * 3, 44, 3), cy * (1 + .05 * np.sin(cx * 7 + 1)), fz - zc + .012 + .055 * np.clip(rg - .52, 0, 1) + .004 * noise(cx * 14, cy * 14, 45, 3), cl, loc=(-45.2, 28.9, zc), rot=(0, 0, .3))); m = o.modifiers.new('t', 'SOLIDIFY'); m.thickness = .008; m.offset = 1
+    sp = importlib.util.spec_from_file_location('housefold', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'house', 'blender.py')); HF = importlib.util.module_from_spec(sp); sp.loader.exec_module(HF); HF.fold(K, lambda k, o, r: (K.D.objects.remove(r), g('folded', o), setattr(o, 'location', (-45.0, 28.9, zc + .27)), setattr(o, 'rotation_euler', (0, 0, .25))), cl)
+    m = RK[0]; s = 1.0 / max(m['size']); o = g('folded', K.add('st', m, loc=(-45.0, 28.9, zc - .1), rot=(0, 0, 1))); o.scale = (s, s, s * .7)
     # a long straight line, drawn with a stick
     lx, ly = np.meshgrid(np.arange(-1.1, 1.1, .012), np.concatenate([np.arange(-26, 6, .035), np.arange(6, 60, .12)])); wob = .05 * (noise(ly / 9, ly * 0, 41, 3) - .5); d = lx - wob; z = fn(lx + 91.2, ly) + .015 - .045 * np.exp(-(d / .045) ** 4) + .026 * (np.exp(-((d - .085) / .032) ** 2) + np.exp(-((d + .085) / .032) ** 2)) * (.5 + noise(lx * 9, ly * 9, 42, 4)); ed_ = np.clip((1.1 - np.abs(lx)) / .4, 0, 1); g('drawn', K.grid('drawn', lx, ly, z - .02 * (1 - ed_), sand, loc=(91.2, 0, 0)))
     # three swords standing in the sand, plain, with small guards

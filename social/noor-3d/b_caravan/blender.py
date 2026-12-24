@@ -46,7 +46,7 @@ def build(bpy, ctx):
             s += gap * rng.uniform(.85, 1.25)
     line('many', -420, 250, 3.6, CM, 4); line('few', -30, 35, 3.6, CF, 2)
     # the tracks, on a piece of ground of their own: one camel, and two people walking beside it
-    px, py = np.meshgrid(np.arange(-3.4, 4.2, .0125), np.concatenate([np.arange(-9, 16, .0125 * 1.6)])); b0 = .10 * (noise(px / 4, py / 4, 61, 4) - .5) + .012 * np.sin(py * 14 + 3 * noise(px, py, 62, 3)) + .012 * noise(px * 3, py * 3, 63, 4)
+    px, py = np.meshgrid(np.arange(-3.4, 4.2, .0125), np.concatenate([np.arange(-9, 16, .0125 * 1.6)])); b0 = .10 * (noise(px / 4, py / 4, 61, 4) - .5) + .003 * np.sin(py * 14 + 9 * noise(px, py, 62, 3)) + .012 * noise(px * 3, py * 3, 63, 4)
     def press(z, x, y, a, rx, ry, d, two=False):
         m = (np.abs(px - x) < .42) & (np.abs(py - y) < .42); X, Y = px[m] - x, py[m] - y; u_, v_ = X * math.cos(a) + Y * math.sin(a), -X * math.sin(a) + Y * math.cos(a)
         if two: e = np.hypot(u_ / rx, v_ / ry); z[m] += -d / (1 + np.exp((e - 1) * 9)) + d * .35 * np.exp(-((e - 1.32) / .20) ** 2) + d * .55 * np.exp(-(u_ / .012) ** 2) * (v_ > .1 * ry) * (e < 1)
@@ -63,7 +63,7 @@ def build(bpy, ctx):
                 else: press(z, x + s * .09 + r.normal(0, .012), y, -.12 * s + r.normal(0, .05), .045, .125, .026)
         if turn:
             for q in np.linspace(.25, math.pi - .25, 8): [press(z, w - .575 + .575 * math.cos(q), 11.1 + .75 * math.sin(q), q, .045, .125, .024) for w in (-.55, .18)]
-        w = np.clip(np.minimum(np.minimum(px + 3.4, 4.2 - px), np.minimum(py + 9, 16 - py)) / .9, 0, 1); return K.grid(name, px, py, b0 * w + (z - b0) * w, sand, loc=(0, TY, 0))
+        ew = np.minimum(np.minimum(px + 3.4, 4.2 - px), np.minimum(py + 9, 16 - py)); w = np.clip((ew - .9 * noise(px * 1.3, py * 1.3, 64, 3)) / .9, 0, 1); w = w * w * (3 - 2 * w); return K.grid(name, px, py, z * w - .02 * np.clip(1 - ew / .10, 0, 1), sand, loc=(0, TY, 0))
     g('steps', tracks('steps', False)); g('back', tracks('back', True)); G['tl'] = [K.grid('tland', *(lambda X, Y: (X, Y, fn(X + 40, Y * .8 + 40) * sm((np.hypot(X, Y - 4) - 9) / 60) * .8 - .055 * (1 - sm((np.hypot(np.maximum(np.abs(X - .4) - 3.2, 0), np.maximum(np.abs(Y - 3.5) - 11.9, 0)) - .1) / .6))))(*np.meshgrid(*[lod(1300, 5200., 5.2)] * 2)), sand, loc=(0, TY, 0))]; G['steps'] += G['tl']; G['back'] += G.pop('tl')
     # one rider, who is only a thread of dust in the moonlight
     PF = [(veil(K, 'puff%d' % i, 20, 11, (0, 0, 0), ('#5f7690', '#dbe8f4'), scale=.16, lo=.36, hi=.72, dens=.0, power=.30, fade=.1)) for i in range(26)]; [g('rider', o) for o, _ in PF]
