@@ -1,0 +1,19 @@
+{
+ "texts": {
+  "culture-wedding-06": {
+   "text": "And when money is short, the Qur'an makes a promise.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "d": {
+   "narrator": "d"
+  }
+ },
+ "do": [
+  [
+   "d",
+   "culture-wedding-06"
+  ]
+ ]
+}
