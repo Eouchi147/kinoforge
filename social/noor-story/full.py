@@ -102,7 +102,16 @@ def sign(img, s, x, al):
     l = Image.new('L', (W, 150)); d = ImageDraw.Draw(l); d.text((x, 60), s, font=fell(74, 'it'), fill=255, anchor='mm'); w = d.textlength(s, font=fell(74, 'it')); n = -1 if 'M' in s else 1; d.line([(x - w / 2, 118), (x + w / 2, 118)], fill=255, width=4); e = x + n * w / 2; d.line([(e - n * 22, 104), (e, 118), (e - n * 22, 132)], fill=255, width=4); m = np.array(l, np.float32)[..., None] / 255 * al; q = np.s_[560:710]; g = np.clip(cv2.GaussianBlur(m[..., 0], (0, 0), 12) * 2.2, 0, .8)[..., None]; img[q] = img[q] * (1 - g) + PAP * 1.02 * g; img[q] = img[q] * (1 - m) + RED * m
 def after(t, d):  # quiet: the big one is small now, one bird crosses the whole page
     u = t / d; img = hatch(paper(), .02, 1200); img = layers(img, (0, 1), 9 * t, 1.02); img = ground(img, 1130, 9, 0); img = elep(img, 9, 700, 1235, 170, kneel=1.)
-    s = 640; x = W + 80 - (W + s + 60) * u; y = 480 + 40 * math.sin(t * 1.6); b = BIG[int(t * 7) % 4]; b = cv2.resize(b, (s, s), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255; M = np.float32([[1, 0, x], [0, 1, y]]); m = np.clip(cv2.warpAffine(b, M, (W, Hh)), 0, 1)[..., None]; return img * (1 - m) + INK * .42 * m
+    m = np.zeros((Hh, W), np.float32)
+    for x0, y0, sz, v, ph in SWIFTS: x = W + 200 + x0 - v * t; swift(m, x, y0 + 26 * math.sin(t * 1.3 + ph) - 14 * t, sz, math.sin(t * 9.5 * (190 / sz) ** .4 + ph) if (t * .8 + ph) % 2.6 < 1.7 else .28)
+    m = m[..., None]; return img * (1 - m) + INK * .42 * m
+SWIFTS = [(0, 560, 230, 400, 0), (170, 760, 170, 385, 1.4), (260, 430, 150, 375, 2.9), (420, 640, 120, 350, 4.1), (520, 850, 190, 420, 5.2), (640, 380, 110, 340, .8), (800, 700, 210, 430, 2.2), (980, 500, 160, 410, 3.6), (1150, 800, 130, 390, 5.9), (1300, 600, 180, 430, 1.9)]
+def swift(m, x, y, s, f):  # one small bird, cut clean: a body, a forked tail, two long wings
+    if x < -s or x > W + s: return
+    def q(*p): u = np.linspace(0, 1, 14)[:, None]; a, b, c = (np.float64(v) for v in p); return (1 - u) ** 2 * a + 2 * u * (1 - u) * b + u * u * c
+    body = np.vstack([q((-.62, .02), (-.50, -.11), (-.30, -.10)), q((-.30, -.10), (.10, -.13), (.42, -.02)), q((.42, -.02), (.70, -.10), (1.0, -.20)), q((1.0, -.20), (.74, .00), (.62, .02)), q((.62, .02), (.76, .06), (.98, .10)), q((.98, .10), (.62, .12), (.36, .06)), q((.36, .06), (.0, .16), (-.34, .09)), q((-.34, .09), (-.50, .08), (-.62, .02))])
+    def wing(r, tip): tx, ty = tip; return np.vstack([q((r - .20, -.02), (r - .16, ty * .72), (tx, ty)), q((tx, ty), (r + .20, ty * .55), (r + .26, .0))])
+    for p in (body, wing(-.04, (.52, -.86 * f - .12)), wing(.02, (.34, -.98 * f + .06))): cv2.fillPoly(m, [np.int32((p * s * .62 + (x, y)) * 16)], 1., cv2.LINE_AA, 4)
 def ink(a, b, k):  # the next picture comes through the paper first, the ink last
     lum = cv2.GaussianBlur(a.mean(2), (0, 0), 3); m = ease(np.clip((k * 1.5 - .25 - (lum - .45) * .5) * 1.6, 0, 1))[..., None]; return a * (1 - m) + b * m
 def one(t):  # film.py's opening, without its grain and words

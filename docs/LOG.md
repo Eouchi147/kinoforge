@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, Creations of Allah: the rain drawn whole (`noor-creations/rain.js`), one drop from street to cloud to ground to hand; 43:11 recited while the dead ground wakes; the Prophet never drawn. The Story: the last birds redrawn clean. You Asked and The Story cut to their real voices. Sam approved the bee to post, and the looks of Say It Right, The Names and Tonight's Juz. Free.
 - Noor, Creations of Allah: the bee finished (87 s): words set to its real takes, 16:68 recited in silence, six sounds, soft strings; sent to Sam for the word to post. Free.
 - Noor, Creations of Allah: the mountain that loves you drawn whole (`noor-creations/mountain.js`): one red ridge, one camera, through a dawn, a night, an evening of seventy lamps and a dawn; 59:21 up to its first pause in the reciter's voice; nobody drawn. Timed by guess until its takes land. Free.
 - Noor, Tonight's Juz: night 30 drawn as a pop-up paper book (`noor-creations/juz30.js`), 94:5-6 with its recitation in silence. Say It Right, The Names and this one wait for their voices: the 1,000 free requests of the day ran out at 04:00 UTC, jobs 25 and 26 stopped and go again after 00:00 UTC. Free.

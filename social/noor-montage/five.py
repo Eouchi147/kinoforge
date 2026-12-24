@@ -52,7 +52,7 @@ def build():
     add(o, shirt(), X, Y, t=g['shirt'], how='', move=bath, lift=2.2)
     for i, (dx, dy, r) in enumerate(((-60, 40, 62), (92, 170, 54), (-86, 210, 48), (60, -40, 40), (10, 262, 44))): add(o, splat(r, i + 2), X + dx, Y + dy, t=g['shirt'], how='', until=dips[i] + DW * .5, lift=0, move=bath)
     for i, y in enumerate((1390, 1480)): add(o, wave(1500, 420, blue[i + 2], 15 + i), 540, y + 60, t=T['cuts'][2] + .8 + .15 * i, how='right' if i % 2 else 'left', move=sway(i + 2), lift=2)
-    for i in range(5): add(o, disc(56, hx(SKY[i]), 5), 200 + i * 170, 1572, d=.04, t=dips[i] + DW * .5, lift=1.6)
+    for i in range(5): add(o, disc(56, hx(SKY[i]), 5), 200 + i * 170, 1490, d=.04, t=dips[i] + DW * .5, lift=1.6)
     fall(add(o, strip('A river at your door', 92, GOLD, INK), 420, 200, -3, d=.08, t=g['river'], lift=2), g['fivetimes'] - .25, -1); fall(add(o, strip('5 times a day', 104, CLAY, WHITE), 390, 200, -3, d=.08, t=g['fivetimes'], lift=2), g['dirt'] - .25, -1); fall(add(o, strip('Any dirt left?', 104), 400, 205, -2, d=.08, t=g['dirt'], lift=2), g['nothing'] - .25, -1); fall(add(o, strip('Nothing.', 150, GOLD, INK), 390, 215, -3, d=.10, t=g['nothing'], lift=2.4), g['does'] - .3, -1); add(o, strip('5 prayers', 150, CLAY, WHITE), 415, 215, -3, d=.10, t=g['does'], lift=2.4)
     # 5. fifty, asked down to five
     lo, hi = 1500 * 4, 1500 * 5; o = lo; zero = [s for s in L if lo < s.x < hi and abs(s.t - g['fifty']) < 1e-6]; first = [s for s in L if lo < s.x < hi and abs(s.t - g['notalways']) < 1e-6]
