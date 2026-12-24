@@ -48,6 +48,11 @@ DURATION = EACH * len(SHOTS)
 def build(bpy, ctx):
     S = CV.build(bpy, ctx); K = S['K']; old = [o for o in bpy.data.objects if o.type == 'LIGHT' and o.data.type == 'SUN']
     for o in old: o.data.energy = 0
+    for o in list(bpy.data.objects):  # thin spikes in the land, seen only from the path, are worn down
+        if o.type == 'MESH' and len(o.data.vertices) > 150000:
+            me = o.data; v = np.zeros(len(me.vertices) * 3, np.float32); me.vertices.foreach_get('co', v); v = v.reshape(-1, 3); ed = np.zeros(len(me.edges) * 2, np.int32); me.edges.foreach_get('vertices', ed); ed = ed.reshape(-1, 2); N = len(v); dg = np.bincount(ed.reshape(-1), minlength=N).clip(1); z = v[:, 2].astype(np.float64); b = z.copy()
+            for _ in range(60): b = (np.bincount(ed[:, 0], b[ed[:, 1]], N) + np.bincount(ed[:, 1], b[ed[:, 0]], N)) / dg
+            k = z - b > .16; print('land', o.name, N, 'worn', int(k.sum()), round(float((z - b).max()), 2)); z = np.where(k, b + .16 + .25 * (z - b - .16), z); v[:, 2] = z; me.vertices.foreach_set('co', v.reshape(-1)); me.update()
     for o in S['stars'].children: o.hide_render = True
     H = Heavens(K, 3000.); P = bpy.data.objects; rock = [m for m in bpy.data.materials if m.get('haze')]; W3 = S['W3']; clay = tile(K, 'hclay', 'clay_plaster', .35, '#cda27a', bump=1.5); lm = K.mat('hl', '#ffab4d', 1, emit=18)
     S['fl'].hide_render = True; S = dict(S, fl=K.lathe('flame2', [(.0001, 0), (.0078, .008), (.0094, .018), (.0066, .034), (.0026, .050), (0, .060)], K.mat('flame2', '#ff9d3c', 1, emit=26), 32, loc=(-.72, 2.5, IN + .052)))  # a small pointed flame
