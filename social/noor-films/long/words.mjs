@@ -1,10 +1,28 @@
 // The words of a long film as clear pictures with nothing behind them, one per line, chapter and verse line. words.mjs film-cave out [only,these,numbers]
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const { chromium } = createRequire(import.meta.url)('playwright');
-const H = path.dirname(fileURLToPath(import.meta.url)), [film, out, only] = process.argv.slice(2), F = JSON.parse(fs.readFileSync(`${H}/${film}.film.json`)), V = JSON.parse(fs.readFileSync(`${H}/verses-long.json`)), T = { 'film-cave': ['The Cave', 'الغار'], 'film-road': ['The Road', 'الطريق'] }[film];
+const H = path.dirname(fileURLToPath(import.meta.url)), [film, out, only] = process.argv.slice(2), F = JSON.parse(fs.readFileSync(`${H}/${film}.film.json`)), V = JSON.parse(fs.readFileSync(`${H}/verses-long.json`)), T = { 'film-cave': ['The Cave', 'الغار'], 'film-road': ['The Road', 'الطريق'], 'film-badr': ['The Wells of Badr', 'آبار بدر'], 'film-decree': ['The Night of Decree', 'ليلة القدر'] }[film];
 fs.mkdirSync(out, { recursive: true });
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;'), ayahEnd = n => ` <i>\u06DD${String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d])}</i>`;
-const SHOW = { 'Remember her name.': 'Remember her name. Khadijah.' }; // names an English voice should not try to say are only on screen
+const SHOW = { "Remember her name.": "Remember her name. Khadijah.",
+  "He is a slave, from Africa. Remember this man.": "He is a slave, from Africa. His name is Bilal.",
+  "He is the Prophet's cousin. He says:": "He is the Prophet's cousin, Jafar. He says:",
+  "Yes, says the young man.": "Yes, says Jafar.",
+  "And then his wife.": "And then his wife, Khadijah.",
+  "There is a green town, up in the mountains.": "There is a green town, up in the mountains. Ta'if.",
+  "The people of the green town had told him: go away.": "The people of Ta'if had told him: go away.",
+  "Instead, he asks his young cousin to stay behind,": "Instead, he asks his young cousin, Ali, to stay behind,",
+  "His cousin lies down in his bed.": "Ali lies down in his bed.",
+  "And one man hears about it.": "And one man, Suraqah, hears about it.",
+  "He was free now.": "Bilal was free now.",
+  "We will go to the wells. We will eat, and drink, for three days.": "We will go to the wells of Badr. We will eat, and drink, for three days.",
+  "It is a place with some wells, and a sandy valley.": "Badr is a place with some wells, and a sandy valley.",
+  "There is a man with a few dates in his hand.": "There is a man, Umayr, with a few dates in his hand.",
+  "He looks at the dates.": "Umayr looks at the dates.",
+  "And before that, the necklace had belonged to her mother.": "And before that, the necklace had belonged to her mother, Khadijah.",
+  "He used to write for the Prophet.": "His name is Zayd. He used to write for the Prophet.",
+  "And then with a woman. She guarded it at home.": "And then with a woman, Hafsah. She guarded it at home.",
+  "He was a scholar in West Africa.": "His name was Omar, and he was a scholar in West Africa." }; // names an English voice should not try to say are only on screen
 const soft = 'text-shadow:0 0 3px #000a,0 2px 14px #000c,0 0 44px #0009';
 const css = `<style>@font-face{font-family:'Amiri Quran';src:url(../fonts/amiri-quran-arabic-400-normal.woff2)}*{margin:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;color:#fff}
 .low{position:absolute;left:180px;right:180px;bottom:64px;text-align:center;text-wrap:balance}.mid{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;text-wrap:balance}

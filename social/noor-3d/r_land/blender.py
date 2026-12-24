@@ -2,6 +2,7 @@
 import math, os, sys
 import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import lands
 from kit3d import *
 from heavens import *
 from drape import drape
@@ -22,7 +23,7 @@ SHOTS = [
  # the two mountains
  V('mounts', 'cloud', ((-190, -760, 150), (0, 300, 150)), ((-60, -800, 170), (0, 300, 150)), (28, 29), (300, 3200, '#8a9298', .9), **CL),
  V('mounts', 'dusk', ((0, -620, 62), (0, 420, 96)), ((0, -470, 56), (0, 420, 90)), (32, 36), (200, 2600, '#6d7488', .9), toward=(.05, 1), sun=2.8, height=.11),
- V('mounts fields', 'dawn', ((-26, -470, 74), (0, 200, 30)), ((14, -330, 58), (0, 200, 16)), (30, 33), (200, 2600, '#d9c6a4', .82), toward=(-.75, .35), sun=5.5, height=.36, sunc='#ffd9a0'),
+ V('mounts fields', 'dawn', ((-26, -470, 74), (0, 200, 30)), ((14, -330, 58), (0, 200, 16)), (30, 33), (200, 2600, '#d9c6a4', .82), toward=(-.35, .55), sun=6.5, height=1.0, sunc='#ffe0b0'),
  # the long road
  V('long', 'gold', ((-26, -40, 15), (4, 160, 0)), ((-6, -46, 19), (3, 160, 2)), (28, 30), (120, 1900, '#d9b790', .88), toward=(.8, .7), sun=5, height=.20),
  V('long torches', 'night', ((-30, -30, 9), (20, 400, 34)), ((10, -34, 10), (40, 400, 36)), (34, 38), NGT, moon=2.6, moonto=(-.7, .45, -.5), milky=MW),
@@ -86,7 +87,7 @@ def build(bpy, ctx):
             c = K.D.curves.new('strap', 'CURVE'); c.dimensions = '3D'; c.extrude = .011; c.bevel_depth = .0014; sp = c.splines.new('NURBS'); pts = [(-.046, yy, .010), (-.046, yy, h), (0, yy + .008, h * 1.25), (.046, yy, h), (.046, yy, .010)]; sp.points.add(4); [setattr(q, 'co', (*w, 1)) for q, w in zip(sp.points, pts)]; sp.use_endpoint_u = True; sp.order_u = 3; K.add('strap', c, lea, par=e)
         g('sandals', e, *e.children)
     # the green town on its shelf: a wall with a closed gate, houses, trees
-    clays = [tile(K, 'clay%d' % i, 'plastered_wall_04', 3.4, c, bump=1.5, sat=.85) for i, c in enumerate(('#cfa67c', '#bb946c', '#d9bb94'))]; wood = tile(K, 'wood', 'wood_table_worn', 1.1, '#7a5638', bump=1.6); dark = K.mat('dark', '#120d0a', 1, Specular_IOR_Level=0); iron = K.mat('iron', '#3b3630', .5, .8); leaf = K.mat('leaf', '#4c5c30', .8, haze=hz); mats.append(leaf); import bmesh; me = K.D.meshes.new('tree'); b = bmesh.new(); bmesh.ops.create_icosphere(b, subdivisions=4, radius=1); b.to_mesh(me); b.free(); v = np.array([q.co[:] for q in me.vertices]); q = noise(v[:, 0] * 3 + v[:, 2] * 2 + 9, v[:, 1] * 3 - v[:, 2] * 1.5 + 9, 70, 5, ridge=True); v = v * (.60 + .8 * q)[:, None]; me.vertices.foreach_set('co', v.reshape(-1).astype(np.float32)); me.update(); me.materials.append(leaf); z0 = fu(0, 62)
+    clays = [tile(K, 'clay%d' % i, 'plastered_wall_04', 3.4, c, bump=1.5, sat=.85) for i, c in enumerate(('#cfa67c', '#bb946c', '#d9bb94'))]; wood = tile(K, 'wood', 'wood_table_worn', 1.1, '#7a5638', bump=1.6); dark = K.mat('dark', '#120d0a', 1, Specular_IOR_Level=0); iron = K.mat('iron', '#3b3630', .5, .8); leaf = K.mat('leaf', '#5b6a3a', .75, haze=hz, Transmission_Weight=.12); bark = K.mat('bark', '#4a3a2c', .95, haze=hz); mats += [leaf, bark]; ME = [lands.tree(K, 'tree%d' % i, 50 + i, bark, leaf, h=1.0, r0=.09, spread=1., leaves=15000, size=.05, blob=(.7, .7, .55), wide=.42) for i in range(4)]; z0 = fu(0, 62)
     for s in (-1, 1): g('town', K.box('tw', (3.4, 3.0, 6.4), clays[0], .16, loc=(s * 3.6, 62.4, z0 + 2.7)), *[K.box('mer', (.62, .5, .6), clays[0], .08, loc=(s * 3.6 - 1.35 + .9 * i, 61.1, z0 + 6.2)) for i in range(4)])
     g('town', K.box('over', (4.0, 1.6, 1.7), clays[0], .1, loc=(0, 62.6, z0 + 4.75)))
     for i in range(12): g('town', K.box('gp', (.322, .14, 4.1), wood, .015, loc=(-1.79 + .3255 * i, 62.0, z0 + 1.9)))
@@ -95,14 +96,14 @@ def build(bpy, ctx):
         for i in range(12): x = s * (7.2 + i * 4.1); y = 62.8 + .012 * i * i * 4; g('town', K.box('wl', (4.3, 1.2, 4.6 + .3 * math.sin(i * 2.1)), clays[i % 2], .12, loc=(x, y, fu(x, y) + 1.7), rot=(0, 0, s * .024 * i)))
     for i in range(120):
         x, y = rng.uniform(-46, 62), rng.uniform(68, 128); w, d, h = rng.uniform(4.5, 8), rng.uniform(4.5, 7), rng.choice([3.2, 3.6, 5.8, 6.6]); z = fu(x, y); g('town', K.box('h', (w, d, h + 1), clays[i % 3], .12, loc=(x, y, z + h / 2 - .4), rot=(0, 0, rng.normal(0, .12))), K.box('w', (.5, .1, .6), dark, 0, loc=(x - w * .2, y - d / 2 - .02, z + h - 1.2)), K.box('w', (.5, .1, .6), dark, 0, loc=(x + w * .22, y - d / 2 - .02, z + h - 1.2)))
-    for i in range(420): x, y = rng.uniform(-60, 80), rng.uniform(64, 150); s = rng.uniform(1.1, 2.7); o = g('town', K.add('t', me, loc=(x, y, fu(x, y) + s * .9), rot=(0, 0, rng.uniform(0, 6)))); o.scale = (s, s, s * rng.uniform(.9, 1.4))
+    for i in range(420): x, y = rng.uniform(-60, 80), rng.uniform(64, 150); s = rng.uniform(1.1, 2.7); o = g('town', K.add('t', ME[i % 4], loc=(x, y, fu(x, y) - .1), rot=(0, 0, rng.uniform(0, 6)))); o.scale = (s, s, s * rng.uniform(.9, 1.4))
     # the green years: trees along the fields
     fm = one(g_mt)
     for i in range(1500):
         x, y = rng.normal(0, 85), rng.uniform(-420, 700); z = fm(x, y)
         if z > 34 or noise(np.array([x / 30 + 9]), np.array([y / 30 + 9]), 81, 3)[0] < .46: continue
-        s = rng.uniform(1.6, 4.2); o = g('fields', K.add('t', me, loc=(x, ORG['mounts'] + y, z + s * .8), rot=(0, 0, rng.uniform(0, 6)))); o.scale = (s, s, s * 1.2)
-    for i in range(90): x, y = rng.normal(10, 26), rng.normal(130, 40); w = rng.uniform(5, 9); g('fields', K.box('h', (w, w * .8, 4.4), clays[i % 3], .15, loc=(x, ORG['mounts'] + y, fm(x, y) + 1.4), rot=(0, 0, rng.uniform(0, 3))))
+        s = rng.uniform(1.6, 4.2); o = g('fields', K.add('t', ME[i % 4], loc=(x, ORG['mounts'] + y, z - .2), rot=(0, 0, rng.uniform(0, 6)))); o.scale = (s, s, s * 1.2)
+    for i in range(70): x, y = rng.normal(0, 24), rng.normal(-60, 45); w = rng.uniform(5, 9); g('fields', K.box('h', (w, w * .8, 4.4), clays[i % 3], .15, loc=(x, ORG['mounts'] + y, fm(x, y) + 1.0), rot=(0, 0, rng.uniform(0, 3))))
     # torches far off on the hills
     tm = K.mat('torch', '#ffab4d', 1, emit=60); fl_ = one(g_lg)
     for i in range(17): x, y = rng.uniform(-90, 190), rng.uniform(330, 470); g('torches', K.lathe('to', [(0, -.5), (.42, 0), (0, .9)], tm, 10, loc=(x, ORG['long'] + y, fl_(x, y) + 1.9)))

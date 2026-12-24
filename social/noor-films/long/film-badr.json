@@ -1,0 +1,914 @@
+[
+{
+"line": "You are fasting",
+"set": "today",
+"move": "in",
+"see": "a table by a window, low sun, a glass of water nobody touches",
+"secs": 5.1,
+"at": 0
+},
+{
+"line": "Your mouth is dry",
+"set": "clock",
+"move": "in",
+"see": "a clock on the wall, late light",
+"secs": 5.0,
+"at": 5.1
+},
+{
+"line": "Now think of",
+"set": "city",
+"move": "in",
+"see": "the first mosque in white heat",
+"secs": 5.6,
+"at": 10.1
+},
+{
+"line": "It is the second year",
+"set": "cup",
+"move": "in",
+"see": "a cup turned upside down on a mat",
+"secs": 7.1,
+"at": 15.7
+},
+{
+"line": "@verse 2:183",
+"set": "moon",
+"move": "still",
+"see": "the thin new moon over palms, the verse",
+"secs": 22.7,
+"at": 22.8
+},
+{
+"line": "No one has done it",
+"set": "few",
+"move": "side",
+"see": "seven dates, a little water in a clay bowl",
+"secs": 10.2,
+"at": 45.5
+},
+{
+"line": "It is hot",
+"set": "heat",
+"move": "glide",
+"see": "the white road of the city, heat, nobody",
+"secs": 5.8,
+"at": 55.7
+},
+{
+"line": "They left Makkah",
+"set": "bundle",
+"move": "in",
+"see": "everything somebody owns, tied in one cloth",
+"secs": 2.5,
+"at": 61.5
+},
+{
+"line": "Behind them",
+"set": "locked",
+"move": "side",
+"see": "a dark house, its door barred",
+"secs": 5.1,
+"at": 64.0
+},
+{
+"line": "For thirteen years",
+"set": "staff",
+"move": "side",
+"see": "a stick thrown away in the dust",
+"secs": 9.7,
+"at": 69.1
+},
+{
+"line": "And then one day",
+"set": "dawn",
+"move": "up",
+"see": "the first light over the roofs",
+"secs": 6.7,
+"at": 78.8
+},
+{
+"line": "@verse 22:39",
+"set": "dawn",
+"move": "still",
+"see": "the same sky, the verse",
+"secs": 22.7,
+"at": 85.5
+},
+{
+"line": "Listen to the reason",
+"set": "stonewall",
+"move": "in",
+"see": "an old wall of field stones, light moving along it",
+"secs": 6.4,
+"at": 108.2
+},
+{
+"line": "And it goes on",
+"set": "houses",
+"move": "glide",
+"see": "four houses of prayer on one hill, far apart, only their lamps",
+"secs": 10.3,
+"at": 114.6
+},
+{
+"line": "Not only mosques",
+"set": "houses",
+"move": "up",
+"see": "the four lamps, the same size, the stars above",
+"secs": 5.9,
+"at": 124.9
+},
+{
+"line": "Then news comes",
+"set": "camels",
+"move": "glide",
+"see": "a thousand camels from high above, a gold thread in the sand",
+"secs": 1.7,
+"at": 130.8
+},
+{
+"line": "The biggest caravan",
+"set": "camels",
+"move": "side",
+"see": "the long line and its long shadows, evening",
+"secs": 7.7,
+"at": 132.5
+},
+{
+"line": "Full of goods",
+"set": "goods",
+"move": "in",
+"see": "sacks, silver, folded silk",
+"secs": 8.4,
+"at": 140.2
+},
+{
+"line": "He says: whoever",
+"set": "saddle",
+"move": "in",
+"see": "a camel saddle by a door, early morning",
+"secs": 4.7,
+"at": 148.6
+},
+{
+"line": "Nobody thinks",
+"set": "city",
+"move": "glide",
+"see": "the quiet street, doors open",
+"secs": 6.6,
+"at": 153.3
+},
+{
+"line": "About three hundred",
+"set": "few2",
+"move": "glide",
+"see": "a much shorter line of camels on a wide plain",
+"secs": 7.6,
+"at": 159.9
+},
+{
+"line": "So they share",
+"set": "steps",
+"move": "down",
+"see": "one camel's track, and two lines of footprints beside it",
+"secs": 7.9,
+"at": 167.5
+},
+{
+"line": "The Prophet, peace",
+"set": "saddle",
+"move": "side",
+"see": "an empty saddle, evening",
+"secs": 3.8,
+"at": 175.4
+},
+{
+"line": "When it is his turn",
+"set": "steps",
+"move": "in",
+"see": "the footprints go on, into the light",
+"secs": 9.0,
+"at": 179.2
+},
+{
+"line": "And he says: you",
+"set": "steps",
+"move": "up",
+"see": "from the footprints to the far hills",
+"secs": 11.3,
+"at": 188.2
+},
+{
+"line": "One man is not",
+"set": "sick",
+"move": "in",
+"see": "a low bed, a lamp, a cup of water",
+"secs": 8.1,
+"at": 199.5
+},
+{
+"line": "Stay with her",
+"set": "sick",
+"move": "side",
+"see": "the lamp by the bed",
+"secs": 9.2,
+"at": 207.6
+},
+{
+"line": "And two others",
+"set": "knot",
+"move": "in",
+"see": "a rope tied in a knot, on a stone",
+"secs": 8.5,
+"at": 216.8
+},
+{
+"line": "They were let go",
+"set": "knot",
+"move": "side",
+"see": "the knot from the other side",
+"secs": 10.1,
+"at": 225.3
+},
+{
+"line": "He needs every man",
+"set": "few2",
+"move": "side",
+"see": "the short line of camels, small under the sky",
+"secs": 3.4,
+"at": 235.4
+},
+{
+"line": "And the promise was",
+"set": "knot",
+"move": "in",
+"see": "the knot, very close",
+"secs": 5.6,
+"at": 238.8
+},
+{
+"line": "He says: go home",
+"set": "road",
+"move": "glide",
+"see": "two lines of footprints turning back",
+"secs": 12.2,
+"at": 244.4
+},
+{
+"line": "But the caravan",
+"set": "well",
+"move": "in",
+"see": "an old well, camel tracks around it",
+"secs": 8.5,
+"at": 256.6
+},
+{
+"line": "There are date stones",
+"set": "stones",
+"move": "down",
+"see": "three date stones in the sand",
+"secs": 7.2,
+"at": 265.1
+},
+{
+"line": "He turns the caravan",
+"set": "coast",
+"move": "glide",
+"see": "tracks bend toward a bright sea",
+"secs": 5.4,
+"at": 272.3
+},
+{
+"line": "And he had already",
+"set": "rider",
+"move": "glide",
+"see": "a thread of dust under the moon",
+"secs": 4.3,
+"at": 277.7
+},
+{
+"line": "So now an army",
+"set": "spears",
+"move": "up",
+"see": "tips of spears over a ridge, planted in a row",
+"secs": 3.0,
+"at": 282.0
+},
+{
+"line": "Almost a thousand",
+"set": "iron",
+"move": "side",
+"see": "helmets and mail in a heap, cold light",
+"secs": 8.8,
+"at": 285.0
+},
+{
+"line": "The caravan is safe",
+"set": "coast",
+"move": "out",
+"see": "the empty coast, evening",
+"secs": 6.4,
+"at": 293.8
+},
+{
+"line": "We will go to the wells",
+"set": "wine",
+"move": "in",
+"see": "silver cups, jars, a rich carpet",
+"secs": 12.3,
+"at": 300.2
+},
+{
+"line": "On the other side, three",
+"set": "fire",
+"move": "in",
+"see": "a small fire, a few saddles around it",
+"secs": 10.5,
+"at": 312.5
+},
+{
+"line": "The Prophet does not",
+"set": "map",
+"move": "in",
+"see": "a map drawn in the sand with a stick",
+"secs": 7.5,
+"at": 323.0
+},
+{
+"line": "One friend speaks",
+"set": "fire",
+"move": "side",
+"see": "the fire, two sticks laid on it",
+"secs": 3.8,
+"at": 330.5
+},
+{
+"line": "But he asks again",
+"set": "fire",
+"move": "up",
+"see": "sparks going up",
+"secs": 5.9,
+"at": 334.3
+},
+{
+"line": "They had promised",
+"set": "city",
+"move": "side",
+"see": "a palm city far away in the evening",
+"secs": 6.6,
+"at": 340.2
+},
+{
+"line": "And one of their",
+"set": "map",
+"move": "side",
+"see": "the stick stands in the sand",
+"secs": 7.7,
+"at": 346.8
+},
+{
+"line": "If you told us",
+"set": "sea",
+"move": "in",
+"see": "the open sea, a wide road of light on it",
+"secs": 8.8,
+"at": 354.5
+},
+{
+"line": "And his face lit",
+"set": "sea",
+"move": "up",
+"see": "the light over the water",
+"secs": 6.7,
+"at": 363.3
+},
+{
+"line": "It is a place",
+"set": "plain",
+"move": "in",
+"see": "a valley between dunes and dark hills, a few wells, dusk",
+"secs": 5.1,
+"at": 370.0
+},
+{
+"line": "On one side of",
+"set": "camp",
+"move": "glide",
+"see": "a hundred fires, large tents, night",
+"secs": 4.7,
+"at": 375.1
+},
+{
+"line": "On the other side, people",
+"set": "camp2",
+"move": "glide",
+"see": "a few small fires in the dark",
+"secs": 5.8,
+"at": 379.8
+},
+{
+"line": "And then two gifts",
+"set": "clouds",
+"move": "up",
+"see": "clouds closing over the moon",
+"secs": 4.6,
+"at": 385.6
+},
+{
+"line": "Who can sleep",
+"set": "embers",
+"move": "in",
+"see": "a fire burning down to embers",
+"secs": 3.8,
+"at": 390.2
+},
+{
+"line": "And the second is rain",
+"set": "rain",
+"move": "in",
+"see": "rain on sand, very close",
+"secs": 2.5,
+"at": 394.0
+},
+{
+"line": "It washed them",
+"set": "rain",
+"move": "side",
+"see": "rain running down a tent of dark wool",
+"secs": 5.8,
+"at": 396.5
+},
+{
+"line": "@verse 8:11",
+"set": "rain",
+"move": "still",
+"see": "rain over the whole valley, the verse",
+"secs": 22.7,
+"at": 402.3
+},
+{
+"line": "Everybody is asleep",
+"set": "tree",
+"move": "in",
+"see": "one tree alone, after the rain, nobody under it",
+"secs": 8.8,
+"at": 425.0
+},
+{
+"line": "What does he say",
+"set": "tree",
+"move": "side",
+"see": "the tree and the stars",
+"secs": 9.7,
+"at": 433.8
+},
+{
+"line": "O God, if this",
+"set": "tree",
+"move": "up",
+"see": "up through the branches to the sky",
+"secs": 9.7,
+"at": 443.5
+},
+{
+"line": "He keeps his arms",
+"set": "cloak",
+"move": "in",
+"see": "a cloak on the wet sand by the root of the tree",
+"secs": 11.5,
+"at": 453.2
+},
+{
+"line": "and puts it back",
+"set": "cloak",
+"move": "side",
+"see": "the cloak folded on a stone",
+"secs": 9.2,
+"at": 464.7
+},
+{
+"line": "You know that God",
+"set": "tree2",
+"move": "out",
+"see": "the tree, the first line of light behind it",
+"secs": 15.2,
+"at": 473.9
+},
+{
+"line": "It is Friday",
+"set": "high",
+"move": "glide",
+"see": "the plain at dawn from a great height",
+"secs": 9.2,
+"at": 489.1
+},
+{
+"line": "The Prophet walks",
+"set": "line",
+"move": "glide",
+"see": "one straight line drawn in the sand, very long",
+"secs": 3.0,
+"at": 498.3
+},
+{
+"line": "And then he says: stand",
+"set": "wide",
+"move": "up",
+"see": "the sky opens from edge to edge, gold",
+"secs": 8.8,
+"at": 501.3
+},
+{
+"line": "There is a man",
+"set": "dates",
+"move": "in",
+"see": "three dates on a flat stone",
+"secs": 9.7,
+"at": 510.1
+},
+{
+"line": "I hope I will",
+"set": "dates",
+"move": "side",
+"see": "the dates, very close, morning light on them",
+"secs": 8.8,
+"at": 519.8
+},
+{
+"line": "He looks at the dates",
+"set": "dates",
+"move": "down",
+"see": "the dates again",
+"secs": 9.4,
+"at": 528.6
+},
+{
+"line": "And he opened",
+"set": "fall",
+"move": "down",
+"see": "dates fall into the sand",
+"secs": 3.2,
+"at": 538.0
+},
+{
+"line": "Three men come",
+"set": "empty",
+"move": "in",
+"see": "the empty ground in the middle, wind",
+"secs": 9.3,
+"at": 541.2
+},
+{
+"line": "He sends his own",
+"set": "empty",
+"move": "side",
+"see": "three swords standing in the sand",
+"secs": 4.5,
+"at": 550.5
+},
+{
+"line": "Then the lines meet",
+"set": "dust",
+"move": "in",
+"see": "a wall of dust, light inside it",
+"secs": 3.5,
+"at": 555.0
+},
+{
+"line": "Two boys are",
+"set": "dust",
+"move": "side",
+"see": "dust passing the sun",
+"secs": 11.5,
+"at": 558.5
+},
+{
+"line": "uncle, which one",
+"set": "dust",
+"move": "up",
+"see": "the dust thick, a small opening of sky",
+"secs": 11.4,
+"at": 570.0
+},
+{
+"line": "And they went",
+"set": "hawks",
+"move": "glide",
+"see": "two streaks through the dust",
+"secs": 4.5,
+"at": 581.4
+},
+{
+"line": "And there was help",
+"set": "light",
+"move": "up",
+"see": "light comes down through the dust, no form in it",
+"secs": 9.1,
+"at": 585.9
+},
+{
+"line": "@verse 8:17",
+"set": "settle",
+"move": "still",
+"see": "the dust settles, silence, the verse",
+"secs": 22.7,
+"at": 595.0
+},
+{
+"line": "By noon it is",
+"set": "after",
+"move": "in",
+"see": "noon, the plain empty, marks everywhere in the sand",
+"secs": 7.2,
+"at": 617.7
+},
+{
+"line": "Seventy of them",
+"set": "after",
+"move": "side",
+"see": "shields and helmets left lying",
+"secs": 12.7,
+"at": 624.9
+},
+{
+"line": "What you do when",
+"set": "plain2",
+"move": "glide",
+"see": "long evening light on the plain",
+"secs": 10.5,
+"at": 637.6
+},
+{
+"line": "There was no",
+"set": "well2",
+"move": "in",
+"see": "the dry well, evening",
+"secs": 5.9,
+"at": 648.1
+},
+{
+"line": "And the Prophet stood",
+"set": "well2",
+"move": "down",
+"see": "the dark inside the well",
+"secs": 11.9,
+"at": 654.0
+},
+{
+"line": "We found that",
+"set": "well2",
+"move": "out",
+"see": "the well, small in the valley, the last light",
+"secs": 7.5,
+"at": 665.9
+},
+{
+"line": "A messenger rides",
+"set": "palmroad",
+"move": "in",
+"see": "the road into the palm city, late sun",
+"secs": 7.7,
+"at": 673.4
+},
+{
+"line": "They are putting",
+"set": "grave",
+"move": "in",
+"see": "a small heap of fresh earth, a palm branch on it",
+"secs": 4.3,
+"at": 681.1
+},
+{
+"line": "On the day",
+"set": "grave",
+"move": "side",
+"see": "the same place, dusk",
+"secs": 6.6,
+"at": 685.4
+},
+{
+"line": "A mother comes",
+"set": "door",
+"move": "in",
+"see": "an open door, warm light inside",
+"secs": 9.0,
+"at": 692.0
+},
+{
+"line": "If he is in",
+"set": "garden",
+"move": "up",
+"see": "leaves and light, high up",
+"secs": 14.4,
+"at": 701.0
+},
+{
+"line": "And then there are",
+"set": "rope",
+"move": "in",
+"see": "rope lying on the sand, cut",
+"secs": 9.6,
+"at": 715.4
+},
+{
+"line": "One of those",
+"set": "bread",
+"move": "in",
+"see": "two bowls: bread in one, dates in the other",
+"secs": 12.8,
+"at": 725.0
+},
+{
+"line": "Bread was",
+"set": "bread",
+"move": "side",
+"see": "the bread moves closer than the dates",
+"secs": 10.5,
+"at": 737.8
+},
+{
+"line": "Some of them had",
+"set": "purse",
+"move": "in",
+"see": "an empty purse on a wooden table",
+"secs": 7.7,
+"at": 748.3
+},
+{
+"line": "So this was",
+"set": "slate",
+"move": "in",
+"see": "a child's writing board, white, a reed pen",
+"secs": 7.9,
+"at": 756.0
+},
+{
+"line": "Think about it",
+"set": "slate",
+"move": "side",
+"see": "one letter in wet ink, the first one",
+"secs": 8.9,
+"at": 763.9
+},
+{
+"line": "Do you remember",
+"set": "slate",
+"move": "in",
+"see": "the letter, very close",
+"secs": 5.0,
+"at": 772.8
+},
+{
+"line": "And among the money",
+"set": "necklace",
+"move": "in",
+"see": "silver and coins on a cloth, a necklace among them",
+"secs": 11.5,
+"at": 777.8
+},
+{
+"line": "The Prophet saw",
+"set": "necklace",
+"move": "side",
+"see": "the necklace alone",
+"secs": 5.0,
+"at": 789.3
+},
+{
+"line": "It was his own",
+"set": "necklace",
+"move": "in",
+"see": "the stones of the necklace, very close, lamp light",
+"secs": 9.0,
+"at": 794.3
+},
+{
+"line": "She took it off",
+"set": "necklace",
+"move": "up",
+"see": "the lamp behind it",
+"secs": 7.1,
+"at": 803.3
+},
+{
+"line": "He asked them",
+"set": "necklace",
+"move": "side",
+"see": "the cloth folded over the necklace",
+"secs": 16.5,
+"at": 810.4
+},
+{
+"line": "This is not",
+"set": "plain3",
+"move": "glide",
+"see": "the plain today, quiet, evening",
+"secs": 12.6,
+"at": 826.9
+},
+{
+"line": "@verse 3:123",
+"set": "plain3",
+"move": "still",
+"see": "the same plain, the verse",
+"secs": 22.7,
+"at": 839.5
+},
+{
+"line": "When you were",
+"set": "few3",
+"move": "side",
+"see": "the bowl with a few dates, an empty saddle",
+"secs": 9.1,
+"at": 862.2
+},
+{
+"line": "Look at what",
+"set": "knot2",
+"move": "in",
+"see": "the knot",
+"secs": 7.7,
+"at": 871.3
+},
+{
+"line": "Their leader walked",
+"set": "steps2",
+"move": "in",
+"see": "the footprints, gold",
+"secs": 3.8,
+"at": 879.0
+},
+{
+"line": "They prayed as",
+"set": "tree3",
+"move": "in",
+"see": "the tree, first light",
+"secs": 9.0,
+"at": 882.8
+},
+{
+"line": "And when they won",
+"set": "bread2",
+"move": "in",
+"see": "the bread and the dates",
+"secs": 9.1,
+"at": 891.8
+},
+{
+"line": "Your battle",
+"set": "street",
+"move": "in",
+"see": "a city street of today at night, through a window",
+"secs": 3.8,
+"at": 900.9
+},
+{
+"line": "It may be your",
+"set": "phone",
+"move": "in",
+"see": "a phone on a table, its screen dark",
+"secs": 10.3,
+"at": 904.7
+},
+{
+"line": "And you look at",
+"set": "few4",
+"move": "down",
+"see": "one date, half a glass of water",
+"secs": 7.1,
+"at": 915.0
+},
+{
+"line": "Do what you can",
+"set": "today",
+"move": "side",
+"see": "the table, the sun almost down",
+"secs": 3.0,
+"at": 922.1
+},
+{
+"line": "And open your",
+"set": "cloak2",
+"move": "in",
+"see": "the cloak on the sand, first light on it",
+"secs": 4.5,
+"at": 925.1
+},
+{
+"line": "The sun is almost",
+"set": "today",
+"move": "in",
+"see": "the glass of water with the sun in it",
+"secs": 5.9,
+"at": 929.6
+},
+{
+"line": "Before you drink",
+"set": "today",
+"move": "still",
+"see": "the same glass, the last light",
+"secs": 13.5,
+"at": 935.5
+}
+]
