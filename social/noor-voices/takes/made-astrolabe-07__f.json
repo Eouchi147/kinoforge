@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "They looked up to know when to bow down.",
+"duration": 2.69,
+"heard": "They looked up to know when to bow down.",
+"words": [
+[
+0.0,
+0.42,
+"They"
+],
+[
+0.42,
+0.62,
+"looked"
+],
+[
+0.62,
+0.78,
+"up"
+],
+[
+0.78,
+0.94,
+"to"
+],
+[
+0.94,
+1.24,
+"know"
+],
+[
+1.24,
+1.54,
+"when"
+],
+[
+1.54,
+1.68,
+"to"
+],
+[
+1.68,
+1.9,
+"bow"
+],
+[
+1.9,
+2.18,
+"down."
+]
+]
+}

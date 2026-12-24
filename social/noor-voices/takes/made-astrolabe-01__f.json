@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "It is made of brass. And it opens.",
+"duration": 2.92,
+"heard": "It is made of brass, and it opens.",
+"words": [
+[
+0.0,
+0.38,
+"It"
+],
+[
+0.38,
+0.46,
+"is"
+],
+[
+0.46,
+0.62,
+"made"
+],
+[
+0.62,
+0.74,
+"of"
+],
+[
+0.74,
+1.12,
+"brass,"
+],
+[
+1.62,
+1.98,
+"and"
+],
+[
+1.98,
+2.06,
+"it"
+],
+[
+2.06,
+2.3,
+"opens."
+]
+]
+}

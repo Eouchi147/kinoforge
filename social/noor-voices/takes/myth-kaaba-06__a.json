@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "The Qur'an says who to worship.",
+"duration": 2.09,
+"heard": "The Quran says who to worship.",
+"words": [
+[
+0.0,
+0.1,
+"The"
+],
+[
+0.1,
+0.4,
+"Quran"
+],
+[
+0.4,
+0.74,
+"says"
+],
+[
+0.74,
+1.1,
+"who"
+],
+[
+1.1,
+1.28,
+"to"
+],
+[
+1.28,
+1.58,
+"worship."
+]
+]
+}
