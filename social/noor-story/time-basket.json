@@ -1,0 +1,252 @@
+{
+ "end": 106.33,
+ "cuts": [
+  13.39,
+  28.91,
+  50.25,
+  55.68,
+  64.39,
+  71.97,
+  81.17,
+  89.06,
+  95.51
+ ],
+ "on": {
+  "house": 2.9,
+  "every": 6.78,
+  "cries": 9.58,
+  "hear": 10.72,
+  "hide": 11.56,
+  "heart": 14.72,
+  "river": 20.27,
+  "what": 21.31,
+  "first": 23.84,
+  "second": 26.05,
+  "box": 30.51,
+  "go": 31.37,
+  "takes": 33.04,
+  "verse": 34.25,
+  "palace": 53.54,
+  "open": 56.2,
+  "sees": 58.14,
+  "kill": 59.0,
+  "one": 66.85,
+  "another": 67.98,
+  "turns": 68.84,
+  "sister": 72.76,
+  "steps": 75.24,
+  "mother": 82.38,
+  "guards": 87.16,
+  "kept": 93.73,
+  "moses": 96.57,
+  "water": 98.29
+ },
+ "quiet": [
+  [
+   34.25,
+   49.45
+  ]
+ ],
+ "black": 101.43,
+ "title": 102.23,
+ "say": [
+  [
+   0.09,
+   2.51,
+   "A mother is holding her new baby boy.",
+   "أمّ تحمل مولودها الجديد."
+  ],
+  [
+   2.57,
+   4.99,
+   "And soldiers are going from house to house.",
+   "والجنود ينتقلون من بيت إلى بيت."
+  ],
+  [
+   5.05,
+   8.78,
+   "The king has ordered it. Every baby boy must die.",
+   "لقد أمر الملك بقتل كل مولود ذكر."
+  ],
+  [
+   8.84,
+   11.44,
+   "If the baby cries, they will hear him.",
+   "إن بكى الرضيع سمعوه."
+  ],
+  [
+   11.5,
+   13.07,
+   "Where do you hide a baby?",
+   "فأين تخفي رضيعًا؟"
+  ],
+  [
+   13.58,
+   16.0,
+   "And God puts an answer in her heart.",
+   "فألقى الله الجواب في قلبها."
+  ],
+  [
+   16.06,
+   19.07,
+   "Feed him. And when you are afraid for him,",
+   "أرضعيه. فإذا خفت عليه،"
+  ],
+  [
+   19.13,
+   21.19,
+   "put him in the river.",
+   "فألقيه في اليمّ."
+  ],
+  [
+   21.25,
+   22.32,
+   "In the river?",
+   "في اليمّ؟"
+  ],
+  [
+   22.38,
+   23.72,
+   "Then come two promises.",
+   "ثم جاء وعدان."
+  ],
+  [
+   23.78,
+   25.93,
+   "We will bring him back to you.",
+   "إنا رادّوه إليك."
+  ],
+  [
+   25.99,
+   28.59,
+   "And We will make him a messenger.",
+   "وجاعلوه من المرسلين."
+  ],
+  [
+   29.1,
+   32.11,
+   "She puts him in a box. She lets go.",
+   "وضعته في صندوق، ثم تركته."
+  ],
+  [
+   32.17,
+   34.23,
+   "And the water takes him.",
+   "فأخذه الماء."
+  ],
+  [
+   50.44,
+   53.36,
+   "It takes him to the worst place in the world.",
+   "أخذه إلى أسوأ مكان في الدنيا."
+  ],
+  [
+   53.42,
+   55.36,
+   "The palace of the king.",
+   "قصر الملك."
+  ],
+  [
+   55.87,
+   58.88,
+   "They open the box, and the queen sees him.",
+   "فتحوا الصندوق، فرأته امرأة الملك."
+  ],
+  [
+   58.94,
+   61.14,
+   "Do not kill him, she says.",
+   "قالت: لا تقتلوه."
+  ],
+  [
+   61.2,
+   64.07,
+   "He will be a joy to our eyes.",
+   "قرّة عين لي ولك."
+  ],
+  [
+   64.58,
+   66.19,
+   "Now the baby is hungry.",
+   "والآن، الرضيع جائع."
+  ],
+  [
+   66.25,
+   68.45,
+   "They bring one nurse, then another.",
+   "جاؤوا بمرضعة، ثم أخرى."
+  ],
+  [
+   68.51,
+   71.65,
+   "He turns his face away from all of them.",
+   "فأعرض عنهنّ جميعًا."
+  ],
+  [
+   72.16,
+   74.85,
+   "His big sister has been following along the river.",
+   "وكانت أخته تتبعه من بعيد."
+  ],
+  [
+   74.91,
+   77.92,
+   "She steps out and says, like it is nothing:",
+   "فتقدّمت وقالت، كأن الأمر عادي:"
+  ],
+  [
+   77.98,
+   80.85,
+   "I know a family who could feed him.",
+   "هل أدلّكم على أهل بيت يكفلونه لكم؟"
+  ],
+  [
+   81.36,
+   82.56,
+   "And so his own mother",
+   "وهكذا، أمّه نفسها"
+  ],
+  [
+   82.62,
+   85.66,
+   "is called to the palace, and she holds him again.",
+   "دُعيت، وضمّته من جديد."
+  ],
+  [
+   85.72,
+   88.74,
+   "And this time, the king's guards protect him.",
+   "وهذه المرة، حرّاس الملك يحمونه."
+  ],
+  [
+   89.25,
+   91.4,
+   "She let him go into the water,",
+   "تركته في الماء"
+  ],
+  [
+   91.46,
+   93.07,
+   "because she trusted a promise.",
+   "لأنها وثقت بالوعد."
+  ],
+  [
+   93.13,
+   95.19,
+   "And God kept His promise.",
+   "فردّه الله إليها، ووعد الله حق."
+  ],
+  [
+   95.7,
+   97.04,
+   "The boy was Moses.",
+   "كان الصبي موسى."
+  ],
+  [
+   97.1,
+   100.56,
+   "And one day, water would open for him again.",
+   "وذات يوم، سينفتح له الماء من جديد."
+  ]
+ ]
+}
