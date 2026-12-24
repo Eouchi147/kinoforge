@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "That was forty minutes ago.",
+"duration": 1.79,
+"heard": "That was 40 minutes ago.",
+"words": [
+[
+0.0,
+0.2,
+"That"
+],
+[
+0.2,
+0.34,
+"was"
+],
+[
+0.34,
+0.74,
+"40"
+],
+[
+0.74,
+0.98,
+"minutes"
+],
+[
+0.98,
+1.26,
+"ago."
+]
+]
+}

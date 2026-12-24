@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "Put it in another room.",
+"duration": 1.42,
+"heard": "Put it in another room.",
+"words": [
+[
+0.0,
+0.28,
+"Put"
+],
+[
+0.28,
+0.4,
+"it"
+],
+[
+0.4,
+0.52,
+"in"
+],
+[
+0.52,
+0.76,
+"another"
+],
+[
+0.76,
+1.06,
+"room."
+]
+]
+}

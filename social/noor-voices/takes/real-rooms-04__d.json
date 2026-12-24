@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "Then read five lines.",
+"duration": 1.52,
+"heard": "then read five lines.",
+"words": [
+[
+0.0,
+0.24,
+"then"
+],
+[
+0.24,
+0.48,
+"read"
+],
+[
+0.48,
+0.74,
+"five"
+],
+[
+0.74,
+1.04,
+"lines."
+]
+]
+}

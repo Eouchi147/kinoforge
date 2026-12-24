@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "You are not the only one.",
+"duration": 1.76,
+"heard": "you are not the only one.",
+"words": [
+[
+0.0,
+0.28,
+"you"
+],
+[
+0.28,
+0.4,
+"are"
+],
+[
+0.4,
+0.56,
+"not"
+],
+[
+0.56,
+0.76,
+"the"
+],
+[
+0.76,
+0.98,
+"only"
+],
+[
+0.98,
+1.26,
+"one."
+]
+]
+}

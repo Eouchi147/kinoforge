@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "You opened it to check the time.",
+"duration": 2.1,
+"heard": "You opened it to check the time.",
+"words": [
+[
+0.0,
+0.38,
+"You"
+],
+[
+0.38,
+0.7,
+"opened"
+],
+[
+0.7,
+0.9,
+"it"
+],
+[
+0.9,
+1.1,
+"to"
+],
+[
+1.1,
+1.32,
+"check"
+],
+[
+1.32,
+1.48,
+"the"
+],
+[
+1.48,
+1.7,
+"time."
+]
+]
+}
