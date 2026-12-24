@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- **Noor scripts:** the 60 films not drawn yet and the 30 nights of Ramadan read again against their verses and hadiths before recording; 27 lines corrected (what the source really says, or a fact that was too strong, for example Gabriel was seen twice, the crank is in most cars and not in all), sources added. `noor-voices/night.py` now makes the recording list from the scripts, so a correction can't be missed; tonight's 600 lines are in `noor-voices/next/`. The shot plan of The Wells of Badr brought up to date with its newer sets. Cost 0.
 - **noor-3d lane:** the astrolabe film was filmed whole but could not be saved (run 51558746017: 101 MB, GitHub refuses files over 100 MB). Finished films over 90 MB now go to the release `noor-3d`; the parts are joined again without filming. Cost 0.
 - **NOOR, The Road:** the small cave of the three nights now holds a mat, a water jar and a food bag (before, the three shots were bare rock); no lamp, no person. Seen on small stills only. Cost 0.
 - Noor, Little Lantern: the mother bird, whole film built (`noor-3d/lantern3`, about 66 s, one shot; neither the travellers nor the Prophet are shown). Waits for tonight's voice lines, then `times.py` sets the real times. The ant film's verse now follows the reciter word by word. Cost 0.

@@ -240,9 +240,9 @@
 },
 {
 "line": "Stay with her",
-"set": "sick",
-"scene": "r_rooms",
-"shot": 3,
+"set": "sick2",
+"scene": "house",
+"shot": 15,
 "at": 202.36130434782606,
 "first": 4845,
 "frames": 245
@@ -314,7 +314,7 @@
 "line": "He turns the caravan",
 "set": "coast",
 "scene": "r_shore",
-"shot": 5,
+"shot": 9,
 "at": 267.1243478260869,
 "first": 6399,
 "frames": 154
@@ -431,7 +431,7 @@
 "line": "And his face lit",
 "set": "sea",
 "scene": "r_shore",
-"shot": 4,
+"shot": 10,
 "at": 357.9852173913043,
 "first": 8580,
 "frames": 185

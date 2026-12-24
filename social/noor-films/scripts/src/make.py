@@ -46,7 +46,7 @@ if __name__ == '__main__':
     for s in sorted(S, key=lambda s: O.index(s) if s in O else 99):
         n = [d for d in S[s] if not d.get('ok')]; h.append(f"<h2>{e(s if s != 'كلمة' else 'Kalima, in Arabic')} <small>{len(S[s])}{' · ' + str(len(n)) + ' new' if n else ''}</small></h2>")
         for d in sorted(S[s], key=lambda d: (bool(d.get('ok')), 0)):
-            w = words(d); ar = d['lang'] == 'ar'; mi = max(1, round(w / 145)) if w > 400 else 0; t = f'{mi} min' if mi else f'{round(w / 2.5 / 5) * 5} s'; b = []; vs = d.get('verses') or ([d['verse']] if d.get('verse') else [])
+            w = words(d); ar = d['lang'] == 'ar'; mi = max(1, round(w / 145)) if w > 400 else 0; t = f'{mi} min' if mi else f'{round(w / 2.5 / 5) * 5} s'; b = []; vs = [v if 'ar' in v else {**verse(v['ref']), **v} for v in d.get('verses') or ([d['verse']] if d.get('verse') else [])]
             for i, x in enumerate(d['beats']):
                 b += [f'<h3>{e(c)}</h3>' for k, c in d.get('chapters', []) if k == i]
                 b.append(f'<p{" class=ar" if ar else ""}>' + ' '.join(f'<span class=say><i>Arabic speaker</i><b>{e(l[1])}</b>{e(l[0])}</span>' if len(l) > 2 else e(l[0]) for l in x) + '</p>')

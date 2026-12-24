@@ -1,0 +1,38 @@
+"""One night of recording: every line of the approved scripts that has no take yet, in the order below, up to a limit (the free models answer 1,000 requests a day, shared with another project; they start again at 00:00 UTC).
+Usage: python3 night.py <out.json> [limit 600]. The words come from ../noor-films/scripts/<film>.json, so a correction made there is what gets recorded. Pushing the result as jobs/<name>.json starts the recording."""
+import json, os, re, sys
+H = os.path.dirname(os.path.abspath(__file__)); S = H + '/../noor-films/scripts/'; lim = int(sys.argv[2]) if len(sys.argv) > 2 else 600
+WHO = dict(asked='d', culture='d', say='d', lantern='d', real='d', creations='a', angels='a', myth='a', juz='a', made='f', days='f', names='f', story='f', film='f', kalima='weston')
+ORDER = '''lantern-ant say-salam juz-30 names-wadud creations-mountain creations-rain creations-camel asked-white asked-fast asked-pork asked-hair story-basket story-sleepers myth-moon myth-dogs
+lantern-bird real-phone culture-eye culture-housework made-camera made-map days-1 days-2 film-badr film-trailer film-eid
+kalima kalima-hamd kalima-salam kalima-rahma kalima-tawba kalima-taqwa kalima-baraka kalima-subhan
+creations-throne creations-you myth-innocent myth-jesus myth-women asked-death asked-god asked-words culture-colour culture-daughters culture-divorce culture-funeral lantern-tree lantern-camel lantern-smile lantern-branch
+creations-jinn angels names-sami names-ghaffar names-latif names-jabbar names-razzaq names-hafiz names-nur real-again real-anxiety real-alone real-unanswered real-anger real-family real-focus days-3 days-4 days-5 days-6 days-7 days-8 days-9 days-10 days-11 days-12
+story-joseph story-thawr story-rock story-makkah story-fire made-surgery made-algorithm made-crank say-bismillah say-alhamdulillah say-inshallah say-quran say-muhammad lantern-hoopoe lantern-nughayr myth-mary'''.split() + [f'juz-{i}' for i in range(1, 30)]
+MORE = {'lantern-ant': [('lantern-ant-20', 'd', 'en', "This is how the Qur'an tells it.")]}  # lines a film needs that the script does not have; Little Lantern's ant was recorded before the scripts had numbers
+def lines(f):  # the narrator's beat is one take; where an Arabic speaker comes in, the beat is cut there
+    d = json.load(open(S + f + '.json')); out = []; who = WHO[f.split('-')[0]]
+    for b in d['beats']:
+        cur = []
+        for l in b:
+            if len(l) > 2:
+                if cur: out.append((who, 'en', ' '.join(cur))); cur = []
+                out.append(('weston', 'ar', l[1]))
+            else: cur.append(l[0])
+        if cur: out.append((who, d['lang'], ' '.join(cur)))
+    return [(f'{f}-f{i:02d}', *x) for i, x in enumerate(out)]
+def long(f):  # the long films are cut finer, in their own jobs
+    J = json.load(open(H + '/jobs/20-films-rest.json')); J2 = json.load(open(H + '/jobs/25-shorts-two.json')); T = {**J['texts'], **J2['texts']}; return [(t, 'f', 'en', T[t]['text']) for t in sorted(T) if re.fullmatch(f + r'-\d+', t)]
+have = lambda t, v: os.path.exists(f'{H}/takes/{t}__{v}.json')
+do, texts, n = [], {}, {}
+for f in ORDER:
+    L = MORE[f] if f in MORE else long(f) if f == 'film-badr' else lines(f)
+    for t, v, lang, s in L:
+        if have(t, v):
+            if json.load(open(f'{H}/takes/{t}__{v}.json'))['text'].strip() == s.strip(): continue
+            print('said differently before, again:', t)
+        if len(do) >= lim: print('left for the next night:', f); break
+        do.append([v, t]); texts[t] = {'text': s, 'lang': lang}; n[f] = n.get(f, 0) + 1
+W = {'model': 'heygen/heygen-voice-1-turbo:free', 'voice': 'weston', 'format': 'pcm', 'pcm_rate': 44100}
+json.dump({'texts': texts, 'voices': {**{k: {'narrator': k} for k in 'adf'}, 'weston': W}, 'do': do}, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+print(len(do), 'lines', n)
