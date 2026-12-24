@@ -17,8 +17,8 @@ def quilt(K, mat, bx, hy, bw, bl):  # a real cover that fell on a real mattress
 def build(bpy, ctx):
     import mathutils; K = Kit(bpy); r = np.random.default_rng(4); S = dict(K=K, room=[]); K.world('#16233f', .8)
     WL = [tile(K, 'wall%d' % i, 'white_plaster_02', 2.2, c, .9, .6) for i, c in enumerate(('#b9b49a', '#7e8a6c', '#a5705a', '#6f8791', '#c9a86a', '#8c7a92', '#94a08f'))]; FL = [tile(K, 'fl%d' % i, t, 1.6, c) for i, (t, c) in enumerate((('herringbone_parquet', '#d8c0a0'), ('oak_veneer_01', '#c8a888'), ('wood_table_001', '#b89878')))]
-    slab = tile(K, 'slab', 'clay_plaster', 3, '#5b5f66', .85, .8); wood = [tile(K, 'wd%d' % i, 'oak_veneer_01', .8, c) for i, c in enumerate(('#c79a6a', '#7a5236', '#e6d6bd'))]; LN = [tile(K, 'ln%d' % i, 'rough_linen', .5, c, .95, .8) for i, c in enumerate(('#e9e2d2', '#8fa3ad', '#c98e6b', '#7d8a5a', '#b9a3b4', '#d8b765'))]; dark = K.mat('dark', '#0c0d10', .12, .3); white = K.mat('white', '#efe9dc', .5); gold = K.mat('gold', '#d6a64a', .3, 1)
-    P = {n: prop(K, n) for n in ('potted_plant_01', 'anthurium_botany_01', 'calathea_orbifolia_01', 'WoodenChair_01', 'dining_chair_02', 'wooden_stool_01', 'ceramic_vase_01', 'ceramic_vase_02', 'wicker_basket_01', 'ArmChair_01', 'Rockingchair_01')}
+    slab = tile(K, 'slab', 'clay_plaster', 3, '#5b5f66', .85, .8); wood = [tile(K, 'wd%d' % i, 'oak_veneer_01', .8, c) for i, c in enumerate(('#c79a6a', '#7a5236', '#e6d6bd'))]; LN = [tile(K, 'ln%d' % i, 'rough_linen', .5, c, .95, .8) for i, c in enumerate(('#e9e2d2', '#8fa3ad', '#c98e6b', '#7d8a5a', '#b9a3b4', '#d8b765'))]; dark = K.mat('dark', '#0c0d10', .12, .3); white = K.mat('white', '#efe9dc', .5); gold = K.mat('gold', '#d6a64a', .3, 1); clay = K.mat('claypot', '#a65f3e', .85); soil = K.mat('soil', '#2a1c12', 1)
+    P = {n: prop(K, n) for n in ('potted_plant_01', 'anthurium_botany_01:b', 'calathea_orbifolia_01:a', 'WoodenChair_01', 'dining_chair_02', 'wooden_stool_01', 'ceramic_vase_01', 'ceramic_vase_02', 'wicker_basket_01', 'ArmChair_01', 'Rockingchair_01')}
     def put(n, x, y, z, h, rz, par):
         m = P.get(n)
         if m is None: return
@@ -54,7 +54,9 @@ def build(bpy, ctx):
             if hero or q.random() < .6:
                 z = 1.25 if hero else q.uniform(1.2, 1.5); K.box('shelf', (.9, .2, .03), wood[1], .005, loc=(1.22, D - .15, z), par=m); x = .82
                 while x < 1.5: w_ = q.uniform(.022, .05); hb = q.uniform(.17, .26); K.box('book', (w_, .15, hb), LN[int(q.integers(1, 6))], .003, loc=(x, D - .15, z + .015 + hb / 2), par=m); x += w_ + .003
-            pn = ('potted_plant_01', 'anthurium_botany_01', 'calathea_orbifolia_01')[int(q.integers(3))]; put(pn, 1.45, D - .5, .06, q.uniform(.6, 1.0), q.uniform(0, 6), m)
+            pn = ('potted_plant_01', 'anthurium_botany_01:b', 'calathea_orbifolia_01:a')[int(q.integers(3))]; ph_ = q.uniform(.6, 1.0); pz = q.uniform(0, 6)
+            if pn == 'potted_plant_01': put(pn, 1.45, D - .5, .06, ph_, pz, m)
+            else: K.lathe('pot', [(0, 0), (.115, 0), (.155, .24), (.172, .24), (.176, .29), (.158, .29), (.152, .262)], clay, 48, loc=(1.40, D - .52, .06), par=m); K.lathe('soil', [(0, .27), (.09, .268), (.153, .262)], soil, 32, loc=(1.40, D - .52, .06), par=m); put(pn, 1.40, D - .52, .318, .5 * ph_, pz, m)  # a pot of clay, earth in it, the plant standing in the earth
             if q.random() < .7: put(('WoodenChair_01', 'dining_chair_02', 'ArmChair_01', 'Rockingchair_01')[int(q.integers(4))], 1.2, 1.2, .07, .92, q.uniform(1.6, 3.6), m)
             if q.random() < .5: put('wicker_basket_01', -1.45, .7, .06, .34, 1, m)
             bk = None
@@ -82,6 +84,7 @@ def frame(bpy, ctx, S, i, t):
         BL.data.energy = 17 * (.65 + .6 * m[0]) * (1 - off); BL.data.color = (.36 + .28 * m[1], .58 + .2 * m[2], 1.); PL.data.energy = 3 * (.65 + .6 * m[0]) * (1 - off); PL.data.color = (.22 + .35 * m[1], .42 + .22 * m[2], 1.); q = sc.node_tree.nodes; q['SCROLL'].inputs['Location'].default_value = (0, -(jump * .13) % 1, 0); q['Principled BSDF'].inputs['Emission Strength'].default_value = 1.25 * (1 - off)
         L.data.energy = 30 * k; up.data.energy = 30 * k; sh.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 3.2 * k
         mn = (23.2 + p * .1) * 60 if not hero else 23 * 60 + 20 + 40 * ease(1.0, 3.6, t) + t * .02; hh[0].rotation_euler = (0, mn / 720 * 2 * math.pi, 0); hh[1].rotation_euler = (0, mn / 60 * 2 * math.pi, 0)
+        for o in ph.children: o.hide_render = t > tw + .35  # taken to another room, as the words say
         if hero: q['SCROLL'].inputs['Location'].default_value = (0, tape_at(t), 0); q['Principled BSDF'].inputs['Emission Strength'].default_value = 1.4 * (1 - off); PL.data.energy *= .5; BL.data.energy *= 1.15; continue
         ph.location.z = mix(.98, .70, ease(tw - .3, tw + .3, t)); ph.rotation_euler = (math.radians(mix(62, 176, ease(tw - .45, tw + .1, t))), 0, .25)
     for h, s in S['leafs']: h.rotation_euler = (0, s * -mix(1.5, .16, ease(7.9, 9.0, t)), 0)

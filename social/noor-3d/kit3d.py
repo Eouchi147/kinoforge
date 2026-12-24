@@ -92,9 +92,9 @@ def prop(K, name):
     _kept[name] = _prop(K, name); return _kept[name]
 def _prop(K, name):
     """A photoscanned or hand-made CC0 object from assets/, one mesh, standing on z = 0, in metres. None when it is not there."""
-    A = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', name, name + '.gltf'); b = K.b
+    name, _, one = name.partition(':'); A = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', name, name + '.gltf'); b = K.b  # 'plants:a' takes only the piece whose name ends in _a
     if not os.path.exists(A) or not os.path.exists(A[:-4] + 'bin'): print('missing', name); return None
-    old = set(K.D.objects); b.ops.import_scene.gltf(filepath=A); new = [o for o in K.D.objects if o not in old]; ms = [o for o in new if o.type == 'MESH']
+    old = set(K.D.objects); b.ops.import_scene.gltf(filepath=A); new = [o for o in K.D.objects if o not in old]; ms = [o for o in new if o.type == 'MESH' and (not one or o.name.endswith('_' + one))]
     b.context.view_layer.update(); b.ops.object.select_all(action='DESELECT')
     for o in ms: w = o.matrix_world.copy(); o.parent = None; o.data = o.data.copy(); o.data.transform(w); o.matrix_world.identity(); o.select_set(True)
     b.context.view_layer.objects.active = ms[0]
