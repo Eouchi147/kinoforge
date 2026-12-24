@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "Who taught her? The Qur'an answers.",
+"duration": 2.69,
+"heard": "Who taught her the Quran Answers?",
+"words": [
+[
+0.0,
+0.14,
+"Who"
+],
+[
+0.14,
+0.42,
+"taught"
+],
+[
+0.42,
+0.68,
+"her"
+],
+[
+0.68,
+1.24,
+"the"
+],
+[
+1.24,
+1.58,
+"Quran"
+],
+[
+1.58,
+2.14,
+"Answers?"
+]
+]
+}

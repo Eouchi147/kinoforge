@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "A man won the Nobel Prize for working that out.",
+"duration": 2.93,
+"heard": "A man won the Nobel Prize for working that out.",
+"words": [
+[
+0.0,
+0.1,
+"A"
+],
+[
+0.1,
+0.36,
+"man"
+],
+[
+0.36,
+0.56,
+"won"
+],
+[
+0.56,
+0.7,
+"the"
+],
+[
+0.7,
+1.02,
+"Nobel"
+],
+[
+1.02,
+1.5,
+"Prize"
+],
+[
+1.5,
+1.74,
+"for"
+],
+[
+1.74,
+2.04,
+"working"
+],
+[
+2.04,
+2.28,
+"that"
+],
+[
+2.28,
+2.48,
+"out."
+]
+]
+}
