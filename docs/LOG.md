@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor: background sounds on every video (Sam, 24 Dec): the seven approved previews were mixed again with background 4 or 6, silent under the recitation; the last 169 voice readings of the Ramadan films sent to the free voices; The Road retimed to real recitation lengths (22.6 min). Free.
 - Noor: `noor-sound/bed/bed.py` makes the two chosen backgrounds at any length, six tunes each; first complete Myth or Truth and the bee sent to Sam with them; wedding film rendering again with its verse recited. Free.
 - Noor: Sam chose backgrounds 4 (deep voices) and 6 (soft strings); Real Life opens close on the phone now (`noor-3d/phone.py` draws the screen, real cloth on the bed) and renders again with Little Lantern; the wedding film gets the recitation of 24:32 and a daylight feast. The Cave render was stopped to let the short films go first, then starts again. Free.
 - Noor, The Cave: verses last as long as a real recitation (`long/recite.py`, lengths in `recite.json`); a folded cloak replaces the heap of cloth, which read as a person under it; full film sent to the runners (60 parts). `lay.py` can lay a background and a recitation. Free.
