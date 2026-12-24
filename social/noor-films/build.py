@@ -7,7 +7,7 @@ D = json.load(open(f'{here}/scripts/{film}.json')); L = LOOKS[film]; ar = D['lan
 rate = 2.9 if lay == 'myth' else 2.3  # words a second, only when the times are guessed
 t = {'cave': 4.2, 'kalima': .5}.get(lay, .25); gap = {'cave': 1.15, 'angels': .5, 'kalima': .6, 'names': .55, 'days': .6, 'real': .36, 'myth': .16}.get(lay, .3)
 hold = {('myth', 0): 3.3, ('culture', 0): .55, ('culture', 1): .5, ('cave', 0): 1.6, ('cave', 4): 1.6, ('cave', 10): 1.4, ('cave', 11): .6, ('angels', 4): .7, ('kalima', 1): 1.6}
-lines, scenes, clips, beats = [], [], [], []; verse = None; ver = D.get('verse')
+lines, scenes, clips, beats = [], [], [], []; verse = None; ver = L.get('verse') or D.get('verse')
 if film == 'kalima': ver = {'after': 0, 'ar': 'ٱللَّهُ ٱلصَّمَدُ', 'en': 'Allah, as-Samad.', 'ref': "Qur'an 112:2"}
 for i, b in enumerate(D['beats']):
     n = [len(x[0].split()) for x in b]

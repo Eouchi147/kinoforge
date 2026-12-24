@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, Myth or Truth: the quiz page takes one story file per film (`noor-films/stories/<film>.js`); the moon god film is the first, 78 s, 41:37 recited from the reader's own pause (8.35 s); the black box film renders as before. Free.
 - Noor, You Asked: `noor-montage/white.py`, the two white sheets, 75 s, every object cut from paper (museum pieces found for it carried an internment camp and the Civil War, so none is used). Two lines corrected before recording (`noor-voices/NEXT.md`): 1.7 million pilgrims in 2026, "one of the biggest gatherings". Free.
 - Noor, Creations of Allah: `noor-creations/camel.js`, look at the camel, 83 s, ten scenes, 88:17 recited; drawn and read in stills, waiting for its voice lines. Free.
 - Noor, The Cave: a closed clay lamp with its flame at the mouth, finer mat; the full film (16 min) sent to the runners, 60 parts. Free.
