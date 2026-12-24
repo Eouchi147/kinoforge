@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor: every verse shown in a film now gets a real human recitation with nothing under it (Sam's rule); Myth or Truth timed to Qur'an 106:3 and re-rendered. Six background sound options made from CC BY singer recordings and CC0 instruments (`social/noor-sound/bed`), waiting for Sam's pick. Free.
 - 02:00 Noor videos: noor-long lane can redo only the failed parts and reuse an earlier run's finished ones ("only", "also"); The Cave stills part 1 again (night earth picture was missing in run 51474091130). First complete short, Myth or Truth (Kaaba), and the bee preview sent to Sam. Cost 0.
 - 01:45 Noor videos: Sam approved the paper montage; Kalima gets a palm shadow that lies still on the paper (Sam's note); new flat animated world `social/noor-creations` (canvas, 30 fps, first film: the bee); 3D lane keeps a clean picture without words (`done/<scene>-clean.mp4`), Little Lantern rendered again for it because its words ran over the horses. Cost 0.
 - 01:35 Noor videos: paper montage finished and sent to Sam for a yes; the documentary gets bigger, darker words; voice job for the first Creations of Allah film in the flat animated style (the bee). Free, runners only.

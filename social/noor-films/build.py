@@ -25,7 +25,7 @@ for i, b in enumerate(D['beats']):
     for q, (ln, img, fx, cam) in enumerate(S): scenes.append({'img': img, 'fx': fx, 'cam': cam, 't0': b0 if q == 0 else round(st[ln][0] - .3, 2), 't1': round(st[S[q + 1][0]][0] + .1, 2) if q + 1 < len(S) else round(e - .05, 2)})
     beats.append((t, e)); t = e
     if ver and ver['after'] == i:
-        d = 4.6 if film != 'cave' else 6.; verse = dict(ver, t0=round(t + .1, 2), t1=round(t + d, 2)); t += d + .3; scenes[-1]['t1'] = round(t, 2)
+        d = ver.get('sec', 4.6 if film != 'cave' else 6.); verse = dict(ver, t0=round(t + .1, 2), t1=round(t + d, 2)); t += d + .3; scenes[-1]['t1'] = round(t, 2)
 if film == 'cave': img, fx, cam = L['end_img']; scenes.append({'img': img, 'fx': fx, 'cam': cam, 't0': t - .3, 't1': t + 5.6}); title = t; t += 5.4
 # merge neighbours that share a picture, so the camera never jumps on the same painting
 m = [scenes[0]]
