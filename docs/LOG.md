@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, Creations of Allah: `noor-creations/camel.js`, look at the camel, 83 s, ten scenes, 88:17 recited; drawn and read in stills, waiting for its voice lines. Free.
 - Noor, The Cave: a closed clay lamp with its flame at the mouth, finer mat; the full film (16 min) sent to the runners, 60 parts. Free.
 - Noor, long films: all 329 pictures of Badr, The Night of Decree and The Road read; the pack saddles' bows meet at the top now, the folded cloak lies on the sand, the footprints have no edge, the cloak in the house gets moonlight through the door. Little Lantern joined from run 51492739554 without filming. Free.
 - Noor, The Cave: inside the cave the lamp, mat, bowl, jar and bag now rest on the rock (they floated a few centimetres above it) and the mat is plaited palm; the last seven seconds of the preview filmed again. The Wells of Badr: the fallen cloak lies flat and the folded one is folded (never a heap), the saddle rests on its stone, no square edges around the footprints, first light brighter. Faith or Culture: the folded cloak in daylight. All Arabic subtitles: the blessing after every mention of the Prophet (47 files). Free.
