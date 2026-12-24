@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "She could hide. But she called her friends.",
+"duration": 2.9,
+"heard": "She could hide, but she called her friends.",
+"words": [
+[
+0.0,
+0.38,
+"She"
+],
+[
+0.38,
+0.52,
+"could"
+],
+[
+0.52,
+0.86,
+"hide,"
+],
+[
+1.42,
+1.6,
+"but"
+],
+[
+1.6,
+1.74,
+"she"
+],
+[
+1.74,
+1.96,
+"called"
+],
+[
+1.96,
+2.14,
+"her"
+],
+[
+2.14,
+2.42,
+"friends."
+]
+]
+}

@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "A little ant felt the ground shake.",
+"duration": 2.58,
+"heard": "A little ant felt the ground shake.",
+"words": [
+[
+0.0,
+0.4,
+"A"
+],
+[
+0.4,
+0.56,
+"little"
+],
+[
+0.56,
+0.88,
+"ant"
+],
+[
+0.88,
+1.2,
+"felt"
+],
+[
+1.2,
+1.38,
+"the"
+],
+[
+1.38,
+1.66,
+"ground"
+],
+[
+1.66,
+2.02,
+"shake."
+]
+]
+}
