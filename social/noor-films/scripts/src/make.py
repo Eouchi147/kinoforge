@@ -1,5 +1,5 @@
 """Turns the script files (src/*.txt) into the film files (../<id>.json) and one page to read them all on a phone. Usage: make.py page.html
-A script: "=== id | title | series | layout | lang", then "src ..." lines, then lines "spoken | subtitle", an empty line between beats, "@verse 2:255" for a verse on screen in silence. Old scripts that live only as json are on the page too."""
+A script: "=== id | title | series | layout | lang", then "src ..." lines, then lines "spoken | subtitle", an empty line between beats, "@verse 2:255" for a verse on screen in silence, "cover", "cap", "tags" and "page" for the post. Old scripts that live only as json are on the page too."""
 import glob, html, json, os, re, sys, urllib.request
 H = os.path.dirname(os.path.abspath(__file__)); V = os.path.join(H, 'verses.json'); C = json.load(open(V)) if os.path.exists(V) else {}
 def verse(r):
@@ -20,6 +20,11 @@ def parse(p):
             if l == '=== end': break
             q = [x.strip() for x in l[3:].split('|')]; long = q[3] == 'long'; d = {'id': q[0], 'title': q[1], 'series': q[2], 'layout': q[3], 'size': [1920, 1080] if long else [1080, 1920], 'lang': q[4] if len(q) > 4 else 'en', 'sources': [], 'beats': [[]]}
         elif l.startswith('src '): d['sources'].append(l[4:])
+        elif l.startswith('cover '): d['cover'] = l[6:]  # the few words on the thumbnail
+        elif l.startswith('cap '): d.setdefault('caption', []).append(l[4:])
+        elif l.startswith('tags '): d['tags'] = l[5:].split()
+        elif l.startswith('flag '): d.setdefault('flags', []).append(l[5:])  # a point the owner should weigh before saying yes
+        elif l.startswith('page '): d['page'] = l[5:]  # where on noorcodex.com the film leads
         elif l.startswith('# '): d.setdefault('chapters', []).append([len([b for b in d['beats'] if b]), l[2:]])
         elif l.startswith('@verse'): d.setdefault('verses', []).append({'after': len([b for b in d['beats'] if b]) - 1, **verse(l.split()[1])})
         elif l.startswith('@say '): a, b = l[5:].split(' | '); d['beats'][-1].append([b, a, 'say'])  # said by the Arabic speaker, the narrator hands over just before

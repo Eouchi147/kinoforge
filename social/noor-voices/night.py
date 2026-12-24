@@ -23,6 +23,8 @@ def lines(f):  # the narrator's beat is one take; where an Arabic speaker comes 
     return [(f'{f}-f{i:02d}', *x) for i, x in enumerate(out)]
 def long(f):  # the long films are cut finer, in their own jobs
     J = json.load(open(H + '/jobs/20-films-rest.json')); J2 = json.load(open(H + '/jobs/25-shorts-two.json')); T = {**J['texts'], **J2['texts']}; return [(t, 'f', 'en', T[t]['text']) for t in sorted(T) if re.fullmatch(f + r'-\d+', t)]
+sys.path.insert(0, H + '/../noor-window'); import duas  # Say This: the Arabic speaker reads the whole prayer once; verses are left to a real reciter
+MORE.update({i: [(i, 'weston', 'ar', ' '.join(d['rows']))] for i, d in duas.ALL.items() if not d['verse']}); ORDER = list(MORE) + [f for f in ORDER if f not in MORE]
 have = lambda t, v: os.path.exists(f'{H}/takes/{t}__{v}.json')
 do, texts, n = [], {}, {}
 for f in ORDER:

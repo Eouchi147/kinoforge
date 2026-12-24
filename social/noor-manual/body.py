@@ -42,7 +42,8 @@ class Person:
         B, T = s.d['f_body'], s.d['f_tights']; b, t = s.V[B].mean(1), s.V[T].mean(1); wr = lambda c: np.minimum(*[(c - s.j(f'lowerarm02.{q}')) @ unit(s.j(f'lowerarm02.{q}') - s.j(f'wrist.{q}')) + 9 * (np.sign(c[:, 0]) != (1 if q == 'L' else -1)) for q in 'LR'])
         arm = np.abs(t[:, 0]) - .2 - .2 * (.56 - t[:, 2]) > 0; up = t[:, 2] > .035; lin = lambda x, a, b: np.clip((x - a) / (b - a), 0, 1)
         def shirt(v): a = lin(np.abs(v[:, 0]), .2, .5); return .014 + .014 * a
-        def legs(v): return .012 + .03 * lin(v[:, 2], -.1, -.7)
+        kz = s.j('lowerleg01.L')[2]; ky = s.j('lowerleg01.L')[1]
+        def legs(v): return .012 + .03 * lin(v[:, 2], -.1, -.7) + .013 * np.exp(-((v[:, 2] - kz - .012) / .055) ** 2) * lin(v[:, 1], ky + .01, ky - .06)  # the knee shows through
         s.meshes = [Mesh(s, B[(b[:, 2] - .7 * np.maximum(b[:, 1], 0) > .612) & (np.abs(b[:, 0]) < .11)], HEAD), Mesh(s, T[(t[:, 2] > .02) & (wr(t) > -.16)], SHIRT, shirt, 8, 1, .03), Mesh(s, T[(t[:, 2] < .24) & (np.abs(t[:, 0]) < .3)], PANTS, legs, 8, 1, .012),
             Mesh(s, B[(wr(b) < .02) & (np.abs(b[:, 0]) > .3)], HAND), Mesh(s, B[(b[:, 2] < -.60)], FOOT)]
         h, sh, tr, *_ = s.meshes; v = sh.V; arm = lin((sh.W * np.isin(sh.K, [k for n, k in s.i.items() if n.startswith(('upperarm', 'lowerarm', 'wrist'))])).sum(1), .25, .6); low = (1 - arm) * lin(v[:, 2], .44, .30); ax = np.interp(v[:, 2], [.0, .15, .3, .45], [.196, .186, .176, .172]); f, b = np.interp(v[:, 2], [.0, .15, .3, .45], [-.128, -.134, -.144, -.150]), np.interp(v[:, 2], [.0, .1, .25, .45], [.150, .148, .125, .105])
@@ -79,8 +80,8 @@ class Person:
             if nm[:-2] == 'upperleg01' and feet and sd in feet:
                 h = feet[sd]; e, w, A, B = s.limb(f'upperleg01.{sd}', f'lowerleg01.{sd}', f'foot.{sd}', p[k], np.asarray(h['at'], float), h.get('pole', (0, -1, 0)), X); R[k] = A; fixed |= {f'upperleg02.{sd}': A, f'lowerleg01.{sd}': B, f'lowerleg02.{sd}': B, f'foot.{sd}': h.get('R', np.eye(3))}
             if nm.startswith('finger') and fingers and sd in fingers:
-                c, sp = fingers[sd]; f, g = int(nm[6]), int(nm[8]); w = s.j(f'wrist.{sd}'); pn = unit(np.cross(s.j(f'finger2-1.{sd}') - w, s.j(f'finger5-1.{sd}') - w)) * (1 if sd == 'L' else -1); d = unit(s.tail[k] - s.head[k]); hinge = np.cross(d, pn)
-                L = rot(hinge, (c if np.isscalar(c) else c[f - 1]) * (.7 if f == 1 else 1)); L = (rot(pn, sp * (f - 3) * (1 if sd == 'L' else -1)) @ L) if g == 1 and f > 1 else L; R[k] = R[q] @ L
+                c, sp = fingers[sd]; f, g = int(nm[6]), int(nm[8]); w = s.j(f'wrist.{sd}'); pn = unit(np.cross(s.j(f'finger2-1.{sd}') - w, s.j(f'finger5-1.{sd}') - w)) * (-1 if sd == 'L' else 1); d = unit(s.tail[k] - s.head[k]); hinge = np.cross(d, pn)
+                L = rot(hinge, (c if np.isscalar(c) else c[f - 1]) * (.7 if f == 1 else 1)); L = (rot(pn, sp * (f - 3) * (-1 if sd == 'L' else 1)) @ L) if g == 1 and f > 1 else L; R[k] = R[q] @ L
         s.R, s.p = R, p; return s
     def joint(s, n): return s.p[s.i[n]]
     def shape(s, m):
@@ -98,7 +99,7 @@ def slerp(A, B, k):
     Q = A.T @ B; t = np.degrees(np.arccos(np.clip((np.trace(Q) - 1) / 2, -1, 1))); ax = np.array([Q[2, 1] - Q[1, 2], Q[0, 2] - Q[2, 0], Q[1, 0] - Q[0, 1]]); return A if t < 1e-3 else A @ rot(ax, t * k)
 def palm(P, sd, point, face):
     """how a hand is turned so that the fingers point one way and the palm looks another"""
-    w = P.j(f'wrist.{sd}'); d = P.j(f'finger3-1.{sd}') - w; n = np.cross(P.j(f'finger2-1.{sd}') - w, P.j(f'finger5-1.{sd}') - w) * (1 if sd == 'L' else -1); return frame(point, face) @ frame(d, n).T
+    w = P.j(f'wrist.{sd}'); d = P.j(f'finger3-1.{sd}') - w; n = np.cross(P.j(f'finger2-1.{sd}') - w, P.j(f'finger5-1.{sd}') - w) * (-1 if sd == 'L' else 1); return frame(point, face) @ frame(d, n).T
 def side(sd): return 1. if sd == 'L' else -1.
 FEET = .105  # half the distance between the ankles
 def bow(P, k, flat=1., lift=0., hands=None, arms=1.):
@@ -108,6 +109,6 @@ def bow(P, k, flat=1., lift=0., hands=None, arms=1.):
     feet = {q: dict(at=(side(q) * FEET, .0, an), pole=(side(q) * .08, -1, 0), R=rot((0, 0, 1), side(q) * 3)) for q in 'LR'}; H = {}; F = {}
     P.pose(root, pitch, 0, 0, 0, None, feet)
     for q in 'LR':
-        s = side(q); kn = P.joint(f'lowerleg01.{q}'); sh = P.joint(f'upperarm01.{q}'); a = np.array([s * .235, sh[1] + .02, .055]); b = kn + np.array([s * .012, -.078, .10]); w = mix(a, b, h) + np.array([s * .05, -.14, 0]) * np.sin(np.pi * h) * (1 - .6 * e)
-        H[q] = dict(at=w, pole=mix((s * .35, 1, 0), (s * 1., .25, .1), h), R=slerp(palm(P, q, (s * .05, -.12, -1), (-s, .1, 0)), palm(P, q, (s * .10, -.10, -1), (-s * .12, 1, -.1)), h)); F[q] = (mix(16, 9, h), mix(0, 7, h))
+        s = side(q); kn = P.joint(f'lowerleg01.{q}'); sh = P.joint(f'upperarm01.{q}'); a = np.array([s * .235, sh[1] + .02, .055]); b = kn + np.array([s * .010, -.146, .068]); w = mix(a, b, h) + np.array([s * .05, -.14, 0]) * np.sin(np.pi * h) * (1 - .6 * e)
+        H[q] = dict(at=w, pole=mix((s * .35, 1, 0), (s * 1., .25, .1), h), R=slerp(palm(P, q, (s * .05, -.12, -1), (-s, .1, 0)), palm(P, q, (s * .10, .13, -1), (-s * .16, 1, .13)), h)); F[q] = (mix(16, 6, h), mix(0, 9, h))
     return P.pose(root, pitch, -4 * e + (1 - flat) * 40 * e, 6 * e - lift * .5 + 4, -10 * e - lift * .5 - 6, H, feet, F)

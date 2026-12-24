@@ -36,10 +36,8 @@ def again(p, t, P):
     if t > 2.5: p.text('Three times.', (W / 2, 1440), 92, RED, 900, anchor='ma', alpha=cl(t, 2.5, 2.8))
     p.text('Sahih al-Bukhari 757', (84, 172), 34, SAGE, 700)
 def knees(p, t, P):
-    head(p, 1, 'Hands on|your knees.', 'ضع يديك على ركبتيك', 'Sahih al-Bukhari 828'); k = cl(t, .1, 1.9); g = float(ease(cl(t, .6, 2.6))); v = View(62 - 26 * g, 12, 520 + 430 * g, (0, -.02 - .05 * g, Z0 + .74 - .19 * g), (540, 1110)); carpet(p, v, Z0); bow(P, k); p.person(P, v); p.press(5.2 + g, 3.3 + g, k=v.k)
-    if t > 2.0:
-        f = float(ease(cl(t, 2.0, 2.7))); P_ = P.joint('wrist.L'), P.joint('wrist.R')
-        for w, s in zip(P_, (1, -1)): x, y, _ = v(w[None])[0]; x += 118 * s; a = np.radians(np.linspace(-70, 28, 24)); p.line(np.stack([x + s * np.cos(a) * 62, y - 20 + np.sin(a) * 118], 1), 13, RED, f, head=44)
+    head(p, 1, 'Hands on|your knees.', 'ضع يديك على ركبتيك', 'Sahih al-Bukhari 828'); k = cl(t, .1, 1.9); g = float(ease(cl(t, .6, 2.6))); v = View(62 - 34 * g, 12 - 3 * g, 468 + 672 * g, (0, -.02 - .07 * g, Z0 + .74 - .16 * g), (540, 1110 + 70 * g)); carpet(p, v, Z0); bow(P, k); p.person(P, v); p.press(5.2 + g, 3.3 + g, k=v.k)
+    if t > 2.5: p.tick((200, 1330), 58, cl(t, 2.5, 2.85))
 def flat_back(p, t, P):
     head(p, 2, 'Back flat.', 'اجعل ظهرك مستويًا', 'Sahih al-Bukhari 828'); v = View(90, EL, 600, (0, -.02, Z0), (560, 1500)); carpet(p, v, Z0); f = float(ease(cl(t, 0, 1.0))); bow(P, 1, .80 + .2 * f); y = .02; top = np.array([0, y, back(P, y)]); q = v(top[None])[0]; p.person(P, v); p.press(k=v.k)
     g = float(ease(cl(t, 1.7, 2.2))); L = float(ease(cl(t, .7, 1.6))); yy = q[1] - 7; p.line([(960, yy), (150, yy)], 7, RED, L, dash=(26, 17))
