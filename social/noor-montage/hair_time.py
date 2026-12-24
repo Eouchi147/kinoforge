@@ -1,0 +1,5 @@
+"""Why do Muslim women cover their hair?: writes time-hair.json, prints the line for the voice mix. The start of 24:30 (al-Hudhaify, first 10.5 s) is recited alone after line 3."""
+from talk import Talk
+k = Talk('asked-hair', [[0], [1], [2], [3], [4], [5], [6], [7], [8]], {3: 10.6}); at = k.at
+k.save(dict(why=at(0, 'why'), hair=at(0, 'hair'), make=at(0, 'does'), short=at(1, 'short'), god=at(1, 'god'), prayer=at(1, 'prayer'), wear=at(1, 'wear'), first=at(2, 'but'), men=at(2, 'men') if k.tk[2][1][-1][1] == 'men' else k.t, tell=at(3, 'tell'), lower=at(3, 'lower'), line=at(3, 'that'), next=at(3, 'then'), women=at(3, 'women'), verse=k.quiet[3][0],
+    stare=at(4, 'staring'), riding=at(4, 'riding'), told=at(4, 'did'), no=at(4, 'no'), turned=at(4, 'chin'), away=at(4, 'away'), blame=at(5, 'nobody'), his=at(5, 'his'), surprise=at(6, 'surprise'), church=at(6, 'church'), mary=at(6, 'mary'), head=at(6, 'what'), easy=at(7, 'is'), no2=at(7, 'no'), bus=at(7, 'bus'), winter=at(7, 'winter'), people=at(7, 'people'), hiding=at(8, 'she'), telling=at(8, 'telling'), who=at(8, 'who')))

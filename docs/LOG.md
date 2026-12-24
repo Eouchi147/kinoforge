@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, You Asked: pictures of "Why do Muslim women cover their hair?" ready (`social/noor-montage/hair.py`, 79 s; `eye()`, `scarf()`, `window()`, `bus()` can be used again; start of 24:30 recited alone). One line corrected against Sahih al-Bukhari 6228: the young man rode behind the Prophet. Waits for the voice. Free.
 - Noor, The Story: pictures of "The boys who slept for three hundred years" ready (`social/noor-story/sleepers.py`, 115 s, engraved like the basket; `cave()` is a view out of a cave with sun, stars, lamp and dog; 18:10 recited alone). Waits for the voice. Free.
 - Noor, Myth or Truth: pictures of "Does Islam hate dogs?" ready (`social/noor-films/stories/myth-dogs.js`, 75 s, a 3D dog that breathes, pants, drinks and wags; middle of 18:18 recited alone). `dog()` and `limb()` can build other animals. Waits for the voice. Free.
 - Noor, You Asked: pictures of "Why don't Muslims eat pork?" ready (`social/noor-montage/pork.py`, 83 s, the end of 2:173 recited alone); one line corrected to what Sahih Muslim 1015 says. Waits for the voice. Free.
