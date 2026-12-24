@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "This night comes every year. It could be tonight.",
+"duration": 3.29,
+"heard": "This night comes every year. It could be tonight.",
+"words": [
+[
+0.0,
+0.42,
+"This"
+],
+[
+0.42,
+0.62,
+"night"
+],
+[
+0.62,
+0.92,
+"comes"
+],
+[
+0.92,
+1.44,
+"every"
+],
+[
+1.44,
+1.78,
+"year."
+],
+[
+2.28,
+2.48,
+"It"
+],
+[
+2.48,
+2.58,
+"could"
+],
+[
+2.58,
+2.72,
+"be"
+],
+[
+2.72,
+2.92,
+"tonight."
+]
+]
+}

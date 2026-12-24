@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "They did all that in their first Ramadan.",
+"duration": 2.52,
+"heard": "They did all that in their first Ramadan.",
+"words": [
+[
+0.0,
+0.4,
+"They"
+],
+[
+0.4,
+0.52,
+"did"
+],
+[
+0.52,
+0.76,
+"all"
+],
+[
+0.76,
+1.0,
+"that"
+],
+[
+1.0,
+1.24,
+"in"
+],
+[
+1.24,
+1.36,
+"their"
+],
+[
+1.36,
+1.66,
+"first"
+],
+[
+1.66,
+1.98,
+"Ramadan."
+]
+]
+}

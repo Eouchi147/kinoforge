@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "What happens in that night?",
+"duration": 1.6,
+"heard": "What happens in that night?",
+"words": [
+[
+0.0,
+0.2,
+"What"
+],
+[
+0.2,
+0.56,
+"happens"
+],
+[
+0.56,
+0.78,
+"in"
+],
+[
+0.78,
+0.92,
+"that"
+],
+[
+0.92,
+1.14,
+"night?"
+]
+]
+}

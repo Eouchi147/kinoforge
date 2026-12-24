@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "That is all. Because if He pardons you, you have everything.",
+"duration": 3.89,
+"heard": "That is all. Because if he pardons you, you have everything.",
+"words": [
+[
+0.0,
+0.42,
+"That"
+],
+[
+0.42,
+0.56,
+"is"
+],
+[
+0.56,
+0.76,
+"all."
+],
+[
+1.1,
+1.38,
+"Because"
+],
+[
+1.38,
+1.54,
+"if"
+],
+[
+1.54,
+1.76,
+"he"
+],
+[
+1.76,
+2.24,
+"pardons"
+],
+[
+2.24,
+2.42,
+"you,"
+],
+[
+2.78,
+2.96,
+"you"
+],
+[
+2.96,
+3.12,
+"have"
+],
+[
+3.12,
+3.42,
+"everything."
+]
+]
+}

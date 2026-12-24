@@ -1,0 +1,28 @@
+{
+"voice": "f",
+"text": "Then the lines meet.",
+"duration": 1.43,
+"heard": "then the lines meet.",
+"words": [
+[
+0.0,
+0.2,
+"then"
+],
+[
+0.2,
+0.32,
+"the"
+],
+[
+0.32,
+0.54,
+"lines"
+],
+[
+0.54,
+0.78,
+"meet."
+]
+]
+}

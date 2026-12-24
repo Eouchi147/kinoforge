@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "And the king says: no. Not before I hear them.",
+"duration": 3.46,
+"heard": "And the king says, no, not before I hear them.",
+"words": [
+[
+0.0,
+0.4,
+"And"
+],
+[
+0.4,
+0.48,
+"the"
+],
+[
+0.48,
+0.62,
+"king"
+],
+[
+0.62,
+0.88,
+"says,"
+],
+[
+1.22,
+1.58,
+"no,"
+],
+[
+2.06,
+2.36,
+"not"
+],
+[
+2.36,
+2.58,
+"before"
+],
+[
+2.58,
+2.78,
+"I"
+],
+[
+2.78,
+2.92,
+"hear"
+],
+[
+2.92,
+3.08,
+"them."
+]
+]
+}

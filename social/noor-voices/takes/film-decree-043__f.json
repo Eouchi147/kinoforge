@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "So, which night is it?",
+"duration": 1.88,
+"heard": "So, which night is it?",
+"words": [
+[
+0.0,
+0.22,
+"So,"
+],
+[
+0.66,
+0.84,
+"which"
+],
+[
+0.84,
+1.04,
+"night"
+],
+[
+1.04,
+1.22,
+"is"
+],
+[
+1.22,
+1.36,
+"it?"
+]
+]
+}
