@@ -1,7 +1,7 @@
 {
 "film": "culture-wedding",
 "fps": 24,
-"frames": 1317,
+"frames": 1562,
 "fade": 10,
 "shots": [
 {
@@ -78,7 +78,7 @@
 "line": "Only the clothes",
 "set": "cloak",
 "scene": "r_rooms",
-"shot": 2,
+"shot": 18,
 "at": 29.0,
 "pos": 330,
 "first": 691,
@@ -105,23 +105,23 @@
 "frames": 76
 },
 {
-"line": "And if money is short",
+"line": "And when money",
 "set": "sky",
 "scene": "above",
 "shot": 2,
 "at": 39.160000000000004,
 "pos": 760,
 "first": 935,
-"frames": 153
+"frames": 399
 },
 {
 "line": "Celebrate",
-"set": "feast",
+"set": "spread",
 "scene": "r_palms",
-"shot": 11,
-"at": 45.120000000000005,
+"shot": 16,
+"at": 55.36000000000001,
 "pos": 330,
-"first": 1078,
+"first": 1324,
 "frames": 83
 },
 {
@@ -129,19 +129,19 @@
 "set": "night",
 "scene": "r_palms",
 "shot": 12,
-"at": 48.18000000000001,
+"at": 58.42000000000001,
 "pos": 330,
-"first": 1151,
-"frames": 74
+"first": 1397,
+"frames": 73
 },
 {
 "line": "Parents",
 "set": "door",
 "scene": "r_rooms",
 "shot": 4,
-"at": 50.82000000000001,
+"at": 61.06000000000001,
 "pos": 330,
-"first": 1215,
+"first": 1460,
 "frames": 102
 }
 ],
@@ -253,30 +253,40 @@
 },
 {
 "kind": "line",
-"text": "And if money is short, the Qur'an says: God will provide for them from His bounty.",
-"sub": "وإن قلّ المال، فالقرآن يقول: يُغنهم الله من فضله.",
+"text": "And when money is short, the Qur'an makes a promise.",
+"sub": "وإن قلّ المال، ففي القرآن وعد.",
 "at": 39.16,
-"secs": 5.64
+"secs": 3.6
+},
+{
+"kind": "verse",
+"text": "@verse 24:32",
+"sub": "24:32",
+"at": 43.08,
+"secs": 11.96,
+"starts": [
+1.4
+]
 },
 {
 "kind": "line",
 "text": "Celebrate. Feed people. Be happy.",
 "sub": "احتفلوا، وأطعموا الناس، وافرحوا.",
-"at": 45.12,
+"at": 55.36,
 "secs": 3.06
 },
 {
 "kind": "line",
 "text": "But never let a party keep two people apart.",
 "sub": "لكن لا تجعلوا الزواج ينتظر حفلة.",
-"at": 48.18,
+"at": 58.42,
 "secs": 2.64
 },
 {
 "kind": "line",
 "text": "Parents, you can open this door.",
 "sub": "أيها الآباء، هذا الباب بأيديكم.",
-"at": 50.82,
+"at": 61.06,
 "secs": 2.54
 }
 ]
