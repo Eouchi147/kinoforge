@@ -1,0 +1,438 @@
+{
+ "end": 99.84,
+ "cuts": [
+  13.05,
+  26.86,
+  38.57,
+  44.0,
+  71.99,
+  80.02
+ ],
+ "mix": [
+  1.5,
+  1.0,
+  1.4,
+  1.5,
+  1.6,
+  1.6
+ ],
+ "on": {
+  "morning": 44.0,
+  "pointed": 48.67,
+  "kneel": 51.36,
+  "south": 53.9,
+  "gets": 56.03,
+  "back": 58.23,
+  "kneel2": 60.69,
+  "dark": 63.56,
+  "birds": 66.48,
+  "same": 83.91
+ },
+ "black": 95.14,
+ "title": 95.94,
+ "one": {
+  "walk": 7.6,
+  "close": [
+   3.2,
+   6.2
+  ],
+  "cut": [
+   6.9,
+   8.2
+  ],
+  "sky": 13,
+  "dark": [
+   6.4,
+   8.6
+  ],
+  "stop": 99,
+  "birds": 8.9,
+  "flock": 5.6,
+  "black": [
+   19.3,
+   20.4
+  ],
+  "title": 20.2,
+  "photo": [
+   5.4,
+   8.6
+  ],
+  "end": 99,
+  "say": [
+   [
+    0.25,
+    2.55,
+    "An army is coming to destroy",
+    "جيش قادم ليهدم"
+   ],
+   [
+    2.6,
+    3.8,
+    "the house of God.",
+    "بيت الله"
+   ],
+   [
+    3.95,
+    5.12,
+    "And in front of the army",
+    "وأمام الجيش"
+   ],
+   [
+    5.17,
+    6.8,
+    "walks an elephant.",
+    "يمشي فيل"
+   ],
+   [
+    7.3,
+    8.35,
+    "The people of Makkah",
+    "أهل مكة"
+   ],
+   [
+    8.4,
+    9.8,
+    "have never seen one.",
+    "لم يروا مثله من قبل"
+   ],
+   [
+    9.88,
+    11.05,
+    "They have no army.",
+    "لا جيش لهم"
+   ],
+   [
+    11.1,
+    12.4,
+    "No walls.",
+    "ولا أسوار"
+   ],
+   [
+    13.0,
+    14.65,
+    "Then the sky went dark.",
+    "ثم أظلمت السماء"
+   ],
+   [
+    14.75,
+    16.0,
+    "Not clouds.",
+    "لم تكن غيومًا"
+   ],
+   [
+    16.08,
+    17.7,
+    "Birds.",
+    "بل طيورًا"
+   ]
+  ]
+ },
+ "notes": [
+  [
+   5.2,
+   6.9,
+   "Elephant photographed in 1887"
+  ],
+  [
+   14.25,
+   17.45,
+   "Camels photographed in 1887"
+  ]
+ ],
+ "say": [
+  [
+   0.25,
+   2.55,
+   "An army is coming to destroy",
+   "جيش قادم ليهدم"
+  ],
+  [
+   2.6,
+   3.8,
+   "the house of God.",
+   "بيت الله"
+  ],
+  [
+   3.95,
+   5.12,
+   "And in front of the army",
+   "وأمام الجيش"
+  ],
+  [
+   5.17,
+   6.8,
+   "walks an elephant.",
+   "يمشي فيل"
+  ],
+  [
+   7.3,
+   8.35,
+   "The people of Makkah",
+   "أهل مكة"
+  ],
+  [
+   8.4,
+   9.8,
+   "have never seen one.",
+   "لم يروا مثله من قبل"
+  ],
+  [
+   9.88,
+   11.05,
+   "They have no army.",
+   "لا جيش لهم"
+  ],
+  [
+   11.1,
+   12.4,
+   "No walls.",
+   "ولا أسوار"
+  ],
+  [
+   13.79,
+   15.05,
+   "The old books say",
+   "تروي كتب السيرة"
+  ],
+  [
+   15.11,
+   17.38,
+   "their leader went to the general.",
+   "أن سيّدهم ذهب إلى القائد"
+  ],
+  [
+   17.44,
+   18.72,
+   "The general thought:",
+   "فظنّ القائد"
+  ],
+  [
+   18.78,
+   21.38,
+   "now he will beg for the temple.",
+   "أنه سيتوسّل من أجل البيت"
+  ],
+  [
+   21.44,
+   22.39,
+   "He said:",
+   "قال"
+  ],
+  [
+   22.45,
+   24.39,
+   "your soldiers took my camels.",
+   "جنودك أخذوا إبلي"
+  ],
+  [
+   24.45,
+   26.84,
+   "I would like them back.",
+   "فردّها عليّ"
+  ],
+  [
+   27.15,
+   28.43,
+   "The general laughed.",
+   "تعجّب القائد"
+  ],
+  [
+   28.49,
+   29.75,
+   "I came to destroy",
+   "جئت لأهدم"
+  ],
+  [
+   29.81,
+   31.09,
+   "your holy house,",
+   "بيتكم"
+  ],
+  [
+   31.15,
+   34.2,
+   "and you talk to me about camels?",
+   "وتكلّمني في الإبل؟"
+  ],
+  [
+   34.81,
+   36.09,
+   "And he said:",
+   "فقال"
+  ],
+  [
+   36.15,
+   38.75,
+   "I am the owner of the camels.",
+   "أنا ربّ الإبل"
+  ],
+  [
+   38.81,
+   41.08,
+   "The house has an owner too.",
+   "وإن للبيت ربًّا"
+  ],
+  [
+   41.14,
+   43.53,
+   "And He will protect it.",
+   "سيمنعه"
+  ],
+  [
+   44.74,
+   45.69,
+   "Morning came.",
+   "جاء الصباح"
+  ],
+  [
+   45.75,
+   48.35,
+   "The people went up into the hills.",
+   "وصعد الناس إلى الجبال"
+  ],
+  [
+   48.41,
+   50.0,
+   "The soldiers pointed the elephant",
+   "ووجّه الجنود الفيل"
+  ],
+  [
+   50.06,
+   51.34,
+   "at the city.",
+   "نحو مكة"
+  ],
+  [
+   51.4,
+   53.13,
+   "It knelt down.",
+   "فبرك"
+  ],
+  [
+   53.74,
+   56.01,
+   "They turned it to the south.",
+   "وجّهوه إلى الجنوب"
+  ],
+  [
+   56.07,
+   58.01,
+   "It got up and walked.",
+   "فقام يهرول"
+  ],
+  [
+   58.07,
+   60.67,
+   "They turned it back to the city.",
+   "ثم وجّهوه إلى مكة"
+  ],
+  [
+   60.73,
+   62.79,
+   "It knelt down again.",
+   "فبرك مرة أخرى"
+  ],
+  [
+   63.4,
+   65.1,
+   "Then the sky went dark.",
+   "ثم أظلمت السماء"
+  ],
+  [
+   65.16,
+   66.46,
+   "Not clouds.",
+   "لم تكن غيومًا"
+  ],
+  [
+   66.52,
+   68.01,
+   "Birds.",
+   "بل طيورًا"
+  ],
+  [
+   68.12,
+   69.4,
+   "Wave after wave,",
+   "أسرابًا متتابعة"
+  ],
+  [
+   69.46,
+   71.52,
+   "each carrying small stones.",
+   "ترمي بحجارة من سجّيل"
+  ],
+  [
+   72.83,
+   74.11,
+   "The biggest animal,",
+   "أضخم حيوان"
+  ],
+  [
+   74.17,
+   75.78,
+   "and the smallest birds.",
+   "وأصغر طيور"
+  ],
+  [
+   75.84,
+   78.09,
+   "And it was not the big one",
+   "ولم يكن الأضخم"
+  ],
+  [
+   78.15,
+   79.55,
+   "who won.",
+   "هو الذي انتصر"
+  ],
+  [
+   80.86,
+   81.79,
+   "People called it",
+   "وسمّى الناس ذلك العام"
+  ],
+  [
+   81.85,
+   83.79,
+   "the year of the elephant.",
+   "عام الفيل"
+  ],
+  [
+   83.85,
+   85.79,
+   "And in that same year,",
+   "وفي ذلك العام"
+  ],
+  [
+   85.85,
+   87.46,
+   "in that same city,",
+   "في تلك المدينة"
+  ],
+  [
+   87.52,
+   89.13,
+   "a baby was born,",
+   "وُلد طفل"
+  ],
+  [
+   89.19,
+   91.13,
+   "whose father had already died.",
+   "كان أبوه قد مات"
+  ],
+  [
+   91.19,
+   93.11,
+   "The house had been kept safe",
+   "لقد حُفظ البيت"
+  ],
+  [
+   93.17,
+   94.57,
+   "for him.",
+   "من أجله"
+  ]
+ ]
+}

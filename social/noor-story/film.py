@@ -118,10 +118,11 @@ def frame(t):
     al = float(ease((t - T['title']) / .7)); text(img, 'The army', 800, 150, al); text(img, 'and the elephant', 960, 118, al); text(img, "Told in the Qur'an, chapter 105", 1130, 50, float(ease((t - T['title'] - .5) / .6)), font='it')
     al = float(ease((t - T['photo'][0]) / .4) * ease((T['photo'][1] - t) / .4)); text(img, 'Elephant photographed in 1887', 300, 60, al, INK * .6, font='it', sh=.8, halo=PAP)
     return (np.clip(img, 0, 1) ** .97 * 255 + .5).astype(np.uint8)
-if __name__ == '__main__':
+def main():
     if sys.argv[1] == 'still':
         fr = [cv2.resize(frame(float(s)), None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA) for s in sys.argv[3:]]; n = 5; fr += [np.zeros_like(fr[0])] * (-len(fr) % n); Image.fromarray(np.vstack([np.hstack(fr[i:i + n]) for i in range(0, len(fr), n)])).save(sys.argv[2], quality=92)
     else:
         N = round(T['end'] * FPS); a, b = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, N); p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', sys.argv[1]], stdin=subprocess.PIPE)
         for i in range(a, min(b, N)): p.stdin.write(frame(i / FPS).tobytes())
         p.stdin.close(); assert p.wait() == 0; print(sys.argv[1], a, min(b, N))
+if __name__ == '__main__': main()
