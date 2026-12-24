@@ -1,8 +1,8 @@
 """The ant who warned her friends: when each line and word lands (narrator D). After the ant's call a real reciter reads her words (Qur'an 27:18, Ali al-Hudhaify) and everything else is silent. Writes time.json (the film) and time.js (the words), prints the voice line."""
 import json, os
 H = os.path.dirname(os.path.abspath(__file__)); B = json.load(open(H + '/../../noor-films/scripts/lantern-ant.json'))['beats']; B[2][2:] = [['Big feet.', 'أقدام كبيرة،'], ['Big horses.', 'وخيول كبيرة.']]; t = .35; st, W, say = [], [], []
-CUT = (11.12, 28.97)  # the seconds of the recitation that are heard: from "an ant said"
-PARTS = [(11.2, 'قَالَتْ نَمْلَةٌۭ', 'An ant said:'), (13.6, 'يَـٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَـٰكِنَكُمْ', '“O ants, enter<br>your dwellings,'), (19.6, 'لَا يَحْطِمَنَّكُمْ سُلَيْمَـٰنُ وَجُنُودُهُۥ', 'that you not be crushed<br>by Solomon and his soldiers'), (24.6, 'وَهُمْ لَا يَشْعُرُونَ', 'while they<br>perceive not.”')]  # text: Tanzil, meaning: Saheeh International
+CUT = (11.12, 28.97)  # the seconds of the recitation that are heard: the ant's own words, from "O ants" (word times: noor-voices/heard/027018.json)
+PARTS = [(11.2, 'يَـٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَـٰكِنَكُمْ', '“O ants, enter<br>your dwellings,'), (19.55, 'لَا يَحْطِمَنَّكُمْ سُلَيْمَـٰنُ وَجُنُودُهُۥ', 'that you not be crushed<br>by Solomon and his soldiers'), (24.65, 'وَهُمْ لَا يَشْعُرُونَ', 'while they<br>perceive not.”')]  # text: Tanzil, meaning: Saheeh International
 PAUSE = {5: .55, 8: 2.2}  # a longer breath after these lines
 for i, b in enumerate(B):
     d = json.load(open(f'{H}/../../noor-voices/takes/lantern-ant-{i + 10}__d.json')); st.append(round(t, 3)); w = [round(t + x[0], 2) for x in d['words']]; W.append(w); n = 0; q = []
