@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "Why do Muslims pray five times a day? Isn't once enough?",
+"duration": 3.71,
+"heard": "Why do Muslims pray five times a day? Isn't once enough?",
+"words": [
+[
+0.0,
+0.44,
+"Why"
+],
+[
+0.44,
+0.56,
+"do"
+],
+[
+0.56,
+0.84,
+"Muslims"
+],
+[
+0.84,
+1.2,
+"pray"
+],
+[
+1.2,
+1.56,
+"five"
+],
+[
+1.56,
+1.84,
+"times"
+],
+[
+1.84,
+2.0,
+"a"
+],
+[
+2.0,
+2.24,
+"day?"
+],
+[
+2.48,
+2.8,
+"Isn't"
+],
+[
+2.8,
+3.0,
+"once"
+],
+[
+3.0,
+3.26,
+"enough?"
+]
+]
+}

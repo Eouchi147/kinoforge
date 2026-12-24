@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "Then the sky went dark. Not clouds. Birds.",
+"duration": 4.03,
+"heard": "Then the sky went dark. Not clouds, birds.",
+"words": [
+[
+0.0,
+0.42,
+"Then"
+],
+[
+0.42,
+0.54,
+"the"
+],
+[
+0.54,
+0.72,
+"sky"
+],
+[
+0.72,
+0.94,
+"went"
+],
+[
+0.94,
+1.28,
+"dark."
+],
+[
+1.68,
+1.98,
+"Not"
+],
+[
+1.98,
+2.4,
+"clouds,"
+],
+[
+2.98,
+3.38,
+"birds."
+]
+]
+}

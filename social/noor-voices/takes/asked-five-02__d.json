@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "So the day has five stops. Dawn. Noon. Afternoon. Sunset. Night.",
+"duration": 6.19,
+"heard": "So the day has five stops. Dawn, noon, afternoon, sunset, night.",
+"words": [
+[
+0.0,
+0.38,
+"So"
+],
+[
+0.38,
+0.5,
+"the"
+],
+[
+0.5,
+0.68,
+"day"
+],
+[
+0.68,
+0.9,
+"has"
+],
+[
+0.9,
+1.18,
+"five"
+],
+[
+1.18,
+1.56,
+"stops."
+],
+[
+2.04,
+2.44,
+"Dawn,"
+],
+[
+2.86,
+3.18,
+"noon,"
+],
+[
+3.72,
+4.06,
+"afternoon,"
+],
+[
+4.64,
+5.02,
+"sunset,"
+],
+[
+5.42,
+5.72,
+"night."
+]
+]
+}
