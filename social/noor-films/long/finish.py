@@ -2,7 +2,7 @@
 finish.py film-cave <pieces dir> <words dir> <out.mp4> <w> <h> [from second] [to second]   (no voice yet: silent film)"""
 import glob, json, math, os, subprocess, sys
 import numpy as np, cv2
-H = os.path.dirname(os.path.abspath(__file__)); f, pd, wd, out = sys.argv[1:5]; w, h = map(int, sys.argv[5:7]); F = json.load(open(f'{H}/{f}.film.json')); FPS = F['fps']; a0, b0 = [round(float(x) * FPS) for x in sys.argv[7:9]] or (0, F['frames']); FADE = 24; W = json.load(open(f'{wd}/words.json')); S = F['shots']; LAMP = {'house', 'inside', 'lamps', 'scroll', 'hands'}
+H = os.path.dirname(os.path.abspath(__file__)); f, pd, wd, out = sys.argv[1:5]; w, h = map(int, sys.argv[5:7]); F = json.load(open(f'{H}/{f}.film.json')); FPS = F['fps']; a0, b0 = [round(float(x) * FPS) for x in sys.argv[7:9]] or (0, F['frames']); FADE = F.get('fade', 24); W = json.load(open(f'{wd}/words.json')) if wd != '-' else []; S = F['shots']; LAMP = {'house', 'inside', 'lamps', 'scroll', 'hands'}
 sm = lambda x: (lambda x: x * x * (3 - 2 * x))(min(1., max(0., x)))
 class Shot:
     def __init__(s, i): s.i, s.p, s.q, s.at = i, None, sorted(glob.glob(f'{pd}/{i:03d}-*.mkv')), S[i]['first']; s.last = None
@@ -31,7 +31,7 @@ def shown(t):
                 s = a + (.8 + k * (d - 5.) / n if x['kind'] == 'verse' else .1); e = b - (.9 if x['kind'] == 'verse' else .25); o = sm((t - s) / (1.4 if x['kind'] == 'verse' else .35)) * (1 - sm((t - e) / (.9 if x['kind'] == 'verse' else .3)))
                 if o > .003: yield p, o
     T = F['frames'] / FPS - 5.2; o = sm((t - T) / 1.4) * (1 - sm((t - T - 3.9) / 1.1))
-    if o > .003: yield 'title', o
+    if o > .003 and W: yield 'title', o
 rng = np.random.default_rng(4); yy, xx = np.mgrid[-1:1:h * 1j, -1:1:w * 1j].astype(np.float32); vig = (1 - .13 * np.clip(xx ** 2 * .7 + yy ** 2 * .6 - .3, 0, 1))[..., None]; G = [np.repeat(rng.normal(0, 1.5, (h, w, 1)).astype(np.float32), 3, 2) for _ in range(6)]
 X = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-movflags', '+faststart', out], stdin=subprocess.PIPE); live = {}
 for n in range(a0, b0):
@@ -45,7 +45,7 @@ for n in range(a0, b0):
         if S[i]['set'] in LAMP and S[i]['scene']:  # the lamp breathes: only the warm, bright parts move
             z = cv2.resize(q, (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32); m = cv2.GaussianBlur(np.clip((z[..., 2] - z[..., 0]) / 90, 0, 1) * np.clip(z[..., 2] / 200, 0, 1), (0, 0), w / 90); k = .022 * math.sin(t * 7.3 + i) + .018 * math.sin(t * 11.9 + 2 * i) + .012 * math.sin(t * 23.1); q = q.astype(np.float32) * (1 + k * cv2.resize(m, (w, h)))[..., None]
         k = sm((n - S[i]['first'] + .5) / FADE) if i else 1; c = q.astype(np.float32) if c is None else c * (1 - k) + q * k
-    c = c * vig * sm(t / 1.5) * (1 - sm((t - F['frames'] / FPS + 1.4) / 1.3)) + G[n % 6]
+    c = c * vig * sm(t / (1.5 if FADE == 24 else .3)) * (1 - sm((t - F['frames'] / FPS + (1.4 if FADE == 24 else .6)) / (1.3 if FADE == 24 else .55))) + G[n % 6]
     for p, o in shown(t): q, al, (y0, y1, x0, x1) = word(p); c[y0:y1, x0:x1] = c[y0:y1, x0:x1] * (1 - al * o) + q * o
     X.stdin.write(np.clip(c, 0, 255).astype(np.uint8).tobytes())
 X.stdin.close(); assert X.wait() == 0; print('done', out, (b0 - a0) / FPS, 's')

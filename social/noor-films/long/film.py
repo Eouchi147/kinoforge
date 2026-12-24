@@ -6,34 +6,41 @@ import bisect, importlib.util, json, math, os, re, subprocess, sys, time
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); D3 = os.path.join(H, '..', '..', 'noor-3d'); FPS, K, FADE = 24, 12, 24  # one second of cross-fade between two shots
 SRC = {'film-cave': 'ramadan1', 'film-road': 'ramadan2', 'film-badr': 'ramadan3', 'film-decree': 'ramadan4'}
+SHORT = lambda f: not f.startswith('film-')  # a short film for the phone: quicker rests and melts; the third column of its plan is where the words stand (pixels from the top)
 # which scene and which of its shots each set of the plan uses: the first one, the rest follow; or each one by number
-SETS = {'film-cave': {'desert': ('desert', 0), 'tracks': ('desert', 4), 'road': ('desert', 6), 'caravan': ('desert', 8), 'hills': ('desert', 10), 'valley': ('makkah', 0), 'kaaba': ('makkah', 2), 'stone': ('makkah', 11), 'town': ('makkah', 14), 'safa': ('makkah', 18), 'house': ('house', 0), 'mountain': ('hira', 0), 'climb': ('hira', 3), 'cave': ('hira', 9), 'inside': ('hira', 12), 'light': ('hira', 22), 'morning': ('hira', 26), 'market': ('objects', 0), 'scroll': ('objects', 5), 'lamps': ('objects', 8), 'hands': ('objects', 12), 'slate': ('objects', 13), 'sky': ('above', 0), 'map': ('above', 11), 'earth': ('above', 13)},
+SETS = {'culture-wedding': {'table': ('wedding2', 0), 'dark': ('wedding2', 1), 'chairs': ('wedding2', 2), 'gold': ('wedding2', 3), 'seats': ('wedding2', 4), 'plain': ('wedding2', 5), 'ring': ('wedding2', 6), 'noring': ('wedding2', 7), 'cloak': ('r_rooms', 2), 'slate': ('objects', 13), 'cups': ('house', 9), 'sky': ('above', 2), 'feast': ('r_palms', 11), 'night': ('r_palms', 12), 'door': ('r_rooms', 4)},
+ 'film-cave': {'desert': ('desert', 0), 'tracks': ('desert', 4), 'road': ('desert', 6), 'caravan': ('desert', 8), 'hills': ('desert', 10), 'valley': ('makkah', 0), 'kaaba': ('makkah', 2), 'stone': ('makkah', 11), 'town': ('makkah', 14), 'safa': ('makkah', 18), 'house': ('house', 0), 'mountain': ('hira', 0), 'climb': ('hira', 3), 'cave': ('hira', 9), 'inside': ('hira', 12), 'light': ('hira', 22), 'morning': ('hira', 26), 'market': ('objects', 0), 'scroll': ('objects', 5), 'lamps': ('objects', 8), 'hands': ('objects', 12), 'slate': ('objects', 13), 'sky': ('above', 0), 'map': ('above', 11), 'earth': ('above', 13)},
  'film-road': {'slab': ('r_town', 0), 'town': ('r_town', 5), 'kaaba': ('r_town', 7), 'roofs': ('r_town', 9), 'doors': ('r_town', 11), 'dark': ('r_town', 13), 'hill': ('r_town', 14), 'hall': ('r_hall', 0), 'leather': ('r_hall', 9), 'lamp': ('r_hall', 10), 'coast': ('r_shore', 0), 'boats': ('r_shore', 1), 'green': ('r_shore', 3), 'shore': ('r_shore', 4, 5, 8), 'sand': ('r_shore', 6), 'garden': ('r_palms', 0), 'grapes': ('r_palms', 3), 'palm': ('r_palms', 5), 'palms': ('r_palms', 6), 'square': ('r_palms', 10), 'brick': ('r_palms', 13), 'mosque': ('r_palms', 15),
   'room': ('r_rooms', 0), 'bowl': ('r_rooms', 5), 'paper': ('r_rooms', 6), 'pot': ('r_rooms', 7), 'table': ('r_rooms', 8), 'gold': ('r_rooms', 9), 'bed': ('r_rooms', 11), 'under': ('r_rooms', 13), 'belt': ('r_rooms', 14), 'mat': ('r_rooms', 16), 'peaks': ('r_land', 0), 'stones': ('r_land', 2), 'gate': ('r_land', 6), 'road': ('r_land', 7, 8, 14, 15, 16), 'mounts': ('r_land', 9), 'dunes': ('r_land', 12), 'hills': ('r_land', 13), 'camp': ('r_land', 17), 'tents': ('r_land', 19), 'thawr': ('r_thawr', 0), 'stone': ('r_light', 0), 'speed': ('r_light', 2), 'rise': ('r_light', 3), 'sky': ('above', 6, 2), 'black': None}}
 def vsecs(v): return round(max(13., 5.5 + sum(len(e.split()) for _, e in v['ayahs']) * .36), 1)
 def lines(f):
     """Everything that takes time, in order: (kind, text, subtitle, seconds)."""
-    V = json.load(open(f'{H}/verses-long.json')); p = f'{H}/voice/{f}.json'; R = json.load(open(p)) if os.path.exists(p) else {}; out = []; src = next(x for x in open(f'{H}/../scripts/src/{SRC[f]}.txt').read().split('=== ')[1:] if x.startswith(f + ' ')).split('\n')[1:]
+    V = json.load(open(f'{H}/verses-long.json')); p = f'{H}/voice/{f}.json'; R = json.load(open(p)) if os.path.exists(p) else {}; out = []
+    if SHORT(f):  # the short scripts are kept beat by beat; one reading of the narrator is one beat
+        J = json.load(open(f'{H}/../scripts/{f}.json')); src = []
+        for i, b in enumerate(J['beats']): src += [f'{x[0]} | {x[1]}' for x in b] + ['']
+    else: src = next(x for x in open(f'{H}/../scripts/src/{SRC[f]}.txt').read().split('=== ')[1:] if x.startswith(f + ' ')).split('\n')[1:]
     for x in src:
         x = x.strip()
-        if x.startswith('@verse'): r = x.split()[1]; out.append(('verse', x, r, vsecs(V[r]) if r in V else 22.))
+        if x.startswith('@verse'): r = x.split()[1]; out.append(('verse', x, r, (vsecs(V[r]) if r in V else 22.) * (.6 if SHORT(f) else 1)))
         elif x.startswith('#'): out.append(('chapter', x[1:].strip(), '', 3.5))
-        elif not x: out.append(('rest', '', '', .7))
+        elif not x: out.append(('rest', '', '', .32 if SHORT(f) else .7))
         elif x[0] != '@' and not x.startswith('src '): e, _, a = x.partition(' | '); out.append(('line', e, a, R[e].pop(0) if R.get(e) else len(e.split()) * 60 / 138 + .35))
     while out and out[0][0] == 'rest': out.pop(0)
     while out and out[-1][0] == 'rest': out.pop()
-    return out + [('rest', '', '', 6.)]
+    return out + [('rest', '', '', 1.5 if SHORT(f) else 6.)]
 def plan(f):
+    FADE = 10 if SHORT(f) else 24
     L = lines(f); T = [0.]
     for x in L: T.append(T[-1] + x[3])
     P = [[y.strip() for y in x.split(' | ')] for x in open(f'{H}/{f}.shots') if x.strip() and x[0] != '#']; S, i, used = [], 0, {}
     for p in P:
         j = next(j for j in range(i, len(L)) if L[j][1] and L[j][0] != 'chapter' and L[j][1].startswith(p[0])); at = T[j]
         if S and L[j - 1][0] == 'chapter' or S and L[j - 1][0] == 'rest' and j > 1 and L[j - 2][0] == 'chapter': at = T[j]  # the chapter's name stands on the last picture of the one before
-        n = used[p[1]] = used.get(p[1], -1) + 1; m = SETS[f][p[1]] if p[1] in SETS[f] else print('no scene for', p[1]); S.append(dict(line=p[0], set=p[1], scene=m and m[0], shot=m and (m[1] + n if len(m) == 2 else m[1 + n]), at=0. if not S else at)); i = j + 1
+        n = used[p[1]] = used.get(p[1], -1) + 1; m = SETS[f][p[1]] if p[1] in SETS[f] else print('no scene for', p[1]); S.append(dict(line=p[0], set=p[1], scene=m and m[0], shot=m and (m[1] + n if len(m) == 2 else m[1 + n]), at=0. if not S else at, **({'pos': int(p[2])} if SHORT(f) else {}))); i = j + 1
     N = round(T[-1] * FPS)
     for a, b in zip(S, S[1:] + [None]): s = max(0, round(a['at'] * FPS) - FADE // 2); e = min(N, round(b['at'] * FPS) + FADE // 2) if b else N; a['first'], a['frames'] = s, e - s
-    W = [dict(kind=k, text=t, sub=s, at=round(a, 3), secs=round(d, 3)) for (k, t, s, d), a in zip(L, T) if k != 'rest']; json.dump(dict(film=f, fps=FPS, frames=N, shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
+    W = [dict(kind=k, text=t, sub=s, at=round(a, 3), secs=round(d, 3)) for (k, t, s, d), a in zip(L, T) if k != 'rest']; json.dump(dict(film=f, fps=FPS, frames=N, fade=FADE, shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
     for s in S:
         if s['scene']: assert os.path.exists(f"{D3}/{s['scene']}/blender.py"), s
     u = units(S); print(f'{N / FPS / 60:.1f} min, {len(S)} shots, {len(u)} pieces, {sum(x[4] for x in u)} key pictures; longest shots', sorted((round(s['frames'] / FPS), s['set'], s['line']) for s in S)[-5:])

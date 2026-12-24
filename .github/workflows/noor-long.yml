@@ -1,6 +1,6 @@
 # The long Ramadan films (Blender on free runners, key pictures and the frames between them). Lives on its branch only.
-# Push social/noor-films/long/go.json {"film": "film-cave", "job": "stills" | "film", "w": 1920, "h": 1080, "shards": 60}.
-# stills: one picture of every shot, committed small to social/noor-films/long/stills/<film>/. film: the whole film, kept in the release noor-long.
+# Push social/noor-films/long/go.json {"film": "film-cave", "job": "stills" | "film" | "short", "w": 1920, "h": 1080, "shards": 60}.
+# short: a film for the phone, silent, committed to long/short/done (narrator and sounds go under it in the session, where the locked recordings are). stills: one picture of every shot, committed small to social/noor-films/long/stills/<film>/. film: the whole film, kept in the release noor-long.
 name: noor-long
 on:
   push:
@@ -44,6 +44,15 @@ jobs:
           d=social/noor-films/long/stills/$F; mkdir -p $d; for p in parts/*.png; do ffmpeg -nostdin -y -v error -i $p -vf scale=960:-2 -q:v 4 $d/$(basename $p .png).jpg; done
           git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add -f $d; git commit -qm "Noor long film stills of run ${{ github.run_id }}" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
+      - if: needs.plan.outputs.job == 'short'
+        run: |
+          (cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null); L=social/noor-films/long
+          python3 $L/finish.py $F parts - plain.mp4 ${{ needs.plan.outputs.w }} ${{ needs.plan.outputs.h }}
+          n=$(jq .frames $L/$F.film.json); for q in 0 1 2 3; do node $L/short/over.mjs $F plain.mp4 q$q.mp4 $((n * q / 4)) $((n * (q + 1) / 4)) & done; wait
+          printf "file 'q0.mp4'\nfile 'q1.mp4'\nfile 'q2.mp4'\nfile 'q3.mp4'\n" > l.txt; mkdir -p $L/short/done; ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -c copy -movflags +faststart $L/short/done/$F.mp4
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f $L/short/done; git commit -qm "Noor short film of run ${{ github.run_id }}" || exit 0
           for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
       - if: needs.plan.outputs.job == 'film'
         run: |

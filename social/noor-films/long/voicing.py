@@ -11,7 +11,7 @@ def beats(f):
         elif b: B.append(b); b = []
     return B + ([b] if b else [])
 norm = lambda s: re.findall(r"[a-z0-9']+", s.lower().replace('makkah', 'mecca').replace('madinah', 'medina').replace('’', "'"))
-def take(f, v, i, d): p = f'{d}/{f}-{i:03d}__{v}'; return p + '.mp3', json.load(open(p + '.json'))
+def take(f, v, i, d): p = f'{d}/{f}-{i:0{2 if film.SHORT(f) else 3}d}__{v}'; return p + '.mp3', json.load(open(p + '.json'))
 if __name__ == '__main__':
     what, f, v = sys.argv[1:4]; B = beats(f)
     if what == 'job': T = {f'{f}-{i:03d}': {'text': ' '.join(b).replace('Makkah', 'Mecca').replace('Madinah', 'Medina'), 'lang': 'en'} for i, b in enumerate(B)}; json.dump({'texts': T, 'voices': {v: {'narrator': v}}, 'do': [[v, k] for k in T]}, open(sys.argv[4], 'w'), indent=1); print(len(T), 'readings')
