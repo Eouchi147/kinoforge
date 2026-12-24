@@ -16,13 +16,13 @@ SHOTS = [
  V('market spill', NOON, ((-.95, -2.0, .5), (.1, -1.0, .06)), ((.6, -2.05, .42), (.15, -1.0, .06)), (36, 40)),                   # a spilled basket
  V('scribe', DIM, ((-.75, -.95, 1.25), (0, .05, .8)), ((.2, -1.0, 1.15), (.08, .05, .8)), (36, 40)),
  V('scribe', DIM, ((.05, -.62, 1.12), (.0, .05, .80)), ((-.05, -.4, 1.02), (-.03, .05, .80)), (44, 50)),
- V('scribe away', (2.0, (.9, -.4, .4), '#ffb27a', '#5f7088', .45), ((.1, -.55, 1.05), (.1, .05, .8)), ((.35, -1.2, 1.35), (.05, .05, .8)), (44, 34)),
+ V('scribe away', (2.0, (.9, -.4, .4), '#ffb27a', '#5f7088', .45), ((.1, -.62, 1.10), (.1, -.04, .77)), ((.35, -1.2, 1.35), (.05, .05, 1.18)), (40, 32)),
  V('lamps', NONE, ((0, -1.1, .42), (0, 0, .07)), ((0, -.75, .30), (0, 0, .07)), (44, 48), (1, 1)),
  V('lamps', NONE, ((.05, -.8, .32), (.05, .05, .06)), ((.35, -1.5, .75), (.35, .2, .04)), (44, 38), (1, 4.6)),                    # a second flame, a third, a fourth
  V('lamps gifts', NONE, ((-.45, -.75, .30), (-.25, .1, .06)), ((.75, -1.0, .42), (.65, .2, .06)), (38, 36), (4, 7)),               # a hammer, a shawl, a broken chain
  V('lamps many', NONE, ((.5, -1.2, 1.2), (.45, .5, .0)), ((.5, -.3, 4.6), (.45, .9, .0)), (34, 30), (7, 60)),                      # from above, like stars
  V('gifts2', NONE, ((-1.0, -1.15, .55), (-.55, .05, .06)), ((.95, -1.15, .5), (.75, .05, .06)), (36, 36), (3, 3)),                 # kindness: bowls, a full basket, bread, a load set down
- V('slate', AM, ((-.35, -.55, 1.18), (0, .02, .80)), ((-.12, -.42, 1.12), (0, .02, .80)), (42, 48)),
+ V('slate', AM, ((-.35, -.58, 1.22), (0, -.04, .79)), ((-.12, -.50, 1.18), (0, -.035, .79)), (40, 44)),
  V('book', EVE, ((.35, -.55, 1.12), (0, .02, .82)), ((.12, -.45, 1.02), (0, .02, .82)), (42, 46)),
 # the letter, from the side, then very close (The Wells of Badr)
 V('slate', AM, ((.38, -.30, 1.02), (.0, .04, .81)), ((.20, -.36, 1.06), (.0, .04, .81)), (50, 56)),
@@ -75,7 +75,7 @@ def build(bpy, ctx):
         o = K.grid('leaf', xx, yy, zz, K.mat('lf%d' % seed, '#dcc595', .85, tex=f), loc=(x, y, z), rot=(0, 0, a)); q = o.modifiers.new('t', 'SOLIDIFY'); q.thickness = .0012; g(k, o)
     for i, (x, y, a) in enumerate(((-.02, .04, .05), (-.36, .16, .35), (.36, .20, -.25), (-.30, .02, -.1), (.10, .30, .1))): leaf('scribe', x, y, .793 + .003 * i if i else .806, a, 20 + i)
     for i in range(6): g('scribe', K.lathe('sc', [(0, -.15), (.021, -.15), (.021, .15), (0, .15)], parch, 40, loc=(-.62 + .045 * (i % 3) + .02 * (i // 3), .34, .812 + .037 * (i // 3)), rot=(math.pi / 2, 0, .06)))
-    pen = lambda k, p, r: g(k, K.lathe('pen', [(0, 0), (.0012, 0), (.0038, .022), (.0044, .03), (.004, .19), (0, .19)], K.mat('reed', '#b8925a', .6), 16, loc=p, rot=r)); g('scribe', K.lathe('inkpot', [(0, 0), (.028, 0), (.034, .012), (.03, .032), (.018, .04), (.02, .046), (.014, .046), (.012, .036), (0, .03)], pot, 48, loc=(.24, .02, .79))); pen('scribe', (.17, -.12, .796), (math.pi / 2 - .02, 0, -.5))
+    pen = lambda k, p, r: g(k, K.lathe('pen', [(0, 0), (.0012, 0), (.0038, .022), (.0044, .03), (.004, .19), (0, .19)], K.mat('reed', '#b8925a', .6), 16, loc=p, rot=r)); g('scribe', K.lathe('inkpot', [(0, 0), (.028, 0), (.034, .012), (.03, .032), (.018, .04), (.02, .046), (.014, .046), (.012, .036), (0, .03)], pot, 48, loc=(.24, .02, .79))); pen('reedpen', (.17, -.12, .796), (math.pi / 2 - .02, 0, -.5))
     # small oil lamps; each can be lit
     LP = []; spots = [(0, 0), (.34, .10), (-.30, .16), (.66, .04), (1.0, .22), (.12, .46), (-.62, .10)]; r2 = np.random.default_rng(3)
     while len(spots) < 60:
@@ -114,7 +114,7 @@ def shot(S, n, u):
     if S.get('n') != n:
         S['n'] = n
         for k, obs in S['G'].items():
-            for o in obs: o.hide_render = not (k in on or (k == '_wall' and on & {'market', 'scribe'}))
+            for o in obs: o.hide_render = not (k in on or (k == '_wall' and on & {'market', 'scribe'}) or (k == 'reedpen' and 'scribe' in on and 'away' not in on))
         S['sun'].data.energy = L[0]; S['sun'].data.color = lin(L[2])[:3]; S['sun'].data.angle = .02; S['sun'].rotation_euler = mathutils.Vector([-q for q in L[1]]).to_track_quat('-Z', 'Y').to_euler(); b = S['W'].node_tree.nodes['Background']; b.inputs[0].default_value = lin(L[3]); b.inputs[1].default_value = L[4]
     c = mix(s['lit'][0], s['lit'][1], ease(.08, .92, u)) if s['lit'] else 0; tot = 0
     for i, (k, f, p) in enumerate(S['LP']): a = min(1, max(0, c - i)) if k in on else 0; a = a * a * (3 - 2 * a); f.hide_render = a < .02; f.scale = (max(.01, a),) * 3; p.data.energy = (2.6 if 'many' in on else 3.6) * a; tot += a

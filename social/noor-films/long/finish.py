@@ -18,10 +18,19 @@ class Shot:
         assert s.last is not None and s.at > n - 2, ('missing pictures', s.i, S[s.i]['line'], n - s.at); return np.frombuffer(s.last, np.uint8).reshape(h, w, 3)
     def end(s):
         if s.p: s.p.stdout.close(); s.p.kill(); s.p.wait()
-_w = {}
+_w, _sh = {}, {}
+def shade(a):  # a wide, soft dark place under the words, at an eighth of the size: (strength, box)
+    m = cv2.resize(a, (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32) / 255; m = np.pad(m, 90); k = h / 1080
+    g = sum(u * np.clip(cv2.GaussianBlur(m, (0, 0), r * k) * v, 0, 1) for r, u, v in ((9, .5, 3.2), (24, .5, 4.5))); return np.clip(g[90:-90, 90:-90], 0, 1)
+def under(c, on):  # only where the picture is bright behind them; it comes and goes with the words
+    m = None
+    for p, o in on: word(p); z = _sh[p] * o; m = z if m is None else np.maximum(m, z)
+    if m is None or m.max() < .004: return c
+    lum = cv2.resize(np.clip(c, 0, 255).astype(np.uint8), (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32) @ np.array((.11, .59, .30), np.float32); lum = cv2.GaussianBlur(lum, (0, 0), 9 * h / 1080)
+    d = 1 - m * np.clip((lum - 38) / 110, 0, 1) * .62; return c * cv2.resize(d, (w, h), interpolation=cv2.INTER_LINEAR)[..., None]
 def word(n):  # (premultiplied colour, 1 - alpha, box)
     if n not in _w:
-        i = cv2.imread(f'{wd}/{n}.png', -1); i = i if i.shape[1] == w else cv2.resize(i, (w, h), interpolation=cv2.INTER_AREA); ys, xs = np.where(i[..., 3] > 0); y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1; q = i[y0:y1, x0:x1].astype(np.float32); al = q[..., 3:] / 255; _w[n] = (q[..., :3] * al, al, (y0, y1, x0, x1)); [_w.pop(k) for k in list(_w)[:-14]]
+        i = cv2.imread(f'{wd}/{n}.png', -1); i = i if i.shape[1] == w else cv2.resize(i, (w, h), interpolation=cv2.INTER_AREA); ys, xs = np.where(i[..., 3] > 0); y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1; q = i[y0:y1, x0:x1].astype(np.float32); al = q[..., 3:] / 255; _w[n] = (q[..., :3] * al, al, (y0, y1, x0, x1)); _sh[n] = shade(i[..., 3]); [(_w.pop(k), _sh.pop(k)) for k in list(_w)[:-14]]
     return _w[n]
 def shown(t):
     for i, x in enumerate(W):
@@ -55,6 +64,7 @@ for n in range(a0, b0):
         if S[i]['set'] == 'fall': q = np.asarray(q, np.float32); f_ = falling(t); q = q + f_ * (1 - q / 300)
         k = sm((n - S[i]['first'] + .5) / FADE) if i else 1; c = q.astype(np.float32) if c is None else c * (1 - k) + q * k
     c = c * vig * sm(t / (1.5 if FADE == 24 else .3)) * (1 - sm((t - F['frames'] / FPS + (1.4 if FADE == 24 else .6)) / (1.3 if FADE == 24 else .55))) + G[n % 6]
-    for p, o in shown(t): q, al, (y0, y1, x0, x1) = word(p); c[y0:y1, x0:x1] = c[y0:y1, x0:x1] * (1 - al * o) + q * o
+    vis = list(shown(t)); c = under(c, vis)
+    for p, o in vis: q, al, (y0, y1, x0, x1) = word(p); c[y0:y1, x0:x1] = c[y0:y1, x0:x1] * (1 - al * o) + q * o
     X.stdin.write(np.clip(c, 0, 255).astype(np.uint8).tobytes())
 X.stdin.close(); assert X.wait() == 0; print('done', out, (b0 - a0) / FPS, 's')

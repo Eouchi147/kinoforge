@@ -14,7 +14,7 @@ SHOTS = [
  V('doll lamp', dict(NIGHT, lamp=9), ((.62, -.55, .34), (.16, .5, .05)), ((.42, -.12, .22), (.14, .5, .045)), (42, 46)),
  V('doll2 milk', DAY, ((-.55, 1.15, .26), (-.98, 1.92, .06)), ((.0, .55, .5), (-1.0, 2.0, .28)), (38, 34), door=1.4),
  V('cradle shawl', DAWN, ((-.35, -.5, 1.0), (.95, 1.35, .5)), ((.05, -.6, .95), (.95, 1.35, .48))),
- V('cradle shawl', dict(DAWN, sun=6), ((.15, -.35, 1.15), (.92, 1.05, .32)), ((.45, .05, 1.0), (.92, 1.05, .32)), (38, 42)),
+ V('cradle shawl', dict(DAWN, sun=6), ((.15, -.35, 1.15), (.90, .98, .16)), ((.42, -.02, 1.04), (.90, .98, .12)), (35, 38)),
  V('pot bowls lamp', NIGHT, ((-1.0, -1.15, .75), (0, .35, .08)), ((.75, -1.2, .7), (0, .35, .08)), (32, 34)),
  V('shelf dust', GOLD, ((.1, -.55, 1.35), (1.98, .25, 1.36)), ((.65, -.25, 1.38), (1.98, .25, 1.36)), (40, 44), key=((-1.2, -1.6, 2.2), (1.9, .25, 1.35), 60, .12, S_)),
  V('gold lamp2', NIGHT, ((-.55, -.5, 1.2), (-1.98, .2, 1.12)), ((-1.0, -.15, 1.16), (-1.98, .2, 1.1)), (40, 44), key=((.2, -.9, 1.9), (-2, .2, 1.1), 5, .5, W_)),
@@ -22,7 +22,7 @@ SHOTS = [
  V('lampdoor', NIGHT, ((.25, -.6, 1.05), (-1.0, 2.4, 1.0)), ((-.25, .2, 1.05), (-1.0, 2.4, 1.0)), (34, 38), door=.6, key=((1.2, .2, 2.2), (-1.0, 2.4, .9), 5, .6, C_)),
  V('table two lamp3', NIGHT, ((-.35, -.35, .78), (.12, .5, .47)), ((-.12, -.12, .7), (.12, .5, .47)), (46, 50)),
  V('sandals lamp', NIGHT, ((-.75, 1.35, .24), (-1.05, 2.05, .03)), ((-.55, 1.0, .42), (-1.03, 2.1, .1)), (38, 32), key=((.2, .9, 1.4), (-1.0, 2.1, .0), 4, .4, W_)),
- V('sandals', GOLD, ((-.1, .45, .62), (-1.0, 2.2, .32)), ((-.5, 1.1, .4), (-.98, 2.1, .08)), (34, 38), door=1.5),
+ V('sandals', GOLD, ((-.1, .45, .66), (-.97, 2.12, .10)), ((-.5, 1.1, .46), (-.97, 2.05, -.02)), (34, 38), door=1.5),
  V('bag lampdoor', NIGHT, ((-.1, .55, .5), (-1.55, 2.0, .2)), ((-.5, 1.0, .42), (-1.55, 2.05, .2)), (38, 42), door=.25, key=((-.2, .6, 1.4), (-1.6, 2.0, .2), 3, .4, W_)),
  V('cloak lamp', NIGHT, ((.75, -1.1, .9), (-.35, 1.2, .4)), ((.4, -.5, .6), (-.2, .9, .18)), (32, 36), door=.9),
  V('cloak lamp two2', NIGHT, ((-.9, -.75, .55), (0, .55, .14)), ((.15, -.95, .5), (0, .55, .14)), (40, 42)),
@@ -33,9 +33,9 @@ SHOTS = [
  V('cloak', DAY, ((.8, -1.5, .7), (-.7, 1.5, .5)), ((.35, -.7, .75), (-.85, 1.9, .7)), (30, 30), door=1.5),
  V('', STAR, ((.2, -1.6, 1.0), (1.05, 2.5, 1.45)), ((.55, -.6, 1.15), (1.05, 2.5, 1.5)), (30, 36)),
  V('cradle shawl milk pot', dict(DAY, sun=12), ((.4, -.3, .9), (.5, 1.4, .3)), ((-.2, -1.5, 1.2), (.3, 1.4, .5)), (32, 28), door=1.5),
- V('bread', DAY, ((.1, .1, .65), (-1.0, 2.45, .1)), ((-.4, .95, .5), (-1.0, 2.6, .06)), (34, 40), door=1.55),
+ V('bread', DAY, ((.1, .1, .65), (-1.0, 2.45, .24)), ((-.36, .85, .54), (-1.0, 2.6, .30)), (34, 40), door=1.55),
  V('table goldt silk lamp3', NIGHT, ((-.8, -.85, .95), (.15, .5, .5)), ((-.35, -.45, .8), (.2, .5, .5)), (36, 42)),
- V('cradle shawl lamp', dict(NIGHT, lamp=16), ((-.55, -.75, .85), (.72, .95, .22)), ((-.15, -.35, .72), (.78, .98, .22)), (36, 40))]
+ V('cradle shawl lamp', dict(NIGHT, lamp=16), ((-.55, -.75, .95), (.70, .86, .03)), ((-.2, -.42, .84), (.75, .88, .03)), (34, 37))]
 def fold(K, g, wool):
     """The cloak, folded by careful hands and laid on a mat. Never a heap: a heap of cloth reads as somebody lying under it."""
     path = []; h, w, n = .021, .15, 7
@@ -128,8 +128,9 @@ def build(bpy, ctx):
     g('silk', drape(K, 'silk', (.42, .7), (.40, .42, .55), [rt], K.mat('silkm', '#8c1f3c', .32, Sheen_Weight=.6), .5, 100, 45, stiff=1, crumple=.06, seed=3)); g('rug', drape(K, 'rug', (1.3, 1.9), (0, .1, .06), [floor], red, .05, 60, 12, crumple=.0))
     sk = K.lathe('sack', [(0, 0), (.13, .005), (.165, .06), (.16, .15), (.11, .235), (.045, .275), (.05, .30), (.085, .335), (.07, .335), (0, .28)], linen, 96, loc=(-1.62, 2.05, .01)); me = sk.data; v = np.zeros(len(me.vertices) * 3, np.float32); me.vertices.foreach_get('co', v); v = v.reshape(-1, 3); a = np.arctan2(v[:, 1], v[:, 0]); v[:, :2] *= (1 + .07 * np.sin(a * 11) * np.clip((v[:, 2] - .1) / .15, 0, 1) + .22 * (noise(np.cos(a) * 1.6 + 4, np.sin(a) * 1.6 + v[:, 2] * 7 + 4, 9, 4) - .5))[:, None]; me.vertices.foreach_set('co', v.reshape(-1)); me.update(); g('bag', soft(sk), K.lathe('tie', [(.045, .262), (.056, .272), (.045, .283)], leather, 32, loc=(-1.62, 2.05, .01)))
     crust = K.mat('crust', '#c08a4e', .85, bump=(26, .6, .006)); fl = [(0, 0), (.10, .001), (.118, .012), (.105, .026), (.05, .034), (0, .033)]
-    for i in range(3): g('bread', K.lathe('bread', fl, crust, 72, loc=(-1.0 + .02 * i, 2.62 - .015 * i, .03 + .029 * i), rot=(.03 * i, .02, i)))
-    g('bread', drape(K, 'bcl', (.44, .4), (-1.0, 2.62, .06), [floor], linen, .3, 60, 14))
+    for i in range(3): g('bread', K.lathe('bread', fl, crust, 72, loc=((-1.0, -.985, -.86)[i], (2.62, 2.61, 2.55)[i], (.018, .050, .050)[i]), rot=((0, .015, .30)[i], (0, .01, .42)[i], i)))  # two in a pile, one leaning on them
+    cx, cy = np.meshgrid(np.linspace(-.36, .36, 260), np.linspace(-.27, .27, 200)); cr = np.hypot(cx, cy); fo = np.clip((cr - .11) / .16, 0, 1); cz = .009 + fo * (.011 * np.abs(np.sin(cx * 17 + cy * 9 + 6 * noise(cx * 5, cy * 5, 61, 3))) ** 3 + .008 * noise(cx * 9, cy * 9, 62, 4)); ex, ey = cx + .025 * noise(cy * 6, cx * 2, 63, 3), cy + .02 * noise(cx * 6, cy * 2, 64, 3); c_, s_ = math.cos(.42), math.sin(.42)
+    o = K.grid('bcl2', ex * c_ - ey * s_ - .97, ex * s_ + ey * c_ + 2.56, cz, linen); m = o.modifiers.new('t', 'SOLIDIFY'); m.thickness = .003; g('bread', o)  # a cloth lying on the ground, a little creased
     for o in G.pop('_hid'): o.hide_render = True
     area = K.area((1.06, 3.1, 1.6), (1.0, 1.0, .6), .6, 1, '#8fa9c9', .8); da = K.area((-1.02, 3.6, 1.3), (-.9, 0, .6), 1.0, 1, '#8fa9c9', 1.9); fill = K.area((.1, -.2, 2.35), (.1, .7, 0), 1.6, 1, '#ffc48f'); moon = K.area((1.06, 2.95, 2.0), (.2, .3, 0), .5, 1, '#7aa2e6'); key = K.area((0, 0, 2), (0, 0, 0), .5, 1); key.visible_camera = fill.visible_camera = moon.visible_camera = False; sun = K.sun((.28, -1, -.62), 1, '#ffd9a8', .012); star = K.lathe('star', [(0, -1), (1, 0), (0, 1)], K.mat('star', '#eaf1ff', 1, emit=40), 12, loc=(11.6, 60, 8.0)); star.scale = (.16,) * 3; g('star', star)
     sunrot = sun.rotation_euler.copy(); m = K.sun((-.7, -.4, -.6), 0); moonrot = m.rotation_euler.copy()

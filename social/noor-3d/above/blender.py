@@ -12,7 +12,7 @@ SHOTS = [
  V('night', D(24), D(26), (28, 28), glow=0), V('night', D(6, -10), D(52, 0), (28, 25), milky=MW), V('night', D(10, 30), D(12, 30), (28, 28), glow=0),
  V('night', D(16, -30), D(16, 10), (28, 28), to='dawn', milky=MW, toward=(0, 1)), V('night', D(30, -14), D(62, 8), (26, 22), milky=MW), V('cloud', D(24), D(26), (30, 30), glow=0),
  V('dusk', D(3), D(13), (26, 22), to='gold', toward=(0, 1), on='fill'), V('day', D(30, 40), D(32, 40), (28, 28), glow=0),
- V('night', D(30), D(30), (30, 38), on='one', glow=0), V('dusk', D(4, 14), D(19, 6), (34, 40), on='moon', toward=(.1, 1)), V('night', D(17, 4), D(19, 3), (34, 32), on='moon', glow=.3),
+ V('night', D(30), D(30), (30, 38), on='one', glow=0), V('dusk', D(4, 14), D(19, 6), (34, 40), on='moon', toward=(.1, 1)), V('night', D(8, -13), D(9.5, -14), (34, 32), on='moon', glow=.3),
  # the land from very high, long ago
  V('night', None, None, (34, 34), on='land', glow=0, land=((41.5, 33.5, 3600), (40.5, 31.0, 3300))), V('night', None, None, (34, 34), on='land', glow=0, land=((41.0, 28.5, 2900), (40.0, 22.0, 900))),
  # tonight

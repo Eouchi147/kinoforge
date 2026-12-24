@@ -23,7 +23,7 @@ SHOTS = [
  V('gate town', 'dawn', ((-1.5, -13, 1.7), (3, -40, 2.0)), ((.2, -20, 1.8), (3, -40, 2.0)), (32, 38), (60, 700, '#c9ad93', .85), toward=(.06, -1), sun=5.5, height=.42),
  V('gap swords', 'gold', ((-8.6, -8.4, 1.75), (-5.5, -4.9, 1.2)), ((-7.4, -7.0, 1.45), (-5.7, -5.0, 1.25)), (36, 42), toward=(-1, -.6), sun=4.5, height=.4),
  V('cloth', 'day', ((-9.0, -9.0, 3.6), (-8.9, -8.8, 0)), ((-9.0, -9.0, 2.5), (-8.9, -8.85, 0)), (32, 34), toward=(-.8, -.6), sun=5, height=.8, sunc='#fff0d6'),
- V('lifted', 'day', ((-11.2, -11.0, 1.2), (-8.9, -8.8, .75)), ((-10.6, -10.9, 1.7), (-8.3, -8.2, 1.15)), (34, 34), toward=(-.8, -.6), sun=5, height=.6, sunc='#fff0d6'),
+ V('lifted', 'day', ((-9.05, -9.05, 2.35), (-8.38, -8.32, .92)), ((-8.95, -8.94, 2.45), (-8.38, -8.32, .92)), (34, 35), toward=(-.8, -.6), sun=5, height=.8, sunc='#fff0d6'),
  V('town idols', 'gold', ((-95, -75, 26), (0, 10, 2)), ((-62, -84, 23), (0, 10, 2)), (30, 32), (100, 1100, '#d7b591', .85), toward=(1, -.5), sun=5, height=.42),
  V('town lamps', 'dusk', ((-52, -66, 9), (-6, 0, 5)), ((-56, -72, 24), (-6, 0, 3)), (30, 30), (100, 1100, '#4f6c8b', .85), toward=(-.2, 1), sun=1., height=.06, moon=1.4, moonto=(.7, .5, -.4)),
  V('town', 'gold', ((44, -52, 9.5), (4, -4, 2)), ((26, -62, 9), (0, -6, 2)), (32, 34), (100, 1100, '#d7b591', .85), toward=(-1, -.2), sun=5, height=.42),
@@ -99,8 +99,10 @@ def build(bpy, ctx):
     def cushion(k, x, y, s, m): o = g(k, K.add('cu', BV[5].copy(), loc=(x, y, .05 + .11 * s), rot=(0, 0, .15))); o.data.materials.clear(); o.data.materials.append(m); o.scale = (.62 * s, .46 * s, .2 * s)
     cushion('carpet', .95, -6.35, 1.15, linen); cushion('carpet', .22, -6.4, .62, red)
     for i in range(5): e = K.empty('sword', (-7.05 + .23 * i, -5.62 - .30 * (4 - i) * 0 - .02 * i, 0)); e.rotation_euler = (-.24 + .02 * i, .05 * (i - 2), .2 * i); g('swords', e, K.box('blade', (.045, .009, .82), steel, .003, loc=(0, 0, .45), par=e), K.box('guard', (.05, .03, .02), leather, .008, loc=(0, 0, .87), par=e), K.lathe('grip', [(0, .88), (.014, .88), (.017, .95), (.014, 1.0), (.026, 1.02), (.02, 1.05), (0, 1.055)], leather, 20, par=e))
-    pad = K.add('bs', bs, loc=(-8.95, -8.85, .13), rot=(.2, .1, .4)); pad.scale = (.36, .30, .26); g('cloth', pad, drape(K, 'stonecloth', (1.7, 1.7), (-8.95, -8.85, .04), [fl], linen, .3, 90, 8)); s2 = K.add('bs', bs, loc=(-8.4, -8.35, .93), rot=(.2, .1, .4)); s2.scale = (.36, .30, .26); g('lifted', s2)
-    n = 90; q = np.linspace(-1, 1, n); xx, yy = np.meshgrid(q, q); rr = np.hypot(xx, yy); co = (np.abs(xx) * np.abs(yy)) ** 1.1; zz = .74 + .16 * np.clip(rr - .2, 0, 1) ** 1.4 + .62 * co + .035 * np.sin(np.arctan2(yy, xx) * 12) * np.clip(rr - .25, 0, 1) * (1 - co); w = .85 - .13 * co; g('lifted', K.grid('lift', xx * w - 8.4, yy * w - 8.35, zz, linen))  # lifted by its four corners; the hands are left out
+    pad = K.add('bs', bs, loc=(-8.95, -8.85, .13), rot=(.2, .1, .4)); pad.scale = (.36, .30, .26); g('cloth', pad, drape(K, 'stonecloth', (1.7, 1.7), (-8.95, -8.85, .04), [fl], linen, .3, 90, 8)); s2 = K.add('bs', bs, loc=(-8.4, -8.35, .90), rot=(.2, .1, .4)); s2.scale = (.36, .30, .26); g('lifted', s2)
+    n = 460; q = np.linspace(-1, 1, n); xx, yy = np.meshgrid(q * 1.5, q); rr = np.hypot(xx, yy); ax, ay = np.abs(xx) / 1.5, np.abs(yy); an = np.arctan2(yy, xx); pull = np.exp(-((np.abs(np.sin(2 * (an + 0))) - .96) / .22) ** 2)  # stretched by its four corners, which leave the picture; the hands are left out
+    lx = xx * (1 - .40 * (1 - ay ** 2)); ly = yy * (1 - .46 * (1 - ax ** 2)); zz = .86 + .30 * (ax * ay) ** 1.2 + .10 * np.clip(rr - .18, 0, 1) ** 1.3 + (.017 * np.sin(an * 38 + 11 * noise(xx * 1.6, yy * 1.6, 5, 3)) * pull * (.25 + 1.2 * noise(xx * 2.2 + 9, yy * 2.2, 6, 3)) + .010 * np.sin(rr * 9 + an * 3)) * np.clip((rr - .22) / .5, 0, 1) - .05 * np.exp(-(rr / .26) ** 4)
+    ca, sa = math.cos(-.72), math.sin(-.72); g('lifted', K.grid('lift', lx * ca - ly * sa - 8.4, lx * sa + ly * ca - 8.35, zz, linen))
     # the clay town: flat roofs, small windows, doors; lamps in the evening
     dark = K.mat('dark', '#120d0a', 1, Specular_IOR_Level=0); door = tile(K, 'door', 'wood_table_worn', 1.2, '#6d4a31'); lampm = K.mat('lampm', '#ffab4d', 1, emit=14); clays = [clay, tile(K, 'clay2', 'plastered_wall_04', 3.7, '#b98f68', bump=1.6, sat=.85), tile(K, 'clay3', 'plastered_wall_04', 3., '#d8b78f', bump=1.3)]; put = []
     for i in range(1500):
@@ -137,5 +139,7 @@ def shot(S, n, u):
             for o in obs: o.hide_render = not v
         for o in S['G']['fallen'] if 'broken' in on else S['G']['gone'] if 'gap' in on else []: o.hide_render = True
         S['H'].set(s['sky'], **s['k']); haze(S['K'], S['mats'], *s['hz'])
-    e = u * u * (3 - 2 * u) * .35 + u * .65; q = [mix(np.array(s['a'][i], float), np.array(s['b'][i], float), e) for i in (0, 1)]; p = q[0]; p[2] = max(p[2], max(float(ground(np.array([a[0][0]]), np.array([a[0][1]]))[0]) for a in (s['a'], s['b'])) + 1.5) if 'gorge' not in on and p[2] > 1.3 else p[2]; S['K'].look(S['cam'], tuple(p), tuple(q[1]), lens=mix(*s['lens'], e))
+    rise = .55 * (u * u * (3 - 2 * u) - 1) if 'lifted' in on else 0.  # the cloth goes up, and we go up with it: the ground sinks away
+    for o in S['G']['lifted']: o.location.z = S.setdefault('z0', {}).setdefault(o.name, o.location.z) + rise
+    e = u * u * (3 - 2 * u) * .35 + u * .65; q = [mix(np.array(s['a'][i], float), np.array(s['b'][i], float), e) for i in (0, 1)]; p = q[0]; p[2] = max(p[2], max(float(ground(np.array([a[0][0]]), np.array([a[0][1]]))[0]) for a in (s['a'], s['b'])) + 1.5) if 'gorge' not in on and p[2] > 1.3 else p[2]; p[2] += rise; q[1][2] += rise; S['K'].look(S['cam'], tuple(p), tuple(q[1]), lens=mix(*s['lens'], e))
 def frame(bpy, ctx, S, i, t): n = min(len(SHOTS) - 1, int(t / EACH)); shot(S, n, (t - n * EACH) / EACH)
