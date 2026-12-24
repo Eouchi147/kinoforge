@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
-      - run: bash social/noor-films/setup.sh numpy pillow opencv-python-headless bpy==5.2.2 && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+      - run: bash social/noor-films/setup.sh numpy scipy pillow opencv-python-headless bpy==5.2.2 && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
       - run: |
           f=${{ matrix.x.f }}; python3 harness/blender_render.py social/noor-3d/$f --out out/$f --w ${{ matrix.x.w }} --h ${{ matrix.x.h }} --fps 24 --start ${{ matrix.x.a }} --end ${{ matrix.x.b }} | grep -v Saved | tail -20
           mkdir -p nm && ln -s $PWD/social/noor-films/node_modules social/noor-3d/node_modules; node social/noor-3d/over.mjs social/noor-3d/$f out/$f/frames out/$f/o ${{ matrix.x.w }} ${{ matrix.x.h }}
