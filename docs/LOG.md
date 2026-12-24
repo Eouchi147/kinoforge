@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 24 Dec 2026
+- Voice lane, Residual Continuum: job long-voices-9 recorded the three corrected parts (lf-naledi p01 and p02, lf-dating p10), word-checked, no retakes. Run 51469497729. Cost: 0.
+
 ## 23 Dec 2026
 - Voice lane, Residual Continuum: job long-voices-8 (three corrected parts of two long films) recorded nothing, because the 1,000 free requests of the day were used up. It goes again after 24 Dec 00:00 UTC. Cost: 0.
 - Voice lane, Residual Continuum's 21 long films: all 290 parts recorded and word-checked (jobs long-voices-11 to 17 and their reruns), takes on branch claude/project-thread-7fu5d3. No retakes needed. Cost: 0.
