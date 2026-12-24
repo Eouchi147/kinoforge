@@ -1,0 +1,96 @@
+# The next films in the series Sam approved. id | title | the source it stands on. Every source is opened and read again before its script is written.
+## Myth or Truth?
+myth-arabs | Are all Muslims Arabs? | Qur'an 49:13; Pew Research 2011: about 1 in 5
+myth-worship | Do Muslims worship Muhammad? | Qur'an 3:144; Sahih al-Bukhari 3668
+myth-changed | Has the Qur'an been changed? | Qur'an 15:9; Birmingham manuscript, carbon dated 568 to 645
+myth-author | Did a poet write the Qur'an? | Qur'an 29:48; 69:41
+myth-tired | Did God rest on the seventh day? | Qur'an 50:38
+myth-eve | Did Eve trick Adam? | Qur'an 7:20 to 23; 20:121 to 122
+myth-guilty | Are babies born guilty? | Qur'an 6:164; Sahih al-Bukhari 1358
+myth-priest | Do you need a priest to be forgiven? | Qur'an 2:186; 39:53
+myth-baby | Which holy book has Jesus speaking as a baby? | Qur'an 19:29 to 31
+myth-named | Who is named most in the Qur'an? | Moses, 136 times
+myth-crescent | Is the moon the sign of Islam? | no text of the Qur'an or hadith; flags of the Ottomans
+myth-churches | Must Muslims break down churches? | Qur'an 22:40
+myth-neighbour | Only be kind to Muslim neighbours? | Qur'an 60:8; Sunan Abi Dawud 5152
+myth-hate | Does Islam tell you to hate Jews and Christians? | Qur'an 60:8; 5:5; Sahih al-Bukhari 1312
+myth-jihad | Does jihad mean holy war? | Qur'an 25:52; Jami at-Tirmidhi 1621
+myth-sharia | What does sharia really mean? | Qur'an 45:18
+myth-fatwa | Is a fatwa a death sentence? | Qur'an 4:176
+myth-honour | Does Islam allow honour killing? | Qur'an 24:4; 17:33
+myth-never | Did the Prophet ever hit a woman? | Sahih Muslim 2328
+myth-wives | Can a man marry as many wives as he likes? | Qur'an 4:3
+myth-word | What was the very first word? | Qur'an 96:1; Sahih al-Bukhari 3
+myth-friday | Is Friday a day off? | Qur'an 62:9 to 10
+myth-sick | Must sick people fast? | Qur'an 2:185
+myth-rich | Is it a sin to be rich? | Qur'an 28:77; Sahih al-Bukhari 6446
+myth-hardship | Does a hard life mean God is angry? | Sahih al-Bukhari 5641
+myth-cry | Is crying weak faith? | Sahih al-Bukhari 1303
+myth-smile | Must a good Muslim look serious? | Jami at-Tirmidhi 3641; Sahih al-Bukhari 6089
+myth-animals | Does an animal's life count? | Sahih al-Bukhari 2363; 3318
+myth-monk | Are monks holier than fathers? | Sahih al-Bukhari 5063
+myth-halal | Is halal only about meat? | Qur'an 2:168
+myth-language | Does God only understand Arabic? | Qur'an 30:22; 14:4
+myth-better | Are Arabs better than everyone else? | Qur'an 49:13
+## You Asked
+asked-arabic | Why is the Qur'an in Arabic? | Qur'an 12:2; 14:4
+asked-floor | Why put your face on the floor? | Sahih Muslim 482
+asked-shoes | Why take your shoes off? | Qur'an 20:12
+asked-wash | Why wash before you pray? | Sahih Muslim 244; Qur'an 5:6
+asked-friday | What happens on Friday? | Qur'an 62:9; Sahih al-Bukhari 929
+asked-imam | Is an imam a priest? | Sahih Muslim 673
+asked-visit | Can I walk into a mosque? | Sahih al-Bukhari 4372
+asked-become | How do you become Muslim? | Sahih al-Bukhari 8
+asked-start | I just became Muslim. What now? | Sahih al-Bukhari 39
+asked-sin | I still sin. Am I still Muslim? | Sahih Muslim 2749
+asked-wine | Not even one glass? | Qur'an 2:219; 5:90 to 91
+asked-interest | Why no interest? | Qur'an 2:275; 2:280
+asked-picture | Why are there no pictures of the Prophet? | Sahih al-Bukhari 3445
+asked-peace | Why do you say peace be upon him? | Qur'an 33:56
+asked-name | Why are so many boys called Muhammad? | Sahih al-Bukhari 3538
+asked-prophets | How many prophets were there? | Qur'an 40:78; 4:163 to 164
+asked-suffer | Why does God let bad things happen? | Qur'an 2:155 to 156; 18:79
+asked-see | Why can't we see God? | Qur'an 6:103; 7:143
+asked-made | Who made God? | Qur'an 112; Sahih al-Bukhari 3276
+asked-written | If it is written, why try? | Sahih al-Bukhari 4949
+asked-moves | Why does Ramadan move every year? | Qur'an 2:189; Sahih al-Bukhari 1909
+asked-date | Why break the fast with a date? | Sunan Abi Dawud 2356
+asked-sheep | Why sacrifice a sheep? | Qur'an 22:37
+asked-bury | Why bury and not burn? | Qur'an 5:31
+asked-kids | Do children fast? | Sahih al-Bukhari 1960
+asked-charity | Why give away 2.5 percent? | Qur'an 51:19; 9:60
+asked-ameen | What does Ameen mean? | Sahih al-Bukhari 780
+asked-space | How do you pray in space? | guidebook for the first Malaysian astronaut, 2007
+asked-sun | When do you pray where the sun never sets? | Sahih Muslim 2937
+asked-islam | What does the word Islam mean? | Qur'an 2:112
+asked-stranger | Why do you greet strangers? | Sahih al-Bukhari 12
+asked-hand | Why eat with the right hand? | Sahih al-Bukhari 5376
+## Faith or Culture?
+culture-luck | Can a black cat ruin your day? | Sahih al-Bukhari 5757
+culture-dowry | Should the bride's family pay? | Qur'an 4:4
+culture-tribe | Must you marry your own kind? | Qur'an 49:13; Sahih al-Bukhari 5090
+culture-widow | Should a widow stay alone? | Qur'an 2:234 to 235; Sahih Muslim 918
+culture-sad | Is it shameful to need help? | Sahih al-Bukhari 6369; Qur'an 12:84
+culture-guests | How much food is too much? | Qur'an 25:67; Jami at-Tirmidhi 2380
+culture-obey | Must you obey your parents in everything? | Qur'an 31:14 to 15
+culture-inherit | Can brothers keep their sister's share? | Qur'an 4:7; 4:11
+culture-cup | Can a coffee cup tell your future? | Qur'an 27:65; Sahih Muslim 2230
+culture-waste | The table that nobody finished | Qur'an 7:31
+culture-grave | Should a grave be a palace? | Sahih Muslim 970
+culture-late | Is being late part of the culture? | Qur'an 4:103
+culture-child | No children: is it her fault? | Qur'an 42:49 to 50
+culture-orphan | Is an orphan really family? | Sahih al-Bukhari 5304; Qur'an 33:5
+culture-trade | Can a woman run a business? | Qur'an 4:32; Khadijah, Ibn Hisham
+culture-kiss | Should fathers hide their love? | Sahih al-Bukhari 5997
+culture-talk | It's only talk, right? | Qur'an 49:12; Sahih Muslim 2589
+## The Last Days, after the last day
+days-13 | The trumpet | Qur'an 39:68
+days-14 | The day everyone wakes up | Qur'an 36:51 to 52; Sahih al-Bukhari 6527
+days-15 | Seven people in the shade | Sahih al-Bukhari 660
+days-16 | The book with everything in it | Qur'an 18:49; 17:13 to 14
+days-17 | Two words that weigh the most | Sahih al-Bukhari 7563
+days-18 | Not today. Ask someone else | Sahih al-Bukhari 4712
+days-19 | The card that outweighed the world | Jami at-Tirmidhi 2639
+days-20 | The bridge | Sahih Muslim 195
+days-21 | The last man out | Sahih Muslim 187
+days-22 | The day death dies | Sahih al-Bukhari 4730
