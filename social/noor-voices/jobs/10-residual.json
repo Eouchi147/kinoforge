@@ -1,0 +1,180 @@
+{
+ "texts": {
+  "words-plain": {
+   "text": "Muslims pray to God. In Arabic, the word is Allah. The Prophet Muhammad, peace be upon him, taught us this. It is in the Qur'an, the book of Islam.",
+   "lang": "en"
+  },
+  "story": {
+   "text": "You promised you would never do it again. And you did it again. Before you give up, hear this story. A man is alone in the desert. His camel runs away, with all his food and water.",
+   "lang": "en"
+  },
+  "ar": {
+   "text": "هَلْ سَأَلْتَ نَفْسَكَ يَوْمًا: مَا مَعْنَى كَلِمَةِ الصَّمَدِ؟ نَقُولُهَا كُلَّ يَوْمٍ، وَقَلِيلٌ مِنَّا يَعْرِفُ مَعْنَاهَا. الصَّمَدُ هُوَ الَّذِي تَقْصِدُهُ الْقُلُوبُ فِي حَاجَاتِهَا. كُلُّ شَيْءٍ يَحْتَاجُ إِلَيْهِ، وَهُوَ لَا يَحْتَاجُ إِلَى أَحَدٍ.",
+   "lang": "ar"
+  }
+ },
+ "voices": {
+  "a": {
+   "narrator": "a"
+  },
+  "d": {
+   "narrator": "d"
+  },
+  "f": {
+   "narrator": "f"
+  },
+  "nadine": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "nadine",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "tabitha": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "tabitha",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "bram": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "bram",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "gareth": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "gareth",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "noelle": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "noelle",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "sabrina": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "sabrina",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "weston": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "weston",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "vincent": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "vincent",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "fish1": {
+   "model": "fish-audio/s3-pro:free"
+  },
+  "fish2": {
+   "model": "fish-audio/s3-pro:free"
+  },
+  "fish3": {
+   "model": "fish-audio/s3-pro:free"
+  },
+  "fish4": {
+   "model": "fish-audio/s3-pro:free"
+  },
+  "fishb": {
+   "model": "fish-audio/s2.1-pro-free:free"
+  }
+ },
+ "do": [
+  [
+   "a",
+   "words-plain"
+  ],
+  [
+   "d",
+   "words-plain"
+  ],
+  [
+   "f",
+   "words-plain"
+  ],
+  [
+   "a",
+   "story"
+  ],
+  [
+   "d",
+   "story"
+  ],
+  [
+   "f",
+   "story"
+  ],
+  [
+   "a",
+   "ar"
+  ],
+  [
+   "d",
+   "ar"
+  ],
+  [
+   "f",
+   "ar"
+  ],
+  [
+   "nadine",
+   "ar"
+  ],
+  [
+   "tabitha",
+   "ar"
+  ],
+  [
+   "bram",
+   "ar"
+  ],
+  [
+   "gareth",
+   "ar"
+  ],
+  [
+   "noelle",
+   "ar"
+  ],
+  [
+   "sabrina",
+   "ar"
+  ],
+  [
+   "weston",
+   "ar"
+  ],
+  [
+   "vincent",
+   "ar"
+  ],
+  [
+   "fish1",
+   "ar"
+  ],
+  [
+   "fish2",
+   "ar"
+  ],
+  [
+   "fish3",
+   "ar"
+  ],
+  [
+   "fish4",
+   "ar"
+  ],
+  [
+   "fishb",
+   "ar"
+  ]
+ ]
+}
