@@ -1,6 +1,6 @@
 # The long Ramadan films (Blender on free runners, key pictures and the frames between them). Lives on its branch only.
-# Push social/noor-films/long/go.json {"film": "film-cave", "job": "stills" | "film" | "short", "w": 1920, "h": 1080, "shards": 60}. Only some parts again: "only": [1], "also": <earlier run id>, "mac": true (pieces a Mac has put in the release noor-long).
-# short: a film for the phone, silent, committed to long/short/done (narrator and sounds go under it in the session, where the locked recordings are). stills: one picture of every shot, committed small to social/noor-films/long/stills/<film>/. film: the whole film, kept in the release noor-long, which the owner has to make first (one tap).
+# Push social/noor-films/long/go.json {"film": "film-cave", "job": "stills" | "film" | "short", "w": 1920, "h": 1080, "shards": 60}. Only some parts again: "only": [1], "also": <earlier run id>, "mac": true (pieces a Mac has put in the release noor-videos).
+# short: a film for the phone, silent, committed to long/short/done (narrator and sounds go under it in the session, where the locked recordings are). stills: one picture of every shot, committed small to social/noor-films/long/stills/<film>/. film: the whole film, kept in the release noor-videos, which the owner has to make first (one tap).
 name: noor-long
 on:
   push:
@@ -40,7 +40,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { pattern: 'p-*', path: parts, merge-multiple: true }
-      - run: mkdir -p parts; if [ "$(jq -r '.mac // false' social/noor-films/long/go.json)" = true ]; then gh release download noor-long -R ${{ github.repository }} -p "$F.*.mkv" -D mac; for p in mac/*.mkv; do q=$(basename $p); cp -n $p parts/${q#$F.}; done; fi  # "mac": pieces drawn by social/noor-films/mac/work.py
+      - run: mkdir -p parts; if [ "$(jq -r '.mac // false' social/noor-films/long/go.json)" = true ]; then gh release download noor-videos -R ${{ github.repository }} -p "$F.*.mkv" -D mac; for p in mac/*.mkv; do q=$(basename $p); cp -n $p parts/${q#$F.}; done; fi  # "mac": pieces drawn by social/noor-films/mac/work.py
       - run: a=$(jq -r '.also // empty' social/noor-films/long/go.json); [ -z "$a" ] || { gh run download "$a" -R ${{ github.repository }} -p 'p-*' -D more && cp -rn more/p-*/. parts/; }; ls parts | head  # "also": an earlier run whose finished parts are used again
       - run: bash social/noor-films/setup.sh numpy opencv-python-headless
       - if: needs.plan.outputs.job == 'stills'
@@ -62,4 +62,4 @@ jobs:
         run: |
           cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null; cd ../..
           node social/noor-films/long/words.mjs $F words; python3 social/noor-films/long/finish.py $F parts words $F.mp4 ${{ needs.plan.outputs.w }} ${{ needs.plan.outputs.h }}
-          gh release upload noor-long $F.mp4 --clobber
+          gh release upload noor-videos $F.mp4 --clobber  # the shelf Sam made
