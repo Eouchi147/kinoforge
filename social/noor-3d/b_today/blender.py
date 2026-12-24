@@ -13,8 +13,8 @@ SHOTS = [
  V('glass plate', 'gold', ((-.62, -.55, .93), (.03, .08, TZ + .05)), ((-.40, -.66, .90), (.03, .08, TZ + .05)), (42, 44), **LOW),
  V('glass plate', 'gold', ((.06, -.52, .885), (.0, .08, TZ + .062)), ((.0, -.36, .865), (.0, .08, TZ + .064)), (50, 58), **LOW),
  V('glass plate', 'dusk', ((.0, -.36, .865), (.0, .08, TZ + .064)), ((.0, -.33, .862), (.0, .08, TZ + .064)), (58, 60), toward=(-.06, 1), sun=1.6, height=.05, sunc='#ff8c48', glow=1.3, power=1.5),
- V('clock', 'gold', ((-.25, .25, 1.62), (-1.92, .75, 1.72)), ((-.62, .42, 1.66), (-1.92, .75, 1.72)), (44, 50), **SUN),
- V('phone', 'dusk', ((-.40, -.62, 1.02), (.0, .02, TZ)), ((-.20, -.48, .95), (.0, .02, TZ)), (44, 50), toward=(.2, 1), sun=.5, height=.06, glow=.9, power=2.2),
+ V('clock', 'gold', ((-.25, .25, 1.62), (-1.92, .75, 1.72)), ((-.62, .42, 1.66), (-1.92, .75, 1.72)), (44, 50), 14, **SUN),
+ V('phone', 'dusk', ((-.40, -.62, 1.02), (.0, .02, TZ)), ((-.20, -.48, .95), (.0, .02, TZ)), (44, 50), 10, toward=(.2, 1), sun=.5, height=.06, glow=.9, power=2.2),
  V('city', 'night', ((.35, -.1, 1.45), (-.35, 3.2, 1.36)), ((.12, .55, 1.42), (-.45, 3.2, 1.30)), (28, 30), .5, glow=1.),
  V('half one', 'gold', ((-.30, -.56, 1.00), (.03, .03, TZ + .03)), ((-.12, -.44, .97), (.03, .03, TZ + .03)), (46, 52), **LOW)]
 DURATION = EACH * len(SHOTS)
@@ -49,6 +49,7 @@ def build(bpy, ctx):
     bk = K.mat('ph', '#0c0d10', .06, Coat_Weight=1.); ed = K.mat('phe', '#5b6067', .3, 1); g('phone', K.box('pe', (.0735, .150, .0080), ed, .0036, loc=(0, .02, TZ + .0042), rot=(0, 0, .35)), K.box('ps', (.0700, .1465, .0012), bk, .0005, loc=(0, .02, TZ + .0083), rot=(0, 0, .35)))
     # the clock: a plain round one; twelve strokes, no numbers; a few minutes before sunset
     e = g('clock', K.empty('ck', (X0 + .012, .75, 1.72))); e.rotation_euler = (0, math.pi / 2, 0); face = K.mat('face', '#efe8d9', .6); g('clock', K.lathe('rim', [(.150, 0), (.166, 0), (.168, .022), (.160, .034), (.150, .034), (.148, .012)], wood, 160, par=e), K.lathe('fc', [(0, .010), (.150, .010)], face, 120, par=e))
+    g('clock', K.point((-.95, -.25, 2.05), 9, '#ffb066', .05))
     for i in range(12): a = i * math.pi / 6; r = .132; b = i % 3 == 0; g('clock', K.box('tk', (.022 if b else .012, .0042 if b else .0026, .0016), fr, 0, loc=(r * math.cos(a) * 1, r * math.sin(a), .0112), rot=(0, 0, a), par=e))
     hd = lambda L, w, a, z: g('clock', K.box('hd', (L, w, .0014), fr, .0004, loc=(math.cos(a) * L * .40, math.sin(a) * L * .40, z), rot=(0, 0, a), par=e)); up = math.pi; cw = lambda deg: up - math.radians(deg); hd(.085, .0062, cw(30 * (6 + 38 / 60)), .0135); mh = hd(.125, .0042, cw(38 * 6), .0155); g('clock', K.lathe('hub', [(0, .018), (.0055, .017), (.006, .012)], fr, 30, par=e)); red = K.mat('sec', '#b2512f', .5); sh = g('clock', K.box('sd', (.150, .0018, .0010), red, 0, par=e))
     # the city outside: many windows, some lit
