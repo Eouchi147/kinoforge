@@ -20,6 +20,24 @@
     "Kammann": "Kam-man",
     "Utts": "Uts"
    }
+  },
+  {
+   "narrator": "a",
+   "label": "a3",
+   "replace": {
+    "Meade": "Meed",
+    "Kammann": "Kam-man",
+    "Utts": "Utz"
+   }
+  },
+  {
+   "narrator": "a",
+   "label": "a4",
+   "replace": {
+    "Meade": "Meed",
+    "Kammann": "Kam-man",
+    "Utts": "Uhtts"
+   }
   }
  ]
 }
