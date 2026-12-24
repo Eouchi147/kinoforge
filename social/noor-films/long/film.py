@@ -35,13 +35,17 @@ def plan(f):
     for s in S:
         if s['scene']: assert os.path.exists(f"{D3}/{s['scene']}/blender.py"), s
     u = units(S); print(f'{N / FPS / 60:.1f} min, {len(S)} shots, {len(u)} pieces, {sum(x[4] for x in u)} key pictures; longest shots', sorted((round(s['frames'] / FPS), s['set'], s['line']) for s in S)[-5:])
+def step(scene, n, _c={}):
+    """How far apart the key pictures of a shot are: 12, or less where something moves (STEP in the scene)."""
+    if scene not in _c: m = re.search(r'STEP = (\{[^}]*\})', open(f'{D3}/{scene}/blender.py').read()); _c[scene] = eval(m[1]) if m else {}
+    return _c[scene].get(n, K)
 def units(S):
     """Pieces of shots: about 12 key pictures each; the last key of one is the first of the next."""
     U = []
     for i, s in enumerate(S):
         if not s['scene']: continue
-        n = s['frames']; k = max(1, math.ceil((n - 1) / (K * 12)))
-        for q in range(k): a = q * K * 12; b = min(n - 1, a + K * 12); U.append((s['scene'], i, a, b, math.ceil((b - a) / K) + 1, q))
+        n = s['frames']; st = step(s['scene'], s['shot']); k = max(1, math.ceil((n - 1) / (st * 12)))
+        for q in range(k): a = q * st * 12; b = min(n - 1, a + st * 12); U.append((s['scene'], i, a, b, math.ceil((b - a) / st) + 1, q))
     return sorted(U, key=lambda x: (x[0], x[1], x[2]))
 def shoot(f, shard, of, w, h, out, still=0):
     import bpy, OpenEXR, cv2
@@ -63,7 +67,7 @@ def shoot(f, shard, of, w, h, out, still=0):
             with OpenEXR.File(p + '.exr', separate_channels=True) as x: z = next(np.array(c.pixels) for p_ in x.parts for k, c in p_.channels.items() if 'Depth' in k or 'Depth' in p_.name())
             os.remove(p + '.exr'); np.savez(p + '.npz', z=np.minimum(z, 1e6).astype(np.float32), m=m, f=g); print(i, S[i]['set'], j, round(time.time() - t1), 's', flush=True); return p
         if still: p = key(a); os.replace(p + '.png', f'{out}/{i:03d}.png'); continue
-        P = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p10le', '-c:v', 'libx265', '-x265-params', 'log-level=error:keyint=48', '-crf', '12', '-preset', 'fast', f'{out}/{i:03d}-{q:03d}.mkv'], stdin=subprocess.PIPE); ks = sorted(set(list(range(a, b, K)) + [b])); A = between.load(key(ks[0])); last = b == n - 1
+        P = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p10le', '-c:v', 'libx265', '-x265-params', 'log-level=error:keyint=48', '-crf', '12', '-preset', 'fast', f'{out}/{i:03d}-{q:03d}.mkv'], stdin=subprocess.PIPE); ks = sorted(set(list(range(a, b, step(name, S[i]['shot']))) + [b])); A = between.load(key(ks[0])); last = b == n - 1
         for x, y in zip(ks, ks[1:]):
             B = between.load(key(y))
             for j in range(x, y):

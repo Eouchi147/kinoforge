@@ -29,10 +29,10 @@ def build(bpy, ctx):
     # the flat stone: broad, heavy, worn on top
     U, W = np.meshgrid(np.linspace(0, 2 * math.pi, 361), np.linspace(-math.pi / 2, math.pi / 2, 181)); p4 = lambda a, k: np.sign(a) * np.abs(a) ** k; cx, cy, cz = p4(np.cos(U), .55) * p4(np.cos(W), .42), p4(np.sin(U), .55) * p4(np.cos(W), .42), p4(np.sin(W), .5)
     d = 1 + .20 * (noise(U * 0 + cx * 1.3 + 5, cy * 1.3 + cz, 41, 6) - .5) + .05 * (noise(cx * 6 + 9, cy * 6 + cz * 5, 42, 5) - .5); s = K.grid('slab', cx * d * .92, cy * d * .58, cz * (1 + .25 * (noise(cx * 2 + 3, cy * 2 + 8, 43, 6) - .5)) * .17 + .13, M['stone'], loc=(*P, 0), rot=(.03, -.02, .25)); g('slab', s)
-    wood, door = M['wood'], M['door']; rope = tile(K, 'rope', 'rough_linen', .12, '#b99a6c', rough=.98, bump=1.5)
+    wood, door = M['wood'], M['door']; rope = K.mat('rope', '#8f6b3f', .98, bump=(220, .9, .004), Specular_IOR_Level=.1)
     def tube(name, pts, r, m): c = K.D.curves.new(name, 'CURVE'); c.dimensions = '3D'; c.bevel_depth = r; c.bevel_resolution = 6; sp = c.splines.new('POLY'); sp.points.add(len(pts) - 1); [setattr(sp.points[i], 'co', (*p, 1)) for i, p in enumerate(pts)]; c.materials.append(m); o = K.D.objects.new(name, c); K.C.objects.link(o); return o
     for k, (x0, y0, a0) in enumerate(((-1.25, -.35, .3), (1.05, -.62, 2.2))):  # two ropes left on the sand
-        t = np.linspace(0, 1, 160); an = a0 + 7.5 * t + .5 * np.sin(9 * t); r = .10 + .22 * t; g('slab', tube('rope', [(P[0] + x0 + r_ * math.cos(a), P[1] + y0 + r_ * math.sin(a) * .8, .022 + .012 * abs(math.sin(7 * q))) for r_, a, q in zip(r, an, t)], .013, rope))
+        t = np.linspace(0, 1, 160); an = a0 + 7.5 * t + .5 * np.sin(9 * t); r = .10 + .22 * t; g('slab', tube('rope', [(P[0] + x0 + r_ * math.cos(a), P[1] + y0 + r_ * math.sin(a) * .8, .022 + .012 * abs(math.sin(7 * q))) for r_, a, q in zip(r, an, t)], .008, rope))
     # the street: two rows of walls, a wooden door in each, barred from outside
     clays = [M['clay'], M['clay2'], M['clay3']]; steel = M['steel']; y = -72.
     while y < -36:
