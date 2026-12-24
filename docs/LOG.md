@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, The Cave (Sam: rock distorts at the mouth, light with no source, empty cave): the mouth has fine rock now and the camera stops outside it; a real oil lamp gives the light, with a jar, bowl, bread, mat and food bag beside it. 20 s preview rendering again; the full film restarts after it. Free.
 - Noor: Creations of Allah approved in the bee's flat world and the black box film approved for launch (Sam, cards 24 Dec); whole bee film drawn (`noor-creations/bee-full.js`, 87 s, 16:68 recited). The Wells of Badr: every line has its picture, dust shots rebuilt (sun disc, ground, spears), dark shots lit; stills sent to the runners. The bed is back in `noor-3d/house` (its removal broke two shots of the wedding film, to be repeated). Free.
 - Noor: background sounds on every video (Sam, 24 Dec): the seven approved previews were mixed again with background 4 or 6, silent under the recitation; the last 169 voice readings of the Ramadan films sent to the free voices; The Road retimed to real recitation lengths (22.6 min). Free.
 - Noor: `noor-sound/bed/bed.py` makes the two chosen backgrounds at any length, six tunes each; first complete Myth or Truth and the bee sent to Sam with them; wedding film rendering again with its verse recited. Free.
