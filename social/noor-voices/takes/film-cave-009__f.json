@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "But it is close now.",
+"duration": 1.41,
+"heard": "But it is close now.",
+"words": [
+[
+0.0,
+0.18,
+"But"
+],
+[
+0.18,
+0.26,
+"it"
+],
+[
+0.26,
+0.38,
+"is"
+],
+[
+0.38,
+0.62,
+"close"
+],
+[
+0.62,
+0.9,
+"now."
+]
+]
+}

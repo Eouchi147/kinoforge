@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "And then, nothing. No angel. No voice. Days. Then more days.",
+"duration": 5.5,
+"heard": "And then nothing. No angel, no voice, days. Then more days.",
+"words": [
+[
+0.0,
+0.44,
+"And"
+],
+[
+0.44,
+0.62,
+"then"
+],
+[
+0.62,
+1.24,
+"nothing."
+],
+[
+1.78,
+1.9,
+"No"
+],
+[
+1.9,
+2.22,
+"angel,"
+],
+[
+2.66,
+2.76,
+"no"
+],
+[
+2.76,
+3.14,
+"voice,"
+],
+[
+3.54,
+3.8,
+"days."
+],
+[
+4.54,
+4.84,
+"Then"
+],
+[
+4.84,
+5.02,
+"more"
+],
+[
+5.02,
+5.22,
+"days."
+]
+]
+}

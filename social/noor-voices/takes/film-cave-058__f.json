@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "A short time later, he died.",
+"duration": 2.01,
+"heard": "A short time later, he died.",
+"words": [
+[
+0.0,
+0.16,
+"A"
+],
+[
+0.16,
+0.32,
+"short"
+],
+[
+0.32,
+0.52,
+"time"
+],
+[
+0.52,
+0.8,
+"later,"
+],
+[
+1.16,
+1.26,
+"he"
+],
+[
+1.26,
+1.48,
+"died."
+]
+]
+}

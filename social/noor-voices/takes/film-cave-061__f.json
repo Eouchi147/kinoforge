@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "He walks the hills. He looks up. He waits.",
+"duration": 3.63,
+"heard": "He walks the hills. He looks up. He waits.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.6,
+"walks"
+],
+[
+0.6,
+0.82,
+"the"
+],
+[
+0.82,
+1.1,
+"hills."
+],
+[
+1.74,
+1.84,
+"He"
+],
+[
+1.84,
+2.02,
+"looks"
+],
+[
+2.02,
+2.28,
+"up."
+],
+[
+2.76,
+2.84,
+"He"
+],
+[
+2.84,
+3.08,
+"waits."
+]
+]
+}

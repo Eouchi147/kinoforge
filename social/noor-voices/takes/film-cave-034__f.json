@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "He is not alone any more.",
+"duration": 1.73,
+"heard": "he is not alone anymore.",
+"words": [
+[
+0.0,
+0.2,
+"he"
+],
+[
+0.2,
+0.32,
+"is"
+],
+[
+0.32,
+0.58,
+"not"
+],
+[
+0.58,
+0.86,
+"alone"
+],
+[
+0.86,
+1.16,
+"anymore."
+]
+]
+}

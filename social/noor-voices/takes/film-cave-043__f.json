@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "Read. In the name of your Lord.",
+"duration": 3.2,
+"heard": "Read in the name of your Lord",
+"words": [
+[
+0.0,
+0.54,
+"Read"
+],
+[
+0.54,
+1.28,
+"in"
+],
+[
+1.28,
+1.42,
+"the"
+],
+[
+1.42,
+1.86,
+"name"
+],
+[
+1.86,
+2.22,
+"of"
+],
+[
+2.22,
+2.42,
+"your"
+],
+[
+2.42,
+2.74,
+"Lord"
+]
+]
+}

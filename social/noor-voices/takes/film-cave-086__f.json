@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "Turn the light back on. And read.",
+"duration": 2.56,
+"heard": "Turn the light back on and read.",
+"words": [
+[
+0.0,
+0.4,
+"Turn"
+],
+[
+0.4,
+0.54,
+"the"
+],
+[
+0.54,
+0.72,
+"light"
+],
+[
+0.72,
+0.96,
+"back"
+],
+[
+0.96,
+1.26,
+"on"
+],
+[
+1.26,
+1.94,
+"and"
+],
+[
+1.94,
+2.2,
+"read."
+]
+]
+}

@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "He says: I cannot read.",
+"duration": 2.33,
+"heard": "He says, I cannot read.",
+"words": [
+[
+0.0,
+0.2,
+"He"
+],
+[
+0.2,
+0.44,
+"says,"
+],
+[
+1.02,
+1.26,
+"I"
+],
+[
+1.26,
+1.54,
+"cannot"
+],
+[
+1.54,
+1.86,
+"read."
+]
+]
+}

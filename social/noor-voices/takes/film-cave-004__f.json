@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "Then the centuries passed. And people forgot.",
+"duration": 3.35,
+"heard": "Then the centuries passed, and people forgot.",
+"words": [
+[
+0.0,
+0.48,
+"Then"
+],
+[
+0.48,
+0.64,
+"the"
+],
+[
+0.64,
+0.96,
+"centuries"
+],
+[
+0.96,
+1.48,
+"passed,"
+],
+[
+2.06,
+2.26,
+"and"
+],
+[
+2.26,
+2.42,
+"people"
+],
+[
+2.42,
+2.68,
+"forgot."
+]
+]
+}

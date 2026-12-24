@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "Stand up. And warn them.",
+"duration": 2.0,
+"heard": "stand up and warn them.",
+"words": [
+[
+0.0,
+0.24,
+"stand"
+],
+[
+0.24,
+0.56,
+"up"
+],
+[
+0.56,
+1.12,
+"and"
+],
+[
+1.12,
+1.34,
+"warn"
+],
+[
+1.34,
+1.54,
+"them."
+]
+]
+}
