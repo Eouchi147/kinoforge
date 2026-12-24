@@ -1,0 +1,24 @@
+# Which free machine draws fastest? Push social/noor-3d/bench.json {"scene": "lantern2", "w": 1080, "h": 1920, "start": 500, "end": 502}: the same frames on four kinds of free runner; the times are in the log and in the summary. Lives on its branch only.
+name: noor-bench
+on:
+  push:
+    paths: ['social/noor-3d/bench.json']
+permissions: { contents: read }
+jobs:
+  draw:
+    strategy: { fail-fast: false, matrix: { x: [ {os: ubuntu-24.04, dev: CPU, arch: x64}, {os: macos-15, dev: CPU, arch: arm64}, {os: macos-15, dev: METAL, arch: arm64}, {os: windows-11-arm, dev: CPU, arch: arm64} ] } }
+    runs-on: ${{ matrix.x.os }}
+    timeout-minutes: 45
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13', architecture: '${{ matrix.x.arch }}' }
+      - run: python -m pip install -q numpy pillow bpy==5.2.2 && python -m pip install -q opencv-python-headless || true
+      - run: |
+          j=social/noor-3d/bench.json; v() { python -c "import json;print(json.load(open('$j'))['$1'])"; }
+          python harness/blender_render.py social/noor-3d/$(v scene) --out out/b --w $(v w) --h $(v h) --fps 24 --start $(v start) --end $(v end) --device ${{ matrix.x.dev }} 2>&1 | grep -v Saved | tail -25 | tee log.txt
+          echo "${{ matrix.x.os }} ${{ matrix.x.dev }}: $(tail -2 log.txt)" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'b-${{ matrix.x.os }}-${{ matrix.x.dev }}', path: out/b/frames, retention-days: 3, if-no-files-found: ignore }
