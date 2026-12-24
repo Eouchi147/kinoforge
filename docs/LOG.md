@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, Real Life: the phone at night, whole shot plan (`noor-films/long/real-phone.shots`, 26 shots) and a new set `noor-3d/night` (the approved bedroom with an hour glass, a page a day, the phone in the hall). Waits for tonight's voice lines. Cost 0.
 - Noor, Little Lantern: the whole ant film (`noor-3d/lantern2`, 86.6 s, one unbroken shot; the king is never shown, a horse's hoof stops over the ants' house). Looks approved by the owner: Little Lantern toy world, Real Life rooms, The Cave opening; films ready to post at launch: wedding, elephant, five prayers. Dark film ends now carry the light version of the logo. Cost 0.
 - Noor: a small free lane that listens to a recited verse and returns the time of each word (`noor-listen.yml`, `social/noor-voices/listen.py`), so cuts never land inside a word. Cost 0.
 - Noor, Made by Muslims: pictures of "Your camera began in a dark room" (16 shots, new set `social/noor-3d/optics`: the lamps, the hole, their picture upside down, worked out through the hole) and "The map that was upside down" (18 shots, new set `social/noor-3d/silver`; `draw.py` draws the south-up world after al-Idrisi, our own drawing, say so in the caption). Shots checked on small stills. Wait for the voice. Free.

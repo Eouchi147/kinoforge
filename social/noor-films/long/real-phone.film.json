@@ -1,0 +1,452 @@
+{
+"film": "real-phone",
+"fps": 24,
+"frames": 2100,
+"fade": 10,
+"shots": [
+{
+"line": "You opened",
+"set": "phone",
+"scene": "night",
+"shot": 0,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 97
+},
+{
+"line": "That was",
+"set": "clock",
+"scene": "night",
+"shot": 1,
+"at": 3.8282608695652174,
+"pos": 230,
+"first": 87,
+"frames": 70
+},
+{
+"line": "And you still",
+"set": "clock",
+"scene": "night",
+"shot": 2,
+"at": 6.352173913043478,
+"pos": 1300,
+"first": 147,
+"frames": 120
+},
+{
+"line": "You are not",
+"set": "room",
+"scene": "night",
+"shot": 3,
+"at": 10.935217391304349,
+"pos": 230,
+"first": 257,
+"frames": 61
+},
+{
+"line": "Thousands of",
+"set": "building",
+"scene": "night",
+"shot": 4,
+"at": 13.024347826086958,
+"pos": 180,
+"first": 308,
+"frames": 91
+},
+{
+"line": "to keep your",
+"set": "thumb",
+"scene": "night",
+"shot": 5,
+"at": 16.417826086956524,
+"pos": 230,
+"first": 389,
+"frames": 78
+},
+{
+"line": "But listen",
+"set": "oil",
+"scene": "house",
+"shot": 15,
+"at": 19.261739130434783,
+"pos": 230,
+"first": 457,
+"frames": 113
+},
+{
+"line": "the Prophet",
+"set": "two",
+"scene": "r_rooms",
+"shot": 0,
+"at": 23.524782608695652,
+"pos": 230,
+"first": 560,
+"frames": 91
+},
+{
+"line": "there are two",
+"set": "market",
+"scene": "objects",
+"shot": 0,
+"at": 26.918260869565216,
+"pos": 230,
+"first": 641,
+"frames": 102
+},
+{
+"line": "Health, and",
+"set": "glass",
+"scene": "night",
+"shot": 6,
+"at": 30.746521739130433,
+"pos": 230,
+"first": 733,
+"frames": 68
+},
+{
+"line": "He used",
+"set": "market",
+"scene": "objects",
+"shot": 2,
+"at": 33.15565217391304,
+"pos": 230,
+"first": 791,
+"frames": 91
+},
+{
+"line": "It is what",
+"set": "scale",
+"scene": "objects",
+"shot": 3,
+"at": 36.549130434782604,
+"pos": 230,
+"first": 872,
+"frames": 112
+},
+{
+"line": "for almost",
+"set": "coin",
+"scene": "objects",
+"shot": 4,
+"at": 40.81217391304347,
+"pos": 230,
+"first": 974,
+"frames": 58
+},
+{
+"line": "Forty minutes",
+"set": "clock2",
+"scene": "night",
+"shot": 2,
+"at": 42.78652173913043,
+"pos": 1300,
+"first": 1022,
+"frames": 81
+},
+{
+"line": "What did you",
+"set": "dark",
+"scene": "night",
+"shot": 7,
+"at": 45.745217391304344,
+"pos": 230,
+"first": 1093,
+"frames": 89
+},
+{
+"line": "Now, don't",
+"set": "sea",
+"scene": "r_shore",
+"shot": 3,
+"at": 49.02391304347826,
+"pos": 230,
+"first": 1172,
+"frames": 101
+},
+{
+"line": "You will want",
+"set": "dinner",
+"scene": "eid",
+"shot": 11,
+"at": 52.85217391304348,
+"pos": 230,
+"first": 1263,
+"frames": 100
+},
+{
+"line": "He gave us",
+"set": "lamp",
+"scene": "night",
+"shot": 8,
+"at": 56.565652173913044,
+"pos": 230,
+"first": 1353,
+"frames": 81
+},
+{
+"line": "The deeds God",
+"set": "lamps",
+"scene": "night",
+"shot": 9,
+"at": 59.52434782608696,
+"pos": 180,
+"first": 1424,
+"frames": 70
+},
+{
+"line": "are the ones",
+"set": "page",
+"scene": "night",
+"shot": 10,
+"at": 62.04826086956522,
+"pos": 230,
+"first": 1484,
+"frames": 141
+},
+{
+"line": "So do one",
+"set": "room2",
+"scene": "night",
+"shot": 14,
+"at": 67.50086956521739,
+"pos": 230,
+"first": 1615,
+"frames": 71
+},
+{
+"line": "Tonight, put",
+"set": "hall",
+"scene": "night",
+"shot": 11,
+"at": 70.02478260869565,
+"pos": 230,
+"first": 1676,
+"frames": 91
+},
+{
+"line": "And before",
+"set": "read",
+"scene": "night",
+"shot": 15,
+"at": 73.41826086956522,
+"pos": 230,
+"first": 1757,
+"frames": 123
+},
+{
+"line": "Only five",
+"set": "five",
+"scene": "night",
+"shot": 12,
+"at": 78.11608695652174,
+"pos": 1330,
+"first": 1870,
+"frames": 88
+},
+{
+"line": "This video",
+"set": "out",
+"scene": "night",
+"shot": 13,
+"at": 81.39478260869565,
+"pos": 230,
+"first": 1948,
+"frames": 61
+},
+{
+"line": "You know",
+"set": "stars",
+"scene": "above",
+"shot": 2,
+"at": 83.48391304347825,
+"pos": 300,
+"first": 1999,
+"frames": 101
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You opened your phone to check the time.",
+"sub": "فتحت هاتفك لترى الساعة.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "That was forty minutes ago.",
+"sub": "كان ذلك قبل أربعين دقيقة.",
+"at": 3.828,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And you still don't know what time it is.",
+"sub": "وما زلت لا تعرف كم الساعة.",
+"at": 6.352,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "You are not weak.",
+"sub": "لست ضعيفًا.",
+"at": 10.935,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Thousands of clever people work every day",
+"sub": "آلاف الأذكياء يعملون كل يوم",
+"at": 13.024,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "to keep your thumb moving.",
+"sub": "ليبقى إبهامك يتحرّك.",
+"at": 16.418,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "But listen to this. Fourteen hundred years before phones,",
+"sub": "لكن اسمع هذا. قبل الهواتف بألف وأربعمئة عام،",
+"at": 19.262,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "the Prophet, peace be upon him, said:",
+"sub": "قال النبي ﷺ:",
+"at": 23.525,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "there are two gifts that many people lose.",
+"sub": "نعمتان مغبون فيهما كثير من الناس.",
+"at": 26.918,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Health, and free time.",
+"sub": "الصحة، والفراغ.",
+"at": 30.747,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "He used a word from the market.",
+"sub": "واستعمل كلمة من السوق.",
+"at": 33.156,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It is what happens when you sell something precious",
+"sub": "وهي حال من يبيع شيئًا ثمينًا",
+"at": 36.549,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "for almost nothing.",
+"sub": "بثمن بخس.",
+"at": 40.812,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Forty minutes. That was the price.",
+"sub": "أربعون دقيقة. كان هذا هو الثمن.",
+"at": 42.787,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "What did you get for it?",
+"sub": "فماذا أخذت مقابلها؟",
+"at": 45.745,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Now, don't throw your phone in the sea.",
+"sub": "والآن، لا ترمِ هاتفك في البحر.",
+"at": 49.024,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "You will want it back by dinner.",
+"sub": "ستشتاق إليه قبل العشاء.",
+"at": 52.852,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He gave us an easier way.",
+"sub": "لقد أعطانا طريقًا أسهل.",
+"at": 56.566,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The deeds God loves most",
+"sub": "أحبّ الأعمال إلى الله",
+"at": 59.524,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "are the ones you keep doing, even if they are small.",
+"sub": "أدومها، وإن قلّ.",
+"at": 62.048,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "So do one small thing.",
+"sub": "فافعل شيئًا صغيرًا واحدًا.",
+"at": 67.501,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Tonight, put the phone in another room.",
+"sub": "الليلة، ضع الهاتف في غرفة أخرى.",
+"at": 70.025,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And before you sleep, read five lines of the Qur'an.",
+"sub": "وقبل أن تنام، اقرأ خمسة أسطر من القرآن.",
+"at": 73.418,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Only five. Then tomorrow, five more.",
+"sub": "خمسة فقط. وغدًا خمسة أخرى.",
+"at": 78.116,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "This video is over.",
+"sub": "انتهى هذا الفيديو.",
+"at": 81.395,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "You know what to do.",
+"sub": "وأنت تعرف ماذا تفعل.",
+"at": 83.484,
+"secs": 2.524
+}
+]
+}
