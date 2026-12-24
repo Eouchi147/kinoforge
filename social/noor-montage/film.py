@@ -19,6 +19,8 @@ def disc(r, col, lip=8): n = 150; t = np.linspace(0, 2 * np.pi, n, endpoint=Fals
 def FT(size, wt=800, wd=75): f = ImageFont.truetype(str(H / 'Bricolage.ttf'), size); f.set_variation_by_axes([min(96, size), wt, wd]); return f
 def AR(size, wt=700): f = ImageFont.truetype(str(H / 'Alexandria.ttf'), size); f.set_variation_by_axes([wt]); return f
 def ink_text(s, f, ar=False):
+    if 'ﷺ' in s and s != 'ﷺ':  # the letters of the page have no such sign: it is set in Amiri, on the same line
+        a, b = s.split('ﷺ'); A, B = (ink_text(x.strip(), f, True) for x in (a, b)); C = ink_text('ﷺ', ImageFont.truetype(str(H.parent / 'noor-story/Amiri-Bold.ttf'), int(f.size * 1.25)), None); h = max(x.shape[0] for x in (A, B, C)); q = [x if x.shape[0] == h else np.pad(x, ((max(0, (h - x.shape[0]) // 2), h - x.shape[0] - max(0, (h - x.shape[0]) // 2)), (0, 0))) for x in (B, C, A)]; g = np.zeros((h, int(f.size * .22)), np.float32); return np.hstack([q[0], g, q[1], g, q[2]])
     kw = dict(direction='rtl', language='ar') if ar else {}; b = f.getbbox(s, anchor='ls', **kw); im = Image.new('L', (b[2] - b[0] + 8, b[3] - b[1] + 8)); ImageDraw.Draw(im).text((4 - b[0], 4 - b[1]), s, font=f, fill=255, anchor='ls', **kw); return np.array(im, np.float32) / 255
 def strip(s, size, col=WHITE, tc=INK, pad=(34, 24), rough=.55, ar=False, wd=75):
     m = ink_text(s, AR(size) if ar else FT(size, wd=wd), ar); h, w = m.shape; p = torn(w + 2 * pad[0], h + 2 * pad[1], col, rough, 5); y, x = 26 + pad[1], 26 + pad[0]; k = (m * (.94 + noise(h, w, 3, .05)))[..., None].clip(0, 1); p[y:y + h, x:x + w, :3] = p[y:y + h, x:x + w, :3] * (1 - k) + np.array(tc, np.float32) * k; return p
@@ -113,10 +115,11 @@ def frame(t):
             p = SUB.setdefault(ar, strip(ar, 52 if len(ar) < 32 else 40, INK, WHITE, (38, 26), .5, ar=True)); s = S(p, 540, 1704, -.6, lift=1.2); q = f.copy(); put(q, s, t, (540, 960, 1., 0.)); f = f * (1 - al) + q * al
     x = np.linspace(-1, 1, W)[None, :, None]; y = np.linspace(-1, 1, Hh)[:, None, None]; f = f * (1.035 - .11 * (x * x * .6 + y * y * .7) - .02 * x) + GR[int(t * 12) % 6]; return (np.clip(f, 0, 1) * 255 + .5).astype(np.uint8)
 SUB = {}
-if __name__ == '__main__':
+def main():
     if sys.argv[1] == 'still':
         fr = [cv2.resize(frame(float(s)), None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA) for s in sys.argv[3:]]; n = 5; fr += [np.zeros_like(fr[0])] * (-len(fr) % n); Image.fromarray(np.vstack([np.hstack(fr[i:i + n]) for i in range(0, len(fr), n)])).save(sys.argv[2], quality=92)
     else:
         N = round(T['end'] * FPS); a, b = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, N); p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', sys.argv[1]], stdin=subprocess.PIPE)
         for i in range(a, min(b, N)): p.stdin.write(frame(i / FPS).tobytes())
         p.stdin.close(); assert p.wait() == 0; print(sys.argv[1], a, min(b, N))
+if __name__ == '__main__': main()
