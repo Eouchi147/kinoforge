@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, You Asked: why five prayers a day finished (53 s) and sent to Sam for the word to post. Free.
 - noor-3d lane: two parts of Real Life hit the two hour limit in run 51492739554; limit now 350 minutes, one failure no longer stops the rest, and only the missing parts can be made again (`only`, `also`). Real Life parts 2 and 11, wedding parts 8 and 9 sent again. Free.
 - Noor, Creations of Allah: the rain drawn whole (`noor-creations/rain.js`), one drop from street to cloud to ground to hand; 43:11 recited while the dead ground wakes; the Prophet never drawn. The Story: the last birds redrawn clean. You Asked and The Story cut to their real voices. Sam approved the bee to post, and the looks of Say It Right, The Names and Tonight's Juz. Free.
 - Noor, Creations of Allah: the bee finished (87 s): words set to its real takes, 16:68 recited in silence, six sounds, soft strings; sent to Sam for the word to post. Free.
