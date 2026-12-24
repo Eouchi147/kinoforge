@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "Three. A sickness that takes many of you.",
+"duration": 3.33,
+"heard": "3. A sickness that takes many of you.",
+"words": [
+[
+0.0,
+0.5,
+"3."
+],
+[
+1.1,
+1.18,
+"A"
+],
+[
+1.18,
+1.54,
+"sickness"
+],
+[
+1.54,
+1.96,
+"that"
+],
+[
+1.96,
+2.24,
+"takes"
+],
+[
+2.24,
+2.64,
+"many"
+],
+[
+2.64,
+2.86,
+"of"
+],
+[
+2.86,
+3.0,
+"you."
+]
+]
+}

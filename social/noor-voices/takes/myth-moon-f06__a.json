@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "And the Qur'an says it in one line.",
+"duration": 2.35,
+"heard": "and the Quran says it in one line.",
+"words": [
+[
+0.0,
+0.12,
+"and"
+],
+[
+0.12,
+0.22,
+"the"
+],
+[
+0.22,
+0.48,
+"Quran"
+],
+[
+0.48,
+0.82,
+"says"
+],
+[
+0.82,
+1.02,
+"it"
+],
+[
+1.02,
+1.2,
+"in"
+],
+[
+1.2,
+1.5,
+"one"
+],
+[
+1.5,
+1.82,
+"line."
+]
+]
+}

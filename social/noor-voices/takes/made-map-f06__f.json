@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "The silver was stolen, and melted. But the book stayed.",
+"duration": 3.76,
+"heard": "The silver was stolen and melted, but the book stayed.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.66,
+"silver"
+],
+[
+0.66,
+0.84,
+"was"
+],
+[
+0.84,
+1.16,
+"stolen"
+],
+[
+1.16,
+1.62,
+"and"
+],
+[
+1.62,
+1.92,
+"melted,"
+],
+[
+2.46,
+2.78,
+"but"
+],
+[
+2.78,
+2.88,
+"the"
+],
+[
+2.88,
+3.02,
+"book"
+],
+[
+3.02,
+3.26,
+"stayed."
+]
+]
+}

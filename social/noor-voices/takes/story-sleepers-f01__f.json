@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Let's go back to yesterday. Or what he thinks was yesterday.",
+"duration": 3.55,
+"heard": "Let's go back to yesterday, or what he thinks was yesterday.",
+"words": [
+[
+0.0,
+0.48,
+"Let's"
+],
+[
+0.48,
+0.56,
+"go"
+],
+[
+0.56,
+0.72,
+"back"
+],
+[
+0.72,
+0.84,
+"to"
+],
+[
+0.84,
+1.14,
+"yesterday,"
+],
+[
+1.82,
+1.98,
+"or"
+],
+[
+1.98,
+2.1,
+"what"
+],
+[
+2.1,
+2.2,
+"he"
+],
+[
+2.2,
+2.54,
+"thinks"
+],
+[
+2.54,
+2.78,
+"was"
+],
+[
+2.78,
+3.1,
+"yesterday."
+]
+]
+}
