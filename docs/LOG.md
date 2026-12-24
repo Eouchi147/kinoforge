@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor: Sam chose backgrounds 4 (deep voices) and 6 (soft strings); Real Life opens close on the phone now (`noor-3d/phone.py` draws the screen, real cloth on the bed) and renders again with Little Lantern; the wedding film gets the recitation of 24:32 and a daylight feast. The Cave render was stopped to let the short films go first, then starts again. Free.
 - Noor, The Cave: verses last as long as a real recitation (`long/recite.py`, lengths in `recite.json`); a folded cloak replaces the heap of cloth, which read as a person under it; full film sent to the runners (60 parts). `lay.py` can lay a background and a recitation. Free.
 - Noor: every verse shown in a film now gets a real human recitation with nothing under it (Sam's rule); Myth or Truth timed to Qur'an 106:3 and re-rendered. Six background sound options made from CC BY singer recordings and CC0 instruments (`social/noor-sound/bed`), waiting for Sam's pick. Free.
 - 02:00 Noor videos: noor-long lane can redo only the failed parts and reuse an earlier run's finished ones ("only", "also"); The Cave stills part 1 again (night earth picture was missing in run 51474091130). First complete short, Myth or Truth (Kaaba), and the bee preview sent to Sam. Cost 0.

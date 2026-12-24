@@ -2,10 +2,11 @@
 A verse on screen lasts as long as its recitation, each ayah appears as he begins it, and nothing else sounds."""
 import json, os, re, subprocess
 H = os.path.dirname(os.path.abspath(__file__)); D = '/mnt/project-files/video-series/recitation'; WHO = {'hudhaify': 'Ali al-Hudhaify', 'husary': 'Mahmoud Khalil al-Husary', 'abdulbasitmurattal': 'Abdul Basit Abdus Samad'}
-FROM = {}; CUT = {'2:185': 1}  # CUT: only up to his first pause, a stop marked in the mushaf
+FROM = {}; CUT = {'2:185': 1, '24:32': 2}  # CUT: only this part, between two of his pauses, both stops marked in the mushaf
 def span(p, n=None):
     e = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', p, '-af', 'silencedetect=n=-36dB:d=0.3', '-f', 'null', '-'], capture_output=True, text=True).stderr; T = float(re.search(r'Duration: 0+:(\d+):([\d.]+)', e)[1]) * 60 + float(re.search(r'Duration: 0+:(\d+):([\d.]+)', e)[2])
     S = [float(x) for x in re.findall(r'silence_start: ([-\d.]+)', e)]; E = [float(x) for x in re.findall(r'silence_end: ([-\d.]+)', e)]; a = E[0] if S and S[0] < .05 else 0.; q = [s for s in S if s > a + .5]
+    if n and n > 1: a = E[[i for i, s in enumerate(S) if s == q[n - 2]][0]]
     b = q[n - 1] if n else (q[-1] if q and (len(E) < len(S) or E[-1] > T - .08) else T); return round(max(0, a - .06), 2), round(min(T, b + .18), 2)
 V = json.load(open(f'{H}/verses-long.json')); O = {}
 for r, v in V.items():

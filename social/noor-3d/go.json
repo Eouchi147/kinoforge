@@ -1,1 +1,1 @@
-{"scenes": {"lantern": {"w": 1080, "h": 1920, "secs": 14, "shards": 20}}}
+{"scenes": {"rooms": {"w": 1080, "h": 1920, "secs": 14, "shards": 14}, "lantern": {"w": 1080, "h": 1920, "secs": 14, "shards": 14}}}
