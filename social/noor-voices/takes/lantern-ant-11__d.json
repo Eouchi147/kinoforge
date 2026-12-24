@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "And one little ant felt the ground go boom. Boom. Boom.",
+"duration": 4.83,
+"heard": "And one little ant felt the ground go boom, boom, boom.",
+"words": [
+[
+0.0,
+0.4,
+"And"
+],
+[
+0.4,
+0.76,
+"one"
+],
+[
+0.76,
+1.02,
+"little"
+],
+[
+1.02,
+1.36,
+"ant"
+],
+[
+1.36,
+1.64,
+"felt"
+],
+[
+1.64,
+1.84,
+"the"
+],
+[
+1.84,
+2.1,
+"ground"
+],
+[
+2.1,
+2.38,
+"go"
+],
+[
+2.38,
+2.92,
+"boom,"
+],
+[
+3.24,
+3.64,
+"boom,"
+],
+[
+3.96,
+4.38,
+"boom."
+]
+]
+}

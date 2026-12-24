@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "And he heard one tiny ant.",
+"duration": 2.24,
+"heard": "and he heard one tiny ant.",
+"words": [
+[
+0.0,
+0.2,
+"and"
+],
+[
+0.2,
+0.28,
+"he"
+],
+[
+0.28,
+0.48,
+"heard"
+],
+[
+0.48,
+0.86,
+"one"
+],
+[
+0.86,
+1.28,
+"tiny"
+],
+[
+1.28,
+1.64,
+"ant."
+]
+]
+}

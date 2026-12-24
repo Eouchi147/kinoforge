@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "A big king, thanking God, because of a small ant.",
+"duration": 3.58,
+"heard": "A big king thanking God because of a small aunt.",
+"words": [
+[
+0.0,
+0.36,
+"A"
+],
+[
+0.36,
+0.58,
+"big"
+],
+[
+0.58,
+0.94,
+"king"
+],
+[
+0.94,
+1.46,
+"thanking"
+],
+[
+1.46,
+1.9,
+"God"
+],
+[
+1.9,
+2.44,
+"because"
+],
+[
+2.44,
+2.6,
+"of"
+],
+[
+2.6,
+2.66,
+"a"
+],
+[
+2.66,
+2.94,
+"small"
+],
+[
+2.94,
+3.22,
+"aunt."
+]
+]
+}

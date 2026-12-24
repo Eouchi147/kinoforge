@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "She could run home and hide. Nobody would know.",
+"duration": 3.42,
+"heard": "She could run home and hide. Nobody would know.",
+"words": [
+[
+0.0,
+0.4,
+"She"
+],
+[
+0.4,
+0.54,
+"could"
+],
+[
+0.54,
+0.7,
+"run"
+],
+[
+0.7,
+1.06,
+"home"
+],
+[
+1.06,
+1.24,
+"and"
+],
+[
+1.24,
+1.62,
+"hide."
+],
+[
+2.22,
+2.46,
+"Nobody"
+],
+[
+2.46,
+2.72,
+"would"
+],
+[
+2.72,
+2.98,
+"know."
+]
+]
+}

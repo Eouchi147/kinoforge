@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "One sunny day, the ants were working hard. Carry, carry, carry.",
+"duration": 5.37,
+"heard": "One sunny day, the ants were working hard. Cary, Cary, Cary.",
+"words": [
+[
+0.0,
+0.42,
+"One"
+],
+[
+0.42,
+0.72,
+"sunny"
+],
+[
+0.72,
+1.04,
+"day,"
+],
+[
+1.38,
+1.48,
+"the"
+],
+[
+1.48,
+1.76,
+"ants"
+],
+[
+1.76,
+1.96,
+"were"
+],
+[
+1.96,
+2.24,
+"working"
+],
+[
+2.24,
+2.58,
+"hard."
+],
+[
+3.0,
+3.56,
+"Cary,"
+],
+[
+3.84,
+4.32,
+"Cary,"
+],
+[
+4.62,
+5.04,
+"Cary."
+]
+]
+}

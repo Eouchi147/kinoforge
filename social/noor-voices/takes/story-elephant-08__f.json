@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "Wave after wave, each carrying small stones.",
+"duration": 3.76,
+"heard": "wave after wave, each carrying small stones.",
+"words": [
+[
+0.0,
+0.52,
+"wave"
+],
+[
+0.52,
+0.88,
+"after"
+],
+[
+0.88,
+1.26,
+"wave,"
+],
+[
+1.68,
+1.92,
+"each"
+],
+[
+1.92,
+2.36,
+"carrying"
+],
+[
+2.36,
+2.82,
+"small"
+],
+[
+2.82,
+3.16,
+"stones."
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "They said: nothing. He said: that is what five prayers do.",
+"duration": 4.92,
+"heard": "They said, nothing. He said, that is what five prayers do.",
+"words": [
+[
+0.0,
+0.4,
+"They"
+],
+[
+0.4,
+0.74,
+"said,"
+],
+[
+0.96,
+1.38,
+"nothing."
+],
+[
+2.0,
+2.18,
+"He"
+],
+[
+2.18,
+2.44,
+"said,"
+],
+[
+2.88,
+3.24,
+"that"
+],
+[
+3.24,
+3.42,
+"is"
+],
+[
+3.42,
+3.58,
+"what"
+],
+[
+3.58,
+3.94,
+"five"
+],
+[
+3.94,
+4.32,
+"prayers"
+],
+[
+4.32,
+4.62,
+"do."
+]
+]
+}
