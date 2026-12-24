@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- 01:35 Noor videos: paper montage finished and sent to Sam for a yes; the documentary gets bigger, darker words; voice job for the first Creations of Allah film in the flat animated style (the bee). Free, runners only.
 - 01:15 Noor videos (branch `claude/project-thread-wvf1ax`, not on `main`): three new styles built from free parts: `social/noor-kalima` (Arabic written in ink as it is spoken), `social/noor-story` (documentary: engraved map from real height data, Muybridge's 1887 elephant and pigeon, The Met, public domain), `social/noor-montage` (paper montage, Smithsonian CC0 cut-outs); first voiced shorts sent to render (culture-wedding, myth-kaaba). Before it, 23 Dec: the 3D, quiz, voice, sound and long film lanes (`.github/workflows/noor-*.yml`, `social/noor-*`). Cost: 0.
 
 ## 8 Dec 2026

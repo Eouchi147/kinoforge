@@ -1,0 +1,51 @@
+{
+ "texts": {
+  "creations-bee-00": {
+   "text": "She weighs less than a paper clip. She has never been to school. And she can build a shape that engineers copy.",
+   "lang": "en"
+  },
+  "creations-bee-01": {
+   "text": "Six sides. No gaps. No wasted space. In the dark, with her own body.",
+   "lang": "en"
+  },
+  "creations-bee-02": {
+   "text": "Then she flies out, a very long way. She finds one good field.",
+   "lang": "en"
+  },
+  "creations-bee-03": {
+   "text": "And she comes home and dances. It is true. She dances the map. Which way. How far.",
+   "lang": "en"
+  },
+  "creations-bee-04": {
+   "text": "Her sisters watch, and they go straight to the flowers.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "a": {
+   "narrator": "a"
+  }
+ },
+ "do": [
+  [
+   "a",
+   "creations-bee-00"
+  ],
+  [
+   "a",
+   "creations-bee-01"
+  ],
+  [
+   "a",
+   "creations-bee-02"
+  ],
+  [
+   "a",
+   "creations-bee-03"
+  ],
+  [
+   "a",
+   "creations-bee-04"
+  ]
+ ]
+}

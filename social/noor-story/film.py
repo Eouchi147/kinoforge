@@ -17,7 +17,7 @@ def smooth(P, n=1400): from scipy.interpolate import splprep, splev; tck, _ = sp
 WAY = smooth(WAY)
 def label(img, s, x, y, size, k='rm', col=INK):
     l = Image.new('L', (MW, size * 2)); ImageDraw.Draw(l).text((x, size), s, font=fell(size, k), fill=255, anchor='lm'); m = np.array(l, np.float32) / 255; q = np.s_[y - size:y + size]; h = np.clip(cv2.GaussianBlur(m, (0, 0), 7) * 3, 0, .8)[..., None]; img[q] = img[q] * (1 - h) + PAP * .97 * h; img[q] = img[q] * (1 - m[..., None]) + col * m[..., None]
-label(MAP, 'Makkah', 1090, 905, 92)
+label(MAP, 'Makkah', 930, 900, 92)
 for r, c in ((19, INK), (12, PAP), (8, RED)): cv2.circle(MAP, (1360, 982), r, tuple(float(v) for v in c), -1, cv2.LINE_AA)
 label(MAP, "Sana'a", 2690, 2830, 76); cv2.circle(MAP, (2634, 2847), 13, tuple(float(v) for v in INK), -1, cv2.LINE_AA)
 
@@ -79,7 +79,7 @@ def scene_sky(t, bare=False):
     stop = T['stop']; i = int((min(t, stop) + T['cut'][0]) * 12); k_ = ease((t - T['cut'][1] + T['cut'][0]) / 4); ex, gy, eh = [a_ * (1 - k_) + b_ * k_ for a_, b_ in zip(FROM, (560, 1235, 520))]; q_ = eh / 420
     if bare: s_ = np.zeros((Hh, W), np.uint8); cv2.ellipse(s_, (int(ex + 20 * q_), int(gy - 6)), (int(245 * q_), int(20 * q_)), 0, 0, 360, 255, -1, cv2.LINE_AA); img = img * (1 - .5 * cv2.GaussianBlur(s_, (0, 0), 9).astype(np.float32)[..., None] / 255); return img * (1 - np.array([.50, .52, .46], np.float32) * dk), (ex, gy, eh), i
     sh = np.zeros((Hh, W), np.uint8); cv2.ellipse(sh, (int(ex + 20 * q_), int(gy - 6)), (int(245 * q_), int(20 * q_)), 0, 0, 360, 255, -1, cv2.LINE_AA); img *= 1 - .5 * cv2.GaussianBlur(sh, (0, 0), 9).astype(np.float32)[..., None] / 255
-    img = elephant(img, i, ex, gy, eh); up = np.clip(1.15 - yy / 1050, 0, 1)[..., None]; img = img * (1 - dk * (.30 + .52 * up) * np.array([.94, 1, 1.05], np.float32))
+    img = elephant(img, i, ex, gy, eh); up = np.clip(1.15 - yy / 1050, 0, 1)[..., None]; img = img * (1 - dk * (.46 + .36 * up) * np.array([.94, 1, 1.05], np.float32))
     b = t - T['birds']
     if b > -1.2:
         A = np.zeros((Hh, W), np.float32)
@@ -94,9 +94,9 @@ def scene_sky(t, bare=False):
         img = img * (1 - A[..., None]) + INK * .30 * A[..., None]
     return img
 
-def text(img, s, y, size, al, col=CREAM, font=None, sh=.75, ar=False):
+def text(img, s, y, size, al, col=CREAM, font=None, sh=.75, ar=False, halo=INK * .35):
     if al <= 0: return
-    f = ImageFont.truetype(str(H / 'Amiri-Bold.ttf'), size) if ar else fell(size, font or 'rm'); l = Image.new('L', (W, size * 3)); kw = dict(direction='rtl', language='ar') if ar else {}; ImageDraw.Draw(l).text((W / 2, size * 1.5), s, font=f, fill=255, anchor='mm', **kw); m = np.array(l, np.float32) / 255 * al; q = np.s_[int(y - size * 1.5):int(y - size * 1.5) + size * 3]; g = np.clip(cv2.GaussianBlur(m, (0, 0), 15) * 2.4, 0, sh)[..., None]; img[q] = img[q] * (1 - g) + INK * .35 * g; img[q] = img[q] * (1 - m[..., None]) + col * m[..., None]
+    f = ImageFont.truetype(str(H / 'Amiri-Bold.ttf'), size) if ar else fell(size, font or 'rm'); l = Image.new('L', (W, size * 3)); kw = dict(direction='rtl', language='ar') if ar else {}; ImageDraw.Draw(l).text((W / 2, size * 1.5), s, font=f, fill=255, anchor='mm', **kw); m = np.array(l, np.float32) / 255 * al; q = np.s_[int(y - size * 1.5):int(y - size * 1.5) + size * 3]; g = np.clip(cv2.GaussianBlur(m, (0, 0), 15) * 2.4, 0, sh)[..., None]; img[q] = img[q] * (1 - g) + halo * g; img[q] = img[q] * (1 - m[..., None]) + col * m[..., None]
 DONE = []
 def frame(t):
     global FROM
@@ -112,9 +112,11 @@ def frame(t):
     img = cv2.warpAffine(img, np.float32([[1, 0, .7 * math.sin(n * 1.3)], [0, 1, .9 * math.sin(n * .9)]]), (W, Hh), borderMode=cv2.BORDER_REFLECT); g = GR[n % 8] * .024; img = img + (np.roll(g, (n * 137) % 900, 0))[..., None]
     r = np.random.default_rng(n)
     for _ in range(int(r.integers(0, 4))): x, y = r.integers(0, W), r.integers(0, Hh); cv2.circle(img, (int(x), int(y)), int(r.integers(1, 4)), (.12, .1, .08) if r.random() < .6 else (.95, .9, .8), -1, cv2.LINE_AA)
-    for t0, t1, en, ar in T['say']: al = float(ease((t - t0) / .22) * ease((t1 - t) / .18)); text(img, en, 1498, 66, al); text(img, ar, 1592, 50, al * .95, ar=True)
+    for t0, t1, en, ar in T['say']:  # printed in ink on the paper; in cream once the sky is dark
+        al = float(ease((t - t0) / .22) * ease((t1 - t) / .18)); c, h = (INK * .55, PAP * 1.02) if t0 < 14.7 else (CREAM, INK * .3); z = min(96, int(96 * 960 / fell(96).getlength(en)))
+        text(img, en, 1484, z, al, c, sh=.9, halo=h); text(img, ar, 1604, 68, al, c, sh=.9, ar=True, halo=h)
     al = float(ease((t - T['title']) / .7)); text(img, 'The army', 800, 150, al); text(img, 'and the elephant', 960, 118, al); text(img, "Told in the Qur'an, chapter 105", 1130, 50, float(ease((t - T['title'] - .5) / .6)), font='it')
-    al = float(ease((t - T['photo'][0]) / .4) * ease((T['photo'][1] - t) / .4)); text(img, 'Elephant photographed in 1887', 300, 48, al, font='it', sh=.35)
+    al = float(ease((t - T['photo'][0]) / .4) * ease((T['photo'][1] - t) / .4)); text(img, 'Elephant photographed in 1887', 300, 60, al, INK * .6, font='it', sh=.8, halo=PAP)
     return (np.clip(img, 0, 1) ** .97 * 255 + .5).astype(np.uint8)
 if __name__ == '__main__':
     if sys.argv[1] == 'still':

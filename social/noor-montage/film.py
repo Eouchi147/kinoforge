@@ -34,12 +34,11 @@ class S:  # one piece of paper: where, how big, how turned, how high above the t
     def __init__(s, img, x, y, rot=0, sc=1., d=0., t=-9, how='drop', lift=1., until=1e9, z=0, move=None): s.img, s.x, s.y, s.rot, s.sc, s.d, s.t, s.how, s.lift, s.until, s.z, s.move = img, x, y, rot, sc, d, t, how, lift, until, z, move
 def spring(u): return 1 - math.exp(-7.5 * u) * math.cos(11 * u) if u > 0 else 0.
 def put(f, s, t, cam):
-    if t < s.t or t > s.until + .4: return
+    if t < s.t or t > s.until: return
     tq = math.floor(t * 12) / 12; u = max(0., tq - s.t + .04); j = R2(int(tq * 12) // 2, s.z); x, y, rot, sc, al, up = s.x, s.y, s.rot + j[2] * .22, s.sc, 1., 0.
     if s.how == 'drop': k = min(1, u / .20); up = (1 - k) ** 2; sc *= 1 + .42 * up; rot += 9 * up * (1 if s.z % 2 else -1); al = min(1, u / .06)
     elif s.how in ('left', 'right', 'down', 'up'): k = spring(u / .9); dx, dy = dict(left=(-1500, 0), right=(1500, 0), down=(0, 1700), up=(0, -1700))[s.how]; x += dx * (1 - k); y += dy * (1 - k); rot += 5 * (1 - k)
     if s.move: mx, my, mr, ms = s.move(tq); x += mx; y += my; rot += mr; sc *= ms
-    if t > s.until: al = 0; return
     cx, cy, z, cr = cam; pz = 1 + s.d; sx, sy = (x - cx) * pz * z, (y - cy) * pz * z; c, q = math.cos(cr), math.sin(cr); X, Y = c * sx - q * sy + W / 2 + j[0] * .6, q * sx + c * sy + Hh / 2 + j[1] * .6; k = sc * z * pz; a = math.radians(rot) + cr; h, w = s.img.shape[:2]; ca, sa = math.cos(a) * k, math.sin(a) * k; M = np.float32([[ca, -sa, X - ca * w / 2 + sa * h / 2], [sa, ca, Y - sa * w / 2 - ca * h / 2]]); r = math.hypot(w, h) * k / 2 + 70; x0, y0, x1, y1 = int(max(0, X - r)), int(max(0, Y - r)), int(min(W, X + r)), int(min(Hh, Y + r))
     if x1 - x0 < 4 or y1 - y0 < 4: return
     M[:, 2] -= (x0, y0); im = s.img if k > .6 else s.half(); M2 = M.copy()
@@ -74,8 +73,8 @@ def build():
     g = G
     # 1. the question, around an old watch
     add(torn(900, 1250, OLIVE, 1.4, 12), 600, 880, -4, d=-.10); add(disc(395, GOLD), 520, 820, d=-.05); add(cut('watch', 1010), 540, 775, 4, d=.04, lift=2.6, move=lambda t: (0, 0, 2.2 * math.sin(t * 1.9), 1))
-    add(strip('Why pray', 128), 345, 185, -4, d=.10, t=g['why'], how='drop'); add(strip('5', 520, CLAY, WHITE, (60, 40), .9), 795, 1130, 6, d=.14, t=g['five'], how='drop', lift=2.4); add(strip('times a day?', 128), 600, 1375, -3, d=.18, t=g['times'], how='drop')
-    add(strip("Isn't once enough?", 92, GOLD, INK, (46, 40)), 560, 1520, 2.5, d=.22, t=g['once'], how='left', lift=2); add(tape(), 190, 1462, -38, d=.22, t=g['once'] + .25, how='drop', lift=.3)
+    add(strip('Why pray', 128), 345, 185, -4, d=.10, t=g['why'], how='drop'); add(strip('5', 520, CLAY, WHITE, (60, 40), .9), 795, 1040, 6, d=.14, t=g['five'], how='drop', lift=2.4); add(strip('times a day?', 128), 600, 1318, -3, d=.18, t=g['times'], how='drop')
+    add(strip("Isn't once enough?", 92, GOLD, INK, (46, 40)), 575, 1498, 2, d=.22, t=g['once'], how='left', lift=2); add(tape(), 118, 1418, -40, d=.22, t=g['once'] + .25, how='drop', lift=.3)
     # 2. because we forget: a small gold sun, buried by the morning
     o = 1500; add(torn(1010, 1480, SAGE, 1.4, 12), o + 540, 860, 3, d=-.10); add(disc(250, GOLD), o + 540, 830, d=-.03, lift=2)
     for i in range(12): a = i * math.pi / 6; add(torn(34, 120, GOLD, .5, 5), o + 540 + 345 * math.sin(a), 830 - 345 * math.cos(a), math.degrees(a), d=-.03, z=100 + i)
@@ -87,15 +86,15 @@ def build():
     sk = [('dawn', 'Dawn', 'الفجر', '#4A5A6A', '#EDBE92', '#39424A', 760, 62), ('noon', 'Noon', 'الظهر', '#7FB0C2', '#CFE3DF', '#7C8B52', 850, -52), ('after', 'Afternoon', 'العصر', '#D9A94A', '#F3DDA4', '#8A6A34', 930, -18), ('sunset', 'Sunset', 'المغرب', '#8E3B3A', '#EE9A4A', '#4A2626', 880, 60), ('night', 'Night', 'العشاء', '#171C2C', '#37435C', '#0E1119', 800, -36)]
     for i, (k, en, ar, a, b, hl, sx, sy) in enumerate(sk):
         y = 395 + i * 262; how = 'left' if i % 2 else 'right'; t = g[k]; add(sky(1150, 262, hx(a), hx(b), hl), o + 540, y, (-1) ** i * .8, t=t, how=how, lift=1.6); sun = disc(62, (.97, .93, .80) if k == 'night' else GOLD if k != 'sunset' else hx('#F6C65B'), 5); add(sun, o + sx, y + sy, t=t + .16, how=how, lift=1.4, move=(lambda q, t=t, s=1: (0, -10 * math.sin((q - t) * .9), 0, 1))); add(hillp(1150, 100, hx(hl), i + 3), o + 540, y + 96, (-1) ** i * .8, t=t, how=how, lift=1.2); 
-        e_, a_ = strip(en, 92), strip(ar, 60, GOLD if k != 'after' else CLAY, INK if k != 'after' else WHITE, (26, 18), ar=True); lx = 70 + (e_.shape[1] - 52) / 2; ax = lx + (e_.shape[1] - 52) / 2 + (a_.shape[1] - 52) / 2 - 6
+        e_, a_ = strip(en, 92), strip(ar, 60, GOLD if k != 'after' else CLAY, INK if k != 'after' else WHITE, (26, 18), ar=True); lx = 70 + (e_.shape[1] - 52) / 2; ax = lx + (e_.shape[1] - 52) / 2 + (a_.shape[1] - 52) / 2 + 12
         add(e_, o + lx, y - 18, (-1) ** i * -2, d=.03, t=t + .1, how=how, lift=1.6); add(a_, o + ax, y - 8, (-1) ** i * 2.5, d=.05, t=t + .22, how=how, lift=1.6)
     # 4. the surprise: it was fifty
     o = 4500; add(torn(980, 1430, CLAY, 1.4, 12), o + 540, 850, -3, d=-.10); small = [disc(37, GOLD, 4), disc(37, hx('#F6D58A'), 4), disc(37, LIN, 4)]
     q = np.random.default_rng(6).permutation(50)
     for i in range(50): add(small[i % 3], o + 144 + (i % 10) * 88, 1130 + (i // 10) * 86, d=.02, t=g['fifty'] + .10 + q[i] * .011, z=400 + i, lift=1)
-    add(strip('At first', 118), o + 330, 255, -4, d=.10, t=g['notalways'], how='drop'); add(strip('5', 640, WHITE, INK, (64, 48), .9), o + 320, 640, -4, d=.06, t=g['itwas'], lift=2.4); add(strip('0', 640, GOLD, INK, (64, 48), .9), o + 745, 655, 4, d=.09, t=g['fifty'], lift=3); add(strip('prayers a day', 110), o + 560, 1010, -2, d=.14, t=g['fifty'] + .55, lift=2)
+    add(strip('The surprise', 118), o + 400, 255, -3, d=.08, t=g['surprise'] - .1, until=g['notalways'] + .1); add(strip('?', 640, GOLD, INK, (120, 48), .9), o + 540, 660, 5, d=.04, t=g['surprise'] + .25, lift=2.4, until=g['fifty'] + .1); add(strip('At first', 118), o + 330, 255, -4, d=.10, t=g['notalways'], how='drop'); add(strip('5', 640, WHITE, INK, (64, 48), .9), o + 320, 640, -4, d=.06, t=g['itwas'], lift=2.4); add(strip('0', 640, GOLD, INK, (64, 48), .9), o + 745, 655, 4, d=.09, t=g['fifty'], lift=3); add(strip('prayers a day', 110), o + 560, 1010, -2, d=.14, t=g['fifty'] + .55, lift=2)
     return L
-L = build(); P = [Pen([(395, 1582), (450, 1577), (510, 1583), (560, 1578)], G['once'] + .75, .3)]
+L = build(); P = [Pen([(415, 1556), (470, 1551), (530, 1557), (580, 1552)], G['once'] + .75, .3)]
 BG = scene_bg(W, Hh, LIN)
 for x in range(0, W, 54): cv2.line(BG, (x, 0), (x, Hh), tuple(float(v) for v in np.array(LIN) * .955), 1)
 for y in range(0, Hh, 54): cv2.line(BG, (0, y), (W, y), tuple(float(v) for v in np.array(LIN) * .955), 1)
@@ -111,7 +110,7 @@ def frame(t):
     for t0, t1, ar in T['say']:
         al = float(ease((t - t0) / .16) * ease((t1 - t) / .14))
         if al > 0:
-            p = SUB.setdefault(ar, strip(ar, 52, INK, WHITE, (38, 26), .5, ar=True)); s = S(p, 540, 1690, -.6, lift=1.2); q = f.copy(); put(q, s, t, (540, 960, 1., 0.)); f = f * (1 - al) + q * al
+            p = SUB.setdefault(ar, strip(ar, 52 if len(ar) < 32 else 40, INK, WHITE, (38, 26), .5, ar=True)); s = S(p, 540, 1704, -.6, lift=1.2); q = f.copy(); put(q, s, t, (540, 960, 1., 0.)); f = f * (1 - al) + q * al
     x = np.linspace(-1, 1, W)[None, :, None]; y = np.linspace(-1, 1, Hh)[:, None, None]; f = f * (1.035 - .11 * (x * x * .6 + y * y * .7) - .02 * x) + GR[int(t * 12) % 6]; return (np.clip(f, 0, 1) * 255 + .5).astype(np.uint8)
 SUB = {}
 if __name__ == '__main__':
