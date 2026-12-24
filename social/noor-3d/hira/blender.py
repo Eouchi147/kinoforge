@@ -26,7 +26,7 @@ SHOTS = [
  V('', 'dawn', ((-1.0, 3.6, .62), (0, -.1, .2)), ((-.3, 1.7, .26), (0, -.1, .11)), (31, 32), (30, 620, '#8f8fa0', .9), toward=(.95, .3), sun=.8, height=.12, moon=1.2, moonto='side'),
  V('glow', 'night', ((-.25, 1.3, .22), (0, -.1, .1)), ((-1.9, 6.6, 1.5), (0, -.1, 1.7)), (32, 24), (30, 620, '#1f3d60', .93), moon=4, moonto='side', **MK),
  # inside
- V('in things', 'dusk', ((-.25, .75, .52), (.40, 1.9, .06)), ((.05, .65, .46), (.44, 1.9, .10)), (34, 38), lamp=9, toward=(0, 1), milky=CV.SKYIN),
+ V('in things', 'dusk', ((-.25, .75, .52), (.40, 1.9, .06)), ((.05, .65, .46), (.44, 1.9, .10)), (34, 38), lamp=24, toward=(0, 1), milky=CV.SKYIN),
  V('in', 'night', ((.10, -1.2, .75), (.05, 4, .95)), ((.06, -.9, .77), (.05, 4, .98)), (24, 24), lamp=13, toward=(0, 1), beam=60, milky=CV.SKYIN),
  V('in town', 'night', ((.05, 1.5, .62), (-.1, 6, .60)), ((.02, 3.1, .75), (-.15, 7, .5)), (26, 30), lamp=5, toward=(0, 1), milky=CV.SKYIN),
  V('in', 'night', ((-.50, 1.55, .32), (-.70, 2.5, .09)), ((-.62, 1.95, .22), (-.70, 2.5, .095)), (44, 52), lamp=10, toward=(0, 1), milky=CV.SKYIN),
@@ -74,7 +74,7 @@ def shot(S, n, u):
         for o in S['hs']: o.hide_render = 'house' not in on
         K.D.objects['lamps'].hide_render = s['sky'] not in ('dusk', 'night'); K.D.materials['lamp'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 5  # by day the town far below has no lamps lit
         for o in S['town']: o.hide_render = 'town' not in on
-        for o, _, _ in S['dust']: o.hide_render = 'dust' not in on and not beam
+        for o, _, _ in S['dust']: o.hide_render = 'things' in on or ('dust' not in on and not beam)
         for o in P_out(K): o.hide_render = 'glow' not in on
         S['glow'].data.energy = .75 if 'glow' in on else 0; day = {'day': 1., 'cloud': .5, 'dawn': .35, 'gold': 1.}.get(s['sky'], 0); S['beam'].data.energy = 0 if breath is not None else beam + 260 * day; S['beam'].data.color = lin({'dawn': '#ffd9b0', 'day': '#eef3ff', 'cloud': '#dfe5ea'}.get(s['sky'], '#bcd2ff'))[:3]
         r = bpy_ridge(K); r.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = lin({'dawn': '#7f7f93', 'day': '#9fb4c6', 'cloud': '#7d8890', 'night': '#142a48'}.get(s['sky'], '#25476e'))

@@ -115,7 +115,7 @@ def build(bpy, ctx):
     gx, gy = np.meshgrid(np.linspace(-.36, .36, 90), np.linspace(-.72, .72, 120)); gz = .035 + .03 * noise(gx * 3, gy * 3, 60, 4) + .018 * np.sin(gx * 17 + 3 * noise(gx * 2, gy * 2, 61, 3)) * np.clip(np.abs(gx) * 2, 0, 1); K.grid('mat', gx - .22, gy + 1.75, gz + IN - .05, cloth, rot=(0, 0, 0))
     lampb = K.lathe('oil', [(0, 0), (.04, 0), (.06, .02), (.058, .035), (.03, .04), (0, .038)], clay, 40, loc=(-.72, 2.5, IN + .02)); fl = K.add('flame', ico('f', .013, 3), K.mat('flame', '#ffb347', 1, emit=60), loc=(-.72, 2.5, IN + .085)); fl.scale = (1, 1, 2.2); fp = K.point((-.72, 2.5, IN + .12), 5, '#ff9d45', .02)
     rx = np.linspace(-900, 900, 500); rh = -30 + 95 * noise(rx * .006, rx * 0 + 3.3, 88, 8, .55, ridge=False); K.mesh('ridge', np.concatenate([np.stack([rx, rx * 0 + 900, IN - 500 + 0 * rx], -1), np.stack([rx, rx * 0 + 900, IN + rh], -1)]), [(i, i + 1, i + 501, i + 500) for i in range(499)], K.mat('ridge', '#25476e', 1, emit=.55), smooth=False)
-    beam = K.area((.4, 6.4, IN + 3.1), (0, 1.2, IN), .9, 60, '#bcd2ff', 1.2); dm = K.mat('dust', '#dfe9ff', 1, emit=.22); du = ico('d', .0021); dust = []
+    beam = K.area((.4, 6.4, IN + 3.1), (0, 1.2, IN), .9, 60, '#bcd2ff', 1.2); dm = K.mat('dust', '#dfe9ff', 1); du = ico('d', .0021); dust = []
     for i in range(170): p = rng.uniform([-1, .4, .05], [1.1, 4.6, 1.9]); dust.append((K.add('dust', du, dm, loc=p + O), p + O, rng.uniform(0, 6)))
     return dict(H=H_, K=K, cam=K.cam(30, 0), cave=cave, W3=W3, dr=dr, side=side, glow=glow, fp=fp, fl=fl, dust=dust, stars=stars, beam=beam, mp=S['mp'])
 def frame(bpy, ctx, S, i, t):
