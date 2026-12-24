@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- noor-3d lane: an empty `only` joins the parts of an earlier run without filming; STATUS brought up to date. Free.
 - Noor, The Story: the army and the elephant finished (87 s) and sent to Sam for the word to post. Free.
 - Noor, You Asked: why five prayers a day finished (53 s) and sent to Sam for the word to post. Free.
 - noor-3d lane: two parts of Real Life hit the two hour limit in run 51492739554; limit now 350 minutes, one failure no longer stops the rest, and only the missing parts can be made again (`only`, `also`). Real Life parts 2 and 11, wedding parts 8 and 9 sent again. Free.

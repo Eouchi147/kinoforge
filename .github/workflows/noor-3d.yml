@@ -1,5 +1,5 @@
 # Real 3D scenes for the Noor series (Blender, Cycles on free CPU runners). Lives on its branch only.
-# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}. "from": seconds, when only the end of a finished film is made again; "only": [2, 11] in a scene, the parts to make again, with "also": <earlier run id> beside "scenes", whose finished parts are used. Finished films are committed to social/noor-3d/done/.
+# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}. "from": seconds, when only the end of a finished film is made again; "only": [2, 11] in a scene, the parts to make again, with "also": <earlier run id> beside "scenes", whose finished parts are used ("only": [] joins them and films nothing). Finished films are committed to social/noor-3d/done/.
 name: noor-3d
 on:
   push:
@@ -16,6 +16,7 @@ jobs:
           echo "m=$(jq -c '[.scenes | to_entries[] as $e | ($e.value.secs * 24 | ceil) as $n | (($e.value.from // 0) * 24 | floor) as $o | ($e.value.only // [range($e.value.shards)])[] as $s | {f: $e.key, s: $s, w: $e.value.w, h: $e.value.h, a: ($o + ($n - $o) * $s / $e.value.shards | floor), b: ($o + ($n - $o) * ($s + 1) / $e.value.shards | floor)}]' social/noor-3d/go.json)" >> "$GITHUB_OUTPUT"
   frames:
     needs: plan
+    if: needs.plan.outputs.m != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     strategy: { fail-fast: false, max-parallel: 14, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
@@ -32,14 +33,15 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: 'd-${{ matrix.x.f }}-${{ matrix.x.s }}', path: '*${{ matrix.x.f }}-*.mp4', compression-level: 0, retention-days: 7 }
   join:
-    needs: frames
+    needs: [plan, frames]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && (needs.frames.result == 'success' || needs.frames.result == 'skipped') }}
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { path: parts, merge-multiple: true }
       - env: { GH_TOKEN: '${{ github.token }}' }
-        run: a=$(jq -r '.also // empty' social/noor-3d/go.json); [ -z "$a" ] || for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do gh run download "$a" -R ${{ github.repository }} -p "d-$f-*" -D more && cp -n more/*/*.mp4 parts/; done
+        run: mkdir -p parts; a=$(jq -r '.also // empty' social/noor-3d/go.json); [ -z "$a" ] || for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do gh run download "$a" -R ${{ github.repository }} -p "d-$f-*" -D more && cp -n more/*/*.mp4 parts/; done
       - run: bash social/noor-films/setup.sh numpy scipy
       - run: |
           mkdir -p social/noor-3d/done
