@@ -1,0 +1,555 @@
+{
+"film": "film-eid",
+"fps": 24,
+"frames": 4543,
+"fade": 24,
+"shots": [
+{
+"line": "It is very early",
+"set": "city",
+"scene": "d_today",
+"shot": 4,
+"at": 0.0,
+"first": 0,
+"frames": 112
+},
+{
+"line": "Nobody has",
+"set": "table",
+"scene": "eid",
+"shot": 0,
+"at": 4.178260869565217,
+"first": 88,
+"frames": 154
+},
+{
+"line": "For thirty days",
+"set": "glass",
+"scene": "b_today",
+"shot": 1,
+"at": 9.576086956521738,
+"first": 218,
+"frames": 166
+},
+{
+"line": "Today you can",
+"set": "sun",
+"scene": "b_today",
+"shot": 0,
+"at": 15.493478260869566,
+"first": 360,
+"frames": 214
+},
+{
+"line": "There is a queue",
+"set": "hall",
+"scene": "eid",
+"shot": 1,
+"at": 23.415217391304346,
+"first": 550,
+"frames": 105
+},
+{
+"line": "Somebody",
+"set": "shoes",
+"scene": "eid",
+"shot": 2,
+"at": 26.80869565217391,
+"first": 631,
+"frames": 85
+},
+{
+"line": "Your mother",
+"set": "iron",
+"scene": "eid",
+"shot": 3,
+"at": 29.33260869565217,
+"first": 692,
+"frames": 116
+},
+{
+"line": "And there are",
+"set": "table",
+"scene": "eid",
+"shot": 4,
+"at": 33.16086956521739,
+"first": 784,
+"frames": 277
+},
+{
+"line": "But first",
+"set": "gift",
+"scene": "eid",
+"shot": 5,
+"at": 43.69130434782609,
+"first": 1037,
+"frames": 228
+},
+{
+"line": "So that nobody",
+"set": "dawn",
+"scene": "above",
+"shot": 6,
+"at": 52.21739130434783,
+"first": 1241,
+"frames": 143
+},
+{
+"line": "Then everyone",
+"set": "field",
+"scene": "eid",
+"shot": 6,
+"at": 57.1804347826087,
+"first": 1360,
+"frames": 85
+},
+{
+"line": "Grandmothers",
+"set": "edge",
+"scene": "eid",
+"shot": 7,
+"at": 59.70434782608696,
+"first": 1421,
+"frames": 277
+},
+{
+"line": "You stand",
+"set": "pair",
+"scene": "eid",
+"shot": 8,
+"at": 70.23478260869565,
+"first": 1674,
+"frames": 289
+},
+{
+"line": "You all put",
+"set": "field",
+"scene": "eid",
+"shot": 9,
+"at": 81.28478260869566,
+"first": 1939,
+"frames": 143
+},
+{
+"line": "@verse 2:185",
+"set": "sky",
+"scene": "above",
+"shot": 3,
+"at": 86.24782608695654,
+"first": 2058,
+"frames": 503
+},
+{
+"line": "And then, noise",
+"set": "drum",
+"scene": "eid",
+"shot": 10,
+"at": 106.18782608695653,
+"first": 2537,
+"frames": 427
+},
+{
+"line": "So hug",
+"set": "table",
+"scene": "eid",
+"shot": 11,
+"at": 122.98565217391307,
+"first": 2940,
+"frames": 105
+},
+{
+"line": "Call the one",
+"set": "phone",
+"scene": "eid",
+"shot": 12,
+"at": 126.37913043478264,
+"first": 3021,
+"frames": 106
+},
+{
+"line": "And if there",
+"set": "table",
+"scene": "eid",
+"shot": 13,
+"at": 129.7726086956522,
+"first": 3103,
+"frames": 358
+},
+{
+"line": "He used to go",
+"set": "road",
+"scene": "desert",
+"shot": 6,
+"at": 143.69652173913047,
+"first": 3437,
+"frames": 197
+},
+{
+"line": "You can do",
+"set": "road2",
+"scene": "r_land",
+"shot": 14,
+"at": 150.91826086956527,
+"first": 3610,
+"frames": 204
+},
+{
+"line": "Ramadan was",
+"set": "door",
+"scene": "r_rooms",
+"shot": 4,
+"at": 158.4052173913044,
+"first": 3790,
+"frames": 228
+},
+{
+"line": "Keep one",
+"set": "page",
+"scene": "d_today",
+"shot": 1,
+"at": 166.93130434782614,
+"first": 3994,
+"frames": 95
+},
+{
+"line": "One page",
+"set": "mat",
+"scene": "d_things",
+"shot": 31,
+"at": 169.89000000000004,
+"first": 4065,
+"frames": 127
+},
+{
+"line": "He loves",
+"set": "coin",
+"scene": "d_things",
+"shot": 28,
+"at": 174.1530434782609,
+"first": 4168,
+"frames": 111
+},
+{
+"line": "Happy Eid",
+"set": "field",
+"scene": "eid",
+"shot": 14,
+"at": 177.8117391304348,
+"first": 4255,
+"frames": 288
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "It is very early.",
+"sub": "الوقت مبكّر جدًّا.",
+"at": 0.0,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And something is missing.",
+"sub": "وهناك شيء ناقص.",
+"at": 2.089,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Nobody has to wake up to eat before the fast.",
+"sub": "لا أحد يحتاج أن يستيقظ للسحور.",
+"at": 4.178,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "For thirty days, your stomach was empty,",
+"sub": "شهرًا كاملًا كان بطنك فارغًا،",
+"at": 9.576,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "and something else was full.",
+"sub": "وشيء آخر فيك ممتلئًا.",
+"at": 12.97,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Today you can drink water in the sun.",
+"sub": "واليوم تشرب الماء في وضح النهار.",
+"at": 15.493,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And it feels a little bit strange.",
+"sub": "فتشعر بشيء من الغرابة.",
+"at": 19.322,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "There is a queue for the bathroom.",
+"sub": "هناك طابور أمام الحمّام.",
+"at": 23.415,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Somebody can't find a shoe.",
+"sub": "وأحدهم لا يجد حذاءه.",
+"at": 26.809,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Your mother is ironing the same shirt again.",
+"sub": "وأمّك تكوي القميص نفسه مرة أخرى.",
+"at": 29.333,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And there are a few dates for everyone, before you go.",
+"sub": "ولكل واحد تمرات قبل الخروج.",
+"at": 33.161,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "That is how he did it, peace be upon him.",
+"sub": "هكذا كان يفعل ﷺ.",
+"at": 38.293,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "But first, a small gift for someone you may never meet.",
+"sub": "لكن أولًا، صدقة لمن قد لا تلقاه أبدًا.",
+"at": 43.691,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "It has to arrive before the prayer.",
+"sub": "تصل إليه قبل الصلاة.",
+"at": 48.824,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So that nobody wakes up poor on this morning.",
+"sub": "حتى لا يصبح أحد محتاجًا في هذا اليوم.",
+"at": 52.217,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then everyone goes out. Everyone.",
+"sub": "ثم يخرج الجميع. الجميع.",
+"at": 57.18,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Grandmothers. Babies. The ones who are not praying today.",
+"sub": "الجدّات، والرضّع، ومن لا يصلّين اليوم.",
+"at": 59.704,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He told them: let them all come, and share in the good.",
+"sub": "أمر أن يخرجن ليشهدن الخير.",
+"at": 63.967,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "You stand next to a man you don't know.",
+"sub": "تقف بجانب رجل لا تعرفه.",
+"at": 70.235,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Last night he was driving a truck.",
+"sub": "كان أمس يقود شاحنة.",
+"at": 74.498,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "On your other side is a doctor.",
+"sub": "وعن جانبك الآخر طبيب.",
+"at": 77.891,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You all put your head on the same ground.",
+"sub": "فتضعون رؤوسكم على الأرض نفسها.",
+"at": 81.285,
+"secs": 4.263
+},
+{
+"kind": "verse",
+"text": "@verse 2:185",
+"sub": "2:185",
+"at": 86.248,
+"secs": 19.24,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "And then, noise.",
+"sub": "ثم الضجيج.",
+"at": 106.188,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Two little girls were singing in his house one Eid,",
+"sub": "في يوم عيد، كانت جاريتان تغنّيان في بيته ﷺ،",
+"at": 107.842,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "and someone told them to stop.",
+"sub": "فنهاهما أحدهم.",
+"at": 112.54,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Leave them, he said.",
+"sub": "فقال: دعهما.",
+"at": 115.499,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Every people has its day of joy. This is ours.",
+"sub": "إن لكل قوم عيدًا، وهذا عيدنا.",
+"at": 117.588,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "So hug people. Eat too much cake.",
+"sub": "فعانق الناس، وكل من الكعك.",
+"at": 122.986,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Call the one you have not called.",
+"sub": "واتصل بمن لم تتصل به.",
+"at": 126.379,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And if there is an empty chair at the table this year,",
+"sub": "وإن كان على المائدة كرسيّ فارغ هذا العام،",
+"at": 129.773,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "it is all right to be happy, and to miss someone.",
+"sub": "فلا بأس أن تفرح، وأن تشتاق.",
+"at": 135.34,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Both, on the same morning.",
+"sub": "معًا، في صباح واحد.",
+"at": 140.473,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He used to go to the prayer by one road,",
+"sub": "كان يذهب إلى الصلاة من طريق،",
+"at": 143.697,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "and come home by another.",
+"sub": "ويعود من طريق آخر.",
+"at": 148.394,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "You can do that too.",
+"sub": "فافعل مثله.",
+"at": 150.918,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "You are not going home the way you came.",
+"sub": "فلن تعود كما كنت.",
+"at": 153.442,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Ramadan was a guest. Now it has left.",
+"sub": "كان رمضان ضيفًا، وقد رحل.",
+"at": 158.405,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But the One you fasted for has not gone anywhere.",
+"sub": "لكن الذي صمت له لم يرحل.",
+"at": 162.233,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Keep one thing. A small one.",
+"sub": "فاحتفظ بشيء واحد، ولو كان صغيرًا.",
+"at": 166.931,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One page. Two prayers in the dark. One coin.",
+"sub": "صفحة، أو ركعتان في الليل، أو درهم.",
+"at": 169.89,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He loves the ones that last.",
+"sub": "فأحبّ الأعمال إلى الله أدومها وإن قلّ.",
+"at": 174.153,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Happy Eid.",
+"sub": "عيد مبارك.",
+"at": 177.812,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "May God accept it, from you, and from us.",
+"sub": "تقبّل الله منا ومنكم.",
+"at": 179.031,
+"secs": 4.263
+}
+]
+}

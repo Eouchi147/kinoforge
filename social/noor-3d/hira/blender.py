@@ -37,10 +37,10 @@ SHOTS = [
  V('in', 'night', ((.12, -.9, .72), (-.2, 3, .55)), ((-.25, .5, .5), (-.6, 2.7, .16)), (26, 32), lamp=13, toward=(0, 1), milky=CV.SKYIN),
  V('in grow', 'night', ((-.45, 1.3, .42), (-.70, 2.5, .05)), ((-.66, 2.05, .20), (-.70, 2.5, .03)), (36, 48), lamp=5, toward=(0, 1), milky=CV.SKYIN),
  # only stone and light
- V('in stone', 'night', ((-.1, 1.2, .9), (-1.4, 2.2, .95)), ((-.25, 1.25, .92), (-1.4, 2.15, .97)), (34, 36), toward=(0, 1), breath=.5),
- V('in stone', 'night', ((-.25, 1.25, .92), (-1.4, 2.15, .97)), ((-.55, 1.4, .95), (-1.4, 2.1, 1.0)), (36, 42), toward=(0, 1), breath=1.),
- V('in stone', 'night', ((-.55, 1.4, .95), (-1.4, 2.1, 1.0)), ((.0, 1.0, .9), (-1.4, 2.2, .9)), (40, 32), toward=(0, 1), breath=2.2),
- V('in stone dust', 'night', ((.1, .6, .8), (-.7, 2.8, 1.0)), ((-.1, 1.1, .85), (-.8, 2.8, 1.05)), (32, 36), toward=(0, 1), breath=2.),
+ V('in stone', 'night', ((-.1, 1.2, .9), (-1.4, 2.2, .95)), ((-.25, 1.25, .92), (-1.4, 2.15, .97)), (34, 36), toward=(0, 1), breath=.7, milky=CV.SKYIN),
+ V('in stone', 'night', ((-.25, 1.25, .92), (-1.4, 2.15, .97)), ((-.55, 1.4, .95), (-1.4, 2.1, 1.0)), (36, 42), toward=(0, 1), breath=.7, milky=CV.SKYIN),
+ V('in stone', 'night', ((-.55, 1.4, .95), (-1.4, 2.1, 1.0)), ((.0, 1.0, .9), (-1.4, 2.2, .9)), (40, 32), toward=(0, 1), breath=.7, milky=CV.SKYIN),
+ V('in stone dust', 'night', ((.1, .6, .8), (-.7, 2.8, 1.0)), ((-.1, 1.1, .85), (-.5, 3.6, 1.15)), (32, 36), toward=(0, 1), breath=.7, milky=CV.SKYIN),
  # the morning over the real hills
  V('', 'dawn', ((-20, 40, 9), (60, 120, -14)), ((-20, 40, 10), (60, 120, 4)), (28, 26), (40, 640, '#d0a888', .93), toward='out', sun=5, height=.07, glow=1.),
  V('', 'gold', ((-40, 60, 8), (-14, 0, -8)), ((-28, 56, 5), (-14, 0, -10)), (30, 32), (40, 640, '#d8c0a2', .88), toward='out', sun=6, height=.22)]
@@ -59,7 +59,7 @@ def build(bpy, ctx):
     x, y, _ = W3(3.9, 43.2, 0); z = S['H'](x, y); yaw = math.atan2(S['side'][1], S['side'][0]); hs = [K.box('hb', (.62, .55, .34), clay, .012, loc=(x, y, z + .13), rot=(0, 0, yaw)), K.box('hw', (.05, .012, .06), lm, 0, loc=tuple(np.array(W3(3.75, 43.485, 0))[:2]) + (z + .2,), rot=(0, 0, yaw)), K.point(tuple(np.array(W3(3.75, 43.6, 0))[:2]) + (z + .18,), .5, '#ffab57', .02)]
     things = [o for o in P if any(o.name.startswith(k) for k in ('jar', 'bowl', 'bread', 'foodbag', 'mat', 'oil', 'flame', 'dust'))]; tl = [K.add('tl', bpy.data.meshes['s'] if 's' in bpy.data.meshes else None, lm)] ; K.D.objects.remove(tl[0]); r = np.random.default_rng(8); town = []
     for i in range(150): a, b = r.normal(0, 1, 2); o = K.lathe('tw', [(0, -.28), (.28, 0), (0, .28)], lm, 8, loc=(-60 + a * 44 + 12 * math.sin(b * 9), 690, IN - 92 + b * 4.5)); town.append(o)
-    br = K.area((-.35, 3.3, IN + 1.9), (-1.35, 2.1, IN + .95), .5, 0, '#ffe9cc'); br.visible_camera = False; sw = K.sun((0, -1, -1), 0, '#fff0d8', .01)
+    br = K.area((1.6, 6.2, IN + 3.4), (-1.35, 2.1, IN + .9), .16, 0, '#8fb0f4'); br.visible_camera = False; sw = K.sun((0, -1, -1), 0, '#fff0d8', .01)
     return dict(S, HV=H, rock=rock, hs=hs, things=things, town=town, br=br, sw=sw)
 def shot(S, n, u):
     import mathutils
@@ -80,7 +80,7 @@ def shot(S, n, u):
         r = bpy_ridge(K); r.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = lin({'dawn': '#7f7f93', 'day': '#9fb4c6', 'cloud': '#7d8890', 'night': '#142a48'}.get(s['sky'], '#25476e'))
     p = s['lamp'] or 0; p = p * (1 + 7 * ease(0, 1, u) ** 2) if 'grow' in on else p; S['fp'].data.energy = p; S['fl'].hide_render = not p or not ins or 'bare' in on or 'stone' in on
     S['fl'].scale = (1, 1, 1. * (1 + (.9 * ease(0, 1, u) if 'grow' in on else 0)))
-    if breath is not None: S['br'].data.energy = breath * (6 + 26 * (.5 - .5 * math.cos(2 * math.pi * min(1, u) * 1.5)))
+    if breath is not None: S['br'].data.energy = 420 * breath  # the moon, through the open mouth of the cave: it stays as it is, every light has a source one can believe
     else: S['br'].data.energy = 0
     S['sw'].data.energy = 5 if 'sweep' in on else 0
     if 'sweep' in on: S['sw'].rotation_euler = mathutils.Vector((mix(.75, -.75, u), -1, -.85)).to_track_quat('-Z', 'Y').to_euler()  # the light crosses the floor, one day in one shot

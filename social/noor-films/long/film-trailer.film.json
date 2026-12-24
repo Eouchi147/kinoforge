@@ -1,0 +1,250 @@
+{
+"film": "film-trailer",
+"fps": 24,
+"frames": 1272,
+"fade": 24,
+"shots": [
+{
+"line": "It started",
+"set": "dark",
+"scene": "hira",
+"shot": 13,
+"at": 0.0,
+"first": 0,
+"frames": 73
+},
+{
+"line": "With one word",
+"set": "light",
+"scene": "hira",
+"shot": 23,
+"at": 2.523913043478261,
+"first": 49,
+"frames": 80
+},
+{
+"line": "Then came",
+"set": "road",
+"scene": "r_land",
+"shot": 7,
+"at": 4.878260869565218,
+"first": 105,
+"frames": 137
+},
+{
+"line": "And a small cave",
+"set": "mouth",
+"scene": "r_thawr",
+"shot": 0,
+"at": 9.576086956521738,
+"first": 218,
+"frames": 126
+},
+{
+"line": "they will see us",
+"set": "torches",
+"scene": "r_land",
+"shot": 13,
+"at": 13.839130434782607,
+"first": 320,
+"frames": 91
+},
+{
+"line": "Then three hundred",
+"set": "camels",
+"scene": "b_caravan",
+"shot": 4,
+"at": 16.628260869565217,
+"first": 387,
+"frames": 85
+},
+{
+"line": "in their very first",
+"set": "cup",
+"scene": "b_things",
+"shot": 1,
+"at": 19.152173913043477,
+"first": 448,
+"frames": 84
+},
+{
+"line": "stood in front",
+"set": "camp",
+"scene": "b_plain",
+"shot": 5,
+"at": 21.676086956521736,
+"first": 508,
+"frames": 95
+},
+{
+"line": "And one of them",
+"set": "tree",
+"scene": "b_plain",
+"shot": 13,
+"at": 24.634782608695648,
+"first": 579,
+"frames": 143
+},
+{
+"line": "And a night",
+"set": "stars",
+"scene": "above",
+"shot": 2,
+"at": 29.597826086956516,
+"first": 698,
+"frames": 148
+},
+{
+"line": "It is coming",
+"set": "mat",
+"scene": "d_things",
+"shot": 30,
+"at": 34.73043478260869,
+"first": 822,
+"frames": 90
+},
+{
+"line": "Four films",
+"set": "mountain",
+"scene": "hira",
+"shot": 0,
+"at": 37.5195652173913,
+"first": 888,
+"frames": 75
+},
+{
+"line": "It is how",
+"set": "leaves",
+"scene": "d_things",
+"shot": 14,
+"at": 39.608695652173914,
+"first": 939,
+"frames": 122
+},
+{
+"line": "This Ramadan",
+"set": "lamps",
+"scene": "d_things",
+"shot": 41,
+"at": 43.70217391304348,
+"first": 1037,
+"frames": 53
+},
+{
+"line": "Turn off",
+"set": "last",
+"scene": "hira",
+"shot": 4,
+"at": 44.92173913043479,
+"first": 1066,
+"frames": 206
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "It started in the dark.",
+"sub": "بدأت في الظلام.",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "With one word.",
+"sub": "بكلمة واحدة.",
+"at": 2.524,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Then came a road, with a price on every step.",
+"sub": "ثم جاء طريق، وعلى كل خطوة ثمن.",
+"at": 4.878,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And a small cave, where one of them whispered:",
+"sub": "وغار صغير، همس فيه أحدهما:",
+"at": 9.576,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "they will see us.",
+"sub": "سيبصروننا.",
+"at": 13.839,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Then three hundred tired people,",
+"sub": "ثم ثلاثمئة متعبون،",
+"at": 16.628,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "in their very first Ramadan,",
+"sub": "في أول رمضان لهم،",
+"at": 19.152,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "stood in front of an army.",
+"sub": "وقفوا أمام جيش.",
+"at": 21.676,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And one of them prayed, until his cloak fell.",
+"sub": "ودعا النبي ﷺ حتى سقط رداؤه.",
+"at": 24.635,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And a night that is worth more than your whole life.",
+"sub": "وليلة خير من عمرك كله.",
+"at": 29.598,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "It is coming back.",
+"sub": "إنها عائدة.",
+"at": 34.73,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Four films. One story.",
+"sub": "أربعة أفلام، وقصة واحدة.",
+"at": 37.52,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "It is how these words reached you.",
+"sub": "كيف وصلت إليك هذه الكلمات.",
+"at": 39.609,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "This Ramadan.",
+"sub": "في رمضان.",
+"at": 43.702,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Turn off the light.",
+"sub": "أطفئ النور.",
+"at": 44.922,
+"secs": 2.089
+}
+]
+}
