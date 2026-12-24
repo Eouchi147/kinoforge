@@ -1,0 +1,190 @@
+{
+ "texts": {
+  "asked-five-04": {
+   "text": "The Prophet, peace be upon him, asked his friends: if you had a river at your door, and washed in it five times a day, would any dirt be left on you?",
+   "lang": "en"
+  },
+  "asked-five-05": {
+   "text": "They said: nothing. He said: that is what five prayers do.",
+   "lang": "en"
+  },
+  "asked-five-06": {
+   "text": "The Prophet kept asking for less, until only five were left.",
+   "lang": "en"
+  },
+  "asked-five-07": {
+   "text": "But God kept the reward of fifty. You pray five. You are paid for fifty.",
+   "lang": "en"
+  },
+  "story-elephant-03": {
+   "text": "The old books say their leader went to the general. The general thought: now he will beg for the temple. He said: your soldiers took my camels. I would like them back.",
+   "lang": "en"
+  },
+  "story-elephant-04": {
+   "text": "The general laughed. I came to destroy your holy house, and you talk to me about camels?",
+   "lang": "en"
+  },
+  "story-elephant-05": {
+   "text": "And he said: I am the owner of the camels. The house has an owner too. And He will protect it.",
+   "lang": "en"
+  },
+  "story-elephant-06": {
+   "text": "Morning came. The people went up into the hills. The soldiers pointed the elephant at the city. It knelt down.",
+   "lang": "en"
+  },
+  "story-elephant-07": {
+   "text": "They turned it to the south. It got up and walked. They turned it back to the city. It knelt down again.",
+   "lang": "en"
+  },
+  "story-elephant-08": {
+   "text": "Wave after wave, each carrying small stones.",
+   "lang": "en"
+  },
+  "story-elephant-09": {
+   "text": "The biggest animal, and the smallest birds. And it was not the big one who won.",
+   "lang": "en"
+  },
+  "story-elephant-10": {
+   "text": "People called it the year of the elephant. And in that same year, in that same city, a baby was born, whose father had already died. The house had been kept safe for him.",
+   "lang": "en"
+  },
+  "lantern-ant-10": {
+   "text": "One sunny day, the ants were working hard. Carry, carry, carry.",
+   "lang": "en"
+  },
+  "lantern-ant-11": {
+   "text": "And one little ant felt the ground go boom. Boom. Boom.",
+   "lang": "en"
+  },
+  "lantern-ant-12": {
+   "text": "She climbed up on a stone and looked. Oh no. A whole army was coming! Big feet. Big horses.",
+   "lang": "en"
+  },
+  "lantern-ant-13": {
+   "text": "She could run home and hide. Nobody would know.",
+   "lang": "en"
+  },
+  "lantern-ant-14": {
+   "text": "But she turned around and shouted: Ants! Ants! Go into your homes! They might step on us, and not even see us!",
+   "lang": "en"
+  },
+  "lantern-ant-15": {
+   "text": "At the front of the army was a king. King Solomon. He was a prophet, and God had taught him to understand the animals.",
+   "lang": "en"
+  },
+  "lantern-ant-16": {
+   "text": "And he heard one tiny ant.",
+   "lang": "en"
+  },
+  "lantern-ant-17": {
+   "text": "Was he angry? No. He smiled. And he said: my Lord, help me to be thankful.",
+   "lang": "en"
+  },
+  "lantern-ant-18": {
+   "text": "A big king, thanking God, because of a small ant.",
+   "lang": "en"
+  },
+  "lantern-ant-19": {
+   "text": "You are small too. And your voice can keep your friends safe. Tonight, thank God for one small thing.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "d": {
+   "narrator": "d"
+  },
+  "f": {
+   "narrator": "f"
+  }
+ },
+ "do": [
+  [
+   "d",
+   "asked-five-04"
+  ],
+  [
+   "d",
+   "asked-five-05"
+  ],
+  [
+   "d",
+   "asked-five-06"
+  ],
+  [
+   "d",
+   "asked-five-07"
+  ],
+  [
+   "f",
+   "story-elephant-03"
+  ],
+  [
+   "f",
+   "story-elephant-04"
+  ],
+  [
+   "f",
+   "story-elephant-05"
+  ],
+  [
+   "f",
+   "story-elephant-06"
+  ],
+  [
+   "f",
+   "story-elephant-07"
+  ],
+  [
+   "f",
+   "story-elephant-08"
+  ],
+  [
+   "f",
+   "story-elephant-09"
+  ],
+  [
+   "f",
+   "story-elephant-10"
+  ],
+  [
+   "d",
+   "lantern-ant-10"
+  ],
+  [
+   "d",
+   "lantern-ant-11"
+  ],
+  [
+   "d",
+   "lantern-ant-12"
+  ],
+  [
+   "d",
+   "lantern-ant-13"
+  ],
+  [
+   "d",
+   "lantern-ant-14"
+  ],
+  [
+   "d",
+   "lantern-ant-15"
+  ],
+  [
+   "d",
+   "lantern-ant-16"
+  ],
+  [
+   "d",
+   "lantern-ant-17"
+  ],
+  [
+   "d",
+   "lantern-ant-18"
+  ],
+  [
+   "d",
+   "lantern-ant-19"
+  ]
+ ]
+}
