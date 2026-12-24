@@ -1,0 +1,280 @@
+{
+ "end": 115.34,
+ "cuts": [
+  5.99,
+  10.5,
+  14.95,
+  27.71,
+  32.28,
+  36.2,
+  60.5,
+  71.88,
+  76.98,
+  85.79,
+  92.51,
+  100.32
+ ],
+ "on": {
+  "coin": 1.96,
+  "baker": 3.17,
+  "boy": 4.84,
+  "where": 6.24,
+  "old": 8.45,
+  "idols": 18.98,
+  "stand": 19.84,
+  "homes": 30.44,
+  "hide": 32.48,
+  "lord": 37.31,
+  "close": 42.32,
+  "verse": 43.8,
+  "sleep": 61.75,
+  "up": 63.07,
+  "leans": 63.95,
+  "down": 65.57,
+  "turn": 67.95,
+  "dog": 69.81,
+  "kings": 72.13,
+  "learns": 74.66,
+  "wake": 77.77,
+  "how": 78.63,
+  "hungry": 83.42,
+  "walks": 89.11,
+  "night": 94.66,
+  "ends": 98.88,
+  "many": 100.57,
+  "knows": 104.23,
+  "stood": 108.38
+ },
+ "quiet": [
+  [
+   43.8,
+   59.7
+  ]
+ ],
+ "black": 110.44,
+ "title": 111.24,
+ "say": [
+  [
+   0.09,
+   2.78,
+   "A boy walks into a bakery with a coin.",
+   "فتى يدخل السوق ومعه قطعة نقود."
+  ],
+  [
+   2.84,
+   6.12,
+   "The baker looks at the coin. Then at the boy.",
+   "نظر البائع إلى النقود، ثم إلى الفتى."
+  ],
+  [
+   6.18,
+   7.79,
+   "Where did you get this?",
+   "من أين لك هذا؟"
+  ],
+  [
+   7.85,
+   10.18,
+   "This is three hundred years old.",
+   "عمرها ثلاثمئة سنة."
+  ],
+  [
+   10.69,
+   12.45,
+   "Let's go back to yesterday.",
+   "لنعد إلى الأمس."
+  ],
+  [
+   12.51,
+   14.63,
+   "Or what he thinks was yesterday.",
+   "أو ما يظنّه هو الأمس."
+  ],
+  [
+   15.14,
+   17.51,
+   "A group of young people live in a city",
+   "فتية يعيشون في مدينة"
+  ],
+  [
+   17.57,
+   19.45,
+   "where everyone must bow to idols.",
+   "يعبد أهلها الأصنام."
+  ],
+  [
+   19.51,
+   21.44,
+   "They stand up, and say:",
+   "فقاموا فقالوا:"
+  ],
+  [
+   21.5,
+   24.73,
+   "our Lord is the Lord of the heavens and the earth.",
+   "ربّنا ربّ السماوات والأرض."
+  ],
+  [
+   24.79,
+   27.39,
+   "We will never call on anyone else.",
+   "لن ندعو من دونه إلهًا."
+  ],
+  [
+   27.9,
+   29.51,
+   "So they have to run.",
+   "فكان عليهم أن يهربوا."
+  ],
+  [
+   29.57,
+   32.36,
+   "They leave their homes, their beds, everything.",
+   "تركوا بيوتهم، وفرشهم، وكل شيء."
+  ],
+  [
+   32.42,
+   35.88,
+   "And they hide in a cave, with their dog.",
+   "واختبؤوا في كهف، ومعهم كلبهم."
+  ],
+  [
+   36.39,
+   39.72,
+   "They say: our Lord, give us mercy from You,",
+   "قالوا: ربنا آتنا من لدنك رحمة،"
+  ],
+  [
+   39.78,
+   41.66,
+   "and find us a way out.",
+   "وهيّئ لنا من أمرنا رشدًا."
+  ],
+  [
+   41.72,
+   43.78,
+   "And they close their eyes.",
+   "وأغمضوا أعينهم."
+  ],
+  [
+   60.69,
+   62.67,
+   "And God lets them sleep.",
+   "فضرب الله على آذانهم."
+  ],
+  [
+   62.73,
+   65.37,
+   "The sun comes up, and leans away from the cave.",
+   "تطلع الشمس فتميل عن كهفهم."
+  ],
+  [
+   65.43,
+   67.75,
+   "It goes down, and passes them by.",
+   "وتغرب فتتركهم."
+  ],
+  [
+   67.81,
+   69.61,
+   "They turn from side to side.",
+   "ويتقلّبون ذات اليمين وذات الشمال."
+  ],
+  [
+   69.67,
+   71.56,
+   "The dog lies at the door.",
+   "وكلبهم باسط ذراعيه بالباب."
+  ],
+  [
+   72.07,
+   74.0,
+   "Kings die. The language changes.",
+   "يموت ملوك، وتتغيّر أشياء كثيرة."
+  ],
+  [
+   74.06,
+   76.66,
+   "The city learns to believe in God.",
+   "وتتعلّم المدينة الإيمان بالله."
+  ],
+  [
+   77.17,
+   78.51,
+   "Then they wake up.",
+   "ثم يستيقظون."
+  ],
+  [
+   78.57,
+   80.18,
+   "How long did we sleep?",
+   "كم لبثتم؟"
+  ],
+  [
+   80.24,
+   82.76,
+   "One day, says one. Maybe less.",
+   "قال أحدهم: يومًا أو بعض يوم."
+  ],
+  [
+   82.82,
+   85.47,
+   "I am hungry, they all agree.",
+   "واتّفقوا على أنهم جائعون."
+  ],
+  [
+   85.98,
+   88.45,
+   "So one goes to buy bread. Carefully.",
+   "فذهب أحدهم ليأتي بطعام، بحذر."
+  ],
+  [
+   88.51,
+   92.19,
+   "And he walks into a city that is no longer afraid.",
+   "ودخل مدينة لم تعد خائفة."
+  ],
+  [
+   92.7,
+   95.34,
+   "They wanted to save their faith for one night.",
+   "أرادوا أن يحفظوا إيمانهم ليلة واحدة."
+  ],
+  [
+   95.4,
+   97.66,
+   "God saved it for three hundred years,",
+   "فحفظه الله ثلاثمئة سنة،"
+  ],
+  [
+   97.72,
+   100.0,
+   "and then showed them how the story ends.",
+   "ثم أراهم كيف تنتهي القصة."
+  ],
+  [
+   100.51,
+   102.71,
+   "How many were they? Exactly where?",
+   "كم كان عددهم؟ وأين بالضبط؟"
+  ],
+  [
+   102.77,
+   104.97,
+   "The Qur'an says: God knows best.",
+   "يقول القرآن: ربي أعلم."
+  ],
+  [
+   105.03,
+   107.18,
+   "It is not the number that matters.",
+   "ليس العدد هو المهمّ."
+  ],
+  [
+   107.24,
+   109.57,
+   "It is that they stood up.",
+   "المهمّ أنهم قاموا."
+  ]
+ ]
+}

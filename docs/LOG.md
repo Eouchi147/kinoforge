@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, The Story: pictures of "The boys who slept for three hundred years" ready (`social/noor-story/sleepers.py`, 115 s, engraved like the basket; `cave()` is a view out of a cave with sun, stars, lamp and dog; 18:10 recited alone). Waits for the voice. Free.
 - Noor, Myth or Truth: pictures of "Does Islam hate dogs?" ready (`social/noor-films/stories/myth-dogs.js`, 75 s, a 3D dog that breathes, pants, drinks and wags; middle of 18:18 recited alone). `dog()` and `limb()` can build other animals. Waits for the voice. Free.
 - Noor, You Asked: pictures of "Why don't Muslims eat pork?" ready (`social/noor-montage/pork.py`, 83 s, the end of 2:173 recited alone); one line corrected to what Sahih Muslim 1015 says. Waits for the voice. Free.
 - Noor, The Story: pictures of "The basket on the river" ready (`social/noor-story/basket.py`, 106 s, ten scenes in one moving engraving written in code: lines swell where it is dark, lamps glow; no people drawn, soldiers only as shadows; second half of 28:7 recited alone). Two lines corrected to what 28:8 and 28:13 say (`noor-voices/NEXT.md`). Waits for the voice. Free.
