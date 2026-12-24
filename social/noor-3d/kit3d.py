@@ -57,7 +57,7 @@ class Kit:
     def point(k, loc, power, col='#ffb45e', r=.05, par=None): L = k.D.lights.new('p', 'POINT'); L.energy = power; L.color = lin(col)[:3]; L.shadow_soft_size = r; return k.add('point', L, loc=loc, par=par)
     def sun(k, to, power, col='#ffffff', ang=.01): import mathutils; L = k.D.lights.new('s', 'SUN'); L.energy = power; L.color = lin(col)[:3]; L.angle = ang; o = k.add('sun', L); o.rotation_euler = mathutils.Vector(to).to_track_quat('-Z', 'Y').to_euler(); return o
     def cam(k, lens=50, fstop=0):
-        c = k.D.cameras.new('c'); c.lens = lens; c.sensor_fit = 'HORIZONTAL'; c.clip_end = 5000; c.clip_start = .005; o = k.add('cam', c); k.b.context.scene.camera = o
+        c = k.D.cameras.new('c'); c.lens = lens; c.sensor_fit = 'HORIZONTAL'; c.clip_end = 20000; c.clip_start = .005; o = k.add('cam', c); k.b.context.scene.camera = o
         if fstop: c.dof.use_dof = True; c.dof.aperture_fstop = fstop
         return o
     def look(k, o, loc, to, roll=0, focus=None, lens=None, up=(0, 0, 1)):
@@ -82,7 +82,15 @@ def tile(K, name, tex, size, tint='#ffffff', rough=None, bump=1., coat=0, sat=1.
         if h: b = n.new('ShaderNodeBump'); b.inputs['Strength'].default_value = min(1, bump); b.inputs['Distance'].default_value = size * .012 * bump; l.new(h.outputs[0], b.inputs['Height']); l.new(b.outputs[0], p.inputs['Normal'])
         if r and rough is None: l.new(r.outputs[0], p.inputs['Roughness'])
     return K.mat(name, '#ffffff', rough if rough is not None else .6, tex=f, Coat_Weight=coat)
+_kept = {}
 def prop(K, name):
+    """One import for each object, however often it is asked for."""
+    q = _kept.get(name)
+    try:
+        if q is not None and K.D.meshes.get(q.name) == q: return q
+    except ReferenceError: pass
+    _kept[name] = _prop(K, name); return _kept[name]
+def _prop(K, name):
     """A photoscanned or hand-made CC0 object from assets/, one mesh, standing on z = 0, in metres. None when it is not there."""
     A = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', name, name + '.gltf'); b = K.b
     if not os.path.exists(A) or not os.path.exists(A[:-4] + 'bin'): print('missing', name); return None

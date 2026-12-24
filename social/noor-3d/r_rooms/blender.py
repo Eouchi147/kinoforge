@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.jo
 from kit3d import *
 from drape import drape
 q = importlib.util.spec_from_file_location('housescene', os.path.join(HERE, '..', 'house', 'blender.py')); HS = importlib.util.module_from_spec(q); q.loader.exec_module(HS); V, NIGHT, DAWN, DAY, GOLD, WARM, STAR = HS.V, HS.NIGHT, HS.DAWN, HS.DAY, HS.GOLD, HS.WARM, HS.STAR
-SETTINGS = HS.SETTINGS; EACH = 10.; W_, C_ = '#ffd2a0', '#9fbce6'; LOW = dict(NIGHT, lamp=9)
+SETTINGS = HS.SETTINGS; EACH = 10.; W_, C_ = '#ffd2a0', '#9fbce6'; LOW = dict(NIGHT, lamp=15, sky=NIGHT['sky'] * 3.2)
 SHOTS = [
  # the year of sadness
  V('lampa lampb', LOW, ((-.75, -1.1, .72), (.1, .75, .16)), ((-.45, -.75, .6), (.1, .75, .15)), (36, 38)),                              # two lamps
@@ -15,7 +15,7 @@ SHOTS = [
  V('', dict(DAY, sun=14), ((.75, -1.3, 1.2), (-.7, .9, .4)), ((.45, -.9, 1.1), (-.6, .7, .3)), (30, 32), door=1.5),                       # joy: the light of the door runs over the floor
  V('water folded', DAY, ((-.05, .85, .52), (-.92, 1.75, .06)), ((-.35, 1.05, .42), (-.92, 1.75, .05)), (38, 42), door=1.45),              # clean water, a folded cloth
  V('hang', dict(GOLD, sun=6), ((.55, .3, 1.45), (1.96, .5, 1.5)), ((.95, .25, 1.48), (1.96, .5, 1.5)), (36, 40), key=((-1.2, -1.4, 2.1), (1.95, .5, 1.45), 46, .10, '#ffd8a6')),
- V('empty leaves', dict(DAY, sky=.35, sun=0), ((-.5, -.55, .8), (0, .35, .10)), ((-.2, -.35, .92), (0, .35, .08)), (38, 42), door=1.2),
+ V('empty leaves', dict(DAY, sky=1.3, sun=0), ((-.5, -.55, .8), (0, .35, .10)), ((-.2, -.35, .92), (0, .35, .08)), (38, 42), door=1.2),
  V('table round lamp3', LOW, ((-1.15, -1.2, 1.35), (.15, .5, .28)), ((-.6, -1.45, 1.55), (.15, .5, .25)), (32, 32)),                      # the meeting: many empty seats
  # the bags of the people who hated him
  V('gold lamp2', NIGHT, ((-.65, -.45, 1.2), (-1.98, .2, 1.10)), ((-1.05, -.1, 1.14), (-1.98, .2, 1.08)), (40, 46), key=((.2, -.9, 1.9), (-2, .2, 1.1), 5, .5, W_)),
@@ -40,7 +40,7 @@ def build(bpy, ctx):
         g(k, K.lathe('lamp', [(0, 0), (.036, 0), (.058, .016), (.06, .03), (.034, .042), (.018, .042), (0, .03)], pot, 48, loc=(x, y, .004)), K.lathe('spout', [(.017, 0), (.014, .045), (.009, .05), (0, .05)], pot, 20, loc=(x + .045, y, .028), rot=(0, 1.25, 0))); f = K.lathe('fl', prof, fm, 24, loc=(x + .092, y, .046)); f.visible_shadow = False; g(k, f); S['RL'][k] = (K.point((x + .092, y, .09), 0, '#ff9f4a', .012), f)
     g('water', K.lathe('basin', [(0, 0), (.09, 0), (.095, .012), (.17, .05), (.21, .10), (.203, .102), (.162, .056), (0, .022)], M['pale'], 96, loc=(-.92, 1.75, .004)), K.lathe('wt', [(0, .078), (.186, .078)], M['water'], 64, loc=(-.92, 1.75, .004)))
     [g('folded', K.box('fd', (.30 - .012 * i, .21 - .01 * i, .022), linen, .010, loc=(-.52 + .004 * i, 1.72, .016 + .023 * i), rot=(0, 0, .10 + .02 * i))) for i in range(4)]
-    # the paper of the boycott: skin, lines of ink that say nothing, held by two pegs
+    # the paper of the boycott: worms ate all of it but its first words, "In Your name, O God" (set in code: words.png); the other lines are only stains and holes
     def ink(n, l, p):
         a = np.full((900, 660, 3), (224, 200, 152), np.float32); yy, xx = np.mgrid[:900, :660]; a *= (.80 + .34 * noise(xx / 160., yy / 160., 7, 6))[..., None]; r = np.random.default_rng(5)
         for j in range(17):
@@ -51,6 +51,9 @@ def build(bpy, ctx):
                 if r.random() < .5: a[int(y0 - 17):int(y0 - 12), x - w // 2:x - w // 2 + 5] = (46, 32, 22)
                 if r.random() < .3: a[int(y0 - 20):int(y0 + 2), x - 4:x] = (46, 32, 22)
                 x -= w + int(r.uniform(7, 22))
+        import cv2
+        base = np.full_like(a, 0); base[:] = (224, 200, 152); base *= (.80 + .34 * noise(xx / 160., yy / 160., 7, 6))[..., None]; a = base * .78 + cv2.GaussianBlur(a, (0, 0), 4.) * .22; hole = noise(xx / 46. + 3, yy / 46., 19, 5) - .16 * np.clip(yy / 900. - .25, 0, .75) * 2.2; k = np.clip((.37 - hole) / .022, 0, 1) * (yy > 285); a = a * (1 - .62 * np.clip((.42 - hole) / .05, 0, 1) * (yy > 285))[..., None]; a = a * (1 - k)[..., None] + np.array((26, 17, 10)) * k[..., None]
+        w_ = cv2.imread(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words.png'), -1); al = (w_[..., 3:].astype(np.float32) / 255) * (.72 + .5 * noise(xx[:220] / 9., yy[:220] / 9., 23, 4))[..., None].clip(0, 1); a[60:280] = a[60:280] * (1 - al) + np.array((40, 26, 16)) * al
         c = n.new('ShaderNodeTexCoord'); m = n.new('ShaderNodeMapping'); m.inputs['Scale'].default_value = (1 / .44, 1 / .60, 1); m.inputs['Location'].default_value = (.5, .5, 0); l.new(c.outputs['Object'], m.inputs[0]); t = n.new('ShaderNodeTexImage'); t.image = K.image(np.clip(a, 0, 255).astype(np.uint8), 'skin'); l.new(m.outputs[0], t.inputs[0]); l.new(t.outputs[0], p.inputs['Base Color'])
     xx, yy = np.meshgrid(np.linspace(-.22, .22, 90), np.linspace(-.30, .30, 120)); ed = .012 * (noise(xx * 0 + np.sign(xx) * 2 + 4, yy * 14, 33, 4) - .5) * np.clip(np.abs(xx) / .22, 0, 1) ** 6; zz = .012 + .05 * np.clip(-yy / .30, 0, 1) ** 3 + .014 * np.sin(xx * 9 + 1) * np.clip(.35 - yy, 0, 1) + .03 * np.clip(np.abs(xx) / .22, 0, 1) ** 5 * np.clip(.1 - yy, 0, 1); g('hang', K.grid('skin', xx + ed * 2, yy, zz, K.mat('skinm', '#e0c898', .85, tex=ink, Subsurface_Weight=.1), loc=(1.94, .5, 1.5), rot=(math.pi / 2, 0, -math.pi / 2)), *[K.lathe('peg', [(0, 0), (.007, 0), (.009, .03), (.013, .034), (.010, .045), (0, .047)], dark, 20, loc=(1.95, .5 + s, 1.775), rot=(0, -math.pi / 2, 0)) for s in (-.17, .17)])
     # the empty pot, dry leaves

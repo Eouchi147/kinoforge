@@ -1,5 +1,5 @@
 # Real 3D scenes for the Noor series (Blender, Cycles on free CPU runners). Lives on its branch only.
-# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}. Finished films are committed to social/noor-3d/done/.
+# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}. "from": seconds, when only the end of a finished film is made again. Finished films are committed to social/noor-3d/done/.
 name: noor-3d
 on:
   push:
@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - id: m
         run: |
-          echo "m=$(jq -c '[.scenes | to_entries[] as $e | ($e.value.secs * 24 | ceil) as $n | range($e.value.shards) as $s | {f: $e.key, s: $s, w: $e.value.w, h: $e.value.h, a: ($n * $s / $e.value.shards | floor), b: ($n * ($s + 1) / $e.value.shards | floor)}]' social/noor-3d/go.json)" >> "$GITHUB_OUTPUT"
+          echo "m=$(jq -c '[.scenes | to_entries[] as $e | ($e.value.secs * 24 | ceil) as $n | (($e.value.from // 0) * 24 | floor) as $o | range($e.value.shards) as $s | {f: $e.key, s: $s, w: $e.value.w, h: $e.value.h, a: ($o + ($n - $o) * $s / $e.value.shards | floor), b: ($o + ($n - $o) * ($s + 1) / $e.value.shards | floor)}]' social/noor-3d/go.json)" >> "$GITHUB_OUTPUT"
   frames:
     needs: plan
     runs-on: ubuntu-24.04
@@ -42,6 +42,8 @@ jobs:
           mkdir -p social/noor-3d/done
           for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do
             python3 social/noor-sound/mix.py social/noor-sound/plans/$f.json $(jq .scenes[\"$f\"].secs social/noor-3d/go.json) parts/$f.wav; ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt
+            o=$(jq ".scenes[\"$f\"].from // 0" social/noor-3d/go.json)
+            if [ "$o" != 0 ]; then ffmpeg -nostdin -y -v error -i social/noor-3d/done/$f.mp4 -frames:v $(jq -n "$o * 24 | floor") -an -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p -color_range tv first.mp4; (echo "file '$PWD/first.mp4'"; cat l.txt) > m.txt; mv m.txt l.txt; fi
             ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -i parts/$f.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart social/noor-3d/done/$f.mp4
           done
           git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
