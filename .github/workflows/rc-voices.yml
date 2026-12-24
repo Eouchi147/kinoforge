@@ -20,29 +20,24 @@ jobs:
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/busier-stories/rc/jobs/ | tail -1)
           echo "ids=$(python3 -c "import json,sys;print(json.dumps(json.load(open(sys.argv[1]))))" "$f")" >> "$GITHUB_OUTPUT"
   voice:
+    # four runners share the whole list (the runner queue is shared with other projects); see social/busier-stories/rc/shard.py
     needs: plan
     if: needs.plan.outputs.ids != '[]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
-    strategy: { fail-fast: false, max-parallel: 4, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
-    env: { ID: '${{ matrix.id }}' }
+    timeout-minutes: 150
+    strategy: { fail-fast: false, matrix: { s: [0, 1, 2, 3] } }
     steps:
       - uses: actions/checkout@v4
       - run: bash social/busier-stories/rc/apt.sh ffmpeg
-      - name: voice the takes, again after a pause when one fails
-        env: { OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}' }
+      - name: voice the takes that are missing
+        env: { OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}', IDS: '${{ needs.plan.outputs.ids }}' }
         run: |
-          for k in 1 2 3 4; do
-            python3 social/busier-stories/lib/audition.py "social/busier-stories/rc/$ID.json" out 2>&1 | tee log.txt
-            grep -q '^FAIL' log.txt || break; sleep $((k * 25))
-          done
+          printf '%s' "$IDS" > /tmp/ids.json
+          python3 social/busier-stories/rc/shard.py /tmp/ids.json out ${{ matrix.s }} 4
       # the release rc-voices is full (1,000 files is GitHub's maximum): this branch keeps its takes in the branch itself, social/busier-stories/rc/takes/
-      - run: |
-          shopt -s nullglob; cd out
-          for f in *.wav *.mp3; do case "$f" in *.wav) ffmpeg -v error -i "$f" -ac 1 -b:a 112k "${ID}__${f%.wav}.mp3";; *) mv "$f" "${ID}__$f";; esac; done
-          F=("${ID}__"*); [ ${#F[@]} -gt 0 ] || { echo '::error::no takes'; exit 1; }
       - uses: actions/upload-artifact@v4
-        with: { name: 'takes-${{ matrix.id }}', path: 'out/${{ matrix.id }}__*', compression-level: 0, retention-days: 30 }
+        if: always()
+        with: { name: 'takes-${{ matrix.s }}', path: 'out/*__*', compression-level: 0, retention-days: 30, if-no-files-found: ignore }
   keep:
     needs: [plan, voice]
     if: always() && needs.plan.outputs.ids != '[]'
