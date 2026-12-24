@@ -1,7 +1,7 @@
 // The words of a long film as clear pictures with nothing behind them, one per line, chapter and verse line. words.mjs film-cave out [only,these,numbers]
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const { chromium } = createRequire(import.meta.url)('playwright');
-const H = path.dirname(fileURLToPath(import.meta.url)), [film, out, only] = process.argv.slice(2), F = JSON.parse(fs.readFileSync(`${H}/${film}.film.json`)), V = JSON.parse(fs.readFileSync(`${H}/verses-long.json`)), T = { 'film-cave': ['The Cave', 'الغار'] }[film];
+const H = path.dirname(fileURLToPath(import.meta.url)), [film, out, only] = process.argv.slice(2), F = JSON.parse(fs.readFileSync(`${H}/${film}.film.json`)), V = JSON.parse(fs.readFileSync(`${H}/verses-long.json`)), T = { 'film-cave': ['The Cave', 'الغار'], 'film-road': ['The Road', 'الطريق'] }[film];
 fs.mkdirSync(out, { recursive: true });
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;'), ayahEnd = n => ` <i>\u06DD${String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d])}</i>`;
 const SHOW = { 'Remember her name.': 'Remember her name. Khadijah.' }; // names an English voice should not try to say are only on screen

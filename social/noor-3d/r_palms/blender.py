@@ -7,11 +7,11 @@ from heavens import *
 from drape import drape
 SETTINGS = {'samples': 56, 'look': 'AgX - Medium High Contrast', 'exposure': .5, 'max_bounces': 5}; EACH = 10.; GY = 3000.
 def V(on, sky, a, b, lens=(30, 32), hz=(50, 900, '#cdbb9d', .88), **k): return dict(on=on, sky=sky, a=a, b=b, lens=lens, hz=hz, k=k)
-NOON = dict(toward=(.5, -.6), sun=6.5, height=1.3, sunc='#fff2da', soft=.01); LATE = dict(toward=(-.9, -.35), sun=5.5, height=.30, sunc='#ffb06a'); DUSKH = (50, 900, '#586d86', .9)
+NOON = dict(toward=(.5, -.6), sun=6.5, height=1.3, sunc='#fff2da', soft=.01); LATE = dict(toward=(-.9, -.35), sun=5.5, height=.30, sunc='#ffc894'); DUSKH = (50, 900, '#586d86', .9)
 SHOTS = [
  # the garden
  V('garden', 'gold', ((-3.6, -5.4, 1.6), (.4, .2, .9)), ((-1.6, -3.9, 1.45), (.5, .2, .8)), (32, 36), toward=(-.8, -.7), sun=5.5, height=.62, sunc='#ffd9a4'),
- V('garden', 'gold', ((-1.9, -2.3, .75), (.5, .1, .35)), ((-.7, -2.5, .65), (1.0, .1, .35)), (34, 38), DUSKH, toward=(-.95, -.35), sun=4.5, height=.24, sunc='#ff9f5c'),
+ V('garden', 'gold', ((-1.9, -2.3, .75), (.5, .1, .35)), ((-.7, -2.5, .65), (1.0, .1, .35)), (34, 38), DUSKH, toward=(-.95, -.35), sun=5, height=.30, sunc='#ffc08a'),
  V('garden', 'gold', ((.3, -1.5, .9), (.6, .1, 1.5)), ((.5, -1.1, 1.05), (.8, .5, 2.7)), (34, 34), toward=(.35, .9), sun=6, height=.75, sunc='#ffe2b0'),
  V('garden grapes', 'gold', ((.0, -1.75, .62), (.42, -.75, .10)), ((.28, -1.38, .42), (.42, -.75, .09)), (42, 48), **LATE),
  V('garden grapes', 'gold', ((1.35, -1.35, .52), (.42, -.75, .09)), ((1.02, -1.28, .40), (.42, -.75, .09)), (44, 52), **LATE),
@@ -136,7 +136,7 @@ def build(bpy, ctx):
         while x < 6: w = rng.uniform(.26, .56); o = g('garden', K.add('fs', IC[int(rng.integers(10))], loc=(x + w / 2, GY + .32 + rng.normal(0, .02), z + h / 2), rot=(rng.choice([0, math.pi]), 0, rng.normal(0, .04)))); o.scale = (w * 1.1, .52, h * 1.14); x += w
         z += h * .96
     g('garden', K.box('core', (11.6, .30, z - .1), dark, 0, loc=(.2, GY + .36, z / 2 - .06)))
-    vl, vf = [], []; vm = K.mat('vine', '#6d8c36', .6, haze=hz, Subsurface_Weight=.12, Subsurface_Radius=(.03, .05, .01)); mats.append(vm); lf = K.D.meshes.new('vl'); ang = np.linspace(0, 2 * math.pi, 26, endpoint=False); rad = .075 * (1 + .30 * np.cos(5 * ang) + .10 * np.cos(10 * ang)) * (1 - .28 * np.exp(-((ang - math.pi) / .28) ** 2)); lv = [(0, 0, 0)] + [(q * math.cos(a) + .03, q * math.sin(a), -.9 * q * q * 3 + .012 * math.cos(5 * a)) for a, q in zip(ang, rad)]; lf.from_pydata(lv, [], [(0, i + 1, (i + 1) % 26 + 1) for i in range(26)]); lf.materials.append(vm); lf.update(); vb = K.mat('bark', '#5b4330', .95, bump=(30, .7, .008))
+    vl, vf = [], []; vm = K.mat('vine', '#6d8c36', .6, haze=hz, Subsurface_Weight=.12, Subsurface_Radius=(.03, .05, .01)); mats.append(vm); lf = K.D.meshes.new('vl'); ang = np.linspace(0, 2 * math.pi, 48, endpoint=False); rad = .075 * (1 + .14 * np.abs(np.cos(2.5 * ang)) ** .7 + .045 * np.cos(15 * ang) + .02 * np.cos(24 * ang)) * (1 - .55 * np.exp(-((ang - math.pi) / .28) ** 2)); lv = [(0, 0, 0)] + [(q * math.cos(a) + .03, q * math.sin(a), -.9 * q * q * 3 + .012 * math.cos(5 * a)) for a, q in zip(ang, rad)]; lf.from_pydata(lv, [], [(0, i + 1, (i + 1) % 48 + 1) for i in range(48)]); lf.materials.append(vm); lf.update(); vb = K.mat('bark', '#5b4330', .95, bump=(30, .7, .008))
     def tube(name, pts, r, m): c = K.D.curves.new(name, 'CURVE'); c.dimensions = '3D'; c.bevel_depth = r; c.bevel_resolution = 4; sp = c.splines.new('POLY'); sp.points.add(len(pts) - 1); [setattr(sp.points[i], 'co', (*p, 1)) for i, p in enumerate(pts)]; c.materials.append(m); o = K.D.objects.new(name, c); K.C.objects.link(o); return o
     for i in range(26):  # stems over the wall and along a frame above it
         x0 = rng.uniform(-5, 5.5); t = np.linspace(0, 1, 60); side = rng.normal(0, .9); front = i % 3 != 0; px = x0 + side * t + .09 * np.sin(11 * t + i); py = GY + .32 - (.42 * np.clip(t * 2.2, 0, 1) if front else -.35) - .03 * np.sin(7 * t); pz = (z + .12 + .25 * np.sin(math.pi * np.clip(t * 2.2, 0, 1)) - 1.35 * np.clip(t - .25, 0, 1) ** 1.1 * rng.uniform(.4, 1.1)) if front else z + .1 + 1.5 * t ** .8; g('garden', tube('stem', list(zip(px, py, pz)), .010, vb))
