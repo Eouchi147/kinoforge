@@ -111,7 +111,7 @@ def build(bpy, ctx):
         S['horse'].append((e, lg, hx, hy, i))
     S['dust'] = []; dm = K.mat('puff', '#f1e2bf', 1, Sheen_Weight=.6)
     for i in range(12): a, q = r.uniform(0, 6.28), r.uniform(.5, 1); S['dust'].append((merge('puff', wool((0, 0, 0), (.09, .09, .08), 160, .06, 90 + i), dm), a, q))
-    K.sun((-.62, .75, -.72), 3.4, '#ffe0ac', .06); K.area((-9, -8, 9), (-1, 1, 0), 7, 420, '#fff1d8'); K.area((9, -6, 6), (0, 1, 1), 6, 160, '#cfe3e6'); [setattr(o, 'visible_camera', False) for o in K.D.objects if o.type == 'LIGHT']; S['cam'] = K.cam(30, 2.2); return S
+    K.sun((-.62, .75, -.72), 3.4, '#ffe0ac', .06); K.area((-9, -8, 9), (-1, 1, 0), 7, 420, '#fff1d8'); K.area((9, -6, 6), (0, 1, 1), 6, 160, '#cfe3e6'); [setattr(o, 'visible_camera', False) for o in K.D.objects if o.type == 'LIGHT']; S['cam'] = K.cam(30, 2.2); S.update(merge=merge, wool=wool, tube=tube, felt=felt, paper=paper, F=F, bez=bez, fuzz=fuzz, bead=bead, wood=wood); return S
 def shake(t): return sum(math.exp(-(t - b) * 5.5) * (1 if t >= b else 0) * min(1.6, .55 + .12 * i) for i, b in enumerate(BOOM))
 def route(pts, s):  # a point s units along a line, and its heading
     for a, b in zip(pts, pts[1:]):

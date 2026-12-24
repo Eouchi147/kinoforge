@@ -8,3 +8,4 @@
 - `jobs/24-shorts-one.json`, `asked-pork-f04`: "stolen" becomes "forbidden", twice (Sahih Muslim 1015 says unlawful, not stolen).
 - `jobs/24-shorts-one.json`, `asked-hair-f04`: "One day, a young man could not stop staring at a woman. He was riding behind the Prophet, peace be upon him. Did the Prophet tell the woman to go home? No. He turned, took the young man by the chin, and turned his face away." (Sahih al-Bukhari 6228: the young man rode behind, not in front.)
 - Already changed in `jobs/23-kalima.json` (24 Dec), because the AI voice must never say Qur'an words; a real reciter reads them instead: `kalima-hamd-f05`, `kalima-rahma-f03`, `kalima-subhan-f05`, `kalima-tawba-f05`.
+- `jobs/26-three-looks.json`: add one line before pushing it, `["d", "lantern-ant-20"]` = "This is how the Qur'an tells it." (said at `intro` in `noor-3d/lantern2/time.json`, must stay under 2.5 seconds; a real reciter follows).
