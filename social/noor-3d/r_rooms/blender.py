@@ -10,7 +10,7 @@ SHOTS = [
  # the year of sadness
  V('lampa lampb', LOW, ((-.75, -1.1, .72), (.1, .75, .16)), ((-.45, -.75, .6), (.1, .75, .15)), (36, 38)),                              # two lamps
  V('lampa! lampb', LOW, ((-.45, -.75, .6), (.1, .75, .15)), ((-.05, -.5, .5), (.2, .75, .14)), (38, 42)),                                # the first goes out
- V('cloak lampb', LOW, ((-1.05, -.35, .62), (-.25, .9, .14)), ((-.65, -.45, .55), (-.2, .9, .14)), (36, 40)),                            # the folded cloak
+ V('cloak lampb', dict(LOW, sun=1.7, sunc=C_, sky=LOW['sky'] * 5), ((.06, -.58, .84), (.02, .86, .14)), ((.0, -.40, .74), (-.02, .87, .13)), (29, 31), door=1.5),                            # the folded cloak
  V('lampb! two2', LOW, ((.10, -.45, .52), (.26, .55, .09)), ((.16, -.22, .42), (.28, .57, .08)), (38, 41)),                               # the second goes out
  V('', dict(DAY, sun=14), ((.75, -1.3, 1.2), (-.7, .9, .4)), ((.45, -.9, 1.1), (-.6, .7, .3)), (30, 32), door=1.5),                       # joy: the light of the door runs over the floor
  V('water folded', DAY, ((-.05, .85, .52), (-.92, 1.75, .06)), ((-.35, 1.05, .42), (-.92, 1.75, .05)), (38, 42), door=1.45),              # clean water, a folded cloth

@@ -26,7 +26,7 @@ SHOTS = [
  V('', 'night', ((-40, 21, 1.4), (-46.4, 31, 3.0)), ((-43, 20.4, 1.4), (-46.2, 31, 3.3)), (30, 31), NGT, moon=5, moonto=(-.3, .8, -.55), milky=MW, wet=1),
  V('', 'night', ((-47.4, 27.9, .9), (-45.6, 30.4, 5.2)), ((-47.0, 28.2, 1.0), (-45.4, 30.4, 5.8)), (24, 25), NGT, moon=5, moonto=(.5, .5, -.65), milky=MW, wet=1),
  V('fallen', 'night', ((-44.2, 26.6, 1.0), (-45.2, 28.9, .06)), ((-44.7, 27.2, .78), (-45.2, 28.9, .06)), (36, 40), NGT, moon=5.6, moonto=(.5, .7, -.50), wet=1),                      # 15 the cloak
- V('folded', 'night', ((-46.6, 26.7, .85), (-45.0, 28.9, .28)), ((-45.9, 27.0, .75), (-45.0, 28.9, .28)), (38, 42), NGT, moon=5.6, moonto=(.5, .7, -.50), wet=1),
+ V('folded', 'night', ((-46.6, 26.7, .85), (-45.0, 28.9, .08)), ((-45.9, 27.0, .75), (-45.0, 28.9, .08)), (38, 42), NGT, moon=5.6, moonto=(.5, .7, -.50), wet=1),
  V('', 'line', ((-49, 19.6, 1.5), (-46, 31, 2.8)), ((-51, 14.2, 1.7), (-46, 31, 3.0)), (32, 30), DSK, toward=(.12, 1), sun=1.4, height=.05, moon=1.2, moonto=(.5, .5, -.5), power=1.7, wet=.7),         # 17 first line of light
  V('', 'dawn', ((-160, -420, 330), (20, 60, 0)), ((-90, -400, 300), (20, 60, 0)), (30, 32), (300, 2600, '#c6ac9c', .85), toward=(.9, .35), sun=5, height=.16, wet=.5),                      # 18 from a great height
  V('drawn', 'dawn', ((90, -24, 1.5), (91.5, 10, .2)), ((90.4, -14, 1.3), (91.6, 24, .4)), (28, 31), DWN, toward=(.95, .2), sun=5.5, height=.15, sunc='#ffc48c'),                           # 19 one straight line
@@ -87,7 +87,7 @@ def build(bpy, ctx):
     def saddle(k, x, y, a):  # a pack saddle: two bows of wood, a pad, straps
         z = f(x, y); e = g(k, K.empty('sd', (x, y, z))); e.rotation_euler = (0, 0, a); u, v = np.meshgrid(np.linspace(-1, 1, 50), np.linspace(-1, 1, 50)); pad = g(k, K.grid('pad', u * .42, np.sin(v * 1.35) * .36, .34 * np.cos(v * 1.35) + .045 * np.cos(u * 3) + .012 * noise(u * 4, v * 4, 5, 4), wool[1], par=e)); m = pad.modifiers.new('t', 'SOLIDIFY'); m.thickness = .05
         for q in (-.27, .27):
-            for s in (-1, 1): g(k, K.box('bow', (.045, .04, .62), wood, .012, loc=(q, s * .13, .30), rot=(s * -.48, 0, 0), par=e))
+            for s in (-1, 1): g(k, K.box('bow', (.045, .04, .62), wood, .012, loc=(q, s * .13, .30), rot=(s * .48, 0, 0), par=e))
         for s in (-1, 1): g(k, K.box('bar', (.74, .05, .05), wood, .012, loc=(0, s * .19, .22), par=e))
         return e
     for k in ('fire', 'embers'): G[k] += [o for q in ((39.7, -28.9, .8), (36.4, -28.6, 2.2), (39.5, -31.6, -.7)) for o in (lambda e: [e, *e.children])(saddle('tmp', *q))]
@@ -104,13 +104,12 @@ def build(bpy, ctx):
     px, py = np.meshgrid(np.linspace(-1.6, 1.6, 900), np.linspace(-1.4, 2.6, 1000)); pz = .035 * (noise(px / .7, py / .7, 31, 4) - .5) + .012 * noise(px / .12, py / .12, 32, 5); zz = f(58, -30); patch = g('drops', K.grid('patch', px, py, pz, ground(K, 'wsand', [('coast_sand_05', .9)], '#8f7a60', None), loc=(58, -30, zz + .05))); pool = K.mat('pool', '#1a2026', .02, Specular_IOR_Level=.6, Transmission_Weight=.6); wx, wy = np.meshgrid(np.linspace(-1.6, 1.6, 520), np.linspace(-1.4, 2.6, 640)); pw = g('drops', K.grid('water', wx, wy, wx * 0, pool, loc=(58, -30, zz + .05 + .0035))); dr = K.mat('drop', '#cfe0ee', .05, emit=.55); R = [dict(x=rng.uniform(-1.1, 1.1), y=rng.uniform(-1.1, 2.2), p=rng.uniform(0, 1), T=rng.uniform(.55, .95)) for i in range(150)]
     for q in R:
         q['s'] = g('drops', K.lathe('ln', [(0, -.09), (.0011, -.06), (.0011, .06), (0, .09)], dr, 6)); q['c'] = [g('drops', K.lathe('cr', [(0, -.0028), (.0028, 0), (0, .0028)], dr, 6)) for i in range(6)]
-    # his cloak on the ground, then folded on a stone
+    # his cloak on the ground, then folded, both on the sand under the tree
     from drape import drape
     cl = tile(K, 'cloak', 'rough_linen', .45, '#3f5a42', rough=.95, bump=1.2)
     zc = f(-45.2, 28.9); cx, cy = np.meshgrid(np.linspace(-.62, .62, 260), np.linspace(-.44, .44, 190)); rg = noise(cx * 1.6 + cy * .7, cy * 5.5 - cx * 1.2, 43, 3)  # it lies flat and thin, with a few soft creases: a heap would read as somebody under it
-    fz = np.vectorize(f)(-45.2 + cx, 28.9 + cy); o = g('fallen', K.grid('cl', cx * (1 + .04 * np.sin(cy * 9)) + .015 * noise(cx * 3, cy * 3, 44, 3), cy * (1 + .05 * np.sin(cx * 7 + 1)), fz - zc + .012 + .055 * np.clip(rg - .52, 0, 1) + .004 * noise(cx * 14, cy * 14, 45, 3), cl, loc=(-45.2, 28.9, zc), rot=(0, 0, .3))); m = o.modifiers.new('t', 'SOLIDIFY'); m.thickness = .008; m.offset = 1
-    sp = importlib.util.spec_from_file_location('housefold', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'house', 'blender.py')); HF = importlib.util.module_from_spec(sp); sp.loader.exec_module(HF); HF.fold(K, lambda k, o, r: (K.D.objects.remove(r), g('folded', o), setattr(o, 'location', (-45.0, 28.9, zc + .27)), setattr(o, 'rotation_euler', (0, 0, .25))), cl)
-    m = RK[0]; s = 1.0 / max(m['size']); o = g('folded', K.add('st', m, loc=(-45.0, 28.9, zc - .1), rot=(0, 0, 1))); o.scale = (s, s, s * .7)
+    fz = fn(-45.2 + cx, 28.9 + cy); o = g('fallen', K.grid('cl', cx * (1 + .04 * np.sin(cy * 9)) + .015 * noise(cx * 3, cy * 3, 44, 3), cy * (1 + .05 * np.sin(cx * 7 + 1)), fz - zc + .012 + .055 * np.clip(rg - .52, 0, 1) + .004 * noise(cx * 14, cy * 14, 45, 3), cl, loc=(-45.2, 28.9, zc), rot=(0, 0, .3))); m = o.modifiers.new('t', 'SOLIDIFY'); m.thickness = .008; m.offset = 1
+    sp = importlib.util.spec_from_file_location('housefold', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'house', 'blender.py')); HF = importlib.util.module_from_spec(sp); sp.loader.exec_module(HF); HF.fold(K, lambda k, o, r: (K.D.objects.remove(r), g('folded', o), setattr(o, 'location', (-45.0, 28.9, f(-45.0, 28.9) - .004)), setattr(o, 'rotation_euler', (0, 0, .25))), cl)
     # a long straight line, drawn with a stick
     lx, ly = np.meshgrid(np.arange(-1.1, 1.1, .012), np.concatenate([np.arange(-26, 6, .035), np.arange(6, 60, .12)])); wob = .05 * (noise(ly / 9, ly * 0, 41, 3) - .5); d = lx - wob; z = fn(lx + 91.2, ly) + .015 - .045 * np.exp(-(d / .045) ** 4) + .026 * (np.exp(-((d - .085) / .032) ** 2) + np.exp(-((d + .085) / .032) ** 2)) * (.5 + noise(lx * 9, ly * 9, 42, 4)); ed_ = np.clip((1.1 - np.abs(lx)) / .4, 0, 1); g('drawn', K.grid('drawn', lx, ly, z - .02 * (1 - ed_), sand, loc=(91.2, 0, 0)))
     # three swords standing in the sand, plain, with small guards

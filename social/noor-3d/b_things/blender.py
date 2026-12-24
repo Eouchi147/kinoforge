@@ -104,7 +104,7 @@ def build(bpy, ctx):
     floor('saddle', sand); rock('saddle', 0, .1, 1.05, .27, .4, .55); peb('saddle', 90, 2.2, clear=.5); e = g('saddle', K.empty('sd', at('saddle', 0, .1, .075))); e.rotation_euler = (0, 0, .35); u, v = np.meshgrid(np.linspace(-1, 1, 110), np.linspace(-1, 1, 90))
     for j, (m, k1, k2, lift) in enumerate(((wool, .46, .40, 0), (redw, .40, .36, .03))): o = g('saddle', K.grid('pad', u * k1 + .01 * np.sin(v * 7), np.sin(v * 1.45) * k2, k2 * .95 * np.cos(v * 1.45) - .10 + lift + .03 * np.cos(u * 3) + .014 * noise(u * 4 + j, v * 4, 5, 4), m, par=e)); o.modifiers.new('t', 'SOLIDIFY').thickness = .035
     for q in (-.25, .25):
-        for s in (-1, 1): g('saddle', K.box('bow', (.048, .045, .56), wood, .014, loc=(q, s * .12, .36), rot=(s * -.46, 0, 0), par=e))
+        for s in (-1, 1): g('saddle', K.box('bow', (.048, .045, .56), wood, .014, loc=(q, s * .12, .36), rot=(s * .46, 0, 0), par=e))
         g('saddle', *[K.lathe('tie', [(.030 + .007 * math.cos(a), .007 * math.sin(a)) for a in np.linspace(0, 6.283, 12)], lea, 30, loc=(q, 0, .575 + .012 * i), rot=(0, .15 * i, 0), par=e) for i in range(3)])
     for s in (-1, 1): g('saddle', K.box('bar', (.70, .05, .045), wood, .014, loc=(0, s * .205, .265), par=e))
     twist('saddle', [(-.36, P['saddle'] - .20, .295), (-.44, P['saddle'] - .34, .13), (-.40, P['saddle'] - .46, .03), (-.15, P['saddle'] - .58, .022), (.18, P['saddle'] - .50, .022), (.36, P['saddle'] - .60, .022)], .011, rope)
