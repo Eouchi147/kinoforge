@@ -1,0 +1,379 @@
+{
+"film": "made-map",
+"fps": 24,
+"frames": 2244,
+"fade": 10,
+"shots": [
+{
+"line": "Something is wrong",
+"set": "map",
+"scene": "silver",
+"shot": 0,
+"at": 0.0,
+"pos": 300,
+"first": 0,
+"frames": 126
+},
+{
+"line": "Africa",
+"set": "map",
+"scene": "silver",
+"shot": 1,
+"at": 5.047826086956522,
+"pos": 300,
+"first": 116,
+"frames": 78
+},
+{
+"line": "It is not wrong",
+"set": "map",
+"scene": "silver",
+"shot": 2,
+"at": 7.891739130434782,
+"pos": 300,
+"first": 184,
+"frames": 184
+},
+{
+"line": "And for three",
+"set": "map",
+"scene": "silver",
+"shot": 0,
+"at": 15.113478260869565,
+"pos": 300,
+"first": 358,
+"frames": 191
+},
+{
+"line": "Sicily",
+"set": "isle",
+"scene": "silver",
+"shot": 3,
+"at": 22.655217391304348,
+"pos": 300,
+"first": 539,
+"frames": 112
+},
+{
+"line": "A Christian king",
+"set": "hall",
+"scene": "r_hall",
+"shot": 3,
+"at": 26.918260869565216,
+"pos": 300,
+"first": 641,
+"frames": 191
+},
+{
+"line": "So he invites",
+"set": "steps",
+"scene": "b_caravan",
+"shot": 4,
+"at": 34.46,
+"pos": 300,
+"first": 822,
+"frames": 131
+},
+{
+"line": "Every ship",
+"set": "boats",
+"scene": "r_shore",
+"shot": 1,
+"at": 39.50782608695653,
+"pos": 300,
+"first": 943,
+"frames": 92
+},
+{
+"line": "How many days",
+"set": "road",
+"scene": "desert",
+"shot": 6,
+"at": 42.90130434782609,
+"pos": 300,
+"first": 1025,
+"frames": 81
+},
+{
+"line": "Where does the river",
+"set": "river",
+"scene": "silver",
+"shot": 4,
+"at": 45.86000000000001,
+"pos": 300,
+"first": 1096,
+"frames": 78
+},
+{
+"line": "If two",
+"set": "desk",
+"scene": "silver",
+"shot": 5,
+"at": 48.703913043478266,
+"pos": 300,
+"first": 1164,
+"frames": 241
+},
+{
+"line": "Then he drew",
+"set": "disc",
+"scene": "silver",
+"shot": 6,
+"at": 58.33478260869566,
+"pos": 300,
+"first": 1395,
+"frames": 133
+},
+{
+"line": "Mountains.",
+"set": "disc",
+"scene": "silver",
+"shot": 7,
+"at": 63.467391304347835,
+"pos": 300,
+"first": 1518,
+"frames": 92
+},
+{
+"line": "And the same map",
+"set": "seventy",
+"scene": "silver",
+"shot": 8,
+"at": 66.8608695652174,
+"pos": 300,
+"first": 1600,
+"frames": 130
+},
+{
+"line": "The silver was",
+"set": "gone",
+"scene": "silver",
+"shot": 9,
+"at": 71.87869565217392,
+"pos": 300,
+"first": 1720,
+"frames": 81
+},
+{
+"line": "But the book",
+"set": "book",
+"scene": "silver",
+"shot": 10,
+"at": 74.83739130434783,
+"pos": 300,
+"first": 1791,
+"frames": 68
+},
+{
+"line": "A Muslim and",
+"set": "map",
+"scene": "silver",
+"shot": 11,
+"at": 77.24652173913043,
+"pos": 300,
+"first": 1849,
+"frames": 233
+},
+{
+"line": "Now turn",
+"set": "phone",
+"scene": "silver",
+"shot": 12,
+"at": 86.52739130434782,
+"pos": 300,
+"first": 2072,
+"frames": 172
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Something is wrong with this map.",
+"sub": "هناك شيء غريب في هذه الخريطة.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Look for a moment.",
+"sub": "انظر قليلًا.",
+"at": 2.959,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Africa is at the top.",
+"sub": "أفريقيا في الأعلى.",
+"at": 5.048,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "It is not wrong.",
+"sub": "ليست خاطئة.",
+"at": 7.892,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "It was made by a man who put the south up.",
+"sub": "صنعها رجل جعل الجنوب في الأعلى.",
+"at": 9.981,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And for three hundred years,",
+"sub": "وعلى مدى ثلاثمئة عام،",
+"at": 15.113,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "it was one of the best maps of the world.",
+"sub": "كانت من أفضل خرائط العالم.",
+"at": 17.637,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Sicily, an island in the middle of the sea.",
+"sub": "صقلية، جزيرة في وسط البحر.",
+"at": 22.655,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A Christian king wants to know one thing.",
+"sub": "ملك نصراني يريد أن يعرف شيئًا واحدًا.",
+"at": 26.918,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "What does the world really look like?",
+"sub": "كيف يبدو العالم حقًّا؟",
+"at": 30.747,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So he invites a Muslim traveller.",
+"sub": "فدعا رحّالة مسلمًا.",
+"at": 34.46,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And they start asking.",
+"sub": "وبدآ يسألان.",
+"at": 37.419,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Every ship that comes in. Every merchant.",
+"sub": "كل سفينة تصل، وكل تاجر.",
+"at": 39.508,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "How many days did you walk?",
+"sub": "كم يومًا مشيت؟",
+"at": 42.901,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Where does the river turn?",
+"sub": "وأين ينعطف النهر؟",
+"at": 45.86,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "If two travellers agreed, they wrote it down.",
+"sub": "فإن اتّفق المسافرون، كتبا ما قالوا.",
+"at": 48.704,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "If they did not, they asked again.",
+"sub": "وإن اختلفوا، سألا من جديد.",
+"at": 52.532,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It took fifteen years.",
+"sub": "استغرق ذلك خمسة عشر عامًا.",
+"at": 55.926,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Then he drew the world on a great disc of silver.",
+"sub": "ثم رسم العالم على قرص كبير من الفضة.",
+"at": 58.335,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Mountains. Rivers. Cities, from Spain to China.",
+"sub": "جبال، وأنهار، ومدن، من الأندلس إلى الصين.",
+"at": 63.467,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And the same map in a book, in seventy sheets.",
+"sub": "والخريطة نفسها في كتاب، في سبعين ورقة.",
+"at": 66.861,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The silver was stolen, and melted.",
+"sub": "ثم نُهبت الفضة وصُهرت.",
+"at": 71.879,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But the book stayed.",
+"sub": "لكن الكتاب بقي.",
+"at": 74.837,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "A Muslim and a Christian, one table, one map.",
+"sub": "مسلم ونصراني، وطاولة واحدة، وخريطة واحدة.",
+"at": 77.247,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And no line on it that says: them, and us.",
+"sub": "وليس عليها خطّ يقول: هم، ونحن.",
+"at": 81.51,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Now turn your phone upside down.",
+"sub": "والآن اقلب هاتفك.",
+"at": 86.527,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Who said north was up?",
+"sub": "من قال إن الشمال في الأعلى؟",
+"at": 89.486,
+"secs": 2.524
+}
+]
+}

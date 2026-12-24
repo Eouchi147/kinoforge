@@ -1,0 +1,78 @@
+"""The map with the south at the top: on a sheet, on a great disc of silver, in seventy sheets, on a phone turned over. For The map that was upside down. The map is drawn in draw.py. No person; metres."""
+import importlib.util, math, os, sys
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..'))
+from kit3d import *
+sp_ = importlib.util.spec_from_file_location('mapdraw', HERE + '/draw.py'); MD = importlib.util.module_from_spec(sp_); sp_.loader.exec_module(MD)
+SETTINGS = {'samples': 80, 'look': 'AgX - Medium High Contrast', 'exposure': .7, 'max_bounces': 7}; EACH = 10.; R = .46
+def m2(lon, lat, r=R): x, y = MD.place(lon, lat); return x * r, -y * r
+def V(on, a, b, lens=(36, 40), stop=6.3, **k): return dict(on=on.split(), a=a, b=b, lens=lens, stop=stop, k=k)
+def low(lon, lat, h0, h1, d0, d1): x, y = m2(lon, lat); return ((x - .10, y - d0, h0), (x, y + .07, .0)), ((x - .02, y - d1, h1), (x, y + .06, .0))
+def over(lon, lat, h0, h1, back=.35): x, y = m2(lon, lat); return ((x + .06, y - h0 * back - .05, h0), (x, y, .01)), ((x, y - h1 * back, h1), (x, y, .01))
+SHOTS = [
+ V('sheet', ((.08, -.48, 1.26), (.0, .0, .0)), ((.0, -.26, 1.22), (.0, .0, .0)), (40, 42)),                        # 0 the whole map
+ V('sheet', *low(22, 14, .62, .52, .48, .42), lens=(34, 37), stop=4.),                                                                   # 1 Africa, at the top
+ V('sheet tools', ((-.62, -.85, .62), (-.06, -.02, .0)), ((-.46, -.80, .68), (-.06, -.02, .0)), (33, 35)),                  # 2 the map on its table: a compass, a pen, a lamp
+ V('sheet', *low(14, 37.5, .25, .18, .34, .26), lens=(36, 40), stop=1.6),                                                                 # 3 an island in the middle of the sea
+ V('sheet tools', *low(33, 20, .34, .28, .40, .34), lens=(34, 37), stop=2.2),                                                             # 4 the long river
+ V('blank tools', ((-.36, -.64, .74), (-.02, -.06, .0)), ((-.24, -.56, .78), (-.02, -.06, .0)), (31, 33)),                      # 5 a sheet with only a few lines yet
+ V('disc', ((-.50, -.86, .62), (.0, -.02, .02)), ((-.15, -.74, .84), (.0, -.02, .02)), (36, 38), 8.),                    # 6 the disc of silver
+ V('disc', ((-.34, -.42, .20), (-.02, .04, .03)), ((.16, -.40, .18), (.06, .06, .03)), (40, 42), 5.),                     # 7 along its mountains and rivers
+ V('seventy', ((.28, -.62, .96), (.0, .0, .0)), ((.10, -.46, 1.16), (.0, .0, .0)), (36, 38), 8.),                       # 8 seventy sheets
+ V('gone', ((-.42, -.80, .66), (.0, -.02, .0)), ((-.25, -.72, .74), (.0, -.02, .0)), (35, 37)),                          # 9 the disc is gone, its mark stays
+ V('book', ((-.30, -.46, .42), (.06, -.01, .04)), ((-.18, -.42, .38), (.06, -.01, .04)), (38, 41)),                            # 10 the book stayed
+ V('sheet two', ((.05, -.80, 1.00), (.0, -.02, .0)), ((.0, -.58, 1.16), (.0, -.02, .0)), (32, 33)),                       # 11 one map, a cup on either side
+ V('phone', ((-.04, -.12, .25), (.0, .0, .01)), ((.0, -.05, .235), (.0, .0, .01)), (44, 46), spin=1)]                     # 12 a phone with the map on it, turning over
+STEP = {12: 1}
+DURATION = EACH * len(SHOTS)
+def build(bpy, ctx):
+    K = Kit(bpy); W = K.world('#6f86b0', .03); G = {}; rng = np.random.default_rng(3); C, Hh = MD.world(2600); n = len(C)
+    def g(k, *o): G.setdefault(k, []).extend(x for x in o if x); return o[0]
+    def tube(k, pts, r, m, res=8, par=None): c = K.D.curves.new('t', 'CURVE'); c.dimensions = '3D'; c.bevel_depth = r; c.bevel_resolution = res; c.use_fill_caps = True; c.resolution_u = 8; s = c.splines.new('NURBS'); s.points.add(len(pts) - 1); s.use_endpoint_u = True; s.order_u = min(4, len(pts)); [setattr(s.points[i], 'co', (*q, 1)) for i, q in enumerate(pts)]; return g(k, K.add('t', c, m, par=par))
+    wood = tile(K, 'wood', 'wood_table_worn', 1.2, '#7d5636', bump=1.); clay = tile(K, 'clay', 'white_plaster_02', 2., '#b79a70', .95, .8); brass = K.mat('brass', '#c0923f', .24, 1); steel = K.mat('steel', '#b8bcbe', .25, 1); lea = tile(K, 'lea', 'clay_plaster', .5, '#5b2f1e', .5, .5); paper = K.mat('paper', '#dccba4', .92, bump=(120, .25, .0008)); pot = K.mat('pot', '#a4603a', .8, bump=(90, .3, .001)); ink = K.mat('ink', '#1b120c', .35); fm = K.mat('flm', '#ff9d3c', 1, emit=24)
+    top = K.box('tb', (2.6, 1.9, .06), wood, .012, loc=(0, 0, -.031)); rm = [K.box('w', (16, .1, 6), clay, 0, loc=(0, 2.4, .8)), K.box('fl', (16, 8, .1), wood, 0, loc=(0, 0, -.95))]; allk = ('sheet', 'blank', 'disc', 'seventy', 'gone', 'book', 'phone')
+    [g(k, top, *rm) for k in allk]; L1 = K.area((-1.5, .9, 1.35), (0, 0, 0), .55, 62, '#ffe0b4'); L2 = K.area((1.5, -1.3, 1.3), (0, 0, 0), 1.4, 20, '#a9bfe6'); [g(k, L1, L2) for k in allk]
+    im = K.image(C, 'map'); hi = K.image((Hh[..., None] * 255).repeat(3, 2).astype(np.uint8), 'maph', True)
+    def paint(nn, ll, pp): t = nn.new('ShaderNodeTexImage'); t.image = im; u = nn.new('ShaderNodeUVMap'); ll.new(u.outputs[0], t.inputs[0]); ll.new(t.outputs[0], pp.inputs['Base Color'])
+    def sheet(k, w, d, nx, ny, uv, m, loc, rot=0., curl=.010, seed=1, amp=.004):  # a sheet with its part of the map on it: uv = (u0, u1, v0, v1)
+        X, Y = np.meshgrid(np.linspace(-w / 2, w / 2, nx), np.linspace(-d / 2, d / 2, ny)); e = np.clip(np.maximum(abs(X) / (w / 2), abs(Y) / (d / 2)) - .82, 0, 1) / .18; Z = .0016 + amp * (noise(X * 3 / w + seed, Y * 3 / d + seed, seed, 3) - .30).clip(0) + curl * e ** 2.4 * noise(X * 2 / w + 9, Y * 2 / d + seed * 3, seed + 5, 2); o = g(k, K.grid('sh', X, Y, Z, m, loc=loc, rot=(0, 0, rot))); me = o.data; uvl = me.uv_layers.new(name='uv'); co = np.zeros(len(me.vertices) * 3, np.float32); me.vertices.foreach_get('co', co); co = co.reshape(-1, 3); li = np.zeros(len(me.loops), np.int32); me.loops.foreach_get('vertex_index', li); q = np.stack([uv[0] + (co[li, 0] / w + .5) * (uv[1] - uv[0]), uv[2] + (co[li, 1] / d + .5) * (uv[3] - uv[2])], -1); uvl.data.foreach_set('uv', q.astype(np.float32).reshape(-1)); s = o.modifiers.new('t', 'SOLIDIFY'); s.thickness = .0008; return o
+    pm = K.mat('painted', '#ffffff', .82, tex=paint, bump=(260, .15, .0005)); sheet('sheet', 2 * R + .04, 2 * R + .04, 200, 200, (-.02, 1.02, -.02, 1.02), pm, (0, 0, 0), curl=.016)
+    blank = np.clip(np.array((222, 200, 156.)) * (.88 + .22 * MD.noise(n, 7, 9, 6)[..., None]), 0, 255); dk = np.clip((Hh > .30) & (Hh < .60), 0, 1); from PIL import Image, ImageFilter
+    ed = np.asarray(Image.fromarray(((Hh > .35) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3))).astype(float) / 255; ln = np.exp(-((ed - .5) / .22) ** 2); g_ = np.linspace(-1, 1, n); XX, YY = np.meshgrid(g_, g_); part = np.clip((.30 - np.hypot(XX - .30, YY - .12) + .18 * (MD.noise(n, 5, 21) - .5)) / .02, 0, 1); RR = np.hypot(XX, YY); ln = np.maximum(ln * part, np.exp(-((RR - .962) / .003) ** 2) * .9); grid_ = np.maximum(np.exp(-((((YY + 1) * 3.5) % 1 - .5) / .008) ** 2), np.exp(-((((XX + 1) * 5) % 1 - .5) / .010) ** 2)) * (RR < .96) * .35; ln = np.maximum(ln, grid_)[..., None]
+    bi = K.image(np.clip(blank * (1 - ln * .85) + np.array((70, 40, 24)) * ln * .85, 0, 255).astype(np.uint8), 'blank')
+    def pb(nn, ll, pp): t = nn.new('ShaderNodeTexImage'); t.image = bi; u = nn.new('ShaderNodeUVMap'); ll.new(u.outputs[0], t.inputs[0]); ll.new(t.outputs[0], pp.inputs['Base Color'])
+    sheet('blank', 2 * R + .04, 2 * R + .04, 200, 200, (-.02, 1.02, -.02, 1.02), K.mat('blankm', '#ffffff', .85, tex=pb), (0, 0, 0), curl=.016, seed=2)
+    # what lies beside it: a pair of dividers, a pen in its pot, a lamp, stones that hold the corners
+    def leg(a): return [(-.40 + math.cos(a) * d, -.54 + math.sin(a) * d, .008) for d in (0, .06, .15)]
+    for a in (.35, .85): tube('tools', leg(a), .0042, brass); q = leg(a)[-1]; tube('tools', [q, (q[0] + math.cos(a) * .035, q[1] + math.sin(a) * .035, .004)], .0018, steel)
+    g('tools', K.lathe('jt', [(0, .016), (.010, .015), (.012, .010), (.012, .002), (0, .002)], brass, 40, loc=(-.40, -.54, 0))); tube('tools', [(.40, -.56, .006), (.47, -.55, .006), (.56, -.53, .006)], .0040, K.mat('reed', '#b98d4e', .6)); g('tools', K.lathe('ip', [(0, 0), (.030, 0), (.034, .010), (.030, .040), (.022, .046), (.018, .046), (.024, .036), (0, .034)], pot, 70, loc=(.66, -.40, 0)), K.lathe('ik', [(0, .036), (.022, .036)], ink, 40, loc=(.66, -.40, 0)))
+    def lamp(k, x, y, a=0., s=1.5): e = g(k, K.empty('lp', (x, y, 0))); e.scale = (s,) * 3; e.rotation_euler = (0, 0, a); g(k, K.lathe('lb', [(0, 0), (.030, 0), (.046, .012), (.044, .026), (.030, .032), (.014, .030), (.012, .024), (0, .022)], pot, 72, par=e), K.box('sp', (.040, .022, .014), pot, .006, loc=(.050, 0, .022), par=e), K.lathe('wk', [(0, 0), (.003, 0), (.002, .016), (0, .017)], ink, 10, loc=(.066, 0, .024), par=e)); f = g(k, K.lathe('fl', [(.0001, 0), (.0045, .004), (.0056, .011), (.0040, .021), (.0016, .031), (0, .037)], fm, 32, loc=(.066, 0, .036), par=e)); f.visible_shadow = False; g(k, K.point((x + .066 * s * math.cos(a), y + .066 * s * math.sin(a), .085 * s), 3.2, '#ffab57', .015))
+    lamp('tools', -.66, .30, -.4); lamp('disc', -.72, .26, -.4)
+    # the disc: silver, the map raised and cut into it
+    m = K.D.materials.new('silver'); m.use_nodes = True; nn, ll = m.node_tree.nodes, m.node_tree.links; p = nn['Principled BSDF']; p.inputs['Metallic'].default_value = 1.; t = nn.new('ShaderNodeTexImage'); t.image = hi; u = nn.new('ShaderNodeUVMap'); ll.new(u.outputs[0], t.inputs[0]); rp = nn.new('ShaderNodeValToRGB'); e = rp.color_ramp.elements; e[0].color = lin('#7f858a'); e[1].color = lin('#f2f1ea'); e[0].position = .0; e[1].position = .62; ll.new(t.outputs[0], rp.inputs[0]); ll.new(rp.outputs[0], p.inputs['Base Color']); nz = nn.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value = 140; mr = nn.new('ShaderNodeMapRange'); mr.inputs['To Min'].default_value = .34; mr.inputs['To Max'].default_value = .52; ll.new(nz.outputs[0], mr.inputs[0]); ll.new(mr.outputs[0], p.inputs['Roughness'])
+    N = 900; a = np.linspace(0, 2 * math.pi, N); rr = np.linspace(0, 1, 420) ** .75; A, B = np.meshgrid(a, rr); X, Y = B * np.cos(A), B * np.sin(A); ii = np.clip(((1 - Y) / 2 * (n - 1)).astype(int), 0, n - 1); jj = np.clip(((X + 1) / 2 * (n - 1)).astype(int), 0, n - 1); Z = .020 + .0085 * Hh[ii, jj] + .0006 * noise(X * 9, Y * 9, 4, 3); Z[B > .995] = .020; o = g('disc', K.grid('dc', X * R, Y * R, Z, m)); me = o.data; uvl = me.uv_layers.new(name='uv'); co = np.zeros(len(me.vertices) * 3, np.float32); me.vertices.foreach_get('co', co); co = co.reshape(-1, 3); li = np.zeros(len(me.loops), np.int32); me.loops.foreach_get('vertex_index', li); uvl.data.foreach_set('uv', (co[li, :2] / (2 * R) + .5).astype(np.float32).reshape(-1)); g('disc', K.lathe('rim', [(R * .985, .001), (R * 1.012, .003), (R * 1.016, .012), (R * 1.008, .022), (R * .99, .0225)], K.mat('sr', '#e6e6e0', .22, 1), 200)); g('disc', K.area((.7, 1.6, .9), (0, 0, 0), .9, 7, '#dfe8ff'))
+    # seventy sheets: seven rows, ten in a row, laid side by side
+    w, d = 2 * R / 10, 2 * R / 7
+    for i in range(10):
+        for j in range(7): sheet('seventy', w, d, 22, 28, (i / 10, (i + 1) / 10, j / 7, (j + 1) / 7), pm, ((i - 4.5) * (w + .010) + rng.normal(0, .0012), (j - 3) * (d + .010) + rng.normal(0, .0012), 0), rng.normal(0, .012), curl=.006, seed=10 + (i * 7 + j) % 23, amp=.002)
+    # the disc is gone: a round mark in the dust of the table
+    q = np.linspace(-.75, .75, 500); X, Y = np.meshgrid(q, q); g('gone', K.grid('dust', X, Y, X * 0 + .0006, None)); dm = K.D.materials.new('dustm'); dm.use_nodes = True; nn, ll = dm.node_tree.nodes, dm.node_tree.links; p = nn['Principled BSDF']; p.inputs['Base Color'].default_value = lin('#c9b48c'); p.inputs['Roughness'].default_value = 1.; dn = 900; g_ = np.linspace(-.75, .75, dn); XX, YY = np.meshgrid(g_, g_); RR = np.hypot(XX, YY); al = np.clip((RR - R * 1.012) / .006, 0, 1) * np.clip((.74 - np.maximum(abs(XX), abs(YY))) / .2, 0, 1) * (.10 + .34 * MD.noise(dn, 60, 3, 3)); ai = K.image((np.clip(al, 0, 1)[..., None] * 255).repeat(3, 2).astype(np.uint8), 'dusta', True); t = nn.new('ShaderNodeTexImage'); t.image = ai; u = nn.new('ShaderNodeTexCoord'); ll.new(u.outputs['Generated'], t.inputs[0]); ll.new(t.outputs[0], p.inputs['Alpha']); G['gone'][-1].data.materials.append(dm)
+    for i in range(7): x, y, r_ = .06 + rng.normal(0, .05), -.10 + rng.normal(0, .04), rng.uniform(.004, .009); g('gone', K.lathe('dr', [(0, 0), (r_, 0), (r_ * 1.05, r_ * .3), (r_ * .6, r_ * .62), (0, r_ * .7)], steel, 40, loc=(x, y, .0008)))
+    # the book
+    e = g('book', K.empty('b', (0, 0, 0))); e.rotation_euler = (0, 0, .32); w, d, h = .34, .26, .075; g('book', K.box('bl', (w * .96, d * .95, h * .8), paper, .002, loc=(.004, 0, h / 2), par=e), *[K.box('cv', (w, d, h * .09), lea, .004, loc=(0, 0, z), par=e) for z in (h * .045, h * .955)], K.box('sn', (h * .12, d, h), lea, h * .055, loc=(-w / 2, 0, h / 2), par=e)); gl = K.mat('gilt', '#c99a3e', .32, 1)
+    for k_ in (.92, .84): X0, Y0 = w / 2 * k_, d / 2 * k_; tube('book', [(-X0, -Y0, h + .0005), (X0, -Y0, h + .0005)], .0012, gl, par=e); tube('book', [(-X0, Y0, h + .0005), (X0, Y0, h + .0005)], .0012, gl, par=e); tube('book', [(-X0, -Y0, h + .0005), (-X0, Y0, h + .0005)], .0012, gl, par=e); tube('book', [(X0, -Y0, h + .0005), (X0, Y0, h + .0005)], .0012, gl, par=e)
+    for r_ in (.030, .044, .058): g('book', K.lathe('rg', [(r_ - .0012, 0), (r_, .0014), (r_ + .0012, 0)], gl, 90, loc=(0, 0, h), par=e))
+    o = sheet('book', .20, .20, 60, 60, (.40, .75, .35, .70), pm, (.30, -.10, 0), -.35, seed=7)
+    # two cups, one on either side
+    for x, y, c in ((-.60, -.10, '#46645c'), (.60, .06, '#8a4a34')): g('two', K.lathe('cp', [(0, 0), (.028, 0), (.030, .004), (.044, .034), (.048, .060), (.045, .060), (.041, .035), (.026, .008), (0, .007)], K.mat('c' + c, c, .16, Coat_Weight=.8), 90, loc=(x, y, 0)), K.lathe('te', [(0, .046), (.0432, .046)], K.mat('t' + c, '#4a1f0c', .05, Coat_Weight=1.), 60, loc=(x, y, 0)))
+    # the phone
+    e = g('phone', K.empty('ph', (0, 0, 0))); w, d = .072, .150; s = C[:, int(n * .5 - n * w / d / 2):int(n * .5 + n * w / d / 2)]; pi = K.image(np.asarray(Image.fromarray(s).resize((640, 1333), Image.LANCZOS)), 'pm'); X, Y = np.meshgrid(np.linspace(-w / 2 + .003, w / 2 - .003, 2), np.linspace(-d / 2 + .003, d / 2 - .003, 2))
+    def scr(nn, ll, pp): t = nn.new('ShaderNodeTexImage'); t.image = pi; u = nn.new('ShaderNodeTexCoord'); ll.new(u.outputs['Generated'], t.inputs[0]); ll.new(t.outputs[0], pp.inputs['Emission Color']); pp.inputs['Emission Strength'].default_value = 1.3
+    g('phone', K.box('pb', (w, d, .0085), K.mat('pbm', '#17181a', .3), .004, loc=(0, 0, .0045), par=e), K.grid('ps', X, Y, X * 0 + .0092, K.mat('scr', '#050505', .15, tex=scr), par=e))
+    return dict(K=K, G=G, W=W, cam=K.cam(40, 5.6), ph=e)
+def shot(S, n, u):
+    s = SHOTS[n]; K = S['K']
+    if S.get('n') != n: S['n'] = n; on = {id(o) for q in s['on'] for o in S['G'][q]}; [setattr(o, 'hide_render', id(o) not in on) for obs in S['G'].values() for o in obs]; K.b.context.scene.cycles.samples = SETTINGS['samples']
+    S['ph'].rotation_euler = (0, 0, .10 + math.pi * ease(.30, .72, u) if s['k'].get('spin') else 0)
+    e = u * u * (3 - 2 * u) * .35 + u * .65; q = [np.array([mix(x, y, e) for x, y in zip(*p)]) for p in zip(s['a'], s['b'])]; f = float(np.linalg.norm(q[1] - q[0])); c = S['cam'].data; c.dof.use_dof = True; c.dof.focus_distance = f; c.dof.aperture_fstop = s['stop']; K.look(S['cam'], tuple(q[0]), tuple(q[1]), lens=mix(*s['lens'], e))
+def frame(bpy, ctx, S, i, t): n = min(len(SHOTS) - 1, int(t / EACH)); shot(S, n, (t - n * EACH) / EACH)
