@@ -1,0 +1,15 @@
+"""The real recitation of every verse in the long films: which reciter, which file, and when he speaks in it. recite.py -> recite.json (lengths only; the recordings stay in the project folder, not in this repo).
+A verse on screen lasts as long as its recitation, each ayah appears as he begins it, and nothing else sounds."""
+import json, os, re, subprocess
+H = os.path.dirname(os.path.abspath(__file__)); D = '/mnt/project-files/video-series/recitation'; WHO = {'hudhaify': 'Ali al-Hudhaify', 'husary': 'Mahmoud Khalil al-Husary', 'abdulbasitmurattal': 'Abdul Basit Abdus Samad'}
+FROM = {}; CUT = {'2:185': 1}  # CUT: only up to his first pause, a stop marked in the mushaf
+def span(p, n=None):
+    e = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', p, '-af', 'silencedetect=n=-36dB:d=0.3', '-f', 'null', '-'], capture_output=True, text=True).stderr; T = float(re.search(r'Duration: 0+:(\d+):([\d.]+)', e)[1]) * 60 + float(re.search(r'Duration: 0+:(\d+):([\d.]+)', e)[2])
+    S = [float(x) for x in re.findall(r'silence_start: ([-\d.]+)', e)]; E = [float(x) for x in re.findall(r'silence_end: ([-\d.]+)', e)]; a = E[0] if S and S[0] < .05 else 0.; q = [s for s in S if s > a + .5]
+    b = q[n - 1] if n else (q[-1] if q and (len(E) < len(S) or E[-1] > T - .08) else T); return round(max(0, a - .06), 2), round(min(T, b + .18), 2)
+V = json.load(open(f'{H}/verses-long.json')); O = {}
+for r, v in V.items():
+    s, y = r.split(':'); y = [int(x) for x in y.split('-')]; k = FROM.get(r, 'hudhaify'); P = [[f'{k}-{int(s):03}{i:03}.mp3', *span(f'{D}/{k}-{int(s):03}{i:03}.mp3', CUT.get(r))] for i in range(y[0], y[-1] + 1)]; t, st = 1.4, []
+    for _, a, b in P: st.append(round(t, 2)); t += b - a + .35
+    O[r] = dict(who=WHO[k], parts=P, starts=st, secs=round(t + 1.5, 2)); print(r, O[r]['secs'], len(P), P[0])
+json.dump(O, open(f'{H}/recite.json', 'w'), indent=0, ensure_ascii=False)

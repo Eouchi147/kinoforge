@@ -28,7 +28,7 @@ def shown(t):
         a, d = x['at'], x['secs']; n = len(x['png']); nxt = W[i + 1]['at'] if i + 1 < len(W) else 1e9; b = max(a + d, min(nxt - .12, a + d + .5)) if x['kind'] == 'line' else a + d
         if a - .1 < t < b + .6:
             for k, p in enumerate(x['png']):
-                s = a + (.8 + k * (d - 5.) / n if x['kind'] == 'verse' else .1); e = b - (.9 if x['kind'] == 'verse' else .25); o = sm((t - s) / (1.4 if x['kind'] == 'verse' else .35)) * (1 - sm((t - e) / (.9 if x['kind'] == 'verse' else .3)))
+                s = a + ((x['starts'][k] - .7 if 'starts' in x else .8 + k * (d - 5.) / n) if x['kind'] == 'verse' else .1); e = b - (.9 if x['kind'] == 'verse' else .25); o = sm((t - s) / (1.4 if x['kind'] == 'verse' else .35)) * (1 - sm((t - e) / (.9 if x['kind'] == 'verse' else .3)))
                 if o > .003: yield p, o
     T = F['frames'] / FPS - 5.2; o = sm((t - T) / 1.4) * (1 - sm((t - T - 3.9) / 1.1))
     if o > .003 and W: yield 'title', o

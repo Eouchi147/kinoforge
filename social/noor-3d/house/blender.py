@@ -28,14 +28,23 @@ SHOTS = [
  V('cloak lamp two2', NIGHT, ((-.9, -.75, .55), (0, .55, .14)), ((.15, -.95, .5), (0, .55, .14)), (40, 42)),
  V('lamp', NIGHT, ((.3, -.15, .3), (.35, .55, .13)), ((.32, .12, .24), (.35, .55, .13)), (50, 58)),
  V('cloak lamp', WARM, ((-.9, -1.2, .8), (.1, .7, .3)), ((.5, -1.35, .85), (.1, .7, .35)), (32, 32), up=(12, 70)),
- V('cloak lamp shelf rug two2', dict(WARM, lamp=75), ((.0, -.9, .8), (.0, 1.4, .6)), ((.0, -2.2, 1.2), (.0, 1.4, .8)), (28, 24)),
+ V('cloak lamp shelf two2', dict(WARM, lamp=75), ((.0, -.9, .8), (.0, 1.4, .6)), ((.0, -2.2, 1.2), (.0, 1.4, .8)), (28, 24)),
  V('lampwin outside', dict(WARM, lamp=2), ((2.3, 6.4, 1.3), (1.1, 2.6, 1.42)), ((1.7, 4.6, 1.4), (1.1, 2.6, 1.42)), (40, 46)),
- V('cloakfloor', DAY, ((.8, -1.5, .7), (-.7, 1.5, .5)), ((.35, -.7, .75), (-.85, 1.9, .7)), (30, 30), door=1.5),
+ V('cloak', DAY, ((.8, -1.5, .7), (-.7, 1.5, .5)), ((.35, -.7, .75), (-.85, 1.9, .7)), (30, 30), door=1.5),
  V('', STAR, ((.2, -1.6, 1.0), (1.05, 2.5, 1.45)), ((.55, -.6, 1.15), (1.05, 2.5, 1.5)), (30, 36)),
  V('cradle shawl milk pot', dict(DAY, sun=12), ((.4, -.3, .9), (.5, 1.4, .3)), ((-.2, -1.5, 1.2), (.3, 1.4, .5)), (32, 28), door=1.5),
  V('bread', DAY, ((.1, .1, .65), (-1.0, 2.45, .1)), ((-.4, .95, .5), (-1.0, 2.6, .06)), (34, 40), door=1.55),
  V('table goldt silk lamp3', NIGHT, ((-.8, -.85, .95), (.15, .5, .5)), ((-.35, -.45, .8), (.2, .5, .5)), (36, 42)),
- V('bed lamp', NIGHT, ((-.7, -.9, .75), (.35, 1.0, .2)), ((-.3, -.45, .6), (.4, 1.0, .2)), (38, 42))]
+ V('cradle shawl lamp', dict(NIGHT, lamp=16), ((-.55, -.75, .85), (.72, .95, .22)), ((-.15, -.35, .72), (.78, .98, .22)), (36, 40))]
+def fold(K, g, wool):
+    """The cloak, folded by careful hands and laid on a mat. Never a heap: a heap of cloth reads as somebody lying under it."""
+    path = []; h, w, n = .021, .15, 7
+    for k in range(n):  # layer after layer, the cloth turning back at each side
+        s = 1 if k % 2 == 0 else -1; m = w - .004 * k + .006 * math.sin(k * 2.3); path += [(s * x, k * h) for x in np.linspace(-m, m, 26)]
+        if k < n - 1: path += [(s * (m + .5 * h * math.sin(a)), k * h + .5 * h * (1 - math.cos(a))) for a in np.linspace(.35, math.pi - .35, 7)]
+    P = np.array(path); V = np.linspace(-.21, .21, 60); Y, X = np.meshgrid(P[:, 0], V); Z = np.meshgrid(P[:, 1], V)[0]; q = np.arange(len(P)) * .11; Q, R = np.meshgrid(q, V * 9)
+    Z = Z * (1 + .10 * (noise(X * 5 + 3, Y * 5 + 3, 4, 3) - .5)) - .012 * (np.abs(X) / .21) ** 6 * (Z > .04) + .02 + .006 * (noise(Q, R, 11, 3) - .5); X = X * (1 + .02 * np.sin(Q * 1.7)) ; o = K.grid('fold', X, Y, Z, wool, loc=(-.32, .86, .002), rot=(0, 0, .42)); m = o.modifiers.new('t', 'SOLIDIFY'); m.thickness = .0125; m.offset = 0
+    mat = tile(K, 'reed', 'rough_linen', .3, '#b8945e', rough=.9, bump=2.2); A, B = np.meshgrid(np.linspace(-.42, .42, 160), np.linspace(-.3, .3, 120)); r = K.grid('mat', A, B, .012 + .0022 * np.sin(B * 330) + .006 * (noise(A * 4, B * 4, 2, 3) - .5), mat, loc=(-.32, .86, 0), rot=(0, 0, .36)); g('cloak', o, r)
 def build(bpy, ctx):
     K = Kit(bpy); G = {}; rng = np.random.default_rng(3); W = K.world('#23406e', .1)
     def g(name, *obs):  # things that come and go together
@@ -113,8 +122,7 @@ def build(bpy, ctx):
     if bk: s = .95 / max(bk['size']); o = K.add('cradle', bk, loc=(.92, 1.05, .015), rot=(0, 0, .5)); o.scale = (s, s, s * .8); g('cradle', o); hz = bk['size'][2] * s * .8
     else: hz = .3
     pad = bump((.52, .34, .12), loc=(.92, 1.05, hz * .62), rot=(0, 0, .5)); g('shawl', drape(K, 'shawl', (.62, .5), (.92, 1.05, hz * .62 + .16), [pad], linen, .5, 80, 30, crumple=.05), drape(K, 'edge', (.34, .75), (.62, .80, hz + .12), [pad], wool, -.6, 70, 40, crumple=.03))
-    m = bump((.95, .5, .13), loc=(.55, 1.05, .07), rot=(0, 0, .1)); m2 = bump((.26, .3, .1), loc=(.2, 1.03, .17), rot=(0, 0, .1)); g('bed', drape(K, 'sheet', (1.35, .85), (.55, 1.05, .3), [m, m2, floor], linen, .1, 100, 40, crumple=.02), cv := drape(K, 'cover', (.8, .75), (.72, 1.05, .42), [m, m2, floor], wool, .15, 90, 45, crumple=.05, seed=4)); cv.location.z += .034; cv.scale = (1.0, 1.04, 1.0); cv.location.y -= .04
-    c1 = bump((.5, .34, .10), loc=(-.35, .85, .055), rot=(0, 0, .3)); g('cloak', drape(K, 'cloak', (1.0, .8), (-.35, .85, .3), [c1, floor], wool, .4, 110, 50, crumple=.09, seed=6)); g('cloakfloor', drape(K, 'cloakf', (1.5, 1.1), (-.45, .75, .22), [floor], wool, .9, 120, 50, crumple=.13, seed=9))
+    fold(K, g, wool)
     g('silk', drape(K, 'silk', (.42, .7), (.40, .42, .55), [rt], K.mat('silkm', '#8c1f3c', .32, Sheen_Weight=.6), .5, 100, 45, stiff=1, crumple=.06, seed=3)); g('rug', drape(K, 'rug', (1.3, 1.9), (0, .1, .06), [floor], red, .05, 60, 12, crumple=.0))
     sk = K.lathe('sack', [(0, 0), (.13, .005), (.165, .06), (.16, .15), (.11, .235), (.045, .275), (.05, .30), (.085, .335), (.07, .335), (0, .28)], linen, 96, loc=(-1.62, 2.05, .01)); me = sk.data; v = np.zeros(len(me.vertices) * 3, np.float32); me.vertices.foreach_get('co', v); v = v.reshape(-1, 3); a = np.arctan2(v[:, 1], v[:, 0]); v[:, :2] *= (1 + .07 * np.sin(a * 11) * np.clip((v[:, 2] - .1) / .15, 0, 1) + .22 * (noise(np.cos(a) * 1.6 + 4, np.sin(a) * 1.6 + v[:, 2] * 7 + 4, 9, 4) - .5))[:, None]; me.vertices.foreach_set('co', v.reshape(-1)); me.update(); g('bag', soft(sk), K.lathe('tie', [(.045, .262), (.056, .272), (.045, .283)], leather, 32, loc=(-1.62, 2.05, .01)))
     crust = K.mat('crust', '#c08a4e', .85, bump=(26, .6, .006)); fl = [(0, 0), (.10, .001), (.118, .012), (.105, .026), (.05, .034), (0, .033)]
