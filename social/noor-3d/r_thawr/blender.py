@@ -8,5 +8,8 @@ HR.SHOTS = SHOTS = [
  V('in bare stone', 'dawn', ((-.05, 1.1, .82), (-1.4, 2.2, .85)), ((-.30, 1.25, .86), (-1.4, 2.15, .92)), (34, 40), toward=(0, 1), breath=.7),
  V('in bare', 'night', ((-.10, -.8, .8), (-.5, 3, .75)), ((-.10, -.7, .8), (-.5, 3, .75)), (26, 27), toward=(0, 1), beam=26, milky=SK)]
 DURATION = EACH * len(SHOTS); build = HR.build
-def shot(S, n, u): HR.shot(S, n, u)
+def shot(S, n, u):
+    HR.shot(S, n, u)
+    if n != 2 and S.get('kept') != n:  # what two travellers would have with them: a mat, water, the food that was brought to them; no lamp, they were hiding
+        S['kept'] = n; [setattr(o, 'hide_render', False) for o in S['K'].D.objects if o.name.startswith(('mat', 'foodbag', 'jar'))]
 def frame(bpy, ctx, S, i, t): n = min(len(SHOTS) - 1, int(t / EACH)); shot(S, n, (t - n * EACH) / EACH)
