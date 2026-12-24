@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- **noor-3d lane:** the astrolabe film was filmed whole but could not be saved (run 51558746017: 101 MB, GitHub refuses files over 100 MB). Finished films over 90 MB now go to the release `noor-3d`; the parts are joined again without filming. Cost 0.
 - **NOOR, The Road:** the small cave of the three nights now holds a mat, a water jar and a food bag (before, the three shots were bare rock); no lamp, no person. Seen on small stills only. Cost 0.
 - Noor, Little Lantern: the mother bird, whole film built (`noor-3d/lantern3`, about 66 s, one shot; neither the travellers nor the Prophet are shown). Waits for tonight's voice lines, then `times.py` sets the real times. The ant film's verse now follows the reciter word by word. Cost 0.
 - Noor, Real Life: the phone at night, whole shot plan (`noor-films/long/real-phone.shots`, 26 shots) and a new set `noor-3d/night` (the approved bedroom with an hour glass, a page a day, the phone in the hall). Waits for tonight's voice lines. Cost 0.
