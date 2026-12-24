@@ -80,10 +80,13 @@ for label, tid in J['do'][shard::n]:
     text = t['text']
     for a, b in (v.get('replace') or {}).items(): text = text.replace(a, b)
     try: chatterbox(v, text, p, t.get('lang', 'en')) if v.get('chatterbox') else (edge if v.get('edge') else kokoro if v.get('kokoro') else openrouter)(v, text, p)
-    except Exception as e: print('FAIL', label, tid, str(e)[:200]); bad += 1; continue
+    except Exception as e:
+        print('FAIL', label, tid, str(e)[:200]); bad += 1
+        if 'daily free limit' in str(e): print('stopping: nothing more today'); break
+        continue
     pcm = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
     seg, info = W.transcribe(pcm, language=t.get('lang', 'en'), word_timestamps=True, initial_prompt=t.get('hint'))
     ws = [[round(w.start, 2), round(w.end, 2), w.word.strip()] for s in seg for w in s.words]
     json.dump({'voice': label, 'text': text, 'duration': round(info.duration, 2), 'heard': ' '.join(w[2] for w in ws), 'words': ws}, open(p[:-4] + '.json', 'w'), ensure_ascii=False, indent=0)
     print('ok', tid, label, round(info.duration, 1), ' '.join(w[2] for w in ws)[:300])
-sys.exit(1 if bad and bad == len(J['do'][shard::n]) else 0)
+sys.exit(1 if bad and not [f for f in os.listdir(out) if f.endswith('.json') and '__' in f] else 0)
