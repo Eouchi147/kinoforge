@@ -144,7 +144,7 @@ def build():
     add(7, torn(900, 1240, SAGE, 1.4, 12), 540, 830, -3, d=-.10); add(7, torn(800, 1060, WHITE, 1.1, 12), 540, 830, 1.5, d=-.03, lift=2); add(7, strip('What would', 128, GOLD, INK), 420, 470, -4, d=.08, t=g['end'], lift=2); add(7, strip('you ask?', 176, CLAY, WHITE), 580, 660, 3, d=.10, t=g['end'] + .35, lift=2.4)
     im = cv2.imread(str(H / 'cut/logo.png'), -1).astype(np.float32) / 255; im = cv2.resize(im[..., [2, 1, 0, 3]], None, fx=430 / im.shape[1], fy=430 / im.shape[1], interpolation=cv2.INTER_AREA); add(7, im, 540, 1080, 0, t=g['end'] + .8, how='drop', lift=.02)
     return L
-F.L = build()
+if __name__ == '__main__': F.L = build()
 def cam(t):
     a = T['cuts']; x = XS[0]
     for k, q in enumerate(a): x += (XS[k + 1] - XS[k]) * float(ease((t - q + .32) / .64))

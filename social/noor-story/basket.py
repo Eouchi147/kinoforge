@@ -112,7 +112,7 @@ def wall(t, lx, lk, shadow, lamp=1., warm=.35, pan=0.):
 def river(t, night=1., box=None, flow=0., dawn=0., pal=None, moon=True, front=(1, 1), hs=True):
     y0 = 800; e = E(.5); e.t[:] = 1; sky(e, y0, .16 + .60 * (1 - night) - .05 * dawn, t, (MOON[0], MOON[1]) if moon else None, night if moon else 0, (330, 700, dawn) if dawn else None); r = np.random.default_rng(3); far = .26 + .42 * (1 - night)
     q = np.linspace(-20, W + 20, 60); hl = 742 + 26 * np.sin(q / 170 + 1 + flow * .0007) + 12 * np.sin(q / 61); e.fill(list(zip(q, hl)) + [(W + 20, y0 + 6), (-20, y0 + 6)], far * 1.15, lambda X, Y: Y + X * .22, edge=2)
-    if hs: houses(e, 792, .30 + .45 * (1 - night), 8, night, flow * .12, t); [palm(e, x - flow * .12, 798, h, t, .05 + .20 * (1 - night), i) for i, (x, h) in enumerate(((60, 210), (120, 160), (560, 190), (930, 230), (1010, 170), (1240, 200), (1420, 220)))]
+    if hs: houses(e, 792, .30 + .45 * (1 - night), 8, night, flow * .12, t); [palm(e, x - flow * .12, 798, h * .74, t, .05 + .20 * (1 - night), i) for i, (x, h) in enumerate(((60, 210), (120, 160), (560, 190), (930, 230), (1010, 170), (1240, 200), (1420, 220)))]
     water(e, y0, .27 + .42 * (1 - night), t, MOON[0] if moon else (330 if dawn else None), .75 if moon else .5 * dawn, flow)
     if pal: palace(e, *pal, t, night)
     if box: x, y, s = box; b = 4 * math.sin(t * 1.3) * s / 200; ripples(e, x, y + b, s, t); e.fill(arc(x + .06 * s, y + b + .10 * s, .62 * s, .16 * s, 0, 6.28, 40), .10, lambda X, Y: Y + 5 * np.sin(X / 30 + t * 2), soft=5); chest(e, x, y + b, s, .035 * math.sin(t * .9), 0, .56 if night else .66, .07)

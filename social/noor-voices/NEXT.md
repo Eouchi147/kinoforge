@@ -5,3 +5,4 @@
 - `jobs/24-shorts-one.json`, `story-basket-f06`: "They open the box, and the queen sees him. Do not kill him, she says. He will be a joy to our eyes."
 - `jobs/24-shorts-one.json`, `story-basket-f10`: "She let him go into the water, because she trusted a promise. And God kept His promise."
   (Qur'an 28:8, 28:13; "before the day was over" and "the queen opens" are not in the Qur'an.)
+- `jobs/24-shorts-one.json`, `asked-pork-f04`: "stolen" becomes "forbidden", twice (Sahih Muslim 1015 says unlawful, not stolen).

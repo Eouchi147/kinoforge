@@ -100,7 +100,7 @@ def build():
     return L
 def V_ink(s, size, col=INK): m = np.pad(ink_text(s, FT(size, 600, 90)), 8); return np.dstack([np.full((*m.shape, 3), 1, np.float32) * np.array(col, np.float32), m]).astype(np.float32)
 st0 = [0.15] + [c + .25 for c in T['cuts']]
-F.L = build()
+if __name__ == '__main__': F.L = build()
 def cam(t):
     x, y, z, r = V.cam(t); return x, y, z, r
 V.T = T; F.cam = cam
