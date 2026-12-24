@@ -1,0 +1,384 @@
+{
+"film": "days-2",
+"fps": 24,
+"frames": 1921,
+"fade": 10,
+"shots": [
+{
+"line": "A leather tent",
+"set": "tent",
+"scene": "tent",
+"shot": 0,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 107
+},
+{
+"line": "Inside, the Prophet",
+"set": "tent",
+"scene": "tent",
+"shot": 1,
+"at": 4.26304347826087,
+"pos": 330,
+"first": 97,
+"frames": 92
+},
+{
+"line": "A man bends",
+"set": "tent",
+"scene": "tent",
+"shot": 2,
+"at": 7.656521739130435,
+"pos": 330,
+"first": 179,
+"frames": 99
+},
+{
+"line": "And the Prophet tells",
+"set": "lamps",
+"scene": "d_things",
+"shot": 39,
+"at": 11.370000000000001,
+"pos": 330,
+"first": 268,
+"frames": 102
+},
+{
+"line": "Six, before",
+"set": "lamps",
+"scene": "d_things",
+"shot": 40,
+"at": 15.198260869565217,
+"pos": 330,
+"first": 360,
+"frames": 88
+},
+{
+"line": "One. My own",
+"set": "lamps",
+"scene": "d_things",
+"shot": 22,
+"at": 18.47695652173913,
+"pos": 330,
+"first": 438,
+"frames": 61
+},
+{
+"line": "Imagine",
+"set": "lit",
+"scene": "b_city",
+"shot": 12,
+"at": 20.566086956521737,
+"pos": 330,
+"first": 489,
+"frames": 120
+},
+{
+"line": "Two. Jerusalem",
+"set": "arches",
+"scene": "r_light",
+"shot": 0,
+"at": 25.149130434782606,
+"pos": 330,
+"first": 599,
+"frames": 60
+},
+{
+"line": "On that day",
+"set": "hall",
+"scene": "r_hall",
+"shot": 0,
+"at": 27.238260869565213,
+"pos": 330,
+"first": 649,
+"frames": 143
+},
+{
+"line": "And these men",
+"set": "sand",
+"scene": "b_caravan",
+"shot": 3,
+"at": 32.80565217391304,
+"pos": 330,
+"first": 782,
+"frames": 110
+},
+{
+"line": "Three.",
+"set": "bed",
+"scene": "r_rooms",
+"shot": 11,
+"at": 36.95391304347826,
+"pos": 330,
+"first": 882,
+"frames": 109
+},
+{
+"line": "Four.",
+"set": "sacks",
+"scene": "r_rooms",
+"shot": 9,
+"at": 41.10217391304348,
+"pos": 330,
+"first": 981,
+"frames": 61
+},
+{
+"line": "that a man",
+"set": "coins",
+"scene": "wedding2",
+"shot": 3,
+"at": 43.19130434782609,
+"pos": 330,
+"first": 1032,
+"frames": 172
+},
+{
+"line": "Less than two",
+"set": "night",
+"scene": "r_palms",
+"shot": 12,
+"at": 49.948260869565225,
+"pos": 330,
+"first": 1194,
+"frames": 91
+},
+{
+"line": "A few years",
+"set": "arches",
+"scene": "r_light",
+"shot": 1,
+"at": 53.34173913043479,
+"pos": 330,
+"first": 1275,
+"frames": 113
+},
+{
+"line": "Then came",
+"set": "doors",
+"scene": "r_town",
+"shot": 11,
+"at": 57.60478260869566,
+"pos": 330,
+"first": 1378,
+"frames": 67
+},
+{
+"line": "The men from",
+"set": "lamps",
+"scene": "d_things",
+"shot": 23,
+"at": 60.01391304347827,
+"pos": 330,
+"first": 1435,
+"frames": 123
+},
+{
+"line": "One line",
+"set": "lamps",
+"scene": "d_things",
+"shot": 41,
+"at": 64.7117391304348,
+"pos": 330,
+"first": 1548,
+"frames": 68
+},
+{
+"line": "And there were",
+"set": "lamps",
+"scene": "d_things",
+"shot": 40,
+"at": 67.12086956521739,
+"pos": 330,
+"first": 1606,
+"frames": 91
+},
+{
+"line": "But before",
+"set": "sky",
+"scene": "above",
+"shot": 4,
+"at": 70.51434782608696,
+"pos": 330,
+"first": 1687,
+"frames": 102
+},
+{
+"line": "Something you",
+"set": "line",
+"scene": "desert",
+"shot": 3,
+"at": 74.34260869565217,
+"pos": 330,
+"first": 1779,
+"frames": 92
+},
+{
+"line": "Trust",
+"set": "knot",
+"scene": "b_things",
+"shot": 9,
+"at": 77.73608695652175,
+"pos": 330,
+"first": 1861,
+"frames": 60
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "A leather tent, in the middle of the desert.",
+"sub": "خيمة من جلد، في وسط الصحراء.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Inside, the Prophet, peace be upon him.",
+"sub": "وفي داخلها النبي ﷺ.",
+"at": 4.263,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "A man bends down and walks in.",
+"sub": "ينحني رجل ويدخل.",
+"at": 7.657,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And the Prophet tells him: count six things.",
+"sub": "فيقول له النبي ﷺ: اعدد ستًّا.",
+"at": 11.37,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Six, before the last hour comes.",
+"sub": "ستًّا بين يدي الساعة.",
+"at": 15.198,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One. My own death.",
+"sub": "الأولى: موتي.",
+"at": 18.477,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Imagine hearing that from the person you love most.",
+"sub": "تخيّل أن تسمع هذا ممّن تحبّه أكثر من نفسك.",
+"at": 20.566,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Two. Jerusalem will open.",
+"sub": "الثانية: فتح بيت المقدس.",
+"at": 25.149,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "On that day, it was held by the greatest empire on earth.",
+"sub": "يومها كانت بيد أعظم إمبراطورية في الأرض.",
+"at": 27.238,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "And these men were sleeping in the sand.",
+"sub": "وهؤلاء الرجال ينامون على الرمل.",
+"at": 32.806,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Three. A sickness that takes many of you.",
+"sub": "الثالثة: وباء يأخذ كثيرًا منكم.",
+"at": 36.954,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Four. So much money",
+"sub": "الرابعة: مال كثير،",
+"at": 41.102,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "that a man is given a hundred gold coins, and he is still angry.",
+"sub": "حتى يُعطى الرجل مئة دينار فيظلّ ساخطًا.",
+"at": 43.191,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "Less than two years later, he died.",
+"sub": "وبعد نحو سنتين، توفي.",
+"at": 49.948,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "A few years after that, Jerusalem opened its gates.",
+"sub": "وبعدها بسنوات قليلة، فتحت القدس أبوابها.",
+"at": 53.342,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then came the plague.",
+"sub": "ثم جاء الطاعون.",
+"at": 57.605,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The men from that tent watched the list come true.",
+"sub": "رأى رجال تلك الخيمة القائمة تتحقّق.",
+"at": 60.014,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "One line after another.",
+"sub": "سطرًا بعد سطر.",
+"at": 64.712,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And there were still two lines left.",
+"sub": "وبقي في القائمة سطران.",
+"at": 67.121,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But before them, he spoke about something smaller.",
+"sub": "لكنه قبلهما تحدّث عن شيء أصغر.",
+"at": 70.514,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Something you can lose in one afternoon.",
+"sub": "شيء يمكن أن تفقده في عصر يوم واحد.",
+"at": 74.343,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Trust.",
+"sub": "الأمانة.",
+"at": 77.736,
+"secs": 0.785
+}
+]
+}

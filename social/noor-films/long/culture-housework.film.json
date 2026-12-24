@@ -1,0 +1,347 @@
+{
+"film": "culture-housework",
+"fps": 24,
+"frames": 1938,
+"fade": 10,
+"shots": [
+{
+"line": "\"A real man",
+"set": "sink",
+"scene": "home",
+"shot": 0,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 86
+},
+{
+"line": "Then somebody",
+"set": "sink",
+"scene": "home",
+"shot": 1,
+"at": 3.3934782608695655,
+"pos": 330,
+"first": 76,
+"frames": 100
+},
+{
+"line": "Because culture",
+"set": "chair",
+"scene": "home",
+"shot": 2,
+"at": 7.106956521739131,
+"pos": 330,
+"first": 166,
+"frames": 141
+},
+{
+"line": "She worked",
+"set": "sink",
+"scene": "home",
+"shot": 15,
+"at": 12.589565217391304,
+"pos": 330,
+"first": 297,
+"frames": 99
+},
+{
+"line": "People were curious",
+"set": "town",
+"scene": "r_palms",
+"shot": 10,
+"at": 16.303043478260868,
+"pos": 330,
+"first": 386,
+"frames": 123
+},
+{
+"line": "They saw him",
+"set": "iron",
+"scene": "b_things",
+"shot": 11,
+"at": 21.00086956521739,
+"pos": 330,
+"first": 499,
+"frames": 112
+},
+{
+"line": "So they asked",
+"set": "lit",
+"scene": "b_city",
+"shot": 12,
+"at": 25.263913043478258,
+"pos": 330,
+"first": 601,
+"frames": 170
+},
+{
+"line": "Her answer",
+"set": "books",
+"scene": "d_things",
+"shot": 37,
+"at": 31.936086956521734,
+"pos": 330,
+"first": 761,
+"frames": 123
+},
+{
+"line": "She said",
+"set": "bread",
+"scene": "b_things",
+"shot": 28,
+"at": 36.63391304347826,
+"pos": 330,
+"first": 874,
+"frames": 123
+},
+{
+"line": "And when it was time",
+"set": "mat",
+"scene": "r_rooms",
+"shot": 16,
+"at": 41.331739130434784,
+"pos": 330,
+"first": 987,
+"frames": 130
+},
+{
+"line": "He sewed",
+"set": "needle",
+"scene": "home",
+"shot": 3,
+"at": 46.34956521739131,
+"pos": 330,
+"first": 1107,
+"frames": 71
+},
+{
+"line": "He fixed",
+"set": "shoes",
+"scene": "d_things",
+"shot": 1,
+"at": 48.87347826086957,
+"pos": 330,
+"first": 1168,
+"frames": 71
+},
+{
+"line": "The greatest man",
+"set": "night",
+"scene": "r_palms",
+"shot": 12,
+"at": 51.39739130434783,
+"pos": 330,
+"first": 1229,
+"frames": 88
+},
+{
+"line": "And he gave men",
+"set": "scale",
+"scene": "objects",
+"shot": 3,
+"at": 54.67608695652174,
+"pos": 330,
+"first": 1307,
+"frames": 123
+},
+{
+"line": "Not how loud",
+"set": "gold",
+"scene": "r_rooms",
+"shot": 9,
+"at": 59.37391304347827,
+"pos": 330,
+"first": 1420,
+"frames": 123
+},
+{
+"line": "The best of you",
+"set": "meal",
+"scene": "r_palms",
+"shot": 16,
+"at": 64.07173913043479,
+"pos": 330,
+"first": 1533,
+"frames": 151
+},
+{
+"line": "So tonight",
+"set": "sink",
+"scene": "home",
+"shot": 4,
+"at": 69.95913043478261,
+"pos": 330,
+"first": 1674,
+"frames": 91
+},
+{
+"line": "You are not helping",
+"set": "rack",
+"scene": "home",
+"shot": 5,
+"at": 73.35260869565218,
+"pos": 330,
+"first": 1755,
+"frames": 102
+},
+{
+"line": "You are following",
+"set": "light",
+"scene": "r_rooms",
+"shot": 4,
+"at": 77.18086956521739,
+"pos": 330,
+"first": 1847,
+"frames": 91
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "\"A real man does not wash dishes.\"",
+"sub": "\"الرجل الحقيقي لا يغسل الصحون.\"",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Then somebody should have told the Prophet.",
+"sub": "إذن كان على أحد أن يخبر النبي ﷺ.",
+"at": 3.393,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Because culture says:",
+"sub": "لأن العادات تقول:",
+"at": 7.107,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "he comes home, he sits, he is served.",
+"sub": "يعود إلى البيت، فيجلس، فيُخدم.",
+"at": 8.761,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "She worked all day too. She stands.",
+"sub": "وهي تعمل طوال اليوم أيضًا، وتبقى واقفة.",
+"at": 12.59,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "People were curious about the Prophet, peace be upon him.",
+"sub": "كان الناس يريدون أن يعرفوا عن النبي ﷺ.",
+"at": 16.303,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "They saw him lead armies and speak to kings.",
+"sub": "رأوه يقود الجيوش ويخاطب الملوك.",
+"at": 21.001,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "So they asked his wife:",
+"sub": "فسألوا زوجته:",
+"at": 25.264,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "what does he do when he comes home?",
+"sub": "ما كان يصنع في بيته؟",
+"at": 27.788,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Her answer is in the most trusted book we have.",
+"sub": "وجوابها في أصحّ كتبنا.",
+"at": 31.936,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "She said: he was at the service of his family.",
+"sub": "قالت: كان في مهنة أهله.",
+"at": 36.634,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And when it was time to pray, he went out.",
+"sub": "فإذا حضرت الصلاة، خرج إلى الصلاة.",
+"at": 41.332,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He sewed his own clothes.",
+"sub": "كان يخيط ثوبه.",
+"at": 46.35,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He fixed his own shoes.",
+"sub": "ويخصف نعله.",
+"at": 48.873,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The greatest man she ever knew.",
+"sub": "أعظم رجل عرفته.",
+"at": 51.397,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And he gave men a new way to measure themselves.",
+"sub": "وأعطى الرجال مقياسًا جديدًا.",
+"at": 54.676,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Not how loud you are. Not how much you earn.",
+"sub": "ليس علوّ صوتك، ولا كم تكسب.",
+"at": 59.374,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The best of you, he said, is the best to his family.",
+"sub": "قال: خيركم خيركم لأهله.",
+"at": 64.072,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "So tonight, get up before she asks.",
+"sub": "فقم الليلة قبل أن تطلب منك.",
+"at": 69.959,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You are not helping her with her job.",
+"sub": "أنت لا تساعدها في عملها.",
+"at": 73.353,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "You are following him.",
+"sub": "أنت تتّبع هديه.",
+"at": 77.181,
+"secs": 2.089
+}
+]
+}

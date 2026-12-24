@@ -1,0 +1,327 @@
+{
+"film": "culture-eye",
+"fps": 24,
+"frames": 1769,
+"fade": 10,
+"shots": [
+{
+"line": "You hung",
+"set": "cot",
+"scene": "home",
+"shot": 6,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 97
+},
+{
+"line": "You trust",
+"set": "eye",
+"scene": "home",
+"shot": 7,
+"at": 3.8282608695652174,
+"pos": 330,
+"first": 87,
+"frames": 170
+},
+{
+"line": "That is not Islam",
+"set": "fall",
+"scene": "home",
+"shot": 8,
+"at": 10.500434782608696,
+"pos": 330,
+"first": 247,
+"frames": 68
+},
+{
+"line": "Culture says",
+"set": "door",
+"scene": "home",
+"shot": 9,
+"at": 12.909565217391306,
+"pos": 330,
+"first": 305,
+"frames": 91
+},
+{
+"line": "on the car",
+"set": "car",
+"scene": "home",
+"shot": 10,
+"at": 16.30304347826087,
+"pos": 330,
+"first": 386,
+"frames": 81
+},
+{
+"line": "It keeps",
+"set": "many",
+"scene": "home",
+"shot": 11,
+"at": 19.261739130434783,
+"pos": 330,
+"first": 457,
+"frames": 79
+},
+{
+"line": "Is the evil eye real",
+"set": "window",
+"scene": "d_today",
+"shot": 4,
+"at": 22.105652173913043,
+"pos": 330,
+"first": 526,
+"frames": 70
+},
+{
+"line": "Yes. The Prophet",
+"set": "night",
+"scene": "r_palms",
+"shot": 12,
+"at": 24.629565217391303,
+"pos": 330,
+"first": 586,
+"frames": 133
+},
+{
+"line": "But he warned",
+"set": "eye",
+"scene": "home",
+"shot": 7,
+"at": 29.762173913043476,
+"pos": 330,
+"first": 709,
+"frames": 99
+},
+{
+"line": "Whoever hangs",
+"set": "many",
+"scene": "home",
+"shot": 14,
+"at": 33.47565217391304,
+"pos": 330,
+"first": 798,
+"frames": 202
+},
+{
+"line": "So what did he do",
+"set": "cradle",
+"scene": "house",
+"shot": 24,
+"at": 41.452173913043474,
+"pos": 330,
+"first": 990,
+"frames": 123
+},
+{
+"line": "He put them",
+"set": "sky",
+"scene": "above",
+"shot": 1,
+"at": 46.14999999999999,
+"pos": 760,
+"first": 1103,
+"frames": 118
+},
+{
+"line": "And every night",
+"set": "bed",
+"scene": "r_rooms",
+"shot": 11,
+"at": 50.64826086956521,
+"pos": 330,
+"first": 1211,
+"frames": 81
+},
+{
+"line": "he read",
+"set": "lamp",
+"scene": "d_things",
+"shot": 31,
+"at": 53.60695652173913,
+"pos": 330,
+"first": 1282,
+"frames": 201
+},
+{
+"line": "It costs nothing",
+"set": "clock",
+"scene": "b_today",
+"shot": 4,
+"at": 61.58347826086956,
+"pos": 330,
+"first": 1473,
+"frames": 91
+},
+{
+"line": "Tonight, take",
+"set": "table",
+"scene": "home",
+"shot": 12,
+"at": 64.97695652173913,
+"pos": 330,
+"first": 1554,
+"frames": 71
+},
+{
+"line": "And put your hand",
+"set": "bare",
+"scene": "home",
+"shot": 13,
+"at": 67.50086956521739,
+"pos": 330,
+"first": 1615,
+"frames": 154
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You hung a blue eye on your baby.",
+"sub": "علّقتَ عينًا زرقاء على طفلك.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "You trust a piece of glass",
+"sub": "تثق بقطعة زجاج",
+"at": 3.828,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "to do what only God can do.",
+"sub": "لتفعل ما لا يفعله إلا الله.",
+"at": 6.787,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "That is not Islam.",
+"sub": "هذا ليس من الإسلام.",
+"at": 10.5,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Culture says: hang it on the door,",
+"sub": "العادات تقول: علّقها على الباب،",
+"at": 12.91,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "on the car, on the child.",
+"sub": "وفي السيارة، وعلى الطفل.",
+"at": 16.303,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "It keeps bad luck away.",
+"sub": "فهي تطرد النحس.",
+"at": 19.262,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Is the evil eye real?",
+"sub": "هل العين حق؟",
+"at": 22.106,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Yes. The Prophet, peace be upon him, said it is real.",
+"sub": "نعم، أخبر النبي ﷺ أن العين حق.",
+"at": 24.63,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "But he warned us about the bead.",
+"sub": "لكنه حذّرنا من التميمة.",
+"at": 29.762,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Whoever hangs a charm for protection",
+"sub": "من علّق تميمة ليحتمي بها",
+"at": 33.476,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "has given a share of God's power to a thing.",
+"sub": "فقد جعل لغير الله نصيبًا.",
+"at": 36.434,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "So what did he do for the children he loved?",
+"sub": "فماذا كان يفعل للأطفال الذين يحبّهم؟",
+"at": 41.452,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He put them under God's protection,",
+"sub": "كان يعوّذهم بالله،",
+"at": 46.15,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "with words.",
+"sub": "بالكلمات.",
+"at": 49.109,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "And every night, before he slept,",
+"sub": "وفي كل ليلة قبل أن ينام،",
+"at": 50.648,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "he read the last three chapters of the Qur'an",
+"sub": "كان يقرأ السور الثلاث الأخيرة من القرآن",
+"at": 53.607,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "and wiped his hands over his body.",
+"sub": "ويمسح بيديه على جسده.",
+"at": 57.87,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It costs nothing. It takes one minute.",
+"sub": "لا تكلّف شيئًا، ودقيقة واحدة تكفي.",
+"at": 61.583,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Tonight, take the eye down.",
+"sub": "الليلة، أنزل تلك العين.",
+"at": 64.977,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And put your hand on your child, and ask God.",
+"sub": "وضع يدك على طفلك واسأل الله.",
+"at": 67.501,
+"secs": 4.698
+}
+]
+}

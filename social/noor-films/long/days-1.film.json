@@ -1,0 +1,354 @@
+{
+"film": "days-1",
+"fps": 24,
+"frames": 1795,
+"fade": 10,
+"shots": [
+{
+"line": "Everyone asks",
+"set": "city",
+"scene": "towers2",
+"shot": 2,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 86
+},
+{
+"line": "Almost nobody",
+"set": "clock",
+"scene": "d_things",
+"shot": 0,
+"at": 3.3934782608695655,
+"pos": 330,
+"first": 76,
+"frames": 50
+},
+{
+"line": "that the first sign",
+"set": "dawn",
+"scene": "above",
+"shot": 6,
+"at": 5.047826086956523,
+"pos": 330,
+"first": 116,
+"frames": 99
+},
+{
+"line": "One day, a stranger",
+"set": "wall",
+"scene": "r_palms",
+"shot": 15,
+"at": 8.761304347826089,
+"pos": 330,
+"first": 205,
+"frames": 144
+},
+{
+"line": "White clothes",
+"set": "sand",
+"scene": "b_caravan",
+"shot": 2,
+"at": 14.328695652173915,
+"pos": 330,
+"first": 339,
+"frames": 120
+},
+{
+"line": "He asked",
+"set": "sky",
+"scene": "above",
+"shot": 4,
+"at": 18.911739130434785,
+"pos": 330,
+"first": 449,
+"frames": 251
+},
+{
+"line": "That stranger",
+"set": "hill",
+"scene": "hira",
+"shot": 4,
+"at": 28.977391304347826,
+"pos": 330,
+"first": 690,
+"frames": 81
+},
+{
+"line": "If those two",
+"set": "clock",
+"scene": "d_things",
+"shot": 0,
+"at": 31.936086956521738,
+"pos": 330,
+"first": 761,
+"frames": 102
+},
+{
+"line": "no video",
+"set": "phone",
+"scene": "b_today",
+"shot": 5,
+"at": 35.764347826086954,
+"pos": 330,
+"first": 853,
+"frames": 89
+},
+{
+"line": "But we were given",
+"set": "mark",
+"scene": "desert",
+"shot": 6,
+"at": 39.04304347826087,
+"pos": 330,
+"first": 932,
+"frames": 71
+},
+{
+"line": "And the first one",
+"set": "line",
+"scene": "desert",
+"shot": 3,
+"at": 41.56695652173913,
+"pos": 330,
+"first": 993,
+"frames": 67
+},
+{
+"line": "The Prophet held",
+"set": "two",
+"scene": "r_rooms",
+"shot": 0,
+"at": 43.97608695652174,
+"pos": 330,
+"first": 1050,
+"frames": 233
+},
+{
+"line": "The last messenger",
+"set": "lit",
+"scene": "b_city",
+"shot": 12,
+"at": 53.256956521739134,
+"pos": 330,
+"first": 1273,
+"frames": 71
+},
+{
+"line": "The last chapter",
+"set": "leaves",
+"scene": "d_things",
+"shot": 14,
+"at": 55.780869565217394,
+"pos": 330,
+"first": 1334,
+"frames": 78
+},
+{
+"line": "Then he told them",
+"set": "fire",
+"scene": "b_plain",
+"shot": 2,
+"at": 58.624782608695654,
+"pos": 330,
+"first": 1402,
+"frames": 81
+},
+{
+"line": "Poor shepherds",
+"set": "feet",
+"scene": "towers2",
+"shot": 0,
+"at": 61.58347826086957,
+"pos": 330,
+"first": 1473,
+"frames": 71
+},
+{
+"line": "would one day",
+"set": "race",
+"scene": "towers2",
+"shot": 1,
+"at": 64.10739130434783,
+"pos": 330,
+"first": 1534,
+"frames": 120
+},
+{
+"line": "They looked",
+"set": "far",
+"scene": "b_caravan",
+"shot": 3,
+"at": 68.69043478260869,
+"pos": 330,
+"first": 1644,
+"frames": 91
+},
+{
+"line": "Towers",
+"set": "empty",
+"scene": "towers2",
+"shot": 3,
+"at": 72.08391304347826,
+"pos": 330,
+"first": 1725,
+"frames": 70
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Everyone asks when the world will end.",
+"sub": "الكل يسأل متى تنتهي الدنيا.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Almost nobody knows",
+"sub": "وقليلون يعلمون",
+"at": 3.393,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "that the first sign has already happened.",
+"sub": "أن أول العلامات قد وقعت.",
+"at": 5.048,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "One day, a stranger came to the Prophet, peace be upon him.",
+"sub": "في يوم جاء غريب إلى النبي ﷺ.",
+"at": 8.761,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "White clothes. Black hair. No dust from the road.",
+"sub": "ثياب بيض، وشعر أسود، ولا أثر للسفر.",
+"at": 14.329,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He asked: when is the Hour?",
+"sub": "سأله: متى الساعة؟",
+"at": 18.912,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And the Prophet said he did not know,",
+"sub": "فأخبر النبي ﷺ أنه لا يعلم،",
+"at": 21.87,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "and the stranger did not know.",
+"sub": "وأن السائل لا يعلم أيضًا.",
+"at": 25.699,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "That stranger was the angel Gabriel.",
+"sub": "كان ذلك الغريب جبريل.",
+"at": 28.977,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "If those two do not know the date,",
+"sub": "فإذا كان هذان لا يعلمان الموعد،",
+"at": 31.936,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "no video on the internet does.",
+"sub": "فلن يعلمه أي مقطع على الإنترنت.",
+"at": 35.764,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But we were given signs.",
+"sub": "لكننا أُعطينا علامات.",
+"at": 39.043,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And the first one?",
+"sub": "فما أولها؟",
+"at": 41.567,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The Prophet held up two fingers, side by side.",
+"sub": "رفع النبي ﷺ إصبعين متجاورتين.",
+"at": 43.976,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He said: I and the Hour were sent like this.",
+"sub": "وقال: بُعثت أنا والساعة كهاتين.",
+"at": 48.239,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The last messenger had come.",
+"sub": "لقد جاء آخر الرسل.",
+"at": 53.257,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The last chapter had begun.",
+"sub": "وبدأ الفصل الأخير.",
+"at": 55.781,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Then he told them something strange.",
+"sub": "ثم أخبرهم بأمر عجيب.",
+"at": 58.625,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Poor shepherds, with no shoes,",
+"sub": "رعاة فقراء حفاة،",
+"at": 61.583,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "would one day race to build the tallest towers.",
+"sub": "سيتنافسون يومًا في أعلى البنيان.",
+"at": 64.107,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "They looked around at the empty desert.",
+"sub": "نظروا حولهم إلى الصحراء الخالية.",
+"at": 68.69,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Towers? Here?",
+"sub": "بنيان؟ هنا؟",
+"at": 72.084,
+"secs": 1.22
+}
+]
+}
