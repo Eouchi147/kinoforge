@@ -1,0 +1,51 @@
+{
+ "texts": {
+  "real-rooms-00": {
+   "text": "You opened it to check the time.",
+   "lang": "en"
+  },
+  "real-rooms-01": {
+   "text": "That was forty minutes ago.",
+   "lang": "en"
+  },
+  "real-rooms-02": {
+   "text": "You are not the only one.",
+   "lang": "en"
+  },
+  "real-rooms-03": {
+   "text": "Put it in another room.",
+   "lang": "en"
+  },
+  "real-rooms-04": {
+   "text": "Then read five lines.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "d": {
+   "narrator": "d"
+  }
+ },
+ "do": [
+  [
+   "d",
+   "real-rooms-00"
+  ],
+  [
+   "d",
+   "real-rooms-01"
+  ],
+  [
+   "d",
+   "real-rooms-02"
+  ],
+  [
+   "d",
+   "real-rooms-03"
+  ],
+  [
+   "d",
+   "real-rooms-04"
+  ]
+ ]
+}
