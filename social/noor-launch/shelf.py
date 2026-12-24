@@ -5,7 +5,8 @@ from pathlib import Path
 H = Path(__file__).parent; B = 'https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/'; rows = []
 for f in sorted(glob.glob(str(H / 'captions/*.txt'))):
     s = open(f, encoding='utf-8').read(); head, *parts = re.split(r'^\[(\w+)\]\n', s, flags=re.M); k = dict(l.split(': ', 1) for l in head.strip().splitlines()); p = {parts[i]: parts[i + 1].strip() for i in range(0, len(parts), 2)}; i = Path(f).stem
-    tags = k['tags'].split(); T = ' '.join('#' + t for t in tags); yt = p['text'] + '\n\n' + p.get('youtube', '')
+    tags = k['tags'].split(); T = ' '.join('#' + t for t in tags); say = (f"The Qur'an is recited by {k['reciter']}. " if 'reciter' in k else '') + 'Narrated with an AI voice.'  # said openly: the networks ask for it
+    p['text'] = p['text'] + ('\n' if 'CC BY' in p['text'] else '\n\n') + say; p['short'] += '\n\n' + ('Background voices: VocalSet (CC BY 4.0)\n' if 'CC BY' in p['text'] else '') + say; yt = p['text'] + '\n\n' + p.get('youtube', '')
     c = {n: p['text'] for n in ('instagram', 'facebook', 'telegram', 'tiktok')}; c |= {n: p['short'] for n in ('threads', 'pinterest')}; c |= {'youtube_title': k['youtube'], 'youtube_description': yt.strip()}
     for n, lim in dict(instagram=2200, facebook=2200, telegram=1024, tiktok=2200, threads=500, pinterest=500, youtube_description=4900).items(): assert len(c[n]) + len(T) + 2 <= lim, (i, n, len(c[n]) + len(T) + 2)
     assert len(k['youtube']) < 90, (i, 'youtube title'); assert not re.search('[\u2013\u2014]|\\.\\.\\.|\u2026', s), (i, 'dash or dots'); assert re.fullmatch(r'\d{4}-\d\d-\d\d', k['day'])
