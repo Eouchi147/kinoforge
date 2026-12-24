@@ -1,0 +1,27 @@
+{
+ "texts": {
+  "myth-kaaba-00": {
+   "text": "Muslims worship a black box. Muslims all over the world bow to it every day. Myth, or truth? You have three seconds.",
+   "lang": "en"
+  },
+  "myth-kaaba-02": {
+   "text": "So why face it? Because Muslims all over the world need one direction. It is a compass, not a god.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "a": {
+   "narrator": "a"
+  }
+ },
+ "do": [
+  [
+   "a",
+   "myth-kaaba-00"
+  ],
+  [
+   "a",
+   "myth-kaaba-02"
+  ]
+ ]
+}
