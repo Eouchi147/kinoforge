@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- **Noor, sixth film on the shelf: the astrolabe (Made by Muslims), 30 Dec** (Sam's yes by card, 19:57 UTC): cover, caption with sources, list rebuilt. Sam also said yes to sending the Mac's film pieces to the public release `noor-videos`. Captions of all films now say who recites and that the narrator is an AI voice; `noor-long` uploads to `noor-videos` (agent sessions cannot create releases). The hosts api.polyhaven.com and dl.polyhaven.org are open to the sessions (CC0 places for backgrounds). Cost 0.
 - Noor launch: the five approved films get covers (`social/noor-launch/covers.mjs`), captions for every network (`captions/*.txt`, checked by `shelf.py`) and a list the website reads (`manifest.json`), one a day from 25 Dec. New lane `noor-shelf.yml` puts them on the release `noor-videos`, which Sam made. Posting copies stay under 45 MB because Telegram stops at 50. Free.
 - Noor: Sam asks for at least 500 new films. `social/noor-films/scripts/slate/` lists 439 more (572 in all, 19 series), each with its source named; the hadiths of the five collections kept here were printed and compared, the rest is checked while each script is written; the first forty new scripts are written (`src/line.txt`, One Line). Free.
 - Noor, Made by Muslims: the astrolabe film is whole (62.8 s, words and sound laid), sent to Sam. Free.
