@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 24 Dec 2026
+- Noor, Creations of Allah: the mountain that loves you drawn whole (`noor-creations/mountain.js`): one red ridge, one camera, through a dawn, a night, an evening of seventy lamps and a dawn; 59:21 up to its first pause in the reciter's voice; nobody drawn. Timed by guess until its takes land. Free.
 - Noor, Tonight's Juz: night 30 drawn as a pop-up paper book (`noor-creations/juz30.js`), 94:5-6 with its recitation in silence. Say It Right, The Names and this one wait for their voices: the 1,000 free requests of the day ran out at 04:00 UTC, jobs 25 and 26 stopped and go again after 00:00 UTC. Free.
 - Noor, The Names: first film drawn (`noor-creations/wadud.js`): one long pull back from a lonely cup to a hillside city whose lit windows write the Name, a mother and child as two lights, and home again. 85:14 with its recitation in silence. Waiting for job 26. Free.
 - Noor, Say It Right: first film of the series drawn (`noor-creations/salam.js`): the greeting comes apart into blocks, one for each sound, and a cut-open drawing shows where the hard letter is made. Timed by the takes (`salam_time.py`), waiting for job 26. Free.
