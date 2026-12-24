@@ -1,0 +1,239 @@
+{
+ "texts": {
+  "say-salam-f00": {
+   "text": "You want to say hello to your Muslim neighbour. And you are afraid to get it wrong. Don't be. It will make their day. Listen to how it goes.",
+   "lang": "en"
+  },
+  "say-salam-f01": {
+   "text": "السَّلَامُ عَلَيْكُمْ",
+   "lang": "ar"
+  },
+  "say-salam-f02": {
+   "text": "It has two parts. The first part is peace.",
+   "lang": "en"
+  },
+  "say-salam-f03": {
+   "text": "السَّلَامُ",
+   "lang": "ar"
+  },
+  "say-salam-f04": {
+   "text": "And the second part is: on you.",
+   "lang": "en"
+  },
+  "say-salam-f05": {
+   "text": "عَلَيْكُمْ",
+   "lang": "ar"
+  },
+  "say-salam-f06": {
+   "text": "The second part begins with a letter from deep in the throat. Try to say \"ah\", and squeeze it a little.",
+   "lang": "en"
+  },
+  "say-salam-f07": {
+   "text": "عَ. عَلَيْكُمْ",
+   "lang": "ar"
+  },
+  "say-salam-f08": {
+   "text": "Can't do it yet? That is fine. Say it anyway.",
+   "lang": "en"
+  },
+  "say-salam-f09": {
+   "text": "And if someone says it to you first, you turn it around.",
+   "lang": "en"
+  },
+  "say-salam-f10": {
+   "text": "وَعَلَيْكُمُ السَّلَامُ",
+   "lang": "ar"
+  },
+  "say-salam-f11": {
+   "text": "You are not only saying hello. You are telling someone: you are safe with me.",
+   "lang": "en"
+  },
+  "say-salam-f12": {
+   "text": "Try it on the first person you see tomorrow.",
+   "lang": "en"
+  },
+  "say-salam-f13": {
+   "text": "السَّلَامُ عَلَيْكُمْ",
+   "lang": "ar"
+  },
+  "juz-30-f00": {
+   "text": "Tonight, the imam reaches the end. Thirty seven small chapters. You know some of them since you were little. Say them in your heart as he reads.",
+   "lang": "en"
+  },
+  "juz-30-f01": {
+   "text": "The sky opens. The mountains move like wool. A baby girl is asked: for what crime were you killed? An atom of good is weighed.",
+   "lang": "en"
+  },
+  "juz-30-f02": {
+   "text": "And to a man who feared that God had left him: your Lord has not left you. Then a promise. And it is said twice.",
+   "lang": "en"
+  },
+  "juz-30-f03": {
+   "text": "Twice. So that you believe it.",
+   "lang": "en"
+  },
+  "juz-30-f04": {
+   "text": "And after the last chapter, many imams go back to the first page. Because you do not finish this book. You begin again.",
+   "lang": "en"
+  },
+  "names-wadud-f00": {
+   "text": "You can be in a room full of people and still feel that nobody loves you.",
+   "lang": "en"
+  },
+  "names-wadud-f01": {
+   "text": "There is a Name for that moment.",
+   "lang": "en"
+  },
+  "names-wadud-f02": {
+   "text": "It means: the Most Loving. Not love you have to earn by being perfect. Love that acts. Love that gives first.",
+   "lang": "en"
+  },
+  "names-wadud-f03": {
+   "text": "One day, a mother lost her child in a crowd. She ran. She searched. And when she found him, she held him to her heart.",
+   "lang": "en"
+  },
+  "names-wadud-f04": {
+   "text": "The Prophet, peace be upon him, asked: would this mother throw her child into a fire? Never, they said.",
+   "lang": "en"
+  },
+  "names-wadud-f05": {
+   "text": "He said: God is kinder to you than this mother is to her child.",
+   "lang": "en"
+  },
+  "names-wadud-f06": {
+   "text": "The Qur'an puts this Name beside another one: the Forgiving, the Most Loving. He forgives you, and He still loves you.",
+   "lang": "en"
+  },
+  "names-wadud-f07": {
+   "text": "So tonight, when it is quiet, call Him by it.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "d": {
+   "narrator": "d"
+  },
+  "a": {
+   "narrator": "a"
+  },
+  "f": {
+   "narrator": "f"
+  },
+  "weston": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "weston",
+   "format": "pcm",
+   "pcm_rate": 44100
+  }
+ },
+ "do": [
+  [
+   "d",
+   "say-salam-f00"
+  ],
+  [
+   "weston",
+   "say-salam-f01"
+  ],
+  [
+   "d",
+   "say-salam-f02"
+  ],
+  [
+   "weston",
+   "say-salam-f03"
+  ],
+  [
+   "d",
+   "say-salam-f04"
+  ],
+  [
+   "weston",
+   "say-salam-f05"
+  ],
+  [
+   "d",
+   "say-salam-f06"
+  ],
+  [
+   "weston",
+   "say-salam-f07"
+  ],
+  [
+   "d",
+   "say-salam-f08"
+  ],
+  [
+   "d",
+   "say-salam-f09"
+  ],
+  [
+   "weston",
+   "say-salam-f10"
+  ],
+  [
+   "d",
+   "say-salam-f11"
+  ],
+  [
+   "d",
+   "say-salam-f12"
+  ],
+  [
+   "weston",
+   "say-salam-f13"
+  ],
+  [
+   "a",
+   "juz-30-f00"
+  ],
+  [
+   "a",
+   "juz-30-f01"
+  ],
+  [
+   "a",
+   "juz-30-f02"
+  ],
+  [
+   "a",
+   "juz-30-f03"
+  ],
+  [
+   "a",
+   "juz-30-f04"
+  ],
+  [
+   "f",
+   "names-wadud-f00"
+  ],
+  [
+   "f",
+   "names-wadud-f01"
+  ],
+  [
+   "f",
+   "names-wadud-f02"
+  ],
+  [
+   "f",
+   "names-wadud-f03"
+  ],
+  [
+   "f",
+   "names-wadud-f04"
+  ],
+  [
+   "f",
+   "names-wadud-f05"
+  ],
+  [
+   "f",
+   "names-wadud-f06"
+  ],
+  [
+   "f",
+   "names-wadud-f07"
+  ]
+ ]
+}
