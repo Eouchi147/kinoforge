@@ -1,7 +1,7 @@
 {
 "film": "culture-wedding",
 "fps": 24,
-"frames": 1721,
+"frames": 1317,
 "fade": 10,
 "shots": [
 {
@@ -12,36 +12,36 @@
 "at": 0.0,
 "pos": 960,
 "first": 0,
-"frames": 257
+"frames": 185
 },
 {
 "line": "Islam never asked",
 "set": "dark",
 "scene": "wedding2",
 "shot": 1,
-"at": 10.500434782608696,
+"at": 7.49,
 "pos": 420,
-"first": 247,
-"frames": 78
+"first": 175,
+"frames": 66
 },
 {
 "line": "Culture asks",
 "set": "chairs",
 "scene": "wedding2",
 "shot": 2,
-"at": 13.344347826086958,
+"at": 9.850000000000001,
 "pos": 330,
-"first": 315,
-"frames": 71
+"first": 231,
+"frames": 56
 },
 {
 "line": "How much gold",
 "set": "gold",
 "scene": "wedding2",
 "shot": 3,
-"at": 15.86826086956522,
+"at": 11.770000000000001,
 "pos": 330,
-"first": 376,
+"first": 277,
 "frames": 99
 },
 {
@@ -49,100 +49,100 @@
 "set": "plain",
 "scene": "wedding2",
 "shot": 5,
-"at": 19.581739130434784,
+"at": 15.46,
 "pos": 300,
-"first": 465,
-"frames": 306
+"first": 366,
+"frames": 211
 },
 {
 "line": "even a ring",
 "set": "ring",
 "scene": "wedding2",
 "shot": 6,
-"at": 31.936086956521738,
+"at": 23.82,
 "pos": 330,
-"first": 761,
-"frames": 89
+"first": 567,
+"frames": 71
 },
 {
 "line": "He looked",
 "set": "noring",
 "scene": "wedding2",
 "shot": 7,
-"at": 35.21478260869565,
+"at": 26.36,
 "pos": 300,
-"first": 840,
-"frames": 102
+"first": 628,
+"frames": 73
 },
 {
 "line": "Only the clothes",
 "set": "cloak",
 "scene": "r_rooms",
 "shot": 2,
-"at": 39.04304347826087,
+"at": 29.0,
 "pos": 330,
-"first": 932,
-"frames": 89
+"first": 691,
+"frames": 76
 },
 {
 "line": "So the Prophet asked",
 "set": "slate",
 "scene": "objects",
 "shot": 13,
-"at": 42.321739130434786,
+"at": 31.76,
 "pos": 330,
-"first": 1011,
-"frames": 183
+"first": 757,
+"frames": 122
 },
 {
 "line": "And with that",
 "set": "cups",
 "scene": "house",
 "shot": 9,
-"at": 49.54347826086957,
+"at": 36.42,
 "pos": 330,
-"first": 1184,
-"frames": 89
+"first": 869,
+"frames": 76
 },
 {
 "line": "And if money is short",
 "set": "sky",
 "scene": "above",
 "shot": 2,
-"at": 52.822173913043486,
+"at": 39.160000000000004,
 "pos": 760,
-"first": 1263,
-"frames": 193
+"first": 935,
+"frames": 153
 },
 {
 "line": "Celebrate",
 "set": "feast",
 "scene": "r_palms",
 "shot": 11,
-"at": 60.44869565217392,
+"at": 45.120000000000005,
 "pos": 330,
-"first": 1446,
-"frames": 70
+"first": 1078,
+"frames": 83
 },
 {
 "line": "But never let",
 "set": "night",
 "scene": "r_palms",
 "shot": 12,
-"at": 62.97260869565218,
+"at": 48.18000000000001,
 "pos": 330,
-"first": 1506,
-"frames": 113
+"first": 1151,
+"frames": 74
 },
 {
 "line": "Parents",
 "set": "door",
 "scene": "r_rooms",
 "shot": 4,
-"at": 67.23565217391305,
+"at": 50.82000000000001,
 "pos": 330,
-"first": 1609,
-"frames": 112
+"first": 1215,
+"frames": 102
 }
 ],
 "words": [
@@ -151,133 +151,133 @@
 "text": "They love each other. They are ready.",
 "sub": "يحبّان بعضهما، وهما مستعدّان.",
 "at": 0.0,
-"secs": 3.393
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "But they cannot marry,",
 "sub": "لكنهما لا يستطيعان الزواج،",
-"at": 3.393,
-"secs": 2.089
+"at": 2.48,
+"secs": 1.54
 },
 {
 "kind": "line",
 "text": "because the party costs more than a year of work.",
 "sub": "لأن الحفلة تكلّف عمل سنة كاملة.",
-"at": 5.483,
-"secs": 4.698
+"at": 4.02,
+"secs": 3.15
 },
 {
 "kind": "line",
 "text": "Islam never asked for that.",
 "sub": "الإسلام لم يطلب ذلك يومًا.",
-"at": 10.5,
-"secs": 2.524
+"at": 7.49,
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "Culture asks: how many guests?",
 "sub": "العادات تسأل: كم عدد الضيوف؟",
-"at": 13.344,
-"secs": 2.524
+"at": 9.85,
+"secs": 1.92
 },
 {
 "kind": "line",
 "text": "How much gold? What will people say?",
 "sub": "كم من الذهب؟ وماذا سيقول الناس؟",
-"at": 15.868,
-"secs": 3.393
+"at": 11.77,
+"secs": 3.37
 },
 {
 "kind": "line",
 "text": "Now meet a man who had nothing.",
 "sub": "والآن تعرّف على رجل لا يملك شيئًا.",
-"at": 19.582,
-"secs": 3.393
+"at": 15.46,
+"secs": 2.38
 },
 {
 "kind": "line",
 "text": "He came to the Prophet, peace be upon him, to marry.",
 "sub": "جاء إلى النبي ﷺ يريد الزواج.",
-"at": 22.975,
-"secs": 5.133
+"at": 17.84,
+"secs": 3.2
 },
 {
 "kind": "line",
 "text": "The Prophet said: find something to give her,",
 "sub": "فقال له: التمس شيئًا تعطيها،",
-"at": 28.108,
-"secs": 3.828
+"at": 21.04,
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "even a ring made of iron.",
 "sub": "ولو خاتمًا من حديد.",
-"at": 31.936,
-"secs": 2.959
+"at": 23.82,
+"secs": 2.22
 },
 {
 "kind": "line",
 "text": "He looked. He did not even have that.",
 "sub": "بحث، فلم يجد حتى ذلك.",
-"at": 35.215,
-"secs": 3.828
+"at": 26.36,
+"secs": 2.64
 },
 {
 "kind": "line",
 "text": "Only the clothes he was wearing.",
 "sub": "لم يكن لديه إلا ثوبه.",
-"at": 39.043,
-"secs": 2.959
+"at": 29.0,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "So the Prophet asked: what do you know of the Qur'an?",
 "sub": "فسأله النبي: ماذا معك من القرآن؟",
-"at": 42.322,
-"secs": 5.133
+"at": 31.76,
+"secs": 3.18
 },
 {
 "kind": "line",
 "text": "He named some chapters.",
 "sub": "فعدّد بعض السور.",
-"at": 47.454,
-"secs": 2.089
+"at": 34.94,
+"secs": 1.48
 },
 {
 "kind": "line",
 "text": "And with that, they were married.",
 "sub": "فزوّجه بما معه من القرآن.",
-"at": 49.543,
-"secs": 2.959
+"at": 36.42,
+"secs": 2.42
 },
 {
 "kind": "line",
 "text": "And if money is short, the Qur'an says: God will provide for them from His bounty.",
 "sub": "وإن قلّ المال، فالقرآن يقول: يُغنهم الله من فضله.",
-"at": 52.822,
-"secs": 7.307
+"at": 39.16,
+"secs": 5.64
 },
 {
 "kind": "line",
 "text": "Celebrate. Feed people. Be happy.",
 "sub": "احتفلوا، وأطعموا الناس، وافرحوا.",
-"at": 60.449,
-"secs": 2.524
+"at": 45.12,
+"secs": 3.06
 },
 {
 "kind": "line",
 "text": "But never let a party keep two people apart.",
 "sub": "لكن لا تجعلوا الزواج ينتظر حفلة.",
-"at": 62.973,
-"secs": 4.263
+"at": 48.18,
+"secs": 2.64
 },
 {
 "kind": "line",
 "text": "Parents, you can open this door.",
 "sub": "أيها الآباء، هذا الباب بأيديكم.",
-"at": 67.236,
-"secs": 2.959
+"at": 50.82,
+"secs": 2.54
 }
 ]
 }

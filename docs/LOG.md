@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 24 Dec 2026
+- 01:15 Noor videos (branch `claude/project-thread-wvf1ax`, not on `main`): three new styles built from free parts: `social/noor-kalima` (Arabic written in ink as it is spoken), `social/noor-story` (documentary: engraved map from real height data, Muybridge's 1887 elephant and pigeon, The Met, public domain), `social/noor-montage` (paper montage, Smithsonian CC0 cut-outs); first voiced shorts sent to render (culture-wedding, myth-kaaba). Before it, 23 Dec: the 3D, quiz, voice, sound and long film lanes (`.github/workflows/noor-*.yml`, `social/noor-*`). Cost: 0.
+
 ## 8 Dec 2026
 - 04:36 Busier stories: series batch 10 rendered and checked (runs 47981807687, 47984425967, 47985396486); 10 page copies, every scene's middle and end frame read; page https://claude.ai/artifact/KRj5yMvPAhrmgBdpxnf4zN; LEDGER rows rendered. 178 videos, the six months complete. Free runners.
 - 04:17 Busier stories: batch 10 fixes from the render sheets: mf-ai-most bars start at "Two" so both counts finish before "It tripled"; fw-music-lessons booking sheet rises to y 90 so it no longer slices the school name. Re-render by dispatch. Free runners.

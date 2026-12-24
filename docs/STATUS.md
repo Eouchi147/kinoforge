@@ -1,5 +1,8 @@
 # Status (updated 24 Nov 2026 10:25 UTC for a private test series; 17 Nov for the standing instruction; the sections below those are as of 23 Oct 2026, director paid mode)
 
+
+## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- 24 Dec (01:15 UTC): style previews go to the owner one by one for approval; nothing is published. Lanes: `noor-3d`, `noor-quiz`, `noor-voices`, `noor-long`, `noor-assets`, `noor-pro`. Long Ramadan films (The Cave first) are in production in the approved 3D look. Free runners only.
 ## Busier educational shorts (Sam, 3 Dec; samples waiting on his pick)
 - 8 Dec (04:45 UTC): 178 Busier videos exist and are on their pages for Sam: 47 After hours, 26 true stories, 5 series samples and ten batches of ten (batch 10, the last of the six months: https://claude.ai/artifact/KRj5yMvPAhrmgBdpxnf4zN). Posting approved by Sam 7 Dec: 21 Reels scheduled by hand in Business Suite, 7 PM Toronto daily on FB and IG, Dec 8 to Dec 28; Dec 29 onward goes through Busier HQ's Meta posting for his approval. Upload copies of the first 28 on branch claude/project-thread-p0w2yy (reels-upload/).
 - 7 Dec (18:49 UTC): 158 Busier videos exist and are on their pages for Sam: 47 After hours, 26 true stories (one a week for six months), 5 series samples and eight batches of ten (batch 6 https://claude.ai/artifact/KK9nviD2pz6sq1b8sTssY9 with the AI episode remade on 2023 figures, batch 7 https://claude.ai/artifact/FZEoJDhTMaJZVLkhpS4xHJ, batch 8 https://claude.ai/artifact/M3LjyHjsMQ19jHn6HzGjBY). Sam said "All good continue" to batches 6 and 7. About 19 more series episodes make four a week for 26 weeks. Nothing is posted.

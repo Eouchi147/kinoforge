@@ -29,7 +29,9 @@ SHOTS = [
  V('saddle', dict(GOLD, sun=9), ((.1, .3, .72), (-.95, 1.95, .25)), ((-.35, .35, .66), (-.95, 1.95, .24)), (32, 34), door=1.5),
  # the prayer mat, that dawn and today
  V('mat', DAWN, ((-.25, -1.6, .85), (.45, .55, .02)), ((-.05, -1.25, .72), (.5, .6, .02)), (34, 36), door=0),
- V('mat glass', dict(DAWN, sun=6), ((.0, -1.5, .75), (.7, 1.2, .35)), ((.2, -1.75, .85), (.75, 1.4, .55)), (30, 28), door=0)]
+ V('mat glass', dict(DAWN, sun=6), ((.0, -1.5, .75), (.7, 1.2, .35)), ((.2, -1.75, .85), (.75, 1.4, .55)), (30, 28), door=0),
+ # one cloak, seen from closer, for the upright films
+ V('cloak lampb', NIGHT, ((-.95, -.15, .78), (-.27, .9, .13)), ((-.72, -.1, .70), (-.25, .9, .13)), (30, 32), key=((-1.3, -.4, 1.7), (-.25, .9, .1), 16, .35, W_))]
 HS.SHOTS = SHOTS; DURATION = EACH * len(SHOTS); THREAD = ('#b5382a', '#2f6b8a', '#d9a441', '#4c7a44', '#e6dcc8', '#7a3b6b')
 def build(bpy, ctx):
     S = HS.build(bpy, ctx); K, G, M = S['K'], S['G'], bpy.data.materials; g = lambda k, *o: (G.setdefault(k, []).extend(x for x in o if x), o[0])[1]; rng = np.random.default_rng(23); linen, wool, wood, dark, pot, leather = M['linen'], M['wool'], M['wood'], M['beam'], M['pot'], M['leather'] if 'leather' in M else K.mat('leather', '#7a4b2b', .6, bump=(40, .4, .004))
