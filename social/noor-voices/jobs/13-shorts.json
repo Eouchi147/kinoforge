@@ -1,0 +1,209 @@
+{
+ "texts": {
+  "myth-kaaba-00": {
+   "text": "Muslims worship a black box. A billion people bow to it every day. Myth, or truth? You have three seconds.",
+   "lang": "en"
+  },
+  "myth-kaaba-01": {
+   "text": "This is the box. It is an old stone house. Inside is a plain room, with nothing to worship.",
+   "lang": "en"
+  },
+  "myth-kaaba-02": {
+   "text": "So why face it? Because a billion people need one direction. It is a compass, not a god.",
+   "lang": "en"
+  },
+  "myth-kaaba-03": {
+   "text": "At one time, the first Muslims faced Jerusalem, for more than a year. The direction changed. The God they prayed to did not.",
+   "lang": "en"
+  },
+  "myth-kaaba-04": {
+   "text": "One day, a man climbed on top of it and called everyone to prayer. Nobody stands on top of their god.",
+   "lang": "en"
+  },
+  "myth-kaaba-05": {
+   "text": "And the second leader after the Prophet spoke to its famous black stone. He said: I know you are only a stone. You cannot harm, and you cannot help.",
+   "lang": "en"
+  },
+  "myth-kaaba-06": {
+   "text": "The Qur'an says who to worship.",
+   "lang": "en"
+  },
+  "myth-kaaba-07": {
+   "text": "Not the house. The Lord of the house. Worship a black box? Myth.",
+   "lang": "en"
+  },
+  "culture-wedding-00": {
+   "text": "They love each other. They are ready. But they cannot marry, because the party costs more than a year of work.",
+   "lang": "en"
+  },
+  "culture-wedding-01": {
+   "text": "Islam never asked for that.",
+   "lang": "en"
+  },
+  "culture-wedding-02": {
+   "text": "Culture asks: how many guests? How much gold? What will people say?",
+   "lang": "en"
+  },
+  "culture-wedding-03": {
+   "text": "Now meet a man who had nothing. He came to the Prophet, peace be upon him, to marry. The Prophet said: find something to give her, even a ring made of iron.",
+   "lang": "en"
+  },
+  "culture-wedding-04": {
+   "text": "He looked. He did not even have that. Only the clothes he was wearing.",
+   "lang": "en"
+  },
+  "culture-wedding-05": {
+   "text": "So the Prophet asked: what do you know of the Qur'an? He named some chapters. And with that, they were married.",
+   "lang": "en"
+  },
+  "culture-wedding-06": {
+   "text": "And if money is short, the Qur'an says: God will provide for them from His bounty.",
+   "lang": "en"
+  },
+  "culture-wedding-07": {
+   "text": "Celebrate. Feed people. Be happy. But never let a party keep two people apart. Parents, you can open this door.",
+   "lang": "en"
+  },
+  "made-astrolabe-00": {
+   "text": "It fits in your hand. It tells you the time, where you are, and which way to pray. And it has no battery.",
+   "lang": "en"
+  },
+  "made-astrolabe-01": {
+   "text": "It is made of brass. And it opens.",
+   "lang": "en"
+  },
+  "made-astrolabe-02": {
+   "text": "The bottom is the earth, where you stand. On top of it, a thin plate for your city. Travel to another city, and you change the plate. Like a new map.",
+   "lang": "en"
+  },
+  "made-astrolabe-03": {
+   "text": "And above that, the sky. Every curl of metal points at a real star. Turn it, and the night turns in your hand.",
+   "lang": "en"
+  },
+  "made-astrolabe-04": {
+   "text": "The Greeks had the first idea. Then Muslims had a problem to solve. Five prayers a day, at the right moment, facing one city, from anywhere on earth.",
+   "lang": "en"
+  },
+  "made-astrolabe-05": {
+   "text": "So they made it better, and better. One man wrote a book with hundreds of ways to use it. And in Aleppo, a woman made them for the ruler.",
+   "lang": "en"
+  },
+  "made-astrolabe-06": {
+   "text": "Lift it. Find one star. Turn the sky until it fits. Now you know what time it is.",
+   "lang": "en"
+  },
+  "made-astrolabe-07": {
+   "text": "They looked up to know when to bow down.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "a": {
+   "narrator": "a"
+  },
+  "d": {
+   "narrator": "d"
+  },
+  "f": {
+   "narrator": "f"
+  }
+ },
+ "do": [
+  [
+   "a",
+   "myth-kaaba-00"
+  ],
+  [
+   "a",
+   "myth-kaaba-01"
+  ],
+  [
+   "a",
+   "myth-kaaba-02"
+  ],
+  [
+   "a",
+   "myth-kaaba-03"
+  ],
+  [
+   "a",
+   "myth-kaaba-04"
+  ],
+  [
+   "a",
+   "myth-kaaba-05"
+  ],
+  [
+   "a",
+   "myth-kaaba-06"
+  ],
+  [
+   "a",
+   "myth-kaaba-07"
+  ],
+  [
+   "d",
+   "culture-wedding-00"
+  ],
+  [
+   "d",
+   "culture-wedding-01"
+  ],
+  [
+   "d",
+   "culture-wedding-02"
+  ],
+  [
+   "d",
+   "culture-wedding-03"
+  ],
+  [
+   "d",
+   "culture-wedding-04"
+  ],
+  [
+   "d",
+   "culture-wedding-05"
+  ],
+  [
+   "d",
+   "culture-wedding-06"
+  ],
+  [
+   "d",
+   "culture-wedding-07"
+  ],
+  [
+   "f",
+   "made-astrolabe-00"
+  ],
+  [
+   "f",
+   "made-astrolabe-01"
+  ],
+  [
+   "f",
+   "made-astrolabe-02"
+  ],
+  [
+   "f",
+   "made-astrolabe-03"
+  ],
+  [
+   "f",
+   "made-astrolabe-04"
+  ],
+  [
+   "f",
+   "made-astrolabe-05"
+  ],
+  [
+   "f",
+   "made-astrolabe-06"
+  ],
+  [
+   "f",
+   "made-astrolabe-07"
+  ]
+ ]
+}
