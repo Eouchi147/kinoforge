@@ -1,0 +1,59 @@
+{
+ "texts": {
+  "creations-bee-05": {
+   "text": "Who taught her? The Qur'an answers.",
+   "lang": "en"
+  },
+  "creations-bee-06": {
+   "text": "A man won the Nobel Prize for working that out.",
+   "lang": "en"
+  },
+  "creations-bee-07": {
+   "text": "In her whole life, she makes a few drops of honey. Not even a small spoon. She will never see the full jar.",
+   "lang": "en"
+  },
+  "creations-bee-08": {
+   "text": "She does her part, and she trusts the plan.",
+   "lang": "en"
+  },
+  "creations-bee-09": {
+   "text": "And what comes out of her, the Qur'an says, is a drink of many colours, with healing for people.",
+   "lang": "en"
+  },
+  "creations-bee-10": {
+   "text": "So if you feel that what you do is too small, think of her. The One who gives a map to a bee has not forgotten to give you a way.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "a": {
+   "narrator": "a"
+  }
+ },
+ "do": [
+  [
+   "a",
+   "creations-bee-05"
+  ],
+  [
+   "a",
+   "creations-bee-06"
+  ],
+  [
+   "a",
+   "creations-bee-07"
+  ],
+  [
+   "a",
+   "creations-bee-08"
+  ],
+  [
+   "a",
+   "creations-bee-09"
+  ],
+  [
+   "a",
+   "creations-bee-10"
+  ]
+ ]
+}
