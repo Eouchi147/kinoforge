@@ -23,9 +23,9 @@ SHOTS = [
  V('knot', 'gold', ((-.10, -.42, .30), (.0, .0, .15)), ((-.04, -.33, .27), (.0, .0, .15)), (56, 62), **BACK),
  V('stones', 'gold', ((-.16, -.30, .22), (0, .0, .0)), ((-.05, -.24, .17), (0, .0, .0)), (50, 56), **LATE),
  V('iron', 'cloud', ((-1.35, -1.45, .70), (-.05, .1, .22)), ((.25, -1.55, .60), (.05, .1, .22)), (38, 40), toward=(.4, .9), sun=2.2, height=.5, sunc='#cfe0f2', soft=.2),
- V('wine', 'night', ((-.80, -1.05, .55), (0, .1, .12)), ((-.35, -.95, .44), (.05, .1, .12)), (40, 44), 26, **NT),
- V('map', 'night', ((-.55, -.95, .75), (0, .08, .0)), ((-.25, -.85, .60), (.02, .08, .0)), (38, 42), 14, **NT),
- V('map', 'night', ((.55, -.80, .34), (.20, .10, .09)), ((.10, -.82, .32), (.20, .10, .10)), (42, 46), 16, **NT),
+ V('wine', 'night', ((-.80, -1.05, .55), (0, .1, .12)), ((-.35, -.95, .44), (.05, .1, .12)), (40, 44), 75, **NT),
+ V('map', 'night', ((-.55, -.95, .75), (0, .08, .0)), ((-.25, -.85, .60), (.02, .08, .0)), (38, 42), 70, **NT),
+ V('map', 'night', ((.55, -.80, .34), (.20, .10, .09)), ((.10, -.82, .32), (.20, .10, .10)), (42, 46), 75, **NT),
  V('dates', 'dawn', ((-.40, -.50, .34), (0, .0, .13)), ((-.22, -.40, .27), (0, .0, .13)), (48, 54), **DWN),
  V('dates', 'dawn', ((.26, -.34, .24), (0, .0, .135)), ((.05, -.36, .23), (0, .0, .135)), (54, 58), **DWN),
  V('dates', 'gold', ((-.03, -.30, .42), (0, .0, .13)), ((-.02, -.22, .36), (0, .0, .13)), (52, 58), **DWN),
@@ -33,24 +33,24 @@ SHOTS = [
  V('rope', 'gold', ((-.72, -.90, .38), (.0, .05, .02)), ((-.35, -.80, .30), (.0, .05, .02)), (42, 46), **LATE),
  V('bread', 'gold', ((-.62, -.82, .48), (.0, .02, .06)), ((-.32, -.74, .38), (.0, .02, .06)), (42, 46), **LATE),
  V('bread', 'gold', ((.55, -.62, .30), (.12, .02, .06)), ((.36, -.58, .27), (.13, .02, .06)), (46, 52), **BACK),
- V('purse', 'dusk', ((-.40, -.52, .36), (.0, .02, .03)), ((-.18, -.46, .28), (.0, .02, .03)), (46, 52), 7, toward=(.5, .8), sun=.6, height=.2),
- V('neck coins', 'night', ((-.46, -.55, .42), (.02, .0, .02)), ((-.22, -.44, .30), (.0, .0, .02)), (44, 52), 9, **NT),
- V('neck', 'night', ((.26, -.36, .22), (.0, .0, .01)), ((.04, -.36, .21), (.0, .0, .01)), (50, 56), 8, **NT),
- V('neck', 'night', ((-.13, -.20, .11), (-.03, -.02, .008)), ((-.02, -.20, .10), (.02, -.025, .008)), (58, 64), 8, **NT),
- V('neck', 'night', ((.0, -.36, .10), (.0, .05, .04)), ((.0, -.40, .10), (.05, .3, .11)), (46, 42), 9, **NT),
- V('neckfold', 'night', ((-.30, -.50, .32), (.0, .0, .03)), ((-.12, -.48, .28), (.0, .0, .03)), (48, 52), 8, **NT),
+ V('purse', 'dusk', ((-.40, -.52, .36), (.0, .02, .03)), ((-.18, -.46, .28), (.0, .02, .03)), (46, 52), 45, toward=(.5, .8), sun=1.6, height=.2),
+ V('neck coins', 'night', ((-.46, -.55, .42), (.02, .0, .02)), ((-.22, -.44, .30), (.0, .0, .02)), (44, 52), 24, **NT),
+ V('neck', 'night', ((.26, -.36, .22), (.0, .0, .01)), ((.04, -.36, .21), (.0, .0, .01)), (50, 56), 20, **NT),
+ V('neck', 'night', ((-.13, -.20, .11), (-.03, -.02, .008)), ((-.02, -.20, .10), (.02, -.025, .008)), (58, 64), 20, **NT),
+ V('neck', 'night', ((.0, -.36, .10), (.0, .05, .04)), ((.0, -.40, .10), (.05, .3, .11)), (46, 42), 22, **NT),
+ V('neckfold', 'night', ((-.30, -.50, .32), (.0, .0, .03)), ((-.12, -.48, .28), (.0, .0, .03)), (48, 52), 20, **NT),
  V('bread', 'dawn', ((-.05, -.86, .40), (.0, .02, .05)), ((-.03, -.70, .33), (.0, .02, .05)), (42, 46), **DWN),
  V('knot', 'dawn', ((-.42, -.50, .30), (.0, .0, .15)), ((-.24, -.46, .28), (.0, .0, .15)), (50, 56), **DWN),
  V('spears', 'dusk', ((-6, -14, .9), (0, 2, 1.7)), ((-6, -13.4, .9), (0, 2, 3.0)), (38, 38), toward=(.1, 1), sun=2.6, height=.10)]
 STEP = {18: 1}; DURATION = EACH * len(SHOTS)
 def date(K, dm, name='date'):  # one date: wrinkled, a little cap where it hung
-    o = K.lathe(name, [(0, -.021)] + [(.0108 * math.sin(a) ** .72, -.021 * math.cos(a)) for a in np.linspace(.12, 3.02, 22)] + [(0, .021)], dm, 36); v = np.array([q.co[:] for q in o.data.vertices]); a = np.arctan2(v[:, 1], v[:, 0]); n = noise(a * 2.2 + 9, v[:, 2] * 60 + 4, 7, 4, ridge=True); v[:, :2] *= (.90 + .20 * n)[:, None]; o.data.vertices.foreach_set('co', v.reshape(-1).astype(np.float32)); o.data.update(); me = o.data; K.D.objects.remove(o); return me
+    o = K.lathe(name, [(0, -.021)] + [(.0108 * math.sin(a) ** .72, -.021 * math.cos(a)) for a in np.linspace(.12, 3.02, 22)] + [(0, .021)], dm, 36); v = np.array([q.co[:] for q in o.data.vertices]); a = np.arctan2(v[:, 1], v[:, 0]); n = noise(np.cos(a) * 3.4 + v[:, 2] * 38 + 9, np.sin(a) * 3.4 + 4, 7, 5, ridge=True); v[:, :2] *= (.80 + .34 * n)[:, None]; o.data.vertices.foreach_set('co', v.reshape(-1).astype(np.float32)); o.data.update(); me = o.data; K.D.objects.remove(o); return me
 def build(bpy, ctx):
     K = Kit(bpy); H = Heavens(K, 3000.); G = {}; rng = np.random.default_rng(21); LP = {}
     def g(k, *o): G.setdefault(k, []).extend(x for x in o if x); return o[0]
     at = lambda k, x=0, y=0, z=0: (x, P[{'coins': 'neck'}.get(k, k)] + y, z); sand = ground(K, 'sand', [('sand_03', 1.6), ('sandy_gravel', .8)], '#f2dcb8'); hard = ground(K, 'hard', [('sandy_gravel', 1.4)], '#e2c49c'); stone = ground(K, 'stone', [('rock_boulder_dry', 1.1)], '#e0cdb0'); clay = tile(K, 'clayf', 'clay_plaster', 1.2, '#c49a72', bump=1.2)
     wood = tile(K, 'wood', 'wood_table_worn', .8, '#7a5a3e', bump=1.4); linen = tile(K, 'linen', 'rough_linen', .22, '#d8cbb0', rough=.96, bump=1.4); wool = tile(K, 'wool', 'rough_linen', .26, '#6d5138', rough=.97, bump=1.6); redw = tile(K, 'redw', 'rough_linen', .22, '#7d2e22', rough=.97, bump=1.6); blue = tile(K, 'bluew', 'rough_linen', .2, '#2f4a5c', rough=.96, bump=1.5); lea = tile(K, 'lea', 'clay_plaster', .3, '#6f452a', rough=.62, bump=1.); rope = K.mat('rope', '#a1814f', .97, bump=(240, .9, .003), Specular_IOR_Level=.1)
-    pot = K.mat('pot', '#a5694a', .75, bump=(26, .35, .003)); pale = K.mat('pale', '#c9a27c', .8, bump=(26, .35, .003)); silver = K.mat('silver', '#cfd2d4', .22, 1, bump=(60, .12, .001)); brass = K.mat('brass', '#b08a48', .3, 1, bump=(60, .12, .001)); steel = K.mat('steel', '#9ba1a8', .34, 1, bump=(30, .25, .002)); gold = K.mat('gold', '#e0ae52', .22, 1, bump=(120, .15, .0006)); water = K.mat('water', '#eef6f8', .0, Transmission_Weight=1., IOR=1.33); dm = K.mat('dt', '#3f1c0c', .26, bump=(260, .35, .0006), Coat_Weight=.5, Coat_Roughness=.2); pit = K.mat('pit', '#a07a50', .7, bump=(300, .5, .0008)); crust = K.mat('crust', '#c08c50', .85, bump=(26, .8, .006)); dme = date(K, dm); silk = K.mat('silk', '#8a2438', .34, Sheen_Weight=.6)
+    pot = K.mat('pot', '#a5694a', .75, bump=(26, .35, .003)); pale = K.mat('pale', '#c9a27c', .8, bump=(26, .35, .003)); silver = K.mat('silver', '#cfd2d4', .22, 1, bump=(60, .12, .001)); brass = K.mat('brass', '#b08a48', .3, 1, bump=(60, .12, .001)); steel = K.mat('steel', '#9ba1a8', .34, 1, bump=(30, .25, .002)); gold = K.mat('gold', '#e0ae52', .22, 1, bump=(120, .15, .0006)); water = K.mat('water', '#eef6f8', .0, Transmission_Weight=1., IOR=1.33); dm = K.mat('dt', '#6e3516', .44, bump=(260, .35, .0006), Coat_Weight=.5, Coat_Roughness=.2); pit = K.mat('pit', '#a07a50', .7, bump=(300, .5, .0008)); crust = K.mat('crust', '#c08c50', .85, bump=(26, .8, .006)); dme = date(K, dm); silk = K.mat('silk', '#8a2438', .34, Sheen_Weight=.6)
     pm = K.D.materials['crust']  # darker blisters on the bread
     n, l = pm.node_tree.nodes, pm.node_tree.links; p = n['Principled BSDF']; c = n.new('ShaderNodeTexCoord'); t = n.new('ShaderNodeTexNoise'); t.inputs['Scale'].default_value = 22; t.inputs['Detail'].default_value = 5; l.new(c.outputs['Object'], t.inputs['Vector']); r = n.new('ShaderNodeValToRGB'); e = r.color_ramp.elements; e[0].position = .44; e[0].color = lin('#d9ae74'); e[1].position = .68; e[1].color = lin('#5a3214'); e.new(.58).color = lin('#b98148'); l.new(t.outputs['Fac'], r.inputs[0]); l.new(r.outputs[0], p.inputs['Base Color'])
     F = {}
