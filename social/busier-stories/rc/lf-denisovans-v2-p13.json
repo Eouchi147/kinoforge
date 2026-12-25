@@ -5,14 +5,14 @@
  "takes": [
   {
    "narrator": "a",
-   "label": "a1",
+   "label": "a3",
    "replace": {
     "Bianfu": "Byen-foo"
    }
   },
   {
    "narrator": "a",
-   "label": "a2",
+   "label": "a4",
    "replace": {
     "Bianfu": "Byen-foo"
    }

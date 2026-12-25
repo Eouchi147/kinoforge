@@ -5,14 +5,14 @@
  "takes": [
   {
    "narrator": "a",
-   "label": "a1",
+   "label": "a3",
    "replace": {
     "Luzon": "Loo-zon"
    }
   },
   {
    "narrator": "a",
-   "label": "a2",
+   "label": "a4",
    "replace": {
     "Luzon": "Loo-zon"
    }

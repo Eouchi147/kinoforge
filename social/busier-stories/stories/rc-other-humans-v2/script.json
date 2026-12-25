@@ -3,10 +3,10 @@
  "note": "Voice only, for the Residual Continuum shorts in rc-render.",
  "beats": [
   {
-   "say": "Not so long ago, you could have met another kind of human. Some of your ancestors did."
+   "say": "Not so long ago, you could have met another kind of human. And one of them could have looked at your bad tooth."
   },
   {
-   "say": "Go back {60,000|sixty thousand} years. There were at least five kinds of us, alive at the same time."
+   "say": "Go back {60,000|sixty thousand} years. There were at least five kinds of human, alive at the same time."
   },
   {
    "say": "Neanderthals. In {2026|twenty twenty-six}, one of their teeth turned up with a hole drilled in it. {59,000|Fifty-nine thousand} years ago, somebody treated a toothache."
@@ -18,7 +18,7 @@
    "say": "And the Denisovans. For years, they were a finger bone and a string of DNA. Then, in {2025|twenty twenty-five}, an old skull from China gave them a face."
   },
   {
-   "say": "So where did they all go? Partly, into us. If your family comes from outside Africa, about two percent of your DNA is Neanderthal. In parts of the Pacific, there is Denisovan too."
+   "say": "So where did they all go? Around {40,000|forty thousand} years ago, the trail goes cold. After that, nothing. Was it the climate? Were there simply too few of them? That is still an open question."
   },
   {
    "say": "A crowded planet? Strong evidence, from bones, proteins and DNA."
