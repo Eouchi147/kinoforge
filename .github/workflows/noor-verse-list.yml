@@ -1,0 +1,32 @@
+# Puts the list of verse reels in their new look (social/noor-launch/verses.json, made by verses.py) into the release noor-verses, where the website reads it. Checks a film and a still of every row first. It never makes, changes or removes a release.
+name: noor-verse-list
+on:
+  push:
+    branches: ['claude/project-thread-wvf1ax']
+    paths: ['social/noor-launch/verses.json']
+permissions: { contents: write }
+concurrency: { group: noor-verse-list }
+jobs:
+  put:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: social/noor-launch }
+      - working-directory: social/noor-launch
+        run: |
+          python3 - <<'P'
+          import json, urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+          R = json.load(open('verses.json'))['videos']; ids = [r['id'] for r in R]
+          def size(u):
+              for _ in range(3):
+                  try: return int(urllib.request.urlopen(urllib.request.Request(u, method='HEAD'), timeout=30).headers['Content-Length'])
+                  except Exception as e: last = e
+              print(u, last); return 0
+          with ThreadPoolExecutor(8) as x: V, C = list(x.map(size, [r['video'] for r in R])), list(x.map(size, [r['cover'] for r in R]))
+          bad = [i for i, v, c in zip(ids, V, C) if not (1e5 < v < 49e6 and 1e4 < c < 8e6)]; print(len(R), 'rows, bad:', bad)
+          raise SystemExit(bool(bad) or len(set(ids)) != len(ids) or not R)
+          P
+          gh release upload noor-verses verses.json --clobber
