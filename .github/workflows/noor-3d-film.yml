@@ -43,18 +43,19 @@ jobs:
         with: { pattern: 'd-${{ fromJSON(inputs.go).scene }}-*', path: parts, merge-multiple: true }
       - env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          echo "$G" | jq '{scenes: {(.scene): .}, also}' > go.json; mkdir -p parts; a=$(jq -r '.also // empty' go.json); [ -z "$a" ] || for f in $(jq -r '.scenes | keys[]' go.json); do gh run download "$a" -R ${{ github.repository }} -p "d-$f-*" -D more && cp -n more/*/*.mp4 parts/; done
+          echo "$G" | jq '{scenes: {(.scene): .}, also}' > go.json; mkdir -p parts; a=$(jq -r '.also // empty' go.json); [ -z "$a" ] || for f in $(jq -r '.scenes | keys[]' go.json); do gh run download "$a" -R ${{ github.repository }} -p "d-$f-*" -D more && cp -n more/*/*.mp4 parts/ || true; done
       - run: bash social/noor-films/setup.sh numpy scipy
       - env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           mkdir -p social/noor-3d/done
           for f in $(jq -r '.scenes | keys[]' go.json); do
             ls $PWD/parts/clean-$f-*.mp4 | sed "s/^/file '/;s/$/'/" > c.txt; ffmpeg -nostdin -y -v error -f concat -safe 0 -i c.txt -c copy -movflags +faststart social/noor-3d/done/$f-clean.mp4
+            [ -f social/noor-sound/plans/$f.json ] || { ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt; ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -c copy -movflags +faststart social/noor-3d/done/$f.mp4; continue; }  # no sound plan: the film goes up silent, its sound is laid later
             python3 social/noor-sound/mix.py social/noor-sound/plans/$f.json $(jq .scenes[\"$f\"].secs go.json) parts/$f.wav; ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt
             o=$(jq ".scenes[\"$f\"].from // 0" go.json)
             if [ "$o" != 0 ]; then ffmpeg -nostdin -y -v error -i social/noor-3d/done/$f.mp4 -frames:v $(jq -n "$o * 24 | floor") -an -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p -color_range tv first.mp4; (echo "file '$PWD/first.mp4'"; cat l.txt) > m.txt; mv m.txt l.txt; fi
             ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -i parts/$f.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart social/noor-3d/done/$f.mp4
           done
           cd social/noor-3d/done; for f in $(jq -r '.scenes | keys[]' ../../../go.json); do
-            for n in $f $f-clean; do mv $n.mp4 drawn-3d-$n.mp4; for k in 1 2 3 4; do gh release upload noor-videos drawn-3d-$n.mp4 --clobber -R ${{ github.repository }} && break; [ $k = 4 ] && exit 1; sleep $((k * 10)); done; done
+            for n in $f $f-clean; do [ -f $n.mp4 ] || continue; mv $n.mp4 drawn-3d-$n.mp4; for k in 1 2 3 4; do gh release upload noor-videos drawn-3d-$n.mp4 --clobber -R ${{ github.repository }} && break; [ $k = 4 ] && exit 1; sleep $((k * 10)); done; done
           done

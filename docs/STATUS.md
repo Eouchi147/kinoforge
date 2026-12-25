@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor: nine One Line films sent to the farm again (line_heart only joined, from run 51798263754).
 - Noor, Myth or Truth: all 33 new films drawn, waiting for the free voice (about 900 lines a night).
 - Noor, Myth or Truth: 15 of the 33 new films drawn in 3D, waiting for their voice; 18 to go.
 - Noor, The Story (engraving): all 37 films drawn; 5 on the farm, 32 wait for the deeper voice
