@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor, Myth or Truth: 15 of the 33 new films drawn in 3D, waiting for their voice; 18 to go.
 - Noor, The Story (engraving): all 37 films drawn; 5 on the farm, 32 wait for the deeper voice
 - Noor, The Story (engraving): 32 of 37 films drawn; five left to write (three, treasure, trench, wind, zakariya)
 - The Story (engraving): 24 of 37 films drawn; five render on the farm, the others wait for the free voice.

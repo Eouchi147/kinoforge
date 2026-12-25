@@ -19,3 +19,20 @@ LOOKS = {
 'asked-fast': dict(ask='Send this to a friend who asked', s=[[(0,'f-glass','sun','in')],[(0,'f-glass','sun','out'),(1,'n-cover-worship','sun','in')],[(0,'q-city','sun','right')],[(0,'j-shelf','lamp','in')],[(0,'f-kitchen','lamp','in')],[(0,'f-glass','sun','in')],[(0,'n-cover-belief','stars','in')],[(0,'f-iftar','lamp','in')]], hl=['water','aware','sees','me','secret','you']),
 'names-wadud': dict(dev=[dict(k='word', x='الودود', at=(2, 0), y=360, fs=330)], ask='Send this to someone who feels alone', s=[[(0,'n-party','lamp','in')],[(0,'k-window','stars','in')],[(0,'n-valley','sun','out')],[(0,'n-nest','sun','in')],[(0,'n-nest','sun','right')],[(0,'n-valley','sun','up')],[(0,'n-cover-worship','sun','in')],[(0,'n-cover-belief','stars','in')]], hl=['name','loving','kinder','loves','forgives']),
 'days-1': dict(ask='Send this before part 2', s=[[(0,'d-sky','dusty','in')],[(0,'d-road','dusty','in')],[(0,'d-road','dusty','right')],[(0,'n-period-7','stars','up')],[(0,'d-sky','dusty','up')],[(0,'n-cover-worship','sun','in')],[(0,'n-period-1','sea','in')],[(0,'d-sheep','dusty','right'),(2,'d-towers','sun','up')],[(0,'g-dunes','dusty','right'),(1,'d-towers','sun','up')]], hl=['already','signs','first','hour','last','towers','date'])}
+
+# Myth or Truth, the films of the big list: all drawn by stories/<film>.js. The verse stands in the script; here only how long the reader needs and, where he stops halfway, the half that is shown.
+import json as _j, os as _o
+_V = {'author': dict(sec=9.6), 'baby': dict(sec=8.4), 'changed': dict(sec=15.4), 'eve': dict(sec=16.3), 'friday': dict(sec=17.6), 'guilty': dict(sec=5.9), 'named': dict(sec=4.2, en='And has the story of Moses reached you?'), 'tired': dict(sec=13.4), 'worship': dict(sec=8.6),
+      'honour': dict(sec=9.7, en='And when the girl [who was] buried alive is asked for what sin she was killed'),  # 081008, then 081009
+      'word': dict(sec=22.6, en='Recite in the name of your Lord who created, created man from a clinging substance. Recite, and your Lord is the most Generous, who taught by the pen, taught man that which he knew not.'),  # 096001 to 096005
+      'hate': dict(sec=18.0, cut=17, en='Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes, from being righteous toward them and acting justly toward them.'),  # 060008 to its pause at 17.5 s
+      'language': dict(sec=9.9, cut=8, en='And of His signs is the creation of the heavens and the earth and the diversity of your languages and your colors.'),  # 030022 to its pause at 9.5 s
+      'priest': dict(sec=13.6, cut=11, en='And establish prayer at the two ends of the day and at the approach of the night. Indeed, good deeds do away with misdeeds.')}  # 011114 to its pause at 13.3 s
+for _n in 'animals arabs author baby better changed churches crescent cry eve fatwa friday guilty halal hardship hate honour jihad language mary monk named neighbour never priest rich sharia sick smile tired wives word worship'.split():
+    _d = _j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), 'scripts', f'myth-{_n}.json')))
+    LOOKS[f'myth-{_n}'] = dict(page='quiz.html', ask='Send this to a friend who asked', s=[[(0, 'x', 'sun', 'in')]] * len(_d['beats']), hl=['myth'], hold={len(_d['beats']) - 1: .5})
+    if _d.get('verses'):
+        _v = {**_d['verses'][0], **_V[_n], 'reciter': 'Ali al-Hudhaify'}; _c = _v.pop('cut', None)
+        _v['ar'] = _v['ar'].replace(' ۚ', '\u00a0ۚ').replace(' ۖ', '\u00a0ۖ')
+        if _c: _v['ar'] = ' '.join(_v['ar'].split()[:_c]).rstrip('ۚۖ')
+        LOOKS[f'myth-{_n}']['verse'] = _v
