@@ -18,7 +18,7 @@ class Shot:
         assert s.last is not None and s.at > n - 2, ('missing pictures', s.i, S[s.i]['line'], n - s.at); return np.frombuffer(s.last, np.uint8).reshape(h, w, 3)
     def end(s):
         if s.p: s.p.stdout.close(); s.p.kill(); s.p.wait()
-_w, _sh = {}, {}
+_w, _sh = {}, {}; _deep = .70 * np.exp(-((np.linspace(-1, 1, w // 8)[None] / 2.1) ** 2 + (np.linspace(-1, 1, h // 8)[:, None] / 1.9) ** 2)).astype(np.float32)
 def shade(a):  # a wide, soft dark place under the words, at an eighth of the size: (strength, box)
     m = cv2.resize(a, (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32) / 255; m = np.pad(m, 90); k = h / 1080
     g = sum(u * np.clip(cv2.GaussianBlur(m, (0, 0), r * k) * v, 0, 1) for r, u, v in ((9, .5, 3.2), (24, .5, 4.5))); return np.clip(g[90:-90, 90:-90], 0, 1)
@@ -26,9 +26,9 @@ def under(c, on):  # only where the picture is bright behind them; it comes and 
     m, f = None, 0
     for p, o in on:
         word(p); z = _sh[p] * o
-        if '-' in p: z = z * 1.4; f = max(f, .30 * o)  # a verse: its lines come one by one, and the whole picture steps back a little
+        if '-' in p: z = z * .15; f = max(f, o)  # a verse: its lines come one by one, and the whole picture steps back, most in the middle
         m = z if m is None else np.minimum(1, m + z)
-    if m is not None: m = np.minimum(m + f, .92)
+    if m is not None: m = np.minimum(m + f * _deep, .92)
     if m is None or m.max() < .004: return c
     lum = cv2.resize(np.clip(c, 0, 255).astype(np.uint8), (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32) @ np.array((.11, .59, .30), np.float32); lum = cv2.GaussianBlur(lum, (0, 0), 9 * h / 1080)
     d = 1 - m * np.clip((lum - 30) / 85, 0, 1) * .72; return c * cv2.resize(d, (w, h), interpolation=cv2.INTER_LINEAR)[..., None]
