@@ -24,10 +24,10 @@ def times(tok, w, d):
     return [min(w, key=lambda x: abs(x[0] - v * d))[0] for v in u] if w else [v * d for v in u]
 t = .6; K = []; L = []; mix = []; NT = None
 for i, b in enumerate(J['beats']):
-    tok = ' '.join(l[0] for l in b).split(); p = f'{D}/{SER}-{n}-f{i:02d}__{VO}'; w = []; d = len(' '.join(tok)) / 14.2 + .42 * len(b)
+    b = [[l[0][0].upper() + l[0][1:] + '.' if len(l) > 2 and l[2] == 'say' else '' if len(l) > 2 else l[0], l[1] if len(l) < 3 or l[2] == 'say' else ''] for l in b]; tok = ' '.join(l[0] for l in b).split(); p = f'{D}/{SER}-{n}-f{i:02d}__{VO}'; w = []; d = len(' '.join(tok)) / 14.2 + .42 * len(b)
     if os.path.exists(p + '.json'): j = json.load(open(p + '.json')); d = j['duration']; w = j['words']
     s = times(tok, w, d); K.append({'a': round(t, 3), 'd': round(d, 3), 'w': [round(t + v, 3) for v in s]}); mix.append(f'{p}.mp3 {round(t * 1000)}'); k = 0
-    for l in b: L.append([round(t + s[k], 3), 0, l[0], l[1], i]); k += len(l[0].split())
+    for l in b: L.append([round(t + s[min(k, len(s) - 1)], 3), 0, l[0], l[1], i]); k += len(l[0].split())  # a silent line keeps its place but is never shown
     t += d; L[-1][1] = round(t + .45, 3); t += .85 + PAUSE.get(i, 0)
     if i == 0 and NM:
         p = f'{D}/names-{n}-ar__weston'; d = json.load(open(p + '.json'))['duration'] if os.path.exists(p + '.json') else 1.3 + .4 * (' ' in NM); NT = {'a': round(t, 3), 'd': round(d, 3)}; mix.append(f'{p}.mp3 {round(t * 1000)}'); t += d + 1.1

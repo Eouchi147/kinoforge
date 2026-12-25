@@ -11,8 +11,13 @@ creations-throne creations-you myth-innocent myth-jesus myth-women asked-death a
 creations-jinn angels names-sami names-ghaffar names-latif names-jabbar names-razzaq names-hafiz names-nur real-again real-anxiety real-alone real-unanswered real-anger real-family real-focus days-3 days-4 days-5 days-6 days-7 days-8 days-9 days-10 days-11 days-12
 story-joseph story-thawr story-rock story-makkah story-fire made-surgery made-algorithm made-crank say-bismillah say-alhamdulillah say-inshallah say-quran say-muhammad lantern-hoopoe lantern-nughayr myth-mary'''.split() + [f'juz-{i}' for i in range(1, 30)]
 ORDER += sorted(os.path.basename(p)[:-5] for p in glob.glob(S + '*-*.json') if os.path.basename(p)[:-5] not in ORDER and not os.path.basename(p).startswith(('film-', 'cave')) and os.path.basename(p).split('-')[0] in WHO)  # then every other script
+NEXT = 'kalima how line thread myth juz names story say creations asked culture days real lantern made choice world'.split(); ORDER.sort(key=lambda f: NEXT.index(f.split('-')[0]) if f.split('-')[0] in NEXT else -1)  # from 26 Dec 2026: the series whose pictures are drawn come first
 ORDER = [f for f in dict.fromkeys(ORDER) if f not in 'myth-kaaba creations-bee culture-wedding story-elephant asked-five made-astrolabe'.split()]  # those six are finished films
-MORE = {'lantern-ant': [('lantern-ant-20', 'd', 'en', "This is how the Qur'an tells it.")]}  # lines a film needs that the script does not have; Little Lantern's ant was recorded before the scripts had numbers
+MORE = {'thread-zubaydah': [('thread-zubaydah-ar', 'weston', 'ar', 'زُبَيْدَةُ')], 'lantern-ant': [('lantern-ant-20', 'd', 'en', "This is how the Qur'an tells it.")]}  # lines a film needs that the script does not have; Little Lantern's ant was recorded before the scripts had numbers
+def names(f):  # The Names: one take a beat (name.py counts beats), the Arabic speaker says the Name after the first; a line marked "silent" repeats the next one and is not read twice
+    B = json.load(open(S + f + '.json'))['beats']; cap = lambda l: l[0] if len(l) < 3 else l[0][0].upper() + l[0][1:] + '.'
+    ar = [l[1] for b in B for l in b if len(l) > 2]
+    return [(f'{f}-f{i:02d}', 'f', 'en', ' '.join(cap(l) for l in b if len(l) < 3 or l[2] != 'silent')) for i, b in enumerate(B)] + [(f'{f}-ar', 'weston', 'ar', a) for a in ar]
 def lines(f):  # the narrator's beat is one take; where an Arabic speaker comes in, the beat is cut there
     d = json.load(open(S + f + '.json')); out = []; who = WHO[f.split('-')[0]]
     for b in d['beats']:
@@ -28,11 +33,13 @@ def long(f):  # the long films are cut finer, in their own jobs
     J = json.load(open(H + '/jobs/20-films-rest.json')); J2 = json.load(open(H + '/jobs/25-shorts-two.json')); T = {**J['texts'], **J2['texts']}; return [(t, 'f', 'en', T[t]['text']) for t in sorted(T) if re.fullmatch(f + r'-\d+', t)]
 sys.path.insert(0, H + '/../noor-window'); import duas  # Say This: the Arabic speaker reads the whole prayer once; verses are left to a real reciter
 MORE.update({i: [(i, 'weston', 'ar', ' '.join(d['rows']))] for i, d in duas.ALL.items() if not d['verse']}); ORDER = list(MORE) + [f for f in ORDER if f not in MORE]
+SKIP = {'say-inna-f08', 'say-dad-f10'}  # verses: a real reciter reads them
 have = lambda t, v: os.path.exists(f'{H}/takes/{t}__{v}.json')
 do, texts, n, left = [], {}, {}, []
 for f in ORDER:
-    L = MORE[f] if f in MORE else long(f) if f == 'film-badr' else lines(f)
+    L = MORE[f] if f in MORE else long(f) if f == 'film-badr' else names(f) if f.startswith('names-') else lines(f)
     for t, v, lang, s in L:
+        if t in SKIP: continue
         if have(t, v):
             if json.load(open(f'{H}/takes/{t}__{v}.json'))['text'].strip() == s.strip(): continue
             print('said differently before, again:', t)
