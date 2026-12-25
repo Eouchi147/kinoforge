@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- 25 Dec 2026: Noor, Tonight's Juz: the other 29 nights drawn as pop-up paper books (social/noor-creations/juzkit.js, juz.py, juz1 to juz29); they are filmed once their voices are recorded. noor-listen can now hear one cut of a verse alone ("005032:14.5-30.6"). Free.
 - **Word times asked for 34 more recited verses** (the 29 nights of Tonight's Juz, three Say It Right films, ten Kalima cuts still to check): `noor-voices/listen.json`, lane noor-listen. Cost 0.
 - **Say It Right, the other nineteen films drawn:** Allah, SubhanAllah, Allahu akbar, the shahada, Ramadan, Eid, Salah, Astaghfirullah, Jazak Allah, Ameen, Ma sha Allah, three prophets' names, three women's names, the letters Ha, Ayn, Qaf and Dad, the answer to a sneeze, Inna lillahi. New in the kit: a verse card with a real recitation (`// verse`), words of the Qur'an cut from that recitation and never said by an AI voice (`// cut`), coastlines (`land.js`, Natural Earth) and the camel (`camelkit.js`). Looked at on stills; the lengths follow the voices when they are recorded. Cost 0.
 - **Say It Right, a shared kit and five films drawn (Bismillah, Alhamdulillah, Insha'Allah, Qur'an, the Prophet's name):** `noor-creations/sayit.js` (blocks, the mouth cut open with the place of each sound, the viewer's turn, rooms and props) and `sayit.py` (times from the script, then from the real takes). Looked at on stills; they are filmed once their voices are recorded. Cost 0.
