@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor long films: The Night of Decree has all its pictures from the Mac, 24 shots filmed again, join next (Feb 27)
 - Noor, You Asked: all 32 paper films written and looked at; they wait for their voices (d), then the farm draws them.
 - NOOR recitation line times measured for the Creations films; night 7 of Tonight's Juz has its right recitation
 - NOOR You Asked: 22 of the last 32 films written with the paper kit (social/noor-montage/paperkit.py), waiting for the voices

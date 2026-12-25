@@ -44,7 +44,7 @@ class Panel:
         v = np.array([(x, y, z) for x, y in pts], float); c = v.mean(0); v = np.vstack([v, c]); n = len(pts); s.mesh(view, v, np.array([[i, (i + 1) % n, n] for i in range(n)], np.int32), part, shade=np.full(n + 1, .85))
     def press(s, outer=5.2, inner=3.3, jump=.011, k=600, only=None, alpha=1., pitch=10.):
         """prints what was drawn: flat colour, dots for the shade, ink lines. only: just the lines, in this colour"""
-        if not s.used: return s
+        if not s.used or not (s.I[::4, ::4] > 0).any(): return s.flush() or s  # nothing big enough to print (a tick at the very start of its stroke)
         ys, xs = np.where(s.I[::4, ::4] > 0); p = 32; y0, y1, x0, x1 = max(ys.min() * 4 - p, 0) // 4 * 4, min(ys.max() * 4 + p, HT * SS) // 4 * 4, max(xs.min() * 4 - p, 0) // 4 * 4, min(xs.max() * 4 + p, W * SS) // 4 * 4; q = np.s_[y0:y1, x0:x1]; Z, I, S = s.Z[q], s.I[q], s.S[q]
         quiet = np.zeros((16, 16), bool)
         for a, b in QUIET: quiet[a, b] = quiet[b, a] = 1
