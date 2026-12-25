@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 25 Dec 2026
+- 04:28 Residual Continuum voice lane: oldest-needle (19.95) voiced again, last line rewritten on the owner's answer; the lane keeps its takes in the branch (rc-voices is full). Free voices. On branch claude/project-thread-u8mqlb only.
+
 ## 22 Dec 2026
 - Voice lane lent to Residual Continuum (Sam's yes, 22 Dec): 12 narrations, two takes each with narrators A, D, F, free models, stories rc-*. On branch claude/project-thread-xda1aa only.
 

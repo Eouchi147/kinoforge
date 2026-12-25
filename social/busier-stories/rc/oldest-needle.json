@@ -20,6 +20,15 @@
     "Denisovans": "Den-ee-soh-vuns",
     "Denisovan": "Den-ee-soh-vun"
    }
+  },
+  {
+   "narrator": "d",
+   "label": "d3",
+   "replace": {
+    "Denisova": "Den-ee-soh-vah",
+    "Denisovans": "Den-ee-soh-vuns",
+    "Denisovan": "Den-ee-soh-vun"
+   }
   }
  ]
 }
