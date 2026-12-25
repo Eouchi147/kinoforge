@@ -1,5 +1,5 @@
 """join.py <part> <of> : films whose picture is on the shelf already as drawn-*.mp4 only bring their sound: shelf/join.json {"film": "drawn-....mp4"} and shelf/<film>.m4a.
-Puts the two together, small enough for every network (under 49 MB), checks the length, and uploads <film>.mp4 to the release noor-videos."""
+Puts the two together (the picture is encoded once, the sound is copied), small enough for every network (under 49 MB), checks the length, and uploads <film>.mp4 to the release noor-videos."""
 import json, os, subprocess, sys
 J = json.load(open('shelf/join.json')); run = lambda *a: subprocess.run(a, check=True)
 def ask(f, what, s): return float(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', s, '-show_entries', f'stream={what}', '-of', 'csv=p=0', f], capture_output=True, text=True, check=True).stdout.strip().strip(','))

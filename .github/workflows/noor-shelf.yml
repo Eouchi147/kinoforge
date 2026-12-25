@@ -4,7 +4,7 @@ name: noor-shelf
 on:
   push:
     branches: ['claude/project-thread-wvf1ax']
-    paths: ['social/noor-launch/shelf/**', 'social/noor-launch/manifest.json']
+    paths: ['social/noor-launch/shelf/**', 'social/noor-launch/manifest.json', 'social/noor-launch/join.py']
 permissions: { contents: write }
 concurrency: { group: noor-shelf }
 jobs:
@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: social/noor-launch }
-      - run: sudo apt-get install -qq -y ffmpeg > /dev/null; cd social/noor-launch && python3 join.py ${{ matrix.k }} 4
+      - run: for k in 1 2 3; do command -v ffmpeg > /dev/null && break; sudo apt-get update -qq || true; sudo apt-get install -qq -y --no-install-recommends ffmpeg > /dev/null || true; done; ffmpeg -version | head -1; cd social/noor-launch && python3 join.py ${{ matrix.k }} 4
   put:
     needs: [look, join]
     if: ${{ !cancelled() && needs.look.result == 'success' && needs.join.result != 'failure' }}
