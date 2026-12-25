@@ -1,4 +1,4 @@
-// verse 075004 0.6 8
+// verse 075004 0.6 8 [0, 1.6, 3.8]
 // ar 0-1 2-3 4-5
 /* The lines of a fingertip: two sisters and one sheet of glass, waves of skin that meet in the dark, a dry bone, dust that comes together again, and an open hand with light between the fingers. */
 const coat = (x, y, k) => T(x, y, k, 0, () => { fill(rr(-14, -330, 28, 40, 8), '#8A5A3A'); line(D('M0 -300C-6 -330 30 -340 30 -312'), '#8A92A0', 10); fill(D('M-70 -290C-30 -310 30 -310 70 -290C130 -260 150 -120 168 20L110 34L96 -90L112 210H-112L-96 -90L-110 34L-168 20C-150 -120 -130 -260 -70 -290Z'), lin(-168, 0, 168, 0, '#F0605A', [.5, '#D2443E'], '#8E2A2E')); line(D('M0 -286V206'), 'rgba(70,10,20,.4)', 6); for (let i = 0; i < 4; i++) fill(ell(22, -210 + i * 100, 12), '#FFE2A0'); fill(D('M-70 -290C-40 -350 40 -350 70 -290C40 -250 -40 -250 -70 -290Z'), '#B83A36') });

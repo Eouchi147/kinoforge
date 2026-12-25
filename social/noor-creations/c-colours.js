@@ -1,4 +1,4 @@
-// verse 030022 0.35 17.1
+// verse 030022 0.35 17.1 [0, 3.6, 5.6, 8.3, 12.0]
 // ar 0-3 4-5 6-7 8-10 11-14
 /* Same rain, every colour: a lemon, a pomegranate, a fig, stripes in the mountains, open hands, the cells that make the colour, earth of every kind, and a wall that turns into a garden. */
 const TONES = ['#F3D0B0', '#E3AE84', '#C98A5E', '#A5663E', '#7E4A2E', '#54301F'];

@@ -31,7 +31,7 @@ for i, b in enumerate(J['beats']):
     t += d; L[-1][1] = round(t + .45, 3); t += .85 + PAUSE.get(i, 0)
     if i == 0 and NM:
         p = f'{D}/names-{n}-ar__weston'; d = json.load(open(p + '.json'))['duration'] if os.path.exists(p + '.json') else 1.3 + .4 * (' ' in NM); NT = {'a': round(t, 3), 'd': round(d, 3)}; mix.append(f'{p}.mp3 {round(t * 1000)}'); t += d + 1.1
-    if V and V['after'] == i: t += .4; VERSE = {'a': round(t, 3), 'd': round(B - A, 3), 't': VT, 'ref': V['ref'], **({'by': 'Mahmoud al-Husary'} if PART.startswith('husary-') else {})}; mix.append(f'verse:{PART}:{A}:{B} {round(t * 1000)}'); t += B - A + 1.1
+    if V and V['after'] == i: t += .4; VERSE = {'a': round(t, 3), 'd': round(B - A, 3), 't': VT, 'ref': V['ref'], **({'by': {'husary': 'Mahmoud al-Husary', 'alafasy': 'Mishary Alafasy'}[PART.split('-')[0]]} if PART.split('-')[0] in ('husary', 'alafasy') else {})}; mix.append(f'verse:{PART}:{A}:{B} {round(t * 1000)}'); t += B - A + 1.1
 for a, b in zip(L, L[1:]): a[1] = round(min(b[0] - .05, a[1] or 1e9), 3)
 END = round(t + 2.9, 2); js = lambda x: json.dumps(x, ensure_ascii=False)
 open(f'{H}/{F}-time.js', 'w').write(f'const K = {js(K)},\n  LINES = {js(L)},\n  VERSE = {js(VERSE)}, NT = {js(NT)}, NM = {js(NM)}, LAT = {js(LAT)}, END = {END}, AR = {js(AR)}, EN = {js(EN)};\n')

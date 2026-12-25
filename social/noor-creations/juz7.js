@@ -1,6 +1,6 @@
-// verse husary-006059 13.6 19.4 [0, 3.0]
-// ar 13-16 17-18
-// en Not a leaf falls but that He knows it.
+// verse alafasy-006059 15.05 42.0 [0, 3.5, 5.85, 16.95, 20.85]
+// ar 13-16 17-18 19-23 24-27 28-31
+// en Not a leaf falls but that He knows it. | And no grain is there within the darknesses of the earth and no moist or dry [thing] but that it is [written] in a clear record.
 /* Night 7: tears on a page, a star, a moon and a sun that all go down, one leaf that we follow from its tree to a doorstep. */
 const PAGES = [
   [0, (t, k) => { const g = on(t, 0, 2, 1.6); panel(k, '#6F8A96', '#E0CFA4', () => rays(0, -340, 16, .1 + .2 * g, t)); L(k, 1, () => { hill(100, 12, '#A9A877') }); L(k, 2, () => { card(D('M-160 0L-120 -120H120L160 0Z'), lin(0, -120, 0, 0, '#B97843', '#7A4522')); T(0, -110, 1.6, 0, () => { card(D('M0 0C-70 -40 -210 -34 -262 -6V-200C-200 -236 -60 -230 0 -176C60 -230 200 -236 262 -200V-6C210 -34 70 -40 0 0Z'), '#6B4526'); card(D('M0 -10C-70 -52 -200 -44 -246 -20V-206C-196 -238 -60 -232 0 -182C60 -232 196 -238 246 -206V-20C200 -44 70 -52 0 -10Z'), '#FFFBEC'); for (let i = 0; i < 5; i++) for (const d of [-1, 1]) line(D(`M${d * 26} ${-146 + i * 26}Q${d * 120} ${-196 + i * 28} ${d * 220} ${-178 + i * 28}`), 'rgba(140,96,34,.36)', 6) }) });

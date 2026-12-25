@@ -1,4 +1,4 @@
-// verse 051049 0.4 8.9
+// verse 051049 0.4 8.9 [0, 4.4]
 // ar 0-4 5-6
 /* The flower with only one friend: a yucca at night, one small white moth, a ball of gold dust carried under a chin, and a world where everything leans on something else. */
 const desertN = (t, l = 0) => { bg(col('#0C1236', '#33508E', l), [.55, col('#33366E', '#E9A88E', l)], col('#1E1A40', '#8E5A5E', l)); starsN(130, 900, 8, t, 1 - .8 * l); peaks(980, 170, 7, col('#4A4478', '#B9786E', l), col('#1E1A40', '#5E3A4E', l), 5); fill(rr(-300, 960, 1700, 1300), lin(0, 960, 0, 1500, col('#4E4470', '#C98E72', l), '#140F28')) };

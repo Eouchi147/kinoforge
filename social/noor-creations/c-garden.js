@@ -1,4 +1,4 @@
-// verse 032017 0.3 17
+// verse 032017 0.3 17 [0, 1.5, 6.7, 11.5]
 // ar 0-2 3-6 7-9 10-13
 /* What no eye has seen: a closed curtain, a sea and a night of snow, one thin slice of all the light, pictures that are something else, empty beds, a hidden box, and a plate at a neighbour's door. */
 const seamGlow = (t, a) => { scr(() => { fill(poly([[534, -300], [546, -300], [560, 1500], [520, 1500]]), `rgba(255,240,190,${a})`); }); glow(540, 760, 260 + 40 * Math.sin(t), '#FFF0C0', .5 * a); glow(540, 1500, 500, '#FFF0C0', .6 * a) };

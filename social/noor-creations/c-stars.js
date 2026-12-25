@@ -1,4 +1,4 @@
-// verse 006097 0.4 9.4
+// verse 006097 0.4 9.4 [0, 4.0, 5.5]
 // ar 0-4 5-6 7-10
 // en And it is He who placed for you the stars that you may be guided by them through the darknesses of the land and sea.
 /* The map comes out at night: a wrong key on the way home from the moon, two stars in a small window, an old Arabic name, and a street where the lamp goes out. */

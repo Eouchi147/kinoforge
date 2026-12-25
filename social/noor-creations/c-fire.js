@@ -1,4 +1,4 @@
-// verse 036080 0.4 15.6
+// verse 036080 0.4 15.6 [0, 3.1, 5.7]
 // ar 0-3 4-6 7-10
 /* Fire inside a green tree: a wet branch with a coal hidden in it, summers packed away in rings, two dripping sticks and a spark, a bone that turned to dust, and a hill of earth in the morning. */
 const forest = (t, dk) => { bg(col('#CFE8C4', '#0C1A2C', dk), [.55, col('#7EB88A', '#1C3A4A', dk)], col('#2E6A54', '#081420', dk)); const r = rnd(3); for (let j = 0; j < 3; j++) for (let i = 0; i < 7; i++) { const x = -60 + i * 200 + 90 * r(), w = 24 + j * 22; fill(rr(x, -100, w, 1300 + j * 60), al(['#5E9A78', '#3E7A5E', '#2A5A48'][j], .5 + .2 * j)) } };

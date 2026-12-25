@@ -1,4 +1,4 @@
-// verse 077021+077022 0.7 11.7
+// verse 077021+077022 0.7 11.7 [0, 6.6]
 // ar 0-3 4-6
 /* Three darknesses, one heartbeat: a home inside three walls, something as small as a poppy seed, a flicker, a cord that brings everything, a door of light, and a few small lights that stayed behind. */
 const womb = (t, k = 1) => { bg('#3A0A18', [.5, col('#8E2A34', '#5A1624', 1 - k)], '#1E0610'); glow(540, 720, 860, '#FF7A64', .28 + .16 * k); motes(t, 26, 5, '#FFC8B0', .4) };

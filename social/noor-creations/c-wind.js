@@ -1,5 +1,6 @@
-// verse 015022 0.4 13.9
-// ar 0-2 3-6 7-7 8-11
+// verse 015022 0.4 13.9 [0, 2.5, 9.2]
+// ar 0-2 3-6 7-7
+// en And We have sent the fertilizing winds and sent down water from the sky and given you drink from it.
 /* A desert feeds a forest: one grain of pale dust, a wall of wind, a brown ribbon over an ocean, and a leaf on the other side. */
 const grainN = (x, y, k, r = 0, o = {}) => T(x, y, k, r, () => { const { g = .5 } = o; g > 0 && glow(0, 0, 190, '#FFE2A0', g); fill(poly([[-52, -10], [-26, -46], [22, -50], [54, -16], [46, 28], [6, 48], [-38, 36]]), lin(-50, -50, 50, 50, '#FFF3D3', '#D9A86E')); fill(poly([[-26, -46], [22, -50], [2, -8]]), 'rgba(255,255,255,.6)'); fill(poly([[2, -8], [46, 28], [6, 48]]), 'rgba(140,84,44,.35)') });
 const crk = (t, o = {}) => { bg('#F0B46E', [.42, '#FFE6B4'], '#FFE6B4'); sun(820, 230, 90); fill(D('M-60 700C200 600 420 760 640 690C860 630 980 700 1140 650V900H-60Z'), lin(0, 620, 0, 900, '#E9B878', '#C98E56')); fill(rr(-300, 800, 1700, 1400), lin(0, 800, 0, 1500, '#EBD3A8', '#A5744A')); const r = rnd(5); for (let i = 0; i < 36; i++) { const y = 820 + (i * i) * .7, x = r() * 1300 - 100, k = .4 + (y - 800) / 420; line(D(`M${x} ${y}l${60 * k} ${14 * k}l${26 * k} ${40 * k}M${x + 60 * k} ${y + 14 * k}l${70 * k} ${-10 * k}l${50 * k} ${22 * k}`), 'rgba(110,64,34,.42)', 5 * k + 2) } };

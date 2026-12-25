@@ -1,4 +1,4 @@
-// verse 026088+026089 0.35 13.6
+// verse 026088+026089 0.35 13.6 [0, 3.0, 7.3, 10.3]
 // ar 0-3 4-5 6-9 10-11
 /* The heart: a fist that never asked, a spark of its own, the shape grief gives it, the piece of flesh that decides, a scan that shows nothing, a day when money is dust, and a knot that opens. */
 const chest = (t, w = 1) => { bg('#3A0C1A', [.5, '#8E2630'], '#2A0A14'); glow(560, 700, 900, '#FF7A5A', .35 + .15 * beat(t)); for (let i = 0; i < 6; i++) for (const q of [-1, 1]) line(D(`M${540 + q * 30} ${190 + i * 190}C${540 + q * 260} ${150 + i * 190} ${540 + q * 520} ${240 + i * 190} ${540 + q * 640} ${430 + i * 190}`), `rgba(255,214,190,${.13 * w})`, 46); fill(rr(506, 60, 68, 1130, 34), `rgba(255,214,190,${.12 * w})`) };

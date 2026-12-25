@@ -1,4 +1,4 @@
-// verse 036037 0.3 10
+// verse 036037 0.3 10 [0, 2.4, 5.1]
 // ar 0-2 3-5 6-8
 /* The day is only a skin: a balloon at the top of the air, a black sky at breakfast time, a ball in plastic wrap, and the blue lifted off the night like a skin. */
 const sunW = (x, y, r) => { glow(x, y, r * 7, '#FFFFFF', .7); glow(x, y, r * 3, '#FFFFFF', 1); fill(ell(x, y, r), '#FFFFFF') };

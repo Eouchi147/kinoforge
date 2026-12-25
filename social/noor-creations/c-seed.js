@@ -1,4 +1,4 @@
-// verse 006095 0.4 18.6
+// verse 006095 0.4 18.6 [0, 5.1, 7.9, 10.7]
 // ar 0-5 6-9 10-13 14-17
 /* The tree you threw away: a date stone in a bin, one from an old fortress that slept two thousand years, a crack in the soil, and a stone in the middle of every new date. */
 const stoneN = (x, y, k, r = 0, o = {}) => T(x, y, k, r, () => { const { h = '#8E5A36', open = 0, sh = 1 } = o; sh && fill(ell(8, 34, 100, 15), 'rgba(40,16,10,.28)'); const p = D('M-104 0C-96 -26 -50 -38 0 -38C52 -38 96 -24 106 0C96 24 52 36 0 36C-50 36 -96 26 -104 0Z'); fill(p, lin(0, -38, 0, 36, col(h, '#FFE2B4', .4), [.5, h], col(h, '#2A100A', .5))); line(D('M-92 -2C-50 8 50 8 96 -2'), col(h, '#2A100A', .6), 8 + 8 * open); for (const [a, b] of [[-60, -20], [-20, -26], [30, -24], [64, -16]]) line(D(`M${a} ${b}q16 -5 30 0`), 'rgba(60,26,14,.35)', 4); fill(D('M-70 -20C-40 -32 10 -34 40 -30C10 -26 -40 -20 -66 -12Z'), 'rgba(255,240,210,.35)') });

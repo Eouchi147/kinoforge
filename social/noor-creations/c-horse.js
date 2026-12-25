@@ -1,4 +1,4 @@
-// verse 100001+100002+100003+100004+100005 0.4 18
+// verse 100001+100002+100003+100004+100005 0.4 18 [0, 3.75, 7.4, 11.0, 14.6]
 // ar 0-1 2-3 4-5 6-8 9-11
 /* The horses that run at dawn: hooves in the dark, five short lines, all four feet off the ground, a breath for every stride, some hay and some water, and then a mirror. Nobody rides them here. */
 const plainD = (t, k) => { bg(col('#0E1430', '#5E4A7E', k), [.42, col('#28305E', '#F09A6A', k)], [.5, col('#33305A', '#FFD08A', k)], col('#1A1830', '#6E3A3E', k)); starsN(50, 640, 6, t, 1 - k); if (k > 0) A(k, () => sun(800, 800 - 40 * k, 70)); ridge(820, 60, 8, col('#2A2A50', '#B9646A', k), col('#16162E', '#6E3448', k)); fill(rr(-300, 1060, 1700, 1200), lin(0, 1060, 0, 1500, col('#2A2444', '#8E4C44', k), col('#0E0C1C', '#3A1A26', k))) };

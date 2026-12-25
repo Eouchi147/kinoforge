@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- NOOR Creations of Allah and Tonight's Juz: line times of 22 recitations measured by listening (noor-listen run 51817716015); night 7 now shows and hears the whole second half of 6:59, read by Alafasy (the earlier cut did not match the words); free
 - NOOR You Asked: a paper kit (social/noor-montage/paperkit.py and paperprops.py: a scene per beat, strips that land on their own words, about 90 paper things, the verse alone on a sheet) and 22 of the 32 missing films written with it, each looked at on a sheet of all its moments; free, waiting for the voices
 - 25 Dec 2026: NOOR Creations of Allah: the last 8 films drawn on canvas (seed, shadow, sleep, spider, stars, sun, water, wind), all 32 are drawn now; the globe in namekit.js no longer cuts a straight edge where a continent goes behind the Earth. Waiting for voices. Cost 0.
 - 25 Dec 2026: NOOR Creations of Allah: 13 more films drawn on canvas (horse, iron, lightning, milk, moon, mosquito, night, old, olive, pairs, palm, seas, ship; 24 of 32), new helpers in creakit.js (horse, moon phases, scale, glass, oil lamp, Earth's edge, olive tree); each looked at in stills, waiting for voices. Cost 0.

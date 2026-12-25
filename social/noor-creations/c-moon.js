@@ -1,4 +1,4 @@
-// verse 036039 0.3 8.8
+// verse 036039 0.3 8.8 [0, 3.1]
 // ar 0-2 3-6
 /* The moon grows old every month: one month over one village, from a scratch of light to a full face to an old bent stalk, and the promise made on night fourteen. */
 const skyM = (t, l = 0) => { bg(col('#0A1030', '#1E3A7A', l), [.55, col('#2A3570', '#5E82C0', l)], col('#141A3A', '#33508E', l)); starsN(90, 1000, 8, t, 1 - .6 * l) };

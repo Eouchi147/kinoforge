@@ -1,4 +1,4 @@
-// verse 017024 0 9.6
+// verse 017024 0 9.6 [0, 3.8, 6.0]
 // ar 0-5 6-8 9-11
 /* Two hands and one button: a hand of one year and a hand of ninety, the strength that climbs and goes, three pairs of shoes on one hill, a white hair, and a button closed slowly. */
 const YOUNG = '#F0B896', OLD = '#C98F6E';

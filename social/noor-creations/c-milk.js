@@ -1,4 +1,4 @@
-// verse 016066 0.3 22
+// verse 016066 0.3 22 [0, 3.5, 8.2, 11.4]
 // ar 0-4 5-8 9-12 13-16
 /* Between blood and grass: a white glass, five hundred red ones behind it, a cow at dawn, a dark warm cave full of tiny lives, and what comes from between two things nobody would drink. */
 const field = (t, k = 1) => { bg('#8EC0D9', [.45, '#FFE9BE'], '#7EA05E'); sun(810, 520, 74); cloudN(260, 330, .7); ridge(700, 50, 6, '#9CC07A', '#5E8E4E'); ridge(800, 34, 9, '#7EB05A', '#3E6E3E') };
