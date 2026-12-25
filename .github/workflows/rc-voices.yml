@@ -1,6 +1,6 @@
 # Voices for the Residual Continuum shorts (Eouchi147/rc-render, shorts/), Sam's yes of 22 Dec 2026. Lives on branches only.
 # Push social/busier-stories/rc/jobs/<name>.json (a list of film ids, written by rc-render shorts/tools/takes.py with rc/<id>.json).
-# Free models only. Takes go to the release rc-voices as <id>__<label>.wav or .mp3. The key is the secret; no agent sees it.
+# Free models only. Takes are committed to the branch as social/busier-stories/rc/takes/<id>__<label>.mp3 (the release rc-voices is full). The key is the secret; no agent sees it.
 name: rc-voices
 on:
   push:
@@ -15,12 +15,15 @@ jobs:
         with: { fetch-depth: 2 }
       - id: p
         run: |
+          # a merge brings in other branches' job files: they already ran there, so a merge commit starts nothing
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'ids=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/busier-stories/rc/jobs/ | tail -1)
           echo "ids=$(python3 -c "import json,sys;print(json.dumps(json.load(open(sys.argv[1]))))" "$f")" >> "$GITHUB_OUTPUT"
       - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
         run: gh release view rc-voices > /dev/null 2>&1 || gh release create rc-voices --title rc-voices --prerelease --notes "Narration takes for the Residual Continuum shorts. Working files." || true
   voice:
     needs: plan
+    if: needs.plan.outputs.ids != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy: { fail-fast: false, max-parallel: 4, matrix: { id: '${{ fromJSON(needs.plan.outputs.ids) }}' } }
@@ -35,8 +38,23 @@ jobs:
             python3 social/busier-stories/lib/audition.py "social/busier-stories/rc/$ID.json" out 2>&1 | tee log.txt
             grep -q '^FAIL' log.txt || break; sleep $((k * 25))
           done
-      - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
-        run: |
-          shopt -s nullglob; cd out; for f in *.wav *.mp3; do mv "$f" "${ID}__$f"; done
+      # the release rc-voices is full (1,000 files is GitHub's maximum): this branch keeps its takes in the branch itself, social/busier-stories/rc/takes/
+      - run: |
+          shopt -s nullglob; cd out
+          for f in *.wav *.mp3; do case "$f" in *.wav) ffmpeg -v error -i "$f" -b:a 192k "${ID}__${f%.wav}.mp3";; *) mv "$f" "${ID}__$f";; esac; done
           F=("${ID}__"*); [ ${#F[@]} -gt 0 ] || { echo '::error::no takes'; exit 1; }
-          gh release upload rc-voices "${F[@]}" --clobber
+      - uses: actions/upload-artifact@v4
+        with: { name: 'takes-${{ matrix.id }}', path: 'out/${{ matrix.id }}__*', compression-level: 0, retention-days: 30 }
+  keep:
+    needs: [plan, voice]
+    if: always() && needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'takes-*', path: social/busier-stories/rc/takes, merge-multiple: true }
+      - run: |
+          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add social/busier-stories/rc/takes; git commit -qm "Voice takes of run ${{ github.run_id }}"
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
