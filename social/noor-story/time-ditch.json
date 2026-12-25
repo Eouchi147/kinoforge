@@ -1,0 +1,206 @@
+{
+ "end": 114.18,
+ "cuts": [
+  10.01,
+  15.92,
+  24.04,
+  30.59,
+  39.3,
+  46.02,
+  62.81,
+  70.17,
+  75.22,
+  98.2
+ ],
+ "on": {},
+ "quiet": [
+  [
+   85.3,
+   97.4
+  ]
+ ],
+ "black": 109.08,
+ "title": 109.88,
+ "say": [
+  [
+   0.09,
+   2.24,
+   "The king could not kill one boy.",
+   "عجز الملك عن قتل غلام واحد."
+  ],
+  [
+   2.3,
+   5.58,
+   "He sent him up a mountain, to be thrown off.",
+   "أرسله إلى قمّة جبل ليُلقى منها."
+  ],
+  [
+   5.64,
+   9.69,
+   "The mountain shook. The men fell. The boy walked back.",
+   "فرجف بهم الجبل فسقطوا، وعاد الغلام يمشي."
+  ],
+  [
+   10.2,
+   12.35,
+   "So he sent him out to sea.",
+   "ثم أرسله إلى وسط البحر ليُغرَق."
+  ],
+  [
+   12.41,
+   15.6,
+   "The ship turned over. He walked back again.",
+   "فانقلبت السفينة، وعاد الغلام يمشي."
+  ],
+  [
+   16.11,
+   19.66,
+   "Before all this, the king had sent him to learn magic.",
+   "قبل ذلك، كان الملك قد أرسله ليتعلّم السحر."
+  ],
+  [
+   19.72,
+   23.72,
+   "On the way he met a monk, and liked his words.",
+   "لكنه لقي في طريقه راهبًا، فأعجبه كلامه."
+  ],
+  [
+   24.23,
+   26.97,
+   "Sick people came to him, and were healed.",
+   "وصار المرضى يأتونه فيُشفَون."
+  ],
+  [
+   27.03,
+   30.27,
+   "He said: I heal nobody. God heals.",
+   "وكان يقول: إني لا أشفي أحدًا، إنما يشفي الله."
+  ],
+  [
+   30.78,
+   33.47,
+   "A friend of the king got his sight back.",
+   "وعاد البصر إلى جليس للملك."
+  ],
+  [
+   33.53,
+   36.32,
+   "Who did this? My Lord, he said.",
+   "قال الملك: من ردّ عليك بصرك؟ قال: ربي."
+  ],
+  [
+   36.38,
+   38.98,
+   "You have a lord other than me?",
+   "قال: ولك ربّ غيري؟"
+  ],
+  [
+   39.49,
+   42.5,
+   "So the king killed his friend, and the monk.",
+   "فقتل الملك جليسه، وقتل الراهب."
+  ],
+  [
+   42.56,
+   45.7,
+   "But the boy would not give up his faith.",
+   "أما الغلام فأبى أن يرجع عن دينه."
+  ],
+  [
+   46.21,
+   48.95,
+   "The mountain had failed. The sea had failed.",
+   "لم يقتله الجبل، ولم يقتله البحر."
+  ],
+  [
+   49.01,
+   51.16,
+   "Then the boy said to the king:",
+   "فقال الغلام للملك:"
+  ],
+  [
+   51.22,
+   54.77,
+   "you cannot kill me, until you do what I tell you.",
+   "إنك لست بقاتلي حتى تفعل ما آمرك به."
+  ],
+  [
+   54.83,
+   57.84,
+   "Call all the people. Take one of my arrows.",
+   "اجمع الناس، وخذ سهمًا من كنانتي،"
+  ],
+  [
+   57.9,
+   62.49,
+   "and say: in the name of God, the Lord of this boy.",
+   "ثم قل: باسم الله ربّ الغلام."
+  ],
+  [
+   63.0,
+   65.74,
+   "The king did it, in front of everyone.",
+   "ففعل الملك ذلك أمام الناس جميعًا."
+  ],
+  [
+   65.8,
+   69.85,
+   "He said the words. The arrow flew. The boy died.",
+   "قالها، وانطلق السهم، ومات الغلام."
+  ],
+  [
+   70.36,
+   71.97,
+   "And the whole crowd said:",
+   "فقال الناس:"
+  ],
+  [
+   72.03,
+   74.9,
+   "we believe in the Lord of this boy.",
+   "آمنّا بربّ الغلام."
+  ],
+  [
+   75.41,
+   78.69,
+   "So he had ditches dug, and fires lit in them.",
+   "فأمر بحفر الأخاديد في الطرقات، وأُضرمت فيها النيران."
+  ],
+  [
+   78.75,
+   80.68,
+   "Leave this faith, or burn.",
+   "من لم يرجع عن دينه أُلقي فيها."
+  ],
+  [
+   80.74,
+   85.28,
+   "The Qur'an tells of people burned like this, and of their only crime:",
+   "ويذكر القرآن قومًا أُحرقوا هكذا، وذنبهم الوحيد:"
+  ],
+  [
+   98.39,
+   101.72,
+   "The Prophet, peace be upon him, told this story.",
+   "روى النبي ﷺ هذه القصة،"
+  ],
+  [
+   101.78,
+   103.66,
+   "He did not name the king.",
+   "ولم يذكر اسم الملك."
+  ],
+  [
+   103.72,
+   105.28,
+   "The only name left in it",
+   "والاسم الوحيد الذي بقي فيها"
+  ],
+  [
+   105.34,
+   108.21,
+   "is the one the king had to say.",
+   "هو الاسم الذي اضطُرّ الملك إلى قوله."
+  ]
+ ]
+}

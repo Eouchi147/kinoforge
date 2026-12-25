@@ -1,0 +1,147 @@
+"""The Story, places inside and outside that many films use: halls, tents, wells, gardens, fires, crowds."""
+from storykit import *
+from storyprops import *
+def flat(e, V, tone=(.10, .95), sun=(-.6, .45, -.4), rough=.016, far=600, haze=700, k=0, line=0, peb=40, **q):
+    h = lambda X, Z: rough * fbm(X, Z, 3, k=k); land(e, V, h, sun=sun, far=far, haze=haze, tone=tone, line=line, **q)
+    if peb: stones(e, V, h, peb, k, lit=min(1., tone[1] + .05))
+    return e
+def hall(e, V, w=9., d=26., h=5., kind='palm', n=6, lit=.8, door=(0., 1.6, 3.4), gap=None, t=0., floor=.62, view=None, wall=.46, lamp=0.):
+    """a long room with two rows of pillars and daylight in the door at its far end; kind: palm trunks under a roof of branches, or stone"""
+    f0 = lambda X, Z: X * 0 + .012 * fbm(X, Z, 1.2); e.t[:] = .05; blank(e); zb = V.z + d; q = lambda P, t_, v=None, ed=3: quad(e, V, P, t_, v, ed); a = w / 2; z0 = V.z + .5; dx, dw, dh = door
+    q([(-a, z0, 0), (-a, zb, 0), (-a, zb, h), (-a, z0, h)], wall * lit, lambda X, Y: Y + X * .1); q([(a, z0, 0), (a, zb, 0), (a, zb, h), (a, z0, h)], wall * lit * .62, lambda X, Y: Y - X * .1); q([(-a, zb, 0), (a, zb, 0), (a, zb, h), (-a, zb, h)], wall * lit * .9)
+    q([(-a, z0, h), (a, z0, h), (a, zb, h), (-a, zb, h)], .20 * lit + .03, (lambda X, Y: X * .5 + Y * .8 + 9 * np.sin(X / 23)) if kind == 'palm' else (lambda X, Y: Y))
+    for i in range(int(d / 1.6), 0, -1): z = V.z + i * 1.6; X0, Y0, s = V.xy(-a, z, h); X1 = V.xy(a, z, h)[0]; e.fill([(X0, Y0), (X1, Y0), (X1, Y0 + .20 * s), (X0, Y0 + .20 * s)], .30 * lit + .02, edge=2)
+    q([(-a, z0, 0), (a, z0, 0), (a, zb, 0), (-a, zb, 0)], lambda X, Y: np.clip(floor * lit * (.55 + .75 * np.exp(-((X - V.xy(dx, zb)[0]) / (60 + .55 * (Y - V.xy(0, zb)[1]).clip(0))) ** 2)), 0, 1.05), lambda X, Y: Y + 3 * np.sin(X / 60 + Y / 40)); X0, Y0, s = V.xy(dx, zb); P = [(X0 - dw * s / 2, Y0), (X0 - dw * s / 2, Y0 - dh * s), (X0 + dw * s / 2, Y0 - dh * s), (X0 + dw * s / 2, Y0)]
+    if view: opening(e, P, view)
+    else: e.fill(P, .06 + 1.0 * lit, edge=4); e.w[int(Y0 - dh * s):int(Y0), int(max(0, P[0][0])):int(P[2][0])] = .5 * lit
+    for i in range(n, -1, -1):
+        z = V.z + 2.2 + (d - 3.5) * i / n
+        for sd in (-1, 1):
+            x = sd * (w * .27); r = .20 if kind == 'palm' else .30; X, Y, s = V.xy(x, z); Yt = V.xy(x, z, h)[1]; g = lambda A, B, X=X, s=s, r=r: np.clip((.80 if sd < 0 else .62) * lit * (1.05 - .75 * np.abs((A - X) / (r * s) - (-.35)) ** 1.5), .04, 1); e.fill(arc(X + r * s * .7, Y, r * s * 1.7, r * s * .22, 0, 6.283, 20), .12, soft=max(2, r * s * .1))
+            sway_ = [(X + sx * r * s * (1 + .06 * math.sin(k * 2.1)), Y + (Yt - Y) * k / 12) for sx, ks in ((-1, range(13)), (1, range(12, -1, -1))) for k in ks]; e.fill(sway_, g, (lambda A, B, X=X, s=s, r=r: B + 7 * np.sign(np.sin(B / max(3., .11 * s))) + 10 * ((A - X) / (r * s)) ** 2) if kind == 'palm' else (lambda A, B: A * .9 + B * .1), edge=3)
+            if kind != 'palm': [e.fill([(X - k * r * s, y_), (X + k * r * s, y_), (X + k * r * s, y_ - g2 * s), (X - k * r * s, y_ - g2 * s)], .7 * lit, edge=3) for y_, g2, k in ((Y, .22, 1.45), (Yt + .5 * s, .20, 1.3), (Yt + .3 * s, .30, 1.6))]
+    return e
+def tentin(e, t=0., day=1., lamp=None, gap=(800, 1120, .8), view=None, y=1290):  # inside a tent of woven cloth; gap: where its flap stands open (x, height, how wide 0 to 1)
+    ax, ay = 500, -260; an = np.arctan2(xx - ax, yy - ay); fold = np.sin(an * 46 + .3 * np.sin(yy / 300 + t * .7)); r = np.hypot(xx - ax, yy - ay); e.t = (.34 + .16 * day + .13 * fold + .03 * NZ).astype(np.float32); e.v = (r * .9 + 10 * fold).astype(np.float32); e.o[:] = 0
+    for k in range(-7, 8): a = k * .1365; e.line([(ax, ay), (ax + 2300 * math.sin(a), ay + 2300 * math.cos(a))], 3, 150)
+    x, h, w = gap; w = w * 210
+    if w > 4: P = [(x, y - h), (x + w * 1.1 + 6 * math.sin(t), y + 6), (x - w, y + 6)]; (opening(e, P, view) if view else e.fill(P, .10 + .95 * day, edge=5)); e.fill([(x, y - h), (x + w * 1.1 + 6 * math.sin(t), y + 6), (x + w * 1.5, y + 6)], .72 * (.3 + .7 * day), lambda X, Y: X, edge=4)
+    e.fill([(ax - 13, -9), (ax + 13, -9), (ax + 17, y + 20), (ax - 17, y + 20)], lambda X, Y: .5 - .3 * np.clip((X - ax) / 16, -1, 1), lambda X, Y: X, edge=4); e.fill([(-9, y), (W + 9, y + 4), (W + 9, Hh + 9), (-9, Hh + 9)], lambda X, Y: .40 + .22 * day + .09 * np.sign(np.sin(46 * np.log(np.maximum(Y - y + 60, 1)))) * (np.sin(9 * np.log(np.maximum(Y - y + 60, 1))) > -.2), lambda X, Y: Y + 3 * np.sin(X / 26) * np.sign(np.sin(23 * np.log(np.maximum(Y - y + 60, 1)))), edge=4)  # mats, side by side on the ground
+    if day and w > 4: m = np.zeros((Hh, W), np.uint8); cv2.fillPoly(m, [np.int32([(x - w, y + 6), (x + w, y + 6), (x + w * .2 - 160, Hh), (x - w * 2.2 - 260, Hh)])], 255); m = cv2.GaussianBlur(m, (0, 0), 12).astype(np.float32) / 255; e.t = e.t + (.98 - e.t) * m * .6 * day; e.w = np.maximum(e.w, .4 * m * day)
+    if lamp: lx, ly, lr, k = lamp; L = np.exp(-((xx - lx) ** 2 + (yy - ly) ** 2) / (2 * (lr * 1.6) ** 2)) * k * (1 + .04 * math.sin(t * 13) + .03 * math.sin(t * 7.3)); e.t = (e.t * (.30 + 1.2 * L)).astype(np.float32); e.w = np.maximum(e.w, .5 * L)
+    return e
+def wellup(e, r=210, x=540, y=560, day=1., t=0., ring=88):  # from the bottom of a well: stones all round, a small round piece of sky
+    d = np.hypot(xx - x, yy - y); a = np.arctan2(yy - y, xx - x); n = np.log(np.maximum(d, 1) / r) / math.log(1.24); i = np.floor(n); q = a / 6.2832 * 13 + (i % 2) * .5; c = np.sin(np.floor(q) * 12.99 + i * 78.2) * .5; L = np.exp(-(d - r).clip(0) / 420) * day; e.t = np.clip((.62 + .22 * c) * (.10 + .95 * L) + .04 * NZ, .02, 1).astype(np.float32); e.v = (d * .9 + a * 40 * c).astype(np.float32)
+    seam = np.minimum(np.abs(n - np.round(n)) * d * .21, np.abs(q - np.round(q)) * d * 6.2832 / 13); e.o = np.maximum(e.o, (np.clip(3.4 - seam, 0, 1) * 235 * (d > r)).astype(np.uint8)); s = E(1.); heaven(s, None, day, t, .5, stars=max(0, 1 - 1.5 * day)); m = d < r + 5 * NZ
+    for k in ('t', 'v', 'o', 'w'): getattr(e, k)[m] = getattr(s, k)[m]
+    return e
+def welldown(e, x=540, y=900, r=330, sq=.42, day=1., wet=.6, t=0.):  # a stone well in the ground, seen from its edge
+    e.fill(arc(x + 40, y + 40, r * 1.5, r * 1.5 * sq, 0, 6.283, 80), .2, soft=14); [e.fill(arc(x, y + o, r * k, r * k * sq, 0, 6.283, 90), t_ * day, lambda X, Y: np.hypot(X - x, (Y - y) / sq) * .9, edge=4) for k, o, t_ in ((1.36, 46, .42), (1.34, 0, .86))]
+    for k in range(20): a = k / 20 * 6.283 + .1; e.line([(x + r * math.cos(a), y + r * sq * math.sin(a)), (x + 1.34 * r * math.cos(a), y + 1.34 * r * sq * math.sin(a))], 4)
+    e.fill(arc(x, y, r, r * sq, 0, 6.283, 90), lambda X, Y: np.clip(.34 * day * (1 - (Y - y + r * sq) / (1.3 * r * sq)), .02, 1), lambda X, Y: Y, edge=5)
+    if wet: e.fill(arc(x + r * .06, y + r * sq * .34, r * .62, r * .36 * sq, 0, 6.283, 60), lambda X, Y: .10 + wet * np.clip(np.sin(Y / 5 + 2 * np.sin(X / 40 + t * 1.5)), 0, 1), lambda X, Y: Y + 3 * np.sin(X / 30 + t * 2))
+@functools.lru_cache(40)
+def bush(seed=0, alive=1., grapes=True, w=300, h=250):
+    r = np.random.default_rng(seed); it = [(f'M{x:.0f} {h}Q{x + r.uniform(-30, 30):.0f} {h * .6:.0f} {x + r.uniform(-70, 70):.0f} {h * r.uniform(.1, .5):.0f}', .18, 6) for x in r.uniform(w * .3, w * .7, 6)]
+    if alive > .1:
+        it.append((f'e {w / 2} {h * .5} {w * .44} {h * .44}', .16))
+        for _ in range(int(64 * alive)): a, q = r.uniform(0, 6.283), r.uniform(0, 1) ** .5; x, y, s, g = w / 2 + w * .47 * q * math.cos(a), h * .48 + h * .46 * q * math.sin(a), r.uniform(15, 27), r.uniform(0, 360); it.append((f'e {x:.0f} {y:.0f} {s:.0f} {s * .5:.0f} {g:.0f}', float(np.clip(.92 - .40 * (x / w) - .30 * (y / h) + r.uniform(-.14, .14), .2, 1))))
+        if grapes and alive > .6:
+            for _ in range(4): x, y = r.uniform(w * .2, w * .8), r.uniform(h * .45, h * .72); it += [(f'c {x + dx:.0f} {y + dy:.0f} 8', .10 + .18 * (dx < 0)) for dx, dy in ((-14, 0), (0, 0), (14, 0), (-7, 13), (8, 13), (0, 26))]
+    else: it += [(f'M{x:.0f} {y:.0f}l{r.uniform(-40, 40):.0f} {r.uniform(-34, 10):.0f}', .12, 4) for x, y in zip(r.uniform(w * .2, w * .8, 16), r.uniform(h * .2, h * .8, 16))]
+    return art(w, h, *it)
+@functools.lru_cache(40)
+def tree(seed=0, alive=1., h=600, w=460, fruit=False):
+    r = np.random.default_rng(seed); it = []; T = []
+    def go(x, y, a, l, th, k):
+        x2, y2 = x + l * math.cos(a), y + l * math.sin(a); it.append((f'M{x:.0f} {y:.0f}Q{(x + x2) / 2 + r.uniform(-l, l) * .12:.0f} {(y + y2) / 2:.0f} {x2:.0f} {y2:.0f}', .24, th))
+        if k == 0: T.append((x2, y2)); return
+        for d in (-.55, .1, .6)[:3 if k > 1 else 2]: go(x2, y2, a + d + r.uniform(-.2, .2), l * r.uniform(.62, .80), max(3, th * .62), k - 1)
+    go(w / 2, h, -math.pi / 2 + r.uniform(-.08, .08), h * .30, h * .055, 3)
+    if alive > .05:
+        for x, y in T:
+            for _ in range(int(9 * alive)): a, q = r.uniform(0, 6.283), r.uniform(0, 44); X, Y, s = x + q * math.cos(a), y + q * math.sin(a), r.uniform(13, 24); it.append((f'e {X:.0f} {Y:.0f} {s:.0f} {s * .55:.0f} {r.uniform(0, 360):.0f}', float(np.clip(.95 - .45 * (X / w) - .20 * (Y / h) + r.uniform(-.14, .14), .2, 1))))
+            if fruit: it.append((f'c {x + 6:.0f} {y + 26:.0f} 12', .5))
+    return art(w, h, *it)
+def fire(e, x, y, s, t, n=5, glow=1., logs=True):
+    if logs: [put(e, art(300, 60, ('M0 22L280 0L300 24L16 60Z', .30), ('e 10 42 12 18', .6)), x + dx * s, y, k=s / 300, rot=r_, sh=0) for dx, r_ in ((-.18, -12), (.2, 14), (0, 0))]
+    e.lamp(x, y - s * .5, s * 2.1, .9 * glow); r = np.random.default_rng(3)
+    for i in sorted(range(n), key=lambda i: abs(i - (n - 1) / 2)): a = (i - (n - 1) / 2) / max(1, n); tongue(e, x + a * s * 1.0, y - .04 * s, s * (1.25 - 1.3 * abs(a)) * (1 + .10 * math.sin(t * (5 + i) + i * 2)), t * 1.3 + i * .7, i)
+def crowd(e, V, h, n, x, z, seed=0, m=1.7, tone=(.2, .55), lit=1., up=None):  # people far away, from behind
+    r = np.random.default_rng(seed); L = sorted(((r.uniform(*z), r.uniform(*x), i) for i in range(n)), reverse=True)
+    for Z, X, i in L: p = person(i % 9, round(tone[0] + (tone[1] - tone[0]) * ((i * .618) % 1), 2)); stand(e, V, h, p, X, Z, m * (.94 + .12 * ((i * .37) % 1)) + (up(X, Z) if up else 0), lit=lit, sh=.3)
+@functools.lru_cache(200)
+def person(seed, tone): return folk(seed, tone)
+def gulls(e, t, n=5, x=540, y=360, r=300, s=60, w=4, sp=.5):  # birds going round, far up
+    for i in range(n):
+        a = t * sp * (1 + .1 * i) + i * 6.283 / n; X, Y, k = x + r * (1 + .2 * math.sin(i * 3)) * math.cos(a), y + r * .32 * math.sin(a) + 40 * math.sin(i * 2.2), s * (1 + .25 * math.sin(a)) * (.8 + .1 * (i % 4)); f_ = .30 * math.sin(t * 5 + i * 1.7) * (math.sin(t * .8 + i) > 0); d = 1 if math.sin(a) > 0 else -1
+        L = [(-1, -.30 - f_), (-.62, -.46 - f_ * .6), (-.2, -.10), (0, -.05), (.2, -.10), (.62, -.46 - f_ * .6), (1, -.30 - f_), (.6, -.26 - f_ * .4), (.22, .06), (.05, .16), (-.05, .16), (-.22, .06), (-.6, -.26 - f_ * .4)]; e.fill([(X + d * p * k, Y + q * k) for p, q in L], .06)
+def dust(e, x, y, w, h, k, seed=0, tone=.98):  # a cloud of dust that hangs in the air
+    if k <= .01: return
+    r = np.random.default_rng(seed); m = np.zeros((Hh // 4, W // 4), np.float32)
+    for _ in range(14): cv2.circle(m, (int((x + r.uniform(-.5, .5) * w) / 4), int((y - r.uniform(0, 1) * h) / 4)), int(r.uniform(.12, .28) * w / 4), 1., -1)
+    m = cv2.resize(cv2.GaussianBlur(m, (0, 0), max(2, w * .03)), (W, Hh)) * k; e.t = e.t + (tone - e.t) * m * .85; e.v = np.where(m > .25, yy + 5 * np.sin(xx / 70 + yy / 40) + 3 * NZ, e.v).astype(np.float32); e.o = (e.o * (1 - m * .8)).astype(np.uint8)
+def mosque(e, x=0., up=1.5, lit=.85, hz=700, z=0., yaw=0.):  # the first mosque: palm trunks, a roof of branches
+    V = View(x, up, z, yaw, hz, 1350); hall(e, V, 10, 24 - z, 3.6, 'palm', 5, lit, door=(0, 1.3, 2.6), t=f.t); return V
+def pairs(e, V, L, m=.30, lit=.9):  # pairs of sandals: (x, z, turn)
+    for X, Z, a in sorted(L, key=lambda q: -q[1]): x, y, k = V.xy(X, Z); put(e, flatsandals(), x, y, h=m * k * 1.6, rot=a, lit=lit, mid=True)
+@functools.lru_cache(None)
+def flatsandals(big_=False): s = ['M%d 8C%d 0 %d 20 %d 70C%d 110 %d 130 %d 176C%d 230 %d 236 %d 236C%d 236 %d 220 %d 176C%d 130 %d 110 %d 70C%d 20 %d 0 %d 8Z' % tuple(x + d for x in (50, 84, 92, 90, 84, 78, 82, 86, 74, 50, 26, 14, 18, 22, 16, 10, 8, 16, 50)) for d in (0, 112)]; return art(214, 240, (s[0], .46), (s[1], .46), *[(f'M{14 + d} 96L{50 + d} 44L{86 + d} 96', .12, 11) for d in (0, 112)], *[(f'M{24 + d} 190Q{50 + d} 204 {76 + d} 190', .2, 5) for d in (0, 112)])
+def tongue(e, x, y, h, t, s=0, k=1., lit=1.):  # one flame of a big fire: three bent leaves inside one another
+    a = .20 * math.sin(t * 2.6 + s * 1.9) + .10 * math.sin(t * 6.1 + s * 3.1); b = .16 * math.sin(t * 4.3 + s * 2.3); u = np.linspace(0, 1, 22); w = .21 + .04 * math.sin(s * 5.1)
+    for j, (sc, tn, W_) in enumerate(((1., .70, .62), (.72, .90, .9), (.42, 1.05, 1.))):
+        H_ = h * sc; c = x + H_ * (a * u ** 1.7 + b * np.sin(u * 5.2 + s) * u * .6); q = w * H_ * (1 - .10 * j) * np.sin(math.pi * np.clip(u, 0, 1) ** .62) * (1 - .35 * u); Y = y - H_ * u + 2 * j; P = np.vstack([np.column_stack([c - q, Y]), np.column_stack([c + q * .82, Y])[::-1]])
+        e.fill(P, tn * lit, lambda A, B, c0=x: A + .22 * np.abs(A - c0) + 10 * np.sin(B / 60 + t * 5), edge=2 if j else 3); X0, Y0, X1, Y1 = max(0, int(P[:, 0].min())), max(0, int(P[:, 1].min())), min(W, int(P[:, 0].max()) + 2), min(Hh, int(P[:, 1].max()) + 2)
+        if X1 > X0 and Y1 > Y0: m = np.zeros((Y1 - Y0, X1 - X0), np.uint8); cv2.fillPoly(m, [np.int32(P - (X0, Y0))], 255); g = e.w[Y0:Y1, X0:X1]; g[m > 0] = W_ * k
+def pyre(e, x, y, w, h, t, n=13, seed=0, k=1., glow=1.):  # a fire as wide as w, its tallest flames in the middle; k: its heat (0: pale and cool)
+    if glow: g = np.exp(-((xx - x) / (w * .9)) ** 2 - ((yy - y + h * .35) / (h * .95)) ** 2) * glow; e.t = (e.t + (1. - e.t) * g * .55).astype(np.float32); e.w = np.maximum(e.w, .62 * g * k)
+    r = np.random.default_rng(seed); L = sorted(((i / max(1, n - 1) * 2 - 1) * .94 + r.uniform(-.05, .05) for i in range(n)), key=lambda a: abs(a))
+    for i, a in enumerate(L): z = h * (1 - .62 * abs(a) ** 1.3) * r.uniform(.72, 1.04) * (1 + .07 * math.sin(t * (3 + i % 3) + i)); tongue(e, x + a * w / 2, y + 6 * r.uniform(0, 1), z, t * (1 + .08 * (i % 3)), i + seed * 7, k)
+    for i in range(int(n * 1.6)): q = (t * r.uniform(.25, .5) + r.uniform(0, 1)) % 1; X, Y = x + w * .5 * r.uniform(-1, 1) * (1 - .3 * q) + 30 * math.sin(t * 2 + i), y - h * (.5 + 1.0 * q); e.fill(arc(X, Y, 4 * (1 - q) + 1, 6 * (1 - q) + 1, 0, 6.283, 8), 1.05 if i % 2 else .3, edge=1)
+def blaze(e, y0, t, k=1., cool=0., h=1500.):  # fire everywhere; cool: its heat goes out of it
+    for j, (n, sc, up) in enumerate(((9, 1., 330), (8, .8, 170), (9, .58, 0))):
+        r = np.random.default_rng(j)
+        for i in range(n): tongue(e, -60 + (W + 120) * (i + .5 * (j % 2) + r.uniform(-.15, .15)) / (n - 1), y0 - up, h * sc * r.uniform(.62, 1.05) * k, t * (1 + .06 * (i % 3)), i + 11 * j, 1 - cool, .74 + .13 * j)
+def stones(e, V, h, n=46, seed=0, near=1.6, far=26., m=(.03, .13), lit=1., gap=0.):  # pebbles, so that the ground close by is sharp; gap: none so near the middle
+    r = np.random.default_rng(90 + seed); L = sorted(((near + (far - near) * r.uniform(0, 1) ** 1.8, r.uniform(-1, 1), int(r.integers(4)), r.uniform(*m) ) for _ in range(n)), reverse=True)
+    for z, a, k, s in L:
+        X = V.x + a * z * .5 + math.sin(V.yaw) * z if hasattr(V, 'yaw') else V.x + a * z * .5
+        if abs(X) < gap: continue
+        stand(e, V, h, _peb(k), X, V.z + z, s, lit=lit, sh=.5, edge=2)
+@functools.lru_cache(None)
+def _peb(k): return art(160, 90, (['M6 84Q0 30 60 10Q130 0 154 84Z', 'M4 84L30 26L96 8L150 50L156 84Z', 'M10 84Q20 16 90 20Q150 30 150 84Z', 'M2 84L50 20L120 24L158 84Z'][k], .82), (['M96 12Q140 30 154 84L90 84Z', 'M96 8L150 50L156 84L84 84Z', 'M100 22Q150 40 150 84L96 84Z', 'M120 24L158 84L100 84Z'][k], .46))
+def boathull(e, hole=0., t=0., tone=.46, view=None, y=700, h=150, x0=330, x1=745):  # inside a wooden boat; hole: how far one plank has come away
+    c = lambda Y: (Y - 700) * .00016; Yb = yy - 90 * ((xx - 540) / 540) ** 2 * np.sign(yy - 500) * np.clip(np.abs(yy - 500) / 700, 0, 1); i = np.floor((Yb - y) / h); fr = (Yb - y) / h - i; e.t = (tone * (.55 + .6 * np.exp(-((xx - 540) / 620) ** 2)) + .05 * np.sin(i * 2.7) + .03 * NF).astype(np.float32); e.v = (Yb + 7 * np.sin(xx / 120 + i * 2) + 3 * NZ).astype(np.float32); e.o = np.maximum(e.o, ((np.minimum(fr, 1 - fr) * h < 2.6) * 230).astype(np.uint8))
+    B_ = lambda X, k: y + k * h + 90 * ((X - 540) / 540) ** 2 * .25; P = [(X, B_(X, 0) + 4) for X in np.linspace(x0, x1, 12)] + [(X, B_(X, 1) - 4) for X in np.linspace(x1, x0, 12)]
+    if hole > .02:
+        opening(e, P, view or (lambda g: g.fill([(-9, -9), (W, -9), (W, Hh), (-9, Hh)], 1.))); L = np.exp(-((xx - 540) / 420) ** 2 - ((yy - y - 330) / 420) ** 2) * hole; e.t = np.where((yy > y + h) | (yy < y), e.t + .35 * L, e.t).astype(np.float32); q = hole; pl = art(int(x1 - x0), h - 8, (f'M0 0L{x1 - x0} 0L{x1 - x0} {h - 8}L0 {h - 8}Z', .66), *[(f'M10 {k * 30 + 24}L{x1 - x0 - 10} {k * 30 + 20}', .3, 3) for k in range(4)]); put(e, pl, (x0 + x1) / 2 + 60 * q, y + h / 2 + 620 * q ** 1.6, h=h - 8, rot=22 * q, mid=True, lit=.95)
+    for k, X in enumerate((60, 300, 780, 1020)): e.fill([(X - 28, -9), (X + 28, -9), (X + 28 + (X - 540) * .02, Hh + 9), (X - 28 + (X - 540) * .02, Hh + 9)], lambda A, B, X=X: np.clip(.62 - .5 * (A - X + 20) / 60, .06, .8), lambda A, B: A, edge=5)
+
+def kaaba(e, V, x, z, lit=1., y=0.):  # the house that Abraham built: a plain high cube of stone, cloth of striped stuff on it, its door above the ground
+    a, b, h_ = 5.6, 5.0, 12.5; F_ = lambda P, t_, v, ed=4: quad(e, V, [(X, Z, y + u) for X, Z, u in P], t_, v, ed)
+    if V.x < x - a: F_([(x - a, z, 0), (x - a, z + 2 * b, 0), (x - a, z + 2 * b, h_), (x - a, z, h_)], .74 * lit, lambda X, Y: X)
+    if V.x > x + a: F_([(x + a, z, 0), (x + a, z + 2 * b, 0), (x + a, z + 2 * b, h_), (x + a, z, h_)], .26 * lit, lambda X, Y: X)
+    X0, _, s = V.xy(x, z, y); F_([(x - a, z, 0), (x + a, z, 0), (x + a, z, h_), (x - a, z, h_)], lambda X, Y: (.46 + .10 * np.sign(np.sin((X - X0) / s * 5.2)) + .05 * np.sin((X - X0) / s * 2.1)) * lit, lambda X, Y: X + 3 * np.sin(Y / 40)); F_([(x - a - .15, z - .1, 0), (x + a + .15, z - .1, 0), (x + a + .15, z - .1, .5), (x - a - .15, z - .1, .5)], .85 * lit, lambda X, Y: Y, 3)
+    F_([(x + 1.6, z - .02, 2.0), (x + 3.5, z - .02, 2.0), (x + 3.5, z - .02, 5.2), (x + 1.6, z - .02, 5.2)], .16 * lit, lambda X, Y: X, 4); F_([(x - a, z - .02, 8.6), (x + a, z - .02, 8.6), (x + a, z - .02, 9.5), (x - a, z - .02, 9.5)], .80 * lit, lambda X, Y: X * .7 + Y, 3); return e
+def incave(e, view, gap=1., t=0., x=560, y=760, rx=300, ry=250, lit=.05, rock=True, tint=.45, seed=3, roll=0.):
+    """from inside a cave: its mouth, and a boulder in front that leaves a gap (0 shut, 1 open); the light falls on the floor as far as the gap lets it"""
+    r = np.random.default_rng(seed); a = np.linspace(0, 6.283, 40)[:-1]; P = np.column_stack([x + rx * np.cos(a) * (1 + .10 * np.sin(3 * a + seed) + r.uniform(-.04, .04, 39)), y + ry * np.sin(a) * (1 + .09 * np.sin(2 * a + 1) + r.uniform(-.05, .05, 39))]); g = float(np.clip(gap, 0, 1))
+    cavern(e, (x, y, 300, .0), t, lit); edge_ = np.maximum(0, np.hypot((xx - x) / rx, (yy - y) / ry) - 1) * min(rx, ry); G_ = g ** .6 if g > .004 else 0.; Lw = G_ * (.52 * np.exp(-edge_ / 120) + .42 * np.exp(-((1240 - yy).clip(0) / 260)) * np.exp(-((xx - x + 60) / 560) ** 2)); e.t = np.clip((.66 + .20 * (ROCKT - .97) + .07 * FACET) * (lit + Lw), .02, 1.).astype(np.float32); e.w = (tint * .8 * Lw).astype(np.float32); f_ = np.clip((yy - 1230) / 60, 0, 1); lx = x - 120; m = np.exp(-((xx - lx - (yy - 1230) * -.18) / (60 + 250 * g + (yy - 1230).clip(0) * .22)) ** 2) * f_ * g ** .5; e.t = np.clip(e.t + .75 * m, 0, 1.03).astype(np.float32); e.v = np.where(f_ > .5, yy + 9 * np.sin(xx / 70 + yy / 50), e.v).astype(np.float32); e.o = (e.o * (1 - .8 * f_)).astype(np.uint8); e.w = np.maximum(e.w, tint * m)
+    if g > .004 or not rock:
+        def both(q):
+            view(q)
+            if rock and g < .999: put(q, boulder(), x - 2.15 * rx * g, y + 10, h=2.5 * max(rx, ry), rot=-roll - 150 * g, mid=True, lit=.30, sh=0, edge=5)
+        opening(e, P, both)
+    return P
+def rain(e, t, n=150, k=1., seed=0, slant=.22):
+    r = np.random.default_rng(seed)
+    for i in range(n): x, z, l = r.uniform(-300, W + 60), r.uniform(0, 1), r.uniform(50, 130); y = (z * 2300 + t * (1500 + 500 * (i % 3))) % 2300 - 200; e.fill([(x + slant * y, y), (x + slant * y + 3, y), (x + slant * (y + l) + 2, y + l), (x + slant * (y + l), y + l)], .98 if i % 3 else .12, edge=0) if k > r.uniform(0, 1) else None
+def lay(e, p, x, y, h, rot=0., sq=.36, lit=1., wash_=0.):  # a thing that lies on the ground seen from the side: turned first, then pressed flat by the look along the floor
+    k = h / p.h; L = p.at(0, 0, k, rot, False); A = np.vstack([q for P, _, _ in L for q in P]); x0, x1 = A[:, 0].min(), A[:, 0].max(); M = np.array([1., sq]); e.fill(np.vstack(L[0][0]) * M + (x + 9, y + 12), .10 * lit + .02, soft=8)
+    for i, (P, tn, wd) in enumerate(L):
+        for q in P:
+            q = np.asarray(q, float) * M + (x, y)
+            if wd: e.line(q, max(2, round(wd * .8)), int(255 * (1 - tn * .75)))
+            else: e.fill(q, lambda X, Y, tn=tn: (tn * lit * (1.10 - .32 * np.clip((X - x - x0) / (x1 - x0), 0, 1))).astype(np.float32), lambda X, Y: Y + .18 * X + 9 * np.sin(X / 44), edge=4)
+def crest(V, h, X, z0, z1):  # how far away the skyline is over X, so that somebody can stand on it
+    Z = np.linspace(z0, z1, 60, dtype=np.float32); q = (h(np.full_like(Z, X)[None], Z[None])[0] - V.y) / (Z - V.z); return float(Z[int(np.argmax(q))])
