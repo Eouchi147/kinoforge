@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "When you owe money.",
+"duration": 1.41,
+"heard": "when you owe money.",
+"words": [
+[
+0.0,
+0.24,
+"when"
+],
+[
+0.24,
+0.38,
+"you"
+],
+[
+0.38,
+0.52,
+"owe"
+],
+[
+0.52,
+0.76,
+"money."
+]
+]
+}

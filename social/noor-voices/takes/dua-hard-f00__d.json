@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "When it is too much.",
+"duration": 1.66,
+"heard": "when it is too much.",
+"words": [
+[
+0.0,
+0.2,
+"when"
+],
+[
+0.2,
+0.3,
+"it"
+],
+[
+0.3,
+0.46,
+"is"
+],
+[
+0.46,
+0.74,
+"too"
+],
+[
+0.74,
+1.02,
+"much."
+]
+]
+}

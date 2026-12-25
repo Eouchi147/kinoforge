@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "Before an exam. An interview. Something difficult.",
+"duration": 3.81,
+"heard": "before an exam, an interview, something difficult.",
+"words": [
+[
+0.0,
+0.48,
+"before"
+],
+[
+0.48,
+0.68,
+"an"
+],
+[
+0.68,
+1.04,
+"exam,"
+],
+[
+1.66,
+1.8,
+"an"
+],
+[
+1.8,
+2.16,
+"interview,"
+],
+[
+2.62,
+2.84,
+"something"
+],
+[
+2.84,
+3.22,
+"difficult."
+]
+]
+}

@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "Every time you travel, say this.",
+"duration": 2.49,
+"heard": "Every time you travel say this",
+"words": [
+[
+0.0,
+0.46,
+"Every"
+],
+[
+0.46,
+0.68,
+"time"
+],
+[
+0.68,
+0.82,
+"you"
+],
+[
+0.82,
+1.14,
+"travel"
+],
+[
+1.14,
+1.68,
+"say"
+],
+[
+1.68,
+1.9,
+"this"
+]
+]
+}

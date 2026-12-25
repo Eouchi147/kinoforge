@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "The plate is empty. Say this.",
+"duration": 2.24,
+"heard": "The plate is empty. Say this.",
+"words": [
+[
+0.0,
+0.2,
+"The"
+],
+[
+0.2,
+0.4,
+"plate"
+],
+[
+0.4,
+0.54,
+"is"
+],
+[
+0.54,
+0.78,
+"empty."
+],
+[
+1.14,
+1.46,
+"Say"
+],
+[
+1.46,
+1.68,
+"this."
+]
+]
+}

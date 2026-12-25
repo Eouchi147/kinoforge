@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "New shoes. A new shirt. Say this.",
+"duration": 3.35,
+"heard": "New shoes a new shirt say this",
+"words": [
+[
+0.0,
+0.44,
+"New"
+],
+[
+0.44,
+0.84,
+"shoes"
+],
+[
+0.84,
+1.42,
+"a"
+],
+[
+1.42,
+1.6,
+"new"
+],
+[
+1.6,
+1.96,
+"shirt"
+],
+[
+1.96,
+2.62,
+"say"
+],
+[
+2.62,
+2.86,
+"this"
+]
+]
+}

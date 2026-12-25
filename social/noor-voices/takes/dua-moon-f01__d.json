@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "The last words are said to the moon.",
+"duration": 2.62,
+"heard": "The last words are said to the moon.",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.68,
+"last"
+],
+[
+0.68,
+1.04,
+"words"
+],
+[
+1.04,
+1.36,
+"are"
+],
+[
+1.36,
+1.62,
+"said"
+],
+[
+1.62,
+1.78,
+"to"
+],
+[
+1.78,
+1.9,
+"the"
+],
+[
+1.9,
+2.1,
+"moon."
+]
+]
+}

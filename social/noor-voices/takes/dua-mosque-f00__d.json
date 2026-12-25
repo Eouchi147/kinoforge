@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "At the door of a mosque, say this.",
+"duration": 2.64,
+"heard": "At the door of a mosque, say this.",
+"words": [
+[
+0.0,
+0.42,
+"At"
+],
+[
+0.42,
+0.52,
+"the"
+],
+[
+0.52,
+0.74,
+"door"
+],
+[
+0.74,
+0.9,
+"of"
+],
+[
+0.9,
+1.0,
+"a"
+],
+[
+1.0,
+1.42,
+"mosque,"
+],
+[
+1.64,
+1.92,
+"say"
+],
+[
+1.92,
+2.18,
+"this."
+]
+]
+}

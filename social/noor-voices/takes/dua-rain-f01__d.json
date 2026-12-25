@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "The Prophet, peace be upon him, said it when it rained.",
+"duration": 3.59,
+"heard": "The prophet, peace be upon him, said it when it rained.",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.7,
+"prophet,"
+],
+[
+1.0,
+1.26,
+"peace"
+],
+[
+1.26,
+1.42,
+"be"
+],
+[
+1.42,
+1.64,
+"upon"
+],
+[
+1.64,
+1.9,
+"him,"
+],
+[
+2.26,
+2.48,
+"said"
+],
+[
+2.48,
+2.62,
+"it"
+],
+[
+2.62,
+2.74,
+"when"
+],
+[
+2.74,
+2.84,
+"it"
+],
+[
+2.84,
+3.08,
+"rained."
+]
+]
+}

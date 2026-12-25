@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "Put your hand where it hurts.",
+"duration": 1.79,
+"heard": "Put your hand where it hurts.",
+"words": [
+[
+0.0,
+0.2,
+"Put"
+],
+[
+0.2,
+0.38,
+"your"
+],
+[
+0.38,
+0.64,
+"hand"
+],
+[
+0.64,
+0.86,
+"where"
+],
+[
+0.86,
+0.98,
+"it"
+],
+[
+0.98,
+1.2,
+"hurts."
+]
+]
+}

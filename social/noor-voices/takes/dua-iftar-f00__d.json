@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "The first sip after a day of fasting.",
+"duration": 2.74,
+"heard": "the first sip after a day of fasting.",
+"words": [
+[
+0.0,
+0.4,
+"the"
+],
+[
+0.4,
+0.72,
+"first"
+],
+[
+0.72,
+1.06,
+"sip"
+],
+[
+1.06,
+1.52,
+"after"
+],
+[
+1.52,
+1.68,
+"a"
+],
+[
+1.68,
+1.82,
+"day"
+],
+[
+1.82,
+1.94,
+"of"
+],
+[
+1.94,
+2.28,
+"fasting."
+]
+]
+}

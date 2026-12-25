@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "One line, for a night better than a thousand months.",
+"duration": 3.25,
+"heard": "One line for a night better than a thousand months.",
+"words": [
+[
+0.0,
+0.46,
+"One"
+],
+[
+0.46,
+0.76,
+"line"
+],
+[
+0.76,
+1.2,
+"for"
+],
+[
+1.2,
+1.32,
+"a"
+],
+[
+1.32,
+1.52,
+"night"
+],
+[
+1.52,
+1.8,
+"better"
+],
+[
+1.8,
+1.98,
+"than"
+],
+[
+1.98,
+2.1,
+"a"
+],
+[
+2.1,
+2.54,
+"thousand"
+],
+[
+2.54,
+2.84,
+"months."
+]
+]
+}

@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "When the wind gets strong, say this.",
+"duration": 2.75,
+"heard": "When the wind gets strong, say this.",
+"words": [
+[
+0.0,
+0.4,
+"When"
+],
+[
+0.4,
+0.52,
+"the"
+],
+[
+0.52,
+0.76,
+"wind"
+],
+[
+0.76,
+1.0,
+"gets"
+],
+[
+1.0,
+1.44,
+"strong,"
+],
+[
+1.74,
+2.02,
+"say"
+],
+[
+2.02,
+2.24,
+"this."
+]
+]
+}

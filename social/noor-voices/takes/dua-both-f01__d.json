@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "This life, and the next. He asked for both.",
+"duration": 3.38,
+"heard": "This life and the next. He asked for both.",
+"words": [
+[
+0.0,
+0.46,
+"This"
+],
+[
+0.46,
+0.74,
+"life"
+],
+[
+0.74,
+1.22,
+"and"
+],
+[
+1.22,
+1.32,
+"the"
+],
+[
+1.32,
+1.64,
+"next."
+],
+[
+2.06,
+2.34,
+"He"
+],
+[
+2.34,
+2.58,
+"asked"
+],
+[
+2.58,
+2.74,
+"for"
+],
+[
+2.74,
+2.94,
+"both."
+]
+]
+}

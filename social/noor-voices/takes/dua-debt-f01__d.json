@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Even for a debt the size of a mountain.",
+"duration": 2.52,
+"heard": "even for a debt the size of a mountain.",
+"words": [
+[
+0.0,
+0.48,
+"even"
+],
+[
+0.48,
+0.72,
+"for"
+],
+[
+0.72,
+0.82,
+"a"
+],
+[
+0.82,
+1.08,
+"debt"
+],
+[
+1.08,
+1.28,
+"the"
+],
+[
+1.28,
+1.58,
+"size"
+],
+[
+1.58,
+1.74,
+"of"
+],
+[
+1.74,
+1.82,
+"a"
+],
+[
+1.82,
+2.04,
+"mountain."
+]
+]
+}

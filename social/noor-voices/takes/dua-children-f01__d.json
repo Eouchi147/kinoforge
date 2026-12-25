@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "Say their names after it.",
+"duration": 1.6,
+"heard": "Say their names after it.",
+"words": [
+[
+0.0,
+0.28,
+"Say"
+],
+[
+0.28,
+0.44,
+"their"
+],
+[
+0.44,
+0.66,
+"names"
+],
+[
+0.66,
+1.0,
+"after"
+],
+[
+1.0,
+1.2,
+"it."
+]
+]
+}

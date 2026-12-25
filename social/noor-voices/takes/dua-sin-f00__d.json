@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "When you did something wrong.",
+"duration": 1.56,
+"heard": "when you did something wrong.",
+"words": [
+[
+0.0,
+0.24,
+"when"
+],
+[
+0.24,
+0.34,
+"you"
+],
+[
+0.34,
+0.52,
+"did"
+],
+[
+0.52,
+0.74,
+"something"
+],
+[
+0.74,
+1.06,
+"wrong."
+]
+]
+}

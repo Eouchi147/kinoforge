@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "When you feel it rising.",
+"duration": 1.83,
+"heard": "when you feel it rising.",
+"words": [
+[
+0.0,
+0.3,
+"when"
+],
+[
+0.3,
+0.42,
+"you"
+],
+[
+0.42,
+0.7,
+"feel"
+],
+[
+0.7,
+0.8,
+"it"
+],
+[
+0.8,
+1.16,
+"rising."
+]
+]
+}

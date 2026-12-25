@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "For the people around your table.",
+"duration": 1.98,
+"heard": "for the people around your table.",
+"words": [
+[
+0.0,
+0.4,
+"for"
+],
+[
+0.4,
+0.5,
+"the"
+],
+[
+0.5,
+0.78,
+"people"
+],
+[
+0.78,
+1.08,
+"around"
+],
+[
+1.08,
+1.28,
+"your"
+],
+[
+1.28,
+1.58,
+"table."
+]
+]
+}

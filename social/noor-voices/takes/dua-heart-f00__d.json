@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "When your faith goes up and down.",
+"duration": 2.66,
+"heard": "when your faith goes up and down.",
+"words": [
+[
+0.0,
+0.42,
+"when"
+],
+[
+0.42,
+0.54,
+"your"
+],
+[
+0.54,
+0.78,
+"faith"
+],
+[
+0.78,
+1.08,
+"goes"
+],
+[
+1.08,
+1.48,
+"up"
+],
+[
+1.48,
+1.86,
+"and"
+],
+[
+1.86,
+2.12,
+"down."
+]
+]
+}

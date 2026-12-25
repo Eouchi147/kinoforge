@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "When your head will not be quiet.",
+"duration": 2.49,
+"heard": "when your head will not be quiet.",
+"words": [
+[
+0.0,
+0.42,
+"when"
+],
+[
+0.42,
+0.56,
+"your"
+],
+[
+0.56,
+0.88,
+"head"
+],
+[
+0.88,
+1.2,
+"will"
+],
+[
+1.2,
+1.52,
+"not"
+],
+[
+1.52,
+1.72,
+"be"
+],
+[
+1.72,
+2.02,
+"quiet."
+]
+]
+}

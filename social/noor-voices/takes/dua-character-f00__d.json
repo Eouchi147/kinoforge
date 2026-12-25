@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "If you want to change one thing about yourself.",
+"duration": 2.86,
+"heard": "if you want to change one thing about yourself.",
+"words": [
+[
+0.0,
+0.42,
+"if"
+],
+[
+0.42,
+0.5,
+"you"
+],
+[
+0.5,
+0.64,
+"want"
+],
+[
+0.64,
+0.72,
+"to"
+],
+[
+0.72,
+0.98,
+"change"
+],
+[
+0.98,
+1.42,
+"one"
+],
+[
+1.42,
+1.76,
+"thing"
+],
+[
+1.76,
+1.96,
+"about"
+],
+[
+1.96,
+2.3,
+"yourself."
+]
+]
+}

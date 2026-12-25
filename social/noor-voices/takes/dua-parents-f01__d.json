@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Say it tonight. Then call them, if you can.",
+"duration": 3.04,
+"heard": "Say it tonight, then call them if you can.",
+"words": [
+[
+0.0,
+0.42,
+"Say"
+],
+[
+0.42,
+0.54,
+"it"
+],
+[
+0.54,
+0.82,
+"tonight,"
+],
+[
+1.24,
+1.5,
+"then"
+],
+[
+1.5,
+1.72,
+"call"
+],
+[
+1.72,
+1.96,
+"them"
+],
+[
+1.96,
+2.3,
+"if"
+],
+[
+2.3,
+2.4,
+"you"
+],
+[
+2.4,
+2.62,
+"can."
+]
+]
+}

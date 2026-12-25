@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Whoever says it is forgiven what he did before.",
+"duration": 3.33,
+"heard": "Whoever says it is forgiven what he did before.",
+"words": [
+[
+0.0,
+0.46,
+"Whoever"
+],
+[
+0.46,
+0.82,
+"says"
+],
+[
+0.82,
+1.08,
+"it"
+],
+[
+1.08,
+1.54,
+"is"
+],
+[
+1.54,
+1.9,
+"forgiven"
+],
+[
+1.9,
+2.2,
+"what"
+],
+[
+2.2,
+2.34,
+"he"
+],
+[
+2.34,
+2.5,
+"did"
+],
+[
+2.5,
+2.84,
+"before."
+]
+]
+}

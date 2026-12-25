@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "The prayer the Prophet, peace be upon him, said the most.",
+"duration": 3.84,
+"heard": "The prayer the prophet, peace be upon him, said the most.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.72,
+"prayer"
+],
+[
+0.72,
+0.88,
+"the"
+],
+[
+0.88,
+1.26,
+"prophet,"
+],
+[
+1.54,
+1.78,
+"peace"
+],
+[
+1.78,
+1.94,
+"be"
+],
+[
+1.94,
+2.14,
+"upon"
+],
+[
+2.14,
+2.44,
+"him,"
+],
+[
+2.76,
+3.0,
+"said"
+],
+[
+3.0,
+3.18,
+"the"
+],
+[
+3.18,
+3.42,
+"most."
+]
+]
+}

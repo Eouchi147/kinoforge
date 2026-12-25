@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "When you see the new moon.",
+"duration": 1.8,
+"heard": "when you see the new moon.",
+"words": [
+[
+0.0,
+0.2,
+"when"
+],
+[
+0.2,
+0.32,
+"you"
+],
+[
+0.32,
+0.56,
+"see"
+],
+[
+0.56,
+0.72,
+"the"
+],
+[
+0.72,
+0.88,
+"new"
+],
+[
+0.88,
+1.16,
+"moon."
+]
+]
+}
