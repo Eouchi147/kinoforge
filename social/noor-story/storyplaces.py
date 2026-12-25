@@ -145,3 +145,34 @@ def lay(e, p, x, y, h, rot=0., sq=.36, lit=1., wash_=0.):  # a thing that lies o
             else: e.fill(q, lambda X, Y, tn=tn: (tn * lit * (1.10 - .32 * np.clip((X - x - x0) / (x1 - x0), 0, 1))).astype(np.float32), lambda X, Y: Y + .18 * X + 9 * np.sin(X / 44), edge=4)
 def crest(V, h, X, z0, z1):  # how far away the skyline is over X, so that somebody can stand on it
     Z = np.linspace(z0, z1, 60, dtype=np.float32); q = (h(np.full_like(Z, X)[None], Z[None])[0] - V.y) / (Z - V.z); return float(Z[int(np.argmax(q))])
+def brook(e, V, w=1., far=70, lit=1.):  # a straight stream down the middle: sky in it, small waves that shrink with the distance, dark wet banks
+    def look(X, Y): Z = V.y * V.f / np.maximum(Y - V.hz, 1.5); x = (X - V.xy(0, V.z + 9)[0]) * Z / V.f; k = np.clip(1.4 - Z / 26, 0, 1); a = np.sin(Z * 5.2 + 1.7 * np.sin(x * 3.1 + f.t * .9) + f.t * 1.7) * np.sin(x * 4.3 - Z * 1.9 + 1.3 * np.sin(Z * .8)); return np.clip((.80 - .30 * np.clip(np.abs(x) / w, 0, 1) ** 4 - .42 * k * np.clip(a - .25, 0, 1) - .10 * k * np.clip(-a, 0, 1)) * lit, .05, 1)
+    quad(e, V, [(-1.16 * w, V.z + .6, 0), (1.16 * w, V.z + .6, 0), (1.16 * w, far, 0), (-1.16 * w, far, 0)], .30 * lit, lambda X, Y: Y + 5 * np.sin(X / 19), 0); quad(e, V, [(-w, V.z + .6, 0), (w, V.z + .6, 0), (w, far, 0), (-w, far, 0)], look, lambda X, Y: Y, 3)
+def garden(e, V, alive=lambda X, Z: 1., day=1., tone=(.22, 1.), lit=1., far=46, river=True, seed=0, sway=True, fruit=True, near=3.2):  # two gardens of grapes, palms round them, a river between; alive(X, Z): 1 green to 0 burnt
+    flat(e, V, tone=tone, peb=20)
+    if river: brook(e, V, 1.0, far + 30, lit)
+    L = [(z, x, 'b') for z in np.arange(V.z + near, far, 2.3) for x in (-2.7, 2.7, -4.9, 4.9, -7.1, 7.1)] + [(z, x, 'p') for z in np.arange(V.z + near + 3.8, far + 14, 5.2) for x in (-10.5, 10.5)]
+    for z, x, k in sorted(L, reverse=True):
+        a = round(float(np.clip(alive(x, z), 0, 1)) * 8) / 8; i = int(z * 7 + x * 3 + seed) % 7; X, Y, s = V.xy(x, z)
+        if not (-300 < X < W + 300): continue
+        if k == 'p': (palm(e, X, Y, 8.5 * s, f.t, .10 + .1 * (1 - lit), i) if a > .4 else put(e, tree(i, 0.), X, Y, h=6 * s, lit=lit, sh=.3))
+        else: [e.line([(X + d * .85 * s, Y), (X + d * .85 * s, Y - 1.15 * s)], max(2, round(.06 * s))) for d in (-1, 1)] if a < .5 else None; put(e, bush(i, a, fruit and a > .6), X, Y, h=(1.55 if a > .1 else .8) * s, lit=lit * (.45 + .55 * min(1, a + .2)), sh=.35, edge=2)
+def gate(e, V, z=6., open_=.0, lit=1., wide=2.4, h=2.3, view=None):  # a mud wall across the way, and a wooden gate in it
+    for d in (-1, 1): quad(e, V, [(d * wide / 2, z, 0), (d * 14, z, 0), (d * 14, z, h), (d * wide / 2, z, h)], .80 * lit, lambda X, Y: Y + 4 * np.sin(X / 60), 4); quad(e, V, [(d * (wide / 2 + .5), z - .1, 0), (d * wide / 2, z - .1, 0), (d * wide / 2, z - .1, h + .5), (d * (wide / 2 + .5), z - .1, h + .5)], .62 * lit, lambda X, Y: X, 5)
+    a = 1.45 * open_; w = wide / 2
+    for d in (-1, 1): P = [(d * w, z, .06), (d * (w - w * math.cos(a)), z + w * math.sin(a), .06), (d * (w - w * math.cos(a)), z + w * math.sin(a), h - .1), (d * w, z, h - .1)]; quad(e, V, P, .42 * lit, lambda X, Y: X, 5); [quad(e, V, [(P[0][0] * .999, P[0][1] - .02, u), (P[1][0], P[1][1] - .02, u), (P[1][0], P[1][1] - .02, u + .14), (P[0][0] * .999, P[0][1] - .02, u + .14)], .26 * lit, None, 3) for u in (.4, 1.6)]
+def ruins(e, V, seed=3, lit=1., n=22, grass=0., near=9, tall=1.):  # a dead town: walls that end in the air, roofs lying under them
+    r = np.random.default_rng(seed); L = [(near + 52 * r.uniform(0, 1), r.uniform(-1, 1), r.uniform(3, 6), r.uniform(1.2, 3.8) * tall, r.uniform(0, 1), i) for i in range(n)]
+    for z, a, w, h, q, i in sorted(L, reverse=True):
+        x = a * (4 + z * .42) + (2.6 if a > 0 else -2.6) - w / 2; r2 = np.random.default_rng(i); n_ = 7; hs = [max(.3, h * (1 - .8 * abs((t + .5) / n_ - q) ** 1.1) + r2.uniform(-.4, .4)) for t in range(n_)]; top_ = [p for t in range(n_) for p in ((x + w * t / n_, z, hs[t]), (x + w * (t + 1) / n_, z, hs[t] + r2.uniform(-.12, .12)))]; quad(e, V, [(x, z, 0), *top_, (x + w, z, 0)], .78 * lit, lambda X, Y: Y + 3 * np.sin(X / 40), 4)
+        for j in range(int(7 * min(1, 14 / z))):
+            u, v = r2.uniform(.05, .85), r2.uniform(.2, h * .5); [e.line([V.xy(x + w * u + d, z - .01, v + g)[:2], V.xy(x + w * u + d + .42, z - .01, v + g)[:2]], 2, 170) for d, g in ((0, 0), (.2, .2), (-.1, -.2))]
+        quad(e, V, [(x + w, z, 0), top_[-1], (x + w, z + 2.4, r2.uniform(.4, 1.6)), (x + w, z + 2.4, 0)] if x < 0 else [(x, z, 0), top_[0], (x, z + 2.4, r2.uniform(.4, 1.6)), (x, z + 2.4, 0)], .36 * lit, lambda X, Y: X, 4)
+        if i % 2 == 0 and h > 1.7: X, Y, s = V.xy(x + w * q, z); m = min(.62 * h, 2.); e.fill([(X - .42 * s, Y), (X - .42 * s, Y - m * s), (X + .42 * s, Y - m * s), (X + .42 * s, Y)], .07, edge=4)
+        for j in range(5): stand(e, V, lambda X, Z: X * 0., chunk((i + j) % 5), x + r2.uniform(-.5, w + .5), z - r2.uniform(.2, 1.4), r2.uniform(.2, .6), rot=r2.uniform(-25, 25), lit=.95 * lit, sh=.4, edge=2)
+        for j in range(3): X, Y, s = V.xy(x + w * r2.uniform(0, 1), z - 1.2); A = r2.uniform(-.5, .5); e.fill([(X - 1.2 * s, Y - A * .4 * s), (X + 1.2 * s, Y + A * .4 * s), (X + 1.2 * s, Y + A * .4 * s - .12 * s), (X - 1.2 * s, Y - A * .4 * s - .12 * s)], .34 * lit, edge=2)
+        if grass > .05:
+            for j in range(9): X, Y, s = V.xy(x + w * r2.uniform(-.2, 1.2), z - r2.uniform(.1, 1.6)); [e.line([(X, Y), (X + d * .1 * s + 4 * math.sin(f.t * 2 + j), Y - grass * r2.uniform(.25, .6) * s)], 3) for d in (-1, 0, 1)]
+def sunk(e, Y, draw):  # draw something that goes down behind the near edge of a hole: nothing of it shows below the line Y
+    Y = int(np.clip(Y, 0, Hh)); K = [a[Y:].copy() for a in (e.t, e.o, e.v, e.w)]; draw()
+    for a, b in zip((e.t, e.o, e.v, e.w), K): a[Y:] = b

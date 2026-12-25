@@ -29,8 +29,8 @@ class E:  # a picture as tones (1 = bare paper), the direction of its lines, pla
 arc = lambda cx, cy, rx, ry, a, b, n=20: [(cx + rx * math.cos(q), cy + ry * math.sin(q)) for q in np.linspace(a, b, n)]
 def palm(e, x, y, h, t, dk=.1, seed=0):
     r = np.random.default_rng(seed); b = r.uniform(-.12, .12) * h; u = np.linspace(0, 1, 12); c = np.column_stack([x + b * u ** 2, y - h * u]); w = h * .035 * (1 - .4 * u); e.fill(np.vstack([c + np.column_stack([w, 0 * w]), (c - np.column_stack([w, 0 * w]))[::-1]]), dk); X, Y = c[-1]
-    for k in range(11):
-        a = -math.pi * (.02 + .96 * k / 10) + .05 * math.sin(t * 1.1 + k + seed); l = h * r.uniform(.36, .46); q = np.linspace(0, 1, 10); fx, fy = X + l * q * math.cos(a), Y + l * q * math.sin(a) * .8 + l * .55 * q ** 2; n = l * .075 * np.sin(math.pi * q ** .8); e.fill(np.vstack([np.column_stack([fx, fy - n * .5]), np.column_stack([fx, fy + n * 1.6])[::-1]]), dk)
+    for k in (0, 10, 2, 8, 5, 1, 9, 3, 7, 4, 6):  # a frond: a rib with leaflets hanging from both sides
+        a = -math.pi * (.02 + .96 * k / 10) + .05 * math.sin(t * 1.1 + k + seed); l = h * r.uniform(.36, .46); m = 15 if h > 420 else 9; q = np.linspace(0, 1, m + 1); R = lambda q: np.column_stack([X + l * q * math.cos(a), Y + l * q * math.sin(a) * .8 + l * .55 * q ** 2]); P = R(q); s = np.sin(math.pi * np.clip(q, .03, .97) ** .6); T = R(np.minimum(q + .10, 1.08)); j = r.uniform(.75, 1.2, (2, m + 1)); up = T + np.column_stack([0 * q, -l * .10 * s * j[0]]); dn = T + np.column_stack([0 * q, l * .20 * s * j[1]]); L1 = [z for i in range(m) for z in (P[i], up[i])]; L2 = [z for i in range(m - 1, -1, -1) for z in (dn[i], P[i])]; e.fill(L1 + [R(np.array([1.06]))[0]] + L2, dk + (.10 if k % 2 else 0), edge=2); h > 420 and e.line(P, 2, 150)
 def reeds(e, seed, x0, x1, n, base, h, t, dk=.04):  # papyrus: long stems, a green star on each
     r = np.random.default_rng(seed)
     for _ in range(n):
