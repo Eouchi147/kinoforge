@@ -1,0 +1,338 @@
+{
+"film": "culture-grave",
+"fps": 24,
+"frames": 2253,
+"fade": 10,
+"shots": [
+{
+"line": "His grave cost",
+"set": "palace",
+"scene": "ways",
+"shot": 1100,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 86
+},
+{
+"line": "Black marble",
+"set": "gold",
+"scene": "ways",
+"shot": 1103,
+"at": 3.3934782608695655,
+"pos": 240,
+"first": 76,
+"frames": 92
+},
+{
+"line": "\"If we choose",
+"set": "price",
+"scene": "ways",
+"shot": 1101,
+"at": 6.786956521739131,
+"pos": 760,
+"first": 158,
+"frames": 130
+},
+{
+"line": "When a dear",
+"set": "plain",
+"scene": "ways",
+"shot": 1110,
+"at": 11.804782608695653,
+"pos": 240,
+"first": 278,
+"frames": 246
+},
+{
+"line": "The man could",
+"set": "near",
+"scene": "ways",
+"shot": 1111,
+"at": 21.635217391304348,
+"pos": 240,
+"first": 514,
+"frames": 81
+},
+{
+"line": "So the Prophet",
+"set": "well",
+"scene": "b_plain",
+"shot": 17,
+"at": 24.59391304347826,
+"pos": 240,
+"first": 585,
+"frames": 150
+},
+{
+"line": "He put it",
+"set": "head",
+"scene": "ways",
+"shot": 1112,
+"at": 30.39652173913043,
+"pos": 240,
+"first": 725,
+"frames": 193
+},
+{
+"line": "And he told us",
+"set": "low",
+"scene": "ways",
+"shot": 1113,
+"at": 38.05304347826087,
+"pos": 240,
+"first": 908,
+"frames": 236
+},
+{
+"line": "They agree on",
+"set": "mounds",
+"scene": "ways",
+"shot": 1102,
+"at": 47.44869565217392,
+"pos": 240,
+"first": 1134,
+"frames": 99
+},
+{
+"line": "The Qur'an speaks",
+"set": "stones",
+"scene": "ways",
+"shot": 1130,
+"at": 51.16217391304348,
+"pos": 240,
+"first": 1223,
+"frames": 112
+},
+{
+"line": "all the way",
+"set": "row",
+"scene": "ways",
+"shot": 1131,
+"at": 55.42521739130435,
+"pos": 240,
+"first": 1325,
+"frames": 89
+},
+{
+"line": "@verse",
+"set": "sky",
+"scene": "b_plain",
+"shot": 31,
+"at": 58.703913043478266,
+"pos": 230,
+"first": 1404,
+"frames": 267
+},
+{
+"line": "And what can",
+"set": "tap",
+"scene": "ways",
+"shot": 1140,
+"at": 69.40391304347825,
+"pos": 240,
+"first": 1661,
+"frames": 112
+},
+{
+"line": "A charity that",
+"set": "water",
+"scene": "ways",
+"shot": 1141,
+"at": 73.66695652173912,
+"pos": 330,
+"first": 1763,
+"frames": 112
+},
+{
+"line": "And a good",
+"set": "mat",
+"scene": "r_rooms",
+"shot": 16,
+"at": 77.92999999999999,
+"pos": 240,
+"first": 1865,
+"frames": 152
+},
+{
+"line": "With the rest",
+"set": "runs",
+"scene": "ways",
+"shot": 1142,
+"at": 83.84739130434781,
+"pos": 240,
+"first": 2007,
+"frames": 123
+},
+{
+"line": "The marble stays",
+"set": "runs2",
+"scene": "ways",
+"shot": 1142,
+"at": 88.54521739130433,
+"pos": 240,
+"first": 2120,
+"frames": 133
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "His grave cost more than his car.",
+"sub": "كلّف قبره أكثر من سيارته.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Black marble. Gold letters. A little roof.",
+"sub": "رخام أسود، وحروف مذهّبة، وسقف صغير.",
+"at": 3.393,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "\"If we choose the small one, what will people say?\"",
+"sub": "\"إن اخترنا الصغير، فماذا سيقول الناس؟\"",
+"at": 6.787,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "When a dear friend died, the Prophet, peace be upon him,",
+"sub": "لمّا مات صاحب عزيز عليه،",
+"at": 11.805,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "asked a man to bring a stone for the grave.",
+"sub": "أمر النبي ﷺ رجلًا أن يأتيه بحجر.",
+"at": 16.937,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The man could not lift it.",
+"sub": "فلم يستطع الرجل حمله.",
+"at": 21.635,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So the Prophet rolled up his sleeves",
+"sub": "فقام النبي ﷺ وحسر عن ذراعيه،",
+"at": 24.594,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "and carried it himself.",
+"sub": "وحمله بنفسه.",
+"at": 27.987,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "He put it at the head and said:",
+"sub": "فوضعه عند رأسه وقال:",
+"at": 30.397,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "with this, I will know my brother's grave.",
+"sub": "أتعلّم بها قبر أخي، أي أعرفه بها.",
+"at": 34.225,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And he told us not to plaster graves, or build on them.",
+"sub": "ونهى أن يُجصّص القبر، وأن يُبنى عليه.",
+"at": 38.053,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Scholars differ on details, like writing the name.",
+"sub": "ويختلف العلماء في تفاصيل، ككتابة الاسم.",
+"at": 43.62,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They agree on this: keep it simple.",
+"sub": "ويتّفقون على أن السنّة فيه البساطة.",
+"at": 47.449,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The Qur'an speaks of people who race for more,",
+"sub": "ويحدّثنا القرآن عن قوم يتنافسون في الكثرة،",
+"at": 51.162,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "all the way to the cemetery.",
+"sub": "حتى المقابر.",
+"at": 55.425,
+"secs": 2.959
+},
+{
+"kind": "verse",
+"text": "@verse 102:1-2",
+"sub": "102:1-2",
+"at": 58.704,
+"secs": 10.38,
+"starts": [
+1.4,
+4.88
+]
+},
+{
+"kind": "line",
+"text": "And what can still reach him now? Three things.",
+"sub": "وماذا يصل إليه الآن؟ ثلاث.",
+"at": 69.404,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A charity that keeps running. Knowledge that still helps.",
+"sub": "صدقة جارية، أو علم يُنتفع به،",
+"at": 73.667,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And a good child who prays for him.",
+"sub": "أو ولد صالح يدعو له.",
+"at": 77.93,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Choose the small stone.",
+"sub": "اختاروا الحجر الصغير.",
+"at": 81.758,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "With the rest, give a village water in his name.",
+"sub": "واسقوا بالباقي قرية عطشى، صدقةً عنه.",
+"at": 83.847,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The marble stays here. The water reaches him.",
+"sub": "الرخام يبقى هنا. وأجر الماء يصل إليه.",
+"at": 88.545,
+"secs": 3.828
+}
+]
+}

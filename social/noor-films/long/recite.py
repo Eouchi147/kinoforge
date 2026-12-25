@@ -2,7 +2,7 @@
 A verse on screen lasts as long as its recitation, each ayah appears as he begins it, and nothing else sounds."""
 import json, os, re, subprocess
 H = os.path.dirname(os.path.abspath(__file__)); D = '/mnt/project-files/video-series/recitation'; WHO = {'hudhaify': 'Ali al-Hudhaify', 'husary': 'Mahmoud Khalil al-Husary', 'abdulbasitmurattal': 'Abdul Basit Abdus Samad'}
-FROM = {}; CUT = {'2:185': 1, '24:32': 2}  # CUT: only this part, between two of his pauses, both stops marked in the mushaf
+FROM = {}; CUT = {'2:185': 1, '24:32': 2, '49:13': 1}  # CUT: only this part, between two of his pauses, both stops marked in the mushaf
 def span(p, n=None):
     e = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', p, '-af', 'silencedetect=n=-36dB:d=0.3', '-f', 'null', '-'], capture_output=True, text=True).stderr; T = float(re.search(r'Duration: 0+:(\d+):([\d.]+)', e)[1]) * 60 + float(re.search(r'Duration: 0+:(\d+):([\d.]+)', e)[2])
     S = [float(x) for x in re.findall(r'silence_start: ([-\d.]+)', e)]; E = [float(x) for x in re.findall(r'silence_end: ([-\d.]+)', e)]; a = E[0] if S and S[0] < .05 else 0.; q = [s for s in S if s > a + .5]

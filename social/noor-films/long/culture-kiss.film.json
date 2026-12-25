@@ -1,0 +1,297 @@
+{
+"film": "culture-kiss",
+"fps": 24,
+"frames": 1871,
+"fade": 10,
+"shots": [
+{
+"line": "He paid for",
+"set": "chair",
+"scene": "ways",
+"shot": 1600,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 55
+},
+{
+"line": "School. Shoes",
+"set": "bills",
+"scene": "ways",
+"shot": 1601,
+"at": 2.0891304347826085,
+"pos": 1240,
+"first": 45,
+"frames": 60
+},
+{
+"line": "But he never",
+"set": "card",
+"scene": "ways",
+"shot": 1602,
+"at": 4.178260869565217,
+"pos": 1240,
+"first": 95,
+"frames": 170
+},
+{
+"line": "In some families",
+"set": "coat",
+"scene": "home",
+"shot": 2,
+"at": 10.850434782608696,
+"pos": 240,
+"first": 255,
+"frames": 113
+},
+{
+"line": "A leader of",
+"set": "room",
+"scene": "ways",
+"shot": 1610,
+"at": 15.113478260869567,
+"pos": 240,
+"first": 358,
+"frames": 175
+},
+{
+"line": "And the Prophet",
+"set": "small",
+"scene": "ways",
+"shot": 1611,
+"at": 21.98521739130435,
+"pos": 240,
+"first": 523,
+"frames": 91
+},
+{
+"line": "I have ten",
+"set": "ten",
+"scene": "ways",
+"shot": 1620,
+"at": 25.378695652173914,
+"pos": 240,
+"first": 604,
+"frames": 181
+},
+{
+"line": "The Prophet looked",
+"set": "sword",
+"scene": "ways",
+"shot": 1612,
+"at": 32.485652173913046,
+"pos": 240,
+"first": 775,
+"frames": 70
+},
+{
+"line": "Then he said",
+"set": "last",
+"scene": "ways",
+"shot": 1621,
+"at": 35.009565217391305,
+"pos": 200,
+"first": 835,
+"frames": 254
+},
+{
+"line": "\"But not in",
+"set": "saddle",
+"scene": "ways",
+"shot": 1632,
+"at": 45.160000000000004,
+"pos": 240,
+"first": 1079,
+"frames": 194
+},
+{
+"line": "His daughter lay",
+"set": "bed",
+"scene": "ways",
+"shot": 1630,
+"at": 52.81652173913044,
+"pos": 240,
+"first": 1263,
+"frames": 204
+},
+{
+"line": "And he said",
+"set": "bowl",
+"scene": "ways",
+"shot": 1631,
+"at": 60.907826086956526,
+"pos": 1240,
+"first": 1457,
+"frames": 120
+},
+{
+"line": "Your son is",
+"set": "marks",
+"scene": "ways",
+"shot": 1640,
+"at": 65.4908695652174,
+"pos": 240,
+"first": 1567,
+"frames": 91
+},
+{
+"line": "You think it",
+"set": "door",
+"scene": "ways",
+"shot": 1641,
+"at": 68.88434782608697,
+"pos": 240,
+"first": 1648,
+"frames": 223
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "He paid for everything.",
+"sub": "دفع ثمن كلّ شيء.",
+"at": 0.0,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "School. Shoes. The wedding.",
+"sub": "المدرسة، والأحذية، والعرس.",
+"at": 2.089,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "But he never said: I love you.",
+"sub": "لكنه لم يقل يومًا: أحبّكم.",
+"at": 4.178,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Everybody knew. Nobody ever heard it.",
+"sub": "كان الجميع يعرف، ولم يسمعها أحد.",
+"at": 7.572,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "In some families, that is called being a man.",
+"sub": "وهذا يُسمّى في بعض العائلات رجولة.",
+"at": 10.85,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A leader of a big tribe once sat with the Prophet, peace be upon him.",
+"sub": "جلس سيّد من سادة العرب يومًا عند النبي ﷺ.",
+"at": 15.113,
+"secs": 6.872
+},
+{
+"kind": "line",
+"text": "And the Prophet kissed his little grandson.",
+"sub": "فقبّل النبي ﷺ حفيده الصغير.",
+"at": 21.985,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "I have ten children, said the man.",
+"sub": "فقال الرجل: إن لي عشرة من الولد،",
+"at": 25.379,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "I have never kissed one of them.",
+"sub": "ما قبّلت منهم أحدًا.",
+"at": 28.772,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The Prophet looked at him.",
+"sub": "فنظر إليه النبي ﷺ.",
+"at": 32.486,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Then he said: whoever shows no mercy will be shown no mercy.",
+"sub": "ثم قال: من لا يرحم لا يُرحم.",
+"at": 35.01,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "One kiss for a child. He called it mercy.",
+"sub": "قبلة لطفل، سمّاها رحمة.",
+"at": 40.577,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "\"But not in front of people!\"",
+"sub": "\"لكن ليس أمام الناس!\"",
+"at": 45.16,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The Prophet's closest friend once came home with a visitor.",
+"sub": "دخل أقرب أصحاب النبي ﷺ بيته يومًا ومعه ضيف.",
+"at": 48.119,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "His daughter lay in bed with a fever.",
+"sub": "وكانت ابنته مضطجعة قد أصابتها الحمّى.",
+"at": 52.817,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He kissed her cheek, there in front of him.",
+"sub": "فقبّل خدّها أمامه.",
+"at": 56.645,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And he said: how are you, my little girl?",
+"sub": "وقال: كيف أنتِ يا بنيّة؟",
+"at": 60.908,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Your son is taller than you now.",
+"sub": "صار ابنك أطول منك الآن.",
+"at": 65.491,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You think it is too late for a kiss.",
+"sub": "وتظنّ أن وقت القبلة قد فات.",
+"at": 68.884,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Try it.",
+"sub": "جرّب.",
+"at": 73.147,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "He will bend down.",
+"sub": "سينحني لك.",
+"at": 74.367,
+"secs": 2.089
+}
+]
+}

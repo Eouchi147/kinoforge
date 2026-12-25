@@ -1,0 +1,300 @@
+{
+"film": "culture-late",
+"fps": 24,
+"frames": 1831,
+"fade": 10,
+"shots": [
+{
+"line": "The card says",
+"set": "hall",
+"scene": "ways",
+"shot": 1200,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 55
+},
+{
+"line": "Everybody knows that",
+"set": "clock",
+"scene": "ways",
+"shot": 1201,
+"at": 2.0891304347826085,
+"pos": 1240,
+"first": 45,
+"frames": 173
+},
+{
+"line": "But one old",
+"set": "chair",
+"scene": "ways",
+"shot": 1202,
+"at": 8.876086956521739,
+"pos": 240,
+"first": 208,
+"frames": 212
+},
+{
+"line": "A Muslim's day",
+"set": "ring",
+"scene": "omens",
+"shot": 15,
+"at": 17.28739130434783,
+"pos": 240,
+"first": 410,
+"frames": 91
+},
+{
+"line": "Prayer has its",
+"set": "mosque",
+"scene": "omens",
+"shot": 0,
+"at": 20.680869565217392,
+"pos": 330,
+"first": 491,
+"frames": 102
+},
+{
+"line": "Now look where",
+"set": "camp",
+"scene": "r_land",
+"shot": 19,
+"at": 24.50913043478261,
+"pos": 330,
+"first": 583,
+"frames": 99
+},
+{
+"line": "The verse before",
+"set": "mats",
+"scene": "ways",
+"shot": 1210,
+"at": 28.222608695652173,
+"pos": 240,
+"first": 672,
+"frames": 205
+},
+{
+"line": "So one group",
+"set": "gap",
+"scene": "ways",
+"shot": 1211,
+"at": 36.31391304347826,
+"pos": 240,
+"first": 867,
+"frames": 162
+},
+{
+"line": "If time matters",
+"set": "table",
+"scene": "ways",
+"shot": 1205,
+"at": 42.66608695652174,
+"pos": 240,
+"first": 1019,
+"frames": 110
+},
+{
+"line": "\"If God wills\"",
+"set": "phone",
+"scene": "ways",
+"shot": 1220,
+"at": 46.81434782608696,
+"pos": 240,
+"first": 1119,
+"frames": 101
+},
+{
+"line": "It was never",
+"set": "shoes",
+"scene": "ways",
+"shot": 1221,
+"at": 50.64260869565218,
+"pos": 1240,
+"first": 1210,
+"frames": 102
+},
+{
+"line": "And the Prophet",
+"set": "glass",
+"scene": "omens",
+"shot": 12,
+"at": 54.4708695652174,
+"pos": 330,
+"first": 1302,
+"frames": 223
+},
+{
+"line": "Babies cry",
+"set": "call",
+"scene": "custom",
+"shot": 46,
+"at": 63.316956521739144,
+"pos": 240,
+"first": 1515,
+"frames": 91
+},
+{
+"line": "But if you",
+"set": "open",
+"scene": "ways",
+"shot": 1203,
+"at": 66.71043478260871,
+"pos": 240,
+"first": 1596,
+"frames": 102
+},
+{
+"line": "let the old",
+"set": "door",
+"scene": "ways",
+"shot": 1204,
+"at": 70.53869565217393,
+"pos": 240,
+"first": 1688,
+"frames": 143
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The card says seven.",
+"sub": "البطاقة تقول: السابعة.",
+"at": 0.0,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Everybody knows that it means nine.",
+"sub": "والجميع يعرف أنها تعني التاسعة.",
+"at": 2.089,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "We laugh, and we call it our culture.",
+"sub": "نضحك، ونقول: هذه عاداتنا.",
+"at": 5.048,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But one old man believed the card.",
+"sub": "لكنّ شيخًا كبيرًا صدّق البطاقة.",
+"at": 8.876,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He came at seven, alone, to a table for ten.",
+"sub": "جاء في السابعة، وحده، إلى مائدة لعشرة.",
+"at": 12.27,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "A Muslim's day hangs on five appointments.",
+"sub": "يوم المسلم معلّق على خمسة مواعيد.",
+"at": 17.287,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Prayer has its fixed times, says the Qur'an.",
+"sub": "إن الصلاة كانت على المؤمنين كتابًا موقوتًا.",
+"at": 20.681,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Now look where God put that line.",
+"sub": "فانظر أين وضع الله هذه الآية.",
+"at": 24.509,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The verse before it is about danger.",
+"sub": "الآية التي قبلها عن الخطر.",
+"at": 28.223,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "An enemy is close, and it is time to pray.",
+"sub": "العدوّ قريب، وقد حضرت الصلاة.",
+"at": 31.616,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "So one group prays while the other stands guard.",
+"sub": "فطائفة تصلّي، وطائفة تحرس.",
+"at": 36.314,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then they change places.",
+"sub": "ثم يتبادلون.",
+"at": 40.577,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "If time matters there, it matters at dinner.",
+"sub": "فإن كانت للوقت قيمة هناك، فله قيمة على العشاء.",
+"at": 42.666,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "\"If God wills\" is part of a promise.",
+"sub": "\"إن شاء الله\" جزء من الوعد.",
+"at": 46.814,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "It was never a polite word for no.",
+"sub": "ولم تكن يومًا كلمة مهذّبة بمعنى لا.",
+"at": 50.643,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And the Prophet, peace be upon him, warned about people",
+"sub": "وقد حذّر النبي ﷺ ممّن",
+"at": 54.471,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "who give their word, and then break it.",
+"sub": "إذا وعد أخلف.",
+"at": 59.169,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Babies cry. Roads get stuck. Then call.",
+"sub": "قد يبكي الرضيع، وقد يزدحم الطريق. فاتّصل إذن.",
+"at": 63.317,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But if you wrote seven on the card,",
+"sub": "لكن إن كتبت السابعة على البطاقة،",
+"at": 66.71,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "let the old man find you at the door.",
+"sub": "فليجدك الشيخ عند الباب.",
+"at": 70.539,
+"secs": 4.263
+}
+]
+}

@@ -1,0 +1,344 @@
+{
+"film": "culture",
+"fps": 24,
+"frames": 1840,
+"fade": 10,
+"shots": [
+{
+"line": "She said no",
+"set": "note",
+"scene": "ways",
+"shot": 1802,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 45
+},
+{
+"line": "They set the",
+"set": "date",
+"scene": "ways",
+"shot": 1800,
+"at": 1.6543478260869566,
+"pos": 240,
+"first": 35,
+"frames": 70
+},
+{
+"line": "And they told",
+"set": "cards",
+"scene": "ways",
+"shot": 1801,
+"at": 4.178260869565218,
+"pos": 240,
+"first": 95,
+"frames": 99
+},
+{
+"line": "It is not",
+"set": "first",
+"scene": "desert",
+"shot": 2,
+"at": 7.891739130434784,
+"pos": 330,
+"first": 184,
+"frames": 58
+},
+{
+"line": "This is culture",
+"set": "jury",
+"scene": "ways",
+"shot": 1810,
+"at": 9.866086956521741,
+"pos": 1440,
+"first": 232,
+"frames": 120
+},
+{
+"line": "The family has",
+"set": "stool",
+"scene": "ways",
+"shot": 1811,
+"at": 14.479130434782611,
+"pos": 240,
+"first": 342,
+"frames": 110
+},
+{
+"line": "Now listen to",
+"set": "city",
+"scene": "r_palms",
+"shot": 8,
+"at": 18.627391304347828,
+"pos": 330,
+"first": 442,
+"frames": 123
+},
+{
+"line": "A woman went",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 23.32521739130435,
+"pos": 330,
+"first": 555,
+"frames": 123
+},
+{
+"line": "Her father had",
+"set": "knot",
+"scene": "ways",
+"shot": 1820,
+"at": 28.02304347826087,
+"pos": 240,
+"first": 668,
+"frames": 151
+},
+{
+"line": "He did not",
+"set": "knot2",
+"scene": "ways",
+"shot": 1822,
+"at": 33.9104347826087,
+"pos": 240,
+"first": 809,
+"frames": 183
+},
+{
+"line": "He cancelled the",
+"set": "open",
+"scene": "ways",
+"shot": 1821,
+"at": 41.13217391304348,
+"pos": 240,
+"first": 982,
+"frames": 68
+},
+{
+"line": "And he made",
+"set": "page",
+"scene": "ways",
+"shot": 1830,
+"at": 43.54130434782609,
+"pos": 240,
+"first": 1040,
+"frames": 102
+},
+{
+"line": "no woman is",
+"set": "line",
+"scene": "ways",
+"shot": 1831,
+"at": 47.36956521739131,
+"pos": 1440,
+"first": 1132,
+"frames": 109
+},
+{
+"line": "So here is",
+"set": "chairs",
+"scene": "custom",
+"shot": 57,
+"at": 51.51782608695653,
+"pos": 240,
+"first": 1231,
+"frames": 173
+},
+{
+"line": "But the yes",
+"set": "line2",
+"scene": "ways",
+"shot": 1832,
+"at": 58.30478260869566,
+"pos": 1440,
+"first": 1394,
+"frames": 89
+},
+{
+"line": "If you are",
+"set": "listen",
+"scene": "life",
+"shot": 52,
+"at": 61.583478260869576,
+"pos": 240,
+"first": 1473,
+"frames": 123
+},
+{
+"line": "And if you",
+"set": "garden",
+"scene": "custom",
+"shot": 27,
+"at": 66.2813043478261,
+"pos": 240,
+"first": 1586,
+"frames": 141
+},
+{
+"line": "Islam protected it",
+"set": "palms",
+"scene": "omens",
+"shot": 0,
+"at": 71.76391304347827,
+"pos": 330,
+"first": 1717,
+"frames": 123
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "She said no.",
+"sub": "قالت: لا.",
+"at": 0.0,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "They set the date anyway.",
+"sub": "ومع ذلك حدّدوا الموعد.",
+"at": 1.654,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And they told her: this is Islam.",
+"sub": "وقالوا لها: هذا هو الإسلام.",
+"at": 4.178,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It is not.",
+"sub": "ليس كذلك.",
+"at": 7.892,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "This is culture talking.",
+"sub": "هذا كلام العادات.",
+"at": 9.866,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "A good girl stays quiet.",
+"sub": "البنت الصالحة تسكت.",
+"at": 11.955,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The family has decided. What will people say?",
+"sub": "العائلة قررت. ماذا سيقول الناس؟",
+"at": 14.479,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Now listen to what happened in the Prophet's own city.",
+"sub": "والآن اسمع ما حدث في المدينة.",
+"at": 18.627,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "A woman went to the Prophet, peace be upon him.",
+"sub": "ذهبت امرأة اسمها خنساء إلى النبي ﷺ.",
+"at": 23.325,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Her father had married her to a man she did not want.",
+"sub": "زوّجها أبوها رجلًا لا تريده.",
+"at": 28.023,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "He did not tell her to be patient.",
+"sub": "لم يقل لها: اصبري.",
+"at": 33.91,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He did not tell her to obey.",
+"sub": "ولم يقل لها: أطيعي.",
+"at": 37.739,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He cancelled the marriage.",
+"sub": "بل ردّ النكاح.",
+"at": 41.132,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And he made it a rule for everyone:",
+"sub": "وجعلها قاعدة للجميع:",
+"at": 43.541,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "no woman is married until she is asked.",
+"sub": "لا تُزوَّج امرأة حتى تُستأذن.",
+"at": 47.37,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "So here is the line.",
+"sub": "فهذا هو الحدّ الفاصل.",
+"at": 51.518,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Parents can suggest. They can advise. Their love matters.",
+"sub": "للوالدين أن يقترحا وينصحا، ومحبتهما مهمة.",
+"at": 54.042,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "But the yes belongs to her.",
+"sub": "لكن كلمة نعم لها هي.",
+"at": 58.305,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "If you are a parent, ask her, and really listen.",
+"sub": "إن كنت أبًا أو أمًا، فاسألها واسمعها حقًا.",
+"at": 61.583,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And if you are her,",
+"sub": "وإن كنتِ أنتِ هي،",
+"at": 66.281,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "your no is not against Islam.",
+"sub": "فقولك لا ليس ضد الإسلام.",
+"at": 68.805,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Islam protected it, fourteen hundred years ago.",
+"sub": "الإسلام حماه قبل أربعة عشر قرنًا.",
+"at": 71.764,
+"secs": 3.393
+}
+]
+}

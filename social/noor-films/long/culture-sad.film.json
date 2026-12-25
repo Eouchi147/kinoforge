@@ -1,0 +1,317 @@
+{
+"film": "culture-sad",
+"fps": 24,
+"frames": 2027,
+"fade": 10,
+"shots": [
+{
+"line": "She hides",
+"set": "open",
+"scene": "ways",
+"shot": 500,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 86
+},
+{
+"line": "Because somebody",
+"set": "box",
+"scene": "ways",
+"shot": 501,
+"at": 3.3934782608695655,
+"pos": 760,
+"first": 76,
+"frames": 181
+},
+{
+"line": "Then what do we",
+"set": "house",
+"scene": "ways",
+"shot": 510,
+"at": 10.500434782608696,
+"pos": 240,
+"first": 247,
+"frames": 91
+},
+{
+"line": "A prophet.",
+"set": "well",
+"scene": "b_plain",
+"shot": 32,
+"at": 13.893913043478262,
+"pos": 330,
+"first": 328,
+"frames": 92
+},
+{
+"line": "He grieved until",
+"set": "shirt",
+"scene": "ways",
+"shot": 511,
+"at": 17.28739130434783,
+"pos": 330,
+"first": 410,
+"frames": 123
+},
+{
+"line": "His own family",
+"set": "dune",
+"scene": "desert",
+"shot": 0,
+"at": 21.98521739130435,
+"pos": 330,
+"first": 523,
+"frames": 143
+},
+{
+"line": "And nowhere",
+"set": "quiet",
+"scene": "desert",
+"shot": 1,
+"at": 27.552608695652175,
+"pos": 330,
+"first": 656,
+"frames": 110
+},
+{
+"line": "He took his pain",
+"set": "dawn",
+"scene": "ways",
+"shot": 512,
+"at": 31.700869565217392,
+"pos": 240,
+"first": 756,
+"frames": 81
+},
+{
+"line": "And then he sent",
+"set": "caravan",
+"scene": "desert",
+"shot": 8,
+"at": 34.659565217391304,
+"pos": 330,
+"first": 827,
+"frames": 162
+},
+{
+"line": "And never lose",
+"set": "steps",
+"scene": "b_caravan",
+"shot": 9,
+"at": 41.01173913043478,
+"pos": 330,
+"first": 979,
+"frames": 113
+},
+{
+"line": "A prayer",
+"set": "ahead",
+"scene": "desert",
+"shot": 6,
+"at": 45.27478260869565,
+"pos": 330,
+"first": 1082,
+"frames": 88
+},
+{
+"line": "People asked",
+"set": "clinic",
+"scene": "ways",
+"shot": 520,
+"at": 48.55347826086957,
+"pos": 240,
+"first": 1160,
+"frames": 194
+},
+{
+"line": "And he said: God",
+"set": "tissue",
+"scene": "ways",
+"shot": 521,
+"at": 56.21,
+"pos": 330,
+"first": 1344,
+"frames": 123
+},
+{
+"line": "And he himself",
+"set": "night",
+"scene": "r_palms",
+"shot": 12,
+"at": 60.90782608695652,
+"pos": 330,
+"first": 1457,
+"frames": 141
+},
+{
+"line": "Pray. And if",
+"set": "day",
+"scene": "ways",
+"shot": 502,
+"at": 66.36043478260868,
+"pos": 240,
+"first": 1588,
+"frames": 133
+},
+{
+"line": "If you think",
+"set": "front",
+"scene": "ways",
+"shot": 503,
+"at": 71.49304347826086,
+"pos": 200,
+"first": 1711,
+"frames": 316
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "She hides her medicine behind the flour.",
+"sub": "تخبّئ دواءها خلف كيس الطحين.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Because somebody told her:",
+"sub": "لأن أحدهم قال لها:",
+"at": 3.393,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "if you had real faith, you would not be sad.",
+"sub": "لو كان إيمانك صادقًا لما حزنتِ.",
+"at": 5.483,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Then what do we say about Jacob?",
+"sub": "فماذا نقول عن يعقوب عليه السلام؟",
+"at": 10.5,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "A prophet. He lost his boy, Joseph.",
+"sub": "نبيّ فقد ابنه يوسف.",
+"at": 13.894,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He grieved until his eyes turned white, says the Qur'an.",
+"sub": "وابيضّت عيناه من الحزن.",
+"at": 17.287,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "His own family told him: you will grieve until it kills you.",
+"sub": "قالوا: تالله تفتأ تذكر يوسف حتى تكون حرضًا أو تكون من الهالكين.",
+"at": 21.985,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "And nowhere does the Qur'an call him weak.",
+"sub": "ولم يصفه القرآن بالضعف في أيّ موضع.",
+"at": 27.553,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He took his pain to God.",
+"sub": "شكا بثّه وحزنه إلى الله.",
+"at": 31.701,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And then he sent his sons out.",
+"sub": "ثم أرسل أبناءه.",
+"at": 34.66,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Go and search, he told them.",
+"sub": "قال: اذهبوا فتحسّسوا من يوسف وأخيه.",
+"at": 38.053,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And never lose hope in the mercy of God.",
+"sub": "ولا تيأسوا من رَوْح الله.",
+"at": 41.012,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A prayer, and then a step.",
+"sub": "دعاء، ثم خطوة.",
+"at": 45.275,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "People asked the Prophet, peace be upon him: should we use medicine?",
+"sub": "سأل الناس النبي ﷺ: أنتداوى؟",
+"at": 48.553,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Use it, he said.",
+"sub": "قال: تداووا.",
+"at": 54.121,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And he said: God sent no illness without a cure.",
+"sub": "وقال: ما أنزل الله داءً إلا أنزل له شفاءً.",
+"at": 56.21,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And he himself asked God for shelter from worry and grief.",
+"sub": "وكان هو يستعيذ بالله من الهمّ والحزن.",
+"at": 60.908,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Pray. And if the sadness does not lift, see a doctor.",
+"sub": "ادعُ الله. وإن لم ينقشع الحزن، فراجع طبيبًا.",
+"at": 66.36,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "If you think about ending your life, tell someone now.",
+"sub": "وإن فكّرت في إنهاء حياتك، فأخبر أحدًا الآن.",
+"at": 71.493,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And the little box?",
+"sub": "وعلبة الدواء؟",
+"at": 76.191,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "It belongs on the shelf, next to the heart pills.",
+"sub": "مكانها على الرفّ، بجانب حبوب القلب.",
+"at": 78.28,
+"secs": 4.698
+}
+]
+}

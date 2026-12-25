@@ -1,0 +1,307 @@
+{
+"film": "culture-cup",
+"fps": 24,
+"frames": 1881,
+"fade": 10,
+"shots": [
+{
+"line": "The cup is",
+"set": "table",
+"scene": "ways",
+"shot": 900,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 118
+},
+{
+"line": "I see a road",
+"set": "drop",
+"scene": "ways",
+"shot": 901,
+"at": 4.697826086956521,
+"pos": 240,
+"first": 108,
+"frames": 133
+},
+{
+"line": "You know what",
+"set": "glasses",
+"scene": "ways",
+"shot": 904,
+"at": 9.830434782608695,
+"pos": 240,
+"first": 231,
+"frames": 89
+},
+{
+"line": "The Qur'an says",
+"set": "hills",
+"scene": "ways",
+"shot": 902,
+"at": 13.109130434782609,
+"pos": 200,
+"first": 310,
+"frames": 204
+},
+{
+"line": "Nobody? Not",
+"set": "stars",
+"scene": "desert",
+"shot": 1,
+"at": 21.200434782608696,
+"pos": 330,
+"first": 504,
+"frames": 120
+},
+{
+"line": "One morning",
+"set": "yard",
+"scene": "r_palms",
+"shot": 8,
+"at": 25.783478260869565,
+"pos": 330,
+"first": 614,
+"frames": 91
+},
+{
+"line": "Little girls",
+"set": "drum",
+"scene": "eid",
+"shot": 10,
+"at": 29.17695652173913,
+"pos": 330,
+"first": 695,
+"frames": 225
+},
+{
+"line": "He stopped her",
+"set": "drum2",
+"scene": "eid",
+"shot": 10,
+"at": 38.13782608695652,
+"pos": 330,
+"first": 910,
+"frames": 142
+},
+{
+"line": "Of tomorrow",
+"set": "dawn",
+"scene": "desert",
+"shot": 3,
+"at": 43.6204347826087,
+"pos": 330,
+"first": 1042,
+"frames": 120
+},
+{
+"line": "\"But it's only",
+"set": "window",
+"scene": "ways",
+"shot": 910,
+"at": 48.203478260869566,
+"pos": 200,
+"first": 1152,
+"frames": 131
+},
+{
+"line": "Whoever asks",
+"set": "fog",
+"scene": "ways",
+"shot": 911,
+"at": 53.251304347826085,
+"pos": 200,
+"first": 1273,
+"frames": 191
+},
+{
+"line": "Tomorrow scares",
+"set": "road",
+"scene": "desert",
+"shot": 6,
+"at": 60.79304347826087,
+"pos": 330,
+"first": 1454,
+"frames": 194
+},
+{
+"line": "You know, and",
+"set": "sky",
+"scene": "b_city",
+"shot": 5,
+"at": 68.4495652173913,
+"pos": 330,
+"first": 1638,
+"frames": 91
+},
+{
+"line": "Keep the coffee",
+"set": "clean",
+"scene": "ways",
+"shot": 920,
+"at": 71.84304347826087,
+"pos": 240,
+"first": 1719,
+"frames": 81
+},
+{
+"line": "Just wash",
+"set": "cup",
+"scene": "ways",
+"shot": 921,
+"at": 74.80173913043478,
+"pos": 240,
+"first": 1790,
+"frames": 91
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The cup is upside down. The whole kitchen leans in.",
+"sub": "الفنجان مقلوب، والمطبخ كلّه يميل ليرى.",
+"at": 0.0,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "I see a road, says the neighbour. I see a man.",
+"sub": "تقول الجارة: أرى طريقًا، وأرى رجلًا.",
+"at": 4.698,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "You know what I see? Coffee.",
+"sub": "أتدرون ماذا أرى أنا؟ أرى قهوة.",
+"at": 9.83,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The Qur'an says it plainly.",
+"sub": "يقولها القرآن بوضوح.",
+"at": 13.109,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Nobody in the heavens or the earth knows the unseen, only God.",
+"sub": "قل لا يعلم من في السماوات والأرض الغيب إلا الله.",
+"at": 15.633,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Nobody? Not even the Prophet, peace be upon him?",
+"sub": "لا أحد؟ ولا حتى النبي ﷺ؟",
+"at": 21.2,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "One morning he visited a new bride.",
+"sub": "زار يومًا عروسًا صبيحة عرسها.",
+"at": 25.783,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Little girls were singing and beating a drum.",
+"sub": "وكانت فتيات صغيرات ينشدن ويضربن بالدفّ.",
+"at": 29.177,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "One of them sang: we have a prophet who knows tomorrow.",
+"sub": "فقالت إحداهنّ: وفينا نبيّ يعلم ما في غد.",
+"at": 33.005,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "He stopped her.",
+"sub": "فأوقفها.",
+"at": 38.138,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Leave that line. Sing what you sang before.",
+"sub": "قال: دعي هذه، وقولي بالذي كنتِ تقولين.",
+"at": 39.792,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Of tomorrow, he knew only what God told him.",
+"sub": "وما كان يعلم من الغيب إلا ما أطلعه الله عليه.",
+"at": 43.62,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "\"But it's only for fun.\"",
+"sub": "\"لكنه للتسلية فقط.\"",
+"at": 48.203,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He took it very seriously.",
+"sub": "أمّا هو فأخذ الأمر بجدّ شديد.",
+"at": 50.727,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Whoever asks a fortune teller, he said,",
+"sub": "قال: من أتى عرّافًا فسأله عن شيء،",
+"at": 53.251,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "his prayers are not accepted for forty nights.",
+"sub": "لم تُقبل له صلاة أربعين ليلة.",
+"at": 56.645,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Tomorrow scares everybody.",
+"sub": "الغد يخيفنا جميعًا.",
+"at": 60.793,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The Prophet taught a prayer for every choice. In it, we tell God:",
+"sub": "وقد علّم النبي ﷺ أصحابه دعاءً لكلّ أمر يهمّون به، وفيه:",
+"at": 62.447,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "You know, and I do not know.",
+"sub": "وتعلم ولا أعلم.",
+"at": 68.45,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Keep the coffee. Keep the neighbour.",
+"sub": "فأبقوا القهوة، وأبقوا الجارة.",
+"at": 71.843,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Just wash the cup.",
+"sub": "واغسلوا الفنجان فقط.",
+"at": 74.802,
+"secs": 2.089
+}
+]
+}

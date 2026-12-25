@@ -1,0 +1,338 @@
+{
+"film": "culture-obey",
+"fps": 24,
+"frames": 2272,
+"fade": 10,
+"shots": [
+{
+"line": "\"Do it, or",
+"set": "chair",
+"scene": "ways",
+"shot": 700,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 107
+},
+{
+"line": "He is thirty",
+"set": "phone",
+"scene": "ways",
+"shot": 701,
+"at": 4.26304347826087,
+"pos": 240,
+"first": 97,
+"frames": 92
+},
+{
+"line": "Because people",
+"set": "stool",
+"scene": "ways",
+"shot": 702,
+"at": 7.656521739130435,
+"pos": 330,
+"first": 179,
+"frames": 170
+},
+{
+"line": "Yes, parents",
+"set": "book",
+"scene": "life",
+"shot": 20,
+"at": 14.328695652173913,
+"pos": 330,
+"first": 339,
+"frames": 162
+},
+{
+"line": "But the very",
+"set": "line",
+"scene": "desert",
+"shot": 2,
+"at": 20.68086956521739,
+"pos": 330,
+"first": 491,
+"frames": 244
+},
+{
+"line": "Once the Prophet",
+"set": "camp",
+"scene": "r_land",
+"shot": 19,
+"at": 30.39652173913043,
+"pos": 330,
+"first": 725,
+"frames": 214
+},
+{
+"line": "Then the leader",
+"set": "fire",
+"scene": "b_plain",
+"shot": 1,
+"at": 38.922608695652166,
+"pos": 330,
+"first": 929,
+"frames": 191
+},
+{
+"line": "They stood",
+"set": "night",
+"scene": "desert",
+"shot": 1,
+"at": 46.46434782608695,
+"pos": 330,
+"first": 1110,
+"frames": 215
+},
+{
+"line": "And now we walk",
+"set": "near",
+"scene": "b_plain",
+"shot": 1,
+"at": 54.99043478260869,
+"pos": 330,
+"first": 1315,
+"frames": 81
+},
+{
+"line": "The fire went",
+"set": "embers",
+"scene": "b_plain",
+"shot": 8,
+"at": 57.9491304347826,
+"pos": 330,
+"first": 1386,
+"frames": 112
+},
+{
+"line": "When the Prophet",
+"set": "palms",
+"scene": "r_palms",
+"shot": 12,
+"at": 62.21217391304347,
+"pos": 330,
+"first": 1488,
+"frames": 81
+},
+{
+"line": "had they gone",
+"set": "ash",
+"scene": "custom",
+"shot": 41,
+"at": 65.17086956521739,
+"pos": 330,
+"first": 1559,
+"frames": 123
+},
+{
+"line": "You only obey",
+"set": "dawn",
+"scene": "b_plain",
+"shot": 17,
+"at": 69.86869565217391,
+"pos": 330,
+"first": 1672,
+"frames": 99
+},
+{
+"line": "Tea at midnight",
+"set": "tea",
+"scene": "ways",
+"shot": 703,
+"at": 73.58217391304348,
+"pos": 240,
+"first": 1761,
+"frames": 144
+},
+{
+"line": "But if they",
+"set": "side",
+"scene": "ways",
+"shot": 705,
+"at": 79.1495652173913,
+"pos": 240,
+"first": 1895,
+"frames": 225
+},
+{
+"line": "Say no",
+"set": "cups",
+"scene": "ways",
+"shot": 704,
+"at": 88.11043478260869,
+"pos": 240,
+"first": 2110,
+"frames": 162
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "\"Do it, or you are no son of mine.\"",
+"sub": "\"افعلها، وإلا فلستَ ابني.\"",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He is thirty. His hands are shaking.",
+"sub": "عمره ثلاثون عامًا، ويداه ترتجفان.",
+"at": 4.263,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Because people taught him: a parent's word is God's word.",
+"sub": "لأنهم علّموه أن كلمة الوالدين هي كلمة الله.",
+"at": 7.657,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "It is not.",
+"sub": "وليست كذلك.",
+"at": 12.354,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Yes, parents stand very high.",
+"sub": "نعم، للوالدين مقام عظيم.",
+"at": 14.329,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Thank Me, says God, and thank your parents.",
+"sub": "يقول الله: أن اشكر لي ولوالديك.",
+"at": 16.853,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But the very next verse draws a line.",
+"sub": "لكن الآية التي بعدها ترسم حدًّا.",
+"at": 20.681,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "If they push you to worship others beside Me, do not obey.",
+"sub": "وإن جاهداك على أن تشرك بي، فلا تطعهما.",
+"at": 24.509,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Once the Prophet, peace be upon him, sent out some men",
+"sub": "بعث النبي ﷺ يومًا سريّة،",
+"at": 30.397,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "and told them to obey their leader.",
+"sub": "وأمرهم أن يطيعوا أميرهم.",
+"at": 35.529,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Then the leader lost his temper.",
+"sub": "ثم غضب عليهم الأمير.",
+"at": 38.923,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Gather wood, he said. Light it. Now walk in.",
+"sub": "قال: اجمعوا حطبًا، وأوقدوا نارًا، ثم ادخلوها.",
+"at": 41.881,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "They stood and looked at each other.",
+"sub": "فقاموا ينظر بعضهم إلى بعض.",
+"at": 46.464,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "We followed the Prophet to get away from fire, some said.",
+"sub": "قال بعضهم: إنما تبعنا النبي ﷺ فرارًا من النار،",
+"at": 49.858,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And now we walk into one?",
+"sub": "أفندخلها؟",
+"at": 54.99,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The fire went out, and so did his anger.",
+"sub": "فبينما هم كذلك إذ خمدت النار، وسكن غضبه.",
+"at": 57.949,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "When the Prophet heard, he said:",
+"sub": "فبلغ ذلك النبي ﷺ فقال:",
+"at": 62.212,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "had they gone in, they would never have come out.",
+"sub": "لو دخلوها ما خرجوا منها أبدًا.",
+"at": 65.171,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "You only obey in what is good.",
+"sub": "إنما الطاعة في المعروف.",
+"at": 69.869,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Tea at midnight is not a fire. Get up and make it.",
+"sub": "كوب شاي في منتصف الليل ليس نارًا، فقم وأعدّه.",
+"at": 73.582,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "But if they ask for something wrong,",
+"sub": "لكن إن طلبا منك أمرًا حرامًا،",
+"at": 79.15,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "that same verse says: do not obey, and stay kind to them.",
+"sub": "ففي الآية نفسها: فلا تطعهما، وصاحبهما في الدنيا معروفًا.",
+"at": 82.543,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Say no to the order.",
+"sub": "قل لا للأمر.",
+"at": 88.11,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Never say no to them.",
+"sub": "ولا تقلها لوالديك أبدًا.",
+"at": 90.634,
+"secs": 2.524
+}
+]
+}

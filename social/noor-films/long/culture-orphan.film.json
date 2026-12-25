@@ -1,0 +1,347 @@
+{
+"film": "culture-orphan",
+"fps": 24,
+"frames": 2198,
+"fade": 10,
+"shots": [
+{
+"line": "\"Stand to the",
+"set": "room",
+"scene": "ways",
+"shot": 1400,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 147
+},
+{
+"line": "And the boy",
+"set": "shoes",
+"scene": "ways",
+"shot": 1401,
+"at": 5.917391304347826,
+"pos": 240,
+"first": 137,
+"frames": 102
+},
+{
+"line": "He sleeps in",
+"set": "bed",
+"scene": "custom",
+"shot": 31,
+"at": 9.745652173913044,
+"pos": 240,
+"first": 229,
+"frames": 123
+},
+{
+"line": "His father is",
+"set": "camera",
+"scene": "ways",
+"shot": 1402,
+"at": 14.443478260869565,
+"pos": 240,
+"first": 342,
+"frames": 120
+},
+{
+"line": "Once, on the",
+"set": "gate",
+"scene": "makkah",
+"shot": 10,
+"at": 19.026521739130434,
+"pos": 330,
+"first": 452,
+"frames": 133
+},
+{
+"line": "The Prophet, peace",
+"set": "tracks",
+"scene": "b_caravan",
+"shot": 6,
+"at": 24.159130434782607,
+"pos": 330,
+"first": 575,
+"frames": 235
+},
+{
+"line": "Her father had",
+"set": "shield",
+"scene": "ways",
+"shot": 1412,
+"at": 33.55478260869565,
+"pos": 240,
+"first": 800,
+"frames": 99
+},
+{
+"line": "Then three men",
+"set": "doors",
+"scene": "ways",
+"shot": 1420,
+"at": 37.26826086956522,
+"pos": 240,
+"first": 889,
+"frames": 81
+},
+{
+"line": "Every one of",
+"set": "made",
+"scene": "ways",
+"shot": 1421,
+"at": 40.22695652173913,
+"pos": 240,
+"first": 960,
+"frames": 113
+},
+{
+"line": "The Prophet gave",
+"set": "one",
+"scene": "ways",
+"shot": 1422,
+"at": 44.49,
+"pos": 240,
+"first": 1063,
+"frames": 191
+},
+{
+"line": "He had been",
+"set": "slept",
+"scene": "ways",
+"shot": 1430,
+"at": 52.03173913043479,
+"pos": 240,
+"first": 1244,
+"frames": 81
+},
+{
+"line": "And God told",
+"set": "small",
+"scene": "ways",
+"shot": 1431,
+"at": 54.9904347826087,
+"pos": 240,
+"first": 1315,
+"frames": 68
+},
+{
+"line": "@verse",
+"set": "sky",
+"scene": "desert",
+"shot": 2,
+"at": 57.39956521739131,
+"pos": 230,
+"first": 1373,
+"frames": 201
+},
+{
+"line": "Whoever cares for",
+"set": "garden",
+"scene": "custom",
+"shot": 27,
+"at": 65.38956521739131,
+"pos": 240,
+"first": 1564,
+"frames": 236
+},
+{
+"line": "Let the child",
+"set": "label",
+"scene": "ways",
+"shot": 1440,
+"at": 74.78521739130434,
+"pos": 240,
+"first": 1790,
+"frames": 143
+},
+{
+"line": "You can love",
+"set": "blink",
+"scene": "ways",
+"shot": 1402,
+"at": 80.35260869565217,
+"pos": 240,
+"first": 1923,
+"frames": 113
+},
+{
+"line": "Now take the",
+"set": "middle",
+"scene": "ways",
+"shot": 1403,
+"at": 84.61565217391303,
+"pos": 240,
+"first": 2026,
+"frames": 70
+},
+{
+"line": "And put him",
+"set": "again",
+"scene": "ways",
+"shot": 1404,
+"at": 87.1395652173913,
+"pos": 240,
+"first": 2086,
+"frames": 112
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "\"Stand to the side a little, dear.",
+"sub": "\"ابتعد قليلًا يا حبيبي.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "This one is just family.\"",
+"sub": "هذه الصورة للعائلة فقط.\"",
+"at": 3.393,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And the boy steps out of the photo.",
+"sub": "فيخرج الولد من الصورة.",
+"at": 5.917,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He sleeps in their house. He eats at their table.",
+"sub": "ينام في بيتهم، ويأكل على مائدتهم.",
+"at": 9.746,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "His father is dead, so he stays a guest.",
+"sub": "لكنّ أباه مات، فبقي عندهم ضيفًا.",
+"at": 14.443,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Once, on the road out of Makkah, it went another way.",
+"sub": "وذات مرّة، على طريق مكّة، جرى الأمر على نحو آخر.",
+"at": 19.027,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, was leaving with his friends.",
+"sub": "خرج النبي ﷺ مع أصحابه.",
+"at": 24.159,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "A little girl came after them, calling: Uncle! Uncle!",
+"sub": "فتبعتهم بنت صغيرة تنادي: يا عمّ، يا عمّ!",
+"at": 29.292,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Her father had been killed in battle.",
+"sub": "وكان أبوها قد قُتل في المعركة.",
+"at": 33.555,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Then three men argued about her.",
+"sub": "فاختصم فيها ثلاثة رجال.",
+"at": 37.268,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Every one of them wanted to take her home.",
+"sub": "كلّ منهم يريد أن تكون في بيته.",
+"at": 40.227,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The Prophet gave her to her aunt.",
+"sub": "فقضى بها النبي ﷺ لخالتها.",
+"at": 44.49,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "An aunt, he said, is like a mother.",
+"sub": "وقال: الخالة بمنزلة الأمّ.",
+"at": 47.883,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He had been an orphan himself.",
+"sub": "وقد كان هو نفسه يتيمًا.",
+"at": 52.032,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And God told him:",
+"sub": "وقال له ربّه:",
+"at": 54.99,
+"secs": 2.089
+},
+{
+"kind": "verse",
+"text": "@verse 93:9",
+"sub": "93:9",
+"at": 57.4,
+"secs": 7.67,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "Whoever cares for an orphan, said the Prophet,",
+"sub": "قال النبي ﷺ: أنا وكافل اليتيم في الجنّة هكذا،",
+"at": 65.39,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "will be beside me in Paradise, like two fingers of one hand.",
+"sub": "وأشار بالسبّابة والوسطى.",
+"at": 69.218,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Let the child keep his own father's name. The Qur'an asks that.",
+"sub": "وليبقَ للطفل اسم أبيه، فبهذا أمر القرآن.",
+"at": 74.785,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "You can love a child without erasing his father.",
+"sub": "يمكنك أن تحبّ الطفل دون أن تمحو أباه.",
+"at": 80.353,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Now take the photo again.",
+"sub": "والآن، أعيدوا الصورة.",
+"at": 84.616,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And put him in the middle.",
+"sub": "وضعوه في الوسط.",
+"at": 87.14,
+"secs": 2.959
+}
+]
+}

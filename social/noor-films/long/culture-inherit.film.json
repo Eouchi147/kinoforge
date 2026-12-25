@@ -1,0 +1,337 @@
+{
+"film": "culture-inherit",
+"fps": 24,
+"frames": 2799,
+"fade": 10,
+"shots": [
+{
+"line": "\"Sister, just",
+"set": "line",
+"scene": "ways",
+"shot": 800,
+"at": 0.0,
+"pos": 760,
+"first": 0,
+"frames": 55
+},
+{
+"line": "The funeral was",
+"set": "desk",
+"scene": "ways",
+"shot": 801,
+"at": 2.0891304347826085,
+"pos": 240,
+"first": 45,
+"frames": 163
+},
+{
+"line": "Don't break",
+"set": "wide",
+"scene": "ways",
+"shot": 802,
+"at": 8.441304347826087,
+"pos": 240,
+"first": 198,
+"frames": 88
+},
+{
+"line": "A woman once",
+"set": "house",
+"scene": "ways",
+"shot": 820,
+"at": 11.72,
+"pos": 330,
+"first": 276,
+"frames": 133
+},
+{
+"line": "with her two",
+"set": "sandals",
+"scene": "ways",
+"shot": 821,
+"at": 16.852608695652172,
+"pos": 330,
+"first": 399,
+"frames": 61
+},
+{
+"line": "Their father",
+"set": "battle",
+"scene": "b_plain",
+"shot": 31,
+"at": 18.94173913043478,
+"pos": 330,
+"first": 450,
+"frames": 112
+},
+{
+"line": "Then their uncle",
+"set": "bare",
+"scene": "ways",
+"shot": 822,
+"at": 23.20478260869565,
+"pos": 330,
+"first": 552,
+"frames": 91
+},
+{
+"line": "God will decide",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 26.598260869565213,
+"pos": 330,
+"first": 633,
+"frames": 191
+},
+{
+"line": "He sent word",
+"set": "scales",
+"scene": "ways",
+"shot": 810,
+"at": 34.13999999999999,
+"pos": 330,
+"first": 814,
+"frames": 81
+},
+{
+"line": "Give the two",
+"set": "piles",
+"scene": "ways",
+"shot": 811,
+"at": 37.09869565217391,
+"pos": 330,
+"first": 885,
+"frames": 134
+},
+{
+"line": "What is left",
+"set": "last",
+"scene": "ways",
+"shot": 812,
+"at": 42.23130434782608,
+"pos": 330,
+"first": 1009,
+"frames": 180
+},
+{
+"line": "@verse",
+"set": "sky",
+"scene": "b_city",
+"shot": 4,
+"at": 49.33826086956521,
+"pos": 230,
+"first": 1179,
+"frames": 876
+},
+{
+"line": "Yes, a son",
+"set": "papers",
+"scene": "ways",
+"shot": 803,
+"at": 85.3982608695652,
+"pos": 760,
+"first": 2045,
+"frames": 256
+},
+{
+"line": "But her part",
+"set": "plans",
+"scene": "ways",
+"shot": 802,
+"at": 95.66347826086955,
+"pos": 240,
+"first": 2291,
+"frames": 133
+},
+{
+"line": "If she gives",
+"set": "pen",
+"scene": "ways",
+"shot": 800,
+"at": 100.79608695652172,
+"pos": 760,
+"first": 2414,
+"frames": 222
+},
+{
+"line": "Put the pen",
+"set": "closed",
+"scene": "ways",
+"shot": 804,
+"at": 109.64217391304345,
+"pos": 240,
+"first": 2626,
+"frames": 61
+},
+{
+"line": "Carry your",
+"set": "keys",
+"scene": "ways",
+"shot": 805,
+"at": 111.73130434782605,
+"pos": 240,
+"first": 2677,
+"frames": 122
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "\"Sister, just sign here.\"",
+"sub": "\"يا أختي، وقّعي هنا فقط.\"",
+"at": 0.0,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The funeral was three days ago.",
+"sub": "كانت الجنازة قبل ثلاثة أيام.",
+"at": 2.089,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "\"You are married. You don't need it.",
+"sub": "\"أنتِ متزوّجة، ولا تحتاجين إليه.",
+"at": 5.048,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Don't break the family over money.\"",
+"sub": "لا تفرّقي العائلة من أجل المال.\"",
+"at": 8.441,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A woman once came to the Prophet, peace be upon him,",
+"sub": "جاءت امرأة إلى النبي ﷺ",
+"at": 11.72,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "with her two daughters.",
+"sub": "ومعها ابنتاها.",
+"at": 16.853,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Their father had been killed in battle beside him.",
+"sub": "قُتل أبوهما معه في المعركة.",
+"at": 18.942,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then their uncle took everything he left.",
+"sub": "ثم أخذ عمّهما المال كلّه.",
+"at": 23.205,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "God will decide this, said the Prophet.",
+"sub": "فقال النبي ﷺ: يقضي الله في ذلك.",
+"at": 26.598,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And God sent down the verse of inheritance.",
+"sub": "فنزلت آية الميراث.",
+"at": 29.992,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He sent word to the uncle.",
+"sub": "فبعث إلى عمّهما، وقال:",
+"at": 34.14,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Give the two girls two thirds. Give their mother an eighth.",
+"sub": "أعطِ ابنتي سعد الثلثين، وأعطِ أمّهما الثُّمن.",
+"at": 37.099,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "What is left is yours.",
+"sub": "وما بقي فهو لك.",
+"at": 42.231,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The man who helped himself first was served last.",
+"sub": "فمن مدّ يده قبل الجميع، أخذ نصيبه بعد الجميع.",
+"at": 44.755,
+"secs": 4.263
+},
+{
+"kind": "verse",
+"text": "@verse 4:7",
+"sub": "4:7",
+"at": 49.338,
+"secs": 35.74,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "Yes, a son gets twice what a daughter gets.",
+"sub": "نعم، للابن مثل حظّ البنتين.",
+"at": 85.398,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The duty to pay for the family is on him, not on her.",
+"sub": "ونفقة الأسرة واجبة عليه، لا عليها.",
+"at": 89.661,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "But her part is hers. Rich or poor, married or not.",
+"sub": "لكن نصيبها حقّ لها، غنيّة أو فقيرة، متزوّجة أو لا.",
+"at": 95.663,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "If she gives it freely, it is a gift.",
+"sub": "فإن وهبته بطيب نفس، فهو هديّة.",
+"at": 100.796,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "If you shame her into it, you took it.",
+"sub": "وإن أحرجتها حتى توقّع، فقد أخذته منها.",
+"at": 105.059,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Put the pen away.",
+"sub": "ضع القلم جانبًا.",
+"at": 109.642,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Carry your sister's share to her door.",
+"sub": "واحمل نصيب أختك إلى باب بيتها.",
+"at": 111.731,
+"secs": 3.393
+}
+]
+}

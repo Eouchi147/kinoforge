@@ -1,0 +1,340 @@
+{
+"film": "culture-dowry",
+"fps": 24,
+"frames": 1800,
+"fade": 10,
+"shots": [
+{
+"line": "The groom's family",
+"set": "list",
+"scene": "ways",
+"shot": 200,
+"at": 0.0,
+"pos": 240,
+"first": 0,
+"frames": 76
+},
+{
+"line": "A fridge.",
+"set": "down",
+"scene": "ways",
+"shot": 201,
+"at": 2.958695652173913,
+"pos": 220,
+"first": 66,
+"frames": 102
+},
+{
+"line": "And the bride's",
+"set": "floor",
+"scene": "ways",
+"shot": 202,
+"at": 6.78695652173913,
+"pos": 240,
+"first": 158,
+"frames": 109
+},
+{
+"line": "They will read",
+"set": "hall",
+"scene": "wedding2",
+"shot": 3,
+"at": 10.935217391304349,
+"pos": 330,
+"first": 257,
+"frames": 102
+},
+{
+"line": "But the Qur'an sends",
+"set": "back",
+"scene": "ways",
+"shot": 203,
+"at": 14.763478260869565,
+"pos": 240,
+"first": 349,
+"frames": 113
+},
+{
+"line": "Give the women",
+"set": "book",
+"scene": "d_today",
+"shot": 1,
+"at": 19.026521739130434,
+"pos": 330,
+"first": 452,
+"frames": 143
+},
+{
+"line": "From him, to her",
+"set": "hers",
+"scene": "ways",
+"shot": 217,
+"at": 24.59391304347826,
+"pos": 330,
+"first": 585,
+"frames": 110
+},
+{
+"line": "The Prophet, peace",
+"set": "city",
+"scene": "b_city",
+"shot": 9,
+"at": 28.742173913043477,
+"pos": 330,
+"first": 685,
+"frames": 154
+},
+{
+"line": "He told the young",
+"set": "street",
+"scene": "r_palms",
+"shot": 8,
+"at": 34.74434782608695,
+"pos": 330,
+"first": 829,
+"frames": 102
+},
+{
+"line": "I have nothing",
+"set": "bare",
+"scene": "ways",
+"shot": 212,
+"at": 38.57260869565217,
+"pos": 330,
+"first": 921,
+"frames": 49
+},
+{
+"line": "Where is your",
+"set": "armour",
+"scene": "ways",
+"shot": 210,
+"at": 40.226956521739126,
+"pos": 330,
+"first": 960,
+"frames": 61
+},
+{
+"line": "The iron shirt",
+"set": "rings",
+"scene": "ways",
+"shot": 211,
+"at": 42.31608695652174,
+"pos": 240,
+"first": 1011,
+"frames": 101
+},
+{
+"line": "I still have it",
+"set": "fold",
+"scene": "ways",
+"shot": 213,
+"at": 46.14434782608696,
+"pos": 330,
+"first": 1102,
+"frames": 61
+},
+{
+"line": "Then give it",
+"set": "peg",
+"scene": "ways",
+"shot": 214,
+"at": 48.23347826086957,
+"pos": 330,
+"first": 1153,
+"frames": 78
+},
+{
+"line": "For himself",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 51.07739130434783,
+"pos": 330,
+"first": 1221,
+"frames": 81
+},
+{
+"line": "And he gave",
+"set": "gifts",
+"scene": "ways",
+"shot": 215,
+"at": 54.03608695652174,
+"pos": 330,
+"first": 1292,
+"frames": 154
+},
+{
+"line": "It was a gift",
+"set": "white",
+"scene": "ways",
+"shot": 216,
+"at": 60.03826086956522,
+"pos": 330,
+"first": 1436,
+"frames": 130
+},
+{
+"line": "Tear up",
+"set": "torn",
+"scene": "ways",
+"shot": 204,
+"at": 65.05608695652174,
+"pos": 240,
+"first": 1556,
+"frames": 131
+},
+{
+"line": "And you?",
+"set": "box",
+"scene": "ways",
+"shot": 205,
+"at": 70.10391304347826,
+"pos": 330,
+"first": 1677,
+"frames": 123
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The groom's family sent a list.",
+"sub": "أرسل أهل العريس قائمة.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A fridge. A car. Gold for his mother.",
+"sub": "ثلّاجة، وسيارة، وذهب لأمّه.",
+"at": 2.959,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And the bride's father is selling his land.",
+"sub": "ووالد العروس يبيع أرضه.",
+"at": 6.787,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They will read the Qur'an at that wedding.",
+"sub": "وسيُقرأ القرآن في ذلك العرس.",
+"at": 10.935,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But the Qur'an sends the bill the other way.",
+"sub": "لكن القرآن يضع الفاتورة على الطرف الآخر.",
+"at": 14.763,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Give the women their marriage gift, it says, and give it gladly.",
+"sub": "وآتوا النساء صدقاتهنّ نحلة.",
+"at": 19.027,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "From him, to her. And it stays hers.",
+"sub": "المهر منه إليها، ويبقى ملكًا لها.",
+"at": 24.594,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, was the father of a bride too.",
+"sub": "كان النبي ﷺ أبًا لعروس أيضًا.",
+"at": 28.742,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "He told the young man: give her something.",
+"sub": "قال للشاب: أعطها شيئًا.",
+"at": 34.744,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "I have nothing.",
+"sub": "قال: ما عندي من شيء.",
+"at": 38.573,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Where is your armour?",
+"sub": "قال: فأين درعك؟",
+"at": 40.227,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The iron shirt that protects him in war.",
+"sub": "الدرع التي تحميه في الحرب.",
+"at": 42.316,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "I still have it.",
+"sub": "قال: هي عندي.",
+"at": 46.144,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Then give it to her.",
+"sub": "قال: فأعطها إيّاه.",
+"at": 48.233,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "For himself, this father asked nothing.",
+"sub": "ولم يطلب هذا الأب لنفسه شيئًا.",
+"at": 51.077,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And he gave the couple a blanket, a pillow, a skin for water.",
+"sub": "وأهدى العروسين غطاءً ووسادة وقربة ماء.",
+"at": 54.036,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "It was a gift. Nobody had sent him a list.",
+"sub": "هديّة من عنده، ولم يرسل إليه أحد قائمة.",
+"at": 60.038,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Tear up the list.",
+"sub": "مزّقوا القائمة.",
+"at": 65.056,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Then ask your son one question.",
+"sub": "ثم اسألوا ابنكم سؤالًا واحدًا.",
+"at": 67.145,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And you? What will you give her?",
+"sub": "وأنت؟ ماذا ستعطيها؟",
+"at": 70.104,
+"secs": 3.393
+}
+]
+}
