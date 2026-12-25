@@ -76,9 +76,12 @@ def choice(p, t, P):
     t < h + .3 and p.cross((900, 780), 74, cl(t, .7, 1.1)); t > h + .9 and p.tick((850, 850), 78, cl(t, h + .9, h + 1.3))
 def boards(p, t, P):
     """each sentence on its own board; every word turns to full ink when it is said; then the boards open"""
-    leaf(p); keep = S.now; S.now = range(7, 8); S.words(p, t, 236, n=3, src='Thumama', bottom=600); S.now = keep; a, b = S.u(8), S.u(9); end = S.L[9].t1 - S.base; z = soft(t, end + .1, end + 1.7); f = lambda s: ImageFont.truetype(str(H / AMIRI), s * 2); X0, X1, Y0, Y1 = 128, 904, 690, 1590; xm = (X0 + X1) / 2
+    leaf(p); p.flush(); bare = p.C[:640].copy(); keep = S.now; S.now = range(7, 8); a, b = S.u(8), S.u(9); gone = soft(t, a - .5, a - .15); S.words(p, t, 236, n=3, src='Thumama', bottom=600); S.now = keep
+    if gone > 0: p.flush(); p.C[:640] += (bare - p.C[:640]) * gone; p.text(S.of('Thumama'), (84, 158), 34, SAGE, 700, alpha=gone)  # the words to say get the place above the boards
+    end = S.L[9].t1 - S.base; z = soft(t, end + .1, end + 1.7); f = lambda s: ImageFont.truetype(str(H / AMIRI), s * 2); X0, X1, Y0, Y1 = 128, 904, 690, 1590; xm = (X0 + X1) / 2
     for i, o in ((8, a), (9, b)):
-        e = soft(t, o - .1, o + .3) * (1 - (soft(t, b - .5, b - .2) if i == 8 else 0)); z_, L_ = fit(S.L[i].en, 864, 60, 2, low=46); e > 0 and p.text('|'.join(L_), (84, 480), z_, SAGE, 800, alpha=e)
+        e = soft(t, o - .1, o + .3) * (1 - (soft(t, b - .5, b - .2) if i == 8 else 0))
+        if e > 0: z_, L_ = fit(SOUND[S.L[i].ar], 864, 88, 2, low=60); p.text('|'.join(L_), (84, 250), z_, INK, 800, alpha=e); y_ = 250 + len(L_) * z_ * 1.05 + 30; z_, L_ = fit(S.L[i].en, 864, 60, 2, low=46); p.text('|'.join(L_), (84, y_), z_, SAGE, 800, alpha=e)
     if z > 0:
         def garden(p):
             h = 1130; tint(p, (X0, Y0, X1, h), hexa('#FBE9BE')); poly(p, [(X0 - 5, h), (X1 + 5, h), (X1 + 5, Y1 + 5), (X0 - 5, Y1 + 5)], OUT, 5); poly(p, [(xm - 26, h), (xm + 26, h), (xm + 210, Y1), (xm - 210, Y1)], WHITE, 5); poly(p, ring((xm, h), 120, 180, 360, 40), GOLD, 5); poly(p, [(X0, h), (X1, h), (X1, h + 6), (X0, h + 6)], INK, 0); palmtree(p, X0 + 118, h + 120, 380, 1.0, .10, seed=2); palmtree(p, X1 - 96, h + 170, 430, 1.05, -.12, seed=6); poly(p, ring((X0 + 175, h + 215), 118, 0, 360, 60, 30), hexa('#8FBFCB'), 5); [p.line(ring((X0 + 175, h + 215), r, 200, 330, 20, r * .25), 3.4, WHITE) for r in (54, 86)]

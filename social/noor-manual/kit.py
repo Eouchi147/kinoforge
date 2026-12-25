@@ -74,7 +74,7 @@ class Script:
         for j, a in ((k - 1, 1 - min(f * 2.4, 1)), (k, max(f - .42, 0) / .58)) if f < 1 else ((k, 1.),):  # the old sentence is gone before the new one comes
             if a < .02 or j not in now: continue
             l = s.L[j]; dy = (1 - a) * (14 if j == k else -14)
-            if l.kind == 'say': r = p.say(l.ar, l.en, y + dy + 10, a, x, ink)
+            if l.kind == 'say': r = p.say(l.ar, l.en, y + dy + 10, a, x, ink, bottom=bottom + 80 + dy)
             else:
                 z0, q0 = size, 58
                 while True:  # smaller letters until both languages stand above the picture
@@ -119,11 +119,14 @@ SOUND = {'بِسْمِ اللَّهِ': 'Bismillah', 'اللهُ أَكْبَر�
          'وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ': 'wa ash-hadu anna Muhammadan rasulullah', 'اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ': 'Allahumma salli ala Muhammad, wa ala ali Muhammad', 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ': 'As-salamu alaykum wa rahmatullah',
          'اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ': 'Allahummaghfir lahu warhamhu', 'اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا': 'Allahummaghfir laha warhamha', 'اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ': 'Allahummaftah li abwaba rahmatik',
          'ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللهُ': "Dhahabaz-zama'u wabtallatil-uruqu wa thabatal-ajru in sha' Allah", 'لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ': 'Labbayka Allahumma labbayk'}
-def _say(p, ar, en, y, a=1., x=(84, 948), ink=INK, size=124):
+def _say(p, ar, en, y, a=1., x=(84, 948), ink=INK, size=124, bottom=None):
+    """words to say: Arabic, the same in English letters, the meaning; all three get smaller together when they would go under bottom"""
     f = lambda z: ImageFont.truetype(str(H / AMIRI), z * 2); g = lambda z: (lambda w: f(z).getlength(w, direction='rtl', language='ar') / 2); c = (x[0] + x[1]) / 2; w = x[1] - x[0]
     while size > 76 and (len(wrap(ar, w, g(size))) > 2 or g(size)(ar) > w and size > 100 and len(ar) < 34): size -= 4
-    A = wrap(ar, w, g(size)); A = even(ar, w, len(A), g(size)) if len(A) > 1 else A; p.text('|'.join(A), (c, y), size, ink, ar=True, anchor='ma', fnt=AMIRI, lead=1.5, alpha=a); y += (len(A) - 1) * size * 1.5 + low_of(A[-1], AMIRI, size) + 34; z, T = fit(SOUND[ar], w, 54, 2, low=42); p.text('|'.join(T), (c, y), z, ink, 800, anchor='ma', alpha=a); y += len(T) * z * 1.05 + 18; z, T = fit(en, w, 50, 2, low=42)
-    p.text('|'.join(T), (c, y), z, SAGE, 800, anchor='ma', alpha=a); return y + len(T) * z * 1.05
+    for k in (1., .94, .88, .82, .76):
+        s = int(size * k); A = wrap(ar, w, g(s)); A = even(ar, w, len(A), g(s)) if len(A) > 1 else A; y1 = y + (len(A) - 1) * s * 1.5 + low_of(A[-1], AMIRI, s) + 34 * k; z1, T1 = fit(SOUND[ar], w, int(54 * k), 2, low=min(42, int(54 * k))); y2 = y1 + len(T1) * z1 * 1.05 + 18 * k; z2, T2 = fit(en, w, int(50 * k), 2, low=min(42, int(50 * k))); end = y2 + len(T2) * z2 * 1.05
+        if bottom is None or end <= bottom: break
+    p.text('|'.join(A), (c, y), s, ink, ar=True, anchor='ma', fnt=AMIRI, lead=1.5, alpha=a); p.text('|'.join(T1), (c, y1), z1, ink, 800, anchor='ma', alpha=a); p.text('|'.join(T2), (c, y2), z2, SAGE, 800, anchor='ma', alpha=a); return end
 Panel.say = _say
 def verse(p, l, t, y, size=118, ink=INK, x=(84, 948), lead=1.75):
     """words of the Qur'an, printed slowly from right to left, nothing else moves"""

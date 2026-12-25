@@ -1,0 +1,31 @@
+series: Small World
+title: The round city
+youtube: Baghdad, 762: the city drawn with fire
+approved: yes
+day: 2027-01-23
+seconds: 32.0
+tags: Baghdad IslamicHistory SmallWorld History Algebra
+[short]
+In 762, they drew a city with fire. A perfect circle, two kilometres wide.
+
+Nothing of it is left above the ground. Except your maths homework.
+
+More at noorcodex.com
+[text]
+In 762, they drew a city with fire. A perfect circle, two kilometres wide. Four gates, for four roads. And in the middle, a mosque.
+
+Here, a man wrote the book that named algebra.
+
+Today, nothing of it is left above the ground. Except your maths homework.
+
+Which city should we build next?
+
+مدينة رُسمت بالنار: بغداد
+
+Explore more at noorcodex.com
+[youtube]
+Sources
+Justin Marozzi, The birth of Baghdad, The Guardian (2016): the plan drawn in cinders, then cotton soaked in naphtha laid along the lines and set on fire; about 6,500 feet across; four gates
+Smarthistory, Baghdad: begun in 762, four gates and four roads, the palace and the mosque in the open space in the middle, no trace of it above the ground
+MacTutor History of Mathematics, University of St Andrews, Al-Khwarizmi: a scholar at the House of Wisdom in Baghdad; the word algebra comes from the title of his book
+The film is already drawn (noor-3d/world_baghdad/time.js); the spoken words are the words on the picture, which is why it is short

@@ -1,5 +1,5 @@
 # Puts the films Sam approved on the shelf Sam made for them (the release noor-videos), then the list the website posts from. It never makes, changes or removes a release.
-# Push files into social/noor-launch/shelf/ (films and covers) and social/noor-launch/manifest.json. Afterwards take the films out of the tree again.
+# Push files into social/noor-launch/shelf/ (films and covers) and social/noor-launch/manifest.json. A film whose silent picture is in the release already only needs its sound: shelf/<film>.m4a and shelf/join.json (see join.py). Afterwards take the films out of the tree again.
 name: noor-shelf
 on:
   push:
@@ -8,7 +8,29 @@ on:
 permissions: { contents: write }
 concurrency: { group: noor-shelf }
 jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs: { parts: '${{ steps.l.outputs.parts }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: social/noor-launch }
+      - id: l
+        run: '[ -f social/noor-launch/shelf/join.json ] && echo "parts=[0,1,2,3]" >> "$GITHUB_OUTPUT" || echo "parts=[]" >> "$GITHUB_OUTPUT"'
+  join:
+    needs: look
+    if: needs.look.outputs.parts != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { k: '${{ fromJSON(needs.look.outputs.parts) }}' } }
+    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: social/noor-launch }
+      - run: sudo apt-get install -qq -y ffmpeg > /dev/null; cd social/noor-launch && python3 join.py ${{ matrix.k }} 4
   put:
+    needs: [look, join]
+    if: ${{ !cancelled() && needs.look.result == 'success' && needs.join.result != 'failure' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
