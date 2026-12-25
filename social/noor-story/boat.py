@@ -3,8 +3,6 @@ begin('boat', ['He broke the', "poor men's boat"], ("Read it in the Qur'an, 18:7
 def outside(y0=790): 
     def g(e): sky(e, y0, .96, f.t); water(e, y0, .72, f.t, 560, .4)
     return g
-def seaview(e, x=0., up=3., hz=700, day=.9, h=1.0, L=30, clouds=.45, seed=3, sun=None, glint=None, wind=.4, foam=.0, tone=(.10, .92)):
-    V = View(x, up, 0, 0, hz); blank(heaven(e, V, day, f.t, clouds, seed=seed, sun=sun)); sea(e, V, f.t, 0, h, L, far=5000, haze=3000, tone=tone, glint=glint, foam=foam); return V, (lambda X, Z: swell(X, Z, f.t, h, L, wind))
 def coast(e, V, side=-1, m=26., k=2, at_=90., tone=(.10, .98)): s = E(1.); land(s, V, lambda X, Z: (m + 4) * np.clip(1 - np.exp(-np.clip((X * side - 8 - .05 * (Z - at_)) / 26, 0, 9)), 0, 1) * np.exp(-((Z - at_) / 34) ** 2) * (.6 + .7 * ridges(X, Z, 34, 6, .5, k)) - 3, sun=(-.7, .45, -.3), far=600, haze=2500, tone=tone); over(e, s)
 @pic(push=(1, 1.06, 540, 800))
 def _(e, u): boathull(e, on('plank', 1.6, -.6), f.t, view=outside(), y=690); put(e, adze(), 790, 1330, h=230, rot=-14 + 10 * on('tool', .7), lit=1.)

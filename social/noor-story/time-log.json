@@ -1,0 +1,214 @@
+{
+ "end": 103.98,
+ "cuts": [
+  5.22,
+  17.0,
+  25.17,
+  34.15,
+  48.46,
+  51.84,
+  63.03,
+  67.05,
+  74.68,
+  84.03,
+  89.08
+ ],
+ "on": {},
+ "quiet": [],
+ "black": 98.88,
+ "title": 99.68,
+ "say": [
+  [
+   0.09,
+   2.78,
+   "He threw a thousand gold coins into the sea.",
+   "رمى ألف دينار في البحر."
+  ],
+  [
+   2.84,
+   4.9,
+   "He was paying a debt.",
+   "كان يسدّد دَينًا."
+  ],
+  [
+   5.41,
+   7.83,
+   "He had asked a man for a loan.",
+   "كان قد طلب من رجل أن يقرضه ألف دينار."
+  ],
+  [
+   7.89,
+   10.09,
+   "Bring me witnesses, the man said.",
+   "قال: ائتني بالشهداء."
+  ],
+  [
+   10.15,
+   12.03,
+   "God is enough as a witness.",
+   "قال: كفى بالله شهيدًا."
+  ],
+  [
+   12.09,
+   16.68,
+   "You are right, the man said. And he gave him the money.",
+   "قال: صدقت. ودفع إليه المال."
+  ],
+  [
+   17.19,
+   19.93,
+   "He crossed the sea, and did his work.",
+   "فعبر البحر، وقضى حاجته."
+  ],
+  [
+   19.99,
+   21.87,
+   "The day to pay came near.",
+   "ثم اقترب يوم السداد."
+  ],
+  [
+   21.93,
+   24.85,
+   "He looked for a boat. No boat.",
+   "فالتمس مركبًا، فلم يجد."
+  ],
+  [
+   25.36,
+   29.45,
+   "So he took a piece of wood, and cut a hole in it.",
+   "فأخذ خشبة فنقرها،"
+  ],
+  [
+   29.51,
+   33.83,
+   "He put in the coins, and a letter, and closed it.",
+   "وأدخل فيها ألف دينار وصحيفة إلى صاحبه، ثم أغلقها."
+  ],
+  [
+   34.34,
+   37.67,
+   "God, he said, You know that I borrowed this.",
+   "قال: اللهم إنك تعلم أني كنت تسلّفت ألف دينار."
+  ],
+  [
+   37.73,
+   40.74,
+   "He asked for a witness, and he accepted You.",
+   "سألني شهيدًا، فقلت: كفى بالله شهيدًا، فرضي بك."
+  ],
+  [
+   40.8,
+   44.08,
+   "I tried to find a boat, and I could not.",
+   "وإني جهدت أن أجد مركبًا فلم أقدر."
+  ],
+  [
+   44.14,
+   46.02,
+   "So I leave it with You.",
+   "وإني أستودعكها."
+  ],
+  [
+   46.08,
+   48.14,
+   "And he threw it in.",
+   "فرمى بها في البحر."
+  ],
+  [
+   48.65,
+   51.52,
+   "Then he went on looking for a boat.",
+   "ثم مضى يبحث عن مركب."
+  ],
+  [
+   52.03,
+   55.31,
+   "On the other shore, the lender looked out to sea.",
+   "وعلى الشاطئ الآخر، خرج صاحب المال ينظر:"
+  ],
+  [
+   55.37,
+   57.79,
+   "maybe a ship had come with his money.",
+   "لعلّ مركبًا قد جاء بماله."
+  ],
+  [
+   57.85,
+   60.32,
+   "No ship. Only a piece of wood.",
+   "لا مركب. خشبة فقط."
+  ],
+  [
+   60.38,
+   62.71,
+   "Good for the fire at home.",
+   "فأخذها لأهله حطبًا."
+  ],
+  [
+   63.22,
+   66.73,
+   "He sawed it open. Gold. And a letter.",
+   "فلما نشرها، وجد المال والصحيفة."
+  ],
+  [
+   67.24,
+   69.98,
+   "Then the borrower came, with another thousand coins.",
+   "ثم قدم المدين بألف دينار أخرى،"
+  ],
+  [
+   70.04,
+   74.36,
+   "I tried and tried, he said. This was the first boat.",
+   "وقال: والله ما وجدت مركبًا قبل الذي أتيت فيه."
+  ],
+  [
+   74.87,
+   77.61,
+   "The lender asked: did you send me anything?",
+   "قال صاحب المال: هل كنت بعثت إليّ بشيء؟"
+  ],
+  [
+   77.67,
+   81.0,
+   "I told you, he said. There was no boat.",
+   "قال: أخبرك أني لم أجد مركبًا."
+  ],
+  [
+   81.06,
+   83.71,
+   "About the wood, he said nothing.",
+   "أما الخشبة، فلم يقل عنها شيئًا."
+  ],
+  [
+   84.22,
+   86.91,
+   "God has delivered what you sent in the wood.",
+   "قال: فإن الله قد أدّى عنك الذي بعثت في الخشبة،"
+  ],
+  [
+   86.97,
+   88.76,
+   "Take your coins home.",
+   "فانصرف بالألف الدينار راشدًا."
+  ],
+  [
+   89.27,
+   91.42,
+   "One man was ready to pay twice.",
+   "رجل كان مستعدًّا أن يدفع مرتين."
+  ],
+  [
+   91.48,
+   93.63,
+   "The other refused to be paid twice.",
+   "ورجل أبى أن يأخذ مرتين."
+  ],
+  [
+   93.69,
+   98.01,
+   "Between them, a whole sea, and a witness they both trusted.",
+   "وبينهما بحر كامل، وشاهد رضيا به كلاهما."
+  ]
+ ]
+}

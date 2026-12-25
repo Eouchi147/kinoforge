@@ -118,6 +118,8 @@ def _arabia(): q = np.load(H / 'dem/arabia.npz'); return q['h'].astype(np.float3
 def chart(e, lon, lat, k=60., old=.90):  # k: pixels a degree; returns the function that finds a place on the picture
     h, s, (l0, m0, g) = _arabia(); m = _mer(lat); X, Y = ((lon + (xx - W / 2) / k - l0) * g).astype(np.float32), ((m0 - m + (yy - 760) / k) * g).astype(np.float32); R = lambda a: cv2.remap(a, X, Y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); c = R(s) * k / g; H_ = R(h)
     q = max(1., 3 * g / k); lam = (cv2.remap(h, X - 1.2, Y - 1.2, cv2.INTER_LINEAR) - cv2.remap(h, X + 1.2, Y + 1.2, cv2.INTER_LINEAR)) * -1.; ld = c > 0; e.t = np.where(ld, np.clip(old + .06 * NF + np.clip(lam / 900, -.75, .10), .10, 1.02), .80 - .28 * np.exp(c.clip(-400, 0) / 60)).astype(np.float32); e.v = np.where(ld, yy * .8 + xx * .55, np.where(c > -120, -c * 1.05, yy)).astype(np.float32); e.o = np.maximum(e.o, (np.clip(2.6 - np.abs(c), 0, 1) * 255).astype(np.uint8))
+    for q, m_ in ((Y > h.shape[0] - 4, 1), (Y < 3, 1), (X > h.shape[1] - 4, 0), (X < 3, 0)):  # the sheet ends where the heights end: a ruled frame and bare paper
+        if q.any(): e.t[q] = .97; e.v[q] = yy[q]; e.o[q] = 0; b = np.argwhere(q)[:, 0 if m_ else 1]; z = float(b.min() if b.max() > (Hh if m_ else W) - 3 else b.max()); [e.line([(-9, z + o), (W + 9, z + o)] if m_ else [(z + o, -9), (z + o, Hh + 9)], w_, 220) for o, w_ in ((0, 5), (13 if b.max() > (Hh if m_ else W) - 3 else -13, 2))]
     return lambda lo, la: (W / 2 + (lo - lon) * k, 760 - (_mer(la) - m) * k)
 def route(e, P, u, w=9, dash=0):  # a way on the map, drawn as far as u (0 to 1)
     if u <= 0: return P[0]
@@ -132,7 +134,7 @@ def begin(name, title, read, join=None, hold=None, verse=None, voice=None):
         if isinstance(v['ar'], str):
             tok = []
             for x in ' '.join(q['ar'] for q in J['verses']).split():
-                if tok and not re.search('[\u0621-\u064a\u0671]', x): tok[-1] += ' ' + x
+                if tok and (not re.search('[\u0621-\u064a\u0671]', x) or tok[-1] == '\u06de'): tok[-1] += ' ' + x  # a pause sign belongs to the word before it, the sign of a new part to the word after it
                 else: tok.append(x)
             v['ar'] = [' '.join(tok[int(a.split('-')[0]):int(a.split('-')[-1]) + 1]) for a in v['ar'].split()]
         if 't' not in v:  # each line begins when the reciter was heard to begin it (noor-listen), else by its length

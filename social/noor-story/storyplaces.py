@@ -176,3 +176,51 @@ def ruins(e, V, seed=3, lit=1., n=22, grass=0., near=9, tall=1.):  # a dead town
 def sunk(e, Y, draw):  # draw something that goes down behind the near edge of a hole: nothing of it shows below the line Y
     Y = int(np.clip(Y, 0, Hh)); K = [a[Y:].copy() for a in (e.t, e.o, e.v, e.w)]; draw()
     for a, b in zip((e.t, e.o, e.v, e.w), K): a[Y:] = b
+def tiles(e, tone=.72, light=(300, 500, 800), n=3, seed=5, sq=1.):  # a floor of big flat stones from above
+    r = np.random.default_rng(seed); w = W / n; e.v = (yy + 3 * NZ).astype(np.float32); j = 0
+    for row in range(int(Hh / (w * sq)) + 2):
+        o = -(w * .5) * (row % 2)
+        for c in range(n + 2): x0, y0 = o + c * w, row * w * sq; t = tone + r.uniform(-.09, .09); a = r.uniform(-.5, .5); g = 5; e.fill([(x0 + g, y0 + g), (x0 + w - g, y0 + g + r.uniform(-3, 3)), (x0 + w - g, y0 + w * sq - g), (x0 + g, y0 + w * sq - g + r.uniform(-3, 3))], t, lambda X, Y, a=a: Y + X * a * .3 + 5 * np.sin(X / 70 + a * 9), edge=4)
+    lx, ly, R = light; e.t = np.clip(e.t * (.42 + .75 * np.exp(-((xx - lx) ** 2 + (yy - ly) ** 2) / (2 * R * R))) - .10 * (NZ > .75), .02, 1.03).astype(np.float32)
+def shelves(e, rows, glow=(880, 700, 420), seed=6):  # rows of old books; their names are worn away
+    r = np.random.default_rng(seed); gx, gy, gr = glow
+    for y in rows:
+        x = 20
+        while x < 1060:
+            w, h = r.uniform(62, 118), r.uniform(250, 340); t = r.uniform(.24, .62); a = 0 if r.uniform() < .85 else r.uniform(18, 34); x0 = x; x += w + 4 + a; T = lambda u_, v: (x0 + u_ + a * v / h, y - v); g = .55 + .6 * math.exp(-((x0 - gx) / gr) ** 2 - ((y - gy) / (gr * 1.24)) ** 2)
+            e.fill([T(0, 0), T(0, h), T(w * .5, h + 9), T(w, h), T(w, 0)], lambda X, Y, t=t, g=g, x0=x0, w=w: t * g * (1 - .45 * np.abs((X - x0) / w * 2 - 1) ** 3), lambda X, Y: X, edge=4)
+            for v in (.12, .20, .80, .88): e.line([T(0, h * v), T(w, h * v)], 4, 200)
+            e.fill([T(w * .16, h * .42), T(w * .16, h * .62), T(w * .84, h * .62), T(w * .84, h * .42)], .80 * g, lambda X, Y: Y + 9 * np.sin(X / 9 + x0), edge=2); [e.fill(arc(*T(w * r.uniform(.2, .8), h * r.uniform(.44, .6)), r.uniform(6, 15), r.uniform(4, 9), 0, 6.283, 9), .5 * g, edge=0) for _ in range(4)]
+        e.fill([(-9, y), (W + 9, y), (W + 9, y + 44), (-9, y + 44)], .46, lambda X, Y: Y, edge=5)
+def oldmap(e, k=1., box=(60, 260, 1020, 1300)):  # a sheet of old paper on a table, for maps that name no real place
+    x0, y0, x1, y1 = box; boards(e, .40, (300, 500, 900)); r = np.random.default_rng(7); T = [(x0 + (x1 - x0) * t, y0 + r.uniform(-5, 5)) for t in np.linspace(0, 1, 14)] + [(x1 + r.uniform(-5, 5), y0 + (y1 - y0) * t) for t in np.linspace(0, 1, 14)] + [(x0 + (x1 - x0) * t, y1 + r.uniform(-5, 5)) for t in np.linspace(1, 0, 14)] + [(x0 + r.uniform(-5, 5), y0 + (y1 - y0) * t) for t in np.linspace(1, 0, 14)]
+    e.fill([(x + 16, y + 20) for x, y in T], .1, soft=14); e.fill(T, lambda X, Y: .97 - .07 * (np.sin(X / 83 + 2 * np.sin(Y / 71)) > .9) - .10 * np.clip(np.maximum(np.abs(X - (x0 + x1) / 2) / (x1 - x0), np.abs(Y - (y0 + y1) / 2) / (y1 - y0)) * 2 - .86, 0, 1) * 5, lambda X, Y: Y + 6 * np.sin(X / 90), edge=5)
+def seachart(e, box=(60, 260, 1020, 1300), names=False):  # an old chart: two shores, and the sea between them
+    oldmap(e, 1., box); x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0; A_ = curve([(x0 + 4, y0 + 4), (x0 + .22 * w, y0 + 4), (x0 + .16 * w, y0 + .2 * h), (x0 + .25 * w, y0 + .36 * h), (x0 + .19 * w, y0 + .54 * h), (x0 + .29 * w, y0 + .70 * h), (x0 + .21 * w, y0 + .86 * h), (x0 + .26 * w, y1 - 4), (x0 + 4, y1 - 4)], 120); B_ = curve([(x1 - 4, y0 + 4), (x1 - .22 * w, y0 + 4), (x1 - .28 * w, y0 + .16 * h), (x1 - .18 * w, y0 + .33 * h), (x1 - .26 * w, y0 + .5 * h), (x1 - .16 * w, y0 + .68 * h), (x1 - .25 * w, y0 + .84 * h), (x1 - .2 * w, y1 - 4), (x1 - 4, y1 - 4)], 120)
+    A_, B_ = [np.clip(np.array(q), (x0 + 5, y0 + 6), (x1 - 5, y1 - 6)) for q in (A_, B_)]
+    for y in range(int(y0 + 40), int(y1 - 20), 52): L = [(x, y + 7 * math.sin(x / 26 + y + f.t * .8)) for x in np.linspace(x0 + .32 * w, x1 - .30 * w, 60)]; [e.line(L[i:i + 7], 3, 120) for i in range(int(y) % 3 * 3, 58, 14)]
+    for P in (A_, B_): e.fill(P, .74, lambda X, Y: X * .5 + Y + 8 * np.sin(X / 40), edge=5); C = np.array(P); c = C.mean(0); [e.line(C + (C - c) / np.hypot(*(C - c).T)[:, None] * d, 2, 150 - 3 * d) for d in (10, 20, 32)]
+    for x, y in ((.07, .2), (.13, .45), (.08, .75), (.9, .24), (.88, .6), (.93, .8)): X, Y = x0 + x * w, y0 + y * h; e.fill([(X - 34, Y), (X - 6, Y - 48), (X + 8, Y - 30), (X + 22, Y - 52), (X + 46, Y)], .5, lambda X, Y: X + Y, edge=3)
+    return (x0 + .25 * w, y0 + .36 * h), (x1 - .26 * w, y0 + .5 * h)
+def greathall(e, up=2.6, z=0., hz=560, day=.8, door=0., t=0., view=None, throne=False, w=12., d=26., h=7.5):  # the hall of a king, stone pillars, one great door or a throne at its far end
+    V = View(0, up, z, 0, hz, 1300); hall(e, V, w, d - z, h, 'stone', 4, day, door=(0, max(.05, 3.4 * door), 5.2) if not throne else (0, .02, .02), t=t, floor=.78, view=view if door > .03 else None)
+    if not throne:
+        for s in (-1, 1): a = 1.35 * door; x = s * 1.7; x2, z2 = x - s * 1.7 * math.cos(a), d - .1 - 1.7 * math.sin(a); quad(e, V, [(x, d - .1, 0), (x2, z2, 0), (x2, z2, 5.2), (x, d - .1, 5.2)], .34 * day, lambda X, Y: X, 5); [quad(e, V, [(x, d - .12, q), (x2, z2 - .02, q), (x2, z2 - .02, q + .2), (x, d - .12, q + .2)], .62 * day, None, 3) for q in (.8, 2.6, 4.3)]
+    else:
+        for i in range(3): W_ = 3.4 - .6 * i; quad(e, V, [(-W_, d - 5 + .6 * i, .3 * i), (W_, d - 5 + .6 * i, .3 * i), (W_, d - 5 + .6 * i, .3 * i + .3), (-W_, d - 5 + .6 * i, .3 * i + .3)], .5 * day, lambda X, Y: Y, 4); quad(e, V, [(-W_, d - 5 + .6 * i, .3 * i + .3), (W_, d - 5 + .6 * i, .3 * i + .3), (W_, d - 3.4, .3 * i + .3), (-W_, d - 3.4, .3 * i + .3)], .86 * day, lambda X, Y: Y, 3)
+        stand(e, V, lambda X, Z: X * 0, prop('throne'), 0, d - 3.6, 3.6, up=.9, lit=day * 1.1, sh=.4)
+    return V
+def seaview(e, x=0., up=3., hz=700, day=.9, h=1.0, L=30, clouds=.45, seed=3, sun=None, glint=None, wind=.4, foam=.0, tone=(.10, .92)):
+    V = View(x, up, 0, 0, hz); blank(heaven(e, V, day, f.t, clouds, seed=seed, sun=sun)); sea(e, V, f.t, 0, h, L, far=5000, haze=3000, tone=tone, glint=glint, foam=foam); return V, (lambda X, Z: swell(X, Z, f.t, h, L, wind))
+def cord(e, P, w=9):  # a cord that lies on something
+    e.line([(x + 8, y + 12) for x, y in P], w + 3, 70); e.line(P, w + 5); C = np.array(P, float); e.fill(np.vstack([C + (0, -w * .5), (C + (0, w * .5))[::-1]]), .9, lambda X, Y: X * .8 + Y, edge=0)
+def trunk(e, x=540, r=105, y1=1240, lit=1., top=-30, light=None):  # one palm trunk that holds up the roof, close by; light: how bright it is at a height
+    e.fill(arc(x + r * 1.1, y1 + 4, r * 2.2, r * .30, 0, 6.283, 30), .12, soft=16); q = np.linspace(y1, top, 40); w = lambda y: r * (1 + .035 * np.sin(y / 31.) + .16 * np.exp(-(y1 - y) / 60.)); g = lambda A, B: np.clip((.86 * lit if light is None else light(A, B)) * (1.06 - .74 * np.abs((A - x) / r + .35) ** 1.6), .04, 1.03)
+    e.fill([(x - w(y), y) for y in q] + [(x + w(y), y) for y in q[::-1]], g, lambda A, B: B + 26 * ((A - x) / r) ** 2 + 3 * np.sin(A / 9), edge=6)
+    for i, y in enumerate(np.arange(top + 20, y1 - 30, 58)): o = r * .36 * (i % 2); [e.line([(a - r * .34, y - 16), (a - r * .05, y + 24 + 5 * math.sin(i * 3 + j)), (a + r * .30, y - 14)], 4, 190) for j, a in enumerate((x - r * .72 + o, x - r * .02 + o, x + r * .62 + o)) if abs(a - x) < r * .72]
+def coils(e, x, r, L, w=34, lit=1., part='front'):  # turns of thick rope round a post: (height, how much wider than the post, how round the ring looks); draw 'back' before the post, 'front' after it
+    for y, a, b in L:
+        q = np.linspace(0, math.pi, 34) if part == 'front' else np.linspace(math.pi, 2 * math.pi, 34); P = np.column_stack([x + (r + a) * np.cos(q), y + b * np.sin(q)]); e.fill(np.vstack([P, (P + (0, w))[::-1]]), lambda A, B: np.clip(lit * (.98 - .5 * np.clip((A - x + r * .5) / (r * 1.6), 0, 1)), .05, 1), lambda A, B, y=y: B * .9 + A * 1.5 + 5 * np.sin(A / 9), edge=5)
+def ropeknot(e, x, y, k=1., lit=1., end=150):  # the knot, and its loose end; k: how tight
+    P = curve([(x + 20, y + 20), (x + 60, y + 70), (x + 30, y + end * .7), (x + 56, y + end), (x + 40, y + end + 30)], 40, False); e.line([(a + 7, b + 6) for a, b in P], 30, 90); e.line(P, 30); n = np.array(P); e.fill(np.vstack([n + (-11, 0), (n + (11, 0))[::-1]]), .84 * lit, lambda A, B: B * .9 + A * 1.5, edge=0)
+    for S_ in ([(-104, 12), (-64, -22), (-10, -26), (34, 4), (30, 44), (-12, 52), (-48, 30), (-44, -4), (4, -44), (60, -46), (108, -14)], [(-100, 52), (-50, 62), (0, 30), (40, -14), (84, 24), (110, 34)]): n = np.array(curve([(x + a * .8, y + b * .8 + 8) for a, b in S_], 70, False)); t = np.gradient(n, axis=0); t = np.column_stack([-t[:, 1], t[:, 0]]) / np.maximum(1e-6, np.hypot(t[:, 0], t[:, 1]))[:, None] * 13; [e.fill(np.vstack([n[i:j] + t[i:j], (n[i:j] - t[i:j])[::-1]]), .94 * lit, lambda A, B: B * .9 + A * 1.5, edge=0) or [e.line(n[i:j] + o * t[i:j], 5) for o in (-1, 1)] for i, j in ((0, 25), (23, 48), (46, 70))]

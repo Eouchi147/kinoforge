@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- The Story (engraving): 24 of 37 films drawn; five render on the farm, the others wait for the free voice.
 - Noor, The Story: 19 of 37 engraved films drawn; five on the farm (run 51837165427), 14 wait for the voice.
 - The Story (Noor): 12 of 37 engraved films drawn, 5 on the farm (`noor-draw`), the others wait for their voice; 25 to write.
 - Noor long films: The Night of Decree has all its pictures from the Mac, 24 shots filmed again, join next (Feb 27)
