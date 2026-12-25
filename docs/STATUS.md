@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Shelf: seven more films approved by Sam on the films page, going up now for Dec 31 to Jan 6 (one a day after the first six).
 - 25 Dec: trailer (43 s) and 27 corrected shots of The Cave are being filmed; Badr and the Eid film are timed to the real voice. English under every verse = Sahih International.
 - The Cave: 26 shots being filmed again on the farm, then joined.
 - Noor shorts (25 Dec): 63 finished with sound, waiting for Sam's look; the farm works through 10 shot-plan shorts and 11 3D shorts; Kalima (32) waits for its voice.
