@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- 25 Dec, 16:53 UTC: Creations of Allah: 11 of the 32 new films drawn with namekit.js and creakit.js (heart, hearing, fingertip, fly, fire, birds, cloud, colours, crow, baby, garden); no person's face, no Paradise shown; name.py takes c-<film>. The listening lane now hears verses read one after the other (a+b); 22 verse cuts sent. Shelf files of run 51802275451 (73 films live, checked) taken out of the tree. Cost 0.
 - Tonight's Juz: every recitation cut heard alone and compared with the verse; nights 5, 7, 10, 18 and 29 corrected (nights 7 and 18 now by Mahmoud al-Husary, whose pauses fall in the right place); all 32 Kalima cuts right. Free.
 - The Names: 32 new films drawn (flat paper world, city windows write each Name; kit namekit.js, tool name.py); one line of Qur'an drawer shared by the Names and Tonight's Juz (pause marks stay with their word). Free. Waiting for voices.
 - 25 Dec 2026: Noor, Tonight's Juz: the other 29 nights drawn as pop-up paper books (social/noor-creations/juzkit.js, juz.py, juz1 to juz29); they are filmed once their voices are recorded. noor-listen can now hear one cut of a verse alone ("005032:14.5-30.6"). Free.

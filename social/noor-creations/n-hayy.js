@@ -1,5 +1,5 @@
 // name الـحي|Al-Hayy
-// verse 025058 0.2 12
+// verse 025058 0.2 12 [0, 3.7, 5.4]
 // ar 0-5 6-7 8-12
 /* The Ever Living: a number nobody will call, a town with every door open, a horse's saddle at a small door, a curtain, a stick that falls, a sea that does not stop, and grey morning on a windowsill. */
 const list = (x, y, k, r, hot, day = 0) => phoneN(x, y, k, r, () => { fill(rr(-160, -340, 320, 680), lin(0, -340, 0, 340, col('#22304E', '#E9EDF0', day), col('#141C34', '#D9E0E6', day))); fill(rr(-124, -276, 110, 22, 8), 'rgba(160,180,210,.5)'); ['#5E7EA8', '#8E6A9A', '#4E8E8A', '#C98A4E', '#6E8E5A', '#A85A5E', '#5E7EA8'].forEach((h, i) => { const v = -206 + i * 78, on_ = i === 3; if (on_) fill(rr(-140, v - 36, 280, 72, 16), `rgba(255,214,150,${.1 + .16 * hot})`); fill(ell(-98, v, 25), on_ ? col(h, '#FFE2A8', .5 * hot) : col(h, '#0A0F1E', .25 * (1 - day))); if (on_) { c.textAlign = 'center'; c.font = '800 32px Baloo'; c.fillStyle = '#FFFDF4'; c.fillText('D', -98, v + 11); c.textAlign = 'left'; c.font = '700 38px Baloo'; c.fillStyle = day ? '#2A3040' : '#FFF6E0'; c.fillText('Dad', -56, v + 13); c.textAlign = 'center' } else fill(rr(-56, v - 9, 90 + (i * 37) % 70, 18, 7), day ? 'rgba(60,70,90,.35)' : 'rgba(170,190,220,.42)') }) }, 1);

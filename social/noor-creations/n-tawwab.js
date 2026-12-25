@@ -1,5 +1,5 @@
 // name التواب|At-Tawwab
-// verse 007023 0.7 15.8
+// verse 007023 0.7 15.8 [0, 6.0, 9.4]
 // ar 0-3 4-8 9-11
 /* The One who turns back to you: a letter with two words, a garden with a picked branch, leaves tied in a hurry, an open book on a stand, a gate left open, and the second line of the letter. */
 const paper = (t, o = {}) => { const d = o.day || 0; fill(rr(-300, -300, 1700, 2600), lin(0, 0, 1080, 1900, col('#7E4E3A', '#B98A68', d), col('#2E1A20', '#7E5648', d))); fill(D('M60 230L1040 190L1100 2200L20 2200Z'), 'rgba(16,6,12,.4)'); fill(D('M40 210L1020 170L1080 2200L0 2200Z'), lin(0, 170, 0, 1700, '#FFFCF2', col('#C9B89E', '#EAE2D4', d))); d < 1 && A(1 - d, () => { glow(820, 240, 900, '#FFE2A0', .45); fill(poly([[1400, 160], [1400, 1900], [900, 1900]]), 'rgba(30,12,20,.0)') }); for (let i = 0; i < 11; i++) line(D(`M${60 - i * 3} ${430 + i * 118}L${1040 + i * 4} ${396 + i * 118}`), 'rgba(90,120,170,.22)', 4); T(150, 414, 1, -.034, () => { c.textAlign = 'left'; c.font = 'italic 700 92px Baloo'; c.fillStyle = '#2E3E6E'; c.fillText('Dear Dad,', 0, 0); if (o.w > 0) { c.save(); c.beginPath(); c.rect(-20, 30, 700 * o.w, 140); c.clip(); c.fillText('I was wrong.', 0, 122); c.restore() } c.textAlign = 'center' }) };

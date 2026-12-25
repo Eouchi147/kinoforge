@@ -1,5 +1,5 @@
 // name الوهاب|Al-Wahhab
-// verse 038035 0.7 16.8
+// verse 038035 0.7 16.8 [0, 1.6, 3.2, 8.8]
 // ar 0-3 4-6 7-11 12-14
 /* The One who gives freely: a star shaped hole in a kitchen window, a stone hall with still curtains, one hem that moves, sails over the sea, a sheet of paper that lifts, and a football by the back door. */
 const STAR = (k => { const p = [], r = rnd(6); for (let i = 0; i < 18; i++) { const a = i / 18 * 6.283, d = (i % 2 ? 52 : 110 + 60 * r()) * k; p.push([d * Math.cos(a), d * Math.sin(a)]) } return p })(1);

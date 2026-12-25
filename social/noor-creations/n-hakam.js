@@ -1,5 +1,5 @@
 // name الـحكم|Al-Hakam
-// verse 095008 0.4 6
+// verse 095008 0.4 6 [0]
 // ar 0-3
 /* The Judge: a won case on a polished table, a clay house with two sets of footprints, a purse with a red coal, a paper with a hole in it, the other end of the corridor, and the open file. */
 const seal = (x, y, k) => T(x, y, k, 0, () => { for (const q of [-1, 1]) fill(poly([[q * 10, 20], [q * 44, 128], [q * 26, 116], [q * 8, 134], [0, 30]]), '#8E1F22'); const p = []; for (let i = 0; i < 18; i++) { const a = i / 18 * 6.283, r = 70 + 7 * Math.sin(i * 2.7); p.push([r * Math.cos(a), r * Math.sin(a)]) } fill(smooth(p, 1), rad(-18, -22, 100, '#E0504A', '#B3262A', '#7E161C')); line(ell(0, 0, 46), 'rgba(90,10,16,.55)', 6); line(D('M0 -30V22M-30 -18H30M-30 -18L-42 8H-18ZM30 -18L18 8H42ZM-16 24H16'), 'rgba(90,10,16,.6)', 5) });

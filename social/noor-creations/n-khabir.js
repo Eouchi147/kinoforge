@@ -1,5 +1,5 @@
 // name الخبير|Al-Khabir
-// verse 067014 0.6 6.9
+// verse 067014 0.6 6.9 [0, 1.9]
 // ar 0-3 4-6
 /* The One who knows what is hidden inside: a message that is deleted, a rider in a green valley, a letter folded small, a house behind the writing, and a phone laid face down. */
 const L0 = [230, 180, 214, 150, 224, 196, 120, 206, 232, 164, 214, 90]; // the long message, line by line

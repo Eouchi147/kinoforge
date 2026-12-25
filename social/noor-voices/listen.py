@@ -7,7 +7,9 @@ AYAHS = [7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,13
 M = WhisperModel('large-v3', device='cpu', compute_type='int8')
 for v in json.load(open(H + '/listen.json'))['verses']:
     v, part = (v + ':').split(':')[:2]; x, y = (float(k) for k in part.split('-')) if part else (0, 1e4)
-    who, num = v.split('-') if '-' in v else ('hudhaify', v); n = sum(AYAHS[:int(num[:3]) - 1]) + int(num[3:]); f = f'/tmp/{v}.mp3'
-    q = urllib.request.Request(f'https://cdn.islamic.network/quran/audio/{64 if who == "hudhaify" else 128}/ar.{who}/{n}.mp3', headers={'User-Agent': 'Mozilla/5.0'}); open(f, 'wb').write(urllib.request.urlopen(q, timeout=60).read())
+    who, num = v.split('-') if '-' in v else ('hudhaify', v); f = f'/tmp/{v}.mp3'
+    with open(f, 'wb') as F:  # "100001+100002" = verses read one after the other, joined
+        for k in num.split('+'):
+            n = sum(AYAHS[:int(k[:3]) - 1]) + int(k[3:]); q = urllib.request.Request(f'https://cdn.islamic.network/quran/audio/{64 if who == "hudhaify" else 128}/ar.{who}/{n}.mp3', headers={'User-Agent': 'Mozilla/5.0'}); F.write(urllib.request.urlopen(q, timeout=60).read())
     S, _ = M.transcribe(decode_audio(f)[int(x * 16000):int(y * 16000)], language='ar', word_timestamps=True, beam_size=5); W = [[round(w.start + x, 2), round(w.end + x, 2), w.word.strip()] for s in S for w in s.words]
     json.dump(W, open(f'{H}/heard/{v}{f"-{x:g}" if part else ""}.json', 'w'), ensure_ascii=False); print(v, part, W)

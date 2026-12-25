@@ -1,5 +1,5 @@
 // name العزيز|Al-Aziz
-// verse 063008 0.7 24.8
+// verse 063008 0.7 24.8 [0, 6.4, 11.1, 17.5]
 // ar 0-4 5-8 9-12 13-16
 /* The Almighty: the last chair in a school corridor, a camp fire, a shut door with a boy's sandals, a sheet that fills with ink, and the open door. */
 const school = (t, o = {}) => { corridor(t, { a: '#D9B48A', b: '#5E4A5A', f: '#6E5A5E', dc: '#3E7C86', lit: [1, 1, 1, 1], warm: '#FFF0C8', glass: () => { const x = 540 + 10 * Math.sin(t * 2), k = o.far || 1; A(.75, () => { fill(ell(x - 14, 832, 11 * k, 13 * k), '#4A5A6A'); fill(D(`M${x - 40} 890C${x - 40} 850 ${x + 12} 850 ${x + 12} 890Z`), '#4A5A6A'); fill(rr(x + 4, 862 + 5 * Math.sin(t * 7), 40, 10, 5), '#4A5A6A') }) } }); for (const [x, y, k] of [[300, 1050, .62], [250, 1140, .82], [180, 1270, 1.12]]) chairN(x, y, k, '#D9683F', { flip: 1 }); if (!o.gone) { T(180, 1270, 1.12, 0, () => { fill(D('M-100 -372C-60 -396 60 -396 100 -372L116 -150C70 -130 -70 -130 -112 -150Z'), lin(-110, 0, 110, 0, '#4F8EA0', '#22485E')); line(D('M0 -384V-140M-70 -370Q-90 -260 -84 -150M70 -370Q90 -260 84 -150'), 'rgba(10,26,40,.4)', 7); fill(rr(-16, -396, 32, 20, 8), '#22485E') }); for (let i = 0; i < 3; i++) { const q = (t * .8 + i / 3) % 1; fill(ell(120 + i * 60, 1110 + 170 * q * q, 6, 9), `rgba(190,226,240,${1 - q * .6})`) } fill(ell(190, 1300, 130, 18), 'rgba(190,226,240,.4)') } };

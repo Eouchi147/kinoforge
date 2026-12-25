@@ -1,5 +1,5 @@
 // name المصور|Al-Musawwir
-// verse 003006 0.5 15
+// verse 003006 0.5 15 [0, 2.0, 6.3, 10.9]
 // ar 0-2 3-6 7-10 11-12
 /* The One who gives everything its own shape: a family photo from behind, windows that are never alike, red camels and one the colour of ash, an old root, a slow heartbeat, and a wall of frames. */
 const arc_ = (x, y, r, a, b) => { const p = new Path2D(); p.arc(x, y, r, a, b); return p };

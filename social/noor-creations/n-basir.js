@@ -1,5 +1,5 @@
 // name البصير|Al-Basir
-// verse 040044 0.4 21
+// verse 040044 0.4 21 [0, 4.9, 10.6]
 // ar 0-3 4-7 8-11
 /* The One Who Sees: a ring of shoes round a school bag, a hall of painted pillars, one seat pushed back, an open door at night, and one pair of shoes that steps out. */
 const ring = (t, o) => { bg('#C9A27E', '#8A5E50'); for (let i = 0; i < 9; i++) line(D(`M${-300} ${360 + i * i * 17}H1400`), 'rgba(80,40,34,.25)', 5); for (let i = -6; i < 7; i++) line(D(`M${540 + i * 90} 300L${540 + i * 420} 2000`), 'rgba(80,40,34,.18)', 5); fill(rr(-300, -300, 1700, 640), lin(0, 0, 0, 340, '#5E8E92', '#3A6470')); fill(rr(-300, 330, 1700, 26), '#E9D3AE'); for (const x of [120, 540, 960]) { fill(rr(x - 130, 40, 260, 170, 8), '#F3E3C2'); fill(rr(x - 116, 54, 232, 142, 4), '#8FC2C0') }

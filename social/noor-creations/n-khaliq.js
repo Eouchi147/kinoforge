@@ -1,5 +1,5 @@
 // name الخالق|Al-Khaliq
-// verse 023115 0 10.9
+// verse 023115 0 10.9 [0, 4.4]
 // ar 0-3 4-7
 /* The Creator, who measures a thing and then makes it be: a dinner from above, a city in a spoon, a leaf, a father's last advice, fifty thousand years, a hospital bracelet, and a plate kept warm. */
 const dish = (x, y, k, f, o = {}) => T(x, y, k, 0, () => { fill(ell(8, 14, 176), 'rgba(40,14,10,.35)'); fill(ell(0, 0, 172), lin(-170, -170, 170, 170, '#FFFFFF', '#CFC6BC')); fill(ell(0, 0, 124), rad(-20, -30, 160, '#FBF8F2', '#E3DBD0')); f && f() });

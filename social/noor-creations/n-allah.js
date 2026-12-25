@@ -1,5 +1,5 @@
 // name الله|Allah
-// verse 017067 0.3 13.9
+// verse 017067 0.3 13.9 [0, 2.9, 8.3, 11.1]
 // ar 0-4 5-9 10-12 13-14
 // en And when adversity touches you at sea, lost are [all] those you invoke except for Him. But when He delivers you to the land, you turn away [from Him].
 /* The Name above every name: a cabin that drops, a school board, a ship in a storm, a line of land, one line of wet footprints, and the runway. */

@@ -1,5 +1,5 @@
 // name الشكور|Ash-Shakur
-// verse 076022 0.3 11.7
+// verse 076022 0.3 11.7 [0, 5.4]
 // ar 0-4 5-7
 /* The One who thanks: forty plates at midnight, a bowl on a doorstep, a garden inside its pattern, a thorny branch on a road, and forty clean plates in a row. */
 const kitch = (t, o = {}) => { room(t, { a: '#4E5A72', b: '#2A3048', y: 1090, f1: '#3A3A50', f2: '#141424', lamp: [540, 270, 1] }); for (let j = 0; j < 5; j++) for (let i = 0; i < 9; i++) line(rr(-60 + i * 134, 420 + j * 134, 130, 130, 4), 'rgba(180,200,230,.09)', 4); fill(rr(-300, 1080, 1700, 70, 6), lin(0, 1080, 0, 1150, '#C9CDD6', '#7E8696')); fill(rr(-300, 1150, 1700, 1000), lin(0, 1150, 0, 1700, '#3E465E', '#141828')) };
