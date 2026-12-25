@@ -8,7 +8,7 @@ H = os.path.dirname(os.path.abspath(__file__)); D3 = os.path.join(H, '..', '..',
 SRC = {'film-cave': 'ramadan1', 'film-road': 'ramadan2', 'film-badr': 'ramadan3', 'film-decree': 'ramadan4', 'film-trailer': 'ramadan5', 'film-eid': 'ramadan5'}
 SHORT = lambda f: not f.startswith('film-')  # a short film for the phone: quicker rests and melts; the third column of its plan is where the words stand (pixels from the top)
 # which scene and which of its shots each set of the plan uses: the first one, the rest follow; or each one by number
-SETS = {'film-trailer': {'dark': ('hira', 13), 'light': ('hira', 23), 'road': ('r_land', 7), 'mouth': ('r_thawr', 0), 'torches': ('r_land', 13), 'camels': ('b_caravan', 4), 'cup': ('b_things', 1), 'camp': ('b_plain', 5), 'tree': ('b_plain', 13), 'stars': ('above', 2), 'mat': ('d_things', 30), 'mountain': ('hira', 0), 'lamps': ('d_things', 41), 'leaves': ('d_things', 14), 'last': ('hira', 4)},
+SETS = {'film-trailer': {'dark': ('hira', 13), 'light': ('d_things', 44), 'road': ('r_land', 7), 'mouth': ('r_thawr', 0), 'torches': ('r_land', 13), 'camels': ('b_caravan', 4), 'cup': ('b_things', 1), 'camp': ('b_plain', 5), 'tree': ('b_plain', 13), 'stars': ('above', 2), 'mat': ('d_things', 30), 'mountain': ('hira', 0), 'lamps': ('d_things', 41), 'leaves': ('d_things', 14), 'last': ('hira', 4)},
  'film-eid': {'table': ('eid', 0, 4, 11, 13), 'phone': ('eid', 12), 'dawn': ('above', 6), 'glass': ('b_today', 1), 'sun': ('b_today', 0), 'hall': ('eid', 1), 'shoes': ('eid', 2), 'iron': ('eid', 3), 'gift': ('eid', 5), 'city': ('d_today', 4), 'field': ('eid', 6, 9, 14), 'edge': ('eid', 7), 'pair': ('eid', 8), 'sky': ('above', 3), 'drum': ('eid', 10), 'road': ('desert', 6), 'road2': ('r_land', 14), 'door': ('r_rooms', 4), 'page': ('d_today', 1), 'mat': ('d_things', 31), 'coin': ('d_things', 28), 'lamp': ('house', 15), 'night': ('above', 2)},
  'made-map': {'map': ('silver', 0, 1, 2, 0, 11), 'isle': ('silver', 3), 'hall': ('r_hall', 3), 'boats': ('r_shore', 1), 'road': ('desert', 6), 'river': ('silver', 4), 'desk': ('silver', 5), 'disc': ('silver', 6, 7), 'seventy': ('silver', 8), 'gone': ('silver', 9), 'book': ('silver', 10), 'phone': ('silver', 12), 'stars': ('above', 2), 'steps': ('b_caravan', 4)},
  'made-camera': {'phone': ('optics', 0, 1, 11), 'door': ('optics', 2), 'street': ('r_town', 13), 'beam': ('optics', 3), 'hole': ('optics', 4), 'lamp': ('r_rooms', 0), 'sun': ('b_today', 0), 'out': ('optics', 5), 'wall': ('optics', 6, 7), 'lines': ('optics', 8), 'books': ('optics', 9), 'box': ('optics', 10), 'bed': ('r_rooms', 11)},
@@ -98,6 +98,7 @@ def gpu(bpy):  # NOOR_DEVICE=METAL on a Mac: its graphics chip draws and cleans 
     d = os.environ.get('NOOR_DEVICE', 'CPU')
     if d == 'CPU': return d
     p = bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type = d; p.get_devices(); on = [setattr(v, 'use', v.type == d) or v.name for v in p.devices if v.type == d]; print('drawing on', on, flush=True); bpy.context.scene.cycles.denoising_use_gpu = True; return 'GPU' if on else 'CPU'
+FLIP = {'r_thawr'}  # the second cave is the first one seen in a mirror, so that two films never show the same rocks
 def shoot(f, shard, of, w, h, out, still=0):
     import bpy, OpenEXR, cv2
     sys.path.insert(0, D3); import between
@@ -117,16 +118,20 @@ def shoot(f, shard, of, w, h, out, still=0):
             I.media_type = 'MULTI_LAYER_IMAGE'; I.file_format = 'OPEN_EXR_MULTILAYER'; I.color_depth = '32'; I.exr_codec = 'ZIP'; R.save_render(p + '.exr', scene=sc); I.media_type = 'IMAGE'
             with OpenEXR.File(p + '.exr', separate_channels=True) as x: z = next(np.array(c.pixels) for p_ in x.parts for k, c in p_.channels.items() if 'Depth' in k or 'Depth' in p_.name())
             os.remove(p + '.exr'); np.savez(p + '.npz', z=np.minimum(z, 1e6).astype(np.float32), m=m, f=g); print(i, S[i]['set'], j, round(time.time() - t1), 's', flush=True); return p
-        if still: p = key(a); os.replace(p + '.png', f'{out}/{i:03d}.png'); continue
+        if still:
+            p = key(a) + '.png'
+            if name in FLIP: cv2.imwrite(p, cv2.imread(p)[:, ::-1])
+            os.replace(p, f'{out}/{i:03d}.png'); continue
+        side = -1 if name in FLIP else 1
         P = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p10le', '-c:v', 'libx265', '-x265-params', 'log-level=error:keyint=48', '-crf', '12', '-preset', 'fast', f'{out}/{i:03d}-{q:03d}.mkv'], stdin=subprocess.PIPE); ks = sorted(set(list(range(a, b, step(name, S[i]['shot']))) + [b])); A = between.load(key(ks[0])); last = b == n - 1
         for x, y in zip(ks, ks[1:]):
             B = between.load(key(y))
             for j in range(x, y):
                 if j == x: c = A['c']
                 else: m, g = pose(j); c = between.make(A, B, m, g, (j - x) / (y - x))
-                P.stdin.write(np.clip(c + .5, 0, 255).astype(np.uint8).tobytes())
+                P.stdin.write(np.clip(c + .5, 0, 255).astype(np.uint8)[:, ::side].tobytes())
             A = B; [os.remove(f'{tmp}/k{x}.{e}') for e in ('png', 'npz')]
-        if last: P.stdin.write(np.clip(A['c'] + .5, 0, 255).astype(np.uint8).tobytes())
+        if last: P.stdin.write(np.clip(A['c'] + .5, 0, 255).astype(np.uint8)[:, ::side].tobytes())
         P.stdin.close(); assert P.wait() == 0
 if __name__ == '__main__':
     a = sys.argv

@@ -1,7 +1,7 @@
 // The words of a long film as clear pictures with nothing behind them, one per line, chapter and verse line. words.mjs film-cave out [only,these,numbers]
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const { chromium } = createRequire(import.meta.url)('playwright');
-const H = path.dirname(fileURLToPath(import.meta.url)), [film, out, only] = process.argv.slice(2), F = JSON.parse(fs.readFileSync(`${H}/${film}.film.json`)), V = JSON.parse(fs.readFileSync(`${H}/verses-long.json`)), T = { 'film-cave': ['The Cave', 'الغار'], 'film-road': ['The Road', 'الطريق'], 'film-badr': ['The Wells of Badr', 'آبار بدر'], 'film-decree': ['The Night of Decree', 'ليلة القدر'] }[film];
+const H = path.dirname(fileURLToPath(import.meta.url)), [film, out, only] = process.argv.slice(2), F = JSON.parse(fs.readFileSync(`${H}/${film}.film.json`)), V = JSON.parse(fs.readFileSync(`${H}/verses-long.json`)), T = { 'film-cave': ['The Cave', 'الغار'], 'film-road': ['The Road', 'الطريق'], 'film-badr': ['The Wells of Badr', 'آبار بدر'], 'film-decree': ['The Night of Decree', 'ليلة القدر'], 'film-trailer': ['This Ramadan', 'في رمضان', ['The Cave', 'The Road', 'The Wells of Badr', 'The Night of Decree'].map(x => `<span style="margin:0 30px">${x}</span>`).join('')], 'film-eid': ['The Morning After', 'صباح العيد'] }[film];
 fs.mkdirSync(out, { recursive: true });
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;'), ayahEnd = n => `\u00A0<i>\u06DD${String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d])}</i>`;
 const SHOW = { "Remember her name.": "Remember her name. Khadijah.",
@@ -54,5 +54,5 @@ for (const [i, w0] of F.words.entries()) {
     const s0 = +w.sub.split(':')[1].split('-')[0], part = v.ref.startsWith('From'), size = v.ayahs.map(a => a[0]).join(' ').length > 150 ? 60 : 72, on = (j, k) => `<span style="opacity:${j === k ? 1 : 0}">`;
     for (let k = 0; k < v.ayahs.length; k++) await shot(`${n}-${k}`, `<div class="mid"><div class="q" style="font-size:${size}px">${v.ayahs.map((a, j) => on(j, k) + a[0] + (part ? '' : ayahEnd(s0 + j)) + ' </span>').join('')}</div><div class="t">${v.ayahs.map((a, j) => on(j, k) + esc(a[1]) + ' </span>').join(v.ayahs.length > 1 && !part ? '<br>' : '')}</div><div class="r" style="opacity:${k ? 0 : 1}">${v.ref}</div></div>`);
     J.push({ ...w, png: v.ayahs.map((_, k) => `${n}-${k}`) }) } }
-await shot('title', `<div class="mid"><div class="title">${T[0].toUpperCase()}</div><div class="a" style="font-size:78px;margin-top:26px">${T[1]}</div></div>`);
+await shot('title', `<div class="mid"${T[2] ? ' style="padding-bottom:170px"' : ''}><div class="title"${T[0].length > 11 ? ` style="font-size:${T[0].length > 14 ? 118 : 150}px"` : ''}>${T[0].toUpperCase()}</div><div class="a" style="font-size:78px;margin-top:26px">${T[1]}</div>${T[2] ? `<div class="r" style="font-size:40px;margin-top:64px">${T[2]}</div>` : ''}<div class="r" style="font-size:40px;margin-top:${T[2] ? 26 : 64}px">noorcodex.com</div></div>`);
 fs.writeFileSync(`${out}/words.json`, JSON.stringify(J)); fs.unlinkSync(page); await b.close(); console.log(J.length, 'words');

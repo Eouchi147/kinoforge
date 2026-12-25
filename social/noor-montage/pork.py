@@ -99,7 +99,7 @@ def build():
     away(add(6, strip('He can eat it.', 160), 500, 420, -3, d=.10, t=g['can'], lift=2.4), Q0 - .2, -1); away(add(6, strip('No sin.', 270, CLAY, WHITE), 560, 730, 3, d=.13, t=g['nosin'], lift=3), Q0 - .15, 1); away(add(6, strip('Same line. Same verse.', 84, GOLD, INK), 540, 1010, -2, d=.12, t=g['same'], lift=2), Q0 - .1, -1)
     add(6, torn(940, 1010, WHITE, .8, 10), 540, 1010, -.6, d=.0, t=Q0 - .3, how='down', lift=2.4)
     for i, (s, t) in enumerate((('فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍۢ وَلَا عَادٍۢ', 0), ('فَلَآ إِثْمَ عَلَيْهِۚ', 6.0), ('إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ', 10.4))): add(6, quran(s, 84), 540, 680 + 165 * i, -.6, d=.0, t=Q0 + .15 + t, how='', lift=0, z=900 + i)
-    for i, s in enumerate(('But whoever is forced by need, not wanting', 'it and not going too far, has no sin.', 'God is Forgiving and Merciful.')): add(6, V_ink(s, 44), 540, 1230 + 62 * i, -.6, t=Q0 + .6, how='', lift=0, z=910 + i)
+    for i, s in enumerate(('But whoever is forced [by necessity],', 'neither desiring [it] nor transgressing', '[its limit], there is no sin upon him.', 'Indeed, Allah is Forgiving and Merciful.')): add(6, V_ink(s, 43), 540, 1206 + 58 * i, -.6, t=Q0 + .6, how='', lift=0, z=910 + i)
     add(6, V_ink("The end of Qur'an 2:173", 38, SAGE), 540, 1440, -.6, t=Q0 + .6, how='', lift=0, z=915)
     # 8. three meals, and who sends them
     add(7, torn(970, 1460, BLUE, 1.4, 12), 540, 860, 2, d=-.10); r_ = g['remind'] - .1; away(add(7, strip('Never meant', 150), 420, 640, -4, d=.09, t=g['never'], lift=2.2), r_, -1); away(add(7, strip('to break you.', 170, CLAY, WHITE), 580, 870, 3, d=.12, t=g['never'] + 1., lift=2.6), r_ + .05, 1)

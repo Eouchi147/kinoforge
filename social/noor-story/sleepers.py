@@ -186,7 +186,7 @@ def frame(t):
     out = float(ease((Q1 + .3 - t) / .5))
     if Q0 - .2 < t < Q1 + .4:
         for i, (s, a) in enumerate((('إِذْ أَوَى ٱلْفِتْيَةُ إِلَى ٱلْكَهْفِ', .1), ('فَقَالُوا۟ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ', 3.1), ('وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا', 9.5))): B.verse(img, s, 150 + 98 * i, 70, float(ease((t - Q0 - a) / .7)) * out)
-        for i, (s, a) in enumerate((('The young men took shelter in the cave.', .3), ('Our Lord, give us mercy from You,', 3.3), ('and guide us to what is right.', 9.7))): text(img, s, 1530 + 72 * i, 56, float(ease((t - Q0 - a) / .6)) * out, CREAM, sh=.92, halo=INK * .28)
+        for i, (s, a) in enumerate((('When the youths retreated to the cave and said,', .3), ('“Our Lord, grant us from Yourself mercy', 3.3), ('and prepare for us from our affair', 9.7), ('right guidance.”', 9.7))): text(img, s, 1514 + 60 * i, 48, float(ease((t - Q0 - a) / .6)) * out, CREAM, sh=.92, halo=INK * .28)
         text(img, "Qur'an 18:10", 1756, 44, float(ease((t - Q0 - .3) / .6)) * out, CREAM, font='it', sh=.9, halo=INK * .28)
     al = float(ease((t - T['title']) / .7)); text(img, 'The boys who slept', 640, 118, al); text(img, 'three hundred years', 780, 104, al); al2 = float(ease((t - T['title'] - .5) / .6)); text(img, "Read it in the Qur'an, chapter 18", 940, 52, al2, font='it'); text(img, 'اقرأها في سورة الكهف', 1030, 54, al2, ar=True)
     if al2 > 0: g = cv2.resize(B.LOGO, None, fx=330 / B.LOGO.shape[1], fy=330 / B.LOGO.shape[1], interpolation=cv2.INTER_AREA).astype(np.float32) / 255; h, w = g.shape[:2]; q = np.s_[1240:1240 + h, W // 2 - w // 2:W // 2 - w // 2 + w]; m = g[..., 3:] * al2; img[q] = img[q] * (1 - m) + g[..., 2::-1] * m

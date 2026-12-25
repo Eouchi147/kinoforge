@@ -80,6 +80,7 @@ def shot(S, n, u):
         for o in S['HV'].stars: o.location.z = IN if ins else 0
         for o in S['things']: o.hide_render = not ins or 'bare' in on or 'stone' in on
         for o in S['hs']: o.hide_render = 'house' not in on
+        for q in ('far', 'ter'): K.D.objects[q].hide_render = ins  # the inside stands far below the outside: seen from in here the land above would hang in the sky
         K.D.objects['lamps'].hide_render = s['sky'] not in ('dusk', 'night'); K.D.materials['lamp'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 5  # by day the town far below has no lamps lit
         for o in S['town']: o.hide_render = 'town' not in on
         for o, _, _ in S['dust']: o.hide_render = 'dust' not in on

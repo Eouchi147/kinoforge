@@ -56,7 +56,8 @@ SHOTS = [
  V('ten', 'night', ((-.10, -.52, .20), (-.34, .0, .05)), ((-.22, -.40, .16), (-.36, .0, .05)), (50, 58), **NT),              # 40
  V('ten odd', 'night', ((-.02, -.60, .20), (.26, .0, .05)), ((.14, -.44, .16), (.28, .0, .055)), (48, 56), **NT),            # 41 the seventh
  V('ten all', 'night', ((1.15, -.34, .16), (.55, .0, .05)), ((.98, -.46, .18), (.50, .0, .05)), (44, 48), **NT),             # 42 the last lamps of the row
- V('bound', 'dusk', ((-.80, -.95, .46), (.0, .02, .10)), ((-.40, -.86, .38), (.0, .02, .10)), (40, 46), **LATE)]             # 43 a bundle of books in dry grass
+ V('bound', 'dusk', ((-.80, -.95, .46), (.0, .02, .10)), ((-.40, -.86, .38), (.0, .02, .10)), (40, 46), **LATE),             # 43 a bundle of books in dry grass
+ V('write', 'night', ((.36, -.26, .25), (.275, .085, .045)), ((.345, -.13, .18), (.292, .100, .045)), (50, 56), 60, **NT)]   # 44 the first word, on leather
 DURATION = EACH * len(SHOTS)
 
 def build(bpy, ctx):
@@ -66,19 +67,28 @@ def build(bpy, ctx):
     wall = tile(K, 'wallm', 'plastered_wall_04', 1.6, '#cdb594', bump=1.3); boards = tile(K, 'boards', 'wood_table_worn', 1.1, '#5a4433', bump=1.6); mudm = ground(K, 'mudm', [('sandy_gravel', 1.6)], '#8a6846', wet=.75)
     def sheet(k, w, d, m, loc, rot=0., curl=.012, seed=1, thick=.0012, rough=.004, name='sheet'):  # one sheet of paper or skin, its edge not cut straight
         x, y = np.meshgrid(np.linspace(-1, 1, 130), np.linspace(-1, 1, 150)); ex = 1 + rough * 6 * (noise(y * 2.2 + seed, x * .2, seed, 5) - .5); ey = 1 + rough * 6 * (noise(x * 2.2 + seed, y * .2, seed + 1, 5) - .5); z = curl * (np.abs(x) ** 3 * .7 + np.abs(y) ** 4 * .5 + .5 * (noise(x * 1.3 + seed, y * 1.3, seed + 2, 4) - .5)); o = g(k, K.grid(name, x * w / 2 * ex, y * d / 2 * ey, z, m, loc=loc, rot=(0, 0, rot))); q = o.modifiers.new('t', 'SOLIDIFY'); q.thickness = thick; return o
-    def ribbon(k, X, w, m, par=None):  # one flat stroke, thick or thin as a cut pen makes it
-        A = np.array(X, float); q = np.linspace(0, 1, 28); A = np.stack([np.interp(q, np.linspace(0, 1, len(A)), A[:, i]) for i in range(3)], 1); up = par is not None; a, b = A[:, 0], A[:, 2 if up else 1]; k_ = np.ones(5) / 5; a, b = (np.convolve(np.pad(v, 2, 'edge'), k_, 'valid') for v in (a, b)); da, db = np.gradient(a), np.gradient(b); wd = w * (.35 + .75 * np.abs(np.sin(np.arctan2(db, da) - .9))) * np.clip(np.minimum(q, 1 - q) * 14, .35, 1); ox, oy = .55 * wd, .83 * wd; U = np.stack([a - ox, a + ox]); W = np.stack([b - oy, b + oy]); Z = np.stack([A[:, 1 if up else 2]] * 2); return g(k, K.grid('st', *((U, Z, W) if up else (U, W, Z)), m, par=par))
-    def lines(k, w, d, loc, rot, n=6, seed=1, m=None, r=.0011, gap=.7):  # writing seen as writing only: strokes that are no letters
-        r_ = np.random.default_rng(seed); c, s = math.cos(rot), math.sin(rot)
-        for i in range(n):
-            y = d * (.5 - (i + .5) / n); x = w / 2
-            while x > -w / 2 + .012:
-                L = r_.uniform(.010, .034); q = np.linspace(0, 1, 9); px = x - q * L; py = y + r_.uniform(.001, .004) * np.sin(q * r_.uniform(4, 9) + r_.uniform(0, 6)); X = [(loc[0] + a * c - b * s, loc[1] + a * s + b * c, loc[2]) for a, b in zip(px, py)]; ribbon(k, X, r * 1.5, m or ink); x -= L + r_.uniform(.004, .012)
-    fm = K.mat('flm', '#ff9d3c', 1, emit=24)
-    def fire(k, loc, s=1., par=None): o = g(k, K.lathe('fl', [(.0001, 0), (.0045, .004), (.0056, .011), (.0040, .021), (.0016, .031), (0, .037)], fm, 32, loc=loc, par=par)); o.scale = (s,) * 3; o.visible_shadow = False; return o
-    def lamp(k, x, y, z=0., on=True, s=1.):  # a small clay oil lamp, and its flame when it is lit
-        e = g(k, K.empty('lp', at(k, x, y, z))); e.scale = (s,) * 3; g(k, K.lathe('lb', [(0, 0), (.030, 0), (.046, .012), (.044, .026), (.030, .032), (.014, .030), (.012, .024), (0, .022)], pot, 72, par=e), K.box('sp', (.040, .022, .014), pot, .006, loc=(.050, 0, .022), par=e), K.lathe('wk', [(0, 0), (.003, 0), (.002, .016), (0, .017)], ink, 10, loc=(.066, 0, .024), par=e))
-        if on: P[k + '*'] = P[k]; G.setdefault(k + '*', []); fire(k + '*', (.066, 0, .036), 1., e); LP[k] = (x + .066 * s, y, z + .085 * s)
+    WR = {}
+    def written(name, col, rough=.35, page=None, base=None):  # real words (rasm.py) as ink: alone, clear between the letters, or drawn into a page of colour base with the text (w, d) of it wide
+        key = (name, col, page)
+        if key in WR: return WR[key]
+        def f(n, l, p):
+            N = lambda ty: n.new('ShaderNode' + ty); c = N('TexCoord'); a = N('SeparateXYZ'); l.new(c.outputs['Generated'], a.inputs[0]); v = N('CombineXYZ'); im = N('TexImage'); im.extension = 'CLIP'; im.image = K.D.images.load(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'assets', 'rasm', name + '.png'), check_existing=True); im.image.colorspace_settings.name = 'Non-Color'
+            for i, s_ in enumerate(page or (1, 1)): q = N('MapRange'); q.clamp = False; q.inputs['From Min'].default_value = .5 - s_ / 2; q.inputs['From Max'].default_value = .5 + s_ / 2; l.new(a.outputs[i], q.inputs[0]); l.new(q.outputs[0], v.inputs[i])
+            l.new(v.outputs[0], im.inputs[0]); t = N('TexNoise'); t.inputs['Scale'].default_value = 90; t.inputs['Detail'].default_value = 5; l.new(c.outputs['Object'], t.inputs[0]); r = N('MapRange'); r.inputs['From Min'].default_value = .30; r.inputs['From Max'].default_value = .52; r.inputs['To Min'].default_value = .45; r.inputs['To Max'].default_value = .96; l.new(t.outputs[0], r.inputs[0]); k_ = N('Math'); k_.operation = 'MULTIPLY'; l.new(im.outputs[0], k_.inputs[0]); l.new(r.outputs[0], k_.inputs[1])
+            if base: mx = N('Mix'); mx.data_type = 'RGBA'; mx.inputs[6].default_value = lin(base); mx.inputs[7].default_value = lin(col); l.new(k_.outputs[0], mx.inputs[0]); l.new(mx.outputs[2], p.inputs['Base Color'])
+            else: tr = N('BsdfTransparent'); ms = N('MixShader'); l.new(k_.outputs[0], ms.inputs[0]); l.new(tr.outputs[0], ms.inputs[1]); l.new(p.outputs[0], ms.inputs[2]); l.new(ms.outputs[0], n['Material Output'].inputs['Surface'])
+        WR[key] = K.mat('wr_' + name, base or col, rough, bump=(120, .5, .001) if base else None, tex=f); return WR[key]
+    def lines(k, w, d, loc, rot, name, col='#1a100a'):  # a few lines of it laid on a stone, a bone, a sheet
+        x, y = np.meshgrid(np.linspace(-w / 2, w / 2, 3), np.linspace(-d / 2, d / 2, 3)); o = g(k, K.grid('wr', x, y, 0 * x, written(name, col), loc=loc, rot=(0, 0, rot))); o.visible_shadow = False; return o
+    def smooth(P_, n=3):  # a thrown pot has no corners: each corner of the outline cut n times
+        A = np.array(P_, float)
+        for _ in range(n): A = np.concatenate([A[:1], np.stack([.75 * A[:-1] + .25 * A[1:], .25 * A[:-1] + .75 * A[1:]], 1).reshape(-1, 2), A[-1:]])
+        return [tuple(q) for q in A]
+    def fire(k, loc, s=1., par=None): o = g(k, K.flame('fl', .040, .0066, 9, loc=loc, par=par)); o.scale = (s,) * 3; o.visible_shadow = False; return o
+    BODY = smooth([(0, 0), (.026, 0), (.034, .002), (.0455, .012), (.045, .021), (.036, .029), (.024, .0325), (.016, .0325), (.0135, .030), (.012, .024), (0, .021)]); NOSE = smooth([(.0135, 0), (.0125, .014), (.0098, .030), (.0088, .038), (.0070, .040), (.0052, .0385), (.0046, .032), (0, .031)])
+    def lamp(k, x, y, z=0., on=True, s=1.):  # a small clay oil lamp, thrown and pinched, and its flame when it is lit
+        e = g(k, K.empty('lp', at(k, x, y, z))); e.scale = (s,) * 3; g(k, K.lathe('lb', BODY, pot, 96, par=e), K.lathe('sp', NOSE, pot, 48, loc=(.034, 0, .015), rot=(0, 1.16, 0), par=e)); q = np.linspace(0, 1, 9); wk = g(k, K.lathe('wk', [(0, 0)] + [(.0021 * (1 - .35 * t), .013 * t) for t in q] + [(0, .0135)], ink, 14, loc=(.068, 0, .0285), rot=(0, .30, 0), par=e))
+        if on: P[k + '*'] = P[k]; G.setdefault(k + '*', []); fire(k + '*', (.0715, 0, .0375), 1., e); LP[k] = (x + .066 * s, y, z + .085 * s)
         return e
     def book(k, x, y, z, w, d, h, m, rot=0.):
         e = g(k, K.empty('bk', at(k, x, y, z))); e.rotation_euler = (0, 0, rot); g(k, K.box('bl', (w * .96, d * .95, h * .78), paper, .002, loc=(.004, 0, h / 2), par=e)); [g(k, K.box('cv', (w, d, h * .11), m, .004, loc=(0, 0, q), par=e)) for q in (h * .055, h * .945)]; g(k, K.box('sn', (h * .12, d, h), m, h * .055, loc=(-w / 2, 0, h / 2), par=e))
@@ -99,12 +109,12 @@ def build(bpy, ctx):
     floor('stick', hard); g('stick', K.box('w', (4, .1, 2.6), wall, .01, loc=at('stick', 0, .30, 1.2))); pts = [(-.16 + .17 * z / .84, P['stick'] - .06 + .27 * z / .84, z) for z in np.linspace(0, .84, 16)] + [(.02 + .058 * (1 - math.cos(a)), P['stick'] + .215 + .004 * a, .84 + .058 * math.sin(a)) for a in np.linspace(.2, 3.5, 14)]; tube('stick', 'cane', pts, .0125, wood, 10)
     # 4 what they wrote on
     floor('write', hard); g('write', drape(K, 'd_cl', (1.5, 1.05), at('write', 0, 0, .05), [G['write'][0]], linen, .1, 90, 30, crumple=.03, seed=4)); z0 = .034
-    sheet('write', .24, .19, skin, at('write', .24, .07, z0 + .010), .25, .020, 3, .002, .010); lines('write', .17, .12, at('write', .24, .07, z0 + .0135), .25, 5, 3)
+    sheet('write', .24, .19, written('skin1', '#1a100a', .72, (.17 / .24, .12 / .19), '#c9a676'), at('write', .24, .07, z0 + .010), .25, .020, 3, .002, .010)
     def flatstone(k, x, y, a, s, seed): r = 1; u, v = np.meshgrid(np.linspace(0, 2 * math.pi, 120), np.linspace(0, 1, 40)); rr = s * (1 + .30 * (noise(np.cos(u) * .55 + seed, np.sin(u) * .55, seed, 3) - .5) * 2) * np.sin(np.clip(v, 0, 1) * math.pi / 2) ** .35; return g(k, K.grid('fs', rr * np.cos(u) * 1.25, rr * np.sin(u), .015 * np.cos(v * math.pi / 2) ** .5 + .001 * noise(u * 3, v * 5, seed, 3), chalk, loc=at(k, x, y, z0), rot=(0, 0, a)))
-    flatstone('write', -.09, .12, .3, .085, 5); lines('write', .12, .07, at('write', -.09, .12, z0 + .0165), .3, 4, 5); flatstone('write', -.34, -.10, -.4, .065, 9); lines('write', .09, .05, at('write', -.34, -.10, z0 + .0165), -.4, 3, 9)
+    flatstone('write', -.09, .12, .3, .085, 5); lines('write', .12, .07, at('write', -.09, .12, z0 + .0165), .3, 'stone1'); flatstone('write', -.34, -.10, -.4, .065, 9); lines('write', .09, .05, at('write', -.34, -.10, z0 + .0165), -.4, 'stone2')
     u, v = np.meshgrid(np.linspace(0, 1, 90), np.linspace(-1, 1, 50)); wd = .018 + .078 * u ** 1.5; sb = g('write', K.grid('sb', (u - .5) * .30, v * wd, .010 + .020 * np.exp(-((v - .15) / .10) ** 2) * u + .012 * np.exp(-(u / .10) ** 2), bone, loc=at('write', -.33, .14, z0), rot=(0, 0, .9))); sb.modifiers.new('t', 'SOLIDIFY').thickness = .007; g('write', K.lathe('kn', [(0, -.016), (.014, -.012), (.018, 0), (.013, .012), (0, .016)], bone, 40, loc=at('write', -.33 - .150 * math.cos(.9), .14 - .150 * math.sin(.9), z0 + .014)))
-    for i, (x, y, a, L) in enumerate(((.05, -.17, .06, .42), (.09, -.215, -.03, .38))): q, w = np.meshgrid(np.linspace(-1, 1, 80), np.linspace(-1, 1, 30)); o = g('write', K.grid('pr', q * L / 2, w * (.017 - .004 * q), .010 * np.sqrt(np.clip(1 - w ** 2, 0, 1)) + .0008 * noise(q * 3, w * 6, 4, 4), rib, loc=at('write', x, y, z0), rot=(0, 0, a))); lines('write', L * .8, .014, at('write', x, y, z0 + .0112), a, 1, 20 + i)
-    g('write', K.lathe('iw', [(0, 0), (.026, 0), (.031, .012), (.028, .030), (.017, .036), (.018, .041), (.014, .041), (.013, .030), (0, .028)], pot, 72, loc=at('write', .16, -.10, z0)), K.lathe('ik', [(0, .031), (.013, .031)], ink, 40, loc=at('write', .16, -.10, z0))); tube('write', 'pen', [(.165, P['write'] - .10, z0 + .034), (.19, P['write'] - .085, z0 + .09), (.23, P['write'] - .06, z0 + .165)], .0038, rib, 6); lamp('write', -.55, .02, .034, s=1.2)
+    for i, (x, y, a, L) in enumerate(((.05, -.17, .06, .42), (.09, -.215, -.03, .38))): q, w = np.meshgrid(np.linspace(-1, 1, 80), np.linspace(-1, 1, 30)); o = g('write', K.grid('pr', q * L / 2, w * (.017 - .004 * q), .010 * np.sqrt(np.clip(1 - w ** 2, 0, 1)) + .0008 * noise(q * 3, w * 6, 4, 4), rib, loc=at('write', x, y, z0), rot=(0, 0, a))); lines('write', L * .6, L * .6 / 14, at('write', x, y, z0 + .0112), a, ('rib1', 'rib2')[i])
+    g('write', K.lathe('iw', smooth([(0, 0), (.022, 0), (.028, .003), (.0325, .016), (.028, .030), (.017, .0345), (.0165, .040), (.0185, .0425), (.0150, .0425), (.0135, .034), (.013, .029), (0, .028)]), pot, 72, loc=at('write', .16, -.10, z0)), K.lathe('ik', [(0, .031), (.013, .031)], ink, 40, loc=at('write', .16, -.10, z0))); tube('write', 'pen', [(.165, P['write'] - .10, z0 + .034), (.19, P['write'] - .085, z0 + .09), (.23, P['write'] - .06, z0 + .165)], .0038, rib, 6); lamp('write', -.55, .02, .034, s=1.2)
     # 7 every piece on one cloth, one place empty
     floor('cloth', hard); g('cloth', drape(K, 'd_c2', (1.7, 1.25), at('cloth', 0, 0, .05), [G['cloth'][0]], blue, .05, 90, 30, crumple=.03, seed=7)); r_ = np.random.default_rng(6); n = 0
     for j in range(4):
@@ -112,9 +122,9 @@ def build(bpy, ctx):
             x, y = -.55 + i * .22 + r_.uniform(-.018, .018), .36 - j * .22 + r_.uniform(-.015, .015); a = r_.uniform(-.25, .25); n += 1; k = 'cloth'
             if (i, j) == (3, 2): x, y, a, k = .06, -.06, .1, 'fill'; P['fill'] = P['cloth']
             kind = (n * 7 + j) % 3
-            if k == 'fill' or kind == 0: sheet(k, .15, .12, skin, at(k, x, y, z0 + .006), a, .014, n, .002, .012); lines(k, .11, .075, at(k, x, y, z0 + .0095), a, 4, n)
-            elif kind == 1: flatstone(k, x, y, a, .058, n); lines(k, .08, .045, at(k, x, y, z0 + .0165), a, 3, n)
-            else: q, w = np.meshgrid(np.linspace(-1, 1, 60), np.linspace(-1, 1, 24)); g(k, K.grid('pr', q * .095, w * .015, .009 * np.sqrt(np.clip(1 - w ** 2, 0, 1)), rib, loc=at(k, x, y + .02, z0), rot=(0, 0, a))); g(k, K.grid('pr', q * .090, w * .014, .009 * np.sqrt(np.clip(1 - w ** 2, 0, 1)), rib, loc=at(k, x, y - .025, z0), rot=(0, 0, a * .6))); lines(k, .15, .012, at(k, x, y + .02, z0 + .0102), a, 1, n)
+            if k == 'fill' or kind == 0: sheet(k, .15, .12, written('last' if k == 'fill' else f'skin{n // 3 % 3 + 1}', '#1a100a', .72, (.11 / .15, .075 / .12), '#c9a676'), at(k, x, y, z0 + .006), a, .014, n, .002, .012)
+            elif kind == 1: flatstone(k, x, y, a, .058, n); lines(k, .08, .045, at(k, x, y, z0 + .0165), a, f'stone{n // 3 % 3 + 1}')
+            else: q, w = np.meshgrid(np.linspace(-1, 1, 60), np.linspace(-1, 1, 24)); g(k, K.grid('pr', q * .095, w * .015, .009 * np.sqrt(np.clip(1 - w ** 2, 0, 1)), rib, loc=at(k, x, y + .02, z0), rot=(0, 0, a))); g(k, K.grid('pr', q * .090, w * .014, .009 * np.sqrt(np.clip(1 - w ** 2, 0, 1)), rib, loc=at(k, x, y - .025, z0), rot=(0, 0, a * .6))); lines(k, .15, .15 / 14, at(k, x, y + .02, z0 + .0102), a, f'rib{n // 3 % 3 + 1}')
     lamp('cloth', -.24, .42, z0, s=1.2); lamp('cloth', -.72, -.05, z0, s=1.2); LP['cloth'] = (-.16, .42, z0 + .11)
     # 10 a satchel on a peg
     floor('satchel', hard); g('satchel', K.box('w', (4, .1, 2.6), wall, .01, loc=at('satchel', 0, .26, 1.2)), K.lathe('pg', [(0, 0), (.012, 0), (.011, .09), (.016, .10), (0, .106)], wood, 24, loc=at('satchel', 0, .21, .94), rot=(math.pi / 2 + .2, 0, 0))); u, v = np.meshgrid(np.linspace(-1, 1, 100), np.linspace(-1, 1, 90)); bulge = .055 * (np.clip(1 - np.abs(u) ** 4, 0, 1) * np.clip(1 - np.abs(v) ** 5, 0, 1)) ** .5; y0 = P['satchel'] + .20
@@ -129,16 +139,15 @@ def build(bpy, ctx):
     floor('five', hard); g('five', drape(K, 'd_c5', (2.4, .9), at('five', 0, 0, .05), [G['five'][0]], linen, 0, 90, 30, crumple=.02, seed=9))
     for i, c in enumerate(('#5b3420', '#3f4a2a', '#6a2f22', '#2f4550', '#70502a')): book('five', -.72 + i * .36, .03 * (-1) ** i, .034, .20, .27, .062, K.mat(f'cv{i}', c, .55, bump=(50, .45, .0015)), .12 * math.sin(i * 2.1))
     # 14 two old leaves under glass
-    floor('leaves', hard); g('leaves', K.box('tb', (1.4, .9, .03), K.mat('felt', '#23291c', .97, bump=(300, .5, .001)), .004, loc=at('leaves', 0, 0, .0))); old = K.mat('old', '#c8a878', .75, bump=(120, .5, .001))
-    for x, s in ((-.17, 2), (.17, 5)): sheet('leaves', .27, .35, old, at('leaves', x, .02, .022), .02 * (s - 3), .006, s, .001, .006); lines('leaves', .20, .27, at('leaves', x, .02, .0245), .02 * (s - 3), 13, s, K.mat('brown', '#3a2212', .6), .0014)
+    floor('leaves', hard); g('leaves', K.box('tb', (1.4, .9, .03), K.mat('felt', '#23291c', .97, bump=(300, .5, .001)), .004, loc=at('leaves', 0, 0, .0)))
+    for x, s, q in ((-.17, 2, 'leaf_l'), (.17, 5, 'leaf_r')): sheet('leaves', .27, .35, written(q, '#3a2212', .75, (.205 / .27, .277 / .35), '#c8a878'), at('leaves', x, .02, .022), .02 * (s - 3), .006, s, .001, .006)
     g('leaves', K.box('gl', (.80, .50, .006), K.mat('glass', '#ffffff', .0, Transmission_Weight=1., IOR=1.1), .002, loc=at('leaves', 0, .02, .045))); [g('leaves', K.box('fr', s, brass, .002, loc=at('leaves', x, y + .02, .035))) for s, x, y in (((.82, .012, .03), 0, -.256), ((.82, .012, .03), 0, .256), ((.012, .52, .03), -.406, 0), ((.012, .52, .03), .406, 0))]; LP['leaves'] = (-.35, .55, .60)
     # 16 boards for learning, washed clean
     floor('wash', hard); g('wash', K.box('w', (6, .1, 2.0), wall, .01, loc=at('wash', 0, .42, .9)))
     def board(k, x, s, a, seed, wetc, n):  # a flat wooden board with a handle, leaning on the wall
         e = g(k, K.empty('bo', at(k, x, .16, 0))); e.rotation_euler = (-.36, a, 0); h = [(.118, 0), (.123, .30)] + [(.028 + .095 * math.cos(q) ** .8, .30 + .085 * math.sin(q)) for q in np.linspace(.15, 1.5, 9)] + [(.026, .42)] + [(.036 * math.cos(q), .455 + .036 * math.sin(q)) for q in np.linspace(-.5, 1.57, 9)]; c = h + [(-x_, z_) for x_, z_ in h[::-1][1:]]; o = g(k, K.flat('bd', [[(q[0] * s, q[1] * s) for q in c]], .014, .004, wetc, rot=(math.pi / 2, 0, 0), par=e)); r_ = np.random.default_rng(seed)
-        for i in range(n):
-            z = s * (.29 - .26 * i / max(1, n)); x_ = .09 * s
-            while x_ > -.09 * s: L = r_.uniform(.012, .03); ribbon(k, [(x_ - L * q, -.0118, z + .003 * math.sin(q * 7 + x_ * 90)) for q in np.linspace(0, 1, 6)], .0022, ink, e); x_ -= L + r_.uniform(.005, .012)
+        w_ = .185 * s; h_ = w_ / (.9, .8, .85, .75)[n - 5 if n > 4 else 0]; x_, y_ = np.meshgrid(np.linspace(-w_ / 2, w_ / 2, 3), np.linspace(-h_ / 2, h_ / 2, 3))
+        if n > 4: q = g(k, K.grid('wr', x_, y_, 0 * x_, written(f'board{n - 4}', '#1a100a'), loc=(0, -.0118, s * .305 - h_ / 2), rot=(math.pi / 2, 0, 0), par=e)); q.visible_shadow = False
         return e
     wetw = tile(K, 'wetw', 'wood_table_worn', .5, '#e0b27c', rough=.35, bump=1.); dryw = tile(K, 'dryw', 'wood_table_worn', .5, '#c79a68', rough=.8, bump=1.2); board('wash', 0, 1., .03, 3, wetw, 3); bowl('wash', .30, -.06, .12, .07, pot, .0); g('wash', K.lathe('wt', [(0, .050), (.100, .050), (.06, .02), (0, .018)], K.mat('inkw', '#2a231b', .02), 80, loc=at('wash', .30, -.06, 0))); [g('wash', K.lathe('dr', [(0, .002), (.004, .0015), (.006, 0)], water, 20, loc=at('wash', float(x), float(y), .004 + F['wash'](float(x), float(y))))) for x, y in rng.uniform((-.12, .0), (.14, .12), (16, 2))]
     P['more'] = P['wash']; [board('more', x, s, a, i + 8, dryw, n) for i, (x, s, a, n) in enumerate(((.55, .82, .05, 7), (.92, 1.1, -.04, 6), (-.48, .7, -.06, 5), (1.32, .74, .06, 8)))]
@@ -149,8 +158,8 @@ def build(bpy, ctx):
         x2, y2 = c[min(i + 1, 25)] if i < 25 else (x + .036, y); a = math.atan2(y2 - y, x2 - x); g('hold', K.lathe('lk', [(.0135 + .0045 * math.cos(b), .0045 * math.sin(b)) for b in np.linspace(0, 6.283, 14)], iron, 40, loc=at('hold', x, y, .014 + .004 * (i % 2)), rot=((math.pi / 2 if i % 2 else 0) + .15, 0, a))); G['hold'][-1].scale = (1.75, 1, 1)
     g('hold', K.lathe('sk', [(.052 + .009 * math.cos(b), .013 * math.sin(b)) for b in np.linspace(0, 6.283, 18)], iron, 90, loc=at('hold', c[-1][0] + .075, c[-1][1], .02), rot=(.08, .05, 0)), K.lathe('sk', [(.052 + .009 * math.cos(b), .013 * math.sin(b)) for b in np.linspace(0, 6.283, 18)], iron, 90, loc=at('hold', c[0][0] - .075, c[0][1], .02), rot=(-.06, .05, 0)))
     # 20 paper, a pen, a lamp
-    floor('desk', hard); g('desk', K.box('tb', (1.5, 1.0, .04), tile(K, 'deskw', 'wood_table_worn', .9, '#6b4a30', bump=1.2), .006, loc=at('desk', 0, 0, -.004))); [sheet('desk', .21, .29, paper, at('desk', x, y, .019 + .0015 * i), a, .010, i + 2, .0008, .002) for i, (x, y, a) in enumerate(((.02, .04, .16), (-.03, .0, -.05)))]; lines('desk', .15, .10, at('desk', -.03, .085, .0226), -.05, 4, 31, K.mat('brown2', '#4a2a14', .35), .0012)
-    g('desk', K.lathe('iw', [(0, 0), (.030, 0), (.032, .010), (.024, .040), (.013, .046), (.016, .054), (.012, .054), (.010, .044), (0, .040)], K.mat('iglass', '#2a3a34', .08, Coat_Weight=.6), 80, loc=at('desk', .19, .10, .016))); tube('desk', 'pen', [(.19, P['desk'] + .10, .058), (.225, P['desk'] + .115, .13), (.28, P['desk'] + .135, .215)], .0032, K.mat('quill', '#d8ccb4', .6), 6); lamp('desk', -.30, .16, .016)
+    floor('desk', hard); g('desk', K.box('tb', (1.5, 1.0, .04), tile(K, 'deskw', 'wood_table_worn', .9, '#6b4a30', bump=1.2), .006, loc=at('desk', 0, 0, -.004))); [sheet('desk', .21, .29, paper, at('desk', x, y, .019 + .0015 * i), a, .010, i + 2, .0008, .002) for i, (x, y, a) in enumerate(((.02, .04, .16), (-.03, .0, -.05)))]; lines('desk', .15, .094, at('desk', -.03, .085, .0226), -.05, 'pen', '#4a2a14')
+    g('desk', K.lathe('iw', smooth([(0, 0), (.027, 0), (.0325, .003), (.032, .012), (.025, .038), (.014, .044), (.0135, .050), (.0165, .0545), (.0125, .0545), (.0105, .046), (.010, .041), (0, .040)]), K.mat('iglass', '#2a3a34', .08, Coat_Weight=.6), 80, loc=at('desk', .19, .10, .016))); tube('desk', 'pen', [(.19, P['desk'] + .10, .058), (.225, P['desk'] + .115, .13), (.28, P['desk'] + .135, .215)], .0032, K.mat('quill', '#d8ccb4', .6), 6); lamp('desk', -.30, .16, .016)
     # 22 ten lamps in a row
     floor('ten', hard); P.update({q: P['ten'] for q in ('l1', 'odd', 'all')})
     for i in range(10):

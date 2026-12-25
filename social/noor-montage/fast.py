@@ -78,7 +78,7 @@ def build():
     away(add(3, strip('so that you', 130), 400, 1060, -2, d=.10, t=g['aware'], lift=2), Q0 - .1, -1); away(add(3, strip('stay aware of God', 118, CLAY, WHITE), 540, 1240, 2, d=.12, t=g['aware'] + .75, lift=2.4), Q0 - .05, 1)
     add(3, torn(930, 1010, WHITE, .8, 10), 540, 1010, -.6, d=.0, t=Q0 - .3, how='down', lift=2.4)
     for i, (s, t) in enumerate((('يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟', 0), ('كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ', 5.2), ('كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ', 7.9), ('لَعَلَّكُمْ تَتَّقُونَ', 12.7))): add(3, quran(s, 84), 540, 640 + 150 * i, -.6, d=.0, t=Q0 + .15 + t, how='', lift=0, z=900 + i)
-    for i, s in enumerate(('Fasting is written for you, as it was', 'for those before you, so that you', 'stay aware of God.')): add(3, V_ink(s, 46), 540, 1262 + 60 * i, -.6, t=Q0 + .6, how='', lift=0, z=910 + i)
+    for i, s in enumerate(('O you who have believed, decreed upon', 'you is fasting as it was decreed upon those', 'before you that you may become righteous.')): add(3, V_ink(s, 44), 540, 1262 + 60 * i, -.6, t=Q0 + .6, how='', lift=0, z=910 + i)
     add(3, V_ink("Qur'an 2:183", 38, SAGE), 540, 1456, -.6, t=Q0 + .6, how='', lift=0, z=915)
     # 5. the kitchen
     add(4, torn(1050, 1560, hx('#E7C58E'), 1.4, 12), 540, 870, -1, d=-.10); add(4, torn(1100, 330, hx('#A8653A'), .8, 8), 540, 1590, 0, d=-.05)

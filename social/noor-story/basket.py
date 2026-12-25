@@ -214,7 +214,7 @@ def frame(t):
     out = float(ease((Q1 + .3 - t) / .5))
     if Q0 - .2 < t < Q1 + .4:
         for i, (s, a) in enumerate((('وَلَا تَخَافِى وَلَا تَحْزَنِىٓۖ', .1), ('إِنَّا رَآدُّوهُ إِلَيْكِ', 5.0), ('وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ', 8.6))): verse(img, s, 308 + 112 * i, 76, float(ease((t - Q0 - a) / .7)) * out)
-        al = float(ease((t - Q0 - .3) / .6)) * out; [text(img, s, 1540 + 72 * i, 58, al, CREAM, sh=.92, halo=INK * .28) for i, s in enumerate(('Do not fear and do not grieve.', 'We will bring him back to you,', 'and make him a messenger.'))]; text(img, "Qur'an 28:7", 1764, 44, al, CREAM, font='it', sh=.9, halo=INK * .28)
+        al = float(ease((t - Q0 - .3) / .6)) * out; [text(img, s, 1540 + 70 * i, 53, al, CREAM, sh=.95, halo=INK * .5) for i, s in enumerate(('Do not fear and do not grieve. Indeed,', 'We will return him to you and will make', 'him [one] of the messengers.'))]; text(img, "Qur'an 28:7", 1764, 44, al, CREAM, font='it', sh=.95, halo=INK * .75)
     al = float(ease((t - T['title']) / .7)); text(img, 'The basket', 640, 150, al); text(img, 'on the river', 800, 118, al); al2 = float(ease((t - T['title'] - .5) / .6)); text(img, "Read it in the Qur'an, chapter 28", 960, 52, al2, font='it'); text(img, 'اقرأها في سورة القصص', 1050, 54, al2, ar=True)
     if al2 > 0: g = cv2.resize(LOGO, None, fx=330 / LOGO.shape[1], fy=330 / LOGO.shape[1], interpolation=cv2.INTER_AREA).astype(np.float32) / 255; h, w = g.shape[:2]; q = np.s_[1240:1240 + h, W // 2 - w // 2:W // 2 - w // 2 + w]; m = g[..., 3:] * al2; img[q] = img[q] * (1 - m) + g[..., 2::-1] * m
     return (np.clip(img, 0, 1) ** .97 * 255 + .5).astype(np.uint8)

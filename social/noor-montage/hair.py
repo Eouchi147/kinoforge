@@ -89,7 +89,7 @@ def build():
     away(a1, Q0 - .3, -1); away(a2, Q0 - .25, 1)
     add(3, torn(940, 1060, WHITE, .8, 10), 540, 900, -.6, d=.0, t=Q0 - .3, how='down', lift=2.4, z=800)
     for i, (s, t) in enumerate((('قُل لِّلْمُؤْمِنِينَ', 0), ('يَغُضُّوا۟ مِنْ أَبْصَٰرِهِمْ', 1.9), ('وَيَحْفَظُوا۟ فُرُوجَهُمْ', 4.2), ('ذَٰلِكَ أَزْكَىٰ لَهُمْ', 7.5))): add(3, quran(s, 88), 540, 500 + 148 * i, -.6, d=.0, t=Q0 + .1 + t, how='', lift=0, z=900 + i)
-    for i, s in enumerate(('Tell the believing men to lower their gaze', 'and to guard their modesty.', 'That is purer for them.')): add(3, V_ink(s, 44), 540, 1110 + 62 * i, -.6, t=Q0 + .6, how='', lift=0, z=910 + i)
+    for i, s in enumerate(('Tell the believing men to reduce [some] of', 'their vision and guard their private parts.', 'That is purer for them.')): add(3, V_ink(s, 43), 540, 1110 + 62 * i, -.6, t=Q0 + .6, how='', lift=0, z=910 + i)
     add(3, V_ink("From Qur'an 24:30", 38, SAGE), 540, 1320, -.6, t=Q0 + .6, how='', lift=0, z=915)
     # 5. the young man's gaze, an arrow, turned the other way
     add(4, sky(1000, 1000, hx('#F0C67A'), hx('#F8E9C4'), '#000000'), 540, 600, 1, d=-.10); add(4, disc(110, hx('#F7D27A')), 830, 330, d=-.08); add(4, torn(1080, 800, SAND, 1.2, 10), 540, 1250, -1, d=-.05); add(4, hill(520, 210, DUNE, 3), 230, 850, 0, d=-.05); add(4, hill(470, 170, hx('#BE9459'), 8), 860, 865, 0, d=-.05)
