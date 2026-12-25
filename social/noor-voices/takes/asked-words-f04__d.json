@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "You alone we worship. You alone we ask for help.",
+"duration": 3.68,
+"heard": "You alone we worship. You alone we ask for help.",
+"words": [
+[
+0.0,
+0.44,
+"You"
+],
+[
+0.44,
+0.76,
+"alone"
+],
+[
+0.76,
+0.98,
+"we"
+],
+[
+0.98,
+1.28,
+"worship."
+],
+[
+1.74,
+2.08,
+"You"
+],
+[
+2.08,
+2.38,
+"alone"
+],
+[
+2.38,
+2.62,
+"we"
+],
+[
+2.62,
+2.9,
+"ask"
+],
+[
+2.9,
+3.08,
+"for"
+],
+[
+3.08,
+3.28,
+"help."
+]
+]
+}

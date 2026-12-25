@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "No. Not even water. From dawn until sunset, for one month.",
+"duration": 5.18,
+"heard": "No, not even water, from dawn until sunset for one month.",
+"words": [
+[
+0.0,
+0.46,
+"No,"
+],
+[
+0.84,
+1.02,
+"not"
+],
+[
+1.02,
+1.16,
+"even"
+],
+[
+1.16,
+1.5,
+"water,"
+],
+[
+1.9,
+2.16,
+"from"
+],
+[
+2.16,
+2.56,
+"dawn"
+],
+[
+2.56,
+3.02,
+"until"
+],
+[
+3.02,
+3.56,
+"sunset"
+],
+[
+3.56,
+4.06,
+"for"
+],
+[
+4.06,
+4.46,
+"one"
+],
+[
+4.46,
+4.78,
+"month."
+]
+]
+}

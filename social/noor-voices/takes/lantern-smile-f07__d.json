@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "And look. Her box was still empty. But she was not.",
+"duration": 3.78,
+"heard": "And look, her box was still empty, but she was not.",
+"words": [
+[
+0.0,
+0.4,
+"And"
+],
+[
+0.4,
+0.56,
+"look,"
+],
+[
+1.06,
+1.22,
+"her"
+],
+[
+1.22,
+1.46,
+"box"
+],
+[
+1.46,
+1.66,
+"was"
+],
+[
+1.66,
+1.84,
+"still"
+],
+[
+1.84,
+2.16,
+"empty,"
+],
+[
+2.54,
+2.8,
+"but"
+],
+[
+2.8,
+2.94,
+"she"
+],
+[
+2.94,
+3.1,
+"was"
+],
+[
+3.1,
+3.34,
+"not."
+]
+]
+}

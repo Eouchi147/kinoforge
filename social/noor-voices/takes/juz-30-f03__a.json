@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "Twice. So that you believe it.",
+"duration": 2.12,
+"heard": "twice so that you believe it.",
+"words": [
+[
+0.0,
+0.44,
+"twice"
+],
+[
+0.44,
+0.96,
+"so"
+],
+[
+0.96,
+1.1,
+"that"
+],
+[
+1.1,
+1.22,
+"you"
+],
+[
+1.22,
+1.54,
+"believe"
+],
+[
+1.54,
+1.76,
+"it."
+]
+]
+}

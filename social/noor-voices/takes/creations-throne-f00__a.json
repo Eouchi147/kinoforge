@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "Let's play a game of size. This is you.",
+"duration": 2.95,
+"heard": "Let's play a game of size. This is you.",
+"words": [
+[
+0.0,
+0.26,
+"Let's"
+],
+[
+0.26,
+0.44,
+"play"
+],
+[
+0.44,
+0.54,
+"a"
+],
+[
+0.54,
+0.76,
+"game"
+],
+[
+0.76,
+0.9,
+"of"
+],
+[
+0.9,
+1.26,
+"size."
+],
+[
+1.78,
+2.14,
+"This"
+],
+[
+2.14,
+2.3,
+"is"
+],
+[
+2.3,
+2.5,
+"you."
+]
+]
+}

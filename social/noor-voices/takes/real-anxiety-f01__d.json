@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "A prophet once felt that too. Moses.",
+"duration": 3.23,
+"heard": "A prophet once felt that too, Moses.",
+"words": [
+[
+0.0,
+0.34,
+"A"
+],
+[
+0.34,
+0.68,
+"prophet"
+],
+[
+0.68,
+0.96,
+"once"
+],
+[
+0.96,
+1.22,
+"felt"
+],
+[
+1.22,
+1.46,
+"that"
+],
+[
+1.46,
+1.74,
+"too,"
+],
+[
+2.16,
+2.58,
+"Moses."
+]
+]
+}

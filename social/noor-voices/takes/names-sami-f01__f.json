@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "It means: the One Who Hears.",
+"duration": 2.48,
+"heard": "It means the one who hears.",
+"words": [
+[
+0.0,
+0.18,
+"It"
+],
+[
+0.18,
+0.52,
+"means"
+],
+[
+0.52,
+1.16,
+"the"
+],
+[
+1.16,
+1.38,
+"one"
+],
+[
+1.38,
+1.58,
+"who"
+],
+[
+1.58,
+1.84,
+"hears."
+]
+]
+}

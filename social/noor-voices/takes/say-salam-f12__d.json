@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Try it on the first person you see tomorrow.",
+"duration": 2.52,
+"heard": "Try it on the first person you see tomorrow.",
+"words": [
+[
+0.0,
+0.48,
+"Try"
+],
+[
+0.48,
+0.6,
+"it"
+],
+[
+0.6,
+0.68,
+"on"
+],
+[
+0.68,
+0.8,
+"the"
+],
+[
+0.8,
+1.08,
+"first"
+],
+[
+1.08,
+1.4,
+"person"
+],
+[
+1.4,
+1.6,
+"you"
+],
+[
+1.6,
+1.74,
+"see"
+],
+[
+1.74,
+2.08,
+"tomorrow."
+]
+]
+}

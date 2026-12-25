@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Then the mother came home. The nest was empty.",
+"duration": 2.99,
+"heard": "Then the mother came home. The nest was empty.",
+"words": [
+[
+0.0,
+0.42,
+"Then"
+],
+[
+0.42,
+0.54,
+"the"
+],
+[
+0.54,
+0.7,
+"mother"
+],
+[
+0.7,
+0.94,
+"came"
+],
+[
+0.94,
+1.2,
+"home."
+],
+[
+1.78,
+1.9,
+"The"
+],
+[
+1.9,
+2.12,
+"nest"
+],
+[
+2.12,
+2.32,
+"was"
+],
+[
+2.32,
+2.56,
+"empty."
+]
+]
+}

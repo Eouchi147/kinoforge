@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "So sometimes the lamp is not off. The glass is dirty.",
+"duration": 3.63,
+"heard": "So, sometimes the lamp is not off, the glass is dirty.",
+"words": [
+[
+0.0,
+0.4,
+"So,"
+],
+[
+0.48,
+0.74,
+"sometimes"
+],
+[
+0.74,
+1.02,
+"the"
+],
+[
+1.02,
+1.26,
+"lamp"
+],
+[
+1.26,
+1.42,
+"is"
+],
+[
+1.42,
+1.58,
+"not"
+],
+[
+1.58,
+1.94,
+"off,"
+],
+[
+2.34,
+2.42,
+"the"
+],
+[
+2.42,
+2.74,
+"glass"
+],
+[
+2.74,
+2.96,
+"is"
+],
+[
+2.96,
+3.18,
+"dirty."
+]
+]
+}

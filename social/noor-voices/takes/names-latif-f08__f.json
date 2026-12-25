@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "Every door that slammed was moving him forward.",
+"duration": 3.33,
+"heard": "Every door that slammed was moving him forward.",
+"words": [
+[
+0.0,
+0.6,
+"Every"
+],
+[
+0.6,
+0.88,
+"door"
+],
+[
+0.88,
+1.06,
+"that"
+],
+[
+1.06,
+1.4,
+"slammed"
+],
+[
+1.4,
+2.0,
+"was"
+],
+[
+2.0,
+2.38,
+"moving"
+],
+[
+2.38,
+2.58,
+"him"
+],
+[
+2.58,
+2.92,
+"forward."
+]
+]
+}

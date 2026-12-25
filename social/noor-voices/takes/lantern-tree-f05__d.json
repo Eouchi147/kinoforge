@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "It was the tree. It missed him.",
+"duration": 2.45,
+"heard": "It was the tree. It missed him.",
+"words": [
+[
+0.0,
+0.38,
+"It"
+],
+[
+0.38,
+0.48,
+"was"
+],
+[
+0.48,
+0.62,
+"the"
+],
+[
+0.62,
+0.88,
+"tree."
+],
+[
+1.48,
+1.58,
+"It"
+],
+[
+1.58,
+1.84,
+"missed"
+],
+[
+1.84,
+2.06,
+"him."
+]
+]
+}

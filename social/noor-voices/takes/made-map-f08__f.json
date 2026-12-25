@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Now turn your phone upside down. Who said north was up?",
+"duration": 3.58,
+"heard": "Now, turn your phone upside down. Who said north was up?",
+"words": [
+[
+0.0,
+0.44,
+"Now,"
+],
+[
+0.56,
+0.72,
+"turn"
+],
+[
+0.72,
+0.86,
+"your"
+],
+[
+0.86,
+1.16,
+"phone"
+],
+[
+1.16,
+1.56,
+"upside"
+],
+[
+1.56,
+1.96,
+"down."
+],
+[
+2.16,
+2.42,
+"Who"
+],
+[
+2.42,
+2.58,
+"said"
+],
+[
+2.58,
+2.82,
+"north"
+],
+[
+2.82,
+3.04,
+"was"
+],
+[
+3.04,
+3.2,
+"up?"
+]
+]
+}

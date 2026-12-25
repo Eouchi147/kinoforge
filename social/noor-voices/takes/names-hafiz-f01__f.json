@@ -1,0 +1,28 @@
+{
+"voice": "f",
+"text": "It means: the Guardian.",
+"duration": 1.98,
+"heard": "It means the Guardian.",
+"words": [
+[
+0.0,
+0.16,
+"It"
+],
+[
+0.16,
+0.48,
+"means"
+],
+[
+0.48,
+1.12,
+"the"
+],
+[
+1.12,
+1.44,
+"Guardian."
+]
+]
+}

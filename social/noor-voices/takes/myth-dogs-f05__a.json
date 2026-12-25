@@ -1,0 +1,33 @@
+{
+"voice": "a",
+"text": "For one shoe of water.",
+"duration": 1.7,
+"heard": "for one shoe of water.",
+"words": [
+[
+0.0,
+0.12,
+"for"
+],
+[
+0.12,
+0.44,
+"one"
+],
+[
+0.44,
+0.76,
+"shoe"
+],
+[
+0.76,
+1.02,
+"of"
+],
+[
+1.02,
+1.26,
+"water."
+]
+]
+}

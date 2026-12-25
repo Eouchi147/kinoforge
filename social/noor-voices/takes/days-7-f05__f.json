@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "He kills him. Then he brings him back, by God's permission.",
+"duration": 3.42,
+"heard": "He kills him, then he brings him back by God's permission.",
+"words": [
+[
+0.0,
+0.36,
+"He"
+],
+[
+0.36,
+0.6,
+"kills"
+],
+[
+0.6,
+0.76,
+"him,"
+],
+[
+1.24,
+1.38,
+"then"
+],
+[
+1.38,
+1.46,
+"he"
+],
+[
+1.46,
+1.64,
+"brings"
+],
+[
+1.64,
+1.76,
+"him"
+],
+[
+1.76,
+2.02,
+"back"
+],
+[
+2.02,
+2.42,
+"by"
+],
+[
+2.42,
+2.72,
+"God's"
+],
+[
+2.72,
+2.98,
+"permission."
+]
+]
+}

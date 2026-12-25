@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "What happens when we die? Everyone asks. Usually at night.",
+"duration": 4.03,
+"heard": "What happens when we die? Everyone asks, usually at night.",
+"words": [
+[
+0.0,
+0.42,
+"What"
+],
+[
+0.42,
+0.74,
+"happens"
+],
+[
+0.74,
+0.9,
+"when"
+],
+[
+0.9,
+1.04,
+"we"
+],
+[
+1.04,
+1.34,
+"die?"
+],
+[
+1.74,
+1.98,
+"Everyone"
+],
+[
+1.98,
+2.42,
+"asks,"
+],
+[
+2.84,
+3.2,
+"usually"
+],
+[
+3.2,
+3.38,
+"at"
+],
+[
+3.38,
+3.6,
+"night."
+]
+]
+}

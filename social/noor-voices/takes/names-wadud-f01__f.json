@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "There is a Name for that moment.",
+"duration": 2.15,
+"heard": "There's a name for that moment.",
+"words": [
+[
+0.0,
+0.52,
+"There's"
+],
+[
+0.52,
+0.62,
+"a"
+],
+[
+0.62,
+0.98,
+"name"
+],
+[
+0.98,
+1.26,
+"for"
+],
+[
+1.26,
+1.44,
+"that"
+],
+[
+1.44,
+1.7,
+"moment."
+]
+]
+}

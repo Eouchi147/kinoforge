@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "It closes its nose, too. Like you close a door.",
+"duration": 3.16,
+"heard": "It closes its nose, too, like you close a door.",
+"words": [
+[
+0.0,
+0.1,
+"It"
+],
+[
+0.1,
+0.5,
+"closes"
+],
+[
+0.5,
+0.74,
+"its"
+],
+[
+0.74,
+1.1,
+"nose,"
+],
+[
+1.36,
+1.48,
+"too,"
+],
+[
+1.84,
+1.96,
+"like"
+],
+[
+1.96,
+2.08,
+"you"
+],
+[
+2.08,
+2.32,
+"close"
+],
+[
+2.32,
+2.46,
+"a"
+],
+[
+2.46,
+2.66,
+"door."
+]
+]
+}

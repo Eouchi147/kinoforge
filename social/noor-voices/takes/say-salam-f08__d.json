@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Can't do it yet? That is fine. Say it anyway.",
+"duration": 3.14,
+"heard": "Can't do it yet? That is fine. Say it anyway.",
+"words": [
+[
+0.0,
+0.5,
+"Can't"
+],
+[
+0.5,
+0.62,
+"do"
+],
+[
+0.62,
+0.7,
+"it"
+],
+[
+0.7,
+0.86,
+"yet?"
+],
+[
+1.22,
+1.4,
+"That"
+],
+[
+1.4,
+1.56,
+"is"
+],
+[
+1.56,
+1.76,
+"fine."
+],
+[
+2.18,
+2.34,
+"Say"
+],
+[
+2.34,
+2.46,
+"it"
+],
+[
+2.46,
+2.64,
+"anyway."
+]
+]
+}

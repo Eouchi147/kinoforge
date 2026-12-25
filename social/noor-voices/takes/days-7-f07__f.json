@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "The deceiver tries to kill him again. And he cannot.",
+"duration": 3.63,
+"heard": "The deceiver tries to kill him again, and he cannot.",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.78,
+"deceiver"
+],
+[
+0.78,
+1.0,
+"tries"
+],
+[
+1.0,
+1.16,
+"to"
+],
+[
+1.16,
+1.44,
+"kill"
+],
+[
+1.44,
+1.58,
+"him"
+],
+[
+1.58,
+1.84,
+"again,"
+],
+[
+2.24,
+2.72,
+"and"
+],
+[
+2.72,
+2.86,
+"he"
+],
+[
+2.86,
+3.14,
+"cannot."
+]
+]
+}

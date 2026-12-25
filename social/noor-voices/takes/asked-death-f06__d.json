@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "And now, the surprise. Your account does not close.",
+"duration": 4.1,
+"heard": "And now, the surprise. Your account does not close.",
+"words": [
+[
+0.0,
+0.44,
+"And"
+],
+[
+0.44,
+0.7,
+"now,"
+],
+[
+1.0,
+1.16,
+"the"
+],
+[
+1.16,
+1.48,
+"surprise."
+],
+[
+2.06,
+2.24,
+"Your"
+],
+[
+2.24,
+2.58,
+"account"
+],
+[
+2.58,
+2.88,
+"does"
+],
+[
+2.88,
+3.18,
+"not"
+],
+[
+3.18,
+3.52,
+"close."
+]
+]
+}

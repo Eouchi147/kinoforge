@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "Not even bacon? Why don't Muslims eat pork?",
+"duration": 3.46,
+"heard": "Not even bacon? Why don't Muslims eat pork?",
+"words": [
+[
+0.0,
+0.44,
+"Not"
+],
+[
+0.44,
+0.6,
+"even"
+],
+[
+0.6,
+1.1,
+"bacon?"
+],
+[
+1.74,
+2.0,
+"Why"
+],
+[
+2.0,
+2.2,
+"don't"
+],
+[
+2.2,
+2.44,
+"Muslims"
+],
+[
+2.44,
+2.7,
+"eat"
+],
+[
+2.7,
+2.98,
+"pork?"
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "It has two parts. The first part is peace.",
+"duration": 3.68,
+"heard": "It has two parts. The first part is peace.",
+"words": [
+[
+0.0,
+0.36,
+"It"
+],
+[
+0.36,
+0.5,
+"has"
+],
+[
+0.5,
+0.74,
+"two"
+],
+[
+0.74,
+1.12,
+"parts."
+],
+[
+1.84,
+1.92,
+"The"
+],
+[
+1.92,
+2.18,
+"first"
+],
+[
+2.18,
+2.48,
+"part"
+],
+[
+2.48,
+2.88,
+"is"
+],
+[
+2.88,
+3.16,
+"peace."
+]
+]
+}

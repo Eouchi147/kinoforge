@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "And God gave him a son. A prophet. John.",
+"duration": 3.42,
+"heard": "and God gave him a son, a prophet, John.",
+"words": [
+[
+0.0,
+0.4,
+"and"
+],
+[
+0.4,
+0.68,
+"God"
+],
+[
+0.68,
+0.94,
+"gave"
+],
+[
+0.94,
+1.1,
+"him"
+],
+[
+1.1,
+1.18,
+"a"
+],
+[
+1.18,
+1.52,
+"son,"
+],
+[
+1.92,
+2.08,
+"a"
+],
+[
+2.08,
+2.42,
+"prophet,"
+],
+[
+2.68,
+3.0,
+"John."
+]
+]
+}

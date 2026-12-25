@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "He is the One who mends what is broken.",
+"duration": 3.04,
+"heard": "He is the one who mens what is broken",
+"words": [
+[
+0.0,
+0.56,
+"He"
+],
+[
+0.56,
+0.82,
+"is"
+],
+[
+0.82,
+0.98,
+"the"
+],
+[
+0.98,
+1.24,
+"one"
+],
+[
+1.24,
+1.5,
+"who"
+],
+[
+1.5,
+1.88,
+"mens"
+],
+[
+1.88,
+2.22,
+"what"
+],
+[
+2.22,
+2.32,
+"is"
+],
+[
+2.32,
+2.6,
+"broken"
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "He opens his eyes. And the camel is standing right there.",
+"duration": 4.1,
+"heard": "He opens his eyes, and the camel is standing right there.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.62,
+"opens"
+],
+[
+0.62,
+0.86,
+"his"
+],
+[
+0.86,
+1.14,
+"eyes,"
+],
+[
+1.62,
+1.92,
+"and"
+],
+[
+1.92,
+2.04,
+"the"
+],
+[
+2.04,
+2.36,
+"camel"
+],
+[
+2.36,
+2.6,
+"is"
+],
+[
+2.6,
+3.0,
+"standing"
+],
+[
+3.0,
+3.4,
+"right"
+],
+[
+3.4,
+3.7,
+"there."
+]
+]
+}

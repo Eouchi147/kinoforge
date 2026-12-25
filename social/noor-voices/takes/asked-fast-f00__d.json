@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Not even water? Every Muslim has heard this question.",
+"duration": 3.84,
+"heard": "Not even water? Every Muslim has heard this question.",
+"words": [
+[
+0.0,
+0.42,
+"Not"
+],
+[
+0.42,
+0.56,
+"even"
+],
+[
+0.56,
+0.98,
+"water?"
+],
+[
+1.56,
+2.08,
+"Every"
+],
+[
+2.08,
+2.48,
+"Muslim"
+],
+[
+2.48,
+2.74,
+"has"
+],
+[
+2.74,
+2.94,
+"heard"
+],
+[
+2.94,
+3.12,
+"this"
+],
+[
+3.12,
+3.46,
+"question."
+]
+]
+}

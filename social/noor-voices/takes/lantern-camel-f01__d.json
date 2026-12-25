@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "He could not tell anyone. He was a camel.",
+"duration": 2.86,
+"heard": "He could not tell anyone. He was a camel.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.54,
+"could"
+],
+[
+0.54,
+0.72,
+"not"
+],
+[
+0.72,
+1.0,
+"tell"
+],
+[
+1.0,
+1.38,
+"anyone."
+],
+[
+1.86,
+1.96,
+"He"
+],
+[
+1.96,
+2.08,
+"was"
+],
+[
+2.08,
+2.16,
+"a"
+],
+[
+2.16,
+2.46,
+"camel."
+]
+]
+}

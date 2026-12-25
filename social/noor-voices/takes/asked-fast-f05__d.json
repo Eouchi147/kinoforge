@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "And you still don't drink. Because you know who sees you.",
+"duration": 3.42,
+"heard": "and you still don't drink, because you know who sees you.",
+"words": [
+[
+0.0,
+0.42,
+"and"
+],
+[
+0.42,
+0.5,
+"you"
+],
+[
+0.5,
+0.76,
+"still"
+],
+[
+0.76,
+1.04,
+"don't"
+],
+[
+1.04,
+1.28,
+"drink,"
+],
+[
+1.68,
+2.02,
+"because"
+],
+[
+2.02,
+2.2,
+"you"
+],
+[
+2.2,
+2.4,
+"know"
+],
+[
+2.4,
+2.58,
+"who"
+],
+[
+2.58,
+2.84,
+"sees"
+],
+[
+2.84,
+3.08,
+"you."
+]
+]
+}

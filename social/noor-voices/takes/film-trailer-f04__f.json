@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Four films. One story. It is how these words reached you.",
+"duration": 4.19,
+"heard": "Four films one story it is how these words reached you",
+"words": [
+[
+0.0,
+0.48,
+"Four"
+],
+[
+0.48,
+0.9,
+"films"
+],
+[
+0.9,
+1.46,
+"one"
+],
+[
+1.46,
+1.88,
+"story"
+],
+[
+1.88,
+2.56,
+"it"
+],
+[
+2.56,
+2.68,
+"is"
+],
+[
+2.68,
+2.92,
+"how"
+],
+[
+2.92,
+3.12,
+"these"
+],
+[
+3.12,
+3.42,
+"words"
+],
+[
+3.42,
+3.76,
+"reached"
+],
+[
+3.76,
+3.98,
+"you"
+]
+]
+}

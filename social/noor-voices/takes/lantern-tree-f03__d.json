@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "So he walked past the old tree, and went up.",
+"duration": 2.96,
+"heard": "so he walked past the old tree and went up.",
+"words": [
+[
+0.0,
+0.36,
+"so"
+],
+[
+0.36,
+0.48,
+"he"
+],
+[
+0.48,
+0.76,
+"walked"
+],
+[
+0.76,
+1.02,
+"past"
+],
+[
+1.02,
+1.26,
+"the"
+],
+[
+1.26,
+1.4,
+"old"
+],
+[
+1.4,
+1.72,
+"tree"
+],
+[
+1.72,
+2.16,
+"and"
+],
+[
+2.16,
+2.32,
+"went"
+],
+[
+2.32,
+2.48,
+"up."
+]
+]
+}

@@ -1,0 +1,23 @@
+{
+"voice": "f",
+"text": "And it sings.",
+"duration": 1.22,
+"heard": "and it sings.",
+"words": [
+[
+0.0,
+0.22,
+"and"
+],
+[
+0.22,
+0.3,
+"it"
+],
+[
+0.3,
+0.58,
+"sings."
+]
+]
+}

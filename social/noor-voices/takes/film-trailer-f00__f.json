@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "It started in the dark. With one word.",
+"duration": 3.25,
+"heard": "It started in the dark with one word.",
+"words": [
+[
+0.0,
+0.42,
+"It"
+],
+[
+0.42,
+0.76,
+"started"
+],
+[
+0.76,
+0.96,
+"in"
+],
+[
+0.96,
+1.04,
+"the"
+],
+[
+1.04,
+1.4,
+"dark"
+],
+[
+1.4,
+2.1,
+"with"
+],
+[
+2.1,
+2.48,
+"one"
+],
+[
+2.48,
+2.82,
+"word."
+]
+]
+}

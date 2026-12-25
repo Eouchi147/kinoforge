@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "So lock the door. Once. Then sleep. Someone is awake.",
+"duration": 4.37,
+"heard": "So, lock the door once, then sleep. Someone is awake.",
+"words": [
+[
+0.0,
+0.38,
+"So,"
+],
+[
+0.42,
+0.58,
+"lock"
+],
+[
+0.58,
+0.76,
+"the"
+],
+[
+0.76,
+1.0,
+"door"
+],
+[
+1.0,
+1.76,
+"once,"
+],
+[
+2.24,
+2.42,
+"then"
+],
+[
+2.42,
+2.72,
+"sleep."
+],
+[
+3.2,
+3.5,
+"Someone"
+],
+[
+3.5,
+3.66,
+"is"
+],
+[
+3.66,
+3.92,
+"awake."
+]
+]
+}

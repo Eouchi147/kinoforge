@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "They never get tired. They never disobey God. Not once.",
+"duration": 4.36,
+"heard": "They never get tired. They never disobey God, not once.",
+"words": [
+[
+0.0,
+0.12,
+"They"
+],
+[
+0.12,
+0.5,
+"never"
+],
+[
+0.5,
+0.72,
+"get"
+],
+[
+0.72,
+1.08,
+"tired."
+],
+[
+1.52,
+1.64,
+"They"
+],
+[
+1.64,
+2.0,
+"never"
+],
+[
+2.0,
+2.5,
+"disobey"
+],
+[
+2.5,
+2.8,
+"God,"
+],
+[
+3.06,
+3.42,
+"not"
+],
+[
+3.42,
+3.8,
+"once."
+]
+]
+}

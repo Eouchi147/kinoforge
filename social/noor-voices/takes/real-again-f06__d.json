@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "Not angry that you returned. Happy.",
+"duration": 2.56,
+"heard": "Not angry that you returned. Happy.",
+"words": [
+[
+0.0,
+0.42,
+"Not"
+],
+[
+0.42,
+0.76,
+"angry"
+],
+[
+0.76,
+0.94,
+"that"
+],
+[
+0.94,
+1.04,
+"you"
+],
+[
+1.04,
+1.42,
+"returned."
+],
+[
+1.96,
+2.3,
+"Happy."
+]
+]
+}

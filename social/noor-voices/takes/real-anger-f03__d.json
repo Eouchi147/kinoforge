@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Nice idea. But how? Your heart is already racing.",
+"duration": 4.03,
+"heard": "Nice idea! But how? Your heart is already racing.",
+"words": [
+[
+0.0,
+0.42,
+"Nice"
+],
+[
+0.42,
+0.72,
+"idea!"
+],
+[
+1.28,
+1.48,
+"But"
+],
+[
+1.48,
+1.72,
+"how?"
+],
+[
+2.24,
+2.4,
+"Your"
+],
+[
+2.4,
+2.66,
+"heart"
+],
+[
+2.66,
+2.76,
+"is"
+],
+[
+2.76,
+3.06,
+"already"
+],
+[
+3.06,
+3.46,
+"racing."
+]
+]
+}

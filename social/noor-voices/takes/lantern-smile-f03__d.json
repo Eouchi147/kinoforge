@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "She smiled at him. A real one. With her whole face.",
+"duration": 3.68,
+"heard": "She smiled at him, a real one, with her whole face.",
+"words": [
+[
+0.0,
+0.38,
+"She"
+],
+[
+0.38,
+0.74,
+"smiled"
+],
+[
+0.74,
+0.94,
+"at"
+],
+[
+0.94,
+1.1,
+"him,"
+],
+[
+1.46,
+1.6,
+"a"
+],
+[
+1.6,
+1.82,
+"real"
+],
+[
+1.82,
+2.06,
+"one,"
+],
+[
+2.32,
+2.54,
+"with"
+],
+[
+2.54,
+2.66,
+"her"
+],
+[
+2.66,
+2.9,
+"whole"
+],
+[
+2.9,
+3.16,
+"face."
+]
+]
+}

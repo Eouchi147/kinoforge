@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "Ten verses. You can learn one a day.",
+"duration": 2.69,
+"heard": "10 verses you can learn one a day",
+"words": [
+[
+0.0,
+0.5,
+"10"
+],
+[
+0.5,
+0.88,
+"verses"
+],
+[
+0.88,
+1.56,
+"you"
+],
+[
+1.56,
+1.68,
+"can"
+],
+[
+1.68,
+1.84,
+"learn"
+],
+[
+1.84,
+2.06,
+"one"
+],
+[
+2.06,
+2.16,
+"a"
+],
+[
+2.16,
+2.3,
+"day"
+]
+]
+}

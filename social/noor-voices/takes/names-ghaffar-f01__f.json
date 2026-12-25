@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "It means: the One Who Forgives, again and again.",
+"duration": 4.32,
+"heard": "It means, the one who forgives, again and again.",
+"words": [
+[
+0.0,
+0.36,
+"It"
+],
+[
+0.36,
+0.66,
+"means,"
+],
+[
+1.08,
+1.32,
+"the"
+],
+[
+1.32,
+1.66,
+"one"
+],
+[
+1.66,
+1.92,
+"who"
+],
+[
+1.92,
+2.56,
+"forgives,"
+],
+[
+2.72,
+3.18,
+"again"
+],
+[
+3.18,
+3.64,
+"and"
+],
+[
+3.64,
+3.9,
+"again."
+]
+]
+}

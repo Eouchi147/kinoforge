@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "He could step over it. Hop! And keep walking.",
+"duration": 3.17,
+"heard": "He could step over it, hop, and keep walking.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.52,
+"could"
+],
+[
+0.52,
+0.7,
+"step"
+],
+[
+0.7,
+0.96,
+"over"
+],
+[
+0.96,
+1.18,
+"it,"
+],
+[
+1.48,
+1.68,
+"hop,"
+],
+[
+2.2,
+2.26,
+"and"
+],
+[
+2.26,
+2.44,
+"keep"
+],
+[
+2.44,
+2.76,
+"walking."
+]
+]
+}

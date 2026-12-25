@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "What goes into your mouth changes what comes out of it.",
+"duration": 3.13,
+"heard": "What goes into your mouth changes what comes out of it.",
+"words": [
+[
+0.0,
+0.4,
+"What"
+],
+[
+0.4,
+0.58,
+"goes"
+],
+[
+0.58,
+0.84,
+"into"
+],
+[
+0.84,
+1.0,
+"your"
+],
+[
+1.0,
+1.3,
+"mouth"
+],
+[
+1.3,
+1.84,
+"changes"
+],
+[
+1.84,
+2.2,
+"what"
+],
+[
+2.2,
+2.4,
+"comes"
+],
+[
+2.4,
+2.62,
+"out"
+],
+[
+2.62,
+2.74,
+"of"
+],
+[
+2.74,
+2.86,
+"it."
+]
+]
+}

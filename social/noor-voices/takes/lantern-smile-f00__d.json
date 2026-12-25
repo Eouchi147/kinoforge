@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "A girl opened her money box. Shake, shake. Nothing.",
+"duration": 3.89,
+"heard": "a girl opened her money box. Shake, shake, nothing.",
+"words": [
+[
+0.0,
+0.36,
+"a"
+],
+[
+0.36,
+0.56,
+"girl"
+],
+[
+0.56,
+0.82,
+"opened"
+],
+[
+0.82,
+1.02,
+"her"
+],
+[
+1.02,
+1.16,
+"money"
+],
+[
+1.16,
+1.48,
+"box."
+],
+[
+1.74,
+2.12,
+"Shake,"
+],
+[
+2.44,
+2.72,
+"shake,"
+],
+[
+3.16,
+3.4,
+"nothing."
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "Do you feel small? You should. For one second.",
+"duration": 3.6,
+"heard": "Do you feel small? You should for one second.",
+"words": [
+[
+0.0,
+0.1,
+"Do"
+],
+[
+0.1,
+0.22,
+"you"
+],
+[
+0.22,
+0.42,
+"feel"
+],
+[
+0.42,
+0.78,
+"small?"
+],
+[
+1.4,
+1.58,
+"You"
+],
+[
+1.58,
+1.84,
+"should"
+],
+[
+1.84,
+2.44,
+"for"
+],
+[
+2.44,
+2.72,
+"one"
+],
+[
+2.72,
+3.06,
+"second."
+]
+]
+}

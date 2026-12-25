@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "Open the Qur'an. The name of Jesus is there twenty five times.",
+"duration": 4.44,
+"heard": "Open the Quran. The Name of Jesus is there 25 times.",
+"words": [
+[
+0.0,
+0.2,
+"Open"
+],
+[
+0.2,
+0.38,
+"the"
+],
+[
+0.38,
+0.64,
+"Quran."
+],
+[
+1.16,
+1.32,
+"The"
+],
+[
+1.32,
+1.54,
+"Name"
+],
+[
+1.54,
+1.68,
+"of"
+],
+[
+1.68,
+2.04,
+"Jesus"
+],
+[
+2.04,
+2.34,
+"is"
+],
+[
+2.34,
+2.52,
+"there"
+],
+[
+2.52,
+3.04,
+"25"
+],
+[
+3.04,
+3.86,
+"times."
+]
+]
+}
