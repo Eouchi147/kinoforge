@@ -1,0 +1,181 @@
+{
+ "total": 29.15,
+ "seed": 17,
+ "melt": 20.13,
+ "end": 25.75,
+ "rows": [
+  {
+   "y": 447,
+   "size": 143,
+   "weight": 760,
+   "words": [
+    [
+     "الْحَمْدُ",
+     4.06,
+     4.75
+    ],
+    [
+     "لِلَّهِ",
+     4.78,
+     5.25
+    ]
+   ]
+  },
+  {
+   "y": 655,
+   "size": 113,
+   "weight": 760,
+   "words": [
+    [
+     "الَّذِي",
+     5.43,
+     6.01
+    ],
+    [
+     "أَطْعَمَنِي",
+     6.04,
+     6.83
+    ],
+    [
+     "هَذَا",
+     6.86,
+     7.34
+    ]
+   ]
+  },
+  {
+   "y": 895,
+   "size": 128,
+   "weight": 760,
+   "words": [
+    [
+     "وَرَزَقَنِيهِ",
+     7.52,
+     8.42
+    ],
+    [
+     "مِنْ",
+     8.45,
+     8.82
+    ],
+    [
+     "غَيْرِ",
+     8.85,
+     9.32
+    ]
+   ]
+  },
+  {
+   "y": 1122,
+   "size": 112,
+   "weight": 760,
+   "words": [
+    [
+     "حَوْلٍ",
+     9.5,
+     9.98
+    ],
+    [
+     "مِنِّي",
+     10.01,
+     10.48
+    ],
+    [
+     "وَلاَ",
+     10.51,
+     10.99
+    ],
+    [
+     "قُوَّةٍ",
+     11.02,
+     11.49
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.65,
+   "The plate is empty.|Say this.",
+   "",
+   1388,
+   58
+  ],
+  [
+   11.89,
+   19.98,
+   "Praise be to God,|who fed me this, with no power|and no strength of mine.",
+   "Jami at-Tirmidhi 3458",
+   1323,
+   56
+  ],
+  [
+   21.03,
+   25.55,
+   "Whoever says it is forgiven|what he did before.",
+   "Jami at-Tirmidhi 3458",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-after__weston",
+   "start": 0,
+   "stop": 1.01,
+   "at": 3.9,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-after__weston",
+   "start": 1.01,
+   "stop": 2.48,
+   "at": 5.37,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-after__weston",
+   "start": 2.48,
+   "stop": 3.86,
+   "at": 7.46,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-after__weston",
+   "start": 3.86,
+   "stop": 5.44,
+   "at": 9.44,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/veranda_8k.hdr",
+  "fov": 42,
+  "yaw": 198.0,
+  "pitch": 0.0,
+  "exposure": 0.085,
+  "bokeh": 15
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1252,
+ "shade": 0.35
+}

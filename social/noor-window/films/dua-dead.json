@@ -1,0 +1,155 @@
+{
+ "total": 26.2,
+ "seed": 36,
+ "melt": 14.73,
+ "end": 22.8,
+ "rows": [
+  {
+   "y": 413,
+   "size": 144,
+   "weight": 760,
+   "words": [
+    [
+     "اللَّهُمَّ",
+     3.25,
+     3.93
+    ],
+    [
+     "اغْفِرْ",
+     3.96,
+     4.54
+    ],
+    [
+     "لَهُ",
+     4.57,
+     4.94
+    ]
+   ]
+  },
+  {
+   "y": 661,
+   "size": 184,
+   "weight": 648,
+   "words": [
+    [
+     "وَارْحَمْهُ",
+     5.12,
+     5.91
+    ]
+   ]
+  },
+  {
+   "y": 897,
+   "size": 184,
+   "weight": 648,
+   "words": [
+    [
+     "وَعَافِهِ",
+     6.14,
+     6.82
+    ]
+   ]
+  },
+  {
+   "y": 1169,
+   "size": 184,
+   "weight": 648,
+   "words": [
+    [
+     "وَاعْفُ",
+     7.06,
+     7.64
+    ],
+    [
+     "عَنْهُ",
+     7.67,
+     8.14
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   2.83,
+   "For someone|you miss.",
+   "",
+   1388,
+   58
+  ],
+  [
+   8.54,
+   14.58,
+   "O Allah, forgive him,|have mercy on him, keep|him safe, and pardon him.",
+   "Sahih Muslim 963",
+   1323,
+   56
+  ],
+  [
+   15.63,
+   22.6,
+   "A man who heard him say|it wished he were|the one who had died.",
+   "Sahih Muslim 963",
+   1323,
+   56
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-dead__weston",
+   "start": 0,
+   "stop": 1.39,
+   "at": 3.08,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-dead__weston",
+   "start": 1.39,
+   "stop": 2.02,
+   "at": 5.06,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-dead__weston",
+   "start": 2.02,
+   "stop": 2.56,
+   "at": 6.08,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-dead__weston",
+   "start": 2.56,
+   "stop": 3.49,
+   "at": 7.0,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/misty_dawn_8k.hdr",
+  "fov": 42,
+  "yaw": 88.0,
+  "pitch": 4.0,
+  "exposure": 0.08,
+  "bokeh": 15
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1299
+}

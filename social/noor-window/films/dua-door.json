@@ -1,0 +1,181 @@
+{
+ "total": 29.24,
+ "seed": 11,
+ "melt": 19.4,
+ "end": 25.84,
+ "rows": [
+  {
+   "y": 433,
+   "size": 162,
+   "weight": 726,
+   "words": [
+    [
+     "بِسْمِ",
+     4.88,
+     5.35
+    ],
+    [
+     "اللَّهِ",
+     5.38,
+     5.96
+    ]
+   ]
+  },
+  {
+   "y": 681,
+   "size": 126,
+   "weight": 760,
+   "words": [
+    [
+     "تَوَكَّلْتُ",
+     6.15,
+     6.83
+    ],
+    [
+     "عَلَى",
+     6.86,
+     7.34
+    ],
+    [
+     "اللَّهِ",
+     7.37,
+     7.95
+    ]
+   ]
+  },
+  {
+   "y": 888,
+   "size": 128,
+   "weight": 760,
+   "words": [
+    [
+     "لاَ",
+     8.13,
+     8.5
+    ],
+    [
+     "حَوْلَ",
+     8.53,
+     9.0
+    ],
+    [
+     "وَلاَ",
+     9.03,
+     9.51
+    ],
+    [
+     "قُوَّةَ",
+     9.54,
+     10.01
+    ]
+   ]
+  },
+  {
+   "y": 1141,
+   "size": 162,
+   "weight": 726,
+   "words": [
+    [
+     "إِلاَّ",
+     10.19,
+     10.67
+    ],
+    [
+     "بِاللَّهِ",
+     10.7,
+     11.38
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.47,
+   "Before you walk out the door,|say this.",
+   "",
+   1388,
+   58
+  ],
+  [
+   11.78,
+   19.25,
+   "In the name of God.|I trust in God. No power,|no strength, except with Him.",
+   "Sunan Abi Dawud 5095",
+   1323,
+   56
+  ],
+  [
+   20.3,
+   25.64,
+   "Then you are told:|you are guided,|looked after, and protected.",
+   "Sunan Abi Dawud 5095",
+   1323,
+   56
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-door__weston",
+   "start": 0,
+   "stop": 0.92,
+   "at": 4.72,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-door__weston",
+   "start": 0.92,
+   "stop": 2.3,
+   "at": 6.08,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-door__weston",
+   "start": 2.3,
+   "stop": 3.72,
+   "at": 8.07,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-door__weston",
+   "start": 3.72,
+   "stop": 4.73,
+   "at": 10.13,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/tears_of_steel_bridge_8k.hdr",
+  "fov": 42,
+  "yaw": 70.0,
+  "pitch": -8.0,
+  "exposure": 0.12,
+  "tint": [
+   1.02,
+   1,
+   0.96
+  ],
+  "bokeh": 16
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1271,
+ "shade": 0.2
+}

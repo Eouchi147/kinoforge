@@ -1,0 +1,156 @@
+{
+ "total": 23.11,
+ "seed": 19,
+ "melt": 14.49,
+ "end": 19.71,
+ "rows": [
+  {
+   "y": 406,
+   "size": 139,
+   "weight": 760,
+   "words": [
+    [
+     "اللَّهُمَّ",
+     4.47,
+     5.16
+    ],
+    [
+     "إِنِّي",
+     5.19,
+     5.66
+    ]
+   ]
+  },
+  {
+   "y": 687,
+   "size": 160,
+   "weight": 734,
+   "words": [
+    [
+     "أَعُوذُ",
+     5.84,
+     6.42
+    ],
+    [
+     "بِكَ",
+     6.45,
+     6.82
+    ]
+   ]
+  },
+  {
+   "y": 941,
+   "size": 151,
+   "weight": 760,
+   "words": [
+    [
+     "مِنَ",
+     7.0,
+     7.37
+    ],
+    [
+     "الْهَمِّ",
+     7.4,
+     7.98
+    ]
+   ]
+  },
+  {
+   "y": 1211,
+   "size": 178,
+   "weight": 667,
+   "words": [
+    [
+     "وَالْحَزَنِ",
+     8.16,
+     8.95
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.06,
+   "When your head|will not be quiet.",
+   "",
+   1388,
+   58
+  ],
+  [
+   9.35,
+   14.34,
+   "O Allah, protect me|from worry and from sadness.",
+   "Sahih al-Bukhari 6363",
+   1388,
+   58
+  ],
+  [
+   15.39,
+   19.51,
+   "He used to say it|again and again.",
+   "Sahih al-Bukhari 6363",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-worry__weston",
+   "start": 0,
+   "stop": 1.01,
+   "at": 4.31,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-worry__weston",
+   "start": 1.01,
+   "stop": 1.76,
+   "at": 5.78,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-worry__weston",
+   "start": 1.76,
+   "stop": 2.51,
+   "at": 6.94,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-worry__weston",
+   "start": 2.51,
+   "stop": 3.23,
+   "at": 8.1,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0.8,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/rathaus_8k.hdr",
+  "fov": 42,
+  "yaw": 62.0,
+  "pitch": 2.0,
+  "exposure": 0.045,
+  "bokeh": 18,
+  "wet": 0.4
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1341
+}

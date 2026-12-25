@@ -1,0 +1,160 @@
+{
+ "total": 26.79,
+ "seed": 22,
+ "melt": 16.55,
+ "end": 23.39,
+ "rows": [
+  {
+   "y": 422,
+   "size": 162,
+   "weight": 726,
+   "words": [
+    [
+     "أَعُوذُ",
+     4.06,
+     4.64
+    ]
+   ]
+  },
+  {
+   "y": 668,
+   "size": 147,
+   "weight": 760,
+   "words": [
+    [
+     "بِاللَّهِ",
+     4.89,
+     5.57
+    ],
+    [
+     "وَقُدْرَتِهِ",
+     5.6,
+     6.39
+    ]
+   ]
+  },
+  {
+   "y": 903,
+   "size": 127,
+   "weight": 760,
+   "words": [
+    [
+     "مِنْ",
+     6.57,
+     6.94
+    ],
+    [
+     "شَرِّ",
+     6.97,
+     7.34
+    ],
+    [
+     "مَا",
+     7.37,
+     7.74
+    ],
+    [
+     "أَجِدُ",
+     7.77,
+     8.25
+    ]
+   ]
+  },
+  {
+   "y": 1175,
+   "size": 162,
+   "weight": 726,
+   "words": [
+    [
+     "وَأُحَاذِرُ",
+     8.43,
+     9.22
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.65,
+   "Put your hand|where it hurts.",
+   "",
+   1388,
+   58
+  ],
+  [
+   9.62,
+   16.4,
+   "I ask God and His power|to protect me from the harm|I feel, and fear.",
+   "Sahih Muslim 2202",
+   1323,
+   56
+  ],
+  [
+   17.45,
+   23.19,
+   "First, in the name|of God, three times.|Then this, seven times.",
+   "Sahih Muslim 2202",
+   1323,
+   56
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-pain__weston",
+   "start": 0,
+   "stop": 0.55,
+   "at": 3.9,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-pain__weston",
+   "start": 0.55,
+   "stop": 1.73,
+   "at": 4.82,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-pain__weston",
+   "start": 1.73,
+   "stop": 2.97,
+   "at": 6.51,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-pain__weston",
+   "start": 2.97,
+   "stop": 3.69,
+   "at": 8.37,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0.5,
+ "dew": 1,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/glass_passage_8k.hdr",
+  "fov": 42,
+  "yaw": 248.0,
+  "pitch": 0.0,
+  "exposure": 0.09,
+  "bokeh": 16
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1305
+}

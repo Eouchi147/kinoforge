@@ -1,24 +1,23 @@
 === lantern-whale | The very dark, very big fish | Little Lantern | lantern
 src Qur'an 37:139 to 148: he ran to the ship, the fish swallowed him, he was put on the shore, sick; a gourd plant grew over him; a hundred thousand people or more believed
 src Qur'an 21:87 to 88: he went off in anger, he called out in the darknesses, and God answered
-src Qur'an 68:48: be patient, and do not be like the man of the fish
-src Tafsir Ibn Kathir on Qur'an 21:87: the darknesses are the night, the sea and the belly of the fish
+src Tafsir Ibn Kathir and al-Qurtubi on Qur'an 21:87: the anger was at his people, he left them without waiting for God's leave (reported from Ibn Abbas and ad-Dahhak); the darknesses are the night, the sea and the belly of the fish
 cover Dark, darker, darkest
 cap Gulp! A very big fish, a very dark tummy, and one small prayer.
 cap For everyone who does not like the dark.
 cap What does your child say when the light goes out?
 tags Islam Quran Jonah KidsStories Bedtime Family
 page /kids/yunus
-@pic night sea of blue wool waves rocking on wooden sticks; an enormous dark felt fish with one kind button eye rises higher than the little boat, opens its mouth and snaps it shut; the only light is the small wooden lantern hanging on the boat, and it swings
+@pic night sea of blue wool waves rocking on wooden sticks; an enormous dark felt fish with one kind button eye rises higher than the little boat, opens its mouth and snaps it shut; the only light is the small wooden lantern hanging on the boat, and it swings; nobody is seen
 Gulp! | هَمْ!
-A very, very big fish swallowed a man. | حوت كبير جدًّا جدًّا ابتلع رجلًا.
+A very, very big fish swallowed a man. | ابتلع حوت ضخم جدًّا رجلًا.
 His name was Jonah, and he was a prophet. | اسمه يونس عليه السلام، وكان نبيًّا.
 
-@pic a tiny toy town of wooden houses gets smaller behind the boat; on the sand, a line of footprints that goes from the last house to the empty jetty
+@pic a tiny toy town of wooden houses gets smaller and smaller behind the boat, until the whole town fits under the swinging lantern; on the empty jetty a loose rope still rocks
 He had been angry with his people. | كان قد غضب من قومه.
-So he walked away. He did not wait for God to say: go. | فتركهم، ولم ينتظر أن يأذن الله له.
+So he walked away. He did not wait for God to say: go. | فتركهم ومضى، ولم ينتظر أن يأذن الله له.
 
-@pic the camera sinks: a paper moon on a string, then dark blue felt water, then the black wool belly of the fish; at every "dark" one more curtain of felt closes, until only a pinprick of moon is left
+@pic the camera sinks: a paper moon on a string, then dark blue felt water, then the black wool belly of the fish; at every "dark" one more curtain of felt closes
 The night was dark. | كان الليل مظلمًا.
 The sea was darker. | وكان البحر أشدّ ظلامًا.
 And inside the fish? | وفي بطن الحوت؟
@@ -28,9 +27,13 @@ Dark, dark, dark. | ظلام، ظلام، ظلام.
 No lamp. No window. | لا مصباح، ولا نافذة.
 Who could hear him in there? | من يسمعه هناك؟
 
-@pic the pinprick of moonlight grows a little on the wool ribs with every word
+@pic the wool ribs move slower and slower and then hold still, as if the big fish itself is listening
 He called out to God: | فنادى ربّه:
-there is no god but You. I did something wrong. | لا إله إلا أنت سبحانك، إني كنت من الظالمين.
+there is no god but You. | لا إله إلا أنت سبحانك،
+You never do wrong. I did. | إني كنت من الظالمين.
+
+@pic from outside: the kind button eye of the fish opens wide, and all the wool waves stand still
+And God heard him. | وسمعه الله.
 @verse 21:88
 
 @pic the big fish turns, and rises through layers of felt, dark blue, blue, light blue; its mouth opens at a beach of yellow cloth, and one soft wave rolls out
@@ -42,9 +45,10 @@ He was alive. But he felt very sick. | كان حيًّا، لكنه كان سق�
 So God grew a pumpkin plant over him, | فأنبت الله عليه شجرة من يقطين،
 with big green leaves, like a blanket. | بأوراق خضراء كبيرة كأنها غطاء.
 
-@pic the toy town again: one window lights, then ten, then all of them
-And his people? A hundred thousand, or even more? | وقومه؟ مئة ألف أو يزيدون؟
-They believed! | لقد آمنوا!
+@pic the toy town again: one window lights, then ten, then all of them, up the hill and down the other side
+And the people he was so angry with? | وقومه الذين غضب منهم؟
+A hundred thousand people, or even more! | كانوا مئة ألف أو يزيدون!
+They believed after all. | لقد آمنوا.
 
 @pic a child's bed today; the blanket is a round hill, the lantern on the shelf shines on it, and the hill has two small feet; a toy fish lies beside it
 Tonight, hide under your blanket. | الليلة، اختبئ تحت غطائك.
@@ -53,7 +57,7 @@ Tell God something, very, very quietly. | قل لله شيئًا بصوت خاف
 He can hear you in there too. | إنه يسمعك هناك أيضًا.
 
 === lantern-ark | Wait for the snails! | Little Lantern | lantern
-src Qur'an 11:37 to 44: the ship, the people who laughed, two of every kind, only a few believed, "in the name of Allah is its course and its anchorage", waves like mountains, earth swallow your water, the ship rests on Judiyy
+src Qur'an 11:37 to 44: the ship, the flood to come, the people who laughed, two of every kind, only a few believed, "in the name of Allah is its course and its anchorage", waves like mountains, "earth, swallow your water, and sky, stop", the ship rests on Judiyy
 src Qur'an 54:11 to 13: rain from the sky, springs from the ground, a ship of planks and nails
 cover Two are missing
 cap Two lions. Two ducks. And two snails, who are really, really late.
@@ -69,13 +73,14 @@ The snails are still coming. | الحلزونان ما زالا في الطري�
 
 @pic a girl's hands put a little wooden sail on the boat; the carpet behind it softly turns into a wide land of brown felt
 A girl is playing with her boat. | بنت تلعب بسفينتها.
-And this is the story she plays. | وهذه هي القصة التي تلعبها.
+And this is the story she plays. | وهذه هي القصة التي تمثّلها.
 
 @pic planks click into place one after another, wooden nails pop in by themselves in time with the words, and the great ship grows over the felt hills; nobody is seen; a row of little wooden pegs shakes with laughter
-God told Prophet Noah to build a very big ship. | أمر الله نبيّه نوحًا عليه السلام أن يصنع سفينة كبيرة.
+God told Prophet Noah: a big flood is coming. | أخبر الله نبيّه نوحًا عليه السلام أن طوفانًا كبيرًا قادم،
+Build a very big ship! | وأمره أن يصنع سفينة كبيرة.
 Plank, nail. Plank, nail. | لوح، ومسمار. لوح، ومسمار.
 People walked past and laughed at him. Ha ha ha! | وكلما مرّ به الناس سخروا منه. ها ها ها!
-But he went on building. | لكنه ظلّ يصنعها.
+Plank, nail. Plank, nail. | لوح، ومسمار. لوح، ومسمار.
 
 @pic blue ribbons spring out of the brown felt ground, and blue threads fall from a grey wool cloud on a stick; they meet and lift the edge of the ship
 Then water came up from the ground. | ثم تفجّر الماء من الأرض.
@@ -85,25 +90,27 @@ And water came down from the sky. | وانهمر الماء من السماء.
 God said: take two of every kind. | وقال الله: احمل فيها من كلٍّ زوجين اثنين.
 Big feet. Boom, boom! | أقدام كبيرة. بُم، بُم!
 Little feet. Tip, tip, tip. | أقدام صغيرة. تِك، تِك، تِك.
-And the few people who believed. | ومن آمن معه، وكانوا قليلًا.
+And the few people who believed came too. | وركب معه من آمن، وكانوا قليلًا.
 
 @pic waves of blue wool as high as mountains; the ship climbs one, tips over the top, slides down, climbs the next
 In the name of God, off it went! | باسم الله مجراها ومرساها!
-The waves were like mountains. | في موج كالجبال.
+The waves were like mountains. | وجرت بهم في موج كالجبال.
 Up! And down. Up! And down. | تصعد، وتنزل. تصعد، وتنزل.
 
-@pic the brown felt ground drinks the blue ribbons one by one; the cloud rolls up; the ship settles on the top of a mountain, a little crooked, and is still
-Then God told the sky: stop. And the earth: drink. | ثم قيل: يا أرض ابلعي ماءك، ويا سماء أقلعي.
+@pic the brown felt ground drinks the blue ribbons one by one; the cloud rolls itself up; the ship settles on the top of a mountain, a little crooked, and is still
+Then God said: earth, drink! | ثم قيل: يا أرض ابلعي ماءك،
 Gulp, gulp, gulp. | بلع، بلع، بلع.
-And the ship sat down on a mountain. | واستوت السفينة على الجبل.
+And sky, stop! | ويا سماء أقلعي.
+And the ship sat down on a mountain. | واستوت السفينة على جبل.
 
-@pic back on the carpet: all the toy animals walk down the plank; and there, just arriving at the bottom of it, the two wool snails
+@pic back on the carpet: all the toy animals walk down the plank; and there, just arriving at the bottom of it, the two wool snails, out of breath
 Everybody out! | ليخرج الجميع!
 Oh. Look who is here. | أوه. انظروا من وصل.
+Puff. Puff. Puff. | هفّ. هفّ. هفّ.
 
-@pic the girl's hands lift the two snails very gently, set them at the very front of the line, and slide the plank back; the first pair of lions stands ready again, exactly as at the start
-So the girl does something very kind. | ففعلت البنت شيئًا لطيفًا جدًّا.
-She plays it all again. Just for them. | لعبت القصة كلها من جديد، من أجلهما فقط.
+@pic the girl's hands lift the two snails very gently and set them at the very front of the line; behind them the lions sigh, turn round, and stand ready again, exactly as at the start
+All right, says the girl. Everybody back in! | تقول البنت: حسنًا. ليعد الجميع إلى السفينة!
+And she plays it all again. Just for them. | وتعيد القصة كلها من أولها. من أجلهما فقط.
 
 === lantern-cat | The cat by the water pot | Little Lantern | lantern
 src Sunan Abi Dawud 75: Abu Qatadah tilted the vessel until the cat had drunk; "are you surprised?"; the cat is not unclean, she is one of those who go round among you (graded sound or good and sound)
@@ -117,14 +124,14 @@ page /kids
 Miaow. | مياو.
 Somebody is thirsty. | هناك من هو عطشان.
 
-@pic from above: the bowl of water on a mat beside a folded prayer rug; the shadow of two ears slides over the mat
+@pic from above: the bowl of water stands on the floor beside a rolled straw mat; the shadow of two pointed ears slides over the mat
 And look, water! | انظروا، ماء!
 But it is not for her. | لكنه ليس لها.
 A man wants to wash with it, and then pray. | رجل يريد أن يتوضّأ به ثم يصلّي.
 
 @pic low on the floor: one wool paw comes into the light, then the second, then a small pink felt nose
-One paw. Tip. | قدم واحدة. تِك.
-Two paws. Tip, tip. | قدمان. تِك، تِك.
+One paw. Tip. | كفّ واحدة. تِك.
+Two paws. Tip, tip. | كفّان. تِك، تِك.
 And one little nose. | وأنف صغير.
 Lick, lick, lick! | لَق، لَق، لَق!
 
@@ -133,21 +140,21 @@ Uh oh. He saw her. | أوه. لقد رآها.
 Will he shout? Will he chase her away? | هل سيصرخ؟ هل سيطردها؟
 
 @pic the bowl tips by itself on its round clay foot, slowly, slowly, until the water reaches the cat; no hand is seen, only the bowl, the water and the happy whiskers
-No. He tips the bowl for her. | لا، بل أمال لها الإناء.
-Down, down, down, so she can reach. | أماله، وأماله، حتى تصل إليه.
+No. He tips the bowl for her. | لا. لقد أمال لها الإناء.
+Lower. A little lower. There. | قليلًا. وقليلًا بعد. هكذا.
 Lick, lick, lick, lick, lick! | لَق، لَق، لَق، لَق، لَق!
 
-@pic an empty jug on the shelf, still dripping; its round shape looks like a mouth that says oh
-The lady who poured that water stared and stared. | والمرأة التي سكبت الماء تنظر وتنظر.
-Are you surprised? he asked. | فقال لها: أتعجبين؟
-Yes! she said. | قالت: نعم!
+@pic an empty jug on the shelf, still dripping; its round opening looks like a mouth that says oh
+The lady who poured that water stares and stares. | والمرأة التي سكبت الماء تنظر وتنظر.
+Are you surprised? he asks. | يسألها: أتعجبين؟
+Yes! she says. | تقول: نعم!
 
-@pic the cat walks one full circle round the bowl, and her tail draws a ring of light on the wall
-So he told her what the Prophet, peace be upon him, said: | فأخبرها أن النبي ﷺ قال:
+@pic the cat walks one full circle round the bowl, and the shadow of her tail runs once round all four walls
+So he tells her what the Prophet, peace be upon him, said: | فيخبرها بما قاله النبي ﷺ:
 the cat is not dirty. | إنها ليست بنجس،
 She is one of those who go round and round you. | إنها من الطوّافين عليكم والطوّافات.
 
-@pic a home today: the same cat goes round a table leg, round two small feet in striped socks, and drops into a lap like a ball of wool
+@pic a home today: a cat just like her goes round a table leg, round two small feet in striped socks, and drops into a lap like a ball of wool
 Round the table. Round your feet. | حول الطاولة، وحول قدميك.
 Round, and round, and plop. Into your lap. | تدور، وتدور، ثم تقفز إلى حضنك.
 
@@ -158,7 +165,7 @@ Is it empty? | هل هو فارغ؟
 Purrr. | خررر.
 
 === lantern-dog | How do you carry water to a dog? | Little Lantern | lantern
-src Sahih al-Bukhari 2363: the man, the well, the shoe in his teeth, "God thanked him and forgave him", a reward for every living thing
+src Sahih al-Bukhari 2363 and 6009: the man, the well, the shoe in his teeth, "God thanked him and forgave him", a reward for every living thing
 cover Water! But no cup!
 cap A very thirsty dog. A very deep well. And no cup.
 cap What would you carry the water in?
@@ -173,7 +180,7 @@ This dog is very, very, very thirsty. | هذا الكلب عطشان جدًّا 
 A man was walking, and he was so thirsty. | كان رجل يمشي، وقد اشتدّ عليه العطش.
 He found a well, and climbed down. | فوجد بئرًا فنزل فيها.
 Down, down, down. | ينزل، وينزل، وينزل.
-Glug, glug, glug. Ahhh! | غُلُق، غُلُق، غُلُق. آاه!
+Glug, glug, glug. Ahhh! | بُق، بُق، بُق. آآه!
 
 @pic he climbs out, and stops: at the edge the dog is licking the dark wet ground, and his ears hang down
 He climbed out. And there was the dog. | ثم خرج، فإذا هو بكلب يلهث.
@@ -195,7 +202,7 @@ and he held it in his teeth. Yuck! | ثم أمسكه بفمه. يَع!
 Up, up, up. | يصعد، ويصعد، ويصعد.
 
 @pic the dog's whole head is in the shoe; his tail turns like a windmill
-Slurp, slurp, slurp! | سْلُرْب، سْلُرْب، سْلُرْب!
+Slurp, slurp, slurp! | لَغ، لَغ، لَغ!
 
 @pic the well at evening; the wet shoe dries on the edge beside the lantern, the dog sleeps against it
 The Prophet, peace be upon him, told this story. | روى النبي ﷺ هذه القصة.
@@ -211,35 +218,37 @@ Go and look. | اذهب وانظر.
 And you can use a bowl. Keep your shoes on. | ويمكنك أن تستعمل وعاءً. أبقِ حذاءك في قدمك.
 
 === lantern-basket | The baby who said no | Little Lantern | lantern
-src Qur'an 28:4 to 13: the cruel king, the river, "do not fear and do not grieve, We will return him to you", the king's wife, no nurse he would take, his sister, and back to his mother
-src Qur'an 20:38 to 40: the little chest on the river, and the love God put on him
+src Qur'an 28:4 to 13: the cruel king, the river, "do not fear and do not grieve, We will return him to you", the king's wife, no nurse he would take, his sister watching from far away, and back to his mother
+src Qur'an 20:38 to 40: "put him in the chest, and the chest in the river", and the love God put on him
+src Tafsir Ibn Kathir on Qur'an 28:11: the sister was the older one
 cover No, no, NO!
 cap A baby in a box on the river. A palace full of people.
 cap And he will not drink one drop. Why?
 cap Who is the one person your baby always wants?
 tags Islam Quran Moses KidsStories Mothers Family
 page /prophets
-@pic a wide river of dark blue felt at night, tall wool reeds; one small wooden box floats in the ring of light of the lantern on the bank, its lid a little open, a corner of white blanket hanging out; two ducks swim beside it and look
+@pic a wide river of dark blue felt at night, tall wool reeds; one small wooden box floats in the ring of light of the lantern on the bank, its lid closed but for a corner of white blanket hanging out; two ducks swim beside it and look
 Shhh. There is a baby in this box. | ششش. في هذا الصندوق رضيع.
 
 @pic a tall black paper palace with one red window; in the toy village below, all the little lamps go out one after another
 His name is Moses. | اسمه موسى عليه السلام.
 A cruel king is taking the baby boys away. | وهناك ملك ظالم يأخذ الأولاد الرضّع.
 
-@pic the box on the bank, the blanket is folded in, soft and slow; no person is seen; the lantern stands beside it
-God told his mama: put him in the river. | فألهم الله أمّه: ألقيه في اليمّ.
-Do not be afraid, and do not be sad. | ولا تخافي ولا تحزني.
-He will come back to you. | إنا رادّوه إليك.
+@pic the empty box on the bank, the blanket is folded in, soft and slow; no person is seen; the lantern stands beside it
+God told his mama: put him in the box, | فألهم الله أمّه أن تضعه في صندوق،
+and put the box in the river. | وأن تُلقي الصندوق في اليمّ.
+Do not be afraid, and do not be sad. | وقال لها: لا تخافي ولا تحزني،
+He will come back to you. | إنّا رادّوه إليك.
 
-@pic the box rocks past reeds and sleeping frogs; far behind, small footprints appear on the wet bank, one by one
+@pic the box rocks past sleeping frogs, the two ducks swim behind it in a very serious row; far back along the bank the tall reeds bend one after another, and one frog opens one eye to look who it is
 Splash. Rock, rock, rock. | طِش. يهتزّ، يهتزّ، يهتزّ.
-And his big sister followed, far, far behind. | وأخته تتبعه من بعيد، بعيد.
+And his big sister followed, far, far behind. | وأخته الكبيرة تتبعه من بعيد، بعيد.
 
-@pic the box bumps against golden steps; the camera climbs: it is the black palace; a big carved door opens and warm light falls on the box
+@pic the box bumps against golden steps; the camera climbs: it is the black palace; a big carved door opens and warm lamplight falls on the box
 Bump. Where did he stop? | طَق. أين توقّف؟
 At the king's own house! Oh no! | عند بيت الملك نفسه! يا إلهي!
 
-@pic the lid of the box opens from above, warm lamplight fills it, and all the palace lamps turn from red to gold
+@pic we are down on the steps with the ducks: the lid opens away from us, we do not see inside; behind it all the palace lamps turn from red to gold
 But the king's wife looked in, and she loved him. | لكن امرأة الملك رأته فأحبّته.
 Do not hurt him, she said. Let us keep him! | قالت: قرّة عين لي ولك، لا تقتلوه!
 
@@ -249,21 +258,22 @@ A lady came to feed him. No! | جاءت امرأة لترضعه. لا!
 Another lady came. No, no! | وجاءت أخرى. لا، لا!
 And another. No, no, no! | وأخرى. لا، لا، لا!
 
-@pic at the palace door: only two small sandals, standing on tiptoe
+@pic the great palace door from a duck's height: it opens one little crack, a stripe of morning comes in along the floor, and all the milk cups on the tray turn round to look
 Then his sister said: I know a family for him! | فقالت أخته: هل أدلّكم على أهل بيت يكفلونه لكم؟
 And who did she bring? | فبمن جاءت؟
 
-@pic the same white blanket, now tucked deep into a soft armchair, the lantern beside it; everything is still; the palace lamps go down to a night light
+@pic everything is still; the milk cups stand in a row and nobody needs them; the two ducks sleep on the step, and the palace lamps go down to a night light
 His very own mama. | بأمّه هو.
 And he drank, and drank, and drank. | فشرب، وشرب، وشرب.
-God had promised. And God's promise is true. | لقد وعدها الله، ووعد الله حق.
+God had said: he will come back to you. | قال الله لها: إنّا رادّوه إليك.
+And God keeps His promise. | ووعد الله حقّ.
 
 @pic a house today: a sleepy child in striped socks is carried up the stairs over a shoulder, one arm round a neck, the lantern lights the steps
 Who carries you to bed tonight? | من يحملك إلى سريرك الليلة؟
 Hold on tight. A little longer. | تمسّك به جيدًا. قليلًا بعد.
 
 === lantern-spring | The baby and the water | Little Lantern | lantern
-src Sahih al-Bukhari 3364: the mother of Ishmael runs between the two hills seven times, hushes herself to listen, the angel digs until water comes, she makes a basin with her hands, the travellers see the bird and ask to stay
+src Sahih al-Bukhari 3364: "then He will not neglect us"; the mother of Ishmael runs between the two hills seven times, tells herself to hush and listens, the angel digs until water comes, she makes a basin around it, the travellers see the bird and ask to stay
 src Al Jazeera, "The water of Hajj, a simple illustrated guide to Zamzam", 4 June 2025: the well still gives water today
 cover Seven times. Then, shhh!
 cap A baby is thirsty. There is no water anywhere.
@@ -271,35 +281,37 @@ cap His mama runs up a hill. And another. Count with her!
 cap How far would your mum run for you?
 tags Islam Zamzam Makkah Mothers KidsStories Family
 page /kids/zamzam
-@pic from very high: a huge empty valley of yellow cloth between two stone coloured felt hills, and in the middle of it one tree and one tiny folded blanket; a paper sun on a stick; a label on screen: هاجر, Hagar
+@pic from very high: a huge empty valley of yellow cloth between two stone coloured felt hills, and in the middle of it one single tree; a paper sun on a stick; a label on screen: هاجر, Hagar
 Nobody lived in this valley. Nobody. | لم يكن في هذا الوادي أحد. لا أحد.
 Only a mama, and her baby, Ishmael. | إلا أمّ ورضيعها إسماعيل عليه السلام.
 
-@pic a small leather water bag hangs from the tree; it is squeezed flat; one last drop hangs, falls, and the sand drinks it
+@pic a small leather water bag hangs from the tree, squeezed flat; one last drop hangs, falls, and the sand drinks it
 And their water was all gone. Waaah! | وقد نفد ماؤهما. واااع!
+But she had said: God will not forget us. | لكنها كانت قد قالت: لن يُضيّعنا الله.
 
-@pic footprints run up the first hill, stop at the top, turn round once; the empty valley on every side; nobody is seen
-So his mama climbed a hill to look. | فصعدت أمّه جبلًا صغيرًا لتنظر.
+@pic a small wind runs up the first hill and leaves one long crease in the yellow cloth; from the top we look out: the valley, and more valley, and the shadow of one tree
+She climbed a hill to look. | صعدت جبلًا صغيرًا لتنظر.
 Is anybody there? Nobody. | هل من أحد؟ لا أحد.
 
-@pic the footprints race down, across the yellow cloth with little puffs of dust, and up the other hill
+@pic the wind turns round, whoosh, down the hill, over the yellow cloth with little puffs of dust, and up the other hill, one crease behind it
 She ran down, and across, and up the other hill. | ثم نزلت، وركضت، وصعدت الجبل الآخر.
 Is anybody there? Nobody. | هل من أحد؟ لا أحد.
 
-@pic the camera swings from hill to hill like a pendulum, the line of footprints gets thicker each time, wooden numbers flip on a peg, from one to seven
+@pic the camera swings from hill to hill like a pendulum; every swing leaves one more crease in the cloth, wooden numbers flip on a peg from one to seven, and the one tree in the middle turns its leafy head to follow, left, right, left, right
 That was one. And back again! | هذه مرّة. ثم عادت!
 Two! Three! Four! Five! Six! | اثنتان! ثلاث! أربع! خمس! ستّ!
 Are your legs tired? Seven! | هل تعبت قدماك؟ سبع!
 
-@pic everything stops; the last grain of dust falls; the little blanket far below
-Then, shhh! She heard something. | ثم، صَهٍ! سمعت صوتًا.
+@pic everything stops; seven creases in the yellow cloth; the last grain of dust falls, and the tree leans over a little to listen
+Then she said: shhh! To herself! | ثم قالت: صَهٍ! تقولها لنفسها!
+She had heard something. | لقد سمعت صوتًا.
 
-@pic close on dry sand beside the blanket: it trembles, turns dark, and clear blue glass beads push up out of it, more and more; no one stands there
+@pic close on dry sand under the tree: it trembles, turns dark, and clear blue glass beads push up out of it, more and more; no one stands there
 God had sent an angel. | لقد أرسل الله ملَكًا.
 And out of the dry ground came water! | فإذا بالماء يخرج من الأرض اليابسة!
 Blub, blub, blub! | بُق، بُق، بُق!
 
-@pic a round little wall of wet sand grows about the water, one handful after another, the hands are not seen; then the water is still and the blanket is quiet
+@pic a round little wall of wet sand grows about the water, bit by bit, all by itself; then the water is still and the tree stands upside down in it
 Quick, quick! She made a wall around it. | بسرعة، بسرعة! جعلت حوله حوضًا.
 She drank, and she fed her baby. | ثم شربت، وأرضعت ولدها.
 
@@ -311,70 +323,74 @@ That bird has found water! they said. | قالوا: إن هذا الطائر ل�
 @pic one little tent beside the water, then two, then many, each with a lamp
 They asked her: may we live here, with you? | سألوها: أتأذنين لنا أن ننزل عندك؟
 Yes, she said. | قالت: نعم.
-And the empty valley was not empty any more. | فلم يعد الوادي خاليًا.
+And nobody was alone any more. | فلم يعد في الوادي أحد وحيدًا.
 
-@pic a glass is filled today from a jug, the lantern shines through it, a child's two hands take it
-That water is still there today. | وما زال ذلك الماء إلى اليوم.
-So when you drink tonight, listen. Glug. | فحين تشرب الليلة، استمع. غُلُق.
+@pic a glass is filled today from a jug, the lantern shines through it, a child's two hands take it; a label on screen: زمزم, Zamzam
+That water is still there today. | وما زال الناس يشربون من زمزم إلى اليوم.
+So when you drink tonight, listen. Glug. | فحين تشرب الليلة، استمع. بُق.
 And say: thank You, God, for water, | وقل: شكرًا يا ربّ على الماء،
 and for mamas who keep running. | وعلى الأمّهات اللواتي لا يتوقّفن عن الركض.
 
 === lantern-hands | The last drop | Little Lantern | lantern
 src Sahih Muslim 244: when a Muslim washes for prayer, the wrongs of the eyes, the hands and the feet leave with the water, or with the last drop of water
-src Sahih al-Bukhari 2449: whoever wronged someone should ask for their pardon today
-cover Where did it go?
-cap Two eyes that peeked. Two hands that pulled a tail. Two feet that went crunch.
-cap And one little jug of water.
-cap What did your hands do today?
-tags Islam Prayer Wudu KidsStories Hadith Family
+src Sahih al-Bukhari 2449: whoever wronged someone should ask for their pardon today; the water does not do that for you
+cover Who squished my elephant?
+cap SQUISH. One small elephant. One very big sock.
+cap Papa washes for prayer, and every wrong thing drips away. But the elephant is still flat.
+cap What did your feet do today?
+tags Islam Prayer Wudu KidsStories Fathers Family
 page /pillars
-@pic a grey wool cat jumps straight up with all her wool on end; one long thread of her tail is still held between two small fingers; then the picture stops in the air like a photograph in a frame
-Somebody pulled the cat's tail. | هناك من شدّ ذيل القطة.
-MIAOW! | مياااو!
+@pic from the floor: a small elephant of grey dough with big round ears stands on the carpet beside the small wooden lantern; a huge striped sock comes down from the top of the picture, closer, closer, and lands
+SQUISH! | فِشّ!
+Who stepped on my elephant? | من داس على فيلي؟
 
-@pic a boy of today, made of felt, looks at his own two hands, then hides them behind his back; the small wooden lantern stands by the window, evening
-It was these two hands. Oops. | إنهما هاتان اليدان. أوه.
+@pic two very big striped socks, toes turned in; under one heel, two grey dough ears stick out left and right
+Papa did. Oops. | إنه أبي. أوه.
 
-@pic a basin, a small clay jug, a towel; the boy pushes up his sleeves
+@pic evening at the window: a basin, a small clay jug, a towel; two green wool sleeves are pushed up
 Now it is time to pray. | والآن، حان وقت الصلاة.
-And first, you wash. | وقبل الصلاة، نتوضّأ.
+And first, Papa washes. | وقبل الصلاة، يتوضّأ أبي.
 
-@pic water runs over a wooden face; in the drops, tiny as in a mirror: a present under a bed, and one eye that looks through the paper
+@pic water runs down a woolly felt beard; in the drops, tiny as in a mirror: a present under a bed, and one finger that lifts the paper
 The face. Splash! | الوجه. طِش!
-These eyes peeked at a present. | هاتان العينان نظرتا إلى الهدية خلسة.
+These eyes peeked at Mama's present. | هاتان العينان اختلستا النظر إلى هدية أمّي.
 Drip, drip, drop. | تِك، تِك، تَك.
 
-@pic water runs over the hands; in the drops, the cat's tail, very small
+@pic water runs over two big felt hands; in the drops, a plate with one single biscuit, and then a plate
 The hands. Splash! | اليدان. طِش!
-These hands pulled a tail. | هاتان اليدان شدّتا الذيل.
+These hands took the very last biscuit. | هاتان اليدان أخذتا آخر بسكويتة.
 Drip, drip, drop. | تِك، تِك، تَك.
 
-@pic water runs over two feet; in the drops, a castle of wooden blocks falls down
+@pic water runs over two big feet; in the drops, very small, an elephant with round ears
 The feet. Splash! | القدمان. طِش!
-These feet kicked over a castle. Crunch. | هاتان القدمان هدمتا قلعة. كْراك.
+And we know what these feet did. | ونحن نعرف ماذا فعلت هاتان القدمان.
 Drip, drip, drop. | تِك، تِك، تَك.
 
-@pic very close, slow: one last drop grows at the tip of a finger, with the lantern flame inside it
-And the Prophet, peace be upon him, told us: | وأخبرنا النبي ﷺ
+@pic very close, slow: one last drop grows at the tip of a big finger, with the lantern flame inside it
+The Prophet, peace be upon him, told us: | أخبرنا النبي ﷺ
 when a Muslim washes like this, | أن المسلم إذا توضّأ،
-the wrong things go away with the water. | خرجت خطاياه مع الماء.
-Until the very last drop. | أو مع آخر قطر الماء.
+the wrong things go away with the water, | خرجت خطاياه مع الماء،
+or with the very last drop. | أو مع آخر قطر الماء.
 
 @pic the drop falls; rings of water; the basin is clear to the bottom, only the lantern is reflected in it
 Plop. | بْلُب.
-He looked in the bowl. Where did they go? | نظر في الإناء. أين ذهبت؟
-All gone. | ذهبت كلها.
+I looked in the bowl. All gone! | نظرتُ في الإناء. ذهبت كلها!
 
-@pic the clean hands reach under the sofa, where two green eyes shine; a paw comes out and takes one finger
-Then two clean hands went to find the cat. | ثم ذهبت يدان نظيفتان تبحثان عن القطة.
-Sorry, cat. | آسف يا قطة.
-The cat thought about it. | فكّرت القطة في الأمر.
-She thought about it some more. | وفكّرت أكثر.
-Purrr. | خررر.
+@pic the carpet again: the elephant, flat as a leaf, with two round ears
+But my elephant was still flat. | لكنّ فيلي ما زال مسطّحًا.
 
-@pic a child's wet hands held up to the lantern, still, waiting; one drop left
-Wash slowly tonight. | اغسل يديك الليلة على مهل.
-And wait for the last drop. | وانتظر آخر قطرة.
+@pic a door opens a hand wide; two big, clean, dripping hands come round it, and in them a new ball of grey dough
+Knock, knock. | طُق، طُق.
+Sorry about your elephant, said Papa. | قال أبي: سامحني، لقد دُستُ على فيلك.
+I thought about it. | فكّرتُ في الأمر.
+I thought about it some more. | وفكّرتُ أكثر.
+
+@pic one big hand and one small hand roll and pinch the dough; the new elephant stands up, and his ears are so big that he tips over backwards
+Then we made him again. With bigger ears! | ثم صنعناه من جديد. بأذنين أكبر!
+
+@pic low on the carpet: the elephant, big and safe; behind him two huge striped socks go past on tiptoe, one after the other, very, very carefully
+And now Papa walks like this. | والآن، يمشي أبي هكذا.
+Tip. Tip. Tip. | تِك. تِك. تِك.
 
 === lantern-seed | Plant it anyway | Little Lantern | lantern
 src Musnad Ahmad 12902 and al-Adab al-Mufrad 479: if the Hour comes while one of you has a palm shoot in his hand, let him plant it (sound chain)
@@ -396,7 +412,7 @@ It is too small, said her brother. | قال أخوها: إنها صغيرة جد
 It will rain, said her uncle. | وقال عمّها: ستمطر.
 
 @pic the paper sun goes down behind the wall on its stick, the whole garden turns blue
-It is too late, said everybody. | وقال الجميع: لقد تأخّر الوقت.
+It is too late, said everybody. | وقال الجميع: لقد فات الأوان.
 
 @pic the girl sits on the step with the little tree in her lap; one leaf hangs down; then the door opens behind her, and warm light and a large kitchen spoon come out
 Then Grandma came out, with a big spoon. | ثم خرجت الجدّة ومعها ملعقة كبيرة.
@@ -408,9 +424,9 @@ and there is a little tree in your hand, | وفي يده فسيلة،
 plant it. | فليغرسها.
 
 @pic digging with the kitchen spoon, earth of brown wool flies over a shoulder and lands on the uncle's umbrella
-The last day of the whole world? Even then! | آخر يوم في الدنيا كلها؟ حتى عندها!
+Even then? Even then! | حتى عندها؟ حتى عندها!
 So, dig, dig, dig. | إذن، احفري، احفري، احفري.
-Pop. Pat, pat, pat. | ضعيها. طَب، طَب، طَب.
+Pop. Pat, pat, pat. | هوب. طَب، طَب، طَب.
 
 @pic one shot, the seasons run past: the girl stands next to the tree and is taller; then the tree is taller; then the girl; then the tree, far above the roof
 The girl grew. The tree grew. | كبرت البنت، وكبرت الشجرة.
@@ -421,16 +437,16 @@ A bird ate from it. Peep! | أكل منها عصفور. زِق!
 A donkey ate from it. Munch! | وأكل منها حمار. كْرَم!
 A boy she did not even know. Yum! | وولد لا تعرفه أصلًا. لذيذ!
 
-@pic night: the girl, now big, sleeps by the open window; outside, in lantern light, the bird is still eating
+@pic night: the girl, now big, sleeps by the open window; outside, in lantern light, the donkey is back, and pretends to look at the moon
 And every bite was a gift from her. | وكل لقمة كانت لها صدقة.
 Even when she was asleep. | حتى وهي نائمة.
 
 @pic a cup with earth on a kitchen table today, a small finger pushes one bean down into the dark
 Do you have one seed? One bean? | هل عندك بذرة؟ حبّة فول؟
-It is not too late. | لم يتأخّر الوقت.
+It is not too late. | لم يفت الأوان.
 
 === lantern-share | I was the last date | Little Lantern | lantern
-src Sahih Muslim 2630: Aisha, the wife of the Prophet, gave three dates, one for each girl, the last one lifted to her mouth, the girls asked for it, she split it; "God has made Paradise certain for her because of it"
+src Sahih Muslim 2630: Aisha, the wife of the Prophet, told it: a poor woman came carrying two daughters, she was given three dates, one for each girl, the last one lifted to her mouth, the girls asked for it, she split it; "God has made Paradise certain for her because of it"
 src Sahih al-Bukhari 1418: the same kindness told with one date; the mother ate nothing of it
 cover One for Mama?
 cap One date for the first girl. One date for the second girl. And one for Mama.
@@ -445,8 +461,8 @@ Small, and brown, and very, very sweet. | صغيرة، وبنّية، وحلوة
 @pic two more dates roll in from the left and the right and bump softly against the first
 There were three of us that day. | كنّا ثلاث تمرات في ذلك اليوم.
 
-@pic an open door at midday; on the step only the shadows of a clay wall and two tiny pairs of worn sandals beside a bigger pair
-A mama came to the door with her two girls. | جاءت إلى الباب أمّ مع ابنتيها.
+@pic the plate stands on a mat; past it an open door at midday, a stripe of sun on the floor, and a little dust that blows in over the step; nobody is seen
+A mama came to the door, carrying her two girls. | جاءت إلى الباب أمّ تحمل ابنتيها.
 They were poor. Was there anything to eat? | وكنّ فقيرات. هل من شيء يؤكل؟
 The lady of the house gave them all three of us. | فأعطتهنّ سيدة البيت التمرات الثلاث.
 
@@ -455,16 +471,16 @@ One for the first girl. Yum! | واحدة للبنت الأولى. لذيذة!
 One for the second girl. Yum! | وواحدة للبنت الثانية. لذيذة!
 And me? I was for Mama. | وأنا؟ أنا كنت لأمّهما.
 
-@pic the view of the date itself: it goes up like in a lift, past a wool sleeve, the plate gets small below
-Up, up, up I went. | صعدتُ، وصعدتُ، وصعدتُ.
+@pic we ride on the date itself: up, like in a lift, past the edge of the plate, past the window, and the plate gets small below
+Up I went. Up, and up. | صعدتُ. وصعدتُ، وصعدتُ.
+Almost in her mouth! | حتى كدتُ أصل إلى فمها!
 And then I heard it. | ثم سمعت الصوت.
 Mama? Can we have that one too? | أمّي؟ هل نأخذ هذه أيضًا؟
 
-@pic the date stops in the air between two fingers; it turns a little, down to the sandals, up again, down again
-Every mama knows that question. | كل أمّ تعرف هذا السؤال.
-I went down again. | فنزلتُ من جديد.
+@pic the date hangs in the air like a lift between two floors; it rocks a little; then it sinks, slowly, back past the window
+Down I went again. | فنزلتُ من جديد.
 
-@pic very close: the date is pulled gently in two, a thread of gold sugar between the halves shines in the lantern light, and breaks
+@pic very close: the date comes softly in two, a thread of gold sugar between the halves shines in the lantern light, and breaks
 And, plop, she pulled me in two. | وشقّتني نصفين.
 Half for you. Half for you. | نصف لك. ونصف لك.
 And for Mama? Nothing. | ولأمّهما؟ لا شيء.
@@ -474,7 +490,7 @@ When the Prophet, peace be upon him, heard about her, | فلما سمع النب
 he said: for this, God has promised her Paradise. | قال: إن الله قد أوجب لها بها الجنّة.
 
 @pic the camera pulls back: the shoots are now a garden of palm trees that fills the picture, and in the middle, very small, the white plate
-Paradise! For me? | الجنّة! من أجلي أنا؟
+Paradise! Because of me? | الجنّة! من أجلي أنا؟
 I am only one little date! | لستُ إلا تمرة صغيرة!
 
 @pic a sofa today: a biscuit is broken into a big and a small piece; the child's hand looks at both, and holds out the big one
@@ -482,8 +498,8 @@ Now you. Break your last bite in two. | والآن أنت. اقسم لقمتك �
 And give Mama the big half. | وأعطِ أمّك النصف الأكبر.
 
 === lantern-race | The day they had a race | Little Lantern | lantern
-src Sunan Abi Dawud 2578: on a journey they raced and she won, later they raced and he won, and he said: this one is for that one
-src Musnad Ahmad 26277 and 24119: he told the people to go on ahead, then said "come, let me race you"; he said nothing the first time; the second time he laughed (good chain)
+src Sunan Abi Dawud 2578: on a journey they raced on foot and she won, later they raced and he won, and he said: this one is for that one
+src Musnad Ahmad 26277 and 24119: he told the people to go on ahead, then said "come, let me race you"; he said nothing the first time; she had forgotten it; the second time he laughed (good chain)
 cover Who won?
 cap Everybody, go on ahead! he said.
 cap And when the camels were far away, somebody started to run.
@@ -493,26 +509,26 @@ page /muhammad
 @pic a long row of wool camels from behind, small tails swinging in step, over dunes of yellow cloth; the small wooden lantern hangs from the last saddle
 Plod. Plod. Plod. | خطوة. خطوة. خطوة.
 It was a long, long journey. | كان السفر طويلًا، طويلًا.
-And the camels had no idea what was coming. | ولم تكن الجمال تعرف ما سيحدث.
+And the camels had no idea what was coming. | ولم تكن الجمال تدري ما ينتظرها.
 
 @pic the last camel turns its head to the camera, chewing
 Then the Prophet, peace be upon him, said to everyone: | ثم قال النبي ﷺ للناس:
 go on ahead! | تقدّموا!
 So the camels went on. Plod. Plod. Plod. | فتقدّمت الجمال. خطوة. خطوة. خطوة.
 
-@pic the caravan gets tiny; in front of us a wide, clean, empty stretch of sand without one footprint
+@pic the row of camels gets tiny at the top of a dune; in front of us the yellow cloth lies wide and empty, and a small wind pulls it smooth like a sheet on a bed
 And when they were far away, | ولما ابتعدوا،
 he said to his wife: come, let us race! | قال لزوجه: تعالي حتى أسابقك!
 
-@pic all the camels stop at once and look back; one drops the grass from its mouth
-A race? Now? | سباق؟ الآن؟
+@pic all the camels stop at once and look back over their shoulders; one drops the grass from its mouth
+A race? Now? On foot? | سباق؟ الآن؟ على الأقدام؟
 
-@pic low over the ground: two lines of footprints appear side by side, very fast, sand jumps up; nobody is seen; one line is ahead at the last dune; a label on screen: عائشة, Aisha
+@pic we see the race only in the camels: the whole row of heads turns from left to right, faster and faster, their ears blow flat in the wind; then every mouth falls open at once; nobody who runs is seen, and no tracks; a label on screen: عائشة, Aisha
 One, two, three! | واحد، اثنان، ثلاثة!
 Pat, pat, pat, pat, pat! | طَب، طَب، طَب، طَب، طَب!
 And who won? She did! | ومن فاز؟ هي فازت!
 
-@pic the wind of a paper fan smooths the sand; paper moons, thin, half, full, turn past on a wheel, many times
+@pic the camels walk on; paper moons, thin, half, full, turn past on a wheel above them, many times
 And he said nothing about it. | ولم يقل عن ذلك شيئًا.
 A long time went by. | ومرّ زمن طويل.
 She forgot all about that race. | ونسيت هي ذلك السباق.
@@ -522,17 +538,17 @@ Then, another journey. Plod. Plod. Plod. | ثم سفر آخر. خطوة. خطو�
 And he said to everyone: go on ahead! | فقال للناس: تقدّموا!
 Oh! Now the camels knew what was coming. | أوه! الآن عرفت الجمال ما سيحدث.
 
-@pic two lines of footprints again, neck and neck; this time the other line is first over the dune
+@pic this time the camels have sat down side by side to watch, like people on a sofa; the row of heads turns from left to right, one holds its breath with round cheeks, one cannot look and hides behind its neighbour's ear
 One, two, three! | واحد، اثنان، ثلاثة!
 Pat, pat, pat, pat, pat! | طَب، طَب، طَب، طَب، طَب!
 And this time, he won. | وفي هذه المرة، فاز هو.
 
-@pic the two lines of footprints walk on slowly, close beside each other, towards the camels and the lantern
+@pic the wind lets go of the cloth, the sand comes down like flour; the lantern swings on its saddle, and the whole row of camels nods, slowly, as if to say: fair
 He laughed, and he said: | فجعل يضحك ويقول:
 this one is for that one! | هذه بتلك!
 
 @pic a corridor at bedtime today: a small pair of striped socks and a big pair of slippers behind a line of blue wool on the floor; at the end a bathroom door with light
-Which grown up will you race to bed tonight? | من مِن الكبار ستسابق إلى السرير الليلة؟
+Which grown up will you race to bed tonight? | مَن مِن الكبار ستسابق إلى السرير الليلة؟
 And if you lose, do not worry. | وإن خسرت، فلا تحزن.
 Remember it for next time. | تذكّرها للمرة القادمة.
 
@@ -549,39 +565,43 @@ One, two, three, four, five, | واحد، اثنان، ثلاثة، أربعة،
 six, seven, eight, nine, ten! | ستّة، سبعة، ثمانية، تسعة، عشرة!
 Ten children! | عشرة أولاد!
 
-@pic a wooden counting frame on the wall: ten beads for the children slide to the right; on the row below, a little label shaped like a mouth, and no bead moves
+@pic a wooden counting frame on the wall: ten beads for the children slide to the right; on the row below, two red felt lips, and no bead moves
 How many kisses did their papa give them? | كم قبلة أعطاهم أبوهم؟
 None. | ولا واحدة.
 Not one. Not even a little one. | ولا قبلة. ولا حتى صغيرة.
 
-@pic a clay room at day from above, nobody is seen: two cushions side by side, and between them a tiny pair of sandals
+@pic one cup of water on a mat in a clay room at day, nobody is seen; at the word "Mwah" one small ring runs over the water, out to the rim
 One day he sat with the Prophet, peace be upon him. | وفي يوم، كان جالسًا عند النبي ﷺ.
 And the Prophet kissed his little grandson. Mwah! | فقبّل النبي ﷺ حفيده الصغير. مُواه!
 
-@pic one of the two cushions jumps a little; a cup beside it wobbles, turns, and stands still
+@pic the same cup jumps, water slops over the rim, the cup wobbles once round and stands still
 The man said: I have ten children. | قال الرجل: إن لي عشرة من الولد.
 And I have never kissed any of them! | ما قبّلت منهم أحدًا!
 
-@pic the cup is empty; the light from the window moves slowly across the floor until it reaches it
+@pic the water in the cup gets quiet, quite quiet, flat as glass; the light from the window moves over the mat until it reaches it
 The Prophet looked at him, and he said: | فنظر إليه النبي ﷺ ثم قال:
 whoever gives no mercy, will get no mercy. | من لا يَرحم لا يُرحم.
 
-@pic evening, a road of brown felt, big footprints go home to a little house; ten small windows light up one after another
+@pic a home today: a felt baby's foot kicks in the air, a big wool beard comes near it, tickle, tickle
+And a kiss is mercy. | والقبلة رحمة.
+Small, and a little bit wet. | صغيرة، ومبلّلة قليلًا.
+
+@pic evening: one little house on a hill of brown felt; ten small windows light up one after another
 What did the man do when he got home? | ماذا فعل الرجل حين عاد إلى بيته؟
 Nobody wrote it down. | لم يكتب ذلك أحد.
 
-@pic the long blanket again: ten round bumps, and at the top twenty round pink felt cheeks, all turned to the door; the door opens a little
+@pic the long blanket again: ten round bumps; the door opens a little, a stripe of light runs along the beds, and twenty small feet begin to wiggle
 But think of it. Ten children. Twenty cheeks! | لكن تخيّلوا. عشرة أولاد. عشرون خدًّا!
 I hope he started with the smallest. | أرجو أنه بدأ بأصغرهم.
 
-@pic a home today: the counting frame hangs by a child's bed; a felt papa and a felt child, no faces drawn, forehead to forehead; one bead slides across with a click
+@pic the counting frame today, by a child's bed; a felt papa and a felt child, no faces drawn, forehead to forehead; one bead slides across with a click
 Now count the kisses in your house today. | والآن، عُدّوا القبلات في بيتكم اليوم.
-Is it zero? | هل هي صفر؟
+Is it zero? | هل العدد صفر؟
 Mwah! | مُواه!
 Now it is one. | صارت واحدة.
 
 === lantern-long | Papa is a mountain | Little Lantern | lantern
-src Sunan an-Nasa'i 1141: the long prostration, the man who lifted his head and saw the child on his back, "my son was riding on my back, and I did not like to hurry him" (sound)
+src Sunan an-Nasa'i 1141: the long prostration in a night prayer, the man who lifted his head and saw the child on his back, "we thought something had happened", "my son was riding on my back, and I did not like to hurry him until he had finished" (sound)
 cover Do not move, Papa!
 cap Everybody waited. And waited. And waited.
 cap Then one man peeked. What did he see?
@@ -597,32 +617,33 @@ Climb, climb, climb. | أتسلّق، وأتسلّق، وأتسلّق.
 Giddy up! | هيّا يا حصان!
 
 @pic the mountain does not move; only the lantern flame moves a little; a wooden clock on the wall says tick
-And Papa stays down. | وبقي أبي ساجدًا.
-And down. And down. | وبقي. وبقي.
+And Papa stays down. | ويبقى أبي ساجدًا.
+And down. And down. | ويبقى. ويبقى.
 Why so long? | لماذا كل هذا الوقت؟
 
-@pic the wool of the green jumper becomes a dark hill under stars of paper, and behind it lies a small old city with one lamp lit in the mosque
+@pic the wool of the green jumper becomes a dark hill under stars of paper, and behind it lies a small old city, asleep, with palm trees between the walls
 Because of one night, long, long ago. | بسبب ليلة، قبل زمن بعيد، بعيد.
 The Prophet, peace be upon him, came to lead the prayer, | جاء النبي ﷺ ليصلّي بالناس،
 with his little grandson in his arms. | وهو يحمل حفيده الصغير.
 
-@pic the inside of the mosque, palm trunks and mats, no people; at the door, rows of sandals, and in front of the first big pair a pair as small as walnuts
+@pic inside the old mosque: trunks of palm trees, a roof of palm leaves, straw mats, no people; a paper moon looks in through the leaves and lays white stripes on the floor
 He put him down, and the prayer began. | فوضعه، ثم بدأ الصلاة.
 Foreheads on the ground. | ثم سجدوا جميعًا.
 
-@pic the oil lamp in the mosque: its flame gets lower, and lower, and lower; the shadow of a palm trunk creeps along the wall
+@pic the white moon stripes creep over the mat, over a second mat, up a palm trunk; a moth sits down on a stripe, folds its wings and waits too
 They waited. And they waited. | وانتظروا. وانتظروا.
 And they waited! | وانتظروا!
 
-@pic the camera itself peeks: it lifts one finger's width above a woven mat, sees only the lamp and the tiny sandals lying empty, and ducks down again
+@pic the camera itself peeks: it lifts one finger's width above the weave of the mat, sees only palm trunks and moonlight, and, plop, ducks down again
 So one man peeked. Just a little. | فرفع رجل رأسه. قليلًا فقط.
 And there was the boy, | فإذا الصبيّ
 sitting on the Prophet's back! | على ظهر النبي ﷺ!
 
-@pic morning colours; the little sandals stand beside the big ones again, one of them upside down
-Afterwards they asked: why was it so long? | وبعد الصلاة سألوه: لِمَ أطلتَ السجود؟
-He said: my boy was riding on my back. | قال: إن ابني ارتحلني،
-I did not want to hurry him. | فكرهتُ أن أعجّله.
+@pic outside the mosque: the moon has moved from one side of the palm tree to the other; the moth flies up and away
+Afterwards they said: we thought something had happened! | وبعد الصلاة قالوا: ظننّا أنه قد حدث أمر!
+No, he said. My boy was riding on my back. | قال: كلّ ذلك لم يكن، ولكنّ ابني ارتحلني،
+I did not want to hurry him. | فكرهتُ أن أُعجّله،
+Not until he was finished. | حتى يقضي حاجته.
 
 @pic the green jumper again: the small rider slides down by himself, bump, onto the rug; and then the mountain gets up, and has two arms
 A whole mosque waited for one small boy. | مسجد كامل انتظر صبيًّا صغيرًا واحدًا.
@@ -631,7 +652,8 @@ And now, it is his turn. | والآن، جاء دوره.
 Hug the mountain. | عانق الجبل.
 
 === lantern-moon | Looking for the moon | Little Lantern | lantern
-src Sahih al-Bukhari 1909: begin the fast when you see the new moon and end it when you see it; if it is hidden from you, complete thirty days
+src Sahih al-Bukhari 1909: begin the fast when you see the new moon and end it when you see it
+src Sahih al-Bukhari 1907: if it is hidden from you, complete the number, thirty days
 src Sahih al-Bukhari 1908 and Sahih Muslim 1080: he showed the month with his fingers, and hid one thumb the third time; sometimes 29 days, sometimes 30
 cover Is that the moon?
 cap Is that the moon? No, that is a lamp.
@@ -644,7 +666,7 @@ Where is the moon? | أين الهلال؟
 Everybody is on the roof to find it. | الجميع على السطح يبحثون عنه.
 Because the month of fasting is coming. | فشهر الصيام قادم.
 
-@pic a cardboard tube turns into our eye, a round picture: a white street lamp; then a round shiny thing that turns round and is the top of Grandpa's head; then a grey wool cloud on a stick
+@pic a cardboard tube turns into our eye, a round picture: a white street lamp; then a grey wool cloud on a stick; then a round shiny thing that turns round and is the top of Grandpa's head
 Is that the moon? No, that is a lamp. | أهذا هو؟ لا، هذا مصباح.
 Is that the moon? No, that is a cloud. | أهذا هو؟ لا، هذه غيمة.
 Is that the moon? No! That is Grandpa's head! | أهذا هو؟ لا! هذا رأس جدّي!
@@ -661,16 +683,16 @@ Then finish thirty days first, he said. | قال: فأكملوا العدّة ث
 @pic children's hands against the evening sky, ten fingers open, then ten again, and the third time one thumb folds down and hides behind a palm
 He showed a month with his fingers. | ووصف الشهر بأصابع يديه.
 Ten! Ten! And then he hid one thumb. Nine! | عشرة! وعشرة! ثم أخفى إبهامه. تسعة!
-Twenty nine days. And sometimes thirty. | مرّة تسعة وعشرون، ومرّة ثلاثون.
+Twenty nine days. And sometimes thirty. | تسعة وعشرون يومًا. وأحيانًا ثلاثون.
 Even the thumb plays hide and seek. | حتى الإبهام يلعب الغمّيضة.
 
 @pic the smallest girl lies on her back on a cushion, away from the others; above her the edge of the cloud lifts by one finger
 So they looked. And they looked. | فنظروا، ونظروا.
 Then the smallest one said: there. | ثم قالت أصغرهم: هناك.
 
-@pic a crescent of silver paper, thin as a cut fingernail, hangs on its thread between two chimneys; all heads turn to it at once
-Thin, thin, thin. | رفيع، رفيع، رفيع.
-Like the end of a fingernail. | مثل طرف الظفر.
+@pic a crescent of silver paper, thin as a cut fingernail, hangs on its thread low between two chimneys; all heads turn to it at once
+Oh, it was thin. | آه، كم هو نحيل.
+As thin as the end of a fingernail. | نحيل مثل طرف الظفر.
 
 @pic all lamps of the toy town go on; on the roof one big heap of hugging felt people; a small mouth lands on the shiny round head
 The moon! Everybody hugged everybody. | الهلال! عانق الجميعُ الجميع.
@@ -681,18 +703,18 @@ Go to the window. | اذهب إلى النافذة.
 What shape is the moon tonight? | ما شكل القمر الليلة؟
 
 === lantern-sleep | What is in your bed? | Little Lantern | lantern
-src Sahih al-Bukhari 6320: dust off your bed, you do not know what came into it after you; then say: in Your name, my Lord, I lay down my side, and by You I raise it
-src Sahih al-Bukhari 7393: dust it three times
+src Sahih al-Bukhari 6320: shake out your bed, you do not know what came onto it after you; then say: in Your name, my Lord, I lay down my side, and by You I raise it
+src Sahih al-Bukhari 7393: shake it three times
 cover Stop! Check your bed!
 cap Do not get into that bed. Not yet.
 cap Shake it three times and see what falls out.
 cap What is the strangest thing you ever found in your bed?
 tags Islam Bedtime Dua KidsStories Hadith Family
 page /kids
-@pic a child's bed seen from the foot end, lit by the small wooden lantern; under the blanket something large and round moves from left to right, and stops
+@pic a child's bed seen from the foot end, lit by the small wooden lantern; under the blanket something round and soft moves from left to right, stops, and a grey tail sticks out for one second
 Stop! | قف!
 Do not get into that bed yet. | لا تدخل إلى ذلك السرير بعد.
-Who knows what is in there? | من يدري ماذا فيه؟
+First, we shake it. Three times! | أولًا، ننفضه. ثلاث مرات!
 
 @pic the blanket is snapped like a flag, and a striped sock flies out and lands on the bedpost
 Shake! A sock. | انفض! جورب.
@@ -706,8 +728,9 @@ Miaow! | مياو!
 
 @pic the sheet is now smooth and white as snow; the lantern light runs over it once
 The Prophet, peace be upon him, told us: | قال لنا النبي ﷺ:
-before you lie down, dust off your bed. | إذا أوى أحدكم إلى فراشه فلينفض فراشه.
-You do not know what came in after you. | فإنه لا يدري ما خلفه عليه.
+before you lie down, shake out your bed. | إذا أوى أحدكم إلى فراشه فلينفض فراشه.
+You never know what came in while you were away. | فإنه لا يدري ما خلفه عليه.
+But now it is only a bed. | والآن، لم يبقَ إلا السرير.
 
 @pic a child in striped pyjamas, seen from behind, climbs in and lies down on one side
 And then he taught us what to say. | ثم علّمنا ماذا نقول.
@@ -757,7 +780,7 @@ Blub, said the fish. | قالت السمكة: بُق.
 
 @pic beside the boy, a small ball of grey wool rolls out of nowhere under the table, and winds itself one turn thicker
 But the fish lives in water, said Grandma. | قالت الجدّة: لكن السمكة تعيش في الماء.
-She jumped out! | لقد قفزت!
+She jumped out, said the boy. | قال الولد: لقد قفزت!
 
 @pic the wool ball is as big as a pumpkin now, and it leans on his chair
 But the table is so high. | لكن الطاولة عالية جدًّا.
@@ -780,8 +803,8 @@ I know, said Grandma. It is on your chin. | قالت الجدّة: أعرف. إ�
 
 @pic the grey thread lies on the floor and becomes a path; it goes out of the door, past a little house, up a hill, into a garden of green felt trees where lamps hang
 And the Prophet, peace be upon him, told us | وأخبرنا النبي ﷺ
-that truth leads to goodness, | أن الصدق يهدي إلى البرّ،
-and goodness leads to Paradise. | وأن البرّ يهدي إلى الجنّة.
+that truth takes you to goodness, | أن الصدق يهدي إلى البرّ،
+and goodness takes you to Paradise. | وأن البرّ يهدي إلى الجنّة.
 
 @pic boy and Grandma in one armchair, one blanket, the fish bowl in the middle; the fish turns its back to him
 One more thing. Say sorry to the fish. | بقي شيء واحد. اعتذر إلى السمكة.
@@ -810,7 +833,7 @@ It went up to her tummy. Up to her ears. | صعدت إلى بطنها. ثم إل
 BOOM! | بُوووم!
 She wanted to shout. She wanted to kick! | أرادت أن تصرخ. أرادت أن تركل!
 
-@pic a small wooden chair stands quietly in the middle of the storm, the lantern beside it does not flicker
+@pic the whole storm hangs still for one second; under it the empty carpet, round and soft, with the lantern beside it, and its flame does not flicker
 But the Prophet, peace be upon him, told us what to do. | لكن النبي ﷺ علّمنا ماذا نفعل.
 Are you angry, and standing up? | إذا غضب أحدكم وهو قائم،
 Sit down. | فليجلس.
@@ -825,23 +848,23 @@ Still there? | أما زالت هنا؟
 Then lie down, he said. | وإلا فليضطجع.
 
 @pic from above: the girl lies flat on the carpet, arms out; the cloud lies beside her, as small as a mouse, its lightning folds up like an umbrella
-So she lay down. Flat, flat, flat. | فاضطجعت. على الأرض تمامًا.
+So she lay down. Flat as a pancake. | فاضطجعت، منبسطة كالفطيرة.
 And the storm lay down. | واضطجعت العاصفة.
 Gr. | غر.
-Zzz. | خخخ.
+Zzz. | ززز.
 
 @pic still from above: on her other side lies the little brother, arms out in exactly the same way
 She turned her head. | التفتت.
-And there was little brother, lying down too. | فإذا أخوها الصغير مضطجع هو أيضًا.
+And there was little brother, flat as a pancake too. | فإذا أخوها الصغير منبسط كالفطيرة هو أيضًا.
 He thought it was a game! | كان يظنّها لعبة!
 
 @pic two pairs of hands, one small and one tiny; block on block; the sleeping little cloud is used as a pillow by the cat
 She laughed. | فضحكت.
 One block. Two blocks. | مكعّب. مكعّبان.
 
-@pic a grown up's big slippers in a doorway, and above them the bottom edge of a very large black cloud; a small hand pats the carpet twice
+@pic a grown up's big slippers in a doorway, and above them the bottom edge of a very large black cloud; the girl, the brother and the cat all move over a little, and there is a free place on the carpet
 Grown ups have storms too. Big ones. | للكبار عواصف أيضًا. عواصف كبيرة.
-When you see one, pat the floor. | حين ترى واحدة، ربّت على الأرض.
+But there is room on the carpet. | لكنّ على السجادة متّسعًا للجميع.
 Sit down, big storm. | اجلسي أيتها العاصفة الكبيرة.
 
 === lantern-stars | Who turns on the stars? | Little Lantern | lantern
@@ -885,10 +908,11 @@ Whoo. Wait. Wait. | هوو. انتظر. انتظر.
 @pic out of the black, pinholes of light open in the cloth, one, ten, then thousands, until two small dark shapes stand under a whole river of stars
 Ohhhh. | أووووه.
 
-@pic slow turn under the stars; then day comes over the cloth like a bright yellow blanket, and we see the pinholes still shining through it, very faint
+@pic slow turn under the stars; then day comes over the cloth like a bright yellow blanket; a table with soup and bread stands on the hill, and we see the pinholes still shining through the yellow, very faint
 Nobody turned them on just now, said Grandpa. | قال الجدّ: لم يُشعلها أحد الآن.
 They shine all day too. | إنها تضيء في النهار أيضًا.
-The day is just too bright to see them. | لكن ضوء النهار يخفيها عنّا.
+Even at lunch? | حتى وقت الغداء؟
+Even at lunch. The day is just too bright to see them. | حتى وقت الغداء. لكن ضوء النهار يخفيها عنّا.
 
 @pic night again, the camera leaves the hill and goes up towards the stars; no figure, no hand, only the stars, near and far
 And who made them? | ومن الذي خلقها؟

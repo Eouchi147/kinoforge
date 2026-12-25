@@ -1,9 +1,10 @@
 === names-allah | Allah, the Name above every name | The Names | names
-src Qur'an 59:22 to 24: He is Allah, and to Him belong the most beautiful names
-src Sunan an-Nasa'i 4067 (graded sound): Ikrimah flees by sea, the storm, the sailors, his promise, his return
-src Tafsir al-Qurtubi on 1:1: this Name is the greatest and the widest; no one else carried it, and it has no plural
+src Qur'an 17:67: at sea, everyone you call on is gone except Him; back on land, you turn away
+src Tafsir Ibn Kathir on 17:67: he tells the story of Ikrimah at this very verse: he came out of the sea, went back and became a good Muslim
+src Sunan an-Nasa'i 4067 (graded sound): Ikrimah flees by sea, the storm, the sailors, his words, his return
+src Tafsir al-Qurtubi on 1:1: this Name is the greatest and gathers the most; no one else carried it, so it has no dual and no plural
 src Tafsir al-Sa'di on 1:1: Allah is the One who alone deserves to be worshipped
-src Qur'an 10:22 to 23: people call on God alone in the storm, and forget on land
+flag Someone who opens the hadith will read that Ikrimah was one of six people who were to be killed when Makkah opened. The film only says that he was a wanted man.
 cover When the plane drops
 cap The plane drops, and people who never pray say one word.
 cap A man on a ship said it too. He was running from the Prophet.
@@ -13,41 +14,42 @@ page /allah
 @pic A plastic cup hangs in the air of a dark aeroplane cabin, water leaving it in one long drop. Seat belts pull tight. The camera flies past the cup, straight at the small oval window.
 The plane drops. | هوت الطائرة فجأة.
 A cup flies. Somebody screams. | طار كوب، وصرخ أحدهم.
-And a man who has not prayed for years whispers one word. | وهمس رجل لم يصلِّ منذ سنين بكلمة واحدة.
+And a man who has not prayed for years says one word. | وقال رجل لم يصلِّ منذ سنين كلمة واحدة.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic Through the oval window: a city far below at night. As we fall towards it, windows light up one after another until they write the Name.
-@say ٱللَّهُ | the One who alone deserves to be worshipped
+@say اللهُ | the One who alone deserves to be worshipped
 
 @pic The camera sinks into one of those windows: the Name stands in chalk, once, on a school board. Beside it, an empty space where a plural should be.
 His other Names tell you something about Him. | أسماؤه الأخرى تخبرك بشيء عنه.
 This one gathers them all. | وهذا الاسم يجمعها كلها.
-In Arabic it has no plural. | لا مثنّى له في العربية ولا جمع.
-Nobody else has ever carried it. | ولم يتسمَّ به أحد غيره.
+It has no plural. Nobody else has ever carried it. | لا جمع له، ولم يتسمَّ به أحد غيره.
 
 @pic The chalk line on the board becomes a coast, the board becomes black water. One wooden ship leaves a harbour, a single lamp swinging on its mast. Label: Ikrimah, son of Abu Jahl.
-Fourteen hundred years ago, a man ran for his life. | قبل أربعة عشر قرنًا، هرب رجل لينجو بحياته.
+Fourteen hundred years ago, a man ran for his life. | قبل أربعة عشر قرنًا، فرّ رجل لينجو بحياته.
 He was an enemy of the Prophet, peace be upon him. | كان عدوًّا للنبي ﷺ.
 Makkah had opened to the Muslims. He was a wanted man. | وقد فُتحت مكة، وصار مطلوبًا.
-So he took a ship. The storm came. | فركب البحر، فأصابته عاصفة.
+So he took a ship. And the storm came. | فركب البحر، فأصابتهم عاصفة.
 
 @pic A wave as high as a house. Baskets and coils of rope slide across the wet deck and over the edge. The mast lamp holds.
-The sailors shouted: call on God alone. | فقال أصحاب السفينة: أخلصوا،
+The sailors said: call on God alone. | فقال أصحاب السفينة: أخلصوا،
 Your idols cannot help you here. | فإن آلهتكم لا تغني عنكم شيئًا ها هنا.
 
 @pic We dive under the wave and come up inside the mast lamp: far away, through its glass, a thin line of land.
 And he said: if nothing else can save me at sea, | فقال: والله لئن لم ينجّني من البحر إلا الإخلاص،
 then nothing else can save me on land. | لا ينجّيني في البرّ غيره.
-God, get me out of this, and I will go to Muhammad. | اللهم إن عافيتني مما أنا فيه، أتيتُ محمدًا.
-I know I will find him forgiving. | فلأجدنّه عفوًّا كريمًا.
-He went. And he became a Muslim. | فجاء فأسلم.
 
-@pic The line of land turns into a runway with two rows of lamps. Wheels touch. All over the cabin small phone screens light up, one by one.
+@pic The line of land comes closer. Wet planks, a rope thrown over a post. Small lamps begin to move about on the shore, busy, each going its own way.
+The Qur'an tells us what people do when they are safe again. | والقرآن يخبرنا بما يفعله الناس حين ينجون.
+@verse 17:67
+
+@pic One line of wet footprints leaves the harbour and turns back towards the mountains of Makkah.
+This man did not turn away. | أما هذا الرجل فلم يُعرض.
+He went back, and he became a Muslim. | رجع إلى النبي ﷺ، وأسلم.
+
+@pic The footprints become two rows of lamps along a runway. Wheels touch. All over the cabin small phone screens light up, one by one. In the holder by the window, a cup of water, perfectly still.
 The plane lands. The phones come on. | تهبط الطائرة، وتُفتح الهواتف.
-And the word is forgotten until the next storm. | وتُنسى الكلمة حتى العاصفة التالية.
-
-@pic Out through the window, up over the sleeping city, into one bedroom: a glass of water on a night table, perfectly still.
-Say it tonight, on solid ground, | قلها الليلة، وأنت على أرض ثابتة،
-when nothing is falling. | ولا شيء يسقط.
+Say it now. | قلها الآن.
+Now, when nothing is falling. | الآن، ولا شيء يسقط.
 
 === names-rahman | Ar-Rahman, the Most Merciful | The Names | names
 src Qur'an 55:1: the chapter that opens with this Name
@@ -63,11 +65,11 @@ tags Islam Allah Mercy NamesOfAllah Animals
 page /allah
 @pic A dark stable. One huge hoof hangs in the air above straw, and under it, asleep, the thin leg of a newborn foal. A lantern on a nail lights only that.
 One wrong step, and she kills her own foal. | خطوة واحدة خاطئة، وتقتل مهرها.
-She is a horse. She is heavy, and it is dark. | هي فرس ثقيلة، والمكان مظلم.
+She is a horse. She is heavy, and it is dark. | إنها فرس ثقيلة، والمكان مظلم.
 So she lifts her hoof, and puts it down somewhere else. | فترفع حافرها، وتضعه في مكان آخر.
 There is a Name behind that moment. | وراء تلك اللحظة اسم.
 @pic The camera rises through a gap in the stable roof. A village, then a whole city at night. Its windows light up and write the Name.
-@say ٱلرَّحْمَٰنُ | the One whose mercy reaches everything
+@say الرَّحْمٰنُ | the One whose mercy reaches everything
 
 @pic Into one window: a father's bare feet walk up and down a carpet, a small blanket over his arm. Through his window into the next: a nurse's hands around an old hand. Down to the street: a cat with a kitten in her mouth steps out of the rain.
 A father walks a crying baby up and down. | أب يمشي برضيعه الباكي جيئة وذهابًا.
@@ -92,16 +94,16 @@ And the other ninety nine? | والتسعة والتسعون؟
 He kept them for the Day of Judgement, | أخّرها ليوم القيامة،
 when you will need them most. | يوم تكون أحوج ما تكون إليها.
 
-@pic The open drawer again. A child's hand in a knitted sleeve takes a folded blanket out of it and lays it over someone small, asleep on a sofa.
+@pic Back in the dark stable. The hoof comes down softly, a hand's breadth from the thin leg. The straw does not even move, and the foal sleeps on.
 He also said: | وقال أيضًا:
 those who show mercy are shown mercy by the Most Merciful. | الراحمون يرحمهم الرحمن.
-Tonight, be gentle with someone smaller than you. | كن الليلة رفيقًا بمن هو أصغر منك.
+Be gentle today with someone smaller than you. | كن اليوم رفيقًا بمن هو أصغر منك.
 Somebody once lifted a foot for you. | فقد رفع أحدهم قدمه يومًا كي لا يؤذيك.
 
 === names-malik | Al-Malik, the King | The Names | names
 src Qur'an 59:23: the King
-src Sahih al-Bukhari 4913: the mat, the marks in his side, Umar weeps for him and names Khosrow and Caesar
-src Sahih al-Bukhari 4812 and Sahih Muslim 2787: I am the King, where are the kings of the earth
+src Sahih al-Bukhari 4913: the upper room, the mat, the marks in his side, Umar weeps and names Khosrow and Caesar
+src Sahih al-Bukhari 4812 and Sahih Muslim 2787 (on the Day of Judgement): I am the King, where are the kings of the earth
 src Tafsir al-Muyassar and Ibn Kathir on 59:23: the King of all things, whom nobody can stop
 cover His chair is higher
 cap Two kings had everything.
@@ -115,20 +117,20 @@ He reads your paper. He does not look up. | يقرأ ورقتك، ولا يرف�
 One word from him, and you have no job. | كلمة منه، وتصبح بلا عمل.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera slides under the desk lamp, out of the window behind the tall chair, and away from the tower until it is one small lit square among thousands. The lit squares write the Name.
-@say ٱلْمَلِكُ | the King, who owns everything
+@say الْمَلِكُ | the King, who owns everything
 
-@pic We fly over the city. On every roof stands one empty chair, small as a toy. The wind turns them.
+@pic We fly past the towers. Behind window after window stands the same tall black chair, its back to us, small as a toy. Floor by floor, a cleaner switches off the lamps.
 Nobody gave Him His kingdom. | لم يعطه أحد مُلكه.
 And nobody can take it away. | ولا يقدر أحد أن ينزعه منه.
 
-@pic One of the roofs becomes a map of the old world. Two gold thrones stand on it, one in Persia, one in Byzantium. Between them, in the desert, a very small room of mud brick. Label: Umar enters.
+@pic One of the roofs becomes a map of the old world. Two gold thrones stand on it, one in Persia, one in Byzantium. Between them, in the desert, one mud brick house, and a rough wooden ladder up to its small upper room. Label: Umar enters.
 Two great kings ruled in those days, | كان في ذلك الزمن ملكان عظيمان،
 the king of Persia and the emperor of Rome. | كسرى ملك الفرس، وقيصر ملك الروم.
-One day, a friend came to see the Prophet, peace be upon him. | وذات يوم، دخل صاحبٌ على النبي ﷺ.
+One day, a friend came to see the Prophet, peace be upon him. | وذات يوم، دخل على النبي ﷺ أحد أصحابه.
 He found him lying on a mat of palm leaves. | فإذا هو على حصير،
 It had left marks in his side. | قد أثّر في جنبه.
 
-@pic Inside the small room, nobody in the frame: a palm mat close up, its hard pattern, a leather pillow with palm fibre coming out of the seam, a waterskin on the wall.
+@pic Inside the small room, nobody in the frame: a palm mat close up, its hard pattern, a leather pillow with palm fibre coming out of the seam, a few raw hides hanging on the wall.
 His friend began to cry. | فبكى صاحبه.
 Look how those two kings live, he said, | وقال: إن كسرى وقيصر فيما هما فيه،
 and you are the Messenger of God. | وأنت رسول الله.
@@ -137,7 +139,7 @@ that they have this world, and we have the next? | أن تكون لهم الدن
 
 @pic Back on the map: sand runs over the two gold thrones until only two small hills are left.
 Both of those thrones are gone. | ذهب العرشان كلاهما.
-And one day, the Prophet said, God will ask: | وأخبر النبي ﷺ أن الله يقول يومًا:
+And on the last day, the Prophet said, God will ask: | وأخبر النبي ﷺ أن الله يقول يوم القيامة:
 I am the King. Where are the kings of the earth? | أنا الملك، أين ملوك الأرض؟
 
 @pic The sand falls through the map and becomes dust in the light of the desk lamp. The same office. On the wall, a clock: four minutes to five.
@@ -150,7 +152,7 @@ src Qur'an 59:23: the Pure
 src Tafsir al-Baghawi and al-Sa'di on 59:23: pure from every fault, far above all that does not suit Him
 src Sahih al-Bukhari 283 and 285, and Sahih Muslim 371: Abu Hurayrah slips away because he needs a bath; a believer does not become impure
 src Sahih al-Bukhari 528: a river at your door, five baths a day; so are the five prayers, God wipes out the wrongs with them
-src Qur'an 5:6: God wants to make you pure
+src Sahih Muslim 233: the prayers wipe out what is between them, if the great sins are avoided; great sins need repentance, so the film ends with asking forgiveness
 cover Too dirty to pray
 cap You showered twice. It is still there.
 cap A friend of the Prophet once hid from him, because he did not feel clean.
@@ -161,10 +163,10 @@ page /soul
 You showered twice. It is still there. | اغتسلت مرّتين، وما زال هناك.
 You know what you did. | وأنت تعلم ما فعلت.
 The prayer mat is two steps away, | سجادة الصلاة على بعد خطوتين،
-and you feel too dirty to stand on it. | وتشعر أنك أوسخ من أن تقف عليها.
+and you feel too dirty to stand on it. | وتشعر أنك لست طاهرًا بما يكفي لتقف عليها.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The round holes of the drain are windows now, far below us in a wet black city. One after another they light up and write the Name.
-@say ٱلْقُدُّوسُ | the Perfectly Pure, without any fault
+@say الْقُدُّوسُ | the Perfectly Pure, without any fault
 
 @pic The camera climbs from the windows over roofs after rain. Every gutter runs with clear water. A lane between clay walls opens below, early, with nobody in it.
 No fault ever reaches Him. | هو المنزّه عن كل عيب.
@@ -172,7 +174,7 @@ And there you stand, with yours. | وأنت تقف هناك بعيوبك.
 
 @pic The lane from close to the ground: one line of sandal prints turns off sharply around a corner. Behind the wall, a bucket goes down into a well. Label: Abu Hurayrah.
 A friend once met the Prophet, peace be upon him, in the street. | لقي النبيُّ ﷺ أحد أصحابه في طريق.
-He still needed his bath before prayer, | وكان عليه غُسل،
+He still needed his bath before prayer, | وكان الرجل محتاجًا إلى الغُسل،
 and he did not feel clean enough to sit with him. | فكره أن يجالسه وهو على غير طهارة.
 So he slipped away, washed, and came back. | فانسلّ فاغتسل، ثم جاء.
 Where were you? the Prophet asked. He told him. | فقال له النبي ﷺ: أين كنت؟ فأخبره.
@@ -180,7 +182,7 @@ Glory be to God! he said. | فقال: سبحان الله!
 A believer does not become impure. | إن المؤمن لا ينجس.
 
 @pic The bucket comes up, tips over, and the water runs down the lane. It grows into a river that passes right in front of a small wooden door.
-And the things you have done? | وماذا عمّا فعلت؟
+And what about the things you did? | وماذا عن الأشياء التي فعلتها؟
 He asked: if a river ran past your door, | سألهم: أرأيتم لو أن نهرًا بباب أحدكم،
 and you washed in it five times a day, | يغتسل فيه كل يوم خمسًا،
 would any dirt stay on you? None, they said. | هل يُبقي من درنه؟ قالوا: لا يبقي من درنه شيئًا.
@@ -189,14 +191,15 @@ With them, God wipes away what you did wrong. | يمحو الله بها الخ�
 
 @pic The river from above, clear down to the stones. Then the clear water is the wet bathroom floor, and beyond the door lies a prayer mat, rolled up.
 You wanted to be clean before you went to the river. | أردت أن تكون نظيفًا قبل أن تذهب إلى النهر.
+Ask Him to forgive you. | استغفر ربّك.
 It is two steps. | هما خطوتان.
-Ask Him to forgive you, and take them. | استغفر ربّك، ثم امشِ إليها.
 
 === names-salam | As-Salam, the Source of Peace | The Names | names
 src Qur'an 59:23: the Peace
-src Sahih al-Bukhari 835 and 831: do not say peace be upon God, for God Himself is Peace; peace on us and on the good servants
+src Sahih al-Bukhari 835 and 831: do not say peace be upon God, for God Himself is Peace
 src Sahih Muslim 591: You are Peace, and from You comes peace
-src al-Adab al-Mufrad 989: Peace is one of the Names of God, which He placed on the earth, so spread it among you
+src al-Adab al-Mufrad 989 (graded good): Peace is one of the Names of God, which He placed on the earth, so spread it among you
+src Sahih al-Bukhari 6077: two who meet and turn away from each other; the better one is the one who begins with the greeting of peace
 src Tafsir al-Qurtubi on 59:23: free from every fault, and the One who gives peace to His servants
 cover Two closed doors
 cap The house is quiet now. The bad kind of quiet.
@@ -210,7 +213,7 @@ Two closed doors. One broken plate. | بابان مغلقان، وصحن مكس�
 Somebody said a thing you cannot take back. | قال أحدهم كلمة لا تُستردّ.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera slips under one of the doors, across a dark room and out through its window. All over the city the windows of quiet houses light up and write the Name.
-@say ٱلسَّلَامُ | the One who is Peace, and from whom peace comes
+@say السَّلَامُ | the One who is Peace, and from whom peace comes
 
 @pic One lit window opens into an early mosque, empty: palm trunks, a sand floor, rows of marks in the sand where people have just sat.
 The people who prayed with the Prophet, peace be upon him, | كان الذين يصلّون مع النبي ﷺ
@@ -221,27 +224,27 @@ do not say that, for God Himself is Peace. | لا تقولوا السلام عل
 
 @pic A row of small clay cups on a low table, all full. One has a hair crack, and its water leaves it, drop by drop, over the edge of the table.
 You wish people peace, because they can lose it. | تتمنّى السلام للناس لأنهم قد يفقدونه.
-He does not need it from us. | أما هو فغنيّ عن أن نعطيه إياه.
+He does not need it from us. | أما هو فغنيّ عن أن نتمنّاه له.
 It comes from Him. | فمنه السلام.
 
 @pic The drops fall into a puddle on the floor. Rings spread from it, out through the door, over fields, coasts and cities, touching one small house after another.
-So he taught them other words: | فعلّمهم أن يقولوا:
-peace on us, and on all the good servants of God. | السلام علينا وعلى عباد الله الصالحين.
-Say it, and it reaches every one of them, | فإذا قلتموها أصابت كل عبد صالح،
-in heaven and on earth. | في السماء والأرض.
-
-@pic The rings arrive in the dark corridor and stop at the closed door.
 And he said: God has placed this Name on the earth, | وقال: إن السلام اسم من أسماء الله، وضعه الله في الأرض،
 so spread it among you. | فأفشوا السلام بينكم.
 
-@pic An unnamed hand picks up the two halves of the plate, then stops in front of the other door, knuckles close to the wood.
-It is five steps to the other door. | خمس خطوات إلى الباب الآخر.
+@pic A narrow lane seen from above. Two lines of footprints come towards each other, and just before they meet, each one bends away to its own wall.
+He once spoke about two people who are not speaking. | وتكلّم يومًا عن اثنين متخاصمين:
+They meet. This one turns away. So does that one. | يلتقيان، فيعرض هذا، ويعرض هذا،
+And the better of the two, he said, | وخيرهما
+is the one who says it first: peace. | الذي يبدأ بالسلام.
+
+@pic The lane is the dark corridor again. An unnamed hand picks up the two halves of the plate, then stops in front of the other door, knuckles close to the wood.
+Two closed doors. Somebody goes first. | بابان مغلقان، ولا بدّ أن يبدأ أحد.
 You do not need a speech. | لا تحتاج إلى خطبة.
 Knock, and say: peace be upon you. | اطرق وقل: السلام عليكم.
 
 === names-mumin | Al-Mu'min, the One Who Keeps You Safe | The Names | names
 src Qur'an 59:23, and 106:4: He made them safe from fear
-src Tafsir al-Baghawi and al-Qurtubi on 59:23: He gives safety from fear and wrongs no one; also: He confirms that His messengers speak the truth
+src Tafsir al-Baghawi on 59:23 and Lisan al-Arab, root a m n: He gives safety, the opposite of fear, and wrongs no one. The Name also means the One who confirms the truth; the film follows the first meaning
 src Sahih al-Bukhari 2910 and 4135: the sleeper under the tree, the stranger with the sword, no punishment
 src Sahih Muslim 843: he asked twice, and then put the sword back
 src Jami at-Tirmidhi 2627 (sound): the believer is the one people trust with their lives and their wealth
@@ -256,11 +259,11 @@ You walk home with your keys between your fingers. | تمشي إلى بيتك و
 You hear steps. You walk faster. So do they. | تسمع خطوات. تسرع، فتسرع هي أيضًا.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera flies up along the lamp post and over the roofs. Along the whole street, windows light up, then the next street, until they write the Name.
-@say ٱلْمُؤْمِنُ | the One who gives safety from fear
+@say الْمُؤْمِنُ | the One who gives safety from fear
 
 @pic The tree beside the lamp post becomes a thorn tree at noon in an empty valley. A sword hangs in its sheath from a branch and turns a little in the wind. No one is in the frame.
-One day at noon, the Prophet, peace be upon him, | ذات ظهيرة، نزل النبي ﷺ
-slept under a tree. His sword hung on a branch. | تحت شجرة، وعلّق بها سيفه ونام.
+One day at noon, the Prophet, peace be upon him, | ذات ظهيرة، نزل النبي ﷺ تحت شجرة،
+slept under a tree. His sword hung on a branch. | وعلّق بها سيفه، ونام.
 When he woke, a stranger was standing over him. | فاستيقظ، فإذا رجل قائم عنده.
 And the sword was in the stranger's hand. | والسيف مسلول في يده.
 
@@ -278,7 +281,7 @@ God had kept him safe. And he left his attacker safe. | أمّنه الله، ف
 
 @pic The shade of the tree grows until it covers the whole valley, then becomes the night over the city.
 A believer is called by a word from the same root. | واسم المؤمن من الجذر نفسه.
-He is the one, the Prophet said, | قال النبي ﷺ:
+The Prophet said he is the one | قال النبي ﷺ:
 whom people trust with their lives and their money. | والمؤمن من أمنه الناس على دمائهم وأموالهم.
 
 @pic The wet street again. Two lines of wet footprints. One of them turns off and crosses to the other pavement.
@@ -287,23 +290,24 @@ And if the steps behind someone are yours, | وإن كانت الخطوات خل
 cross the road. | فاعبر إلى الرصيف الآخر.
 
 === names-aziz | Al-Aziz, the Almighty | The Names | names
+src Qur'an 63:8: the man's own sentence, and the answer
 src Qur'an 35:10: all might belongs to God
-src Qur'an 63:8: the man's sentence, and the answer
-src Sahih al-Bukhari 4900 to 4904: Zayd ibn Arqam hears it, is called a liar, stays at home, and God confirms him
+src Sahih al-Bukhari 4900 to 4904: Zayd ibn Arqam hears it, the man swears, the boy is not believed and stays at home, and God confirms him
 src Tafsir Ibn Kathir on 63:8: Zayd was a young boy then, and the man was a chief of his people
 src Tafsir al-Muyassar on 59:23: the One nobody can overpower
+flag In the hadith, even the Prophet first accepts the man's oath and not the boy's word, until the verses come. The film only says: the man was believed, the boy was not.
 cover Nobody believed the boy
 cap You told the truth, and they believed him, because he is important.
 cap It happened to a boy who travelled with the Prophet.
 cap Who believed you when nobody else did?
 tags Islam Truth Teens NamesOfAllah Courage
 page /teens
-@pic A school corridor. A row of empty plastic chairs outside a closed office door. Through the frosted glass, a tall adult shape laughs and shakes someone's hand. On the last chair: your school bag.
+@pic A school corridor. A row of empty plastic chairs outside a closed office door. Through the frosted glass, a tall adult shape laughs and shakes someone's hand. On the last chair: a wet jacket, still dripping.
 You told the truth. They called you a liar. | قلت الحقيقة، فقالوا: كذّاب.
 Because he is important. And you are fifteen. | لأنه شخص مهمّ، وأنت في الخامسة عشرة.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera goes through the keyhole of the office door, and behind it there is no office, only the night city. Its windows light up and write the Name.
-@say ٱلْعَزِيزُ | the Almighty, whom nobody can overpower
+@say الْعَزِيزُ | the Almighty, whom nobody can overpower
 
 @pic One window becomes a camp fire beside a desert road. Around it, saddles and water skins, and one rich embroidered cloak thrown over a saddle. Label: Zayd ibn Arqam, a boy.
 A boy was on a journey with the Prophet, peace be upon him. | كان غلام في سفر مع النبي ﷺ.
@@ -313,67 +317,65 @@ By the mighty, he meant himself. | وكان يقصد بالأعزّ نفسه.
 
 @pic The fire is stamped out. Smoke. When it clears, a small house with its door shut, and a boy's sandals left outside it.
 The boy told. The man swore he never said it. | فأخبر الغلام بما سمع، فحلف الرجل أنه ما قاله.
-People believed the man. | فصدّقوا الرجل.
-And the boy stayed in the house. | وجلس الغلام في بيته.
+The man was believed. The boy was not. | فصُدّق الرجل، وكُذّب الغلام.
+He stayed in the house. | فجلس في بيته.
 Nothing, he said later, had ever hurt him so much. | وقال بعدها: أصابني همّ لم يصبني مثله قطّ.
 
 @pic A sheet of parchment on a wooden stand. Black ink runs across it, line after line, and a wind from the open door lifts its corner.
-Then a chapter of the Qur'an came down. | ثم نزلت سورة من القرآن.
-It repeated the man's sentence, word for word. | وفيها جملة الرجل بنصّها.
-And it answered: might belongs to God, | وفيها الجواب: ولله العزّة
-and to His Messenger, and to the believers. | ولرسوله وللمؤمنين.
+Then a chapter of the Qur'an came down. | ثم نزلت سورة من القرآن،
+And in it was the man's sentence, word for word. | وفيها جملة الرجل بنصّها.
+@verse 63:8
 
 @pic The door of the small house stands open. The sandals are gone from the step. Fresh small footprints lead away.
 The Prophet sent for the boy, read it to him, and said: | فأرسل النبي ﷺ إلى الغلام، فقرأها عليه وقال:
 God has confirmed that you told the truth. | إن الله قد صدّقك.
 
-@pic The footprints lead back into the school corridor. The bag is gone from the chair. The loud laugh behind the glass goes on, small now, at the far end.
+@pic The footprints lead back into the school corridor. The jacket is gone from the chair. The loud laugh behind the glass goes on, small now, at the far end.
 Say what you saw, even if your voice shakes. | قل ما رأيت، ولو ارتجف صوتك.
 The loudest man in the room is not the mighty one. | فليس الأعلى صوتًا هو العزيز.
 
 === names-khaliq | Al-Khaliq, the Creator | The Names | names
 src Qur'an 59:24: the Creator
-src Tafsir al-Baghawi and Ibn Kathir on 59:24: the Name means that He measures and decides a thing, and then it is brought into being
-src Sunan Abi Dawud 4700 (graded sound): Ubadah to his son: what reached you was never going to miss you; the pen was told to write the measures of everything
-src Sahih Muslim 2653: God wrote the measures of all creation fifty thousand years before He created the heavens and the earth
-src Qur'an 23:115: did you think that We created you for nothing
+src Tafsir al-Baghawi on 59:24 and Lisan al-Arab, root kh l q: to create is first to measure and decide, then to bring into being
+src Musnad Ahmad 22705 (graded good): Ubadah is dying, his son asks for his best advice, "sit me up", what missed you was never going to reach you
+src Sunan Abi Dawud 4700 (graded sound): the same words of Ubadah to his son, which he had learned from the Prophet
+src Sahih Muslim 2653: God wrote the measures of all creatures fifty thousand years before He created the heavens and the earth
+src Qur'an 23:115: did you think that We created you for nothing. In the Qur'an it is a question to people who thought there is no return to God; the film recites the whole verse
 cover They never planned you
 cap "You were an accident." Everybody at the table laughed.
-cap Another father once told his son something very different.
+cap Another father, on his last day, told his son something very different.
 cap Who needs to hear this tonight?
 tags Islam Creator NamesOfAllah Family SelfWorth
 page /allah
 @pic A dinner table from right above: four plates, and one of them pushed away with the food still on it. In the spoon beside it hang the lamp and four chairs, upside down and very small.
-"You were an accident," they said at dinner. | قالوا على العشاء: أنت جئت بالغلط.
+"You were an accident," they said at dinner. | قالوا على العشاء: لقد جئت بالخطأ.
 Everybody laughed. You laughed too. | ضحك الجميع، وضحكت معهم.
 Then you went to your room. | ثم ذهبت إلى غرفتك.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera falls into the spoon. In its curve hangs a whole city at night, upside down. It turns the right way up, and its windows light up and write the Name.
-@say ٱلْخَالِقُ | the Creator, who measures a thing, then makes it be
+@say الْخَالِقُ | the Creator, who measures a thing, then makes it be
 
 @pic Through one of the windows, past a plant on the sill, into a leaf: veins, smaller veins, a drop of water that fits its channel exactly.
-An accident is a thing that nobody decided. | الغلطة شيء لم يقرّره أحد.
+An accident is a thing that nobody decided. | الخطأ شيء لم يقرّره أحد.
 But in Arabic, to create also means to measure. | لكن الخلق في العربية يعني التقدير أيضًا.
 First He decides. Then it is there. | يقدّر الشيء، ثم يوجده.
 
-@pic The vein of the leaf becomes a path at evening, leading to a small clay house. Inside, an oil lamp on the floor between two cushions, one large, one small. Label: Ubadah, to his son.
-Another father once spoke to his son. | وكلّم أب آخر ابنه ذات يوم.
-He had been a friend of the Prophet, peace be upon him. | وكان من أصحاب النبي ﷺ.
-My son, he said, | قال: يا بنيّ،
-what reached you was never going to miss you. | ما أصابك لم يكن ليخطئك.
-He had heard the Prophet say | وقد سمع النبي ﷺ يقول
-that God had the measure of everything written down. | إن الله أمر أن تُكتب مقادير كل شيء.
+@pic The vein of the leaf becomes a crack in a clay wall. A low bed, its blanket pushed back. An oil lamp on the floor, and beside it one small cushion where somebody has been sitting close. Label: Ubadah, to his son.
+Another father was dying. His son sat down with him: | وكان أب آخر على فراش الموت، فقال له ابنه:
+Father, give me your best advice. | يا أبتاه، أوصني واجتهد لي.
+Sit me up, he said. | قال: أجلسوني.
+My son, what missed you was never going to reach you. | يا بنيّ، ما أخطأك لم يكن ليصيبك،
+And what reached you was never going to miss you. | وما أصابك لم يكن ليخطئك.
 
 @pic The oil lamp goes out. Then the house, the path, the hills, the stars. Only black is left, and in it small white numbers run backwards and stop at fifty thousand.
-When? | متى؟
-Fifty thousand years | قبل أن يخلق السماوات والأرض
-before He made the heavens and the earth. | بخمسين ألف سنة.
+He had learned that from the Prophet, peace be upon him. | وقد تعلّم هذا من النبي ﷺ.
+The Prophet also said: God wrote the measure of every creature | وقال النبي ﷺ أيضًا: كتب الله مقادير الخلائق
+fifty thousand years before He made the heavens and the earth. | قبل أن يخلق السماوات والأرض بخمسين ألف سنة.
 
 @pic Out of the black, in one long fall: stars, the round earth, a city, one window. On the sill inside lies a hospital bracelet, small enough for a thumb.
 Your parents did not know that you were coming. | لم يكن أبواك يعلمان أنك قادم.
 God did. | والله كان يعلم.
-And He asks in the Qur'an: | وهو يسأل في القرآن:
-did you think We created you for nothing? | أفحسبتم أنما خلقناكم عبثًا؟
+@verse 23:115
 
 @pic The dinner table again. The other plates have been cleared. Yours is still there, and somebody has put a second plate over it to keep it warm.
 Go back and finish your dinner. | عد وأكمل عشاءك.
@@ -381,54 +383,56 @@ You surprised them, that is all. | لقد فاجأتهم، لا أكثر.
 
 === names-musawwir | Al-Musawwir, the One Who Shapes | The Names | names
 src Qur'an 59:24, and 3:6: He shapes you in the wombs as He wills
-src Qur'an 64:3: He shaped you, and made your shapes beautiful
-src Shamail Muhammadiyah 238 (chain graded sound; also Musnad Ahmad 12648): the man from the desert in the market, not handsome and much loved
-src Tafsir al-Baghawi on 59:24: He gives created things the marks that tell one from another
-cover Thirty nine deleted
-cap Forty pictures. You kept one. Then you zoomed in on your nose.
-cap The Prophet had a friend who thought nobody would want him.
-cap What would you say to a friend who hates the mirror?
-tags Islam SelfWorth NamesOfAllah Beauty Seerah
-page /good-life
-@pic A phone lies on a bathroom sink, its screen a wall of forty tiny pictures of the same empty chair. One after another they fold up and fall into a bin. One is left.
-You took forty pictures, and deleted thirty nine. | التقطت أربعين صورة، وحذفت تسعًا وثلاثين.
-In the last one, you zoomed in on your nose. | وفي الأخيرة، كبّرت الصورة عند أنفك.
+src Lisan al-Arab, root s w r, and Tafsir al-Baghawi on 59:24: He gives every thing its own shape, and marks that tell one from another
+src Sahih al-Bukhari 7314 and 5305, and Sahih Muslim 1500: the man whose son was born black, the red camels and the ash coloured one, a root pulled it; he was not allowed to deny the boy
+src Fath al-Bari on 5305: the "root" here is ancestry, compared to the root of a tree
+flag The father in this hadith is worried because his newborn son is black, and the film says so in his own words. The answer shows him he is wrong; please check that you are happy to hear that sentence.
+cover You look like nobody here
+cap Everybody in the family photo has the same hair. Except you.
+cap A father once said out loud what your aunts only whisper. The answer he got was about camels.
+cap Whose eyes did you get?
+tags Islam Family NamesOfAllah Identity Hadith
+page /family
+@pic A family lines up for a photograph, seen from behind: seven heads of straight black hair in a row, and in the middle of them one blaze of red curls. The camera flash hits.
+Everybody in the family photo has the same hair. | في صورة العائلة، للجميع الشعر نفسه.
+Except you. | إلا أنت.
+And at every wedding they ask: where did you come from? | وفي كل عرس يسألونك: من أين جئت أنت؟
 There is a Name for that moment. | لتلك اللحظة اسم.
-@pic The zoom goes on into the picture, into the grain, and the grains are windows. A whole city of them, no two alike. They light up and write the Name.
-@say ٱلْمُصَوِّرُ | the One who gives everything its own shape
+@pic In the white of the flash, small dark squares: windows, tall, round, crooked, no two alike. The white fades to night, and the windows light up and write the Name.
+@say الْمُصَوِّرُ | the One who gives everything its own shape
 
-@pic Into one dark window: only a warm red darkness and the slow beat of a heart.
-He shaped you in the dark, inside your mother, | صوّرك في ظلمة الرحم،
-the way He wanted, before anyone had an opinion. | كما شاء، قبل أن يكون لأحد فيك رأي.
+@pic One crooked window is the opening of a desert tent in the morning wind. In front of it, on a line, one very small blanket.
+A man from the desert came to the Prophet, peace be upon him. | جاء رجل من البادية إلى النبي ﷺ.
+My wife has had a boy, he said, and he is black. | فقال: إن امرأتي ولدت غلامًا أسود،
+I cannot accept that he is mine. | وإني أنكرته.
 
-@pic The red darkness becomes the red cloth of a market stall in the sun. On it: small bundles brought in from the desert, a basket of dates, and rough scales. Label: Zahir.
-There was a man from the desert | كان رجل من أهل البادية
-who sold his things in the market. | يبيع متاعه في السوق.
-He was not handsome. The story says so. | ولم يكن جميل الوجه، والقصة تقول ذلك.
-And the Prophet, peace be upon him, loved him. | وكان النبي ﷺ يحبّه.
+@pic A herd lies in the sand behind the tent. The camera walks along the backs of the camels: red brown, red brown, red brown.
+And the Prophet asked him: do you have camels? | فقال له النبي ﷺ: هل لك من إبل؟
+Yes. | قال: نعم.
+What colour are they? Red. | قال: فما ألوانها؟ قال: حُمر.
+Is there a grey one among them? | قال: هل فيها من أورق؟ أي رماديّ.
 
-@pic The stall from low down, among the baskets: only the cloth moves, the scales swing, two dates roll off the edge.
-One day, somebody hugged him from behind. | ذات يوم، احتضنه أحد من خلفه.
-Who is this? Let me go! | فقال: من هذا؟ أرسلني!
-Then he turned, saw who it was, | ثم التفت، فعرف النبي ﷺ،
-and leaned back into the hug. | فألصق ظهره بصدره.
+@pic At the end of the red row stands one young camel the colour of ash. It chews, and looks straight at us.
+There is. | قال: إن فيها لوُرقًا.
+And where did that one come from? | قال: فأنّى تُرى ذلك جاءها؟
 
-@pic The scales, close. One pan is empty and hangs high. Slowly it sinks, as if something heavy had been laid in it, down to the table.
-The Prophet joked: who will buy this servant? | فمازحه النبي ﷺ: من يشتري هذا العبد؟
-The man said: you will find me worth very little. | قال: إذًا والله تجدني كاسدًا.
-And the answer came: | فجاءه الجواب:
-but to God, you are precious. | لكنك عند الله غالٍ.
+@pic Under its feet the sand opens in a clean cut. The root of an old tree goes down and down, and far below, in the dark, it holds one ash coloured thread.
+The man said: some old root must have pulled it. | قال: يا رسول الله، عِرق نزعها.
+Then maybe, said the Prophet, an old root pulled your son. | قال النبي ﷺ: ولعلّ هذا عِرق نزعه.
+And he did not let him reject the boy. | ولم يرخّص له في الانتفاء منه.
 
-@pic The scale pan becomes the round bathroom mirror, still wet. A cloth wipes it once. In it, only the open window behind, with the morning in it.
-The Qur'an says: He shaped you, | يقول القرآن: وصوّركم
-and He made your shapes beautiful. | فأحسن صوركم.
-Thank Him tonight for the face that laughs and eats. | اشكره الليلة على الوجه الذي يضحك ويأكل.
-And keep the picture. | واحتفظ بالصورة.
+@pic The thread leads into a warm red darkness. Nothing to see. Only the slow beat of a heart.
+Before anyone had an opinion about your face: | قبل أن يكون لأحد رأي في وجهك:
+@verse 3:6
+
+@pic A staircase wall full of family photographs. We climb past them into the past, the frames get older. In the last one, brown and cracked, a woman from another century stands with her back to us. Her hair is one blaze of curls.
+Perhaps, far back, somebody you never met had your hair. | ربما كان لأحد أجدادك البعيدين شعرك هذا.
+Stand in the middle of the photo. | قف في وسط الصورة.
 
 === names-wahhab | Al-Wahhab, the One Who Gives | The Names | names
-src Qur'an 38:34 to 36 and 38:39: Solomon is tested, turns back, asks, and is given the wind
+src Qur'an 38:34 to 36: Solomon is tested, turns back, asks for forgiveness and a kingdom in one sentence, and is given the wind
 src Qur'an 3:8: grant us mercy from You, You are the Giver
-src Tafsir al-Sa'di on 3:8: His gifts are wide, and His kindness reaches everyone
+src Lisan al-Arab, root w h b, and Tafsir al-Sa'di on 3:8: gifts with nothing asked in return, again and again
 cover Do not stop at sorry
 cap You broke it. You said sorry. Would you ask for a present the same evening?
 cap A king did, in one breath.
@@ -441,27 +445,23 @@ Would you ask for a present the same evening? | فهل تطلب هديّة في 
 No. You would be very good for a month first. | لا. ستكون مؤدّبًا جدًّا شهرًا كاملًا أولًا.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera flies out through the star shaped hole. The cracks in the glass become streets, and along the streets windows light up and write the Name.
-@say ٱلْوَهَّابُ | the One who gives freely, again and again
+@say الْوَهَّابُ | the One who gives freely, again and again
 
-@pic One window opens into a high stone hall, empty. A great chair at the far end. Long curtains hang completely still.
+@pic One window opens into a high stone hall, empty, its floor shining like water. Long curtains hang completely still.
 Solomon was a prophet, and a king. | كان سليمان نبيًّا وملكًا.
 One day God tested him, and he turned back to God. | وذات يوم ابتلاه الله، فأناب إليه.
-His first words were: my Lord, forgive me. | فكان أول ما قال: ربّ اغفر لي.
-That is how it starts. | هكذا تبدأ الأمور.
+Then he prayed. One sentence. | ثم دعا بجملة واحدة.
+@verse 38:35
 
 @pic The hem of one curtain moves. Only the hem.
-But he did not stop there. | لكنه لم يتوقّف هناك.
-In the same sentence, he said: | ففي الجملة نفسها قال:
-and give me a kingdom that nobody after me will have. | وهب لي ملكًا لا ينبغي لأحد من بعدي.
-
-@pic The empty hall in one wide shot, the floor shining. A small bird crosses it from window to window.
-The same sentence! | في الجملة نفسها!
-And he did not say: because I am good now. | ولم يقل: لأني صرت صالحًا.
-He said: because You are the Giver. | بل قال: إنك أنت الوهّاب.
+Forgive me, and give me. In one breath! | اغفر لي، وهب لي. في نَفَس واحد!
+He asked for a kingdom nobody after him would have. | سأل ملكًا لا ينبغي لأحد من بعده،
+And the only reason he gave was this: | ولم يذكر إلا سببًا واحدًا:
+You are the Giver. | إنك أنت الوهّاب.
 
 @pic All the curtains lift at once. We fly out with them over a sea, sails filling below us one after another, a gentle wind drawing lines on the water.
-And God gave him the wind. | فسخّر الله له الريح.
-It blew softly, wherever he wanted to go. | تجري بأمره رخاءً حيث أراد.
+And God gave him the wind. | فسخّر الله له الريح،
+It blew softly, wherever he wanted to go. | تجري بأمره رُخاءً حيث أصاب.
 
 @pic The wind reaches the city and goes in through the star shaped hole. On the kitchen table, a sheet of paper lifts and settles.
 You may not need a kingdom. | ربما لا تحتاج إلى مملكة.
@@ -470,8 +470,8 @@ our Lord, do not let our hearts turn away, | ربّنا لا تزغ قلوبنا
 and give us mercy from You. | وهب لنا من لدنك رحمة.
 
 @pic Night. The hole is covered with a taped square of cardboard. The football stands by the back door. The kitchen lamp is still on.
-So say sorry tonight. | فاعتذر إلى ربّك الليلة.
-And then keep talking. | ثم أكمل كلامك معه.
+Say sorry. | اعتذر إلى ربّك.
+Then keep talking. | ثم لا تُنهِ الحديث.
 
 === names-fattah | Al-Fattah, the One Who Opens | The Names | names
 src Qur'an 34:26: He is the One who opens and judges, the All-Knowing
@@ -488,14 +488,14 @@ tags Islam Hope NamesOfAllah Seerah Travel
 page /muhammad
 @pic A rubber stamp falls in slow motion towards an open passport. We are lying on the page and look up at it: the raised letters, backwards, wet with red ink.
 They sent you back at the border. | أعادوك من الحدود.
-You had the ticket, the bag, a photo of the place. | كان معك التذكرة والحقيبة وصورة المكان.
-One stamp said no. | وختم واحد قال: لا.
+You had the ticket, the bag, a photo of the place. | كانت معك التذكرة والحقيبة وصورة المكان.
+One stamp said no. | لكن الختم قال: لا.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The stamp lands and everything is dark. Then, in the dark, one window, ten, a thousand light up and write the Name.
-@say ٱلْفَتَّاحُ | the One who opens, and who judges with truth
+@say الْفَتَّاحُ | the One who opens, and who judges with truth
 
 @pic One window becomes a gap between two desert hills. On the ground, hundreds of white pilgrim cloths and calm camels with garlands of rope around their necks. Far off, the houses of Makkah, very small.
-Fourteen hundred people walked with the Prophet, peace be upon him. | سار ألف وأربعمئة مع النبي ﷺ.
+Fourteen hundred people set out with the Prophet, peace be upon him. | خرج ألف وأربعمئة مع النبي ﷺ.
 They had not come to fight. | ما جاؤوا لقتال أحد.
 They only wanted to visit the House of God. | بل جاؤوا ليزوروا بيت الله.
 Close to Makkah, they were stopped. | وقريبًا من مكة، أُوقفوا.
@@ -503,7 +503,7 @@ Not this year, they were told. | وقيل لهم: ليس هذا العام.
 
 @pic A sheet of parchment, a reed pen laid across it, the ink still wet. Behind it, tents are being taken down.
 He made a peace, and they turned around. | فعقد صلحًا، ثم رجعوا.
-It felt like losing. | وبدا الأمر لهم كالخسارة.
+It felt like losing. | وأحسّوا كأنهم خسروا.
 
 @pic Night on the road home. A long line of small lamps moves away from the city. The wind lifts the sand between them.
 On the way home, at night, a chapter came down. | وفي طريق العودة، ليلًا، نزلت سورة.
@@ -511,7 +511,7 @@ It began: | وأولها:
 @verse 48:1
 
 @pic Two leaves of an old wooden gate, shut. A hair of light down the middle.
-Opening is the same word in Arabic as victory. | والفتح في العربية هو النصر أيضًا.
+Opening is the same word in Arabic as victory. | والفتح في العربية يعني النصر أيضًا.
 A friend asked: this? This is a victory? | سأله صاحبه: أوفتحٌ هو؟
 Yes, he said. | قال: نعم.
 
@@ -527,9 +527,10 @@ And leave the passport where you can find it. | واترك جواز سفرك ح�
 
 === names-alim | Al-Alim, the One Who Knows | The Names | names
 src Qur'an 6:59: not a leaf falls but He knows it
-src Sahih al-Bukhari 122: Moses and al-Khidr on the boat, the bird that dips its beak in the sea
+src Sahih al-Bukhari 122: Moses and al-Khidr on the boat, the small bird on its edge, one or two sips
+src Sahih al-Bukhari 4726: the clearest wording: my knowledge and yours, beside the knowledge of God, are what this bird took with its beak. Fath al-Bari on 122: it means how little they have; the knowledge of God never becomes less
 src Qur'an 18:65: the servant God had taught
-src Sahih al-Bukhari 1166: the prayer for guidance: You know, and I do not know
+src Sahih al-Bukhari 1166: the prayer for a decision: You know, and I do not know
 cover We do not know yet
 cap The doctor says: we do not know yet. The door closes.
 cap Then think of a small bird on the edge of a boat.
@@ -542,41 +543,42 @@ The door closes. | ويُغلق الباب.
 You have counted the tiles on the floor twice. | وقد عددت بلاط الأرض مرّتين.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera falls into the cup, through the black coffee, and comes out above the city at night. The windows of the hospital light up and write the Name.
-@say ٱلْعَلِيمُ | the One who knows everything
+@say الْعَلِيمُ | the One who knows everything
 
-@pic The dark around the windows becomes the sea. A small wooden boat, seen from high above. We come down until its edge fills the frame, and a little brown bird lands on it.
+@pic The dark around the windows becomes the sea. A small wooden boat, seen from high above. We come down until its edge fills the frame, and a little brown bird lands on it. Label: Moses and al-Khidr.
 Moses was once in a boat with a wise man. | كان موسى يومًا في سفينة مع رجل عالم.
 A small bird landed on the edge. | فجاء عصفور فوقع على حرف السفينة.
 It dipped its beak in the sea, once or twice. | فنقر في البحر نقرة أو نقرتين.
 
 @pic Very close: one drop hangs from the beak. In the drop, the boat. Behind the drop, the whole sea.
-And the wise man said: Moses, | فقال العالم: يا موسى،
-what I know and what you know, | ما نقص علمي وعلمك
-next to the knowledge of God, | من علم الله
-is what this bird took from the sea. | إلا كنقرة هذا العصفور في البحر.
+And the wise man said: | فقال الرجل العالم:
+what I know and what you know, | والله ما علمي وما علمك
+next to what God knows, | في جنب علم الله
+is what this bird took from the sea. | إلا كما أخذ هذا الطائر بمنقاره من البحر.
 
 @pic The drop falls. It lands on a leaf, in a forest, at night. The leaf breaks off and turns down through the dark, and we turn with it.
 One was a prophet. God Himself had taught the other. | أحدهما نبيّ، والآخر علّمه الله من عنده.
-And together, they had one drop. | وكلاهما معًا: قطرة.
+And together, they had one drop. | وما عندهما معًا: قطرة.
 Your doctor has a drop. You have a drop. | وعند طبيبك قطرة، وعندك قطرة.
 And the Qur'an says: not a leaf falls, but He knows it. | ويقول القرآن: وما تسقط من ورقة إلا يعلمها.
 
 @pic The leaf lands on the hospital floor, beside the chair. The cup is still there. Somebody's coat now lies over the chair.
-The Prophet, peace be upon him, taught us a prayer with these words: | وعلّمنا النبي ﷺ دعاءً فيه:
+The Prophet, peace be upon him, | وعلّمنا النبي ﷺ
+taught a prayer for people who must decide something. | دعاءً لمن أراد أن يقرّر أمرًا.
+Its words fit this chair, too: | وكلماته تصلح لهذا الكرسيّ أيضًا:
 You know, and I do not know. | تعلم ولا أعلم.
 Choose the good for me, wherever it is, | واقدر لي الخير حيث كان،
 and make me content with it. | ثم أرضني.
 
 @pic The door at the end of the corridor. A line of light appears along its edge, from the lamp in the room behind it.
-Say it here, on this chair. | قلها هنا، على هذا الكرسيّ.
 Then the door opens. | ثم يُفتح الباب.
 And nothing behind it is news to Him. | ولا شيء خلفه يخفى عليه.
 
 === names-basir | Al-Basir, the One Who Sees | The Names | names
 src Qur'an 57:4: God sees what you do
 src Qur'an 40:26 to 28: Pharaoh wants to kill Moses, and a man who hid his faith speaks
-src Qur'an 40:44 to 45: God sees His servants; and God protected him
-src Tafsir Ibn Kathir on 40:28: he hid his faith until that day
+src Qur'an 40:44 to 45: his last words to them, God sees His servants; and God protected him
+src Tafsir Ibn Kathir on 40:28: he was one of Pharaoh's own people, and he hid his faith until that day
 cover Everybody saw. Nobody spoke.
 cap They kicked his bag across the room. Everybody saw it.
 cap In the palace of Pharaoh, one man had been quiet for too long.
@@ -589,13 +591,12 @@ They kicked his bag from one wall to the other. | ركلوا حقيبته من �
 And you looked at your shoes. | وأنت نظرت إلى حذائك.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera goes into the eyelet of one of the shoes, through black, and out above the city at night. Every classroom window of every school lights up, and they write the Name.
-@say ٱلْبَصِيرُ | the One who sees everything
+@say الْبَصِيرُ | the One who sees everything
 
 @pic One window becomes a high doorway of yellow stone. Behind it, a long hall with painted pillars, rows of empty seats, and one raised seat at the end.
 In the palace of Pharaoh, a man had a secret. | في قصر فرعون، كان لرجل سرّ.
-He believed what Moses said. | كان مؤمنًا،
-And he had told no one. | يكتم إيمانه.
-He was one of Pharaoh's own family. | وكان من آل فرعون أنفسهم.
+He was one of Pharaoh's own people. | كان من آل فرعون،
+But he believed Moses, and he had told no one. | لكنه كان مؤمنًا يكتم إيمانه.
 
 @pic The hall darkens. The shadow of the raised seat grows along the floor and reaches the first row.
 Then one day the king said: let me kill Moses. | ثم قال الملك يومًا: ذروني أقتل موسى.
@@ -604,15 +605,14 @@ Would you kill a man for saying: my Lord is God? | أتقتلون رجلًا أ�
 
 @pic One seat in the rows is pushed back, with a long scrape. It stands alone in the middle of the floor.
 He argued with them. They did not listen. | جادلهم، فلم يسمعوا.
-And at the end he said: you will remember my words. | وفي النهاية قال: فستذكرون ما أقول لكم.
-I leave it all to God. | وأفوّض أمري إلى الله.
-God sees His servants. | إن الله بصير بالعباد.
+His last words to them end like this: God sees His servants. | وختم كلامه لهم بأن الله بصير بالعباد:
+@verse 40:44
 
 @pic Night in the hall. Ropes and a lamp lie ready on the floor beside the pushed back seat. The seat is empty, and the big door behind it is open.
 They made their plans against him. | مكروا به.
 And God protected him. | فوقاه الله سيّئات ما مكروا.
-The Qur'an does not tell us his name. | والقرآن لم يذكر لنا اسمه.
-It does not need to. God saw him. | ولا حاجة إلى ذلك، فالله رآه.
+The Qur'an never tells us his name. | والقرآن لم يذكر لنا اسمه.
+God saw him. That was enough. | رآه الله، وكفى.
 
 @pic The seat becomes a school chair. The ring of shoes, the bag on the floor. One pair of shoes steps out of the ring.
 Tomorrow it will happen again. | غدًا سيتكرّر الأمر.
@@ -636,17 +636,17 @@ You won in court today. | ربحت القضية اليوم.
 And you know that you lied. | وأنت تعلم أنك كذبت.
 There is a Name for that moment too. | ولتلك اللحظة أيضًا اسم.
 @pic The camera dives into the red seal, through the wax, and out above the city. The windows of the court house light up floor by floor and write the Name.
-@say ٱلْحَكَمُ | the Judge, to whom every case returns
+@say الْحَكَمُ | the Judge, to whom every case returns
 
 @pic One window becomes a small clay house with a curtain for a door. Outside in the sand, two sets of footprints stand face to face, very close.
 One day the Prophet, peace be upon him, heard shouting at his door. | سمع النبي ﷺ يومًا خصومة عند بابه.
-People were fighting over who was right. | كان الخصوم يختلفون لمن الحقّ.
-He came out and said: I am only a human being. | فخرج إليهم فقال: إنما أنا بشر.
+People were fighting over who was right. | كانوا يختصمون: لمن الحقّ؟
+He came out and said: I am only a human being. | فخرج إليهم وقال: إنما أنا بشر.
 Maybe one of you speaks better than the other, | فلعلّ بعضكم أن يكون أبلغ من بعض،
 and I believe him, and I rule for him. | فأحسب أنه صدق، فأقضي له بذلك.
 
 @pic A coin purse drops into the sand between the footprints. Its cord comes loose. Inside, no coins: one red coal, smoking.
-But if I give him what belongs to someone else, | فمن قضيت له بحقّ غيره،
+But if I give him what belongs to someone else, | فمن قضيت له بحقّ مسلم،
 it is only a piece of fire. | فإنما هي قطعة من النار.
 Let him take it, or let him leave it. | فليأخذها أو فليتركها.
 
@@ -671,6 +671,7 @@ src Qur'an 67:14: does He who created not know, and He is the Gentle, the All-Aw
 src Tafsir al-Sa'di on 67:14: He knows what is hidden in hearts, and every secret
 src Sahih al-Bukhari 3007 and 4274: the woman, the letter in her braid, Hatib's reason: he has told you the truth
 src Qur'an 60:1: I know best what you hide and what you show; and that it was wrong
+flag In the hadith the riders first threaten to search the woman's clothes, and Umar asks to have the writer killed; the Prophet refuses. The film leaves both out.
 cover The letter in her hair
 cap You typed the truth, deleted it, and wrote: all good here.
 cap Three riders were once sent after a letter nobody could see.
@@ -682,82 +683,83 @@ You wrote the whole truth. Then you deleted it. | كتبت الحقيقة كله
 And you sent: all good here. | وأرسلت: كل شيء بخير.
 There is a Name for that moment. | لتلك اللحظة اسم.
 @pic The camera goes into the blinking cursor. It is a lit window in a dark tower. Others light up around it and write the Name.
-@say ٱلْخَبِيرُ | the One who knows what is hidden inside
+@say الْخَبِيرُ | the One who knows what is hidden inside
 
 @pic The window becomes the small curtain of a riding seat on a camel's back, swaying through a green valley. Behind it, dust: three horses at full speed, seen from very far.
 A woman was riding to Makkah with a secret letter. | كانت امرأة في طريقها إلى مكة، ومعها رسالة سرّية.
 Three riders caught up with her. | فلحق بها ثلاثة فرسان.
-I have no letter, she said. | قالت: ما معي كتاب.
+I have no letter, she said. | قالت: ما معي من كتاب.
 But the Prophet, peace be upon him, had told them she did. | لكن النبي ﷺ كان قد أخبرهم أنه معها.
 And she took it out of her braid. | فأخرجته من ضفيرتها.
 
 @pic The letter, folded small as a fingernail, opens fold by fold until it fills the frame. Label: from Hatib, to the people of Makkah.
-It told the enemy some of his plans. | وفيها بعض خبر النبي ﷺ لأعدائه.
+It told the enemy some of his plans. | وفيها إخبار لأعدائه ببعض أمره.
 And one of his own men had written it. | وكاتبها رجل من أصحابه.
 Everyone could see what he had done. | وقد رأى الجميع ما فعل.
 The Prophet asked him: what is this? | فسأله النبي ﷺ: ما هذا؟
 
 @pic We go through the paper. Behind the writing, faint as a watermark: one small house in Makkah, its door, no guard in front of it.
-My family is still there, he said, with nobody to protect them. | قال: إن أهلي هناك، وليس لهم من يحميهم.
-I did not stop believing. | وما فعلت ذلك كفرًا.
-And the Prophet said: he has told you the truth. | فقال النبي ﷺ: إنه قد صدقكم.
+My family is still there, he said, with nobody to protect them. | فقال إن أهله هناك، وليس لهم من يحميهم. وقال:
+I have not left my faith. | وما فعلت كفرًا ولا ارتدادًا.
+And the Prophet said: he has told you the truth. | فقال النبي ﷺ: لقد صدقكم.
 
 @pic The letter folds itself up again, with the small house inside it.
 What he did was wrong, and the Qur'an said so. | كان ما فعله خطأ، والقرآن قال ذلك.
 But two things were hidden that day: | لكن شيئين كانا مخفيّين ذلك اليوم:
 a letter in her hair, and a fear in his heart. | رسالة في شعرها، وخوف في قلبه.
-God knew both. | والله يعلمهما معًا.
+God knew both. | والله كان يعلمهما معًا.
+@verse 67:14
 
 @pic Back in the dark room. The empty message box, the cursor blinking. The phone is laid face down, and beside it, two open hands of an unnamed person.
 Put the phone down, | ضع الهاتف جانبًا،
 and tell Him the first version. | وقل له النسخة الأولى.
 The one you deleted. | تلك التي حذفتها.
 
-=== names-halim | Al-Halim, the Patient with You | The Names | names
-src Qur'an 3:155: those who turned back that day; God has pardoned them, God is Forgiving, Forbearing
-src Qur'an 3:153: you climbed and looked at no one, while the Messenger called you from behind
-src Qur'an 3:159: pardon them, ask forgiveness for them, and consult them
-src Sahih al-Bukhari 3039 and 4043: Uhud: some left their place, the battle turned, seventy were killed
-src Tafsir al-Sa'di on 3:155: He does not hurry to punish the one who disobeys; He gives him time and calls him back
-src Qur'an 35:45: if He punished people for all they did, no creature would be left on the earth
-cover You lost the match
-cap Last minute. You left your place. Goal.
-cap Some of the best people who ever lived left their place too.
-cap Who gave you a second chance?
-tags Islam Football NamesOfAllah Forgiveness Uhud
+=== names-halim | Al-Halim, the One Who Gives You Time | The Names | names
+src Lisan al-Arab, root h l m: the One whom the disobedience of people does not hurry, nor anger against them; He has set a measure for everything
+src Tafsir al-Sa'di on 3:155: He does not rush to punish the one who disobeys; He gives him time and calls him back
+src Sahih al-Bukhari 2937 and 6397: Tufayl asks him to pray against his tribe; people say, Daws is finished; God, guide Daws and bring them
+src al-Adab al-Mufrad 611: he turned to the direction of prayer and raised his hands
+src Fath al-Bari on 4392: the prayer came true, their chief came with seventy five men; Sahih al-Bukhari 113 and Fath al-Bari: Abu Hurayrah, who was of Daws and tells this story, narrated the most
+src Qur'an 35:45: if He punished people for all they did, He would leave no creature on the earth; but He gives them time
+cover And nothing fell on you
+cap You did it again. The thing you swore was over.
+cap A man once asked for his whole tribe to be punished. The Prophet raised his hands.
+cap Who gave you more time than you deserved?
+tags Islam Forgiveness NamesOfAllah SecondChance Hadith
 page /companions
-@pic A goal net at night, seen from inside, bulging towards us with the ball in it. Beyond the net, far too far away, one empty patch of grass where a player should be.
-Last minute. You left your place. Goal. | الدقيقة الأخيرة. تركت مكانك. هدف.
-Your team lost because of you. | خسر فريقك بسببك.
-Now you sit and wait for the shouting. | والآن تجلس وتنتظر الصراخ.
+@pic From the kitchen floor we look straight up: a heavy glass lamp hangs over us on one thin wire and turns a little, left, right. At the edge of the picture a kettle begins to steam.
+You did it again. The thing you swore was over. | فعلتها مرّة أخرى، وكنت قد أقسمت أنها انتهت.
+You wait for something to fall on you. | تنتظر أن يسقط عليك شيء.
+The kettle boils. The bus comes. Nothing falls. | يغلي إبريق الشاي، وتأتي الحافلة، ولا يسقط شيء.
 There is a Name for that moment. | لتلك اللحظة اسم.
-@pic The camera goes through a hole of the net. Every other hole is a window. They light up over the whole dark city and write the Name.
-@say ٱلْحَلِيمُ | the One who sees it, and does not rush to punish
+@pic The steam covers the lamp and clears. Behind it is the city, before dawn. Kitchen after kitchen lights up, until the windows write the Name.
+@say الْحَلِيمُ | the One who sees it, and does not rush to punish
 
-@pic The windows go out, and only the outline of a mountain stays. Morning. A low hill in front of it, bows left lying in the stones. Label: Uhud.
-The friends of the Prophet, peace be upon him, | كان أصحاب النبي ﷺ
-were winning a battle. | ينتصرون في معركة.
-Then some of them left their place. | ثم ترك بعضهم أماكنهم.
-And everything turned. | فانقلب كل شيء.
+@pic One window becomes a gap in black mountains, far in the south of Arabia. A village of stone houses, thin smoke, every door shut. Label: the tribe of Daws.
+A man came to the Prophet, peace be upon him, | جاء رجل إلى النبي ﷺ
+and asked for his own people to be punished. | يسأله أن يدعو على قومه.
+They will not listen, he said. They refuse. Pray against them. | قال: إن دوسًا قد عصت وأبت، فادعُ الله عليها.
 
-@pic Hundreds of footprints run up the mountain path, all pointing one way, away from us. Dropped shields. The echo of a call comes from below. No one is in the frame.
-Men ran up the mountain and did not look back. | صعدوا الجبل هاربين، لا يلتفتون إلى أحد.
-Behind them, he was calling. | والرسول ﷺ يدعوهم من خلفهم.
-Seventy of their friends died that day. | وقُتل منهم في ذلك اليوم سبعون.
+@pic A courtyard of palm trunks, empty, a reed mat on the sand. The wind drops. A palm leaf stops in the middle of its swing.
+The Prophet turned to pray, and raised his hands. | فاستقبل النبي ﷺ القبلة، ورفع يديه.
+People said: that tribe is finished. | فقال الناس: هلكت دوس.
 
-@pic Rain starts on the mountain path. The footprints fill with water, one after another, and slowly go smooth.
-So what did God say about the ones who ran? | فماذا قال الله عن الذين هربوا؟
-God has already pardoned them. | ولقد عفا الله عنهم.
-God is Forgiving, and He gives people time. | إن الله غفور حليم.
+@pic The village again. The shadow of a cloud comes over the ridge and covers one roof after another. Then the first drops fall, and it is only rain, soft, on dry fields.
+And he said: God, guide them. | فقال: اللهم اهدِ دوسًا،
+And bring them here. | وائتِ بهم.
 
-@pic A low table in a simple room, a ring of cushions around it, and a space left open in the ring.
-And He told the Prophet: pardon them, | وقال لنبيّه: فاعف عنهم،
-ask Me to forgive them, | واستغفر لهم،
-and ask them what they think. | وشاورهم في الأمر.
-What they think! | يشاورهم هم!
-The very men who had run. | وهم الذين هربوا.
+@pic The shut doors open, one after another. A line of footprints leaves each one, and the lines meet on one road to the north. Label: Abu Hurayrah, of the tribe of Daws.
+And they came. | فجاؤوا.
+One man from that tribe has passed on to us | ومن تلك القبيلة رجل
+more of the Prophet's words than anyone else. | روى لنا من كلام النبي ﷺ أكثر من أيّ أحد.
+This story is one of them. | وهذه القصة ممّا رواه.
 
-@pic The ring of cushions becomes the benches of a changing room, muddy boots in a row, one pair apart in the corner. A hand sets a bottle of water down beside that pair.
-Stand up, and tell your team you are sorry. | قم واعتذر إلى فريقك.
-And next week, when somebody else loses the ball, | وفي الأسبوع القادم، حين يضيّع غيرك الكرة،
-be the one who does not shout. | كن أنت الذي لا يصرخ.
+@pic The road from higher and higher, until it is a thread on the round earth turning in the dark, every coast dotted with small lamps.
+The Qur'an says: if God punished people for all they did, | يقول القرآن: ولو يؤاخذ الله الناس بما كسبوا،
+no creature would be left on the earth. | ما ترك على ظهرها من دابّة.
+But He gives them time. | ولكن يؤخّرهم إلى أجل مسمّى.
+
+@pic The kitchen. The glass lamp hangs still. Morning comes in through the window and reaches the table, where a full cup is standing.
+He saw it. And He gave you a morning. | لقد رآك، ثم أعطاك صباحًا جديدًا.
+Use it to come back. | فارجع إليه فيه.

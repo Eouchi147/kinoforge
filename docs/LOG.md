@@ -2,6 +2,11 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 25 Dec 2026
+- **Noor, second reading of the 399 new scripts done** (01:05 UTC): 19 independent readers opened every source again, each repaired its own file; about 60 films rewritten or partly rebuilt, over 100 errors of fact corrected, points the owner must weigh are `flag` lines. One film replaced (thread-fihri is now Karimah of Makkah), world-jerusalem has a new story. Nothing recorded from them before the owner reads them. US$0.
+- Noor, first pictures for four approved looks, stills only: One Line 17 scenes (`social/noor-3d/line_*`), The Thread 15 films, Show Me How 9 films, Say This all 29 (`social/noor-window/films.py`); builders' rules in `social/noor-films/BUILD.md`; one lane for the 2D engines, `noor-draw.yml` (not run yet). US$0.
+- Noor voices, night of 25 Dec: 600 free takes, run 51690583054, success. US$0.
+
 ## 24 Dec 2026
 - Noor films, 23:42 UTC: The Cave, second pass after looking at all 123 shots: footprints without a hard edge in the sand, the cloth lifted by corners that leave the picture, bread on a cloth on the ground, the moon clear of the verse, five shots reframed so the words stand on nothing, and a soft shade behind words on bright pictures (`long/finish.py`). Eleven of sixty pieces filmed again; `noor-long.yml` can now take pieces from several earlier runs. All nineteen looks are approved (One Line, Small World and What Would You Do on 24 Dec). Second reading of the 399 new scripts starts (`scripts/src/REVIEW.md`). US$0.
 - **Noor, first versions of the 399 scripts that were left** (439 of 439, 20 series; `social/noor-films/scripts/src/*.txt`), written in parallel by 21 writers from one brief (`BRIEF.md`, `LOOKS.md`), each source opened with the new `source.py` (hadith books with the scholars' grades, the Qur'an, the old commentaries, and a check of the house rules). Each script now also carries its pictures, cover words, caption, tags and the page of noorcodex.com it leads to. Second reading against the sources is under way; nothing is recorded or published from them before Sam has read them. Cost 0.

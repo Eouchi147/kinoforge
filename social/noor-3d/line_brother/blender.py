@@ -1,0 +1,34 @@
+"""One Line, "None of you believes until" (Sahih al-Bukhari 13): two glasses, one full of green mint syrup, one empty, and a strip of white cotton from one to the other. The green climbs through the cloth and runs over, until both glasses stand at the same line."""
+import os, sys, math
+import numpy as np
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, '..', 'line')); from things import *
+W = when.film(H, 'line-brother', lead=.6, wait={2: .8, 4: .8}, ink=1, logo=1290, src=3); DURATION = W.dur
+SETTINGS = {'samples': 60, 'max_bounces': 10, 'look': 'AgX - Medium High Contrast', 'exposure': .15}
+R, HG, TH, ZB, DX = .034, .104, .0021, .012, .058; FULL = .086; EQ = (FULL + .0) / 2 + .0065; RUN = 2.1; SAME = W.b(2) + .5
+def levels(t): k = 0 if t < RUN else (1 - math.exp(-3.4 * min(1, (t - RUN) / (SAME - RUN)))) / (1 - math.exp(-3.4)); return mix(FULL, EQ, k), mix(ZB + .0004, EQ, k)
+def ribbon():
+    """the middle line of the cloth: from the bottom of the full glass, over both rims, into the empty one"""
+    from scipy.interpolate import CubicSpline
+    Q = np.array([(-DX + .004, .017), (-DX + .010, .040), (-DX + .021, .078), (-DX + .0300, .1010), (-DX + .0375, .1075), (-.008, .1000), (.006, .0995), (DX - .0375, .1075), (DX - .0300, .1010), (DX - .019, .075), (DX - .010, .045), (DX - .006, .0275)]); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]; f = CubicSpline(s, Q); q = f(np.linspace(0, s[-1], 260)); return q
+def build(bpy, ctx):
+    K = Kit(bpy); S = dict(K=K); K.world('#dfe8f0', .95); K.box('table', (2.4, 1.7, .05), tile(K, 'cloth', 'rough_linen', .42, '#f7f0e2', rough=.95, bump=1.), .012, loc=(0, -.30, -.025)); wl = tile(K, 'wall', 'white_plaster_02', 1.6, '#dfe6e6', rough=.95)
+    bay(K, 1.25, (-.70, .52), (-.02, 1.5), [(0, '#fff3dc'), (.4, '#e4eef2'), (1, '#a9cbe0')], 1.7, (3, 3), wl, '#cfd6d2', .042, glow=(16., '#f2f6ff'))
+    window(K, (0, -.02, .05), (.62, -.42, .52), (.40, .50), (2, 3), 5.0, '#fff0d0', .008, 2.2, .026); S['win'] = np.array((0, -.02, .05)) + np.array(mathutils.Vector((.62, -.42, .52)).normalized()) * 2.2
+    g = clear(K, 'glass', '#ffffff', 1.47); rd = clear(K, 'mint', '#86c98a', 1.34, shade=.95); S['L'] = []; A = 96
+    for x in (-DX, DX):
+        K.lathe('glass', [(0, 0), (R - .004, 0), (R - .001, .0015), (R, .005), (R, HG - .0008), (R - .0005, HG), (R - TH + .0005, HG), (R - TH, HG - .0008), (R - TH, ZB + .005), (R - TH - .004, ZB), (0, ZB)], g, 144, loc=(x, 0, 0))
+        ri = R - TH + .0002; a = np.linspace(0, 2 * math.pi, A, endpoint=False); pr = [(0, 1.), (ri * .6, 1.), (ri * .93, 1.), (ri, 1.), (ri, .5), (ri, .08), (ri - .004, 0), (0, 0)]; v = np.array([(r * math.cos(q), r * math.sin(q), z) for r, z in pr for q in a]); f = [(i * A + j, i * A + A + j, i * A + A + (j + 1) % A, i * A + (j + 1) % A) for i in range(len(pr) - 1) for j in range(A)]; S['L'].append((K.mesh('drink', v, f, rd, loc=(x, 0, 0)), v.copy()))
+    q = ribbon(); n = len(q); m = 22; T = np.gradient(q, axis=0); T /= np.linalg.norm(T, axis=1)[:, None]; N = np.stack([-T[:, 1], T[:, 0]], -1); y = np.linspace(-.0135, .0135, m); s = np.linspace(0, 1, n); V = np.zeros((n, m, 3)); fold = .0016 * np.sin(y / .0135 * 3.2)[None] * (1 + .6 * np.sin(7 * s))[:, None] + .0008 * np.sin(y / .0135 * 7 + 1)[None]; V[..., 0] = q[:, :1] + N[:, :1] * fold; V[..., 2] = q[:, 1:] + N[:, 1:] * fold; V[..., 1] = y[None] * (1 - .16 * np.sin(math.pi * s) ** 2)[:, None] + (.004 * np.sin(5 * s))[:, None]
+    def cot(nl, l, p):
+        a_ = nl.new('ShaderNodeAttribute'); a_.attribute_name = 'wet'; x = nl.new('ShaderNodeValToRGB'); l.new(a_.outputs['Fac'], x.inputs[0]); e = x.color_ramp.elements; e[0].position, e[0].color = .0, lin('#fbf7ee'); e[1].position, e[1].color = 1., lin('#14853c'); e.new(.12).color = lin('#d5ecd2'); e.new(.4).color = lin('#4db868'); l.new(x.outputs[0], p.inputs['Base Color']); r = nl.new('ShaderNodeMapRange'); r.inputs[3].default_value = .95; r.inputs[4].default_value = .30; l.new(a_.outputs['Fac'], r.inputs[0]); l.new(r.outputs[0], p.inputs['Roughness'])
+        c = nl.new('ShaderNodeTexCoord'); w1, w2 = nl.new('ShaderNodeTexWave'), nl.new('ShaderNodeTexWave'); w1.bands_direction = 'Y'; w2.bands_direction = 'Z'; [setattr(w.inputs['Scale'], 'default_value', 420.) for w in (w1, w2)]; [l.new(c.outputs['Object'], w.inputs[0]) for w in (w1, w2)]; ad = nl.new('ShaderNodeMath'); l.new(w1.outputs[1], ad.inputs[0]); l.new(w2.outputs[1], ad.inputs[1]); b = nl.new('ShaderNodeBump'); b.inputs['Strength'].default_value = .5; b.inputs['Distance'].default_value = .0004; l.new(ad.outputs[0], b.inputs['Height']); l.new(b.outputs[0], p.inputs['Normal'])
+    o = S['rb'] = K.grid('cotton', V[..., 0], V[..., 1], V[..., 2], K.mat('cotton', '#ffffff', .95, tex=cot, Subsurface_Weight=.25, Subsurface_Radius=(.004, .002, .002), Subsurface_Scale=.5)); t_ = o.modifiers.new('s', 'SOLIDIFY'); t_.thickness = .0011; t_.offset = 0; o.data.attributes.new('wet', 'FLOAT', 'POINT'); S['s'] = np.repeat(s[:, None], m, 1); S['jag'] = .035 * np.sin(y / .0135 * 2.6 + 1)[None] + .015 * np.sin(y / .0135 * 9)[None]; S['end'] = V[-1].mean(0)
+    dr = K.lathe('drop', [(0, -.0030), (.0021, -.0022), (.0028, 0), (.0020, .0022), (.0008, .0046), (0, .0060)], rd, 28); dr.hide_render = True; S['dr'] = [K.add('drop', dr.data) for _ in range(3)]; S['motes'] = motes(K, ((-.25, -.2, .02), (.25, .3, .35)), 30, .00035); S['cam'] = K.cam(55, 4.); return S
+CAM = [(0, (-.055, -.36, .135), (-.022, 0, .066), 52, 4.), (RUN, (-.01, -.38, .130), (-.002, 0, .064), 50, 4.), (SAME, (.02, -.40, .105), (0, 0, .056), 50, 4.5), (W.a(4), (.0, -.42, .092), (0, 0, .054), 50, 4.5), (DURATION, (-.015, -.46, .10), (0, 0, .052), 50, 4.5)]
+def frame(bpy, ctx, S, i, t):
+    K = S['K']; la, lb = levels(t); fr = mix(.30, 1.12, min(1, max(0, (t + .25) / (RUN + .1))) ** .8); d = np.clip((fr - S['s'] + S['jag']) / .09, 0, 1); q = S['rb'].data; q.attributes['wet'].data.foreach_set('value', d.astype(np.float32).reshape(-1)); q.update()
+    for (o, v), z, k in zip(S['L'], (la, lb), (0, 1)):
+        w = v.copy(); top = v[:, 2] > .99; rip = .0006 * math.exp(-max(0, (t - SAME)) / .8) * (t > RUN) * k; r = np.hypot(v[:, 0], v[:, 1]); w[:, 2] = ZB + .0002 + (z - ZB) * v[:, 2] + top * (rip * np.cos(r * 240 - 22 * t)); setv(o.data, w); o.hide_render = bool(z < ZB + .0008)
+    for j, o in enumerate(S['dr']):  # drops from the end of the cloth, until the drink has reached it
+        per = .42; u = (t - RUN + j * per / 3 * 1.) % per; z = S['end'][2] - .003 - 4.9 * .35 * u * u * 1.; o.hide_render = bool(t < RUN + .1 * j or lb > S['end'][2] - .004 or z < lb); o.location = (S['end'][0], S['end'][1], z)
+    k = min(1, t / W.end); tg = np.array((mix(-.16, .14, k), -.02, .05)); K.day.rotation_euler = mathutils.Vector(tg - S['win']).to_track_quat('-Z', 'Y').to_euler(); S['motes'](t); shoot(S, CAM, t, -.21, focus=(0, -.012, .07))

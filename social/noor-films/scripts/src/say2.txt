@@ -1,21 +1,19 @@
 === say-allah | How to say Allah | Say It Right | say
-src Qur'an 20:9 to 14: Moses sees a fire, goes to bring some to his family, is called by name, and is told: I am Allah
-src Genesis 1:1 in the Arabic Bible: "In the beginning God created", and the word for God is the same name
-src Ibn al-Jazari (died 1429), an-Nashr: all reciters agree that the L of this name is heavy after an a or u sound, and light after an i sound
-cover Open an Arabic Bible
-cap This name is on the first page of the Arabic Bible.
-cap And its most important letter changes its weight.
+src Sahih Muslim 148: the Hour will not come upon anyone who says "Allah, Allah"; it will not come until nobody on earth says it
+src Ibn al-Jazari (died 1429), an-Nashr, on the heavy and the light L: all reciters agree that the L of this name is heavy after an a or u sound and light after an i sound; apart from what is passed on from Warsh, it is heavy in no other word
+cover One day nobody will say it
+cap One day, nobody on earth will say this word.
+cap Until then, its most important letter is worth getting right.
 cap Who taught you to say it?
-tags Islam Allah Arabic LearnArabic Moses
+tags Islam Allah Arabic LearnArabic Quran
 page /allah
-@pic a thick old book with a plain brown cover on a wooden table; a hand opens it at page one, and four dark wooden letter beads roll off the paper and stop in a row: the word Allah in Arabic
-Open a Bible in Arabic. Read the first line. | افتح الكتاب المقدّس بالعربية، واقرأ أول سطر.
-"In the beginning, God created." | «في البدء خلق الله».
-And the word for God there is this one. | واسم الله المكتوب هناك هو هذا الاسم.
-@say اللهُ | God
+@pic a small clay globe turns on a wooden stand, and four dark letter beads, the word Allah in Arabic, roll round the table with it; the beads slow down, the globe slows down with them, and an unnamed hand gives the beads a gentle push
+One day, nobody on earth will say this word. | سيأتي يوم لا يقول فيه أحد على الأرض هذه الكلمة.
+@say اللهْ | God
+That day is not here yet. So let's say it well. | لم يأت ذلك اليوم بعد. فلنقلها كما ينبغي.
 
 @pic the two L beads slide together and sink into a bed of soft clay, leaving one deep, wide mark
-The L in the middle is long and heavy. | اللام في وسطه مشدّدة ومفخّمة.
+The L in the middle is long and heavy. | اللام في وسطها مشدّدة ومفخّمة.
 Say "all", and stay on the end. That is close. | قل بالإنجليزية «all» وأطل آخرها. هذا قريب منها.
 @say عَبْدُ اللهِ | the servant of God
 
@@ -25,18 +23,17 @@ But after an "ee" sound, the same L turns light. | لكنها بعد الكسر�
 Did you hear it change? Now you. | هل سمعت الفرق؟ والآن أنت.
 @pause 3
 
-@pic a desert valley of sand and small stones built on the same table; a toy tent and an unlit bundle of sticks stay behind, and a line of footprints alone goes on, to a pair of sandals left on the sand
-On a long road, Moses saw a fire far away. | في طريق طويل، رأى موسى نارًا من بعيد.
-He said to his family: wait here. | فقال لأهله: امكثوا.
-Maybe I can bring you some of it. | لعلّي آتيكم منها بقبس.
-And when he came close, he was called by name. | فلما أتاها نودي باسمه.
-And he was told who was speaking to him. | وأُخبر بمن يكلّمه.
-@verse 20:14
+@pic a long tray full of small pale L beads, all alike; one large dark one is lifted out of the row and set into a box cut to its shape
+In the Qur'an, as most people read it, | في القرآن، كما يقرؤه أكثر الناس،
+no other word has that heavy L. | لا تُفخَّم اللام في أي كلمة أخرى.
+It is kept for this name. | إنها لهذا الاسم وحده.
 
-@pic the four beads lie in the sand, still, and the wind draws one thin line around them
-God told him His own name. | لقد أخبره الله باسمه.
-Say it slowly. It deserves the time. | قله على مهل، فهو يستحقّ ذلك.
-@say اللهُ | God
+@pic the clay globe again, turning by itself; on it one tiny wooden house with its door open, and the four beads resting on the sill of its window
+The Prophet, peace be upon him, spoke of the last day. | وقال النبي ﷺ عن الساعة:
+It will not come while somebody still says: Allah, Allah. | «لا تقوم الساعة على أحد يقول: الله، الله».
+The world is still here. | والعالم ما زال هنا.
+And somebody, somewhere, is still saying it. | وفي مكان ما، ما زال هناك من يقولها.
+@say اللهْ | God
 
 === say-subhanallah | How to say SubhanAllah | Say It Right | say
 src Sahih al-Bukhari 684: whoever notices something in the prayer, let him say SubhanAllah, and people will turn to him
@@ -63,8 +60,8 @@ They reminded him who is perfect. | بل ذكّروه بمن له الكمال �
 @pic the word as five glass beads on a string; the middle one, the letter ح, is clear and hollow, and a breath of mist fills it
 In the middle there is an H with real breath in it. | في وسطها حاء فيها نفَس حقيقي.
 Breathe on your glasses, as if to clean them. | انفخ على نظارتك كأنك تنظّفها.
+Now make that breath rough, from your throat. | والآن اجعل النفَس أخشن، من وسط الحلق.
 @say حَا. سُبْحَانَ | the letter, then: far above
-Skip it, and the word loses its air. | اتركها، فتفقد الكلمة هواءها.
 @say سُبْ. حَا. نَ اللهِ. | slowly, in three parts
 Your turn. | دورك.
 @pause 3
@@ -83,6 +80,7 @@ Just keep a little breath for this. | لكن اترك لها شيئًا من ن�
 src Sahih al-Bukhari 2992: be gentle with yourselves; you are not calling someone deaf or absent; He is with you, hearing and near
 src Ibn Qudama (died 1223), al-Mughni, on the call to prayer and on the opening of the prayer: stretching the second word makes it the plural of a word for drum
 src Sahih Muslim 2137: one of the four phrases God loves most
+flag It opens with how films use these two words, someone shouting them before something terrible. Only you can say if you want that in the first line.
 cover One long letter makes it drums
 cap Two words you know from films. Somebody always shouts them.
 cap Say one letter too long, and they talk about drums.
@@ -90,18 +88,18 @@ cap Where did you hear them first?
 tags Islam AllahuAkbar Arabic LearnArabic Prayer
 page /arabic
 @pic a small toy cinema made of a matchbox, its tiny screen flickering grey; a hand folds it shut, and two rows of beads stay on the table
-Most people only know these two words from films. | أكثر الناس لا يعرفون هاتين الكلمتين إلا من الأفلام.
+Many people only know these two words from films. | كثير من الناس لا يعرفون هاتين الكلمتين إلا من الأفلام.
 Somebody shouts them, and it never ends well. | يصرخ بهما أحد، ولا تكون النهاية سعيدة.
 Now hear them from someone who says them every day. | والآن اسمعهما ممن يقولهما كل يوم.
-@say اللهُ أَكْبَرُ | God is greater
+@say اللهُ أَكْبَرْ | God is greater
 
 @pic the second word as two short wooden pegs; someone pulls the last one like dough until it is long, and it curls up into a little drum
 Now be careful at the end. It is short. | انتبه إلى آخرها. إنه قصير.
 Say it too long, and you get another word. | أطله، فتصير كلمة أخرى.
-@say أَكْبَارٌ | drums
+@say أَكْبَارْ | drums
 Drums. A scholar warned about it eight hundred years ago. | طبول. وقد حذّر من ذلك عالم قبل ثمانمئة عام.
 So keep it quick, like a knock on a door. | فاجعلها سريعة، كطرقة على باب.
-@say أَكْ. بَرُ. | quickly, in two parts
+@say أَكْ. بَرْ. | quickly, in two parts
 Now you. | والآن أنت.
 @pause 3
 
@@ -116,25 +114,22 @@ He is with you. He hears. He is near. | إنه معكم، إنه سميع قري
 Greater than what? Than everything. | أكبر من ماذا؟ من كل شيء.
 Even the thing that scares you tonight. | حتى مما يخيفك الليلة.
 And He hears you if you whisper it. | وهو يسمعك ولو همست بها.
-@say اللهُ أَكْبَرُ | God is greater
+@say اللهُ أَكْبَرْ | God is greater
 
 === say-shahada | How to say the words that make you Muslim | Say It Right | say
-src Sahih al-Bukhari 4372: a prisoner tied in the mosque is set free, goes to wash by some palm trees, comes back, and says these words
+src Sahih al-Bukhari 3522: Abu Dharr comes to Makkah alone; keep this quiet and go home, the Prophet tells him; he says it aloud before Quraysh, is beaten, and comes back the next morning to say it again
+src Sahih al-Bukhari 3861: the same story: he called it out as loud as he could in the mosque
 src Sahih al-Bukhari 8: this witness is the first of the five things Islam is built on
-cover They had already untied him
-cap For three days he was a prisoner. Then they let him go.
-cap He came back on his own, to say one sentence.
+cover He said it again
+cap They beat him for one sentence.
+cap The next morning he came back, and said it again.
 cap Would you have come back?
-tags Islam Shahada Muslim LearnArabic Freedom
+tags Islam Shahada Muslim LearnArabic Courage
 page /begin
-@pic a thick rope around a rough wooden post on a floor of small stones; the knot loosens by itself and the rope falls; a small paper label reads Thumama
-They untied him. He was free to go. | فكّوا قيده، وصار حرًّا.
-For three days he had been a prisoner in the mosque. | كان أسيرًا في المسجد ثلاثة أيام.
-He hated this city, and he hated this faith. | وكان يبغض هذه المدينة، ويبغض هذا الدين.
-
-@pic a line of footprints alone goes from the post to a few palm trees made of wire and green thread, to a bowl of water, and then turns around
-He walked to some palm trees, and washed. | فمشى إلى نخل قريب واغتسل.
-And then he came back, and said this. | ثم رجع، وقال هذا.
+@pic a traveller's stick, a small bag and a water skin lie scattered on the stones of an empty courtyard, one strap torn; the morning light moves over them, and the stick stands up again; a small paper label reads Abu Dharr
+They beat him for saying one sentence. | ضربوه لأنه قال جملة واحدة.
+The next morning he came back, and said it again. | وفي صباح الغد رجع، وقالها مرة أخرى.
+This one. | هذه الجملة:
 @say أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ | I bear witness: no god but God, and Muhammad is the messenger of God
 
 @pic the long sentence as a train of wooden beads; it uncouples in the middle into two short trains
@@ -147,19 +142,23 @@ There is a small N in there. Let it melt. | هنا نون صغيرة. دعها �
 And the second half. | والنصف الثاني.
 @say وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ | and I bear witness that Muhammad is the messenger of God
 
-@pic the two trains stand on the table in front of an empty wooden chair; nothing pushes them
+@pic the two trains stand on a table in front of an empty wooden chair; nothing pushes them
 You can try it, just to learn. | يمكنك أن تجرّبها لتتعلّم فقط.
+It becomes a promise when your heart means it. | وتصير عهدًا حين يقصدها قلبك.
 @pause 3
 
-It becomes a promise when your heart means it. | وتصير عهدًا حين يقصدها قلبك.
-Nobody can say it for you. | لا أحد يقولها عنك.
+@pic a line of footprints alone crosses a map of sand from far away to a small model of old Makkah, stops at a door, and does not turn back
+He had come to Makkah alone, | كان قد جاء إلى مكة وحده
+to find the Prophet, peace be upon him. | يبحث عن النبي ﷺ.
+Keep this quiet, the Prophet told him. Go home. | فقال له النبي ﷺ: «اكتم هذا الأمر، وارجع إلى بلدك».
+He went to the mosque instead, and shouted it. | لكنه ذهب إلى المسجد، ونادى بها بأعلى صوته.
 
-@pic the rope lies on the stones, open; behind it the door of the empty courtyard stands wide open
-And nobody can make you. | ولا أحد يجبرك عليها.
-That man said it after the rope was gone. | ذلك الرجل قالها بعد أن فُكّ الحبل.
+@pic the stick and the water skin lean together against a wall; beside them the wooden chair, still empty, its seat turned towards us
+Nobody could make him stop. | لم يستطع أحد أن يُسكته.
+And nobody can make you start. | ولا أحد يستطيع أن يُكرهك عليها.
 
 === say-ramadan | How to say Ramadan | Say It Right | say
-src Sahih Muslim 748: the Prophet named a time of the morning by the hour when the young camels feel the burning sand
+src Sahih Muslim 748: the prayer of those who keep turning to God is when the young camels feel the burning sand; said to people praying the late morning prayer
 src Lisan al-Arab, root r m d, from Ibn Durayd (died 933): the months were named after their seasons, and this one fell in the days of burning heat
 src Qur'an 2:185: the month in which the Qur'an came down; God wants ease for you, and does not want hardship for you
 cover The month named after burning sand
@@ -171,20 +170,20 @@ page /ramadan
 @pic three little camels carved in pale wood stand on a tray of orange sand; they lift one foot, then the other, then sit down
 The baby camels are burning their feet. | صغار الإبل تحترق أخفافها.
 That is how the Prophet, peace be upon him, | بهذا وصف النبي ﷺ
-once described late morning. | وقت الضحى.
+named the hour of the late morning prayer. | وقت صلاة الضحى.
 Arabic has a word for that heat. | وفي العربية كلمة لهذا الحرّ.
-@say الرَّمَضُ | the burning heat of the sand
+@say الرَّمَضْ | the burning heat of the sand
 
 @pic the hot sand slides off the tray and leaves the same letters standing, then two more beads roll in and the word becomes the name of the month
 And from that heat comes the name of a month. | ومن هذا الحرّ جاء اسم شهر.
-@say رَمَضَانُ | the month of fasting
+@say رَمَضَانْ | the month of fasting
 
 @pic one fat round bead, the letter ض, too big for its hole; steam rises from it like from a potato
-Listen to the D. It needs a full mouth. | استمع إلى الضاد. إنها تملأ الفم.
-Say it as if you had a hot potato in there. | قلها كأن في فمك حبة بطاطا ساخنة.
-@say ضَا. رَمَضَانُ. | the letter, then the month
+The D in it needs a full mouth. | الضاد فيها تملأ الفم.
+Say a D as if you had a hot potato in there. | قل «d» كأن في فمك حبة بطاطا ساخنة.
+@say ضَا. رَمَضَانْ. | the letter, then the month
 And don't rush the end. It is long. | ولا تستعجل آخرها، فهو طويل.
-@say رَ. مَ. ضَانُ. | slowly, in three parts
+@say رَ. مَ. ضَانْ. | slowly, in three parts
 @pause 3
 
 @pic a ring of twelve small wooden moons turns on the table; the marked one passes a cactus, then a bare branch with cotton snow on it
@@ -196,7 +195,7 @@ He does not want hardship for you. | ولا يريد بكم العسر».
 
 @pic a bowl of water and three dates on the cooled sand; the little camels sleep around it
 Know someone who fasts? Send them this. | هل تعرف من يصوم؟ أرسل إليه هذه.
-@say رَمَضَانُ مُبَارَكٌ | a blessed Ramadan
+@say رَمَضَانْ مُبَارَكْ | a blessed Ramadan
 
 === say-eid | How to say Eid Mubarak | Say It Right | say
 src Qur'an 5:112 to 114: the friends of Jesus ask for a table from the sky, and he prays that it be a feast for them; the only place in the Qur'an with this word
@@ -212,18 +211,18 @@ page /eid
 This word is in the Qur'an only once. | هذه الكلمة في القرآن مرة واحدة فقط.
 And the one who says it is Jesus. | والذي قالها هو عيسى عليه السلام.
 His friends wanted a table of food from the sky. | أراد الحواريون مائدة من السماء.
-So he prayed for it. Let it be for us, he said. | فدعا ربه أن تكون لهم
-@say عِيدًا | a feast
+So he prayed for it. Let it be for us, he said, | فدعا ربه أن تكون لهم
+@say عِيدْ | a feast
 
 @pic a little red first aid box and a packet of seeds stand side by side; the box is pushed off the table, the seeds stay and sprout
 Many people say "aid", like a first aid box. | كثيرون ينطقونها مثل «aid» الإنجليزية، أي الإسعاف.
 But it rhymes with "seed". | لكنها على وزن «seed»، أي البذرة.
 And it starts with a small squeeze in your throat. | وتبدأ بضغطة خفيفة في الحلق.
-@say عِي. عِيدٌ. | the letter, then: a feast
+@say عِي. عِيدْ. | the letter, then: a feast
 
 @pic three round bells and five small blocks click together into one bright garland, the whole greeting
 And this is the whole greeting. | وهذه هي التهنئة كاملة.
-@say عِيدٌ مُبَارَكٌ | a blessed feast
+@say عِيدْ مُبَارَكْ | a blessed feast
 Now you. | والآن أنت.
 @pause 3
 
@@ -235,7 +234,7 @@ greeted each other with these words. | يهنّئ بعضهم بعضًا بهذه
 @say تَقَبَّلَ اللهُ مِنَّا وَمِنْكَ | may God accept it from us, and from you
 
 @pic the long table again, full, with one empty stool at its end; the garland is hung on that stool
-On your street, somebody will eat alone that day. | في شارعك من سيأكل وحده في ذلك اليوم.
+On your street, somebody may eat alone that day. | ربما كان في شارعك من يأكل وحده في ذلك اليوم.
 Say it to them first. | فابدأ به.
 
 === say-salah | How to say Salah | Say It Right | say
@@ -243,20 +242,20 @@ src Sunan Abi Dawud 4985 and 4986: O Bilal, call us to the prayer, and give us r
 src Lisan al-Arab, root s l w: with the light S, the word means to lift a worry from someone
 cover It is not a salad
 cap Say it too lightly, and it sounds like lunch.
-cap Say it right, and it means rest.
+cap Say it right, and it is a way to rest.
 cap What do you do when you are really tired?
 tags Islam Salah Prayer Arabic LearnArabic
 page /pillars
 @pic a wooden salad bowl spins on a table and stops; inside, instead of leaves, lie the letter beads of the word for prayer
 Say it too lightly, and it sounds like salad. | قلها بخفّة زائدة، فتشبه كلمة «سلطة».
 But it is the word for prayer. | لكنها كلمة الصلاة.
-@say الصَّلَاةُ | the prayer
+@say الصَّلَاة | the prayer
 
 @pic two beads of the same shape, one of cork and one of iron; the cork floats in a bowl of water, the iron one sinks slowly to the bottom
 It begins with a heavy S. | تبدأ بصاد مفخّمة.
 Say "saw". Keep your mouth exactly like that. | قل بالإنجليزية «saw»، وأبقِ فمك كما هو.
 Now only the S. | والآن الصاد وحدها.
-@say صَ. صَلَاةٌ. | the letter, then: prayer
+@say صَ. صَلَاة. | the letter, then: prayer
 The two S sounds make two different words. | والحرفان يصنعان كلمتين مختلفتين.
 @say صَلَّى. سَلَّى. | he prayed. he lifted a worry.
 Try the heavy one. | جرّب المفخّمة.
@@ -264,7 +263,7 @@ Try the heavy one. | جرّب المفخّمة.
 
 @pic the cork bead rises out of the water and gently pushes a small grey stone off a wooden shoulder shaped like a coat hanger
 But here, the wrong word is not so wrong. | لكن الكلمة الخطأ هنا ليست بعيدة.
-For many of us, prayer is one more job on the list. | كثير منا يرى الصلاة مهمة أخرى في القائمة.
+For many of us, prayer is one more job on the list. | عند كثير منا، الصلاة مهمة أخرى في القائمة.
 First we finish it, and then we rest. | ننهيها أولًا، ثم نستريح.
 
 @pic a high flat roof of clay and straw at dawn, empty, with a pair of worn sandals and a paper label reading Bilal
@@ -275,7 +274,7 @@ call us, and give us rest with it. | «يا بلال، أقم الصلاة، أ�
 
 @pic a small prayer rug of woven thread unrolls on the floor beside a heavy school bag that has been put down
 Tired? Put the bag down. It is time. | أأنت متعب؟ ضع الحقيبة. حان الوقت.
-@say الصَّلَاةُ | the prayer
+@say الصَّلَاة | the prayer
 
 === say-astaghfirullah | How to say Astaghfirullah | Say It Right | say
 src Sahih Muslim 591: when the Prophet finished his prayer, he asked forgiveness three times; a scholar explains: you say, I ask God to forgive me
@@ -318,13 +317,13 @@ You don't have to explain. He knows which one. | لا تحتاج أن تشرح. 
 src Sahih al-Bukhari 336: a borrowed necklace is lost, there is no water, the verse of clean earth comes down, and a man says to Aisha: may God reward you with good
 src Jami at-Tirmidhi 2035: whoever is done a favour and says these words has given the best of thanks
 cover You forgot the last word
-cap Most people only say half of this thank you.
+cap Many people only say half of this thank you.
 cap The other half is the present.
 cap Who did something kind for you this week?
 tags Islam ThankYou JazakAllah Arabic LearnArabic
 page /good-life
 @pic a gift box of folded paper with a ribbon; the lid lifts, and it is empty except for a small paper question mark
-Most people say only half of this thank you. | أكثر الناس يقولون نصف هذا الشكر فقط.
+Many people say only half of this thank you. | كثير من الناس يقولون نصف هذا الشكر فقط.
 @say جَزَاكَ اللهُ | may God reward you
 Reward you with what? The box is still empty. | بماذا؟ الصندوق ما زال فارغًا.
 Here is all of it. | وهذه هي العبارة كاملة.
@@ -366,17 +365,17 @@ page /arabic
 @pic one wooden bowl held up to the light on a thin stand; a second, empty bowl beside it; rain of small glass beads falls, and fills both
 One man prayed. God answered two. | دعا رجل واحد، فاستجاب الله لاثنين.
 It happened because of a word you already know. | والسرّ في كلمة تعرفها من قبل.
-@say آمِينَ | O God, answer
+@say آمِينْ | O God, answer
 
 @pic the word as two beads: a long glass tube and a round drop; the tube is stretched, gently, between two fingers
 Open your mouth, as if for the dentist. | افتح فمك كأنك عند طبيب الأسنان.
 The first sound is long. | الصوت الأول طويل.
-@say آ. مِينَ. | slowly, in two parts
+@say آ. مِينْ. | slowly, in two parts
 
 @pic the round drop is pressed too hard and turns into a tiny caravan of wooden camels that walks off the table
 But go easy on the M. | لكن لا تضغط على الميم.
 Press it, and you get people going on a trip. | شدّدها، فتصير قومًا قاصدين مكانًا.
-@say آمِّينَ | people on their way somewhere
+@say آمِّينْ | people on their way somewhere
 Let them travel. Say it lightly. | دعهم يسافرون، وخفّفها أنت.
 @pause 3
 
@@ -385,31 +384,36 @@ Now, the man who prayed. It was Moses. | أما الذي دعا فهو موسى.
 He asked God to help them against Pharaoh. | دعا ربه على فرعون.
 And God said: the prayer of you both is answered. | فقال الله: «قد أجيبت دعوتكما».
 Both? The old scholars explain it. | دعوتكما؟ يشرح ذلك العلماء القدامى.
-His brother stood there, saying this word. | كان أخوه يقول هذه الكلمة.
+His brother was saying this word. | كان أخوه يقول هذه الكلمة.
 And whoever says it has prayed too. | ومن قالها فقد دعا معه.
 
 @pic a front door half open, a school bag and a lunch box beside it; the glass bead word hangs from the door handle like a key
 When your mother prays for you at the door, | حين تدعو لك أمك عند الباب،
 don't just wave. | لا تكتفِ بالتلويح.
-@say آمِينَ | O God, answer
+@say آمِينْ | O God, answer
 
 === say-mashallah | How to say Masha'Allah | Say It Right | say
-src Qur'an 18:32 to 42: the man with two gardens, his friend's question, and the morning after
-cover The words he never said
-cap He had two gardens and a river. He thought they would last for ever.
-cap His friend asked him one question.
+src Al-Adab al-Mufrad 783 (Ibn Abbas): a man said to the Prophet: what God wills, and what you will. He said: you have made an equal for God; what God alone wills
+src Sunan Ibn Majah 2117 (graded hasan) and Sunan an-Nasa'i 3773 (graded sahih): the same rule, do not say what God wills and what you will
+src Qur'an 18:39: why did you not say this when you walked into your garden; there it goes on: there is no power except with God
+cover He took himself out
+cap A man put God and the Prophet side by side in one sentence.
+cap The Prophet took himself out.
 cap What would you say this about today?
-tags Islam MashaAllah Quran Arabic LearnArabic
+tags Islam MashaAllah Prophet Arabic LearnArabic
 page /words
-@pic two garden plots made of moss, green thread and glass grapes, a strip of blue ribbon running between them, seen from above; a tiny gate opens by itself
-He owned two gardens, and a river between them. | كان يملك جنّتين، وبينهما نهر.
-The Qur'an tells his story. | والقرآن يحكي قصته.
-He walked in and said: this will never end. | دخلها وقال: «ما أظن أن تبيد هذه أبدًا».
-His friend had less, and he asked him: | وكان له صاحب أقل منه مالًا، فسأله:
-when you walked in, why did you not say this? | لماذا لم تقل حين دخلت:
+@pic three big toy blocks of dark wood stand in a row on a table, one word on each; a small shiny extra block is pushed in at the end, and the whole row begins to lean
+A man once told the Prophet, peace be upon him: | قال رجل للنبي ﷺ:
+it is what God wills, and what you will. | «ما شاء الله وشئت».
+Most leaders would have liked that. | كثير من القادة كان سيعجبهم هذا.
+He said: you have made an equal for God. | فقال: «جعلت لله ندًّا،
+It is what God alone wills. | ما شاء الله وحده».
+
+@pic the shiny block is lifted out and put away in a drawer; the three dark blocks stand straight again
+He took himself out of the sentence. This is what was left. | أخرج نفسه من الجملة، فبقي هذا:
 @say مَا شَاءَ اللهُ | what God has willed
 
-@pic three toy blocks of different woods come out of the garden soil, one word on each, and stand side by side
+@pic the three blocks move apart, and each one opens in its own way: the first is hollow and wide, the second long, with a little gate at its end
 Three words. | ثلاث كلمات.
 @say مَا. شَاءَ. اللهُ. | what. He willed. God.
 The first is wide open, like a child calling Mama. | الأولى مفتوحة، كطفل ينادي: ماما.
@@ -418,18 +422,16 @@ The second is long, and then it stops. | والثانية طويلة، ثم تت
 Now all three. | والآن كلها معًا.
 @pause 3
 
-@pic a calendar page with an empty square on one side, a ripe glass grape on the other; the blocks move to the grape
+@pic a calendar page with an empty square on one side; on the other a tiny garden of moss and glass grapes with its gate open; the blocks roll past the calendar and stop at the gate
 You may know its sister, the one about tomorrow: | ولعلّك تعرف أختها التي للغد:
 @say إِنْ شَاءَ اللهُ | if God wills
 That one is for what may come. | تلك لما قد يأتي.
-This one is for what is already in your hands. | وهذه لما هو بين يديك الآن.
-
-@pic night passes over the two plots like a cloth; in the morning the vines lie flat on their wooden frames, and the ribbon of water is gone
-And the gardens? One morning, they were gone. | والجنّتان؟ أصبح يومًا فإذا هما خاويتان.
-He stood there, turning his empty hands. | فوقف يقلّب كفّيه.
+This one, says the Qur'an, is for the moment | وهذه، كما في القرآن،
+you walk into your own garden. | للحظة تدخل فيها جنّتك.
 
 @pic a kitchen table with five mismatched cups and one small shoe under a chair
-Look around your table tonight. | انظر الليلة إلى من حول مائدتك.
+Not everybody has a garden. | ليس لكل الناس جنّة.
+Look around your table. | انظر إلى من حول مائدتك.
 Say it while they are all there. | وقلها وهم جميعًا هنا.
 @say مَا شَاءَ اللهُ | what God has willed
 
@@ -446,7 +448,7 @@ page /prophets
 @pic three closed wooden boxes of different sizes on a shelf; a finger taps the first one and its lid jumps up a little
 You know these three men by other names. | أنت تعرف هؤلاء الثلاثة بأسماء أخرى.
 Listen, and guess. | استمع، ثم خمّن.
-@say إِبْرَاهِيمُ | Abraham
+@say إِبْرَاهِيمْ | Abraham
 @say مُوسَى | Moses
 @say عِيسَى | Jesus
 One verse of the Qur'an says all three in one breath. | وفي القرآن آية تذكر الثلاثة في نفَس واحد.
@@ -454,6 +456,7 @@ One verse of the Qur'an says all three in one breath. | وفي القرآن آي
 @pic the first box opens: a chain of three beads, and the last one, the letter ه, is only a ring with air in it
 In the first one, people lose the H. | في الاسم الأول تضيع الهاء عند كثيرين.
 It is only a sigh. Leave it in. | إنها زفرة خفيفة. لا تحذفها.
+@say إِبْرَا. هِيمْ. | slowly, in two parts
 
 @pic the third box opens: a bead with a narrow waist, the letter ع, squeezed like a tube of paint
 The last one starts with a squeeze in the throat. | والاسم الأخير يبدأ بضغطة في الحلق.
@@ -484,7 +487,7 @@ src Sahih al-Bukhari 6285: welcome, my daughter; and he seated her beside him
 src Lisan al-Arab, root a y sh, from Ibn as-Sikkit (died 858): say Aishah, and do not say Ayshah
 cover Three names people get wrong
 cap Three women. Three sounds that English does not have.
-cap One scholar was already complaining 1100 years ago.
+cap One scholar was already complaining more than 1100 years ago.
 cap Do you know a girl with one of these names?
 tags Islam Khadijah Aishah Fatimah LearnArabic
 page /muhammad
@@ -492,26 +495,27 @@ page /muhammad
 Three women, and three sounds English does not have. | ثلاث نساء، وثلاثة أصوات لا توجد في الإنجليزية.
 The first was married to the Prophet, peace be upon him. | الأولى زوجة النبي ﷺ.
 God Himself sent her a greeting. | وقد أرسل الله إليها السلام.
-@say خَدِيجَةُ | Khadijah
+@say خَدِيجَة | Khadijah
 
-@pic a cup of hot tea; the steam is pushed away by a breath, and the first bead, the letter خ, rolls out of it
-Start as if you blow on hot tea, | ابدأ كأنك تنفخ على شاي ساخن،
-but from the back of your mouth. | لكن من آخر فمك.
-@say خَ. خَدِيجَةُ. | the letter, then: Khadijah
+@pic a small wooden door left open by the width of a finger; the first bead, the letter خ, rough like a walnut, squeezes through the gap and scrapes as it goes
+Get ready to say a K, but do not close it. | تهيّأ لنطق الكاف، لكن لا تغلق.
+Let the air scrape through. | دع الهواء يمرّ ويحتكّ.
+@say خَ. خَدِيجَة. | the letter, then: Khadijah
 
 @pic the second ribbon turns over; its beads are three, with a tiny gap in the middle like a missing step
 Somebody asked the Prophet who he loved most. | وسأل رجل النبي ﷺ: من أحبّ الناس إليك؟
 He said the name of his wife. | فذكر اسم زوجته.
-@say عَائِشَةُ | Aishah
-Three beats, not two. | ثلاثة مقاطع، لا اثنان.
-@say عَا. ئِ. شَةُ. | slowly, in three parts
+@say عَائِشَة | Aishah
+Squeeze your throat on the first A. | ضيّق حلقك في أول الاسم.
+And say three beats, not two. | وانطقه ثلاثة مقاطع، لا مقطعين.
+@say عَا. ئِ. شَة. | slowly, in three parts
 A scholar complained about that mistake | وقد شكا عالم من هذا الخطأ
 more than a thousand years ago. | قبل أكثر من ألف عام.
 
 @pic the third ribbon turns over; a heavy brass stamp comes down on it and leaves the letter ط
 The third is his daughter. | والثالثة ابنته.
 One day she walked in, and he said: welcome, my daughter. | أقبلت يومًا، فقال: «مرحبًا بابنتي».
-@say فَاطِمَةُ | Fatimah
+@say فَاطِمَة | Fatimah
 Press the T with your whole tongue, like a stamp. | اضغط الطاء بلسانك كله، كأنه ختم.
 
 @pic the three ribbons move in a light wind beside a school coat with an empty name tag
@@ -524,7 +528,8 @@ Ask her: am I saying it right? | اسألها: هل أنطقه كما يجب؟
 === say-ha | The letter you breathe | Say It Right | say
 src Jami at-Tirmidhi 1924: the merciful are shown mercy by the Most Merciful; be merciful to those on earth, and He who is in heaven will be merciful to you
 src As-Suyuti (died 1505), Jiyad al-Musalsalat, first entry: teacher after teacher says of this saying, it is the first one I heard from him
-src Sibawayh (8th century), al-Kitab, on where the letters are made: this one comes from the middle of the throat
+src Sibawayh (8th century), al-Kitab, on where the letters are made: this one comes from the middle of the throat, and it is a breathed letter
+src Al-Khalil (8th century), Kitab al-Ayn, introduction: but for a hoarseness in this letter, it would be like the Ayn
 cover One breath, or you get pyramids
 cap You asked for the holy mosque. The driver heard: the pyramids.
 cap One warm breath makes the difference.
@@ -533,29 +538,29 @@ tags Islam Arabic LearnArabic Mercy Letters
 page /arabic
 @pic a cold window at night; a round patch of mist appears on the glass, and a finger draws one letter in it: ح
 Warm your hands with your breath. | أدفئ يديك بنفَسك.
-You just said an Arabic letter. | لقد نطقت حرفًا عربيًّا.
+That is almost an Arabic letter. | هذا يكاد يكون حرفًا عربيًّا.
+Now narrow your throat, until you hear the air rub. | والآن ضيّق حلقك حتى تسمع احتكاك الهواء.
 @say حَ. حَ. | the letter, alone
-It comes from the middle of the throat, | يخرج من وسط الحلق،
-with nothing in its way. | ولا شيء يعترضه.
+An old scholar said there is some hoarseness in it. | وقال عالم قديم إن فيه بُحّة.
 
 @pic a small yellow toy taxi stops at a fork made of tape; one road leads to a small model of the holy mosque, the other to a paper pyramid
-Leave it out, and you can get very lost. | اتركه، وقد تضلّ الطريق كثيرًا.
+Say a plain H, and you can get very lost. | انطقه هاءً عادية، وقد تضلّ الطريق.
 Here is the holy mosque in Makkah, | هذا هو الحرم في مكة،
 and then a pyramid in Egypt. | ثم الهرم في مصر.
-@say الْحَرَمُ. الْهَرَمُ. | the holy mosque. the pyramid.
+@say الْحَرَمْ. الْهَرَمْ. | the holy mosque. the pyramid.
 Same word, almost. One breath apart. | تكادان تتطابقان. بينهما نفَس واحد.
 Try the first one. Your taxi is waiting. | جرّب الأولى. سيارة الأجرة تنتظر.
 @pause 3
 
 @pic the mist grows on the window, and three clear beads roll through it, each one fogging a little
 This letter lives inside gentle words. | وهذا الحرف يسكن كلمات رقيقة.
-@say حُبٌّ. رَحْمَةٌ. | love. mercy.
+@say حُبّ. رَحْمَة. | love. mercy.
 
 @pic an old wooden school board on two trestles, a reed pen, a row of empty cushions; the first line on the board writes itself in ink
-There was an old custom among teachers. | وكان للمعلّمين عادة قديمة.
-The first words of the Prophet, peace be upon him, | أول حديث للنبي ﷺ
-that a student heard from them were these. | يسمعه الطالب منهم هو هذا.
-Our letter breathes in them three times. | وحرفنا يتنفّس فيه ثلاث مرات.
+Those who taught the words of the Prophet, | وكان لمن يعلّمون حديث النبي ﷺ
+peace be upon him, had a custom. | عادة قديمة.
+The first saying a student heard was this one. | أول حديث يسمعه الطالب منهم هو هذا.
+Our letter breathes in it three times. | وحرفنا يتنفّس فيه ثلاث مرات.
 @say الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمٰنُ | the Most Merciful shows mercy to the merciful
 
 @pic two hands of an old unnamed person hold a sparrow made of wool, and breathe warm air on it
@@ -565,7 +570,7 @@ and the One in heaven will show mercy to you. | يرحمكم من في السم�
 === say-ayn | The letter from the middle of your throat | Say It Right | say
 src Kitab al-Ayn of al-Khalil (8th century, Basra), introduction: he opened his mouth and tried the letters, ab, at, ah, and found this one the deepest, so he put it first
 src As-Suyuti, al-Muzhir: al-Khalil was the first to collect the language in a book
-src The article "Ayin" (Wikipedia), which rests on F. Simons, Proto-Sinaitic, Progenitor of the Alphabet (Rosetta 9, 2011) and W. S. Allen, Vox Graeca (Cambridge, 1987): the old letter had the shape of an eye, and became the Greek and Latin O
+src F. Simons, Proto-Sinaitic, Progenitor of the Alphabet (Rosetta 9, 2011); O. Goldwasser, How the Alphabet Was Born from Hieroglyphs (Biblical Archaeology Review, 2010): the letter named "eye" began as a drawn eye; the Phoenicians wrote it as a circle, and the Greeks took that circle for their O
 cover The man who tasted letters
 cap A man in Basra sat down and tasted every letter.
 cap The deepest one is hiding in your own alphabet.
@@ -580,10 +585,11 @@ So he opened his mouth, and tried them. | ففتح فمه، وراح يجرّب�
 @say أَبْ. أَتْ. أَحْ. أَعْ. أَغْ. | the letters, one after another
 
 @pic the bowls line up along a paper throat, a long red tube; one bead rolls further down than all the others and lights up the bottom with a small torch
-One of them came from deeper than the rest. | وكان أحدها أعمق من سائرها.
+One, he found, came from deepest down. | فوجد أحدها أدخلها في الحلق.
 He put it first, and named the book after it. | فجعله الأول، وسمّى به الكتاب.
-Now pretend you are lifting a heavy box. | والآن تظاهر أنك ترفع صندوقًا ثقيلًا.
-Feel your throat squeeze? Say "ah" through that. | هل تحسّ بحلقك يضيق؟ قل «آ» وهو كذلك.
+Say "ah", and slide your voice down, | قل «آ»، وانزل بصوتك
+as low as it goes. | إلى أدنى ما تستطيع.
+Near the bottom, your throat squeezes. Stay there. | قرب القاع يضيق حلقك. ابقَ هناك.
 @say عَ. عَ. | the letter, alone
 @pause 3
 
@@ -591,62 +597,66 @@ Feel your throat squeeze? Say "ah" through that. | هل تحسّ بحلقك يض
 Miss it, and your boss will be confused. | إن فاتك، احتار مديرك.
 You wanted to say: I have work. | أردت أن تقول: عندي عمل.
 You said: I have hope. | فقلت: عندي أمل.
-@say عِنْدِي عَمَلٌ. عِنْدِي أَمَلٌ. | I have work. I have hope.
+@say عِنْدِي عَمَلْ. عِنْدِي أَمَلْ. | I have work. I have hope.
 
 @pic the bead turns to the front and is an eye of clay; it is pressed into a flat tablet, and becomes a simple circle
 This letter has a name. It means eye. | ولهذا الحرف اسم معناه: العين التي ترى.
-@say عَيْنٌ | eye
-Thousands of years ago, it was drawn like one. | وقبل آلاف السنين كان يُرسم كعين.
-A small circle. Then the Greeks borrowed it. | دائرة صغيرة، ثم أخذها اليونان.
+@say عَيْنْ | eye
+Three thousand years ago, its ancestor was drawn | وقبل ثلاثة آلاف سنة كان جدّه يُرسم
+as a small circle, like an eye. | دائرة صغيرة، كالعين.
+Then the Greeks borrowed it. | ثم أخذها اليونان.
 
 @pic the circle rolls across centuries of paper, clay, parchment, newsprint, and stops on a keyboard
 You use it every day. It is the letter O. | وأنت تستعمله كل يوم. إنه حرف «O».
 
 === say-qaf | The letter that is not a K | Say It Right | say
-src Jami at-Tirmidhi 2140: the Prophet often said: O Turner of hearts, keep my heart firm on Your religion
-src Lisan al-Arab, root q l b: some said the heart is called this because it keeps turning
-src Sibawayh (8th century), al-Kitab, on where the letters are made: this one from the very back of the tongue, the K a little lower and further forward
-cover You called me a dog
-cap You wanted to say something romantic. You said dog.
-cap One letter, at the very back of your mouth.
-cap Which Arabic word went wrong for you?
-tags Arabic LearnArabic Heart Islam Letters
+src Sibawayh (8th century), al-Kitab, and Ibn al-Jazari, an-Nashr, on where the letters are made: this one from the very back of the tongue and the palate above it, the K a little lower and further forward
+src Sahih Muslim 873 (and 872): Umm Hisham: our oven and the Prophet's were one, for two years, or a year and part of a year; I learned this chapter only from his tongue, as he recited it every Friday on the pulpit
+src Qur'an 50:1; the word "say" (qul) counted in the text of the Qur'an: more than three hundred times
+cover Talk or eat?
+cap Your teacher says one word. Do you talk, or do you eat?
+cap One letter decides, far back in your mouth.
+cap Can you hear which one it is?
+tags Arabic LearnArabic Quran Islam Letters
 page /arabic
-@pic a table for two with a paper heart on a stick in a vase; the heart spins once on its stick, and its other side is a small, very happy wooden dog
-You wanted to say: you are in my heart. | أردت أن تقول: أنت في قلبي.
-You said: you are in my dog. | فقلت: أنت في كلبي.
-@say قَلْبِي. كَلْبِي. | my heart. my dog.
-One letter did that. | حرف واحد فعل كل هذا.
+@pic a wooden school desk from above: an open notebook on the left, a cheese sandwich on the right; a bronze bead, the letter ق, rolls in and stops exactly between them, and wobbles
+Your Arabic teacher looks at you, and says one word. | ينظر إليك معلّم العربية، ويقول كلمة واحدة.
+Do you talk, or do you eat? | هل تتكلّم، أم تأكل؟
+@say قُلْ. كُلْ. | say. eat.
+One letter decides. | حرف واحد يقرّر.
 
 @pic two corks in two bottles, one near the front of the table, one far back; the far one pops, deep and round
-A K is easy. This one sits behind it. | الكاف سهلة، وهذا الحرف خلفها.
-Swallow. Feel the very last place that closes? | ابتلع ريقك. هل تحسّ بآخر موضع ينغلق؟
-Pop the letter there, like a cork. | أطلق الحرف من هناك، كسدادة زجاجة.
+You know the K. This one sits behind it. | الكاف تعرفها. وهذا الحرف خلفها.
+Start to yawn, | ابدأ بالتثاؤب،
+and say a K in the middle of the yawn. | وانطق كافًا في وسطه.
+Feel how far back it goes? Pop it there, like a cork. | هل تحسّ كم رجعت؟ أطلقها من هناك، كسدادة زجاجة.
 @say قَ. قَ. | the letter, alone
-And now the word. | والآن الكلمة.
-@say قَلْبٌ | heart
-Your turn. Mind the dog. | دورك. واحذر الكلب.
+Your turn. Don't eat anything. | دورك. ولا تأكل شيئًا.
 @pause 3
 
-@pic the paper heart on its stick turns in the breeze of a small fan, this way, then that way, and does not stop
-In Arabic, this word is related to turning. | وهذه الكلمة في العربية من التقلّب.
-A heart, says an old line of poetry, | يقول بيت شعر قديم:
-got its name because it never keeps still. | «ما سُمّي القلب إلا من تقلّبه».
-Sure in the morning. Full of doubt by night. | واثق في الصباح، حائر في الليل.
+@pic the bronze bead leaves the desk and rolls onto an old page with empty lines; small copies of it settle all over the page like seeds, and one large one stands alone at the top
+That little word, "say", is in the Qur'an | كلمة «قل» هذه في القرآن
+more than three hundred times. | أكثر من ثلاثمئة مرة.
+And one chapter begins with the letter alone. | وسورة كاملة تبدأ بالحرف وحده.
+@verse 50:1
 
-@pic night; the fan stops, a green thread grows up out of the vase and winds itself around the stick, and the heart stands still
-The Prophet, peace be upon him, had a prayer for that. | وكان للنبي ﷺ دعاء لذلك،
-He said it often. | يكثر أن يقوله.
-@say يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ | O Turner of hearts, keep my heart firm on Your religion
+@pic a round clay bread oven between two low walls, flat loaves on its rim; next to it a long row of small stones, and every seventh one is turned over; a small paper label reads Umm Hisham
+One woman shared a bread oven | كان لامرأة تنّور واحد
+with the house of the Prophet, peace be upon him. | مع بيت النبي ﷺ.
+She knew that whole chapter by heart. | وكانت تحفظ تلك السورة كلها.
+She had learned it from his own mouth, | ما أخذتها إلا عن لسانه،
+Friday after Friday. | وهو يقرؤها كل جمعة إذا خطب الناس.
 
-@pic three identical beads of the letter ق fall into the vase, one after another, with three round sounds
-That letter is in there three times. | في هذا الدعاء الحرف ثلاث مرات.
-If you practise only one sentence, take this one. | إن تدرّبت على جملة واحدة، فلتكن هذه.
+@pic the bronze bead, worn bright, lies in the open palm of an unnamed child; the sandwich has one bite taken out of it
+That is still how you learn this letter. | وما زال هذا الحرف يُتعلَّم هكذا.
+By ear, again and again. | بالسماع، مرة بعد مرة.
+@say قُلْ | say
 
 === say-dad | The letter Arabic is named after | Say It Right | say
 src Ibn Jinni (died 1002), Sirr Sinaat al-Irab: this letter belongs to the Arabs, and is found in the speech of others only rarely
 src Ahmad Shawqi, ash-Shawqiyyat, and al-Aqqad, al-Lugha ash-Shaira: Arabic called "the language of the Dad"
 src Sibawayh (8th century), al-Kitab: made between the edge of the tongue and the back teeth beside it
+src Ibn al-Jazari (died 1429), an-Nashr: no letter is as hard for the tongue as this one, people say it in different ways, and few do it well
 src Qur'an 1:6 to 7 and Sahih al-Bukhari 756: the opening chapter, read in every prayer, ends with the word that carries this letter
 cover One letter named a language
 cap Arabs call their whole language after one letter.
@@ -656,15 +666,15 @@ tags Arabic LearnArabic Quran Letters Islam
 page /arabic
 @pic a harbour map of the world made of felt, a single heavy bronze letter ض dropped in the middle; every small paper flag turns toward it
 Arabs call their language after one single letter. | يسمّي العرب لغتهم باسم حرف واحد.
-@say لُغَةُ الضَّادِ | the language of the letter Dad
+@say لُغَةُ الضَّادْ | the language of the letter Dad
 A scholar wrote, a thousand years ago, | كتب عالم قبل ألف عام
 that almost nobody else on earth has it. | أنه لا يكاد يوجد عند غيرهم.
 
 @pic a wide flat wooden tongue shape settles between two rows of white pebbles, and its sides press on the last ones; a deep drum sounds
 To you it may sound like a D. | قد يبدو لك دالًا.
-But make your tongue wide. | لكن اجعل لسانك عريضًا.
-Let its sides press on your back teeth. | ودع حافته تضغط على أضراسك.
-@say ضَ. ضَادٌ. | the letter, and its name
+So start with a D. Then make your tongue wide, | فابدأ بدال، ثم اجعل لسانك عريضًا،
+until its side presses your upper back teeth. | حتى تضغط حافته على أضراسك العليا.
+@say ضَ. ضَادْ. | the letter, and its name
 Now you. | والآن أنت.
 @pause 3
 
@@ -675,21 +685,22 @@ With a plain D, he showed the way. | وبالدال: دلّ على الطريق.
 @say ضَلَّ. دَلَّ. | he got lost. he showed the way.
 
 @pic a prayer rug laid along that same road, its woven lines leading to the signpost; the small table lamp beside it is turned low
-Every Muslim who prays meets this letter, | وكل مسلم يصلّي يلقى هذا الحرف
+Whoever prays the five prayers meets this letter | ومن يصلّي الصلوات الخمس يلقى هذا الحرف
 at least seventeen times a day. | سبع عشرة مرة في اليوم على الأقل.
 It is in the prayer for the straight path. | إنه في دعاء الهداية إلى الصراط المستقيم.
 @verse 1:7
 
 @pic the bronze letter lies in an open palm, worn smooth and bright on one side by many thumbs
 The last word: those who lost their way. | والكلمة الأخيرة: الذين ضلّوا الطريق.
-@say الضَّالِّينَ | those who lost their way
-Hard? Arabs practise it too. | أهي صعبة؟ حتى العرب يتدرّبون عليها.
-And each time you do, you ask not to get lost. | وكلما تدرّبت عليها، دعوت ألّا تضلّ.
+@say الضَّالِّينْ | those who lost their way
+Is it hard? A master of recitation once wrote: | أهو صعب؟ كتب إمام من أئمة القراءة:
+no letter is harder for the tongue. | «ليس في الحروف ما يعسر على اللسان مثله».
+And each time you try, you ask not to get lost. | وكلما حاولت في هذا الدعاء، سألت ألّا تضلّ.
 
 === say-yarhamuk | What to say when somebody sneezes | Say It Right | say
 src Sahih al-Bukhari 6225: two men sneezed, and only one was answered, because he had praised God
 src Sahih al-Bukhari 6224: the three lines of the conversation
-src Sahih Muslim 2993: a man sneezed again, and the Prophet said: the man has a cold
+src Sahih Muslim 2993: a man sneezed, the Prophet answered him; he sneezed again, and the Prophet said: the man has a cold
 cover Two sneezes, one answer
 cap Two men sneezed. Only one got an answer.
 cap The other one asked why.
@@ -703,7 +714,7 @@ The other man asked him: why him, and not me? | فسأله الآخر: لماذ�
 He praised God, said the Prophet. You did not. | فقال النبي ﷺ: «إن هذا حمد الله، ولم تحمد الله».
 
 @pic a toy table tennis table; a white bead crosses the net, a blue one comes back, a green one answers
-Because it is a small game for two. | فالأمر حوار صغير بين اثنين.
+Because it is a small conversation for two. | فالأمر حوار صغير بين اثنين.
 The one who sneezes starts. | يبدأ الذي عطس.
 @say الْحَمْدُ لِلَّهِ | praise be to God
 Then you say: | فتقول أنت:
@@ -721,8 +732,7 @@ And if she is a woman: | وإن كانت امرأة:
 @say يَرْحَمُكِ اللهُ | the same, said to a woman
 
 @pic a mountain of feathers grows beside the mat; a box of tissues and a steaming bowl of soup slide in from the side
-What if he sneezes again? And again? | فماذا لو عطس ثانية، ثم ثالثة؟
-That happened too. | لقد حدث هذا أيضًا.
+And if he sneezes again? That happened too. | فماذا لو عطس ثانية؟ لقد حدث هذا أيضًا.
 The Prophet said: the man has a cold. | فقال النبي ﷺ: «الرجل مزكوم».
 Now he needs soup. | والآن يحتاج إلى حساء.
 
@@ -748,8 +758,9 @@ We belong to God. | نحن ملك لله.
 And to Him, | وإليه،
 @say إِلَيْهِ | to Him
 we are going back. | نعود.
-@say رَاجِعُونَ | returning
-Say that last one now, while the house is quiet. | قل هذه الأخيرة الآن، والبيت هادئ.
+@say رَاجِعُونْ | returning
+Now all of it, while the house is quiet. | والآن كلها معًا، والبيت هادئ.
+@say إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونْ | we belong to God, and to Him we are going back
 @pause 3
 
 @pic a small low bed with a folded blanket, a doorway with the curtain moving; nobody is in the room
@@ -764,7 +775,7 @@ They gave him the child, | ودُفع إليه الصبي،
 and his eyes filled with tears. | ففاضت عيناه.
 A friend asked him: what is this? | فسأله أحد أصحابه: ما هذا؟
 He said: this is mercy. | قال: «هذه رحمة
-God put it in the hearts of His people. | جعلها الله في قلوب عباده».
+God put it in the hearts of His servants. | جعلها الله في قلوب عباده».
 
 @pic the four stones held together in a closed hand, on a knee, beside another person's hand
 You can say the words, and cry. | لك أن تقول الكلمات، وأن تبكي.

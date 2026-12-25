@@ -1,0 +1,141 @@
+{
+ "total": 20.94,
+ "seed": 20,
+ "melt": 12.73,
+ "end": 17.54,
+ "rows": [
+  {
+   "y": 464,
+   "size": 156,
+   "weight": 751,
+   "words": [
+    [
+     "لاَ",
+     3.65,
+     4.02
+    ],
+    [
+     "إِلَهَ",
+     4.05,
+     4.53
+    ],
+    [
+     "إِلاَّ",
+     4.56,
+     5.03
+    ],
+    [
+     "اللَّهُ",
+     5.06,
+     5.64
+    ]
+   ]
+  },
+  {
+   "y": 808,
+   "size": 199,
+   "weight": 603,
+   "words": [
+    [
+     "الْعَظِيمُ",
+     5.83,
+     6.62
+    ]
+   ]
+  },
+  {
+   "y": 1161,
+   "size": 199,
+   "weight": 603,
+   "words": [
+    [
+     "الْحَلِيمُ",
+     6.84,
+     7.63
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.24,
+   "When it is|too much.",
+   "",
+   1388,
+   58
+  ],
+  [
+   8.03,
+   12.58,
+   "There is no god but God,|the Great, the Patient.",
+   "Sahih al-Bukhari 6346",
+   1388,
+   58
+  ],
+  [
+   13.63,
+   17.34,
+   "He said it|in his hardest moments.",
+   "Sahih al-Bukhari 6346",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-hard__weston",
+   "start": 0,
+   "stop": 1.59,
+   "at": 3.49,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-hard__weston",
+   "start": 1.59,
+   "stop": 2.22,
+   "at": 5.76,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-hard__weston",
+   "start": 2.22,
+   "stop": 2.94,
+   "at": 6.78,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/night_bridge_8k.hdr",
+  "fov": 42,
+  "yaw": 216.0,
+  "pitch": 3.0,
+  "exposure": 0.09,
+  "tint": [
+   0.88,
+   0.95,
+   1.12
+  ],
+  "bokeh": 20
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1291,
+ "snow": 1
+}

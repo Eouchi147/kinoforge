@@ -1,57 +1,57 @@
-=== creations-seed | The seed that woke after two thousand years | Creations of Allah | creations
-src Qur'an 6:95: God splits the grain and the date stone, and brings the living out of the dead
-src Tafsir Ibn Kathir on 6:95: the living plant comes out of the lifeless stone
-src Sallon and others, Science Advances 2020 (PMC7002127): date stones about two thousand years old, from dry sites near the Dead Sea, came up as young palms
-src National Geographic News, November 2005: the stone lay in a drawer until 2004, was soaked, planted on 25 January 2005, and the soil was cracked in March
-src Getty, A Lesson in Resilience from Ancient Dates: the first seedling grew into a full palm
-cover Asleep for 2,000 years
-cap A date stone lay in the dark for two thousand years.
-cap Then somebody put it in a pot, and gave it water.
-cap What in your life looks finished, and may only be waiting?
-tags Islam Quran Nature Seeds Hope
+=== creations-seed | The tree you threw away | Creations of Allah | creations
+src Qur'an 6:95: God splits the grain and the date stone; He brings the living out of the dead, and the dead out of the living
+src Tafsir al-Qurtubi on 6:95, from al-Hasan and Qatadah: green leaves come out of the dead stone, and a dead stone comes out of the green tree again
+src Sallon and others, Science Advances 2020 (PMC7002127): date stones about two thousand years old, from dry sites near the Dead Sea, came up as palms; the first one is male, among the later ones there are females
+src National Geographic News, November 2005: found in a dig at Masada, the stones sat in a drawer until November 2004; planted on 25 January 2005; cracked soil in March (reports differ on the year of the dig, so the film says decades)
+src The New York Times, 7 September 2020 (Aided by Modern Ingenuity, a Taste of Ancient Judean Dates), and the Arava Institute: the first dates from a female palm grown from the old stones; National Geographic, March 2015: the first palm is a male and gives pollen
+flag The stone was dug up at Masada and the palms grow at an institute in Israel. The film only says "an old fortress by the Dead Sea", and somebody in the comments may name it.
+cover You threw away a tree
+cap You ate the date. You dropped the stone in the bin.
+cap One stone like that waited two thousand years for some water.
+cap What do you throw away without looking at it?
+tags Islam Quran Dates Nature Seeds
 page /allah
-@pic a date stone as big as a hill in a black underground world, one tiny lamp of a digger far above it; slow zoom towards the groove in the stone
-This date stone is two thousand years old. | نواة التمر هذه عمرها ألفا عام.
-Anybody would call it dead. | وكل من يراها يقول إنها ميتة.
+@pic a date stone as big as a boat falls from two giant fingers into a bin as deep as a well; the camera falls after it, past peels and paper, into the dark
+You just threw a palm tree in the bin. | رميتَ للتوّ نخلة في سلّة المهملات.
+It was the stone of your date. | كانت نواة التمرة التي أكلتها.
 
-@pic the zoom pulls out through layers of sand to an empty desert fortress on a flat mountain, a blue lake of salt below it
-Nobody even knows it is there. | ولا أحد يعلم أنها هناك.
-It lies in an old fortress, in the dry land by the Dead Sea. | هي في حصن قديم، في أرض جافّة قرب البحر الميّت.
-Empires rise above it. Empires fall. | تقوم فوقها دول، وتسقط دول.
-No water. No light. Nothing moves. | لا ماء، ولا ضوء، ولا شيء يتحرّك.
+@pic the stone keeps falling, through the bottom of the bin and through layers of sand, and lands under an empty fortress on a flat mountain; then a small brush finds it and it slides into a drawer
+One stone like that lay in an old fortress by the Dead Sea. | نواة مثلها كانت في حصن قديم قرب البحر الميّت.
+About two thousand years old. | عمرها نحو ألفي عام.
+Diggers found it, and it spent decades more in a drawer. | وجدها المنقّبون، ثم بقيت عقودًا أخرى في درج.
 
-@pic a small brush uncovers the stone; tiny workers carry it; it drops into a paper box, the box slides into a drawer, the drawer closes and the screen goes black
-Then diggers find it, and put it in a drawer. | ثم يجدها المنقّبون، فيضعونها في درج.
-And it waits there too, for about thirty years more. | فتنتظر هناك أيضًا نحو ثلاثين عامًا.
+@pic the drawer opens, light from a window falls in; two hands lower the stone into a glass of water, then into a clay pot; the brown soil fills the frame, a thin line runs across it and opens
+Then somebody soaked it in water, and planted it. | ثم نقعها أحدهم في الماء، وزرعها.
+In March, there was a crack in the soil. | وفي شهر مارس، ظهر شقّ في التراب.
+And out of it came a palm. | وخرجت منه نخلة.
 
-@pic the drawer opens, light from a window falls in; two hands lower the stone into a clay pot, a drop of water as round as a moon falls on the soil
-One winter, somebody tries something strange. | وفي شتاء ما، يجرّب أحدهم أمرًا غريبًا.
-They soak the old stone in water, and plant it. | ينقعون النواة القديمة في الماء، ثم يزرعونها.
-And the weeks go by. | وتمضي الأسابيع.
+@pic the palm shoots up past the camera into a wide sky; far away other palms carry heavy gold bunches, this one stands alone and carries nothing
+But it was a male tree. | لكنها كانت ذكرًا.
+A male palm never gives a single date. | وذكر النخل لا يحمل تمرة واحدة.
+So they planted more of the old stones. | فزرعوا مزيدًا من النوى القديم.
+And this time, a female came up. | وهذه المرّة طلعت أنثى.
 
-@pic the flat brown soil fills the frame; a thin line runs across it like a crack in a wall and opens
-Then, in March, there is a crack in the soil. | ثم في شهر مارس، يظهر شقّ في التراب.
+@pic a hand carries a small white branch to the second palm and shakes it; pale dust falls over yellow flowers; the flowers swell, green, gold, brown
+They carried pollen to her flowers, and waited. | حملوا اللقاح إلى أزهارها، وانتظروا.
+And in 2020, there were dates. | وفي عام 2020، كان هناك تمر.
+In the middle of every one of them, a stone. | وفي وسط كل تمرة منها نواة.
 @verse 6:95
 
-@pic we dive through the crack into the stone; it splits in two halves like a gate and a green point pushes up between them
-God is the One who splits the grain, and the date stone. | الله فالق الحبّ والنوى.
-He brings the living out of the dead. | يخرج الحيّ من الميّت.
+@pic one turning wheel seen from above: stone, leaf, palm, date, stone; it goes round twice without a break
+God splits the grain, and the date stone. | الله فالق الحبّ والنوى.
+He brings the living out of the dead, | يُخرج الحيّ من الميّت،
+and the dead out of the living. | ومُخرج الميّت من الحيّ.
 
-@pic the green point becomes a leaf, the leaf becomes a palm, the camera flies up its trunk to a wide sky
-One green shoot came up. | طلعت نبتة خضراء واحدة.
-And the shoot became a palm tree. | وصارت النبتة نخلة.
-
-@pic back down, under the ground: hundreds of small seeds in the dark, one of them with a thin line across it
-Every seed has to break first, in the dark, where nobody can see. | كل بذرة تنشقّ أولًا في الظلام، حيث لا يراها أحد.
-So before you call something finished, | فقبل أن تقول عن شيء إنه انتهى،
-a prayer, a person, yourself, | عن دعاء، أو إنسان، أو نفسك،
-give it some water. | اسقه قليلًا من الماء.
-And ask the One who splits the seed. | واسأل فالق الحبّ والنوى.
+@pic evening, a kitchen table, a plate with three date stones; a finger turns one over and stops at the thin groove along its back
+So look at the next one, before you let it go. | فانظر إلى النواة القادمة قبل أن ترميها.
+It looks like nothing. | تبدو كأنها لا شيء.
+They all look like that, at the start. | وكلّها تبدو هكذا في البداية.
 
 === creations-palm | The answer nobody said aloud | Creations of Allah | creations
 src Sahih al-Bukhari 4698, 61 and 131: the riddle of the tree whose leaves do not fall, and what the father said afterwards
-src Sahih al-Bukhari 5444 and 72: palm heart was brought, and he was the tenth of ten, the youngest
-src Qur'an 14:24 to 25: a good word is like a good tree
+src Sahih al-Bukhari 5444, 2209 and 72: palm heart was brought and he ate from it; the young one was the tenth of ten, the youngest
+src Qur'an 14:24 to 25: a good word is like a good tree; its root is firm, its branches are in the sky
+src Tafsir al-Tabari on 14:24, from Anas ibn Malik and others: that tree is the date palm (others said another tree)
 src FAO, Date Palm Cultivation, chapter 1: old palm leaves do not drop on their own; roots found more than six metres deep
 cover He knew. He said nothing.
 cap Ten people. One riddle. The youngest knew the answer.
@@ -71,7 +71,7 @@ And the Prophet asked them a riddle. | فسألهم النبي ﷺ سؤالًا.
 @pic leaves of every colour fall like rain through the frame; one green leaf stays where it is
 There is a tree whose leaves do not fall. | إن من الشجر شجرة لا يسقط ورقها.
 It is like a Muslim. | وهي مثل المسلم.
-Which one is it? | فحدّثوني ما هي؟
+Tell me, which one is it? | حدّثوني ما هي؟
 
 @pic the camera flies low over a desert full of thorn trees of all shapes, each one lights up for a second, then goes dim
 Everybody thought about the trees of the desert. | فذهب الناس يفكّرون في شجر البادية.
@@ -80,15 +80,15 @@ Then he saw that the great men were silent. | ثم رأى الكبار ساكت�
 So he kept it inside. | فسكت.
 
 @pic a closed wooden box in the sand, seen from the side as if cut open; inside it a small green seed; the lid stays shut
-When nobody answered, the Prophet told them: it is the date palm. | فلما لم يجب أحد، قال النبي ﷺ: هي النخلة.
+Nobody answered, and the Prophet told them: it is the date palm. | فلما لم يجب أحد، قال النبي ﷺ: هي النخلة.
 
 @pic zoom up the trunk of the palm to old dry leaves that hang on; then down through the sand, six metres, along the roots to dark wet earth
 Its old leaves hang on until somebody cuts them. | أوراقها القديمة تبقى معلّقة حتى تُقطع.
 Its roots have been found more than six metres down. | وجذورها وُجدت على عمق أكثر من ستة أمتار.
-And in all that heat, it gives you something sweet. | وفي كل ذلك الحرّ، تعطيك شيئًا حلوًا.
 
 @pic the roots draw themselves as a line that climbs the trunk and opens into branches across a blue sky
-The Qur'an says a good word is just like that. | والقرآن يقول إن الكلمة الطيبة مثلها تمامًا.
+The Qur'an says a good word is like a good tree. | والقرآن يقول إن الكلمة الطيبة كشجرة طيبة.
+And many of the first teachers said: that tree is the palm. | وقال كثير من المفسّرين الأوائل: تلك الشجرة هي النخلة.
 @verse 14:24
 
 @pic evening; two lines of footprints side by side in the sand, nobody in them; the long shadow of the palm lies across both
@@ -99,62 +99,62 @@ I would have loved that more than owning this, or that. | أحبّ إليّ من
 @pic the wooden box again; the lid opens and a small palm grows out of it, higher than the frame
 A good word was ready, and it never came out. | كلمة طيبة كانت جاهزة، ولم تخرج.
 You have one too. You know who it is for. | وعندك واحدة أنت أيضًا، وتعرف لمن هي.
-Say it today. | قلها اليوم.
 
 === creations-olive | Too bitter to eat | Creations of Allah | creations
-src Qur'an 24:35: a lamp lit from a blessed olive tree, neither of the east nor of the west
-src Tafsir Ibn Kathir on 24:35: the tree has the sun all day, so its oil is the purest; Ubayy ibn Ka'b said the glass is the heart of the believer and the lamp is the faith and the Qur'an in it
+src Qur'an 24:35: a lamp in a glass, lit from a blessed olive tree, neither of the east nor of the west, its oil almost shining before fire touches it; light upon light
+src Tafsir al-Qurtubi and Tafsir Ibn Kathir on 24:35: scholars differ about "neither of the east nor of the west"; Ibn Abbas, Ikrimah, Qatadah and others said open ground, sun all day, and that is best for its oil
+src Tafsir al-Tabari on 24:35, from Ibn Abbas: as clear oil almost shines before fire touches it, so the heart of a believer acts rightly before knowledge comes to it; when knowledge comes, it is guidance upon guidance and light upon light
 src Jami at-Tirmidhi 1852: eat the oil, for it is from a blessed tree (graded sound)
 src University of California, Olives, Safe Methods for Home Pickling (eScholarship 55d9628m): olives off the tree hold a very bitter compound and must be cured before they are good to eat
 cover Do not bite this
 cap Bite an olive straight from the tree and you will spit it out.
 cap So why does the Qur'an call that tree blessed?
-cap What has a hard day ever pressed out of you?
-tags Islam Quran Olive Light Hope
+cap What first lit something in your heart?
+tags Islam Quran Olive Light Heart
 page /allah
 @pic one green olive as big as a planet turning on a dark sky; a tiny ladder leans against it
 Pick this fruit, bite it, and you will spit it out. | اقطف هذه الثمرة وعضّها، وستلفظها فورًا.
 A raw olive is that bitter. | حبّة الزيتون النيئة مُرّة إلى هذا الحدّ.
-
-@pic zoom out: the olive hangs on a tree, the tree stands alone on a round hill
 And the Qur'an calls its tree blessed. | والقرآن يسمّي شجرتها مباركة.
-Follow one olive, and see why. | اتبع زيتونة واحدة، وستعرف لماذا.
 
-@pic the sun runs its arc over the hill in five seconds; the shadow of the tree sweeps round like a clock hand and the tree is lit from both sides
-It grows on open ground. No wall. No taller tree. | تنبت في أرض مكشوفة، لا جدار، ولا شجرة أعلى منها.
+@pic the olive hangs on a tree, the tree stands alone on a round hill; the sun runs its arc over it in five seconds and the shadow of the tree sweeps round like a clock hand
+Not of the east, it says, and not of the west. | يقول: لا شرقيّة ولا غربيّة.
+Many early scholars pictured a tree on open ground. | وتصوّرها كثير من المفسّرين الأوائل في أرض مكشوفة.
 The sun finds it at dawn, and only leaves it at dusk. | تصيبها الشمس عند الشروق، ولا تتركها إلا عند الغروب.
-Not of the east, not of the west, the Qur'an says. | لا شرقيّة ولا غربيّة، كما يقول القرآن.
-The old scholars said: that gives the purest oil. | وقال المفسّرون: وهذا أصفى لزيتها.
+That, they said, gives the best oil. | وقالوا: وذلك أجود لزيتها.
 
-@pic the olive drops into a stone mill; a heavy wheel rolls over the whole frame; from the dark, one thin gold line begins to run
-Then comes the hard part. | ثم يأتي الجزء الصعب.
-A heavy stone rolls over it. | يدور فوقها حجر ثقيل.
-And out of that bitter thing runs gold. | ومن ذلك الشيء الصغير المرّ يسيل الذهب.
+@pic the olives drop into a stone mill; a heavy wheel rolls over the whole frame; from the dark, one thin gold line begins to run
+Then a heavy stone rolls over the olives. | ثم يدور فوق الزيتون حجر ثقيل.
+And out of that bitter little fruit runs gold. | ومن تلك الثمرة الصغيرة المُرّة يسيل الذهب.
 
-@pic the gold line pours into a small clay lamp; the lamp goes into a glass, the glass into a hollow in a wall; a hand with a match comes near
-Pour it into a lamp. Put the lamp in a glass. | صُبّه في مصباح، وضع المصباح في زجاجة.
-The oil is so clear, it almost shines before the fire. | والزيت صافٍ يكاد يضيء قبل أن تمسّه نار.
-One small flame. And you see the whole room. | شعلة صغيرة واحدة، فترى الغرفة كلها.
+@pic the gold line pours into a small clay lamp in a glass, in a hollow in a wall; the oil catches a last bit of daylight and glimmers; the wick is still black
+Look at it. So clear, it almost shines by itself. | انظر إليه، صافٍ يكاد يضيء من تلقاء نفسه.
+Almost. | يكاد.
+It is waiting for one small flame. | إنه ينتظر شعلة صغيرة واحدة.
+
+@pic a hand with a burning match comes near, the wick catches; the whole dark room appears around it, corner by corner
+And then you see the whole room. | وعندها ترى الغرفة كلها.
 
 @pic cut to a wide sky and a wide land in flat blue, very quiet, no lamp and no sun in the picture; then, far below, the roofs of a small town
 God is the Light of the heavens and the earth. | الله نور السماوات والأرض.
-And the Qur'an gives an example of His light: | ويضرب القرآن مثلًا لنوره:
+And when the Qur'an gives an example of His light, it is this one: | وحين يضرب القرآن مثلًا لنوره، فهو هذا:
 a lamp, in a glass, lit from that tree. | مصباح في زجاجة، يوقد من تلك الشجرة.
 
-@pic zoom down to one window, to the lamp in its glass; the glass is dusty, a cloth wipes one clean line and the flame can be seen through it
-Where is that lamp? One of the first teachers answered: | فأين ذلك المصباح؟ أجاب أحد المعلّمين الأوائل:
-the glass is the heart of a believer. | الزجاجة قلب المؤمن.
+@pic zoom down to one window; behind it a lamp in its glass, not yet lit, the clear oil glimmers; a label: Ibn Abbas
+A cousin of the Prophet, peace be upon him, explained it. | وفسّره ابن عباس، ابن عمّ النبي ﷺ، فقال:
+The heart of a believer is like that oil, he said. | مثل ذلك الزيت قلب المؤمن،
+It almost finds the way before anyone has taught it. | يكاد يعمل بالهدى قبل أن يأتيه العلم.
+Then the knowledge comes. Light upon light. | فإذا جاءه العلم، ازداد نورًا على نور.
 
-@pic all the windows of the town, one after another, light up
-Bitter. Then crushed. Then light. | مرارة، ثم عَصر، ثم نور.
-Maybe you know a day like that. | ربما تعرف يومًا كهذا.
-Keep the glass clean, and ask Him for the light. | فأبقِ الزجاجة نظيفة، واسأله النور.
+@pic one window lights up, then the next, one after another, until the whole town is lit
+Maybe yours has been leaning that way for a long time. | وربما كان قلبك يميل إلى ذلك منذ زمن.
+Bring it a flame. | فقرّب إليه شعلة.
 
 === creations-bird | Who holds the birds? | Creations of Allah | creations
 src Qur'an 67:19: none holds them but the Most Merciful
 src USGS Alaska Science Center: the young godwit B6, four months old, flew 8,425 miles from Alaska to Tasmania in 11 days without a stop, 13 to 24 October 2022
-src University of Alaska Fairbanks, Alaska Science Forum: its organs shrank as it flew; it feeds on tiny clams before it leaves
-src Alaska Public Media, 8 November 2022: about half its weight was fat; the grown birds usually leave before the young; the USGS biologist Dan Ruthrauff, asked how the young manage it alone: honestly, we have no idea
+src Piersma and Gill, Guts Don't Fly, The Auk 1998 (USGS publication 70020664): godwits leaving Alaska are about 55 percent fat, with a very small stomach, liver and gut
+src Alaska Public Media, 8 November 2022: about half its weight was fat; the grown birds leave before the young and do not show them the way; the USGS biologist Dan Ruthrauff, asked how the young manage it: honestly, we have no idea
 src USGS publication on young Alaskan godwits: about 13,391 km, the longest nonstop flight recorded for a land bird
 cover Eleven days. No landing.
 cap A bird, four months old, and the biggest ocean on earth.
@@ -166,10 +166,11 @@ page /allah
 This bird is four months old. | هذا الطائر عمره أربعة أشهر.
 In front of it is the biggest ocean on earth. | وأمامه أكبر محيط على الأرض.
 
-@pic a line of big birds leaves over the horizon; the little one stays and looks into the mud for shells
+@pic a line of big birds leaves over the horizon; the little one stays and looks into the mud for shells, rounder with every step
 It has never made this journey before. | لم يقطع هذه الرحلة من قبل.
 The grown birds have gone ahead. Nobody will show it the way. | والطيور الكبيرة سبقته، ولن يدلّه أحد على الطريق.
 So it eats and eats, until half its weight is fat. | فيأكل ويأكل، حتى يصير نصف وزنه شحمًا.
+For the long flight, these birds even shrink their own stomach. | ولأجل الرحلة الطويلة، تنكمش حتى معدة هذه الطيور.
 
 @pic a map of the earth like a big round table; a dot leaves Alaska, a thin line grows behind it; a small calendar page flips to 13 October
 October, 2022. Alaska. It takes off. | أكتوبر، عام 2022، ألاسكا. يطير.
@@ -178,7 +179,6 @@ On its back is a tiny tag, so scientists can follow it. | وعلى ظهره جه
 @pic day and night slide over the bird like two big paper sheets, blue, black, blue, black; under it only waves; its body gets thinner
 Day one. Water. | اليوم الأول: ماء.
 Day four. Water. | اليوم الرابع: ماء.
-Inside, its body starts to shrink. | وفي داخله، يبدأ جسده بالانكماش.
 Day eight. It has not come down once. | اليوم الثامن: لم ينزل ولا مرة.
 
 @pic a thin yellow line of beach comes in from below; two small feet touch the sand and leave a print
@@ -204,57 +204,57 @@ He saw one small bird over an empty ocean. | رأى طائرًا صغيرًا ف
 He sees you too. | وهو يراك أنت أيضًا.
 
 === creations-fly | All of them together cannot make one | Creations of Allah | creations
-src Qur'an 22:73: they will never create a fly, even if they all came together for it
-src Tafsir Ibn Kathir on 22:73: they cannot make one fly, and cannot take back what it takes
-src Caltech, Card and Dickinson 2008 (EurekAlert 867774): within about 200 milliseconds a fly finds where the danger is and sets its legs to jump away
-src Princeton University, 2 October 2024: map of a fruit fly's brain, 139,255 nerve cells, about 50 million connections, more than 146 laboratories; the brain is smaller than a poppy seed
+src Qur'an 22:73: they will never create a fly, even if they all came together for it; and if a fly takes something from them they cannot get it back
+src Tafsir al-Qurtubi on 22:73, from the early scholar as-Suddi: they used to set food for the idols, and the flies came down on it and ate it
+src Card and Dickinson, Caltech, 2008 (EurekAlert 867774), with fruit flies: within about 200 milliseconds a fly finds where the danger is and sets its legs to jump away
+src Mississippi State University Extension, House Fly: it puts saliva on its food to make it liquid, then sucks it up
 src Harvard School of Engineering, May 2013: a robot inspired by a fly, more than ten years of work, tied to a thin power wire
 cover It stole. You missed.
-cap A fly took one grain of sugar from your plate.
+cap A fly took a little sugar from your plate.
 cap Try to take it back.
 cap Who are you counting on today?
 tags Islam Quran Science Nature Insects
 page /allah
-@pic a white plate as wide as a stadium; a fly lands on it like a helicopter, picks up one grain of sugar that shines like a diamond
+@pic a white plate as wide as a stadium; a fly lands on it like a helicopter beside one grain of sugar that shines like a diamond as big as itself
 A fly just stole from your plate. | سرقت ذبابة من طبقك للتوّ.
-One grain of sugar. Go on. Take it back. | حبّة سكّر واحدة. هيا، استردّها.
+A little sugar. Go on. Take it back. | قليلًا من السكّر. هيا، استردّه.
 
 @pic a huge flat hand comes down from the sky, very slowly, its shadow grows over the plate; the fly shifts its feet, leans, springs sideways
 You raise your hand. | ترفع يدك.
-In a fifth of a second, it knows where the hand is coming from. | في خُمس ثانية تعرف الذبابة من أين تأتي اليد.
-It moves its feet. It leans. It jumps the other way. | تحرّك أرجلها، وتميل، وتقفز إلى الجهة الأخرى.
+Scientists have filmed flies at that moment. | وقد صوّر العلماء الذباب في هذه اللحظة.
+In a fifth of a second, it knows where the danger is. | في خُمس ثانية تعرف الذبابة أين الخطر.
+It leans, and jumps the other way. | فتميل، وتقفز إلى الجهة الأخرى.
 And you hit the table. | وأنت تضرب الطاولة.
 
-@pic zoom into the head of a fruit fly; its brain sits beside a round poppy seed and is smaller; inside the brain, a city of threads lights up street by street
-A fruit fly's brain is smaller than a poppy seed. | دماغ ذبابة الفاكهة أصغر من بذرة خشخاش.
-In 2024, scientists finished a map of it. | وفي عام 2024، أتمّ العلماء خريطة له.
-More than a hundred laboratories. Years of work. | أكثر من مئة مختبر، وسنوات من العمل.
-About fifty million connections. | ونحو خمسين مليون وصلة.
-And that is only the map. | وهذه هي الخريطة فقط.
+@pic back on the plate, very near: where the diamond was, only a small wet ring is left; the ring dries and is gone
+And the sugar? The fly wet it with spit, and drank it. | والسكّر؟ بلّلته الذبابة بلعابها، ثم شربته.
+There is nothing left to take back. | لم يبقَ شيء تستردّه.
 
 @pic a workbench with tweezers and tiny screws; a small robot of two thin wings lifts off, a hair of wire hangs from it to the table
-At Harvard, a team built a robot that flies like one. | وفي هارفارد، صنع فريق آلة تطير مثلها.
-It took more than ten years. | استغرق ذلك أكثر من عشر سنوات.
-And it flew, tied to a thin wire for its power. | وطارت، مربوطة بسلك رفيع يغذّيها.
+Fine. Then make a fly of your own. | حسنًا. اصنع إذن ذبابة من عندك.
+At Harvard, a team built a tiny robot that flies like one. | في هارفارد، صنع فريق آلة صغيرة تطير مثلها.
+After more than ten years, it flew, tied to a thin wire. | وبعد أكثر من عشر سنوات طارت، مربوطة بسلك رفيع يغذّيها.
 It is a wonderful machine. It has never laid an egg. | آلة رائعة، لكنها لم تضع بيضة قطّ.
 
-@pic out through the laboratory window; from every side of the earth tiny people walk towards one empty table in the middle
-The Qur'an calls out to all people: | والقرآن ينادي الناس جميعًا:
-here is an example. Listen. | ضُرب مثل فاستمعوا له.
-Those you call on instead of God | إن الذين تدعون من دون الله
+@pic old Arabia, a plain dark curtain in a tent; in front of it, full bowls on a mat; one fly comes in, then ten, and walk over the food; behind the curtain nothing moves
+In old Arabia, people used to set out food for their idols. | في جزيرة العرب قديمًا، كانوا يضعون الطعام لأصنامهم.
+An early scholar tells us: the flies came, and ate it. | ويروي أحد المفسّرين الأوائل: كان الذباب يقع عليه فيأكله.
+
+@pic from every side of the earth tiny people walk towards one empty table in the middle; one fly sits on it
+Then the Qur'an called out to all people: | ثم نادى القرآن الناس جميعًا:
+those you call on instead of God | إن الذين تدعون من دون الله
 will never make a fly, even if they all came together. | لن يخلقوا ذبابًا ولو اجتمعوا له.
-And if a fly takes something from them, | وإن يسلبهم الذباب شيئًا
-they cannot get it back. | لا يستنقذوه منه.
+And if a fly takes something from them, they cannot get it back. | وإن يسلبهم الذباب شيئًا لا يستنقذوه منه.
 
 @pic night; the fly sits on a window pane and rubs its front legs together; behind the glass, a whole sleeping town
-Money, luck, important people. We all cling to something. | المال، والحظّ، وأصحاب النفوذ. كلنا يتعلّق بشيء.
-When you need help, | فإذا احتجت إلى عون،
-ask the One who can make the fly. | فاسأل الذي يخلق الذباب.
+Today we count on money, or luck, or important people. | واليوم نتّكل على المال، أو الحظّ، أو أصحاب النفوذ.
+None of them can make a fly either. | ولا أحد من هؤلاء يخلق ذبابة أيضًا.
+Ask the One who can. | فاسأل الذي يخلقها.
 
 === creations-mosquito | God is not shy to speak of a mosquito | Creations of Allah | creations
 src Qur'an 2:26: God is not shy to give an example, even of a mosquito; and what the deniers said about it
-src Tafsir Ibn Kathir on 2:26, from Qatadah: when the fly and the spider were mentioned, people asked why God speaks of such things
-src US Centers for Disease Control, Fighting the World's Deadliest Animal: malaria alone took about 610,000 lives in 2023
+src Tafsir Ibn Kathir on 2:26, from Qatadah: when the fly and the spider were mentioned, people asked why God speaks of such things; from as-Suddi: they said God is too high for such examples
+src US Centers for Disease Control, Fighting the World's Deadliest Animal: the mosquito kills more people than any other creature; malaria alone took 610,000 lives in 2023
 src MPR News and NPR, 7 June 2016 (Walter Leal, University of California, Davis): only females bite, for their eggs; six needles, two of them with tiny teeth; malaria mosquitoes follow breath, then the warmth and smell of skin
 cover Six needles. One night.
 cap The deadliest animal on earth can sit on your fingernail.
@@ -263,7 +263,7 @@ cap What did you think was too small to pray about?
 tags Islam Quran Nature Prayer Science
 page /quran
 @pic a fingernail like a pink hill at night; on top of it stands a mosquito, tall and thin like a tower crane, against a big moon
-The deadliest animal on earth fits on your fingernail. | أشدّ الحيوانات فتكًا على الأرض يسعه ظفرك.
+The deadliest animal on earth fits on your fingernail. | أشدّ الحيوانات فتكًا بالناس يقف على ظفر إصبعك.
 It carries illnesses that kill hundreds of thousands every year. | يحمل أمراضًا تقتل مئات الآلاف كل عام.
 
 @pic a dark bedroom from above, someone under a blanket; slow blue waves of breath rise from the bed and drift under the door
@@ -273,13 +273,13 @@ First, she smells your breath. | تشمّ أولًا أنفاسك.
 Then your skin. Then she feels your warmth. | ثم جلدك، ثم تحسّ بدفئك.
 
 @pic she lands without a sound on an arm like a wide plain; the needle opens like a folding knife into six thin tools
-She lands. You feel nothing. | تهبط، ولا تشعر أنت بشيء.
+She lands. You hardly feel it. | تهبط، ولا تكاد تشعر بها.
 It looks like one needle. It is six. | تبدو إبرة واحدة، وهي ستّ.
 Two of them have tiny teeth, for cutting. | اثنتان منها لهما أسنان دقيقة للقطع.
 One goes looking, and finds the blood. | وواحدة تبحث حتى تجد الدم.
 
 @pic a page seen from very near, letters like black hills; a fly, a spider and a mosquito walk along a line between them
-Now, the Qur'an speaks of small creatures. A fly. A spider. | والقرآن يذكر مخلوقات صغيرة: ذبابًا، وعنكبوتًا.
+The Qur'an speaks of small creatures. A fly. A spider. | والقرآن يذكر مخلوقات صغيرة: ذبابًا، وعنكبوتًا.
 And some people complained. | فاعترض بعض الناس.
 What does God want with an example like that? | قالوا: ماذا أراد الله بهذا مثلًا؟
 
@@ -296,17 +296,18 @@ Nothing is too small for Him to mention. | ولا يصغر شيء عن أن يذ
 @pic the bedroom; the person sits up, a small lamp is switched on, two hands open on the blanket
 So that little worry of yours, | فذلك الهمّ الصغير عندك،
 the one you thought was too silly for a prayer? | الذي ظننته أصغر من أن تدعو به؟
-Say it tonight. | قله الليلة.
+Say it. | قله.
 He spoke about a mosquito. | فقد ذكر الله البعوضة.
 
 === creations-horse | The horses that run at dawn | Creations of Allah | creations
-src Qur'an 100:1 to 6: the runners that pant, strike sparks, charge at dawn; the human being is ungrateful to his Lord
-src Tafsir al-Qurtubi and al-Tabari (quoted in al-Baghawi) on 100:1: most say these are horses; Ali said camels
-src Tafsir Ibn Kathir on 100:6, from al-Hasan al-Basri: the ungrateful one counts his troubles and forgets his gifts
+src Qur'an 100:1 to 6: the runners that pant, strike sparks, charge at dawn, raise the dust and break into the middle; the human being is ungrateful to his Lord
+src Tafsir al-Qurtubi on 100:1: horses, say most commentators; al-Baghawi on 100:1: Ali and some others said camels on the pilgrimage
+src Tafsir Ibn Kathir on 100:5 to 6: into the middle of the enemy; and from al-Hasan al-Basri: the ungrateful one counts his troubles and forgets his gifts
 src Smithsonian Magazine on Eadweard Muybridge, June 1878: the old argument, and the photograph with all four feet off the ground
 src Cornell University, John Hermanson and others, 2008 (EurekAlert 911116): for every stride they take, horses also take one breath
+flag The first five lines of this chapter are, for most scholars, war horses charging an enemy, and the film says so in one line. Some early scholars said camels on the pilgrimage.
 cover Sparks in the dark
-cap Five short lines of the Qur'an, and only horses in them.
+cap Five short lines of the Qur'an, full of dust and sparks.
 cap Then the sixth line turns round and looks at you.
 cap What went right today that you did not count?
 tags Islam Quran Horses Gratitude Dawn
@@ -317,11 +318,11 @@ Breath. Hooves. Stone. Sparks. | أنفاس، وحوافر، وحجر، وشرر
 
 @pic a red line of dawn opens behind black hills; the horses are flat dark shapes, dust rises behind them like a wall and fills the frame
 Then the light comes, and they are already running. | ثم يأتي الضوء، وهي تركض بالفعل.
-The dust goes up. They go straight into the middle. | يثور الغبار، وتدخل في الوسط مباشرة.
+Straight into the enemy lines. | تقتحم صفوف العدوّ مباشرة.
 
 @pic the dust settles into five short lines of dark dots on pale paper, with the last hoof prints running through them
 That is how one chapter of the Qur'an begins. | هكذا تبدأ سورة من القرآن.
-Five short lines, and only horses. | خمس آيات قصيرة، وليس فيها إلا الخيل.
+Five short lines. War horses, most scholars say. | خمس آيات قصيرة، وهي خيل الحرب عند أكثر المفسّرين.
 @verse 100:1-5
 
 @pic one horse from the side, in twelve boxes like old photographs; in one box all four feet are in the air; that box grows
@@ -342,29 +343,29 @@ For the one who gave it some hay, and some water. | لمن أعطاه قليلً
 And then the chapter turns round, and speaks about you. | ثم تلتفت السورة، وتتحدّث عنك.
 Truly, the human being is ungrateful to his Lord. | إن الإنسان لربه لكنود.
 
-@pic on the table, small dark stones are being counted into a full jar; beside it a second jar stands empty
-An early scholar explained that word. | وفسّر أحد الأوائل هذه الكلمة:
+@pic on the table, small dark stones are being counted into a full jar; beside it a second jar stands empty; a label: al-Hasan al-Basri
+A teacher in Iraq explained that word, thirteen centuries ago. | وفسّر الحسن البصري هذه الكلمة قبل ثلاثة عشر قرنًا:
 Someone who counts his troubles, and forgets his gifts. | هو الذي يعدّ المصائب، وينسى النعم.
 
-@pic a hand moves the empty jar into the light of the window and drops in one white stone, then a second, then a third
-Tonight, count the other way. | فاعدد الليلة بالعكس.
-Three things that went right. | ثلاثة أشياء سارت على خير.
-Say thank you for each one, before you sleep. | واحمد الله على كل واحدة قبل أن تنام.
+@pic the cup on the table is filled from a tap; a hand drops one white stone into the empty jar, then a second; the light of the window goes through the glass
+The horse ran like that for some hay and some water. | الحصان ركض هكذا من أجل علف وماء.
+You had water today, too. | وأنت أيضًا شربت ماءً اليوم.
+Start counting there. | فابدأ العدّ من هناك.
 
 === creations-pairs | The flower with only one friend | Creations of Allah | creations
 src Qur'an 51:49 to 50: of everything We created pairs; so flee to God
 src Tafsir Ibn Kathir on 51:49: night and day, land and sea, life and death; so that you know the Creator is One, without a partner
-src US Forest Service, Pollinator of the Month, Yucca Moths: neither can live without the other; the moth does not need to feed; she carries the pollen under her chin to another plant
+src US Forest Service, Pollinator of the Month, Yucca Moths: one cannot live without the other; the grown moth does not feed; she carries the pollen under her chin to another plant
 src University of Wisconsin Milwaukee Field Station, Yucca Moth: they meet on the flowers at night; adults do not eat; the young eat a few of hundreds of seeds; all yucca species but one depend on these moths
 cover One flower. One moth.
 cap A white flower waits in the desert at night.
-cap Only one creature on earth can help it.
+cap Only one kind of visitor can help it.
 cap What are you leaning on right now?
 tags Islam Quran Nature Desert Faith
 page /theology
 @pic a black desert; one tall stem covered in white bells lights up under a big moon; everything else is flat and empty
-This flower has only one friend in the world. | لهذه الزهرة صديق واحد في العالم.
-And it comes at night. | وهو يأتي في الليل.
+In the desert, at night, a flower waits for one visitor. | في الصحراء، وفي الليل، زهرة تنتظر زائرًا واحدًا.
+Nobody else will do. | ولا يغني عنه أحد.
 
 @pic bees sleep in a hollow, the wind passes and moves nothing; the bells wait, open
 The yucca grows in the dry lands of America. | تنمو اليوكا في أراضي أمريكا الجافّة.
@@ -384,18 +385,18 @@ Now there will be seeds. | الآن ستكون هناك بذور.
 Her children eat a few. The flower keeps the rest. | يأكل صغارها القليل، ويبقى الباقي للزهرة.
 
 @pic the frame folds in the middle: the flower on one side, the moth on the other; when one side fades, the other fades too, then both come back
-No moth, no flower. No flower, no moth. | لا زهرة بلا فراشة، ولا فراشة بلا زهرة.
+No moth, no seeds. No seeds, no moth. | لا بذور بلا فراشة، ولا فراشة بلا بذور.
 And the Qur'an says: | والقرآن يقول:
 @verse 51:49
 
 @pic the fold stays and fills with new halves, one after another: night and day, land and sea, winter and summer
-Of everything, We made pairs. So that you remember. | ومن كل شيء خلقنا زوجين لعلكم تذكرون.
+Of everything, We made pairs. So that you remember. | ومن كل شيء خلقنا زوجين لعلكم تذكّرون.
 Night and day. Land and sea. Life and death. | ليل ونهار، وبرّ وبحر، وحياة وموت.
 Everything leans on something else. | كل شيء يستند إلى شيء آخر.
 
 @pic all the halves close like the pages of a book; a plain wide night sky is left, without anything in it
 But remember what? | لكن نتذكّر ماذا؟
-An old scholar answered: that the One who made them is One. | أجاب عالم قديم: أن الخالق واحد.
+That the One who made all the pairs is One. | أن خالق الأزواج كلّها واحد.
 He has no partner, and He needs nobody. | لا شريك له، ولا يحتاج إلى أحد.
 
 @pic a line of tiny people leaning on each other like cards; the last one kneels down on the ground and stops shaking
@@ -405,6 +406,7 @@ Except Him. | إلا هو.
 
 === creations-colours | Same rain, every colour | Creations of Allah | creations
 src Qur'an 35:27 to 28: one water, fruits of many colours, mountains white and red and very black, people and animals too; those who know are in awe of God
+src Tafsir al-Qurtubi on 35:27: the Arabs say it of the deepest black, the colour of a crow
 src Qur'an 30:22: your languages and your colours are among His signs
 src Sunan Abi Dawud 4693 and Jami at-Tirmidhi 2955 (graded sound): Adam was made from a handful taken from all of the earth
 src University of Leeds, The Histology Guide, Skin Pigmentation: the number of colour cells is the same in all peoples; the difference is how much colour they make
@@ -421,12 +423,13 @@ One cloud. One rain. Watch what it does. | سحابة واحدة، ومطر وا
 It falls on a lemon tree. Yellow. | ينزل على شجرة ليمون: أصفر.
 On the pomegranate beside it. Red. | وعلى الرمّان بجانبها: أحمر.
 On the fig. Purple, almost black. | وعلى التين: بنفسجي يكاد يكون أسود.
-Same hill, same water, and nobody mixed the paint. | التلّ نفسه، والماء نفسه، ولم يخلط أحد الألوان.
+God sends down one water, the Qur'an says, | أنزل الله من السماء ماءً، كما يقول القرآن،
+and brings out fruit of every colour. | فأخرج به ثمرات مختلفًا ألوانها.
 
 @pic pull back: the hill is a stripe on a mountain, white band, red band, one band black as a crow; tiny goats cross it
-Then the Qur'an points at the mountains. | ثم يشير القرآن إلى الجبال.
+Then it points at the mountains. | ثم يشير إلى الجبال.
 White lines, and red ones, and rock as black as a crow. | خطوط بيض، وحمر، وصخر أسود كالغراب.
-And animals. And people. | ومن الدوابّ، ومن الناس.
+And animals. And people. | وإلى الدوابّ، وإلى الناس.
 
 @pic down into a busy street from above, tiny round heads in every brown, pink and gold; zoom into the skin of one hand until its cells appear like round buttons in a row
 So come very close to the skin. | فاقترب كثيرًا من الجلد.
@@ -456,8 +459,8 @@ Be one of those who know. | فكن من العالِمين.
 src Qur'an 39:6: He creates you in your mothers' wombs, creation after creation, in three darknesses
 src Tafsir Ibn Kathir on 39:6, from Ibn Abbas and others: the belly, the womb, and what wraps the child
 src Qur'an 77:20 to 22: in a safe place, for a known time
-src Cleveland Clinic, Fetal Development: the size of a poppy seed at the end of week four; the tiny heart tube pulses by week five; ears, eyes and mouth begin in week six; fingertip lines from week fourteen
-src Bianchi and others, PNAS 1996 (PMC40117): cells from a pregnancy were found in the blood of a woman whose last son was born 27 years before
+src Cleveland Clinic, Fetal Development: the size of a poppy seed at the end of week four; the tiny heart tube pulses by the end of week five; ears, eyes and mouth take form in week six; fingerprints begin in week fourteen
+src Bianchi and others, PNAS 1996 (PMC40117): cells of the kind a baby leaves were found in 6 of 8 women, in one of them 27 years after her last son was born
 cover You left something behind
 cap Your first home had no window and no lamp.
 cap You could not ask for one thing in there.
@@ -476,7 +479,7 @@ The belly. The womb. And the wrapping around the child. | البطن، والر�
 In there, you were as small as a poppy seed. | هناك كنت بحجم بذرة خشخاش.
 No face. No hands. No name. | بلا وجه، ولا يدين، ولا اسم.
 And then, a flicker. | ثم خفقة.
-Your heart started, before you had a face. | بدأ قلبك قبل أن يكون لك وجه.
+Your heart had started, before you had a face. | بدأ قلبك ينبض قبل أن يكون لك وجه.
 
 @pic the flicker keeps time; around it shapes grow in the dark, a curled back, ten small fingers, an ear like a shell
 Week after week. Creation after creation, the Qur'an says. | أسبوعًا بعد أسبوع، خلقًا من بعد خلق، كما يقول القرآن.
@@ -506,6 +509,7 @@ Now you can ask. | والآن تستطيع أن تسأل.
 === creations-heart | The piece of flesh that decides | Creations of Allah | creations
 src Sahih al-Bukhari 52: there is a piece of flesh in the body; it comes at the end of a talk about what is allowed, what is forbidden and what is doubtful
 src Qur'an 26:88 to 89: only the one who comes to God with a sound heart
+src Tafsir al-Qurtubi on 26:89: most commentators say, free of doubt and of worshipping others; he prefers the widest reading, a heart clean of ugly things
 src Cleveland Clinic, Facts About the Heart: about 100,000 beats a day; it can go on beating outside the body because it has its own electrical system
 src Harvard Health, Takotsubo cardiomyopathy: after a loss or bad news the lower part of the heart can balloon out; most of it clears in one to four weeks, most people are well within two months, in rare cases it kills
 cover 100,000 times today
@@ -520,7 +524,7 @@ It has not asked you once. | لم تستأذنك ولا مرة.
 About a hundred thousand times a day. | نحو مئة ألف مرة في اليوم.
 
 @pic the heart alone on a clean steel tray under a round hospital lamp, still beating, a small blue spark runs over it each time
-Take it out of the body, and it can go on beating. | أخرجه من الجسد، وقد يواصل الخفقان.
+Take it out of the body, and it can go on beating for a while. | أخرج القلب من الجسد، وقد يواصل الخفقان مدّة.
 It makes its own spark. | فهو يصنع شرارته بنفسه.
 Doctors can open it, and mend it. | يستطيع الأطباء أن يفتحوه ويصلحوه.
 They can even give you someone else's. | بل قد يعطونك قلب إنسان آخر.
@@ -544,16 +548,16 @@ It is the heart. | ألا وهي القلب.
 
 @pic a black and white scan of the heart on a screen, perfectly clean; behind the screen small stones with no names lie in a heap
 You can check the pressure. You can take a scan. | تستطيع أن تقيس الضغط، وأن تجري فحصًا.
-No scan shows the old anger, or the envy, or the lie. | ولا فحص يُظهر الغضب القديم، ولا الحسد، ولا الكذبة.
+No scan shows what it trusts, or who it has never forgiven. | ولا فحص يُظهر بمن يثق، ولا من لم يسامحه قطّ.
 
 @pic a long empty road at first light; a heavy bag of coins and a set of house keys lie left behind on the ground
-And a day is coming when money will not help, nor children. | وسيأتي يوم لا ينفع فيه مال ولا بنون.
-Only a sound heart will. | إلا القلب السليم.
+And a day is coming when money will not help, nor children. | وسيأتي يوم لا ينفع مال ولا بنون.
+Only a sound heart will. | إلا من أتى الله بقلب سليم.
 @verse 26:88-89
 
 @pic the tiny person in bed, a small lamp beside them; the heart beats, drawn on top of the blanket; one stone rolls out of it and falls to the floor
 A hundred thousand beats today. | مئة ألف نبضة اليوم.
-Use one of them to let something go. | فاستعمل واحدة منها لتترك شيئًا.
+Use one of them to let something go. | فاجعل نبضة منها لشيء تتركه لله.
 
 === creations-hearing | The first thing on the list | Creations of Allah | creations
 src Qur'an 16:78: He brought you out knowing nothing, and gave you hearing, sight and hearts, so that you may be thankful
@@ -562,7 +566,7 @@ src DeCasper and Fifer, Science 1980, as described in Frontiers in Human Neurosc
 cover Somebody said your name
 cap Somebody says your name. Follow the sound inside.
 cap A drum, a hammer, a door, a sea.
-cap Who did you really listen to today?
+cap Whose voice would you know anywhere?
 tags Islam Quran Listening Baby Gratitude
 page /good-life
 @pic a word leaves a doorway as a yellow ring and rolls through a street, over a wall, towards the giant shell of an ear
@@ -571,7 +575,7 @@ Quick, follow the sound. | هيا، اتبع الصوت.
 
 @pic the ring rolls through a round tunnel and hits a tight drum; behind the drum, three little white tools knock one another
 Down a dark tunnel. Into a drum. | في نفق مظلم، ثم إلى طبلة.
-Behind the drum are three tiny bones. | وخلف الطبلة ثلاث عظام صغيرة جدًّا.
+Behind the drum are three tiny bones. | وخلف الطبلة ثلاث عُظيمات صغيرة جدًّا.
 A hammer. An anvil. A stirrup. | مطرقة، وسندان، وركاب.
 Each one knocks on the next. | كل واحدة تطرق التي تليها.
 
@@ -582,33 +586,33 @@ A wave runs through it. Tiny hairs bend. | تجري فيه موجة، فتنثن
 And in your head, somebody is calling you. | وفي رأسك، هناك من يناديك.
 You have not even turned round yet. | وأنت لم تلتفت بعد.
 
-@pic zoom out of the ear: it is the ear of a newborn, wrapped like a small white boat in a plain cot; a mobile turns above it
-Now go back to the beginning. | والآن عد إلى البداية.
-In 1980, scientists let newborn babies choose a voice. | في عام 1980، أتاح علماء لمواليد جدد أن يختاروا صوتًا.
-By how they sucked, they could turn a recording on. | فبطريقة المصّ، كانوا يشغّلون تسجيلًا.
-They did not know one word. | لم يكونوا يعرفون كلمة واحدة.
-And they worked to hear their mother. | وكانوا يجتهدون ليسمعوا أمّهم.
-
 @pic a white page; three small drawings appear in order, an ear, an eye, a heart; the ear is first and it moves a little
-The Qur'an says: God brought you out knowing nothing. | يقول القرآن: أخرجكم الله لا تعلمون شيئًا.
+The Qur'an says: God brought you into this world knowing nothing. | يقول القرآن: والله أخرجكم من بطون أمهاتكم لا تعلمون شيئًا.
 Then it makes a list of what He gave you. | ثم يعدّ ما جعل لكم.
 Listen to what comes first. | فاسمع بماذا يبدأ.
 @verse 16:78
 
-@pic the three drawings become three windows of one house at night; behind one, a person sits at a table and talks to an empty chair
+@pic the drawn ear becomes the ear of a newborn, wrapped like a small white boat in a plain cot
 Hearing. Then sight. Then hearts. | السمع، ثم الأبصار، ثم الأفئدة.
 So that you would be thankful. | لعلكم تشكرون.
 
-@pic the empty chair is pulled out, somebody sits down; a phone is turned face down on the table; yellow rings pass softly between the two
-How do you say thank you for an ear? | كيف تشكر على أذن؟
-Somebody near you has waited all day to be heard. | قريبًا منك من انتظر اليوم كله أن يسمعه أحد.
-Go and sit down beside them. | اذهب واجلس بجانبه.
+@pic a tape recorder with two slow wheels beside the cot; the baby sucks, the wheels start, a yellow ring comes out
+In 1980, scientists let newborn babies choose a voice. | في عام 1980، أتاح علماء لمواليد جدد أن يختاروا صوتًا.
+By how they sucked, they could switch it on. | فبطريقة المصّ، كانوا يشغّلون التسجيل.
+
+@pic the wheels stop; the baby works, cheeks in and out; the wheels turn again and the ring settles round the cot like an arm
+They did not know one word. | لم يكونوا يعرفون كلمة واحدة.
+And they worked, to hear their mother. | وكانوا يجتهدون ليسمعوا أمّهم.
+
+@pic the yellow ring leaves the cot and is the ring from the beginning; it rolls through a home, past a glowing phone, to a person who sits with their back to an open kitchen door, where a lamp is on
+Somebody has been calling you from the next room. | هناك من يناديك من الغرفة المجاورة منذ قليل.
+Turn round. | التفت.
 
 === creations-old | Two hands and one button | Creations of Allah | creations
 src Qur'an 30:54: from weakness, to strength, to weakness and white hair
 src Qur'an 17:24: my Lord, have mercy on them as they raised me when I was small
 src Sunan Abi Dawud 4202 (graded good): do not pull out white hair; it will be a light on the Day of Resurrection
-src Dodds and others, PLoS ONE 2014 (PMC4256164): 49,964 people aged 4 to 90 in twelve British studies; hands are strongest from the late twenties to about forty
+src Dodds and others, PLoS ONE 2014 (PMC4256164): 49,964 people aged 4 to 90 in twelve British studies; the grip is strongest between 29 and 39 in men, 26 and 42 in women, and then weakens
 cover Neither hand can do it
 cap One hand is a year old. The other is ninety.
 cap Neither of them can close a button.
@@ -627,7 +631,7 @@ Then it learns. A spoon. A pencil. A wheel. | ثم تتعلّم: ملعقة، ف
 @pic the hand grows as it opens jars, lifts a suitcase, lifts a child; behind it a red line climbs like a hill
 Scientists in Britain measured the grip of thousands. | قاس علماء في بريطانيا قوة قبضة آلاف الناس.
 It climbs and climbs. | ترتفع وترتفع.
-In your thirties, it is at its strongest. | وفي الثلاثينات من عمرك تبلغ أشدّها.
+In your thirties, it is at its strongest. | وفي الثلاثينيات من عمرك تبلغ أشدّها.
 And you think it will stay like that. | وتظنّ أنها ستبقى هكذا.
 
 @pic the red line bends, very slowly, down the other side of the hill; the same hand turns a jar that does not open
@@ -641,7 +645,7 @@ After the weakness, strength. | ثم جعل من بعد ضعف قوة.
 After the strength, weakness, and white hair. | ثم جعل من بعد قوة ضعفًا وشيبة.
 
 @pic one white hair on a dark coat, like a thin road of light; the camera travels along it
-Do not be ashamed of that white hair. | ولا تخجل من ذلك الشيب.
+And that white hair? | وذلك الشيب؟
 The Prophet, peace be upon him, said: do not pull it out. | قال النبي ﷺ: لا تنتفوا الشيب.
 For a Muslim, it will be a light on the last day. | فهو نور للمسلم يوم القيامة.
 
@@ -653,7 +657,7 @@ And it closed the buttons of the small one. | وكانت تُغلق للصغير
 
 @pic the small coat is now a grown one; its strong hand closes the last button of an old coat and stays there
 Lord, have mercy on them, as they raised me when I was small. | ربّ ارحمهما كما ربّياني صغيرًا.
-So close the button slowly. | فأغلق الزرّ على مهل.
+Close the button slowly. | أغلق الزرّ على مهل.
 Somebody once did it slowly for you. | فقد فعلها أحدهم لك على مهل.
 
 === creations-ship | The day the mountain stopped | Creations of Allah | creations
@@ -670,7 +674,7 @@ tags Islam Quran Ships Sea Patience
 page /quran
 @pic a single iron nail drops into flat blue water and sinks past the frame, down and down, into black
 Drop a nail in the sea. Gone. | ألقِ مسمارًا في البحر: اختفى.
-Now take the same metal, and build a mountain. | والآن خذ المعدن نفسه وابنِ جبلًا.
+Now take the same metal, and build a mountain, hollow inside. | والآن خذ المعدن نفسه وابنِ جبلًا أجوف.
 It floats. | إنه يطفو.
 
 @pic side view, cut open: a huge red hull with rooms full of air presses a bowl into the sea; small blue arrows press back from below
@@ -680,16 +684,14 @@ That is how a mountain can walk on the sea. | وهكذا يمشي جبل على 
 
 @pic pull back in time: the hull becomes wood, the boxes become one big sail, round with wind, under a wide sky
 The Qur'an calls ships one of God's signs. Like mountains. | السفن في القرآن آية من آيات الله، كالجبال.
-And then it says something to people who sail: | ثم يقول لمن يركب البحر:
-if He wills, He makes the wind stand still. | إن يشأ يسكن الريح.
-And the ships stand motionless, on the back of the sea. | فيظللن رواكد على ظهره.
+And then it says: if He wills, He makes the wind stand still. | ثم يقول: إن يشأ يُسكن الريح.
+And they stand motionless, on the back of the sea. | فيظللن رواكد على ظهره.
 
 @pic the sail falls flat like a wet cloth; the sea turns to glass; the tiny ship and its exact mirror image, nothing moves
 No wind. No land. Nothing to do but wait. | لا ريح، ولا أرض، ولا شيء إلا الانتظار.
 
 @pic the glass sea breaks; loud engines, a wall of coloured boxes slides through the whole frame, higher than a city
-We read that today, and we think: | نقرأ ذلك اليوم ونقول في أنفسنا:
-we have engines now. | عندنا الآن محرّكات.
+But we have engines now. | لكن عندنا الآن محرّكات.
 
 @pic from high above: a thin blue line through yellow sand, a ship like a red pin; sand blows across, the pin turns and jams sideways
 March, 2021. The Suez Canal. | مارس، عام 2021، قناة السويس.
@@ -712,7 +714,8 @@ The sea has the same Lord in both. | وربّ البحر واحد في الحا�
 
 === creations-fire | Fire inside a green tree | Creations of Allah | creations
 src Qur'an 36:78 to 80: who will give life to these bones? The One who made them the first time, who made fire for you from the green tree
-src Tafsir Ibn Kathir on 36:77 to 80: the man with the dry bone; the two trees of Arabia whose green branches give fire when rubbed
+src Tafsir al-Qurtubi on 36:80: water and fire do not live together, and He brought one out of the other; two trees of the Arabs, markh and afar, whose branches give fire when rubbed while water still drips from them
+src Tafsir Ibn Kathir on 36:77 to 80, from Mujahid, Qatadah and others: the man who crumbled a dry bone in front of the Prophet (reports differ on who he was)
 src University of Illinois, Ask the Van, Wood Energy: the energy in burning wood came from sunlight
 cover Wet wood. Real fire.
 cap This branch is green and full of water.
@@ -721,8 +724,8 @@ cap Who do you miss?
 tags Islam Quran Fire Hope Life
 page /three-lives
 @pic a green branch across the whole frame, cut at one end, a fat drop of water hangs from it; deep inside the wood, a small orange point
-This branch is green, and full of water. | هذا الغصن أخضر ومليء بالماء.
-And there is a fire hiding inside it. | وفي داخله نار مختبئة.
+Inside this wet branch, a fire is hiding. | في داخل هذا الغصن الرطب نار مختبئة.
+It is green. Cut it, and it drips. | إنه أخضر، إن قطعته قطر منه الماء.
 
 @pic a bucket of water falls on a campfire, white steam fills the frame; out of the steam comes the leaf of a tree
 Water kills fire. Every child knows that. | الماء يقتل النار، وكل طفل يعرف ذلك.
@@ -738,9 +741,9 @@ Then one cold night, somebody lights it. | ثم في ليلة باردة، يش�
 And the old sunshine comes out again. | فتخرج تلك الشمس القديمة من جديد.
 You are warming your hands on a summer long ago. | أنت تدفئ يديك بصيف مضى.
 
-@pic the hearth becomes a camp in a wide desert at night; two green sticks are rubbed one on the other until a thin line of smoke goes up
+@pic the hearth becomes a camp in a wide desert at night; two green sticks, wet at the ends, are rubbed one on the other until a thin line of smoke goes up
 The old Arabs told of two trees. | وعرف العرب قديمًا شجرتين،
-Rub a green branch of one on the other, and you have fire. | تحكّ غصنًا أخضر من هذه بتلك، فتخرج النار.
+Rub their branches together, still dripping, and you have fire. | تحكّ غصنًا من هذه بغصن من تلك، وهما يقطران ماءً، فتخرج النار.
 
 @pic daylight, bare ground; a dry white bone is pressed in a stranger's closed fist; dust runs out between the fingers and the wind takes it
 The early teachers tell of a man with a dry bone. | ويروي المفسّرون الأوائل عن رجل معه عظم بالٍ.
@@ -760,7 +763,7 @@ has not lost anyone. | لا يضيع عنده أحد.
 
 === creations-garden | What no eye has seen | Creations of Allah | creations
 src Sahih al-Bukhari 3244 and Sahih Muslim 2824: I have prepared for My good servants what no eye has seen, no ear has heard, and no human heart has thought of
-src Qur'an 32:16 to 17: they leave their beds at night, pray and give; no soul knows what is hidden for them
+src Qur'an 32:16 to 17: they leave their beds, pray and give (the night prayer, say most; ad-Dahhak said the prayers of night and dawn in company); no soul knows what is hidden for them
 src Tafsir Ibn Kathir on 32:17, from al-Hasan al-Basri: they hid their deeds, so God hid their reward
 src NASA Science, Tour of the Electromagnetic Spectrum, Visible Light: we can only see a small portion of this radiation
 cover We cannot show you this
@@ -774,7 +777,7 @@ This film cannot show you what it is about. | هذا الفيلم لا يستط�
 Nobody can. | ولا أحد يستطيع.
 
 @pic the frame fills quickly, one picture sliding over the other: a red sea at sunrise, snow under a street lamp, a table with all the family's cups
-Let us try anyway. | لنحاول على أي حال.
+Let us try anyway. | فلنحاول على أي حال.
 The most beautiful thing you ever saw. | أجمل شيء رأيته في حياتك.
 The sea, one morning. Snow, one night. | البحر ذات صباح، والثلج ذات ليلة.
 Somebody coming home. | وشخص عاد إلى البيت.
@@ -794,10 +797,10 @@ and what no human heart has ever thought of. | ولا خطر على قلب بش�
 @pic a brush comes to the empty frame, touches it with one short line, stops, and is put down again
 So whatever you are picturing now, it is something else. | فمهما تخيّلت الآن، فهو شيء آخر.
 
-@pic pull back out of the window of that room; a whole town asleep, dark blue; one small window has a lamp
+@pic pull back out of the window of that room; a whole town asleep, dark blue; one small window has a lamp, and in it an empty bed with the blanket thrown back
 And who is it for? | ولمن هو؟
-In the Qur'an, it is night. Everybody is asleep. | في القرآن، المشهد ليل، والناس نيام.
-Some people leave their warm beds, and talk to God. | وأناس يتركون فُرُشهم ويدعون ربهم.
+The Qur'an shows you their beds. It is night, and nobody is in them. | يريك القرآن مضاجعهم: ليل، ولا أحد فيها.
+They are up, talking to God, in fear and in hope. | قاموا يدعون ربهم خوفًا وطمعًا.
 And they give from what they have. | وينفقون مما رزقهم.
 
 @pic a folded blanket, a small rug on the floor, a coin left on a neighbour's step; the lamp goes out before anyone looks
@@ -805,9 +808,9 @@ No picture. No applause. | لا صورة، ولا تصفيق.
 @verse 32:17
 
 @pic a plain closed box beside an identical closed box, the same size, both without a name
-An early scholar saw the secret in that. | ولاحظ أحد العلماء الأوائل السرّ في ذلك.
+And long ago, somebody noticed why. | وقديمًا، انتبه أحد العلماء إلى السبب.
 They hid what they did. | أخفوا أعمالهم،
-So God hid what He will give them. | فأخفى الله لهم ما أعدّه لهم.
+So God hid what He will give them. | فأخفى الله ما أعدّه لهم.
 
 @pic the empty frame on the wall in the dark; the small painter hangs a cloth over it and goes out on tiptoe
 Tonight, do one good thing. | افعل الليلة خيرًا واحدًا.

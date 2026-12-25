@@ -1,57 +1,59 @@
 === made-coffee | The drink that kept them awake | Made by Muslims | made
 src Folger Shakespeare Library and Middle East Institute (National University of Singapore), papers on the history of coffee: the first sure traces are among worshippers in Yemen in the 15th century, who drank it to stay awake for the night; the beans came from Ethiopia; coffee houses in England from 1650, a penny a cup
-src Medievalists.net (2025) on coffee in Mecca: the ban of 1511, the governor who had the sellers arrested and the coffee burned
-src Atlas Obscura, "Was coffee ever illegal?" (with the historians Ralph Hattox and Baki Tezcan): the ban lasted only weeks; a higher authority said to watch the meetings and let people have their coffee
-src "Coffee, the Wine of Islam": the big red clay vessel, the small cup passed to the right, the words "there is no god but God" (a 16th century report from Cairo)
-src Wikipedia, "Coffee" and "History of coffee": the goats and their herder appear in writing only in 1671
-cover Arrested for coffee
-cap They burned it in the street.
-cap The crime? It kept people awake.
-cap The first drinkers we know of had a beautiful reason. How do you take yours?
+src Ralph Hattox, Coffee and Coffeehouses (1985), from al-Jaziri's 16th century book on coffee: in Cairo the big red clay vessel, the small cup passed to the right, the words "there is no god but God"
+src Medievalists.net (2025) on coffee in Mecca: in 1509 the governor had the sellers arrested and the coffee burned; in June 1511 the market inspector banned it, because the gatherings looked to him like taverns
+src Atlas Obscura, "Was coffee ever illegal?" (with the historians Ralph Hattox and Baki Tezcan): the ban lasted only weeks; the answer from above, from Cairo, was to watch the meetings and let people have their coffee
+src The goats and their herder appear in writing only in 1671 (Antonio Faustus Nairon, Rome)
+cover Coffee was once a crime
+cap In Mecca they once arrested the sellers and burned the coffee.
+cap The first drinkers we know of had a beautiful reason to stay awake.
+cap How do you take yours?
 tags Islam Coffee History Yemen Mecca Night
 page /good-life
 @pic A small cup of black coffee stands behind the bars of a tiny iron cage on the bench. The steam slips out between the bars.
-People were once arrested for selling this. | كان الناس يُعتقلون لأنهم يبيعون هذا.
+People were once arrested for selling this. | كان الناس يومًا يُعتقلون لأنهم يبيعون هذا.
 Coffee. | القهوة.
 
-@pic The cage is lifted away. A handful of green beans rolls over a map from Ethiopia, across a strip of sea, to the mountains of Yemen, and turns brown on the way.
-Forget the story of the dancing goats. | انسَ حكاية الماعز الراقصة.
-Nobody wrote that down until two hundred years later. | لم يكتبها أحد إلا بعد مئتي عام.
-The first coffee drinkers we are sure of were in Yemen, | أول من نعرف يقينًا أنهم شربوها كانوا في اليمن،
+@pic The cage is lifted away. A handful of green beans rolls over a map from Ethiopia, across a strip of sea, to the mountains of Yemen, and turns brown on the way. A small wooden goat is pushed off the edge of the bench.
+The plant came from Ethiopia. | جاءت النبتة من الحبشة.
+The first cups we are sure of were in Yemen, | وأوّل أقداح نعرفها يقينًا كانت في اليمن،
 more than five hundred years ago. | قبل أكثر من خمسمئة عام.
-They wanted to pray at night, and their eyes kept closing. | أرادوا قيام الليل، وكان النعاس يغلبهم.
+And the dancing goats? That story was written two hundred years later. | والماعز الراقصة؟ حكاية لم تُكتب إلا بعد ذلك بمئتي عام.
+These people wanted to pray at night, and their eyes kept closing. | هؤلاء أرادوا قيام الليل، وكان النعاس يغلبهم.
 
 @pic Night. One oil lamp, a wide red clay jar on the floor, a small cup going from hand to hand around a circle; we see only the hands.
 The habit reached Cairo. | ووصلت العادة إلى القاهرة.
 One big red jar. One small cup, passed to the right. | جرّة حمراء كبيرة، وقدح صغير يدور إلى اليمين.
-And while they drank, they said: there is no god but God. | وهم يشربون ويقولون: لا إله إلا الله.
+And while they drank, they said: there is no god but God. | وكانوا يقولون وهم يشربون: لا إله إلا الله.
 
 @pic A bright square in daylight. Sacks are thrown on a small fire; one cup rolls away and does not break.
-Then a governor in Mecca saw people drinking at night, | ثم رأى حاكم في مكة ناسًا يشربونها ليلًا،
-and he did not like the look of it. | فلم يعجبه الأمر.
-In 1511 he banned it. | وفي عام 1511 منعها.
-Sellers were arrested. The coffee was burned. | اعتُقل الباعة، وأُحرق البُنّ.
+But in Mecca, the men in charge did not like the look of it. | لكن المشهد لم يعجب أصحاب الأمر في مكة.
+People up late, in a circle, passing a cup. Like a tavern, they said. | ناس يسهرون في حلقة وقدح يدور بينهم. قالوا: كأنها حانة!
+Sellers were arrested. Coffee was burned. | اعتُقل الباعة، وأُحرق البُنّ.
+In 1511 it was banned. | وفي عام 1511 مُنعت القهوة.
 
 @pic A folded letter with a wax seal slides across the bench, stops against the fallen cup, and the cup stands up.
 It lasted a few weeks. | ودام ذلك أسابيع قليلة.
-Then an answer came from higher up. | ثم جاء الجواب من سلطة أعلى:
+Then an answer came from Cairo, from higher up. | ثم جاء الجواب من القاهرة، من سلطة أعلى.
 Watch the bad meetings. Let the people have their coffee. | راقبوا المجالس المريبة، ودعوا للناس قهوتهم.
 
 @pic One cup, seven tables: a mat, a brass tray, a wooden counter, a kitchen at dawn with one window lit.
-It went to Istanbul, then to London. | فذهبت إلى إسطنبول، ثم إلى لندن.
+It went to Istanbul, then to London. | ثم سافرت إلى إسطنبول، ثم إلى لندن.
 There, a penny bought a cup, and a place in the conversation. | وهناك كان البنس يشتري فنجانًا ومكانًا في الحديث.
 Tomorrow, half asleep, you will hold a cup too. | وغدًا ستمسك فنجانك أنت أيضًا، نصف نائم.
 Its first job was to keep someone awake with God. | كانت مهمّتها الأولى أن تُعين الناس على السهر في ذكر الله.
 
 === made-hospital | A hospital with no bill | Made by Muslims | made
-src The endowment deed of the hospital of Sultan Qalawun, Cairo, dated Safar 685 (1286), printed in Ahmad Isa, Tarikh al-Bimaristanat fi al-Islam: cotton beds, palm leaf fans, a covered bowl for each patient alone, medicine for the poor at home, clothes on leaving, nothing asked in return
-src Al-Maqrizi, al-Khitat, "al-Maristan al-Kabir al-Mansuri": the illness in Damascus, the promise, eleven months of building, the cup and the words "for the king and the slave"
-src Linda Northrup, "Qalawun's Patronage of the Medical Sciences", Mamluk Studies Review 5 (2001), University of Chicago: the promise may be a later story (the film says "they say"), the deed covers Muslims only (the film says so), an eye clinic stands on the site
-src Ibn Abi Usaybia, Uyun al-Anba (13th century): the older hospital of Baghdad treated Muslims, Jews and Christians
+src The endowment deed of the hospital of Sultan Qalawun, Cairo, dated Safar 685 (1286), printed in Ahmad Isa, Tarikh al-Bimaristanat fi al-Islam: a separate bowl for each patient, "not shared with another patient, and covered", palm leaf fans "for use in the heat", medicine for the poor at home, clothes on leaving, nothing asked in return; and "no Jew and no Christian" among the patients or the doctors
+src Al-Maqrizi, al-Khitat, "al-Maristan al-Kabir al-Mansuri": the illness in Damascus, the promise, eleven months and some days of building, the cup and the words "for people like me and those below me, for the king and the slave"
+src Linda Northrup, "Qalawun's Patronage of the Medical Sciences", Mamluk Studies Review 5 (2001), University of Chicago: the promise may be a later story (the film says "they say")
+src Ibn Abi Usaybia, Uyun al-Anba (13th century): it was the rule of the hospital in Baghdad to treat Muslims and people of other faiths
+src Qalawun VR Project (Research Institute for Languages and Cultures of Asia and Africa, Tokyo), "The Later Years of Qalawun Hospital": today it is an eye hospital on the same site
+flag The film says openly that this hospital's founding paper shut out Jews and Christians. It is written there, and someone would point it out if we did not.
 cover Come in. It is free
 cap You are sick. You have no money. You live in the year 1286.
-cap One hospital had an answer, and we can still read it.
-cap What would you put on the list?
+cap One hospital had an answer, and we can still read its rules.
+cap What would you add to the list?
 tags Islam History Hospital Cairo Medicine Kindness
 page /health
 @pic A clay bowl with a lid stands alone on a craftsman's bench. A hand lifts the lid, steam rises, and inside the bowl there is a tiny courtyard with a fountain and rows of beds.
@@ -60,73 +62,75 @@ Come in. | تفضّل بالدخول.
 This is Cairo, more than seven hundred years ago. | هذه القاهرة، قبل أكثر من سبعمئة عام.
 
 @pic The courtyard turns into a soldier's tent; a small medicine jar is pushed under the cloth, and a helmet beside it slowly becomes a crown.
-They say it began with a soldier in terrible pain. | يُروى أن القصة بدأت بقائد اشتدّ به الألم.
+They say it began with a commander in terrible pain. | يُروى أن القصة بدأت بأمير اشتدّ به الألم.
 A hospital in Damascus sent him medicine, and he got well. | فجاءه الدواء من مستشفى في دمشق، فشُفي.
 He promised God: if I ever rule, I will build one. | فنذر لله: إن صرت سلطانًا بنيت مثله.
 Then he became the sultan. | ثم صار سلطانًا.
 
 @pic A long paper scroll unrolls along the bench; every line of writing rises from the page and becomes a small object: a bed, a fan, a bowl, a folded shirt.
-He built it in eleven months. | فبناه في أحد عشر شهرًا.
-And we can still read its rules. | وما زلنا نقرأ شروطه إلى اليوم.
-Beds with cotton. Palm fans for the hot days. | أسرّة بفرش من القطن، ومراوح من الخوص للحرّ.
-Your own bowl, with a cover, and nobody shares it. | وإناء لك وحدك، مغطّى، لا يشاركك فيه أحد.
-If you are poor and sick at home, the medicine comes to you. | وإن كنت فقيرًا مريضًا في بيتك، جاءك الدواء.
-When you are well, you leave with clothes. | وإذا شُفيت، خرجت بكسوة.
-And nothing is asked in return. | من غير اشتراط لعوض من الأعواض.
-
-@pic The scroll stops at one line. A second, older page slides in beside it, from another city, and the lamp on the bench lights both.
-It was not perfect. This paper speaks only of Muslims. | لم يكن كاملًا، فهذه الوثيقة للمسلمين وحدهم.
-In Baghdad, an older hospital treated Jews and Christians too. | وفي بغداد مستشفى أقدم كان يعالج اليهود والنصارى أيضًا.
+We can still read the rules of his hospital. | وما زلنا نقرأ شروط مستشفاه إلى اليوم.
+Palm fans for the hot days. | مراوح من الخوص لأيام الحرّ.
+Your own bowl, with a cover. Nobody shares it. | وإناء لك وحدك، مغطّى، لا يشاركك فيه مريض آخر.
+If you are poor and sick at home, medicine can come to you. | وإن كنت فقيرًا مريضًا في بيتك، جاءك الدواء.
+When you are well, you leave with clothes to wear. | وإذا شُفيت، خرجت بكسوة.
+And nothing is asked in return. | من غير اشتراطٍ لعوضٍ من الأعواض.
 
 @pic One glass cup is filled from the same jug as a row of patients' cups, and it is carried to an empty throne.
-When it was ready, the sultan asked for a cup, | ولمّا اكتمل البناء، طلب السلطان قدحًا
-the same drink the patients got. | من شراب المرضى نفسه.
-He drank it, and said: this is for people like me, | فشربه وقال: قد وقفت هذا على مثلي
+When it was ready, the sultan asked for a cup | ولمّا اكتمل البناء، طلب السلطان قدحًا
+of the drink the patients got. | من شراب المرضى.
+He drank it, and said: this is for people like me, | فشربه وقال: قد وقفتُ هذا على مثلي
 and everyone below me. For the king, and for the slave. | فمن دوني، على الملك والمملوك.
+
+@pic The scroll stops at one line, and a small wooden door shuts on it. Then a second, older page slides in from another city; on that page the same door stands open.
+But not for everyone. | لكنه لم يكن للجميع.
+The same paper shuts the door on Jews and Christians. | فالوثيقة نفسها تغلق الباب في وجه اليهود والنصارى.
+In Baghdad, long before, a hospital had let them in. | وفي بغداد، قبل ذلك بزمن طويل، كان مستشفى يعالجهم.
 
 @pic The little courtyard closes into the bowl. Beside it on the bench lies a modern pair of glasses, and the lamp shines through one lens.
 Seven hundred years later, on the same spot, | وبعد سبعمئة عام، في المكان نفسه،
 doctors still take care of people's eyes. | ما زال الأطباء يعالجون عيون الناس.
+The sultans are gone. The door is still open. | ذهب السلاطين، وبقي الباب مفتوحًا.
 
 === made-university | The school a woman built, they say | Made by Muslims | made
-src Wikipedia, "Fatima al-Fihriya" and "University of al-Qarawiyyin" (after the historians Roger Le Tourneau, Jonathan Bloom and others): the story first written by Ibn Abi Zar in the 14th century, the inheritance, the fast, the year 245 (859); the carved board with the name Dawud ibn Idris and the year 877; doubts about the title "oldest university"; the library of 1349
-src TED Ideas and Hazlitt, interviews with the architect Aziza Chaouni, born in Fez: asked in 2012 to save the library; her great grandfather had come by donkey to study there; she had never been inside until she was asked
-cover Was she real?
+src Ibn Abi Zar, Rawd al-Qirtas (Fez, about 1326): the first to tell the story, with the inheritance, the fast, and the year 245 (859)
+src Wikipedia, "University of al-Qarawiyyin", after Gaston Deverdun, Chafik Benchekroun and Peter Nagy: the carved cedar board found under plaster in the 20th century, with the name of the prince Dawud ibn Idris and the year 263 (877); some historians think the board came from another mosque, some think it is the true founding stone, and some doubt that she lived; the title "oldest university" is debated, and sure signs of teaching begin in the 12th century
+src TED Ideas and Hazlitt (2016), with the architect Aziza Chaouni: asked in 2012 to repair the library; her great grandfather came on a donkey to study there; "I did not set foot in the library until I was asked"
+flag Many Muslims love Fatima al-Fihri, and the film says that historians cannot prove she built this mosque, or that she lived. It says it gently and does not say the story is false. You decide if you want it.
+cover Who built this?
 cap One woman we cannot prove.
 cap One woman we can.
-cap The same building in Fez needed both. Who built the place where you learned?
+cap The same building in Fez, eleven hundred years apart. Who built the place where you learned?
 tags Islam History Women Fez Learning Books
 page /heroes
-@pic A carved wooden door, no bigger than a book, stands closed on the bench. Light comes through its keyhole from a lamp behind it.
-Nobody can prove that this woman was real. | لا أحد يستطيع أن يثبت أن هذه المرأة وُجدت.
-But listen to what they say. | لكن اسمع ما يُروى عنها.
+@pic A carved wooden door, no bigger than a book, stands closed on the bench. Light comes through its keyhole from a lamp behind it. A small paper label hangs on the handle: Fatima al-Fihri.
+They say a woman built this. | يقولون إن امرأة بنت هذا المكان.
+In Fez, in Morocco, they have said it for seven hundred years. | في فاس، بالمغرب، يقولون ذلك منذ سبعمئة عام.
 
 @pic The door opens on a courtyard being built: stones, a well, a rope and a bucket, a date and a cup of water waiting beside an empty mat.
-She came to Fez, in Morocco, with her family. | جاءت مع أهلها إلى فاس في المغرب.
-Her father died, and left her a fortune. | ومات أبوها وترك لها مالًا كثيرًا.
-She spent it on a mosque. | فأنفقته على بناء مسجد.
+Her father died, and left her a fortune. | مات أبوها، وترك لها مالًا كثيرًا.
+She did not keep it. She built a mosque. | فلم تحتفظ به، بل بنت مسجدًا.
 And she fasted until the day it was finished. | وصامت حتى اكتمل البناء.
 
 @pic The courtyard fills with small book stands, one lamp beside each, century after century, until there are hundreds.
-People came there to pray, and then to study. | جاء الناس ليصلّوا، ثم ليتعلّموا.
-More than eleven hundred years later, they still do. | وبعد أكثر من ألف ومئة عام، ما زالوا يأتون.
-Some call it the oldest university in the world. | ويسمّيها بعضهم أقدم جامعة في العالم.
+People came there to pray, and in time, to study. | جاء الناس ليصلّوا، ثم مع الأيام ليتعلّموا.
+Some call it the oldest university in the world. | ويرى بعضهم أنه أقدم جامعة في العالم.
 
 @pic A small hammer knocks old plaster from a wall. Behind it a dark cedar board appears, with carved letters full of dust.
-But her story was first written down | لكن قصتها لم تُكتب أول مرة
-more than four hundred years after her. | إلا بعد أكثر من أربعمئة عام.
-And under old plaster, workers found a board | وتحت الجصّ القديم وجد العمّال لوحًا
-with another name on it. A prince. | عليه اسم آخر: اسم أمير.
-So historians argue. About the title, and about her. | لذلك يختلف المؤرّخون: في اللقب، وفيها هي.
+Then workers looked under some old plaster, | ثم كشف العمّال جصًّا قديمًا،
+and found a carved board with another name. A prince. | فوجدوا لوحًا منقوشًا عليه اسم آخر: اسم أمير.
+And her story? Nobody wrote it down | أما قصتها فلم يكتبها أحد
+until more than four hundred years after her. | إلا بعد أكثر من أربعمئة عام من زمنها.
+So historians argue. Does the board belong here? Did she live at all? | لذلك يختلف المؤرّخون: أهذا مكان اللوح أصلًا؟ وهل عاشت هي حقًّا؟
+We cannot prove it. | لا نملك دليلًا قاطعًا.
 
 @pic The dust settles on a roll of architect's drawings. A pencil, a ring of old keys, and a donkey's bell lie on them.
-Now a woman we can prove. | والآن امرأة لا شكّ فيها.
-Her great grandfather rode a donkey to Fez, to study there. | جاء جدّها الأكبر على حمار ليدرس هناك.
-She was born in that city, and became an architect. | ووُلدت هي في فاس، وصارت مهندسة معمارية.
-She had never once been inside the library. | ولم تدخل تلك المكتبة قطّ،
+But here is a woman we can prove. | لكن إليك امرأة لا شكّ فيها.
+Her great grandfather came to Fez on a donkey, to study there. | جاء جدّها الأكبر إلى فاس على حمار، ليدرس هناك.
+She was born in that city, and became an architect. | ووُلدت هي في المدينة، وصارت مهندسة معمارية.
+She had never once been inside its library. | ولم تدخل مكتبة الجامع قطّ،
 Then, in 2012, they asked her to save it. | حتى طُلب منها عام 2012 أن تنقذها.
 
-@pic The small door again, open now. A hand takes a pencil and writes a name, neatly, on the inside of the door frame; the picture ends before we can read it.
+@pic The small door again, open now. A hand takes a pencil and writes a name on the inside of the door frame, slowly, until we can read all of it: Aziza Chaouni.
 If a woman builds something near you, | إذا بنت امرأة شيئًا بقربك،
 write her name down. | فاكتب اسمها.
 Today, while you still know it. | اليوم، وأنت ما زلت تعرفه.
@@ -134,11 +138,11 @@ Today, while you still know it. | اليوم، وأنت ما زلت تعرفه.
 === made-zero | The empty space that runs the world | Made by Muslims | made
 src Menso Folkerts (University of Munich), "The Early Texts on Hindu Arabic Calculation": al-Khwarizmi's book on how the Indians count (Baghdad, about 825), nine signs and a small circle put in a place to show that it is empty
 src Science Friday, "The Origin of the Word Zero": shunya (empty) in India, sifr (empty) in Arabic, then both "zero" and "cipher"; Fibonacci learned these numbers from a teacher in what is now Algeria
-src Swiss National Museum, blog on the arrival of the numerals: Florence forbade them in 1299, they seemed too easy to falsify
+src Dirk Struik, "The Prohibition of the Use of Arabic Numerals in Florence" (1968), and the Swiss National Museum, blog on the arrival of the numerals: in 1299 the guild of the money changers of Florence forbade the new numbers in their account books; the usual explanation is that they were too easy to falsify (the film says "people say")
 cover Nothing, and it was banned
 cap Write 500. Now rub out the nothing.
-cap One city was so afraid of the zero that it banned it.
-cap Where do you use it first in the morning?
+cap The bankers of Florence did not want this sign in their books.
+cap Where did you meet it first this morning?
 tags Islam Mathematics Zero History Science India
 page /words
 @pic The number 500 stands on the bench in heavy brass. A finger flicks the two round zeros off the table. The 5 is suddenly alone, and very small.
@@ -153,68 +157,68 @@ It came from India. They called it: empty. | جاءت من الهند، وكان
 @pic A book opens beside the sand. The nine signs climb onto the page and stand in a row; there is a gap, and the small circle hurries to fill it.
 Twelve hundred years ago, a scholar in Baghdad | قبل ألف ومئتي عام، كتب عالم في بغداد
 wrote a book about how the Indians count. | كتابًا عن حساب أهل الهند.
-With nine signs, he explained, you can write any number. | قال: بتسعة أشكال تكتب أيّ عدد.
+With nine signs, he explained, you can write any number. | وبيّن أنك بتسعة أشكال تكتب أيّ عدد.
 And if a place is empty, do not leave it empty. | وإذا خلا مكان فلا تتركه خاليًا.
-Put the small circle there, to keep the seat. | ضع فيه الدائرة الصغيرة لتحفظ المكان.
+Put the small circle there, to keep the seat. | ضع فيه دائرة صغيرة تحفظ المكان.
 
 @pic The circle crosses the sea on a boy's writing board. On the far shore it splits in two: one half becomes a zero, the other a small lock.
 An Italian boy learned it in what is now Algeria, | تعلّمها فتى إيطالي فيما يُعرف اليوم بالجزائر،
 and took it home. | وحملها إلى بلده.
-Even its Arabic name came along. | وسافر معها اسمها العربي: صِفر.
+Its Arabic name came along. | وسافر معها اسمها العربي: صِفر.
 From that one word, we got two: zero, and cipher. | ومنه جاءت كلمتان: زيرو، وشيفرة.
 
 @pic A merchant's account book at night. A pen adds one tiny tail to a zero: it is a six. Another tail, on another zero: a nine. A heavy stamp comes down on the page.
-Then, in 1299, the city of Florence got nervous. | ثم في عام 1299 قلقت مدينة فلورنسا.
-Give a zero a small tail, and it is a six. | أضف إلى الصفر ذيلًا صغيرًا فيصير ستة.
-Or a nine. Anybody could change a bill. | أو تسعة. فيستطيع أيّ أحد أن يغيّر الحساب.
-So the new numbers were banned. | فمُنعت الأرقام الجديدة.
+Then, in 1299, the money changers of Florence said: | ثم في عام 1299 قال صرّافو فلورنسا:
+not in our account books. | لا نريدها في دفاترنا.
+Why? People say it was too easy to cheat. | لماذا؟ يقال لأن الغشّ بها سهل.
+Give a zero a small tail, and it is a six. Or a nine. | أضف إلى الصفر ذيلًا صغيرًا، فيصير ستة أو تسعة بأرقامهم.
 
 @pic The stamp lifts. Under it the zero is still there. It rolls off the page into a phone lying on the bench, and the screen lights up.
 You can see who won. | وأنت تعرف من انتصر.
-Your phone thinks with two signs only. | هاتفك يفكّر برمزين فقط،
-One of them is this one. | وأحدهما هذا.
-Respect the empty seat. It may be holding everything up. | احترم المكان الفارغ، فقد يكون هو الذي يحمل كل شيء.
+Your phone does everything with only two signs. | هاتفك يفعل كل شيء برمزين اثنين فقط.
+And one of them is nothing. | وأحدهما: لا شيء.
 
 === made-robot | The band that never took a breath | Made by Muslims | made
-src Al-Jazari's Book of Ingenious Devices (1206), the boat with four musicians, explained part by part on aljazaribook.com: water, a tipping bucket, a scoop wheel, pegs on an axle that move rods and hands, air pushed through a whistle, about once every half hour
-src The same site on the working model of Noel Sharkey (University of Sheffield): move the pegs and the rhythm changes; whether al-Jazari did this himself is not known (the film says so)
+src Al-Jazari's Book of Ingenious Devices (1206), the boat with four musicians, explained part by part on aljazaribook.com: a flute player, a harp player and two tambourine players of jointed copper; water, a tipping bucket, a scoop wheel, pegs on an axle that move rods and hands, air pushed through a whistle, about once every half hour, "without outside intervention"
+src The same site on Noel Sharkey (University of Sheffield), who rebuilt one drummer: move the pegs and the rhythm changes; whether al-Jazari did this himself, "we will never know" (the film says so)
 src National Geographic, "Ismail al-Jazari": he served the rulers of a town in what is now Turkey, described more than a hundred devices, and thanked the "ancient scholars and wise men" before him
+flag The film shows musical instruments at a king's party. Scholars differ about music, so some viewers may object; the film gives no opinion on it.
 cover Nobody is breathing
 cap A boat. Four musicians. A king's party.
 cap Eight hundred years ago, and not one of them was alive.
 cap What would you make them play?
-tags Islam History Robots Engineering Music Science
+tags Islam History Robots Engineering Science
 page /heroes
-@pic A small painted boat floats in a wide copper basin on the bench. In it sit four plain wooden figures with no faces, seen from behind, with a flute, a harp and two drums. Their hands move. Their shoulders never rise.
+@pic A small painted boat floats in a wide copper basin on the bench. In it sit four jointed copper figures with no faces, seen from behind, with a flute, a harp and two tambourines. Their hands move. Their shoulders never rise.
 Four musicians play. None of them is breathing. | أربعة موسيقيين يعزفون، ولا أحد منهم يتنفّس.
 
 @pic The camera pulls back: around the basin are cushions, plates of fruit and empty cups. The music stops, and the hands stay in the air.
 Eight hundred years ago, in what is now Turkey, | قبل ثمانمئة عام، في تركيا اليوم،
-this boat floated on a pool at a king's party. | كان هذا القارب يطفو في مجلس ملك.
-A flute, a harp, two drums. Then silence. | مزمار، وجنك، وطبلان، ثم صمت.
+this boat floated on a pool at a king's party. | كان هذا القارب يطفو على بركة في مجلس ملك.
+A flute, a harp, two tambourines. Then silence. | مزمار، وقيثارة، ودفّان، ثم صمت.
 Half an hour later they started again, | وبعد نصف ساعة عادوا يعزفون،
 and nobody had touched them. | ولم يلمسهم أحد.
 
 @pic Two hands lift the deck of the boat like the lid of a box. Inside: a tank, a small bucket on a hinge, a wheel, a long axle.
 Lift the deck. | ارفع سطح القارب.
-Water drips into a bucket. It takes its time. | ماء يقطر في دلو على مهل.
-When the bucket is full, it tips over. | فإذا امتلأ الدلو انقلب.
-The water hits a wheel, and the wheel turns a long bar. | فيضرب الماء عجلة، فتدير العجلة عمودًا طويلًا.
+Water runs into a bucket, until it tips over. | ماء يسيل في دلو، حتى يمتلئ فينقلب.
+It hits a wheel, and the wheel turns a long bar. | فيضرب عجلة، فتدير العجلة عمودًا طويلًا.
 
-@pic Close: the bar turns, a wooden peg on it presses a thin rod, the rod pulls a string, and above, a wooden hand drops onto a drum.
+@pic Close: the bar turns, a peg on it presses a thin rod, the rod pulls, and above, a copper hand drops onto a tambourine.
 On that bar there are little pegs. | وعلى العمود أوتاد صغيرة.
 Every peg pushes a rod. Every rod moves a hand. | كل وتد يدفع قضيبًا، وكل قضيب يحرّك يدًا.
 And the flute? Water, chasing air through a whistle. | والمزمار؟ ماء يطرد الهواء في صفّارة.
 
 @pic The fingers of a craftsman pull one peg out of the bar and push it into another hole. The drum starts again, with a different beat.
 Now pull out one peg, and put it somewhere else. | والآن انزع وتدًا، وضعه في مكان آخر.
-The drummer plays a different rhythm. | فيعزف الطبّال إيقاعًا آخر.
-Did the engineer know that? His book does not tell us. | هل عرف المهندس ذلك؟ لا يخبرنا كتابه.
-But a professor in England built one, moved the pegs, | لكن أستاذًا في إنجلترا صنع مثله، وحرّك الأوتاد،
-and it played something new. | فعزف شيئًا جديدًا.
+Same machine. Different rhythm. | الآلة نفسها، والإيقاع مختلف.
+A professor in England built one of the drummers, and tried it. | صنع أستاذ في إنجلترا نسخة من أحد ضاربي الدفّ، وجرّب.
+It worked. | فنجح.
+Did the old engineer know? We will never be sure. | فهل كان المهندس القديم يعرف؟ لن نعلم يقينًا.
+His book thanks the wise men before him, and says nothing about it. | كتابه يشكر الحكماء من قبله، ولا يقول عن هذا شيئًا.
 
 @pic The bar with its pegs shrinks and shrinks until it lies inside an open phone on the bench. The phone is playing the same drum.
-You change the instructions, and the machine changes. | تتغيّر التعليمات، فتتغيّر الآلة.
+But change the instructions, and the machine changes. | لكن غيّر التعليمات، تتغيّر الآلة.
 Press play on your phone. | شغّل أيّ مقطع في هاتفك.
 Nobody in there is breathing either. | لا أحد هناك يتنفّس أيضًا.
 
@@ -222,6 +226,7 @@ Nobody in there is breathing either. | لا أحد هناك يتنفّس أيض�
 src The Metropolitan Museum of Art, "The Elephant Clock", a page of al-Jazari's book copied in 1315: what happens every half hour, from the bird to the driver of the elephant
 src Medievalists.net (2025), "The Elephant Clock": the tank in the belly, the bowl with a small hole that sinks in half an hour, the ropes, the dragon whose weight lifts the bowl back up
 src National Geographic, "Ismail al-Jazari": the Indian elephant, the Chinese dragons
+src Science Museum Group, "Sinking bowl water clock", and S. R. Sarma's studies of Indian instruments: bowls with a hole measured time in India long before al-Jazari
 cover Wait for the bird
 cap It happens once every half hour.
 cap A bird, a ball, a dragon, and an elephant with a secret.
@@ -237,37 +242,35 @@ A ball rolls out, and falls into a dragon's mouth. | وتخرج كرة فتسق�
 The dragon is heavy now. Down he goes, | يثقل التنّين فينحني إلى الأسفل،
 and drops the ball into a vase. | ويُلقي الكرة في إناء.
 The driver hits the elephant. Bang. | فيضرب السائق الفيل. طَق!
-Half an hour has passed. | لقد مضت نصف ساعة.
 
 @pic The side of the elephant opens like a cupboard. Inside, by the light of a small lamp, there is dark water, and on it one floating bowl.
 But who is counting? Open the elephant. | ولكن من الذي يعُدّ؟ افتح الفيل.
 In his belly there is water, and on the water, a bowl. | في بطنه ماء، وعلى الماء طاسة.
 The bowl has one tiny hole. | وفي الطاسة ثقب صغير جدًّا.
-So it fills slowly. It sinks slowly. | فتمتلئ ببطء، وتغرق ببطء.
-It takes exactly half an hour to drown. | وتحتاج إلى نصف ساعة تمامًا لتغرق.
+It fills. It sinks. That takes half an hour. | فتمتلئ، ثم تغرق، وذلك في نصف ساعة.
 And as it goes under, it pulls a rope. | وحين تغوص، تشدّ حبلًا.
 
 @pic The rope runs up through the tower to the bird. Then the picture turns round: the dragon bends down with the ball, and another rope lifts the bowl out of the water, dripping, empty.
-Good. But then the bowl is at the bottom. | حسنًا، لكن الطاسة الآن في القاع.
+Good. But now the bowl is at the bottom. | حسنًا، لكن الطاسة الآن في القاع.
 Who brings it back up? | فمن يعيدها إلى الأعلى؟
 Look at the dragon again. | انظر إلى التنّين مرة أخرى.
 When he bends down with the ball, | حين ينحني بالكرة،
 his weight lifts the bowl out of the water. | يرفع ثقله الطاسة من الماء.
 It floats. It starts to fill. | فتطفو، وتبدأ تمتلئ من جديد.
 
-@pic The elephant closes. Around its feet lie four small things: a peppercorn branch, a piece of silk, a brass key, and a page with a drawing of this same elephant.
-An elephant from India. Dragons from China. | فيل من الهند، وتنانين من الصين.
-One engineer in what is now Turkey, eight hundred years ago, | ومهندس في تركيا اليوم، قبل ثمانمئة عام،
-who put them on one clock. | جمعها في ساعة واحدة.
+@pic The elephant closes. Around its feet lie four small things: a peppercorn branch, a copper bowl with a hole, a piece of silk, and a page with a drawing of this same elephant.
+The elephant is from India. | الفيل من الهند،
+There, a bowl with a hole had told the time for centuries. | وهناك عرف الناس الوقت قبل ذلك بقرون بطاسة مثقوبة.
+The dragons are from China. | والتنانين من الصين.
+One engineer, eight hundred years ago, put them on one clock. | وجمعها مهندس واحد، قبل ثمانمئة عام، في ساعة واحدة.
 
 @pic The bird on top is still again. Behind the closed belly we hear one drop of water.
-And the best part nobody sees: | وأجمل ما فيها لا يراه أحد:
-the end of every half hour is what starts the next. | نهاية كل نصف ساعة هي التي تبدأ ما بعدها.
+And the best part nobody sees. | وأجمل ما فيها لا يراه أحد:
+The end of every half hour is what starts the next. | نهاية كل نصف ساعة هي التي تبدأ ما بعدها.
 
 === made-soap | A year inside a bar of soap | Made by Muslims | made
 src UNESCO, list of Intangible Cultural Heritage (2024), "Craftsmanship of Aleppo Ghar soap": olive oil, laurel berries gathered in the wild in autumn, cooked in winter, poured on the floor, cut by people in big wooden shoes with a rake, stamped with the family name, stacked in towers for the air, dried six to nine months
-src Ibn Battuta, al-Rihla (1326), on Sarmin near Aleppo: hard soap sent to Cairo and Damascus, and perfumed soap for washing the hands, coloured red and yellow
-src UNESCO (2024), "Tradition of Nabulsi soap making": three things, olive oil, water and lye; men and women in every step; families give it at weddings
+src Ibn Battuta, al-Rihla (1326), on Sarmin near Aleppo: brick coloured soap sent to Egypt and Syria, and "perfumed soap for washing the hands, which they colour red and yellow"
 cover Green on the inside
 cap It looks like an old stone.
 cap Cut it in half.
@@ -300,10 +303,11 @@ and a family picking it in the autumn. | وعائلة تقطف الثمر في �
 
 @pic The berry rolls along the bench and stops at an old map; beside a small town near Aleppo lie one red and one yellow piece of soap.
 This is how they make it in Aleppo, in Syria. | هكذا يصنعونه في حلب، في سوريا.
-Seven hundred years ago, a great traveller came near there. | وقبل سبعمئة عام، مرّ رحّالة كبير قريبًا منها.
-And he stopped to write about the soap. | فتوقّف ليكتب عن الصابون.
+Nobody knows who made the first piece. | ولا أحد يعرف من صنع القطعة الأولى.
+But seven hundred years ago, a great traveller came near there. | لكن قبل سبعمئة عام، مرّ رحّالة كبير قريبًا منها.
+And he stopped to write about the soap. | ولم ينسَ أن يكتب عن الصابون.
 One kind just for the hands, he said, | قال: منه نوع لغسل الأيدي،
-red and yellow, with perfume in it. | يصبغونه بالحمرة والصفرة، ويطيّبونه.
+red and yellow, with perfume in it. | مطيَّب، يصبغونه بالحمرة والصفرة.
 
 @pic Two wet hands under a thin line of water, green foam between the fingers. The water runs away and the hands stay open.
 You will wash your hands in twenty seconds. | ستغسل يديك في عشرين ثانية.
@@ -312,7 +316,7 @@ Smell them. There is a tree in there. | شُمّهما، ففيهما شجرة.
 
 === made-lungs | The road from the heart to the lungs | Made by Muslims | made
 src Ibn al-Nafis, Sharh Tashrih al-Qanun (Commentary on Anatomy in the Canon), in his own words: "there is no opening between them, the body of the heart is solid there"; no visible opening, "and no invisible one, as Galen thought"; the blood goes to the lungs, mixes with the air, and comes back to the left side
-src John B. West, "Ibn al-Nafis, the pulmonary circulation, and the Islamic Golden Age", Journal of Applied Physiology (2008): written at 29, in Cairo; Galen's idea ruled for about a thousand years; Servetus in 1553; nobody knows if Europe had seen his page; found again in Berlin by the Egyptian doctor Muhyo al-Deen al-Tatawi, whose 1924 thesis had only five typed copies
+src John B. West, "Ibn al-Nafis, the pulmonary circulation, and the Islamic Golden Age", Journal of Applied Physiology (2008): written at 29, in Cairo; Galen's idea ruled for about a thousand years; Servetus in 1553; nobody knows if Europe had seen his page; found again in Berlin in 1924 by the Egyptian doctor Muhyo al-Deen al-Tatawi
 cover The wall with no door
 cap For a thousand years, doctors believed in tiny holes nobody had seen.
 cap One young doctor in Cairo wrote: no.
@@ -325,7 +329,7 @@ For a thousand years, doctors said it had holes in it. | وظلّ الأطباء
 
 @pic The thread knocks along the wall, looking for a hole. A magnifying glass passes over it and shows only solid wall.
 The blood passes through, they said, | قالوا: يمرّ الدم من خلالها،
-through holes so small that nobody can see them. | وهي ثقوب صغيرة لا يراها أحد.
+through holes so small that nobody can see them. | وهي ثقوب أصغر من أن يراها أحد.
 A great Greek doctor had written it. | كتب ذلك طبيب يوناني عظيم.
 And who argues with a great doctor? | ومن يجادل طبيبًا عظيمًا؟
 
@@ -342,62 +346,63 @@ It meets the air. And it comes back on the other side. | فيخالط الهوا
 @pic The book closes and slides into a dark shelf among hundreds. Dust falls. A small lamp comes along the shelf and stops.
 Three hundred years later, Europe worked it out too. | وبعد ثلاثمئة عام، توصّلت أوروبا إلى ذلك أيضًا.
 Had anyone there seen his page? Nobody knows. | هل رأى أحد هناك صفحته؟ لا أحد يعلم.
+Most of the world forgot it had ever been written. | ونسي أكثر العالم أنها كُتبت أصلًا.
 Then, in 1924, a young Egyptian was studying in Germany. | ثم في عام 1924، كان شابّ مصري يدرس في ألمانيا.
 In a library in Berlin, he opened an old Arabic book. | وفي مكتبة في برلين، فتح كتابًا عربيًّا قديمًا.
 And there it was. | فإذا هي أمامه.
-He could only make five copies of what he wrote about it. | وما كتبه عنها لم يُطبع منه إلا خمس نسخ.
 
 @pic The paper lungs fill slowly, and the red thread goes round once more, all the way, without stopping.
 Breathe in. | خذ نفسًا.
 Your blood just took the long way round. | لقد سلك دمك الآن الطريق الأطول.
 
-=== made-pox | The doctor who told two illnesses apart | Made by Muslims | made
-src Al-Razi (Rhazes), al-Hawi fi al-Tibb, the chapters on smallpox and measles, in his own words after the word "mine": "nothing belongs to smallpox more than pain in the back with fever", "with measles there is no pain in the back", and for measles "a heavy distress that does not stop"
-src Rachel Hajar, "The Air of History, Part IV: Great Muslim Physicians, Al Rhazes", Heart Views (2013): the earliest known description of smallpox; his small book was translated into Latin, French, English and German and printed in Europe from the 15th to the 19th century
+=== made-pox | The doctor who wrote: mine | Made by Muslims | made
+src Al-Razi (Rhazes), al-Hawi fi al-Tibb, the chapters on smallpox and measles, in his own words after the word "mine": "nothing belongs to smallpox more than pain in the back with fever", "with measles there is no pain in the back", for measles "a heavy distress that does not stop", and "when you are not sure, do not judge until a day or two later"
+src The same pages: the daughter of a man called al-Fath, her spots small like warts, her trouble breathing, a burning in the belly, "and she died"; and the older doctors he copies, who already had names for both illnesses
+src Rachel Hajar, "The Air of History, Part IV: Great Muslim Physicians, Al Rhazes", Heart Views (2013): his small book is the earliest one we have on smallpox and measles; it was translated into Latin, French, English and German and printed in Europe from the 15th to the 19th century
 src World Health Organization, 13 December 2019: "smallpox is the only human disease ever eradicated", declared by the World Health Assembly in May 1980
-cover Mine
+cover One word in the notebook
 cap Two children with the same fever.
-cap One doctor in Baghdad found the small thing that told them apart.
+cap One doctor in Persia found the small thing that told them apart.
 cap Who in your life notices small things?
-tags Islam Medicine Science History Baghdad
+tags Islam Medicine Science History Smallpox
 page /health
 @pic Two small wooden beds stand side by side on the bench, each with a red blanket that rises and falls under one lamp. They look exactly the same.
 Two children. The same fever. | طفلان، والحمّى واحدة.
 In a few days, both will be covered in spots. | وبعد أيام ستغطّيهما البثور.
-But these are two different illnesses. | لكنهما مرضان مختلفان.
-Which one is which? | فأيّهما هذا، وأيّهما ذاك؟
+But one of them has smallpox. Which one? | لكن أحدهما مصاب بالجدري. فأيّهما؟
 
 @pic A notebook as thick as a brick lands on the bench between the beds. Pages turn, full of many different handwritings.
-More than eleven hundred years ago, one doctor kept enormous notebooks. | قبل أكثر من ألف ومئة عام، كان طبيب يملأ دفاتر ضخمة.
+More than eleven hundred years ago, in Persia, one doctor kept enormous notebooks. | قبل أكثر من ألف ومئة عام، في بلاد فارس، كان طبيب يملأ دفاتر ضخمة.
 He copied what others had written: | ينقل فيها ما كتبه غيره:
-Greeks, Indians, Persians, Christians, Muslims. | من يونان وهند وفرس ونصارى ومسلمين.
+Greeks, Indians, Christians, Jews, Muslims. | من يونان وهند ونصارى ويهود ومسلمين.
 Then he wrote one tiny word. Mine. | ثم يكتب كلمة صغيرة: لي.
-And after it, only what he had seen himself. | وبعدها ما رآه هو بنفسه.
+And after it, what he had seen himself. | وبعدها ما رآه هو بنفسه.
 
 @pic The pen writes one short word in red ink, and the light of the lamp gathers on it. The lamp moves on to a small wooden spine beside the first bed.
-Mine, he writes. With smallpox, the back hurts. | لي: لا شيء أخصّ بالجدري من وجع الظهر مع الحمّى.
+With smallpox, the back hurts. | لا شيء أخصّ بالجدري من وجع الظهر مع الحمّى.
 With measles, it does not. | والحصبة لا يكون معها وجع الظهر.
-With measles, look for something else: | أما الحصبة فابحث معها عن شيء آخر:
-a heavy distress that will not go away. | غمّ شديد دائم.
+And when you are not sure, he wrote, | وكتب: ومتى اشتبه عليك
+do not judge. Wait a day, or two. | فلا تحكم إلا بعد يوم أو يومين.
 
-@pic The two blankets change colour, one amber, one blue. Now they can never be mixed up.
-A sore back. A restless child. | ظهر يتألّم، وطفل لا يهدأ.
-Small things. But now he knew before the spots came. | أشياء صغيرة، لكنه صار يعرف قبل أن تظهر البثور.
+@pic The lamp stands beside one bed only. The blanket is flat. On the open page the ink of the last word is still wet.
+One of his patients was somebody's daughter. | وكانت من مرضاه ابنة رجل يُدعى الفتح.
+He wrote what her spots looked like. | فكتب كيف كانت بثورها،
+He wrote that it was hard for her to breathe. | وكتب أن نَفَسها كان ضيّقًا.
+Then he wrote: she died. | ثم كتب: فماتت.
+It is still there, on the page. | وما زالت الكلمة هناك، في الصفحة.
 
 @pic A very small book slides out of the thick one. It grows a new cover again and again, in one language after another, until a row of twelve stands on the bench.
-He also wrote a small book on just these two. | وكتب أيضًا كتابًا صغيرًا عن هذين المرضين وحدهما.
-It is the oldest one we still have, | وهو أقدم ما بقي لنا في ذلك،
-and Europe printed it for centuries. | وظلّت أوروبا تطبعه قرونًا.
+He also wrote a small book on these two illnesses. | وكتب أيضًا كتابًا صغيرًا عن هذين المرضين.
+It is the oldest one we have, and Europe printed it for centuries. | وهو أقدم ما بقي لنا فيهما، وظلّت أوروبا تطبعه قرونًا.
 
-@pic One of the two blankets goes dark and folds itself. The little bed under it is empty and made.
+@pic Both little beds are empty and made, the red blankets folded at the foot. Morning comes through a small window.
 In 1980, the world announced it. Smallpox is gone. | وفي عام 1980 أعلن العالم: انتهى الجدري.
 It is the only human illness we have ever finished. | وهو المرض البشري الوحيد الذي قضينا عليه.
-People fought it for thousands of years. | حاربه الناس آلاف السنين.
-To beat something, first learn what it is. | لكي تغلب شيئًا، اعرف أولًا ما هو.
+Since then, it has not taken anybody's daughter. | ومنذ ذلك اليوم لم يأخذ ابنة أحد.
 
 === made-book | One medical book for six hundred years | Made by Muslims | made
-src Ibn Sina's life in his own words, in Ibn Abi Usaybia, Uyun al-Anba: the sick king of Bukhara, the doctors who had no answer and spoke of him, "I shared in treating him", the library with one subject in each room, "books I had not seen before and have not seen since"
-src Ibn Sina, al-Qanun fi al-Tibb, book two, the rules for testing a medicine: watch if it works every time, and test it on a human body, because what is hot for a man may be cold for a lion
+src Ibn Sina's life in his own words, in Ibn Abi Usaybia, Uyun al-Anba: the sick king of Bukhara, the doctors who had no answer and asked the king to send for him, "I shared in treating him", the library with one subject in each room, "books I had not seen before and have not seen since"; he was not yet eighteen
+src Ibn Sina, al-Qanun fi al-Tibb, book two, the rules for testing a medicine: watch if it works always or most of the time, and test it on a human body, because what is hot for a man may be cold for a lion
 src University of Virginia, Health Sciences Library, "Avicenna": built on Hippocrates, Aristotle, Galen, al-Razi and his own patients; Latin in the 12th century, printed in 1473
 src Izet Masic, Journal of Research in Medical Sciences (2012): still a main textbook at Louvain and Montpellier until 1657
 cover He asked for one thing
@@ -407,44 +412,44 @@ cap Afterwards he asked the king for one favour. What would you have asked for?
 tags Islam Medicine Books History Science
 page /health
 @pic Five thick books lie on the bench, locked together by one brass clasp. The clasp springs open, the books fan out like a hand, and between the pages stand tiny jars, scales and folded beds.
-The king's doctors sent for a teenager. | أطباء الملك أرسلوا في طلب فتى.
+The king's doctors sent for a teenager. | أرسل أطباء الملك في طلب فتى.
 
 @pic One of the tiny beds grows: silk covers, a row of medicine cups beside it, all of them half full.
 The king was ill, and they had no answer. | كان الملك مريضًا، ولم يجدوا جوابًا.
 This was a thousand years ago, in Bukhara. | كان ذلك قبل ألف عام، في بخارى.
 The boy came, and helped them treat him. | فحضر الفتى، وشاركهم في مداواته.
-Then one day he asked the king for a favour. | ثم سأل الملك يومًا أن يأذن له في شيء.
-May I go into your library? | أن يدخل دار كتبه.
+Then one day he asked the king for a favour. | ثم سأل الملك يومًا شيئًا واحدًا:
+May I go into your library? | أن يأذن له في دخول دار كتبه.
 
 @pic A key turns. Behind the door, room after room, chests of books piled on each other; a single candle walks through them.
-Room after room. One subject in each. | بيوت كثيرة، في كل بيت علم واحد.
+Room after room. One subject in each. | بيوت كثيرة، في كل بيت كتب علم واحد.
 He saw books there that he never saw again. | ورأى كتبًا لم يرها من قبل، ولا رآها من بعد.
 
 @pic The candle becomes a lamp in a locked tower; the five books grow on the table beside it, page on page.
 He grew up. He hid from rulers. He sat in prison. | كبر، واختبأ من الحكّام، وسُجن في قلعة.
 And he kept writing. | وظلّ يكتب.
-He put all the medicine he knew into five books: | وجمع ما عرف من الطب في خمسة كتب:
-Greek doctors, Muslim doctors, and his own patients. | من أطباء اليونان والمسلمين، ومن مرضاه هو.
-In Europe, students still learned from them | وظلّ الطلاب في أوروبا يدرسونها
-six hundred years later. | بعد ستمئة عام.
+He put the medicine he knew into five books: | وجمع ما عرف من الطب في خمسة كتب:
+from Greek doctors, from Muslim doctors, from his own patients. | عن أطباء اليونان، وعن أطباء المسلمين، وعن مرضاه هو.
+Six hundred years later, students in Europe still learned from them. | وبعد ستمئة عام، كان طلاب في أوروبا ما زالوا يدرسونها.
 
 @pic A lion made of brass and a man made of wood sit on the two sides of a scale; a small jar is moved from one to the other.
 Today no doctor would use most of it. | اليوم لا يعالج طبيب بأكثر ما فيها.
 But look at his rules for a new medicine. | لكن انظر إلى قواعده في تجربة الدواء.
-See if it works every time, or only by luck. | انظر: هل يدوم أثره، أم كان مصادفة؟
-And test it on people. | وجرّبه على بدن الإنسان،
+Does it work every time, or was it luck? | هل يدوم أثره، أم كان مصادفة؟
+And test it on people. | ولتكن التجربة على بدن الإنسان،
 What is hot for a man may be cold for a lion. | فقد يكون حارًّا للإنسان، باردًا للأسد.
 
 @pic The five books close and the clasp clicks. On top of them lies one old library key.
-The cures got old. The rule did not. | شاخت الأدوية، ولم تشخ القاعدة.
-And it began with a boy who asked: may I read? | وبدأ كل ذلك بفتى سأل: هل لي أن أقرأ؟
+The cures got old. The questions did not. | شاخت الأدوية، ولم تشخ الأسئلة.
+He had stood in front of a king, and asked to read. | وقف يومًا أمام ملك، وسأله أن يقرأ.
 
 === made-earth | He measured the earth from a hill | Made by Muslims | made
-src Al-Biruni, Tahdid Nihayat al-Amakin (finished 1025), in his own words: "here is another way to know the size of the earth, with no need to walk in the deserts"; the fort of Nandana; a drop of 34 minutes of angle; a hill of 652 cubits
-src The same book: the scientists of the caliph al-Mamun walked the desert of Sinjar in two groups and measured the road; the Greek measurement he wanted to check
+src Al-Biruni, Tahdid Nihayat al-Amakin (finished 1025), in his own words: "here is another way to know the size of the earth, with no need to walk in the deserts"; "I happened to be staying in the fort of Nandana"; a drop of 34 minutes of angle; a hill of about 652 cubits
+src The same book: the scientists of the caliph al-Mamun walked the desert of Sinjar in two groups and measured the road, to check the number in the Greek books
+src Encyclopaedia Britannica, "Eratosthenes": the Greek scholar who measured the earth by shadows, in the 3rd century before our era
 src ThatsMaths, Peter Lynch (University College Dublin), on al-Biruni and the size of the earth (2021): the famous accuracy, within one part in a hundred, is "highly dubious", because he made no allowance for the bending of light in the air (the film says so)
 cover The whole earth, from one hill
-cap Two teams walked through a desert to do this.
+cap The Greeks did it with shadows. Two teams did it on foot.
 cap He climbed a hill, and needed two numbers.
 cap Where is the highest place you have ever stood?
 tags Islam Science Earth History Mathematics
@@ -453,16 +458,15 @@ page /words
 One man measured the whole earth. | رجل واحد قاس الأرض كلها.
 He did it from the top of a hill. | وفعل ذلك من فوق جبل.
 
-@pic On the bench, sand spreads out. Two rows of tiny arrows are planted, one going up, one going down, with a rope between them.
-It had been done before him, on foot. | سبقه إلى ذلك آخرون، لكن سيرًا على الأقدام.
-Two teams of scientists had walked through a desert, | فريقان من العلماء سارا في الصحراء،
+@pic On the bench, a stick throws a thin shadow on sand. Beside it, two rows of tiny arrows are planted, one going up, one going down, with a rope between them.
+The Greeks had done it long before, with shadows. | سبقه اليونان بزمن طويل، فقاسوها بالظلال.
+Then, in Iraq, two teams of scientists walked through a desert, | ثم سار فريقان من العلماء في صحراء العراق،
 measuring the road, there and back. | يقيسان الطريق ذهابًا وإيابًا.
 He wrote: here is another way. | فكتب: وهاهنا طريق آخر،
-No need to cross a desert. | لا يحتاج إلى المسير في البراري.
+No need to cross a desert. | غير مُحوِج إلى المسير في البراري.
 
 @pic The sand rises into one steep hill beside a perfectly flat plain. The brass ring is pulled up it on a string and hangs still from a hook at the top.
 Climb a mountain beside flat land. | اصعد جبلًا يشرف على أرض مستوية.
-Look straight ahead. | انظر أمامك تمامًا.
 Now find the line where the earth meets the sky. | ثم ابحث عن الخط الذي تلتقي فيه الأرض بالسماء.
 It is a little lower than you expect. | إنه أخفض قليلًا مما تتوقّع.
 
@@ -475,24 +479,23 @@ It was tiny. About as wide as the full moon. | كان صغيرًا، بعرض ا
 Then he measured the height of the hill. | ثم قاس ارتفاع الجبل.
 Two numbers. The rest was mathematics. | رقمان فقط، والباقي حساب.
 
-@pic The fort of the hill appears, one small window lit. A thread of sunlight from the horizon to the brass ring curves a little on its way.
-This was a thousand years ago, in what is now Pakistan. | كان ذلك قبل ألف عام، في باكستان اليوم.
+@pic The fort by the hill appears, one small window lit. A thread of sunlight from the horizon to the brass ring curves a little on its way.
 People often say his answer was almost perfect. | كثيرًا ما يقال إن جوابه كان شبه مطابق.
 We cannot be so sure. The air bends light a little. | لا نستطيع الجزم، فالهواء يحني الضوء قليلًا.
 But the idea was beautiful, and it was right. | لكن الفكرة كانت جميلة، وكانت صحيحة.
 
 @pic The brass ring swings slowly to a stop. Through its holes, the sun sets exactly behind the line of the earth.
 And he had not gone there for this. | ولم يذهب إلى هناك من أجل هذا.
-He wrote: I happened to be staying in that fort. | كتب: اتّفق لي المقام بتلك القلعة،
-I looked out, and thought: try it here. | فأشرفتُ من الجبل، فبدا لي أن أجرّب.
-Sometimes the best view is where you already are. | أحيانًا يكون أفضل مكان هو حيث أنت.
+It was a fort, in what is now Pakistan, a thousand years ago. | كانت قلعة، في باكستان اليوم، قبل ألف عام.
+He wrote: I happened to be staying there. | كتب: ولمّا اتّفق لي المقام بها،
+I looked out from the mountain, and thought: | وأشرفتُ من الجبل المطلّ عليها،
+let me try it here. | بدا لي أن أمتحن هذا الطريق.
 
 === made-star | The star with a spelling mistake | Made by Muslims | made
 src Scientific American, "How do we name the stars?": Betelgeuse is a corrupted form of the Arabic yad al-jawza, "the hand of Orion"; the Arabic names were kept when the books were translated
-src Wikipedia, "Betelgeuse", after Paul Kunitzsch, the leading scholar of star names: in the 13th century the first letter y was read as a b; later the word was wrongly explained as "armpit"
+src Paul Kunitzsch, the leading scholar of star names (in Kunitzsch and Smart, A Dictionary of Modern Star Names): in the 13th century the first letter y was read as a b; later the word was wrongly explained as "armpit"
 src Aramco World (2010), "Arabic in the Sky": at least 210 of the stars we see easily have names from Arabic (count by Kunitzsch); Ptolemy's list of 1,025 stars; the follower, the foot, the tail, the flier
-src The Metropolitan Museum of Art, a copy of al-Sufi's book of the stars: based on Ptolemy, each constellation drawn twice
-src Wikipedia, "The Book of Fixed Stars": written about 964; one drawing as in the sky and one as on a globe, because "the beholder might be confused"
+src The Metropolitan Museum of Art, a copy of al-Sufi's book of the stars (written about 964): based on Ptolemy, each constellation drawn twice, as in the sky and as on a globe
 cover One dot is missing
 cap There is a mistake in the night sky.
 cap It has been there for about eight hundred years.
@@ -519,22 +522,21 @@ Later, experts explained it. They said it means armpit. | ثم شرحها الع
 @pic An old atlas opens like a door. The same bear of stars is drawn on the left page and, turned round, on the right page; between them a small brass globe spins.
 But why was the sky in Arabic at all? | ولكن لماذا كانت السماء بالعربية أصلًا؟
 A Greek scholar had made a list of a thousand stars. | كان عالم يوناني قد وضع قائمة بألف نجم.
-Muslims translated it, checked it, and drew it again. | فترجمها المسلمون وراجعوها ورسموها من جديد.
-One of them drew every group of stars twice: | وأحدهم رسم كل كوكبة مرّتين:
-the way you see it from the ground, | كما تراها من الأرض،
-and the way it looks on a globe. | وكما تبدو على الكرة.
-Otherwise, he wrote, people might be confused. | وكتب: حتى لا يلتبس الأمر على الناظر.
+In Baghdad it was put into Arabic. In Persia it was checked, | تُرجمت في بغداد إلى العربية، وراجعها في بلاد فارس
+by a man who drew every group of stars twice: | رجل رسم كل كوكبة مرّتين:
+as you see it from the ground, and as it looks on a globe. | كما تراها من الأرض، وكما تبدو على الكرة.
 Then Europe read the Arabic books, and kept the names. | ثم قرأت أوروبا الكتب العربية، وأبقت الأسماء.
 
 @pic The night sky over a quiet roof. One after another, stars light up a little more as they are named; the red one is last.
-More than two hundred stars still have Arabic names. | وما زال لأكثر من مئتي نجم أسماء عربية.
+About two hundred stars still have Arabic names. | وما زال لنحو مئتي نجم أسماء عربية.
 The follower. The tail. The flier. | الدبران، والذنب، والطائر.
 And one hand, still waiting for its dot. | ويدٌ ما زالت تنتظر نقطتها.
 
 === made-library | A library made of names | Made by Muslims | made
-src Ibn Hazm of Cordoba (11th century), Jamharat Ansab al-Arab, from Talid, keeper of the library of al-Hakam: 44 catalogues of 50 leaves each, with nothing in them but the names of books
-src Al-Maqqari, Nafh al-Tib: merchants sent with money to every land, a thousand gold dinars for the first copy of the Book of Songs, most of the books sold during the siege and the rest robbed; "it is even said" 400,000 volumes
-src Ibn al-Abbar (13th century), al-Hulla al-Siyara and al-Takmila, after Ibn Hayyan: hardly a book in which he had not written, in his own hand, the author's family, birth and death; the scholars copied it from his handwriting, and Ibn al-Abbar owned a collection of these notes
+src Ibn Hazm of Cordoba (11th century), Jamharat Ansab al-Arab, from Talid, keeper of the library of al-Hakam: 44 catalogues, with nothing in them but the names of books
+src Al-Maqqari, Nafh al-Tib (from Ibn Khaldun and others): merchants sent with money to every land, a thousand gold dinars for the first copy of the Book of Songs, most of the books sold during the siege and the rest robbed; "it is even said" 400,000 volumes
+src Ibn Idhari, al-Bayan al-Mughrib: the strong man who ruled after him, al-Mansur, burned the books of the philosophers from this library, in front of the great scholars
+src Ibn al-Abbar (13th century), al-Hulla al-Siyara: hardly a book in which he had not written, in his own hand, the author's family, birth and death; the scholars copied it from his handwriting, and Ibn al-Abbar owned a collection of these notes
 cover Forty four books of names
 cap This book has no story in it.
 cap It is a list. There were forty three more.
@@ -554,18 +556,18 @@ Its owner ruled the country. What he loved was books. | كان صاحبها حا
 @pic A ship no longer than a hand sails along the bench and puts down a chest; a stack of gold coins on one side of a scale, one new book on the other.
 He sent merchants to every land with money to buy them. | كان يبعث التجار بالأموال إلى الأقطار لشرائها.
 For the first copy of one new book, | ومن أجل أول نسخة من كتاب جديد،
-he paid a thousand gold coins. | أرسل ألف دينار من الذهب.
-How many did he have? Four hundred thousand, some said. | كم كتابًا كان عنده؟ قال بعضهم: أربعمئة ألف.
-That is probably too many. We cannot count them now. | والأرجح أنه رقم مبالغ فيه، ولا سبيل اليوم إلى عدّها.
+he sent a thousand gold coins. | أرسل ألف دينار من الذهب.
+Four hundred thousand books, some said. Probably too many. | أربعمئة ألف كتاب، قال بعضهم. والأرجح أنه رقم مبالغ فيه.
 
-@pic The lamp goes out. Shelf after shelf empties; the ladders lean on bare walls. A few loose pages slide over the floor.
-Because he died, and war came to the city. | لأنه مات، ثم جاءت الحرب إلى المدينة.
-Most of the books were sold. The rest were robbed. | فبيع أكثر الكتب، ونُهب ما بقي.
+@pic The lamp goes out. A few books lie in a dish of ash; shelf after shelf empties; the ladders lean on bare walls. Loose pages slide over the floor.
+Then he died. | ثم مات.
+The next strong man burned the books he did not like. | فأحرق من حكم بعده كتبًا لم تعجبه.
+War came to the city. Most of the rest were sold. | وجاءت الحرب إلى المدينة، فبيع أكثر الباقي.
+What was left was robbed. | ونُهب ما بقي.
 
 @pic One book lies open on a market cloth. Inside the cover, small handwriting in brown ink. Another pen comes and copies it.
 But he had one habit. | لكن كانت له عادة.
-He did not only collect them. He read them, | لم يكن يجمع الكتب فقط، بل كان يقرؤها،
-and he wrote in them, in his own hand: | ويكتب فيها بخطّه:
+He read his books, and he wrote in them, in his own hand: | كان يقرأ كتبه، ويكتب فيها بخطّه:
 who the author was, when he was born, when he died. | من المؤلف، ومتى وُلد، ومتى مات.
 Scholars went on copying those notes, long after him. | وظلّ العلماء ينقلون ذلك من خطّه بعده بزمن طويل.
 The palace is empty. The little notes went on. | خلا القصر، وبقيت تلك الأسطر الصغيرة.
@@ -575,20 +577,19 @@ Take a book you love. Write two lines inside it. | خذ كتابًا تحبّه�
 Then give it away. | ثم أهدِه.
 
 === made-water | The wheels that cry | Made by Muslims | made
-src Yaqut al-Hamawi, Mu'jam al-Buldan, "Hama", quoting a traveller who passed in 271 AH (884): the river turns the water wheels of the town
+src Yaqut al-Hamawi, Mu'jam al-Buldan, "Hama", quoting a traveller who passed in 271 AH (884): the river waters the gardens and turns the water wheels of the town
 src Ibn Battuta, al-Rihla (he saw Hama in 1326): the wheels "like the turning heavens", and the poem on the wheel that weeps, with its play on the name of the river, al-Asi, the Rebel
-src Archnet (MIT Libraries and the Aga Khan Trust), "Al Muhammadiya Noria", and ASME engineering landmark 241: 21 metres across, 1361, built to carry water to the Great Mosque of Hama, moved by the river alone, still turning
+src Archnet (MIT Libraries and the Aga Khan Trust), "Al Muhammadiya Noria", and ASME engineering landmark 241: 21 metres across, 1361, built to carry water to the Great Mosque of Hama, moved by the river alone
 src Wikipedia, "Norias of Hama": a mosaic of about 350 CE shows such a wheel, so the idea is older than Islam (the film says so); the users shared the water and the cost
+src Al Jazeera, 25 August 2025, on the drying up of the river at Hama; the Syrian news agency SANA, 16 August 2025 (the wheels had stopped, and turned for a few days when a dam was opened) and its later film report "Life returns to the river in Hama and the wheels turn again after the recent rains"
 cover A wheel in tears
-cap In one town in Syria, the wheels cry all night.
-cap They were lifting a river.
+cap In one town in Syria, the wheels cry all day and all night.
 cap A poet heard them and thought it was about him.
-cap What sound takes you home?
+cap Then they went quiet. What sound takes you home?
 tags Islam History Syria Water Engineering Poetry
 page /stories
 @pic A dark wooden wheel as tall as a house stands on the bench with its foot in a narrow river. It turns. Water falls from its rim like tears, and a long low groan comes from the middle.
 In this town, the wheels cry. | في هذه المدينة، النواعير تبكي.
-They have cried for more than eleven hundred years. | تبكي منذ أكثر من ألف ومئة عام.
 
 @pic The camera drops to the river, then climbs a steep bank to dry gardens far above it.
 This is Hama, in Syria. | هذه حماة، في سوريا.
@@ -599,17 +600,11 @@ And water does not climb. | والماء لا يصعد.
 The trick is older than Islam. Let the river lift itself. | الحيلة أقدم من الإسلام: دع النهر يرفع نفسه.
 Hang wooden boxes all around a wheel. | علّق صناديق من خشب حول عجلة.
 The river pushes it, and every box comes up full. | يدفعها النهر، فيصعد كل صندوق ممتلئًا.
-At the top it tips over, | وفي الأعلى ينقلب،
-and the water runs off along a road of stone. | فيجري الماء في طريق من حجر.
 
 @pic The wheel grows until it is taller than the houses beside it, and the stone channel reaches the washing place of a mosque.
 The people of this town built them like giants. | وبنى أهل المدينة منها نواعير عملاقة.
-One is as tall as seven floors. | إحداها بارتفاع سبعة طوابق.
-It carried water to the mosque, | كانت تحمل الماء إلى الجامع،
-and the neighbours shared the water, and the bill. | والجيران يتقاسمون الماء والنفقة.
-
-@pic At the middle of the wheel, wood turns inside wood, black and shining. A lamp on the bank is lit; it is night.
-Wood turned against wood, day and night, and it groaned. | خشب يدور على خشب ليلًا ونهارًا، ويئنّ.
+One is as tall as seven floors. It carried water to the mosque. | إحداها بارتفاع سبعة طوابق، كانت تحمل الماء إلى الجامع.
+Wood turned against wood, day and night, and it groaned. | خشب يدور على خشب، ليلًا ونهارًا، ويئنّ.
 
 @pic A wet reed pen on a page beside the water; every drop that falls from the wheel becomes a dot under a letter.
 Then a poet came down the road. | ثم أقبل شاعر من بعيد.
@@ -619,14 +614,19 @@ He wrote: the wheel saw me coming, with all my sins. | فكتب: وناعورة�
 It felt sorry for me, and it wept. | بكت رحمةً لي ثم باحت بشجوها،
 Even wood, he said, can cry for a sinner. | وحسبُك أنّ الخُشبَ تبكي على العاصي.
 
-@pic Evening. The big wheel turns slowly with no channel to fill; the water falls straight back into the river.
-Today the town gets its water another way. | اليوم يأتي الماء إلى المدينة من طريق آخر.
-The wheels still turn, and they still cry. | لكن النواعير ما زالت تدور وتبكي.
-You decide for whom. | على من؟ قرّر أنت.
+@pic The river bed is cracked mud. The great wheel stands still, dry and grey. No sound at all.
+In 2025 came a great drought. The river ran dry. | في عام 2025 اشتدّ الجفاف، حتى نضب النهر.
+And the wheels went silent. | وسكتت النواعير.
+
+@pic A thin line of water comes down the cracked bed, touches the lowest box, fills it. The wheel shivers, moves a hand's width, and groans.
+Then the rain came back. And the crying began again. | ثم عاد المطر، وعاد معه البكاء.
+In this town, silence is the bad news. | في هذه المدينة، الصمت هو الخبر السيّئ.
 
 === made-dome | The dome that listens | Made by Muslims | made
 src Hurriyet Daily News, "Restoration reveals architectural secrets of Istanbul's Süleymaniye Mosque": clay vessels set upright in the dome in zigzag lines with holes at the base, to soften sound and prevent echoes (Kaya Üçer, Mimar Sinan University)
 src Muslim Heritage, "Sinan's Acoustical Technology": 64 of these vessels counted in the dome; the architect died in 1588
+src Vitruvius, On Architecture, book 5, chapter 5 (Rome, 1st century before our era): sounding vessels under the seats of theatres, of bronze, and in small towns of clay
+src Journal of the Acoustical Society of America (2023), "The acoustical characterization of clay pots in Ottoman architecture": how much such pots really change is still being measured
 src Türkiye Today, on the same restoration: the mosque opened on 15 October 1557
 src Hurriyet Daily News, "Hitting a high the Ottoman way with tobacco": the story of the architect and the water pipe; tobacco first brought to Istanbul in 1600 according to one historian
 cover The dome has ears
@@ -661,23 +661,27 @@ It is a lovely story. It is probably not true. | قصة جميلة، لكنها 
 Tobacco came to the city around the year 1600. | فالتبغ وصل إلى المدينة نحو عام 1600،
 By then the architect was dead. | وكان المعماري قد مات.
 
-@pic The dome opens again. The tangled blue threads rise into the mouths of the jars, one after another, and only one clean thread comes down.
+@pic The dome opens again. The tangled blue threads rise towards the mouths of the jars; some of them go in and do not come out.
 But the jars are real. Workers found them | لكن الجرار حقيقية، وجدها العمّال
 when they repaired the dome. | حين رمّموا القبّة.
-Every one has a small opening towards the people below. | لكل جرّة فتحة صغيرة نحو الناس في الأسفل.
-The echo goes in, and it does not come out. | يدخل الصدى، ولا يخرج.
+The idea is old. A Roman book speaks of jars in theatres. | والفكرة قديمة، ففي كتاب روماني ذكرُ جرار في المسارح.
+A small hole faces the people. A little of the echo goes in, | ثقب صغير يواجه الناس، يدخل منه شيء من الصدى،
+and stays there. | ويبقى هناك.
+How much? Engineers are still measuring. | كم؟ ما زال المهندسون يقيسون.
 
-@pic Morning light through the ring of windows. An old man far at the back of the hall lifts his head, as someone does who has heard clearly.
-So a voice at the front reaches the last row. | فيصل صوت الإمام إلى آخر صفّ.
-Sometimes, silence is a thing that somebody built. | أحيانًا يكون الصمت شيئًا بناه أحدهم.
+@pic Morning light through the ring of windows. Far at the back of the hall an old man lifts his head, the way you do when somebody has said your name.
+So the water pipe is a fairy tale. | فقصة النارجيلة إذن حكاية.
+But somebody, almost five hundred years ago, | لكن أحدهم، قبل نحو خمسمئة عام،
+really did think about your ears. | فكّر حقًّا في أذنيك.
 
 === made-tile | The pattern that never ends | Made by Muslims | made
 src Harvard Gazette (2007), on Peter Lu and Paul Steinhardt's paper in Science: five shapes of tile under the lines, the geometry of quasicrystals, and "We can't say for sure what it means"
-src Physics World (2007), "Islamic tiles reveal sophisticated maths": he noticed it on a wall in Uzbekistan, then searched thousands of photographs; the Darb-i Imam shrine in Isfahan (1453) is nearly perfect, a few tiles turned the wrong way; Roger Penrose found such patterns in the 1970s; an earlier claim by Emil Makovicky (1992)
+src Physics World (2007), "Islamic tiles reveal sophisticated maths": he noticed it on a wall in Uzbekistan, then searched thousands of photographs; the Darb-i Imam building in Isfahan (1453) is nearly perfect, a few tiles turned the wrong way; Roger Penrose found such patterns in the 1970s; an earlier claim by Emil Makovicky (1992)
+src Peter Cromwell, "The Search for Quasi-Periodicity in Islamic 5-fold Ornament", The Mathematical Intelligencer (2009): he doubts that the builders meant a pattern without end (the film says that not everybody agrees)
 cover Find where it repeats
 cap Look at this wall in Isfahan.
 cap Find the place where the pattern starts again.
-cap Take your time. Mathematicians needed five hundred years.
+cap Take your time. People have walked past it for five hundred years.
 tags Islam Art Mathematics Isfahan Pattern Science
 page /mizan
 @pic A blue and white wall fills the picture, lines crossing into ten pointed stars. We glide over it. Every time it seems to begin again, it turns out to be a little different.
@@ -698,7 +702,7 @@ It looked completely new. | وبدا الأمر جديدًا تمامًا.
 
 @pic Hundreds of photographs are dealt out under the lamp like cards, then one stops: a doorway in Isfahan, blue as evening.
 So the student looked through thousands of photographs. | ففتّش الطالب في آلاف الصور.
-And in Isfahan, in Iran, there it was. | وفي أصفهان، في إيران، وجده.
+And in Isfahan, in Iran, there it was, almost the same. | وفي أصفهان، في إيران، وجد ما يكاد يكون هو نفسه.
 On a building from 1453. | على مبنى من عام 1453.
 
 @pic The lines on the wall stay; under them appear five wooden pieces, one after another, and lock together: ten sides, six sides, five sides, a diamond, a bow tie.
@@ -707,22 +711,22 @@ Put them edge to edge, and the lines join up | ضع حافّة إلى حافّة
 and the shapes disappear. | وتختفي الأشكال.
 
 @pic One small bow tie on the wall is turned the wrong way. A dusty finger rests beside it and does not touch.
-It is almost perfect. A few pieces sit the wrong way round. | يكاد يكون كاملًا، إلا قطعًا قليلة وُضعت مقلوبة.
 Did the builders know what they had found? | هل عرف البنّاؤون ماذا وجدوا؟
-The student was honest. We cannot say for sure. | كان الطالب صادقًا: لا نستطيع الجزم.
+Not everybody agrees. Some experts say he saw too much in it. | لا يتّفق الجميع. يقول بعض الخبراء إنه رأى فيه أكثر مما فيه.
+And the student was honest. We cannot say for sure. | والطالب نفسه كان صادقًا: لا نستطيع الجزم.
 
 @pic We pull back from the wall until a person walks past it, looking at the ground.
-Five hundred years of people walked past that wall. | خمسمئة عام والناس يمرّون بذلك الجدار.
-Some people leave you a letter. Some leave you a puzzle. | بعض الناس يترك لك رسالة، وبعضهم يترك لك لغزًا.
+For more than five hundred years, people have walked past that wall. | منذ أكثر من خمسمئة عام والناس يمرّون بذلك الجدار.
+How many of them looked twice? | كم منهم نظر مرّتين؟
 
 === made-paper | The page that could not lie | Made by Muslims | made
-src Al-Qalqashandi, Subh al-A'sha (15th century): when Harun al-Rashid became caliph he ordered people to write only on paper, "because skins can be wiped and written again, and so they can be forged; paper, if you wipe it, is spoiled, and if you scrape it, the scraping shows"
-src Jonathan M. Bloom, "Revolution by the Ream", Aramco World (1999): paper from China, more than 2,000 years ago; rags and old rope; safer against forgery; al-Fadl ibn Yahya and the first mill in Baghdad; Spain by 1056; the word ream from the Arabic for a bundle
+src Al-Qalqashandi, Subh al-A'sha (15th century): when Harun al-Rashid became caliph he ordered people to write only on paper, "because skins can be wiped and written again, and so they can be forged; paper, if you wipe it, is spoiled, and if you scrape it, the scraping shows"; the Chinese made it first, "and from them people took the craft"
+src Jonathan M. Bloom, "Revolution by the Ream", Aramco World (1999): paper from China, more than 2,000 years ago; rags and old rope; safer against forgery; the first mill in Baghdad; Spain by 1056; the word ream from the Arabic for a bundle
 src Jonathan M. Bloom, "Silk Road or Paper Road?": the story of the prisoners of 751 is "without factual basis"; letters on paper to a merchant in Samarkand, 4th century
 cover This letter is lying
 cap Somebody has changed this letter.
-cap On skin, you would never know.
-cap On paper, you can see it. When did you last write one by hand?
+cap On skin, it is hard to tell. On paper, you can see it.
+cap When did you last write one by hand?
 tags Islam History Paper Books Baghdad China
 page /words
 @pic A letter on smooth pale skin lies under a lamp. A knife scrapes away one number, a pen writes a bigger one. We tilt it to the light: nothing to see.
@@ -744,23 +748,22 @@ had travelled that road long before the war. | في ذلك الطريق قبل �
 
 @pic An old shirt is torn into strips, beaten to soup in a stone tub, lifted out on a fine screen, and dries into a white sheet.
 In Baghdad they made it from old rags and rope. | وصنعوه في بغداد من خِرَق وحبال قديمة.
-Then the ruler gave an order. Write on paper only. | ثم أمر الخليفة ألا يكتب الناس إلا في الورق.
+And one old writer says the ruler gave an order. | ويروي كاتب قديم أن الخليفة أمر
+Write on paper only. | ألّا يكتب الناس إلا في الورق.
 
 @pic The knife again, now on paper. It scrapes one word: the sheet goes thin and rough, and the lamp shines straight through the wound.
-Was it cheaper? Was it lighter? | ألأنه أرخص؟ ألأنه أخفّ؟
-One old writer gives another reason. | يذكر كاتب قديم سببًا آخر:
+Was it cheaper? Lighter? He gives another reason. | ألأنه أرخص؟ ألأنه أخفّ؟ يذكر سببًا آخر:
 Try to rub out a word, and you spoil the page. | متى مُحي منه فسد،
 Try to scrape it, and the scraping shows. | وإن كُشط ظهر كشطه.
 
 @pic The sheet with its scar lies on a tall stack of clean ones, tied with string; the stack stands beside a printer in a room of today.
 So the road went on, to Cairo, to Fez, to Spain. | ثم مضى الطريق إلى القاهرة، ففاس، فالأندلس.
 A big pack of it still has its Arabic name: a ream. | وما زالت الحزمة منه تحمل اسمها العربي: رِزمة.
-And the old reason is still a good one. | وما زال السبب القديم وجيهًا.
 Trust the page that cannot hide its scars. | ثِق بالورقة التي لا تستطيع أن تخفي ندوبها.
 
 === made-wings | The man who tried to fly | Made by Muslims | made
 src Ibn Said al-Maghribi, al-Mughrib (13th century), quoting the historian Ibn Hayyan of Cordoba (11th century): glass from stone, the clock, the feathers on strips of silk, the flight from al-Rusafa, and the years of insults with the poet Mumin ibn Said; he died in 274 AH (887)
-src Al-Maqqari, Nafh al-Tib (17th century): the two wings, the bad landing, "he did not know that a bird lands on its tail", the room with stars, clouds, lightning and thunder, and the poet's two poems
+src Al-Maqqari, Nafh al-Tib (17th century): the two wings, the bad landing, "he did not know that a bird lands on its tail, and he had not made one", the sky in his house with stars, clouds, lightning and thunder, and the poet's two poems
 src University of Houston, Engines of Our Ingenuity, episode 3, quoting William of Malmesbury (12th century): just after the year 1000 the monk Eilmer flew from a tower, broke his legs, and said the cause was "forgetting to put a tail on the back part"
 cover He forgot one thing
 cap Cordoba, 1,100 years ago. A man puts on wings.
@@ -775,7 +778,7 @@ The witness could not stand him. | والشاهد كان لا يطيقه.
 @pic Under the wings, his workshop wakes up: a lump of stone melts into clear glass, a small clock ticks, and on the ceiling painted stars begin to shine.
 Cordoba, more than eleven hundred years ago. | قرطبة، قبل أكثر من ألف ومئة عام.
 He made glass out of stone. He built a clock. | صنع الزجاج من الحجارة، وصنع ساعة.
-In one room of his house, he made a sky, | وفي غرفة من بيته صنع سماء،
+In his house he made a sky, | وفي بيته صنع سماء،
 with stars, clouds, lightning, and thunder. | فيها نجوم وغيوم وبروق ورعود.
 
 @pic The empty wings, hung on one thin wire, tilt and swing in a wide circle around the lamp like a slow bird.
@@ -791,14 +794,14 @@ So he landed on his own. | فوقع على مؤخّرته.
 
 @pic A reed pen scratches fast on paper, throwing drops of ink at the painted sky.
 Now, the witness. A poet. | والآن الشاهد: شاعر.
-The two of them insulted each other for years. | ظلّ الاثنان يتهاجيان سنين.
+The two of them insulted each other in verse. | كان الاثنان يتهاجيان بالشعر.
 He made fun of the painted sky. | سخر من تلك السماء المصنوعة.
 What he said about the thunder, I cannot repeat. | وما قاله عن الرعد لا أستطيع أن أعيده.
 
 @pic The pen slows down. It writes one line, and the ink of that line runs together into the shape of a bird.
 But about the flight, he wrote this. | أما عن الطيران فكتب:
-He goes past the phoenix itself, | يَطُمُّ على العنقاء في طيرانها
-when he wears the feathers of a vulture. | إذا ما كسا جثمانه ريشَ قَشعَمِ.
+He goes past the phoenix itself, | يَطُمُّ على العنقاءِ في طيرانها
+when he wears the feathers of a vulture. | إذا ما كسا جثمانَه ريشَ قَشعَمِ
 
 @pic A small model of a modern plane rolls onto the bench and stops beside the wings. The lamp slides along it to the back, and stays on the tail.
 More than a hundred years later, in England, | وبعد أكثر من مئة عام، في إنجلترا،
@@ -809,12 +812,12 @@ Now look at the back of any plane. | والآن انظر إلى مؤخرة أي�
 
 === made-history | He asked why nations fall | Made by Muslims | made
 src Ibn Khaldun, al-Muqaddima (1377), book one: the story of Alexander in the glass box, told by al-Masudi, and why it is impossible (the air in a closed box turns hot and the diver dies)
-src Ibn Khaldun, al-Muqaddima, chapter "Prestige lasts at best four generations": the builder, the one who saw him, the one who copies, the one who loses it; he says it is so "in most cases"
-src Ibn Khaldun, al-Ta'rif (his life in his own words): his parents died in the great plague, the years in the castle of Ibn Salama; the end of the Muqaddima: written in five months, finished in the middle of 779 AH (1377)
+src Ibn Khaldun, al-Muqaddima, chapter "Prestige lasts at best four generations": the builder, the one who had direct contact with him, the one who copies, the one who tears it down; he says it is so "in most cases", for kings, for tribes, and for families in the towns
+src Ibn Khaldun, al-Ta'rif (his life in his own words): both his parents died in the great plague, the years in the castle of Ibn Salama; the end of the Muqaddima: written in five months, finished in the middle of 779 AH (1377)
 cover Which of the four are you?
 cap A king in a glass box at the bottom of the sea.
 cap One reader asked how he was breathing. Then he asked something bigger.
-cap Builder, watcher, copier, or the fourth one?
+cap Builder, listener, copier, or the fourth one?
 tags Islam History IbnKhaldun Books Family Wisdom
 page /good-life
 @pic A box of thick glass, tall as a man, hangs from a chain over dark water on the bench. It sinks. The lamp above it gets smaller, and fog grows on the inside of the glass.
@@ -829,24 +832,24 @@ In a closed box, the air turns hot, and you die. | في الصندوق المغ�
 So it never happened. | إذن لم يحدث هذا قطّ.
 
 @pic The book closes and stands up: it is now a castle on a bare hill, with one lit window. Papers pile up inside it.
-He had worked for kings, and seen them fall. | خدم الملوك، ورآهم يسقطون.
-The great plague had taken his father and his mother. | وأخذ الطاعون الجارف أباه وأمّه.
-So he went to a lonely castle, in what is now Algeria, | فذهب إلى قلعة بعيدة، في الجزائر اليوم،
-and for five months he wrote about one question. | وكتب خمسة أشهر عن سؤال واحد.
-Why do great families fall? | لماذا تسقط البيوت العظيمة؟
+The great plague had taken his father and his mother. | كان الطاعون الجارف قد أخذ أباه وأمّه.
+He had worked for kings, and seen them fall. | وخدم الملوك، ورآهم يسقطون.
+Now he sat in a lonely castle, in what is now Algeria, | ثم أقام في قلعة بعيدة، في الجزائر اليوم،
+and wrote a book in five months. | وكتب كتابًا في خمسة أشهر.
+One of its questions: why do great families fall? | ومن أسئلته: لماذا تسقط البيوت العظيمة؟
 
 @pic Four pairs of hands, one after another, at the same wall. The first lays stones and is dusty. The second holds the tools. The third traces a drawing. The fourth wears rings and leans on it.
 Most of the time, he said, it takes four people. | قال: في الغالب يكفي أربعة.
 The first one builds. He knows what it cost. | الأول يبني، ويعرف ما عاناه في البناء.
-The second saw his father do it. | والثاني رأى أباه وهو يبني.
+The second learned it from his father. | والثاني سمعه من أبيه.
 The third only copies. | والثالث يقلّد فقط.
-The fourth thinks it was always there. | والرابع يظنّ أنه كان هكذا منذ الأزل.
+The fourth thinks it was always there. | والرابع يتوهّم أنه كان له منذ البداية بلا تعب.
 
 @pic Behind the fourth pair of hands the people who held up the wall walk away with small lamps in their hands, and the first stone slides out.
 He looks down on the people who hold him up. | فيحتقر من يحملونه.
-So they leave. And the wall comes down. | فيتركونه، وينهدم البناء.
+So they turn to somebody else. And the wall comes down. | فيميلون إلى غيره، وينهدم البناء.
 
 @pic The fallen stones lie on the bench. A new hand, dusty again, picks one up.
-He did not mean only kings. He meant any house. | ولم يقصد الملوك وحدهم، بل كل بيت.
-Your family. Your team. Your school. | عائلتك، وفريقك، ومدرستك.
+And not only with kings, he wrote. | وليس هذا في الملوك وحدهم، كما كتب،
+It happens in ordinary houses too. | بل في سائر البيوت أيضًا.
 Which one of the four are you? | فأيّ الأربعة أنت؟

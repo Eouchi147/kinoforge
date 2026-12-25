@@ -63,13 +63,15 @@ class Person:
         """two bones from a point to a target, the joint pointing to the pole"""
         l1, l2 = np.linalg.norm(s.j(b) - s.j(a)), np.linalg.norm(s.j(c) - s.j(b)); v = target - pa; D = min(np.linalg.norm(v), (l1 + l2) * .9995); d = unit(v); x = (l1 * l1 - l2 * l2 + D * D) / (2 * D); h = np.sqrt(max(l1 * l1 - x * x, 0)); p = np.asarray(pole, float); p = unit(p - d * (p @ d)); e = pa + d * x + p * h; w = pa + d * D
         ax = np.cross(d, p) * (1 if 'arm' in a else -1); return e, w, frame(e - pa, ax) @ frame(s.j(b) - s.j(a), side).T, frame(w - e, ax) @ frame(s.j(c) - s.j(b), side).T
-    def pose(s, root=(0, 0, 0), pitch=0., spine=0., neck=0., nod=0., hands=None, feet=None, fingers=None, turn=0.):
+    def pose(s, root=(0, 0, 0), pitch=0., spine=0., neck=0., nod=0., hands=None, feet=None, fingers=None, turn=0., extra=None, look=0.):
         """pitch: how far the hips fold forward, spine: how much the back itself curls, neck and nod: the head against the back.
-        hands, feet: {'L': dict(at=, pole=, R=)} in the world; fingers: {'L': (curl, spread)} in degrees"""
+        hands, feet: {'L': dict(at=, pole=, R=)} in the world; fingers: {'L': (curl, spread)} in degrees; extra: {bone: how it is turned in the world}, a hand may carry twist=1: the forearm turns with it; turn: the whole person round the upright axis; look: only the head, + to its own left"""
         n = len(s.names); R, p, i, X = np.zeros((n, 3, 3)), np.zeros((n, 3)), s.i, np.array([1., 0, 0]); loc = {}; T = rot((0, 0, 1), turn)
         for b in ('spine05', 'spine04', 'spine03', 'spine02', 'spine01'): loc[b] = rot(X, spine / 5)
         for b in ('neck01', 'neck02', 'neck03'): loc[b] = rot(X, neck / 3)
-        loc['head'] = rot(X, nod); fixed = {}; hip = s.head[i['root']]
+        loc['head'] = rot(X, nod)
+        if look: Y = (0, 0, 1); loc |= {b: rot(Y, look * g) @ loc[b] for b, g in (('neck01', .12), ('neck02', .18), ('neck03', .25), ('head', .45))}
+        fixed = dict(extra or {}); hip = s.head[i['root']]
         for k, nm in enumerate(s.names):
             q = s.parent[k]
             if q < 0: R[k] = T @ rot(X, pitch); p[k] = hip + np.asarray(root); continue
@@ -77,6 +79,7 @@ class Person:
             sd = nm[-1]
             if nm[:-2] == 'upperarm01' and hands and sd in hands:
                 h = hands[sd]; e, w, A, B = s.limb(f'upperarm01.{sd}', f'lowerarm01.{sd}', f'wrist.{sd}', p[k], np.asarray(h['at'], float), h['pole'], X); R[k] = A; fixed |= {f'upperarm02.{sd}': A, f'lowerarm01.{sd}': B, f'lowerarm02.{sd}': B, f'wrist.{sd}': h.get('R', B) if not callable(h.get('R')) else h['R'](B)}
+                if h.get('twist'): a = unit(s.j(f'wrist.{sd}') - s.j(f'lowerarm01.{sd}')); Q = B.T @ fixed[f'wrist.{sd}']; o = unit(np.cross(a, [0, 0, 1])); q = Q @ o; q = unit(q - a * (q @ a)); g = np.degrees(np.arctan2(np.cross(o, q) @ a, o @ q)); fixed |= {f'lowerarm01.{sd}': B @ rot(a, g * .2), f'lowerarm02.{sd}': B @ rot(a, g * .65)}
             if nm[:-2] == 'upperleg01' and feet and sd in feet:
                 h = feet[sd]; e, w, A, B = s.limb(f'upperleg01.{sd}', f'lowerleg01.{sd}', f'foot.{sd}', p[k], np.asarray(h['at'], float), h.get('pole', (0, -1, 0)), X); R[k] = A; fixed |= {f'upperleg02.{sd}': A, f'lowerleg01.{sd}': B, f'lowerleg02.{sd}': B, f'foot.{sd}': h.get('R', np.eye(3))}
             if nm.startswith('finger') and fingers and sd in fingers:

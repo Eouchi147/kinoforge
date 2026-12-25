@@ -1,0 +1,137 @@
+{
+ "total": 24.1,
+ "seed": 25,
+ "melt": 16.7,
+ "end": 20.7,
+ "rows": [
+  {
+   "y": 375,
+   "size": 141,
+   "weight": 760,
+   "words": [
+    [
+     "رَبَّنَا",
+     3.99,
+     4.74
+    ],
+    [
+     "هَبْ",
+     4.77,
+     5.14
+    ],
+    [
+     "لَنَا",
+     5.17,
+     5.64
+    ]
+   ]
+  },
+  {
+   "y": 621,
+   "size": 159,
+   "weight": 739,
+   "words": [
+    [
+     "مِنْ",
+     5.67,
+     6.04
+    ],
+    [
+     "أَزْوَٰجِنَا",
+     6.07,
+     7.26
+    ]
+   ]
+  },
+  {
+   "y": 914,
+   "size": 181,
+   "weight": 657,
+   "words": [
+    [
+     "وَذُرِّيَّٰتِنَا",
+     7.29,
+     9.0
+    ]
+   ]
+  },
+  {
+   "y": 1189,
+   "size": 180,
+   "weight": 661,
+   "words": [
+    [
+     "قُرَّةَ",
+     9.03,
+     9.76
+    ],
+    [
+     "أَعْيُنٍۢ",
+     9.79,
+     10.54
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.65,
+   "For the people|around your table.",
+   "",
+   1388,
+   58
+  ],
+  [
+   10.94,
+   16.55,
+   "Our Lord, let our families|be the joy of our eyes.",
+   "Qur'an 25:74",
+   1388,
+   58
+  ],
+  [
+   17.6,
+   20.5,
+   "Say their names|after it.",
+   "Qur'an 25:74",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "verse": "025074",
+   "reciter": "ar.hudhaify",
+   "start": 2.16,
+   "stop": null,
+   "at": 3.9
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 1,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/lythwood_terrace_8k.hdr",
+  "fov": 42,
+  "yaw": 262.0,
+  "pitch": -11.0,
+  "exposure": 0.1,
+  "bokeh": 15
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1319,
+ "shade": 0.3,
+ "font": "Playpen-verse.ttf"
+}

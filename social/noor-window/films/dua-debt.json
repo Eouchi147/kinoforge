@@ -1,0 +1,165 @@
+{
+ "total": 26.78,
+ "seed": 34,
+ "melt": 17.76,
+ "end": 23.38,
+ "rows": [
+  {
+   "y": 440,
+   "size": 136,
+   "weight": 760,
+   "words": [
+    [
+     "اللَّهُمَّ",
+     3.25,
+     3.93
+    ],
+    [
+     "اكْفِنِي",
+     3.96,
+     4.65
+    ]
+   ]
+  },
+  {
+   "y": 654,
+   "size": 106,
+   "weight": 760,
+   "words": [
+    [
+     "بِحَلاَلِكَ",
+     4.83,
+     5.62
+    ],
+    [
+     "عَنْ",
+     5.65,
+     6.02
+    ],
+    [
+     "حَرَامِكَ",
+     6.05,
+     6.73
+    ]
+   ]
+  },
+  {
+   "y": 899,
+   "size": 132,
+   "weight": 760,
+   "words": [
+    [
+     "وَأَغْنِنِي",
+     6.91,
+     7.7
+    ],
+    [
+     "بِفَضْلِكَ",
+     7.73,
+     8.42
+    ]
+   ]
+  },
+  {
+   "y": 1141,
+   "size": 136,
+   "weight": 760,
+   "words": [
+    [
+     "عَمَّنْ",
+     8.6,
+     9.08
+    ],
+    [
+     "سِوَاكَ",
+     9.11,
+     9.69
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   2.83,
+   "When you|owe money.",
+   "",
+   1388,
+   58
+  ],
+  [
+   10.09,
+   17.61,
+   "O Allah, let what is lawful|be enough for me,|and let me need no one but You.",
+   "Jami at-Tirmidhi 3563",
+   1323,
+   56
+  ],
+  [
+   18.66,
+   23.18,
+   "Even for a debt|the size of a mountain.",
+   "Jami at-Tirmidhi 3563",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-debt__weston",
+   "start": 0,
+   "stop": 1.18,
+   "at": 3.08,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-debt__weston",
+   "start": 1.18,
+   "stop": 2.65,
+   "at": 4.77,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-debt__weston",
+   "start": 2.65,
+   "stop": 3.82,
+   "at": 6.85,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-debt__weston",
+   "start": 3.82,
+   "stop": 4.74,
+   "at": 8.54,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/golden_bay_8k.hdr",
+  "fov": 42,
+  "yaw": 32.0,
+  "pitch": 1.0,
+  "exposure": 0.06,
+  "bokeh": 20
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1271
+}

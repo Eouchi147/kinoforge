@@ -1,0 +1,100 @@
+{
+ "total": 20.23,
+ "seed": 12,
+ "melt": 10.39,
+ "end": 16.83,
+ "rows": [
+  {
+   "y": 566,
+   "size": 300,
+   "weight": 480,
+   "words": [
+    [
+     "بِسْمِ",
+     4.88,
+     5.35
+    ]
+   ]
+  },
+  {
+   "y": 1168,
+   "size": 300,
+   "weight": 480,
+   "words": [
+    [
+     "اللَّهِ",
+     5.61,
+     6.19
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.47,
+   "You come home.|Say this at the door.",
+   "",
+   1388,
+   58
+  ],
+  [
+   6.59,
+   10.24,
+   "In the name of God.",
+   "Sahih Muslim 2018",
+   1462,
+   58
+  ],
+  [
+   11.29,
+   16.63,
+   "Then Satan tells his friends:|no place for you here tonight.",
+   "Sahih Muslim 2018",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-home__weston",
+   "start": 0,
+   "stop": 0.46,
+   "at": 4.72,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-home__weston",
+   "start": 0.46,
+   "stop": 1.01,
+   "at": 5.54,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/courtyard_night_8k.hdr",
+  "fov": 54,
+  "yaw": 328.0,
+  "pitch": -3.0,
+  "exposure": 0.05,
+  "bokeh": 18
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1298
+}

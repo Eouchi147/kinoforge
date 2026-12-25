@@ -1,0 +1,151 @@
+{
+ "total": 37.39,
+ "seed": 38,
+ "melt": 28.37,
+ "end": 33.99,
+ "rows": [
+  {
+   "y": 413,
+   "size": 129,
+   "weight": 760,
+   "words": [
+    [
+     "رَبَّنَآ",
+     3.99,
+     4.96
+    ],
+    [
+     "ءَاتِنَا",
+     5.07,
+     7.1
+    ]
+   ]
+  },
+  {
+   "y": 657,
+   "size": 129,
+   "weight": 760,
+   "words": [
+    [
+     "فِى",
+     7.13,
+     7.52
+    ],
+    [
+     "ٱلدُّنْيَا",
+     7.55,
+     8.34
+    ],
+    [
+     "حَسَنَةًۭ",
+     8.37,
+     9.0
+    ]
+   ]
+  },
+  {
+   "y": 873,
+   "size": 101,
+   "weight": 760,
+   "words": [
+    [
+     "وَفِى",
+     9.03,
+     10.28
+    ],
+    [
+     "ٱلْءَاخِرَةِ",
+     10.31,
+     11.24
+    ],
+    [
+     "حَسَنَةًۭ",
+     11.27,
+     12.04
+    ]
+   ]
+  },
+  {
+   "y": 1103,
+   "size": 129,
+   "weight": 760,
+   "words": [
+    [
+     "وَقِنَا",
+     15.21,
+     16.86
+    ],
+    [
+     "عَذَابَ",
+     16.89,
+     17.9
+    ],
+    [
+     "ٱلنَّارِ",
+     17.93,
+     20.3
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.65,
+   "The prayer|he said the most.",
+   "",
+   1388,
+   58
+  ],
+  [
+   20.7,
+   28.22,
+   "Our Lord, give us good|in this world, good in the next,|and save us from the Fire.",
+   "Qur'an 2:201; Sahih al-Bukhari 6389",
+   1323,
+   56
+  ],
+  [
+   29.27,
+   33.79,
+   "This life, and the next.|He asked for both.",
+   "Qur'an 2:201; Sahih al-Bukhari 6389",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "verse": "002201",
+   "reciter": "ar.hudhaify",
+   "start": 2.94,
+   "stop": null,
+   "at": 3.9
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/arboretum_8k.hdr",
+  "fov": 42,
+  "yaw": 178.0,
+  "pitch": -4.0,
+  "exposure": 0.09,
+  "bokeh": 15
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1233,
+ "font": "Playpen-verse.ttf"
+}

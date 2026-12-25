@@ -1,7 +1,7 @@
 === kalima-sabr | ما معنى الصبر؟ | كلمة | kalima | ar
 src الصحاح للجوهري، مادة صبر: الصبر حبس النفس عن الجزع، وصبرته أنا: حبسته؛ والصبِر، بكسر الباء، هذا الدواء المرّ
 src المفردات للراغب، مادة صبر: صبرت الدابة، حبستها
-src صحيح البخاري 1283: المرأة عند القبر، وإنما الصبر عند الصدمة الأولى
+src صحيح البخاري 1283: المرأة عند القبر، قالت: إليك عني فإنك لم تصب بمصيبتي، ولم تعرفه؛ ثم أتت بابه فقالت: لم أعرفك، فقال: إنما الصبر عند الصدمة الأولى
 src صحيح البخاري 1303: إن العين تدمع والقلب يحزن ولا نقول إلا ما يرضى ربنا
 src القرآن 2:153: الآية المتلوّة في آخر الفيلم
 cover Crying is allowed
@@ -27,12 +27,13 @@ page /words
 @pic The rope sinks into the paper and becomes the edge of a small fresh grave: a heap of earth, one plain stone, a dropped scarf. No person is seen. Then a simple wooden door is drawn beside it, half open.
 بَكَتِ امْرَأَةٌ عِنْدَ قَبْرٍ. | A woman was weeping at a grave.
 فَقَالَ لَهَا النَّبِيُّ ﷺ: اتَّقِي اللهَ وَاصْبِرِي. | The Prophet, peace be upon him, told her: be mindful of God, and have sabr.
-فَأَبْعَدَتْهُ، وَلَمْ تَعْرِفْهُ. | She sent him away. She did not know who he was.
-ثُمَّ جَاءَتْ إِلَى بَابِهِ وَقَالَتْ: لَمْ أَعْرِفْكَ. | Then she came to his door and said: I did not know you.
+قَالَتْ: إِلَيْكَ عَنِّي، فَإِنَّكَ لَمْ تُصَبْ بِمُصِيبَتِي. | She said: leave me. What struck me did not strike you.
+وَلَمْ تَعْرِفْ مَنْ هُوَ. | She did not know who he was.
+ثُمَّ أَتَتْ بَابَهُ وَقَالَتْ: لَمْ أَعْرِفْكَ. | Then she came to his door and said: I did not know it was you.
 قَالَ: إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى. | He said: sabr is at the first blow.
 
 @pic An empty cradle, three pen strokes. One drop of ink falls beside it and is allowed to dry where it fell.
-وَبَكَى هُوَ عَلَى وَلَدِهِ إِبْرَاهِيمَ، وَقَالَ: | And he himself wept over his son Ibrahim, and said:
+وَبَكَى هُوَ نَفْسُهُ ﷺ عَلَى وَلَدِهِ إِبْرَاهِيمَ، وَقَالَ: | And he himself wept over his son Ibrahim, and said:
 إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، | the eye weeps, and the heart grieves,
 وَلَا نَقُولُ إِلَّا مَا يَرْضَى رَبُّنَا. | and we say only what pleases our Lord.
 
@@ -71,11 +72,11 @@ page /words
 تَغْدُو خِمَاصًا، وَتَرُوحُ بِطَانًا. | They go out in the morning hungry, and come home full.
 
 @pic Close on the nest: empty, still rocking from the push of the feet that left it.
-انْظُرْ إِلَى الطَّيْرِ جَيِّدًا. | Look at the birds again.
+تَأَمَّلِ الطَّيْرَ جَيِّدًا. | Look at the birds again.
 خَرَجَتْ جَائِعَةً، لَكِنَّهَا خَرَجَتْ. | They left hungry. But they left.
 
 @pic Two plain ink hands holding a hoe in soft soil. Above the wrists the line of the pen runs up, loose and calm, and becomes the horizon.
-الْمُتَوَكِّلُ يَدَاهُ فِي الْعَمَلِ، وَقَلْبُهُ عِنْدَ اللهِ. | The one who has tawakkul works with his hands, and his heart rests with God.
+الْمُتَوَكِّلُ يَدَاهُ فِي الْعَمَلِ، وَقَلْبُهُ مُعَلَّقٌ بِاللهِ. | The one with tawakkul works with his hands, and his heart holds on to God.
 
 @pic The table again. One hand takes hold of one corner, and that corner rises off the paper.
 فَارْفَعِ الطَّرَفَ الَّذِي أَمَامَكَ، | So lift the corner that is in front of you,
@@ -99,10 +100,10 @@ page /words
 
 @pic The pot seen from above is a circle. The circle becomes the round loop of the last letter in the word ikhlas, written slowly.
 الْإِخْلَاصُ. | Ikhlas.
-الْكَلِمَةُ نَفْسُهَا، لَكِنَّ الْقِدْرَ الْآنَ قَلْبُكَ. | It is the same word. Only now, the pot is your heart.
+الْكَلِمَةُ نَفْسُهَا، لَكِنَّ الْقِدْرَ هُنَا قَلْبُكَ. | It is the same word. Only here, the pot is your heart.
 
 @pic Inside the circle, clear water above, a dark cloud of ink below. In the cloud, for a moment, many small eyes, then only ink.
-أَنْ تُصَلِّيَ، أَوْ تُسَاعِدَ، لِلهِ وَحْدَهُ. | To pray, or to help someone, for God alone.
+تُصَلِّي لِلهِ وَحْدَهُ، وَتُسَاعِدُ لِلهِ وَحْدَهُ. | You pray for God alone, and you help for God alone.
 أَمَّا الْعَكَرُ، فَنَظْرَةٌ نَنْتَظِرُهَا مِنَ النَّاسِ. | And the cloudy part is that look we are waiting for from people.
 قَالَ النَّبِيُّ ﷺ: إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ. | The Prophet, peace be upon him, said: deeds are only by their intentions.
 
@@ -111,7 +112,7 @@ page /words
 لَا تَتْرُكْهُ. | Do not stop.
 
 @pic An open old dictionary page in ink, one line of it underlined by the moving pen.
-يَقُولُ عَالِمُ اللُّغَةِ الرَّاغِبُ: | Al-Raghib, a scholar of the language, says:
+يَقُولُ الرَّاغِبُ الْأَصْفَهَانِيُّ، وَهُوَ مِنْ عُلَمَاءِ اللُّغَةِ: | Al-Raghib, one of the scholars of the language, says:
 الْخَالِصُ هُوَ مَا زَالَ عَنْهُ شَوْبُهُ، بَعْدَ أَنْ كَانَ فِيهِ. | pure means: its impurity has gone, after it had been there.
 
 @pic The hand opens and the coin falls in. In the pot the dark ink sinks a little, and a little more, until the white of the paper shows through.
@@ -133,7 +134,7 @@ page /words
 @pic A phone drawn in ink, held up by one hand. On its small screen the crooked line of a shoulder pulls itself straight. One white flash and the whole paper is blank.
 يَرْفَعُ صَدِيقُكَ الْهَاتِفَ لِيُصَوِّرَكَ. | Your friend lifts the phone to take your picture.
 فَتَعْتَدِلُ، وَتُرَتِّبُ ثَوْبَكَ، وَتَبْتَسِمُ. | You sit up, you fix your clothes, you smile.
-صِرْتَ أَجْمَلَ، لِأَنَّ هُنَاكَ مَنْ يَنْظُرُ إِلَيْكَ. | You became more beautiful, because somebody is looking.
+صِرْتَ أَجْمَلَ، لِأَنَّ أَحَدًا يَنْظُرُ إِلَيْكَ. | You became more beautiful, because somebody is looking.
 
 @pic On the blank paper the pen writes the word in one unbroken line. Where it lifts, a flower with five petals has grown out of the last letter.
 الْإِحْسَانُ. | Ihsan.
@@ -151,8 +152,8 @@ page /words
 حَتَّى الْحَيَوَانُ عِنْدَ ذَبْحِهِ، أَمَرَنَا أَنْ نُرِيحَهُ. | Even an animal at its slaughter: he ordered us to spare it pain.
 
 @pic The phone is laid face down on a table. The room around it stays, drawn in thin grey ink. A crumpled cloth is quietly folded square.
-تَنْتَهِي الصُّورَةُ، وَيَنْزِلُ الْهَاتِفُ. | The picture is taken. The phone goes down.
-وَاللهُ يَرَاكَ. | And God still sees you.
+تُلْتَقَطُ الصُّورَةُ، وَيَنْزِلُ الْهَاتِفُ. | The picture is taken. The phone goes down.
+وَاللهُ مَا زَالَ يَرَاكَ. | And God still sees you.
 ابْقَ جَمِيلًا. | Stay beautiful.
 
 === kalima-khushu | ما معنى الخشوع؟ | كلمة | kalima | ar
@@ -181,9 +182,10 @@ page /masjid
 فَنَقُولُ: مَاتَتْ قُلُوبُنَا. | So we say: our hearts have died.
 
 @pic Four plain strokes are counted on the paper, one for each year. Under them an open book, only its edges drawn, the pages white.
-حَتَّى أَصْحَابُ النَّبِيِّ ﷺ، بَعْدَ أَرْبَعِ سِنِينَ مِنْ إِسْلَامِهِمْ، | Even the companions of the Prophet, peace be upon him, after four years of Islam,
-سَأَلَهُمُ الْقُرْآنُ: أَمَا آنَ لِقُلُوبِكُمْ أَنْ تَخْشَعَ؟ | were asked by the Qur'an: is it not time for your hearts to have khushu?
-ثُمَّ جَاءَتْ بَعْدَ السُّؤَالِ مُبَاشَرَةً آيَةٌ عَنِ الْأَرْضِ: | And right after the question came a verse about the ground:
+حَكَى ابْنُ مَسْعُودٍ، صَاحِبُ النَّبِيِّ ﷺ، | Ibn Mas'ud, a companion of the Prophet, peace be upon him, told us
+أَنَّ اللهَ عَاتَبَهُمْ، بَعْدَ أَرْبَعِ سِنِينَ مِنْ إِسْلَامِهِمْ. | that God reproached them, four years after they became Muslims.
+سَأَلَهُمْ: أَمَا آنَ لِقُلُوبِكُمْ أَنْ تَخْشَعَ؟ | He asked: is it not time for your hearts to have khushu?
+ثُمَّ جَاءَتْ بَعْدَ الْعِتَابِ مُبَاشَرَةً آيَةٌ عَنِ الْأَرْضِ: | And right after the reproach came a verse about the ground:
 @verse 57:17
 
 @pic One drop of clear water lands on the cracked paper. The nearest crack closes, and one green blade, the only colour of the film, stands up out of the ink.
@@ -221,8 +223,7 @@ page /words
 @verse 13:28
 
 @pic The knot on the finger once more. The loose end of the thread is drawn straight across the white page, and lies perfectly still.
-ثُمَّ تَأْتِي الْمُفَاجَأَةُ. | Then comes the surprise.
-فِي الْحَدِيثِ، يَقُولُ اللهُ عَنْ عَبْدِهِ: | In a saying of the Prophet, peace be upon him, God says of His servant:
+وَفِي الْحَدِيثِ الْقُدُسِيِّ، يَقُولُ اللهُ عَنْ عَبْدِهِ: | In a saying of the Prophet, peace be upon him, God says of His servant:
 أَنَا مَعَهُ إِذَا ذَكَرَنِي، | I am with him when he remembers Me.
 فَإِنْ ذَكَرَنِي فِي نَفْسِهِ، ذَكَرْتُهُ فِي نَفْسِي. | If he remembers Me within himself, I remember him within Myself.
 
@@ -232,6 +233,7 @@ page /words
 
 === kalima-hidaya | ما معنى الهداية؟ | كلمة | kalima | ar
 src مقاييس اللغة لابن فارس، مادة هدي: أصلان: التقدم للإرشاد، وبعثة لطف؛ والهادية: العصا، لأنها تتقدم ممسكها كأنها ترشده
+src لسان العرب، مادة هدي: سمّى العصا هاديًا لأنه يمسكها فهي تهديه، تتقدّمه
 src المفردات للراغب، مادة هدى: الهداية دلالة بلطف، ومنه الهدية
 src القرآن 1:6: دعاء كل صلاة
 src القرآن 28:56: الآية المتلوّة
@@ -255,7 +257,7 @@ page /family
 نَطْلُبُهَا مِنَ اللهِ فِي كُلِّ صَلَاةٍ. | We ask God for it in every prayer.
 
 @pic A long ink road. Far away on it, one small lamp is going the wrong way. In front, a kitchen table with two plates, one untouched.
-وَلَكِنْ، مَا الْحِيلَةُ مَعَ ابْنٍ ابْتَعَدَ، أَوْ أُخْتٍ ضَاعَتْ؟ | What can you do for a son far away, or a sister who is lost?
+وَلَكِنْ، مَا الْحِيلَةُ مَعَ ابْنٍ بَعُدَ، أَوْ أُخْتٍ ضَاعَتْ؟ | What can you do for a son far away, or a sister who is lost?
 تَشْرَحُ، وَتَبْكِي، وَلَا شَيْءَ يَتَغَيَّرُ. | You explain, you cry, and nothing changes.
 
 @pic The road, the lamp and the table all fade. Only the shade of the palm is left on clean paper, waiting for the verse.
@@ -272,8 +274,8 @@ page /family
 src القرآن 24:35: مثل المشكاة والمصباح والزيت
 src مقاييس اللغة لابن فارس، مادة نور: منه النور والنار، ومنه النَّوْر: نَوْر الشجر
 src لسان العرب، مادة شكا: كل كوة ليست بنافذة مشكاة
-src تفسير ابن كثير 24:35: قول السدي: نور النار ونور الزيت حين اجتمعا أضاءا، كذلك نور القرآن ونور الإيمان
-src تفسير السعدي 24:35: فطرة المؤمن بمنزلة الزيت الصافي، فإذا وصل إليه العلم والإيمان اشتعل ذلك النور في قلبه
+src تفسير الطبري 24:35: عن ابن عباس: مثل هداه في قلب المؤمن، كما يكاد الزيت الصافي يضيء قبل أن تمسه النار؛ يعمل بالهدى قبل أن يأتيه العلم، فإذا جاءه العلم ازداد هدى على هدى، ونورًا على نور
+flag This verse compares God's light to a lamp. On screen the lamp stays unlit, and the voice gives Ibn Abbas's reading: it pictures God's guidance in a believer's heart.
 cover The oil was already there
 cap The power goes out. Somebody lights one candle, and the whole family moves closer.
 cap The Qur'an has a lamp in it too, with an oil that almost shines before the fire touches it.
@@ -284,24 +286,22 @@ page /quran
 انْقَطَعَتِ الْكَهْرَبَاءُ فِي اللَّيْلِ. | The power went out, one night.
 أَشْعَلَتْ أُمُّكَ شَمْعَةً، فَاجْتَمَعَ حَوْلَهَا الْبَيْتُ كُلُّهُ. | Your mother lit a candle, and the whole house gathered around it.
 
-@pic The flame leans, and its outline writes the word nur. The same line goes on and opens into white blossom on a dry branch.
+@pic The candle smokes a little. The thread of grey smoke writes the word nur, and the same line goes on and opens into white blossom on a dry branch.
 النُّورُ فِي الْعَرَبِيَّةِ قَرِيبُ النَّارِ. | In Arabic, nur, light, is a relative of nar, fire.
 وَمِنْ أُسْرَتِهِ النَّوْرُ: زَهْرُ الشَّجَرِ. | And of nawr: the blossom on a tree.
 
-@pic An old mud wall with a small niche in it. In the niche a glass lamp, unlit. The camera goes slowly into the oil, clear as water, with a faint shine from the moon in the window.
+@pic An old mud wall with a small niche in it. In the niche a plain glass lamp, unlit; it stays unlit for the whole film. The camera goes slowly into its oil, clear as water.
 وَفِي الْقُرْآنِ مَثَلٌ: كُوَّةٌ فِي جِدَارٍ، | And the Qur'an gives us a picture: a niche in a wall,
 فِيهَا مِصْبَاحٌ يَحْمِيهِ الزُّجَاجُ. | and in it a lamp, sheltered by glass.
 زَيْتُهُ صَافٍ، يَكَادُ يُضِيءُ قَبْلَ أَنْ تَلْمِسَهُ النَّارُ. | Its oil is so clear, it almost shines before the fire touches it.
-ثُمَّ تَلْمِسُهُ. | Then the fire touches it.
+@pic The lamp is gone from the screen. A street of today, a doorstep in plain daylight. Someone's hand sets down a clay bowl of water, and a thin cat comes to it. A closed book lies on the step.
+قَالَ ابْنُ عَبَّاسٍ: هَذَا مَثَلُ هُدَى اللهِ فِي قَلْبِ الْمُؤْمِنِ. | Ibn Abbas said: this pictures God's guidance in the heart of a believer.
+يَعْمَلُ بِالْهُدَى قَبْلَ أَنْ يَأْتِيَهُ الْعِلْمُ، | He lives by it before the knowledge reaches him,
+فَإِذَا جَاءَهُ الْعِلْمُ، ازْدَادَ نُورًا عَلَى نُورٍ. | and when the knowledge comes, it is light upon light.
 
-@pic The wick catches. The flame and the shine of the oil fill the small niche together, and the words nur ala nur appear in ink on the wall beside it.
-قَالَ الْعُلَمَاءُ: هَذَا مَثَلُ نُورِ اللهِ فِي قَلْبِ الْمُؤْمِنِ. | The scholars said: this pictures God's light in the heart of a believer.
-الزَّيْتُ فِطْرَتُهُ الَّتِي وُلِدَ عَلَيْهَا، | The oil is the clear nature he was born with.
-وَالنَّارُ مَا يَصِلُهُ مِنَ الْقُرْآنِ وَالْإِيمَانِ. | The fire is the Qur'an and the faith that reach him.
-نُورٌ فَوْقَ نُورٍ. | One light upon another.
-
-@pic The dark room again. The candle is carried to the window. In the house across the street a second one is lit.
-تَسْمَعُ آيَةً، فَيَهْتَزُّ قَلْبُكَ، وَلَا تَدْرِي لِمَاذَا. | You hear a verse, and your heart moves, and you do not know why.
+@pic The same hand opens the book. One finger moves along the lines, and stops. Beside it the cat is still drinking.
+كُنْتَ تَرْحَمُ الضَّعِيفَ قَبْلَ أَنْ تَحْفَظَ آيَةً وَاحِدَةً. | You were kind to the weak before you had learned a single verse.
+ثُمَّ سَمِعْتَ آيَةً، فَاهْتَزَّ قَلْبُكَ. | Then you heard one, and your heart moved.
 كَانَ الزَّيْتُ فِيكَ قَبْلَ النَّارِ. | The oil was in you before the fire came.
 
 === kalima-qalb | لماذا سُمّي القلب قلبًا؟ | كلمة | kalima | ar
@@ -311,7 +311,7 @@ src لسان العرب، مادة قلب: قلب النخلة، هنة رخصة
 src سنن الترمذي 3522: حديث أم سلمة، قال الترمذي: حسن، وصححه الألباني؛ ومثله عن أنس في سنن الترمذي 2140
 cover Why your heart keeps changing
 cap You go to sleep full of faith and wake up empty, and you think something is wrong with you.
-cap Look at what the word for heart may really mean in Arabic, and at the prayer the Prophet said most.
+cap Look at what the word for heart may really mean in Arabic, and at the prayer the Prophet, peace be upon him, said most.
 cap Is your heart up or down today?
 tags Heart Qalb Faith Islam Arabic Dua
 page /soul
@@ -331,13 +331,13 @@ page /soul
 تَنَامُ مُشْتَاقًا إِلَى اللهِ، وَتَسْتَيْقِظُ فَارِغًا. | You fall asleep longing for God, and you wake up empty.
 وَتَظُنُّ أَنَّكَ وَحْدَكَ. | And you think you are the only one.
 
-@pic A small clay house at night, only its door and a lamp on the step. Nobody is seen. The ink line under the lamp is one steady straight stroke.
+@pic A row of small clay houses at night, seen from the lane, every door closed. Nobody is seen. The line of the threshold is one steady straight stroke.
 سُئِلَتْ أُمُّ سَلَمَةَ، زَوْجُ النَّبِيِّ ﷺ: | Umm Salama, the wife of the Prophet, peace be upon him, was asked:
 مَا كَانَ أَكْثَرُ دُعَائِهِ عِنْدَكِ؟ | what did he pray most, when he was with you?
 قَالَتْ: يَا مُقَلِّبَ الْقُلُوبِ، ثَبِّتْ قَلْبِي عَلَى دِينِكَ. | She said: O Turner of hearts, keep my heart firm on Your religion.
 
 @pic The blot from the first picture, beating again. It tilts, it rolls, and it comes to rest upright, in the shade of the palm.
-هُوَ نَفْسُهُ كَانَ يَطْلُبُ الثَّبَاتَ. | He himself asked to be kept firm.
+النَّبِيُّ ﷺ نَفْسُهُ كَانَ يَطْلُبُ الثَّبَاتَ. | The Prophet himself asked to be kept firm.
 فَلَا تَيْأَسْ مِنْ قَلْبٍ يَتَقَلَّبُ. | So do not give up on a heart that turns.
 كَلِّمْ مَنْ يُقَلِّبُهُ. | Talk to the One who turns it.
 
@@ -381,14 +381,13 @@ page /words
 === kalima-fajr | ما معنى الفجر؟ | كلمة | kalima | ar
 src المفردات للراغب، مادة فجر: الفجر شقّ الشيء شقًّا واسعًا، ومنه قيل للصبح: فجر، لكونه فجر الليل
 src مقاييس اللغة لابن فارس، مادة فجر: انفجر الماء انفجارًا: تفتّح
-src لسان العرب، مادة فجر: الكاذب يسمى ذنب السرحان، والصادق هو المنتشر في الأفق
 src القرآن 2:60: انفجار العيون من الحجر
-src صحيح البخاري 648: وتجتمع ملائكة الليل وملائكة النهار في صلاة الفجر
 src القرآن 89:1: الآية المتلوّة
-cover Something is breaking open
-cap The alarm rings. You reach out and silence it. Outside your window, something is breaking open.
-cap The Arabic word for dawn shares its root with water bursting out of a rock.
-cap Have you ever seen the first light arrive?
+src صحيح مسلم 632 وصحيح البخاري 555: يتعاقبون فيكم ملائكة، ثم يعرج الذين باتوا فيكم، فيسألهم ربهم وهو أعلم بهم: كيف تركتم عبادي؟
+cover The night shift is leaving
+cap The alarm rings. You reach out and silence it.
+cap At that same hour a night shift is ending, and a question is asked about the people it leaves behind.
+cap What gets you out of bed at dawn?
 tags Fajr Dawn Prayer Islam Arabic Morning
 page /words
 @pic Black paper, all of it. A phone buzzes on a table, a hand comes down on it, silence. Then, at the bottom edge, the black paper tears and a line of white comes through.
@@ -397,25 +396,26 @@ page /words
 
 @pic The tear writes the word fajr, white on black. The black below it is now rock. It cracks, and clear water jumps out of the crack and runs down the page.
 الْفَجْرُ. | Fajr.
-أَصْلُهُ: أَنْ تَشُقَّ الشَّيْءَ شَقًّا وَاسِعًا. | Its root means: to split something wide open.
-حِينَ يَخْرُجُ الْمَاءُ مِنَ الصَّخْرِ يَقُولُونَ: انْفَجَرَ. | When water breaks out of a rock, the Arabs say: infajara.
-وَهَذَا نُورٌ يَخْرُجُ مِنَ اللَّيْلِ. | And this is light, breaking out of the night.
-
-@pic A desert horizon. A thin pale smudge stands straight up in the dark, and beside it, in the same shape, the raised tail of an ink wolf. Then a second light spreads flat along the whole horizon.
-وَقَدْ يَخْدَعُكَ أَوَّلُهُ. | The first of it can fool you.
-ضَوْءٌ طَوِيلٌ كَذَيْلِ الذِّئْبِ، سَمَّوْهُ: الْفَجْرَ الْكَاذِبَ. | A tall thin light, like a wolf's tail. They called it the false dawn.
-ثُمَّ يَنْتَشِرُ الصَّادِقُ فِي الْأُفُقِ كُلِّهِ. | Then the true one spreads along the whole horizon.
-
-@pic Rows of empty sandals at the door of a small mosque in the first light. No one is seen. The palm shade appears on the wall, faint, for the first time today.
-وَفِي صَلَاتِهِ لِقَاءٌ لَا نَرَاهُ. | And in its prayer there is a meeting we cannot see.
-قَالَ النَّبِيُّ ﷺ: تَجْتَمِعُ مَلَائِكَةُ اللَّيْلِ | The Prophet, peace be upon him, said: the angels of the night
-وَمَلَائِكَةُ النَّهَارِ فِي صَلَاةِ الْفَجْرِ. | and the angels of the day come together in the dawn prayer.
-وَأَقْسَمَ اللهُ بِهِ فِي كَلِمَةٍ وَاحِدَةٍ: | And God swore by it, in a single word:
+حِينَ يَخْرُجُ الْمَاءُ مِنَ الصَّخْرِ، يَقُولُ الْعَرَبُ: انْفَجَرَ. | When water breaks out of a rock, the Arabs say: infajara.
+وَهَذَا نُورٌ يَنْفَجِرُ مِنَ اللَّيْلِ. | And this is light, breaking out of the night.
+أَقْسَمَ اللهُ بِهِ فِي كَلِمَةٍ وَاحِدَةٍ: | God swore by it, in a single word:
 @verse 89:1
 
-@pic The window of the first picture, now open. A glass of water on the sill holds the whole horizon in it.
-قَدْ يَطُولُ لَيْلُكَ. | Your night may be long.
-وَلَكِنَّ الْمَاءَ خَرَجَ مِنَ الصَّخْرِ. | But water did come out of the rock.
+@pic A lane of flat roofs, still blue and empty. At the door of a small mosque, rows of empty sandals, more of them each time we look.
+قَالَ النَّبِيُّ ﷺ: يَتَعَاقَبُونَ فِيكُمْ | The Prophet, peace be upon him, said: they take turns among you,
+مَلَائِكَةٌ بِاللَّيْلِ، وَمَلَائِكَةٌ بِالنَّهَارِ، | angels by night, and angels by day,
+وَيَجْتَمِعُونَ فِي صَلَاةِ الْفَجْرِ وَصَلَاةِ الْعَصْرِ. | and they meet at the dawn prayer and the afternoon prayer.
+
+@pic The straw mats inside, empty now, still pressed where knees and foreheads were. Morning comes in at the door and crosses them, one row after another.
+ثُمَّ يَعْرُجُ الَّذِينَ بَاتُوا فِيكُمْ، | Then those who spent the night with you go up,
+فَيَسْأَلُهُمْ رَبُّهُمْ، وَهُوَ أَعْلَمُ بِهِمْ: | and their Lord asks them, though He knows best:
+كَيْفَ تَرَكْتُمْ عِبَادِي؟ | how did you leave My servants?
+فَيَقُولُونَ: تَرَكْنَاهُمْ وَهُمْ يُصَلُّونَ، | They say: we left them while they were praying,
+وَأَتَيْنَاهُمْ وَهُمْ يُصَلُّونَ. | and we came to them while they were praying.
+
+@pic The phone from the first picture, dark, on the same table. It has not rung yet. A pair of sandals waits beside the bed.
+غَدًا يَرِنُّ الْمُنَبِّهُ مَرَّةً أُخْرَى. | Tomorrow the alarm will ring again.
+كُنْ فِي ذَلِكَ الْجَوَابِ. | Be in that answer.
 
 === kalima-qadr | ما معنى ليلة القدر؟ | كلمة | kalima | ar
 src القرآن 97:1 إلى 97:5: خير من ألف شهر، وألف شهر ثلاث وثمانون سنة وأربعة أشهر
@@ -514,7 +514,7 @@ page /words
 
 @pic An ink horse stands without a twitch beside an untouched heap of hay. Above it a black disc climbs the page and halts at the very top.
 وَالْفَرَسُ الْوَاقِفُ بِلَا عَلَفٍ: صَائِمٌ. | A horse that stands and does not eat: fasting.
-وَالشَّمْسُ فِي وَسَطِ السَّمَاءِ: صَامَتْ. | The sun, when it stands at the top of the sky: fasting.
+وَالشَّمْسُ إِذَا وَقَفَتْ فِي وَسَطِ السَّمَاءِ: صَامَتْ. | The sun, when it stands at the top of the sky: fasting.
 فَالْأَصْلُ: أَنْ تُمْسِكَ، وَأَنْ تَسْكُنَ. | So the root means: to hold back, and to be still.
 
 @pic The two words, sawm and siyam, are written side by side from the same first letter. One fills with thirty small moons. The other stays empty and white.
@@ -533,9 +533,9 @@ page /words
 فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ. | for him to give up his food and his drink.
 
 @pic The still shade of the palm. One leaf, only one, begins to move again.
-حِينَ يَجُوعُ بَطْنُكَ، دَعْ لِسَانَكَ يَسْكُنُ مَعَهُ. | When your stomach goes hungry, let your tongue be still with it.
+حِينَ يَجُوعُ بَطْنُكَ، دَعْ لِسَانَكَ يَسْكُنْ مَعَهُ. | When your stomach goes hungry, let your tongue be still with it.
 
-=== kalima-zakat | لماذا الزكاة نماء؟ | كلمة | kalima | ar
+=== kalima-zakat | الزكاة: كيف يزيد المال حين نعطيه؟ | كلمة | kalima | ar
 src مقاييس اللغة لابن فارس، مادة زكى: أصل يدل على نماء وزيادة، والأصل راجع إلى معنيين: النماء والطهارة
 src الصحاح للجوهري، مادة زكا: زكا الزرع يزكو، أي نما
 src القرآن 9:103: تطهرهم وتزكيهم بها
@@ -556,7 +556,7 @@ page /pillars
 زَكَا الزَّرْعُ، أَيْ نَمَا وَزَادَ. | They said zaka of a crop, when it grew and increased.
 وَمِنْهُ الزَّكَاةُ. | And from it comes zakat.
 
-@pic Two hands under running water. The black runs out of the ink fingers and leaves them white.
+@pic A small cloth purse, heavy with coins, held in a stream of running water. A dark stain leaves the cloth, thins, and is gone.
 وَفِيهَا مَعْنًى ثَانٍ: الطَّهَارَةُ. | It has a second meaning: to be clean.
 يَطْهُرُ الْمَالُ، وَيَطْهُرُ صَاحِبُهُ. | The money is made clean, and so is the one who gives it.
 
@@ -565,14 +565,14 @@ page /pillars
 قَالَ النَّبِيُّ ﷺ: مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ. | The Prophet, peace be upon him, said: charity never made wealth any less.
 
 @pic A newborn foal on shaking legs, five quick strokes. In one unbroken turn of the camera it is a grown horse, and then the line of its back is the ridge of a mountain.
-وَأَخْبَرَنَا عَمَّنْ تَصَدَّقَ بِتَمْرَةٍ مِنْ كَسْبٍ طَيِّبٍ: | And he told us about someone who gave away one date, honestly earned.
+وَأَخْبَرَنَا عَنْ صَدَقَةٍ بِقَدْرِ تَمْرَةٍ، مِنْ كَسْبٍ طَيِّبٍ: | And he told us about a gift worth one date, honestly earned.
 يُرَبِّيهَا اللهُ لِصَاحِبِهَا، | God raises it for the one who gave it,
 كَمَا يُرَبِّي أَحَدُكُمْ مُهْرَهُ الصَّغِيرَ، | the way one of you raises a little foal,
 حَتَّى تَصِيرَ مِثْلَ الْجَبَلِ. | until it is like a mountain.
 
 @pic The mountain, huge. At its foot a small door, a small plate, and on the plate one date. The palm shade covers the plate, and the mountain stays in the light.
-تَمْرَةٌ فِي يَدِ جَائِعٍ الْيَوْمَ، | A date in a hungry hand today.
-وَجَبَلٌ يَنْتَظِرُكَ غَدًا. | A mountain waiting for you tomorrow.
+الْيَوْمَ تَمْرَةٌ فِي يَدِ جَائِعٍ، | Today, one date in a hungry hand.
+وَغَدًا جَبَلٌ يَنْتَظِرُكَ. | Tomorrow, a mountain waiting for you.
 
 === kalima-dua | ما الفرق بين النداء والدعاء؟ | كلمة | kalima | ar
 src الفروق اللغوية لأبي هلال العسكري: النداء رفع الصوت بما له معنى، والدعاء يكون برفع الصوت وخفضه، يقال: دعوت الله في نفسي، ولا يقال: ناديته في نفسي
@@ -602,7 +602,7 @@ page /words
 فَقَالَ النَّبِيُّ ﷺ: ارْبَعُوا عَلَى أَنْفُسِكُمْ، | The Prophet, peace be upon him, said: be gentle with yourselves.
 فَإِنَّكُمْ لَا تَدْعُونَ أَصَمَّ وَلَا غَائِبًا. | You are not calling someone deaf, or someone absent.
 
-@pic A small stone room at night, a walking stick against the wall, a rug, an oil lamp. No one is seen. The paper is so quiet that we hear the wick.
+@pic A small stone room at night, a walking stick against the wall, a mat, an oil lamp. No one is seen. The paper is so quiet that we hear the wick.
 وَكَانَ زَكَرِيَّا شَيْخًا كَبِيرًا، يَتَمَنَّى وَلَدًا. | And Zachariah was an old man, who longed for a child.
 فَنَادَى رَبَّهُ، وَكَانَ نِدَاؤُهُ خَفِيًّا. | He called out to his Lord, and his call was hidden.
 كَيْفَ يَكُونُ النِّدَاءُ خَفِيًّا؟ | How can a call be hidden?

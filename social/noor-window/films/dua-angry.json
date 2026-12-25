@@ -1,0 +1,130 @@
+{
+ "total": 24.79,
+ "seed": 27,
+ "melt": 12.5,
+ "end": 21.39,
+ "rows": [
+  {
+   "y": 520,
+   "size": 203,
+   "weight": 593,
+   "words": [
+    [
+     "أَعُوذُ",
+     3.65,
+     4.23
+    ],
+    [
+     "بِاللَّهِ",
+     4.26,
+     4.95
+    ]
+   ]
+  },
+  {
+   "y": 856,
+   "size": 158,
+   "weight": 743,
+   "words": [
+    [
+     "مِنَ",
+     5.13,
+     5.5
+    ],
+    [
+     "الشَّيْطَانِ",
+     5.53,
+     6.43
+    ]
+   ]
+  },
+  {
+   "y": 1155,
+   "size": 203,
+   "weight": 593,
+   "words": [
+    [
+     "الرَّجِيمِ",
+     6.61,
+     7.4
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.24,
+   "When you feel it|rising.",
+   "",
+   1388,
+   58
+  ],
+  [
+   7.8,
+   12.35,
+   "I ask God to protect me|from Satan, the outcast.",
+   "Sahih al-Bukhari 6115",
+   1388,
+   58
+  ],
+  [
+   13.4,
+   21.19,
+   "He saw a man red with anger,|and said: if he said this,|it would leave him.",
+   "Sahih al-Bukhari 6115",
+   1323,
+   56
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-angry__weston",
+   "start": 0,
+   "stop": 1.1,
+   "at": 3.49,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-angry__weston",
+   "start": 1.1,
+   "stop": 2.1,
+   "at": 5.07,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-angry__weston",
+   "start": 2.1,
+   "stop": 2.82,
+   "at": 6.55,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/the_sky_is_on_fire_8k.hdr",
+  "fov": 42,
+  "yaw": 243.0,
+  "pitch": 4.0,
+  "exposure": 0.1,
+  "bokeh": 17
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1285
+}

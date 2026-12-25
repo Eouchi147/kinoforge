@@ -1,0 +1,131 @@
+{
+ "total": 24.08,
+ "seed": 16,
+ "melt": 13.83,
+ "end": 20.68,
+ "rows": [
+  {
+   "y": 467,
+   "size": 192,
+   "weight": 623,
+   "words": [
+    [
+     "بِسْمِ",
+     4.88,
+     5.35
+    ],
+    [
+     "اللَّهِ",
+     5.38,
+     5.96
+    ]
+   ]
+  },
+  {
+   "y": 856,
+   "size": 246,
+   "weight": 499,
+   "words": [
+    [
+     "فِي",
+     6.15,
+     6.52
+    ],
+    [
+     "أَوَّلِهِ",
+     6.55,
+     7.13
+    ]
+   ]
+  },
+  {
+   "y": 1183,
+   "size": 246,
+   "weight": 499,
+   "words": [
+    [
+     "وَآخِرِهِ",
+     7.31,
+     7.99
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.47,
+   "You forgot to say it|before you ate?",
+   "",
+   1388,
+   58
+  ],
+  [
+   8.39,
+   13.68,
+   "In the name of God,|at its beginning, and at its end.",
+   "Sunan Ibn Majah 3264",
+   1388,
+   58
+  ],
+  [
+   14.73,
+   20.48,
+   "So you can still say it|in the middle of the meal.",
+   "Sunan Ibn Majah 3264",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-eat__weston",
+   "start": 0,
+   "stop": 0.92,
+   "at": 4.72,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-eat__weston",
+   "start": 0.92,
+   "stop": 1.68,
+   "at": 6.08,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-eat__weston",
+   "start": 1.68,
+   "stop": 2.31,
+   "at": 7.25,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/bush_restaurant_8k.hdr",
+  "fov": 55,
+  "yaw": 150.0,
+  "pitch": -4.0,
+  "exposure": 0.075,
+  "bokeh": 14
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1313,
+ "shade": 0.3
+}

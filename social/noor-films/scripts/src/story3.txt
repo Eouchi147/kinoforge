@@ -1,18 +1,18 @@
 === story-hundred | His lunch was a hundred years old | The Story | story
 src Qur'an 2:259: the dead town, the question, the hundred years, the food and drink that had not changed, the donkey, the bones
-src Tafsir Ibn Kathir on 2:259: many early scholars said the man was Uzayr, and he reads the bones as the donkey's. The Qur'an gives no name, so the film gives none
+src Tafsir al-Qurtubi on 2:259: most commentators say the bones were the donkey's; a few early ones said they were his own. So the film says "most of the commentators"
+src Tafsir Ibn Kathir on 2:259: many early scholars said the man was Uzayr. The Qur'an gives no name, so the film gives none
 cover Dead for a century
-cap His donkey was bones. His lunch was still fresh.
+cap His lunch was a hundred years old, and still fresh.
 cap One man asked the question we all ask at a grave, and he got to see the answer.
 cap What would you have asked?
 tags Islam Quran Stories Hope Faith
 page /three-lives
-@pic Close on a paper model: a clay bowl of food, fresh and shining, standing in white dust. The camera slides left and finds, one step away, the clean bones of a donkey, its rope still tied to a stone.
-His lunch is a hundred years old, and fresh. | طعامه عمره مئة عام، ولم يتغيّر.
-His donkey is a heap of bones. | وحماره كومة عظام.
+@pic Close on a paper model: a clay bowl of food, fresh and shining, standing in white dust. The camera slides left and finds, one step away, a rope tied to a stone. The other end of the rope lies in the dust. Nothing is tied to it.
+His lunch is a hundred years old, and still fresh. | طعامه عمره مئة عام، وما زال طازجًا.
 And he thinks it is still the same day. | وهو يظنّ أنه ما زال في اليوم نفسه.
 
-@pic The dust blows backwards, the bones are covered, and we push into a brown 19th century photograph of a ruined town: roofs on the ground, walls lying on the roofs, a doorway with no house.
+@pic The dust blows backwards, the rope is covered, and we push into a brown 19th century photograph of a ruined town: roofs on the ground, walls lying on the roofs, a doorway with no house.
 Go back a hundred years. | لنعد مئة عام إلى الوراء.
 A traveller passes a dead town. | مسافر يمرّ على قرية ميتة.
 The roofs have fallen, and the walls on top of them. | سقطت سقوفها، ووقعت جدرانها فوقها.
@@ -35,11 +35,12 @@ No. You stayed a hundred years. | قال: بل لبثت مئة عام.
 
 @pic Macro on the bowl and the cup: one drop runs down the wet side of the cup. Nothing has dried.
 Look at your food and your drink. | فانظر إلى طعامك وشرابك.
-They have not changed. | لم يتغيّرا.
+They have not changed. | لم يتسنّه، أي لم يتغيّر.
 
-@pic The camera turns, slowly this time, to the bones and the rope.
+@pic The camera turns, slowly this time, along the rope. The dust slides off, and at the end of it lie clean white bones.
 Now look at your donkey. | وانظر إلى حمارك.
-Time had eaten the donkey, and not touched the lunch. | لقد أكل الزمن الحمار، ولم يمسّ الطعام.
+Only bones were left, most of the commentators say. | قال أكثر المفسّرين: لم يبقَ منه إلا العظام.
+Time had eaten the donkey, and not touched the lunch. | أكل الزمن الحمار، ولم يمسّ الطعام.
 
 @pic An old anatomical engraving of a donkey's skeleton. The bones lift from the paper, one joins the next, and drawn lines of muscle and skin close over them. An ear moves.
 Then the bones began to rise. | ثم بدأت العظام ترتفع.
@@ -59,7 +60,7 @@ Neither are the people we have buried. | وكذلك أحبابنا الذين د
 
 === story-ditch | The king who could not kill one boy | The Story | story
 src Sahih Muslim 3005: the whole story, as the Prophet told it
-src Qur'an 85:4 to 8: the people of the ditch, and why they were hated
+src Qur'an 85:4 to 8: people who burned believers in a ditch, and the only thing they had against them
 src Tafsir Ibn Kathir on 85:4: tells this same story under these verses. He also gives Ibn Ishaq's different report, which names a king. The hadith names nobody, so the film names nobody
 cover One arrow, one sentence
 cap The king had all the power. The boy had one sentence.
@@ -93,8 +94,9 @@ You have a lord other than me? | قال: ولك ربّ غيري؟
 So the king killed his friend, and the monk. | فقتل الملك جليسه، وقتل الراهب.
 But the boy would not give up his faith. | أما الغلام فأبى أن يرجع عن دينه.
 
-@pic A quiver on a stone floor. The camera moves in on one single arrow.
-Then the boy said to the king: | ثم قال الغلام للملك:
+@pic The mountain and the paper sea again, small, side by side on a table, both folded away. Between them a quiver. The camera moves in on one single arrow.
+The mountain had failed. The sea had failed. | لم يقتله الجبل، ولم يقتله البحر.
+Then the boy said to the king: | فقال الغلام للملك:
 you cannot kill me, until you do what I tell you. | إنك لست بقاتلي حتى تفعل ما آمرك به.
 Call all the people. Take one of my arrows. | اجمع الناس، وخذ سهمًا من كنانتي،
 and say: in the name of God, the Lord of this boy. | ثم قل: باسم الله ربّ الغلام.
@@ -106,10 +108,11 @@ He said the words. The arrow flew. The boy died. | قالها، وانطلق ا�
 @pic The crowd from above. Head after head lifts, a wave that runs through the paper to the edges.
 And the whole crowd said: | فقال الناس:
 we believe in the Lord of this boy. | آمنّا بربّ الغلام.
-They had heard the truth from the king's own mouth. | لقد سمعوا الحقّ من فم الملك نفسه.
 
 @pic Streets of the paper city split open at every corner. Fire burns in the ditches; its light climbs the walls of the houses.
-So he dug ditches, and filled them with fire for them. | فأمر بالأخاديد فحُفرت، وأضرم فيها النيران.
+So he had ditches dug, and fires lit in them. | فأمر بالأخدود في أفواه السكك، وأضرم النيران.
+Leave this faith, or burn. | من لم يرجع عن دينه أُلقي فيها.
+The Qur'an tells of people burned like this, and of their only crime: | ويذكر القرآن قومًا أُحرقوا هكذا، وذنبهم الوحيد:
 @verse 85:8
 
 @pic Cold ash, blown away. Under it a carved stone: the place for the king's name is smooth and blank.
@@ -122,7 +125,7 @@ is the one the king had to say. | هو الاسم الذي اضطُرّ المل
 src Sahih al-Bukhari 3464: the whole story
 src Sahih Muslim 2964: the same story. The narrator was not sure which of the first two chose the camels and which the cows
 cover Only one remembered
-cap Years after he got rich, a beggar came. He looked exactly like the man he used to be.
+cap He got rich. Then a beggar came, who looked exactly like the man he used to be.
 cap Two men failed this test. One passed.
 cap Who helped you when you had nothing?
 tags Islam Hadith Gratitude Stories Kindness
@@ -165,7 +168,7 @@ The second man gave the same answer. | وأجاب الثاني بمثل ما أ�
 @pic The third valley, soft with sheep. The third door is open. Inside, on the wall, the blind man's old stick hangs where everyone can see it.
 Then a blind man asked the third one for a sheep. | ثم جاء الثالثَ رجل أعمى، يسأله شاة واحدة.
 I was blind, he said, and God gave me my sight. | قال: قد كنت أعمى فردّ الله بصري،
-I was poor, and He made me rich. Take what you want. | وفقيرًا فأغناني، فخذ ما شئت.
+I was poor, and He made me rich. Take what you want. | وفقيرًا فقد أغناني، فخذ ما شئت.
 
 @pic The gate of the fold swings wide open. No sheep leaves.
 Keep it, said the stranger. It was a test. | قال: أمسك مالك، فإنما ابتُليتم.
@@ -179,6 +182,7 @@ He was the only one who still saw them. | وكان الوحيد الذي ظلّ 
 src Sahih Muslim 2766: the monk, the man of knowledge, the two lands, the angels, the earth told to move
 src Sahih al-Bukhari 3470: he turned his chest toward the good town; he was one hand closer
 src Qur'an 39:53: do not despair of the mercy of God
+flag People will ask in the comments what happens to the hundred victims. Another film of ours, "A hundred murders. Can God forgive that?", answers it, but it tells the same story, so keep the two far apart and point people from one to the other.
 cover Is there a way back?
 cap After ninety nine, he asked if there was a way back. They told him no.
 cap Then he asked again.
@@ -211,7 +215,7 @@ Go to that town. The people there worship God. Join them. | انطلق إلى ت
 
 @pic Footprints appear on the road, one after another, away from the dark town. Half way, they stop. The last one is long, dragged forward.
 So he walked. And half way there, death came. | فانطلق، حتى إذا نصف الطريق أتاه الموت.
-As he was dying, he turned his chest toward the good town. | فمال بصدره نحو القرية الصالحة.
+As he was dying, he turned his chest toward the good town. | فناء بصدره نحو القرية الصالحة.
 
 @pic Only the road, the last footprint, and the two towns, one at each end of the picture. Nothing moves. The camera cannot choose a side and drifts from one to the other.
 The angels of mercy said: he was coming to God with his heart. | قالت ملائكة الرحمة: جاء تائبًا مقبلًا بقلبه إلى الله.
@@ -219,14 +223,14 @@ The angels of punishment said: he never did one good thing. | وقالت ملا�
 
 @pic The measuring cord again. It touches the road at the last footprint.
 Then came the order: measure the road. | فجاء الأمر: قيسوا ما بين الأرضين.
-Which town is he closer to? | فإلى أيّتهما كان أقرب؟
+He belongs to the town he is closer to. | فإلى أيّتهما كان أدنى، فهو له.
 
 @pic The paper land itself moves: the bright town slides closer with a low rumble, stones rolling, lamps shaking. The dark town slides away.
 But God had spoken to the earth. | لكن الله كان قد أوحى إلى الأرض.
 To the good town: come closer. To the old one: move away. | إلى هذه أن تقرّبي، وإلى هذه أن تباعدي.
 
-@pic Very close: an open hand's width on the cord, between two marks.
-He was closer by the width of one hand. | فوُجد أقرب إلى القرية الصالحة بشبر.
+@pic Very close: two marks on the cord, and between them a gap no longer than a hand.
+He was closer by the span of one hand. | فوُجد أقرب إلى القرية الصالحة بشبر.
 And he was forgiven. | فغُفر له.
 @verse 39:53
 
@@ -238,7 +242,7 @@ The rest of the road was moved for him. | وباقي الطريق قُرّب ل�
 === story-log | A thousand coins inside a log | The Story | story
 src Sahih al-Bukhari 2291: the whole story
 cover He mailed it by sea
-cap No boat. No bank. A debt to pay, and a sea in the way.
+cap A debt to pay, a sea in the way, and no boat.
 cap So he made a hole in a piece of wood.
 cap Would you have sent the money twice?
 tags Islam Hadith Honesty Trust Stories
@@ -263,7 +267,7 @@ So he took a piece of wood, and cut a hole in it. | فأخذ خشبة فنقره
 He put in the coins, and a letter, and closed it. | وأدخل فيها ألف دينار وصحيفة إلى صاحبه، ثم أغلقها.
 
 @pic The beach. The log lies where the waves reach it. Each wave pulls it a little.
-God, he said, You know that I borrowed this. | قال: اللهم إنك تعلم أني تسلّفت ألف دينار.
+God, he said, You know that I borrowed this. | قال: اللهم إنك تعلم أني كنت تسلّفت ألف دينار.
 He asked for a witness, and he accepted You. | سألني شهيدًا، فقلت: كفى بالله شهيدًا، فرضي بك.
 I tried to find a boat, and I could not. | وإني جهدت أن أجد مركبًا فلم أقدر.
 So I leave it with You. | وإني أستودعكها.
@@ -282,13 +286,17 @@ Good for the fire at home. | فأخذها لأهله حطبًا.
 He sawed it open. Gold. And a letter. | فلما نشرها، وجد المال والصحيفة.
 
 @pic A boat at last, small, at the harbour wall. A second bag of coins lands on the same small table.
-Then the borrower came, with another thousand coins. | ثم قدم المدين بألف دينار أخرى.
+Then the borrower came, with another thousand coins. | ثم قدم المدين بألف دينار أخرى،
 I tried and tried, he said. This was the first boat. | وقال: والله ما وجدت مركبًا قبل الذي أتيت فيه.
-He did not mention the wood. | ولم يذكر الخشبة.
 
-@pic On the table: the new bag on one side, the sawn log on the other. The new bag is pushed back.
-Keep it, he said. | قال: انصرف بالألف راشدًا.
-God has delivered what you sent in the wood. | فإن الله قد أدّى عنك الذي بعثت في الخشبة.
+@pic The table from above. The new bag of coins stands alone in the light. At the dark end, under a cloth, the shape of a log.
+The lender asked: did you send me anything? | قال صاحب المال: هل كنت بعثت إليّ بشيء؟
+I told you, he said. There was no boat. | قال: أخبرك أني لم أجد مركبًا.
+About the wood, he said nothing. | أما الخشبة، فلم يقل عنها شيئًا.
+
+@pic The cloth is pulled away: the sawn log, and beside it the letter, open. The new bag is pushed back across the table.
+God has delivered what you sent in the wood. | قال: فإن الله قد أدّى عنك الذي بعثت في الخشبة،
+Take your coins home. | فانصرف بالألف الدينار راشدًا.
 
 @pic The two shores on the chart, far apart, and the calm sea between them.
 One man was ready to pay twice. | رجل كان مستعدًّا أن يدفع مرتين.
@@ -309,9 +317,9 @@ Two men are arguing about a jar of gold. | رجلان يختصمان في جرّ
 Each one wants the other to take it. | وكلٌّ منهما يريد أن يأخذها الآخر.
 
 @pic An old land map with a wax seal. A field on it opens like a drawer: brown earth, a spade, and the round shoulder of a jar.
-One of them had bought a piece of land from the other. | اشترى أحدهما من الآخر أرضًا.
-And in that land he found a jar. | فوجد في الأرض جرّة.
-Inside it, gold. | فيها ذهب.
+The Prophet, peace be upon him, told their story. | حكى النبي ﷺ قصّتهما.
+One of them had bought a piece of land from the other. | اشترى أحدهما من الآخر أرضًا،
+And in that land he found a jar full of gold. | فوجد في أرضه جرّة فيها ذهب.
 
 @pic The jar half out of the ground. An empty field all around, no house, no road. The earth beside it is soft enough to cover it again.
 He could have covered it up, and said nothing. | كان يستطيع أن يردّ عليها التراب ويسكت.
@@ -326,11 +334,11 @@ I sold you the land, and everything in it. | إنما بعتك الأرض وما
 
 @pic A long photograph of a waiting bench before a judge: bundles of papers, torn contracts, half of a broken key. At the end of the bench stands the jar.
 They could not agree. So they went to a judge. | فلم يتّفقا، فتحاكما إلى رجل.
-Most people tell a judge: he took what is mine. | معظم الناس يقولون للقاضي: أخذ ما هو لي.
-These two said: he will not take what is his. | أما هذان فقالا: لا يريد أن يأخذ ما هو له.
+Most people tell a judge: he took what is mine. | معظم الناس يقولون للقاضي: أخذ حقّي.
+These two said: he will not take what is his. | أما هذان فقالا: لا يريد أن يأخذ حقّه.
 
 @pic Scales on the judge's table. The jar stands next to them. Nobody puts it on the scales.
-The judge did not ask who was right. | لم يسأل القاضي من المحقّ.
+The judge did not ask who was right. | لم يسأل القاضي أيّهما المحقّ.
 He asked: do you have children? | بل سأل: ألكما ولد؟
 One said: I have a boy. | قال أحدهما: لي غلام.
 The other said: I have a girl. | وقال الآخر: لي جارية.
@@ -341,12 +349,11 @@ Spend the gold on them. And give some of it away. | وأنفقوا على أنف
 
 @pic Evening. A paper house with one lit window on the piece of land where the jar was found. In front of the poor man's door, a bowl, full.
 So the gold that nobody wanted | وهكذا، الذهب الذي لم يُرده أحد
-became a wedding, a home, and a gift to the poor. | صار عرسًا، وبيتًا، وصدقة.
+became a wedding, and a gift to the poor. | صار عرسًا وصدقة.
 
-@pic The empty jar on the window sill. Somebody has put a green branch in it.
-The Prophet, peace be upon him, told this story. | روى النبي ﷺ هذه القصة.
-There is a sentence that could end most fights about money. | هناك جملة قد تُنهي معظم الخصومات على المال.
-Both of these men said it first: this is yours. | وقد سبق إليها الرجلان كلاهما: هذا لك.
+@pic The empty jar on the window sill of the lit house. Somebody has put a green branch in it.
+Some people marry for gold. | من الناس من يتزوّج من أجل الذهب.
+These two married because nobody would take it. | أما هذان فتزوّجا لأن أحدًا لم يُرد أن يأخذه.
 
 === story-salman | He crossed the world for the truth | The Story | story
 src Musnad Ahmad 23737, graded a good chain by Shuayb al-Arnaut: his own words, from the fire in Persia to the three hundred palm trees
@@ -361,7 +368,7 @@ page /companions
 He nearly fell out of the palm tree. | كاد يسقط من فوق النخلة.
 Below him, someone said: a man has come from Makkah. | ومن تحته قال أحدهم: قدم اليوم رجل من مكة،
 People say he is a prophet. | يزعمون أنه نبي.
-He had been looking for that man for years. | وكان هو يبحث عن ذلك الرجل منذ سنين.
+He had been looking for that man for years. | وكان يبحث عن ذلك الرجل منذ سنين.
 
 @pic (label: Salman al-Farisi) An old map of Persia. In a grand house, one fire on a bare stone; the pile of wood beside it shrinks, is filled again, shrinks again.
 He was a rich man's son, in Persia. | كان ابن رجل غنيّ في فارس.
@@ -374,27 +381,30 @@ He got free, and ran. | فألقى الحديد من رجليه، وخرج.
 
 @pic The map unrolls to the west. A thread goes from city to city: Syria, Mosul, Nisibis, Amorium. In each city one lamp burns, then goes out, and the thread moves on.
 He went from teacher to teacher. | وتنقّل من معلّم إلى معلّم.
-Before they died, they sent him to the next one. | وكلّما حضرت أحدهم الوفاة، دلّه على غيره.
+Each good one, as he was dying, named the next. | وكلّما حضرت الوفاة رجلًا صالحًا منهم، دلّه على آخر.
 
 @pic The last lamp. Beside it, three things on a cloth: a stone, black and full of holes; a palm leaf; a bowl of dates.
 The last one said: a prophet is coming. | وقال آخرهم: قد أظلّك زمان نبي.
-Look for palm trees, between two fields of black stone. | مهاجره إلى أرض بين حرّتين، بينهما نخل.
+Look for palm trees, between two fields of black stone. | مُهاجَره أرض بين حرّتين، بينهما نخل.
 He will eat a gift, but never charity. | يأكل الهدية، ولا يأكل الصدقة.
 Between his shoulders there is a sign. | وبين كتفيه خاتم النبوّة.
 
 @pic A caravan of paper camels. Cows and sheep are handed over as the fare. Then the thread on the map is suddenly a rope, knotted.
 He paid travellers to take him to Arabia. | فدفع لتجّار أن يحملوه إلى أرض العرب.
 They sold him as a slave. | فظلموه، وباعوه عبدًا.
-He passed through more than ten owners. | وتداوله بضعة عشر سيّدًا.
+More than ten owners passed him on, he used to say. | وكان يقول إنه تداوله بضعة عشر سيّدًا.
 
 @pic The rope drags us over a ridge of black lava rock. Below: a green town, thousands of palm trees, black stone on both sides.
-And the last one took him to a town | حتى حمله آخرهم إلى مدينة
+And one of them took him to a town | حتى حمله أحدهم إلى مدينة
 of palm trees, between two fields of black stone. | ذات نخل، بين حرّتين.
 
-@pic The palm tree again, from below. A bowl of dates on a mat. Later, another day, the same mat, a second bowl: this one is empty.
-Now he climbed down, and brought some food. | والآن نزل من النخلة، وجاء بطعام.
-This is charity. | قال: هذا صدقة.
-The Prophet, peace be upon him, gave it to his friends. | فأعطاه النبي ﷺ أصحابه، ولم يأكل.
+@pic The palm tree again, from below. The rope is still swinging. At its foot, the fallen knife, and dates scattered as if someone had stumbled into the basket.
+He climbed down and asked: what did you say? | نزل من النخلة يسأل: ماذا تقول؟
+His owner hit him: get back to your work. | فلكمه سيّده، وقال: أقبل على عملك.
+
+@pic Evening. A bowl of dates on a mat, a lamp beside it. The light changes, it is another day: the same mat, a second bowl, and this one is empty.
+That night he brought some food. This is charity. | فلما أمسى جاء بطعام، وقال: هذا صدقة.
+The Prophet, peace be upon him, gave it to his friends. | فقدّمه النبي ﷺ لأصحابه، ولم يأكل.
 Another day: this is a gift. And the Prophet ate. | وفي يوم آخر قال: هذه هدية. فأكل منها النبي ﷺ.
 
 @pic No figure. Only dry dust in the shade of trees. One drop falls into it, then another.
@@ -406,14 +416,13 @@ The Prophet planted them with his own hand. | فغرسها النبي ﷺ بيد
 Not one of them died. | فما ماتت منها واحدة.
 
 @pic The camera climbs out of the young garden until the whole map is under us again, one thread from Persia to the palm trees.
-He was sold on the road to the truth. | لقد بيع وهو في طريقه إلى الحقّ.
-And even that road was taking him there. | وحتى ذلك الطريق كان يوصله إليه.
+They sold him on the road to the truth. | باعوه وهو في طريقه إلى الحقّ.
+And that was the road that took him there. | فكان ذلك الطريق هو الذي أوصله إليه.
 
 === story-bilal | One. One. | The Story | story
 src Sunan Ibn Majah 150, graded good: the iron, the sun, the children, the word he kept saying
 src Sahih al-Bukhari 3754: the second leader called him "our master"
 src Sahih al-Bukhari 604: he is told to stand up and call to prayer
-src Sunan Abi Dawud 499, graded good and sound: his voice carried further
 src Sahih al-Bukhari 1149 and Sahih Muslim 2458: his footsteps in Paradise, and his answer
 cover They wanted another word
 cap They handed him to the children of the city. He kept saying one word.
@@ -422,8 +431,8 @@ cap What is your small secret deed?
 tags Islam Companions Courage Prayer Stories
 page /companions
 @pic A narrow street of old Makkah between hot walls, seen from the ground. Children's running feet, dust, and the corner they disappear round.
-They gave a man to the children of the city, | أعطوا رجلًا لصبيان المدينة،
-to lead him through the streets. | يطوفون به في الشعاب.
+They gave a man to the children of the city, | أعطوا رجلًا لصبيان مكة،
+to lead him through the streets. | يطوفون به في شعابها.
 And he kept saying one word. One. One. | وهو يقول: أحدٌ أحد.
 
 @pic (label: Bilal ibn Rabah) A square crowded with hundreds of grey stone bases, cut from paper. What stands on them stays above the frame. In the middle, a small patch of plain sand with nothing on it.
@@ -440,7 +449,7 @@ One. | أحدٌ أحد.
 A friend of the Prophet, peace be upon him, | ثم اشتراه أبو بكر، صاحب النبي ﷺ،
 bought this man, and set him free. | وأعتقه.
 And the second leader of the Muslims used to say: | وكان عمر يقول:
-he is our master. | أبو بكر سيّدنا، وأعتق سيّدنا.
+our master set our master free. | أبو بكر سيّدنا، وأعتق سيّدنا.
 
 @pic A new town, Madinah, a paper model of mud houses and palm roofs. Doors stand open, sandals wait on the steps, and the shadows of the houses creep over the ground: is it time yet?
 In their new city, the Muslims needed a way to call to prayer. | وفي المدينة، احتاج المسلمون إلى ما يجمعهم للصلاة.
@@ -449,11 +458,11 @@ Some said: a bell. Some said: a horn. | قال بعضهم: ناقوس. وقال 
 @pic A flat roof at first light, empty. The sound goes out from it like rings on water, over all the houses. Doors open one after another.
 The Prophet said to him: | فقال له النبي ﷺ:
 stand up, and call. | قم فنادِ بالصلاة.
-The voice they had tried to silence | فالصوت الذي أرادوا إسكاته
+The voice they had tried to silence | الصوت الذي أرادوا إسكاته
 now woke a whole city. | صار يوقظ مدينة كاملة.
 
 @pic Dawn after the prayer. Rows of worn mats. By the door, one pair of old sandals.
-One dawn, the Prophet asked him: | وعند صلاة فجر، سأله النبي ﷺ:
+At one dawn prayer, the Prophet asked him: | وذات يوم، عند صلاة الفجر، قال له النبي ﷺ:
 what is the deed you have the most hope in? | يا بلال، حدّثني بأرجى عمل عملته في الإسلام،
 For I heard your footsteps before me in Paradise. | فإني سمعت دفّ نعليك بين يديّ في الجنة.
 
@@ -463,7 +472,7 @@ He did not mention the sun. | ولم يذكر الشمس.
 
 @pic A clay jug tips. A thin line of water runs into a bowl; the last ring on the water becomes still.
 He said: whenever I wash, by day or by night, | قال: لم أتطهّر طهورًا في ساعة ليل أو نهار،
-I pray a little after it. | إلا صلّيت بذلك الطهور ما كُتب لي أن أصلّي.
+I pray after it, as much as God has written for me. | إلا صلّيت بذلك الطهور ما كُتب لي أن أصلّي.
 
 @pic A dark house, one window, one lamp. The street outside is asleep.
 A small thing, done every time. | عمل صغير، لا يتركه أبدًا.
@@ -487,8 +496,9 @@ They were hurt for their faith, and fled across the sea. | أوذوا في دي�
 A Christian king let them live in peace. | فآواهم ملك نصراني، وعاشوا في أمان.
 
 @pic The leather rolls are now at every chair around the hall. A row of rich sleeves leans toward the throne.
-Two men followed them, with presents for the whole court. | فتبعهم رجلان بهدايا للملك ولكل رجاله.
-Give them back, they said. And do not ask them anything. | قالا: سلّمهم إلينا. وطلبا ألا يكلّمهم.
+Two men followed them, with presents for the whole court. | فتبعهم رجلان بهدايا للملك ولكبار رجاله جميعًا.
+Give them back, they said. | وقالا: سلّمهم إلينا.
+They did not want him to hear them speak. | ولم يكن شيء أبغض إليهما من أن يسمع كلامهم.
 
 @pic The empty throne from the front. The great door of the hall is opened, and the draught lifts the edge of every roll of leather at once.
 The king was angry. | فغضب الملك.
@@ -510,10 +520,14 @@ And he recited from the chapter of Mary. | فقرأ عليه صدرًا من س�
 The king wept until his beard was wet. | فبكى الملك حتى ابتلّت لحيته.
 
 @pic Night, then morning in the same hall. The leather is back, stacked higher. A shadow of the door grows across the floor.
-The next day, there was one more question. | وفي الغد، جاء سؤال أخير، هو أخطر الأسئلة:
-Ask them what they say about Jesus. | سلهم ما يقولون في عيسى ابن مريم.
-They answered: he is God's servant and messenger, | قالوا: هو عبد الله ورسوله،
-and His word, given to Mary, the pure. | وروحه وكلمته، ألقاها إلى مريم العذراء البتول.
+The next day, the two men tried again. | وفي الغد، عاد الرجلان إليه:
+Ask them what they say about Jesus. | سلهم عمّا يقولون في عيسى ابن مريم.
+The Muslims had never faced anything like it. | ولم ينزل بالمسلمين مثله.
+They agreed: we will say what God said, whatever happens. | فاتّفقوا: نقول فيه ما قال الله، كائنًا في ذلك ما هو كائن.
+
+@pic The great door again, closed. A line of light under it, and the thin shadows of many feet waiting outside. The door opens on the bare stone floor.
+He is God's servant and messenger, they said, | فقالوا: هو عبد الله ورسوله،
+His word, and a spirit from Him, given to Mary, the pure. | وروحه وكلمته، ألقاها إلى مريم العذراء البتول.
 
 @pic The floor between the leather rolls. One thin dry stick. It is lifted out of the frame. Behind it, painted on the wall, a mountain of gold.
 The king picked up a small stick from the ground. | فأخذ الملك من الأرض عودًا.
@@ -522,17 +536,19 @@ Go. You are safe in my land. | اذهبوا، فأنتم آمنون بأرضي.
 I would not harm one of you for a mountain of gold. | ما أحبّ أن لي جبلًا من ذهب وأني آذيت رجلًا منكم.
 
 @pic The rolls of leather are carried out through the great door. The little stick stays on the empty floor.
-Give them back their presents, he said. | ردّوا عليهما هداياهما.
+Give back their presents, he said. | ردّوا عليهما هداياهما.
 
 @pic The tents in the hills are houses now, smoke from the roofs, laundry in the wind.
-A woman who was there told this story. She said: | امرأة كانت هناك روت القصة، قالت:
+A woman who was there told this story: | روت القصةَ امرأةٌ كانت هناك، قالت:
 we lived in the best home, beside the best neighbour. | أقمنا عنده بخير دار، مع خير جار.
 
 === story-taif | The hardest day | The Story | story
 src Sahih al-Bukhari 3231 and Sahih Muslim 1795: her question, the road, the cloud, the two mountains, his answer
 src Sahih al-Bukhari 4075: his wounds on the day of Uhud
 src Sahih al-Bukhari 4043: seventy killed on that day
-src Sunan an-Nasai 4067, graded sound: the son of Abu Jahl in the storm
+src Sahih Muslim 468: the man of Thaqif, the people of Ta'if; the hand on his chest; lead your people in prayer
+src Sunan Ibn Majah 987, graded sound: the same man says the Prophet put him in charge of Ta'if
+src Ibn Hajar, Fath al-Bari, on Sahih al-Bukhari 3231: the leader was one of the great men of Ta'if; the two mountains are the two that face each other in Makkah
 cover Two mountains, one word
 cap On the worst day of his life he was offered revenge. All he had to do was say yes.
 cap He talked about children who were not born yet.
@@ -566,7 +582,7 @@ And the angel of the mountains said: | فقال ملَك الجبال:
 if you want, I will close these two mountains on them. | إن شئت أن أُطبق عليهم الأخشبين.
 
 @pic Total stillness. One pebble at the edge of a cliff, rocking.
-They had hurt him for years. | لقد آذوه سنين.
+His own people had hurt him for years. | لقد آذاه قومه سنين.
 One word. | كلمة واحدة.
 
 @pic The pebble settles and stays. In the valley below, smoke from cooking fires, a line of washing with tiny clothes.
@@ -574,20 +590,15 @@ He said: no. | فقال النبي ﷺ:
 I hope that God will bring from them children | بل أرجو أن يُخرج الله من أصلابهم
 who will worship Him alone. | من يعبد الله وحده، لا يشرك به شيئًا.
 
-@pic A paper ship in a storm, a mast bending, rope snapping, black water over the deck.
-Years later, a man was running away from him, by sea. | وبعد سنين، كان رجل يفرّ منه في البحر.
-His father had been one of the Prophet's worst enemies. | وكان أبوه من أشدّ أعداء النبي ﷺ.
-A storm hit the ship, and the man said: | فأصابتهم عاصفة، فقال:
+@pic (labels: Ta'if; Uthman ibn Abi al-As) The old map again, the same walled town. This time the gate stands open. Inside, on swept ground, rows of plain mats, and one mat in front of them all, still empty.
+Years later, a man from that leader's town came to him. | وبعد سنين، جاءه رجل من بلد ذلك السيّد.
+The Prophet put his hand on the man's chest, and said: | فوضع النبي ﷺ كفّه على صدره، وقال:
+lead your people in prayer. | أُمَّ قومك.
 
-@pic The water turns flat. One clean track of light from the low sun runs over it to the shore.
-God, if You save me, I will go to Muhammad, | اللهم إن عافيتني، آتي محمدًا،
-and put my hand in his. | حتى أضع يدي في يده،
-I know that I will find him forgiving. | فلأجدنّه عفوًّا كريمًا.
-And he came. | فجاء، فأسلم.
-
-@pic The valley in the evening, the two mountains standing where they always stood. Children's kites above the roofs.
-The mountains never moved. | ولم يتحرّك الجبلان.
-And the children came. | وجاء الأبناء.
+@pic The two mountains, as in the first picture, brown and old. Slowly the photograph takes on colour, houses climb the slopes, lamps come on, and we rise until we see what lies between them: the House in Makkah, and thousands of tiny people turning round it like a slow wheel.
+And the two mountains? | والجبلان؟
+They still stand in Makkah, on both sides of God's House. | ما زالا في مكة، على جانبي بيت الله.
+Between them, day and night, people worship God alone. | وبينهما، ليلًا ونهارًا، يعبد الناس الله وحده.
 
 === story-hunter | The hunter with the sinking horse | The Story | story
 src Sahih al-Bukhari 3906: the hunter tells it himself: the back door, the arrows, the horse, the dust, the letter
@@ -647,19 +658,20 @@ And he got it. | فكُتب له.
 @pic Sunset on the coast road. The tracks of the horse now go back the other way, across every other track, wiping them out.
 One of the Companions said: | قال أنس:
 in the morning, he was hunting the Prophet. | كان أول النهار جاهدًا على نبي الله ﷺ،
-In the evening, he was guarding him. | وكان آخر النهار حارسًا له.
+In the evening, he was guarding him. | وكان آخر النهار مَسلحةً له، أي حارسًا.
 
 @pic The first star over an empty road; the thin line of the spear in the dust fades.
-One day is long enough to change sides. | يوم واحد يكفي ليتغيّر الإنسان.
+One day is long enough to change sides. | يوم واحد يكفي ليغيّر المرء موقفه.
 
 === story-archers | Do not leave the hill | The Story | story
 src Sahih al-Bukhari 3039 and 4043: the fifty men, the order, the treasure, the seventy who died
 src Sahih al-Bukhari 4075: his face wounded, his tooth broken
 src Tafsir Ibn Kathir on 3:152: the archers came down from the mount, and the horsemen came in from behind (Bukhari says only "your place")
+src Ibn Hajar, Fath al-Bari, on the battle of Uhud, and Tafsir al-Qurtubi on 3:145: the commander and a few men stayed at their post and were killed there
 src Qur'an 3:152: some of you wanted this world; and He has already forgiven you
 src Qur'an 3:159: you were gentle with them; pardon them, pray for them, ask their advice
 cover They left the hill
-cap Fifty men had one order: stay. They were winning, so they left.
+cap Fifty men had one order: stay. They were winning, so most of them left.
 cap What came next cost seventy lives. What the Qur'an said about them is the real surprise.
 cap Who do you still need to forgive?
 tags Islam Quran Uhud Forgiveness Leadership
@@ -683,14 +695,14 @@ The treasure! What are you waiting for? | الغنيمة! ظهر أصحابكم�
 
 @pic (label: Abdullah ibn Jubayr, their commander) One bow in the middle of the row, straight in the ground, while the others shake.
 Their commander said: did you forget what he told you? | قال قائدهم: أنسيتم ما قال لكم رسول الله ﷺ؟
-But they went down. | لكنهم نزلوا.
+But most of them went down. | لكن أكثرهم نزلوا.
 
 @pic Dozens of footprints run down the hill. The row of bows has holes in it like missing teeth. Then hooves, a dark line of them, round the foot of the hill.
-Now the hill was empty. | صار التلّ خاليًا.
-Horsemen came in from behind, and the battle turned around. | فجاءت الخيل من خلفهم، وانقلبت المعركة.
+The few who stayed with him were killed there, and he with them. | أما القلّة الذين ثبتوا معه فقُتلوا في مكانهم، وقُتل معهم.
+Horsemen came in from behind, and the battle turned around. | وجاءت الخيل من الخلف، وانقلبت المعركة.
 
 @pic A broken helmet on the ground, a bowl of water, a piece of straw mat burned to ash to close a wound.
-Seventy of them were killed that day. | قُتل منهم سبعون في ذلك اليوم.
+Seventy Muslims were killed that day. | قُتل من المسلمين سبعون في ذلك اليوم.
 The Prophet's face was cut, and his tooth was broken. | وجُرح وجه النبي ﷺ، وكُسرت رباعيته.
 
 @pic Evening. The empty hill from below, black against the sky, the last bows leaning.
@@ -747,12 +759,14 @@ And when he left, she said: | فلما خرج قالت:
 do not embarrass me in front of him and his friends. | لا تفضحني برسول الله ﷺ وبمن معه.
 
 @pic The trench at noon. A row of spades. A whisper of wind.
-So he whispered to the Prophet: | فسارّ النبي ﷺ وقال:
+So he whispered to the Prophet: | فأسرّ إلى النبي ﷺ وقال:
 we made a little food. Come, you and one or two others. | طُعيّم لي، فقم أنت ورجل أو رجلان.
+How much is it? He told him. | قال: كم هو؟ فذكر له.
+That is plenty, he said, and good. | قال: كثير طيّب.
 
 @pic All the spades along the trench drop at the same moment. From above, the whole trench begins to move.
 And the Prophet called out to everyone: | فنادى النبي ﷺ بصوت عالٍ:
-people of the trench, he has made a meal for you. Come! | يا أهل الخندق، إن جابرًا قد صنع لكم سورًا (أي طعامًا)، فحيّ هلًا بكم!
+people of the trench, he has made a meal for you. Come! | يا أهل الخندق، إن جابرًا قد صنع لكم سورًا، أي طعامًا، فحيّ هلًا بكم!
 
 @pic The yard from inside. The noise of a crowd grows behind the wall. The small pot looks even smaller.
 She saw them coming. She was not happy with him. | ورأتهم امرأته قادمين، فلامته.
@@ -796,7 +810,7 @@ Riders had caught him on the road. | أخذته خيل المسلمين في ا�
 @pic The pillar from the side. A small stool stands in front of it. The bars of light on the ground.
 The Prophet, peace be upon him, came and asked him: | فخرج إليه النبي ﷺ وسأله:
 what do you have to say? | ما عندك؟
-If you kill me, you kill a man whose blood counts. | قال: إن تقتلني تقتل ذا دم،
+If you kill me, you kill a man whose blood has a price. | قال: إن تقتلني تقتل ذا دم،
 If you let me go, I will be thankful. | وإن تُنعم تُنعم على شاكر،
 If you want money, ask for what you like. | وإن كنت تريد المال فسل ما شئت.
 
@@ -814,7 +828,7 @@ The third day. The same question. The same answer. | وفي اليوم الثا�
 And the Prophet said: untie him. | فقال النبي ﷺ: أطلقوه.
 
 @pic The rope falls around the foot of the pillar in loops. The door is open. The road outside is white and empty.
-The story speaks of no money, and no promise. | لا تذكر القصة مالًا ولا شرطًا.
+The story speaks of no money, and no conditions. | لا تذكر القصة مالًا ولا شرطًا.
 He was free to go. | صار حرًّا.
 
 @pic Footprints leave the mosque. We follow them, expecting the road. They turn aside into a small garden of palm trees and stop at a well.
@@ -835,7 +849,6 @@ Now I love it more than any other. | فأصبح بلدك أحبّ البلاد �
 @pic The pillar, bare. The rope hangs on a nail beside the door, and the door stays open.
 A rope held him for three days. | أمسكه الحبل ثلاثة أيام.
 He came back when it was gone. | ولما فُكّ الحبل، عاد بنفسه.
-Some people come closer the moment you let them go. | بعض الناس يقتربون حين تتركهم أحرارًا.
 
 === story-bedouin | The man who used the mosque as a toilet | The Story | story
 src Sunan Ibn Majah 529, graded good and sound: his prayer, the smile, and what he said later about that day
@@ -870,8 +883,8 @@ Do not interrupt him. | لا تُزرموه.
 So a whole mosque stood there, and waited. | فتركوه، حتى فرغ.
 
 @pic One mat is unrolled in a clean place, in good light. The rest of the room stays blurred.
-Then he called the man to him. | ثم دعاه النبي ﷺ.
-These mosques are not for this, he told him. | وقال له: إن هذه المساجد لا تصلح لشيء من هذا.
+Then the Prophet spoke to him. | ثم كلّمه النبي ﷺ.
+These mosques are not for this, he said. | فقال: إن هذه المساجد لا تصلح لشيء من هذا،
 They are for remembering God, and prayer, and the Qur'an. | إنما هي لذكر الله، والصلاة، وقراءة القرآن.
 
 @pic A leather bucket comes in from the bright door, water swinging at the edge. It tips. The dry earth drinks, and the dark patch fades.
@@ -891,14 +904,16 @@ He came to me, he said. | قال: فقام إليّ، بأبي وأمي،
 He did not scold me. He did not insult me. | فلم يؤنّب، ولم يسبّ.
 
 @pic The empty bucket, upside down, drying in the sun by the mosque door.
-One bucket of water cleans a floor. | دلو ماء يغسل أرضًا.
-A cruel word is much harder to wash out. | أما الكلمة القاسية، فما أصعب أن تُغسل.
+That floor dried fourteen hundred years ago. | جفّت تلك الأرض منذ أربعة عشر قرنًا.
+We are still talking about the kindness. | وما زلنا نتحدّث عن ذلك الرفق.
 
 === story-sweeper | The woman nobody told him about | The Story | story
-src Sahih Muslim 956: the sweeper, the question, the grave, the light
-src Sahih al-Bukhari 458, 460 and 1337: the narrator thinks it was a woman; what happened to that person; they treated it as a small thing
-src Sunan Ibn Majah 1527, graded sound: he asked about her after some days
-cover Nobody told him
+src Sahih Muslim 956: the sweeper, the question, the grave
+src Sahih al-Bukhari 458, 460 and 1337: one narrator thinks it was a woman; what happened to that person; they treated it as a small thing
+src Sunan Ibn Majah 1527, graded sound: a black woman; he asked about her after some days
+src Ibn Hajar, Fath al-Bari, on Sahih al-Bukhari 458: Ibn Khuzaymah has "it was night, we did not want to wake you"; al-Bayhaqi, with a good chain, has her name, Umm Mihjan
+src Left out on purpose: the sentence in Sahih Muslim about graves full of darkness. Ibn Hajar says it is an addition by a later narrator in this chain
+cover What was her name?
 cap She swept the floor. She died. Nobody thought it was worth telling him.
 cap Then he noticed that someone was missing.
 cap Do you know the name of the person who cleans your school or office?
@@ -909,21 +924,22 @@ She died, and nobody thought it was news. | ماتت، ولم يرَ أحد أن
 
 @pic The same broom, earlier. It moves across the earth floor in slow half circles and leaves a pattern like waves. We see only the broom and the floor.
 She used to sweep the mosque. | كانت تقمّ المسجد.
-The most trusted books tell us that she was black. | يذكر البخاري ومسلم أنها كانت سوداء،
-They do not tell us her name. | ولا يذكران اسمها.
-The man who told the story was not even sure: | بل إن راوي القصة لم يكن متأكّدًا:
+The two most famous books say that she was black. | يذكر البخاري ومسلم أنها كانت سوداء،
+They do not say her name. | ولا يذكران اسمها.
+One man who passed the story on was not even sure: | بل إن أحد رواة القصة شكّ:
 was it a woman, or a young man? | أكانت امرأة أم شابًّا؟
 
 @pic Days go by over the floor: the wave pattern gets fainter, footprints cover it, straw gathers in the corner where the light falls.
-Then, some days later, someone noticed. | ثم بعد أيام، افتقدها أحد.
+Then, some days later, someone noticed. | ثم بعد أيام، انتبه أحدهم لغيابها.
 It was the Prophet, peace be upon him. | إنه النبي ﷺ.
-The man everyone came to see had noticed one empty place. | الرجل الذي يقصده الجميع، لاحظ مكانًا واحدًا خاليًا.
+The man everyone came to see had noticed one empty place. | من يقصده الجميع لاحظ مكانًا واحدًا خاليًا.
 What happened to that person, he asked. | سأل: ما فعل ذلك الإنسان؟
 
 @pic The doorway of the mosque, sandals standing around, their tips turned a little away from one another.
 She died, they said. | قالوا: ماتت يا رسول الله.
 Why did you not tell me? | قال: أفلا كنتم آذنتموني؟
-They explained. As if it was a small thing. | فكأنهم صغّروا أمرها.
+It was night, they said. We did not want to wake you. | قالوا: ماتت من الليل، فكرهنا أن نوقظك.
+As if it was a small thing. | فكأنهم صغّروا أمرها.
 
 @pic A crowded table: letters with seals, a map of all Arabia, a lamp burning late. The map is rolled up and put aside.
 He had a whole city to lead. | كانت أمامه مدينة كاملة يقودها.
@@ -934,14 +950,14 @@ So they took him there. | فدلّوه عليه.
 A grave that nobody had told him about. | قبر لم يخبره به أحد.
 And he stood there, and prayed for her. | فوقف عليه، وصلّى عليها.
 
-@pic Night falls over the field of mounds. Then the moon comes out from behind a hill and its light moves over the ground, mound by mound, until all are silver.
-He said: these graves are full of darkness for the people in them. | ثم قال: إن هذه القبور مملوءة ظلمة على أهلها،
-And God fills them with light, by my prayer for them. | وإن الله ينوّرها لهم بصلاتي عليهم.
-
 @pic The rolled map, the seals, the letters, covered by blown sand until nothing can be read. Only the handle of the broom still stands out of it.
 Many important things must have happened that week. | لا بدّ أن أمورًا مهمّة كثيرة حدثت في ذلك الأسبوع.
 We remember who swept the floor. | ونحن نتذكّر من كان يكنس الأرض.
 
+@pic (label, large, written in ink as we watch: Umm Mihjan) A desk at night, a candle, piles of old handwritten books. Page after page turns by itself, then stops. A dry reed pen lies beside one line.
+Centuries later, a scholar was collecting the old reports about her. | وبعد قرون، كان أحد العلماء يجمع الروايات القديمة عنها،
+In one of them he found her name. Here it is. | فوجد في إحداها اسمها: أمّ محجن.
+
 @pic Today. A long office corridor or a school hall after hours: a cleaning trolley, a yellow bucket, a jacket on the handle, one light still on.
-Someone cleans the place where you study, or work, or pray. | هناك من ينظّف المكان الذي تدرس أو تعمل أو تصلّي فيه.
+Someone cleans the place where you study, or work, or pray. | هناك من ينظّف المكان الذي تدرس فيه أو تعمل أو تصلّي.
 Ask them their name. | فاسأله عن اسمه.

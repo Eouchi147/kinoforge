@@ -1,0 +1,122 @@
+{
+ "total": 24.24,
+ "seed": 24,
+ "melt": 15.22,
+ "end": 20.84,
+ "rows": [
+  {
+   "y": 419,
+   "size": 220,
+   "weight": 551,
+   "words": [
+    [
+     "رَّبِّ",
+     4.4,
+     4.99
+    ]
+   ]
+  },
+  {
+   "y": 690,
+   "size": 204,
+   "weight": 590,
+   "words": [
+    [
+     "ٱرْحَمْهُمَا",
+     5.02,
+     5.99
+    ]
+   ]
+  },
+  {
+   "y": 922,
+   "size": 172,
+   "weight": 688,
+   "words": [
+    [
+     "كَمَا",
+     6.02,
+     6.55
+    ],
+    [
+     "رَبَّيَانِى",
+     6.58,
+     7.63
+    ]
+   ]
+  },
+  {
+   "y": 1167,
+   "size": 220,
+   "weight": 551,
+   "words": [
+    [
+     "صَغِيرًۭا",
+     7.66,
+     8.63
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.06,
+   "For the two people|who raised you.",
+   "",
+   1388,
+   58
+  ],
+  [
+   9.03,
+   15.07,
+   "My Lord, have mercy on them,|as they raised me|when I was small.",
+   "Qur'an 17:24",
+   1323,
+   56
+  ],
+  [
+   16.12,
+   20.64,
+   "Say it tonight.|Then call them, if you can.",
+   "Qur'an 17:24",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "verse": "017024",
+   "reciter": "ar.hudhaify",
+   "start": 4.4,
+   "stop": null,
+   "at": 4.31
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/park_bench_8k.hdr",
+  "fov": 42,
+  "yaw": 241.0,
+  "pitch": -8.0,
+  "exposure": 0.12,
+  "bokeh": 15
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1297,
+ "shade": 0.2,
+ "font": "Playpen-verse.ttf"
+}

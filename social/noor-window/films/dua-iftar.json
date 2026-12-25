@@ -1,0 +1,165 @@
+{
+ "total": 26.94,
+ "seed": 30,
+ "melt": 18.33,
+ "end": 23.54,
+ "rows": [
+  {
+   "y": 431,
+   "size": 158,
+   "weight": 743,
+   "words": [
+    [
+     "ذَهَبَ",
+     4.88,
+     5.35
+    ],
+    [
+     "الظَّمَأُ",
+     5.38,
+     6.07
+    ]
+   ]
+  },
+  {
+   "y": 648,
+   "size": 124,
+   "weight": 760,
+   "words": [
+    [
+     "وَابْتَلَّتِ",
+     6.25,
+     7.04
+    ],
+    [
+     "الْعُرُوقُ",
+     7.07,
+     7.86
+    ]
+   ]
+  },
+  {
+   "y": 893,
+   "size": 159,
+   "weight": 739,
+   "words": [
+    [
+     "وَثَبَتَ",
+     8.04,
+     8.62
+    ],
+    [
+     "الأَجْرُ",
+     8.65,
+     9.34
+    ]
+   ]
+  },
+  {
+   "y": 1145,
+   "size": 154,
+   "weight": 760,
+   "words": [
+    [
+     "إِنْ",
+     9.52,
+     9.89
+    ],
+    [
+     "شَاءَ",
+     9.92,
+     10.39
+    ],
+    [
+     "اللَّهُ",
+     10.42,
+     11.0
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.47,
+   "The first sip|after a day of fasting.",
+   "",
+   1388,
+   58
+  ],
+  [
+   11.4,
+   18.18,
+   "The thirst is gone, the veins|are wet, and the reward|is sure, if God wills.",
+   "Sunan Abi Dawud 2357",
+   1323,
+   56
+  ],
+  [
+   19.23,
+   23.34,
+   "He said it|when he broke his fast.",
+   "Sunan Abi Dawud 2357",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-iftar__weston",
+   "start": 0,
+   "stop": 1.01,
+   "at": 4.72,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-iftar__weston",
+   "start": 1.01,
+   "stop": 2.27,
+   "at": 6.19,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-iftar__weston",
+   "start": 2.27,
+   "stop": 3.28,
+   "at": 7.98,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-iftar__weston",
+   "start": 3.28,
+   "stop": 4.49,
+   "at": 9.46,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/venice_sunset_8k.hdr",
+  "fov": 42,
+  "yaw": 200.0,
+  "pitch": 3.0,
+  "exposure": 0.11,
+  "bokeh": 18
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1275
+}

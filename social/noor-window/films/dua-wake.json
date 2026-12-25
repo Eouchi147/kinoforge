@@ -1,0 +1,166 @@
+{
+ "total": 27.15,
+ "seed": 13,
+ "melt": 18.54,
+ "end": 23.75,
+ "rows": [
+  {
+   "y": 444,
+   "size": 172,
+   "weight": 688,
+   "words": [
+    [
+     "الْحَمْدُ",
+     4.88,
+     5.56
+    ],
+    [
+     "لِلَّهِ",
+     5.59,
+     6.07
+    ]
+   ]
+  },
+  {
+   "y": 696,
+   "size": 160,
+   "weight": 734,
+   "words": [
+    [
+     "الَّذِي",
+     6.25,
+     6.83
+    ],
+    [
+     "أَحْيَانَا",
+     6.86,
+     7.65
+    ]
+   ]
+  },
+  {
+   "y": 939,
+   "size": 139,
+   "weight": 760,
+   "words": [
+    [
+     "بَعْدَ",
+     7.83,
+     8.31
+    ],
+    [
+     "مَا",
+     8.34,
+     8.71
+    ],
+    [
+     "أَمَاتَنَا",
+     8.74,
+     9.53
+    ]
+   ]
+  },
+  {
+   "y": 1154,
+   "size": 134,
+   "weight": 760,
+   "words": [
+    [
+     "وَإِلَيْهِ",
+     9.71,
+     10.39
+    ],
+    [
+     "النُّشُورُ",
+     10.42,
+     11.21
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.47,
+   "Before you look at your phone,|say this.",
+   "",
+   1388,
+   58
+  ],
+  [
+   11.61,
+   18.39,
+   "Praise be to God,|who gave us life after death.|And to Him we will rise.",
+   "Sahih al-Bukhari 6312",
+   1323,
+   56
+  ],
+  [
+   19.44,
+   23.55,
+   "He said it|every time he woke up.",
+   "Sahih al-Bukhari 6312",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-wake__weston",
+   "start": 0,
+   "stop": 1.01,
+   "at": 4.72,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-wake__weston",
+   "start": 1.01,
+   "stop": 2.1,
+   "at": 6.19,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-wake__weston",
+   "start": 2.1,
+   "stop": 3.4,
+   "at": 7.77,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-wake__weston",
+   "start": 3.4,
+   "stop": 4.66,
+   "at": 9.65,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/hotel_room_8k.hdr",
+  "fov": 60,
+  "yaw": 236.0,
+  "pitch": -3.0,
+  "exposure": 0.09,
+  "bokeh": 14
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1284,
+ "shade": 0.2
+}

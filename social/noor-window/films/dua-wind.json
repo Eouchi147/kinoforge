@@ -1,0 +1,181 @@
+{
+ "total": 29.16,
+ "seed": 15,
+ "melt": 19.73,
+ "end": 25.76,
+ "rows": [
+  {
+   "y": 436,
+   "size": 138,
+   "weight": 760,
+   "words": [
+    [
+     "اللَّهُمَّ",
+     4.47,
+     5.16
+    ],
+    [
+     "إِنِّي",
+     5.19,
+     5.66
+    ]
+   ]
+  },
+  {
+   "y": 711,
+   "size": 138,
+   "weight": 760,
+   "words": [
+    [
+     "أَسْأَلُكَ",
+     5.84,
+     6.53
+    ],
+    [
+     "خَيْرَهَا",
+     6.56,
+     7.24
+    ]
+   ]
+  },
+  {
+   "y": 925,
+   "size": 138,
+   "weight": 760,
+   "words": [
+    [
+     "وَخَيْرَ",
+     7.42,
+     8.0
+    ],
+    [
+     "مَا",
+     8.03,
+     8.4
+    ],
+    [
+     "فِيهَا",
+     8.43,
+     9.01
+    ]
+   ]
+  },
+  {
+   "y": 1137,
+   "size": 108,
+   "weight": 760,
+   "words": [
+    [
+     "وَخَيْرَ",
+     9.19,
+     9.77
+    ],
+    [
+     "مَا",
+     9.8,
+     10.17
+    ],
+    [
+     "أُرْسِلَتْ",
+     10.2,
+     10.89
+    ],
+    [
+     "بِهِ",
+     10.92,
+     11.29
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.06,
+   "When the wind gets strong,|say this.",
+   "",
+   1388,
+   58
+  ],
+  [
+   11.69,
+   19.58,
+   "O Allah, I ask You for its good,|the good in it,|and the good it was sent with.",
+   "Sahih Muslim 899",
+   1323,
+   56
+  ],
+  [
+   20.63,
+   25.56,
+   "And he asked God to protect him|from its harm.",
+   "Sahih Muslim 899",
+   1398,
+   54
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-wind__weston",
+   "start": 0,
+   "stop": 1.01,
+   "at": 4.31,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-wind__weston",
+   "start": 1.01,
+   "stop": 2.1,
+   "at": 5.78,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-wind__weston",
+   "start": 2.1,
+   "stop": 3.31,
+   "at": 7.36,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-wind__weston",
+   "start": 3.31,
+   "stop": 4.98,
+   "at": 9.13,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0.6,
+ "dew": 0.8,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/fish_hoek_beach_8k.hdr",
+  "fov": 42,
+  "yaw": 183.0,
+  "pitch": 3.0,
+  "exposure": 0.12,
+  "tint": [
+   0.94,
+   0.98,
+   1.06
+  ],
+  "bokeh": 15
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1267,
+ "slant": 0.42
+}

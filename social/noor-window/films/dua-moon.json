@@ -1,0 +1,177 @@
+{
+ "total": 29.69,
+ "seed": 29,
+ "melt": 21.08,
+ "end": 26.29,
+ "rows": [
+  {
+   "y": 404,
+   "size": 116,
+   "weight": 760,
+   "words": [
+    [
+     "اللَّهُمَّ",
+     4.06,
+     4.75
+    ],
+    [
+     "أَهْلِلْهُ",
+     4.78,
+     5.46
+    ],
+    [
+     "عَلَيْنَا",
+     5.49,
+     6.18
+    ]
+   ]
+  },
+  {
+   "y": 624,
+   "size": 131,
+   "weight": 760,
+   "words": [
+    [
+     "بِالْيُمْنِ",
+     6.36,
+     7.15
+    ],
+    [
+     "وَالإِيمَانِ",
+     7.18,
+     8.18
+    ]
+   ]
+  },
+  {
+   "y": 817,
+   "size": 102,
+   "weight": 760,
+   "words": [
+    [
+     "وَالسَّلاَمَةِ",
+     8.36,
+     9.36
+    ],
+    [
+     "وَالإِسْلاَمِ",
+     9.39,
+     10.39
+    ]
+   ]
+  },
+  {
+   "y": 1058,
+   "size": 131,
+   "weight": 760,
+   "words": [
+    [
+     "رَبِّي",
+     10.57,
+     11.05
+    ],
+    [
+     "وَرَبُّكَ",
+     11.08,
+     11.66
+    ],
+    [
+     "اللَّهُ",
+     11.69,
+     12.27
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.65,
+   "When you see|the new moon.",
+   "",
+   1388,
+   58
+  ],
+  [
+   12.67,
+   20.93,
+   "O Allah, let it rise over us|with blessing and faith,|safety and Islam.|My Lord and yours is God.",
+   "Jami at-Tirmidhi 3451",
+   1260,
+   54
+  ],
+  [
+   21.98,
+   26.09,
+   "The last words|are said to the moon.",
+   "Jami at-Tirmidhi 3451",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-moon__weston",
+   "start": 0,
+   "stop": 1.73,
+   "at": 3.9,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-moon__weston",
+   "start": 1.73,
+   "stop": 3.16,
+   "at": 6.3,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-moon__weston",
+   "start": 3.16,
+   "stop": 4.75,
+   "at": 8.3,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-moon__weston",
+   "start": 4.75,
+   "stop": 6.14,
+   "at": 10.51,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/rooftop_night_8k.hdr",
+  "fov": 42,
+  "yaw": 305.0,
+  "pitch": 13.0,
+  "exposure": 0.08,
+  "bokeh": 13,
+  "moon": [
+   312,
+   31,
+   1.5,
+   107,
+   9
+  ]
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1188
+}

@@ -1,0 +1,125 @@
+{
+ "total": 24.07,
+ "seed": 26,
+ "melt": 13.01,
+ "end": 20.67,
+ "rows": [
+  {
+   "y": 472,
+   "size": 197,
+   "weight": 609,
+   "words": [
+    [
+     "اللَّهُمَّ",
+     3.25,
+     3.93
+    ],
+    [
+     "إِنِّي",
+     3.96,
+     4.44
+    ]
+   ]
+  },
+  {
+   "y": 834,
+   "size": 204,
+   "weight": 590,
+   "words": [
+    [
+     "أَسْتَخِيرُكَ",
+     4.62,
+     5.51
+    ]
+   ]
+  },
+  {
+   "y": 1169,
+   "size": 252,
+   "weight": 488,
+   "words": [
+    [
+     "بِعِلْمِكَ",
+     5.73,
+     6.42
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   2.83,
+   "When you|cannot decide.",
+   "",
+   1388,
+   58
+  ],
+  [
+   6.82,
+   12.86,
+   "O Allah, You know. I ask You|to choose what is good for me.",
+   "Sahih al-Bukhari 1166",
+   1388,
+   58
+  ],
+  [
+   13.91,
+   20.47,
+   "It is the start of a longer prayer.|The rest is in the caption.",
+   "Sahih al-Bukhari 1166",
+   1398,
+   54
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-decide__weston",
+   "start": 0,
+   "stop": 1.01,
+   "at": 3.08,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-decide__weston",
+   "start": 1.01,
+   "stop": 1.73,
+   "at": 4.56,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-decide__weston",
+   "start": 1.73,
+   "stop": 2.36,
+   "at": 5.67,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/autumn_crossing_8k.hdr",
+  "fov": 70,
+  "yaw": 161.0,
+  "pitch": -2.0,
+  "exposure": 0.11,
+  "bokeh": 14
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1299
+}

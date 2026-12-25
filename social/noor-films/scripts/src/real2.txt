@@ -1,146 +1,150 @@
 === real-tired | I'm tired all the time | Real Life | real
+src Sahih al-Bukhari 1150: he came into the mosque and saw a rope tied between two posts; it was Zaynab's, to hold on to when she got tired; "no, untie it; let each of you pray while he has energy, and when he tires, let him sit down"
 src Sahih al-Bukhari 5641: no tiredness, illness, worry, sadness, hurt or distress, not even the prick of a thorn, except that God wipes away sins with it; tiredness is the first word of the list
-src Sahih al-Bukhari 5199: do not do that; fast and eat, pray and sleep; your body has a right over you, your eyes have a right over you
-cover Tired is on the list
+src Sahih al-Bukhari 5199: your body has a right over you
+cover Untie the rope
 cap You slept, and you woke up tired.
-cap The Prophet, peace be upon him, once made a list of things that hurt us. Look at the first word on it.
-cap What would you do with one free hour tonight?
-tags Tired Sleep Islam Health Muslim RealLife
+cap There was once a rope in the mosque of the Prophet, peace be upon him. He asked what it was for.
+cap What is your rope?
+tags Tired Sleep Rest Islam Health Muslim
 page /health
 @pic a kitchen at five in the morning, lit only by the open fridge; a coffee cup has been left inside it, next to the milk; the fridge motor stops and the light dies
-You slept. You woke up tired. | نمتَ، ثم استيقظتَ متعبًا.
+You slept. You woke up tired. | نمتَ، واستيقظتَ متعبًا.
 You drank the coffee. Still tired. | شربتَ القهوة، وما زلتَ متعبًا.
 And when they ask, you say: I'm fine. | ويسألونك، فتقول: أنا بخير.
 
-@pic a paper list held by a magnet on the fridge door; a finger of streetlight slides down it, line by line, until it stops on a dry thorn stuck in the paper
-The Prophet, peace be upon him, once gave us a list. | ذكر لنا النبي ﷺ قائمة بما يؤلم الإنسان.
-Worry. Sadness. Illness. Even the prick of a thorn. | الهمّ، والحزن، والمرض، حتى الشوكة يُشاكها.
-Whatever hurts a believer, he said, | قال: ما من شيء منها يصيب المسلم
-God uses it to wipe away some of his sins. | إلا كفّر الله به من خطاياه.
+@pic a thin line of light in the dark becomes a rope, pulled tight between two palm trunk posts in a low old hall; one oil lamp on the floor; the middle of the rope is worn smooth
+One day the Prophet, peace be upon him, came into the mosque | دخل النبي ﷺ المسجد يومًا،
+and saw a rope, tied between two posts. | فإذا حبل ممدود بين ساريتين.
+He asked: what is this rope? | فقال: ما هذا الحبل؟
 
-@pic the light climbs back up the paper to its very top; by the door stand work shoes, worn flat, still warm, one of them fallen over
-And do you know the first word on that list? | أتدري ما أول كلمة في تلك القائمة؟
-Tired. | النَّصَب، أي التعب.
+@pic label on screen: ZAYNAB; close on the rope: it hangs a little lower in the middle, as if a weight had just been taken off it
+They told him: it belongs to one of the women. | قالوا: هذا حبل لزينب،
+When she is too tired to stand in prayer, she holds on to it. | فإذا فترتْ تعلّقت.
+
+@pic the knot slips open; the rope drops and lies in a loose curve on the mat, and the dust settles on it
+He said: no. Untie it. | فقال: لا، حُلّوه.
+Pray while you have the strength. | ليصلِّ أحدكم نشاطه،
+And when you are tired, sit down. | فإذا فتر فليقعد.
+
+@pic back in the kitchen: a charger cable pulled tight from the wall to a phone on a chair; three empty cups in a row, and a fourth one, full
+So what is your rope? | فما حبلك أنت؟
+The fourth coffee. The phone at two in the morning. | فنجان القهوة الرابع. الهاتف في الثانية ليلًا.
+The yes you say to everybody. | وكلمة نعم التي تقولها للجميع.
+
+@pic the cable drops out of the wall; the lamp goes off; for the first time the window behind it can be seen, full of stars
+Untie one of them tonight. | حُلّ واحدًا منها الليلة.
+Turn the light off one hour earlier. | وأطفئ النور قبل موعدك بساعة.
 
 @pic a hallway: a baby bottle on a shelf, a night guard's torch, a pile of folded washing; each one is lit for a moment by a passing car
-So the day that nobody thanked you for | فاليوم الذي لم يشكرك عليه أحد
-was seen. | قد رآه الله.
-
-@pic a prayer mat beside an empty bed, the sheet still perfectly flat; the candle next to it has burned down to nothing
-But there is more. One of his friends | وهناك ما هو أكثر. كان أحد أصحابه
-was praying all night and fasting every day. | يقوم الليل كله، ويصوم كل يوم.
-He was told: don't do that. Sleep, too. | فقال له: لا تفعل، قُم ونَم.
-Your body has a right over you. | فإن لجسدك عليك حقًّا.
-Your eyes have a right over you. | وإن لعينك عليك حقًّا.
-
-@pic a bedside lamp; an unnamed hand reaches in and turns it off; for the first time the window behind it can be seen, full of stars
-So rest is a debt. Tonight, pay some of it back. | فالراحة دَين عليك. أدِّ الليلة شيئًا منه.
-Turn the light off one hour earlier. | أطفئ النور قبل موعدك بساعة.
+And the tired days are not lost. | وأيام التعب لا تضيع.
+He once told us what God wipes our sins away with. | فقد ذكر لنا ما يكفّر الله به خطايانا.
+The first word on that list is: tired. | وأول كلمة في القائمة: النَّصَب، أي التعب.
 
 @pic morning; a small card with a doctor's appointment stands against the coffee cup, and the cup is empty and clean
-And if you have been tired for weeks, see a doctor. | وإن طال تعبك أسابيع، فاذهب إلى الطبيب.
-It may have a name, and a treatment. | فقد يكون له اسم، وله علاج.
-That is your body, asking for its right. | إنه جسدك يطلب حقّه.
+But if it has been weeks, and you don't know why, | لكن إن طال الأمر أسابيع، ولا تعرف السبب،
+see a doctor. | فاذهب إلى الطبيب.
+Your body has a right over you, he said. | فقد قال: إن لجسدك عليك حقًّا.
+It may be asking for it. | ولعلّه يطلب حقّه الآن.
 
 === real-compare | Everybody's life looks better | Real Life | real
-src Qur'an 28:76: the keys to his treasure were a burden for a band of strong men
-src Qur'an 28:79 to 82: he came out in his splendour, people wished to be him, the ground swallowed him and his home, and those who had wished for his place the day before spoke differently
+src Sahih Muslim 2979: a man asks Abdullah ibn Amr: "are we not among the poor of the emigrants?"; have you a wife to go home to, have you a house to live in; "then you are one of the rich"; "I also have a servant"; "then you are one of the kings" (the same words quoted from Muslim by al-Qurtubi)
 src Qur'an 20:131: do not stretch your eyes toward what We gave some of them to enjoy
-src Sahih Muslim 2963: look at those who have less than you, so that you do not look down on God's gifts to you
-cover They wished to be him
-cap His keys were so heavy that strong men struggled with them.
-cap People wished to be him. For one day.
-cap Whose life did you wish for today?
-tags Comparison SocialMedia Quran Gratitude Muslim
+cover Then you are a king
+cap It is midnight, and you are watching a stranger's kitchen. She has two ovens.
+cap A man once said: we are the poor ones, aren't we? He was asked two questions.
+cap What is in your room tonight that you once prayed for?
+tags Comparison SocialMedia Gratitude Quran Muslim
 page /soul
-@pic a huge ring of iron keys lies on a bedroom floor; the floorboards bend under it; the only light is a phone on the bed above
-His keys were so heavy that strong men struggled. | كانت مفاتيحه تُثقل الرجال الأقوياء.
-Only the keys. To his treasure. | المفاتيح وحدها، مفاتيح كنوزه.
+@pic a phone leans on a cup in a dark kitchen and plays a bright house tour: white stone, two ovens; its light falls on the real kitchen, one old oven, its door held shut with a wooden spoon
+It is midnight. You are watching a stranger's kitchen. | منتصف الليل، وأنت تتفرّج على مطبخ امرأة لا تعرفها.
+She has two ovens. | عندها فرنان.
+You have one, and you have to kick it. | وعندك فرن واحد، لا يعمل إلا بركلة.
 
-@pic label on screen: QARUN; a phone standing against a cup plays a golden parade, tiny and bright, seen from far above; its colours run over the walls of a small dark room
-One day he came out to show his people everything he had. | وذات يوم خرج على قومه في زينته.
-And people who were watching said: | فقال الذين يريدون الحياة الدنيا:
-if only we had what he has. | يا ليت لنا مثل ما أوتي قارون.
-He is so lucky. | إنه لذو حظّ عظيم.
+@pic label on screen: ABDULLAH IBN AMR; the oven door swings open and behind it is a small clay room in lamplight: a mat, a jug, two cushions facing each other
+A man once came to a friend of the Prophet, peace be upon him. | جاء رجل إلى أحد أصحاب النبي ﷺ،
+He said: we are the poor ones, aren't we? | فقال: ألسنا من فقراء المهاجرين؟
 
-@pic the screen scrolls by itself: a house with a pool, a ring in a box, a beach; the gold on the walls changes with each one
-You know that feeling. | أنت تعرف هذا الشعور.
-You had it today, with your thumb on a screen. | شعرتَ به اليوم، وإصبعك على الشاشة.
+@pic a second lamp is lit in the next room; two bowls stand on a cloth
+He got a question back. Is there a wife you go home to? | فقال له: ألك امرأة تأوي إليها؟
+Yes. | قال: نعم.
+Is there a house you live in? | قال: ألك مسكن تسكنه؟
+Yes. | قال: نعم.
+Then you are one of the rich. | قال: فأنت من الأغنياء.
 
-@pic the table under the phone cracks; the gold drains out of the picture like sand through a hole; the wall goes dark
-Then the ground opened. | ثم خسف الله به الأرض.
-It swallowed him, and his house. | ابتلعته، وابتلعت داره.
+@pic by the door of the clay room: somebody else's broom, a full water jar, a stack of clean cups
+The man said: I have a servant, too. | قال: فإنّ لي خادمًا.
+Then you are one of the kings. | قال: فأنت من الملوك.
 
-@pic grey morning in the same room; the phone lies black on its face; dust is settling on a plain breakfast plate
-And the Qur'an goes back to the people who watched. | ويعود القرآن إلى الذين كانوا ينظرون.
-The ones who wished to be him, only yesterday. | الذين تمنّوا مكانه بالأمس.
-Now they said: God was good to us, | فصاروا يقولون: لولا أن منّ الله علينا
-or we would be down there too. | لخسف بنا.
+@pic a washing machine turns in the dark, one small green light on it; shirts go round behind the glass like a parade
+You have a servant, too. | وأنت أيضًا عندك من يخدمك.
+It is washing your clothes while you scroll. | غسّالة تغسل ثيابك، وأنت تقلّب هاتفك.
 
-@pic behind a perfect photo of a cake on a phone: the real kitchen it was taken in, full of dirty pans just outside the frame
-Most people on your screen are not like him. | أكثر من تراهم على شاشتك ليسوا مثله.
-They are tired people, showing their best minute. | إنهم متعبون مثلك، يعرضون أجمل دقيقة عندهم.
-And you put it beside your whole day. | وأنت تقارنها بيومك كله.
+@pic the phone again: the picture of the perfect kitchen gets wider and wider, until we see the floor just outside the frame, full of dirty pans
+And the woman with two ovens? You saw her best minute. | وصاحبة الفرنين؟ رأيتَ أجمل دقيقة في يومها.
+You put it beside your whole day. | ووضعتَها بجانب يومك كله.
 
-@pic the phone screen folds down like a small door; for the first time the lamp in the room is brighter than the phone
-The Qur'an says it in a beautiful way: | ويقولها القرآن بأجمل عبارة:
-do not stretch your eyes | ولا تمدّنّ عينيك
+@pic the phone screen folds down like a small door; now the lamp in the room is brighter than the phone
+The Qur'an says: do not stretch your eyes | يقول القرآن: ولا تمدّنّ عينيك
 to what We gave some of them. | إلى ما متّعنا به أزواجًا منهم.
 
-@pic slow turn through the room: a full water glass, a blanket, a key on a hook, a child's drawing; each one catches the lamp
+@pic slow turn through the room: a full water glass, a blanket, a key on a hook, a child's drawing, the old oven; each one catches the lamp
 So let your eyes come home. | فدع عينيك تعودان إلى بيتك.
 Find three things in this room | وابحث في هذه الغرفة عن ثلاثة أشياء
 that you once prayed for. | دعوتَ الله بها يومًا.
 
 === real-late | I wake up and Fajr is gone | Real Life | real
-src Sahih al-Bukhari 595: some asked to rest; Bilal said "I will wake you", leaned on his camel and fell asleep; they woke when the edge of the sun had risen
-src Sahih Muslim 681: they prayed as on every day, then whispered about how to make up for it; "there is no neglect in sleep"; neglect is to leave the prayer until the next one comes
+src Sahih al-Bukhari 595: some asked to rest; Bilal said "I will wake you", leaned on his camel and fell asleep; "where is what you said?"; "I have never been given a sleep like it"; "God took your souls when He wished and gave them back when He wished; get up, Bilal, and call the people to prayer"
+src Sahih Muslim 681: "there is no neglect in sleep"; neglect is to leave the prayer until the next one comes
 src Sahih Muslim 684: whoever forgets a prayer or sleeps through it, prays it when he remembers
 cover Everyone slept through it
 cap One man said: sleep, I will wake you. Then his eyes closed too.
-cap Even the best of people once woke up after sunrise.
+cap Look at who made the call to prayer that morning.
 cap Who could call you tomorrow morning?
 tags Fajr Prayer Salah Muslim Sleep Islam
 page /pillars
 @pic a phone face down on a bed, buzzing itself toward the edge of the mattress; behind it the curtain has a burning white line of daylight
 The sun is up. Your heart drops. | طلعت الشمس، وانقبض قلبك.
 You slept through the dawn prayer. | لقد نمتَ عن صلاة الفجر.
-And the first thought is: I'm a bad Muslim. | وأول فكرة: أنا مسلم سيّئ.
+And the first thought is: I'm a bad Muslim. | وأول ما يخطر لك: أنا مسلم سيّئ.
 
 @pic the folds of the blanket become dark hills at night; label on screen: BILAL; saddle bags lie in a row, a water skin, a small fire going grey
-It once happened to a group of travellers. | حدث هذا مرة لجماعة من المسافرين.
-They had travelled all night. | ساروا طوال الليل.
-One man said: you sleep, I will wake you. | فقال أحدهم: ناموا، أنا أوقظكم.
-He sat down against his camel, to wait for the light. | وأسند ظهره إلى راحلته.
-And his eyes closed. | فغلبته عيناه.
+One night, some travellers asked to stop and rest. | ذات ليلة، طلب بعض المسافرين أن ينزلوا ليستريحوا.
+One man said: I will wake you. | فقال أحدهم: أنا أوقظكم.
+He leaned his back against his camel. | وأسند ظهره إلى راحلته،
+And his eyes closed. | فغلبته عيناه، فنام.
 
 @pic the edge of the sun lifts over the hills and its light crosses the bags one by one; nothing in the camp moves
-When they woke, the sun was there. | واستيقظوا وقد طلعت الشمس.
-And one of the people who had been asleep | وكان ممّن ناموا تلك الليلة
+When they woke, the sun was there. | واستيقظوا وقد طلع حاجب الشمس.
+And one of those who had slept | وكان ممّن ناموا تلك الليلة
 was the Prophet, peace be upon him. | النبي ﷺ نفسه.
 
-@pic a jug is tipped, water runs into dry sand and darkens it; a line of empty mats lies ready, facing one way, in full daylight
-So they washed. Somebody made the call. | فتوضّؤوا، وأذّن المؤذّن.
-And they prayed, in the sunlight, | وصلّوا في ضوء الشمس،
-the way they did every day. | كما كانوا يصلّون كل يوم.
+@pic the saddle the man had leaned on, still pressed flat on one side; a rein swings and stops
+He asked the man: where is what you said? | فقال للرجل: أين ما قلتَ؟
+He said: I have never slept like that in my life. | قال: ما أُلقيتْ عليّ نومة مثلها قطّ.
 
-@pic wind lifts the corner of one mat and puts it down again
-Later they whispered: how do we make up for this? | ثم تهامسوا: ما كفّارة ما صنعنا؟
-He told them: there is no fault in sleep. | فقال: ليس في النوم تفريط.
-The fault is to be awake, and let the time run out. | إنما التفريط على من لم يصلِّ حتى يجيء وقت الصلاة الأخرى.
+@pic wind lifts the corner of a mat and lays it down again; the grey fire gives one last thread of smoke
+The Prophet said: God took your souls when He wished, | قال النبي ﷺ: إن الله قبض أرواحكم حين شاء،
+and gave them back when He wished. | وردّها عليكم حين شاء.
+Then: get up, and call the people to prayer. | ثم قال له: قُم فأذّن بالناس بالصلاة.
 
-@pic back in the bedroom: a hand turns on a tap; the water catches the same white line of daylight
-Whoever sleeps through it prays when he remembers. | من نام عن صلاة فليصلّها إذا ذكرها.
-So get up, wash, and pray. The day is not lost. | فقُم، وتوضّأ، وصلِّ. لم يضِع يومك.
+@pic water runs from a jug into dry sand and darkens it; a line of empty mats, all facing one way, in full daylight
+The one who had overslept made the call. | الذي غلبه النوم هو الذي أذّن.
+And they prayed, with the sun up. | وصلّوا والشمس مرتفعة.
 
-@pic night again: an old alarm clock is carried across the room and set down on a shelf far from the bed; the phone lights up with a friend's call
-But if it is every morning, don't fix the morning. | لكن إن تكرّر هذا كل صباح، فلا تُصلح الصباح.
+@pic back in the bedroom: the tap runs, and the water catches the same white line of daylight
+There is no fault in sleep, he taught them. | وعلّمهم: ليس في النوم تفريط.
+Whoever sleeps through a prayer | ومن نام عن صلاة
+prays it when he remembers. | فليصلّها إذا ذكرها.
+
+@pic night again: an old alarm clock stands on a high shelf, far from the bed; two phones light up beside each other
+But if it is every morning, don't fix the morning. | لكن إن صار هذا كل صباح، فلا تُصلح الصباح.
 Fix the night. | أصلح الليل.
-Put the alarm across the room. | ضع المنبّه بعيدًا عن سريرك.
-And ask a friend to call you. | واطلب من صديق أن يتّصل بك.
-Even those travellers had someone to wake them. | فحتى أولئك المسافرون كان معهم من يوقظهم.
+Put the alarm on the other side of the room. | ضع المنبّه في الطرف الآخر من الغرفة.
+And ask two friends to call you. | واطلب من صديقين أن يوقظاك.
+One of them may be leaning on a camel. | فربما كان أحدهما مستندًا إلى راحلته.
 
-=== real-friend | My best friend is a bad friend | Real Life | real
+=== real-friend | My best friend is bad for me | Real Life | real
 src Sahih al-Bukhari 2101: the good companion and the bad one are like the seller of musk and the blacksmith's bellows
 src Sahih al-Bukhari 5534: he gives you some, or you buy from him, or you enjoy the good smell; the other burns your clothes, or you find a bad smell
 cover Smell your jacket
@@ -158,10 +162,10 @@ The Prophet, peace be upon him, explained friendship | شرح لنا النبي 
 with two men at work. | برجلين يعملان.
 
 @pic behind the first door: a small table, rows of tiny glass bottles, one stopper pulled out; the air above it trembles
-The first one sells perfume. | الأول يحمل المسك.
-Maybe you buy some. Maybe he gives you a little. | إما أن تشتري منه، وإما أن يعطيك.
-Maybe you get nothing. | وربما لا تأخذ شيئًا.
-But you still walk home smelling good. | لكنك تعود وعليك ريح طيبة.
+The first one sells perfume. | الأول عنده المسك.
+Maybe he gives you a little. Maybe you buy some. | قد يعطيك منه، وقد تشتري.
+Maybe you get nothing. | وقد لا تأخذ شيئًا،
+But you still walk home smelling good. | لكنك تعود وقد وجدتَ ريحًا طيبة.
 
 @pic behind the second door: leather bellows breathe in and out by a forge; one spark flies, lands on a coat on a chair and opens a small black hole
 The second one blows on a fire. | والثاني ينفخ في النار.
@@ -169,55 +173,55 @@ One spark, and there is a hole in your clothes. | شرارة واحدة، فيح
 No spark? You still go home with the smoke. | وإن لم تصبك شرارة، عدتَ برائحة الدخان.
 
 @pic the bellows stop; the red light sinks; the iron on the anvil is only a simple horseshoe
-Now look again. He never said | وانظر مرة أخرى. لم يقل لنا
-that this man is your enemy. | إن هذا الرجل عدوّك.
-Maybe he makes you laugh. Maybe he likes you. | ربما يُضحكك، وربما يحبّك.
-He is standing next to a fire. | لكنه واقف بجانب نار.
+He may make you laugh. He may even love you. | ربما يُضحكك، وربما يحبّك أيضًا.
+But he is standing next to a fire. | لكنه واقف بجانب نار.
 And you are standing next to him. | وأنت واقف بجانبه.
 
 @pic a phone on a bed lights up: "come out?"; in the doorway a mother's slippers stand side by side
-So ask yourself one thing after tonight. | فاسأل نفسك بعد هذه الليلة سؤالًا واحدًا.
-Did I come home lighter, | هل عدتُ أخفّ قلبًا،
+Ask yourself one thing when you get home. | اسأل نفسك شيئًا واحدًا حين تعود إلى البيت:
+Did I come back lighter, | هل عدتُ أخفّ قلبًا،
 or with something to hide? | أم عدتُ بشيء أخفيه؟
 
-@pic two chairs by the forge; one is dragged slowly back, out of the reach of the sparks
+@pic two chairs by the forge; one slides slowly back, out of the reach of the sparks
 You don't need a big speech. | لا تحتاج إلى خطاب طويل.
 This week, sit a little further from the fire. | هذا الأسبوع، ابتعد قليلًا عن النار.
 And sit once with someone who makes you better. | واجلس مرة مع من يجعلك أفضل.
-If a friend scares you, tell someone you trust. | وإن كان صديقك يخيفك، فأخبر شخصًا تثق به.
+If a friend scares you, tell an adult you trust. | وإن كان صديقك يخيفك، فأخبر شخصًا كبيرًا تثق به.
 
 @pic a coat rack with the jackets of several friends; the first jacket hangs in the middle of them; the thread that rises from it could be smoke or perfume
-And now the hard question. | والآن السؤال الأصعب.
+Now the harder question. | والآن السؤال الأصعب.
 When your friends go home from you, | حين يعود أصدقاؤك من عندك،
 what do they smell of? | فبأيّ رائحة يعودون؟
 
 === real-breakup | They left. I still love them | Real Life | real
-src Sahih al-Bukhari 5283: her husband walked behind her weeping, his tears running onto his beard; "are you not amazed"; "if you took him back"; "do you order me?"; "I only intercede"; "I have no need of him"
+src Sahih al-Bukhari 5283: her husband walked behind her weeping, his tears running onto his beard; "are you not amazed at the love of Mughith for Barira, and the hatred of Barira for Mughith?"; "if you took him back"; "do you order me?"; "I only intercede"; "I have no need of him"
 src Sahih al-Bukhari 5282: he followed her in the streets of Medina
+src Sahih al-Bukhari 5279: when she was freed from slavery she was given the choice to stay with her husband or leave him
 src Qur'an 2:216: you may love a thing and it is bad for you; God knows and you do not know (first said about fighting; the commentators read this part as general)
 cover The answer was still no
-cap A grown man walked through the city, crying over a woman who had left him.
+cap A grown man walked through the city, crying over the woman who had left him.
 cap The best man in the city spoke up for him. Listen to what she said.
+cap If your thoughts turn dark, call someone close, a doctor or your local crisis line. Now.
 cap Have you ever loved someone who left?
 tags Heartbreak Love Breakup Islam Hadith
 page /latif
 @pic label on screen: MEDINA, 1400 YEARS AGO; a narrow street of mud brick at dusk seen through a phone screen on a pillow; drops fall one by one into the dust and leave small dark circles in a line
-A grown man walked through the city, crying. | مشى رجل في طرقات المدينة وهو يبكي.
+A grown man walked through the city, crying. | كان رجل يطوف في طرقات المدينة وهو يبكي.
 The tears ran down into his beard. | ودموعه تسيل على لحيته.
 Ahead of him walked the woman he loved. | وأمامه تمشي المرأة التي يحبّها.
-She had been his wife. She had left. | كانت زوجته، ثم فارقته.
+She had been his wife. | كانت زوجته.
+She had the right to go. And she went. | وكان لها أن تختار، فاختارت الرحيل.
 
 @pic labels on screen: MUGHITH, BARIRA; the line of dark circles in the dust passes a doorway; on its step two cups of water stand, one full, one turned over
-The Prophet, peace be upon him, saw it. | ورأى النبي ﷺ ذلك.
-He said to his uncle: are you not amazed, | فقال لعمّه: ألا تعجب
-how much he loves her, | من حبّه لها،
-and how little she wants him? | ومن بُغضها له؟
+The Prophet, peace be upon him, said to his uncle: | قال النبي ﷺ لعمّه: يا عباس،
+are you not amazed how much he loves her, | ألا تعجب من حبّ مغيث بريرة،
+and how much she cannot stand him? | ومن بغض بريرة مغيثًا؟
 
 @pic a closed wooden door in lamplight; the latch lifts a little, waits, and drops again
-So he said to her: what if you took him back? | ثم قال لها: لو راجعتِه؟
+And he said to her: what if you took him back? | ثم قال لها: لو راجعتِه؟
 She asked: is that an order? | قالت: تأمرني؟
 No. I am only speaking up for him. | قال: إنما أنا أشفع.
-And she said: then I do not need him. | قالت: لا حاجة لي فيه.
+Then I do not need him, she said. | قالت: لا حاجة لي فيه.
 
 @pic the phone on the pillow: a long message half written, the cursor blinking after the last word
 The best man in the city had asked for him. | شفع له خير الناس.
@@ -230,61 +234,61 @@ The Qur'an says: you may love a thing, | يقول القرآن: وعسى أن ت
 and it is bad for you. | وهو شرّ لكم.
 God knows, and you do not know. | والله يعلم وأنتم لا تعلمون.
 
-@pic a thumb hovers over a small round photo on the phone, then moves to the button beside it and presses; the photo folds away
+@pic a small round photo on the phone; the button beside it is pressed, and the photo folds away
 So cry. He did, in the street. | فابكِ. لقد بكى هو في الطريق.
-But tonight, stop following. | لكن الليلة، توقّف عن الملاحقة.
-On the screen, too. | وعلى الشاشة أيضًا.
+But stop following. On the screen, too. | لكن توقّف عن الملاحقة. وعلى الشاشة أيضًا.
 
-@pic the same phone rings with the word "Mum"; the lamp beside it goes on
+@pic the same phone rings with the word "Mum"; the lamp beside it goes on; under it lies a card with one word on it, HELP, and a number
 And if your thoughts turn dark, don't sit alone with them. | وإن أظلمت أفكارك، فلا تبقَ معها وحدك.
-Call someone who loves you, or a doctor. Now. | اتّصل بمن يحبّك، أو بطبيب. الآن.
-One person left. Not everyone did. | رحل شخص واحد، ولم يرحل الجميع.
+Wake somebody up. | أيقظ أحدًا.
+Call a crisis line, or a doctor. Now. | اتّصل بخطّ الدعم النفسي، أو بطبيب. الآن.
+One person left. You stay. | رحل شخص واحد. أما أنت، فابقَ.
 
 === real-grief | My father died | Real Life | real
-src Sahih al-Bukhari 4462: "how much my father suffers"; "your father will have no suffering after today"; her words when he died and when he was buried
+src Sahih al-Bukhari 4462: "how much my father suffers"; "your father will have no suffering after today"; when he died she said the Garden is his home; when he was buried: "Anas, could your hearts bear to throw earth on the Messenger of God?"
 src Sahih Muslim 1631: when a person dies his work stops except for three, one of them a good child who prays for him
 src Qur'an 17:24: my Lord, have mercy on them as they raised me when I was small
+flag People whose father was not Muslim will watch this too, and the prayer in it is the one for a Muslim parent. If they ask in the comments, answer them gently and in private.
 cover His number is still there
 cap His number is still in your phone. You can't delete it. You can't call it.
 cap One daughter in Medina knew that day.
-cap What was your father's name? Write it here, and say a prayer for him.
+cap What did your father always say?
 tags Grief Father Loss Dua Islam
 page /unseen
-@pic a phone in the dark opens on one contact, "Dad"; the thumb waits above it; the light goes out by itself
+@pic a phone in the dark opens on one contact, "Dad"; the picture waits; the light goes out by itself
 His number is still in your phone. | رقمه ما زال في هاتفك.
 You can't delete it. You can't call it. | لا تستطيع أن تحذفه، ولا أن تتّصل به.
 
-@pic a man's chair by a window, the cushion still pressed down; a wool cloak over its back moves a little in the draught
+@pic a clay water jar by a low doorway, dripping into a bowl; the drops come slower, and slower
 There was a daughter in Medina who knew this day. | كانت في المدينة ابنة عرفت هذا اليوم.
 Her father was very ill, and she said: | اشتدّ المرض على أبيها، فقالت:
 oh, how my father is suffering. | واكربَ أباه.
 He told her: after today, | فقال لها:
 your father will not suffer again. | ليس على أبيكِ كربٌ بعد اليوم.
 
-@pic a doorway with sandals beside it; outside it is evening, and fine earth has been carried in on the threshold
+@pic the bowl is full and still; outside the door it is evening, and fine earth has been carried in on the threshold
 Then he died, and they buried him. | ثم مات، ودفنوه.
-And she asked one man: | فسألت أحد الرجال:
-how could your hearts bear | أطابت أنفسكم
-to put the earth over him? | أن تحثوا عليه التراب؟
+And she asked one of them: how could your hearts bear | فقالت لأحدهم: أطابت أنفسكم
+to throw earth on the Messenger of God? | أن تحثوا على رسول الله ﷺ التراب؟
 
 @pic label on screen: FATIMA; an open window at night over the low roofs of an old city; one lamp after another goes out
-Her father was Muhammad, the Prophet, peace be upon him. | كان أبوها محمدًا رسول الله ﷺ.
-She was sure he was going to Paradise. | كانت واثقة أن الجنة مأواه.
-And it hurt like this. | ومع ذلك كان الألم بهذا القدر.
+Her father was Muhammad, peace be upon him. | كان أبوها محمدًا ﷺ.
+She had said that Paradise was his home. | وكانت قد قالت إن الجنة مأواه.
+And it still hurt like this. | ومع ذلك كان الألم بهذا القدر.
 
-@pic the kitchen tonight: a cup nobody has washed, reading glasses folded on a newspaper
+@pic a kitchen today: a cup nobody has washed, reading glasses folded on a newspaper
 So your tears are not weak faith. | فدموعك ليست ضعف إيمان.
 You lost your father. | لقد فقدتَ أباك.
 
 @pic rain on dry ground beside a path; a small green shoot stands where the water has been running
 But something still goes from you to him. | لكن شيئًا منك ما زال يصل إليه.
-When a person dies, their work stops, | إذا مات الإنسان انقطع عمله،
+When a person dies, their work stops, | إذا مات الإنسان انقطع عنه عمله،
 except three things. One of them | إلا من ثلاثة، منها
 is a good child who prays for them. | ولد صالح يدعو له.
 You are still his child. | وأنت ما زلتَ ولده.
 
-@pic the phone again on the contact "Dad"; this time it is laid down beside two open hands
-So tonight, say what the Qur'an teaches us: | فقل الليلة ما علّمنا القرآن:
+@pic the phone again on the contact "Dad"; it lies on a folded prayer mat, and this time its light stays on
+Say what the Qur'an teaches us to say: | فقل ما علّمنا القرآن أن نقول:
 my Lord, have mercy on him, | ربّ ارحمه
 as he raised me when I was small. | كما ربّاني صغيرًا.
 
@@ -295,15 +299,15 @@ or to a grief counsellor. | أو إلى مختصّ يفهم الحزن.
 Say his name out loud. | وانطق اسمه بصوت مسموع.
 
 === real-money | I'm drowning in bills | Real Life | real
-src Sahih al-Bukhari 2069: he pawned his armour in Medina to a Jewish man and took barley for his family
-src Sahih al-Bukhari 2916: when he died, his armour was still pawned for barley
+src Sahih al-Bukhari 2069: he pawned his armour in Medina and took barley for his family (the source adds that the man who held it was Jewish; left out of the film, because it changes nothing in the story and beside a debt it can feed an old insult)
+src Sahih al-Bukhari 2916: it was iron, and when he died it was still pawned, for barley
 src Sahih al-Bukhari 2397: he often asked God for protection from debt: a man in debt speaks and lies, promises and breaks his promise
-src Sahih al-Bukhari 2387: whoever takes people's money wanting to pay it back, God pays it back for him
-src Qur'an 65:3: whoever relies on God, He is enough for him
+src Sahih Muslim 1556: a man lost on fruit he had bought and his debts grew; "give him charity"; it was not enough; to the lenders: "take what you find, and you have nothing but that" (many scholars: for as long as he cannot pay)
+src Qur'an 9:60: people in debt are one of the eight groups that charity is for
 cover Open the letter
 cap There is a letter on your table that you are scared to open.
-cap This is the story of a suit of armour, and a family that needed bread.
-cap Which letter will you open tonight?
+cap This is the story of a coat of iron, and a family that needed bread.
+cap Which letter will you open first?
 tags Debt Money Bills Islam Hadith
 page /stories/razzaq
 @pic a pile of sealed envelopes on a kitchen table under one hanging lamp; the top one has a red stripe; the shadow of the pile climbs the wall behind it
@@ -312,98 +316,96 @@ You already know the number. | وأنت تعرف الرقم من قبل أن ت�
 And with the number comes the shame. | ومع الرقم يأتي الخجل.
 
 @pic the metal clip on the envelopes becomes one iron ring, then hundreds: a coat of iron rings hangs on a wooden peg beside an empty bread basket
-Here is the story of an iron coat. | فاسمع قصة درع من حديد.
-It belonged to the Prophet, peace be upon him. | كانت درعَ النبي ﷺ.
+The Prophet, peace be upon him, had a coat of iron. | كانت للنبي ﷺ درع من حديد.
 His family needed food. | واحتاج أهله إلى الطعام.
-So he left it with a Jewish man in the city, | فرهنها عند رجل يهودي في المدينة،
+So he left the coat with a man in the city, | فرهنها عند رجل في المدينة،
 and took home barley. | وأخذ شعيرًا لأهله.
 
 @pic the peg is empty; its shadow stays on the wall; under it stands a small sack of barley, a little open
-When he died, it was still there. | وتوفّي وهي ما زالت مرهونة.
-The best man who ever lived owed money for bread. | خير الناس كان عليه دَين من أجل الخبز.
+When he died, it was still there. | وتوفّي ودرعه ما زالت مرهونة.
+The best man who ever lived had a debt, for bread. | خير الناس كان عليه دَين من أجل الخبز.
 So a debt does not tell you what you are worth. | فالدَّين لا يحدّد قيمتك.
 
-@pic the phone buzzes on the table, "unknown number"; an unnamed hand turns it face down
+@pic the phone buzzes on the table, "unknown number"; it slides a little further away with every ring
 But he knew what debt does to people. | لكنه كان يعرف ما يفعله الدَّين بالناس.
-A man in debt speaks, he said, and he lies. | قال: إن الرجل إذا غرم حدّث فكذب.
+A man in debt speaks, he said, and he lies. | قال: إن الرجل إذا غرم حدّث فكذب،
 He promises, and he breaks it. | ووعد فأخلف.
-So he often asked God to protect him from it. | فكان يكثر أن يستعيذ بالله منه.
+I'll pay you on Friday. You know that voice. | سأدفع لك يوم الجمعة. أنت تعرف هذا الصوت.
 
-@pic a line of coins laid across the table, each one a little nearer to the pile of envelopes
-And he also said: | وقال أيضًا:
-whoever takes people's money, wanting to return it, | من أخذ أموال الناس يريد أداءها
-God will pay it for him. | أدّى الله عنه.
+@pic a wooden crate of bruised fruit on a stone floor; one coin rolls up to it, then another, then a small handful
+In his time, a man bought fruit, and lost on it. His debts grew. | وأصيب رجل في ثمار اشتراها، فكثر دَينه.
+The Prophet told the people: give to him. | فقال النبي ﷺ: تصدّقوا عليه.
+They did. It was not enough. | فتصدّقوا، فلم يبلغ ذلك وفاء دَينه.
+So he told the lenders: take what you find. | فقال لغرمائه: خذوا ما وجدتم،
+There is nothing more for you. | وليس لكم إلا ذلك.
 
-@pic a finger slides under the flap; the envelope opens; numbers fall out onto one clean sheet and stand in a short straight row
-So tonight, open it. | فالليلة، افتحها.
-Write every number on one page. | واكتب كل الأرقام في ورقة واحدة.
-Tomorrow, call them before they call you. | وغدًا اتّصل بهم قبل أن يتّصلوا بك.
-And talk to a debt adviser. Many are free. | وتحدّث إلى مستشار ديون، فكثير منهم يساعدك مجانًا.
+@pic the top envelope opens; numbers fall out onto one clean sheet and stand in a short straight row
+So open it. Write every number on one page. | فافتحها، واكتب كل الأرقام في ورقة واحدة.
+Call them before they call you. | واتّصل بهم قبل أن يتّصلوا بك.
+Look for a free debt adviser. Ask at your mosque. | ابحث عن مستشار ديون مجاني، واسأل في مسجدك.
+Charity is for people in debt, too. | ففي الزكاة نصيب لمن أثقلهم الدَّين.
 
 @pic the lamp is lower now, the envelopes lie flat and open, the shadow on the wall is gone
-The Qur'an says: | يقول القرآن:
-whoever relies on God, He is enough for him. | ومن يتوكّل على الله فهو حسبه.
 A closed letter grows in the dark. | الرسالة المغلقة تكبر في الظلام.
 An open one is only a number. | والمفتوحة مجرّد رقم.
 
 === real-exam | I failed | Real Life | real
-src Sahih al-Bukhari 3039: the archers at Uhud: do not leave this place, even if you see birds snatching at us; they left it, and seventy men were killed
-src Qur'an 3:139 to 140: do not weaken and do not grieve; these days, We pass them around between people
-src Qur'an 3:152: you disobeyed; and He has already forgiven you
+src Qur'an 28:15 to 16: a man called to him for help; Moses struck the other and he died; "my Lord, I have wronged myself, so forgive me", and He forgave him
+src Qur'an 28:21, 28:27 to 29 and 20:18: he left the city afraid and watching; eight or ten years of work in Midian; the staff he used for his sheep
+src Qur'an 26:18 to 21: Pharaoh: "you did that deed of yours"; Moses: "I did it then, when I was one of the lost; then my Lord gave me wisdom and made me one of the messengers" (Ibn Kathir: before the revelation came to him)
 src Sahih Muslim 2664: go after what helps you, ask God for help, do not give up, and do not say "if only I had"; "if" opens the door to the work of Satan
-cover Two words to stop saying
+flag The film sets a failed exam beside the one blow that Moses regretted. The Qur'an tells it openly, but some viewers may find it bold to use a prophet here.
+cover Yes. I did it
 cap You looked at the result again. It did not change.
-cap Fifty men once had one order, and it was broken. Look at what God said to them.
-cap What will you do differently? Write one thing.
-tags Exam Failure Students Quran Islam
+cap One day followed Moses for years. Then it was thrown in his face. Look at what he answered.
+cap If your thoughts turn dark, call someone close, a doctor or your local crisis line. Now.
+cap What will you do differently next time?
+tags Exam Failure Students Moses Quran
 page /teens
 @pic a laptop glows in a dark bedroom; one number on the page; the page reloads, and the same number comes back
-The page loads again. Same number. | فتحتَ الصفحة من جديد. الرقم نفسه.
-And it starts: if only. | وبدأتَ تقول: لو.
-If only I had started earlier. If only I had slept. | لو أني بدأتُ مبكّرًا. لو أني نمتُ.
+The page loads again. Same number. | تفتح الصفحة من جديد. الرقم نفسه.
+And you think: so this is me. | وتقول في نفسك: إذن هذا أنا.
 
-@pic label on screen: UHUD; the pile of books on the desk becomes a low rocky hill; fifty arrows stand upright in the ground on it, in a row
-Fifty men once had one order. | خمسون رجلًا كان عندهم أمر واحد.
-Stay on this hill. | لا تبرحوا هذا المكان.
-Even if you see birds pulling us apart. | وإن رأيتمونا تخطفنا الطير.
+@pic the number fades; in the black screen a stone street at noon appears, empty, a dropped sandal in the middle of it
+One day followed Moses for years. | يوم واحد ظلّ يلاحق موسى سنين.
+Somebody shouted for help in a fight. | استغاث به رجل في عراك.
+He hit the other man, once. And the man died. | فوكز الآخر، فقضى عليه.
 
-@pic footprints run down the hill, one line, then many; the arrows are left standing; the wind takes the first one down
-Then it looked like they had won. | ثم بدا أنهم انتصروا.
-So men ran down to get their share. | فنزلوا ليأخذوا نصيبهم.
-And the day was lost. | فخسروا اليوم.
-Seventy of their friends were dead. | وقُتل سبعون من أصحابهم.
+@pic night; the city gate from outside, a small door in it left open; one line of footprints runs from it into the dark
+He said: my Lord, I have wronged myself. Forgive me. | قال: ربّ إني ظلمت نفسي فاغفر لي.
+And God forgave him. | فغفر له.
+But the next day still came. | لكن صباح الغد جاء.
+He ran from the city, looking behind him. | فخرج من المدينة خائفًا يترقّب.
 
-@pic evening on the empty hill; a broken bow lies on the stones; its string moves
-It was their own mistake. | وكان ذلك بخطأ منهم.
-What would God say to them? | فماذا سيقول الله لهم؟
+@pic a shepherd's staff leans on a rock; behind it the hills go from green to dry to green again, year after year
+For years he kept sheep, in a land that was not his. | ورعى الغنم سنين في أرض ليست أرضه.
+Then God sent him back. | ثم أعاده الله.
+And Pharaoh had not forgotten. You did that thing, he said. | ولم يكن فرعون قد نسي. قال: وفعلتَ فعلتك التي فعلت.
 
-@pic the wind on the hill drops; grass stands up again between the stones; back on the desk the laptop screen goes to sleep
-Do not be weak, and do not be sad. | ولا تهنوا ولا تحزنوا.
-Days like these, We pass them around between people. | وتلك الأيام نداولها بين الناس.
-And then: He has forgiven you. | ثم قال: ولقد عفا عنكم.
+@pic a huge palace hall, all columns and shadow; the same simple staff stands on the bright floor, very small
+Moses said: yes. I did it. I was lost then. | قال: فعلتها إذًا وأنا من الضالّين.
+Then my Lord gave me wisdom, and made me a messenger. | فوهب لي ربّي حكمًا وجعلني من المرسلين.
 
-@pic a door in the bedroom stands open a hand's width, a cold draught lifts the papers; the word IF is written on the top one
-The Prophet, peace be upon him, said: | وقال النبي ﷺ:
-go after what helps you, ask God for help, | احرص على ما ينفعك، واستعن بالله،
-and do not give up. | ولا تعجز.
-And if something hits you, don't say: if only. | وإن أصابك شيء فلا تقل: لو أني فعلت.
-That word opens a door for Satan. | فإن لو تفتح عمل الشيطان.
-
-@pic an unnamed hand closes the door; the papers settle; the pen writes one line on a clean page
-So close that door. | فأغلق ذلك الباب.
-Write down one thing you will do differently. | واكتب شيئًا واحدًا ستغيّره.
+@pic a window in the bedroom stands open a hand's width, a cold draught lifts the papers; the words IF ONLY are written on the top one; the window falls shut and the papers settle
+There is no "if only" in that sentence. | ليس في تلك الجملة كلمة لو.
+It opens a door for Satan, said the Prophet, peace be upon him. | وقد قال النبي ﷺ: لا تقل لو أني فعلت، فإن لو تفتح عمل الشيطان.
+Go after what helps you. Ask God for help. | وقال: احرص على ما ينفعك، واستعن بالله،
+And do not give up. | ولا تعجز.
 
 @pic light under the kitchen door; two cups on the table, one just filled, steam rising
-Then tell someone at home, tonight. | ثم أخبر أحدًا في البيت الليلة.
-And if your thoughts turn dark, tell them that first. | وإن أظلمت أفكارك، فأخبره بذلك أولًا.
-Or call a doctor. | أو اتّصل بطبيب.
-You can take an exam again. | الامتحان يُعاد.
-There is only one of you. | أما أنت فواحد لا يتكرّر.
+So go and say it to somebody at home. | فاذهب وقلها لأحد في البيت:
+I failed. I was not ready then. | رسبتُ. لم أكن مستعدًّا حينها.
+And if your thoughts turn dark, say that first. | وإن أظلمت أفكارك، فقل ذلك أولًا.
+To them, to a crisis line, to a doctor. Now. | له، أو لخطّ الدعم النفسي، أو لطبيب. الآن.
+
+@pic the laptop is closed; on it lie an old school photo and a key; the first grey light comes in
+There will be another exam. | ستأتي امتحانات أخرى.
+There is no other you. | أما أنت، فلا أحد يحلّ محلّك.
 
 === real-mother | I shouted at my mother | Real Life | real
 src Qur'an 17:23: if they reach old age beside you, do not say "uff" to them, do not push them away, speak to them with honour
 src Qur'an 17:24: my Lord, have mercy on them as they raised me when I was small
-src Sunan Abi Dawud 2528: "I left my parents crying"; "go back to them and make them laugh, as you made them cry" (graded sahih)
+src Sunan an-Nasai 4163 and Sunan Abi Dawud 2528: "I came to pledge to you that I will emigrate, and I left my parents crying"; "go back to them and make them laugh, as you made them cry" (graded sahih)
 cover Go back. Make her laugh
 cap There is one small sound God asked you never to make to your mother.
 cap A man left his parents crying. He was sent home with one order.
@@ -427,16 +429,16 @@ Now her light is on. And so is yours. | والآن نورها مضاء، ونو�
 @pic a travelling bag stands by an old wooden door, a rope tied around it; two pairs of sandals wait side by side, small and worn
 A man came to the Prophet, peace be upon him. | جاء رجل إلى النبي ﷺ.
 He was ready to give up his home for his faith. | وقد عزم أن يترك دياره من أجل دينه.
-He said: I have come to you, | قال: جئتُ أبايعك،
-and I left my parents crying. | وتركتُ أبويّ يبكيان.
+He said: I have come to you, | قال: إني جئتُ أبايعك على الهجرة،
+and I left my parents crying. | ولقد تركتُ أبويّ يبكيان.
 
-@pic the rope slides off the bag; the bag is turned around; the road behind it now leads back
+@pic the rope slides off the bag; the bag stands the other way round now; the road behind it leads back
 You might expect: well done. What a sacrifice. | قد تتوقّع أن يقال له: أحسنت، يا لها من تضحية.
-He was told: go back to them. | فقال له: ارجع إليهما.
+He was told: go back to them. | فقال له: ارجع إليهما،
 And make them laugh, | فأضحكهما
 the way you made them cry. | كما أبكيتهما.
 
-@pic a tray with two glasses of tea, mint in both, moves down the dark hallway toward the line of light
+@pic a tray with two glasses of tea, mint in both, on a small table in the dark hallway, right outside the line of light
 So saying sorry is only half of it. | فالاعتذار نصف الأمر فقط.
 Knock on her door. Say: I was wrong. | اطرق بابها، وقل: أخطأتُ.
 Then find the old joke that only you two know. | ثم ابحث عن مزحة قديمة لا يعرفها غيركما.
@@ -451,7 +453,7 @@ She was patient with you | لقد صبرتْ عليك
 before you could even say her name. | قبل أن تعرف كيف تناديها.
 
 === real-forgive | I can't forgive him | Real Life | real
-src Sahih al-Bukhari 4072: he told the man who had killed his uncle Hamza: "can you keep your face away from me?" and the man lived on for years after him, in the city of Hims
+src Sahih al-Bukhari 4072: "are you the one who killed Hamza?"; "it was as you have been told"; "can you keep your face away from me?"; and the man lived on for years after him, in the city of Hims
 src Qur'an 42:40 to 41: a wrong is answered by its equal; whoever forgives and puts things right, his reward is with God; no blame on the one who asks for justice
 src Qur'an 42:43: to be patient and forgive takes great strength
 cover Keep your face away
@@ -461,22 +463,21 @@ cap Can you forgive someone and still keep the door closed?
 tags Forgiveness Healing Islam Hadith Family
 page /good-life
 @pic label on screen: HAMZA, HIS UNCLE; a spear leans in the corner of a dark room behind a closed door; a line of light from the hallway falls across its iron point
-The man who killed his uncle was standing there. | كان قاتل عمّه واقفًا أمامه.
+The man who killed his uncle stood in front of him. | وقف أمامه الرجل الذي قتل عمّه.
 Years had passed. | وقد مرّت سنوات.
 
-@pic the front door seen from inside; the handle, the bolt pulled back; a slow wind moves the dust on the threshold
+@pic the front door seen from inside; the bolt pulled back; a slow wind moves the dust on the threshold
 The Prophet, peace be upon him, asked him: | سأله النبي ﷺ:
 was it you? | أنت قتلتَ حمزة؟
-He said: it is as you have heard. | قال: قد كان من الأمر ما بلغك.
+He said: it was as you have heard. | قال: قد كان من الأمر ما بلغك.
 
 @pic the spear in the corner; dust falls on it; a spider has tied it to the wall
 In a film, you know what comes next. | في الأفلام، أنت تعرف ما يأتي بعد ذلك.
 But nobody touched him. | لكن لم يمسّه أحد بسوء.
 He heard one request. | سمع طلبًا واحدًا فقط:
-Can you keep your face away from me? | هل تستطيع أن تغيّب وجهك عني؟
+Can you keep your face away from me? | فهل تستطيع أن تغيّب وجهك عني؟
 
-@pic two chairs at a table; one is lifted and carried to the far end of the room; a lamp stays lit between them
-Look at what he did there. | انظر ماذا فعل.
+@pic two chairs at a table; one of them now stands at the far end of the room; a lamp stays lit between them
 He took no revenge. | لم ينتقم منه.
 And he did not pretend that it was nothing. | ولم يتظاهر بأن شيئًا لم يكن.
 
@@ -486,7 +487,7 @@ sitting next to him at dinner, and smiling. | أن تجلس بجانبه على 
 You can put down the revenge, | يمكنك أن تترك الانتقام،
 and still keep a door between you. | وتُبقي بينكما بابًا.
 
-@pic a kitchen scale on the counter; a stone on each side, level; then one hand lifts its own stone off, and the empty side rises toward the lamp
+@pic a kitchen scale on the counter; a stone on each side, level; then one stone is gone, and the empty side rises toward the lamp
 And wanting justice is not a sin. | وطلب العدل ليس ذنبًا.
 A wrong, says the Qur'an, is answered by its equal. No more. | يقول القرآن: وجزاء سيئة سيئة مثلها.
 Then it shows you something higher. | ثم يدلّك على ما هو أعلى:
@@ -494,8 +495,8 @@ Whoever forgives, and puts things right, | فمن عفا وأصلح
 his reward is with God. | فأجره على الله.
 
 @pic a front door with a strong new lock; a packed bag and a phone with a number already typed in
-But if he is still hurting you, | لكن إن كان ما زال يؤذيك،
-first get safe, and tell someone. | فابحث أولًا عن الأمان، وأخبر أحدًا.
+But if he is still hurting you, forgiving can wait. | لكن إن كان ما زال يؤذيك، فالعفو يمكن أن ينتظر.
+First get safe. Tell someone who can stop him. | ابحث أولًا عن الأمان، وأخبر من يستطيع إيقافه.
 
 @pic a heavy stone on a bedside table, beside a glass of water; the light of the window slowly reaches it
 And if it is over, you don't have to finish this tonight. | وإن انتهى الأمر، فلستَ مضطرًّا أن تعفو الليلة.
@@ -503,8 +504,9 @@ Say only this: God, I can't yet. Help me. | قل فقط: يا ربّ، لا أس
 That is already where it begins. | فمن هنا يبدأ العفو.
 
 === real-secret | I have a secret sin | Real Life | real
-src Sahih al-Bukhari 2441: God brings the believer close and covers him: "do you remember this sin?"; "I covered it for you in the world, and I forgive it for you today"
+src Sahih al-Bukhari 2441: God brings the believer close and covers him: "do you know this sin, do you know that sin?"; "I covered them for you in the world, and I forgive them for you today"
 src Sahih al-Bukhari 6069: all my nation is safe, except those who show off their sins, who take away God's cover in the morning
+src Sahih al-Bukhari 2449: whoever has wronged somebody, let him settle it with him today
 cover Nobody found out. Why?
 cap All these years, nobody found out. You thought you were careful.
 cap The Prophet, peace be upon him, told us about a conversation that has not happened yet.
@@ -519,44 +521,48 @@ if you knew, you would leave. | لو عرفتم لتركتموني.
 @pic the breakfast noise fades; the other chairs slide back into the dark one by one, until one empty chair is left at a very long table
 The Prophet, peace be upon him, told us | أخبرنا النبي ﷺ
 about a conversation that has not happened yet. | عن حديث لم يقع بعد.
-On the last day, God brings a believer near, | يُدني الله المؤمن يوم القيامة،
+On the last day, God brings a believer near, | يوم القيامة، يُدني الله المؤمن،
 and covers him from everyone. | فيضع عليه كنفه ويستره.
 
 @pic a drawer slides open by itself: an old phone, a receipt, a burnt match; it slides open a little more
-Then He asks: do you remember this? | فيقول: أتعرف ذنب كذا؟
+Then He asks: do you know this sin? | فيقول: أتعرف ذنب كذا؟
+And this one? | أتعرف ذنب كذا؟
 Yes, my Lord. | فيقول: نعم، أي ربّ.
-And do you remember this? | أتعرف ذنب كذا؟
-Yes, my Lord. | نعم، أي ربّ.
 
 @pic the drawer is now fully open and much deeper than it can be; it goes down into the dark
 One after another. | ذنبًا بعد ذنب.
 Until the man thinks: I am finished. | حتى يرى في نفسه أنه هلك.
 
 @pic silence; the drawer slides back and closes with a small click; its front is smooth, as if there had never been a drawer
-And God says: I covered it for you in the world. | فيقول: سترتُها عليك في الدنيا.
-And I forgive it for you today. | وأنا أغفرها لك اليوم.
+And God says: I covered them for you in the world. | فيقول: سترتُها عليك في الدنيا.
+And I forgive them for you today. | وأنا أغفرها لك اليوم.
 
-@pic the breakfast table again, the phone still face down; someone has laid a folded cloth over it
+@pic the breakfast table again, the phone still face down; a folded cloth lies over it
 So all these years, when nobody found out, | فكل هذه السنين التي لم يكتشفك فيها أحد
 that was not your cleverness. | لم تكن بذكائك.
 You were being covered. | بل كان الله يسترك.
 
-@pic a thumb holds down one icon on the screen until it shakes; it disappears; the empty place stays empty
+@pic one icon on a phone screen shakes; it disappears; the empty place stays empty
 Use the cover to get out, not to stay in. | فاجعل الستر بابًا للخروج، لا للبقاء.
-Tonight, delete the one thing that makes it easy. | الليلة، احذف الشيء الذي يسهّل لك الأمر.
-Tell God about it. Don't show it off to your friends. | وحدّث الله به، ولا تتباهَ به أمام أصحابك.
+Delete the one thing that makes it easy. | احذف الشيء الذي يسهّل لك الأمر.
+Tell God about it, not the group chat. | وحدّث الله به، لا أصحابك في المجموعة.
+
+@pic an envelope leans on a front door, a name on it, a key on top of it
+If your secret has hurt somebody, stop now, | وإن كان في سرّك ظلم لأحد، فتوقّف الآن،
+and put it right. Today, he said. | وأعطه حقّه اليوم، كما أمر النبي ﷺ.
 
 @pic a waiting room with one lamp and two chairs; the door to the next room stands open
-And if it is stronger than you, tell a doctor or a counsellor. | وإن غلبك، فأخبر طبيبًا أو مختصًّا.
+If it is stronger than you, tell a doctor or a counsellor. | وإن غلبك، فأخبر طبيبًا أو مختصًّا.
 That is not showing off a sin. That is looking for a cure. | ليس هذا مجاهرة، بل بحث عن الشفاء.
 And if somebody did it to you, it was never your sin. | وإن كان أحد قد فعل ذلك بك، فليس ذنبك أبدًا.
 Please, tell someone safe. | أرجوك، أخبر شخصًا تثق به.
 
 === real-doubt | I have doubts | Real Life | real
-src Sahih Muslim 132: "we find in ourselves things too terrible to say"; "you have found that? That is clear faith"
-src Explanation of Muslim 132 on the hadith site dorar.net: the whispers are not the faith; the faith is what refuses them and is afraid of them
+src Sahih Muslim 132: some of his companions: "we find in ourselves things too terrible to say"; "you have found that?"; "that is clear faith"
+src Ibn Hajar, Fath al-Bari, quoting al-Khattabi and al-Tibi on this hadith: the whisper itself is not the faith; the faith is what makes you find it terrible and refuse it
 src Sahih al-Bukhari 3276: when the thought comes, ask God for protection and stop there
 src Qur'an 2:260: Abraham: "show me how You give life to the dead"; "yes, but so that my heart may be at rest"
+src NHS (nhs.uk), Obsessive compulsive disorder, and the International OCD Foundation's fact sheet on scrupulosity: unwanted thoughts that keep coming back, also about religion, can be OCD, and there is treatment
 cover The thought you never say
 cap There is a thought you would never say out loud.
 cap Some people told the Prophet, peace be upon him, exactly that. His answer is not the one you expect.
@@ -570,9 +576,8 @@ It comes in the middle of a prayer. | تأتيك في وسط الصلاة.
 And you think: I am losing my faith. | فتقول: إني أفقد إيماني.
 
 @pic a low wall and an old palm trunk by lamplight; several pairs of sandals stand at a doorway, close together
-Some people came to the Prophet, peace be upon him. | جاء ناس من أصحاب النبي ﷺ إليه.
-They prayed behind him. | كانوا يصلّون خلفه.
-They said: we find things inside us | قالوا: إنا نجد في أنفسنا
+Some of his own friends came to the Prophet, peace be upon him. | جاء ناس من أصحاب النبي ﷺ إليه.
+They said: we find things inside us | فقالوا: إنا نجد في أنفسنا
 that are too terrible to say. | ما يتعاظم أحدنا أن يتكلّم به.
 He asked: you really found that? | قال: وقد وجدتموه؟
 Yes. | قالوا: نعم.
@@ -582,12 +587,12 @@ And he said: that is clear faith. | قال: ذاك صريح الإيمان.
 
 @pic a house at night; a moth hits the lit window again and again; inside, the lamp does not move
 Faith? How? | إيمان؟ كيف؟
-The scholars explain: the thought is not the faith. | يشرح العلماء: ليست الفكرة هي الإيمان.
-Your fear of that thought is. | بل الإيمان هو خوفك منها.
+The thought is not the faith, the scholars explain. | يشرح العلماء: ليست الفكرة هي الإيمان،
+The faith is the part of you that is shocked by it. | بل الإيمان هو ما يجعلك تفزع منها.
 
 @pic the moth gives up and flies off into the dark; the window stays lit
-So when that thought attacks, let it pass. | فإذا هاجمتك تلك الفكرة، فدعها تمرّ.
-Ask God to protect you, and carry on. | استعذ بالله، وامضِ.
+You don't have to fight it. Ask God to protect you, | لا حاجة إلى أن تصارعها. استعذ بالله،
+and carry on. | وامضِ.
 
 @pic four small feathers on a windowsill; one after the other they lift, and are gone toward four hills
 But a real question is something else. | أما السؤال الحقيقي فشيء آخر.
@@ -596,42 +601,43 @@ how You give life to the dead. | كيف تحيي الموتى.
 He believed. He wanted his heart to rest. | كان مؤمنًا، وأراد أن يطمئنّ قلبه.
 And God showed him. | فأراه الله.
 
-@pic the question is written by hand now, on paper, and the paper is folded into a shirt pocket for the morning
-So write yours down tonight. | فاكتب سؤالك الليلة.
+@pic the question is written on paper now, folded, half out of a shirt pocket that hangs ready for the morning
+So write yours down. | فاكتب سؤالك.
 Take it to someone who really knows, | وخذه إلى من يعلم حقًّا،
 and not to strangers at three in the morning. | لا إلى غرباء في الثالثة صباحًا.
 
 @pic first light; the phone is dark; a doctor's card and the folded paper lie side by side
 And if one thought never leaves you alone, tell a doctor. | وإن لم تتركك فكرة أبدًا، فأخبر طبيبًا.
-It can be an illness, and it can be treated. | فقد يكون ذلك مرضًا، وله علاج.
+Sometimes it is an illness, called OCD. | فقد يكون ذلك مرضًا اسمه الوسواس القهري.
+It is not your faith that is sick. And there is help. | ليس إيمانك هو المريض، والعلاج موجود.
 
 === real-new | I'm new and I know nobody | Real Life | real
 src Sahih al-Bukhari 2048: he arrived in Medina, was given a brother, was offered half of his wealth, asked for the market, came back with yogurt and butter, and soon was married
 src Sahih al-Bukhari 3780: "may God bless your family and your wealth for you; where is your market?"
 src Sahih Muslim 145: Islam began as a stranger and will be a stranger again, so good news for the strangers
 cover Nobody talked to you
-cap After the prayer, everybody hugged somebody. You put on your shoes.
-cap There was a man who arrived with nobody. One sentence changed his life.
+cap After the prayer, everybody hugged somebody. You looked for your shoes.
+cap A man once came to a new city, and one person opened a door for him.
 cap Were you ever the new one? Who spoke to you first?
 tags NewMuslim Revert Lonely Brotherhood Islam
 page /begin
 @pic the shoe shelf of a mosque at night; hundreds of empty places, and one single pair of shoes left
 After the prayer, everybody hugged somebody. | بعد الصلاة، عانق كل واحد صاحبه.
 You looked for your shoes. | أما أنت فبحثتَ عن حذائك.
-And you drove home alone. | وعدتَ إلى بيتك وحدك.
+And you went home alone. | وعدتَ إلى بيتك وحدك.
 
 @pic a car dashboard at night, the passenger seat empty, the seat belt light blinking; through the windscreen the road turns into a sandy track between palm trees
 Fourteen hundred years ago, a man arrived in Medina. | قبل أربعة عشر قرنًا، وصل رجل إلى المدينة.
 He had left his own city for his faith. | ترك مدينته من أجل دينه.
 
-@pic labels on screen: ABD AL-RAHMAN, SAAD; an old wooden door is opened from inside; a second bowl is put down next to the first one on a mat
+@pic labels on screen: ABD AL-RAHMAN, SAAD; an old wooden door stands open from inside; a second bowl has been put down next to the first one on a mat
 The Prophet, peace be upon him, gave him a brother. | فآخى النبي ﷺ بينه وبين رجل من أهلها.
 One name. One man, from that city. | اسم واحد، ورجل واحد.
-And the brother said: I am rich. | فقال له أخوه: أنا من أكثر الناس مالًا.
+And the brother said: I am rich. | فقال له أخوه: إني أكثر الأنصار مالًا،
 Half of it is yours. | فأقسم لك نصف مالي.
 
-@pic a heap of coins on a cloth, a knife handle drawn down the middle of it; the cloth is gently folded closed again
-The new man said: God bless it for you. | قال: بارك الله لك في مالك.
+@pic a heap of coins on a cloth, a line drawn down the middle of it; the cloth folds closed again, all the coins still inside
+The new man said: God bless you, your family and your money. | قال: بارك الله لك في أهلك ومالك.
 Just show me the market. | أين سوقكم؟
 
 @pic a market stall at closing time: a small bowl of butter, a piece of dried yogurt, a set of scales; behind it lamps are being hung for a wedding
@@ -639,26 +645,26 @@ He came home that day with a little butter. | وعاد يومها بشيء من 
 And not long after, he was getting married. | ولم يمضِ وقت طويل حتى تزوّج.
 
 @pic the car again; the passenger door opens, the little light in the roof goes on
-He never took the money. | لم يأخذ المال أبدًا.
+He never took the half. | لم يأخذ ذلك النصف.
 But one person had opened a door for him. | لكن شخصًا واحدًا كان قد فتح له الباب.
 
 @pic an unknown street with every window lit; one of the windows opens
 And if you feel like a stranger, | وإن شعرتَ أنك غريب،
-this is for you: Islam began as a stranger, he said. | فاسمع قوله: بدأ الإسلام غريبًا.
+this is for you: Islam began as a stranger, he said. | فاسمع قوله ﷺ: بدأ الإسلام غريبًا.
 So good news for the strangers. | فطوبى للغرباء.
 
 @pic the mosque again, daylight, busy; the camera is low, at the height of the shoe shelf; two pairs of shoes stand toe to toe
 This Friday, stay five minutes longer. | يوم الجمعة، ابقَ خمس دقائق أكثر.
 Tell one person: hi, I'm new here. | وقل لشخص واحد: السلام عليكم، أنا جديد هنا.
 
-@pic one hand moves along the shelf, past pair after pair, much too slowly
+@pic the camera moves along the shelf, past pair after pair, much too slowly
 And if you are not new, look around. | وإن لم تكن جديدًا، فانظر حولك.
 Somebody is looking for their shoes, | هناك من يبحث عن حذائه،
 very, very slowly. | ببطء شديد.
 
 === real-office | I'm the only Muslim at work | Real Life | real
 src Qur'an 12:36: two prisoners: "we see that you are one of those who do good"
-src Qur'an 12:37 and 12:39: he told them kindly about his faith when they came to him, and called them his companions
+src Qur'an 12:37 to 39: he had left the religion of a people who did not believe in God; he told the two about his faith when they came to him, and called them his companions
 src Qur'an 12:55 and 12:58: he looked after the storehouses; his brothers came in and did not know him
 src Qur'an 12:78: the same words again: "we see that you are one of those who do good"
 cover Only five minutes
@@ -667,7 +673,7 @@ cap The Qur'an tells of a man who was the only one in the building.
 cap Are you the only one where you work?
 tags Work Prayer Joseph Quran Muslim
 page /masjid
-@pic an office at dusk, forty dark screens; on one desk a folded prayer mat sticks out of a drawer; the cleaner's light moves along the glass
+@pic an office at dusk, forty dark screens; on one desk a folded prayer mat sticks out of a drawer; the light of the cleaning trolley moves along the glass
 Five minutes. That is all you need. | خمس دقائق. هذا كل ما تحتاجه.
 A quiet room to pray in. | وغرفة هادئة تصلّي فيها.
 You have been scared to ask for a month. | ومنذ شهر وأنت تخاف أن تطلب.
@@ -678,7 +684,7 @@ The building was a prison. | وكان المبنى سجنًا.
 His name was Joseph. | اسمه يوسف.
 
 @pic a stone floor with two bowls and a jug; two dreams on the wall in the light of the bars: a bunch of grapes, a basket of bread with birds on it
-Two prisoners needed help, and they chose him. | احتاج سجينان إلى المساعدة، فاختاراه هو.
+Two prisoners needed help, and they went to him. | احتاج سجينان إلى المساعدة، فقصداه هو.
 They told him why: | وقالا له السبب:
 we can see that you are a good man. | إنا نراك من المحسنين.
 
@@ -686,7 +692,7 @@ we can see that you are a good man. | إنا نراك من المحسنين.
 Years later, he ran the storehouses of Egypt. | وبعد سنين، صار على خزائن مصر.
 One day his own brothers stood in front of him. | وذات يوم وقف أمامه إخوته أنفسهم.
 They had no idea who he was. | ولم يعرفوه.
-And they said the very same words. | فقالوا الكلمات نفسها.
+And they said the very same words. | فقالوا الكلمات نفسها:
 
 @pic the measuring cup and the prison bowl stand side by side in one light
 We can see that you are a good man. | إنا نراك من المحسنين.
@@ -713,6 +719,7 @@ src Qur'an 38:4: they said: this is a magician, a liar
 cover The room went quiet
 cap The room went quiet when you walked in. So now you know.
 cap There are two words in the Qur'an for exactly that moment.
+cap If your thoughts turn dark, call someone close, a doctor or your local crisis line. Now.
 cap Has a room ever gone quiet for you?
 tags Gossip Bullying Quran Anxiety Islam
 page /protection
@@ -737,10 +744,10 @@ We know that your chest gets tight | نعلم أنك يضيق صدرك
 from what they say. | بما يقولون.
 
 @pic the empty circle of chairs again; the camera goes past all of them, stops at the one chair outside the circle, and stays there
-Before any advice, He says: We know. | قبل أيّ نصيحة، يقول: نعلم.
-So somebody saw your face in that room. | فهناك من رأى وجهك في تلك الغرفة.
+Before any advice: We know. | قبل أيّ نصيحة: نعلم.
+Someone saw your face in that room. | هناك من رأى وجهك في تلك الغرفة.
 
-@pic a bedroom at night; the phone is switched off; a small rug is unrolled into the light of one lamp
+@pic a bedroom at night; the phone is switched off; a small rug lies unrolled in the light of one lamp
 And then He tells him what to do. | ثم يقول له ماذا يفعل.
 @verse 15:98
 
@@ -749,15 +756,18 @@ Praise your Lord. And go down, with your head on the ground. | سبّح بحمد
 Down there, their words pass over you. | هناك تمرّ كلماتهم من فوقك.
 
 @pic the phone lies dark on a chair; the lamp is still on beside the rug
-So tonight, don't answer the group chat. | فالليلة، لا تردّ على المجموعة.
+The group chat can wait for an answer. | المجموعة يمكنها أن تنتظر ردّك.
 Stay down a little longer. | أطل سجودك قليلًا.
 Tell Him what they said, word for word. | واحكِ له ما قالوا، كلمة كلمة.
 
+@pic the phone lights up once more; this time it shows one name, and one number under it
+And if your thoughts turn dark, call somebody now: | وإن أظلمت أفكارك، فاتّصل الآن بأحد:
+a friend, a doctor, a crisis line. | بصديق، أو بطبيب، أو بخطّ الدعم النفسي.
+
 @pic daylight: a door with the sign "Come in"; it is already half open
-And if it does not stop, at school or at work, | وإن لم يتوقّفوا، في المدرسة أو في العمل،
-tell someone who can stop it. | فأخبر من يستطيع إيقافهم.
+If they don't stop, at school or at work, | وإن لم يتوقّفوا، في المدرسة أو في العمل،
+tell someone who can stop them. | فأخبر من يستطيع إيقافهم.
 Patience was never the same thing as silence. | فالصبر لم يكن يومًا هو السكوت.
-If the thoughts get dark, tell a doctor, too. | وإن أظلمت أفكارك، فأخبر طبيبًا أيضًا.
 
 === real-jealous | I'm jealous of my sister | Real Life | real
 src Sahih al-Bukhari 5269: God overlooks what my nation's hearts say to themselves, as long as they do not do it or say it
@@ -770,17 +780,17 @@ cap Nobody talks about that second. This film does.
 cap Who will you call back tonight?
 tags Jealousy Sisters Family Quran Islam
 page /soul
-@pic a phone on a kitchen counter, a video call just ended; the last picture is a hand with a new ring; its sparkle is the only light in the room
-She called with good news. | اتّصلت بك أختك بخبر سعيد.
-You said: I'm so happy for you. | فقلتَ: أنا سعيد من أجلك.
+@pic a phone on a kitchen counter, a video call just ended; the last picture is a new ring in an open box; its sparkle is the only light in the room
+She called with good news. | اتّصلت بك أختك، ومعها خبر سعيد.
+You said: I'm so happy for you. | فقلتَ: فرحتُ لك كثيرًا.
 And something in you sank. | لكن قلبك انقبض.
 
 @pic the picture fades; in the black glass there is only the kitchen: one plate, one fork
 Nobody talks about that second. | لا أحد يتحدّث عن تلك اللحظة.
-So listen to the Prophet, peace be upon him. | فاسمع ما قاله النبي ﷺ:
+But listen to the Prophet, peace be upon him: | فاسمع ما قاله النبي ﷺ:
 God overlooks what the heart whispers to itself, | إن الله تجاوز عن أمتي ما حدّثت به أنفسها،
-as long as you don't say it or act on it. | ما لم تعمل أو تتكلّم.
-So the feeling alone is not held against you. | فمجرّد الشعور لا تؤاخذ عليه.
+as long as you don't act on it or say it. | ما لم تعمل أو تتكلّم.
+The feeling alone is not held against you. | فمجرّد الشعور لا تؤاخذ عليه.
 
 @pic a kettle begins to rattle on the stove; on the fridge a child's drawing of a well, round and black
 But don't feed it. | لكن لا تُطعمه.
@@ -791,19 +801,18 @@ our father loves him more than us. | هو أحبّ إلى أبينا منّا.
 And it ended with a boy | وانتهى الأمر بصبيّ
 at the bottom of a well. | في قاع بئر.
 
-@pic the kettle is lifted off the flame, and the rattling stops
-So what do you do with it? | فماذا تفعل بهذا الشعور؟
-The Qur'an does not tell you to stop wanting. | القرآن لا يطلب منك ألّا تتمنّى شيئًا.
-It says: don't wish for what God gave someone else. | بل يقول: لا تتمنّوا ما فضّل الله به بعضكم على بعض.
-Ask Him, from what He has. | واسألوا الله من فضله.
+@pic the kettle stands off the flame now, and the rattling stops
+You are allowed to want things. | لك أن تتمنّى الخير لنفسك.
+But don't wish for hers, says the Qur'an. | لكن القرآن يقول: ولا تتمنّوا ما فضّل الله به بعضكم على بعض.
+Ask God, from what He has. | واسألوا الله من فضله.
 
 @pic a tap runs into two glasses; the first is full, the second fills, and the water does not get less
 Her share was not cut out of yours. | نصيبها لم يُقتطع من نصيبك.
 
-@pic two small candles on the counter; the second is lit from the first, and the first burns as before
-So tonight, two short prayers. | فالليلة، دعاءان قصيران.
+@pic two small candles on the counter; the second takes its flame from the first, and the first burns as before
+Two short prayers, then. | إذن، دعاءان قصيران.
 One for her: God, bless it for her. | واحد لها: اللهم بارك لها.
-He taught us to say it when we see something we like. | هكذا علّمنا حين نرى ما يعجبنا.
+The Prophet taught us to say it when we see something we like. | هكذا علّمنا النبي ﷺ حين نرى ما يعجبنا.
 And one for you. Say exactly what you want. | وواحد لك. قل ما تريده بالضبط.
 
 @pic the phone lights up again and is ringing out, her name on the screen; both glasses stand beside it
@@ -811,49 +820,48 @@ Then call her back. | ثم اتّصل بها من جديد.
 Ask her to tell you everything, from the beginning. | وقل لها: احكي لي كل شيء من البداية.
 
 === real-body | I hate how I look | Real Life | real
-src Shamail al-Tirmidhi 238 and Musnad Ahmad 12648: the man from the desert who was not handsome, held from behind in the market: "with God you are precious" (chain graded sahih)
+src Shamail al-Tirmidhi 238 and Musnad Ahmad 12648: Zahir, the man from the desert; the Prophet loved him, and he was not handsome; held from behind in the market; "you will find me goods that nobody buys"; "but with God you are not unsold", or he said: "with God you are precious" (chain graded sahih)
 src Sahih Muslim 2564: God does not look at your faces and your wealth; He looks at your hearts and what you do
-cover Nobody would want me
+cover Goods that nobody buys
 cap Thirty photos. Thirty deleted.
 cap Fourteen hundred years ago, a man said out loud what you think in front of the mirror.
-cap Send this to someone who needs the last line.
+cap If food or the mirror is a daily fight, tell a doctor or someone you trust.
+cap Who needs to hear the last word of this film?
 tags BodyImage SelfWorth Mirror Hadith Islam
 page /stories/jabbar
 @pic a bathroom mirror at night, fogged except for one wiped circle; a phone in front of it empties its photo album, one picture after another folding into the bin
 Thirty photos. Thirty deleted. | ثلاثون صورة. والثلاثون حُذفت.
 
 @pic label on screen: ZAHIR; the fog in the mirror clears onto a busy market: a cloth on the ground, dried herbs, a little cheese, a wooden scale
-A man was selling his things in a market. | كان رجل يبيع متاعه في السوق.
-He came from the desert. | من أهل البادية.
-And the old book says it plainly: he was not handsome. | ويقولها الراوي صراحة: وكان رجلًا دميمًا.
+A man from the desert was selling his things in a market. | كان رجل من أهل البادية يبيع متاعه في السوق.
+The one who tells the story says it plainly: | ويقولها الراوي صراحة:
+he was not good looking. | وكان رجلًا دميمًا.
+And the Prophet, peace be upon him, loved him. | وكان النبي ﷺ يحبّه.
 
 @pic the scale begins to swing as if somebody had bumped the table; a jar rolls and is still
 Suddenly somebody held him from behind. | وفجأة احتضنه أحد من خلفه.
 Who is this? Let me go! | من هذا؟ أرسلني!
-He turned, and saw. | ثم التفت فعرف.
-It was the Prophet, peace be upon him. | كان النبي ﷺ.
-And the man leaned back, closer. | فأسند ظهره إليه أكثر.
+He turned, and saw that it was the Prophet. | فالتفت، فعرف النبي ﷺ.
+And he leaned back, closer. | فألصق ظهره به أكثر.
 
 @pic a trader's bell on the stall; it rings once; coins on the cloth, very few
-Then the Prophet called out, joking with him: | ثم نادى النبي ﷺ يمازحه:
-who will buy this servant? | من يشتري هذا العبد؟
-And the man said: | فقال الرجل:
-then, by God, you will find that nobody wants me. | إذًا والله تجدني كاسدًا.
+Who will buy this servant? the Prophet called, joking. | وجعل النبي ﷺ يمازحه: من يشتري هذا العبد؟
+Then, by God, the man said, | فقال الرجل: إذًا والله
+I am goods that nobody buys. | تجدني كاسدًا.
 
 @pic the bathroom mirror again; in the wiped circle only the lamp and the empty room
 You know that voice. | أنت تعرف هذا الصوت.
 You used it today, in front of a mirror. | سمعتَه من نفسك اليوم أمام المرآة.
 
 @pic the empty pan of the scale sinks by itself, slowly, all the way down, as if something very heavy had been put on it
-He was told: but with God, you are not unwanted. | فقال له: لكن عند الله لستَ بكاسد.
-With God, you are precious. | أنت عند الله غالٍ.
+But with God, he was told, you are precious. | فقال له: أنت عند الله غالٍ.
 
 @pic light moves across the market cloth onto simple things: a mended strap, a gift wrapped in leaves
-God does not look at your faces, he taught us. | وعلّمنا: إن الله لا ينظر إلى صوركم.
+God does not look at your faces, the Prophet taught us. | وعلّمنا النبي ﷺ: إن الله لا ينظر إلى صوركم.
 He looks at your hearts, and at what you do. | ولكن ينظر إلى قلوبكم وأعمالكم.
 
-@pic a hand writes with one finger in the fog of the mirror: a short line that slowly runs down
-So tonight, at the mirror, | فالليلة، أمام المرآة،
+@pic a short line appears in the fog of the mirror, as if written with one finger, and slowly runs down
+Before you leave that mirror, | وقبل أن تترك تلك المرآة،
 thank God for one thing your body did today. | اشكر الله على شيء واحد فعله جسدك اليوم.
 
 @pic a kitchen table: a plate, a glass, a chair pulled out for a second person, a warm lamp
@@ -867,61 +875,66 @@ He said it out loud, in a market. | قالها بصوت مسموع، في الس
 
 === real-sleep | I can't sleep | Real Life | real
 src Sahih al-Bukhari 6320: shake out the bed, you do not know what came onto it after you; then: in Your name, my Lord, I lay down my side, and with You I lift it
-src Sahih al-Bukhari 1154: whoever wakes in the night, says that God is One and praises Him, then asks, will be answered
-src Qur'an 2:255: neither tiredness nor sleep takes Him
+src Sahih al-Bukhari 1154: whoever wakes in the night and says: there is no god but God alone, with no partner, His is the kingdom and His is the praise (the full words are there), and then asks, will be answered
+src Qur'an 2:255: neither drowsiness nor sleep takes Him
 src Qur'an 13:28: hearts find rest in the remembrance of God
 cover 3:40. Still awake
 cap Three twelve. Three forty. The pillow is warm on both sides.
 cap There is a promise for people who are awake right now.
+cap If the thoughts at this hour turn dark, call your local crisis line. Somebody there is awake.
 cap What time is it where you are?
 tags Sleep Insomnia Night Dua Islam
 page /unseen
-@pic red digits of an old alarm clock in total darkness: 3:12; they flip to 3:40; their red light shows a pillow being turned over
+@pic red digits of an old alarm clock in total darkness: 3:12; they flip to 3:40; their red light shows a pillow that has just been turned over
 Three twelve. | الثالثة واثنتا عشرة دقيقة.
 Three forty. | الثالثة وأربعون دقيقة.
 You turn the pillow. It is warm on both sides. | تقلب الوسادة، فتجدها دافئة من الجهتين.
 The whole city sleeps, and your head is having a meeting. | المدينة كلها نائمة، وفي رأسك اجتماع.
 
-@pic a white sheet is thrown up and opens in the air like a sail; a crumb, a hair clip and a tiny spider fall out of it
+@pic a white sheet flies up and opens in the air like a sail; a crumb, a hair clip and a tiny spider fall out of it
 The Prophet, peace be upon him, taught us how to go to bed. | علّمنا النبي ﷺ كيف نأوي إلى الفراش.
-And it begins like this: shake out the sheet. | والبداية: انفض فراشك.
+And it begins like this: shake out the sheet. | والبداية: أن تنفض فراشك،
 You don't know what came in while you were away. | فإنك لا تدري ما خلفك عليه.
 
 @pic the sheet sinks down over the bed without a wrinkle; the bedside lamp gets lower, and lower
-Then lie down, and say: | ثم استلقِ وقل:
-in Your name, my Lord, I lay down my side. | باسمك ربّ وضعتُ جنبي.
+Then lie down, and say: | ثم تستلقي وتقول:
+in Your name, my Lord, I lay down my side. | باسمك ربّ وضعتُ جنبي،
 And with You, I lift it up. | وبك أرفعه.
 
 @pic through the window: a whole dark city, and one lit crane lamp that does not blink
-Now the night is with Someone who never sleeps. | والآن صار ليلك عند من لا ينام.
+Now the night is with Someone who never sleeps. | والآن صار ليلك عند من لا تأخذه سِنة ولا نوم.
 
-@pic the clock again, 3:41; its red light has reached the door of the room, and there is a line of soft light under it
+@pic the clock again, 3:41; its red light has reached the ceiling, and there the first words of the prayer appear, in Arabic and in English: there is no god but God, alone
 But what if you wake up anyway? | لكن ماذا لو استيقظتَ مع ذلك؟
-Whoever wakes in the night, he said, | قال: من استيقظ من الليل
-and says that God is One, and praises Him, | فوحّد الله وحمده،
-and then asks, will be answered. | ثم دعا، استجيب له.
+Whoever wakes in the night, he said, | قال ﷺ: من تعارّ من الليل
+and says that God is One, and praises Him, | فقال: لا إله إلا الله وحده لا شريك له،
+and then asks, will be answered. | ثم دعا، استُجيب له.
 
-@pic the line of light under the door grows a little wider
-So three forty in the morning is a door. | فالثالثة وأربعون باب.
+@pic a line of soft light under the bedroom door grows a little wider
+So three forty in the morning is a door. | فالثالثة وأربعون دقيقة باب.
 And there is almost nobody in the queue. | ولا يكاد يقف عنده أحد.
 
-@pic a phone is turned face down; its light is squeezed flat and goes out
+@pic the phone lies face down on the bedside table; its light is squeezed flat and goes out
 Put the phone face down. | اقلب هاتفك على وجهه.
-And tell Him the thing you keep turning over. | واحكِ له ما تقلّبه في رأسك.
+And tell Him the thing you keep turning over. | واحكِ لله ما تقلّبه في رأسك.
 
 @pic complete darkness; then very slowly the first grey shape of the window
 The Qur'an says where hearts find their rest. | ويخبرنا القرآن أين ترتاح القلوب.
 @verse 13:28
 
-@pic the clock, 6:10, nobody looking at it; the pillow is flat and the blanket rises and falls
-And if sleep stays away for weeks, tell a doctor. | وإن غاب النوم أسابيع، فأخبر طبيبًا.
+@pic one lit window in the dark city, very far away; behind it a desk, a headset, a warm lamp
+And if the thoughts at this hour turn dark, | وإن أظلمت أفكارك في هذه الساعة،
+call a crisis line. Somebody there is awake, too. | فاتّصل بخطّ الدعم النفسي. هناك أيضًا من هو مستيقظ.
+
+@pic the clock, 6:10, the red digits pale in the morning light; the pillow is flat, the sheet lies in soft waves
+If sleep stays away for weeks, tell a doctor. | وإن غاب النوم أسابيع، فأخبر طبيبًا.
 That can be treated. | فلهذا علاج.
 Good night. | تصبح على خير.
 
 === real-marriage | We only fight now | Real Life | real
 src Sahih al-Bukhari 441: "there was something between us, he got angry with me and went out"; he found him asleep in the mosque, wiped the dust from him and said: get up, father of dust
 src Sahih al-Bukhari 6204: that name was the one he loved most
-src Sahih Muslim 1469 (the text stands at 1468b on sunnah.com): if he dislikes one thing in her, he will be pleased with another
+src Sahih Muslim 1469: if he dislikes one thing in her, he will be pleased with another
 cover It was never about the cup
 cap It was about a cup in the sink. It was never about the cup.
 cap Even in the family of the Prophet, peace be upon him, someone once walked out angry.
@@ -937,36 +950,39 @@ Now there is a wall down the middle of the bed. | والآن في وسط الس�
 One day the Prophet, peace be upon him, | ذات يوم ذهب النبي ﷺ
 went to his daughter's house. | إلى بيت ابنته.
 Her husband was not there. | فلم يجد زوجها.
-She said: something happened between us. | قالت: كان بيني وبينه شيء.
+She said: something happened between us. | قالت: كان بيني وبينه شيء،
 He got angry with me, and he left. | فغاضبني فخرج.
 Yes. Even in that house. | نعم. حتى في ذلك البيت.
 
 @pic label on screen: ALI; an earth floor in the shade of a wall, a palm roof above it; dust turns in the light of the doorway; a cloak lies on the ground where it slipped
-He found him in the mosque, | فوجده في المسجد،
-asleep on the ground, covered in dust. | نائمًا على الأرض، وقد أصابه التراب.
+Most fathers would have something to say to him. | كثير من الآباء كانوا سيُسمعونه كلامًا.
+The Prophet went and found him in the mosque, | أما النبي ﷺ فذهب إليه في المسجد،
+asleep on the ground, covered in dust. | فوجده نائمًا على الأرض، وقد أصابه التراب.
 
-@pic the cloak alone, close; the dust on it is brushed away in one long stripe, and the true colour of the cloth comes out
-In the story, nobody asks who started it. | وفي القصة، لا يسأل أحد عمّن بدأ.
-He wiped the dust off him, and he said: | جعل يمسح عنه التراب ويقول:
+@pic a small wind from the doorway takes the dust off the cloak in one long stripe, and the true colour of the cloth comes out
+He wiped the dust off him, and he said: | فجعل يمسحه عنه ويقول:
 get up, father of dust. Get up. | قُم أبا تراب، قُم أبا تراب.
 
-@pic the wiped cloak hangs on a hook by a door, clean, moving a little
+@pic the cloak hangs on a hook by a door, clean, moving a little
 A gentle joke, in the middle of a bad day. | مزحة لطيفة في يوم صعب.
-That man came to love the name more than any other. | وصار ذلك الاسم أحبّ أسمائه إليه.
+And that man came to love the name more than any other. | وصار ذلك الاسم أحبّ أسمائه إليه.
 
-@pic the kitchen: the tap is turned, the cup is washed, set upside down next to a second one
-And he gave husbands a rule for days like this. | وقال قولًا يصلح لمثل هذه الأيام:
+@pic two lamps in the bedroom; the second one goes on
+He gave husbands a rule for days like this. | وله قول يصلح لمثل هذه الأيام:
 If you dislike one thing in her, | إن كره منها خلقًا
 you will like another. | رضي منها آخر.
-So tonight, before the cup, | فالليلة، قبل الحديث عن الكوب،
-say one thing you still like. Out loud. | قل شيئًا ما زلتَ تحبّه. بصوت مسموع.
+So find the other thing, both of you. And say it out loud. | فليبحث كلّ منكما عمّا يحبّه في صاحبه، وليقله له.
 
 @pic two chairs and a box of tissues in a small bright office; the door is open
 If talking always turns into war, ask a counsellor. | وإن كان كل كلام ينتهي بحرب، فاستعن بمختصّ.
 
 @pic a coat, keys and a phone by a front door that is already open on a lit street
 But if you are afraid at home, that is not a fight. | لكن إن كنتَ تخاف في بيتك، فهذا ليس خلافًا.
-That is danger. Get safe, and tell someone. Tonight. | هذا خطر. اذهب إلى مكان آمن، وأخبر أحدًا. الليلة.
+That is danger. Get safe, and tell someone. Now. | هذا خطر. اذهب إلى مكان آمن، وأخبر أحدًا. الآن.
+
+@pic the kitchen again: the tap runs, then stops; the cup stands upside down on a cloth, next to a second one
+And the rest of us? | أما نحن الباقون،
+Let's wash the cup. | فلنغسل الكوب.
 
 === real-child | My child won't pray | Real Life | real
 src Qur'an 11:42 to 43: Noah called to his son over waves like mountains; "my son, come aboard with us"; "I will go to a mountain"
@@ -995,8 +1011,11 @@ A prophet of God. | نبيّ الله.
 So when a child says no, | فإذا قال الولد: لا،
 it does not prove that the parent failed. | فليس هذا دليلًا على أن الأب فشل.
 
-@pic the corridor again, dry; a prayer mat is rolled up under an arm of the coat stand
-So what can you do? | فماذا تفعل إذن؟
+@pic the corridor again, dry; the thin blue line under the bedroom door, very near
+And yours is not across the sea. | وابنك ليس وراء البحر.
+He is only behind a door. | إنه وراء باب فقط.
+
+@pic a prayer mat, rolled up, leans on the coat stand by that door
 The Qur'an says: tell your family to pray. | يقول القرآن: وأمر أهلك بالصلاة.
 And then come words for the parent: | ثم تأتي كلمة للوالد نفسه:
 and be patient in it yourself. | واصطبر عليها.
@@ -1006,15 +1025,15 @@ Abraham asked for it in the same order. | وهكذا دعا إبراهيم، ب�
 First me. Then my children. | أنا أولًا، ثم ذرّيتي.
 @verse 14:40
 
-@pic the living room, one lamp; a mat is laid down, and next to it a second mat, empty, its corner folded back like a bed made for a guest
-So tonight, don't shout through the door. | فالليلة، لا تصرخ من وراء الباب.
+@pic the living room, one lamp; a mat lies ready, and next to it a second mat, empty, its corner folded back like a bed made for a guest
+So don't shout through the door. | فلا تصرخ من وراء الباب.
 Pray where he can see you. | صلِّ حيث يراك.
 Put a second mat beside yours. | وضع سجّادة ثانية بجانب سجّادتك.
 And say his name to God. | واذكر اسمه لله.
 
 @pic two plates in the kitchen, a bag from the bakery; the bedroom door has opened a hand's width
 Tomorrow, invite him once. Kindly. | وغدًا، ادعُه مرة واحدة، بلطف.
-And then ask about his day, | ثم اسأله عن يومه،
+Then ask about his day, | ثم اسأله عن يومه،
 and listen to the whole answer. | واسمع الجواب كله.
 
 @pic the two mats again from above; the second is still empty; the lamp has been left on over it
@@ -1023,60 +1042,58 @@ But every night, that empty mat says the same thing. | لكن تلك السجّ�
 Your place is here. | مكانك هنا.
 
 === real-ramadan | I lose it all after Ramadan | Real Life | real
-src Qur'an 16:92: do not be like the woman who pulled her thread apart after it had been spun strong (said about breaking promises)
-src Sahih al-Bukhari 43 and 1151: a woman who did not sleep at night because of her prayers; "do what you are able to do; God does not tire until you tire"
-src Sahih al-Bukhari 6464: the deeds God loves most are the most regular, even if they are few
-cover Don't pull the thread
+src Sahih Muslim 2750: Abu Bakr met Hanzala: "how are you?"; "Hanzala has become a hypocrite"; with the Prophet we almost see Paradise and the Fire, then we go home to wives, children and work, and forget much; Abu Bakr: "by God, the same happens to us"; "if you stayed as you are with me, the angels would shake your hands in your beds and on your roads; but, Hanzala, a time and a time", three times (the commentators: a time for worship, a time for home and work, not a time for sin)
+src Sahih al-Bukhari 43: "do what you are able to do"; and what he loved most in religion was what a person keeps up
+src Qur'an 9:40: the two of them in the cave
+cover I'm a fake
 cap For a month you were someone else. Now the mat is folded in the cupboard.
-cap The Qur'an has a picture for this feeling: a woman and her thread.
+cap A man in Medina had the same fear. He said to a friend: I'm a fake. Look at what the friend answered.
 cap Which one small thing will you keep?
-tags Ramadan AfterRamadan Habits Quran Islam
+tags Ramadan AfterRamadan Habits Faith Islam
 page /ramadan
-@pic a spindle turns in lamplight, a strong white thread runs through unseen fingers onto a full spool; then the spool begins to turn the other way
-A woman spins wool into thread. | امرأة تغزل الصوف خيطًا.
-Strong thread. Good work. | خيطًا قويًّا، وعملًا جميلًا.
-Then she pulls it all apart. | ثم تنقضه كله.
+@pic labels on screen: HANZALA, ABU BAKR; a narrow old street in the morning; two pairs of sandals stop facing each other in the dust, long shadows of the walls beside them
+How are you? a friend asked him. | سأله صاحبه: كيف أنت؟
+He said: I'm a fake. | قال عن نفسه: نافق حنظلة.
+What are you saying? | قال: سبحان الله! ما تقول؟
 
-@pic the floor is covered in loose wool; through it, a phone calendar glows with the end of the month circled
-The Qur'an says: do not be like her. | يقول القرآن: ولا تكونوا كالتي نقضت غزلها.
-It was said about broken promises. | قيلت في نقض العهود.
-But you know why it hurts tonight. | لكنك تعرف لماذا تؤلمك الليلة.
+@pic an open door in that street; inside: a toy horse, a bowl, a bill on a nail, a rope for the washing
+He said: when we sit with the Prophet, peace be upon him, | قال: نكون عند النبي ﷺ
+it is as if we can see Paradise and the Fire. | حتى كأنّا نرى الجنة والنار رأي عين.
+Then we go home, to our wives, our children, our work. | فإذا خرجنا انشغلنا بالأزواج والأولاد والأعمال،
+And we forget so much. | فنسينا كثيرًا.
 
-@pic a cupboard is opened: a folded prayer mat, a string of paper lanterns, a box of dates with one left
-A few weeks ago, you were awake before dawn. | قبل أسابيع، كنتَ مستيقظًا قبل الفجر.
-You cried in a prayer. | وبكيتَ في صلاة.
+@pic a cupboard in a flat today: a folded prayer mat, a string of paper lanterns, a box of dates with one left
+A few weeks ago, you cried in a prayer. | وأنت أيضًا، قبل أسابيع، بكيتَ في صلاة.
 Now the mat is folded in the cupboard. | والآن سجّادتك مطويّة في الخزانة.
 
-@pic the date is put back; a hand pulls gently at the wool on the floor and finds a long piece that is still thread
-And you think: so it was all fake. | فتقول: إذن كان كل ذلك زيفًا.
-It wasn't. That thread was real. | لم يكن كذلك. كان الخيط حقيقيًّا.
+@pic the street again; the second pair of sandals turns and stands beside the first, both facing the same way
+The friend was Abu Bakr, who hid in the cave with the Prophet. | كان ذلك الصاحب أبا بكر، رفيق النبي ﷺ في الغار.
+He said: by God, it happens to me, too. | فقال: فوالله إنا لنلقى مثل هذا.
+So they went to ask, together. | فانطلقا معًا يسألان.
 
-@pic a lamp in a small window, burning at an hour when every other window in the lane is black; its oil is almost gone
-The Prophet, peace be upon him, once heard | سمع النبي ﷺ مرة
-about a woman who prayed instead of sleeping. | عن امرأة لا تنام الليل من كثرة صلاتها.
-He did not say: wonderful. | لم يقل: ما أروعها.
-He said: stop. Do what you are able to do. | بل قال: مه، عليكم بما تطيقون.
-God will not get tired. You will. | فوالله لا يملّ الله حتى تملّوا.
+@pic a doorway at dawn with a lamp burning in it; down the empty street, one lamp after another catches the same light
+The Prophet told them: if you always stayed | فقال النبي ﷺ: لو تدومون
+the way you are when you sit with me, | على ما تكونون عندي،
+angels would shake your hands in the street. | لصافحتكم الملائكة في طرقكم.
+But there is a time for this, and a time for home. | ولكن ساعة وساعة.
+He said it three times. | قالها ثلاث مرات.
 
-@pic the lamp is filled with a little oil, only a little; its flame becomes small and steady
-And the deeds God loves the most | وأحبّ الأعمال إلى الله
-are the ones that continue, even if they are small. | أدومها، وإن قلّ.
+@pic the cupboard; the one date has a thread of light on it; under the mat lies a spool of strong white thread
+So your Ramadan was real. | فرمضانك كان حقيقيًّا.
+Now keep one thread of it. | فاحتفظ منه الآن بخيط واحد.
 
 @pic a bus window at night, rain on it; a phone shows one page of the Qur'an; a coin lies on the next seat
-So don't try to bring the whole month back. | فلا تحاول أن تستعيد الشهر كله.
-Pick up one thread. | التقط خيطًا واحدًا.
 One page on the bus. One coin on Fridays. | صفحة في الحافلة، أو درهمًا كل جمعة.
 Something so small | شيئًا صغيرًا جدًّا
 that you can do it on your worst day. | تقدر عليه في أسوأ أيامك.
 
 @pic a loom; one thread goes across, then another, then the camera pulls back over a wide finished cloth
-Then do it again tomorrow. | ثم افعله غدًا من جديد.
 Nobody ever made cloth in one night. | فلا أحد نسج ثوبًا في ليلة واحدة.
 It is made of small threads | إنما هو خيوط صغيرة
 that nobody pulled out. | لم ينقضها أحد.
 
 === real-old | I started too late | Real Life | real
-src Sahih Muslim 123 and Sahih al-Bukhari 1436: "the good things I did before Islam, is there a reward for them?"; "you came to Islam with all the good you had already done"; he had given a hundred camels before, and gave a hundred again
+src Sahih Muslim 123 and Sahih al-Bukhari 1436: "the good things I did before Islam, is there a reward for them?"; "you came to Islam with all the good you had already done"; he had given a hundred camels before Islam, and gave a hundred again in Islam
 src Sahih al-Bukhari 4280 and 1472: in the year Makkah was opened he was still with its leaders; he lived on under Abu Bakr and Umar
 src Sahih Muslim 1532, a note by Muslim himself: this man lived a hundred and twenty years
 src Qur'an 25:70: whoever turns back, believes and does good, God changes their bad deeds into good ones
@@ -1086,8 +1103,8 @@ cap A man who came late once asked the Prophet, peace be upon him, about the yea
 cap What is one good thing you used to do?
 tags NewStart Repentance Hope Quran Islam
 page /begin
-@pic a wall of old paper calendars in a dark hallway, year after year; the torch of a phone moves over them and stops on an empty square
-You have counted them, haven't you? | لقد عددتها، أليس كذلك؟
+@pic a wall of old paper calendars in a dark hallway, year after year; the light of a phone moves over them and stops on an empty square
+You have counted them, haven't you? | لقد عددتَها، أليس كذلك؟
 The years you wasted. | السنين التي ضيّعتها.
 
 @pic label on screen: HAKIM; a long line of camel tracks crosses the sand toward a city gate; it is evening, and the gate is still open
@@ -1099,31 +1116,31 @@ and given to the poor, | ويتصدّق،
 and looked after his family. | ويصل رحمه.
 So he asked: does any of that count? | فسأل: هل لي فيها من أجر؟
 
-@pic an old wooden chest is opened; inside, wrapped in cloth, everything is there: a broken chain, a bowl, a small shoe
+@pic an old wooden chest opens; inside, wrapped in cloth, everything is there: a broken chain, a bowl, a small shoe
 The answer was: you came to Islam | فقال له: أسلمتَ
 with all the good you had already done. | على ما أسلفتَ من خير.
 Nothing had been thrown away. | لم يضِع منه شيء.
 
-@pic the torch on the calendars again; some pages are black with ink from edge to edge
+@pic the light on the calendars again; some pages are black with ink from edge to edge
 And the bad years? | والسنين السيئة؟
 The Qur'an says: whoever turns back to God, | يقول القرآن: من تاب
 and believes, and does good, | وآمن وعمل عملًا صالحًا،
 God changes their bad deeds into good. | فأولئك يبدّل الله سيئاتهم حسنات.
 
 @pic the black ink on one page loosens, runs together and becomes the shape of a tree with leaves
-Not only wiped away. Changed. | لا تُمحى فحسب، بل تُبدَّل.
+More than wiped away. Changed. | أكثر من المحو. تبديل.
 
 @pic the whole wall of calendars, lit now from the window at the end of the hallway; not one page is empty
 So the good is kept, and the bad is changed. | فالخير محفوظ، والسوء مُبدَّل.
 Then tell me. Which years were wasted? | فقل لي إذن: أيّ السنين ضاعت؟
 
 @pic a line of saddled camels by the city gate, loaded, ready to be given away; dust in the morning light
-Before Islam, that man had once given away a hundred camels. | كان ذلك الرجل قد تبرّع بمئة بعير قبل إسلامه.
-Now he gave a hundred more. | ثم تبرّع بمئة أخرى في الإسلام.
-He lived, the scholars say, to a hundred and twenty. | وعاش، كما يذكر العلماء، مئة وعشرين سنة.
+Before Islam, that man had once given away a hundred camels. | كان ذلك الرجل قد تصدّق بمئة بعير قبل إسلامه.
+As a Muslim, he gave a hundred more. | وتصدّق بمئة أخرى في الإسلام.
+They say he lived to a hundred and twenty. | ويُذكر أنه عاش مئة وعشرين سنة.
 He came late. And there was still so much time. | جاء متأخرًا، وكان في العمر بقيّة كبيرة.
 
-@pic a kitchen at first light; an old recipe card, a tool, a football, a phone number on a scrap of paper; a hand picks up one of them
-So tonight, stop counting backwards. | فالليلة، كفّ عن العدّ إلى الوراء.
+@pic a kitchen at first light; an old recipe card, a tool, a child's coat with a new button, a phone number on a scrap of paper; the light stops on one of them
+Stop counting backwards. | كفّ عن العدّ إلى الوراء.
 Write down one good thing you used to do. | اكتب شيئًا جميلًا كنتَ تفعله.
 And do it again tomorrow. | وافعله غدًا من جديد.

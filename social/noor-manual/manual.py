@@ -13,6 +13,7 @@ hexa = lambda h: np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], f32)
 INK, SAGE, GOLD, RED, SEA, PAPER = (hexa(c) for c in ('#353914', '#8A8B4C', '#EDAD33', '#B5432A', '#8DB4B0', '#F6EEDC')); SKIN, WHITE = hexa('#F0C98C'), hexa('#FFFBF1')
 MAT, MAT2, THING, THING2 = 9, 10, 11, 12
 FILL = {HEAD: SKIN, HAND: SKIN, FOOT: SKIN, HAIR: INK, SHIRT: WHITE, PANTS: SAGE, MAT: GOLD, MAT2: WHITE, THING: WHITE, THING2: SAGE}; DOT = {HEAD: GOLD, HAND: GOLD, FOOT: GOLD, HAIR: INK, SHIRT: SAGE, PANTS: INK, MAT: RED, MAT2: GOLD, THING: SAGE, THING2: INK}
+QUIET = [(HEAD, HEAD), (MAT, MAT), (HAIR, HAIR)]  # pairs of parts with no line between them
 LIGHT = unit((-.45, -.35, .82)); rng = np.random.default_rng(4)
 def cloud(w, h, s): return cv2.GaussianBlur(rng.normal(0, 1, (h, w)).astype(f32), (0, 0), s) * s * 3.5
 GRAIN = (1 + .012 * cloud(W, HT, .7) + .010 * cloud(W, HT, 2.5) + .006 * cv2.resize(cloud(W // 8, HT // 8, 5), (W, HT)))[..., None]; WEAR = np.clip(.955 + .03 * cloud(W, HT, 1.1), .82, 1)[..., None]
@@ -45,7 +46,9 @@ class Panel:
         """prints what was drawn: flat colour, dots for the shade, ink lines. only: just the lines, in this colour"""
         if not s.used: return s
         ys, xs = np.where(s.I[::4, ::4] > 0); p = 32; y0, y1, x0, x1 = max(ys.min() * 4 - p, 0) // 4 * 4, min(ys.max() * 4 + p, HT * SS) // 4 * 4, max(xs.min() * 4 - p, 0) // 4 * 4, min(xs.max() * 4 + p, W * SS) // 4 * 4; q = np.s_[y0:y1, x0:x1]; Z, I, S = s.Z[q], s.I[q], s.S[q]
-        quiet = np.zeros((16, 16), bool); quiet[HEAD, HEAD] = quiet[MAT, MAT] = quiet[HAIR, HAIR] = 1; E = edges(np.ascontiguousarray(Z), np.ascontiguousarray(I), quiet, jump * k * SS); n, lab, st, _ = cv2.connectedComponentsWithStats((E > 0).astype(np.uint8), connectivity=8); E[(st[:, 4] < 70)[lab]] = 0
+        quiet = np.zeros((16, 16), bool)
+        for a, b in QUIET: quiet[a, b] = quiet[b, a] = 1
+        E = edges(np.ascontiguousarray(Z), np.ascontiguousarray(I), quiet, jump * k * SS); n, lab, st, _ = cv2.connectedComponentsWithStats((E > 0).astype(np.uint8), connectivity=8); E[(st[:, 4] < 70)[lab]] = 0
         L = ink(E, outer * SS, inner * SS); small = lambda a: cv2.resize(a, ((x1 - x0) // SS, (y1 - y0) // SS), interpolation=cv2.INTER_AREA); r = np.s_[y0 // SS:y1 // SS, x0 // SS:x1 // SS]
         if only is None:
             col = np.zeros((256, 3), f32); dot = np.zeros((256, 3), f32)
@@ -94,7 +97,7 @@ def fold(low, high, x, down):
 def load(p):
     sp = importlib.util.spec_from_file_location('film', p); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 class Film:
-    def __init__(s, m): s.m, s.P, s.keep = m, Person(), {}
+    def __init__(s, m): s.m, s.P, s.keep, s.move = m, getattr(m, 'BODY', Person)(), {}, getattr(m, 'MOVE', None) or (lambda a, b, x, n: fold(a, b, x, 1))  # a film may bring its own body and its own way to turn the page
     def panel(s, i, t):
         """the picture of panel i, t seconds after it opened; -1 is the cover"""
         if i < 0: k = ('cover',)
@@ -108,10 +111,10 @@ class Film:
         T = [a for a, _ in s.m.STEPS]; i = max([k for k, a in enumerate(T) if t >= a], default=0); G = getattr(s.m, 'TURN', .8)
         if t >= s.m.BACK:
             x = (len(T)) * (1 - float(ease((t - s.m.BACK) / s.m.HOME))) - 1; j = int(np.floor(x)); f = x - j; end = lambda n: s.panel(n, 99)
-            return end(j) if f < 1e-4 else fold(end(j), end(j + 1), f, 1)
+            return end(j) if f < 1e-4 else s.move(end(j), end(j + 1), f, j + 1)
         if i + 1 < len(T) and t > T[i + 1] - G / 2: n = i + 1
         else: n = i
-        if n and abs(t - T[n]) <= G / 2: return fold(s.panel(n - 1, t - T[n - 1]), s.panel(n, max(t - T[n] - G * .3, 0)), float(ease((t - T[n]) / G + .5)), 1)
+        if n and abs(t - T[n]) <= G / 2: return s.move(s.panel(n - 1, t - T[n - 1]), s.panel(n, max(t - T[n] - G * .3, 0)), float(ease((t - T[n]) / G + .5)), n)
         return s.panel(i, t - T[i] - (G * .3 if i else 0))
     def frame(s, t):
         q = [s.at(t + d / FPS) for d in (np.linspace(0, .75, 9) if s.m.BACK < t < s.m.BACK + s.m.HOME else (0,))]; return np.clip(sum(q) / len(q), 0, 255).astype(np.uint8)

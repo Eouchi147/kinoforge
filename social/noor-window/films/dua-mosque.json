@@ -1,0 +1,130 @@
+{
+ "total": 23.71,
+ "seed": 28,
+ "melt": 13.46,
+ "end": 20.31,
+ "rows": [
+  {
+   "y": 505,
+   "size": 188,
+   "weight": 635,
+   "words": [
+    [
+     "اللَّهُمَّ",
+     4.88,
+     5.56
+    ]
+   ]
+  },
+  {
+   "y": 863,
+   "size": 188,
+   "weight": 635,
+   "words": [
+    [
+     "افْتَحْ",
+     5.8,
+     6.38
+    ],
+    [
+     "لِي",
+     6.41,
+     6.78
+    ]
+   ]
+  },
+  {
+   "y": 1199,
+   "size": 147,
+   "weight": 760,
+   "words": [
+    [
+     "أَبْوَابَ",
+     6.96,
+     7.64
+    ],
+    [
+     "رَحْمَتِكَ",
+     7.67,
+     8.36
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.47,
+   "At the door of a mosque,|say this.",
+   "",
+   1388,
+   58
+  ],
+  [
+   8.76,
+   13.31,
+   "O Allah, open for me|the doors of Your mercy.",
+   "Sahih Muslim 713",
+   1388,
+   58
+  ],
+  [
+   14.36,
+   20.11,
+   "And when you leave:|O Allah, I ask You for Your bounty.",
+   "Sahih Muslim 713",
+   1398,
+   54
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-mosque__weston",
+   "start": 0,
+   "stop": 0.64,
+   "at": 4.72,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-mosque__weston",
+   "start": 0.64,
+   "stop": 1.39,
+   "at": 5.74,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-mosque__weston",
+   "start": 1.39,
+   "stop": 2.57,
+   "at": 6.9,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/rostock_arches_8k.hdr",
+  "fov": 42,
+  "yaw": 256.0,
+  "pitch": 1.0,
+  "exposure": 0.09,
+  "bokeh": 16
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1329
+}

@@ -1,0 +1,130 @@
+{
+ "total": 21.33,
+ "seed": 14,
+ "melt": 12.3,
+ "end": 17.93,
+ "rows": [
+  {
+   "y": 449,
+   "size": 220,
+   "weight": 551,
+   "words": [
+    [
+     "بِاسْمِكَ",
+     4.06,
+     4.75
+    ]
+   ]
+  },
+  {
+   "y": 866,
+   "size": 220,
+   "weight": 551,
+   "words": [
+    [
+     "اللَّهُمَّ",
+     4.98,
+     5.67
+    ]
+   ]
+  },
+  {
+   "y": 1210,
+   "size": 172,
+   "weight": 688,
+   "words": [
+    [
+     "أَمُوتُ",
+     5.9,
+     6.48
+    ],
+    [
+     "وَأَحْيَا",
+     6.51,
+     7.2
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.65,
+   "The last words|before you sleep.",
+   "",
+   1388,
+   58
+  ],
+  [
+   7.6,
+   12.15,
+   "In Your name, O God,|I die, and I live.",
+   "Sahih al-Bukhari 6324",
+   1388,
+   58
+  ],
+  [
+   13.2,
+   17.73,
+   "He said it|when he lay down to sleep.",
+   "Sahih al-Bukhari 6324",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-sleep__weston",
+   "start": 0,
+   "stop": 0.64,
+   "at": 3.9,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-sleep__weston",
+   "start": 0.64,
+   "stop": 1.18,
+   "at": 4.92,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-sleep__weston",
+   "start": 1.18,
+   "stop": 2.28,
+   "at": 5.84,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/clarens_night_02_8k.hdr",
+  "fov": 42,
+  "yaw": 178.0,
+  "pitch": 4.0,
+  "exposure": 0.06,
+  "tint": [
+   0.82,
+   0.92,
+   1.14
+  ],
+  "bokeh": 20
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1340
+}

@@ -1,0 +1,120 @@
+{
+ "total": 21.65,
+ "seed": 33,
+ "melt": 12.22,
+ "end": 18.25,
+ "rows": [
+  {
+   "y": 438,
+   "size": 230,
+   "weight": 530,
+   "words": [
+    [
+     "اهْدِنِي",
+     5.29,
+     5.97
+    ]
+   ]
+  },
+  {
+   "y": 841,
+   "size": 215,
+   "weight": 563,
+   "words": [
+    [
+     "لأَحْسَنِ",
+     6.21,
+     6.89
+    ]
+   ]
+  },
+  {
+   "y": 1199,
+   "size": 206,
+   "weight": 585,
+   "words": [
+    [
+     "الأَخْلاَقِ",
+     7.13,
+     8.02
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.87,
+   "If you want to change|one thing about yourself.",
+   "",
+   1388,
+   58
+  ],
+  [
+   8.42,
+   12.07,
+   "Guide me|to the best character.",
+   "Sahih Muslim 771",
+   1388,
+   58
+  ],
+  [
+   13.12,
+   18.05,
+   "He asked for it|when he stood up to pray.",
+   "Sahih Muslim 771",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-character__weston",
+   "start": 0,
+   "stop": 0.64,
+   "at": 5.12,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-character__weston",
+   "start": 0.64,
+   "stop": 1.18,
+   "at": 6.15,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-character__weston",
+   "start": 1.18,
+   "stop": 1.99,
+   "at": 7.06,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/lakeside_sunrise_8k.hdr",
+  "fov": 42,
+  "yaw": 216.0,
+  "pitch": 2.0,
+  "exposure": 0.11,
+  "bokeh": 18
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1329
+}

@@ -36,45 +36,41 @@ Only the owner can tell you about the string. | أما الخيط، فلا يع�
 Fourteen hundred years ago, a piece of string was a password. | قبل أربعة عشر قرنًا، كان خيط صغير كلمةَ سرّ.
 And somebody is still looking for what you found. | وما زال أحدهم يبحث عمّا وجدتَه أنت.
 
-=== choice-dish | A dish breaks, and everyone looks at you | What Would You Do? | choice
-src Sahih al-Bukhari 5225: she strikes the servant's hand, the dish falls and breaks; the Prophet gathers the pieces and the food, says your mother got jealous, and sends back a whole dish
-src Sahih al-Bukhari 2481: he told those present to eat, and kept the broken bowl
-src Sunan an-Nasa'i 3955 and 3956, graded sahih: your mother got jealous, eat; the dish came from another of his wives, and people were with him
+=== choice-dish | Someone you love breaks the dish | What Would You Do? | choice
+src Sunan an-Nasa'i 3955, graded sahih: he fits the two pieces together, gathers the food into them, says your mother got jealous, eat; they eat; a whole bowl goes back, the broken one stays in the house where it was broken
+src Sahih al-Bukhari 5225 and 2481: the same story: one of his wives sent the food, the wife in whose house he was struck the servant's hand
 src Qur'an 33:6: his wives are called mothers of the believers, so your mother is a title of honour
 cover She broke it. He covered her.
-cap Food on the floor. Guests in the room. Silence.
-cap The man in this story picked up the pieces, and then said four words.
+cap Food on the floor. Guests at the table. Silence.
+cap Someone you love did it, on purpose. Now everyone is looking at you.
 cap What do you say in the first second?
 tags Islam Prophet Marriage Anger Family
 page /marriage
-@pic Ink comic, one spot colour: deep red. A dish of food caught in the air, a hand's width above a clay floor, the first crack already running through it.
-There are people in your house. | في بيتك ضيوف.
-A servant comes in with a dish of food. | يدخل خادم ومعه صحفة فيها طعام.
-Your wife sees who sent it. | وتعرف زوجتك من أرسلها.
-She hits his hand. The dish falls, and breaks. | فتضرب يده، فتسقط الصحفة وتنكسر.
+@pic Ink comic, one spot colour: deep red. A dinner plate full of food caught in the air, a hand's width above square kitchen tiles, the first crack already running through it.
+There are guests in your house. | في بيتك ضيوف.
+A plate of food arrives, a present. | ويصل طبق طعام، هدية من أحدهم.
+Someone you love sees who sent it. | ويرى من تحبّه ممّن هو.
+One push, and it is on the floor. | دفعة واحدة، فإذا هو على الأرض.
 
-@pic Seen from standing height: the broken dish on the floor in the middle, and around it a ring of sandals that all point at you. A ring counts three seconds.
+@pic Seen from standing height: the broken plate on the tiles, and around it a ring of trainers and slippers that all point at you. The page splits in two: above the plate the word SHOUT, below it the words COVER FOR HER. A ring counts three seconds.
 Now everyone is looking at you. | والآن، الجميع ينظر إليك.
 What would you do? | ماذا كنت ستفعل؟
 @pause 3
 
-@pic The two halves of the dish now stand edge to edge on the mat, the crack drawn red between them, the food back on top, steam rising. Nobody in the frame.
-One man gathered the broken pieces. | رجل واحد جمع القطع المكسورة.
-He put the food back on them, | وأعاد إليها الطعام،
-and told everyone: your mother got jealous. Eat. | وقال للحاضرين: غارت أمّكم، كلوا.
+@pic Line by line the tiles turn into a floor of beaten earth, and the plate into a wooden bowl in two halves. The halves stand edge to edge on a mat, the crack drawn red between them, the food back inside. Nobody in the frame.
+This once happened in the house of the Prophet, peace be upon him. | حدث مثل هذا يومًا في بيت النبي ﷺ.
+One of his wives sent food. Another one broke the bowl. | أرسلت إحدى زوجاته طعامًا، فكسرت أخرى القصعة.
+He fitted the two pieces together, and put the food back. | فضمّ الكسرتين إحداهما إلى الأخرى، وجمع فيهما الطعام.
+Your mother got jealous, he told the people there. Eat. | وقال لمن عنده: «غارت أمّكم، كلوا».
 
 @pic The red crack closes to a thin line. The ring of sandals has turned inwards, towards the food.
 Your mother. | أمّكم.
-In front of them all, he gave her a title of honour. | أمامهم جميعًا، سمّاها بلقب تكريم.
-Then he took a whole dish from her house, | ثم أخذ صحفة سليمة من بيتها،
-and sent it back instead. | وأرسلها بدلًا من المكسورة.
+Muslims call each of his wives that. It is an honour. | هكذا يسمّي المسلمون كل زوجة من زوجاته، تكريمًا لها.
+He used it for her right then. | وبهذا اللقب ذكرها في تلك اللحظة.
 
-@pic Two doorways on one small courtyard, morning. In front of one, the whole dish. On the shelf behind the other, the broken one, its red line still showing.
-He was the Prophet, peace be upon him. | كان ذلك النبي ﷺ.
-Both women were his wives. | وكانت المرأتان من زوجاته.
-
-@pic The red line leaves the dish and runs along the bottom of the page, under the last words.
-A dish is easy to replace. | الصحفة يسهل تعويضها.
+@pic Two doorways on one small courtyard, morning. In front of one, a whole bowl. On the shelf behind the other, the broken one, its red line still showing.
+Then he sent back a whole bowl from her house. | ثم ردّ من بيتها قصعة سليمة.
+A dish is easy to replace. | فالصحن يسهل تعويضه.
 What you say in that second is not. | أما ما تقوله في تلك اللحظة، فلا.
 
 === choice-lunch | A hungry guest, and only the children's food | What Would You Do? | choice
@@ -98,8 +94,8 @@ What would you do? | ماذا كنت ستفعل؟
 @pause 3
 
 @pic The tiny sandals are still, a blanket is pulled up beside them. The bowl slides across the table to the guest's side. Then the flame bends, and goes out. The page is black, with only a thin thread of smoke.
-One couple put their children to sleep. | أسرة نوّمت صبيانها.
-They gave the food to the guest. | وقدّمت الطعام لضيفها.
+One couple put their children to sleep. | زوجان نوّما صبيانهما.
+They gave the food to the guest. | وقدّما الطعام لضيفهما.
 She got up, as if to fix the lamp, | ثم قامت المرأة كأنها تصلح سراجها،
 and put it out. | فأطفأته.
 
@@ -144,8 +140,8 @@ And the Prophet, peace be upon him, got up and left. | فقام النبي ﷺ.
 
 @pic The first two orange bubbles again. This time something has struck out every word in them, line by line, in clean white. Only the strokes are seen, nothing that makes them.
 He told him: an angel had come down from the sky. | قال له: نزل ملَك من السماء
-While you were silent, he was answering for you. | يكذّبه بما قال لك.
-When you hit back, a devil came. | فلما انتصرتَ وقع الشيطان.
+The angel was saying: this man is lying. | يكذّبه بما قال لك.
+When you answered back, a devil came. | فلما انتصرتَ وقع الشيطان.
 And I would not sit where a devil sits. | فلم أكن لأجلس إذ وقع الشيطان.
 
 @pic The orange drains out of the page. What is left is the small white bubble, empty and calm, with room around it.
@@ -209,15 +205,15 @@ Then a new verse comes down. | ثم تنزل آية جديدة.
 @verse 3:92
 
 @pic The green garden again, seen through its open gate. The key is in the lock. A ring counts three seconds.
-You will not reach goodness, | لن تبلغ البرّ
-until you give from what you love. | حتى تعطي مما تحبّ.
+You will not reach goodness, | «لن تنالوا البرّ
+until you give from what you love. | حتى تنفقوا مما تحبّون».
 And you know at once which garden that is. | وأنت تعرف في الحال أيّ بستان هو.
 What would you do? | ماذا كنت ستفعل؟
 @pause 3
 
 @pic The key lies alone on a mat, the mark of the lock still in the dust on it. The gate behind it stands wide open. Small label: Abu Talha.
-One man stood up, and gave that one. For God. | قام رجل وقال: إن أحبّ أموالي إليّ هذا البستان، وإنه صدقة لله.
-Well done, said the Prophet. That is wealth that profits. | فقال النبي ﷺ: بَخٍ، ذلك مال رابح.
+One man stood up, and gave that one. For God. | قام رجل فتصدّق بذلك البستان نفسه، لله.
+Well done, said the Prophet. That is wealth that profits. | فقال النبي ﷺ: «بخ، ذلك مال رابح».
 
 @pic From above, thin ink lines divide the garden like slices of bread. From every slice a path runs to another small house in the same street.
 Then he told him who should have it. | ثم دلّه على من يأخذه.
@@ -235,15 +231,15 @@ src Jami at-Tirmidhi 1306, sahih: on a day when there is no shade but His
 src Qur'an 2:280: if he is in hardship, give him time until it is easier, and to let it go as charity is better for you
 cover The boy told the truth
 cap He knocked for his money. The family said: he is not here.
-cap Then the little boy came out, and told him everything.
+cap Then his son came out, and told him everything.
 cap Have you ever let a debt go?
 tags Islam Debt Money Mercy Stories
 page /good-life
 @pic Ink comic, one spot colour: indigo. A dark room, and a low bed whose hanging blanket is still swinging. In front of it, two sandals, kicked off in a hurry, one upside down. A strip of light from the door that somebody has just knocked on.
 He owes you money. You knock on his door. | لك عليه مال، فتطرق بابه.
 They say: he is not here. | يقولون: ليس هنا.
-Then his little boy comes out. | ثم يخرج ابنه الصغير.
-He heard you, and he hid. | يقول لك: سمع صوتك فاختبأ.
+Then his young son comes out, and tells you: | ثم يخرج ابن له، ويقول لك:
+he heard your voice, and he hid. | سمع صوتك فاختبأ.
 
 @pic The door is open. The two sandals now stand on the step, side by side, their straps mended with string. On a hook behind them hangs a money bag, flat and empty.
 You call him out. He tells you: | تناديه فيخرج، ويقول لك:
@@ -267,55 +263,56 @@ and God will shade you in His shade. | أظلّه الله في ظلّه.
 
 @pic From far above: the white plain, and that one patch of shade, with room in it.
 He wiped away one line of ink, | محا سطرًا واحدًا من الحبر،
-and bought himself shade. | واشترى لنفسه ظلًّا.
+for a place in that shade. | رجاء مكان في ذلك الظلّ.
 
-=== choice-king | Today you can take revenge | What Would You Do? | choice
-src Qur'an 12:15 to 18: the well, and the wolf they told their father about
-src Qur'an 12:55 and 12:88: he is over the storehouses; they come in need and ask for charity, and do not know him
-src Qur'an 12:89 to 93: do you know what you did to Joseph; no blame on you today; bring me your whole family
-cover They do not recognise you
-cap They threw him away when he was a boy.
-cap Now they stand in front of him, hungry, and they have no idea who he is.
-cap Who would you not let in?
+=== choice-king | He says your brother's name | What Would You Do? | choice
+src Qur'an 12:10 and 12:15 to 18: throw him to the bottom of the well; the wolf they told their father about
+src Qur'an 12:88 to 89: hardship has touched us and our family; give us full measure, and be charitable to us; do you know what you did to Joseph
+src Qur'an 12:90 to 93: I am Joseph; God has preferred you over us, and we were wrong; no blame on you today; bring me your whole family
+flag You stand here where Joseph's brothers stood, never where Joseph stood. A few early scholars thought these brothers became prophets later in life; Ibn Kathir says there is no proof of it.
+cover He knows what you did
+cap You threw your own brother into a well.
+cap Years later you are hungry, and you beg a stranger for grain.
+cap Then the stranger says your brother's name.
+cap Who are you still hiding from?
 tags Islam Quran Joseph Forgiveness Family
 page /prophets
-@pic Ink comic, one spot colour: wheat gold. From the bottom of a well, looking up: a small circle of white sky, and the black edges of several heads bending over it. A rope is pulled up and disappears.
-When you were a boy, your brothers put you in a well. | حين كنت صبيًّا، ألقاك إخوتك في بئر.
-They told your father a wolf had eaten you. | وقالوا لأبيك إن الذئب أكلك.
+@pic Ink comic, one spot colour: wheat gold. Seen through your own eyes: the black mouth of a well among dry stones, a cut end of rope on its edge, and beside it a boy's shirt with a dark stain.
+You and your brothers threw a boy into a well. | ألقيتَ أنت وإخوتك صبيًّا في بئر.
+He was your own brother. | كان أخاكم.
+You told your father: a wolf ate him. | وقلتم لأبيكم: أكله الذئب.
 
-@pic The white circle of sky becomes the round mouth of a granary, seen from above, full to the edge with gold wheat. Long lines of empty sacks wait outside in the dust.
-Now the grain of a whole country is in your hands. | والآن، خزائن بلد كامل بين يديك.
-And your brothers are standing in front of you. | وإخوتك واقفون أمامك.
-They are hungry. They ask you for charity. | مسّهم الضرّ، ويسألونك الصدقة.
-They have no idea who you are. | ولا يعرفون من أنت.
+@pic The round black well becomes the round mouth of a granary seen from above, full to the edge with gold wheat. Outside it, in the dust, a few empty sacks with patched corners: yours.
+Years later, your family is hungry. | وبعد سنين، مسّ أهلَكم الضرُّ.
+You beg the man who guards the grain: help us. | فتقولون لصاحب الخزائن: تصدّق علينا.
+And he asks: do you know what you did to Joseph? | فيسألكم: هل علمتم ما فعلتم بيوسف؟
 
-@pic A pair of scales, the pan on one side piled with gold wheat, the other holding one small coil of old rope. A ring counts three seconds.
+@pic The page splits in two: above, the open gate and the road, with the word RUN. Below, your empty sack on the bare floor, with the word STAY. A ring counts three seconds.
 What would you do? | ماذا كنت ستفعل؟
 @pause 3
 
-@pic Several empty sacks fall to the floor at the same moment, one after another, as if every hand had opened.
-One man asked: do you know what you did to Joseph? | سأل رجل: هل علمتم ما فعلتم بيوسف؟
-They stared. Are you Joseph? | قالوا: أئنك لأنت يوسف؟
-I am Joseph. | قال: أنا يوسف.
+@pic The empty sacks fall to the floor one after another, as if every hand had opened. Small label: the brothers of Joseph.
+Is it you? Are you Joseph? they asked. | قالوا: «أئنك لأنت يوسف؟»
+I am Joseph. | قال: «أنا يوسف».
+God chose you over us, they said. We were wrong. | قالوا: «تالله لقد آثرك الله علينا وإن كنا لخاطئين».
 
 @pic The page goes white. The verse is written slowly in black. Under its last word, gold grain begins to run.
+All the grain was in his hands. So was the answer. | كانت الخزائن كلها بيده، وكان الجواب بيده.
 @verse 12:92
+No blame on you today. May God forgive you. | لا لوم عليكم اليوم، يغفر الله لكم.
 
-@pic Full sacks on a line of donkeys leaving through the city gate. In the last saddle, nothing but a folded shirt.
-No blame on you today, he said. God will forgive you. | لا لوم عليكم اليوم، يغفر الله لكم.
-Then: bring me your family. All of them. | ثم قال: وأتوني بأهلكم أجمعين.
-
-@pic The well again, from above, long ago dry. A single gold ear of wheat grows out of a crack in its edge.
-It was the one day he could take it all back. | كان اليوم الذي يستطيع فيه أن ينتقم.
-He used it to let them go. | فجعله يوم العفو.
+@pic Full sacks on a line of donkeys leaving through the city gate. In the last saddle there is no sack, only a folded shirt.
+Then he said: bring me your family. All of them. | ثم قال: «وأتوني بأهلكم أجمعين».
+They had asked for a measure of grain. | كانوا قد طلبوا كيلًا من الطعام،
+They found their brother. | فوجدوا أخاهم.
 
 === choice-truth | Tell the truth and lose everything | What Would You Do? | choice
-src Sahih al-Bukhari 4418: Ka'b ibn Malik tells it himself: he stayed behind, over eighty men gave excuses, he told the truth; fifty nights without a word; the shout from the mountain; the best day since your mother bore you
+src Sahih al-Bukhari 4418: Ka'b ibn Malik tells it himself: he stayed behind, over eighty men gave excuses, he told the truth; the Prophet told people not to speak to him and two others who had told the truth; fifty nights without a word; the shout from the mountain; the best day since your mother bore you
 src Qur'an 9:118 to 119: the three who were left behind are forgiven; be with those who are true
 src Qur'an 9:95 to 96: about those who came with oaths and excuses
 cover Eighty excuses. One truth.
-cap Eighty men gave an excuse, and went home.
-cap He told the truth, and nobody spoke to him for fifty days.
+cap More than eighty men gave an excuse, and went home.
+cap He told the truth, and people stopped speaking to him for fifty days.
 cap What did the truth cost you?
 tags Islam Honesty Truth Repentance Prophet
 page /companions
@@ -325,7 +322,7 @@ You stayed home, with no reason. | وبقيتَ أنت بلا عذر.
 
 @pic From behind the row: eighty sandals walk in one line out of an open door, lighter than they came in. One pair still stands in front of the threshold.
 Now the Prophet, peace be upon him, is back. | والآن عاد النبي ﷺ.
-Eighty men go in with excuses. He accepts them. | يدخل ثمانون رجلًا بأعذارهم، فيقبلها منهم.
+More than eighty men bring him excuses. He accepts them. | يأتيه بضعة وثمانون رجلًا بأعذارهم، فيقبلها منهم.
 Your turn. And you are good with words. | والآن دورك، وأنت بارع في الكلام.
 What would you do? | ماذا كنت ستفعل؟
 @pause 3
@@ -336,7 +333,7 @@ This one told the truth, said the Prophet. | فقال النبي ﷺ: أما ه�
 Wait, until God decides. | فقم حتى يقضي الله فيك.
 
 @pic A street from above. Fifty small strokes of ink appear on a wall, day after day. In every door along the street, the bolt is closed.
-For fifty nights nobody spoke to him. | خمسين ليلة لا يكلّمه أحد.
+For fifty nights, his own city did not speak to him. | خمسين ليلة، لا يكلّمه أهل مدينته.
 Then, one dawn, a voice from a mountain: | ثم، ذات فجر، صوت من فوق جبل:
 good news! | أبشر!
 God had forgiven him. | لقد تاب الله عليه.
@@ -402,7 +399,7 @@ Now someone you love asks you: | والآن يسألك من تحبّه:
 what do you know about her? | ماذا تعرفين عنها؟
 
 @pic The last thread hangs loose in front of your own window, one hand's width from being tied. A ring counts three seconds.
-One word from you, and she is finished. | كلمة واحدة منك، وتنتهي.
+One word from you, and she is finished. | كلمة واحدة منك، وينتهي أمرها.
 What would you do? | ماذا كنت ستفعلين؟
 @pause 3
 
@@ -414,7 +411,7 @@ I know nothing about her but good. | ما علمتُ إلا خيرًا.
 @pic The web tears from that gap outwards, thread after thread. The verse is written in the empty night above the roofs.
 Then God answered the whisperers. It was a lie. | ثم أنزل الله براءتها، وكان كلامهم إفكًا.
 @verse 24:12
-When you heard it, why did you not think well of each other? | لماذا لم تظنّوا بأنفسكم خيرًا حين سمعتموه؟
+When you heard it, why did you not think well of each other? | هلّا ظننتم بأنفسكم خيرًا حين سمعتموه؟
 
 @pic Two lit windows side by side in the same small courtyard. The violet has gone from the street. Small label: Aishah.
 Both women were wives of the Prophet, peace be upon him. | كانت المرأتان من زوجات النبي ﷺ.
@@ -430,7 +427,7 @@ cap Then the Prophet told everyone what each of them got from God.
 cap Which one are you, most Fridays?
 tags Islam Mosque Prophet Shy Belonging
 page /masjid
-@pic Ink comic, one spot colour: teal. From above, a full circle of sandals and cushions on a mat, packed edge to edge. At the bottom of the page, outside it, one pair of sandals: yours.
+@pic Ink comic, one spot colour: teal. From above, a full circle of sandals and cushions on a mat, packed edge to edge; no place is marked out from the others, and nothing stands in the middle. At the bottom of the page, outside it, one pair of sandals: yours.
 You are late. | لقد تأخّرت.
 The Prophet, peace be upon him, is already speaking. | والنبي ﷺ يتكلّم.
 People sit close around him. It looks full. | والناس حوله متلاصقون، ويبدو أن لا مكان.
@@ -487,8 +484,8 @@ I am not. Take them. | قال: ما أستهزئ بك، ولكنها لك.
 He took them all, and left nothing. | فأخذها كلها، ولم يترك منها شيئًا.
 
 @pic Black. Rain outside. A great rock has closed the mouth of a cave, with one hair of light at its edge.
-Later that man was trapped in a cave, behind a rock. | ثم كان ذلك الرجل يومًا في غار، سدّت بابَه صخرة.
-He asked God to save him, and spoke of that day. | فدعا ربّه بما فعل ذلك اليوم.
+Later, a rock trapped him and two others in a cave. | وذات يوم سدّت صخرة باب غار عليه وعلى اثنين معه.
+He prayed: if I did that for You, let us out. | فدعا: إن كنت فعلت ذلك ابتغاء وجهك فافرج عنا.
 
 @pic The rock rolls. Light, and a green hillside outside, with the prints of a herd in the wet grass.
 The rock moved. | فانفرجت الصخرة.
@@ -509,7 +506,7 @@ There were two mothers. Now there is one baby. | كانتا أمَّين، وب�
 The other woman says he is hers. | تقول المرأة الأخرى: هو ابني.
 You know that he is yours. | وأنت تعلمين أنه ابنك.
 
-@pic The rose blanket lies on a stone table between two pairs of empty sandals. A blade is laid down beside it, flat, its handle towards us.
+@pic The rose blanket lies on a stone table between two pairs of empty sandals. Beside it lies a knife, flat, its handle towards us; nobody holds it.
 One judge has already believed her. | قاضٍ قد حكم لها به.
 A second judge listens to you both, and says: | ثم يسمعكما قاضٍ آخر، فيقول:
 bring me a knife. I will cut him in two. | ائتوني بالسكّين، أشقّه بينكما.
@@ -522,14 +519,12 @@ God have mercy on you. He is her child. | يرحمك الله، هو ابنها.
 She gave him away, to keep him alive. | تنازلت عنه ليبقى حيًّا.
 
 @pic The knife is gone from the table. The blanket comes back across the stone, to the hands that had pushed it away, and they close on it.
-And the judge gave him to her. | فقضى القاضي به لها.
-He never needed the knife. | لم يكن بحاجة إلى السكّين.
-He needed to hear who would let go. | كان يريد أن يسمع من التي ستتركه.
+And the judge gave him to her. | فقضى به القاضي لها.
 
 @pic One cradle, upright, rocking slowly, the rose blanket in it. Outside, the wood is only trees.
 The judge was Solomon. | كان القاضي سليمان عليه السلام.
-Sometimes the one who lets go | أحيانًا، من يترك
-is the one who loves the most. | هو من يحبّ أكثر.
+He never used the knife. | ولم يستعمل السكّين قطّ.
+He only needed to hear who would let go. | كان يكفيه أن يسمع من التي ستترك.
 
 === choice-sadaqah | The one you feed spreads a lie about your child | What Would You Do? | choice
 src Sahih al-Bukhari 4750: Abu Bakr paid for Mistah, a relative and a poor man; he swore to stop after the lie about Aishah; then the verse; yes, by God, I want God to forgive me; he paid again and swore never to stop
@@ -564,5 +559,5 @@ He paid him again, and made a new promise: | فعاد ينفق عليه، وأق
 I will never stop. | والله لا أنزعها منه أبدًا.
 
 @pic Night. The shelf of bowls again, and on the poor man's step outside, the full one, copper in the lamplight of the street.
-The father was the Prophet's closest friend. | كان ذلك الأب أقرب أصحاب النبي ﷺ إليه.
-And the question was not only for him. | ولم يكن السؤال له وحده.
+His daughter was the wife of the Prophet, peace be upon him. | وكانت ابنته زوجة النبي ﷺ.
+But the question was not only for him. | لكنّ السؤال لم يكن له وحده.

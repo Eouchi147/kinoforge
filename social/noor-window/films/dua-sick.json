@@ -1,0 +1,136 @@
+{
+ "total": 21.37,
+ "seed": 21,
+ "melt": 11.94,
+ "end": 17.97,
+ "rows": [
+  {
+   "y": 532,
+   "size": 217,
+   "weight": 558,
+   "words": [
+    [
+     "لاَ",
+     3.65,
+     4.02
+    ],
+    [
+     "بَأْسَ",
+     4.05,
+     4.53
+    ]
+   ]
+  },
+  {
+   "y": 826,
+   "size": 217,
+   "weight": 558,
+   "words": [
+    [
+     "طَهُورٌ",
+     4.71,
+     5.29
+    ]
+   ]
+  },
+  {
+   "y": 1163,
+   "size": 169,
+   "weight": 699,
+   "words": [
+    [
+     "إِنْ",
+     5.53,
+     5.9
+    ],
+    [
+     "شَاءَ",
+     5.93,
+     6.41
+    ],
+    [
+     "اللَّهُ",
+     6.44,
+     7.02
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   3.24,
+   "Next to someone's|hospital bed.",
+   "",
+   1388,
+   58
+  ],
+  [
+   7.42,
+   11.79,
+   "No harm. It washes you clean,|if God wills.",
+   "Sahih al-Bukhari 5656",
+   1388,
+   58
+  ],
+  [
+   12.84,
+   17.77,
+   "He said it when he visited|someone who was ill.",
+   "Sahih al-Bukhari 5656",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-sick__weston",
+   "start": 0,
+   "stop": 0.76,
+   "at": 3.49,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-sick__weston",
+   "start": 0.76,
+   "stop": 1.22,
+   "at": 4.65,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-sick__weston",
+   "start": 1.22,
+   "stop": 2.43,
+   "at": 5.47,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/hospital_room_2_8k.hdr",
+  "fov": 42,
+  "yaw": 331.0,
+  "pitch": -14.0,
+  "exposure": 0.13,
+  "bokeh": 14
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1293,
+ "shade": 0.4
+}

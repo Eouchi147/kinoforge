@@ -1,0 +1,146 @@
+{
+ "total": 24.08,
+ "seed": 39,
+ "melt": 14.64,
+ "end": 20.68,
+ "rows": [
+  {
+   "y": 454,
+   "size": 124,
+   "weight": 760,
+   "words": [
+    [
+     "يَا",
+     4.47,
+     4.84
+    ],
+    [
+     "مُقَلِّبَ",
+     4.87,
+     5.45
+    ],
+    [
+     "الْقُلُوبِ",
+     5.48,
+     6.27
+    ]
+   ]
+  },
+  {
+   "y": 774,
+   "size": 159,
+   "weight": 739,
+   "words": [
+    [
+     "ثَبِّتْ",
+     6.45,
+     6.93
+    ],
+    [
+     "قَلْبِي",
+     6.96,
+     7.54
+    ]
+   ]
+  },
+  {
+   "y": 1103,
+   "size": 159,
+   "weight": 739,
+   "words": [
+    [
+     "عَلَى",
+     7.72,
+     8.19
+    ],
+    [
+     "دِينِكَ",
+     8.22,
+     8.8
+    ]
+   ]
+  }
+ ],
+ "say": [
+  [
+   0.4,
+   4.06,
+   "When your faith|goes up and down.",
+   "",
+   1388,
+   58
+  ],
+  [
+   9.2,
+   14.49,
+   "You who turn the hearts,|keep my heart firm|in Your religion.",
+   "Jami at-Tirmidhi 2140",
+   1323,
+   56
+  ],
+  [
+   15.54,
+   20.48,
+   "He said it so often|that they asked him why.",
+   "Jami at-Tirmidhi 2140",
+   1388,
+   58
+  ]
+ ],
+ "voice": [
+  {
+   "take": "dua-heart__weston",
+   "start": 0,
+   "stop": 1.47,
+   "at": 4.31,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-heart__weston",
+   "start": 1.47,
+   "stop": 2.3,
+   "at": 6.39,
+   "tempo": 0.88,
+   "estimated": true
+  },
+  {
+   "take": "dua-heart__weston",
+   "start": 2.3,
+   "stop": 3.23,
+   "at": 7.66,
+   "tempo": 0.88,
+   "estimated": true
+  }
+ ],
+ "estimated": true,
+ "rain": 0,
+ "dew": 0.45,
+ "breath": 0.2,
+ "place": {
+  "hdr": "/tmp/hd8/viale_giuseppe_garibaldi_8k.hdr",
+  "fov": 42,
+  "yaw": 182.0,
+  "pitch": 4.0,
+  "exposure": 0.035,
+  "tint": [
+   0.96,
+   1,
+   1.1
+  ],
+  "bokeh": 22
+ },
+ "room": [
+  0.05,
+  0.055,
+  0.062
+ ],
+ "fog": 1.1,
+ "read": 0.1,
+ "refog": 0.1,
+ "dusk": 0.62,
+ "drips": 9,
+ "loose": 5,
+ "dry": 1233,
+ "shade": 0.35
+}
