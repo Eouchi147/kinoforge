@@ -224,3 +224,22 @@ def coils(e, x, r, L, w=34, lit=1., part='front'):  # turns of thick rope round 
 def ropeknot(e, x, y, k=1., lit=1., end=150):  # the knot, and its loose end; k: how tight
     P = curve([(x + 20, y + 20), (x + 60, y + 70), (x + 30, y + end * .7), (x + 56, y + end), (x + 40, y + end + 30)], 40, False); e.line([(a + 7, b + 6) for a, b in P], 30, 90); e.line(P, 30); n = np.array(P); e.fill(np.vstack([n + (-11, 0), (n + (11, 0))[::-1]]), .84 * lit, lambda A, B: B * .9 + A * 1.5, edge=0)
     for S_ in ([(-104, 12), (-64, -22), (-10, -26), (34, 4), (30, 44), (-12, 52), (-48, 30), (-44, -4), (4, -44), (60, -46), (108, -14)], [(-100, 52), (-50, 62), (0, 30), (40, -14), (84, 24), (110, 34)]): n = np.array(curve([(x + a * .8, y + b * .8 + 8) for a, b in S_], 70, False)); t = np.gradient(n, axis=0); t = np.column_stack([-t[:, 1], t[:, 0]]) / np.maximum(1e-6, np.hypot(t[:, 0], t[:, 1]))[:, None] * 13; [e.fill(np.vstack([n[i:j] + t[i:j], (n[i:j] - t[i:j])[::-1]]), .94 * lit, lambda A, B: B * .9 + A * 1.5, edge=0) or [e.line(n[i:j] + o * t[i:j], 5) for o in (-1, 1)] for i, j in ((0, 25), (23, 48), (46, 70))]
+def kaabanow(e, V, x, z, lit=1., y=0.):  # the same house today: black cloth, a plain bright band round it, a bright door above the ground
+    a, b, h_ = 5.6, 5.0, 12.5; F_ = lambda P, t_, v, ed=4: quad(e, V, [(X, Z, y + u) for X, Z, u in P], t_, v, ed)
+    F_([(x - a, z, h_), (x + a, z, h_), (x + a, z + 2 * b, h_), (x - a, z + 2 * b, h_)], .90 * lit, lambda X, Y: Y, 4)
+    F_([(x - a, z, 0), (x + a, z, 0), (x + a, z, h_), (x - a, z, h_)], .13 * lit, lambda X, Y: X, 4); F_([(x - a, z - .02, 8.4), (x + a, z - .02, 8.4), (x + a, z - .02, 9.4), (x - a, z - .02, 9.4)], .86 * lit, lambda X, Y: X * .5 + Y, 3)
+    F_([(x - a - .2, z - .25, 0), (x + a + .2, z - .25, 0), (x + a + .2, z - .1, .7), (x - a - .2, z - .1, .7)], .88 * lit, lambda X, Y: Y, 3); F_([(x + 2.0, z - .02, 2.2), (x + 3.9, z - .02, 2.2), (x + 3.9, z - .02, 5.3), (x + 2.0, z - .02, 5.3)], .82 * lit, lambda X, Y: X, 4); return e
+def closer(e, g, z, x, y, dx=0., dy=0.):  # a whole picture g, taken closer: z times, the point x, y goes to the middle (dx, dy: beside it); the lines keep their thickness
+    M = np.array([[z, 0, W / 2 - z * x + dx], [0, z, Hh / 2 - z * y + dy]], f32)
+    for a in ('t', 'v', 'o', 'w'): q = getattr(g, a); setattr(e, a, cv2.warpAffine(q, M, (W, Hh), flags=cv2.INTER_NEAREST if a == 'v' else cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE))
+    e.v = (e.v * z).astype(np.float32); return e
+def bigdoor(e, x, y, w, h, a=0., view=None, lit=1.):  # a rich man's double door in a wall, carved with stars; a: how far it stands open; view: what is behind it
+    e.fill([(x - w / 2 - 74, y), (x - w / 2 - 74, y - h - 84), (x + w / 2 + 74, y - h - 84), (x + w / 2 + 74, y)], .74 * lit, lambda X, Y: X, edge=6); e.fill([(x - w / 2 - 40, y), (x - w / 2 - 40, y - h - 48), (x + w / 2 + 40, y - h - 48), (x + w / 2 + 40, y)], .50 * lit, lambda X, Y: Y, edge=4); [e.fill(arc(x + (i - 5) * w / 11.5, y - h - 66, 9, 9, 0, 6.283, 12), .26, edge=3) for i in range(11)]
+    D = [(x - w / 2, y), (x - w / 2, y - h), (x + w / 2, y - h), (x + w / 2, y)]; opening(e, D, view) if view and a > .01 else e.fill(D, .05, edge=4); c = math.cos(1.42 * a); s_ = .10 * math.sin(1.42 * a)
+    for d in (-1, 1):
+        T = lambda p, q: (x + d * w / 2 * (1 - (1 - p) * c), y - h * q - (q - .5) * -2 * h * s_ * (1 - p) * .5)  # p: 0 the middle, 1 the hinge; q: height
+        L = (.46 if d < 0 else .40) * lit * (1 - .25 * a); e.fill([T(1, 0), T(1, 1), T(0, 1), T(0, 0)], L, lambda X, Y: X, edge=6)
+        if c > .12:
+            for j in range(4):
+                q0, q1 = .035 + .24 * j, .235 + .24 * j; e.fill([T(.92, q0), T(.92, q1), T(.08, q1), T(.08, q0)], L * 1.35, lambda X, Y: Y, edge=4); m = ((q0 + q1) / 2); A = np.linspace(0, 6.283, 17); rx = .30; ry = rx * w / 2 / h; e.fill([T(.5 + (rx if i % 2 == 0 else rx * .62) * math.cos(t), m + (ry if i % 2 == 0 else ry * .62) * math.sin(t)) for i, t in enumerate(A[:-1])], L * .62, lambda X, Y: X + Y, edge=4); e.fill([T(.5 + rx * .3 * math.cos(t), m + ry * .3 * math.sin(t)) for t in A], L * 1.7, edge=3)
+            p = T(.10, .47); e.fill(arc(p[0] + d * 6, p[1], 17 * max(.3, c), 24, 0, 6.283, 20), .92 * lit, edge=4); e.fill(arc(p[0] + d * 6, p[1] + 4, 9 * max(.3, c), 14, 0, 6.283, 16), L, edge=3)

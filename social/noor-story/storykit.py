@@ -115,8 +115,10 @@ def steps_(e, P, s=1., n=None, up=False, dk=.30, bare=False):  # footprints alon
 _mer = lambda la: math.degrees(math.log(math.tan(math.pi / 4 + math.radians(la) / 2)))
 @functools.lru_cache(None)
 def _arabia(): q = np.load(H / 'dem/arabia.npz'); return q['h'].astype(np.float32) * 10, q['s'].astype(np.float32), q['b']  # heights, distance to the coast (+ land, - sea), (lon0, mer0, px per degree)
+@functools.lru_cache(None)
+def _arabia2(): h, s, b = _arabia(); return cv2.GaussianBlur(h, (0, 0), .8), cv2.GaussianBlur(s, (0, 0), 1.3), b  # for maps that come very close: no steps along the coast
 def chart(e, lon, lat, k=60., old=.90):  # k: pixels a degree; returns the function that finds a place on the picture
-    h, s, (l0, m0, g) = _arabia(); m = _mer(lat); X, Y = ((lon + (xx - W / 2) / k - l0) * g).astype(np.float32), ((m0 - m + (yy - 760) / k) * g).astype(np.float32); R = lambda a: cv2.remap(a, X, Y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); c = R(s) * k / g; H_ = R(h)
+    h, s, (l0, m0, g) = _arabia2() if k > 170 else _arabia(); m = _mer(lat); X, Y = ((lon + (xx - W / 2) / k - l0) * g).astype(np.float32), ((m0 - m + (yy - 760) / k) * g).astype(np.float32); R = lambda a: cv2.remap(a, X, Y, cv2.INTER_CUBIC if k > 170 else cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); c = R(s) * k / g; H_ = R(h)
     q = max(1., 3 * g / k); lam = (cv2.remap(h, X - 1.2, Y - 1.2, cv2.INTER_LINEAR) - cv2.remap(h, X + 1.2, Y + 1.2, cv2.INTER_LINEAR)) * -1.; ld = c > 0; e.t = np.where(ld, np.clip(old + .06 * NF + np.clip(lam / 900, -.75, .10), .10, 1.02), .80 - .28 * np.exp(c.clip(-400, 0) / 60)).astype(np.float32); e.v = np.where(ld, yy * .8 + xx * .55, np.where(c > -120, -c * 1.05, yy)).astype(np.float32); e.o = np.maximum(e.o, (np.clip(2.6 - np.abs(c), 0, 1) * 255).astype(np.uint8))
     for q, m_ in ((Y > h.shape[0] - 4, 1), (Y < 3, 1), (X > h.shape[1] - 4, 0), (X < 3, 0)):  # the sheet ends where the heights end: a ruled frame and bare paper
         if q.any(): e.t[q] = .97; e.v[q] = yy[q]; e.o[q] = 0; b = np.argwhere(q)[:, 0 if m_ else 1]; z = float(b.min() if b.max() > (Hh if m_ else W) - 3 else b.max()); [e.line([(-9, z + o), (W + 9, z + o)] if m_ else [(z + o, -9), (z + o, Hh + 9)], w_, 220) for o, w_ in ((0, 5), (13 if b.max() > (Hh if m_ else W) - 3 else -13, 2))]
