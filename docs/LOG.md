@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- Noor, The Names and Creations: a Name of Allah no longer stands on a person or under an arm (ghaffar, jabbar), and the hand that throws the ring is gone before the Footstool and the Throne are named (throne); three films drawn again. Free, no cost.
 - Noor: moving things in the sets of The Last Days are now drawn often enough (the omens set told nobody its numbers, so film.py drew only every twelfth picture); nine films planned again on the recorded voice; the farm list grows to 26 shot-plan shorts. Free, no cost.
 - Noor: 27 drawn films sent to the farm (15 The Thread, 10 Show Me How, the pork film with its source line clear of the hands, Kalima al-hamd with the ﷺ after the Prophet). Free, no cost.
 - Noor: 80 more shorts built (32 Kalima, 9 Show Me How, 2 Thread, 22 One Line, 4 Faith or Culture, 7 Real Life, 4 Last Days) with their models; both film lanes (noor-long, noor-3d) now take a list and make its films one after the other, each on the shelf as soon as it is done (called files noor-long-film.yml, noor-3d-film.yml); One Line and nine shot-plan films take their times from the recorded voice; the ﷺ is kept before a colon or a full stop in the Kalima films; the quiz lane tries a stuck part again. Free, no cost.
