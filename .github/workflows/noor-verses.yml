@@ -1,5 +1,5 @@
 # Daily Qur'an verse reels in the new look: the published recitation, the verse, its meaning, a living painting. Free runners only. Lives on its branch only.
-# Push social/noor-films/verses-go.json {"ids": ["verse-10-10"] or "all", "keep": "repo" (small sets, to look at) or "release" (tag noor-verses), "per": 6}.
+# Push social/noor-films/verses-go.json {"ids": ["verse-10-10"] or "all", "keep": "repo" (small sets, to look at) or "release" (tag noor-verses), "per": 6, "again": [ids to draw a second time]}.
 name: noor-verses
 on:
   push:
@@ -19,7 +19,7 @@ jobs:
           if [ "$keep" = release ]; then gh release view noor-verses > /dev/null 2>&1 || gh release create noor-verses --prerelease --target "$GITHUB_SHA" --title "Noor verse reels" --notes "One verse each. Recitation, text and meaning as named on screen."; gh release view noor-verses --json assets --jq '.assets[].name' > have.txt; fi
           python3 - <<'P'
           import json, os
-          G = json.load(open('verses-go.json')); have = set(open('have.txt').read().split()); ids = list(json.load(open('verses.json'))) if G['ids'] == 'all' else G['ids']; ids = [i for i in ids if i + '.mp4' not in have]; n = G.get('per', 6)
+          G = json.load(open('verses-go.json')); have = set(open('have.txt').read().split()); ids = list(json.load(open('verses.json'))) if G['ids'] == 'all' else G['ids']; ids = [i for i in ids if i + '.mp4' not in have or i in G.get('again', [])]; n = G.get('per', 6)
           n = max(n, -(-len(ids) // 250)); open(os.environ['GITHUB_OUTPUT'], 'a').write('g=' + json.dumps([' '.join(ids[k:k + n]) for k in range(0, len(ids), n)]) + '\n'); print(len(ids), 'verses')
           P
   render:

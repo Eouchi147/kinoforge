@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Verse reels: 342 of 473 in release noor-verses, the rest are being drawn; the list verses.json comes after that.
 - Shelf: Dec 25 Jesus (Sam's yes), then one a day to Jan 6, Kaaba on Dec 31. Mac draws film-decree, then road, then badr.
 - Shelf: 13 films listed, Dec 25 to Jan 6. Moon film being drawn again with the word Allah said and written; rain, jinn, throne, ghaffar, taqwa get small redraws.
 - Shelf: seven more films approved by Sam on the films page, going up now for Dec 31 to Jan 6 (one a day after the first six).
