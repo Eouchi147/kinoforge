@@ -11,7 +11,7 @@ FILMS = {
  'kalima-rahma': dict(word='الرحمن الرحيم', draw={(2, 2): 'rainland', (4, 1): 'seed', (7, 1): 'dawn'}, verse=(3, ['وَكَانَ بِٱلْمُؤْمِنِينَ', 'رَحِيمًۭا'], '033043', 13.88, 17.32, 'And ever is He,|to the believers, Merciful.', "Qur'an 33:43")),
  'kalima-salam': dict(word='السلام عليكم', draw={(0, 0): 'shop', (4, 1): 'tea', (8, 1): 'ajar'}, verse=(6, ['سَلَٰمٌۭ قَوْلًۭا', 'مِّن رَّبٍّۢ رَّحِيمٍۢ'], '036058', .24, 6.69, 'Peace: a word|from a merciful Lord.', "Qur'an 36:58")),
  'kalima-subhan': dict(word='سبحان الله', draw={(2, 0): 'swim', (4, 1): 'peaks', (5, 0): 'whale', (7, 1): 'boat'}, verse=(5, ['فَنَادَىٰ فِى ٱلظُّلُمَٰتِ', 'أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ', 'سُبْحَٰنَكَ إِنِّى كُنتُ', 'مِنَ ٱلظَّٰلِمِينَ'], '021087', 13.17, 29.70, 'And he called out within the darknesses:|There is no deity except You;|exalted are You. Indeed, I have been|of the wrongdoers.', "Qur'an 21:87")),
- 'kalima-taqwa': dict(word='التقوى', draw={(2, 1): 'thorns', (5, 1): 'coat', (6, 1): 'pack', (7, 1): 'steps'}, verse=(6, ['وَتَزَوَّدُوا۟', 'فَإِنَّ خَيْرَ ٱلزَّادِ', 'ٱلتَّقْوَىٰ'], '002197', 24.54, 30.17, 'And take provisions, but indeed,|the best provision is fear of Allah.', "Qur'an 2:197")),
+ 'kalima-taqwa': dict(word='التقوى', lower=66, draw={(2, 1): 'thorns', (5, 1): 'coat', (6, 1): 'pack', (7, 1): 'steps'}, verse=(6, ['وَتَزَوَّدُوا۟', 'فَإِنَّ خَيْرَ ٱلزَّادِ', 'ٱلتَّقْوَىٰ'], '002197', 24.54, 30.17, 'And take provisions, but indeed,|the best provision is fear of Allah.', "Qur'an 2:197")),
  'kalima-tawba': dict(word='التوبة', draw={(2, 2): 'home', (4, 0): 'road', (7, 1): 'night'}, verse=(5, ['إِنَّ ٱللَّهَ هُوَ', 'ٱلتَّوَّابُ ٱلرَّحِيمُ'], '009118', 35.32, 40.85, 'Indeed, Allah is the Accepting|of repentance, the Merciful.', "Qur'an 9:118")),
  'kalima-baraka': dict(word='البركة', draw={(0, 1): 'coins', (2, 1): 'camel', (2, 2): 'pool', (4, 1): 'bowl'}, verse=(8, ['وَلَوْ أَنَّ أَهْلَ ٱلْقُرَىٰٓ', 'ءَامَنُوا۟ وَٱتَّقَوْا۟', 'لَفَتَحْنَا عَلَيْهِم بَرَكَٰتٍۢ', 'مِّنَ ٱلسَّمَآءِ وَٱلْأَرْضِ'], '007096', .2, 15.25, 'And if only the people of the cities|had believed and feared Allah,|We would have opened upon them|blessings from the heaven and the earth.', "Qur'an 7:96")),
 }
@@ -66,7 +66,7 @@ def make(film):
             if (i, j) in C['draw']: a = rows[-1]['t']; rows.append(dict(draw=C['draw'][i, j], t=[round(a[0] + .15, 3), round(max(a[1] + .35, a[0] + 1.7), 3)]))
         t += d + .5
         if i == C['verse'][0]:
-            _, tx, sura, c0, c1, en, ref = C['verse']; t += .25; rows.append(dict(verse=tx, size=300 if max(map(len, tx)) < 22 else 250, t=[round(t, 3), round(t + c1 - c0, 3)])); say.append([round(t, 2), round(t + c1 - c0 + .5, 2), en, ref]); quiet.append([round(t - .15, 2), round(t + c1 - c0 + .2, 2)]); rec = (f'hudhaify-{sura}', c0, c1, round(t, 2)); t += c1 - c0 + .8
+            _, tx, sura, c0, c1, en, ref = C['verse']; t += .25; rows.append(dict(verse=tx, size=300 if max(map(len, tx)) < 22 else 250, t=[round(t, 3), round(t + c1 - c0, 3)])); say.append([round(t, 2), round(t + c1 - c0 + .5, 2), en, ref] + ([C['lower']] if 'lower' in C else [])); quiet.append([round(t - .15, 2), round(t + c1 - c0 + .2, 2)]); rec = (f'hudhaify-{sura}', c0, c1, round(t, 2)); t += c1 - c0 + .8
     if C['verse'][0] != len(B) - 1:  # the word comes back at the end
         ws = C['word'].split(); words([[w, round(t + .45 * n, 3), round(t + .45 * n + .8, 3)] for n, w in enumerate(ws)], 1); t += .45 * len(ws) + .5
     for a, b in zip(say, say[1:] + [[t + .4]]):

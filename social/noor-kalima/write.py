@@ -128,10 +128,10 @@ def words(img, t):
     def put(s, y, size, al, wt=600, c='#353914'):
         f = ImageFont.truetype(BR, size); f.set_variation_by_axes([{b'Weight': wt, b'Width': 100}.get(x['name'], min(size, 96)) for x in f.get_variation_axes()]); l = Image.new('L', (W, size * 2)); ImageDraw.Draw(l).text((W / 2, size), s, font=f, fill=255, anchor='mm'); m = np.array(l, np.float32) / 255 * al; q = np.s_[y - size:y + size]; glow = cv2.GaussianBlur(m, (0, 0), 16)[..., None] * 1.0; img[q] = img[q] + (LINEN - img[q]) * np.clip(glow, 0, .8); img[q] = img[q] * (1 - m[..., None]) + hexa(c) * m[..., None]
     for t0, t1, s, *ref in F['say']:
-        al = float(ease((t - t0) / .22) * ease((t1 - t) / .16)); L = s.split('|')
+        al = float(ease((t - t0) / .22) * ease((t1 - t) / .16)); L = s.split('|'); dn = ref[1] if len(ref) > 1 else 0  # a verse whose last line comes down close to the English
         if al > 0:
-            for i, l in enumerate(L): put(l, 1480 + 72 * i + int(14 * (1 - ease((t - t0) / .3))), 54, al)
-            if ref: put(ref[0], 1486 + 72 * len(L), 38, al, 500, '#4C5022')
+            for i, l in enumerate(L): put(l, 1480 + dn + 72 * i + int(14 * (1 - ease((t - t0) / .3))), 54, al)
+            if ref: put(ref[0], 1486 + dn + 72 * len(L), 38, al, 500, '#4C5022')
     return img
 def final(t): return (words(frame(t), t) * 255 + rng.normal(0, 1.1, (Hh, W, 1))).clip(0, 255).astype(np.uint8)
 if __name__ == '__main__':

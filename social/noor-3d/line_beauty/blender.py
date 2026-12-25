@@ -2,7 +2,7 @@
 import os, sys, math
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, '..', 'line')); from things_c import *
-W = when.film(H, 'line-beauty', lead=.7, gap=.45, wait={1: .3, 3: .4, 5: .7}, logo=1310, src=2); DURATION = W.dur
+W = when.film(H, 'line-beauty', lead=.7, gap=.45, wait={1: .3, 3: .4, 5: .7}, top=[2, 3], logo=1310, src=2); DURATION = W.dur
 SETTINGS = {'samples': 56, 'max_bounces': 6, 'look': 'AgX - Medium High Contrast', 'exposure': .72}
 NP, NU = 150, 64; PH = np.linspace(0, 2 * math.pi, NP, endpoint=False)  # angle round the shoe: 0 the toe (it looks at us, along -y), pi the heel
 OUT_ = W.b(1) + .15; LAMP = np.array((-.155, .10, .435))
@@ -90,7 +90,7 @@ def build(bpy, ctx):
     sh = K.mat('shade', '#23392f', .3, Coat_Weight=.5); wh = K.mat('shadei', '#5d5648', .5); K.lathe('shade', [(.020, .060), (.030, .054), (.060, .036), (.110, .004), (.128, -.012), (.131, -.013)], sh, 120, loc=tuple(LAMP)); K.lathe('shadei', [(.019, .058), (.029, .052), (.059, .034), (.109, .002), (.129, -.014)], wh, 120, loc=tuple(LAMP)); K.lathe('cap', [(0, .085), (.014, .083), (.020, .074), (.021, .058)], sh, 60, loc=tuple(LAMP)); tube(K, 'cord', [(LAMP[0], LAMP[1], LAMP[2] + z) for z in (.08, .5, 1.6)], .0028, K.mat('cord', '#15110f', .8), 10)
     K.point(tuple(LAMP - (0, 0, .012)), 5.4, '#ffd4a0', .022); K.area((.9, -.9, .9), (0, 0, .05), .8, 7.5, '#8fa6d0'); K.area((-.2, .3, 1.4), (0, .95, .3), .5, 3., '#ffc890'); bl = cotton(K); v = cloth(0)[0]; o = K.grid('cloth', v[..., 0], v[..., 1], v[..., 2], bl); q = o.modifiers.new('s', 'SOLIDIFY'); q.thickness = .0022; S['cl'] = o; o.data.attributes.new('w', 'FLOAT', 'POINT').data.foreach_set('value', np.repeat(np.linspace(0, 1, NC), NS).astype(np.float32))
     g = np.random.default_rng(4); S['pf'] = (g.uniform(0, OUT_, 420), g.normal(0, 1, (420, 3)), g.uniform(.5, 1.4, 420)); dm = K.mat('puff', '#cbb594', .95); d0 = K.lathe('d', [(0, -1), (.8, -.6), (1, 0), (.8, .6), (0, 1)], dm, 6); d0.hide_render = True; S['pd'] = [K.add('dust', d0.data) for _ in range(420)]; S['motes'] = motes(K, ((-.35, -.3, .02), (.3, .3, .5)), 60, .0004); S['cam'] = K.cam(60, 2.8); return S
-CAM = [(0, (.13, -.60, .40), (.062, -.08, .000), 62, 2.8), (W.b(1), (.10, -.58, .37), (.062, -.09, .000), 60, 2.8), (W.a(3) + .4, (.07, -.52, .25), (.072, -.12, .020), 62, 2.8), (W.b(3), (.045, -.52, .19), (.065, -.12, .018), 60, 2.8), (W.a(5) + .2, (-.02, -.74, .080), (-.048, 0, .034), 46, 4.), (W.end, (-.05, -.75, .062), (-.060, 0, .034), 46, 4.), (W.dur, (-.055, -.76, .062), (-.060, 0, .034), 46, 4.)]; SHIFT = -.24
+CAM = [(0, (.13, -.60, .40), (.062, -.08, .000), 62, 2.8), (W.b(1), (.10, -.58, .37), (.062, -.09, .000), 60, 2.8), (W.a(3) + .4, (.07, -.52, .25), (.072, -.12, .020), 62, 2.8), (W.b(3), (.045, -.52, .19), (.065, -.12, .018), 60, 2.8), (W.a(5) + .2, (-.02, -.74, .080), (-.048, 0, .034), 46, 4.), (W.end, (-.05, -.75, .062), (-.060, 0, .034), 46, 4.), (W.dur, (-.055, -.76, .062), (-.060, 0, .034), 46, 4.)]; SHIFT = lambda t: mix(-.24, .17, ease(W.b(1) - .2, W.b(1) + 1.5, t) * (1 - ease(W.b(3) - .1, W.a(4) + 1.0, t)))  # while the words speak of God and His Prophet they stand above, never under the shoes
 def frame(bpy, ctx, S, i, t):
     K = S['K']; V, pull = cloth(t); setv(S['cl'].data, V); S['cl'].hide_render = t > OUT_ + 1.2
     for k in 'RL': o, P = S[k]; o.data.attributes['dust'].data.foreach_set('value', (wiped(t, U_) if k == 'R' else np.clip(1. + .2 * (noise(U_[..., 0] * 60 + 40, U_[..., 1] * 60 + 40, 7, 4) - .5), 0, 1)).reshape(-1).astype(np.float32)); o.data.update()
@@ -98,4 +98,4 @@ def frame(bpy, ctx, S, i, t):
     for q, (o, u) in enumerate(zip(S['pd'], a)):
         o.hide_render = not 0 < u < 2.2
         if not o.hide_render: e = 1 - math.exp(-2.2 * u); s = 1 if q % 2 else -1; o.location = (AT[0] + s * (.040 + .11 * e * abs(v[q, 0])), -.10 + .035 * v[q, 1] + .03 * e * v[q, 2], .035 + .05 * e * abs(v[q, 2]) - .018 * u * u); o.scale = (z[q] * .00042 * (1 - u / 2.4),) * 3
-    S['motes'](t); shoot(S, CAM, t, SHIFT, focus=mix(np.array((.075, -.125, .045)), np.array((-.01, -.08, .04)), ease(W.b(3), W.a(5), t)))
+    S['motes'](t); shoot(S, CAM, t, SHIFT(t), focus=mix(np.array((.075, -.125, .045)), np.array((-.01, -.08, .04)), ease(W.b(3), W.a(5), t)))

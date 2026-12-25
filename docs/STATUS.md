@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Shelf: 13 films listed, Dec 25 to Jan 6. Moon film being drawn again with the word Allah said and written; rain, jinn, throne, ghaffar, taqwa get small redraws.
 - Shelf: seven more films approved by Sam on the films page, going up now for Dec 31 to Jan 6 (one a day after the first six).
 - 25 Dec: trailer (43 s) and 27 corrected shots of The Cave are being filmed; Badr and the Eid film are timed to the real voice. English under every verse = Sahih International.
 - The Cave: 26 shots being filmed again on the farm, then joined.
