@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- NOOR Creations of Allah: 24 of 32 new films drawn, waiting for voices.
 - Creations of Allah: 11 of 32 new films drawn, waiting for voices; the live list holds 73 films (Dec 25 to Mar 8, plus May 5).
 - NOOR The Names: 32 films drawn, waiting for voices (deeper F plus one Arabic line per Name).
 - Say It Right: all 24 films drawn with the kit (noor-creations/sayit.js), waiting for voices; after recording run sayit.py <film>, look at a few stills, then send them to noor-draw.
