@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- **Noor, The Story: the last five engraved films drawn (three, treasure, trench, wind, zakariya).** All 37 are drawn: 5 are on the farm, 32 wait for the deeper voice (then sheet, farm, sound). New pieces: carved and plain doors, walls of rough stone, a storm cloud of moving threads, a gale, a lamp whose flame bends, a pot that cooks.
 - **Noor, The Story: six more engraved films drawn (shecamel, shoes, stars, stone, sweeper, taif).** 32 of the 37 are drawn now (5 on the farm, 27 wait for the deeper voice). New pieces: today's Ka'bah in black cloth (`kaabanow`), letters with cord and seal, spears that fall like a wave, a smoother coast on close maps.
 - --help
 - **25 Dec 20:08 UTC, Noor, The Story:** seven more engraved films drawn and looked at: king, log, ninety, pot, prisoner, queen, salman (24 of 37 with the five on the farm). New shared pieces: trunk, coils, ropeknot, cord (storyplaces.py), goldjar, spade, lying cat, hoopoe, palm leaf, black stone, paper sheet, gift box (storyprops.py); a map now ends in a ruled frame where the heights end. Cost 0.
