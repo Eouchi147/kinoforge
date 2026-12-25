@@ -1,0 +1,244 @@
+{
+ "end": 87.06,
+ "cuts": [
+  4.83,
+  27.85,
+  44.6,
+  52.0,
+  57.38,
+  62.38,
+  72.55,
+  78.66,
+  83.01
+ ],
+ "on": {
+  "die": 1.19,
+  "everyone": 1.89,
+  "night": 3.53,
+  "short": 5.08,
+  "wake": 6.38,
+  "death": 7.96,
+  "door": 8.58,
+  "wall": 9.28,
+  "verse": 10.55,
+  "prophet": 28.48,
+  "follow": 30.44,
+  "family": 33.38,
+  "money": 34.36,
+  "did": 35.2,
+  "two": 37.3,
+  "fhome": 38.66,
+  "mhome": 40.14,
+  "stays": 41.76,
+  "did2": 43.04,
+  "three": 45.51,
+  "lord": 46.87,
+  "religion": 48.03,
+  "man": 49.39,
+  "learn": 52.63,
+  "exam": 53.99,
+  "answer": 55.01,
+  "lived": 55.79,
+  "surprise": 58.49,
+  "account": 59.87,
+  "close": 60.51,
+  "keep": 62.63,
+  "paying": 63.71,
+  "gift": 66.15,
+  "well": 67.79,
+  "useful": 68.03,
+  "taught": 69.33,
+  "child": 70.41,
+  "prays": 70.91,
+  "asleep": 73.56,
+  "someone": 74.9,
+  "drink": 76.76,
+  "still": 78.91,
+  "nothere": 80.13,
+  "start": 81.31,
+  "today": 81.73,
+  "end": 83.36
+ },
+ "quiet": [
+  [
+   10.55,
+   27.05
+  ]
+ ],
+ "say": [
+  [
+   0.1,
+   1.81,
+   "ماذا يحدث حين نموت؟",
+   "What happens when we die?"
+  ],
+  [
+   1.84,
+   4.55,
+   "الجميع يسأل. غالبًا في الليل.",
+   "Everyone asks. Usually at night."
+  ],
+  [
+   5.03,
+   7.16,
+   "الجواب القصير: تستيقظ.",
+   "Short answer: you wake up."
+  ],
+  [
+   7.19,
+   10.57,
+   "فالموت عندنا باب، لا جدار.",
+   "For us, death is a door, not a wall."
+  ],
+  [
+   28.05,
+   30.36,
+   "قال النبي ﷺ:",
+   "The Prophet, peace be upon him, said:"
+  ],
+  [
+   30.39,
+   33.16,
+   "يتبع الميّت ثلاثة.",
+   "three things follow you to your grave."
+  ],
+  [
+   33.19,
+   36.54,
+   "أهله، وماله، وعمله.",
+   "Your family. Your money. And what you did."
+  ],
+  [
+   36.57,
+   38.58,
+   "فيرجع اثنان.",
+   "Then two of them go home."
+  ],
+  [
+   38.61,
+   40.0,
+   "يرجع أهله.",
+   "Your family goes home."
+  ],
+  [
+   40.03,
+   41.36,
+   "ويرجع ماله.",
+   "Your money goes home."
+  ],
+  [
+   41.39,
+   42.96,
+   "ويبقى معه واحد.",
+   "And one stays with you."
+  ],
+  [
+   42.99,
+   44.32,
+   "عمله.",
+   "What you did."
+  ],
+  [
+   44.8,
+   46.79,
+   "ثم تأتي ثلاثة أسئلة.",
+   "Then come three questions."
+  ],
+  [
+   46.82,
+   47.95,
+   "من ربّك؟",
+   "Who is your Lord?"
+  ],
+  [
+   47.98,
+   49.31,
+   "ما دينك؟",
+   "What is your religion?"
+  ],
+  [
+   49.34,
+   51.72,
+   "ما هذا الرجل الذي بُعث فيكم؟",
+   "Who is this man that was sent to you?"
+  ],
+  [
+   52.2,
+   54.77,
+   "لا يمكنك أن تحفظ الأجوبة كما للامتحان.",
+   "You cannot learn the answers for an exam."
+  ],
+  [
+   54.8,
+   57.1,
+   "بل تجيب بما عشت عليه.",
+   "You answer with the way you lived."
+  ],
+  [
+   57.58,
+   59.61,
+   "والآن، المفاجأة.",
+   "And now, the surprise."
+  ],
+  [
+   59.64,
+   62.1,
+   "حسابك لا يُغلق.",
+   "Your account does not close."
+  ],
+  [
+   62.58,
+   65.47,
+   "ثلاثة أشياء تستمرّ لك بعد رحيلك.",
+   "Three things keep paying you, even after you are gone."
+  ],
+  [
+   65.5,
+   67.95,
+   "صدقة جارية، كبئر ماء.",
+   "A gift that keeps giving, like a well."
+  ],
+  [
+   67.98,
+   69.51,
+   "أو علم يُنتفع به.",
+   "Something useful that you taught."
+  ],
+  [
+   69.54,
+   72.27,
+   "أو ولد صالح يدعو لك.",
+   "And a child who prays for you."
+  ],
+  [
+   72.75,
+   74.32,
+   "فقد تكون نائمًا تحت الأرض،",
+   "So you can be asleep in the ground,"
+  ],
+  [
+   74.35,
+   78.38,
+   "وشخص ما، في مكان ما، يشرب من بئرك.",
+   "and someone, somewhere, is drinking from your well."
+  ],
+  [
+   78.86,
+   81.23,
+   "فما الذي سيبقى بعدك؟",
+   "What will still be here when you are not?"
+  ],
+  [
+   81.26,
+   82.73,
+   "ابدأه اليوم.",
+   "Start it today."
+  ],
+  [
+   83.51,
+   86.46,
+   "ما السؤال الذي تودّ أن تسأله؟",
+   ""
+  ]
+ ]
+}

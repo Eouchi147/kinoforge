@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- 25 Dec: all 572 scripts approved by Sam. 20 more shorts drawn, sent to the lanes. Voices: about 3,100 lines left, free, about 900 a night.
 - 22 shorts are being drawn on free runners (noor-draw, noor-quiz); the ant film is being joined (noor-3d).
 - 25 Dec (01:15 UTC): the 439 new scripts are with the owner to read and mark; the 30 prayers are being drawn on the runners; 26 shorts have their voices and wait for picture checks, drawing and sound; The Cave's last three pieces are being filmed.
 - 24 Dec (23:25 UTC): all 572 scripts have at least a first version (`social/noor-films/scripts/src/`); the 399 new ones are being read a second time against their sources. All nineteen looks are approved by the owner. The Cave: small picture fixes on the runners, then voice, recitation and background. The Cave is filmed whole (release `noor-videos`, `film-cave.mp4`), its sound comes next. The Mac draws The Night of Decree.

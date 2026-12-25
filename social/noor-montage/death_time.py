@@ -1,0 +1,6 @@
+"""What do Muslims think happens when we die?: writes time-death.json, prints the line for the voice mix. 21:35 (al-Hudhaify, the whole file, 16.49 s) is recited alone after line 1."""
+from ask1_time import Talk2
+k = Talk2('asked-death', [[0], [1], [2, 3], [4], [5], [6], [7], [8], [9]], {1: 16.5}); at = k.at
+k.save(dict(die=at(0, 'die'), everyone=at(0, 'everyone'), night=at(0, 'night'), short=at(1, 'short'), wake=at(1, 'wake'), death=at(1, 'death'), door=at(1, 'door'), wall=at(1, 'not'), verse=k.quiet[1][0], prophet=at(2, 'prophet'), follow=at(2, 'three'), family=at(2, 'family'), money=at(2, 'money'), did=at(2, 'what'), two=at(3, 'two'), fhome=at(3, 'your'), mhome=at(3, 'money'), stays=at(3, 'one'), did2=at(3, 'what'),
+    three=at(4, 'three'), lord=at(4, 'who'), religion=at(4, 'what'), man=at(4, 'what', 'who'), learn=at(5, 'cannot'), exam=at(5, 'exam'), answer=at(5, 'answer'), lived=at(5, 'way'), surprise=at(6, 'surprise') - .3, account=at(6, 'account'), close=at(6, 'not'), keep=at(7, 'three'), paying=at(7, 'paying'), gift=at(7, 'gift'), well=at(7, 'well'), useful=at(7, 'something'), taught=at(7, 'taught'), child=at(7, 'child'), prays=at(7, 'prays'),
+    asleep=at(8, 'asleep'), someone=at(8, 'someone'), drink=at(8, 'drinking'), still=at(9, 'what'), nothere=at(9, 'when'), start=at(9, 'start'), today=at(9, 'today')))

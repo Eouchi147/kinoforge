@@ -17,8 +17,8 @@ jobs:
   frames:
     needs: plan
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    strategy: { max-parallel: 20, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
+    timeout-minutes: 120
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
     steps:
       - uses: actions/checkout@v4
       - run: bash social/noor-films/setup.sh && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null

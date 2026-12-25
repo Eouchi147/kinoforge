@@ -1,0 +1,351 @@
+{
+"film": "days-3",
+"fps": 24,
+"frames": 1536,
+"fade": 10,
+"shots": [
+{
+"line": "He was in the middle",
+"set": "yard",
+"scene": "omens",
+"shot": 0,
+"at": 0.0,
+"pos": 1170,
+"first": 0,
+"frames": 49
+},
+{
+"line": "A man walked in",
+"set": "way",
+"scene": "omens",
+"shot": 1,
+"at": 1.848,
+"pos": 1200,
+"first": 39,
+"frames": 106
+},
+{
+"line": "The Prophet, peace",
+"set": "shoes",
+"scene": "omens",
+"shot": 2,
+"at": 5.840000000000001,
+"pos": 1080,
+"first": 135,
+"frames": 84
+},
+{
+"line": "People thought",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 8.902000000000001,
+"pos": 330,
+"first": 209,
+"frames": 97
+},
+{
+"line": "Then he finished",
+"set": "one",
+"scene": "omens",
+"shot": 3,
+"at": 12.538,
+"pos": 1040,
+"first": 296,
+"frames": 145
+},
+{
+"line": "He did not give",
+"set": "road",
+"scene": "r_land",
+"shot": 7,
+"at": 18.158,
+"pos": 330,
+"first": 431,
+"frames": 48
+},
+{
+"line": "He said: when trust",
+"set": "rope",
+"scene": "b_things",
+"shot": 19,
+"at": 19.733,
+"pos": 1170,
+"first": 469,
+"frames": 108
+},
+{
+"line": "The man asked",
+"set": "keys",
+"scene": "omens",
+"shot": 4,
+"at": 23.831,
+"pos": 330,
+"first": 567,
+"frames": 61
+},
+{
+"line": "When a job",
+"set": "chair",
+"scene": "omens",
+"shot": 5,
+"at": 25.951,
+"pos": 330,
+"first": 618,
+"frames": 110
+},
+{
+"line": "Think about",
+"set": "sky",
+"scene": "above",
+"shot": 2,
+"at": 30.121000000000002,
+"pos": 330,
+"first": 718,
+"frames": 121
+},
+{
+"line": "Just the wrong",
+"set": "chair",
+"scene": "omens",
+"shot": 6,
+"at": 34.732000000000006,
+"pos": 330,
+"first": 829,
+"frames": 94
+},
+{
+"line": "And he said a man",
+"set": "bed",
+"scene": "omens",
+"shot": 11,
+"at": 38.25300000000001,
+"pos": 1190,
+"first": 913,
+"frames": 131
+},
+{
+"line": "Until people say",
+"set": "town",
+"scene": "omens",
+"shot": 7,
+"at": 43.282000000000004,
+"pos": 330,
+"first": 1034,
+"frames": 160
+},
+{
+"line": "So this sign",
+"set": "lock",
+"scene": "omens",
+"shot": 8,
+"at": 49.53500000000001,
+"pos": 330,
+"first": 1184,
+"frames": 74
+},
+{
+"line": "Every time",
+"set": "door",
+"scene": "omens",
+"shot": 9,
+"at": 52.19900000000001,
+"pos": 330,
+"first": 1248,
+"frames": 51
+},
+{
+"line": "trust stays",
+"set": "town",
+"scene": "omens",
+"shot": 10,
+"at": 53.91500000000001,
+"pos": 330,
+"first": 1289,
+"frames": 97
+},
+{
+"line": "But he saw",
+"set": "line",
+"scene": "desert",
+"shot": 3,
+"at": 57.56200000000001,
+"pos": 330,
+"first": 1376,
+"frames": 64
+},
+{
+"line": "Something wrong",
+"set": "clock",
+"scene": "omens",
+"shot": 13,
+"at": 59.786000000000016,
+"pos": 330,
+"first": 1430,
+"frames": 106
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "He was in the middle of speaking.",
+"sub": "كان النبي ﷺ يتحدّث إلى الناس.",
+"at": 0.0,
+"secs": 1.848
+},
+{
+"kind": "line",
+"text": "A man walked in and said: when is the last hour?",
+"sub": "فدخل رجل وقال: متى الساعة؟",
+"at": 1.848,
+"secs": 3.672
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, kept talking.",
+"sub": "فمضى النبي ﷺ في حديثه.",
+"at": 5.84,
+"secs": 3.062
+},
+{
+"kind": "line",
+"text": "People thought: maybe he did not like the question.",
+"sub": "فظنّ بعضهم أنه كره السؤال.",
+"at": 8.902,
+"secs": 3.316
+},
+{
+"kind": "line",
+"text": "Then he finished, and said: where is the one who asked?",
+"sub": "فلما انتهى قال: أين السائل؟",
+"at": 12.538,
+"secs": 3.962
+},
+{
+"kind": "line",
+"text": "Here I am.",
+"sub": "قال: ها أنا.",
+"at": 16.5,
+"secs": 1.338
+},
+{
+"kind": "line",
+"text": "He did not give him a date.",
+"sub": "لم يعطه تاريخًا.",
+"at": 18.158,
+"secs": 1.575
+},
+{
+"kind": "line",
+"text": "He said: when trust is lost, wait for it.",
+"sub": "قال: إذا ضُيّعت الأمانة فانتظر الساعة.",
+"at": 19.733,
+"secs": 3.778
+},
+{
+"kind": "line",
+"text": "The man asked: how is it lost?",
+"sub": "قال: كيف إضاعتها؟",
+"at": 23.831,
+"secs": 2.12
+},
+{
+"kind": "line",
+"text": "When a job is given to people who should not have it.",
+"sub": "قال: إذا وُسّد الأمر إلى غير أهله.",
+"at": 25.951,
+"secs": 3.85
+},
+{
+"kind": "line",
+"text": "Think about how quiet that is.",
+"sub": "تأمّل كم هو هادئ هذا الأمر.",
+"at": 30.121,
+"secs": 2.036
+},
+{
+"kind": "line",
+"text": "No fire in the sky. No earthquake.",
+"sub": "لا نار في السماء، ولا زلزال.",
+"at": 32.157,
+"secs": 2.575
+},
+{
+"kind": "line",
+"text": "Just the wrong person, in the wrong chair.",
+"sub": "مجرّد شخص غير مناسب، في مكان لا يستحقّه.",
+"at": 34.732,
+"secs": 3.201
+},
+{
+"kind": "line",
+"text": "And he said a man will sleep,",
+"sub": "وقال إن الرجل ينام النومة،",
+"at": 38.253,
+"secs": 1.91
+},
+{
+"kind": "line",
+"text": "and trust will be pulled out of his heart while he sleeps.",
+"sub": "فتُقبض الأمانة من قلبه.",
+"at": 40.163,
+"secs": 3.119
+},
+{
+"kind": "line",
+"text": "Until people say:",
+"sub": "حتى يقول الناس:",
+"at": 43.282,
+"secs": 1.465
+},
+{
+"kind": "line",
+"text": "in that family, there is one honest man.",
+"sub": "إن في بني فلان رجلًا أمينًا.",
+"at": 44.747,
+"secs": 3.014
+},
+{
+"kind": "line",
+"text": "Only one.",
+"sub": "واحدًا فقط.",
+"at": 47.761,
+"secs": 1.454
+},
+{
+"kind": "line",
+"text": "So this sign has a door in your own house.",
+"sub": "فلهذه العلامة باب في بيتك أنت.",
+"at": 49.535,
+"secs": 2.664
+},
+{
+"kind": "line",
+"text": "Every time you keep a promise,",
+"sub": "كلما وفيت بوعد،",
+"at": 52.199,
+"secs": 1.716
+},
+{
+"kind": "line",
+"text": "trust stays alive in one more house.",
+"sub": "بقيت الأمانة حيّة في بيت آخر.",
+"at": 53.915,
+"secs": 3.327
+},
+{
+"kind": "line",
+"text": "But he saw something else coming too.",
+"sub": "لكنه رأى أمرًا آخر قادمًا أيضًا.",
+"at": 57.562,
+"secs": 2.224
+},
+{
+"kind": "line",
+"text": "Something wrong with time itself.",
+"sub": "شيئًا يصيب الزمن نفسه.",
+"at": 59.786,
+"secs": 2.731
+}
+]
+}

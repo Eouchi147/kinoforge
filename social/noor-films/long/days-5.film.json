@@ -1,0 +1,446 @@
+{
+"film": "days-5",
+"fps": 24,
+"frames": 1609,
+"fade": 10,
+"shots": [
+{
+"line": "Imagine it is really",
+"set": "torn",
+"scene": "omens",
+"shot": 21,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 131
+},
+{
+"line": "The last hour has",
+"set": "wide",
+"scene": "omens",
+"shot": 22,
+"at": 5.2379999999999995,
+"pos": 330,
+"first": 121,
+"frames": 65
+},
+{
+"line": "And in your hand",
+"set": "palm",
+"scene": "omens",
+"shot": 23,
+"at": 7.545999999999999,
+"pos": 330,
+"first": 176,
+"frames": 132
+},
+{
+"line": "It will never",
+"set": "one",
+"scene": "r_palms",
+"shot": 5,
+"at": 12.633,
+"pos": 330,
+"first": 298,
+"frames": 48
+},
+{
+"line": "Nobody will ever sit",
+"set": "shade",
+"scene": "r_palms",
+"shot": 16,
+"at": 14.229,
+"pos": 330,
+"first": 336,
+"frames": 62
+},
+{
+"line": "Nobody will ever eat",
+"set": "fruit",
+"scene": "b_things",
+"shot": 18,
+"at": 16.363999999999997,
+"pos": 330,
+"first": 388,
+"frames": 77
+},
+{
+"line": "The Prophet, peace",
+"set": "wide",
+"scene": "omens",
+"shot": 31,
+"at": 19.153,
+"pos": 330,
+"first": 455,
+"frames": 118
+},
+{
+"line": "and one of you",
+"set": "palm",
+"scene": "omens",
+"shot": 32,
+"at": 23.68,
+"pos": 330,
+"first": 563,
+"frames": 67
+},
+{
+"line": "and he can plant",
+"set": "hole",
+"scene": "omens",
+"shot": 24,
+"at": 26.024,
+"pos": 330,
+"first": 620,
+"frames": 58
+},
+{
+"line": "then let him",
+"set": "stand",
+"scene": "omens",
+"shot": 25,
+"at": 28.054000000000002,
+"pos": 330,
+"first": 668,
+"frames": 57
+},
+{
+"line": "Read that again",
+"set": "stand",
+"scene": "omens",
+"shot": 33,
+"at": 29.985000000000003,
+"pos": 330,
+"first": 715,
+"frames": 36
+},
+{
+"line": "He did not say: run",
+"set": "steps",
+"scene": "b_caravan",
+"shot": 9,
+"at": 31.1,
+"pos": 330,
+"first": 741,
+"frames": 68
+},
+{
+"line": "He did not say: it is too",
+"set": "glass",
+"scene": "omens",
+"shot": 12,
+"at": 33.507000000000005,
+"pos": 330,
+"first": 799,
+"frames": 71
+},
+{
+"line": "He said: plant",
+"set": "wet",
+"scene": "omens",
+"shot": 26,
+"at": 36.040000000000006,
+"pos": 330,
+"first": 860,
+"frames": 69
+},
+{
+"line": "Because you were",
+"set": "earth",
+"scene": "above",
+"shot": 13,
+"at": 38.51500000000001,
+"pos": 1200,
+"first": 919,
+"frames": 80
+},
+{
+"line": "You were asked",
+"set": "wet",
+"scene": "omens",
+"shot": 34,
+"at": 41.409000000000006,
+"pos": 330,
+"first": 989,
+"frames": 104
+},
+{
+"line": "So if someone",
+"set": "phone",
+"scene": "b_today",
+"shot": 5,
+"at": 45.339000000000006,
+"pos": 1120,
+"first": 1083,
+"frames": 55
+},
+{
+"line": "and it makes you",
+"set": "spade",
+"scene": "omens",
+"shot": 28,
+"at": 47.22800000000001,
+"pos": 330,
+"first": 1128,
+"frames": 53
+},
+{
+"line": "he did not learn",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 48.98700000000001,
+"pos": 330,
+"first": 1171,
+"frames": 74
+},
+{
+"line": "What is in your",
+"set": "table",
+"scene": "b_today",
+"shot": 1,
+"at": 51.68100000000001,
+"pos": 1180,
+"first": 1235,
+"frames": 121
+},
+{
+"line": "Plant it.",
+"set": "morning",
+"scene": "omens",
+"shot": 27,
+"at": 56.27100000000001,
+"pos": 330,
+"first": 1346,
+"frames": 44
+},
+{
+"line": "And you will",
+"set": "roots",
+"scene": "omens",
+"shot": 29,
+"at": 57.70900000000001,
+"pos": 330,
+"first": 1380,
+"frames": 63
+},
+{
+"line": "Because next",
+"set": "valley",
+"scene": "r_land",
+"shot": 10,
+"at": 59.93300000000001,
+"pos": 330,
+"first": 1433,
+"frames": 78
+},
+{
+"line": "He warned",
+"set": "gate",
+"scene": "r_land",
+"shot": 6,
+"at": 62.75900000000001,
+"pos": 1180,
+"first": 1501,
+"frames": 108
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Imagine it is really happening.",
+"sub": "تخيّل أن الأمر يحدث حقًّا.",
+"at": 0.0,
+"secs": 2.538
+},
+{
+"kind": "line",
+"text": "The sky is breaking. The ground is shaking.",
+"sub": "السماء تنشقّ، والأرض ترتجف.",
+"at": 2.538,
+"secs": 2.7
+},
+{
+"kind": "line",
+"text": "The last hour has begun.",
+"sub": "لقد قامت الساعة.",
+"at": 5.238,
+"secs": 1.988
+},
+{
+"kind": "line",
+"text": "And in your hand is a very young tree.",
+"sub": "وفي يدك فسيلة صغيرة.",
+"at": 7.546,
+"secs": 3.187
+},
+{
+"kind": "line",
+"text": "What do you do with it?",
+"sub": "ماذا تفعل بها؟",
+"at": 10.733,
+"secs": 1.58
+},
+{
+"kind": "line",
+"text": "It will never grow.",
+"sub": "لن تكبر أبدًا.",
+"at": 12.633,
+"secs": 1.596
+},
+{
+"kind": "line",
+"text": "Nobody will ever sit in its shade.",
+"sub": "ولن يجلس أحد في ظلّها.",
+"at": 14.229,
+"secs": 2.135
+},
+{
+"kind": "line",
+"text": "Nobody will ever eat its fruit.",
+"sub": "ولن يأكل أحد من ثمرها.",
+"at": 16.364,
+"secs": 2.469
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, said:",
+"sub": "قال النبي ﷺ:",
+"at": 19.153,
+"secs": 2.748
+},
+{
+"kind": "line",
+"text": "if the last hour comes,",
+"sub": "إن قامت الساعة",
+"at": 21.901,
+"secs": 1.779
+},
+{
+"kind": "line",
+"text": "and one of you has a young tree in his hand,",
+"sub": "وبيد أحدكم فسيلة،",
+"at": 23.68,
+"secs": 2.344
+},
+{
+"kind": "line",
+"text": "and he can plant it before it is over,",
+"sub": "فإن استطاع ألا يقوم حتى يغرسها،",
+"at": 26.024,
+"secs": 2.03
+},
+{
+"kind": "line",
+"text": "then let him plant it.",
+"sub": "فليغرسها.",
+"at": 28.054,
+"secs": 1.611
+},
+{
+"kind": "line",
+"text": "Read that again.",
+"sub": "أعد قراءته.",
+"at": 29.985,
+"secs": 1.115
+},
+{
+"kind": "line",
+"text": "He did not say: run.",
+"sub": "لم يقل: اهرب.",
+"at": 31.1,
+"secs": 2.407
+},
+{
+"kind": "line",
+"text": "He did not say: it is too late.",
+"sub": "ولم يقل: فات الأوان.",
+"at": 33.507,
+"secs": 2.533
+},
+{
+"kind": "line",
+"text": "He said: plant it.",
+"sub": "بل قال: اغرسها.",
+"at": 36.04,
+"secs": 2.155
+},
+{
+"kind": "line",
+"text": "Because you were never asked to save the world.",
+"sub": "لأنه لم يُطلب منك أن تنقذ العالم.",
+"at": 38.515,
+"secs": 2.894
+},
+{
+"kind": "line",
+"text": "You were asked to do the good thing in your hand.",
+"sub": "بل أن تفعل الخير الذي في يدك.",
+"at": 41.409,
+"secs": 3.61
+},
+{
+"kind": "line",
+"text": "So if someone tells you the end is near,",
+"sub": "فإن قال لك أحد إن النهاية قريبة،",
+"at": 45.339,
+"secs": 1.889
+},
+{
+"kind": "line",
+"text": "and it makes you give up,",
+"sub": "فجعلك ذلك تستسلم،",
+"at": 47.228,
+"secs": 1.759
+},
+{
+"kind": "line",
+"text": "he did not learn it from the Prophet.",
+"sub": "فلم يتعلّم ذلك من النبي ﷺ.",
+"at": 48.987,
+"secs": 2.374
+},
+{
+"kind": "line",
+"text": "What is in your hand today?",
+"sub": "ماذا في يدك اليوم؟",
+"at": 51.681,
+"secs": 1.827
+},
+{
+"kind": "line",
+"text": "A phone call? An exam? A child?",
+"sub": "مكالمة؟ امتحان؟ طفل؟",
+"at": 53.508,
+"secs": 2.763
+},
+{
+"kind": "line",
+"text": "Plant it.",
+"sub": "اغرسه.",
+"at": 56.271,
+"secs": 1.118
+},
+{
+"kind": "line",
+"text": "And you will need strong roots.",
+"sub": "وستحتاج إلى جذور قوية.",
+"at": 57.709,
+"secs": 2.224
+},
+{
+"kind": "line",
+"text": "Because next comes the greatest test of all.",
+"sub": "لأن القادم أعظم فتنة على الإطلاق.",
+"at": 59.933,
+"secs": 2.826
+},
+{
+"kind": "line",
+"text": "He warned about it more than anything else.",
+"sub": "فتنة حذّر منها كل نبيّ.",
+"at": 62.759,
+"secs": 2.793
+}
+]
+}

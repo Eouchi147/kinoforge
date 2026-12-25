@@ -1,0 +1,395 @@
+{
+"film": "days-6",
+"fps": 24,
+"frames": 1557,
+"fade": 10,
+"shots": [
+{
+"line": "Every prophet warned",
+"set": "pool",
+"scene": "omens",
+"shot": 35,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 64
+},
+{
+"line": "Noah did",
+"set": "sea",
+"scene": "r_shore",
+"shot": 4,
+"at": 2.455,
+"pos": 330,
+"first": 54,
+"frames": 62
+},
+{
+"line": "And the last Prophet",
+"set": "night",
+"scene": "r_palms",
+"shot": 12,
+"at": 4.611000000000001,
+"pos": 330,
+"first": 106,
+"frames": 108
+},
+{
+"line": "A man who lies",
+"set": "mirage",
+"scene": "omens",
+"shot": 39,
+"at": 8.718,
+"pos": 330,
+"first": 204,
+"frames": 150
+},
+{
+"line": "People are hungry",
+"set": "bread",
+"scene": "b_things",
+"shot": 20,
+"at": 14.558000000000002,
+"pos": 330,
+"first": 344,
+"frames": 68
+},
+{
+"line": "The land is dry",
+"set": "rain",
+"scene": "b_plain",
+"shot": 9,
+"at": 16.971,
+"pos": 330,
+"first": 402,
+"frames": 81
+},
+{
+"line": "And then he says",
+"set": "loud",
+"scene": "omens",
+"shot": 19,
+"at": 19.901,
+"pos": 330,
+"first": 473,
+"frames": 100
+},
+{
+"line": "Many will follow",
+"set": "steps",
+"scene": "b_caravan",
+"shot": 4,
+"at": 23.653,
+"pos": 330,
+"first": 563,
+"frames": 71
+},
+{
+"line": "Because they are",
+"set": "pot",
+"scene": "r_rooms",
+"shot": 7,
+"at": 26.212,
+"pos": 1180,
+"first": 624,
+"frames": 96
+},
+{
+"line": "He carries a garden",
+"set": "pool",
+"scene": "omens",
+"shot": 43,
+"at": 29.807,
+"pos": 330,
+"first": 710,
+"frames": 70
+},
+{
+"line": "But his fire",
+"set": "fire",
+"scene": "omens",
+"shot": 36,
+"at": 32.303,
+"pos": 330,
+"first": 770,
+"frames": 64
+},
+{
+"line": "And his garden",
+"set": "garden",
+"scene": "omens",
+"shot": 37,
+"at": 34.522,
+"pos": 330,
+"first": 824,
+"frames": 63
+},
+{
+"line": "With him, everything",
+"set": "over",
+"scene": "omens",
+"shot": 38,
+"at": 36.741,
+"pos": 330,
+"first": 877,
+"frames": 94
+},
+{
+"line": "So how do you see",
+"set": "page",
+"scene": "d_today",
+"shot": 1,
+"at": 40.262,
+"pos": 330,
+"first": 961,
+"frames": 104
+},
+{
+"line": "that a child",
+"set": "child",
+"scene": "d_things",
+"shot": 1,
+"at": 44.182,
+"pos": 330,
+"first": 1055,
+"frames": 65
+},
+{
+"line": "This man has one",
+"set": "pieces",
+"scene": "omens",
+"shot": 44,
+"at": 46.468,
+"pos": 330,
+"first": 1110,
+"frames": 65
+},
+{
+"line": "And your Lord",
+"set": "stars",
+"scene": "above",
+"shot": 1,
+"at": 48.755,
+"pos": 330,
+"first": 1165,
+"frames": 87
+},
+{
+"line": "He cannot even",
+"set": "jar",
+"scene": "omens",
+"shot": 40,
+"at": 51.963,
+"pos": 330,
+"first": 1242,
+"frames": 71
+},
+{
+"line": "How can he be",
+"set": "hills",
+"scene": "above",
+"shot": 3,
+"at": 54.501,
+"pos": 330,
+"first": 1303,
+"frames": 82
+},
+{
+"line": "He stays for forty",
+"set": "forty",
+"scene": "omens",
+"shot": 41,
+"at": 57.5,
+"pos": 330,
+"first": 1375,
+"frames": 49
+},
+{
+"line": "And one young man",
+"set": "gate",
+"scene": "r_land",
+"shot": 6,
+"at": 59.117,
+"pos": 330,
+"first": 1414,
+"frames": 143
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Every prophet warned his people about him.",
+"sub": "ما من نبيّ إلا حذّر قومه منه.",
+"at": 0.0,
+"secs": 2.455
+},
+{
+"kind": "line",
+"text": "Noah did. Moses did.",
+"sub": "حذّر منه نوح، وحذّر منه موسى.",
+"at": 2.455,
+"secs": 2.156
+},
+{
+"kind": "line",
+"text": "And the last Prophet spoke of him again and again.",
+"sub": "وأكثر النبي الأخير ﷺ من ذكره.",
+"at": 4.611,
+"secs": 3.787
+},
+{
+"kind": "line",
+"text": "A man who lies better than anyone has ever lied.",
+"sub": "رجل يكذب كما لم يكذب أحد من قبل.",
+"at": 8.718,
+"secs": 3.71
+},
+{
+"kind": "line",
+"text": "The great deceiver.",
+"sub": "الدجّال.",
+"at": 12.428,
+"secs": 1.81
+},
+{
+"kind": "line",
+"text": "People are hungry. He comes with bread.",
+"sub": "الناس جياع، فيأتي ومعه الخبز.",
+"at": 14.558,
+"secs": 2.413
+},
+{
+"kind": "line",
+"text": "The land is dry. He speaks, and it rains.",
+"sub": "والأرض يابسة، فيأمر السماء فتمطر.",
+"at": 16.971,
+"secs": 2.93
+},
+{
+"kind": "line",
+"text": "And then he says: I am your lord.",
+"sub": "ثم يقول: أنا ربّكم.",
+"at": 19.901,
+"secs": 3.432
+},
+{
+"kind": "line",
+"text": "Many will follow him.",
+"sub": "سيتبعه كثيرون.",
+"at": 23.653,
+"secs": 1.157
+},
+{
+"kind": "line",
+"text": "Not because they are stupid.",
+"sub": "ليس لأنهم أغبياء.",
+"at": 24.81,
+"secs": 1.402
+},
+{
+"kind": "line",
+"text": "Because they are hungry, and he has bread.",
+"sub": "بل لأنهم جياع، ومعه خبز.",
+"at": 26.212,
+"secs": 3.275
+},
+{
+"kind": "line",
+"text": "He carries a garden and a fire.",
+"sub": "ومعه جنّة ونار.",
+"at": 29.807,
+"secs": 2.496
+},
+{
+"kind": "line",
+"text": "But his fire is cool water.",
+"sub": "لكن ناره ماء بارد.",
+"at": 32.303,
+"secs": 2.219
+},
+{
+"kind": "line",
+"text": "And his garden is the fire.",
+"sub": "وجنّته نار.",
+"at": 34.522,
+"secs": 2.219
+},
+{
+"kind": "line",
+"text": "With him, everything is the wrong way round.",
+"sub": "معه، كل شيء معكوس.",
+"at": 36.741,
+"secs": 3.201
+},
+{
+"kind": "line",
+"text": "So how do you see through him?",
+"sub": "فكيف تكشفه؟",
+"at": 40.262,
+"secs": 1.743
+},
+{
+"kind": "line",
+"text": "The Prophet gave us something so simple",
+"sub": "أعطانا النبي ﷺ علامة بسيطة جدًّا",
+"at": 42.005,
+"secs": 2.177
+},
+{
+"kind": "line",
+"text": "that a child can use it.",
+"sub": "يفهمها طفل.",
+"at": 44.182,
+"secs": 1.966
+},
+{
+"kind": "line",
+"text": "This man has one bad eye.",
+"sub": "هذا الرجل أعور.",
+"at": 46.468,
+"secs": 2.287
+},
+{
+"kind": "line",
+"text": "And your Lord does not have one bad eye.",
+"sub": "وإن ربّكم ليس بأعور.",
+"at": 48.755,
+"secs": 2.888
+},
+{
+"kind": "line",
+"text": "He cannot even fix his own face.",
+"sub": "لا يستطيع أن يصلح عينه.",
+"at": 51.963,
+"secs": 2.538
+},
+{
+"kind": "line",
+"text": "How can he be the one who made yours?",
+"sub": "فكيف يكون هو الذي خلق عينك؟",
+"at": 54.501,
+"secs": 2.679
+},
+{
+"kind": "line",
+"text": "He stays for forty days.",
+"sub": "يمكث أربعين يومًا.",
+"at": 57.5,
+"secs": 1.617
+},
+{
+"kind": "line",
+"text": "And one young man will stand up in front of him",
+"sub": "وسيقف أمامه شاب",
+"at": 59.117,
+"secs": 2.428
+},
+{
+"kind": "line",
+"text": "and say no.",
+"sub": "ويقول: لا.",
+"at": 61.545,
+"secs": 1.841
+}
+]
+}

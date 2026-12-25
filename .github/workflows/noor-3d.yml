@@ -1,5 +1,5 @@
 # Real 3D scenes for the Noor series (Blender, Cycles on free CPU runners). Lives on its branch only.
-# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}. "from": seconds, when only the end of a finished film is made again; "only": [2, 11] in a scene, the parts to make again, with "also": <earlier run id> beside "scenes", whose finished parts are used ("only": [] joins them and films nothing). Finished films are committed to social/noor-3d/done/; those over 90 MB are coded leaner, and cut into <name>.mp4.part00, part01 (put together with cat) if that is not enough (GitHub refuses files over 100 MB).
+# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}. "from": seconds, when only the end of a finished film is made again; "only": [2, 11] in a scene, the parts to make again, with "also": <earlier run id> beside "scenes", whose finished parts are used ("only": [] joins them and films nothing). Finished films go to the release noor-videos, the shelf Sam made, as drawn-3d-<scene>.mp4 and drawn-3d-<scene>-clean.mp4 (the picture without words); older ones are in social/noor-3d/done/ (parts: put together with cat).
 name: noor-3d
 on:
   push:
@@ -43,7 +43,8 @@ jobs:
       - env: { GH_TOKEN: '${{ github.token }}' }
         run: mkdir -p parts; a=$(jq -r '.also // empty' social/noor-3d/go.json); [ -z "$a" ] || for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do gh run download "$a" -R ${{ github.repository }} -p "d-$f-*" -D more && cp -n more/*/*.mp4 parts/; done
       - run: bash social/noor-films/setup.sh numpy scipy
-      - run: |
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
           mkdir -p social/noor-3d/done
           for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do
             ls $PWD/parts/clean-$f-*.mp4 | sed "s/^/file '/;s/$/'/" > c.txt; ffmpeg -nostdin -y -v error -f concat -safe 0 -i c.txt -c copy -movflags +faststart social/noor-3d/done/$f-clean.mp4
@@ -52,10 +53,6 @@ jobs:
             if [ "$o" != 0 ]; then ffmpeg -nostdin -y -v error -i social/noor-3d/done/$f.mp4 -frames:v $(jq -n "$o * 24 | floor") -an -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p -color_range tv first.mp4; (echo "file '$PWD/first.mp4'"; cat l.txt) > m.txt; mv m.txt l.txt; fi
             ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -i parts/$f.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart social/noor-3d/done/$f.mp4
           done
-          for x in $(find social/noor-3d/done -name '*.mp4' -size +90M); do  # GitHub refuses files over 100 MB: a leaner code, then pieces of at most 90 MB if need be
-            ffmpeg -nostdin -y -v error -i "$x" -c:v libx265 -crf 15 -preset medium -tag:v hvc1 -x265-params log-level=error -c:a copy -movflags +faststart lean.mp4 && mv lean.mp4 "$x"
-            [ $(stat -c %s "$x") -lt 95000000 ] || { split -b 90M -d "$x" "$x.part"; rm "$x"; }
+          cd social/noor-3d/done; for f in $(jq -r '.scenes | keys[]' ../go.json); do
+            for n in $f $f-clean; do mv $n.mp4 drawn-3d-$n.mp4; for k in 1 2 3 4; do gh release upload noor-videos drawn-3d-$n.mp4 --clobber -R ${{ github.repository }} && break; [ $k = 4 ] && exit 1; sleep $((k * 10)); done; done
           done
-          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add -f social/noor-3d/done; git commit -qm "Noor 3D of run ${{ github.run_id }}" || exit 0
-          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1

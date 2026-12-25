@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../../noor-films/fonts.css"><style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#000}#f{position:absolute;inset:0;width:1080px;height:1920px}#o{position:absolute;inset:0}
+.t{position:absolute;left:130px;right:130px;text-align:center;font-family:'Newsreader';font-weight:600;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}.t span{display:inline-block;white-space:pre}.a{direction:rtl;font:500 46px/1.45 Alexandria;letter-spacing:0;margin-top:16px}.n{color:#fff3d6;text-shadow:0 3px 24px #000a,0 0 60px #0006}</style>
+<img id="f"><div id="o"></div><script src="time.js"></script><script>
+const cl=x=>Math.min(1,Math.max(0,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const word=(w,k)=>`<span style="opacity:${k};filter:blur(${(1-k)*10}px);transform:translateY(${(1-k)*34}px)">${w}</span>`;
+const Z=[84,104,100,73,88,104,73,76,84,84,104,120,120,128,96,76,92,104,106,104,104,104,104]; // the size of each line: one line, or two, very rarely three
+const SRC={'And he put his arms around the tree.':'Sahih al-Bukhari 3583, 3584'};
+window.ready=1;window.draw=t=>{let h='';
+ for(const[a,b,en,ar,W]of TT.say){if(t<a-.15||t>b+.05)continue;const e=1-sm(b-.22,b+.02,t),z=Z[TT.say.findIndex(x=>x[2]===en)];
+  h+=`<div class="t n" style="bottom:352px;font-size:${z}px;opacity:${e};transform:translateY(${-20*(1-e)}px)">`+en.split(' ').map((w,i)=>word(w,sm(-.12,.3,t-W[i]))).join(' ')+`<div class="a" style="opacity:${sm(.15,.6,t-a)}">${ar}</div>${SRC[en]?`<div style="font-size:36px;font-weight:500;letter-spacing:0;margin-top:12px;opacity:${sm(.6,1.1,t-a)}">${SRC[en]}</div>`:''}</div>`}
+ const g=sm(TT.talk+.7,TT.talk+1.4,t);if(g)h+=`<div class="t n" style="top:170px;font-size:124px;opacity:${g};transform:translateY(${24*(1-g)}px)">Little Lantern<div class="a" style="font-size:54px">الفانوس الصغير</div></div><img src="logo.png" style="position:absolute;left:50%;top:1400px;width:470px;transform:translateX(-50%);opacity:${g}"><div class="t n" style="top:1512px;font-size:40px;font-weight:500;letter-spacing:0;opacity:${g}">noorcodex.com</div>`;
+ document.querySelector('#o').innerHTML=h}
+</script>

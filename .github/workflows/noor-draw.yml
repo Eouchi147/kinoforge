@@ -1,10 +1,10 @@
 # The 2D engines of the Noor series on free runners: "window" (Say This), "thread" (The Thread), "manual" (Show Me How), and with social/noor-films/draw.sh "creations", "montage" (You Asked), "story", "kalima". Lives on its branch only.
-# Push social/noor-films/draw.json {"films": [["window", "dua-moon"], ["thread", "khadijah"], ["manual", "wash"]]}: each film is drawn on its own runner by social/noor-<engine>/render.sh from films/<film>.json or .py (the older four from their own files), and comes back silent as social/noor-films/drawn/<engine>-<film>.mp4 (over 90 MB: coded leaner, then cut into .part00, .part01, put together with cat). One failed film does not hold back the others; push it again alone.
+# Push social/noor-films/draw.json {"films": [["window", "dua-moon"], ["thread", "khadijah"], ["manual", "wash"]]}: each film is drawn on its own runner by social/noor-<engine>/render.sh from films/<film>.json or .py (the older four from their own files), and comes back silent as drawn-<engine>-<film>.mp4 on the release noor-videos, the shelf Sam made (git got too heavy for them; the website only posts what manifest.json lists). One failed film does not hold back the others; push it again alone. {"films": [], "join": [<run ids>]} only puts the films of earlier runs on the shelf.
 name: noor-draw
 on:
   push:
     paths: ['social/noor-films/draw.json']
-permissions: { contents: write }
+permissions: { contents: write, actions: read }
 jobs:
   plan:
     runs-on: ubuntu-24.04
@@ -16,16 +16,17 @@ jobs:
           python3 - <<'P'
           import json, os, re
           m, bad = [], []
-          for e, f in json.load(open('social/noor-films/draw.json'))['films']:
+          for e, f in (D := json.load(open('social/noor-films/draw.json')))['films']:
               old = {'creations': '{}.html', 'montage': '{}.py', 'story': '{}.py', 'kalima': 'films/{}.json'}
               t = [old[e]] if e in old else ['films/{}.json', 'films/{}.py'] if re.fullmatch('window|thread|manual', e) else []
               p = [q for q in (f'social/noor-{e}/' + x.format(f) for x in t) if re.fullmatch(r'[a-z0-9-]+', f) and os.path.exists(q)]
               x = {'e': e, 'f': f, 'p': p[0] if p else '', 'own': e not in old}; (m if p and x not in m else bad).append(x)
-          print(len(m), 'films to draw; not found or named twice:', [f"{x['e']}-{x['f']}" for x in bad]); assert m
+          print(len(m), 'films to draw; not found or named twice:', [f"{x['e']}-{x['f']}" for x in bad]); assert m or D.get('join')
           open(os.environ['GITHUB_OUTPUT'], 'a').write(f'm={json.dumps(m)}\n')
           P
   draw:
     needs: plan
+    if: needs.plan.outputs.m != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     strategy: { fail-fast: false, max-parallel: 14, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
@@ -68,13 +69,9 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: parts, pattern: 'drawn-*', merge-multiple: true }
       - run: bash social/noor-films/setup.sh
-      - run: |
-          D=social/noor-films/drawn; mkdir -p $D; ls parts/*.mp4 || { echo "nothing was drawn"; exit 1; }
-          for f in parts/*.mp4; do
-            n=$(basename $f); rm -f $D/$n $D/$n.part*
-            if [ $(stat -c %s $f) -gt 94000000 ]; then ffmpeg -nostdin -y -v error -i $f -an -c:v libx265 -crf 15 -preset medium -tag:v hvc1 -x265-params log-level=error -movflags +faststart lean.mp4 && mv lean.mp4 $f; else ffmpeg -nostdin -y -v error -i $f -an -c copy -movflags +faststart lean.mp4 && mv lean.mp4 $f; fi
-            if [ $(stat -c %s $f) -lt 95000000 ]; then mv $f $D/$n; else split -b 90M -d $f $D/$n.part; fi  # GitHub refuses files over 100 MB
-          done
-          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add -A -f $D; git commit -qm "Noor films drawn in run ${{ github.run_id }}" || exit 0
-          for k in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && exit 0; git rebase --abort 2> /dev/null || true; sleep $((k * 6)); done; exit 1
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir -p parts more; for r in $(jq -r '.join // [] | .[]' social/noor-films/draw.json); do gh run download $r -R ${{ github.repository }} -p 'drawn-*' -D more/$r; for f in more/$r/*/*.mp4; do cp -n $f parts/; done; done
+          ls parts/*.mp4 > l || { echo "nothing was drawn"; exit 1; }
+          one() { n=drawn-$(basename $1); ffmpeg -nostdin -y -v error -i $1 -an -c:v libx264 -crf 17 -preset medium -maxrate 9M -bufsize 18M -pix_fmt yuv420p -color_range tv -movflags +faststart out-$n < /dev/null && mv out-$n $n && for k in 1 2 3 4; do gh release upload noor-videos $n --clobber -R ${{ github.repository }} && break; sleep $((k * 10)); done; ls -la $n; }
+          export -f one; xargs -P 2 -I{} bash -c 'one {}' < l

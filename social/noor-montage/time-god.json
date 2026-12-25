@@ -1,0 +1,215 @@
+{
+ "end": 83.16,
+ "cuts": [
+  6.6,
+  15.12,
+  26.34,
+  36.29,
+  63.82,
+  72.74,
+  79.11
+ ],
+ "on": {
+  "diff": 1.67,
+  "one": 3.03,
+  "nervous": 4.27,
+  "this": 5.1499999999999995,
+  "short": 6.85,
+  "arabic": 9.13,
+  "god": 10.05,
+  "arab": 10.649999999999999,
+  "christ": 10.95,
+  "first": 12.85,
+  "bible": 13.77,
+  "special": 16.11,
+  "english": 17.25,
+  "gods": 18.09,
+  "goddess": 19.11,
+  "cannot": 20.23,
+  "noplural": 22.029999999999998,
+  "nomale": 22.83,
+  "nofemale": 23.65,
+  "only": 24.65,
+  "who": 26.59,
+  "people": 28.23,
+  "prophet": 29.59,
+  "tell": 31.25,
+  "family": 33.05,
+  "wanted": 34.15,
+  "tree": 34.77,
+  "answer": 37.06,
+  "down": 37.26,
+  "four": 38.3,
+  "verse": 40.43,
+  "heone": 56.44,
+  "needs": 57.1,
+  "noone": 58.3,
+  "child": 59.76,
+  "parent": 60.74,
+  "like": 61.74,
+  "surprise": 64.67,
+  "quran": 66.322,
+  "jews": 67.95,
+  "our": 69.49,
+  "your": 70.39,
+  "isone": 71.03,
+  "notnew": 72.99,
+  "abraham": 74.93,
+  "moses": 75.89,
+  "jesus": 76.81,
+  "you": 77.91,
+  "end": 79.46
+ },
+ "quiet": [
+  [
+   40.43,
+   55.28
+  ]
+ ],
+ "say": [
+  [
+   0.1,
+   2.69,
+   "هل يعبد المسلمون إلهًا آخر؟",
+   "Do Muslims pray to a different God?"
+  ],
+  [
+   2.72,
+   6.32,
+   "كلمة واحدة تُقلق بعض الناس. هذه.",
+   "It is one word that makes people nervous. This one."
+  ],
+  [
+   6.8,
+   10.51,
+   "الجواب القصير: هي كلمة عربية تعني الإله الواحد.",
+   "Short answer: it is just the Arabic word for God."
+  ],
+  [
+   10.54,
+   12.35,
+   "والنصارى العرب يقولونها أيضًا.",
+   "Arab Christians say it too."
+  ],
+  [
+   12.38,
+   14.84,
+   "وهي في أول سطر من كتابهم.",
+   "It is in the first line of their Bible."
+  ],
+  [
+   15.32,
+   17.03,
+   "لكنها كلمة خاصة.",
+   "But it is a special word."
+  ],
+  [
+   17.06,
+   20.05,
+   "في لغات أخرى يمكنك أن تقول آلهة وإلهة.",
+   "In English you can say gods, or goddess."
+  ],
+  [
+   20.08,
+   21.95,
+   "أما هذه الكلمة فلا.",
+   "You cannot do that with this word."
+  ],
+  [
+   21.98,
+   26.06,
+   "لا جمع لها، ولا مؤنّث. واحد فقط.",
+   "No plural. No male, no female. Only One."
+  ],
+  [
+   26.54,
+   28.15,
+   "فمن هو؟",
+   "So who is He?"
+  ],
+  [
+   28.18,
+   31.17,
+   "جاء ناس يومًا وسألوا النبي ﷺ عن هذا.",
+   "People once came and asked the Prophet exactly that."
+  ],
+  [
+   31.2,
+   33.85,
+   "انسب لنا ربّك.",
+   "Tell us about your Lord. Who is His family?"
+  ],
+  [
+   33.88,
+   36.01,
+   "أرادوا نسبًا.",
+   "They wanted a family tree."
+  ],
+  [
+   36.49,
+   40.45,
+   "فنزل الجواب. أربع آيات قصيرة.",
+   "And the answer came down. Four short lines."
+  ],
+  [
+   55.83,
+   57.02,
+   "هو واحد.",
+   "He is One."
+  ],
+  [
+   57.05,
+   59.28,
+   "الكل يحتاج إليه، ولا يحتاج إلى أحد.",
+   "Everyone needs Him. He needs no one."
+  ],
+  [
+   59.31,
+   61.48,
+   "لم يلد، ولم يولد.",
+   "He has no child, and no parent."
+  ],
+  [
+   61.51,
+   63.54,
+   "وليس كمثله شيء.",
+   "And nothing is like Him."
+  ],
+  [
+   64.02,
+   66.05,
+   "فإليك المفاجأة.",
+   "So here is the surprise."
+  ],
+  [
+   66.08,
+   69.41,
+   "القرآن يأمر المسلمين أن يقولوا لأهل الكتاب:",
+   "The Qur'an tells Muslims to say to Jews and Christians:"
+  ],
+  [
+   69.44,
+   72.46,
+   "إلهنا وإلهكم واحد.",
+   "our God and your God is one."
+  ],
+  [
+   72.94,
+   74.35,
+   "ليس إلهًا جديدًا.",
+   "Not a new God."
+  ],
+  [
+   74.38,
+   78.83,
+   "إله إبراهيم، وموسى، وعيسى، وإلهك أنت.",
+   "The God of Abraham, of Moses, of Jesus, and of you."
+  ],
+  [
+   79.61,
+   82.56,
+   "ما السؤال الذي تودّ أن تسأله؟",
+   ""
+  ]
+ ]
+}

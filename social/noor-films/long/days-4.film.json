@@ -1,0 +1,385 @@
+{
+"film": "days-4",
+"fps": 24,
+"frames": 1602,
+"fade": 10,
+"shots": [
+{
+"line": "Where did this year",
+"set": "leaves",
+"scene": "omens",
+"shot": 14,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 110
+},
+{
+"line": "Fourteen hundred",
+"set": "then",
+"scene": "b_city",
+"shot": 5,
+"at": 4.359,
+"pos": 1180,
+"first": 100,
+"frames": 95
+},
+{
+"line": "The Prophet, peace",
+"set": "sea",
+"scene": "r_shore",
+"shot": 0,
+"at": 7.912000000000001,
+"pos": 330,
+"first": 185,
+"frames": 77
+},
+{
+"line": "the last hour will not",
+"set": "glass",
+"scene": "omens",
+"shot": 12,
+"at": 10.722000000000001,
+"pos": 330,
+"first": 252,
+"frames": 94
+},
+{
+"line": "A year will be",
+"set": "dial",
+"scene": "omens",
+"shot": 15,
+"at": 14.218000000000002,
+"pos": 330,
+"first": 336,
+"frames": 137
+},
+{
+"line": "What does it mean",
+"set": "two",
+"scene": "r_rooms",
+"shot": 0,
+"at": 19.487000000000002,
+"pos": 330,
+"first": 463,
+"frames": 82
+},
+{
+"line": "Some say time",
+"set": "clock",
+"scene": "omens",
+"shot": 13,
+"at": 22.507,
+"pos": 330,
+"first": 535,
+"frames": 68
+},
+{
+"line": "Others say the hours",
+"set": "still",
+"scene": "omens",
+"shot": 30,
+"at": 24.914,
+"pos": 330,
+"first": 593,
+"frames": 54
+},
+{
+"line": "but the good inside",
+"set": "chair",
+"scene": "home",
+"shot": 2,
+"at": 26.735000000000003,
+"pos": 330,
+"first": 637,
+"frames": 73
+},
+{
+"line": "And he named more",
+"set": "quake",
+"scene": "omens",
+"shot": 16,
+"at": 29.388000000000005,
+"pos": 330,
+"first": 700,
+"frames": 101
+},
+{
+"line": "Much killing",
+"set": "grave",
+"scene": "b_city",
+"shot": 10,
+"at": 33.16100000000001,
+"pos": 1230,
+"first": 791,
+"frames": 41
+},
+{
+"line": "And knowledge",
+"set": "books",
+"scene": "d_things",
+"shot": 43,
+"at": 34.45900000000001,
+"pos": 330,
+"first": 822,
+"frames": 70
+},
+{
+"line": "How do you take",
+"set": "open",
+"scene": "omens",
+"shot": 17,
+"at": 36.96500000000001,
+"pos": 330,
+"first": 882,
+"frames": 129
+},
+{
+"line": "No. The people",
+"set": "specs",
+"scene": "omens",
+"shot": 18,
+"at": 41.93600000000001,
+"pos": 330,
+"first": 1001,
+"frames": 81
+},
+{
+"line": "And nobody sits",
+"set": "empty",
+"scene": "r_rooms",
+"shot": 8,
+"at": 44.89300000000001,
+"pos": 330,
+"first": 1072,
+"frames": 63
+},
+{
+"line": "So people ask",
+"set": "loud",
+"scene": "omens",
+"shot": 19,
+"at": 47.07000000000001,
+"pos": 330,
+"first": 1125,
+"frames": 109
+},
+{
+"line": "So call the oldest",
+"set": "old",
+"scene": "omens",
+"shot": 20,
+"at": 51.21900000000001,
+"pos": 330,
+"first": 1224,
+"frames": 137
+},
+{
+"line": "But if all of this",
+"set": "valley",
+"scene": "r_land",
+"shot": 10,
+"at": 56.49400000000001,
+"pos": 330,
+"first": 1351,
+"frames": 83
+},
+{
+"line": "Run? Hide?",
+"set": "steps",
+"scene": "b_caravan",
+"shot": 9,
+"at": 59.556000000000004,
+"pos": 330,
+"first": 1424,
+"frames": 76
+},
+{
+"line": "His answer was",
+"set": "palm",
+"scene": "omens",
+"shot": 27,
+"at": 62.277,
+"pos": 330,
+"first": 1490,
+"frames": 112
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Where did this year go?",
+"sub": "أين ذهبت هذه السنة؟",
+"at": 0.0,
+"secs": 1.492
+},
+{
+"kind": "line",
+"text": "Everyone says it. Every year.",
+"sub": "الكل يقولها، كل سنة.",
+"at": 1.492,
+"secs": 2.867
+},
+{
+"kind": "line",
+"text": "Fourteen hundred years ago, someone said it first.",
+"sub": "وقبل ألف وأربعمئة عام، قالها أحدهم أولًا.",
+"at": 4.359,
+"secs": 3.233
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, said:",
+"sub": "قال النبي ﷺ:",
+"at": 7.912,
+"secs": 2.81
+},
+{
+"kind": "line",
+"text": "the last hour will not come until time runs close together.",
+"sub": "لا تقوم الساعة حتى يتقارب الزمان.",
+"at": 10.722,
+"secs": 3.496
+},
+{
+"kind": "line",
+"text": "A year will be like a month.",
+"sub": "فتكون السنة كالشهر.",
+"at": 14.218,
+"secs": 1.758
+},
+{
+"kind": "line",
+"text": "A month like a week. A week like a day.",
+"sub": "والشهر كالجمعة، والجمعة كاليوم.",
+"at": 15.976,
+"secs": 3.191
+},
+{
+"kind": "line",
+"text": "What does it mean? Scholars do not all agree.",
+"sub": "ما معنى ذلك؟ لم يتّفق العلماء.",
+"at": 19.487,
+"secs": 3.02
+},
+{
+"kind": "line",
+"text": "Some say time will really move faster.",
+"sub": "قال بعضهم: يسرع الزمن حقًّا.",
+"at": 22.507,
+"secs": 2.407
+},
+{
+"kind": "line",
+"text": "Others say the hours are the same,",
+"sub": "وقال آخرون: الساعات هي نفسها،",
+"at": 24.914,
+"secs": 1.821
+},
+{
+"kind": "line",
+"text": "but the good inside them is gone.",
+"sub": "لكن البركة ذهبت منها.",
+"at": 26.735,
+"secs": 2.333
+},
+{
+"kind": "line",
+"text": "And he named more things that come with it.",
+"sub": "وذكر أمورًا أخرى تأتي معه.",
+"at": 29.388,
+"secs": 2.538
+},
+{
+"kind": "line",
+"text": "Many earthquakes.",
+"sub": "تكثر الزلازل.",
+"at": 31.926,
+"secs": 1.235
+},
+{
+"kind": "line",
+"text": "Much killing.",
+"sub": "ويكثر القتل.",
+"at": 33.161,
+"secs": 1.298
+},
+{
+"kind": "line",
+"text": "And knowledge will be taken away.",
+"sub": "ويُقبض العلم.",
+"at": 34.459,
+"secs": 2.186
+},
+{
+"kind": "line",
+"text": "How do you take away knowledge?",
+"sub": "كيف يُقبض العلم؟",
+"at": 36.965,
+"secs": 1.785
+},
+{
+"kind": "line",
+"text": "Do the books burn? Do the pages go white?",
+"sub": "هل تحترق الكتب، أم تبيضّ الصفحات؟",
+"at": 38.75,
+"secs": 2.866
+},
+{
+"kind": "line",
+"text": "No. The people who know, die.",
+"sub": "لا. يموت أهل العلم.",
+"at": 41.936,
+"secs": 2.957
+},
+{
+"kind": "line",
+"text": "And nobody sits down to replace them.",
+"sub": "ولا يجلس أحد مكانهم.",
+"at": 44.893,
+"secs": 2.177
+},
+{
+"kind": "line",
+"text": "So people ask someone loud, and he answers without knowing.",
+"sub": "فيسأل الناس جاهلًا، فيفتي بغير علم.",
+"at": 47.07,
+"secs": 3.829
+},
+{
+"kind": "line",
+"text": "So call the oldest person you know.",
+"sub": "فاتّصل بأكبر شخص تعرفه.",
+"at": 51.219,
+"secs": 2.266
+},
+{
+"kind": "line",
+"text": "Ask them what they know, while you can.",
+"sub": "واسأله عمّا يعرف، ما دمت تستطيع.",
+"at": 53.485,
+"secs": 2.689
+},
+{
+"kind": "line",
+"text": "But if all of this is coming, what should we do?",
+"sub": "لكن إن كان هذا كله قادمًا، فماذا نفعل؟",
+"at": 56.494,
+"secs": 3.062
+},
+{
+"kind": "line",
+"text": "Run? Hide? Stop everything?",
+"sub": "نهرب؟ نختبئ؟ نوقف كل شيء؟",
+"at": 59.556,
+"secs": 2.721
+},
+{
+"kind": "line",
+"text": "His answer was about a very small tree.",
+"sub": "كان جوابه عن شجرة صغيرة جدًّا.",
+"at": 62.277,
+"secs": 2.961
+}
+]
+}

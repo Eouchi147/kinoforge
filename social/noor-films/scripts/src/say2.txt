@@ -49,7 +49,7 @@ page /arabic
 The man leading the prayer just made a mistake. | أخطأ الإمام في صلاته للتوّ.
 Everyone behind him noticed. | ولاحظ ذلك كل من خلفه.
 But in the prayer, you do not chat. | لكن لا كلام في الصلاة.
-So from the row, a man says this. | فيقول رجل من الصف هذا.
+So from the row, a man says this. | فيقول رجل من الصف:
 @say سُبْحَانَ اللهِ | God is far above every fault
 
 @pic one bright blue bead rolls out of the row to the front peg, touches it, and the peg stands straight again
@@ -289,7 +289,7 @@ page /arabic
 Your aunt sees your new haircut, and gasps this. | ترى خالتك قَصّة شعرك الجديدة، فتشهق وتقول:
 @say أَسْتَغْفِرُ اللهَ | I ask God to forgive me
 Wait. Forgive who? | مهلًا. يغفر لمن؟
-Me, it says. Not you, and not your hair. | لي أنا، تقول الكلمة. لا لك، ولا لشعرك.
+Me, it says. Not you, and not your hair. | الكلمة تقول: لي أنا، لا لك، ولا لشعرك.
 She was praying for herself. | لقد كانت تدعو لنفسها.
 
 @pic the long word as five beads on a string; the second bead, the letter غ, bubbles like a small glass of water
@@ -380,7 +380,7 @@ Let them travel. Say it lightly. | دعهم يسافرون، وخفّفها أن
 @pause 3
 
 @pic a staff and a second staff lean on the same wall of unbaked brick; a river of blue thread runs behind them
-Now, the man who prayed. It was Moses. | أما الذي دعا فهو موسى.
+Now, the man who prayed. It was Moses. | أما الذي دعا فهو موسى عليه السلام.
 He asked God to help them against Pharaoh. | دعا ربه على فرعون.
 And God said: the prayer of you both is answered. | فقال الله: «قد أجيبت دعوتكما».
 Both? The old scholars explain it. | دعوتكما؟ يشرح ذلك العلماء القدامى.
@@ -427,10 +427,10 @@ You may know its sister, the one about tomorrow: | ولعلّك تعرف أخت�
 @say إِنْ شَاءَ اللهُ | if God wills
 That one is for what may come. | تلك لما قد يأتي.
 This one, says the Qur'an, is for the moment | وهذه، كما في القرآن،
-you walk into your own garden. | للحظة تدخل فيها جنّتك.
+you walk into your own garden. | للحظة تدخل فيها بستانك.
 
 @pic a kitchen table with five mismatched cups and one small shoe under a chair
-Not everybody has a garden. | ليس لكل الناس جنّة.
+Not everybody has a garden. | ليس لكل الناس بستان.
 Look around your table. | انظر إلى من حول مائدتك.
 Say it while they are all there. | وقلها وهم جميعًا هنا.
 @say مَا شَاءَ اللهُ | what God has willed
@@ -498,7 +498,7 @@ God Himself sent her a greeting. | وقد أرسل الله إليها السل�
 @say خَدِيجَة | Khadijah
 
 @pic a small wooden door left open by the width of a finger; the first bead, the letter خ, rough like a walnut, squeezes through the gap and scrapes as it goes
-Get ready to say a K, but do not close it. | تهيّأ لنطق الكاف، لكن لا تغلق.
+Get ready to say a K, but do not close it. | تهيّأ لنطق الكاف، لكن لا تغلق الحلق.
 Let the air scrape through. | دع الهواء يمرّ ويحتكّ.
 @say خَ. خَدِيجَة. | the letter, then: Khadijah
 
@@ -641,7 +641,7 @@ And one chapter begins with the letter alone. | وسورة كاملة تبدأ �
 @verse 50:1
 
 @pic a round clay bread oven between two low walls, flat loaves on its rim; next to it a long row of small stones, and every seventh one is turned over; a small paper label reads Umm Hisham
-One woman shared a bread oven | كان لامرأة تنّور واحد
+One woman shared a bread oven | كانت امرأة تشترك في تنّور واحد
 with the house of the Prophet, peace be upon him. | مع بيت النبي ﷺ.
 She knew that whole chapter by heart. | وكانت تحفظ تلك السورة كلها.
 She had learned it from his own mouth, | ما أخذتها إلا عن لسانه،
@@ -723,7 +723,7 @@ And back it comes: | فيردّ عليك:
 @say يَهْدِيكُمُ اللهُ وَيُصْلِحُ بَالَكُمْ | may God guide you, and make things right for you
 
 @pic the blue bead opens into three pieces; the middle one, the letter ح, steams like a cup on a cold morning
-Your line is the middle one. Take it slowly. | دورك أنت في الوسط. خذه ببطء.
+Your line is the middle one. Take it slowly. | دورك أنت في الوسط. انطقه على مهل.
 @say يَرْ. حَمُ. كَ اللهُ. | slowly, in three parts
 Warm the H, like breath on cold fingers. | أدفئ الحاء، كنفَس على أصابع باردة.
 @pause 3

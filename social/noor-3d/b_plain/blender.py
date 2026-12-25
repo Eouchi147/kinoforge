@@ -101,9 +101,9 @@ def build(bpy, ctx):
         g('camp', *tent(K, i, x + 5, y + 4, f(x + 5, y + 4), rng.uniform(5, 8), rng.uniform(3.5, 5), rng.uniform(2.2, 3.4), rng.normal(0, .5), wool[i % 4], wood))
     sp = K.mat('spark', '#ffb060', 1, emit=60); SP = [(g('sparks', K.lathe('sp', [(0, -.006), (.006, 0), (0, .006)], sp, 6)), rng.uniform(0, 1), rng.uniform(.5, 1.2), rng.uniform(0, 6.28), rng.uniform(.1, .5)) for i in range(110)]
     # rain, very close: a piece of wet sand with thin pools; the drops, their rings, their crowns
-    px, py = np.meshgrid(np.linspace(-1.6, 1.6, 900), np.linspace(-1.4, 2.6, 1000)); pz = .035 * (noise(px / .7, py / .7, 31, 4) - .5) + .012 * noise(px / .12, py / .12, 32, 5); zz = f(58, -30); patch = g('drops', K.grid('patch', px, py, pz, ground(K, 'wsand', [('coast_sand_05', .9)], '#8f7a60', None), loc=(58, -30, zz + .05))); pool = K.mat('pool', '#1a2026', .02, Specular_IOR_Level=.6, Transmission_Weight=.6); wx, wy = np.meshgrid(np.linspace(-1.6, 1.6, 520), np.linspace(-1.4, 2.6, 640)); pw = g('drops', K.grid('water', wx, wy, wx * 0, pool, loc=(58, -30, zz + .05 + .0035))); dr = K.mat('drop', '#cfe0ee', .05, emit=.55); R = [dict(x=rng.uniform(-1.1, 1.1), y=rng.uniform(-1.1, 2.2), p=rng.uniform(0, 1), T=rng.uniform(.55, .95)) for i in range(150)]
+    px, py = np.meshgrid(np.linspace(-1.6, 1.6, 900), np.linspace(-1.4, 2.6, 1000)); pz = .035 * (noise(px / .7, py / .7, 31, 4) - .5) + .012 * noise(px / .12, py / .12, 32, 5); zz = f(58, -30); patch = g('drops', K.grid('patch', px, py, pz, ground(K, 'wsand', [('coast_sand_05', .9)], '#8f7a60', None), loc=(58, -30, zz + .05))); pool = K.mat('pool', '#1a2026', .02, Specular_IOR_Level=.6, Transmission_Weight=.6); wx, wy = np.meshgrid(np.linspace(-1.6, 1.6, 520), np.linspace(-1.4, 2.6, 640)); pw = g('drops', K.grid('water', wx, wy, wx * 0, pool, loc=(58, -30, zz + .05 + .0035))); dr = K.mat('drop', '#cfe0ee', .05, emit=.16); R = [dict(x=rng.uniform(-1.1, 1.1), y=rng.uniform(-1.1, 2.2), p=rng.uniform(0, 1), T=rng.uniform(.55, .95)) for i in range(230)]
     for q in R:
-        q['s'] = g('drops', K.lathe('ln', [(0, -.09), (.0011, -.06), (.0011, .06), (0, .09)], dr, 6)); q['c'] = [g('drops', K.lathe('cr', [(0, -.0028), (.0028, 0), (0, .0028)], dr, 6)) for i in range(6)]
+        q['s'] = g('drops', K.lathe('ln', [(0, -.09), (.0011, -.06), (.0011, .06), (0, .09)], dr, 6)); q['c'] = [g('drops', K.lathe('cr', [(0, -r), (r * .7, -r * .7), (r, 0), (r * .7, r * .7), (0, r)], dr, 8)) for r in (.0014, .0009, .0012, .0008, .0016, .0009, .0011, .0008, .0013)]
     # his cloak on the ground, then folded, both on the sand under the tree
     from drape import drape
     cl = tile(K, 'cloak', 'rough_linen', .45, '#3f5a42', rough=.95, bump=1.2)
@@ -154,7 +154,7 @@ def shot(S, n, u):
             q['s'].location = (58 + x, -30 + y, S['zz'] + max(-1, (fall - a) / fall * 1.9)); q['s'].hide_render = a > fall; b = (a - fall) / (1 - fall) * q['T']
             if b > 0:
                 m = (np.abs(X - x) < .24) & (np.abs(Y - y) < .24); d = np.hypot(X[m] - x, Y[m] - y); Z[m] += .0032 * math.exp(-5 * b) * np.sin(130 * (d - .30 * b)) * np.exp(-((d - .30 * b) / .035) ** 2)
-            for i, c in enumerate(q['c']): h = .9 * b - 4.9 * b * b; c.hide_render = b <= 0 or h < 0; aa = i * 1.047 + q['p'] * 9; c.location = (58 + x + (.01 + .16 * b) * math.cos(aa), -30 + y + (.01 + .16 * b) * math.sin(aa), S['zz'] + h)
+            for i, c in enumerate(q['c']): k1, k2, k3 = r.uniform(.35, 1.05), r.uniform(-.35, .35), r.uniform(.06, .26); h = k1 * b - 4.9 * b * b; c.hide_render = b <= 0 or h < 0; aa = i * .698 + k2 + q['p'] * 9; c.location = (58 + x + (.006 + k3 * b) * math.cos(aa), -30 + y + (.006 + k3 * b) * math.sin(aa), S['zz'] + h)
         S['pw'].data.vertices.foreach_set('co', np.stack([X, Y, Z], -1).reshape(-1).astype(np.float32)); S['pw'].data.update()
     e, q = camera_move(s, u)
     if dust:

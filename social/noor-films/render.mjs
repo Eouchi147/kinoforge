@@ -6,7 +6,7 @@ const srv=http.createServer((q,r)=>{const f=path.join(root,decodeURIComponent(q.
 const br=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}), pg=await br.newPage({viewport:{width:F.size[0],height:F.size[1]}})
 pg.on('pageerror',e=>{console.error('page',e);process.exit(1)}); pg.on('console',m=>m.type()=='error'&&console.error(m.text()))
 await pg.goto(`http://127.0.0.1:${srv.address().port}/noor-films/${F.page||'film.html'}`); if(!th){await pg.waitForFunction(()=>typeof init=='function');await pg.evaluate(f=>init(f),F)}
-const shot=async(t,q=93)=>{await pg.evaluate(t=>frame(t),t);return pg.screenshot({type:'jpeg',quality:q})}
+const shot=async(t,q=93)=>{await pg.evaluate(t=>frame(t),t);for(let k=0;;k++)try{return await pg.screenshot({type:'jpeg',quality:q,timeout:120000})}catch(e){if(k>2)throw e}}
 if(th){await pg.evaluate(([k,r])=>thumb(k,r),[a,b]);fs.writeFileSync(`${out}/${a}-thumb.jpg`,await pg.screenshot({type:'jpeg',quality:92}))}
 else if(a=='cues')fs.writeFileSync(`${out}/${path.basename(tl,'.json')}.cues.json`,JSON.stringify(await pg.evaluate(()=>window.CUES||[])))
 else if(a=='at'){for(const t of b.split(','))fs.writeFileSync(`${out}/${path.basename(tl,'.json')}-${t}.jpg`,await shot(+t,88))}
