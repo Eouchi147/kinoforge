@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- 06:30 Residual Continuum voice lane: run 51724607512 failed (free voices used up for the day), so oldest-needle keeps its first take with one sentence cut out: rc/takes/oldest-needle__d2b.mp3. Nothing new recorded. On branch claude/project-thread-u8mqlb only.
 - 04:28 Residual Continuum voice lane: oldest-needle (19.95) voiced again, last line rewritten on the owner's answer; the lane keeps its takes in the branch (rc-voices is full). Free voices. On branch claude/project-thread-u8mqlb only.
 
 ## 22 Dec 2026
