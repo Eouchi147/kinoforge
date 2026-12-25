@@ -174,13 +174,15 @@ def s11(t):  # the end of the story, seen from the door of the cave
 def s12(t):  # only those who stood
     return temple(t, 9., 1.05 + .25 * e_((t - N['stood'] + .5) / 1.2), 0, True)
 B.T, B.N, B.C, F.T = T, N, C, T; B.SC = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12]; B.MIX = [1., 1.4, 1.4, 1.4, 1.2, 1.6, 1.4, 1.5, 1.6, 1.4, 1.5, 1.6]; B.PUSH = [(1, 1.16, 545, 1200), (1, 1.05, 540, 900), (1.05, 1, 540, 860), (1, 1.05, 420, 1100), (1, 1.07, 740, 1420), (1, 1.05, 700, 800), (1, 1.06, 540, 1000), (1.04, 1, 540, 960), (1, 1.03, 540, 1000), (1, 1.05, 540, 1100), (1, 1, 540, 960), (1, 1.10, 540, 900), (1.05, 1, 420, 1000)]
-Q0, Q1 = T['quiet'][0]
+Q0, Q1 = T['quiet'][0]; LIT = {10}
+def tone(t0): return (INK * .55, PAP * 1.02) if sum(c <= t0 + .3 for c in C) in LIT else (CREAM, INK * .28)
 def frame(t):
     img = B.scene(t); v = e_((t - T['black']) / 1.2); img = img * (1 - v) + INK * .16 * v; n = int(t * FPS); fl = 1 + .012 * math.sin(n * 1.7) + .010 * math.sin(n * .63); img = img * (VIG * fl)[..., None]; img = cv2.warpAffine(img.astype(np.float32), np.float32([[1, 0, .7 * math.sin(n * 1.3)], [0, 1, .9 * math.sin(n * .9)]]), (W, Hh), borderMode=cv2.BORDER_REFLECT); img = img + np.roll(GR[n % 8] * .024, (n * 137) % 900, 0)[..., None]; r = np.random.default_rng(n)
     for _ in range(int(r.integers(0, 4))): x, y = r.integers(0, W), r.integers(0, Hh); cv2.circle(img, (int(x), int(y)), int(r.integers(1, 4)), (.12, .1, .08) if r.random() < .6 else (.95, .9, .8), -1, cv2.LINE_AA)
     for t0, t1, en, ar in T['say']:
-        al = float(ease((t - t0) / .22) * ease((t1 - t) / .18))
-        if al > 0: L = B.lines(en, 84); y = 1500 - 46 * (len(L) - 1); [text(img, s, y + 92 * i, min(84, int(84 * 980 / fell(84).getlength(s))), al, CREAM, sh=.92, halo=INK * .28) for i, s in enumerate(L)]; f_ = ImageFont.truetype(str(H / 'Amiri-Bold.ttf'), 62).getlength(ar, direction='rtl', language='ar'); text(img, ar, 1650 if len(L) > 1 else 1625, min(62, int(62 * 980 / f_)), al, CREAM, sh=.92, ar=True, halo=INK * .28)
+        al = float(ease((t - t0) / .22) * ease((t1 - t) / .18)); cw, ha = tone(t0)
+        if al > 0 and cw is not CREAM: img = B.wash(img, al)
+        if al > 0: L = B.lines(en, 84); y = 1500 - 46 * (len(L) - 1); [text(img, s, y + 92 * i, min(84, int(84 * 980 / fell(84).getlength(s))), al, cw, sh=.92, halo=ha) for i, s in enumerate(L)]; f_ = ImageFont.truetype(str(H / 'Amiri-Bold.ttf'), 62).getlength(ar, direction='rtl', language='ar'); text(img, ar, 1650 if len(L) > 1 else 1625, min(62, int(62 * 980 / f_)), al, cw, sh=.92, ar=True, halo=ha)
     out = float(ease((Q1 + .3 - t) / .5))
     if Q0 - .2 < t < Q1 + .4:
         for i, (s, a) in enumerate((('إِذْ أَوَى ٱلْفِتْيَةُ إِلَى ٱلْكَهْفِ', .1), ('فَقَالُوا۟ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ', 3.1), ('وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا', 9.5))): B.verse(img, s, 150 + 98 * i, 70, float(ease((t - Q0 - a) / .7)) * out)

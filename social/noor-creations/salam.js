@@ -41,7 +41,7 @@ function phrase(t) { // whole, then in two halves, then what each half means
 }
 function throat(t) { // where the sound is made: the mouth and the throat, cut open
   paper('#DCE7E4', '#A9C2C0'); const u = t - B2, sq = sm(at(t, s(6) + K[6].d * .72, s(6) + K[6].d * .86)) * (1 - .75 * sm(at(t, e(7) + .3, e(7) + .9))) , v = say(7, 4, t, [1.5, .9, 1, 1]), air = sm(at(t, s(6) + K[6].d * .3, s(6) + K[6].d * .45)), find = sm(at(t, s(6) + K[6].d * .18, s(6) + K[6].d * .34));
-  c.save(); const z = .75 + .02 * Math.sin(u * .5); c.translate(552, 905); c.scale(z, z); c.translate(-520, -940);
+  c.save(); const z = .72 + .02 * Math.sin(u * .5); c.translate(552, 884); c.scale(z, z); c.translate(-520, -940);
   const head = D('M250 1500C262 1330 250 1220 214 1120C130 980 120 760 200 600C280 440 470 372 640 420C770 456 836 552 838 640C840 690 826 706 840 736C860 780 902 820 900 846C898 868 858 872 850 886C842 900 868 924 862 944C858 958 838 962 838 972C840 984 862 994 854 1018C846 1040 826 1044 822 1062C816 1092 830 1130 790 1156C750 1180 690 1168 650 1190C610 1214 600 1290 612 1500Z');
   c.save(); c.shadowColor = 'rgba(30,50,55,.35)'; c.shadowBlur = 60; c.shadowOffsetY = 24; fill(head, lin(200, 420, 860, 1300, '#F0B594', '#D98E70')); c.restore(); inside(head, () => { c.fillStyle = 'rgba(255,255,255,.12)'; c.fill(ell(420, 520, 380, 220, -.3)) });
   const px = 448 - 0, nar = 1 - .74 * sq, w0 = 46; // the way of the air

@@ -13,7 +13,7 @@ for i, b in enumerate(D['beats']):
     n = [len(x[0].split()) for x in b]
     if takes == '-': dur = sum(n) / rate + .2; ws = [k / rate for k in range(sum(n))]
     else:
-        f = f'{takes}/{film}-{i:02d}__{voice}'; T = json.load(open(f + '.json')); dur = T['duration']; hw = [w[0] for w in T['words']] or [0]; k = sum(n)
+        f = f'{takes}/{film}-{i:02d}__{voice}'; f = f if os.path.exists(f + '.json') else f'{takes}/{film}-f{i:02d}__{voice}'; T = json.load(open(f + '.json')); dur = T['duration']; hw = [w[0] for w in T['words']] or [0]; k = sum(n)
         ends = [w[1] for w in T['words']] or [dur]; dur = min(dur, ends[-1] + .3)
         ws = hw if len(hw) == k else [.1 + j * (dur - .5) / k for j in range(k)] if len(hw) < .88 * k else [hw[min(len(hw) - 1, round(j * (len(hw) - 1) / max(1, k - 1)))] for j in range(k)]
         clips.append({'file': f + '.mp3', 'at': round(t, 3), 'dur': dur})

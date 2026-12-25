@@ -117,7 +117,7 @@ def river(t, night=1., box=None, flow=0., dawn=0., pal=None, moon=True, front=(1
     if pal: palace(e, *pal, t, night)
     if box: x, y, s = box; b = 4 * math.sin(t * 1.3) * s / 200; ripples(e, x, y + b, s, t); e.fill(arc(x + .06 * s, y + b + .10 * s, .62 * s, .16 * s, 0, 6.28, 40), .10, lambda X, Y: Y + 5 * np.sin(X / 30 + t * 2), soft=5); chest(e, x, y + b, s, .035 * math.sin(t * .9), 0, .56 if night else .66, .07)
     for k, sd in ((0, -1), (1, 1)):
-        if front[k]: u = front[k]; o = (1 - u) * 520; reeds(e, 20 + k, -60 - o if sd < 0 else 760 + o, 300 - o if sd < 0 else 1140 + o, 15, Hh - 40, 900, t)
+        if front[k]: u = front[k]; o = (1 - u) * 520; reeds(e, 20 + k, -130 - o if sd < 0 else 930 + o, 150 - o if sd < 0 else 1210 + o, 12, Hh - 40, 900, t)  # they frame the river and leave the words free
     return e
 
 # ---- the ten pictures ----
@@ -199,14 +199,18 @@ def verse(img, s, y, z, al):
 def lines(s, z, w=980):  # one line if it fits, otherwise two of about the same length
     if fell(z).getlength(s) <= w: return [s]
     q = s.split(); k = min(range(1, len(q)), key=lambda i: abs(fell(z).getlength(' '.join(q[:i])) - fell(z).getlength(' '.join(q[i:])))); return [' '.join(q[:k]), ' '.join(q[k:])]
-LOGO = cv2.imread(str(H.parent / 'noor-films/brand/stacked-reverse.png'), -1); Q0, Q1 = T['quiet'][0]
+LOGO = cv2.imread(str(H.parent / 'noor-films/brand/stacked-reverse.png'), -1); Q0, Q1 = T['quiet'][0]; LIT = {3, 6, 8}  # pictures in daylight: dark words on them, light words everywhere else
+_w = np.zeros((Hh // 8, W // 8), np.float32); _w[int(1420 / 8):int(1690 / 8), 14:W // 8 - 14] = 1; WASH = cv2.resize(cv2.GaussianBlur(_w, (0, 0), 9), (W, Hh))[..., None]
+def wash(img, al): return img * (1 - .62 * al * WASH) + PAP * .97 * (.62 * al * WASH)  # the paper shows through behind dark words, so lines never run into the letters
+def tone(t0): return (INK * .55, PAP * 1.02) if sum(c <= t0 + .3 for c in C) in LIT else (CREAM, INK * .28)
 def frame(t):
     img = scene(t); v = e_((t - T['black']) / 1.2); img = img * (1 - v) + INK * .16 * v; n = int(t * FPS); fl = 1 + .012 * math.sin(n * 1.7) + .010 * math.sin(n * .63); img = img * (VIG * fl)[..., None]; img = cv2.warpAffine(img.astype(np.float32), np.float32([[1, 0, .7 * math.sin(n * 1.3)], [0, 1, .9 * math.sin(n * .9)]]), (W, Hh), borderMode=cv2.BORDER_REFLECT); img = img + np.roll(GR[n % 8] * .024, (n * 137) % 900, 0)[..., None]; r = np.random.default_rng(n)
     for _ in range(int(r.integers(0, 4))): x, y = r.integers(0, W), r.integers(0, Hh); cv2.circle(img, (int(x), int(y)), int(r.integers(1, 4)), (.12, .1, .08) if r.random() < .6 else (.95, .9, .8), -1, cv2.LINE_AA)
     for t0, t1, en, ar in T['say']:
-        al = float(ease((t - t0) / .22) * ease((t1 - t) / .18))
+        al = float(ease((t - t0) / .22) * ease((t1 - t) / .18)); cw, ha = tone(t0)
+        if al > 0 and cw is not CREAM: img = wash(img, al)
         if al > 0:
-            L = lines(en, 84); y = 1500 - 46 * (len(L) - 1); [text(img, s, y + 92 * i, min(84, int(84 * 980 / fell(84).getlength(s))), al, CREAM, sh=.92, halo=INK * .28) for i, s in enumerate(L)]; f_ = ImageFont.truetype(str(H / 'Amiri-Bold.ttf'), 62).getlength(ar, direction='rtl', language='ar'); text(img, ar, 1650 if len(L) > 1 else 1625, min(62, int(62 * 980 / f_)), al, CREAM, sh=.92, ar=True, halo=INK * .28)
+            L = lines(en, 84); y = 1500 - 46 * (len(L) - 1); [text(img, s, y + 92 * i, min(84, int(84 * 980 / fell(84).getlength(s))), al, cw, sh=.92, halo=ha) for i, s in enumerate(L)]; f_ = ImageFont.truetype(str(H / 'Amiri-Bold.ttf'), 62).getlength(ar, direction='rtl', language='ar'); text(img, ar, 1650 if len(L) > 1 else 1625, min(62, int(62 * 980 / f_)), al, cw, sh=.92, ar=True, halo=ha)
     out = float(ease((Q1 + .3 - t) / .5))
     if Q0 - .2 < t < Q1 + .4:
         for i, (s, a) in enumerate((('وَلَا تَخَافِى وَلَا تَحْزَنِىٓۖ', .1), ('إِنَّا رَآدُّوهُ إِلَيْكِ', 5.0), ('وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ', 8.6))): verse(img, s, 308 + 112 * i, 76, float(ease((t - Q0 - a) / .7)) * out)
