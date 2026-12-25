@@ -1,0 +1,159 @@
+{
+"title": "The map comes out at night",
+"series": "Creations of Allah",
+"layout": "creations",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 6:97: He made the stars for you, to guide you through the darkness of land and sea",
+"Qur'an 16:16: and by the stars they find their way",
+"Apollo 8 air to ground transcript (apollo8.spacelog.org): program 01 started by mistake, \"it was my goof\", and \"Jim had to use Rigel and Sirius\"",
+"Apollo software documentation (Delco, archived at ibiblio): P01 is the prelaunch program that sets up the platform before launch",
+"Paris Observatory, Etymological Dictionary of Astronomy: Rigel, from the Arabic for foot"
+],
+"beats": [
+[
+[
+"He pressed the wrong keys.",
+"لقد ضغط المفاتيح الخطأ."
+],
+[
+"December 1968. Three men are flying home from the moon.",
+"ديسمبر 1968. ثلاثة رجال عائدون من القمر."
+],
+[
+"And now their computer thinks the ship is still on the launch pad, on earth.",
+"والآن يظنّ حاسوبهم أن المركبة ما زالت على الأرض، على منصّة الإطلاق."
+],
+[
+"It no longer knows which way it is facing.",
+"ولم يعد يعرف وجهتها."
+]
+],
+[
+[
+"Out here there is no road, no sign, no shore.",
+"لا طريق هنا، ولا علامة، ولا شاطئ."
+],
+[
+"So Jim Lovell does the oldest thing a lost traveller can do.",
+"ففعل جيم لوفيل أقدم ما يفعله مسافر تائه."
+],
+[
+"He looks for a star.",
+"بحث عن نجم."
+]
+],
+[
+[
+"He finds two. One of them is called Rigel.",
+"فوجد نجمين، أحدهما اسمه رِيجل."
+],
+[
+"He gives the computer the numbers, and they fly home.",
+"فأعطى الحاسوب الأرقام، وعادوا إلى الأرض."
+]
+],
+[
+[
+"That name is Arabic. It means foot.",
+"وأصل الاسم عربيّ: رِجل الجوزاء."
+],
+[
+"The foot of a giant in the sky.",
+"رِجل عملاق رسمه الناس بين النجوم."
+],
+[
+"Long before rockets, people crossed the desert by the stars.",
+"قبل الصواريخ بزمن طويل، عبر الناس الصحراء على هدي النجوم."
+],
+[
+"And the Qur'an told them who had put them there, and why.",
+"وأخبرهم القرآن من الذي جعلها هناك، ولماذا."
+]
+],
+[
+[
+"Look where He hung that map.",
+"انظر أين علّق تلك الخريطة."
+],
+[
+"In the dark.",
+"في الظلام."
+],
+[
+"At noon the stars are still up there. You just cannot see them.",
+"في الظهيرة النجوم في مكانها، لكنك لا تراها."
+]
+],
+[
+[
+"Maybe it is dark where you are.",
+"ربما كان الظلام حولك الآن."
+],
+[
+"Maybe you were the one who pressed the wrong key.",
+"وربما كنت أنت من ضغط المفتاح الخطأ."
+],
+[
+"Look up.",
+"انظر إلى الأعلى."
+],
+[
+"This is when the map comes out.",
+"ففي هذا الوقت تظهر الخريطة."
+]
+]
+],
+"cover": "Lost between moon and earth",
+"caption": [
+"One wrong key, and the ship no longer knew where it was.",
+"Then the pilot looked out of the window.",
+"Who or what do you look to when you are lost?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Stars",
+"Space",
+"Guidance"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic A dark cabin the size of a cupboard, seen from the side, floating in black. One finger comes down on a keypad. The green numbers jump to 01, a red lamp lights, and behind the little window the stars begin to slide."
+],
+[
+1,
+"pic Pull back and back: the ship is one white dot. A small blue Earth on the right, a grey moon on the left, and nothing else, no line, no arrow, no ground, from one edge of the frame to the other."
+],
+[
+2,
+"pic An eye at a round eyepiece. In it, thousands of points drift by; one blue white point is caught in thin crosshairs, then a second. The red lamp goes out. The ship turns by a finger's width and its nose points at the blue dot."
+],
+[
+3,
+"pic Hold on that one blue white star. The black around it warms into desert night: below it dunes, a line of camels with one small lantern at the front, a hand pointing up at the stars. Lines join the stars into the leg and foot of a giant."
+],
+[
+4,
+"pic The desert turns to bright noon in one second: white sky, burning sand, not one star. A thin pencil draws the same stars back in where they still are, behind the blue. Then night falls again and they light up exactly on the pencil marks."
+],
+[
+5,
+"pic A person sits on the kerb of an empty street, head down, phone out of battery in the hand, one street lamp above. The lamp flickers and goes out. For a moment everything is black. Then, over the roofs, the whole sky is full."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "وَهُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلنُّجُومَ لِتَهْتَدُوا۟ بِهَا فِى ظُلُمَٰتِ ٱلْبَرِّ وَٱلْبَحْرِ ۗ قَدْ فَصَّلْنَا ٱلْءَايَٰتِ لِقَوْمٍۢ يَعْلَمُونَ",
+"en": "And it is He who placed for you the stars that you may be guided by them through the darknesses of the land and sea. We have detailed the signs for a people who know.",
+"ref": "Qur'an 6:97"
+}
+]
+}

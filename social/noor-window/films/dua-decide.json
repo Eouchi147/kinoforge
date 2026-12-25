@@ -1,8 +1,8 @@
 {
- "total": 24.1,
+ "total": 23.56,
  "seed": 26,
- "melt": 13.04,
- "end": 20.7,
+ "melt": 12.88,
+ "end": 20.16,
  "rows": [
   {
    "y": 472,
@@ -11,13 +11,13 @@
    "words": [
     [
      "اللَّهُمَّ",
-     3.13,
-     3.94
+     2.97,
+     3.77
     ],
     [
      "إِنِّي",
-     3.97,
-     4.44
+     3.8,
+     4.28
     ]
    ]
   },
@@ -28,8 +28,8 @@
    "words": [
     [
      "أَسْتَخِيرُكَ",
-     4.67,
-     5.57
+     4.51,
+     5.41
     ]
    ]
   },
@@ -40,8 +40,8 @@
    "words": [
     [
      "بِعِلْمِكَ",
-     5.74,
-     6.45
+     5.58,
+     6.29
     ]
    ]
   }
@@ -49,23 +49,23 @@
  "say": [
   [
    0.4,
-   2.83,
+   2.67,
    "When you|cannot decide.",
    "",
    1388,
    58
   ],
   [
-   6.85,
-   12.89,
+   6.69,
+   12.73,
    "O Allah, You know. I ask You|to choose what is good for me.",
    "Sahih al-Bukhari 1166",
    1388,
    58
   ],
   [
-   13.94,
-   20.5,
+   13.78,
+   19.96,
    "It is the start of a longer prayer.|The rest is in the caption.",
    "Sahih al-Bukhari 1166",
    1398,
@@ -74,28 +74,40 @@
  ],
  "voice": [
   {
+   "take": "dua-decide-f00__d",
+   "start": 0,
+   "stop": 1.82,
+   "at": 0.45
+  },
+  {
    "take": "dua-decide__weston",
    "start": 0,
    "stop": 1.11,
-   "at": 3.08,
+   "at": 2.92,
    "tempo": 0.88
   },
   {
    "take": "dua-decide__weston",
    "start": 1.11,
    "stop": 1.64,
-   "at": 4.64,
+   "at": 4.48,
    "tempo": 0.88
   },
   {
    "take": "dua-decide__weston",
    "start": 1.64,
    "stop": 2.35,
-   "at": 5.69,
+   "at": 5.53,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-decide-f01__d",
+   "start": 0,
+   "stop": 4.1,
+   "at": 13.88
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

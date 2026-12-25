@@ -1,0 +1,135 @@
+{
+"title": "ما معنى اقرأ؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"القرآن 96:1: أول ما نزل",
+"صحيح البخاري 3: ما أنا بقارئ",
+"القرآن 29:48: لم يكن يتلو كتابًا ولا يخطه بيمينه",
+"الصحاح ولسان العرب، مادة قرأ: قرأت الشيء قرآنًا: جمعته وضممت بعضه إلى بعض؛ وفيه قول آخر: قرأت أي لفظت وألقيت",
+"سنن الترمذي 2914: اقرأ وارتق ورتل"
+],
+"beats": [
+[
+[
+"اقْرَأْ.",
+"Read."
+],
+[
+"هَذِهِ أَوَّلُ كَلِمَةٍ نَزَلَتْ مِنَ الْقُرْآنِ.",
+"This was the first word of the Qur'an to come down."
+]
+],
+[
+[
+"جَاءَتْ فِي غَارٍ، إِلَى مَنْ لَمْ يَقْرَأْ كِتَابًا قَطُّ.",
+"It came in a cave, to one who had never read a book."
+],
+[
+"قَالَ النَّبِيُّ ﷺ: مَا أَنَا بِقَارِئٍ.",
+"The Prophet, peace be upon him, said: I am not one who reads."
+],
+[
+"فَعَادَتِ الْكَلِمَةُ ثَانِيَةً، وَثَالِثَةً.",
+"But the word came back, a second time, and a third."
+]
+],
+[
+[
+"وَأَصْلُ الْقِرَاءَةِ عِنْدَ كَثِيرٍ مِنْ أَهْلِ اللُّغَةِ: الْجَمْعُ وَالضَّمُّ.",
+"Many scholars of the language say its root means: to gather and join."
+],
+[
+"تَضُمُّ حَرْفًا إِلَى حَرْفٍ، فَتُولَدُ كَلِمَةٌ.",
+"You join letter to letter, and a word is born."
+],
+[
+"ثُمَّ كَلِمَةً إِلَى كَلِمَةٍ، فَيُولَدُ مَعْنًى.",
+"Then word to word, and a meaning is born."
+]
+],
+[
+[
+"تَقْرَأُ مِنْ وَرَقَةٍ، وَتَقْرَأُ مِنْ قَلْبِكَ.",
+"You read from a page, and you read from your heart."
+]
+],
+[
+[
+"وَسَتَعُودُ الْكَلِمَةُ مَرَّةً أُخْرَى، فِي الْآخِرَةِ.",
+"And the word will come back once more, in the next life."
+],
+[
+"يُقَالُ لِصَاحِبِ الْقُرْآنِ: اقْرَأْ، وَارْتَقِ.",
+"The friend of the Qur'an will be told: read, and rise."
+],
+[
+"وَمَكَانُهُ عِنْدَ آخِرِ آيَةٍ يَقْرَؤُهَا.",
+"His place is at the last verse he reads."
+]
+],
+[
+[
+"فَكَمْ آيَةً مَعَكَ الْآنَ؟",
+"So how many verses do you have with you now?"
+],
+[
+"زِدْهَا وَاحِدَةً.",
+"Add one."
+]
+]
+],
+"cover": "The first word",
+"caption": [
+"One word came down in a cave near Mecca.",
+"It came to a man who had never read a book.",
+"How many verses do you carry with you?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Iqra",
+"Reading"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic A page of deep black, the inside of a cave. One dot of light, the mouth of the cave, far away. The light grows until it is a sheet of empty paper."
+],
+[
+1,
+"pic A closed book, a reed pen that has never been wet, an inkwell with a dry rim."
+],
+[
+2,
+"pic Loose letters lie on the page like scattered seeds. They roll towards each other, touch, and hold."
+],
+[
+3,
+"pic The joined words lift off the paper and settle in a small wooden box that closes with a soft click. The page is empty, the box is full."
+],
+[
+4,
+"pic A line of ink climbs the page and becomes a stair, one step for each short stroke of the pen."
+],
+[
+5,
+"pic The stair stops in the air. The pen waits beside it, wet, above the place of the next step."
+]
+],
+"verses": [
+{
+"after": 1,
+"ar": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+"en": "Recite in the name of your Lord who created -",
+"ref": "Qur'an 96:1"
+}
+]
+}

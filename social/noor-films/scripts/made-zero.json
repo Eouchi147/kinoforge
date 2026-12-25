@@ -1,0 +1,154 @@
+{
+"title": "The empty space that runs the world",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Menso Folkerts (University of Munich), \"The Early Texts on Hindu Arabic Calculation\": al-Khwarizmi's book on how the Indians count (Baghdad, about 825), nine signs and a small circle put in a place to show that it is empty",
+"Science Friday, \"The Origin of the Word Zero\": shunya (empty) in India, sifr (empty) in Arabic, then both \"zero\" and \"cipher\"; Fibonacci learned these numbers from a teacher in what is now Algeria",
+"Dirk Struik, \"The Prohibition of the Use of Arabic Numerals in Florence\" (1968), and the Swiss National Museum, blog on the arrival of the numerals: in 1299 the guild of the money changers of Florence forbade the new numbers in their account books; the usual explanation is that they were too easy to falsify (the film says \"people say\")"
+],
+"beats": [
+[
+[
+"Write five hundred. Now rub out the zeros.",
+"اكتب خمسمئة، ثم امحُ الأصفار."
+],
+[
+"They mean nothing, right?",
+"فهي لا تعني شيئًا، أليس كذلك؟"
+],
+[
+"You just lost four hundred and ninety five.",
+"لقد خسرت للتوّ أربعمئة وخمسة وتسعين."
+]
+],
+[
+[
+"This little circle was not born in Baghdad.",
+"هذه الدائرة الصغيرة لم تولد في بغداد."
+],
+[
+"It came from India. They called it: empty.",
+"جاءت من الهند، وكان اسمها هناك: الفارغ."
+]
+],
+[
+[
+"Twelve hundred years ago, a scholar in Baghdad",
+"قبل ألف ومئتي عام، كتب عالم في بغداد"
+],
+[
+"wrote a book about how the Indians count.",
+"كتابًا عن حساب أهل الهند."
+],
+[
+"With nine signs, he explained, you can write any number.",
+"وبيّن أنك بتسعة أشكال تكتب أيّ عدد."
+],
+[
+"And if a place is empty, do not leave it empty.",
+"وإذا خلا مكان فلا تتركه خاليًا."
+],
+[
+"Put the small circle there, to keep the seat.",
+"ضع فيه دائرة صغيرة تحفظ المكان."
+]
+],
+[
+[
+"An Italian boy learned it in what is now Algeria,",
+"تعلّمها فتى إيطالي فيما يُعرف اليوم بالجزائر،"
+],
+[
+"and took it home.",
+"وحملها إلى بلده."
+],
+[
+"Its Arabic name came along.",
+"وسافر معها اسمها العربي: صِفر."
+],
+[
+"From that one word, we got two: zero, and cipher.",
+"ومنه جاءت كلمتان: زيرو، وشيفرة."
+]
+],
+[
+[
+"Then, in 1299, the money changers of Florence said:",
+"ثم في عام 1299 قال صرّافو فلورنسا:"
+],
+[
+"not in our account books.",
+"لا نريدها في دفاترنا."
+],
+[
+"Why? People say it was too easy to cheat.",
+"لماذا؟ يقال لأن الغشّ بها سهل."
+],
+[
+"Give a zero a small tail, and it is a six. Or a nine.",
+"أضف إلى الصفر ذيلًا صغيرًا، فيصير ستة أو تسعة بأرقامهم."
+]
+],
+[
+[
+"You can see who won.",
+"وأنت تعرف من انتصر."
+],
+[
+"Your phone does everything with only two signs.",
+"هاتفك يفعل كل شيء برمزين اثنين فقط."
+],
+[
+"And one of them is nothing.",
+"وأحدهما: لا شيء."
+]
+]
+],
+"cover": "Nothing, and it was banned",
+"caption": [
+"Write 500. Now rub out the nothing.",
+"The bankers of Florence did not want this sign in their books.",
+"Where did you meet it first this morning?"
+],
+"tags": [
+"Islam",
+"Mathematics",
+"Zero",
+"History",
+"Science",
+"India"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic The number 500 stands on the bench in heavy brass. A finger flicks the two round zeros off the table. The 5 is suddenly alone, and very small."
+],
+[
+1,
+"pic The two zeros roll along the bench like wheels and stop on a tray of fine sand, where a finger has drawn nine signs."
+],
+[
+2,
+"pic A book opens beside the sand. The nine signs climb onto the page and stand in a row; there is a gap, and the small circle hurries to fill it."
+],
+[
+3,
+"pic The circle crosses the sea on a boy's writing board. On the far shore it splits in two: one half becomes a zero, the other a small lock."
+],
+[
+4,
+"pic A merchant's account book at night. A pen adds one tiny tail to a zero: it is a six. Another tail, on another zero: a nine. A heavy stamp comes down on the page."
+],
+[
+5,
+"pic The stamp lifts. Under it the zero is still there. It rolls off the page into a phone lying on the bench, and the screen lights up."
+]
+]
+}

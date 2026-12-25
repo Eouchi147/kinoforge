@@ -1,0 +1,172 @@
+{
+"title": "Al-Musawwir, the One Who Shapes",
+"series": "The Names",
+"layout": "names",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 59:24, and 3:6: He shapes you in the wombs as He wills",
+"Lisan al-Arab, root s w r, and Tafsir al-Baghawi on 59:24: He gives every thing its own shape, and marks that tell one from another",
+"Sahih al-Bukhari 7314 and 5305, and Sahih Muslim 1500: the man whose son was born black, the red camels and the ash coloured one, a root pulled it; he was not allowed to deny the boy",
+"Fath al-Bari on 5305: the \"root\" here is ancestry, compared to the root of a tree"
+],
+"beats": [
+[
+[
+"Everybody in the family photo has the same hair.",
+"في صورة العائلة، للجميع الشعر نفسه."
+],
+[
+"Except you.",
+"إلا أنت."
+],
+[
+"And at every wedding they ask: where did you come from?",
+"وفي كل عرس يسألونك: من أين جئت أنت؟"
+],
+[
+"There is a Name for that moment.",
+"لتلك اللحظة اسم."
+],
+[
+"the One who gives everything its own shape",
+"الْمُصَوِّرُ",
+"say"
+]
+],
+[
+[
+"A man from the desert came to the Prophet, peace be upon him.",
+"جاء رجل من البادية إلى النبي ﷺ."
+],
+[
+"My wife has had a boy, he said, and he is black.",
+"فقال: إن امرأتي ولدت غلامًا أسود،"
+],
+[
+"I cannot accept that he is mine.",
+"وإني أنكرته."
+]
+],
+[
+[
+"And the Prophet asked him: do you have camels?",
+"فقال له النبي ﷺ: هل لك من إبل؟"
+],
+[
+"Yes.",
+"قال: نعم."
+],
+[
+"What colour are they? Red.",
+"قال: فما ألوانها؟ قال: حُمر."
+],
+[
+"Is there a grey one among them?",
+"قال: هل فيها من أورق؟ أي رماديّ."
+]
+],
+[
+[
+"There is.",
+"قال: إن فيها لوُرقًا."
+],
+[
+"And where did that one come from?",
+"قال: فأنّى تُرى ذلك جاءها؟"
+]
+],
+[
+[
+"The man said: some old root must have pulled it.",
+"قال: يا رسول الله، عِرق نزعها."
+],
+[
+"Then maybe, said the Prophet, an old root pulled your son.",
+"قال النبي ﷺ: ولعلّ هذا عِرق نزعه."
+],
+[
+"And he did not let him reject the boy.",
+"ولم يرخّص له في الانتفاء منه."
+]
+],
+[
+[
+"Before anyone had an opinion about your face:",
+"قبل أن يكون لأحد رأي في وجهك:"
+]
+],
+[
+[
+"Perhaps, far back, somebody you never met had your hair.",
+"ربما كان لأحد أجدادك البعيدين شعرك هذا."
+],
+[
+"Stand in the middle of the photo.",
+"قف في وسط الصورة."
+]
+]
+],
+"flags": [
+"The father in this hadith is worried because his newborn son is black, and the film says so in his own words. The answer shows him he is wrong; please check that you are happy to hear that sentence."
+],
+"cover": "You look like nobody here",
+"caption": [
+"Everybody in the family photo has the same hair. Except you.",
+"A father once said out loud what your aunts only whisper. The answer he got was about camels.",
+"Whose eyes did you get?"
+],
+"tags": [
+"Islam",
+"Family",
+"NamesOfAllah",
+"Identity",
+"Hadith"
+],
+"page": "/family",
+"notes": [
+[
+0,
+"pic A family lines up for a photograph, seen from behind: seven heads of straight black hair in a row, and in the middle of them one blaze of red curls. The camera flash hits."
+],
+[
+1,
+"pic In the white of the flash, small dark squares: windows, tall, round, crooked, no two alike. The white fades to night, and the windows light up and write the Name."
+],
+[
+1,
+"pic One crooked window is the opening of a desert tent in the morning wind. In front of it, on a line, one very small blanket."
+],
+[
+2,
+"pic A herd lies in the sand behind the tent. The camera walks along the backs of the camels: red brown, red brown, red brown."
+],
+[
+3,
+"pic At the end of the red row stands one young camel the colour of ash. It chews, and looks straight at us."
+],
+[
+4,
+"pic Under its feet the sand opens in a clean cut. The root of an old tree goes down and down, and far below, in the dark, it holds one ash coloured thread."
+],
+[
+5,
+"pic The thread leads into a warm red darkness. Nothing to see. Only the slow beat of a heart."
+],
+[
+6,
+"pic A staircase wall full of family photographs. We climb past them into the past, the frames get older. In the last one, brown and cracked, a woman from another century stands with her back to us. Her hair is one blaze of curls."
+]
+],
+"verses": [
+{
+"after": 5,
+"ar": "هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+"en": "It is He who forms you in the wombs however He wills. There is no deity except Him, the Exalted in Might, the Wise.",
+"ref": "Qur'an 3:6"
+}
+]
+}

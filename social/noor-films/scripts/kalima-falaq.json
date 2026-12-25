@@ -1,0 +1,146 @@
+{
+"title": "ما معنى الفلق؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"القرآن 113:1",
+"القرآن 6:95: يفلق الحب والنوى",
+"القرآن 6:96: يفلق الصبح",
+"القرآن 26:63: انفلق البحر لموسى",
+"المحكم ولسان العرب، مادة فلق: الفلق ما انفلق من عمود الصبح، وقيل هو الصبح، وقيل هو الفجر، وكله راجع إلى معنى الشق؛ وفي الصحاح: ويقال: الخلق كله",
+"تفسير القرطبي 113:1: الفلق الشق، والفلق الصبح، وكل ما انفلق من صبح وحب ونوى وماء فهو فلق"
+],
+"beats": [
+[
+[
+"ضَعْ نَوَاةَ تَمْرٍ فِي كَفِّكَ.",
+"Put a date stone in your palm."
+],
+[
+"صُلْبَةٌ، مُغْلَقَةٌ، كَأَنَّهَا حَجَرٌ.",
+"Hard. Shut. Like a pebble."
+]
+],
+[
+[
+"ادْفِنْهَا فِي التُّرَابِ، وَانْتَظِرْ.",
+"Bury it in the earth, and wait."
+],
+[
+"ثُمَّ تَنْشَقُّ، وَيَخْرُجُ مِنْهَا شَيْءٌ أَخْضَرُ.",
+"Then it splits, and something green comes out."
+]
+],
+[
+[
+"هَذَا الشَّقُّ اسْمُهُ فِي الْعَرَبِيَّةِ: الْفَلْقُ.",
+"In Arabic, that splitting is called: falq."
+],
+[
+"وَفِي الْقُرْآنِ، اللهُ هُوَ الَّذِي يَشُقُّ النَّوَاةَ،",
+"In the Qur'an, it is God who splits the stone,"
+],
+[
+"وَهُوَ الَّذِي يَشُقُّ الصُّبْحَ.",
+"and it is God who splits the morning."
+]
+],
+[
+[
+"يَنْشَقُّ ظَلَامُ اللَّيْلِ، فَيَخْرُجُ الْفَجْرُ.",
+"The dark of the night cracks, and dawn comes out."
+],
+[
+"لِذَلِكَ سَمَّى الْعَرَبُ الصُّبْحَ: الْفَلَقَ.",
+"That is why the Arabs called the morning: falaq."
+]
+],
+[
+[
+"وَلَمَّا وَقَفَ مُوسَى أَمَامَ الْبَحْرِ، انْفَلَقَ.",
+"And when Moses stood before the sea, it split."
+],
+[
+"الْكَلِمَةُ نَفْسُهَا.",
+"The very same word."
+]
+],
+[
+[
+"حِينَ تَخَافُ مِنَ الظَّلَامِ،",
+"When you are afraid of the dark,"
+],
+[
+"الْجَأْ إِلَى مَنْ يَشُقُّهُ.",
+"run to the One who splits it open."
+]
+],
+[
+[
+"وَإِذَا رَأَيْتَ كُلَّ شَيْءٍ أَمَامَكَ مُغْلَقًا،",
+"And when everything in front of you looks shut,"
+],
+[
+"فَتَذَكَّرِ النَّوَاةَ.",
+"remember the date stone."
+]
+]
+],
+"cover": "Shut like a stone",
+"caption": [
+"Put a date stone in your hand. It is hard, and it is shut.",
+"The same word opens it, and the morning, and the sea.",
+"What is closed in front of you tonight?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Falaq",
+"Hope"
+],
+"page": "/protection",
+"notes": [
+[
+0,
+"pic Extreme close: a date stone on rough paper, large as a boulder, one long groove down its middle. Nothing moves."
+],
+[
+1,
+"pic Ink covers it like soil. Darkness. Then a crack runs along the groove, and a thin green tip pushes out, the only colour on the page."
+],
+[
+2,
+"pic The crack in the stone becomes the long stroke of the letter ل in the word فلق."
+],
+[
+3,
+"pic A black page. One thin crack of white paper opens along the horizon and widens over the roofs of a sleeping street."
+],
+[
+4,
+"pic The white crack turns and runs down the page through dark waves. The waves stand up on both sides like hills. The path between them is dry and empty."
+],
+[
+5,
+"pic A dark room with a closed door. Along the bottom of the door, a thin line of morning light."
+],
+[
+6,
+"pic Back to the date stone. This time it lies in the shade of a tall palm, the tree it once was hiding."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+"en": "Say, \"I seek refuge in the Lord of daybreak",
+"ref": "Qur'an 113:1"
+}
+]
+}

@@ -1,8 +1,8 @@
 {
- "total": 20.06,
+ "total": 19.39,
  "seed": 12,
- "melt": 10.22,
- "end": 16.66,
+ "melt": 9.82,
+ "end": 15.99,
  "rows": [
   {
    "y": 566,
@@ -11,8 +11,8 @@
    "words": [
     [
      "بِسْمِ",
-     4.77,
-     5.24
+     4.36,
+     4.83
     ]
    ]
   },
@@ -23,8 +23,8 @@
    "words": [
     [
      "اللَّهِ",
-     5.44,
-     6.02
+     5.04,
+     5.62
     ]
    ]
   }
@@ -32,23 +32,23 @@
  "say": [
   [
    0.4,
-   4.47,
+   4.06,
    "You come home.|Say this at the door.",
    "",
    1388,
    58
   ],
   [
-   6.42,
-   10.07,
+   6.02,
+   9.67,
    "In the name of God.",
    "Sahih Muslim 2018",
    1462,
    58
   ],
   [
-   11.12,
-   16.46,
+   10.72,
+   15.79,
    "Then Satan tells his friends:|no place for you here tonight.",
    "Sahih Muslim 2018",
    1388,
@@ -57,21 +57,33 @@
  ],
  "voice": [
   {
+   "take": "dua-home-f00__d",
+   "start": 0,
+   "stop": 2.54,
+   "at": 0.45
+  },
+  {
    "take": "dua-home__weston",
    "start": 0,
    "stop": 0.27,
-   "at": 4.72,
+   "at": 4.31,
    "tempo": 0.88
   },
   {
    "take": "dua-home__weston",
    "start": 0.27,
    "stop": 1.13,
-   "at": 5.36,
+   "at": 4.95,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-home-f01__d",
+   "start": 0,
+   "stop": 3.81,
+   "at": 10.82
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

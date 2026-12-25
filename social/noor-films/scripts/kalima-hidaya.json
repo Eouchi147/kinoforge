@@ -1,0 +1,132 @@
+{
+"title": "ما معنى الهداية؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"مقاييس اللغة لابن فارس، مادة هدي: أصلان: التقدم للإرشاد، وبعثة لطف؛ والهادية: العصا، لأنها تتقدم ممسكها كأنها ترشده",
+"لسان العرب، مادة هدي: سمّى العصا هاديًا لأنه يمسكها فهي تهديه، تتقدّمه",
+"المفردات للراغب، مادة هدى: الهداية دلالة بلطف، ومنه الهدية",
+"القرآن 1:6: دعاء كل صلاة",
+"القرآن 28:56: الآية المتلوّة",
+"تفسير الطبري 28:56: من أحببت هدايته",
+"القرآن 42:52: وإنك لتهدي إلى صراط مستقيم، أي تدلّ عليه"
+],
+"beats": [
+[
+[
+"عَصَا الْأَعْمَى تَسْبِقُهُ بِخُطْوَةٍ.",
+"A blind man's stick is one step ahead of him."
+],
+[
+"تَلْمِسُ الْأَرْضَ قَبْلَهُ، وَتَدُلُّهُ عَلَى الطَّرِيقِ.",
+"It touches the ground before he does, and shows him the way."
+],
+[
+"وَمِنْ أَسْمَاءِ الْعَصَا عِنْدَ الْعَرَبِ: الْهَادِيَةُ.",
+"And one of the Arabs' names for a stick is: al-hadiya, the guide."
+]
+],
+[
+[
+"فَالْهِدَايَةُ أَنْ تَتَقَدَّمَ غَيْرَكَ لِتُرْشِدَهُ.",
+"So hidaya is to walk ahead of someone, to show them the way."
+],
+[
+"وَمِنَ الْحُرُوفِ نَفْسِهَا: الْهَدِيَّةُ.",
+"And from the very same letters: hadiyya, a gift."
+],
+[
+"فَهِيَ دَلَالَةٌ بِلُطْفٍ.",
+"It is guidance, given gently."
+],
+[
+"نَطْلُبُهَا مِنَ اللهِ فِي كُلِّ صَلَاةٍ.",
+"We ask God for it in every prayer."
+]
+],
+[
+[
+"وَلَكِنْ، مَا الْحِيلَةُ مَعَ ابْنٍ بَعُدَ، أَوْ أُخْتٍ ضَاعَتْ؟",
+"What can you do for a son far away, or a sister who is lost?"
+],
+[
+"تَشْرَحُ، وَتَبْكِي، وَلَا شَيْءَ يَتَغَيَّرُ.",
+"You explain, you cry, and nothing changes."
+]
+],
+[
+[
+"حَتَّى النَّبِيُّ ﷺ أَحَبَّ الْهِدَايَةَ لِرَجُلٍ،",
+"Even the Prophet, peace be upon him, longed for one man to be guided,"
+],
+[
+"فَنَزَلَ عَلَيْهِ:",
+"and this came down to him:"
+]
+],
+[
+[
+"النَّبِيُّ ﷺ يَدُلُّ عَلَى الطَّرِيقِ، وَاللهُ يَفْتَحُ الْقَلْبَ.",
+"The Prophet shows the way. God opens the heart."
+],
+[
+"فَامْشِ أَمَامَ مَنْ تُحِبُّ بِلُطْفٍ.",
+"So walk ahead of the one you love, gently."
+],
+[
+"أَمَّا قَلْبُهُ، فَاطْلُبْهُ مِنْ رَبِّهِ.",
+"As for their heart, ask its Lord for it."
+]
+]
+],
+"cover": "For the one you worry about",
+"caption": [
+"There is somebody you love who has lost the way. You explained. You cried. Nothing.",
+"Arabic has an old name for a walking stick: \"the guide\". That small word tells you what is your job, and what is not.",
+"Who are you praying for tonight?"
+],
+"tags": [
+"Hidaya",
+"Guidance",
+"Family",
+"Islam",
+"Arabic",
+"Prayer"
+],
+"page": "/family",
+"notes": [
+[
+0,
+"pic The tip of a wooden stick taps the paper, tap, tap, and where it touches, a dotted black path appears one step ahead of two worn sandals."
+],
+[
+1,
+"pic The dotted path joins up into the word hidaya. One stroke of it unrolls into a ribbon and ties itself around a small box."
+],
+[
+2,
+"pic A long ink road. Far away on it, one small lamp is going the wrong way. In front, a kitchen table with two plates, one untouched."
+],
+[
+3,
+"pic The road, the lamp and the table all fade. Only the shade of the palm is left on clean paper, waiting for the verse."
+],
+[
+4,
+"pic The stick again, tapping one step ahead, slowly. Far off, the small lamp stops, and turns."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ وَلَٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۚ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+"en": "Indeed, [O Muhammad], you do not guide whom you like, but Allah guides whom He wills. And He is most knowing of the [rightly] guided.",
+"ref": "Qur'an 28:56"
+}
+]
+}

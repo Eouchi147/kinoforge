@@ -1,0 +1,150 @@
+{
+"title": "كيف تصف الكلمة صوت الوسواس؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"تفسير القرطبي 114:4 و 7:20: الوسوسة الصوت الخفي، يقال لهمس الصائد والكلاب وأصوات الحلي وسواس",
+"العين، مادة وسس: الوسواس الصوت الخفي، من ريح تهزّ قصبًا ونحوه، وبه يشبّه صوت الحلي؛ وهمس الصائد وسواس",
+"صحيح مسلم 132: إنا نجد في أنفسنا ما يتعاظم أحدنا أن يتكلم به، قال: ذاك صريح الإيمان",
+"صحيح البخاري 5269: تجاوز الله عما حدثت به النفس ما لم تعمل أو تتكلم",
+"القرآن 114:4",
+"صحيح البخاري 3276: فليستعذ بالله ولينته"
+],
+"beats": [
+[
+[
+"اسْمَعِ الْكَلِمَةَ: وَسْوَسَ.",
+"Listen to the word: waswasa."
+],
+[
+"صَوْتٌ صَغِيرٌ، يَعُودُ مَرَّتَيْنِ.",
+"One small sound, and it comes back twice."
+]
+],
+[
+[
+"هَكَذَا سَمَّى الْعَرَبُ رَنِينَ الْحُلِيِّ الْخَفِيفَ،",
+"This is what the Arabs called the faint ring of jewellery,"
+],
+[
+"وَهَمْسَ الصَّيَّادِ حِينَ يَقْتَرِبُ.",
+"and the whisper of a hunter coming close."
+]
+],
+[
+[
+"فَالْوَسْوَاسُ لَا يَصْرُخُ أَبَدًا.",
+"So the whisperer never shouts."
+],
+[
+"يَهْمِسُ، وَيُعِيدُ،",
+"He whispers, and repeats,"
+],
+[
+"حَتَّى تَظُنَّ أَنَّهُ صَوْتُكَ أَنْتَ.",
+"until you think it is your own voice."
+]
+],
+[
+[
+"قَالَ لِلنَّبِيِّ ﷺ نَاسٌ مِنْ أَصْحَابِهِ:",
+"Some companions told the Prophet, peace be upon him:"
+],
+[
+"إِنَّا نَجِدُ فِي أَنْفُسِنَا مَا يَتَعَاظَمُ أَحَدُنَا أَنْ يَتَكَلَّمَ بِهِ.",
+"we find things inside us too terrible for any of us to say."
+],
+[
+"قَالَ: ذَاكَ صَرِيحُ الْإِيمَانِ.",
+"He said: that is clear faith."
+]
+],
+[
+[
+"ثَقُلَتْ عَلَيْكَ هَذِهِ الْأَفْكَارُ، لِأَنَّ فِي قَلْبِكَ إِيمَانًا.",
+"Such thoughts weigh on you because there is faith in your heart."
+],
+[
+"وَاللهُ لَا يُحَاسِبُكَ عَلَى فِكْرَةٍ لَمْ تَفْعَلْهَا وَلَمْ تَقُلْهَا.",
+"And God does not hold against you a thought you never did or said."
+]
+],
+[
+[
+"وَلِلْمُوَسْوِسِ اسْمٌ آخَرُ: الْخَنَّاسُ.",
+"And the whisperer has another name: al-khannas,"
+],
+[
+"يَتَرَاجَعُ إِذَا ذَكَرْتَ اللهَ.",
+"the one who shrinks back when you remember God."
+]
+],
+[
+[
+"فَلَا تُجَادِلْهُ.",
+"So do not argue with him."
+],
+[
+"قُلْ: أَعُوذُ بِاللهِ، وَأَكْمِلْ طَرِيقَكَ.",
+"Say: God, keep me safe. And keep walking."
+]
+]
+],
+"cover": "It sounds like you",
+"caption": [
+"There is a voice that never shouts at you.",
+"The Arabic word for it is the sound it makes.",
+"What does yours keep repeating?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Waswas",
+"Peace"
+],
+"page": "/protection",
+"notes": [
+[
+0,
+"pic Silence. A thin bracelet hangs from a nail and trembles. Each tremble leaves the same small mark on the paper: وس, and again وس."
+],
+[
+1,
+"pic The bracelet turns, and its ring becomes the eye of a deer in tall grass. At the edge of the page the grass moves, a little, against the wind."
+],
+[
+2,
+"pic The same small mark is written again and again, very lightly, until it fills the page like grey fog."
+],
+[
+3,
+"pic Two pairs of sandals wait outside a plain door. The fog hangs heavy over the wall."
+],
+[
+4,
+"pic In the grey fog one small clear circle of clean paper opens, the size of a coin."
+],
+[
+5,
+"pic The circle grows. At its edge, every small mark pulls back like a snail into its shell."
+],
+[
+6,
+"pic The page is clean. A small bird hops across it and leaves a straight line of tracks, out of the picture."
+]
+],
+"verses": [
+{
+"after": 5,
+"ar": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+"en": "From the evil of the retreating whisperer -",
+"ref": "Qur'an 114:4"
+}
+]
+}

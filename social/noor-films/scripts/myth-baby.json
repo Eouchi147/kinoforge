@@ -1,0 +1,157 @@
+{
+"title": "Which holy book has Jesus speaking as a baby?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 19:26 to 33: Mary is told not to speak, she points to the child, and he speaks in the cradle",
+"Qur'an 19:32: God made me good to my mother",
+"The Gospels of Matthew (1 and 2) and Luke (1 and 2), King James Bible: the birth of Jesus, with no words from the baby; Mark and John do not tell of his childhood"
+],
+"beats": [
+[
+[
+"A baby lies in a cradle, and he speaks.",
+"طفل في المهد، يتكلّم."
+],
+[
+"Clear words, in front of his mother's people.",
+"بكلام واضح، أمام قوم أمه."
+],
+[
+"The baby is Jesus. And the book is the Qur'an.",
+"الطفل هو عيسى، والكتاب هو القرآن."
+],
+[
+"Myth, or truth? You have three seconds.",
+"خرافة أم حقيقة؟ أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"His mother goes back to her people, with him in her arms.",
+"عادت أمه إلى قومها تحمله."
+],
+[
+"She has no husband. And here is a baby.",
+"وليس لها زوج، وهذا طفل بين يديها."
+],
+[
+"Mary, they say, what have you done?",
+"قالوا: يا مريم، لقد جئتِ شيئًا فريًّا."
+],
+[
+"Your father was a good man. Your mother was a good woman.",
+"ما كان أبوكِ امرأ سوء، وما كانت أمّكِ بغيًّا."
+]
+],
+[
+[
+"She could explain. But God has told her:",
+"كان بإمكانها أن تشرح، لكن الله أمرها"
+],
+[
+"today, speak to no one.",
+"ألّا تكلّم اليوم أحدًا."
+],
+[
+"So she does one thing. She points at the baby.",
+"ففعلت شيئًا واحدًا: أشارت إليه."
+]
+],
+[
+[
+"They say: how can we talk to a child in a cradle?",
+"قالوا: كيف نكلّم من كان في المهد صبيًّا؟"
+],
+[
+"And the child answers.",
+"فأجاب الصبي."
+]
+],
+[
+[
+"It is the truth.",
+"إنها حقيقة."
+],
+[
+"You will not find it in the four Gospels.",
+"لن تجدها في الأناجيل الأربعة."
+],
+[
+"It is in the Qur'an, in the chapter named after his mother.",
+"هي في القرآن، في السورة التي تحمل اسم أمه."
+]
+],
+[
+[
+"Now hear what else he says.",
+"والآن اسمع ما قاله أيضًا."
+],
+[
+"God has made me good to my mother.",
+"وبرًّا بوالدتي."
+],
+[
+"They had all asked her the question.",
+"كلهم سألوها هي."
+],
+[
+"The one who answered could not even walk yet.",
+"والذي أجاب عنها لم يكن قد تعلّم المشي بعد."
+]
+]
+],
+"cover": "The baby who answered",
+"caption": [
+"They asked her what she had done. She did not say a word.",
+"She pointed at the cradle.",
+"Which book tells this story?"
+],
+"tags": [
+"Islam",
+"Jesus",
+"Mary",
+"Quran",
+"MythOrTruth"
+],
+"page": "/prophets",
+"notes": [
+[
+0,
+"pic An empty wooden cradle on the dark olive stage under one lamp. It rocks by itself, once, twice, and then it stops, and the whole stage is still. The countdown ring lights around it."
+],
+[
+1,
+"pic A model of a small stone town at noon, one gate open. A single line of footprints comes in from the desert. Behind every little window a shutter moves."
+],
+[
+2,
+"pic The footprints stop in the middle of a square. Around them, a tight ring of many other footprints, all pointing inwards. The dust settles."
+],
+[
+3,
+"pic The cradle again, close, from above: a woven blanket, a dented little pillow, nobody shown. All the shutters in the town stand open now."
+],
+[
+4,
+"pic The stamp TRUTH lands beside the cradle without shaking it. Behind it, five old books on one shelf, side by side; the lamp stops at the last one, which lies open."
+],
+[
+5,
+"pic The ring of footprints in the dust fades, and one line stays: the line that came in from the desert and stopped beside the cradle. The lamp stays on."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "قَالَ إِنِّى عَبْدُ ٱللَّهِ ءَاتَىٰنِىَ ٱلْكِتَٰبَ وَجَعَلَنِى نَبِيًّۭا",
+"en": "[Jesus] said, \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet.",
+"ref": "Qur'an 19:30"
+}
+]
+}

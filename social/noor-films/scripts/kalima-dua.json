@@ -1,0 +1,145 @@
+{
+"title": "ما الفرق بين النداء والدعاء؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"الفروق اللغوية لأبي هلال العسكري: النداء رفع الصوت بما له معنى، والدعاء يكون برفع الصوت وخفضه، يقال: دعوت الله في نفسي، ولا يقال: ناديته في نفسي",
+"المفردات للراغب، مادة ندا: النداء رفع الصوت وظهوره",
+"صحيح البخاري 2992: اربعوا على أنفسكم، فإنكم لا تدعون أصم ولا غائبا",
+"القرآن 19:2 و 19:3: نداء زكريا الخفي",
+"تفسير الطبري 19:3: قول قتادة: أي سرًّا، وإن الله يعلم القلب النقي ويسمع الصوت الخفي",
+"القرآن 2:186: الآية المتلوّة"
+],
+"beats": [
+[
+[
+"صَاحِبُكَ فِي آخِرِ الشَّارِعِ.",
+"Your friend is at the far end of the street."
+],
+[
+"فَتَصِيحُ: يَا سَالِمُ!",
+"So you shout: Salim!"
+],
+[
+"هَذَا نِدَاءٌ.",
+"That is nida, a call."
+]
+],
+[
+[
+"النِّدَاءُ رَفْعُ الصَّوْتِ.",
+"Nida means raising your voice."
+],
+[
+"أَمَّا الدُّعَاءُ، فَبِصَوْتٍ عَالٍ، أَوْ بِهَمْسٍ،",
+"But dua can be loud, or a whisper,"
+],
+[
+"أَوْ فِي نَفْسِكَ، بِلَا صَوْتٍ.",
+"or inside you, with no sound at all."
+]
+],
+[
+[
+"ارْتَفَعَتْ أَصْوَاتُ الصَّحَابَةِ بِالتَّكْبِيرِ فِي سَفَرٍ،",
+"On a journey, the companions raised their voices, calling that God is greatest."
+],
+[
+"فَقَالَ النَّبِيُّ ﷺ: ارْبَعُوا عَلَى أَنْفُسِكُمْ،",
+"The Prophet, peace be upon him, said: be gentle with yourselves."
+],
+[
+"فَإِنَّكُمْ لَا تَدْعُونَ أَصَمَّ وَلَا غَائِبًا.",
+"You are not calling someone deaf, or someone absent."
+]
+],
+[
+[
+"وَكَانَ زَكَرِيَّا شَيْخًا كَبِيرًا، يَتَمَنَّى وَلَدًا.",
+"And Zachariah was an old man, who longed for a child."
+],
+[
+"فَنَادَى رَبَّهُ، وَكَانَ نِدَاؤُهُ خَفِيًّا.",
+"He called out to his Lord, and his call was hidden."
+],
+[
+"كَيْفَ يَكُونُ النِّدَاءُ خَفِيًّا؟",
+"How can a call be hidden?"
+],
+[
+"لَمْ يَسْمَعْهُ أَحَدٌ مِنَ النَّاسِ.",
+"Not one person heard it."
+],
+[
+"وَسَمِعَهُ اللهُ، وَجَاءَ الْوَلَدُ.",
+"God heard it. And the child came."
+]
+],
+[
+[
+"وَاسْمَعْ كَمْ هُوَ قَرِيبٌ:",
+"Now hear how near He is:"
+]
+],
+[
+[
+"هَمْسَةٌ تَكْفِي.",
+"A whisper is enough."
+]
+]
+],
+"cover": "You don't have to shout",
+"caption": [
+"To call a friend at the end of the street, you raise your voice. What about God?",
+"An old man once made a call so quiet that nobody on earth heard it. The Qur'an remembers it.",
+"What are you asking for without words?"
+],
+"tags": [
+"Dua",
+"Prayer",
+"Islam",
+"Arabic",
+"Quran",
+"Hope"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic A long street in ink, seen from one end. A shout leaves the edge of the paper as big black rings that shake the washing on the lines, and at the far end a tiny window opens."
+],
+[
+1,
+"pic The rings shrink, line by line, until only one small circle is left, and it closes into the dot of a letter in the word dua."
+],
+[
+2,
+"pic A valley from above, empty saddles and water skins at its edge, and black rings of sound rolling down into it, then growing softer."
+],
+[
+3,
+"pic A small stone room at night, a walking stick against the wall, a mat, an oil lamp. No one is seen. The paper is so quiet that we hear the wick."
+],
+[
+4,
+"pic The same long street, but now folded like paper, so that the far end touches the near end."
+],
+[
+5,
+"pic One small breath on a cold window. The mist stays a moment, and goes."
+]
+],
+"verses": [
+{
+"after": 4,
+"ar": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+"en": "And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.",
+"ref": "Qur'an 2:186"
+}
+]
+}

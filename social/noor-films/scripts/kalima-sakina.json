@@ -1,0 +1,139 @@
+{
+"title": "ما معنى السكينة؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"صحيح البخاري 5011: الحصان المربوط بحبلين، والسحابة تدنو",
+"صحيح البخاري 3614: قرأ رجل سورة الكهف فنفرت الدابة",
+"القرآن 48:4",
+"لسان العرب والمحكم، مادة سكن: السكون ضد الحركة؛ والسكينة الوداعة والوقار",
+"تفسير القرطبي 48:4 و 2:248 و 6:13: السكينة من السكون، وسكن أي هدأ واستقر"
+],
+"beats": [
+[
+[
+"ذَاتَ لَيْلَةٍ، فَزِعَ حِصَانٌ.",
+"One night, a horse took fright."
+],
+[
+"كَانَ مَرْبُوطًا بِحَبْلَيْنِ، وَهُوَ يَنْفِرُ وَيَضْطَرِبُ.",
+"It was tied with two ropes, and it pulled and jumped."
+]
+],
+[
+[
+"وَكَانَ إِلَى جَانِبِهِ رَجُلٌ يَقْرَأُ سُورَةَ الْكَهْفِ.",
+"Beside it, a man was reading the chapter of the Cave."
+],
+[
+"فَجَاءَتْ سَحَابَةٌ تَدْنُو مِنْهُ، وَتَدْنُو.",
+"And a cloud came down to him, closer and closer."
+]
+],
+[
+[
+"فِي الصَّبَاحِ، أَخْبَرَ النَّبِيَّ ﷺ.",
+"In the morning, he told the Prophet, peace be upon him."
+],
+[
+"قَالَ: تِلْكَ السَّكِينَةُ، تَنَزَّلَتْ بِالْقُرْآنِ.",
+"He said: that was the sakina. It came down with the Qur'an."
+]
+],
+[
+[
+"وَالسَّكِينَةُ مِنَ السُّكُونِ:",
+"Sakina comes from stillness:"
+],
+[
+"أَنْ يَهْدَأَ مَا كَانَ يَضْطَرِبُ.",
+"when what was shaking becomes calm."
+],
+[
+"وَمِنَ الْأَصْلِ نَفْسِهِ: الْمَسْكَنُ،",
+"From the same root comes maskan, a home,"
+],
+[
+"حَيْثُ تَضَعُ تَعَبَكَ.",
+"the place where you put your tiredness down."
+]
+],
+[
+[
+"كَانَ الْحِصَانُ يَنْفِرُ، وَالسَّكِينَةُ تَنْزِلُ.",
+"The horse was still jumping, and the sakina was coming down."
+],
+[
+"لَمْ تَنْتَظِرِ الْهُدُوءَ.",
+"It did not wait for quiet."
+],
+[
+"وَلَا تَأْتِي مِنَ الْمَكَانِ:",
+"And it does not come from the place:"
+]
+],
+[
+[
+"فَلَا تَنْتَظِرْ أَنْ يَهْدَأَ الْعَالَمُ.",
+"So do not wait for the world to calm down."
+],
+[
+"افْتَحِ الْمُصْحَفَ، وَاقْرَأْ.",
+"Open the Qur'an, and read."
+]
+]
+],
+"cover": "What did the horse see?",
+"caption": [
+"A man was reading at night. His horse went wild.",
+"Something was coming down, closer and closer.",
+"Where do you go when you need quiet?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Peace",
+"Sakina"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic Two ropes snap tight across the page, shaking. Between them, a horse in one wild stroke of ink, ears back, eyes on something above the edge of the paper."
+],
+[
+1,
+"pic Beside the ropes, an open Qur'an on a low stand, one lamp. Above it a soft grey wash of ink begins to come down."
+],
+[
+2,
+"pic Morning light on an empty courtyard. The two ropes hang loose now. The pen writes one word on the wall."
+],
+[
+3,
+"pic Muddy water swirls in a glass bowl. The swirl slows. The mud sinks, and the water turns clear, down to the word سكن written on the bottom."
+],
+[
+4,
+"pic The bowl becomes a house at night. Outside, the horse still stamps. Inside the house, the flame of the lamp does not move."
+],
+[
+5,
+"pic A window over a loud street, horns and lights in tangled ink. On the sill, a small open Qur'an, and around it, clean quiet paper."
+]
+],
+"verses": [
+{
+"after": 4,
+"ar": "هُوَ ٱلَّذِىٓ أَنزَلَ ٱلسَّكِينَةَ فِى قُلُوبِ ٱلْمُؤْمِنِينَ لِيَزْدَادُوٓا۟ إِيمَٰنًۭا مَّعَ إِيمَٰنِهِمْ ۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+"en": "It is He who sent down tranquillity into the hearts of the believers that they would increase in faith along with their [present] faith. And to Allah belong the soldiers of the heavens and the earth, and ever is Allah Knowing and Wise.",
+"ref": "Qur'an 48:4"
+}
+]
+}

@@ -1,0 +1,150 @@
+{
+"title": "One medical book for six hundred years",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Ibn Sina's life in his own words, in Ibn Abi Usaybia, Uyun al-Anba: the sick king of Bukhara, the doctors who had no answer and asked the king to send for him, \"I shared in treating him\", the library with one subject in each room, \"books I had not seen before and have not seen since\"; he was not yet eighteen",
+"Ibn Sina, al-Qanun fi al-Tibb, book two, the rules for testing a medicine: watch if it works always or most of the time, and test it on a human body, because what is hot for a man may be cold for a lion",
+"University of Virginia, Health Sciences Library, \"Avicenna\": built on Hippocrates, Aristotle, Galen, al-Razi and his own patients; Latin in the 12th century, printed in 1473",
+"Izet Masic, Journal of Research in Medical Sciences (2012): still a main textbook at Louvain and Montpellier until 1657"
+],
+"beats": [
+[
+[
+"The king's doctors sent for a teenager.",
+"أرسل أطباء الملك في طلب فتى."
+]
+],
+[
+[
+"The king was ill, and they had no answer.",
+"كان الملك مريضًا، ولم يجدوا جوابًا."
+],
+[
+"This was a thousand years ago, in Bukhara.",
+"كان ذلك قبل ألف عام، في بخارى."
+],
+[
+"The boy came, and helped them treat him.",
+"فحضر الفتى، وشاركهم في مداواته."
+],
+[
+"Then one day he asked the king for a favour.",
+"ثم سأل الملك يومًا شيئًا واحدًا:"
+],
+[
+"May I go into your library?",
+"أن يأذن له في دخول دار كتبه."
+]
+],
+[
+[
+"Room after room. One subject in each.",
+"بيوت كثيرة، في كل بيت كتب علم واحد."
+],
+[
+"He saw books there that he never saw again.",
+"ورأى كتبًا لم يرها من قبل، ولا رآها من بعد."
+]
+],
+[
+[
+"He grew up. He hid from rulers. He sat in prison.",
+"كبر، واختبأ من الحكّام، وسُجن في قلعة."
+],
+[
+"And he kept writing.",
+"وظلّ يكتب."
+],
+[
+"He put the medicine he knew into five books:",
+"وجمع ما عرف من الطب في خمسة كتب:"
+],
+[
+"from Greek doctors, from Muslim doctors, from his own patients.",
+"عن أطباء اليونان، وعن أطباء المسلمين، وعن مرضاه هو."
+],
+[
+"Six hundred years later, students in Europe still learned from them.",
+"وبعد ستمئة عام، كان طلاب في أوروبا ما زالوا يدرسونها."
+]
+],
+[
+[
+"Today no doctor would use most of it.",
+"اليوم لا يعالج طبيب بأكثر ما فيها."
+],
+[
+"But look at his rules for a new medicine.",
+"لكن انظر إلى قواعده في تجربة الدواء."
+],
+[
+"Does it work every time, or was it luck?",
+"هل يدوم أثره، أم كان مصادفة؟"
+],
+[
+"And test it on people.",
+"ولتكن التجربة على بدن الإنسان،"
+],
+[
+"What is hot for a man may be cold for a lion.",
+"فقد يكون حارًّا للإنسان، باردًا للأسد."
+]
+],
+[
+[
+"The cures got old. The questions did not.",
+"شاخت الأدوية، ولم تشخ الأسئلة."
+],
+[
+"He had stood in front of a king, and asked to read.",
+"وقف يومًا أمام ملك، وسأله أن يقرأ."
+]
+]
+],
+"cover": "He asked for one thing",
+"caption": [
+"The king was sick. The doctors were lost.",
+"They sent for a teenager.",
+"Afterwards he asked the king for one favour. What would you have asked for?"
+],
+"tags": [
+"Islam",
+"Medicine",
+"Books",
+"History",
+"Science"
+],
+"page": "/health",
+"notes": [
+[
+0,
+"pic Five thick books lie on the bench, locked together by one brass clasp. The clasp springs open, the books fan out like a hand, and between the pages stand tiny jars, scales and folded beds."
+],
+[
+1,
+"pic One of the tiny beds grows: silk covers, a row of medicine cups beside it, all of them half full."
+],
+[
+2,
+"pic A key turns. Behind the door, room after room, chests of books piled on each other; a single candle walks through them."
+],
+[
+3,
+"pic The candle becomes a lamp in a locked tower; the five books grow on the table beside it, page on page."
+],
+[
+4,
+"pic A lion made of brass and a man made of wood sit on the two sides of a scale; a small jar is moved from one to the other."
+],
+[
+5,
+"pic The five books close and the clasp clicks. On top of them lies one old library key."
+]
+]
+}

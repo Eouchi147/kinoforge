@@ -1,0 +1,188 @@
+{
+"title": "One day for her, one day for you",
+"series": "The Story",
+"layout": "story",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 3378 and 3379: the water poured out, the dough given to the camels, and the well where the she-camel used to drink",
+"Qur'an 26:147 to 158: the gardens, the houses cut in the mountains, the sign, the shared water, the regret",
+"Qur'an 54:27 to 31 and 91:11 to 14: the test, the man they called, \"they killed her\", one cry",
+"Qur'an 11:65: three days",
+"Sahih al-Bukhari 4942: a strong man, protected by his people",
+"Ibn Kathir on 7:77 and 91:14: they wanted the water every day, and they all agreed to it. This reason is the commentators' explanation, so the film says \"old scholars say\". That the camel came out of a rock is in the commentaries, not in the Qur'an, so the film does not say it"
+],
+"beats": [
+[
+[
+"An army in the desert is pouring out its water.",
+"جيش في الصحراء يُريق ماءه."
+],
+[
+"They had made dough with it. That goes to the camels.",
+"وكانوا قد عجنوا به، فأعطوا العجين للإبل."
+],
+[
+"The Prophet, peace be upon him, has told them:",
+"لقد أمرهم النبي ﷺ:"
+],
+[
+"do not drink from this well.",
+"لا تشربوا من هذه البئر."
+],
+[
+"Drink from the other one.",
+"واشربوا من البئر الأخرى."
+]
+],
+[
+[
+"Long ago, this place was full of gardens.",
+"قديمًا كان هذا المكان جنّات وعيونًا."
+],
+[
+"The people cut their houses into the mountains.",
+"وكان أهله ينحتون من الجبال بيوتًا."
+],
+[
+"God sent them a messenger.",
+"فأرسل الله إليهم رسولًا."
+],
+[
+"They told him: show us a sign.",
+"فقالوا له: فأتِ بآية."
+]
+],
+[
+[
+"And the sign was a camel, with one rule.",
+"فكانت الآية ناقة، ومعها شرط واحد."
+]
+],
+[
+[
+"One day the water is for her. The next day it is for you.",
+"يوم تشرب فيه هي، ويوم تشربون فيه أنتم."
+],
+[
+"Do not hurt her.",
+"ولا تمسّوها بسوء."
+]
+],
+[
+[
+"But they wanted the water every day, old scholars say.",
+"يقول المفسّرون: أرادوا أن يستأثروا بالماء كل يوم."
+],
+[
+"So they called one man, strong, protected by his people.",
+"فنادوا صاحبهم، رجلًا قويًّا منيعًا في قومه."
+],
+[
+"And he killed her.",
+"فتعاطى فعقر."
+]
+],
+[
+[
+"One man did it. But the Qur'an says: they killed her.",
+"رجل واحد فعلها، لكن القرآن يقول: فعقروها."
+],
+[
+"He had not come by himself. They called him.",
+"فهو لم يأتِ من تلقاء نفسه، بل هم الذين نادوه."
+],
+[
+"They were sorry, but too late.",
+"فأصبحوا نادمين، بعد فوات الأوان."
+],
+[
+"Three days later, one cry, and the town was silent.",
+"وبعد ثلاثة أيام، صيحة واحدة، وسكتت الديار."
+]
+],
+[
+[
+"Now the army stands in that silent place.",
+"والآن يقف الجيش في ذلك المكان الصامت."
+],
+[
+"And the Prophet sends them to the other well,",
+"ويأمرهم النبي ﷺ أن يستقوا من البئر الأخرى،"
+],
+[
+"the one where the camel used to drink.",
+"البئر التي كانت تردها الناقة."
+]
+],
+[
+[
+"The people who wanted all the water are gone.",
+"ذهب الذين أرادوا الماء كلّه."
+],
+[
+"Her share is still there.",
+"وبقي نصيبها."
+]
+]
+],
+"cover": "Pour the water out",
+"caption": [
+"An army in the desert pours its water into the sand.",
+"There is only one well they may drink from.",
+"Would you have shared your water with a camel?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Camel",
+"Prophets",
+"Stories"
+],
+"page": "/prophets",
+"notes": [
+[
+0,
+"pic Desert at noon in an old brown photograph; a row of leather water bags lies tipped over on the ground, bright water runs out of them into the sand and is gone; one empty bag sinks flat"
+],
+[
+1,
+"pic The wet spot in the sand dries and turns green: a pop up paper model opens, gardens, springs, and houses cut into red cliffs (our own paper cliffs, not the later tombs that stand there today); label Thamud"
+],
+[
+2,
+"pic A camel walks into the model, calm, larger than the paper houses beside her, and lowers her neck to the well; her shadow and the shadow of a bucket share the same water"
+],
+[
+3,
+"pic The well from above, a round eye of water; day and night pass over it in turn, one day a camel's lips, one day twenty clay jars"
+],
+[
+4,
+"pic The clay jars begin to stand closer and closer around the well, until there is no gap left for the camel"
+],
+[
+5,
+"pic The well alone, a bell strap floating on the water; in the cliffs, one small window after another goes dark, all of them"
+],
+[
+6,
+"pic The paper model closes flat into brown sand; back in the old photograph, the leather bags sink into dark cool water and come up full"
+],
+[
+7,
+"pic Last picture: the round eye of the well with the sky in it, and the ring of a drinking animal just closing on the surface"
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "قَالَ هَٰذِهِۦ نَاقَةٌۭ لَّهَا شِرْبٌۭ وَلَكُمْ شِرْبُ يَوْمٍۢ مَّعْلُومٍۢ",
+"en": "He said, \"This is a she-camel. For her is a [time of] drink, and for you is a [time of] drink, [each] on a known day.",
+"ref": "Qur'an 26:155"
+}
+]
+}

@@ -1,0 +1,118 @@
+{
+"title": "ما معنى نور على نور؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"القرآن 24:35: مثل المشكاة والمصباح والزيت",
+"مقاييس اللغة لابن فارس، مادة نور: منه النور والنار، ومنه النَّوْر: نَوْر الشجر",
+"لسان العرب، مادة شكا: كل كوة ليست بنافذة مشكاة",
+"تفسير الطبري 24:35: عن ابن عباس: مثل هداه في قلب المؤمن، كما يكاد الزيت الصافي يضيء قبل أن تمسه النار؛ يعمل بالهدى قبل أن يأتيه العلم، فإذا جاءه العلم ازداد هدى على هدى، ونورًا على نور"
+],
+"beats": [
+[
+[
+"انْقَطَعَتِ الْكَهْرَبَاءُ فِي اللَّيْلِ.",
+"The power went out, one night."
+],
+[
+"أَشْعَلَتْ أُمُّكَ شَمْعَةً، فَاجْتَمَعَ حَوْلَهَا الْبَيْتُ كُلُّهُ.",
+"Your mother lit a candle, and the whole house gathered around it."
+]
+],
+[
+[
+"النُّورُ فِي الْعَرَبِيَّةِ قَرِيبُ النَّارِ.",
+"In Arabic, nur, light, is a relative of nar, fire."
+],
+[
+"وَمِنْ أُسْرَتِهِ النَّوْرُ: زَهْرُ الشَّجَرِ.",
+"And of nawr: the blossom on a tree."
+]
+],
+[
+[
+"وَفِي الْقُرْآنِ مَثَلٌ: كُوَّةٌ فِي جِدَارٍ،",
+"And the Qur'an gives us a picture: a niche in a wall,"
+],
+[
+"فِيهَا مِصْبَاحٌ يَحْمِيهِ الزُّجَاجُ.",
+"and in it a lamp, sheltered by glass."
+],
+[
+"زَيْتُهُ صَافٍ، يَكَادُ يُضِيءُ قَبْلَ أَنْ تَلْمِسَهُ النَّارُ.",
+"Its oil is so clear, it almost shines before the fire touches it."
+],
+[
+"قَالَ ابْنُ عَبَّاسٍ: هَذَا مَثَلُ هُدَى اللهِ فِي قَلْبِ الْمُؤْمِنِ.",
+"Ibn Abbas said: this pictures God's guidance in the heart of a believer."
+],
+[
+"يَعْمَلُ بِالْهُدَى قَبْلَ أَنْ يَأْتِيَهُ الْعِلْمُ،",
+"He lives by it before the knowledge reaches him,"
+],
+[
+"فَإِذَا جَاءَهُ الْعِلْمُ، ازْدَادَ نُورًا عَلَى نُورٍ.",
+"and when the knowledge comes, it is light upon light."
+]
+],
+[
+[
+"كُنْتَ تَرْحَمُ الضَّعِيفَ قَبْلَ أَنْ تَحْفَظَ آيَةً وَاحِدَةً.",
+"You were kind to the weak before you had learned a single verse."
+],
+[
+"ثُمَّ سَمِعْتَ آيَةً، فَاهْتَزَّ قَلْبُكَ.",
+"Then you heard one, and your heart moved."
+],
+[
+"كَانَ الزَّيْتُ فِيكَ قَبْلَ النَّارِ.",
+"The oil was in you before the fire came."
+]
+]
+],
+"flags": [
+"This verse compares God's light to a lamp. On screen the lamp stays unlit, and the voice gives Ibn Abbas's reading: it pictures God's guidance in a believer's heart."
+],
+"cover": "The oil was already there",
+"caption": [
+"The power goes out. Somebody lights one candle, and the whole family moves closer.",
+"The Qur'an has a lamp in it too, with an oil that almost shines before the fire touches it.",
+"When did a verse last shake you?"
+],
+"tags": [
+"Nur",
+"Light",
+"Quran",
+"Islam",
+"Arabic",
+"Faith"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic A room drawn in ink goes black all at once. In the black, one match scratches, and a candle, a table and the edges of five cups come out of the dark."
+],
+[
+1,
+"pic The candle smokes a little. The thread of grey smoke writes the word nur, and the same line goes on and opens into white blossom on a dry branch."
+],
+[
+2,
+"pic An old mud wall with a small niche in it. In the niche a plain glass lamp, unlit; it stays unlit for the whole film. The camera goes slowly into its oil, clear as water."
+],
+[
+3,
+"pic The lamp is gone from the screen. A street of today, a doorstep in plain daylight. Someone's hand sets down a clay bowl of water, and a thin cat comes to it. A closed book lies on the step."
+],
+[
+3,
+"pic The same hand opens the book. One finger moves along the lines, and stops. Beside it the cat is still drinking."
+]
+]
+}

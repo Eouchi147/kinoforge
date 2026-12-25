@@ -1,0 +1,124 @@
+{
+"title": "How the sun tells you when to pray",
+"series": "Show Me How",
+"layout": "how",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih Muslim 613: a man asked about the times and was told: pray with us these two days",
+"Sahih Muslim 612: until when each prayer lasts",
+"Sunan Abi Dawud 393: noon when the sun has just passed its height, afternoon when a shadow is as long as the thing itself (counted from the shadow it had at noon: in December, anywhere north of Makkah, the noon shadow alone is already longer than you)",
+"Qur'an 4:103: prayer at fixed times"
+],
+"beats": [
+[
+[
+"No clock. No phone. Only your shadow.",
+"لا ساعة ولا هاتف، ظلّك فقط."
+],
+[
+"A man asked the Prophet, peace be upon him: when do we pray?",
+"سأل رجل النبي ﷺ عن وقت الصلاة."
+],
+[
+"He got no list. Pray with us these two days, he was told.",
+"لم يعطه قائمة، بل قال: صلِّ معنا هذين اليومين."
+]
+],
+[
+[
+"First light, all along the east. Dawn prayer, before the sun appears.",
+"نور ينتشر في الشرق: صلاة الفجر، قبل أن تطلع الشمس."
+],
+[
+"The sun passes its highest point. Noon prayer.",
+"تزول الشمس عن أعلى السماء: صلاة الظهر."
+],
+[
+"Since noon, your shadow has grown by your own height. Afternoon prayer.",
+"زاد ظلّك منذ الزوال بقدر طولك: صلاة العصر."
+],
+[
+"Some scholars say, by twice your height.",
+"ومن العلماء من قال: بقدر طولك مرتين."
+]
+],
+[
+[
+"The whole sun is gone. Sunset prayer.",
+"تغيب الشمس كلّها: صلاة المغرب."
+],
+[
+"The glow is gone too. Night prayer.",
+"ويغيب الشفق: صلاة العشاء."
+]
+],
+[
+[
+"The first day, he prayed early. The second day, late.",
+"في اليوم الأول صلّى في أول الوقت، وفي الثاني آخره."
+],
+[
+"Then he said: your time is between the two.",
+"ثم قال: وقت صلاتكم بين ما رأيتم."
+]
+],
+[
+[
+"Tomorrow, before you check your phone, look up.",
+"غدًا، قبل أن تنظر إلى هاتفك، انظر إلى السماء."
+]
+]
+],
+"cover": "No clock. Just your shadow.",
+"caption": [
+"A man asked when to pray.",
+"He got no list. He got two days.",
+"Go outside. How long is your shadow right now?"
+],
+"tags": [
+"Islam",
+"Prayer",
+"Sun",
+"Time",
+"LearnIslam"
+],
+"page": "/pillars",
+"notes": [
+[
+0,
+"pic A stick stands upright in flat sand, seen from above at a slant. In four seconds a whole day passes: its shadow sweeps like the hand of a clock from left to right, long, short, long, and is gone."
+],
+[
+1,
+"pic Big 1. A flat horizon. A thin white line spreads sideways along it while the sky above is still dark. The sun is drawn below the ground line, with a small stop sign at the moment its edge appears."
+],
+[
+2,
+"pic Big 2. A plain man from the side, the sun almost overhead, the shortest shadow of the day at his feet, marked in gold. The sun moves one step on, the shadow starts to grow on the other side."
+],
+[
+2,
+"pic Big 3. The same man. The gold noon shadow stays on the ground as a mark. From its end the shadow goes on growing along a ruler, and only this new part is measured, until it is as long as he is tall. An equals sign between the man and the new part."
+],
+[
+2,
+"pic Big 4. The sun touches the horizon: a red cross, wait. The last edge goes under: tick. The sky above is still orange."
+],
+[
+3,
+"pic Big 5. The orange band over the horizon gets thinner and fades. The first stars are printed into the dark sky."
+],
+[
+3,
+"pic Five open windows in a row, one for each prayer. In each, a bar of light runs from the left edge to the right edge."
+],
+[
+4,
+"pic The stick in the sand at evening, no shadow left. Its first light and shadow of the next day begin."
+]
+]
+}

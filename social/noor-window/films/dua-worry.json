@@ -1,8 +1,8 @@
 {
- "total": 23.65,
+ "total": 23.83,
  "seed": 19,
- "melt": 14.63,
- "end": 20.25,
+ "melt": 14.27,
+ "end": 20.43,
  "rows": [
   {
    "y": 406,
@@ -11,13 +11,13 @@
    "words": [
     [
      "اللَّهُمَّ",
-     4.36,
-     5.11
+     4.0,
+     4.76
     ],
     [
      "إِنِّي",
-     5.14,
-     5.62
+     4.79,
+     5.26
     ]
    ]
   },
@@ -28,13 +28,13 @@
    "words": [
     [
      "أَعُوذُ",
-     5.77,
-     6.35
+     5.41,
+     5.99
     ],
     [
      "بِكَ",
-     6.38,
-     6.75
+     6.02,
+     6.39
     ]
    ]
   },
@@ -45,13 +45,13 @@
    "words": [
     [
      "مِنَ",
-     6.99,
-     7.36
+     6.63,
+     7.0
     ],
     [
      "الْهَمِّ",
-     7.39,
-     7.97
+     7.03,
+     7.61
     ]
    ]
   },
@@ -62,8 +62,8 @@
    "words": [
     [
      "وَالْحَزَنِ",
-     8.3,
-     9.09
+     7.94,
+     8.73
     ]
    ]
   }
@@ -71,23 +71,23 @@
  "say": [
   [
    0.4,
-   4.06,
+   3.7,
    "When your head|will not be quiet.",
    "",
    1388,
    58
   ],
   [
-   9.49,
-   14.48,
+   9.13,
+   14.12,
    "O Allah, protect me|from worry and from sadness.",
    "Sahih al-Bukhari 6363",
    1388,
    58
   ],
   [
-   15.53,
-   20.05,
+   15.17,
+   20.23,
    "The Prophet ﷺ used to say it|again and again.",
    "Sahih al-Bukhari 6363",
    1388,
@@ -96,35 +96,47 @@
  ],
  "voice": [
   {
+   "take": "dua-worry-f00__d",
+   "start": 0,
+   "stop": 2.49,
+   "at": 0.45
+  },
+  {
    "take": "dua-worry__weston",
    "start": 0,
    "stop": 0.99,
-   "at": 4.31,
+   "at": 3.95,
    "tempo": 0.88
   },
   {
    "take": "dua-worry__weston",
    "start": 0.99,
    "stop": 1.54,
-   "at": 5.74,
+   "at": 5.38,
    "tempo": 0.88
   },
   {
    "take": "dua-worry__weston",
    "start": 1.54,
    "stop": 2.04,
-   "at": 6.87,
+   "at": 6.51,
    "tempo": 0.88
   },
   {
    "take": "dua-worry__weston",
    "start": 2.04,
    "stop": 2.95,
-   "at": 8.09,
+   "at": 7.73,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-worry-f01__d",
+   "start": 0,
+   "stop": 4.56,
+   "at": 15.27
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0.8,
  "dew": 0.45,
  "breath": 0.2,

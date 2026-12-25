@@ -1,0 +1,200 @@
+{
+"title": "Who turns on the stars?",
+"series": "Little Lantern",
+"layout": "lantern",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 37:6 and 67:5: God made the nearest sky beautiful with stars, and calls them lamps",
+"Qur'an 15:16: He made it beautiful for those who look",
+"Cool Cosmos, IPAC at Caltech, \"Why do stars only come out at night?\": the stars are in the sky by day too, the bright daylight hides them"
+],
+"beats": [
+[
+[
+"Click. Mama turns on her lamp.",
+"تِك. الأمّ تُشعل مصباحها."
+],
+[
+"Click. The baker turns on his lamp.",
+"تِك. والخبّاز يُشعل مصباحه."
+],
+[
+"Click, click, click. The whole town!",
+"تِك، تِك، تِك. المدينة كلها!"
+]
+],
+[
+[
+"But who turns on the stars?",
+"لكن من يُشعل النجوم؟"
+]
+],
+[
+[
+"Is there a button?",
+"هل هناك زرّ؟"
+],
+[
+"Under the carpet? No. Under the cat? No.",
+"تحت السجادة؟ لا. تحت القطة؟ لا."
+]
+],
+[
+[
+"Is there a very, very, very long ladder?",
+"هل هناك سلّم طويل جدًّا جدًّا جدًّا؟"
+],
+[
+"Oops.",
+"أوه."
+]
+],
+[
+[
+"Come with me, said Grandpa.",
+"قال الجدّ: تعال معي."
+],
+[
+"And bring your little lantern.",
+"وأحضر فانوسك الصغير."
+]
+],
+[
+[
+"They looked up. One star. Two stars.",
+"نظرا إلى السماء. نجمة. نجمتان."
+],
+[
+"Is that all?",
+"أهذا كل شيء؟"
+]
+],
+[
+[
+"Now, said Grandpa, put out your light.",
+"قال الجدّ: والآن، أطفئ ضوءك."
+],
+[
+"Whoo. Wait. Wait.",
+"هوو. انتظر. انتظر."
+]
+],
+[
+[
+"Ohhhh.",
+"أووووه."
+]
+],
+[
+[
+"Nobody turned them on just now, said Grandpa.",
+"قال الجدّ: لم يُشعلها أحد الآن."
+],
+[
+"They shine all day too.",
+"إنها تضيء في النهار أيضًا."
+],
+[
+"Even at lunch?",
+"حتى وقت الغداء؟"
+],
+[
+"Even at lunch. The day is just too bright to see them.",
+"حتى وقت الغداء. لكن ضوء النهار يخفيها عنّا."
+]
+],
+[
+[
+"And who made them?",
+"ومن الذي خلقها؟"
+],
+[
+"God made them. The Qur'an calls them lamps.",
+"الله خلقها، وسمّاها القرآن مصابيح."
+]
+],
+[
+[
+"Put out your light tonight, and look up.",
+"أطفئ ضوءك الليلة، وانظر إلى الأعلى."
+],
+[
+"Look how many God left on for you.",
+"انظر كم تركها الله مضيئة لك."
+]
+]
+],
+"cover": "Who has that ladder?",
+"caption": [
+"Mama turns on the lamp. The baker turns on his lamp.",
+"But who has a ladder that long?",
+"Turn off one light tonight and tell us how many you can count."
+],
+"tags": [
+"Islam",
+"Quran",
+"Stars",
+"Space",
+"KidsStories",
+"Bedtime"
+],
+"page": "/kids/lanterns",
+"notes": [
+[
+0,
+"pic a toy town at dusk seen from a hill: tiny wooden houses, and one window after another goes on, click, click, click, until the whole valley is full of little lamps; above it an empty dark blue cloth sky"
+],
+[
+1,
+"pic a boy at the garden wall with the small wooden lantern in his hand, his head far back"
+],
+[
+2,
+"pic the boy looks for it: under the carpet, behind the clock, under the cat, who lifts one paw to help"
+],
+[
+3,
+"pic he ties a ladder to a ladder to a ladder; it goes out of the top of the picture, bends, and comes down again on the other side"
+],
+[
+4,
+"pic Grandpa's hand opens the garden gate; the two walk uphill, one lantern between them, the town small behind"
+],
+[
+5,
+"pic on the hill: they look up from inside the ring of lantern light; the cloth sky shows two stars, then a third, weak"
+],
+[
+6,
+"pic the boy's cheeks blow, the lantern goes out, black; we hear only breathing"
+],
+[
+7,
+"pic out of the black, pinholes of light open in the cloth, one, ten, then thousands, until two small dark shapes stand under a whole river of stars"
+],
+[
+8,
+"pic slow turn under the stars; then day comes over the cloth like a bright yellow blanket; a table with soup and bread stands on the hill, and we see the pinholes still shining through the yellow, very faint"
+],
+[
+9,
+"pic night again, the camera leaves the hill and goes up towards the stars; no figure, no hand, only the stars, near and far"
+],
+[
+10,
+"pic a child's window today, the lantern dark on the sill, one bright star between the curtains"
+]
+],
+"verses": [
+{
+"after": 9,
+"ar": "إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنْيَا بِزِينَةٍ ٱلْكَوَاكِبِ",
+"en": "Indeed, We have adorned the nearest heaven with an adornment of stars",
+"ref": "Qur'an 37:6"
+}
+]
+}

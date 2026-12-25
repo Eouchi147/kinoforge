@@ -1,0 +1,123 @@
+{
+"title": "A thirsty dog, one shoe",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 2363: the man, the well, the dog eating mud from thirst, the shoe carried up in his teeth; God thanked him and forgave him; there is a reward for every living thing",
+"Sahih al-Bukhari 2466: the same story, he went down the well again",
+"The film is already drawn (noor-comic/films/well.py); the spoken words follow the words on the page"
+],
+"beats": [
+[
+[
+"You are walking. You are so thirsty.",
+"تمشي وقد اشتدّ بك العطش."
+],
+[
+"Then you find a well.",
+"ثم تجد بئرًا."
+]
+],
+[
+[
+"You climb down. You drink.",
+"تنزل فيها فتشرب."
+]
+],
+[
+[
+"You come out. A dog is licking mud.",
+"تخرج فترى كلبًا يلعق الطين."
+],
+[
+"It is as thirsty as you were.",
+"عطشان كما كنت عطشان."
+]
+],
+[
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One man climbed down again.",
+"نزل رجل مرة أخرى."
+],
+[
+"He filled his shoe, and carried it up in his teeth.",
+"ملأ خفّه ماءً، ثم أمسكه بفمه."
+]
+],
+[
+[
+"And the dog drank.",
+"فسقى الكلب."
+]
+],
+[
+[
+"Allah thanked him and forgave him.",
+"فشكر الله له، فغفر له."
+],
+[
+"There is a reward for helping any living thing.",
+"في كل كبد رطبة أجر."
+]
+]
+],
+"cover": "One shoe full of water",
+"caption": [
+"You have just had your drink. The dog has not.",
+"One man went back down the well, and came up with his shoe in his teeth.",
+"When did an animal change your day?"
+],
+"tags": [
+"Islam",
+"Animals",
+"Mercy",
+"Dog",
+"Prophet"
+],
+"page": "/good-life",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: sea blue. Seen through your own eyes: your own footprints behind you in a white desert, the sun low, no shade anywhere."
+],
+[
+1,
+"pic Down the inside of the well, stone after stone, to a small round piece of blue water."
+],
+[
+2,
+"pic Out in the glare again. A thin dog with its nose in the wet sand by the well."
+],
+[
+3,
+"pic The page splits in two: above, an open road, with the words WALK ON. Below, the well from above, with the words CLIMB DOWN AGAIN. A ring counts three seconds, and the lower half turns blue."
+],
+[
+4,
+"pause 3"
+],
+[
+4,
+"pic The edge of the well. A shoe full of water comes up over the stones, drops falling back into the dark."
+],
+[
+5,
+"pic The dog drinks from the shoe, its tail going."
+],
+[
+6,
+"pic The dog lies in the sand beside the wet shoe, and rests. The last blue on the page is the water."
+]
+]
+}

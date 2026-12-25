@@ -1,0 +1,210 @@
+{
+"title": "A prayer in a very low voice",
+"series": "The Story",
+"layout": "story",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 19:3 to 11: the hidden call, the white hair, the boy named John, the three nights of silence, the sign to his people",
+"Qur'an 3:37 to 41: the food beside Mary, \"right there\" he prayed, the angels called him while he stood in prayer",
+"Qur'an 21:89: my Lord, do not leave me alone",
+"Sahih Muslim 2379: Zechariah was a carpenter"
+],
+"beats": [
+[
+[
+"He asked for the impossible, in a whisper.",
+"طلب المستحيل همسًا."
+],
+[
+"So low that no person could hear it.",
+"نداءً خفيًّا، لا يسمعه أحد من الناس."
+]
+],
+[
+[
+"My Lord, my bones are weak and my hair is white.",
+"ربّ إني وهن العظم مني واشتعل الرأس شيبًا."
+],
+[
+"My wife could never have children.",
+"وكانت امرأتي عاقرًا."
+],
+[
+"And still, he asks for a child.",
+"ومع ذلك يطلب ولدًا."
+]
+],
+[
+[
+"His name is Zechariah. A prophet, and a carpenter.",
+"اسمه زكريا. نبيّ، ونجّار."
+]
+],
+[
+[
+"He was taking care of a girl named Mary.",
+"كان يكفل فتاة اسمها مريم."
+],
+[
+"Every time he visited her, there was food beside her.",
+"كلّما دخل عليها وجد عندها رزقًا."
+],
+[
+"Where does this come from? he asked.",
+"قال: يا مريم أنّى لكِ هذا؟"
+],
+[
+"From God, she said. He gives without counting.",
+"قالت: هو من عند الله، يرزق من يشاء بغير حساب."
+]
+],
+[
+[
+"Right there, the Qur'an says, he prayed.",
+"يقول القرآن: هنالك دعا زكريا ربه."
+]
+],
+[
+[
+"My Lord, do not leave me alone.",
+"ربّ لا تذرني فردًا."
+],
+[
+"He was still standing in prayer when the answer came.",
+"فجاءته البشرى وهو قائم يصلّي."
+],
+[
+"A boy. His name is John.",
+"غلام اسمه يحيى."
+],
+[
+"Nobody had been given that name before.",
+"لم يُسمَّ به أحد من قبل."
+]
+],
+[
+[
+"How? he says. I am so old.",
+"قال: أنّى يكون لي غلام وقد بلغت من الكبر عتيًّا؟"
+],
+[
+"And his Lord says: it is easy for Me.",
+"قال ربك: هو عليّ هيّن."
+],
+[
+"I made you when you were nothing.",
+"وقد خلقتك من قبل ولم تك شيئًا."
+]
+],
+[
+[
+"And the sign he is given is silence.",
+"وكانت آيته الصمت."
+],
+[
+"For three days, in perfect health,",
+"ثلاثة أيام، وهو سليم معافى،"
+],
+[
+"he cannot speak to anyone.",
+"لا يكلّم الناس."
+]
+],
+[
+[
+"So he comes out with the best news of his life,",
+"فخرج على قومه بأجمل خبر في حياته،"
+],
+[
+"and he can only make a sign:",
+"ولم يملك إلا الإشارة:"
+],
+[
+"praise God, morning and evening.",
+"أن سبّحوا بكرة وعشيًّا."
+]
+],
+[
+[
+"It began in a whisper and ended without a word.",
+"بدأ الأمر همسًا، وانتهى بلا كلمة."
+],
+[
+"God heard all of it.",
+"وسمع الله ذلك كلّه."
+],
+[
+"You do not have to be loud tonight.",
+"فلا حاجة بك الليلة إلى أن ترفع صوتك."
+]
+]
+],
+"cover": "The best news, and no voice",
+"caption": [
+"An old man asks for something impossible, in a whisper.",
+"Then he gets the best news of his life, and cannot say a word.",
+"What do you only tell God?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Zechariah",
+"Prayer",
+"Hope"
+],
+"page": "/prophets",
+"notes": [
+[
+0,
+"pic A dark stone prayer room; one oil lamp, its flame bending very slightly, the way a flame bends when somebody near it breathes out; nothing else moves"
+],
+[
+1,
+"pic A walking stick against the wall, worn thin where a hand holds it; white ash in the lamp dish; a long empty shelf"
+],
+[
+2,
+"pic A workbench in an old engraving: plane, saw, curls of wood; a half made small stool, too low for a grown person"
+],
+[
+3,
+"pic Stairs up to a small high room; through the open door a bowl of food on a clean cloth; day after day the light changes, and the bowl is full each time"
+],
+[
+4,
+"pic The bowl, then the flame again beside it; the doorway frames the dark"
+],
+[
+5,
+"pic The lamp flame stands up straight, perfectly still, and the whole room can be seen"
+],
+[
+6,
+"pic An empty sheet of old paper; out of nothing, one drop of ink, then a line, then a whole tree"
+],
+[
+7,
+"pic Three suns and three moons of cut paper pass behind a closed door; no sound at all, not even footsteps"
+],
+[
+8,
+"pic The door of the prayer room opens on a courtyard full of morning; the shadow of the door falls across the stones, and birds lift off a wall"
+],
+[
+9,
+"pic The little stool stands finished under the window; the lamp beside it, and its flame bends once, the way it did at the beginning"
+]
+],
+"verses": [
+{
+"after": 4,
+"ar": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًۭا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+"en": "And [mention] Zechariah, when he called to his Lord, \"My Lord, do not leave me alone [with no heir], while you are the best of inheritors.\"",
+"ref": "Qur'an 21:89"
+}
+]
+}

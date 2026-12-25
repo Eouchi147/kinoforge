@@ -1,0 +1,172 @@
+{
+"title": "Has the Qur'an been changed?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"University of Birmingham, news of 22 July 2015 and its page of questions on the Birmingham Qur'an: two leaves, bound for years with leaves of another manuscript; a doctoral student, Alba Fedeli, recognised the old script; the parchment dated to 568 to 645 with 95.4 per cent probability (the skin was dated, not the ink); \"very close to the form of the Qur'an read today\"",
+"The same pages: the leaves hold Qur'an 18:17 to 31, 19:91 to 98 and 20:1 to 40",
+"Sahih al-Bukhari 4986: the first full copy was gathered from written pieces and from the hearts of men",
+"Sahih al-Bukhari 3902: the years of his life (he died in 632)",
+"Qur'an 18:27: none can change His words"
+],
+"beats": [
+[
+[
+"Whisper one sentence to ten children in a row.",
+"اهمس بجملة واحدة لعشرة أطفال في صفّ."
+],
+[
+"The last one will say something else.",
+"سيقول الأخير شيئًا آخر."
+],
+[
+"The Qur'an was copied for fourteen hundred years.",
+"والقرآن يُنسخ منذ ألف وأربعمئة عام."
+],
+[
+"So it must have changed. Myth, or truth?",
+"فلا بدّ أنه تغيّر. خرافة أم حقيقة؟"
+],
+[
+"You have three seconds.",
+"أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"A university library in Birmingham, England.",
+"مكتبة جامعة في برمنغهام، في إنجلترا."
+],
+[
+"Two old sheets were bound into the wrong book for years.",
+"ورقتان قديمتان جُلّدتا سنوات مع أوراق مخطوط آخر."
+],
+[
+"Then a student looked closely at the handwriting.",
+"ثم دقّقت طالبة دكتوراه النظر في الخطّ."
+],
+[
+"So they tested the skin it was written on.",
+"ففحصوا الجلد الذي كُتبت عليه الكلمات."
+]
+],
+[
+[
+"Almost certainly, that animal lived",
+"من شبه المؤكّد أن ذلك الحيوان عاش"
+],
+[
+"between the years 568 and 645.",
+"بين عامي 568 و645."
+],
+[
+"The Prophet, peace be upon him, died in 632.",
+"وقد توفّي النبي ﷺ عام 632."
+]
+],
+[
+[
+"That is the skin, not the ink. But the words?",
+"هذا عمر الجلد، لا الحبر. لكن ماذا عن الكلمات؟"
+],
+[
+"Very close to the Qur'an we read today, the university says.",
+"قريبة جدًّا من القرآن الذي نقرؤه اليوم، كما تقول الجامعة."
+]
+],
+[
+[
+"And nobody whispered the Qur'an down a row.",
+"ثم إن القرآن لم ينتقل همسًا من أذن إلى أذن."
+],
+[
+"It was read out loud, to people who knew it by heart.",
+"بل كان يُتلى جهرًا أمام من يحفظونه."
+],
+[
+"When it was first gathered into one copy,",
+"وحين جُمع أول مرة في مصحف واحد،"
+],
+[
+"it came from the written pieces, and from them.",
+"جُمع من القطع المكتوبة، ومن صدور الرجال."
+]
+],
+[
+[
+"Changed on the way? Myth.",
+"تغيّر في الطريق؟ خرافة."
+],
+[
+"Now read what stands on one of those two old sheets.",
+"والآن اقرأ ما كُتب على إحدى هاتين الورقتين القديمتين."
+]
+],
+[
+[
+"It was lying in that library the whole time.",
+"كانت هناك في المكتبة طوال ذلك الوقت."
+]
+]
+],
+"flags": [
+"The film does not mention that the Qur'an has a few accepted ways of reading, with small differences, or that very old copies spell some words differently. Someone may ask about it in the comments."
+],
+"cover": "Two pages in the wrong book",
+"caption": [
+"Two old sheets were lying in a library in England, bound into the wrong book.",
+"Then someone tested the skin they were written on.",
+"What would you want to read on them?"
+],
+"tags": [
+"Islam",
+"Quran",
+"MythOrTruth",
+"History",
+"Manuscript"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic Ten tin cans in a long row on the dark stage, joined by one string. A shiver runs along the string from the first can, and by the last one the string is a tangle of knots. The countdown ring lights around the last can."
+],
+[
+1,
+"pic A steel library shelf rises from the floor. One thin old book slides out and opens by itself; between its brown pages, two leaves are a slightly different shade. They lift free and lie down alone under the lamp."
+],
+[
+2,
+"pic A brass ruler of years unrolls beside the leaves. A clamp closes around the span 568 to 645, and a small brass pin drops inside it at 632."
+],
+[
+3,
+"pic The old leaf and an open modern Qur'an lie side by side. A thread of brass joins a word on one to the same word on the other, then the next word, then the next."
+],
+[
+4,
+"pic The ten tin cans again. The string between them is cut and falls. Palm stalks, flat white stones and pieces of skin with ink on them are laid down in front, and behind them row after row of empty mats, all facing one place."
+],
+[
+5,
+"pic The stamp MYTH lands beside the tin cans. Then the camera glides down over the first old leaf, along the brown lines of ink, slower and slower, and stops at one line."
+],
+[
+6,
+"pic The old leaf slides back into the book, and the book back onto the steel shelf, but it is left open and the lamp stays on."
+]
+],
+"verses": [
+{
+"after": 5,
+"ar": "وَٱتْلُ مَآ أُوحِىَ إِلَيْكَ مِن كِتَابِ رَبِّكَ ۖ لَا مُبَدِّلَ لِكَلِمَٰتِهِۦ وَلَن تَجِدَ مِن دُونِهِۦ مُلْتَحَدًۭا",
+"en": "And recite, [O Muhammad], what has been revealed to you of the Book of your Lord. There is no changer of His words, and never will you find in other than Him a refuge.",
+"ref": "Qur'an 18:27"
+}
+]
+}

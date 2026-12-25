@@ -1,0 +1,132 @@
+{
+"title": "Nobody will ever know",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 2215: the third man in the cave: a worker left his pay, some grain; it was planted, and became cows and a shepherd; he came back and asked for his right; are you making fun of me",
+"Sahih al-Bukhari 2272: all that you see is from your wages; he took everything and left nothing; then the rock moved and they walked out"
+],
+"beats": [
+[
+[
+"A man worked for you once, and left without his pay.",
+"عمل عندك رجل، ثم ذهب وترك أجره."
+],
+[
+"Some grain. That was all.",
+"قليل من الحَبّ، لا أكثر."
+]
+],
+[
+[
+"You planted it. It grew. You bought cows.",
+"زرعته فنما، واشتريت منه بقرًا."
+],
+[
+"Now it is a herd, with its own shepherd.",
+"والآن هو قطيع، وله راعٍ."
+],
+[
+"And here he is, asking for his pay.",
+"وها هو يعود ويقول: أعطني حقّي."
+]
+],
+[
+[
+"He does not know about the cows.",
+"وهو لا يعلم شيئًا عن البقر."
+],
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One man said: you see those cows? They are yours.",
+"قال رجل: انطلق إلى تلك البقر وراعيها، فإنها لك."
+],
+[
+"Do not make fun of me, said the worker.",
+"قال العامل: أتستهزئ بي؟"
+],
+[
+"I am not. Take them.",
+"قال: ما أستهزئ بك، ولكنها لك."
+],
+[
+"He took them all, and left nothing.",
+"فأخذها كلها، ولم يترك منها شيئًا."
+]
+],
+[
+[
+"Later, a rock trapped him and two others in a cave.",
+"وذات يوم سدّت صخرة باب غار عليه وعلى اثنين معه."
+],
+[
+"He prayed: if I did that for You, let us out.",
+"فدعا: إن كنت فعلت ذلك ابتغاء وجهك فافرج عنا."
+]
+],
+[
+[
+"The rock moved.",
+"فانفرجت الصخرة."
+],
+[
+"Somebody did know.",
+"كان هناك من يعلم."
+]
+]
+],
+"cover": "He only asked for his wages",
+"caption": [
+"His worker left without his pay. A bag of grain.",
+"When he came back for it, there was a whole herd.",
+"What have you done right, that nobody knows about?"
+],
+"tags": [
+"Islam",
+"Honesty",
+"Work",
+"Trust",
+"Prophet"
+],
+"page": "/good-life",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: grass green. One small open bag of grain on an empty stone wall, evening. Nobody near it. A single grain has fallen into a crack in the ground, and has begun to sprout."
+],
+[
+1,
+"pic The sprout becomes a field, the field becomes one cow, the cow becomes a hillside of cows with a shepherd's stick planted on top. All from the same crack in the ground."
+],
+[
+2,
+"pic Split page: on the left, the little bag of grain. On the right, the green hillside. Between them, a closed gate. A ring counts three seconds."
+],
+[
+3,
+"pause 3"
+],
+[
+3,
+"pic The gate swings open. The whole herd moves through it, the shepherd's stick going along above their backs, until the hillside is empty and only the wall is left."
+],
+[
+4,
+"pic Black. Rain outside. A great rock has closed the mouth of a cave, with one hair of light at its edge."
+],
+[
+5,
+"pic The rock rolls. Light, and a green hillside outside, with the prints of a herd in the wet grass."
+]
+]
+}

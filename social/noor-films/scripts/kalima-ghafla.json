@@ -1,0 +1,139 @@
+{
+"title": "ما معنى الغفلة؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"الصحاح للجوهري، مادة غفل: أرض غفل، لا علم بها ولا أثر عمارة",
+"مقاييس اللغة لابن فارس، مادة غفل: ترك الشيء سهوًا",
+"المفردات للراغب، مادة غفل: أرض غفل، لا منار بها",
+"القرآن 21:1",
+"القرآن 20:14: أقم الصلاة لذكري"
+],
+"beats": [
+[
+[
+"فَتَحْتَ الْهَاتِفَ لِتَعْرِفَ الْوَقْتَ.",
+"You opened your phone to check the time."
+],
+[
+"وَمَرَّتْ سَاعَةٌ، وَأَنْتَ لَا تَعْرِفُ كَمِ السَّاعَةُ.",
+"An hour passed. You still do not know what time it is."
+]
+],
+[
+[
+"لَمْ تَكُنْ نَائِمًا، وَلَمْ تَكُنْ حَاضِرًا.",
+"You were not asleep. And you were not there."
+],
+[
+"لِهَذَا اسْمٌ فِي الْعَرَبِيَّةِ: الْغَفْلَةُ.",
+"Arabic has a name for this: ghafla."
+]
+],
+[
+[
+"وَالْأَرْضُ الَّتِي لَا عَلَامَةَ فِيهَا",
+"And a land with no signs in it"
+],
+[
+"سَمَّاهَا الْعَرَبُ: أَرْضًا غُفْلًا.",
+"the Arabs called: a ghufl land."
+],
+[
+"كُلُّ الْجِهَاتِ فِيهَا مُتَشَابِهَةٌ.",
+"Every direction looks the same."
+],
+[
+"تَمْشِي فِيهَا، وَلَا تَدْرِي أَنَّكَ ضَلَلْتَ.",
+"You walk in it, and do not know that you are lost."
+]
+],
+[
+[
+"فَالْغَافِلُ قَدْ لَا يَكْرَهُ الطَّرِيقَ.",
+"Someone in ghafla may not hate the road."
+],
+[
+"لَكِنَّهُ نَسِيَ أَنَّهُ عَلَى طَرِيقٍ.",
+"He forgot that he is on one."
+]
+],
+[
+[
+"وَفِي يَوْمِنَا خَمْسُ عَلَامَاتٍ.",
+"And our day has five signs in it."
+],
+[
+"وَكُلُّ أَذَانٍ كَأَنَّهُ يَقُولُ لَكَ:",
+"Every call to prayer is like a voice telling you:"
+],
+[
+"أَنْتَ هُنَا.",
+"you are here."
+],
+[
+"وَالطَّرِيقُ مِنْ هُنَا.",
+"And the road is this way."
+]
+],
+[
+[
+"ارْفَعْ رَأْسَكَ حِينَ تَسْمَعُهُ.",
+"Lift your head when you hear it."
+]
+]
+],
+"cover": "You only checked the time",
+"caption": [
+"You picked up your phone to see the time. An hour later you still do not know it.",
+"Arabic has a word for that hour, and for a land that feels just like it.",
+"Where did today's hour go?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Focus",
+"Prayer"
+],
+"page": "/pillars",
+"notes": [
+[
+0,
+"pic A phone lies on the paper, glowing. Around it the ink clock on the wall turns, faster and faster, and nobody looks at it."
+],
+[
+1,
+"pic The light of the phone spreads until the whole page is white and empty. The word الغفلة is written so faintly that it almost disappears."
+],
+[
+2,
+"pic An empty desert seen from high above. One small line of footprints. It curves, and slowly crosses its own track."
+],
+[
+3,
+"pic The footprints stop. Around them, nothing. The shade of a palm passes over the sand, but there is no palm."
+],
+[
+4,
+"pic Five tall strokes of the pen rise out of the empty sand, one after another, up to the horizon: five signposts, and between them, a road."
+],
+[
+5,
+"pic The phone again, face down now, on a window sill. Behind it an evening sky and a far minaret."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "ٱقْتَرَبَ لِلنَّاسِ حِسَابُهُمْ وَهُمْ فِى غَفْلَةٍۢ مُّعْرِضُونَ",
+"en": "[The time of] their account has approached for the people, while they are in heedlessness turning away.",
+"ref": "Qur'an 21:1"
+}
+]
+}

@@ -1,0 +1,149 @@
+{
+"title": "ما أصل كلمة استغفار؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"الصحاح للجوهري، مادة غفر: اصبغ ثوبك فإنه أغفر للوسخ",
+"العين ولسان العرب، مادة غفر: أصل الغفر التغطية والستر؛ والمغفر زرد يُنسج على قدر الرأس",
+"القرآن 71:10: نوح يدعو قومه إلى الاستغفار، ويعدهم بالمطر",
+"صحيح البخاري 1846: دخل مكة عام الفتح وعلى رأسه المغفر",
+"صحيح البخاري 6307: أكثر من سبعين مرة في اليوم"
+],
+"beats": [
+[
+[
+"نَصِيحَةٌ قَدِيمَةٌ عَنِ الثِّيَابِ:",
+"An old piece of advice about clothes:"
+],
+[
+"اصْبُغْ ثَوْبَكَ، فَإِنَّهُ أَغْفَرُ لِلْوَسَخِ.",
+"dye your shirt. It \"forgives\" the dirt better."
+]
+],
+[
+[
+"هَكَذَا قَالَتِ الْعَرَبُ.",
+"That is what the Arabs used to say."
+],
+[
+"فَأَصْلُ الْغَفْرِ عِنْدَهُمْ: السَّتْرُ.",
+"For them, the root meant: to cover."
+]
+],
+[
+[
+"وَمِنْهُ الْمِغْفَرُ:",
+"From it comes the mighfar:"
+],
+[
+"زَرَدٌ مِنْ حَدِيدٍ يَلْبَسُهُ الْمُقَاتِلُ عَلَى رَأْسِهِ.",
+"the iron mail a fighter wears on his head."
+],
+[
+"يَسْتُرُهُ، وَيَحْمِيهِ.",
+"It covers him, and it protects him."
+]
+],
+[
+[
+"فَإِذَا قُلْتَ: أَسْتَغْفِرُ اللهَ،",
+"So when you say: astaghfirullah,"
+],
+[
+"فَأَنْتَ تَطْلُبُ الِاثْنَيْنِ:",
+"you are asking for both:"
+],
+[
+"اسْتُرْ ذَنْبِي، وَاحْمِنِي مِنْهُ.",
+"cover my sin, and protect me from it."
+]
+],
+[
+[
+"لَبِسَ النَّبِيُّ ﷺ الْمِغْفَرَ يَوْمَ دَخَلَ مَكَّةَ.",
+"The Prophet, peace be upon him, wore one the day he entered Mecca."
+],
+[
+"أَمَّا الِاسْتِغْفَارُ، فَكَانَ مَعَهُ كُلَّ يَوْمٍ،",
+"But istighfar was with him every day,"
+],
+[
+"أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً.",
+"more than seventy times."
+]
+],
+[
+[
+"وَقَالَ نُوحٌ لِقَوْمِهِ: اسْتَغْفِرُوا.",
+"And Noah told his people: ask God to forgive you."
+],
+[
+"وَوَعَدَهُمْ بِشَيْءٍ تَعْرِفُهُ كُلُّ أَرْضٍ عَطْشَى.",
+"And he promised something every thirsty land knows."
+]
+],
+[
+[
+"كَلِمَةٌ تَطْلُبُ الْغِطَاءَ، فَتَفْتَحُ السَّمَاءَ.",
+"A word that asks for a cover, and opens the sky."
+]
+]
+],
+"cover": "It began with laundry",
+"caption": [
+"An old tip about dirty shirts hides inside one of the most repeated words in Islam.",
+"It also hides inside a helmet.",
+"When did you last say it slowly?"
+],
+"tags": [
+"Islam",
+"Arabic",
+"Quran",
+"Forgiveness",
+"Istighfar"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic Wet black ink drops on clean paper like a stain. The stain spreads into the shape of a shirt on a line, moving in the wind; a second wash of ink rolls over it and the stain is gone from sight."
+],
+[
+1,
+"pic The pen writes the three letters غ ف ر, large. The last stroke keeps running and lies down over a small ink spot like a cloth."
+],
+[
+2,
+"pic The cloth of ink breaks into hundreds of tiny rings that link together, one after another, into an empty cap of iron mail resting on a table."
+],
+[
+3,
+"pic Two drops fall on the rings and slide off. Under the empty mail the word أستغفر is written, safe and dry."
+],
+[
+4,
+"pic An empty road drawn in one line towards the hills of a small city. Beside it, seventy small ink marks appear quickly, one by one, and do not stop."
+],
+[
+5,
+"pic The ink on the paper dries and cracks like a field without water. One dark cloud of ink gathers at the top edge."
+],
+[
+6,
+"pic Rain of fine ink lines. The cracks close, a green blade is the only colour on the page, and the shade of the palm moves over it."
+]
+],
+"verses": [
+{
+"after": 5,
+"ar": "فَقُلْتُ ٱسْتَغْفِرُوا۟ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًۭا يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًۭا",
+"en": "And said, 'Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers",
+"ref": "Qur'an 71:10-11"
+}
+]
+}

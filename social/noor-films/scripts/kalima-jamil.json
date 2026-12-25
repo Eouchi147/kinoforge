@@ -1,0 +1,138 @@
+{
+"title": "ما معنى الصبر الجميل؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"المحكم ولسان العرب، مادة جمل: الجميل: الشحم يُذاب؛ وفي العين: الجميل: الإهالة المذابة",
+"مقاييس اللغة لابن فارس، مادة جمل: قال ابن قتيبة: أصل الجمال من الجميل، وهو ودك الشحم المذاب، يراد أن ماء السمن يجري في وجهه",
+"القرآن 12:18 و 12:83: يعقوب يسمّي صبره جميلًا مرتين",
+"القرآن 12:84: ابيضت عيناه من الحزن",
+"القرآن 12:86: الآية المتلوّة",
+"تفسير القرطبي 70:5: الصبر الجميل لا جزع فيه ولا شكوى لغير الله",
+"صحيح البخاري 4757: عائشة تلتمس اسم يعقوب فلا تجده، فتقول: أبا يوسف",
+"صحيح البخاري 2661: بكت ليلتين ويومًا"
+],
+"beats": [
+[
+[
+"الشَّحْمُ إِذَا ذَابَ وَلَمَعَ،",
+"When fat melted and shone,"
+],
+[
+"سَمَّاهُ الْعَرَبُ: الْجَمِيلَ.",
+"the Arabs called it: jamil."
+]
+],
+[
+[
+"وَقِيلَ: مِنْهُ جَاءَ الْجَمَالُ.",
+"And some said: that is where our word for beauty comes from."
+],
+[
+"فَكَيْفَ يَكُونُ الصَّبْرُ جَمِيلًا؟",
+"So how can patience be beautiful?"
+]
+],
+[
+[
+"غَابَ يُوسُفُ، فَحَزِنَ أَبُوهُ يَعْقُوبُ حَتَّى ابْيَضَّتْ عَيْنَاهُ.",
+"Joseph was gone, and Jacob, his father, grieved until his eyes turned white."
+],
+[
+"وَهُوَ الَّذِي سَمَّى صَبْرَهُ: جَمِيلًا.",
+"And he is the one who called his patience: beautiful."
+]
+],
+[
+[
+"لَمْ يَشْكُ رَبَّهُ إِلَى النَّاسِ.",
+"He did not complain about his Lord to people."
+],
+[
+"شَكَا حُزْنَهُ إِلَى رَبِّهِ.",
+"He took his sorrow to his Lord."
+]
+],
+[
+[
+"وَبَعْدَ زَمَنٍ طَوِيلٍ، افْتَرَى بَعْضُ النَّاسِ عَلَى عَائِشَةَ.",
+"Long after, some people told a lie about Aisha."
+],
+[
+"فَبَكَتْ لَيْلَتَيْنِ وَيَوْمًا.",
+"She wept for two nights and a day."
+],
+[
+"ثُمَّ أَرَادَتْ أَنْ تَذْكُرَ يَعْقُوبَ، فَلَمْ تَجِدِ اسْمَهُ.",
+"Then she wanted to speak of Jacob, and could not find his name."
+],
+[
+"فَقَالَتْ: مَا أَجِدُ لِي وَلَكُمْ مَثَلًا إِلَّا أَبَا يُوسُفَ.",
+"So she said: I find no one like us, except the father of Joseph."
+]
+],
+[
+[
+"غَابَ عَنْهَا اسْمُهُ،",
+"His name had left her."
+],
+[
+"وَمَا غَابَتْ عَنْهَا كَلِمَتُهُ: صَبْرٌ جَمِيلٌ.",
+"His words had not: a beautiful patience."
+]
+]
+],
+"cover": "It melts, and it shines",
+"caption": [
+"In old Arabic, the word for beautiful was also a name for melted fat.",
+"Jacob used it for his patience. Many centuries later a woman in tears reached for his words.",
+"Who do you tell when it hurts?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Patience",
+"Grief"
+],
+"page": "/prophets",
+"notes": [
+[
+0,
+"pic Extreme close: a small white lump on a black stone in the sun. Its edge softens, turns clear, and one bright drop runs down the stone."
+],
+[
+1,
+"pic The bright drop runs on over the paper and writes the word جميل, every letter wet and shining."
+],
+[
+2,
+"pic A small shirt hangs alone on a line. Behind it the hills lose their ink, little by little, until the page is white."
+],
+[
+3,
+"pic Many doors in a street, all closed, no one knocks. Above the roofs, one line of ink rises straight up, like smoke on a day without wind."
+],
+[
+4,
+"pic An empty room in another land, many centuries later: a cushion, a folded blanket, a cloth still damp. Nobody is seen."
+],
+[
+5,
+"pic The pen looks for a name on the page and leaves the space empty. After the space it writes two words, صبر جميل, and the ink shines like the drop on the stone."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "قَالَ إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ",
+"en": "He said, \"I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.",
+"ref": "Qur'an 12:86"
+}
+]
+}

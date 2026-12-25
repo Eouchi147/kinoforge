@@ -1,0 +1,156 @@
+{
+"title": "The band that never took a breath",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Al-Jazari's Book of Ingenious Devices (1206), the boat with four musicians, explained part by part on aljazaribook.com: a flute player, a harp player and two tambourine players of jointed copper; water, a tipping bucket, a scoop wheel, pegs on an axle that move rods and hands, air pushed through a whistle, about once every half hour, \"without outside intervention\"",
+"The same site on Noel Sharkey (University of Sheffield), who rebuilt one drummer: move the pegs and the rhythm changes; whether al-Jazari did this himself, \"we will never know\" (the film says so)",
+"National Geographic, \"Ismail al-Jazari\": he served the rulers of a town in what is now Turkey, described more than a hundred devices, and thanked the \"ancient scholars and wise men\" before him"
+],
+"beats": [
+[
+[
+"Four musicians play. None of them is breathing.",
+"أربعة موسيقيين يعزفون، ولا أحد منهم يتنفّس."
+]
+],
+[
+[
+"Eight hundred years ago, in what is now Turkey,",
+"قبل ثمانمئة عام، في تركيا اليوم،"
+],
+[
+"this boat floated on a pool at a king's party.",
+"كان هذا القارب يطفو على بركة في مجلس ملك."
+],
+[
+"A flute, a harp, two tambourines. Then silence.",
+"مزمار، وقيثارة، ودفّان، ثم صمت."
+],
+[
+"Half an hour later they started again,",
+"وبعد نصف ساعة عادوا يعزفون،"
+],
+[
+"and nobody had touched them.",
+"ولم يلمسهم أحد."
+]
+],
+[
+[
+"Lift the deck.",
+"ارفع سطح القارب."
+],
+[
+"Water runs into a bucket, until it tips over.",
+"ماء يسيل في دلو، حتى يمتلئ فينقلب."
+],
+[
+"It hits a wheel, and the wheel turns a long bar.",
+"فيضرب عجلة، فتدير العجلة عمودًا طويلًا."
+]
+],
+[
+[
+"On that bar there are little pegs.",
+"وعلى العمود أوتاد صغيرة."
+],
+[
+"Every peg pushes a rod. Every rod moves a hand.",
+"كل وتد يدفع قضيبًا، وكل قضيب يحرّك يدًا."
+],
+[
+"And the flute? Water, chasing air through a whistle.",
+"والمزمار؟ ماء يطرد الهواء في صفّارة."
+]
+],
+[
+[
+"Now pull out one peg, and put it somewhere else.",
+"والآن انزع وتدًا، وضعه في مكان آخر."
+],
+[
+"Same machine. Different rhythm.",
+"الآلة نفسها، والإيقاع مختلف."
+],
+[
+"A professor in England built one of the drummers, and tried it.",
+"صنع أستاذ في إنجلترا نسخة من أحد ضاربي الدفّ، وجرّب."
+],
+[
+"It worked.",
+"فنجح."
+],
+[
+"Did the old engineer know? We will never be sure.",
+"فهل كان المهندس القديم يعرف؟ لن نعلم يقينًا."
+],
+[
+"His book thanks the wise men before him, and says nothing about it.",
+"كتابه يشكر الحكماء من قبله، ولا يقول عن هذا شيئًا."
+]
+],
+[
+[
+"But change the instructions, and the machine changes.",
+"لكن غيّر التعليمات، تتغيّر الآلة."
+],
+[
+"Press play on your phone.",
+"شغّل أيّ مقطع في هاتفك."
+],
+[
+"Nobody in there is breathing either.",
+"لا أحد هناك يتنفّس أيضًا."
+]
+]
+],
+"flags": [
+"The film shows musical instruments at a king's party. Scholars differ about music, so some viewers may object; the film gives no opinion on it."
+],
+"cover": "Nobody is breathing",
+"caption": [
+"A boat. Four musicians. A king's party.",
+"Eight hundred years ago, and not one of them was alive.",
+"What would you make them play?"
+],
+"tags": [
+"Islam",
+"History",
+"Robots",
+"Engineering",
+"Science"
+],
+"page": "/heroes",
+"notes": [
+[
+0,
+"pic A small painted boat floats in a wide copper basin on the bench. In it sit four jointed copper figures with no faces, seen from behind, with a flute, a harp and two tambourines. Their hands move. Their shoulders never rise."
+],
+[
+1,
+"pic The camera pulls back: around the basin are cushions, plates of fruit and empty cups. The music stops, and the hands stay in the air."
+],
+[
+2,
+"pic Two hands lift the deck of the boat like the lid of a box. Inside: a tank, a small bucket on a hinge, a wheel, a long axle."
+],
+[
+3,
+"pic Close: the bar turns, a peg on it presses a thin rod, the rod pulls, and above, a copper hand drops onto a tambourine."
+],
+[
+4,
+"pic The fingers of a craftsman pull one peg out of the bar and push it into another hole. The drum starts again, with a different beat."
+],
+[
+5,
+"pic The bar with its pegs shrinks and shrinks until it lies inside an open phone on the bench. The phone is playing the same drum."
+]
+]
+}

@@ -1,8 +1,8 @@
 {
- "total": 26.68,
+ "total": 26.02,
  "seed": 36,
- "melt": 14.8,
- "end": 23.28,
+ "melt": 14.6,
+ "end": 22.62,
  "rows": [
   {
    "y": 413,
@@ -11,18 +11,18 @@
    "words": [
     [
      "اللَّهُمَّ",
-     3.13,
-     3.87
+     2.93,
+     3.66
     ],
     [
      "اغْفِرْ",
-     3.9,
-     4.48
+     3.69,
+     4.27
     ],
     [
      "لَهُ",
-     4.51,
-     4.88
+     4.3,
+     4.67
     ]
    ]
   },
@@ -33,8 +33,8 @@
    "words": [
     [
      "وَارْحَمْهُ",
-     5.03,
-     5.82
+     4.82,
+     5.61
     ]
    ]
   },
@@ -45,8 +45,8 @@
    "words": [
     [
      "وَعَافِهِ",
-     6.12,
-     6.86
+     5.92,
+     6.65
     ]
    ]
   },
@@ -57,13 +57,13 @@
    "words": [
     [
      "وَاعْفُ",
-     7.13,
-     7.71
+     6.92,
+     7.5
     ],
     [
      "عَنْهُ",
-     7.74,
-     8.21
+     7.53,
+     8.01
     ]
    ]
   }
@@ -71,23 +71,23 @@
  "say": [
   [
    0.4,
-   2.83,
+   2.63,
    "For someone|you miss.",
    "",
    1388,
    58
   ],
   [
-   8.61,
-   14.65,
+   8.41,
+   14.45,
    "O Allah, forgive him,|have mercy on him, keep|him safe, and pardon him.",
    "Sahih Muslim 963",
    1323,
    56
   ],
   [
-   15.7,
-   23.08,
+   15.5,
+   22.42,
    "A man who heard|the Prophet ﷺ say it wished|he were the one who had died.",
    "Sahih Muslim 963",
    1323,
@@ -96,35 +96,47 @@
  ],
  "voice": [
   {
+   "take": "dua-dead-f00__d",
+   "start": 0,
+   "stop": 1.46,
+   "at": 0.45
+  },
+  {
    "take": "dua-dead__weston",
    "start": 0,
    "stop": 1.36,
-   "at": 3.08,
+   "at": 2.88,
    "tempo": 0.88
   },
   {
    "take": "dua-dead__weston",
    "start": 1.36,
    "stop": 1.84,
-   "at": 5.0,
+   "at": 4.79,
    "tempo": 0.88
   },
   {
    "take": "dua-dead__weston",
    "start": 1.84,
    "stop": 2.51,
-   "at": 5.94,
+   "at": 5.73,
    "tempo": 0.88
   },
   {
    "take": "dua-dead__weston",
    "start": 2.51,
    "stop": 3.4,
-   "at": 7.0,
+   "at": 6.79,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-dead-f01__d",
+   "start": 0,
+   "stop": 5.76,
+   "at": 15.6
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

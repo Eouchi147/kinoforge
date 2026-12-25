@@ -1,0 +1,127 @@
+{
+"title": "Your mother does not share your faith",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 2620: Asma, the daughter of Abu Bakr, asks about her mother, who has come hoping for something; yes, keep the tie with your mother",
+"Sahih al-Bukhari 5978: the same, and Ibn Uyaynah, who passed the story on, said that God sent down 60:8 about it",
+"Qur'an 60:8: God does not forbid you to be kind and fair to those who do not fight you over your faith"
+],
+"beats": [
+[
+[
+"You have a new faith. Your mother does not.",
+"صار لك دين جديد، وليس ذلك دين أمك."
+],
+[
+"Now she has come to see you.",
+"والآن جاءت إليك."
+],
+[
+"She is hoping for something from you.",
+"جاءت وهي ترجو منك شيئًا."
+],
+[
+"And you do not know if you may give it.",
+"وأنت لا تدري هل يحقّ لك أن تعطيها."
+]
+],
+[
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One daughter asked the Prophet, peace be upon him:",
+"سألت ابنة النبي ﷺ:"
+],
+[
+"my mother has come. Can I be good to her?",
+"قدمت عليّ أمي وهي راغبة، أفأصل أمي؟"
+],
+[
+"He said: yes. Be good to your mother.",
+"قال: نعم، صِلي أمّك."
+]
+],
+[
+[
+"A verse says it to everyone:",
+"وفي القرآن آية تقولها للناس جميعًا:"
+],
+[
+"God does not forbid you to be kind and fair",
+"لا ينهاكم الله أن تبرّوا وتُقسطوا"
+],
+[
+"to people who do not fight you for your faith.",
+"إلى الذين لم يقاتلوكم في الدين."
+]
+],
+[
+[
+"The word he used for be good to her",
+"والكلمة التي قالها لها: صِلي،"
+],
+[
+"really means: stay tied to her.",
+"معناها: أبقي الحبل بينكما موصولًا."
+],
+[
+"Her faith did not cut that rope.",
+"لم يقطع إيمانها ذلك الحبل."
+],
+[
+"It told her to hold on.",
+"بل أمرها أن تتمسّك به."
+]
+]
+],
+"cover": "She came to see you",
+"caption": [
+"You believe. Your mother does not. And she has come to you, hoping.",
+"One daughter asked the Prophet what to do. His answer was three words long.",
+"Who in your family should you call tonight?"
+],
+"tags": [
+"Islam",
+"Mother",
+"Family",
+"Convert",
+"Prophet"
+],
+"page": "/family",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: blue. A closed door seen from inside. In the strip of light under it, the shadow of a small travel bundle, waiting on the step."
+],
+[
+1,
+"pic The door handle, very close, from your side. The blue strip of light trembles. A ring counts three seconds."
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic The door is still shut, but a woven rope now runs across the page: from the bundle outside, under the door, to the mat inside. Small label: Asma, daughter of Abu Bakr."
+],
+[
+3,
+"pic The rope is pulled tight. One frayed place in the middle is holding by a few threads."
+],
+[
+4,
+"pic The door opens, and blue floods the room. On the mat, the bundle and a second cup."
+]
+]
+}

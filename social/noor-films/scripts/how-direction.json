@@ -1,0 +1,124 @@
+{
+"title": "How to find the direction of Makkah",
+"series": "Show Me How",
+"layout": "how",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 40: people were bowing towards Jerusalem when the news came, and they turned as they were",
+"Sahih al-Bukhari 403: the same news reached the people at Quba in the dawn prayer, and they turned around",
+"Qur'an 2:144: wherever you are, turn your faces towards it",
+"Jami at-Tirmidhi 342: what lies between east and west is a direction of prayer, said in Madinah, where Makkah lies south",
+"Jami at-Tirmidhi 345: Tirmidhi calls this chain weak, but writes that most scholars hold it: whoever tried and prayed the wrong way, the prayer stands",
+"Qur'an 2:115: to God belong the east and the west",
+"Geometry checked for this film: the shortest way over the globe from New York to Makkah (21.42 N, 39.83 E) starts at 58 degrees, north east"
+],
+"beats": [
+[
+[
+"In the middle of the prayer, the whole row turned around.",
+"في وسط الصلاة، استدار الصفّ كلّه."
+],
+[
+"They were facing Jerusalem. Then someone brought the news:",
+"كانوا متّجهين إلى بيت المقدس، فجاءهم من يخبرهم:"
+],
+[
+"a verse has come down. Face Makkah.",
+"أُنزل على النبي ﷺ قرآن، وأُمر أن يستقبل الكعبة، فاستقبلوها."
+]
+],
+[
+[
+"A phone will show you. Hold it flat, away from metal.",
+"هاتفك يدلّك: أمسكه مستويًا، بعيدًا عن المعادن."
+],
+[
+"Then turn your chest and your feet, not only your head.",
+"ثم أدر صدرك وقدميك، لا رأسك فقط."
+]
+],
+[
+[
+"No phone? Pull a thread tight across a globe.",
+"لا هاتف؟ شُدّ خيطًا على كرة أرضية."
+],
+[
+"From New York, it leaves to the north east.",
+"من نيويورك، ينطلق نحو الشمال الشرقي."
+],
+[
+"Or ask at a mosque. The niche in the wall points there.",
+"أو اسأل في مسجد، فالمحراب يشير إليها."
+],
+[
+"A few degrees off? Most scholars say, facing that side is enough.",
+"انحرفت درجات قليلة؟ أكثر العلماء على أن استقبال الجهة يكفي."
+]
+],
+[
+[
+"Really lost? Choose the best you can, and pray.",
+"ضللت الطريق تمامًا؟ اجتهد قدر استطاعتك، وصلِّ."
+],
+[
+"Were you wrong? Most scholars say, it still counts.",
+"تبيّن أنك أخطأت؟ أكثر العلماء على أن صلاتك صحيحة."
+]
+]
+],
+"flags": [
+"From New York the globe says north east, as most mosques there do; a few people in North America still pray south east and may write to you about it."
+],
+"cover": "They all turned around",
+"caption": [
+"A whole row of people turned around in the middle of a prayer.",
+"They turned just as they were, still bowing.",
+"Which way is Makkah from your bed?"
+],
+"tags": [
+"Islam",
+"Prayer",
+"Qibla",
+"Makkah",
+"LearnIslam"
+],
+"page": "/begin",
+"notes": [
+[
+0,
+"pic Seen from straight above: two rows of small prayer mats in the sand, all pointing up the page. In the same moment every mat swings around to point down the page. A big compass rose under them turns with them. No people."
+],
+[
+1,
+"pic Big 1. A phone lying flat on an open palm, seen from above, a needle swinging on its screen. A metal key ring beside it pulls the needle away: red cross. The keys move off, the needle settles: tick."
+],
+[
+2,
+"pic Big 2. A plain figure from above, turning in small steps until chest and toes line up with the arrow on the phone. The carpet turns with the figure."
+],
+[
+2,
+"pic Big 3. A real school globe on a desk. A red thread is pulled tight from New York to Makkah: it leaves New York upwards to the right, over the north Atlantic. Beside it a flat wall map with a straight line down to the right, crossed out."
+],
+[
+3,
+"pic Big 4. A mosque hall cut open like a doll's house, seen from above. In its front wall a small arched niche glows gold. An arrow runs through it to the edge of the page."
+],
+[
+3,
+"pic A plain figure in the dark with one small torch. Four faint arrows around the feet. One is chosen and turns green. Then the page grows light: the square house stands at a different arrow, and the green tick stays where it is."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ ۚ إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌۭ",
+"en": "And to Allah belongs the east and the west. So wherever you [might] turn, there is the Face of Allah. Indeed, Allah is all-Encompassing and Knowing.",
+"ref": "Qur'an 2:115"
+}
+]
+}

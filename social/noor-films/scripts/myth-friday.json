@@ -1,0 +1,144 @@
+{
+"title": "Is Friday a day off?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 936 and Sahih Muslim 863: the food caravan, and the twelve who stayed",
+"Qur'an 62:9 to 11: leave trade when the call comes; when the prayer is over, spread out in the land; \"they left you standing\"",
+"Sahih Muslim 854: the best day on which the sun has risen is Friday",
+"Sahih al-Bukhari 935: a short hour in which God gives what is asked"
+],
+"beats": [
+[
+[
+"Friday is the day off for Muslims.",
+"الجمعة يوم عطلة المسلمين."
+],
+[
+"God ordered it. Myth, or truth?",
+"أمر الله بها. خرافة أم حقيقة؟"
+],
+[
+"You have three seconds.",
+"أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"A Friday, long ago. The Prophet, peace be upon him, stands and speaks.",
+"يوم جمعة في المدينة، والنبي ﷺ قائم يخطب."
+],
+[
+"Then a caravan comes in, loaded with food.",
+"فأقبلت قافلة تحمل طعامًا."
+],
+[
+"And the people run out to it.",
+"فانفضّ الناس إليها."
+],
+[
+"Count who stayed. Twelve men.",
+"كم بقي معه؟ اثنا عشر رجلًا."
+]
+],
+[
+[
+"A verse came down about it: they left you standing.",
+"فنزلت في ذلك آية: ﴿وتركوك قائمًا﴾."
+],
+[
+"Now you expect a hard rule. No work on Fridays, ever.",
+"ستتوقّع الآن حكمًا شديدًا: لا عمل يوم الجمعة أبدًا."
+],
+[
+"The same chapter says: when the call to prayer comes, leave your trade.",
+"وفي السورة نفسها: إذا نودي للصلاة فذروا البيع."
+],
+[
+"And when the prayer is over?",
+"فإذا قُضيت الصلاة؟"
+]
+],
+[
+[
+"Go out. Look for what God gives. Open the shop again.",
+"انتشروا، وابتغوا من فضل الله. وافتح دكّانك من جديد."
+],
+[
+"So, a day off? Half true.",
+"إذن، يوم عطلة؟ نصف الحقيقة."
+],
+[
+"It is the best day of the week, and you may work in it.",
+"هو خير أيام الأسبوع، ولك أن تعمل فيه."
+]
+],
+[
+[
+"And it hides one short hour.",
+"وفيه ساعة قصيرة خفيّة."
+],
+[
+"Whatever you pray for in that hour, God gives.",
+"لا يسأل العبد ربّه فيها شيئًا وهو يصلّي إلا أعطاه إيّاه."
+],
+[
+"Scholars still discuss which hour it is.",
+"وما زال العلماء يختلفون في تعيينها."
+],
+[
+"Work, if you need to. And keep asking all day.",
+"اعمل إن احتجت، ولا تتوقّف عن الدعاء طوال اليوم."
+]
+]
+],
+"cover": "Only twelve people stayed",
+"caption": [
+"He was still speaking when the food caravan came in.",
+"The whole crowd ran. Twelve stayed.",
+"Do you work on Fridays?"
+],
+"tags": [
+"Islam",
+"Friday",
+"Quran",
+"Work",
+"MythOrTruth"
+],
+"page": "/masjid",
+"notes": [
+[
+0,
+"pic a shop's metal shutter crashes down on the dark olive stage under the lamp; a paper sign swings on it with one word: FRIDAY"
+],
+[
+1,
+"pic the countdown ring closes; rows of small sandals stand outside a low mud brick doorway; a camel bell rings, and the sandals begin to go, pair after pair"
+],
+[
+2,
+"pic twelve pairs of sandals are left in a wide empty floor of dust; the lamp above them does not move"
+],
+[
+3,
+"pic the metal shutter rolls up again, fast and loud; warm light, bread, scales, a broom at work by the door"
+],
+[
+4,
+"pic the stamp HALF TRUE on the shutter; then a plain wall clock, its hands turning, and one short slice of the dial glows and fades before we can read the hour"
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
+"en": "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allah, and remember Allah often that you may succeed.",
+"ref": "Qur'an 62:10"
+}
+]
+}

@@ -1,0 +1,161 @@
+{
+"title": "Do you need a priest to be forgiven?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih Muslim 2763 (fourth wording): \"here I am, judge me as you wish\"; Umar: \"God had covered you, if only you had covered yourself\"; the Prophet gave no reply; the man left; he sent someone after him and read him the verse; \"is it only for him?\" \"No, for all people\"",
+"Sahih al-Bukhari 526: the same man: he had kissed a woman, and the verse came down",
+"Qur'an 11:114: pray at the two ends of the day and in the night; good deeds take away bad deeds",
+"Qur'an 3:135: they remember God and ask forgiveness, and who forgives sins except God?",
+"Sahih al-Bukhari 2449: whoever wronged someone should settle it with that person today"
+],
+"beats": [
+[
+[
+"You did something last night. Nobody saw it.",
+"فعلتَ شيئًا الليلة الماضية، ولم يرك أحد."
+],
+[
+"Before God forgives you, someone has to hear it.",
+"وقبل أن يغفر الله لك، لا بدّ أن يسمعه أحد."
+],
+[
+"Myth, or truth? You have three seconds.",
+"خرافة أم حقيقة؟ أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"A man came to the Prophet, peace be upon him.",
+"جاء رجل إلى النبي ﷺ."
+],
+[
+"He had kissed a woman who was not his wife.",
+"وكان قد قبّل امرأة ليست زوجته."
+],
+[
+"Here I am, he said. Judge me as you wish.",
+"قال: فأنا هذا، فاقضِ فيّ ما شئت."
+]
+],
+[
+[
+"One of his friends said: God had covered you.",
+"فقال له أحد الصحابة: لقد سترك الله،"
+],
+[
+"If only you had covered yourself.",
+"لو سترتَ نفسك."
+],
+[
+"And the Prophet? He did not say a word.",
+"والنبي ﷺ؟ لم يردّ شيئًا."
+],
+[
+"So the man got up, and left.",
+"فقام الرجل فانطلق."
+]
+],
+[
+[
+"Then the Prophet sent someone after him,",
+"فأتبعه النبي ﷺ رجلًا فدعاه،"
+],
+[
+"called him back, and read him this.",
+"وتلا عليه هذه الآية."
+]
+],
+[
+[
+"Good deeds take the bad ones away.",
+"إن الحسنات يذهبن السيئات."
+],
+[
+"Is that only for him? somebody asked.",
+"فقال رجل: يا نبيّ الله، هذا له خاصّة؟"
+],
+[
+"No, he said. For everyone.",
+"قال: بل للناس كافّة."
+]
+],
+[
+[
+"Someone has to hear it first? Myth.",
+"لا بدّ أن يسمعه أحد؟ خرافة."
+],
+[
+"Tell God you are sorry. Stop. Then do something good.",
+"قل لله إنك نادم. وكُفّ عنه. ثم افعل خيرًا."
+],
+[
+"If you hurt a person, go and put it right with them.",
+"وإن ظلمتَ إنسانًا، فاذهب إليه وردّ له حقّه."
+]
+],
+[
+[
+"The rest is between you and the One who covered you.",
+"وما بقي فبينك وبين الذي سترك."
+]
+]
+],
+"cover": "God had covered it",
+"caption": [
+"He walked up to the Prophet and told him what he had done.",
+"The Prophet did not say one word. So the man left.",
+"What would you have done next?"
+],
+"tags": [
+"Islam",
+"MythOrTruth",
+"Forgiveness",
+"Quran",
+"Mercy"
+],
+"page": "/stories/ghaffar",
+"notes": [
+[
+0,
+"pic A clay jar with a lid tied down by string stands on the dark olive stage. Something inside it rattles, and the jar shakes a little closer to the edge. The countdown ring lights around its foot."
+],
+[
+1,
+"pic The string is cut. The lid rolls away in a long circle over the floor of a courtyard of beaten earth, under a roof of palm leaves, and falls flat with a clap. Empty mats all around it."
+],
+[
+2,
+"pic The lid lies in the dust, close. Beside it the open jar, dark inside. Label: UMAR."
+],
+[
+3,
+"pic One line of footprints goes out of the courtyard and down a long lane. Then a second line follows the first. The two lines meet, and turn back together."
+],
+[
+4,
+"pic The lamp swings from the lid to the mats: now a pair of sandals stands beside every one of them, dozens of pairs."
+],
+[
+5,
+"pic The stamp MYTH lands. The jar stands upright again, its lid back on, and a hand ties the string."
+],
+[
+6,
+"pic The jar is on the highest shelf of a kitchen at dawn, between the salt and the rice, tied and quite still."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًۭا مِّنَ ٱلَّيْلِ ۚ إِنَّ ٱلْحَسَنَٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ ۚ ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+"en": "And establish prayer at the two ends of the day and at the approach of the night. Indeed, good deeds do away with misdeeds. That is a reminder for those who remember.",
+"ref": "Qur'an 11:114"
+}
+]
+}

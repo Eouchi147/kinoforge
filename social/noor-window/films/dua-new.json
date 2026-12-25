@@ -1,8 +1,8 @@
 {
- "total": 25.29,
+ "total": 25.06,
  "seed": 32,
- "melt": 13.81,
- "end": 21.89,
+ "melt": 13.95,
+ "end": 21.66,
  "rows": [
   {
    "y": 534,
@@ -11,8 +11,8 @@
    "words": [
     [
      "اللَّهُمَّ",
-     4.36,
-     5.16
+     4.5,
+     5.3
     ]
    ]
   },
@@ -23,13 +23,13 @@
    "words": [
     [
      "لَكَ",
-     5.49,
-     5.86
+     5.63,
+     6.0
     ],
     [
      "الْحَمْدُ",
-     5.89,
-     6.57
+     6.03,
+     6.72
     ]
    ]
   },
@@ -40,13 +40,13 @@
    "words": [
     [
      "أَنْتَ",
-     6.94,
-     7.41
+     7.08,
+     7.56
     ],
     [
      "كَسَوْتَنِيهِ",
-     7.44,
-     8.34
+     7.59,
+     8.48
     ]
    ]
   }
@@ -54,23 +54,23 @@
  "say": [
   [
    0.4,
-   4.06,
+   4.2,
    "New shoes. A new shirt.|Say this.",
    "",
    1388,
    58
   ],
   [
-   8.74,
-   13.66,
+   8.88,
+   13.8,
    "O Allah, praise be to You.|You dressed me in it.",
    "Sunan Abi Dawud 4020",
    1388,
    58
   ],
   [
-   14.71,
-   21.69,
+   14.85,
+   21.46,
    "The Prophet ﷺ used|to call it by its name first:|a shirt, or a turban.",
    "Sunan Abi Dawud 4020",
    1323,
@@ -79,28 +79,40 @@
  ],
  "voice": [
   {
+   "take": "dua-new-f00__d",
+   "start": 0,
+   "stop": 3.35,
+   "at": 0.45
+  },
+  {
    "take": "dua-new__weston",
    "start": 0,
    "stop": 0.54,
-   "at": 4.31,
+   "at": 4.45,
    "tempo": 0.88
   },
   {
    "take": "dua-new__weston",
    "start": 0.54,
    "stop": 1.71,
-   "at": 5.28,
+   "at": 5.42,
    "tempo": 0.88
   },
   {
    "take": "dua-new__weston",
    "start": 1.71,
    "stop": 2.77,
-   "at": 6.91,
+   "at": 7.05,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-new-f01__d",
+   "start": 0,
+   "stop": 6.11,
+   "at": 14.95
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

@@ -1,0 +1,199 @@
+{
+"title": "The day everyone wakes up",
+"series": "The Last Days, part 14",
+"layout": "days",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 6521: gathered on a white land like a loaf of fine bread; the narrator adds: with no landmark for anyone",
+"Qur'an 20:105 to 108: the mountains are gone, the earth is a level plain, and you hear nothing but a whisper",
+"Qur'an 18:47: the mountains are moved away, and not one person is left behind",
+"Sahih al-Bukhari 6527: barefoot and without clothes; the question of his wife Aisha, and his answer",
+"Qur'an 80:34 to 37: a person runs from his brother, his mother, his father",
+"Sahih al-Bukhari 3349: the first to be given clothes is Abraham",
+"Qur'an 21:103: the greatest terror does not grieve them, and the angels meet them"
+],
+"beats": [
+[
+[
+"You open your eyes, and there are no mountains.",
+"تفتح عينيك، فلا ترى جبلًا."
+],
+[
+"No house. No tree. No road you know.",
+"لا بيت، ولا شجرة، ولا طريق تعرفه."
+],
+[
+"The ground is white and flat,",
+"أرض بيضاء مستوية،"
+],
+[
+"like a round loaf of bread.",
+"كقرصة الخبز النقيّ."
+],
+[
+"That is how the Prophet, peace be upon him, described it.",
+"هكذا وصفها النبي ﷺ."
+]
+],
+[
+[
+"Everyone is here. The first person, and the last.",
+"الجميع هنا، أوّل الناس وآخرهم."
+],
+[
+"Barefoot. Without clothes.",
+"حفاة عراة،"
+],
+[
+"Like the day they were born.",
+"كيوم ولدتهم أمّهاتهم."
+]
+],
+[
+[
+"When he said this, his wife asked",
+"فلمّا قال ذلك، سألت زوجته عائشة"
+],
+[
+"the question you are thinking now.",
+"السؤال الذي يدور في رأسك الآن."
+],
+[
+"Men and women? Will they look at each other?",
+"الرجال والنساء، ينظر بعضهم إلى بعض؟"
+],
+[
+"He said: that day is too heavy for that.",
+"قال: الأمر أشدّ من أن يهمّهم ذاك."
+]
+],
+[
+[
+"All of humanity, and nobody shouts.",
+"البشر جميعًا، ولا أحد يرفع صوته."
+],
+[
+"The Qur'an says: you will hear only a whisper.",
+"يقول القرآن: فلا تسمع إلا همسًا."
+],
+[
+"A man sees his brother, his mother, his father,",
+"يرى المرء أخاه وأمّه وأباه،"
+],
+[
+"and he runs from them.",
+"فيفرّ منهم."
+]
+],
+[
+[
+"The first person to be given clothes",
+"وأوّل من يُكسى يوم القيامة"
+],
+[
+"is Abraham,",
+"إبراهيم،"
+],
+[
+"the man they once threw into a fire.",
+"الذي ألقاه قومه يومًا في النار."
+]
+],
+[
+[
+"And some people are not shaken by any of it.",
+"وهناك من لا يحزنهم ذلك الفزع."
+],
+[
+"Look who comes to meet them.",
+"انظر من يستقبلهم."
+]
+],
+[
+[
+"The same ground. The same morning.",
+"الأرض نفسها، والصباح نفسه."
+],
+[
+"One is terrified. One is welcomed.",
+"هذا في فزع، وذاك يُستقبل."
+],
+[
+"You get ready for that welcome on ordinary days. Like today.",
+"ولذلك الاستقبال يستعدّ المرء في أيّام عاديّة، كهذا اليوم."
+]
+],
+[
+[
+"Now look up.",
+"والآن، ارفع رأسك."
+],
+[
+"The sun is coming closer.",
+"الشمس تقترب."
+]
+]
+],
+"cover": "You wake. The mountains are gone",
+"caption": [
+"Everyone who ever lived, on one white plain.",
+"His wife asked the question you are thinking.",
+"Some people are terrified that day. Some are welcomed.",
+"Who would you look for first?"
+],
+"tags": [
+"Islam",
+"Quran",
+"LastDay",
+"Hadith",
+"Angels",
+"Hope"
+],
+"page": "/soul",
+"notes": [
+[
+0,
+"pic A white plain, smooth and slightly round like a fresh loaf of bread, runs to the horizon under a pale morning sky. The camera lies on the ground and slowly stands up. Nothing breaks the line. Nothing at all."
+],
+[
+1,
+"pic Bare footprints press into the white ground, one, ten, thousands, all going the same way, seen from above until they look like rivers. No people are shown."
+],
+[
+2,
+"pic The rivers of footprints stop. One small lamp in the doorway of a clay house, back in our world, a curtain moving beside it. Label on screen: Aisha asked."
+],
+[
+3,
+"pic Back on the plain, close to the ground. Fine white dust jumps a little with every unseen step. Two lines of footprints meet, stop, and turn away from each other."
+],
+[
+4,
+"pic A folded white cloth lies on the white ground. Wind opens one corner of it. It is the first soft thing we have seen here."
+],
+[
+5,
+"pic The dust settles. One line of footprints crosses the white ground without hurry, calm and even, while all the others run."
+],
+[
+6,
+"pic Two lines of footprints side by side, seen from above: one torn and running, one calm and even."
+],
+[
+7,
+"pic The shadow in each footprint grows short, shorter, and disappears. The white ground starts to shine. We tilt up into the glare."
+]
+],
+"verses": [
+{
+"after": 5,
+"ar": "لَا يَحْزُنُهُمُ ٱلْفَزَعُ ٱلْأَكْبَرُ وَتَتَلَقَّىٰهُمُ ٱلْمَلَٰٓئِكَةُ هَٰذَا يَوْمُكُمُ ٱلَّذِى كُنتُمْ تُوعَدُونَ",
+"en": "They will not be grieved by the greatest terror, and the angels will meet them, [saying], \"This is your Day which you have been promised\" -",
+"ref": "Qur'an 21:103"
+}
+]
+}

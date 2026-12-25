@@ -1,8 +1,8 @@
 {
- "total": 22.26,
+ "total": 21.9,
  "seed": 14,
- "melt": 12.82,
- "end": 18.86,
+ "melt": 12.58,
+ "end": 18.5,
  "rows": [
   {
    "y": 449,
@@ -11,8 +11,8 @@
    "words": [
     [
      "بِاسْمِكَ",
-     3.95,
-     4.77
+     3.71,
+     4.54
     ]
    ]
   },
@@ -23,8 +23,8 @@
    "words": [
     [
      "اللَّهُمَّ",
-     5.06,
-     6.03
+     4.82,
+     5.79
     ]
    ]
   },
@@ -35,13 +35,13 @@
    "words": [
     [
      "أَمُوتُ",
-     6.43,
-     7.01
+     6.19,
+     6.77
     ],
     [
      "وَأَحْيَا",
-     7.04,
-     7.72
+     6.8,
+     7.48
     ]
    ]
   }
@@ -49,23 +49,23 @@
  "say": [
   [
    0.4,
-   3.65,
+   3.41,
    "The last words|before you sleep.",
    "",
    1388,
    58
   ],
   [
-   8.12,
-   12.67,
+   7.88,
+   12.43,
    "In Your name, O God,|I die, and I live.",
    "Sahih al-Bukhari 6324",
    1388,
    58
   ],
   [
-   13.72,
-   18.66,
+   13.48,
+   18.3,
    "The Prophet ﷺ said it|when he lay down to sleep.",
    "Sahih al-Bukhari 6324",
    1388,
@@ -74,28 +74,40 @@
  ],
  "voice": [
   {
+   "take": "dua-sleep-f00__d",
+   "start": 0,
+   "stop": 2.56,
+   "at": 0.45
+  },
+  {
    "take": "dua-sleep__weston",
    "start": 0,
    "stop": 0.6,
-   "at": 3.9,
+   "at": 3.66,
    "tempo": 0.88
   },
   {
    "take": "dua-sleep__weston",
    "start": 0.6,
    "stop": 1.66,
-   "at": 4.89,
+   "at": 4.66,
    "tempo": 0.88
   },
   {
    "take": "dua-sleep__weston",
    "start": 1.66,
    "stop": 2.86,
-   "at": 6.4,
+   "at": 6.16,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-sleep-f01__d",
+   "start": 0,
+   "stop": 4.32,
+   "at": 13.58
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

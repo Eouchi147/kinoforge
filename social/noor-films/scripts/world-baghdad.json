@@ -1,0 +1,104 @@
+{
+"title": "The round city",
+"series": "Small World",
+"layout": "world",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Justin Marozzi, The birth of Baghdad, The Guardian (2016): the plan drawn in cinders, then cotton soaked in naphtha laid along the lines and set on fire; about 6,500 feet across; four gates",
+"Smarthistory, Baghdad: begun in 762, four gates and four roads, the palace and the mosque in the open space in the middle, no trace of it above the ground",
+"MacTutor History of Mathematics, University of St Andrews, Al-Khwarizmi: a scholar at the House of Wisdom in Baghdad; the word algebra comes from the title of his book",
+"The film is already drawn (noor-3d/world_baghdad/time.js); the spoken words are the words on the picture, which is why it is short"
+],
+"beats": [
+[
+[
+"In 762, they drew a city with fire.",
+"في عام 762، رسموا مدينة بالنار."
+]
+],
+[
+[
+"A perfect circle, two kilometres wide.",
+"دائرة كاملة، عرضها كيلومتران."
+]
+],
+[
+[
+"Four gates, for four roads.",
+"أربع بوابات لأربع طرق."
+]
+],
+[
+[
+"In the middle, a mosque.",
+"وفي وسطها مسجد."
+]
+],
+[
+[
+"Here, a man wrote the book that named algebra.",
+"هنا كُتب الكتاب الذي أعطى الجبر اسمه."
+]
+],
+[
+[
+"Today, nothing of it is left above the ground.",
+"اليوم لم يبقَ منها شيء فوق الأرض."
+]
+],
+[
+[
+"Except your maths homework.",
+"إلا واجب الرياضيات."
+]
+]
+],
+"cover": "They drew it with fire",
+"caption": [
+"A whole city, drawn on the ground in fire, before one brick was laid.",
+"Nothing of it stands today. You still use one thing that was written there.",
+"What would you build in the middle?"
+],
+"tags": [
+"Islam",
+"Baghdad",
+"History",
+"Algebra",
+"Cities"
+],
+"page": "/places",
+"notes": [
+[
+0,
+"pic Night on a dark table. A thin line of real fire runs over the ground and closes into a perfect circle."
+],
+[
+1,
+"pic The fire dies, and out of its ash a round wall rises, brick by tiny brick, small lamps along the top."
+],
+[
+2,
+"pic Four gates open at the same moment, and moving dots with lanterns stream along four straight roads."
+],
+[
+3,
+"pic The camera drops to the centre of the circle: a wide empty square, and a mosque with one lit doorway."
+],
+[
+4,
+"pic A lit window in a small house of books. On the sill, a page with squares drawn on it, ink still wet."
+],
+[
+5,
+"pic The lamps go out one by one. Wind takes the walls away as sand, until the table is bare and only a faint ring is left."
+],
+[
+6,
+"pic The ring of sand is the round lamp-light on a school table of today, an open exercise book with an x in the middle."
+]
+]
+}

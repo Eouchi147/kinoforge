@@ -1,0 +1,199 @@
+{
+"title": "Take off your shoes",
+"series": "The Story",
+"layout": "story",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 20:9 to 14: the fire, the call by name, the sandals, the valley of Tuwa, the first words",
+"Qur'an 28:29: some of the fire to warm you. Ibn Kathir on 20:10: it was cold and he had lost the road",
+"Qur'an 20:24 and 28:20 to 21: go to Pharaoh, and how he had once left that land in fear for his life"
+],
+"beats": [
+[
+[
+"He went to get fire. He came back a prophet.",
+"ذهب يطلب نارًا، فعاد نبيًّا."
+]
+],
+[
+[
+"It is dark and cold. Moses has lost the road,",
+"ليل وبرد، وقد ضلّ موسى الطريق،"
+],
+[
+"and his family is with him.",
+"وأهله معه."
+],
+[
+"Then, far away, he sees a fire.",
+"ثم آنس نارًا من بعيد."
+]
+],
+[
+[
+"Wait here, he tells them.",
+"قال لأهله: امكثوا."
+],
+[
+"Maybe I can bring you some, to keep you warm.",
+"لعلّي آتيكم منها بقبس لعلّكم تصطلون."
+],
+[
+"Or maybe somebody there knows the road.",
+"أو أجد على النار هدى."
+]
+],
+[
+[
+"He comes to it. And he is called by his name.",
+"فلما أتاها نودي: يا موسى."
+],
+[
+"I am your Lord.",
+"إني أنا ربّك."
+],
+[
+"Take off your shoes.",
+"فاخلع نعليك."
+],
+[
+"You are in a holy valley.",
+"إنك بالوادي المقدّس طوى."
+]
+],
+[
+[
+"Before the great words, one small thing.",
+"قبل الكلام العظيم، أمر صغير واحد."
+],
+[
+"Two sandals, left in the dust.",
+"نعلان على التراب."
+],
+[
+"Then: I have chosen you. So listen.",
+"ثم: وأنا اخترتك فاستمع لما يوحى."
+]
+],
+[
+[
+"There is no god but Me. Worship Me.",
+"لا إله إلا أنا فاعبدني."
+],
+[
+"And pray, to remember Me.",
+"وأقم الصلاة لذكري."
+]
+],
+[
+[
+"He had come to ask for a road.",
+"كان قد جاء يسأل عن طريق."
+],
+[
+"He was given one.",
+"فأُعطي طريقًا."
+],
+[
+"It led back to Egypt, to the king,",
+"طريقًا يعود به إلى مصر، إلى فرعون،"
+],
+[
+"to the place he had left to save his life.",
+"إلى المكان الذي خرج منه خائفًا."
+]
+],
+[
+[
+"Tonight, not far from you, there is a door",
+"والليلة، ليس بعيدًا عنك، باب"
+],
+[
+"with many shoes in front of it.",
+"أمامه أحذية كثيرة."
+],
+[
+"Behind it, people do what he was told in that valley.",
+"وخلفه أناس يفعلون ما أُمر به في ذلك الوادي."
+],
+[
+"They pray, and they remember.",
+"يصلّون، ويذكرون ربهم."
+]
+],
+[
+[
+"Leave yours there too.",
+"فاترك حذاءك هناك أنت أيضًا."
+],
+[
+"And leave the whole day inside them.",
+"واترك فيه يومك كلّه."
+]
+]
+],
+"cover": "He only wanted some fire",
+"caption": [
+"A cold night, a lost family, a small fire far away.",
+"He went to get some warmth. He came back with a mission.",
+"Where do you leave your day when you want peace?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Moses",
+"Prayer",
+"Stories"
+],
+"page": "/masjid",
+"notes": [
+[
+0,
+"pic A wide desert valley at night in deep blue engraving, almost black; at the far end one point of orange, no bigger than a pinhead; in front of the camera, a cold circle of ash and a walking stick"
+],
+[
+1,
+"pic An old route map under a dead lantern; the dotted road simply stops in the middle of the paper; wind lifts the corner of the map"
+],
+[
+2,
+"pic A woollen blanket and small bundles beside the ash; from there, one line of footprints begins and goes toward the tiny orange point"
+],
+[
+3,
+"pic The footprints from above, going on alone through the dark sand; then they stop; the frame is only sand and night, no fire in it, no light; total silence"
+],
+[
+4,
+"pic Two worn sandals stand side by side in the dust, straps open; the camera comes down to them very slowly and stays there through the recitation"
+],
+[
+5,
+"pic The dust around the sandals begins to lie in even rows, like the rows of a prayer hall"
+],
+[
+6,
+"pic The route map again; now a line of fresh ink draws itself, straight across the empty paper, to a river and a palace; label Egypt"
+],
+[
+7,
+"pic Dissolve from the two sandals to a wooden rack beside a door tonight: work boots with cement on them, school shoes, one tiny pair with a loose strap, under a small lamp"
+],
+[
+8,
+"pic One more pair is put down at the end of the row by unnamed hands; a phone lights up inside one shoe, and goes dark"
+]
+],
+"verses": [
+{
+"after": 4,
+"ar": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+"en": "Indeed, I am Allah. There is no deity except Me, so worship Me and establish prayer for My remembrance.",
+"ref": "Qur'an 20:14"
+}
+]
+}

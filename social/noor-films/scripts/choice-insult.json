@@ -1,0 +1,130 @@
+{
+"title": "He insults you, in front of everyone",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sunan Abi Dawud 4896, graded hasan (al-Albani, Zubair Ali Zai) and hasan with its supports (Shuaib al-Arna'ut): silent twice, he answers the third time, the Prophet gets up; an angel was denying the man's words, and when he took his revenge a devil came",
+"Qur'an 42:41: whoever defends himself after being wronged is not to blame"
+],
+"beats": [
+[
+[
+"A man insults you, in front of everyone.",
+"رجل يؤذيك بكلامه أمام الناس."
+],
+[
+"And the one you love most is sitting beside you.",
+"وأحبّ الناس إليك جالس بجانبك."
+],
+[
+"You say nothing.",
+"فتسكت."
+]
+],
+[
+[
+"He does it again. You say nothing.",
+"يؤذيك ثانية، فتسكت."
+],
+[
+"Then a third time.",
+"ثم الثالثة."
+],
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One man had been silent twice.",
+"رجل سكت مرتين."
+],
+[
+"The third time, he answered back.",
+"وفي الثالثة ردّ على من شتمه."
+],
+[
+"And the Prophet, peace be upon him, got up and left.",
+"فقام النبي ﷺ."
+]
+],
+[
+[
+"He told him: an angel had come down from the sky.",
+"قال له: نزل ملَك من السماء"
+],
+[
+"The angel was saying: this man is lying.",
+"يكذّبه بما قال لك."
+],
+[
+"When you answered back, a devil came.",
+"فلما انتصرتَ وقع الشيطان."
+],
+[
+"And I would not sit where a devil sits.",
+"فلم أكن لأجلس إذ وقع الشيطان."
+]
+],
+[
+[
+"The man was his closest friend. He had a right to answer.",
+"كان الرجل أقرب أصحابه إليه، وكان من حقّه أن يردّ."
+],
+[
+"But somebody was already speaking for him.",
+"لكنّ أحدًا كان يردّ عنه."
+],
+[
+"That silence was not empty.",
+"لم يكن ذلك الصمت فارغًا."
+]
+]
+],
+"cover": "He answered. The Prophet left.",
+"caption": [
+"Twice he said nothing. The third time, he answered back.",
+"Then the person he loved most stood up and walked out.",
+"When did staying silent cost you the most?"
+],
+"tags": [
+"Islam",
+"Anger",
+"Patience",
+"Prophet",
+"Stories"
+],
+"page": "/good-life",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: hot orange. A speech bubble full of sharp black scribbles fills the page and pushes a small plain cushion, your seat, down into the corner. The scribbles are orange at the tips."
+],
+[
+1,
+"pic The second bubble is bigger than the first. The third covers the whole page, orange to the edges, until there is only one white hole left, in the shape of an empty bubble: yours."
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic The white bubble fills with orange too. The page goes still. The cushion beside yours is empty. Small label: Abu Bakr."
+],
+[
+3,
+"pic The first two orange bubbles again. This time something has struck out every word in them, line by line, in clean white. Only the strokes are seen, nothing that makes them."
+],
+[
+4,
+"pic The orange drains out of the page. What is left is the small white bubble, empty and calm, with room around it."
+]
+]
+}

@@ -1,0 +1,155 @@
+{
+"title": "A library made of names",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Ibn Hazm of Cordoba (11th century), Jamharat Ansab al-Arab, from Talid, keeper of the library of al-Hakam: 44 catalogues, with nothing in them but the names of books",
+"Al-Maqqari, Nafh al-Tib (from Ibn Khaldun and others): merchants sent with money to every land, a thousand gold dinars for the first copy of the Book of Songs, most of the books sold during the siege and the rest robbed; \"it is even said\" 400,000 volumes",
+"Ibn Idhari, al-Bayan al-Mughrib: the strong man who ruled after him, al-Mansur, burned the books of the philosophers from this library, in front of the great scholars",
+"Ibn al-Abbar (13th century), al-Hulla al-Siyara: hardly a book in which he had not written, in his own hand, the author's family, birth and death; the scholars copied it from his handwriting, and Ibn al-Abbar owned a collection of these notes"
+],
+"beats": [
+[
+[
+"There is nothing in this book but names.",
+"ليس في هذا الكتاب إلا أسماء."
+],
+[
+"The names of other books.",
+"أسماء كتب أخرى."
+],
+[
+"And there were forty three more books like it.",
+"وكان معه ثلاثة وأربعون كتابًا مثله."
+]
+],
+[
+[
+"They were the lists of one library,",
+"كانت فهارس مكتبة واحدة،"
+],
+[
+"in Cordoba, a thousand years ago.",
+"في قرطبة، قبل ألف عام."
+],
+[
+"Its owner ruled the country. What he loved was books.",
+"كان صاحبها حاكم البلاد، وكان مولعًا بالكتب."
+]
+],
+[
+[
+"He sent merchants to every land with money to buy them.",
+"كان يبعث التجار بالأموال إلى الأقطار لشرائها."
+],
+[
+"For the first copy of one new book,",
+"ومن أجل أول نسخة من كتاب جديد،"
+],
+[
+"he sent a thousand gold coins.",
+"أرسل ألف دينار من الذهب."
+],
+[
+"Four hundred thousand books, some said. Probably too many.",
+"أربعمئة ألف كتاب، قال بعضهم. والأرجح أنه رقم مبالغ فيه."
+]
+],
+[
+[
+"Then he died.",
+"ثم مات."
+],
+[
+"The next strong man burned the books he did not like.",
+"فأحرق من حكم بعده كتبًا لم تعجبه."
+],
+[
+"War came to the city. Most of the rest were sold.",
+"وجاءت الحرب إلى المدينة، فبيع أكثر الباقي."
+],
+[
+"What was left was robbed.",
+"ونُهب ما بقي."
+]
+],
+[
+[
+"But he had one habit.",
+"لكن كانت له عادة."
+],
+[
+"He read his books, and he wrote in them, in his own hand:",
+"كان يقرأ كتبه، ويكتب فيها بخطّه:"
+],
+[
+"who the author was, when he was born, when he died.",
+"من المؤلف، ومتى وُلد، ومتى مات."
+],
+[
+"Scholars went on copying those notes, long after him.",
+"وظلّ العلماء ينقلون ذلك من خطّه بعده بزمن طويل."
+],
+[
+"The palace is empty. The little notes went on.",
+"خلا القصر، وبقيت تلك الأسطر الصغيرة."
+]
+],
+[
+[
+"Take a book you love. Write two lines inside it.",
+"خذ كتابًا تحبّه، واكتب فيه سطرين،"
+],
+[
+"Then give it away.",
+"ثم أهدِه."
+]
+]
+],
+"cover": "Forty four books of names",
+"caption": [
+"This book has no story in it.",
+"It is a list. There were forty three more.",
+"What have you written in the front of a book?"
+],
+"tags": [
+"Islam",
+"Books",
+"Cordoba",
+"Library",
+"History",
+"Reading"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic A thick old book opens on the bench. Every page is a list. As a finger runs down it, tiny shelves pull out of the paper like drawers, one for each line."
+],
+[
+1,
+"pic The drawers pile up into a palace of shelves, with ladders and one reading lamp far below."
+],
+[
+2,
+"pic A ship no longer than a hand sails along the bench and puts down a chest; a stack of gold coins on one side of a scale, one new book on the other."
+],
+[
+3,
+"pic The lamp goes out. A few books lie in a dish of ash; shelf after shelf empties; the ladders lean on bare walls. Loose pages slide over the floor."
+],
+[
+4,
+"pic One book lies open on a market cloth. Inside the cover, small handwriting in brown ink. Another pen comes and copies it."
+],
+[
+5,
+"pic A paperback of today on a kitchen table. A pencil writes two lines inside the cover, and a hand gives the book to another hand."
+]
+]
+}

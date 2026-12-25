@@ -1,0 +1,162 @@
+{
+"title": "The letter that is not a K",
+"series": "Say It Right",
+"layout": "say",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sibawayh (8th century), al-Kitab, and Ibn al-Jazari, an-Nashr, on where the letters are made: this one from the very back of the tongue and the palate above it, the K a little lower and further forward",
+"Sahih Muslim 873 (and 872): Umm Hisham: our oven and the Prophet's were one, for two years, or a year and part of a year; I learned this chapter only from his tongue, as he recited it every Friday on the pulpit",
+"Qur'an 50:1; the word \"say\" (qul) counted in the text of the Qur'an: more than three hundred times"
+],
+"beats": [
+[
+[
+"Your Arabic teacher looks at you, and says one word.",
+"ينظر إليك معلّم العربية، ويقول كلمة واحدة."
+],
+[
+"Do you talk, or do you eat?",
+"هل تتكلّم، أم تأكل؟"
+],
+[
+"say. eat.",
+"قُلْ. كُلْ.",
+"say"
+],
+[
+"One letter decides.",
+"حرف واحد يقرّر."
+]
+],
+[
+[
+"You know the K. This one sits behind it.",
+"الكاف تعرفها. وهذا الحرف خلفها."
+],
+[
+"Start to yawn,",
+"ابدأ بالتثاؤب،"
+],
+[
+"and say a K in the middle of the yawn.",
+"وانطق كافًا في وسطه."
+],
+[
+"Feel how far back it goes? Pop it there, like a cork.",
+"هل تحسّ كم رجعت؟ أطلقها من هناك، كسدادة زجاجة."
+],
+[
+"the letter, alone",
+"قَ. قَ.",
+"say"
+],
+[
+"Your turn. Don't eat anything.",
+"دورك. ولا تأكل شيئًا."
+]
+],
+[
+[
+"That little word, \"say\", is in the Qur'an",
+"كلمة «قل» هذه في القرآن"
+],
+[
+"more than three hundred times.",
+"أكثر من ثلاثمئة مرة."
+],
+[
+"And one chapter begins with the letter alone.",
+"وسورة كاملة تبدأ بالحرف وحده."
+]
+],
+[
+[
+"One woman shared a bread oven",
+"كان لامرأة تنّور واحد"
+],
+[
+"with the house of the Prophet, peace be upon him.",
+"مع بيت النبي ﷺ."
+],
+[
+"She knew that whole chapter by heart.",
+"وكانت تحفظ تلك السورة كلها."
+],
+[
+"She had learned it from his own mouth,",
+"ما أخذتها إلا عن لسانه،"
+],
+[
+"Friday after Friday.",
+"وهو يقرؤها كل جمعة إذا خطب الناس."
+]
+],
+[
+[
+"That is still how you learn this letter.",
+"وما زال هذا الحرف يُتعلَّم هكذا."
+],
+[
+"By ear, again and again.",
+"بالسماع، مرة بعد مرة."
+],
+[
+"say",
+"قُلْ",
+"say"
+]
+]
+],
+"cover": "Talk or eat?",
+"caption": [
+"Your teacher says one word. Do you talk, or do you eat?",
+"One letter decides, far back in your mouth.",
+"Can you hear which one it is?"
+],
+"tags": [
+"Arabic",
+"LearnArabic",
+"Quran",
+"Islam",
+"Letters"
+],
+"page": "/arabic",
+"notes": [
+[
+0,
+"pic a wooden school desk from above: an open notebook on the left, a cheese sandwich on the right; a bronze bead, the letter ق, rolls in and stops exactly between them, and wobbles"
+],
+[
+1,
+"pic two corks in two bottles, one near the front of the table, one far back; the far one pops, deep and round"
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic the bronze bead leaves the desk and rolls onto an old page with empty lines; small copies of it settle all over the page like seeds, and one large one stands alone at the top"
+],
+[
+3,
+"pic a round clay bread oven between two low walls, flat loaves on its rim; next to it a long row of small stones, and every seventh one is turned over; a small paper label reads Umm Hisham"
+],
+[
+4,
+"pic the bronze bead, worn bright, lies in the open palm of an unnamed child; the sandwich has one bite taken out of it"
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "قٓ ۚ وَٱلْقُرْءَانِ ٱلْمَجِيدِ",
+"en": "Qaf. By the honored Qur'an...",
+"ref": "Qur'an 50:1"
+}
+]
+}

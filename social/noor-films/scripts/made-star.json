@@ -1,0 +1,144 @@
+{
+"title": "The star with a spelling mistake",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Scientific American, \"How do we name the stars?\": Betelgeuse is a corrupted form of the Arabic yad al-jawza, \"the hand of Orion\"; the Arabic names were kept when the books were translated",
+"Paul Kunitzsch, the leading scholar of star names (in Kunitzsch and Smart, A Dictionary of Modern Star Names): in the 13th century the first letter y was read as a b; later the word was wrongly explained as \"armpit\"",
+"Aramco World (2010), \"Arabic in the Sky\": at least 210 of the stars we see easily have names from Arabic (count by Kunitzsch); Ptolemy's list of 1,025 stars; the follower, the foot, the tail, the flier",
+"The Metropolitan Museum of Art, a copy of al-Sufi's book of the stars (written about 964): based on Ptolemy, each constellation drawn twice, as in the sky and as on a globe"
+],
+"beats": [
+[
+[
+"This bright star has a spelling mistake.",
+"في اسم هذا النجم الساطع خطأ إملائي."
+]
+],
+[
+[
+"Look up in winter. It is the red one,",
+"انظر في الشتاء إلى النجم الأحمر،"
+],
+[
+"on the shoulder of the giant.",
+"على كتف الجبّار."
+],
+[
+"In Arabic it was called the hand.",
+"كان اسمه بالعربية: يد الجوزاء."
+]
+],
+[
+[
+"In Arabic, two dots under a letter say Y.",
+"نقطتان تحت الحرف: ياء."
+],
+[
+"One dot says B.",
+"ونقطة واحدة: باء."
+],
+[
+"About eight hundred years ago, in Europe,",
+"وقبل نحو ثمانمئة عام، في أوروبا،"
+],
+[
+"somebody read one dot too few.",
+"قرأ أحدهم الكلمة ونقص نقطة."
+],
+[
+"The hand turned into a word that means nothing.",
+"فصارت اليد كلمة لا معنى لها."
+],
+[
+"Betelgeuse.",
+"بيتلجيوز."
+],
+[
+"Later, experts explained it. They said it means armpit.",
+"ثم شرحها العارفون لاحقًا، فقالوا: معناها الإبط!"
+]
+],
+[
+[
+"But why was the sky in Arabic at all?",
+"ولكن لماذا كانت السماء بالعربية أصلًا؟"
+],
+[
+"A Greek scholar had made a list of a thousand stars.",
+"كان عالم يوناني قد وضع قائمة بألف نجم."
+],
+[
+"In Baghdad it was put into Arabic. In Persia it was checked,",
+"تُرجمت في بغداد إلى العربية، وراجعها في بلاد فارس"
+],
+[
+"by a man who drew every group of stars twice:",
+"رجل رسم كل كوكبة مرّتين:"
+],
+[
+"as you see it from the ground, and as it looks on a globe.",
+"كما تراها من الأرض، وكما تبدو على الكرة."
+],
+[
+"Then Europe read the Arabic books, and kept the names.",
+"ثم قرأت أوروبا الكتب العربية، وأبقت الأسماء."
+]
+],
+[
+[
+"About two hundred stars still have Arabic names.",
+"وما زال لنحو مئتي نجم أسماء عربية."
+],
+[
+"The follower. The tail. The flier.",
+"الدبران، والذنب، والطائر."
+],
+[
+"And one hand, still waiting for its dot.",
+"ويدٌ ما زالت تنتظر نقطتها."
+]
+]
+],
+"cover": "One dot is missing",
+"caption": [
+"There is a mistake in the night sky.",
+"It has been there for about eight hundred years.",
+"Nobody has corrected it. Would you?"
+],
+"tags": [
+"Islam",
+"Stars",
+"Astronomy",
+"Arabic",
+"Science"
+],
+"page": "/arabic",
+"notes": [
+[
+0,
+"pic One Arabic word made of brass letters lies on the bench under a lamp. Two small brass dots sit under the first letter. One dot trembles, rolls to the edge, and drops."
+],
+[
+1,
+"pic The dot falls into the dark, turns red, and stops: it is now a real star in the winter sky, at the shoulder of a giant made of points of light."
+],
+[
+2,
+"pic Back on the bench, the word again. A reed pen copies it slowly on another page; the copy has one dot, and the first letter is now another letter."
+],
+[
+3,
+"pic An old atlas opens like a door. The same bear of stars is drawn on the left page and, turned round, on the right page; between them a small brass globe spins."
+],
+[
+4,
+"pic The night sky over a quiet roof. One after another, stars light up a little more as they are named; the red one is last."
+]
+]
+}

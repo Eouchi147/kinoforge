@@ -1,8 +1,8 @@
 {
- "total": 21.74,
+ "total": 21.25,
  "seed": 21,
- "melt": 11.9,
- "end": 18.34,
+ "melt": 11.68,
+ "end": 17.85,
  "rows": [
   {
    "y": 532,
@@ -11,13 +11,13 @@
    "words": [
     [
      "لاَ",
-     3.54,
-     4.07
+     3.32,
+     3.85
     ],
     [
      "بَأْسَ",
-     4.1,
-     4.58
+     3.88,
+     4.35
     ]
    ]
   },
@@ -28,8 +28,8 @@
    "words": [
     [
      "طَهُورٌ",
-     4.74,
-     5.32
+     4.52,
+     5.1
     ]
    ]
   },
@@ -40,18 +40,18 @@
    "words": [
     [
      "إِنْ",
-     5.49,
-     5.86
+     5.27,
+     5.64
     ],
     [
      "شَاءَ",
-     5.89,
-     6.37
+     5.67,
+     6.15
     ],
     [
      "اللَّهُ",
-     6.4,
-     6.98
+     6.18,
+     6.76
     ]
    ]
   }
@@ -59,23 +59,23 @@
  "say": [
   [
    0.4,
-   3.24,
+   3.02,
    "Next to someone's|hospital bed.",
    "",
    1388,
    58
   ],
   [
-   7.38,
-   11.75,
+   7.16,
+   11.53,
    "No harm. It washes you clean,|if God wills.",
    "Sahih al-Bukhari 5656",
    1388,
    58
   ],
   [
-   12.8,
-   18.14,
+   12.58,
+   17.65,
    "The Prophet ﷺ said|it when he visited someone|who was ill.",
    "Sahih al-Bukhari 5656",
    1323,
@@ -84,28 +84,40 @@
  ],
  "voice": [
   {
+   "take": "dua-sick-f00__d",
+   "start": 0,
+   "stop": 2.17,
+   "at": 0.45
+  },
+  {
    "take": "dua-sick__weston",
    "start": 0,
    "stop": 0.73,
-   "at": 3.49,
+   "at": 3.27,
    "tempo": 0.88
   },
   {
    "take": "dua-sick__weston",
    "start": 0.73,
    "stop": 1.14,
-   "at": 4.7,
+   "at": 4.47,
    "tempo": 0.88
   },
   {
    "take": "dua-sick__weston",
    "start": 1.14,
    "stop": 1.92,
-   "at": 5.46,
+   "at": 5.24,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-sick-f01__d",
+   "start": 0,
+   "stop": 4.43,
+   "at": 12.68
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

@@ -1,0 +1,143 @@
+{
+"title": "لماذا نقول: سورة؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"سنن أبي داود 198: الحارس والسهم، كنت في سورة أقرؤها فلم أحب أن أقطعها",
+"تفسير البغوي 2:23: أصل كلمة سورة، وفيه المنزلة الرفيعة وسور البناء",
+"المفردات للراغب، مادة سور: محاطًا بها إحاطة السور بالمدينة",
+"الصحاح ولسان العرب، مادة سور: السورة كل منزلة من البناء، ومنه سورة القرآن، لأنها منزلة بعد منزلة؛ وعن ابن الأعرابي: السورة الرفعة",
+"القرآن 24:1: سورة أنزلناها"
+],
+"beats": [
+[
+[
+"لَيْلٌ، وَحَارِسٌ يُصَلِّي.",
+"Night. And a guard, praying."
+],
+[
+"كَانَ يَحْرُسُ النَّبِيَّ ﷺ وَأَصْحَابَهُ.",
+"He was guarding the Prophet, peace be upon him, and his companions."
+],
+[
+"أَصَابَهُ سَهْمٌ، فَنَزَعَهُ وَأَكْمَلَ صَلَاتَهُ.",
+"An arrow hit him. He pulled it out, and went on praying."
+],
+[
+"ثُمَّ جَاءَهُ سَهْمٌ ثَانٍ، وَثَالِثٌ.",
+"Then came a second arrow, and a third."
+]
+],
+[
+[
+"اسْتَيْقَظَ صَاحِبُهُ، فَرَأَى الدَّمَ.",
+"His friend woke up, and saw the blood."
+],
+[
+"قَالَ: سُبْحَانَ اللهِ! أَلَا أَنْبَهْتَنِي أَوَّلَ مَا رَمَى؟",
+"He said: glory to God! Why did you not wake me at the first shot?"
+]
+],
+[
+[
+"قَالَ: كُنْتُ فِي سُورَةٍ أَقْرَؤُهَا،",
+"He said: I was in a sura, reading it,"
+],
+[
+"فَلَمْ أُحِبَّ أَنْ أَقْطَعَهَا.",
+"and I did not want to break it off."
+]
+],
+[
+[
+"كُنْتُ فِي سُورَةٍ.",
+"I was in a sura."
+],
+[
+"قَالَ بَعْضُ عُلَمَاءِ اللُّغَةِ:",
+"Some scholars of the language said:"
+],
+[
+"السُّورَةُ مِنْ سُورِ الْمَدِينَةِ.",
+"sura comes from sur, the wall around a city."
+],
+[
+"وَقَالَ آخَرُونَ: هِيَ الْمَنْزِلَةُ مِنَ الْبِنَاءِ،",
+"Others said: it is one level of a building,"
+],
+[
+"مَنْزِلَةٌ بَعْدَ مَنْزِلَةٍ.",
+"one level after another."
+]
+],
+[
+[
+"سُورٌ يَحْفَظُكَ، أَوْ دَرَجٌ يَرْفَعُكَ.",
+"A wall that keeps you, or stairs that lift you."
+],
+[
+"أَصَابَتْهُ السِّهَامُ، وَبَقِيَ هُوَ فِي الدَّاخِلِ.",
+"The arrows reached him, and still he stayed inside."
+]
+],
+[
+[
+"فَفِي زَحْمَةِ يَوْمِكَ،",
+"So in the rush of your day,"
+],
+[
+"ادْخُلْ سُورَةً، وَلَوْ قَصِيرَةً.",
+"go into a sura, even a short one."
+],
+[
+"وَأَغْلِقِ الْبَابَ خَلْفَكَ.",
+"And close the door behind you."
+]
+]
+],
+"cover": "The arrow did not stop him",
+"caption": [
+"A night guard was hit by an arrow and did not stop reading.",
+"His reason hides the meaning of one word.",
+"Which sura do you go into when the day is too loud?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Sura",
+"Prayer"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic Night, drawn in solid black. One thin line crosses the whole page from the right, very fast, and stops shaking in the middle: an arrow."
+],
+[
+1,
+"pic A mountain pass at dawn, a cloak on the ground, three arrows lying beside it, a few dark drops on the stones."
+],
+[
+2,
+"pic The pen writes his answer slowly. Every word fades except two: في سورة."
+],
+[
+3,
+"pic The letter س stretches along the page and grows stones on top of its teeth, until it is the wall around a city seen from far away."
+],
+[
+4,
+"pic The camera goes through the gate. Inside, stairs of ink go up to a quiet roof with one palm."
+],
+[
+5,
+"pic Outside the wall: tangled lines of noise, horns, screens. Inside: clean paper and the shade of the palm."
+]
+]
+}

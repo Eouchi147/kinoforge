@@ -1,0 +1,141 @@
+{
+"title": "ما معنى الشكور؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"الصحاح ولسان العرب والمحكم، مادة شكر: الشكور من الدواب ما يكفيه العلف القليل، وقيل: الذي يسمن على قلة العلف، وشكره ظهور نمائه",
+"تفسير القرطبي 2:52: دابة شكور إذا ظهر عليها من السمن فوق ما تُعطى من العلف",
+"القرآن 34:13: آل داود، والشكر عمل",
+"القرآن 35:30: إنه غفور شكور",
+"صحيح البخاري 2363: سقى الكلب، فشكر الله له فغفر له"
+],
+"beats": [
+[
+[
+"نَاقَةٌ فِي أَرْضٍ جَافَّةٍ،",
+"A camel in a dry land."
+],
+[
+"تَأْكُلُ الْقَلِيلَ، فَيَظْهَرُ عَلَيْهَا الْكَثِيرُ.",
+"She eats a little, and a lot shows on her."
+]
+],
+[
+[
+"كَانَ الْعَرَبُ يُسَمُّونَ مِثْلَهَا: دَابَّةً شَكُورًا.",
+"The Arabs called an animal like that: shakur."
+]
+],
+[
+[
+"فَالشُّكْرُ أَنْ تَظْهَرَ النِّعْمَةُ عَلَيْكَ.",
+"So shukr is when a gift shows on you."
+],
+[
+"وَفِي الْقُرْآنِ، أُمِرَ آلُ دَاوُدَ أَنْ يَعْمَلُوا شُكْرًا،",
+"In the Qur'an, the family of David are told to do thanks,"
+],
+[
+"لَا أَنْ يَقُولُوهُ فَقَطْ.",
+"not only to say it."
+]
+],
+[
+[
+"وَالْعَجِيبُ أَنَّ اللهَ سَمَّى نَفْسَهُ: شَكُورًا.",
+"And here is the wonder: God calls Himself Shakur."
+],
+[
+"وَشُكْرُهُ لَيْسَ كَشُكْرِنَا:",
+"His thanks is not like ours:"
+],
+[
+"يَقْبَلُ الْقَلِيلَ، وَيُعْطِي الْكَثِيرَ.",
+"He accepts a little, and gives a lot."
+]
+],
+[
+[
+"رَأَى رَجُلٌ كَلْبًا يَلْهَثُ مِنَ الْعَطَشِ،",
+"A man saw a dog, panting with thirst."
+],
+[
+"فَنَزَلَ الْبِئْرَ، وَمَلَأَ خُفَّهُ، وَسَقَاهُ.",
+"He went down a well, filled his shoe, and gave it to drink."
+],
+[
+"قَالَ النَّبِيُّ ﷺ: فَشَكَرَ اللهُ لَهُ، فَغَفَرَ لَهُ.",
+"The Prophet, peace be upon him, said: God thanked him, and forgave him."
+]
+],
+[
+[
+"خُفٌّ وَاحِدٌ مِنَ الْمَاءِ.",
+"One shoe of water."
+]
+],
+[
+[
+"مَنِ الْعَطْشَانُ فِي طَرِيقِكَ الْيَوْمَ؟",
+"Who is thirsty on your road today?"
+]
+]
+],
+"cover": "God thanked a man",
+"caption": [
+"A camel eats a little dry grass. Look at her a month later.",
+"The Arabs had a word for that, and it is also a Name of God.",
+"What small thing will you do today?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Gratitude",
+"Kindness"
+],
+"page": "/allah",
+"notes": [
+[
+0,
+"pic A dry plain of cracked ink, one thin bush. A lean camel lowers her head and takes three leaves."
+],
+[
+1,
+"pic With each leaf the ink line of her back rises, fuller and stronger, until the lean camel is a round and shining one."
+],
+[
+2,
+"pic The curve of her back becomes the letter ش, and its three dots fall like seeds and come up as grass."
+],
+[
+3,
+"pic One seed of wheat lies on the empty page. It opens, and one stalk comes up out of it, and on the stalk one ear, two, three, seven, heavy and full."
+],
+[
+4,
+"pic A deep well seen from above. At the bottom, a coin of light. A worn leather shoe, full of water, comes up into the sun, dripping."
+],
+[
+5,
+"pic The shoe stands empty on the rim of the well. One last drop falls, and a small ring of green starts where it lands."
+],
+[
+6,
+"pic A kitchen tap, a glass, a door that stands open to a sunny street."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "لِيُوَفِّيَهُمْ أُجُورَهُمْ وَيَزِيدَهُم مِّن فَضْلِهِۦٓ ۚ إِنَّهُۥ غَفُورٌۭ شَكُورٌۭ",
+"en": "That He may give them in full their rewards and increase for them of His bounty. Indeed, He is Forgiving and Appreciative.",
+"ref": "Qur'an 35:30"
+}
+]
+}

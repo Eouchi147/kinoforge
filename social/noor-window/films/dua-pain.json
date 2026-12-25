@@ -1,8 +1,8 @@
 {
- "total": 26.92,
+ "total": 26.41,
  "seed": 22,
- "melt": 16.68,
- "end": 23.52,
+ "melt": 16.37,
+ "end": 23.01,
  "rows": [
   {
    "y": 422,
@@ -11,8 +11,8 @@
    "words": [
     [
      "أَعُوذُ",
-     3.95,
-     4.68
+     3.64,
+     4.38
     ]
    ]
   },
@@ -23,13 +23,13 @@
    "words": [
     [
      "بِاللَّهِ",
-     4.98,
-     5.66
+     4.67,
+     5.36
     ],
     [
      "وَقُدْرَتِهِ",
-     5.69,
-     6.48
+     5.39,
+     6.18
     ]
    ]
   },
@@ -40,23 +40,23 @@
    "words": [
     [
      "مِنْ",
-     6.73,
-     7.1
+     6.43,
+     6.8
     ],
     [
      "شَرِّ",
-     7.13,
-     7.5
+     6.83,
+     7.2
     ],
     [
      "مَا",
-     7.53,
-     7.9
+     7.23,
+     7.6
     ],
     [
      "أَجِدُ",
-     7.93,
-     8.41
+     7.63,
+     8.1
     ]
    ]
   },
@@ -67,8 +67,8 @@
    "words": [
     [
      "وَأُحَاذِرُ",
-     8.56,
-     9.35
+     8.25,
+     9.04
     ]
    ]
   }
@@ -76,23 +76,23 @@
  "say": [
   [
    0.4,
-   3.65,
+   3.34,
    "Put your hand|where it hurts.",
    "",
    1388,
    58
   ],
   [
-   9.75,
-   16.53,
+   9.44,
+   16.22,
    "I ask God and His power|to protect me from the harm|I feel, and fear.",
    "Sahih Muslim 2202",
    1323,
    56
   ],
   [
-   17.58,
-   23.32,
+   17.27,
+   22.81,
    "First, in the name|of God, three times.|Then this, seven times.",
    "Sahih Muslim 2202",
    1323,
@@ -101,35 +101,47 @@
  ],
  "voice": [
   {
+   "take": "dua-pain-f00__d",
+   "start": 0,
+   "stop": 1.79,
+   "at": 0.45
+  },
+  {
    "take": "dua-pain__weston",
    "start": 0,
    "stop": 0.66,
-   "at": 3.9,
+   "at": 3.59,
    "tempo": 0.88
   },
   {
    "take": "dua-pain__weston",
    "start": 0.66,
    "stop": 1.67,
-   "at": 4.95,
+   "at": 4.64,
    "tempo": 0.88
   },
   {
    "take": "dua-pain__weston",
    "start": 1.67,
    "stop": 2.95,
-   "at": 6.6,
+   "at": 6.3,
    "tempo": 0.88
   },
   {
    "take": "dua-pain__weston",
    "start": 2.95,
    "stop": 3.55,
-   "at": 8.53,
+   "at": 8.22,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-pain-f01__d",
+   "start": 0,
+   "stop": 5.04,
+   "at": 17.37
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0.5,
  "dew": 1,
  "breath": 0.2,

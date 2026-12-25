@@ -1,0 +1,145 @@
+{
+"title": "لماذا سُمّي القرآن فرقانًا؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"تفسير القرطبي 2:50: أصل الفرق الفصل، ومنه فرق الشعر، ومنه الفرقان لأنه يفرق بين الحق والباطل",
+"صحيح البخاري 271: كلمة المفرق لوسط الرأس",
+"القرآن 25:1",
+"القرآن 8:29: من اتقى الله جعل له فرقانًا",
+"الصحاح ولسان العرب، مادة فرق: المفرق وسط الرأس، وهو الذي يُفرق فيه الشعر؛ والفرقان القرآن، وكل ما فُرق به بين الحق والباطل فهو فرقان"
+],
+"beats": [
+[
+[
+"خُذْ مُشْطًا، وَارْسُمْ خَطًّا فِي شَعْرِكَ.",
+"Take a comb, and draw a line through your hair."
+],
+[
+"لِهَذَا الْخَطِّ اسْمٌ: الْمَفْرِقُ.",
+"That line has a name in Arabic: the mafriq."
+]
+],
+[
+[
+"شَعْرٌ هُنَا، وَشَعْرٌ هُنَاكَ،",
+"Hair on this side, hair on that side,"
+],
+[
+"وَبَيْنَهُمَا طَرِيقٌ وَاضِحٌ.",
+"and a clear path in between."
+]
+],
+[
+[
+"وَمِنَ الْأَصْلِ نَفْسِهِ: الْفُرْقَانُ.",
+"From the same root comes: al-Furqan."
+],
+[
+"وَهُوَ اسْمٌ لِلْقُرْآنِ.",
+"It is a name of the Qur'an."
+]
+],
+[
+[
+"لِأَنَّهُ يَفْرُقُ بَيْنَ الْحَقِّ وَالْبَاطِلِ.",
+"Because it draws the line between true and false."
+],
+[
+"لَا يَخْلِطُهُمَا، وَلَا يَتْرُكُكَ حَائِرًا بَيْنَهُمَا.",
+"It does not mix them, and it does not leave you lost in between."
+]
+],
+[
+[
+"لَكِنَّ أَيَّامَنَا تَتَشَابَكُ كَالشَّعْرِ.",
+"But our days get tangled, like hair."
+],
+[
+"تَكْتُبُ رِسَالَةً، وَلَا تَدْرِي:",
+"You write a message, and you cannot tell:"
+],
+[
+"أَهِيَ نَصِيحَةٌ، أَمِ انْتِقَامٌ؟",
+"is it advice, or is it revenge?"
+]
+],
+[
+[
+"وَهُنَا وَعْدٌ فِي الْقُرْآنِ:",
+"And here the Qur'an makes a promise:"
+],
+[
+"مَنِ اتَّقَى اللهَ، جَعَلَ اللهُ لَهُ فُرْقَانًا.",
+"be mindful of God, and He gives you a furqan too."
+]
+],
+[
+[
+"لَا تَشُدَّ مَا تَشَابَكَ عَلَيْكَ.",
+"Do not pull at what is tangled."
+],
+[
+"سَرِّحْهُ بِآيَةٍ.",
+"Comb it out, with one verse."
+]
+]
+],
+"cover": "Your comb knows this word",
+"caption": [
+"There is a line in your hair with a very old name.",
+"The Qur'an carries the same name.",
+"What in your life needs combing this week?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Furqan",
+"Wisdom"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic Close: a wooden comb moves down through hundreds of fine black ink lines. Behind it a clean white path opens in the middle."
+],
+[
+1,
+"pic The camera follows the white path until the hairs on both sides become grass on both sides of a road."
+],
+[
+2,
+"pic On the road the pen writes ف ر ق, then adds two letters, and the word الفرقان stands across the page."
+],
+[
+3,
+"pic Clear water and black ink meet in one bowl. A line appears between them, and they stay apart."
+],
+[
+4,
+"pic The ink lines knot themselves into a dark ball. In the middle, a phone is lit, with a message half written and no readable words."
+],
+[
+5,
+"pic An oil lamp is drawn beside the knot and lit. In its light, single hairs can be seen again."
+],
+[
+6,
+"pic The comb comes back, enters the knot slowly, and the lines fall straight, one after another, in the shade of the palm."
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "تَبَارَكَ ٱلَّذِى نَزَّلَ ٱلْفُرْقَانَ عَلَىٰ عَبْدِهِۦ لِيَكُونَ لِلْعَٰلَمِينَ نَذِيرًا",
+"en": "Blessed is He who sent down the Criterion upon His Servant that he may be to the worlds a warner -",
+"ref": "Qur'an 25:1"
+}
+]
+}

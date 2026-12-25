@@ -1,0 +1,164 @@
+{
+"title": "Are babies born guilty?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 1385 and 6599: every child is born with the nature God gave it; as an animal is born whole, do you find one with a cut ear, until you cut it yourselves?",
+"Qur'an 53:36 to 38 (also 6:164): no one carries the load of another, and this was in the pages of Moses and Abraham",
+"Sunan Abi Dawud 4398 (also 4403): the pen is lifted from three, one of them the child until it grows up",
+"Sahih al-Bukhari 1521: whoever makes the pilgrimage for God, with no indecency and no wrongdoing, returns as on the day his mother gave birth to him"
+],
+"beats": [
+[
+[
+"This person is ten minutes old.",
+"عمر هذا الإنسان عشر دقائق."
+],
+[
+"Name: not yet. Weight: three kilos.",
+"الاسم: لم يُختر بعد. الوزن: ثلاثة كيلوغرامات."
+],
+[
+"Sins: already one, some people say.",
+"الذنوب: ذنب واحد منذ الآن، كما يقول بعض الناس."
+],
+[
+"We are born guilty. Myth, or truth?",
+"نحن نولد مذنبين. خرافة أم حقيقة؟"
+],
+[
+"You have three seconds.",
+"أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"The Prophet, peace be upon him, spoke of a newborn animal.",
+"ضرب النبي ﷺ مثلًا ببهيمة حديثة الولادة."
+],
+[
+"It is born whole.",
+"تولد كاملة الخلق."
+],
+[
+"Do you ever find one born with a cut ear?",
+"هل تجدون بهيمة وُلدت مقطوعة الأذن؟"
+],
+[
+"No. People cut it, later.",
+"لا، بل أنتم تقطعونها بعد ذلك."
+],
+[
+"And every child, he said, is born with the nature God gave it.",
+"وقال: كل مولود يولد على الفطرة."
+],
+[
+"Whole, too.",
+"سليمًا مثلها."
+]
+],
+[
+[
+"And the mistakes of our parents? Of Adam?",
+"وأخطاء آبائنا؟ وخطأ آدم؟"
+],
+[
+"There is a line, the Qur'an says,",
+"هناك سطر، كما يقول القرآن،"
+],
+[
+"that was already in the pages of Moses and Abraham.",
+"كان من قبل في صحف موسى وإبراهيم."
+]
+],
+[
+[
+"And the child's own mistakes?",
+"وأخطاء الطفل نفسه؟"
+],
+[
+"Until a child grows up, he said, the pen is lifted.",
+"قال: رُفع القلم عن الصبي حتى يكبر."
+],
+[
+"Nothing is written against it.",
+"فلا يُكتب عليه ذنب."
+],
+[
+"Born guilty? Myth.",
+"نولد مذنبين؟ خرافة."
+]
+],
+[
+[
+"And if you are not a baby any more?",
+"وإن لم تعد طفلًا؟"
+],
+[
+"Whoever makes the pilgrimage for God, he said,",
+"قال ﷺ: من حجّ لله"
+],
+[
+"and keeps away from dirty talk and sin,",
+"فلم يرفث ولم يفسق،"
+],
+[
+"comes home as on the day his mother gave birth to him.",
+"رجع كيوم ولدته أمه."
+],
+[
+"You started clean. You can be that clean again.",
+"بدأتَ نقيًّا، ويمكنك أن تعود نقيًّا."
+]
+]
+],
+"cover": "Ten minutes old. Already guilty?",
+"caption": [
+"Name: not yet. Weight: three kilos. Sins: ?",
+"The Prophet answered with an animal, a pen and a birthday.",
+"What would you tell this baby?"
+],
+"tags": [
+"Islam",
+"MythOrTruth",
+"Baby",
+"Parents",
+"Mercy"
+],
+"page": "/family",
+"notes": [
+[
+0,
+"pic A white baby scale under one lamp on the dark olive stage, with a folded blanket still warm and dented on it. The needle trembles, then settles. A paper name band lies beside it, still blank. The countdown ring lights around the dial."
+],
+[
+1,
+"pic The blanket unfolds into dry grass. A newborn lamb stands up on shaking legs, both ears whole and lit from behind by the lamp. A pair of iron shears lies far away at the edge of the light."
+],
+[
+2,
+"pic The grass blows away. A long line of heavy sacks waits on the stage, each with a different old name tag, back into the dark. The last hook, at the front, has a very small bag, and it is empty."
+],
+[
+3,
+"pic A big ledger lies open. A pen hangs over it on a thread, swings low, and is pulled up and away before it touches the page. The page stays white."
+],
+[
+4,
+"pic The stamp MYTH has left its mark on an old paper form. Beside it lie two folded white cloths and a pair of worn sandals full of pale dust. Slowly the needle of the baby scale goes back to zero."
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+"en": "That no bearer of burdens will bear the burden of another",
+"ref": "Qur'an 53:38"
+}
+]
+}

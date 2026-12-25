@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Noor video scripts</title>
+<meta name="claude:search" content="A reading page of short video scripts, grouped by series, each series with a picture of its style. Tap a series, open a script, read it with its sources, and mark it good or ask for a change. A review board or approval checklist for a video series.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F8F2E5,#1b1d10);--card:light-dark(#fffdf7,#26291a);--ink:light-dark(#353914,#f3ecdb);--soft:light-dark(#66693f,#b9ba92);--line:light-dark(#e2dac4,#3c4027);--gold:#EDAD33;--good:light-dark(#4C5022,#b9c274);--tint:light-dark(#fbecc9,#40361a);--link:light-dark(#7a5a08,#edad33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,'Noto Naskh Arabic',system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:auto;padding:26px 16px 90px}h1{font-size:34px;line-height:1.08;letter-spacing:-.02em;margin:0 0 8px;font-weight:800}header p{margin:0 0 16px;max-width:34em}
+.bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}#count{font-size:15px;color:var(--soft);margin:8px 0 18px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}button{font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;min-height:46px;padding:0 16px;cursor:pointer}button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+nav button{padding:0 12px;font-size:15px}nav button[aria-pressed=true]{background:light-dark(#353914,#f3ecdb);color:light-dark(#F8F2E5,#1b1d10);border-color:transparent}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.ser{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:0 0 12px;overflow:hidden}.ser>summary{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;padding-right:16px}.ser>summary img{width:84px;height:124px;object-fit:cover;display:block;background:var(--line)}
+.ser h2{font-size:21px;line-height:1.2;margin:0 0 3px;letter-spacing:-.01em}.ser>summary p{margin:0;font-size:15px;line-height:1.4;color:var(--soft)}.ser>summary b{display:block;margin-top:6px;font-size:14px;font-weight:600}
+.in{padding:4px 16px 16px}.s{border-top:1px solid var(--line)}.s>summary{padding:14px 0;display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:start}.s>summary span{color:var(--soft);font-size:14px;line-height:1.9;white-space:nowrap}.s>summary strong{font-weight:600;line-height:1.35;padding-top:2px}
+.dot{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);margin-top:6px}.dot.good{background:var(--good);border-color:var(--good)}.dot.change{background:var(--gold);border-color:var(--gold)}
+.s em{display:block;font-style:normal;font-weight:400;font-size:15px;line-height:1.45;color:var(--soft);margin-top:4px}.s[open]>summary em{display:none}.read{padding:0 0 18px}.read p{margin:0 0 13px}.flag{background:var(--tint);border-radius:12px;padding:11px 14px;font-size:16px;line-height:1.5;margin-bottom:16px}.flag b{display:block;font-size:14px}
+.ar{direction:rtl;text-align:right;font-family:'Noto Naskh Arabic','Geeza Pro',serif;font-size:20px;line-height:1.95}.say,blockquote{margin:0 0 14px;padding:11px 14px;border-radius:12px;background:light-dark(#efead6,#33371f)}.say small,blockquote small{display:block;font-size:14px;color:var(--soft)}
+.read h3{font-size:18px;margin:26px 0 6px}.read details{border-top:1px solid var(--line)}.read details summary{padding:11px 0;font-size:15px;font-weight:600;color:var(--soft)}ul{margin:0 0 12px;padding-left:18px;font-size:15px;line-height:1.5}a{color:var(--link)}
+.act{display:flex;gap:10px;margin:16px 0 0}.act button{flex:1}.act .good.on{background:var(--good);color:light-dark(#fff,#1b1d10);border-color:transparent}.act .change.on{background:var(--gold);color:#2a2c10;border-color:transparent}
+textarea{width:100%;font:16px/1.5 Figtree,'Noto Naskh Arabic',system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin-top:10px;min-height:84px}.saved{font-size:14px;color:var(--soft);margin-top:4px}.all{width:100%;margin:14px 0 0}.off .act,.off .all{display:none}#say{font-size:15px;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main class="off" id="top"><header><h1>Noor video scripts</h1><p id="intro">Tap a series, then a script. Mark each one <b>Good</b> or <b>Change</b>. I see your marks, so there is nothing to send.</p><div class="bar"><i id="fill"></i></div><div id="count">Loading the scripts</div></header>
+<nav id="nav"></nav><p id="say" hidden></p><section id="list"></section></main>
+<script>
+{
+const S=/*SERIES*/[],$=i=>document.getElementById(i),e=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),sk=s=>s.toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
+let D=[],by={},M={},G={},db=null,view='series',tick={};
+const st=d=>M[d.id]?.v||(G[sk(d.s)]?.v==='good'?'good':''),fresh=()=>D.filter(d=>!d.ok);
+const body=d=>{let h='';for(const f of d.f||[])h+=`<div class="flag"><b>Weigh this first</b>${e(f)}</div>`;
+ const cls=d.ar?' class="ar"':'';d.b.forEach((x,i)=>{for(const[k,c]of d.c||[])if(k===i)h+=`<h3>${e(c)}</h3>`;let q='';const end=()=>{if(q)h+=`<p${cls}>${q}</p>`;q=''};
+ for(const l of x)if(Array.isArray(l)){end();h+=`<div class="say"><small>${d.s==='Say This'?'Written on the glass':'Said by the Arabic speaker'}</small><div class="ar">${e(l[1])}</div>${e(l[0])}</div>`}else q+=(q?' ':'')+e(l);end();
+ for(const v of d.v||[])if(v[0]===i)h+=`<blockquote><div class="ar">${e(v[1])}</div>${e(v[2])}<small>${v[3]}, recited by a real reciter, nothing else heard</small></blockquote>`});
+ if(d.k)h+=`<p><small style="color:var(--soft)">On the cover: ${e(d.k)}</small></p>`;
+ h+=`<details><summary>Sources</summary><ul>${d.src.map(x=>`<li>${x}</li>`).join('')}</ul></details>`;if(d.sub)h+=`<details><summary>${d.ar?'English':'Arabic'} subtitles</summary><p${d.ar?'':' class="ar"'}>${e(d.sub)}</p></details>`;
+ if(!d.ok)h+=`<div class="act"><button class="good" data-m="good">Good</button><button class="change" data-m="change">Change</button></div><div class="note" hidden><textarea id="n-${d.id}" aria-label="What should change" placeholder="What should change?"></textarea><div class="saved"></div></div>`;return h};
+const line=(d,flag)=>`<details class="s" data-id="${d.id}"><summary><i class="dot"></i><strong${d.ar?' lang="ar"':''}>${e(d.t)}${flag&&d.f?`<em>${e(d.f[0])}</em>`:''}</strong><span>${d.n}${d.ok?', approved':''}</span></summary><div class="read"></div></details>`;
+const paint=()=>{const n=fresh(),k=n.filter(st).length,c=n.filter(d=>st(d)==='change').length;$('fill').style.width=100*k/(n.length||1)+'%';$('count').textContent=k?`${k} of ${n.length} marked${c?`, ${c} to change`:''}`:`${n.length} new ones, ${D.length-n.length} approved before`;
+ for(const x of document.querySelectorAll('.s')){const d=by[x.dataset.id],v=d.ok?'good':st(d);x.querySelector('.dot').className='dot '+v;for(const b of x.querySelectorAll('.act button'))b.classList.toggle('on',b.dataset.m===v);const t=x.querySelector('.note');if(t){t.hidden=v!=='change';const a=t.firstChild;if(document.activeElement!==a&&!tick[d.id])a.value=M[d.id]?.note||''}}
+ for(const x of document.querySelectorAll('.ser[data-s]')){const q=n.filter(d=>d.s===x.dataset.s),g=q.filter(st).length;x.querySelector('summary b').textContent=!q.length?'All approved':g===q.length?'All marked':g?`${g} of ${q.length} marked`:`${q.length} new`}
+ for(const b of $('nav').children)b.setAttribute('aria-pressed',b.dataset.v===view)};
+const show=()=>{const n=fresh();let h='';
+ if(view==='series')h=S.map(([s,p,w])=>`<details class="ser" data-s="${e(s)}"><summary><img src="${p}.jpg" alt="" loading="lazy"><div><h2>${e(s)}</h2><p>${e(w)}</p><b></b></div></summary><div class="in"></div></details>`).join('');
+ else{const q=view==='first'?n.filter(d=>d.f):n.filter(d=>st(d)==='change');h=q.length?`<div class="ser" style="padding-top:6px"><div class="in">${q.map(d=>line(d,view==='first')).join('')}</div></div>`:'<p>Nothing here yet.</p>'}
+ $('list').innerHTML=h;paint()};
+$('list').addEventListener('toggle',x=>{const t=x.target;if(!t.open)return;if(t.matches('.ser')){const i=t.querySelector('.in');if(!i.firstChild){const q=D.filter(d=>d.s===t.dataset.s);i.innerHTML=q.map(d=>line(d)).join('')+(q.some(d=>!d.ok)?'<button class="all">All good in this series</button>':'');paint()}}
+ if(t.matches('.s')){const r=t.querySelector('.read');if(!r.firstChild){r.innerHTML=body(by[t.dataset.id]);paint()}}},true);
+const put=async(p,v)=>{try{await db.doc(p).set(v);$('say').hidden=true}catch{$('say').hidden=false;$('say').textContent='That mark was not saved. Please try again in a moment.'}};
+$('list').addEventListener('click',x=>{const b=x.target.closest('button');if(!b||!db)return;const s=b.closest('.s');
+ if(b.dataset.m){const id=s.dataset.id,v=st(by[id])===b.dataset.m&&M[id]?.v?'':b.dataset.m;M[id]={v,note:M[id]?.note||'',at:Date.now()};put('marks/'+id,M[id]);paint();if(v==='change')s.querySelector('textarea').focus()}
+ if(b.classList.contains('all')){const k=sk(b.closest('.ser').dataset.s);G[k]={v:G[k]?.v==='good'?'':'good',at:Date.now()};put('series/'+k,G[k]);paint()}});
+$('list').addEventListener('input',x=>{const s=x.target.closest('.s'),id=s.dataset.id,o=s.querySelector('.saved');o.textContent='';clearTimeout(tick[id]);const go=async()=>{delete tick[id];M[id]={v:'change',note:x.target.value,at:Date.now()};await put('marks/'+id,M[id]);o.textContent=$('say').hidden?'Saved':''};tick[id]=setTimeout(go,900)});
+$('nav').addEventListener('click',x=>{const b=x.target.closest('button');if(b){view=b.dataset.v;show()}});
+fetch('scripts.json').then(r=>r.json()).then(async r=>{D=r;for(const d of D)by[d.id]=d;$('nav').innerHTML=[['series','By series'],['first',`Read first (${fresh().filter(d=>d.f).length})`],['change','To change']].map(([v,t])=>`<button data-v="${v}">${t}</button>`).join('');show();
+ db=await window.claude?.use?.('db')??null;if(!db){$('intro').textContent='Tap a series, then a script. Tell me in the chat which ones to change.';return}
+ $('top').classList.remove('off');const f=(c,set)=>db.collection(c).onSnapshot(q=>{const o={};for(const d of q.docs)o[d.id]=d.data();set(o);paint()},()=>{});f('marks',o=>{for(const k in tick)if(M[k])o[k]=M[k];M=o});f('series',o=>G=o)}).catch(()=>{$('count').textContent='The scripts did not load. Please open the page again.'});
+}
+</script></body></html>

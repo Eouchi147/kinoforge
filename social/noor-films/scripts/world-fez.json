@@ -1,0 +1,131 @@
+{
+"title": "The city where the donkey goes first",
+"series": "Small World",
+"layout": "world",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Noor library, entry fez-water-clock-dar-al-magana: thirteen beams, twelve brass bowls, 1357, opposite the Bou Inania; the mechanism is gone and no reconstruction is proved",
+"Wikipedia, Dar al-Magana, after the chronicler al-Jaznai: finished on 6 May 1357 by the timekeeper of the city; twelve windows; the bowls taken down since 2004 for the repair",
+"Hespress (Morocco), 23 March 2018, on the water clock of Fez: every hour a window opened and a ball fell into a bowl; people in the street counted the open windows; the bowls are kept in public collections and the clock is still silent",
+"Atlas Obscura, Fes el Bali: about 9,400 alleys, far too narrow for cars, thought to be the largest city area in the world without them",
+"The Business Standard (tbsnews.net), Fez: a city of 9,500 alleys: no cars, donkeys and mules carry the goods; the water clock opposite the Bou Inania no longer works"
+],
+"beats": [
+[
+[
+"In this city, the donkey goes first.",
+"في هذه المدينة، الأولويّة للحمار."
+],
+[
+"You press your back to the wall, and let it pass.",
+"تلصق ظهرك بالجدار، وتتركه يمرّ."
+]
+],
+[
+[
+"Fez, in Morocco. More than nine thousand little streets.",
+"فاس، في المغرب. أكثر من تسعة آلاف زقاق."
+],
+[
+"Too narrow for any car.",
+"أضيق من أن تدخلها سيارة."
+]
+],
+[
+[
+"In one of those streets, look up.",
+"وفي أحد تلك الأزقّة، ارفع رأسك."
+],
+[
+"Twelve little windows. Under them, there were bowls of brass.",
+"اثنتا عشرة نافذة صغيرة، وكانت تحتها أوعية من نحاس."
+],
+[
+"It was a clock, and it ran on water.",
+"كانت هذه ساعة تعمل بالماء."
+]
+],
+[
+[
+"Every hour, people think, a window opened,",
+"في كل ساعة، فيما يُظنّ، كانت نافذة تنفتح،"
+],
+[
+"and a metal ball rang in a bowl.",
+"وترنّ كرة من معدن في وعاء."
+],
+[
+"The street counted the open windows, and knew the time.",
+"فيعدّ الناس النوافذ المفتوحة، ويعرفون الساعة."
+]
+],
+[
+[
+"That was in 1357. Then the machine was lost.",
+"كان ذلك عام 1357، ثم ضاعت الآلة."
+],
+[
+"Experts have cleaned it, measured it, and argued about it.",
+"نظّفها الخبراء وقاسوها واختلفوا فيها."
+],
+[
+"Nobody has made it ring again.",
+"ولم يستطع أحد أن يجعلها ترنّ من جديد."
+]
+],
+[
+[
+"The cleverest machine in the city stopped.",
+"توقّفت أذكى آلة في المدينة."
+],
+[
+"The donkeys never did.",
+"أما الحمير، فلم تتوقّف قطّ."
+]
+]
+],
+"cover": "A clock nobody can restart",
+"caption": [
+"Nine thousand tiny streets. No cars.",
+"And on one wall, a clock from 1357 that nobody has managed to start again.",
+"What would you miss first, the car or the clock?"
+],
+"tags": [
+"Islam",
+"Fez",
+"Morocco",
+"Cities",
+"History"
+],
+"page": "/places",
+"notes": [
+[
+0,
+"pic A maze of streets as thin as cracks, seen from above. A tiny donkey walks through it, loaded with crates twice its own size. Every moving dot flattens itself against the wall to let it pass."
+],
+[
+1,
+"pic The camera rises: the maze goes on and on, roofs touching roofs, one green tiled roof among them. At the city gate all the cars stop, as if there were a line drawn on the ground."
+],
+[
+2,
+"pic One narrow street. High on a wall, twelve small windows in a row, all shut, and a row of carved beams that carry nothing. Then the lamp turns the years back, and on the beams twelve bowls of brass appear, each with a drop of light in it."
+],
+[
+3,
+"pic One of the twelve windows opens. A small metal ball drops out of it, and rings in the bowl. The shopkeepers below, dots with lamps, all stop for a second. Then the next window opens, and the next."
+],
+[
+4,
+"pic Behind the wall the model is cut open: an empty room, a few pegs, dust. A magnifying glass comes down over it, waits, and goes away."
+],
+[
+5,
+"pic The street at dusk. The windows are shut, the beams are empty. Under them, unhurried, the donkey passes with its crates."
+]
+]
+}

@@ -1,0 +1,144 @@
+{
+"title": "What was the very first word?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 3: the cave of Hira; \"Read\"; \"I am not one who reads\"; three times; \"Cover me\"",
+"Qur'an 96:1 to 5: the first verses",
+"Sahih al-Bukhari 4922: Jabir names another chapter as the first; most scholars explain that it came after the pause that followed",
+"Qur'an 75:17 to 18: the word qur'an used with its plain meaning, the reading; Lisan al-Arab gives the same origin for the name, and Taj al-Arus records that a few scholars held it to be a name with no root"
+],
+"beats": [
+[
+[
+"It all began with one word. Read.",
+"بدأ كلّ شيء بكلمة واحدة: اقرأ."
+],
+[
+"And it was said to a man who could not read.",
+"وقيلت لرجل لا يقرأ."
+],
+[
+"Myth, or truth? You have three seconds.",
+"خرافة أم حقيقة؟ أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"A cave in a mountain, outside his city.",
+"غار في جبل قرب مكة."
+],
+[
+"Muhammad, peace be upon him, is alone in it.",
+"ومحمد ﷺ فيه وحده."
+],
+[
+"An angel comes to him and says: read.",
+"فجاءه الملك فقال: اقرأ."
+],
+[
+"He says: I cannot read.",
+"قال: ما أنا بقارئ."
+]
+],
+[
+[
+"The angel holds him, until he can bear no more.",
+"فأخذه فغطّه حتى بلغ منه الجهد."
+],
+[
+"Read. I cannot read. Three times.",
+"اقرأ. ما أنا بقارئ. ثلاث مرّات."
+],
+[
+"And then the rest of it comes.",
+"ثم جاءت البقيّة."
+]
+],
+[
+[
+"Five short lines. And one of them is about a pen.",
+"خمس آيات قصيرة، وفيها ذكر القلم."
+],
+[
+"He went home with his heart shaking.",
+"فرجع إلى بيته يرجف فؤاده."
+],
+[
+"Cover me, he said. Cover me.",
+"وقال: زمّلوني، زمّلوني."
+],
+[
+"And his wife said: God will never shame you.",
+"فقالت زوجته: والله ما يخزيك الله أبدًا."
+]
+],
+[
+[
+"Was the first word: read? Truth. Most scholars say so.",
+"هل كانت أوّل كلمة: اقرأ؟ حقيقة. وهو قول جمهور العلماء."
+],
+[
+"And in Arabic, the name Qur'an grows from that same word.",
+"واسم القرآن مأخوذ من هذه الكلمة نفسها."
+],
+[
+"A book called: the reading.",
+"كتاب اسمه: القراءة."
+],
+[
+"And the man who brought it to us could not read.",
+"والذي بلّغنا إياه ﷺ لم يكن يقرأ."
+]
+]
+],
+"cover": "Three times: I cannot read",
+"caption": [
+"The first word was sent to a man who could not read it.",
+"He said so. Three times.",
+"What would your first word have been?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Makkah",
+"Reading",
+"MythOrTruth"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic a blank sheet of paper on the dark olive stage; one drop of black ink falls on it from high above, slow, and the sound of it is like a door"
+],
+[
+1,
+"pic the countdown ring closes and becomes the mouth of a small dark cave in a model of a bare mountain; a leather water bag and a little food sit at the entrance; the stage lamp goes low; a label on screen: near Makkah"
+],
+[
+2,
+"pic only the dark stone of the cave wall, close; the stone trembles, once, twice, three times, and each time a little dust falls and is still"
+],
+[
+3,
+"pic one line about a pen stays lit on a dark page, then the page closes; a thick wool blanket lies folded on a wooden chest, a single oil lamp beside it; the blanket is pulled open across the whole picture"
+],
+[
+4,
+"pic the blanket falls away; a reed pen lies on the paper with the drop of ink; the stamp TRUTH comes down next to it"
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ",
+"en": "Recite in the name of your Lord who created - Created man from a clinging substance. Recite, and your Lord is the most Generous - Who taught by the pen - Taught man that which he knew not.",
+"ref": "Qur'an 96:1-5"
+}
+]
+}

@@ -1,9 +1,9 @@
 {
- "total": 21,
+ "total": 20.27,
  "seed": 5,
  "rain": 1.0,
- "melt": 13.6,
- "end": 17.6,
+ "melt": 11.68,
+ "end": 16.87,
  "breath": 0.2,
  "place": {
   "hdr": "/tmp/hd8/cobblestone_street_night_8k.hdr",
@@ -27,8 +27,8 @@
    "words": [
     [
      "اللَّهُمَّ",
-     3.0,
-     4.3
+     3.64,
+     4.38
     ]
    ]
   },
@@ -38,8 +38,8 @@
    "words": [
     [
      "اجْعَلْهُ",
-     4.6,
-     5.7
+     4.74,
+     5.43
     ]
    ]
   },
@@ -49,36 +49,41 @@
    "words": [
     [
      "صَيِّبًا",
-     6.1,
-     7.2
+     5.65,
+     6.23
     ],
     [
      "نَافِعًا",
-     7.4,
-     8.6
+     6.26,
+     6.95
     ]
    ]
   }
  ],
  "say": [
   [
-   0.5,
-   2.6,
-   "Next time it rains,|say this."
-  ],
-  [
-   9.2,
-   13.4,
-   "O Allah, make it|a rain that does good.",
+   0.4,
+   3.34,
+   "Next time it rains,|say this.",
    "",
-   1440
+   1388,
+   58
   ],
   [
-   14.6,
-   17.4,
+   7.35,
+   11.53,
+   "O Allah, make it|a rain that does good.",
+   "Sunan an-Nasa'i 1523",
+   1388,
+   58
+  ],
+  [
+   12.58,
+   16.67,
    "The Prophet ﷺ said it|when it rained.",
    "Sunan an-Nasa'i 1523",
-   1440
+   1388,
+   58
   ]
  ],
  "room": [
@@ -88,5 +93,41 @@
  ],
  "fog": 1.15,
  "drips": 8,
- "loose": 5
+ "loose": 5,
+ "voice": [
+  {
+   "take": "dua-rain-f00__d",
+   "start": 0,
+   "stop": 2.47,
+   "at": 0.45
+  },
+  {
+   "take": "dua-rain__weston",
+   "start": 0,
+   "stop": 0.72,
+   "at": 3.59,
+   "tempo": 0.88
+  },
+  {
+   "take": "dua-rain__weston",
+   "start": 0.72,
+   "stop": 1.21,
+   "at": 4.71,
+   "tempo": 0.88
+  },
+  {
+   "take": "dua-rain__weston",
+   "start": 1.21,
+   "stop": 2.63,
+   "at": 5.57,
+   "tempo": 0.88
+  },
+  {
+   "take": "dua-rain-f01__d",
+   "start": 0,
+   "stop": 3.59,
+   "at": 12.68
+  }
+ ],
+ "estimated": false
 }

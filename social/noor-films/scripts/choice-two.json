@@ -1,0 +1,126 @@
+{
+"title": "Two mothers, one child",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 3427 and 6769: the wolf, the two women, the first judgement for the elder, then Solomon asks for a knife; do not, may God have mercy on you, he is hers; and he gave him to the younger",
+"Sahih Muslim 1720: the same story"
+],
+"beats": [
+[
+[
+"A wolf has taken a child.",
+"أخذ الذئب طفلًا."
+],
+[
+"There were two mothers. Now there is one baby.",
+"كانتا أمَّين، وبقي طفل واحد."
+],
+[
+"The other woman says he is hers.",
+"تقول المرأة الأخرى: هو ابني."
+],
+[
+"You know that he is yours.",
+"وأنت تعلمين أنه ابنك."
+]
+],
+[
+[
+"One judge has already believed her.",
+"قاضٍ قد حكم لها به."
+],
+[
+"A second judge listens to you both, and says:",
+"ثم يسمعكما قاضٍ آخر، فيقول:"
+],
+[
+"bring me a knife. I will cut him in two.",
+"ائتوني بالسكّين، أشقّه بينكما."
+],
+[
+"What would you do?",
+"ماذا كنتِ ستفعلين؟"
+]
+],
+[
+[
+"One woman cried: no!",
+"قالت امرأة: لا تفعل!"
+],
+[
+"God have mercy on you. He is her child.",
+"يرحمك الله، هو ابنها."
+],
+[
+"She gave him away, to keep him alive.",
+"تنازلت عنه ليبقى حيًّا."
+]
+],
+[
+[
+"And the judge gave him to her.",
+"فقضى به القاضي لها."
+]
+],
+[
+[
+"The judge was Solomon.",
+"كان القاضي سليمان عليه السلام."
+],
+[
+"He never used the knife.",
+"ولم يستعمل السكّين قطّ."
+],
+[
+"He only needed to hear who would let go.",
+"كان يكفيه أن يسمع من التي ستترك."
+]
+]
+],
+"cover": "The judge asked for a knife",
+"caption": [
+"Two women. One baby. Both say: he is mine.",
+"One word from the real mother ended it.",
+"What would you give up, to keep someone safe?"
+],
+"tags": [
+"Islam",
+"Mother",
+"Love",
+"Solomon",
+"Stories"
+],
+"page": "/prophets",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: rose. Two empty cradles on the edge of a dark wood, one tipped over. Between them, the prints of a wolf in the mud, going away. One rose blanket is gone, the other is still here."
+],
+[
+1,
+"pic The rose blanket lies on a stone table between two pairs of empty sandals. Beside it lies a knife, flat, its handle towards us; nobody holds it."
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic Two unnamed hands push the blanket away, across the table, all the way to the other pair of sandals. Behind them the table is bare."
+],
+[
+3,
+"pic The knife is gone from the table. The blanket comes back across the stone, to the hands that had pushed it away, and they close on it."
+],
+[
+4,
+"pic One cradle, upright, rocking slowly, the rose blanket in it. Outside, the wood is only trees."
+]
+]
+}

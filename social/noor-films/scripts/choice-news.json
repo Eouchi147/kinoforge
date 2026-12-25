@@ -1,0 +1,131 @@
+{
+"title": "One word from you could finish her",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 4750: Aishah tells the story herself; the Prophet asks Zaynab bint Jahsh; I protect my hearing and my sight, I know only good; she was the one who competed with me, and God protected her through her piety; her sister joined those who spread it",
+"Qur'an 24:12: when you heard it, why did the believers not think well of one another, and say this is a clear lie",
+"Qur'an 49:6: check the news before you hurt people without knowing"
+],
+"beats": [
+[
+[
+"The whole city is whispering about a woman.",
+"المدينة كلها تتهامس عن امرأة."
+],
+[
+"She is your rival.",
+"وهي منافِستك."
+],
+[
+"Now someone you love asks you:",
+"والآن يسألك من تحبّه:"
+],
+[
+"what do you know about her?",
+"ماذا تعرفين عنها؟"
+]
+],
+[
+[
+"One word from you, and she is finished.",
+"كلمة واحدة منك، وينتهي أمرها."
+],
+[
+"What would you do?",
+"ماذا كنت ستفعلين؟"
+]
+],
+[
+[
+"One woman said:",
+"قالت امرأة:"
+],
+[
+"I protect my ears, and I protect my eyes.",
+"أحمي سمعي وبصري."
+],
+[
+"I know nothing about her but good.",
+"ما علمتُ إلا خيرًا."
+]
+],
+[
+[
+"Then God answered the whisperers. It was a lie.",
+"ثم أنزل الله براءتها، وكان كلامهم إفكًا."
+],
+[
+"When you heard it, why did you not think well of each other?",
+"هلّا ظننتم بأنفسكم خيرًا حين سمعتموه؟"
+]
+],
+[
+[
+"Both women were wives of the Prophet, peace be upon him.",
+"كانت المرأتان من زوجات النبي ﷺ."
+],
+[
+"And do you know who told us this story?",
+"أتدرون من روى لنا هذه القصة؟"
+],
+[
+"The one they had lied about.",
+"المرأة التي افتروا عليها."
+]
+]
+],
+"cover": "They asked her rival",
+"caption": [
+"A whole city is whispering about a woman.",
+"Then they ask the one person who could gain from it.",
+"Who has protected your name when you were not in the room?"
+],
+"tags": [
+"Islam",
+"Gossip",
+"Truth",
+"Quran",
+"Women"
+],
+"page": "/companions",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: violet. A dark street of windows. From each window a thin violet thread of ink runs to the next, window to window, until the whole street is one web around a single closed door."
+],
+[
+1,
+"pic The last thread hangs loose in front of your own window, one hand's width from being tied. A ring counts three seconds."
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic The thread falls and is not tied. In the web, one dark gap opens, and through it the closed door can be seen again. Small label: Zaynab bint Jahsh."
+],
+[
+3,
+"pic The web tears from that gap outwards, thread after thread. The verse is written in the empty night above the roofs."
+],
+[
+4,
+"pic Two lit windows side by side in the same small courtyard. The violet has gone from the street. Small label: Aishah."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "لَّوْلَآ إِذْ سَمِعْتُمُوهُ ظَنَّ ٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بِأَنفُسِهِمْ خَيْرًۭا وَقَالُوا۟ هَٰذَآ إِفْكٌۭ مُّبِينٌۭ",
+"en": "Why, when you heard it, did not the believing men and believing women think good of one another and say, \"This is an obvious falsehood\"?",
+"ref": "Qur'an 24:12"
+}
+]
+}

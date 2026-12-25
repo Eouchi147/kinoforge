@@ -1,0 +1,165 @@
+{
+"title": "The letter Arabic is named after",
+"series": "Say It Right",
+"layout": "say",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Ibn Jinni (died 1002), Sirr Sinaat al-Irab: this letter belongs to the Arabs, and is found in the speech of others only rarely",
+"Ahmad Shawqi, ash-Shawqiyyat, and al-Aqqad, al-Lugha ash-Shaira: Arabic called \"the language of the Dad\"",
+"Sibawayh (8th century), al-Kitab: made between the edge of the tongue and the back teeth beside it",
+"Ibn al-Jazari (died 1429), an-Nashr: no letter is as hard for the tongue as this one, people say it in different ways, and few do it well",
+"Qur'an 1:6 to 7 and Sahih al-Bukhari 756: the opening chapter, read in every prayer, ends with the word that carries this letter"
+],
+"beats": [
+[
+[
+"Arabs call their language after one single letter.",
+"يسمّي العرب لغتهم باسم حرف واحد."
+],
+[
+"the language of the letter Dad",
+"لُغَةُ الضَّادْ",
+"say"
+],
+[
+"A scholar wrote, a thousand years ago,",
+"كتب عالم قبل ألف عام"
+],
+[
+"that almost nobody else on earth has it.",
+"أنه لا يكاد يوجد عند غيرهم."
+]
+],
+[
+[
+"To you it may sound like a D.",
+"قد يبدو لك دالًا."
+],
+[
+"So start with a D. Then make your tongue wide,",
+"فابدأ بدال، ثم اجعل لسانك عريضًا،"
+],
+[
+"until its side presses your upper back teeth.",
+"حتى تضغط حافته على أضراسك العليا."
+],
+[
+"the letter, and its name",
+"ضَ. ضَادْ.",
+"say"
+],
+[
+"Now you.",
+"والآن أنت."
+]
+],
+[
+[
+"And it matters.",
+"والفرق مهم."
+],
+[
+"With it, he got lost.",
+"بالضاد: ضلّ الطريق."
+],
+[
+"With a plain D, he showed the way.",
+"وبالدال: دلّ على الطريق."
+],
+[
+"he got lost. he showed the way.",
+"ضَلَّ. دَلَّ.",
+"say"
+]
+],
+[
+[
+"Whoever prays the five prayers meets this letter",
+"ومن يصلّي الصلوات الخمس يلقى هذا الحرف"
+],
+[
+"at least seventeen times a day.",
+"سبع عشرة مرة في اليوم على الأقل."
+],
+[
+"It is in the prayer for the straight path.",
+"إنه في دعاء الهداية إلى الصراط المستقيم."
+]
+],
+[
+[
+"The last word: those who lost their way.",
+"والكلمة الأخيرة: الذين ضلّوا الطريق."
+],
+[
+"those who lost their way",
+"الضَّالِّينْ",
+"say"
+],
+[
+"Is it hard? A master of recitation once wrote:",
+"أهو صعب؟ كتب إمام من أئمة القراءة:"
+],
+[
+"no letter is harder for the tongue.",
+"«ليس في الحروف ما يعسر على اللسان مثله»."
+],
+[
+"And each time you try, you ask not to get lost.",
+"وكلما حاولت في هذا الدعاء، سألت ألّا تضلّ."
+]
+]
+],
+"cover": "One letter named a language",
+"caption": [
+"Arabs call their whole language after one letter.",
+"Say it wrong, and \"he got lost\" becomes \"he showed the way\".",
+"Can anyone in your family say it?"
+],
+"tags": [
+"Arabic",
+"LearnArabic",
+"Quran",
+"Letters",
+"Islam"
+],
+"page": "/arabic",
+"notes": [
+[
+0,
+"pic a harbour map of the world made of felt, a single heavy bronze letter ض dropped in the middle; every small paper flag turns toward it"
+],
+[
+1,
+"pic a wide flat wooden tongue shape settles between two rows of white pebbles, and its sides press on the last ones; a deep drum sounds"
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic a tiny wooden signpost at a crossroads of tape; the bronze letter hangs on it and the arrow spins, lost; a light bead takes its place, and the arrow points straight"
+],
+[
+3,
+"pic a prayer rug laid along that same road, its woven lines leading to the signpost; the small table lamp beside it is turned low"
+],
+[
+4,
+"pic the bronze letter lies in an open palm, worn smooth and bright on one side by many thumbs"
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+"en": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.",
+"ref": "Qur'an 1:7"
+}
+]
+}

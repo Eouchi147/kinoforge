@@ -1,8 +1,9 @@
 """Two white sheets: when each piece lands, from the narrator's own words (a guess where a line is not recorded yet). Writes time-white.json, prints the line for the voice mix."""
 import json, os, re
+from talk import spoken
 H = os.path.dirname(os.path.abspath(__file__)); D = H + '/../noor-voices/takes/asked-white-f%02d__d'; B = json.load(open(H + '/../noor-films/scripts/asked-white.json'))['beats']; cl = lambda s: re.sub(r"[^a-z']", '', s.lower())
 def take(i):
-    if os.path.exists(D % i + '.json'): d = json.load(open(D % i + '.json')); return d['duration'], [(w[0], cl(w[2])) for w in d['words']]
+    if os.path.exists(D % i + '.json'): d = json.load(open(D % i + '.json')); return d['duration'], spoken(d)
     t, o = 0., []
     for w in ' '.join(l[0] for l in B[i]).split(): o.append((t, cl(w))); t += .27 + (.32 if w[-1] in ',:.?' else 0)
     print('guess', i, round(t, 2)); return t, o

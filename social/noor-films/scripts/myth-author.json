@@ -1,0 +1,163 @@
+{
+"title": "Did a poet write the Qur'an?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih Muslim 2473: Unays, himself a poet, compared the words to every kind of poetry: no one could call it a poem; by God, he is truthful",
+"Qur'an 69:41: it is not the word of a poet",
+"Qur'an 29:48 and 10:16: he had read no book before it and written none, and he had lived among them a lifetime",
+"Sahih al-Bukhari 3851: he was forty when it began",
+"Qur'an 80:1 to 10 and Jami at-Tirmidhi 3331: the blind man, the important man, and the verses that came down about it"
+],
+"beats": [
+[
+[
+"He is only a poet.",
+"إنما هو شاعر."
+],
+[
+"People said it in Makkah, while he was still speaking.",
+"قالها الناس في مكة وهو ما زال بينهم."
+],
+[
+"A poet wrote the Qur'an. Myth, or truth?",
+"شاعر كتب القرآن. خرافة أم حقيقة؟"
+],
+[
+"You have three seconds.",
+"أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"Then a visitor came, and he really was a poet.",
+"ثم جاء زائر، وكان شاعرًا حقًّا."
+],
+[
+"He met the Prophet, peace be upon him, and listened.",
+"فلقي النبي ﷺ واستمع."
+],
+[
+"He held the words against every kind of poem he knew.",
+"ووضع قوله على أنواع الشعر كلها."
+]
+],
+[
+[
+"He went back to his brother and said:",
+"ثم رجع إلى أخيه وقال:"
+],
+[
+"it does not fit. Nobody can call this a poem.",
+"ما يلتئم على لسان أحد بعدي أنه شعر."
+],
+[
+"By God, he is telling the truth.",
+"والله إنه لصادق."
+],
+[
+"The Qur'an says it too.",
+"والقرآن يقولها أيضًا."
+]
+],
+[
+[
+"The people of Makkah had known him all his life.",
+"وكان أهل مكة يعرفونه منذ صغره."
+],
+[
+"Forty years, and he had never read a book, or written one.",
+"أربعون سنة، لم يقرأ كتابًا ولم يخطّه بيده."
+]
+],
+[
+[
+"Now look at what is inside that book.",
+"والآن انظر إلى ما في هذا الكتاب نفسه."
+],
+[
+"A blind man came to him, asking to be taught.",
+"جاءه رجل أعمى يطلب أن يعلّمه."
+],
+[
+"He was busy with an important man, and he turned away.",
+"وكان مشغولًا بأحد كبار القوم، فأعرض عنه."
+],
+[
+"And a chapter came down, and corrected him.",
+"فنزلت سورة تعاتبه."
+]
+],
+[
+[
+"Muslims still read it aloud today.",
+"وما زال المسلمون يقرؤونها إلى اليوم."
+],
+[
+"Who writes that about himself?",
+"فمن يكتب هذا عن نفسه؟"
+],
+[
+"A poet's book? Myth.",
+"كتاب شاعر؟ خرافة."
+],
+[
+"But do not just believe a video. Read one page tonight.",
+"لكن لا تكتفِ بمقطع فيديو. اقرأ صفحة منه الليلة."
+]
+]
+],
+"cover": "The poet who checked",
+"caption": [
+"They said it in Makkah while he was still speaking: he is only a poet.",
+"Then a real poet came to town, and listened.",
+"What did he tell his brother?"
+],
+"tags": [
+"Islam",
+"Quran",
+"MythOrTruth",
+"Poetry",
+"Makkah"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic A reed pen lies on the dark olive stage under the lamp. It rolls by itself to the edge of an ink pot and stops with a click. The countdown ring lights around the ink."
+],
+[
+1,
+"pic A camel saddle and a dusty travel bag drop onto the stage. A brass scale appears; small brass weights, each with a different pattern of beats, are tried on one side, again and again, and the scale never comes level. Label: UNAYS, A POET."
+],
+[
+2,
+"pic The scale is lifted away. Two cups of water on a mat outside a tent at dusk, as if two people have just sat down to talk."
+],
+[
+3,
+"pic Forty short brass strokes are scratched one after another into a mud wall, quickly. Under them, an empty shelf: no book, no pen."
+],
+[
+4,
+"pic A circle of fine cushions, close together, and outside it a plain walking stick leaning on the wall. The gap between the cushions closes. The stick slides down and lies on the floor."
+],
+[
+5,
+"pic The stamp MYTH lands beside the reed pen. An open Qur'an remains under the lamp, one page lifting slowly."
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "وَمَا هُوَ بِقَوْلِ شَاعِرٍۢ ۚ قَلِيلًۭا مَّا تُؤْمِنُونَ",
+"en": "And it is not the word of a poet; little do you believe.",
+"ref": "Qur'an 69:41"
+}
+]
+}

@@ -1,0 +1,179 @@
+{
+"title": "The dome that listens",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Hurriyet Daily News, \"Restoration reveals architectural secrets of Istanbul's Süleymaniye Mosque\": clay vessels set upright in the dome in zigzag lines with holes at the base, to soften sound and prevent echoes (Kaya Üçer, Mimar Sinan University)",
+"Muslim Heritage, \"Sinan's Acoustical Technology\": 64 of these vessels counted in the dome; the architect died in 1588",
+"Vitruvius, On Architecture, book 5, chapter 5 (Rome, 1st century before our era): sounding vessels under the seats of theatres, of bronze, and in small towns of clay",
+"Journal of the Acoustical Society of America (2023), \"The acoustical characterization of clay pots in Ottoman architecture\": how much such pots really change is still being measured",
+"Türkiye Today, on the same restoration: the mosque opened on 15 October 1557",
+"Hurriyet Daily News, \"Hitting a high the Ottoman way with tobacco\": the story of the architect and the water pipe; tobacco first brought to Istanbul in 1600 according to one historian"
+],
+"beats": [
+[
+[
+"There are clay jars hidden in this dome.",
+"في هذه القبّة جرار فخّارية مخبّأة."
+],
+[
+"Dozens of them.",
+"عشرات الجرار."
+]
+],
+[
+[
+"This is a mosque in Istanbul,",
+"هذا جامع في إسطنبول،"
+],
+[
+"almost five hundred years old.",
+"عمره نحو خمسمئة عام."
+],
+[
+"It is huge, and that is a problem.",
+"وهو ضخم، وهذه مشكلة."
+]
+],
+[
+[
+"Say one word under a big dome, and it comes back.",
+"قل كلمة تحت قبّة كبيرة، فترجع إليك."
+],
+[
+"And it comes back again, on top of your next word.",
+"وترجع مرة أخرى فوق كلمتك التالية."
+],
+[
+"Soon nobody understands anything.",
+"وبعد قليل لا يفهم أحد شيئًا."
+]
+],
+[
+[
+"People tell a story about the architect.",
+"يحكي الناس قصة عن المعماري."
+],
+[
+"The sultan found him sitting under the new dome",
+"وجده السلطان جالسًا تحت القبّة الجديدة"
+],
+[
+"with a water pipe, and he was furious.",
+"ومعه نارجيلة، فغضب."
+],
+[
+"But the architect was only blowing bubbles,",
+"لكن المعماري كان ينفخ في الماء فقط،"
+],
+[
+"to hear how the sound moved around the room.",
+"ليسمع كيف يسري الصوت في المكان."
+]
+],
+[
+[
+"It is a lovely story. It is probably not true.",
+"قصة جميلة، لكنها على الأرجح غير صحيحة."
+],
+[
+"Tobacco came to the city around the year 1600.",
+"فالتبغ وصل إلى المدينة نحو عام 1600،"
+],
+[
+"By then the architect was dead.",
+"وكان المعماري قد مات."
+]
+],
+[
+[
+"But the jars are real. Workers found them",
+"لكن الجرار حقيقية، وجدها العمّال"
+],
+[
+"when they repaired the dome.",
+"حين رمّموا القبّة."
+],
+[
+"The idea is old. A Roman book speaks of jars in theatres.",
+"والفكرة قديمة، ففي كتاب روماني ذكرُ جرار في المسارح."
+],
+[
+"A small hole faces the people. A little of the echo goes in,",
+"ثقب صغير يواجه الناس، يدخل منه شيء من الصدى،"
+],
+[
+"and stays there.",
+"ويبقى هناك."
+],
+[
+"How much? Engineers are still measuring.",
+"كم؟ ما زال المهندسون يقيسون."
+]
+],
+[
+[
+"So the water pipe is a fairy tale.",
+"فقصة النارجيلة إذن حكاية."
+],
+[
+"But somebody, almost five hundred years ago,",
+"لكن أحدهم، قبل نحو خمسمئة عام،"
+],
+[
+"really did think about your ears.",
+"فكّر حقًّا في أذنيك."
+]
+]
+],
+"cover": "The dome has ears",
+"caption": [
+"Workers opened the shell of a famous dome.",
+"Clay jars. Dozens of them. All open towards the people below.",
+"Clap your hands in the biggest room you know. What comes back?"
+],
+"tags": [
+"Islam",
+"History",
+"Istanbul",
+"Architecture",
+"Sound",
+"Mosque"
+],
+"page": "/masjid",
+"notes": [
+[
+0,
+"pic A dome the size of a table stands on the bench. A hand lifts a small piece of its shell, and between the bricks there is a round clay jar, dark inside, like an ear."
+],
+[
+1,
+"pic The dome closes and grows until we stand under it, tiny, on a red carpet, among rows of hanging glass lamps that are lit."
+],
+[
+2,
+"pic A single blue silk thread shoots up from a reading stand, hits the dome, breaks into many threads, and they fall back tangled over each other."
+],
+[
+3,
+"pic Dusk under the unfinished dome, wooden scaffolding, an empty cushion, and beside it a water pipe with bubbles rising in the glass."
+],
+[
+4,
+"pic A calendar of thin wooden tiles flips: 1557, 1588, 1600. At the last one a dry brown leaf lands on the bench."
+],
+[
+5,
+"pic The dome opens again. The tangled blue threads rise towards the mouths of the jars; some of them go in and do not come out."
+],
+[
+6,
+"pic Morning light through the ring of windows. Far at the back of the hall an old man lifts his head, the way you do when somebody has said your name."
+]
+]
+}

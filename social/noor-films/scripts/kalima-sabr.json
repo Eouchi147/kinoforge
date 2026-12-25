@@ -1,0 +1,153 @@
+{
+"title": "ما معنى الصبر؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"الصحاح للجوهري، مادة صبر: الصبر حبس النفس عن الجزع، وصبرته أنا: حبسته؛ والصبِر، بكسر الباء، هذا الدواء المرّ",
+"المفردات للراغب، مادة صبر: صبرت الدابة، حبستها",
+"صحيح البخاري 1283: المرأة عند القبر، قالت: إليك عني فإنك لم تصب بمصيبتي، ولم تعرفه؛ ثم أتت بابه فقالت: لم أعرفك، فقال: إنما الصبر عند الصدمة الأولى",
+"صحيح البخاري 1303: إن العين تدمع والقلب يحزن ولا نقول إلا ما يرضى ربنا",
+"القرآن 2:153: الآية المتلوّة في آخر الفيلم"
+],
+"beats": [
+[
+[
+"فِي دُكَّانِ الْعَطَّارِ دَوَاءٌ مُرٌّ جِدًّا.",
+"In the herbalist's shop there is a very bitter medicine."
+],
+[
+"اسْمُهُ: الصَّبِرُ.",
+"Its name is sabir."
+]
+],
+[
+[
+"وَأُخْتُهُ فِي الْحُرُوفِ: الصَّبْرُ.",
+"And its sister, letter for letter, is sabr."
+]
+],
+[
+[
+"نَظُنُّ أَنَّهُ يَعْنِي: لَا تَبْكِ.",
+"We think it means: do not cry."
+],
+[
+"لَكِنَّ أَصْلَهُ: الْحَبْسُ.",
+"But its root means: to hold back."
+],
+[
+"يُقَالُ: صَبَرْتُ الدَّابَّةَ، أَيْ حَبَسْتُهَا.",
+"The Arabs said it of an animal held in its place."
+],
+[
+"فَالصَّبْرُ أَنْ تُمْسِكَ نَفْسَكَ وَهِيَ تَكَادُ تُفْلِتُ.",
+"So sabr is to hold yourself when you are about to break loose."
+]
+],
+[
+[
+"بَكَتِ امْرَأَةٌ عِنْدَ قَبْرٍ.",
+"A woman was weeping at a grave."
+],
+[
+"فَقَالَ لَهَا النَّبِيُّ ﷺ: اتَّقِي اللهَ وَاصْبِرِي.",
+"The Prophet, peace be upon him, told her: be mindful of God, and have sabr."
+],
+[
+"قَالَتْ: إِلَيْكَ عَنِّي، فَإِنَّكَ لَمْ تُصَبْ بِمُصِيبَتِي.",
+"She said: leave me. What struck me did not strike you."
+],
+[
+"وَلَمْ تَعْرِفْ مَنْ هُوَ.",
+"She did not know who he was."
+],
+[
+"ثُمَّ أَتَتْ بَابَهُ وَقَالَتْ: لَمْ أَعْرِفْكَ.",
+"Then she came to his door and said: I did not know it was you."
+],
+[
+"قَالَ: إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى.",
+"He said: sabr is at the first blow."
+]
+],
+[
+[
+"وَبَكَى هُوَ نَفْسُهُ ﷺ عَلَى وَلَدِهِ إِبْرَاهِيمَ، وَقَالَ:",
+"And he himself wept over his son Ibrahim, and said:"
+],
+[
+"إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ،",
+"the eye weeps, and the heart grieves,"
+],
+[
+"وَلَا نَقُولُ إِلَّا مَا يَرْضَى رَبُّنَا.",
+"and we say only what pleases our Lord."
+]
+],
+[
+[
+"فَالدَّمْعَةُ لَيْسَتْ ضِدَّ الصَّبْرِ.",
+"So a tear is not the opposite of sabr."
+],
+[
+"الْجُرْعَةُ الْأُولَى مُرَّةٌ، لَكِنِ انْظُرْ مَنْ مَعَكَ.",
+"The first sip is bitter. But look who is with you."
+]
+]
+],
+"cover": "Crying is allowed",
+"caption": [
+"A woman was weeping at a grave, and sent away a stranger who spoke to her.",
+"Then she learned who he was.",
+"The Arabic word for patience does not mean what most of us were told.",
+"What are you holding on through today?"
+],
+"tags": [
+"Sabr",
+"Patience",
+"Islam",
+"Arabic",
+"Quran",
+"Grief"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic One black drop hangs from the lip of a small clay medicine jar drawn in ink, falls on the white paper, and spreads into the first letter of the word. The shade of one palm sways over the page."
+],
+[
+1,
+"pic The pen changes one tiny mark under the middle letter, and sabir becomes sabr. The jar behind it dries to grey."
+],
+[
+2,
+"pic The long tail of the last letter becomes a rope. At its end an ink horse pulls hard, then slows, then stands."
+],
+[
+3,
+"pic The rope sinks into the paper and becomes the edge of a small fresh grave: a heap of earth, one plain stone, a dropped scarf. No person is seen. Then a simple wooden door is drawn beside it, half open."
+],
+[
+4,
+"pic An empty cradle, three pen strokes. One drop of ink falls beside it and is allowed to dry where it fell."
+],
+[
+5,
+"pic The clay jar comes back, now with a small cup beside it. The palm shade slides over both and stops. The page is left empty for the verse."
+]
+],
+"verses": [
+{
+"after": 5,
+"ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+"en": "O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.",
+"ref": "Qur'an 2:153"
+}
+]
+}

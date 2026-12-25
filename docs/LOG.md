@@ -3,7 +3,8 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
-- **Noor, second reading of the 399 new scripts done** (01:05 UTC): 19 independent readers opened every source again, each repaired its own file; about 60 films rewritten or partly rebuilt, over 100 errors of fact corrected, points the owner must weigh are `flag` lines. One film replaced (thread-fihri is now Karimah of Makkah), world-jerusalem has a new story. Nothing recorded from them before the owner reads them. US$0.
+- **Noor: reading page for the owner, voices into the films** (01:15 UTC): all 572 scripts on one page with Good and Change marks (`scripts/src/make.py`, `page.html`); the 30 prayers (Say This) timed from their real voices and sent to `noor-draw.yml` (first run); the times of the 20 waiting 2D films now follow the script's own words (`noor-montage/talk.py` spoken()); `noor-films/draw.sh` lets the same lane draw the older engines. US$0.
+- **Noor, second reading of the 409 new scripts done** (01:05 UTC): 19 independent readers opened every source again, each repaired its own file; about 60 films rewritten or partly rebuilt, over 100 errors of fact corrected, points the owner must weigh are `flag` lines. One film replaced (thread-fihri is now Karimah of Makkah), world-jerusalem has a new story. Nothing recorded from them before the owner reads them. US$0.
 - Noor, first pictures for four approved looks, stills only: One Line 17 scenes (`social/noor-3d/line_*`), The Thread 15 films, Show Me How 9 films, Say This all 29 (`social/noor-window/films.py`); builders' rules in `social/noor-films/BUILD.md`; one lane for the 2D engines, `noor-draw.yml` (not run yet). US$0.
 - Noor voices, night of 25 Dec: 600 free takes, run 51690583054, success. US$0.
 

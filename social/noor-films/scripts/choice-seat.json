@@ -1,0 +1,130 @@
+{
+"title": "You are late, and the circle is full",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 66: three men come to the mosque; one finds a gap in the circle, one sits behind, one leaves; one took refuge with God and God took him in, one was shy and God was shy with him, one turned away and God turned away from him",
+"Qur'an 58:11: when you are told to make room, make room, and God will make room for you"
+],
+"beats": [
+[
+[
+"You are late.",
+"لقد تأخّرت."
+],
+[
+"The Prophet, peace be upon him, is already speaking.",
+"والنبي ﷺ يتكلّم."
+],
+[
+"People sit close around him. It looks full.",
+"والناس حوله متلاصقون، ويبدو أن لا مكان."
+]
+],
+[
+[
+"You could look for a gap. You could sit at the back.",
+"يمكنك أن تبحث عن فرجة، أو تجلس في الخلف."
+],
+[
+"You could turn around, and go home.",
+"ويمكنك أن تستدير وتعود إلى بيتك."
+],
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One day, three men stood there.",
+"ذات يوم، جاء ثلاثة رجال."
+],
+[
+"The first saw a small gap, and sat in it.",
+"رأى الأول فرجة في الحلقة فجلس فيها."
+],
+[
+"The second sat down at the back.",
+"وجلس الثاني خلفهم."
+],
+[
+"The third walked away.",
+"وذهب الثالث."
+]
+],
+[
+[
+"Then the Prophet told everyone about them.",
+"ثم أخبر النبي ﷺ الناس عنهم."
+],
+[
+"The first came to God, and God took him in.",
+"أما أحدهم فأوى إلى الله فآواه الله."
+],
+[
+"The second was shy, and God was shy with him.",
+"وأما الآخر فاستحيا فاستحيا الله منه."
+],
+[
+"The third turned away, and God turned away from him.",
+"وأما الآخر فأعرض فأعرض الله عنه."
+]
+],
+[
+[
+"So come in, even late.",
+"فادخل، ولو متأخّرًا."
+],
+[
+"The back row is still inside.",
+"فالصفّ الأخير أيضًا في الداخل."
+]
+]
+],
+"cover": "Three men came late",
+"caption": [
+"One squeezed in. One sat at the back. One went home.",
+"Then the Prophet told everyone what each of them got from God.",
+"Which one are you, most Fridays?"
+],
+"tags": [
+"Islam",
+"Mosque",
+"Prophet",
+"Shy",
+"Belonging"
+],
+"page": "/masjid",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: teal. From above, a full circle of sandals and cushions on a mat, packed edge to edge; no place is marked out from the others, and nothing stands in the middle. At the bottom of the page, outside it, one pair of sandals: yours."
+],
+[
+1,
+"pic Three arrows leave your sandals: one to a thin gap in the circle, one to the empty floor behind it, one back out of the door. A ring counts three seconds."
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic Three pairs of sandals come in. The first slides into the gap, the second stops behind the circle, the third leaves only its prints, pointing out of the door."
+],
+[
+3,
+"pic The mat under the first pair turns teal, then the bare floor under the second pair too, as if the mat had grown to reach it. The prints by the door stay grey."
+],
+[
+4,
+"pic The whole circle shifts outwards by one hand's width, every cushion at once, and a new gap opens. It stays open."
+]
+]
+}

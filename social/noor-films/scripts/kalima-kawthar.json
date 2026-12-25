@@ -1,0 +1,149 @@
+{
+"title": "ما هو الكوثر؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"تفسير القرطبي 108:1: الكوثر من الكثرة، وقصة العجوز وابنها عن سفيان",
+"القرآن 108:1",
+"تفسير ابن كثير 108:3: قول من سمّاه أبتر",
+"صحيح مسلم 400: نهر عليه خير كثير، وآنيته عدد النجوم",
+"صحيح البخاري 4966: ابن عباس، هو الخير الذي أعطاه الله إياه"
+],
+"beats": [
+[
+[
+"رَجَعَ ابْنُ عَجُوزٍ مِنَ السَّفَرِ.",
+"An old woman's son came home from a journey."
+],
+[
+"فَسَأَلُوهَا: بِمَاذَا عَادَ ابْنُكِ؟",
+"They asked her: what did your son bring back?"
+],
+[
+"قَالَتْ: بِكَوْثَرٍ.",
+"She said: kawthar."
+],
+[
+"أَيْ: بِمَالٍ كَثِيرٍ.",
+"That is: plenty."
+]
+],
+[
+[
+"فَالْكَوْثَرُ مِنَ الْكَثْرَةِ:",
+"The word comes from \"many\":"
+],
+[
+"خَيْرٌ كُلَّمَا عَدَدْتَهُ زَادَ.",
+"good that keeps growing as you count it."
+]
+],
+[
+[
+"وَكَانَ لِلنَّبِيِّ ﷺ أَعْدَاءٌ يَقُولُونَ: هُوَ أَبْتَرُ.",
+"The Prophet, peace be upon him, had enemies who called him abtar."
+],
+[
+"أَيْ: مَقْطُوعٌ، سَيَنْقَطِعُ ذِكْرُهُ.",
+"That is: cut off. Soon no one will speak of him."
+]
+],
+[
+[
+"فَجَاءَهُ الْجَوَابُ مِنَ السَّمَاءِ.",
+"The answer came from heaven."
+]
+],
+[
+[
+"قَالَ ابْنُ عَبَّاسٍ: هُوَ الْخَيْرُ الَّذِي أَعْطَاهُ اللهُ إِيَّاهُ.",
+"Ibn Abbas said: it is all the good that God gave him."
+],
+[
+"وَمِنْهُ نَهْرٌ، قَالَ عَنْهُ النَّبِيُّ ﷺ:",
+"And part of it is a river. The Prophet said of it:"
+],
+[
+"تَرِدُ عَلَيْهِ أُمَّتِي، آنِيَتُهُ عَدَدُ النُّجُومِ.",
+"my people will come to it, and its cups are as many as the stars."
+]
+],
+[
+[
+"قَالُوا: مَقْطُوعٌ.",
+"They said: cut off."
+],
+[
+"وَالنَّاسُ مِنْ كُلِّ الْأَرْضِ يُحِبُّونَهُ إِلَى الْيَوْمِ.",
+"And people from all over the earth love him to this day."
+]
+],
+[
+[
+"فَانْظُرِ اللَّيْلَةَ إِلَى النُّجُومِ،",
+"So look at the stars tonight,"
+],
+[
+"وَاسْأَلِ اللهَ شَرْبَةً مِنْ ذَلِكَ النَّهْرِ.",
+"and ask God for one drink from that river."
+]
+]
+],
+"cover": "They called him finished",
+"caption": [
+"Someone asked an old woman what her son brought home. She answered with one word.",
+"God used that word for a river.",
+"Who would you want beside you at that river?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Kawthar",
+"Paradise"
+],
+"page": "/unseen",
+"notes": [
+[
+0,
+"pic A door drawn with six lines. It opens, and an ink camel comes through, then another, and another, loaded so high that the bags push the edge of the page away."
+],
+[
+1,
+"pic The word كثير is written, then stretches and swells into كوثر, and small dots pour out of its letters, more than the eye can count."
+],
+[
+2,
+"pic A pen draws a line across the page. A blade cuts the line in the middle, and the loose end falls."
+],
+[
+3,
+"pic Where the line was cut, clear water begins to run out of the paper."
+],
+[
+4,
+"pic The water becomes a wide river with banks of pearls. It is only one of many streams that leave the word الكوثر. Above it the night fills with stars. One by one the stars come down and stand on the bank as cups."
+],
+[
+5,
+"pic Thousands of small ink footprints come from every edge of the page and lead to the water."
+],
+[
+6,
+"pic A window at night. One star is a little brighter, and it has the shape of a cup."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+"en": "Indeed, We have granted you, [O Muhammad], al-Kawthar.",
+"ref": "Qur'an 108:1"
+}
+]
+}

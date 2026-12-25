@@ -1,250 +1,250 @@
 {
- "end": 106.33,
+ "end": 103.73,
  "cuts": [
-  13.39,
-  28.91,
-  50.25,
-  55.68,
-  64.39,
-  71.97,
-  81.17,
-  89.06,
-  95.51
+  13.88,
+  28.09,
+  48.94,
+  54.58,
+  62.66,
+  69.77,
+  78.61,
+  86.83,
+  93.09
  ],
  "on": {
-  "house": 2.9,
-  "every": 6.78,
-  "cries": 9.58,
-  "hear": 10.72,
-  "hide": 11.56,
-  "heart": 14.72,
-  "river": 20.27,
-  "what": 21.31,
-  "first": 23.84,
-  "second": 26.05,
-  "box": 30.51,
-  "go": 31.37,
-  "takes": 33.04,
-  "verse": 34.25,
-  "palace": 53.54,
-  "open": 56.2,
-  "sees": 58.14,
-  "kill": 59.0,
-  "one": 66.85,
-  "another": 67.98,
-  "turns": 68.84,
-  "sister": 72.76,
-  "steps": 75.24,
-  "mother": 82.38,
-  "guards": 87.16,
-  "kept": 93.73,
-  "moses": 96.57,
-  "water": 98.29
+  "house": 3.04,
+  "every": 6.79,
+  "cries": 9.93,
+  "hear": 11.12,
+  "hide": 12.0,
+  "heart": 15.2,
+  "river": 19.7,
+  "what": 20.84,
+  "first": 24.0,
+  "second": 25.22,
+  "box": 29.22,
+  "go": 30.14,
+  "takes": 31.69,
+  "verse": 32.94,
+  "palace": 52.38,
+  "open": 55.25,
+  "sees": 56.7,
+  "kill": 57.85,
+  "one": 65.11,
+  "another": 66.22,
+  "turns": 67.18,
+  "sister": 70.67,
+  "steps": 73.18,
+  "mother": 79.87,
+  "guards": 84.87,
+  "kept": 91.12,
+  "moses": 94.05,
+  "water": 95.56
  },
  "quiet": [
   [
-   34.25,
-   49.45
+   32.94,
+   48.14
   ]
  ],
- "black": 101.43,
- "title": 102.23,
+ "black": 98.83,
+ "title": 99.63,
  "say": [
   [
    0.09,
-   2.51,
+   2.83,
    "A mother is holding her new baby boy.",
    "أمّ تحمل مولودها الجديد."
   ],
   [
-   2.57,
-   4.99,
+   2.9,
+   5.18,
    "And soldiers are going from house to house.",
    "والجنود ينتقلون من بيت إلى بيت."
   ],
   [
-   5.05,
-   8.78,
+   5.24,
+   9.09,
    "The king has ordered it. Every baby boy must die.",
    "لقد أمر الملك بقتل كل مولود ذكر."
   ],
   [
-   8.84,
-   11.44,
+   9.15,
+   11.88,
    "If the baby cries, they will hear him.",
    "إن بكى الرضيع سمعوه."
   ],
   [
-   11.5,
-   13.07,
+   11.94,
+   13.56,
    "Where do you hide a baby?",
    "فأين تخفي رضيعًا؟"
   ],
   [
-   13.58,
-   16.0,
+   14.07,
+   16.33,
    "And God puts an answer in her heart.",
    "فألقى الله الجواب في قلبها."
   ],
   [
-   16.06,
-   19.07,
+   16.39,
+   19.12,
    "Feed him. And when you are afraid for him,",
    "أرضعيه. فإذا خفت عليه،"
   ],
   [
-   19.13,
-   21.19,
+   19.18,
+   20.72,
    "put him in the river.",
    "فألقيه في اليمّ."
   ],
   [
-   21.25,
-   22.32,
+   20.78,
+   22.23,
    "In the river?",
    "في اليمّ؟"
   ],
   [
-   22.38,
-   23.72,
+   22.29,
+   23.88,
    "Then come two promises.",
    "ثم جاء وعدان."
   ],
   [
-   23.78,
-   25.93,
+   23.94,
+   25.1,
    "We will bring him back to you.",
    "إنا رادّوه إليك."
   ],
   [
-   25.99,
-   28.59,
+   25.16,
+   27.77,
    "And We will make him a messenger.",
    "وجاعلوه من المرسلين."
   ],
   [
-   29.1,
-   32.11,
+   28.28,
+   31.07,
    "She puts him in a box. She lets go.",
    "وضعته في صندوق، ثم تركته."
   ],
   [
-   32.17,
-   34.23,
+   31.13,
+   32.92,
    "And the water takes him.",
    "فأخذه الماء."
   ],
   [
-   50.44,
-   53.36,
+   49.13,
+   52.19,
    "It takes him to the worst place in the world.",
    "أخذه إلى أسوأ مكان في الدنيا."
   ],
   [
-   53.42,
-   55.36,
+   52.25,
+   54.27,
    "The palace of the king.",
    "قصر الملك."
   ],
   [
-   55.87,
-   58.88,
+   54.77,
+   57.73,
    "They open the box, and the queen sees him.",
    "فتحوا الصندوق، فرأته امرأة الملك."
   ],
   [
-   58.94,
-   61.14,
+   57.79,
+   59.95,
    "Do not kill him, she says.",
    "قالت: لا تقتلوه."
   ],
   [
-   61.2,
-   64.07,
+   60.01,
+   62.34,
    "He will be a joy to our eyes.",
    "قرّة عين لي ولك."
   ],
   [
-   64.58,
-   66.19,
+   62.85,
+   64.68,
    "Now the baby is hungry.",
    "والآن، الرضيع جائع."
   ],
   [
-   66.25,
-   68.45,
+   64.74,
+   66.96,
    "They bring one nurse, then another.",
    "جاؤوا بمرضعة، ثم أخرى."
   ],
   [
-   68.51,
-   71.65,
+   67.02,
+   69.45,
    "He turns his face away from all of them.",
    "فأعرض عنهنّ جميعًا."
   ],
   [
-   72.16,
-   74.85,
+   69.96,
+   72.96,
    "His big sister has been following along the river.",
    "وكانت أخته تتبعه من بعيد."
   ],
   [
-   74.91,
-   77.92,
+   73.02,
+   75.95,
    "She steps out and says, like it is nothing:",
    "فتقدّمت وقالت، كأن الأمر عادي:"
   ],
   [
-   77.98,
-   80.85,
+   76.01,
+   78.29,
    "I know a family who could feed him.",
    "هل أدلّكم على أهل بيت يكفلونه لكم؟"
   ],
   [
-   81.36,
-   82.56,
+   78.8,
+   80.06,
    "And so his own mother",
    "وهكذا، أمّه نفسها"
   ],
   [
-   82.62,
-   85.66,
+   80.12,
+   83.31,
    "is called to the palace, and she holds him again.",
    "دُعيت، وضمّته من جديد."
   ],
   [
-   85.72,
-   88.74,
+   83.37,
+   86.51,
    "And this time, the king's guards protect him.",
    "وهذه المرة، حرّاس الملك يحمونه."
   ],
   [
-   89.25,
-   91.4,
+   87.02,
+   88.38,
    "She let him go into the water,",
    "تركته في الماء"
   ],
   [
-   91.46,
-   93.07,
+   88.44,
+   90.6,
    "because she trusted a promise.",
    "لأنها وثقت بالوعد."
   ],
   [
-   93.13,
-   95.19,
+   90.66,
+   92.77,
    "And God kept His promise.",
    "فردّه الله إليها، ووعد الله حق."
   ],
   [
-   95.7,
-   97.04,
+   93.28,
+   94.72,
    "The boy was Moses.",
    "كان الصبي موسى."
   ],
   [
-   97.1,
-   100.56,
+   94.78,
+   97.96,
    "And one day, water would open for him again.",
    "وذات يوم، سينفتح له الماء من جديد."
   ]

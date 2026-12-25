@@ -1,8 +1,8 @@
 {
- "total": 20.93,
+ "total": 21.45,
  "seed": 37,
- "melt": 12.31,
- "end": 17.53,
+ "melt": 12.05,
+ "end": 18.05,
  "rows": [
   {
    "y": 515,
@@ -11,8 +11,8 @@
    "words": [
     [
      "أَصْبَحْنَا",
-     3.54,
-     4.62
+     3.29,
+     4.36
     ]
    ]
   },
@@ -23,8 +23,8 @@
    "words": [
     [
      "وَأَصْبَحَ",
-     4.95,
-     5.75
+     4.69,
+     5.49
     ]
    ]
   },
@@ -35,13 +35,13 @@
    "words": [
     [
      "الْمُلْكُ",
-     6.02,
-     6.7
+     5.76,
+     6.45
     ],
     [
      "لِلَّهِ",
-     6.73,
-     7.21
+     6.48,
+     6.95
     ]
    ]
   }
@@ -49,23 +49,23 @@
  "say": [
   [
    0.4,
-   3.24,
+   2.99,
    "A new morning.|Say this.",
    "",
    1388,
    58
   ],
   [
-   7.61,
-   12.16,
+   7.35,
+   11.9,
    "We have reached the morning,|and everything belongs to God.",
    "Sahih Muslim 2723",
    1388,
    58
   ],
   [
-   13.21,
-   17.33,
+   12.95,
+   17.85,
    "The Prophet ﷺ started|his mornings|with these words.",
    "Sahih Muslim 2723",
    1323,
@@ -74,28 +74,40 @@
  ],
  "voice": [
   {
+   "take": "dua-morning-f00__d",
+   "start": 0,
+   "stop": 2.12,
+   "at": 0.45
+  },
+  {
    "take": "dua-morning__weston",
    "start": 0,
    "stop": 0.78,
-   "at": 3.49,
+   "at": 3.24,
    "tempo": 0.88
   },
   {
    "take": "dua-morning__weston",
    "start": 0.78,
    "stop": 1.54,
-   "at": 4.74,
+   "at": 4.48,
    "tempo": 0.88
   },
   {
    "take": "dua-morning__weston",
    "start": 1.54,
    "stop": 2.74,
-   "at": 5.9,
+   "at": 5.64,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-morning-f01__d",
+   "start": 0,
+   "stop": 4.4,
+   "at": 13.05
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

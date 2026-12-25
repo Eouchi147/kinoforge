@@ -1,0 +1,160 @@
+{
+"title": "The pattern that never ends",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Harvard Gazette (2007), on Peter Lu and Paul Steinhardt's paper in Science: five shapes of tile under the lines, the geometry of quasicrystals, and \"We can't say for sure what it means\"",
+"Physics World (2007), \"Islamic tiles reveal sophisticated maths\": he noticed it on a wall in Uzbekistan, then searched thousands of photographs; the Darb-i Imam building in Isfahan (1453) is nearly perfect, a few tiles turned the wrong way; Roger Penrose found such patterns in the 1970s; an earlier claim by Emil Makovicky (1992)",
+"Peter Cromwell, \"The Search for Quasi-Periodicity in Islamic 5-fold Ornament\", The Mathematical Intelligencer (2009): he doubts that the builders meant a pattern without end (the film says that not everybody agrees)"
+],
+"beats": [
+[
+[
+"Find the place where this pattern repeats.",
+"ابحث عن المكان الذي يتكرّر فيه هذا النقش."
+],
+[
+"Take your time.",
+"خذ وقتك."
+],
+[
+"You will find a star, and another star, and get lost.",
+"ستجد نجمة، ثم نجمة أخرى، ثم تضيع."
+]
+],
+[
+[
+"A student was travelling in Uzbekistan.",
+"كان طالب يسافر في أوزبكستان."
+],
+[
+"On an old wall he saw a pattern,",
+"فرأى على جدار قديم نقشًا،"
+],
+[
+"and it reminded him of something modern.",
+"ذكّره بشيء حديث."
+]
+],
+[
+[
+"In the 1970s, a famous mathematician showed",
+"في السبعينيات بيّن عالم رياضيات مشهور"
+],
+[
+"how a few simple shapes can cover a floor for ever",
+"أن أشكالًا قليلة تكفي لتغطية أرض بلا نهاية"
+],
+[
+"and never fall into the same pattern again.",
+"من غير أن يتكرّر النمط نفسه."
+],
+[
+"It looked completely new.",
+"وبدا الأمر جديدًا تمامًا."
+]
+],
+[
+[
+"So the student looked through thousands of photographs.",
+"ففتّش الطالب في آلاف الصور."
+],
+[
+"And in Isfahan, in Iran, there it was, almost the same.",
+"وفي أصفهان، في إيران، وجد ما يكاد يكون هو نفسه."
+],
+[
+"On a building from 1453.",
+"على مبنى من عام 1453."
+]
+],
+[
+[
+"The secret is under the lines. Five shapes.",
+"السرّ تحت الخطوط: خمسة أشكال."
+],
+[
+"Put them edge to edge, and the lines join up",
+"ضع حافّة إلى حافّة، فتلتقي الخطوط"
+],
+[
+"and the shapes disappear.",
+"وتختفي الأشكال."
+]
+],
+[
+[
+"Did the builders know what they had found?",
+"هل عرف البنّاؤون ماذا وجدوا؟"
+],
+[
+"Not everybody agrees. Some experts say he saw too much in it.",
+"لا يتّفق الجميع. يقول بعض الخبراء إنه رأى فيه أكثر مما فيه."
+],
+[
+"And the student was honest. We cannot say for sure.",
+"والطالب نفسه كان صادقًا: لا نستطيع الجزم."
+]
+],
+[
+[
+"For more than five hundred years, people have walked past that wall.",
+"منذ أكثر من خمسمئة عام والناس يمرّون بذلك الجدار."
+],
+[
+"How many of them looked twice?",
+"كم منهم نظر مرّتين؟"
+]
+]
+],
+"cover": "Find where it repeats",
+"caption": [
+"Look at this wall in Isfahan.",
+"Find the place where the pattern starts again.",
+"Take your time. People have walked past it for five hundred years."
+],
+"tags": [
+"Islam",
+"Art",
+"Mathematics",
+"Isfahan",
+"Pattern",
+"Science"
+],
+"page": "/mizan",
+"notes": [
+[
+0,
+"pic A blue and white wall fills the picture, lines crossing into ten pointed stars. We glide over it. Every time it seems to begin again, it turns out to be a little different."
+],
+[
+1,
+"pic The wall slides back and becomes a photograph on a student's desk, on top of a hill of other photographs. A desk lamp burns."
+],
+[
+2,
+"pic A kite and a dart of thin wood lie on the bench. They multiply across it, further and further, never making the same picture."
+],
+[
+3,
+"pic Hundreds of photographs are dealt out under the lamp like cards, then one stops: a doorway in Isfahan, blue as evening."
+],
+[
+4,
+"pic The lines on the wall stay; under them appear five wooden pieces, one after another, and lock together: ten sides, six sides, five sides, a diamond, a bow tie."
+],
+[
+5,
+"pic One small bow tie on the wall is turned the wrong way. A dusty finger rests beside it and does not touch."
+],
+[
+6,
+"pic We pull back from the wall until a person walks past it, looking at the ground."
+]
+]
+}

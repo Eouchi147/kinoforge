@@ -1,0 +1,138 @@
+{
+"title": "ما معنى الفجر؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"المفردات للراغب، مادة فجر: الفجر شقّ الشيء شقًّا واسعًا، ومنه قيل للصبح: فجر، لكونه فجر الليل",
+"مقاييس اللغة لابن فارس، مادة فجر: انفجر الماء انفجارًا: تفتّح",
+"القرآن 2:60: انفجار العيون من الحجر",
+"القرآن 89:1: الآية المتلوّة",
+"صحيح مسلم 632 وصحيح البخاري 555: يتعاقبون فيكم ملائكة، ثم يعرج الذين باتوا فيكم، فيسألهم ربهم وهو أعلم بهم: كيف تركتم عبادي؟"
+],
+"beats": [
+[
+[
+"يَرِنُّ الْمُنَبِّهُ، فَتَمُدُّ يَدَكَ وَتُسْكِتُهُ.",
+"The alarm rings. You reach out and silence it."
+],
+[
+"وَخَلْفَ النَّافِذَةِ شَيْءٌ يَنْشَقُّ.",
+"And outside your window, something is splitting open."
+]
+],
+[
+[
+"الْفَجْرُ.",
+"Fajr."
+],
+[
+"حِينَ يَخْرُجُ الْمَاءُ مِنَ الصَّخْرِ، يَقُولُ الْعَرَبُ: انْفَجَرَ.",
+"When water breaks out of a rock, the Arabs say: infajara."
+],
+[
+"وَهَذَا نُورٌ يَنْفَجِرُ مِنَ اللَّيْلِ.",
+"And this is light, breaking out of the night."
+],
+[
+"أَقْسَمَ اللهُ بِهِ فِي كَلِمَةٍ وَاحِدَةٍ:",
+"God swore by it, in a single word:"
+]
+],
+[
+[
+"قَالَ النَّبِيُّ ﷺ: يَتَعَاقَبُونَ فِيكُمْ",
+"The Prophet, peace be upon him, said: they take turns among you,"
+],
+[
+"مَلَائِكَةٌ بِاللَّيْلِ، وَمَلَائِكَةٌ بِالنَّهَارِ،",
+"angels by night, and angels by day,"
+],
+[
+"وَيَجْتَمِعُونَ فِي صَلَاةِ الْفَجْرِ وَصَلَاةِ الْعَصْرِ.",
+"and they meet at the dawn prayer and the afternoon prayer."
+]
+],
+[
+[
+"ثُمَّ يَعْرُجُ الَّذِينَ بَاتُوا فِيكُمْ،",
+"Then those who spent the night with you go up,"
+],
+[
+"فَيَسْأَلُهُمْ رَبُّهُمْ، وَهُوَ أَعْلَمُ بِهِمْ:",
+"and their Lord asks them, though He knows best:"
+],
+[
+"كَيْفَ تَرَكْتُمْ عِبَادِي؟",
+"how did you leave My servants?"
+],
+[
+"فَيَقُولُونَ: تَرَكْنَاهُمْ وَهُمْ يُصَلُّونَ،",
+"They say: we left them while they were praying,"
+],
+[
+"وَأَتَيْنَاهُمْ وَهُمْ يُصَلُّونَ.",
+"and we came to them while they were praying."
+]
+],
+[
+[
+"غَدًا يَرِنُّ الْمُنَبِّهُ مَرَّةً أُخْرَى.",
+"Tomorrow the alarm will ring again."
+],
+[
+"كُنْ فِي ذَلِكَ الْجَوَابِ.",
+"Be in that answer."
+]
+]
+],
+"cover": "The night shift is leaving",
+"caption": [
+"The alarm rings. You reach out and silence it.",
+"At that same hour a night shift is ending, and a question is asked about the people it leaves behind.",
+"What gets you out of bed at dawn?"
+],
+"tags": [
+"Fajr",
+"Dawn",
+"Prayer",
+"Islam",
+"Arabic",
+"Morning"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic Black paper, all of it. A phone buzzes on a table, a hand comes down on it, silence. Then, at the bottom edge, the black paper tears and a line of white comes through."
+],
+[
+1,
+"pic The tear writes the word fajr, white on black. The black below it is now rock. It cracks, and clear water jumps out of the crack and runs down the page."
+],
+[
+2,
+"pic A lane of flat roofs, still blue and empty. At the door of a small mosque, rows of empty sandals, more of them each time we look."
+],
+[
+3,
+"pic The straw mats inside, empty now, still pressed where knees and foreheads were. Morning comes in at the door and crosses them, one row after another."
+],
+[
+4,
+"pic The phone from the first picture, dark, on the same table. It has not rung yet. A pair of sandals waits beside the bed."
+]
+],
+"verses": [
+{
+"after": 1,
+"ar": "وَٱلْفَجْرِ",
+"en": "By the dawn",
+"ref": "Qur'an 89:1"
+}
+]
+}

@@ -1,5 +1,5 @@
-# The 2D engines of the Noor series on free runners: "window" (Say This), "thread" (The Thread), "manual" (Show Me How). Lives on its branch only.
-# Push social/noor-films/draw.json {"films": [["window", "dua-moon"], ["thread", "khadijah"], ["manual", "wash"]]}: each film is drawn on its own runner by social/noor-<engine>/render.sh from films/<film>.json or .py, and comes back silent as social/noor-films/drawn/<engine>-<film>.mp4 (over 90 MB: coded leaner, then cut into .part00, .part01, put together with cat). One failed film does not hold back the others; push it again alone.
+# The 2D engines of the Noor series on free runners: "window" (Say This), "thread" (The Thread), "manual" (Show Me How), and with social/noor-films/draw.sh "creations", "montage" (You Asked), "story", "kalima". Lives on its branch only.
+# Push social/noor-films/draw.json {"films": [["window", "dua-moon"], ["thread", "khadijah"], ["manual", "wash"]]}: each film is drawn on its own runner by social/noor-<engine>/render.sh from films/<film>.json or .py (the older four from their own files), and comes back silent as social/noor-films/drawn/<engine>-<film>.mp4 (over 90 MB: coded leaner, then cut into .part00, .part01, put together with cat). One failed film does not hold back the others; push it again alone.
 name: noor-draw
 on:
   push:
@@ -17,8 +17,10 @@ jobs:
           import json, os, re
           m, bad = [], []
           for e, f in json.load(open('social/noor-films/draw.json'))['films']:
-              p = [x for x in ('json', 'py') if re.fullmatch('window|thread|manual', e) and re.fullmatch(r'[a-z0-9-]+', f) and os.path.exists(f'social/noor-{e}/films/{f}.{x}')]
-              x = {'e': e, 'f': f, 'p': f'social/noor-{e}/films/{f}.{p[0]}' if p else ''}; (m if p and x not in m else bad).append(x)
+              old = {'creations': '{}.html', 'montage': '{}.py', 'story': '{}.py', 'kalima': 'films/{}.json'}
+              t = [old[e]] if e in old else ['films/{}.json', 'films/{}.py'] if re.fullmatch('window|thread|manual', e) else []
+              p = [q for q in (f'social/noor-{e}/' + x.format(f) for x in t) if re.fullmatch(r'[a-z0-9-]+', f) and os.path.exists(q)]
+              x = {'e': e, 'f': f, 'p': p[0] if p else '', 'own': e not in old}; (m if p and x not in m else bad).append(x)
           print(len(m), 'films to draw; not found or named twice:', [f"{x['e']}-{x['f']}" for x in bad]); assert m
           open(os.environ['GITHUB_OUTPUT'], 'a').write(f'm={json.dumps(m)}\n')
           P
@@ -36,6 +38,9 @@ jobs:
         run: |
           ok() { python3 -c "from PIL import features; assert features.check('raqm') and features.check('fribidi')" 2> /dev/null; }
           for k in 1 2 3; do ok && break; sudo timeout -k 10 120 apt-get -o DPkg::Lock::Timeout=60 update -qq || true; sudo timeout -k 10 120 apt-get -o DPkg::Lock::Timeout=60 install -y -qq --no-install-recommends libfribidi0 || true; done; ok
+      - name: A browser (the drawn world of Creations)
+        if: matrix.x.e == 'creations'
+        run: cd social/noor-creations && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
       - name: The sky behind the window (Poly Haven, CC0)
         if: matrix.x.e == 'window'
         run: |
@@ -50,7 +55,7 @@ jobs:
           P
       - env: { OMP_NUM_THREADS: '1', OPENBLAS_NUM_THREADS: '1' }
         run: |
-          o=${{ matrix.x.e }}-${{ matrix.x.f }}.mp4; bash social/noor-${{ matrix.x.e }}/render.sh ${{ matrix.x.p }} $PWD/$o
+          o=${{ matrix.x.e }}-${{ matrix.x.f }}.mp4; if ${{ matrix.x.own }}; then bash social/noor-${{ matrix.x.e }}/render.sh ${{ matrix.x.p }} $PWD/$o; else bash social/noor-films/draw.sh ${{ matrix.x.e }} ${{ matrix.x.f }} $PWD/$o; fi
           ffmpeg -nostdin -hide_banner -i $o -f null - 2>&1 | grep -E 'Duration|Video:|frame=' | tail -3; [ $(stat -c %s $o) -gt 300000 ]
       - uses: actions/upload-artifact@v4
         with: { name: 'drawn-${{ matrix.x.e }}-${{ matrix.x.f }}', path: '${{ matrix.x.e }}-${{ matrix.x.f }}.mp4', compression-level: 0, retention-days: 7 }

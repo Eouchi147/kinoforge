@@ -1,8 +1,8 @@
 {
- "total": 24.21,
+ "total": 23.51,
  "seed": 28,
- "melt": 13.96,
- "end": 20.81,
+ "melt": 13.56,
+ "end": 20.11,
  "rows": [
   {
    "y": 505,
@@ -11,8 +11,8 @@
    "words": [
     [
      "اللَّهُمَّ",
-     4.77,
-     5.64
+     4.36,
+     5.23
     ]
    ]
   },
@@ -23,13 +23,13 @@
    "words": [
     [
      "افْتَحْ",
-     6.03,
-     6.91
+     5.63,
+     6.51
     ],
     [
      "لِي",
-     6.94,
-     7.31
+     6.54,
+     6.91
     ]
    ]
   },
@@ -40,13 +40,13 @@
    "words": [
     [
      "أَبْوَابَ",
-     7.46,
-     8.15
+     7.06,
+     7.74
     ],
     [
      "رَحْمَتِكَ",
-     8.18,
-     8.86
+     7.77,
+     8.46
     ]
    ]
   }
@@ -54,23 +54,23 @@
  "say": [
   [
    0.4,
-   4.47,
+   4.06,
    "At the door of a mosque,|say this.",
    "",
    1388,
    58
   ],
   [
-   9.26,
-   13.81,
+   8.86,
+   13.41,
    "O Allah, open for me|the doors of Your mercy.",
    "Sahih Muslim 713",
    1388,
    58
   ],
   [
-   14.86,
-   20.61,
+   14.46,
+   19.91,
    "And when you leave:|O Allah, I ask You for Your bounty.",
    "Sahih Muslim 713",
    1398,
@@ -79,28 +79,40 @@
  ],
  "voice": [
   {
+   "take": "dua-mosque-f00__d",
+   "start": 0,
+   "stop": 2.64,
+   "at": 0.45
+  },
+  {
    "take": "dua-mosque__weston",
    "start": 0,
    "stop": 0.87,
-   "at": 4.72,
+   "at": 4.31,
    "tempo": 0.88
   },
   {
    "take": "dua-mosque__weston",
    "start": 0.87,
    "stop": 1.79,
-   "at": 6.0,
+   "at": 5.6,
    "tempo": 0.88
   },
   {
    "take": "dua-mosque__weston",
    "start": 1.79,
    "stop": 2.88,
-   "at": 7.43,
+   "at": 7.03,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-mosque-f01__d",
+   "start": 0,
+   "stop": 4.32,
+   "at": 14.56
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

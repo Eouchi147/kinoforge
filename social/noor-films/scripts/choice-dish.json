@@ -1,0 +1,131 @@
+{
+"title": "Someone you love breaks the dish",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sunan an-Nasa'i 3955, graded sahih: he fits the two pieces together, gathers the food into them, says your mother got jealous, eat; they eat; a whole bowl goes back, the broken one stays in the house where it was broken",
+"Sahih al-Bukhari 5225 and 2481: the same story: one of his wives sent the food, the wife in whose house he was struck the servant's hand",
+"Qur'an 33:6: his wives are called mothers of the believers, so your mother is a title of honour"
+],
+"beats": [
+[
+[
+"There are guests in your house.",
+"في بيتك ضيوف."
+],
+[
+"A plate of food arrives, a present.",
+"ويصل طبق طعام، هدية من أحدهم."
+],
+[
+"Someone you love sees who sent it.",
+"ويرى من تحبّه ممّن هو."
+],
+[
+"One push, and it is on the floor.",
+"دفعة واحدة، فإذا هو على الأرض."
+]
+],
+[
+[
+"Now everyone is looking at you.",
+"والآن، الجميع ينظر إليك."
+],
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"This once happened in the house of the Prophet, peace be upon him.",
+"حدث مثل هذا يومًا في بيت النبي ﷺ."
+],
+[
+"One of his wives sent food. Another one broke the bowl.",
+"أرسلت إحدى زوجاته طعامًا، فكسرت أخرى القصعة."
+],
+[
+"He fitted the two pieces together, and put the food back.",
+"فضمّ الكسرتين إحداهما إلى الأخرى، وجمع فيهما الطعام."
+],
+[
+"Your mother got jealous, he told the people there. Eat.",
+"وقال لمن عنده: «غارت أمّكم، كلوا»."
+]
+],
+[
+[
+"Your mother.",
+"أمّكم."
+],
+[
+"Muslims call each of his wives that. It is an honour.",
+"هكذا يسمّي المسلمون كل زوجة من زوجاته، تكريمًا لها."
+],
+[
+"He used it for her right then.",
+"وبهذا اللقب ذكرها في تلك اللحظة."
+]
+],
+[
+[
+"Then he sent back a whole bowl from her house.",
+"ثم ردّ من بيتها قصعة سليمة."
+],
+[
+"A dish is easy to replace.",
+"فالصحن يسهل تعويضه."
+],
+[
+"What you say in that second is not.",
+"أما ما تقوله في تلك اللحظة، فلا."
+]
+]
+],
+"cover": "She broke it. He covered her.",
+"caption": [
+"Food on the floor. Guests at the table. Silence.",
+"Someone you love did it, on purpose. Now everyone is looking at you.",
+"What do you say in the first second?"
+],
+"tags": [
+"Islam",
+"Prophet",
+"Marriage",
+"Anger",
+"Family"
+],
+"page": "/marriage",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: deep red. A dinner plate full of food caught in the air, a hand's width above square kitchen tiles, the first crack already running through it."
+],
+[
+1,
+"pic Seen from standing height: the broken plate on the tiles, and around it a ring of trainers and slippers that all point at you. The page splits in two: above the plate the word SHOUT, below it the words COVER FOR HER. A ring counts three seconds."
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic Line by line the tiles turn into a floor of beaten earth, and the plate into a wooden bowl in two halves. The halves stand edge to edge on a mat, the crack drawn red between them, the food back inside. Nobody in the frame."
+],
+[
+3,
+"pic The red crack closes to a thin line. The ring of sandals has turned inwards, towards the food."
+],
+[
+4,
+"pic Two doorways on one small courtyard, morning. In front of one, a whole bowl. On the shelf behind the other, the broken one, its red line still showing."
+]
+]
+}

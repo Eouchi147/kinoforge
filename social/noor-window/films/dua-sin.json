@@ -1,8 +1,8 @@
 {
- "total": 25.63,
+ "total": 24.92,
  "seed": 35,
- "melt": 13.74,
- "end": 22.23,
+ "melt": 13.49,
+ "end": 21.52,
  "rows": [
   {
    "y": 498,
@@ -11,8 +11,8 @@
    "words": [
     [
      "اللَّهُمَّ",
-     3.54,
-     4.34
+     3.29,
+     4.09
     ]
    ]
   },
@@ -23,13 +23,13 @@
    "words": [
     [
      "أَنْتَ",
-     4.66,
-     5.14
+     4.41,
+     4.88
     ],
     [
      "رَبِّي",
-     5.17,
-     5.64
+     4.91,
+     5.39
     ]
    ]
   },
@@ -40,23 +40,23 @@
    "words": [
     [
      "لاَ",
-     5.93,
-     6.39
+     5.67,
+     6.13
     ],
     [
      "إِلَهَ",
-     6.42,
-     6.89
+     6.16,
+     6.64
     ],
     [
      "إِلاَّ",
-     6.92,
-     7.4
+     6.67,
+     7.14
     ],
     [
      "أَنْتَ",
-     7.43,
-     7.9
+     7.17,
+     7.65
     ]
    ]
   }
@@ -64,23 +64,23 @@
  "say": [
   [
    0.4,
-   3.24,
+   2.99,
    "When you did|something wrong.",
    "",
    1388,
    58
   ],
   [
-   8.3,
-   13.59,
+   8.05,
+   13.34,
    "O Allah, You are my Lord.|There is no god but You.",
    "Sahih al-Bukhari 6306",
    1388,
    58
   ],
   [
-   14.64,
-   22.03,
+   14.39,
+   21.32,
    "The Prophet ﷺ called|it the best way to ask forgiveness.|The rest is in the caption.",
    "Sahih al-Bukhari 6306",
    1338,
@@ -89,28 +89,40 @@
  ],
  "voice": [
   {
+   "take": "dua-sin-f00__d",
+   "start": 0,
+   "stop": 1.56,
+   "at": 0.45
+  },
+  {
    "take": "dua-sin__weston",
    "start": 0,
    "stop": 0.74,
-   "at": 3.49,
+   "at": 3.24,
    "tempo": 0.88
   },
   {
    "take": "dua-sin__weston",
    "start": 0.74,
    "stop": 1.18,
-   "at": 4.63,
+   "at": 4.38,
    "tempo": 0.88
   },
   {
    "take": "dua-sin__weston",
    "start": 1.18,
    "stop": 2.83,
-   "at": 5.76,
+   "at": 5.51,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-sin-f01__d",
+   "start": 0,
+   "stop": 6.28,
+   "at": 14.49
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

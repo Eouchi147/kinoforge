@@ -1,0 +1,129 @@
+{
+"title": "ما معنى الخشوع؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"لسان العرب، مادة خشع: إذا يبست الأرض ولم تمطر قيل: قد خشعت",
+"مقاييس اللغة لابن فارس، مادة خشع: أصل واحد يدل على التطامن",
+"القرآن 41:39: ترى الأرض خاشعة فإذا أنزلنا عليها الماء اهتزت وربت",
+"القرآن 57:16 و 57:17: ألم يأن للذين آمنوا أن تخشع قلوبهم، ثم الآية المتلوّة",
+"صحيح مسلم 3027: قول ابن مسعود: ما كان بين إسلامنا وبين أن عاتبنا الله بهذه الآية إلا أربع سنين",
+"تفسير ابن كثير 57:17: فيه إشارة إلى أنه تعالى يلين القلوب بعد قسوتها"
+],
+"beats": [
+[
+[
+"لِلْأَرْضِ خُشُوعٌ أَيْضًا.",
+"The ground has khushu too."
+],
+[
+"إِذَا يَبِسَتْ، وَلَمْ يَنْزِلْ عَلَيْهَا مَطَرٌ،",
+"When it dried up, and no rain fell on it,"
+],
+[
+"قَالَ الْعَرَبُ: خَشَعَتْ.",
+"the Arabs said: it is in khushu."
+],
+[
+"سَاكِنَةٌ، مُنْخَفِضَةٌ، لَا صَوْتَ لَهَا.",
+"Low, still, without a sound."
+]
+],
+[
+[
+"الْخُشُوعُ.",
+"Khushu."
+],
+[
+"نَبْحَثُ عَنْهُ فِي الصَّلَاةِ، فَلَا نَجِدُهُ.",
+"We look for it in our prayer, and do not find it."
+],
+[
+"الْجَسَدُ وَاقِفٌ، وَالْقَلْبُ فِي السُّوقِ.",
+"The body is standing. The heart is at the market."
+],
+[
+"فَنَقُولُ: مَاتَتْ قُلُوبُنَا.",
+"So we say: our hearts have died."
+]
+],
+[
+[
+"حَكَى ابْنُ مَسْعُودٍ، صَاحِبُ النَّبِيِّ ﷺ،",
+"Ibn Mas'ud, a companion of the Prophet, peace be upon him, told us"
+],
+[
+"أَنَّ اللهَ عَاتَبَهُمْ، بَعْدَ أَرْبَعِ سِنِينَ مِنْ إِسْلَامِهِمْ.",
+"that God reproached them, four years after they became Muslims."
+],
+[
+"سَأَلَهُمْ: أَمَا آنَ لِقُلُوبِكُمْ أَنْ تَخْشَعَ؟",
+"He asked: is it not time for your hearts to have khushu?"
+],
+[
+"ثُمَّ جَاءَتْ بَعْدَ الْعِتَابِ مُبَاشَرَةً آيَةٌ عَنِ الْأَرْضِ:",
+"And right after the reproach came a verse about the ground:"
+]
+],
+[
+[
+"لَمْ يَقُلْ لَهُمْ رَبُّهُمْ: فَاتَ الْأَوَانُ.",
+"Their Lord did not tell them: it is too late."
+],
+[
+"فَقِفْ سَاكِنًا فِي صَلَاتِكَ.",
+"So stand still in your prayer."
+],
+[
+"الَّذِي يُحْيِي الْأَرْضَ يَعْلَمُ الطَّرِيقَ إِلَى قَلْبِكَ.",
+"The One who brings the earth to life knows the way to your heart."
+]
+]
+],
+"cover": "Does your heart feel dead?",
+"caption": [
+"Your body stands in prayer. Your heart is at the market.",
+"The Arabs used the word khushu for something you can walk on, and the Qur'an uses it to give your heart hope.",
+"Where does your mind go when you pray?"
+],
+"tags": [
+"Khushu",
+"Prayer",
+"Salah",
+"Islam",
+"Arabic",
+"Heart"
+],
+"page": "/masjid",
+"notes": [
+[
+0,
+"pic The white paper itself cracks. Black lines run across it like dry earth, right up to the lens, and stop. Dust settles in the shade of one palm."
+],
+[
+1,
+"pic One crack bends and becomes the first letter of the word khushu. On the same line, an ink prayer rug; out of its corner a thin line runs away over the paper to a tiny crowded market."
+],
+[
+2,
+"pic Four plain strokes are counted on the paper, one for each year. Under them an open book, only its edges drawn, the pages white."
+],
+[
+3,
+"pic One drop of clear water lands on the cracked paper. The nearest crack closes, and one green blade, the only colour of the film, stands up out of the ink."
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "ٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ يُحْىِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا ۚ قَدْ بَيَّنَّا لَكُمُ ٱلْءَايَٰتِ لَعَلَّكُمْ تَعْقِلُونَ",
+"en": "Know that Allah gives life to the earth after its lifelessness. We have made clear to you the signs; perhaps you will understand.",
+"ref": "Qur'an 57:17"
+}
+]
+}

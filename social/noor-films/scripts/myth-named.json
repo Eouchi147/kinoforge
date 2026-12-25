@@ -1,0 +1,166 @@
+{
+"title": "Who is named most in the Qur'an?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Our own count in the full Arabic text (Tanzil text, through alquran.cloud), done twice: Moses 136, Abraham 69, Jesus 25, Muhammad 4 (3:144, 33:40, 47:2, 48:29) and Ahmad once (61:6)",
+"Qur'an 20:9: has the story of Moses reached you?",
+"Qur'an 11:120: We tell you the stories of the messengers to make your heart firm",
+"Sahih al-Bukhari 3150: God have mercy on Moses, he was hurt more than this, and he was patient"
+],
+"beats": [
+[
+[
+"The person named most often in the Qur'an",
+"أكثر إنسان يُذكر اسمه في القرآن"
+],
+[
+"is not Muhammad, peace be upon him.",
+"ليس محمدًا ﷺ."
+],
+[
+"Myth, or truth? You have three seconds.",
+"خرافة أم حقيقة؟ أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"We counted.",
+"قمنا بالعدّ."
+],
+[
+"God speaks to Muhammad on page after page.",
+"يخاطب الله محمدًا ﷺ في صفحة بعد صفحة."
+],
+[
+"But by name? Four times. And once, as Ahmad.",
+"لكن باسمه؟ أربع مرات، ومرة باسم أحمد."
+],
+[
+"Jesus: twenty five.",
+"عيسى: خمس وعشرون."
+],
+[
+"Abraham: sixty nine.",
+"إبراهيم: تسع وستون."
+]
+],
+[
+[
+"And one name, one hundred and thirty six times.",
+"واسم واحد، مئة وست وثلاثون مرة."
+],
+[
+"Moses.",
+"موسى."
+],
+[
+"So it is the truth.",
+"إذن هي حقيقة."
+]
+],
+[
+[
+"A baby in a basket. A king who said he was God.",
+"رضيع في صندوق على الماء، وملك قال إنه إله."
+],
+[
+"A sea with a road in it.",
+"وبحر فيه طريق."
+],
+[
+"Why tell it again and again?",
+"فلماذا تُحكى القصة مرة بعد مرة؟"
+],
+[
+"The Qur'an gives the reason: to make your heart strong.",
+"القرآن يذكر السبب: لنثبّت به فؤادك."
+]
+],
+[
+[
+"One day a man said of the Prophet: he was not fair.",
+"قال رجل يومًا عن قسمة قسمها النبي ﷺ: ما عُدل فيها."
+],
+[
+"Someone came and told him.",
+"فجاء من أخبره."
+],
+[
+"He said: God have mercy on Moses.",
+"فقال: رحم الله موسى،"
+],
+[
+"He was hurt more than this, and he stayed patient.",
+"قد أوذي بأكثر من هذا فصبر."
+]
+],
+[
+[
+"On the day someone hurts you,",
+"في اليوم الذي يؤذيك فيه أحد،"
+],
+[
+"open the Qur'an.",
+"افتح القرآن."
+],
+[
+"Moses is never far away.",
+"فموسى ليس بعيدًا."
+]
+]
+],
+"cover": "136 times, one name",
+"caption": [
+"Muhammad: four times. Jesus: twenty five.",
+"One name comes one hundred and thirty six times.",
+"Can you guess it before the film tells you?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Moses",
+"MythOrTruth",
+"Prophets"
+],
+"page": "/prophets",
+"notes": [
+[
+0,
+"pic A brass counting machine with three number wheels stands on the dark olive stage. Its handle turns, and the wheels begin to roll, faster and faster, and never show a name. The countdown ring lights around the wheels."
+],
+[
+1,
+"pic The machine stops and clicks up slowly. Four small brass balls drop into a bowl. Then twenty five into a second bowl. Then sixty nine into a third, almost full."
+],
+[
+2,
+"pic Brass balls pour into a fourth bowl until it runs over and they roll across the whole stage. They come to rest around a plain wooden staff. The stamp TRUTH lands."
+],
+[
+3,
+"pic Objects rise from the floor of the stage one after another: a small basket sealed with pitch, a heap of mud bricks, and a wall of dark water that stands open like a door."
+],
+[
+4,
+"pic A circle of footprints and camp fires at night after a hard day. A gust of wind goes across it and bends every flame. One flame straightens again."
+],
+[
+5,
+"pic The staff leans against a plain wall beside a modern front door, next to an umbrella and a school bag. The door is open a hand's width, and warm light from the hall lamp falls on the wood."
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "وَهَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+"en": "And has the story of Moses reached you? -",
+"ref": "Qur'an 20:9"
+}
+]
+}

@@ -1,0 +1,141 @@
+{
+"title": "Tell the truth and lose everything",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 4418: Ka'b ibn Malik tells it himself: he stayed behind, over eighty men gave excuses, he told the truth; the Prophet told people not to speak to him and two others who had told the truth; fifty nights without a word; the shout from the mountain; the best day since your mother bore you",
+"Qur'an 9:118 to 119: the three who were left behind are forgiven; be with those who are true",
+"Qur'an 9:95 to 96: about those who came with oaths and excuses"
+],
+"beats": [
+[
+[
+"They left on a long, hot, hard march.",
+"خرجوا في مسير طويل، في حرّ شديد."
+],
+[
+"You stayed home, with no reason.",
+"وبقيتَ أنت بلا عذر."
+]
+],
+[
+[
+"Now the Prophet, peace be upon him, is back.",
+"والآن عاد النبي ﷺ."
+],
+[
+"More than eighty men bring him excuses. He accepts them.",
+"يأتيه بضعة وثمانون رجلًا بأعذارهم، فيقبلها منهم."
+],
+[
+"Your turn. And you are good with words.",
+"والآن دورك، وأنت بارع في الكلام."
+],
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One man said: by God, I had no excuse.",
+"قال رجل: لا والله، ما كان لي من عذر."
+],
+[
+"This one told the truth, said the Prophet.",
+"فقال النبي ﷺ: أما هذا فقد صدق."
+],
+[
+"Wait, until God decides.",
+"فقم حتى يقضي الله فيك."
+]
+],
+[
+[
+"For fifty nights, his own city did not speak to him.",
+"خمسين ليلة، لا يكلّمه أهل مدينته."
+],
+[
+"Then, one dawn, a voice from a mountain:",
+"ثم، ذات فجر، صوت من فوق جبل:"
+],
+[
+"good news!",
+"أبشر!"
+],
+[
+"God had forgiven him.",
+"لقد تاب الله عليه."
+]
+],
+[
+[
+"The best day of your life, the Prophet told him,",
+"قال له النبي ﷺ: أبشر بخير يوم مرّ عليك"
+],
+[
+"since your mother gave birth to you.",
+"منذ ولدتك أمك."
+]
+],
+[
+[
+"The excuses worked for a day.",
+"نفعتهم أعذارهم يومًا."
+],
+[
+"His truth is still read in the Qur'an.",
+"وصدقه ما زال يُتلى في القرآن."
+]
+]
+],
+"cover": "Eighty excuses. One truth.",
+"caption": [
+"More than eighty men gave an excuse, and went home.",
+"He told the truth, and people stopped speaking to him for fifty days.",
+"What did the truth cost you?"
+],
+"tags": [
+"Islam",
+"Honesty",
+"Truth",
+"Repentance",
+"Prophet"
+],
+"page": "/companions",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: crimson. A long row of identical paper masks hangs on a wall, all smiling, each on its own nail. The last nail is empty."
+],
+[
+1,
+"pic From behind the row: eighty sandals walk in one line out of an open door, lighter than they came in. One pair still stands in front of the threshold."
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic The empty nail. The crimson thread from it falls straight to the floor and lies there. Small label: Ka'b ibn Malik."
+],
+[
+3,
+"pic A street from above. Fifty small strokes of ink appear on a wall, day after day. In every door along the street, the bolt is closed."
+],
+[
+4,
+"pic The bolts slide open one after another, crimson dawn on every door. The street fills with the prints of running feet."
+],
+[
+5,
+"pic The eighty paper masks are blank, washed white by rain. In front of them, one line of ink on an open page is still black."
+]
+]
+}

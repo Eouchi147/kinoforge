@@ -1,0 +1,127 @@
+{
+"title": "لماذا سُمّي رمضان؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"الصحاح للجوهري، مادة رمض: الرمض شدة وقع الشمس على الرمل؛ ولما نقلوا أسماء الشهور سمّوها بالأزمنة التي وقعت فيها، فوافق هذا الشهر أيام رمض الحر",
+"لسان العرب، مادة رمض: رمض الصائم إذا حرّ جوفه من شدة العطش؛ والمطر الرمضي ما كان في آخر القيظ وأول الخريف؛ والرمض: المطر يأتي فيجد الأرض حارة محترقة",
+"تفسير القرطبي 2:185: وقيل لأنه يرمض الذنوب، أي يحرقها بالأعمال الصالحة",
+"القرآن 2:185: شهر رمضان الذي أنزل فيه القرآن"
+],
+"beats": [
+[
+[
+"ضَعْ قَدَمَكَ حَافِيَةً عَلَى رَمْلِ الظَّهِيرَةِ.",
+"Put your bare foot on the sand at noon."
+],
+[
+"لِهَذَا الْحَرِّ اسْمٌ: الرَّمْضَاءُ.",
+"That heat has a name: ramda."
+],
+[
+"وَمِنْ جَذْرِهِ: رَمَضَانُ.",
+"And from the same root: Ramadan."
+]
+],
+[
+[
+"قِيلَ: سَمَّوُا الشُّهُورَ بِأَزْمِنَتِهَا،",
+"Some said: they named the months after their seasons,"
+],
+[
+"فَوَافَقَ هَذَا الشَّهْرُ أَيَّامَ الْحَرِّ.",
+"and this one fell in the days of heat."
+]
+],
+[
+[
+"وَقِيلَ: لِأَنَّ جَوْفَ الصَّائِمِ يَحْتَرِقُ مِنَ الْعَطَشِ.",
+"Some said: because the one who fasts burns inside with thirst."
+],
+[
+"وَقِيلَ: لِأَنَّهُ يُحْرِقُ الذُّنُوبَ بِالْعَمَلِ الصَّالِحِ.",
+"And some said: because its good deeds burn sins away."
+]
+],
+[
+[
+"لَكِنَّ مُعْجَمَنَا الْكَبِيرَ، لِسَانَ الْعَرَبِ، يَحْفَظُ مَعْنًى آخَرَ.",
+"But our great dictionary, Lisan al-Arab, keeps another meaning."
+],
+[
+"الرَّمَضُ: مَطَرٌ فِي آخِرِ الصَّيْفِ،",
+"Ramad: a rain at the end of summer,"
+],
+[
+"يَنْزِلُ وَالْأَرْضُ حَارَّةٌ مُحْتَرِقَةٌ.",
+"that comes down when the earth is hot and burnt."
+]
+],
+[
+[
+"تَدْخُلُ الشَّهْرَ بِقَلْبٍ جَفَّ مِنْ سَنَةٍ طَوِيلَةٍ.",
+"You enter the month with a heart dried out by a long year."
+],
+[
+"وَفِي هَذَا الشَّهْرِ نَزَلَ الْقُرْآنُ.",
+"And in this month, the Qur'an came down."
+]
+],
+[
+[
+"افْتَحْهُ، وَلَوْ صَفْحَةً وَاحِدَةً كُلَّ لَيْلَةٍ،",
+"Open it, even if it is one page a night,"
+],
+[
+"وَاتْرُكِ الْمَطَرَ يَنْزِلُ.",
+"and let the rain fall."
+]
+]
+],
+"cover": "Burning sand, then rain",
+"caption": [
+"Put your bare foot on the sand at noon. That burning has a name, and Ramadan grows from the same root.",
+"But an old dictionary keeps a second meaning for the same letters, and it is cool and wet.",
+"What do you remember of your first Ramadan?"
+],
+"tags": [
+"Ramadan",
+"Fasting",
+"Quran",
+"Islam",
+"Arabic",
+"Rain"
+],
+"page": "/ramadan",
+"notes": [
+[
+0,
+"pic A bare foot comes down on white paper and the ink under it hisses and smokes. It jumps up again. The print it leaves is black at the edges."
+],
+[
+1,
+"pic A ring of twelve small boxes, the months. The ring turns slowly, and the sun, a plain black circle, stops above one of them."
+],
+[
+2,
+"pic An empty clay cup, cracked by the sun. Then a sheet full of small crossed out strokes curls, browns, and burns from its corner until it is gone."
+],
+[
+3,
+"pic The burnt ground from above. A sound far away. The first heavy drop lands, and steam goes up from it."
+],
+[
+4,
+"pic Many drops now. Where each one lands, the black scorch marks wash away, until the whole paper is clean, wet and shining."
+],
+[
+5,
+"pic The bare foot returns, slowly, and comes to rest on the wet ground. It stays."
+]
+]
+}

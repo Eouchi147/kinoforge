@@ -1,0 +1,162 @@
+{
+"title": "Did Eve trick Adam?",
+"series": "Myth or Truth?",
+"layout": "myth",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 7:20 to 23: Satan whispers to both, both taste, both are asked, both say sorry with the same words",
+"Qur'an 20:117 to 122: he whispers to Adam, both eat, and God forgives him",
+"Qur'an 2:35 to 37: the same story again, and the words Adam received from his Lord",
+"Ibn Kathir on 2:37: ten early scholars say those words are the prayer of 7:23",
+"Sahih al-Bukhari 3399 mentions Eve and is explained in different ways; the film speaks only of what the Qur'an says"
+],
+"beats": [
+[
+[
+"She took the apple.",
+"هي التي أخذت التفاحة."
+],
+[
+"Then she talked him into it.",
+"ثم أقنعته بها."
+],
+[
+"Eve tricked Adam. Myth, or truth?",
+"حواء خدعت آدم. خرافة أم حقيقة؟"
+],
+[
+"You have three seconds.",
+"أمامك ثلاث ثوانٍ."
+]
+],
+[
+[
+"Open the Qur'an, and look for the apple.",
+"افتح القرآن، وابحث عن التفاحة."
+],
+[
+"There is none. It only says: a tree.",
+"لا تفاحة. يقول فقط: شجرة."
+],
+[
+"Now look for who did what.",
+"والآن ابحث عمّن فعل ماذا."
+]
+],
+[
+[
+"Who does Satan whisper to? Both of them.",
+"لمن وسوس الشيطان؟ لهما معًا."
+],
+[
+"Once, only one name is given. It is Adam.",
+"ومرة واحدة ذُكر اسم واحد، وهو آدم."
+],
+[
+"Who eats? Both.",
+"من أكل؟ كلاهما."
+],
+[
+"Who covers up with leaves? Both.",
+"من استتر بورق الشجر؟ كلاهما."
+]
+],
+[
+[
+"Then God asks them:",
+"ثم يسألهما الله:"
+],
+[
+"did I not forbid you that tree?",
+"ألم أنهكما عن تلكما الشجرة؟"
+],
+[
+"He could point at her. She could point at him.",
+"كان يمكنه أن يلومها، وكان يمكنها أن تلومه."
+],
+[
+"Nobody points. They answer with one voice.",
+"لم يلم أحدهما الآخر، بل أجابا بصوت واحد."
+]
+],
+[
+[
+"We did this. Forgive us.",
+"نحن فعلنا هذا، فاغفر لنا."
+],
+[
+"And God forgave.",
+"وغفر الله."
+],
+[
+"Eve tricked Adam? In the Qur'an, that is a myth.",
+"حواء خدعت آدم؟ في القرآن، هذه خرافة."
+]
+],
+[
+[
+"Many early scholars say God taught them those words Himself.",
+"يقول كثير من العلماء الأوائل إن الله هو الذي علّمهما هذه الكلمات."
+],
+[
+"Something broke in your house today? Start with: we.",
+"انكسر شيء في بيتكم اليوم؟ ابدأ بكلمة: نحن."
+]
+]
+],
+"flags": [
+"There is one hadith in Bukhari that says: were it not for Eve, no woman would betray her husband. Scholars explain it in different ways. The film speaks only about the Qur'an, and says so."
+],
+"cover": "Who ate first?",
+"caption": [
+"A woman, an apple, and a man who only listened to her.",
+"Now read it in the Qur'an. Count who does what.",
+"Who says sorry first in your house?"
+],
+"tags": [
+"Islam",
+"Quran",
+"MythOrTruth",
+"Women",
+"Family"
+],
+"page": "/prophets",
+"notes": [
+[
+0,
+"pic One red apple hangs from a thread above the dark olive stage. It turns, and on its far side there is a neat bite. The lamp swings, and its shadow looks like a question mark. The countdown ring lights around it."
+],
+[
+1,
+"pic The apple drops out of the light and rolls away. In its place stands a tree of plain dark wood, with no fruit that we could name. Two paper tags hang from one branch, side by side."
+],
+[
+2,
+"pic Two identical brass counters stand side by side under the tree. With each line both counters click forward together, always the same number."
+],
+[
+3,
+"pic The counters stop. The leaves of the tree fall and leave the branches bare. Two sets of footprints stand next to each other in soft earth, toes pointing the same way."
+],
+[
+4,
+"pic The two paper tags on the branch turn over. Both carry the same single word: WE. The stamp MYTH lands on the apple in the dark."
+],
+[
+5,
+"pic A kitchen table at night with a broken plate on it. Two chairs, both pulled out. A light goes on above the table."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ",
+"en": "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\"",
+"ref": "Qur'an 7:23"
+}
+]
+}

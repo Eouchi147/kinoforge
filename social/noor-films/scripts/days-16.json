@@ -1,0 +1,200 @@
+{
+"title": "The book with everything in it",
+"series": "The Last Days, part 17",
+"layout": "days",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 17:13 to 14: a book that each person finds wide open; read your book",
+"Qur'an 18:49: it leaves out nothing small and nothing great",
+"Tafsir at-Tabari (from Qatadah) and at-Tafsir al-Muyassar on 17:14: everyone will read it, even one who could not read in this life",
+"Qur'an 69:25: the one given it in the left hand: I wish I had not been given my book",
+"Sahih al-Bukhari 2441: God brings the believer close, covers him, shows him his sins, and forgives them",
+"Qur'an 69:19: the one given it in the right hand: here, read my book"
+],
+"beats": [
+[
+[
+"One day, you will read your whole life.",
+"يومًا ما، ستقرأ حياتك كلها."
+],
+[
+"The Qur'an says each person will be given a book,",
+"يقول القرآن إن لكل إنسان كتابًا،"
+],
+[
+"and will find it wide open.",
+"يلقاه منشورًا."
+]
+],
+[
+[
+"Nothing big is missing. Nothing small is missing.",
+"لا يغادر صغيرة ولا كبيرة إلا أحصاها."
+],
+[
+"The word you said and forgot.",
+"الكلمة التي قلتها ونسيتها."
+],
+[
+"The coin you gave when nobody was looking.",
+"والدرهم الذي أعطيته ولم يرك أحد."
+]
+],
+[
+[
+"And nobody will read it out for you.",
+"ولن يقرأه أحد نيابة عنك."
+],
+[
+"Even someone who never learned to read,",
+"حتى من لم يتعلّم القراءة في الدنيا،"
+],
+[
+"the old scholars said, will read that day.",
+"سيقرأ يومئذ، كما قال أهل التفسير."
+]
+],
+[
+[
+"Some will be given it in the left hand, and say:",
+"ومن الناس من يُؤتاه بشماله، فيقول:"
+],
+[
+"I wish I had never been given my book.",
+"يا ليتني لم أوت كتابيه."
+]
+],
+[
+[
+"But listen to what happens to a believer.",
+"أمّا المؤمن، فاسمع ما يحدث له."
+],
+[
+"God brings him close, the Prophet, peace be upon him, said,",
+"قال النبي ﷺ: إن الله يدني المؤمن،"
+],
+[
+"and covers him, so that nobody else can see.",
+"فيضع عليه كنفه ويستره،"
+],
+[
+"He asks: do you know this sin? And this one?",
+"فيقول: أتعرف ذنب كذا؟ أتعرف ذنب كذا؟"
+],
+[
+"Yes, Lord. Yes, Lord.",
+"فيقول: نعم، أي ربّ."
+],
+[
+"One after another, until he is sure he is lost.",
+"حتى إذا رأى في نفسه أنه هلك،"
+]
+],
+[
+[
+"And God says: I hid them for you in the world.",
+"قال: سترتها عليك في الدنيا،"
+],
+[
+"And today, I forgive them for you.",
+"وأنا أغفرها لك اليوم."
+]
+],
+[
+[
+"And the one who holds his book in his right hand",
+"ومن أوتي كتابه بيمينه"
+],
+[
+"calls out to everyone: here, read my book!",
+"ينادي: هاؤم اقرؤوا كتابيه!"
+]
+],
+[
+[
+"Today's page is still open.",
+"صفحة اليوم ما زالت مفتوحة."
+],
+[
+"Write one good line on it before you sleep.",
+"فاكتب فيها سطرًا طيّبًا قبل أن تنام."
+]
+],
+[
+[
+"Then come the scales.",
+"ثم تأتي الموازين."
+],
+[
+"They do not weigh what you think.",
+"وهي لا تزن ما تظنّه."
+]
+]
+],
+"cover": "You will read your whole life",
+"caption": [
+"Nothing big is missing. Nothing small is missing.",
+"Then a believer is asked about his sins, one after another.",
+"He is sure he is lost. And God tells him what He had hidden.",
+"What do you want to find on today's page?"
+],
+"tags": [
+"Islam",
+"Quran",
+"LastDay",
+"Forgiveness",
+"Hadith",
+"Hope"
+],
+"page": "/stories/ghaffar",
+"notes": [
+[
+0,
+"pic A closed book as big as a building lies on the white plain. The camera is a dot at the foot of its spine. Wind lifts the cover, the pages turn like slow waves, and it falls wide open, dust rolling out on both sides."
+],
+[
+1,
+"pic We walk along a line of ink as if it were a road. Pressed flat between the pages, like dried flowers: a coin, a cracked cup, a torn drawing, a key."
+],
+[
+2,
+"pic The ink of an unknown writing slowly becomes clear and sharp, letter by letter, as when a lens finds its focus."
+],
+[
+3,
+"pic A book lies open with its left page in deep shadow. A corner of the page curls, as if it wanted to close itself, and cannot."
+],
+[
+4,
+"pic The sound of the crowd fades away until there is none. One open book, so close that its two pages fill the frame. The pages turn one at a time."
+],
+[
+5,
+"pic The dark lines on the page grow pale, line after line, like wet stone drying in the sun, until the paper is clean."
+],
+[
+6,
+"pic The sound of the crowd comes back. The clean book lies on the open plain and is lifted high above the ground by a wind that turns its pages to us."
+],
+[
+7,
+"pic A kitchen table tonight, a cheap notebook open at today's date, the page half empty, a pen beside it."
+],
+[
+8,
+"pic The pen rolls, tips over the edge of the table, and lands in a brass pan that sinks a little under it."
+]
+],
+"verses": [
+{
+"after": 2,
+"ar": "ٱقْرَأْ كِتَٰبَكَ كَفَىٰ بِنَفْسِكَ ٱلْيَوْمَ عَلَيْكَ حَسِيبًۭا",
+"en": "[It will be said], \"Read your record. Sufficient is yourself against you this Day as accountant.\"",
+"ref": "Qur'an 17:14"
+}
+]
+}

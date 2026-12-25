@@ -1,8 +1,8 @@
 {
- "total": 27.69,
+ "total": 27.28,
  "seed": 30,
- "melt": 18.67,
- "end": 24.29,
+ "melt": 18.27,
+ "end": 23.88,
  "rows": [
   {
    "y": 431,
@@ -11,13 +11,13 @@
    "words": [
     [
      "ذَهَبَ",
-     4.77,
-     5.45
+     4.36,
+     5.05
     ],
     [
      "الظَّمَأُ",
-     5.48,
-     6.17
+     5.08,
+     5.76
     ]
    ]
   },
@@ -28,13 +28,13 @@
    "words": [
     [
      "وَابْتَلَّتِ",
-     6.4,
-     7.2
+     5.99,
+     6.79
     ],
     [
      "الْعُرُوقُ",
-     7.23,
-     8.02
+     6.82,
+     7.61
     ]
    ]
   },
@@ -45,13 +45,13 @@
    "words": [
     [
      "وَثَبَتَ",
-     8.27,
-     8.85
+     7.86,
+     8.44
     ],
     [
      "الأَجْرُ",
-     8.88,
-     9.56
+     8.47,
+     9.16
     ]
    ]
   },
@@ -62,18 +62,18 @@
    "words": [
     [
      "إِنْ",
-     9.86,
-     10.23
+     9.45,
+     9.82
     ],
     [
      "شَاءَ",
-     10.26,
-     10.73
+     9.85,
+     10.33
     ],
     [
      "اللَّهُ",
-     10.76,
-     11.34
+     10.36,
+     10.94
     ]
    ]
   }
@@ -81,23 +81,23 @@
  "say": [
   [
    0.4,
-   4.47,
+   4.06,
    "The first sip|after a day of fasting.",
    "",
    1388,
    58
   ],
   [
-   11.74,
-   18.52,
+   11.34,
+   18.12,
    "The thirst is gone, the veins|are wet, and the reward|is sure, if God wills.",
    "Sunan Abi Dawud 2357",
    1323,
    56
   ],
   [
-   19.57,
-   24.09,
+   19.17,
+   23.68,
    "The Prophet ﷺ said it|when he broke his fast.",
    "Sunan Abi Dawud 2357",
    1388,
@@ -106,35 +106,47 @@
  ],
  "voice": [
   {
+   "take": "dua-iftar-f00__d",
+   "start": 0,
+   "stop": 2.74,
+   "at": 0.45
+  },
+  {
    "take": "dua-iftar__weston",
    "start": 0,
    "stop": 0.95,
-   "at": 4.72,
+   "at": 4.31,
    "tempo": 0.88
   },
   {
    "take": "dua-iftar__weston",
    "start": 0.95,
    "stop": 2.13,
-   "at": 6.29,
+   "at": 5.88,
    "tempo": 0.88
   },
   {
    "take": "dua-iftar__weston",
    "start": 2.13,
    "stop": 2.95,
-   "at": 8.14,
+   "at": 7.73,
    "tempo": 0.88
   },
   {
    "take": "dua-iftar__weston",
    "start": 2.95,
    "stop": 3.78,
-   "at": 9.68,
+   "at": 9.28,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-iftar-f01__d",
+   "start": 0,
+   "stop": 4.01,
+   "at": 19.27
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

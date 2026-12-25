@@ -1,0 +1,136 @@
+{
+"title": "You find a lost bag of gold",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 2426: Ubayy ibn Ka'b finds a hundred gold coins; make it known for a year; keep the number, the bag and the string in mind; if the owner comes, give it back, if not, use it",
+"Sahih Muslim 1723: if someone comes and tells you its number, its bag and its string, give it to him; the narrators differ between one year and three"
+],
+"beats": [
+[
+[
+"There is a bag on the road.",
+"على الطريق صُرّة."
+],
+[
+"You pick it up. It is heavy.",
+"تلتقطها، فإذا هي ثقيلة."
+],
+[
+"One hundred gold coins. No name.",
+"فيها مئة دينار من ذهب، ولا اسم عليها."
+]
+],
+[
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One man asked the Prophet, peace be upon him.",
+"سأل رجل النبي ﷺ."
+],
+[
+"He told him: ask people about it for a year.",
+"فقال له: عرِّفها حولًا."
+],
+[
+"So he did, for a whole year. Some say three.",
+"فظلّ يعرّفها حولًا كاملًا، وقيل ثلاثة أحوال."
+],
+[
+"Nobody came.",
+"فلم يجد من يعرفها."
+]
+],
+[
+[
+"Then the Prophet told him:",
+"ثم قال له النبي ﷺ:"
+],
+[
+"remember the number, the bag, and the string.",
+"احفظ عددها ووعاءها ووكاءها."
+],
+[
+"If the owner comes, give it back. If not, use it.",
+"فإن جاء صاحبها فأعطها إيّاه، وإلا فاستمتع بها."
+]
+],
+[
+[
+"Why the string?",
+"ولماذا الوكاء، ذلك الخيط الذي تُربط به؟"
+],
+[
+"Because anyone can say: that gold is mine.",
+"لأن أي أحد يستطيع أن يقول: هذا الذهب لي."
+],
+[
+"Only the owner can tell you about the string.",
+"أما الخيط، فلا يعرفه إلا صاحبه."
+]
+],
+[
+[
+"Fourteen hundred years ago, a piece of string was a password.",
+"قبل أربعة عشر قرنًا، كان خيط صغير كلمةَ سرّ."
+],
+[
+"And somebody is still looking for what you found.",
+"وما زال أحدهم يبحث عمّا وجدتَه أنت."
+]
+]
+],
+"cover": "The string was the password",
+"caption": [
+"A hundred gold coins on the road. No name.",
+"A man really found them. The answer he got still works for a lost phone.",
+"What is the best thing you ever gave back?"
+],
+"tags": [
+"Islam",
+"Honesty",
+"Prophet",
+"Gold",
+"Stories"
+],
+"page": "/good-life",
+"notes": [
+[
+0,
+"pic Ink comic, black on paper, one spot colour: gold. Seen from above, a small leather bag lies in the dust of an empty road, its mouth tied with a string. One coin has rolled out and is the only gold on the page."
+],
+[
+1,
+"pic The bag alone, very large, in the middle of the page. Two empty roads leave the frame, one left, one right. A ring counts three seconds."
+],
+[
+2,
+"pause 3"
+],
+[
+2,
+"pic A row of twelve small moons, drawn thin to full. Under each moon the same closed door, the same market corner, and nobody. The gold bag waits in the last frame. Small label: Ubayy ibn Ka'b."
+],
+[
+3,
+"pic Close on the string: one plain knot. Beside it, inked marks counting to one hundred, and the outline of the bag, like a note somebody made to remember it by."
+],
+[
+4,
+"pic Three unnamed hands reach in from three sides of the page towards the bag. The string turns gold, and two of the hands draw back."
+],
+[
+5,
+"pic The string is laid out in one line across the page. It becomes the cracked edge of a lost phone, lying on a bench at night with its screen lit."
+]
+]
+}

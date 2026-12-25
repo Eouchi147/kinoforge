@@ -1,0 +1,141 @@
+{
+"title": "He owes you money, and he is hiding",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih Muslim 3006: Abu al-Yasar comes for his money; the boy says his father heard the voice and hid; the man's reason; three oaths; the paper wiped out by hand; whoever gives time to one in hardship, or lets the debt go, God will shade him in His shade",
+"Jami at-Tirmidhi 1306, sahih: on a day when there is no shade but His",
+"Qur'an 2:280: if he is in hardship, give him time until it is easier, and to let it go as charity is better for you"
+],
+"beats": [
+[
+[
+"He owes you money. You knock on his door.",
+"لك عليه مال، فتطرق بابه."
+],
+[
+"They say: he is not here.",
+"يقولون: ليس هنا."
+],
+[
+"Then his young son comes out, and tells you:",
+"ثم يخرج ابن له، ويقول لك:"
+],
+[
+"he heard your voice, and he hid.",
+"سمع صوتك فاختبأ."
+]
+],
+[
+[
+"You call him out. He tells you:",
+"تناديه فيخرج، ويقول لك:"
+],
+[
+"I was afraid I would lie to you.",
+"خشيتُ والله أن أحدّثك فأكذبك."
+],
+[
+"I cannot pay.",
+"وكنتُ والله معسرًا."
+]
+],
+[
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One man asked three times: do you swear?",
+"استحلفه رجل بالله ثلاث مرات،"
+],
+[
+"Three times, he swore.",
+"فحلف ثلاثًا."
+],
+[
+"Then the man wiped out the debt by hand.",
+"فمحا الرجل الدَّين بيده."
+],
+[
+"If you ever can, pay. If not, you are free.",
+"وقال: إن وجدتَ قضاءً فاقضني، وإلا فأنت في حِلّ."
+]
+],
+[
+[
+"He had heard the Prophet, peace be upon him, say:",
+"فقد سمع النبي ﷺ يقول:"
+],
+[
+"give a poor man time, or let the debt go,",
+"من أنظر معسرًا أو وضع عنه،"
+],
+[
+"and God will shade you in His shade.",
+"أظلّه الله في ظلّه."
+]
+],
+[
+[
+"He wiped away one line of ink,",
+"محا سطرًا واحدًا من الحبر،"
+],
+[
+"for a place in that shade.",
+"رجاء مكان في ذلك الظلّ."
+]
+]
+],
+"cover": "The boy told the truth",
+"caption": [
+"He knocked for his money. The family said: he is not here.",
+"Then his son came out, and told him everything.",
+"Have you ever let a debt go?"
+],
+"tags": [
+"Islam",
+"Debt",
+"Money",
+"Mercy",
+"Stories"
+],
+"page": "/good-life",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: indigo. A dark room, and a low bed whose hanging blanket is still swinging. In front of it, two sandals, kicked off in a hurry, one upside down. A strip of light from the door that somebody has just knocked on."
+],
+[
+1,
+"pic The door is open. The two sandals now stand on the step, side by side, their straps mended with string. On a hook behind them hangs a money bag, flat and empty."
+],
+[
+2,
+"pic The paper with the debt fills the page: rows of indigo ink, one number at the end. A ring counts three seconds."
+],
+[
+3,
+"pause 3"
+],
+[
+3,
+"pic A wet smear crosses the paper, and the indigo number runs into a cloud. The paper is blank and drying. Small label: Abu al-Yasar."
+],
+[
+4,
+"pic The cloud of indigo spreads over the page and becomes the shade of one wide tree on burning white ground."
+],
+[
+5,
+"pic From far above: the white plain, and that one patch of shade, with room in it."
+]
+]
+}

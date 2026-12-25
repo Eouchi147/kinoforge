@@ -1,0 +1,148 @@
+{
+"title": "Give away the one thing you love most",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sahih al-Bukhari 1461: Abu Talha, rich in palm trees, his garden Bayruha facing the mosque, the good water the Prophet drank there; he gives it away; that is wealth that profits; give it to your relatives; he divides it among his relatives and cousins",
+"Qur'an 3:92: you will not reach goodness until you give from what you love"
+],
+"beats": [
+[
+[
+"You are rich in palm trees.",
+"عندك نخل كثير."
+],
+[
+"But there is one garden you love more than the rest.",
+"لكن بستانًا واحدًا هو أحبّها إليك."
+],
+[
+"Its water is sweet.",
+"ماؤه طيّب."
+],
+[
+"The Prophet, peace be upon him, comes there to drink.",
+"والنبي ﷺ يدخله ويشرب منه."
+]
+],
+[
+[
+"Then a new verse comes down.",
+"ثم تنزل آية جديدة."
+]
+],
+[
+[
+"You will not reach goodness,",
+"«لن تنالوا البرّ"
+],
+[
+"until you give from what you love.",
+"حتى تنفقوا مما تحبّون»."
+],
+[
+"And you know at once which garden that is.",
+"وأنت تعرف في الحال أيّ بستان هو."
+],
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"One man stood up, and gave that one. For God.",
+"قام رجل فتصدّق بذلك البستان نفسه، لله."
+],
+[
+"Well done, said the Prophet. That is wealth that profits.",
+"فقال النبي ﷺ: «بخ، ذلك مال رابح»."
+]
+],
+[
+[
+"Then he told him who should have it.",
+"ثم دلّه على من يأخذه."
+],
+[
+"His own relatives.",
+"أقاربه."
+],
+[
+"He gave his garden to God,",
+"أعطى الرجل بستانه لله،"
+],
+[
+"and his cousins got the trees.",
+"فصار النخل لبني عمّه."
+]
+],
+[
+[
+"You thought of something too, just now.",
+"وأنت أيضًا، خطر ببالك شيء الآن."
+],
+[
+"What was it?",
+"فما هو؟"
+]
+]
+],
+"cover": "His best garden, gone",
+"caption": [
+"He was rich in palm trees. He loved one garden most.",
+"Then one verse came down, and he knew which one it meant.",
+"What came to your mind just now?"
+],
+"tags": [
+"Islam",
+"Charity",
+"Quran",
+"Generosity",
+"Stories"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: green. From above, a walled palm garden, the only green thing on a page of dust. In the middle, a small round well with one clay cup on its edge."
+],
+[
+1,
+"pic The page empties. The verse is written across the dust where the garden stood, and the garden's green runs into its letters."
+],
+[
+2,
+"pic The green garden again, seen through its open gate. The key is in the lock. A ring counts three seconds."
+],
+[
+3,
+"pause 3"
+],
+[
+3,
+"pic The key lies alone on a mat, the mark of the lock still in the dust on it. The gate behind it stands wide open. Small label: Abu Talha."
+],
+[
+4,
+"pic From above, thin ink lines divide the garden like slices of bread. From every slice a path runs to another small house in the same street."
+],
+[
+5,
+"pic The page is white. One green drop falls, and begins to draw the outline of something, but stops before we can tell what it is."
+]
+],
+"verses": [
+{
+"after": 1,
+"ar": "لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ ۚ وَمَا تُنفِقُوا۟ مِن شَىْءٍۢ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌۭ",
+"en": "Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love. And whatever you spend - indeed, Allah is Knowing of it.",
+"ref": "Qur'an 3:92"
+}
+]
+}

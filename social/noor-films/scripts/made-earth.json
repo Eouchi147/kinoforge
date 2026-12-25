@@ -1,0 +1,168 @@
+{
+"title": "He measured the earth from a hill",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Al-Biruni, Tahdid Nihayat al-Amakin (finished 1025), in his own words: \"here is another way to know the size of the earth, with no need to walk in the deserts\"; \"I happened to be staying in the fort of Nandana\"; a drop of 34 minutes of angle; a hill of about 652 cubits",
+"The same book: the scientists of the caliph al-Mamun walked the desert of Sinjar in two groups and measured the road, to check the number in the Greek books",
+"Encyclopaedia Britannica, \"Eratosthenes\": the Greek scholar who measured the earth by shadows, in the 3rd century before our era",
+"ThatsMaths, Peter Lynch (University College Dublin), on al-Biruni and the size of the earth (2021): the famous accuracy, within one part in a hundred, is \"highly dubious\", because he made no allowance for the bending of light in the air (the film says so)"
+],
+"beats": [
+[
+[
+"One man measured the whole earth.",
+"رجل واحد قاس الأرض كلها."
+],
+[
+"He did it from the top of a hill.",
+"وفعل ذلك من فوق جبل."
+]
+],
+[
+[
+"The Greeks had done it long before, with shadows.",
+"سبقه اليونان بزمن طويل، فقاسوها بالظلال."
+],
+[
+"Then, in Iraq, two teams of scientists walked through a desert,",
+"ثم سار فريقان من العلماء في صحراء العراق،"
+],
+[
+"measuring the road, there and back.",
+"يقيسان الطريق ذهابًا وإيابًا."
+],
+[
+"He wrote: here is another way.",
+"فكتب: وهاهنا طريق آخر،"
+],
+[
+"No need to cross a desert.",
+"غير مُحوِج إلى المسير في البراري."
+]
+],
+[
+[
+"Climb a mountain beside flat land.",
+"اصعد جبلًا يشرف على أرض مستوية."
+],
+[
+"Now find the line where the earth meets the sky.",
+"ثم ابحث عن الخط الذي تلتقي فيه الأرض بالسماء."
+],
+[
+"It is a little lower than you expect.",
+"إنه أخفض قليلًا مما تتوقّع."
+]
+],
+[
+[
+"Because the earth is round, and it bends away from you.",
+"لأن الأرض كرة، وهي تنحني بعيدًا عنك."
+]
+],
+[
+[
+"He measured that drop with his brass ring.",
+"فقاس هذا الانخفاض بحلقته النحاسية."
+],
+[
+"It was tiny. About as wide as the full moon.",
+"كان صغيرًا، بعرض البدر تقريبًا."
+],
+[
+"Then he measured the height of the hill.",
+"ثم قاس ارتفاع الجبل."
+],
+[
+"Two numbers. The rest was mathematics.",
+"رقمان فقط، والباقي حساب."
+]
+],
+[
+[
+"People often say his answer was almost perfect.",
+"كثيرًا ما يقال إن جوابه كان شبه مطابق."
+],
+[
+"We cannot be so sure. The air bends light a little.",
+"لا نستطيع الجزم، فالهواء يحني الضوء قليلًا."
+],
+[
+"But the idea was beautiful, and it was right.",
+"لكن الفكرة كانت جميلة، وكانت صحيحة."
+]
+],
+[
+[
+"And he had not gone there for this.",
+"ولم يذهب إلى هناك من أجل هذا."
+],
+[
+"It was a fort, in what is now Pakistan, a thousand years ago.",
+"كانت قلعة، في باكستان اليوم، قبل ألف عام."
+],
+[
+"He wrote: I happened to be staying there.",
+"كتب: ولمّا اتّفق لي المقام بها،"
+],
+[
+"I looked out from the mountain, and thought:",
+"وأشرفتُ من الجبل المطلّ عليها،"
+],
+[
+"let me try it here.",
+"بدا لي أن أمتحن هذا الطريق."
+]
+]
+],
+"cover": "The whole earth, from one hill",
+"caption": [
+"The Greeks did it with shadows. Two teams did it on foot.",
+"He climbed a hill, and needed two numbers.",
+"Where is the highest place you have ever stood?"
+],
+"tags": [
+"Islam",
+"Science",
+"Earth",
+"History",
+"Mathematics"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic A heavy brass ring with a turning ruler hangs over the craftsman's bench. We look through its two tiny holes, and there is a whole plain in there, and the line where the earth meets the sky."
+],
+[
+1,
+"pic On the bench, a stick throws a thin shadow on sand. Beside it, two rows of tiny arrows are planted, one going up, one going down, with a rope between them."
+],
+[
+2,
+"pic The sand rises into one steep hill beside a perfectly flat plain. The brass ring is pulled up it on a string and hangs still from a hook at the top."
+],
+[
+3,
+"pic The flat plain bends at its edges, further and further, until the hill stands on a whole ball no bigger than an orange."
+],
+[
+4,
+"pic Night. Through the brass ring we see the full moon low beside the horizon; the gap and the moon are almost the same size."
+],
+[
+5,
+"pic The fort by the hill appears, one small window lit. A thread of sunlight from the horizon to the brass ring curves a little on its way."
+],
+[
+6,
+"pic The brass ring swings slowly to a stop. Through its holes, the sun sets exactly behind the line of the earth."
+]
+]
+}

@@ -1,8 +1,8 @@
 {
- "total": 21.4,
+ "total": 21.74,
  "seed": 20,
- "melt": 12.78,
- "end": 18.0,
+ "melt": 12.52,
+ "end": 18.34,
  "rows": [
   {
    "y": 464,
@@ -11,23 +11,23 @@
    "words": [
     [
      "لاَ",
-     3.54,
-     4.12
+     3.29,
+     3.86
     ],
     [
      "إِلَهَ",
-     4.15,
-     4.64
+     3.89,
+     4.38
     ],
     [
      "إِلاَّ",
-     4.67,
-     5.14
+     4.41,
+     4.89
     ],
     [
      "اللَّهُ",
-     5.17,
-     5.75
+     4.92,
+     5.5
     ]
    ]
   },
@@ -38,8 +38,8 @@
    "words": [
     [
      "الْعَظِيمُ",
-     5.95,
-     6.74
+     5.69,
+     6.48
     ]
    ]
   },
@@ -50,8 +50,8 @@
    "words": [
     [
      "الْحَلِيمُ",
-     6.89,
-     7.68
+     6.63,
+     7.42
     ]
    ]
   }
@@ -59,23 +59,23 @@
  "say": [
   [
    0.4,
-   3.24,
+   2.99,
    "When it is|too much.",
    "",
    1388,
    58
   ],
   [
-   8.08,
-   12.63,
+   7.82,
+   12.37,
    "There is no god but God,|the Great, the Patient.",
    "Sahih al-Bukhari 6346",
    1388,
    58
   ],
   [
-   13.68,
-   17.8,
+   13.42,
+   18.14,
    "The Prophet ﷺ said it|in his hardest moments.",
    "Sahih al-Bukhari 6346",
    1388,
@@ -84,28 +84,40 @@
  ],
  "voice": [
   {
+   "take": "dua-hard-f00__d",
+   "start": 0,
+   "stop": 1.66,
+   "at": 0.45
+  },
+  {
    "take": "dua-hard__weston",
    "start": 0,
    "stop": 1.52,
-   "at": 3.49,
+   "at": 3.24,
    "tempo": 0.88
   },
   {
    "take": "dua-hard__weston",
    "start": 1.52,
    "stop": 2.05,
-   "at": 5.87,
+   "at": 5.62,
    "tempo": 0.88
   },
   {
    "take": "dua-hard__weston",
    "start": 2.05,
    "stop": 2.71,
-   "at": 6.86,
+   "at": 6.6,
    "tempo": 0.88
+  },
+  {
+   "take": "dua-hard-f01__d",
+   "start": 0,
+   "stop": 4.22,
+   "at": 13.52
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

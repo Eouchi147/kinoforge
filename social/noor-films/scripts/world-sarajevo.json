@@ -1,0 +1,124 @@
+{
+"title": "The clock that says twelve at sunset",
+"series": "Small World",
+"layout": "world",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"National Geographic, on the clock tower of Sarajevo: the only public lunar clock, as far as anyone knows; the hands must stand at twelve at sunset; its keeper, the muvekit Mensur Zlatar, since 1967; seventy six steps, twice a week; his grandfather did it before",
+"Noor library, entry sarajevo-gazi-husrev-beg-waqf: the mosque of 1531 beside it"
+],
+"beats": [
+[
+[
+"This clock is wrong. On purpose.",
+"هذه الساعة مخطئة، عن قصد."
+],
+[
+"Every evening, when the sun goes down, it says twelve.",
+"كل مساء، حين تغرب الشمس، تشير إلى الثانية عشرة."
+]
+],
+[
+[
+"Sarajevo, in Bosnia.",
+"سراييفو، في البوسنة."
+],
+[
+"The tower stands beside the old mosque.",
+"يقف البرج بجانب المسجد القديم."
+],
+[
+"It told the whole market when to pray.",
+"وكان يخبر السوق كلها بمواقيت الصلاة."
+]
+],
+[
+[
+"But the sunset moves a little every day.",
+"لكن الغروب يتحرّك قليلًا كل يوم."
+],
+[
+"So the clock has to be moved too.",
+"فلا بدّ أن تُحرَّك الساعة أيضًا."
+]
+],
+[
+[
+"For fifty years, one man climbed its seventy six steps,",
+"على مدى خمسين عامًا، صعد رجل واحد درجاته الستّ والسبعين،"
+],
+[
+"twice a week, to set it by hand.",
+"مرّتين في الأسبوع، ليضبطها بيده."
+],
+[
+"His grandfather had done it before him.",
+"وكان جدّه يفعل ذلك من قبله."
+]
+],
+[
+[
+"Why twelve at sunset?",
+"ولماذا الثانية عشرة عند الغروب؟"
+],
+[
+"Because in the old count, a new day starts then.",
+"لأن اليوم الجديد، في الحساب القديم، يبدأ عندها."
+]
+],
+[
+[
+"We say the day is over when it gets dark.",
+"نحن نقول: انتهى اليوم حين يحلّ الظلام."
+],
+[
+"This clock says: now it begins.",
+"وهذه الساعة تقول: الآن بدأ."
+]
+]
+],
+"cover": "This clock is wrong on purpose",
+"caption": [
+"It is evening. Your phone says 8:31. This tower says twelve.",
+"The tower has a good reason.",
+"What time does your day really begin?"
+],
+"tags": [
+"Islam",
+"Bosnia",
+"Sarajevo",
+"Time",
+"Prayer"
+],
+"page": "/places",
+"notes": [
+[
+0,
+"pic A thin stone tower over small red roofs, seen from above. Its four faces are lit. The sun, a lamp on the edge of the table, goes down behind the hills, and at that second the long hand reaches twelve."
+],
+[
+1,
+"pic The camera pulls back: a small city lying along a river in a valley, one large dome beside the tower, tiny shops with their shutters open."
+],
+[
+2,
+"pic Time runs: the lamp sets a little further along the hills each evening, and the hand misses twelve by one minute, two, three."
+],
+[
+3,
+"pic The tower is cut open like a doll's house: a steep wooden stair, turn after turn, and one lantern climbing it. At the top, the great wheels, and a key."
+],
+[
+4,
+"pic Night over the red roofs. The four faces of the clock are the brightest thing on the table. In the windows below, one table after another is laid."
+],
+[
+5,
+"pic The lantern comes down the stairs and out of the door. Above it the hand moves away from twelve, to the first minute."
+]
+]
+}

@@ -1,0 +1,145 @@
+{
+"title": "He says your brother's name",
+"series": "What Would You Do?",
+"layout": "choice",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 12:10 and 12:15 to 18: throw him to the bottom of the well; the wolf they told their father about",
+"Qur'an 12:88 to 89: hardship has touched us and our family; give us full measure, and be charitable to us; do you know what you did to Joseph",
+"Qur'an 12:90 to 93: I am Joseph; God has preferred you over us, and we were wrong; no blame on you today; bring me your whole family"
+],
+"beats": [
+[
+[
+"You and your brothers threw a boy into a well.",
+"ألقيتَ أنت وإخوتك صبيًّا في بئر."
+],
+[
+"He was your own brother.",
+"كان أخاكم."
+],
+[
+"You told your father: a wolf ate him.",
+"وقلتم لأبيكم: أكله الذئب."
+]
+],
+[
+[
+"Years later, your family is hungry.",
+"وبعد سنين، مسّ أهلَكم الضرُّ."
+],
+[
+"You beg the man who guards the grain: help us.",
+"فتقولون لصاحب الخزائن: تصدّق علينا."
+],
+[
+"And he asks: do you know what you did to Joseph?",
+"فيسألكم: هل علمتم ما فعلتم بيوسف؟"
+]
+],
+[
+[
+"What would you do?",
+"ماذا كنت ستفعل؟"
+]
+],
+[
+[
+"Is it you? Are you Joseph? they asked.",
+"قالوا: «أئنك لأنت يوسف؟»"
+],
+[
+"I am Joseph.",
+"قال: «أنا يوسف»."
+],
+[
+"God chose you over us, they said. We were wrong.",
+"قالوا: «تالله لقد آثرك الله علينا وإن كنا لخاطئين»."
+]
+],
+[
+[
+"All the grain was in his hands. So was the answer.",
+"كانت الخزائن كلها بيده، وكان الجواب بيده."
+],
+[
+"No blame on you today. May God forgive you.",
+"لا لوم عليكم اليوم، يغفر الله لكم."
+]
+],
+[
+[
+"Then he said: bring me your family. All of them.",
+"ثم قال: «وأتوني بأهلكم أجمعين»."
+],
+[
+"They had asked for a measure of grain.",
+"كانوا قد طلبوا كيلًا من الطعام،"
+],
+[
+"They found their brother.",
+"فوجدوا أخاهم."
+]
+]
+],
+"flags": [
+"You stand here where Joseph's brothers stood, never where Joseph stood. A few early scholars thought these brothers became prophets later in life; Ibn Kathir says there is no proof of it."
+],
+"cover": "He knows what you did",
+"caption": [
+"You threw your own brother into a well.",
+"Years later you are hungry, and you beg a stranger for grain.",
+"Then the stranger says your brother's name.",
+"Who are you still hiding from?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Joseph",
+"Forgiveness",
+"Family"
+],
+"page": "/prophets",
+"notes": [
+[
+0,
+"pic Ink comic, one spot colour: wheat gold. Seen through your own eyes: the black mouth of a well among dry stones, a cut end of rope on its edge, and beside it a boy's shirt with a dark stain."
+],
+[
+1,
+"pic The round black well becomes the round mouth of a granary seen from above, full to the edge with gold wheat. Outside it, in the dust, a few empty sacks with patched corners: yours."
+],
+[
+2,
+"pic The page splits in two: above, the open gate and the road, with the word RUN. Below, your empty sack on the bare floor, with the word STAY. A ring counts three seconds."
+],
+[
+3,
+"pause 3"
+],
+[
+3,
+"pic The empty sacks fall to the floor one after another, as if every hand had opened. Small label: the brothers of Joseph."
+],
+[
+4,
+"pic The page goes white. The verse is written slowly in black. Under its last word, gold grain begins to run."
+],
+[
+5,
+"pic Full sacks on a line of donkeys leaving through the city gate. In the last saddle there is no sack, only a folded shirt."
+]
+],
+"verses": [
+{
+"after": 4,
+"ar": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+"en": "He said, \"No blame will there be upon you today. Allah will forgive you; and He is the most merciful of the merciful.\"",
+"ref": "Qur'an 12:92"
+}
+]
+}

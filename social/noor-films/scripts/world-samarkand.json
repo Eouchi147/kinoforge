@@ -1,0 +1,120 @@
+{
+"title": "The king who counted stars",
+"series": "Small World",
+"layout": "world",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Biographical Encyclopedia of Astronomers, Ulugh Beg (McGill University): grandson of Timur; the observatory of 1420 on a rocky hill, a round building of three storeys; the arc of 40 metres radius on its north to south line; more than 1,000 stars; killed in 1449 by order of his son Abd al-Latif; the underground part found by Vyatkin in 1908",
+"Ibn Taghribirdi, al-Manhal al-Safi, written in the same years: his son goes to war with him and takes the throne; the father asks leave to go on the pilgrimage and gets it; he is killed one or two days along the road",
+"MacTutor History of Mathematics, University of St Andrews, Ulugh Beg: a year of 365 days, 5 hours, 49 minutes and 15 seconds (the true value is about half a minute shorter)",
+"Noor library, entry ulugh-beg-catalogue-1437: 1,018 stars, the arc found again in 1908"
+],
+"beats": [
+[
+[
+"A king cut this into a hill, to catch the sun.",
+"شقّ ملك هذا القوس في التلّة، ليصطاد به الشمس."
+]
+],
+[
+[
+"Six hundred years ago, he ruled Samarkand.",
+"قبل ستة قرون، كان يحكم سمرقند."
+],
+[
+"His grandfather had conquered city after city.",
+"كان جدّه يفتح مدينة بعد مدينة."
+],
+[
+"He had a different question.",
+"أما هو، فكان يشغله سؤال آخر:"
+],
+[
+"How long, exactly, is a year?",
+"كم طول السنة بالضبط؟"
+]
+],
+[
+[
+"So he built a curve of stone, higher than a house,",
+"فبنى قوسًا من الحجر، أعلى من بيت،"
+],
+[
+"with its foot sunk deep in the rock.",
+"وغرس قدمه عميقًا في الصخر."
+],
+[
+"His team listed more than a thousand stars,",
+"وأحصى فريقه أكثر من ألف نجم،"
+],
+[
+"and got the year right, to less than a minute.",
+"وقاسوا السنة، فلم يخطئوا فيها دقيقة كاملة."
+]
+],
+[
+[
+"Then his own son went to war with him, and won.",
+"ثم خرج عليه ابنه، فحاربه وغلبه."
+],
+[
+"The father asked for one thing: to go to Makkah.",
+"فاستأذنه الأب في الحجّ إلى مكة، فأذن له."
+],
+[
+"On the road, his son had him killed.",
+"وفي الطريق، أمر الابن بقتله."
+]
+],
+[
+[
+"In 1908 a man dug into this hill, and found the curve.",
+"وفي عام 1908، حفر رجل في هذه التلّة، فوجد القوس."
+],
+[
+"It was still lined up with the sun at noon.",
+"وكان ما يزال على خطّ الشمس عند الظهيرة."
+]
+]
+],
+"cover": "A king and one missing minute",
+"caption": [
+"His grandfather took cities. He took measurements.",
+"He got the year right to the minute. He did not see his own son coming.",
+"What do you want people to find of you?"
+],
+"tags": [
+"Islam",
+"Samarkand",
+"Astronomy",
+"Stars",
+"History"
+],
+"page": "/places",
+"notes": [
+[
+0,
+"pic A dry hill on a table, sliced open. A long curve of pale marble runs down inside it, like a slide for a giant. One thin ray falls through a hole above, and lands on a number cut into the stone."
+],
+[
+1,
+"pic The camera pulls back over Samarkand: a square with one great college of blue tile, tiny camels with lanterns crossing in front of it."
+],
+[
+2,
+"pic Night falls on the model. On the roof of a round building of three storeys, dots with small lamps move left and right, and above them pinholes of light appear in the black, one by one, each with a number."
+],
+[
+3,
+"pic The same square at dusk. Two rows of tiny lanterns stand facing each other on the plain outside the gate. The wind blows one row out. Then a road at night, and one small tent with a lamp in it. The lamp goes out."
+],
+[
+4,
+"pic Grass, goats, a hill like any other. A spade the size of a pin goes in, and under it, marble. Then the hole above is opened again, and at noon the thin ray comes down and lands on the numbers."
+]
+]
+}

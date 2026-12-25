@@ -1,0 +1,135 @@
+{
+"title": "ما معنى الذكر؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"لسان العرب، مادة ذكر: استذكر الرجل: ربط في إصبعه خيطًا ليذكر به حاجته؛ والذكر نقيض النسيان",
+"المفردات للراغب، مادة ذكر: الذكر ذكران: ذكر بالقلب، وذكر باللسان",
+"القرآن 13:28: الآية المتلوّة",
+"صحيح البخاري 7405: وأنا معه إذا ذكرني، فإن ذكرني في نفسه ذكرته في نفسي"
+],
+"beats": [
+[
+[
+"خَيْطٌ مَرْبُوطٌ حَوْلَ إِصْبَعٍ.",
+"A thread, tied around a finger."
+],
+[
+"كَانَ الْعَرَبِيُّ يَرْبِطُهُ كَيْ لَا يَنْسَى حَاجَتَهُ.",
+"The Arabs tied it so as not to forget something they had to do."
+],
+[
+"وَكَانُوا يَقُولُونَ: اسْتَذْكَرَ الرَّجُلُ.",
+"And they said: istadhkara, he is helping himself remember."
+]
+],
+[
+[
+"مِنْ هَذَا الْجَذْرِ: الذِّكْرُ، ضِدُّ النِّسْيَانِ.",
+"From that root comes dhikr, the opposite of forgetting."
+]
+],
+[
+[
+"وَهُوَ ذِكْرَانِ: ذِكْرٌ بِاللِّسَانِ، وَذِكْرٌ بِالْقَلْبِ.",
+"And there are two kinds: with the tongue, and with the heart."
+],
+[
+"اللِّسَانُ هُوَ الْخَيْطُ.",
+"The tongue is the thread."
+],
+[
+"وَالْقَلْبُ هُوَ الَّذِي يَتَذَكَّرُ.",
+"The heart is the one that remembers."
+]
+],
+[
+[
+"نَرْكُضُ طُولَ النَّهَارِ، وَنَنْسَى، فَيَضِيقُ الصَّدْرُ.",
+"We run all day, and we forget, and the chest grows tight."
+],
+[
+"وَالْقُرْآنُ يَقُولُ لَنَا أَيْنَ تَهْدَأُ الْقُلُوبُ:",
+"And the Qur'an tells us where hearts come to rest:"
+]
+],
+[
+[
+"وَفِي الْحَدِيثِ الْقُدُسِيِّ، يَقُولُ اللهُ عَنْ عَبْدِهِ:",
+"In a saying of the Prophet, peace be upon him, God says of His servant:"
+],
+[
+"أَنَا مَعَهُ إِذَا ذَكَرَنِي،",
+"I am with him when he remembers Me."
+],
+[
+"فَإِنْ ذَكَرَنِي فِي نَفْسِهِ، ذَكَرْتُهُ فِي نَفْسِي.",
+"If he remembers Me within himself, I remember him within Myself."
+]
+],
+[
+[
+"تَهْمِسُ بِاسْمِهِ وَحْدَكَ فِي اللَّيْلِ،",
+"You whisper His name, alone, in the night,"
+],
+[
+"وَأَنْتَ عِنْدَهُ مَذْكُورٌ.",
+"and with Him, you are remembered."
+]
+]
+],
+"cover": "A thread on your finger",
+"caption": [
+"Before phones, people tied a thread around a finger so they would not forget.",
+"The same root gives us one of the most loved words in Islam, and it ends with a surprise: you are not the only one who remembers.",
+"What helps you remember God?"
+],
+"tags": [
+"Dhikr",
+"Remembrance",
+"Islam",
+"Arabic",
+"Quran",
+"Peace"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic One finger drawn in ink, very large. A single black thread winds around it once, twice, and pulls into a knot."
+],
+[
+1,
+"pic The loose end of the thread runs over the paper and writes the word by itself, without a hand."
+],
+[
+2,
+"pic The thread passes through small ink beads that click past quickly, then it slows, leaves the beads behind, and ends inside a small closed box shaped like a chest."
+],
+[
+3,
+"pic Hurried strokes everywhere: keys, a bus, a clock, a bill, until the paper is almost black. Then the palm shade passes, and behind it the paper is white again and quiet."
+],
+[
+4,
+"pic The knot on the finger once more. The loose end of the thread is drawn straight across the white page, and lies perfectly still."
+],
+[
+5,
+"pic A dark window at night, one line of light under its shutter. The thread lies loose on the sill."
+]
+],
+"verses": [
+{
+"after": 3,
+"ar": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+"en": "Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.\"",
+"ref": "Qur'an 13:28"
+}
+]
+}

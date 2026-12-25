@@ -1,0 +1,137 @@
+{
+"title": "ما الفرق بين الصوم والصيام؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"مقاييس اللغة لابن فارس، مادة صوم: أصل يدل على إمساك وركود في مكان؛ والصوم ركود الريح",
+"لسان العرب، مادة صوم: صام يصوم صومًا وصيامًا؛ وصامت الريح: ركدت؛ وصام الفرس: قام على غير اعتلاف؛ وصامت الشمس: استوت",
+"القرآن 19:24 إلى 19:26: الرطب والماء، ونذر مريم، وهو الموضع الوحيد لكلمة صوم في القرآن",
+"القرآن 2:183: كتب عليكم الصيام",
+"تفسير الطبري 19:26: صومًا، أي صمتًا، عن أنس بن مالك وابن عباس",
+"صحيح البخاري 1903: من لم يدع قول الزور والعمل به"
+],
+"beats": [
+[
+[
+"سَكَنَتِ الرِّيحُ فَجْأَةً.",
+"All at once, the wind stops."
+],
+[
+"لَا وَرَقَةَ تَتَحَرَّكُ.",
+"Not a leaf is moving."
+],
+[
+"كَانَ الْعَرَبُ يَقُولُونَ: صَامَتِ الرِّيحُ.",
+"The Arabs used to say: the wind is fasting."
+]
+],
+[
+[
+"وَالْفَرَسُ الْوَاقِفُ بِلَا عَلَفٍ: صَائِمٌ.",
+"A horse that stands and does not eat: fasting."
+],
+[
+"وَالشَّمْسُ إِذَا وَقَفَتْ فِي وَسَطِ السَّمَاءِ: صَامَتْ.",
+"The sun, when it stands at the top of the sky: fasting."
+],
+[
+"فَالْأَصْلُ: أَنْ تُمْسِكَ، وَأَنْ تَسْكُنَ.",
+"So the root means: to hold back, and to be still."
+]
+],
+[
+[
+"الصَّوْمُ وَالصِّيَامُ فِي اللُّغَةِ أَخَوَانِ.",
+"In the language, sawm and siyam are brothers."
+],
+[
+"لَكِنَّ الْقُرْآنَ قَالَ عَنْ رَمَضَانَ: الصِّيَامُ.",
+"But for Ramadan the Qur'an says: siyam."
+],
+[
+"وَقَالَ: صَوْمًا، مَرَّةً وَاحِدَةً، فِي قِصَّةِ مَرْيَمَ.",
+"And it says sawm only once, in the story of Mary."
+]
+],
+[
+[
+"كَانَ أَمَامَهَا رُطَبٌ وَمَاءٌ، تَأْكُلُ وَتَشْرَبُ.",
+"She had fresh dates and water before her, to eat and to drink."
+],
+[
+"فَعَنْ أَيِّ شَيْءٍ صَامَتْ؟",
+"So what was she fasting from?"
+],
+[
+"عَنِ الْكَلَامِ.",
+"From speaking."
+]
+],
+[
+[
+"قَالَ النَّبِيُّ ﷺ: مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ",
+"The Prophet, peace be upon him, said: whoever does not give up false words"
+],
+[
+"وَالْعَمَلَ بِهِ، فَلَيْسَ لِلهِ حَاجَةٌ",
+"and acting on them, God has no need"
+],
+[
+"فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ.",
+"for him to give up his food and his drink."
+]
+],
+[
+[
+"حِينَ يَجُوعُ بَطْنُكَ، دَعْ لِسَانَكَ يَسْكُنْ مَعَهُ.",
+"When your stomach goes hungry, let your tongue be still with it."
+]
+]
+],
+"cover": "The wind is fasting",
+"caption": [
+"The wind stops. Not a leaf moves. The Arabs had a verb for that: the wind is fasting.",
+"The Qur'an uses this form of the word only once, for a woman who was allowed to eat and drink.",
+"What was she fasting from? What should you?"
+],
+"tags": [
+"Fasting",
+"Ramadan",
+"Mary",
+"Quran",
+"Islam",
+"Arabic"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic The palm shade tosses hard across the white paper. Then it stops, in the middle of a movement, and does not move again for three full seconds."
+],
+[
+1,
+"pic An ink horse stands without a twitch beside an untouched heap of hay. Above it a black disc climbs the page and halts at the very top."
+],
+[
+2,
+"pic The two words, sawm and siyam, are written side by side from the same first letter. One fills with thirty small moons. The other stays empty and white."
+],
+[
+3,
+"pic The trunk of a palm, ripe dates on the ground, a thin stream beside them. No one is seen. The water makes the only sound."
+],
+[
+4,
+"pic A set table under a cloth, and beside it a phone with a message half typed. The pen goes back over the message, word by word, and makes it white again."
+],
+[
+5,
+"pic The still shade of the palm. One leaf, only one, begins to move again."
+]
+]
+}

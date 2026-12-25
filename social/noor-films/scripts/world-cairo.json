@@ -1,0 +1,130 @@
+{
+"title": "Choose a pillar, sit down",
+"series": "Small World",
+"layout": "world",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Al-Maqrizi, al-Khitat, on al-Azhar in the year 818 (1415): 750 poor men live in the mosque, Persians, people of Zeila in the Horn of Africa, Egyptian villagers, North Africans, each group with its own corner; the people of the city bring them bread and sweets",
+"Jonathan Berkey, The Transmission of Knowledge in Medieval Cairo (Princeton, 1992): the certificate came from the teacher, not from the school",
+"Aramco World 1973, Al-Azhar, a millennial: teachers with their backs to a pillar, students on the carpet at their feet; tens of thousands of students from many nations today",
+"Noor library, entry al-azhar-founded-970: the building begun in 970, circles on the floor, the teacher against a pillar"
+],
+"beats": [
+[
+[
+"At this school, you did not choose a classroom.",
+"في هذه المدرسة، لم تكن تختار صفًّا."
+],
+[
+"You chose a pillar.",
+"كنت تختار عمودًا."
+]
+],
+[
+[
+"The teacher sat with his back to it. You sat on the floor.",
+"يجلس الشيخ وظهره إليه، وتجلس أنت على الأرض."
+],
+[
+"At the next pillar: another teacher, another book.",
+"وعند العمود التالي شيخ آخر وكتاب آخر."
+]
+],
+[
+[
+"It is a mosque in Cairo, more than a thousand years old.",
+"إنه الجامع الأزهر في القاهرة، وعمره أكثر من ألف عام."
+],
+[
+"Once, 750 poor students lived in it,",
+"سكنه يومًا سبعمئة وخمسون من الفقراء،"
+],
+[
+"from Persia, from North Africa, from the Horn of Africa.",
+"من فارس والمغرب والقرن الأفريقي."
+],
+[
+"The city brought them bread and sweets.",
+"وكان الناس يحملون إليهم الخبز والحلوى."
+]
+],
+[
+[
+"When you really knew the book,",
+"وحين تتقن الكتاب حقًّا،"
+],
+[
+"you got a paper that said: now you may teach it.",
+"تأخذ ورقة تقول: أجزتك أن تعلّمه."
+],
+[
+"It did not carry the name of the school.",
+"ولم يكن عليها اسم المدرسة،"
+],
+[
+"It carried the name of your teacher.",
+"بل اسم شيخك."
+]
+],
+[
+[
+"And he had a teacher too.",
+"وكان له هو أيضًا شيخ."
+]
+],
+[
+[
+"Think of one thing you know well.",
+"فكّر في شيء واحد تتقنه."
+],
+[
+"Somebody sat down, and gave it to you.",
+"هناك من جلس إليك، وأعطاك إيّاه."
+]
+]
+],
+"cover": "This was the whole school",
+"caption": [
+"One of the oldest schools on earth had no desks and no bell.",
+"Its certificate did not carry the name of the school.",
+"Whose name would be on yours?"
+],
+"tags": [
+"Islam",
+"Cairo",
+"Azhar",
+"Learning",
+"School"
+],
+"page": "/places",
+"notes": [
+[
+0,
+"pic A forest of stone pillars under a lifted roof, seen from above. At the foot of every pillar one lamp, and around every lamp a ring of tiny pairs of shoes."
+],
+[
+1,
+"pic The camera slides between the pillars at the height of a cat. Against one of them, a worn cushion and an open book on a wooden stand. In front of it, half a circle of small inkpots."
+],
+[
+2,
+"pic The camera rises through the roof: a white courtyard full of rolled up mats, a thin stone tower, and around it the thousand lamps of a huge city, with a river like a strip of foil. A label: al-Azhar. At the gate, baskets of bread come in."
+],
+[
+3,
+"pic One sheet of paper on the floor beside a pillar. A reed pen writes the last word, and stops over an empty line at the bottom."
+],
+[
+4,
+"pic The paper lies in a row with others, older and older, browner and browner, one name under another, until the row disappears between the pillars."
+],
+[
+5,
+"pic Today, the same floor: a carpet, daylight, a ring of tiny shoes around one pillar, some of them trainers."
+]
+]
+}

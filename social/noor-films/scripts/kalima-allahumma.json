@@ -1,0 +1,143 @@
+{
+"title": "لماذا نقول اللهمّ؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"صحيح البخاري 2731: صلح الحديبية: أما الرحمن فوالله ما أدري ما هو، ولكن اكتب باسمك اللهم كما كنت تكتب؛ فقال النبي ﷺ: اكتب باسمك اللهم",
+"تفسير القرطبي 3:26: الخليل وسيبويه والبصريون: الميم المشددة بدل من حرف النداء؛ وقال الكوفيون: أصلها يا الله أمّنا بخير؛ وقول النضر بن شميل",
+"التفسير الوسيط 3:26: هذا التعويض من خصائص الاسم الجليل",
+"القرآن 3:26",
+"القرآن 10:10: دعاء أهل الجنة"
+],
+"beats": [
+[
+[
+"وَرَقَةُ صُلْحٍ، وَخِلَافٌ عَلَى أَوَّلِ سَطْرٍ.",
+"A peace treaty, and a quarrel over the very first line."
+]
+],
+[
+[
+"أَرَادَ النَّبِيُّ ﷺ أَنْ يُكْتَبَ فِيهِ اسْمُ الرَّحْمَنِ.",
+"The Prophet, peace be upon him, wanted God's name, the Merciful, written there."
+],
+[
+"قَالَ سُهَيْلٌ، مَبْعُوثُ قُرَيْشٍ:",
+"Suhayl, the envoy of the Meccans, said:"
+],
+[
+"أَمَّا الرَّحْمَنُ، فَوَاللهِ مَا أَدْرِي مَا هُوَ.",
+"the Merciful? By God, I do not know what that is."
+],
+[
+"اكْتُبْ: بِاسْمِكَ اللَّهُمَّ، كَمَا كُنْتَ تَكْتُبُ.",
+"Write: in Your name, Allahumma, as you used to write."
+]
+],
+[
+[
+"فَقَالَ النَّبِيُّ ﷺ: اكْتُبْ: بِاسْمِكَ اللَّهُمَّ.",
+"And the Prophet said: write: in Your name, Allahumma."
+],
+[
+"كَلِمَةٌ يَعْرِفُهَا الْفَرِيقَانِ.",
+"A word both sides knew."
+]
+],
+[
+[
+"مَعْنَاهَا: يَا اللهُ.",
+"It means: O God."
+],
+[
+"قَالَ الْخَلِيلُ وَسِيبَوَيْهِ: ذَهَبَتْ يَا مِنْ أَوَّلِهَا،",
+"Khalil and Sibawayh said: the \"O\" went from the start,"
+],
+[
+"وَجَاءَتِ الْمِيمُ فِي آخِرِهَا بَدَلًا مِنْهَا.",
+"and the \"m\" came at the end in its place."
+],
+[
+"وَلَا تُقَالُ لِأَحَدٍ سِوَاهُ.",
+"And it is said to no one else but Him."
+]
+],
+[
+[
+"قَالَ النَّضْرُ بْنُ شُمَيْلٍ: مَنْ قَالَ اللَّهُمَّ،",
+"Al-Nadr, a scholar of the language, said: whoever says Allahumma"
+],
+[
+"فَقَدْ دَعَا اللهَ بِجَمِيعِ أَسْمَائِهِ.",
+"has called God by all of His names."
+],
+[
+"حَتَّى أَهْلُ الْجَنَّةِ يَقُولُونَهَا.",
+"Even the people of Paradise say it."
+]
+],
+[
+[
+"ضَاعَتْ مِنْكَ الْكَلِمَاتُ؟",
+"You have lost the words?"
+],
+[
+"قُلْ: اللَّهُمَّ. وَابْدَأْ مِنْ هُنَاكَ.",
+"Say: Allahumma. And start from there."
+]
+]
+],
+"cover": "The word both sides knew",
+"caption": [
+"A peace treaty almost broke on its first line.",
+"One word saved that line, and you may have said it all your life.",
+"What do you say when you have no words?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Dua",
+"Prayer"
+],
+"page": "/words",
+"notes": [
+[
+0,
+"pic A blank sheet for a treaty between two dark shores of ink. A wet pen hangs above the first line and does not come down. One drop trembles on its tip."
+],
+[
+1,
+"pic The pen comes down and stops just above the paper. From the other shore a second pen is laid flat across the empty line, like a bar across a door."
+],
+[
+2,
+"pic Both pens touch the paper at the same moment, and one word is written from both sides: اللهم."
+],
+[
+3,
+"pic Two letters, يا, let go of the front of the word, float over it, and land at its end as a round letter م, like a closed ring."
+],
+[
+4,
+"pic Hundreds of small lines run from every edge of the page into the round letter م, as streams run into one lake."
+],
+[
+5,
+"pic Night. A prayer mat, a lamp, an empty sheet. The word is written alone in the first line, and the rest of the page waits."
+]
+],
+"verses": [
+{
+"after": 4,
+"ar": "دَعْوَىٰهُمْ فِيهَا سُبْحَٰنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمْ فِيهَا سَلَٰمٌۭ ۚ وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+"en": "Their call therein will be, \"Exalted are You, O Allah,\" and their greeting therein will be, \"Peace.\" And the last of their call will be, \"Praise to Allah, Lord of the worlds!\"",
+"ref": "Qur'an 10:10"
+}
+]
+}

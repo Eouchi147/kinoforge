@@ -1,0 +1,138 @@
+{
+"title": "ما معنى آية؟",
+"series": "كلمة",
+"layout": "kalima",
+"size": [
+1080,
+1920
+],
+"lang": "ar",
+"sources": [
+"صحيح البخاري 1060: انكسفت الشمس يوم مات إبراهيم، فقال الناس: انكسفت لموت إبراهيم، فقال ﷺ: إن الشمس والقمر آيتان من آيات الله، لا ينكسفان لموت أحد ولا لحياته",
+"القرآن 41:53",
+"لسان العرب وتاج العروس، مادة أيا: الآية العلامة؛ والآية من القرآن كأنها العلامة التي يُفضى منها إلى غيرها، كأعلام الطريق المنصوبة للهداية",
+"الصحاح، مادة أيا: قول آخر في آية القرآن: أنها جماعة حروف، من قولهم: خرج القوم بآيتهم، أي بجماعتهم"
+],
+"beats": [
+[
+[
+"فِي يَوْمٍ حَزِينٍ، مَاتَ طِفْلٌ صَغِيرٌ، اسْمُهُ إِبْرَاهِيمُ.",
+"On a sad day, a little boy named Ibrahim died."
+],
+[
+"وَكَانَ أَبُوهُ رَسُولَ اللهِ ﷺ.",
+"His father was the Messenger of God, peace be upon him."
+],
+[
+"وَفِي ذَلِكَ الْيَوْمِ، انْكَسَفَتِ الشَّمْسُ.",
+"And on that day, the sun went dark."
+]
+],
+[
+[
+"قَالَ النَّاسُ: انْكَسَفَتْ لِمَوْتِ إِبْرَاهِيمَ.",
+"People said: it is because Ibrahim died."
+]
+],
+[
+[
+"لَكِنَّ أَبَاهُ ﷺ قَالَ:",
+"But his father said:"
+],
+[
+"إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللهِ،",
+"the sun and the moon are two signs of God."
+],
+[
+"لَا يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ وَلَا لِحَيَاتِهِ.",
+"They go dark for no one's death, and for no one's life."
+]
+],
+[
+[
+"فَالْآيَةُ فِي الْعَرَبِيَّةِ: الْعَلَامَةُ.",
+"In Arabic, an aya is a sign."
+],
+[
+"كَأَعْلَامِ الطَّرِيقِ فِي الصَّحْرَاءِ:",
+"Like the stone markers on a desert road:"
+],
+[
+"كُلَّمَا مَضَى عَلَمٌ، بَدَا لَكَ عَلَمٌ.",
+"each time you pass one, another comes into view."
+]
+],
+[
+[
+"وَكُلُّ آيَةٍ فِي الْقُرْآنِ عَلَامَةٌ أَيْضًا.",
+"And every verse of the Qur'an is an aya too."
+],
+[
+"كِتَابَانِ مِنَ الْعَلَامَاتِ:",
+"Two books of signs:"
+],
+[
+"وَاحِدٌ تَقْرَؤُهُ، وَوَاحِدٌ تَعِيشُ فِيهِ.",
+"one you read, and one you live in."
+]
+],
+[
+[
+"وَأَقْرَبُ آيَةٍ إِلَيْكَ",
+"And the nearest sign to you"
+],
+[
+"تَنْبِضُ الْآنَ فِي صَدْرِكَ.",
+"is beating in your chest, right now."
+]
+]
+],
+"cover": "The day the sun went dark",
+"caption": [
+"A little boy died, and the sun went dark. People were sure they knew why.",
+"His father corrected them.",
+"Which sign did you walk past today?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Arabic",
+"Eclipse",
+"Signs"
+],
+"page": "/quran",
+"notes": [
+[
+0,
+"pic A bright circle of bare paper in the middle of the page. A disc of black ink slides over it until only a thin ring is left."
+],
+[
+1,
+"pic Under the ring, the roofs of a small town. One small window after another opens, and lines of whispers run from roof to roof."
+],
+[
+2,
+"pic The whispers stop. Sun and moon stand side by side as two plain circles, and a pen line joins them to one word: آية."
+],
+[
+3,
+"pic The long stroke of the letter alif becomes a pile of stones in a flat desert. We pass it. Far ahead a second pile rises over the edge of the land, small as a grain, then grows."
+],
+[
+4,
+"pic A small book opens on the paper. Its lines run out over the margin and become a coast, birds and stars."
+],
+[
+5,
+"pic The stars go out one by one. One small ink point is left. It beats, twice, like a heart."
+]
+],
+"verses": [
+{
+"after": 4,
+"ar": "سَنُرِيهِمْ ءَايَٰتِنَا فِى ٱلْءَافَاقِ وَفِىٓ أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ ٱلْحَقُّ ۗ أَوَلَمْ يَكْفِ بِرَبِّكَ أَنَّهُۥ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدٌ",
+"en": "We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth. But is it not sufficient concerning your Lord that He is, over all things, a Witness?",
+"ref": "Qur'an 41:53"
+}
+]
+}

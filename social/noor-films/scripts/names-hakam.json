@@ -1,0 +1,167 @@
+{
+"title": "Al-Hakam, the Judge",
+"series": "The Names",
+"layout": "names",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Sunan Abi Dawud 4955 (sound): God is the Judge, and judgement belongs to Him",
+"Sahih al-Bukhari 2458 and 7169: he hears a quarrel at his door: I am only a human being; it is a piece of fire",
+"Qur'an 95:8: is not God the most just of judges",
+"Qur'an 6:114: shall I look for a judge other than God"
+],
+"beats": [
+[
+[
+"You won in court today.",
+"ربحت القضية اليوم."
+],
+[
+"And you know that you lied.",
+"وأنت تعلم أنك كذبت."
+],
+[
+"There is a Name for that moment too.",
+"ولتلك اللحظة أيضًا اسم."
+],
+[
+"the Judge, to whom every case returns",
+"الْحَكَمُ",
+"say"
+]
+],
+[
+[
+"One day the Prophet, peace be upon him, heard shouting at his door.",
+"سمع النبي ﷺ يومًا خصومة عند بابه."
+],
+[
+"People were fighting over who was right.",
+"كانوا يختصمون: لمن الحقّ؟"
+],
+[
+"He came out and said: I am only a human being.",
+"فخرج إليهم وقال: إنما أنا بشر."
+],
+[
+"Maybe one of you speaks better than the other,",
+"فلعلّ بعضكم أن يكون أبلغ من بعض،"
+],
+[
+"and I believe him, and I rule for him.",
+"فأحسب أنه صدق، فأقضي له بذلك."
+]
+],
+[
+[
+"But if I give him what belongs to someone else,",
+"فمن قضيت له بحقّ مسلم،"
+],
+[
+"it is only a piece of fire.",
+"فإنما هي قطعة من النار."
+],
+[
+"Let him take it, or let him leave it.",
+"فليأخذها أو فليتركها."
+]
+],
+[
+[
+"Even a paper from him",
+"حتى حكم منه هو"
+],
+[
+"could not turn a lie into the truth.",
+"لا يجعل الكذب حقًّا."
+]
+],
+[
+[
+"Now look down the corridor.",
+"والآن انظر إلى آخر الممرّ."
+],
+[
+"There is the woman who told the truth, and lost.",
+"هناك المرأة التي قالت الحقيقة وخسرت."
+],
+[
+"The Qur'an has one question for you both.",
+"وللقرآن سؤال واحد لكما معًا."
+]
+],
+[
+[
+"The case is not closed.",
+"القضية لم تُغلق."
+],
+[
+"If it is not yours, give it back while you still can.",
+"فإن لم يكن لك، فردّه ما دمت تقدر."
+],
+[
+"And if it was yours, and they took it from you,",
+"وإن كان لك، وأخذوه منك،"
+],
+[
+"it is not lost.",
+"فلن يضيع."
+]
+]
+],
+"cover": "You won. You lied.",
+"caption": [
+"They shook your hand in the court corridor.",
+"Even the Prophet's own ruling could not make a lie yours to keep.",
+"Would you give it back?"
+],
+"tags": [
+"Islam",
+"Justice",
+"NamesOfAllah",
+"Honesty",
+"Hadith"
+],
+"page": "/stories/adl",
+"notes": [
+[
+0,
+"pic A court corridor. Two hands shake, one with an expensive watch, and between the palms a folded paper with a red seal slowly crumples."
+],
+[
+1,
+"pic The camera dives into the red seal, through the wax, and out above the city. The windows of the court house light up floor by floor and write the Name."
+],
+[
+1,
+"pic One window becomes a small clay house with a curtain for a door. Outside in the sand, two sets of footprints stand face to face, very close."
+],
+[
+2,
+"pic A coin purse drops into the sand between the footprints. Its cord comes loose. Inside, no coins: one red coal, smoking."
+],
+[
+3,
+"pic The coal in the open purse burns a small round hole into the paper with the red seal. We look through the hole."
+],
+[
+4,
+"pic Through the hole: the other end of the same corridor. One bench. A handbag, a wet handkerchief, and a folder held together with an old rubber band."
+],
+[
+5,
+"pic The lamps in the corridor go off one by one. In the court room the file still lies on the desk, open."
+]
+],
+"verses": [
+{
+"after": 4,
+"ar": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+"en": "Is not Allah the most just of judges?",
+"ref": "Qur'an 95:8"
+}
+]
+}

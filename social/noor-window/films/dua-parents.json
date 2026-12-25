@@ -1,8 +1,8 @@
 {
- "total": 24.24,
+ "total": 23.69,
  "seed": 24,
- "melt": 15.22,
- "end": 20.84,
+ "melt": 14.86,
+ "end": 20.29,
  "rows": [
   {
    "y": 419,
@@ -11,8 +11,8 @@
    "words": [
     [
      "رَّبِّ",
-     4.4,
-     4.99
+     4.04,
+     4.63
     ]
    ]
   },
@@ -23,8 +23,8 @@
    "words": [
     [
      "ٱرْحَمْهُمَا",
-     5.02,
-     5.99
+     4.66,
+     5.63
     ]
    ]
   },
@@ -35,13 +35,13 @@
    "words": [
     [
      "كَمَا",
-     6.02,
-     6.55
+     5.66,
+     6.19
     ],
     [
      "رَبَّيَانِى",
-     6.58,
-     7.63
+     6.22,
+     7.27
     ]
    ]
   },
@@ -52,8 +52,8 @@
    "words": [
     [
      "صَغِيرًۭا",
-     7.66,
-     8.63
+     7.3,
+     8.27
     ]
    ]
   }
@@ -61,23 +61,23 @@
  "say": [
   [
    0.4,
-   4.06,
+   3.7,
    "For the two people|who raised you.",
    "",
    1388,
    58
   ],
   [
-   9.03,
-   15.07,
+   8.67,
+   14.71,
    "My Lord, have mercy on them,|as they raised me|when I was small.",
    "Qur'an 17:24",
    1323,
    56
   ],
   [
-   16.12,
-   20.64,
+   15.76,
+   20.09,
    "Say it tonight.|Then call them, if you can.",
    "Qur'an 17:24",
    1388,
@@ -86,14 +86,26 @@
  ],
  "voice": [
   {
+   "take": "dua-parents-f00__d",
+   "start": 0,
+   "stop": 2.27,
+   "at": 0.45
+  },
+  {
    "verse": "017024",
    "reciter": "ar.hudhaify",
    "start": 4.4,
    "stop": null,
-   "at": 4.31
+   "at": 3.95
+  },
+  {
+   "take": "dua-parents-f01__d",
+   "start": 0,
+   "stop": 3.04,
+   "at": 15.86
   }
  ],
- "estimated": true,
+ "estimated": false,
  "rain": 0,
  "dew": 0.45,
  "breath": 0.2,

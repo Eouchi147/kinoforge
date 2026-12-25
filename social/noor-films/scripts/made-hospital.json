@@ -1,0 +1,167 @@
+{
+"title": "A hospital with no bill",
+"series": "Made by Muslims",
+"layout": "made",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"The endowment deed of the hospital of Sultan Qalawun, Cairo, dated Safar 685 (1286), printed in Ahmad Isa, Tarikh al-Bimaristanat fi al-Islam: a separate bowl for each patient, \"not shared with another patient, and covered\", palm leaf fans \"for use in the heat\", medicine for the poor at home, clothes on leaving, nothing asked in return; and \"no Jew and no Christian\" among the patients or the doctors",
+"Al-Maqrizi, al-Khitat, \"al-Maristan al-Kabir al-Mansuri\": the illness in Damascus, the promise, eleven months and some days of building, the cup and the words \"for people like me and those below me, for the king and the slave\"",
+"Linda Northrup, \"Qalawun's Patronage of the Medical Sciences\", Mamluk Studies Review 5 (2001), University of Chicago: the promise may be a later story (the film says \"they say\")",
+"Ibn Abi Usaybia, Uyun al-Anba (13th century): it was the rule of the hospital in Baghdad to treat Muslims and people of other faiths",
+"Qalawun VR Project (Research Institute for Languages and Cultures of Asia and Africa, Tokyo), \"The Later Years of Qalawun Hospital\": today it is an eye hospital on the same site"
+],
+"beats": [
+[
+[
+"You are sick, and you have no money.",
+"أنت مريض، وليس معك مال."
+],
+[
+"Come in.",
+"تفضّل بالدخول."
+],
+[
+"This is Cairo, more than seven hundred years ago.",
+"هذه القاهرة، قبل أكثر من سبعمئة عام."
+]
+],
+[
+[
+"They say it began with a commander in terrible pain.",
+"يُروى أن القصة بدأت بأمير اشتدّ به الألم."
+],
+[
+"A hospital in Damascus sent him medicine, and he got well.",
+"فجاءه الدواء من مستشفى في دمشق، فشُفي."
+],
+[
+"He promised God: if I ever rule, I will build one.",
+"فنذر لله: إن صرت سلطانًا بنيت مثله."
+],
+[
+"Then he became the sultan.",
+"ثم صار سلطانًا."
+]
+],
+[
+[
+"We can still read the rules of his hospital.",
+"وما زلنا نقرأ شروط مستشفاه إلى اليوم."
+],
+[
+"Palm fans for the hot days.",
+"مراوح من الخوص لأيام الحرّ."
+],
+[
+"Your own bowl, with a cover. Nobody shares it.",
+"وإناء لك وحدك، مغطّى، لا يشاركك فيه مريض آخر."
+],
+[
+"If you are poor and sick at home, medicine can come to you.",
+"وإن كنت فقيرًا مريضًا في بيتك، جاءك الدواء."
+],
+[
+"When you are well, you leave with clothes to wear.",
+"وإذا شُفيت، خرجت بكسوة."
+],
+[
+"And nothing is asked in return.",
+"من غير اشتراطٍ لعوضٍ من الأعواض."
+]
+],
+[
+[
+"When it was ready, the sultan asked for a cup",
+"ولمّا اكتمل البناء، طلب السلطان قدحًا"
+],
+[
+"of the drink the patients got.",
+"من شراب المرضى."
+],
+[
+"He drank it, and said: this is for people like me,",
+"فشربه وقال: قد وقفتُ هذا على مثلي"
+],
+[
+"and everyone below me. For the king, and for the slave.",
+"فمن دوني، على الملك والمملوك."
+]
+],
+[
+[
+"But not for everyone.",
+"لكنه لم يكن للجميع."
+],
+[
+"The same paper shuts the door on Jews and Christians.",
+"فالوثيقة نفسها تغلق الباب في وجه اليهود والنصارى."
+],
+[
+"In Baghdad, long before, a hospital had let them in.",
+"وفي بغداد، قبل ذلك بزمن طويل، كان مستشفى يعالجهم."
+]
+],
+[
+[
+"Seven hundred years later, on the same spot,",
+"وبعد سبعمئة عام، في المكان نفسه،"
+],
+[
+"doctors still take care of people's eyes.",
+"ما زال الأطباء يعالجون عيون الناس."
+],
+[
+"The sultans are gone. The door is still open.",
+"ذهب السلاطين، وبقي الباب مفتوحًا."
+]
+]
+],
+"flags": [
+"The film says openly that this hospital's founding paper shut out Jews and Christians. It is written there, and someone would point it out if we did not."
+],
+"cover": "Come in. It is free",
+"caption": [
+"You are sick. You have no money. You live in the year 1286.",
+"One hospital had an answer, and we can still read its rules.",
+"What would you add to the list?"
+],
+"tags": [
+"Islam",
+"History",
+"Hospital",
+"Cairo",
+"Medicine",
+"Kindness"
+],
+"page": "/health",
+"notes": [
+[
+0,
+"pic A clay bowl with a lid stands alone on a craftsman's bench. A hand lifts the lid, steam rises, and inside the bowl there is a tiny courtyard with a fountain and rows of beds."
+],
+[
+1,
+"pic The courtyard turns into a soldier's tent; a small medicine jar is pushed under the cloth, and a helmet beside it slowly becomes a crown."
+],
+[
+2,
+"pic A long paper scroll unrolls along the bench; every line of writing rises from the page and becomes a small object: a bed, a fan, a bowl, a folded shirt."
+],
+[
+3,
+"pic One glass cup is filled from the same jug as a row of patients' cups, and it is carried to an empty throne."
+],
+[
+4,
+"pic The scroll stops at one line, and a small wooden door shuts on it. Then a second, older page slides in from another city; on that page the same door stands open."
+],
+[
+5,
+"pic The little courtyard closes into the bowl. Beside it on the bench lies a modern pair of glasses, and the lamp shines through one lens."
+]
+]
+}

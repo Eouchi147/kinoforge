@@ -1,0 +1,201 @@
+{
+"title": "He waited for the sunset",
+"series": "The Story",
+"layout": "story",
+"size": [
+1080,
+1920
+],
+"lang": "en",
+"sources": [
+"Qur'an 6:75 to 79: the star, the moon, the sun, and the words \"I turn my face\"; 6:83 calls it the argument God gave Abraham against his people",
+"Ibn Kathir on 6:74 to 79, al-Zajjaj in al-Qurtubi, and al-Tafsir al-Muyassar: he was debating with people who worshipped the lights of the sky. A report from Ibn Abbas, which al-Tabari follows, reads it as his own search, so the film says \"many scholars\""
+],
+"beats": [
+[
+[
+"He won an argument by waiting for the sunset.",
+"غلب قومه بالحجّة، وهو ينتظر الغروب."
+],
+[
+"His people prayed to the lights in the sky.",
+"كانوا يعبدون ما يضيء في السماء."
+],
+[
+"So Abraham let the sky answer them.",
+"فترك إبراهيم السماء تجيبهم."
+]
+],
+[
+[
+"Night comes. He sees a star.",
+"جنّ عليه الليل، فرأى كوكبًا."
+],
+[
+"This is my lord, he says.",
+"قال: هذا ربي."
+],
+[
+"Many scholars explain: he was using their words,",
+"يقول كثير من العلماء: كان يتكلّم بلسانهم،"
+],
+[
+"to lead them to the truth, one step at a time.",
+"ليأخذ بأيديهم إلى الحقّ خطوة خطوة."
+]
+],
+[
+[
+"Then he waits.",
+"ثم ينتظر."
+],
+[
+"The star sinks, down to the edge of the earth.",
+"يهبط الكوكب إلى حافة الأرض."
+],
+[
+"One thin line. And it is gone.",
+"خطّ رفيع واحد، ثم يغيب."
+],
+[
+"I do not love things that go away, he says.",
+"قال: لا أحبّ الآفلين."
+]
+],
+[
+[
+"The moon comes up, bigger, brighter.",
+"ثم بزغ القمر، أكبر وأنور."
+],
+[
+"This is my lord. And he waits.",
+"قال: هذا ربي. وانتظر."
+],
+[
+"The moon goes down behind the same line.",
+"فغاب القمر خلف الخطّ نفسه."
+],
+[
+"If my Lord does not guide me, he says, I am lost.",
+"قال: لئن لم يهدني ربي لأكوننّ من القوم الضالّين."
+]
+],
+[
+[
+"Then the sun. Nobody can look it in the eye.",
+"ثم الشمس، ولا أحد يقدر أن يحدّق فيها."
+],
+[
+"This is my lord, he says. This one is bigger!",
+"قال: هذا ربي، هذا أكبر!"
+],
+[
+"All day long it owns the sky.",
+"وملكت السماء طوال النهار."
+],
+[
+"And in the evening, it goes where the star went.",
+"وفي المساء، ذهبت إلى حيث ذهب الكوكب."
+]
+],
+[
+[
+"Now he turns to his people.",
+"عندها التفت إلى قومه:"
+],
+[
+"My people, I want no part of what you put beside God.",
+"قال: يا قوم إني بريء مما تشركون."
+]
+],
+[
+[
+"I turn my face to the One who made it all.",
+"وجّهت وجهي للذي فطر السماوات والأرض."
+]
+],
+[
+[
+"A star, a moon, a sun.",
+"كوكب، وقمر، وشمس."
+],
+[
+"One thin line was enough for all three.",
+"وكفاها جميعًا خطّ رفيع واحد."
+]
+],
+[
+[
+"Everything bright has an evening.",
+"لكل مضيء مساء."
+],
+[
+"He gave his heart to the One who never sets.",
+"فأعطى قلبه لمن لا يغيب."
+]
+]
+],
+"flags": [
+"Most commentators say Abraham was answering his people here; a few early ones say he was still searching himself. The film follows the first and says \"many scholars\"."
+],
+"cover": "One thin line beat them all",
+"caption": [
+"He did not need a long speech. He waited for the sunset.",
+"A star. Then the moon. Then the sun.",
+"What in your life is so bright that you forget it can set?"
+],
+"tags": [
+"Islam",
+"Quran",
+"Abraham",
+"Stars",
+"Faith"
+],
+"page": "/allah",
+"notes": [
+[
+0,
+"pic A black sheet of old star chart paper, pricked with a hundred tiny holes and lit from a lamp behind it; across the bottom runs one thin white line, the horizon; the camera drifts along the line"
+],
+[
+1,
+"pic One pinhole in the chart is brighter than all the others; rooftops cut from dark card slide in below it, empty mats on every roof"
+],
+[
+2,
+"pic The bright pinhole travels down the paper, very slowly, touches the thin white line, and the hole closes"
+],
+[
+3,
+"pic An old photograph of the moon on glass is lifted up from behind the line, big and grey, every crater sharp, and then lowered again behind the same line"
+],
+[
+4,
+"pic A disc of beaten brass is pushed up, too bright to look at; the paper town turns gold; shadows of the houses swing slowly from one side to the other through a whole day"
+],
+[
+5,
+"pic The brass disc is gone; the thin white line alone, with the dark town above it and nothing else; hold still for the recitation"
+],
+[
+6,
+"pic The chart folds up along its old creases and slides away; behind it is the real night sky over a plain, in an old long exposure photograph, all the stars turning at once"
+],
+[
+7,
+"pic Star, moon and brass disc lie side by side on a table, small, next to the piece of white thread that was the horizon"
+],
+[
+8,
+"pic The white thread lies straight across the black paper again, alone; above it the real night sky goes on turning, and one star after another touches the thread and is gone"
+]
+],
+"verses": [
+{
+"after": 5,
+"ar": "إِنِّى وَجَّهْتُ وَجْهِىَ لِلَّذِى فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ حَنِيفًۭا ۖ وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ",
+"en": "Indeed, I have turned my face toward He who created the heavens and the earth, inclining toward truth, and I am not of those who associate others with Allah.\"",
+"ref": "Qur'an 6:79"
+}
+]
+}
