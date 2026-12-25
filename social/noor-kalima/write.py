@@ -130,7 +130,8 @@ def words(img, t):
     for t0, t1, s, *ref in F['say']:
         al = float(ease((t - t0) / .22) * ease((t1 - t) / .16)); L = s.split('|'); dn = ref[1] if len(ref) > 1 else 0  # a verse whose last line comes down close to the English
         if al > 0:
-            for i, l in enumerate(L): put(l, 1480 + dn + 72 * i + int(14 * (1 - ease((t - t0) / .3))), 54, al)
+            z = 54 if max(map(len, L)) < 38 else 50  # a long line keeps its distance from the edge
+            for i, l in enumerate(L): put(l, 1480 + dn + 72 * i + int(14 * (1 - ease((t - t0) / .3))), z, al)
             if ref: put(ref[0], 1486 + dn + 72 * len(L), 38, al, 500, '#4C5022')
     return img
 def final(t): return (words(frame(t), t) * 255 + rng.normal(0, 1.1, (Hh, W, 1))).clip(0, 255).astype(np.uint8)
