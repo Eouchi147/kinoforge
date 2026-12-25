@@ -34,7 +34,7 @@ SHOTS = [
  V('town idols', 'gold', ((56, -48, 9), (2, -2, 3)), ((44, -39, 6.5), (0, 0, 3.2)), (32, 36), (100, 1100, '#d7b591', .85), toward=(.9, -.3), sun=5.5, height=.3),
  V('town idols dust', 'day', ((24, -31, 1.7), (2, -4, 2.2)), ((23, -30.4, 1.7), (2, -4, 2.2)), (32, 34), (40, 600, '#cbbb9f', .85), toward=(.9, -.3), sun=6, height=.6, sunc='#fff0d6'),
  V('town idols', 'cloud', ((62, -54, 13.2), (2, -2, 1)), ((68, -58, 15.6), (6, -8, 0)), (34, 28), (60, 700, '#8f979c', .9), toward=(-.6, -1), sun=.8, height=1, soft=.6)]
-DURATION = EACH * len(SHOTS)
+STEP = {13: 2}; DURATION = EACH * len(SHOTS)
 def ground(x, y):
     r = np.hypot(x * .9, y * .62); up = np.clip((r - 95) / 330, 0, 1); q = noise(x / 170 + 4, y / 170 + 4, 80, 7, .46, ridge=True); z = (up * up * (3 - 2 * up)) ** .9 * (40 + 135 * q); z = z + np.clip(r - 80, 0, 60) / 60 * 9 * (noise(x / 22, y / 22, 81, 6, ridge=True) - .2)
     s = np.exp(-((x - 74) ** 2 + (y + 62) ** 2) / 320.); z = z + 14.5 * s * (.72 + .5 * noise(x / 9, y / 9, 82, 6, ridge=True))  # Safa
@@ -86,7 +86,7 @@ def build(bpy, ctx):
     # sand blown against the wall; fallen stones after the flood
     xx, yy = np.meshgrid(np.linspace(-14, 14, 260), np.linspace(-13, -4.4, 110)); zz = 1.25 * np.exp(-((yy + 5.2) / 1.7) ** 2) * (.35 + noise(xx / 4, yy / 4, 95, 3)) * np.exp(-(xx / 8.5) ** 4) - .06; g('drift', K.grid('drift', xx, yy, zz, dirt))
     for i in range(34): px, py = -6.6 + rng.normal(0, 1.2) - .5 * rng.random(), -6.0 + rng.normal(0, 1.1); w = rng.uniform(.4, .85); o = g('fallenstones', K.add('f', BV[i % 14], loc=(px, py, .12 + rng.uniform(0, .22) * (np.hypot(px + 6, py + 5.3) < 1)), rot=(rng.uniform(-.5, .5), rng.uniform(-.5, .5), rng.uniform(0, 6)))); o.scale = (w, w * .7, w * .5)
-    wet = K.mat('wet', '#3a2f26', .05, Specular_IOR_Level=.6); g('fallenstones', K.lathe('pool', [(0, .012), (2.6, .012)], wet, 64, loc=(-9.4, -8.2, .0)), K.lathe('pool', [(0, .012), (1.4, .012)], wet, 64, loc=(-6.9, -9.9, .0)))
+    wet = K.mat('wet', '#3a2f26', .05, Specular_IOR_Level=.6); g('fallenstones', K.lathe('pool', [(0, .012), (2.6, .012)], wet, 64, loc=(-9.4, -8.2, .0)))
     # the idols: rough stones stood on end
     for i in range(15): q = i / 15 * 6.283 + .2; r = 13.5 + rng.uniform(-1, 1); h = rng.uniform(1.3, 2.7); o = g('idols', K.add('idol', BV[i % 14], loc=(r * 1.05 * math.cos(q), r * math.sin(q), h * .46), rot=(rng.normal(0, .06), rng.normal(0, .06), rng.uniform(0, 6)))); o.scale = (h * .36, h * .27, h)
     # small things by the wall
@@ -141,5 +141,5 @@ def shot(S, n, u):
         S['H'].set(s['sky'], **s['k']); haze(S['K'], S['mats'], *s['hz'])
     rise = .55 * (u * u * (3 - 2 * u) - 1) if 'lifted' in on else 0.  # the cloth goes up, and we go up with it: the ground sinks away
     for o in S['G']['lifted']: o.location.z = S.setdefault('z0', {}).setdefault(o.name, o.location.z) + rise
-    e = u * u * (3 - 2 * u) * .35 + u * .65; q = [mix(np.array(s['a'][i], float), np.array(s['b'][i], float), e) for i in (0, 1)]; p = q[0]; p[2] = max(p[2], max(float(ground(np.array([a[0][0]]), np.array([a[0][1]]))[0]) for a in (s['a'], s['b'])) + 1.5) if 'gorge' not in on and p[2] > 1.3 else p[2]; p[2] += rise; q[1][2] += rise; S['K'].look(S['cam'], tuple(p), tuple(q[1]), lens=mix(*s['lens'], e))
+    e = u * u * (3 - 2 * u) * .35 + u * .65; q = [mix(np.array(s['a'][i], float), np.array(s['b'][i], float), e) for i in (0, 1)]; p = q[0]; p[2] = max(p[2], max(float(ground(np.array([a[0][0]]), np.array([a[0][1]]))[0]) for a in (s['a'], s['b'])) + 1.5) if 'gorge' not in on and min(s['a'][0][2], s['b'][0][2]) > 1.3 else p[2]; p[2] += rise; q[1][2] += rise; S['K'].look(S['cam'], tuple(p), tuple(q[1]), lens=mix(*s['lens'], e))
 def frame(bpy, ctx, S, i, t): n = min(len(SHOTS) - 1, int(t / EACH)); shot(S, n, (t - n * EACH) / EACH)

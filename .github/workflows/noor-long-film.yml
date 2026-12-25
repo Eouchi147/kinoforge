@@ -8,12 +8,12 @@ env: { G: '${{ inputs.go }}' }
 jobs:
   plan:
     runs-on: ubuntu-24.04
-    outputs: { m: '${{ steps.m.outputs.m }}', film: '${{ steps.m.outputs.film }}', job: '${{ steps.m.outputs.job }}', w: '${{ steps.m.outputs.w }}', h: '${{ steps.m.outputs.h }}', n: '${{ steps.m.outputs.n }}', p: '${{ steps.m.outputs.p }}' }
+    outputs: { m: '${{ steps.m.outputs.m }}', film: '${{ steps.m.outputs.film }}', job: '${{ steps.m.outputs.job }}', w: '${{ steps.m.outputs.w }}', h: '${{ steps.m.outputs.h }}', n: '${{ steps.m.outputs.n }}', p: '${{ steps.m.outputs.p }}', shots: '${{ steps.m.outputs.shots }}' }
     steps:
       - uses: actions/checkout@v4
       - id: m
         run: |
-          echo "$G" > go.json; g=go.json; echo "p=$(jq '.at_once // 11' $g)" >> "$GITHUB_OUTPUT"; for k in film job w h; do echo "$k=$(jq -r .$k $g)" >> "$GITHUB_OUTPUT"; done
+          echo "$G" > go.json; g=go.json; echo "p=$(jq '.at_once // 11' $g)" >> "$GITHUB_OUTPUT"; echo "shots=$(jq -r '.shots // [] | map(tostring) | join(",")' $g)" >> "$GITHUB_OUTPUT"; for k in film job w h; do echo "$k=$(jq -r .$k $g)" >> "$GITHUB_OUTPUT"; done
           echo "n=$(jq .shards $g)" >> "$GITHUB_OUTPUT"; echo "m=$(jq -c '.only // [range(.shards)]' $g)" >> "$GITHUB_OUTPUT"
   shoot:
     needs: plan
@@ -26,7 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
       - run: bash social/noor-films/setup.sh numpy pillow opencv-python-headless OpenEXR numba bpy==5.2.2
-      - run: set -o pipefail; python3 social/noor-films/long/film.py shoot ${{ needs.plan.outputs.film }} ${{ matrix.s }} ${{ needs.plan.outputs.n }} ${{ needs.plan.outputs.w }} ${{ needs.plan.outputs.h }} out ${{ needs.plan.outputs.job == 'stills' && 'still' || '' }} | grep -v Saved; rm -rf out/tmp
+      - env: { NOOR_SHOTS: '${{ needs.plan.outputs.shots }}' }  # "shots": only these shots of the film, shared among the computers; the rest comes from "also"
+        run: set -o pipefail; python3 social/noor-films/long/film.py shoot ${{ needs.plan.outputs.film }} ${{ matrix.s }} ${{ needs.plan.outputs.n }} ${{ needs.plan.outputs.w }} ${{ needs.plan.outputs.h }} out ${{ needs.plan.outputs.job == 'stills' && 'still' || '' }} | grep -v Saved; rm -rf out/tmp
       - uses: actions/upload-artifact@v4
         with: { name: 'p-${{ needs.plan.outputs.film }}-${{ matrix.s }}', path: out, compression-level: 0, retention-days: 14 }
   keep:

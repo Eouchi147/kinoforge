@@ -5,7 +5,7 @@ import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from kit3d import *
 from drape import drape
-SETTINGS = {'samples': 64, 'look': 'AgX - Medium High Contrast', 'exposure': .85, 'max_bounces': 6}; DURATION = 250.; EACH = 10.  # test time: shot n starts at n * 10 s
+SETTINGS = {'samples': 64, 'look': 'AgX - Medium High Contrast', 'exposure': .85, 'max_bounces': 6}; DURATION = 250.; EACH = 10.; STEP = {5: 12, 6: 6, 7: 4, 9: 6, 15: 6, 23: 6}  # test time: shot n starts at n * 10 s
 # light: lamp power, window sky, sun through (door, window), colour of the sky
 NIGHT, DAWN, DAY, GOLD, WARM, STAR = dict(lamp=22, sky=.25, sun=0, col='#23406e'), dict(lamp=0, sky=1.3, sun=1.2, col='#8fa9c9', sunc='#ffc08a'), dict(lamp=0, sky=2.2, sun=9, col='#bcd3ee', sunc='#fff0d8'), dict(lamp=1, sky=1.2, sun=8, col='#a9b8cf', sunc='#ffb163'), dict(lamp=60, sky=.25, sun=0, col='#23406e'), dict(lamp=0, sky=.35, sun=0, col='#2a4a80')
 def V(things, light, a, b, lens=(34, 36), door=.0, up=None, key=None): return dict(things=things.split(), light=light, a=a, b=b, lens=lens, door=door, up=up, key=key)  # key: (from, to, power, size, colour), a soft light of its own
@@ -16,7 +16,7 @@ SHOTS = [
  V('cradle shawl', DAWN, ((-.35, -.5, 1.0), (.95, 1.35, .5)), ((.05, -.6, .95), (.95, 1.35, .48))),
  V('cradle shawl', dict(DAWN, sun=6), ((.15, -.35, 1.15), (.90, .98, .16)), ((.42, -.02, 1.04), (.90, .98, .12)), (35, 38)),
  V('pot bowls lamp', NIGHT, ((-1.0, -1.15, .75), (0, .35, .08)), ((.75, -1.2, .7), (0, .35, .08)), (32, 34)),
- V('shelf dust', GOLD, ((.1, -.55, 1.35), (1.98, .25, 1.36)), ((.65, -.25, 1.38), (1.98, .25, 1.36)), (40, 44), key=((-1.2, -1.6, 2.2), (1.9, .25, 1.35), 60, .12, S_)),
+ V('shelf', GOLD, ((.1, -.55, 1.35), (1.98, .25, 1.52)), ((.65, -.25, 1.38), (1.98, .25, 1.51)), (40, 44), key=((-1.2, -1.6, 2.2), (1.9, .25, 1.35), 60, .12, S_)),
  V('gold lamp2', NIGHT, ((-.55, -.5, 1.2), (-1.98, .2, 1.12)), ((-1.0, -.15, 1.16), (-1.98, .2, 1.1)), (40, 44), key=((.2, -.9, 1.9), (-2, .2, 1.1), 5, .5, W_)),
  V('table cups lamp3', NIGHT, ((-.95, -.75, 1.15), (.1, .45, .45)), ((.95, -.7, 1.1), (.1, .45, .45)), (34, 34)),
  V('lampdoor', NIGHT, ((.25, -.6, 1.05), (-1.0, 2.4, 1.0)), ((-.25, .2, 1.05), (-1.0, 2.4, 1.0)), (34, 38), door=.6, key=((1.2, .2, 2.2), (-1.0, 2.4, .9), 5, .6, C_)),
@@ -26,7 +26,7 @@ SHOTS = [
  V('bag lampdoor', NIGHT, ((-.1, .55, .5), (-1.55, 2.0, .2)), ((-.5, 1.0, .42), (-1.55, 2.05, .2)), (38, 42), door=.25, key=((-.2, .6, 1.4), (-1.6, 2.0, .2), 3, .4, W_)),
  V('cloak lamp', NIGHT, ((.75, -1.1, .9), (-.35, 1.2, .4)), ((.4, -.5, .6), (-.2, .9, .18)), (32, 36), door=.9),
  V('cloak lamp two2', NIGHT, ((-.9, -.75, .55), (0, .55, .14)), ((.15, -.95, .5), (0, .55, .14)), (40, 42)),
- V('lamp', NIGHT, ((.3, -.15, .3), (.35, .55, .13)), ((.32, .12, .24), (.35, .55, .13)), (50, 58)),
+ V('lamp', dict(NIGHT, lamp=6), ((.3, -.15, .30), (.37, .55, .015)), ((.32, .08, .25), (.37, .55, .022)), (46, 52)),
  V('cloak lamp', WARM, ((-.9, -1.2, .8), (.1, .7, .3)), ((.5, -1.35, .85), (.1, .7, .35)), (32, 32), up=(12, 70)),
  V('cloak lamp shelf two2', dict(WARM, lamp=75), ((.0, -.9, .8), (.0, 1.4, .6)), ((.0, -2.2, 1.2), (.0, 1.4, .8)), (28, 24)),
  V('lampwin outside', dict(WARM, lamp=2), ((2.3, 6.4, 1.3), (1.1, 2.6, 1.42)), ((1.7, 4.6, 1.4), (1.1, 2.6, 1.42)), (40, 46)),
@@ -34,7 +34,7 @@ SHOTS = [
  V('', STAR, ((.2, -1.6, 1.0), (1.05, 2.5, 1.45)), ((.55, -.6, 1.15), (1.05, 2.5, 1.5)), (30, 36)),
  V('cradle shawl milk pot', dict(DAY, sun=12), ((.4, -.3, .9), (.5, 1.4, .3)), ((-.2, -1.5, 1.2), (.3, 1.4, .5)), (32, 28), door=1.5),
  V('bread', DAY, ((.1, .1, .65), (-1.0, 2.45, .24)), ((-.36, .85, .54), (-1.0, 2.6, .30)), (34, 40), door=1.55),
- V('table goldt silk lamp3', NIGHT, ((-.8, -.85, .95), (.15, .5, .5)), ((-.35, -.45, .8), (.2, .5, .5)), (36, 42)),
+ V('table goldt silk lamp4', NIGHT, ((-.8, -.85, .95), (.15, .5, .5)), ((-.35, -.45, .8), (.2, .5, .5)), (36, 42)),
  V('cradle shawl lamp', dict(NIGHT, lamp=16), ((-.55, -.75, .95), (.70, .86, .03)), ((-.2, -.42, .84), (.75, .88, .03)), (34, 37))]
 def fold(K, g, wool):
     """The cloak, folded by careful hands and laid on a mat. Never a heap: a heap of cloth reads as somebody lying under it."""
@@ -76,7 +76,9 @@ def build(bpy, ctx):
     LP = {}
     def lamp(key, p, s=1.):
         x, y, z = p; b = K.lathe('lamp', [(0, 0), (.036, 0), (.058, .016), (.06, .03), (.034, .042), (.018, .042), (0, .03)], pot, 48, loc=p); sp = K.lathe('spout', [(.017, 0), (.014, .045), (.009, .05), (0, .05)], pot, 20, loc=(x + .045, y, z + .024), rot=(0, 1.25, 0)); m = K.mat('flame' + key, '#ff9d3c', 1, emit=26); v = [(.0001, 0), (.0062, .006), (.0074, .013), (.0052, .024), (.002, .036), (0, .042)]; f = K.lathe('flame', v, m, 20, loc=(x + .094, y, z + .036)); f.visible_shadow = f.visible_diffuse = False; q = K.point((x + .10, y, z + .10), 1, '#ffb978', .03); g(key, b, sp, f, q); LP.setdefault(key, []).append((q, f, s))
-    lamp('lamp', (.35, .55, .004)); lamp('lamp2', (-1.9, -.12, .955), .35); lamp('lamp3', (.52, .72, .425)); lamp('lampdoor', (-1.5, 1.35, .004), .9); lamp('lampwin', (1.12, 2.62, 1.13), 1.)
+    lamp('lamp', (.35, .55, .004)); lamp('lamp2', (-1.9, -.12, .955), .35); lamp('lamp3', (.41, .66, .413)); lamp('lamp4', (-.19, .53, .413)); lamp('lampdoor', (-1.5, 1.35, .004), .9); lamp('lampwin', (1.12, 2.62, 1.13), 1.)
+    g('lamp2', K.box('ledge', (.26, .24, .03), wood, .006, loc=(-1.97, -.10, .938)), *[K.box('peg', (.18, .03, .05), dark, .006, loc=(-1.99, -.10 + d, .90), rot=(0, .5, 0)) for d in (-.07, .07)])  # the lamp by the bags stands on a small shelf
+    near = K.flame('flamenear', core=7); near.hide_render = True; fl_ = (LP['lamp'][0][1], LP['lamp'][0][1].data, near.data)
     bowl = lambda s=1.: [(0, 0), (.045 * s, 0), (.05 * s, .008), (.10 * s, .05), (.115 * s, .075), (.108 * s, .076), (.092 * s, .052), (.04 * s, .014), (0, .012)]
     cup = [(0, 0), (.024, 0), (.032, .02), (.034, .06), (.037, .075), (.033, .076), (.029, .058), (.026, .02), (0, .01)]; disc = lambda r, z: [(0, z), (r, z)]; milk = K.mat('milk', '#f6efe0', .25); water = K.mat('water', '#27323a', .04)
     B = lambda k, x, y, z=.004, s=1., m=pot, fill=None: g(k, K.lathe('bowl', bowl(s), m, 72, loc=(x, y, z)), fill and K.lathe('fill', disc(.098 * s, .06), fill, 48, loc=(x, y, z)))
@@ -87,7 +89,7 @@ def build(bpy, ctx):
     # a low table; cups, water, gold
     rt = K.lathe('table', [(0, .37), (.40, .37), (.425, .378), (.43, .395), (.42, .412), (0, .412)], wood, 96, loc=(.15, .5, 0)); g('table', rt, *[K.lathe('leg', [(0, 0), (.028, 0), (.036, .2), (.03, .38), (0, .38)], dark, 24, loc=(.15 + .27 * math.cos(a), .5 + .27 * math.sin(a), 0)) for a in (.6, 2.7, 4.8)])
     B('cups', .12, .48, .413, 1.15, pale, water); 
-    for i in range(8): a = i / 8 * 6.283 + .4; g('cups', K.lathe('cup', cup, (pot, pale)[i % 2], 48, loc=(.15 + .29 * math.cos(a), .5 + .29 * math.sin(a), .413)))
+    for i in range(1, 8): a = i / 8 * 6.283 + .4; g('cups', K.lathe('cup', cup, (pot, pale)[i % 2], 48, loc=(.15 + .29 * math.cos(a), .5 + .29 * math.sin(a), .413)))
     for k, z, y0 in (('two', .413, .44), ('two2', .004, .28)):
         for x in (.06, .19): g(k, K.lathe('cup', cup, pale if x < .1 else pot, 48, loc=(x if k == 'two' else x - .35, y0 + (.03 if x > .1 else 0), z)))
     def soft(o): o.modifiers.clear(); q = o.modifiers.new('s', 'SUBSURF'); q.levels = q.render_levels = 2; return o
@@ -134,7 +136,7 @@ def build(bpy, ctx):
     for o in G.pop('_hid'): o.hide_render = True
     area = K.area((1.06, 3.1, 1.6), (1.0, 1.0, .6), .6, 1, '#8fa9c9', .8); da = K.area((-1.02, 3.6, 1.3), (-.9, 0, .6), 1.0, 1, '#8fa9c9', 1.9); fill = K.area((.1, -.2, 2.35), (.1, .7, 0), 1.6, 1, '#ffc48f'); moon = K.area((1.06, 2.95, 2.0), (.2, .3, 0), .5, 1, '#7aa2e6'); key = K.area((0, 0, 2), (0, 0, 0), .5, 1); key.visible_camera = fill.visible_camera = moon.visible_camera = False; sun = K.sun((.28, -1, -.62), 1, '#ffd9a8', .012); star = K.lathe('star', [(0, -1), (1, 0), (0, 1)], K.mat('star', '#eaf1ff', 1, emit=40), 12, loc=(11.6, 60, 8.0)); star.scale = (.16,) * 3; g('star', star)
     sunrot = sun.rotation_euler.copy(); m = K.sun((-.7, -.4, -.6), 0); moonrot = m.rotation_euler.copy()
-    return dict(sunrot=sunrot, moonrot=moonrot, K=K, cam=K.cam(35, 0), G=G, LP=LP, door=door, area=area, da=da, sun=sun, fill=fill, moon=moon, key=key, W=W)
+    return dict(fl_=fl_, sunrot=sunrot, moonrot=moonrot, K=K, cam=K.cam(35, 0), G=G, LP=LP, door=door, area=area, da=da, sun=sun, fill=fill, moon=moon, key=key, W=W)
 def shot(S, n, u):
     K, s = S['K'], SHOTS[n]; L = s['light']; on = set(s['things']) | ({'star'} if L is STAR else set())
     if S.get('n') != n:
@@ -143,6 +145,7 @@ def shot(S, n, u):
             for o in obs: o.hide_render = not (k in on or (k == 'outer' and s['door'] > .3))
         S['door'].rotation_euler.z = s['door']; bg = S['W'].node_tree.nodes['Background']; bg.inputs[0].default_value = lin(L['col']); bg.inputs[1].default_value = L['sky']; o = 'outside' in on; S['sun'].data.energy = .9 if o else L['sun']; S['sun'].data.color = lin('#8fb0ea' if o else L.get('sunc', '#ffffff'))[:3]
         for a, k in ((S['area'], 60), (S['da'], 60 * min(1, s['door']))): a.data.energy = 0 if o else k * L['sky']; a.data.color = lin(L['col'])[:3]
+    f, wide, close = S['fl_']; f.data = close if n == 15 else wide  # seen from near, the flame has an inside and an edge
     p = L['lamp'] if not s['up'] else mix(s['up'][0], s['up'][1], u)
     for k in S['LP']:
         for q, f, w in S['LP'][k]: q.data.energy = p * w; f.scale = (1, 1, .8 + .35 * min(1.6, p / 14))

@@ -92,7 +92,8 @@ def units(S):
         if not s['scene']: continue
         n = s['frames']; st = step(s['scene'], s['shot']); k = max(1, math.ceil((n - 1) / (st * 12)))
         for q in range(k): a = q * st * 12; b = min(n - 1, a + st * 12); U.append((s['scene'], i, a, b, math.ceil((b - a) / st) + 1, q))
-    return sorted(U, key=lambda x: (x[0], x[1], x[2]))
+    pick = [int(x) for x in os.environ.get('NOOR_SHOTS', '').split(',') if x]  # only these shots of the film again
+    return sorted([u for u in U if not pick or u[1] in pick], key=lambda x: (x[0], x[1], x[2]))
 def gpu(bpy):  # NOOR_DEVICE=METAL on a Mac: its graphics chip draws and cleans the picture; the runners have none
     d = os.environ.get('NOOR_DEVICE', 'CPU')
     if d == 'CPU': return d

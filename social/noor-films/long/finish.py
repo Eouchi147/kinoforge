@@ -23,11 +23,15 @@ def shade(a):  # a wide, soft dark place under the words, at an eighth of the si
     m = cv2.resize(a, (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32) / 255; m = np.pad(m, 90); k = h / 1080
     g = sum(u * np.clip(cv2.GaussianBlur(m, (0, 0), r * k) * v, 0, 1) for r, u, v in ((9, .5, 3.2), (24, .5, 4.5))); return np.clip(g[90:-90, 90:-90], 0, 1)
 def under(c, on):  # only where the picture is bright behind them; it comes and goes with the words
-    m = None
-    for p, o in on: word(p); z = _sh[p] * o; m = z if m is None else np.maximum(m, z)
+    m, f = None, 0
+    for p, o in on:
+        word(p); z = _sh[p] * o
+        if '-' in p: z = z * 1.4; f = max(f, .30 * o)  # a verse: its lines come one by one, and the whole picture steps back a little
+        m = z if m is None else np.minimum(1, m + z)
+    if m is not None: m = np.minimum(m + f, .92)
     if m is None or m.max() < .004: return c
     lum = cv2.resize(np.clip(c, 0, 255).astype(np.uint8), (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32) @ np.array((.11, .59, .30), np.float32); lum = cv2.GaussianBlur(lum, (0, 0), 9 * h / 1080)
-    d = 1 - m * np.clip((lum - 38) / 110, 0, 1) * .62; return c * cv2.resize(d, (w, h), interpolation=cv2.INTER_LINEAR)[..., None]
+    d = 1 - m * np.clip((lum - 30) / 85, 0, 1) * .72; return c * cv2.resize(d, (w, h), interpolation=cv2.INTER_LINEAR)[..., None]
 def word(n):  # (premultiplied colour, 1 - alpha, box)
     if n not in _w:
         i = cv2.imread(f'{wd}/{n}.png', -1); i = i if i.shape[1] == w else cv2.resize(i, (w, h), interpolation=cv2.INTER_AREA); ys, xs = np.where(i[..., 3] > 0); y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1; q = i[y0:y1, x0:x1].astype(np.float32); al = q[..., 3:] / 255; _w[n] = (q[..., :3] * al, al, (y0, y1, x0, x1)); _sh[n] = shade(i[..., 3]); [(_w.pop(k), _sh.pop(k)) for k in list(_w)[:-14]]

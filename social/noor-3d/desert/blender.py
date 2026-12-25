@@ -21,9 +21,9 @@ SHOTS = [
  V('road loads', 'dawn', ((-3.2, -5.5, 1.0), (.6, .5, .5)), ((-.4, -6.2, 1.1), (3.4, .5, .5)), (30, 30), (60, 1500, '#c7ab97', .85), toward=(.5, 1), sun=2.6, height=.12),
  V('road loads more', 'gold', ((4.6, -5.2, 1.3), (1.6, .8, .5)), ((1.4, -5.8, 1.2), (-.4, .8, .5)), (30, 32), (60, 1500, '#dcbf98', .85), toward=(-.7, .7), sun=5.5, height=.2, sunc='#ffa95c'),
  V('hill sheep', 'dawn', ((-9, -13, 2.6), (1.5, 6, 1.5)), ((-3, -14, 2.8), (3, 6, 1.6)), (34, 36), (60, 900, '#c4b5a4', .85), toward=(-.8, .8), sun=3.6, height=.22),
- V('hill sheep', 'gold', ((-6.4, -5.2, 1.0), (-7.6, .8, .45)), ((-6.9, -3.6, .85), (-7.6, .8, .42)), (40, 44), (60, 900, '#d9c6a6', .85), toward=(-.8, .8), sun=4.5, height=.28),
+ V('hill sheep', 'gold', ((-5.9, -4.6, .62), (-7.6, .8, .22)), ((-6.6, -2.7, .52), (-7.6, .8, .22)), (42, 46), (60, 900, '#d9c6a6', .85), toward=(-.8, .8), sun=4.5, height=.28),
  V('hill sheep', 'gold', ((1, -15, 2.4), (2, 6, 1.6)), ((1, -15.5, 2.6), (2, 6, 7.5)), (32, 28), (60, 900, '#d9c6a6', .85), toward=(-.8, .8), sun=4.5, height=.28)]
-DURATION = EACH * len(SHOTS)
+STEP = {11: 6}; DURATION = EACH * len(SHOTS)
 def dunes(x, y):
     """Long crescent ridges, steep on one side, as the wind leaves them."""
     wx = x + 26 * (noise(x / 160, y / 160, 3, 3) - .5) * 2; wy = y + 40 * (noise(x / 190, y / 190, 5, 3) - .5) * 2; z = 0
@@ -86,12 +86,12 @@ def build(bpy, ctx):
     for i in range(26): a, h, w = r2.uniform(0, 6.3), r2.uniform(.06, .17), .0035; bx, by = r2.normal(0, .035, 2); tx, ty = bx + math.cos(a) * h * .45, by + math.sin(a) * h * .45; j = len(tv); tv += [(bx - w * math.sin(a), by + w * math.cos(a), 0), (bx + w * math.sin(a), by - w * math.cos(a), 0), ((bx + tx) / 2 + w * .7 * math.sin(a), (by + ty) / 2 - w * .7 * math.cos(a), h * .65), (tx, ty, h), ((bx + tx) / 2 - w * .7 * math.sin(a), (by + ty) / 2 + w * .7 * math.cos(a), h * .65)]; tf.append((j, j + 1, j + 2, j + 3, j + 4))
     tuft.from_pydata(tv, [], tf); tuft.update(); gm = [K.mat('gr%d' % i, c, .8) for i, c in enumerate(('#8c8a4a', '#a59a5c', '#6f7a3e'))]; tm = []
     for m in gm: q = tuft.copy(); q.materials.append(m); tm.append(q)
-    num = 15000; r = 1.2 + 60 * rng.random(num) ** 1.5; a = rng.uniform(0, 6.3, num); gx, gy = r * np.cos(a), r * np.sin(a) - 5; keep = noise(gx / 5, gy / 5, 64, 3) > .42; gx, gy = gx[keep], gy[keep]; gz = hill(gx, gy)
+    num = 15000; r = .1 + 60 * rng.random(num) ** 1.5; a = rng.uniform(0, 6.3, num); gx, gy = r * np.cos(a), r * np.sin(a) - 5; w = np.clip((gy + 5.6) / 5.4, 0, 1); keep = (noise(gx / 5, gy / 5, 64, 3) > .42) & (np.hypot(gx - (-5.9 - 1.6 * w), gy - (-5.6 + 5.4 * w)) > .75); gx, gy = gx[keep], gy[keep]; gz = hill(gx, gy)
     for i, (x, y, z) in enumerate(zip(gx, gy, gz)): o = g('hill', K.add('t', tm[i % 3], loc=(x, C2 + y, z - .01), rot=(0, 0, i))); o.scale = (rng.uniform(.7, 1.7),) * 3
     wm = K.mat('wool', '#e6dac2', .95, bump=(26, .9, .03), Sheen_Weight=.5); dk = K.mat('face', '#2f241d', .8); import bmesh; me = K.D.meshes.new('body'); b = bmesh.new(); bmesh.ops.create_icosphere(b, subdivisions=6, radius=1); b.to_mesh(me); b.free(); v = np.array([q.co[:] for q in me.vertices]); q = noise(v[:, 0] * 5 + v[:, 2] * 3 + 9, v[:, 1] * 5 - v[:, 2] * 2 + 9, 70, 3, ridge=True); v = v * (.93 + .16 * q)[:, None] * (.50, .255, .27); me.vertices.foreach_set('co', v.reshape(-1).astype(np.float32)); me.update(); me.shade_smooth(); me.materials.append(wm)
     def sheep(x, y, a, s=1., graze=True, m=None):
         e = K.empty('sheep', (x, C2 + y, float(hill(np.array([x]), np.array([y]))[0]))); e.rotation_euler = (0, 0, a); e.scale = (s,) * 3; K.add('body', me, loc=(0, 0, .62), par=e); hz_, hx = (.30, .66) if graze else (.86, .60); hd = K.lathe('head', [(0, -.02), (.05, 0), (.072, .08), (.082, .17), (.07, .25), (0, .28)], dk, 24, loc=(hx + (.10 if graze else .16), 0, hz_ - (.10 if graze else .09)), rot=(0, -.45 if graze else -1.15, 0), par=e); hd.scale = (1, .82, 1); nk = K.add('neck', me, loc=(.47, 0, .60 if graze else .74), rot=(0, .75 if graze else -.7, 0), par=e); nk.scale = (.46, .52, .52)
-        for d in (-1, 1): er = K.lathe('ear', [(0, 0), (.022, .03), (.018, .08), (0, .105)], dk, 12, loc=(hx + .05, d * .05, hz_ + .12), rot=(d * -1.5, 0, 0), par=e); er.scale = (.6, 1, 1)
+        for d in (-1, 1): er = K.lathe('ear', [(0, 0), (.022, .03), (.018, .08), (0, .105)], dk, 12, loc=(hx + (.05 if graze else 0), d * .05, hz_ + (.12 if graze else .035)), rot=(d * -1.75, 0, 0), par=e); er.scale = (.6, 1, 1)
         for lx in (-.3, .27):
             for d in (-.12, .12): K.lathe('leg', [(0, 0), (.026, 0), (.022, .05), (.024, .3), (.045, .45), (0, .46)], dk, 14, loc=(lx, d, 0), par=e)
         g('sheep', e, *e.children)
@@ -113,6 +113,7 @@ def shot(S, n, u):
     e = u * u * (3 - 2 * u) * .35 + u * .65; q = [mix(np.array(s['a'][i], float), np.array(s['b'][i], float), e) for i in (0, 1)]
     if 'dune' in on and not ('out' in on or 'back' in on): a = [max(S['DN'](s[k][0][0] + dx, s[k][0][1] + dy) for dx in (-20, 0, 20) for dy in range(-10, 90, 10)) for k in 'ab']; lift = mix(max(a), max(a), e); q[0][2] += lift; q[1][2] += lift
     if 'hill' in on: lift = float(S['HL'](np.array([q[0][0]]), np.array([q[0][1]]))[0]) if 'sheep' in on and s['a'][0][2] > 1.5 else 0.; q[0][2] += lift; q[1][2] += lift
+    if 'sheep' in on and s['a'][0][2] < 1.5: [p.__setitem__(2, p[2] + float(S['HL'](np.array([p[0]]), np.array([p[1]]))[0])) for p in q]  # near the ground, both ends follow the hill
     for p in q: p[1] += org
     S['K'].look(S['cam'], tuple(q[0]), tuple(q[1]), lens=mix(*s['lens'], e))
 def frame(bpy, ctx, S, i, t): n = min(len(SHOTS) - 1, int(t / EACH)); shot(S, n, (t - n * EACH) / EACH)

@@ -18,7 +18,7 @@ SHOTS = [
  V('house', 'dusk', ((3.0, 47, ('g', .75)), (0, 12, -3)), ((2.0, 41, ('g', .75)), (0, 10, -2)), (28, 30), toward=SW, sun=.7, height=.10, **NM),
  V('', 'night', ((5.0, 30, ('g', .5)), (1.2, 12, -3.2)), ((3.6, 25, ('g', .7)), (.8, 9, -2.2)), (28, 30), (30, 620, '#1f3d60', .93), moon=4, moonto='side', **MK),
  V('', 'night', ((8, 52, ('g', .7)), (0, 4, -5)), ((8, 49, ('g', .7)), (0, 4, 13)), (30, 27), (30, 620, '#1f3d60', .93), moon=3, moonto='side', **MK),
- V('', 'night', ((1.5, 10, ('g', .5)), (4, 26, -9)), ((2.4, 13.5, ('g', .45)), (5, 30, -12)), (27, 28), (30, 620, '#182c48', .95), moon=1.5, moonto='side', power=.8),
+ V('', 'night', ((6.0, 22, ('g', 1.0)), (10, 60, -12)), ((7.0, 27, ('g', .9)), (11, 66, -13)), (27, 28), (30, 620, '#182c48', .95), moon=1.5, moonto='side', power=.8),
  V('', 'dawn', ((5.0, 30, ('g', .45)), (1.0, 12, -4)), ((3.8, 26, ('g', .75)), (.8, 8, -1.5)), (28, 28), (30, 620, '#b7a49b', .9), toward=(.95, .3), sun=5, height=.3),
  V('', 'cloud', ((6.5, 36, ('g', .5)), (1.4, 14, -5)), ((4.0, 27, ('g', .75)), (.8, 8, -2.4)), (28, 30), (20, 420, '#7f8b94', .95), toward=(.9, .2), sun=1.5, height=.5, soft=.3),
  # the cave from outside
@@ -44,7 +44,7 @@ SHOTS = [
  # the morning over the real hills
  V('', 'dawn', ((-20, 40, 9), (60, 120, -14)), ((-20, 40, 10), (60, 120, 4)), (28, 26), (40, 640, '#d0a888', .93), toward='out', sun=5, height=.07, glow=1.),
  V('', 'gold', ((-40, 60, 8), (-14, 0, -8)), ((-28, 56, 5), (-14, 0, -10)), (30, 32), (40, 640, '#d8c0a2', .88), toward='out', sun=6, height=.22)]
-DURATION = EACH * len(SHOTS)
+STEP = {14: 6, 15: 4, 19: 2, 21: 3}; DURATION = EACH * len(SHOTS)
 def build(bpy, ctx):
     S = CV.build(bpy, ctx); K = S['K']; old = [o for o in bpy.data.objects if o.type == 'LIGHT' and o.data.type == 'SUN']
     for o in old: o.data.energy = 0
@@ -58,9 +58,17 @@ def build(bpy, ctx):
     S['fl'].name = 'oldfl'; S['fl'].hide_render = True; S = dict(S, fl=K.lathe('flame2', [(.0001, 0), (.0078, .008), (.0094, .018), (.0066, .034), (.0026, .050), (0, .060)], K.mat('flame2', '#ff9d3c', 1, emit=26), 32, loc=(-.628, 2.5, S['fl'].location.z - .014)))  # a small pointed flame
     x, y, _ = W3(3.9, 43.2, 0); z = S['H'](x, y); yaw = math.atan2(S['side'][1], S['side'][0]); hs = [K.box('hb', (.62, .55, .34), clay, .012, loc=(x, y, z + .13), rot=(0, 0, yaw)), K.box('hw', (.05, .012, .06), lm, 0, loc=tuple(np.array(W3(3.75, 43.485, 0))[:2]) + (z + .2,), rot=(0, 0, yaw)), K.point(tuple(np.array(W3(3.75, 43.6, 0))[:2]) + (z + .18,), .5, '#ffab57', .02)]
     things = [o for o in P if any(o.name.startswith(k) for k in ('jar', 'bowl', 'bread', 'foodbag', 'mat', 'oil', 'flame', 'dust'))]; tl = [K.add('tl', bpy.data.meshes['s'] if 's' in bpy.data.meshes else None, lm)] ; K.D.objects.remove(tl[0]); r = np.random.default_rng(8); town = []
-    for i in range(150): a, b = r.normal(0, 1, 2); o = K.lathe('tw', [(0, -.28), (.28, 0), (0, .28)], lm, 8, loc=(-60 + a * 44 + 12 * math.sin(b * 9), 690, IN - 92 + b * 4.5)); town.append(o)
+    ab = K.mat('abr', '#000000', 1); q = ab.node_tree.nodes['Principled BSDF'].inputs; q['Emission Color'].default_value = lin('#6f86a6'); q['Emission Strength'].default_value = .55; hm = []  # far below in the moonlight: dark roofs round one pale house
+    for i, c in enumerate(('#1a3352', '#234265', '#16293f')): m = K.mat('far%d' % i, '#000000', 1); q = m.node_tree.nodes['Principled BSDF'].inputs; q['Emission Color'].default_value = lin(c); q['Emission Strength'].default_value = 1.; hm.append(m)
+    cx, cy, cz = -60, 700, IN - 96; town.append(K.box('house0', (11, 11, 8), ab, .2, loc=(cx, cy, cz + 4), rot=(0, 0, .5)))
+    for i in range(420):
+        a, b = r.normal(0, 1, 2); x, y = cx + a * 62, cy + b * 42; w, d, h = r.uniform(6, 11), r.uniform(6, 10), r.uniform(3, 6.5)
+        if math.hypot(x - cx, y - cy) < 26: continue
+        town.append(K.box('far', (w, d, h), hm[i % 3], .1, loc=(x, y, cz + h / 2 - .02 * abs(x - cx) * 0), rot=(0, 0, r.uniform(-.4, .4))))
+        if i % 3 == 0: town.append(K.box('farw', (1.1, .2, .9), lm, 0, loc=(x + r.uniform(-w / 3, w / 3), y - d / 2 - .4, cz + h * .55)))
     br = K.area((1.6, 6.2, IN + 3.4), (-1.35, 2.1, IN + .9), .16, 0, '#8fb0f4'); br.visible_camera = False; sw = K.sun((0, -1, -1), 0, '#fff0d8', .01)
-    return dict(S, HV=H, rock=rock, hs=hs, things=things, town=town, br=br, sw=sw)
+    near = K.flame('flamenear', .060, .0096, 5); near.hide_render = True
+    return dict(S, fl_=(S['fl'].data, near.data), HV=H, rock=rock, hs=hs, things=things, town=town, br=br, sw=sw)
 def shot(S, n, u):
     import mathutils
     K, W3, s = S['K'], S['W3'], SHOTS[n]; on = s['on'].split(); ins = 'in' in on; k = dict(s['k']); beam, breath = k.pop('beam', 30 if ins else 0), k.pop('breath', None); side, dr = S['side'], S['dr']
@@ -74,11 +82,12 @@ def shot(S, n, u):
         for o in S['hs']: o.hide_render = 'house' not in on
         K.D.objects['lamps'].hide_render = s['sky'] not in ('dusk', 'night'); K.D.materials['lamp'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 5  # by day the town far below has no lamps lit
         for o in S['town']: o.hide_render = 'town' not in on
-        for o, _, _ in S['dust']: o.hide_render = 'things' in on or ('dust' not in on and not beam)
+        for o, _, _ in S['dust']: o.hide_render = 'dust' not in on
         for o in P_out(K): o.hide_render = 'glow' not in on
         S['glow'].data.energy = .75 if 'glow' in on else 0; day = {'day': 1., 'cloud': .5, 'dawn': .35, 'gold': 1.}.get(s['sky'], 0); S['beam'].data.energy = 0 if breath is not None else beam + 260 * day; S['beam'].data.color = lin({'dawn': '#ffd9b0', 'day': '#eef3ff', 'cloud': '#dfe5ea'}.get(s['sky'], '#bcd2ff'))[:3]
         r = bpy_ridge(K); r.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = lin({'dawn': '#7f7f93', 'day': '#9fb4c6', 'cloud': '#7d8890', 'night': '#142a48'}.get(s['sky'], '#25476e'))
     p = s['lamp'] or 0; p = p * (1 + 7 * ease(0, 1, u) ** 2) if 'grow' in on else p; S['fp'].data.energy = p; S['fl'].hide_render = not p or not ins or 'bare' in on or 'stone' in on
+    S['fl'].data = S['fl_'][n in (15, 21)]
     S['fl'].scale = (1, 1, 1. * (1 + (.9 * ease(0, 1, u) if 'grow' in on else 0)))
     if breath is not None: S['br'].data.energy = 420 * breath  # the moon, through the open mouth of the cave: it stays as it is, every light has a source one can believe
     else: S['br'].data.energy = 0

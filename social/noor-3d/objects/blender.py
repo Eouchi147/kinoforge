@@ -27,7 +27,7 @@ SHOTS = [
 # the letter, from the side, then very close (The Wells of Badr)
 V('slate', AM, ((.38, -.30, 1.02), (.0, .04, .81)), ((.20, -.36, 1.06), (.0, .04, .81)), (50, 56)),
 V('slate', AM, ((-.10, -.26, 1.04), (.0, .03, .81)), ((-.02, -.20, 1.00), (.0, .03, .81)), (54, 60))]
-DURATION = EACH * len(SHOTS)
+STEP = {9: 4, 11: 4}; DURATION = EACH * len(SHOTS)
 def build(bpy, ctx):
     K = Kit(bpy); G = {}; rng = np.random.default_rng(5); W = K.world('#8fa8c4', .5)
     def g(k, *o): G.setdefault(k, []).extend(x for x in o if x); return o[0]
@@ -51,7 +51,7 @@ def build(bpy, ctx):
         if d < 0: [g('market', K.lathe('wt', [(0, 0), (.014 * s, 0), (.015 * s, .02 * s), (.006 * s, .026 * s), (.009 * s, .034 * s), (0, .036 * s)], brass, 32, loc=(c[0] + .024 * (i - 1), c[1] + .012 * (i % 2), c[2] + .007))) for i, s in enumerate((1.1, .85, .65))]
         else: g('market', K.lathe('gr', [(.05, .012), (.036, .026), (.012, .036), (0, .037)], K.mat('spg', '#d9a02b', .95, bump=(260, .8, .004)), 48, loc=c))
     g('market', drape(K, 'mk_hide', (.5, .6), (1.02, .22, .86), [top], leather, .3, 60, 30, stiff=20, crumple=.02, seed=5))
-    g('market', K.lathe('eb', bowl(1.1), pale, 72, loc=(1.42, .10, .79))); hem = K.mat('hemp', '#b08d5c', .95, bump=(220, .8, .003)); c = K.D.curves.new('rope', 'CURVE'); c.dimensions = '3D'; c.bevel_depth = .0085; c.bevel_resolution = 4; s = c.splines.new('NURBS'); pts = [(1.50 + (.085 - .004 * i / 8) * math.cos(i * .62), -.14 + (.07 - .003 * i / 8) * math.sin(i * .62), .799 + .0042 * i / 1.6) for i in range(34)] + [(1.40, -.24, .80), (1.36, -.33, .795), (1.36, -.37, .77), (1.36, -.375, .62), (1.37, -.38, .42)]; s.points.add(len(pts) - 1)
+    g('market', K.lathe('eb', bowl(1.1), pale, 72, loc=(1.42, .10, .79))); hem = K.mat('hemp', '#b08d5c', .95, bump=(220, .8, .003)); c = K.D.curves.new('rope', 'CURVE'); c.dimensions = '3D'; c.bevel_depth = .0085; c.bevel_resolution = 4; s = c.splines.new('NURBS'); pts = [(1.50 + (.052 + .0165 * i / 10.13) * math.cos(-i * .62), -.14 + (.044 + .0165 * i / 10.13) * math.sin(-i * .62), .799 + .0012 * math.sin(i * 1.7)) for i in range(26)] + [(1.44, -.245, .799), (1.40, -.30, .799), (1.385, -.345, .799), (1.38, -.372, .785), (1.38, -.378, .74), (1.382, -.38, .60), (1.385, -.38, .42)]; s.points.add(len(pts) - 1)
     for q, w in zip(s.points, pts): q.co = (*w, 1)
     s.use_endpoint_u = True; s.order_u = 4; g('market', K.add('rope', c, hem))
     xx, yy = np.meshgrid(np.linspace(-2.1, 2.3, 160), np.linspace(-.9, 1.6, 90)); g('market', K.grid('awning', xx, yy, 2.32 + .28 * (yy - .3) - .16 * np.sin((xx + 2.1) / 4.4 * 3 * math.pi) ** 2 + .015 * noise(xx * 3, yy * 3, 8, 3), T('aw', 'rough_linen', .5, '#c9a878', rough=.95))); [g('market', K.lathe('pole', [(0, 0), (.03, 0), (.026, 2.3), (0, 2.3)], dark, 16, loc=(x, y, 0))) for x in (-2.05, 2.2) for y in (-.85,)]

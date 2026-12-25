@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- Noor, The Cave (Ramadan film): 26 shots filmed again after my own check of the joined film: lamps stand on something, the town below the cave is really there, the lamb's ears are on its head, no rock crosses the lens, real space round the earth, one moon in the melt, a flame with an inside and an edge (`kit3d.flame`), a rope that lies flat; verses one line per ayah in English and darker behind on bright skies. `long/go.json` takes `shots`: only those shots again, the rest from `also`. Myth about innocent people: the whole recited sentence of 5:32 on screen. Free.
 - Noor: the Show Me How films are found from any folder (render.sh), ten drawn again after a failed start. Free, no cost.
 - Noor, The Names and Creations: a Name of Allah no longer stands on a person or under an arm (ghaffar, jabbar), and the hand that throws the ring is gone before the Footstool and the Throne are named (throne); three films drawn again. Free, no cost.
 - Noor: moving things in the sets of The Last Days are now drawn often enough (the omens set told nobody its numbers, so film.py drew only every twelfth picture); nine films planned again on the recorded voice; the farm list grows to 26 shot-plan shorts. Free, no cost.

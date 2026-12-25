@@ -44,6 +44,15 @@ class Kit:
         for i in range(seg):
             for j in range(n - 1): f.append((i * n + j, ((i + 1) % seg) * n + j, ((i + 1) % seg) * n + j + 1, i * n + j + 1))
         o = k.mesh(name, v, f, mat, **kw); q = o.modifiers.new('e', 'EDGE_SPLIT'); q.split_angle = math.radians(35); return o
+    def flame(k, name, h=.042, r=.0076, core=11, **kw):  # a flame seen from near: pale inside, orange at its edge, thin and blue where it leaves the wick
+        t = np.linspace(0, 1, 40); q = t ** .55 * (1 - t) ** 1.05; q *= r / q.max(); m = k.mat(name, '#ff9d3c', 1); n, l = m.node_tree.nodes, m.node_tree.links; N = lambda ty: n.new('ShaderNode' + ty)
+        w = N('LayerWeight'); w.inputs[0].default_value = .5; c = N('ValToRGB'); e = c.color_ramp.elements; e[0].color = lin('#ffe9b8'); e[1].position = .85; e[1].color = lin('#ff7a1c'); e.new(.45).color = lin('#ffc25e'); l.new(w.outputs['Facing'], c.inputs[0])
+        g = N('MapRange'); g.inputs['From Max'].default_value = .8; g.inputs['To Min'].default_value = core; g.inputs['To Max'].default_value = core * .3; l.new(w.outputs['Facing'], g.inputs[0]); x = N('TexCoord'); z = N('SeparateXYZ'); l.new(x.outputs['Generated'], z.inputs[0])
+        b = N('MapRange'); b.interpolation_type = 'SMOOTHSTEP'; b.inputs['From Min'].default_value = .02; b.inputs['From Max'].default_value = .30; l.new(z.outputs['Z'], b.inputs[0]); mx = N('Mix'); mx.data_type = 'RGBA'; mx.inputs[6].default_value = lin('#3f6fd0'); l.new(b.outputs[0], mx.inputs[0]); l.new(c.outputs[0], mx.inputs[7])
+        em = N('Emission'); l.new(mx.outputs[2], em.inputs[0]); st = N('Math'); st.operation = 'MULTIPLY'; l.new(g.outputs[0], st.inputs[0]); l.new(b.outputs[0], st.inputs[1]); l.new(st.outputs[0], em.inputs[1])
+        a = N('MapRange'); a.interpolation_type = 'SMOOTHSTEP'; a.inputs['From Min'].default_value = .55; a.inputs['From Max'].default_value = .98; l.new(w.outputs['Facing'], a.inputs[0]); a2 = N('MapRange'); a2.inputs['From Max'].default_value = .25; a2.inputs['To Min'].default_value = .75; a2.inputs['To Max'].default_value = 0; l.new(z.outputs['Z'], a2.inputs[0]); mxx = N('Math'); mxx.operation = 'MAXIMUM'; l.new(a.outputs[0], mxx.inputs[0]); l.new(a2.outputs[0], mxx.inputs[1])
+        tr = N('BsdfTransparent'); ms = N('MixShader'); l.new(mxx.outputs[0], ms.inputs[0]); l.new(em.outputs[0], ms.inputs[1]); l.new(tr.outputs[0], ms.inputs[2]); l.new(ms.outputs[0], n['Material Output'].inputs['Surface'])
+        o = k.lathe(name, list(zip(q, h * t)), m, 48, **kw); o.modifiers.clear(); return o
     def flat(k, name, loops, thick, bevel, mat=None, **kw):  # filled 2D outlines with holes, given a thickness
         c = k.D.curves.new(name, 'CURVE'); c.dimensions = '2D'; c.fill_mode = 'BOTH'; c.extrude = thick / 2; c.bevel_depth = bevel; c.bevel_resolution = 2
         for L in loops:

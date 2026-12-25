@@ -3,7 +3,7 @@ import { createRequire } from 'module'; import fs from 'fs'; import path from 'p
 const { chromium } = createRequire(import.meta.url)('playwright');
 const H = path.dirname(fileURLToPath(import.meta.url)), [film, out, only] = process.argv.slice(2), F = JSON.parse(fs.readFileSync(`${H}/${film}.film.json`)), V = JSON.parse(fs.readFileSync(`${H}/verses-long.json`)), T = { 'film-cave': ['The Cave', 'الغار'], 'film-road': ['The Road', 'الطريق'], 'film-badr': ['The Wells of Badr', 'آبار بدر'], 'film-decree': ['The Night of Decree', 'ليلة القدر'] }[film];
 fs.mkdirSync(out, { recursive: true });
-const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;'), ayahEnd = n => ` <i>\u06DD${String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d])}</i>`;
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;'), ayahEnd = n => `\u00A0<i>\u06DD${String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d])}</i>`;
 const SHOW = { "Remember her name.": "Remember her name. Khadijah.",
   "He is a slave, from Africa. Remember this man.": "He is a slave, from Africa. His name is Bilal.",
   "He is the Prophet's cousin. He says:": "He is the Prophet's cousin, Jafar. He says:",
@@ -29,7 +29,7 @@ const css = `<style>@font-face{font-family:'Amiri Quran';src:url(../fonts/amiri-
 .e{font:500 43px/1.22 Newsreader;letter-spacing:-.005em;${soft}}.a{font:500 37px/1.6 'Noto Naskh Arabic';direction:rtl;color:#f4e6c6;margin-top:4px;${soft}}
 .mid .e{font-size:76px;max-width:1500px}.mid .a{font-size:52px;margin-top:22px}.ch{font:500 92px/1.05 Newsreader;letter-spacing:-.02em;text-shadow:0 2px 24px #000b,0 0 90px #0009}
 .q{font-family:'Amiri Quran';direction:rtl;line-height:2.05;max-width:1560px;text-shadow:0 2px 22px #000b,0 0 80px #000a}.q i{font-style:normal;font-size:.8em;color:#EDAD33}
-.t{font:400 40px/1.36 Newsreader;max-width:1300px;margin-top:26px;color:#efe7d6;${soft}}.r{font:500 28px/1 Newsreader;color:#EDAD33;margin-top:34px;text-shadow:0 2px 14px #000c}
+.t{font:400 40px/1.36 Newsreader;max-width:1440px;margin-top:26px;color:#efe7d6;${soft}}.r{font:500 28px/1 Newsreader;color:#EDAD33;margin-top:34px;text-shadow:0 2px 14px #000c}
 .title{font:500 190px/1 Newsreader;letter-spacing:.1em;padding-left:.1em;text-shadow:0 0 90px #0009}</style>`;
 const page = `${H}/.w.html`; fs.writeFileSync(page, `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../fonts.css">${css}<div id="o"></div>`);
 const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1920, height: 1080 } }), J = []; await p.goto('file://' + page);
@@ -42,14 +42,17 @@ const shot = async (n, h) => {
   if (box.some(q => q[0] < 90 || q[1] < 40 || q[2] > 1830 || q[3] > 1040)) console.log('outside', n, JSON.stringify(box[0]));
   await p.screenshot({ path: `${out}/${n}.png`, omitBackground: true }) };
 const black = t => F.shots.filter(s => s.at <= t + .02).pop().set === 'black';
-for (const [i, w] of F.words.entries()) {
+for (const [i, w0] of F.words.entries()) {
+  const nx = F.words[i + 1], pv = F.words[i - 1], tiny = (a, b) => a && b && a.kind === 'line' && b.kind === 'line' && a.secs < 1.1 && a.text.length > 6 && b.at - a.at < 1.5 && a.text.length + b.text.length < 72;  // two words said quickly stay with the line that follows
+  if (tiny(pv, w0) && !tiny(F.words[i - 2], pv)) continue;
+  const w = tiny(w0, nx) ? { ...w0, text: `${w0.text} ${nx.text}`, sub: `${w0.sub} ${nx.sub}`, secs: nx.at + nx.secs - w0.at } : w0;
   const n = String(i).padStart(4, '0');
   if (w.kind === 'chapter') { await shot(n, `<div class="mid"><div class="ch">${esc(w.text)}</div></div>`); J.push({ ...w, png: [n] }) }
   else if (w.kind === 'line') { await shot(n, `<div class="${black(w.at) ? 'mid' : 'low'}"><div class="e">${esc(SHOW[w.text] ?? w.text)}</div><div class="a">${esc(w.sub)}</div></div>`); J.push({ ...w, png: [n] }) }
   else { // each line of a verse comes in on its own, the ones before stay
     const v = V[w.sub]; if (!v) { console.log('no verse', w.sub); continue }
     const s0 = +w.sub.split(':')[1].split('-')[0], part = v.ref.startsWith('From'), size = v.ayahs.map(a => a[0]).join(' ').length > 150 ? 60 : 72, on = (j, k) => `<span style="opacity:${j === k ? 1 : 0}">`;
-    for (let k = 0; k < v.ayahs.length; k++) await shot(`${n}-${k}`, `<div class="mid"><div class="q" style="font-size:${size}px">${v.ayahs.map((a, j) => on(j, k) + a[0] + (part ? '' : ayahEnd(s0 + j)) + ' </span>').join('')}</div><div class="t">${v.ayahs.map((a, j) => on(j, k) + esc(a[1]) + ' </span>').join('')}</div><div class="r" style="opacity:${k ? 0 : 1}">${v.ref}</div></div>`);
+    for (let k = 0; k < v.ayahs.length; k++) await shot(`${n}-${k}`, `<div class="mid"><div class="q" style="font-size:${size}px">${v.ayahs.map((a, j) => on(j, k) + a[0] + (part ? '' : ayahEnd(s0 + j)) + ' </span>').join('')}</div><div class="t">${v.ayahs.map((a, j) => on(j, k) + esc(a[1]) + ' </span>').join(v.ayahs.length > 1 && !part ? '<br>' : '')}</div><div class="r" style="opacity:${k ? 0 : 1}">${v.ref}</div></div>`);
     J.push({ ...w, png: v.ayahs.map((_, k) => `${n}-${k}`) }) } }
 await shot('title', `<div class="mid"><div class="title">${T[0].toUpperCase()}</div><div class="a" style="font-size:78px;margin-top:26px">${T[1]}</div></div>`);
 fs.writeFileSync(`${out}/words.json`, JSON.stringify(J)); fs.unlinkSync(page); await b.close(); console.log(J.length, 'words');
