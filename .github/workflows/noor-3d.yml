@@ -1,58 +1,22 @@
 # Real 3D scenes for the Noor series (Blender, Cycles on free CPU runners). Lives on its branch only.
-# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}. "from": seconds, when only the end of a finished film is made again; "only": [2, 11] in a scene, the parts to make again, with "also": <earlier run id> beside "scenes", whose finished parts are used ("only": [] joins them and films nothing). Finished films go to the release noor-videos, the shelf Sam made, as drawn-3d-<scene>.mp4 and drawn-3d-<scene>-clean.mp4 (the picture without words); older ones are in social/noor-3d/done/ (parts: put together with cat).
+# Push social/noor-3d/go.json {"scenes": {"<scene>": {"w": 1080, "h": 1920, "secs": 11, "shards": 22}}}: the scenes are filmed one after the other, each on the shelf as soon as it is done. "at_once" in a scene: how many computers work on it (7). "from": seconds, when only the end of a finished film is made again; "only": [2, 11] in a scene, the parts to make again, with "also": <earlier run id> beside "scenes", whose finished parts are used ("only": [] joins them and films nothing). Finished films go to the release noor-videos, the shelf Sam made, as drawn-3d-<scene>.mp4 and drawn-3d-<scene>-clean.mp4 (the picture without words); older ones are in social/noor-3d/done/ (parts: put together with cat).
 name: noor-3d
 on:
   push:
     paths: ['social/noor-3d/go.json']
 permissions: { contents: write, actions: read }
 jobs:
-  plan:
+  list:
     runs-on: ubuntu-24.04
     outputs: { m: '${{ steps.m.outputs.m }}' }
     steps:
       - uses: actions/checkout@v4
       - id: m
         run: |
-          echo "m=$(jq -c '[.scenes | to_entries[] as $e | ($e.value.secs * 24 | ceil) as $n | (($e.value.from // 0) * 24 | floor) as $o | ($e.value.only // [range($e.value.shards)])[] as $s | {f: $e.key, s: $s, w: $e.value.w, h: $e.value.h, a: ($o + ($n - $o) * $s / $e.value.shards | floor), b: ($o + ($n - $o) * ($s + 1) / $e.value.shards | floor)}]' social/noor-3d/go.json)" >> "$GITHUB_OUTPUT"
-  frames:
-    needs: plan
-    if: needs.plan.outputs.m != '[]'
-    runs-on: ubuntu-24.04
-    timeout-minutes: 350
-    strategy: { fail-fast: false, max-parallel: 14, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.13' }
-      - run: bash social/noor-films/setup.sh numpy scipy pillow opencv-python-headless bpy==5.2.2 && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
-      - run: |
-          f=${{ matrix.x.f }}; python3 harness/blender_render.py social/noor-3d/$f --out out/$f --w ${{ matrix.x.w }} --h ${{ matrix.x.h }} --fps 24 --start ${{ matrix.x.a }} --end ${{ matrix.x.b }} | grep -v Saved | tail -20
-          mkdir -p nm && ln -s $PWD/social/noor-films/node_modules social/noor-3d/node_modules; node social/noor-3d/over.mjs social/noor-3d/$f out/$f/frames out/$f/o ${{ matrix.x.w }} ${{ matrix.x.h }}
-          ffmpeg -nostdin -y -v error -framerate 24 -start_number ${{ matrix.x.a }} -i out/$f/o/%05d.jpg -vf "scale=in_range=pc:out_range=tv,format=yuv420p" -color_range tv -c:v libx264 -crf 16 -preset slow $f-$(printf %03d ${{ matrix.x.s }}).mp4
-          e=$(ls out/$f/frames | head -1 | sed 's/.*\.//'); ffmpeg -nostdin -y -v error -framerate 24 -start_number ${{ matrix.x.a }} -i out/$f/frames/%05d.$e -vf "scale=in_range=pc:out_range=tv,format=yuv420p" -color_range tv -c:v libx264 -crf 15 -preset slow clean-$f-$(printf %03d ${{ matrix.x.s }}).mp4  # the picture without words, so words can change without a new render
-      - uses: actions/upload-artifact@v4
-        with: { name: 'd-${{ matrix.x.f }}-${{ matrix.x.s }}', path: '*${{ matrix.x.f }}-*.mp4', compression-level: 0, retention-days: 7 }
-  join:
-    needs: [plan, frames]
-    if: ${{ !cancelled() && needs.plan.result == 'success' && (needs.frames.result == 'success' || needs.frames.result == 'skipped') }}
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: { path: parts, merge-multiple: true }
-      - env: { GH_TOKEN: '${{ github.token }}' }
-        run: mkdir -p parts; a=$(jq -r '.also // empty' social/noor-3d/go.json); [ -z "$a" ] || for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do gh run download "$a" -R ${{ github.repository }} -p "d-$f-*" -D more && cp -n more/*/*.mp4 parts/; done
-      - run: bash social/noor-films/setup.sh numpy scipy
-      - env: { GH_TOKEN: '${{ github.token }}' }
-        run: |
-          mkdir -p social/noor-3d/done
-          for f in $(jq -r '.scenes | keys[]' social/noor-3d/go.json); do
-            ls $PWD/parts/clean-$f-*.mp4 | sed "s/^/file '/;s/$/'/" > c.txt; ffmpeg -nostdin -y -v error -f concat -safe 0 -i c.txt -c copy -movflags +faststart social/noor-3d/done/$f-clean.mp4
-            python3 social/noor-sound/mix.py social/noor-sound/plans/$f.json $(jq .scenes[\"$f\"].secs social/noor-3d/go.json) parts/$f.wav; ls $PWD/parts/$f-*.mp4 | sed "s/^/file '/;s/$/'/" > l.txt
-            o=$(jq ".scenes[\"$f\"].from // 0" social/noor-3d/go.json)
-            if [ "$o" != 0 ]; then ffmpeg -nostdin -y -v error -i social/noor-3d/done/$f.mp4 -frames:v $(jq -n "$o * 24 | floor") -an -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p -color_range tv first.mp4; (echo "file '$PWD/first.mp4'"; cat l.txt) > m.txt; mv m.txt l.txt; fi
-            ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -i parts/$f.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart social/noor-3d/done/$f.mp4
-          done
-          cd social/noor-3d/done; for f in $(jq -r '.scenes | keys[]' ../go.json); do
-            for n in $f $f-clean; do mv $n.mp4 drawn-3d-$n.mp4; for k in 1 2 3 4; do gh release upload noor-videos drawn-3d-$n.mp4 --clobber -R ${{ github.repository }} && break; [ $k = 4 ] && exit 1; sleep $((k * 10)); done; done
-          done
+          echo "m=$(jq -c '.also as $a | [.scenes | to_entries[] | .value + {scene: .key, also: $a}]' social/noor-3d/go.json)" >> "$GITHUB_OUTPUT"
+  film:
+    needs: list
+    strategy: { fail-fast: false, max-parallel: 1, matrix: { go: '${{ fromJSON(needs.list.outputs.m) }}' } }
+    name: ${{ matrix.go.scene }}
+    uses: ./.github/workflows/noor-3d-film.yml
+    with: { go: '${{ toJSON(matrix.go) }}' }

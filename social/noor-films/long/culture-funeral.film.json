@@ -1,0 +1,391 @@
+{
+"film": "culture-funeral",
+"fps": 24,
+"frames": 1458,
+"fade": 10,
+"shots": [
+{
+"line": "Her father died",
+"set": "father",
+"scene": "custom",
+"shot": 32,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 49
+},
+{
+"line": "And tonight",
+"set": "cook",
+"scene": "custom",
+"shot": 33,
+"at": 1.84,
+"pos": 330,
+"first": 39,
+"frames": 83
+},
+{
+"line": "Because what",
+"set": "tent",
+"scene": "custom",
+"shot": 38,
+"at": 4.88,
+"pos": 330,
+"first": 112,
+"frames": 67
+},
+{
+"line": "That is not Islam",
+"set": "cook",
+"scene": "custom",
+"shot": 36,
+"at": 7.25,
+"pos": 330,
+"first": 169,
+"frames": 99
+},
+{
+"line": "Culture says: food",
+"set": "cook",
+"scene": "custom",
+"shot": 34,
+"at": 10.96,
+"pos": 330,
+"first": 258,
+"frames": 73
+},
+{
+"line": "and the seventh",
+"set": "cook",
+"scene": "custom",
+"shot": 35,
+"at": 13.580000000000002,
+"pos": 330,
+"first": 321,
+"frames": 58
+},
+{
+"line": "Some families borrow",
+"set": "bill",
+"scene": "custom",
+"shot": 37,
+"at": 15.580000000000002,
+"pos": 330,
+"first": 369,
+"frames": 81
+},
+{
+"line": "One day, news",
+"set": "news",
+"scene": "r_land",
+"shot": 14,
+"at": 18.540000000000003,
+"pos": 330,
+"first": 440,
+"frames": 104
+},
+{
+"line": "His cousin",
+"set": "plain",
+"scene": "desert",
+"shot": 0,
+"at": 22.44,
+"pos": 330,
+"first": 534,
+"frames": 64
+},
+{
+"line": "A man he loved",
+"set": "shoes",
+"scene": "house",
+"shot": 11,
+"at": 24.720000000000002,
+"pos": 330,
+"first": 588,
+"frames": 107
+},
+{
+"line": "What was his order",
+"set": "street",
+"scene": "r_palms",
+"shot": 8,
+"at": 28.750000000000004,
+"pos": 330,
+"first": 685,
+"frames": 87
+},
+{
+"line": "make food",
+"set": "hearth",
+"scene": "custom",
+"shot": 40,
+"at": 31.970000000000002,
+"pos": 330,
+"first": 762,
+"frames": 51
+},
+{
+"line": "Something has come",
+"set": "hearth",
+"scene": "custom",
+"shot": 41,
+"at": 33.650000000000006,
+"pos": 330,
+"first": 803,
+"frames": 92
+},
+{
+"line": "So the family",
+"set": "tent",
+"scene": "custom",
+"shot": 39,
+"at": 37.09,
+"pos": 330,
+"first": 885,
+"frames": 61
+},
+{
+"line": "The street feeds",
+"set": "step",
+"scene": "custom",
+"shot": 42,
+"at": 39.190000000000005,
+"pos": 330,
+"first": 936,
+"frames": 71
+},
+{
+"line": "And they are allowed",
+"set": "rain",
+"scene": "custom",
+"shot": 44,
+"at": 41.77,
+"pos": 330,
+"first": 997,
+"frames": 57
+},
+{
+"line": "When his own little son",
+"set": "cradle",
+"scene": "house",
+"shot": 21,
+"at": 43.71,
+"pos": 330,
+"first": 1044,
+"frames": 99
+},
+{
+"line": "He said: the eye",
+"set": "water",
+"scene": "custom",
+"shot": 45,
+"at": 47.43,
+"pos": 330,
+"first": 1133,
+"frames": 78
+},
+{
+"line": "and we only say",
+"set": "night",
+"scene": "above",
+"shot": 3,
+"at": 50.25,
+"pos": 760,
+"first": 1201,
+"frames": 92
+},
+{
+"line": "So the next time",
+"set": "phone",
+"scene": "custom",
+"shot": 46,
+"at": 53.65,
+"pos": 330,
+"first": 1283,
+"frames": 76
+},
+{
+"line": "don't ask",
+"set": "phone",
+"scene": "custom",
+"shot": 47,
+"at": 56.41,
+"pos": 330,
+"first": 1349,
+"frames": 47
+},
+{
+"line": "Bring it",
+"set": "step",
+"scene": "custom",
+"shot": 43,
+"at": 57.949999999999996,
+"pos": 330,
+"first": 1386,
+"frames": 72
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Her father died this morning.",
+"sub": "مات أبوها هذا الصباح.",
+"at": 0.0,
+"secs": 1.84
+},
+{
+"kind": "line",
+"text": "And tonight, she is cooking for two hundred people.",
+"sub": "والليلة، تطبخ لمئتي شخص.",
+"at": 1.84,
+"secs": 3.04
+},
+{
+"kind": "line",
+"text": "Because what will people say?",
+"sub": "وإلا، فماذا سيقول الناس؟",
+"at": 4.88,
+"secs": 2.05
+},
+{
+"kind": "line",
+"text": "That is not Islam. It is the opposite.",
+"sub": "هذا ليس من الإسلام، بل عكسه.",
+"at": 7.25,
+"secs": 3.39
+},
+{
+"kind": "line",
+"text": "Culture says: food on the third day,",
+"sub": "العادات تقول: طعام في اليوم الثالث،",
+"at": 10.96,
+"secs": 2.62
+},
+{
+"kind": "line",
+"text": "and the seventh, and the fortieth.",
+"sub": "وفي السابع، وفي الأربعين.",
+"at": 13.58,
+"secs": 2.0
+},
+{
+"kind": "line",
+"text": "Some families borrow money to do it.",
+"sub": "وبعض العائلات تستدين من أجله.",
+"at": 15.58,
+"secs": 2.64
+},
+{
+"kind": "line",
+"text": "One day, news came to the Prophet, peace be upon him.",
+"sub": "وصل يومًا خبر إلى النبي ﷺ.",
+"at": 18.54,
+"secs": 3.9
+},
+{
+"kind": "line",
+"text": "His cousin had been killed far away.",
+"sub": "قُتل ابن عمّه بعيدًا عن أهله.",
+"at": 22.44,
+"secs": 2.28
+},
+{
+"kind": "line",
+"text": "A man he loved. A father of small children.",
+"sub": "رجل يحبّه، وأب لأطفال صغار.",
+"at": 24.72,
+"secs": 3.71
+},
+{
+"kind": "line",
+"text": "What was his order?",
+"sub": "فبماذا أمر؟",
+"at": 28.75,
+"secs": 1.5
+},
+{
+"kind": "line",
+"text": "He turned to the others and said:",
+"sub": "التفت إلى الناس وقال:",
+"at": 30.25,
+"secs": 1.72
+},
+{
+"kind": "line",
+"text": "make food for this family.",
+"sub": "اصنعوا لآل جعفر طعامًا.",
+"at": 31.97,
+"secs": 1.68
+},
+{
+"kind": "line",
+"text": "Something has come to them that fills their hearts.",
+"sub": "فإنه قد أتاهم أمر شغلهم.",
+"at": 33.65,
+"secs": 3.12
+},
+{
+"kind": "line",
+"text": "So the family does not feed the street.",
+"sub": "فليس على الأسرة أن تطعم الحيّ.",
+"at": 37.09,
+"secs": 2.1
+},
+{
+"kind": "line",
+"text": "The street feeds the family.",
+"sub": "بل الحيّ يطعم الأسرة.",
+"at": 39.19,
+"secs": 2.26
+},
+{
+"kind": "line",
+"text": "And they are allowed to cry.",
+"sub": "ولهم أن يبكوا.",
+"at": 41.77,
+"secs": 1.94
+},
+{
+"kind": "line",
+"text": "When his own little son died, his eyes filled with tears.",
+"sub": "حين مات ابنه الصغير، دمعت عيناه.",
+"at": 43.71,
+"secs": 3.72
+},
+{
+"kind": "line",
+"text": "He said: the eye cries, and the heart is sad,",
+"sub": "قال: إن العين تدمع، والقلب يحزن،",
+"at": 47.43,
+"secs": 2.82
+},
+{
+"kind": "line",
+"text": "and we only say what pleases our Lord.",
+"sub": "ولا نقول إلا ما يرضي ربنا.",
+"at": 50.25,
+"secs": 3.08
+},
+{
+"kind": "line",
+"text": "So the next time someone you know loses someone,",
+"sub": "فإذا فقد أحد تعرفه عزيزًا،",
+"at": 53.65,
+"secs": 2.76
+},
+{
+"kind": "line",
+"text": "don't ask when the food is.",
+"sub": "فلا تسأل عن موعد الطعام.",
+"at": 56.41,
+"secs": 1.54
+},
+{
+"kind": "line",
+"text": "Bring it.",
+"sub": "بل أحضره.",
+"at": 57.95,
+"secs": 1.29
+}
+]
+}

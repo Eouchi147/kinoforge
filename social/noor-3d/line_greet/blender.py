@@ -1,0 +1,61 @@
+"""One Line, "Spread this one word" (Sahih Muslim 54): seven tulips in one square glass, like people in a lift: every one of them hangs its head and looks at the floor. The sun comes to the first. It lifts its head, turns to the next one, and that one lifts its head too, and so on, to the smallest bud."""
+import os, sys, math
+import numpy as np
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, '..', 'line')); from things_c import *
+W = when.film(H, 'line-greet', lead=.6, gap=.45, wait={2: .4, 3: 1.6, 4: 1.3}, ink=1, logo=1300, src=1); DURATION = W.dur
+SETTINGS = {'samples': 56, 'max_bounces': 8, 'look': 'AgX - Medium High Contrast', 'exposure': .22}
+VW, VH = .086, .165; RIM = VH; sm_ = lambda x: np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1))
+# foot in the glass, place at the rim, way it hangs (degrees), free length, size, colours (base, middle, edge), when it lifts its head, whom it turns to (degrees)
+A0 = W.word(2, 'how') - .1; A1 = W.a(3) + .15; LATE = W.a(4) + .35
+F = [((.020, .010), (-.036, -.010), 188, .175, 1.00, ('#f2c230', '#d8260f', '#ef5a1e'), A0, 15), ((-.012, .022), (-.020, .030), 150, .215, 1.02, ('#e9e3a8', '#f4c81c', '#ffe25a'), A1, -10), ((.000, -.020), (-.010, -.036), 232, .150, .98, ('#f3e6c0', '#7c2f86', '#b45cb0'), A1 + .45, 20), ((-.020, -.004), (.008, .020), 78, .235, 1.04, ('#f4f0cf', '#f7f1e6', '#fffdf6'), A1 + .85, -5),
+     ((-.022, .016), (.020, -.034), 305, .160, 1.00, ('#f6d9a0', '#e8517c', '#ff9db4'), A1 + 1.25, 10), ((.006, -.012), (.032, .014), 28, .200, 1.02, ('#efc12e', '#e2620c', '#ff9a2a'), A1 + 1.70, 170), ((-.016, .006), (.036, -.014), -12, .118, .72, ('#c9c464', '#d23a3a', '#ea6a4a'), LATE, 165)]
+def up(i, t): return ease(F[i][6], F[i][6] + (2.0 if i else 2.3), t)
+def nod(i, t): u = t - F[i][6] - 1.7; return math.exp(-(u / .55) ** 2)  # it turns to its neighbour
+def stem(i, t, n=54):
+    """the way of one stem: in the glass, over the rim, and then up, or over and down"""
+    (bx, by), (rx, ry), az, L, sz, _, _, to = F[i]; k = up(i, t); a = math.radians(az); s = np.linspace(0, 1, n); th0 = math.radians(9 + 5 * math.sin(3 * i)); b = np.array((bx, by, .008)); r = np.array((rx, ry, RIM)); d = r - b; d /= np.linalg.norm(d)
+    hang = math.radians(172 + 6 * math.sin(2 * i + 1)); th = th0 + (hang - th0) * sm_((s - .10) / .72) * (1 - k) + k * math.radians(12 + 7 * math.sin(5 * i)) * s - .24 * math.sin(math.pi * k) * s ** 2 + .012 * nz(t * .25, i); ds = L / (n - 1); h = np.cumsum(np.sin(th)) * ds; z = np.cumsum(np.cos(th)) * ds; P = r + np.stack([h * math.cos(a), h * math.sin(a), z], -1) - np.array((h[0] * math.cos(a), h[0] * math.sin(a), z[0])); q = math.radians(to); P += np.array((math.cos(q), math.sin(q), -.18)) * ((s ** 2.2) * .030 * nod(i, t))[:, None]
+    return np.concatenate([b + (r - b) * np.linspace(0, 1, 10)[:-1, None], P])
+NU, NV = 18, 11; UU, VV = np.meshgrid(np.linspace(0, 1, NU), np.linspace(-1, 1, NV), indexing='ij')
+def bloom(i, t):
+    """six petals, three outside and three inside; closed like an egg while it hangs, a cup when it has lifted its head"""
+    k = ease(F[i][6] + .5, F[i][6] + 2.6, t) * (1. if i < 6 else .45); sz = F[i][4]; g = np.random.default_rng(i + 3); O = []; u = np.linspace(0, 1, 60)
+    for j in range(6):
+        out_ = j < 3; op = k * (.85 + .3 * g.random()) * (1. if out_ else .72); a = 2 * math.pi * (j % 3) / 3 + (0 if out_ else math.pi / 3) + .3 * i + g.normal(0, .05); L = .064 * sz * (1 + g.normal(0, .025)); ph = np.radians(np.interp(u, [0, .10, .28, .55, .80, 1.], [88, 62, 22 + 8 * op, -2 + 14 * op, -17 + 25 * op, -30 + 42 * op])); r = np.cumsum(np.sin(ph)) * L / 60 + (.0015 if out_ else .0004); z = np.cumsum(np.cos(ph)) * L / 60; rc, zc = np.interp(UU, u, r), np.interp(UU, u, z)
+        w = .0265 * sz * np.sin(np.pi * np.clip(UU, 0, 1) ** .72) ** .62 * (1 - .22 * UU ** 3); w[-1] = .0009; w[0] = np.maximum(w[0], .004); rho = np.maximum(rc, .009 * sz) * (1.05 + .55 * op * UU); da = VV * w / rho; da = np.clip(da, -1.25, 1.25); q = rc + .0014 * out_ - .0030 * sz * np.exp(-(VV / .16) ** 2) * np.sin(np.pi * UU) * .35 + .0016 * sz * np.sin(5 * VV + 9 * UU + j) * UU * VV ** 2; O.append(np.stack([q * np.cos(a + da), q * np.sin(a + da), zc + .0020 * sz * VV ** 2 * UU * op], -1))
+    return np.array(O)
+def petal(K, i):
+    b, m, e = F[i][5]
+    def f(n, l, p):
+        a = n.new('ShaderNodeAttribute'); a.attribute_name = 'pq'; x = n.new('ShaderNodeSeparateXYZ'); l.new(a.outputs['Vector'], x.inputs[0]); t = n.new('ShaderNodeTexNoise'); mp = n.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value = (1.3, 26, 1); l.new(a.outputs['Vector'], mp.inputs[0]); l.new(mp.outputs[0], t.inputs[0]); t.inputs['Scale'].default_value = 1.; t.inputs['Detail'].default_value = 5; c = ramp(n, l, x.outputs[0], [(0, b), (.16, b), (.34, m), (.78, m), (1, e)]); ab = math_(n, l, 'ABSOLUTE', x.outputs[1]); c = blend(n, l, ramp(n, l, ab, [(.55, 0.), (1, .75)]), c, e); c = blend(n, l, ramp(n, l, t.outputs[0], [(.45, 0.), (.75, .35)]), c, e); l.new(c, p.inputs['Base Color']); l.new(c, p.inputs['Subsurface Radius']) if False else None; q = n.new('ShaderNodeBump'); q.inputs['Strength'].default_value = .25; q.inputs['Distance'].default_value = .0006; l.new(t.outputs[0], q.inputs['Height']); l.new(q.outputs[0], p.inputs['Normal'])
+        tr = n.new('ShaderNodeBsdfTranslucent'); l.new(c, tr.inputs[0]); x2 = n.new('ShaderNodeMixShader'); x2.inputs[0].default_value = .38; l.new(p.outputs[0], x2.inputs[1]); l.new(tr.outputs[0], x2.inputs[2]); l.new(x2.outputs[0], n['Material Output'].inputs[0])
+    return K.mat(f'petal{i}', m, .42, tex=f, Sheen_Weight=.25)
+def leaf(i, j, t, n=34, m=7):
+    """a long leaf: it springs from the rim beside its stem, folded along the middle, and hangs or stands with it"""
+    (bx, by), (rx, ry), az, L, sz, *_ = F[i]; k = up(i, t); g = np.random.default_rng(50 + 7 * i + j); a = math.radians(az + g.uniform(-75, 75) + 200 * j); L = L * g.uniform(.80, 1.02); s = np.linspace(0, 1, n); th = math.radians(14) + (math.radians(150) * (1 - .62 * k) * g.uniform(.8, 1.)) * sm_((s - .12) / .95) + .02 * nz(t * .22, i + 5 * j); ds = L / (n - 1); h = np.cumsum(np.sin(th)) * ds; z = np.cumsum(np.cos(th)) * ds; r = np.array((rx * .92, ry * .92, RIM - .055)); c = np.array((math.cos(a), math.sin(a), 0)); sd = np.array((-math.sin(a), math.cos(a), 0)); nn = np.stack([-np.cos(th) * c[0], -np.cos(th) * c[1], np.sin(th)], -1); w = .0125 * np.sin(np.pi * np.clip(s, 0, 1) ** .62) ** .75 * (1 - .15 * s) + .0004; v = np.linspace(-1, 1, m); P = r + np.stack([h * c[0], h * c[1], z], -1); tw = .5 * math.sin(3 * i + j) * s
+    e = np.cos(tw)[:, None] * sd + np.sin(tw)[:, None] * nn; f_ = -np.sin(tw)[:, None] * sd + np.cos(tw)[:, None] * nn; return P[:, None] + e[:, None] * (w[:, None] * v[None])[..., None] + f_[:, None] * ((np.abs(v)[None] * w[:, None]) * .42 + .0012 * np.sin(16 * s + 3 * i)[:, None] * v[None] ** 2)[..., None]
+def build(bpy, ctx):
+    K = Kit(bpy); S = dict(K=K); K.world('#eef2f8', .95); planks(K, 'wood', 2.7, 1.55, 24, '#f4efe4', (0, -.12, 0), wear=.625); K.box('wall', (8, .05, 4), K.mat('wall', '#f6c9bb', .95, bump=(14, .35, .004)), 0, loc=(0, 1.0, 1.4)); K.area((-1.7, -.5, 1.3), (0, 0, .2), 1.5, 26., '#f2f5ff', 1.8)
+    e = window(K, (-.02, 0, .25), (-.72, -.50, .50), (.74, .80), (2, 2), 1., '#ffe2b0', .012, 2.4, .030); S['win'] = e; S['c0'] = e.location.copy(); q = e.rotation_quaternion.to_matrix(); S['ex'] = q.col[0].copy()
+    g = clear(K, 'glass', '#ffffff', 1.46, shade=.97); wa = clear(K, 'water', '#eef8f4', 1.33, shade=.98); h = VW / 2; r = .006
+    def sq(d, z, rr): return [(x * (d - rr) + rr * math.cos(b), y * (d - rr) + rr * math.sin(b), z) for x, y, b0 in ((1, 1, 0), (-1, 1, 90), (-1, -1, 180), (1, -1, 270)) for b in np.radians(b0 + np.linspace(0, 90, 7))]
+    rings = [sq(h - .003, 0, r * .6), sq(h, .003, r), sq(h, VH - .001, r), sq(h - .0008, VH, r), sq(h - .0022, VH, r * .8), sq(h - .003, VH - .001, r * .7), sq(h - .003, .013, r * .7), sq(h - .006, .010, r * .5)]; n = 28; K.mesh('glass', [p for q in rings for p in q], [(a * n + j, a * n + (j + 1) % n, a * n + n + (j + 1) % n, a * n + n + j) for a in range(7) for j in range(n)] + [tuple(range(n))[::-1], tuple(7 * n + j for j in range(n))], g, smooth=False); w = [sq(h - .00285, .0132, r * .7), sq(h - .00285, .104, r * .7)]; K.mesh('water', [p for q in w for p in q], [(j, (j + 1) % n, n + (j + 1) % n, n + j) for j in range(n)] + [tuple(range(n))[::-1], tuple(n + j for j in range(n))], wa, smooth=False)
+    gm = K.mat('stem', '#7fa04a', .45, Subsurface_Weight=.2, Subsurface_Radius=(.004, .006, .002), Subsurface_Scale=.5, tex=lambda n, l, p: l.new(ramp(n, l, mask_nodes(n, l, 60, 4, .6, stretch=(1, 1, .2))[0], [(.3, '#5f8238'), (.7, '#98b660')]), p.inputs['Base Color']))
+    def lf(n, l, p): c = ramp(n, l, mask_nodes(n, l, 30, 5, .6)[0], [(.3, '#4d7440'), (.7, '#86a86a')]); l.new(c, p.inputs['Base Color']); tr = n.new('ShaderNodeBsdfTranslucent'); tr.inputs[0].default_value = lin('#a9cc58'); x = n.new('ShaderNodeMixShader'); x.inputs[0].default_value = .30; l.new(p.outputs[0], x.inputs[1]); l.new(tr.outputs[0], x.inputs[2]); l.new(x.outputs[0], n['Material Output'].inputs[0])
+    lm = K.mat('leaf', '#6b8f50', .45, tex=lf); S['st'], S['bl'], S['lf'] = [], [], []; pf = [(b * NU * NV + a * NV + c, b * NU * NV + a * NV + c + 1, b * NU * NV + a * NV + NV + c + 1, b * NU * NV + a * NV + NV + c) for b in range(6) for a in range(NU - 1) for c in range(NV - 1)]
+    for i in range(7):
+        P = stem(i, 0); r = np.interp(np.linspace(0, 1, len(P)), [0, .9, .97, 1], [.0034, .0030, .0032, .0044]) * F[i][4] ** .5; V = tube_v(P, r, 12); S['st'].append((K.mesh('stem', V.reshape(-1, 3), tube_f(len(P), 12), gm), r)); B = bloom(i, 0); o = K.mesh('bloom', B.reshape(-1, 3), pf, petal(K, i)); at = o.data.attributes.new('pq', 'FLOAT_VECTOR', 'POINT'); at.data.foreach_set('vector', np.tile(np.stack([UU, VV, UU * 0], -1).reshape(-1), 6).astype(np.float32)); S['bl'].append(o)
+        for j in range(2 if i in (0, 3, 5) else 1): V = leaf(i, j, 0); a, m = V.shape[:2]; o = K.mesh('leaf', V.reshape(-1, 3), [(x * m + y, x * m + y + 1, x * m + m + y + 1, x * m + m + y) for x in range(a - 1) for y in range(m - 1)], lm); S['lf'].append((o, i, j))
+        K.lathe('pistil', [(0, 0), (.0022, 0), (.0024, .012), (.0034, .016), (0, .018)], K.mat('pistil', '#c9d08a', .5), 12); K.D.objects[-1].hide_render = True
+    b = bloom(1, 0)[0]; S['fall'] = K.mesh('fallen', (b - b.mean((0, 1))).reshape(-1, 3), [(a * NV + c, a * NV + c + 1, a * NV + NV + c + 1, a * NV + NV + c) for a in range(NU - 1) for c in range(NV - 1)], K.D.materials['petal1']); at = S['fall'].data.attributes.new('pq', 'FLOAT_VECTOR', 'POINT'); at.data.foreach_set('vector', np.stack([UU, VV, UU * 0], -1).reshape(-1).astype(np.float32)); S['motes'] = motes(K, ((-.3, -.2, .02), (.3, .5, .5)), 50, .0005); S['cam'] = K.cam(60, 3.2); return S
+CAM = [(0, (-.10, -.98, .20), (0, 0, .115), 72, 2.8), (W.a(2), (-.02, -1.02, .215), (0, 0, .125), 70, 3.0), (A0 + 2., (.05, -1.06, .24), (0, 0, .150), 67, 3.2), (A1 + 4., (.11, -1.10, .25), (0, 0, .155), 66, 3.6), (LATE + 2., (.06, -1.02, .24), (.01, 0, .150), 68, 3.6), (W.dur, (.04, -1.03, .24), (.01, 0, .150), 68, 3.6)]; SHIFT = lambda t: mix(-.20, -.17, ease(5.5, 9.5, t))
+def frame(bpy, ctx, S, i, t):
+    K = S['K']
+    for j in range(7):
+        P = stem(j, t); o, r = S['st'][j]; setv(o.data, tube_v(P, r, 12)); T = P[-1] - P[-3]; T /= np.linalg.norm(T); x = np.cross(T, (0, 1, .01)); x /= np.linalg.norm(x); y = np.cross(T, x); setv(S['bl'][j].data, (bloom(j, t) @ np.stack([x, y, T])) + P[-1] - T * .001)
+    for o, a, b in S['lf']: setv(o.data, leaf(a, b, t))
+    k = ease(W.a(2) - .2, A0 + 1.0, t); u = ease(A0 + 1., A1 + 3.4, t); K.day.data.energy = 7.5 * k; d = S['ex'] * (-.62 * (1 - u)); S['win'].location = S['c0'] + d
+    f = S['fall']; u = t - .55; g = u - 1.25; z0 = .165
+    if u < 0: f.hide_render = True
+    else: f.hide_render = False; s = min(1, u / 1.25); f.location = (-.075 - .052 * s + .012 * math.sin(5 * s), -.055 + .025 * s, mix(z0, .009, s ** 1.25)); f.rotation_euler = (1.9 + .6 * math.sin(5.5 * s) * (1 - s) - .33 * s, .5 * math.sin(6 * s) * (1 - s), .8 + 1.2 * s)
+    S['motes'](t); shoot(S, CAM, t, SHIFT(t), focus=(0, -.03, .22))

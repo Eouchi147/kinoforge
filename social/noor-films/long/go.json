@@ -1,1 +1,10 @@
-{"film": "days-3", "job": "short", "w": 1080, "h": 1920, "shards": 20}
+[{"film": "days-4", "job": "short", "w": 1080, "h": 1920, "shards": 20},
+ {"film": "culture-eye", "job": "short", "w": 1080, "h": 1920, "shards": 20},
+ {"film": "days-6", "job": "short", "w": 1080, "h": 1920, "shards": 20},
+ {"film": "culture-housework", "job": "short", "w": 1080, "h": 1920, "shards": 19},
+ {"film": "days-5", "job": "short", "w": 1080, "h": 1920, "shards": 20},
+ {"film": "made-camera", "job": "short", "w": 1080, "h": 1920, "shards": 20},
+ {"film": "days-1", "job": "short", "w": 1080, "h": 1920, "shards": 24},
+ {"film": "days-2", "job": "short", "w": 1080, "h": 1920, "shards": 20},
+ {"film": "made-map", "job": "short", "w": 1080, "h": 1920, "shards": 24},
+ {"film": "real-phone", "job": "short", "w": 1080, "h": 1920, "shards": 44}]

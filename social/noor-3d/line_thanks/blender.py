@@ -1,0 +1,42 @@
+"""One Line, "Who does not thank people" (Sunan Abi Dawud 4811): a bakery before morning. The iron door of the oven swings, and its firelight moves over the crust of a loaf like a sunrise over hills, until it finds a mark: a thumb was pressed in here, and is baked in. We go back: a whole board of loaves, and in every one of them the same thumb."""
+import os, sys, math
+import numpy as np
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, '..', 'line')); from things_d import *
+W = when.film(H, 'line-thanks', lead=.7, wait={0: .5, 2: .5, 4: .5}, logo=1300, src=1); DURATION = W.dur
+SETTINGS = {'samples': 60, 'max_bounces': 6, 'look': 'AgX - Medium High Contrast', 'exposure': .7}
+R, HT = .098, .036; TX, TY, TA = .012, -.048, .55; FIND = W.word(0, 'thumb')
+def loaf(K, m, seed, fine):
+    """a flat round loaf: a dome with a torn edge, blisters, flour in its cracks, and a thumb pressed in"""
+    n = 620 if fine else 170; k = np.linspace(-1, 1, n); w = np.sinh(k * 2.3) / math.sinh(2.3) if fine else k; ax = TX + (R * 1.16 - TX * np.sign(w) * 0) * w * 1.12; ay = TY + R * 1.16 * w * 1.42; X, Y = np.meshgrid(ax, ay); a = np.arctan2(Y, X); r = np.hypot(X, Y); s = seed * 7.3
+    rim = R * (1 + .022 * np.sin(3 * a + s) + .015 * np.sin(5 * a + 2 * s) + .05 * (noise(np.cos(a) * 2 + 9 + s, np.sin(a) * 2 + 9, seed, 4) - .5)); q = np.clip(r / rim, 0, 1.2); dome = HT * (np.clip(1 - q ** 3.4, 0, 1) ** .52) * (.86 + .20 * noise(X * 14 + 5 + s, Y * 14 + 5, seed + 1, 3)); inside = q < 1
+    c = noise(X * 23 + 40 + s, Y * 23 + 40, seed + 2, 5, ridge=True); crack = np.clip((c - .60) / .16, 0, 1) ** 1.6 * np.clip((q - .34) / .3, 0, 1); bl = np.clip((noise(X * 75 + 10, Y * 75 + 10 + s, seed + 3, 3) - .56) / .2, 0, 1); fi = noise(X * 260 + 20, Y * 260 + 20, seed + 4, 4) - .5
+    z = dome - .0032 * crack * (dome > .004) + .0016 * bl + .0007 * fi; c0, s0 = math.cos(TA), math.sin(TA); u, v = (X - TX) * c0 + (Y - TY) * s0, -(X - TX) * s0 + (Y - TY) * c0; e = np.sqrt((u / .0112) ** 2 + ((v + .0022 * (v > 0)) / .0165) ** 2); hole = np.clip(1 - e ** 2.2, 0, 1); z = z - .0036 * hole ** .72 + .0006 * np.exp(-((e - 1.16) / .22) ** 2); z += (.0032 * crack - .0016 * bl) * np.exp(-(e / 1.2) ** 4)  # the thumb pressed the crust smooth
+    ph = np.sqrt((u * 1.25) ** 2 + ((v + .0022) * .78) ** 2 + 2e-7) + .0011 * np.sin(v * 330) * np.clip(v / .01, -1, 1) + .0009 * np.sin(u * 420 + 1.) * (v > .002); ridge = np.sin(2 * math.pi * ph / .00125); z += .00026 * ridge * np.clip(1.10 - e, 0, .4) / .4 * (1 if fine else 0)
+    bake = np.clip(.18 + .95 * (dome / HT) ** 1.3 - .55 * crack + .28 * bl + .5 * (noise(X * 9 + 3, Y * 9 + s, seed + 6, 4) - .5) - .34 * np.exp(-(e / 1.0) ** 4) + .10 * np.exp(-((e - 1.2) / .22) ** 2), 0, 1); fl = np.clip((noise(X * 17 + 70, Y * 17 + s, seed + 8, 6) - .585) / .14, 0, 1) * .55 + .50 * crack - .35 * bl + .4 * np.clip((.35 - dome / HT), 0, 1); fl = fl * (1 - np.exp(-(e / 1.25) ** 6)) + .42 * np.clip(-ridge, 0, 1) * (e < 1.05) * (1 if fine else 0); under = np.where(inside, 0, 1); z = np.where(q < 1.0, z, -.004); mask = q < 1.03
+    o = K.grid('loaf', X, Y, np.maximum(z, -.004), m); attrs(o, bake=bake, flour=np.clip(fl, 0, 1), cut=1 - mask); return o
+def build(bpy, ctx):
+    K = Kit(bpy); S = dict(K=K); K.world('#3a4a6b', .09)
+    def crust(n, l, p):
+        b, f = att(n, 'bake'), att(n, 'flour'); g = noi(n, l, 420, 5, .6); k = math_(n, l, 'ADD', b, math_(n, l, 'MULTIPLY', math_(n, l, 'SUBTRACT', g, .5), .22)); c = ramp(n, l, k, (0, '#ecd2a2'), (.25, '#e3b670'), (.5, '#d09046'), (.75, '#b4712f'), (1., '#7d441a')); fk = ramp(n, l, math_(n, l, 'ADD', f, math_(n, l, 'MULTIPLY', math_(n, l, 'SUBTRACT', noi(n, l, 700, 4, .7), .5), .9)), (.40, 0.), (.62, 1.)); l.new(mixc(n, l, c, '#f5e9d3', math_(n, l, 'MULTIPLY', fk, .86)), p.inputs['Base Color']); l.new(ramp(n, l, fk, (0, .48), (1, .95)), p.inputs['Roughness']); bump(n, l, p, math_(n, l, 'ADD', g, noi(n, l, 1400, 3)), .45, .0005); l.new(math_(n, l, 'LESS_THAN', att(n, 'cut'), .5), p.inputs['Alpha'])
+    m = K.mat('crust', '#c47a32', .5, tex=crust, Subsurface_Weight=.12, Subsurface_Radius=(.006, .003, .0012), Subsurface_Scale=.6, Coat_Weight=.04)
+    def bd(n, l, p):
+        c = n.new('ShaderNodeTexCoord'); a = os.path.join(H, '..', 'assets', 'wood_table_worn'); mp = n.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value = (1.5, 1.5, 1.5); l.new(c.outputs['Object'], mp.inputs[0]); d = pic(n, l, K, a + '/diff.jpg', 'Linear', 'REPEAT', mp.outputs[0]).outputs[0]; f = math_(n, l, 'ADD', noi(n, l, 9, 8, .62), math_(n, l, 'MULTIPLY', noi(n, l, 300, 4, .7), .35)); k = ramp(n, l, f, (.60, 0.), (.80, 1.)); l.new(mixc(n, l, mixc(n, l, d, '#a8835c', 1., 'MULTIPLY'), '#efe2cb', math_(n, l, 'MULTIPLY', k, .82)), p.inputs['Base Color']); bump(n, l, p, math_(n, l, 'ADD', k, noi(n, l, 600, 4)), .5, .0012)
+    K.box('board', (1.7, 1.9, .04), K.mat('board', '#a8835c', .8, tex=bd), .004, loc=(0, .30, -.020)); g = np.random.default_rng(4); A = loaf(K, m, 3, True); S['L'] = [A]; B = [loaf(K, m, s, False) for s in (5, 8, 12)]; k = 0
+    for r in range(0, 6):
+        for c in range(-3, 4):
+            x, y = c * .228 + (.114 if r % 2 else 0) + g.uniform(-.010, .010), r * .205 + g.uniform(-.010, .010)
+            if (r == 0 and c == 0): continue
+            o = B[k] if k < 3 else K.add('loaf', B[k % 3].data); o.location = (x, y, .0005); o.rotation_euler = (0, 0, g.uniform(-.9, .9)); o.scale = (g.uniform(.94, 1.04),) * 3; k += 1
+    br = tile(K, 'brick', 'red_brick_03', 1.1, '#8a6a5a', rough=.95); OX, OY = .62, 1.75; K.box('wl', (4, .3, 3), br, 0, loc=(OX - 2.32, OY + .15, 1.0)); K.box('wr', (3, .3, 3), br, 0, loc=(OX + 1.82, OY + .15, 1.0)); K.box('wt', (.66, .3, 2), br, 0, loc=(OX, OY + .15, 1.52)); K.box('wb', (.66, .3, .7), br, 0, loc=(OX, OY + .15, -.25))
+    def fire(n, l, p): q = noi(n, l, 7, 5, .6); [setattr(z, 'noise_dimensions', '4D') or setattr(z, 'name', 'FLICK') for z in n if z.type == 'TEX_NOISE']; c = n.new('ShaderNodeTexCoord'); s = n.new('ShaderNodeSeparateXYZ'); l.new(c.outputs['Generated'], s.inputs[0]); h = math_(n, l, 'SUBTRACT', math_(n, l, 'ADD', q, .30), math_(n, l, 'MULTIPLY', s.outputs[2], .75)); l.new(ramp(n, l, h, (.10, '#120200'), (.34, '#7a1502'), (.50, '#ff5a0c'), (.68, '#ffa632'), (.85, '#ffe08a')), p.inputs['Emission Color'])
+    S['fire'] = K.mat('fire', '#000000', 1, emit=5., tex=fire); o = K.box('fire', (.70, .01, .55), S['fire'], 0, loc=(OX, OY + .28, .34)); o.visible_shadow = False
+    S['F'] = [K.point((OX - .05, OY - .05, .36), 60, '#ff7a26', .07), K.point((-.55, -.17, .30), 16., '#ffb068', .016)]; S['F'][0].data.energy = 18; S['rake'] = S['F'][1]; S['door'] = K.box('door', (.004, .5, .5), K.mat('irond', '#15100d', .8), 0, loc=(-.40, .2, .2)); [setattr(S['door'], v, False) for v in ('visible_camera', 'visible_diffuse', 'visible_glossy')]
+    S['fill'] = K.area((.6, -.9, .8), (0, 0, 0), .7, 1.0, '#8fa0c8'); S['st'] = [steam(K, (.05, .10, .034), .02), steam(K, (-.05, .26, .034), .02)]; S['motes'] = motes(K, ((-.3, -.2, .02), (.3, .5, .35)), 60, .0005, '#ffd9a8'); S['cam'] = K.cam(70, 4.); return S
+P = (TX, TY, .034); BACK = W.b(2) + .1
+CAM = [(0, (.115, -.255, .110), (-.020, .010, .030), 52, 5.6), (FIND, (.075, -.215, .165), (.004, -.030, .032), 54, 5.6), (W.a(1) + 1.5, (.032, -.160, .175), (P[0], P[1] + .002, .032), 60, 5.6), (BACK, (.026, -.152, .175), (P[0], P[1] + .002, .032), 62, 5.6), (BACK + 2.6, (.020, -.46, .33), (.004, .055, .020), 50, 5.), (DURATION, (.0, -.62, .45), (.0, .10, .020), 46, 5.)]
+def frame(bpy, ctx, S, i, t):
+    K = S['K']; f = 1 + .13 * nz(t * .55, 2) + .07 * nz(t * 1.3, 5); k = ease(-1.3, FIND + .1, t); S['door'].location = (-.40, mix(.10, .50, k), .2); w = ease(BACK, BACK + 2.4, t); S['rake'].location = (-.55 + .004 * nz(t * .8, 3), -.17, .300 + .006 * nz(t * .9, 8) + .16 * w); S['rake'].data.energy = f * mix(15., 26., w); S['F'][0].data.energy = 16 * f * mix(.75, 1.5, w); S['fire'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 5 * f
+    for n in S['fire'].node_tree.nodes:
+        if n.name.startswith('FLICK'): n.inputs['W'].default_value = t * 1.4
+    for j, s in enumerate(S['st']): s(t + 3 * j)
+    S['motes'](t); shoot(S, CAM, t, mix(-.46 - .09 * ease(FIND - .6, W.a(1) + 1., t), -.24, ease(BACK, BACK + 2.4, t)), .5, focus=np.array(P) if t < BACK + .5 else np.array(CAM[-1][2]) * 0 + mix(np.array(P), np.array([0, .02, .03]), ease(BACK + .5, BACK + 2, t)))

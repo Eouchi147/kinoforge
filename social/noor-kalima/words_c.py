@@ -1,0 +1,14 @@
+"""Kalima, third set: Ramadan, sabr, sakina, sawm, shukr, sidq, sura, tawakkul, waswas, zakat. The form of FILMS is in film.py.
+gold = {(line, sentence): the word that is written in gold inside that sentence}, marks = {word of the script: how it is written, where a mark carries the meaning}; film.py may use them or not."""
+FILMS = {
+ 'kalima-ramadan': dict(word='رمضان', shade='c:rain', gold={(0, 2): 'رمضان'}, draw={(0, 0): 'c_hotsand', (2, 0): 'c_drycup', (3, 2): 'c_firstrain', (5, 0): 'c_openbook'}),
+ 'kalima-sabr': dict(word='الصبر', shade='c:aloe', gold={(1, 0): 'الصبر'}, marks={'الصَّبِرُ': 'الصَّبِر', 'الصَّبْرُ': 'الصَّبْر'}, draw={(0, 0): 'c_jar', (2, 3): 'c_fray', (3, 5): 'c_wave', (5, 0): 'c_tear'}, verse=(5, ['إِنَّ ٱللَّهَ مَعَ', 'ٱلصَّٰبِرِينَ'], '002153', 10.55, 16.0, 'Indeed, Allah is with the patient.', "Qur'an 2:153")),
+ 'kalima-sakina': dict(word='السكينة', shade='c:calm', gold={(2, 1): 'السكينة'}, draw={(0, 1): 'c_rear', (1, 1): 'c_cloudlow', (3, 3): 'c_shoes', (5, 1): 'c_rehal'}, verse=(4, ['هُوَ ٱلَّذِىٓ أَنزَلَ', 'ٱلسَّكِينَةَ فِى قُلُوبِ', 'ٱلْمُؤْمِنِينَ لِيَزْدَادُوٓا۟', 'إِيمَٰنًۭا مَّعَ إِيمَٰنِهِمْ'], '048004', .5, 16.05, "It is He who sent down sakina|into the believers' hearts,|to add faith to their faith.", "Qur'an 48:4")),
+ 'kalima-sawm': dict(word='الصوم', shade='c:still', gold={(2, 0): 'الصوم'}, draw={(1, 0): 'c_horsestand', (1, 1): 'c_zenith', (3, 0): 'c_ratab', (5, 0): 'c_plate'}),
+ 'kalima-shukr': dict(word='الشكور', shade='c:dates', gold={(1, 0): 'شكورًا'}, draw={(0, 1): 'c_camelbush', (3, 2): 'c_sevenears', (4, 0): 'c_dogwell', (5, 0): 'c_khuff'}, verse=(3, ['لِيُوَفِّيَهُمْ أُجُورَهُمْ', 'وَيَزِيدَهُم مِّن فَضْلِهِۦٓ', 'إِنَّهُۥ غَفُورٌۭ شَكُورٌۭ'], '035030', .55, 14.4, 'That He may pay them in full|and give them more of His bounty.|He is Forgiving, Appreciative.', "Qur'an 35:30")),
+ 'kalima-sidq': dict(word='الصدق', shade='c:stake', gold={(2, 0): 'الصدق'}, marks={'وَالصِّدِّيقُ': 'والصِّدّيق', 'صِدِّيقًا': 'صِدّيقًا', 'الصَّدِيقُ': 'الصَّديق'}, draw={(0, 0): 'c_phone', (1, 1): 'c_spear', (2, 1): 'c_beam', (3, 1): 'c_rings'}),
+ 'kalima-sura': dict(word='سورة', shade='c:arch', gold={(3, 0): 'سورة'}, draw={(0, 3): 'c_arrows', (3, 2): 'c_wall', (3, 4): 'c_levels', (5, 2): 'c_shutdoor'}),
+ 'kalima-tawakkul': dict(word='التوكل', shade='c:home', draw={(0, 3): 'c_table', (1, 1): 'c_lean', (4, 1): 'c_nest', (5, 0): 'c_hoe'}),
+ 'kalima-waswas': dict(word='أعوذ بالله', shade='c:reeds', draw={(1, 0): 'c_khalkhal', (1, 1): 'c_gazelle', (5, 1): 'c_lamp', (6, 1): 'c_path'}, verse=(5, ['مِن شَرِّ ٱلْوَسْوَاسِ', 'ٱلْخَنَّاسِ'], '114004', .4, 6.4, 'From the evil of the whisperer|who shrinks back.', "Qur'an 114:4")),
+ 'kalima-zakat': dict(word='الزكاة', shade='c:wheat', gold={(0, 2): 'زكا', (1, 1): 'الزكاة'}, draw={(0, 1): 'c_calc', (1, 0): 'c_grow', (4, 2): 'c_foal', (5, 1): 'c_datemount'}),
+}

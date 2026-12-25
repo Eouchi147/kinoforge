@@ -1,0 +1,333 @@
+{
+"film": "real-again",
+"fps": 24,
+"frames": 1226,
+"fade": 10,
+"shots": [
+{
+"line": "You promised you",
+"set": "count",
+"scene": "life",
+"shot": 100,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 65
+},
+{
+"line": "And you did",
+"set": "falls",
+"scene": "life",
+"shot": 101,
+"at": 2.5,
+"pos": 230,
+"first": 55,
+"frames": 64
+},
+{
+"line": "Now a voice",
+"set": "corner",
+"scene": "life",
+"shot": 102,
+"at": 4.7700000000000005,
+"pos": 230,
+"first": 109,
+"frames": 54
+},
+{
+"line": "don't even pray",
+"set": "rolled",
+"scene": "life",
+"shot": 103,
+"at": 6.57,
+"pos": 230,
+"first": 153,
+"frames": 89
+},
+{
+"line": "Before you listen",
+"set": "dunes",
+"scene": "desert",
+"shot": 1,
+"at": 9.870000000000001,
+"pos": 230,
+"first": 232,
+"frames": 81
+},
+{
+"line": "A man is",
+"set": "prints",
+"scene": "desert",
+"shot": 4,
+"at": 12.830000000000002,
+"pos": 230,
+"first": 303,
+"frames": 63
+},
+{
+"line": "His camel runs",
+"set": "rope",
+"scene": "b_things",
+"shot": 19,
+"at": 15.030000000000001,
+"pos": 230,
+"first": 356,
+"frames": 103
+},
+{
+"line": "He looks everywhere",
+"set": "empty",
+"scene": "b_plain",
+"shot": 29,
+"at": 18.900000000000002,
+"pos": 230,
+"first": 449,
+"frames": 67
+},
+{
+"line": "So he lies",
+"set": "tree",
+"scene": "b_plain",
+"shot": 37,
+"at": 21.3,
+"pos": 230,
+"first": 506,
+"frames": 105
+},
+{
+"line": "He opens his",
+"set": "eyes",
+"scene": "life",
+"shot": 106,
+"at": 25.240000000000002,
+"pos": 230,
+"first": 601,
+"frames": 46
+},
+{
+"line": "And the camel",
+"set": "shadow",
+"scene": "life",
+"shot": 104,
+"at": 26.740000000000002,
+"pos": 230,
+"first": 637,
+"frames": 88
+},
+{
+"line": "Can you imagine",
+"set": "skin",
+"scene": "life",
+"shot": 105,
+"at": 30.01,
+"pos": 230,
+"first": 715,
+"frames": 63
+},
+{
+"line": "The Prophet, peace",
+"set": "city",
+"scene": "b_city",
+"shot": 9,
+"at": 32.190000000000005,
+"pos": 230,
+"first": 768,
+"frames": 75
+},
+{
+"line": "God is happier",
+"set": "green",
+"scene": "desert",
+"shot": 12,
+"at": 34.910000000000004,
+"pos": 230,
+"first": 833,
+"frames": 49
+},
+{
+"line": "when you come",
+"set": "unroll",
+"scene": "life",
+"shot": 107,
+"at": 36.550000000000004,
+"pos": 230,
+"first": 872,
+"frames": 62
+},
+{
+"line": "Not angry that",
+"set": "lies",
+"scene": "life",
+"shot": 108,
+"at": 38.7,
+"pos": 230,
+"first": 924,
+"frames": 87
+},
+{
+"line": "So stop. Regret",
+"set": "water",
+"scene": "d_today",
+"shot": 0,
+"at": 41.93,
+"pos": 230,
+"first": 1001,
+"frames": 84
+},
+{
+"line": "And if you",
+"set": "one",
+"scene": "life",
+"shot": 109,
+"at": 44.99,
+"pos": 230,
+"first": 1075,
+"frames": 73
+},
+{
+"line": "The door is",
+"set": "open",
+"scene": "life",
+"shot": 110,
+"at": 47.61,
+"pos": 230,
+"first": 1138,
+"frames": 88
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You promised you would never do it again.",
+"sub": "وعدتَ ألا تفعلها مرة أخرى.",
+"at": 0.0,
+"secs": 2.5
+},
+{
+"kind": "line",
+"text": "And you did it again.",
+"sub": "ثم فعلتها.",
+"at": 2.5,
+"secs": 1.95
+},
+{
+"kind": "line",
+"text": "Now a voice in your head says:",
+"sub": "والآن صوت في رأسك يقول:",
+"at": 4.77,
+"secs": 1.8
+},
+{
+"kind": "line",
+"text": "don't even pray. You are a fake.",
+"sub": "لا تصلِّ، فأنت منافق.",
+"at": 6.57,
+"secs": 2.98
+},
+{
+"kind": "line",
+"text": "Before you listen to it, hear this story.",
+"sub": "قبل أن تصدّقه، اسمع هذه القصة.",
+"at": 9.87,
+"secs": 2.96
+},
+{
+"kind": "line",
+"text": "A man is alone in the desert.",
+"sub": "رجل وحده في الصحراء.",
+"at": 12.83,
+"secs": 2.2
+},
+{
+"kind": "line",
+"text": "His camel runs away, with all his food and water.",
+"sub": "هربت ناقته وعليها طعامه وشرابه.",
+"at": 15.03,
+"secs": 3.55
+},
+{
+"kind": "line",
+"text": "He looks everywhere. Nothing.",
+"sub": "بحث في كل مكان، فلم يجد شيئًا.",
+"at": 18.9,
+"secs": 2.4
+},
+{
+"kind": "line",
+"text": "So he lies down under a tree, and waits to die.",
+"sub": "فاضطجع في ظل شجرة ينتظر الموت.",
+"at": 21.3,
+"secs": 3.62
+},
+{
+"kind": "line",
+"text": "He opens his eyes.",
+"sub": "ثم فتح عينيه.",
+"at": 25.24,
+"secs": 1.5
+},
+{
+"kind": "line",
+"text": "And the camel is standing right there.",
+"sub": "فإذا الناقة قائمة عنده.",
+"at": 26.74,
+"secs": 2.95
+},
+{
+"kind": "line",
+"text": "Can you imagine that joy?",
+"sub": "هل تتخيّل تلك الفرحة؟",
+"at": 30.01,
+"secs": 2.18
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, said:",
+"sub": "قال النبي ﷺ:",
+"at": 32.19,
+"secs": 2.72
+},
+{
+"kind": "line",
+"text": "God is happier than that man",
+"sub": "إن الله أشدّ فرحًا من ذلك الرجل",
+"at": 34.91,
+"secs": 1.64
+},
+{
+"kind": "line",
+"text": "when you come back to Him.",
+"sub": "حين تتوب إليه.",
+"at": 36.55,
+"secs": 1.83
+},
+{
+"kind": "line",
+"text": "Not angry that you returned. Happy.",
+"sub": "لا يغضب من رجوعك، بل يفرح به.",
+"at": 38.7,
+"secs": 2.91
+},
+{
+"kind": "line",
+"text": "So stop. Regret it. Ask Him.",
+"sub": "فتوقّف، واندم، واسأله.",
+"at": 41.93,
+"secs": 3.06
+},
+{
+"kind": "line",
+"text": "And if you fall again, come back again.",
+"sub": "وإن سقطت مرة أخرى، فارجع مرة أخرى.",
+"at": 44.99,
+"secs": 2.62
+},
+{
+"kind": "line",
+"text": "The door is still open.",
+"sub": "فالباب ما زال مفتوحًا.",
+"at": 47.61,
+"secs": 1.96
+}
+]
+}

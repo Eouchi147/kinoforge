@@ -1,0 +1,344 @@
+{
+"film": "culture-divorce",
+"fps": 24,
+"frames": 1420,
+"fade": 10,
+"shots": [
+{
+"line": "She is divorced",
+"set": "cup",
+"scene": "custom",
+"shot": 48,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 71
+},
+{
+"line": "Like something",
+"set": "cup",
+"scene": "custom",
+"shot": 49,
+"at": 2.76,
+"pos": 240,
+"first": 61,
+"frames": 153
+},
+{
+"line": "Culture says: who",
+"set": "tag",
+"scene": "custom",
+"shot": 52,
+"at": 8.69,
+"pos": 220,
+"first": 204,
+"frames": 77
+},
+{
+"line": "Culture says: stay",
+"set": "lock",
+"scene": "custom",
+"shot": 53,
+"at": 11.489999999999998,
+"pos": 220,
+"first": 271,
+"frames": 81
+},
+{
+"line": "Culture says: think",
+"set": "name",
+"scene": "custom",
+"shot": 55,
+"at": 14.469999999999999,
+"pos": 330,
+"first": 342,
+"frames": 85
+},
+{
+"line": "Now look at the house",
+"set": "street",
+"scene": "b_city",
+"shot": 1,
+"at": 17.59,
+"pos": 330,
+"first": 417,
+"frames": 91
+},
+{
+"line": "His first wife",
+"set": "necklace",
+"scene": "b_things",
+"shot": 23,
+"at": 20.97,
+"pos": 230,
+"first": 498,
+"frames": 101
+},
+{
+"line": "And after her",
+"set": "rooms",
+"scene": "custom",
+"shot": 63,
+"at": 24.729999999999997,
+"pos": 330,
+"first": 589,
+"frames": 128
+},
+{
+"line": "Widows",
+"set": "rooms",
+"scene": "custom",
+"shot": 64,
+"at": 29.669999999999995,
+"pos": 330,
+"first": 707,
+"frames": 75
+},
+{
+"line": "And we call them",
+"set": "city",
+"scene": "b_city",
+"shot": 2,
+"at": 32.35999999999999,
+"pos": 330,
+"first": 772,
+"frames": 76
+},
+{
+"line": "Not second choice",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 35.11999999999999,
+"pos": 330,
+"first": 838,
+"frames": 90
+},
+{
+"line": "Divorce is hard",
+"set": "robe",
+"scene": "custom",
+"shot": 56,
+"at": 38.44999999999999,
+"pos": 240,
+"first": 918,
+"frames": 79
+},
+{
+"line": "First, try",
+"set": "talk",
+"scene": "custom",
+"shot": 57,
+"at": 41.32999999999999,
+"pos": 330,
+"first": 987,
+"frames": 56
+},
+{
+"line": "But if it ends",
+"set": "leave",
+"scene": "custom",
+"shot": 58,
+"at": 43.26999999999999,
+"pos": 220,
+"first": 1033,
+"frames": 121
+},
+{
+"line": "It says God",
+"set": "falaj",
+"scene": "custom",
+"shot": 59,
+"at": 47.85999999999999,
+"pos": 220,
+"first": 1144,
+"frames": 64
+},
+{
+"line": "from His plenty",
+"set": "falaj",
+"scene": "custom",
+"shot": 60,
+"at": 50.11999999999999,
+"pos": 270,
+"first": 1198,
+"frames": 62
+},
+{
+"line": "So say her name",
+"set": "cup",
+"scene": "custom",
+"shot": 50,
+"at": 52.28999999999999,
+"pos": 330,
+"first": 1250,
+"frames": 65
+},
+{
+"line": "She is not a warning",
+"set": "cup",
+"scene": "custom",
+"shot": 51,
+"at": 54.56999999999999,
+"pos": 270,
+"first": 1305,
+"frames": 115
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "She is divorced. So people lower their voices.",
+"sub": "هي مطلّقة، فيخفض الناس أصواتهم.",
+"at": 0.0,
+"secs": 2.76
+},
+{
+"kind": "line",
+"text": "Like something in her is broken.",
+"sub": "كأن شيئًا فيها قد انكسر.",
+"at": 2.76,
+"secs": 1.94
+},
+{
+"kind": "line",
+"text": "Nothing is broken. Except the way we talk.",
+"sub": "لا شيء مكسور، إلا طريقة كلامنا.",
+"at": 4.7,
+"secs": 3.67
+},
+{
+"kind": "line",
+"text": "Culture says: who will marry her now?",
+"sub": "العادات تقول: من سيتزوّجها الآن؟",
+"at": 8.69,
+"secs": 2.8
+},
+{
+"kind": "line",
+"text": "Culture says: stay, even if he hurts you.",
+"sub": "والعادات تقول: ابقي ولو آذاكِ.",
+"at": 11.49,
+"secs": 2.98
+},
+{
+"kind": "line",
+"text": "Culture says: think of our name.",
+"sub": "والعادات تقول: فكّري في سمعتنا.",
+"at": 14.47,
+"secs": 2.8
+},
+{
+"kind": "line",
+"text": "Now look at the house of the Prophet, peace be upon him.",
+"sub": "والآن انظر إلى بيت النبي ﷺ.",
+"at": 17.59,
+"secs": 3.38
+},
+{
+"kind": "line",
+"text": "His first wife, the love of his life,",
+"sub": "زوجته الأولى، حبّ حياته،",
+"at": 20.97,
+"secs": 2.26
+},
+{
+"kind": "line",
+"text": "had been married before.",
+"sub": "كانت متزوّجة من قبل.",
+"at": 23.23,
+"secs": 1.5
+},
+{
+"kind": "line",
+"text": "And after her?",
+"sub": "وبعدها؟",
+"at": 24.73,
+"secs": 1.02
+},
+{
+"kind": "line",
+"text": "All of his wives, except one,",
+"sub": "كل زوجاته، إلا واحدة،",
+"at": 25.75,
+"secs": 2.34
+},
+{
+"kind": "line",
+"text": "had been married before him.",
+"sub": "سبق لهنّ الزواج قبله.",
+"at": 28.09,
+"secs": 1.58
+},
+{
+"kind": "line",
+"text": "Widows, and divorced women.",
+"sub": "أرامل ومطلّقات.",
+"at": 29.67,
+"secs": 2.37
+},
+{
+"kind": "line",
+"text": "And we call them the mothers of the believers.",
+"sub": "ونحن نسمّيهنّ أمّهات المؤمنين.",
+"at": 32.36,
+"secs": 2.76
+},
+{
+"kind": "line",
+"text": "Not second choice. Mothers of us all.",
+"sub": "لسن خيارًا ثانيًا، بل أمّهاتنا جميعًا.",
+"at": 35.12,
+"secs": 3.01
+},
+{
+"kind": "line",
+"text": "Divorce is hard. Nobody dreams of it.",
+"sub": "الطلاق صعب، ولا أحد يحلم به.",
+"at": 38.45,
+"secs": 2.88
+},
+{
+"kind": "line",
+"text": "First, try to make peace.",
+"sub": "فحاولا الصلح أولًا.",
+"at": 41.33,
+"secs": 1.94
+},
+{
+"kind": "line",
+"text": "But if it ends, the Qur'an does not say: her life is over.",
+"sub": "لكن إن انتهى، فالقرآن لا يقول إن حياتها انتهت.",
+"at": 43.27,
+"secs": 4.27
+},
+{
+"kind": "line",
+"text": "It says God will give each of them enough,",
+"sub": "بل يقول إن الله يغني كلًّا منهما،",
+"at": 47.86,
+"secs": 2.26
+},
+{
+"kind": "line",
+"text": "from His plenty.",
+"sub": "من سعته.",
+"at": 50.12,
+"secs": 1.85
+},
+{
+"kind": "line",
+"text": "So say her name in your normal voice.",
+"sub": "فاذكر اسمها بصوتك العادي.",
+"at": 52.29,
+"secs": 2.28
+},
+{
+"kind": "line",
+"text": "She is not a warning. She is your sister.",
+"sub": "ليست عبرة، بل هي أختك.",
+"at": 54.57,
+"secs": 3.11
+}
+]
+}

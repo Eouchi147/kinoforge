@@ -1,0 +1,554 @@
+{
+"film": "days-9",
+"fps": 24,
+"frames": 2050,
+"fade": 10,
+"shots": [
+{
+"line": "Long ago, a great king",
+"set": "far",
+"scene": "omens2",
+"shot": 50,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 80
+},
+{
+"line": "He came to a place",
+"set": "between",
+"scene": "omens2",
+"shot": 51,
+"at": 3.145,
+"pos": 330,
+"first": 70,
+"frames": 58
+},
+{
+"line": "And the people there",
+"set": "village",
+"scene": "omens2",
+"shot": 52,
+"at": 5.134,
+"pos": 330,
+"first": 118,
+"frames": 102
+},
+{
+"line": "Two peoples come",
+"set": "ruin",
+"scene": "omens2",
+"shot": 53,
+"at": 8.969000000000001,
+"pos": 330,
+"first": 210,
+"frames": 91
+},
+{
+"line": "Gog and Magog",
+"set": "dark",
+"scene": "omens2",
+"shot": 54,
+"at": 12.324000000000002,
+"pos": 330,
+"first": 291,
+"frames": 55
+},
+{
+"line": "Build us a wall",
+"set": "cloth",
+"scene": "omens2",
+"shot": 55,
+"at": 14.207,
+"pos": 330,
+"first": 336,
+"frames": 87
+},
+{
+"line": "He said: what God",
+"set": "coins",
+"scene": "omens2",
+"shot": 56,
+"at": 17.405,
+"pos": 330,
+"first": 413,
+"frames": 101
+},
+{
+"line": "But help me",
+"set": "tools",
+"scene": "omens2",
+"shot": 57,
+"at": 21.220000000000002,
+"pos": 330,
+"first": 504,
+"frames": 66
+},
+{
+"line": "Bring me blocks",
+"set": "iron",
+"scene": "omens2",
+"shot": 58,
+"at": 23.528000000000002,
+"pos": 330,
+"first": 560,
+"frames": 38
+},
+{
+"line": "They filled the gap",
+"set": "grow",
+"scene": "omens2",
+"shot": 59,
+"at": 24.727000000000004,
+"pos": 330,
+"first": 588,
+"frames": 62
+},
+{
+"line": "Blow!",
+"set": "fire",
+"scene": "omens2",
+"shot": 60,
+"at": 26.883000000000003,
+"pos": 330,
+"first": 640,
+"frames": 73
+},
+{
+"line": "Then he poured",
+"set": "copper",
+"scene": "omens2",
+"shot": 61,
+"at": 29.520000000000003,
+"pos": 330,
+"first": 703,
+"frames": 91
+},
+{
+"line": "They could not climb",
+"set": "stand",
+"scene": "omens2",
+"shot": 62,
+"at": 32.895,
+"pos": 330,
+"first": 784,
+"frames": 76
+},
+{
+"line": "And he did not say",
+"set": "bare",
+"scene": "omens2",
+"shot": 63,
+"at": 35.622,
+"pos": 330,
+"first": 850,
+"frames": 69
+},
+{
+"line": "He said: this is a mercy",
+"set": "valley",
+"scene": "omens2",
+"shot": 64,
+"at": 38.092,
+"pos": 330,
+"first": 909,
+"frames": 83
+},
+{
+"line": "And when my Lord's promise",
+"set": "fall",
+"scene": "omens2",
+"shot": 65,
+"at": 41.126999999999995,
+"pos": 330,
+"first": 982,
+"frames": 100
+},
+{
+"line": "Where is it",
+"set": "map",
+"scene": "silver",
+"shot": 1,
+"at": 44.888999999999996,
+"pos": 330,
+"first": 1072,
+"frames": 85
+},
+{
+"line": "The honest answer",
+"set": "mist",
+"scene": "hira",
+"shot": 26,
+"at": 48.013,
+"pos": 330,
+"first": 1147,
+"frames": 91
+},
+{
+"line": "But one day",
+"set": "hole",
+"scene": "omens2",
+"shot": 66,
+"at": 51.367,
+"pos": 330,
+"first": 1228,
+"frames": 63
+},
+{
+"line": "They pour down",
+"set": "flood",
+"scene": "omens2",
+"shot": 67,
+"at": 53.57,
+"pos": 330,
+"first": 1281,
+"frames": 64
+},
+{
+"line": "The first of them",
+"set": "lake",
+"scene": "omens2",
+"shot": 68,
+"at": 55.852000000000004,
+"pos": 330,
+"first": 1335,
+"frames": 71
+},
+{
+"line": "The last of them",
+"set": "bed",
+"scene": "omens2",
+"shot": 69,
+"at": 58.364000000000004,
+"pos": 330,
+"first": 1396,
+"frames": 63
+},
+{
+"line": "there used to be",
+"set": "boat",
+"scene": "omens2",
+"shot": 70,
+"at": 60.603,
+"pos": 330,
+"first": 1449,
+"frames": 69
+},
+{
+"line": "No army can",
+"set": "arms",
+"scene": "b_plain",
+"shot": 30,
+"at": 63.057,
+"pos": 330,
+"first": 1508,
+"frames": 53
+},
+{
+"line": "So Jesus and",
+"set": "peak",
+"scene": "omens2",
+"shot": 71,
+"at": 64.842,
+"pos": 330,
+"first": 1551,
+"frames": 81
+},
+{
+"line": "They pray",
+"set": "mats",
+"scene": "omens2",
+"shot": 72,
+"at": 67.79299999999999,
+"pos": 330,
+"first": 1622,
+"frames": 45
+},
+{
+"line": "And in one night",
+"set": "gone",
+"scene": "omens2",
+"shot": 73,
+"at": 69.26299999999999,
+"pos": 330,
+"first": 1657,
+"frames": 68
+},
+{
+"line": "Not with a sword",
+"set": "worm",
+"scene": "omens2",
+"shot": 74,
+"at": 71.65499999999999,
+"pos": 330,
+"first": 1715,
+"frames": 108
+},
+{
+"line": "The earth gives",
+"set": "fruit",
+"scene": "omens2",
+"shot": 75,
+"at": 75.74099999999999,
+"pos": 330,
+"first": 1813,
+"frames": 54
+},
+{
+"line": "Life is good",
+"set": "flock",
+"scene": "desert",
+"shot": 12,
+"at": 77.56799999999998,
+"pos": 330,
+"first": 1857,
+"frames": 39
+},
+{
+"line": "And then one morning",
+"set": "bench",
+"scene": "omens2",
+"shot": 76,
+"at": 78.80299999999998,
+"pos": 330,
+"first": 1886,
+"frames": 64
+},
+{
+"line": "and the light is",
+"set": "west",
+"scene": "omens2",
+"shot": 77,
+"at": 81.02099999999999,
+"pos": 330,
+"first": 1940,
+"frames": 110
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Long ago, a great king travelled the earth.",
+"sub": "قديمًا، طاف ملك عظيم في الأرض.",
+"at": 0.0,
+"secs": 3.145
+},
+{
+"kind": "line",
+"text": "He came to a place between two mountains.",
+"sub": "حتى بلغ مكانًا بين جبلين.",
+"at": 3.145,
+"secs": 1.989
+},
+{
+"kind": "line",
+"text": "And the people there begged him for help.",
+"sub": "فاستغاث به أهله.",
+"at": 5.134,
+"secs": 3.515
+},
+{
+"kind": "line",
+"text": "Two peoples come through this gap and destroy everything.",
+"sub": "قوم يأتون من هنا ويفسدون كل شيء.",
+"at": 8.969,
+"secs": 3.355
+},
+{
+"kind": "line",
+"text": "Gog and Magog.",
+"sub": "يأجوج ومأجوج.",
+"at": 12.324,
+"secs": 1.883
+},
+{
+"kind": "line",
+"text": "Build us a wall, and we will pay you.",
+"sub": "ابنِ لنا سدًّا، ونجعل لك أجرًا.",
+"at": 14.207,
+"secs": 2.878
+},
+{
+"kind": "line",
+"text": "He said: what God gave me is better than your money.",
+"sub": "قال: ما مكّنّي فيه ربي خير.",
+"at": 17.405,
+"secs": 3.815
+},
+{
+"kind": "line",
+"text": "But help me with your hands.",
+"sub": "فأعينوني بقوة.",
+"at": 21.22,
+"secs": 1.988
+},
+{
+"kind": "line",
+"text": "Bring me blocks of iron.",
+"sub": "آتوني زبر الحديد، أي قطعه الكبيرة.",
+"at": 23.528,
+"secs": 1.199
+},
+{
+"kind": "line",
+"text": "They filled the gap from side to side.",
+"sub": "فملؤوا ما بين الجبلين.",
+"at": 24.727,
+"secs": 2.156
+},
+{
+"kind": "line",
+"text": "Blow! And the iron turned to fire.",
+"sub": "قال: انفخوا، حتى صار الحديد نارًا.",
+"at": 26.883,
+"secs": 2.637
+},
+{
+"kind": "line",
+"text": "Then he poured melted copper over it.",
+"sub": "ثم أفرغ عليه نحاسًا مذابًا.",
+"at": 29.52,
+"secs": 3.055
+},
+{
+"kind": "line",
+"text": "They could not climb it. They could not break it.",
+"sub": "فما استطاعوا أن يصعدوه، ولا أن يثقبوه.",
+"at": 32.895,
+"secs": 2.727
+},
+{
+"kind": "line",
+"text": "And he did not say: look what I built.",
+"sub": "ولم يقل: انظروا ماذا بنيت.",
+"at": 35.622,
+"secs": 2.47
+},
+{
+"kind": "line",
+"text": "He said: this is a mercy from my Lord.",
+"sub": "قال: هذا رحمة من ربي.",
+"at": 38.092,
+"secs": 3.035
+},
+{
+"kind": "line",
+"text": "And when my Lord's promise comes, it will be dust.",
+"sub": "فإذا جاء وعد ربي جعله دكّاء، أي سوّاه بالأرض.",
+"at": 41.127,
+"secs": 3.442
+},
+{
+"kind": "line",
+"text": "Where is it? People have searched for centuries.",
+"sub": "أين هو؟ بحث الناس عنه قرونًا.",
+"at": 44.889,
+"secs": 3.124
+},
+{
+"kind": "line",
+"text": "The honest answer is: we do not know.",
+"sub": "والجواب الصادق: لا ندري.",
+"at": 48.013,
+"secs": 3.034
+},
+{
+"kind": "line",
+"text": "But one day, it opens.",
+"sub": "لكنه سيُفتح يومًا.",
+"at": 51.367,
+"secs": 2.203
+},
+{
+"kind": "line",
+"text": "They pour down from every hill.",
+"sub": "وهم من كل حدب ينسلون، أي يسرعون من كل مرتفع.",
+"at": 53.57,
+"secs": 2.282
+},
+{
+"kind": "line",
+"text": "The first of them reach a lake, and drink it.",
+"sub": "يمرّ أولهم ببحيرة فيشربون ما فيها.",
+"at": 55.852,
+"secs": 2.512
+},
+{
+"kind": "line",
+"text": "The last of them pass and say:",
+"sub": "ويمرّ آخرهم فيقولون:",
+"at": 58.364,
+"secs": 2.239
+},
+{
+"kind": "line",
+"text": "there used to be water here.",
+"sub": "لقد كان بهذه مرّة ماء.",
+"at": 60.603,
+"secs": 2.134
+},
+{
+"kind": "line",
+"text": "No army can stop them.",
+"sub": "لا يقدر عليهم جيش.",
+"at": 63.057,
+"secs": 1.785
+},
+{
+"kind": "line",
+"text": "So Jesus and his people do the only thing left.",
+"sub": "فيفعل عيسى عليه السلام وأصحابه الشيء الوحيد الباقي.",
+"at": 64.842,
+"secs": 2.951
+},
+{
+"kind": "line",
+"text": "They pray.",
+"sub": "يدعون الله.",
+"at": 67.793,
+"secs": 1.15
+},
+{
+"kind": "line",
+"text": "And in one night, it is over.",
+"sub": "وفي ليلة واحدة يموتون كلهم، كموت نفس واحدة.",
+"at": 69.263,
+"secs": 2.392
+},
+{
+"kind": "line",
+"text": "Not with a sword. With something as small as a worm.",
+"sub": "لا بسيف، بل بدود صغير.",
+"at": 71.655,
+"secs": 3.766
+},
+{
+"kind": "line",
+"text": "The earth gives its fruit again.",
+"sub": "وتخرج الأرض ثمرتها من جديد.",
+"at": 75.741,
+"secs": 1.827
+},
+{
+"kind": "line",
+"text": "Life is good.",
+"sub": "ويطيب العيش.",
+"at": 77.568,
+"secs": 1.235
+},
+{
+"kind": "line",
+"text": "And then one morning, people look at the sky,",
+"sub": "ثم في صباح ما، ينظر الناس إلى السماء،",
+"at": 78.803,
+"secs": 2.218
+},
+{
+"kind": "line",
+"text": "and the light is on the wrong side.",
+"sub": "فإذا النور يأتي من الجهة الأخرى.",
+"at": 81.021,
+"secs": 2.877
+}
+]
+}

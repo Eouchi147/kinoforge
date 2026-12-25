@@ -516,13 +516,18 @@
      "النبي",
      37.84,
      38.14
+    ],
+    [
+     "ﷺ",
+     38.14,
+     38.64
     ]
    ],
    "gold": 0,
-   "width": 1120,
+   "width": 1190,
    "t": [
     37.2,
-    38.14
+    38.64
    ]
   },
   {
@@ -747,7 +752,7 @@
   [
    2.24,
    6.09,
-   "And before you think,|you say: al-hamdu lillah."
+   "And before you think, you|say: al-hamdu lillah."
   ],
   [
    6.17,
@@ -787,7 +792,7 @@
   [
    24.09,
    26.61,
-   "and the sick say it in their bed."
+   "and the sick say|it in their bed."
   ],
   [
    26.69,
@@ -818,7 +823,7 @@
   [
    46.13,
    48.89,
-   "So tomorrow, when|they ask: how are you?"
+   "So tomorrow, when they|ask: how are you?"
   ],
   [
    48.97,
@@ -828,7 +833,7 @@
   [
    49.79,
    54.25,
-   "Knowing who you are saying it to."
+   "Knowing who you|are saying it to."
   ]
  ],
  "end": 53.93,

@@ -11,13 +11,14 @@ font = lambda n, s: ImageFont.truetype(str(H / n), s)
 PW = 2200; X1 = PW / 2 + 590
 
 from pen import order
+MORE = [__import__(p.stem) for p in sorted(H.glob('sketches_?.py'))]; pick = lambda n: next(getattr(m, n) for m in [sketches, *MORE] if hasattr(m, n))
 
 def page():
     A, T, G = [np.zeros((22000, PW), np.float32) for _ in range(3)]; T[:] = 1e3; y = 150; rows = []
     def ink(m, tt, g, px, py): q = np.s_[py:py + m.shape[0], px:px + m.shape[1]]; new = m > A[q]; A[q] = np.maximum(A[q], m); T[q] = np.where((m > .02) & new | (T[q] > 900), tt, T[q]); G[q] = np.maximum(G[q], m * g)
     for r in F['rows']:
         if 'draw' in r:
-            m, o, g, lo = sketches.draw(getattr(sketches, r['draw'])(), r.get('size', 1.)); t0, t1 = r['t']; y += r.get('up', 20); ink(m, t0 + o * (t1 - t0), g / np.maximum(m, .01), int(PW / 2 - m.shape[1] / 2), y); rows.append((y, y + m.shape[0])); y += m.shape[0] + 60; continue
+            m, o, g, lo = sketches.draw(pick(r['draw'])(), r.get('size', 1.)); t0, t1 = r['t']; y += r.get('up', 20); ink(m, t0 + o * (t1 - t0), g / np.maximum(m, .01), int(PW / 2 - m.shape[1] / 2), y); rows.append((y, y + m.shape[0])); y += m.shape[0] + 60; continue
         if 'verse' in r:
             t0, t1 = r['t']; f = font('AmiriQuran-Regular.ttf', r['size']); y += 150; y0 = y; L = [len(l) for l in r['verse']]; t = t0
             for l, n in zip(r['verse'], L):
@@ -73,6 +74,10 @@ def tree(m, t, at, side):
                 a2, b2, c2 = (sunny(x) + top for x in (A0, B, C)); e = c2 - a2; e = np.array([-e[1], e[0]]) / (np.linalg.norm(e) + 1e-6) * 9.5; cv2.fillPoly(m, [q(np.array([a2 + e * .3, b2 + e, c2, b2 - e, a2 - e * .3]))], 255, cv2.LINE_AA, 4)
 y_, x_ = np.mgrid[0:(PH + 2 * SO) // SC, 0:(PW + 2 * SO) // SC].astype(np.float32); LIGHT = 1.10 - .16 * np.abs((x_ * SC - SO) / PW - .6) - .05 * (y_ * SC - SO) / PH; UP = lambda y0=0: np.array([[SC, 0, -SO], [0, SC, y0 - SO], [0, 0, 1.]])
 
+TINT = np.ones(3, np.float32)
+if F.get('shade'):  # another window: "a:olive" is the class olive of shades_a.py, made with (PW, PH, SC, SO); its palm(t, cy) gives the shadow (0..1; below 0 is light that falls on the sheet) and where that piece starts, as palm does here; it may have LIGHT (like the one above) and TINT (the colour of the light)
+    a_, b_ = F['shade'].split(':'); SHADE = getattr(__import__('shades_' + a_), b_)(PW, PH, SC, SO); palm = SHADE.palm; LIGHT = getattr(SHADE, 'LIGHT', LIGHT); TINT = np.array(getattr(SHADE, 'TINT', TINT), np.float32)
+
 # camera: x, y of the point looked at, page pixels per screen pixel, tilt, turn; smooth curve through the lines
 from numpy import interp
 def keys():
@@ -104,7 +109,7 @@ def frame(t):
     if z > 1.5: a, g = (wp(cv2.GaussianBlur(m, (0, 0), z * .33)) for m in (A, G))
     else: a, g = wp(A, fl=cv2.INTER_CUBIC), wp(G)
     a = np.clip(a, 0, 1); tm = wp(T, 1e3); age = t - tm; on = a * np.clip(age / .05 + .5, 0, 1); pap, nx, ny, ed, tone = wp(PAPER, None), wp(NX), wp(NY), wp(EDGE), wp(TONE)
-    yy, xx = np.mgrid[0:Hh, 0:W].astype(np.float32); pm, y0 = palm(t, cy); sh, light = (cv2.warpPerspective(m, P @ u, (W, Hh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE) for m, u in ((pm, UP(y0)), (LIGHT, UP()))); light = light * (1 - .25 * sh); warm = np.stack([light, light * (.985 + .005 * sh), light * (.93 + .05 * sh)], -1)
+    yy, xx = np.mgrid[0:Hh, 0:W].astype(np.float32); pm, y0 = palm(t, cy); sh, light = (cv2.warpPerspective(m, P @ u, (W, Hh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE) for m, u in ((pm, UP(y0)), (LIGHT, UP()))); light = light * (1 - .25 * sh); warm = np.stack([light, light * (.985 + .005 * sh), light * (.93 + .05 * sh)], -1) * TINT
     col = (LINEN[None, None] * .985 + pap[..., None]) * warm; wet = np.exp(-np.clip(age, 0, 9) / .85) * on
     # a wet stroke darkens the paper round it, then dries a little lighter with a darker rim
     soak = cv2.GaussianBlur(wet, (0, 0), 7 / z) * (1 - on); col *= (1 - .10 * soak)[..., None]; dens = np.clip(.90 + .05 * tone + .09 * ed + .1 * wet, 0, 1); ink = INK[None, None] * (1 + .55 * (1 - wet) * (.5 + .3 * tone))[..., None] * light[..., None]; k = (on * dens * (1 - g))[..., None]; col = col * (1 - k) + ink * k

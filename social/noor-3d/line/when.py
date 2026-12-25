@@ -20,7 +20,7 @@ class film:
         """lead: seconds before the first word; wait: seconds of silence after line i, for the picture; src: the line from which the source is shown; look goes to say.js: top (lines that stand at the top), ink (dark words), logo (top of the logo in pixels)"""
         D = script(id); t = lead; s.L = []; clips = []; n = 0
         for i, b in enumerate(D['beats']):
-            F = sorted(glob.glob(f'{TAKES}/{id}-{i:02d}__*.json')); c = [len(x[0].split()) for x in b]; k = 0; T = None
+            F = sorted(glob.glob(f'{TAKES}/{id}-f{i:02d}__fd.json')); c = [len(x[0].split()) for x in b]; k = 0; T = None
             if F: T = json.load(open(F[0])); w = [x[0] for x in T['words']]; N = sum(c); e = [x[1] for x in T['words']] or [T['duration']]; w = w if len(w) == N else [w[min(len(w) - 1, round(j * (len(w) - 1) / max(1, N - 1)))] for j in range(N)] if w else [j * T['duration'] / N for j in range(N)]; clips.append([os.path.basename(F[0])[:-5] + '.mp3', round(t, 3)])
             off = 0.
             for (en, ar), m in zip(b, c):

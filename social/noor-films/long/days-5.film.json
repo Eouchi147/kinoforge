@@ -1,7 +1,7 @@
 {
 "film": "days-5",
 "fps": 24,
-"frames": 1609,
+"frames": 1617,
 "fade": 10,
 "shots": [
 {
@@ -222,27 +222,27 @@
 "at": 57.70900000000001,
 "pos": 330,
 "first": 1380,
-"frames": 63
+"frames": 62
 },
 {
 "line": "Because next",
 "set": "valley",
 "scene": "r_land",
 "shot": 10,
-"at": 59.93300000000001,
+"at": 59.89100000000001,
 "pos": 330,
-"first": 1433,
-"frames": 78
+"first": 1432,
+"frames": 81
 },
 {
-"line": "He warned",
+"line": "Every prophet warned",
 "set": "gate",
 "scene": "r_land",
 "shot": 6,
-"at": 62.75900000000001,
+"at": 62.82200000000001,
 "pos": 1180,
-"first": 1501,
-"frames": 108
+"first": 1503,
+"frames": 114
 }
 ],
 "words": [
@@ -270,7 +270,7 @@
 {
 "kind": "line",
 "text": "And in your hand is a very young tree.",
-"sub": "وفي يدك فسيلة صغيرة.",
+"sub": "وفي يدك فسيلة، أي نخلة صغيرة.",
 "at": 7.546,
 "secs": 3.187
 },
@@ -319,14 +319,14 @@
 {
 "kind": "line",
 "text": "and one of you has a young tree in his hand,",
-"sub": "وبيد أحدكم فسيلة،",
+"sub": "وفي يد أحدكم فسيلة،",
 "at": 23.68,
 "secs": 2.344
 },
 {
 "kind": "line",
 "text": "and he can plant it before it is over,",
-"sub": "فإن استطاع ألا يقوم حتى يغرسها،",
+"sub": "فإن استطاع أن لا تقوم حتى يغرسها،",
 "at": 26.024,
 "secs": 2.03
 },
@@ -426,21 +426,21 @@
 "text": "And you will need strong roots.",
 "sub": "وستحتاج إلى جذور قوية.",
 "at": 57.709,
-"secs": 2.224
+"secs": 2.182
 },
 {
 "kind": "line",
 "text": "Because next comes the greatest test of all.",
 "sub": "لأن القادم أعظم فتنة على الإطلاق.",
-"at": 59.933,
-"secs": 2.826
+"at": 59.891,
+"secs": 2.931
 },
 {
 "kind": "line",
-"text": "He warned about it more than anything else.",
+"text": "Every prophet warned his people about it.",
 "sub": "فتنة حذّر منها كل نبيّ.",
-"at": 62.759,
-"secs": 2.793
+"at": 62.822,
+"secs": 3.044
 }
 ]
 }

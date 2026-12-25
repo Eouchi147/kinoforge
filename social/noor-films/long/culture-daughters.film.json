@@ -1,0 +1,391 @@
+{
+"film": "culture-daughters",
+"fps": 24,
+"frames": 1418,
+"fade": 10,
+"shots": [
+{
+"line": "The baby is born",
+"set": "party",
+"scene": "custom",
+"shot": 17,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 77
+},
+{
+"line": "Because it is a girl",
+"set": "band",
+"scene": "custom",
+"shot": 19,
+"at": 3.0,
+"pos": 330,
+"first": 67,
+"frames": 48
+},
+{
+"line": "And someone says",
+"set": "box",
+"scene": "custom",
+"shot": 20,
+"at": 4.6,
+"pos": 330,
+"first": 105,
+"frames": 86
+},
+{
+"line": "That sentence is older",
+"set": "town",
+"scene": "makkah",
+"shot": 17,
+"at": 7.75,
+"pos": 330,
+"first": 181,
+"frames": 68
+},
+{
+"line": "And Islam came",
+"set": "dawn",
+"scene": "hira",
+"shot": 26,
+"at": 10.15,
+"pos": 330,
+"first": 239,
+"frames": 71
+},
+{
+"line": "Before the Prophet",
+"set": "tent",
+"scene": "tent",
+"shot": 0,
+"at": 12.71,
+"pos": 330,
+"first": 300,
+"frames": 107
+},
+{
+"line": "and they hid",
+"set": "alley",
+"scene": "r_town",
+"shot": 13,
+"at": 16.75,
+"pos": 330,
+"first": 397,
+"frames": 67
+},
+{
+"line": "The Qur'an tells",
+"set": "book",
+"scene": "objects",
+"shot": 14,
+"at": 19.13,
+"pos": 330,
+"first": 454,
+"frames": 51
+},
+{
+"line": "And it says",
+"set": "drift",
+"scene": "custom",
+"shot": 25,
+"at": 20.83,
+"pos": 330,
+"first": 495,
+"frames": 107
+},
+{
+"line": "Then look at",
+"set": "gate",
+"scene": "b_city",
+"shot": 0,
+"at": 24.88,
+"pos": 330,
+"first": 592,
+"frames": 81
+},
+{
+"line": "One day he comes",
+"set": "hall",
+"scene": "omens",
+"shot": 1,
+"at": 27.84,
+"pos": 330,
+"first": 663,
+"frames": 60
+},
+{
+"line": "and there is a little girl",
+"set": "court",
+"scene": "custom",
+"shot": 21,
+"at": 29.9,
+"pos": 330,
+"first": 713,
+"frames": 103
+},
+{
+"line": "He prays",
+"set": "court",
+"scene": "custom",
+"shot": 22,
+"at": 33.78,
+"pos": 330,
+"first": 806,
+"frames": 60
+},
+{
+"line": "When he bows",
+"set": "court",
+"scene": "custom",
+"shot": 23,
+"at": 35.86,
+"pos": 330,
+"first": 856,
+"frames": 66
+},
+{
+"line": "When he stands",
+"set": "court",
+"scene": "custom",
+"shot": 24,
+"at": 38.22,
+"pos": 330,
+"first": 912,
+"frames": 68
+},
+{
+"line": "In front of everyone",
+"set": "row",
+"scene": "custom",
+"shot": 65,
+"at": 40.64,
+"pos": 330,
+"first": 970,
+"frames": 71
+},
+{
+"line": "And he said: whoever",
+"set": "marks",
+"scene": "custom",
+"shot": 26,
+"at": 43.160000000000004,
+"pos": 330,
+"first": 1031,
+"frames": 101
+},
+{
+"line": "he and I",
+"set": "door",
+"scene": "custom",
+"shot": 27,
+"at": 46.940000000000005,
+"pos": 330,
+"first": 1122,
+"frames": 70
+},
+{
+"line": "And he put",
+"set": "door",
+"scene": "custom",
+"shot": 28,
+"at": 49.46000000000001,
+"pos": 330,
+"first": 1182,
+"frames": 68
+},
+{
+"line": "So if you have",
+"set": "swing",
+"scene": "custom",
+"shot": 29,
+"at": 51.88000000000001,
+"pos": 330,
+"first": 1240,
+"frames": 45
+},
+{
+"line": "you were not given less",
+"set": "party",
+"scene": "custom",
+"shot": 18,
+"at": 53.32000000000001,
+"pos": 330,
+"first": 1275,
+"frames": 47
+},
+{
+"line": "You were given a way",
+"set": "tracks",
+"scene": "custom",
+"shot": 30,
+"at": 54.86000000000001,
+"pos": 330,
+"first": 1312,
+"frames": 106
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The baby is born. The room goes quiet.",
+"sub": "وُلد المولود، فخيّم الصمت على الغرفة.",
+"at": 0.0,
+"secs": 3.0
+},
+{
+"kind": "line",
+"text": "Because it is a girl.",
+"sub": "لأنها بنت.",
+"at": 3.0,
+"secs": 1.6
+},
+{
+"kind": "line",
+"text": "And someone says: maybe next time.",
+"sub": "ويقول أحدهم: ربما في المرة القادمة.",
+"at": 4.6,
+"secs": 2.83
+},
+{
+"kind": "line",
+"text": "That sentence is older than Islam.",
+"sub": "هذه الجملة أقدم من الإسلام.",
+"at": 7.75,
+"secs": 2.4
+},
+{
+"kind": "line",
+"text": "And Islam came to end it.",
+"sub": "والإسلام جاء لينهيها.",
+"at": 10.15,
+"secs": 2.24
+},
+{
+"kind": "line",
+"text": "Before the Prophet, some men were told: you have a daughter,",
+"sub": "قبل النبي ﷺ، كان بعضهم إذا بُشِّر بالأنثى،",
+"at": 12.71,
+"secs": 4.04
+},
+{
+"kind": "line",
+"text": "and they hid from people, out of shame.",
+"sub": "يتوارى من القوم خجلًا.",
+"at": 16.75,
+"secs": 2.38
+},
+{
+"kind": "line",
+"text": "The Qur'an tells us that story.",
+"sub": "القرآن يحكي لنا هذا.",
+"at": 19.13,
+"secs": 1.7
+},
+{
+"kind": "line",
+"text": "And it says: how evil is what they decide.",
+"sub": "ويقول: ألا ساء ما يحكمون.",
+"at": 20.83,
+"secs": 3.73
+},
+{
+"kind": "line",
+"text": "Then look at the Prophet, peace be upon him.",
+"sub": "ثم انظر إلى النبي ﷺ.",
+"at": 24.88,
+"secs": 2.96
+},
+{
+"kind": "line",
+"text": "One day he comes out to lead the prayer,",
+"sub": "خرج يومًا ليصلّي بالناس،",
+"at": 27.84,
+"secs": 2.06
+},
+{
+"kind": "line",
+"text": "and there is a little girl on his shoulder.",
+"sub": "وعلى عاتقه بنت صغيرة.",
+"at": 29.9,
+"secs": 2.1
+},
+{
+"kind": "line",
+"text": "His granddaughter.",
+"sub": "حفيدته.",
+"at": 32.0,
+"secs": 1.46
+},
+{
+"kind": "line",
+"text": "He prays with her in his arms.",
+"sub": "صلّى وهو يحملها.",
+"at": 33.78,
+"secs": 2.08
+},
+{
+"kind": "line",
+"text": "When he bows, he puts her down.",
+"sub": "إذا سجد وضعها.",
+"at": 35.86,
+"secs": 2.36
+},
+{
+"kind": "line",
+"text": "When he stands, he picks her up again.",
+"sub": "وإذا قام حملها.",
+"at": 38.22,
+"secs": 2.42
+},
+{
+"kind": "line",
+"text": "In front of everyone.",
+"sub": "أمام الناس جميعًا.",
+"at": 40.64,
+"secs": 2.2
+},
+{
+"kind": "line",
+"text": "And he said: whoever raises two girls until they are grown,",
+"sub": "وقال: من عال جاريتين حتى تبلغا،",
+"at": 43.16,
+"secs": 3.78
+},
+{
+"kind": "line",
+"text": "he and I will come on the last day like this.",
+"sub": "جاء يوم القيامة أنا وهو.",
+"at": 46.94,
+"secs": 2.52
+},
+{
+"kind": "line",
+"text": "And he put his fingers together.",
+"sub": "وضمّ أصابعه.",
+"at": 49.46,
+"secs": 2.1
+},
+{
+"kind": "line",
+"text": "So if you have a daughter,",
+"sub": "فإن كانت لك بنت،",
+"at": 51.88,
+"secs": 1.44
+},
+{
+"kind": "line",
+"text": "you were not given less.",
+"sub": "فما نقص نصيبك.",
+"at": 53.32,
+"secs": 1.54
+},
+{
+"kind": "line",
+"text": "You were given a way to stand next to him.",
+"sub": "بل أُعطيت طريقًا إلى جواره.",
+"at": 54.86,
+"secs": 2.74
+}
+]
+}

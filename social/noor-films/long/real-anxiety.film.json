@@ -1,0 +1,524 @@
+{
+"film": "real-anxiety",
+"fps": 24,
+"frames": 1970,
+"fade": 10,
+"shots": [
+{
+"line": "It is three",
+"set": "fan",
+"scene": "life",
+"shot": 60,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 42
+},
+{
+"line": "Nothing is wrong",
+"set": "whole",
+"scene": "life",
+"shot": 61,
+"at": 1.56,
+"pos": 230,
+"first": 32,
+"frames": 83
+},
+{
+"line": "Your chest is",
+"set": "shut",
+"scene": "life",
+"shot": 63,
+"at": 4.6,
+"pos": 230,
+"first": 105,
+"frames": 62
+},
+{
+"line": "A prophet once",
+"set": "valley",
+"scene": "r_land",
+"shot": 10,
+"at": 6.73,
+"pos": 230,
+"first": 157,
+"frames": 58
+},
+{
+"line": "Moses.",
+"set": "staff",
+"scene": "b_things",
+"shot": 3,
+"at": 8.77,
+"pos": 230,
+"first": 205,
+"frames": 55
+},
+{
+"line": "God told him",
+"set": "canyon",
+"scene": "r_land",
+"shot": 7,
+"at": 10.629999999999999,
+"pos": 230,
+"first": 250,
+"frames": 68
+},
+{
+"line": "The most powerful",
+"set": "hall",
+"scene": "life",
+"shot": 70,
+"at": 13.03,
+"pos": 230,
+"first": 308,
+"frames": 60
+},
+{
+"line": "A man who",
+"set": "spears",
+"scene": "life",
+"shot": 71,
+"at": 15.11,
+"pos": 230,
+"first": 358,
+"frames": 72
+},
+{
+"line": "And the first",
+"set": "night",
+"scene": "r_land",
+"shot": 5,
+"at": 17.7,
+"pos": 230,
+"first": 420,
+"frames": 53
+},
+{
+"line": "was not an",
+"set": "camp",
+"scene": "b_things",
+"shot": 30,
+"at": 19.5,
+"pos": 230,
+"first": 463,
+"frames": 101
+},
+{
+"line": "@verse",
+"set": "stars",
+"scene": "r_land",
+"shot": 9,
+"at": 23.29,
+"pos": 230,
+"first": 554,
+"frames": 243
+},
+{
+"line": "He said: my",
+"set": "wide",
+"scene": "r_land",
+"shot": 8,
+"at": 33.01,
+"pos": 230,
+"first": 787,
+"frames": 86
+},
+{
+"line": "And make my",
+"set": "prints",
+"scene": "desert",
+"shot": 5,
+"at": 36.15,
+"pos": 230,
+"first": 863,
+"frames": 73
+},
+{
+"line": "The fear was",
+"set": "phone",
+"scene": "life",
+"shot": 64,
+"at": 38.8,
+"pos": 230,
+"first": 926,
+"frames": 47
+},
+{
+"line": "God did not",
+"set": "boat",
+"scene": "life",
+"shot": 74,
+"at": 40.339999999999996,
+"pos": 230,
+"first": 963,
+"frames": 55
+},
+{
+"line": "He told him",
+"set": "rope",
+"scene": "life",
+"shot": 75,
+"at": 42.199999999999996,
+"pos": 230,
+"first": 1008,
+"frames": 104
+},
+{
+"line": "I hear, and",
+"set": "quiet",
+"scene": "life",
+"shot": 76,
+"at": 46.12,
+"pos": 230,
+"first": 1102,
+"frames": 72
+},
+{
+"line": "Later, he stood",
+"set": "sea",
+"scene": "r_shore",
+"shot": 2,
+"at": 48.72,
+"pos": 230,
+"first": 1164,
+"frames": 67
+},
+{
+"line": "and an army",
+"set": "dust",
+"scene": "b_plain",
+"shot": 23,
+"at": 51.08,
+"pos": 230,
+"first": 1221,
+"frames": 48
+},
+{
+"line": "Everyone said",
+"set": "shore",
+"scene": "r_shore",
+"shot": 4,
+"at": 52.66,
+"pos": 230,
+"first": 1259,
+"frames": 63
+},
+{
+"line": "He said: no.",
+"set": "open",
+"scene": "life",
+"shot": 72,
+"at": 54.879999999999995,
+"pos": 230,
+"first": 1312,
+"frames": 102
+},
+{
+"line": "And it all",
+"set": "along",
+"scene": "life",
+"shot": 73,
+"at": 58.72,
+"pos": 230,
+"first": 1404,
+"frames": 107
+},
+{
+"line": "So borrow his",
+"set": "lamp",
+"scene": "life",
+"shot": 65,
+"at": 62.73,
+"pos": 230,
+"first": 1501,
+"frames": 45
+},
+{
+"line": "Breathe in, slowly.",
+"set": "in",
+"scene": "life",
+"shot": 66,
+"at": 64.21,
+"pos": 230,
+"first": 1536,
+"frames": 58
+},
+{
+"line": "My Lord, open",
+"set": "hold",
+"scene": "life",
+"shot": 67,
+"at": 66.19,
+"pos": 230,
+"first": 1584,
+"frames": 69
+},
+{
+"line": "And breathe out.",
+"set": "out",
+"scene": "life",
+"shot": 68,
+"at": 68.67,
+"pos": 230,
+"first": 1643,
+"frames": 54
+},
+{
+"line": "And if the",
+"set": "desk",
+"scene": "life",
+"shot": 77,
+"at": 70.47999999999999,
+"pos": 230,
+"first": 1687,
+"frames": 84
+},
+{
+"line": "The Prophet told",
+"set": "cures",
+"scene": "objects",
+"shot": 0,
+"at": 73.6,
+"pos": 230,
+"first": 1761,
+"frames": 69
+},
+{
+"line": "Asking for help",
+"set": "chair",
+"scene": "life",
+"shot": 78,
+"at": 76.05999999999999,
+"pos": 230,
+"first": 1820,
+"frames": 67
+},
+{
+"line": "Moses asked for",
+"set": "morning",
+"scene": "life",
+"shot": 69,
+"at": 78.41999999999999,
+"pos": 230,
+"first": 1877,
+"frames": 93
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "It is three in the morning.",
+"sub": "إنها الثالثة صباحًا.",
+"at": 0.0,
+"secs": 1.56
+},
+{
+"kind": "line",
+"text": "Nothing is wrong. And everything feels wrong.",
+"sub": "لا شيء سيّئ، وكل شيء يبدو سيّئًا.",
+"at": 1.56,
+"secs": 3.04
+},
+{
+"kind": "line",
+"text": "Your chest is tight.",
+"sub": "صدرك ضيّق.",
+"at": 4.6,
+"secs": 1.81
+},
+{
+"kind": "line",
+"text": "A prophet once felt that too.",
+"sub": "شعر بهذا يومًا نبيّ من الأنبياء.",
+"at": 6.73,
+"secs": 2.04
+},
+{
+"kind": "line",
+"text": "Moses.",
+"sub": "موسى عليه السلام.",
+"at": 8.77,
+"secs": 1.54
+},
+{
+"kind": "line",
+"text": "God told him: go to Pharaoh.",
+"sub": "قال الله له: اذهب إلى فرعون.",
+"at": 10.63,
+"secs": 2.4
+},
+{
+"kind": "line",
+"text": "The most powerful man on earth.",
+"sub": "أقوى رجل في الأرض.",
+"at": 13.03,
+"secs": 2.08
+},
+{
+"kind": "line",
+"text": "A man who wanted him dead.",
+"sub": "رجل يريد قتله.",
+"at": 15.11,
+"secs": 2.27
+},
+{
+"kind": "line",
+"text": "And the first thing Moses asked for",
+"sub": "وأول ما طلبه موسى",
+"at": 17.7,
+"secs": 1.8
+},
+{
+"kind": "line",
+"text": "was not an army. And not a weapon.",
+"sub": "لم يكن جيشًا، ولا سلاحًا.",
+"at": 19.5,
+"secs": 3.47
+},
+{
+"kind": "verse",
+"text": "@verse 20:25-26",
+"sub": "20:25-26",
+"at": 23.29,
+"secs": 9.4,
+"starts": [
+0.7,
+4.0
+]
+},
+{
+"kind": "line",
+"text": "He said: my Lord, open my chest for me.",
+"sub": "قال: ربّ اشرح لي صدري.",
+"at": 33.01,
+"secs": 3.14
+},
+{
+"kind": "line",
+"text": "And make my task easy.",
+"sub": "ويسّر لي أمري.",
+"at": 36.15,
+"secs": 2.33
+},
+{
+"kind": "line",
+"text": "The fear was real.",
+"sub": "كان الخوف حقيقيًّا.",
+"at": 38.8,
+"secs": 1.54
+},
+{
+"kind": "line",
+"text": "God did not tell him off for it.",
+"sub": "ولم يلمه الله عليه.",
+"at": 40.34,
+"secs": 1.86
+},
+{
+"kind": "line",
+"text": "He told him: do not be afraid. I am with you both.",
+"sub": "قال له ولأخيه: لا تخافا، إنني معكما.",
+"at": 42.2,
+"secs": 3.92
+},
+{
+"kind": "line",
+"text": "I hear, and I see.",
+"sub": "أسمع وأرى.",
+"at": 46.12,
+"secs": 2.28
+},
+{
+"kind": "line",
+"text": "Later, he stood with the sea in front of him,",
+"sub": "وبعدها، وقف والبحر أمامه،",
+"at": 48.72,
+"secs": 2.36
+},
+{
+"kind": "line",
+"text": "and an army behind him.",
+"sub": "والجيش خلفه.",
+"at": 51.08,
+"secs": 1.58
+},
+{
+"kind": "line",
+"text": "Everyone said: we are finished.",
+"sub": "قال الجميع: إنا لمدركون.",
+"at": 52.66,
+"secs": 2.22
+},
+{
+"kind": "line",
+"text": "He said: no. My Lord is with me.",
+"sub": "قال: كلّا، إن معي ربي.",
+"at": 54.88,
+"secs": 3.52
+},
+{
+"kind": "line",
+"text": "And it all began with one honest prayer.",
+"sub": "بدأ كل ذلك بدعاء صادق واحد.",
+"at": 58.72,
+"secs": 3.69
+},
+{
+"kind": "line",
+"text": "So borrow his words.",
+"sub": "فاستعر كلماته.",
+"at": 62.73,
+"secs": 1.48
+},
+{
+"kind": "line",
+"text": "Breathe in, slowly.",
+"sub": "خذ نفسًا، ببطء.",
+"at": 64.21,
+"secs": 1.98
+},
+{
+"kind": "line",
+"text": "My Lord, open my chest for me.",
+"sub": "ربّ اشرح لي صدري.",
+"at": 66.19,
+"secs": 2.48
+},
+{
+"kind": "line",
+"text": "And breathe out.",
+"sub": "ثم أخرج النفس.",
+"at": 68.67,
+"secs": 1.49
+},
+{
+"kind": "line",
+"text": "And if the tightness keeps coming back, tell a doctor.",
+"sub": "وإن ظلّ الضيق يعود، فأخبر طبيبًا.",
+"at": 70.48,
+"secs": 3.12
+},
+{
+"kind": "line",
+"text": "The Prophet told us to look for the cure.",
+"sub": "فالنبي ﷺ أمرنا أن نتداوى.",
+"at": 73.6,
+"secs": 2.46
+},
+{
+"kind": "line",
+"text": "Asking for help is not weak faith.",
+"sub": "طلب المساعدة ليس ضعف إيمان.",
+"at": 76.06,
+"secs": 2.36
+},
+{
+"kind": "line",
+"text": "Moses asked for help too.",
+"sub": "فموسى أيضًا طلب المعونة.",
+"at": 78.42,
+"secs": 2.17
+}
+]
+}

@@ -1,0 +1,370 @@
+{
+"film": "real-focus",
+"fps": 24,
+"frames": 1409,
+"fade": 10,
+"shots": [
+{
+"line": "You start to",
+"set": "notes",
+"scene": "life",
+"shot": 130,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 38
+},
+{
+"line": "and suddenly you",
+"set": "keys",
+"scene": "life",
+"shot": 131,
+"at": 1.38,
+"pos": 230,
+"first": 28,
+"frames": 90
+},
+{
+"line": "Then a message.",
+"set": "message",
+"scene": "life",
+"shot": 132,
+"at": 4.69,
+"pos": 230,
+"first": 108,
+"frames": 60
+},
+{
+"line": "Then: wait, was",
+"set": "two",
+"scene": "life",
+"shot": 133,
+"at": 6.8100000000000005,
+"pos": 230,
+"first": 158,
+"frames": 107
+},
+{
+"line": "You are not",
+"set": "mat",
+"scene": "life",
+"shot": 134,
+"at": 10.830000000000002,
+"pos": 230,
+"first": 255,
+"frames": 56
+},
+{
+"line": "The Prophet, peace",
+"set": "palms",
+"scene": "r_palms",
+"shot": 15,
+"at": 12.750000000000002,
+"pos": 230,
+"first": 301,
+"frames": 94
+},
+{
+"line": "Satan comes in",
+"set": "draught",
+"scene": "life",
+"shot": 135,
+"at": 16.23,
+"pos": 230,
+"first": 385,
+"frames": 60
+},
+{
+"line": "remember this, remember",
+"set": "full",
+"scene": "life",
+"shot": 136,
+"at": 18.330000000000002,
+"pos": 230,
+"first": 435,
+"frames": 85
+},
+{
+"line": "But did you",
+"set": "one",
+"scene": "life",
+"shot": 137,
+"at": 21.44,
+"pos": 230,
+"first": 510,
+"frames": 57
+},
+{
+"line": "When you read",
+"set": "book",
+"scene": "objects",
+"shot": 14,
+"at": 23.42,
+"pos": 230,
+"first": 557,
+"frames": 86
+},
+{
+"line": "Line by line.",
+"set": "rows",
+"scene": "life",
+"shot": 138,
+"at": 26.6,
+"pos": 230,
+"first": 633,
+"frames": 67
+},
+{
+"line": "@verse",
+"set": "world",
+"scene": "hira",
+"shot": 26,
+"at": 28.970000000000002,
+"pos": 230,
+"first": 690,
+"frames": 201
+},
+{
+"line": "You praise Him,",
+"set": "dawn",
+"scene": "desert",
+"shot": 0,
+"at": 36.92,
+"pos": 230,
+"first": 881,
+"frames": 42
+},
+{
+"line": "and He says",
+"set": "shore",
+"scene": "r_shore",
+"shot": 3,
+"at": 38.24,
+"pos": 230,
+"first": 913,
+"frames": 80
+},
+{
+"line": "You ask Him",
+"set": "rain",
+"scene": "b_plain",
+"shot": 9,
+"at": 41.18,
+"pos": 230,
+"first": 983,
+"frames": 41
+},
+{
+"line": "and He says",
+"set": "sprouts",
+"scene": "life",
+"shot": 96,
+"at": 42.46,
+"pos": 230,
+"first": 1014,
+"frames": 101
+},
+{
+"line": "You thought you",
+"set": "bare",
+"scene": "life",
+"shot": 139,
+"at": 46.24,
+"pos": 230,
+"first": 1105,
+"frames": 62
+},
+{
+"line": "You were in",
+"set": "light",
+"scene": "life",
+"shot": 140,
+"at": 48.400000000000006,
+"pos": 230,
+"first": 1157,
+"frames": 66
+},
+{
+"line": "So try one",
+"set": "day",
+"scene": "life",
+"shot": 141,
+"at": 50.75000000000001,
+"pos": 230,
+"first": 1213,
+"frames": 49
+},
+{
+"line": "After each line",
+"set": "breath",
+"scene": "life",
+"shot": 142,
+"at": 52.39000000000001,
+"pos": 230,
+"first": 1252,
+"frames": 79
+},
+{
+"line": "Leave space for",
+"set": "room",
+"scene": "life",
+"shot": 143,
+"at": 55.230000000000004,
+"pos": 230,
+"first": 1321,
+"frames": 88
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You start to pray,",
+"sub": "تبدأ الصلاة،",
+"at": 0.0,
+"secs": 1.38
+},
+{
+"kind": "line",
+"text": "and suddenly you remember where you left your keys.",
+"sub": "وفجأة تتذكّر أين تركت مفاتيحك.",
+"at": 1.38,
+"secs": 2.99
+},
+{
+"kind": "line",
+"text": "Then a message. Then dinner.",
+"sub": "ثم رسالة، ثم العشاء.",
+"at": 4.69,
+"secs": 2.12
+},
+{
+"kind": "line",
+"text": "Then: wait, was that two, or three?",
+"sub": "ثم: لحظة، هل صلّيت اثنتين أم ثلاثًا؟",
+"at": 6.81,
+"secs": 3.7
+},
+{
+"kind": "line",
+"text": "You are not a bad Muslim.",
+"sub": "لستَ مسلمًا سيئًا.",
+"at": 10.83,
+"secs": 1.92
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, told us this would happen.",
+"sub": "لقد أخبرنا النبي ﷺ أن هذا سيحدث.",
+"at": 12.75,
+"secs": 3.48
+},
+{
+"kind": "line",
+"text": "Satan comes in the prayer and says:",
+"sub": "يأتي الشيطان في الصلاة ويقول:",
+"at": 16.23,
+"secs": 2.1
+},
+{
+"kind": "line",
+"text": "remember this, remember that.",
+"sub": "اذكر كذا، اذكر كذا.",
+"at": 18.33,
+"secs": 2.79
+},
+{
+"kind": "line",
+"text": "But did you know what else happens?",
+"sub": "لكن هل تعلم ماذا يحدث أيضًا؟",
+"at": 21.44,
+"secs": 1.98
+},
+{
+"kind": "line",
+"text": "When you read the opening chapter, God answers you.",
+"sub": "حين تقرأ الفاتحة، يجيبك الله.",
+"at": 23.42,
+"secs": 3.18
+},
+{
+"kind": "line",
+"text": "Line by line.",
+"sub": "آيةً آية.",
+"at": 26.6,
+"secs": 2.05
+},
+{
+"kind": "verse",
+"text": "@verse 1:2",
+"sub": "1:2",
+"at": 28.97,
+"secs": 7.63,
+"starts": [
+0.7
+]
+},
+{
+"kind": "line",
+"text": "You praise Him,",
+"sub": "تحمده،",
+"at": 36.92,
+"secs": 1.32
+},
+{
+"kind": "line",
+"text": "and He says: My servant has praised Me.",
+"sub": "فيقول: حمدني عبدي.",
+"at": 38.24,
+"secs": 2.94
+},
+{
+"kind": "line",
+"text": "You ask Him for help,",
+"sub": "وتستعين به،",
+"at": 41.18,
+"secs": 1.28
+},
+{
+"kind": "line",
+"text": "and He says: My servant will have what they ask.",
+"sub": "فيقول: ولعبدي ما سأل.",
+"at": 42.46,
+"secs": 3.46
+},
+{
+"kind": "line",
+"text": "You thought you were talking to a wall.",
+"sub": "ظننت أنك تكلّم الجدار.",
+"at": 46.24,
+"secs": 2.16
+},
+{
+"kind": "line",
+"text": "You were in a conversation.",
+"sub": "لكنك كنت في مناجاة.",
+"at": 48.4,
+"secs": 2.03
+},
+{
+"kind": "line",
+"text": "So try one thing today.",
+"sub": "فجرّب اليوم شيئًا واحدًا.",
+"at": 50.75,
+"secs": 1.64
+},
+{
+"kind": "line",
+"text": "After each line, stop for one breath.",
+"sub": "بعد كل آية، توقّف نفَسًا واحدًا.",
+"at": 52.39,
+"secs": 2.84
+},
+{
+"kind": "line",
+"text": "Leave space for the answer.",
+"sub": "واترك مكانًا للجواب.",
+"at": 55.23,
+"secs": 1.97
+}
+]
+}

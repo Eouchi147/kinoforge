@@ -1,0 +1,452 @@
+{
+"film": "days-10",
+"fps": 24,
+"frames": 1568,
+"fade": 10,
+"shots": [
+{
+"line": "Every morning of your life",
+"set": "field",
+"scene": "omens2",
+"shot": 100,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 89
+},
+{
+"line": "You never even checked",
+"set": "curtain",
+"scene": "omens2",
+"shot": 101,
+"at": 3.48,
+"pos": 330,
+"first": 79,
+"frames": 59
+},
+{
+"line": "The Prophet, peace be upon him",
+"set": "palms",
+"scene": "r_palms",
+"shot": 10,
+"at": 5.547000000000001,
+"pos": 330,
+"first": 128,
+"frames": 90
+},
+{
+"line": "as the sun was",
+"set": "down",
+"scene": "omens2",
+"shot": 102,
+"at": 8.881,
+"pos": 330,
+"first": 208,
+"frames": 55
+},
+{
+"line": "do you know where",
+"set": "under",
+"scene": "omens2",
+"shot": 104,
+"at": 10.744,
+"pos": 330,
+"first": 253,
+"frames": 61
+},
+{
+"line": "It goes and bows",
+"set": "gone",
+"scene": "omens2",
+"shot": 103,
+"at": 12.873,
+"pos": 330,
+"first": 304,
+"frames": 101
+},
+{
+"line": "And every day",
+"set": "heads",
+"scene": "omens2",
+"shot": 105,
+"at": 16.666999999999998,
+"pos": 330,
+"first": 395,
+"frames": 63
+},
+{
+"line": "Until one day",
+"set": "night",
+"scene": "omens2",
+"shot": 106,
+"at": 18.886,
+"pos": 330,
+"first": 448,
+"frames": 70
+},
+{
+"line": "go back the way",
+"set": "back",
+"scene": "omens2",
+"shot": 107,
+"at": 21.377,
+"pos": 330,
+"first": 508,
+"frames": 63
+},
+{
+"line": "And it rises from",
+"set": "west",
+"scene": "omens2",
+"shot": 108,
+"at": 23.58,
+"pos": 330,
+"first": 561,
+"frames": 70
+},
+{
+"line": "On that morning",
+"set": "town",
+"scene": "omens2",
+"shot": 109,
+"at": 26.081999999999997,
+"pos": 330,
+"first": 621,
+"frames": 76
+},
+{
+"line": "Everybody.",
+"set": "doors",
+"scene": "omens2",
+"shot": 110,
+"at": 28.83,
+"pos": 330,
+"first": 687,
+"frames": 30
+},
+{
+"line": "And it will not",
+"set": "boat",
+"scene": "omens2",
+"shot": 111,
+"at": 29.645999999999997,
+"pos": 330,
+"first": 707,
+"frames": 67
+},
+{
+"line": "Why not?",
+"set": "bright",
+"scene": "omens2",
+"shot": 112,
+"at": 32.026999999999994,
+"pos": 330,
+"first": 764,
+"frames": 32
+},
+{
+"line": "Because nobody needs",
+"set": "sunlit",
+"scene": "omens2",
+"shot": 113,
+"at": 32.974999999999994,
+"pos": 330,
+"first": 786,
+"frames": 73
+},
+{
+"line": "Faith was for before",
+"set": "lamp",
+"scene": "omens2",
+"shot": 114,
+"at": 35.590999999999994,
+"pos": 330,
+"first": 849,
+"frames": 99
+},
+{
+"line": "All your life",
+"set": "door",
+"scene": "omens2",
+"shot": 115,
+"at": 39.300999999999995,
+"pos": 330,
+"first": 938,
+"frames": 87
+},
+{
+"line": "The door back",
+"set": "garden",
+"scene": "omens2",
+"shot": 116,
+"at": 42.48799999999999,
+"pos": 330,
+"first": 1015,
+"frames": 51
+},
+{
+"line": "That morning, it closes",
+"set": "close",
+"scene": "omens2",
+"shot": 117,
+"at": 44.224999999999994,
+"pos": 330,
+"first": 1056,
+"frames": 73
+},
+{
+"line": "Now look outside",
+"set": "window",
+"scene": "omens2",
+"shot": 118,
+"at": 46.846999999999994,
+"pos": 330,
+"first": 1119,
+"frames": 46
+},
+{
+"line": "Where did the sun",
+"set": "east",
+"scene": "omens2",
+"shot": 119,
+"at": 48.33899999999999,
+"pos": 330,
+"first": 1155,
+"frames": 73
+},
+{
+"line": "Then the door is",
+"set": "open",
+"scene": "omens2",
+"shot": 120,
+"at": 50.959999999999994,
+"pos": 330,
+"first": 1218,
+"frames": 57
+},
+{
+"line": "What are you waiting",
+"set": "step",
+"scene": "omens2",
+"shot": 121,
+"at": 52.91199999999999,
+"pos": 330,
+"first": 1265,
+"frames": 59
+},
+{
+"line": "After that morning",
+"set": "turn",
+"scene": "omens2",
+"shot": 122,
+"at": 54.94799999999999,
+"pos": 330,
+"first": 1314,
+"frames": 85
+},
+{
+"line": "People go to",
+"set": "basin",
+"scene": "omens2",
+"shot": 123,
+"at": 58.092999999999996,
+"pos": 330,
+"first": 1389,
+"frames": 108
+},
+{
+"line": "Then they hear",
+"set": "sound",
+"scene": "omens2",
+"shot": 124,
+"at": 62.175,
+"pos": 330,
+"first": 1487,
+"frames": 81
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Every morning of your life, the sun came from the east.",
+"sub": "كل صباح في حياتك، أشرقت الشمس من المشرق.",
+"at": 0.0,
+"secs": 3.48
+},
+{
+"kind": "line",
+"text": "You never even checked.",
+"sub": "ولم تتحقّق من ذلك قطّ.",
+"at": 3.48,
+"secs": 1.747
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, once asked his friend",
+"sub": "سأل النبي ﷺ صاحبه يومًا",
+"at": 5.547,
+"secs": 3.334
+},
+{
+"kind": "line",
+"text": "as the sun was going down:",
+"sub": "والشمس تغرب:",
+"at": 8.881,
+"secs": 1.863
+},
+{
+"kind": "line",
+"text": "do you know where it goes?",
+"sub": "أتدري أين تذهب؟",
+"at": 10.744,
+"secs": 1.809
+},
+{
+"kind": "line",
+"text": "It goes and bows, and asks permission to rise again.",
+"sub": "تذهب فتسجد، وتستأذن أن تطلع.",
+"at": 12.873,
+"secs": 3.794
+},
+{
+"kind": "line",
+"text": "And every day, permission is given.",
+"sub": "وكل يوم، يُؤذن لها.",
+"at": 16.667,
+"secs": 2.219
+},
+{
+"kind": "line",
+"text": "Until one day, it is told:",
+"sub": "حتى يُقال لها يومًا:",
+"at": 18.886,
+"secs": 2.491
+},
+{
+"kind": "line",
+"text": "go back the way you came.",
+"sub": "ارجعي من حيث جئت.",
+"at": 21.377,
+"secs": 1.883
+},
+{
+"kind": "line",
+"text": "And it rises from the west.",
+"sub": "فتطلع من مغربها.",
+"at": 23.58,
+"secs": 2.182
+},
+{
+"kind": "line",
+"text": "On that morning, everybody will believe.",
+"sub": "في ذلك الصباح، سيؤمن الجميع.",
+"at": 26.082,
+"secs": 2.748
+},
+{
+"kind": "line",
+"text": "Everybody.",
+"sub": "الجميع.",
+"at": 28.83,
+"secs": 0.816
+},
+{
+"kind": "line",
+"text": "And it will not help them.",
+"sub": "ولن ينفعهم ذلك.",
+"at": 29.646,
+"secs": 2.061
+},
+{
+"kind": "line",
+"text": "Why not?",
+"sub": "لماذا؟",
+"at": 32.027,
+"secs": 0.948
+},
+{
+"kind": "line",
+"text": "Because nobody needs faith to see the sun.",
+"sub": "لأن رؤية الشمس لا تحتاج إلى إيمان.",
+"at": 32.975,
+"secs": 2.616
+},
+{
+"kind": "line",
+"text": "Faith was for before. When you had a choice.",
+"sub": "الإيمان كان قبلها، حين كان لك الخيار.",
+"at": 35.591,
+"secs": 3.39
+},
+{
+"kind": "line",
+"text": "All your life, a door was open behind you.",
+"sub": "طوال حياتك، كان خلفك باب مفتوح.",
+"at": 39.301,
+"secs": 3.187
+},
+{
+"kind": "line",
+"text": "The door back to God.",
+"sub": "باب الرجوع إلى الله.",
+"at": 42.488,
+"secs": 1.737
+},
+{
+"kind": "line",
+"text": "That morning, it closes.",
+"sub": "وفي ذلك الصباح، يُغلق.",
+"at": 44.225,
+"secs": 2.302
+},
+{
+"kind": "line",
+"text": "Now look outside.",
+"sub": "والآن انظر من النافذة.",
+"at": 46.847,
+"secs": 1.492
+},
+{
+"kind": "line",
+"text": "Where did the sun come up today?",
+"sub": "من أين أشرقت الشمس اليوم؟",
+"at": 48.339,
+"secs": 2.301
+},
+{
+"kind": "line",
+"text": "Then the door is still open.",
+"sub": "إذن، ما زال الباب مفتوحًا.",
+"at": 50.96,
+"secs": 1.952
+},
+{
+"kind": "line",
+"text": "What are you waiting for?",
+"sub": "فماذا تنتظر؟",
+"at": 52.912,
+"secs": 1.716
+},
+{
+"kind": "line",
+"text": "After that morning, the world goes on for a little while.",
+"sub": "وبعد ذلك الصباح، تمضي الدنيا قليلًا.",
+"at": 54.948,
+"secs": 3.145
+},
+{
+"kind": "line",
+"text": "People go to the market. A man repairs the water basin for his camels.",
+"sub": "يذهب الناس إلى السوق، ويصلح رجل حوض إبله.",
+"at": 58.093,
+"secs": 4.082
+},
+{
+"kind": "line",
+"text": "Then they hear a sound.",
+"sub": "ثم يسمعون صوتًا.",
+"at": 62.175,
+"secs": 1.653
+}
+]
+}

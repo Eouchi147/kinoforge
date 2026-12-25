@@ -1,0 +1,503 @@
+{
+"film": "days-7",
+"fps": 24,
+"frames": 1772,
+"fade": 10,
+"shots": [
+{
+"line": "There are two cities",
+"set": "storm",
+"scene": "omens2",
+"shot": 0,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 74
+},
+{
+"line": "Makkah and Madinah",
+"set": "town",
+"scene": "makkah",
+"shot": 15,
+"at": 2.894,
+"pos": 330,
+"first": 64,
+"frames": 39
+},
+{
+"line": "Angels stand",
+"set": "road",
+"scene": "omens2",
+"shot": 1,
+"at": 4.066,
+"pos": 330,
+"first": 93,
+"frames": 88
+},
+{
+"line": "So he camps outside",
+"set": "camp",
+"scene": "omens2",
+"shot": 2,
+"at": 7.3260000000000005,
+"pos": 330,
+"first": 171,
+"frames": 80
+},
+{
+"line": "And everybody inside",
+"set": "gate",
+"scene": "omens2",
+"shot": 18,
+"at": 10.262,
+"pos": 330,
+"first": 241,
+"frames": 81
+},
+{
+"line": "Then one man",
+"set": "open",
+"scene": "omens2",
+"shot": 19,
+"at": 13.218,
+"pos": 330,
+"first": 312,
+"frames": 75
+},
+{
+"line": "Alone",
+"set": "alone",
+"scene": "omens2",
+"shot": 3,
+"at": 15.903,
+"pos": 330,
+"first": 377,
+"frames": 36
+},
+{
+"line": "The Prophet called him",
+"set": "line",
+"scene": "omens2",
+"shot": 4,
+"at": 17.012,
+"pos": 330,
+"first": 403,
+"frames": 92
+},
+{
+"line": "He looks at",
+"set": "stand",
+"scene": "omens2",
+"shot": 5,
+"at": 20.408,
+"pos": 330,
+"first": 485,
+"frames": 58
+},
+{
+"line": "I know you",
+"set": "feet",
+"scene": "omens2",
+"shot": 6,
+"at": 22.423000000000002,
+"pos": 330,
+"first": 533,
+"frames": 43
+},
+{
+"line": "You are the one",
+"set": "before",
+"scene": "omens2",
+"shot": 25,
+"at": 23.784000000000002,
+"pos": 330,
+"first": 566,
+"frames": 81
+},
+{
+"line": "The deceiver turns",
+"set": "crowd",
+"scene": "omens2",
+"shot": 7,
+"at": 26.750000000000004,
+"pos": 330,
+"first": 637,
+"frames": 62
+},
+{
+"line": "If I kill him",
+"set": "ring",
+"scene": "omens2",
+"shot": 11,
+"at": 28.932000000000002,
+"pos": 330,
+"first": 689,
+"frames": 99
+},
+{
+"line": "They say",
+"set": "feet2",
+"scene": "omens2",
+"shot": 8,
+"at": 32.637,
+"pos": 330,
+"first": 778,
+"frames": 59
+},
+{
+"line": "He kills him",
+"set": "crack",
+"scene": "omens2",
+"shot": 9,
+"at": 34.652,
+"pos": 330,
+"first": 827,
+"frames": 38
+},
+{
+"line": "Then he brings",
+"set": "close",
+"scene": "omens2",
+"shot": 10,
+"at": 35.83,
+"pos": 330,
+"first": 855,
+"frames": 84
+},
+{
+"line": "And everybody waits",
+"set": "wait",
+"scene": "omens2",
+"shot": 26,
+"at": 38.900999999999996,
+"pos": 330,
+"first": 929,
+"frames": 65
+},
+{
+"line": "He stands up",
+"set": "light",
+"scene": "omens2",
+"shot": 12,
+"at": 41.208999999999996,
+"pos": 330,
+"first": 984,
+"frames": 94
+},
+{
+"line": "now I am even",
+"set": "step",
+"scene": "omens2",
+"shot": 13,
+"at": 44.705,
+"pos": 330,
+"first": 1068,
+"frames": 84
+},
+{
+"line": "The deceiver tries",
+"set": "sword",
+"scene": "omens2",
+"shot": 14,
+"at": 47.787,
+"pos": 330,
+"first": 1142,
+"frames": 63
+},
+{
+"line": "And he cannot",
+"set": "broken",
+"scene": "omens2",
+"shot": 15,
+"at": 50.010999999999996,
+"pos": 330,
+"first": 1195,
+"frames": 64
+},
+{
+"line": "How do you get",
+"set": "calm",
+"scene": "omens2",
+"shot": 16,
+"at": 52.25599999999999,
+"pos": 330,
+"first": 1249,
+"frames": 51
+},
+{
+"line": "The Prophet told us",
+"set": "book",
+"scene": "omens2",
+"shot": 28,
+"at": 53.956999999999994,
+"pos": 330,
+"first": 1290,
+"frames": 61
+},
+{
+"line": "Learn ten verses",
+"set": "verses",
+"scene": "omens2",
+"shot": 21,
+"at": 56.07099999999999,
+"pos": 330,
+"first": 1341,
+"frames": 76
+},
+{
+"line": "And you will be",
+"set": "cave",
+"scene": "r_thawr",
+"shot": 1,
+"at": 58.83399999999999,
+"pos": 330,
+"first": 1407,
+"frames": 80
+},
+{
+"line": "Ten verses",
+"set": "one",
+"scene": "omens2",
+"shot": 27,
+"at": 61.758999999999986,
+"pos": 330,
+"first": 1477,
+"frames": 94
+},
+{
+"line": "And while the deceiver",
+"set": "camp2",
+"scene": "omens2",
+"shot": 17,
+"at": 65.24399999999999,
+"pos": 330,
+"first": 1561,
+"frames": 64
+},
+{
+"line": "in Damascus",
+"set": "city",
+"scene": "omens2",
+"shot": 22,
+"at": 67.50999999999999,
+"pos": 330,
+"first": 1615,
+"frames": 62
+},
+{
+"line": "And someone is",
+"set": "tower",
+"scene": "omens2",
+"shot": 23,
+"at": 69.666,
+"pos": 330,
+"first": 1667,
+"frames": 105
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "There are two cities he can never enter.",
+"sub": "مدينتان لا يدخلهما أبدًا.",
+"at": 0.0,
+"secs": 2.894
+},
+{
+"kind": "line",
+"text": "Makkah and Madinah.",
+"sub": "مكة والمدينة.",
+"at": 2.894,
+"secs": 1.172
+},
+{
+"kind": "line",
+"text": "Angels stand on every road.",
+"sub": "على كل طريق منهما ملائكة.",
+"at": 4.066,
+"secs": 2.94
+},
+{
+"kind": "line",
+"text": "So he camps outside, in the dry land.",
+"sub": "فينزل خارج المدينة، في أرض مالحة.",
+"at": 7.326,
+"secs": 2.936
+},
+{
+"kind": "line",
+"text": "And everybody inside is afraid.",
+"sub": "والناس في الداخل خائفون.",
+"at": 10.262,
+"secs": 2.636
+},
+{
+"kind": "line",
+"text": "Then one man walks out through the gate.",
+"sub": "فيخرج رجل من الباب.",
+"at": 13.218,
+"secs": 2.685
+},
+{
+"kind": "line",
+"text": "Alone.",
+"sub": "وحده.",
+"at": 15.903,
+"secs": 1.109
+},
+{
+"kind": "line",
+"text": "The Prophet called him one of the best of people.",
+"sub": "وصفه النبي ﷺ بأنه من خير الناس.",
+"at": 17.012,
+"secs": 3.076
+},
+{
+"kind": "line",
+"text": "He looks at the deceiver and says:",
+"sub": "ينظر إلى الدجّال ويقول:",
+"at": 20.408,
+"secs": 2.015
+},
+{
+"kind": "line",
+"text": "I know you.",
+"sub": "أعرفك.",
+"at": 22.423,
+"secs": 1.361
+},
+{
+"kind": "line",
+"text": "You are the one the Prophet told us about.",
+"sub": "أنت الذي حدّثنا عنه رسول الله ﷺ.",
+"at": 23.784,
+"secs": 2.646
+},
+{
+"kind": "line",
+"text": "The deceiver turns to the crowd.",
+"sub": "فيلتفت الدجّال إلى الناس.",
+"at": 26.75,
+"secs": 2.182
+},
+{
+"kind": "line",
+"text": "If I kill him, and bring him back, will you still doubt me?",
+"sub": "أرأيتم إن قتلته ثم أحييته، أتشكّون في الأمر؟",
+"at": 28.932,
+"secs": 3.705
+},
+{
+"kind": "line",
+"text": "They say: no.",
+"sub": "فيقولون: لا.",
+"at": 32.637,
+"secs": 1.695
+},
+{
+"kind": "line",
+"text": "He kills him.",
+"sub": "فيقتله.",
+"at": 34.652,
+"secs": 1.178
+},
+{
+"kind": "line",
+"text": "Then he brings him back, by God's permission.",
+"sub": "ثم يحييه، بإذن الله.",
+"at": 35.83,
+"secs": 2.751
+},
+{
+"kind": "line",
+"text": "And everybody waits for the man to bow.",
+"sub": "وينتظر الجميع أن يسجد الرجل.",
+"at": 38.901,
+"secs": 2.308
+},
+{
+"kind": "line",
+"text": "He stands up. He smiles. And he says:",
+"sub": "فيقوم، ووجهه مشرق، ويقول:",
+"at": 41.209,
+"secs": 3.496
+},
+{
+"kind": "line",
+"text": "now I am even more sure about you.",
+"sub": "ما كنت فيك أشدّ بصيرة مني اليوم.",
+"at": 44.705,
+"secs": 2.762
+},
+{
+"kind": "line",
+"text": "The deceiver tries to kill him again.",
+"sub": "فيريد أن يقتله ثانية.",
+"at": 47.787,
+"secs": 2.224
+},
+{
+"kind": "line",
+"text": "And he cannot.",
+"sub": "فلا يقدر عليه.",
+"at": 50.011,
+"secs": 1.925
+},
+{
+"kind": "line",
+"text": "How do you get a heart like that?",
+"sub": "كيف تحصل على قلب كهذا؟",
+"at": 52.256,
+"secs": 1.701
+},
+{
+"kind": "line",
+"text": "The Prophet told us where to start.",
+"sub": "دلّنا النبي ﷺ من أين نبدأ.",
+"at": 53.957,
+"secs": 2.114
+},
+{
+"kind": "line",
+"text": "Learn ten verses, from the chapter of the cave.",
+"sub": "من حفظ عشر آيات من أول سورة الكهف",
+"at": 56.071,
+"secs": 2.763
+},
+{
+"kind": "line",
+"text": "And you will be protected from him.",
+"sub": "عُصم من الدجّال.",
+"at": 58.834,
+"secs": 2.605
+},
+{
+"kind": "line",
+"text": "Ten verses. You can learn one a day.",
+"sub": "عشر آيات. احفظ آية كل يوم.",
+"at": 61.759,
+"secs": 3.165
+},
+{
+"kind": "line",
+"text": "And while the deceiver is still shouting,",
+"sub": "وبينما الدجّال ما زال يصيح،",
+"at": 65.244,
+"secs": 2.266
+},
+{
+"kind": "line",
+"text": "in Damascus, it is almost dawn.",
+"sub": "في دمشق، يقترب الفجر.",
+"at": 67.51,
+"secs": 2.156
+},
+{
+"kind": "line",
+"text": "And someone is coming down.",
+"sub": "وهناك من ينزل.",
+"at": 69.666,
+"secs": 2.668
+}
+]
+}

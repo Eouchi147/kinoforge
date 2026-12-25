@@ -1,0 +1,455 @@
+{
+"film": "real-unanswered",
+"fps": 24,
+"frames": 2113,
+"fade": 10,
+"shots": [
+{
+"line": "You have been",
+"set": "inside",
+"scene": "life",
+"shot": 80,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 41
+},
+{
+"line": "For the same",
+"set": "nights",
+"scene": "life",
+"shot": 81,
+"at": 1.52,
+"pos": 230,
+"first": 31,
+"frames": 70
+},
+{
+"line": "And nothing has",
+"set": "alone",
+"scene": "life",
+"shot": 82,
+"at": 4.0,
+"pos": 230,
+"first": 91,
+"frames": 77
+},
+{
+"line": "An old man",
+"set": "tree",
+"scene": "life",
+"shot": 83,
+"at": 6.8100000000000005,
+"pos": 230,
+"first": 158,
+"frames": 68
+},
+{
+"line": "His hair was",
+"set": "white",
+"scene": "life",
+"shot": 84,
+"at": 9.190000000000001,
+"pos": 230,
+"first": 216,
+"frames": 81
+},
+{
+"line": "His wife had",
+"set": "cradle",
+"scene": "house",
+"shot": 24,
+"at": 12.170000000000002,
+"pos": 230,
+"first": 287,
+"frames": 85
+},
+{
+"line": "He was a",
+"set": "holds",
+"scene": "life",
+"shot": 144,
+"at": 15.300000000000002,
+"pos": 230,
+"first": 362,
+"frames": 86
+},
+{
+"line": "And he was",
+"set": "lamp",
+"scene": "r_rooms",
+"shot": 3,
+"at": 18.46,
+"pos": 230,
+"first": 438,
+"frames": 63
+},
+{
+"line": "Listen to how",
+"set": "flame",
+"scene": "house",
+"shot": 15,
+"at": 20.66,
+"pos": 230,
+"first": 491,
+"frames": 59
+},
+{
+"line": "my Lord, I",
+"set": "window",
+"scene": "house",
+"shot": 18,
+"at": 22.7,
+"pos": 230,
+"first": 540,
+"frames": 123
+},
+{
+"line": "@verse",
+"set": "round",
+"scene": "life",
+"shot": 85,
+"at": 27.4,
+"pos": 230,
+"first": 653,
+"frames": 422
+},
+{
+"line": "Old, tired, still",
+"set": "bark",
+"scene": "life",
+"shot": 98,
+"at": 44.589999999999996,
+"pos": 230,
+"first": 1065,
+"frames": 74
+},
+{
+"line": "And he says",
+"set": "bud",
+"scene": "life",
+"shot": 86,
+"at": 47.269999999999996,
+"pos": 230,
+"first": 1129,
+"frames": 98
+},
+{
+"line": "And God gave",
+"set": "opens",
+"scene": "life",
+"shot": 87,
+"at": 50.9,
+"pos": 230,
+"first": 1217,
+"frames": 53
+},
+{
+"line": "A prophet. John.",
+"set": "blossom",
+"scene": "life",
+"shot": 88,
+"at": 52.699999999999996,
+"pos": 230,
+"first": 1260,
+"frames": 65
+},
+{
+"line": "But what if",
+"set": "empty",
+"scene": "life",
+"shot": 89,
+"at": 54.989999999999995,
+"pos": 230,
+"first": 1315,
+"frames": 64
+},
+{
+"line": "The Prophet, peace",
+"set": "gate",
+"scene": "b_city",
+"shot": 0,
+"at": 57.23,
+"pos": 230,
+"first": 1369,
+"frames": 76
+},
+{
+"line": "when you ask,",
+"set": "three",
+"scene": "life",
+"shot": 90,
+"at": 60.01,
+"pos": 230,
+"first": 1435,
+"frames": 116
+},
+{
+"line": "What you asked",
+"set": "key",
+"scene": "life",
+"shot": 91,
+"at": 64.39999999999999,
+"pos": 230,
+"first": 1541,
+"frames": 47
+},
+{
+"line": "Or He keeps",
+"set": "kept",
+"scene": "life",
+"shot": 92,
+"at": 65.94,
+"pos": 230,
+"first": 1578,
+"frames": 80
+},
+{
+"line": "Or He turns",
+"set": "arrow",
+"scene": "life",
+"shot": 93,
+"at": 68.86,
+"pos": 230,
+"first": 1648,
+"frames": 108
+},
+{
+"line": "His friends said",
+"set": "many",
+"scene": "life",
+"shot": 94,
+"at": 72.97,
+"pos": 230,
+"first": 1746,
+"frames": 83
+},
+{
+"line": "He said: God",
+"set": "more",
+"scene": "above",
+"shot": 1,
+"at": 76.01,
+"pos": 230,
+"first": 1819,
+"frames": 80
+},
+{
+"line": "So no prayer",
+"set": "roots",
+"scene": "life",
+"shot": 95,
+"at": 78.92999999999999,
+"pos": 230,
+"first": 1889,
+"frames": 91
+},
+{
+"line": "The only mistake",
+"set": "up",
+"scene": "life",
+"shot": 96,
+"at": 82.28999999999999,
+"pos": 230,
+"first": 1970,
+"frames": 61
+},
+{
+"line": "Tonight, ask again.",
+"set": "tonight",
+"scene": "life",
+"shot": 97,
+"at": 84.42999999999999,
+"pos": 230,
+"first": 2021,
+"frames": 92
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You have been asking for months.",
+"sub": "تدعو منذ أشهر.",
+"at": 0.0,
+"secs": 1.52
+},
+{
+"kind": "line",
+"text": "For the same thing. Every night.",
+"sub": "بالشيء نفسه، كل ليلة.",
+"at": 1.52,
+"secs": 2.48
+},
+{
+"kind": "line",
+"text": "And nothing has happened.",
+"sub": "ولم يحدث شيء.",
+"at": 4.0,
+"secs": 2.49
+},
+{
+"kind": "line",
+"text": "An old man once asked for a child.",
+"sub": "شيخ كبير دعا يومًا أن يُرزق بولد.",
+"at": 6.81,
+"secs": 2.38
+},
+{
+"kind": "line",
+"text": "His hair was white. His bones were weak.",
+"sub": "شعره أبيض، وعظمه ضعيف.",
+"at": 9.19,
+"secs": 2.98
+},
+{
+"kind": "line",
+"text": "His wife had never been able to have children.",
+"sub": "وامرأته عاقر.",
+"at": 12.17,
+"secs": 2.81
+},
+{
+"kind": "line",
+"text": "He was a prophet. His name was Zechariah.",
+"sub": "كان نبيًّا، اسمه زكريا عليه السلام.",
+"at": 15.3,
+"secs": 3.16
+},
+{
+"kind": "line",
+"text": "And he was still waiting.",
+"sub": "وكان ما زال ينتظر.",
+"at": 18.46,
+"secs": 1.88
+},
+{
+"kind": "line",
+"text": "Listen to how he asked. In a whisper:",
+"sub": "اسمع كيف دعا. نداءً خفيًّا:",
+"at": 20.66,
+"secs": 2.04
+},
+{
+"kind": "line",
+"text": "my Lord, I have never been unlucky when I called You.",
+"sub": "ولم أكن بدعائك ربّ شقيًّا.",
+"at": 22.7,
+"secs": 4.38
+},
+{
+"kind": "verse",
+"text": "@verse 19:4",
+"sub": "19:4",
+"at": 27.4,
+"secs": 16.87,
+"starts": [
+0.7
+]
+},
+{
+"kind": "line",
+"text": "Old, tired, still waiting.",
+"sub": "شيخ، متعب، ما زال ينتظر.",
+"at": 44.59,
+"secs": 2.68
+},
+{
+"kind": "line",
+"text": "And he says: You have never let me down.",
+"sub": "ويقول: ما خيّبتني قطّ.",
+"at": 47.27,
+"secs": 3.31
+},
+{
+"kind": "line",
+"text": "And God gave him a son.",
+"sub": "فوهبه الله ولدًا.",
+"at": 50.9,
+"secs": 1.8
+},
+{
+"kind": "line",
+"text": "A prophet. John.",
+"sub": "نبيًّا، هو يحيى عليه السلام.",
+"at": 52.7,
+"secs": 1.97
+},
+{
+"kind": "line",
+"text": "But what if the thing never comes?",
+"sub": "لكن ماذا لو لم يأتِ ما تطلبه؟",
+"at": 54.99,
+"secs": 2.24
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, said:",
+"sub": "قال النبي ﷺ:",
+"at": 57.23,
+"secs": 2.78
+},
+{
+"kind": "line",
+"text": "when you ask, God gives you one of three things.",
+"sub": "ما من مسلم يدعو إلا أعطاه الله إحدى ثلاث.",
+"at": 60.01,
+"secs": 4.07
+},
+{
+"kind": "line",
+"text": "What you asked for, soon.",
+"sub": "إما أن تُعجَّل له دعوته.",
+"at": 64.4,
+"secs": 1.54
+},
+{
+"kind": "line",
+"text": "Or He keeps it for you, for the next life.",
+"sub": "وإما أن يدّخرها له في الآخرة.",
+"at": 65.94,
+"secs": 2.92
+},
+{
+"kind": "line",
+"text": "Or He turns away something bad, just as big.",
+"sub": "وإما أن يصرف عنه من السوء مثلها.",
+"at": 68.86,
+"secs": 3.79
+},
+{
+"kind": "line",
+"text": "His friends said: then we will ask for a lot.",
+"sub": "قالوا: إذن نُكثر.",
+"at": 72.97,
+"secs": 3.04
+},
+{
+"kind": "line",
+"text": "He said: God has more.",
+"sub": "قال: الله أكثر.",
+"at": 76.01,
+"secs": 2.6
+},
+{
+"kind": "line",
+"text": "So no prayer you made was wasted. Not one.",
+"sub": "فلم تضع لك دعوة واحدة.",
+"at": 78.93,
+"secs": 3.36
+},
+{
+"kind": "line",
+"text": "The only mistake is to stop.",
+"sub": "الخطأ الوحيد أن تتوقّف.",
+"at": 82.29,
+"secs": 2.14
+},
+{
+"kind": "line",
+"text": "Tonight, ask again.",
+"sub": "الليلة، ادعُ من جديد.",
+"at": 84.43,
+"secs": 2.11
+}
+]
+}

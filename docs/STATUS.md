@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor shorts (25 Dec): 63 finished with sound, waiting for Sam's look; the farm works through 10 shot-plan shorts and 11 3D shorts; Kalima (32) waits for its voice.
 - 25 Dec: all 572 scripts approved by Sam. 20 more shorts drawn, sent to the lanes. Voices: about 3,100 lines left, free, about 900 a night.
 - 22 shorts are being drawn on free runners (noor-draw, noor-quiz); the ant film is being joined (noor-3d).
 - 25 Dec (01:15 UTC): the 439 new scripts are with the owner to read and mark; the 30 prayers are being drawn on the runners; 26 shorts have their voices and wait for picture checks, drawing and sound; The Cave's last three pieces are being filmed.

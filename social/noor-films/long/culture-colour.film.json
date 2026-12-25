@@ -1,0 +1,357 @@
+{
+"film": "culture-colour",
+"fps": 24,
+"frames": 1448,
+"fade": 10,
+"shots": [
+{
+"line": "\"She is pretty",
+"set": "jar",
+"scene": "custom",
+"shot": 0,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 61
+},
+{
+"line": "You have heard",
+"set": "table",
+"scene": "custom",
+"shot": 31,
+"at": 2.34,
+"pos": 220,
+"first": 51,
+"frames": 82
+},
+{
+"line": "It is ugly",
+"set": "jar",
+"scene": "custom",
+"shot": 1,
+"at": 5.32,
+"pos": 330,
+"first": 123,
+"frames": 92
+},
+{
+"line": "Culture sells",
+"set": "cream",
+"scene": "custom",
+"shot": 4,
+"at": 8.77,
+"pos": 330,
+"first": 205,
+"frames": 49
+},
+{
+"line": "Culture asks",
+"set": "ad",
+"scene": "custom",
+"shot": 5,
+"at": 10.39,
+"pos": 330,
+"first": 244,
+"frames": 66
+},
+{
+"line": "Culture tells",
+"set": "sun",
+"scene": "custom",
+"shot": 6,
+"at": 12.690000000000001,
+"pos": 330,
+"first": 300,
+"frames": 88
+},
+{
+"line": "One day, a good man",
+"set": "fire",
+"scene": "b_plain",
+"shot": 2,
+"at": 15.96,
+"pos": 260,
+"first": 378,
+"frames": 109
+},
+{
+"line": "He insulted",
+"set": "broken",
+"scene": "custom",
+"shot": 11,
+"at": 20.1,
+"pos": 330,
+"first": 477,
+"frames": 67
+},
+{
+"line": "The Prophet did not let",
+"set": "broken",
+"scene": "custom",
+"shot": 61,
+"at": 22.44,
+"pos": 330,
+"first": 534,
+"frames": 55
+},
+{
+"line": "He told him",
+"set": "cloaks",
+"scene": "custom",
+"shot": 12,
+"at": 24.34,
+"pos": 330,
+"first": 579,
+"frames": 95
+},
+{
+"line": "Then came",
+"set": "plain",
+"scene": "custom",
+"shot": 13,
+"at": 27.88,
+"pos": 330,
+"first": 664,
+"frames": 56
+},
+{
+"line": "in front of",
+"set": "plain",
+"scene": "custom",
+"shot": 14,
+"at": 29.779999999999998,
+"pos": 330,
+"first": 710,
+"frames": 60
+},
+{
+"line": "He said: your Lord",
+"set": "clay",
+"scene": "custom",
+"shot": 10,
+"at": 31.86,
+"pos": 260,
+"first": 760,
+"frames": 111
+},
+{
+"line": "No white person",
+"set": "shelf",
+"scene": "custom",
+"shot": 7,
+"at": 36.1,
+"pos": 330,
+"first": 861,
+"frames": 66
+},
+{
+"line": "and no black person",
+"set": "shelf",
+"scene": "custom",
+"shot": 8,
+"at": 38.4,
+"pos": 330,
+"first": 917,
+"frames": 71
+},
+{
+"line": "except in how",
+"set": "brim",
+"scene": "custom",
+"shot": 62,
+"at": 40.96,
+"pos": 330,
+"first": 978,
+"frames": 82
+},
+{
+"line": "And the Qur'an says",
+"set": "hills",
+"scene": "custom",
+"shot": 15,
+"at": 43.96,
+"pos": 330,
+"first": 1050,
+"frames": 89
+},
+{
+"line": "A sign of the One",
+"set": "hills",
+"scene": "custom",
+"shot": 16,
+"at": 47.26,
+"pos": 330,
+"first": 1129,
+"frames": 83
+},
+{
+"line": "So the next time",
+"set": "jar",
+"scene": "custom",
+"shot": 2,
+"at": 50.3,
+"pos": 330,
+"first": 1202,
+"frames": 92
+},
+{
+"line": "you can answer",
+"set": "jar",
+"scene": "custom",
+"shot": 3,
+"at": 53.699999999999996,
+"pos": 330,
+"first": 1284,
+"frames": 164
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "\"She is pretty, but she is dark.\"",
+"sub": "\"هي جميلة، لكنها سمراء.\"",
+"at": 0.0,
+"secs": 2.34
+},
+{
+"kind": "line",
+"text": "You have heard someone say it. Maybe at your own table.",
+"sub": "سمعتَ من يقولها، وربما على مائدتكم.",
+"at": 2.34,
+"secs": 2.98
+},
+{
+"kind": "line",
+"text": "It is ugly. And it is not from Islam.",
+"sub": "كلام قبيح، وليس من الإسلام.",
+"at": 5.32,
+"secs": 3.13
+},
+{
+"kind": "line",
+"text": "Culture sells the cream.",
+"sub": "العادات تبيع لك كريم التبييض.",
+"at": 8.77,
+"secs": 1.62
+},
+{
+"kind": "line",
+"text": "Culture asks for a fair bride.",
+"sub": "والعادات تطلب عروسًا بيضاء.",
+"at": 10.39,
+"secs": 2.3
+},
+{
+"kind": "line",
+"text": "Culture tells a child to stay out of the sun.",
+"sub": "والعادات تقول للطفل: لا تخرج إلى الشمس.",
+"at": 12.69,
+"secs": 2.95
+},
+{
+"kind": "line",
+"text": "One day, a good man, a friend of the Prophet, got angry.",
+"sub": "غضب يومًا رجل صالح من أصحاب النبي ﷺ.",
+"at": 15.96,
+"secs": 4.14
+},
+{
+"kind": "line",
+"text": "He insulted another man because of his mother.",
+"sub": "فعيّر رجلًا بأمّه.",
+"at": 20.1,
+"secs": 2.34
+},
+{
+"kind": "line",
+"text": "The Prophet did not let it pass.",
+"sub": "فلم يسكت النبي ﷺ.",
+"at": 22.44,
+"secs": 1.9
+},
+{
+"kind": "line",
+"text": "He told him: there is still ignorance in you.",
+"sub": "قال له: إنك امرؤ فيك جاهلية.",
+"at": 24.34,
+"secs": 3.22
+},
+{
+"kind": "line",
+"text": "Then came his last great speech,",
+"sub": "ثم جاءت خطبته الكبرى الأخيرة،",
+"at": 27.88,
+"secs": 1.9
+},
+{
+"kind": "line",
+"text": "in front of a sea of people.",
+"sub": "أمام بحر من الناس.",
+"at": 29.78,
+"secs": 2.08
+},
+{
+"kind": "line",
+"text": "He said: your Lord is one. Your father is one.",
+"sub": "قال: إن ربكم واحد، وإن أباكم واحد.",
+"at": 31.86,
+"secs": 4.24
+},
+{
+"kind": "line",
+"text": "No white person is better than a black person,",
+"sub": "لا فضل لأحمر على أسود،",
+"at": 36.1,
+"secs": 2.3
+},
+{
+"kind": "line",
+"text": "and no black person is better than a white person,",
+"sub": "ولا أسود على أحمر،",
+"at": 38.4,
+"secs": 2.56
+},
+{
+"kind": "line",
+"text": "except in how they are mindful of God.",
+"sub": "إلا بالتقوى.",
+"at": 40.96,
+"secs": 2.68
+},
+{
+"kind": "line",
+"text": "And the Qur'an says your colours are a sign.",
+"sub": "والقرآن يقول إن ألوانكم آية.",
+"at": 43.96,
+"secs": 3.3
+},
+{
+"kind": "line",
+"text": "A sign of the One who chose them.",
+"sub": "آية تدلّ على من اختارها.",
+"at": 47.26,
+"secs": 2.72
+},
+{
+"kind": "line",
+"text": "So the next time someone says: but she is dark,",
+"sub": "فإذا قال أحدهم: لكنها سمراء،",
+"at": 50.3,
+"secs": 3.4
+},
+{
+"kind": "line",
+"text": "you can answer:",
+"sub": "فقل له:",
+"at": 53.7,
+"secs": 1.1
+},
+{
+"kind": "line",
+"text": "God picked that colour. And He does not make mistakes.",
+"sub": "الله اختار هذا اللون، والله لا يخطئ.",
+"at": 54.8,
+"secs": 4.03
+}
+]
+}

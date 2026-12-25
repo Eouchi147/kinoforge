@@ -1,7 +1,7 @@
 {
 "film": "made-camera",
 "fps": 24,
-"frames": 2136,
+"frames": 1606,
 "fade": 10,
 "shots": [
 {
@@ -12,157 +12,157 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 66
+"frames": 48
 },
 {
 "line": "The idea",
 "set": "phone",
 "scene": "optics",
 "shot": 1,
-"at": 2.523913043478261,
+"at": 1.806,
 "pos": 330,
-"first": 56,
-"frames": 112
+"first": 38,
+"frames": 83
 },
 {
 "line": "And it began",
 "set": "door",
 "scene": "optics",
 "shot": 2,
-"at": 6.78695652173913,
+"at": 4.82,
 "pos": 330,
-"first": 158,
-"frames": 130
+"first": 111,
+"frames": 84
 },
 {
 "line": "Cairo.",
 "set": "street",
 "scene": "r_town",
 "shot": 13,
-"at": 11.804782608695652,
+"at": 7.902000000000001,
 "pos": 330,
-"first": 278,
-"frames": 152
+"first": 185,
+"frames": 117
 },
 {
 "line": "They say",
 "set": "bed",
 "scene": "r_rooms",
 "shot": 11,
-"at": 17.722173913043477,
+"at": 12.387,
 "pos": 330,
-"first": 420,
-"frames": 233
+"first": 292,
+"frames": 172
 },
 {
 "line": "What do you do",
 "set": "beam",
 "scene": "optics",
 "shot": 3,
-"at": 27.003043478260867,
+"at": 19.111,
 "pos": 330,
-"first": 643,
-"frames": 160
+"first": 454,
+"frames": 111
 },
 {
 "line": "At that time",
 "set": "lamp",
 "scene": "r_rooms",
 "shot": 0,
-"at": 33.240434782608695,
+"at": 23.318,
 "pos": 330,
-"first": 793,
-"frames": 204
+"first": 555,
+"frames": 146
 },
 {
 "line": "He asked",
 "set": "sun",
 "scene": "b_today",
 "shot": 0,
-"at": 41.331739130434784,
+"at": 29.017000000000003,
 "pos": 330,
-"first": 987,
-"frames": 191
+"first": 691,
+"frames": 123
 },
 {
 "line": "He made one",
 "set": "hole",
 "scene": "optics",
 "shot": 4,
-"at": 48.87347826086957,
+"at": 33.721000000000004,
 "pos": 330,
-"first": 1168,
-"frames": 102
+"first": 804,
+"frames": 73
 },
 {
 "line": "He put",
 "set": "out",
 "scene": "optics",
 "shot": 5,
-"at": 52.70173913043479,
+"at": 36.343,
 "pos": 330,
-"first": 1260,
-"frames": 60
+"first": 867,
+"frames": 41
 },
 {
 "line": "And on the wall",
 "set": "wall",
 "scene": "optics",
 "shot": 6,
-"at": 54.7908695652174,
+"at": 37.620000000000005,
 "pos": 330,
-"first": 1310,
-"frames": 160
+"first": 898,
+"frames": 146
 },
 {
 "line": "Cover one",
 "set": "wall",
 "scene": "optics",
 "shot": 7,
-"at": 61.02826086956523,
+"at": 43.30800000000001,
 "pos": 330,
-"first": 1460,
-"frames": 102
+"first": 1034,
+"frames": 97
 },
 {
 "line": "So light",
 "set": "lines",
 "scene": "optics",
 "shot": 8,
-"at": 64.85652173913044,
+"at": 46.93500000000001,
 "pos": 330,
-"first": 1552,
-"frames": 191
+"first": 1121,
+"frames": 144
 },
 {
 "line": "He did not",
 "set": "books",
 "scene": "optics",
 "shot": 9,
-"at": 72.39826086956522,
+"at": 52.50800000000001,
 "pos": 330,
-"first": 1733,
-"frames": 180
+"first": 1255,
+"frames": 168
 },
 {
 "line": "A dark box",
 "set": "box",
 "scene": "optics",
 "shot": 10,
-"at": 79.50521739130434,
+"at": 59.07000000000001,
 "pos": 330,
-"first": 1903,
-"frames": 112
+"first": 1413,
+"frames": 101
 },
 {
 "line": "Open your",
 "set": "phone",
 "scene": "optics",
 "shot": 11,
-"at": 83.76826086956521,
+"at": 62.864000000000004,
 "pos": 330,
-"first": 2005,
-"frames": 131
+"first": 1504,
+"frames": 102
 }
 ],
 "words": [
@@ -171,175 +171,175 @@
 "text": "You took a photo today.",
 "sub": "لقد التقطت صورة اليوم.",
 "at": 0.0,
-"secs": 2.524
+"secs": 1.806
 },
 {
 "kind": "line",
 "text": "The idea behind it is a thousand years old.",
 "sub": "والفكرة وراءها عمرها ألف عام.",
-"at": 2.524,
-"secs": 4.263
+"at": 1.806,
+"secs": 3.014
 },
 {
 "kind": "line",
 "text": "And it began with a man locked in a room.",
 "sub": "وبدأت برجل محبوس في غرفة.",
-"at": 6.787,
-"secs": 4.698
+"at": 4.82,
+"secs": 2.762
 },
 {
 "kind": "line",
 "text": "Cairo. The ruler is dangerous,",
 "sub": "القاهرة. الحاكم خطير،",
-"at": 11.805,
-"secs": 2.524
+"at": 7.902,
+"secs": 2.182
 },
 {
 "kind": "line",
 "text": "and this man has just failed him.",
 "sub": "وهذا الرجل فشل للتوّ في مهمّة كلّفه بها.",
-"at": 14.329,
-"secs": 3.393
+"at": 10.084,
+"secs": 2.303
 },
 {
 "kind": "line",
 "text": "They say he pretended to be mad, to stay alive.",
 "sub": "يُروى أنه تظاهر بالجنون لينجو.",
-"at": 17.722,
-"secs": 4.698
+"at": 12.387,
+"secs": 2.449
 },
 {
 "kind": "line",
 "text": "So he was kept inside his house. For years.",
 "sub": "فبقي في بيته سنوات.",
-"at": 22.42,
-"secs": 4.263
+"at": 14.836,
+"secs": 3.955
 },
 {
 "kind": "line",
 "text": "What do you do in a dark room?",
 "sub": "ماذا تفعل في غرفة مظلمة؟",
-"at": 27.003,
-"secs": 3.828
+"at": 19.111,
+"secs": 2.12
 },
 {
 "kind": "line",
 "text": "He watched the light.",
 "sub": "راقب الضوء.",
-"at": 30.831,
-"secs": 2.089
+"at": 21.231,
+"secs": 1.767
 },
 {
 "kind": "line",
 "text": "At that time, many wise people believed",
 "sub": "في ذلك الوقت، ظنّ كثير من الحكماء",
-"at": 33.24,
-"secs": 3.393
+"at": 23.318,
+"secs": 2.475
 },
 {
 "kind": "line",
 "text": "that light comes out of your eyes, like a torch.",
 "sub": "أن الضوء يخرج من عينيك كالمصباح.",
-"at": 36.634,
-"secs": 4.698
+"at": 25.793,
+"secs": 3.224
 },
 {
 "kind": "line",
 "text": "He asked a simple question.",
 "sub": "فسأل سؤالًا بسيطًا.",
-"at": 41.332,
-"secs": 2.524
+"at": 29.017,
+"secs": 1.8
 },
 {
 "kind": "line",
 "text": "Then why does it hurt to look at the sun?",
 "sub": "فلماذا تؤلمنا الشمس حين ننظر إليها؟",
-"at": 43.856,
-"secs": 4.698
+"at": 30.817,
+"secs": 2.584
 },
 {
 "kind": "line",
 "text": "He made one small hole in the wall.",
 "sub": "جعل ثقبًا صغيرًا في الجدار.",
-"at": 48.873,
-"secs": 3.828
+"at": 33.721,
+"secs": 2.622
 },
 {
 "kind": "line",
 "text": "He put lamps outside.",
 "sub": "ووضع مصابيح في الخارج.",
-"at": 52.702,
-"secs": 2.089
+"at": 36.343,
+"secs": 1.277
 },
 {
 "kind": "line",
 "text": "And on the wall inside, there they were.",
 "sub": "وعلى الجدار في الداخل، ظهرت.",
-"at": 54.791,
-"secs": 3.828
+"at": 37.62,
+"secs": 2.826
 },
 {
 "kind": "line",
 "text": "Every lamp. Upside down.",
 "sub": "كل مصباح، مقلوبًا.",
-"at": 58.619,
-"secs": 2.089
+"at": 40.446,
+"secs": 2.542
 },
 {
 "kind": "line",
 "text": "Cover one lamp, and only its light disappears.",
 "sub": "غطِّ مصباحًا، فيختفي ضوؤه وحده.",
-"at": 61.028,
-"secs": 3.828
+"at": 43.308,
+"secs": 3.627
 },
 {
 "kind": "line",
 "text": "So light travels in straight lines.",
 "sub": "إذن الضوء يسير في خطوط مستقيمة.",
-"at": 64.857,
-"secs": 2.959
+"at": 46.935,
+"secs": 1.863
 },
 {
 "kind": "line",
 "text": "And it comes in. It does not go out.",
 "sub": "وهو يدخل إلى العين، ولا يخرج منها.",
-"at": 67.815,
-"secs": 4.263
+"at": 48.798,
+"secs": 3.39
 },
 {
 "kind": "line",
 "text": "He did not say: trust me.",
 "sub": "لم يقل: صدّقوني.",
-"at": 72.398,
-"secs": 2.959
+"at": 52.508,
+"secs": 2.434
 },
 {
 "kind": "line",
 "text": "He said, in seven books: test it yourself.",
 "sub": "بل كتب سبع مقالات يقول فيها: جرّب بنفسك.",
-"at": 75.357,
-"secs": 3.828
+"at": 54.942,
+"secs": 3.808
 },
 {
 "kind": "line",
 "text": "A dark box. A small hole. A picture inside.",
 "sub": "صندوق مظلم، وثقب صغير، وصورة في الداخل.",
-"at": 79.505,
-"secs": 4.263
+"at": 59.07,
+"secs": 3.794
 },
 {
 "kind": "line",
 "text": "Open your phone.",
 "sub": "افتح هاتفك.",
-"at": 83.768,
-"secs": 1.654
+"at": 62.864,
+"secs": 1.005
 },
 {
 "kind": "line",
 "text": "It is still there.",
 "sub": "ما زالت هناك.",
-"at": 85.423,
-"secs": 2.089
+"at": 63.869,
+"secs": 1.537
 }
 ]
 }

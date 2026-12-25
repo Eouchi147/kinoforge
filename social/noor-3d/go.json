@@ -1,1 +1,70 @@
-{"scenes": {"lantern3": {"w": 1080, "h": 1920, "secs": 55.87, "shards": 34}}}
+{
+ "scenes": {
+  "lantern_branch": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 54.29,
+   "shards": 34
+  },
+  "line_cheat": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 18.06,
+   "shards": 14
+  },
+  "line_plant": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 17.81,
+   "shards": 14
+  },
+  "line_orphan": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 15.51,
+   "shards": 14
+  },
+  "line_strong": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 16.22,
+   "shards": 14
+  },
+  "lantern_tree": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 59.03,
+   "shards": 36
+  },
+  "line_two": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 15.27,
+   "shards": 14
+  },
+  "line_body": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 19.35,
+   "shards": 14
+  },
+  "line_intention": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 17.18,
+   "shards": 14
+  },
+  "line_little": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 18.52,
+   "shards": 14
+  },
+  "lantern_smile": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 59.06,
+   "shards": 36
+  }
+ }
+}
