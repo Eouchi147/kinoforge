@@ -22,7 +22,7 @@ class Line:
     def __init__(s, en, ar, kind, beat): s.en, s.ar, s.kind, s.beat, s.t0, s.t1 = en, ar, kind, beat, 0., 0.
 class Script:
     """the lines of one film with their times: from the takes when they are recorded, else 2.45 words a second"""
-    def __init__(s, film, lines=None, lead=.15, gap=.35, beat=.35, hold={}, cut={}):  # cut {line: (second of its take, pause)}: the take is cut after that line, to let another voice speak
+    def __init__(s, film, lines=None, lead=.15, gap=.35, beat=.35, hold={}, cut={}, secs={}):  # secs {verse: how long its recitation is}; cut {line: (second of its take, pause)}: the take is cut after that line, to let another voice speak
         sys.path.insert(0, str(SCRIPTS)); import make; txt = (SCRIPTS / 'how.txt').read_text(); part = re.search(rf'^=== {film} \|.*?(?=^=== |\Z)', txt, re.S | re.M)[0]; s.L, s.film, s.base, b, s.clips, s.cuts = [], film, 0., 0, [], []
         s.raw = [l[4:] for l in part.split('\n') if l.startswith('src ')]; s.src = [re.match(r'(.*? \d+:\d+|[^:]*)', l)[1] for l in s.raw]
         for l in part.split('\n')[1:]:
@@ -38,7 +38,8 @@ class Script:
             if l.kind == 'line':
                 while g[-1] + 1 < len(s.L) and s.L[g[-1] + 1].kind == 'line' and s.L[g[-1] + 1].beat == l.beat: g.append(g[-1] + 1)
             n = [len(s.L[j].en.split()) for j in g]; f = sorted(glob.glob(f'{TAKES}/{film}-f{k:02d}__*.json')) if l.kind != 'verse' else []
-            if l.kind == 'verse': l.t0, l.t1 = t, t + max(2. + .8 * len(re.findall(r'[\u0621-\u064a\u0671]+[^\s]*', l.ar)), 1. + RECITED.get('verse-' + re.sub(r'[^\d]+', '-', l.ref.split()[-1]), {}).get('secs', 0)); t = l.t1  # never shorter than the recitation we have
+            if l.kind == 'verse' and i in secs: l.t0, l.t1 = t, t + secs[i]; t = l.t1
+            elif l.kind == 'verse': l.t0, l.t1 = t, t + max(2. + .8 * len(re.findall(r'[\u0621-\u064a\u0671]+[^\s]*', l.ar)), 1. + RECITED.get('verse-' + re.sub(r'[^\d]+', '-', l.ref.split()[-1]), {}).get('secs', 0)); t = l.t1  # never shorter than the recitation we have
             elif f:
                 s.clips.append((Path(f[0]).name[:-5], round(t, 3)))
                 T = json.load(open(f[0])); w = [x[0] for x in T['words']] or [0]; e = min(T['duration'], (T['words'] or [[0, T['duration']]])[-1][1] + .3); c = np.r_[0, np.cumsum(n)]; at = [w[min(len(w) - 1, round(x * len(w) / c[-1]))] for x in c[:-1]] + [e]

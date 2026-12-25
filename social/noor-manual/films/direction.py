@@ -1,7 +1,7 @@
 """how-direction: finding Makkah. Every page is a piece of one huge compass dial that turns under the paper's window. Second ink: plum.
 The surprise: a whole row of mats turns round at once; and on the globe a real thread is pulled tight (the shortest way, computed) that shows why New York prays to the north east."""
 from kit import *
-inks(second='#6B2F55', paper='#F4ECDF', mat='#C9853B', matline='#6E3F17'); MOVE = spin; TURN = 1.0; S = Script('how-direction', 12, hold={2: .8, 3: .4, 6: .5, 8: .6, 10: .5, 11: .6}); BODY = Body; Z = FLOOR; GREEN = hexa('#4F7F3F'); OCEAN, LANDC = hexa('#BFD8DC'), hexa('#D9BE86')
+inks(second='#6B2F55', paper='#F4ECDF', mat='#C9853B', matline='#6E3F17'); MOVE = spin; TURN = 1.0; S = Script('how-direction', 12, secs={11: 11.6}, hold={2: .8, 3: .4, 6: .5, 8: .6, 10: .5, 11: .6}); BODY = Body; Z = FLOOR; GREEN = hexa('#4F7F3F'); OCEAN, LANDC = hexa('#BFD8DC'), hexa('#D9BE86')
 LAND = [np.array(q) for q in json.load(open(H / 'land.json'))['land']]; NYC, MAK = (-74.0, 40.7), (39.83, 21.42)
 def dial(p, col=None, lit=None):
     """the edge of the great dial: its middle lies far below the page, where the pages turn round"""

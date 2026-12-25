@@ -1,7 +1,7 @@
 """how-two: one whole prayer of two cycles. The manual is one long folded strip that passes from right to left; a row of nine small figures along its foot shows where we are. Second ink: burgundy.
 The surprise: the closed manual opens by itself into the nine drawings, and at the end folds back into its cover, with dawn in a small window."""
 from kit import *
-inks(second='#8C2F3B', paper='#F6EEDF', mat='#C9953F', matline='#6E4A17'); TURN = .9; S = Script('how-two', 25, hold={1: .4, 5: .3, 15: .3, 23: .8, 24: 1.4}); BODY = Body; Z = FLOOR; FILL[PANTS], DOT[PANTS] = hexa('#6B4A52'), hexa('#3A2229')
+inks(second='#8C2F3B', paper='#F6EEDF', mat='#C9953F', matline='#6E4A17'); TURN = .9; S = Script('how-two', 25, secs={6: 29.6}, hold={1: .4, 5: .3, 15: .3, 23: .8, 24: 1.4}); BODY = Body; Z = FLOOR; FILL[PANTS], DOT[PANTS] = hexa('#6B4A52'), hexa('#3A2229')
 def MOVE(a, b, x, n):
     """the strip is pulled on by one fold: the crease between two drawings catches the light"""
     if x < 1e-4: return a
@@ -60,16 +60,16 @@ def lift(p, t, P):
         [drop(p, (e[0] + dx, e[1] + 34 + 130 * ((t * .9 + i * .37 + (q == 'L') * .2) % 1)), 10) for i, dx in enumerate((-16, 14))] if f and g < .3 else None
     foot(p, P, range(9) if t > S.u(4) - .1 else (0,), t - S.u(4) if t > S.u(4) - .1 else t)
 def book(p, t, P): poses(P); S.words(p, t, 230, n=2, src='opening' if S.of('opening') else None); side_view(p, P, folded(P)); e = V1(np.array([[0, P.joint('head')[1] - .10, .80], [0, -.92, Z + .01]]))[:, :2]; p.line(e, 6, SAGE, soft(t, .3, .9), dash=(20, 14)); p.disc(e[1], 11, SAGE) if t > .9 else None; foot(p, P, (0,), t)
-COUNT = (4, 4, 2, 4 - 1, 4, 3, 9)
+COUNT = (4, 4, 2, 4 - 1, 4, 3, 9); AT = (0, 3.68, 7.05, 9.69, 12.67, 16.43, 18.73, 28.97)  # the words of each verse, and when the reciter (Maher al-Muaiqly) begins it
 MEANS = ('In the name of Allah, the Entirely Merciful, the Especially Merciful.', '[All] praise is [due] to Allah, Lord of the worlds', 'The Entirely Merciful, the Especially Merciful,', 'Sovereign of the Day of Recompense.', 'It is You we worship and You we ask for help.', 'Guide us to the straight path', 'The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.')  # Saheeh International, as in verses.json
 assert ' '.join(MEANS) == RECITED['verse-1-1-7']['en'].replace(' - ', ' ')
 def opening(p, t, P):
     """the seven verses; each one turns to full ink, and its number to gold, when the reciter comes to it"""
-    l = S.L[6]; w = l.ar.replace(' \u06dd', '').split(); assert len(w) == sum(COUNT), len(w); D = l.t1 - l.t0; T = 0.; y = 250; f = 74; F = lambda z: ImageFont.truetype(str(H / '../noor-kalima/AmiriQuran-Regular.ttf'), z * 2); g = lambda s: F(f).getlength(s, direction='rtl', language='ar') / 2; i = 0; u = t - (l.t0 - S.base)
+    l = S.L[6]; w = l.ar.replace(' \u06dd', '').split(); assert len(w) == sum(COUNT), len(w); y = 250; f = 74; F = lambda z: ImageFont.truetype(str(H / '../noor-kalima/AmiriQuran-Regular.ttf'), z * 2); g = lambda s: F(f).getlength(s, direction='rtl', language='ar') / 2; i = 0; u = t - (l.t0 - S.base)
     for n, c in enumerate(COUNT):
-        q = wrap(' '.join(w[i:i + c]), 780, g); i += c; a = T / sum(COUNT) * D; T += c; k = soft(u, a - .1, a + .5); p.text('|'.join(q), (868, y), f, INK, ar=True, anchor='ra', fnt='../noor-kalima/AmiriQuran-Regular.ttf', lead=1.95, alpha=.30 + .70 * k); p.disc((918, y + 74), 27, SAGE); p.disc((918, y + 74), 22, GOLD if k > .5 else PAPER, str(n + 1), INK, 32); y += len(q) * f * 1.95 + 20
+        q = wrap(' '.join(w[i:i + c]), 780, g); i += c; a, b = AT[n:n + 2]; k = soft(u, a - .1, a + .5); p.text('|'.join(q), (868, y), f, INK, ar=True, anchor='ra', fnt='../noor-kalima/AmiriQuran-Regular.ttf', lead=1.95, alpha=.30 + .70 * k); p.disc((918, y + 74), 27, SAGE); p.disc((918, y + 74), 22, GOLD if k > .5 else PAPER, str(n + 1), INK, 32); y += len(q) * f * 1.95 + 20
         if u > a - .1:  # what this verse means, one at a time, under the seven
-            z, R = fit(MEANS[n], 864, 46, 2, low=36); e = 1. if n == len(COUNT) - 1 else 1 - soft(u, a + c / sum(COUNT) * D - .4, a + c / sum(COUNT) * D - .1); p.text('|'.join(R), (516, 1588), z, SAGE, 800, anchor='ma', lead=1.12, alpha=soft(u, a, a + .4) * e)
+            z, R = fit(MEANS[n], 864, 46, 2, low=36); e = 1. if n == len(COUNT) - 1 else 1 - soft(u, b - .4, b - .1); p.text('|'.join(R), (516, 1588), z, SAGE, 800, anchor='ma', lead=1.12, alpha=soft(u, a, a + .4) * e)
     p.text(l.ref, (84, 178), 34, SAGE, 700); poses(P); return foot(p, P, (0,), 9)
 def tobow(p, t, P): poses(P); a = S.u(8); S.words(p, t, 230, n=3 if t < a - .1 else None, src='words of the bow'); g = soft(t, a - 1.9, a - .3); side_view(p, P, blend(folded(P), bowed(P), g), View(84, 7, 520, (0, -.20, Z), (540, 1640)), (-1.0, .45)); foot(p, P, (1,), t); k = soft(t, a - .3, a + .3); q = View(84, 7, 520, (0, -.20, Z), (540, 1640))(np.array([[0, .22, Z + 1.13], [0, -.74, Z + 1.13]]))[:, :2]; k > 0 and p.line(q, 8, RED, k, dash=(24, 15))
 def torise(p, t, P):
