@@ -1,0 +1,29 @@
+{
+ "story": "rc-lf-sphinx-v2-p12",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "f",
+   "label": "f1",
+   "replace": {
+    "Schoch": "Shock",
+    "Khafre's": "Kaf-ray's",
+    "Khafre": "Kaf-ray",
+    "Lehner": "Lay-ner",
+    "yardangs": "yar-dangs"
+   }
+  },
+  {
+   "narrator": "f",
+   "label": "f2",
+   "replace": {
+    "Schoch": "Shock",
+    "Khafre's": "Kaf-ray's",
+    "Khafre": "Kaf-ray",
+    "Lehner": "Lay-ner",
+    "yardangs": "yar-dangs"
+   }
+  }
+ ]
+}

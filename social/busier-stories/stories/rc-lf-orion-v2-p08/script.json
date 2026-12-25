@@ -1,0 +1,21 @@
+{
+ "id": "rc-lf-orion-v2-p08",
+ "note": "Voice only, a part of a Residual Continuum long film in rc-render.",
+ "beats": [
+  {
+   "say": "Now the biggest claim of all. The Earth wobbles, very slowly, like a spinning top. One wobble takes about twenty-six thousand years. So in every age, the belt leans a different way."
+  },
+  {
+   "say": "By the textbook date for the pyramids, around {2500 BCE|twenty-five hundred BCE}, the lean was wrong. It was more than thirty degrees out. So Bauval turned the sky back, and back, until it looked right. He stopped at {10,450 BCE|ten thousand four hundred and fifty BCE}."
+  },
+  {
+   "say": "So the plan, he said, is a picture of the sky from that time. That is eight thousand years before the textbook date of the first pyramid. If it is true, we have to rewrite everything."
+  },
+  {
+   "say": "So astronomers checked it. In that year, the belt does fit better. But it still does not fit. The lean is wrong by about ten degrees."
+  },
+  {
+   "say": "Is that a lot? Think of a clock. Ten degrees is a minute hand that is almost two minutes late. You might not care."
+  }
+ ]
+}

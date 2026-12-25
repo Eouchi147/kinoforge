@@ -1,0 +1,33 @@
+{
+ "id": "rc-pyramid-north",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "The Great Pyramid faces true north to within a fifteenth of a degree. And we don't know how they did it."
+  },
+  {
+   "say": "This is Giza. The textbooks say about {4,500|four thousand five hundred} years ago. No compass. And no bright star marking north."
+  },
+  {
+   "say": "The error is about an eighth of a full Moon's width."
+  },
+  {
+   "say": "One idea: a weight on a string. Two stars, {Kochab|Koh-kab} and {Mizar|My-zar}, circle the pole. When both touch the string, it points north."
+  },
+  {
+   "say": "In {2000|the year two thousand}, Kate Spence used that to date the pyramid. Others said another pair of stars fits better."
+  },
+  {
+   "say": "Another idea: the Sun. At the equinox, the tip of a rod's shadow draws a nearly straight line, west to east."
+  },
+  {
+   "say": "In {2016|twenty sixteen}, Glen Dash tried it at home in Connecticut. He was off by about an eighth of a degree, leaning the same way as the pyramid."
+  },
+  {
+   "say": "So, how did they find north? Open question. No plans have been found."
+  },
+  {
+   "say": "The stars have shifted since. The pyramid still faces north."
+  }
+ ]
+}

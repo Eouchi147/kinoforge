@@ -1,0 +1,24 @@
+{
+ "id": "rc-cleopatra-pyramid",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid."
+  },
+  {
+   "say": "Egyptologists date the pyramid to about {4,500|four and a half thousand} years ago. Some think it is older."
+  },
+  {
+   "say": "Cleopatra died in {30|thirty} BCE. The last of a Greek dynasty, and reportedly the only one who learned Egyptian."
+  },
+  {
+   "say": "Now count. Pyramid to her: at least {2,500|twenty-five hundred} years. Cleopatra to Apollo {11|eleven}, in {1969|nineteen sixty-nine}: about {2,000|two thousand}. The Moon wins by at least five centuries."
+  },
+  {
+   "say": "We file it all under ancient Egypt. But to her, the pyramid was more ancient than she is to us."
+  },
+  {
+   "say": "Closer to the Moon landing? Established. And if the pyramid is older than the textbooks say, the Moon only wins by more."
+  }
+ ]
+}

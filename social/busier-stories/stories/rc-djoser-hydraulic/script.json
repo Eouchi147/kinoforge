@@ -1,0 +1,33 @@
+{
+ "id": "rc-djoser-hydraulic",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "In {2024|twenty twenty-four}, a team of engineers made a bold claim. Egypt's first pyramid was built with a lift, powered by water."
+  },
+  {
+   "say": "The Step Pyramid of Djoser, at Saqqara: about {62|sixty-two} metres high, and dated by Egyptologists to around {4,700|four thousand seven hundred} years ago."
+  },
+  {
+   "say": "Their model has three parts. One: a great stone enclosure in the desert becomes a dam, catching flash floods."
+  },
+  {
+   "say": "Two: a trench cut {27|twenty-seven} metres into the rock cleans the water."
+  },
+  {
+   "say": "Three: a shaft under the pyramid, {28|twenty-eight} metres deep. Fill it, and a wooden float rises, lifting stone up through the middle. The pyramid grows like a volcano."
+  },
+  {
+   "say": "Egyptologists were not convinced. Desert rain could hardly fill it, said one. No Egyptian text mentions such a lake, said another."
+  },
+  {
+   "say": "Even the authors ask for more fieldwork. Nobody has found a float."
+  },
+  {
+   "say": "So, was the first pyramid built with a water lift? Awaiting discovery. It is a model on paper, not a find in the ground."
+  },
+  {
+   "say": "The shaft is real. The trench is real. Ramps and muscle, or water: which would you bet on?"
+  }
+ ]
+}

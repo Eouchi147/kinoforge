@@ -1,0 +1,33 @@
+{
+ "id": "rc-orion-v2",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Three pyramids. Three stars. The same pattern. And you can test it tonight."
+  },
+  {
+   "say": "Find Orion's Belt: three bright stars in a row. Look closely, and one end star steps a little out of line."
+  },
+  {
+   "say": "At Giza, the third pyramid does the same. It is smaller, and it steps aside. In {1989|nineteen eighty-nine}, Robert Bauval said: that is no accident. That is a map."
+  },
+  {
+   "say": "Then came the big claim. The sky turns slowly over the ages. Wind it back to {10,500|ten thousand five hundred} BCE, he said, and the match locks in."
+  },
+  {
+   "say": "Astronomers tried it. Test one: to lay the stars on the pyramids, you have to turn the sky almost upside down."
+  },
+  {
+   "say": "Test two: even in {10,500|ten thousand five hundred} BCE, the angle misses. By about ten degrees."
+  },
+  {
+   "say": "And Egyptologists credit the three to three different kings, one after another."
+  },
+  {
+   "say": "A map from the Ice Age? Awaiting discovery. But they did look up. Egypt's kings hoped to join Orion when they died."
+  },
+  {
+   "say": "So was it a map, or a wish? Go outside, look up, and tell us."
+  }
+ ]
+}

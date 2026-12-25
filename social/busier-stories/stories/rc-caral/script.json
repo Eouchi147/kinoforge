@@ -1,0 +1,30 @@
+{
+ "id": "rc-caral",
+ "note": "Voice only, for the Residual Continuum shorts in rc-render.",
+ "beats": [
+  {
+   "say": "Which is older: the Great Pyramid of Giza, or Caral, a desert city in Peru? Pick now."
+  },
+  {
+   "say": "The Great Pyramid. Credited to King Khufu, and for more than three thousand years the tallest building we know of."
+  },
+  {
+   "say": "Caral. Six big platform mounds in a dry valley north of Lima. The largest is {18|eighteen} metres tall, on a base nearly as big as four football fields."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "Caral, by a whisker, if the textbook date is right. Its oldest date in the first study: about {2627|twenty-six twenty-seven} BCE. The Great Pyramid: about {2560|twenty-five sixty} BCE."
+  },
+  {
+   "say": "How do we know? Bags. Caral's builders carried stones in bags of woven reeds, and left the bags in the walls. Reeds can be radiocarbon dated."
+  },
+  {
+   "say": "So is Caral really older? Plausible. The dates are so close that new ones could flip it."
+  },
+  {
+   "say": "Two peoples, an ocean apart, building big at the same moment. Peru's left {32|thirty-two} bone flutes. Did you get it? Be honest."
+  }
+ ]
+}

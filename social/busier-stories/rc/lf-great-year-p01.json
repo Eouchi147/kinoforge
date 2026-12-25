@@ -1,0 +1,31 @@
+{
+ "story": "rc-lf-great-year-p01",
+ "paid": false,
+ "cap_usd": 0,
+ "takes": [
+  {
+   "narrator": "d",
+   "label": "d1",
+   "replace": {
+    "Neugebauer": "Noygabower",
+    "Kidinnu": "Kidinnoo",
+    "Timocharis": "Timockariss",
+    "Dechend": "Dekhent",
+    "Gobekli": "Gobeklee",
+    "Tsikritsis": "Tsikritsiss"
+   }
+  },
+  {
+   "narrator": "d",
+   "label": "d2",
+   "replace": {
+    "Neugebauer": "Noygabower",
+    "Kidinnu": "Kidinnoo",
+    "Timocharis": "Timockariss",
+    "Dechend": "Dekhent",
+    "Gobekli": "Gobeklee",
+    "Tsikritsis": "Tsikritsiss"
+   }
+  }
+ ]
+}
