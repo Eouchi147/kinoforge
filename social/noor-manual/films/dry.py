@@ -2,7 +2,7 @@
 The surprise: the page is a real relief. A man's rolled track is pressed into it, two small palms are pressed next to it, and at the end the wind fills it grain by grain."""
 from kit import *
 from draw import dots
-inks(second='#94601A', paper='#F3E2BD'); SAND, DOTC = hexa('#EFD8A6'), hexa('#B07A2C'); S = Script('how-dry', 15, hold={3: .7, 11: .4, 14: 1.6}); BODY = lambda: Body(1, 1); G0 = .10; GT = hexa('#F2B93C'); FILL[WET], DOT[WET] = GT, hexa('#B8791A'); FILL[THING], FILL[MAT2] = WHITE, WHITE; DOT[THING] = DOT[MAT2] = hexa('#B9A88A'); WATER, WD = hexa('#6FB1CE'), hexa('#2F7FA3')
+inks(second='#94601A', paper='#F3E2BD'); SAND, DOTC = hexa('#EFD8A6'), hexa('#B07A2C'); S = Script('how-dry', 15, hold={3: .7, 11: .4, 14: 1.6}, cut={5: (8.34, 1.5)}); S.clips.append(('dua-home__weston', round(S.L[5].t1 + .1, 3))); BODY = lambda: Body(1, 1); G0 = .10; GT = hexa('#F2B93C'); FILL[WET], DOT[WET] = GT, hexa('#B8791A'); FILL[THING], FILL[MAT2] = WHITE, WHITE; DOT[THING] = DOT[MAT2] = hexa('#B9A88A'); WATER, WD = hexa('#6FB1CE'), hexa('#2F7FA3')
 MOVE = lambda a, b, x, n: dust(a, b, x, n, DOTC); TURN = .95
 BOX = (62, 676, 1018, 1640)
 def noise(s, seed): n = cv2.resize(cv2.GaussianBlur(np.random.default_rng(seed).normal(0, 1, (HT // 4, W // 4)).astype(f32), (0, 0), s / 4), (W, HT), interpolation=cv2.INTER_CUBIC); return n / n.std()
@@ -50,7 +50,7 @@ def why(p, t, P):
     S.words(p, t, 230, n=1, src='find no water'); a5 = S.u(5); hy = 1330
     boxed(p, (62, 676, 526, hy), lambda q: (tap(q, 330, 950, 1.0), nodrop(q, 330, 1150, 66, cl(t, .5, .9))), tint=hexa('#FBF1DA')); o = 1.6; P.ground = None; A = arms(P, None, ((.235, -.30, .52), (-.10, -.05, 1), (-.72, -.70, 0), (.5, .3, -1)), fL=(12., 3.)); put(P, A); v = View(8, 4, 1180, (.225, 0, .42), (775, 1090)); d, sd = reach(P, 'L'); m = bare(P); band = np.minimum(np.minimum(d - .335, .47 - d), np.where(sd, 1., -1.)); m.field, m.alt = band.astype(f32), MAT2; w = __import__('copy').copy(m); w.part = THING; w.out = .004; w.field = np.maximum(-band, .010 * np.sin((d + .12 * m.rest[:, 1]) * 2 * np.pi / .038) - .002).astype(f32); w.alt = 255
     def arm(q): P.only(q, v, half(P, m, 'L'), half(P, w, 'L'), half(P, sleeve(P), 'L')); mk = marks(P).see(P, q, v, hands='L', feet=''); q.press(5.4, 3.4, k=v.k); mk and mk(); nodrop(q, 650, 1210, 58, cl(t, o + .5, o + .9))
-    boxed(p, (554, 676, 1018, hy), arm, tint=hexa('#FBF1DA')); bare(P); k = soft(t, a5 + 1.6, a5 + 2.2); k > .02 and p.say('بِسْمِ اللَّهِ', 'In the name of God', 1368, k, (84, 1000), INK); P.ground = FLOOR + .003
+    boxed(p, (554, 676, 1018, hy), arm, tint=hexa('#FBF1DA')); bare(P); b = S.L[5].t1 - S.base; k = soft(t, b, b + .4); k > .02 and p.say('بِسْمِ اللَّهِ', 'In the name of God', 1368, k, (84, 1000), INK); P.ground = FLOOR + .003
 def half(P, m, sd): c = __import__('copy').copy(m); c.T = m.T[np.sign(m.rest[m.T[:, 0], 0]) == side(sd)]; return c
 def marks(P):
     if not hasattr(P, 'marks'): P.marks = Marks(P)

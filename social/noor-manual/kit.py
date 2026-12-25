@@ -22,8 +22,8 @@ class Line:
     def __init__(s, en, ar, kind, beat): s.en, s.ar, s.kind, s.beat, s.t0, s.t1 = en, ar, kind, beat, 0., 0.
 class Script:
     """the lines of one film with their times: from the takes when they are recorded, else 2.45 words a second"""
-    def __init__(s, film, lines=None, lead=.15, gap=.35, beat=.35, hold={}):
-        sys.path.insert(0, str(SCRIPTS)); import make; txt = (SCRIPTS / 'how.txt').read_text(); part = re.search(rf'^=== {film} \|.*?(?=^=== |\Z)', txt, re.S | re.M)[0]; s.L, s.film, s.base, b, s.clips = [], film, 0., 0, []
+    def __init__(s, film, lines=None, lead=.15, gap=.35, beat=.35, hold={}, cut={}):  # cut {line: (second of its take, pause)}: the take is cut after that line, to let another voice speak
+        sys.path.insert(0, str(SCRIPTS)); import make; txt = (SCRIPTS / 'how.txt').read_text(); part = re.search(rf'^=== {film} \|.*?(?=^=== |\Z)', txt, re.S | re.M)[0]; s.L, s.film, s.base, b, s.clips, s.cuts = [], film, 0., 0, [], []
         s.raw = [l[4:] for l in part.split('\n') if l.startswith('src ')]; s.src = [re.match(r'(.*? \d+:\d+|[^:]*)', l)[1] for l in s.raw]
         for l in part.split('\n')[1:]:
             l = l.strip()
@@ -43,6 +43,9 @@ class Script:
                 s.clips.append((Path(f[0]).name[:-5], round(t, 3)))
                 T = json.load(open(f[0])); w = [x[0] for x in T['words']] or [0]; e = min(T['duration'], (T['words'] or [[0, T['duration']]])[-1][1] + .3); c = np.r_[0, np.cumsum(n)]; at = [w[min(len(w) - 1, round(x * len(w) / c[-1]))] for x in c[:-1]] + [e]
                 for q, j in enumerate(g): s.L[j].t0, s.L[j].t1 = t + at[q], t + at[q + 1]
+                for j in (j for j in g if j in cut):
+                    c0, more = cut[j]; s.L[j].t1 = t + c0; s.cuts.append((s.clips[-1][0], c0, round(t + c0 + more, 3))); t += more
+                    for i2 in g: s.L[i2].t0, s.L[i2].t1 = (s.L[i2].t0 + more, s.L[i2].t1 + more) if i2 > j else (s.L[i2].t0, s.L[i2].t1)
                 t += e
             else:
                 for q, j in enumerate(g): s.L[j].t0 = t; s.L[j].t1 = t = t + (n[q] / 2.45 if l.kind == 'line' else .5 + len(l.ar.split()) / 1.9) + (gap if q + 1 < len(g) else .1)
@@ -107,17 +110,25 @@ def fit(txt, w, size, rows, wght=800, low=60, good=88):
         if best and best[0] >= good: break
     return best or (low, even(txt, w, len(R), g))
 def low_of(txt, fnt, size): return ImageFont.truetype(str(H / fnt), size * 2).getbbox(txt, direction='rtl', language='ar', anchor='ra')[3] / 2  # where the ink of a line really ends
+# how the Arabic sounds, in English letters: for everybody who cannot read it
+SOUND = {'بِسْمِ اللَّهِ': 'Bismillah', 'اللهُ أَكْبَرُ': 'Allahu akbar', 'سُبْحَانَ رَبِّيَ الْأَعْلَى': "Subhana rabbiyal a'la", 'سُبْحَانَ رَبِّيَ الْعَظِيمِ': 'Subhana rabbiyal azim', 'رَبِّ اغْفِرْ لِي': 'Rabbighfir li',
+         'سَمِعَ اللهُ لِمَنْ حَمِدَهُ. رَبَّنَا وَلَكَ الْحَمْدُ': "Sami'allahu liman hamidah. Rabbana wa lakal hamd", 'التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ': 'At-tahiyyatu lillahi was-salawatu wat-tayyibat',
+         'السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ': 'As-salamu alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh', 'السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ': 'As-salamu alayna wa ala ibadillahis-salihin',
+         'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ': 'Ash-hadu an la ilaha illallah, wa ash-hadu anna Muhammadan abduhu wa rasuluh', 'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ': 'Ash-hadu an la ilaha illallah',
+         'وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ': 'wa ash-hadu anna Muhammadan rasulullah', 'اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ': 'Allahumma salli ala Muhammad, wa ala ali Muhammad', 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ': 'As-salamu alaykum wa rahmatullah',
+         'اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ': 'Allahummaghfir lahu warhamhu', 'اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا': 'Allahummaghfir laha warhamha', 'اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ': 'Allahummaftah li abwaba rahmatik',
+         'ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللهُ': "Dhahabaz-zama'u wabtallatil-uruqu wa thabatal-ajru in sha' Allah", 'لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ': 'Labbayka Allahumma labbayk'}
 def _say(p, ar, en, y, a=1., x=(84, 948), ink=INK, size=124):
     f = lambda z: ImageFont.truetype(str(H / AMIRI), z * 2); g = lambda z: (lambda w: f(z).getlength(w, direction='rtl', language='ar') / 2); c = (x[0] + x[1]) / 2; w = x[1] - x[0]
     while size > 76 and (len(wrap(ar, w, g(size))) > 2 or g(size)(ar) > w and size > 100 and len(ar) < 34): size -= 4
-    A = wrap(ar, w, g(size)); A = even(ar, w, len(A), g(size)) if len(A) > 1 else A; p.text('|'.join(A), (c, y), size, ink, ar=True, anchor='ma', fnt=AMIRI, lead=1.5, alpha=a); y += (len(A) - 1) * size * 1.5 + low_of(A[-1], AMIRI, size) + 40; z, T = fit(en, w, 56, 2, low=46)
+    A = wrap(ar, w, g(size)); A = even(ar, w, len(A), g(size)) if len(A) > 1 else A; p.text('|'.join(A), (c, y), size, ink, ar=True, anchor='ma', fnt=AMIRI, lead=1.5, alpha=a); y += (len(A) - 1) * size * 1.5 + low_of(A[-1], AMIRI, size) + 34; z, T = fit(SOUND[ar], w, 54, 2, low=42); p.text('|'.join(T), (c, y), z, ink, 800, anchor='ma', alpha=a); y += len(T) * z * 1.05 + 18; z, T = fit(en, w, 50, 2, low=42)
     p.text('|'.join(T), (c, y), z, SAGE, 800, anchor='ma', alpha=a); return y + len(T) * z * 1.05
 Panel.say = _say
 def verse(p, l, t, y, size=118, ink=INK, x=(84, 948), lead=1.75):
     """words of the Qur'an, printed slowly from right to left, nothing else moves"""
     f = lambda z: ImageFont.truetype(str(H / '../noor-kalima/AmiriQuran-Regular.ttf'), z * 2); w, c = x[1] - x[0], (x[0] + x[1]) / 2; g = lambda z: (lambda s: f(z).getlength(s, direction='rtl', language='ar') / 2); txt = re.sub(r'\s+(?=[\u06D6-\u06ED])', '\ue000', l.ar)  # a pause sign stays with its word, never alone at the start of a line
     while size > 70 and len(wrap(txt, w, g(size))) > 4: size -= 4
-    A = [q.replace('\ue000', ' ') for q in wrap(txt, w, g(size))]; p.text('|'.join(A), (c, y), size, ink, ar=True, anchor='ma', fnt='../noor-kalima/AmiriQuran-Regular.ttf', lead=lead, alpha=soft(t, 0, .9)); y += (len(A) - 1) * size * lead + low_of(A[-1], '../noor-kalima/AmiriQuran-Regular.ttf', size) + 44; z, T = fit(l.en, w, 58, 4, low=44); p.text('|'.join(T), (c, y), z, SAGE, 800, anchor='ma', alpha=soft(t, .7, 1.6), lead=1.12); y += len(T) * z * 1.12 + 22
+    A = [q.replace('\ue000', '') for q in wrap(txt, w, g(size))]; p.text('|'.join(A), (c, y), size, ink, ar=True, anchor='ma', fnt='../noor-kalima/AmiriQuran-Regular.ttf', lead=lead, alpha=soft(t, 0, .9)); y += (len(A) - 1) * size * lead + low_of(A[-1], '../noor-kalima/AmiriQuran-Regular.ttf', size) + 44; z, T = fit(l.en, w, 58, 4, low=44); p.text('|'.join(T), (c, y), z, SAGE, 800, anchor='ma', alpha=soft(t, .7, 1.6), lead=1.12); y += len(T) * z * 1.12 + 22
     p.text(l.ref, (c, y), 38, ink, 700, anchor='ma', alpha=soft(t, .7, 1.6)); return y
 # the ways a page turns; all take (this page, next page, how far 0..1, number of the next page)
 def shade(img, g): return img * g

@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Show Me How: nine corrected films being drawn (noor-draw), how-bow done
 - Verse reels: spacing under the English corrected, the last ones and 100 older ones being drawn in run after 51793883429
 - Verse reels: 342 of 473 in release noor-verses, the rest are being drawn; the list verses.json comes after that.
 - Shelf: Dec 25 Jesus (Sam's yes), then one a day to Jan 6, Kaaba on Dec 31. Mac draws film-decree, then road, then badr.
