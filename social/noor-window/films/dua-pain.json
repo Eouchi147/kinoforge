@@ -1,8 +1,8 @@
 {
- "total": 26.79,
+ "total": 26.92,
  "seed": 22,
- "melt": 16.55,
- "end": 23.39,
+ "melt": 16.68,
+ "end": 23.52,
  "rows": [
   {
    "y": 422,
@@ -11,8 +11,8 @@
    "words": [
     [
      "أَعُوذُ",
-     4.06,
-     4.64
+     3.95,
+     4.68
     ]
    ]
   },
@@ -23,13 +23,13 @@
    "words": [
     [
      "بِاللَّهِ",
-     4.89,
-     5.57
+     4.98,
+     5.66
     ],
     [
      "وَقُدْرَتِهِ",
-     5.6,
-     6.39
+     5.69,
+     6.48
     ]
    ]
   },
@@ -40,23 +40,23 @@
    "words": [
     [
      "مِنْ",
-     6.57,
-     6.94
+     6.73,
+     7.1
     ],
     [
      "شَرِّ",
-     6.97,
-     7.34
+     7.13,
+     7.5
     ],
     [
      "مَا",
-     7.37,
-     7.74
+     7.53,
+     7.9
     ],
     [
      "أَجِدُ",
-     7.77,
-     8.25
+     7.93,
+     8.41
     ]
    ]
   },
@@ -67,8 +67,8 @@
    "words": [
     [
      "وَأُحَاذِرُ",
-     8.43,
-     9.22
+     8.56,
+     9.35
     ]
    ]
   }
@@ -83,16 +83,16 @@
    58
   ],
   [
-   9.62,
-   16.4,
+   9.75,
+   16.53,
    "I ask God and His power|to protect me from the harm|I feel, and fear.",
    "Sahih Muslim 2202",
    1323,
    56
   ],
   [
-   17.45,
-   23.19,
+   17.58,
+   23.32,
    "First, in the name|of God, three times.|Then this, seven times.",
    "Sahih Muslim 2202",
    1323,
@@ -103,34 +103,30 @@
   {
    "take": "dua-pain__weston",
    "start": 0,
-   "stop": 0.55,
+   "stop": 0.66,
    "at": 3.9,
-   "tempo": 0.88,
-   "estimated": true
+   "tempo": 0.88
   },
   {
    "take": "dua-pain__weston",
-   "start": 0.55,
-   "stop": 1.73,
-   "at": 4.82,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 0.66,
+   "stop": 1.67,
+   "at": 4.95,
+   "tempo": 0.88
   },
   {
    "take": "dua-pain__weston",
-   "start": 1.73,
-   "stop": 2.97,
-   "at": 6.51,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 1.67,
+   "stop": 2.95,
+   "at": 6.6,
+   "tempo": 0.88
   },
   {
    "take": "dua-pain__weston",
-   "start": 2.97,
-   "stop": 3.69,
-   "at": 8.37,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 2.95,
+   "stop": 3.55,
+   "at": 8.53,
+   "tempo": 0.88
   }
  ],
  "estimated": true,

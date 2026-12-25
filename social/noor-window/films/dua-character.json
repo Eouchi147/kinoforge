@@ -1,8 +1,8 @@
 {
- "total": 21.65,
+ "total": 22.23,
  "seed": 33,
- "melt": 12.22,
- "end": 18.25,
+ "melt": 12.39,
+ "end": 18.83,
  "rows": [
   {
    "y": 438,
@@ -11,8 +11,8 @@
    "words": [
     [
      "اهْدِنِي",
-     5.29,
-     5.97
+     5.17,
+     6.02
     ]
    ]
   },
@@ -23,8 +23,8 @@
    "words": [
     [
      "لأَحْسَنِ",
-     6.21,
-     6.89
+     6.42,
+     7.1
     ]
    ]
   },
@@ -35,8 +35,8 @@
    "words": [
     [
      "الأَخْلاَقِ",
-     7.13,
-     8.02
+     7.3,
+     8.19
     ]
    ]
   }
@@ -51,17 +51,17 @@
    58
   ],
   [
-   8.42,
-   12.07,
+   8.59,
+   12.24,
    "Guide me|to the best character.",
    "Sahih Muslim 771",
    1388,
    58
   ],
   [
-   13.12,
-   18.05,
-   "He asked for it|when he stood up to pray.",
+   13.29,
+   18.63,
+   "The Prophet ﷺ asked for it|when he stood up to pray.",
    "Sahih Muslim 771",
    1388,
    58
@@ -71,26 +71,23 @@
   {
    "take": "dua-character__weston",
    "start": 0,
-   "stop": 0.64,
+   "stop": 0.85,
    "at": 5.12,
-   "tempo": 0.88,
-   "estimated": true
+   "tempo": 0.88
   },
   {
    "take": "dua-character__weston",
-   "start": 0.64,
-   "stop": 1.18,
-   "at": 6.15,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 0.85,
+   "stop": 1.36,
+   "at": 6.39,
+   "tempo": 0.88
   },
   {
    "take": "dua-character__weston",
-   "start": 1.18,
-   "stop": 1.99,
-   "at": 7.06,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 1.36,
+   "stop": 1.92,
+   "at": 7.27,
+   "tempo": 0.88
   }
  ],
  "estimated": true,

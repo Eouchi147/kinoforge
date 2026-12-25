@@ -1,8 +1,8 @@
 {
- "total": 24.08,
+ "total": 24.29,
  "seed": 16,
- "melt": 13.83,
- "end": 20.68,
+ "melt": 14.04,
+ "end": 20.89,
  "rows": [
   {
    "y": 467,
@@ -11,13 +11,13 @@
    "words": [
     [
      "بِسْمِ",
-     4.88,
-     5.35
+     4.77,
+     5.41
     ],
     [
      "اللَّهِ",
-     5.38,
-     5.96
+     5.44,
+     6.02
     ]
    ]
   },
@@ -28,13 +28,13 @@
    "words": [
     [
      "فِي",
-     6.15,
-     6.52
+     6.17,
+     6.54
     ],
     [
      "أَوَّلِهِ",
-     6.55,
-     7.13
+     6.57,
+     7.15
     ]
    ]
   },
@@ -45,8 +45,8 @@
    "words": [
     [
      "وَآخِرِهِ",
-     7.31,
-     7.99
+     7.4,
+     8.2
     ]
    ]
   }
@@ -61,16 +61,16 @@
    58
   ],
   [
-   8.39,
-   13.68,
+   8.6,
+   13.89,
    "In the name of God,|at its beginning, and at its end.",
    "Sunan Ibn Majah 3264",
    1388,
    58
   ],
   [
-   14.73,
-   20.48,
+   14.94,
+   20.69,
    "So you can still say it|in the middle of the meal.",
    "Sunan Ibn Majah 3264",
    1388,
@@ -81,26 +81,23 @@
   {
    "take": "dua-eat__weston",
    "start": 0,
-   "stop": 0.92,
+   "stop": 0.95,
    "at": 4.72,
-   "tempo": 0.88,
-   "estimated": true
+   "tempo": 0.88
   },
   {
    "take": "dua-eat__weston",
-   "start": 0.92,
-   "stop": 1.68,
-   "at": 6.08,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 0.95,
+   "stop": 1.49,
+   "at": 6.14,
+   "tempo": 0.88
   },
   {
    "take": "dua-eat__weston",
-   "start": 1.68,
-   "stop": 2.31,
-   "at": 7.25,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 1.49,
+   "stop": 2.54,
+   "at": 7.27,
+   "tempo": 0.88
   }
  ],
  "estimated": true,

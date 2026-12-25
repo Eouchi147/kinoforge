@@ -1,0 +1,491 @@
+{
+ "texts": {
+  "dua-rain-f00": {
+   "text": "Next time it rains, say this.",
+   "lang": "en"
+  },
+  "dua-rain-f01": {
+   "text": "The Prophet, peace be upon him, said it when it rained.",
+   "lang": "en"
+  },
+  "dua-door-f00": {
+   "text": "Before you walk out the door, say this.",
+   "lang": "en"
+  },
+  "dua-door-f01": {
+   "text": "Then you are told: you are guided, looked after, and protected.",
+   "lang": "en"
+  },
+  "dua-home-f00": {
+   "text": "You come home. Say this at the door.",
+   "lang": "en"
+  },
+  "dua-home-f01": {
+   "text": "Then Satan tells his friends: no place for you here tonight.",
+   "lang": "en"
+  },
+  "dua-wake-f00": {
+   "text": "Before you look at your phone, say this.",
+   "lang": "en"
+  },
+  "dua-wake-f01": {
+   "text": "The Prophet, peace be upon him, said it every time he woke up.",
+   "lang": "en"
+  },
+  "dua-sleep-f00": {
+   "text": "The last words before you sleep.",
+   "lang": "en"
+  },
+  "dua-sleep-f01": {
+   "text": "The Prophet, peace be upon him, said it when he lay down to sleep.",
+   "lang": "en"
+  },
+  "dua-wind-f00": {
+   "text": "When the wind gets strong, say this.",
+   "lang": "en"
+  },
+  "dua-wind-f01": {
+   "text": "And he asked God to protect him from its harm.",
+   "lang": "en"
+  },
+  "dua-eat-f00": {
+   "text": "You forgot to say it before you ate?",
+   "lang": "en"
+  },
+  "dua-eat-f01": {
+   "text": "So you can still say it in the middle of the meal.",
+   "lang": "en"
+  },
+  "dua-after-f00": {
+   "text": "The plate is empty. Say this.",
+   "lang": "en"
+  },
+  "dua-after-f01": {
+   "text": "Whoever says it is forgiven what he did before.",
+   "lang": "en"
+  },
+  "dua-travel-f00": {
+   "text": "Every time you travel, say this.",
+   "lang": "en"
+  },
+  "dua-travel-f01": {
+   "text": "The Prophet, peace be upon him, said it once he was seated on his camel.",
+   "lang": "en"
+  },
+  "dua-worry-f00": {
+   "text": "When your head will not be quiet.",
+   "lang": "en"
+  },
+  "dua-worry-f01": {
+   "text": "The Prophet, peace be upon him, used to say it again and again.",
+   "lang": "en"
+  },
+  "dua-hard-f00": {
+   "text": "When it is too much.",
+   "lang": "en"
+  },
+  "dua-hard-f01": {
+   "text": "The Prophet, peace be upon him, said it in his hardest moments.",
+   "lang": "en"
+  },
+  "dua-sick-f00": {
+   "text": "Next to someone's hospital bed.",
+   "lang": "en"
+  },
+  "dua-sick-f01": {
+   "text": "The Prophet, peace be upon him, said it when he visited someone who was ill.",
+   "lang": "en"
+  },
+  "dua-pain-f00": {
+   "text": "Put your hand where it hurts.",
+   "lang": "en"
+  },
+  "dua-pain-f01": {
+   "text": "First, in the name of God, three times. Then this, seven times.",
+   "lang": "en"
+  },
+  "dua-exam-f00": {
+   "text": "Before an exam. An interview. Something difficult.",
+   "lang": "en"
+  },
+  "dua-exam-f01": {
+   "text": "Moses said it when he was sent to Pharaoh.",
+   "lang": "en"
+  },
+  "dua-parents-f00": {
+   "text": "For the two people who raised you.",
+   "lang": "en"
+  },
+  "dua-parents-f01": {
+   "text": "Say it tonight. Then call them, if you can.",
+   "lang": "en"
+  },
+  "dua-children-f00": {
+   "text": "For the people around your table.",
+   "lang": "en"
+  },
+  "dua-children-f01": {
+   "text": "Say their names after it.",
+   "lang": "en"
+  },
+  "dua-decide-f00": {
+   "text": "When you cannot decide.",
+   "lang": "en"
+  },
+  "dua-decide-f01": {
+   "text": "It is the start of a longer prayer. The rest is in the caption.",
+   "lang": "en"
+  },
+  "dua-angry-f00": {
+   "text": "When you feel it rising.",
+   "lang": "en"
+  },
+  "dua-angry-f01": {
+   "text": "The Prophet, peace be upon him, saw a man red with anger. If he said this, he told them, it would leave him.",
+   "lang": "en"
+  },
+  "dua-mosque-f00": {
+   "text": "At the door of a mosque, say this.",
+   "lang": "en"
+  },
+  "dua-mosque-f01": {
+   "text": "And when you leave: O Allah, I ask You for Your bounty.",
+   "lang": "en"
+  },
+  "dua-moon-f00": {
+   "text": "When you see the new moon.",
+   "lang": "en"
+  },
+  "dua-moon-f01": {
+   "text": "The last words are said to the moon.",
+   "lang": "en"
+  },
+  "dua-iftar-f00": {
+   "text": "The first sip after a day of fasting.",
+   "lang": "en"
+  },
+  "dua-iftar-f01": {
+   "text": "The Prophet, peace be upon him, said it when he broke his fast.",
+   "lang": "en"
+  },
+  "dua-qadr-f00": {
+   "text": "The Prophet's wife asked: if I find the Night of Decree, what do I say?",
+   "lang": "en"
+  },
+  "dua-qadr-f01": {
+   "text": "One line, for a night better than a thousand months.",
+   "lang": "en"
+  },
+  "dua-new-f00": {
+   "text": "New shoes. A new shirt. Say this.",
+   "lang": "en"
+  },
+  "dua-new-f01": {
+   "text": "The Prophet, peace be upon him, used to call it by its name first: a shirt, or a turban.",
+   "lang": "en"
+  },
+  "dua-character-f00": {
+   "text": "If you want to change one thing about yourself.",
+   "lang": "en"
+  },
+  "dua-character-f01": {
+   "text": "The Prophet, peace be upon him, asked for it when he stood up to pray.",
+   "lang": "en"
+  },
+  "dua-debt-f00": {
+   "text": "When you owe money.",
+   "lang": "en"
+  },
+  "dua-debt-f01": {
+   "text": "Even for a debt the size of a mountain.",
+   "lang": "en"
+  },
+  "dua-sin-f00": {
+   "text": "When you did something wrong.",
+   "lang": "en"
+  },
+  "dua-sin-f01": {
+   "text": "The Prophet, peace be upon him, called it the best way to ask forgiveness. The rest is in the caption.",
+   "lang": "en"
+  },
+  "dua-dead-f00": {
+   "text": "For someone you miss.",
+   "lang": "en"
+  },
+  "dua-dead-f01": {
+   "text": "A man who heard the Prophet, peace be upon him, say it wished he were the one who had died.",
+   "lang": "en"
+  },
+  "dua-morning-f00": {
+   "text": "A new morning. Say this.",
+   "lang": "en"
+  },
+  "dua-morning-f01": {
+   "text": "The Prophet, peace be upon him, started his mornings with these words.",
+   "lang": "en"
+  },
+  "dua-both-f00": {
+   "text": "The prayer the Prophet, peace be upon him, said the most.",
+   "lang": "en"
+  },
+  "dua-both-f01": {
+   "text": "This life, and the next. He asked for both.",
+   "lang": "en"
+  },
+  "dua-heart-f00": {
+   "text": "When your faith goes up and down.",
+   "lang": "en"
+  },
+  "dua-heart-f01": {
+   "text": "The Prophet, peace be upon him, said it so often that they asked him why.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "d": {
+   "narrator": "d"
+  }
+ },
+ "do": [
+  [
+   "d",
+   "dua-rain-f00"
+  ],
+  [
+   "d",
+   "dua-rain-f01"
+  ],
+  [
+   "d",
+   "dua-door-f00"
+  ],
+  [
+   "d",
+   "dua-door-f01"
+  ],
+  [
+   "d",
+   "dua-home-f00"
+  ],
+  [
+   "d",
+   "dua-home-f01"
+  ],
+  [
+   "d",
+   "dua-wake-f00"
+  ],
+  [
+   "d",
+   "dua-wake-f01"
+  ],
+  [
+   "d",
+   "dua-sleep-f00"
+  ],
+  [
+   "d",
+   "dua-sleep-f01"
+  ],
+  [
+   "d",
+   "dua-wind-f00"
+  ],
+  [
+   "d",
+   "dua-wind-f01"
+  ],
+  [
+   "d",
+   "dua-eat-f00"
+  ],
+  [
+   "d",
+   "dua-eat-f01"
+  ],
+  [
+   "d",
+   "dua-after-f00"
+  ],
+  [
+   "d",
+   "dua-after-f01"
+  ],
+  [
+   "d",
+   "dua-travel-f00"
+  ],
+  [
+   "d",
+   "dua-travel-f01"
+  ],
+  [
+   "d",
+   "dua-worry-f00"
+  ],
+  [
+   "d",
+   "dua-worry-f01"
+  ],
+  [
+   "d",
+   "dua-hard-f00"
+  ],
+  [
+   "d",
+   "dua-hard-f01"
+  ],
+  [
+   "d",
+   "dua-sick-f00"
+  ],
+  [
+   "d",
+   "dua-sick-f01"
+  ],
+  [
+   "d",
+   "dua-pain-f00"
+  ],
+  [
+   "d",
+   "dua-pain-f01"
+  ],
+  [
+   "d",
+   "dua-exam-f00"
+  ],
+  [
+   "d",
+   "dua-exam-f01"
+  ],
+  [
+   "d",
+   "dua-parents-f00"
+  ],
+  [
+   "d",
+   "dua-parents-f01"
+  ],
+  [
+   "d",
+   "dua-children-f00"
+  ],
+  [
+   "d",
+   "dua-children-f01"
+  ],
+  [
+   "d",
+   "dua-decide-f00"
+  ],
+  [
+   "d",
+   "dua-decide-f01"
+  ],
+  [
+   "d",
+   "dua-angry-f00"
+  ],
+  [
+   "d",
+   "dua-angry-f01"
+  ],
+  [
+   "d",
+   "dua-mosque-f00"
+  ],
+  [
+   "d",
+   "dua-mosque-f01"
+  ],
+  [
+   "d",
+   "dua-moon-f00"
+  ],
+  [
+   "d",
+   "dua-moon-f01"
+  ],
+  [
+   "d",
+   "dua-iftar-f00"
+  ],
+  [
+   "d",
+   "dua-iftar-f01"
+  ],
+  [
+   "d",
+   "dua-qadr-f00"
+  ],
+  [
+   "d",
+   "dua-qadr-f01"
+  ],
+  [
+   "d",
+   "dua-new-f00"
+  ],
+  [
+   "d",
+   "dua-new-f01"
+  ],
+  [
+   "d",
+   "dua-character-f00"
+  ],
+  [
+   "d",
+   "dua-character-f01"
+  ],
+  [
+   "d",
+   "dua-debt-f00"
+  ],
+  [
+   "d",
+   "dua-debt-f01"
+  ],
+  [
+   "d",
+   "dua-sin-f00"
+  ],
+  [
+   "d",
+   "dua-sin-f01"
+  ],
+  [
+   "d",
+   "dua-dead-f00"
+  ],
+  [
+   "d",
+   "dua-dead-f01"
+  ],
+  [
+   "d",
+   "dua-morning-f00"
+  ],
+  [
+   "d",
+   "dua-morning-f01"
+  ],
+  [
+   "d",
+   "dua-both-f00"
+  ],
+  [
+   "d",
+   "dua-both-f01"
+  ],
+  [
+   "d",
+   "dua-heart-f00"
+  ],
+  [
+   "d",
+   "dua-heart-f01"
+  ]
+ ]
+}

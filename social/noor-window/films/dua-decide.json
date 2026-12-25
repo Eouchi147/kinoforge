@@ -1,8 +1,8 @@
 {
- "total": 24.07,
+ "total": 24.1,
  "seed": 26,
- "melt": 13.01,
- "end": 20.67,
+ "melt": 13.04,
+ "end": 20.7,
  "rows": [
   {
    "y": 472,
@@ -11,12 +11,12 @@
    "words": [
     [
      "اللَّهُمَّ",
-     3.25,
-     3.93
+     3.13,
+     3.94
     ],
     [
      "إِنِّي",
-     3.96,
+     3.97,
      4.44
     ]
    ]
@@ -28,8 +28,8 @@
    "words": [
     [
      "أَسْتَخِيرُكَ",
-     4.62,
-     5.51
+     4.67,
+     5.57
     ]
    ]
   },
@@ -40,8 +40,8 @@
    "words": [
     [
      "بِعِلْمِكَ",
-     5.73,
-     6.42
+     5.74,
+     6.45
     ]
    ]
   }
@@ -56,16 +56,16 @@
    58
   ],
   [
-   6.82,
-   12.86,
+   6.85,
+   12.89,
    "O Allah, You know. I ask You|to choose what is good for me.",
    "Sahih al-Bukhari 1166",
    1388,
    58
   ],
   [
-   13.91,
-   20.47,
+   13.94,
+   20.5,
    "It is the start of a longer prayer.|The rest is in the caption.",
    "Sahih al-Bukhari 1166",
    1398,
@@ -76,26 +76,23 @@
   {
    "take": "dua-decide__weston",
    "start": 0,
-   "stop": 1.01,
+   "stop": 1.11,
    "at": 3.08,
-   "tempo": 0.88,
-   "estimated": true
+   "tempo": 0.88
   },
   {
    "take": "dua-decide__weston",
-   "start": 1.01,
-   "stop": 1.73,
-   "at": 4.56,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 1.11,
+   "stop": 1.64,
+   "at": 4.64,
+   "tempo": 0.88
   },
   {
    "take": "dua-decide__weston",
-   "start": 1.73,
-   "stop": 2.36,
-   "at": 5.67,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 1.64,
+   "stop": 2.35,
+   "at": 5.69,
+   "tempo": 0.88
   }
  ],
  "estimated": true,

@@ -1,8 +1,8 @@
 {
- "total": 21.33,
+ "total": 22.26,
  "seed": 14,
- "melt": 12.3,
- "end": 17.93,
+ "melt": 12.82,
+ "end": 18.86,
  "rows": [
   {
    "y": 449,
@@ -11,8 +11,8 @@
    "words": [
     [
      "بِاسْمِكَ",
-     4.06,
-     4.75
+     3.95,
+     4.77
     ]
    ]
   },
@@ -23,8 +23,8 @@
    "words": [
     [
      "اللَّهُمَّ",
-     4.98,
-     5.67
+     5.06,
+     6.03
     ]
    ]
   },
@@ -35,13 +35,13 @@
    "words": [
     [
      "أَمُوتُ",
-     5.9,
-     6.48
+     6.43,
+     7.01
     ],
     [
      "وَأَحْيَا",
-     6.51,
-     7.2
+     7.04,
+     7.72
     ]
    ]
   }
@@ -56,17 +56,17 @@
    58
   ],
   [
-   7.6,
-   12.15,
+   8.12,
+   12.67,
    "In Your name, O God,|I die, and I live.",
    "Sahih al-Bukhari 6324",
    1388,
    58
   ],
   [
-   13.2,
-   17.73,
-   "He said it|when he lay down to sleep.",
+   13.72,
+   18.66,
+   "The Prophet ﷺ said it|when he lay down to sleep.",
    "Sahih al-Bukhari 6324",
    1388,
    58
@@ -76,26 +76,23 @@
   {
    "take": "dua-sleep__weston",
    "start": 0,
-   "stop": 0.64,
+   "stop": 0.6,
    "at": 3.9,
-   "tempo": 0.88,
-   "estimated": true
+   "tempo": 0.88
   },
   {
    "take": "dua-sleep__weston",
-   "start": 0.64,
-   "stop": 1.18,
-   "at": 4.92,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 0.6,
+   "stop": 1.66,
+   "at": 4.89,
+   "tempo": 0.88
   },
   {
    "take": "dua-sleep__weston",
-   "start": 1.18,
-   "stop": 2.28,
-   "at": 5.84,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 1.66,
+   "stop": 2.86,
+   "at": 6.4,
+   "tempo": 0.88
   }
  ],
  "estimated": true,

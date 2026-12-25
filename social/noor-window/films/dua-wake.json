@@ -1,8 +1,8 @@
 {
- "total": 27.15,
+ "total": 27.5,
  "seed": 13,
- "melt": 18.54,
- "end": 23.75,
+ "melt": 18.48,
+ "end": 24.1,
  "rows": [
   {
    "y": 444,
@@ -11,13 +11,13 @@
    "words": [
     [
      "الْحَمْدُ",
-     4.88,
-     5.56
+     4.77,
+     5.55
     ],
     [
      "لِلَّهِ",
-     5.59,
-     6.07
+     5.58,
+     6.05
     ]
    ]
   },
@@ -45,18 +45,18 @@
    "words": [
     [
      "بَعْدَ",
-     7.83,
-     8.31
+     7.8,
+     8.28
     ],
     [
      "مَا",
-     8.34,
-     8.71
+     8.31,
+     8.68
     ],
     [
      "أَمَاتَنَا",
-     8.74,
-     9.53
+     8.71,
+     9.5
     ]
    ]
   },
@@ -67,13 +67,13 @@
    "words": [
     [
      "وَإِلَيْهِ",
-     9.71,
-     10.39
+     9.65,
+     10.33
     ],
     [
      "النُّشُورُ",
-     10.42,
-     11.21
+     10.36,
+     11.15
     ]
    ]
   }
@@ -88,17 +88,17 @@
    58
   ],
   [
-   11.61,
-   18.39,
+   11.55,
+   18.33,
    "Praise be to God,|who gave us life after death.|And to Him we will rise.",
    "Sahih al-Bukhari 6312",
    1323,
    56
   ],
   [
-   19.44,
-   23.55,
-   "He said it|every time he woke up.",
+   19.38,
+   23.9,
+   "The Prophet ﷺ said it|every time he woke up.",
    "Sahih al-Bukhari 6312",
    1388,
    58
@@ -108,34 +108,30 @@
   {
    "take": "dua-wake__weston",
    "start": 0,
-   "stop": 1.01,
+   "stop": 0.97,
    "at": 4.72,
-   "tempo": 0.88,
-   "estimated": true
+   "tempo": 0.88
   },
   {
    "take": "dua-wake__weston",
-   "start": 1.01,
-   "stop": 2.1,
-   "at": 6.19,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 0.97,
+   "stop": 2.03,
+   "at": 6.17,
+   "tempo": 0.88
   },
   {
    "take": "dua-wake__weston",
-   "start": 2.1,
-   "stop": 3.4,
+   "start": 2.03,
+   "stop": 3.06,
    "at": 7.77,
-   "tempo": 0.88,
-   "estimated": true
+   "tempo": 0.88
   },
   {
    "take": "dua-wake__weston",
-   "start": 3.4,
-   "stop": 4.66,
-   "at": 9.65,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 3.06,
+   "stop": 4.19,
+   "at": 9.62,
+   "tempo": 0.88
   }
  ],
  "estimated": true,

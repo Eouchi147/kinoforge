@@ -1,8 +1,8 @@
 {
- "total": 26.78,
+ "total": 26.93,
  "seed": 34,
- "melt": 17.76,
- "end": 23.38,
+ "melt": 17.91,
+ "end": 23.53,
  "rows": [
   {
    "y": 440,
@@ -11,13 +11,13 @@
    "words": [
     [
      "اللَّهُمَّ",
-     3.25,
-     3.93
+     3.13,
+     3.84
     ],
     [
      "اكْفِنِي",
-     3.96,
-     4.65
+     3.87,
+     4.56
     ]
    ]
   },
@@ -28,18 +28,18 @@
    "words": [
     [
      "بِحَلاَلِكَ",
-     4.83,
-     5.62
+     4.89,
+     5.68
     ],
     [
      "عَنْ",
-     5.65,
-     6.02
+     5.71,
+     6.08
     ],
     [
      "حَرَامِكَ",
-     6.05,
-     6.73
+     6.11,
+     6.79
     ]
    ]
   },
@@ -50,13 +50,13 @@
    "words": [
     [
      "وَأَغْنِنِي",
-     6.91,
-     7.7
+     7.05,
+     7.84
     ],
     [
      "بِفَضْلِكَ",
-     7.73,
-     8.42
+     7.87,
+     8.56
     ]
    ]
   },
@@ -67,13 +67,13 @@
    "words": [
     [
      "عَمَّنْ",
-     8.6,
-     9.08
+     8.75,
+     9.23
     ],
     [
      "سِوَاكَ",
-     9.11,
-     9.69
+     9.26,
+     9.84
     ]
    ]
   }
@@ -88,16 +88,16 @@
    58
   ],
   [
-   10.09,
-   17.61,
+   10.24,
+   17.76,
    "O Allah, let what is lawful|be enough for me,|and let me need no one but You.",
    "Jami at-Tirmidhi 3563",
    1323,
    56
   ],
   [
-   18.66,
-   23.18,
+   18.81,
+   23.33,
    "Even for a debt|the size of a mountain.",
    "Jami at-Tirmidhi 3563",
    1388,
@@ -108,34 +108,30 @@
   {
    "take": "dua-debt__weston",
    "start": 0,
-   "stop": 1.18,
+   "stop": 0.78,
    "at": 3.08,
-   "tempo": 0.88,
-   "estimated": true
+   "tempo": 0.88
   },
   {
    "take": "dua-debt__weston",
-   "start": 1.18,
-   "stop": 2.65,
-   "at": 4.77,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 0.78,
+   "stop": 2.12,
+   "at": 4.68,
+   "tempo": 0.88
   },
   {
    "take": "dua-debt__weston",
-   "start": 2.65,
-   "stop": 3.82,
-   "at": 6.85,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 2.12,
+   "stop": 3.32,
+   "at": 6.91,
+   "tempo": 0.88
   },
   {
    "take": "dua-debt__weston",
-   "start": 3.82,
-   "stop": 4.74,
-   "at": 8.54,
-   "tempo": 0.88,
-   "estimated": true
+   "start": 3.32,
+   "stop": 4.35,
+   "at": 8.68,
+   "tempo": 0.88
   }
  ],
  "estimated": true,
