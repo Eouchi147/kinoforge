@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Say It Right: all 24 films drawn with the kit (noor-creations/sayit.js), waiting for voices; after recording run sayit.py <film>, look at a few stills, then send them to noor-draw.
 - **Eid film** is filming (run of noor-long after The Cave); sound and voice timing are ready, date 9 March.
 - **Verse reels, new look:** 274 of 473 listed for the website in `verses.json`; run `verses.py` again and push when the lane has drawn the rest.
 - **73 films have a day on the website's list** (25 Dec to 8 Mar, one a day; free days: 25 Jan for the trailer, 5 Mar; asked-white on 5 May); a new film whose picture is in the release only needs `shelf/<id>.m4a` and a line in `shelf/join.json`.
