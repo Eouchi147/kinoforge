@@ -2,7 +2,7 @@
 from paperprops import *
 begin('hand')
 # 1. a small hand all over the plate
-scene('TEAL'); P(dish(400, 1), 540, 1060, d=.0, lift=2.6); P(big(reach(1., '#D9A066'), .62), 330, 1060, d=.05, lift=2.6, mv=lambda q: (230 * math.sin(q * 2.1), 190 * math.sin(q * 3.3 + .6), 16 * math.sin(q * 2.7), 1)); head('A small hand', 'running|was running', 'over|all over the plate.', size=(130, 150, 118), cols=('WHITE', 'GOLD', 'CLAY'))
+scene('TEAL'); P(dish(400, 1), 540, 1060, d=.0, lift=2.6); draw([(540 + 270 * math.cos(.0 + u * 2.3) * (1 - u / 13), 1050 + 210 * math.sin(u * 3.1) * (1 - u / 16)) for u in np.linspace(0, 8, 90)], 'running-.5', 3.2, 'CLAY', 20); dust(26, 540, 1290, 900, 300, ('#C99A3A', '#A8743E', '#E9D9A8'), 'running', r=(7, 13), seed=3, step=.09); head('A small hand', 'running|was running', 'over|all over the plate.', size=(130, 150, 118), cols=('WHITE', 'GOLD', 'CLAY'))
 # 2. one dish
 scene('#C9A25E'); P(torn(1010, 860, hx('#8E3B3A'), 1., 9), 540, 1250, d=-.05); P(dish(270), 540, 1200, d=.0, lift=2.4); [P(cushion(.86, c), x, y, r=r, d=-.01, lift=1.4) for x, y, r, c in ((540, 850, 0, '#4C5022'), (180, 1080, 80, '#3E6E93'), (900, 1080, 100, '#4C5022'))]; cu = P(cushion(.62, '#EDAD33'), 250, 1480, 'boy', r=28, d=.0, lift=1.4); P(pairof(74), 420, 1540, 'boy+.3', r=12, d=.0)
 head('It belonged to', 'boy|a boy', "prophet's|in the Prophet's house.", size=(110, 190, 96)); pbuh(880, 700, "prophet's", .62); head('His father', 'died|had died.', size=(140, 180), cols=('WHITE', 'OLIVE')); head('one|One dish.', size=(200,), cols=('WHITE', 'GOLD'))

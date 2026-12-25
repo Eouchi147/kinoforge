@@ -1,4 +1,4 @@
-// verse 042033 0.7 17.3 [0, 2.5, 5.9, 11.1]
+// verse 042033 0.7 17.3 [0, 2.5, 7.44, 11.1]
 // ar 0-3 4-7 8-11 12-14
 /* The day the mountain stopped: a nail that sinks, a steel mountain that floats, a still sea, and one ship stuck from bank to bank. */
 const seaDay = (t, y, o) => { bg('#7FC8DA', [.36, '#FFF0C9'], '#FFF0C9'); sea(t, y, { a: '#4E9EB0', b: '#0E3A5E', amp: 10, ...o }) };

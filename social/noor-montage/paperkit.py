@@ -87,6 +87,9 @@ def world(w=980, land=SAND, sea=SKYB, lip=6):  # the map of the world (Natural E
         if a[:, 1].mean() <= -58 or len(p) <= 4: continue
         L += [a] + [a - [360, 0]] * int(a[:, 0].max() > 180) + [a + [360, 0]] * int(a[:, 0].min() < -180)
     return art(w, h, (f'r 0 0 {w} {h}', sea), *[(' '.join(f'{"ML"[i > 0]}{(x + 180) * k:.1f} {(84 - y) * k:.1f}' for i, (x, y) in enumerate(p)) + 'Z', land) for p in L], lip=lip, shade=.2)
+def region(w, h, lon, lat, k, land=SAND, sea=SKYB):  # a small part of the same map drawn large: w by h around a place, k points to a degree
+    world(100); Wd, Hg = w + 160, h + 160; X, Y = lambda x: Wd / 2 + (x - lon) * k, lambda y: Hg / 2 + (lat - y) * k; L = [np.array(p) + [q, 0] for p in _land if len(p) > 4 for q in (-360, 0, 360)]
+    return crop(art(Wd, Hg, (f'r 0 0 {Wd} {Hg}', sea), *[(' '.join(f'{"ML"[i > 0]}{X(x):.1f} {Y(y):.1f}' for i, (x, y) in enumerate(p)) + 'Z', land) for p in L if X(p[:, 0].max()) > 0 and X(p[:, 0].min()) < Wd and Y(p[:, 1].min()) > 0 and Y(p[:, 1].max()) < Hg], lip=6, shade=.2), w, h)
 def onmap(lon, lat, w, x, y): k = w / 360; return x - w / 2 + (lon + 180) * k, y - k * 71 + (84 - lat) * k  # where a place lies when the map stands at x, y
 
 # ---- the film

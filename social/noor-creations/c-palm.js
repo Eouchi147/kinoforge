@@ -1,4 +1,4 @@
-// verse 014024 0.3 21.6 [0, 2.2, 6.7, 10.6, 12.8]
+// verse 014024 0.3 21.6 [0, 2.2, 6.7, 10.6, 14.1]
 // ar 0-4 5-7 8-9 10-11 12-14
 /* The answer nobody said aloud: a ring of sandals, a white palm heart on a dish, a boy's small thought next to big ones, the tall palm, and a message that was written and never sent. */
 const NIGHTG = t => { bg('#0C1236', [.55, '#33366E'], '#1E1A40'); starsN(110, 900, 8, t) };

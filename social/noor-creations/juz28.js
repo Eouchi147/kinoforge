@@ -1,4 +1,4 @@
-// verse 065003 0.4 10.4 [0, 2.9, 7.9]
+// verse 065003 0.4 10.4 [0, 4.54, 7.9]
 // ar 0-4 5-8 9-10
 // en And will provide for him from where he does not expect. And whoever relies upon Allah - then He is sufficient for him.
 /* Night 28: one small bubble that goes up through a roof, three Names, a wall of closed doors, a door that opens in another place. */

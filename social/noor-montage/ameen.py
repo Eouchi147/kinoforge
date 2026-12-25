@@ -20,7 +20,7 @@ drophead('whole-.15'); q = np.random.default_rng(6); spots = [(250, 420), (780, 
 for i, (x, y) in enumerate(spots): P(say('Ameen.', int(q.integers(64, 118)) if i > 2 else 128, ('WHITE', 'GOLD', 'CLAY', 'WHITE', 'TEAL')[i % 5], (-1) ** i), x, y, w0 + (.13 * i if i < 3 else .5 + .28 * i), d=.05 + .01 * (i % 4), mv=bob(6, 1.6, i), until='with+.1')
 head('with|With one word,', 'prayer|his prayer', 'becomes|becomes theirs.', size=(120, 140, 150), cols=('WHITE', 'GOLD', 'CLAY'))
 # 5. above the roof
-scene(); heaven('#1F2A44', '#3C4A72'); stars(34, 420, 1100, 9); P(art(900, 330, ('M0 330L0 190L900 190L900 330Z', '#C98F5E'), ('M250 190Q250 20 450 6Q650 20 650 190Z', '#6E9C97'), ('M450 8L450 -30', GOLD, 10)), 540, 1480, d=-.02); up = P(say('Ameen.', 130, 'WHITE'), 540, 1130, 'someone', d=.06, mv=go('meets-.6', 1.1, -150, -330)); dn = P(say('Ameen.', 130, 'GOLD', 1), 700, 380 + 250, 'angels', d=.08, mv=go('meets-.6', 1.1, 60, 150))
+scene(); heaven('#1F2A44', '#3C4A72'); stars(34, 420, 1100, 9); P(art(900, 330, ('M0 330L0 190L900 190L900 330Z', '#C98F5E'), ('M250 190Q250 20 450 6Q650 20 650 190Z', '#6E9C97'), ('M450 8L450 -30', GOLD, 10)), 540, 1480, d=-.02); up = P(say('Ameen.', 130, 'WHITE'), 540, 1130, 'someone', d=.06, mv=go('meets-.6', 1.1, -210, -300)); dn = P(say('Ameen.', 130, 'GOLD', 1), 540, 640, 'angels', d=.08, mv=go('meets-.6', 1.1, 250, 270))
 head('Someone above', 'that|that roof', size=(120, 150)); head('angels|The angels.', size=(170,), cols=('WHITE', 'CLAY')); pbuh(890, 640, 'prophet', .7)
 head('your|Your past sins', 'forgiven|are forgiven.', size=(120, 170), cols=('GOLD', 'CLAY')); note('Sahih al-Bukhari 6402', 800, 1600, 'if')
 # 6. one name on a list

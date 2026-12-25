@@ -1,4 +1,4 @@
-// verse 036038 0.4 10.7 [0, 3.6]
+// verse 036038 0.4 10.7 [0, 5.11]
 // ar 0-3 4-7
 /* It asks before it rises: the light on your wall is eight minutes old, a spark that needed an age to climb out, every sunrise like a stamp, and the one morning that will come from the other side. */
 const sunB = (x, y, R, t, o = {}) => { glow(x, y, R * 2.1, '#FFB05E', .55); fill(ell(x, y, R, R), rad(x - R * .2, y - R * .2, R * 1.3, '#FFF3C9', [.45, '#FFC95E'], '#F0803A')); if (o.tex) inside(ell(x, y, R, R), () => { const r = rnd(5); for (let i = 0; i < 170; i++) { const a = r() * 6.28, q = R * Math.sqrt(r()), z = R * (.025 + .03 * r()); fill(ell(x + q * Math.cos(a) + 4 * Math.sin(t + i), y + q * Math.sin(a), z, z * .7), i % 3 ? 'rgba(255,246,200,.13)' : 'rgba(232,110,44,.12)') } fill(ell(x, y, R, R), rad(x, y, R, 'rgba(255,255,255,0)', [.82, 'rgba(240,120,50,0)'], 'rgba(224,90,40,.45)')) }) };

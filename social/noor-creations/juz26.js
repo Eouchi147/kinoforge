@@ -1,4 +1,4 @@
-// verse 049012 17.7 35.0 [0, 1.4, 5.5, 11.3]
+// verse 049012 17.7 35.0 [0, 1.4, 7.01, 11.3]
 // ar 11-12 13-16 17-21 22-24
 // en And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it.
 /* Night 26: a street that gets its lamps back, a phone full of talk, two books that write every word, a covered dish, a bubble that is folded away. */

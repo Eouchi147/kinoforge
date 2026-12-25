@@ -1,4 +1,4 @@
-// verse 067019 0.6 26.5 [0, 2.9, 10.1, 17.0]
+// verse 067019 0.6 26.5 [0, 2.9, 11.68, 18.89]
 // ar 0-4 5-6 7-10 11-14
 /* Who holds the birds: a young godwit in front of the biggest ocean, eleven days without coming down, a beach in Tasmania, a question nobody can answer, and an open wing. */
 // a godwit. from the side, standing or flying; o: fly 0..1, fat 0..1, tag, flip, t

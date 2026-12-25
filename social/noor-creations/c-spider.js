@@ -1,4 +1,4 @@
-// verse 029041 0.4 23.7 [0, 2.7, 7.8, 12.4, 19.2]
+// verse 029041 0.4 23.7 [0, 2.7, 7.8, 13.77, 19.2]
 // ar 0-3 4-6 7-10 11-15 16-18
 /* The weakest house in the world: a web eaten and spun again, a thread that beats steel, a house with no shade, no wall and no door, and the webs we spin ourselves. */
 const nightG = (t, o = {}) => { const { l = 0 } = o; bg(col('#081E2A', '#F0B48E', l), [.6, col('#12403E', '#FFDDB0', l)], col('#0A2A2A', '#8EAE72', l)); starsN(40, 800, 6, t, 1 - l) };

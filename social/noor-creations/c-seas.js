@@ -1,4 +1,4 @@
-// verse 025053 0.4 21.8 [0, 2.6, 5.4, 10.3, 17.2]
+// verse 025053 0.4 21.8 [0, 2.6, 5.4, 11.76, 17.2]
 // ar 0-4 5-7 8-10 11-13 14-15
 /* Someone is holding back the sea: sweet water out on the ocean, a river cut open like a cake, a hundred glasses, and one of them on your table. */
 const FRESH = '#A9DDD8', SALT = '#0E3A5E';

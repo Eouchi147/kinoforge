@@ -1,4 +1,4 @@
-// verse 016078 0.2 23.4 [0, 2.6, 5.9, 8.1, 10.8, 13.2]
+// verse 016078 0.2 23.4 [0, 2.6, 5.9, 8.1, 10.8, 14.48]
 // ar 0-2 3-4 5-7 8-10 11-12 13-14
 /* The first thing on the list: a name called across a house, the drum and three tiny bones, a sea behind a small door, hearing before sight, a baby who chooses a voice, and a doorway with a light on. */
 const rings = (x, y, t, n, r1, h, a0 = 0, a1 = TAU) => { for (let i = 0; i < n; i++) { const u = (t * .55 + i / n) % 1, p = new Path2D(); p.arc(x, y, 30 + r1 * u, a0, a1); A(Math.sin(u * 3.14), () => line(p, h, 15 - 8 * u)) } };

@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- Noor, You Asked: the last ten of 32 paper films written (sin, start, space, stranger, suffer, sun, visit, wash, wine, written); new props (horse, mosque, rock, bare foot) and region() for a large piece of the map; a Companion's hand taken out of two films (become, hand); verse line times moved to the end of the reciter's pauses in 15 juz and Creations films; all seven verses compared with the Uthmani text and Sahih International, no difference. Cost 0.
 - NOOR Creations of Allah and Tonight's Juz: line times of 22 recitations measured by listening (noor-listen run 51817716015); night 7 now shows and hears the whole second half of 6:59, read by Alafasy (the earlier cut did not match the words); free
 - NOOR You Asked: a paper kit (social/noor-montage/paperkit.py and paperprops.py: a scene per beat, strips that land on their own words, about 90 paper things, the verse alone on a sheet) and 22 of the 32 missing films written with it, each looked at on a sheet of all its moments; free, waiting for the voices
 - 25 Dec 2026: NOOR Creations of Allah: the last 8 films drawn on canvas (seed, shadow, sleep, spider, stars, sun, water, wind), all 32 are drawn now; the globe in namekit.js no longer cuts a straight edge where a continent goes behind the Earth. Waiting for voices. Cost 0.

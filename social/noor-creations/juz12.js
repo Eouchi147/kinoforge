@@ -1,4 +1,4 @@
-// verse 011006 0 20.2 [0, 7.1, 9.9, 14.2]
+// verse 011006 0 20.2 [0, 7.1, 9.9, 15.54]
 // ar 1-5 6-9 10-12 13-16
 // en And there is no creature on earth but that upon Allah is its provision, and He knows its place of dwelling and place of storage. All is in a clear register.
 /* Night 12: a boat on dry land, a flood, a dream of stars behind bars, a tree, the ground under it and the sea beside it, a house where everybody sleeps. */
