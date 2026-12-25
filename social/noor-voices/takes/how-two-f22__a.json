@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "That's the dawn prayer. It's yours now.",
+"duration": 2.51,
+"heard": "That's the dawn prayer. It's yours now.",
+"words": [
+[
+0.0,
+0.3,
+"That's"
+],
+[
+0.3,
+0.42,
+"the"
+],
+[
+0.42,
+0.68,
+"dawn"
+],
+[
+0.68,
+1.0,
+"prayer."
+],
+[
+1.44,
+1.64,
+"It's"
+],
+[
+1.64,
+1.8,
+"yours"
+],
+[
+1.8,
+2.1,
+"now."
+]
+]
+}

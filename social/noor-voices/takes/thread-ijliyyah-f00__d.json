@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "We know one line about her. One.",
+"duration": 2.86,
+"heard": "We know one line about her. One.",
+"words": [
+[
+0.0,
+0.42,
+"We"
+],
+[
+0.42,
+0.62,
+"know"
+],
+[
+0.62,
+0.94,
+"one"
+],
+[
+0.94,
+1.26,
+"line"
+],
+[
+1.26,
+1.46,
+"about"
+],
+[
+1.46,
+1.74,
+"her."
+],
+[
+2.04,
+2.42,
+"One."
+]
+]
+}

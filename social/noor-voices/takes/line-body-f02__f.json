@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "Whose pain kept you awake this week?",
+"duration": 2.44,
+"heard": "Who's pain kept you awake this week?",
+"words": [
+[
+0.0,
+0.54,
+"Who's"
+],
+[
+0.54,
+0.84,
+"pain"
+],
+[
+0.84,
+1.14,
+"kept"
+],
+[
+1.14,
+1.34,
+"you"
+],
+[
+1.34,
+1.58,
+"awake"
+],
+[
+1.58,
+1.82,
+"this"
+],
+[
+1.82,
+2.04,
+"week?"
+]
+]
+}

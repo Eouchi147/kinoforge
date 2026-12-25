@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "Face to the ground. Sit. Down again:",
+"duration": 3.11,
+"heard": "Face to the ground. Sit. Down again.",
+"words": [
+[
+0.0,
+0.24,
+"Face"
+],
+[
+0.24,
+0.44,
+"to"
+],
+[
+0.44,
+0.54,
+"the"
+],
+[
+0.54,
+0.82,
+"ground."
+],
+[
+1.26,
+1.6,
+"Sit."
+],
+[
+2.1,
+2.44,
+"Down"
+],
+[
+2.44,
+2.7,
+"again."
+]
+]
+}

@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "The rock moved again. Still not enough.",
+"duration": 2.66,
+"heard": "The rock moved again, still not enough.",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.56,
+"rock"
+],
+[
+0.56,
+0.8,
+"moved"
+],
+[
+0.8,
+1.06,
+"again,"
+],
+[
+1.5,
+1.72,
+"still"
+],
+[
+1.72,
+1.9,
+"not"
+],
+[
+1.9,
+2.14,
+"enough."
+]
+]
+}

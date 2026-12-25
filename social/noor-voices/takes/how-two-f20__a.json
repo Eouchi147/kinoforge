@@ -1,0 +1,28 @@
+{
+"voice": "a",
+"text": "Head right, then left:",
+"duration": 1.85,
+"heard": "Head right, then left.",
+"words": [
+[
+0.0,
+0.2,
+"Head"
+],
+[
+0.2,
+0.54,
+"right,"
+],
+[
+0.92,
+1.02,
+"then"
+],
+[
+1.02,
+1.32,
+"left."
+]
+]
+}

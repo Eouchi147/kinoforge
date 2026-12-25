@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Twelve hundred years later, people still call it her road.",
+"duration": 3.54,
+"heard": "1200 years later, people still call it her road.",
+"words": [
+[
+0.0,
+0.6,
+"1200"
+],
+[
+0.6,
+1.04,
+"years"
+],
+[
+1.04,
+1.38,
+"later,"
+],
+[
+1.82,
+2.04,
+"people"
+],
+[
+2.04,
+2.32,
+"still"
+],
+[
+2.32,
+2.6,
+"call"
+],
+[
+2.6,
+2.72,
+"it"
+],
+[
+2.72,
+2.86,
+"her"
+],
+[
+2.86,
+3.12,
+"road."
+]
+]
+}

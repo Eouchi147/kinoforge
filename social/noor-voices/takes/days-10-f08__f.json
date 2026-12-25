@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Then the door is still open. What are you waiting for?",
+"duration": 3.17,
+"heard": "Then, the door is still open. What are you waiting for?",
+"words": [
+[
+0.0,
+0.5,
+"Then,"
+],
+[
+0.7,
+0.76,
+"the"
+],
+[
+0.76,
+0.98,
+"door"
+],
+[
+0.98,
+1.14,
+"is"
+],
+[
+1.14,
+1.26,
+"still"
+],
+[
+1.26,
+1.54,
+"open."
+],
+[
+1.98,
+2.08,
+"What"
+],
+[
+2.08,
+2.14,
+"are"
+],
+[
+2.14,
+2.22,
+"you"
+],
+[
+2.22,
+2.44,
+"waiting"
+],
+[
+2.44,
+2.72,
+"for?"
+]
+]
+}

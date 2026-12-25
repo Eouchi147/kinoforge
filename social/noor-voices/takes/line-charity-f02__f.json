@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "So there is something you did not count.",
+"duration": 3.2,
+"heard": "So, there is something you did not count.",
+"words": [
+[
+0.0,
+0.46,
+"So,"
+],
+[
+0.86,
+1.1,
+"there"
+],
+[
+1.1,
+1.36,
+"is"
+],
+[
+1.36,
+1.68,
+"something"
+],
+[
+1.68,
+1.96,
+"you"
+],
+[
+1.96,
+2.2,
+"did"
+],
+[
+2.2,
+2.4,
+"not"
+],
+[
+2.4,
+2.7,
+"count."
+]
+]
+}

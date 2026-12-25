@@ -1,0 +1,23 @@
+{
+"voice": "f",
+"text": "Exactly, he said.",
+"duration": 1.8,
+"heard": "Exactly, he said",
+"words": [
+[
+0.0,
+0.7,
+"Exactly,"
+],
+[
+1.02,
+1.12,
+"he"
+],
+[
+1.12,
+1.34,
+"said"
+]
+]
+}

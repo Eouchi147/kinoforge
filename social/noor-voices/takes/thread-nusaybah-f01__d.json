@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "That morning she had gone out with water.",
+"duration": 2.56,
+"heard": "That morning, she had gone out with water.",
+"words": [
+[
+0.0,
+0.44,
+"That"
+],
+[
+0.44,
+0.78,
+"morning,"
+],
+[
+0.94,
+1.14,
+"she"
+],
+[
+1.14,
+1.28,
+"had"
+],
+[
+1.28,
+1.48,
+"gone"
+],
+[
+1.48,
+1.68,
+"out"
+],
+[
+1.68,
+1.84,
+"with"
+],
+[
+1.84,
+2.12,
+"water."
+]
+]
+}

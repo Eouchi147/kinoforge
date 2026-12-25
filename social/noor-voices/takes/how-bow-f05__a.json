@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "Slowly. You are not in a race. You are with God.",
+"duration": 4.21,
+"heard": "Slowly. You are not in a race. You are with God.",
+"words": [
+[
+0.0,
+0.6,
+"Slowly."
+],
+[
+1.04,
+1.32,
+"You"
+],
+[
+1.32,
+1.44,
+"are"
+],
+[
+1.44,
+1.74,
+"not"
+],
+[
+1.74,
+1.98,
+"in"
+],
+[
+1.98,
+2.1,
+"a"
+],
+[
+2.1,
+2.36,
+"race."
+],
+[
+2.78,
+3.02,
+"You"
+],
+[
+3.02,
+3.18,
+"are"
+],
+[
+3.18,
+3.44,
+"with"
+],
+[
+3.44,
+3.74,
+"God."
+]
+]
+}

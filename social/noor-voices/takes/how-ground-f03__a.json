@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "Wait until you are still, and say:",
+"duration": 2.4,
+"heard": "Wait until you are still and say...",
+"words": [
+[
+0.0,
+0.24,
+"Wait"
+],
+[
+0.24,
+0.52,
+"until"
+],
+[
+0.52,
+0.76,
+"you"
+],
+[
+0.76,
+0.86,
+"are"
+],
+[
+0.86,
+1.22,
+"still"
+],
+[
+1.22,
+1.7,
+"and"
+],
+[
+1.7,
+2.24,
+"say..."
+]
+]
+}

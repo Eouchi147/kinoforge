@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "A queen paid for wells. Pools, and places to rest.",
+"duration": 4.1,
+"heard": "A queen paid for wells, pools, and places to rest.",
+"words": [
+[
+0.0,
+0.36,
+"A"
+],
+[
+0.36,
+0.68,
+"queen"
+],
+[
+0.68,
+1.02,
+"paid"
+],
+[
+1.02,
+1.22,
+"for"
+],
+[
+1.22,
+1.5,
+"wells,"
+],
+[
+2.02,
+2.42,
+"pools,"
+],
+[
+2.88,
+2.98,
+"and"
+],
+[
+2.98,
+3.24,
+"places"
+],
+[
+3.24,
+3.5,
+"to"
+],
+[
+3.5,
+3.8,
+"rest."
+]
+]
+}

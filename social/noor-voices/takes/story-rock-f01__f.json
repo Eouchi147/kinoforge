@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "A huge rock rolls down, and shuts the door. Dark.",
+"duration": 4.06,
+"heard": "A huge rock rolls down and shuts the door, dark.",
+"words": [
+[
+0.0,
+0.38,
+"A"
+],
+[
+0.38,
+0.7,
+"huge"
+],
+[
+0.7,
+1.06,
+"rock"
+],
+[
+1.06,
+1.36,
+"rolls"
+],
+[
+1.36,
+1.68,
+"down"
+],
+[
+1.68,
+2.22,
+"and"
+],
+[
+2.22,
+2.4,
+"shuts"
+],
+[
+2.4,
+2.62,
+"the"
+],
+[
+2.62,
+2.86,
+"door,"
+],
+[
+3.3,
+3.6,
+"dark."
+]
+]
+}

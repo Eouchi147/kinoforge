@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Doctors in Europe learned from his book for about five hundred years.",
+"duration": 3.84,
+"heard": "Doctors in Europe learned from his book for about 500 years.",
+"words": [
+[
+0.0,
+0.54,
+"Doctors"
+],
+[
+0.54,
+0.76,
+"in"
+],
+[
+0.76,
+0.98,
+"Europe"
+],
+[
+0.98,
+1.34,
+"learned"
+],
+[
+1.34,
+1.52,
+"from"
+],
+[
+1.52,
+1.68,
+"his"
+],
+[
+1.68,
+1.94,
+"book"
+],
+[
+1.94,
+2.18,
+"for"
+],
+[
+2.18,
+2.38,
+"about"
+],
+[
+2.38,
+2.88,
+"500"
+],
+[
+2.88,
+3.38,
+"years."
+]
+]
+}

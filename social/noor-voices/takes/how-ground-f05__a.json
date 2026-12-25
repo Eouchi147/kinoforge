@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "Sit up straight. Then go down a second time.",
+"duration": 3.06,
+"heard": "Sit up straight, then go down a second time.",
+"words": [
+[
+0.0,
+0.24,
+"Sit"
+],
+[
+0.24,
+0.4,
+"up"
+],
+[
+0.4,
+0.68,
+"straight,"
+],
+[
+1.1,
+1.4,
+"then"
+],
+[
+1.4,
+1.6,
+"go"
+],
+[
+1.6,
+1.84,
+"down"
+],
+[
+1.84,
+2.04,
+"a"
+],
+[
+2.04,
+2.34,
+"second"
+],
+[
+2.34,
+2.66,
+"time."
+]
+]
+}

@@ -1,0 +1,23 @@
+{
+"voice": "f",
+"text": "Now look inside.",
+"duration": 1.42,
+"heard": "Now look inside.",
+"words": [
+[
+0.0,
+0.22,
+"Now"
+],
+[
+0.22,
+0.4,
+"look"
+],
+[
+0.4,
+0.74,
+"inside."
+]
+]
+}

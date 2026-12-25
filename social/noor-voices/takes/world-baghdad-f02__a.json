@@ -1,0 +1,33 @@
+{
+"voice": "a",
+"text": "Four gates, for four roads.",
+"duration": 2.32,
+"heard": "Four gates for four roads.",
+"words": [
+[
+0.0,
+0.3,
+"Four"
+],
+[
+0.3,
+0.64,
+"gates"
+],
+[
+0.64,
+1.12,
+"for"
+],
+[
+1.12,
+1.46,
+"four"
+],
+[
+1.46,
+1.78,
+"roads."
+]
+]
+}

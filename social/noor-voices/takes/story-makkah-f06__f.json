@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "And the people who hurt him are standing there. Waiting.",
+"duration": 3.25,
+"heard": "And the people who hurt him are standing there, waiting.",
+"words": [
+[
+0.0,
+0.38,
+"And"
+],
+[
+0.38,
+0.46,
+"the"
+],
+[
+0.46,
+0.64,
+"people"
+],
+[
+0.64,
+0.82,
+"who"
+],
+[
+0.82,
+1.08,
+"hurt"
+],
+[
+1.08,
+1.2,
+"him"
+],
+[
+1.2,
+1.32,
+"are"
+],
+[
+1.32,
+1.7,
+"standing"
+],
+[
+1.7,
+2.02,
+"there,"
+],
+[
+2.42,
+2.78,
+"waiting."
+]
+]
+}

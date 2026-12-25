@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "A perfect circle, two kilometres wide.",
+"duration": 3.0,
+"heard": "A perfect circle, two kilometers wide.",
+"words": [
+[
+0.0,
+0.1,
+"A"
+],
+[
+0.1,
+0.5,
+"perfect"
+],
+[
+0.5,
+1.0,
+"circle,"
+],
+[
+1.4,
+1.58,
+"two"
+],
+[
+1.58,
+2.06,
+"kilometers"
+],
+[
+2.06,
+2.5,
+"wide."
+]
+]
+}

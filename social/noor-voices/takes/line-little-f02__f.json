@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "See what one drop did here, by coming back.",
+"duration": 2.96,
+"heard": "See what one drop did here by coming back.",
+"words": [
+[
+0.0,
+0.36,
+"See"
+],
+[
+0.36,
+0.54,
+"what"
+],
+[
+0.54,
+0.82,
+"one"
+],
+[
+0.82,
+1.02,
+"drop"
+],
+[
+1.02,
+1.28,
+"did"
+],
+[
+1.28,
+1.54,
+"here"
+],
+[
+1.54,
+1.92,
+"by"
+],
+[
+1.92,
+2.12,
+"coming"
+],
+[
+2.12,
+2.4,
+"back."
+]
+]
+}

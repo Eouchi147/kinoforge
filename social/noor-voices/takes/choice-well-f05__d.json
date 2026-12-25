@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "And the dog drank.",
+"duration": 1.31,
+"heard": "and the dog drank.",
+"words": [
+[
+0.0,
+0.2,
+"and"
+],
+[
+0.2,
+0.3,
+"the"
+],
+[
+0.3,
+0.5,
+"dog"
+],
+[
+0.5,
+0.76,
+"drank."
+]
+]
+}

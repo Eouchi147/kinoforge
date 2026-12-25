@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "Her name was Zubaydah.",
+"duration": 1.88,
+"heard": "Her name was Zubeda.",
+"words": [
+[
+0.0,
+0.22,
+"Her"
+],
+[
+0.22,
+0.62,
+"name"
+],
+[
+0.62,
+0.98,
+"was"
+],
+[
+0.98,
+1.46,
+"Zubeda."
+]
+]
+}

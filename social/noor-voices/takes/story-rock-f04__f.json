@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "The rock moved. A line of light. Not enough.",
+"duration": 3.68,
+"heard": "The rock moved. A line of light. Not enough.",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.64,
+"rock"
+],
+[
+0.64,
+1.0,
+"moved."
+],
+[
+1.58,
+1.66,
+"A"
+],
+[
+1.66,
+1.88,
+"line"
+],
+[
+1.88,
+2.0,
+"of"
+],
+[
+2.0,
+2.26,
+"light."
+],
+[
+2.7,
+2.9,
+"Not"
+],
+[
+2.9,
+3.14,
+"enough."
+]
+]
+}

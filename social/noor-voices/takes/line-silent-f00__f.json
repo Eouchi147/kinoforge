@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "You typed it. You have not sent it yet.",
+"duration": 2.82,
+"heard": "You typed it. You have not sent it yet.",
+"words": [
+[
+0.0,
+0.38,
+"You"
+],
+[
+0.38,
+0.62,
+"typed"
+],
+[
+0.62,
+0.8,
+"it."
+],
+[
+1.18,
+1.38,
+"You"
+],
+[
+1.38,
+1.52,
+"have"
+],
+[
+1.52,
+1.86,
+"not"
+],
+[
+1.86,
+2.16,
+"sent"
+],
+[
+2.16,
+2.3,
+"it"
+],
+[
+2.3,
+2.44,
+"yet."
+]
+]
+}

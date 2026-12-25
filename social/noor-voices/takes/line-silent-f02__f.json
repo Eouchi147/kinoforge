@@ -1,0 +1,28 @@
+{
+"voice": "f",
+"text": "Now read it again.",
+"duration": 1.28,
+"heard": "Now, read it again.",
+"words": [
+[
+0.0,
+0.22,
+"Now,"
+],
+[
+0.34,
+0.44,
+"read"
+],
+[
+0.44,
+0.56,
+"it"
+],
+[
+0.56,
+0.78,
+"again."
+]
+]
+}

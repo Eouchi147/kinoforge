@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "His name is Abraham. And he has a plan.",
+"duration": 2.86,
+"heard": "His name is Abraham, and he has a plan.",
+"words": [
+[
+0.0,
+0.38,
+"His"
+],
+[
+0.38,
+0.54,
+"name"
+],
+[
+0.54,
+0.66,
+"is"
+],
+[
+0.66,
+0.96,
+"Abraham,"
+],
+[
+1.44,
+1.84,
+"and"
+],
+[
+1.84,
+1.92,
+"he"
+],
+[
+1.92,
+2.04,
+"has"
+],
+[
+2.04,
+2.12,
+"a"
+],
+[
+2.12,
+2.34,
+"plan."
+]
+]
+}

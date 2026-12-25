@@ -1,0 +1,28 @@
+{
+"voice": "a",
+"text": "Except your maths homework.",
+"duration": 1.7,
+"heard": "Accept your math homework.",
+"words": [
+[
+0.0,
+0.34,
+"Accept"
+],
+[
+0.34,
+0.54,
+"your"
+],
+[
+0.54,
+0.82,
+"math"
+],
+[
+0.82,
+1.14,
+"homework."
+]
+]
+}

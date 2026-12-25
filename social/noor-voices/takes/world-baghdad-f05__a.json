@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "Today, nothing of it is left above the ground.",
+"duration": 2.93,
+"heard": "Today, nothing of it is left above the ground.",
+"words": [
+[
+0.0,
+0.3,
+"Today,"
+],
+[
+0.64,
+1.0,
+"nothing"
+],
+[
+1.0,
+1.26,
+"of"
+],
+[
+1.26,
+1.36,
+"it"
+],
+[
+1.36,
+1.52,
+"is"
+],
+[
+1.52,
+1.76,
+"left"
+],
+[
+1.76,
+2.0,
+"above"
+],
+[
+2.0,
+2.18,
+"the"
+],
+[
+2.18,
+2.42,
+"ground."
+]
+]
+}

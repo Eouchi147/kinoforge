@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "And nobody looked down. The feet turned around, and walked away.",
+"duration": 4.22,
+"heard": "and nobody looked down, the feet turned around and walked away.",
+"words": [
+[
+0.0,
+0.4,
+"and"
+],
+[
+0.4,
+0.7,
+"nobody"
+],
+[
+0.7,
+0.96,
+"looked"
+],
+[
+0.96,
+1.28,
+"down,"
+],
+[
+1.86,
+1.96,
+"the"
+],
+[
+1.96,
+2.16,
+"feet"
+],
+[
+2.16,
+2.42,
+"turned"
+],
+[
+2.42,
+2.74,
+"around"
+],
+[
+2.74,
+3.34,
+"and"
+],
+[
+3.34,
+3.58,
+"walked"
+],
+[
+3.58,
+3.84,
+"away."
+]
+]
+}

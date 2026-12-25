@@ -1,0 +1,28 @@
+{
+"voice": "f",
+"text": "Try it. Now pull.",
+"duration": 1.66,
+"heard": "Try it. Now pull.",
+"words": [
+[
+0.0,
+0.26,
+"Try"
+],
+[
+0.26,
+0.48,
+"it."
+],
+[
+0.66,
+0.8,
+"Now"
+],
+[
+0.8,
+1.06,
+"pull."
+]
+]
+}

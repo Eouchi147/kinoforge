@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "Now look outside. Where did the sun come up today?",
+"duration": 3.29,
+"heard": "Now look outside, where did the sun come up today?",
+"words": [
+[
+0.0,
+0.42,
+"Now"
+],
+[
+0.42,
+0.58,
+"look"
+],
+[
+0.58,
+0.96,
+"outside,"
+],
+[
+1.54,
+1.84,
+"where"
+],
+[
+1.84,
+1.94,
+"did"
+],
+[
+1.94,
+2.06,
+"the"
+],
+[
+2.06,
+2.34,
+"sun"
+],
+[
+2.34,
+2.54,
+"come"
+],
+[
+2.54,
+2.66,
+"up"
+],
+[
+2.66,
+2.9,
+"today?"
+]
+]
+}

@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "Stand up straight. Only here, say:",
+"duration": 2.74,
+"heard": "Stand up straight, only here, say.",
+"words": [
+[
+0.0,
+0.28,
+"Stand"
+],
+[
+0.28,
+0.5,
+"up"
+],
+[
+0.5,
+0.78,
+"straight,"
+],
+[
+1.26,
+1.54,
+"only"
+],
+[
+1.54,
+1.88,
+"here,"
+],
+[
+2.12,
+2.32,
+"say."
+]
+]
+}

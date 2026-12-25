@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "Thirteen hundred kilometres of desert.",
+"duration": 2.65,
+"heard": "1 ,300 kilometers of desert.",
+"words": [
+[
+0.0,
+0.36,
+"1"
+],
+[
+0.36,
+0.82,
+",300"
+],
+[
+0.82,
+1.58,
+"kilometers"
+],
+[
+1.58,
+1.94,
+"of"
+],
+[
+1.94,
+2.18,
+"desert."
+]
+]
+}

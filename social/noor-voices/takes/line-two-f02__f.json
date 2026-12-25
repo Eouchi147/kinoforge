@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "What did you swap yours for today?",
+"duration": 1.89,
+"heard": "What did you swap yours for today?",
+"words": [
+[
+0.0,
+0.4,
+"What"
+],
+[
+0.4,
+0.5,
+"did"
+],
+[
+0.5,
+0.58,
+"you"
+],
+[
+0.58,
+0.8,
+"swap"
+],
+[
+0.8,
+1.02,
+"yours"
+],
+[
+1.02,
+1.28,
+"for"
+],
+[
+1.28,
+1.52,
+"today?"
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "Say his name the way they did in Latin. Algorithm.",
+"duration": 3.17,
+"heard": "Say his name the way they did in Latin. Algorithm.",
+"words": [
+[
+0.0,
+0.42,
+"Say"
+],
+[
+0.42,
+0.58,
+"his"
+],
+[
+0.58,
+0.8,
+"name"
+],
+[
+0.8,
+0.96,
+"the"
+],
+[
+0.96,
+1.06,
+"way"
+],
+[
+1.06,
+1.18,
+"they"
+],
+[
+1.18,
+1.36,
+"did"
+],
+[
+1.36,
+1.44,
+"in"
+],
+[
+1.44,
+1.74,
+"Latin."
+],
+[
+2.5,
+2.86,
+"Algorithm."
+]
+]
+}

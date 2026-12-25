@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "In 762, they drew a city with fire.",
+"duration": 3.29,
+"heard": "In 762, they drew a city with fire.",
+"words": [
+[
+0.0,
+0.12,
+"In"
+],
+[
+0.12,
+1.14,
+"762,"
+],
+[
+1.42,
+1.52,
+"they"
+],
+[
+1.52,
+1.76,
+"drew"
+],
+[
+1.76,
+1.9,
+"a"
+],
+[
+1.9,
+2.22,
+"city"
+],
+[
+2.22,
+2.46,
+"with"
+],
+[
+2.46,
+2.84,
+"fire."
+]
+]
+}

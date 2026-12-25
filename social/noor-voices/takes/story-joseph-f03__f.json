@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Because the boy is alive, at the bottom of a well.",
+"duration": 3.63,
+"heard": "Because the boy is alive at the bottom of a well",
+"words": [
+[
+0.0,
+0.48,
+"Because"
+],
+[
+0.48,
+0.66,
+"the"
+],
+[
+0.66,
+0.98,
+"boy"
+],
+[
+0.98,
+1.28,
+"is"
+],
+[
+1.28,
+1.72,
+"alive"
+],
+[
+1.72,
+2.36,
+"at"
+],
+[
+2.36,
+2.44,
+"the"
+],
+[
+2.44,
+2.8,
+"bottom"
+],
+[
+2.8,
+2.98,
+"of"
+],
+[
+2.98,
+3.06,
+"a"
+],
+[
+3.06,
+3.24,
+"well"
+]
+]
+}

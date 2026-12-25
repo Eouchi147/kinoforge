@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "And the rock rolled away. They walked out into the sun.",
+"duration": 3.46,
+"heard": "and the rock rolled away, they walked out into the sun.",
+"words": [
+[
+0.0,
+0.42,
+"and"
+],
+[
+0.42,
+0.48,
+"the"
+],
+[
+0.48,
+0.74,
+"rock"
+],
+[
+0.74,
+0.98,
+"rolled"
+],
+[
+0.98,
+1.26,
+"away,"
+],
+[
+1.9,
+2.0,
+"they"
+],
+[
+2.0,
+2.3,
+"walked"
+],
+[
+2.3,
+2.5,
+"out"
+],
+[
+2.5,
+2.7,
+"into"
+],
+[
+2.7,
+2.84,
+"the"
+],
+[
+2.84,
+3.06,
+"sun."
+]
+]
+}

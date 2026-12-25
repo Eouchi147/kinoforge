@@ -1,0 +1,23 @@
+{
+"voice": "a",
+"text": "Sitting between them:",
+"duration": 1.28,
+"heard": "sitting between them.",
+"words": [
+[
+0.0,
+0.26,
+"sitting"
+],
+[
+0.26,
+0.6,
+"between"
+],
+[
+0.6,
+0.88,
+"them."
+]
+]
+}

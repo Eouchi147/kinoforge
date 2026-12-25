@@ -1,0 +1,23 @@
+{
+"voice": "a",
+"text": "Sit, and say:",
+"duration": 1.49,
+"heard": "Sit and say.",
+"words": [
+[
+0.0,
+0.36,
+"Sit"
+],
+[
+0.36,
+0.8,
+"and"
+],
+[
+0.8,
+1.06,
+"say."
+]
+]
+}

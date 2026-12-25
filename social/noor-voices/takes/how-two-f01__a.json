@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "Wash. Face Makkah. Lift your hands, and say:",
+"duration": 4.36,
+"heard": "Wash. Face. Makka. Lift your hands and say.",
+"words": [
+[
+0.0,
+0.28,
+"Wash."
+],
+[
+0.8,
+1.14,
+"Face."
+],
+[
+1.74,
+2.12,
+"Makka."
+],
+[
+2.52,
+2.78,
+"Lift"
+],
+[
+2.78,
+2.98,
+"your"
+],
+[
+2.98,
+3.34,
+"hands"
+],
+[
+3.34,
+3.68,
+"and"
+],
+[
+3.68,
+3.92,
+"say."
+]
+]
+}

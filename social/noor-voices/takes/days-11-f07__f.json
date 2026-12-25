@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Then rain comes down. And people begin to grow, like plants.",
+"duration": 3.97,
+"heard": "then rain comes down and people begin to grow like plants.",
+"words": [
+[
+0.0,
+0.42,
+"then"
+],
+[
+0.42,
+0.64,
+"rain"
+],
+[
+0.64,
+0.9,
+"comes"
+],
+[
+0.9,
+1.18,
+"down"
+],
+[
+1.18,
+1.84,
+"and"
+],
+[
+1.84,
+2.04,
+"people"
+],
+[
+2.04,
+2.28,
+"begin"
+],
+[
+2.28,
+2.44,
+"to"
+],
+[
+2.44,
+2.74,
+"grow"
+],
+[
+2.74,
+3.16,
+"like"
+],
+[
+3.16,
+3.48,
+"plants."
+]
+]
+}

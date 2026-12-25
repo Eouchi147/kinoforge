@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "Take the gift. And travel safely.",
+"duration": 2.32,
+"heard": "Take the gift and travel safely.",
+"words": [
+[
+0.0,
+0.16,
+"Take"
+],
+[
+0.16,
+0.34,
+"the"
+],
+[
+0.34,
+0.6,
+"gift"
+],
+[
+0.6,
+1.1,
+"and"
+],
+[
+1.1,
+1.42,
+"travel"
+],
+[
+1.42,
+1.72,
+"safely."
+]
+]
+}

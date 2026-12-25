@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "Which one have you started?",
+"duration": 1.41,
+"heard": "Which one have you started?",
+"words": [
+[
+0.0,
+0.3,
+"Which"
+],
+[
+0.3,
+0.46,
+"one"
+],
+[
+0.46,
+0.54,
+"have"
+],
+[
+0.54,
+0.62,
+"you"
+],
+[
+0.62,
+0.84,
+"started?"
+]
+]
+}

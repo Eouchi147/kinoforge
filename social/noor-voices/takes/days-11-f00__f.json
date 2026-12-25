@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "It is an ordinary day. That is the frightening part.",
+"duration": 3.46,
+"heard": "It is an ordinary day. That is the frightening part.",
+"words": [
+[
+0.0,
+0.36,
+"It"
+],
+[
+0.36,
+0.48,
+"is"
+],
+[
+0.48,
+0.56,
+"an"
+],
+[
+0.56,
+1.02,
+"ordinary"
+],
+[
+1.02,
+1.4,
+"day."
+],
+[
+1.96,
+2.18,
+"That"
+],
+[
+2.18,
+2.36,
+"is"
+],
+[
+2.36,
+2.48,
+"the"
+],
+[
+2.48,
+2.78,
+"frightening"
+],
+[
+2.78,
+3.08,
+"part."
+]
+]
+}

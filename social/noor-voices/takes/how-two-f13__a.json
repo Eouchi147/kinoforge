@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "That was one cycle. Stand. Again, from the opening chapter.",
+"duration": 4.21,
+"heard": "That was one cycle. Stand, again from the opening chapter.",
+"words": [
+[
+0.0,
+0.18,
+"That"
+],
+[
+0.18,
+0.36,
+"was"
+],
+[
+0.36,
+0.6,
+"one"
+],
+[
+0.6,
+0.96,
+"cycle."
+],
+[
+1.46,
+1.74,
+"Stand,"
+],
+[
+2.26,
+2.58,
+"again"
+],
+[
+2.58,
+2.92,
+"from"
+],
+[
+2.92,
+3.06,
+"the"
+],
+[
+3.06,
+3.3,
+"opening"
+],
+[
+3.3,
+3.72,
+"chapter."
+]
+]
+}

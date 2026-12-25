@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "And it is quiet. More quiet than it has ever been.",
+"duration": 3.97,
+"heard": "and it is quiet, more quiet than it has ever been.",
+"words": [
+[
+0.0,
+0.4,
+"and"
+],
+[
+0.4,
+0.48,
+"it"
+],
+[
+0.48,
+0.6,
+"is"
+],
+[
+0.6,
+1.08,
+"quiet,"
+],
+[
+1.78,
+2.06,
+"more"
+],
+[
+2.06,
+2.54,
+"quiet"
+],
+[
+2.54,
+2.78,
+"than"
+],
+[
+2.78,
+2.88,
+"it"
+],
+[
+2.88,
+3.04,
+"has"
+],
+[
+3.04,
+3.3,
+"ever"
+],
+[
+3.3,
+3.58,
+"been."
+]
+]
+}

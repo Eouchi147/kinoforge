@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "And it rises from the west.",
+"duration": 1.75,
+"heard": "and it rises from the west.",
+"words": [
+[
+0.0,
+0.2,
+"and"
+],
+[
+0.2,
+0.26,
+"it"
+],
+[
+0.26,
+0.62,
+"rises"
+],
+[
+0.62,
+0.84,
+"from"
+],
+[
+0.84,
+0.96,
+"the"
+],
+[
+0.96,
+1.2,
+"west."
+]
+]
+}

@@ -1,0 +1,28 @@
+{
+"voice": "f",
+"text": "And he walked out.",
+"duration": 1.16,
+"heard": "and he walked out.",
+"words": [
+[
+0.0,
+0.22,
+"and"
+],
+[
+0.22,
+0.28,
+"he"
+],
+[
+0.28,
+0.48,
+"walked"
+],
+[
+0.48,
+0.72,
+"out."
+]
+]
+}

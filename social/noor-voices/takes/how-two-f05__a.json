@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "Add a little more Qur'an. Then bow:",
+"duration": 2.53,
+"heard": "Add a little more Quran, then bow.",
+"words": [
+[
+0.0,
+0.16,
+"Add"
+],
+[
+0.16,
+0.26,
+"a"
+],
+[
+0.26,
+0.42,
+"little"
+],
+[
+0.42,
+0.66,
+"more"
+],
+[
+0.66,
+1.04,
+"Quran,"
+],
+[
+1.52,
+1.8,
+"then"
+],
+[
+1.8,
+2.08,
+"bow."
+]
+]
+}

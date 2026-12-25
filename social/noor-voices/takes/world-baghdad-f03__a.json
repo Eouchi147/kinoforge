@@ -1,0 +1,33 @@
+{
+"voice": "a",
+"text": "In the middle, a mosque.",
+"duration": 1.7,
+"heard": "In the middle, a mosque.",
+"words": [
+[
+0.0,
+0.12,
+"In"
+],
+[
+0.12,
+0.2,
+"the"
+],
+[
+0.2,
+0.46,
+"middle,"
+],
+[
+0.8,
+0.88,
+"a"
+],
+[
+0.88,
+1.12,
+"mosque."
+]
+]
+}

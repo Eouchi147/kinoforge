@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "So, what is so heavy in your bag?",
+"duration": 2.74,
+"heard": "So, what is so heavy in your bag?",
+"words": [
+[
+0.0,
+0.44,
+"So,"
+],
+[
+0.86,
+1.12,
+"what"
+],
+[
+1.12,
+1.28,
+"is"
+],
+[
+1.28,
+1.46,
+"so"
+],
+[
+1.46,
+1.8,
+"heavy"
+],
+[
+1.8,
+2.0,
+"in"
+],
+[
+2.0,
+2.1,
+"your"
+],
+[
+2.1,
+2.32,
+"bag?"
+]
+]
+}

@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "And then it asked her to do something:",
+"duration": 2.61,
+"heard": "And then it asked her to do something.",
+"words": [
+[
+0.0,
+0.44,
+"And"
+],
+[
+0.44,
+0.76,
+"then"
+],
+[
+0.76,
+1.08,
+"it"
+],
+[
+1.08,
+1.36,
+"asked"
+],
+[
+1.36,
+1.56,
+"her"
+],
+[
+1.56,
+1.66,
+"to"
+],
+[
+1.66,
+1.84,
+"do"
+],
+[
+1.84,
+2.12,
+"something."
+]
+]
+}

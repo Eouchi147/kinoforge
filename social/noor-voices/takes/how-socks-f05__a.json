@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "A small kindness, for cold mornings.",
+"duration": 2.74,
+"heard": "a small kindness for cold mornings.",
+"words": [
+[
+0.0,
+0.12,
+"a"
+],
+[
+0.12,
+0.42,
+"small"
+],
+[
+0.42,
+0.92,
+"kindness"
+],
+[
+0.92,
+1.44,
+"for"
+],
+[
+1.44,
+1.78,
+"cold"
+],
+[
+1.78,
+2.16,
+"mornings."
+]
+]
+}

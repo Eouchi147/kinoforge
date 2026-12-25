@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "You can forgive them. Just don't put your hand back in.",
+"duration": 3.22,
+"heard": "You can forgive them. Just don't put your hand back in.",
+"words": [
+[
+0.0,
+0.38,
+"You"
+],
+[
+0.38,
+0.5,
+"can"
+],
+[
+0.5,
+0.8,
+"forgive"
+],
+[
+0.8,
+1.04,
+"them."
+],
+[
+1.46,
+1.66,
+"Just"
+],
+[
+1.66,
+1.88,
+"don't"
+],
+[
+1.88,
+1.98,
+"put"
+],
+[
+1.98,
+2.08,
+"your"
+],
+[
+2.08,
+2.32,
+"hand"
+],
+[
+2.32,
+2.52,
+"back"
+],
+[
+2.52,
+2.78,
+"in."
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "Seven parts of you touch the floor. Count them with me.",
+"duration": 3.16,
+"heard": "Seven parts of you touch the floor. Count them with me.",
+"words": [
+[
+0.0,
+0.3,
+"Seven"
+],
+[
+0.3,
+0.68,
+"parts"
+],
+[
+0.68,
+0.82,
+"of"
+],
+[
+0.82,
+0.94,
+"you"
+],
+[
+0.94,
+1.18,
+"touch"
+],
+[
+1.18,
+1.38,
+"the"
+],
+[
+1.38,
+1.64,
+"floor."
+],
+[
+2.02,
+2.28,
+"Count"
+],
+[
+2.28,
+2.48,
+"them"
+],
+[
+2.48,
+2.64,
+"with"
+],
+[
+2.64,
+2.82,
+"me."
+]
+]
+}

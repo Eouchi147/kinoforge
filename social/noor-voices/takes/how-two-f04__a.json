@@ -1,0 +1,28 @@
+{
+"voice": "a",
+"text": "Recite the opening chapter.",
+"duration": 1.85,
+"heard": "Recite the opening chapter.",
+"words": [
+[
+0.0,
+0.44,
+"Recite"
+],
+[
+0.44,
+0.54,
+"the"
+],
+[
+0.54,
+0.86,
+"opening"
+],
+[
+0.86,
+1.26,
+"chapter."
+]
+]
+}
