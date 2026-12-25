@@ -16,7 +16,9 @@ SHOTS = [
  # the land from very high, long ago
  V('night', None, None, (34, 34), on='land', glow=0, land=((41.5, 33.5, 3600), (40.5, 31.0, 3300))), V('night', None, None, (34, 34), on='land', glow=0, land=((41.0, 28.5, 2900), (40.0, 22.0, 900))),
  # tonight
- V('space', None, None, (38, 34), on='tonight', glow=0, land=((41.5, 24.0, 2600), (48.0, 24.0, 15500)))]
+ V('space', None, None, (38, 34), on='tonight', glow=0, land=((41.5, 24.0, 2600), (48.0, 24.0, 15500))),
+ # the morning of Eid: the day is there already, blue above, gold low down
+ V('dawn', D(9, -6), D(17, 6), (27, 25), to='gold', toward=(0, 1), glow=.35), V('cloud', D(12, 30), D(20, 42), (28, 26), glow=.2)]
 STEP = {13: 6}; DURATION = EACH * len(SHOTS); SKY['space'] = (('#02040a',) * 5, '#02040a', 0) + SKY['night'][3:5] + (0,) + SKY['night'][6:]; RE = 100.  # the earth's radius here; 6371 km
 def ll(lon, lat, r=RE): a, b = math.radians(lon), math.radians(lat); return np.array((r * math.cos(b) * math.cos(a), r * math.cos(b) * math.sin(a), r * math.sin(b)))
 def build(bpy, ctx):

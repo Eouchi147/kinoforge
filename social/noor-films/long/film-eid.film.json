@@ -88,8 +88,8 @@
 {
 "line": "So that nobody",
 "set": "dawn",
-"scene": "above",
-"shot": 6,
+"scene": "b_city",
+"shot": 5,
 "at": 35.766,
 "first": 846,
 "frames": 109
@@ -134,7 +134,7 @@
 "line": "@verse 2:185",
 "set": "sky",
 "scene": "above",
-"shot": 3,
+"shot": 14,
 "at": 59.30800000000001,
 "first": 1411,
 "frames": 503
@@ -146,7 +146,16 @@
 "shot": 10,
 "at": 79.248,
 "first": 1890,
-"frames": 312
+"frames": 214
+},
+{
+"line": "Every people",
+"set": "feast",
+"scene": "r_palms",
+"shot": 16,
+"at": 87.166,
+"first": 2080,
+"frames": 122
 },
 {
 "line": "So hug",
@@ -178,8 +187,8 @@
 {
 "line": "He used to go",
 "set": "road",
-"scene": "desert",
-"shot": 6,
+"scene": "b_city",
+"shot": 1,
 "at": 104.09000000000002,
 "first": 2486,
 "frames": 112
@@ -187,8 +196,8 @@
 {
 "line": "You can do",
 "set": "road2",
-"scene": "r_land",
-"shot": 14,
+"scene": "r_palms",
+"shot": 8,
 "at": 107.75900000000001,
 "first": 2574,
 "frames": 139
