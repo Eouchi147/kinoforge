@@ -223,7 +223,7 @@
 {
 "kind": "line",
 "text": "Fourteen hundred years ago, someone said it first.",
-"sub": "وقبل ألف وأربعمئة عام، قالها أحدهم أولًا.",
+"sub": "وقبل ألف وأربعمئة عام، قيلت أول مرّة.",
 "at": 4.359,
 "secs": 3.233
 },
@@ -251,7 +251,7 @@
 {
 "kind": "line",
 "text": "A month like a week. A week like a day.",
-"sub": "والشهر كالجمعة، والجمعة كاليوم.",
+"sub": "والشهر كالجمعة، أي الأسبوع، والجمعة كاليوم.",
 "at": 15.976,
 "secs": 3.191
 },

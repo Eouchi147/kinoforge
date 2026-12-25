@@ -252,14 +252,14 @@
 {
 "kind": "line",
 "text": "When a job is given to people who should not have it.",
-"sub": "قال: إذا وُسّد الأمر إلى غير أهله.",
+"sub": "قال: إذا وُسّد الأمر إلى غير أهله، أي سُلِّم إليهم.",
 "at": 25.951,
 "secs": 3.85
 },
 {
 "kind": "line",
 "text": "Think about how quiet that is.",
-"sub": "تأمّل كم هو هادئ هذا الأمر.",
+"sub": "تأمّل كيف يحدث ذلك في هدوء.",
 "at": 30.121,
 "secs": 2.036
 },
@@ -280,7 +280,7 @@
 {
 "kind": "line",
 "text": "And he said a man will sleep,",
-"sub": "وقال إن الرجل ينام النومة،",
+"sub": "وقال ﷺ: ينام الرجل النومة،",
 "at": 38.253,
 "secs": 1.91
 },

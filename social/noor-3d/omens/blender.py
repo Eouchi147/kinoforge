@@ -438,4 +438,5 @@ def place(S, name):
 def build(bpy, ctx): return dict(b=bpy, P={})
 def shot(S, n, u):
     s = SHOTS[n]; T = place(S, s['stage']); K = T['K']; S['b'].context.scene.view_settings.exposure = SETTINGS['exposure'] + s['ex']; f = globals().get('mv_' + s['stage']); f and f(T, K, s['k'], u); e = u * u * (3 - 2 * u) * .4 + u * .6; q = [np.array([mix(x, y, e) for x, y in zip(*p)]) for p in zip(s['a'], s['b'])]; c = T['cam'].data; K.look(T['cam'], tuple(q[0]), tuple(q[1]), roll=math.pi if s['k'].get('flip') else 0, lens=mix(*s['lens'], e)); c.dof.use_dof = s['stop'] > 0; fo = s['k'].get('focus'); c.dof.aperture_fstop = s['stop'] or 8; c.dof.focus_distance = float(np.linalg.norm((np.array(fo) if fo else q[1]) - q[0]))
+STEP = {4: 3, 7: 1, 8: 1, 9: 1, 10: 1, 11: 2, 12: 2, 13: 1, 14: 1, 15: 1, 16: 1, 17: 2, 18: 2, 21: 1, 22: 1, 23: 2, 24: 2, 25: 2, 26: 2, 27: 2, 28: 2, 29: 2, 30: 3, 31: 1, 32: 2, 33: 2, 34: 2, 35: 1, 36: 1, 37: 1, 38: 1, 39: 2, 42: 2, 43: 1}  # the same numbers as above, for film.py, which reads them without opening the scene
 def frame(bpy, ctx, S, i, t): n = min(len(SHOTS) - 1, int(t / EACH)); shot(S, n, (t - n * EACH) / EACH)
