@@ -1,4 +1,4 @@
-// verse 024035 0.3 16.9 [0, 4.6, 8.8]
+// verse husary-024035 0.5 19.1 [0, 5.4, 14.8]
 // ar 1-4 5-9 10-12
 // en Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp, the lamp is within glass
 /* Night 18: a lie that goes from house to house like smoke, one month of moons over a window, verses that come down like clean sheets, a purse that opens, the lamp in the glass, a phone. */

@@ -1,4 +1,4 @@
-// verse 032017 0.2 17.0 [0, 3.0, 6.6, 11.0]
+// verse 032017 0.2 17.0 [0, 1.6, 5.7, 9.1]
 // ar 0-2 3-5 6-8 9-12
 // en And no soul knows what has been hidden for them of comfort for eyes as reward for what they used to do.
 /* Night 21: a flag that falls and rises again, a big cushion and a small one, an empty bed, a closed box with light in it. */

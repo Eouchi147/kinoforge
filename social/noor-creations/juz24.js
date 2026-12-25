@@ -1,4 +1,4 @@
-// verse 039053 0 24.7 [0, 7.6, 13.2, 19.2]
+// verse 039053 0 24.7 [0, 7.4, 11.9, 17.9]
 // ar 1-6 7-11 12-16 17-20
 // en Say, "O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful."
 /* Night 24: one weak lamp by the door of a full hall, a road that went too far and turns home, a board that is wiped clean, lights that come down on a town, one letter. */

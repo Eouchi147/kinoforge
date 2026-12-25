@@ -1,4 +1,4 @@
-// verse 026062 0 8.2 [0, 2.2]
+// verse 026062 0 8.2 [0, 0.9]
 // pause {"2": 2.2}
 // ar 0-1 2-5
 // en [Moses] said, "No! Indeed, with me is my Lord; He will guide me."

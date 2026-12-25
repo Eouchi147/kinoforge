@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- Tonight's Juz: every recitation cut heard alone and compared with the verse; nights 5, 7, 10, 18 and 29 corrected (nights 7 and 18 now by Mahmoud al-Husary, whose pauses fall in the right place); all 32 Kalima cuts right. Free.
 - The Names: 32 new films drawn (flat paper world, city windows write each Name; kit namekit.js, tool name.py); one line of Qur'an drawer shared by the Names and Tonight's Juz (pause marks stay with their word). Free. Waiting for voices.
 - 25 Dec 2026: Noor, Tonight's Juz: the other 29 nights drawn as pop-up paper books (social/noor-creations/juzkit.js, juz.py, juz1 to juz29); they are filmed once their voices are recorded. noor-listen can now hear one cut of a verse alone ("005032:14.5-30.6"). Free.
 - **Word times asked for 34 more recited verses** (the 29 nights of Tonight's Juz, three Say It Right films, ten Kalima cuts still to check): `noor-voices/listen.json`, lane noor-listen. Cost 0.

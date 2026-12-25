@@ -1,4 +1,4 @@
-// verse 016018 0.3 11.65 [0, 4.0, 6.0]
+// verse 016018 0.3 11.65 [0, 3.2, 4.9]
 // ar 0-3 4-5 6-9
 // en And if you should count the favors of Allah, you could not enumerate them. Indeed, Allah is Forgiving and Merciful.
 /* Night 14: milk, shade, a shirt on a line, stars; a bee, a mountain and a jar; a list that never ends; an hourglass and more and more stars. */

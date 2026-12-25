@@ -1,4 +1,4 @@
-// verse 007023 0.6 15.7 [0, 5.0, 10.6]
+// verse 007023 0.6 15.7 [0, 6.1, 9.5]
 // ar 0-3 4-8 9-11
 // en They said, "Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers."
 /* Night 8: lamps on a wall between a garden and a fire, two answers, two lamps in a garden at night, a road that forks. */

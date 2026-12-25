@@ -4,7 +4,7 @@ Writes juz<n>-time.js and juz<n>.html; -v prints the line for the voice track.
 //  ar 0-4 5-9  = the lines of the verse as word numbers of the script's own Arabic text (python3 juz.py <night> words lists them);  // en <words>  = the English of that part, copied from the script (it must be found there word for word)."""
 import json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); D = H + '/../noor-voices/takes'; n = sys.argv[1]; J = json.load(open(f'{H}/../noor-films/scripts/juz-{n}.json')); src = open(f'{H}/juz{n}.js').read() if os.path.exists(f'{H}/juz{n}.js') else ''
-m = re.search(r'// verse (\d+) ([0-9.]+) ([0-9.]+)(?: (\[.*?\]))?', src); PART = m[1]; A, B = float(m[2]), float(m[3]); VT = json.loads(m[4]) if m[4] else None; m = re.search(r'// pause (\{.*?\})', src); PAUSE = json.loads(m[1]) if m else {}; V = J['verses'][0]
+m = re.search(r'// verse ((?:[a-z]+-)?\d+) ([0-9.]+) ([0-9.]+)(?: (\[.*?\]))?', src); PART = m[1]; A, B = float(m[2]), float(m[3]); VT = json.loads(m[4]) if m[4] else None; m = re.search(r'// pause (\{.*?\})', src); PAUSE = json.loads(m[1]) if m else {}; V = J['verses'][0]
 TOK = []
 for x in V['ar'].split():
     if TOK and not re.search('[\u0621-\u064a\u0671]', x): TOK[-1] += ' ' + x
@@ -22,7 +22,7 @@ for i, b in enumerate(J['beats']):
     s = times(tok, w, d); K.append({'a': round(t, 3), 'd': round(d, 3), 'w': [round(t + v, 3) for v in s]}); mix.append(f'{p}.mp3 {round(t * 1000)}'); k = 0
     for l in b: L.append([round(t + s[k], 3), 0, l[0], l[1], i]); k += len(l[0].split())
     t += d; L[-1][1] = round(t + .5, 3); t += .9 + PAUSE.get(str(i), 0)
-    if V['after'] == i: t += .5; VERSE = {'a': round(t, 3), 'd': round(B - A, 3), 't': VT, 'ref': V['ref']}; mix.append(f'verse:{PART}:{A}:{B} {round(t * 1000)}'); t += B - A + 1.2
+    if V['after'] == i: t += .5; VERSE = {'a': round(t, 3), 'd': round(B - A, 3), 't': VT, 'ref': V['ref'], **({'by': 'Mahmoud al-Husary'} if PART.startswith('husary-') else {})}; mix.append(f'verse:{PART}:{A}:{B} {round(t * 1000)}'); t += B - A + 1.2
 for a, b in zip(L, L[1:]): a[1] = round(min(b[0] - .05, a[1] or 1e9), 3)
 END = round(t + 2.8, 2)
 open(f'{H}/juz{n}-time.js', 'w').write('const K = ' + json.dumps(K) + ',\n  LINES = ' + json.dumps(L, ensure_ascii=False) + f',\n  VERSE = {json.dumps(VERSE)}, NIGHT = {n}, END = {END}, AR = {json.dumps(AR, ensure_ascii=False)}, EN = {json.dumps(EN)};\n')

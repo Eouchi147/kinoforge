@@ -1,4 +1,4 @@
-// verse 042025 0.5 11.6 [0, 4.6, 7.6]
+// verse 042025 0.5 11.6 [0, 4.1, 7.0]
 // ar 0-5 6-8 9-11
 // en And it is He who accepts repentance from his servants and pardons misdeeds, and He knows what you do.
 /* Night 25: a stone answered with a flower, a river that closes over a crown, the last nights as a row of lamps, a door and a clean page, three cards. */

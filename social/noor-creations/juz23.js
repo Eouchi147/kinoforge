@@ -1,4 +1,4 @@
-// verse 038044 7.1 19.4 [0, 4.8, 7.4]
+// verse 038044 7.1 19.4 [0, 3.3, 5.9]
 // ar 7-9 10-11 12-13
 // en Indeed, We found him patient, an excellent servant. Indeed, he was one repeatedly turning back [to Allah].
 /* Night 23: a big lamp and a small one on a hill, a ram in the morning, years that pass over a bare tree, water out of dry ground, a card with room for a name. */

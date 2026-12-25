@@ -1,4 +1,4 @@
-// verse 013028 0.2 15.5 [0, 2.8, 9.6, 12.2]
+// verse 013028 0.2 15.5 [0, 1.7, 6.5, 11.1]
 // ar 0-1 2-5 6-8 9-10
 // en Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.
 /* Night 13: a prison that opens and grain that rises, empty sacks and a shirt that comes home, thunder, a small sprout under one lamp while the storm goes away. */

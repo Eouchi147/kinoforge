@@ -1,4 +1,4 @@
-// verse 033035 47.9 55.1 [0, 2.8]
+// verse 033035 47.9 55.1 [0, 2.0]
 // ar 24-26 27-29
 // en for them Allah has prepared forgiveness and a great reward.
 /* Night 22: ten lamps on the left and ten on the right, mountains that sing, footsteps through a city to a garden, one wide gate for two lamps. */

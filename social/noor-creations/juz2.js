@@ -1,4 +1,4 @@
-// verse 002186 0.8 12.15 [0, 3.6, 6.0]
+// verse 002186 0.8 12.15 [0, 3.7, 6.1]
 // ar 0-3 4-5 6-10
 // en And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.
 /* Night 2: the month and who may wait, five rules with a door of light in the middle, a letter that goes straight up, a town where every window answers. */

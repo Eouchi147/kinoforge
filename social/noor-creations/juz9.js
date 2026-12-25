@@ -1,4 +1,4 @@
-// verse 007126 18.6 28.5 [0, 5.2]
+// verse 007126 18.6 28.5 [0, 5.0]
 // ar 10-13 14-15
 // en Our Lord, pour upon us patience and let us die as Muslims [in submission to You].
 /* Night 9: gold and ropes at a palace, a staff that becomes a great snake, a crown under a dark sky, water poured from a jug, one minute on a clock. */

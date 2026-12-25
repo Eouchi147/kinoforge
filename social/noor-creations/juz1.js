@@ -1,4 +1,4 @@
-// verse 002037 0.5 18.0 [0, 6.7, 11.5]
+// verse 002037 0.5 18.0 [0, 6.2, 8.5]
 // ar 0-4 5-6 7-10
 // en Then Adam received from his Lord [some] words, and He accepted his repentance. Indeed, it is He who is the Accepting of repentance, the Merciful.
 /* Night 1: a road of seven strips, a book, a garden where one leaf falls and light comes down, a sprout that stands up again. */

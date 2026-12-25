@@ -1,4 +1,4 @@
-// verse 006059 13.2 19.6 [0, 3.2]
+// verse husary-006059 13.6 19.4 [0, 3.0]
 // ar 13-16 17-18
 // en Not a leaf falls but that He knows it.
 /* Night 7: tears on a page, a star, a moon and a sun that all go down, one leaf that we follow from its tree to a doorstep. */

@@ -1,6 +1,6 @@
-// verse 009040 13.0 22.6 [0, 1.6, 3.6, 5.6]
-// ar 9-10 11-14 15-17 18-22
-// en as one of two, when they were in the cave and he said to his companion, "Do not grieve; indeed Allah is with us."
+// verse 009040 13.0 22.6 [0, 1.7, 4.0]
+// ar 11-14 15-17 18-22
+// en when they were in the cave and he said to his companion, "Do not grieve; indeed Allah is with us."
 /* Night 10: a camp in the heat, a row of chapters where one has no golden line, a cave with torches above it, two small lamps inside it, a thousand tents that go dark until only two lights are left. */
 const PAGES = [
   [0, (t, k) => { const b = on(t, 0, 1, 1, .8); panel(k, '#F0B070', '#FBE3B0', () => sunP(120, -720, 84, t)); L(k, 1, () => { hill(330, 40, '#E2B478'); hill(230, 30, '#D9A364') }); L(k, 2, () => { tentP(-320, 210, 160, '#C8693F'); tentP(300, 250, 190, '#A5453A'); hill(90, 20, '#CC9252') }); L(k, 3, () => { bannerP(-190, -60, 330, '#FFFBEC', t); bannerP(120, -40, 380, '#4C5022', t + 1); for (const d of [-1, 1]) T(-40 + d * 74 * (1 + .35 * b), -118, 1, d * .3 * b, () => { card(D(d < 0 ? 'M-74 -96H74L58 -50L76 -10L52 40L74 92H-74Z' : 'M-74 -96H74V92H-74L-52 40L-76 -10L-58 -50Z'), '#FFF6DC', { d: 8 }); for (let i = 0; i < 5; i++) line(D(`M-48 ${-64 + i * 32}H44`), 'rgba(140,96,34,.4)', 6) }); for (let i = 0; i < 9; i++) A(tw(t, .8 + i * .3, .4), () => fill(ell(-400 + i * 100, -18 - 14 * (i % 2), 15, 8, .2), 'rgba(90,50,14,.4)')) }) }],

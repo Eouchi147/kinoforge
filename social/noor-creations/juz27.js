@@ -1,4 +1,4 @@
-// verse 055060 0.8 9.6 [0, 4.4]
+// verse 055060 0.8 9.6 [0, 4.8]
 // ar 0-2 3-4
 // en Is the reward for good [anything] but good?
 /* Night 27: sun, sea, pearl and fruit that come back again, three flags on a slope, an anvil and dry ground that turns green, two neighbours and one basket. */

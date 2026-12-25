@@ -1,6 +1,6 @@
-// verse 067003 13.4 25.9 [0, 5.0]
-// ar 12-13 14-17
-// en So return [your] vision [to the sky]; do you see any breaks?
+// verse 067003 13.4 25.9 [0, 2.7, 7.3]
+// ar 5-9 10-13 14-17
+// en You do not see in the creation of the Most Merciful any inconsistency. So return [your] vision [to the sky]; do you see any breaks?
 /* Night 29: a telescope and a sky without a crack, short chapters and a folded blanket, bread that leaves one door and comes to another, the sky again, a mosque at the end of the month. */
 const scope = (x, y, k, r) => T(x, y, k, 0, () => { for (const d of [-1, 0, 1]) card(D(`M-8 -170H8L${d * 90 + 8} 0H${d * 90 - 8}Z`), '#7A4F26', { d: 6 }); T(0, -186, 1, r, () => { card(rr(-120, -24, 150, 48, 6), lin(0, -24, 0, 24, '#F0C25E', '#A5702A')); card(rr(26, -34, 150, 68, 8), lin(0, -34, 0, 34, '#6F99A3', '#335E72')); card(rr(170, -42, 26, 84, 6), '#F0C25E', { d: 5 }); card(rr(-146, -16, 30, 32, 5), '#4A2C16', { d: 4 }) }); card(ell(0, -178, 22), '#A5702A', { d: 5 }) });
 const dome = (t, h, n = 90, a = 0) => { for (let i = 6; i >= 0; i--) card(ell(0, 60, (240 + i * 120) * h, (300 + i * 112) * h), col('#5E88A0', '#142436', i / 6.4), { d: 11 }); starsP(n, 930 * h + 40, 7, 1, t); starsP(50, 930 * h, 19, .8, t + 2) };

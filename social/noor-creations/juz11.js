@@ -1,4 +1,4 @@
-// verse 010062 0.2 12.7 [0, 5.2, 8.6]
+// verse 010062 0.2 12.7 [0, 6.7, 8.9]
 // ar 0-3 4-6 7-9
 // en Unquestionably, [for] the allies of Allah there will be no fear concerning them, nor will they grieve
 /* Night 11: three doors, hills that close in and open again, a fish and a boat, a calm sea at sunrise, a road lit in front and behind. */

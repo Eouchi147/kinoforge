@@ -1,4 +1,4 @@
-// verse 020046 0.7 12.1 [0, 1.6, 4.6]
+// verse 020046 0.7 12.1 [0, 1.7, 6.6]
 // ar 0-2 3-4 5-6
 // en Fear not. Indeed, I am with you both; I hear and I see.
 /* Night 16: one palm far from home, dates and a stream, a fire on a mountain and a palace, two lamps that go on together. */

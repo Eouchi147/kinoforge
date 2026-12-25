@@ -1,4 +1,4 @@
-// verse 021087 13.0 29.9 [0, 3.4, 9.0, 11.2]
+// verse 021087 13.0 29.9 [0, 2.1, 9.9, 11.0]
 // ar 10-12 13-17 18-18 19-22
 // en And he called out within the darknesses, "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers."
 /* Night 17: a fire, a dry tree and an empty cradle, each one answered; a fish under the sea at night with one small light in it; a shore in the morning. */

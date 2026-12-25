@@ -1,4 +1,4 @@
-// verse 005032 14.5 30.6 [0, 6.4, 9.6]
+// verse 005032 14.5 30.6 [0, 6.4, 9.5]
 // ar 7-12 13-16 17-20
 // en whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely.
 /* Night 6: the last stone of an arch, two fields of two brothers, a raven that digs, one lamp and all the lamps, one lamp as heavy as a city, a number that turns into lamps. */

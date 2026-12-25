@@ -1,4 +1,4 @@
-// verse 003139 0.4 11.8 [0, 5.0, 7.8]
+// verse 003139 0.4 11.8 [0, 2.6, 5.6]
 // ar 0-3 4-5 6-8
 // en So do not weaken and do not grieve, and you will be superior if you are [true] believers.
 /* Night 4: the mountain and the bows that leave, seventy flowers, cushions set in a circle, a banner that is lifted again. */

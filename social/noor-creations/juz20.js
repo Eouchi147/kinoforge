@@ -1,4 +1,4 @@
-// verse 028024 0.5 18.4 [0, 3.2, 8.4, 11.4]
+// verse 028024 0.5 18.4 [0, 1.3, 6.2, 8.7]
 // ar 0-1 2-5 6-8 9-14
 // en So he watered [their flocks] for them; then he went back to the shade and said, "My Lord, indeed I am, for whatever good You would send down to me, in need."
 /* Night 20: a basket on a river that turns back, a well and a flock, the shade of a tree, a home, a staff and two cups, three cards in their order. */

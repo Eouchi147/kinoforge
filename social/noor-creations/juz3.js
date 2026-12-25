@@ -1,4 +1,4 @@
-// verse 002286 0.5 5.7 [0, 3.2]
+// verse 002286 0.5 5.7 [0, 2.5]
 // ar 0-3 4-5
 // en Allah does not charge a soul except [with that within] its capacity.
 /* Night 3: heavens that open while a town falls asleep, four birds on four mountains, a very long book, a boat with a line on its side. */

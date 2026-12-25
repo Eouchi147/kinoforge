@@ -1,6 +1,6 @@
-// verse 004135 0 15.4 [0, 4.6, 8.4, 10.6]
-// ar 1-6 7-8 9-11 12-14
-// en O you who have believed, be persistently standing firm in justice, witnesses for Allah, even if it be against yourselves or parents and relatives.
+// verse 004135 0 15.4 [0, 4.8, 7.8, 11.1]
+// ar 1-3 4-6 7-8 9-11
+// en O you who have believed, be persistently standing firm in justice, witnesses for Allah, even if it be against yourselves
 /* Night 5: a scale that cheats, a coat of armour that moves in the night and a lamp that finds it, a scale that stands level, a lantern that walks to a neighbour's door. */
 const armour = (x, y, k) => T(x, y, k, 0, () => { card(D('M-70 -200L-26 -220Q0 -196 26 -220L70 -200L112 -140L78 -112L66 -132V0H-66V-132L-78 -112L-112 -140Z'), lin(-80, -200, 80, 0, '#C9D2D2', '#7F8E90')); for (let j = 0; j < 8; j++) for (let i = 0; i < 6; i++) line(D(`M${-58 + i * 20 + (j % 2) * 8} ${-166 + j * 20}q8 9 16 0`), 'rgba(40,54,58,.45)', 4); line(D('M-66 -70H66'), '#7A4F26', 10) });
 const PAGES = [
