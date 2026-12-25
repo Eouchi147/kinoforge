@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- NOOR You Asked: 22 of the last 32 films written with the paper kit (social/noor-montage/paperkit.py), waiting for the voices
 - NOOR Creations of Allah: all 32 new films drawn, waiting for voices.
 - Creations of Allah: 11 of 32 new films drawn, waiting for voices; the live list holds 73 films (Dec 25 to Mar 8, plus May 5).
 - NOOR The Names: 32 films drawn, waiting for voices (deeper F plus one Arabic line per Name).
