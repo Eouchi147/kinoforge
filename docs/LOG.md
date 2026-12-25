@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- Noor: the Show Me How films are found from any folder (render.sh), ten drawn again after a failed start. Free, no cost.
 - Noor, The Names and Creations: a Name of Allah no longer stands on a person or under an arm (ghaffar, jabbar), and the hand that throws the ring is gone before the Footstool and the Throne are named (throne); three films drawn again. Free, no cost.
 - Noor: moving things in the sets of The Last Days are now drawn often enough (the omens set told nobody its numbers, so film.py drew only every twelfth picture); nine films planned again on the recorded voice; the farm list grows to 26 shot-plan shorts. Free, no cost.
 - Noor: 27 drawn films sent to the farm (15 The Thread, 10 Show Me How, the pork film with its source line clear of the hands, Kalima al-hamd with the ﷺ after the Prophet). Free, no cost.
