@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films: the men of the living scenes wear a real head cloth at the back of the head (elder) and the kerchief is closed under its cord (alive/bake.py nape, seam); market still looks right. Cost 0.
 - Noor shorts: One Line 'How strange is the believer' drawn again with a plain wooden egg (the old toy had a head and stood beside the Prophet's name); You opened it to check the time gets one line of words away from the lamp. Cost 0.
 - Noor long films, new look: the two sample scenes cut and sent to Sam (alive_cut: 36.5 s, twelve pictures, map with the year 624, counters beside the camels and guards instead of over them, -15.5 LUFS). Films stay unfilmed until the answer. Cost 0.
 - Noor shorts: the farm goes on with them now that the sample scenes are drawn: 13 One Line and Little Lantern films, 22 shorts, and the corrected pictures of When time runs faster and The blue eye. noor-3d.yml: a scene can carry its own 'also'. New voices are on hold until the licence question is answered. Cost 0.

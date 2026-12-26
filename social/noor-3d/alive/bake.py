@@ -143,6 +143,40 @@ def ride(r, n=36):
         for s, k in (('L', 1), ('R', -1)): a[f'{s} Thigh'] = (-1.02 - sw, .52 * -k, 0); a[f'{s} Calf'] = (1.0, .42 * k, 0); a[f'{s} Foot'] = (-.05, 0, 0)
         a['L UpperArm'] = (-.45, .62, 0); a['L Forearm'] = (-.75, .10, -.35); a['R UpperArm'] = (-.35, -.42, 0); a['R Forearm'] = (-1.0, .05, .15); fr.append(turned(r, a))
     return np.array(fr, np.float32)
+def nape(v, faces):
+    """the head cloth wound once round the back of the head and the neck, under the turban: rest points v and the faces of the head"""
+    import wear; hv = v[sorted({i for f in faces for i in f})]; hv = hv[hv[:, 2] > 1.42]; n, m = 22, 56; w = np.linspace(-2.25, 2.25, m); zs = np.linspace(1.785, 1.475, n); E = np.zeros((n, m, 3)); R = np.zeros((n, m)); mid = np.array([0, -.01])
+    for i, z in enumerate(zs):
+        for j, x in enumerate(w): d = np.array([math.sin(x), math.cos(x)]); s = hv[np.abs(hv[:, 2] - z) < .022][:, :2] - mid; R[i, j] = np.clip((s @ d)[np.abs(s @ np.array([d[1], -d[0]])) < .025].max(initial=.062), .062, .135)
+    for _ in range(4): R[1:-1] = np.maximum(R[1:-1], (R[:-2] + 2 * R[1:-1] + R[2:]) / 4); R[:, 1:-1] = (R[:, :-2] + 2 * R[:, 1:-1] + R[:, 2:]) / 4
+    for i, z in enumerate(zs):
+        k = i / (n - 1); f = np.sin(k * 21 + 1.1 * w + .9 * np.sin(1.7 * w)) * (.0042 + .004 * k) + .003 * np.sin(k * 38 - 2.3 * w); r = R[i] + .013 + .010 * k ** 2 + f; E[i] = np.stack([r * np.sin(w), mid[1] + r * np.cos(w), z - .020 * np.cos(w) * k + .006 * np.sin(2.2 * w + 3 * k)], 1)
+    return [wear.grid(E, 'turban', False, (5, 2))]
+def seam(v, faces, z=1.70):
+    """closes the gap that the old head cord left in the kerchief: a strip of cloth between the two open edges above the height z"""
+    import collections, wear; key = lambda i: tuple(np.round(v[i], 4)); E = collections.Counter(tuple(sorted((key(a), key(b)))) for f in faces for a, b in zip(f, tuple(f[1:]) + tuple(f[:1]))); G = collections.defaultdict(list); seen = set(); L = []
+    for (a, b), c in E.items():
+        if c == 1: G[a].append(b); G[b].append(a)
+    for s in list(G):
+        q = [] if s in seen else [s]; l = []; seen.add(s)
+        while q: x = q.pop(); l.append(x); n = [y for y in dict.fromkeys(G[x]) if y not in seen]; seen.update(n); q += n
+        if l and min(x[2] for x in l) > z: L.append(np.array(l))
+    lo, hi = sorted(L, key=lambda l: l[:, 2].mean()); w = np.linspace(-math.pi, math.pi, 49)[:-1]
+    def ring(l): c = lo.mean(0); a = np.arctan2(l[:, 0] - c[0], l[:, 1] - c[1]); k = np.argsort(a); return np.stack([np.interp(w, a[k], l[k, i], period=2 * math.pi) for i in range(3)], 1)
+    a, b = ring(lo), ring(hi); return [wear.grid(np.stack([a * (1 - k) + b * k + (a - a.mean(0)) * [1, 1, 0] * .16 * math.sin(math.pi * k) - [0, 0, .004 * (1 - k)] for k in np.linspace(0, 1, 6)]), 'turban', True, (5, .4))]
+def napew(r):
+    """follows the head above, the neck and shoulders below"""
+    import wear
+    def f(q): h = np.zeros((len(q), len(r['bones']))); h[:, r['bones'].index('Head')] = 1; k = np.clip((q[:, 2] - 1.50) / .12, 0, 1)[:, None]; return h * k + wear.dress(r, q) * (1 - k)
+    return f
+def more(name, pn, made, weights):
+    """adds a piece of clothing to a figure that is already saved, as part pn"""
+    p = f'{HERE}/cast/{name}.npz'; d = dict(np.load(p)); mats = [str(x) for x in d['mats']]; o = len(d['v'])
+    for q, f, u, m in made:
+        W = weights(q); k = np.argsort(-W, 1)[:, :4]; w4 = np.take_along_axis(W, k, 1); w4 /= w4.sum(1, keepdims=True)
+        for key, x in dict(v=q, wi=k, ww=w4, fl=np.array(f).reshape(-1) + o, fn=np.full(len(f), 4), uv=np.asarray(u), mi=np.full(len(f), mats.index(m)), pi=np.full(len(f), list(d['parts']).index(pn))).items(): d[key] = np.concatenate([d[key], x.astype(d[key].dtype)])
+        o += len(q)
+    np.savez_compressed(p, **d); print(name, pn, o, 'points')
 def people(root, who):
     import wear
     r = person_rig(root, who); uv = r['uv'].reshape(-1, 2); k = 0; keep = []; cu = []
@@ -156,9 +190,11 @@ def people(root, who):
     if who[0] == 'm':
         c = np.array([0, -.029, 1.762 if who == 'm19' else 1.755]); a, b = (.094, .116) if who == 'm19' else (.091, .112); P.append(('turban', wear.turban(c, a, b, .10, 'turban', 3 if who == 'm19' else 8), head))
         P.append(('band', wear.turban(c, a, b, .06, 'band', 5, turns=2, h=.022, thick=.011), head))
+        if who == 'm19': P.append(('band', seam(r['v'], [f for f, m in zip(r['faces'], r['mi']) if m == 2]), head))
         if who == 'm15':
             t = np.linspace(0, math.pi / 2, 12); w = np.linspace(0, 2 * math.pi, 40, endpoint=False); D = np.stack([.090 * np.cos(t)[:, None] * np.cos(w), .111 * np.cos(t)[:, None] * np.sin(w), np.repeat(.075 * np.sin(t)[:, None], 40, 1)], -1) + c; D[..., 2] += .004 * np.sin(D[..., 0] * 90 + D[..., 1] * 50); P.append(('turban', [wear.grid(D, 'turban', True, (4, 3))], head))
             y = np.linspace(0, 1, 12); C = np.stack([.02 + .015 * np.sin(y * 5), .085 + .035 * np.sin(y * 2.6), 1.76 - .36 * y], 1); P.append(('turban', [wear.tube(C, .030 + .008 * np.sin(y * 9), 'turban', 10, squash=1.5, uv=(2, 6))], near))
+            P.append(('turban', nape(r['v'], [f for f, m in zip(r['faces'], r['mi']) if m == 1]), napew(r)))
         # the end of the head cloth drawn over nose and mouth against the dust
         q = r['v']; hv = q[sorted({i for f, m in zip(r['faces'], r['mi']) if m == 1 for i in f})]; hv = hv[hv[:, 2] > 1.45]; w = np.linspace(-2.1, 2.1, 40); zs = np.linspace(1.50, 1.672, 12); E = np.zeros((12, 40, 3))
         for i, z in enumerate(zs):
