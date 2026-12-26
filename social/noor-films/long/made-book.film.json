@@ -1,0 +1,350 @@
+{
+"film": "made-book",
+"fps": 24,
+"frames": 2054,
+"fade": 10,
+"shots": [
+{
+"line": "The king's doctors",
+"set": "made:390",
+"scene": "made",
+"shot": 390,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 94
+},
+{
+"line": "The king was ill,",
+"set": "made:391",
+"scene": "made",
+"shot": 391,
+"at": 3.7134782608695653,
+"pos": 1290,
+"first": 84,
+"frames": 112
+},
+{
+"line": "This was a thousand",
+"set": "made:392",
+"scene": "made",
+"shot": 392,
+"at": 7.976521739130435,
+"pos": 1290,
+"first": 186,
+"frames": 102
+},
+{
+"line": "The boy came,",
+"set": "made:393",
+"scene": "made",
+"shot": 393,
+"at": 11.804782608695653,
+"pos": 1290,
+"first": 278,
+"frames": 102
+},
+{
+"line": "Then one day he",
+"set": "made:394",
+"scene": "made",
+"shot": 394,
+"at": 15.63304347826087,
+"pos": 1290,
+"first": 370,
+"frames": 123
+},
+{
+"line": "May I go into",
+"set": "made:395",
+"scene": "made",
+"shot": 395,
+"at": 20.33086956521739,
+"pos": 1290,
+"first": 483,
+"frames": 89
+},
+{
+"line": "Room after room.",
+"set": "made:396",
+"scene": "made",
+"shot": 396,
+"at": 23.609565217391303,
+"pos": 1290,
+"first": 562,
+"frames": 91
+},
+{
+"line": "He saw books there",
+"set": "made:397",
+"scene": "made",
+"shot": 397,
+"at": 27.003043478260867,
+"pos": 1290,
+"first": 643,
+"frames": 120
+},
+{
+"line": "He grew up.",
+"set": "made:398",
+"scene": "made",
+"shot": 398,
+"at": 31.586086956521736,
+"pos": 1290,
+"first": 753,
+"frames": 133
+},
+{
+"line": "And he kept",
+"set": "made:399",
+"scene": "made",
+"shot": 399,
+"at": 36.718695652173906,
+"pos": 1290,
+"first": 876,
+"frames": 60
+},
+{
+"line": "He put the medicine",
+"set": "made:400",
+"scene": "made",
+"shot": 400,
+"at": 38.80782608695652,
+"pos": 1290,
+"first": 926,
+"frames": 113
+},
+{
+"line": "from Greek doctors,",
+"set": "made:401",
+"scene": "made",
+"shot": 401,
+"at": 43.070869565217386,
+"pos": 1290,
+"first": 1029,
+"frames": 122
+},
+{
+"line": "Six hundred years",
+"set": "made:402",
+"scene": "made",
+"shot": 402,
+"at": 47.7686956521739,
+"pos": 1290,
+"first": 1141,
+"frames": 141
+},
+{
+"line": "Today no doctor",
+"set": "made:403",
+"scene": "made",
+"shot": 403,
+"at": 53.22130434782608,
+"pos": 1290,
+"first": 1272,
+"frames": 102
+},
+{
+"line": "But look at his",
+"set": "made:404",
+"scene": "made",
+"shot": 404,
+"at": 57.0495652173913,
+"pos": 1290,
+"first": 1364,
+"frames": 113
+},
+{
+"line": "Does it work",
+"set": "made:405",
+"scene": "made",
+"shot": 405,
+"at": 61.312608695652166,
+"pos": 1290,
+"first": 1467,
+"frames": 112
+},
+{
+"line": "And test it on",
+"set": "made:406",
+"scene": "made",
+"shot": 406,
+"at": 65.57565217391304,
+"pos": 1290,
+"first": 1569,
+"frames": 70
+},
+{
+"line": "What is hot for",
+"set": "made:407",
+"scene": "made",
+"shot": 407,
+"at": 68.0995652173913,
+"pos": 1290,
+"first": 1629,
+"frames": 152
+},
+{
+"line": "The cures got old.",
+"set": "made:408",
+"scene": "made",
+"shot": 408,
+"at": 73.98695652173912,
+"pos": 1290,
+"first": 1771,
+"frames": 102
+},
+{
+"line": "He had stood in",
+"set": "made:409",
+"scene": "made",
+"shot": 409,
+"at": 77.81521739130433,
+"pos": 1290,
+"first": 1863,
+"frames": 191
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The king's doctors sent for a teenager.",
+"sub": "أرسل أطباء الملك في طلب فتى.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The king was ill, and they had no answer.",
+"sub": "كان الملك مريضًا، ولم يجدوا جوابًا.",
+"at": 3.713,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "This was a thousand years ago, in Bukhara.",
+"sub": "كان ذلك قبل ألف عام، في بخارى.",
+"at": 7.977,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The boy came, and helped them treat him.",
+"sub": "فحضر الفتى، وشاركهم في مداواته.",
+"at": 11.805,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Then one day he asked the king for a favour.",
+"sub": "ثم سأل الملك يومًا شيئًا واحدًا:",
+"at": 15.633,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "May I go into your library?",
+"sub": "أن يأذن له في دخول دار كتبه.",
+"at": 20.331,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Room after room. One subject in each.",
+"sub": "غرف كثيرة، في كل غرفة كتب علم واحد.",
+"at": 23.61,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He saw books there that he never saw again.",
+"sub": "ورأى كتبًا لم يرها من قبل، ولا رآها من بعد.",
+"at": 27.003,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He grew up. He hid from rulers. He sat in prison.",
+"sub": "كبر، واختبأ من الحكّام، وسُجن في قلعة.",
+"at": 31.586,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And he kept writing.",
+"sub": "وظلّ يكتب.",
+"at": 36.719,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "He put the medicine he knew into five books:",
+"sub": "وجمع ما عرف من الطب في خمسة كتب:",
+"at": 38.808,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "from Greek doctors, from Muslim doctors, from his own patients.",
+"sub": "عن أطباء اليونان، وعن أطباء المسلمين، وعن مرضاه هو.",
+"at": 43.071,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Six hundred years later, students in Europe still learned from them.",
+"sub": "وبعد ستمئة عام، كان طلاب في أوروبا ما زالوا يدرسونها.",
+"at": 47.769,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Today no doctor would use most of it.",
+"sub": "اليوم لا يعالج طبيب بأكثر ما فيها.",
+"at": 53.221,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But look at his rules for a new medicine.",
+"sub": "لكن انظر إلى قواعده في تجربة الدواء.",
+"at": 57.05,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Does it work every time, or was it luck?",
+"sub": "هل يدوم أثره، أم كان مصادفة؟",
+"at": 61.313,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And test it on people.",
+"sub": "ولتكن التجربة على بدن الإنسان،",
+"at": 65.576,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "What is hot for a man may be cold for a lion.",
+"sub": "فقد يكون حارًّا للإنسان، باردًا للأسد.",
+"at": 68.1,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "The cures got old. The questions did not.",
+"sub": "شاخت الأدوية، ولم تشخ الأسئلة.",
+"at": 73.987,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He had stood in front of a king, and asked to read.",
+"sub": "وقف يومًا أمام ملك، وسأله أن يقرأ.",
+"at": 77.815,
+"secs": 5.567
+}
+]
+}

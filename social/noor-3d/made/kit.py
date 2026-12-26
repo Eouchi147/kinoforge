@@ -125,6 +125,14 @@ class Bench(FK.Box):
         def put(*a): o.data.vertices.foreach_set('co', np.stack(f(U, V, *a), -1).reshape(-1).astype(np.float32)); o.data.update()
         return o, put
     # ---- things
+    def mound(s, H=.6, R=.8, flat=.25, par=None, loc=(0, 0, 0), c='#b98a55', seed=1., rough=1.):
+        """a bare hill with a level top (flat: how wide), its foot R wide"""
+        w, v = np.meshgrid(np.linspace(0, TAU, 150), np.linspace(0, 1, 70)); r = R * 1.12 * v; X, Y = r * np.cos(w), r * np.sin(w); n = lambda f: np.sin(f * X * 7 + 1.3 * np.sin(f * Y * 5 + seed)) * np.cos(f * Y * 6.3 + np.sin(f * X * 4)); t = np.clip((R * (1 + .10 * np.sin(w * 3 + seed) + .06 * np.sin(w * 5 + 2 * seed)) - r) / (R - flat), 0, 1.6); Z = H * t ** 1.15 * (1 + rough * .14 * n(1.3 / R)) + rough * H * (.035 * n(4 / R) + .018 * n(9 / R)) * np.clip(t * 2, 0, 1); e = H * .05; Z = -e * np.log(np.exp(-Z / e) + math.exp(-H / e)) - .003; return s.K.grid('mound', X, Y, Z, tile(s.K, 'rock' + c, 'white_plaster_02', .8, c, .95, 1.), par=par, loc=loc)
+    def crown(s, par=None, loc=(0, 0, 0), k=1., mat='gold', gem='#a8202c'):
+        """a crown with eight round points"""
+        e = s.K.empty('crown', loc, par); e.scale = (k,) * 3; m = s.m(mat); s.turn('kr', [(.20, 0), (.215, 0), (.215, .07), (.20, .07), (.20, 0)], m, 80, par=e); s.merge('kb', [tube(ring(.216, z, 80), .009, 8) for z in (.006, .066)], m, par=e); V = []
+        for i in range(8): a = TAU * i / 8; c, d = math.cos(a), math.sin(a); s.cut('kp', [[(-.075, 0), (.075, 0), (.030, .055), (0, .14), (-.030, .055)]], .012, m, .003, par=e, loc=(.208 * c, .208 * d, .062), rot=(math.pi / 2, 0, a + math.pi / 2)); V += [egg((.208 * c, .208 * d, .215), (.018,) * 3)]
+        s.merge('ko', V, m, par=e); s.merge('kg', [egg((.218 * math.cos(a), .218 * math.sin(a), .036), (.013, .013, .016)) for a in np.linspace(0, TAU, 9)[:-1]], s.m('enamel', gem, .12), par=e); return e
     def balance(s, par=None, arm=.78, h=1.36):
         """a pair of scales; tilt(a) leans the beam (a > 0: the right side goes down) and keeps both pans level; pans: two empties to put things on"""
         B = s; K = B.K; e = K.empty('bal', (0, 0, 0), par); br = B.m('brass'); B.turn('ft', [(0, 0), (.34, 0), (.35, .03), (.28, .07), (.10, .10), (.06, .16), (.045, .22), (.045, h - .16), (.07, h - .12), (.05, h - .06), (.05, h), (0, h + .02)], br, 80, par=e); bm = K.empty('bm', (0, 0, h), e); B.cut('be', [[(-arm, .0), (-arm * .5, .055), (0, .085), (arm * .5, .055), (arm, .0), (arm * .5, -.030), (0, -.05), (-arm * .5, -.030)], circ(.022, 20)], .045, br, .008, par=bm, rot=(math.pi / 2, 0, 0)); B.bar('nd', (0, 0, .06), (0, 0, .30), .010, br, par=bm); B.turn('kn', [(0, -.05), (.05, -.045), (.05, .045), (0, .05)], 'steel', 32, par=bm, rot=(math.pi / 2, 0, 0)); pans = []

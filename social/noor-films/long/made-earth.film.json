@@ -1,0 +1,401 @@
+{
+"film": "made-earth",
+"fps": 24,
+"frames": 2275,
+"fade": 10,
+"shots": [
+{
+"line": "One man measured",
+"set": "made:420",
+"scene": "made",
+"shot": 420,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 76
+},
+{
+"line": "He did it from",
+"set": "made:421",
+"scene": "made",
+"shot": 421,
+"at": 2.958695652173913,
+"pos": 1290,
+"first": 66,
+"frames": 120
+},
+{
+"line": "The Greeks had",
+"set": "made:422",
+"scene": "made",
+"shot": 422,
+"at": 7.541739130434783,
+"pos": 1290,
+"first": 176,
+"frames": 112
+},
+{
+"line": "Then, in Iraq,",
+"set": "made:423",
+"scene": "made",
+"shot": 423,
+"at": 11.804782608695653,
+"pos": 1290,
+"first": 278,
+"frames": 133
+},
+{
+"line": "measuring the road,",
+"set": "made:424",
+"scene": "made",
+"shot": 424,
+"at": 16.937391304347827,
+"pos": 1290,
+"first": 401,
+"frames": 82
+},
+{
+"line": "He wrote: here is",
+"set": "made:425",
+"scene": "made",
+"shot": 425,
+"at": 19.89608695652174,
+"pos": 1290,
+"first": 473,
+"frames": 81
+},
+{
+"line": "No need to cross",
+"set": "made:426",
+"scene": "made",
+"shot": 426,
+"at": 22.85478260869565,
+"pos": 1290,
+"first": 544,
+"frames": 88
+},
+{
+"line": "Climb a mountain",
+"set": "made:427",
+"scene": "made",
+"shot": 427,
+"at": 26.133478260869563,
+"pos": 1290,
+"first": 622,
+"frames": 81
+},
+{
+"line": "Now find the line",
+"set": "made:428",
+"scene": "made",
+"shot": 428,
+"at": 29.092173913043474,
+"pos": 1290,
+"first": 693,
+"frames": 123
+},
+{
+"line": "It is a little",
+"set": "made:429",
+"scene": "made",
+"shot": 429,
+"at": 33.78999999999999,
+"pos": 1290,
+"first": 806,
+"frames": 110
+},
+{
+"line": "Because the earth",
+"set": "made:430",
+"scene": "made",
+"shot": 430,
+"at": 37.93826086956521,
+"pos": 1290,
+"first": 906,
+"frames": 140
+},
+{
+"line": "He measured that",
+"set": "made:431",
+"scene": "made",
+"shot": 431,
+"at": 43.390869565217386,
+"pos": 1290,
+"first": 1036,
+"frames": 102
+},
+{
+"line": "It was tiny.",
+"set": "made:432",
+"scene": "made",
+"shot": 432,
+"at": 47.219130434782606,
+"pos": 1290,
+"first": 1128,
+"frames": 123
+},
+{
+"line": "Then he measured",
+"set": "made:433",
+"scene": "made",
+"shot": 433,
+"at": 51.916956521739124,
+"pos": 1290,
+"first": 1241,
+"frames": 102
+},
+{
+"line": "Two numbers.",
+"set": "made:434",
+"scene": "made",
+"shot": 434,
+"at": 55.745217391304344,
+"pos": 1290,
+"first": 1333,
+"frames": 89
+},
+{
+"line": "People often say",
+"set": "made:435",
+"scene": "made",
+"shot": 435,
+"at": 59.02391304347826,
+"pos": 1290,
+"first": 1412,
+"frames": 101
+},
+{
+"line": "We cannot be so",
+"set": "made:436",
+"scene": "made",
+"shot": 436,
+"at": 62.85217391304348,
+"pos": 1290,
+"first": 1503,
+"frames": 134
+},
+{
+"line": "But the idea was",
+"set": "made:437",
+"scene": "made",
+"shot": 437,
+"at": 67.98478260869565,
+"pos": 1290,
+"first": 1627,
+"frames": 120
+},
+{
+"line": "And he had not",
+"set": "made:438",
+"scene": "made",
+"shot": 438,
+"at": 72.56782608695652,
+"pos": 1290,
+"first": 1737,
+"frames": 102
+},
+{
+"line": "It was a fort,",
+"set": "made:439",
+"scene": "made",
+"shot": 439,
+"at": 76.39608695652173,
+"pos": 1290,
+"first": 1829,
+"frames": 154
+},
+{
+"line": "He wrote: I happened",
+"set": "made:440",
+"scene": "made",
+"shot": 440,
+"at": 82.3982608695652,
+"pos": 1290,
+"first": 1973,
+"frames": 101
+},
+{
+"line": "I looked out",
+"set": "made:441",
+"scene": "made",
+"shot": 441,
+"at": 86.22652173913042,
+"pos": 1290,
+"first": 2064,
+"frames": 102
+},
+{
+"line": "let me try it",
+"set": "made:442",
+"scene": "made",
+"shot": 442,
+"at": 90.05478260869563,
+"pos": 1290,
+"first": 2156,
+"frames": 119
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "One man measured the whole earth.",
+"sub": "رجل واحد قاس الأرض كلها.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He did it from the top of a hill.",
+"sub": "وفعل ذلك من فوق جبل.",
+"at": 2.959,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The Greeks had done it long before, with shadows.",
+"sub": "سبقه اليونان بزمن طويل، فقاسوها بالظلال.",
+"at": 7.542,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then, in Iraq, two teams of scientists walked through a desert,",
+"sub": "ثم سار فريقان من العلماء في صحراء العراق،",
+"at": 11.805,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "measuring the road, there and back.",
+"sub": "يقيسان الطريق ذهابًا وإيابًا.",
+"at": 16.937,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He wrote: here is another way.",
+"sub": "فكتب: وهاهنا طريق آخر،",
+"at": 19.896,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "No need to cross a desert.",
+"sub": "غير مُحوِج إلى المسير في البراري.",
+"at": 22.855,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Climb a mountain beside flat land.",
+"sub": "اصعد جبلًا يشرف على أرض مستوية.",
+"at": 26.133,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Now find the line where the earth meets the sky.",
+"sub": "ثم ابحث عن الخط الذي تلتقي فيه الأرض بالسماء.",
+"at": 29.092,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "It is a little lower than you expect.",
+"sub": "إنه أخفض قليلًا مما تتوقّع.",
+"at": 33.79,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Because the earth is round, and it bends away from you.",
+"sub": "لأن الأرض كرة، وهي تنحني بعيدًا عنك.",
+"at": 37.938,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "He measured that drop with his brass ring.",
+"sub": "فقاس هذا الانخفاض بحلقته النحاسية.",
+"at": 43.391,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "It was tiny. About as wide as the full moon.",
+"sub": "كان صغيرًا، بعرض البدر تقريبًا.",
+"at": 47.219,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Then he measured the height of the hill.",
+"sub": "ثم قاس ارتفاع الجبل.",
+"at": 51.917,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Two numbers. The rest was mathematics.",
+"sub": "رقمان فقط، والباقي حساب.",
+"at": 55.745,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "People often say his answer was almost perfect.",
+"sub": "كثيرًا ما يقال إن جوابه كان شبه مطابق.",
+"at": 59.024,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "We cannot be so sure. The air bends light a little.",
+"sub": "لا نستطيع الجزم، فالهواء يحني الضوء قليلًا.",
+"at": 62.852,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "But the idea was beautiful, and it was right.",
+"sub": "لكن الفكرة كانت جميلة، وكانت صحيحة.",
+"at": 67.985,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And he had not gone there for this.",
+"sub": "ولم يذهب إلى هناك من أجل هذا.",
+"at": 72.568,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "It was a fort, in what is now Pakistan, a thousand years ago.",
+"sub": "كانت قلعة، في باكستان اليوم، قبل ألف عام.",
+"at": 76.396,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "He wrote: I happened to be staying there.",
+"sub": "كتب: ولمّا اتّفق لي المقام بها،",
+"at": 82.398,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "I looked out from the mountain, and thought:",
+"sub": "وأشرفتُ من الجبل المطلّ عليها،",
+"at": 86.227,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "let me try it here.",
+"sub": "بدا لي أن أمتحن هذا الطريق.",
+"at": 90.055,
+"secs": 2.524
+}
+]
+}

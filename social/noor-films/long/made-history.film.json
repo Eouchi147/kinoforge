@@ -1,0 +1,384 @@
+{
+"film": "made-history",
+"fps": 24,
+"frames": 2206,
+"fade": 10,
+"shots": [
+{
+"line": "A king climbs into",
+"set": "made:450",
+"scene": "made",
+"shot": 450,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 107
+},
+{
+"line": "They lower him to",
+"set": "made:451",
+"scene": "made",
+"shot": 451,
+"at": 4.26304347826087,
+"pos": 1290,
+"first": 97,
+"frames": 113
+},
+{
+"line": "And down there, he",
+"set": "made:452",
+"scene": "made",
+"shot": 452,
+"at": 8.52608695652174,
+"pos": 1290,
+"first": 200,
+"frames": 120
+},
+{
+"line": "It was in a",
+"set": "made:453",
+"scene": "made",
+"shot": 453,
+"at": 13.10913043478261,
+"pos": 1290,
+"first": 310,
+"frames": 91
+},
+{
+"line": "Then one man read",
+"set": "made:454",
+"scene": "made",
+"shot": 454,
+"at": 16.502608695652174,
+"pos": 1290,
+"first": 391,
+"frames": 133
+},
+{
+"line": "In a closed box,",
+"set": "made:455",
+"scene": "made",
+"shot": 455,
+"at": 21.635217391304348,
+"pos": 1290,
+"first": 514,
+"frames": 133
+},
+{
+"line": "So it never happened.",
+"set": "made:456",
+"scene": "made",
+"shot": 456,
+"at": 26.76782608695652,
+"pos": 1290,
+"first": 637,
+"frames": 68
+},
+{
+"line": "The great plague had",
+"set": "made:457",
+"scene": "made",
+"shot": 457,
+"at": 29.17695652173913,
+"pos": 1290,
+"first": 695,
+"frames": 123
+},
+{
+"line": "He had worked for",
+"set": "made:458",
+"scene": "made",
+"shot": 458,
+"at": 33.874782608695654,
+"pos": 1290,
+"first": 808,
+"frames": 112
+},
+{
+"line": "Now he sat in",
+"set": "made:459",
+"scene": "made",
+"shot": 459,
+"at": 38.13782608695652,
+"pos": 1290,
+"first": 910,
+"frames": 144
+},
+{
+"line": "and wrote a book",
+"set": "made:460",
+"scene": "made",
+"shot": 460,
+"at": 43.705217391304345,
+"pos": 1290,
+"first": 1044,
+"frames": 91
+},
+{
+"line": "One of its questions:",
+"set": "made:461",
+"scene": "made",
+"shot": 461,
+"at": 47.09869565217391,
+"pos": 1290,
+"first": 1125,
+"frames": 120
+},
+{
+"line": "Most of the time,",
+"set": "made:462",
+"scene": "made",
+"shot": 462,
+"at": 51.68173913043478,
+"pos": 1290,
+"first": 1235,
+"frames": 123
+},
+{
+"line": "The first one builds.",
+"set": "made:463",
+"scene": "made",
+"shot": 463,
+"at": 56.3795652173913,
+"pos": 1290,
+"first": 1348,
+"frames": 112
+},
+{
+"line": "The second learned it",
+"set": "made:464",
+"scene": "made",
+"shot": 464,
+"at": 60.64260869565217,
+"pos": 1290,
+"first": 1450,
+"frames": 92
+},
+{
+"line": "The third only copies.",
+"set": "made:465",
+"scene": "made",
+"shot": 465,
+"at": 64.03608695652174,
+"pos": 1290,
+"first": 1532,
+"frames": 60
+},
+{
+"line": "The fourth thinks it",
+"set": "made:466",
+"scene": "made",
+"shot": 466,
+"at": 66.12521739130435,
+"pos": 1290,
+"first": 1582,
+"frames": 99
+},
+{
+"line": "He looks down on",
+"set": "made:467",
+"scene": "made",
+"shot": 467,
+"at": 69.83869565217391,
+"pos": 1290,
+"first": 1671,
+"frames": 123
+},
+{
+"line": "So they turn to",
+"set": "made:468",
+"scene": "made",
+"shot": 468,
+"at": 74.53652173913044,
+"pos": 1290,
+"first": 1784,
+"frames": 141
+},
+{
+"line": "And not only with",
+"set": "made:469",
+"scene": "made",
+"shot": 469,
+"at": 79.9891304347826,
+"pos": 1290,
+"first": 1915,
+"frames": 91
+},
+{
+"line": "It happens in ordinary",
+"set": "made:470",
+"scene": "made",
+"shot": 470,
+"at": 83.38260869565217,
+"pos": 1290,
+"first": 1996,
+"frames": 81
+},
+{
+"line": "Which one of the",
+"set": "made:471",
+"scene": "made",
+"shot": 471,
+"at": 86.34130434782608,
+"pos": 1290,
+"first": 2067,
+"frames": 139
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "A king climbs into a box made of glass.",
+"sub": "ملك يدخل صندوقًا من زجاج.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "They lower him to the bottom of the sea.",
+"sub": "فينزلونه إلى قاع البحر.",
+"at": 4.263,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And down there, he draws the monsters he sees.",
+"sub": "وهناك يرسم الوحوش التي يراها.",
+"at": 8.526,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "It was in a famous history book.",
+"sub": "كانت القصة في كتاب تاريخ مشهور.",
+"at": 13.109,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Then one man read it, and asked: how did he breathe?",
+"sub": "ثم قرأها رجل وسأل: وكيف كان يتنفّس؟",
+"at": 16.503,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "In a closed box, the air turns hot, and you die.",
+"sub": "في الصندوق المغلق يسخن الهواء، فتهلك.",
+"at": 21.635,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "So it never happened.",
+"sub": "إذن لم يحدث هذا قطّ.",
+"at": 26.768,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The great plague had taken his father and his mother.",
+"sub": "كان الطاعون الجارف قد أخذ أباه وأمّه.",
+"at": 29.177,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He had worked for kings, and seen them fall.",
+"sub": "وخدم الملوك، ورآهم يسقطون.",
+"at": 33.875,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Now he sat in a lonely castle, in what is now Algeria,",
+"sub": "ثم أقام في قلعة بعيدة، في الجزائر اليوم،",
+"at": 38.138,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "and wrote a book in five months.",
+"sub": "وكتب كتابًا في خمسة أشهر.",
+"at": 43.705,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "One of its questions: why do great families fall?",
+"sub": "ومن أسئلته: لماذا تسقط البيوت العظيمة؟",
+"at": 47.099,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Most of the time, he said, it takes four people.",
+"sub": "قال: في الغالب يكفي أربعة.",
+"at": 51.682,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The first one builds. He knows what it cost.",
+"sub": "الأول يبني، ويعرف ما عاناه في البناء.",
+"at": 56.38,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The second learned it from his father.",
+"sub": "والثاني سمعه من أبيه.",
+"at": 60.643,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The third only copies.",
+"sub": "والثالث يقلّد فقط.",
+"at": 64.036,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The fourth thinks it was always there.",
+"sub": "والرابع يتوهّم أن المجد كان له منذ البداية.",
+"at": 66.125,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He looks down on the people who hold him up.",
+"sub": "فيحتقر من يحملونه.",
+"at": 69.839,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "So they turn to somebody else. And the wall comes down.",
+"sub": "فيميلون إلى غيره، وينهدم البناء.",
+"at": 74.537,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And not only with kings, he wrote.",
+"sub": "وليس هذا في الملوك وحدهم، كما كتب،",
+"at": 79.989,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It happens in ordinary houses too.",
+"sub": "بل في سائر البيوت أيضًا.",
+"at": 83.383,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Which one of the four are you?",
+"sub": "فأيّ الأربعة أنت؟",
+"at": 86.341,
+"secs": 3.393
+}
+]
+}

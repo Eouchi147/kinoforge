@@ -1,0 +1,435 @@
+{
+"film": "made-dome",
+"fps": 24,
+"frames": 2281,
+"fade": 10,
+"shots": [
+{
+"line": "There are clay",
+"set": "made:360",
+"scene": "made",
+"shot": 360,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 97
+},
+{
+"line": "Dozens of them.",
+"set": "made:361",
+"scene": "made",
+"shot": 361,
+"at": 3.8282608695652174,
+"pos": 1290,
+"first": 87,
+"frames": 57
+},
+{
+"line": "This is a mosque",
+"set": "made:362",
+"scene": "made",
+"shot": 362,
+"at": 5.802608695652174,
+"pos": 1290,
+"first": 134,
+"frames": 81
+},
+{
+"line": "almost five hundred",
+"set": "made:363",
+"scene": "made",
+"shot": 363,
+"at": 8.761304347826087,
+"pos": 1290,
+"first": 205,
+"frames": 71
+},
+{
+"line": "It is huge,",
+"set": "made:364",
+"scene": "made",
+"shot": 364,
+"at": 11.285217391304348,
+"pos": 1290,
+"first": 266,
+"frames": 109
+},
+{
+"line": "Say one word",
+"set": "made:365",
+"scene": "made",
+"shot": 365,
+"at": 15.433478260869567,
+"pos": 1290,
+"first": 365,
+"frames": 134
+},
+{
+"line": "And it comes back",
+"set": "made:366",
+"scene": "made",
+"shot": 366,
+"at": 20.56608695652174,
+"pos": 1290,
+"first": 489,
+"frames": 133
+},
+{
+"line": "Soon nobody",
+"set": "made:367",
+"scene": "made",
+"shot": 367,
+"at": 25.698695652173914,
+"pos": 1290,
+"first": 612,
+"frames": 68
+},
+{
+"line": "People tell a",
+"set": "made:368",
+"scene": "made",
+"shot": 368,
+"at": 28.10782608695652,
+"pos": 1290,
+"first": 670,
+"frames": 91
+},
+{
+"line": "The sultan found",
+"set": "made:369",
+"scene": "made",
+"shot": 369,
+"at": 31.501304347826085,
+"pos": 1290,
+"first": 751,
+"frames": 112
+},
+{
+"line": "with a water pipe,",
+"set": "made:370",
+"scene": "made",
+"shot": 370,
+"at": 35.764347826086954,
+"pos": 1290,
+"first": 853,
+"frames": 102
+},
+{
+"line": "But the architect",
+"set": "made:371",
+"scene": "made",
+"shot": 371,
+"at": 39.592608695652174,
+"pos": 1290,
+"first": 945,
+"frames": 92
+},
+{
+"line": "to hear how the",
+"set": "made:372",
+"scene": "made",
+"shot": 372,
+"at": 42.98608695652174,
+"pos": 1290,
+"first": 1027,
+"frames": 120
+},
+{
+"line": "It is a lovely",
+"set": "made:373",
+"scene": "made",
+"shot": 373,
+"at": 47.56913043478261,
+"pos": 1290,
+"first": 1137,
+"frames": 122
+},
+{
+"line": "Tobacco came to",
+"set": "made:374",
+"scene": "made",
+"shot": 374,
+"at": 52.26695652173913,
+"pos": 1290,
+"first": 1249,
+"frames": 113
+},
+{
+"line": "By then the",
+"set": "made:375",
+"scene": "made",
+"shot": 375,
+"at": 56.53,
+"pos": 1290,
+"first": 1352,
+"frames": 88
+},
+{
+"line": "But the jars are",
+"set": "made:376",
+"scene": "made",
+"shot": 376,
+"at": 59.80869565217392,
+"pos": 1290,
+"first": 1430,
+"frames": 102
+},
+{
+"line": "when they repaired",
+"set": "made:377",
+"scene": "made",
+"shot": 377,
+"at": 63.63695652173914,
+"pos": 1290,
+"first": 1522,
+"frames": 71
+},
+{
+"line": "The idea is old.",
+"set": "made:378",
+"scene": "made",
+"shot": 378,
+"at": 66.1608695652174,
+"pos": 1290,
+"first": 1583,
+"frames": 143
+},
+{
+"line": "A small hole",
+"set": "made:379",
+"scene": "made",
+"shot": 379,
+"at": 71.72826086956522,
+"pos": 1290,
+"first": 1716,
+"frames": 155
+},
+{
+"line": "and stays there.",
+"set": "made:380",
+"scene": "made",
+"shot": 380,
+"at": 77.7304347826087,
+"pos": 1290,
+"first": 1861,
+"frames": 49
+},
+{
+"line": "How much?",
+"set": "made:381",
+"scene": "made",
+"shot": 381,
+"at": 79.38478260869566,
+"pos": 1290,
+"first": 1900,
+"frames": 89
+},
+{
+"line": "So the water pipe",
+"set": "made:382",
+"scene": "made",
+"shot": 382,
+"at": 82.66347826086957,
+"pos": 1290,
+"first": 1979,
+"frames": 102
+},
+{
+"line": "But somebody,",
+"set": "made:383",
+"scene": "made",
+"shot": 383,
+"at": 86.49173913043478,
+"pos": 1290,
+"first": 2071,
+"frames": 91
+},
+{
+"line": "really did think",
+"set": "made:384",
+"scene": "made",
+"shot": 384,
+"at": 89.88521739130435,
+"pos": 1290,
+"first": 2152,
+"frames": 129
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "There are clay jars hidden in this dome.",
+"sub": "في هذه القبّة جرار فخّارية مخبّأة.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Dozens of them.",
+"sub": "عشرات الجرار.",
+"at": 3.828,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "This is a mosque in Istanbul,",
+"sub": "هذا جامع في إسطنبول،",
+"at": 5.803,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "almost five hundred years old.",
+"sub": "عمره نحو خمسمئة عام.",
+"at": 8.761,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "It is huge, and that is a problem.",
+"sub": "وهو ضخم، وهذه مشكلة.",
+"at": 11.285,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Say one word under a big dome, and it comes back.",
+"sub": "قل كلمة تحت قبّة كبيرة، فترجع إليك.",
+"at": 15.433,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And it comes back again, on top of your next word.",
+"sub": "وترجع مرة أخرى فوق كلمتك التالية.",
+"at": 20.566,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Soon nobody understands anything.",
+"sub": "وبعد قليل لا يفهم أحد شيئًا.",
+"at": 25.699,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "People tell a story about the architect.",
+"sub": "يحكي الناس قصة عن المعماري.",
+"at": 28.108,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The sultan found him sitting under the new dome",
+"sub": "وجده السلطان جالسًا تحت القبّة الجديدة",
+"at": 31.501,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "with a water pipe, and he was furious.",
+"sub": "ومعه نارجيلة، فغضب.",
+"at": 35.764,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But the architect was only blowing bubbles,",
+"sub": "لكن المعماري كان ينفخ في الماء فقط،",
+"at": 39.593,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "to hear how the sound moved around the room.",
+"sub": "ليسمع كيف يسري الصوت في المكان.",
+"at": 42.986,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "It is a lovely story. It is probably not true.",
+"sub": "قصة جميلة، لكنها على الأرجح غير صحيحة.",
+"at": 47.569,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Tobacco came to the city around the year 1600.",
+"sub": "فالتبغ وصل إلى المدينة نحو عام 1600،",
+"at": 52.267,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "By then the architect was dead.",
+"sub": "وكان المعماري قد مات.",
+"at": 56.53,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But the jars are real. Workers found them",
+"sub": "لكن الجرار حقيقية، وجدها العمّال",
+"at": 59.809,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "when they repaired the dome.",
+"sub": "حين رمّموا القبّة.",
+"at": 63.637,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The idea is old. A Roman book speaks of jars in theatres.",
+"sub": "والفكرة قديمة، ففي كتاب روماني ذكرُ جرار في المسارح.",
+"at": 66.161,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "A small hole faces the people. A little of the echo goes in,",
+"sub": "ثقب صغير يواجه الناس، يدخل منه شيء من الصدى،",
+"at": 71.728,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "and stays there.",
+"sub": "ويبقى هناك.",
+"at": 77.73,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "How much? Engineers are still measuring.",
+"sub": "كم؟ ما زال المهندسون يقيسون.",
+"at": 79.385,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So the water pipe is a fairy tale.",
+"sub": "فقصة النارجيلة إذن حكاية.",
+"at": 82.663,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But somebody, almost five hundred years ago,",
+"sub": "لكن أحدهم، قبل نحو خمسمئة عام،",
+"at": 86.492,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "really did think about your ears.",
+"sub": "فكّر حقًّا في أذنيك.",
+"at": 89.885,
+"secs": 2.959
+}
+]
+}
