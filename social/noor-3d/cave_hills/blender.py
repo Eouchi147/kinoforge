@@ -13,8 +13,9 @@ def _g(x, y):
 def ground(x, y): return float(_g(x, y))
 class Grass:
     """thin dry grass in tufts, moving in the wind"""
-    def __init__(s, bpy, cast, n, where, seed=1):
-        g = np.random.default_rng(seed); s.M = []
+    def __init__(s, bpy, cast, n, where, seed=1, ground=None):
+        ground = ground or globals()['ground']
+        g = np.random.default_rng(seed); s.M = []; s.O = []
         for j, (c0, c1) in enumerate((((.42, .33, .15), (.62, .50, .26)), ((.26, .27, .10), (.52, .45, .21)), ((.50, .38, .18), (.70, .56, .30)), ((.20, .23, .085), (.44, .42, .18)), ((.44, .34, .16), (.60, .50, .27)))):
             x = cast.Net('grass%d' % j, .7); u = x.n('TexCoord'); z = x.n('SeparateXYZ'); x.l(u.outputs['UV'], z.inputs[0]); c = x.ramp(z.outputs[1], [(0, c0), (1, c1)]); x.l(c, x.p.inputs['Base Color']); t = x.n('BsdfTranslucent'); x.l(c, t.inputs[0]); m = x.n('MixShader'); m.inputs[0].default_value = .45; x.l(x.p.outputs[0], m.inputs[1]); x.l(t.outputs[0], m.inputs[2]); x.l(m.outputs[0], x.t.nodes['Material Output'].inputs[0])
             V, F, U = [], [], []
@@ -24,7 +25,7 @@ class Grass:
                 F += [(k + 2 * i, k + 2 * i + 1, k + 2 * i + 3, k + 2 * i + 2) for i in range(4)]
             me = bpy.data.meshes.new('tuft'); me.from_pydata([tuple(v) for v in V], [], F); uv = me.uv_layers.new(name='uv'); uv.data.foreach_set('uv', np.array([U[i] for f in F for i in f], np.float32).reshape(-1)); me.materials.append(x.m); s.M.append((me, np.array(V, np.float32), j))
         for i in range(n):
-            x_, y_ = where(g, i); o = bpy.data.objects.new('tuft', s.M[i % 5][0]); bpy.context.scene.collection.objects.link(o); k = g.uniform(.6, 1.5); o.location = (x_, y_, ground(x_, y_) - .01); o.scale = (k, k, k * g.uniform(.8, 1.2)); o.rotation_euler.z = 0; o['x'] = 1
+            x_, y_ = where(g, i); o = bpy.data.objects.new('tuft', s.M[i % 5][0]); bpy.context.scene.collection.objects.link(o); k = g.uniform(.6, 1.5); o.location = (x_, y_, ground(x_, y_) - .01); o.scale = (k, k, k * g.uniform(.8, 1.2)); o.rotation_euler.z = 0; s.O.append(o)
     def __call__(s, t, cam=None):
         for me, v, j in s.M: k = (v[:, 2] / .3) ** 1.6; q = v.copy(); w = .035 + .045 * math.sin(t * 2.3 + j * 1.3) + .020 * math.sin(t * 5.9 + j * 2.1); q[:, 0] += k * w; q[:, 1] += k * .5 * w; q[:, 2] -= k * abs(w) * .3; me.vertices.foreach_set('co', q.reshape(-1)); me.update()
 WOOL = [(1.05, 1.0, .94), (.92, .86, .78), (1.18, 1.14, 1.08), (.80, .72, .62), (.30, .24, .20), (1.1, 1.05, .98), (.98, .92, .85)]

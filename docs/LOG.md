@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, The Cave: mountain, cave, caravans, road and sand sent again: the first five runs missed the grass file they import, stopped before they drew anything; free
 - Noor, The Cave: Makkah by night, at dawn, its dark street and the door left ajar sent to the free machines; free
 - Noor, The Cave: the footprints in the sand and the wind that covers them sent to the free machines; free
 - Noor, The Cave: the caravans and the small camp on the road sent to the free machines; free
