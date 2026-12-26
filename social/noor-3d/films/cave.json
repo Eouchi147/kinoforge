@@ -595,15 +595,20 @@
 "frames": 49
 },
 {
-"shot": "now:mountain",
+"shot": "today:mountain",
 "chapter": 7,
 "first": 11793,
 "frames": 93
 },
 {
-"shot": "now:cave",
+"shot": "today:cave",
 "first": 11886,
-"frames": 192
+"frames": 63
+},
+{
+"shot": "today:cave2",
+"first": 11949,
+"frames": 129
 },
 {
 "shot": "now:child",
@@ -631,14 +636,29 @@
 "frames": 469
 },
 {
-"shot": "now:mountain2",
+"shot": "today:dawn",
 "first": 12956,
-"frames": 202
+"frames": 92
+},
+{
+"shot": "today:people",
+"first": 13048,
+"frames": 110
+},
+{
+"shot": "now:honest",
+"first": 13158,
+"frames": 63
+},
+{
+"shot": "now:kind",
+"first": 13221,
+"frames": 99
 },
 {
 "shot": "now:quiet",
-"first": 13158,
-"frames": 254
+"first": 13320,
+"frames": 92
 },
 {
 "shot": "page:page",

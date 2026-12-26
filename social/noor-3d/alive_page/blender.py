@@ -53,4 +53,4 @@ def frame(bpy, ctx, S, i, t):
     c = S['cam'].data; c.dof.use_dof = True
     if n == 'page': C0, ax, ay, nr = S['pg']; at = lambda x, y, z: tuple(C0 + ax * x + ay * y + nr * z); loc, to, c.lens, c.dof.aperture_fstop = mix(at(.085, -.115, .125), at(.045, -.110, .120)), mix(at(.034, -.006, 0), at(-.008, -.004, 0)), 58, 4.5; c.dof.focus_distance = math.dist(loc, to)
     else: loc, to, c.lens, c.dof.aperture_fstop = mix((.10, -.94, .56), (.06, -1.10, .60)), mix((.04, .1, .185), (.04, .1, .205)), 27, 2.0; c.dof.focus_distance = math.dist(loc, (0, 0, .2))
-    K.look(S['cam'], loc, to); S['steam'](t, S['cam'].location) if callable(S['steam']) else None
+    K.look(S['cam'], loc, to); S['steam'].draw(t + 9, 1., cam=tuple(S['cam'].location))

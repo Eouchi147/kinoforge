@@ -155,13 +155,19 @@
   "leave": 6.125,
   "empty": 2.2917
  },
- "now": {
+ "today": {
   "mountain": 4.125,
-  "cave": 8.25,
+  "cave": 2.875,
+  "cave2": 5.625,
+  "dawn": 4.0833,
+  "people": 4.8333
+ },
+ "now": {
   "child": 4.9583,
   "mother": 3.4583,
-  "mountain2": 8.6667,
-  "quiet": 10.8333
+  "honest": 2.875,
+  "kind": 4.375,
+  "quiet": 4.0833
  },
  "court": {
   "rows": 6.25,

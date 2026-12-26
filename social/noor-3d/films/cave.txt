@@ -131,15 +131,15 @@ chapter: Seven people | سبعة
 253 254 : hill:leave
 255 : hill:empty
 chapter: What came out of the cave | ما خرج من الغار
-264 : now:mountain
-265 266 : now:cave
+264 : today:mountain
+265 266 : today:cave | today:cave2
 267 268 : +
 269 270 : now:child
 271 : now:mother
 272 273 : court:rows
 274 : street:night
 verse 275 : court:high
-276 277 278 : now:mountain2
-279 280 281 282 : now:quiet
+276 277 278 : today:dawn | today:people
+279 280 281 282 : now:honest | now:kind | now:quiet
 283 284 : page:page
 285 286 : page:lampon
