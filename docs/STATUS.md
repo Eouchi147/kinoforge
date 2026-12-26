@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- The Cave: film joined, 975 s; six pictures filmed again (run of noor-long), then the finished sound goes under it.
 - Verse reels: all 473 listed in release noor-verses (verses.json).
 - Noor films: Real Life, all 22 new films built and checked (noor-3d/ways/real_*.py), waiting for the free voices; then noor-long go.json, job short.
 - **Noor verse reels (25 Dec, 23:15 UTC):** 472 of 473 in the new look are listed online; 40:55 follows.

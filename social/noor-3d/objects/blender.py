@@ -60,21 +60,29 @@ def build(bpy, ctx):
     dates = K.mat('date', '#4a2413', .3, bump=(40, .5, .003), Coat_Weight=.4); dm = K.lathe('date', [(0, -.019), (.006, -.017), (.0098, -.006), (.0098, .006), (.006, .017), (0, .019)], dates, 14, loc=(0, 0, -5)).data
     if bk: o = g('spill', K.add('sbk', bk, loc=(-.30, -1.0, .19), rot=(0, 1.75, .35))); o.scale = (1.15,) * 3
     for i in range(170): d = rng.exponential(.23); a = rng.normal(0, .55); g('spill', K.add('dt', dm, loc=(-.08 + d * math.cos(a), -1.0 + d * math.sin(a), .010 + (rng.uniform(0, .035) if d < .14 else 0)), rot=(math.pi / 2, 0, rng.uniform(0, 6))))
-    # the scribe: old leaves with lines of ink too worn to read, a reed pen, an ink pot, a lamp
+    # the scribe, who can no longer see: one closed book in worn leather with its strap, tied rolls, loose leaves lying on their written side, a reed pen, an ink pot
     st = K.box('stop', (1.7, .9, .05), dark, .012, loc=(0, .1, .765)); g('scribe', st, *[K.box('lg', (.08, .08, .74), dark, .01, loc=(x, .1 + y, .37)) for x in (-.75, .75) for y in (-.36, .36)]); g('table2', K.box('t2', (1.4, .8, .05), wood, .012, loc=(0, .1, .765)))
-    def ink(seed, lines=15):  # strokes only: it looks written, no letter can be read
-        import cv2; r = np.random.default_rng(seed); w, h = 700, 960; a = np.full((h, w, 3), (149, 197, 220), np.uint8)
-        for j in range(lines):
-            y = 90 + j * (h - 180) / lines; x = 80 + (r.random() < .2) * 60
-            while x < w - 90:
-                L = int(r.uniform(18, 70)); p = np.array([(x + t * L, y + 7 * math.sin(t * 9 + r.uniform(0, 6)) + r.normal(0, 2)) for t in np.linspace(0, 1, 9)], np.int32); cv2.polylines(a, [p], False, (42, 58, 84), int(r.integers(2, 5)), cv2.LINE_AA); x += L + r.uniform(8, 18)
-        n = noise(*np.meshgrid(np.arange(w) / 90, np.arange(h) / 90), seed, 6); a = cv2.GaussianBlur(a, (3, 3), 0) * (.62 + .55 * n)[..., None]; return np.clip(a[..., ::-1], 0, 255).astype(np.uint8)
+    def ink(seed, lines=15):  # the back of a leaf: ruled lines, a row of stitch holes, folds, stains, brown edges; nothing written
+        import cv2; r = np.random.default_rng(seed); w, h = 700, 960; a = np.full((h, w, 3), (150, 198, 221), np.float32); ln = np.zeros((h, w), np.uint8)
+        for j in range(lines): y = int(90 + j * (h - 180) / lines); cv2.line(ln, (84, y), (w - 60, y + int(r.integers(-2, 3))), int(r.integers(60, 120)), 2, cv2.LINE_AA)
+        [cv2.line(ln, (x, 60), (x + 2, h - 60), 90, 2, cv2.LINE_AA) for x in (84, w - 60)]; a *= (1 - .22 * cv2.GaussianBlur(ln, (3, 3), 0) / 255)[..., None]
+        ho = np.zeros((h, w), np.uint8); [cv2.circle(ho, (30, int(y)), 6, 255, -1, cv2.LINE_AA) for y in np.linspace(120, h - 120, 7)]; a *= (1 - .8 * cv2.GaussianBlur(ho, (5, 5), 0) / 255)[..., None]
+        X, Y = np.meshgrid(np.arange(w), np.arange(h)); ed = np.minimum(np.minimum(X, w - X), np.minimum(Y, h - Y)) + 26 * noise(X / 60, Y / 60, seed + 3, 4) - 13; a *= (1 - np.array([.62, .46, .30]) * np.exp(-np.clip(ed, 0, None) / 16)[..., None])
+        for _ in range(4): cx, cy, q = r.uniform(80, w - 80), r.uniform(80, h - 80), r.uniform(30, 110); d = np.hypot(X - cx, (Y - cy) * r.uniform(.8, 1.2)) + 20 * noise(X / 40, Y / 40, seed + 9, 3); a *= (1 - np.array([.30, .20, .12]) * (.35 * (d < q) + .5 * np.exp(-((d - q) / 5) ** 2))[..., None])
+        fy = h * r.uniform(.42, .58) + 5 * noise(X / 50, Y / 900, seed + 5, 3); a *= (1 - .28 * np.exp(-((Y - fy) / 3) ** 2) + .10 * np.exp(-((Y - fy - 8) / 5) ** 2))[..., None]
+        n = noise(X / 90, Y / 90, seed, 6); f = noise(X / 5, Y / 5, seed + 1, 2); a *= (.66 + .46 * n + .08 * f)[..., None]; return np.clip(a[..., ::-1], 0, 255).astype(np.uint8)
     def leaf(k, x, y, z, a, seed, w=.21, h=.29, curl=.03):
         xx, yy = np.meshgrid(np.linspace(-w / 2, w / 2, 50), np.linspace(-h / 2, h / 2, 60)); zz = curl * (np.abs(xx) / (w / 2)) ** 3 + .006 * noise(xx * 18, yy * 18, seed, 3); im = K.image(ink(seed), 'ink%d' % seed)
         def f(n, l, p): c = n.new('ShaderNodeTexCoord'); m = n.new('ShaderNodeMapping'); m.inputs['Scale'].default_value = (1 / w, 1 / h, 1); m.inputs['Location'].default_value = (.5, .5, 0); l.new(c.outputs['Object'], m.inputs[0]); t = n.new('ShaderNodeTexImage'); t.image = im; l.new(m.outputs[0], t.inputs[0]); l.new(t.outputs[0], p.inputs['Base Color'])
         o = K.grid('leaf', xx, yy, zz, K.mat('lf%d' % seed, '#dcc595', .85, tex=f), loc=(x, y, z), rot=(0, 0, a)); q = o.modifiers.new('t', 'SOLIDIFY'); q.thickness = .0012; g(k, o)
-    for i, (x, y, a) in enumerate(((-.02, .04, .05), (-.36, .16, .35), (.36, .20, -.25), (-.30, .02, -.1), (.10, .30, .1))): leaf('scribe', x, y, .793 + .003 * i if i else .806, a, 20 + i)
-    for i in range(6): g('scribe', K.lathe('sc', [(0, -.15), (.021, -.15), (.021, .15), (0, .15)], parch, 40, loc=(-.62 + .045 * (i % 3) + .02 * (i // 3), .34, .812 + .037 * (i // 3)), rot=(math.pi / 2, 0, .06)))
+    for i, (x, y, a) in enumerate(((.05, .10, -.22), (-.36, .16, .35), (.36, .20, -.25), (-.30, .02, -.1), (.10, .30, .1))): leaf('scribe', x, y, .793 + .003 * i, a, 20 + i)
+    ct = K.mat('cordt', '#6b4a2a', .8); sp_ = K.mat('spir', '#8a6a42', .9)
+    for i in range(6):
+        e = K.empty('se', (-.62 + .045 * (i % 3) + .02 * (i // 3), .34, .812 + .037 * (i // 3)), None); e.rotation_euler = (math.pi / 2, 0, .06); g('scribe', K.lathe('sc', [(0, -.144), (.006, -.144), (.007, -.15), (.021, -.15), (.0215, -.10), (.021, .15), (.007, .15), (.006, .144), (0, .144)], parch, 40, par=e), *[K.lathe('sr', [(.0214, z - .0018), (.0236, z), (.0214, z + .0018)], ct, 40, par=e) for z in (-.022, -.016, .010)], *[K.lathe('ss', [(q, z), (q + .0012, z)], sp_, 40, par=e) for z in (-.1504, .1504) for q in (.010, .0135, .017)])
+    bk_ = K.empty('codex', (-.03, .035, .7905)); bk_.rotation_euler = (0, 0, .09); hide = tile(K, 'hide', 'brown_leather', .22, '#a8693c', .58, .32, sat=.9); dk = K.mat('tool', '#2a170c', .7); pgs = [K.mat('cpg%d' % i, c, .95) for i, c in enumerate(('#d6bf93', '#c4a877', '#b3956a'))]; rp = np.random.default_rng(8)
+    g('scribe', *[K.box('cp', (.186 + rp.uniform(-.002, .0015), .252 + rp.uniform(-.0025, .002), .00145), pgs[int(rp.integers(3))], 0, loc=(.004, rp.uniform(-.0008, .0008), .0107 + .00166 * i), par=bk_) for i in range(26)], *[K.box('cc', (.202, .270, .007), hide, .0032, loc=(.002, 0, z), par=bk_) for z in (.0065, .0565)], K.box('cs', (.012, .270, .050), hide, .0055, loc=(-.098, 0, .0315), par=bk_), *[K.box('rb', (.007, .012, .050), hide, .003, loc=(-.104, y, .0315), par=bk_) for y in (-.09, -.03, .03, .09)])
+    g('scribe', *[K.box('fr', (w_, h_, .0009), dk, 0, loc=(.002 + x_, y_, .0601), par=bk_) for a_, b_ in ((.080, .114), (.074, .108)) for w_, h_, x_, y_ in ((2 * a_, .0013, 0, b_), (2 * a_, .0013, 0, -b_), (.0013, 2 * b_, a_, 0), (.0013, 2 * b_, -a_, 0))])
+    st_ = K.mat('strap', '#3d2415', .6, bump=(200, .5, .001)); g('scribe', K.box('s1', (.112, .016, .0026), st_, .001, loc=(.048, .012, .0618), par=bk_), K.box('s2', (.0026, .016, .060), st_, .001, loc=(.1048, .012, .0335), par=bk_), K.lathe('pg_', [(0, 0), (.0062, 0), (.0062, .002), (.0036, .004), (.0036, .008), (.0062, .010), (.005, .013), (0, .014)], K.mat('peg', '#a5803f', .35, 1), 32, loc=(-.002, .012, .0628), par=bk_))
     pen = lambda k, p, r: g(k, K.lathe('pen', [(0, 0), (.0012, 0), (.0038, .022), (.0044, .03), (.004, .19), (0, .19)], K.mat('reed', '#b8925a', .6), 16, loc=p, rot=r)); g('scribe', K.lathe('inkpot', [(0, 0), (.028, 0), (.034, .012), (.03, .032), (.018, .04), (.02, .046), (.014, .046), (.012, .036), (0, .03)], pot, 48, loc=(.24, .02, .79))); pen('reedpen', (.17, -.12, .796), (math.pi / 2 - .02, 0, -.5))
     # small oil lamps; each can be lit
     LP = []; spots = [(0, 0), (.34, .10), (-.30, .16), (.66, .04), (1.0, .22), (.12, .46), (-.62, .10)]; r2 = np.random.default_rng(3)

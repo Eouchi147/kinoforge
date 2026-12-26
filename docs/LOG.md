@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 25 Dec 2026
+- Noor, The Cave: the whole film looked at, picture by picture. Six pictures go again (41, 43, 44, 78, 79, 81): the old man's table had made-up scribbles on its leaves, now a closed book, tied rolls and blank backs; the door and the sandals get a lamp you can see.
 - Noor: verse 40:55 filmed again; the list now holds all 473 verse reels.
 - Noor: Real Life, 22 new films built. Eight files of places (noor-3d/ways/real_*.py, 160 pictures, nobody shown), picture plans for every line (noor-films/long/real-*.shots), sources and name labels, four verses with Ali al-Hudhaify, a helpline card in four films. Every picture and every line over it looked at. Free; they wait for the voice.
 - Noor, verse reels: all 473 are drawn in the new look; 472 measured in the release (1080x1920, sound as long as the picture) and listed for the website, 24 of the new ones looked at; one (40:55) is drawn again because its part ran out of time. Voices: the list for the night of 26 Dec is ready (930 lines: Kalima 32, Show Me How 10, One Line 22, Thread 2, Myth or Truth 33, Tonight's Juz 29, The Names 32 with the Arabic voice saying each Name once, first Story films); night.py puts the series whose pictures are drawn first. Myth 'tired': the claim now says 'they say'. Cost 0.
