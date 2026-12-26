@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films, new look: the two sample scenes cut and sent to Sam (alive_cut: 36.5 s, twelve pictures, map with the year 624, counters beside the camels and guards instead of over them, -15.5 LUFS). Films stay unfilmed until the answer. Cost 0.
 - Noor shorts: the farm goes on with them now that the sample scenes are drawn: 13 One Line and Little Lantern films, 22 shorts, and the corrected pictures of When time runs faster and The blue eye. noor-3d.yml: a scene can carry its own 'also'. New voices are on hold until the licence question is answered. Cost 0.
 - LICENSE carries the same line as main (Copyright (c) 2026 Noor Codex). Cost 0.
 - Noor shorts: When time runs faster and The blue eye checked picture by picture; three sets corrected (no path of light on the sea under a line about the Prophet, no cross in a window's shadow, the wall above the beads stays free for the words), to be drawn again after the sample scenes. Four more Kalima films finished with sound, covers and post texts (sakina, sawm, shukr, sura). Cost 0.

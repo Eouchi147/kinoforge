@@ -11,7 +11,7 @@ LINES = [('This city is Makkah.', 'هذه المدينة هي مكة.', 0), ('If
 CUES = [(.05, 'songbird'), (5.58, 'flutter'), (m0 + .02, 'page'), (m0 + 5.0, 'air')]
 def plan():
     M = {int(os.path.basename(f)[:5]): json.load(open(f)) for f in glob.glob(W + 'map/anchors/*.json')}; G = json.load(open(W + 'guards.json')) if os.path.exists(W + 'guards.json') else {}
-    L = [(VOICE[k][3] - .08, VOICE[k][3] + VOICE[k][2] - VOICE[k][1] + .12, e, a) for e, a, k in LINES]; D = dict(title=.35, map=m0, thousand=c0 + .55, guards=c0 + 8.75, forty=c0 + 9.6); json.dump(dict(L=L, M=M, G=G, D=D, secs=END / FPS), open(W + 'plan.json', 'w'), ensure_ascii=False); print('secs', END / FPS, 'map', m0, 'caravan', c0)
+    L = [(VOICE[k][3] - .08, VOICE[k][3] + VOICE[k][2] - VOICE[k][1] + .12, e, a) for e, a, k in LINES]; D = dict(title=.35, map=m0, thousand=c0 + .55, wide=c0 + 1.633, guards=c0 + 8.75, forty=c0 + 9.6); json.dump(dict(L=L, M=M, G=G, D=D, secs=END / FPS), open(W + 'plan.json', 'w'), ensure_ascii=False); print('secs', END / FPS, 'map', m0, 'caravan', c0)
 def words(*t): subprocess.run(['node', H + '/words.mjs', W + 'plan.json', W + 'words', *t], check=True)
 _v = None
 def grade(x, warm=0.):
