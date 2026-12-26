@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- 17:00 LICENSE: the copyright line reads Noor Codex here too, as on main.
 - 03:45 NOOR reels: the 1,326 older reels (3.6 GB) are copied from the noor repository's releases to releases reels-word, reels-verse, reels-name, reels-light, reels-know, reels-dua and reels-day here, because noorcodex.com will play them from this public place (social/noor-reels, workflow noor-reels; every file checked by sha256). Do not remove those releases. Free runner, about 3 hours.
 
 ## 8 Dec 2026
