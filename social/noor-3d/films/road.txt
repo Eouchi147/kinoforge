@@ -23,7 +23,7 @@ chapter: Across the water | عبر البحر
 42 : +
 44 45 : idols:smoke2
 46 47 : market:chain2 | market:poor4
-48 : door:light
+48 : market:known
 50 51 : table:scales | table:gold
 52 : table:meal
 53 : night:doors
@@ -88,10 +88,10 @@ chapter: The empty bed | الفراش الخالي
 211 212 : table:coins
 213 214 : lane:guard
 215 216 : home:cover
-217 218 : city:back
+217 218 : night:back
 219 220 : +
 chapter: The third in the cave | ثالث الغار
-224 225 226 : mountain:south | mountain:night2
+224 225 226 : map:south | mountain:night2
 227 228 : cave:three
 229 : market:listen
 230 : table:belt
@@ -102,7 +102,7 @@ chapter: The third in the cave | ثالث الغار
 238 239 : mouth:feet
 240 241 242 : +
 243 244 : mouth:dark
-verse 245 first : mouth:doves
+verse 245 first : mouth:quiet
 chapter: The rider | الفارس
 248 249 250 : rider:door
 251 252 : rider:run

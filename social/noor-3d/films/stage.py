@@ -5,6 +5,11 @@ def shots(film, scene): return [dict(name=k, dur=round(v * 24) / 24) for k, v in
 def load(name, path):
     if name in sys.modules: return sys.modules[name]
     s = importlib.util.spec_from_file_location(name, os.path.join(N3, path)); m = importlib.util.module_from_spec(s); sys.modules[name] = m; s.loader.exec_module(m); return m
+class Alias:
+    """another film in the same set: its pictures answer to the names which the set knows"""
+    def __init__(s, tl, names): s.tl, s.names = tl, names
+    def at(s, t): q = dict(s.tl.at(t)); q['name'] = s.names.get(q['name'], q['name']); return q
+def alias(ctx, names): return {**ctx, 'timeline': Alias(ctx['timeline'], names)}
 def soft(u): u = min(1., max(0., u)); return u * u * (3 - 2 * u)
 def mix(a, b, k): return tuple(p + (q - p) * k for p, q in zip(a, b))
 def aim(K, cam, u, a, b, to, to2=None, lens=35, fs=0, sharp=None, sharp2=None):

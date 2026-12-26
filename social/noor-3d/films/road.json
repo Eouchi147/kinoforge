@@ -119,7 +119,7 @@
 "frames": 67
 },
 {
-"shot": "door:light",
+"shot": "market:known",
 "first": 2517,
 "frames": 68
 },
@@ -438,12 +438,12 @@
 "frames": 109
 },
 {
-"shot": "city:back",
+"shot": "night:back",
 "first": 10884,
 "frames": 296
 },
 {
-"shot": "mountain:south",
+"shot": "map:south",
 "chapter": 5,
 "first": 11180,
 "frames": 104
@@ -499,7 +499,7 @@
 "frames": 79
 },
 {
-"shot": "mouth:doves",
+"shot": "mouth:quiet",
 "first": 12381,
 "frames": 603
 },
