@@ -6,9 +6,9 @@ CITY, MARKET, MAP, CARAVAN, DIS = 84, 318, 156, 306, 10  # frames; DIS = the map
 GAP = 14  # dark frames between the two scenes
 A1 = 0; A2 = CITY; B0 = CITY + MARKET + GAP; B1 = B0 + MAP - DIS; END = B1 + CARAVAN + 8; f2 = lambda f: f / FPS
 m0, c0 = f2(B0), f2(B1)
-VOICE = [('film-cave-006__fd', a, b, t) for a, b, t in ((0, 1.78, 1.2), (1.80, 4.06, 3.75), (4.14, 7.56, 6.20), (7.64, 9.55, 10.42), (9.62, 11.96, 13.05))] + [('film-badr-006__fd', a, b, t) for a, b, t in ((0, 1.36, m0 + .35), (1.56, 4.46, m0 + 2.1), (4.60, 6.10, c0 + .75), (6.30, 9.02, c0 + 3.60), (9.10, 11.14, c0 + 9.1))]
+VOICE = [('film-cave-006__fd', a, b, t) for a, b, t in ((0, 1.78, 1.72), (1.80, 4.06, 3.75), (4.14, 7.56, 6.42), (7.64, 9.55, 10.42), (9.62, 11.96, 13.05))] + [('film-badr-006__fd', a, b, t) for a, b, t in ((0, 1.36, m0 + .35), (1.56, 4.46, m0 + 2.1), (4.60, 6.10, c0 + .75), (6.30, 9.02, c0 + 3.60), (9.10, 11.14, c0 + 9.1))]
 LINES = [('This city is Makkah.', 'هذه المدينة هي مكة.', 0), ('If you are rich here, life is good.', 'إن كنت غنيًّا هنا، فالحياة جميلة.', 1), ('There is silk from the south, and spice, and leather.', 'حرير، وتوابل، وجلود.', 2), ('If you are poor, you borrow.', 'وإن كنت فقيرًا اقترضت،', 3), ("If you can't pay, you belong to someone.", 'فإن عجزت صرت ملكًا لغيرك.', 4), ('Then news comes.', 'ثم جاء الخبر.', 5), ('The biggest caravan of the year is on its way home to Makkah.', 'أكبر قافلة في السنة عائدة إلى مكة.', 6), ('A thousand camels.', 'ألف بعير.', 7), ('Full of goods bought with money taken from them.', 'تحمل تجارة قريش، وفيها أموال من أخرجوهم.', 8), ('And there are only about forty guards.', 'وليس معها إلا نحو أربعين رجلًا.', 9)]
-CUES = [(.10, 'songbird'), (f2(A2 + 66) - .02, 'flutter'), (m0 + .02, 'page'), (m0 + 5.0, 'air')]
+CUES = [(.05, 'songbird'), (5.58, 'flutter'), (m0 + .02, 'page'), (m0 + 5.0, 'air')]
 def plan():
     M = {int(os.path.basename(f)[:5]): json.load(open(f)) for f in glob.glob(W + 'map/anchors/*.json')}; G = json.load(open(W + 'guards.json')) if os.path.exists(W + 'guards.json') else {}
     L = [(VOICE[k][3] - .08, VOICE[k][3] + VOICE[k][2] - VOICE[k][1] + .12, e, a) for e, a, k in LINES]; D = dict(title=.35, map=m0, thousand=c0 + .55, guards=c0 + 8.75, forty=c0 + 9.6); json.dump(dict(L=L, M=M, G=G, D=D, secs=END / FPS), open(W + 'plan.json', 'w'), ensure_ascii=False); print('secs', END / FPS, 'map', m0, 'caravan', c0)
@@ -52,6 +52,12 @@ def sound():
     for f, a, b, t in VOICE:
         x = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', TK + f + '.mp3', '-f', 'f32le', '-ac', '1', '-ar', str(S), '-'], capture_output=True, check=True).stdout, np.float32)[int(a * S):int(b * S)].astype(float); k = int(.012 * S); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); i = int(t * S); v[i:i + len(x)] += x[:N - i]
     v *= 10 ** (-19 / 20) / np.sqrt((v[np.abs(v) > .01] ** 2).mean()); w = wave.open(W + 'voice.wav', 'w'); w.setparams((1, 2, S, 0, 'NONE', '')); w.writeframes((np.clip(v, -1, 1) * 32767).astype(np.int16).tobytes()); w.close(); json.dump(CUES, open(W + 'cues.json', 'w'))
+def finish():
+    """beds of both scenes in one, the approved sounds, the loudness of all our films"""
+    import wave; rd = lambda f: np.frombuffer(wave.open(f).readframes(10 ** 9), np.int16).reshape(-1, 2).astype(float); N = int(END / FPS * S); a, b = rd(W + 'b1.wav'), rd(W + 'b2.wav'); o = np.zeros((N, 2)); k = int((m0 - .15) * S); a = a[:k]; n = int(1.1 * S); a[-n:] *= np.linspace(1, 0, n)[:, None] ** 1.5; o[:k] = a; j = int((m0 + .1) * S); b = b[:N - j]; n = int(.9 * S); b[:n] *= np.linspace(0, 1, n)[:, None]; o[j:j + len(b)] = b
+    w = wave.open(W + 'bed.wav', 'w'); w.setparams((2, 2, S, 0, 'NONE', '')); w.writeframes(o.clip(-32767, 32767).astype(np.int16).tobytes()); w.close(); json.dump(dict(bed=W + 'bed.wav', bed_db=-25), open(W + 'more.json', 'w')); json.dump([], open(W + 'quiet.json', 'w'))
+    subprocess.run(['python3', H + '/../../noor-sound/pro/lay.py', W + 'pic.mp4', W + 'laid.mp4', W + 'cues.json', W + 'voice.wav', W + 'quiet.json', W + 'more.json'], check=True)
+    q = subprocess.run(['ffmpeg', '-nostdin', '-i', W + 'laid.mp4', '-af', 'ebur128=peak=true:framelog=quiet', '-f', 'null', '-'], capture_output=True, text=True).stderr; print(q[q.rindex('Integrated'):])
 if __name__ == '__main__':
     k = sys.argv[1]
     if k == 'words': words(*sys.argv[2:])

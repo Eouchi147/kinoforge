@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- 26 Dec: the four Kalima films that did not fit in the full release (sakina, sawm, shukr, sura) are handed over again from run 51945732977. Cost 0.
 - 26 Dec: the caravan's map (alive_map: real heights, small towns, the route drawn, a tiny caravan that becomes the real one) and the edit of the two samples (alive_cut); shelf rows can carry cover_at, the second TikTok and Pinterest show in the grid (set for the four myth films that open on the false claim). Cost 0.
 - 26 Dec: second sample scene of the new look, the great caravan of The Wells of Badr: a thousand camels in four files, forty riders with spears, dust, five pictures (social/noor-3d/alive_caravan), drawn on the farm. Cost 0.
 - 26 Dec: the long Ramadan films get a new look (Sam refused the empty one): social/noor-3d/alive holds free people and animals (Microsoft Rocketbox, MIT) dressed for the time, a market street and the whole town of Makkah; first sample scene, seven pictures in 17 seconds, drawn on the farm. Cost 0.
