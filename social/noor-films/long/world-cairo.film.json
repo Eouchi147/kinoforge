@@ -1,0 +1,205 @@
+{
+"film": "world-cairo",
+"fps": 24,
+"frames": 1494,
+"fade": 10,
+"shots": [
+{
+"line": "At this school,",
+"set": "small:100",
+"scene": "small",
+"shot": 100,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 107
+},
+{
+"line": "You chose a",
+"set": "small:101",
+"scene": "small",
+"shot": 101,
+"at": 4.26304347826087,
+"pos": 1290,
+"first": 97,
+"frames": 68
+},
+{
+"line": "The teacher sat",
+"set": "small:102",
+"scene": "small",
+"shot": 102,
+"at": 6.672173913043478,
+"pos": 1290,
+"first": 155,
+"frames": 254
+},
+{
+"line": "It is a",
+"set": "small:103",
+"scene": "small",
+"shot": 103,
+"at": 16.822608695652175,
+"pos": 1290,
+"first": 399,
+"frames": 338
+},
+{
+"line": "The city brought",
+"set": "small:104",
+"scene": "small",
+"shot": 104,
+"at": 30.481304347826086,
+"pos": 1290,
+"first": 727,
+"frames": 99
+},
+{
+"line": "When you really",
+"set": "small:105",
+"scene": "small",
+"shot": 105,
+"at": 34.194782608695654,
+"pos": 1290,
+"first": 816,
+"frames": 204
+},
+{
+"line": "It did not",
+"set": "small:106",
+"scene": "small",
+"shot": 106,
+"at": 42.28608695652174,
+"pos": 1290,
+"first": 1010,
+"frames": 201
+},
+{
+"line": "And he had",
+"set": "small:107",
+"scene": "small",
+"shot": 107,
+"at": 50.262608695652176,
+"pos": 1290,
+"first": 1201,
+"frames": 89
+},
+{
+"line": "Think of one",
+"set": "small:108",
+"scene": "small",
+"shot": 108,
+"at": 53.54130434782609,
+"pos": 1290,
+"first": 1280,
+"frames": 214
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "At this school, you did not choose a classroom.",
+"sub": "في هذه المدرسة، لم تكن تختار صفًّا.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "You chose a pillar.",
+"sub": "كنت تختار عمودًا.",
+"at": 4.263,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The teacher sat with his back to it. You sat on the floor.",
+"sub": "يجلس الشيخ وظهره إليه، وتجلس أنت على الأرض.",
+"at": 6.672,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "At the next pillar: another teacher, another book.",
+"sub": "وعند العمود التالي شيخ آخر وكتاب آخر.",
+"at": 12.674,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "It is a mosque in Cairo, more than a thousand years old.",
+"sub": "إنه الجامع الأزهر في القاهرة، وعمره أكثر من ألف عام.",
+"at": 16.823,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Once, 750 poor students lived in it,",
+"sub": "سكنه يومًا سبعمئة وخمسون من الفقراء،",
+"at": 22.39,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "from Persia, from North Africa, from the Horn of Africa.",
+"sub": "من فارس والمغرب والقرن الأفريقي.",
+"at": 25.783,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The city brought them bread and sweets.",
+"sub": "وكان الناس يحملون إليهم الخبز والحلوى.",
+"at": 30.481,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "When you really knew the book,",
+"sub": "وحين تتقن الكتاب حقًّا،",
+"at": 34.195,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "you got a paper that said: now you may teach it.",
+"sub": "تأخذ ورقة تقول: أجزتك أن تعلّمه.",
+"at": 37.153,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "It did not carry the name of the school.",
+"sub": "ولم يكن عليها اسم المدرسة،",
+"at": 42.286,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "It carried the name of your teacher.",
+"sub": "بل اسم شيخك.",
+"at": 46.549,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And he had a teacher too.",
+"sub": "وكان له هو أيضًا شيخ.",
+"at": 50.263,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Think of one thing you know well.",
+"sub": "فكّر في شيء واحد تتقنه.",
+"at": 53.541,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Somebody sat down, and gave it to you.",
+"sub": "هناك من جلس إليك، وأعطاك إيّاه.",
+"at": 56.935,
+"secs": 3.828
+}
+]
+}

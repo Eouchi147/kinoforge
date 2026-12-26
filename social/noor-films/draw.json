@@ -1,16 +1,56 @@
 {
  "films": [
   [
-   "kalima",
-   "kalima-iqra"
+   "manual",
+   "friday"
   ],
   [
-   "kalima",
-   "kalima-ghafla"
+   "manual",
+   "funeral"
   ],
   [
-   "creations",
-   "n-mujib"
+   "manual",
+   "iftar"
+  ],
+  [
+   "manual",
+   "join"
+  ],
+  [
+   "manual",
+   "late"
+  ],
+  [
+   "manual",
+   "fast"
+  ],
+  [
+   "manual",
+   "times"
+  ],
+  [
+   "manual",
+   "umrah"
+  ],
+  [
+   "manual",
+   "visit"
+  ],
+  [
+   "manual",
+   "zakat"
+  ],
+  [
+   "thread",
+   "khawlah"
+  ],
+  [
+   "thread",
+   "sister"
+  ],
+  [
+   "thread",
+   "zubaydah"
   ]
  ],
  "join": []

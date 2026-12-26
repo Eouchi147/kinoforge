@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor: Show Me How, The Thread, the comics and Say This count their pictures without ffprobe (the farm's machines don't have it since setup.sh stopped using apt: six Show Me How films failed at the last step, exit 127); 12 films sent again. Small World: Cairo built and checked with its words.
 - Noor, Small World: the workshop for tiny models of real places (social/noor-3d/small: round board, land, water, one lamp, thousands of small houses whose windows light up one after another) and the first five films: Djenne, Makkah, Madinah, al-Aqsa, Arafat. Cost 0.
 - Made by Muslims finished: surgery (27 pictures) and university (21) built and looked at; all 22 films (476 pictures) now wait only for their voices; no cost
 - Made by Muslims: hospital, library, lungs and pox built (22 or so pictures each, looked at as whole sheets and closer), light stone walls in history and hospital, a new fire in the kit, every drawing name checked to be unique; 20 of 22 films built, no cost

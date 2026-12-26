@@ -99,6 +99,16 @@ class Model(MK.Bench):
         R = R or s.R - .0055; o = K.lathe('sea', [(0, 0), (R, 0), (R, -.02)], K.mat('sea%d' % len(s.M), c, rough, tex=f, Coat_Weight=.6, Specular_IOR_Level=.6), 220, loc=(*loc, z)); s.M['sea%d' % len(s.M)] = o.active_material
         def flow(t, v=(.004, .002)): h[0].inputs['Location'].default_value = (v[0] * t, v[1] * t, 0); h[1].inputs['W'].default_value = t * .35
         s.flows = getattr(s, 'flows', []) + [flow]; return o, flow
+    def wipe(s, a, b, on='#e9dab8', ink='#23170e', rtl=True, tint=1.):
+        """a written page of made/img/ that is being written: drawing a, then drawing b from one side to the other; put(k) with k from 0 to 1"""
+        K = s.K; h = []
+        def f(N, L, p):
+            I = [s.D.images.load(f'{MK.H}/img/{n}.png', check_existing=True) for n in (a, b)]; T = []
+            for im in I: t = N.new('ShaderNodeTexImage'); t.image = im; t.extension = 'EXTEND'; T.append(t)
+            c = N.new('ShaderNodeTexCoord'); x = N.new('ShaderNodeSeparateXYZ'); L.new(c.outputs['UV'], x.inputs[0]); g = N.new('ShaderNodeMath'); g.operation = 'GREATER_THAN' if rtl else 'LESS_THAN'; g.inputs[1].default_value = 1.; h.append(g); L.new(x.outputs[0], g.inputs[0]); m = N.new('ShaderNodeMix'); L.new(g.outputs[0], m.inputs[0]); L.new(T[0].outputs[0], m.inputs[2]); L.new(T[1].outputs[0], m.inputs[3]); q = N.new('ShaderNodeMix'); q.data_type = 'RGBA'; q.inputs[6].default_value = lin(on); q.inputs[7].default_value = lin(ink); L.new(m.outputs[0], q.inputs[0]); L.new(q.outputs[2], p.inputs['Base Color'])
+        m = K.mat('wipe' + a + b, on, .85, tex=f, bump=(60, .12, .002))
+        def put(k): h[0].inputs[1].default_value = (1 - k) if rtl else k
+        return m, put
     # ---- growing things, shared meshes set out many times
     def kind(s, k):
         """a small tree of its kind; the foot at the origin, one unit high"""
@@ -247,3 +257,26 @@ def trunk(M, c, h, r, z=0., col='#7d5f40', birth=0., n=None):
     n = n or int(h / (r * .55)); P = []
     for i in range(n): P += [(r * (.93 + .05 * math.sin(i * 2.1)), h * i / n), (r * 1.10, h * (i + .75) / n)]
     M.lathe(c, P + [(r * .9, h), (0, h)], 12, z, M.tint(col, .08), birth, rot=M.g.uniform(0, 6))
+SKIN = ['#d9a878', '#b98556', '#8a5a38', '#6b4229', '#e3bd94', '#a87048']
+def peg(M, c, z=0., k=1., robe='#efe8da', head=None, turban=None, sit=False, ang=-math.pi / 2, scarf=None, H=None):
+    """a wooden peg instead of a person: a robe, a round head without a face; ang: the way it looks (sitting ones have their knees there)"""
+    q = M.g; H = H or M; head = head or q.choice(SKIN); x, y = c; d = A((math.cos(ang), math.sin(ang)))
+    if sit: M.part(egg((x + d[0] * .010 * k, y + d[1] * .010 * k, z + .010 * k), (.036 * k, .036 * k, .015 * k)), M.tint(robe, .03)); M.lathe((x, y), [(r * k, h * k) for r, h in ((.029, .004), (.028, .020), (.0245, .045), (.0235, .062), (.0185, .080), (.0085, .090), (0, .091))], 18, z, M.tint(robe, .02)); t = .107
+    else: M.lathe((x, y), [(r * k, h * k) for r, h in ((.031, 0), (.032, .010), (.029, .045), (.0265, .085), (.0275, .110), (.025, .135), (.0185, .158), (.0095, .168), (0, .169))], 18, z, M.tint(robe, .02)); t = .186
+    if scarf: M.part(egg((x - d[0] * .003 * k, y - d[1] * .003 * k, z + (t + .001) * k), (.0225 * k, .0225 * k, .0255 * k)), M.tint(scarf, .02)); M.lathe((x, y), [(r * k, (t + h) * k) for r, h in ((.026, -.040), (.024, -.022), (.016, -.012))], 16, z, M.tint(scarf, .02))
+    H.ball((x + d[0] * (.0055 if scarf else 0) * k, y + d[1] * (.0055 if scarf else 0) * k, z + t * k), (.0195 * k, .0195 * k, .0212 * k), H.tint(head, .05), sub=3)
+    if turban: M.lathe((x, y), [(r * k, (t + h) * k) for r, h in ((.0185, .001), (.0235, .005), (.0240, .011), (.0205, .016), (.0130, .0205), (.0060, .0235), (0, .024))], 16, z, M.tint(turban, .03))
+def shaft(M, c, h, r, z=0., col='#d8cdb8', cap_='#c9bca2', birth=0., base=True):
+    """a column with its foot and its head"""
+    base and M.box(c, (r * 3., r * 3., r * .8), 0, z, cap_, birth); M.lathe(c, [(r * 1.35, 0), (r * 1.45, r * .4), (r * 1.1, r * .8), (r, r * 1.2), (r * .97, h * .5), (r * .88, h - r * 2.6), (r * 1.05, h - r * 2.5), (r * .95, h - r * 2.2), (r * 1.5, h - r * .8), (r * 1.55, h - r * .7)], 18, z + (r * .8 if base else 0), col, birth, z0=z); M.box(c, (r * 3.3, r * 3.3, r * .8), 0, z + h - r * .1, cap_, birth, z0=z)
+def lantern(s, loc=(0, 0, 0), k=1., par=None, power=.6, name='lan'):
+    """a lantern of brass and glass, its flame inside; about .3 high"""
+    e = s.K.empty(name, loc, par); e.scale = (k,) * 3; s.turn('lb', [(0, 0), (.075, 0), (.078, .012), (.060, .022), (.058, .030), (0, .030)], 'brass', 8, par=e); s.turn('lt', [(.066, .185), (.070, .192), (.050, .215), (.022, .245), (.012, .262), (.014, .272), (0, .280)], 'brass', 8, par=e); s.merge('lp', [tube([(.060 * math.cos(a), .060 * math.sin(a), .024), (.060 * math.cos(a), .060 * math.sin(a), .19)], .0042, 6) for a in np.arange(8) * TAU / 8] + [tube(A([(.022 * math.cos(a), 0, .298 + .022 * math.sin(a)) for a in np.linspace(0, TAU, 25)]), .0038, 6)], s.m('brass'), par=e)
+    s.turn('lc', [(0, .030), (.018, .030), (.017, .085), (0, .087)], s.K.mat('wax', '#efe2c4', .5, Subsurface_Weight=.4, Subsurface_Radius=(.02, .01, .005)), 20, par=e); s.merge('lf', [egg((0, 0, .112), (.0105, .0105, .026))], s.K.mat('flm', '#ffc868', 1, emit=24), par=e); s.L['lan%d' % len(s.L)] = p = s.K.point((0, 0, .12), power, '#ffb457', .012, par=e); return e, p
+def palmtree(s, loc, h=1., r=.042, n=19, L=.52, k=1., par=None, col='#5d7a35'):
+    """a palm close by: a trunk of rings and a crown of leaves that can move: wind(t, how much)"""
+    m = s.mini('leafp', .7, (60, .3, .003), .22); M = Mini(3); e = s.K.empty('palm', loc, par); e.scale = (k,) * 3; trunk(M, (0, 0), h, r, 0, '#6f563c'); M.make(s.K, 'tk', m, par=e); W_ = []
+    for i in range(n):
+        q = Mini(20 + i); low = i / n; p = s.K.empty('fr', (0, 0, h), e); frond(q, (0, 0, 0), (L * (1 - .10 * low), 0, -.10 - .24 * low), .13, .24 - .10 * low, col if i % 5 else '#7f7f42', 22, droop=.45); q.make(s.K, 'f', m, par=p); a0, b0 = i * 2.399, -.42 + .62 * low; p.rotation_euler = (0, b0, a0); W_.append((p, a0, b0, i * 1.7))
+    def wind(t, k=1.): [setattr(p, 'rotation_euler', (.05 * k * math.sin(t * 1.9 + f), b + .045 * k * math.sin(t * 1.4 + f * .7), a + .05 * k * math.sin(t * 1.1 + f))) for p, a, b, f in W_]
+    return e, wind

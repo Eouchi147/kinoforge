@@ -9,7 +9,7 @@ CU = _load('small_custom', D + '/custom/blender.py'); SK = _load('small_kit', H 
 SETTINGS = dict(samples=24, look='AgX - Medium High Contrast', exposure=.30, max_bounces=5, clamp_indirect=4)
 LEN = 0  # seconds of the shot in the film, set by film.py; without it the shot's own secs
 UP = .10
-STEP = {0: 2, 1: 4, 2: 6, 3: 2, 4: 2, 5: 2, 6: 3, 7: 8, 8: 3, 9: 8, 20: 2, 21: 3, 22: 3, 23: 8, 24: 3, 25: 3, 26: 3, 27: 8, 40: 2, 41: 8, 42: 6, 43: 4, 44: 8, 45: 3, 46: 4, 47: 3, 48: 2, 60: 2, 61: 5, 62: 3, 63: 3, 64: 4, 65: 6, 66: 8, 67: 5, 68: 6, 80: 2, 81: 8, 82: 4, 83: 5, 84: 3, 85: 6, 86: 6, 87: 2, 88: 4}
+STEP = {0: 2, 1: 4, 2: 6, 3: 2, 4: 2, 5: 2, 6: 3, 7: 8, 8: 3, 9: 8, 20: 2, 21: 3, 22: 3, 23: 8, 24: 3, 25: 3, 26: 3, 27: 8, 40: 2, 41: 8, 42: 6, 43: 4, 44: 8, 45: 3, 46: 4, 47: 3, 48: 2, 60: 2, 61: 5, 62: 3, 63: 3, 64: 4, 65: 6, 66: 8, 67: 5, 68: 6, 80: 2, 81: 8, 82: 4, 83: 5, 84: 3, 85: 6, 86: 6, 87: 2, 88: 4, 100: 3, 101: 2, 102: 4, 103: 5, 104: 2, 105: 4, 106: 2, 107: 4, 108: 5}
 SHOTS, STAGES, STEPS = {}, {}, {}
 def stage(f): assert f.__name__ not in STAGES, f.__name__; STAGES[f.__name__] = f; return f
 def V(n, stage, a, b, lens=(46, 50), stop=2., ex=0., focus=None, step=3, secs=5., up=UP, **k): assert n not in SHOTS, n; SHOTS[n] = dict(stage=stage, a=a, b=b, lens=lens, stop=stop, ex=ex, focus=focus, secs=secs, up=up, k=k); STEPS[n] = step
