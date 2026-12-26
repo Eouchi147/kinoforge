@@ -1,18 +1,18 @@
 [
-{
-"film": "film-trailer",
-"job": "film",
-"w": 1920,
-"h": 1080,
-"shards": 4,
-"at_once": 4,
-"shots": [
-0,
-10,
-13
-],
-"also": [
-51786936305
-]
-}
+ {
+  "film": "film-trailer",
+  "job": "film",
+  "w": 1920,
+  "h": 1080,
+  "shards": 4,
+  "at_once": 4,
+  "shots": [
+   0,
+   10,
+   13
+  ],
+  "also": [
+   51786936305
+  ]
+ }
 ]
