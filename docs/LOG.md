@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- 2026-12-26 (19:20 UTC) Noor trailer: the last places built: alive_hunt (riders between the hills, the climb to the cave), alive_roads (the road north in 622, Badr in 624, on the old map), alive_page (the Qur'an under the reading lamp, a real spread of pages 597 and 598, and the lamp goes out). All on the free machines or this session. No cost.
 - 2026-12-26 (18:45 UTC) Noor long films: Sam approved the living look (card, 18:26 UTC). The trailer is being filmed this way: seven of its scenes on the free machines (cave mouth, army, street in Ramadan, courtyard, then town and lane at night, wells); new scene alive_lane (the closed market street at night). One Line, orphan: words moved to the top, clear of the boots. No cost.
 - Noor long films: new set alive_street, a street tonight in Ramadan with lanterns, lit shops, wet stones and families from behind on their way to the mosque. Stills only. Cost 0.
 - Noor long films: people of today for the living scenes (alive/today.py: eight figures from Rocketbox, MIT, walking and in prayer, standing and bowing) and the set alive_court, a mosque courtyard in Ramadan, 298 people bow together, imam alone in front, men in rows, women in their own rows behind. Stills only. Cost 0.
