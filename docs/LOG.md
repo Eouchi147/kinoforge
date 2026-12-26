@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- The Road: the town of palms in the north (gardens, roofs, the street where one door after the other opens) sent to be filmed
 - The Road: the green mountain town (terraces, closing doors, the two rows of people, the garden wall, the grapes) sent to be filmed; films/green.py makes vines, grapes and trees
 - The Road: the lane of Makkah (evening, tied doors, loaded animals, the noon knock, the armed men at night) sent to be filmed
 - The Road: the narrow valley where a family was shut in, and the rooms with the lamp that goes out and the empty bed, sent to be filmed
