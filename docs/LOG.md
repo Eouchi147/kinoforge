@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, The Cave: the caravans and the small camp on the road sent to the free machines; free
 - Noor, The Cave: the cave itself (one night by the light of its own lamp, nobody shown) sent to the free machines; free
 - Noor, The Cave: the mountain (its real measured shape, its path, the leaning rocks near the top with Makkah far below, the real Milky Way) sent to the free machines; free
 - Noor, The Cave: the hills with sheep and goats and the narrow gorge outside Makkah sent to the free machines; free
