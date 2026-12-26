@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Small World: Zanzibar (14 shots, with the verse 15:46 recited) and Xi'an (12 shots) built and looked at with their words, so all 19 cities are ready and wait for their voices. night.py: 24 Arabic takes that were misheard are taken out and will be recorded again tonight, eight of them with two other spellings to choose from; the comics, The Story, Little Lantern, Made by Muslims and Small World come next in the order. Free.
 - Small World: Samarkand (12 shots), Sarajevo (9) and Timbuktu (12) built and looked at with their words; the count of cities that are ready is 17 of 19 (the line of the last commit said 15 when it was 14). kit.py got chain() and skies(). World-zanzibar shows a verse (15:46), so its script has it now and it will be recited. verify.sh: only the known director test (librosa missing here). Free.
 - Noor Small World: Istanbul (palaces for sparrows), Java (the pillar of leftovers), Jerusalem (the kitchen that opened in 1552) and Kilwa (the king who gave away his clothes) are built, 15 of 19; new in small/kit.py: bowl, heap, blocks, bundle, soup in jerusalem.py. Every shot was looked at with its words. No cost.
 - Noor, Small World: Cordoba, Delhi, Fez and Granada built and checked with their words (10 of 19). New in the kit: lantern, palm that moves, donkey, toy car, evening sky card, kiosk, arcade, a camera that follows a thing. Granada: the sentence on the walls is now also said by the Arabic speaker.

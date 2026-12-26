@@ -1,0 +1,235 @@
+{
+"film": "world-xian",
+"fps": 24,
+"frames": 1140,
+"fade": 10,
+"shots": [
+{
+"line": "Look at it.",
+"set": "small:340",
+"scene": "small",
+"shot": 340,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 107
+},
+{
+"line": "And it is",
+"set": "small:341",
+"scene": "small",
+"shot": 341,
+"at": 4.26304347826087,
+"pos": 1290,
+"first": 97,
+"frames": 79
+},
+{
+"line": "This is Xi'an,",
+"set": "small:342",
+"scene": "small",
+"shot": 342,
+"at": 7.10695652173913,
+"pos": 1290,
+"first": 166,
+"frames": 70
+},
+{
+"line": "Muslims came here",
+"set": "small:343",
+"scene": "small",
+"shot": 343,
+"at": 9.630869565217392,
+"pos": 1290,
+"first": 226,
+"frames": 149
+},
+{
+"line": "They built the",
+"set": "small:344",
+"scene": "small",
+"shot": 344,
+"at": 15.433478260869567,
+"pos": 1290,
+"first": 365,
+"frames": 152
+},
+{
+"line": "This little tower",
+"set": "small:345",
+"scene": "small",
+"shot": 345,
+"at": 21.35086956521739,
+"pos": 1290,
+"first": 507,
+"frames": 81
+},
+{
+"line": "the tower for",
+"set": "small:346",
+"scene": "small",
+"shot": 346,
+"at": 24.309565217391302,
+"pos": 1290,
+"first": 578,
+"frames": 100
+},
+{
+"line": "But one thing",
+"set": "small:347",
+"scene": "small",
+"shot": 347,
+"at": 28.023043478260867,
+"pos": 1290,
+"first": 668,
+"frames": 193
+},
+{
+"line": "Here, everything leads",
+"set": "small:348",
+"scene": "small",
+"shot": 348,
+"at": 35.6795652173913,
+"pos": 1290,
+"first": 851,
+"frames": 89
+},
+{
+"line": "Towards Makkah.",
+"set": "small:349",
+"scene": "small",
+"shot": 349,
+"at": 38.958260869565216,
+"pos": 1290,
+"first": 930,
+"frames": 47
+},
+{
+"line": "A mosque does",
+"set": "small:350",
+"scene": "small",
+"shot": 350,
+"at": 40.49782608695652,
+"pos": 1290,
+"first": 967,
+"frames": 91
+},
+{
+"line": "It needs a",
+"set": "small:351",
+"scene": "small",
+"shot": 351,
+"at": 43.891304347826086,
+"pos": 1290,
+"first": 1048,
+"frames": 92
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Look at it. No dome. No tall white tower.",
+"sub": "انظر: لا قبّة، ولا مئذنة بيضاء عالية.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And it is a mosque.",
+"sub": "وهو مسجد.",
+"at": 4.263,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "This is Xi'an, in China.",
+"sub": "هذه مدينة شيآن، في الصين.",
+"at": 7.107,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Muslims came here to trade,",
+"sub": "جاء المسلمون إليها تجّارًا",
+"at": 9.631,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "more than thirteen hundred years ago.",
+"sub": "قبل أكثر من ثلاثة عشر قرنًا.",
+"at": 12.155,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "They built the way their neighbours built.",
+"sub": "وبنوا كما يبني جيرانهم:",
+"at": 15.433,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Curved roofs, wooden gates, gardens.",
+"sub": "سقوف منحنية، وأبواب خشبية، وحدائق.",
+"at": 18.827,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "This little tower has a name:",
+"sub": "ولهذا البرج الصغير اسم:",
+"at": 21.351,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "the tower for looking into your heart.",
+"sub": "برج النظر في القلب.",
+"at": 24.31,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But one thing is not like the neighbours.",
+"sub": "لكنّ شيئًا واحدًا يختلف عن الجيران.",
+"at": 28.023,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Most great halls in old China look south.",
+"sub": "أكثر القاعات الكبرى في الصين القديمة تتّجه إلى الجنوب.",
+"at": 31.851,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Here, everything leads to the west.",
+"sub": "وهنا، كل شيء يقود إلى الغرب.",
+"at": 35.68,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Towards Makkah.",
+"sub": "نحو مكة.",
+"at": 38.958,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "A mosque does not need a dome.",
+"sub": "المسجد لا يحتاج إلى قبّة.",
+"at": 40.498,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It needs a direction.",
+"sub": "يحتاج إلى قِبلة.",
+"at": 43.891,
+"secs": 2.089
+}
+]
+}

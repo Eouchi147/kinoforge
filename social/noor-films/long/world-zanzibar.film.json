@@ -1,0 +1,258 @@
+{
+"film": "world-zanzibar",
+"fps": 24,
+"frames": 1636,
+"fade": 10,
+"shots": [
+{
+"line": "In India, spikes",
+"set": "small:360",
+"scene": "small",
+"shot": 360,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 107
+},
+{
+"line": "There are no",
+"set": "small:361",
+"scene": "small",
+"shot": 361,
+"at": 4.26304347826087,
+"pos": 1290,
+"first": 97,
+"frames": 99
+},
+{
+"line": "On Zanzibar, off",
+"set": "small:362",
+"scene": "small",
+"shot": 362,
+"at": 7.976521739130435,
+"pos": 1290,
+"first": 186,
+"frames": 123
+},
+{
+"line": "It told the",
+"set": "small:363",
+"scene": "small",
+"shot": 363,
+"at": 12.674347826086956,
+"pos": 1290,
+"first": 299,
+"frames": 120
+},
+{
+"line": "Now look higher.",
+"set": "small:364",
+"scene": "small",
+"shot": 364,
+"at": 17.257391304347827,
+"pos": 1290,
+"first": 409,
+"frames": 50
+},
+{
+"line": "Over many of",
+"set": "small:365",
+"scene": "small",
+"shot": 365,
+"at": 18.911739130434782,
+"pos": 1290,
+"first": 449,
+"frames": 141
+},
+{
+"line": "@verse",
+"set": "small:373",
+"scene": "small",
+"shot": 373,
+"at": 24.364347826086956,
+"pos": 700,
+"first": 580,
+"frames": 212
+},
+{
+"line": "And in the",
+"set": "small:366",
+"scene": "small",
+"shot": 366,
+"at": 32.78434782608696,
+"pos": 1290,
+"first": 782,
+"frames": 112
+},
+{
+"line": "where people were",
+"set": "small:367",
+"scene": "small",
+"shot": 367,
+"at": 37.047391304347826,
+"pos": 1290,
+"first": 884,
+"frames": 68
+},
+{
+"line": "The Prophet, peace",
+"set": "small:368",
+"scene": "small",
+"shot": 368,
+"at": 39.45652173913044,
+"pos": 1290,
+"first": 942,
+"frames": 144
+},
+{
+"line": "on the last",
+"set": "small:369",
+"scene": "small",
+"shot": 369,
+"at": 45.02391304347826,
+"pos": 1290,
+"first": 1076,
+"frames": 243
+},
+{
+"line": "In 1873, that",
+"set": "small:370",
+"scene": "small",
+"shot": 370,
+"at": 54.73956521739131,
+"pos": 1290,
+"first": 1309,
+"frames": 102
+},
+{
+"line": "It is easy",
+"set": "small:371",
+"scene": "small",
+"shot": 371,
+"at": 58.56782608695653,
+"pos": 1290,
+"first": 1401,
+"frames": 122
+},
+{
+"line": "It is harder",
+"set": "small:372",
+"scene": "small",
+"shot": 372,
+"at": 63.265652173913054,
+"pos": 1290,
+"first": 1513,
+"frames": 123
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "In India, spikes like these kept war elephants out.",
+"sub": "في الهند، كانت مسامير كهذه تردّ أفيال الحرب.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "There are no elephants on this island.",
+"sub": "ولا أفيال في هذه الجزيرة.",
+"at": 4.263,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "On Zanzibar, off East Africa, the brass was for show.",
+"sub": "في زنجبار، قرب شرق أفريقيا، كان النحاس للزينة.",
+"at": 7.977,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "It told the street: a rich man lives here.",
+"sub": "كان يقول للمارّة: هنا يسكن رجل غنيّ.",
+"at": 12.674,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Now look higher.",
+"sub": "والآن، ارفع بصرك.",
+"at": 17.257,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Over many of these doors, words of the Qur'an were carved.",
+"sub": "فوق كثير من هذه الأبواب نُقشت كلمات من القرآن.",
+"at": 18.912,
+"secs": 5.133
+},
+{
+"kind": "verse",
+"text": "@verse 15:46",
+"sub": "15:46",
+"at": 24.364,
+"secs": 8.1,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "And in the same town, there was a market",
+"sub": "وفي المدينة نفسها، كانت سوق",
+"at": 32.784,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "where people were sold.",
+"sub": "يُباع فيها الناس.",
+"at": 37.047,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, passed on these words of God:",
+"sub": "قال النبي ﷺ: قال الله تعالى:",
+"at": 39.457,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "on the last day, I will be against the man",
+"sub": "«ثلاثة أنا خصمهم يوم القيامة»، وذكر منهم:",
+"at": 45.024,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "who sold a free person and lived on the money.",
+"sub": "«رجل باع حرًّا فأكل ثمنه».",
+"at": 49.722,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "In 1873, that market was closed for good.",
+"sub": "وفي عام 1873، أُغلقت تلك السوق إلى الأبد.",
+"at": 54.74,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "It is easy to carve God's words over a door.",
+"sub": "سهل أن تنقش كلام الله فوق الباب.",
+"at": 58.568,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "It is harder to live under them.",
+"sub": "والأصعب أن تعيش تحته.",
+"at": 63.266,
+"secs": 3.393
+}
+]
+}

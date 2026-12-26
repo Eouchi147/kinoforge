@@ -11,7 +11,7 @@ creations-throne creations-you myth-innocent myth-jesus myth-women asked-death a
 creations-jinn angels names-sami names-ghaffar names-latif names-jabbar names-razzaq names-hafiz names-nur real-again real-anxiety real-alone real-unanswered real-anger real-family real-focus days-3 days-4 days-5 days-6 days-7 days-8 days-9 days-10 days-11 days-12
 story-joseph story-thawr story-rock story-makkah story-fire made-surgery made-algorithm made-crank say-bismillah say-alhamdulillah say-inshallah say-quran say-muhammad lantern-hoopoe lantern-nughayr myth-mary'''.split() + [f'juz-{i}' for i in range(1, 30)]
 ORDER += sorted(os.path.basename(p)[:-5] for p in glob.glob(S + '*-*.json') if os.path.basename(p)[:-5] not in ORDER and not os.path.basename(p).startswith(('film-', 'cave')) and os.path.basename(p).split('-')[0] in WHO)  # then every other script
-NEXT = 'kalima how line thread myth juz names story say creations asked culture days real lantern made choice world'.split(); ORDER.sort(key=lambda f: NEXT.index(f.split('-')[0]) if f.split('-')[0] in NEXT else -1)  # from 26 Dec 2026: the series whose pictures are drawn come first
+NEXT = 'kalima names line thread choice story juz myth lantern made world say creations asked culture days real how'.split(); ORDER.sort(key=lambda f: NEXT.index(f.split('-')[0]) if f.split('-')[0] in NEXT else -1)  # from 26 Dec 2026: the series whose pictures are drawn come first
 ORDER = [f for f in dict.fromkeys(ORDER) if f not in 'myth-kaaba creations-bee culture-wedding story-elephant asked-five made-astrolabe'.split()]  # those six are finished films
 MORE = {'thread-zubaydah': [('thread-zubaydah-ar', 'weston', 'ar', 'زُبَيْدَةُ')], 'lantern-ant': [('lantern-ant-20', 'd', 'en', "This is how the Qur'an tells it.")]}  # lines a film needs that the script does not have; Little Lantern's ant was recorded before the scripts had numbers
 def names(f):  # The Names: one take a beat (name.py counts beats), the Arabic speaker says the Name after the first; a line marked "silent" repeats the next one and is not read twice
@@ -45,6 +45,11 @@ for f in ORDER:
             print('said differently before, again:', t)
         if len(do) >= lim: left += [f]; break
         do.append([v, t]); texts[t] = {'text': s, 'lang': lang}; n[f] = n.get(f, 0) + 1
+# words the Arabic speaker got wrong once: the same text, spelled in other ways for the voice; the best one is chosen by listening (noor-listen) and copied over the first
+ALT = {'kalima-dua-f05': ['هَمْسَة، تَكْفِي.', 'هَمسَةٌ واحِدَةٌ تَكْفِي.'], 'kalima-tawakkul-f02': ['احْذِفْ حَرْفًا وَاحِدًا، يَتَغَيَّرِ الْمَعْنَى. اَلتَّوَكُّلْ.', 'احذف حرفًا واحدًا، يتغيّر المعنى. التوكّل.'], 'names-hadi-ar': ['اَلْهَادِي.', 'الهادي'], 'names-wasi-ar': ['اَلْوَاسِعْ.', 'الواسع'], 'names-hakim-ar': ['اَلْحَكِيمْ.', 'الحكيم'], 'thread-zubaydah-ar': ['زُبَيْدَة.', 'زبيدة'], 'dua-heart': ['يَا مُقَلِّبَ الْقُلُوبْ، ثَبِّتْ قَلْبِي عَلَى دِينِكْ.', 'يا مقلّب القلوب، ثبّت قلبي على دينك'], 'kalima-subhan-f07': ['فَإِذَا ثَقُلَتْ عَلَيْكَ الْأَيَّامُ، قُلْهَا، وَاطْفُو.']}
+for t, L in ALT.items():
+    for i, x in enumerate(L):
+        if t in texts and len(do) < lim + 20: do.append(['weston', f'{t}-v{i + 1}']); texts[f'{t}-v{i + 1}'] = {'text': texts[t]['text'], 'said': x, 'lang': 'ar'}
 W = {'model': 'heygen/heygen-voice-1-turbo:free', 'voice': 'weston', 'format': 'pcm', 'pcm_rate': 44100}
 json.dump({'texts': texts, 'voices': {**{k: {'narrator': k} for k in 'adf'}, 'weston': W}, 'do': do}, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(do), 'lines', n); print('left for the next nights:', len(left), 'films, first', left[:8])
