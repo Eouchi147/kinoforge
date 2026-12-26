@@ -1,0 +1,401 @@
+{
+"film": "made-soap",
+"fps": 24,
+"frames": 2191,
+"fade": 10,
+"shots": [
+{
+"line": "Cut this old",
+"set": "made:210",
+"scene": "made",
+"shot": 210,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 86
+},
+{
+"line": "It is green",
+"set": "made:211",
+"scene": "made",
+"shot": 211,
+"at": 3.3934782608695655,
+"pos": 1290,
+"first": 76,
+"frames": 61
+},
+{
+"line": "It is soap.",
+"set": "made:212",
+"scene": "made",
+"shot": 212,
+"at": 5.482608695652174,
+"pos": 1290,
+"first": 127,
+"frames": 109
+},
+{
+"line": "For up to nine",
+"set": "made:213",
+"scene": "made",
+"shot": 213,
+"at": 9.630869565217392,
+"pos": 1290,
+"first": 226,
+"frames": 123
+},
+{
+"line": "with little gaps",
+"set": "made:214",
+"scene": "made",
+"shot": 214,
+"at": 14.328695652173913,
+"pos": 1290,
+"first": 339,
+"frames": 81
+},
+{
+"line": "The outside went",
+"set": "made:215",
+"scene": "made",
+"shot": 215,
+"at": 17.287391304347825,
+"pos": 1290,
+"first": 410,
+"frames": 120
+},
+{
+"line": "Before that, it was a floor.",
+"set": "made:216",
+"scene": "made",
+"shot": 216,
+"at": 21.870434782608694,
+"pos": 1290,
+"first": 520,
+"frames": 81
+},
+{
+"line": "A whole room",
+"set": "made:217",
+"scene": "made",
+"shot": 217,
+"at": 24.829130434782606,
+"pos": 1290,
+"first": 591,
+"frames": 91
+},
+{
+"line": "Somebody put on",
+"set": "made:218",
+"scene": "made",
+"shot": 218,
+"at": 28.22260869565217,
+"pos": 1290,
+"first": 672,
+"frames": 81
+},
+{
+"line": "walked across",
+"set": "made:219",
+"scene": "made",
+"shot": 219,
+"at": 31.18130434782608,
+"pos": 1290,
+"first": 743,
+"frames": 102
+},
+{
+"line": "Then the family",
+"set": "made:220",
+"scene": "made",
+"shot": 220,
+"at": 35.0095652173913,
+"pos": 1290,
+"first": 835,
+"frames": 120
+},
+{
+"line": "Before that, it was winter",
+"set": "made:221",
+"scene": "made",
+"shot": 221,
+"at": 39.59260869565217,
+"pos": 1290,
+"first": 945,
+"frames": 141
+},
+{
+"line": "And before that",
+"set": "made:222",
+"scene": "made",
+"shot": 222,
+"at": 45.04521739130434,
+"pos": 1290,
+"first": 1076,
+"frames": 133
+},
+{
+"line": "and a family",
+"set": "made:223",
+"scene": "made",
+"shot": 223,
+"at": 50.177826086956514,
+"pos": 1290,
+"first": 1199,
+"frames": 110
+},
+{
+"line": "This is how",
+"set": "made:224",
+"scene": "made",
+"shot": 224,
+"at": 54.326086956521735,
+"pos": 1290,
+"first": 1299,
+"frames": 123
+},
+{
+"line": "Nobody knows",
+"set": "made:225",
+"scene": "made",
+"shot": 225,
+"at": 59.02391304347826,
+"pos": 1290,
+"first": 1412,
+"frames": 91
+},
+{
+"line": "But seven hundred",
+"set": "made:226",
+"scene": "made",
+"shot": 226,
+"at": 62.417391304347824,
+"pos": 1290,
+"first": 1493,
+"frames": 133
+},
+{
+"line": "And he stopped",
+"set": "made:227",
+"scene": "made",
+"shot": 227,
+"at": 67.55,
+"pos": 1290,
+"first": 1616,
+"frames": 102
+},
+{
+"line": "One kind just",
+"set": "made:228",
+"scene": "made",
+"shot": 228,
+"at": 71.37826086956521,
+"pos": 1290,
+"first": 1708,
+"frames": 102
+},
+{
+"line": "red and yellow",
+"set": "made:229",
+"scene": "made",
+"shot": 229,
+"at": 75.20652173913042,
+"pos": 1290,
+"first": 1800,
+"frames": 99
+},
+{
+"line": "You will wash",
+"set": "made:230",
+"scene": "made",
+"shot": 230,
+"at": 78.91999999999999,
+"pos": 1290,
+"first": 1889,
+"frames": 102
+},
+{
+"line": "This took almost",
+"set": "made:231",
+"scene": "made",
+"shot": 231,
+"at": 82.7482608695652,
+"pos": 1290,
+"first": 1981,
+"frames": 71
+},
+{
+"line": "Smell them.",
+"set": "made:232",
+"scene": "made",
+"shot": 232,
+"at": 85.27217391304346,
+"pos": 1290,
+"first": 2042,
+"frames": 149
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Cut this old brown stone in half.",
+"sub": "اقطع هذا الحجر البنّي القديم نصفين.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It is green inside.",
+"sub": "إنه أخضر من الداخل.",
+"at": 3.393,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "It is soap. Let us run it backwards.",
+"sub": "إنه صابون. لنُعِد شريطه إلى الوراء.",
+"at": 5.483,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "For up to nine months it stood in a tower,",
+"sub": "وقف في برج كهذا حتى تسعة أشهر،",
+"at": 9.631,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "with little gaps for the air.",
+"sub": "بين قِطعه فراغات للهواء.",
+"at": 14.329,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The outside went brown. The inside kept its colour.",
+"sub": "اسمرّ خارجه، وبقي لون قلبه.",
+"at": 17.287,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Before that, it was a floor.",
+"sub": "وقبل ذلك كان أرضًا.",
+"at": 21.87,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A whole room of soft green soap.",
+"sub": "غرفة كاملة من الصابون الأخضر الطري.",
+"at": 24.829,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Somebody put on big wooden shoes,",
+"sub": "لبس أحدهم حذاءً خشبيًّا كبيرًا،",
+"at": 28.223,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "walked across it, and cut it into squares.",
+"sub": "ومشى فوقه، وقطّعه مربّعات.",
+"at": 31.181,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Then the family pressed its name into every piece.",
+"sub": "ثم خُتمت كل قطعة باسم العائلة.",
+"at": 35.01,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Before that, it was winter, and a pot of olive oil.",
+"sub": "وقبل ذلك كان الشتاء، وقِدر من زيت الزيتون.",
+"at": 39.593,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And before that, it was a berry on a wild tree,",
+"sub": "وقبل ذلك كان ثمرة على شجرة غار برّيّة،",
+"at": 45.045,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "and a family picking it in the autumn.",
+"sub": "وعائلة تقطف الثمر في الخريف.",
+"at": 50.178,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "This is how they make it in Aleppo, in Syria.",
+"sub": "هكذا يصنعونه في حلب، في سوريا.",
+"at": 54.326,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Nobody knows who made the first piece.",
+"sub": "ولا أحد يعرف من صنع القطعة الأولى.",
+"at": 59.024,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But seven hundred years ago, a great traveller came near there.",
+"sub": "لكن قبل سبعمئة عام، مرّ رحّالة كبير قريبًا منها.",
+"at": 62.417,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And he stopped to write about the soap.",
+"sub": "ولم ينسَ أن يكتب عن الصابون.",
+"at": 67.55,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "One kind just for the hands, he said,",
+"sub": "قال: منه نوع لغسل الأيدي،",
+"at": 71.378,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "red and yellow, with perfume in it.",
+"sub": "مطيَّب، يصبغونه بالحمرة والصفرة.",
+"at": 75.207,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You will wash your hands in twenty seconds.",
+"sub": "ستغسل يديك في عشرين ثانية.",
+"at": 78.92,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "This took almost a year.",
+"sub": "وهذا احتاج إلى سنة تقريبًا.",
+"at": 82.748,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Smell them. There is a tree in there.",
+"sub": "شُمّهما، ففيهما شجرة.",
+"at": 85.272,
+"secs": 3.828
+}
+]
+}

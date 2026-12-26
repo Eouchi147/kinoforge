@@ -46,5 +46,6 @@ def script(f):  # the Arabic words of a film
     return ' '.join(l[1] for b in json.load(open(f'{H}/../../noor-films/scripts/made-{f}.json'))['beats'] for l in b)
 for _f in sorted(os.listdir(H + '/draw')): _f.endswith('.py') and exec(compile(open(f'{H}/draw/{_f}').read(), _f, 'exec'))
 if __name__ == '__main__':
-    for n in sys.argv[1:] or DRAW:
+    import re  # a film's name draws all its pictures
+    for n in [k for a in sys.argv[1:] for k in ([q.replace('_', '-') for q in re.findall(r'@art\ndef (\w+)', open(f'{H}/draw/{a}.py').read())] if os.path.exists(f'{H}/draw/{a}.py') else [a])] or DRAW:
         c = DRAW[n](); c.save(n); print(n, os.path.getsize(f'{H}/img/{n}.png') // 1024, 'KB')

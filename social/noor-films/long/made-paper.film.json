@@ -1,0 +1,350 @@
+{
+"film": "made-paper",
+"fps": 24,
+"frames": 1950,
+"fade": 10,
+"shots": [
+{
+"line": "This letter has",
+"set": "made:240",
+"scene": "made",
+"shot": 240,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 107
+},
+{
+"line": "No. And that",
+"set": "made:241",
+"scene": "made",
+"shot": 241,
+"at": 4.26304347826087,
+"pos": 1290,
+"first": 97,
+"frames": 89
+},
+{
+"line": "In old Baghdad,",
+"set": "made:242",
+"scene": "made",
+"shot": 242,
+"at": 7.541739130434783,
+"pos": 1290,
+"first": 176,
+"frames": 102
+},
+{
+"line": "It is strong.",
+"set": "made:243",
+"scene": "made",
+"shot": 243,
+"at": 11.370000000000001,
+"pos": 1290,
+"first": 268,
+"frames": 143
+},
+{
+"line": "and write",
+"set": "made:244",
+"scene": "made",
+"shot": 244,
+"at": 16.937391304347827,
+"pos": 1290,
+"first": 401,
+"frames": 61
+},
+{
+"line": "A debt.",
+"set": "made:245",
+"scene": "made",
+"shot": 245,
+"at": 19.026521739130434,
+"pos": 1290,
+"first": 452,
+"frames": 120
+},
+{
+"line": "Then paper",
+"set": "made:246",
+"scene": "made",
+"shot": 246,
+"at": 23.609565217391303,
+"pos": 1290,
+"first": 562,
+"frames": 49
+},
+{
+"line": "The Chinese",
+"set": "made:247",
+"scene": "made",
+"shot": 247,
+"at": 25.26391304347826,
+"pos": 1290,
+"first": 601,
+"frames": 92
+},
+{
+"line": "They say",
+"set": "made:248",
+"scene": "made",
+"shot": 248,
+"at": 28.657391304347826,
+"pos": 1290,
+"first": 683,
+"frames": 102
+},
+{
+"line": "Historians",
+"set": "made:249",
+"scene": "made",
+"shot": 249,
+"at": 32.485652173913046,
+"pos": 1290,
+"first": 775,
+"frames": 81
+},
+{
+"line": "had travelled",
+"set": "made:250",
+"scene": "made",
+"shot": 250,
+"at": 35.44434782608696,
+"pos": 1290,
+"first": 846,
+"frames": 109
+},
+{
+"line": "In Baghdad they",
+"set": "made:251",
+"scene": "made",
+"shot": 251,
+"at": 39.59260869565218,
+"pos": 1290,
+"first": 945,
+"frames": 123
+},
+{
+"line": "And one old",
+"set": "made:252",
+"scene": "made",
+"shot": 252,
+"at": 44.2904347826087,
+"pos": 1290,
+"first": 1058,
+"frames": 123
+},
+{
+"line": "Write on paper",
+"set": "made:253",
+"scene": "made",
+"shot": 253,
+"at": 48.988260869565224,
+"pos": 1290,
+"first": 1171,
+"frames": 68
+},
+{
+"line": "Was it cheaper?",
+"set": "made:254",
+"scene": "made",
+"shot": 254,
+"at": 51.397391304347835,
+"pos": 1290,
+"first": 1229,
+"frames": 101
+},
+{
+"line": "Try to rub",
+"set": "made:255",
+"scene": "made",
+"shot": 255,
+"at": 55.225652173913055,
+"pos": 1290,
+"first": 1320,
+"frames": 134
+},
+{
+"line": "Try to scrape",
+"set": "made:256",
+"scene": "made",
+"shot": 256,
+"at": 60.35826086956523,
+"pos": 1290,
+"first": 1444,
+"frames": 109
+},
+{
+"line": "So the road",
+"set": "made:257",
+"scene": "made",
+"shot": 257,
+"at": 64.50652173913043,
+"pos": 1290,
+"first": 1543,
+"frames": 133
+},
+{
+"line": "A big pack",
+"set": "made:258",
+"scene": "made",
+"shot": 258,
+"at": 69.6391304347826,
+"pos": 1290,
+"first": 1666,
+"frames": 144
+},
+{
+"line": "Trust the page",
+"set": "made:259",
+"scene": "made",
+"shot": 259,
+"at": 75.20652173913042,
+"pos": 1290,
+"first": 1800,
+"frames": 150
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "This letter has been changed. Can you see where?",
+"sub": "غُيّرت هذه الرسالة. هل ترى أين؟",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "No. And that was the problem.",
+"sub": "لا. وهذه كانت المشكلة.",
+"at": 4.263,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "In old Baghdad, people wrote on animal skin.",
+"sub": "في بغداد قديمًا كتب الناس على الجلود.",
+"at": 7.542,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "It is strong. It is beautiful. And you can scrape it clean,",
+"sub": "قوية وجميلة، ويمكنك أن تكشطها",
+"at": 11.37,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "and write something else.",
+"sub": "وتكتب شيئًا آخر.",
+"at": 16.937,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "A debt. A name. An order from the ruler.",
+"sub": "دينًا، أو اسمًا، أو أمرًا من الحاكم.",
+"at": 19.027,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then paper came.",
+"sub": "ثم جاء الورق.",
+"at": 23.61,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The Chinese had made it for centuries.",
+"sub": "وكان أهل الصين يصنعونه منذ قرون.",
+"at": 25.264,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "They say prisoners of war brought the secret.",
+"sub": "يقال إن أسرى حرب حملوا السرّ.",
+"at": 28.657,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Historians doubt it. Letters on paper",
+"sub": "والمؤرّخون يشكّون، فقد سافرت رسائل من ورق",
+"at": 32.486,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "had travelled that road long before the war.",
+"sub": "في ذلك الطريق قبل الحرب بزمن طويل.",
+"at": 35.444,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "In Baghdad they made it from old rags and rope.",
+"sub": "وصنعوه في بغداد من خِرَق وحبال قديمة.",
+"at": 39.593,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And one old writer says the ruler gave an order.",
+"sub": "ويروي كاتب قديم أن الخليفة أمر",
+"at": 44.29,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Write on paper only.",
+"sub": "ألّا يكتب الناس إلا في الورق.",
+"at": 48.988,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Was it cheaper? Lighter? He gives another reason.",
+"sub": "ألأنه أرخص؟ ألأنه أخفّ؟ يذكر سببًا آخر:",
+"at": 51.397,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Try to rub out a word, and you spoil the page.",
+"sub": "متى مُحي منه فسد،",
+"at": 55.226,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Try to scrape it, and the scraping shows.",
+"sub": "وإن كُشط ظهر كشطه.",
+"at": 60.358,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "So the road went on, to Cairo, to Fez, to Spain.",
+"sub": "ثم مضى الطريق إلى القاهرة، ففاس، فالأندلس.",
+"at": 64.507,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "A big pack of it still has its Arabic name: a ream.",
+"sub": "وما زالت الحزمة منه تحمل اسمها العربي: رِزمة.",
+"at": 69.639,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Trust the page that cannot hide its scars.",
+"sub": "ثِق بالورقة التي لا تستطيع أن تخفي ندوبها.",
+"at": 75.207,
+"secs": 3.828
+}
+]
+}

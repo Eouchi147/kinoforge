@@ -1,0 +1,367 @@
+{
+"film": "made-coffee",
+"fps": 24,
+"frames": 2156,
+"fade": 10,
+"shots": [
+{
+"line": "People were once",
+"set": "made:180",
+"scene": "made",
+"shot": 180,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 86
+},
+{
+"line": "Coffee.",
+"set": "made:181",
+"scene": "made",
+"shot": 181,
+"at": 3.3934782608695655,
+"pos": 1290,
+"first": 76,
+"frames": 37
+},
+{
+"line": "The plant came",
+"set": "made:182",
+"scene": "made",
+"shot": 182,
+"at": 4.498260869565218,
+"pos": 1290,
+"first": 103,
+"frames": 71
+},
+{
+"line": "The first cups",
+"set": "made:183",
+"scene": "made",
+"shot": 183,
+"at": 7.0221739130434795,
+"pos": 1290,
+"first": 164,
+"frames": 122
+},
+{
+"line": "more than five",
+"set": "made:184",
+"scene": "made",
+"shot": 184,
+"at": 11.72,
+"pos": 1290,
+"first": 276,
+"frames": 81
+},
+{
+"line": "And the dancing",
+"set": "made:185",
+"scene": "made",
+"shot": 185,
+"at": 14.678695652173914,
+"pos": 1290,
+"first": 347,
+"frames": 144
+},
+{
+"line": "These people",
+"set": "made:186",
+"scene": "made",
+"shot": 186,
+"at": 20.24608695652174,
+"pos": 1290,
+"first": 481,
+"frames": 151
+},
+{
+"line": "The habit reached",
+"set": "made:187",
+"scene": "made",
+"shot": 187,
+"at": 26.133478260869566,
+"pos": 1290,
+"first": 622,
+"frames": 60
+},
+{
+"line": "One big red jar.",
+"set": "made:188",
+"scene": "made",
+"shot": 188,
+"at": 28.222608695652173,
+"pos": 1290,
+"first": 672,
+"frames": 134
+},
+{
+"line": "And while they",
+"set": "made:189",
+"scene": "made",
+"shot": 189,
+"at": 33.35521739130435,
+"pos": 1290,
+"first": 796,
+"frames": 151
+},
+{
+"line": "But in Mecca,",
+"set": "made:190",
+"scene": "made",
+"shot": 190,
+"at": 39.24260869565217,
+"pos": 1290,
+"first": 937,
+"frames": 164
+},
+{
+"line": "People up late,",
+"set": "made:191",
+"scene": "made",
+"shot": 191,
+"at": 45.6795652173913,
+"pos": 1290,
+"first": 1091,
+"frames": 165
+},
+{
+"line": "Sellers were",
+"set": "made:192",
+"scene": "made",
+"shot": 192,
+"at": 52.116521739130434,
+"pos": 1290,
+"first": 1246,
+"frames": 81
+},
+{
+"line": "In 1511",
+"set": "made:193",
+"scene": "made",
+"shot": 193,
+"at": 55.07521739130435,
+"pos": 1290,
+"first": 1317,
+"frames": 78
+},
+{
+"line": "It lasted",
+"set": "made:194",
+"scene": "made",
+"shot": 194,
+"at": 57.91913043478261,
+"pos": 1290,
+"first": 1385,
+"frames": 71
+},
+{
+"line": "Then an answer",
+"set": "made:195",
+"scene": "made",
+"shot": 195,
+"at": 60.44304347826087,
+"pos": 1290,
+"first": 1446,
+"frames": 112
+},
+{
+"line": "Watch the bad",
+"set": "made:196",
+"scene": "made",
+"shot": 196,
+"at": 64.70608695652174,
+"pos": 1290,
+"first": 1548,
+"frames": 130
+},
+{
+"line": "It went to",
+"set": "made:197",
+"scene": "made",
+"shot": 197,
+"at": 69.72391304347826,
+"pos": 1290,
+"first": 1668,
+"frames": 92
+},
+{
+"line": "There, a penny",
+"set": "made:198",
+"scene": "made",
+"shot": 198,
+"at": 73.11739130434783,
+"pos": 1290,
+"first": 1750,
+"frames": 143
+},
+{
+"line": "Tomorrow, half",
+"set": "made:199",
+"scene": "made",
+"shot": 199,
+"at": 78.68478260869566,
+"pos": 1290,
+"first": 1883,
+"frames": 113
+},
+{
+"line": "Its first job",
+"set": "made:200",
+"scene": "made",
+"shot": 200,
+"at": 82.94782608695652,
+"pos": 1290,
+"first": 1986,
+"frames": 170
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "People were once arrested for selling this.",
+"sub": "كان الناس يومًا يُعتقلون لأنهم يبيعون هذا.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Coffee.",
+"sub": "القهوة.",
+"at": 3.393,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "The plant came from Ethiopia.",
+"sub": "جاءت النبتة من الحبشة.",
+"at": 4.498,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The first cups we are sure of were in Yemen,",
+"sub": "وأوّل أقداح نعرفها يقينًا كانت في اليمن،",
+"at": 7.022,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "more than five hundred years ago.",
+"sub": "قبل أكثر من خمسمئة عام.",
+"at": 11.72,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And the dancing goats? That story was written two hundred years later.",
+"sub": "والماعز الراقصة؟ حكاية لم تُكتب إلا بعد ذلك بمئتي عام.",
+"at": 14.679,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "These people wanted to pray at night, and their eyes kept closing.",
+"sub": "هؤلاء أرادوا قيام الليل، وكان النعاس يغلبهم.",
+"at": 20.246,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "The habit reached Cairo.",
+"sub": "ووصلت العادة إلى القاهرة.",
+"at": 26.133,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "One big red jar. One small cup, passed to the right.",
+"sub": "جرّة حمراء كبيرة، وقدح صغير يدور إلى اليمين.",
+"at": 28.223,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And while they drank, they said: there is no god but God.",
+"sub": "وكانوا يقولون وهم يشربون: لا إله إلا الله.",
+"at": 33.355,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "But in Mecca, the men in charge did not like the look of it.",
+"sub": "لكن المشهد لم يعجب أصحاب الأمر في مكة.",
+"at": 39.243,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "People up late, in a circle, passing a cup. Like a tavern, they said.",
+"sub": "ناس يسهرون في حلقة وقدح يدور بينهم. قالوا: كأنها حانة!",
+"at": 45.68,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "Sellers were arrested. Coffee was burned.",
+"sub": "اعتُقل الباعة، وأُحرق البُنّ.",
+"at": 52.117,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "In 1511 it was banned.",
+"sub": "وفي عام 1511 مُنعت القهوة.",
+"at": 55.075,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "It lasted a few weeks.",
+"sub": "ودام ذلك أسابيع قليلة.",
+"at": 57.919,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Then an answer came from Cairo, from higher up.",
+"sub": "ثم جاء الجواب من القاهرة، من سلطة أعلى.",
+"at": 60.443,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Watch the bad meetings. Let the people have their coffee.",
+"sub": "راقبوا المجالس المريبة، ودعوا للناس قهوتهم.",
+"at": 64.706,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "It went to Istanbul, then to London.",
+"sub": "ثم سافرت إلى إسطنبول، ثم إلى لندن.",
+"at": 69.724,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "There, a penny bought a cup, and a place in the conversation.",
+"sub": "وهناك كان البنس يشتري فنجانًا ومكانًا في الحديث.",
+"at": 73.117,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Tomorrow, half asleep, you will hold a cup too.",
+"sub": "وغدًا ستمسك فنجانك أنت أيضًا، نصف نائم.",
+"at": 78.685,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Its first job was to keep someone awake with God.",
+"sub": "كانت مهمّتها الأولى أن تُعين الناس على السهر في ذكر الله.",
+"at": 82.948,
+"secs": 4.698
+}
+]
+}

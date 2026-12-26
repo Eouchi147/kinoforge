@@ -125,6 +125,42 @@ class Bench(FK.Box):
         def put(*a): o.data.vertices.foreach_set('co', np.stack(f(U, V, *a), -1).reshape(-1).astype(np.float32)); o.data.update()
         return o, put
     # ---- things
+    def balance(s, par=None, arm=.78, h=1.36):
+        """a pair of scales; tilt(a) leans the beam (a > 0: the right side goes down) and keeps both pans level; pans: two empties to put things on"""
+        B = s; K = B.K; e = K.empty('bal', (0, 0, 0), par); br = B.m('brass'); B.turn('ft', [(0, 0), (.34, 0), (.35, .03), (.28, .07), (.10, .10), (.06, .16), (.045, .22), (.045, h - .16), (.07, h - .12), (.05, h - .06), (.05, h), (0, h + .02)], br, 80, par=e); bm = K.empty('bm', (0, 0, h), e); B.cut('be', [[(-arm, .0), (-arm * .5, .055), (0, .085), (arm * .5, .055), (arm, .0), (arm * .5, -.030), (0, -.05), (-arm * .5, -.030)], circ(.022, 20)], .045, br, .008, par=bm, rot=(math.pi / 2, 0, 0)); B.bar('nd', (0, 0, .06), (0, 0, .30), .010, br, par=bm); B.turn('kn', [(0, -.05), (.05, -.045), (.05, .045), (0, .05)], 'steel', 32, par=bm, rot=(math.pi / 2, 0, 0)); pans = []
+        for s_ in (-1, 1): p = K.empty('pan', (s_ * arm, 0, h), e); B.dish('pd', .36, .07, br, .012, .5, par=p, loc=(0, 0, -.86)); B.merge('pc', [tube([(0, 0, 0), (.345 * math.cos(q), .345 * math.sin(q), -.79)], .006, 5) for q in (math.pi / 2, math.pi / 2 + TAU / 3, math.pi / 2 + 2 * TAU / 3)], br, par=p); pans.append(p)
+        def tilt(a): bm.rotation_euler = (0, a, 0); pans[0].location = (-arm * math.cos(a), 0, h + arm * math.sin(a)); pans[1].location = (arm * math.cos(a), 0, h - arm * math.sin(a))
+        return pans, tilt, e
+    def steam(s, w=.5, h=.8, par=None, loc=(0, 0, 0), k=.5, seed=0., col='#fff4e6'):
+        """warm steam standing over a cup or a pot, seen from the front; put(t) lets it rise"""
+        K = s.K; hold = []
+        def f(N, L, p):
+            c = N.new('ShaderNodeTexCoord'); x = N.new('ShaderNodeSeparateXYZ'); L.new(c.outputs['UV'], x.inputs[0]); mp = N.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value = (2.3 * w / .5, 1.5 * h / .8, 1.); L.new(c.outputs['UV'], mp.inputs[0]); hold.append(mp); n = N.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = 1.5; n.inputs['Detail'].default_value = 3.; n.inputs['Distortion'].default_value = 1.4; L.new(mp.outputs[0], n.inputs['Vector'])
+            def r(o, a, b, v0=0., v1=1.): q = N.new('ShaderNodeMapRange'); q.interpolation_type = 'SMOOTHSTEP'; [setattr(q.inputs[i], 'default_value', v) for i, v in ((1, a), (2, b), (3, v0), (4, v1))]; L.new(o, q.inputs[0]); return q.outputs[0]
+            def mul(a, b): q = N.new('ShaderNodeMath'); q.operation = 'MULTIPLY'; L.new(a, q.inputs[0]); L.new(b, q.inputs[1]) if hasattr(b, 'links') else setattr(q.inputs[1], 'default_value', b); return q.outputs[0]
+            a = mul(mul(mul(r(x.outputs[0], 0., .42), r(x.outputs[0], .58, 1., 1., 0.)), mul(r(x.outputs[1], 0., .16), r(x.outputs[1], .30, 1., 1., 0.))), mul(r(n.outputs[0], .40, .72), k)); t, e, m = N.new('ShaderNodeBsdfTransparent'), N.new('ShaderNodeEmission'), N.new('ShaderNodeMixShader'); e.inputs[0].default_value = lin(col); e.inputs[1].default_value = .75; L.new(a, m.inputs[0]); L.new(t.outputs[0], m.inputs[1]); L.new(e.outputs[0], m.inputs[2]); L.new(m.outputs[0], N['Material Output'].inputs['Surface'])
+        o, _ = s.sheet_('steam', 9, 14, K.mat('steam%s%s' % (seed, loc), '#ffffff', 1, tex=f), lambda U, V: ((U - .5) * w * (.55 + .45 * V), .03 * np.sin(V * 5 + seed), V * h), par=par, loc=loc); o.visible_shadow = o.visible_glossy = False
+        def put(t): hold[0].inputs['Location'].default_value = (seed + .06 * math.sin(t), -.42 * t * 1.5, .16 * t + seed)
+        put(0.); return put
+    def fire(s, loc=(0, 0, 0), h=.5, n=7, r=.16, power=60., par=None, seed=1):
+        """a wood fire: many tongues of flame that keep changing; put(t, k)"""
+        e = s.K.empty('fire', loc, par); q = np.random.default_rng(seed); F_ = []
+        for i in range(n): a, d = q.uniform(0, TAU), r * math.sqrt(q.uniform(0, 1)); f = s.K.flame('fl', core=.9, r=.0105, loc=(d * math.cos(a), d * math.sin(a), 0), par=e); f.visible_shadow = False; F_.append((f, h * (1.15 - .6 * d / r) / .042 * q.uniform(.7, 1.05), q.uniform(0, 9)))
+        p = s.K.point((0, 0, h * .55), power, '#ff9a3e', .10, par=e)
+        def put(t, k=1.):
+            for f, z, a in F_: w = .72 + .20 * math.sin(t * 7.3 + a * 5) + .13 * math.sin(t * 12.1 + a * 3); f.scale = (z * .52 * k * (.92 + .1 * math.sin(t * 9 + a)), z * .52 * k, max(.001, z * k * w)); f.rotation_euler = (.12 * math.sin(t * 5 + a), .16 * math.sin(t * 6.1 + a * 2), 0)
+            p.data.energy = power * k * (.85 + .1 * math.sin(t * 11) + .07 * math.sin(t * 17.3))
+        put(0.); return put
+    def sack(s, name, r=.24, h=.42, c='#d8bd8a', par=None, loc=(0, 0, 0), rot=(0, 0, 0), fill=None, seed=1):
+        """a sack of rough cloth, open at the top; fill: the colour of what is in it (beans, grains)"""
+        q = np.random.default_rng(seed); a = q.uniform(0, TAU, 4); m = tile(s.K, 'sk' + c, 'hessian_230', .35, c, .95, 1.2); U, V = np.meshgrid(np.linspace(0, TAU, 49), np.linspace(0, 1, 26)); R = r * np.interp(V, [0, .06, .30, .62, .84, .93, 1.], [.70, .92, 1.06, 1., .90, 1.02, .98]) * (1 + .07 * np.sin(3 * U + a[0] + 2 * V) + .05 * np.sin(5 * U + a[1] - 3 * V) + .035 * np.sin(11 * U + a[2] + 2.2 * np.sin(V * 5)) * (.4 + V) + .02 * np.sin(17 * U + a[3] - V * 6)); e = s.K.empty(name, loc, par); e.rotation_euler = rot; o = s.K.grid('sk', R * np.cos(U), R * np.sin(U), V * h + .035 * np.sin(4 * U + a[3]) * V ** 3 + .015 * np.sin(9 * U + a[1]) * V ** 4, m, par=e); x = o.modifiers.new('t', 'SOLIDIFY'); x.thickness = .014
+        if fill: p = [(math.sqrt(i / 170) * r * .92, i * 2.39996) for i in range(170)]; s.merge('bn', [egg((d * math.cos(b), d * math.sin(b), h * .88 + .05 * (1 - (d / r) ** 2) + q.uniform(-.004, .008)), (.024, .017, .013)) for d, b in p], s.m(fill, None, .35), par=e); s.turn('bb', [(0, h * .90), (r * .90, h * .86), (r * .90, h * .5), (0, h * .5)], s.m(fill, None, .5), 40, par=e)
+        return e
+    def cup(s, r=.17, h=.17, c='#efe6d2', line='#2a5d7c', fill='#1c0d06', par=None, loc=(0, 0, 0), k=1.):
+        """a small cup without a handle, filled"""
+        e = s.K.empty('cup', loc, par); e.scale = (k,) * 3; z = np.linspace(0, 1, 16); w = lambda x: r * (.44 + .56 * x ** .55); m = s.m('enamel', c, .2); s.turn('cu', [(0, .012), (r * .40, .012), (r * .42, 0), (r * .47, 0), (r * .46, .02)] + [(w(x), .02 + (h - .02) * x) for x in z] + [(w(x) - .014, .02 + (h - .02) * x) for x in z[::-1][:-1]] + [(0, .035)], m, 72, par=e); L = s.m('enamel', line, .25); [s.turn('cl', [(w(x) - .003, .02 + (h - .02) * x - d), (w(x) + .0025, .02 + (h - .02) * x - d), (w(x + .01) + .0025, .02 + (h - .02) * x + d), (w(x) - .003, .02 + (h - .02) * x + d)], L, 72, par=e) for x, d in ((.86, .006), (.30, .009))]
+        if fill: s.turn('cf', [(0, h * .84), (w(.82) - .012, h * .84), (w(.82) - .012, h * .80), (0, h * .80)], s.K.mat('cof' + fill, fill, .22, Specular_IOR_Level=.25), 60, par=e)
+        return e
     def book(s, w=.62, d=.86, h=.14, c='#7a2e22', par=None, loc=(0, 0, 0), rot=(0, 0, 0), bands=True, title=None, clasp=False):
         """a closed book lying on its back cover; its spine is on the left"""
         e = s.K.empty('book', loc, par); e.rotation_euler = rot; L = s.m('leather', c); s.box('pages', (w * .95, d * .94, h * .80), 'paper', .004, par=e, loc=(.012, 0, h / 2)); [s.box('cover', (w, d, h * .10), L, .006, par=e, loc=(0, 0, z)) for z in (h * .05, h * .95)]

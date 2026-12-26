@@ -1,0 +1,435 @@
+{
+"film": "made-wings",
+"fps": 24,
+"frames": 2291,
+"fade": 10,
+"shots": [
+{
+"line": "We have a witness",
+"set": "made:330",
+"scene": "made",
+"shot": 330,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 97
+},
+{
+"line": "The witness could",
+"set": "made:331",
+"scene": "made",
+"shot": 331,
+"at": 3.8282608695652174,
+"pos": 1290,
+"first": 87,
+"frames": 89
+},
+{
+"line": "Cordoba, more than",
+"set": "made:332",
+"scene": "made",
+"shot": 332,
+"at": 7.10695652173913,
+"pos": 1290,
+"first": 166,
+"frames": 91
+},
+{
+"line": "He made glass out",
+"set": "made:333",
+"scene": "made",
+"shot": 333,
+"at": 10.500434782608696,
+"pos": 1290,
+"first": 247,
+"frames": 123
+},
+{
+"line": "In his house he",
+"set": "made:334",
+"scene": "made",
+"shot": 334,
+"at": 15.198260869565217,
+"pos": 1290,
+"first": 360,
+"frames": 91
+},
+{
+"line": "with stars, clouds,",
+"set": "made:335",
+"scene": "made",
+"shot": 335,
+"at": 18.59173913043478,
+"pos": 1290,
+"first": 441,
+"frames": 89
+},
+{
+"line": "Then he dressed",
+"set": "made:336",
+"scene": "made",
+"shot": 336,
+"at": 21.870434782608694,
+"pos": 1290,
+"first": 520,
+"frames": 81
+},
+{
+"line": "He put on two",
+"set": "made:337",
+"scene": "made",
+"shot": 337,
+"at": 24.829130434782606,
+"pos": 1290,
+"first": 591,
+"frames": 133
+},
+{
+"line": "The old books say",
+"set": "made:338",
+"scene": "made",
+"shot": 338,
+"at": 29.96173913043478,
+"pos": 1290,
+"first": 714,
+"frames": 120
+},
+{
+"line": "Then he had to",
+"set": "made:339",
+"scene": "made",
+"shot": 339,
+"at": 34.54478260869565,
+"pos": 1290,
+"first": 824,
+"frames": 81
+},
+{
+"line": "Watch a bird land.",
+"set": "made:340",
+"scene": "made",
+"shot": 340,
+"at": 37.503478260869564,
+"pos": 1290,
+"first": 895,
+"frames": 102
+},
+{
+"line": "He had not made",
+"set": "made:341",
+"scene": "made",
+"shot": 341,
+"at": 41.331739130434784,
+"pos": 1290,
+"first": 987,
+"frames": 81
+},
+{
+"line": "So he landed on",
+"set": "made:342",
+"scene": "made",
+"shot": 342,
+"at": 44.2904347826087,
+"pos": 1290,
+"first": 1058,
+"frames": 89
+},
+{
+"line": "Now, the witness.",
+"set": "made:343",
+"scene": "made",
+"shot": 343,
+"at": 47.569130434782615,
+"pos": 1290,
+"first": 1137,
+"frames": 70
+},
+{
+"line": "The two of them",
+"set": "made:344",
+"scene": "made",
+"shot": 344,
+"at": 50.093043478260874,
+"pos": 1290,
+"first": 1197,
+"frames": 113
+},
+{
+"line": "He made fun of",
+"set": "made:345",
+"scene": "made",
+"shot": 345,
+"at": 54.35608695652174,
+"pos": 1290,
+"first": 1300,
+"frames": 91
+},
+{
+"line": "What he said about",
+"set": "made:346",
+"scene": "made",
+"shot": 346,
+"at": 57.74956521739131,
+"pos": 1290,
+"first": 1381,
+"frames": 120
+},
+{
+"line": "But about the",
+"set": "made:347",
+"scene": "made",
+"shot": 347,
+"at": 62.332608695652176,
+"pos": 1290,
+"first": 1491,
+"frames": 91
+},
+{
+"line": "He goes past the",
+"set": "made:348",
+"scene": "made",
+"shot": 348,
+"at": 65.72608695652174,
+"pos": 1290,
+"first": 1572,
+"frames": 81
+},
+{
+"line": "when he wears the",
+"set": "made:349",
+"scene": "made",
+"shot": 349,
+"at": 68.68478260869566,
+"pos": 1290,
+"first": 1643,
+"frames": 110
+},
+{
+"line": "More than a hundred",
+"set": "made:350",
+"scene": "made",
+"shot": 350,
+"at": 72.83304347826086,
+"pos": 1290,
+"first": 1743,
+"frames": 102
+},
+{
+"line": "a monk jumped off",
+"set": "made:351",
+"scene": "made",
+"shot": 351,
+"at": 76.66130434782607,
+"pos": 1290,
+"first": 1835,
+"frames": 133
+},
+{
+"line": "He broke both his",
+"set": "made:352",
+"scene": "made",
+"shot": 352,
+"at": 81.79391304347826,
+"pos": 1290,
+"first": 1958,
+"frames": 133
+},
+{
+"line": "He had forgotten a",
+"set": "made:353",
+"scene": "made",
+"shot": 353,
+"at": 86.92652173913044,
+"pos": 1290,
+"first": 2081,
+"frames": 71
+},
+{
+"line": "Now look at the",
+"set": "made:354",
+"scene": "made",
+"shot": 354,
+"at": 89.4504347826087,
+"pos": 1290,
+"first": 2142,
+"frames": 149
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "We have a witness that this man flew.",
+"sub": "عندنا شاهد على أن هذا الرجل طار.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The witness could not stand him.",
+"sub": "والشاهد كان لا يطيقه.",
+"at": 3.828,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Cordoba, more than eleven hundred years ago.",
+"sub": "قرطبة، قبل أكثر من ألف ومئة عام.",
+"at": 7.107,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He made glass out of stone. He built a clock.",
+"sub": "صنع الزجاج من الحجارة، وصنع ساعة.",
+"at": 10.5,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "In his house he made a sky,",
+"sub": "وفي بيته صنع سماء،",
+"at": 15.198,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "with stars, clouds, lightning, and thunder.",
+"sub": "فيها نجوم وغيوم وبروق ورعود.",
+"at": 18.592,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Then he dressed himself in feathers.",
+"sub": "ثم كسا نفسه بالريش.",
+"at": 21.87,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He put on two wings, and he went into the air.",
+"sub": "ومدّ له جناحين، وطار في الجوّ.",
+"at": 24.829,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The old books say he flew a long way.",
+"sub": "تقول الكتب القديمة: طار مسافة بعيدة.",
+"at": 29.962,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then he had to come down.",
+"sub": "ثم كان لا بدّ أن ينزل.",
+"at": 34.545,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Watch a bird land. It uses its tail.",
+"sub": "انظر إلى طائر يهبط: إنه يستعمل ذيله.",
+"at": 37.503,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He had not made a tail.",
+"sub": "وهو لم يصنع لنفسه ذيلًا.",
+"at": 41.332,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So he landed on his own.",
+"sub": "فوقع على مؤخّرته.",
+"at": 44.29,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Now, the witness. A poet.",
+"sub": "والآن الشاهد: شاعر.",
+"at": 47.569,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The two of them insulted each other in verse.",
+"sub": "كان الاثنان يتهاجيان بالشعر.",
+"at": 50.093,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He made fun of the painted sky.",
+"sub": "سخر من تلك السماء المصنوعة.",
+"at": 54.356,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "What he said about the thunder, I cannot repeat.",
+"sub": "وما قاله عن الرعد لا أستطيع أن أعيده.",
+"at": 57.75,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "But about the flight, he wrote this.",
+"sub": "أما عن الطيران فكتب:",
+"at": 62.333,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He goes past the phoenix itself,",
+"sub": "يَطُمُّ على العنقاءِ في طيرانها",
+"at": 65.726,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "when he wears the feathers of a vulture.",
+"sub": "إذا ما كسا جثمانَه ريشَ قَشعَمِ",
+"at": 68.685,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "More than a hundred years later, in England,",
+"sub": "وبعد أكثر من مئة عام، في إنجلترا،",
+"at": 72.833,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "a monk jumped off a tower with wings of his own.",
+"sub": "قفز راهب من برج بجناحين صنعهما لنفسه.",
+"at": 76.661,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "He broke both his legs, and he said what went wrong.",
+"sub": "فانكسرت ساقاه، وقال أين كان الخطأ:",
+"at": 81.794,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "He had forgotten a tail.",
+"sub": "لقد نسي الذيل.",
+"at": 86.927,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Now look at the back of any plane.",
+"sub": "والآن انظر إلى مؤخرة أيّ طائرة.",
+"at": 89.45,
+"secs": 3.828
+}
+]
+}
