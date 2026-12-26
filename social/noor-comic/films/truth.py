@@ -30,7 +30,7 @@ def back(b, K):
     g = np.random.default_rng(3); L = tone(K, 'thatch', .40); K.box('roof_', (9.6, 5.6, .06), L, 0, loc=(0, 3.0, 2.98))
     for i in range(150): x, y = g.uniform(-4.6, 4.6), g.uniform(.5, 5.6); a = g.normal(math.pi / 2, .25); tube(K, [(x - .7 * math.cos(a), y - .7 * math.sin(a), 3.02 + .10 * g.random()), (x, y, 3.10 + .08 * g.random()), (x + .7 * math.cos(a), y + .7 * math.sin(a), 3.02)], .035, L, 'thatch', None, 3)
     sunlight(K, 214, 40, fill=.10)
-V('back', 'back', ((.4, -4.4, 1.75), (0, 1.6, 1.55)), ((.3, -3.8, 1.7), (0, 1.6, 1.55)), (30, 30), sky='paper')
+V('back', 'back', ((.4, -4.4, 1.75), (0, 1.6, 2.35)), ((.3, -3.8, 1.7), (0, 1.6, 2.30)), (30, 30), sky='paper')
 @stage
 def heap(b, K):
     g = np.random.default_rng(4); T = []
@@ -44,7 +44,7 @@ V('heap', 'heap', ((0, -3.6, 1.15), (0, 0, 1.12)), ((0, -3.3, 1.13), (0, 0, 1.10
 def turn(b, K):
     """your turn: a bubble with nothing in it yet"""
     s = land(K); slab(K, .84, 30, 30, bump=(3, .4, .02)); bubble(K, (0, 0, 1.05), 1.35, .92, (-.22, -1.42), light=.96, name='say'); shoes(K, (-.16, -.24, 0), .05, 1.35, light=.34, seed=5); sunlight(K, 214, 50, fill=.10)
-V('turn', 'turn', ((.0, -3.1, 1.25), (0, 0, .62)), ((.0, -2.6, 1.15), (0, 0, .62)), (36, 36))
+V('turn', 'turn', ((.0, -3.1, 1.25), (0, 0, .82)), ((.0, -2.6, 1.15), (0, 0, .82)), (36, 36))
 @stage
 def tangle(b, K): bubble(K, (0, 0, .5), 1.30, .72, (-.30, -1.30), light=.96, name='say'); T = scribble(K, (0, -.014, .5), 1.0, .50, 4, r=.0085, seed=5, wild=1.2); sunlight(K, 214, 60, fill=.5); return dict(o=T)
 @moves
@@ -82,7 +82,7 @@ def shout(b, K):
     e = K.empty('cry', (-2.9, 11.5, 10.6)); bubble(K, (0, 0, 0), 7.4, 3.9, (.62, -1.35), name='hot', light=.4, par=e, spikes=17, seed=3); sunlight(K, 232, 26, fill=.10); return dict(e=e)
 @moves
 def mv_shout(T, K, k, u): t = u * k['secs']; w = k.get('cue', 1.8); q = ease(w, w + .22, t); s = q * (1 + .16 * math.exp(-max(0, t - w - .2) * 5) * math.sin(max(0, t - w - .2) * 18)); T['e'].scale = (max(.001, s),) * 3; [setattr(c, 'hide_render', t < w) for c in T['e'].children]
-V('shout', 'shout', ((.0, -4.5, 2.0), (0, 8, 4.0)), ((.0, -3.6, 2.0), (0, 8, 4.0)), (31, 31), spot='hot', sky='paper')
+V('shout', 'shout', ((.0, -4.9, 2.0), (0, 8, 5.3)), ((.0, -4.1, 2.0), (0, 8, 5.2)), (31, 31), spot='hot', sky='paper')
 @stage
 def doors(b, K):
     slab(K, .84, 16, 40, bump=(4, .4, .02)); T = []; H = tone(K, 'hot', .4)
@@ -95,10 +95,10 @@ def mv_doors(T, K, k, u): [swing(K, q, -1.5 * ease(a, a + .7, u * k['secs'])) fo
 V('doors', 'doors', ((.15, -2.4, 1.9), (.0, 4.2, .95)), ((.10, -1.8, 1.85), (.0, 4.5, .95)), (29, 29), spot='hot', hz=.36, sky='paper')
 cell(0, '0.0', 'road')
 cell(1, '0.1', 'home')
-cell(2, '1.0 1.1', 'back heap', cut=.46, when='1.0 1.1')
+cell(2, '1.0 1.1', 'back heap', cut=.62, when='1.0 1.1')
 cell(5, '1.2', 'turn')
 ask(4, ('tangle', 'MAKE AN EXCUSE', 'تعتذر بعذر'), ('straight', 'TELL THE TRUTH', 'تقول الصدق'))
 cell(3, '2.0 2.1 2.2', 'true', sea=1.)
-cell(6, '3.0', 'nights')
+cell(6, '3.0', 'nights', sea=1.)
 cell(7, '3.1 3.2 3.3', 'shout', sea=1.)
 cell(8, '4.0 4.1', 'doors', sea=1.)

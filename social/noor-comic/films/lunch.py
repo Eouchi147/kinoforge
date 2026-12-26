@@ -23,7 +23,7 @@ V('guest', 'guest', ((.20, -.92, .62), (.19, .10, .16)), ((.19, -.82, .56), (.19
 @stage
 def asleep(b, K):
     slab(K, .30, 6, 6); mat_(K, 1.6, 1.1, (0, .35), 0, .66, .36, 16); X, Y = np.meshgrid(np.linspace(-.62, .62, 140), np.linspace(-.42, .42, 80)); surf(K, 'blanket', X, Y, .035 + .030 * noise(X * 3 + 4, Y * 4 + 4, 3, 3) + .008 * np.sin(X * 24 + 3 * Y) - .02 * (np.abs(Y) / .42) ** 6, tone(K, 'wool', .70), loc=(0, .28, 0)); [cushion(K, (x, .80, .01), .30, .08, .05 * x, .85) for x in (-.40, 0, .40)]; [shoes(K, (x, -.36, 0), 3.0 + .15 * i, .62, light=l, seed=i) for i, (x, l) in enumerate(((-.26, .55), (.0, .75), (.26, .45)))]; K.lathe('jug', [(0, 0), (.05, 0), (.085, .06), (.08, .13), (.035, .19), (.04, .23)], tone(K, 'pot.5', .5), 60, loc=(.80, .55, 0)); sunlight(K, 130, 44, fill=.05)
-V('asleep', 'asleep', ((.03, -.92, 1.28), (.0, .30, 0)), ((.02, -.82, 1.18), (.0, .30, 0)), (28, 28))
+V('asleep', 'asleep', ((.03, -.92, 1.28), (.0, .66, 0)), ((.02, -.82, 1.18), (.0, .66, 0)), (28, 28))
 @stage
 def served(b, K): K.lathe('tabletop', [(0, .30), (.60, .30), (.61, .29), (.61, .26), (0, .26)], tone(K, 'wood.2', .20, bump=(20, .4, .004)), 90); slab(K, .5, 6, 6); shoes(K, (.0, -.80, 0), 0., 1.3, light=.30, seed=5, gap=.13); return dict(o=[dish(K, (0, .20, .302), .84, 1.15, BOWL, name='bowl', thick=.008), sunlight(K, 146, 44, fill=.06)])
 @moves
@@ -61,10 +61,10 @@ def town(b, K):
             x, y = (i - 8) * 3.3 + g.uniform(-.6, .6) + 1.6 * (r_ % 2), 12 + r_ * 5.5; h = g.uniform(2.3, 4.2); z = -5.2 + r_ * .55; K.box('house', (2.9, 2.6, h), W_, 0, loc=(x, y, z + h / 2)); [K.box('window', (.46, .02, .62), L, 0, loc=(x + a, y - 1.32, z + h * f)) for a, f in ((-.7, .6), (.65, .62), (0, .3)) if g.random() < .72]
     s = K.area((-1.2, -1.2, 1.2), (0, 0, 0), .2, 14); K.world('#ffffff', .012)
 V('town', 'town', ((.03, -.78, .34), (.0, 0, .17)), ((.02, -.66, .31), (.0, 0, .16)), (31, 31), spot='window', sky='black')
-cell(0, '0.0 0.1', 'hungry home', cut=.50, sea=('home',))
+cell(0, '0.0 0.1', 'hungry home', cut=.62, sea=('home',))
 cell(1, '0.2 0.3', 'one', sea=1.)
 ask(2, ('tiny', 'KEEP IT FOR THE CHILDREN', 'تُبقيه للصبيان'), ('guest', 'GIVE IT TO THE GUEST', 'تُقدّمه للضيف'))
-cell(5, '2.0 2.1', 'asleep served', cut=.56, sea=1.)
+cell(5, '2.0 2.1', 'asleep served', cut=.62, sea=1.)
 cell(8, '2.2 2.3', 'fixlamp', sea=1.)
 cell(7, '3.0 3.1', 'dark')
 cell(6, '4.0 4.1', 'dawn', sea=1.)

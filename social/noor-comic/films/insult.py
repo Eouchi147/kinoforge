@@ -21,7 +21,7 @@ V('seats', 'seats', ((.05, -1.75, 1.20), (.0, .35, .42)), ((.03, -1.55, 1.12), (
 def second(b, K): majlis(K); cushion(K, (-.30, .22, .012), .40, .13, .1, .80); e, O = shout(K, (.08, .60, .92), 1.85, 1.25, 6, .5, 5, (-.55, -1.02), .012); sunlight(K, 214, 48, fill=.10); return dict(O=O)
 @moves
 def mv_second(T, K, k, u): write(T, k, u, .2, .16)
-V('second', 'second', ((.06, -1.80, .98), (.02, .4, .84)), ((.05, -1.60, .95), (.02, .4, .82)), (31, 31), spot='hot')
+V('second', 'second', ((.06, -1.80, .98), (.02, .4, 1.0)), ((.05, -1.60, .95), (.02, .4, .98)), (31, 31), spot='hot')
 @stage
 def third(b, K): e, O = shout(K, (0, .5, .9), 3.4, 3.2, 11, .75, 8, (-.5, -1.02), .020); bubble(K, (-.42, .40, .62), .46, .34, (-.2, -1.2), name='mine'); sunlight(K, 214, 48, fill=.10); return dict(O=O)
 @moves
@@ -70,7 +70,7 @@ def calm(b, K):
 V('calm', 'calm', ((.05, -1.65, 1.15), (.0, .35, .62)), ((.04, -1.95, 1.25), (.0, .35, .64)), (34, 34), hz=.36)
 cell(0, '0.0', 'first', sea=1.)
 cell(1, '0.1 0.2', 'seats')
-cell(4, '1.0 1.1', 'second third', cut=.50, sea=1.)
+cell(4, '1.0 1.1', 'second third', cut=.62, sea=1.)
 ask(3, ('answer', 'ANSWER BACK', 'تردّ عليه'), ('silent', 'STAY SILENT', 'تسكت'))
 cell(6, '2.0 2.1', 'filled', sea=1.)
 cell(7, '2.2', 'gone')

@@ -2,12 +2,13 @@
 from inkkit import *
 SPOT = '#D0667F'; SOURCE = 'Sahih al-Bukhari 3427, 6769'; END = '4.2'
 def swaddle(K, loc=(0, 0, 0), rot=0., s=1., par=None, name='blanket', light=.72):
-    """a small blanket wrapped round and closed, its hood turned away from us (along +y before it is turned)"""
-    e = K.empty('wrap', loc, par=par); e.rotation_euler = (0, 0, rot); e.scale = (s,) * 3; u, a = np.meshgrid(np.linspace(0, 1, 110), np.linspace(0, TAU, 90)); R = .150 * np.clip(u / .34, 0, 1) ** .62 * np.clip((1 - u) / .20, 0, 1) ** .50 * (.86 + .14 * np.clip(u / .6, 0, 1)); W = 1 + .030 * np.sin(a * 2 + u * 16) + .018 * np.sin(a * 5 - u * 30); m = tone(K, f'{name}{light}', light)
-    surf(K, name, R * W * 1.08 * np.cos(a), -.30 + .62 * u, .105 + .84 * R * W * np.sin(a), m, par=e)
-    for k0, k1, z in ((.06, .74, .10), (.44, .80, 1.35), (.76, .80, .0)):  # the edges of the cloth where it goes round
-        v = np.linspace(0, 1, 40); q = k0 + (k1 - k0) * v; b = .12 + z + (2.75 - z) * v; r = .150 * np.clip(q / .34, 0, 1) ** .62 * np.clip((1 - q) / .20, 0, 1) ** .50 * (.86 + .14 * np.clip(q / .6, 0, 1)) * 1.02; tube(K, [(1.08 * r_ * math.cos(b_), -.30 + .62 * q_, .105 + .86 * r_ * math.sin(b_)) for r_, q_, b_ in zip(r, q, b)], .0045, tone(K, 'seam', .12), 'seam', e)
-    return e
+    """a baby's basket with a hood, the small blanket tucked into it; its long side along x, the hood on the left. Nobody is seen in it"""
+    e = K.empty('basket', loc, par=par); e.rotation_euler = (0, 0, rot); e.scale = (s * .72,) * 3; W, D = tone(K, 'wicker', .80, bump=(60, .6, .004)), tone(K, 'weave', .10); t = np.linspace(0, TAU, 90); A, B = .40, .225; f = lambda z: 1 + .16 * z / .22
+    v, h = np.meshgrid(t, np.linspace(0, .22, 12)); surf(K, 'basket', A * f(h) * np.cos(v), B * f(h) * np.sin(v), h, W, .012, par=e); [tube(K, [(A * f(z) * math.cos(q) * 1.012, B * f(z) * math.sin(q) * 1.02, z + .006 * math.sin(q * 22 + i * math.pi)) for q in np.linspace(0, TAU, 132, endpoint=False)], .0042, D, 'weave', e, cyc=True) for i, z in enumerate((.035, .075, .115, .155))]; tube(K, [(A * f(.22) * math.cos(q), B * f(.22) * math.sin(q), .222) for q in t[:-1:3]], .015, W, 'rim', e, cyc=True)
+    p, q = np.meshgrid(np.linspace(0, math.pi, 50), np.linspace(math.radians(14), math.pi / 2 + .10, 26)); X0 = -.02; surf(K, 'hood', X0 - A * 1.10 * np.sin(p) ** .9 * np.sin(math.pi / 2 - q + .0) * 0 - A * 1.12 * np.cos(q) - .02, B * 1.17 * np.cos(p) * np.sin(q) ** .62, .215 + .30 * np.sin(p) * np.sin(q) ** .75, W, .010, par=e)
+    for k in (.34, .62, .86, 1.0): g = math.radians(14) + (math.pi / 2 + .10 - math.radians(14)) * k; tube(K, [(X0 - A * 1.12 * math.cos(g) - .02, B * 1.19 * math.cos(w) * math.sin(g) ** .62, .215 + .306 * math.sin(w) * math.sin(g) ** .75) for w in np.linspace(0, math.pi, 30)], .0045 if k < 1 else .013, D if k < 1 else W, 'rib', e)
+    x, y = np.meshgrid(np.linspace(-1, 1, 70), np.linspace(-1, 1, 50)); r = np.sqrt(np.clip(1 - y ** 2, 0, 1)); m = tone(K, f'{name}{light}', light); surf(K, name, .43 * x * r, .242 * y, .20 + .10 * np.clip(1 - x ** 2 * .8 - y ** 2, 0, 1) ** .6 + .008 * np.sin(x * 9 + y * 6), m, par=e)
+    u, w = np.meshgrid(np.linspace(-1.05, .35, 40), np.linspace(0, 1, 14)); R = 1.075 + .02 * np.sin(u * 14) * w; surf(K, name, A * 1.09 * R * np.cos(u), B * 1.09 * R * np.sin(u) - .010 * w, .236 - (.13 + .018 * np.sin(u * 14)) * w, m, .005, par=e); return e
 def cradle(K, loc=(0, 0, 0), rot=0., s=1., par=None, full=True, light=.50):
     """a wooden cradle on two rockers, its long side along x"""
     e = K.empty('cradle', loc, par=par); e.rotation_euler = (0, 0, rot); e.scale = (s,) * 3; b = K.empty('box', (0, 0, 0), par=e); W, D = tone(K, 'cot', light, bump=(30, .5, .004)), tone(K, 'cotdark', .26)
@@ -44,14 +45,10 @@ V('judged', 'judged', ((.0, -2.75, 4.0), (.0, .22, .30)), ((.0, -2.5, 3.7), (.0,
 def cut(b, K): room(K); h = table(K); knife(K, (.02, -.50, h + .006), .0, 1.5); swaddle(K, (0, .42, h), .0, 1.45); you(K); her(K); sunlight(K, 146, 34, fill=.06)
 V('cut', 'cut', ((.0, -2.0, 2.45), (.0, .16, .62)), ((.0, -1.75, 2.2), (.0, .16, .62)), (38, 38), spot='!blanket', sky='paper')
 @stage
-def hold(b, K):
-    """the blanket pulled from both sides"""
-    room(K); h = table(K, 1.3, 1.0); y, x = np.meshgrid(np.linspace(-1, 1, 160), np.linspace(-1, 1, 60)); L = .92 * y; d = np.clip(np.abs(L) - .66, 0, 1); w = .15 + .20 * np.abs(y) ** 2.0; surf(K, 'blanket', x * w, np.sign(L) * np.minimum(np.abs(L), .672 + .02 * d), h + .012 + (1 - np.clip(d / .02, 0, 1)) * .014 * np.sin(x * 12) * (1.2 - np.abs(y)) - 1.35 * d, tone(K, 'blanket.72', .72), .006)
-    for q in (-.62, -.25, .15, .5): tube(K, [(q * (.15 + .20 * k * k), .64 * k, h + .024) for k in np.linspace(-1, 1, 14)], .004, tone(K, 'seam', .12), 'seam')
-    shoes(K, (0, -1.0, 0), .02, 1.3, light=.26, seed=5); shoes(K, (0, 1.04, 0), math.pi, 1.3, light=.62, seed=8); sunlight(K, 146, 46, fill=.10)
-V('hold', 'hold', ((2.9, -.35, 2.0), (.0, .02, .36)), ((2.7, -.3, 1.9), (.0, .02, .36)), (30, 30), spot='!blanket', sky='paper')
+def hold(b, K): room(K); h = table(K); swaddle(K, (0, -.50, h), -math.pi / 2, 1.4); you(K, -1.30); her(K, 1.40); sunlight(K, 146, 46, fill=.10)
+V('hold', 'hold', ((3.0, -.35, 2.2), (.0, .02, .30)), ((2.8, -.3, 2.1), (.0, .02, .30)), (30, 30), spot='!blanket', sky='paper')
 @stage
-def let(b, K): room(K); h = table(K); swaddle(K, (0, .55, h), 0, 1.4); you(K, -1.30); her(K, 1.40); sunlight(K, 146, 46, fill=.10)
+def let(b, K): room(K); h = table(K); swaddle(K, (0, .50, h), -math.pi / 2, 1.4); you(K, -1.30); her(K, 1.40); sunlight(K, 146, 46, fill=.10)
 V('let', 'let', ((3.0, -.35, 2.2), (.0, .02, .30)), ((2.8, -.3, 2.1), (.0, .02, .30)), (30, 30), spot='!blanket', sky='paper')
 @stage
 def push(b, K): room(K); h = table(K); T = dict(e=swaddle(K, (0, -.45, h), 0, 1.45), h=h); knife(K, (.36, -.15, h + .006), .3, 1.1); you(K); her(K); sunlight(K, 146, 46, fill=.10); return T
@@ -68,19 +65,19 @@ def mv_back(T, K, k, u): T['e'].location = (.10 * math.sin(math.pi * ease(.3, 1.
 V('back', 'back', ((.0, -2.75, 3.8), (.0, .10, .34)), ((.0, -2.3, 3.2), (.0, -.05, .36)), (40, 40), spot='!blanket', sky='paper')
 @stage
 def idle(b, K): room(K); h = table(K); knife(K, (.0, -.52, h + .006), .9, 1.5); sunlight(K, 146, 46, fill=.10)
-V('idle', 'idle', ((.0, -1.55, 1.75), (.0, -.46, .60)), ((.0, -1.45, 1.65), (.0, -.46, .60)), (34, 34), sky='paper')
+V('idle', 'idle', ((.0, -1.55, 1.75), (.0, -.10, .60)), ((.0, -1.45, 1.65), (.0, -.10, .60)), (34, 34), sky='paper')
 @stage
 def home(b, K):
     slab(K, .84, 60, 60, bump=(3, .5, .03)); g = np.random.default_rng(6); [tree(K, x, y, 8, .16 + .10 * g.random(), i, (.44, .60, .34)[i % 3]) for i, (x, y) in enumerate([(-6 + 12 * ((i * .618) % 1), 4.4 + i * .5) for i in range(16)])]; e, q = cradle(K, (0, 0, 0), .22, 1.25); shoes(K, (-.72, -.42, 0), -.9, 1.3, light=.26, seed=5); sunlight(K, 214, 40, fill=.14); return dict(q=q)
 @moves
 def mv_home(T, K, k, u): a = .16 * math.sin(TAU * u * k['secs'] / 2.2); T['q'].rotation_euler = (a, 0, 0); T['q'].location = (0, -.60 * a * .5, 0)
 V('home', 'home', ((.05, -3.1, 1.65), (.0, .2, .62)), ((.04, -2.7, 1.55), (.0, .2, .62)), (36, 36), spot='!blanket', sky='paper')
-cell(0, '0.0 0.1', 'wood')
-cell(1, '0.2 0.3', 'claim')
-cell(2, '1.0', 'judged')
-cell(5, '1.1 1.2', 'cut')
+cell(0, '0.0 0.1', 'wood', sea=1.)
+cell(1, '0.2 0.3', 'claim', sea=1.)
+cell(2, '1.0', 'judged', sea=1.)
+cell(5, '1.1 1.2', 'cut', sea=1.)
 ask(4, ('hold', 'HOLD ON', 'تتمسّكين به'), ('let', 'LET HIM GO', 'تتركينه'))
-cell(3, '2.0 2.1', 'push')
-cell(6, '2.2', 'bare')
-cell(7, '3.0', 'back')
-cell(8, '4.0 4.1 4.2', 'idle home', cut=.42, when='4.0 4.2')
+cell(3, '2.0 2.1', 'push', sea=1.)
+cell(6, '2.2', 'bare', sea=1.)
+cell(7, '3.0', 'back', sea=1.)
+cell(8, '4.0 4.1 4.2', 'idle home', cut=.60, sea=1., when='4.0 4.2')

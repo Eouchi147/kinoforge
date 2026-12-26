@@ -1,4 +1,4 @@
-# The 2D engines of the Noor series on free runners: "window" (Say This), "thread" (The Thread), "manual" (Show Me How), and with social/noor-films/draw.sh "creations", "montage" (You Asked), "story", "kalima". Lives on its branch only.
+# The 2D engines of the Noor series on free runners: "window" (Say This), "thread" (The Thread), "manual" (Show Me How), "comic" (What Would You Do?, panels filmed in Blender), and with social/noor-films/draw.sh "creations", "montage" (You Asked), "story", "kalima". Lives on its branch only.
 # Push social/noor-films/draw.json {"films": [["window", "dua-moon"], ["thread", "khadijah"], ["manual", "wash"]]}: each film is drawn on its own runner by social/noor-<engine>/render.sh from films/<film>.json or .py (the older four from their own files), and comes back silent as drawn-<engine>-<film>.mp4 on the release noor-videos, the shelf Sam made (git got too heavy for them; the website only posts what manifest.json lists). One failed film does not hold back the others; push it again alone. {"films": [], "join": [<run ids>]} only puts the films of earlier runs on the shelf.
 name: noor-draw
 on:
@@ -34,7 +34,7 @@ jobs:
           m, bad = [], []
           for e, f in (D := json.load(open('social/noor-films/draw.json')))['films']:
               old = {'creations': '{}.html', 'montage': '{}.py', 'story': '{}.py', 'kalima': 'films/{}.json'}
-              t = [old[e]] if e in old else ['films/{}.json', 'films/{}.py'] if re.fullmatch('window|thread|manual', e) else []
+              t = [old[e]] if e in old else ['films/{}.json', 'films/{}.py'] if re.fullmatch('window|thread|manual|comic', e) else []
               p = [q for q in (f'social/noor-{e}/' + x.format(f) for x in t) if re.fullmatch(r'[a-z0-9-]+', f) and os.path.exists(q)]
               x = {'e': e, 'f': f, 'p': p[0] if p else '', 'own': e not in old}; (m if p and x not in m else bad).append(x)
           print(len(m), 'films to draw; not found or named twice:', [f"{x['e']}-{x['f']}" for x in bad]); assert m or D.get('join')
@@ -67,6 +67,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
       - run: bash social/noor-films/setup.sh numpy scipy pillow opencv-python-headless numba
+      - name: Blender (the ink comic films its panels)
+        if: matrix.x.e == 'comic'
+        run: pip install -q bpy==5.2.2
       - name: Arabic letters must join (Pillow finds libfribidi on the machine, or not at all)
         run: |
           ok() { python3 -c "from PIL import features; assert features.check('raqm') and features.check('fribidi')" 2> /dev/null; }

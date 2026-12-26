@@ -60,7 +60,7 @@ def grow(b, K):
     sunlight(K, 214, 48, fill=.12); return dict(p=T)
 @moves
 def mv_grow(T, K, k, u): t = u * k['secs']; [setattr(e, 'scale', (max(.001, q * ease(a, a + .7, t)),) * 3) for e, q, a in T['p']]
-V('grow', 'grow', ((.10, -2.0, 1.55), (.0, .95, .10)), ((.06, -2.0, 1.75), (.0, 1.05, .10)), (30, 30), spot='!grass', sky='paper')
+V('grow', 'grow', ((.10, -2.0, 1.55), (.0, .95, .62)), ((.06, -2.0, 1.75), (.0, 1.05, .62)), (30, 30), spot='!grass', sky='paper')
 @stage
 def many(b, K):
     f = hill(K); g = np.random.default_rng(5); P = [(-1.5, 2.6, .3, 0), (1.7, 3.8, 2.7, 1)]; q = 0
@@ -117,11 +117,11 @@ def free(b, K):
 def mv_free(T, K, k, u): q = ease(.2, 2.6, u * k['secs']); T['e'].location[0] = -.0 - 3.6 * q; T['e'].rotation_euler = (0, -2.3 * q, 0)
 V('free', 'free', ((.25, -4.6, 1.25), (0, 1, 1.45)), ((.14, -3.6, 1.30), (0, 1, 1.45)), (38, 38), spot='!grass', sky='black')
 cell(0, '0.0 0.1', 'bag')
-cell(1, '1.0 1.1', 'grow many', cut=.38)
+cell(1, '1.0 1.1', 'grow many', cut=.62, sea=1.)
 cell(2, '1.2', 'back')
 ask(5, ('keep', 'KEEP QUIET', 'تسكت'), ('give', 'GIVE IT ALL', 'تعطيه كل شيء'))
 cell(4, '3.0 3.1 3.2', 'leave', sea=1.)
 cell(3, '3.3', 'none', sea=1.)
 cell(6, '4.0', 'shut')
 cell(7, '4.1', 'hair')
-cell(8, '5.0 5.1', 'free')
+cell(8, '5.0 5.1', 'free', sea=1.)

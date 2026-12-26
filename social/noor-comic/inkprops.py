@@ -195,10 +195,10 @@ def tunic(K, loc, rot=0., s=1., light=.86, par=None, stain=0., name='shirt', see
         for i in range(9): a, q, r = g.random() * TAU, g.uniform(.12, .19) * stain, g.uniform(.004, .013); K.flat('stain', [[(q * math.cos(a) + r * math.cos(w), -.02 + q * math.sin(a) + r * math.sin(w)) for w in np.linspace(0, TAU, 16, endpoint=False)]], .001, 0, D, loc=(.01, 0, .019), par=e)
     return e
 def wheat(K, loc, r, h=.1, n=500, seed=1, s=1., par=None, name='wheat', flat_=False, light=.72, slope=1.):
-    """a heap of grain: the heap, and single grains lying on it"""
+    """a heap of grain: the heap, and single grains lying on it (thing: grain)"""
     g = np.random.default_rng(seed); th, u = np.meshgrid(np.linspace(0, TAU, 90), np.linspace(0, 1, 50)); f = lambda q: h * np.clip(1 - q ** slope, 0, 1); surf(K, name, r * u * np.cos(th), r * u * np.sin(th), f(u) + .006 * s * noise(u * np.cos(th) * 14 + 20, u * np.sin(th) * 14 + 20, seed, 2) * (u < .98), tone(K, f'{name}{light}', light, bump=(120 / s, .8, .004 * s)), loc=loc, par=par); d = K.D.meshes.get('grain_m')
     if d is None: t = np.linspace(0, math.pi, 12); o = K.lathe('x', [(.0042 * math.sin(a) ** .8, -.0095 * math.cos(a)) for a in t], tone(K, 'grain.8', .80), 14); o.modifiers.clear(); d = o.data; d.name = 'grain_m'; K.D.objects.remove(o)
-    for i in range(n): a, q = g.random() * TAU, math.sqrt(g.random()); K.add(name, d, loc=(loc[0] + r * q * math.cos(a), loc[1] + r * q * math.sin(a), loc[2] + float(f(q)) + .0035 * s), rot=(math.pi / 2 + g.uniform(-.25, .25), g.uniform(-.3, .3), g.random() * 6), par=par).scale = (s,) * 3
+    for i in range(round(n * .30)): a, q = g.random() * TAU, math.sqrt(g.random()); K.add('grain', d, loc=(loc[0] + r * q * math.cos(a), loc[1] + r * q * math.sin(a), loc[2] + float(f(q)) + .0035 * s), rot=(math.pi / 2 + g.uniform(-.25, .25), g.uniform(-.3, .3), g.random() * 6), par=par).scale = (s,) * 3
 def tub(K, loc, r=.13, h=.15, light=.40, par=None, name='measure', hoops=2, rot=0.):
     """a wooden measure for grain, held by hoops"""
     e = K.empty('tb', loc, par=par); e.rotation_euler = (0, 0, rot); K.lathe(name, [(0, .010), (r * .90, .010), (r, h), (r * 1.07, h), (r * .98, 0), (0, 0)], tone(K, f'{name}{light}', light, bump=(40, .5, .003)), 70, par=e); D = tone(K, 'iron', .10)

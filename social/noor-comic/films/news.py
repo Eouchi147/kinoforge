@@ -1,7 +1,7 @@
 """The city whispers about a woman, she is your rival, and you are asked what you know. Sahih al-Bukhari 4750, Qur'an 24:12. The one colour is the thread of the whispers, going from window to window. Doors and windows only: nobody is drawn."""
 from inkkit import *
 SPOT = '#7A4FA0'; SOURCE = "Sahih al-Bukhari 4750, Qur'an 24:12"; END = '4.2'
-VERSE = dict(after=3, file='024012', a=.9, b=20.9)
+VERSE = dict(after=3, file='024012', a=.9, b=20.9, ar='لَّوْلَآ إِذْ سَمِعْتُمُوهُ ظَنَّ ٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بِأَنفُسِهِمْ خَيْرًۭا وَقَالُوا۟ هَٰذَآ إِفْكٌۭ مُّبِينٌۭ', en='Why, when you heard it, did not the believing men and believing women think good of one another and say, "This is an obvious falsehood"?', ref="Qur'an 24:12")
 def thread(K, a, b, sag=.10, r=.008, name='thread', n=9, seed=1): a, b = np.array(a, float), np.array(b, float); return tube(K, [tuple(a + (b - a) * q - np.array([0, 0, sag * 4 * q * (1 - q)])) for q in np.linspace(0, 1, n)], r, tone(K, 'hot', .4), name, None, 4)
 def street(K, lit=(), n=5, doors=True, w=1.75):
     """a street of houses facing each other; returns the places of their windows"""
@@ -94,9 +94,9 @@ V('windows', 'windows', ((.10, -4.2, 1.45), (0, 0, 1.75)), ((.08, -3.7, 1.45), (
 cell(0, '0.0', 'web', sea=1.)
 cell(1, '0.1', 'rivals')
 cell(2, '0.2 0.3', 'sill', sea=1.)
-cell(5, '1.0', 'closed')
+cell(5, '1.0', 'closed', sea=1.)
 ask(4, ('tie', 'ADD YOUR WORD', 'تزيدين كلمة'), ('drop', 'PROTECT HER NAME', 'تصونين سمعتها'))
-cell(3, '2.0 2.1 2.2', 'shutters')
+cell(3, '2.0 2.1 2.2', 'shutters', sea=1.)
 cell(6, '3.0', 'torn', sea=1.)
 cell(7, '3.1 v', 'quiet', sea=1.)
 cell(8, '4.0 4.1', 'windows', sea=1.)

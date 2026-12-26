@@ -30,7 +30,7 @@ def circle(b, K): slab(K, .86, 14, 14, bump=(4, .4, .02)); disc(K, 2.62); ring(K
 V('circle', 'circle', ((.0, -3.4, 7.6), (.0, .30, 0)), ((.0, -3.1, 7.0), (.0, .22, 0)), (46, 46))
 @stage
 def gap(b, K): slab(K, .86, 14, 14, bump=(4, .4, .02)); disc(K, 2.62); ring(K); sunlight(K, 146, 46, fill=.12)
-V('gap', 'gap', ((.05, -4.4, 1.9), (0, -1.45, .10)), ((.03, -3.9, 1.65), (0, -1.45, .10)), (44, 44))
+V('gap', 'gap', ((.05, -4.4, 1.9), (0, -1.45, .66)), ((.03, -3.9, 1.65), (0, -1.45, .66)), (44, 44))
 @stage
 def leave(b, K):
     """the same door from inside: the street, bright"""
@@ -40,7 +40,7 @@ V('leave', 'leave', ((.10, -3.3, 1.65), (0, 0, .85)), ((.07, -2.9, 1.58), (0, 0,
 def find(b, K): slab(K, .86, 14, 14, bump=(4, .4, .02)); disc(K, 2.62); O = ring(K); spread(O, 19, 24); e = place(K, -90, 1.62, 6, .92, name='mine'); sunlight(K, 146, 46, fill=.12)
 V('find', 'find', ((.05, -4.2, 2.2), (0, -1.62, .05)), ((.03, -3.8, 2.0), (0, -1.62, .05)), (42, 42), spot='mine')
 @stage
-def home(b, K): slab(K, .84, 30, 30, bump=(3, .4, .03)); [house(K, (d * 3.4, y, 0), 2.6, 2.7, 2.6, -d * math.pi / 2 * -1, seed=i, doorat=0, beams=True) for i, (d, y) in enumerate(((-1, 1.0), (1, 2.2), (-1, 4.6), (1, 5.8), (-1, 8.2), (1, 9.4)))]; shoes(K, (.04, -.55, 0), -.03, 1.5, light=.24, seed=40); sunlight(K, 214, 34, fill=.08)
+def home(b, K): slab(K, .84, 30, 30, bump=(3, .4, .03)); [house(K, (d * 3.4, y, 0), 2.6, 2.7, 2.6, -d * math.pi / 2, seed=i, doorat=0, beams=True) for i, (d, y) in enumerate(((-1, 1.0), (1, 2.2), (-1, 4.6), (1, 5.8), (-1, 8.2), (1, 9.4)))]; shoes(K, (.04, -.55, 0), -.03, 1.5, light=.24, seed=40); sunlight(K, 214, 34, fill=.08)
 V('home', 'home', ((.05, -3.9, 1.7), (0, 1.0, .55)), ((.04, -3.5, 1.62), (0, 1.0, .55)), (34, 34), sky='paper')
 @stage
 def three(b, K):
@@ -49,7 +49,7 @@ def three(b, K):
 def mv_three(T, K, k, u):
     t = u * k['secs']
     for i, o in enumerate(T['o']): q = ease(.1 + i * .45, .55 + i * .45, t); o.location[1] = (.12, -.10, -.32)[i] - 1.6 * (1 - q)
-V('three', 'three', ((.0, -1.35, 2.3), (.0, -.08, 0)), ((.0, -1.15, 2.05), (.0, -.08, 0)), (35, 35))
+V('three', 'three', ((.0, -1.35, 2.3), (.0, .42, 0)), ((.0, -1.15, 2.05), (.0, .42, 0)), (35, 35))
 @stage
 def first(b, K): slab(K, .86, 14, 14, bump=(4, .4, .02)); disc(K, 2.62); O = ring(K); e = place(K, -90, 1.62, 6, .92, name='mine'); sunlight(K, 146, 46, fill=.12); return dict(o=O, e=e)
 @moves
@@ -59,9 +59,9 @@ V('first', 'first', ((.05, -4.6, 2.9), (0, -1.75, .0)), ((.03, -4.4, 2.75), (0, 
 def second(b, K): slab(K, .86, 14, 14, bump=(4, .4, .02)); disc(K, 2.62); O = ring(K); spread(O, 19, 24); place(K, -90, 1.62, 6, .92); e = K.empty('e', (.55, -3.45, 0)); c = place(K, -90, 0, 9); c.parent = e; c.location = (0, 0, 0); sunlight(K, 146, 46, fill=.12); return dict(e=e)
 @moves
 def mv_second(T, K, k, u): T['e'].location = (.55, -3.45 - 1.3 * (1 - ease(.3, 1.3, u * k['secs'])), 0)
-V('second', 'second', ((.40, -6.0, 2.5), (.24, -2.85, .0)), ((.36, -5.7, 2.35), (.24, -2.85, .0)), (42, 42))
+V('second', 'second', ((.40, -6.0, 2.5), (.24, -2.3, .30)), ((.36, -5.7, 2.35), (.24, -2.3, .30)), (42, 42))
 @stage
-def third(b, K): slab(K, .84, 30, 30, bump=(3, .4, .03)); prints(K, walk(.0, -1.5, 12, .50, -.05), .34, 1.5); [house(K, (d * 3.4, y, 0), 2.6, 2.7, 2.6, d * math.pi / 2, seed=i, doorat=0, beams=True) for i, (d, y) in enumerate(((-1, 1.0), (1, 2.2), (-1, 4.6), (1, 5.8), (-1, 8.2), (1, 9.4)))]; sunlight(K, 214, 34, fill=.08)
+def third(b, K): slab(K, .84, 30, 30, bump=(3, .4, .03)); prints(K, walk(.0, -1.5, 12, .50, -.05), .34, 1.5); [house(K, (d * 3.4, y, 0), 2.6, 2.7, 2.6, -d * math.pi / 2, seed=i, doorat=0, beams=True) for i, (d, y) in enumerate(((-1, 1.0), (1, 2.2), (-1, 4.6), (1, 5.8), (-1, 8.2), (1, 9.4)))]; sunlight(K, 214, 34, fill=.08)
 V('third', 'third', ((.05, -3.3, 2.0), (0, .8, .30)), ((.04, -3.0, 1.9), (0, .8, .32)), (33, 33), sky='paper')
 @stage
 def taken(b, K): slab(K, .86, 16, 16, bump=(4, .4, .02)); m = disc(K, 2.62); O = ring(K); spread(O, 19, 24); place(K, -90, 1.62, 6, .92, name='mine'); sunlight(K, 146, 50, fill=.14); return dict(m=m)
@@ -80,10 +80,10 @@ def mv_wide(T, K, k, u): q = ease(.4, 1.7, u * k['secs']); spread(T['o'], 19, 19
 V('wide', 'wide', ((.0, -4.2, 7.6), (.0, .05, 0)), ((.0, -3.9, 7.1), (.0, -.05, 0)), (48, 48), spot='!mat')
 cell(0, '0.0 0.1', 'late')
 cell(1, '0.2', 'circle', sea=1.)
-cell(2, '1.0 1.1', 'gap leave', cut=.52)
+cell(2, '1.0 1.1', 'gap leave', cut=.62)
 ask(5, ('home', 'GO HOME', 'تعود إلى بيتك'), ('find', 'FIND A PLACE', 'تبحث عن مكان'))
-cell(4, '2.0 2.1', 'three first', cut=.42)
-cell(3, '2.2 2.3', 'second third', cut=.52)
+cell(4, '2.0 2.1', 'three first', cut=.62)
+cell(3, '2.2 2.3', 'second third', cut=.62)
 cell(6, '3.0 3.1', 'taken', sea=1.)
 cell(7, '3.2 3.3', 'reach', sea=1.)
 cell(8, '4.0 4.1', 'wide', sea=1.)
