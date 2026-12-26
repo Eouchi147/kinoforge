@@ -17,7 +17,7 @@ jobs:
           echo "m=$(jq -c 'if type == "array" then . else [.] end' social/noor-films/long/go.json)" >> "$GITHUB_OUTPUT"
   film:
     needs: list
-    strategy: { fail-fast: false, max-parallel: 1, matrix: { go: '${{ fromJSON(needs.list.outputs.m) }}' } }
+    strategy: { fail-fast: false, max-parallel: 2, matrix: { go: '${{ fromJSON(needs.list.outputs.m) }}' } }
     name: ${{ matrix.go.film }}
     uses: ./.github/workflows/noor-long-film.yml
     with: { go: '${{ toJSON(matrix.go) }}' }

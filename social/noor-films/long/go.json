@@ -1,6 +1,24 @@
 [
- {"film": "film-cave-piece", "job": "film", "w": 1080, "h": 1920, "shards": 8, "at_once": 6},
- {"film": "film-decree-piece", "job": "film", "w": 1080, "h": 1920, "shards": 8, "at_once": 6},
- {"film": "film-road-piece", "job": "film", "w": 1080, "h": 1920, "shards": 8, "at_once": 6},
- {"film": "film-badr-piece", "job": "film", "w": 1080, "h": 1920, "shards": 8, "at_once": 6}
+ {"film": "days-5", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "culture-housework", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 20},
+ {"film": "real-again", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "days-6", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "culture-colour", "job": "short", "w": 1080, "h": 1920, "shards": 16, "at_once": 20},
+ {"film": "made-camera", "job": "short", "w": 1080, "h": 1920, "shards": 11, "at_once": 20},
+ {"film": "real-family", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "days-7", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "culture-daughters", "job": "short", "w": 1080, "h": 1920, "shards": 13, "at_once": 20},
+ {"film": "real-focus", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "days-8", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "culture-divorce", "job": "short", "w": 1080, "h": 1920, "shards": 17, "at_once": 20},
+ {"film": "made-map", "job": "short", "w": 1080, "h": 1920, "shards": 15, "at_once": 20},
+ {"film": "real-alone", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "days-9", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "culture-funeral", "job": "short", "w": 1080, "h": 1920, "shards": 17, "at_once": 20},
+ {"film": "real-anxiety", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "days-10", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "days-1", "job": "short", "w": 1080, "h": 1920, "shards": 15, "at_once": 20},
+ {"film": "real-unanswered", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "days-2", "job": "short", "w": 1080, "h": 1920, "shards": 12, "at_once": 20},
+ {"film": "real-anger", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20}
 ]

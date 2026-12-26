@@ -157,9 +157,14 @@ def shoot(f, shard, of, w, h, out, still=0):
             c = sc.cycles; c.device = gpu(bpy); c.samples = X['samples']; c.use_adaptive_sampling = True; c.adaptive_threshold = .02; c.adaptive_min_samples = 8; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = X.get('max_bounces', 4); c.sample_clamp_indirect = X.get('clamp_indirect', 4); c.use_light_tree = True
             v = sc.view_settings; v.view_transform = 'AgX'; v.look = X['look']; v.exposure = X.get('exposure', 0); sc.view_layers[0].use_pass_z = True; t0 = time.time(); st = M.build(bpy, dict(W=w, H=h, fps=FPS, duration=M.DURATION)); print(name, 'built', round(time.time() - t0), 's', flush=True); I = r.image_settings
         n = S[i]['frames']; cams = {}
+        q_ = .75 if SHORT(f) and not still and step(name, S[i]['shot']) <= 3 else 1.; w_, h_ = round(w * q_), round(h * q_)  # a short whose things move is drawn picture by picture: three quarters of the size and fewer rays, made larger and a little sharper after; less than half of the time (night room: 186 s became about 80), and between two pictures it is nearly as calm (measured)
+        r.resolution_x, r.resolution_y = w_, h_; c_ = sc.cycles; c_.samples, c_.adaptive_threshold, c_.adaptive_min_samples = (X['samples'], .02, 8) if q_ == 1 else (max(22, min(36, round(X['samples'] * .75))), .035, 6)
+        def full(a):
+            if q_ == 1: return a
+            a = cv2.resize(np.clip(a, 0, 255).astype(np.float32), (w, h), interpolation=cv2.INTER_LANCZOS4); return a * 1.45 - cv2.GaussianBlur(a, (0, 0), 1.1) * .45
         still_ = getattr(M, 'HOLD', 0) and step(name, S[i]['shot']) < 12  # puppets that move from key to key, as in stop motion: the frames between hold the first key
         if hasattr(M, 'LEN'): M.LEN = n / FPS
-        def pose(j): M.shot(st, S[i]['shot'], j / max(1, n - 1)); bpy.context.view_layer.update(); o = sc.camera; return np.array(o.matrix_world), o.data.lens / o.data.sensor_width * w
+        def pose(j): M.shot(st, S[i]['shot'], j / max(1, n - 1)); bpy.context.view_layer.update(); o = sc.camera; return np.array(o.matrix_world), o.data.lens / o.data.sensor_width * w_
         def key(j):
             t1 = time.time(); m, g = pose(j); bpy.ops.render.render(); R = bpy.data.images['Render Result']; p = f'{tmp}/k{j}'
             I.media_type = 'IMAGE'; I.file_format = 'PNG'; I.color_mode = 'RGB'; I.color_depth = '8'; I.compression = 15; R.save_render(p + '.png', scene=sc)
@@ -177,9 +182,9 @@ def shoot(f, shard, of, w, h, out, still=0):
             for j in range(x, y):
                 if j == x: c = A['c']
                 else: m, g = pose(j); c = between.make(A, B, m, g, (j - x) / (y - x), hold=still_)
-                P.stdin.write(np.clip(c + .5, 0, 255).astype(np.uint8)[:, ::side].tobytes())
+                P.stdin.write(np.clip(full(c) + .5, 0, 255).astype(np.uint8)[:, ::side].tobytes())
             A = B; [os.remove(f'{tmp}/k{x}.{e}') for e in ('png', 'npz')]
-        if last: P.stdin.write(np.clip(A['c'] + .5, 0, 255).astype(np.uint8)[:, ::side].tobytes())
+        if last: P.stdin.write(np.clip(full(A['c']) + .5, 0, 255).astype(np.uint8)[:, ::side].tobytes())
         P.stdin.close(); assert P.wait() == 0
 if __name__ == '__main__':
     a = sys.argv

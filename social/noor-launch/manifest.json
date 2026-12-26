@@ -1989,7 +1989,9 @@
     "Juz30",
     "Taraweeh",
     "Islam"
-   ]
+   ],
+   "slot": "16:00",
+   "day_only": true
   },
   {
    "id": "dua-new",

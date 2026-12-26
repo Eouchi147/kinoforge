@@ -3,6 +3,8 @@ title: Night 30: the last night
 youtube: The last night: the 30th part of the Qur'an
 approved: yes
 day: 2027-03-07
+slot: 16:00
+day_only: yes
 seconds: 54.16
 reciter: Ali al-Hudhaify
 tags: Ramadan Quran Juz30 Taraweeh Islam
