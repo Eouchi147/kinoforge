@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, The Cave: all 22 filmed places sent to the free machines in the order of the film, with the mountain as it is today and today's rooms; free
 - Noor trailer: the page under the lamp sent again, the steam of the tea now moves; the queued Cave places were stopped before anything was drawn and go again behind it; free
 - Noor, The Cave: today's street, the courtyard and the open Qur'an sent to the free machines; free
 - Noor, The Cave: the hill where the town is called together sent to the free machines; free

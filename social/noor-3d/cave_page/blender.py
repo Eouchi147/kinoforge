@@ -12,4 +12,4 @@ def frame(bpy, ctx, S, i, t):
         import mathutils; C0, ax, ay, nr = S['pg']; at = lambda x, y, z: tuple(C0 + ax * x + ay * y + nr * z); loc = stage.aim(K, cam, S_(u), at(-.004, -.060, .150), at(.036, -.066, .092), at(-.004, .012, 0), at(.036, -.010, 0), 56, 5.6)
         fw = mathutils.Vector(mix(at(-.004, .012, 0), at(.036, -.010, 0), S_(u))) - mathutils.Vector(loc); fw.normalize(); rt = mathutils.Vector(ax) - fw * fw.dot(mathutils.Vector(ax)); rt.normalize(); cam.rotation_euler = mathutils.Matrix((rt, rt.cross(fw), -fw)).transposed().to_euler()  # the reader's eye: the lines stand level
     else: k = S_(u); stage.aim(K, cam, k, (.16, -1.12, .62), (.03, -.62, .50), (.02, .1, .20), (.0, .03, .155), 28 + 6 * k, 2.8, (0, 0, .2))
-    S['steam'](t, cam.location) if callable(S['steam']) else None
+    S['steam'].draw(t + 9, 1., cam=tuple(cam.location))
