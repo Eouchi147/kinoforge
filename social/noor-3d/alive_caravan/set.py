@@ -12,13 +12,15 @@ def _g(x, y):
     z = .55 * T.nz(x * .016 + 3, y * .016, 4) + far * 5.5 * (T.nz(x * .012, y * .012 + 9, 5) + .35) + .05 * T.nz(x * .25, y * .25, 6)
     w = 7.5 + 2.5 * np.sin(y / 60); r = np.exp(-(np.abs(x - way(y) - 39) / w) ** 2.4) * np.clip((y - 90) / 110, 0, 1) * np.clip((760 - y) / 160, 0, 1) * (.72 + .28 * np.sin(y / 47 - 3.3)); return z + r * (5.4 + 1.6 * T.nz(x * .05, y * .05, 8))
 def ground(x, y): return float(_g(x, y))
+def trail(x, y): q = x - way(y); return sum(np.exp(-((q - f + .25 * np.sin(y * .4 + f)) / .62) ** 2) for f in FILES)  # where the camels go the sand is trodden down
+def trod(x, y): return float(_g(x, y) - .05 * trail(x, y))
 def sand():
     x = cast.Net('desert', .95); p = T.pos; tr = x.n('Attribute', attribute_name='trail').outputs['Fac']
     c = x.tex(f'{H_}/../assets/coast_sand_01/diff.jpg', vec=p(x, 1 / 2.2), box=True).outputs[0]; big = x.ramp(x.noise(p(x, .035), 1., 6), [(.32, (.74, .60, .46)), (.68, (1.04, .92, .76))]); stony = x.ramp(x.noise(p(x, .5), 1., 8), [(.48, (1, 1, 1)), (.62, (.78, .70, .62))])
     base = x.mul(x.mul(c, big), stony); worn = x.mul(base, (.80, .74, .68)); m = x.n('MixRGB'); x.l(tr, m.inputs[0]); x.l(base, m.inputs[1]); x.l(worn, m.inputs[2]); x.l(m.outputs[0], x.p.inputs['Base Color'])
     h1 = x.bump(x.tex(f'{H_}/../assets/coast_sand_01/disp.jpg', True, p(x, 1 / 2.2), True).outputs[0], .03); v = x.n('TexVoronoi'); v.inputs['Scale'].default_value = 1.; x.l(p(x, 3.1), v.inputs['Vector']); k = x.n('Math', operation='MULTIPLY'); x.l(x.ramp(v.outputs[0], [(.0, (0, 0, 0)), (.42, (1, 1, 1))]), k.inputs[0]); x.l(tr, k.inputs[1]); x.l(x.bump(k.outputs[0], .055, 1., x.bump(x.noise(p(x, 1.), 6., 8), .035, 1., h1)), x.p.inputs['Normal']); return x.m
 def land(K):
-    a = np.concatenate([-np.geomspace(60, 900, 70)[::-1], np.linspace(-59, 59, 300), np.geomspace(60, 900, 70)]); b = np.concatenate([-np.geomspace(1, 700, 260)[::-1], np.linspace(1.4, 330, 700), np.geomspace(331, 1100, 160)]); X, Y = np.meshgrid(a, b); X = X + way(Y) * np.exp(-(np.abs(X) / 260) ** 2); Z = _g(X, Y); q = X - way(Y); tr = sum(np.exp(-((q - f + .25 * np.sin(Y * .4 + f)) / .62) ** 2) for f in FILES); Z = Z - .05 * tr; m = sand(); o = K.grid('land', X, Y, Z, m); at = o.data.attributes.new('trail', 'FLOAT', 'POINT'); at.data.foreach_set('value', np.clip(tr, 0, 1).reshape(-1).astype(np.float32)); return o
+    a = np.concatenate([-np.geomspace(60, 900, 70)[::-1], np.linspace(-59, 59, 300), np.geomspace(60, 900, 70)]); b = np.concatenate([-np.geomspace(1, 700, 260)[::-1], np.linspace(1.4, 330, 700), np.geomspace(331, 1100, 160)]); X, Y = np.meshgrid(a, b); X = X + way(Y) * np.exp(-(np.abs(X) / 260) ** 2); Z = _g(X, Y); tr = trail(X, Y); Z = Z - .05 * tr; m = sand(); o = K.grid('land', X, Y, Z, m); at = o.data.attributes.new('trail', 'FLOAT', 'POINT'); at.data.foreach_set('value', np.clip(tr, 0, 1).reshape(-1).astype(np.float32)); return o
 def scatter(K, n=2600, seed=2):
     g = R(seed); RK = [m for m in (prop(K, q) for q in ('namaqualand_boulder_02', 'namaqualand_boulder_05', 'rock_09')) if m]; SH = [m for m in (prop(K, q) for q in ('wild_rooibos_bush', 'shrub_03')) if m]
     for i in range(n):
@@ -57,11 +59,12 @@ class Caravan:
         fur = [(1, 1, 1), (.78, .64, .54), (1.22, 1.16, 1.06), (.52, .42, .36), (.95, .80, .66)]
         for j, f in enumerate(FILES):
             for i in range(n):
-                y0 = -260 + i * GAP + j * 1.7; close = any(a < y0 < b for a, b in near) and j in (1, 2); ph = int(g.integers(9)) * 4; k = 'ride' if (i + (17, 0, 9, 24)[j]) % 31 == 6 else LO[int(g.integers(4))]; a = s.C.add('camel', 'walk', (k, 'halter'), at=(0, 0, 0), phase=ph, ground=ground, path=walk(f, y0), smooth=int(close), fur=fur[int(g.integers(5))]); s.cars.append((a, y0, j))
+                y0 = -260 + i * GAP + j * 1.7; close = any(a < y0 < b for a, b in near) and j in (1, 2); ph = int(g.integers(9)) * 4; k = 'ride' if (i + (17, 0, 9, 24)[j]) % 31 == 6 else LO[int(g.integers(4))]; a = s.C.add('camel', 'walk', (k, 'halter'), at=(0, 0, 0), phase=ph, ground=trod, path=walk(f, y0), smooth=int(close), fur=fur[int(g.integers(5))]); s.cars.append((a, y0, j))
                 if ph not in s.ropes: me = bpy.data.meshes.new('lead'); C = wear.rope((0, -1.64, 1.77), (0, -4.02, 1.78), .30, 16); v, fc, u, m = wear.tube(C, .012, 'rope', 6); me.from_pydata(v.tolist(), [], [tuple(q) for q in fc]); me.materials.append(cast.material('rope')); s.ropes[ph] = me
                 o = bpy.data.objects.new('lead', s.ropes[ph]); bpy.context.scene.collection.objects.link(o); a['rope'] = o
                 if k == 'ride': m = s.C.add(['man', 'elder'][i % 2], 'ride', ('turban', 'veil', 'spear'), phase=ph, smooth=int(close), robe=D[i % 12], head=D[(i * 5 + 1) % 12], at=(0, 0, 1.18), path=walk(f, y0)); m['on'] = a
-                elif men and i % 5 == 2: q = i % 3; m = s.C.add(['man', 'elder', 'man'][q], ['m_walk_neutral', 'm_walk_stroll_01', 'm_walk_slow_01'][q], ('turban', 'veil'), phase=int(g.integers(12)) * 2, cloak=q == 0 or q == 2, smooth=int(close), ground=ground, path=walk(f, y0 - 1.1, -1.35 if i % 2 else 1.35), robe=D[int(g.integers(12))], head=D[int(g.integers(12))], mantle=D[int(g.integers(12))], mantles=float(i % 2))
+                elif men and i % 5 == 2: q = i % 3; m = s.C.add(['man', 'elder', 'man'][q], ['m_walk_neutral', 'm_walk_stroll_01', 'm_walk_slow_01'][q], ('turban', 'veil'), phase=int(g.integers(12)) * 2, cloak=q == 0 or q == 2, smooth=int(close), ground=trod, path=walk(f, y0 - 1.1, -1.35 if i % 2 else 1.35), robe=D[int(g.integers(12))], head=D[int(g.integers(12))], mantle=D[int(g.integers(12))], mantles=float(i % 2))
+        for y0, f, sd, w in ((56.3, -6.5, -.95, 0), (61.4, 6.5, -1.2, 1)): s.C.add(['elder', 'man'][w], ['m_walk_neutral_02', 'm_walk_slow_01'][w], ('turban', 'veil'), phase=8, cloak=True, ground=trod, path=walk(f, y0, sd), robe=['cream', 'teal'][w], head=['madder', 'cream'][w], mantle=['indigo', 'rust'][w], mantles=1.)  # two men beside the goods
         s.S = []
     def guards(s, L):
         """riders with spears: (x from the way, y, degrees, horse?, moves?)"""
