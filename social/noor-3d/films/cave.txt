@@ -118,10 +118,10 @@ verse 221 : hills:morning
 225 : home:bread
 226 227 228 : table:orphan
 chapter: Seven people | سبعة
-230 : lane:door
+230 : door:door
 231 232 233 234 : card:seven
 235 : hills:valley
-236 : lane:whisper
+236 : night:spread
 240 : hill:rise
 241 242 : hill:come
 244 245 : hill:crowd

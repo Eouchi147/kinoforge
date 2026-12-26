@@ -534,7 +534,7 @@
 "frames": 199
 },
 {
-"shot": "lane:door",
+"shot": "door:door",
 "chapter": 6,
 "first": 10305,
 "frames": 97
@@ -550,7 +550,7 @@
 "frames": 84
 },
 {
-"shot": "lane:whisper",
+"shot": "night:spread",
 "first": 10764,
 "frames": 98
 },

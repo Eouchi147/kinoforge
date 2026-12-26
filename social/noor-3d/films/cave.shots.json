@@ -1,7 +1,8 @@
 {
  "night": {
   "hill": 5.7083,
-  "roofs": 4.9583
+  "roofs": 4.9583,
+  "spread": 4.3333
  },
  "valley": {
   "wide": 2.5417,
@@ -134,14 +135,15 @@
   "dawn": 3.9167
  },
  "lane": {
-  "run": 4.0833,
-  "door": 4.2917,
-  "whisper": 4.3333
+  "run": 4.0833
  },
  "street": {
   "window": 4.5417,
   "late": 4.3333,
   "night": 3.375
+ },
+ "door": {
+  "door": 4.2917
  },
  "hill": {
   "rise": 4.6667,
