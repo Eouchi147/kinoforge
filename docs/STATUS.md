@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Little Lantern: 12 of 20 films built in the felt world (noor-3d/felt), not drawn yet; they wait for their voices
 - Arabic takes: 20 to record again after 00:00 UTC, the rest confirmed by large-v3
 - The Last Days 11 to 22: pictures planned and checked, waiting for their voices
 - Noor: posting is paused until the site's database count resets (about 1 Jan 2027); missed films go out each morning after, films with day_only never late

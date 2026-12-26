@@ -1,0 +1,41 @@
+# Everybody, side by side: to look at a puppet after a change (never used in a film).
+CAST = {1: [('girl',), ('boy',), ('gran',)], 2: [('papa',), ('mama',), ('grandpa',)], 3: ['camel'], 4: ['dog', 'lion', 'lion1'], 5: ['elephant', 'donkey'], 6: ['bird', 'hoopoe', 'fish'], 7: ['chick', 'duck', 'snail', 'date'], 8: ['kitten', 'storm', 'mitten']}
+def _cast(n):
+    def f(b, K):
+        S = Box(b, K); S.light('day', (0, 0, .7)); S.sky('day'); S.meadow(n=60000); P = []; W = {3: 2.2}.get(n, 1.); m = CAST[n]
+        for i, w in enumerate(m):
+            x = (i - (len(m) - 1) / 2) * {1: 1.0, 2: 1.0, 4: 1.25, 5: 1.5, 6: .9, 7: .75, 8: 1.15}.get(n, 1.)
+            if isinstance(w, tuple): w = w[0]; p = rabbit(S, dict(girl='#c99a6a', boy='#b98a5e', papa='#a97a4e', mama='#d9b088', gran='#cfc3b2', grandpa='#c4b7a4')[w], dress=dict(girl='#edb23c', boy='teal', papa='#4f7fa0', mama='coral', gran='plum', grandpa='olive')[w], who=w, k=i); p.at(x, 0, 0, US + .25); p.face(.7, 0, 1.); p.wave(.3 * i, .2)
+            elif w == 'camel': p = camel(S, load=3); p.at(0, .6, 0, US + .7); p.nod(-.3, .1, -.2)
+            elif w == 'dog': p = dog(S); p.at(x, 0, 0, US + .5); p.face(.8, 0, 1.)
+            elif w.startswith('lion'): p = lion(S, len(w) - 4); p.at(x, 0, 0, US + .5); p.face(.8, 0, 1.)
+            elif w == 'elephant': p = elephant(S); p.at(x, 0, 0, US + .5); p.face(.8, 0, 1.)
+            elif w == 'donkey': p = donkey(S); p.at(x, 0, 0, US + .5); p.face(.6, 0, 1.)
+            elif w == 'bird': p = bird(S); p.at(x, 0, .3, US + .5); p.flap(.1)
+            elif w == 'hoopoe': p = bird(S, '#d99a62', 'linen', 1, True, .36); p.at(x, 0, 0, US + .7)
+            elif w == 'fish': p = fish(S); p.at(x, 0, .5, US + .9); p.swim(1.)
+            elif w in ('chick', 'duck'): p = chick(S, 0, duck=w == 'duck'); p.at(x, 0, 0, US + .4)
+            elif w == 'snail': p = snail(S); p.at(x, 0, 0, US + .8); p.crawl(1.)
+            elif w == 'date': p = date(S); p.at(x, 0, 0, US + .2); p.face(.9, 0, 1.)
+            elif w == 'kitten': p = kitten(S); p.at(x, 0, 0, US + .4); p.pose(1., yaw=-.2)
+            elif w == 'storm': p = storm(S); p.at(x, 0, .7, US); p.pose(1.)
+            elif w == 'mitten': p = mitten(S); p.at(x, -.1, .7, 2.6)
+            P.append(p)
+        return dict(S=S, P=P)
+    f.__name__ = f'cast{n}'; return stage(f)
+[_cast(n) for n in CAST]
+V(1, 'cast1', ((0, -4.6, 1.0), (0, 0, .78)), ((0, -4.6, 1.0), (0, 0, .78)), stop=0)
+V(2, 'cast2', ((0, -4.6, 1.0), (0, 0, .78)), ((0, -4.6, 1.0), (0, 0, .78)), stop=0)
+V(3, 'cast3', ((0, -7.6, 1.5), (0, 0, 1.2)), ((0, -7.6, 1.5), (0, 0, 1.2)), stop=0)
+V(4, 'cast4', ((0, -4.6, .9), (0, 0, .5)), ((0, -4.6, .9), (0, 0, .5)), stop=0)
+V(5, 'cast5', ((0, -4.6, .9), (0, 0, .6)), ((0, -4.6, .9), (0, 0, .6)), stop=0)
+V(6, 'cast6', ((0, -3.6, .7), (0, 0, .4)), ((0, -3.6, .7), (0, 0, .4)), stop=0)
+V(7, 'cast7', ((0, -3.6, .7), (0, 0, .3)), ((0, -3.6, .7), (0, 0, .3)), stop=0)
+V(8, 'cast8', ((0, -4.6, 1.0), (0, 0, .7)), ((0, -4.6, 1.0), (0, 0, .7)), stop=0)
+V(11, 'cast1', ((-.45, -2.3, 1.05), (-.45, 0, .85)), ((-.45, -2.3, 1.05), (-.45, 0, .85)), stop=0)
+V(12, 'cast2', ((.5, -2.3, 1.05), (.5, 0, .85)), ((.5, -2.3, 1.05), (.5, 0, .85)), stop=0)
+V(13, 'cast3', ((1.0, -4.2, 1.7), (.55, 0, 1.6)), ((1.0, -4.2, 1.7), (.55, 0, 1.6)), stop=0)
+V(14, 'cast4', ((-.6, -2.6, .8), (-.6, 0, .6)), ((-.6, -2.6, .8), (-.6, 0, .6)), stop=0)
+V(16, 'cast6', ((0, -2.4, .7), (0, 0, .4)), ((0, -2.4, .7), (0, 0, .4)), stop=0)
+V(17, 'cast7', ((.4, -2., .6), (.4, 0, .3)), ((.4, -2., .6), (.4, 0, .3)), stop=0)
+V(18, 'cast8', ((-.6, -2.8, 1.1), (-.6, 0, .85)), ((-.6, -2.8, 1.1), (-.6, 0, .85)), stop=0)

@@ -1,0 +1,60 @@
+# Sit down, little storm (numbers 100 to 129): the girl, her little brother, ten blocks, and the storm that wakes up inside her.
+@stage
+def an(b, K):
+    S = Box(b, K); S.light('room', (0, 0, .8)); S.room('#a9c4b4', win=(1.75, 1.75), rug=('gold', 'coral'), rugat=(0, .1, 1.75)); g = rabbit(S, k=0); br = rabbit(S, '#b98a5e', dress='teal', who='boy', k=1); pa = rabbit(S, '#a97a4e', dress='#4f7fa0', who='papa', k=2); st = storm(S); big = storm(S, 1); cs = ('coral', 'gold', 'teal', 'linen', 'plum', '#8fa35a', 'coral', 'blue', 'gold', 'teal'); B = [S.block(c) for c in cs]; q = np.random.default_rng(12); W = [((-1) ** i * q.uniform(1.15, 1.9), q.uniform(-.2, .75), q.uniform(1.2, 2.8), *q.uniform(-7, 7, 3)) for i, _ in enumerate(B)]; S.shelf((-1.75, 1.85, 1.75)); L = S.lamp((-1.75, 1.80, 1.78), .50, 1., 14); cu = S.cushion((0, -.30, .02), 'coral')
+    def tower(n=10, x=.0, y=-.1): [(setattr(o, 'location', (x + .018 * math.sin(i * 2.1), y + .012 * math.cos(i * 1.7), .155 + .262 * i)), setattr(o, 'rotation_euler', (0, 0, .16 * math.sin(i * 2.7))), show(o, i < n)) for i, o in enumerate(B)]
+    def fall(t, x=0., y=-.1):  # each block is pushed, flies, hops once and lies still
+        for i, (o, (vx, vy, vz, *w)) in enumerate(zip(B, W)):
+            z0 = .155 + .262 * i; vz = vz * .55 * (i > 1); t1 = (vz + math.sqrt(vz * vz + 2 * 9.8 * (z0 - .155))) / 9.8; h = max(0, t - .02 * (9 - i)); s = min(h, t1); z = z0 + vz * s - 4.9 * s * s; h2 = h - t1
+            if h2 > 0: vb = min(1.6, .28 * 9.8 * t1); z = .155 + max(0, vb * h2 - 4.9 * h2 * h2)
+            g_ = (h if h2 < 0 else t1 + .45 * (1 - math.exp(-h2 / .35))) / (t1 + .45); o.location = (x + vx * g_, y + vy * g_, max(.155, z)); r_ = min(h, t1 + .22); e_ = [a_ * r_ for a_ in w]; k_ = ease(t1 + .05, t1 + .35, h); o.rotation_euler = tuple(mix(a_, round(a_ / (math.pi / 2)) * math.pi / 2 if n_ < 2 else a_, k_) for n_, a_ in enumerate(e_)); show(o, True)
+    def base(t):
+        g.at(-.85, -.1).stand().look().wave().ears().face(.6, 0, t); br.at(1.1, -.1).stand().look().wave().ears().face(.8, 0, t); br.e.scale = (.78,) * 3; pa.at(0, 9).stand().look().wave().face(.3, 0, t); pa.e.scale = (1.35,) * 3; g.breathe(t); br.breathe(t); st.at(0, 9); st.pose(t, 1., 1.); big.at(0, 9); big.pose(t, 1.5, 1.); tower(10); cu.location = (0, 9, .02); show(cu, True)
+    return dict(S=S, g=g, br=br, pa=pa, st=st, big=big, tower=tower, fall=fall, cu=cu, base=base, L=L)
+def _an_storm(T, t, x, y, z, big=1., cross=1., mood=0, shut=0., a=US): T['st'].at(x + .015 * math.sin(t * 7), y, z + .03 * math.sin(t * 3.1), a).pose(t, big, cross, mood, shut)
+def _f(T, t, u, L): n = seq(u, (0, 1), (.30, 2), (.52, 3), (.57, 4), (.62, 5), (.67, 6), (.72, 7), (.77, 8), (.82, 9), (.88, 10)); T['tower'](n); T['br'].at(0, 9); T['g'].at(-.78, -.1, 0, US + .75).look(.2, .3 * u * 1.3, .05).wave(.6 + 1.7 * u, 1.0 + 1.6 * u, .1, .1).face(.8, 0, t).ears(.3 * math.sin(t * 5))
+V(100, 'an', ((.35, -3.6, .75), (-.25, 0, .90)), ((.25, -4.0, 1.45), (-.25, 0, 1.62)), secs=3.2, f=_f)
+def _f(T, t, u, L): x = mix(2.6, .52, ease(0, .85, u)); T['br'].at(x, -.35, 0, math.pi - .35).step(t, 1 - ease(.8, .9, u), up=.13).face(1, 0, t).wave(1.4 * ease(.5, .9, u), .5, .3, .3).ears(.4 * math.sin(t * 9)); T['g'].at(-.85, -.1, 0, US + .9).look(.5, .12).face(.3, 0, t)
+V(101, 'an', ((.55, -3.9, .95), (.35, 0, 1.18)), ((.40, -3.6, .95), (.25, 0, 1.12)), secs=2.2, step=2, f=_f)
+def _f(T, t, u, L): T['fall'](t * .85); T['br'].at(.62, -.40, 0, math.pi - .35).look(0, .25).face(.6, 0, t, .7).wave(2.2, 2.2, .5, .5).ears(.9); T['g'].at(-1.05, -.05, 0, US + .8).look(.3, .15).face(0, 0, t, .9).wave(1.9, 1.9, .5, .5).ears(1.)
+V(102, 'an', ((.1, -3.9, 1.0), (0, 0, 1.18)), ((0, -3.7, 1.0), (-.1, 0, 1.10)), secs=1.6, step=2, f=_f)
+def _g(T, t, x=0., y=-.3, a=US): T['fall'](9.); T['br'].at(0, 9); return T['g'].at(x, y, 0, a)
+def _f(T, t, u, L): g = _g(T, t); g.look(.05 * math.sin(t * 9) * u, -.12, 0).face(.0, 0, t).wave(.15, .15, .22, .22).ears(-.35 * ease(.3, .6, u)); q = ease(.28, .62, u); _an_storm(T, t, 0, -.62, .42, .04 + .42 * q, 1, 0, 1 - ease(.55, .62, u))
+V(103, 'an', ((0, -3.0, .95), (0, 0, .92)), ((0, -2.5, .85), (0, 0, .82)), secs=3.6, f=_f)
+def _f(T, t, u, L): g = _g(T, t); w = ease(.0, .42, u) * .5 + ease(.55, .92, u) * .5; a = -1.57 + 5.6 * w; _an_storm(T, t, .72 * math.cos(a), -.3 + .55 * math.sin(a), .30 + 1.05 * w, .45 + .25 * w, 1); g.look(.5 * math.cos(a), -.25 + .5 * w).face(.0, 0, t).wave(.2, .2, .25, .25).ears(-.2)
+V(104, 'an', ((0, -3.7, .95), (0, 0, .98)), ((0, -3.5, 1.2), (0, 0, 1.08)), secs=3.2, f=_f)
+def _f(T, t, u, L): g = _g(T, t); q = out(0, .35, u); _an_storm(T, t, 0, -.25, 1.72 + .12 * q, .8 + .75 * q, 1.2); g.look(.08 * math.sin(t * 26), .05).face(0, 0, t, 1.).wave(.3, .3, .5 + .3 * q, .5 + .3 * q).ears(.9 * q)
+V(105, 'an', ((0, -3.4, 1.2), (0, 0, 1.24)), ((0, -3.1, 1.2), (0, 0, 1.26)), secs=1.4, step=2, f=_f)
+def _f(T, t, u, L): g = _g(T, t, 0, -.3, US + .35 * math.sin(t * 4)); q = max(0, math.sin(t * 9)); g.b.location.z = .16 * q; g.face(0, 0, t, .5 + .5 * abs(math.sin(t * 7))).wave(1.2 + .8 * math.sin(t * 9), 1.2 - .8 * math.sin(t * 9), .4, .4).ears(.5 * math.sin(t * 11)); [setattr(j, 'rotation_euler', (0, -1.3 * max(0, math.sin(t * 9 + (0 if s > 0 else math.pi))), 0)) for j, s in g.foot]; [setattr(j.location, 'z', .16 * q) for j, s in g.foot]; _an_storm(T, t, 0, -.25, 1.95 + .1 * q, 1.5, 1.2)
+V(106, 'an', ((.3, -3.7, 1.0), (0, 0, 1.28)), ((-.3, -3.6, 1.0), (0, 0, 1.28)), secs=3.0, step=2, f=_f)
+def _f(T, t, u, L): g = _g(T, t, -.55, -.2, US - .6); g.look(-.4, .3).face(.1, 0, t).wave(.2, .2, .2, .2); _an_storm(T, t, -.05, .1, 1.55, 1., .8)
+V(107, 'an', ((-1.15, -2.2, 1.75), (-1.55, 1.8, 2.22)), ((-1.35, -1.6, 1.80), (-1.68, 1.8, 2.20)), focus=(-1.75, 1.8, 2.0), secs=3.4, f=_f)
+def _f(T, t, u, L): g = _g(T, t); g.look(.1 * math.sin(t * 2), .22).face(.05, 0, t).wave(.2, .2, .25, .25); _an_storm(T, t, .62, -.15, 1.35, 1., 1.)
+V(108, 'an', ((.2, -3.5, .75), (.12, 0, 1.12)), ((.15, -3.2, .75), (.12, 0, 1.10)), secs=2.6, f=_f)
+def _f(T, t, u, L): g = _g(T, t, 0, .25); T['cu'].location = (0, -.62, .02); g.look(0, -.45).face(.15, 0, t).wave(.1, .1); _an_storm(T, t, .75, .3, 1.35, .9, .8)
+V(109, 'an', ((0, -3.1, 1.6), (0, -.2, .85)), ((0, -2.6, 1.3), (0, -.3, .65)), secs=1.6, f=_f)
+def _f(T, t, u, L): g = _g(T, t, 0, -.35); T['cu'].location = (0, -.35, .02); q = ease(.05, .30, u); sq = bump(u, .28, .25); g.sit(q); g.b.location.z += .16 * (1 - 0) * q - .05 * sq; g.b.scale = (1 + .10 * sq, 1 + .10 * sq, 1 - .13 * sq); [setattr(j.location, 'z', j.location.z + .10 * q) for j, _ in g.foot]; g.look(.1, .0).face(.15, 1 if .25 < u < .45 else 0, t).wave(.3, .3, .3 - .15 * u, .3 - .15 * u).ears(-.5 * sq); _an_storm(T, t, .72, -.2, 1.35, .9, .9)
+V(110, 'an', ((.25, -3.4, .85), (.2, 0, .98)), ((.25, -3.3, .85), (.2, 0, .95)), secs=2.2, step=2, f=_f)
+def _sat(T, t, y=-.35): g = _g(T, t, -.2, y); T['cu'].location = (-.2, y, .02); g.sit(1); g.b.location.z += .16; [setattr(j.location, 'z', j.location.z + .10) for j, _ in g.foot]; return g
+def _f(T, t, u, L): g = _sat(T, t); g.look(.55, .25 - .55 * ease(.35, .55, u)).face(.3 + .3 * u, 0, t).wave(.2, .2); q = ease(.30, .52, u); sq = bump(u, .50, .22); _an_storm(T, t, .62, -.45, mix(1.5, .27, q * q), .85, .8, 1 if u > .5 else 0); T['st'].b.scale = (1 + .3 * sq, 1 + .3 * sq, 1 - .4 * sq) if sq > 0 else (1, 1, .88 if u > .5 else 1)
+V(111, 'an', ((.35, -3.3, .85), (.22, 0, 1.0)), ((.3, -2.9, .75), (.22, 0, .82)), secs=3.2, f=_f)
+def _f(T, t, u, L): g = _sat(T, t); g.look(.7, -.05).face(.4, 0, t).wave(.2, .2); _an_storm(T, t, .55, -.75, .25, .75, .45, 1); T['st'].b.scale = (1, 1, .88); T['st'].e.rotation_euler = (0, 0, US + .5 * math.sin(t * 1.6))
+V(112, 'an', ((.45, -2.7, .55), (.3, 0, .72)), ((.45, -2.4, .5), (.35, 0, .66)), secs=1.8, f=_f)
+def _f(T, t, u, L): q = ease(.35, .75, u); g = _g(T, t, 0, -.15, US); T['cu'].location = (0, 1.02, .02); g.sit(1 - q); g.look(.0, .3 * (1 - q)).face(.4, 0, t).wave(.3, .3, .2 + .9 * q, .2 + .9 * q); g.lie(q); g.e.location.z = .27 * q; _an_storm(T, t, .75, -.35, .25, .7, .4, 1); T['st'].b.scale = (1, 1, .85)
+V(113, 'an', ((.3, -2.9, 1.7), (.1, .2, .55)), ((.2, -2.2, 2.6), (.1, .35, .30)), secs=2.6, f=_f)
+def _lay(T, t, x=-.45): g = _g(T, t, x, -.15, US); T['cu'].location = (x, 1.0, .02); g.lie(1).wave(.25, .25, 1.2, 1.2); return g
+def _f(T, t, u, L): g = _lay(T, t, -.35); g.face(.5, 0, t).ears(.1 * math.sin(t * 2)); q = ease(.1, .4, u); _an_storm(T, t, .65, .25, .25 - .10 * q, .7, .35 - .3 * q, 1); T['st'].b.scale = (1 + .25 * q, 1 + .25 * q, .85 - .4 * q)
+V(114, 'an', ((.1, -1.6, 3.4), (.05, .35, 0)), ((.1, -1.3, 3.1), (.05, .35, 0)), stop=8, secs=3.0, f=_f)
+def _f(T, t, u, L): g = _lay(T, t, -.75); q = ease(.05, .30, u); _an_storm(T, t, .1, -.35, .15, .72, .1, 1 if u < .6 else 2, ease(.42, .60, u)); br = 1 + .05 * math.sin(t * 2.2); T['st'].b.scale = (1.25, 1.25, .46 * br); g.face(.7, 1 if u > .7 else 0, t)
+V(115, 'an', ((.25, -1.9, .85), (.0, 0, .42)), ((.2, -1.6, .7), (.02, 0, .36)), secs=3.6, f=_f)
+def _f(T, t, u, L): g = _lay(T, t, -.45); g.look(0, 0, 0).face(.6, 0, t); g.h.rotation_euler = (0, 0, 1.15 * ease(.25, .7, u))
+V(116, 'an', ((.0, -1.5, 2.3), (-.35, .35, .2)), ((.05, -1.4, 2.2), (-.25, .4, .2)), stop=7, secs=1.8, f=_f)
+def _f(T, t, u, L): g = _lay(T, t, -.55); g.face(.7, 0, t).h.rotation_euler = (0, 0, 1.15); r = T['br']; r.at(.55, -.05, 0, US).lie(1).wave(.3 + .1 * math.sin(t * 5), .3, 1.3, 1.3).face(1, 0, t); r.e.location.z = .22; r.h.rotation_euler = (0, 0, -.9 - .1 * math.sin(t * 2)); r.ears(.3 * math.sin(t * 6))
+V(117, 'an', ((.1, -1.7, 2.7), (.02, .35, .1)), ((.05, -1.3, 2.35), (.02, .4, .1)), stop=8, secs=4.2, f=_f)
+def _f(T, t, u, L):
+    T['tower'](seq(u, (0, 0), (.42, 1), (.75, 2))); w = 1 - ease(.25, .4, u); T['g'].at(-.62, -.1, 0, US + .75).sit(1).look(.2, -.15 + .3 * w * abs(math.sin(t * 8))).face(1, 1 if u < .3 else 0, t).wave(.7 + .8 * bump(u, .32, .2), .7, .1, .1).ears(.3 * math.sin(t * 8) * w); T['br'].at(.60, -.1, 0, US - .75).sit(1).look(-.2, -.1 + .3 * w * abs(math.sin(t * 8 + 1))).face(1, 0, t).wave(.7, .7 + .8 * bump(u, .66, .2), .1, .1).ears(.3 * math.sin(t * 8 + 2) * w)
+V(118, 'an', ((0, -3.2, .85), (0, 0, .92)), ((0, -2.8, .75), (0, 0, .80)), secs=3.6, f=_f)
+def _f(T, t, u, L): p = T['pa'].at(0, .1, 0, US); T['g'].at(-1.0, -.55, 0, .7).look(.2, .35).face(.4, 0, t); T['br'].at(1.0, -.55, 0, math.pi - .7).look(-.2, .45).face(.4, 0, t); T['tower'](0); p.look(.06 * math.sin(t * 7), -.05).face(0, 0, t).wave(.15, .15, .35, .35); T['big'].at(0, .1, 2.42 + .03 * math.sin(t * 3), US).pose(t, 1.75, 1.2)
+V(119, 'an', ((0, -4.4, 1.2), (0, 0, 1.62)), ((0, -4.1, 1.2), (0, 0, 1.62)), secs=2.8, step=2, f=_f)
+def _f(T, t, u, L): p = T['pa'].at(0, .1, 0, US); T['tower'](0); q = ease(.28, .55, u); p.sit(q).look(0, -.05).face(.1 + .8 * ease(.6, .85, u), 0, t).wave(.2, .2, .3, .3); T['g'].at(-.92, -.45, 0, US + .5).sit(ease(.10, .3, u)).look(.3, .2).face(.8, 0, t); T['br'].at(.92, -.45, 0, US - .5).sit(ease(.16, .36, u)).look(-.3, .25).face(1, 0, t); z = mix(2.42, .62, ease(.60, .82, u) ** 1.5); sq = bump(u, .80, .16); T['big'].at(mix(0, 0, u), mix(.1, 1.25, ease(.55, .7, u)), z, US).pose(t, 1.7, 1.2 - ease(.6, .9, u) * .9, 1 if u > .7 else 0); T['big'].b.scale = (1 + .2 * sq, 1 + .2 * sq, 1 - .3 * sq)
+V(120, 'an', ((0, -4.2, 1.2), (0, 0, 1.55)), ((0, -3.7, .95), (0, 0, 1.12)), secs=4.6, step=2, f=_f)
