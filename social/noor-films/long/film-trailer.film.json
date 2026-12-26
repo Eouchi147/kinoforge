@@ -3,6 +3,7 @@
 "fps": 24,
 "frames": 1039,
 "fade": 24,
+"open": 0.35,
 "shots": [
 {
 "line": "It started",

@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor: Tonight's Juz drawn (30 of 30), the Names half drawn; trailer: three pictures filmed again
 - Small World: all 19 cities built and checked with words, they wait for their voices; tonight's 945 lines are prepared (after 00:00 UTC)
 - Small World: 17 of 19 cities built and checked with words; Zanzibar and Xi'an are next
 - Noor Small World: 15 of 19 cities built; Samarkand next.
