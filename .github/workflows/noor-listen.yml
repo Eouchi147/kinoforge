@@ -1,5 +1,5 @@
 # When each word of a recited verse is said, so a cut never lands inside a word. Lives on its branch only.
-# Push social/noor-voices/listen.json {"verses": ["027018"]}; the words come back in social/noor-voices/heard/<verse>.json as [start, end, word].
+# {"takes": [...], "name": ".."} hears our own Arabic takes again with the big model. Push social/noor-voices/listen.json {"verses": ["027018"]}; the words come back in social/noor-voices/heard/<verse>.json as [start, end, word].
 name: noor-listen
 on:
   push:
@@ -8,7 +8,9 @@ permissions: { contents: write }
 jobs:
   listen:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 90
+    strategy: { fail-fast: false, matrix: { s: [0, 1, 2, 3] } }
+    env: { SHARD: '${{ matrix.s }}', SHARDS: '4' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
