@@ -7,7 +7,7 @@ H = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(H, '..'); sys.p
 _q = importlib.util.spec_from_file_location('felt_custom', D + '/custom/blender.py'); CU = importlib.util.module_from_spec(_q); _q.loader.exec_module(CU)
 from kit import *; from kin import *
 H = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(H, '..'); mix, ease, out = CU.mix, CU.ease, CU.out
-SETTINGS = dict(samples=40, look='AgX - Medium High Contrast', exposure=.25, max_bounces=4, clamp_indirect=4)
+SETTINGS = dict(samples=14, look='AgX - Medium High Contrast', exposure=.25, max_bounces=4, clamp_indirect=4)
 HOLD = True  # between two key pictures the puppets keep still: the frame comes from the first key alone (film.py)
 LEN = 0  # seconds of the shot in the film, set by film.py; without it the shot's own secs
 DOWN = {105: .10, 106: .11, 119: .05, 120: .12, 331: .13, 332: .16, 344: .17, 205: .10, 211: .12, 216: .12, 217: .12, 218: .12, 219: .08, 404: .03, 406: .13, 408: .13, 412: .10, 416: .15, 494: .03, 617: .05, 619: .04, 622: .03, 623: .04,

@@ -1,0 +1,367 @@
+{
+"film": "made-robot",
+"fps": 24,
+"frames": 2000,
+"fade": 10,
+"shots": [
+{
+"line": "Four musicians",
+"set": "made:90",
+"scene": "made",
+"shot": 90,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 105
+},
+{
+"line": "Eight hundred",
+"set": "made:91",
+"scene": "made",
+"shot": 91,
+"at": 4.148260869565218,
+"pos": 1290,
+"first": 95,
+"frames": 112
+},
+{
+"line": "this boat floated",
+"set": "made:92",
+"scene": "made",
+"shot": 92,
+"at": 8.411304347826087,
+"pos": 1290,
+"first": 197,
+"frames": 123
+},
+{
+"line": "A flute, a",
+"set": "made:93",
+"scene": "made",
+"shot": 93,
+"at": 13.109130434782609,
+"pos": 1290,
+"first": 310,
+"frames": 101
+},
+{
+"line": "Half an hour",
+"set": "made:94",
+"scene": "made",
+"shot": 94,
+"at": 16.937391304347827,
+"pos": 1290,
+"first": 401,
+"frames": 92
+},
+{
+"line": "and nobody had",
+"set": "made:95",
+"scene": "made",
+"shot": 95,
+"at": 20.33086956521739,
+"pos": 1290,
+"first": 483,
+"frames": 78
+},
+{
+"line": "Lift the deck.",
+"set": "made:96",
+"scene": "made",
+"shot": 96,
+"at": 23.17478260869565,
+"pos": 1290,
+"first": 551,
+"frames": 50
+},
+{
+"line": "Water runs into",
+"set": "made:97",
+"scene": "made",
+"shot": 97,
+"at": 24.829130434782606,
+"pos": 1290,
+"first": 591,
+"frames": 112
+},
+{
+"line": "It hits a",
+"set": "made:98",
+"scene": "made",
+"shot": 98,
+"at": 29.092173913043474,
+"pos": 1290,
+"first": 693,
+"frames": 141
+},
+{
+"line": "On that bar",
+"set": "made:99",
+"scene": "made",
+"shot": 99,
+"at": 34.54478260869565,
+"pos": 1290,
+"first": 824,
+"frames": 92
+},
+{
+"line": "Every peg pushes",
+"set": "made:100",
+"scene": "made",
+"shot": 100,
+"at": 37.93826086956521,
+"pos": 1290,
+"first": 906,
+"frames": 122
+},
+{
+"line": "And the flute?",
+"set": "made:101",
+"scene": "made",
+"shot": 101,
+"at": 42.63608695652174,
+"pos": 1290,
+"first": 1018,
+"frames": 120
+},
+{
+"line": "Now pull out",
+"set": "made:102",
+"scene": "made",
+"shot": 102,
+"at": 47.219130434782606,
+"pos": 1290,
+"first": 1128,
+"frames": 123
+},
+{
+"line": "Same machine.",
+"set": "made:103",
+"scene": "made",
+"shot": 103,
+"at": 51.916956521739124,
+"pos": 1290,
+"first": 1241,
+"frames": 60
+},
+{
+"line": "A professor in",
+"set": "made:104",
+"scene": "made",
+"shot": 104,
+"at": 54.006086956521735,
+"pos": 1290,
+"first": 1291,
+"frames": 144
+},
+{
+"line": "It worked.",
+"set": "made:105",
+"scene": "made",
+"shot": 105,
+"at": 59.573478260869564,
+"pos": 1290,
+"first": 1425,
+"frames": 39
+},
+{
+"line": "Did the old",
+"set": "made:106",
+"scene": "made",
+"shot": 106,
+"at": 60.79304347826087,
+"pos": 1290,
+"first": 1454,
+"frames": 123
+},
+{
+"line": "His book thanks",
+"set": "made:107",
+"scene": "made",
+"shot": 107,
+"at": 65.4908695652174,
+"pos": 1290,
+"first": 1567,
+"frames": 162
+},
+{
+"line": "But change the",
+"set": "made:108",
+"scene": "made",
+"shot": 108,
+"at": 71.81304347826087,
+"pos": 1290,
+"first": 1719,
+"frames": 101
+},
+{
+"line": "Press play",
+"set": "made:109",
+"scene": "made",
+"shot": 109,
+"at": 75.64130434782608,
+"pos": 1290,
+"first": 1810,
+"frames": 71
+},
+{
+"line": "Nobody in there",
+"set": "made:110",
+"scene": "made",
+"shot": 110,
+"at": 78.16521739130434,
+"pos": 1290,
+"first": 1871,
+"frames": 129
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Four musicians play. None of them is breathing.",
+"sub": "أربعة موسيقيين يعزفون، ولا أحد منهم يتنفّس.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Eight hundred years ago, in what is now Turkey,",
+"sub": "قبل ثمانمئة عام، في تركيا اليوم،",
+"at": 4.148,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "this boat floated on a pool at a king's party.",
+"sub": "كان هذا القارب يطفو على بركة في مجلس ملك.",
+"at": 8.411,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "A flute, a harp, two tambourines. Then silence.",
+"sub": "مزمار، وقيثارة، ودفّان، ثم صمت.",
+"at": 13.109,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Half an hour later they started again,",
+"sub": "وبعد نصف ساعة عادوا يعزفون،",
+"at": 16.937,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "and nobody had touched them.",
+"sub": "ولم يلمسهم أحد.",
+"at": 20.331,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Lift the deck.",
+"sub": "ارفع سطح القارب.",
+"at": 23.175,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Water runs into a bucket, until it tips over.",
+"sub": "ماء يسيل في دلو، حتى يمتلئ فينقلب.",
+"at": 24.829,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "It hits a wheel, and the wheel turns a long bar.",
+"sub": "فيضرب عجلة، فتدير العجلة عمودًا طويلًا.",
+"at": 29.092,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "On that bar there are little pegs.",
+"sub": "وعلى العمود أوتاد صغيرة.",
+"at": 34.545,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Every peg pushes a rod. Every rod moves a hand.",
+"sub": "كل وتد يدفع قضيبًا، وكل قضيب يحرّك يدًا.",
+"at": 37.938,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And the flute? Water, chasing air through a whistle.",
+"sub": "والمزمار؟ ماء يطرد الهواء في صفّارة.",
+"at": 42.636,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Now pull out one peg, and put it somewhere else.",
+"sub": "والآن انزع وتدًا، وضعه في مكان آخر.",
+"at": 47.219,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Same machine. Different rhythm.",
+"sub": "الآلة نفسها، والإيقاع مختلف.",
+"at": 51.917,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "A professor in England built one of the drummers, and tried it.",
+"sub": "صنع أستاذ في إنجلترا نسخة من أحد ضاربي الدفّ، وجرّب.",
+"at": 54.006,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "It worked.",
+"sub": "فنجح.",
+"at": 59.573,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Did the old engineer know? We will never be sure.",
+"sub": "فهل كان المهندس القديم يعرف؟ لن نعلم يقينًا.",
+"at": 60.793,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "His book thanks the wise men before him, and says nothing about it.",
+"sub": "كتابه يشكر الحكماء من قبله، ولا يقول عن هذا شيئًا.",
+"at": 65.491,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "But change the instructions, and the machine changes.",
+"sub": "لكن غيّر التعليمات، تتغيّر الآلة.",
+"at": 71.813,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Press play on your phone.",
+"sub": "شغّل أيّ مقطع في هاتفك.",
+"at": 75.641,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Nobody in there is breathing either.",
+"sub": "وهناك أيضًا لا أحد يتنفّس.",
+"at": 78.165,
+"secs": 2.959
+}
+]
+}

@@ -107,7 +107,7 @@ def lines(f):
         elif x[0] != '@' and not x.startswith('src '): e, _, a = x.partition(' | '); out.append(('line', e, a, R[e].pop(0) if R.get(e) else len(e.split()) * 60 / 138 + .35))
     while out and out[0][0] == 'rest': out.pop(0)
     while out and out[-1][0] == 'rest': out.pop()
-    return out + [('rest', '@end', '', (2.8 if f.startswith('lantern') else 1.5) if SHORT(f) else 6.)]  # a row @end in the plan gives the last seconds their own picture
+    return out + [('rest', '@end', '', (2.8 if f.startswith('lantern') else 2.2 if f.startswith('made') else 1.5) if SHORT(f) else 6.)]  # a row @end in the plan gives the last seconds their own picture
 def plan(f):
     FADE = 10 if SHORT(f) else 24
     L = lines(f); T = [0.]

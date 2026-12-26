@@ -1,0 +1,340 @@
+{
+"film": "made-water",
+"fps": 24,
+"frames": 2041,
+"fade": 10,
+"shots": [
+{
+"line": "In this town, the",
+"set": "made:60",
+"scene": "made",
+"shot": 60,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 84
+},
+{
+"line": "This is Hama,",
+"set": "made:61",
+"scene": "made",
+"shot": 61,
+"at": 3.278695652173913,
+"pos": 1290,
+"first": 74,
+"frames": 70
+},
+{
+"line": "The river is low",
+"set": "made:62",
+"scene": "made",
+"shot": 62,
+"at": 5.802608695652173,
+"pos": 1290,
+"first": 134,
+"frames": 113
+},
+{
+"line": "And water does",
+"set": "made:63",
+"scene": "made",
+"shot": 63,
+"at": 10.065652173913044,
+"pos": 1290,
+"first": 237,
+"frames": 78
+},
+{
+"line": "The trick is",
+"set": "made:64",
+"scene": "made",
+"shot": 64,
+"at": 12.909565217391306,
+"pos": 1290,
+"first": 305,
+"frames": 133
+},
+{
+"line": "Hang wooden",
+"set": "made:65",
+"scene": "made",
+"shot": 65,
+"at": 18.042173913043477,
+"pos": 1290,
+"first": 428,
+"frames": 91
+},
+{
+"line": "The river pushes",
+"set": "made:66",
+"scene": "made",
+"shot": 66,
+"at": 21.43565217391304,
+"pos": 1290,
+"first": 509,
+"frames": 131
+},
+{
+"line": "The people of",
+"set": "made:67",
+"scene": "made",
+"shot": 67,
+"at": 26.453478260869563,
+"pos": 1290,
+"first": 630,
+"frames": 112
+},
+{
+"line": "One is as tall",
+"set": "made:68",
+"scene": "made",
+"shot": 68,
+"at": 30.71652173913043,
+"pos": 1290,
+"first": 732,
+"frames": 154
+},
+{
+"line": "Wood turned",
+"set": "made:69",
+"scene": "made",
+"shot": 69,
+"at": 36.718695652173906,
+"pos": 1290,
+"first": 876,
+"frames": 131
+},
+{
+"line": "Then a poet",
+"set": "made:70",
+"scene": "made",
+"shot": 70,
+"at": 41.73652173913043,
+"pos": 1290,
+"first": 997,
+"frames": 91
+},
+{
+"line": "The river there",
+"set": "made:71",
+"scene": "made",
+"shot": 71,
+"at": 45.129999999999995,
+"pos": 1290,
+"first": 1078,
+"frames": 92
+},
+{
+"line": "In Arabic,",
+"set": "made:72",
+"scene": "made",
+"shot": 72,
+"at": 48.52347826086956,
+"pos": 1290,
+"first": 1160,
+"frames": 122
+},
+{
+"line": "He wrote:",
+"set": "made:73",
+"scene": "made",
+"shot": 73,
+"at": 53.22130434782608,
+"pos": 1290,
+"first": 1272,
+"frames": 133
+},
+{
+"line": "It felt sorry",
+"set": "made:74",
+"scene": "made",
+"shot": 74,
+"at": 58.35391304347825,
+"pos": 1290,
+"first": 1395,
+"frames": 212
+},
+{
+"line": "In 2025",
+"set": "made:76",
+"scene": "made",
+"shot": 76,
+"at": 66.76521739130433,
+"pos": 1290,
+"first": 1597,
+"frames": 123
+},
+{
+"line": "And the wheels",
+"set": "made:77",
+"scene": "made",
+"shot": 77,
+"at": 71.46304347826086,
+"pos": 1290,
+"first": 1710,
+"frames": 78
+},
+{
+"line": "Then the rain",
+"set": "made:78",
+"scene": "made",
+"shot": 78,
+"at": 74.30695652173911,
+"pos": 1290,
+"first": 1778,
+"frames": 123
+},
+{
+"line": "In this town, silence",
+"set": "made:79",
+"scene": "made",
+"shot": 79,
+"at": 79.00478260869563,
+"pos": 1290,
+"first": 1891,
+"frames": 150
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "In this town, the wheels cry.",
+"sub": "في هذه المدينة، النواعير تبكي.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "This is Hama, in Syria.",
+"sub": "هذه حماة، في سوريا.",
+"at": 3.279,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The river is low, and the gardens are high.",
+"sub": "النهر منخفض، والبساتين مرتفعة.",
+"at": 5.803,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And water does not climb.",
+"sub": "والماء لا يصعد.",
+"at": 10.066,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The trick is older than Islam. Let the river lift itself.",
+"sub": "الحيلة أقدم من الإسلام: دع النهر يرفع نفسه.",
+"at": 12.91,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Hang wooden boxes all around a wheel.",
+"sub": "علّق صناديق من خشب حول عجلة.",
+"at": 18.042,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The river pushes it, and every box comes up full.",
+"sub": "يدفعها النهر، فيصعد كل صندوق ممتلئًا.",
+"at": 21.436,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The people of this town built them like giants.",
+"sub": "وبنى أهل المدينة منها نواعير عملاقة.",
+"at": 26.453,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "One is as tall as seven floors. It carried water to the mosque.",
+"sub": "إحداها بارتفاع سبعة طوابق، كانت تحمل الماء إلى الجامع.",
+"at": 30.717,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "Wood turned against wood, day and night, and it groaned.",
+"sub": "خشب يدور على خشب، ليلًا ونهارًا، ويئنّ.",
+"at": 36.719,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Then a poet came down the road.",
+"sub": "ثم أقبل شاعر من بعيد.",
+"at": 41.737,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The river there is called the Rebel.",
+"sub": "واسم النهر هناك: العاصي.",
+"at": 45.13,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "In Arabic, that is also the word for a sinner.",
+"sub": "والعاصي هو أيضًا المذنب.",
+"at": 48.523,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He wrote: the wheel saw me coming, with all my sins.",
+"sub": "فكتب: وناعورةٍ رقّت لعِظم خطيئتي،",
+"at": 53.221,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "It felt sorry for me, and it wept.",
+"sub": "بكت رحمةً لي ثم باحت بشجوها،",
+"at": 58.354,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Even wood, he said, can cry for a sinner.",
+"sub": "وحسبُك أنّ الخُشبَ تبكي على العاصي.",
+"at": 62.182,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "In 2025 came a great drought. The river ran dry.",
+"sub": "في عام 2025 اشتدّ الجفاف، حتى نضب النهر.",
+"at": 66.765,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And the wheels went silent.",
+"sub": "وسكتت النواعير.",
+"at": 71.463,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Then the rain came back. And the crying began again.",
+"sub": "ثم عاد المطر، وعاد معه البكاء.",
+"at": 74.307,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "In this town, silence is the bad news.",
+"sub": "في هذه المدينة، الصمت هو الخبر السيّئ.",
+"at": 79.005,
+"secs": 3.828
+}
+]
+}

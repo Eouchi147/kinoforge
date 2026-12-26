@@ -129,7 +129,7 @@ class Box:
         if win:
             m = s.mat('wsky', '#ffe9bf' if not night else '#22365a', .5, emit=1.0 if not night else .30); K.box('wp', (ww + .3, .02, wh + .3), m, 0, loc=(wx, y + .30, wz)); s.wsky = m; fr = s.felt('linen')
             if night: s.merge('wst', [egg((wx + q, y + .27, wz + z), (.022, .01, .022)) for q, z in ((-.3, .32), (.2, .40), (.34, .05), (-.12, .1), (-.36, -.2), (.1, -.3))], s.mat('star', '#f6cf6a', .9, emit=1.4))
-            [K.box('fr', q, fr, .02, loc=(wx + a, y - .03, wz + b)) for q, a, b in (((ww + .22, .09, .10), 0, wh / 2), ((ww + .34, .24, .10), 0, -wh / 2), ((.10, .09, wh + .1), ww / 2, 0), ((.10, .09, wh + .1), -ww / 2, 0), ((.045, .05, wh), 0, 0))]  # one bar only: a window here never makes a cross
+            [K.box('fr', q, fr, .02, loc=(wx + a, y - (.03 if q[0] > q[2] else .024), wz + b)) for q, a, b in (((ww + .22, .09, .10), 0, wh / 2), ((ww + .34, .24, .10), 0, -wh / 2), ((.10, .09, wh + .1), ww / 2, 0), ((.10, .09, wh + .1), -ww / 2, 0), ((.045, .05, wh), 0, 0))]  # one bar only: a window here never makes a cross
         if rug: a = np.linspace(0, 2 * math.pi, 100); R = rugat[2]; K.lathe('rug', [(0, .02), (R * .96, .02), (R, 0)], s.felt(rug[0]), 90, loc=(rugat[0], rugat[1], .005)); s.merge('rugr', [tube(np.stack([k * R * np.cos(a), k * R * np.sin(a), 0 * a + .024], 1), .030, 7) for k in (.30, .52, .75, .97)], rug[1], loc=(rugat[0], rugat[1], .005))
         return s
     # ---- things

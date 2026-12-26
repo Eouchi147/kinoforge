@@ -1,0 +1,429 @@
+{
+"film": "made-crank",
+"fps": 24,
+"frames": 2290,
+"fade": 10,
+"shots": [
+{
+"line": "There is a small",
+"set": "made:0",
+"scene": "made",
+"shot": 0,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 107
+},
+{
+"line": "Without it,",
+"set": "made:12",
+"scene": "made",
+"shot": 12,
+"at": 4.26304347826087,
+"pos": 1290,
+"first": 97,
+"frames": 92
+},
+{
+"line": "Let me show",
+"set": "made:13",
+"scene": "made",
+"shot": 13,
+"at": 7.656521739130435,
+"pos": 1290,
+"first": 179,
+"frames": 109
+},
+{
+"line": "A palace,",
+"set": "made:2",
+"scene": "made",
+"shot": 2,
+"at": 11.804782608695653,
+"pos": 1290,
+"first": 278,
+"frames": 81
+},
+{
+"line": "In the workshop",
+"set": "made:14",
+"scene": "made",
+"shot": 14,
+"at": 14.763478260869567,
+"pos": 1290,
+"first": 349,
+"frames": 120
+},
+{
+"line": "The river is",
+"set": "made:15",
+"scene": "made",
+"shot": 15,
+"at": 19.346521739130438,
+"pos": 1290,
+"first": 459,
+"frames": 71
+},
+{
+"line": "The people are",
+"set": "made:16",
+"scene": "made",
+"shot": 16,
+"at": 21.870434782608697,
+"pos": 1290,
+"first": 520,
+"frames": 70
+},
+{
+"line": "And animals walk",
+"set": "made:17",
+"scene": "made",
+"shot": 17,
+"at": 24.394347826086957,
+"pos": 1290,
+"first": 580,
+"frames": 131
+},
+{
+"line": "The wheel goes",
+"set": "made:5",
+"scene": "made",
+"shot": 5,
+"at": 29.41217391304348,
+"pos": 1290,
+"first": 701,
+"frames": 60
+},
+{
+"line": "But a pump",
+"set": "made:18",
+"scene": "made",
+"shot": 18,
+"at": 31.501304347826085,
+"pos": 1290,
+"first": 751,
+"frames": 112
+},
+{
+"line": "How do you",
+"set": "made:4",
+"scene": "made",
+"shot": 4,
+"at": 35.764347826086954,
+"pos": 1290,
+"first": 853,
+"frames": 131
+},
+{
+"line": "He put a pin",
+"set": "made:6",
+"scene": "made",
+"shot": 6,
+"at": 40.78217391304347,
+"pos": 1290,
+"first": 974,
+"frames": 133
+},
+{
+"line": "And a rod",
+"set": "made:19",
+"scene": "made",
+"shot": 19,
+"at": 45.914782608695646,
+"pos": 1290,
+"first": 1097,
+"frames": 81
+},
+{
+"line": "Now watch.",
+"set": "made:20",
+"scene": "made",
+"shot": 20,
+"at": 48.87347826086956,
+"pos": 1290,
+"first": 1168,
+"frames": 100
+},
+{
+"line": "In and out.",
+"set": "made:7",
+"scene": "made",
+"shot": 7,
+"at": 52.61695652173913,
+"pos": 1290,
+"first": 1258,
+"frames": 99
+},
+{
+"line": "People had turned",
+"set": "made:3",
+"scene": "made",
+"shot": 3,
+"at": 56.33043478260869,
+"pos": 1290,
+"first": 1347,
+"frames": 81
+},
+{
+"line": "But in his",
+"set": "made:8",
+"scene": "made",
+"shot": 8,
+"at": 59.28913043478261,
+"pos": 1290,
+"first": 1418,
+"frames": 120
+},
+{
+"line": "And he drew",
+"set": "made:10",
+"scene": "made",
+"shot": 10,
+"at": 63.872173913043476,
+"pos": 1290,
+"first": 1528,
+"frames": 60
+},
+{
+"line": "Every part.",
+"set": "made:21",
+"scene": "made",
+"shot": 21,
+"at": 65.96130434782609,
+"pos": 1290,
+"first": 1578,
+"frames": 149
+},
+{
+"line": "He built a clock",
+"set": "made:11",
+"scene": "made",
+"shot": 11,
+"at": 71.76391304347825,
+"pos": 1290,
+"first": 1717,
+"frames": 181
+},
+{
+"line": "Now turn the",
+"set": "made:22",
+"scene": "made",
+"shot": 22,
+"at": 78.87086956521739,
+"pos": 1290,
+"first": 1888,
+"frames": 173
+},
+{
+"line": "That is how",
+"set": "made:1",
+"scene": "made",
+"shot": 1,
+"at": 85.65782608695652,
+"pos": 1290,
+"first": 2051,
+"frames": 109
+},
+{
+"line": "A river.",
+"set": "made:9",
+"scene": "made",
+"shot": 9,
+"at": 89.80608695652172,
+"pos": 1290,
+"first": 2150,
+"frames": 140
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "There is a small part inside almost every engine.",
+"sub": "في داخل كل محرّك تقريبًا قطعة صغيرة.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Without it, most cars would never move.",
+"sub": "لولاها ما تحرّكت أكثر السيارات.",
+"at": 4.263,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Let me show you where it grew up.",
+"sub": "دعني أريك أين نشأت.",
+"at": 7.657,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "A palace, eight hundred years ago.",
+"sub": "قصر، قبل ثمانمئة عام.",
+"at": 11.805,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "In the workshop, an engineer is thinking about water.",
+"sub": "وفي الورشة، مهندس يفكّر في الماء.",
+"at": 14.763,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The river is down there.",
+"sub": "النهر في الأسفل.",
+"at": 19.347,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The people are up here.",
+"sub": "والناس في الأعلى.",
+"at": 21.87,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And animals walk in circles all day, to lift it.",
+"sub": "والدوابّ تدور طوال اليوم لترفعه.",
+"at": 24.394,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The wheel goes round.",
+"sub": "العجلة تدور.",
+"at": 29.412,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "But a pump has to go in and out.",
+"sub": "لكن المضخّة تحتاج أن تتقدّم وتتأخّر.",
+"at": 31.501,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "How do you turn a circle into a straight line?",
+"sub": "فكيف تحوّل الدائرة إلى خطّ مستقيم؟",
+"at": 35.764,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He put a pin on the wheel, away from the middle.",
+"sub": "وضع مسمارًا على العجلة، بعيدًا عن مركزها.",
+"at": 40.782,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And a rod on the pin.",
+"sub": "وذراعًا على المسمار.",
+"at": 45.915,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Now watch.",
+"sub": "والآن انظر.",
+"at": 48.873,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Round becomes in and out.",
+"sub": "الدوران صار تقدّمًا وتأخّرًا.",
+"at": 50.093,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "In and out. And the water climbs.",
+"sub": "تقدّم، وتأخّر، والماء يصعد.",
+"at": 52.617,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "People had turned handles before him.",
+"sub": "عرف الناس المقابض الدوّارة قبله.",
+"at": 56.33,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But in his machine, it does the work alone.",
+"sub": "لكنها في آلته تعمل وحدها.",
+"at": 59.289,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And he drew everything.",
+"sub": "ورسم كل شيء.",
+"at": 63.872,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Every part. Every size.",
+"sub": "كل قطعة، وكل قياس.",
+"at": 65.961,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "So that a stranger could build it.",
+"sub": "حتى يستطيع غريب أن يصنعها.",
+"at": 68.05,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He built a clock on the back of an elephant, too.",
+"sub": "وصنع أيضًا ساعة على ظهر فيل.",
+"at": 71.764,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Because why not?",
+"sub": "ولمَ لا؟",
+"at": 76.897,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Now turn the machine around.",
+"sub": "والآن اعكس الآلة.",
+"at": 78.871,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Push in and out, and make the wheel turn.",
+"sub": "ادفع إلى الأمام والخلف، فتدور العجلة.",
+"at": 81.395,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "That is how most cars still move today.",
+"sub": "وهكذا تتحرّك أكثر السيارات إلى اليوم.",
+"at": 85.658,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "A river. A thirsty town. One pin.",
+"sub": "نهر، وبلدة عطشى، ومسمار واحد.",
+"at": 89.806,
+"secs": 3.393
+}
+]
+}

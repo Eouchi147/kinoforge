@@ -1,0 +1,419 @@
+{
+"film": "made-algorithm",
+"fps": 24,
+"frames": 2418,
+"fade": 10,
+"shots": [
+{
+"line": "An algorithm",
+"set": "made:150",
+"scene": "made",
+"shot": 150,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 86
+},
+{
+"line": "Do you know",
+"set": "made:151",
+"scene": "made",
+"shot": 151,
+"at": 3.3934782608695655,
+"pos": 1290,
+"first": 76,
+"frames": 92
+},
+{
+"line": "It is a person.",
+"set": "made:152",
+"scene": "made",
+"shot": 152,
+"at": 6.786956521739131,
+"pos": 1290,
+"first": 158,
+"frames": 68
+},
+{
+"line": "Baghdad,",
+"set": "made:153",
+"scene": "made",
+"shot": 153,
+"at": 9.19608695652174,
+"pos": 1290,
+"first": 216,
+"frames": 162
+},
+{
+"line": "And one man",
+"set": "made:154",
+"scene": "made",
+"shot": 154,
+"at": 15.548260869565219,
+"pos": 1290,
+"first": 368,
+"frames": 110
+},
+{
+"line": "A father dies.",
+"set": "made:155",
+"scene": "made",
+"shot": 155,
+"at": 19.696521739130436,
+"pos": 1290,
+"first": 468,
+"frames": 173
+},
+{
+"line": "The Qur'an gives",
+"set": "made:156",
+"scene": "made",
+"shot": 156,
+"at": 26.483478260869564,
+"pos": 1290,
+"first": 631,
+"frames": 159
+},
+{
+"line": "You know some",
+"set": "made:157",
+"scene": "made",
+"shot": 157,
+"at": 32.72086956521739,
+"pos": 1290,
+"first": 780,
+"frames": 133
+},
+{
+"line": "He gave the",
+"set": "made:158",
+"scene": "made",
+"shot": 158,
+"at": 37.853478260869565,
+"pos": 1290,
+"first": 903,
+"frames": 113
+},
+{
+"line": "And then he gave",
+"set": "made:159",
+"scene": "made",
+"shot": 159,
+"at": 42.116521739130434,
+"pos": 1290,
+"first": 1006,
+"frames": 88
+},
+{
+"line": "If something is",
+"set": "made:160",
+"scene": "made",
+"shot": 160,
+"at": 45.39521739130435,
+"pos": 1290,
+"first": 1084,
+"frames": 113
+},
+{
+"line": "If it is the",
+"set": "made:161",
+"scene": "made",
+"shot": 161,
+"at": 49.65826086956522,
+"pos": 1290,
+"first": 1187,
+"frames": 133
+},
+{
+"line": "Step. Step.",
+"set": "made:162",
+"scene": "made",
+"shot": 162,
+"at": 54.79086956521739,
+"pos": 1290,
+"first": 1310,
+"frames": 60
+},
+{
+"line": "It works every",
+"set": "made:163",
+"scene": "made",
+"shot": 163,
+"at": 56.88,
+"pos": 1290,
+"first": 1360,
+"frames": 89
+},
+{
+"line": "One word in",
+"set": "made:164",
+"scene": "made",
+"shot": 164,
+"at": 60.15869565217392,
+"pos": 1290,
+"first": 1439,
+"frames": 164
+},
+{
+"line": "Europe kept",
+"set": "made:165",
+"scene": "made",
+"shot": 165,
+"at": 66.59565217391305,
+"pos": 1290,
+"first": 1593,
+"frames": 99
+},
+{
+"line": "He also wrote",
+"set": "made:166",
+"scene": "made",
+"shot": 166,
+"at": 70.30913043478262,
+"pos": 1290,
+"first": 1682,
+"frames": 163
+},
+{
+"line": "Many people in",
+"set": "made:167",
+"scene": "made",
+"shot": 167,
+"at": 76.66130434782609,
+"pos": 1290,
+"first": 1835,
+"frames": 212
+},
+{
+"line": "Say his name",
+"set": "made:168",
+"scene": "made",
+"shot": 168,
+"at": 85.07260869565216,
+"pos": 1290,
+"first": 2037,
+"frames": 112
+},
+{
+"line": "Algorithm.",
+"set": "made:169",
+"scene": "made",
+"shot": 169,
+"at": 89.33565217391303,
+"pos": 1290,
+"first": 2139,
+"frames": 37
+},
+{
+"line": "He wanted to",
+"set": "made:170",
+"scene": "made",
+"shot": 170,
+"at": 90.44043478260868,
+"pos": 1290,
+"first": 2166,
+"frames": 112
+},
+{
+"line": "And the whole",
+"set": "made:171",
+"scene": "made",
+"shot": 171,
+"at": 94.70347826086955,
+"pos": 1290,
+"first": 2268,
+"frames": 150
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "An algorithm chose this video for you.",
+"sub": "خوارزمية هي التي اختارت لك هذا الفيديو.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Do you know who the algorithm is?",
+"sub": "أتعرف من هو صاحب هذا الاسم؟",
+"at": 3.393,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It is a person.",
+"sub": "إنه إنسان.",
+"at": 6.787,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Baghdad, twelve hundred years ago.",
+"sub": "بغداد، قبل ألف ومئتي عام.",
+"at": 9.196,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "One of the greatest libraries in the world.",
+"sub": "من أعظم مكتبات الدنيا.",
+"at": 11.72,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And one man with a very practical problem.",
+"sub": "ورجل أمامه مشكلة عملية جدًّا.",
+"at": 15.548,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "A father dies. He leaves land, money, three children,",
+"sub": "يموت أب، ويترك أرضًا، ومالًا، وثلاثة أولاد،",
+"at": 19.697,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "a wife, and a debt.",
+"sub": "وزوجة، ودينًا.",
+"at": 23.96,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The Qur'an gives each person a share.",
+"sub": "والقرآن يعطي كل واحد نصيبًا.",
+"at": 26.483,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So who gets how much?",
+"sub": "فكم يأخذ كل واحد؟",
+"at": 29.877,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "You know some of it. You do not know the rest.",
+"sub": "تعرف بعضه، وتجهل بعضه.",
+"at": 32.721,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "He gave the missing number a name: the thing.",
+"sub": "فسمّى العدد المجهول: الشيء.",
+"at": 37.853,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And then he gave you steps.",
+"sub": "ثم أعطاك خطوات.",
+"at": 42.117,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "If something is broken on one side, fix it.",
+"sub": "إن كان في جهة نقص، فاجبره.",
+"at": 45.395,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "If it is the same on both sides, take it away.",
+"sub": "وإن تساوى شيء في الجهتين، فأسقطه.",
+"at": 49.658,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Step. Step. Step. Answer.",
+"sub": "خطوة، فخطوة، فخطوة، ثم الجواب.",
+"at": 54.791,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "It works every time. For anyone.",
+"sub": "وهي تنجح كل مرة، مع أي أحد.",
+"at": 56.88,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One word in the title of his book means: to fix what is broken.",
+"sub": "في عنوان كتابه كلمة معناها: إصلاح المكسور.",
+"at": 60.159,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "Europe kept it. You call it algebra.",
+"sub": "احتفظت بها أوروبا، فقالت: ألجبرا.",
+"at": 66.596,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He also wrote about ten little signs from India.",
+"sub": "وكتب أيضًا عن عشرة رموز صغيرة من الهند.",
+"at": 70.309,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "From zero to nine.",
+"sub": "من الصفر إلى التسعة.",
+"at": 74.572,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Many people in Europe learned them from his book.",
+"sub": "وتعلّمها كثيرون في أوروبا من كتابه.",
+"at": 76.661,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And they called the method by his name.",
+"sub": "وسمّوا الطريقة باسمه.",
+"at": 80.924,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Say his name the way they did in Latin.",
+"sub": "انطق اسمه كما نطقوه باللاتينية.",
+"at": 85.073,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Algorithm.",
+"sub": "ألغوريتمي.",
+"at": 89.336,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "He wanted to share a dead man's money fairly.",
+"sub": "كان يريد أن يقسم الميراث بالعدل.",
+"at": 90.44,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And the whole world runs on his steps.",
+"sub": "والعالم كله يمشي على خطواته.",
+"at": 94.703,
+"secs": 3.828
+}
+]
+}
