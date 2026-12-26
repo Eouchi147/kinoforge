@@ -1,0 +1,198 @@
+{
+"film": "world-sarajevo",
+"fps": 24,
+"frames": 1288,
+"fade": 10,
+"shots": [
+{
+"line": "This clock is",
+"set": "small:300",
+"scene": "small",
+"shot": 300,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 76
+},
+{
+"line": "Every evening, when",
+"set": "small:301",
+"scene": "small",
+"shot": 301,
+"at": 2.958695652173913,
+"pos": 1290,
+"first": 66,
+"frames": 130
+},
+{
+"line": "Sarajevo, in Bosnia.",
+"set": "small:302",
+"scene": "small",
+"shot": 302,
+"at": 7.976521739130435,
+"pos": 1290,
+"first": 186,
+"frames": 50
+},
+{
+"line": "The tower stands",
+"set": "small:303",
+"scene": "small",
+"shot": 303,
+"at": 9.630869565217392,
+"pos": 1290,
+"first": 226,
+"frames": 191
+},
+{
+"line": "But the sunset",
+"set": "small:304",
+"scene": "small",
+"shot": 304,
+"at": 17.172608695652176,
+"pos": 1290,
+"first": 407,
+"frames": 202
+},
+{
+"line": "For fifty years,",
+"set": "small:305",
+"scene": "small",
+"shot": 305,
+"at": 25.14913043478261,
+"pos": 1290,
+"first": 599,
+"frames": 214
+},
+{
+"line": "His grandfather had",
+"set": "small:306",
+"scene": "small",
+"shot": 306,
+"at": 33.67521739130435,
+"pos": 1290,
+"first": 803,
+"frames": 99
+},
+{
+"line": "Why twelve at",
+"set": "small:307",
+"scene": "small",
+"shot": 307,
+"at": 37.388695652173915,
+"pos": 1290,
+"first": 892,
+"frames": 181
+},
+{
+"line": "We say the",
+"set": "small:308",
+"scene": "small",
+"shot": 308,
+"at": 44.49565217391305,
+"pos": 1290,
+"first": 1063,
+"frames": 225
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "This clock is wrong. On purpose.",
+"sub": "هذه الساعة مخطئة، عن قصد.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Every evening, when the sun goes down, it says twelve.",
+"sub": "كل مساء، حين تغرب الشمس، تشير إلى الثانية عشرة.",
+"at": 2.959,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Sarajevo, in Bosnia.",
+"sub": "سراييفو، في البوسنة.",
+"at": 7.977,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The tower stands beside the old mosque.",
+"sub": "يقف البرج بجانب المسجد القديم.",
+"at": 9.631,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It told the whole market when to pray.",
+"sub": "وكان يخبر السوق كلها بمواقيت الصلاة.",
+"at": 13.024,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But the sunset moves a little every day.",
+"sub": "لكن الغروب يتحرّك قليلًا كل يوم.",
+"at": 17.173,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "So the clock has to be moved too.",
+"sub": "فلا بدّ أن تُحرَّك الساعة أيضًا.",
+"at": 21.001,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "For fifty years, one man climbed its seventy six steps,",
+"sub": "على مدى خمسين عامًا، صعد رجل واحد درجاته الستّ والسبعين،",
+"at": 25.149,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "twice a week, to set it by hand.",
+"sub": "مرّتين في الأسبوع، ليضبطها بيده.",
+"at": 29.847,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "His grandfather had done it before him.",
+"sub": "وكان جدّه يفعل ذلك من قبله.",
+"at": 33.675,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Why twelve at sunset?",
+"sub": "ولماذا الثانية عشرة عند الغروب؟",
+"at": 37.389,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Because in the old count, a new day starts then.",
+"sub": "لأن اليوم الجديد، في الحساب القديم، يبدأ عندها.",
+"at": 39.478,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "We say the day is over when it gets dark.",
+"sub": "نحن نقول: انتهى اليوم حين يحلّ الظلام.",
+"at": 44.496,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "This clock says: now it begins.",
+"sub": "وهذه الساعة تقول: الآن بدأ.",
+"at": 49.193,
+"secs": 2.959
+}
+]
+}

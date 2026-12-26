@@ -1,0 +1,228 @@
+{
+"film": "world-samarkand",
+"fps": 24,
+"frames": 1478,
+"fade": 10,
+"shots": [
+{
+"line": "A king cut",
+"set": "small:280",
+"scene": "small",
+"shot": 280,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 136
+},
+{
+"line": "Six hundred years",
+"set": "small:281",
+"scene": "small",
+"shot": 281,
+"at": 5.452608695652174,
+"pos": 1290,
+"first": 126,
+"frames": 91
+},
+{
+"line": "His grandfather had",
+"set": "small:282",
+"scene": "small",
+"shot": 282,
+"at": 8.84608695652174,
+"pos": 1290,
+"first": 207,
+"frames": 92
+},
+{
+"line": "He had a",
+"set": "small:283",
+"scene": "small",
+"shot": 283,
+"at": 12.239565217391306,
+"pos": 1290,
+"first": 289,
+"frames": 149
+},
+{
+"line": "So he built",
+"set": "small:284",
+"scene": "small",
+"shot": 284,
+"at": 18.04217391304348,
+"pos": 1290,
+"first": 428,
+"frames": 225
+},
+{
+"line": "His team listed",
+"set": "small:285",
+"scene": "small",
+"shot": 285,
+"at": 27.00304347826087,
+"pos": 1290,
+"first": 643,
+"frames": 102
+},
+{
+"line": "and got the",
+"set": "small:286",
+"scene": "small",
+"shot": 286,
+"at": 30.831304347826087,
+"pos": 1290,
+"first": 735,
+"frames": 130
+},
+{
+"line": "Then his own",
+"set": "small:287",
+"scene": "small",
+"shot": 287,
+"at": 35.84913043478261,
+"pos": 1290,
+"first": 855,
+"frames": 134
+},
+{
+"line": "The father asked",
+"set": "small:288",
+"scene": "small",
+"shot": 288,
+"at": 40.98173913043478,
+"pos": 1290,
+"first": 979,
+"frames": 122
+},
+{
+"line": "On the road,",
+"set": "small:289",
+"scene": "small",
+"shot": 289,
+"at": 45.6795652173913,
+"pos": 1290,
+"first": 1091,
+"frames": 110
+},
+{
+"line": "In 1908 a",
+"set": "small:290",
+"scene": "small",
+"shot": 290,
+"at": 49.82782608695652,
+"pos": 1290,
+"first": 1191,
+"frames": 143
+},
+{
+"line": "It was still",
+"set": "small:291",
+"scene": "small",
+"shot": 291,
+"at": 55.39521739130434,
+"pos": 1290,
+"first": 1324,
+"frames": 154
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "A king cut this into a hill, to catch the sun.",
+"sub": "شقّ ملك هذا القوس في التلّة، ليصطاد به الشمس.",
+"at": 0.0,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Six hundred years ago, he ruled Samarkand.",
+"sub": "قبل ستة قرون، كان يحكم سمرقند.",
+"at": 5.453,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "His grandfather had conquered city after city.",
+"sub": "كان جدّه يفتح مدينة بعد مدينة.",
+"at": 8.846,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He had a different question.",
+"sub": "أما هو، فكان يشغله سؤال آخر:",
+"at": 12.24,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "How long, exactly, is a year?",
+"sub": "كم طول السنة بالضبط؟",
+"at": 14.763,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So he built a curve of stone, higher than a house,",
+"sub": "فبنى قوسًا من الحجر، أعلى من بيت،",
+"at": 18.042,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "with its foot sunk deep in the rock.",
+"sub": "وغرس قدمه عميقًا في الصخر.",
+"at": 23.175,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "His team listed more than a thousand stars,",
+"sub": "وأحصى فريقه أكثر من ألف نجم،",
+"at": 27.003,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "and got the year right, to less than a minute.",
+"sub": "وقاسوا السنة، فلم يخطئوا فيها دقيقة كاملة.",
+"at": 30.831,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Then his own son went to war with him, and won.",
+"sub": "ثم خرج عليه ابنه، فحاربه وغلبه.",
+"at": 35.849,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The father asked for one thing: to go to Makkah.",
+"sub": "فاستأذنه الأب في الحجّ إلى مكة، فأذن له.",
+"at": 40.982,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "On the road, his son had him killed.",
+"sub": "وفي الطريق، أمر الابن بقتله.",
+"at": 45.68,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "In 1908 a man dug into this hill, and found the curve.",
+"sub": "وفي عام 1908، حفر رجل في هذه التلّة، فوجد القوس.",
+"at": 49.828,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "It was still lined up with the sun at noon.",
+"sub": "وكان ما يزال على خطّ الشمس عند الظهيرة.",
+"at": 55.395,
+"secs": 4.698
+}
+]
+}

@@ -1,0 +1,235 @@
+{
+"film": "world-timbuktu",
+"fps": 24,
+"frames": 1599,
+"fade": 10,
+"shots": [
+{
+"line": "In this city,",
+"set": "small:320",
+"scene": "small",
+"shot": 320,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 217
+},
+{
+"line": "One man here",
+"set": "small:321",
+"scene": "small",
+"shot": 321,
+"at": 8.84608695652174,
+"pos": 1290,
+"first": 207,
+"frames": 202
+},
+{
+"line": "Then an army",
+"set": "small:322",
+"scene": "small",
+"shot": 322,
+"at": 16.822608695652175,
+"pos": 1290,
+"first": 399,
+"frames": 102
+},
+{
+"line": "They took his",
+"set": "small:323",
+"scene": "small",
+"shot": 323,
+"at": 20.65086956521739,
+"pos": 1290,
+"first": 491,
+"frames": 122
+},
+{
+"line": "On the road",
+"set": "small:324",
+"scene": "small",
+"shot": 324,
+"at": 25.348695652173912,
+"pos": 1290,
+"first": 603,
+"frames": 152
+},
+{
+"line": "They kept him",
+"set": "small:325",
+"scene": "small",
+"shot": 325,
+"at": 31.23608695652174,
+"pos": 1290,
+"first": 745,
+"frames": 112
+},
+{
+"line": "People there came",
+"set": "small:326",
+"scene": "small",
+"shot": 326,
+"at": 35.49913043478261,
+"pos": 1290,
+"first": 847,
+"frames": 99
+},
+{
+"line": "When he left,",
+"set": "small:327",
+"scene": "small",
+"shot": 327,
+"at": 39.21260869565217,
+"pos": 1290,
+"first": 936,
+"frames": 194
+},
+{
+"line": "He pulled his",
+"set": "small:328",
+"scene": "small",
+"shot": 328,
+"at": 46.86913043478261,
+"pos": 1290,
+"first": 1120,
+"frames": 151
+},
+{
+"line": "He went home,",
+"set": "small:329",
+"scene": "small",
+"shot": 329,
+"at": 52.75652173913044,
+"pos": 1290,
+"first": 1261,
+"frames": 71
+},
+{
+"line": "In English, that",
+"set": "small:330",
+"scene": "small",
+"shot": 330,
+"at": 55.2804347826087,
+"pos": 1290,
+"first": 1322,
+"frames": 143
+},
+{
+"line": "All those years,",
+"set": "small:331",
+"scene": "small",
+"shot": 331,
+"at": 60.84782608695653,
+"pos": 1290,
+"first": 1455,
+"frames": 144
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "In this city, nothing made more money than books.",
+"sub": "في هذه المدينة، لم تكن تجارة أربح من الكتب.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A traveller wrote that down, five hundred years ago.",
+"sub": "هكذا كتب رحّالة قبل خمسة قرون.",
+"at": 4.263,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "One man here owned sixteen hundred of them.",
+"sub": "كان عند رجل من أهلها ألف وستمئة كتاب.",
+"at": 8.846,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "In my family, he said, nobody has fewer.",
+"sub": "وكان يقول: أنا أقلّ عشيرتي كتبًا.",
+"at": 12.674,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Then an army came from across the desert.",
+"sub": "ثم جاء جيش من وراء الصحراء.",
+"at": 16.823,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They took his books, and led him away in chains.",
+"sub": "فأخذوا كتبه، وساقوه مقيّدًا بالحديد.",
+"at": 20.651,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "On the road he fell off his camel, and broke his leg.",
+"sub": "وفي الطريق سقط عن ظهر الجمل، فانكسرت ساقه.",
+"at": 25.349,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "They kept him far from home for fourteen years.",
+"sub": "وبقي بعيدًا عن بلده أربعة عشر عامًا.",
+"at": 31.236,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "People there came to learn from him.",
+"sub": "وكان الناس يُقبلون عليه ليتعلّموا منه.",
+"at": 35.499,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "When he left, a friend took his hand",
+"sub": "ولمّا رحل، أخذ أحدهم بيده",
+"at": 39.213,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "and prayed that God would bring him back.",
+"sub": "ودعا أن يردّه الله إليهم.",
+"at": 43.041,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He pulled his hand away. May God never bring me back here!",
+"sub": "فانتزع يده بسرعة وقال: لا رجعني الله إلى هذه البلاد.",
+"at": 46.869,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "He went home, to Timbuktu.",
+"sub": "وعاد إلى بلده: تمبكتو.",
+"at": 52.757,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "In English, that name means a place too far away to reach.",
+"sub": "في الإنجليزية، صار اسمها يعني مكانًا أبعد من أن يُبلَغ.",
+"at": 55.28,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "All those years, when he heard it, he cried.",
+"sub": "أما هو، فكان يبكي كلما ذُكرت.",
+"at": 60.848,
+"secs": 4.263
+}
+]
+}

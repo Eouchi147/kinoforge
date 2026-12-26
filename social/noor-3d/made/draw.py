@@ -50,6 +50,10 @@ def w_jer():
     """the deed of the soup kitchen: the words of the film (Small World, Jerusalem), set as one long page"""
     c = C(640, 3200); T = 'فُتح هذا المطبخ عام ١٥٥٢ ومنذ اليوم الأول كان فيه حساء للفقراء بالأرزّ صباحًا وبالبرغل مساءً ومعهما البصل والسمن والحمّص وفيه تسع وأربعون وظيفة وفي بعض الأيام أطعموا ألف إنسان والقرآن يمدح الذين يطعمون الطعام على حبّه مسكينًا ويتيمًا وأسيرًا'
     [c.line([(q, q), (640 - q, q), (640 - q, 3200 - q), (q, 3200 - q)], t=t, close=True) for q, t in ((26, 5), (40, 2))]; return c.para(' '.join([T] * 9), (66, 470, 574, 3120), 52, lead=1.66)
+@art
+def w_tim():
+    """a page of a Timbuktu book: the words of the film (Small World, Timbuktu)"""
+    c = C(900, 1200); T = ' '.join(l[1] for b in json.load(open(f'{H}/../../noor-films/scripts/world-timbuktu.json'))['beats'] for l in b); [c.line([(q, q), (900 - q, q), (900 - q, 1200 - q), (q, 1200 - q)], t=t, close=True) for q, t in ((60, 5), (74, 2))]; return c.para(' '.join([T] * 2), (110, 90, 790, 1100), 46, lead=1.62)
 if __name__ == '__main__':
     import re  # a film's name draws all its pictures
     for n in [k for a in sys.argv[1:] for k in ([q.replace('_', '-') for q in re.findall(r'@art\ndef (\w+)', open(f'{H}/draw/{a}.py').read())] if os.path.exists(f'{H}/draw/{a}.py') else [a])] or DRAW:

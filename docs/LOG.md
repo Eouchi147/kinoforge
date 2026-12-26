@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Small World: Samarkand (12 shots), Sarajevo (9) and Timbuktu (12) built and looked at with their words; the count of cities that are ready is 17 of 19 (the line of the last commit said 15 when it was 14). kit.py got chain() and skies(). World-zanzibar shows a verse (15:46), so its script has it now and it will be recited. verify.sh: only the known director test (librosa missing here). Free.
 - Noor Small World: Istanbul (palaces for sparrows), Java (the pillar of leftovers), Jerusalem (the kitchen that opened in 1552) and Kilwa (the king who gave away his clothes) are built, 15 of 19; new in small/kit.py: bowl, heap, blocks, bundle, soup in jerusalem.py. Every shot was looked at with its words. No cost.
 - Noor, Small World: Cordoba, Delhi, Fez and Granada built and checked with their words (10 of 19). New in the kit: lantern, palm that moves, donkey, toy car, evening sky card, kiosk, arcade, a camera that follows a thing. Granada: the sentence on the walls is now also said by the Arabic speaker.
 - Noor: Show Me How, The Thread, the comics and Say This count their pictures without ffprobe (the farm's machines don't have it since setup.sh stopped using apt: six Show Me How films failed at the last step, exit 127); 12 films sent again. Small World: Cairo built and checked with its words.
