@@ -1,0 +1,21 @@
+# The older NOOR reels, copied from the noor repository's releases to this one's, so the site can play them from here.
+# Free, about three hours (paced under GitHub's upload limit). Safe to run again: only what is missing is copied.
+name: noor-reels
+on:
+  push:
+    branches: ['claude/project-thread-vloxu1']
+    paths: ['social/noor-reels/**']
+permissions:
+  contents: write
+concurrency: { group: noor-reels, cancel-in-progress: false }
+jobs:
+  copy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 social/noor-reels/copy.py
+      - run: python3 social/noor-reels/copy.py --check
