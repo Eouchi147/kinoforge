@@ -85,9 +85,8 @@ def build(bpy, ctx):
         for _ in range(n): A = np.concatenate([A[:1], np.stack([.75 * A[:-1] + .25 * A[1:], .25 * A[:-1] + .75 * A[1:]], 1).reshape(-1, 2), A[-1:]])
         return [tuple(q) for q in A]
     def fire(k, loc, s=1., par=None): o = g(k, K.flame('fl', .040, .0066, 9, loc=loc, par=par)); o.scale = (s,) * 3; o.visible_shadow = False; return o
-    BODY = smooth([(0, 0), (.026, 0), (.034, .002), (.0455, .012), (.045, .021), (.036, .029), (.024, .0325), (.016, .0325), (.0135, .030), (.012, .024), (0, .021)]); NOSE = smooth([(.0135, 0), (.0125, .014), (.0098, .030), (.0088, .038), (.0070, .040), (.0052, .0385), (.0046, .032), (0, .031)])
-    def lamp(k, x, y, z=0., on=True, s=1.):  # a small clay oil lamp, thrown and pinched, and its flame when it is lit
-        e = g(k, K.empty('lp', at(k, x, y, z))); e.scale = (s,) * 3; g(k, K.lathe('lb', BODY, pot, 96, par=e), K.lathe('sp', NOSE, pot, 48, loc=(.034, 0, .015), rot=(0, 1.16, 0), par=e)); q = np.linspace(0, 1, 9); wk = g(k, K.lathe('wk', [(0, 0)] + [(.0021 * (1 - .35 * t), .013 * t) for t in q] + [(0, .0135)], ink, 14, loc=(.068, 0, .0285), rot=(0, .30, 0), par=e))
+    def lamp(k, x, y, z=0., on=True, s=1.):  # a small clay oil lamp with a pinched lip, and its flame when it is lit
+        e = g(k, K.empty('lp', at(k, x, y, z))); e.scale = (s,) * 3; g(k, *K.siraj(par=e))
         if on: P[k + '*'] = P[k]; G.setdefault(k + '*', []); fire(k + '*', (.0715, 0, .0375), 1., e); LP[k] = (x + .066 * s, y, z + .085 * s)
         return e
     def book(k, x, y, z, w, d, h, m, rot=0.):

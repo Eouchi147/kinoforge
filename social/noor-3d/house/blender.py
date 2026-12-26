@@ -78,6 +78,7 @@ def build(bpy, ctx):
         x, y, z = p; b = K.lathe('lamp', [(0, 0), (.036, 0), (.058, .016), (.06, .03), (.034, .042), (.018, .042), (0, .03)], pot, 48, loc=p); sp = K.lathe('spout', [(.017, 0), (.014, .045), (.009, .05), (0, .05)], pot, 20, loc=(x + .045, y, z + .024), rot=(0, 1.25, 0)); m = K.mat('flame' + key, '#ff9d3c', 1, emit=26); v = [(.0001, 0), (.0062, .006), (.0074, .013), (.0052, .024), (.002, .036), (0, .042)]; f = K.lathe('flame', v, m, 20, loc=(x + .094, y, z + .036)); f.visible_shadow = f.visible_diffuse = False; q = K.point((x + .10, y, z + .10), 1, '#ffb978', .03); g(key, b, sp, f, q); LP.setdefault(key, []).append((q, f, s))
     lamp('lamp', (.35, .55, .004)); lamp('lamp2', (-1.9, -.12, .955), .35); lamp('lamp3', (.41, .66, .413)); lamp('lamp4', (-.19, .53, .413)); lamp('lampdoor', (-1.5, 1.35, .004), .9); lamp('lampwin', (1.12, 2.62, 1.13), 1.); lamp('lampfloor', (-1.52, 2.20, .004), .34)
     g('lamp2', K.box('ledge', (.26, .24, .03), wood, .006, loc=(-1.97, -.10, .938)), *[K.box('peg', (.18, .03, .05), dark, .006, loc=(-1.99, -.10 + d, .90), rot=(0, .5, 0)) for d in (-.07, .07)])  # the lamp by the bags stands on a small shelf
+    e = K.empty('near15', (.35, .55, .004)); e.scale = (1.315,) * 3; g('near15', *K.siraj(par=e))  # seen from near (shot 15) the lamp is a real one: a pinched bowl with oil in it
     near = K.flame('flamenear', core=7); near.hide_render = True; fl_ = (LP['lamp'][0][1], LP['lamp'][0][1].data, near.data)
     bowl = lambda s=1.: [(0, 0), (.045 * s, 0), (.05 * s, .008), (.10 * s, .05), (.115 * s, .075), (.108 * s, .076), (.092 * s, .052), (.04 * s, .014), (0, .012)]
     cup = [(0, 0), (.024, 0), (.032, .02), (.034, .06), (.037, .075), (.033, .076), (.029, .058), (.026, .02), (0, .01)]; disc = lambda r, z: [(0, z), (r, z)]; milk = K.mat('milk', '#f6efe0', .25); water = K.mat('water', '#27323a', .04)
@@ -143,6 +144,9 @@ def shot(S, n, u):
         S['n'] = n
         for k, obs in S['G'].items():
             for o in obs: o.hide_render = not (k in on or (k == 'outer' and s['door'] > .3))
+        for o in S['G']['near15']: o.hide_render = n != 15
+        if n == 15: S['G']['lamp'][0].hide_render = S['G']['lamp'][1].hide_render = True
+        S['G']['lamp'][2].location.z = .004 + (.0495 if n == 15 else .036)
         S['door'].rotation_euler.z = s['door']; bg = S['W'].node_tree.nodes['Background']; bg.inputs[0].default_value = lin(L['col']); bg.inputs[1].default_value = L['sky']; o = 'outside' in on; S['sun'].data.energy = .9 if o else L['sun']; S['sun'].data.color = lin('#8fb0ea' if o else L.get('sunc', '#ffffff'))[:3]
         for a, k in ((S['area'], 60), (S['da'], 60 * min(1, s['door']))): a.data.energy = 0 if o else k * L['sky']; a.data.color = lin(L['col'])[:3]
     f, wide, close = S['fl_']; f.data = close if n == 15 else wide  # seen from near, the flame has an inside and an edge

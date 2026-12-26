@@ -26,13 +26,14 @@ def back(z, T, f, g):
             d = z[y, x]; X, Y, Z = (x + .5 - cx) / g * d, -(y + .5 - cy) / g * d, -d; k = max(1e-4, -(T[2, 0] * X + T[2, 1] * Y + T[2, 2] * Z + T[2, 3]))
             mx[y, x], my[y, x], mz[y, x] = (T[0, 0] * X + T[0, 1] * Y + T[0, 2] * Z + T[0, 3]) / k * f + cx - .5, -(T[1, 0] * X + T[1, 1] * Y + T[1, 2] * Z + T[1, 3]) / k * f + cy - .5, k
     return mx, my, mz
-def make(A, B, m, g, u, holes=None):
+def make(A, B, m, g, u, holes=None, hold=False):
+    """hold: the world stands as key A saw it and only the camera moves on; B fills what A could not see"""
     h, w = A['z'].shape; D = np.full((h, w), 1e9, np.float32); inv = np.linalg.inv(m)
-    for S in (A, B): D = np.minimum(D, splat(S['z'], inv @ S['m'], S['f'], g, np.full((h, w), 1e9, np.float32)))
+    for S in (A,) if hold else (A, B): D = np.minimum(D, splat(S['z'], inv @ S['m'], S['f'], g, np.full((h, w), 1e9, np.float32)))
     e = D > 1e8
     if e.any(): D[e] = cv2.dilate(np.where(e, 0, D), np.ones((9, 9)))[e]; D[D < 1e-3] = FAR
     D = np.where(np.abs(cv2.medianBlur(D, 3) / D - 1) > .02, cv2.medianBlur(D, 3), D); num, den, any_ = 0, 0, 0
-    for S, wt in ((A, 1 - u), (B, u)):
+    for S, wt in ((A, 1.), (B, .02)) if hold else ((A, 1 - u), (B, u)):
         mx, my, k = back(D, S['i'] @ m, S['f'], g); c = cv2.remap(S['c'], mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); lo, hi = cv2.remap(S['za'], mx, my, cv2.INTER_NEAREST), cv2.remap(S['zb'], mx, my, cv2.INTER_NEAREST)
         ok = ((k > lo * .975) & (k < hi * 1.025) & (mx > -.6) & (my > -.6) & (mx < w - .4) & (my < h - .4)).astype(np.float32); ok = cv2.GaussianBlur(cv2.erode(ok, np.ones((3, 3))), (0, 0), 1.) + 1e-4; q = (wt * ok + 1e-5)[..., None]; num = num + q * c; den = den + q; any_ = np.maximum(any_, ok)
     if holes is not None: holes.append(float((any_ < .3).mean()))

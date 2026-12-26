@@ -107,7 +107,7 @@ def lines(f):
         elif x[0] != '@' and not x.startswith('src '): e, _, a = x.partition(' | '); out.append(('line', e, a, R[e].pop(0) if R.get(e) else len(e.split()) * 60 / 138 + .35))
     while out and out[0][0] == 'rest': out.pop(0)
     while out and out[-1][0] == 'rest': out.pop()
-    return out + [('rest', '', '', 1.5 if SHORT(f) else 6.)]
+    return out + [('rest', '@end', '', (2.8 if f.startswith('lantern') else 1.5) if SHORT(f) else 6.)]  # a row @end in the plan gives the last seconds their own picture
 def plan(f):
     FADE = 10 if SHORT(f) else 24
     L = lines(f); T = [0.]
@@ -116,7 +116,7 @@ def plan(f):
     for p in P:
         j = next(j for j in range(i, len(L)) if L[j][1] and L[j][0] != 'chapter' and L[j][1].startswith(p[0])); at = T[j]
         if S and L[j - 1][0] == 'chapter' or S and L[j - 1][0] == 'rest' and j > 1 and L[j - 2][0] == 'chapter': at = T[j]  # the chapter's name stands on the last picture of the one before
-        n = used[p[1]] = used.get(p[1], -1) + 1; g = p[1].split(':'); m = (g[0], int(g[1]), None) if len(g) == 2 else SETS[f][p[1]] if p[1] in SETS[f] else print('no scene for', p[1]); S.append(dict(line=p[0], set=p[1], scene=m and m[0], shot=m and (m[1] if len(g) == 2 else m[1] + n if len(m) == 2 else m[1 + n]), at=0. if not S else at, **({'pos': int(p[2])} if SHORT(f) else {}))); i = j + 1
+        n = used[p[1]] = used.get(p[1], -1) + 1; g = p[1].split(':'); m = (g[0], int(g[1]), None) if len(g) == 2 else SETS[f][p[1]] if p[1] in SETS[f] else print('no scene for', p[1]); S.append(dict(line=p[0], set=p[1], scene=m and m[0], shot=m and (m[1] if len(g) == 2 else m[1] + n if len(m) == 2 else m[1 + n]), at=0. if not S else at, **({'pos': int(p[2].split()[0]), **({'ink': p[2].split()[1]} if ' ' in p[2] else {})} if SHORT(f) else {}))); i = j + 1
     N = round(T[-1] * FPS)
     for a, b in zip(S, S[1:] + [None]): s = max(0, round(a['at'] * FPS) - FADE // 2); e = min(N, round(b['at'] * FPS) + FADE // 2) if b else N; a['first'], a['frames'] = s, e - s
     Y = said(f); W = [dict(kind=k, text=t, sub=s, at=round(a, 3), secs=round(d, 3), **({'say': 1} if t in Y else {}), **({'starts': REC[s]['starts']} if k == 'verse' and s in REC else {})) for (k, t, s, d), a in zip(L, T) if k != 'rest']; json.dump(dict(film=f, fps=FPS, frames=N, fade=FADE, shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
@@ -153,6 +153,8 @@ def shoot(f, shard, of, w, h, out, still=0):
             c = sc.cycles; c.device = gpu(bpy); c.samples = X['samples']; c.use_adaptive_sampling = True; c.adaptive_threshold = .02; c.adaptive_min_samples = 8; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = X.get('max_bounces', 4); c.sample_clamp_indirect = X.get('clamp_indirect', 4); c.use_light_tree = True
             v = sc.view_settings; v.view_transform = 'AgX'; v.look = X['look']; v.exposure = X.get('exposure', 0); sc.view_layers[0].use_pass_z = True; t0 = time.time(); st = M.build(bpy, dict(W=w, H=h, fps=FPS, duration=M.DURATION)); print(name, 'built', round(time.time() - t0), 's', flush=True); I = r.image_settings
         n = S[i]['frames']; cams = {}
+        still_ = getattr(M, 'HOLD', 0) and step(name, S[i]['shot']) < 12  # puppets that move from key to key, as in stop motion: the frames between hold the first key
+        if hasattr(M, 'LEN'): M.LEN = n / FPS
         def pose(j): M.shot(st, S[i]['shot'], j / max(1, n - 1)); bpy.context.view_layer.update(); o = sc.camera; return np.array(o.matrix_world), o.data.lens / o.data.sensor_width * w
         def key(j):
             t1 = time.time(); m, g = pose(j); bpy.ops.render.render(); R = bpy.data.images['Render Result']; p = f'{tmp}/k{j}'
@@ -170,7 +172,7 @@ def shoot(f, shard, of, w, h, out, still=0):
             B = between.load(key(y))
             for j in range(x, y):
                 if j == x: c = A['c']
-                else: m, g = pose(j); c = between.make(A, B, m, g, (j - x) / (y - x))
+                else: m, g = pose(j); c = between.make(A, B, m, g, (j - x) / (y - x), hold=still_)
                 P.stdin.write(np.clip(c + .5, 0, 255).astype(np.uint8)[:, ::side].tobytes())
             A = B; [os.remove(f'{tmp}/k{x}.{e}') for e in ('png', 'npz')]
         if last: P.stdin.write(np.clip(A['c'] + .5, 0, 255).astype(np.uint8)[:, ::side].tobytes())

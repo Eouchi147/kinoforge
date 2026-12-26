@@ -41,8 +41,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { pattern: 'p-${{ needs.plan.outputs.film }}-*', path: parts, merge-multiple: true }
       - run: echo "$G" > go.json
-      - run: mkdir -p parts; if [ "$(jq -r '.mac // false' go.json)" = true ]; then gh release download noor-videos -R ${{ github.repository }} -p "$F.*.mkv" -D mac; for p in mac/*.mkv; do q=$(basename $p); cp -n $p parts/${q#$F.}; done; fi  # "mac": pieces drawn by social/noor-films/mac/work.py
       - run: for a in $(jq -r '.also // empty | if type == "array" then .[] else . end' go.json); do gh run download "$a" -R ${{ github.repository }} -p "p-$F-*" -D "more-$a" || gh run download "$a" -R ${{ github.repository }} -p 'p-*' -D "more-$a"; for q in "more-$a"/p-*; do cp -rn "$q/." parts/; done; rm -r "more-$a"; done; ls parts | wc -l  # "also": earlier runs whose finished parts are used again, newest first
+      - run: mkdir -p parts; if [ "$(jq -r '.mac // false' go.json)" = true ]; then gh release download noor-videos -R ${{ github.repository }} -p "$F.*.mkv" -D mac; for p in mac/*.mkv; do q=$(basename $p); cp -n $p parts/${q#$F.}; done; fi  # "mac": pieces drawn by social/noor-films/mac/work.py
       - run: bash social/noor-films/setup.sh numpy opencv-python-headless
       - if: needs.plan.outputs.job == 'stills'
         run: |

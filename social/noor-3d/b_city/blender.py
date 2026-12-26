@@ -18,7 +18,7 @@ SHOTS = [
  V('city', 'gold', ((6, -104, 2.0), (0, -20, 3.4)), ((3, -80, 1.9), (0, -10, 3.4)), (34, 38), (60, 600, '#e2c197', .88), toward=(-.85, .3), sun=5.5, height=.24, sunc='#ffbe84'),
  V('city grave', 'gold', ((60.2, -33.2, 1.15), (62.4, -29.6, .22)), ((61.0, -32.7, .98), (62.4, -29.6, .20)), (36, 40), (40, 500, '#dcbf98', .88), toward=(-.8, .55), sun=5, height=.24, sunc='#ffbe84'),
  V('city grave', 'dusk', ((63.9, -33.0, 1.0), (62.4, -29.4, .3)), ((64.6, -35.6, 1.7), (62.4, -29.4, 1.3)), (36, 31), (60, 700, '#586d86', .9), toward=(-.4, 1), sun=2.2, height=.09, moon=1.6, moonto=(.5, .6, -.5)),
- V('city homelight', 'dusk', ((66.6, -71.2, 1.5), (63.6, -64.2, 1.25)), ((65.9, -69.5, 1.45), (63.6, -64.2, 1.2)), (34, 38), (40, 500, '#4d6078', .9), toward=(.2, 1), sun=.8, height=.06, moon=2.0, moonto=(-.6, .5, -.5))]
+ V('city homelight', 'dusk', ((66.6, -71.2, 1.5), (63.6, -64.2, 1.25)), ((65.9, -69.5, 1.45), (63.6, -64.2, 1.2)), (34, 38), (40, 500, '#4d6078', .9), toward=(.2, 1), sun=.8, height=.06, moon=2.0, moonto=(.55, .75, -.55))]
 RP.SHOTS = SHOTS; DURATION = EACH * len(SHOTS)
 def build(bpy, ctx):
     S = RP.build(bpy, ctx); K, G, M = S['K'], S['G'], bpy.data.materials; rng = np.random.default_rng(31); g = lambda k, *o: (G.setdefault(k, []).extend(x for x in o if x), o[0])[1]; hz = (60, 900, '#1b3552', .9); lm = K.mat('lampw', '#ffb35c', 1, emit=7); st = tile(K, 'hst', 'beige_wall_001', 2.6, '#cdb994', .9, 1.2); hd = ground(K, 'hgr', [('rocky_terrain_02', 22.)], '#a08c6a', hz); S['mats'].append(hd)
