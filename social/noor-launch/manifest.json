@@ -194,7 +194,8 @@
     "Makkah",
     "MythOrTruth",
     "Muslim"
-   ]
+   ],
+   "cover_at": 63.4
   },
   {
    "id": "lantern-ant",
@@ -250,7 +251,8 @@
     "Education",
     "MythOrTruth",
     "Muslim"
-   ]
+   ],
+   "cover_at": 72.2
   },
   {
    "id": "creations-camel",
@@ -334,7 +336,8 @@
     "MythOrTruth",
     "Kindness",
     "Muslim"
-   ]
+   ],
+   "cover_at": 70.9
   },
   {
    "id": "myth-innocent",
@@ -362,7 +365,8 @@
     "MythOrTruth",
     "Quran",
     "Muslim"
-   ]
+   ],
+   "cover_at": 76.5
   },
   {
    "id": "creations-jinn",
