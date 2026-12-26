@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Made by Muslims finished: surgery (27 pictures) and university (21) built and looked at; all 22 films (476 pictures) now wait only for their voices; no cost
 - Made by Muslims: hospital, library, lungs and pox built (22 or so pictures each, looked at as whole sheets and closer), light stone walls in history and hospital, a new fire in the kit, every drawing name checked to be unique; 20 of 22 films built, no cost
 - NOOR Made by Muslims: The dome that listens (made:360-384), One medical book for six hundred years (390-409), He measured the earth from a hill (420-442) and He asked why nations fall (450-471) built and looked at, 16 of 22; round sand tops, a sea box with real water and fish, crown() and mound() in kit.py. Cost 0.
 - 26 Dec: Noor, Made by Muslims: six more films built and checked shot by shot (coffee, soap, paper, tile, star, wings; now 12 of 22). The kit has steam, fire, sacks, cups, a balance; feathered wings that open, a true girih and a Penrose floor; an Arabic word said by the Arabic voice now also shows in this look (over.html plate). Cost 0.

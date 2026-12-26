@@ -19,7 +19,7 @@ def b_surgery():  # the drawings of the tools, large, in rows
     return c
 def _page(K_, side):
     c = C(900, 1180)
-    for i, k in enumerate(K_): y = 270 + 262 * i; _tool(c, k, 330, y - 62, 400, math.pi / 2, 255, 5); c.line([(200, y + 26), (700, y + 26)], 120, 3); c.line([(200 + 130 * (i % 2), y + 62), (700, y + 62)], 120, 3)
+    for i, k in enumerate(K_): y = 270 + 262 * i; _tool(c, k, 210, y - 62, 520, math.pi / 2, 255, 9); c.line([(170, y + 36), (740, y + 36)], 130, 4); c.line([(170 + 130 * (i % 2), y + 68), (740, y + 68)], 130, 4)
     return c
 @art
 def p_tools(): return _page(('knife', 'hook', 'scissors', 'spoon'), 0)  # his page of drawn tools, each with its lines of words
@@ -27,4 +27,6 @@ def p_tools(): return _page(('knife', 'hook', 'scissors', 'spoon'), 0)  # his pa
 def p_tools2(): return _page(('forceps', 'probe', 'saw', 'cautery'), 1)
 @art
 def p_chir():  # the printed Latin book
-    c = C(900, 1180); c.text('Albucasis', (450, 190), 104); c.text('De Chirurgia', (450, 320), 86); c.line([(180, 400), (720, 400)], 190, 4); _tool(c, 'knife', 250, 880, 380, .18, 255, 6); _tool(c, 'scissors', 450, 880, 380, 0, 255, 6); _tool(c, 'hook', 640, 880, 380, -.12, 255, 6); [c.line([(170, y), (730, y)], 125, 3) for y in (960, 1010, 1060)]; return c
+    c = C(900, 1180); c.text('Albucasis', (450, 190), 104); c.text('De Chirurgia', (450, 320), 86); c.line([(180, 400), (720, 400)], 190, 4); _tool(c, 'knife', 250, 880, 380, .18, 255, 9); _tool(c, 'scissors', 450, 880, 380, 0, 255, 9); _tool(c, 'hook', 640, 880, 380, -.12, 255, 9); [c.line([(170, y), (730, y)], 125, 3) for y in (960, 1010, 1060)]; return c
+@art
+def m_cordoba(): return chart(-11, 34.6, 5, 44.6, 1200, towns=(('Cordoba', -4.78, 37.88, 'rm'),), size=74)

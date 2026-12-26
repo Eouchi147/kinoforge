@@ -1,0 +1,367 @@
+{
+"film": "made-university",
+"fps": 24,
+"frames": 2104,
+"fade": 10,
+"shots": [
+{
+"line": "They say a woman",
+"set": "made:630",
+"scene": "made",
+"shot": 630,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 76
+},
+{
+"line": "In Fez, in Morocco,",
+"set": "made:631",
+"scene": "made",
+"shot": 631,
+"at": 2.958695652173913,
+"pos": 1290,
+"first": 66,
+"frames": 151
+},
+{
+"line": "Her father died, and",
+"set": "made:632",
+"scene": "made",
+"shot": 632,
+"at": 8.84608695652174,
+"pos": 1290,
+"first": 207,
+"frames": 102
+},
+{
+"line": "She did not keep",
+"set": "made:633",
+"scene": "made",
+"shot": 633,
+"at": 12.674347826086958,
+"pos": 1290,
+"first": 299,
+"frames": 112
+},
+{
+"line": "And she fasted until",
+"set": "made:634",
+"scene": "made",
+"shot": 634,
+"at": 16.937391304347827,
+"pos": 1290,
+"first": 401,
+"frames": 120
+},
+{
+"line": "People came there to",
+"set": "made:635",
+"scene": "made",
+"shot": 635,
+"at": 21.520434782608696,
+"pos": 1290,
+"first": 511,
+"frames": 123
+},
+{
+"line": "Some call it the",
+"set": "made:636",
+"scene": "made",
+"shot": 636,
+"at": 26.218260869565217,
+"pos": 1290,
+"first": 624,
+"frames": 120
+},
+{
+"line": "Then workers looked under",
+"set": "made:637",
+"scene": "made",
+"shot": 637,
+"at": 30.801304347826086,
+"pos": 1290,
+"first": 734,
+"frames": 92
+},
+{
+"line": "and found a carved",
+"set": "made:638",
+"scene": "made",
+"shot": 638,
+"at": 34.194782608695654,
+"pos": 1290,
+"first": 816,
+"frames": 122
+},
+{
+"line": "And her story? Nobody",
+"set": "made:639",
+"scene": "made",
+"shot": 639,
+"at": 38.89260869565217,
+"pos": 1290,
+"first": 928,
+"frames": 92
+},
+{
+"line": "until more than four",
+"set": "made:640",
+"scene": "made",
+"shot": 640,
+"at": 42.286086956521736,
+"pos": 1290,
+"first": 1010,
+"frames": 102
+},
+{
+"line": "So historians argue. Does",
+"set": "made:641",
+"scene": "made",
+"shot": 641,
+"at": 46.114347826086956,
+"pos": 1290,
+"first": 1102,
+"frames": 154
+},
+{
+"line": "We cannot prove it.",
+"set": "made:642",
+"scene": "made",
+"shot": 642,
+"at": 52.116521739130434,
+"pos": 1290,
+"first": 1246,
+"frames": 68
+},
+{
+"line": "But here is a",
+"set": "made:643",
+"scene": "made",
+"shot": 643,
+"at": 54.525652173913045,
+"pos": 1290,
+"first": 1304,
+"frames": 101
+},
+{
+"line": "Her great grandfather came",
+"set": "made:644",
+"scene": "made",
+"shot": 644,
+"at": 58.353913043478265,
+"pos": 1290,
+"first": 1395,
+"frames": 144
+},
+{
+"line": "She was born in",
+"set": "made:645",
+"scene": "made",
+"shot": 645,
+"at": 63.921304347826094,
+"pos": 1290,
+"first": 1529,
+"frames": 123
+},
+{
+"line": "She had never once",
+"set": "made:646",
+"scene": "made",
+"shot": 646,
+"at": 68.61913043478262,
+"pos": 1290,
+"first": 1642,
+"frames": 102
+},
+{
+"line": "Then, in 2012, they",
+"set": "made:647",
+"scene": "made",
+"shot": 647,
+"at": 72.44739130434783,
+"pos": 1290,
+"first": 1734,
+"frames": 120
+},
+{
+"line": "If a woman builds",
+"set": "made:648",
+"scene": "made",
+"shot": 648,
+"at": 77.0304347826087,
+"pos": 1290,
+"first": 1844,
+"frames": 91
+},
+{
+"line": "write her name down.",
+"set": "made:649",
+"scene": "made",
+"shot": 649,
+"at": 80.42391304347827,
+"pos": 1290,
+"first": 1925,
+"frames": 60
+},
+{
+"line": "Today, while you still",
+"set": "made:650",
+"scene": "made",
+"shot": 650,
+"at": 82.51304347826087,
+"pos": 1290,
+"first": 1975,
+"frames": 129
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "They say a woman built this.",
+"sub": "يقولون إن امرأة بنت هذا المكان.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "In Fez, in Morocco, they have said it for seven hundred years.",
+"sub": "في فاس، بالمغرب، يقولون ذلك منذ سبعمئة عام.",
+"at": 2.959,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Her father died, and left her a fortune.",
+"sub": "مات أبوها، وترك لها مالًا كثيرًا.",
+"at": 8.846,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "She did not keep it. She built a mosque.",
+"sub": "فلم تحتفظ به، بل بنت مسجدًا.",
+"at": 12.674,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And she fasted until the day it was finished.",
+"sub": "وصامت حتى اكتمل البناء.",
+"at": 16.937,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "People came there to pray, and in time, to study.",
+"sub": "جاء الناس ليصلّوا، ثم مع الأيام ليتعلّموا.",
+"at": 21.52,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Some call it the oldest university in the world.",
+"sub": "ويرى بعضهم أنه أقدم جامعة في العالم.",
+"at": 26.218,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then workers looked under some old plaster,",
+"sub": "ثم أزال العمّال جصًّا قديمًا،",
+"at": 30.801,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "and found a carved board with another name. A prince.",
+"sub": "فوجدوا لوحًا منقوشًا عليه اسم آخر: اسم أمير.",
+"at": 34.195,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And her story? Nobody wrote it down",
+"sub": "أما قصتها فلم يكتبها أحد",
+"at": 38.893,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "until more than four hundred years after her.",
+"sub": "إلا بعد أكثر من أربعمئة عام من زمنها.",
+"at": 42.286,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "So historians argue. Does the board belong here? Did she live at all?",
+"sub": "لذلك يختلف المؤرّخون: أهذا مكان اللوح أصلًا؟ وهل عاشت هي حقًّا؟",
+"at": 46.114,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "We cannot prove it.",
+"sub": "لا نملك دليلًا قاطعًا.",
+"at": 52.117,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "But here is a woman we can prove.",
+"sub": "لكن إليك امرأة لا شكّ فيها.",
+"at": 54.526,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Her great grandfather came to Fez on a donkey, to study there.",
+"sub": "جاء جدّها الأكبر إلى فاس على حمار، ليدرس هناك.",
+"at": 58.354,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "She was born in that city, and became an architect.",
+"sub": "ووُلدت هي في المدينة، وصارت مهندسة معمارية.",
+"at": 63.921,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "She had never once been inside its library.",
+"sub": "ولم تدخل مكتبة الجامع قطّ،",
+"at": 68.619,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Then, in 2012, they asked her to save it.",
+"sub": "حتى طُلب منها عام 2012 أن تنقذها.",
+"at": 72.447,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "If a woman builds something near you,",
+"sub": "إذا بنت امرأة شيئًا بقربك،",
+"at": 77.03,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "write her name down.",
+"sub": "فاكتب اسمها.",
+"at": 80.424,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Today, while you still know it.",
+"sub": "اليوم، وأنت ما زلت تعرفه.",
+"at": 82.513,
+"secs": 2.959
+}
+]
+}
