@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- The Road: the lane of Makkah (evening, tied doors, loaded animals, the noon knock, the armed men at night) sent to be filmed
 - The Road: the narrow valley where a family was shut in, and the rooms with the lamp that goes out and the empty bed, sent to be filmed
 - Noor trailer: one lost part of the street scene (a dropped download on the runner) sent again; run 51992715783 keeps the other 19
 - Noor long films, The Road: the coast at night (road_shore): a real moving sea, an old sewn boat, coins, the hunters who come too late, sails, the green coast at dawn.
