@@ -1,0 +1,191 @@
+{
+"film": "world-java",
+"fps": 24,
+"frames": 1272,
+"fade": 10,
+"shots": [
+{
+"line": "Three of these",
+"set": "small:220",
+"scene": "small",
+"shot": 220,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 86
+},
+{
+"line": "The fourth is",
+"set": "small:221",
+"scene": "small",
+"shot": 221,
+"at": 3.3934782608695655,
+"pos": 1290,
+"first": 76,
+"frames": 89
+},
+{
+"line": "This is the",
+"set": "small:222",
+"scene": "small",
+"shot": 222,
+"at": 6.672173913043479,
+"pos": 1290,
+"first": 155,
+"frames": 133
+},
+{
+"line": "It is more",
+"set": "small:223",
+"scene": "small",
+"shot": 223,
+"at": 11.804782608695653,
+"pos": 1290,
+"first": 278,
+"frames": 223
+},
+{
+"line": "People say nine",
+"set": "small:224",
+"scene": "small",
+"shot": 224,
+"at": 20.65086956521739,
+"pos": 1290,
+"first": 491,
+"frames": 81
+},
+{
+"line": "One of them,",
+"set": "small:225",
+"scene": "small",
+"shot": 225,
+"at": 23.609565217391303,
+"pos": 1290,
+"first": 562,
+"frames": 232
+},
+{
+"line": "Islam came to",
+"set": "small:226",
+"scene": "small",
+"shot": 226,
+"at": 32.89043478260869,
+"pos": 1290,
+"first": 784,
+"frames": 92
+},
+{
+"line": "with traders and",
+"set": "small:227",
+"scene": "small",
+"shot": 227,
+"at": 36.28391304347826,
+"pos": 1290,
+"first": 866,
+"frames": 201
+},
+{
+"line": "Three perfect trees,",
+"set": "small:228",
+"scene": "small",
+"shot": 228,
+"at": 44.26043478260869,
+"pos": 1290,
+"first": 1057,
+"frames": 215
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Three of these pillars are giant trees.",
+"sub": "ثلاثة من هذه الأعمدة جذوع أشجار ضخمة.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The fourth is made of leftovers.",
+"sub": "أما الرابع، فمن بقايا الخشب.",
+"at": 3.393,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "This is the mosque of Demak, on the island of Java.",
+"sub": "هذا مسجد دِماك، في جزيرة جاوة،",
+"at": 6.672,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "It is more than five hundred years old.",
+"sub": "وعمره أكثر من خمسة قرون.",
+"at": 11.805,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "It wears three roofs, one on top of the other.",
+"sub": "وله ثلاثة سقوف، بعضها فوق بعض.",
+"at": 15.633,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "People say nine teachers built it.",
+"sub": "يقول الناس إن تسعة معلّمين بنوه.",
+"at": 20.651,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One of them, they say, took the scraps of wood,",
+"sub": "وإن واحدًا منهم أخذ بقايا الخشب،",
+"at": 23.61,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "pressed them together, and tied them into a pillar.",
+"sub": "وضمّها، وشدّها حتى صارت عمودًا.",
+"at": 28.307,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Islam came to these islands by boat,",
+"sub": "جاء الإسلام إلى هذه الجزر على متن القوارب،",
+"at": 32.89,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "with traders and teachers.",
+"sub": "مع التجّار والمعلّمين.",
+"at": 36.284,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Today, almost a quarter of a billion Muslims live in this country.",
+"sub": "واليوم، يعيش في هذا البلد قرابة ربع مليار مسلم.",
+"at": 38.373,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Three perfect trees, and one bundle of scraps.",
+"sub": "ثلاث أشجار كاملة، وحزمة من البقايا.",
+"at": 44.26,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The roof has never noticed the difference.",
+"sub": "والسقف لم يشعر بالفرق قطّ.",
+"at": 48.089,
+"secs": 3.393
+}
+]
+}

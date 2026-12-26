@@ -45,6 +45,11 @@ def chart(lon0, lat0, lon1, lat1, w=1200, sea='#a9c4b8', land='#ead3a2', ink='#6
 def script(f):  # the Arabic words of a film
     return ' '.join(l[1] for b in json.load(open(f'{H}/../../noor-films/scripts/made-{f}.json'))['beats'] for l in b)
 for _f in sorted(os.listdir(H + '/draw')): _f.endswith('.py') and exec(compile(open(f'{H}/draw/{_f}').read(), _f, 'exec'))
+@art
+def w_jer():
+    """the deed of the soup kitchen: the words of the film (Small World, Jerusalem), set as one long page"""
+    c = C(640, 3200); T = 'فُتح هذا المطبخ عام ١٥٥٢ ومنذ اليوم الأول كان فيه حساء للفقراء بالأرزّ صباحًا وبالبرغل مساءً ومعهما البصل والسمن والحمّص وفيه تسع وأربعون وظيفة وفي بعض الأيام أطعموا ألف إنسان والقرآن يمدح الذين يطعمون الطعام على حبّه مسكينًا ويتيمًا وأسيرًا'
+    [c.line([(q, q), (640 - q, q), (640 - q, 3200 - q), (q, 3200 - q)], t=t, close=True) for q, t in ((26, 5), (40, 2))]; return c.para(' '.join([T] * 9), (66, 470, 574, 3120), 52, lead=1.66)
 if __name__ == '__main__':
     import re  # a film's name draws all its pictures
     for n in [k for a in sys.argv[1:] for k in ([q.replace('_', '-') for q in re.findall(r'@art\ndef (\w+)', open(f'{H}/draw/{a}.py').read())] if os.path.exists(f'{H}/draw/{a}.py') else [a])] or DRAW:

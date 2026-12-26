@@ -1,0 +1,229 @@
+{
+"film": "world-jerusalem",
+"fps": 24,
+"frames": 1508,
+"fade": 10,
+"shots": [
+{
+"line": "This kitchen opened",
+"set": "small:240",
+"scene": "small",
+"shot": 240,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 123
+},
+{
+"line": "From the first",
+"set": "small:241",
+"scene": "small",
+"shot": 241,
+"at": 4.93304347826087,
+"pos": 1290,
+"first": 113,
+"frames": 123
+},
+{
+"line": "with rice in",
+"set": "small:242",
+"scene": "small",
+"shot": 242,
+"at": 9.630869565217392,
+"pos": 1290,
+"first": 226,
+"frames": 123
+},
+{
+"line": "onions, butter and",
+"set": "small:243",
+"scene": "small",
+"shot": 243,
+"at": 14.328695652173913,
+"pos": 1290,
+"first": 339,
+"frames": 68
+},
+{
+"line": "The recipe is",
+"set": "small:244",
+"scene": "small",
+"shot": 244,
+"at": 16.73782608695652,
+"pos": 1290,
+"first": 397,
+"frames": 162
+},
+{
+"line": "Some days they",
+"set": "small:245",
+"scene": "small",
+"shot": 245,
+"at": 23.089999999999996,
+"pos": 1290,
+"first": 549,
+"frames": 99
+},
+{
+"line": "The money came",
+"set": "small:246",
+"scene": "small",
+"shot": 246,
+"at": 26.80347826086956,
+"pos": 1290,
+"first": 638,
+"frames": 223
+},
+{
+"line": "But she was",
+"set": "small:247",
+"scene": "small",
+"shot": 247,
+"at": 35.6495652173913,
+"pos": 1290,
+"first": 851,
+"frames": 222
+},
+{
+"line": "The Qur'an praises",
+"set": "small:248",
+"scene": "small",
+"shot": 248,
+"at": 44.49565217391304,
+"pos": 1290,
+"first": 1063,
+"frames": 293
+},
+{
+"line": "And this week,",
+"set": "small:249",
+"scene": "small",
+"shot": 249,
+"at": 56.30043478260868,
+"pos": 1290,
+"first": 1346,
+"frames": 162
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "This kitchen opened in 1552.",
+"sub": "فُتح هذا المطبخ عام 1552.",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "It is still cooking.",
+"sub": "وما زال يطبخ.",
+"at": 2.524,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "From the first day, it was soup for the poor:",
+"sub": "ومنذ اليوم الأول كان فيه حساء للفقراء،",
+"at": 4.933,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "with rice in the morning, with wheat in the evening,",
+"sub": "بالأرزّ صباحًا، وبالبرغل مساءً،",
+"at": 9.631,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "onions, butter and chickpeas.",
+"sub": "ومعهما البصل والسمن والحمّص.",
+"at": 14.329,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The recipe is written into the founding papers.",
+"sub": "والوصفة مكتوبة في وثيقة الوقف نفسها،",
+"at": 16.738,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "So are forty nine jobs.",
+"sub": "ومعها تسع وأربعون وظيفة.",
+"at": 20.566,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Some days they fed a thousand people.",
+"sub": "وفي بعض الأيام أطعموا ألف إنسان.",
+"at": 23.09,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The money came from a queen in Istanbul, the sultan's wife.",
+"sub": "وكان المال من ملكة في إسطنبول، زوجة السلطان.",
+"at": 26.803,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "She never once stood in this kitchen.",
+"sub": "ولم تقف في هذا المطبخ يومًا.",
+"at": 31.936,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But she was not born a queen.",
+"sub": "لكنها لم تولد ملكة.",
+"at": 35.65,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "As a girl she was taken from her home, and sold.",
+"sub": "فقد خُطفت من بيتها وهي فتاة، وبيعت.",
+"at": 39.043,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The Qur'an praises people who give away their food",
+"sub": "والقرآن يمدح الذين يطعمون الطعام على حبّه",
+"at": 44.496,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "to the poor, to the orphan, and to the captive.",
+"sub": "مسكينًا ويتيمًا وأسيرًا.",
+"at": 48.759,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "She had been a captive.",
+"sub": "وقد كانت هي أسيرة.",
+"at": 53.457,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And this week, somebody in Jerusalem",
+"sub": "وفي هذا الأسبوع، سيقف أحدهم في القدس",
+"at": 56.3,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "will stir her soup.",
+"sub": "يحرّك حساءها.",
+"at": 59.259,
+"secs": 2.089
+}
+]
+}

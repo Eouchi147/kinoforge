@@ -155,9 +155,9 @@ class Model(MK.Bench):
         """a cloud of cotton wool on a wire"""
         q = np.random.default_rng(seed); e = s.K.empty('cloud', loc, par); d = FK.ball(q, n) * q.uniform(.2, 1, (n, 1)) ** .5; V = []; T = []; m = s.K.mat('cot' + c, c, 1., Sheen_Weight=.9, Subsurface_Weight=.35, Subsurface_Radius=(.02, .02, .02), bump=(70, .7, .006))
         P = [egg(tuple(v * size), tuple(A((.30, .30, .34)) * size[0] * q.uniform(.6, 1.1) * (1 - .35 * abs(v[0])))) for v in d]; s.merge('cl', P, m, par=e); N_ = A([v * size * 1.15 for v in d]); s.merge('cf', [FK.fuzz(np.repeat(A([v * size for v in d]), 90, 0) + (g_ := FK.ball(q, n * 90)) * size[0] * .24, g_, size[0] * .055, size[0] * .0022, q, wild=1.6)], m, par=e); wire and s.bar('wi', (0, 0, size[2] * .8), (0, 0, 2.2), .0005, 'steel', 6, e); return e
-    def rain(s, n=120, r=.0011, c='#8fa3ad'):
+    def rain(s, n=120, r=.0011, c='#8fa3ad', emit=.05):
         """threads of rain: put(t, x, y, radius, from height, to height)"""
-        q = np.random.default_rng(4); U = q.random((n, 4)); pu = s.drops(n, r, s.K.mat('rain', c, .1, emit=.05), 1, 9.)
+        q = np.random.default_rng(4); U = q.random((n, 4)); pu = s.drops(n, r, s.K.mat('rain%g' % emit, c, .1, emit=emit), 1, 9.)
         def put(t, x, y, R, z1, z0=0., v=1.5, k=1.): a = U[:, 0] * TAU; d = R * np.sqrt(U[:, 1]); f = (U[:, 2] + t * v / max(.05, z1 - z0) * (.85 + .3 * U[:, 3])) % 1.; pu(np.stack([x + d * np.cos(a), y + d * np.sin(a), z1 + (z0 - z1) * f], 1), (U[:, 3] < k) * 1.)
         return put
     def camel(s, par=None, loc=(0, 0, 0), rot=0., k=.06, load='#a3402c', lamp=True, glow=0.):
@@ -323,3 +323,54 @@ def raster(f, R=1.05, n=420):
     def g(x, y):
         a, b = [np.clip((np.asarray(v, float) + R) / (2 * R) * (n - 1), 0, n - 1.001) for v in (x, y)]; i, j = a.astype(int), b.astype(int); u, v = a - i, b - j; return (F[j, i] * (1 - u) + F[j, i + 1] * u) * (1 - v) + (F[j + 1, i] * (1 - u) + F[j + 1, i + 1] * u) * v
     return g
+def sparrow(s, k=.1, par=None, loc=(0, 0, 0), rot=0., legs=True):
+    """a sparrow (its beak along +x), k: its length; pose(t, flap, head) moves the wings and the head"""
+    e = s.K.empty('spw', loc, par); e.rotation_euler = (0, 0, rot); e.scale = (k,) * 3; F = lambda n, c, r=.9: s.K.mat('sp_' + n, c, r, Sheen_Weight=.45, bump=(34, .35, .006)); br, gy, wh, bk, tn = F('br', '#7d4f2c'), F('gy', '#8d8678'), F('wh', '#e6ddca'), F('bk', '#1c1613'), F('tn', '#b98f62'); bd = s.K.empty('sb', (0, 0, .30), e); bd.rotation_euler = (0, -.42, 0); hd = s.K.empty('sh', (.205, 0, .100), bd)
+    s.merge('bo', [egg((0, 0, 0), (.255, .165, .165)), egg((.10, 0, .015), (.175, .150, .150))], wh, par=bd); s.merge('bb', [egg((-.045, 0, .040), (.245, .155, .140))], tn, par=bd); s.merge('hd', [egg((.02, 0, .055), (.118, .110, .108))], wh, par=hd); s.merge('hc', [egg((.005, 0, .085), (.112, .100, .092))], gy, par=hd); s.merge('hs', [egg((-.005, sg * .055, .085), (.100, .062, .062)) for sg in (-1, 1)], br, par=hd); s.merge('bi', [egg((.075, 0, -.022), (.052, .050, .060)), egg((.104, 0, .040), (.026, .036, .022))], bk, par=hd)
+    s.merge('bk', [tube([(.115, 0, .048), (.160, 0, .042), (.205, 0, .030)], (.036, .024, .002), 10)], s.K.mat('beak', '#3c332c', .4), par=hd); s.merge('ey', [egg((.070, sg * .086, .078), (.027, .016, .027)) for sg in (-1, 1)], s.K.mat('eye', '#2a1608', .06, Coat_Weight=1.), par=hd); s.merge('eg', [egg((.082, sg * .101, .090), (.0060, .003, .0060)) for sg in (-1, 1)], s.K.mat('eg', '#ffffff', 1, emit=3), par=hd)
+    s.merge('tl', [(brick((.26, .040, .010), (-.34, .020 * i, .045 - .004 * abs(i)), (0, .06, -.05 * i))) for i in (-2, -1, 0, 1, 2)], br, par=bd); W = []
+    for sg in (-1, 1):
+        q = s.K.empty('sw', (.05, sg * .135, .070), bd); s.merge('wg', [egg((-.09, sg * .012, -.030), (.185, .030, .095)), egg((-.24, sg * .004, -.030), (.150, .018, .050))], br, par=q); s.merge('wb', [brick((.12, .010, .016), (-.06, sg * .044, -.02), (0, .30, 0))], wh, par=q); s.merge('wd', [brick((.16, .010, .010), (-.17, sg * .036, -.03 - .028 * i), (0, .10, 0)) for i in range(2)], bk, par=q)
+        o = s.K.empty('so', (0, 0, 0), q); U, V = np.meshgrid(np.linspace(0, 1, 12), np.linspace(0, 1, 6)); s.K.grid('sf', .10 - .32 * V * (1 - .45 * U ** 2) - .16 * U ** 2, sg * .56 * U, .02 * np.sin(U * 3), br, par=o); W.append((q, o, sg))
+    if legs: s.merge('lg', [tube([(0, sg * .055, .20), (.02, sg * .06, .10), (.0, sg * .062, .012)], (.016, .010, .009), 6) for sg in (-1, 1)] + [tube([(-.035, sg * .062 + .0, .008), (.0, sg * .062, .012), (.065, sg * .062 + dy, .007)], .007, 5) for sg in (-1, 1) for dy in (-.030, 0, .030)], s.K.mat('leg', '#a8755a', .6), par=e)
+    def pose(t=0., flap=0., head=0., nod=0.):
+        hd.rotation_euler = (0, .42 - .1 + nod, head)
+        for q, o, sg in W: [setattr(c, 'hide_render', flap > .01) for c in q.children if c is not o]; [setattr(c, 'hide_render', not flap > .01) for c in o.children]; o.rotation_euler = (sg * (.95 * math.sin(t * 34) * flap + .25), 0, 0)
+    pose(); return e, pose
+def dog(s, loc=(0, 0, 0), rot=0., k=.4, c='#a87a4c', par=None):
+    """a sleepy street dog lying down, its head along +x; breathe(t)"""
+    e = s.K.empty('dog', loc, par); e.rotation_euler = (0, 0, rot); e.scale = (k,) * 3; m, w, d = [s.K.mat('dg' + q, q, .95, Sheen_Weight=.6, bump=(50, .5, .004)) for q in (c, '#e6d6bc', '#241a14')]; bd = s.K.empty('db', (0, 0, 0), e); hd = s.K.empty('dh', (.40, .03, .20), e)
+    s.merge('bo', [egg((-.02, 0, .165), (.36, .185, .165)), egg((-.27, -.03, .16), (.19, .20, .155)), egg((.24, 0, .19), (.17, .15, .16)), egg((-.25, -.17, .09), (.17, .075, .085))], m, par=bd); s.merge('lg', [tube([(.22, sg * .11, .09), (.36, sg * .12, .045), (.60, sg * .115, .035)], (.060, .045, .036), 10) for sg in (-1, 1)] + [tube([(-.18, -.22, .05), (-.02, -.24, .035)], (.045, .032), 10)], m, par=e); s.merge('pw', [egg((.62, sg * .115, .036), (.050, .042, .034)) for sg in (-1, 1)] + [egg((.02, -.245, .034), (.045, .036, .030))], w, par=e); s.merge('tl', [tube([(-.42, 0, .13), (-.55, .10, .06), (-.50, .26, .035), (-.34, .34, .03)], (.045, .040, .034, .018), 10)], m, par=e)
+    s.merge('hh', [egg((.03, 0, .075), (.130, .115, .105)), tube([(.06, 0, .05), (.17, 0, .025), (.235, 0, .012)], (.080, .058, .046), 12)], m, par=hd); s.merge('hm', [egg((.205, 0, -.004), (.065, .048, .035))], w, par=hd); s.merge('nn', [egg((.252, 0, .030), (.022, .026, .018))] + [tube([(.105, sg * .082, .108), (.130, sg * .080, .098), (.150, sg * .070, .102)], .0055, 6) for sg in (-1, 1)], d, par=hd); s.merge('er', [egg((-.02, sg * .125, .060), (.060, .022, .088)) for sg in (-1, 1)], s.K.mat('dge', '#7d5632', .95, Sheen_Weight=.6), par=hd)
+    def breathe(t): q = .018 * math.sin(t * 1.9); bd.scale = (1, 1 + q, 1 + q * 1.6); hd.rotation_euler = (0, .10 + .02 * math.sin(t * 1.9), .12)
+    breathe(0); return e, breathe
+def dome(M, c, r, z, k=.62, col='#7f8f96', drum='#ddd3c0', n=28, birth=0., wins=True, tip=True):
+    """a dome on its ring of small windows"""
+    M.lathe(c, [(r * 1.02, 0), (r * 1.02, r * .18), (r * 1.06, r * .20), (r * 1.0, r * .22)], n, z, drum, birth); M.lathe(c, cap(r, k, 12), n, z + r * .21, col, birth); tip and M.lathe(c, [(r * .045, 0), (r * .03, r * .16), (0, r * .20)], 8, z + r * (.20 + k), '#d8a93a', birth)
+    if wins:
+        for a in np.arange(max(8, int(n * .6))) * TAU / max(8, int(n * .6)): M.box((c[0] + r * 1.02 * math.cos(a), c[1] + r * 1.02 * math.sin(a)), (r * .02, r * .10, r * .11), a, z + r * .04, '#2a2a30', birth)
+def pencil(M, c, h, r, z=0., col='#e6dcc8', top='#6f7f88', birth=0.):
+    """a slim tower with a pointed hat and two balconies"""
+    M.lathe(c, [(r * 1.5, 0), (r * 1.5, h * .14), (r, h * .19), (r, h * .50), (r * 1.5, h * .515), (r * 1.5, h * .53), (r * .92, h * .535), (r * .92, h * .72), (r * 1.4, h * .735), (r * 1.4, h * .75), (r * .82, h * .755), (r * .82, h * .84)], 12, z, col, birth); M.lathe(c, [(r * 1.0, 0), (r * .5, h * .09), (0, h * .17)], 12, z + h * .84, top, birth)
+def ottoman(M, c, k, z=0., ang=0., mins=2, col='#ddd3c0', lead='#7f8f96', birth=0., W=None):
+    """a mosque of Istanbul: a big dome on half domes, small domes at the corners, slim towers"""
+    P = lambda x, y: tuple(A(c) + rot2(A((x, y)), ang) * k); M.box(P(0, 0), (1. * k, 1. * k, .42 * k), ang, z - .02 * k, col, birth, lip=.01 * k); M.box(P(0, 0), (.66 * k, .66 * k, .24 * k), ang, z + .38 * k, col, birth)
+    for q in range(4): x, y = rot2(A((.34, 0)), q * math.pi / 2); dome(M, P(x, y), .25 * k, z + .38 * k, .60, lead, col, 20, birth, False, False)
+    for x in (-.37, .37):
+        for y in (-.37, .37): dome(M, P(x, y), .105 * k, z + .39 * k, .75, lead, col, 14, birth, False)
+    dome(M, P(0, 0), .33 * k, z + .60 * k, .72, lead, col, 32, birth); M.box(P(0, -.86), (1. * k, .72 * k, .20 * k), ang, z - .02 * k, col, birth); M.box(P(0, -.86), (.70 * k, .44 * k, .012 * k), ang, z + .175 * k, '#efe6d6', birth)
+    for i in range(6): [dome(M, P((i - 2.5) * .165, -.86 + sg * .29), .072 * k, z + .17 * k, .7, lead, col, 10, birth, False, False) for sg in (-1, 1)]
+    W and W.win(P(0, 0), (1. * k, 1. * k, .40 * k), ang, z, .030 * k, .060 * k, n=7, share=.8); [pencil(M, P(x, y), 1.55 * k, .036 * k, z, '#e9e0ce', '#6f7f88', birth) for x, y in ((-.52, -.50), (.52, -.50), (-.52, .50), (.52, .50))[:mins]]
+def blocks(M, x0, x1, z0, z1, y, bw=.30, bh=.150, col='#cfc2a8', dep=.03, g=None):
+    """a wall of cut stone, block by block"""
+    g = g or np.random.default_rng(2)
+    for j in range(int((z1 - z0) / bh) + 1):
+        for i in range(int((x1 - x0) / bw) + 2): x = x0 + bw * (i + (.5 if j % 2 else 0)); M.box((x, y + g.uniform(0, .004)), (bw - .006, dep, bh - .006), 0, z0 + bh * j, M.tint(col, .07), lip=.004)
+def bowl(M, c, r=.055, z=0., col='#e9e0cc', birth=0., n=20): M.lathe(c, [(0, .10 * r), (.45 * r, .10 * r), (.50 * r, 0), (.56 * r, 0), (.60 * r, .12 * r), (.90 * r, .42 * r), (r, .78 * r), (.95 * r, .79 * r), (.84 * r, .44 * r), (.55 * r, .20 * r), (0, .16 * r)], n, z, col, birth)
+def heap(s, K, c, r, h, n, sz, m, st_=1., g=np.random.default_rng(4)): a = g.uniform(0, TAU, n); q = np.sqrt(g.random(n)); f = s.drops(n, sz, m, 1, st_); P = np.column_stack([c[0] + r * q * np.cos(a), c[1] + r * q * np.sin(a), c[2] + h * (1 - q ** 1.6) + sz * .5 * g.random(n)]); return lambda: f(P)
+def tri(F): F = np.asarray(F); return np.concatenate([F[:, [0, 1, 2]], F[:, [0, 2, 3]]])  # faces of four as faces of three, for merge
+def bundle(s, K, e, m, k=1.):
+    """things tied up in a cloth: the folds run together in the knot, two short ends stand up; e: the empty it hangs on, about .2 wide"""
+    a = np.linspace(0, TAU, 96, endpoint=False); t = np.linspace(0, 1, 60); P = A([(0, 0), (.050, .001), (.080, .014), (.094, .040), (.090, .066), (.070, .088), (.040, .100), (.018, .107), (.013, .112), (.018, .118), (.010, .124), (0, .125)]); q = np.linspace(0, 1, len(P)); R, Z = np.interp(t, q, P[:, 0]), np.interp(t, q, P[:, 1]); kr = np.array([.25, .5, .25]); R, Z = [np.convolve(np.pad(x, 1, mode='edge'), kr, 'valid') for x in (R, Z)]; w = np.clip((t - .30) / .35, 0, 1) * .11; lump = 1 + .06 * np.sin(2 * a[:, None] + 1.) * np.sin(math.pi * t)[None] + .04 * np.sin(3 * a[:, None] + 2.2) * np.sin(math.pi * t)[None]
+    r = R[None] * lump * (1 + w[None] * np.sin(11 * a[:, None] + 1.3 * np.sin(2 * a[:, None]))); V = np.stack([r * np.cos(a)[:, None], r * np.sin(a)[:, None], np.broadcast_to(Z, r.shape)], -1).reshape(-1, 3) * k; i, j = np.meshgrid(np.arange(96), np.arange(59), indexing='ij'); n = (i + 1) % 96; F = np.stack([i * 60 + j, n * 60 + j, n * 60 + j + 1, i * 60 + j + 1], -1).reshape(-1, 4); s.merge('bun', [(V, tri(F))], m, par=e)
+    [s.merge('ear', [tube(A([(q * .004, 0, .112), (q * .022, .010 * q, .120), (q * .044, .018 * q, .112), (q * .060, .022 * q, .094)]) * k, A([.007, .011, .012, .004]) * k, 10)], m, par=e) for q in (-1, 1)]

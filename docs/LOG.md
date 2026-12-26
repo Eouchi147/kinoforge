@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor Small World: Istanbul (palaces for sparrows), Java (the pillar of leftovers), Jerusalem (the kitchen that opened in 1552) and Kilwa (the king who gave away his clothes) are built, 15 of 19; new in small/kit.py: bowl, heap, blocks, bundle, soup in jerusalem.py. Every shot was looked at with its words. No cost.
 - Noor, Small World: Cordoba, Delhi, Fez and Granada built and checked with their words (10 of 19). New in the kit: lantern, palm that moves, donkey, toy car, evening sky card, kiosk, arcade, a camera that follows a thing. Granada: the sentence on the walls is now also said by the Arabic speaker.
 - Noor: Show Me How, The Thread, the comics and Say This count their pictures without ffprobe (the farm's machines don't have it since setup.sh stopped using apt: six Show Me How films failed at the last step, exit 127); 12 films sent again. Small World: Cairo built and checked with its words.
 - Noor, Small World: the workshop for tiny models of real places (social/noor-3d/small: round board, land, water, one lamp, thousands of small houses whose windows light up one after another) and the first five films: Djenne, Makkah, Madinah, al-Aqsa, Arafat. Cost 0.

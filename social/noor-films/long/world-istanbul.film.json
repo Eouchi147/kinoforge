@@ -1,0 +1,215 @@
+{
+"film": "world-istanbul",
+"fps": 24,
+"frames": 1432,
+"fade": 10,
+"shots": [
+{
+"line": "This palace has",
+"set": "small:200",
+"scene": "small",
+"shot": 200,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 107
+},
+{
+"line": "No person has",
+"set": "small:201",
+"scene": "small",
+"shot": 201,
+"at": 4.26304347826087,
+"pos": 1290,
+"first": 97,
+"frames": 99
+},
+{
+"line": "It hangs on",
+"set": "small:202",
+"scene": "small",
+"shot": 202,
+"at": 7.976521739130435,
+"pos": 1290,
+"first": 186,
+"frames": 191
+},
+{
+"line": "Between two and",
+"set": "small:203",
+"scene": "small",
+"shot": 203,
+"at": 15.518260869565218,
+"pos": 1290,
+"first": 367,
+"frames": 92
+},
+{
+"line": "builders here cut",
+"set": "small:204",
+"scene": "small",
+"shot": 204,
+"at": 18.911739130434782,
+"pos": 1290,
+"first": 449,
+"frames": 191
+},
+{
+"line": "And one mosque",
+"set": "small:205",
+"scene": "small",
+"shot": 205,
+"at": 26.453478260869563,
+"pos": 1290,
+"first": 630,
+"frames": 123
+},
+{
+"line": "for rice and",
+"set": "small:206",
+"scene": "small",
+"shot": 206,
+"at": 31.151304347826084,
+"pos": 1290,
+"first": 743,
+"frames": 151
+},
+{
+"line": "The Prophet, peace",
+"set": "small:207",
+"scene": "small",
+"shot": 207,
+"at": 37.03869565217391,
+"pos": 1290,
+"first": 884,
+"frames": 241
+},
+{
+"line": "They built a",
+"set": "small:208",
+"scene": "small",
+"shot": 208,
+"at": 46.6695652173913,
+"pos": 1290,
+"first": 1115,
+"frames": 92
+},
+{
+"line": "and left room",
+"set": "small:209",
+"scene": "small",
+"shot": 209,
+"at": 50.063043478260866,
+"pos": 1290,
+"first": 1197,
+"frames": 235
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "This palace has domes, towers, and rows of windows.",
+"sub": "لهذا القصر قباب وأبراج وصفوف من النوافذ.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "No person has ever lived in it.",
+"sub": "وما سكنه إنسان قطّ.",
+"at": 4.263,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It hangs on the wall of a mosque, in Istanbul.",
+"sub": "إنه معلّق على جدار مسجد في إسطنبول.",
+"at": 7.977,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "It was built for sparrows.",
+"sub": "وقد بُني للعصافير.",
+"at": 12.674,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Between two and three hundred years ago,",
+"sub": "قبل قرنين أو ثلاثة،",
+"at": 15.518,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "builders here cut many of them in stone.",
+"sub": "نحت البنّاؤون هنا كثيرًا منها في الحجر.",
+"at": 18.912,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Doves, swallows, sparrows. Everyone got a house.",
+"sub": "للحمام والسنونو والعصافير، لكلٍّ بيت.",
+"at": 22.74,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And one mosque set aside thirty gold coins a year",
+"sub": "وخصّص أحد المساجد ثلاثين قطعة ذهبية كل عام",
+"at": 26.453,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "for rice and millet for the birds, and bread for the dogs.",
+"sub": "لشراء الأرزّ والدُّخن للطيور، والخبز للكلاب.",
+"at": 31.151,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, said:",
+"sub": "قال النبي ﷺ:",
+"at": 37.039,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "people will enter Paradise",
+"sub": "يدخل الجنة أقوام",
+"at": 40.432,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "whose hearts are like the hearts of birds.",
+"sub": "أفئدتهم مثل أفئدة الطير.",
+"at": 42.521,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They built a house to pray in,",
+"sub": "بنوا بيتًا للصلاة،",
+"at": 46.67,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "and left room on the wall for the smallest neighbour.",
+"sub": "وتركوا في جداره مكانًا لأصغر جار.",
+"at": 50.063,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Some of the rooms are still taken.",
+"sub": "وما زال بعض الغرف مسكونًا.",
+"at": 54.761,
+"secs": 3.393
+}
+]
+}

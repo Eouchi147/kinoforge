@@ -1,0 +1,208 @@
+{
+"film": "world-kilwa",
+"fps": 24,
+"frames": 1520,
+"fade": 10,
+"shots": [
+{
+"line": "A poor man",
+"set": "small:260",
+"scene": "small",
+"shot": 260,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 189
+},
+{
+"line": "Yes, said the",
+"set": "small:261",
+"scene": "small",
+"shot": 261,
+"at": 7.656521739130435,
+"pos": 1290,
+"first": 179,
+"frames": 120
+},
+{
+"line": "It was Friday,",
+"set": "small:262",
+"scene": "small",
+"shot": 262,
+"at": 12.239565217391306,
+"pos": 1290,
+"first": 289,
+"frames": 194
+},
+{
+"line": "The man tied",
+"set": "small:263",
+"scene": "small",
+"shot": 263,
+"at": 19.896086956521742,
+"pos": 1290,
+"first": 473,
+"frames": 172
+},
+{
+"line": "A traveller saw",
+"set": "small:264",
+"scene": "small",
+"shot": 264,
+"at": 26.653043478260873,
+"pos": 1290,
+"first": 635,
+"frames": 214
+},
+{
+"line": "Gold went out",
+"set": "small:265",
+"scene": "small",
+"shot": 265,
+"at": 35.179130434782614,
+"pos": 1290,
+"first": 839,
+"frames": 141
+},
+{
+"line": "Then the king",
+"set": "small:266",
+"scene": "small",
+"shot": 266,
+"at": 40.63173913043479,
+"pos": 1290,
+"first": 970,
+"frames": 215
+},
+{
+"line": "the one who",
+"set": "small:267",
+"scene": "small",
+"shot": 267,
+"at": 49.157826086956526,
+"pos": 1290,
+"first": 1175,
+"frames": 141
+},
+{
+"line": "Today there are",
+"set": "small:268",
+"scene": "small",
+"shot": 268,
+"at": 54.6104347826087,
+"pos": 1290,
+"first": 1306,
+"frames": 112
+},
+{
+"line": "We still talk",
+"set": "small:269",
+"scene": "small",
+"shot": 269,
+"at": 58.87347826086957,
+"pos": 1290,
+"first": 1408,
+"frames": 112
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "A poor man stopped a king in the street:",
+"sub": "استوقف فقير ملكًا في الطريق، وقال:",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "give me the clothes you are wearing.",
+"sub": "أعطني هذه الثياب التي عليك.",
+"at": 4.263,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Yes, said the king. Now? asked the man. Now.",
+"sub": "قال الملك: نعم. قال الفقير: الآن؟ قال: نعم، الآن.",
+"at": 7.657,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "It was Friday, just after the prayer.",
+"sub": "كان ذلك يوم جمعة، بعد الصلاة.",
+"at": 12.24,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The king went back into the mosque, and changed.",
+"sub": "فرجع الملك إلى المسجد، ولبس غيرها.",
+"at": 15.633,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The man tied the clothes in a cloth and put them on his head.",
+"sub": "وربط الفقير الثياب في منديل، ووضعها على رأسه، ومضى.",
+"at": 19.896,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "A traveller saw it with his own eyes, in 1331.",
+"sub": "رأى ذلك رحّالة بعينه، عام 1331.",
+"at": 26.653,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The island is called Kilwa, in East Africa.",
+"sub": "اسم الجزيرة كِلوة، في شرق أفريقيا.",
+"at": 31.351,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Gold went out from here, and porcelain came in from China.",
+"sub": "منها كان يخرج الذهب، وإليها يأتي خزف الصين.",
+"at": 35.179,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Then the king died, and his brother took his place.",
+"sub": "ثم مات الملك، وجاء بعده أخوه.",
+"at": 40.632,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "When people asked him for something, he said:",
+"sub": "فكان إذا أتاه سائل قال له:",
+"at": 45.33,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "the one who gave is dead. He left nothing to give.",
+"sub": "مات الذي كان يعطي، ولم يترك من بعده ما يُعطى.",
+"at": 49.158,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Today there are only ruins. The gold is gone.",
+"sub": "واليوم، لم يبقَ إلا الأطلال، وذهب الذهب.",
+"at": 54.61,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "We still talk about the clothes.",
+"sub": "وما زلنا نتحدّث عن الثياب.",
+"at": 58.873,
+"secs": 2.959
+}
+]
+}
