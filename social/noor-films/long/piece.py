@@ -6,7 +6,7 @@ P = {  # windows of the film (from the first picture of a shot), and the small l
     'film-cave': dict(win=[(106.42, 152.75)], label=('Makkah, before Islam', 'مكة قبل الإسلام'),
         first=('If you are born a girl,', 'إن وُلدت بنتًا،', .43)),  # it opens on the line itself: the "And" before it is cut out of the voice (seconds)
     'film-road': dict(win=[(3.4, 35.1), (974.29, 991.3)], label=('Makkah, the first years of Islam', 'مكة، أول الإسلام')),
-    'film-badr': dict(win=[(552.8, 591.2)], label=('After the battle of Badr', 'بعد غزوة بدر'),
+    'film-badr': dict(win=[(552.65, 591.2)], label=('After the battle of Badr', 'بعد غزوة بدر'),
         first=('There are seventy prisoners.', 'هناك سبعون أسيرًا.', .56), leave=[93], end=('camp', 'b_plain', 5)),  # tall, the last board of the film would stand behind the words
     'film-decree': dict(win=[(468.9, 523.2)], label=('A true story', 'قصة حقيقية'), leave=[76, 77], swap={78: ('stars', 'hira', 4)}, end=('sky', 'above', 2))}  # the verse stands on the sky, not on the lamp and the paper
 def make(f):
