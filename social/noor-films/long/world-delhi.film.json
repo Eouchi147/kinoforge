@@ -1,0 +1,266 @@
+{
+"film": "world-delhi",
+"fps": 24,
+"frames": 1621,
+"fade": 10,
+"shots": [
+{
+"line": "These stairs killed",
+"set": "small:140",
+"scene": "small",
+"shot": 140,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 73
+},
+{
+"line": "Delhi, in India,",
+"set": "small:141",
+"scene": "small",
+"shot": 141,
+"at": 2.8439130434782607,
+"pos": 1290,
+"first": 63,
+"frames": 102
+},
+{
+"line": "He had lost",
+"set": "small:142",
+"scene": "small",
+"shot": 142,
+"at": 6.672173913043478,
+"pos": 1290,
+"first": 155,
+"frames": 262
+},
+{
+"line": "This evening he",
+"set": "small:143",
+"scene": "small",
+"shot": 143,
+"at": 17.172608695652173,
+"pos": 1290,
+"first": 407,
+"frames": 233
+},
+{
+"line": "Then he comes",
+"set": "small:144",
+"scene": "small",
+"shot": 144,
+"at": 26.453478260869563,
+"pos": 1290,
+"first": 630,
+"frames": 102
+},
+{
+"line": "he hears the",
+"set": "small:145",
+"scene": "small",
+"shot": 145,
+"at": 30.28173913043478,
+"pos": 1290,
+"first": 722,
+"frames": 81
+},
+{
+"line": "He stops, and",
+"set": "small:146",
+"scene": "small",
+"shot": 146,
+"at": 33.240434782608695,
+"pos": 1290,
+"first": 793,
+"frames": 102
+},
+{
+"line": "The stone is",
+"set": "small:147",
+"scene": "small",
+"shot": 147,
+"at": 37.068695652173915,
+"pos": 1290,
+"first": 885,
+"frames": 81
+},
+{
+"line": "A few days",
+"set": "small:148",
+"scene": "small",
+"shot": 148,
+"at": 40.02739130434783,
+"pos": 1290,
+"first": 956,
+"frames": 99
+},
+{
+"line": "They built this",
+"set": "small:149",
+"scene": "small",
+"shot": 149,
+"at": 43.740869565217395,
+"pos": 1290,
+"first": 1045,
+"frames": 70
+},
+{
+"line": "The Taj Mahal",
+"set": "small:150",
+"scene": "small",
+"shot": 150,
+"at": 46.264782608695654,
+"pos": 1290,
+"first": 1105,
+"frames": 110
+},
+{
+"line": "The Prophet, peace",
+"set": "small:151",
+"scene": "small",
+"shot": 151,
+"at": 50.413043478260875,
+"pos": 1290,
+"first": 1205,
+"frames": 191
+},
+{
+"line": "He fought fifteen",
+"set": "small:152",
+"scene": "small",
+"shot": 152,
+"at": 57.95478260869566,
+"pos": 1290,
+"first": 1386,
+"frames": 235
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "These stairs killed an emperor.",
+"sub": "هذا الدرج قتل إمبراطورًا.",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Delhi, in India, in the winter of 1556.",
+"sub": "دلهي، في الهند، في شتاء عام 1556.",
+"at": 2.844,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He had lost his whole empire once.",
+"sub": "كان قد خسر إمبراطوريته كلها ذات يوم.",
+"at": 6.672,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It took him fifteen years to win it back.",
+"sub": "واحتاج إلى خمسة عشر عامًا ليستعيدها.",
+"at": 10.066,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "That was six months ago.",
+"sub": "وكان ذلك قبل ستة أشهر.",
+"at": 14.329,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "This evening he is on the roof of his library.",
+"sub": "وفي هذا المساء، هو على سطح مكتبته.",
+"at": 17.173,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He is waiting for a planet to rise: Venus.",
+"sub": "ينتظر طلوع كوكب الزهرة.",
+"at": 21.87,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then he comes down. On the second step,",
+"sub": "ثم ينزل، وعلى الدرجة الثانية",
+"at": 26.453,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "he hears the call to prayer.",
+"sub": "يسمع الأذان.",
+"at": 30.282,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He stops, and sits down, out of respect.",
+"sub": "فيتوقّف، ويجلس إجلالًا له.",
+"at": 33.24,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The stone is slippery. He falls.",
+"sub": "والحجر أملس، فيسقط.",
+"at": 37.069,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A few days later he is dead.",
+"sub": "وبعد أيام قليلة، فارق الحياة.",
+"at": 40.027,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "They built this for him.",
+"sub": "وبنوا له هذا.",
+"at": 43.741,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The Taj Mahal took its idea from here.",
+"sub": "ومن هنا جاءت فكرة تاج محل.",
+"at": 46.265,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, said:",
+"sub": "قال النبي ﷺ:",
+"at": 50.413,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "everyone will be raised the way they died.",
+"sub": "يُبعث كل عبد على ما مات عليه.",
+"at": 53.807,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He fought fifteen years to sit on a throne.",
+"sub": "حارب خمسة عشر عامًا ليجلس على عرش.",
+"at": 57.955,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The last seat he chose was a stair.",
+"sub": "وآخر مجلس اختاره كان درجة سلّم.",
+"at": 62.218,
+"secs": 3.828
+}
+]
+}

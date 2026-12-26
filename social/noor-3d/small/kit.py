@@ -280,3 +280,46 @@ def palmtree(s, loc, h=1., r=.042, n=19, L=.52, k=1., par=None, col='#5d7a35'):
         q = Mini(20 + i); low = i / n; p = s.K.empty('fr', (0, 0, h), e); frond(q, (0, 0, 0), (L * (1 - .10 * low), 0, -.10 - .24 * low), .13, .24 - .10 * low, col if i % 5 else '#7f7f42', 22, droop=.45); q.make(s.K, 'f', m, par=p); a0, b0 = i * 2.399, -.42 + .62 * low; p.rotation_euler = (0, b0, a0); W_.append((p, a0, b0, i * 1.7))
     def wind(t, k=1.): [setattr(p, 'rotation_euler', (.05 * k * math.sin(t * 1.9 + f), b + .045 * k * math.sin(t * 1.4 + f * .7), a + .05 * k * math.sin(t * 1.1 + f))) for p, a, b, f in W_]
     return e, wind
+def dusk(s, cols, R=4., z0=-.1, z1=3., a0=20, a1=160, emit=1., name='dusk'):
+    """a curved card of evening sky far behind the model; cols from the bottom to the top"""
+    a, k = np.meshgrid(np.radians(np.linspace(a0, a1, 60)), np.linspace(0, 1, 40)); o = s.K.grid(name, R * np.cos(a), R * np.sin(a), z0 + (z1 - z0) * k); C = A([rgb(c) for c in cols]); q = k * (len(C) - 1); i = np.minimum(q.astype(int), len(C) - 2); f = (q - i)[..., None]; C = C[i] * (1 - f) + C[i + 1] * f
+    at_ = o.data.attributes.new('Col', 'FLOAT_COLOR', 'POINT'); at_.data.foreach_set('color', np.concatenate([C, np.ones(k.shape + (1,))], -1).reshape(-1).astype(np.float32))
+    def f_(N, L, p): c = N.new('ShaderNodeAttribute'); c.attribute_name = 'Col'; L.new(c.outputs['Color'], p.inputs['Emission Color']); p.inputs['Emission Strength'].default_value = emit
+    m = s.K.mat(name + 'm', '#000000', 1., tex=f_); m.node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = 0; o.data.materials.clear(); o.data.materials.append(m); o.visible_shadow = False; return o, m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']
+def chhatri(M, c, r, z, col='#a5583c', dome='#e9e2d4', n=8, h=1.5):
+    """a small open kiosk on a roof: pillars, eaves, a dome"""
+    [M.box((c[0] + r * .82 * math.cos(a), c[1] + r * .82 * math.sin(a)), (r * .17, r * .17, r * h), a, z, col) for a in (np.arange(n) + .5) * TAU / n]; M.lathe(c, [(0, 0), (r * 1.32, 0), (r * 1.10, r * .14), (r * .95, r * .16), (r * .95, r * .32), (0, r * .32)], n, z + r * h, col, rot=math.pi / n, soft=False); M.lathe(c, onion(r * .86, r * 1.02), 20, z + r * (h + .32), dome); M.lathe(c, [(r * .07, 0), (r * .05, r * .35), (0, r * .42)], 8, z + r * (h + 1.32), '#c9a04a')
+def arcade(M, a, b, z, h, n, col, dark='#2a1a12', d=.6, th=.004, lit=0.):
+    """a row of pointed arches drawn dark on a wall from a to b (the wall's outside is on the right of a to b)"""
+    a, b = A(a, float), A(b, float); L = float(np.hypot(*(b - a))); u = (b - a) / L; o = A((u[1], -u[0])); w = L / n
+    for i in range(n):
+        c = a + u * w * (i + .5) + o * .0006; q = [(-.5, 0), (.5, 0), (.5, .56), (.36, .80), (0, 1.), (-.36, .80), (-.5, .56)]; P = A([(*(c + u * x * w * d + o * th * 0), z + y * h) for x, y in q]); M.put(P, [(0, 1, 2, 3), (0, 3, 4), (0, 4, 5), (0, 5, 6)] if False else [(0, 1, 2), (0, 2, 3), (0, 3, 4), (0, 4, 5), (0, 5, 6)], dark, z, 0., lit)
+def donkey(s, k=.4, crates=True, c='#85786c'):
+    """a small donkey, its head along +x, with its load; walk(t) moves its legs, k is the height of its back"""
+    e = s.K.empty('donkey', (0, 0, 0)); e.scale = (k / .8,) * 3; bd = s.K.empty('bd', (0, 0, 0), e); hd = s.K.empty('hd', (.27, 0, .72), bd); m = s.K.mat('dk', c, .95, Sheen_Weight=.6, bump=(60, .5, .004)); m2 = s.K.mat('dk2', '#d8cdbd', .95, Sheen_Weight=.6, bump=(60, .5, .004)); dk = s.K.mat('dk3', '#2c2420', .6)
+    s.merge('bo', [egg((0, 0, .62), (.37, .165, .185)), egg((-.22, 0, .65), (.17, .155, .175))], m, par=bd); s.merge('be', [egg((.02, 0, .52), (.27, .12, .10))], m2, par=bd); s.merge('ne', [tube([(-.06, 0, -.06), (.08, 0, .10), (.20, 0, .27)], (.135, .105, .080), 14), egg((.27, 0, .29), (.150, .082, .092))], m, par=hd); s.merge('mz', [egg((.39, 0, .245), (.072, .064, .064))], m2, par=hd)
+    s.merge('ey', [egg((.30, y * .076, .325), (.014, .010, .016)) for y in (-1, 1)] + [egg((.448, y * .026, .260), (.008, .010, .008)) for y in (-1, 1)], dk, par=hd); s.merge('ma', [egg((.02 + .035 * i, 0, .10 + .042 * i), (.030, .016, .045)) for i in range(6)], dk, par=hd); E_ = []
+    for y in (-1, 1): q = s.K.empty('ear', (.17, y * .048, .355), hd); s.merge('ea', [egg((0, 0, .12), (.022, .034, .135))], m, par=q); s.merge('ei', [egg((.012, 0, .125), (.014, .023, .105))], m2, par=q); E_.append((q, y))
+    s.merge('ta', [tube([(-.37, 0, .70), (-.43, 0, .60), (-.42, 0, .42)], (.018, .014, .012), 8), egg((-.42, 0, .37), (.022, .022, .06))], dk, par=bd); G = []
+    for x, y, f in ((.24, -.085, 0), (.24, .085, .5), (-.25, -.085, .75), (-.25, .085, .25)): q = s.K.empty('leg', (x, y, .54), e); s.merge('lg', [tube([(0, 0, .04), (.005, 0, -.24), (0, 0, -.47)], (.058, .036, .029), 10)], m, par=q); s.merge('ho', [tube([(0, 0, -.47), (.006, 0, -.54)], (.036, .044), 10)], dk, par=q); G.append((q, f))
+    X, Y = np.meshgrid(np.linspace(-.20, .16, 10), np.linspace(-1.9, 1.9, 24)); s.K.grid('bl', X, np.sin(Y) * .185, .62 + .205 * np.cos(Y) - .0 * Y, s.K.mat('bl', '#b5322a', .9, Sheen_Weight=.5, bump=(70, .4, .003)), par=bd)
+    if crates:
+        w = tile(s.K, 'crt', 'weathered_planks', .7, '#c79a62', .85, .7); o_ = s.K.mat('org', '#e8862a', .5, bump=(60, .3, .003)); g = np.random.default_rng(3)
+        def cr(c_, z, sz, fruit): [s.box('cr', (sz[0], sz[1], .052), w, .004, par=bd, loc=(c_[0], c_[1], z + .030 + .068 * j)) for j in range(3)]; fruit and s.merge('or', [egg((c_[0] + a * sz[0] * .19, c_[1] + b * sz[1] * .24, z + .205 + .015 * g.random()), (.043,) * 3) for a in (-2, -1, 0, 1, 2) for b in (-1.4, -.5, .5, 1.4)], o_, par=bd)
+        [cr((-.02, sg * .285), .50, (.44, .23), True) for sg in (-1, 1)]; cr((-.02, 0), .835, (.50, .50), False); cr((-.02, .02), 1.045, (.44, .42), True); s.merge('rp', [tube([(x, -.41, .52), (x, -.40, .72), (x, -.262, 1.0), (x, -.23, 1.25), (x, .25, 1.25), (x, .262, 1.0), (x, .40, .72), (x, .41, .52)], .008, 6) for x in (-.13, .09)], s.K.mat('rpm', '#d9c69a', .9), par=bd)
+    def walk(t, f=1.45, go=1.):
+        for q, h in G: a = TAU * (t * f + h); q.rotation_euler = (0, -.36 * go * math.sin(a), 0); q.location.z = .54 + .035 * go * max(0, math.cos(a))
+        bd.location.z = .012 * go * math.sin(TAU * t * f * 2); bd.rotation_euler = (.028 * go * math.sin(TAU * t * f), 0, 0); hd.rotation_euler = (0, .07 * math.sin(TAU * t * f * 2 + 1) * go, .05 * math.sin(t * 1.1)); [setattr(q, 'rotation_euler', (y * (-.34 - .12 * math.sin(t * 2.3 + y)), -.16, 0)) for q, y in E_]
+    return e, walk
+def car(M, L, c, ang=0., col='#b5322a', k=.05, z=0.):
+    """a small toy car, its front along ang; its lamps go into L"""
+    P = lambda x, y: tuple(A(c) + rot2(A((x, y)), ang) * k); M.box(P(0, 0), (1. * k, .46 * k, .17 * k), ang, z + .09 * k, col, lip=.03 * k); M.box(P(-.06, 0), (.56 * k, .40 * k, .17 * k), ang, z + .26 * k, '#20262c', lip=.05 * k, taper=.22); M.box(P(-.06, 0), (.42 * k, .32 * k, .02 * k), ang, z + .425 * k, col)
+    for x in (-.30, .30):
+        for y in (-.21, .21): M.box(P(x, y), (.20 * k, .07 * k, .20 * k), ang, z, '#17181a', lip=.03 * k)
+    [L.ball((*P(.50, y), z + .17 * k), .040 * k, '#fff0c8', lit=.02) for y in (-.15, .15)]; [L.ball((*P(-.50, y), z + .19 * k), .034 * k, '#d8302a', lit=.0) for y in (-.16, .16)]
+def raster(f, R=1.05, n=420):
+    """a slow function of the place, measured once on a grid and then only looked up"""
+    q = np.linspace(-R, R, n); X, Y = np.meshgrid(q, q); F = np.asarray(f(X.reshape(-1), Y.reshape(-1)), float).reshape(n, n)
+    def g(x, y):
+        a, b = [np.clip((np.asarray(v, float) + R) / (2 * R) * (n - 1), 0, n - 1.001) for v in (x, y)]; i, j = a.astype(int), b.astype(int); u, v = a - i, b - j; return (F[j, i] * (1 - u) + F[j, i + 1] * u) * (1 - v) + (F[j + 1, i] * (1 - u) + F[j + 1, i + 1] * u) * v
+    return g

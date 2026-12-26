@@ -1,0 +1,224 @@
+{
+"film": "world-granada",
+"fps": 24,
+"frames": 1370,
+"fade": 10,
+"shots": [
+{
+"line": "The walls of",
+"set": "small:180",
+"scene": "small",
+"shot": 180,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 176
+},
+{
+"line": "The Alhambra, in",
+"set": "small:181",
+"scene": "small",
+"shot": 181,
+"at": 7.106956521739131,
+"pos": 1290,
+"first": 166,
+"frames": 81
+},
+{
+"line": "Over the doors.",
+"set": "small:182",
+"scene": "small",
+"shot": 182,
+"at": 10.065652173913044,
+"pos": 1290,
+"first": 237,
+"frames": 81
+},
+{
+"line": "Hundreds and hundreds",
+"set": "small:183",
+"scene": "small",
+"shot": 183,
+"at": 13.024347826086958,
+"pos": 1290,
+"first": 308,
+"frames": 241
+},
+{
+"line": "It was the",
+"set": "small:184",
+"scene": "small",
+"shot": 184,
+"at": 22.655217391304348,
+"pos": 1290,
+"first": 539,
+"frames": 122
+},
+{
+"line": "They were small",
+"set": "small:185",
+"scene": "small",
+"shot": 185,
+"at": 27.35304347826087,
+"pos": 1290,
+"first": 651,
+"frames": 102
+},
+{
+"line": "They paid him",
+"set": "small:186",
+"scene": "small",
+"shot": 186,
+"at": 31.181304347826085,
+"pos": 1290,
+"first": 743,
+"frames": 99
+},
+{
+"line": "In 1492, the",
+"set": "small:187",
+"scene": "small",
+"shot": 187,
+"at": 34.89478260869565,
+"pos": 1290,
+"first": 832,
+"frames": 123
+},
+{
+"line": "The new rulers",
+"set": "small:188",
+"scene": "small",
+"shot": 188,
+"at": 39.592608695652174,
+"pos": 1290,
+"first": 945,
+"frames": 120
+},
+{
+"line": "And every night,",
+"set": "small:189",
+"scene": "small",
+"shot": 189,
+"at": 44.17565217391304,
+"pos": 1290,
+"first": 1055,
+"frames": 315
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The walls of this palace can talk.",
+"sub": "جدران هذا القصر تتكلّم.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And they keep saying the same thing.",
+"sub": "وتكرّر الشيء نفسه.",
+"at": 3.393,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The Alhambra, in Granada, in Spain.",
+"sub": "قصر الحمراء، في غرناطة، بالأندلس.",
+"at": 7.107,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Over the doors. Around the windows.",
+"sub": "فوق الأبواب، وحول النوافذ،",
+"at": 10.066,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Hundreds and hundreds of times, one sentence:",
+"sub": "مئات المرّات، جملة واحدة:",
+"at": 13.024,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "there is no victor but God.",
+"sub": "ولا غالب إلا الله.",
+"at": 16.418,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "there is no victor but God",
+"sub": "وَلَا غَالِبَ إِلَّا اللَّهْ",
+"at": 19.377,
+"secs": 2.959,
+"say": 1
+},
+{
+"kind": "line",
+"text": "It was the motto of the kings who lived here.",
+"sub": "كانت شعار الملوك الذين سكنوه.",
+"at": 22.655,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "They were small kings, with a strong neighbour.",
+"sub": "كانوا ملوكًا صغارًا، ولهم جار قويّ.",
+"at": 27.353,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They paid him to leave them alone.",
+"sub": "وكانوا يدفعون له المال ليتركهم وشأنهم.",
+"at": 31.181,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "In 1492, the last of them gave away the keys.",
+"sub": "وفي عام 1492، سلّم آخرهم المفاتيح.",
+"at": 34.895,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The new rulers liked the palace, and moved in.",
+"sub": "وأعجب القصرُ الحكّامَ الجدد، فسكنوه.",
+"at": 39.593,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And every night, over their heads,",
+"sub": "وفي كل ليلة، فوق رؤوسهم،",
+"at": 44.176,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "the walls said it again:",
+"sub": "كانت الجدران تقولها من جديد:",
+"at": 47.134,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "there is no victor but God.",
+"sub": "ولا غالب إلا الله.",
+"at": 49.658,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "there is no victor but God",
+"sub": "وَلَا غَالِبَ إِلَّا اللَّهْ",
+"at": 52.617,
+"secs": 2.959,
+"say": 1
+}
+]
+}

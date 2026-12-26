@@ -1,0 +1,235 @@
+{
+"film": "world-fez",
+"fps": 24,
+"frames": 1442,
+"fade": 10,
+"shots": [
+{
+"line": "In this city,",
+"set": "small:160",
+"scene": "small",
+"shot": 160,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 86
+},
+{
+"line": "You press your",
+"set": "small:161",
+"scene": "small",
+"shot": 161,
+"at": 3.3934782608695655,
+"pos": 1290,
+"first": 76,
+"frames": 141
+},
+{
+"line": "Fez, in Morocco.",
+"set": "small:162",
+"scene": "small",
+"shot": 162,
+"at": 8.84608695652174,
+"pos": 1290,
+"first": 207,
+"frames": 113
+},
+{
+"line": "Too narrow for",
+"set": "small:163",
+"scene": "small",
+"shot": 163,
+"at": 13.10913043478261,
+"pos": 1290,
+"first": 310,
+"frames": 78
+},
+{
+"line": "In one of",
+"set": "small:164",
+"scene": "small",
+"shot": 164,
+"at": 15.953043478260872,
+"pos": 1290,
+"first": 378,
+"frames": 91
+},
+{
+"line": "Twelve little windows.",
+"set": "small:165",
+"scene": "small",
+"shot": 165,
+"at": 19.346521739130438,
+"pos": 1290,
+"first": 459,
+"frames": 233
+},
+{
+"line": "Every hour, people",
+"set": "small:166",
+"scene": "small",
+"shot": 166,
+"at": 28.627391304347828,
+"pos": 1290,
+"first": 682,
+"frames": 183
+},
+{
+"line": "The street counted",
+"set": "small:167",
+"scene": "small",
+"shot": 167,
+"at": 35.849130434782616,
+"pos": 1290,
+"first": 855,
+"frames": 131
+},
+{
+"line": "That was in",
+"set": "small:168",
+"scene": "small",
+"shot": 168,
+"at": 40.866956521739134,
+"pos": 1290,
+"first": 976,
+"frames": 112
+},
+{
+"line": "Experts have cleaned",
+"set": "small:169",
+"scene": "small",
+"shot": 169,
+"at": 45.13,
+"pos": 1290,
+"first": 1078,
+"frames": 123
+},
+{
+"line": "Nobody has made",
+"set": "small:170",
+"scene": "small",
+"shot": 170,
+"at": 49.82782608695652,
+"pos": 1290,
+"first": 1191,
+"frames": 89
+},
+{
+"line": "The cleverest machine",
+"set": "small:171",
+"scene": "small",
+"shot": 171,
+"at": 53.106521739130436,
+"pos": 1290,
+"first": 1270,
+"frames": 172
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "In this city, the donkey goes first.",
+"sub": "في هذه المدينة، الأولويّة للحمار.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You press your back to the wall, and let it pass.",
+"sub": "تلصق ظهرك بالجدار، وتتركه يمرّ.",
+"at": 3.393,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Fez, in Morocco. More than nine thousand little streets.",
+"sub": "فاس، في المغرب. أكثر من تسعة آلاف زقاق.",
+"at": 8.846,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Too narrow for any car.",
+"sub": "أضيق من أن تدخلها سيارة.",
+"at": 13.109,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "In one of those streets, look up.",
+"sub": "وفي أحد تلك الأزقّة، ارفع رأسك.",
+"at": 15.953,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Twelve little windows. Under them, there were bowls of brass.",
+"sub": "اثنتا عشرة نافذة صغيرة، وكانت تحتها أوعية من نحاس.",
+"at": 19.347,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "It was a clock, and it ran on water.",
+"sub": "كانت هذه ساعة تعمل بالماء.",
+"at": 24.044,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Every hour, people think, a window opened,",
+"sub": "في كل ساعة، فيما يُظنّ، كانت نافذة تنفتح،",
+"at": 28.627,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "and a metal ball rang in a bowl.",
+"sub": "وترنّ كرة من معدن في وعاء.",
+"at": 32.021,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The street counted the open windows, and knew the time.",
+"sub": "فيعدّ الناس النوافذ المفتوحة، ويعرفون الساعة.",
+"at": 35.849,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "That was in 1357. Then the machine was lost.",
+"sub": "كان ذلك عام 1357، ثم ضاعت الآلة.",
+"at": 40.867,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Experts have cleaned it, measured it, and argued about it.",
+"sub": "نظّفها الخبراء وقاسوها واختلفوا فيها.",
+"at": 45.13,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Nobody has made it ring again.",
+"sub": "ولم يستطع أحد أن يجعلها ترنّ من جديد.",
+"at": 49.828,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The cleverest machine in the city stopped.",
+"sub": "توقّفت أذكى آلة في المدينة.",
+"at": 53.107,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The donkeys never did.",
+"sub": "أما الحمير، فلم تتوقّف قطّ.",
+"at": 56.5,
+"secs": 2.089
+}
+]
+}

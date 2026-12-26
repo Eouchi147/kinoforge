@@ -1,0 +1,198 @@
+{
+"film": "world-cordoba",
+"fps": 24,
+"frames": 1444,
+"fade": 10,
+"shots": [
+{
+"line": "They say a",
+"set": "small:120",
+"scene": "small",
+"shot": 120,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 309
+},
+{
+"line": "His family had",
+"set": "small:121",
+"scene": "small",
+"shot": 121,
+"at": 12.674347826086956,
+"pos": 1290,
+"first": 299,
+"frames": 102
+},
+{
+"line": "Then they were",
+"set": "small:122",
+"scene": "small",
+"shot": 122,
+"at": 16.502608695652174,
+"pos": 1290,
+"first": 391,
+"frames": 112
+},
+{
+"line": "all the way",
+"set": "small:123",
+"scene": "small",
+"shot": 123,
+"at": 20.765652173913043,
+"pos": 1290,
+"first": 493,
+"frames": 110
+},
+{
+"line": "He became the",
+"set": "small:124",
+"scene": "small",
+"shot": 124,
+"at": 24.91391304347826,
+"pos": 1290,
+"first": 593,
+"frames": 264
+},
+{
+"line": "Near the end",
+"set": "small:125",
+"scene": "small",
+"shot": 125,
+"at": 35.49913043478261,
+"pos": 1290,
+"first": 847,
+"frames": 222
+},
+{
+"line": "Two hundred years",
+"set": "small:126",
+"scene": "small",
+"shot": 126,
+"at": 44.345217391304345,
+"pos": 1290,
+"first": 1059,
+"frames": 133
+},
+{
+"line": "and a library",
+"set": "small:127",
+"scene": "small",
+"shot": 127,
+"at": 49.47782608695652,
+"pos": 1290,
+"first": 1182,
+"frames": 131
+},
+{
+"line": "He never went",
+"set": "small:128",
+"scene": "small",
+"shot": 128,
+"at": 54.49565217391304,
+"pos": 1290,
+"first": 1303,
+"frames": 141
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "They say a king talked to this palm tree.",
+"sub": "يُروى أن ملكًا كلّم هذه النخلة.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "You are like me, he told it: far from home,",
+"sub": "قال لها: شبيهي في التغرّب والنوى،",
+"at": 4.263,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "such a long way from your family.",
+"sub": "وطولِ التنائي عن بنيّ وعن أهلي.",
+"at": 8.961,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "His family had ruled an empire, from Damascus.",
+"sub": "كانت أسرته تحكم من دمشق دولة عظيمة.",
+"at": 12.674,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Then they were hunted, and killed. He got away,",
+"sub": "ثم طوردوا وقُتلوا، ونجا هو،",
+"at": 16.503,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "all the way across North Africa, to Spain.",
+"sub": "وقطع شمال أفريقيا كله إلى الأندلس.",
+"at": 20.766,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He became the ruler of Cordoba, and he planted a garden.",
+"sub": "صار أمير قرطبة، وغرس فيها بستانًا.",
+"at": 24.914,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "He gave it the name of his grandfather's garden in Syria.",
+"sub": "وسمّاه باسم بستان جدّه في الشام.",
+"at": 30.047,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Near the end of his life, he began a mosque:",
+"sub": "وفي آخر عمره بدأ بناء مسجد:",
+"at": 35.499,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "columns in rows, like trees in an orchard.",
+"sub": "أعمدة في صفوف، كأشجار بستان.",
+"at": 40.197,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Two hundred years later, this city had lamps in its streets,",
+"sub": "وبعد قرنين، كانت في شوارع هذه المدينة مصابيح،",
+"at": 44.345,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "and a library whose list alone filled forty four books.",
+"sub": "ومكتبة ملأت قائمتها وحدها أربعة وأربعين مجلّدًا.",
+"at": 49.478,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He never went home.",
+"sub": "لم يعد إلى وطنه قطّ.",
+"at": 54.496,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "So he built one.",
+"sub": "فبنى وطنًا.",
+"at": 56.585,
+"secs": 2.089
+}
+]
+}

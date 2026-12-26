@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Small World: 10 of 19 cities built and checked with their words; Istanbul is next.
 - Small World: 6 of 19 cities built (Cairo new); 12 films sent again to noor-draw after the ffprobe fix.
 - Noor Small World: 5 of 19 models built and looked at (djenne, makkah, madinah, aqsa, arafat); voices still to come.
 - Made by Muslims: all 22 films built and checked; they wait for their voices
