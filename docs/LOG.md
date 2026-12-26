@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor trailer: one lost part of the street scene (a dropped download on the runner) sent again; run 51992715783 keeps the other 19
 - Noor long films, The Road: the coast at night (road_shore): a real moving sea, an old sewn boat, coins, the hunters who come too late, sails, the green coast at dawn.
 - Noor long films, The Road: the palace of the king of Aksum (road_hall: outside, great hall, lamps, window, niche, door) is built after the ruins and carved stones of Aksum and goes to the farm; king, speaker and bishops are never shown.
 - Noor long films, The Road: twelve sets that reuse the places of The Cave in their own pictures (road_market, city, idols, night, hunt, mouth, table, mountain, hills, cave, now, court; stage.alias) go to the farm, stills looked at.

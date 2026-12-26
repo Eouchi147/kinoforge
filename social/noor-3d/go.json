@@ -1,1 +1,1 @@
-{"scenes": {"road_shore": {"w": 1440, "h": 810, "secs": 19.75, "shards": 32, "at_once": 20}}}
+{"scenes": {"alive_street": {"w": 1440, "h": 810, "secs": 4.125, "shards": 20, "at_once": 20, "only": [3], "also": 51992715783}}}
