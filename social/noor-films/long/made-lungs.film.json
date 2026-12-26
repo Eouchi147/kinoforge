@@ -1,0 +1,350 @@
+{
+"film": "made-lungs",
+"fps": 24,
+"frames": 2054,
+"fade": 10,
+"shots": [
+{
+"line": "There is a wall",
+"set": "made:540",
+"scene": "made",
+"shot": 540,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 86
+},
+{
+"line": "For a thousand years,",
+"set": "made:541",
+"scene": "made",
+"shot": 541,
+"at": 3.3934782608695655,
+"pos": 1290,
+"first": 76,
+"frames": 141
+},
+{
+"line": "The blood passes through,",
+"set": "made:542",
+"scene": "made",
+"shot": 542,
+"at": 8.84608695652174,
+"pos": 1290,
+"first": 207,
+"frames": 81
+},
+{
+"line": "through holes so small",
+"set": "made:543",
+"scene": "made",
+"shot": 543,
+"at": 11.804782608695653,
+"pos": 1290,
+"first": 278,
+"frames": 113
+},
+{
+"line": "A great Greek doctor",
+"set": "made:544",
+"scene": "made",
+"shot": 544,
+"at": 16.067826086956522,
+"pos": 1290,
+"first": 381,
+"frames": 91
+},
+{
+"line": "And who argues with",
+"set": "made:545",
+"scene": "made",
+"shot": 545,
+"at": 19.461304347826086,
+"pos": 1290,
+"first": 462,
+"frames": 99
+},
+{
+"line": "Then, in Cairo, a",
+"set": "made:546",
+"scene": "made",
+"shot": 546,
+"at": 23.17478260869565,
+"pos": 1290,
+"first": 551,
+"frames": 165
+},
+{
+"line": "He wrote: there is",
+"set": "made:547",
+"scene": "made",
+"shot": 547,
+"at": 29.61173913043478,
+"pos": 1290,
+"first": 706,
+"frames": 122
+},
+{
+"line": "No hole you can",
+"set": "made:548",
+"scene": "made",
+"shot": 548,
+"at": 34.3095652173913,
+"pos": 1290,
+"first": 818,
+"frames": 141
+},
+{
+"line": "So the blood must",
+"set": "made:549",
+"scene": "made",
+"shot": 549,
+"at": 39.762173913043476,
+"pos": 1290,
+"first": 949,
+"frames": 113
+},
+{
+"line": "Out of the heart.",
+"set": "made:550",
+"scene": "made",
+"shot": 550,
+"at": 44.025217391304345,
+"pos": 1290,
+"first": 1052,
+"frames": 91
+},
+{
+"line": "It meets the air.",
+"set": "made:551",
+"scene": "made",
+"shot": 551,
+"at": 47.41869565217391,
+"pos": 1290,
+"first": 1133,
+"frames": 151
+},
+{
+"line": "Three hundred years later,",
+"set": "made:552",
+"scene": "made",
+"shot": 552,
+"at": 53.30608695652173,
+"pos": 1290,
+"first": 1274,
+"frames": 113
+},
+{
+"line": "Had anyone there seen",
+"set": "made:553",
+"scene": "made",
+"shot": 553,
+"at": 57.5691304347826,
+"pos": 1290,
+"first": 1377,
+"frames": 102
+},
+{
+"line": "Most of the world",
+"set": "made:554",
+"scene": "made",
+"shot": 554,
+"at": 61.39739130434782,
+"pos": 1290,
+"first": 1469,
+"frames": 122
+},
+{
+"line": "Then, in 1924, a",
+"set": "made:555",
+"scene": "made",
+"shot": 555,
+"at": 66.09521739130435,
+"pos": 1290,
+"first": 1581,
+"frames": 123
+},
+{
+"line": "In a library in",
+"set": "made:556",
+"scene": "made",
+"shot": 556,
+"at": 70.79304347826087,
+"pos": 1290,
+"first": 1694,
+"frames": 133
+},
+{
+"line": "And there it was.",
+"set": "made:557",
+"scene": "made",
+"shot": 557,
+"at": 75.92565217391305,
+"pos": 1290,
+"first": 1817,
+"frames": 68
+},
+{
+"line": "Breathe in.",
+"set": "made:558",
+"scene": "made",
+"shot": 558,
+"at": 78.33478260869565,
+"pos": 1290,
+"first": 1875,
+"frames": 39
+},
+{
+"line": "Your blood just took",
+"set": "made:559",
+"scene": "made",
+"shot": 559,
+"at": 79.55434782608695,
+"pos": 1290,
+"first": 1904,
+"frames": 150
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "There is a wall inside your heart.",
+"sub": "في قلبك جدار.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "For a thousand years, doctors said it had holes in it.",
+"sub": "وظلّ الأطباء ألف عام يقولون إن فيه ثقوبًا.",
+"at": 3.393,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The blood passes through, they said,",
+"sub": "قالوا: يمرّ الدم من خلالها،",
+"at": 8.846,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "through holes so small that nobody can see them.",
+"sub": "وهي ثقوب أصغر من أن يراها أحد.",
+"at": 11.805,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A great Greek doctor had written it.",
+"sub": "كتب ذلك طبيب يوناني عظيم.",
+"at": 16.068,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And who argues with a great doctor?",
+"sub": "ومن يجادل طبيبًا عظيمًا؟",
+"at": 19.461,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Then, in Cairo, a doctor of twenty nine was explaining an old medical book.",
+"sub": "ثم كان في القاهرة طبيب في التاسعة والعشرين، يشرح كتابًا قديمًا في الطب.",
+"at": 23.175,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "He wrote: there is no opening. The wall is solid.",
+"sub": "فكتب: ليس بينهما منفذ، فإن جِرم القلب هناك مصمت.",
+"at": 29.612,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "No hole you can see. And no hole you cannot see.",
+"sub": "لا منفذ ظاهر، ولا منفذ غير ظاهر.",
+"at": 34.31,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "So the blood must go the long way round.",
+"sub": "فلا بدّ أن يسلك الدم الطريق الأطول.",
+"at": 39.762,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Out of the heart. Into the lungs.",
+"sub": "يخرج من القلب إلى الرئة،",
+"at": 44.025,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It meets the air. And it comes back on the other side.",
+"sub": "فيخالط الهواء، ثم يعود من الجهة الأخرى.",
+"at": 47.419,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Three hundred years later, Europe worked it out too.",
+"sub": "وبعد ثلاثمئة عام، توصّلت أوروبا إلى ذلك أيضًا.",
+"at": 53.306,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Had anyone there seen his page? Nobody knows.",
+"sub": "هل رأى أحد هناك صفحته؟ لا أحد يعلم.",
+"at": 57.569,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Most of the world forgot it had ever been written.",
+"sub": "ونسي أكثر العالم أنها كُتبت أصلًا.",
+"at": 61.397,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Then, in 1924, a young Egyptian was studying in Germany.",
+"sub": "ثم في عام 1924، كان شابّ مصري يدرس في ألمانيا.",
+"at": 66.095,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "In a library in Berlin, he opened an old Arabic book.",
+"sub": "وفي مكتبة في برلين، فتح كتابًا عربيًّا قديمًا.",
+"at": 70.793,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And there it was.",
+"sub": "فإذا هي أمامه.",
+"at": 75.926,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Breathe in.",
+"sub": "خذ نفسًا.",
+"at": 78.335,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Your blood just took the long way round.",
+"sub": "لقد سلك دمك الآن الطريق الأطول.",
+"at": 79.554,
+"secs": 3.828
+}
+]
+}

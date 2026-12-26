@@ -4,7 +4,7 @@ import json, math, os, sys
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 H = os.path.dirname(os.path.abspath(__file__)); DRAW = {}; TAU = 2 * math.pi
-def art(f): DRAW[f.__name__.replace('_', '-')] = f; return f
+def art(f): n = f.__name__.replace('_', '-'); assert n not in DRAW, n; DRAW[n] = f; return f  # one name, one picture, over all films
 AM, NE, SE = H + '/../assets/rasm/Amiri.ttf', H + '/../phone.ttf', '/tmp/YoungSerif.ttf'  # Arabic; the letters of a phone; the letters of a book
 if not os.path.exists(SE): from fontTools.ttLib import TTFont; f = TTFont(H + '/../../noor-films/fonts/YoungSerif-latin.woff2'); f.flavor = None; f.save(SE)
 class C:

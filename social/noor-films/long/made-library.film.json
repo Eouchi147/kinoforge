@@ -1,0 +1,367 @@
+{
+"film": "made-library",
+"fps": 24,
+"frames": 2042,
+"fade": 10,
+"shots": [
+{
+"line": "There is nothing in",
+"set": "made:510",
+"scene": "made",
+"shot": 510,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 97
+},
+{
+"line": "The names of other",
+"set": "made:511",
+"scene": "made",
+"shot": 511,
+"at": 3.8282608695652174,
+"pos": 1290,
+"first": 87,
+"frames": 70
+},
+{
+"line": "And there were forty",
+"set": "made:512",
+"scene": "made",
+"shot": 512,
+"at": 6.352173913043478,
+"pos": 1290,
+"first": 147,
+"frames": 120
+},
+{
+"line": "They were the lists",
+"set": "made:513",
+"scene": "made",
+"shot": 513,
+"at": 10.935217391304349,
+"pos": 1290,
+"first": 257,
+"frames": 92
+},
+{
+"line": "in Cordoba, a thousand",
+"set": "made:514",
+"scene": "made",
+"shot": 514,
+"at": 14.328695652173915,
+"pos": 1290,
+"first": 339,
+"frames": 81
+},
+{
+"line": "Its owner ruled the",
+"set": "made:515",
+"scene": "made",
+"shot": 515,
+"at": 17.28739130434783,
+"pos": 1290,
+"first": 410,
+"frames": 130
+},
+{
+"line": "He sent merchants to",
+"set": "made:516",
+"scene": "made",
+"shot": 516,
+"at": 22.30521739130435,
+"pos": 1290,
+"first": 530,
+"frames": 134
+},
+{
+"line": "For the first copy",
+"set": "made:517",
+"scene": "made",
+"shot": 517,
+"at": 27.437826086956523,
+"pos": 1290,
+"first": 654,
+"frames": 101
+},
+{
+"line": "he sent a thousand",
+"set": "made:518",
+"scene": "made",
+"shot": 518,
+"at": 31.26608695652174,
+"pos": 1290,
+"first": 745,
+"frames": 81
+},
+{
+"line": "Four hundred thousand books,",
+"set": "made:519",
+"scene": "made",
+"shot": 519,
+"at": 34.224782608695655,
+"pos": 1290,
+"first": 816,
+"frames": 120
+},
+{
+"line": "Then he died.",
+"set": "made:520",
+"scene": "made",
+"shot": 520,
+"at": 38.807826086956524,
+"pos": 1290,
+"first": 926,
+"frames": 50
+},
+{
+"line": "The next strong man",
+"set": "made:521",
+"scene": "made",
+"shot": 521,
+"at": 40.46217391304348,
+"pos": 1290,
+"first": 966,
+"frames": 133
+},
+{
+"line": "War came to the",
+"set": "made:522",
+"scene": "made",
+"shot": 522,
+"at": 45.59478260869565,
+"pos": 1290,
+"first": 1089,
+"frames": 133
+},
+{
+"line": "What was left was",
+"set": "made:523",
+"scene": "made",
+"shot": 523,
+"at": 50.727391304347826,
+"pos": 1290,
+"first": 1212,
+"frames": 79
+},
+{
+"line": "But he had one",
+"set": "made:524",
+"scene": "made",
+"shot": 524,
+"at": 53.571304347826086,
+"pos": 1290,
+"first": 1281,
+"frames": 70
+},
+{
+"line": "He read his books,",
+"set": "made:525",
+"scene": "made",
+"shot": 525,
+"at": 56.095217391304345,
+"pos": 1290,
+"first": 1341,
+"frames": 154
+},
+{
+"line": "who the author was,",
+"set": "made:526",
+"scene": "made",
+"shot": 526,
+"at": 62.09739130434782,
+"pos": 1290,
+"first": 1485,
+"frames": 134
+},
+{
+"line": "Scholars went on copying",
+"set": "made:527",
+"scene": "made",
+"shot": 527,
+"at": 67.22999999999999,
+"pos": 1290,
+"first": 1609,
+"frames": 112
+},
+{
+"line": "The palace is empty.",
+"set": "made:528",
+"scene": "made",
+"shot": 528,
+"at": 71.49304347826086,
+"pos": 1290,
+"first": 1711,
+"frames": 120
+},
+{
+"line": "Take a book you",
+"set": "made:529",
+"scene": "made",
+"shot": 529,
+"at": 76.07608695652172,
+"pos": 1290,
+"first": 1821,
+"frames": 123
+},
+{
+"line": "Then give it away.",
+"set": "made:530",
+"scene": "made",
+"shot": 530,
+"at": 80.77391304347825,
+"pos": 1290,
+"first": 1934,
+"frames": 108
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "There is nothing in this book but names.",
+"sub": "ليس في هذا الكتاب إلا أسماء.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The names of other books.",
+"sub": "أسماء كتب أخرى.",
+"at": 3.828,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And there were forty three more books like it.",
+"sub": "وكان معه ثلاثة وأربعون كتابًا مثله.",
+"at": 6.352,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "They were the lists of one library,",
+"sub": "كانت فهارس مكتبة واحدة،",
+"at": 10.935,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "in Cordoba, a thousand years ago.",
+"sub": "في قرطبة، قبل ألف عام.",
+"at": 14.329,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Its owner ruled the country. What he loved was books.",
+"sub": "كان صاحبها حاكم البلاد، وكان مولعًا بالكتب.",
+"at": 17.287,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He sent merchants to every land with money to buy them.",
+"sub": "كان يبعث التجار بالأموال إلى الأقطار لشرائها.",
+"at": 22.305,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "For the first copy of one new book,",
+"sub": "ومن أجل أول نسخة من كتاب جديد،",
+"at": 27.438,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "he sent a thousand gold coins.",
+"sub": "أرسل ألف دينار من الذهب.",
+"at": 31.266,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Four hundred thousand books, some said. Probably too many.",
+"sub": "قال بعضهم: أربعمئة ألف كتاب. والأرجح أنه رقم مبالغ فيه.",
+"at": 34.225,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then he died.",
+"sub": "ثم مات.",
+"at": 38.808,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The next strong man burned the books he did not like.",
+"sub": "فأحرق من حكم بعده كتبًا لم تعجبه.",
+"at": 40.462,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "War came to the city. Most of the rest were sold.",
+"sub": "وجاءت الحرب إلى المدينة، فبيع أكثر الباقي.",
+"at": 45.595,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "What was left was robbed.",
+"sub": "ونُهب ما بقي.",
+"at": 50.727,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "But he had one habit.",
+"sub": "لكن كانت له عادة.",
+"at": 53.571,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He read his books, and he wrote in them, in his own hand:",
+"sub": "كان يقرأ كتبه، ويكتب فيها بخطّه:",
+"at": 56.095,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "who the author was, when he was born, when he died.",
+"sub": "من المؤلف، ومتى وُلد، ومتى مات.",
+"at": 62.097,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Scholars went on copying those notes, long after him.",
+"sub": "وظلّ العلماء ينقلون ذلك من خطّه بعده بزمن طويل.",
+"at": 67.23,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The palace is empty. The little notes went on.",
+"sub": "خلا القصر، وبقيت تلك الأسطر الصغيرة.",
+"at": 71.493,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Take a book you love. Write two lines inside it.",
+"sub": "خذ كتابًا تحبّه، واكتب فيه سطرين،",
+"at": 76.076,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Then give it away.",
+"sub": "ثم أهدِه.",
+"at": 80.774,
+"secs": 2.089
+}
+]
+}

@@ -1,0 +1,401 @@
+{
+"film": "made-hospital",
+"fps": 24,
+"frames": 2319,
+"fade": 10,
+"shots": [
+{
+"line": "You are sick, and",
+"set": "made:480",
+"scene": "made",
+"shot": 480,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 97
+},
+{
+"line": "Come in.",
+"set": "made:481",
+"scene": "made",
+"shot": 481,
+"at": 3.8282608695652174,
+"pos": 1290,
+"first": 87,
+"frames": 39
+},
+{
+"line": "This is Cairo, more",
+"set": "made:482",
+"scene": "made",
+"shot": 482,
+"at": 5.047826086956522,
+"pos": 1290,
+"first": 116,
+"frames": 120
+},
+{
+"line": "They say it began",
+"set": "made:483",
+"scene": "made",
+"shot": 483,
+"at": 9.630869565217392,
+"pos": 1290,
+"first": 226,
+"frames": 123
+},
+{
+"line": "A hospital in Damascus",
+"set": "made:484",
+"scene": "made",
+"shot": 484,
+"at": 14.328695652173913,
+"pos": 1290,
+"first": 339,
+"frames": 133
+},
+{
+"line": "He promised God: if",
+"set": "made:485",
+"scene": "made",
+"shot": 485,
+"at": 19.461304347826086,
+"pos": 1290,
+"first": 462,
+"frames": 133
+},
+{
+"line": "Then he became the",
+"set": "made:486",
+"scene": "made",
+"shot": 486,
+"at": 24.59391304347826,
+"pos": 1290,
+"first": 585,
+"frames": 79
+},
+{
+"line": "We can still read",
+"set": "made:487",
+"scene": "made",
+"shot": 487,
+"at": 27.43782608695652,
+"pos": 1290,
+"first": 654,
+"frames": 112
+},
+{
+"line": "Palm fans for the",
+"set": "made:488",
+"scene": "made",
+"shot": 488,
+"at": 31.70086956521739,
+"pos": 1290,
+"first": 756,
+"frames": 81
+},
+{
+"line": "Your own bowl, with",
+"set": "made:489",
+"scene": "made",
+"shot": 489,
+"at": 34.659565217391304,
+"pos": 1290,
+"first": 827,
+"frames": 112
+},
+{
+"line": "If you are poor",
+"set": "made:490",
+"scene": "made",
+"shot": 490,
+"at": 38.92260869565217,
+"pos": 1290,
+"first": 929,
+"frames": 154
+},
+{
+"line": "When you are well,",
+"set": "made:491",
+"scene": "made",
+"shot": 491,
+"at": 44.92478260869565,
+"pos": 1290,
+"first": 1073,
+"frames": 123
+},
+{
+"line": "And nothing is asked",
+"set": "made:492",
+"scene": "made",
+"shot": 492,
+"at": 49.622608695652175,
+"pos": 1290,
+"first": 1186,
+"frames": 89
+},
+{
+"line": "When it was ready,",
+"set": "made:493",
+"scene": "made",
+"shot": 493,
+"at": 52.90130434782609,
+"pos": 1290,
+"first": 1265,
+"frames": 122
+},
+{
+"line": "of the drink the",
+"set": "made:494",
+"scene": "made",
+"shot": 494,
+"at": 57.59913043478261,
+"pos": 1290,
+"first": 1377,
+"frames": 81
+},
+{
+"line": "He drank it, and",
+"set": "made:495",
+"scene": "made",
+"shot": 495,
+"at": 60.557826086956524,
+"pos": 1290,
+"first": 1448,
+"frames": 134
+},
+{
+"line": "and everyone below me.",
+"set": "made:496",
+"scene": "made",
+"shot": 496,
+"at": 65.69043478260869,
+"pos": 1290,
+"first": 1572,
+"frames": 140
+},
+{
+"line": "But not for everyone.",
+"set": "made:497",
+"scene": "made",
+"shot": 497,
+"at": 71.14304347826086,
+"pos": 1290,
+"first": 1702,
+"frames": 61
+},
+{
+"line": "The same paper shuts",
+"set": "made:498",
+"scene": "made",
+"shot": 498,
+"at": 73.23217391304347,
+"pos": 1290,
+"first": 1753,
+"frames": 122
+},
+{
+"line": "In Baghdad, long before,",
+"set": "made:499",
+"scene": "made",
+"shot": 499,
+"at": 77.92999999999999,
+"pos": 1290,
+"first": 1865,
+"frames": 131
+},
+{
+"line": "Seven hundred years later,",
+"set": "made:500",
+"scene": "made",
+"shot": 500,
+"at": 82.94782608695651,
+"pos": 1290,
+"first": 1986,
+"frames": 102
+},
+{
+"line": "doctors still take care",
+"set": "made:501",
+"scene": "made",
+"shot": 501,
+"at": 86.77608695652172,
+"pos": 1290,
+"first": 2078,
+"frames": 91
+},
+{
+"line": "The sultans are gone.",
+"set": "made:502",
+"scene": "made",
+"shot": 502,
+"at": 90.1695652173913,
+"pos": 1290,
+"first": 2159,
+"frames": 160
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You are sick, and you have no money.",
+"sub": "أنت مريض، وليس معك مال.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Come in.",
+"sub": "تفضّل بالدخول.",
+"at": 3.828,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "This is Cairo, more than seven hundred years ago.",
+"sub": "هذه القاهرة، قبل أكثر من سبعمئة عام.",
+"at": 5.048,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "They say it began with a commander in terrible pain.",
+"sub": "يُروى أن القصة بدأت بأمير اشتدّ به الألم.",
+"at": 9.631,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "A hospital in Damascus sent him medicine, and he got well.",
+"sub": "فجاءه الدواء من مستشفى في دمشق، فشُفي.",
+"at": 14.329,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "He promised God: if I ever rule, I will build one.",
+"sub": "فنذر لله: إن صرت سلطانًا بنيت مثله.",
+"at": 19.461,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Then he became the sultan.",
+"sub": "ثم صار سلطانًا.",
+"at": 24.594,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "We can still read the rules of his hospital.",
+"sub": "وما زلنا نقرأ شروط مستشفاه إلى اليوم.",
+"at": 27.438,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Palm fans for the hot days.",
+"sub": "مراوح من الخوص لأيام الحرّ.",
+"at": 31.701,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Your own bowl, with a cover. Nobody shares it.",
+"sub": "وإناء لك وحدك، مغطّى، لا يشاركك فيه مريض آخر.",
+"at": 34.66,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "If you are poor and sick at home, medicine can come to you.",
+"sub": "وإن كنت فقيرًا مريضًا في بيتك، جاءك الدواء.",
+"at": 38.923,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "When you are well, you leave with clothes to wear.",
+"sub": "وإذا شُفيت، خرجت بكسوة.",
+"at": 44.925,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And nothing is asked in return.",
+"sub": "ولا يُطلب منك أيّ عوض.",
+"at": 49.623,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "When it was ready, the sultan asked for a cup",
+"sub": "ولمّا اكتمل البناء، طلب السلطان قدحًا",
+"at": 52.901,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "of the drink the patients got.",
+"sub": "من شراب المرضى.",
+"at": 57.599,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He drank it, and said: this is for people like me,",
+"sub": "فشربه وقال: قد وقفتُ هذا على مثلي",
+"at": 60.558,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "and everyone below me. For the king, and for the slave.",
+"sub": "فمن دوني، على الملك والمملوك.",
+"at": 65.69,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "But not for everyone.",
+"sub": "لكنه لم يكن للجميع.",
+"at": 71.143,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The same paper shuts the door on Jews and Christians.",
+"sub": "فالوثيقة نفسها تغلق الباب في وجه اليهود والنصارى.",
+"at": 73.232,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "In Baghdad, long before, a hospital had let them in.",
+"sub": "وفي بغداد، قبل ذلك بزمن طويل، كان مستشفى يعالجهم.",
+"at": 77.93,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Seven hundred years later, on the same spot,",
+"sub": "وبعد سبعمئة عام، في المكان نفسه،",
+"at": 82.948,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "doctors still take care of people's eyes.",
+"sub": "ما زال الأطباء يعالجون عيون الناس.",
+"at": 86.776,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The sultans are gone. The door is still open.",
+"sub": "ذهب السلاطين، وبقي الباب مفتوحًا.",
+"at": 90.17,
+"secs": 4.263
+}
+]
+}

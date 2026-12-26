@@ -1,5 +1,5 @@
 # He asked why nations fall (numbers 450 to 479): a glass box in the sea, a castle, a wall that four men had. Nobody is shown: a crown, tools, a cushion with rings stand for them.
-def sr(b, K, **k): return Bench(b, K).studio(*k.pop('c', ('#0a3a3a', '#7dbcae')), 'b-history', line='#e8fff6', top=k.pop('top', 'walnut'), cool='#c8f4ea', key='#ffe3b4', power=k.pop('power', 1.), lines=k.pop('lines', .26), warm=.45, **k)
+def sr(b, K, **k): return Bench(b, K).studio(*k.pop('c', ('#0a3a3a', '#7dbcae')), 'b-history', line='#e8fff6', top=k.pop('top', 'walnut'), cool='#c8f4ea', key='#ffe3b4', power=k.pop('power', 1.), lines=k.pop('lines', .26), warm=.45, **k).pale('#cdb48c', '#bfa57c', '#d9c29c', '#b89c74', '#c9a77e', '#d9b98a', '#e6cda2', '#d0ad7c', '#e2c79a', '#b8915f')
 def chain(B, a, b, par=None, n=None): a, b = A(a, float), A(b, float); n = n or max(2, int(np.linalg.norm(b - a) / .085)); return B.merge('ch', [tube([p + ((.022 * math.cos(t), 0, .052 * math.sin(t)) if i % 2 else (0, .022 * math.cos(t), .052 * math.sin(t))) for t in np.linspace(0, TAU, 18)], .009, 6) for i, p in enumerate(np.linspace(a, b, n))], B.m('brass'), par=par)
 def glassbox(B, par=None, loc=(0, 0, 0), w=.66, h=.80):
     """a box of thick glass with brass edges; o['fog'](k) lets its panes steam up from inside"""

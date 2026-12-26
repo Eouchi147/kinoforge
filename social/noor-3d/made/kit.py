@@ -128,6 +128,13 @@ class Bench(FK.Box):
     def mound(s, H=.6, R=.8, flat=.25, par=None, loc=(0, 0, 0), c='#b98a55', seed=1., rough=1.):
         """a bare hill with a level top (flat: how wide), its foot R wide"""
         w, v = np.meshgrid(np.linspace(0, TAU, 150), np.linspace(0, 1, 70)); r = R * 1.12 * v; X, Y = r * np.cos(w), r * np.sin(w); n = lambda f: np.sin(f * X * 7 + 1.3 * np.sin(f * Y * 5 + seed)) * np.cos(f * Y * 6.3 + np.sin(f * X * 4)); t = np.clip((R * (1 + .10 * np.sin(w * 3 + seed) + .06 * np.sin(w * 5 + 2 * seed)) - r) / (R - flat), 0, 1.6); Z = H * t ** 1.15 * (1 + rough * .14 * n(1.3 / R)) + rough * H * (.035 * n(4 / R) + .018 * n(9 / R)) * np.clip(t * 2, 0, 1); e = H * .05; Z = -e * np.log(np.exp(-Z / e) + math.exp(-H / e)) - .003; return s.K.grid('mound', X, Y, Z, tile(s.K, 'rock' + c, 'white_plaster_02', .8, c, .95, 1.), par=par, loc=loc)
+    def pale(s, *C):
+        """walls of light limestone: from now on 'plaster' of these colours is drawn in its true colour, not browned by the photographed surface"""
+        def f(c):
+            def g(N, L, p): n = N.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = 5.; n.inputs['Detail'].default_value = 8; r = N.new('ShaderNodeValToRGB'); r.color_ramp.elements[0].position, r.color_ramp.elements[1].position = .32, .68; a = lin(c); r.color_ramp.elements[0].color = (a[0] * .70, a[1] * .66, a[2] * .60, 1); r.color_ramp.elements[1].color = a; L.new(n.outputs[0], r.inputs[0]); L.new(r.outputs[0], p.inputs['Base Color']); b = N.new('ShaderNodeBump'); b.inputs['Strength'].default_value = .35; b.inputs['Distance'].default_value = .012; m = N.new('ShaderNodeTexNoise'); m.inputs['Scale'].default_value = 34.; m.inputs['Detail'].default_value = 6; L.new(m.outputs[0], b.inputs['Height']); L.new(b.outputs[0], p.inputs['Normal'])
+            return g
+        for c in C: s.M['plaster' + c] = s.K.mat('pale' + c, c, .92, tex=f(c))
+        return s
     def crown(s, par=None, loc=(0, 0, 0), k=1., mat='gold', gem='#a8202c'):
         """a crown with eight round points"""
         e = s.K.empty('crown', loc, par); e.scale = (k,) * 3; m = s.m(mat); s.turn('kr', [(.20, 0), (.215, 0), (.215, .07), (.20, .07), (.20, 0)], m, 80, par=e); s.merge('kb', [tube(ring(.216, z, 80), .009, 8) for z in (.006, .066)], m, par=e); V = []
@@ -151,13 +158,18 @@ class Bench(FK.Box):
         def put(t): hold[0].inputs['Location'].default_value = (seed + .06 * math.sin(t), -.42 * t * 1.5, .16 * t + seed)
         put(0.); return put
     def fire(s, loc=(0, 0, 0), h=.5, n=7, r=.16, power=60., par=None, seed=1):
-        """a wood fire: many tongues of flame that keep changing; put(t, k)"""
-        e = s.K.empty('fire', loc, par); q = np.random.default_rng(seed); F_ = []
-        for i in range(n): a, d = q.uniform(0, TAU), r * math.sqrt(q.uniform(0, 1)); f = s.K.flame('fl', core=.9, r=.0105, loc=(d * math.cos(a), d * math.sin(a), 0), par=e); f.visible_shadow = False; F_.append((f, h * (1.15 - .6 * d / r) / .042 * q.uniform(.7, 1.05), q.uniform(0, 9)))
-        p = s.K.point((0, 0, h * .55), power, '#ff9a3e', .10, par=e)
-        def put(t, k=1.):
-            for f, z, a in F_: w = .72 + .20 * math.sin(t * 7.3 + a * 5) + .13 * math.sin(t * 12.1 + a * 3); f.scale = (z * .52 * k * (.92 + .1 * math.sin(t * 9 + a)), z * .52 * k, max(.001, z * k * w)); f.rotation_euler = (.12 * math.sin(t * 5 + a), .16 * math.sin(t * 6.1 + a * 2), 0)
-            p.data.energy = power * k * (.85 + .1 * math.sin(t * 11) + .07 * math.sin(t * 17.3))
+        """a wood fire: tongues of flame that sway, tear and close again; put(t, k)"""
+        e = s.K.empty('fire', loc, par); q = np.random.default_rng(seed); M, S_ = 26, 14; z, a = np.linspace(0, 1, M), np.linspace(0, TAU, S_, endpoint=False); T_ = []
+        for i in range(n): w, d = q.uniform(0, TAU), r * math.sqrt((i + .3) / n); T_.append((d * math.cos(w), d * math.sin(w), h * (1.1 - .55 * d / r) * q.uniform(.75, 1.05), q.uniform(0, 9)))
+        def f(N, L, p):
+            c = N.new('ShaderNodeTexCoord'); g = N.new('ShaderNodeSeparateXYZ'); L.new(c.outputs['Object'], g.inputs[0]); y = N.new('ShaderNodeMapRange'); y.inputs[2].default_value = h * 1.05; L.new(g.outputs['Z'], y.inputs[0]); w = N.new('ShaderNodeLayerWeight'); w.inputs[0].default_value = .5; m = N.new('ShaderNodeMath'); m.operation = 'MULTIPLY_ADD'; m.inputs[1].default_value = .55; L.new(w.outputs['Facing'], m.inputs[0]); L.new(y.outputs[0], m.inputs[2]); r_ = N.new('ShaderNodeValToRGB'); E = r_.color_ramp.elements; E[0].color = lin('#ffd24a'); E[1].color = lin('#f07800'); E[1].position = 1.; E.new(.32).color = lin('#ffb81e'); E.new(.66).color = lin('#ff9500'); L.new(m.outputs[0], r_.inputs[0]); em = N.new('ShaderNodeEmission'); L.new(r_.outputs[0], em.inputs[0]); st = N.new('ShaderNodeMapRange'); st.inputs[2].default_value = 1.2; st.inputs[3].default_value = 1.5; st.inputs[4].default_value = .55; L.new(m.outputs[0], st.inputs[0]); L.new(st.outputs[0], em.inputs[1])
+            al = N.new('ShaderNodeMapRange'); al.interpolation_type = 'SMOOTHSTEP'; al.inputs[1].default_value = .35; al.inputs[2].default_value = 1.; al.inputs[3].default_value = .60; al.inputs[4].default_value = 0.; L.new(m.outputs[0], al.inputs[0]); tr = N.new('ShaderNodeBsdfTransparent'); ms = N.new('ShaderNodeMixShader'); L.new(al.outputs[0], ms.inputs[0]); L.new(tr.outputs[0], ms.inputs[1]); L.new(em.outputs[0], ms.inputs[2]); L.new(ms.outputs[0], N['Material Output'].inputs['Surface'])
+        def co(t, k=1.):
+            P = []
+            for x, y, H_, b in T_: H = H_ * k * (.82 + .16 * math.sin(t * 7.3 + b * 5) + .10 * math.sin(t * 12.1 + b * 3)); R = H_ * k * .24 * np.sin(np.pi * z ** .62) ** .9 * (1 + .22 * np.sin(z * 8 - t * 9 + b)) + .0005; cx = x * (1 - .45 * z) + H * z ** 1.4 * .20 * np.sin(z * 4.5 - t * 6 + b); cy = y * (1 - .45 * z) + H * z ** 1.4 * .14 * np.cos(z * 4 - t * 5.2 + 2 * b); P.append(np.stack([cx[:, None] + R[:, None] * np.cos(a), cy[:, None] + R[:, None] * np.sin(a), np.repeat((H * z)[:, None], S_, 1)], -1).reshape(-1, 3))
+            return P
+        i, j = np.meshgrid(np.arange(M - 1), np.arange(S_), indexing='ij'); v = lambda i, j: i * S_ + j % S_; F = np.concatenate([np.stack([v(i, j), v(i, j + 1), v(i + 1, j + 1)], -1).reshape(-1, 3), np.stack([v(i, j), v(i + 1, j + 1), v(i + 1, j)], -1).reshape(-1, 3)]); o = s.merge('fl', [(p_, F) for p_ in co(0.)], s.K.mat('fire', '#ff8a2a', 1, tex=f), par=e); o.visible_shadow = False; p = s.K.point((0, 0, h * .55), power, '#ff9a3e', .10, par=e)
+        def put(t, k=1.): o.data.vertices.foreach_set('co', np.concatenate(co(t, max(.001, k))).reshape(-1).astype(np.float32)); o.data.update(); p.data.energy = power * k * (.85 + .1 * math.sin(t * 11) + .07 * math.sin(t * 17.3))
         put(0.); return put
     def sack(s, name, r=.24, h=.42, c='#d8bd8a', par=None, loc=(0, 0, 0), rot=(0, 0, 0), fill=None, seed=1):
         """a sack of rough cloth, open at the top; fill: the colour of what is in it (beans, grains)"""
@@ -225,3 +237,70 @@ class Bench(FK.Box):
     def nought(s, r=.4, mat='brass', th=.12, par=None, loc=(0, 0, 0), rot=(math.pi / 2, 0, 0)):
         """the small circle: round outside, a little oval inside, so that it can roll"""
         return s.cut('zero', [circ(r, 90), circ(r * .56, 80, k=1.36)], th, mat, .012, par=par, loc=loc, rot=rot)
+
+# ---- things that more than one film needs
+TE = '#1f6a70'
+def pillow(B, w, d, h, m, par=None, loc=(0, 0, 0), rot=(0, 0, 0)): V_, F_ = FK.ico(4); Q = np.sign(V_) * np.abs(V_) ** A((.42, .42, .8)); o = B.merge('pi', [(Q * (w / 2, d / 2, h / 2), F_)], m, par=par, loc=loc); o.rotation_euler = rot; return o
+def arch(w, h, n=24): return [(-w, 0), (w, 0), (w, h)] + [(w * math.cos(t), h + w * 1.25 * math.sin(t) ** .8) for t in np.linspace(0, math.pi, n)[1:-1]] + [(-w, h)]
+def covered(B, par=None, loc=(0, 0, 0), k=1., c='#f0e6d0', line=TE, fill='#c98a3a'):
+    """a bowl with its own cover: (bowl, cover)"""
+    e = B.K.empty('cb', loc, par); e.scale = (k,) * 3; m, L = B.m('enamel', c, .25), B.m('enamel', line, .25); x = np.linspace(0, 1, 18); w = lambda z: .10 + .20 * np.sin(z * 1.45) ** .8
+    B.turn('bo', [(0, .02), (.09, .02), (.095, 0), (.115, 0), (.11, .03)] + [(w(z), .03 + .20 * z) for z in x[1:]] + [(w(z) - .016, .03 + .20 * z) for z in x[::-1]] + [(0, .05)], m, 80, par=e); [B.turn('bl', [(w(z) - .004, .03 + .2 * z - d), (w(z) + .003, .03 + .2 * z - d), (w(z + .01) + .003, .03 + .2 * z + d), (w(z) - .004, .03 + .2 * z + d)], L, 80, par=e) for z, d in ((.88, .008), (.40, .005))]; fill and B.turn('bs', [(0, .185), (w(.78) - .012, .185), (w(.78) - .012, .16), (0, .16)], B.K.mat('sou' + fill, fill, .25), 60, par=e)
+    c_ = B.K.empty('co', (0, 0, .23), e); B.turn('cv', [(0, .135), (.06, .13), (.15, .105), (.24, .055), (.30, .012), (.305, 0), (.285, 0), (.22, .045), (.13, .09), (0, .115)], m, 80, par=c_); B.turn('ck', [(0, .13), (.02, .13), (.018, .155), (.036, .175), (.034, .20), (0, .21)], L, 40, par=c_); B.merge('cl', [tube(ring(.262, .042, 80), .005, 6)], L, par=c_); return e, c_
+def turban(B, par=None, loc=(0, 0, 0), k=1.):
+    """a sultan's turban: white cloth wound round a red cap, one jewel"""
+    e = B.K.empty('tu', loc, par); e.scale = (k,) * 3; w = B.K.mat('tw', '#f4ecdc', .75, Sheen_Weight=.5); t = np.linspace(0, TAU, 80); P = []
+    for i in range(15): u = i / 14; r = .200 + .030 * math.sin(math.pi * min(1, u * 1.5)) - .125 * u ** 1.6; z = .045 + .215 * u; a = i * 2.2; q = .040 - .008 * u; P.append(tube(np.stack([r * np.cos(t), r * np.sin(t), z + r * .26 * np.cos(t - a)], 1), q, 12))
+    B.merge('tw', P, w, par=e); B.turn('tc', [(0, .10), (.15, .12), (.11, .28), (.06, .345), (0, .36)], B.K.mat('tr', '#a02431', .7, Sheen_Weight=.7), 50, par=e); B.merge('tg', [egg((0, -.272, .12), (.032, .018, .042))], B.m('enamel', '#0f7a5a', .1), par=e); B.merge('tb', [tube([(.040 * math.cos(a), -.268, .12 + .052 * math.sin(a)) for a in np.linspace(0, TAU, 40)], .008, 8)] + [egg((0, -.262, .195 + .028 * j), (.010 + .003 * (j == 3),) * 3) for j in range(4)], B.m('gold'), par=e); return e
+def cushion(B, par=None, loc=(0, 0, 0), w=.62, d=.50, h=.18, c='#8c1c2c', dent=0.):
+    V_, F_ = FK.ico(5); Q = np.sign(V_) * np.abs(V_) ** A((.42, .42, .8)); P = Q * (w / 2, d / 2, h / 2) + (0, 0, h / 2); P[:, 2] -= dent * (P[:, 2] > h / 2) * np.exp(-((P[:, 0] / .17) ** 2 + (P[:, 1] / .15) ** 2)); e = B.K.empty('cu', loc, par); B.merge('cs', [(P, F_)], B.K.mat('cus' + c, c, .55, Sheen_Weight=.9), par=e); x = np.linspace(0, TAU, 100); f = lambda v: np.sign(v) * np.abs(v) ** .42; B.cord(np.stack([w / 2 * f(np.cos(x)), d / 2 * f(np.sin(x)), h / 2 + 0 * x], 1), .010, 'gold', 8, par=e); [B.merge('ta', [egg((sx * w * .49, sy * d * .49, h / 2 - .02), (.022, .022, .035))], B.m('gold'), par=e) for sx in (-1, 1) for sy in (-1, 1)]; return e
+def helmet(B, par=None, loc=(0, 0, 0), k=1.): e = B.K.empty('he', loc, par); e.scale = (k,) * 3; x = np.linspace(0, 1, 24); B.turn('hb', [(.20, 0), (.212, 0)] + [(.21 * math.cos(z * math.pi / 2) ** .62 + .004, .02 + .30 * z ** 1.15) for z in x[:-1]] + [(.014, .33), (.010, .40), (0, .405)], B.m('steel'), 80, par=e); B.merge('hr', [tube(ring(.213, z, 80), .009, 8) for z in (.012, .075)], B.m('brass'), par=e); B.box('hn', (.034, .012, .17), 'brass', .004, par=e, loc=(0, -.216, .0)); B.merge('hs', [egg((.214 * math.cos(a), .214 * math.sin(a), .044), (.011,) * 3) for a in np.linspace(0, TAU, 17)[:-1]], B.m('gold'), par=e); return e
+def palm(B, loc, h=.6, k=.34, par=None, seed=1):
+    q = np.random.default_rng(seed); e = B.K.empty('pm', loc, par); s = np.linspace(0, 1, 14); lean = .05 * q.uniform(-1, 1); B.merge('pt', [tube(np.stack([lean * s ** 2, 0 * s, h * s], 1), .022 - .008 * s, 8)], B.m('#8a6238', rough=.8), par=e); g = B.m('#4f7a3a', rough=.6); [B.leaf_('pl', k * q.uniform(.85, 1.1), .075, g, par=e, loc=(lean, 0, h), rot=(0, -.45 + .25 * (i % 3), TAU * i / 13), bend=-.32) for i in range(13)]; return e
+def arches(B, n=3, par=None, loc=(0, 0, 0), r=.25):
+    """horseshoe arches with red and white stones on marble columns, as in the great mosque of Cordoba"""
+    e = B.K.empty('arch', loc, par); red, wh, mb = B.m('#a8432a', rough=.8), B.m('#efe0c0', rough=.8), B.m('#d9cdb8', rough=.35); R1, R0, h = r * 1.42, r, .62; S_ = {0: [], 1: []}; w = 2 * r * 1.43; a0 = math.radians(-24); N_ = 17
+    def stone(c, a, b, z): P = [(c + rr * math.cos(t), z + rr * math.sin(t)) for rr, ts in ((R0, np.linspace(a, b, 5)), (R1, np.linspace(b, a, 5))) for t in ts]; return P
+    for i in range(n):
+        c = (i - (n - 1) / 2) * w
+        for j in range(N_): a, b = a0 + (math.pi - 2 * a0) * j / N_, a0 + (math.pi - 2 * a0) * (j + 1) / N_; S_[j % 2].append(stone(c, a, b, h + .16))
+    [B.cut('as', S_[k], .16 + .004 * k, (red, wh)[k], .004, par=e, rot=(math.pi / 2, 0, 0), loc=(0, .08, 0)) for k in (0, 1)]
+    for i in range(n + 1): x = (i - n / 2) * w; B.turn('co', [(0, 0), (.085, 0), (.085, .03), (.055, .05), (.050, h - .10), (.055, h - .09), (.085, h - .02), (.095, h), (0, h)], mb, 40, par=e, loc=(x, 0, 0)); B.box('im', (.18, .18, .07), wh, .006, par=e, loc=(x, 0, h + .03))
+    B.box('wl', (n * w + .30, .15, .16), wh, .006, par=e, loc=(0, 0, h + .16 + R1 + .06)); return e
+def quill(B, col, par=None, loc=(0, 0, 0), rot=(0, 0, 0)):
+    """a pen made of a feather; its point is at 0"""
+    K = B.K; e = K.empty('pen', loc, par); e.rotation_euler = rot; x = np.linspace(0, 1, 14); o = .12 * 2.2 * .30; B.cord([(0, 0, 0), (-o * .5, 0, .15)] + [(-o - .12 * .74 * math.sin(2.2 * v), -.004, .30 + .74 * v) for v in x[:12]], .009, B.m('#e9dfc4', rough=.4), par=e); B.leaf_('pf', .74, .20, B.img('f-feather', on=col[0], ink=col[1], rough=.7), par=e, loc=(-o, 0, .30), rot=(0, -math.pi / 2, 0), bend=.12, n=18); return e
+
+SP = ('#6b2f1c', '#1f4f58', '#7a1f2b', '#33502c', '#8a5a1c', '#3a2a5c')  # leather of old books
+def case(B, par=None, loc=(0, 0, 0), w=.8, h=1.2, d=.2, rows=5, seed=1, cols=SP, wood='wood', rot=0., fill=1., gap=None):
+    """a shelf full of books: (shelf, its rows; a row is a list of pieces, so that it can be emptied); gap: (row, from, to) stays free"""
+    q = np.random.default_rng(seed); e = B.K.empty('case', loc, par); e.rotation_euler = (0, 0, rot); t = .024; rh = (h - t) / rows; R = []; m = B.m(wood)
+    B.merge('cw', [brick((t, d, h), (s * (w - t) / 2, 0, h / 2)) for s in (-1, 1)] + [brick((w, d, t), (0, 0, t / 2 + rh * r)) for r in range(rows + 1)] + [brick((w, .012, h), (0, d / 2, h / 2))], m, par=e, smooth=False)
+    for r in range(rows):
+        x = -w / 2 + t + .004; G, g = {}, []
+        while x < w / 2 - t - .05:
+            bw = q.uniform(.022, .052); bh = (rh - t) * q.uniform(.68, .92)
+            if gap and gap[0] == r and gap[1] < x + bw and x < gap[2]: x = gap[2]; continue
+            if q.uniform() < fill: c = int(q.integers(len(cols))); G.setdefault(c, []).append(brick((bw - .003, d * .78, bh), (x + bw / 2, -.006, t + r * rh + bh / 2))); g += [brick((bw - .001, .003, .004), (x + bw / 2, -.006 - d * .39, t + r * rh + bh * f)) for f in (.2, .8)]
+            x += bw
+        R.append([B.merge('cb', P, B.m('leather', cols[c]), par=e, smooth=False) for c, P in G.items()] + ([B.merge('cg', g, B.m('gold'), par=e, smooth=False)] if g else []))
+    return e, R
+def ladder(B, par=None, loc=(0, 0, 0), h=1.2, w=.20, lean=.22, rot=0.): e = B.K.empty('lad', loc, par); e.rotation_euler = (0, 0, rot); [B.bar('ls', (s * w / 2, 0, 0), (s * w / 2, lean, h), .012, 'oak', par=e) for s in (-1, 1)]; [B.bar('lr', (-w / 2, lean * z, h * z), (w / 2, lean * z, h * z), .009, 'oak', par=e) for z in np.linspace(.08, .94, max(4, int(h / .13)))]; return e
+def spread(B, w=.5, d=.7, h=.05, left=None, right=None, c='#6b2f1c', par=None, loc=(0, 0, 0), rot=0.):
+    """a book lying open, its two sides flat (so that a line can be uncovered on it)"""
+    e = B.K.empty('spr', loc, par); e.rotation_euler = (0, 0, rot); B.box('sc', (2 * w + .05, d + .05, .012), B.m('leather', c), .004, par=e, loc=(0, 0, .006)); [B.box('sp', (w - .006, d, h), 'paper', .010, par=e, loc=(s * w / 2, 0, .012 + h / 2)) for s in (-1, 1)]; [m and B.pic('si', w - .03, d - .02, m, par=e, loc=(s * w / 2, 0, h + .013)) for s, m in ((-1, left), (1, right))]; return e
+class Lines:
+    """lines of writing that appear as if a pen wrote them: strips of bare paper lie over them and get shorter. L: [(left, right, y, height)] on the page, rtl: Arabic"""
+    def __init__(s, B, L, z, par=None, on='#efe2c2', rtl=True): s.L, s.z, s.rtl = L, z, rtl; m = B.m(on, rough=.8); s.O = [B.box('ln', (b - a, h, .0015), m, 0, par=par, loc=((a + b) / 2, y, z)) for a, b, y, h in L]
+    def put(s, k):
+        """k from 0 (nothing written) to 1; gives the place of the pen's point"""
+        n = len(s.L); p = None
+        for i, (o, (a, b, y, h)) in enumerate(zip(s.O, s.L)):
+            q = 1 - min(1., max(0., k * n - i)); show_(o, q > .004); o.scale = (max(q, .004), 1, 1); o.location.x = a + (b - a) * q / 2 if s.rtl else b - (b - a) * q / 2
+            if 0 < q <= 1 and p is None: p = (a + (b - a) * q if s.rtl else b - (b - a) * q, y, s.z)
+        return p or (s.L[-1][0] if s.rtl else s.L[-1][1], s.L[-1][2], s.z)
+def pen(B, par=None, c='#c8a45c', lean=(.16, .10, .44), r=.012): e = B.K.empty('pen', (0, 0, 0), par); B.bar('pn', (lean[0] * .1, lean[1] * .1, lean[2] * .1), lean, r, B.m(c, rough=.55), par=e); B.merge('pt', [tube(np.linspace((0, 0, 0), A(lean) * .11, 5), np.linspace(.002, r, 5), 10)], B.m('#2a1c12', rough=.4), par=e); return e
+def spl(P, n=120):
+    """a smooth line through all the points P"""
+    P = A(P, float); Q = np.concatenate([[2 * P[0] - P[1]], P, [2 * P[-1] - P[-2]]]); m = len(P) - 1; u = np.linspace(0, m - 1e-6, n); i = u.astype(int); t = (u - i)[:, None]; a, b, c, d = Q[i], Q[i + 1], Q[i + 2], Q[i + 3]; return .5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t ** 2 + (3 * b - a - 3 * c + d) * t ** 3)
+def part(P, a, b, n=None): n = n or len(P); g = np.linspace(a, max(a + .002, b), n) * (len(P) - 1); return np.stack([np.interp(g, np.arange(len(P)), P[:, i]) for i in range(3)], 1)  # the piece of a line from a to b (0 to 1), with n points

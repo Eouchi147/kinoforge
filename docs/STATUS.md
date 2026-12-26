@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Made by Muslims: 20 of 22 films built and checked (surgery and university left); all wait for their voices
 - NOOR Made by Muslims: 16 of 22 films built (next hospital, library, lungs, pox, surgery, university), waiting for voices.
 - Made by Muslims: 12 of 22 films built (crank to wings); they wait for voice f, then noor-long job short.
 - Made by Muslims: 6 of 22 films built (26 Dec), waiting for voices.

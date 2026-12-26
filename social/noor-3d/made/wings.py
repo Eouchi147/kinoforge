@@ -39,19 +39,6 @@ def cotton(B, loc, r=.22, par=None, seed=1, col='#f4f6fa'):
     q = np.random.default_rng(seed); V_, F_ = FK.ico(3); P = []
     for i in range(34): x = q.uniform(-1, 1); h = 1 - abs(x) ** 1.6; s_ = r * (.20 + .26 * h) * q.uniform(.8, 1.15); P.append((V_ * s_ * (1 + .05 * np.sin(V_ @ (9., 7., 11.) + i))[:, None] + (x * r * 1.55, q.normal() * r * .22, s_ * .8 + q.uniform(0, .75) * h * r * .9), F_))
     return B.merge('cl', P, B.K.mat('cotton' + col, col, 1., Sheen_Weight=.8, Subsurface_Weight=.2, bump=(38, .5, .02)), par=par, loc=loc)
-def arches(B, n=3, par=None, loc=(0, 0, 0), r=.25):
-    """horseshoe arches with red and white stones on marble columns, as in the great mosque of Cordoba"""
-    e = B.K.empty('arch', loc, par); red, wh, mb = B.m('#a8432a', rough=.8), B.m('#efe0c0', rough=.8), B.m('#d9cdb8', rough=.35); R1, R0, h = r * 1.42, r, .62; S_ = {0: [], 1: []}; w = 2 * r * 1.43; a0 = math.radians(-24); N_ = 17
-    def stone(c, a, b, z): P = [(c + rr * math.cos(t), z + rr * math.sin(t)) for rr, ts in ((R0, np.linspace(a, b, 5)), (R1, np.linspace(b, a, 5))) for t in ts]; return P
-    for i in range(n):
-        c = (i - (n - 1) / 2) * w
-        for j in range(N_): a, b = a0 + (math.pi - 2 * a0) * j / N_, a0 + (math.pi - 2 * a0) * (j + 1) / N_; S_[j % 2].append(stone(c, a, b, h + .16))
-    [B.cut('as', S_[k], .16 + .004 * k, (red, wh)[k], .004, par=e, rot=(math.pi / 2, 0, 0), loc=(0, .08, 0)) for k in (0, 1)]
-    for i in range(n + 1): x = (i - n / 2) * w; B.turn('co', [(0, 0), (.085, 0), (.085, .03), (.055, .05), (.050, h - .10), (.055, h - .09), (.085, h - .02), (.095, h), (0, h)], mb, 40, par=e, loc=(x, 0, 0)); B.box('im', (.18, .18, .07), wh, .006, par=e, loc=(x, 0, h + .03))
-    B.box('wl', (n * w + .30, .15, .16), wh, .006, par=e, loc=(0, 0, h + .16 + R1 + .06)); return e
-def quill(B, col, par=None, loc=(0, 0, 0), rot=(0, 0, 0)):
-    """a pen made of a feather; its point is at 0"""
-    K = B.K; e = K.empty('pen', loc, par); e.rotation_euler = rot; x = np.linspace(0, 1, 14); o = .12 * 2.2 * .30; B.cord([(0, 0, 0), (-o * .5, 0, .15)] + [(-o - .12 * .74 * math.sin(2.2 * v), -.004, .30 + .74 * v) for v in x[:12]], .009, B.m('#e9dfc4', rough=.4), par=e); B.leaf_('pf', .74, .20, B.img('f-feather', on=col[0], ink=col[1], rough=.7), par=e, loc=(-o, 0, .30), rot=(0, -math.pi / 2, 0), bend=.12, n=18); return e
 @stage
 def st_wings(b, K):  # the wings on the bench
     B = sr(b, K); e, put = wings(B, (0, .30, .62)); q = np.random.default_rng(2); fl = B.leaf_('one', .52, .13, B.img('f-feather', on='#cfa46a', ink='#4a2f18', rough=.7), loc=(0, 0, 3), bend=.10, n=16); T_ = dict(S=B, e=e, put=put, fl=fl); T_['base'] = B.rest(); return T_
