@@ -1230,7 +1230,8 @@
     "NewMoon",
     "Islam",
     "Muslim"
-   ]
+   ],
+   "day_only": true
   },
   {
    "id": "dua-iftar",
@@ -1258,7 +1259,8 @@
     "Iftar",
     "Islam",
     "Muslim"
-   ]
+   ],
+   "day_only": true
   },
   {
    "id": "kalima-taqwa",
@@ -1818,7 +1820,8 @@
     "Ramadan",
     "Islam",
     "Muslim"
-   ]
+   ],
+   "day_only": true
   },
   {
    "id": "dua-dead",
@@ -2042,7 +2045,8 @@
     "Islam",
     "YouAsked",
     "Pilgrimage"
-   ]
+   ],
+   "day_only": true
   }
  ]
 }

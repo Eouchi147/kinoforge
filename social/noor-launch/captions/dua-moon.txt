@@ -3,6 +3,7 @@ title: When you see the new moon
 youtube: What to say when you see the new moon
 approved: yes
 day: 2027-02-07
+day_only: yes
 seconds: 29.05
 tags: SayThis Ramadan NewMoon Islam Muslim
 [short]
