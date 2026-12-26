@@ -154,7 +154,14 @@
 "text": "With one word.",
 "sub": "بكلمة واحدة.",
 "at": 1.345,
-"secs": 2.406
+"secs": 1.7
+},
+{
+"kind": "line",
+"text": "Read.",
+"sub": "ٱقْرَأْ",
+"at": 3.1,
+"secs": 1.15
 },
 {
 "kind": "line",

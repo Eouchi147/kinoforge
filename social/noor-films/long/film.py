@@ -119,7 +119,10 @@ def plan(f):
         n = used[p[1]] = used.get(p[1], -1) + 1; g = p[1].split(':'); m = (g[0], int(g[1]), None) if len(g) == 2 else SETS[f][p[1]] if p[1] in SETS[f] else print('no scene for', p[1]); S.append(dict(line=p[0], set=p[1], scene=m and m[0], shot=m and (m[1] if len(g) == 2 else m[1] + n if len(m) == 2 else m[1 + n]), at=0. if not S else at, **({'pos': int(p[2].split()[0]), **({'ink': p[2].split()[1]} if ' ' in p[2] else {})} if SHORT(f) else {}))); i = j + 1
     N = round(T[-1] * FPS)
     for a, b in zip(S, S[1:] + [None]): s = max(0, round(a['at'] * FPS) - FADE // 2); e = min(N, round(b['at'] * FPS) + FADE // 2) if b else N; a['first'], a['frames'] = s, e - s
-    Y = said(f); W = [dict(kind=k, text=t, sub=s, at=round(a, 3), secs=round(d, 3), **({'say': 1} if t in Y else {}), **({'starts': REC[s]['starts']} if k == 'verse' and s in REC else {})) for (k, t, s, d), a in zip(L, T) if k != 'rest']; json.dump(dict(film=f, fps=FPS, frames=N, fade=FADE, **({'open': .35} if f == 'film-trailer' else {}), shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
+    Y = said(f); W = [dict(kind=k, text=t, sub=s, at=round(a, 3), secs=round(d, 3), **({'say': 1} if t in Y else {}), **({'starts': REC[s]['starts']} if k == 'verse' and s in REC else {})) for (k, t, s, d), a in zip(L, T) if k != 'rest']
+    if f == 'film-trailer':  # the one word itself, said by a reciter (al-Husary, 96:1) over the old leaf
+        i = next(i for i, x in enumerate(W) if x['text'] == 'With one word.'); W[i]['secs'] = 1.7; W.insert(i + 1, dict(kind='line', text='Read.', sub='ٱقْرَأْ', at=round(W[i]['at'] + 1.755, 3), secs=1.15))
+    json.dump(dict(film=f, fps=FPS, frames=N, fade=FADE, **({'open': .35} if f == 'film-trailer' else {}), shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
     for s in S:
         if s['scene']: assert os.path.exists(f"{D3}/{s['scene']}/blender.py"), s
     u = units(S); print(f'{N / FPS / 60:.1f} min, {len(S)} shots, {len(u)} pieces, {sum(x[4] for x in u)} key pictures; longest shots', sorted((round(s['frames'] / FPS), s['set'], s['line']) for s in S)[-5:])
