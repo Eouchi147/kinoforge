@@ -91,12 +91,12 @@ class Market:
         s.C.set(t); s.W.set(t); [f(t, cam) for f in s.S]
 class City:
     """the whole town in its dry valley: flat roofs, lanes, smoke, the old house of stone in the middle, open to the sky"""
-    def __init__(s, sun=(-.80, .30), high=.60, power=8.5, warm=(1., .78, .54), sky=(.30, .46, .74), skyp=1.1):
+    def __init__(s, sun=(-.80, .30), high=.60, power=8.5, warm=(1., .78, .54), sky=(.30, .46, .74), skyp=1.1, near=(-30, -62, 46), stone=True):
         s.K = Kit(bpy); s.W = T.Winds(); s.S = []; s.C = cast.Cast(); g = R(9); s.ground = lambda x, y: float(.5 * T.nz(np.asarray(x) * .02, np.asarray(y) * .02, 8) + .10 * T.nz(np.asarray(x) * .2, np.asarray(y) * .2, 9)); f = lambda X, Y: .5 * T.nz(X * .02, Y * .02, 8) + .10 * T.nz(X * .2, Y * .2, 9)
         a = 260 * np.sinh(3.2 * np.linspace(-1, 1, 420)) / math.sinh(3.2); X, Y = np.meshgrid(a, a); s.K.grid('street', X, Y, f(X, Y), T.mat('street')); hills(3, 150., 1100.).scale.z = .50
         st = []; Hh = 4.6; w, q = 5.9, 5.2; c = [(-w, -q), (w, -q), (w, q), (-w, q)]
         for i in range(4): st += wall(c[i], c[(i + 1) % 4], -.4, Hh, 'stones', [(8.4, 9.9, -1, 2.0)] if i == 1 else (), 40 + i, .9, .10, .22, .05)
-        put(st, 'stonehouse'); P = []
+        s.stone = put(st, "stonehouse") if stone else None; P = []
         for ring in range(11):
             r = 24 + ring * 8.6; n = int(2 * math.pi * r / 10.2)
             for k in range(n):
@@ -106,7 +106,7 @@ class City:
                 P.append((r * math.cos(an) * 1.08 + g.normal() * .6, r * math.sin(an) + g.normal() * .6, an, r))
         s.homes = P; roofs = []
         for i, (x, y, an, r) in enumerate(P):
-            a, b = g.uniform(5.4, 8.6), g.uniform(5.2, 7.6); h = g.choice([3.0, 3.4, 3.8, 5.6, 6.3], p=[.25, .25, .2, .18, .12]); o = put(house(-a / 2, -b / 2, a / 2, b / 2, h, 500 + i, 's' if i % 2 else 'w', None, False if math.hypot(x + 30, y + 62) < 46 else True), 'home', (x, y, s.ground(x, y)), an + math.pi / 2 + g.normal() * .08); roofs.append((x, y, h + s.ground(x, y) - .42, an, a, b))
+            a, b = g.uniform(5.4, 8.6), g.uniform(5.2, 7.6); h = g.choice([3.0, 3.4, 3.8, 5.6, 6.3], p=[.25, .25, .2, .18, .12]); o = put(house(-a / 2, -b / 2, a / 2, b / 2, h, 500 + i, 's' if i % 2 else 'w', None, False if math.hypot(x - near[0], y - near[1]) < near[2] else True), 'home', (x, y, s.ground(x, y)), an + math.pi / 2 + g.normal() * .08); roofs.append((x, y, h + s.ground(x, y) - .42, an, a, b))
             if h < 4 and g.random() < .5: put(house(-a / 2 + .2, -b / 2 + .2, a * .05, b / 2 - .2, h + 2.3, 900 + i, '', None, True), 'upper', (x, y, s.ground(x, y)), o.rotation_euler.z)
             q_ = []
             for _ in range(g.integers(1, 5)): q_ += moved(jar((g.uniform(-a / 2 + .5, a / 2 - .5), g.choice([-1, 1]) * g.uniform(b / 2 - .85, b / 2 - .5), h - .42), g.uniform(.4, .8), 'clay', i, g.integers(3)), (0, 0, 0))

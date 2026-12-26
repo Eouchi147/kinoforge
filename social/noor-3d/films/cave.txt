@@ -1,0 +1,145 @@
+# The Cave (6 February), the living look: which lines of long/film-cave.film.json stay, and the pictures over them.
+# <line numbers> : <scene>:<shot> [| <scene>:<shot> ...]     pictures share the time at the pauses of the voice; "+" goes on with the picture before
+# verse <line> : one calm picture      chapter: <English> | <Arabic>      rest <seconds>
+1 2 : night:hill
+rest .5
+7 : valley:wide
+8 : valley:bed | valley:rock | valley:goats
+9 : valley:house
+10 : valley:wall
+11 12 : valley:door
+13 14 : valley:birds
+rest .8
+16 : idols:walk
+18 : idols:stones | idols:rows
+20 : idols:smoke
+21 22 : +
+23 : city:above
+24 : market:rich
+25 : market:silk | market:spice
+26 : market:poor | market:owned
+27 28 : home:cradle
+29 : sand:out
+30 : sand:back
+verse 31 : sand:wind
+chapter: The orphan | اليتيم
+40 : home:lamp
+41 : caravan:away
+43 : home:cradle2
+44 : card:name
+46 : road:litter
+47 : road:night
+48 : idols:rug
+50 : +
+51 52 : card:age
+53 : hills:lamb
+54 55 56 : home:bowls
+57 : hills:flock | hills:walk
+58 59 : hills:rest
+60 61 : hills:last
+64 65 : table:pen
+chapter: The trustworthy one | الأمين
+67 : market:day
+68 : table:scales
+70 : market:talk
+71 : table:gold
+76 : caravan:load
+78 : map:north
+79 : caravan:home
+80 81 : market:porter
+82 83 : home:door
+84 85 : home:warm
+chapter: The mountain | الجبل
+102 : night:roofs
+104 : market:poor2 | market:chain
+105 : +
+112 : mountain:path
+113 : mountain:wide
+114 : mountain:top
+115 116 : mountain:gap
+117 : table:bag
+118 : mountain:climb
+119 : mountain:nights
+120 : mountain:view
+121 : mountain:stars
+122 : table:empty
+123 124 : table:bag2
+125 : mountain:climb2
+126 127 : cave:in
+128 129 : cave:still
+chapter: Read | اقرأ
+131 132 : cave:dark
+133 134 : +
+135 : card:read1
+rest .9
+136 : cave:still2
+137 138 : cave:sand
+139 : card:read2
+rest .9
+140 : cave:still3
+141 : cave:sand2
+142 : card:read3
+rest .9
+143 144 : cave:still4
+145 146 : cave:mouth
+verse 147 : cave:sky
+149 : table:pen2
+150 : city:dawn
+151 : cave:in2
+152 : card:read4
+rest .8
+157 158 : cave:dawn
+chapter: Cover me | زملوني
+160 161 : mountain:down
+162 : lane:run
+163 : home:doorlight
+164 : home:cloth
+166 : home:lamp2
+168 : street:window
+171 172 : home:warm2
+173 : +
+174 : table:meal
+175 : table:carry
+176 : table:give
+177 : table:guest
+178 : table:stand
+179 180 : home:lamp3
+181 182 : card:khadijah
+chapter: The silence | الصمت
+198 199 : mountain:empty
+200 : hills:days
+215 216 217 : market:laugh
+218 219 : street:late
+220 : hills:before
+verse 221 : hills:morning
+222 : +
+223 : home:warm3
+224 : road:way
+225 : home:bread
+226 227 228 : table:orphan
+chapter: Seven people | سبعة
+230 : lane:door
+231 232 233 234 : card:seven
+235 : hills:valley
+236 : lane:whisper
+240 : hill:rise
+241 242 : hill:come
+244 245 : hill:crowd
+246 247 : hill:answer
+248 249 : hill:sky
+251 252 : hill:turn
+253 254 : hill:leave
+255 : hill:empty
+chapter: What came out of the cave | ما خرج من الغار
+264 : now:mountain
+265 266 : now:cave
+267 268 : +
+269 270 : now:child
+271 : now:mother
+272 273 : court:rows
+274 : street:night
+verse 275 : court:high
+276 277 278 : now:mountain2
+279 280 281 282 : now:quiet
+283 284 : page:page
+285 286 : page:lampon
