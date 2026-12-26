@@ -1,7 +1,7 @@
 """The man you feed spreads a lie about your daughter. Sahih al-Bukhari 4750, Qur'an 24:22. The one colour is the copper of the coins. Nobody is drawn, and nobody's daughter: bowls, doors, black scraps of paper."""
 from inkkit import *
 SPOT = '#C0703C'; SOURCE = "Sahih al-Bukhari 4750, Qur'an 24:22"; END = '4.1'
-VERSE = dict(after=2, file='024022', a=14.4, b=22.95, ar='وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ', en='and let them pardon and overlook. Would you not like that Allah should forgive you?', ref="Qur'an 24:22")
+VERSE = dict(after=2, file='024022', a=14.52, b=22.95, ar='وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ', en='and let them pardon and overlook. Would you not like that Allah should forgive you?', ref="Qur'an 24:22")
 def coins(K, n, par=None, r=.085, z=.040, up=.035, seed=1, s=1.5):
     g = np.random.default_rng(seed); return [coin(K, (d * math.cos(a), d * math.sin(a), z + up * (1 - (d / r) ** 2) * (i / n) + .010 * g.random() + .25 * d * d / r), (g.uniform(-.45, .45), g.uniform(-.45, .45), g.random() * 6), par, s) for i in range(n) for a, d in ((g.random() * TAU, r * math.sqrt(g.random())),)]
 def bowl(K, loc=(0, 0, 0), n=0, s=1., light=.74, seed=1, rot=(0, 0, 0), up=.035): e = K.empty('b', loc); e.scale = (s,) * 3; e.rotation_euler = rot; dish(K, (0, 0, 0), light, 1., BOWL, name='bowl', thick=.008, par=e); n and coins(K, n, e, seed=seed, up=up); return e

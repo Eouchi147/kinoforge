@@ -2,6 +2,8 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Arabic takes: 20 to record again after 00:00 UTC, the rest confirmed by large-v3
+- The Last Days 11 to 22: pictures planned and checked, waiting for their voices
 - Noor: posting is paused until the site's database count resets (about 1 Jan 2027); missed films go out each morning after, films with day_only never late
 - 26 Dec: about 150 films are at the farm to be drawn; 14 ink comics wait for their voice; Kalima and Names takes that were heard wrong are recorded again the next night (list: social/noor-voices/next/). Long films: Decree, trailer and Eid film being filmed, The Cave gets six pictures again.
 - The Cave: film joined, 975 s; six pictures filmed again (run of noor-long), then the finished sound goes under it.

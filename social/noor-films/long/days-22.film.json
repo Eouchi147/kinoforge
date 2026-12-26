@@ -1,0 +1,476 @@
+{
+"film": "days-22",
+"fps": 24,
+"frames": 2819,
+"fade": 10,
+"shots": [
+{
+"line": "One day, death will",
+"set": "ways:3120",
+"scene": "ways",
+"shot": 3120,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 66
+},
+{
+"line": "Everyone is where they",
+"set": "above:5",
+"scene": "above",
+"shot": 5,
+"at": 2.523913043478261,
+"pos": 330,
+"first": 56,
+"frames": 204
+},
+{
+"line": "Death is brought, the",
+"set": "ways:3134",
+"scene": "ways",
+"shot": 3134,
+"at": 10.615217391304348,
+"pos": 330,
+"first": 250,
+"frames": 123
+},
+{
+"line": "in the shape of",
+"set": "ways:3121",
+"scene": "ways",
+"shot": 3121,
+"at": 15.31304347826087,
+"pos": 330,
+"first": 363,
+"frames": 120
+},
+{
+"line": "A voice calls: people",
+"set": "above:7",
+"scene": "above",
+"shot": 7,
+"at": 19.89608695652174,
+"pos": 330,
+"first": 473,
+"frames": 81
+},
+{
+"line": "They stretch their necks",
+"set": "omens2:100",
+"scene": "omens2",
+"shot": 100,
+"at": 22.85478260869565,
+"pos": 330,
+"first": 544,
+"frames": 81
+},
+{
+"line": "Do you know what",
+"set": "ways:3121",
+"scene": "ways",
+"shot": 3121,
+"at": 25.813478260869562,
+"pos": 330,
+"first": 615,
+"frames": 152
+},
+{
+"line": "Every one of them",
+"set": "b_city:10",
+"scene": "b_city",
+"shot": 10,
+"at": 31.730869565217386,
+"pos": 330,
+"first": 757,
+"frames": 99
+},
+{
+"line": "The people of the fire",
+"set": "ways:3100",
+"scene": "ways",
+"shot": 3100,
+"at": 35.444347826086954,
+"pos": 330,
+"first": 846,
+"frames": 133
+},
+{
+"line": "Then death is slaughtered.",
+"set": "ways:3122",
+"scene": "ways",
+"shot": 3122,
+"at": 40.57695652173913,
+"pos": 330,
+"first": 969,
+"frames": 68
+},
+{
+"line": "People of Paradise: for",
+"set": "hira:26",
+"scene": "hira",
+"shot": 26,
+"at": 42.98608695652174,
+"pos": 330,
+"first": 1027,
+"frames": 102
+},
+{
+"line": "People of the fire:",
+"set": "b_plain:8",
+"scene": "b_plain",
+"shot": 8,
+"at": 46.81434782608696,
+"pos": 330,
+"first": 1119,
+"frames": 112
+},
+{
+"line": "For some, joy on",
+"set": "ways:3113",
+"scene": "ways",
+"shot": 3113,
+"at": 51.07739130434783,
+"pos": 330,
+"first": 1221,
+"frames": 91
+},
+{
+"line": "For others, sorrow on",
+"set": "ways:3101",
+"scene": "ways",
+"shot": 3101,
+"at": 54.47086956521739,
+"pos": 330,
+"first": 1302,
+"frames": 99
+},
+{
+"line": "@verse",
+"set": "above:14",
+"scene": "above",
+"shot": 14,
+"at": 58.184347826086956,
+"pos": 330,
+"first": 1391,
+"frames": 334
+},
+{
+"line": "And the people of",
+"set": "ways:3160",
+"scene": "ways",
+"shot": 3160,
+"at": 71.65434782608695,
+"pos": 330,
+"first": 1715,
+"frames": 102
+},
+{
+"line": "you will be well,",
+"set": "ways:3161",
+"scene": "ways",
+"shot": 3161,
+"at": 75.48260869565216,
+"pos": 330,
+"first": 1807,
+"frames": 101
+},
+{
+"line": "You will be young,",
+"set": "ways:3162",
+"scene": "ways",
+"shot": 3162,
+"at": 79.31086956521737,
+"pos": 330,
+"first": 1898,
+"frames": 110
+},
+{
+"line": "And God asks them:",
+"set": "above:2",
+"scene": "above",
+"shot": 2,
+"at": 83.45913043478258,
+"pos": 330,
+"first": 1998,
+"frames": 91
+},
+{
+"line": "How could we not",
+"set": "omens2:43",
+"scene": "omens2",
+"shot": 43,
+"at": 86.85260869565215,
+"pos": 330,
+"first": 2079,
+"frames": 71
+},
+{
+"line": "He says: I will",
+"set": "above:6",
+"scene": "above",
+"shot": 6,
+"at": 89.37652173913041,
+"pos": 330,
+"first": 2140,
+"frames": 102
+},
+{
+"line": "I am pleased with",
+"set": "hira:27",
+"scene": "hira",
+"shot": 27,
+"at": 93.20478260869562,
+"pos": 330,
+"first": 2232,
+"frames": 180
+},
+{
+"line": "All the parts of",
+"set": "omens2:46",
+"scene": "omens2",
+"shot": 46,
+"at": 100.31173913043474,
+"pos": 330,
+"first": 2402,
+"frames": 141
+},
+{
+"line": "But you are not",
+"set": "b_today:6",
+"scene": "b_today",
+"shot": 6,
+"at": 105.76434782608692,
+"pos": 330,
+"first": 2533,
+"frames": 113
+},
+{
+"line": "And there is still",
+"set": "omens:23",
+"scene": "omens",
+"shot": 23,
+"at": 110.02739130434779,
+"pos": 330,
+"first": 2636,
+"frames": 122
+},
+{
+"line": "Plant it.",
+"set": "omens:25",
+"scene": "omens",
+"shot": 25,
+"at": 114.72521739130431,
+"pos": 330,
+"first": 2748,
+"frames": 71
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "One day, death will die.",
+"sub": "يومًا ما، سيموت الموت.",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Everyone is where they will stay.",
+"sub": "استقرّ كلّ إنسان في داره.",
+"at": 2.524,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The people of the garden, and the people of the fire.",
+"sub": "أهل الجنة في الجنة، وأهل النار في النار.",
+"at": 5.483,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Death is brought, the Prophet, peace be upon him, said,",
+"sub": "قال النبي ﷺ: يُؤتى بالموت",
+"at": 10.615,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "in the shape of a black and white ram.",
+"sub": "كهيئة كبش أملح، أي أبيض فيه سواد.",
+"at": 15.313,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A voice calls: people of Paradise!",
+"sub": "فينادي منادٍ: يا أهل الجنة!",
+"at": 19.896,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "They stretch their necks to see.",
+"sub": "فيشرئبّون، أي يمدّون أعناقهم، وينظرون.",
+"at": 22.855,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Do you know what this is?",
+"sub": "فيقول: هل تعرفون هذا؟",
+"at": 25.813,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Yes, they say. This is death.",
+"sub": "فيقولون: نعم، هذا الموت.",
+"at": 28.772,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Every one of them had met it.",
+"sub": "وكلّهم قد رآه.",
+"at": 31.731,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The people of the fire are asked. They know it too.",
+"sub": "ثم يُسأل أهل النار، فيعرفونه أيضًا.",
+"at": 35.444,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Then death is slaughtered.",
+"sub": "فيُذبح الموت.",
+"at": 40.577,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "People of Paradise: for ever, and no death.",
+"sub": "يا أهل الجنة، خلود فلا موت.",
+"at": 42.986,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "People of the fire: for ever, and no death.",
+"sub": "ويا أهل النار، خلود فلا موت.",
+"at": 46.814,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "For some, joy on top of joy.",
+"sub": "فيزداد هؤلاء فرحًا إلى فرحهم،",
+"at": 51.077,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "For others, sorrow on top of sorrow.",
+"sub": "ويزداد أولئك حزنًا إلى حزنهم.",
+"at": 54.471,
+"secs": 3.393
+},
+{
+"kind": "verse",
+"text": "@verse 44:56",
+"sub": "44:56",
+"at": 58.184,
+"secs": 13.15,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "And the people of the garden are told:",
+"sub": "ويُنادى أهل الجنة:",
+"at": 71.654,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "you will be well, and never sick again.",
+"sub": "إن لكم أن تصحّوا فلا تسقموا أبدًا.",
+"at": 75.483,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "You will be young, and never grow old.",
+"sub": "وأن تشبّوا فلا تهرموا أبدًا.",
+"at": 79.311,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And God asks them: are you happy?",
+"sub": "ويسألهم الله: هل رضيتم؟",
+"at": 83.459,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "How could we not be?",
+"sub": "فيقولون: وما لنا لا نرضى؟",
+"at": 86.853,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He says: I will give you something better.",
+"sub": "فيقول: أنا أعطيكم أفضل من ذلك.",
+"at": 89.377,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "I am pleased with you,",
+"sub": "أُحلّ عليكم رضواني،",
+"at": 93.205,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "and I will never be angry with you again.",
+"sub": "فلا أسخط عليكم بعده أبدًا.",
+"at": 95.729,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "All the parts of this story were walking to that sentence.",
+"sub": "كلّ أجزاء هذه القصة كانت تسير نحو هذه الجملة.",
+"at": 100.312,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "But you are not there yet. You are here.",
+"sub": "لكنك لم تصل بعد. ما زلت هنا.",
+"at": 105.764,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And there is still a small tree in your hand.",
+"sub": "وما زالت في يدك فسيلة صغيرة.",
+"at": 110.027,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Plant it.",
+"sub": "اغرسها.",
+"at": 114.725,
+"secs": 1.22
+}
+]
+}

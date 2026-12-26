@@ -1,0 +1,442 @@
+{
+"film": "days-14",
+"fps": 24,
+"frames": 2637,
+"fade": 10,
+"shots": [
+{
+"line": "You open your eyes,",
+"set": "ways:3000",
+"scene": "ways",
+"shot": 3000,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 199
+},
+{
+"line": "The ground is white",
+"set": "ways:3005",
+"scene": "ways",
+"shot": 3005,
+"at": 8.091304347826087,
+"pos": 330,
+"first": 189,
+"frames": 81
+},
+{
+"line": "like a round loaf",
+"set": "b_things:21",
+"scene": "b_things",
+"shot": 21,
+"at": 11.05,
+"pos": 330,
+"first": 260,
+"frames": 81
+},
+{
+"line": "That is how the",
+"set": "b_city:4",
+"scene": "b_city",
+"shot": 4,
+"at": 14.008695652173914,
+"pos": 330,
+"first": 331,
+"frames": 141
+},
+{
+"line": "Everyone is here. The",
+"set": "ways:3010",
+"scene": "ways",
+"shot": 3010,
+"at": 19.461304347826086,
+"pos": 330,
+"first": 462,
+"frames": 112
+},
+{
+"line": "Barefoot. Without clothes.",
+"set": "ways:3011",
+"scene": "ways",
+"shot": 3011,
+"at": 23.724347826086955,
+"pos": 330,
+"first": 564,
+"frames": 50
+},
+{
+"line": "Like the day they",
+"set": "house:24",
+"scene": "house",
+"shot": 24,
+"at": 25.37869565217391,
+"pos": 330,
+"first": 604,
+"frames": 89
+},
+{
+"line": "When he said this,",
+"set": "house:8",
+"scene": "house",
+"shot": 8,
+"at": 28.657391304347822,
+"pos": 330,
+"first": 683,
+"frames": 91
+},
+{
+"line": "the question you are",
+"set": "r_rooms:1",
+"scene": "r_rooms",
+"shot": 1,
+"at": 32.05086956521739,
+"pos": 330,
+"first": 764,
+"frames": 81
+},
+{
+"line": "Men and women? Will",
+"set": "ways:312",
+"scene": "ways",
+"shot": 312,
+"at": 35.009565217391305,
+"pos": 330,
+"first": 835,
+"frames": 113
+},
+{
+"line": "He said: that day",
+"set": "ways:2286",
+"scene": "ways",
+"shot": 2286,
+"at": 39.272608695652174,
+"pos": 330,
+"first": 938,
+"frames": 120
+},
+{
+"line": "All of humanity, and",
+"set": "ways:3015",
+"scene": "ways",
+"shot": 3015,
+"at": 43.85565217391304,
+"pos": 330,
+"first": 1048,
+"frames": 81
+},
+{
+"line": "The Qur'an says: you",
+"set": "b_plain:21",
+"scene": "b_plain",
+"shot": 21,
+"at": 46.81434782608696,
+"pos": 330,
+"first": 1119,
+"frames": 112
+},
+{
+"line": "A man sees his",
+"set": "ways:3012",
+"scene": "ways",
+"shot": 3012,
+"at": 51.07739130434783,
+"pos": 330,
+"first": 1221,
+"frames": 180
+},
+{
+"line": "The first person to",
+"set": "ways:3001",
+"scene": "ways",
+"shot": 3001,
+"at": 58.184347826086956,
+"pos": 330,
+"first": 1391,
+"frames": 121
+},
+{
+"line": "the man they once",
+"set": "b_plain:2",
+"scene": "b_plain",
+"shot": 2,
+"at": 62.797391304347826,
+"pos": 330,
+"first": 1502,
+"frames": 110
+},
+{
+"line": "And some people are",
+"set": "ways:3016",
+"scene": "ways",
+"shot": 3016,
+"at": 66.94565217391303,
+"pos": 330,
+"first": 1602,
+"frames": 122
+},
+{
+"line": "Look who comes to",
+"set": "above:2",
+"scene": "above",
+"shot": 2,
+"at": 71.64347826086956,
+"pos": 330,
+"first": 1714,
+"frames": 89
+},
+{
+"line": "@verse",
+"set": "above:14",
+"scene": "above",
+"shot": 14,
+"at": 74.92217391304347,
+"pos": 330,
+"first": 1793,
+"frames": 440
+},
+{
+"line": "The same ground. The",
+"set": "ways:3014",
+"scene": "ways",
+"shot": 3014,
+"at": 92.84217391304347,
+"pos": 330,
+"first": 2223,
+"frames": 81
+},
+{
+"line": "One is terrified. One",
+"set": "ways:3013",
+"scene": "ways",
+"shot": 3013,
+"at": 95.80086956521738,
+"pos": 330,
+"first": 2294,
+"frames": 81
+},
+{
+"line": "You get ready for",
+"set": "life:8",
+"scene": "life",
+"shot": 8,
+"at": 98.7595652173913,
+"pos": 330,
+"first": 2365,
+"frames": 141
+},
+{
+"line": "Now look up.",
+"set": "above:5",
+"scene": "above",
+"shot": 5,
+"at": 104.21217391304347,
+"pos": 330,
+"first": 2496,
+"frames": 50
+},
+{
+"line": "The sun is coming",
+"set": "ways:3004",
+"scene": "ways",
+"shot": 3004,
+"at": 105.86652173913043,
+"pos": 330,
+"first": 2536,
+"frames": 101
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You open your eyes, and there are no mountains.",
+"sub": "تفتح عينيك، فلا ترى جبلًا.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "No house. No tree. No road you know.",
+"sub": "لا بيت، ولا شجرة، ولا طريق تعرفه.",
+"at": 4.263,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The ground is white and flat,",
+"sub": "أرض بيضاء مستوية،",
+"at": 8.091,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "like a round loaf of bread.",
+"sub": "كقرصة الخبز النقيّ.",
+"at": 11.05,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "That is how the Prophet, peace be upon him, described it.",
+"sub": "هكذا وصفها النبي ﷺ.",
+"at": 14.009,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Everyone is here. The first person, and the last.",
+"sub": "الجميع هنا، أوّل الناس وآخرهم.",
+"at": 19.461,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Barefoot. Without clothes.",
+"sub": "حفاة عراة،",
+"at": 23.724,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Like the day they were born.",
+"sub": "كيوم ولدتهم أمّهاتهم.",
+"at": 25.379,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "When he said this, his wife asked",
+"sub": "فلمّا قال ذلك، سألت زوجته عائشة رضي الله عنها",
+"at": 28.657,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "the question you are thinking now.",
+"sub": "السؤال الذي يدور في رأسك الآن.",
+"at": 32.051,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Men and women? Will they look at each other?",
+"sub": "الرجال والنساء، ينظر بعضهم إلى بعض؟",
+"at": 35.01,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He said: that day is too heavy for that.",
+"sub": "قال: الأمر أشدّ من أن يهمّهم ذاك.",
+"at": 39.273,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "All of humanity, and nobody shouts.",
+"sub": "البشر جميعًا، ولا أحد يرفع صوته.",
+"at": 43.856,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The Qur'an says: you will hear only a whisper.",
+"sub": "يقول القرآن: فلا تسمع إلا همسًا.",
+"at": 46.814,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A man sees his brother, his mother, his father,",
+"sub": "يرى المرء أخاه وأمّه وأباه،",
+"at": 51.077,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "and he runs from them.",
+"sub": "فيفرّ منهم.",
+"at": 55.34,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The first person to be given clothes",
+"sub": "وأوّل من يُكسى يوم القيامة",
+"at": 58.184,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "is Abraham,",
+"sub": "إبراهيم عليه السلام،",
+"at": 61.578,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "the man they once threw into a fire.",
+"sub": "الذي ألقاه قومه يومًا في النار.",
+"at": 62.797,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And some people are not shaken by any of it.",
+"sub": "وهناك من لا يحزنهم ذلك الفزع.",
+"at": 66.946,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Look who comes to meet them.",
+"sub": "انظر من يستقبلهم.",
+"at": 71.643,
+"secs": 2.959
+},
+{
+"kind": "verse",
+"text": "@verse 21:103",
+"sub": "21:103",
+"at": 74.922,
+"secs": 17.6,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "The same ground. The same morning.",
+"sub": "الأرض نفسها، والصباح نفسه.",
+"at": 92.842,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One is terrified. One is welcomed.",
+"sub": "هذا في فزع، وذاك يُستقبل.",
+"at": 95.801,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "You get ready for that welcome on ordinary days. Like today.",
+"sub": "ولذلك الاستقبال يستعدّ المرء في أيّام عاديّة، كهذا اليوم.",
+"at": 98.76,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Now look up.",
+"sub": "والآن، ارفع رأسك.",
+"at": 104.212,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The sun is coming closer.",
+"sub": "الشمس تقترب.",
+"at": 105.867,
+"secs": 2.524
+}
+]
+}

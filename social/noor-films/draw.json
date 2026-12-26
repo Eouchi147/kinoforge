@@ -1,28 +1,16 @@
 {
  "films": [
   [
-   "manual",
-   "fast"
+   "kalima",
+   "kalima-iqra"
+  ],
+  [
+   "kalima",
+   "kalima-ghafla"
   ],
   [
    "creations",
-   "n-tawwab"
-  ],
-  [
-   "creations",
-   "n-quddus"
-  ],
-  [
-   "creations",
-   "n-hayy"
-  ],
-  [
-   "creations",
-   "n-raqib"
-  ],
-  [
-   "creations",
-   "n-wahhab"
+   "n-mujib"
   ]
  ],
  "join": []

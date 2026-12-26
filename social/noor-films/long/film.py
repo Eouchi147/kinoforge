@@ -90,11 +90,13 @@ SETS = {'film-trailer': {'dark': ('hira', 13), 'light': ('d_things', 44), 'road'
   'tap': ('d_today', 0), 'page': ('d_today', 1), 'coin': ('d_things', 28), 'cab': ('d_today', 2), 'corridor': ('d_today', 3), 'window': ('d_today', 4), 'dawn': ('above', 3, 6)}}
 def vsecs(v): return round(max(13., 5.5 + sum(len(e.split()) for _, e in v['ayahs']) * .36), 1)
 REC = json.load(open(f'{H}/recite.json'))  # a verse stays as long as its reciter needs
+def script(f): return json.load(open(f'{H}/../scripts/{f}.json'))
+def said(f): return {x[0] for b in script(f)['beats'] for x in b if len(x) > 2 and x[2] == 'say'} if SHORT(f) else set()  # lines the Arabic speaker says, after the narrator
 def lines(f):
     """Everything that takes time, in order: (kind, text, subtitle, seconds)."""
     V = json.load(open(f'{H}/verses-long.json')); p = f'{H}/voice/{f}.json'; R = json.load(open(p)) if os.path.exists(p) else {}; out = []
     if SHORT(f):  # the short scripts are kept beat by beat; one reading of the narrator is one beat
-        J = json.load(open(f'{H}/../scripts/{f}.json')); src = []
+        J = script(f); src = []
         for i, b in enumerate(J['beats']): src += [f'{x[0]} | {x[1]}' for x in b] + [''] + ([f"@verse {J['verse']['ref']}", ''] if J.get('verse', {}).get('after') == i else []) + [y for v in J.get('verses', []) if v['after'] == i for y in ('@verse ' + v['ref'].split()[-1], '')]
     else: src = next(x for x in open(f'{H}/../scripts/src/{SRC[f]}.txt').read().split('=== ')[1:] if x.startswith(f + ' ')).split('\n')[1:]
     for x in src:
@@ -114,10 +116,10 @@ def plan(f):
     for p in P:
         j = next(j for j in range(i, len(L)) if L[j][1] and L[j][0] != 'chapter' and L[j][1].startswith(p[0])); at = T[j]
         if S and L[j - 1][0] == 'chapter' or S and L[j - 1][0] == 'rest' and j > 1 and L[j - 2][0] == 'chapter': at = T[j]  # the chapter's name stands on the last picture of the one before
-        n = used[p[1]] = used.get(p[1], -1) + 1; m = SETS[f][p[1]] if p[1] in SETS[f] else print('no scene for', p[1]); S.append(dict(line=p[0], set=p[1], scene=m and m[0], shot=m and (m[1] + n if len(m) == 2 else m[1 + n]), at=0. if not S else at, **({'pos': int(p[2])} if SHORT(f) else {}))); i = j + 1
+        n = used[p[1]] = used.get(p[1], -1) + 1; g = p[1].split(':'); m = (g[0], int(g[1]), None) if len(g) == 2 else SETS[f][p[1]] if p[1] in SETS[f] else print('no scene for', p[1]); S.append(dict(line=p[0], set=p[1], scene=m and m[0], shot=m and (m[1] if len(g) == 2 else m[1] + n if len(m) == 2 else m[1 + n]), at=0. if not S else at, **({'pos': int(p[2])} if SHORT(f) else {}))); i = j + 1
     N = round(T[-1] * FPS)
     for a, b in zip(S, S[1:] + [None]): s = max(0, round(a['at'] * FPS) - FADE // 2); e = min(N, round(b['at'] * FPS) + FADE // 2) if b else N; a['first'], a['frames'] = s, e - s
-    W = [dict(kind=k, text=t, sub=s, at=round(a, 3), secs=round(d, 3), **({'starts': REC[s]['starts']} if k == 'verse' and s in REC else {})) for (k, t, s, d), a in zip(L, T) if k != 'rest']; json.dump(dict(film=f, fps=FPS, frames=N, fade=FADE, shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
+    Y = said(f); W = [dict(kind=k, text=t, sub=s, at=round(a, 3), secs=round(d, 3), **({'say': 1} if t in Y else {}), **({'starts': REC[s]['starts']} if k == 'verse' and s in REC else {})) for (k, t, s, d), a in zip(L, T) if k != 'rest']; json.dump(dict(film=f, fps=FPS, frames=N, fade=FADE, shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
     for s in S:
         if s['scene']: assert os.path.exists(f"{D3}/{s['scene']}/blender.py"), s
     u = units(S); print(f'{N / FPS / 60:.1f} min, {len(S)} shots, {len(u)} pieces, {sum(x[4] for x in u)} key pictures; longest shots', sorted((round(s['frames'] / FPS), s['set'], s['line']) for s in S)[-5:])

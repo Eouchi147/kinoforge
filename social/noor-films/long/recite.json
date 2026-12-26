@@ -590,5 +590,47 @@
 10.52
 ],
 "secs": 18.52
+},
+"21:103": {
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-021103.mp3",
+0.25,
+14.6
+]
+],
+"starts": [
+1.4
+],
+"secs": 17.6
+},
+"17:14": {
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-017014.mp3",
+0.25,
+6.4
+]
+],
+"starts": [
+1.4
+],
+"secs": 9.4
+},
+"44:56": {
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-044056.mp3",
+0.55,
+10.45
+]
+],
+"starts": [
+1.4
+],
+"secs": 13.15
 }
 }

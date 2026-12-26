@@ -1,0 +1,503 @@
+{
+"film": "days-11",
+"fps": 24,
+"frames": 2245,
+"fade": 10,
+"shots": [
+{
+"line": "It is an ordinary",
+"set": "ways:920",
+"scene": "ways",
+"shot": 920,
+"at": 0.0,
+"pos": 330,
+"first": 0,
+"frames": 66
+},
+{
+"line": "That is the frightening",
+"set": "ways:921",
+"scene": "ways",
+"shot": 921,
+"at": 2.523913043478261,
+"pos": 330,
+"first": 56,
+"frames": 78
+},
+{
+"line": "Two people are in",
+"set": "ways:3170",
+"scene": "ways",
+"shot": 3170,
+"at": 5.367826086956522,
+"pos": 330,
+"first": 124,
+"frames": 81
+},
+{
+"line": "There is cloth open",
+"set": "ways:3172",
+"scene": "ways",
+"shot": 3172,
+"at": 8.326521739130435,
+"pos": 330,
+"first": 195,
+"frames": 81
+},
+{
+"line": "They are talking about",
+"set": "ways:2016",
+"scene": "ways",
+"shot": 2016,
+"at": 11.285217391304348,
+"pos": 330,
+"first": 266,
+"frames": 81
+},
+{
+"line": "They will never agree",
+"set": "ways:3171",
+"scene": "ways",
+"shot": 3171,
+"at": 14.243913043478262,
+"pos": 330,
+"first": 337,
+"frames": 89
+},
+{
+"line": "A man is walking",
+"set": "desert:10",
+"scene": "desert",
+"shot": 10,
+"at": 17.522608695652174,
+"pos": 330,
+"first": 416,
+"frames": 101
+},
+{
+"line": "He will never drink",
+"set": "house:1",
+"scene": "house",
+"shot": 1,
+"at": 21.35086956521739,
+"pos": 330,
+"first": 507,
+"frames": 79
+},
+{
+"line": "Another man lifts food",
+"set": "b_things:20",
+"scene": "b_things",
+"shot": 20,
+"at": 24.19478260869565,
+"pos": 330,
+"first": 576,
+"frames": 91
+},
+{
+"line": "It will never get",
+"set": "ways:603",
+"scene": "ways",
+"shot": 603,
+"at": 27.588260869565215,
+"pos": 330,
+"first": 657,
+"frames": 78
+},
+{
+"line": "The Prophet, peace be",
+"set": "omens:1",
+"scene": "omens",
+"shot": 1,
+"at": 30.432173913043474,
+"pos": 330,
+"first": 725,
+"frames": 144
+},
+{
+"line": "No fire. No monsters.",
+"set": "above:14",
+"scene": "above",
+"shot": 14,
+"at": 35.9995652173913,
+"pos": 330,
+"first": 859,
+"frames": 60
+},
+{
+"line": "A shop, some milk,",
+"set": "life:115",
+"scene": "life",
+"shot": 115,
+"at": 38.08869565217391,
+"pos": 330,
+"first": 909,
+"frames": 89
+},
+{
+"line": "Then a horn is",
+"set": "omens:21",
+"scene": "omens",
+"shot": 21,
+"at": 41.36739130434783,
+"pos": 330,
+"first": 988,
+"frames": 70
+},
+{
+"line": "And everyone in the",
+"set": "omens:7",
+"scene": "omens",
+"shot": 7,
+"at": 43.891304347826086,
+"pos": 330,
+"first": 1048,
+"frames": 123
+},
+{
+"line": "Except those God chooses.",
+"set": "above:8",
+"scene": "above",
+"shot": 8,
+"at": 48.589130434782604,
+"pos": 330,
+"first": 1161,
+"frames": 68
+},
+{
+"line": "And it is quiet.",
+"set": "r_town:11",
+"scene": "r_town",
+"shot": 11,
+"at": 50.998260869565215,
+"pos": 330,
+"first": 1219,
+"frames": 60
+},
+{
+"line": "More quiet than it",
+"set": "ways:2272",
+"scene": "ways",
+"shot": 2272,
+"at": 53.087391304347825,
+"pos": 330,
+"first": 1269,
+"frames": 99
+},
+{
+"line": "Then rain comes down.",
+"set": "b_plain:9",
+"scene": "b_plain",
+"shot": 9,
+"at": 56.80086956521739,
+"pos": 330,
+"first": 1358,
+"frames": 60
+},
+{
+"line": "And people begin to",
+"set": "life:96",
+"scene": "life",
+"shot": 96,
+"at": 58.89,
+"pos": 330,
+"first": 1408,
+"frames": 99
+},
+{
+"line": "And the horn is",
+"set": "hira:26",
+"scene": "hira",
+"shot": 26,
+"at": 62.603478260869565,
+"pos": 330,
+"first": 1497,
+"frames": 102
+},
+{
+"line": "They stand up from",
+"set": "ways:3000",
+"scene": "ways",
+"shot": 3000,
+"at": 66.43173913043478,
+"pos": 330,
+"first": 1589,
+"frames": 113
+},
+{
+"line": "who woke us from",
+"set": "ways:3001",
+"scene": "ways",
+"shot": 3001,
+"at": 70.69478260869565,
+"pos": 330,
+"first": 1692,
+"frames": 88
+},
+{
+"line": "And now everyone who",
+"set": "ways:3010",
+"scene": "ways",
+"shot": 3010,
+"at": 73.97347826086956,
+"pos": 330,
+"first": 1770,
+"frames": 102
+},
+{
+"line": "The king and the",
+"set": "ways:3005",
+"scene": "ways",
+"shot": 3005,
+"at": 77.80173913043477,
+"pos": 330,
+"first": 1862,
+"frames": 71
+},
+{
+"line": "And you.",
+"set": "ways:3015",
+"scene": "ways",
+"shot": 3015,
+"at": 80.32565217391303,
+"pos": 330,
+"first": 1923,
+"frames": 47
+},
+{
+"line": "But first, one small",
+"set": "house:8",
+"scene": "house",
+"shot": 8,
+"at": 81.86521739130433,
+"pos": 330,
+"first": 1960,
+"frames": 70
+},
+{
+"line": "It is the shortest",
+"set": "r_rooms:9",
+"scene": "r_rooms",
+"shot": 9,
+"at": 84.38913043478259,
+"pos": 330,
+"first": 2020,
+"frames": 71
+},
+{
+"line": "And it is the",
+"set": "omens:0",
+"scene": "omens",
+"shot": 0,
+"at": 86.91304347826085,
+"pos": 330,
+"first": 2081,
+"frames": 164
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "It is an ordinary day.",
+"sub": "إنه يوم عادي.",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "That is the frightening part.",
+"sub": "وهذا هو المخيف فيه.",
+"at": 2.524,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Two people are in a shop.",
+"sub": "رجلان في متجر.",
+"at": 5.368,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "There is cloth open between them.",
+"sub": "والثوب منشور بينهما.",
+"at": 8.327,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "They are talking about the price.",
+"sub": "يتساومان على ثمنه.",
+"at": 11.285,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "They will never agree on it.",
+"sub": "ولن يتبايعاه أبدًا.",
+"at": 14.244,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A man is walking home with fresh milk.",
+"sub": "رجل عائد إلى بيته بلبن ناقته.",
+"at": 17.523,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He will never drink it.",
+"sub": "ولن يشربه أبدًا.",
+"at": 21.351,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Another man lifts food to his mouth.",
+"sub": "وآخر رفع لقمته إلى فمه.",
+"at": 24.195,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It will never get there.",
+"sub": "ولن يطعمها أبدًا.",
+"at": 27.588,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, told us these three little scenes.",
+"sub": "هذه المشاهد الصغيرة حكاها لنا النبي ﷺ.",
+"at": 30.432,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "No fire. No monsters.",
+"sub": "لا نار، ولا وحوش.",
+"at": 36.0,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "A shop, some milk, and lunch.",
+"sub": "متجر، ولبن، وغداء.",
+"at": 38.089,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Then a horn is blown.",
+"sub": "ثم يُنفخ في الصور.",
+"at": 41.367,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And everyone in the heavens and on the earth falls.",
+"sub": "فيصعق من في السماوات ومن في الأرض.",
+"at": 43.891,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Except those God chooses.",
+"sub": "إلا من شاء الله.",
+"at": 48.589,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And it is quiet.",
+"sub": "ثم يعمّ الصمت.",
+"at": 50.998,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "More quiet than it has ever been.",
+"sub": "صمت لم يكن مثله قطّ.",
+"at": 53.087,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Then rain comes down.",
+"sub": "ثم ينزل من السماء ماء.",
+"at": 56.801,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And people begin to grow, like plants.",
+"sub": "فينبت الناس كما ينبت البقل.",
+"at": 58.89,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And the horn is blown a second time.",
+"sub": "ثم يُنفخ فيه أخرى.",
+"at": 62.603,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They stand up from their graves, and they say:",
+"sub": "فإذا هم قيام من قبورهم، يقولون:",
+"at": 66.432,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "who woke us from our sleep?",
+"sub": "من بعثنا من مرقدنا؟",
+"at": 70.695,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And now everyone who ever lived is standing.",
+"sub": "والآن، كل من عاش يومًا واقف.",
+"at": 73.973,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The king and the baker.",
+"sub": "الملك والخبّاز.",
+"at": 77.802,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And you.",
+"sub": "وأنت.",
+"at": 80.326,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "But first, one small story.",
+"sub": "لكن قبل ذلك، قصة صغيرة.",
+"at": 81.865,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "It is the shortest one.",
+"sub": "هي أقصرها.",
+"at": 84.389,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And it is the reason we told you all the others.",
+"sub": "ومن أجلها حكينا لك كل ما سبق.",
+"at": 86.913,
+"secs": 5.133
+}
+]
+}
