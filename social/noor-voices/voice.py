@@ -79,7 +79,8 @@ for label, tid in J['do'][shard::n]:
     v = J['voices'][label]; t = J['texts'][tid]; t = {'text': t} if isinstance(t, str) else t; p = f'{out}/{tid}__{label}.mp3'
     text = t['text']
     for a, b in (v.get('replace') or {}).items(): text = text.replace(a, b)
-    try: chatterbox(v, text, p, t.get('lang', 'en')) if v.get('chatterbox') else (edge if v.get('edge') else kokoro if v.get('kokoro') else openrouter)(v, text, p)
+    said = t.get('said') or (text.replace('ﷺ', 'صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ') if t.get('lang') == 'ar' else text)  # the sign alone came out garbled in one take of three (heard again on 26 Dec); said = another spelling for the voice, the text stays
+    try: chatterbox(v, said, p, t.get('lang', 'en')) if v.get('chatterbox') else (edge if v.get('edge') else kokoro if v.get('kokoro') else openrouter)(v, said, p)
     except Exception as e:
         print('FAIL', label, tid, str(e)[:200]); bad += 1
         if 'daily free limit' in str(e): print('stopping: nothing more today'); break

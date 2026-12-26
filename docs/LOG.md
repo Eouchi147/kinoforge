@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 26 Dec 2026
+- Noor: 929 of 930 lines recorded in one night (run 51867812576); set to the real voice, looked at and sent to be drawn: Tonight's Juz 29, Show Me How 10 with the new how-fast (one day as one thread, black and white), The Thread 3, The Story 4, The Names 29, Kalima 23, Myth or Truth 33 (runs 51877913323, 51877696584), One Line 22 (run 51879829361). What Would You Do?: the 14 other ink comics built and looked at as pages, noor-comic/render.sh, engine "comic" in noor-draw. Lanes check out only what they read. Our Arabic takes are heard again by Whisper large-v3 (noor-listen "takes"): the sign of the salutation came out garbled in about a third of the takes that have it, so voice.py now sends it written out; those takes are recorded again. No cost.
+
 ## 25 Dec 2026
 - Noor, The Cave: the whole film looked at, picture by picture. Six pictures go again (41, 43, 44, 78, 79, 81): the old man's table had made-up scribbles on its leaves, now a closed book, tied rolls and blank backs; the door and the sandals get a lamp you can see.
 - Noor: verse 40:55 filmed again; the list now holds all 473 verse reels.
