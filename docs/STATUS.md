@@ -2,12 +2,10 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-- Noor long films: two sample scenes in the living look are being drawn (alive_market, alive_city, alive_caravan, alive_map); nothing long is filmed before Sam's yes.
-- Noor long films: two sample scenes in the living look are being drawn (alive_market, alive_city, alive_caravan, alive_map); nothing long is filmed before Sam's yes.
+- Noor long films: two sample scenes in the new look being drawn (alive_city, alive_market, alive_map, alive_caravan), cut with alive_cut; nothing else long is filmed before Sam's yes.
 - Shelf: myth films that open on a false claim carry cover_at (26 Dec); set it for the 33 new ones when they go on the shelf
 - Long Ramadan films, new look: sample scenes alive_market, alive_city, alive_caravan on the farm (26 Dec), then cut with voice, map and words for Sam's yes
 - Long Ramadan films: old look refused by Sam on 26 Dec, all filming of it stopped; new living look being shown as two sample scenes (social/noor-3d/alive_market, alive_city) before anything long is filmed again
-- Noor long films: ON HOLD, look refused by Sam on 26 Dec; new look scenes in work. Short films carry on.
 - Noor You Asked: all 30 waiting films looked at and repaired; they wait for the voice.
 - The Story: 27 films checked again and repaired; they only wait for voice f (tonight after 00:00 UTC)
 - Farm: tall trailer and Road parts again first, then 22 shorts.
@@ -35,7 +33,6 @@
 - Made by Muslims: 12 of 22 films built (crank to wings); they wait for voice f, then noor-long job short.
 - Made by Muslims: 6 of 22 films built (26 Dec), waiting for voices.
 - Little Lantern: 20 films built, words checked on every scene; they wait for their voices (tonight and after).
-- Noor long films: Eid and Decree wait for 28 shots filmed again (lamp, table), then their sound.
 - Long films: The Night of Decree and the Eid film are fully filmed; the shots with the clay lamp are filmed again (noor-long go.json), then their sound.
 - Little Lantern: all 20 films of the felt toy world are built (social/noor-3d/felt); next: words over the picture, plans, the farm.
 - Little Lantern: 12 of 20 films built in the felt world (noor-3d/felt), not drawn yet; they wait for their voices
@@ -56,7 +53,6 @@
 - The Story (engraving): 24 of 37 films drawn; five render on the farm, the others wait for the free voice.
 - Noor, The Story: 19 of 37 engraved films drawn; five on the farm (run 51837165427), 14 wait for the voice.
 - The Story (Noor): 12 of 37 engraved films drawn, 5 on the farm (`noor-draw`), the others wait for their voice; 25 to write.
-- Noor long films: The Night of Decree has all its pictures from the Mac, 24 shots filmed again, join next (Feb 27)
 - Noor, You Asked: all 32 paper films written and looked at; they wait for their voices (d), then the farm draws them.
 - NOOR recitation line times measured for the Creations films; night 7 of Tonight's Juz has its right recitation
 - NOOR You Asked: 22 of the last 32 films written with the paper kit (social/noor-montage/paperkit.py), waiting for the voices

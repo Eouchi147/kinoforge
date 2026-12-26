@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films, new look: two more places tried on stills for the trailer (alive_army, the army of Makkah over the dune with the low sun behind it; alive_mouth, the feet of the searching men seen from the dark of the small cave), nothing of them filmed before Sam's yes. Subtitles of the sample cut larger with a soft shade under them, moved off the names on the map. Cost 0.
 - Noor long films, new look: the camels' feet stand on the trodden sand (they hung 5 cm above it), two men walk beside the goods; twelve parts of the caravan drawn again; lessons on empty worlds and on checking a small moving version first. Free.
 - Noor long films, new look: the market gets a woman at the silk, a man at the spices, a goat and a sheep in clear light (checked on a small moving version of the scene); draft plan for the trailer and the four films (social/noor-3d/alive/PLAN.md); first place for it, Makkah at night (alive_night), not filmed yet. Free.
 - 26 Dec: the four Kalima films that did not fit in the full release (sakina, sawm, shukr, sura) are handed over again from run 51945732977. Cost 0.
