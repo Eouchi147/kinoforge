@@ -104,9 +104,11 @@ def soil(e, tone=.84, crack=0., n=70, seed=3, wet=None, lines=.35):  # the groun
     return e
 def cavern(e, lamp=(540, 900, 420, 1.), t=0., lit=.10):  # split rock, seen by one light
     x, y, r, k = lamp; L = np.exp(-((xx - x) ** 2 + (yy - y) ** 2) / (2 * r * r)) * k * (1 + .04 * math.sin(t * 11)); e.t = np.clip((ROCKT * .62 + .14 * FACET) * (lit + 1.1 * L), .02, 1.05).astype(np.float32); e.v = ROCKV.copy(); e.o = np.maximum(e.o, (np.clip(2.6 - SEAM, 0, 1) * 220).astype(np.uint8)); e.w = np.maximum(e.w, .5 * L); return e
-def steps_(e, P, s=1., n=None, up=False, dk=.30, bare=False):  # footprints along a way on the picture; n: how many are there already
-    P = np.asarray(P, float); d = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; m = int(d[-1] / (62 * s)); n = m if n is None else min(m, int(n))
-    for i in range(n):
+def lift(e, d):  # the whole picture d pixels higher, so that nothing stands behind three lines of words
+    i = np.arange(Hh) + d; i = np.where(i > Hh - 1, 2 * (Hh - 1) - i, i); e.t, e.v, e.o, e.w = e.t[i], e.v[i], e.o[i], e.w[i]
+def steps_(e, P, s=1., n=None, up=False, dk=.30, bare=False, low=1345):  # footprints along a way on the picture; n: how many are there already; none lower than low, where the words stand
+    P = np.asarray(P, float); d = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; m = int(d[-1] / (62 * s)); I = [i for i in range(m) if np.interp(i * 62 * s, d, P[:, 1]) < low]
+    for i in I[:len(I) if n is None else max(0, int(n))]:
         a = i * 62 * s; x, y = np.interp(a, d, P[:, 0]), np.interp(a, d, P[:, 1]); x2, y2 = np.interp(a + 9, d, P[:, 0]), np.interp(a + 9, d, P[:, 1]); q = math.atan2(y2 - y, x2 - x) + math.pi / 2; o = 17 * s * (1 if i % 2 else -1); x, y = x + o * math.cos(q), y + o * math.sin(q)
         if not (-60 < x < W + 60 and -60 < y < Hh + 60): continue
         if bare: foot(e, x, y, s * .95, i % 2, q); continue

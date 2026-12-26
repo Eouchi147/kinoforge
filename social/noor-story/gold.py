@@ -27,12 +27,12 @@ def _(e, u):
     for i in range(170): a = r.uniform(-1, 1); q = r.uniform(0, 1) ** .8; L.append((1270 - 540 * q * (1 - abs(a) ** 1.5) * 1.0, 560 + 500 * a * (1 - .35 * q), r.uniform(0, 360), r.uniform(150, 230)))
     e.fill([(30, 1330)] + [(560 + 520 * a, 1330 - 590 * (1 - abs(a) ** 1.5)) for a in np.linspace(-1, 1, 30)] + [(1090, 1330)], .12, edge=0)
     for y, x, a, s in sorted(L): put(e, prop('key'), x, y, h=s * .46, rot=a, mid=True, lit=.8 + .3 * math.exp(-((x - 260) / 420) ** 2), sh=.5, edge=2, wash_=.12)
-    j = 3 * math.sin(f.t * 31) * (on('strong', .5) - on('only', .5)); e.line([(-9, 700 + j), (340, 830 + j), (560, 838), (800, 836 + j), (W + 9, 690 - j)], 15); e.line([(-9, 696 + j), (340, 826 + j), (560, 834), (800, 832 + j), (W + 9, 686 - j)], 3, 90)
+    j = 3 * math.sin(f.t * 31) * (on('strong', .5) - on('only', .5)); e.line([(-9, 700 + j), (340, 830 + j), (560, 838), (800, 836 + j), (W + 9, 690 - j)], 15); e.line([(-9, 696 + j), (340, 826 + j), (560, 834), (800, 832 + j), (W + 9, 686 - j)], 3, 90); lift(e, 56)
 @pic(push=(1, 1.16, 540, 800))
 def _(e, u):
     e.t[:] = .10; e.v = (yy + 4 * np.sin(xx / 60)).astype(np.float32); z = (u * .16) % 1
     for i in range(8): s = 1.30 * .70 ** i; w, h_ = 470 * s, 760 * s; cx, cy = 540, 800 + 60 * (1 - s); t_ = .62 * .78 ** i; e.fill([(cx - w, cy + h_), (cx - w, cy - h_), (cx + w, cy - h_), (cx + w, cy + h_)], t_, lambda X, Y: Y + X * .1 * (-1) ** i, edge=5); e.fill([(cx - w * .72, cy + h_), (cx - w * .72, cy - h_ * .74), (cx + w * .72, cy - h_ * .74), (cx + w * .72, cy + h_)], .05, edge=5); e.fill([(cx + w * .72, cy + h_), (cx + w * .72, cy - h_ * .74), (cx + w * .92, cy - h_ * .66), (cx + w * .92, cy + h_ * 1.05)], t_ * .7, lambda X, Y: X, edge=4); q = np.s_[max(0, int(cy + h_ * .2)):int(cy + h_), max(0, int(cx - w * .6)):int(cx - w * .1)]
-    put(e, prop('lantern'), 210, 1390, h=300, lit=1.); L = np.exp(-((xx - 210) ** 2 + (yy - 1240) ** 2) / (2 * 420 ** 2)); e.t = np.clip(e.t * (.6 + 1.0 * L), 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .5 * L); label('Qarun', 540, 330, 66, on('moses', .7), side='c', ar='قارون')
+    put(e, prop('lantern'), 210, 1320, h=300, lit=1.); L = np.exp(-((xx - 210) ** 2 + (yy - 1170) ** 2) / (2 * 420 ** 2)); e.t = np.clip(e.t * (.6 + 1.0 * L), 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .5 * L); label('Qarun', 540, 330, 66, on('moses', .7), side='c', ar='قارون')
 @pic(push=(1, 1.05, 540, 850))
 def _(e, u):
     boards(e, .60, (260, 420, 800)); k = on('share', 1.4); coin(e, 800, 560, 110, .96, True, .4)
@@ -57,7 +57,7 @@ def pot(e, x, y, h): put(e, art(300, 260, ('M20 60Q0 240 150 252Q300 240 280 60Z
 @pic(push=(1, 1.04, 540, 850))
 def _(e, u): d = on('today', 2.); V = town_(e, .7 + .3 * d, open_=.3 + .7 * d); wash_line(e, V); x, y, s = V.xy(1.7, 7.4); fire(e, x, y + 8, 90, f.t); pot(e, x, y - 40, 150)
 @pic(push=(1, 1.09, 540, 850))
-def _(e, u): room(e, .66, 1120, win=(180, 470, 130, 200), day=.95, seed=22); e.line([(400, 250), (1090, 230)], 6); s = shirt(); put(e, s, 740, 560, h=640, rot=3 * math.sin(f.t * 1.1), mid=True); put(e, art(120, 120, ('M4 6L114 0L118 112L0 118Z', .52), *[(f'M{x} {y}l0 12', .1, 4) for x in (10, 34, 58, 82, 106) for y in (2, 104)]), 800, 700, h=100, rot=6 + 3 * math.sin(f.t * 1.1), mid=True, sh=0); fire(e, 360, 1370, 170, f.t); pot(e, 360, 1296, 270)
+def _(e, u): room(e, .66, 1120, win=(180, 470, 130, 200), day=.95, seed=22); e.line([(400, 250), (1090, 230)], 6); s = shirt(); put(e, s, 740, 560, h=640, rot=3 * math.sin(f.t * 1.1), mid=True); put(e, art(120, 120, ('M4 6L114 0L118 112L0 118Z', .52), *[(f'M{x} {y}l0 12', .1, 4) for x in (10, 34, 58, 82, 106) for y in (2, 104)]), 800, 700, h=100, rot=6 + 3 * math.sin(f.t * 1.1), mid=True, sh=0); fire(e, 360, 1370, 170, f.t); pot(e, 360, 1296, 270); lift(e, 110)
 @pic(push=(1, 1.08, 540, 800))
 def _(e, u):
     boards(e, .16, (540, 760, 420)); put(e, prop('phone', 1., True), 540, 800, h=1010, rot=-5, mid=True, lit=1.05); R = lambda L: [(540 + (x * .9962 + y * .0872), 800 + (y * .9962 - x * .0872)) for x, y in L]; e.fill(R([(-206, -400), (206, -400), (206, 380), (-206, 380)]), .95, edge=3); e.fill(R([(-206, 90), (206, 90), (206, 250), (-206, 250)]), .70, lambda X, Y: Y, edge=2); [palm(e, x, y_, 250, f.t, .22, i) for i, (x, y_) in enumerate(((392, 898), (686, 872)))]; put(e, house(3), 538, 960, h=330, rot=-5, sh=0, lit=1.08); [e.fill(R(arc(-170 + 58 * i, 312, 20, 20, 0, 6.283, 16)), .4, edge=2) for i in range(3)]; e.line(R([(40, 312), (180, 312)]), 8, 120); g = np.exp(-((xx - 540) ** 2 + (yy - 800) ** 2) / (2 * 430 ** 2)); e.w = np.maximum(e.w, .35 * g); e.t = np.clip(e.t * (.55 + .55 * g), 0, 1.03).astype(np.float32)

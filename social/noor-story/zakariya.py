@@ -23,7 +23,7 @@ def _(e, u):
     def inside(g):
         room(g, .80 * D, 780, win=(690, 480, 66, 90), day=D, seed=263, bricks=False, t=f.t, floor=.70 * D); g.fill([(470, 760), (720, 760), (740, 800), (450, 800)], .98 * D, lambda X, Y: Y, edge=5); g.fill([(450, 800), (740, 800), (742, 826), (448, 826)], .8 * D, lambda X, Y: X, edge=5); put(g, foodbowl(1, .62 + .16 * (n % 3)), 595, 790, h=104, lit=.55 + .5 * D)
     opening(e, P, inside)
-    for i in range(7): y0 = 830 + 84 * i; x0, x1 = 372 - 34 * i - 6, 848 + 14 * i; e.fill([(x0, y0), (x1, y0), (x1 + 12, y0 + 42), (x0 - 30, y0 + 42)], .96 * D, lambda X, Y: Y, edge=5); e.fill([(x0 - 30, y0 + 42), (x1 + 12, y0 + 42), (x1 + 12, y0 + 84), (x0 - 30, y0 + 84)], .46 * D, lambda X, Y: Y, edge=5)
+    for i in range(7): y0 = 830 + 66 * i; x0, x1 = 372 - 34 * i - 6, 848 + 14 * i; e.fill([(x0, y0), (x1, y0), (x1 + 12, y0 + 33), (x0 - 30, y0 + 33)], .96 * D, lambda X, Y: Y, edge=5); e.fill([(x0 - 30, y0 + 33), (x1 + 12, y0 + 33), (x1 + 12, y0 + 66), (x0 - 30, y0 + 66)], .46 * D, lambda X, Y: Y, edge=5)
     label('Mary', 170, 500, 70, on('mary', .9, -.2), side='c', ar='مريم')
 def bowlroom(e, bend, lit=.10, k=1.):
     lampwall(e, 640, 1020, 380, lit, k, 10); q = min(1., lit + k); e.fill([(620, 960), (620, 520), (960, 520), (960, 960)], .05, edge=7); e.fill([(100, 1090), (980, 1090), (1000, 1140), (80, 1140)], .86 * q, lambda X, Y: Y, edge=6); e.fill([(80, 1140), (1000, 1140), (1000, 1200), (80, 1200)], .42 * q, lambda X, Y: Y, edge=6); put(e, foodbowl(1), 330, 1120, h=170, lit=.95); return oillamp(e, 560, 1110, 180, bend, 1., 420, math.sin(f.t * 13))

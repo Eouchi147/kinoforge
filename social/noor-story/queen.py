@@ -16,10 +16,10 @@ def court(e, u, k=0., day=.85, up=2.4, hz=600, w=2.55, z0=.2, z1=20.5, door=1., 
 def below(e, u, sun=0., brk=0., panes=1., calm=0.):  # straight down through the glass: the water runs, the light of the sun lies on it in pieces
     g = 1 - .6 * calm; a = np.sin(yy / 46 + 1.5 * np.sin(xx / 120 + 1.1 * u) + 1.7 * u); b = np.sin(xx / 95 + 1.4 * np.sin(yy / 80 - .8 * u) + 1.2 * u); e.t = (.46 + .24 * calm + (.11 * a + .10 * b) * g + .42 * g * np.clip(1 - 5 * np.abs(a + b) / 2, 0, 1)).astype(np.float32); e.v = (yy + 13 * g * np.sin(xx / 88 + 1.2 * u + a) + 4 * NZ).astype(np.float32)
     if sun:
-        d = brk * 150 * np.sin(yy / (30 - 12 * brk) + 2.6 * u + 1.2 * np.sin(yy / 13.)) + 9 * np.sin(yy / 24 + 3 * u); r = np.sqrt((xx - 540 - d) ** 2 + (yy - 760) ** 2); hole = brk * (np.sin(yy / 19. + 4 * u) > .55 - .8 * brk); m = np.clip((215 - r) / 7, 0, 1) * (1 - hole) * sun; e.t = np.clip(e.t * (1 - m) + 1.03 * m, 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .85 * m).astype(np.float32)
-    for y in (-60, 330, 720, 1110, 1500, 1890): panes and e.line([(-9, y), (W + 9, y)], 9, int(215 * panes)); panes and e.fill([(-9, y + 7), (W + 9, y + 7), (W + 9, y + 13), (-9, y + 13)], 1.02, edge=0)
-    for x in (150, 540 + 390, 540): panes and e.line([(x, -9), (x, Hh + 9)], 9, int(215 * panes))
-    q = np.exp(-(((xx * 1.0 + yy * .8 + 160 * np.floor(xx / 390 - .38) - 14 * u) % 780 - 390) / 22) ** 2) * panes; e.t = np.clip(e.t + .5 * q, 0, 1.03).astype(np.float32)
+        d = brk * 150 * np.sin(yy / (30 - 12 * brk) + 2.6 * u + 1.2 * np.sin(yy / 13.)) + 9 * np.sin(yy / 24 + 3 * u); r = np.sqrt((xx - 540 - d) ** 2 + (yy - 760) ** 2); hole = brk * (np.sin(yy / 19. + 4 * u) > .55 - .8 * brk); m = np.clip((170 - r) / 7, 0, 1) * (1 - hole) * sun; e.t = np.clip(e.t * (1 - m) + 1.03 * m, 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .85 * m).astype(np.float32)
+    for y in (-215, 175, 565, 955, 1345, 1735): panes and e.line([(-9, y), (W + 9, y)], 9, int(215 * panes)); panes and e.fill([(-9, y + 7), (W + 9, y + 7), (W + 9, y + 13), (-9, y + 13)], 1.02, edge=0)
+    for x in (-45, 345, 735): panes and e.line([(x, -9), (x, Hh + 9)], 9, int(215 * panes))
+    q = np.exp(-(((xx * 1.0 + yy * .8 + 160 * np.floor(xx / 390 - .885) - 14 * u) % 780 - 390) / 22) ** 2) * panes; e.t = np.clip(e.t + .5 * q, 0, 1.03).astype(np.float32)
 def letter_(e, x, y, h, rot=0., lit=1., shade_=True): put(e, paper_(), x, y, h=h, rot=rot, mid=True, lit=lit, sh=.7 if shade_ else 0)
 def desk(e, u, k=1., day=.62, spears=0.):  # a long table in the council room, the open letter on it, empty chairs behind
     room(e, .30, 1120, lamp=(540, 900, 620, 1.05), t=f.t, seed=122, bricks=False, floor=.4)

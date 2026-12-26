@@ -4,7 +4,7 @@ begin('bedouin', ['The man who used', 'the mosque as a toilet'], ('Read it in Sa
 def _(e, u): V = mosque(e); x, y, k = V.xy(0, 4.6); w = 7 * math.sin(u * 13) * math.exp(-u * .9); put(e, stick(), x, y + 6, h=1.75 * k, rot=5 + w); e.fill(arc(x, y + 8, 60, 13, 0, 6.283, 30), .3, edge=2)
 @pic(push=(1, 1.07, 640, 950))
 def _(e, u):
-    room(e, .62, 1010, win=(860, 520, 190, 490), day=1., seed=5, beam=False); L = np.exp(-((xx - 780) / 560) ** 2); e.t = np.where(yy > 1012, e.t * (.6 + 1.1 * L), e.t).astype(np.float32); [put(e, flatsandals(), 110 + 190 * i, 1130, h=170, mid=True, lit=.95, rot=2 * (i % 2)) for i in range(3)]; put(e, flatsandals(), 800, 1230, h=330, rot=-22, mid=True, lit=.8); r = np.random.default_rng(1); [e.fill(arc(r.uniform(620, 980), r.uniform(1080, 1390), 5, 3, 0, 6.283, 8), .2) for _ in range(70)]
+    room(e, .62, 1010, win=(860, 520, 190, 490), day=1., seed=5, beam=False); L = np.exp(-((xx - 780) / 560) ** 2); e.t = np.where(yy > 1012, e.t * (.6 + 1.1 * L), e.t).astype(np.float32); [put(e, flatsandals(), 110 + 190 * i, 1130, h=170, mid=True, lit=.95, rot=2 * (i % 2)) for i in range(3)]; put(e, flatsandals(), 800, 1230, h=330, rot=-22, mid=True, lit=.8); r = np.random.default_rng(1); [e.fill(arc(r.uniform(620, 980), r.uniform(1080, 1390), 5, 3, 0, 6.283, 8), .2) for _ in range(70)]; lift(e, 130)
 @pic(push=(1, 1.04, 700, 900))
 def _(e, u):
     k = on('corner', 1.5, 1.); V = View(0, 1.9, 0, .55 * k, 640, 1350); hall(e, View(0, 1.9, 0, 0, 640, 1350), 10, 24, 3.6, 'palm', 5, .8, door=(0, 1.3, 2.6)) if k < .02 else None

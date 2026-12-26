@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- The Story: 27 films checked again and repaired; they only wait for voice f (tonight after 00:00 UTC)
 - Farm: tall trailer and Road parts again first, then 22 shorts.
 - The Story: ark, archers and Job final; about 25 more wait for voice f.
 - Noor (26 Dec): Tonight's Juz (29), Myth or Truth (33) and The Names (23) finished with sound and covers, going onto a second films page for Sam; 15 Kalima films drawn again (run of draw.json).

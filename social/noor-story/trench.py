@@ -8,7 +8,7 @@ def yard(e, u, up=1.5, near=1., day=.92, hz=760, sunx=0., crowd_=0.):  # a tiny 
     quad(e, V, [(-9, 7.4, 0), (9, 7.4, 0), (9, 7.4, 2.05), (-9, 7.4, 2.05)], .84 * L, lambda X, Y: Y + 5 * np.sin(X / 70), 5); quad(e, V, [(-9, 7.4, 2.05), (9, 7.4, 2.05), (9, 7.9, 2.05), (-9, 7.9, 2.05)], .98, lambda X, Y: Y, 4); return V
 def potat(e, V, lid=False, steam=1., x=0., z=5.0, k=1.): X, Y, s = V.xy(x, z); cook(e, X, Y, .62 * s * k, lid, 1., steam)
 @pic(push=(1, 1, 540, 850))
-def _(e, u): k = e_((u - .9) / 3.); V = yard(e, u, 1.25 + 2.6 * k, .25 + .75 * k, hz=700 - 150 * k, crowd_=k); potat(e, V)
+def _(e, u): k = e_((u - .9) / 3.); V = yard(e, u, 1.25 + 1.85 * k, .25 + .75 * k, hz=700 - 180 * k, crowd_=k); potat(e, V)
 def plan(e, u):  # Madinah from straight above, as on an old plan: houses, palm gardens, black stone fields; the trench along its open side
     e.t = (.93 + .05 * NF).astype(np.float32); e.v = (yy * .8 + xx * .5 + 8 * NZ).astype(np.float32); r = np.random.default_rng(12)
     for cx, s_ in ((-20, 1), (1100, -1)): m = np.clip((330 + 60 * NF + 30 * np.sin(yy / 90.) - np.abs(xx - cx)) / 26, 0, 1) * np.clip((yy - 560) / 90, 0, 1); e.t = (e.t * (1 - .42 * m) - .16 * m * (NZ > .25)).astype(np.float32); e.v = np.where(m > .5, xx * .9 + 10 * np.sin(yy / 30) + 9 * NZ, e.v).astype(np.float32)
@@ -33,7 +33,7 @@ def ditch_(e, u, up=2.9, hz=560, day=.9, z=0., lit=1., seed=232, w=3.4, dep=2.6)
     return V, bend
 @pic(push=(1, 1.07, 540, 1000))
 def _(e, u):
-    V, b = ditch_(e, u); r = np.random.default_rng(5); [stand(e, V, lambda X, Z: X * 0., chunk(i % 5), b(z) + r.uniform(-1.1, 1.1), z, r.uniform(.12, .45), lit=1.) for i, z in enumerate(np.linspace(14, 5.6, 26))]; X, Y, s = V.xy(-.95, 5.9); put(e, pickaxe(), X, Y, h=1.05 * s, rot=-7, lit=1.); X, Y, s = V.xy(.42, 4.9); lay(e, beltstone(), X, Y, .74 * s, rot=-4, sq=.86, lit=1.06); label('Jabir ibn Abdullah', 540, 330, 62, on('man', .9, -.2), side='c', ar='جابر بن عبد الله')
+    V, b = ditch_(e, u); r = np.random.default_rng(5); [stand(e, V, lambda X, Z: X * 0., chunk(i % 5), b(z) + r.uniform(-1.1, 1.1), z, r.uniform(.12, .45), lit=1.) for i, z in enumerate(np.linspace(14, 5.6, 26))]; X, Y, s = V.xy(-.95, 5.9); put(e, pickaxe(), X, Y, h=1.05 * s, rot=-7, lit=1.); X, Y, s = V.xy(.50, 6.0); lay(e, beltstone(), X, Y, .84 * s, rot=-4, sq=.86, lit=1.06); label('Jabir ibn Abdullah', 540, 330, 62, on('man', .9, -.2), side='c', ar='جابر بن عبد الله')
 @pic(push=(1, 1.05, 540, 850))
 def _(e, u):
     k = on('ground', 1.4, -1.); p = on('pot', 1.0, -.5); room(e, .62, 1130, win=(250, 470, 130, 180), day=1., lamp=(860, 1100, 380, .95 * p) if p > .02 else None, t=f.t, seed=233, bricks=False); y = 1290
@@ -49,22 +49,22 @@ def _(e, u):
 def lane(g, open_=0.): V = View(0, 1.65, 0, 0, 800, 1200); heaven(g, V, .92, f.t, .4, seed=235); flat(g, V, tone=(.2, 1.)); street(g, V, 4.4, 8, 1., 25, open_=open_); return V
 def spades_(e, V, b, fall=0., lit=1.):
     for i in range(11, -1, -1):
-        z = 4.6 + 1.5 * i; x = b(z) + 1.42; X, Y, s = V.xy(x, z, 0); w = min(1., fall) ** 2; put(e, oldspade(), X, Y + 4, h=1.45 * s, rot=-7 - 2 * (i % 3) - 76 * w, lit=lit, sh=.5)
+        z = 4.6 + 1.5 * i; x = b(z) + 1.42; X, Y, s = V.xy(x, z, 0); w = min(1., fall) ** 2; Y < 1330 and put(e, oldspade(), X, Y + 4, h=1.45 * s, rot=-7 - 2 * (i % 3) - 76 * w, lit=lit, sh=.5)
 @pic(push=(1, 1.04, 540, 850))
 def _(e, u): V, b = ditch_(e, u, day=.98, seed=236, z=0.); spades_(e, V, b, 0., 1.05); [dust(e, 200 + 330 * i + 60 * math.sin(f.t * .5 + i), 660 + 60 * i, 420, 60, .30, 4 + i) for i in range(3)]
 @pic(push=(1, 1, 540, 850))
 def _(e, u):
-    k = on('people', 2.8, -.2); w = max(0., since('called', .2)) / .55; V, b = ditch_(e, u, up=2.9 + 9.5 * k, hz=560 - 230 * k, day=.95, seed=237); spades_(e, V, b, w, 1.05); w > .8 and k < .5 and dust(e, 760, 1180, 600, 90, .42 * max(0., 1 - (w - .8) / 3), 6)
+    k = on('people', 2.8, -.2); w = max(0., since('called', .2)) / .55; V, b = ditch_(e, u, up=2.9 + 5.4 * k, hz=560 - 150 * k, day=.95, seed=237); spades_(e, V, b, w, 1.05); w > .8 and k < .5 and dust(e, 760, 1180, 600, 90, .42 * max(0., 1 - (w - .8) / 3), 6)
     if k > .02:
         r = np.random.default_rng(8); D = sorted(((5.5 + 38 * r.uniform() ** 1.2 - 1.7 * max(0., u - 1.4), r.uniform(-1, 1), i) for i in range(230)), reverse=True); q = lambda X, Z: X * 0.
-        [stand(e, V, q, person(i % 9, .13 + .05 * (i % 7)), b(z) + 1.3 * x, z, 1.7 * min(1., k * 1.6), lit=1., edge=2 if z > 14 else 3) for z, x, i in D if z > 4.2 and b(z) < 14]
+        [stand(e, V, q, person(i % 9, .13 + .05 * (i % 7)), b(z) + 1.3 * x, z, 1.7 * min(1., k * 1.6), lit=1., edge=2 if z > 14 else 3) for z, x, i in D if z > 9.4 and b(z) < 14]
 @pic(push=(1, 1.08, 540, 900))
 def _(e, u):
     n = min(1., .15 + u / 5.); V = yard(e, 9, 2.95, .35 + .5 * n, day=.85, hz=640, crowd_=.12)
     crowd(e, V, lambda X, Z: X * 0., int(40 + 420 * n), (-7, 7), (9.6 + 9 * (1 - n), 40), 21, 1.72, (.14, .62), 1.); [dust(e, 540 + 300 * i, V.xy(0, 22, 1.5)[1], 760, 110, .34, 6 + i) for i in (-1, 1)]
     quad(e, V, [(-9, 7.4, 0), (9, 7.4, 0), (9, 7.4, 2.05), (-9, 7.4, 2.05)], .78, lambda X, Y: Y + 5 * np.sin(X / 70), 5); quad(e, V, [(-9, 7.4, 2.05), (9, 7.4, 2.05), (9, 7.9, 2.05), (-9, 7.9, 2.05)], .98, lambda X, Y: Y, 4); potat(e, V, z=5.6, k=.90 - .12 * n)
 @pic(push=(1, 1.06, 540, 900))
-def _(e, u): room(e, .56, 1080, day=.85, lamp=(690, 1080, 420, .6), t=f.t, seed=238, bricks=True, floor=.62); cook(e, 700, 1270, 470, True, .8, .35); put(e, coveredbowl(), 270, 1290, h=250, lit=1.05)
+def _(e, u): room(e, .56, 1080, day=.85, lamp=(690, 1080, 420, .6), t=f.t, seed=238, bricks=True, floor=.62); cook(e, 700, 1270, 470, True, .8, .35); put(e, coveredbowl(), 270, 1290, h=250, lit=1.05); lift(e, 70)
 def feast(e, u):  # from above: bread breaks, meat lands on it, bowls go out to the left and to the right
     boards(e, .74, (180 + 800 * min(1., u / 9.), 420, 900)); t = u * (.55 + .085 * u); n = int(t); q = t - n
     for m in range(n + 1, n - 2, -1):  # the bowls: one goes left, the next goes right

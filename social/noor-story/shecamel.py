@@ -49,7 +49,7 @@ def eye(e, x=540, y=760, r=250, lit=1., rings=(), sky=0., cl=3):  # straight dow
 def _(e, u):
     k = 1 - on('killed', 1.6, -.4) * .55; eye(e, r=170, lit=k); n = e_(u / 6.2)
     for j, (N, R0, R1, r) in enumerate(((11, 760, 330, 78), (16, 1040, 482, 82), (22, 1400, 640, 84))):
-        for i in range(N): a = i / N * 6.283 + .15 * j + (1 - n) * .5; R_ = R1 + (R0 - R1) * (1 - e_(n * 1.25 - .02 * ((i * 5) % 9))); x, y = 540 + R_ * math.cos(a), 760 + R_ * math.sin(a) * .98; -120 < x < W + 120 and -120 < y < 1470 and jartop(e, x, y, r, k)
+        for i in range(N): a = i / N * 6.283 + .15 * j + (1 - n) * .5; R_ = R1 + (R0 - R1) * (1 - e_(n * 1.25 - .02 * ((i * 5) % 9))); x, y = 540 + R_ * math.cos(a), 760 + R_ * math.sin(a) * .98; -120 < x < W + 120 and -120 < y < 1262 and jartop(e, x, y, r, k)
 @pic(push=(1, 1.07, 540, 800))
 def _(e, u):
     def A(e):

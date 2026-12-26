@@ -25,15 +25,15 @@ def _(e, u): home(e, (170, 420, 560, 1.)); put(e, prop('lantern'), 170, 470, h=2
 def _(e, u): k = e_((u - .3) / 2.6); x = 170 + 300 * k; home(e, (x + 40, 700 - 160 * k, 480, 1.05), on('pray', .6)); a = .05 * math.sin(f.t * 1.4); hanging(e, a, x + 40, 420 - 40 * k)
 @pic(push=(1, 1.05, 540, 800))
 def _(e, u):
-    k = on('follow', 2.6, -.4); boards(e, .46, (300, 500, 800)); y0, y1 = 1250, 1250 - 930 * k; e.fill([(250, y0 + 12), (850, y0 + 12), (850, y1 + 16), (250, y1 + 16)], .12, soft=14); e.fill([(236, y0), (836, y0), (836, y1), (236, y1)], lambda X, Y: .97 - .10 * (np.sin(X / 90 + 2 * np.sin(Y / 70)) > .92), lambda X, Y: Y + 6 * np.sin(X / 90), edge=5)
+    k = on('follow', 2.6, -.4); boards(e, .46, (300, 500, 800)); y0, y1 = 1190, 1190 - 880 * k; e.fill([(250, y0 + 12), (850, y0 + 12), (850, y1 + 16), (250, y1 + 16)], .12, soft=14); e.fill([(236, y0), (836, y0), (836, y1), (236, y1)], lambda X, Y: .97 - .10 * (np.sin(X / 90 + 2 * np.sin(Y / 70)) > .92), lambda X, Y: Y + 6 * np.sin(X / 90), edge=5)
     if k > .03:
-        m = lambda L: [(x, y) for x, y in L if y > y1 + 20]; C = lambda x0, s: m([(x0 + 60 * math.sin(y / 130 + s) + 16 * math.sin(y / 37 + s), y) for y in range(340, 1240, 14)]); [len(c) > 1 and e.line(c, 4, 120) for c in (C(330, 0), C(380, 1.2), C(720, 2.), C(770, 3.1))]
-        [e.fill([(x - 34, y), (x - 6, y - 48), (x + 8, y - 30), (x + 22, y - 52), (x + 46, y)], .7, lambda X, Y: X + Y, edge=3) for x, y in ((690, 1130), (380, 940), (740, 760), (330, 560)) if y - 60 > y1 + 20]; r_ = m([(536, y) for y in range(400, 1210, 10)]); len(r_) > 1 and e.fill([(x - 15, y) for x, y in r_] + [(x + 15, y) for x, y in r_][::-1], .06, edge=0)
-    [e.fill(arc(536, y, 40, 40, 0, 6.283, 40), .80, lambda X, Y, y=y: np.hypot(X - 536, Y - y), edge=5) for y in (1205, 375) if y > y1]
+        m = lambda L: [(x, y) for x, y in L if y > y1 + 20]; C = lambda x0, s: m([(x0 + 60 * math.sin(y / 130 + s) + 16 * math.sin(y / 37 + s), y) for y in range(340, 1180, 14)]); [len(c) > 1 and e.line(c, 4, 120) for c in (C(330, 0), C(380, 1.2), C(720, 2.), C(770, 3.1))]
+        [e.fill([(x - 34, y), (x - 6, y - 48), (x + 8, y - 30), (x + 22, y - 52), (x + 46, y)], .7, lambda X, Y: X + Y, edge=3) for x, y in ((690, 1090), (380, 920), (740, 750), (330, 560)) if y - 60 > y1 + 20]; r_ = m([(536, y) for y in range(400, 1150, 10)]); len(r_) > 1 and e.fill([(x - 15, y) for x, y in r_] + [(x + 15, y) for x, y in r_][::-1], .06, edge=0)
+    [e.fill(arc(536, y, 40, 40, 0, 6.283, 40), .80, lambda X, Y, y=y: np.hypot(X - 536, Y - y), edge=5) for y in (1145, 365) if y > y1]
     e.fill([(222, y1 + 26), (850, y1 + 26), (850, y1 - 40), (222, y1 - 40)], lambda X, Y: .55 + .35 * np.sin(np.clip((Y - y1 + 40) / 66, 0, 1) * math.pi), lambda X, Y: Y, edge=5)
     for i, x in enumerate((100, 975)): e.fill(arc(x + 8, 812, 74, 74, 0, 6.283, 50), .14, soft=8); e.fill(arc(x, 800, 72, 72, 0, 6.283, 50), .66, edge=5); e.fill(arc(x, 800, 55, 55, 0, 6.283, 50), .24, lambda X, Y, x=x: np.hypot(X - x, Y - 800), edge=4)
 @pic(push=(1, 1.06, 560, 1050))
-def _(e, u): n = 2 + on('afraid', .7, -.8) + on('four', .7, -.3); home(e, (300, 560, 560, 1.05), n, steam=min(1, u / 2)); hanging(e, .03 * math.sin(f.t * 1.3), 300, 380)
+def _(e, u): n = 2 + on('afraid', .7, -.8) + on('four', .7, -.3); home(e, (300, 560, 560, 1.05), n, steam=min(1, u / 2)); hanging(e, .03 * math.sin(f.t * 1.3), 300, 380); lift(e, 90)
 @pic(push=(1, 1.04, 540, 950))
 def _(e, u):
     s = since('stop', -.35); a = .62 * math.sin(3.0 * s) * math.exp(-.16 * s) if s > 0 else .03 * math.sin(f.t * 1.3); lx = 430 + 380 * math.sin(a); home(e, (lx, 560, 520, 1.08), 4 if s <= 0 else 0, table=1 if s <= 0 else max(0., 1 - (s / .5) ** 2), steam=0); hanging(e, a, 430, 380)

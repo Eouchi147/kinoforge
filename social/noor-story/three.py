@@ -43,9 +43,9 @@ def herd(k, hz=880, up=2.2, f_=1150):
         V = View(0, up, 0, 0, hz, f_); heaven(g, V, .9, f.t, .4, seed=204 + k); h = lambda X, Z: .4 * fbm(X, Z, 60.) + 170 * step(260, 700, Z) * ridges(X, Z, 240, 6, .5, 50 + k); land(g, V, h, sun=(-.7, .45, -.2), far=2600, haze=1900, tone=(.14, 1.)); r = np.random.default_rng(9 + k); M = (2.3, 1.45, .95)[k]; L = [(k, r.uniform(-1, 1) * (2.2 + .42 * z), z, M * r.uniform(.9, 1.08), i) for i, z in enumerate(9 + 150 * np.linspace(0, 1, 300) ** 1.7)]; beasts(g, V, L, h)
     return V_
 @pic(push=(1, 1.02, 540, 850))
-def _(e, u): a = e_((u - .1) / 1.6) * (1 - on('bills', 1.6, -.7)); g = E(1.); rich(g, a, herd(0)); closer(e, g, 1 + .55 * e_(u / 4.2), 540 + 60 * e_(u / 4.2), 960 - 60 * e_(u / 4.2))
+def _(e, u): a = e_((u - .1) / 1.6) * (1 - on('bills', 1.6, -.7)); g = E(1.); rich(g, a, herd(0)); closer(e, g, 1 + .55 * e_(u / 4.2), 540 + 60 * e_(u / 4.2), 960 - 60 * e_(u / 4.2)); lift(e, int(130 + 100 * e_(u / 4.2)))
 @pic(push=(1, 1, 540, 850))
-def _(e, u): g = E(1.); rich(g, 0.); k = e_(u / 7.); closer(e, g, 1.55 + .15 * k, 600 - 330 * k, 900 - 40 * k, 0, 20 - 150 * k)
+def _(e, u): g = E(1.); rich(g, 0.); k = e_(u / 7.); closer(e, g, 1.55 + .15 * k, 600 - 330 * k, 900 - 40 * k, 0, 20 - 150 * k); lift(e, int(255 + 65 * k))
 @pic(push=(1.04, 1, 540, 850))
 def _(e, u): rich(e, .55 * (1 - e_((u - .7) / 1.1)), herd(1), cloak=False, lit=.80, day=.75, k=2); e.fill([(136, 780), (150, 780), (154, 818), (132, 818)], .16, edge=4); put(e, cap_(), 146, 850, h=120, rot=3 * math.sin(f.t), mid=True, lit=.8, sh=.4)
 def fold(e, V, g, a, n=60):  # a low wall round the sheep, and its gate

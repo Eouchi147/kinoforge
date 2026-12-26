@@ -9,7 +9,9 @@ def _(e, u):
     for j, o in enumerate((-.6, 0, .55)): Q = [V.xy(x + o * (1 + .3 * math.sin(z)), z)[:2] for x, z in [(.3, 1.9), (.2, 4), (-.2, 7), (.1, 11), (.9, 16), (1.3, 22)]]; steps_(e, Q, .8, bare=True)
     X, Y, k = V.xy(.9 + .3 * u, 14 + 2.2 * u); dust(e, X, Y, 340, 210, .8 * (1 - min(1, u / 12)), 3); dust(e, 420, 1290, 700, 260, .55 * math.exp(-u * .35), 5)
 @pic(push=(1.04, 1, 540, 900))
-def _(e, u):
+def _(e, u): turn(e, 'and', lambda e: hundreds(e, u), lambda e: roofs(e, u), 1.4, -.8)  # the words of God's oneness stand under the open sky, not under the idols
+def roofs(e, u): V = View(0, 9, 0, 0, 1020, 1250); heaven(e, V, .92, f.t, .5, seed=12); flat(e, V, tone=(.12, 1.), rough=.05); town(e, V, 34, (-40, 40), (30, 120), 1., 9)
+def hundreds(e, u):
     V = View(0, 3.4, -.3 * u, 0, 470, 1300); heaven(e, V, .9, f.t, .3, seed=2); flat(e, V, tone=(.25, 1.)); r = np.random.default_rng(3); L = [(sx * (1.4 + 1.55 * i) + r.uniform(-.2, .2), 4.6 + 1.9 * j + r.uniform(-.3, .3), (i * 3 + j * 5 + (sx > 0)) % 3) for j in range(14) for i in range(5) for sx in (-1, 1) if not (2 <= j <= 4 and i == 0)]
     for X, Z, k in sorted(L, key=lambda q: -q[1]): stand(e, V, G, idol(k), X, Z, 1.5, up=.86, sh=0); stand(e, V, G, plinth(), X, Z, .95, sh=.4)
     label('Bilal ibn Rabah', 540, 1130, 58, on('slave', .7), side='c', ar='بلال بن رباح')

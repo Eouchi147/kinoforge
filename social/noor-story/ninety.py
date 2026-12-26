@@ -20,6 +20,7 @@ def tread_(e, V, q, dk=.10):  # prints of sandals along the road from z0 as far 
     z0, z1, drag = q
     for i, z in enumerate(np.arange(z0, z1, .80)):
         x = wx(z) + .24 * (1 if i % 2 else -1); X, Y, s = V.xy(x, z, .03); k = s * V.y / max(.5, z - V.z); last = drag and z + .80 >= z1
+        if Y > 1320: continue  # none where the words stand
         for c, a_, b_ in ((.12, .12, .20 if not last else .62), (-.18, .10, .10)): X, Y, s = V.xy(x, z + c + (.45 if last and c > 0 else 0), .03); e.fill(arc(X, Y, max(1.6, a_ * s), max(1.2, b_ * k), 0, 6.283, 18), dk, edge=0)
 @pic(push=(1.05, 1, 540, 850))
 def _(e, u):
@@ -55,7 +56,7 @@ def _(e, u):
     for (x, y), t_, s0 in ((A_, .20, 2), (B_, .92, 5)):
         r = np.random.default_rng(s0)
         for i in range(7): a, b = x + (i % 4 - 1.6) * 62 + 20 * (i // 4), y + 34 - 58 * (i // 4) * 1. + r.uniform(-8, 8); w, h = r.uniform(46, 62), r.uniform(50, 78); o = 58 * (1 - i // 4); e.fill([(a, b + o), (a, b + o - h), (a + w, b + o - h), (a + w, b + o)], t_, lambda X, Y: X * (t_ < .5) + Y, edge=4); e.fill([(a + w * .36, b + o - h * .35), (a + w * .36, b + o - h * .72), (a + w * .64, b + o - h * .72), (a + w * .64, b + o - h * .35)], .02 if t_ < .5 else 1.03, edge=3)
-    x, y = C[int(79 * g_)]; L = np.exp(-((xx - x) ** 2 + (yy - y) ** 2) / (2 * 250 ** 2)); e.t = np.clip(e.t * (.42 + .72 * L), 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .75 * L).astype(np.float32); lampdish(e, x + 150, y + 170, 80, 1., f.t)
+    x, y = C[int(79 * g_)]; L = np.exp(-((xx - x) ** 2 + (yy - y) ** 2) / (2 * 250 ** 2)); e.t = np.clip(e.t * (.42 + .72 * L), 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .75 * L).astype(np.float32); lampdish(e, x + 150, y + 170, 80, 1., f.t); lift(e, 80)
 @pic(push=(1, 1.06, 540, 900))
 def _(e, u): d = on('dying', 1.4, -.4); V = road(e, up=7, hz=430, near=None, far=88, day=.26, z=0, prints=None); tread_(e, V, (5.2, min(5.2 + 4.2 * u, 27.), d > .3))
 @pic(push=(1, 1.03, 540, 850))
@@ -77,7 +78,8 @@ def _(e, u):
     d = min(1, u / 7); V = View(0, 2.4, .15 * u, 0, 640, 1300); heaven(e, V, .55 + .35 * d, f.t, .4, seed=96); h = lambda X, Z: .4 * fbm(X, Z, 20) * step(3, 9, np.abs(X)) + 60 * step(90, 260, Z) * ridges(X, Z, 110, 6, .5, 4); land(e, V, h, sun=(.5, .4, .4), far=2000, haze=1500, tone=(.08, .75 + .22 * d)); e.fill([V.xy(x, z, .02)[:2] for x, z in ((-1.3, V.z + 1.2), (1.3, V.z + 1.2), (1.1, 17), (-1.1, 17))], .98, lambda X, Y: Y, edge=0); village(e, V, 0, 28, 14, 5, .8 + .2 * d, 1. - .75 * d, 14)
     for s in (-1, 1): quad(e, V, [(s * 1.5, 17, 0), (s * 14, 17, 0), (s * 14, 17, 2.9), (s * 1.5, 17, 2.9)], .84, lambda X, Y: Y + 4 * np.sin(X / 60), 5); quad(e, V, [(s * 1.5, 16.9, 0), (s * 2.3, 16.9, 0), (s * 2.3, 16.9, 4.2), (s * 1.5, 16.9, 4.2)], .72, lambda X, Y: X, 5); quad(e, V, [(s * 1.5, 16.95, 0), (s * 1.9, 15.6, 0), (s * 1.9, 15.6, 2.8), (s * 1.5, 16.95, 2.8)], .36, lambda X, Y: X, 4)
     quad(e, V, [(-2.3, 16.88, 4.2), (2.3, 16.88, 4.2), (2.3, 16.88, 4.9), (-2.3, 16.88, 4.9)], .78, lambda X, Y: Y, 5)
-    for i, z in enumerate(np.arange(4.2, 14.6, .85)):
+    for i, z in enumerate(np.arange(5.6, 10.9, .85)):  # his steps stop half way: he never arrived
         x = .20 * (1 if i % 2 else -1)
+        if V.xy(x, z, .03)[1] > 1320: continue
         for c, a_, b_ in ((.12, .10, .19), (-.18, .085, .09)): X, Y, s = V.xy(x, z + c, .03); e.fill(arc(X, Y, max(1.6, a_ * s), max(1.2, b_ * s * V.y / (z - V.z)), 0, 6.283, 18), .20, edge=0)
 finish()

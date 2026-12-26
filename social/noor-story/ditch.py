@@ -24,12 +24,14 @@ def _(e, u):
     put(e, stick(), 690 + 60 * k, 1200 + 40 * k, h=600, rot=-14 + 100 * k, lit=1.)
 def feast(e, u, empty=0., blind=1.):
     room(e, .50, 1100, lamp=(540, 560, 520, 1.), t=f.t, seed=12, bricks=True); [put(e, prop('throne') if x < 540 else prop('chair'), x, 1110, h=h, lit=.95 if x < 540 or not empty else .7) for x, h in ((290, 760), (800, 520))]; e.fill([(-9, 1090), (W + 9, 1090), (W + 9, 1180), (-9, 1180)], .78, edge=4); e.fill([(-9, 1180), (W + 9, 1180), (W + 9, 1330), (-9, 1330)], .5, lambda X, Y: X + 14 * np.sin(X / 40), edge=4); [e.fill(arc(x, 1112, 120, 26, 0, 6.283, 50), .95, lambda X, Y: np.hypot(X - 540, Y), edge=4) for x in (290, 800)]; put(e, prop('fruit'), 520, 1100, h=80); put(e, prop('jug'), 610, 1108, h=190); lampdish(e, 450, 1108, 54, 1., f.t)
+def eyecloth(e, k):  # the cloth he wore over his eyes, still tied, falls on the table
+    x = 840 + 110 * k; y = 800 + 322 * k ** 2; r_ = lambda a, b, c=0: [(x + a * math.cos(q), y + b * math.sin(q) + c) for q in np.linspace(0, 6.283, 50)]; e.fill(np.array(r_(100, 26, 34)) + (10, 12), .22 * k + .02, soft=9); e.fill([(x - 96, y), (x + 96, y), (x + 92, y + 34)] + [(x + 92 * math.cos(q), y + 34 + 24 * math.sin(q)) for q in np.linspace(0, math.pi, 24)] + [(x - 96, y)], .94, lambda X, Y: Y + 10 * np.sin(X / 17), edge=5); e.fill(r_(96, 24), .94, lambda X, Y: Y, edge=5); e.fill(r_(80, 15, 3), .30, lambda X, Y: Y, edge=4); [e.fill(curve([(x + 84, y + 14), (x + 110 + s * 6, y + 40 + 22 * s), (x + 96 + s * 26, y + 82 + 10 * s), (x + 82 + s * 22, y + 78 + 10 * s), (x + 92, y + 42 + 14 * s)], 24), .90, lambda X, Y: X, edge=4) for s in (0, 1)]
 @pic(push=(1, 1.08, 780, 1000))
 def _(e, u):
-    feast(e, u); k = on('sight', 1.2, -.2); x, y = 800, 1100 - 330 * (1 - k); put(e, art(420, 260, ('M0 40Q100 8 210 14Q330 6 420 44L420 100Q320 66 210 74Q100 66 0 98Z', .26), ('M40 90Q70 170 40 250L96 256Q124 170 100 78Z', .20), ('M330 74Q318 160 350 236L402 226Q374 150 390 88Z', .22), ('M10 66Q110 38 210 44Q320 38 410 70', .5, 4)), x, y + 90, h=230, mid=True, rot=-5 * (1 - k), lit=1.)
+    feast(e, u); eyecloth(e, on('sight', 1.2, -.2))
 @pic(push=(1, 1.06, 640, 900))
 def _(e, u):
-    def A(e): feast(e, u, 1.); k = on('friend', 1.1); e.t *= (1 - .55 * k * np.exp(-((xx - 850) / 330) ** 2))
+    def A(e): feast(e, u, 1.); eyecloth(e, 1.); k = on('friend', 1.1); e.t *= (1 - .55 * k * np.exp(-((xx - 850) / 330) ** 2))
     def B2(e): k = 1 - on('boy', 1.4, -.2) * .0 - on('monk', 1.6, .7); lampk = max(0., k); room(e, .56, 1200, win=(820, 480, 90, 120), day=.16, lamp=None if lampk < .03 else (380, 1000, 430, lampk), t=f.t, seed=17); e.t *= .55 + .45 * lampk; e.fill([(180, 1090), (590, 1086), (590, 1130), (180, 1136)], .5, edge=4); e.fill([(210, 1132), (250, 1132), (250, 1320), (210, 1320)], .4, edge=4); e.fill([(520, 1130), (560, 1130), (560, 1320), (520, 1320)], .3, edge=4); lampdish(e, 380, 1088, 80, lampk, f.t); put(e, prop('page_', 460, 300, 5, '#F3E7CB'), 520, 1092, h=60, sh=0, lit=.6) if 0 else None
     turn(e, 'monk', A, B2, 1.0, -.8)
 @pic(push=(1, 1, 540, 850))

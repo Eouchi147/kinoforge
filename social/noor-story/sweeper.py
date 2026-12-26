@@ -10,16 +10,16 @@ def floor_(e, k, n=99, seed=28):
     soil(e, .74, 0, 0, seed)
     if k > .01:
         for i in range(min(n, 24)):
-            j, c = divmod(i, 3); x, y = (190 + 350 * c) if j % 2 == 0 else (890 - 350 * c), 1650 - 210 * j; d = np.hypot(xx - x, (yy - y) * 1.0); m = (d < 262) & (yy < y + 40); a = np.clip((262 - d) / 40, 0, 1) * k; e.v = np.where(m & (a > .35), d * 1.0 + 3 * NZ, e.v).astype(np.float32); e.t = np.where(m, e.t * (1 - a) + a * (.84 - .24 * (.5 + .5 * np.sin(d / 9.)) ** 3 - .10 * (d > 236)), e.t).astype(np.float32); e.o = np.where(m & (a > .5), 0, e.o).astype(np.uint8)
+            j, c = divmod(i, 3); x, y = (190 + 350 * c) if j % 2 == 0 else (890 - 350 * c), 1180 - 150 * j; d = np.hypot(xx - x, (yy - y) * 1.0); m = (d < 262) & (yy < y + 40); a = np.clip((262 - d) / 40, 0, 1) * k; e.v = np.where(m & (a > .35), d * 1.0 + 3 * NZ, e.v).astype(np.float32); e.t = np.where(m, e.t * (1 - a) + a * (.84 - .24 * (.5 + .5 * np.sin(d / 9.)) ** 3 - .10 * (d > 236)), e.t).astype(np.float32); e.o = np.where(m & (a > .5), 0, e.o).astype(np.uint8)
 @pic(push=(1.05, 1, 540, 850))
 def _(e, u):
-    s = u / .95; n = int(s); q = s - n; n2 = min(23, n); floor_(e, 1., min(24, n + 1)); j, c = divmod(n2, 3); x, y = (190 + 350 * c) if j % 2 == 0 else (890 - 350 * c), 1650 - 210 * j; a = math.pi * (1.05 - 1.1 * e_(q)) if j % 2 == 0 else math.pi * (-.05 + 1.1 * e_(q))
+    s = u / .95; n = int(s); q = s - n; n2 = min(23, n); floor_(e, 1., min(24, n + 1)); j, c = divmod(n2, 3); x, y = (190 + 350 * c) if j % 2 == 0 else (890 - 350 * c), 1180 - 150 * j; a = math.pi * (1.05 - 1.1 * e_(q)) if j % 2 == 0 else math.pi * (-.05 + 1.1 * e_(q))
     if n < 24:
         bx, by = x + 205 * math.cos(a), y - 205 * math.sin(a); put(e, broom(), bx + 130, by - 300, h=900, rot=22 + 16 * math.cos(a), mid=True, lit=1.05, sh=.8); r = np.random.default_rng(n); [e.fill(arc(bx - 40 + 120 * r.normal() * .6, by + 60 * r.normal() * .6, 5, 4, 0, 6.283, 8), .2, edge=0) for _ in range(12)]
 @pic(push=(1, 1.05, 480, 850))
 def _(e, u):
     d = u / 1.55; k = max(.0, 1 - u / 6.); floor_(e, k, 24); r = np.random.default_rng(5); day = .5 + .5 * math.cos(2 * math.pi * d); P = [[(120, 1700), (300, 1300), (640, 900), (900, 300)], [(1000, 1500), (700, 1200), (360, 760), (200, 100)], [(100, 700), (420, 640), (800, 760), (1100, 700)], [(560, 1800), (520, 1200), (620, 700), (480, 60)]]
-    for i, p in enumerate(P): g = min(1., max(0., (u - .6 - 1.2 * i) / 1.6)); g > 0 and steps_(e, curve(p, 80, False), .9, int(40 * g), dk=.34)
+    for i, p in enumerate(P): g = min(1., max(0., (u - .6 - 1.2 * i) / 1.6)); g > 0 and steps_(e, curve(p, 80, False), .9, int(40 * g), dk=.34, low=1280)
     leaves(e, [(90 + 340 * r.uniform() ** 1.6, 90 + 420 * r.uniform() ** 1.6, r.uniform(34, 56), r.uniform(-180, 180)) for _ in range(34)], min(1., u / 6.5)); x = -300 + 1300 * (d % 1.); m = np.zeros((Hh, W), np.uint8); cv2.fillPoly(m, [np.int32([(x, 420), (x + 330, 380), (x + 420, 900), (x + 70, 960)])], 255); m = cv2.GaussianBlur(m, (0, 0), 14).astype(np.float32) / 255; e.t = np.clip(e.t * (.40 + .32 * day) + .62 * m * day * e.t, 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .5 * m * day).astype(np.float32)
 @pic(push=(1, 1.06, 540, 850))
 def _(e, u):
@@ -40,6 +40,8 @@ def graves(X, Z, fresh=(1.5, 27.)):  # low mounds of earth with no names on them
     for i in range(-3, 4):
         for j in range(9):
             x, z = i * 3.3 + .4 * math.sin(i * 5 + j * 3), 8 + 4.6 * j + .5 * math.sin(i * 7 + j)
+            if z < 26: x += .9 + .5 * (1 if i > 0 else -1)
+            if i == 0 and z < 26: continue  # the way between the graves
             if (x - fresh[0]) ** 2 + (z - fresh[1]) ** 2 > 9: a = a + .40 * np.clip(1 - ((X - x) / .72) ** 2 - ((Z - z) / 1.45) ** 2, 0, 1) ** .75
     return a + .56 * np.clip(1 - ((X - fresh[0]) / .80) ** 2 - ((Z - fresh[1]) / 1.55) ** 2, 0, 1) ** .75
 @pic(push=(1, 1.03, 540, 800))
@@ -63,7 +65,7 @@ def _(e, u):
     [e.line([T(s, .12, q), T(s, .90 if (i + (s > 0)) % 4 else .55, q)], 4, 130) for s in (-1, 1) for i, q in enumerate(np.linspace(.12, .90, 8)) if not (s > 0 and .36 < q < .66)]; k = max(0., u - .3) * 1.7; nmax = max(1., math.floor((at('name') - (f.t - u) - .5) * 1.7))
     if 0 < k < nmax:
         q = k % 1; c = math.cos(math.pi * q); h = 150 * math.sin(math.pi * q); e.fill([m0, (540 + 390 * c, 954 - h), (540 + 470 * c, 1294 - h), m1], .92 - .2 * math.sin(math.pi * q), lambda X, Y: Y + .02 * X, edge=5)
-    label('Umm Mihjan', 768, 1130, 66, on('Here', .9, -.2), side='c', ar='أم محجن'); put(e, art(520, 40, ('M4 20L70 6L516 8L516 30L70 34Z', .58), ('M4 20L70 6L70 34Z', .2)), 660, 1322, h=30, rot=-3, mid=True, lit=1.)
+    label('Umm Mihjan', 768, 1034, 66, on('Here', .9, -.2), side='c', ar='أم محجن'); put(e, art(520, 40, ('M4 20L70 6L516 8L516 30L70 34Z', .58), ('M4 20L70 6L70 34Z', .2)), 660, 1322, h=30, rot=-3, mid=True, lit=1.); lift(e, 96)
 @pic(push=(1, 1.08, 540, 820))
 def _(e, u):
     V = View(0, 1.6, .25 * u, 0, 760, 1150); e.t[:] = .1; q = lambda P, t, v=None, ed=4: quad(e, V, P, t, v, ed); a, h, zb = 2.0, 3.0, 24.; fl = .92 + .08 * math.sin(f.t * 3); g = lambda z: .20 + .62 * fl * math.exp(-((z - 9) / 5.5) ** 2)

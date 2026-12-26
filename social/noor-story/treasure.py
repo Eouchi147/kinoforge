@@ -63,5 +63,5 @@ def _(e, u):
 def _(e, u):
     e.t[:] = .7; coursed(e, -40, 1190, 118, 9, 1.); e.fill([(-9, 1190), (W + 9, 1190), (W + 9, Hh + 9), (-9, Hh + 9)], .88, lambda X, Y: Y + 6 * np.sin(X / 110 + Y / 60), edge=5); r = np.random.default_rng(7)
     for i in range(46): x = r.uniform(-10, W); [e.line([(x, 1198), (x + d * 12, 1198 - 40 - 20 * (i % 3)), (x + d * 26 + 6 * math.sin(f.t * 1.6 + i), 1198 - r.uniform(60, 130))], 4, 235) for d in (-1, 0, 1)]
-    P = [(560, 1236), (900, 1230), (950, 1330), (530, 1340)]; e.fill(P, .07, edge=6); e.fill([P[0], P[1], (900, 1262), (566, 1270)], .30, lambda X, Y: Y, edge=3); [put(e, chunk(i % 5), 960 + 24 * (i % 4) - 6 * (i // 4), 1330 - 24 * (i // 4), h=44, lit=.9) for i in range(12)]; put(e, oldspade(), 978, 1240, h=720, rot=-6, lit=1.05, sh=.5); [lay(e, flatsandals(), x, y, 250, rot=180 + a, sq=.62, lit=1.05) for x, y, a in ((170, 1290, -8), (400, 1272, 7))]
+    P = [(560, 1236), (900, 1230), (950, 1330), (530, 1340)]; e.fill(P, .07, edge=6); e.fill([P[0], P[1], (900, 1262), (566, 1270)], .30, lambda X, Y: Y, edge=3); [put(e, chunk(i % 5), 960 + 24 * (i % 4) - 6 * (i // 4), 1330 - 24 * (i // 4), h=44, lit=.9) for i in range(12)]; put(e, oldspade(), 978, 1240, h=720, rot=-6, lit=1.05, sh=.5); [lay(e, flatsandals(), x, y, 250, rot=180 + a, sq=.62, lit=1.05) for x, y, a in ((170, 1290, -8), (400, 1272, 7))]; lift(e, 76)
 finish()
