@@ -21,6 +21,8 @@ Words and voices stay as they are. What changes is the picture and the edit. Rul
 | 30.4 | It is how these words reached you. | a real page of the Qur'an under a reading lamp | page |
 | 34.0 | This Ramadan. Turn off the light. | the lamp goes out; logo and date | graphics |
 
+Sets ready as stills (26 Dec): city and lane at night (`alive_night`), feet at the cave (`alive_mouth`), wells by day and at dusk (`alive_wells`), army (`alive_army`), street in Ramadan (`alive_street`), courtyard (`alive_court`), map (`alive_map`). Still to build: the riders over the hills and the climb to the cave (hunt), the page under the lamp.
+
 ## The four films
 - Shorter and denser: about 7 to 8 minutes each instead of 13 to 16, cut from the lines already recorded, every recitation kept. About 130 pictures a film.
 - A third of the pictures are maps, names, numbers and written words (cheap to draw), two thirds are living scenes.
