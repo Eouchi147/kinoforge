@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, The Cave: today's street, the courtyard and the open Qur'an sent to the free machines; free
 - Noor, The Cave: the hill where the town is called together sent to the free machines; free
 - Noor, The Cave: mountain, cave, caravans, road and sand sent again: the first five runs missed the grass file they import, stopped before they drew anything; free
 - Noor, The Cave: Makkah by night, at dawn, its dark street and the door left ajar sent to the free machines; free
