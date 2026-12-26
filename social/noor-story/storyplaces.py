@@ -273,3 +273,9 @@ def gale(e, t, k=1., n=170, seed=0):  # sand torn sideways by a wind; k: how str
     r = np.random.default_rng(seed)
     for i in range(int(n * min(1, k))):
         v = r.uniform(1500, 3300); l = r.uniform(120, 460); y = r.uniform(-40, Hh + 40); x = (r.uniform(0, W + 900) + v * t) % (W + 900) - 500; y += .05 * x + 14 * math.sin(x / 130 + i); e.fill([(x, y), (x + l, y + .05 * l - 2), (x + l + 6, y + .05 * l), (x + l, y + .05 * l + 3)], 1.0 if i % 3 else .16, edge=0)
+@functools.lru_cache(None)
+def _rasm(n): return cv2.imread(str(H.parent / 'noor-3d/assets/rasm' / (n + '.png')), 0)
+def sheetof(e, name, x, y, h, rot=0., lit=.95, wide=.80, edge=.09):  # a standing sheet with real old writing (noor-3d/rasm.py); x, y: the middle of its foot
+    w = h * wide; put(e, art(560, 560 / wide, ('r 0 0 560 %d' % (560 / wide), '#F3E7CB')), x, y, h=h, rot=rot, lit=lit); m = _rasm(name); a = math.radians(rot); cx, cy = x + h / 2 * math.sin(a), y - h / 2 * math.cos(a); c, q = math.cos(a), math.sin(a); g = (.5 - edge)
+    P = np.float32([(cx + X * w * g * c - Y * h * g * q, cy + X * w * g * q + Y * h * g * c) for X, Y in ((-1, -1), (1, -1), (1, 1), (-1, 1))])
+    k = min(1., 3 * h / m.shape[0]); m = cv2.resize(m, None, fx=k, fy=k, interpolation=cv2.INTER_AREA); M = cv2.getPerspectiveTransform(np.float32([(0, 0), (m.shape[1], 0), (m.shape[1], m.shape[0]), (0, m.shape[0])]), P); e.o = np.maximum(e.o, (cv2.warpPerspective(m, M, (W, Hh), flags=cv2.INTER_AREA) * .92).astype(np.uint8))

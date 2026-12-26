@@ -170,6 +170,6 @@ CAM = [(0, 1160, 2890, 1580, .09, .012), (T(1), 1170, 2930, 1600, .08, 0), (T.L[
     (T(18, .3), 975, 1190, 1400, .05, 0), (T.L[18][1], 975, 1190, 1370, .05, 0), (T(19, .6), 1320, 2190, 2260, .04, 0), (T(20, .2), 1290, 2275, 2400, .03, 0), (T.L[20][1] - .1, 1290, 2285, 2430, .02, 0), (T.end + 2.2, 1500, 3490, 3930, 0, 0), (TOTAL, 1500, 3490, 3960, 0, 0)]; LOOK = camera(CAM)
 def over(img, t):
     e = min(go((t - V0 - .3) / .8), go((V1 + .55 - t) / .5))
-    if e > 0: k = Image.new('L', (W, 420)); d = ImageDraw.Draw(k); [d.text((426, 36 + 57 * i + 18 * (i == 5)), l, font=lettering(40 if i < 5 else 33, weight=560), fill=255 if i < 5 else 200, anchor='mm') for i, l in enumerate(TR)]; m = np.array(k, f32)[..., None] / 255 * e; img[1170:1590] = img[1170:1590] * (1 - m) + hexa(CREAM) * m
+    if e > 0: k = Image.new('L', (W, 420)); d = ImageDraw.Draw(k); [d.text((398, 36 + 57 * i + 18 * (i == 5)), l, font=lettering(40 if i < 5 else 33, weight=560), fill=255 if i < 5 else 200, anchor='mm') for i, l in enumerate(TR)]; m = np.array(k, f32)[..., None] / 255 * e; img[1170:1590] = img[1170:1590] * (1 - m) + hexa(CREAM) * m
     return ending(subtitle(img, t, T, INK if T(9) - .1 < t < T(17) - .1 else CREAM, t1=TOTAL - 2.7), t, TOTAL - 2.6)
 if __name__ != '__main__' and 'frames' in sys.argv: print('voice:', ' '.join(f'{a} {round(b * 1000)}' for a, b in T.clips), f'| verse {V0:.2f} to {V1:.2f} hudhaify-028013.mp3 from {VF} for {VT - VF:.2f} | seconds {TOTAL}')

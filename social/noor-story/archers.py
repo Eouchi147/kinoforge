@@ -29,7 +29,7 @@ def _(e, u):
     V = hill(e, z=HZ - 13, up=1.4, hz=900, f_=1500, sun=(-.8, .4, .1)); d = on('went', 1.2)
     for i in range(-4, 5):
         a = 0 if i == 0 else (7 * math.sin(f.t * (6 + i % 3) + i * 2) * min(1, u / 2) * (1 - d) + (64 + 9 * i % 20) * (1 if i > 0 else -1) * e_(d * 1.6 - .1 * abs(i))); stand(e, V, h, bow(), i * .95, V.z + 6.2 + (0 if i == 0 else .5 * abs(math.sin(i * 2.4))), 1.75, rot=a, lit=1. if i == 0 else .8)
-    label('Abdullah ibn Jubayr,', 540, 250, 56, on('commander', .7), side='c'); label('their commander', 540, 320, 50, on('commander', .7, .2), side='c', ar='عبد الله بن جبير')
+    label('Abdullah ibn Jubayr,', 540, 170, 56, on('commander', .7), side='c'); label('their commander', 540, 236, 50, on('commander', .7, .2), side='c', ar='عبد الله بن جبير')
 @pic(push=(1, 1, 540, 800))
 def _(e, u):
     V = hill(e, z=HZ - 40 - .4 * u, up=5, hz=720, f_=1900, sun=(-.8, .35, .2), day=.8); bows(e, V, show=lambda i: 1. if i % 6 == 2 or i in (24, 25) else 0., lean=lambda i: 12 * math.sin(i))
@@ -44,7 +44,7 @@ def _(e, u):
 def _(e, u): V = hill(e, z=26, up=1.2, hz=1040, f_=1500, day=.55, sun=(.9, .16, .5), clouds=.7, tone=(.02, .30), ); bows(e, V, show=lambda i: 1. if i % 7 == 3 else 0., lean=lambda i: 38 * math.sin(i * 1.7), lit=.25)
 @pic(push=(1, 1.05, 540, 900))
 def _(e, u):
-    tentin(e, f.t, .0, (330, 1010, 330, .4 + .6 * on('hide', 1.6)), gap=(800, 1000, 0)); put(e, prop('page_', 560, 700, 11, '#F3E7CB'), 660, 1300, h=520, rot=5, lit=.95); lampdish(e, 260, 1300, 90, 1., f.t); x = 700 + 60 * math.sin(f.t * .7); e.dark(cv2.GaussianBlur(cv2.line(np.zeros((Hh, W), np.float32), (int(x), 200), (int(x - 190), 1290), 1., 16), (0, 0), 5), .5)
+    tentin(e, f.t, .0, (330, 1010, 330, .4 + .6 * on('hide', 1.6)), gap=(800, 1000, 0)); e.fill([(-9, 1236), (W + 9, 1236), (W + 9, 1284), (-9, 1284)], .5, edge=4); sheetof(e, 'uhud', 660, 1236, 560, 4); lampdish(e, 250, 1236, 90, 1., f.t); x = 700 + 60 * math.sin(f.t * .7); e.dark(cv2.GaussianBlur(cv2.line(np.zeros((Hh, W), np.float32), (int(x), 200), (int(x - 190), 1290), 1., 16), (0, 0), 5), .5)
 @pic(push=(1, 1, 540, 800))
 def _(e, u):
     V = hill(e, z=HZ - 34 + .2 * u, up=1.6, hz=1030, f_=1500); T0 = at(0.6); D = (f.stop[f.k] - T0 - 1.5) / 50; bows(e, V, show=lambda i: 1. if i % 6 == 2 or i in (24, 25) else e_((f.t - T0 - i * D) / .9), lean=lambda i: 60 * (1 - e_((f.t - T0 - i * D) / .9)) if not (i % 6 == 2 or i in (24, 25)) else 12 * math.sin(i) * (1 - e_((f.t - T0 - i * D) / .9)))

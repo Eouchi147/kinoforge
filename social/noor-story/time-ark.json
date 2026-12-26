@@ -1,189 +1,189 @@
 {
- "end": 102.87,
+ "end": 99.31,
  "cuts": [
-  7.97,
-  34.4,
-  38.1,
-  53.22,
-  60.8,
-  78.3,
-  86.57
+  7.6,
+  34.32,
+  38.12,
+  52.28,
+  59.5,
+  75.24,
+  83.43
  ],
  "on": {},
  "quiet": [
   [
-   11.1,
-   33.6
+   11.02,
+   33.52
   ]
  ],
- "black": 97.77,
- "title": 98.57,
+ "black": 94.21,
+ "title": 95.01,
  "say": [
   [
    0.09,
-   2.78,
+   2.91,
    "A father is calling his son across the flood.",
    "أبٌ ينادي ابنه وسط الطوفان."
   ],
   [
-   2.84,
-   4.45,
+   2.97,
+   4.33,
    "The ship is already moving.",
    "والسفينة قد بدأت تجري."
   ],
   [
-   4.51,
-   7.65,
+   4.39,
+   7.28,
    "The waves around it are as high as mountains.",
    "والموج من حولها كالجبال."
   ],
   [
-   8.16,
-   11.08,
+   7.79,
+   11.0,
    "The son stands alone, apart from them.",
    "والابن واقف في معزل عنهم."
   ],
   [
-   34.59,
-   37.78,
+   34.51,
+   37.8,
    "My dear son. Come on board with us.",
    "يا بنيّ، اركب معنا."
   ],
   [
-   38.29,
-   40.17,
+   38.31,
+   40.37,
    "But the son has another plan.",
    "لكنّ للابن رأيًا آخر."
   ],
   [
-   40.23,
-   42.97,
+   40.43,
+   42.47,
    "I will go up a mountain, he says.",
    "قال: سآوي إلى جبل"
   ],
   [
-   43.03,
-   45.18,
+   42.53,
+   44.37,
    "It will save me from the water.",
    "يعصمني من الماء."
   ],
   [
-   45.24,
-   47.98,
+   44.43,
+   47.07,
    "It sounds clever. What water climbs a mountain?",
    "يبدو كلامًا ذكيًّا، فأيّ ماء يصعد جبلًا؟"
   ],
   [
-   48.04,
-   50.78,
+   47.13,
+   50.05,
    "His father answers: today nothing can save you,",
    "فأجابه أبوه: لا عاصم اليوم من أمر الله"
   ],
   [
-   50.84,
-   52.9,
+   50.11,
+   51.96,
    "only the mercy of God.",
    "إلا من رحم."
   ],
   [
-   53.41,
-   55.02,
+   52.47,
+   54.25,
    "And there the talking ends.",
    "وهنا انقطع الكلام."
   ],
   [
-   55.08,
-   57.82,
+   54.31,
+   57.17,
    "The Qur'an says: a wave came between them.",
    "يقول القرآن: وحال بينهما الموج."
   ],
   [
-   57.88,
-   60.48,
+   57.23,
+   59.18,
    "The son was one of the drowned.",
    "فكان من المغرقين."
   ],
   [
-   60.99,
-   63.73,
+   59.69,
+   62.21,
    "The father was Noah, a prophet of God.",
    "كان الأب نوحًا عليه السلام، نبيّ الله."
   ],
   [
-   63.79,
-   67.02,
+   62.27,
+   65.31,
    "He lived with his people for nine hundred and fifty years.",
    "لبث في قومه ألف سنة إلا خمسين عامًا."
   ],
   [
-   67.08,
-   69.5,
+   65.37,
+   67.29,
    "He called them by night and by day,",
    "دعاهم ليلًا ونهارًا،"
   ],
   [
-   69.56,
-   71.98,
+   67.35,
+   69.45,
    "and they put their fingers in their ears.",
    "فجعلوا أصابعهم في آذانهم."
   ],
   [
-   72.04,
-   75.05,
+   69.51,
+   72.63,
    "A prophet can call. He cannot open a heart.",
    "الأنبياء يدعون، ولا يملكون أن يفتحوا القلوب."
   ],
   [
-   75.11,
-   77.98,
+   72.69,
+   74.92,
    "Not even the heart of his own child.",
    "ولا حتى قلب ولده."
   ],
   [
-   78.49,
-   81.55,
+   75.43,
+   78.23,
    "Then the order came: earth, swallow your water.",
    "ثم جاء الأمر: يا أرض ابلعي ماءك."
   ],
   [
-   81.61,
-   82.73,
+   78.29,
+   79.55,
    "Sky, stop.",
    "ويا سماء أقلعي."
   ],
   [
-   82.79,
-   84.67,
+   79.61,
+   81.29,
    "And the ship came to rest.",
    "واستوت السفينة."
   ],
   [
-   84.73,
-   86.25,
+   81.35,
+   83.11,
    "On a mountain.",
    "على جبل."
   ],
   [
-   86.76,
-   89.18,
+   83.62,
+   86.58,
    "Noah called until the wave came between them.",
    "ظلّ نوح ينادي حتى حال بينهما الموج."
   ],
   [
-   89.24,
-   92.25,
+   86.64,
+   89.5,
    "Maybe you know somebody too, who will not come.",
    "وربما تعرف أنت أيضًا من تناديه ولا يأتي."
   ],
   [
-   92.31,
-   95.59,
+   89.56,
+   92.12,
    "Between the two of you, there is no wave yet.",
    "لم يحُل بينكما موج بعد."
   ],
   [
-   95.65,
-   96.9,
+   92.18,
+   93.34,
    "Call again.",
    "فنادِه مرة أخرى."
   ]
