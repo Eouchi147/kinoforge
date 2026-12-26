@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- LICENSE carries the same line as main (Copyright (c) 2026 Noor Codex). Cost 0.
 - Noor shorts: When time runs faster and The blue eye checked picture by picture; three sets corrected (no path of light on the sea under a line about the Prophet, no cross in a window's shadow, the wall above the beads stays free for the words), to be drawn again after the sample scenes. Four more Kalima films finished with sound, covers and post texts (sakina, sawm, shukr, sura). Cost 0.
 - Noor long films, new look: two more places tried on stills for the trailer (alive_army, the army of Makkah over the dune with the low sun behind it; alive_mouth, the feet of the searching men seen from the dark of the small cave), nothing of them filmed before Sam's yes. Subtitles of the sample cut larger with a soft shade under them, moved off the names on the map. Cost 0.
 - Noor long films, new look: the camels' feet stand on the trodden sand (they hung 5 cm above it), two men walk beside the goods; twelve parts of the caravan drawn again; lessons on empty worlds and on checking a small moving version first. Free.
