@@ -3,8 +3,8 @@ Nobody is shown. The pages are real: surah 95 and 96 on the right, 97 and 98 on 
 import importlib.util, math, os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(H, '..', 'line'), os.path.join(H, '..', 'alive'), os.path.join(H, '..')]
-SHOTS = [dict(name='page', dur=2.125), dict(name='desk', dur=6.5)]
-OFF = 2.125 + 3.75  # the second the lamp goes out
+SHOTS = [dict(name='page', dur=2.125), dict(name='desk', dur=10.75)]
+OFF = 2.125 + 4.3  # the second the lamp goes out
 SETTINGS = {'samples': 40, 'look': 'AgX - Medium High Contrast', 'exposure': 1.0, 'max_bounces': 6, 'denoising_prefilter': 'FAST'}
 def build(bpy, ctx):
     from things_c import Kit, prop, mathutils, tile, mask_nodes, ramp, lin, Steam; import town as T; from wear import sack

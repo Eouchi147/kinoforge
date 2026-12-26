@@ -3,7 +3,7 @@ Everybody is of today, nameless and seen from behind; the shops carry no names."
 import importlib.util, math, os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(H, '..', 'alive'), os.path.join(H, '..')]
-SHOTS = [dict(name='walk', dur=3.5)]
+SHOTS = [dict(name='walk', dur=3.5), dict(name='lanterns', dur=.625)]
 SETTINGS = {'samples': 36, 'look': 'AgX - Medium High Contrast', 'exposure': .85, 'max_bounces': 5, 'denoising_prefilter': 'FAST'}
 HALF = 3.9
 def load(name, path): s = importlib.util.spec_from_file_location(name, os.path.join(H, '..', path)); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
@@ -98,4 +98,5 @@ def build(bpy, ctx):
     print('people', len(C.actors), 'sets', len(C.sets), flush=True); T.haze(col=(.115, .085, .085), far=110., most=.75, power=.9); T.finish(); return dict(s=s, cam=K.cam(35, 2.8))
 def frame(bpy, ctx, st, i, t):
     u = t / 3.5; s = st['s']; c = st['cam']; loc = (.25 - .35 * u, -.6 + 3.4 * u, 1.15 + .75 * u); s.K.look(c, loc, (bend(24) * .8, 24, 3.0 + .3 * u)); c.data.lens = 32; c.data.dof.aperture_fstop = 2.8; c.data.dof.focus_distance = 5.4 + .4 * u; c.data.clip_end = 3000; s.C.set(t)
+    if t >= 3.5 - 1e-4: q = (t - 3.5) / .625; loc = (-.9 + .10 * q, 7.6 + .5 * q, 2.5); s.K.look(c, loc, (bend(22) * .9, 22, 5.0)); c.data.lens = 48; c.data.dof.aperture_fstop = 2.; c.data.dof.focus_distance = 7.
     for e, k in s.L: e.rotation_euler.x = .05 * math.sin(t * 1.5 + k); e.rotation_euler.y = .045 * math.sin(t * 1.2 + k * 2)
