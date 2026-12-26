@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- **The Road** (long Ramadan film): filmed; nine shots again on the farm, then joined. The Mac now films The Wells of Badr with the newest code.
 - 22 shorts (Last Days, Faith or Culture, Real Life, Made by Muslims) sent to the farm with a faster way of drawing.
 - One tall minute of each long Ramadan film is being filmed.
 - Trailer: the tall version for phones is being filmed.
