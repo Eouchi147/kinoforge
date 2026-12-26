@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films, new look: the market gets a woman at the silk, a man at the spices, a goat and a sheep in clear light (checked on a small moving version of the scene); draft plan for the trailer and the four films (social/noor-3d/alive/PLAN.md); first place for it, Makkah at night (alive_night), not filmed yet. Free.
 - 26 Dec: the four Kalima films that did not fit in the full release (sakina, sawm, shukr, sura) are handed over again from run 51945732977. Cost 0.
 - 26 Dec: the caravan's map (alive_map: real heights, small towns, the route drawn, a tiny caravan that becomes the real one) and the edit of the two samples (alive_cut); shelf rows can carry cover_at, the second TikTok and Pinterest show in the grid (set for the four myth films that open on the false claim). Cost 0.
 - 26 Dec: second sample scene of the new look, the great caravan of The Wells of Badr: a thousand camels in four files, forty riders with spears, dust, five pictures (social/noor-3d/alive_caravan), drawn on the farm. Cost 0.
