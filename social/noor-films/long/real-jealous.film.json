@@ -1,0 +1,301 @@
+{
+"film": "real-jealous",
+"fps": 24,
+"frames": 1984,
+"fade": 10,
+"shots": [
+{
+"line": "She called with",
+"set": "ring",
+"scene": "ways",
+"shot": 2160,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 147
+},
+{
+"line": "And something in",
+"set": "plate",
+"scene": "ways",
+"shot": 2161,
+"at": 5.917391304347826,
+"pos": 230,
+"first": 137,
+"frames": 78
+},
+{
+"line": "Nobody talks about",
+"set": "sing",
+"scene": "life",
+"shot": 34,
+"at": 8.761304347826087,
+"pos": 230,
+"first": 205,
+"frames": 173
+},
+{
+"line": "God overlooks what",
+"set": "lid",
+"scene": "life",
+"shot": 35,
+"at": 15.548260869565219,
+"pos": 230,
+"first": 368,
+"frames": 225
+},
+{
+"line": "The feeling alone",
+"set": "boil",
+"scene": "life",
+"shot": 36,
+"at": 24.50913043478261,
+"pos": 230,
+"first": 583,
+"frames": 110
+},
+{
+"line": "But don't feed",
+"set": "drawing",
+"scene": "ways",
+"shot": 2162,
+"at": 28.657391304347826,
+"pos": 230,
+"first": 683,
+"frames": 230
+},
+{
+"line": "And it ended",
+"set": "well",
+"scene": "b_plain",
+"shot": 32,
+"at": 37.853478260869565,
+"pos": 230,
+"first": 903,
+"frames": 160
+},
+{
+"line": "You are allowed",
+"set": "off",
+"scene": "life",
+"shot": 48,
+"at": 44.090869565217396,
+"pos": 230,
+"first": 1053,
+"frames": 252
+},
+{
+"line": "Her share was",
+"set": "glasses",
+"scene": "ways",
+"shot": 2102,
+"at": 54.15652173913045,
+"pos": 1240,
+"first": 1295,
+"frames": 109
+},
+{
+"line": "Two short prayers,",
+"set": "candles",
+"scene": "ways",
+"shot": 2164,
+"at": 58.30478260869567,
+"pos": 230,
+"first": 1394,
+"frames": 152
+},
+{
+"line": "The Prophet taught",
+"set": "two",
+"scene": "r_rooms",
+"shot": 0,
+"at": 64.22217391304349,
+"pos": 230,
+"first": 1536,
+"frames": 154
+},
+{
+"line": "And one for",
+"set": "lamp",
+"scene": "life",
+"shot": 65,
+"at": 70.22434782608697,
+"pos": 230,
+"first": 1680,
+"frames": 120
+},
+{
+"line": "Then call her",
+"set": "call",
+"scene": "ways",
+"shot": 2165,
+"at": 74.80739130434783,
+"pos": 230,
+"first": 1790,
+"frames": 194
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "She called with good news.",
+"sub": "اتّصلت بك أختك، ومعها خبر سعيد.",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "You said: I'm so happy for you.",
+"sub": "فقلتَ: فرحتُ لك كثيرًا.",
+"at": 2.524,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And something in you sank.",
+"sub": "لكن قلبك انقبض.",
+"at": 5.917,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Nobody talks about that second.",
+"sub": "لا أحد يتحدّث عن تلك اللحظة.",
+"at": 8.761,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "But listen to the Prophet, peace be upon him:",
+"sub": "فاسمع ما قاله النبي ﷺ:",
+"at": 11.285,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "God overlooks what the heart whispers to itself,",
+"sub": "إن الله تجاوز عن أمتي ما حدّثت به أنفسها،",
+"at": 15.548,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "as long as you don't act on it or say it.",
+"sub": "ما لم تعمل أو تتكلّم.",
+"at": 19.377,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The feeling alone is not held against you.",
+"sub": "فمجرّد الشعور لا تؤاخذ عليه.",
+"at": 24.509,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But don't feed it.",
+"sub": "لكن لا تُطعمه.",
+"at": 28.657,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Some brothers once said one small sentence:",
+"sub": "قال إخوة يومًا جملة صغيرة:",
+"at": 30.747,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "our father loves him more than us.",
+"sub": "هو أحبّ إلى أبينا منّا.",
+"at": 34.14,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And it ended with a boy",
+"sub": "وانتهى الأمر بصبيّ",
+"at": 37.853,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "at the bottom of a well.",
+"sub": "في قاع بئر.",
+"at": 40.812,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "You are allowed to want things.",
+"sub": "لك أن تتمنّى الخير لنفسك.",
+"at": 44.091,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But don't wish for hers, says the Qur'an.",
+"sub": "لكن القرآن يقول: ولا تتمنّوا ما فضّل الله به بعضكم على بعض.",
+"at": 47.05,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Ask God, from what He has.",
+"sub": "واسألوا الله من فضله.",
+"at": 50.878,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Her share was not cut out of yours.",
+"sub": "نصيبها لم يُقتطع من نصيبك.",
+"at": 54.157,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Two short prayers, then.",
+"sub": "إذن، دعاءان قصيران.",
+"at": 58.305,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "One for her: God, bless it for her.",
+"sub": "واحد لها: اللهم بارك لها.",
+"at": 60.394,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The Prophet taught us to say it when we see something we like.",
+"sub": "هكذا علّمنا النبي ﷺ حين نرى ما يعجبنا.",
+"at": 64.222,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "And one for you. Say exactly what you want.",
+"sub": "وواحد لك. قل ما تريده بالضبط.",
+"at": 70.224,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then call her back.",
+"sub": "ثم اتّصل بها من جديد.",
+"at": 74.807,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Ask her to tell you everything, from the beginning.",
+"sub": "وقل لها: احكي لي كل شيء من البداية.",
+"at": 76.897,
+"secs": 4.263
+}
+]
+}

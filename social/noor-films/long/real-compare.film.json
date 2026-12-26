@@ -1,0 +1,287 @@
+{
+"film": "real-compare",
+"fps": 24,
+"frames": 1852,
+"fade": 10,
+"shots": [
+{
+"line": "It is midnight.",
+"set": "tour",
+"scene": "ways",
+"shot": 2170,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 107
+},
+{
+"line": "She has two",
+"set": "white",
+"scene": "ways",
+"shot": 2171,
+"at": 4.26304347826087,
+"pos": 230,
+"first": 97,
+"frames": 60
+},
+{
+"line": "You have one,",
+"set": "oven",
+"scene": "ways",
+"shot": 2172,
+"at": 6.352173913043478,
+"pos": 230,
+"first": 147,
+"frames": 120
+},
+{
+"line": "A man once",
+"set": "two",
+"scene": "r_rooms",
+"shot": 0,
+"at": 10.935217391304349,
+"pos": 230,
+"first": 257,
+"frames": 275
+},
+{
+"line": "He got a",
+"set": "inside",
+"scene": "house",
+"shot": 6,
+"at": 21.95521739130435,
+"pos": 230,
+"first": 522,
+"frames": 173
+},
+{
+"line": "Is there a",
+"set": "shelf",
+"scene": "house",
+"shot": 5,
+"at": 28.74217391304348,
+"pos": 230,
+"first": 685,
+"frames": 110
+},
+{
+"line": "Then you are one of the rich.",
+"set": "gold",
+"scene": "r_rooms",
+"shot": 9,
+"at": 32.920434782608694,
+"pos": 230,
+"first": 785,
+"frames": 99
+},
+{
+"line": "The man said:",
+"set": "cups",
+"scene": "house",
+"shot": 7,
+"at": 36.63391304347826,
+"pos": 230,
+"first": 874,
+"frames": 102
+},
+{
+"line": "Then you are one of the kings.",
+"set": "hall",
+"scene": "life",
+"shot": 70,
+"at": 40.46217391304348,
+"pos": 230,
+"first": 966,
+"frames": 99
+},
+{
+"line": "You have a servant,",
+"set": "wash",
+"scene": "ways",
+"shot": 2173,
+"at": 44.17565217391304,
+"pos": 230,
+"first": 1055,
+"frames": 170
+},
+{
+"line": "And the woman",
+"set": "wider",
+"scene": "ways",
+"shot": 2174,
+"at": 50.84782608695652,
+"pos": 230,
+"first": 1215,
+"frames": 223
+},
+{
+"line": "The Qur'an says:",
+"set": "dark",
+"scene": "ways",
+"shot": 2175,
+"at": 59.69391304347826,
+"pos": 230,
+"first": 1428,
+"frames": 191
+},
+{
+"line": "So let your",
+"set": "wall",
+"scene": "ways",
+"shot": 2176,
+"at": 67.23565217391304,
+"pos": 230,
+"first": 1609,
+"frames": 243
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "It is midnight. You are watching a stranger's kitchen.",
+"sub": "منتصف الليل، وأنت تتفرّج على مطبخ امرأة لا تعرفها.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "She has two ovens.",
+"sub": "عندها فرنان.",
+"at": 4.263,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "You have one, and you have to kick it.",
+"sub": "وعندك فرن واحد، لا يعمل إلا بركلة.",
+"at": 6.352,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A man once came to a friend of the Prophet, peace be upon him.",
+"sub": "جاء رجل إلى أحد أصحاب النبي ﷺ،",
+"at": 10.935,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "He said: we are the poor ones, aren't we?",
+"sub": "فقال: ألسنا من فقراء المهاجرين؟",
+"at": 17.372,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He got a question back. Is there a wife you go home to?",
+"sub": "فقال له: ألك امرأة تأوي إليها؟",
+"at": 21.955,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "Yes.",
+"sub": "قال: نعم.",
+"at": 27.957,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Is there a house you live in?",
+"sub": "قال: ألك مسكن تسكنه؟",
+"at": 28.742,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Yes.",
+"sub": "قال: نعم.",
+"at": 32.136,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Then you are one of the rich.",
+"sub": "قال: فأنت من الأغنياء.",
+"at": 32.92,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The man said: I have a servant, too.",
+"sub": "قال: فإنّ لي خادمًا.",
+"at": 36.634,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Then you are one of the kings.",
+"sub": "قال: فأنت من الملوك.",
+"at": 40.462,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You have a servant, too.",
+"sub": "وأنت أيضًا عندك من يخدمك.",
+"at": 44.176,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "It is washing your clothes while you scroll.",
+"sub": "غسّالة تغسل ثيابك، وأنت تقلّب هاتفك.",
+"at": 46.7,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And the woman with two ovens? You saw her best minute.",
+"sub": "وصاحبة الفرنين؟ رأيتَ أجمل دقيقة في يومها.",
+"at": 50.848,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "You put it beside your whole day.",
+"sub": "ووضعتَها بجانب يومك كله.",
+"at": 55.98,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The Qur'an says: do not stretch your eyes",
+"sub": "يقول القرآن: ولا تمدّنّ عينيك",
+"at": 59.694,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "to what We gave some of them.",
+"sub": "إلى ما متّعنا به أزواجًا منهم.",
+"at": 63.522,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So let your eyes come home.",
+"sub": "فدع عينيك تعودان إلى بيتك.",
+"at": 67.236,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Find three things in this room",
+"sub": "وابحث في هذه الغرفة عن ثلاثة أشياء",
+"at": 70.194,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "that you once prayed for.",
+"sub": "دعوتَ الله بها يومًا.",
+"at": 73.153,
+"secs": 2.524
+}
+]
+}

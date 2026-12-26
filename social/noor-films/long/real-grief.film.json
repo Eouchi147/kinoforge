@@ -1,0 +1,359 @@
+{
+"film": "real-grief",
+"fps": 24,
+"frames": 2257,
+"fade": 10,
+"shots": [
+{
+"line": "His number is",
+"set": "dad",
+"scene": "ways",
+"shot": 2300,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 186
+},
+{
+"line": "There was a",
+"set": "window",
+"scene": "house",
+"shot": 18,
+"at": 7.541739130434783,
+"pos": 230,
+"first": 176,
+"frames": 123
+},
+{
+"line": "Her father was very",
+"set": "lamp",
+"scene": "r_rooms",
+"shot": 3,
+"at": 12.239565217391304,
+"pos": 230,
+"first": 289,
+"frames": 173
+},
+{
+"line": "He told her:",
+"set": "night",
+"scene": "b_city",
+"shot": 8,
+"at": 19.026521739130434,
+"pos": 230,
+"first": 452,
+"frames": 149
+},
+{
+"line": "Then he died,",
+"set": "dusk",
+"scene": "b_city",
+"shot": 12,
+"at": 24.829130434782606,
+"pos": 230,
+"first": 591,
+"frames": 91
+},
+{
+"line": "And she asked",
+"set": "earth",
+"scene": "ways",
+"shot": 2302,
+"at": 28.22260869565217,
+"pos": 230,
+"first": 672,
+"frames": 233
+},
+{
+"line": "Her father was Muhammad,",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 37.503478260869564,
+"pos": 230,
+"first": 895,
+"frames": 194
+},
+{
+"line": "And it still",
+"set": "drip",
+"scene": "life",
+"shot": 14,
+"at": 45.160000000000004,
+"pos": 230,
+"first": 1079,
+"frames": 89
+},
+{
+"line": "So your tears",
+"set": "still",
+"scene": "life",
+"shot": 15,
+"at": 48.43869565217392,
+"pos": 230,
+"first": 1158,
+"frames": 91
+},
+{
+"line": "You lost your",
+"set": "cup",
+"scene": "ways",
+"shot": 2303,
+"at": 51.83217391304348,
+"pos": 230,
+"first": 1239,
+"frames": 68
+},
+{
+"line": "But something still",
+"set": "valley",
+"scene": "r_land",
+"shot": 10,
+"at": 54.241304347826095,
+"pos": 230,
+"first": 1297,
+"frames": 102
+},
+{
+"line": "When a person",
+"set": "sprout",
+"scene": "life",
+"shot": 96,
+"at": 58.069565217391315,
+"pos": 230,
+"first": 1389,
+"frames": 254
+},
+{
+"line": "You are still",
+"set": "dawn",
+"scene": "desert",
+"shot": 3,
+"at": 68.25,
+"pos": 230,
+"first": 1633,
+"frames": 78
+},
+{
+"line": "Say what the",
+"set": "words",
+"scene": "ways",
+"shot": 2304,
+"at": 71.09391304347825,
+"pos": 230,
+"first": 1701,
+"frames": 273
+},
+{
+"line": "And don't carry",
+"set": "chairs",
+"scene": "ways",
+"shot": 520,
+"at": 82.02913043478259,
+"pos": 230,
+"first": 1964,
+"frames": 202
+},
+{
+"line": "Say his name",
+"set": "cup2",
+"scene": "ways",
+"shot": 2303,
+"at": 90.03565217391302,
+"pos": 230,
+"first": 2156,
+"frames": 101
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "His number is still in your phone.",
+"sub": "رقمه ما زال في هاتفك.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You can't delete it. You can't call it.",
+"sub": "لا تستطيع أن تحذفه، ولا أن تتّصل به.",
+"at": 3.393,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "There was a daughter in Medina who knew this day.",
+"sub": "كانت في المدينة ابنة عرفت هذا اليوم.",
+"at": 7.542,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Her father was very ill, and she said:",
+"sub": "اشتدّ المرض على أبيها، فقالت:",
+"at": 12.24,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "oh, how my father is suffering.",
+"sub": "واكربَ أباه.",
+"at": 16.068,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He told her: after today,",
+"sub": "فقال لها:",
+"at": 19.027,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "your father will not suffer again.",
+"sub": "ليس على أبيكِ كربٌ بعد اليوم.",
+"at": 21.55,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Then he died, and they buried him.",
+"sub": "ثم مات، ودفنوه.",
+"at": 24.829,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And she asked one of them: how could your hearts bear",
+"sub": "فقالت لأحدهم: أطابت أنفسكم",
+"at": 28.223,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "to throw earth on the Messenger of God?",
+"sub": "أن تحثوا على رسول الله ﷺ التراب؟",
+"at": 33.355,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Her father was Muhammad, peace be upon him.",
+"sub": "كان أبوها محمدًا ﷺ.",
+"at": 37.503,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "She had said that Paradise was his home.",
+"sub": "وكانت قد قالت إن الجنة مأواه.",
+"at": 41.332,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And it still hurt like this.",
+"sub": "ومع ذلك آلمها الفراق كل هذا الألم.",
+"at": 45.16,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So your tears are not weak faith.",
+"sub": "فدموعك ليست ضعف إيمان.",
+"at": 48.439,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You lost your father.",
+"sub": "لقد فقدتَ أباك.",
+"at": 51.832,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "But something still goes from you to him.",
+"sub": "لكن شيئًا منك ما زال يصل إليه.",
+"at": 54.241,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "When a person dies, their work stops,",
+"sub": "إذا مات الإنسان انقطع عنه عمله،",
+"at": 58.07,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "except three things. One of them",
+"sub": "إلا من ثلاثة، منها",
+"at": 61.463,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "is a good child who prays for them.",
+"sub": "ولد صالح يدعو له.",
+"at": 64.422,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "You are still his child.",
+"sub": "وأنت ما زلتَ ولده.",
+"at": 68.25,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Say what the Qur'an teaches us to say:",
+"sub": "فقل ما علّمنا القرآن أن نقول:",
+"at": 71.094,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "my Lord, have mercy on him,",
+"sub": "ربّ ارحمه",
+"at": 74.922,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "as he raised me when I was small.",
+"sub": "كما ربّاني صغيرًا.",
+"at": 77.881,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And don't carry this alone.",
+"sub": "ولا تحمل هذا وحدك.",
+"at": 82.029,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Talk to someone who knew him,",
+"sub": "تحدّث إلى شخص كان يعرفه،",
+"at": 84.553,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "or to a grief counsellor.",
+"sub": "أو إلى مختصّ يفهم الحزن.",
+"at": 87.512,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Say his name out loud.",
+"sub": "وانطق اسمه بصوت مسموع.",
+"at": 90.036,
+"secs": 2.524
+}
+]
+}

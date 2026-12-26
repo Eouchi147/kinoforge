@@ -1,0 +1,345 @@
+{
+"film": "real-gossip",
+"fps": 24,
+"frames": 2315,
+"fade": 10,
+"shots": [
+{
+"line": "The room went",
+"set": "room",
+"scene": "ways",
+"shot": 2290,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 215
+},
+{
+"line": "They had words",
+"set": "street",
+"scene": "ways",
+"shot": 2292,
+"at": 8.761304347826087,
+"pos": 230,
+"first": 205,
+"frames": 182
+},
+{
+"line": "About Muhammad, peace",
+"set": "town",
+"scene": "makkah",
+"shot": 16,
+"at": 15.898260869565219,
+"pos": 230,
+"first": 377,
+"frames": 88
+},
+{
+"line": "You would think",
+"set": "lamp",
+"scene": "life",
+"shot": 5,
+"at": 19.176956521739132,
+"pos": 230,
+"first": 455,
+"frames": 123
+},
+{
+"line": "Then God speaks",
+"set": "book",
+"scene": "life",
+"shot": 10,
+"at": 23.874782608695654,
+"pos": 230,
+"first": 568,
+"frames": 149
+},
+{
+"line": "We know that",
+"set": "chair",
+"scene": "ways",
+"shot": 2293,
+"at": 29.67739130434783,
+"pos": 230,
+"first": 707,
+"frames": 150
+},
+{
+"line": "Before any advice:",
+"set": "near",
+"scene": "life",
+"shot": 9,
+"at": 35.480000000000004,
+"pos": 230,
+"first": 847,
+"frames": 159
+},
+{
+"line": "And then He",
+"set": "mat",
+"scene": "life",
+"shot": 6,
+"at": 41.71739130434783,
+"pos": 230,
+"first": 996,
+"frames": 110
+},
+{
+"line": "@verse",
+"set": "floor",
+"scene": "life",
+"shot": 19,
+"at": 45.86565217391305,
+"pos": 230,
+"first": 1096,
+"frames": 257
+},
+{
+"line": "Praise your Lord.",
+"set": "mat2",
+"scene": "life",
+"shot": 134,
+"at": 56.15565217391305,
+"pos": 230,
+"first": 1343,
+"frames": 232
+},
+{
+"line": "The group chat",
+"set": "chat",
+"scene": "ways",
+"shot": 2291,
+"at": 65.43652173913044,
+"pos": 230,
+"first": 1565,
+"frames": 102
+},
+{
+"line": "Stay down a",
+"set": "dark",
+"scene": "ways",
+"shot": 2294,
+"at": 69.26478260869565,
+"pos": 230,
+"first": 1657,
+"frames": 170
+},
+{
+"line": "And if your",
+"set": "tea",
+"scene": "life",
+"shot": 52,
+"at": 75.93695652173912,
+"pos": 230,
+"first": 1817,
+"frames": 202
+},
+{
+"line": "If they don't",
+"set": "name",
+"scene": "ways",
+"shot": 2295,
+"at": 83.91347826086955,
+"pos": 230,
+"first": 2009,
+"frames": 183
+},
+{
+"line": "Patience was never",
+"set": "come",
+"scene": "ways",
+"shot": 2296,
+"at": 91.13521739130434,
+"pos": 230,
+"first": 2182,
+"frames": 133
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The room went quiet when you walked in.",
+"sub": "سكت الجميع حين دخلتَ.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "So now you know.",
+"sub": "فعرفتَ.",
+"at": 3.828,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And your chest gets tight.",
+"sub": "وضاق صدرك.",
+"at": 5.917,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "They had words for him, too.",
+"sub": "وكانت لهم فيه أيضًا كلمات.",
+"at": 8.761,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Liar. Magician. Madman.",
+"sub": "كذّاب، ساحر، مجنون.",
+"at": 11.72,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "His own city said it.",
+"sub": "قالها أهل مدينته.",
+"at": 13.374,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "About Muhammad, peace be upon him.",
+"sub": "قالوها عن محمد ﷺ.",
+"at": 15.898,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "You would think a prophet does not feel these things.",
+"sub": "قد تظنّ أن نبيًّا لا يتألّم من مثل هذا.",
+"at": 19.177,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Then God speaks to him about it. It begins:",
+"sub": "ثم خاطبه الله في ذلك، وبدأ بقوله:",
+"at": 23.875,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "We know.",
+"sub": "ولقد نعلم.",
+"at": 28.138,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "We know that your chest gets tight",
+"sub": "نعلم أنك يضيق صدرك",
+"at": 29.677,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "from what they say.",
+"sub": "بما يقولون.",
+"at": 33.071,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Before any advice: We know.",
+"sub": "قبل أيّ نصيحة: نعلم.",
+"at": 35.48,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Someone saw your face in that room.",
+"sub": "هناك من رأى وجهك في تلك الغرفة.",
+"at": 38.004,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And then He tells him what to do.",
+"sub": "ثم يقول له ماذا يفعل.",
+"at": 41.717,
+"secs": 3.828
+},
+{
+"kind": "verse",
+"text": "@verse 15:98",
+"sub": "15:98",
+"at": 45.866,
+"secs": 9.97,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "Praise your Lord. And go down, with your head on the ground.",
+"sub": "سبّح بحمد ربّك، واسجد له.",
+"at": 56.156,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Down there, their words pass over you.",
+"sub": "هناك تمرّ كلماتهم من فوقك.",
+"at": 61.723,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The group chat can wait for an answer.",
+"sub": "المجموعة يمكنها أن تنتظر ردّك.",
+"at": 65.437,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Stay down a little longer.",
+"sub": "أطل سجودك قليلًا.",
+"at": 69.265,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Tell Him what they said, word for word.",
+"sub": "واحكِ له ما قالوا، كلمة كلمة.",
+"at": 71.789,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And if your thoughts turn dark, call somebody now:",
+"sub": "وإن أظلمت أفكارك، فاتّصل الآن بأحد:",
+"at": 75.937,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "a friend, a doctor, a crisis line.",
+"sub": "بصديق، أو بطبيب، أو بخطّ الدعم النفسي.",
+"at": 80.2,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "If they don't stop, at school or at work,",
+"sub": "وإن لم يتوقّفوا، في المدرسة أو في العمل،",
+"at": 83.913,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "tell someone who can stop them.",
+"sub": "فأخبر من يستطيع إيقافهم.",
+"at": 88.177,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Patience was never the same thing as silence.",
+"sub": "فالصبر لم يكن يومًا هو السكوت.",
+"at": 91.135,
+"secs": 3.828
+}
+]
+}

@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor films: Real Life, all 22 new films built and checked (noor-3d/ways/real_*.py), waiting for the free voices; then noor-long go.json, job short.
 - **Noor verse reels (25 Dec, 23:15 UTC):** 472 of 473 in the new look are listed online; 40:55 follows.
 - **Noor, Faith or Culture (25 Dec, evening):** all 25 films planned and built (social/noor-3d/ways); they wait for their voices, then the farm (noor-long.yml, job short).
 - Noor: nine One Line films sent to the farm again (line_heart only joined, from run 51798263754).

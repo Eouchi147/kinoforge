@@ -1,0 +1,315 @@
+{
+"film": "real-forgive",
+"fps": 24,
+"frames": 2178,
+"fade": 10,
+"shots": [
+{
+"line": "The man who",
+"set": "spear",
+"scene": "ways",
+"shot": 2280,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 176
+},
+{
+"line": "The Prophet, peace",
+"set": "door",
+"scene": "custom",
+"shot": 27,
+"at": 7.10695652173913,
+"pos": 230,
+"first": 166,
+"frames": 141
+},
+{
+"line": "He said: it",
+"set": "opens",
+"scene": "custom",
+"shot": 28,
+"at": 12.589565217391305,
+"pos": 230,
+"first": 297,
+"frames": 110
+},
+{
+"line": "In a film,",
+"set": "web",
+"scene": "ways",
+"shot": 2281,
+"at": 16.737826086956524,
+"pos": 230,
+"first": 397,
+"frames": 152
+},
+{
+"line": "He heard one",
+"set": "chairs",
+"scene": "ways",
+"shot": 2282,
+"at": 22.655217391304348,
+"pos": 230,
+"first": 539,
+"frames": 159
+},
+{
+"line": "He took no",
+"set": "city",
+"scene": "b_city",
+"shot": 2,
+"at": 28.89260869565217,
+"pos": 230,
+"first": 688,
+"frames": 171
+},
+{
+"line": "Maybe you were",
+"set": "card",
+"scene": "ways",
+"shot": 2283,
+"at": 35.56478260869565,
+"pos": 230,
+"first": 849,
+"frames": 254
+},
+{
+"line": "and still keep",
+"set": "chain",
+"scene": "custom",
+"shot": 53,
+"at": 45.74521739130435,
+"pos": 230,
+"first": 1093,
+"frames": 99
+},
+{
+"line": "And wanting justice",
+"set": "scale",
+"scene": "ways",
+"shot": 2284,
+"at": 49.458695652173915,
+"pos": 230,
+"first": 1182,
+"frames": 225
+},
+{
+"line": "Then it shows",
+"set": "high",
+"scene": "r_land",
+"shot": 11,
+"at": 58.41956521739131,
+"pos": 230,
+"first": 1397,
+"frames": 220
+},
+{
+"line": "But if he is",
+"set": "lock",
+"scene": "ways",
+"shot": 2285,
+"at": 67.18086956521739,
+"pos": 230,
+"first": 1607,
+"frames": 233
+},
+{
+"line": "And if it is",
+"set": "stone",
+"scene": "ways",
+"shot": 2286,
+"at": 76.46173913043478,
+"pos": 230,
+"first": 1830,
+"frames": 246
+},
+{
+"line": "That is already",
+"set": "line",
+"scene": "desert",
+"shot": 3,
+"at": 86.29217391304347,
+"pos": 230,
+"first": 2066,
+"frames": 112
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The man who killed his uncle stood in front of him.",
+"sub": "وقف أمامه الرجل الذي قتل عمّه.",
+"at": 0.0,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Years had passed.",
+"sub": "وقد مرّت سنوات.",
+"at": 5.133,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, asked him:",
+"sub": "سأله النبي ﷺ:",
+"at": 7.107,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "was it you?",
+"sub": "أنت قتلتَ حمزة؟",
+"at": 10.935,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "He said: it was as you have heard.",
+"sub": "قال: قد كان من الأمر ما بلغك.",
+"at": 12.59,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "In a film, you know what comes next.",
+"sub": "في الأفلام، أنت تعرف ما يأتي بعد ذلك.",
+"at": 16.738,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But nobody touched him.",
+"sub": "لكن لم يمسّه أحد بسوء.",
+"at": 20.566,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "He heard one request.",
+"sub": "سمع طلبًا واحدًا فقط:",
+"at": 22.655,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Can you keep your face away from me?",
+"sub": "فهل تستطيع أن تغيّب وجهك عني؟",
+"at": 24.744,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He took no revenge.",
+"sub": "لم ينتقم منه.",
+"at": 28.893,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And he did not pretend that it was nothing.",
+"sub": "ولم يتظاهر بأن شيئًا لم يكن.",
+"at": 30.982,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Maybe you were told that forgiving means",
+"sub": "ربما قيل لك إن العفو يعني",
+"at": 35.565,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "sitting next to him at dinner, and smiling.",
+"sub": "أن تجلس بجانبه على العشاء وتبتسم.",
+"at": 38.958,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "You can put down the revenge,",
+"sub": "يمكنك أن تترك الانتقام،",
+"at": 42.787,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "and still keep a door between you.",
+"sub": "وتُبقي بينكما بابًا مغلقًا.",
+"at": 45.745,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And wanting justice is not a sin.",
+"sub": "وطلب العدل ليس ذنبًا.",
+"at": 49.459,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "A wrong, says the Qur'an, is answered by its equal. No more.",
+"sub": "يقول القرآن: وجزاء سيئة سيئة مثلها.",
+"at": 52.852,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Then it shows you something higher.",
+"sub": "ثم يدلّك على ما هو أعلى:",
+"at": 58.42,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Whoever forgives, and puts things right,",
+"sub": "فمن عفا وأصلح",
+"at": 61.378,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "his reward is with God.",
+"sub": "فأجره على الله.",
+"at": 64.337,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "But if he is still hurting you, forgiving can wait.",
+"sub": "لكن إن كان ما زال يؤذيك، فالعفو يمكن أن ينتظر.",
+"at": 67.181,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "First get safe. Tell someone who can stop him.",
+"sub": "ابحث أولًا عن الأمان، وأخبر من يستطيع إيقافه.",
+"at": 71.879,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And if it is over, you don't have to finish this tonight.",
+"sub": "وإن انتهى الأمر، فلستَ مضطرًّا أن تعفو الليلة.",
+"at": 76.462,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Say only this: God, I can't yet. Help me.",
+"sub": "قل فقط: يا ربّ، لا أستطيع بعد، فأعنّي.",
+"at": 82.029,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "That is already where it begins.",
+"sub": "فمن هنا يبدأ العفو.",
+"at": 86.292,
+"secs": 2.959
+}
+]
+}

@@ -1,0 +1,325 @@
+{
+"film": "real-breakup",
+"fps": 24,
+"frames": 2233,
+"fade": 10,
+"shots": [
+{
+"line": "A grown man",
+"set": "drops",
+"scene": "ways",
+"shot": 2250,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 270
+},
+{
+"line": "She had been",
+"set": "home",
+"scene": "b_city",
+"shot": 12,
+"at": 11.05,
+"pos": 230,
+"first": 260,
+"frames": 181
+},
+{
+"line": "The Prophet, peace",
+"set": "cups",
+"scene": "ways",
+"shot": 2251,
+"at": 18.156956521739133,
+"pos": 230,
+"first": 431,
+"frames": 123
+},
+{
+"line": "are you not",
+"set": "day",
+"scene": "r_town",
+"shot": 6,
+"at": 22.854782608695654,
+"pos": 230,
+"first": 544,
+"frames": 201
+},
+{
+"line": "And he said to",
+"set": "latch",
+"scene": "ways",
+"shot": 2253,
+"at": 30.831304347826087,
+"pos": 230,
+"first": 735,
+"frames": 204
+},
+{
+"line": "No. I am",
+"set": "lamp",
+"scene": "r_rooms",
+"shot": 3,
+"at": 38.92260869565217,
+"pos": 230,
+"first": 929,
+"frames": 102
+},
+{
+"line": "Then I do not",
+"set": "shut",
+"scene": "house",
+"shot": 8,
+"at": 42.75086956521739,
+"pos": 230,
+"first": 1021,
+"frames": 110
+},
+{
+"line": "The best man",
+"set": "city",
+"scene": "b_city",
+"shot": 9,
+"at": 46.89913043478261,
+"pos": 230,
+"first": 1121,
+"frames": 193
+},
+{
+"line": "So stop looking",
+"set": "message",
+"scene": "ways",
+"shot": 2254,
+"at": 54.555652173913046,
+"pos": 230,
+"first": 1304,
+"frames": 160
+},
+{
+"line": "The Qur'an says:",
+"set": "rain",
+"scene": "ways",
+"shot": 2257,
+"at": 60.79304347826087,
+"pos": 230,
+"first": 1454,
+"frames": 262
+},
+{
+"line": "So cry.",
+"set": "on",
+"scene": "ways",
+"shot": 2252,
+"at": 71.29347826086956,
+"pos": 230,
+"first": 1706,
+"frames": 91
+},
+{
+"line": "But stop following.",
+"set": "photo",
+"scene": "ways",
+"shot": 2255,
+"at": 74.68695652173913,
+"pos": 230,
+"first": 1787,
+"frames": 100
+},
+{
+"line": "And if your",
+"set": "mum",
+"scene": "ways",
+"shot": 2256,
+"at": 78.4004347826087,
+"pos": 230,
+"first": 1877,
+"frames": 264
+},
+{
+"line": "One person left.",
+"set": "tea",
+"scene": "life",
+"shot": 52,
+"at": 89.01565217391305,
+"pos": 230,
+"first": 2131,
+"frames": 102
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "A grown man walked through the city, crying.",
+"sub": "كان رجل يطوف في طرقات المدينة وهو يبكي.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The tears ran down into his beard.",
+"sub": "ودموعه تسيل على لحيته.",
+"at": 3.828,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Ahead of him walked the woman he loved.",
+"sub": "وأمامه تمشي المرأة التي يحبّها.",
+"at": 7.222,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "She had been his wife.",
+"sub": "كانت زوجته.",
+"at": 11.05,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "She had the right to go. And she went.",
+"sub": "وكان لها أن تختار، فاختارت الرحيل.",
+"at": 13.574,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, said to his uncle:",
+"sub": "قال النبي ﷺ لعمّه: يا عباس،",
+"at": 18.157,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "are you not amazed how much he loves her,",
+"sub": "ألا تعجب من حبّ مغيث بريرة،",
+"at": 22.855,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "and how much she cannot stand him?",
+"sub": "ومن بغض بريرة مغيثًا؟",
+"at": 27.118,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And he said to her: what if you took him back?",
+"sub": "ثم قال لها: لو راجعتِه؟",
+"at": 30.831,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "She asked: is that an order?",
+"sub": "قالت: تأمرني؟",
+"at": 35.964,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "No. I am only speaking up for him.",
+"sub": "قال: إنما أنا أشفع.",
+"at": 38.923,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Then I do not need him, she said.",
+"sub": "قالت: لا حاجة لي فيه.",
+"at": 42.751,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The best man in the city had asked for him.",
+"sub": "شفع له خير الناس.",
+"at": 46.899,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And the answer was still no.",
+"sub": "وظلّ الجواب: لا.",
+"at": 51.597,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So stop looking for the perfect message.",
+"sub": "فلا تبحث عن الرسالة المثالية.",
+"at": 54.556,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "A heart cannot be ordered.",
+"sub": "فالقلب لا يُؤمر.",
+"at": 57.949,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The Qur'an says: you may love a thing,",
+"sub": "يقول القرآن: وعسى أن تحبّوا شيئًا",
+"at": 60.793,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "and it is bad for you.",
+"sub": "وهو شرّ لكم.",
+"at": 64.621,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "God knows, and you do not know.",
+"sub": "والله يعلم وأنتم لا تعلمون.",
+"at": 67.58,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So cry. He did, in the street.",
+"sub": "فابكِ. لقد بكى هو في الطريق.",
+"at": 71.293,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But stop following. On the screen, too.",
+"sub": "لكن توقّف عن الملاحقة. وعلى الشاشة أيضًا.",
+"at": 74.687,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And if your thoughts turn dark, don't sit alone with them.",
+"sub": "وإن أظلمت أفكارك، فلا تبقَ معها وحدك.",
+"at": 78.4,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Wake somebody up.",
+"sub": "أيقظ أحدًا.",
+"at": 83.533,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Call a crisis line, or a doctor. Now.",
+"sub": "اتّصل بخطّ الدعم النفسي، أو بطبيب. الآن.",
+"at": 85.187,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "One person left. You stay.",
+"sub": "رحل شخص واحد. أما أنت، فابقَ.",
+"at": 89.016,
+"secs": 2.524
+}
+]
+}

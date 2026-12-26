@@ -1,0 +1,338 @@
+{
+"film": "real-friend",
+"fps": 24,
+"frames": 2044,
+"fade": 10,
+"shots": [
+{
+"line": "Smell your jacket.",
+"set": "jacket",
+"scene": "ways",
+"shot": 2240,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 134
+},
+{
+"line": "The Prophet, peace",
+"set": "doors",
+"scene": "ways",
+"shot": 2241,
+"at": 5.367826086956523,
+"pos": 230,
+"first": 124,
+"frames": 170
+},
+{
+"line": "The first one",
+"set": "rows",
+"scene": "ways",
+"shot": 2242,
+"at": 12.040000000000001,
+"pos": 230,
+"first": 284,
+"frames": 183
+},
+{
+"line": "Maybe you get",
+"set": "bottle",
+"scene": "ways",
+"shot": 2243,
+"at": 19.261739130434783,
+"pos": 230,
+"first": 457,
+"frames": 60
+},
+{
+"line": "But you still",
+"set": "walk",
+"scene": "r_town",
+"shot": 6,
+"at": 21.35086956521739,
+"pos": 230,
+"first": 507,
+"frames": 100
+},
+{
+"line": "The second one",
+"set": "forge",
+"scene": "ways",
+"shot": 2244,
+"at": 25.064347826086955,
+"pos": 230,
+"first": 597,
+"frames": 91
+},
+{
+"line": "One spark, and",
+"set": "spark",
+"scene": "ways",
+"shot": 2245,
+"at": 28.45782608695652,
+"pos": 230,
+"first": 678,
+"frames": 123
+},
+{
+"line": "No spark? You",
+"set": "smoke",
+"scene": "ways",
+"shot": 2240,
+"at": 33.15565217391304,
+"pos": 230,
+"first": 791,
+"frames": 120
+},
+{
+"line": "He may make",
+"set": "anvil",
+"scene": "ways",
+"shot": 2246,
+"at": 37.73869565217391,
+"pos": 230,
+"first": 901,
+"frames": 214
+},
+{
+"line": "And you are",
+"set": "slide",
+"scene": "ways",
+"shot": 2247,
+"at": 46.26478260869565,
+"pos": 230,
+"first": 1105,
+"frames": 99
+},
+{
+"line": "Ask yourself one",
+"set": "shoes",
+"scene": "eid",
+"shot": 2,
+"at": 49.97826086956521,
+"pos": 230,
+"first": 1194,
+"frames": 231
+},
+{
+"line": "You don't need",
+"set": "out",
+"scene": "ways",
+"shot": 2249,
+"at": 59.17434782608695,
+"pos": 230,
+"first": 1415,
+"frames": 81
+},
+{
+"line": "This week, sit",
+"set": "slide2",
+"scene": "ways",
+"shot": 2247,
+"at": 62.133043478260866,
+"pos": 230,
+"first": 1486,
+"frames": 113
+},
+{
+"line": "And sit once",
+"set": "tea",
+"scene": "life",
+"shot": 52,
+"at": 66.39608695652174,
+"pos": 230,
+"first": 1589,
+"frames": 112
+},
+{
+"line": "If a friend",
+"set": "lamp",
+"scene": "ways",
+"shot": 521,
+"at": 70.65913043478261,
+"pos": 230,
+"first": 1691,
+"frames": 130
+},
+{
+"line": "Now the harder",
+"set": "hooks",
+"scene": "ways",
+"shot": 2248,
+"at": 75.67695652173913,
+"pos": 230,
+"first": 1811,
+"frames": 233
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Smell your jacket.",
+"sub": "شمّ سترتك.",
+"at": 0.0,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "It knows who you sat with tonight.",
+"sub": "إنها تعرف مع من جلستَ الليلة.",
+"at": 1.654,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, explained friendship",
+"sub": "شرح لنا النبي ﷺ أمر الصحبة",
+"at": 5.368,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "with two men at work.",
+"sub": "برجلين يعملان.",
+"at": 9.196,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The first one sells perfume.",
+"sub": "الأول عنده المسك.",
+"at": 12.04,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Maybe he gives you a little. Maybe you buy some.",
+"sub": "قد يعطيك منه، وقد تشتري.",
+"at": 14.564,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Maybe you get nothing.",
+"sub": "وقد لا تأخذ شيئًا،",
+"at": 19.262,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "But you still walk home smelling good.",
+"sub": "لكنك تعود وقد وجدتَ ريحًا طيبة.",
+"at": 21.351,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The second one blows on a fire.",
+"sub": "والثاني ينفخ في النار.",
+"at": 25.064,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "One spark, and there is a hole in your clothes.",
+"sub": "شرارة واحدة، فيحترق ثوبك.",
+"at": 28.458,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "No spark? You still go home with the smoke.",
+"sub": "وإن لم تصبك شرارة، عدتَ برائحة الدخان.",
+"at": 33.156,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He may make you laugh. He may even love you.",
+"sub": "ربما يُضحكك، وربما يحبّك أيضًا.",
+"at": 37.739,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "But he is standing next to a fire.",
+"sub": "لكنه واقف بجانب نار.",
+"at": 42.437,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And you are standing next to him.",
+"sub": "وأنت واقف بجانبه.",
+"at": 46.265,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Ask yourself one thing when you get home.",
+"sub": "اسأل نفسك شيئًا واحدًا حين تعود إلى البيت:",
+"at": 49.978,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Did I come back lighter,",
+"sub": "هل عدتُ أخفّ قلبًا،",
+"at": 53.807,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "or with something to hide?",
+"sub": "أم عدتُ بشيء أخفيه؟",
+"at": 56.33,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "You don't need a big speech.",
+"sub": "لا تحتاج إلى خطاب طويل.",
+"at": 59.174,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "This week, sit a little further from the fire.",
+"sub": "هذا الأسبوع، ابتعد قليلًا عن النار.",
+"at": 62.133,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And sit once with someone who makes you better.",
+"sub": "واجلس مرة مع من يجعلك أفضل.",
+"at": 66.396,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "If a friend scares you, tell an adult you trust.",
+"sub": "وإن كان صديقك يخيفك، فأخبر شخصًا كبيرًا تثق به.",
+"at": 70.659,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Now the harder question.",
+"sub": "والآن السؤال الأصعب.",
+"at": 75.677,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "When your friends go home from you,",
+"sub": "حين يعود أصدقاؤك من عندك،",
+"at": 77.766,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "what do they smell of?",
+"sub": "فبأيّ رائحة يعودون؟",
+"at": 81.16,
+"secs": 2.524
+}
+]
+}

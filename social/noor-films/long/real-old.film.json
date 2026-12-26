@@ -1,0 +1,332 @@
+{
+"film": "real-old",
+"fps": 24,
+"frames": 2176,
+"fade": 10,
+"shots": [
+{
+"line": "You have counted",
+"set": "wall",
+"scene": "ways",
+"shot": 2190,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 134
+},
+{
+"line": "A man came",
+"set": "camels",
+"scene": "b_caravan",
+"shot": 0,
+"at": 5.367826086956522,
+"pos": 230,
+"first": 124,
+"frames": 194
+},
+{
+"line": "He had become",
+"set": "gate",
+"scene": "b_city",
+"shot": 0,
+"at": 13.024347826086958,
+"pos": 230,
+"first": 308,
+"frames": 81
+},
+{
+"line": "But long before",
+"set": "coin",
+"scene": "d_things",
+"shot": 28,
+"at": 15.983043478260871,
+"pos": 230,
+"first": 379,
+"frames": 223
+},
+{
+"line": "So he asked:",
+"set": "dawn",
+"scene": "makkah",
+"shot": 10,
+"at": 24.859130434782607,
+"pos": 230,
+"first": 592,
+"frames": 109
+},
+{
+"line": "The answer was:",
+"set": "chest",
+"scene": "ways",
+"shot": 2194,
+"at": 29.007391304347824,
+"pos": 1330,
+"first": 691,
+"frames": 183
+},
+{
+"line": "Nothing had been",
+"set": "near",
+"scene": "ways",
+"shot": 2195,
+"at": 36.22913043478261,
+"pos": 230,
+"first": 864,
+"frames": 79
+},
+{
+"line": "And the bad",
+"set": "ink",
+"scene": "ways",
+"shot": 2191,
+"at": 39.07304347826087,
+"pos": 230,
+"first": 933,
+"frames": 212
+},
+{
+"line": "God changes their",
+"set": "tree",
+"scene": "ways",
+"shot": 2193,
+"at": 47.51434782608696,
+"pos": 230,
+"first": 1135,
+"frames": 168
+},
+{
+"line": "So the good",
+"set": "lit",
+"scene": "ways",
+"shot": 2192,
+"at": 54.071739130434786,
+"pos": 230,
+"first": 1293,
+"frames": 212
+},
+{
+"line": "Before Islam, that",
+"set": "many",
+"scene": "b_caravan",
+"shot": 1,
+"at": 62.48304347826087,
+"pos": 230,
+"first": 1495,
+"frames": 133
+},
+{
+"line": "As a Muslim,",
+"set": "loads",
+"scene": "desert",
+"shot": 8,
+"at": 67.61565217391305,
+"pos": 230,
+"first": 1618,
+"frames": 102
+},
+{
+"line": "They say he",
+"set": "palms",
+"scene": "r_palms",
+"shot": 1,
+"at": 71.44391304347826,
+"pos": 230,
+"first": 1710,
+"frames": 232
+},
+{
+"line": "Stop counting backwards.",
+"set": "kitchen",
+"scene": "ways",
+"shot": 2196,
+"at": 80.72478260869565,
+"pos": 230,
+"first": 1932,
+"frames": 244
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You have counted them, haven't you?",
+"sub": "لقد عددتَها، أليس كذلك؟",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The years you wasted.",
+"sub": "السنين التي ضيّعتها.",
+"at": 2.959,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "A man came to the Prophet, peace be upon him,",
+"sub": "جاء رجل إلى النبي ﷺ",
+"at": 5.368,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "to ask about his years before.",
+"sub": "يسأله عن سنينه الماضية.",
+"at": 10.066,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He had become a Muslim late.",
+"sub": "وكان قد أسلم متأخرًا.",
+"at": 13.024,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But long before that, he had freed slaves,",
+"sub": "لكنه قبل ذلك كان يعتق الرقاب،",
+"at": 15.983,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "and given to the poor,",
+"sub": "ويتصدّق،",
+"at": 19.811,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "and looked after his family.",
+"sub": "ويصل رحمه.",
+"at": 22.335,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "So he asked: does any of that count?",
+"sub": "فسأل: هل لي فيها من أجر؟",
+"at": 24.859,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The answer was: you came to Islam",
+"sub": "فقال له: أسلمتَ",
+"at": 29.007,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "with all the good you had already done.",
+"sub": "على ما أسلفتَ من خير.",
+"at": 32.401,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Nothing had been thrown away.",
+"sub": "لم يضِع منه شيء.",
+"at": 36.229,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And the bad years?",
+"sub": "والسنين السيئة؟",
+"at": 39.073,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The Qur'an says: whoever turns back to God,",
+"sub": "يقول القرآن: من تاب",
+"at": 41.162,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "and believes, and does good,",
+"sub": "وآمن وعمل عملًا صالحًا،",
+"at": 44.99,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "God changes their bad deeds into good.",
+"sub": "فأولئك يبدّل الله سيئاتهم حسنات.",
+"at": 47.514,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "More than wiped away. Changed.",
+"sub": "أكثر من المحو. تبديل.",
+"at": 51.228,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "So the good is kept, and the bad is changed.",
+"sub": "فالخير محفوظ، والسوء مُبدَّل.",
+"at": 54.072,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Then tell me. Which years were wasted?",
+"sub": "فقل لي إذن: أيّ السنين ضاعت؟",
+"at": 58.77,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Before Islam, that man had once given away a hundred camels.",
+"sub": "كان ذلك الرجل قد تصدّق بمئة بعير قبل إسلامه.",
+"at": 62.483,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "As a Muslim, he gave a hundred more.",
+"sub": "وتصدّق بمئة أخرى في الإسلام.",
+"at": 67.616,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They say he lived to a hundred and twenty.",
+"sub": "ويُذكر أنه عاش مئة وعشرين سنة.",
+"at": 71.444,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He came late. And there was still so much time.",
+"sub": "جاء متأخرًا، وكان في العمر بقيّة كبيرة.",
+"at": 75.707,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Stop counting backwards.",
+"sub": "كفّ عن العدّ إلى الوراء.",
+"at": 80.725,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Write down one good thing you used to do.",
+"sub": "اكتب شيئًا جميلًا كنتَ تفعله.",
+"at": 82.379,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And do it again tomorrow.",
+"sub": "وافعله غدًا من جديد.",
+"at": 86.642,
+"secs": 2.524
+}
+]
+}

@@ -1,0 +1,352 @@
+{
+"film": "real-doubt",
+"fps": 24,
+"frames": 2301,
+"fade": 10,
+"shots": [
+{
+"line": "There is a thought",
+"set": "search",
+"scene": "ways",
+"shot": 2260,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 189
+},
+{
+"line": "It comes in",
+"set": "mat",
+"scene": "life",
+"shot": 6,
+"at": 7.656521739130435,
+"pos": 230,
+"first": 179,
+"frames": 201
+},
+{
+"line": "Some of his own",
+"set": "doors",
+"scene": "ways",
+"shot": 312,
+"at": 15.63304347826087,
+"pos": 230,
+"first": 370,
+"frames": 154
+},
+{
+"line": "They said: we find",
+"set": "sandals",
+"scene": "house",
+"shot": 11,
+"at": 21.635217391304348,
+"pos": 230,
+"first": 514,
+"frames": 163
+},
+{
+"line": "He asked: you",
+"set": "flame",
+"scene": "house",
+"shot": 15,
+"at": 27.987391304347824,
+"pos": 230,
+"first": 667,
+"frames": 107
+},
+{
+"line": "And he said:",
+"set": "lamp",
+"scene": "r_rooms",
+"shot": 3,
+"at": 32.05086956521739,
+"pos": 230,
+"first": 764,
+"frames": 99
+},
+{
+"line": "Faith? How?",
+"set": "moth",
+"scene": "ways",
+"shot": 2261,
+"at": 35.764347826086954,
+"pos": 230,
+"first": 853,
+"frames": 142
+},
+{
+"line": "The faith is",
+"set": "flame2",
+"scene": "house",
+"shot": 15,
+"at": 41.24695652173913,
+"pos": 230,
+"first": 985,
+"frames": 151
+},
+{
+"line": "You don't have",
+"set": "gone",
+"scene": "ways",
+"shot": 2262,
+"at": 47.13434782608696,
+"pos": 200,
+"first": 1126,
+"frames": 181
+},
+{
+"line": "But a real",
+"set": "pen",
+"scene": "d_things",
+"shot": 6,
+"at": 54.24130434782609,
+"pos": 230,
+"first": 1297,
+"frames": 91
+},
+{
+"line": "Abraham asked:",
+"set": "feathers",
+"scene": "ways",
+"shot": 2263,
+"at": 57.63478260869565,
+"pos": 230,
+"first": 1378,
+"frames": 255
+},
+{
+"line": "And God showed",
+"set": "hills",
+"scene": "r_land",
+"shot": 9,
+"at": 67.81521739130434,
+"pos": 230,
+"first": 1623,
+"frames": 67
+},
+{
+"line": "So write yours",
+"set": "pocket",
+"scene": "ways",
+"shot": 2264,
+"at": 70.22434782608694,
+"pos": 230,
+"first": 1680,
+"frames": 61
+},
+{
+"line": "Take it to",
+"set": "book",
+"scene": "omens2",
+"shot": 28,
+"at": 72.31347826086954,
+"pos": 230,
+"first": 1731,
+"frames": 201
+},
+{
+"line": "And if one",
+"set": "card",
+"scene": "ways",
+"shot": 2265,
+"at": 80.28999999999998,
+"pos": 230,
+"first": 1922,
+"frames": 215
+},
+{
+"line": "It is not your",
+"set": "dawn",
+"scene": "life",
+"shot": 7,
+"at": 88.81608695652172,
+"pos": 230,
+"first": 2127,
+"frames": 174
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "There is a thought you would never say out loud.",
+"sub": "هناك فكرة لا تجرؤ أن تنطق بها.",
+"at": 0.0,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "About God. About all of it.",
+"sub": "عن الله. عن كل شيء.",
+"at": 4.698,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "It comes in the middle of a prayer.",
+"sub": "تأتيك في وسط الصلاة.",
+"at": 7.657,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And you think: I am losing my faith.",
+"sub": "فتقول: إني أفقد إيماني.",
+"at": 11.485,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Some of his own friends came to the Prophet, peace be upon him.",
+"sub": "جاء ناس من أصحاب النبي ﷺ إليه.",
+"at": 15.633,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "They said: we find things inside us",
+"sub": "فقالوا: إنا نجد في أنفسنا",
+"at": 21.635,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "that are too terrible to say.",
+"sub": "ما يتعاظم أحدنا أن يتكلّم به.",
+"at": 25.029,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He asked: you really found that?",
+"sub": "قال: وقد وجدتموه؟",
+"at": 27.987,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Yes.",
+"sub": "قالوا: نعم.",
+"at": 30.946,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "And he said: that is clear faith.",
+"sub": "قال: ذاك صريح الإيمان.",
+"at": 32.051,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Faith? How?",
+"sub": "إيمان؟ كيف؟",
+"at": 35.764,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "The thought is not the faith, the scholars explain.",
+"sub": "يشرح العلماء: ليست الفكرة هي الإيمان،",
+"at": 36.984,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The faith is the part of you that is shocked by it.",
+"sub": "بل الإيمان هو ما يجعلك تفزع منها.",
+"at": 41.247,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "You don't have to fight it. Ask God to protect you,",
+"sub": "لا حاجة إلى أن تصارعها. استعذ بالله،",
+"at": 47.134,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "and carry on.",
+"sub": "وامضِ.",
+"at": 52.267,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "But a real question is something else.",
+"sub": "أما السؤال الحقيقي فشيء آخر.",
+"at": 54.241,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Abraham asked: my Lord, show me",
+"sub": "سأل إبراهيم عليه السلام ربّه: ربّ أرني",
+"at": 57.635,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "how You give life to the dead.",
+"sub": "كيف تحيي الموتى.",
+"at": 60.593,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He believed. He wanted his heart to rest.",
+"sub": "كان مؤمنًا، وأراد أن يطمئنّ قلبه.",
+"at": 63.987,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And God showed him.",
+"sub": "فأراه الله ما سأل.",
+"at": 67.815,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "So write yours down.",
+"sub": "فاكتب سؤالك.",
+"at": 70.224,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Take it to someone who really knows,",
+"sub": "وخذه إلى من يعلم حقًّا،",
+"at": 72.313,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "and not to strangers at three in the morning.",
+"sub": "لا إلى غرباء في الثالثة صباحًا.",
+"at": 75.707,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And if one thought never leaves you alone, tell a doctor.",
+"sub": "وإن لم تتركك فكرة أبدًا، فأخبر طبيبًا.",
+"at": 80.29,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Sometimes it is an illness, called OCD.",
+"sub": "فقد يكون ذلك مرضًا اسمه الوسواس القهري.",
+"at": 85.423,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It is not your faith that is sick. And there is help.",
+"sub": "ليس إيمانك هو المريض، والعلاج موجود.",
+"at": 88.816,
+"secs": 5.567
+}
+]
+}

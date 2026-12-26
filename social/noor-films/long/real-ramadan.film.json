@@ -1,0 +1,345 @@
+{
+"film": "real-ramadan",
+"fps": 24,
+"frames": 2293,
+"fade": 10,
+"shots": [
+{
+"line": "How are you?",
+"set": "meet",
+"scene": "ways",
+"shot": 2340,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 205
+},
+{
+"line": "He said: when",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 8.326521739130435,
+"pos": 230,
+"first": 195,
+"frames": 267
+},
+{
+"line": "Then we go",
+"set": "yard",
+"scene": "ways",
+"shot": 2341,
+"at": 19.026521739130434,
+"pos": 230,
+"first": 452,
+"frames": 201
+},
+{
+"line": "A few weeks",
+"set": "mat",
+"scene": "life",
+"shot": 6,
+"at": 27.003043478260867,
+"pos": 230,
+"first": 643,
+"frames": 112
+},
+{
+"line": "Now the mat",
+"set": "shelf",
+"scene": "ways",
+"shot": 2342,
+"at": 31.266086956521736,
+"pos": 230,
+"first": 745,
+"frames": 110
+},
+{
+"line": "The friend was",
+"set": "hill",
+"scene": "hira",
+"shot": 4,
+"at": 35.41434782608695,
+"pos": 230,
+"first": 845,
+"frames": 256
+},
+{
+"line": "So they went",
+"set": "side",
+"scene": "ways",
+"shot": 2343,
+"at": 45.6795652173913,
+"pos": 230,
+"first": 1091,
+"frames": 89
+},
+{
+"line": "The Prophet told",
+"set": "lamp",
+"scene": "r_rooms",
+"shot": 3,
+"at": 48.958260869565216,
+"pos": 230,
+"first": 1170,
+"frames": 204
+},
+{
+"line": "angels would shake",
+"set": "street",
+"scene": "r_town",
+"shot": 6,
+"at": 57.049565217391304,
+"pos": 230,
+"first": 1364,
+"frames": 102
+},
+{
+"line": "But there is",
+"set": "bread",
+"scene": "house",
+"shot": 22,
+"at": 60.877826086956524,
+"pos": 230,
+"first": 1456,
+"frames": 212
+},
+{
+"line": "So your Ramadan",
+"set": "table",
+"scene": "eid",
+"shot": 0,
+"at": 69.2891304347826,
+"pos": 230,
+"first": 1658,
+"frames": 71
+},
+{
+"line": "Now keep one",
+"set": "thread",
+"scene": "ways",
+"shot": 2344,
+"at": 71.81304347826087,
+"pos": 230,
+"first": 1719,
+"frames": 88
+},
+{
+"line": "One page on",
+"set": "bus",
+"scene": "ways",
+"shot": 2345,
+"at": 75.09173913043477,
+"pos": 230,
+"first": 1797,
+"frames": 262
+},
+{
+"line": "Nobody ever made",
+"set": "many",
+"scene": "ways",
+"shot": 320,
+"at": 85.59217391304347,
+"pos": 230,
+"first": 2049,
+"frames": 92
+},
+{
+"line": "It is made",
+"set": "wool",
+"scene": "ways",
+"shot": 321,
+"at": 88.98565217391304,
+"pos": 230,
+"first": 2131,
+"frames": 81
+},
+{
+"line": "that nobody pulled",
+"set": "carpet",
+"scene": "ways",
+"shot": 322,
+"at": 91.94434782608695,
+"pos": 230,
+"first": 2202,
+"frames": 91
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "How are you? a friend asked him.",
+"sub": "سأله صاحبه: كيف أنت؟",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He said: I'm a fake.",
+"sub": "قال عن نفسه: نافق حنظلة.",
+"at": 3.393,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "What are you saying?",
+"sub": "قال: سبحان الله! ما تقول؟",
+"at": 5.917,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "He said: when we sit with the Prophet, peace be upon him,",
+"sub": "قال: نكون عند النبي ﷺ",
+"at": 8.327,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "it is as if we can see Paradise and the Fire.",
+"sub": "حتى كأنّا نرى الجنة والنار رأي عين.",
+"at": 13.894,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Then we go home, to our wives, our children, our work.",
+"sub": "فإذا خرجنا انشغلنا بالأزواج والأولاد والأعمال،",
+"at": 19.027,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And we forget so much.",
+"sub": "فنسينا كثيرًا.",
+"at": 24.159,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "A few weeks ago, you cried in a prayer.",
+"sub": "وأنت أيضًا، قبل أسابيع، بكيتَ في صلاة.",
+"at": 27.003,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Now the mat is folded in the cupboard.",
+"sub": "والآن سجّادتك مطويّة في الخزانة.",
+"at": 31.266,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The friend was Abu Bakr, who hid in the cave with the Prophet.",
+"sub": "كان ذلك الصاحب أبا بكر، رفيق النبي ﷺ في الغار.",
+"at": 35.414,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "He said: by God, it happens to me, too.",
+"sub": "فقال: فوالله إنا لنلقى مثل هذا.",
+"at": 41.417,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "So they went to ask, together.",
+"sub": "فانطلقا معًا يسألان.",
+"at": 45.68,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The Prophet told them: if you always stayed",
+"sub": "فقال النبي ﷺ: لو تدومون",
+"at": 48.958,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "the way you are when you sit with me,",
+"sub": "على ما تكونون عندي،",
+"at": 52.787,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "angels would shake your hands in the street.",
+"sub": "لصافحتكم الملائكة في طرقكم.",
+"at": 57.05,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But there is a time for this, and a time for home.",
+"sub": "ولكن ساعة وساعة.",
+"at": 60.878,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "He said it three times.",
+"sub": "قالها ثلاث مرات.",
+"at": 66.445,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "So your Ramadan was real.",
+"sub": "فرمضانك كان حقيقيًّا.",
+"at": 69.289,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Now keep one thread of it.",
+"sub": "فاحتفظ منه الآن بخيط واحد.",
+"at": 71.813,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One page on the bus. One coin on Fridays.",
+"sub": "صفحة في الحافلة، أو درهمًا كل جمعة.",
+"at": 75.092,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Something so small",
+"sub": "شيئًا صغيرًا جدًّا",
+"at": 79.355,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "that you can do it on your worst day.",
+"sub": "تقدر عليه في أسوأ أيامك.",
+"at": 81.009,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Nobody ever made cloth in one night.",
+"sub": "فلا أحد نسج ثوبًا في ليلة واحدة.",
+"at": 85.592,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It is made of small threads",
+"sub": "إنما هو خيوط صغيرة",
+"at": 88.986,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "that nobody pulled out.",
+"sub": "لم ينقضها أحد.",
+"at": 91.944,
+"secs": 2.089
+}
+]
+}

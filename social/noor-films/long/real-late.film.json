@@ -1,0 +1,355 @@
+{
+"film": "real-late",
+"fps": 24,
+"frames": 2272,
+"fade": 10,
+"shots": [
+{
+"line": "The sun is up.",
+"set": "buzz",
+"scene": "ways",
+"shot": 2310,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 157
+},
+{
+"line": "And the first thought",
+"set": "bed",
+"scene": "ways",
+"shot": 2353,
+"at": 6.352173913043479,
+"pos": 230,
+"first": 147,
+"frames": 120
+},
+{
+"line": "One night, some",
+"set": "camp",
+"scene": "r_land",
+"shot": 19,
+"at": 10.935217391304349,
+"pos": 230,
+"first": 257,
+"frames": 113
+},
+{
+"line": "One man said:",
+"set": "saddles",
+"scene": "b_plain",
+"shot": 1,
+"at": 15.198260869565217,
+"pos": 230,
+"first": 360,
+"frames": 91
+},
+{
+"line": "He leaned his",
+"set": "sleep",
+"scene": "b_things",
+"shot": 30,
+"at": 18.59173913043478,
+"pos": 230,
+"first": 441,
+"frames": 149
+},
+{
+"line": "When they woke,",
+"set": "sunup",
+"scene": "desert",
+"shot": 8,
+"at": 24.394347826086953,
+"pos": 230,
+"first": 580,
+"frames": 92
+},
+{
+"line": "And one of those",
+"set": "road",
+"scene": "desert",
+"shot": 6,
+"at": 27.787826086956517,
+"pos": 230,
+"first": 662,
+"frames": 180
+},
+{
+"line": "He asked the man:",
+"set": "ember",
+"scene": "b_plain",
+"shot": 8,
+"at": 34.89478260869565,
+"pos": 230,
+"first": 832,
+"frames": 244
+},
+{
+"line": "The Prophet said:",
+"set": "wide",
+"scene": "r_land",
+"shot": 10,
+"at": 44.61043478260869,
+"pos": 230,
+"first": 1066,
+"frames": 204
+},
+{
+"line": "Then: get up,",
+"set": "water",
+"scene": "r_rooms",
+"shot": 5,
+"at": 52.70173913043478,
+"pos": 230,
+"first": 1260,
+"frames": 120
+},
+{
+"line": "The one who had",
+"set": "mats",
+"scene": "ways",
+"shot": 1210,
+"at": 57.28478260869565,
+"pos": 230,
+"first": 1370,
+"frames": 191
+},
+{
+"line": "There is no fault",
+"set": "morning",
+"scene": "life",
+"shot": 7,
+"at": 64.82652173913043,
+"pos": 230,
+"first": 1551,
+"frames": 112
+},
+{
+"line": "Whoever sleeps",
+"set": "basin",
+"scene": "d_today",
+"shot": 0,
+"at": 69.0895652173913,
+"pos": 230,
+"first": 1653,
+"frames": 139
+},
+{
+"line": "But if it is",
+"set": "buzz2",
+"scene": "ways",
+"shot": 2310,
+"at": 74.45739130434781,
+"pos": 230,
+"first": 1782,
+"frames": 162
+},
+{
+"line": "Put the alarm",
+"set": "shelf",
+"scene": "ways",
+"shot": 2311,
+"at": 80.8095652173913,
+"pos": 230,
+"first": 1934,
+"frames": 123
+},
+{
+"line": "And ask two",
+"set": "calls",
+"scene": "ways",
+"shot": 2312,
+"at": 85.50739130434782,
+"pos": 230,
+"first": 2047,
+"frames": 92
+},
+{
+"line": "One of them",
+"set": "camp2",
+"scene": "r_land",
+"shot": 19,
+"at": 88.90086956521739,
+"pos": 230,
+"first": 2129,
+"frames": 143
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "The sun is up. Your heart drops.",
+"sub": "طلعت الشمس، وانقبض قلبك.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You slept through the dawn prayer.",
+"sub": "لقد نمتَ عن صلاة الفجر.",
+"at": 3.393,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And the first thought is: I'm a bad Muslim.",
+"sub": "وأول ما يخطر لك: أنا مسلم سيّئ.",
+"at": 6.352,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "One night, some travellers asked to stop and rest.",
+"sub": "ذات ليلة، طلب بعض المسافرين أن ينزلوا ليستريحوا.",
+"at": 10.935,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "One man said: I will wake you.",
+"sub": "فقال أحدهم: أنا أوقظكم.",
+"at": 15.198,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He leaned his back against his camel.",
+"sub": "وأسند ظهره إلى راحلته،",
+"at": 18.592,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And his eyes closed.",
+"sub": "فغلبته عيناه، فنام.",
+"at": 21.985,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "When they woke, the sun was there.",
+"sub": "واستيقظوا وقد طلع حاجب الشمس.",
+"at": 24.394,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And one of those who had slept",
+"sub": "وكان ممّن ناموا تلك الليلة",
+"at": 27.788,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "was the Prophet, peace be upon him.",
+"sub": "النبي ﷺ نفسه.",
+"at": 31.181,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He asked the man: where is what you said?",
+"sub": "فقال للرجل: أين ما قلتَ؟",
+"at": 34.895,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He said: I have never slept like that in my life.",
+"sub": "قال: ما أُلقيتْ عليّ نومة مثلها قطّ.",
+"at": 39.158,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The Prophet said: God took your souls when He wished,",
+"sub": "قال النبي ﷺ: إن الله قبض أرواحكم حين شاء،",
+"at": 44.61,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "and gave them back when He wished.",
+"sub": "وردّها عليكم حين شاء.",
+"at": 49.308,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Then: get up, and call the people to prayer.",
+"sub": "ثم قال له: قُم فأذّن بالناس بالصلاة.",
+"at": 52.702,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The one who had overslept made the call.",
+"sub": "الذي غلبه النوم هو الذي أذّن.",
+"at": 57.285,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And they prayed, with the sun up.",
+"sub": "وصلّوا والشمس مرتفعة.",
+"at": 61.113,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "There is no fault in sleep, he taught them.",
+"sub": "وعلّمهم: ليس في النوم تفريط.",
+"at": 64.827,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Whoever sleeps through a prayer",
+"sub": "ومن نام عن صلاة",
+"at": 69.09,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "prays it when he remembers.",
+"sub": "فليصلّها إذا ذكرها.",
+"at": 71.613,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "But if it is every morning, don't fix the morning.",
+"sub": "لكن إن صار هذا كل صباح، فلا تُصلح الصباح.",
+"at": 74.457,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Fix the night.",
+"sub": "أصلح الليل.",
+"at": 79.155,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Put the alarm on the other side of the room.",
+"sub": "ضع المنبّه في الطرف الآخر من الغرفة.",
+"at": 80.81,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And ask two friends to call you.",
+"sub": "واطلب من صديقين أن يوقظاك.",
+"at": 85.507,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "One of them may be leaning on a camel.",
+"sub": "فربما كان أحدهما مستندًا إلى راحلته.",
+"at": 88.901,
+"secs": 4.263
+}
+]
+}

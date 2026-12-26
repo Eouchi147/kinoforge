@@ -1,0 +1,311 @@
+{
+"film": "real-tired",
+"fps": 24,
+"frames": 2119,
+"fade": 10,
+"shots": [
+{
+"line": "You slept. You",
+"set": "bed",
+"scene": "ways",
+"shot": 2353,
+"at": 0.0,
+"pos": 230,
+"first": 0,
+"frames": 76
+},
+{
+"line": "You drank the",
+"set": "fridge",
+"scene": "ways",
+"shot": 2360,
+"at": 2.958695652173913,
+"pos": 230,
+"first": 66,
+"frames": 181
+},
+{
+"line": "One day the",
+"set": "mosque",
+"scene": "omens",
+"shot": 1,
+"at": 10.065652173913044,
+"pos": 230,
+"first": 237,
+"frames": 143
+},
+{
+"line": "and saw a",
+"set": "rope",
+"scene": "ways",
+"shot": 2361,
+"at": 15.63304347826087,
+"pos": 230,
+"first": 370,
+"frames": 181
+},
+{
+"line": "They told him:",
+"set": "worn",
+"scene": "ways",
+"shot": 2362,
+"at": 22.74,
+"pos": 230,
+"first": 541,
+"frames": 285
+},
+{
+"line": "He said: no.",
+"set": "falls",
+"scene": "ways",
+"shot": 2363,
+"at": 34.194782608695654,
+"pos": 230,
+"first": 816,
+"frames": 141
+},
+{
+"line": "And when you",
+"set": "lies",
+"scene": "ways",
+"shot": 2364,
+"at": 39.67739130434783,
+"pos": 230,
+"first": 947,
+"frames": 99
+},
+{
+"line": "So what is",
+"set": "cable",
+"scene": "ways",
+"shot": 2365,
+"at": 43.39086956521739,
+"pos": 230,
+"first": 1036,
+"frames": 184
+},
+{
+"line": "The yes you",
+"set": "yes",
+"scene": "ways",
+"shot": 2367,
+"at": 50.61260869565217,
+"pos": 230,
+"first": 1210,
+"frames": 88
+},
+{
+"line": "Untie one of",
+"set": "off",
+"scene": "ways",
+"shot": 2366,
+"at": 53.891304347826086,
+"pos": 230,
+"first": 1288,
+"frames": 160
+},
+{
+"line": "And the tired",
+"set": "hall",
+"scene": "ways",
+"shot": 2369,
+"at": 60.12869565217391,
+"pos": 230,
+"first": 1438,
+"frames": 215
+},
+{
+"line": "The first word",
+"set": "line",
+"scene": "desert",
+"shot": 3,
+"at": 68.65478260869565,
+"pos": 230,
+"first": 1643,
+"frames": 109
+},
+{
+"line": "But if it",
+"set": "desk",
+"scene": "life",
+"shot": 78,
+"at": 72.80304347826086,
+"pos": 230,
+"first": 1742,
+"frames": 173
+},
+{
+"line": "Your body has",
+"set": "window",
+"scene": "life",
+"shot": 12,
+"at": 79.59,
+"pos": 230,
+"first": 1905,
+"frames": 214
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "You slept. You woke up tired.",
+"sub": "نمتَ، واستيقظتَ متعبًا.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "You drank the coffee. Still tired.",
+"sub": "شربتَ القهوة، وما زلتَ متعبًا.",
+"at": 2.959,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And when they ask, you say: I'm fine.",
+"sub": "ويسألونك، فتقول: أنا بخير.",
+"at": 5.917,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "One day the Prophet, peace be upon him, came into the mosque",
+"sub": "دخل النبي ﷺ المسجد يومًا،",
+"at": 10.066,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "and saw a rope, tied between two posts.",
+"sub": "فإذا حبل ممدود بين ساريتين.",
+"at": 15.633,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He asked: what is this rope?",
+"sub": "فقال: ما هذا الحبل؟",
+"at": 19.461,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "They told him: it belongs to one of the women.",
+"sub": "قالوا: هذا حبل لزينب،",
+"at": 22.74,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "When she is too tired to stand in prayer, she holds on to it.",
+"sub": "فإذا فترتْ تعلّقت.",
+"at": 27.438,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "He said: no. Untie it.",
+"sub": "فقال: لا، حُلّوه.",
+"at": 34.195,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Pray while you have the strength.",
+"sub": "ليصلِّ أحدكم نشاطه،",
+"at": 36.719,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And when you are tired, sit down.",
+"sub": "فإذا فتر فليقعد.",
+"at": 39.677,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So what is your rope?",
+"sub": "فما حبلك أنت؟",
+"at": 43.391,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The fourth coffee. The phone at two in the morning.",
+"sub": "فنجان القهوة الرابع. الهاتف في الثانية ليلًا.",
+"at": 45.915,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "The yes you say to everybody.",
+"sub": "وكلمة نعم التي تقولها للجميع.",
+"at": 50.613,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Untie one of them tonight.",
+"sub": "حُلّ واحدًا منها الليلة.",
+"at": 53.891,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Turn the light off one hour earlier.",
+"sub": "وأطفئ النور قبل موعدك بساعة.",
+"at": 56.415,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And the tired days are not lost.",
+"sub": "وأيام التعب لا تضيع.",
+"at": 60.129,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He once told us what God wipes our sins away with.",
+"sub": "فقد ذكر لنا ما يكفّر الله به خطايانا.",
+"at": 63.522,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The first word on that list is: tired.",
+"sub": "وأول كلمة في القائمة: النَّصَب، أي التعب.",
+"at": 68.655,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But if it has been weeks, and you don't know why,",
+"sub": "لكن إن طال الأمر أسابيع، ولا تعرف السبب،",
+"at": 72.803,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "see a doctor.",
+"sub": "فاذهب إلى الطبيب.",
+"at": 77.936,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Your body has a right over you, he said.",
+"sub": "فقد قال ﷺ: إن لجسدك عليك حقًّا.",
+"at": 79.59,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "It may be asking for it.",
+"sub": "ولعلّه يطلب حقّه الآن.",
+"at": 83.853,
+"secs": 2.959
+}
+]
+}
