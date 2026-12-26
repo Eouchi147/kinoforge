@@ -1,0 +1,185 @@
+{
+"film": "film-badr-piece",
+"of": "film-badr",
+"tall": true,
+"fps": 24,
+"frames": 1061,
+"fade": 24,
+"open": 0.04,
+"shots": [
+{
+"line": "And then there are",
+"set": "rope",
+"scene": "b_things",
+"shot": 19,
+"at": 0.306,
+"first": -5,
+"frames": 213
+},
+{
+"line": "One of those",
+"set": "bread",
+"scene": "b_things",
+"shot": 20,
+"at": 8.18,
+"first": 184,
+"frames": 212
+},
+{
+"line": "Bread was",
+"set": "bread",
+"scene": "b_things",
+"shot": 21,
+"at": 16.035,
+"first": 372,
+"frames": 181
+},
+{
+"line": "Some of them had",
+"set": "purse",
+"scene": "b_things",
+"shot": 22,
+"at": 22.553,
+"first": 529,
+"frames": 126
+},
+{
+"line": "So this was",
+"set": "slate",
+"scene": "objects",
+"shot": 13,
+"at": 26.808,
+"first": 631,
+"frames": 324
+},
+{
+"line": "",
+"set": "camp",
+"scene": "b_plain",
+"shot": 5,
+"at": 38.8,
+"first": 931,
+"frames": 130
+}
+],
+"words": [
+{
+"kind": "label",
+"text": "After the battle of Badr",
+"sub": "بعد غزوة بدر",
+"at": 0.25,
+"secs": 4.2
+},
+{
+"kind": "line",
+"text": "There are seventy prisoners.",
+"sub": "هناك سبعون أسيرًا.",
+"at": 0.306,
+"secs": 2.287
+},
+{
+"kind": "line",
+"text": "Everyone knows what usually happens to prisoners.",
+"sub": "والجميع يعلم ما يُفعل بالأسرى عادةً.",
+"at": 2.593,
+"secs": 2.407
+},
+{
+"kind": "line",
+"text": "He said: treat them well.",
+"sub": "لكنه قال: استوصوا بالأسارى خيرًا.",
+"at": 5.0,
+"secs": 2.48
+},
+{
+"kind": "line",
+"text": "One of those prisoners told the story later.",
+"sub": "وقد حكى أحد الأسرى قصته بعد ذلك.",
+"at": 8.18,
+"secs": 2.538
+},
+{
+"kind": "line",
+"text": "When it was time to eat, he said, they gave me the bread.",
+"sub": "قال: كانوا إذا أكلوا خصّوني بالخبز.",
+"at": 10.718,
+"secs": 3.203
+},
+{
+"kind": "line",
+"text": "And they only had dates themselves.",
+"sub": "وأكلوا هم التمر.",
+"at": 13.921,
+"secs": 2.114
+},
+{
+"kind": "line",
+"text": "Bread was the good food. I was ashamed, and I gave it back.",
+"sub": "فأستحيي فأردّه على أحدهم.",
+"at": 16.035,
+"secs": 3.642
+},
+{
+"kind": "line",
+"text": "And they put it in my hand again.",
+"sub": "فيردّه عليّ ما يمسّه.",
+"at": 19.677,
+"secs": 2.176
+},
+{
+"kind": "line",
+"text": "Some of them had no money to buy their freedom.",
+"sub": "وبعضهم لم يكن له مال يفتدي به نفسه.",
+"at": 22.553,
+"secs": 2.475
+},
+{
+"kind": "line",
+"text": "But they could read and write.",
+"sub": "لكنهم يعرفون الكتابة.",
+"at": 25.028,
+"secs": 1.78
+},
+{
+"kind": "line",
+"text": "So this was the price: teach our children to write.",
+"sub": "فكان فداؤهم أن يعلّموا أولاد الأنصار الكتابة.",
+"at": 26.808,
+"secs": 3.453
+},
+{
+"kind": "line",
+"text": "And then you are free.",
+"sub": "ثم هم أحرار.",
+"at": 30.261,
+"secs": 1.789
+},
+{
+"kind": "line",
+"text": "Think about it.",
+"sub": "فكّر في هذا.",
+"at": 32.75,
+"secs": 1.01
+},
+{
+"kind": "line",
+"text": "They came to kill those children's fathers.",
+"sub": "جاؤوا ليقتلوا آباء أولئك الصبيان.",
+"at": 33.76,
+"secs": 2.721
+},
+{
+"kind": "line",
+"text": "And they stayed to teach them the alphabet.",
+"sub": "ثم بقوا ليعلّموهم الحروف.",
+"at": 36.481,
+"secs": 2.428
+}
+],
+"windows": [
+[
+552.4,
+591.2
+]
+]
+}

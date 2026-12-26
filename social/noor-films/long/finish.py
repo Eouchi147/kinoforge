@@ -67,7 +67,7 @@ for n in range(a0, b0):
             z = cv2.resize(q, (w // 8, h // 8), interpolation=cv2.INTER_AREA).astype(np.float32); m = cv2.GaussianBlur(np.clip((z[..., 2] - z[..., 0]) / 90, 0, 1) * np.clip(z[..., 2] / 200, 0, 1), (0, 0), w / 90); k = .022 * math.sin(t * 7.3 + i) + .018 * math.sin(t * 11.9 + 2 * i) + .012 * math.sin(t * 23.1); q = q.astype(np.float32) * (1 + k * cv2.resize(m, (w, h)))[..., None]
         if S[i]['set'] == 'fall': q = np.asarray(q, np.float32); f_ = falling(t); q = q + f_ * (1 - q / 300)
         k = sm((n - S[i]['first'] + .5) / FADE) if i else 1; c = q.astype(np.float32) if c is None else c * (1 - k) + q * k
-    c = c * vig * sm(t / F.get('open', 1.5 if FADE == 24 else .3)) * (1 - sm((t - F['frames'] / FPS + (1.4 if FADE == 24 else .6)) / (1.3 if FADE == 24 else .55))) + G[n % 6]
+    c = c * vig * sm((t + 1 / FPS) / F.get('open', 1.5 if FADE == 24 else .3)) * (1 - sm((t - F['frames'] / FPS + (1.4 if FADE == 24 else .6)) / (1.3 if FADE == 24 else .55))) + G[n % 6]
     vis = list(shown(t)); c = under(c, vis)
     for p, o in vis: q, al, (y0, y1, x0, x1) = word(p); c[y0:y1, x0:x1] = c[y0:y1, x0:x1] * (1 - al * o) + q * o
     X.stdin.write(np.clip(c, 0, 255).astype(np.uint8).tobytes())

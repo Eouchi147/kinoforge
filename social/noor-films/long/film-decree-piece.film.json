@@ -1,0 +1,206 @@
+{
+"film": "film-decree-piece",
+"of": "film-decree",
+"tall": true,
+"fps": 24,
+"frames": 1433,
+"fade": 24,
+"open": 0.04,
+"shots": [
+{
+"line": "Let me tell",
+"set": "bound",
+"scene": "d_things",
+"shot": 43,
+"at": -1.728,
+"first": -54,
+"frames": 182
+},
+{
+"line": "Then an army",
+"set": "hold",
+"scene": "d_things",
+"shot": 18,
+"at": 4.85,
+"first": 104,
+"frames": 200
+},
+{
+"line": "They took his name",
+"set": "hold",
+"scene": "d_things",
+"shot": 19,
+"at": 12.163,
+"first": 280,
+"frames": 146
+},
+{
+"line": "And then, one day",
+"set": "desk",
+"scene": "d_things",
+"shot": 20,
+"at": 17.255,
+"first": 402,
+"frames": 369
+},
+{
+"line": "@verse 67:1",
+"set": "stars",
+"scene": "hira",
+"shot": 4,
+"at": 31.657,
+"first": 747,
+"frames": 351
+},
+{
+"line": "Blessed is",
+"set": "desk",
+"scene": "d_things",
+"shot": 20,
+"at": 45.257,
+"first": 1074,
+"frames": 197
+},
+{
+"line": "You can see",
+"set": "leaves",
+"scene": "d_things",
+"shot": 15,
+"at": 52.461,
+"first": 1247,
+"frames": 80
+},
+{
+"line": "",
+"set": "sky",
+"scene": "above",
+"shot": 2,
+"at": 54.3,
+"first": 1303,
+"frames": 130
+}
+],
+"words": [
+{
+"kind": "label",
+"text": "A true story",
+"sub": "قصة حقيقية",
+"at": 0.25,
+"secs": 4.2
+},
+{
+"kind": "line",
+"text": "He was a scholar in West Africa.",
+"sub": "اسمه عمر بن سعيد، وكان طالب علم في غرب أفريقيا.",
+"at": 0.099,
+"secs": 2.239
+},
+{
+"kind": "line",
+"text": "He had studied for twenty five years.",
+"sub": "درس خمسًا وعشرين سنة.",
+"at": 2.338,
+"secs": 2.512
+},
+{
+"kind": "line",
+"text": "Then an army came, and he was put in chains,",
+"sub": "ثم جاء جيش، فأُسر وقُيّد،",
+"at": 4.85,
+"secs": 2.428
+},
+{
+"kind": "line",
+"text": "and sold, and taken over the ocean, to America.",
+"sub": "وبيع، وحُمل عبر المحيط إلى أمريكا.",
+"at": 7.278,
+"secs": 4.185
+},
+{
+"kind": "line",
+"text": "They took his name. They took his books.",
+"sub": "أخذوا اسمه، وأخذوا كتبه.",
+"at": 12.163,
+"secs": 2.81
+},
+{
+"kind": "line",
+"text": "He was a slave for the rest of his life.",
+"sub": "وبقي عبدًا بقية عمره.",
+"at": 14.973,
+"secs": 2.282
+},
+{
+"kind": "line",
+"text": "And then, one day, after more than twenty years,",
+"sub": "وذات يوم، بعد أكثر من عشرين سنة،",
+"at": 17.255,
+"secs": 3.558
+},
+{
+"kind": "line",
+"text": "someone asked him to write the story of his life.",
+"sub": "طُلب منه أن يكتب قصة حياته.",
+"at": 20.813,
+"secs": 3.202
+},
+{
+"kind": "line",
+"text": "He took the pen.",
+"sub": "فأخذ القلم.",
+"at": 24.715,
+"secs": 1.282
+},
+{
+"kind": "line",
+"text": "And he did not begin with his name.",
+"sub": "ولم يبدأ باسمه.",
+"at": 25.997,
+"secs": 2.031
+},
+{
+"kind": "line",
+"text": "He began with this. From memory.",
+"sub": "بل بدأ بهذا، من حفظه.",
+"at": 28.028,
+"secs": 2.929
+},
+{
+"kind": "verse",
+"text": "@verse 67:1",
+"sub": "67:1",
+"at": 31.657,
+"secs": 12.9,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "Blessed is the One in whose hand is the kingdom.",
+"sub": "تبارك الذي بيده الملك.",
+"at": 45.257,
+"secs": 3.145
+},
+{
+"kind": "line",
+"text": "Written by a man that other people thought they owned.",
+"sub": "كتبها رجل ظنّ الناس أنهم يملكونه.",
+"at": 48.402,
+"secs": 3.359
+},
+{
+"kind": "line",
+"text": "You can see those pages today.",
+"sub": "ويمكنك أن ترى تلك الصفحات اليوم.",
+"at": 52.461,
+"secs": 2.078
+}
+],
+"windows": [
+[
+468.9,
+523.2
+]
+]
+}

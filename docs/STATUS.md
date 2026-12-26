@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- One tall minute of each long Ramadan film is being filmed.
 - Trailer: the tall version for phones is being filmed.
 - Four shorts (Last Days 3 and 4, the evil eye, the phone) get nine shots filmed again with the right oil lamp.
 - Noor: captions drafted for Tonight's Juz and 22 Names

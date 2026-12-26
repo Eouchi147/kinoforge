@@ -1,0 +1,210 @@
+{
+"film": "film-road-piece",
+"of": "film-road",
+"tall": true,
+"fps": 24,
+"frames": 1299,
+"fade": 24,
+"open": 0.04,
+"shots": [
+{
+"line": "It is noon",
+"set": "slab",
+"scene": "r_town",
+"shot": 0,
+"at": -3.4,
+"first": -82,
+"frames": 237
+},
+{
+"line": "A man is lying",
+"set": "slab",
+"scene": "r_town",
+"shot": 1,
+"at": 5.975,
+"first": 131,
+"frames": 278
+},
+{
+"line": "All he has to do",
+"set": "slab",
+"scene": "r_town",
+"shot": 2,
+"at": 16.57,
+"first": 385,
+"frames": 179
+},
+{
+"line": "He does say one",
+"set": "black",
+"scene": null,
+"shot": null,
+"at": 23.02,
+"first": 540,
+"frames": 245
+},
+{
+"line": "And do you remember",
+"set": "slab",
+"scene": "r_town",
+"shot": 4,
+"at": 32.206,
+"first": 761,
+"frames": 222
+},
+{
+"line": "The same chest",
+"set": "mosque",
+"scene": "r_palms",
+"shot": 15,
+"at": 40.435,
+"first": 959,
+"frames": 340
+}
+],
+"words": [
+{
+"kind": "label",
+"text": "Makkah, the first years of Islam",
+"sub": "مكة، أول الإسلام",
+"at": 0.25,
+"secs": 4.2
+},
+{
+"kind": "line",
+"text": "It is noon in Makkah.",
+"sub": "الظهيرة في مكة.",
+"at": 0.1,
+"secs": 1.973
+},
+{
+"kind": "line",
+"text": "The sand is so hot that nobody walks on it.",
+"sub": "والرمل شديد الحرّ لا يمشي عليه أحد.",
+"at": 2.073,
+"secs": 3.202
+},
+{
+"kind": "line",
+"text": "A man is lying on that sand, on his bare back.",
+"sub": "رجل ملقى على ذلك الرمل، بظهره العاري.",
+"at": 5.975,
+"secs": 3.585
+},
+{
+"kind": "line",
+"text": "They have put a heavy stone on his chest.",
+"sub": "وقد وضعوا على صدره صخرة ثقيلة.",
+"at": 9.56,
+"secs": 2.365
+},
+{
+"kind": "line",
+"text": "He is a slave, from Africa. Remember this man.",
+"sub": "عبد أصله من الحبشة، اسمه بلال.",
+"at": 11.925,
+"secs": 3.945
+},
+{
+"kind": "line",
+"text": "All he has to do is say the names of their idols.",
+"sub": "كل ما يريدونه أن يذكر أسماء أصنامهم.",
+"at": 16.57,
+"secs": 2.999
+},
+{
+"kind": "line",
+"text": "One word, and he can stand up.",
+"sub": "كلمة واحدة، ثم يقوم.",
+"at": 19.569,
+"secs": 2.751
+},
+{
+"kind": "line",
+"text": "He does say one word.",
+"sub": "وقد قال كلمة واحدة.",
+"at": 23.02,
+"secs": 1.889
+},
+{
+"kind": "line",
+"text": "One.",
+"sub": "أحد.",
+"at": 24.909,
+"secs": 0.921
+},
+{
+"kind": "line",
+"text": "God is One.",
+"sub": "أحد.",
+"at": 25.83,
+"secs": 1.235
+},
+{
+"kind": "line",
+"text": "And again, with no air left in his chest: One.",
+"sub": "وكرّرها وأنفاسه تنقطع: أحد.",
+"at": 27.065,
+"secs": 4.426
+},
+{
+"kind": "line",
+"text": "And do you remember the man under the stone?",
+"sub": "وهل تذكر الرجل الذي كان تحت الصخرة؟",
+"at": 32.206,
+"secs": 2.203
+},
+{
+"kind": "line",
+"text": "He was free now.",
+"sub": "لقد أصبح بلال حرًّا.",
+"at": 34.409,
+"secs": 1.026
+},
+{
+"kind": "line",
+"text": "And when they needed a voice to call people to prayer,",
+"sub": "وحين احتاجوا إلى صوت ينادي للصلاة،",
+"at": 35.435,
+"secs": 2.721
+},
+{
+"kind": "line",
+"text": "they chose his.",
+"sub": "اختاروا صوته.",
+"at": 38.156,
+"secs": 1.579
+},
+{
+"kind": "line",
+"text": "The same chest. The same word.",
+"sub": "الصدر نفسه، والكلمة نفسها.",
+"at": 40.435,
+"secs": 2.538
+},
+{
+"kind": "line",
+"text": "But now he was standing up, high, in the morning light,",
+"sub": "لكنه الآن واقف، مرتفع، في نور الصباح،",
+"at": 42.973,
+"secs": 3.433
+},
+{
+"kind": "line",
+"text": "and a whole city was listening.",
+"sub": "ومدينة كاملة تصغي إليه.",
+"at": 46.406,
+"secs": 2.5
+}
+],
+"windows": [
+[
+3.4,
+35.1
+],
+[
+974.29,
+991.3
+]
+]
+}
