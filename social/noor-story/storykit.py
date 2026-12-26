@@ -232,6 +232,7 @@ def _small(t): g = cv2.resize(frame(t), None, fx=f.z, fy=f.z, interpolation=cv2.
 def finish():
     F.frame = frame; a = sys.argv[1:]; _times(); f.z = .5
     if a[0] == 'mix': k = f.talk; print(' '.join([f'story-{f.name}-f{i:02d}__{k.v} {round(x * 1000)}' for i, x in k.st.items()] + [f"verse:{v['part']}:{v['a']}:{v['b']} {round(k.quiet[b][0] * 1000)}" for b, v in f.verse.items()])); return
+    if a[0] == 'clean': f.T['say'] = []; cv2.imwrite(a[1], frame(float(a[2]))[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 94]); return  # one picture without the narrator's words, for the cover
     if a[0] in ('sheet', 'still'):
         from multiprocessing import Pool; cv2.setNumThreads(1); ts = [float(x) for x in a[2:]]
         if a[0] == 'sheet':  # two moments of every picture, the verse, the end

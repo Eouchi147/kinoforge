@@ -120,6 +120,7 @@ class Film:
         q = [s.at(t + d / FPS) for d in (np.linspace(0, .75, 9) if s.m.BACK < t < s.m.BACK + s.m.HOME else (0,))]; return np.clip(sum(q) / len(q), 0, 255).astype(np.uint8)
 if __name__ == '__main__':
     sys.modules['manual'] = sys.modules['__main__']  # the films import this very press; a second copy would not see their colours (wet skin came out black)
+    if sys.argv[2] == 'cover': import os, json; os.environ['COVER'] = json.load(open(H.parent / f'noor-films/scripts/how-{Path(sys.argv[1]).stem}.json'))['cover']; sys.argv[2] = 'one'
     m = load(sys.argv[1]); F = Film(m)
     if sys.argv[2] == 'still':
         im = [cv2.resize(F.frame(float(t)), (432, 768), interpolation=cv2.INTER_AREA) for t in sys.argv[4:]]; n = 5; im += [np.zeros_like(im[0])] * (-len(im) % n); Image.fromarray(np.vstack([np.hstack(im[i:i + n]) for i in range(0, len(im), n)])).save(sys.argv[3], quality=90)

@@ -27,6 +27,7 @@ def other(w, h, col, weave):
     return np.clip(hexa(col) * s[..., None], 0, 255).astype(np.uint8)
 
 M = 700  # table to see around the cloth
+COVER = ''
 class Work:
     def __init__(s, w, h, col='#e6dac0', weave='linen', table='wood_table_worn', tint=(.62, .50, .40), pencil='#546c9e', fringe=None, pen=.34): s.w, s.h, s.col, s.items, s.marks, s.weave, s.table, s.tint, s.pencil, s.fringe = w, h, col, [], [], weave, table, tint, pencil, fringe; s.C = None; s.soft = False; s.todo, s.live, s.saved, s.bare = [], [], None, None; s.pen, s.lamps, s.dim = pen, [], lambda t: 1.
     # ---- what can be sewn: every function gives stitches (x0 y0 x1 y1 width r g b lift) in the order of the hand
@@ -248,7 +249,9 @@ class Work:
             else: s.leaf(*p, a, k, leafc[i % len(leafc)], t, t + .35, blend=leafc[(i + 1) % len(leafc)])
     def words(s, T, i, xy, size, col, t0=None, t1=None, col2=None, wide=880, ar=True, k=.84, gap=.42, anchor='m', w=4.6):
         """the narrator's line (or lines) number i, sewn while it is said, English with the Arabic below; returns where it ends. The words come from the script, so a correction there is sewn too"""
-        I = [i] if isinstance(i, int) else list(i); en, a = ' '.join(T.L[j][2] for j in I), ' '.join(T.L[j][3] for j in I); t0 = T.L[I[0]][0] if t0 is None else t0; t1 = T.L[I[-1]][1] - .1 if t1 is None else t1; T.sewn |= {T.map[j] for j in I}; E, z = fit(en, size, wide); s.text('|'.join(E), xy, z, col, t0, t0 + (t1 - t0) * (.72 if ar else 1), anchor=anchor, w=w); y = xy[1] + z * 1.12 * (len(E) - 1)
+        I = [i] if isinstance(i, int) else list(i); en, a = ' '.join(T.L[j][2] for j in I), ' '.join(T.L[j][3] for j in I); t0 = T.L[I[0]][0] if t0 is None else t0; t1 = T.L[I[-1]][1] - .1 if t1 is None else t1; T.sewn |= {T.map[j] for j in I}
+        if COVER and I[0] == int(sys.argv[6] if len(sys.argv) > 6 else 0): en, size, ar, t1 = COVER, int(size * float(sys.argv[5] if len(sys.argv) > 5 else 1.75)), False, min(t1, max(t0, 0) + 1.2)  # the cover: its few words, large, in the place of the first line
+        E, z = fit(en, size, wide); s.text('|'.join(E), xy, z, col, t0, t0 + (t1 - t0) * (.72 if ar else 1), anchor=anchor, w=w); y = xy[1] + z * 1.12 * (len(E) - 1)
         if ar: A, za = fit(a.strip('.،,'), int(size * k), wide, True); y += z * gap + za * 1.05; s.text('|'.join(A), (xy[0], y), za, col2 or col, t0 + (t1 - t0) * .30, t1, ar=True, anchor=anchor); y += za * 1.45 * (len(A) - 1)
         return y
 
@@ -339,6 +342,7 @@ def ending(img, t, t0, dark=False):
     f = lettering(48, weight=560); l = Image.new('L', (W, 96)); ImageDraw.Draw(l).text((W / 2, 48), 'noorcodex.com', font=f, fill=255, anchor='mm'); m = np.array(l, f32)[..., None] / 255 * e; q = np.s_[1072:1168]; img[q] = img[q] * (1 - m) + ink * m; return img
 _sub = {}
 def subtitle(img, t, T, ink='#2b2430', y=1408, t1=1e9):
+    if COVER: return img
     """the lines that are not sewn, printed small and quiet low on the picture, English and Arabic; the cloth goes calm behind them"""
     for i, (a, b, en, ar, _) in enumerate(T.R):
         b = min(b + .10, t1, T.R[i + 1][0] - .07 if i + 1 < len(T.R) else 1e9)
@@ -353,12 +357,15 @@ def subtitle(img, t, T, ink='#2b2430', y=1408, t1=1e9):
     return img
 LOGO = np.array(Image.open(H / 'logo.png').convert('RGBA').resize((430, 202), Image.LANCZOS)).astype(f32)
 if __name__ == '__main__':
+    # thread.py films/<film>.py cover out.jpg [second] [size, 1.75] [which line it stands in for, 0]: the first picture with the words of the cover sewn into it
+    if sys.argv[2] == 'cover': import json; COVER = json.load(open(H.parent / f'noor-films/scripts/thread-{pathlib.Path(sys.argv[1]).stem}.json'))['cover']
     sp = importlib.util.spec_from_file_location('film', sys.argv[1]); sys.modules['thread'] = sys.modules['__main__']; F = importlib.util.module_from_spec(sp); sp.loader.exec_module(F); N = round(F.TOTAL * FPS); (print('frames', N), sys.exit()) if sys.argv[2] == 'frames' else None; wk = F.work.begin(); cam = camera(F.CAM)
     def final(t): wk.upto(t); wk.alive(t); img = look(wk, cam, t); wk.rest(); img = F.over(img, t) if hasattr(F, 'over') else img; return (img + rng.normal(0, 1.3, (Hh, W, 1))).clip(0, 255).astype(np.uint8)
     if sys.argv[2] == 'sheet':  # twelve small frames over the whole film, 270 wide, and the second of each
         import os; T_ = [float(x) for x in sys.argv[4:]] or [.6 + i * (F.TOTAL - .7) / 11 for i in range(12)]; fr = []
         for q in sorted(T_): f = cv2.resize(final(q), (270, 480), interpolation=cv2.INTER_AREA); cv2.putText(f, f'{q:.1f}', (6, 474), 0, .42, (255, 0, 160), 1, cv2.LINE_AA); fr.append(f)
         fr += [np.zeros_like(fr[0])] * (-len(fr) % 6); Image.fromarray(np.vstack([np.hstack(fr[i:i + 6]) for i in range(0, len(fr), 6)])).save(sys.argv[3], quality=90)
+    elif sys.argv[2] == 'cover': Image.fromarray(final(float(sys.argv[4]) if len(sys.argv) > 4 else 1.6)).save(sys.argv[3], quality=92)
     elif sys.argv[2] == 'whole': wk.upto(1e9); Image.fromarray(cv2.resize(wk.C, None, fx=.4, fy=.4, interpolation=cv2.INTER_AREA)).save(sys.argv[3], quality=92)
     elif sys.argv[2] == 'still': fr = [cv2.resize(final(float(s)), None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA) for s in sorted(sys.argv[4:], key=float)]; n = min(4, len(fr)); fr += [np.zeros_like(fr[0])] * (-len(fr) % n); Image.fromarray(np.vstack([np.hstack(fr[i:i + n]) for i in range(0, len(fr), n)])).save(sys.argv[3], quality=92)
     else:

@@ -1,6 +1,6 @@
 """kit.py: what the later films of Show Me How share: the lines and their times, the words on the page, the ways a page turns, water, bare arms.
 Every film picks its own ink, page and turn. The words always come from the script file, found by their order."""
-import glob, json, re, sys
+import os, glob, json, re, sys
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 from manual import *
@@ -68,6 +68,13 @@ class Script:
         """the sentence that is being said, big, and its Arabic under it, never lower than bottom; each one prints over the last. src: a word of the source line to name"""
         now = [i for i in s.now if s.L[i].kind != 'verse']
         if not now: return y
+        if os.environ.get('COVER'):  # the cover: its few words, large, in the place of the line (manual.py films/<film>.py cover out.jpg <second>)
+            import itertools
+            w = os.environ['COVER'].split(); g = lambda l: font('Overpass.ttf', 200, 800).getlength(l) / 200; best = (0, [])
+            for n_ in range(1, min(4, len(w) + 1)):
+                for c in itertools.combinations(range(1, len(w)), n_ - 1): R = [' '.join(w[a:b]) for a, b in zip((0, *c), (*c, len(w)))]; z = min(188, (x[1] + 60 - x[0]) / max(map(g, R)), (bottom - y + 30) / n_ / 1.02); best = max(best, (z * (1 + .06 * sum(r[-1] in '.?,' for r in R[:-1])) - 4 * n_ - 9 * (max(map(g, R)) / min(map(g, R)) - 1), int(z), R), key=lambda q: q[0])
+            z, T = best[1:]
+            p.text('|'.join(T), (x[0], y - 30), z, INK if ink is None else ink, lead=1.02); return bottom
         k = max([i for i in now if s.u(i) - .12 <= t], default=now[0]); f = soft(t, s.u(k) - .12, s.u(k) - .12 + turn) if k != now[0] else 1.; out = y; x0, x1 = x; ink = INK if ink is None else ink; second = SAGE if col is None else col
         if src and s.of(src): p.text(s.of(src), (x0, y - 78), 34, second, 700)
         if n: p.disc((x0 + 58, y + 42), 62, disc if disc is not None else GOLD, str(n), INK if disc is None else PAPER, 84); x0 += 152
