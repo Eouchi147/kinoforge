@@ -1,9 +1,9 @@
-"""Makkah at night, about the year 600: the town from above with its oil lamps, and the market street when the stalls are closed. Moonlight and lamps only.
+"""Makkah at night, about the year 600: the town from above with its oil lamps (the closed market street is alive_lane). Moonlight and lamps only.
 Everybody in it is nameless and seen from behind."""
 import math, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'alive_market'))
 import numpy as np
-SHOTS = [dict(name='town', dur=1.375), dict(name='lane', dur=1.75)]
+SHOTS = [dict(name='town', dur=1.375)]
 SETTINGS = {'samples': 32, 'look': 'AgX - Medium High Contrast', 'exposure': 1.0, 'max_bounces': 4, 'denoising_prefilter': 'FAST'}
 MOON = dict(sun=(.55, .62), high=.62, power=.75, warm=(.46, .62, 1.), sky=(.006, .012, .034), skyp=1.)
 def night(bpy, w):

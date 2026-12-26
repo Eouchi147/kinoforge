@@ -1,1 +1,1 @@
-{"scenes": {"line_believer": {"w": 1080, "h": 1920, "secs": 20.35, "shards": 14, "at_once": 14}}}
+{"scenes": {"alive_mouth": {"w": 1440, "h": 810, "secs": 4.1, "shards": 20, "at_once": 20}, "alive_army": {"w": 1440, "h": 810, "secs": 2.5, "shards": 15, "at_once": 20}, "alive_street": {"w": 1440, "h": 810, "secs": 3.5, "shards": 20, "at_once": 20}, "alive_court": {"w": 1440, "h": 810, "secs": 2.7, "shards": 16, "at_once": 20}}}

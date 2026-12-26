@@ -2,7 +2,7 @@
 import os, sys, math
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, '..', 'line')); from things import *
-W = when.film(H, 'line-orphan', lead=.9, wait={2: .3, 3: 1.}, logo=1300, src=1); DURATION = W.dur
+W = when.film(H, 'line-orphan', lead=.9, wait={2: .3, 3: 1.}, top=True, up=190, logo=1300, src=1); DURATION = W.dur
 SETTINGS = {'samples': 60, 'max_bounces': 6, 'look': 'AgX - Medium High Contrast', 'exposure': .6}
 G = np.random.default_rng(44); OPEN = W.word(1, 'takes') - .2; OPENED = OPEN + 3.4; GX = .055
 NR = 420; RX = np.stack([G.uniform(-1.3, 1.3, NR), G.uniform(-1.9, -.12, NR), G.uniform(0, 1, NR)], -1); VR = 5.2; HR_ = 2.6  # rain: every streak falls again and again, elsewhere each time
