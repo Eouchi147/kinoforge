@@ -4,7 +4,7 @@ import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, '..', 'line')); from things_d import *
 W = when.film(H, 'line-neighbour', lead=.7, wait={0: .5, 1: .2, 3: .5}, logo=1300, src=1); DURATION = W.dur
 SETTINGS = {'samples': 56, 'max_bounces': 6, 'look': 'AgX - Medium High Contrast', 'exposure': .55}
-NIGHT = [W.a(0) + 2.7, W.a(1) + 2.0, W.a(2) - .15]; HZ, SP, X0 = .465, .112, -.232; HX = [X0 + SP * i for i in range(5)]  # the hooks
+NIGHT = [W.a(0) + 1.7, W.a(1) + .05, W.a(2) - .15]; HZ, SP, X0 = .465, .112, -.232; HX = [X0 + SP * i for i in range(5)]  # the hooks
 SIZE = [(.044, .084), (.041, .078), (.036, .066), (.031, .056), (.042, .076)]
 def hang(e, i, sw=0., side=1):
     """the mug hangs with its handle over hook i, its mouth to the side; sw: swing"""

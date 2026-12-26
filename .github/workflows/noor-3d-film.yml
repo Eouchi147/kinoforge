@@ -23,6 +23,18 @@ jobs:
     strategy: { fail-fast: false, max-parallel: '${{ fromJSON(needs.plan.outputs.p) }}', matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |  # not what no 3D scene reads: finished films, footage, voices as sound
+            /*
+            !/films/
+            !/studio-web/
+            !/ads/
+            !/social/noor-3d/done/
+            !/social/noor-films/done/
+            !/social/busier-stories/
+            !/social/noor-footage/
+            !/social/noor-voices/takes/*.mp3
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
       - run: bash social/noor-films/setup.sh numpy scipy pillow opencv-python-headless bpy==5.2.2 && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
