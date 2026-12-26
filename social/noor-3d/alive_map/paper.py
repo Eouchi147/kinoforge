@@ -17,4 +17,4 @@ m = cv2.GaussianBlur(land.astype(np.float32), (0, 0), .9)[..., None]; out = S * 
 for a, vert in ((.335, 1), (.655, 1), (.42, 0), (.74, 0)):  # where the map was folded
     x = (np.arange(w) - a * w if vert else np.arange(h) - a * h); q = np.exp(-(x / 2.2) ** 2) * .10 + np.exp(-(x / 26) ** 2) * .05; out *= 1 - (q[None, :, None] if vert else q[:, None, None])
 cv2.imwrite('map.jpg', np.clip(out, 0, 255).astype(np.uint8)[..., ::-1], [1, 88]); f = np.where(land, L, 0); f = f - cv2.GaussianBlur(f, (0, 0), 14); cv2.imwrite('fine.jpg', np.clip(128 + f / 5 + 2 * n2, 0, 255).astype(np.uint8), [1, 88])
-Z = cv2.resize(np.where(land, np.clip(L, 0, 4000), 0), (1440, 1224), interpolation=cv2.INTER_AREA); np.savez_compressed('land.npz', z=Z.astype(np.int16)); print(Z.max(), sea.mean())
+Z = cv2.resize(np.where(land, np.clip(L, 0, 4000), 0), (w * 9 // 32, h * 9 // 32), interpolation=cv2.INTER_AREA); np.savez_compressed('land.npz', z=Z.astype(np.int16)); print(Z.max(), sea.mean())
