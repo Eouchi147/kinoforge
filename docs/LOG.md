@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films: people of today for the living scenes (alive/today.py: eight figures from Rocketbox, MIT, walking and in prayer, standing and bowing) and the set alive_court, a mosque courtyard in Ramadan, 298 people bow together, imam alone in front, men in rows, women in their own rows behind. Stills only. Cost 0.
 - Noor long films: new set alive_wells, the wells of Badr (seventy resting camels, palms in the wind, full basin, dripping bucket, cooking fires; the empty shelter of palm branches at dusk); nobody shown. Stills only, waits for Sam's yes. Cost 0.
 - Noor long films: the men of the living scenes wear a real head cloth at the back of the head (elder) and the kerchief is closed under its cord (alive/bake.py nape, seam); market still looks right. Cost 0.
 - Noor shorts: One Line 'How strange is the believer' drawn again with a plain wooden egg (the old toy had a head and stood beside the Prophet's name); You opened it to check the time gets one line of words away from the lamp. Cost 0.

@@ -12,8 +12,9 @@ def fbx(p, anim):
 def person(root, who, anim):
     fresh(); arm, me = fbx(f'{root}/Assets/{AV[who]}/Export/{os.path.basename(AV[who])}.fbx', False)
     src, _ = fbx(f'{root}/Assets/Animations/{anim}.fbx', True)
+    pre = next(b.name for b in src.pose.bones if b.name.endswith('Pelvis'))[:-6]
     for b in arm.pose.bones:
-        n = b.name
+        n = pre + b.name.split(' ', 1)[-1]  # a child's bones are called Bip02
         if n not in src.pose.bones: continue
         c = b.constraints.new('COPY_ROTATION'); c.target = src; c.subtarget = n
         if n.endswith('Pelvis'): c = b.constraints.new('COPY_LOCATION'); c.target = src; c.subtarget = n

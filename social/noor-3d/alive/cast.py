@@ -65,7 +65,13 @@ def material(n):
     if n in _m and _m[n].name in bpy.data.materials: return _m[n]
     x = Net(n)
     def nm(f, k=1.): q = x.n('NormalMap'); q.inputs[0].default_value = k; x.l(x.tex(TEX + f, True).outputs[0], q.inputs[1]); return q.outputs[0]
-    if n in ('m250_body', 'm204_body', 'f201_body'):
+    if n[:4] == 'now-':
+        c = x.tex(TEX + n + '.jpg').outputs[0]
+        if 'head' not in n: c = x.mul(c, x.own('coat').outputs['Color'])
+        if 'body' in n:  # in the mosque nobody wears shoes: 'socks' colours the feet
+            z = x.n('SeparateXYZ'); x.l(x.rest(), z.inputs[0]); k = x.n('MapRange'); k.inputs['From Min'].default_value = .125; k.inputs['From Max'].default_value = .115; x.l(z.outputs['Z'], k.inputs[0]); o = x.own('socks'); q = x.n('Math', operation='MULTIPLY'); x.l(k.outputs[0], q.inputs[0]); x.l(o.outputs['Alpha'], q.inputs[1]); c = x.mul(c, o.outputs['Color'], q.outputs[0], 'MIX')
+        x.l(c, x.p.inputs['Base Color']); x.l(nm(n + '-n.jpg', 1.1), x.p.inputs['Normal'])
+    elif n in ('m250_body', 'm204_body', 'f201_body'):
         f = {'m250_body': 'man', 'm204_body': 'elder', 'f201_body': 'woman'}[n]; t = x.tex(TEX + f + '.jpg').outputs[0]; k = x.tex(TEX + f + '-mask.jpg', True).outputs[0]; c = x.dusty(x.mul(x.mul(t, (.62, .5, .42)), fabric(x, 'robe', t), k, 'MIX')); x.l(c, x.p.inputs['Base Color']); x.l(weave(x, nm(f + '-n.jpg', 1.2)), x.p.inputs['Normal'])
     elif n == 'm250_keffiyeh': x.l(fabric(x, 'head', x.tex(TEX + 'kerchief.jpg').outputs[0], False), x.p.inputs['Base Color']); x.l(weave(x, nm('kerchief-n.jpg', 1.2)), x.p.inputs['Normal'])
     elif n in ('m250_head', 'm204_head', 'f201_head'): x.l(x.mul(x.tex(TEX + {'m250_head': 'face-man', 'm204_head': 'face-elder', 'f201_head': 'face-woman'}[n] + '.jpg').outputs[0], (.62, .5, .42)), x.p.inputs['Base Color']); x.p.inputs['Roughness'].default_value = .55
@@ -118,7 +124,7 @@ class Cast:
         """go: walks straight on in the direction faced; path: t -> (x, y, degrees) instead; ground: (x, y) -> height"""
         q = s.body(who, move, parts, cloak, int(phase)); o = bpy.data.objects.new(who, q['me']); s.col.objects.link(o)
         if smooth: m = o.modifiers.new('s', 'SUBSURF'); m.levels = 0; m.render_levels = smooth; m.use_limit_surface = False; m.quality = 1
-        base = dict(robe=DYES['linen'], robes=0., head=DYES['cream'], band=DYES['brown'], mantle=DYES['wool'], mantles=0., fur=(1, 1, 1))
+        base = dict(robe=DYES['linen'], robes=0., head=DYES['cream'], band=DYES['brown'], mantle=DYES['wool'], mantles=0., fur=(1, 1, 1), coat=(1, 1, 1))
         for k, v in {**base, **own}.items(): o[k] = [float(c) for c in (DYES[v] if isinstance(v, str) else v)] if not isinstance(v, (int, float)) else float(v)
         o.scale = (size,) * 3; a = dict(o=o, q=q, at=np.array(at, float), face=math.radians(face), v=float(q['info'][0] / q['info'][1]) * size * speed if go else 0., path=path, ground=ground, size=size); s.actors.append(a); return a
     def where(s, a, t):
