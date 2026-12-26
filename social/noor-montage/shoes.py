@@ -32,7 +32,7 @@ for j in range(3):
     for i in range(4): P(big(mat(), .98), 165 + 250 * i, 760 + 300 * j, f'carpet+{.05 * (i + 4 * j):.2f}', d=0, lift=.8)
 head('today|Today: a carpet', size=(130,)); head('hundreds|Hundreds of foreheads', 'touch|touch that spot.', size=(98, 124)); ring(415, 1040, 100, 130, 'spot')
 # 7. the holy valley
-scene(); heaven('#2B3348', '#C98A5A'); stars(20, 130, 520); hills(1160, ('#7A5A48', '#6B4C40'), 300, 5); ground('#8E6A4C', 1190); P(art(620, 210, ('M20 120Q80 30 260 26Q470 10 590 90Q630 160 540 190L90 196Q10 180 20 120Z', '#A89A86'), ('M60 150Q240 180 560 150', '#8A7C68', 7)), 540, 1440); P(pr(1.05), 540, 1410, d=.06, r=6)
+scene(); heaven('#2B3348', '#C98A5A'); stars(20, 130, 520); hills(1160, ('#7A5A48', '#6B4C40'), 300, 5); ground('#8E6A4C', 1190); P(art(620, 210, ('M20 120Q80 30 260 26Q470 10 590 90Q630 160 540 190L90 196Q10 180 20 120Z', '#A89A86'), ('M60 150Q240 180 560 150', '#8A7C68', 7)), 540, 1440); P(pr(1.05), 540, 1410, 'take-.1', d=.06, r=6)
 head('god|God said to Moses:', size=(120,)); head('take|Take off', 'your sandals.'); head('holy|You are in', 'valley-.4|the holy valley.', size=(120, 140), cols=('WHITE', 'OLIVE')); page()
 # 8. leave the street at the door
 scene('#C98A5E'); P(door(1.08), 540, 960, lift=2.4)

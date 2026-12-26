@@ -206,11 +206,15 @@ def wood(col='#B07C4C', w=1070, h=1600, d=-.08):  # a table seen from above
 def room(wall='#E7C58E', floor='#A8653A', y=1300): P(torn(1070, 1560, C(wall), 1.4, 12), 540, 870, d=-.10, r=-.6, lift=1.4); P(torn(1110, 1730 - y, C(floor), .8, 8), 540, (y + 1730) / 2, d=-.05, lift=1.2)
 def last(col='SAGE', top='GOLD', bot='CLAY'):  # the end of every film of the series: what would you ask? noorcodex.com
     f.k = len(f.shots); f.moments.append(round(f.T['end'] - .3, 2)); t = f.T['on']['end']; add(torn(900, 1240, C(col), 1.4, 12), 540, 830, -3, d=-.10); add(torn(800, 1060, WHITE, 1.1, 12), 540, 830, 1.5, d=-.03, lift=2); add(words('What would', 128, top), 420, 470, -4, d=.08, t=t, lift=2); add(words('you ask?', 176, bot), 600, 650, 2, d=.11, t=t + .45, lift=2.6)
-    im = cv2.imread(str(H / 'cut/logo.png'), -1).astype(np.float32) / 255; im = cv2.resize(im[..., [2, 1, 0, 3]], None, fx=430 / im.shape[1], fy=430 / im.shape[1], interpolation=cv2.INTER_AREA); add(im, 540, 1080, 0, t=t + .8, how='drop', lift=.02)
+    im = cv2.imread(str(H / 'cut/logo.png'), -1).astype(np.float32) / 255; im = cv2.resize(im[..., [2, 1, 0, 3]], None, fx=430 / im.shape[1], fy=430 / im.shape[1], interpolation=cv2.INTER_AREA); add(im, 540, 1080, 0, t=t + .8, how='drop', lift=.02); add(V_ink('noorcodex.com', 50, SAGE), 540, 1262, 0, t=t + 1.1, how='', lift=0)
 def page(y=1010, h=1010, size=118, gap=165, esz=44):  # the verse of this scene, alone on a clean sheet, each line with the reciter
     b = next(b for b in f.shots[f.k] if b in f.verse); v = f.verse[b]; q0, q1 = f.talk.quiet[b]; top = y - h / 2; n = len(v['ar']); m = len(v['en'])
     if f.heads: gone(np.float64(q0 - .3), *f.heads); f.heads = []
     add(torn(940, h, WHITE, .8, 10), 540, y, -.6, t=q0 - .3, how='down', lift=2.4, z=9900); space = h - 130 - 62 * m; gap = min(gap, space / max(1, n)); y0 = top + 60 + (space - gap * n) / 2 + gap / 2; size = int(min(size, gap * .74, *(118 * 840 / quran(a, 118).shape[1] for a in v['ar'])))
+    for _ in range(40):  # the ink of the last line stays clear of the English under it
+        im = quran(v['ar'][-1], size); im = quran(v['ar'][-1], int(size * 850 / im.shape[1])) if im.shape[1] > 850 else im; low = np.nonzero(im[..., 3].max(1) > .1)[0][-1] - im.shape[0] / 2
+        if y0 + gap * (n - 1) + low < top + h - 82 - 58 * m - .5 * esz - 22: break
+        gap *= .975; y0 -= 5; size = int(min(size, gap * .74))
     for i, (s, t) in enumerate(zip(v['ar'], v['t'])):
         im = quran(s, size)
         if im.shape[1] > 850: im = quran(s, int(size * 850 / im.shape[1]))

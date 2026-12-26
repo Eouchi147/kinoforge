@@ -233,12 +233,19 @@ def frame(t):
 def _small(t): g = cv2.resize(frame(t), None, fx=f.z, fy=f.z, interpolation=cv2.INTER_AREA).copy(); cv2.putText(g, f'{t:.1f}', (6, 16), cv2.FONT_HERSHEY_SIMPLEX, .45, (200, 40, 20), 1, cv2.LINE_AA); return g
 def finish():
     F.frame = frame; a = sys.argv[1:]; _times(); f.z = .5
+    if a[0] == 'when':  # when out.jpg 3:bought+.1 click ...: the seconds of the sounds (picture:word, or picture:seconds), and four pictures around each
+        from multiprocessing import Pool; cv2.setNumThreads(1); f.z = .15; ts = []
+        for w in a[2::2]: m = re.match(r"(\d+):([a-z'~0-9.]+?)([+-][.\d]+)?$", w); f.k = int(m[1]); q = m[2]; ts.append(at(float(q) if re.fullmatch(r'[\d.]+', q) else q, float(m[3] or 0)))
+        with Pool(4) as p: fr = p.map(_small, [min(max(0., t + d), f.T['end'] - .1) for t in ts for d in (-.25, .1, .45, 1.)])
+        cv2.imwrite(a[1], np.hstack(fr)[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 88]); near = [min((abs(t - x), t - x) for x in f.talk.st.values())[1] for t in ts]; hush = [any(q0 - .3 < t < q1 + .3 for q0, q1 in f.T['quiet']) for t in ts]
+        print(f.name, *(f'{t:.2f} {n}' + ('!first-word' if -.12 < d < .40 else '') + ('!recitation' if h else '') for t, n, d, h in zip(ts, a[3::2], near, hush))); return
     if a[0] == 'mix': k = f.talk; print(' '.join([f'story-{f.name}-f{i:02d}__{k.v} {round(x * 1000)}' for i, x in k.st.items()] + [f"verse:{v['part']}:{v['a']}:{v['b']} {round(k.quiet[b][0] * 1000)}" for b, v in f.verse.items()])); return
-    if a[0] == 'clean': f.T['say'] = []; cv2.imwrite(a[1], frame(float(a[2]))[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 94]); return  # one picture without the narrator's words, for the cover
+    two = lambda: [t for t in sorted({round(s + (e - s) * q, 1) for s, e in zip(f.start, f.stop) for q in (.30, .82)} | {round(q1 - .6, 1) for _, q1 in f.T['quiet']} | {round(f.T['end'] - .3, 1)}) if t < f.T['end']]  # the moments of the sheet
+    if a[0] == 'clean': f.T['say'] = []; cv2.imwrite(a[1], frame(two()[int(a[2][1:])] if a[2][0] == '#' else float(a[2]))[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 94]); return  # one picture without the narrator's words, for the cover; #5 = the sheet's moment 5, counted from 0
     if a[0] in ('sheet', 'still'):
         from multiprocessing import Pool; cv2.setNumThreads(1); ts = [float(x) for x in a[2:]]
         if a[0] == 'sheet':  # two moments of every picture, the verse, the end
-            f.z = .25; ts = sorted({round(s + (e - s) * q, 1) for s, e in zip(f.start, f.stop) for q in (.30, .82)} | {round(q1 - .6, 1) for _, q1 in f.T['quiet']} | {round(f.T['end'] - .3, 1)}); ts = [t for t in ts if t < f.T['end']]
+            f.z = .25; ts = two()
         with Pool(4) as p: fr = p.map(_small, ts)
         n = min(8 if a[0] == 'sheet' else 4, len(fr)); fr += [np.zeros_like(fr[0])] * (-len(fr) % n); cv2.imwrite(a[1], np.vstack([np.hstack(fr[i:i + n]) for i in range(0, len(fr), n)])[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 88]); print(f.name, 'end', f.T['end'], 'voice', f.voice, 'cuts', f.T['cuts'], *(['VERSE TIMES GUESSED'] if getattr(f, 'guess', 0) else [])); return
     F.main()

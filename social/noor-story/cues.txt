@@ -1,0 +1,29 @@
+bilal voices 2 3:bought+.7 click 5:woke colour 8:wash+.9 drip
+boat strings 0 0:plank click 3:lands flutter 3:sip drip
+ditch voices 1 0:shook air 3:healed click 7:flew swirl
+garden strings 3 3:dust air 4:1.0 click
+gold voices 5 0:only click 3:glory colour 4:opened air
+guests strings 2 0:nobody cup 6:mercy colour 9:plates click
+harvest voices 0 2:something air 3:then click 6:maybe+.9 colour
+hundred strings 5 3:back colour 5:drink drip 7:rise tick
+hunter voices 3 3:stumbled air 4:arrows click 9:got page
+idols strings 1 3:follow page 5:stop click 9:isaac colour
+king voices 4 2:presents cup 6:wept drip 9:stick tick
+log strings 4 0:sea drip 3:closed click 4:threw swirl 7:gold colour
+ninety voices 2 2:hundred tick 5:that colour 9:come air
+pot strings 0 1:found colour 4:0.9 click 7:spend cup
+prisoner voices 1 5:untie air 7:washed drip 9:town click
+queen strings 5 0:bird flutter 0:fell+.6 page 6:glass cup
+salman voices 3 2:free click 8:food cup 9:sign colour
+shecamel strings 3 0:pouring drip 5:cry air 7:there colour
+shoes voices 5 1:sees colour 4:sandals tick 7:door click
+stars strings 1 2:gone tick 4:sun colour 7:line swirl
+sweeper voices 0 3:night air 4:show page 7:name colour
+taif strings 2 4:shade air 5:close tick 7:children colour
+three voices 4 0:three cup 1:see colour 5:bills click
+treasure strings 4 2:straight click 4:open colour
+trench voices 1 3:pot cup 9:bread tick 10:bubbling drip
+zakariya strings 0 0:whisper air 5:john page 6:made colour 8:comes click
+stone voices 2 2:drink drip 7:river page 8:river cup
+wind strings 3 4:wind air 5:goes swirl 7:falls drip
+bedouin voices 5 3:jumped click 5:prayer page 6:clean swirl

@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor You Asked: all 30 waiting films looked at and repaired; they wait for the voice.
 - The Story: 27 films checked again and repaired; they only wait for voice f (tonight after 00:00 UTC)
 - Farm: tall trailer and Road parts again first, then 22 shorts.
 - The Story: ark, archers and Job final; about 25 more wait for voice f.
