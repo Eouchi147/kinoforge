@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Four shorts (Last Days 3 and 4, the evil eye, the phone) get nine shots filmed again with the right oil lamp.
 - Noor: captions drafted for Tonight's Juz and 22 Names
 - Noor: Tonight's Juz drawn (30 of 30), the Names half drawn; trailer: three pictures filmed again
 - Small World: all 19 cities built and checked with words, they wait for their voices; tonight's 945 lines are prepared (after 00:00 UTC)

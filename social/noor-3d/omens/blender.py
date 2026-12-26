@@ -85,7 +85,8 @@ def dust(K, col, n, lo, hi, seed=1, r=.0016, power=2.):
     q = np.random.default_rng(seed); m = K.mat('om_dust', col, 1, emit=power); c = q.uniform(lo, hi, (n, 3)); s = r * q.uniform(.4, 1.3, n); o4 = np.array([(1, 0, 0), (0, 1, 0), (-1, 0, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)]); f = np.array([(0, 1, 4), (1, 2, 4), (2, 3, 4), (3, 0, 4), (1, 0, 5), (2, 1, 5), (3, 2, 5), (0, 3, 5)]); o = K.mesh('om_dst', (c[:, None] + o4[None] * s[:, None, None]).reshape(-1, 3), (f[None] + 6 * np.arange(n)[:, None, None]).reshape(-1, 3), m); o.visible_shadow = o.visible_diffuse = False; return o
 def flame_(K, loc, par=None, s=1.): f = K.lathe('om_flame', [(0, 0), (.0062 * s, .006 * s), (.0074 * s, .013 * s), (.0052 * s, .024 * s), (.002 * s, .036 * s), (0, .044 * s)], K.D.materials.get('om_fl') or K.mat('om_fl', '#ff9d3c', 1, emit=26), 24, loc=loc, par=par); f.visible_shadow = False; return f
 def oil(K, loc, m, rot=0.):
-    e = K.empty('om_oil', loc); e.rotation_euler = (0, 0, rot); K.lathe('om_lamp', [(0, 0), (.036, 0), (.040, .004), (.058, .016), (.060, .027), (.050, .036), (.026, .041), (.018, .040), (.016, .030), (0, .030)], m, 80, par=e); K.lathe('om_spout', [(.019, 0), (.016, .030), (.012, .050), (.009, .052), (.007, .044), (0, .044)], m, 32, loc=(.043, 0, .024), rot=(0, 1.2, 0), par=e); ring(K, 'om_ear', .014, .0045, m, loc=(-.066, 0, .026), rot=(math.pi / 2, 0, 0), par=e); f = flame_(K, (.092, 0, .044), e); p = K.point((.092, 0, .085), 5., '#ff9f4a', .012, par=e); return e, f, p
+    e = K.empty('om_oil', loc); e.rotation_euler = (0, 0, rot); q = K.empty('om_sj', par=e); q.scale = (1.25,) * 3; K.siraj(par=q)  # the open clay lamp; its wick ends at (.0715, 0, .0375) of its own size
+    f = flame_(K, (.0894, 0, .0468), e); p = K.point((.0894, 0, .092), 5., '#ff9f4a', .012, par=e); return e, f, p
 # ---- part 3: when trust is gone
 @stage
 def yard(b, K):

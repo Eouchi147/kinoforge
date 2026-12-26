@@ -1,6 +1,7 @@
 """The narration of a long film. voicing.py job film-cave f <out.json>: one reading per paragraph, for noor-voices.
 voicing.py time film-cave f <takes dir>: how long each line really takes (voice/<film>.json, used by film.py) and what was misheard.
-voicing.py track film-cave f <takes dir> <out.wav>: the whole voice, each paragraph where its first line stands."""
+voicing.py track film-cave f <takes dir> <out.wav>: the whole voice, each paragraph where its first line stands.
+voicing.py mix culture-eye d: one line of JSON for the last step of a short, {"total", "mix": "take ms take ms", "rec": [[verse file, from, how long, at]]}."""
 import difflib, json, os, re, subprocess, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import film
@@ -29,6 +30,14 @@ if __name__ == '__main__':
             st = [0.] + [max(0., x - .12) for x in st[1:]] + [j['duration'] + TAIL]
             for l, x, y in zip(b, st, st[1:]): R.setdefault(l, []).append(round(y - x, 3))
         os.makedirs(f'{H}/voice', exist_ok=True); json.dump(R, open(f'{H}/voice/{f}.json', 'w'), indent=0, ensure_ascii=False); print(len(R), 'lines', round(sum(map(sum, R.values())) / 60, 1), 'min of voice; to check:', *bad, sep='\n')
+    elif what == 'mix':
+        F = json.load(open(f'{H}/{f}.film.json')); L = [w for w in F['words'] if w['kind'] == 'line']; q = 0; m = []; REC = json.load(open(f'{H}/recite.json')); rec = []
+        for i, b in enumerate(B): assert L[q]['text'] == b[0], (L[q], b[0]); m += [f'{f}-f{i:02d}__{who(b)}', str(round(L[q]['at'] * 1000))]; q += len(b)
+        for w in F['words']:
+            if w['kind'] == 'verse':
+                r = REC[w.get('ref') or w['text'] if (w.get('ref') or w['text']) in REC else w['sub']]
+                rec += [[p.split('/')[-1][:-4].replace('hudhaify-', ''), x, round(y - x, 3), round(w['at'] + s, 3)] for (p, x, y), s in zip(r['parts'], r['starts'])]
+        print(json.dumps(dict(total=round(F['frames'] / F['fps'], 3), mix=' '.join(m), rec=rec)))
     else:
         F = json.load(open(f'{H}/{f}.film.json')); SR = 48000; o = np.zeros(int(F['frames'] / F['fps'] * SR) + SR, np.float32); L = [w for w in F['words'] if w['kind'] == 'line']; q = 0
         for i, b in enumerate(B):
