@@ -1,6 +1,3 @@
 [
- {"film": "days-3", "job": "short", "w": 1080, "h": 1920, "shards": 2, "at_once": 4, "shots": [11], "also": [51719424314]},
- {"film": "days-4", "job": "short", "w": 1080, "h": 1920, "shards": 4, "at_once": 4, "shots": [5, 13, 14], "also": [51776796079]},
- {"film": "culture-eye", "job": "short", "w": 1080, "h": 1920, "shards": 4, "at_once": 4, "shots": [10, 12, 13], "also": [51776796079]},
- {"film": "real-phone", "job": "short", "w": 1080, "h": 1920, "shards": 4, "at_once": 4, "shots": [6, 7], "also": [51776796079]}
+ {"film": "film-trailer-tall", "job": "film", "w": 1080, "h": 1920, "shards": 8, "at_once": 8}
 ]

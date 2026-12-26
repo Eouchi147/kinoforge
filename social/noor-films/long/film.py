@@ -123,6 +123,7 @@ def plan(f):
     if f == 'film-trailer':  # the one word itself, said by a reciter (al-Husary, 96:1) over the old leaf
         i = next(i for i, x in enumerate(W) if x['text'] == 'With one word.'); W[i]['secs'] = 1.7; W.insert(i + 1, dict(kind='line', text='Read.', sub='ٱقْرَأْ', at=round(W[i]['at'] + 1.755, 3), secs=1.15))
     json.dump(dict(film=f, fps=FPS, frames=N, fade=FADE, **({'open': .35} if f == 'film-trailer' else {}), shots=S, words=W), open(f'{H}/{f}.film.json', 'w'), indent=0, ensure_ascii=False)
+    if f == 'film-trailer': json.dump({**json.load(open(f'{H}/{f}.film.json')), 'film': f + '-tall', 'tall': True}, open(f'{H}/{f}-tall.film.json', 'w'), indent=0, ensure_ascii=False)  # the same film for phones, filmed with w 1080 and h 1920
     for s in S:
         if s['scene']: assert os.path.exists(f"{D3}/{s['scene']}/blender.py"), s
     u = units(S); print(f'{N / FPS / 60:.1f} min, {len(S)} shots, {len(u)} pieces, {sum(x[4] for x in u)} key pictures; longest shots', sorted((round(s['frames'] / FPS), s['set'], s['line']) for s in S)[-5:])

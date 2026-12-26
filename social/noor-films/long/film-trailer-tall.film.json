@@ -1,0 +1,259 @@
+{
+"film": "film-trailer-tall",
+"fps": 24,
+"frames": 1039,
+"fade": 24,
+"open": 0.35,
+"shots": [
+{
+"line": "It started",
+"set": "dark",
+"scene": "hira",
+"shot": 13,
+"at": 0.0,
+"first": 0,
+"frames": 44
+},
+{
+"line": "With one word",
+"set": "light",
+"scene": "d_things",
+"shot": 44,
+"at": 1.345,
+"first": 20,
+"frames": 99
+},
+{
+"line": "Then came",
+"set": "road",
+"scene": "r_land",
+"shot": 7,
+"at": 4.4510000000000005,
+"first": 95,
+"frames": 96
+},
+{
+"line": "And a small cave",
+"set": "mouth",
+"scene": "r_thawr",
+"shot": 0,
+"at": 7.450000000000001,
+"first": 167,
+"frames": 98
+},
+{
+"line": "they will see us",
+"set": "torches",
+"scene": "r_land",
+"shot": 13,
+"at": 10.548000000000002,
+"first": 241,
+"frames": 85
+},
+{
+"line": "Then three hundred",
+"set": "camels",
+"scene": "b_caravan",
+"shot": 4,
+"at": 13.089,
+"first": 302,
+"frames": 70
+},
+{
+"line": "in their very first",
+"set": "cup",
+"scene": "b_things",
+"shot": 1,
+"at": 15.02,
+"first": 348,
+"frames": 64
+},
+{
+"line": "stood in front",
+"set": "camp",
+"scene": "b_plain",
+"shot": 5,
+"at": 16.653,
+"first": 388,
+"frames": 73
+},
+{
+"line": "And one of them",
+"set": "tree",
+"scene": "b_plain",
+"shot": 13,
+"at": 18.724999999999998,
+"first": 437,
+"frames": 115
+},
+{
+"line": "And a night",
+"set": "stars",
+"scene": "above",
+"shot": 2,
+"at": 22.479999999999997,
+"first": 528,
+"frames": 107
+},
+{
+"line": "It is coming",
+"set": "mat",
+"scene": "d_things",
+"shot": 30,
+"at": 25.938999999999997,
+"first": 611,
+"frames": 87
+},
+{
+"line": "Four films",
+"set": "mountain",
+"scene": "hira",
+"shot": 0,
+"at": 28.573999999999995,
+"first": 674,
+"frames": 68
+},
+{
+"line": "It is how",
+"set": "leaves",
+"scene": "d_things",
+"shot": 14,
+"at": 30.421999999999993,
+"first": 718,
+"frames": 110
+},
+{
+"line": "This Ramadan",
+"set": "lamps",
+"scene": "d_things",
+"shot": 41,
+"at": 34.00899999999999,
+"first": 804,
+"frames": 56
+},
+{
+"line": "Turn off",
+"set": "last",
+"scene": "hira",
+"shot": 4,
+"at": 35.33299999999999,
+"first": 836,
+"frames": 203
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "It started in the dark.",
+"sub": "بدأت في الظلام.",
+"at": 0.0,
+"secs": 1.345
+},
+{
+"kind": "line",
+"text": "With one word.",
+"sub": "بكلمة واحدة.",
+"at": 1.345,
+"secs": 1.7
+},
+{
+"kind": "line",
+"text": "Read.",
+"sub": "ٱقْرَأْ",
+"at": 3.1,
+"secs": 1.15
+},
+{
+"kind": "line",
+"text": "Then came a road, with a price on every step.",
+"sub": "ثم جاء طريق، وعلى كل خطوة ثمن.",
+"at": 4.451,
+"secs": 2.999
+},
+{
+"kind": "line",
+"text": "And a small cave, where one of them whispered:",
+"sub": "وغار صغير، همس فيه أحدهما:",
+"at": 7.45,
+"secs": 3.098
+},
+{
+"kind": "line",
+"text": "they will see us.",
+"sub": "سيبصروننا.",
+"at": 10.548,
+"secs": 1.841
+},
+{
+"kind": "line",
+"text": "Then three hundred tired people,",
+"sub": "ثم ثلاثمئة متعبون،",
+"at": 13.089,
+"secs": 1.931
+},
+{
+"kind": "line",
+"text": "in their very first Ramadan,",
+"sub": "في أول رمضان لهم،",
+"at": 15.02,
+"secs": 1.633
+},
+{
+"kind": "line",
+"text": "stood in front of an army.",
+"sub": "وقفوا أمام جيش.",
+"at": 16.653,
+"secs": 2.072
+},
+{
+"kind": "line",
+"text": "And one of them prayed, until his cloak fell.",
+"sub": "ودعا النبي ﷺ حتى سقط رداؤه.",
+"at": 18.725,
+"secs": 3.055
+},
+{
+"kind": "line",
+"text": "And a night that is worth more than your whole life.",
+"sub": "وليلة خير من عمرك كله.",
+"at": 22.48,
+"secs": 3.459
+},
+{
+"kind": "line",
+"text": "It is coming back.",
+"sub": "إنها عائدة.",
+"at": 25.939,
+"secs": 1.935
+},
+{
+"kind": "line",
+"text": "Four films. One story.",
+"sub": "أربعة أفلام، وقصة واحدة.",
+"at": 28.574,
+"secs": 1.848
+},
+{
+"kind": "line",
+"text": "It is how these words reached you.",
+"sub": "كيف وصلت إليك هذه الكلمات.",
+"at": 30.422,
+"secs": 2.887
+},
+{
+"kind": "line",
+"text": "This Ramadan.",
+"sub": "في رمضان.",
+"at": 34.009,
+"secs": 1.324
+},
+{
+"kind": "line",
+"text": "Turn off the light.",
+"sub": "أطفئ النور.",
+"at": 35.333,
+"secs": 1.977
+}
+],
+"tall": true
+}
