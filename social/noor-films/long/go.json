@@ -1,6 +1,8 @@
 [
+ {"film": "days-4", "job": "short", "w": 1080, "h": 1920, "shards": 2, "at_once": 2, "shots": [2, 16], "also": 51928814761},
+ {"film": "culture-eye", "job": "short", "w": 1080, "h": 1920, "shards": 2, "at_once": 2, "shots": [5, 9], "also": 51928814761},
  {"film": "days-5", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
- {"film": "culture-housework", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 20},
+ {"film": "culture-housework", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 20, "also": 51956603666, "only": [0, 2, 4, 5, 6, 7, 8, 9]},
  {"film": "real-again", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
  {"film": "days-6", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
  {"film": "culture-colour", "job": "short", "w": 1080, "h": 1920, "shards": 16, "at_once": 20},
