@@ -1,7 +1,7 @@
 """Sam's ten approved sounds (dry, close, never a room) and the narrator, laid under a finished film. Runs only where the locked recordings are open (/tmp/box); the recordings themselves are never committed.
 lay.py <film.mp4> <out.mp4> <cues.json: [[second, sound], ...]> [voice.wav] [quiet.json: [[from, to], ...] complete silence, for the Qur'an] [more.json]
 more.json: {"bed": "<48 kHz stereo wav>", "bed_db": -27, "recite": [["<mp3 of a real reciter>", second], ...]}; the bed sinks under the narrator and is gone during the quiet parts; only the recitation plays there."""
-import json, subprocess, sys
+import json, os, subprocess, sys
 import numpy as np
 from scipy.signal import butter, fftconvolve, sosfiltfilt
 S = 48000; film, out, cues = sys.argv[1:4]; voice = sys.argv[4] if len(sys.argv) > 4 else '-'; quiet = json.load(open(sys.argv[5])) if len(sys.argv) > 5 else []; more = json.load(open(sys.argv[6])) if len(sys.argv) > 6 else {}
@@ -22,5 +22,5 @@ if more.get('bed'):
 for a, b in quiet: n = int(.3 * S); i, j = int(a * S), int(b * S); g = np.ones(len(mix)); g[i:j] = 0; g[max(0, i - n):i] = np.linspace(1, 0, min(n, i)); g[j:j + n] = np.linspace(0, 1, len(g[j:j + n])); mix *= g[:, None]
 for p, t in more.get('recite', []): v = raw(p); v *= 10 ** (-19.5 / 20) / np.sqrt((v[np.abs(v).max(1) > .02] ** 2).mean()); i = int(t * S); v = v[:len(mix) - i]; mix[i:i + len(v)] += v
 f = int(.25 * S); mix[-f:] *= np.linspace(1, 0, f)[:, None]; print('peak', round(20 * np.log10(np.abs(mix).max() + 1e-9), 1), 'dB,', len(C), 'sounds,', len({k for _, k in C}), 'different')
-af = 'loudnorm=I=-15:TP=-1.5:LRA=9' if voice != '-' else 'anull'
-subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', film, '-f', 'f32le', '-ac', '2', '-ar', str(S), '-i', '-', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', af, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], input=mix.astype(np.float32).tobytes(), check=True)
+af = f"loudnorm=I=-15:TP={os.environ.get('TP', '-1.5')}:LRA=9" if voice != '-' else 'anull'
+subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', film, '-f', 'f32le', '-ac', '2', '-ar', str(S), '-i', '-', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', af, '-ar', '48000', '-c:a', 'aac', '-b:a', os.environ.get('BR', '192k'), '-shortest', '-movflags', '+faststart', out], input=mix.astype(np.float32).tobytes(), check=True)

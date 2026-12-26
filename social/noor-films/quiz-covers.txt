@@ -1,0 +1,33 @@
+animals|1.8|Does an animal's life count?|هل لحياة الحيوان قيمة؟
+arabs|1.8|Are all Muslims Arabs?|هل كل المسلمين عرب؟
+author|1.8|Did a poet write the Qur'an?|هل كتب القرآن شاعر؟
+baby|1.8|Which holy book has Jesus speaking as a baby?|في أيّ كتاب يتكلّم عيسى رضيعًا؟
+better|1.8|Are Arabs better than everyone else?|هل العرب أفضل من غيرهم؟
+changed|1.2|Has the Qur'an been changed?|هل تغيّر القرآن؟
+churches|1.8|Does the Qur'an protect churches?|هل يحمي القرآن الكنائس؟
+crescent|8.3|Is the crescent the sign of Islam?|هل الهلال رمز الإسلام؟
+cry|1.2|Is crying weak faith?|هل البكاء ضعف في الإيمان؟
+eve|1.8|Did Eve trick Adam?|هل خدعت حواء آدم؟
+fatwa|1.8|Is a fatwa a death sentence?|هل الفتوى حكم بالموت؟
+friday|1.8|Is Friday a day off?|هل الجمعة يوم عطلة؟
+guilty|1.8|Are babies born guilty?|هل يولد الأطفال مذنبين؟
+halal|1.8|Is halal only about meat?|هل الحلال في اللحم فقط؟
+hardship|1.8|Does a hard life mean God is angry?|هل المصيبة تعني أن الله غاضب؟
+hate|24.5|Does Islam tell you to hate Jews and Christians?|هل يأمرك الإسلام بكره اليهود والنصارى؟
+honour|4.82|Does Islam allow honour killing?|هل يبيح الإسلام جرائم الشرف؟
+jihad|17.5|Does jihad mean holy war?|هل الجهاد يعني الحرب المقدسة؟
+language|1.8|Does God only understand Arabic?|هل يفهم الله العربية فقط؟
+mary|1.8|Is there only one woman named in the Qur'an?|هل في القرآن امرأة واحدة مذكورة باسمها؟
+monk|1.8|Must you leave your family to be holy?|هل تترك أهلك لتكون صالحًا؟
+named|1.8|Who is named most in the Qur'an?|من أكثر من ذُكر باسمه في القرآن؟
+neighbour|5.66|Only be kind to Muslim neighbours?|هل الإحسان للجار المسلم فقط؟
+never|1.8|Did the Prophet ﷺ ever hit a woman?|هل ضرب النبي ﷺ امرأة قط؟
+priest|1.8|Do you need a priest to be forgiven?|هل تحتاج إلى كاهن ليُغفر لك؟
+rich|1.8|Is it a sin to be rich?|هل الغنى ذنب؟
+sharia|7|What does sharia really mean?|ما معنى الشريعة حقًا؟
+sick|1.8|Who got the reward: those who fasted, or those who ate?|من أخذ الأجر: الصائم أم المفطر؟
+smile|1.8|Did the Prophet ﷺ make jokes?|هل كان النبي ﷺ يمزح؟
+tired|1.8|Did God rest on the seventh day?|هل استراح الله في اليوم السابع؟
+wives|4.46|Can a man marry as many wives as he likes?|هل يتزوج الرجل كما يشاء من النساء؟
+word|5.06|What was the very first word?|ما أول كلمة نزلت من القرآن؟
+worship|1.8|Do Muslims worship Muhammad ﷺ?|هل يعبد المسلمون محمدًا ﷺ؟
