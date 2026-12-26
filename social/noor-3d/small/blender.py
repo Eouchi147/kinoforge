@@ -1,0 +1,25 @@
+"""Small World (19 films): Muslim cities as tiny models. A round board on a dark table, one lamp over it; the land, the houses and the small lights: kit.py; the things of each city: one file per film, ten numbers each.
+A shot: V(number, place, (camera, looks at) at the start, the same at the end, lens, stop, focus, step, secs, up, f) as in ../made. The remark behind it begins with @line: the line of the script at which the picture starts; it stands until the next one.
+STEP is written by ../ways/steps.py small from the step= of the shots."""
+import importlib.util, math, os, sys
+import numpy as np
+H = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(H, '..'); sys.path[:0] = [H, D]
+def _load(n, p): q = importlib.util.spec_from_file_location(n, p); m = importlib.util.module_from_spec(q); q.loader.exec_module(m); return m
+CU = _load('small_custom', D + '/custom/blender.py'); SK = _load('small_kit', H + '/kit.py'); globals().update({k: v for k, v in vars(SK).items() if not k.startswith('__')}); H = os.path.dirname(os.path.abspath(__file__))
+SETTINGS = dict(samples=24, look='AgX - Medium High Contrast', exposure=.30, max_bounces=5, clamp_indirect=4)
+LEN = 0  # seconds of the shot in the film, set by film.py; without it the shot's own secs
+UP = .10
+STEP = {0: 2, 1: 4, 2: 6, 3: 2, 4: 2, 5: 2, 6: 3, 7: 8, 8: 3, 9: 8, 20: 2, 21: 3, 22: 3, 23: 8, 24: 3, 25: 3, 26: 3, 27: 8, 40: 2, 41: 8, 42: 6, 43: 4, 44: 8, 45: 3, 46: 4, 47: 3, 48: 2, 60: 2, 61: 5, 62: 3, 63: 3, 64: 4, 65: 6, 66: 8, 67: 5, 68: 6, 80: 2, 81: 8, 82: 4, 83: 5, 84: 3, 85: 6, 86: 6, 87: 2, 88: 4}
+SHOTS, STAGES, STEPS = {}, {}, {}
+def stage(f): assert f.__name__ not in STAGES, f.__name__; STAGES[f.__name__] = f; return f
+def V(n, stage, a, b, lens=(46, 50), stop=2., ex=0., focus=None, step=3, secs=5., up=UP, **k): assert n not in SHOTS, n; SHOTS[n] = dict(stage=stage, a=a, b=b, lens=lens, stop=stop, ex=ex, focus=focus, secs=secs, up=up, k=k); STEPS[n] = step
+def at(f, t0): return lambda T, t, u, L: f(T, t + t0, u, L)  # the same movement, t0 seconds later
+FILMS = ['djenne', 'makkah', 'madinah', 'aqsa', 'arafat', 'cairo', 'cordoba', 'delhi', 'fez', 'granada', 'istanbul', 'java', 'jerusalem', 'kilwa', 'samarkand', 'sarajevo', 'timbuktu', 'xian', 'zanzibar']
+for _f in FILMS:
+    if os.path.exists(f'{H}/{_f}.py'): exec(compile(open(f'{H}/{_f}.py').read(), f'{H}/{_f}.py', 'exec'), dict(globals()))  # each film has its own helpers
+EACH, DURATION = 4., 4. * (max(SHOTS) + 1); CU.SHOTS, CU.STAGES = SHOTS, STAGES; build = CU.build
+def shot(S, n, u):
+    s = SHOTS[n]; T = CU.place(S, s['stage']); K = T['K']; S['b'].context.scene.view_settings.exposure = SETTINGS['exposure'] + s['ex']; L = LEN or s['secs']; t = u * L; T['base'](t); T['S'].sky(); f = s['k'].get('f'); f and f(T, t, u, L)
+    e = u * u * (3 - 2 * u) * .4 + u * .6; p, q = [np.array([mix(x, y, e) for x, y in zip(*w)], float) for w in zip(s['a'], s['b'])]; lens = mix(*s['lens'], e); fo = np.array(s['focus'], float) if s['focus'] else q.copy(); g = (q - p) / np.linalg.norm(q - p); r = np.cross(g, (0, 0, 1.)); r /= np.linalg.norm(r); w = np.cross(r, g); d = np.linalg.norm(q - p); q = q - w * s['up'] * d * 64 / lens
+    c = T['cam'].data; K.look(T['cam'], tuple(p), tuple(q), lens=lens); c.dof.use_dof = s['stop'] > 0; c.dof.aperture_fstop = s['stop'] or 8; c.dof.focus_distance = float((fo - p) @ g)
+def frame(bpy, ctx, S, i, t): n = int(t / EACH); shot(S, n, (t - n * EACH) / EACH)

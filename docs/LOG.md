@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, Small World: the workshop for tiny models of real places (social/noor-3d/small: round board, land, water, one lamp, thousands of small houses whose windows light up one after another) and the first five films: Djenne, Makkah, Madinah, al-Aqsa, Arafat. Cost 0.
 - Made by Muslims finished: surgery (27 pictures) and university (21) built and looked at; all 22 films (476 pictures) now wait only for their voices; no cost
 - Made by Muslims: hospital, library, lungs and pox built (22 or so pictures each, looked at as whole sheets and closer), light stone walls in history and hospital, a new fire in the kit, every drawing name checked to be unique; 20 of 22 films built, no cost
 - NOOR Made by Muslims: The dome that listens (made:360-384), One medical book for six hundred years (390-409), He measured the earth from a hill (420-442) and He asked why nations fall (450-471) built and looked at, 16 of 22; round sand tops, a sea box with real water and fish, crown() and mound() in kit.py. Cost 0.

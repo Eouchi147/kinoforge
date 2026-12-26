@@ -1,0 +1,198 @@
+{
+"film": "world-madinah",
+"fps": 24,
+"frames": 1489,
+"fade": 10,
+"shots": [
+{
+"line": "One night this",
+"set": "small:40",
+"scene": "small",
+"shot": 40,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 125
+},
+{
+"line": "It was the",
+"set": "small:41",
+"scene": "small",
+"shot": 41,
+"at": 5.017826086956521,
+"pos": 1290,
+"first": 115,
+"frames": 92
+},
+{
+"line": "Walls of mud",
+"set": "small:42",
+"scene": "small",
+"shot": 42,
+"at": 8.411304347826087,
+"pos": 1290,
+"first": 197,
+"frames": 170
+},
+{
+"line": "One night of",
+"set": "small:43",
+"scene": "small",
+"shot": 43,
+"at": 15.083478260869567,
+"pos": 1290,
+"first": 357,
+"frames": 359
+},
+{
+"line": "But I saw",
+"set": "small:44",
+"scene": "small",
+"shot": 44,
+"at": 29.61173913043478,
+"pos": 1290,
+"first": 706,
+"frames": 172
+},
+{
+"line": "There was nothing",
+"set": "small:45",
+"scene": "small",
+"shot": 45,
+"at": 36.36869565217391,
+"pos": 1290,
+"first": 868,
+"frames": 204
+},
+{
+"line": "After the dawn",
+"set": "small:46",
+"scene": "small",
+"shot": 46,
+"at": 44.46,
+"pos": 1290,
+"first": 1062,
+"frames": 130
+},
+{
+"line": "Today there is",
+"set": "small:47",
+"scene": "small",
+"shot": 47,
+"at": 49.47782608695652,
+"pos": 1290,
+"first": 1182,
+"frames": 123
+},
+{
+"line": "But the best",
+"set": "small:48",
+"scene": "small",
+"shot": 48,
+"at": 54.175652173913036,
+"pos": 1290,
+"first": 1295,
+"frames": 194
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "One night this roof leaked, and gave away a secret.",
+"sub": "ذات ليلة سال هذا السقف، فكشف سرًّا.",
+"at": 0.0,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "It was the Prophet's mosque, in Madinah.",
+"sub": "إنه مسجد النبي ﷺ في المدينة.",
+"at": 5.018,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Walls of mud brick. Palm trunks for pillars.",
+"sub": "جدرانه من اللَّبِن، وأعمدته من جذوع النخل،",
+"at": 8.411,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Palm leaves for a roof.",
+"sub": "وسقفه من الجريد.",
+"at": 12.24,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "One night of Ramadan is better than a thousand months.",
+"sub": "في رمضان ليلة خير من ألف شهر: ليلة القدر.",
+"at": 15.083,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "That year the Prophet, peace be upon him, said:",
+"sub": "وفي ذلك العام، قال النبي ﷺ:",
+"at": 19.781,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "I was shown that night, and I was made to forget it.",
+"sub": "إني أُريتُ ليلة القدر، وإني نُسّيتُها.",
+"at": 24.044,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "But I saw myself with my face to the ground, in mud and water.",
+"sub": "وإني رأيت كأني أسجد في طين وماء.",
+"at": 29.612,
+"secs": 6.437
+},
+{
+"kind": "line",
+"text": "There was nothing in the sky.",
+"sub": "ولم يكن في السماء شيء.",
+"at": 36.369,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Then a small cloud came. It rained, and the roof leaked.",
+"sub": "ثم جاءت سحابة صغيرة فأمطرت، وسال السقف.",
+"at": 39.327,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "After the dawn prayer, there was mud on his forehead.",
+"sub": "وبعد صلاة الصبح، كان أثر الطين على جبهته.",
+"at": 44.46,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Today there is marble, and room for a million people.",
+"sub": "واليوم صار من رخام، ويتّسع لمليون إنسان.",
+"at": 49.478,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "But the best night of that year",
+"sub": "لكن خير ليلة في ذلك العام",
+"at": 54.176,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "came in through a leaking roof.",
+"sub": "دخلت من سقف يَقْطُر.",
+"at": 57.569,
+"secs": 2.959
+}
+]
+}

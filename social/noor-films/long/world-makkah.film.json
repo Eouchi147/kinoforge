@@ -1,0 +1,195 @@
+{
+"film": "world-makkah",
+"fps": 24,
+"frames": 1317,
+"fade": 10,
+"shots": [
+{
+"line": "A bird is",
+"set": "small:20",
+"scene": "small",
+"shot": 20,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 105
+},
+{
+"line": "Travellers stop, and",
+"set": "small:21",
+"scene": "small",
+"shot": 21,
+"at": 4.148260869565218,
+"pos": 1290,
+"first": 95,
+"frames": 272
+},
+{
+"line": "They send someone",
+"set": "small:22",
+"scene": "small",
+"shot": 22,
+"at": 15.083478260869565,
+"pos": 1290,
+"first": 357,
+"frames": 201
+},
+{
+"line": "Abraham had left",
+"set": "small:23",
+"scene": "small",
+"shot": 23,
+"at": 23.06,
+"pos": 1290,
+"first": 548,
+"frames": 252
+},
+{
+"line": "The travellers ask:",
+"set": "small:24",
+"scene": "small",
+"shot": 24,
+"at": 33.12565217391304,
+"pos": 1290,
+"first": 790,
+"frames": 215
+},
+{
+"line": "And Makkah began.",
+"set": "small:25",
+"scene": "small",
+"shot": 25,
+"at": 41.65173913043478,
+"pos": 1290,
+"first": 995,
+"frames": 57
+},
+{
+"line": "Today, all over",
+"set": "small:26",
+"scene": "small",
+"shot": 26,
+"at": 43.62608695652173,
+"pos": 1290,
+"first": 1042,
+"frames": 194
+},
+{
+"line": "Hearts are still",
+"set": "small:27",
+"scene": "small",
+"shot": 27,
+"at": 51.282608695652165,
+"pos": 1290,
+"first": 1226,
+"frames": 91
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "A bird is circling over an empty valley.",
+"sub": "طائر يحوم فوق وادٍ خالٍ.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Travellers stop, and look up.",
+"sub": "توقّف مسافرون ونظروا إليه.",
+"at": 4.148,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "That bird has found water, they say.",
+"sub": "قالوا: إن هذا الطائر ليدور على ماء.",
+"at": 6.672,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But we know this valley. There is no water here.",
+"sub": "لكننا نعرف هذا الوادي، وما فيه ماء.",
+"at": 10.066,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "They send someone to look.",
+"sub": "فأرسلوا من ينظر.",
+"at": 15.083,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Beside a new spring there is a woman with her baby.",
+"sub": "وعند الماء امرأة معها طفلها.",
+"at": 17.607,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Abraham had left them there, because God told him to.",
+"sub": "تركهما إبراهيم عليه السلام هناك بأمر الله.",
+"at": 23.06,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And he had prayed:",
+"sub": "ودعا ربّه:",
+"at": 27.758,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "let people's hearts lean towards them.",
+"sub": "فاجعل أفئدة من الناس تهوي إليهم.",
+"at": 29.847,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The travellers ask: may we stay here with you?",
+"sub": "قالوا: أتأذنين لنا أن ننزل عندك؟",
+"at": 33.126,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Yes, she says. But the water is not yours.",
+"sub": "قالت: نعم، ولكن لا حقّ لكم في الماء.",
+"at": 37.389,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And Makkah began.",
+"sub": "وهكذا بدأت مكة.",
+"at": 41.652,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Today, all over the earth,",
+"sub": "واليوم، في كل مكان من الأرض،",
+"at": 43.626,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "people turn their faces to that valley, five times a day.",
+"sub": "يتّجه الناس بوجوههم إلى ذلك الوادي خمس مرات في اليوم.",
+"at": 46.15,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Hearts are still leaning.",
+"sub": "وما زالت الأفئدة تهوي إليه.",
+"at": 51.283,
+"secs": 2.089
+}
+]
+}

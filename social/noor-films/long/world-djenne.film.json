@@ -1,0 +1,208 @@
+{
+"film": "world-djenne",
+"fps": 24,
+"frames": 1186,
+"fade": 10,
+"shots": [
+{
+"line": "Every year, the",
+"set": "small:0",
+"scene": "small",
+"shot": 0,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 125
+},
+{
+"line": "Djenne, in Mali.",
+"set": "small:1",
+"scene": "small",
+"shot": 1,
+"at": 5.017826086956521,
+"pos": 1290,
+"first": 115,
+"frames": 142
+},
+{
+"line": "Mud, dried in",
+"set": "small:2",
+"scene": "small",
+"shot": 2,
+"at": 10.500434782608696,
+"pos": 1290,
+"first": 247,
+"frames": 78
+},
+{
+"line": "See the sticks",
+"set": "small:3",
+"scene": "small",
+"shot": 3,
+"at": 13.344347826086958,
+"pos": 1290,
+"first": 315,
+"frames": 191
+},
+{
+"line": "One day in",
+"set": "small:4",
+"scene": "small",
+"shot": 4,
+"at": 20.88608695652174,
+"pos": 1290,
+"first": 496,
+"frames": 194
+},
+{
+"line": "Women carry the",
+"set": "small:5",
+"scene": "small",
+"shot": 5,
+"at": 28.542608695652174,
+"pos": 1290,
+"first": 680,
+"frames": 60
+},
+{
+"line": "The masons climb,",
+"set": "small:6",
+"scene": "small",
+"shot": 6,
+"at": 30.63173913043478,
+"pos": 1290,
+"first": 730,
+"frames": 202
+},
+{
+"line": "A stone mosque",
+"set": "small:7",
+"scene": "small",
+"shot": 7,
+"at": 38.608260869565214,
+"pos": 1290,
+"first": 922,
+"frames": 122
+},
+{
+"line": "This one would",
+"set": "small:8",
+"scene": "small",
+"shot": 8,
+"at": 43.30608695652174,
+"pos": 1290,
+"first": 1034,
+"frames": 60
+},
+{
+"line": "So every year,",
+"set": "small:9",
+"scene": "small",
+"shot": 9,
+"at": 45.39521739130435,
+"pos": 1290,
+"first": 1084,
+"frames": 102
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Every year, the rain tries to take this mosque away.",
+"sub": "في كل عام، يحاول المطر أن يأخذ هذا المسجد.",
+"at": 0.0,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Djenne, in Mali.",
+"sub": "جِنّي، في مالي.",
+"at": 5.018,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The biggest mud brick building in the world.",
+"sub": "أكبر مبنى من الطوب اللبِن في العالم.",
+"at": 6.672,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Mud, dried in the sun.",
+"sub": "طين جفّفته الشمس.",
+"at": 10.5,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "See the sticks in the walls?",
+"sub": "أترى الأخشاب في الجدران؟",
+"at": 13.344,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "They look like decoration. They are also the ladder.",
+"sub": "تبدو زينة، وهي أيضًا السلّم.",
+"at": 16.303,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "One day in spring, the whole town comes out.",
+"sub": "في يوم من أيام الربيع، تخرج البلدة كلها.",
+"at": 20.886,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Young men run with baskets of mud.",
+"sub": "يركض الشباب بسلال الطين،",
+"at": 25.149,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Women carry the water.",
+"sub": "وتحمل النساء الماء،",
+"at": 28.543,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The masons climb, and smooth it on by hand.",
+"sub": "ويصعد البنّاؤون فيملّسونه بأيديهم.",
+"at": 30.632,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "By evening, the mosque is new again.",
+"sub": "وفي المساء، يعود المسجد جديدًا.",
+"at": 34.895,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "A stone mosque can stand empty for a hundred years.",
+"sub": "مسجد الحجر قد يقف مئة عام وهو خالٍ.",
+"at": 38.608,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "This one would melt.",
+"sub": "أما هذا، فلو تُرك لذاب.",
+"at": 43.306,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "So every year, everybody comes.",
+"sub": "ولهذا يأتي الجميع، كل عام.",
+"at": 45.395,
+"secs": 2.524
+}
+]
+}

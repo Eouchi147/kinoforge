@@ -1,0 +1,212 @@
+{
+"film": "world-arafat",
+"fps": 24,
+"frames": 1547,
+"fade": 10,
+"shots": [
+{
+"line": "This city is",
+"set": "small:80",
+"scene": "small",
+"shot": 80,
+"at": 0.0,
+"pos": 1290,
+"first": 0,
+"frames": 107
+},
+{
+"line": "A week ago,",
+"set": "small:81",
+"scene": "small",
+"shot": 81,
+"at": 4.26304347826087,
+"pos": 1290,
+"first": 97,
+"frames": 110
+},
+{
+"line": "Arafat, a plain",
+"set": "small:82",
+"scene": "small",
+"shot": 82,
+"at": 8.411304347826087,
+"pos": 1290,
+"first": 197,
+"frames": 194
+},
+{
+"line": "The men wear",
+"set": "small:83",
+"scene": "small",
+"shot": 83,
+"at": 16.067826086956522,
+"pos": 1290,
+"first": 381,
+"frames": 191
+},
+{
+"line": "There is nothing",
+"set": "small:84",
+"scene": "small",
+"shot": 84,
+"at": 23.609565217391303,
+"pos": 1290,
+"first": 562,
+"frames": 251
+},
+{
+"line": "And the Prophet,",
+"set": "small:85",
+"scene": "small",
+"shot": 85,
+"at": 33.67521739130434,
+"pos": 1290,
+"first": 803,
+"frames": 246
+},
+{
+"line": "He draws near,",
+"set": "small:86",
+"scene": "small",
+"shot": 86,
+"at": 43.50565217391304,
+"pos": 1290,
+"first": 1039,
+"frames": 233
+},
+{
+"line": "Then the sun",
+"set": "small:87",
+"scene": "small",
+"shot": 87,
+"at": 52.786521739130436,
+"pos": 1290,
+"first": 1262,
+"frames": 112
+},
+{
+"line": "By morning, the",
+"set": "small:88",
+"scene": "small",
+"shot": 88,
+"at": 57.049565217391304,
+"pos": 1290,
+"first": 1364,
+"frames": 183
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "This city is alive for one day a year.",
+"sub": "هذه مدينة تعيش يومًا واحدًا في السنة.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A week ago, there was almost nobody here.",
+"sub": "قبل أسبوع، لم يكن هنا أحد تقريبًا.",
+"at": 4.263,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Arafat, a plain outside Makkah.",
+"sub": "عرفات، سهل خارج مكة.",
+"at": 8.411,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "This afternoon, more than a million people are standing on it.",
+"sub": "وبعد ظهر هذا اليوم، يقف عليه أكثر من مليون إنسان.",
+"at": 10.935,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "The men wear two plain white sheets.",
+"sub": "يلبس الرجال قطعتين من قماش أبيض.",
+"at": 16.068,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "You cannot tell the king from the driver.",
+"sub": "فلا تعرف الملك من السائق.",
+"at": 19.461,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "There is nothing here to see.",
+"sub": "ليس هنا ما يُشاهَد.",
+"at": 23.61,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "They stand, and they ask God.",
+"sub": "يقفون ويسألون الله.",
+"at": 26.568,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "That is the heart of the whole pilgrimage.",
+"sub": "وهذا هو قلب الحجّ كله.",
+"at": 29.527,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And the Prophet, peace be upon him, said:",
+"sub": "وقال النبي ﷺ:",
+"at": 33.675,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "on no other day does God free so many people from the Fire.",
+"sub": "ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة.",
+"at": 37.503,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "He draws near, and is proud of them before the angels.",
+"sub": "وإنه ليدنو ثم يباهي بهم الملائكة،",
+"at": 43.506,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And He asks: what do these people want?",
+"sub": "فيقول: ما أراد هؤلاء؟",
+"at": 48.638,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Then the sun goes down, and they all leave.",
+"sub": "ثم تغرب الشمس، فيرحلون جميعًا.",
+"at": 52.787,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "By morning, the city is gone.",
+"sub": "وفي الصباح، تكون المدينة قد اختفت.",
+"at": 57.05,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And you? What do you want?",
+"sub": "وأنت، ماذا تريد؟",
+"at": 60.008,
+"secs": 2.959
+}
+]
+}
