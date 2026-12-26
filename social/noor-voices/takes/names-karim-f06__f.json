@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "And one valley kept running for a month.",
+"duration": 3.68,
+"heard": "and one valley kept running for a month.",
+"words": [
+[
+0.0,
+0.42,
+"and"
+],
+[
+0.42,
+0.8,
+"one"
+],
+[
+0.8,
+1.28,
+"valley"
+],
+[
+1.28,
+1.84,
+"kept"
+],
+[
+1.84,
+2.34,
+"running"
+],
+[
+2.34,
+2.8,
+"for"
+],
+[
+2.8,
+2.92,
+"a"
+],
+[
+2.92,
+3.2,
+"month."
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "It was lying in that library the whole time.",
+"duration": 3.06,
+"heard": "It was lying in that library the whole time.",
+"words": [
+[
+0.0,
+0.1,
+"It"
+],
+[
+0.1,
+0.24,
+"was"
+],
+[
+0.24,
+0.64,
+"lying"
+],
+[
+0.64,
+0.88,
+"in"
+],
+[
+0.88,
+1.04,
+"that"
+],
+[
+1.04,
+1.56,
+"library"
+],
+[
+1.56,
+1.82,
+"the"
+],
+[
+1.82,
+2.14,
+"whole"
+],
+[
+2.14,
+2.56,
+"time."
+]
+]
+}

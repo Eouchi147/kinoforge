@@ -1,0 +1,33 @@
+{
+"voice": "a",
+"text": "And then the sea opened.",
+"duration": 2.27,
+"heard": "and then the sea opened.",
+"words": [
+[
+0.0,
+0.16,
+"and"
+],
+[
+0.16,
+0.48,
+"then"
+],
+[
+0.48,
+0.86,
+"the"
+],
+[
+0.86,
+1.26,
+"sea"
+],
+[
+1.26,
+1.76,
+"opened."
+]
+]
+}

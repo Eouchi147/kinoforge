@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "Which one came to you today?",
+"duration": 1.63,
+"heard": "Which one came to you today?",
+"words": [
+[
+0.0,
+0.22,
+"Which"
+],
+[
+0.22,
+0.38,
+"one"
+],
+[
+0.38,
+0.54,
+"came"
+],
+[
+0.54,
+0.72,
+"to"
+],
+[
+0.72,
+0.8,
+"you"
+],
+[
+0.8,
+1.02,
+"today?"
+]
+]
+}

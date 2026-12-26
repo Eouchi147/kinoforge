@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "The rest is between you and the One who covered you.",
+"duration": 3.0,
+"heard": "The rest is between you and the one who covered you.",
+"words": [
+[
+0.0,
+0.12,
+"The"
+],
+[
+0.12,
+0.44,
+"rest"
+],
+[
+0.44,
+0.62,
+"is"
+],
+[
+0.62,
+0.9,
+"between"
+],
+[
+0.9,
+1.3,
+"you"
+],
+[
+1.3,
+1.58,
+"and"
+],
+[
+1.58,
+1.7,
+"the"
+],
+[
+1.7,
+1.9,
+"one"
+],
+[
+1.9,
+2.08,
+"who"
+],
+[
+2.08,
+2.38,
+"covered"
+],
+[
+2.38,
+2.62,
+"you."
+]
+]
+}

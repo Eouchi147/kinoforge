@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "He did not say: only to people.",
+"duration": 2.78,
+"heard": "He did not say, only to people.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.52,
+"did"
+],
+[
+0.52,
+0.72,
+"not"
+],
+[
+0.72,
+1.1,
+"say,"
+],
+[
+1.42,
+1.94,
+"only"
+],
+[
+1.94,
+2.22,
+"to"
+],
+[
+2.22,
+2.5,
+"people."
+]
+]
+}

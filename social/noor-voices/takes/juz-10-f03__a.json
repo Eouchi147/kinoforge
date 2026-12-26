@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "Before the armies, there were only two. And it was enough.",
+"duration": 3.58,
+"heard": "Before the armies, there were only two, and it was enough.",
+"words": [
+[
+0.0,
+0.24,
+"Before"
+],
+[
+0.24,
+0.46,
+"the"
+],
+[
+0.46,
+0.82,
+"armies,"
+],
+[
+1.16,
+1.26,
+"there"
+],
+[
+1.26,
+1.38,
+"were"
+],
+[
+1.38,
+1.66,
+"only"
+],
+[
+1.66,
+1.98,
+"two,"
+],
+[
+2.38,
+2.56,
+"and"
+],
+[
+2.56,
+2.64,
+"it"
+],
+[
+2.64,
+2.78,
+"was"
+],
+[
+2.78,
+3.02,
+"enough."
+]
+]
+}

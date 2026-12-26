@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "One woman, named again and again. Only Mary? Truth.",
+"duration": 4.78,
+"heard": "One woman named again and again. Only Mary? Truth.",
+"words": [
+[
+0.0,
+0.22,
+"One"
+],
+[
+0.22,
+0.56,
+"woman"
+],
+[
+0.56,
+1.02,
+"named"
+],
+[
+1.02,
+1.54,
+"again"
+],
+[
+1.54,
+1.82,
+"and"
+],
+[
+1.82,
+2.14,
+"again."
+],
+[
+2.78,
+3.04,
+"Only"
+],
+[
+3.04,
+3.44,
+"Mary?"
+],
+[
+3.86,
+4.28,
+"Truth."
+]
+]
+}

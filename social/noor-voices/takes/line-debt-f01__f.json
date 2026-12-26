@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "Then he met God. And God let it go.",
+"duration": 2.9,
+"heard": "Then he met God, and God let it go.",
+"words": [
+[
+0.0,
+0.4,
+"Then"
+],
+[
+0.4,
+0.52,
+"he"
+],
+[
+0.52,
+0.68,
+"met"
+],
+[
+0.68,
+0.94,
+"God,"
+],
+[
+1.52,
+1.68,
+"and"
+],
+[
+1.68,
+1.96,
+"God"
+],
+[
+1.96,
+2.26,
+"let"
+],
+[
+2.26,
+2.36,
+"it"
+],
+[
+2.36,
+2.54,
+"go."
+]
+]
+}

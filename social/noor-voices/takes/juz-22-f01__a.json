@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "Then David sings God's praise, and the mountains join in.",
+"duration": 3.79,
+"heard": "Then David sings God's praise and the mountains join in.",
+"words": [
+[
+0.0,
+0.22,
+"Then"
+],
+[
+0.22,
+0.58,
+"David"
+],
+[
+0.58,
+0.9,
+"sings"
+],
+[
+0.9,
+1.44,
+"God's"
+],
+[
+1.44,
+1.74,
+"praise"
+],
+[
+1.74,
+2.2,
+"and"
+],
+[
+2.2,
+2.3,
+"the"
+],
+[
+2.3,
+2.7,
+"mountains"
+],
+[
+2.7,
+3.12,
+"join"
+],
+[
+3.12,
+3.38,
+"in."
+]
+]
+}

@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "The son stands alone, apart from them.",
+"duration": 2.82,
+"heard": "The sun stands alone, apart from them.",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.7,
+"sun"
+],
+[
+0.7,
+1.06,
+"stands"
+],
+[
+1.06,
+1.52,
+"alone,"
+],
+[
+1.76,
+2.02,
+"apart"
+],
+[
+2.02,
+2.32,
+"from"
+],
+[
+2.32,
+2.48,
+"them."
+]
+]
+}

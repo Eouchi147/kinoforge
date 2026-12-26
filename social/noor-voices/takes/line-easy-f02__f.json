@@ -1,0 +1,28 @@
+{
+"voice": "f",
+"text": "Those were the orders.",
+"duration": 1.45,
+"heard": "Those were the orders.",
+"words": [
+[
+0.0,
+0.24,
+"Those"
+],
+[
+0.24,
+0.4,
+"were"
+],
+[
+0.4,
+0.5,
+"the"
+],
+[
+0.5,
+0.72,
+"orders."
+]
+]
+}

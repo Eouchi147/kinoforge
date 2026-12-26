@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "Every living thing. Written down, and fed. So sleep well.",
+"duration": 4.49,
+"heard": "every living thing, written down and fed, so sleep well.",
+"words": [
+[
+0.0,
+0.3,
+"every"
+],
+[
+0.3,
+0.62,
+"living"
+],
+[
+0.62,
+1.0,
+"thing,"
+],
+[
+1.4,
+1.66,
+"written"
+],
+[
+1.66,
+2.04,
+"down"
+],
+[
+2.04,
+2.42,
+"and"
+],
+[
+2.42,
+2.74,
+"fed,"
+],
+[
+3.26,
+3.42,
+"so"
+],
+[
+3.42,
+3.7,
+"sleep"
+],
+[
+3.7,
+3.98,
+"well."
+]
+]
+}

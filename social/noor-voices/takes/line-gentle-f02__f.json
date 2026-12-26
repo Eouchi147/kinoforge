@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "What was the last thing you said at home?",
+"duration": 2.35,
+"heard": "What was the last thing you said at home?",
+"words": [
+[
+0.0,
+0.4,
+"What"
+],
+[
+0.4,
+0.5,
+"was"
+],
+[
+0.5,
+0.64,
+"the"
+],
+[
+0.64,
+1.0,
+"last"
+],
+[
+1.0,
+1.28,
+"thing"
+],
+[
+1.28,
+1.42,
+"you"
+],
+[
+1.42,
+1.6,
+"said"
+],
+[
+1.6,
+1.72,
+"at"
+],
+[
+1.72,
+1.92,
+"home?"
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "The Ever Living. Everyone else dies one day. He does not.",
+"duration": 3.93,
+"heard": "the ever -living. Everyone else dies one day. He does not.",
+"words": [
+[
+0.0,
+0.38,
+"the"
+],
+[
+0.38,
+0.58,
+"ever"
+],
+[
+0.58,
+0.9,
+"-living."
+],
+[
+1.54,
+1.8,
+"Everyone"
+],
+[
+1.8,
+2.02,
+"else"
+],
+[
+2.02,
+2.32,
+"dies"
+],
+[
+2.32,
+2.58,
+"one"
+],
+[
+2.58,
+2.82,
+"day."
+],
+[
+3.16,
+3.24,
+"He"
+],
+[
+3.24,
+3.38,
+"does"
+],
+[
+3.38,
+3.58,
+"not."
+]
+]
+}

@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "God has heard her.",
+"duration": 1.4,
+"heard": "God has heard her.",
+"words": [
+[
+0.0,
+0.28,
+"God"
+],
+[
+0.28,
+0.48,
+"has"
+],
+[
+0.48,
+0.78,
+"heard"
+],
+[
+0.78,
+0.96,
+"her."
+]
+]
+}

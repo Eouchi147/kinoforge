@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "Pray the sunset prayer. Then come back to your meal.",
+"duration": 3.0,
+"heard": "Pray the sunset prayer, then come back to your meal.",
+"words": [
+[
+0.0,
+0.18,
+"Pray"
+],
+[
+0.18,
+0.36,
+"the"
+],
+[
+0.36,
+0.72,
+"sunset"
+],
+[
+0.72,
+1.06,
+"prayer,"
+],
+[
+1.48,
+1.7,
+"then"
+],
+[
+1.7,
+1.92,
+"come"
+],
+[
+1.92,
+2.12,
+"back"
+],
+[
+2.12,
+2.28,
+"to"
+],
+[
+2.28,
+2.38,
+"your"
+],
+[
+2.38,
+2.58,
+"meal."
+]
+]
+}

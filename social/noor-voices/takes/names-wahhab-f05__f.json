@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "Say sorry. Then keep talking.",
+"duration": 2.25,
+"heard": "Say sorry, then keep talking.",
+"words": [
+[
+0.0,
+0.22,
+"Say"
+],
+[
+0.22,
+0.56,
+"sorry,"
+],
+[
+1.02,
+1.2,
+"then"
+],
+[
+1.2,
+1.4,
+"keep"
+],
+[
+1.4,
+1.68,
+"talking."
+]
+]
+}

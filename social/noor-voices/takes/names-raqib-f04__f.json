@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "The shepherd looked up, and said: then where is God?",
+"duration": 3.55,
+"heard": "The shepherd looked up and said, Then where is God?",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.6,
+"shepherd"
+],
+[
+0.6,
+0.82,
+"looked"
+],
+[
+0.82,
+1.08,
+"up"
+],
+[
+1.08,
+1.54,
+"and"
+],
+[
+1.54,
+1.78,
+"said,"
+],
+[
+2.18,
+2.58,
+"Then"
+],
+[
+2.58,
+2.76,
+"where"
+],
+[
+2.76,
+2.92,
+"is"
+],
+[
+2.92,
+3.14,
+"God?"
+]
+]
+}

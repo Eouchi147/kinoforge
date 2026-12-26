@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "Not in winning. Not in having. In remembering.",
+"duration": 3.79,
+"heard": "Not in winning, not in having, in remembering.",
+"words": [
+[
+0.0,
+0.22,
+"Not"
+],
+[
+0.22,
+0.4,
+"in"
+],
+[
+0.4,
+0.7,
+"winning,"
+],
+[
+1.18,
+1.44,
+"not"
+],
+[
+1.44,
+1.62,
+"in"
+],
+[
+1.62,
+1.98,
+"having,"
+],
+[
+2.62,
+2.74,
+"in"
+],
+[
+2.74,
+3.24,
+"remembering."
+]
+]
+}

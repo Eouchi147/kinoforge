@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "That bus goes further than its sign says.",
+"duration": 2.86,
+"heard": "That bus goes further than its sign says.",
+"words": [
+[
+0.0,
+0.42,
+"That"
+],
+[
+0.42,
+0.7,
+"bus"
+],
+[
+0.7,
+1.0,
+"goes"
+],
+[
+1.0,
+1.46,
+"further"
+],
+[
+1.46,
+1.7,
+"than"
+],
+[
+1.7,
+1.82,
+"its"
+],
+[
+1.82,
+2.1,
+"sign"
+],
+[
+2.1,
+2.4,
+"says."
+]
+]
+}

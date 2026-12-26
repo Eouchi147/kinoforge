@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "Fifty men had one job. Stay on this hill.",
+"duration": 3.38,
+"heard": "50 men had one job. Stay on this hill.",
+"words": [
+[
+0.0,
+0.48,
+"50"
+],
+[
+0.48,
+0.82,
+"men"
+],
+[
+0.82,
+1.1,
+"had"
+],
+[
+1.1,
+1.38,
+"one"
+],
+[
+1.38,
+1.74,
+"job."
+],
+[
+2.16,
+2.44,
+"Stay"
+],
+[
+2.44,
+2.66,
+"on"
+],
+[
+2.66,
+2.84,
+"this"
+],
+[
+2.84,
+3.0,
+"hill."
+]
+]
+}

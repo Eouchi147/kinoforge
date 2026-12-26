@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "Then join the leader, wherever he is.",
+"duration": 2.4,
+"heard": "then join the leader wherever he is.",
+"words": [
+[
+0.0,
+0.18,
+"then"
+],
+[
+0.18,
+0.44,
+"join"
+],
+[
+0.44,
+0.64,
+"the"
+],
+[
+0.64,
+0.98,
+"leader"
+],
+[
+0.98,
+1.4,
+"wherever"
+],
+[
+1.4,
+1.8,
+"he"
+],
+[
+1.8,
+2.02,
+"is."
+]
+]
+}

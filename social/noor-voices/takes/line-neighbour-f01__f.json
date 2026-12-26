@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "What is your neighbour's name?",
+"duration": 1.76,
+"heard": "What is your neighbor's name?",
+"words": [
+[
+0.0,
+0.48,
+"What"
+],
+[
+0.48,
+0.6,
+"is"
+],
+[
+0.6,
+0.7,
+"your"
+],
+[
+0.7,
+1.14,
+"neighbor's"
+],
+[
+1.14,
+1.32,
+"name?"
+]
+]
+}

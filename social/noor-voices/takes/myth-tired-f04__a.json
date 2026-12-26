@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "Six days, yes. Tired, no. Half true.",
+"duration": 3.84,
+"heard": "Six days, yes. Tired, no. Half true.",
+"words": [
+[
+0.0,
+0.26,
+"Six"
+],
+[
+0.26,
+0.58,
+"days,"
+],
+[
+0.92,
+1.06,
+"yes."
+],
+[
+1.64,
+1.98,
+"Tired,"
+],
+[
+2.24,
+2.54,
+"no."
+],
+[
+2.92,
+3.18,
+"Half"
+],
+[
+3.18,
+3.46,
+"true."
+]
+]
+}

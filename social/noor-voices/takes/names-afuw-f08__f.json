@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "And in the morning, buy better paint. Knock on his door.",
+"duration": 3.29,
+"heard": "And in the morning, buy better paint, knock on his door.",
+"words": [
+[
+0.0,
+0.44,
+"And"
+],
+[
+0.44,
+0.5,
+"in"
+],
+[
+0.5,
+0.58,
+"the"
+],
+[
+0.58,
+0.8,
+"morning,"
+],
+[
+1.24,
+1.4,
+"buy"
+],
+[
+1.4,
+1.6,
+"better"
+],
+[
+1.6,
+1.88,
+"paint,"
+],
+[
+2.26,
+2.46,
+"knock"
+],
+[
+2.46,
+2.64,
+"on"
+],
+[
+2.64,
+2.76,
+"his"
+],
+[
+2.76,
+2.92,
+"door."
+]
+]
+}

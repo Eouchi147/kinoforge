@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "A few lines later, the light.",
+"duration": 2.09,
+"heard": "A few lines later, the light.",
+"words": [
+[
+0.0,
+0.1,
+"A"
+],
+[
+0.1,
+0.3,
+"few"
+],
+[
+0.3,
+0.56,
+"lines"
+],
+[
+0.56,
+0.9,
+"later,"
+],
+[
+1.26,
+1.4,
+"the"
+],
+[
+1.4,
+1.6,
+"light."
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "The battle began, and they were winning. The enemy ran.",
+"duration": 3.89,
+"heard": "The battle began and they were winning. The enemy ran.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.6,
+"battle"
+],
+[
+0.6,
+0.96,
+"began"
+],
+[
+0.96,
+1.52,
+"and"
+],
+[
+1.52,
+1.62,
+"they"
+],
+[
+1.62,
+1.74,
+"were"
+],
+[
+1.74,
+1.96,
+"winning."
+],
+[
+2.68,
+2.76,
+"The"
+],
+[
+2.76,
+3.06,
+"enemy"
+],
+[
+3.06,
+3.44,
+"ran."
+]
+]
+}

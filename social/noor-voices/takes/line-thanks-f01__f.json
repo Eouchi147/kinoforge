@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "Who fed you today? You know what to say.",
+"duration": 2.66,
+"heard": "Who fed you today? You know what to say.",
+"words": [
+[
+0.0,
+0.42,
+"Who"
+],
+[
+0.42,
+0.62,
+"fed"
+],
+[
+0.62,
+0.78,
+"you"
+],
+[
+0.78,
+1.04,
+"today?"
+],
+[
+1.54,
+1.62,
+"You"
+],
+[
+1.62,
+1.72,
+"know"
+],
+[
+1.72,
+1.82,
+"what"
+],
+[
+1.82,
+1.96,
+"to"
+],
+[
+1.96,
+2.16,
+"say."
+]
+]
+}

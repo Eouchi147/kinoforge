@@ -1,0 +1,18 @@
+{
+"voice": "f",
+"text": "Call her.",
+"duration": 0.75,
+"heard": "Call her.",
+"words": [
+[
+0.0,
+0.28,
+"Call"
+],
+[
+0.28,
+0.42,
+"her."
+]
+]
+}

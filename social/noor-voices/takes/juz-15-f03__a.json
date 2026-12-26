@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "Take this prayer home with you.",
+"duration": 1.67,
+"heard": "Take this prayer home with you.",
+"words": [
+[
+0.0,
+0.16,
+"Take"
+],
+[
+0.16,
+0.38,
+"this"
+],
+[
+0.38,
+0.66,
+"prayer"
+],
+[
+0.66,
+0.92,
+"home"
+],
+[
+0.92,
+1.14,
+"with"
+],
+[
+1.14,
+1.28,
+"you."
+]
+]
+}

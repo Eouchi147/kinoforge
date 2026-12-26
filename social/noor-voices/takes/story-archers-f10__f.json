@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "Ask them. After all that.",
+"duration": 1.8,
+"heard": "Ask them after all that.",
+"words": [
+[
+0.0,
+0.24,
+"Ask"
+],
+[
+0.24,
+0.46,
+"them"
+],
+[
+0.46,
+0.9,
+"after"
+],
+[
+0.9,
+1.12,
+"all"
+],
+[
+1.12,
+1.34,
+"that."
+]
+]
+}

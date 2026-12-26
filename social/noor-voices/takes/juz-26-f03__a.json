@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "So listen for this one, about talking behind someone's back.",
+"duration": 3.42,
+"heard": "So listen for this one about talking behind someone's back.",
+"words": [
+[
+0.0,
+0.16,
+"So"
+],
+[
+0.16,
+0.42,
+"listen"
+],
+[
+0.42,
+0.64,
+"for"
+],
+[
+0.64,
+0.84,
+"this"
+],
+[
+0.84,
+1.06,
+"one"
+],
+[
+1.06,
+1.44,
+"about"
+],
+[
+1.44,
+1.86,
+"talking"
+],
+[
+1.86,
+2.2,
+"behind"
+],
+[
+2.2,
+2.74,
+"someone's"
+],
+[
+2.74,
+2.94,
+"back."
+]
+]
+}

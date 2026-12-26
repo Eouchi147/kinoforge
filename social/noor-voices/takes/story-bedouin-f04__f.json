@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "So a whole mosque stood there, and waited.",
+"duration": 2.86,
+"heard": "So a whole mosque stood there and waited.",
+"words": [
+[
+0.0,
+0.4,
+"So"
+],
+[
+0.4,
+0.54,
+"a"
+],
+[
+0.54,
+0.74,
+"whole"
+],
+[
+0.74,
+1.14,
+"mosque"
+],
+[
+1.14,
+1.4,
+"stood"
+],
+[
+1.4,
+1.72,
+"there"
+],
+[
+1.72,
+2.16,
+"and"
+],
+[
+2.16,
+2.42,
+"waited."
+]
+]
+}

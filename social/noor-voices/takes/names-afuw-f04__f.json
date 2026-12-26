@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "And he is afraid that the big ones will come next.",
+"duration": 3.29,
+"heard": "and he is afraid that the big ones will come next.",
+"words": [
+[
+0.0,
+0.4,
+"and"
+],
+[
+0.4,
+0.58,
+"he"
+],
+[
+0.58,
+0.7,
+"is"
+],
+[
+0.7,
+1.04,
+"afraid"
+],
+[
+1.04,
+1.52,
+"that"
+],
+[
+1.52,
+1.62,
+"the"
+],
+[
+1.62,
+1.9,
+"big"
+],
+[
+1.9,
+2.12,
+"ones"
+],
+[
+2.12,
+2.36,
+"will"
+],
+[
+2.36,
+2.56,
+"come"
+],
+[
+2.56,
+2.9,
+"next."
+]
+]
+}

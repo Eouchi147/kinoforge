@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "He asked again. You know the answer.",
+"duration": 2.64,
+"heard": "He asked again. You know the answer.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.6,
+"asked"
+],
+[
+0.6,
+0.9,
+"again."
+],
+[
+1.62,
+1.74,
+"You"
+],
+[
+1.74,
+1.86,
+"know"
+],
+[
+1.86,
+1.98,
+"the"
+],
+[
+1.98,
+2.22,
+"answer."
+]
+]
+}

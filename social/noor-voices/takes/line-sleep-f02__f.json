@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "The wall is not that thick.",
+"duration": 1.79,
+"heard": "The wall is not that thick.",
+"words": [
+[
+0.0,
+0.18,
+"The"
+],
+[
+0.18,
+0.4,
+"wall"
+],
+[
+0.4,
+0.54,
+"is"
+],
+[
+0.54,
+0.7,
+"not"
+],
+[
+0.7,
+0.88,
+"that"
+],
+[
+0.88,
+1.1,
+"thick."
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "Look at your hand. That is enough to start.",
+"duration": 2.9,
+"heard": "Look at your hand. That is enough to start.",
+"words": [
+[
+0.0,
+0.42,
+"Look"
+],
+[
+0.42,
+0.52,
+"at"
+],
+[
+0.52,
+0.62,
+"your"
+],
+[
+0.62,
+0.86,
+"hand."
+],
+[
+1.42,
+1.64,
+"That"
+],
+[
+1.64,
+1.88,
+"is"
+],
+[
+1.88,
+2.12,
+"enough"
+],
+[
+2.12,
+2.28,
+"to"
+],
+[
+2.28,
+2.5,
+"start."
+]
+]
+}

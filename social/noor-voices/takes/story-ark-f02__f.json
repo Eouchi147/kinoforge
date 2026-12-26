@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "My dear son. Come on board with us.",
+"duration": 2.9,
+"heard": "My dear son. Come on board with us.",
+"words": [
+[
+0.0,
+0.42,
+"My"
+],
+[
+0.42,
+0.76,
+"dear"
+],
+[
+0.76,
+1.14,
+"son."
+],
+[
+1.66,
+1.88,
+"Come"
+],
+[
+1.88,
+2.0,
+"on"
+],
+[
+2.0,
+2.2,
+"board"
+],
+[
+2.2,
+2.4,
+"with"
+],
+[
+2.4,
+2.52,
+"us."
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "And one name, one hundred and thirty six times. Moses. So it is the truth.",
+"duration": 6.5,
+"heard": "and one name 136 times, Moses. So it is the truth.",
+"words": [
+[
+0.0,
+0.14,
+"and"
+],
+[
+0.14,
+0.42,
+"one"
+],
+[
+0.42,
+0.84,
+"name"
+],
+[
+0.84,
+2.72,
+"136"
+],
+[
+2.72,
+3.16,
+"times,"
+],
+[
+3.78,
+4.2,
+"Moses."
+],
+[
+4.88,
+5.12,
+"So"
+],
+[
+5.12,
+5.36,
+"it"
+],
+[
+5.36,
+5.62,
+"is"
+],
+[
+5.62,
+5.76,
+"the"
+],
+[
+5.76,
+6.0,
+"truth."
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "And in the middle of the list, one line stops it.",
+"duration": 3.16,
+"heard": "and in the middle of the list, one line stops it.",
+"words": [
+[
+0.0,
+0.12,
+"and"
+],
+[
+0.12,
+0.2,
+"in"
+],
+[
+0.2,
+0.32,
+"the"
+],
+[
+0.32,
+0.58,
+"middle"
+],
+[
+0.58,
+0.72,
+"of"
+],
+[
+0.72,
+0.84,
+"the"
+],
+[
+0.84,
+1.16,
+"list,"
+],
+[
+1.4,
+1.76,
+"one"
+],
+[
+1.76,
+2.08,
+"line"
+],
+[
+2.08,
+2.48,
+"stops"
+],
+[
+2.48,
+2.78,
+"it."
+]
+]
+}

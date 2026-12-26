@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "It is hot, and something at your window is thirsty.",
+"duration": 3.17,
+"heard": "It is hot and something at your window is thirsty.",
+"words": [
+[
+0.0,
+0.38,
+"It"
+],
+[
+0.38,
+0.48,
+"is"
+],
+[
+0.48,
+0.78,
+"hot"
+],
+[
+0.78,
+1.34,
+"and"
+],
+[
+1.34,
+1.6,
+"something"
+],
+[
+1.6,
+1.78,
+"at"
+],
+[
+1.78,
+1.88,
+"your"
+],
+[
+1.88,
+2.14,
+"window"
+],
+[
+2.14,
+2.38,
+"is"
+],
+[
+2.38,
+2.6,
+"thirsty."
+]
+]
+}

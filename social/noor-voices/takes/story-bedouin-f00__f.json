@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "God, forgive me and Muhammad, and nobody else!",
+"duration": 3.63,
+"heard": "God, forgive me and Muhammad and nobody else.",
+"words": [
+[
+0.0,
+0.56,
+"God,"
+],
+[
+0.88,
+1.2,
+"forgive"
+],
+[
+1.2,
+1.5,
+"me"
+],
+[
+1.5,
+1.64,
+"and"
+],
+[
+1.64,
+2.06,
+"Muhammad"
+],
+[
+2.06,
+2.52,
+"and"
+],
+[
+2.52,
+2.92,
+"nobody"
+],
+[
+2.92,
+3.24,
+"else."
+]
+]
+}

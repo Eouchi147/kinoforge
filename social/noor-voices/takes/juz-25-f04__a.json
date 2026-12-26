@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "He accepts. He forgives. And He knows. In that order.",
+"duration": 4.55,
+"heard": "He accepts, he forgives, and he knows in that order.",
+"words": [
+[
+0.0,
+0.12,
+"He"
+],
+[
+0.12,
+0.56,
+"accepts,"
+],
+[
+1.06,
+1.14,
+"he"
+],
+[
+1.14,
+1.78,
+"forgives,"
+],
+[
+2.16,
+2.24,
+"and"
+],
+[
+2.24,
+2.4,
+"he"
+],
+[
+2.4,
+2.78,
+"knows"
+],
+[
+2.78,
+3.46,
+"in"
+],
+[
+3.46,
+3.7,
+"that"
+],
+[
+3.7,
+4.0,
+"order."
+]
+]
+}

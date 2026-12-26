@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "Someone has to call first.",
+"duration": 1.91,
+"heard": "someone has to call first.",
+"words": [
+[
+0.0,
+0.46,
+"someone"
+],
+[
+0.46,
+0.72,
+"has"
+],
+[
+0.72,
+0.88,
+"to"
+],
+[
+0.88,
+1.08,
+"call"
+],
+[
+1.08,
+1.36,
+"first."
+]
+]
+}

@@ -1,0 +1,28 @@
+{
+"voice": "a",
+"text": "Get ready with this.",
+"duration": 1.44,
+"heard": "Get ready with this.",
+"words": [
+[
+0.0,
+0.22,
+"Get"
+],
+[
+0.22,
+0.46,
+"ready"
+],
+[
+0.46,
+0.68,
+"with"
+],
+[
+0.68,
+0.9,
+"this."
+]
+]
+}

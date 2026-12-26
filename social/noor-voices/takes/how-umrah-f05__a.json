@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "That is all. A few hours, on a mother's road.",
+"duration": 3.19,
+"heard": "That is all. A few hours on a mother's road.",
+"words": [
+[
+0.0,
+0.18,
+"That"
+],
+[
+0.18,
+0.34,
+"is"
+],
+[
+0.34,
+0.54,
+"all."
+],
+[
+0.94,
+1.02,
+"A"
+],
+[
+1.02,
+1.22,
+"few"
+],
+[
+1.22,
+1.54,
+"hours"
+],
+[
+1.54,
+2.06,
+"on"
+],
+[
+2.06,
+2.16,
+"a"
+],
+[
+2.16,
+2.54,
+"mother's"
+],
+[
+2.54,
+2.76,
+"road."
+]
+]
+}

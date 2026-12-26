@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "That is how serious justice is here.",
+"duration": 2.53,
+"heard": "That is how serious justice is here.",
+"words": [
+[
+0.0,
+0.24,
+"That"
+],
+[
+0.24,
+0.46,
+"is"
+],
+[
+0.46,
+0.6,
+"how"
+],
+[
+0.6,
+1.18,
+"serious"
+],
+[
+1.18,
+1.62,
+"justice"
+],
+[
+1.62,
+1.94,
+"is"
+],
+[
+1.94,
+2.18,
+"here."
+]
+]
+}

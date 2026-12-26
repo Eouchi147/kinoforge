@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "After the fourth, a quiet moment. Then end with peace.",
+"duration": 4.18,
+"heard": "After the fourth, a quiet moment, then end with peace.",
+"words": [
+[
+0.0,
+0.24,
+"After"
+],
+[
+0.24,
+0.38,
+"the"
+],
+[
+0.38,
+0.66,
+"fourth,"
+],
+[
+1.06,
+1.14,
+"a"
+],
+[
+1.14,
+1.5,
+"quiet"
+],
+[
+1.5,
+1.9,
+"moment,"
+],
+[
+2.42,
+2.68,
+"then"
+],
+[
+2.68,
+3.04,
+"end"
+],
+[
+3.04,
+3.26,
+"with"
+],
+[
+3.26,
+3.54,
+"peace."
+]
+]
+}

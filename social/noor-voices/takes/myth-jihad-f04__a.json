@@ -1,0 +1,38 @@
+{
+"voice": "a",
+"text": "Holy war? Half true, at most.",
+"duration": 2.93,
+"heard": "Holy War, half -true at most.",
+"words": [
+[
+0.0,
+0.3,
+"Holy"
+],
+[
+0.3,
+0.66,
+"War,"
+],
+[
+1.04,
+1.36,
+"half"
+],
+[
+1.36,
+1.86,
+"-true"
+],
+[
+1.86,
+2.12,
+"at"
+],
+[
+2.12,
+2.38,
+"most."
+]
+]
+}

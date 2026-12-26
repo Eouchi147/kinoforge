@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "The Strong. Your strength runs out. His does not.",
+"duration": 3.89,
+"heard": "The strong. Your strength runs out, his does not.",
+"words": [
+[
+0.0,
+0.42,
+"The"
+],
+[
+0.42,
+0.8,
+"strong."
+],
+[
+1.5,
+1.56,
+"Your"
+],
+[
+1.56,
+1.84,
+"strength"
+],
+[
+1.84,
+2.1,
+"runs"
+],
+[
+2.1,
+2.4,
+"out,"
+],
+[
+2.88,
+2.98,
+"his"
+],
+[
+2.98,
+3.22,
+"does"
+],
+[
+3.22,
+3.46,
+"not."
+]
+]
+}

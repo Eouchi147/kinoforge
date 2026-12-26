@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "All of them. That is the word.",
+"duration": 2.27,
+"heard": "All of them. That is the word.",
+"words": [
+[
+0.0,
+0.18,
+"All"
+],
+[
+0.18,
+0.32,
+"of"
+],
+[
+0.32,
+0.52,
+"them."
+],
+[
+0.86,
+1.18,
+"That"
+],
+[
+1.18,
+1.42,
+"is"
+],
+[
+1.42,
+1.56,
+"the"
+],
+[
+1.56,
+1.74,
+"word."
+]
+]
+}

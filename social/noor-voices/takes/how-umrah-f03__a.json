@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "Until the end: no perfume, no haircut, no intimacy.",
+"duration": 4.62,
+"heard": "Until the end, no perfume, no haircut, no intimacy.",
+"words": [
+[
+0.0,
+0.22,
+"Until"
+],
+[
+0.22,
+0.44,
+"the"
+],
+[
+0.44,
+0.76,
+"end,"
+],
+[
+1.24,
+1.38,
+"no"
+],
+[
+1.38,
+1.8,
+"perfume,"
+],
+[
+2.34,
+2.46,
+"no"
+],
+[
+2.46,
+2.9,
+"haircut,"
+],
+[
+3.4,
+3.54,
+"no"
+],
+[
+3.54,
+3.94,
+"intimacy."
+]
+]
+}

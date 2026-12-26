@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "The Great. Greater than everything.",
+"duration": 2.95,
+"heard": "The great, greater than everything.",
+"words": [
+[
+0.0,
+0.36,
+"The"
+],
+[
+0.36,
+0.72,
+"great,"
+],
+[
+1.14,
+1.7,
+"greater"
+],
+[
+1.7,
+2.0,
+"than"
+],
+[
+2.0,
+2.44,
+"everything."
+]
+]
+}

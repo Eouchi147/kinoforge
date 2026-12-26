@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "The Wise. He puts everything where it belongs, for a reason.",
+"duration": 4.14,
+"heard": "The wise. He puts everything where it belongs for a reason.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.76,
+"wise."
+],
+[
+1.24,
+1.44,
+"He"
+],
+[
+1.44,
+1.58,
+"puts"
+],
+[
+1.58,
+2.02,
+"everything"
+],
+[
+2.02,
+2.26,
+"where"
+],
+[
+2.26,
+2.34,
+"it"
+],
+[
+2.34,
+2.74,
+"belongs"
+],
+[
+2.74,
+3.3,
+"for"
+],
+[
+3.3,
+3.44,
+"a"
+],
+[
+3.44,
+3.7,
+"reason."
+]
+]
+}

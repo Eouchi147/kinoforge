@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "The money. The machine. Even the voice you love.",
+"duration": 3.97,
+"heard": "the money, the machine, even the voice you love.",
+"words": [
+[
+0.0,
+0.4,
+"the"
+],
+[
+0.4,
+0.7,
+"money,"
+],
+[
+1.26,
+1.44,
+"the"
+],
+[
+1.44,
+1.88,
+"machine,"
+],
+[
+2.52,
+2.74,
+"even"
+],
+[
+2.74,
+2.88,
+"the"
+],
+[
+2.88,
+3.18,
+"voice"
+],
+[
+3.18,
+3.36,
+"you"
+],
+[
+3.36,
+3.58,
+"love."
+]
+]
+}

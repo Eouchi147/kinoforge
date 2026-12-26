@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "Start in the lift tomorrow.",
+"duration": 1.47,
+"heard": "Start in the lift tomorrow.",
+"words": [
+[
+0.0,
+0.24,
+"Start"
+],
+[
+0.24,
+0.38,
+"in"
+],
+[
+0.38,
+0.44,
+"the"
+],
+[
+0.44,
+0.6,
+"lift"
+],
+[
+0.6,
+0.9,
+"tomorrow."
+]
+]
+}

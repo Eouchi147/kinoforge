@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "The Prophet laughed until his back teeth showed.",
+"duration": 2.9,
+"heard": "The prophet laughed until his back teeth showed.",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.66,
+"prophet"
+],
+[
+0.66,
+1.08,
+"laughed"
+],
+[
+1.08,
+1.4,
+"until"
+],
+[
+1.4,
+1.58,
+"his"
+],
+[
+1.58,
+1.86,
+"back"
+],
+[
+1.86,
+2.12,
+"teeth"
+],
+[
+2.12,
+2.46,
+"showed."
+]
+]
+}
