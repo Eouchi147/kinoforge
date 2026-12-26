@@ -26,6 +26,7 @@ chapter: The orphan | اليتيم
 40 : home:lamp
 41 : caravan:away
 43 : home:cradle2
+say 44 2 film-ar-muhammad 1.5
 44 : card:name
 46 : road:litter
 47 : road:night
@@ -104,6 +105,7 @@ chapter: Cover me | زملوني
 177 : table:guest
 178 : table:stand
 179 180 : home:lamp3
+say 182 0 film-ar-khadijah 1.5
 181 182 : card:khadijah
 chapter: The silence | الصمت
 198 199 : mountain:empty

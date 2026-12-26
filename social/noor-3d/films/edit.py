@@ -26,11 +26,12 @@ def quiet(name, a, b):
     e = loud(name); a, b = max(0, a), min(b, len(e) / 100); on = np.where(e[int(a * 100):int(b * 100)] > .010)[0]; return round(max(a, a + on[0] / 100 - .05), 3), round(min(b, a + on[-1] / 100 + .13), 3)
 def pauses(words, a, b): return [(words[i][1] + words[i + 1][0]) / 2 for i in range(len(words) - 1) if a + .25 < words[i][1] < b - .25 and re.search(r'[.,:;?!]$', words[i][2])]
 def edit(name):
-    f = 'film-' + name; W, T = takes(f); REC = json.load(open(L_ + '/recite.json')); VV = json.load(open(L_ + '/verses-long.json')); t = .4; P, V, S, C, Q = [], [], [], [], []; new = lambda s, at: P.append(dict(shot=s, at=at)); last = None
+    f = 'film-' + name; W, T = takes(f); REC = json.load(open(L_ + '/recite.json')); VV = json.load(open(L_ + '/verses-long.json')); t = .4; P, V, S, C, Q = [], [], [], [], []; SAY = {}; A_ = []; new = lambda s, at: P.append(dict(shot=s, at=at)); last = None
     for x in open(f'{H}/{name}.txt'):
         x = x.split('#')[0].strip()
         if not x: continue
         if x.startswith('rest'): t += float(x.split()[1]); continue
+        if x.startswith('say '): _, i, n, take, gap = x.split(); SAY[int(i)] = (int(n), take, float(gap)); continue  # say <line> <after its nth pause, 0 = before it> <a name said by the Arabic voice> <seconds it gets>
         if x.startswith('chapter:'): a, b = [y.strip() for y in x[8:].split('|')]; t += .5; C.append(dict(at=round(t, 3), en=a, ar=b)); t += 2.3; last = None; continue
         k, p = [y.strip() for y in x.split(' : ', 1)]; p = [y.strip() for y in p.split('|')]
         if k.startswith('verse'):
@@ -39,7 +40,13 @@ def edit(name):
         for n, i in enumerate(ids):
             take, a, b, w = T[i]; a, b = quiet(take, a, b); gap = .0 if last is None else (a - V[-1]['b'] if V[-1]['take'] == take and last == i - 1 else .42); t += gap if n or p[0] == '+' or last is not None else 0.
             if n == 0: t0 = t if last is None else t - min(gap, .30) * .7
-            V.append(dict(take=take, a=a, b=b, at=round(t, 3))); S.append(dict(a=round(t - .06, 3), b=round(t + b - a + .10, 3), en=W[i]['text'], ar=W[i].get('sub', ''), i=i)); cuts += [t + q - a for q in pauses(w, a, b)] + [t + b - a + .08]; t += b - a; last = i
+            t_ = t; q_ = SAY.get(i)
+            if q_:  # the voice stops, the name is heard, the voice goes on
+                p_ = pauses(w, a, b)[q_[0] - 1] if q_[0] else a; A_.append(dict(take=q_[1], at=round(t + p_ - a, 3), room=q_[2]))
+                if q_[0]: V.append(dict(take=take, a=a, b=round(p_, 3), at=round(t, 3)))
+                t += q_[2]; V.append(dict(take=take, a=round(p_, 3), b=b, at=round(t + p_ - a, 3)))
+            else: V.append(dict(take=take, a=a, b=b, at=round(t, 3)))
+            S.append(dict(a=round(t_ - .06, 3), b=round(t + b - a + .10, 3), en=W[i]['text'], ar=W[i].get('sub', ''), i=i)); cuts += ([] if q_ else [t + q - a for q in pauses(w, a, b)]) + [t + b - a + .08]; t += b - a; last = i
         for m, s in enumerate(p):
             if s == '+': continue
             if m == 0: new(s, t0); continue
@@ -49,7 +56,7 @@ def edit(name):
         q = next(p for p in P if p['at'] >= x['at'] - .01); q['at'] = x['at'] - .35; q['chapter'] = i
     P.sort(key=lambda p: p['at'])
     for p, q in zip(P, P[1:] + [None]): p['first'] = 0 if p is P[0] else round(p['at'] * FPS); p['frames'] = (round(q['at'] * FPS) if q else round(end * FPS)) - p['first']; p.pop('at')
-    J = dict(film=name, frames=round(end * FPS), pictures=P, voice=V, words=S, chapters=C, verses=Q); json.dump(J, open(f'{H}/{name}.json', 'w'), indent=0, ensure_ascii=False); N = {}
+    J = dict(film=name, frames=round(end * FPS), pictures=P, voice=V, words=S, chapters=C, verses=Q, names=A_); json.dump(J, open(f'{H}/{name}.json', 'w'), indent=0, ensure_ascii=False); N = {}
     for p in P: s, k = p['shot'].split(':'); N.setdefault(s, {})[k] = round((p['frames'] + round(HANDLE * FPS)) / FPS, 4)
     json.dump(N, open(f'{H}/{name}.shots.json', 'w'), indent=1); return J, N
 def shots(film, scene): return [dict(name=k, dur=v) for k, v in json.load(open(f'{H}/{film}.shots.json'))[scene].items()]
