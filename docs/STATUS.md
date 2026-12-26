@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- NOOR: Tonight's Juz (29 films) finished with sound and covers; 93 films finished in all beside the 61 posted or on the shelf.
 - **Noor covers**: made by a tool for every series; ready ones in the project files folder `covers/`. Calendar: 74 films.
 - **Noor shorts**: 22 on the farm; each leaves clean pictures for its cover.
 - **The Road** (long Ramadan film): filmed; nine shots again on the farm, then joined. The Mac now films The Wells of Badr with the newest code.

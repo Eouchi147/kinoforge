@@ -72,7 +72,7 @@ class Script:
             import itertools
             w = os.environ['COVER'].split(); g = lambda l: font('Overpass.ttf', 200, 800).getlength(l) / 200; best = (0, [])
             for n_ in range(1, min(4, len(w) + 1)):
-                for c in itertools.combinations(range(1, len(w)), n_ - 1): R = [' '.join(w[a:b]) for a, b in zip((0, *c), (*c, len(w)))]; z = min(188, (x[1] + 60 - x[0]) / max(map(g, R)), (bottom - y + 30) / n_ / 1.02); best = max(best, (z * (1 + .06 * sum(r[-1] in '.?,' for r in R[:-1])) - 4 * n_ - 9 * (max(map(g, R)) / min(map(g, R)) - 1), int(z), R), key=lambda q: q[0])
+                for c in itertools.combinations(range(1, len(w)), n_ - 1): R = [' '.join(w[a:b]) for a, b in zip((0, *c), (*c, len(w)))]; z = min(188, (x[1] + 60 - x[0]) / max(map(g, R)), (bottom - y + 30) / n_ / 1.02); best = max(best, (z * (1 + .06 * sum(r[-1] in '.?,' for r in R[:-1])) - 4 * n_ - 9 * (max(map(g, R)) / min(map(g, R)) - 1) - 40 * sum(q in r[:-1] for r in R for q in ('. ', '? ')), int(z), R), key=lambda q: q[0])
             z, T = best[1:]
             p.text('|'.join(T), (x[0], y - 30), z, INK if ink is None else ink, lead=1.02); return bottom
         k = max([i for i in now if s.u(i) - .12 <= t], default=now[0]); f = soft(t, s.u(k) - .12, s.u(k) - .12 + turn) if k != now[0] else 1.; out = y; x0, x1 = x; ink = INK if ink is None else ink; second = SAGE if col is None else col
