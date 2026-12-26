@@ -229,6 +229,12 @@ def finish(**q):
         while p.shape[1] - 52 > 1010 and z > 26: z -= 2; p = strip(ar, z, INK, WHITE, (30, 26), .5, ar=True)
         F.SUB[ar] = p
     if a[0] == 'mix': print(' '.join([f'asked-{f.name}-f{i:02d}__{f.talk.v} {round(x * 1000)}' for i, x in f.talk.st.items()] + [f"verse:{v['part']}:{v['a']}:{v['b']} {round(f.talk.quiet[b][0] * 1000)}" for b, v in f.verse.items()])); return
+    if a[0] == 'when':  # when out.jpg 3:bought+.1 click ...: the seconds of the sounds (picture:word, or picture:seconds), and four pictures around each
+        from multiprocessing import Pool; ts = []
+        for w in a[2::2]: k, q = w.split(':'); f.k = int(k); ts.append(tm(float(q) if re.fullmatch(r'[\d.]+', q) else q))
+        with Pool(4) as p: fr = p.map(_shot, [min(max(0., t + d), f.T['end'] - .1) for t in ts for d in (-.25, .1, .45, 1.)])
+        cv2.imwrite(a[1], np.hstack(fr)[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 88]); near = [min((abs(t - x), t - x) for x in f.talk.st.values())[1] for t in ts]; hush = [any(q0 - .3 < t < q1 + .3 for q0, q1 in f.talk.quiet.values()) for t in ts]
+        print(f.name, *(f'{t:.2f} {n}' + ('!first-word' if -.12 < d < .40 else '') + ('!recitation' if h else '') for t, n, d, h in zip(ts, a[3::2], near, hush))); return
     if a[0] in ('sheet', 'still'):
         from multiprocessing import Pool; ts = _thin(sorted({round(t, 1) for t in f.moments if 0 < t < f.T['end']})) if a[0] == 'sheet' else [float(x) for x in a[2:]]
         with Pool(4) as p: fr = p.map(_shot, ts)
@@ -236,4 +242,4 @@ def finish(**q):
     F.main()
 def _thin(q): return [t for i, t in enumerate(q) if i + 1 == len(q) or q[i + 1] - t > .45]
 def _shot(t):
-    g = cv2.resize(F.frame(t), None, fx=.2 if sys.argv[1] == 'sheet' else .5, fy=.2 if sys.argv[1] == 'sheet' else .5, interpolation=cv2.INTER_AREA).copy(); cv2.putText(g, f'{t:.1f}', (6, 14), cv2.FONT_HERSHEY_SIMPLEX, .42, (0, 0, 0), 1, cv2.LINE_AA); return g
+    g = cv2.resize(F.frame(t), None, fx=(z := {'sheet': .2, 'when': .15}.get(sys.argv[1], .5)), fy=z, interpolation=cv2.INTER_AREA).copy(); cv2.putText(g, f'{t:.1f}', (6, 14), cv2.FONT_HERSHEY_SIMPLEX, .42, (0, 0, 0), 1, cv2.LINE_AA); return g

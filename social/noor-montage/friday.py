@@ -3,7 +3,7 @@ from paperprops import *
 begin('friday'); rm = lambda r=58, c='#C98A42': art(2 * r, 2 * r, (f'c {r} {r} {r}', c), (f'c {r} {r} {r * .72}', '#E0B06A'), (f'c {r} {r} {r * .40}', c), lip=5)
 # 1. twelve stayed
 scene('#C9A25E'); P(torn(1010, 1120, SAND, 1.1, 9), 540, 1130, d=-.05); q = np.random.default_rng(4); pos = [(130 + 137 * i, 830 + 128 * j) for j in range(6) for i in range(7)]; stay = {8, 9, 10, 11, 12, 15, 16, 17, 18, 19, 23, 25}; t0 = tm('ran')
-P(rm(70, '#8E3B3A'), 540, 690, d=-.02, lift=.6)
+P(art(250, 150, ('r 6 92 238 52 4', '#8A5230'), ('r 40 48 170 52 4', '#A8683C'), ('r 74 6 102 50 4', '#C28350'), ('M6 118L244 118M40 74L210 74M74 32L176 32', '#6E3F22', 4)), 540, 690, d=-.02, lift=1.4)  # the wooden pulpit with its three steps, from the front
 for n, (x, y) in enumerate(pos):
     P(rm(), x, y, d=-.02, lift=.6)
     m = big(shoe(118, ['#8A5A34', '#5F4A34', '#A8653A', '#3E3A33'][n % 4], True), 1); c = group(150, 150, (m, 50, 75), (big(shoe(118, ['#8A5A34', '#5F4A34', '#A8653A', '#3E3A33'][n % 4], False), 1), 102, 75)); s = P(c, x, y, d=0, lift=.8, k=.72, mv=None if n in stay else go(f'ran+{q.uniform(-.3, .7):.2f}', 1.1, 1100 * (1 if x > 400 else -1), q.uniform(-200, 300), q.uniform(-60, 60)), until=None if n in stay else 'ran+1.9')
