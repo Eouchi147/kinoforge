@@ -1,0 +1,48 @@
+"""Words written in ink on a skin, for the long films: python3 cards.py <film> writes cards/<film>-<card>.npz.
+A: how much ink lies on each point; T: the second at which the pen passes it; F: the second at which it is washed out again (99 = never).
+Arabic is written the way a pen goes (noor-kalima/pen.py), English from left to right. The picture itself is made by <film>_card/blender.py."""
+import os, sys
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H + '/../../noor-kalima'); from pen import order
+W, Q = 1920, 1080; AR = H + '/../../noor-kalima/AmiriQuran-Regular.ttf'; AB = H + '/../../noor-story/Amiri-Bold.ttf'; EN = H + '/../../noor-films/fonts/Newsreader-latin.woff2'
+def latin(size, weight=500):
+    p = '/tmp/newsreader.ttf'
+    if not os.path.exists(p): from fontTools.ttLib import TTFont; f = TTFont(EN); f.flavor = None; f.save(p)
+    f = ImageFont.truetype(p, size)
+    try: ax = f.get_variation_axes(); f.set_variation_by_axes([min(max({'Optical Size': 40, 'Weight': weight}.get(a['name'].decode() if isinstance(a['name'], bytes) else a['name'], a['default']), a['minimum']), a['maximum']) for a in ax])
+    except OSError: pass
+    return f
+# text, kind (ar: written letter by letter; an: small Arabic; en), size, x, y of its middle (or left: l, right: r), starts, takes, is washed out at, colour (0 ink, 1 red)
+IQ = 'ٱقْرَأْ'
+CARDS = {'trailer': {'read': [(IQ, 'ar', 430, 960, 455, .173, .92)]}, 'cave': {
+    'name': [('مُحَمَّد', 'ar', 370, 960, 345, 1.15, 1.7), ('Muhammad ﷺ', 'en', 108, 960, 665, 2.5, .8), ('the one who is praised', 'en', 78, 960, 805, 3.75, 1.0)],
+    'age': [('his father', 'en', 128, 'l330', 290, .15, .55, 2.95), ('أبوه', 'ar', 150, 'r1590', 280, .35, .5, 3.05), ('his mother', 'en', 128, 'l330', 500, .95, .55, 3.55), ('أمّه', 'ar', 150, 'r1590', 490, 1.15, .5, 3.65), ('his grandfather', 'en', 128, 'l330', 710, 1.75, .6, 4.15), ('جدّه', 'ar', 150, 'r1590', 700, 1.95, .5, 4.25)],
+    'read1': [(IQ, 'ar', 350, 1500, 500, .12, .72)],
+    'read2': [(IQ, 'ar', 350, 1500, 500, -9, .1), (IQ, 'ar', 350, 960, 500, .10, .70)],
+    'read3': [(IQ, 'ar', 350, 1500, 500, -9, .1), (IQ, 'ar', 350, 960, 500, -9, .1), (IQ, 'ar', 350, 420, 500, .12, .74)],
+    'read4': [(IQ, 'ar', 400, 960, 370, -9, .1), ('Read.', 'en', 170, 960, 800, 1.55, .55)],
+    'khadijah': [('خديجة', 'ar', 400, 960, 360, .30, 1.5), ('Khadijah', 'en', 150, 960, 665, 1.0, .7), ('the first to believe', 'en', 78, 960, 815, 2.5, 1.2)],
+    'seven': [('Khadijah', 'en', 112, 'l300', 205, .10, .55), ('his wife', 'en', 60, 'l830', 215, .35, .5), ('خديجة', 'ar', 120, 'r1770', 200, .30, .6),
+              ('Ali', 'en', 112, 'l300', 385, 1.0, .35), ('a boy of about ten', 'en', 60, 'l830', 395, 1.3, .8), ('عليّ', 'ar', 120, 'r1770', 380, 1.2, .5),
+              ('Zayd', 'en', 112, 'l300', 565, 3.75, .45), ('once a slave, now like a son', 'en', 60, 'l830', 575, 4.7, 1.8), ('زيد', 'ar', 120, 'r1770', 560, 3.95, .5),
+              ('Abu Bakr', 'en', 112, 'l300', 745, 7.95, .6), ('a friend, a merchant', 'en', 60, 'l830', 755, 8.6, 1.0), ('أبو بكر', 'ar', 120, 'r1770', 740, 8.2, .7)]}}
+def write(items):
+    A, T, F = np.zeros((Q, W), np.float32), np.full((Q, W), 99., np.float32), np.full((Q, W), 99., np.float32)
+    for text, kind, size, x, y, t0, dur, *wash in items:
+        ar = kind == 'ar'; f = ImageFont.truetype(AR if ar and size > 200 else AB, size) if ar else latin(size); kw = dict(direction='rtl', language='ar') if ar else {}; parts = [(text, f)]
+        if 'ﷺ' in text: parts = [(text.replace('ﷺ', ''), f), ('ﷺ', ImageFont.truetype(AB, int(size * .92)))]
+        wd = sum(g.getlength(s, **kw) for s, g in parts); im = Image.new('L', (int(wd) + 160, size * 3)); d = ImageDraw.Draw(im); cx = 80
+        for s, g in parts: d.text((cx, size * 2), s, font=g, fill=255, anchor='ls', stroke_width=2 if ar and size > 200 else 0, **kw); cx += g.getlength(s, **kw)
+        m = np.array(im); ys, xs = np.nonzero(m > 20); m = m[ys.min() - 3:ys.max() + 4, xs.min() - 3:xs.max() + 4]; h, w = m.shape
+        if ar and size > 100:
+            o = np.full(m.shape, -1, np.float32); gaps = [m.shape[1]] if ' ' not in text else None; o = order(m); lab = cv2.distanceTransformWithLabels((o < 0).astype(np.uint8), cv2.DIST_L2, 5, labelType=cv2.DIST_LABEL_PIXEL)[1]; z = np.zeros(lab.max() + 1, np.float32); z[lab[o >= 0]] = o[o >= 0]; o = z[lab]
+        else: X, Y = np.meshgrid(np.linspace(0, 1, w), np.linspace(0, 1, h)); o = np.clip(X * .985 + .015 * Y, 0, 1)
+        base = y + (0 if ar else int(size * .30)); top = int(y - h / 2) if ar else int(base - (np.nonzero((m > 90).sum(1) > 0)[0].max() + 1) + (int(size * .22) if any(c in text for c in 'gjpqy,') else 0)); left = int(x[1:]) if isinstance(x, str) and x[0] == 'l' else int(x[1:]) - w if isinstance(x, str) else x - w // 2
+        a0, b0 = max(0, top), min(Q, top + h); a1, b1 = max(0, left), min(W, left + w); s = np.s_[a0:b0, a1:b1]; q = np.s_[a0 - top:b0 - top, a1 - left:b1 - left]; m = m[q] / 255.; new = m > A[s]; A[s] = np.maximum(A[s], m); dil = cv2.dilate(m, np.ones((3, 3))) > .02; T[s] = np.where(dil, t0 + dur * o[q], T[s]); F[s] = np.where(cv2.dilate(m, np.ones((25, 25))) > .02, wash[0] if wash else 99., F[s])
+        assert left > 60 and left + w < W - 60, (text, left, left + w)
+    return A, T, F
+if __name__ == '__main__':
+    film = sys.argv[1]
+    for k, items in CARDS[film].items():
+        A, T, F = write(items); np.savez_compressed(f'{H}/cards/{film}-{k}.npz', A=(A * 255).astype(np.uint8), T=np.clip((T + 10) * 400, 0, 65535).astype(np.uint16), F=np.clip(F * 100, 0, 65535).astype(np.uint16)); cv2.imwrite(f'/tmp/card-{k}.jpg', 255 - cv2.resize((A * 200).astype(np.uint8), (640, 360), interpolation=cv2.INTER_AREA)); print(k, os.path.getsize(f'{H}/cards/{film}-{k}.npz') // 1000, 'KB')

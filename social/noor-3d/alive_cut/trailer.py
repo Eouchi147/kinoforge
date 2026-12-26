@@ -5,7 +5,7 @@ import numpy as np, cv2
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import cut; from cut import FPS, S, TK
 W = os.environ.get('W', '/home/user/build/trailer/work/'); C = os.environ.get('C', '/home/user/build/trailer/'); R = os.environ.get('R', '/home/user/build/trailer/roads/'); REC = '/mnt/project-files/video-series/recitation/husary-096001.mp3'
 # first frame on the timeline, scene, first frame of the scene, how many frames it melts in from the picture before
-EDL = [(0, 'alive_night', 0, 0), (33, 'alive_lane', 0, 0), (76, 'read', 0, 7), (110, 'roads', 0, 8), (152, 'alive_hunt', 0, 0), (184, 'alive_hunt', 42, 0), (216, 'alive_mouth', 0, 0), (314, 'alive_wells', 0, 0), (362, 'roads', 48, 0), (404, 'alive_army', 0, 0), (452, 'alive_wells', 90, 8), (541, 'alive_street', 0, 6), (623, 'alive_court', 0, 0),
+EDL = [(0, 'alive_night', 0, 0), (33, 'alive_lane', 0, 0), (76, 'alive_read', 0, 7), (110, 'roads', 0, 8), (152, 'alive_hunt', 0, 0), (184, 'alive_hunt', 42, 0), (216, 'alive_mouth', 0, 0), (314, 'alive_wells', 0, 0), (362, 'roads', 48, 0), (404, 'alive_army', 0, 0), (452, 'alive_wells', 90, 8), (541, 'alive_street', 0, 6), (623, 'alive_court', 0, 0),
        (687, 'alive_lane', 45, 0), (698, 'alive_hunt', 30, 0), (710, 'alive_wells', 49, 0), (721, 'alive_street', 84, 0), (733, 'alive_page', 0, 0), (784, 'alive_page', 51, 0)]
 END = 1040; f2 = lambda f: f / FPS
 VOICE = [('film-trailer-000__fd', 0.), ('film-trailer-001__fd', 4.451), ('film-trailer-002__fd', 13.089), ('film-trailer-003__fd', 22.48), ('film-trailer-004__fd', 28.574), ('film-trailer-005__fd', 34.009)]
