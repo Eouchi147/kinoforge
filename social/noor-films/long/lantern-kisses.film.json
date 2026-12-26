@@ -1,0 +1,329 @@
+{
+"film": "lantern-kisses",
+"fps": 24,
+"frames": 1701,
+"fade": 10,
+"shots": [
+{
+"line": "One, two, three, four, five,",
+"set": "felt:480",
+"scene": "felt",
+"shot": 480,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 66
+},
+{
+"line": "six, seven, eight, nine, ten!",
+"set": "felt:481",
+"scene": "felt",
+"shot": 481,
+"at": 2.523913043478261,
+"pos": 130,
+"ink": "ink",
+"first": 56,
+"frames": 70
+},
+{
+"line": "Ten children!",
+"set": "felt:482",
+"scene": "felt",
+"shot": 482,
+"at": 5.047826086956522,
+"pos": 130,
+"ink": "ink",
+"first": 116,
+"frames": 47
+},
+{
+"line": "How many kisses did their papa give them?",
+"set": "felt:483",
+"scene": "felt",
+"shot": 483,
+"at": 6.587391304347826,
+"pos": 130,
+"ink": "ink",
+"first": 153,
+"frames": 102
+},
+{
+"line": "None.",
+"set": "felt:484",
+"scene": "felt",
+"shot": 484,
+"at": 10.415652173913044,
+"pos": 130,
+"ink": "ink",
+"first": 245,
+"frames": 118
+},
+{
+"line": "One day he sat with the Prophet, peace be upon him.",
+"set": "felt:485",
+"scene": "felt",
+"shot": 485,
+"at": 14.913913043478262,
+"pos": 130,
+"ink": "ink",
+"first": 353,
+"frames": 133
+},
+{
+"line": "And the Prophet kissed his little grandson. Mwah!",
+"set": "felt:486",
+"scene": "felt",
+"shot": 486,
+"at": 20.046521739130434,
+"pos": 130,
+"ink": "ink",
+"first": 476,
+"frames": 110
+},
+{
+"line": "The man said: I have ten children.",
+"set": "felt:487",
+"scene": "felt",
+"shot": 487,
+"at": 24.19478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 576,
+"frames": 191
+},
+{
+"line": "The Prophet looked at him, and he said:",
+"set": "felt:488",
+"scene": "felt",
+"shot": 488,
+"at": 31.73652173913043,
+"pos": 130,
+"ink": "ink",
+"first": 757,
+"frames": 201
+},
+{
+"line": "And a kiss is mercy.",
+"set": "felt:489",
+"scene": "felt",
+"shot": 489,
+"at": 39.71304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 948,
+"frames": 149
+},
+{
+"line": "What did the man do when he got home?",
+"set": "felt:490",
+"scene": "felt",
+"shot": 490,
+"at": 45.51565217391305,
+"pos": 130,
+"ink": "ink",
+"first": 1087,
+"frames": 113
+},
+{
+"line": "Nobody wrote it down.",
+"set": "felt:491",
+"scene": "felt",
+"shot": 491,
+"at": 49.778695652173916,
+"pos": 130,
+"ink": "ink",
+"first": 1190,
+"frames": 68
+},
+{
+"line": "But think of it. Ten children. Twenty cheeks!",
+"set": "felt:493",
+"scene": "felt",
+"shot": 493,
+"at": 52.18782608695653,
+"pos": 130,
+"ink": "ink",
+"first": 1248,
+"frames": 191
+},
+{
+"line": "Now count the kisses in your house today.",
+"set": "felt:494",
+"scene": "felt",
+"shot": 494,
+"at": 59.72956521739131,
+"pos": 130,
+"ink": "ink",
+"first": 1429,
+"frames": 141
+},
+{
+"line": "Mwah!",
+"set": "felt:495",
+"scene": "felt",
+"shot": 495,
+"at": 65.21217391304349,
+"pos": 130,
+"ink": "ink",
+"first": 1560,
+"frames": 141
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "One, two, three, four, five,",
+"sub": "واحد، اثنان، ثلاثة، أربعة، خمسة،",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "six, seven, eight, nine, ten!",
+"sub": "ستّة، سبعة، ثمانية، تسعة، عشرة!",
+"at": 2.524,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Ten children!",
+"sub": "عشرة أولاد!",
+"at": 5.048,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "How many kisses did their papa give them?",
+"sub": "كم قبلة أعطاهم أبوهم؟",
+"at": 6.587,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "None.",
+"sub": "ولا واحدة.",
+"at": 10.416,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Not one. Not even a little one.",
+"sub": "ولا قبلة. ولا حتى صغيرة.",
+"at": 11.2,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "One day he sat with the Prophet, peace be upon him.",
+"sub": "وفي يوم، كان جالسًا عند النبي ﷺ.",
+"at": 14.914,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And the Prophet kissed his little grandson. Mwah!",
+"sub": "فقبّل النبي ﷺ حفيده الصغير. مُواه!",
+"at": 20.047,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The man said: I have ten children.",
+"sub": "قال الرجل: إن لي عشرة من الولد.",
+"at": 24.195,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And I have never kissed any of them!",
+"sub": "ما قبّلت منهم أحدًا!",
+"at": 27.588,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The Prophet looked at him, and he said:",
+"sub": "فنظر إليه النبي ﷺ ثم قال:",
+"at": 31.737,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "whoever gives no mercy, will get no mercy.",
+"sub": "من لا يَرحم لا يُرحم.",
+"at": 35.565,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And a kiss is mercy.",
+"sub": "والقبلة رحمة.",
+"at": 39.713,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Small, and a little bit wet.",
+"sub": "صغيرة، ومبلّلة قليلًا.",
+"at": 42.237,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "What did the man do when he got home?",
+"sub": "ماذا فعل الرجل حين عاد إلى بيته؟",
+"at": 45.516,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Nobody wrote it down.",
+"sub": "لم يكتب ذلك أحد.",
+"at": 49.779,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "But think of it. Ten children. Twenty cheeks!",
+"sub": "لكن تخيّلوا. عشرة أولاد. عشرون خدًّا!",
+"at": 52.188,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "I hope he started with the smallest.",
+"sub": "أرجو أنه بدأ بأصغرهم.",
+"at": 56.016,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Now count the kisses in your house today.",
+"sub": "والآن، عُدّوا القبلات في بيتكم اليوم.",
+"at": 59.73,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Is it zero?",
+"sub": "هل العدد صفر؟",
+"at": 63.558,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Mwah!",
+"sub": "مُواه!",
+"at": 65.212,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Now it is one.",
+"sub": "صارت واحدة.",
+"at": 65.997,
+"secs": 2.089
+}
+]
+}

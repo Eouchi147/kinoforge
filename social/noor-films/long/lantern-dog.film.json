@@ -1,0 +1,460 @@
+{
+"film": "lantern-dog",
+"fps": 24,
+"frames": 1985,
+"fade": 10,
+"shots": [
+{
+"line": "Hah, hah, hah, hah.",
+"set": "felt:665",
+"scene": "felt",
+"shot": 665,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 55
+},
+{
+"line": "This dog is very, very, very thirsty.",
+"set": "felt:666",
+"scene": "felt",
+"shot": 666,
+"at": 2.0891304347826085,
+"pos": 130,
+"ink": "ink",
+"first": 45,
+"frames": 99
+},
+{
+"line": "A man was walking, and he was so thirsty.",
+"set": "felt:667",
+"scene": "felt",
+"shot": 667,
+"at": 5.802608695652174,
+"pos": 130,
+"ink": "ink",
+"first": 134,
+"frames": 113
+},
+{
+"line": "He found a well, and climbed down.",
+"set": "felt:668",
+"scene": "felt",
+"shot": 668,
+"at": 10.065652173913044,
+"pos": 130,
+"ink": "ink",
+"first": 237,
+"frames": 91
+},
+{
+"line": "Down, down, down.",
+"set": "felt:669",
+"scene": "felt",
+"shot": 669,
+"at": 13.45913043478261,
+"pos": 1160,
+"ink": "cream",
+"first": 318,
+"frames": 50
+},
+{
+"line": "Glug, glug, glug. Ahhh!",
+"set": "felt:670",
+"scene": "felt",
+"shot": 670,
+"at": 15.113478260869567,
+"pos": 130,
+"ink": "cream",
+"first": 358,
+"frames": 68
+},
+{
+"line": "He climbed out. And there was the dog.",
+"set": "felt:671",
+"scene": "felt",
+"shot": 671,
+"at": 17.522608695652174,
+"pos": 130,
+"ink": "ink",
+"first": 416,
+"frames": 101
+},
+{
+"line": "He was so thirsty, he was licking the mud.",
+"set": "felt:672",
+"scene": "felt",
+"shot": 672,
+"at": 21.35086956521739,
+"pos": 130,
+"ink": "ink",
+"first": 507,
+"frames": 120
+},
+{
+"line": "The man said: this dog feels just like I felt!",
+"set": "felt:673",
+"scene": "felt",
+"shot": 673,
+"at": 25.93391304347826,
+"pos": 130,
+"ink": "ink",
+"first": 617,
+"frames": 131
+},
+{
+"line": "But how do you carry water to a dog?",
+"set": "felt:674",
+"scene": "felt",
+"shot": 674,
+"at": 30.95173913043478,
+"pos": 130,
+"ink": "ink",
+"first": 738,
+"frames": 112
+},
+{
+"line": "In your hands? Drip, drip. No.",
+"set": "felt:675",
+"scene": "felt",
+"shot": 675,
+"at": 35.21478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 840,
+"frames": 81
+},
+{
+"line": "In your pocket? No!",
+"set": "felt:676",
+"scene": "felt",
+"shot": 676,
+"at": 38.173478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 911,
+"frames": 60
+},
+{
+"line": "In your shoe?",
+"set": "felt:677",
+"scene": "felt",
+"shot": 677,
+"at": 40.262608695652176,
+"pos": 130,
+"ink": "ink",
+"first": 961,
+"frames": 58
+},
+{
+"line": "Yes! In his shoe!",
+"set": "felt:678",
+"scene": "felt",
+"shot": 678,
+"at": 42.23695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 1009,
+"frames": 60
+},
+{
+"line": "He filled it up,",
+"set": "felt:679",
+"scene": "felt",
+"shot": 679,
+"at": 44.32608695652174,
+"pos": 130,
+"ink": "cream",
+"first": 1059,
+"frames": 60
+},
+{
+"line": "and he held it in his teeth. Yuck!",
+"set": "felt:680",
+"scene": "felt",
+"shot": 680,
+"at": 46.41521739130435,
+"pos": 130,
+"ink": "cream",
+"first": 1109,
+"frames": 102
+},
+{
+"line": "Up, up, up.",
+"set": "felt:681",
+"scene": "felt",
+"shot": 681,
+"at": 50.24347826086957,
+"pos": 1160,
+"ink": "cream",
+"first": 1201,
+"frames": 57
+},
+{
+"line": "Slurp, slurp, slurp!",
+"set": "felt:682",
+"scene": "felt",
+"shot": 682,
+"at": 52.21782608695653,
+"pos": 130,
+"ink": "ink",
+"first": 1248,
+"frames": 58
+},
+{
+"line": "The Prophet, peace be upon him, told this story.",
+"set": "felt:683",
+"scene": "felt",
+"shot": 683,
+"at": 54.19217391304348,
+"pos": 130,
+"ink": "cream",
+"first": 1296,
+"frames": 112
+},
+{
+"line": "He said: God thanked that man, and forgave him.",
+"set": "felt:684",
+"scene": "felt",
+"shot": 684,
+"at": 58.45521739130435,
+"pos": 130,
+"ink": "cream",
+"first": 1398,
+"frames": 120
+},
+{
+"line": "People asked: is there a reward for helping animals?",
+"set": "felt:685",
+"scene": "felt",
+"shot": 685,
+"at": 63.03826086956522,
+"pos": 130,
+"ink": "ink",
+"first": 1508,
+"frames": 112
+},
+{
+"line": "He said: for every living thing.",
+"set": "felt:686",
+"scene": "felt",
+"shot": 686,
+"at": 67.30130434782609,
+"pos": 130,
+"ink": "ink",
+"first": 1610,
+"frames": 89
+},
+{
+"line": "So who is thirsty near you?",
+"set": "felt:687",
+"scene": "felt",
+"shot": 687,
+"at": 70.58,
+"pos": 130,
+"ink": "ink",
+"first": 1689,
+"frames": 81
+},
+{
+"line": "Go and look.",
+"set": "felt:688",
+"scene": "felt",
+"shot": 688,
+"at": 73.53869565217391,
+"pos": 130,
+"ink": "ink",
+"first": 1760,
+"frames": 50
+},
+{
+"line": "And you can use a bowl. Keep your shoes on.",
+"set": "felt:689",
+"scene": "felt",
+"shot": 689,
+"at": 75.19304347826088,
+"pos": 130,
+"ink": "ink",
+"first": 1800,
+"frames": 185
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Hah, hah, hah, hah.",
+"sub": "هَهْ، هَهْ، هَهْ، هَهْ.",
+"at": 0.0,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "This dog is very, very, very thirsty.",
+"sub": "هذا الكلب عطشان جدًّا جدًّا جدًّا.",
+"at": 2.089,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "A man was walking, and he was so thirsty.",
+"sub": "كان رجل يمشي، وقد اشتدّ عليه العطش.",
+"at": 5.803,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He found a well, and climbed down.",
+"sub": "فوجد بئرًا فنزل فيها.",
+"at": 10.066,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Down, down, down.",
+"sub": "ينزل، وينزل، وينزل.",
+"at": 13.459,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Glug, glug, glug. Ahhh!",
+"sub": "بُق، بُق، بُق. آآه!",
+"at": 15.113,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "He climbed out. And there was the dog.",
+"sub": "ثم خرج، فإذا هو بكلب يلهث.",
+"at": 17.523,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "He was so thirsty, he was licking the mud.",
+"sub": "يأكل التراب المبلّل من شدّة العطش.",
+"at": 21.351,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The man said: this dog feels just like I felt!",
+"sub": "قال الرجل: لقد بلغ هذا مثل الذي بلغ بي!",
+"at": 25.934,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "But how do you carry water to a dog?",
+"sub": "لكن كيف تحمل الماء إلى كلب؟",
+"at": 30.952,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "In your hands? Drip, drip. No.",
+"sub": "في يديك؟ يقطر، يقطر. لا.",
+"at": 35.215,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "In your pocket? No!",
+"sub": "في جيبك؟ لا!",
+"at": 38.173,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "In your shoe?",
+"sub": "في حذائك؟",
+"at": 40.263,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Yes! In his shoe!",
+"sub": "نعم! في حذائه!",
+"at": 42.237,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "He filled it up,",
+"sub": "ملأه ماءً،",
+"at": 44.326,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "and he held it in his teeth. Yuck!",
+"sub": "ثم أمسكه بفمه. يَع!",
+"at": 46.415,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Up, up, up.",
+"sub": "يصعد، ويصعد، ويصعد.",
+"at": 50.243,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Slurp, slurp, slurp!",
+"sub": "لَغ، لَغ، لَغ!",
+"at": 52.218,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, told this story.",
+"sub": "روى النبي ﷺ هذه القصة.",
+"at": 54.192,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He said: God thanked that man, and forgave him.",
+"sub": "قال: فشكر الله له، فغفر له.",
+"at": 58.455,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "People asked: is there a reward for helping animals?",
+"sub": "سألوه: وإن لنا في البهائم أجرًا؟",
+"at": 63.038,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He said: for every living thing.",
+"sub": "قال: في كلّ كبد رطبة أجر.",
+"at": 67.301,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So who is thirsty near you?",
+"sub": "فمن العطشان قربك؟",
+"at": 70.58,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Go and look.",
+"sub": "اذهب وانظر.",
+"at": 73.539,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "And you can use a bowl. Keep your shoes on.",
+"sub": "ويمكنك أن تستعمل وعاءً. أبقِ حذاءك في قدمك.",
+"at": 75.193,
+"secs": 4.698
+}
+]
+}

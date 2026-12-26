@@ -1,0 +1,406 @@
+{
+"film": "lantern-seed",
+"fps": 24,
+"frames": 1873,
+"fade": 10,
+"shots": [
+{
+"line": "A girl had a tree. It was this big.",
+"set": "felt:725",
+"scene": "felt",
+"shot": 725,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 107
+},
+{
+"line": "And she wanted to plant it today.",
+"set": "felt:726",
+"scene": "felt",
+"shot": 726,
+"at": 4.26304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 97,
+"frames": 99
+},
+{
+"line": "It is too small, said her brother.",
+"set": "felt:727",
+"scene": "felt",
+"shot": 727,
+"at": 7.976521739130435,
+"pos": 130,
+"ink": "ink",
+"first": 186,
+"frames": 100
+},
+{
+"line": "It will rain, said her uncle.",
+"set": "felt:728",
+"scene": "felt",
+"shot": 728,
+"at": 11.690000000000001,
+"pos": 130,
+"ink": "ink",
+"first": 276,
+"frames": 88
+},
+{
+"line": "It is too late, said everybody.",
+"set": "felt:729",
+"scene": "felt",
+"shot": 729,
+"at": 14.968695652173915,
+"pos": 130,
+"ink": "ink",
+"first": 354,
+"frames": 89
+},
+{
+"line": "Then Grandma came out, with a big spoon.",
+"set": "felt:730",
+"scene": "felt",
+"shot": 730,
+"at": 18.24739130434783,
+"pos": 130,
+"ink": "cream",
+"first": 433,
+"frames": 102
+},
+{
+"line": "Do you know what the Prophet, peace be upon him, said?",
+"set": "felt:731",
+"scene": "felt",
+"shot": 731,
+"at": 22.075652173913046,
+"pos": 130,
+"ink": "cream",
+"first": 525,
+"frames": 141
+},
+{
+"line": "Even if it is the last day of the world,",
+"set": "felt:732",
+"scene": "felt",
+"shot": 732,
+"at": 27.52826086956522,
+"pos": 130,
+"ink": "cream",
+"first": 656,
+"frames": 122
+},
+{
+"line": "and there is a little tree in your hand,",
+"set": "felt:733",
+"scene": "felt",
+"shot": 733,
+"at": 32.22608695652174,
+"pos": 130,
+"ink": "cream",
+"first": 768,
+"frames": 113
+},
+{
+"line": "plant it.",
+"set": "felt:734",
+"scene": "felt",
+"shot": 734,
+"at": 36.48913043478261,
+"pos": 130,
+"ink": "cream",
+"first": 871,
+"frames": 47
+},
+{
+"line": "Even then? Even then!",
+"set": "felt:735",
+"scene": "felt",
+"shot": 735,
+"at": 38.028695652173916,
+"pos": 130,
+"ink": "cream",
+"first": 908,
+"frames": 60
+},
+{
+"line": "So, dig, dig, dig.",
+"set": "felt:736",
+"scene": "felt",
+"shot": 736,
+"at": 40.117826086956526,
+"pos": 130,
+"ink": "ink",
+"first": 958,
+"frames": 60
+},
+{
+"line": "Pop. Pat, pat, pat.",
+"set": "felt:737",
+"scene": "felt",
+"shot": 737,
+"at": 42.20695652173914,
+"pos": 130,
+"ink": "ink",
+"first": 1008,
+"frames": 68
+},
+{
+"line": "The girl grew. The tree grew.",
+"set": "felt:738",
+"scene": "felt",
+"shot": 738,
+"at": 44.61608695652175,
+"pos": 130,
+"ink": "ink",
+"first": 1066,
+"frames": 81
+},
+{
+"line": "The girl grew. The tree grew and grew and grew!",
+"set": "felt:739",
+"scene": "felt",
+"shot": 739,
+"at": 47.574782608695664,
+"pos": 130,
+"ink": "ink",
+"first": 1137,
+"frames": 130
+},
+{
+"line": "A bird ate from it. Peep!",
+"set": "felt:740",
+"scene": "felt",
+"shot": 740,
+"at": 52.59260869565218,
+"pos": 130,
+"ink": "ink",
+"first": 1257,
+"frames": 81
+},
+{
+"line": "A donkey ate from it. Munch!",
+"set": "felt:741",
+"scene": "felt",
+"shot": 741,
+"at": 55.5513043478261,
+"pos": 130,
+"ink": "ink",
+"first": 1328,
+"frames": 81
+},
+{
+"line": "A boy she did not even know. Yum!",
+"set": "felt:742",
+"scene": "felt",
+"shot": 742,
+"at": 58.51000000000001,
+"pos": 130,
+"ink": "ink",
+"first": 1399,
+"frames": 110
+},
+{
+"line": "And every bite was a gift from her.",
+"set": "felt:743",
+"scene": "felt",
+"shot": 743,
+"at": 62.65826086956523,
+"pos": 130,
+"ink": "ink",
+"first": 1499,
+"frames": 102
+},
+{
+"line": "Even when she was asleep.",
+"set": "felt:744",
+"scene": "felt",
+"shot": 744,
+"at": 66.48652173913045,
+"pos": 130,
+"ink": "cream",
+"first": 1591,
+"frames": 78
+},
+{
+"line": "Do you have one seed? One bean?",
+"set": "felt:745",
+"scene": "felt",
+"shot": 745,
+"at": 69.3304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 1659,
+"frames": 91
+},
+{
+"line": "It is not too late.",
+"set": "felt:746",
+"scene": "felt",
+"shot": 746,
+"at": 72.72391304347828,
+"pos": 130,
+"ink": "ink",
+"first": 1740,
+"frames": 133
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "A girl had a tree. It was this big.",
+"sub": "كان عند بنت شجرة. بهذا الحجم.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And she wanted to plant it today.",
+"sub": "وأرادت أن تغرسها اليوم.",
+"at": 4.263,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It is too small, said her brother.",
+"sub": "قال أخوها: إنها صغيرة جدًّا.",
+"at": 7.977,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It will rain, said her uncle.",
+"sub": "وقال عمّها: ستمطر.",
+"at": 11.69,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "It is too late, said everybody.",
+"sub": "وقال الجميع: لقد فات الأوان.",
+"at": 14.969,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Then Grandma came out, with a big spoon.",
+"sub": "ثم خرجت الجدّة ومعها ملعقة كبيرة.",
+"at": 18.247,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Do you know what the Prophet, peace be upon him, said?",
+"sub": "قالت: أتعرفين ماذا قال النبي ﷺ؟",
+"at": 22.076,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Even if it is the last day of the world,",
+"sub": "إن قامت على أحدكم القيامة،",
+"at": 27.528,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "and there is a little tree in your hand,",
+"sub": "وفي يده فسيلة،",
+"at": 32.226,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "plant it.",
+"sub": "فليغرسها.",
+"at": 36.489,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Even then? Even then!",
+"sub": "حتى في ذلك اليوم؟ حتى في ذلك اليوم!",
+"at": 38.029,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "So, dig, dig, dig.",
+"sub": "إذن، احفري، احفري، احفري.",
+"at": 40.118,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Pop. Pat, pat, pat.",
+"sub": "هوب. طَب، طَب، طَب.",
+"at": 42.207,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The girl grew. The tree grew.",
+"sub": "كبرت البنت، وكبرت الشجرة.",
+"at": 44.616,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "The girl grew. The tree grew and grew and grew!",
+"sub": "كبرت البنت، وكبرت الشجرة وكبرت وكبرت!",
+"at": 47.575,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "A bird ate from it. Peep!",
+"sub": "أكل منها عصفور. زِق!",
+"at": 52.593,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A donkey ate from it. Munch!",
+"sub": "وأكل منها حمار. كْرَم!",
+"at": 55.551,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A boy she did not even know. Yum!",
+"sub": "وولد لا تعرفه أصلًا. لذيذ!",
+"at": 58.51,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And every bite was a gift from her.",
+"sub": "وكل لقمة كانت لها صدقة.",
+"at": 62.658,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Even when she was asleep.",
+"sub": "حتى وهي نائمة.",
+"at": 66.487,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Do you have one seed? One bean?",
+"sub": "هل عندك بذرة؟ حبّة فول؟",
+"at": 69.33,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "It is not too late.",
+"sub": "لم يفت الأوان.",
+"at": 72.724,
+"secs": 2.524
+}
+]
+}

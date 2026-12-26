@@ -39,7 +39,7 @@ def build(bpy, ctx):
     # two lamps of its own kind, each with its light, so that one can go out
     fm = K.mat('flamer', '#ff9d3c', 1, emit=26); prof = [(.0001, 0), (.0062, .006), (.0074, .013), (.0052, .024), (.002, .036), (0, .043)]; S['RL'] = {}
     for k, x, y in (('lampa', -.28, .72), ('lampb', .52, .78)):
-        g(k, K.lathe('lamp', [(0, 0), (.036, 0), (.058, .016), (.06, .03), (.034, .042), (.018, .042), (0, .03)], pot, 48, loc=(x, y, .004)), K.lathe('spout', [(.017, 0), (.014, .045), (.009, .05), (0, .05)], pot, 20, loc=(x + .045, y, .028), rot=(0, 1.25, 0))); f = K.lathe('fl', prof, fm, 24, loc=(x + .092, y, .046)); f.visible_shadow = False; g(k, f); S['RL'][k] = (K.point((x + .092, y, .09), 0, '#ff9f4a', .012), f)
+        e = K.empty('lampr', (x, y, .004)); e.scale = (1.315,) * 3; g(k, *K.siraj(par=e)); f = K.lathe('fl', prof, fm, 24, loc=(x + .094, y, .0535)); f.visible_shadow = False; g(k, f); S['RL'][k] = (K.point((x + .092, y, .09), 0, '#ff9f4a', .012), f)
     g('water', K.lathe('basin', [(0, 0), (.09, 0), (.095, .012), (.17, .05), (.21, .10), (.203, .102), (.162, .056), (0, .022)], M['pale'], 96, loc=(-.92, 1.75, .004)), K.lathe('wt', [(0, .078), (.186, .078)], M['water'], 64, loc=(-.92, 1.75, .004)))
     [g('folded', K.box('fd', (.30 - .012 * i, .21 - .01 * i, .022), linen, .010, loc=(-.52 + .004 * i, 1.72, .016 + .023 * i), rot=(0, 0, .10 + .02 * i))) for i in range(4)]
     # the paper of the boycott: worms ate all of it but its first words, "In Your name, O God" (set in code: words.png); the other lines are only stains and holes

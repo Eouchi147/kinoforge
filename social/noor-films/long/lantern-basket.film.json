@@ -1,0 +1,438 @@
+{
+"film": "lantern-basket",
+"fps": 24,
+"frames": 2131,
+"fade": 10,
+"shots": [
+{
+"line": "Shhh. There is a baby in this box.",
+"set": "felt:590",
+"scene": "felt",
+"shot": 590,
+"at": 0.0,
+"pos": 130,
+"ink": "cream",
+"first": 0,
+"frames": 105
+},
+{
+"line": "His name is Moses.",
+"set": "felt:591",
+"scene": "felt",
+"shot": 591,
+"at": 4.148260869565218,
+"pos": 130,
+"ink": "cream",
+"first": 95,
+"frames": 60
+},
+{
+"line": "A cruel king is taking the baby boys away.",
+"set": "felt:592",
+"scene": "felt",
+"shot": 592,
+"at": 6.237391304347826,
+"pos": 130,
+"ink": "cream",
+"first": 145,
+"frames": 120
+},
+{
+"line": "God told his mama: put him in the box,",
+"set": "felt:593",
+"scene": "felt",
+"shot": 593,
+"at": 10.820434782608697,
+"pos": 130,
+"ink": "cream",
+"first": 255,
+"frames": 112
+},
+{
+"line": "and put the box in the river.",
+"set": "felt:594",
+"scene": "felt",
+"shot": 594,
+"at": 15.083478260869565,
+"pos": 130,
+"ink": "cream",
+"first": 357,
+"frames": 91
+},
+{
+"line": "Do not be afraid, and do not be sad.",
+"set": "felt:595",
+"scene": "felt",
+"shot": 595,
+"at": 18.47695652173913,
+"pos": 130,
+"ink": "cream",
+"first": 438,
+"frames": 113
+},
+{
+"line": "He will come back to you.",
+"set": "felt:596",
+"scene": "felt",
+"shot": 596,
+"at": 22.74,
+"pos": 130,
+"ink": "cream",
+"first": 541,
+"frames": 88
+},
+{
+"line": "Splash. Rock, rock, rock.",
+"set": "felt:597",
+"scene": "felt",
+"shot": 597,
+"at": 26.01869565217391,
+"pos": 130,
+"ink": "cream",
+"first": 619,
+"frames": 61
+},
+{
+"line": "And his big sister followed, far, far behind.",
+"set": "felt:598",
+"scene": "felt",
+"shot": 598,
+"at": 28.107826086956518,
+"pos": 130,
+"ink": "cream",
+"first": 670,
+"frames": 109
+},
+{
+"line": "Bump. Where did he stop?",
+"set": "felt:599",
+"scene": "felt",
+"shot": 599,
+"at": 32.256086956521735,
+"pos": 130,
+"ink": "cream",
+"first": 769,
+"frames": 71
+},
+{
+"line": "At the king's own house! Oh no!",
+"set": "felt:600",
+"scene": "felt",
+"shot": 600,
+"at": 34.779999999999994,
+"pos": 130,
+"ink": "cream",
+"first": 830,
+"frames": 99
+},
+{
+"line": "But the king's wife looked in, and she loved him.",
+"set": "felt:601",
+"scene": "felt",
+"shot": 601,
+"at": 38.49347826086956,
+"pos": 130,
+"ink": "cream",
+"first": 919,
+"frames": 123
+},
+{
+"line": "Do not hurt him, she said. Let us keep him!",
+"set": "felt:602",
+"scene": "felt",
+"shot": 602,
+"at": 43.191304347826076,
+"pos": 130,
+"ink": "cream",
+"first": 1032,
+"frames": 130
+},
+{
+"line": "Now the baby was hungry. Waaah!",
+"set": "felt:603",
+"scene": "felt",
+"shot": 603,
+"at": 48.2091304347826,
+"pos": 130,
+"ink": "ink",
+"first": 1152,
+"frames": 81
+},
+{
+"line": "A lady came to feed him. No!",
+"set": "felt:604",
+"scene": "felt",
+"shot": 604,
+"at": 51.16782608695652,
+"pos": 130,
+"ink": "ink",
+"first": 1223,
+"frames": 91
+},
+{
+"line": "Another lady came. No, no!",
+"set": "felt:605",
+"scene": "felt",
+"shot": 605,
+"at": 54.56130434782608,
+"pos": 130,
+"ink": "ink",
+"first": 1304,
+"frames": 71
+},
+{
+"line": "And another. No, no, no!",
+"set": "felt:606",
+"scene": "felt",
+"shot": 606,
+"at": 57.08521739130434,
+"pos": 130,
+"ink": "ink",
+"first": 1365,
+"frames": 78
+},
+{
+"line": "Then his sister said: I know a family for him!",
+"set": "felt:607",
+"scene": "felt",
+"shot": 607,
+"at": 59.9291304347826,
+"pos": 130,
+"ink": "ink",
+"first": 1433,
+"frames": 123
+},
+{
+"line": "And who did she bring?",
+"set": "felt:608",
+"scene": "felt",
+"shot": 608,
+"at": 64.62695652173912,
+"pos": 130,
+"ink": "ink",
+"first": 1546,
+"frames": 78
+},
+{
+"line": "His very own mama.",
+"set": "felt:609",
+"scene": "felt",
+"shot": 609,
+"at": 67.47086956521737,
+"pos": 130,
+"ink": "cream",
+"first": 1614,
+"frames": 142
+},
+{
+"line": "God had said: he will come back to you.",
+"set": "felt:610",
+"scene": "felt",
+"shot": 610,
+"at": 72.95347826086955,
+"pos": 130,
+"ink": "cream",
+"first": 1746,
+"frames": 180
+},
+{
+"line": "Who carries you to bed tonight?",
+"set": "felt:611",
+"scene": "felt",
+"shot": 611,
+"at": 80.06043478260867,
+"pos": 130,
+"ink": "cream",
+"first": 1916,
+"frames": 81
+},
+{
+"line": "Hold on tight. A little longer.",
+"set": "felt:612",
+"scene": "felt",
+"shot": 612,
+"at": 83.01913043478258,
+"pos": 130,
+"ink": "cream",
+"first": 1987,
+"frames": 144
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Shhh. There is a baby in this box.",
+"sub": "ششش. في هذا الصندوق رضيع.",
+"at": 0.0,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "His name is Moses.",
+"sub": "اسمه موسى عليه السلام.",
+"at": 4.148,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "A cruel king is taking the baby boys away.",
+"sub": "وهناك ملك ظالم يأخذ الأولاد الرضّع.",
+"at": 6.237,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "God told his mama: put him in the box,",
+"sub": "فألهم الله أمّه أن تضعه في صندوق،",
+"at": 10.82,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "and put the box in the river.",
+"sub": "وأن تُلقي الصندوق في النهر.",
+"at": 15.083,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Do not be afraid, and do not be sad.",
+"sub": "وقال لها: لا تخافي ولا تحزني،",
+"at": 18.477,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He will come back to you.",
+"sub": "إنّا رادّوه إليك.",
+"at": 22.74,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Splash. Rock, rock, rock.",
+"sub": "طِش. يهتزّ، يهتزّ، يهتزّ.",
+"at": 26.019,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And his big sister followed, far, far behind.",
+"sub": "وأخته الكبيرة تتبعه من بعيد، بعيد.",
+"at": 28.108,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Bump. Where did he stop?",
+"sub": "طَق. أين توقّف؟",
+"at": 32.256,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "At the king's own house! Oh no!",
+"sub": "عند بيت الملك نفسه! يا إلهي!",
+"at": 34.78,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But the king's wife looked in, and she loved him.",
+"sub": "لكن امرأة الملك رأته فأحبّته.",
+"at": 38.493,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Do not hurt him, she said. Let us keep him!",
+"sub": "قالت: قرّة عين لي ولك، لا تقتلوه!",
+"at": 43.191,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Now the baby was hungry. Waaah!",
+"sub": "ثم جاع الرضيع. واااع!",
+"at": 48.209,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A lady came to feed him. No!",
+"sub": "جاءت امرأة لترضعه. لا!",
+"at": 51.168,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Another lady came. No, no!",
+"sub": "وجاءت أخرى. لا، لا!",
+"at": 54.561,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And another. No, no, no!",
+"sub": "وأخرى. لا، لا، لا!",
+"at": 57.085,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Then his sister said: I know a family for him!",
+"sub": "فقالت أخته: هل أدلّكم على أهل بيت يكفلونه لكم؟",
+"at": 59.929,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And who did she bring?",
+"sub": "فبمن جاءت؟",
+"at": 64.627,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "His very own mama.",
+"sub": "بأمّه هو.",
+"at": 67.471,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And he drank, and drank, and drank.",
+"sub": "فشرب، وشرب، وشرب.",
+"at": 69.56,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "God had said: he will come back to you.",
+"sub": "قال الله لها: إنّا رادّوه إليك.",
+"at": 72.953,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And God keeps His promise.",
+"sub": "ووعد الله حقّ.",
+"at": 77.217,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Who carries you to bed tonight?",
+"sub": "من يحملك إلى سريرك الليلة؟",
+"at": 80.06,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Hold on tight. A little longer.",
+"sub": "تمسّك به جيدًا. وابقَ قليلًا.",
+"at": 83.019,
+"secs": 2.959
+}
+]
+}

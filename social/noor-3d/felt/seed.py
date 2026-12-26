@@ -36,7 +36,7 @@ def _f(T, t, u, L): g, G = _duo(T, t, u); g.look(0, -.45).face(.4, 0, t); T['LA'
 V(733, 'gn', ((.35, -2.6, .85), (.33, -.3, .72)), ((.35, -2.2, .78), (.35, -.4, .62)), focus=(.38, -.65, .55), secs=2.2, f=_f)
 def _f(T, t, u, L): g, G = _duo(T, t, u); G.look(.35, -.1).face(1, 1 if u > .45 else 0, t); g.look(-.55, .1).face(.3 + .7 * ease(.4, .7, u), 0, t)
 V(734, 'gn', ((-.05, -3.0, 1.0), (.0, 0, 1.12)), ((-.05, -2.7, 1.0), (.0, 0, 1.08)), secs=1.4, step=2, f=_f)
-V(735, 'gn', ((-.05, -2.9, 1.0), (.0, 0, 1.12)), ((.0, -2.4, 1.0), (.05, 0, 1.06)), secs=2., step=2, f=lambda T, t, u, L: (_f(T, t, 1, L), T['g'].face(1, 0, t, .3 if u < .4 else None), T['g'].ears(.2 * math.sin(t * 9))))
+V(735, 'gn', ((-.05, -2.9, 1.0), (.0, 0, 1.12)), ((.0, -2.4, 1.0), (.05, 0, 1.06)), secs=2., step=2, f=lambda T, t, u, L, _f=_f: (_f(T, t, 1, L), T['g'].face(1, 0, t, .3 if u < .4 else None), T['g'].ears(.2 * math.sin(t * 9))))
 def _f(T, t, u, L):
     T['eve'](.35); T['hole'].location = (.15, -.35, 0); q = (t * 1.5) % 1; dg = math.sin(q * 2 * math.pi); g = T['g'].at(-.42, -.25, 0, .15); g.b.rotation_euler = (0, .28 + .12 * dg, 0); g.wave(1.1 + .3 * dg, 1.1 + .3 * dg, -.15, -.15).look(0, -.35).face(.9, 0, t); T['spn'].location = (.12 + .05 * dg, -.35, .14 + .10 * dg); T['spn'].rotation_euler = (0, -.65 + .3 * dg, 0); p = T['un'].at(1.02, .55, 0, US - .55); p.wave(1.9, .2, .05, .1).look(-.35, -.2).face(.3, 0, t, .4 if u > .5 else None); T['umb'](1.12, .10, .85, 1., .0)
     for i, o in enumerate(T['ea']): k = (t * 1.5 + i / 24) % 1; o.location = (.15 + .95 * k + .10 * math.sin(i * 2), -.32 + .45 * k + .1 * math.cos(i * 3), .15 + 5.6 * k - 4.0 * k * k) if k < .98 else (0, -40, 0)

@@ -1,0 +1,449 @@
+{
+"film": "lantern-hoopoe",
+"fps": 24,
+"frames": 2172,
+"fade": 10,
+"shots": [
+{
+"line": "King Solomon was counting his birds.",
+"set": "felt:695",
+"scene": "felt",
+"shot": 695,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 76
+},
+{
+"line": "One, two, three. Someone is missing!",
+"set": "felt:696",
+"scene": "felt",
+"shot": 696,
+"at": 2.958695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 66,
+"frames": 81
+},
+{
+"line": "Where is the hoopoe?",
+"set": "felt:697",
+"scene": "felt",
+"shot": 697,
+"at": 5.917391304347826,
+"pos": 130,
+"ink": "ink",
+"first": 137,
+"frames": 68
+},
+{
+"line": "A hoopoe is a little bird with a crown of feathers.",
+"set": "felt:698",
+"scene": "felt",
+"shot": 698,
+"at": 8.326521739130435,
+"pos": 130,
+"ink": "ink",
+"first": 195,
+"frames": 133
+},
+{
+"line": "And he was very late.",
+"set": "felt:699",
+"scene": "felt",
+"shot": 699,
+"at": 13.459130434782608,
+"pos": 130,
+"ink": "ink",
+"first": 318,
+"frames": 78
+},
+{
+"line": "He had better have a good reason, said the king.",
+"set": "felt:700",
+"scene": "felt",
+"shot": 700,
+"at": 16.303043478260868,
+"pos": 130,
+"ink": "ink",
+"first": 386,
+"frames": 131
+},
+{
+"line": "Flap, flap, flap!",
+"set": "felt:701",
+"scene": "felt",
+"shot": 701,
+"at": 21.32086956521739,
+"pos": 130,
+"ink": "ink",
+"first": 507,
+"frames": 49
+},
+{
+"line": "Here he comes, out of breath.",
+"set": "felt:702",
+"scene": "felt",
+"shot": 702,
+"at": 22.975217391304348,
+"pos": 130,
+"ink": "ink",
+"first": 546,
+"frames": 81
+},
+{
+"line": "I know something that you don't know!",
+"set": "felt:703",
+"scene": "felt",
+"shot": 703,
+"at": 25.93391304347826,
+"pos": 130,
+"ink": "ink",
+"first": 617,
+"frames": 100
+},
+{
+"line": "I flew far away, to a land with a queen.",
+"set": "felt:704",
+"scene": "felt",
+"shot": 704,
+"at": 29.647391304347824,
+"pos": 130,
+"ink": "ink",
+"first": 707,
+"frames": 122
+},
+{
+"line": "She has a huge throne.",
+"set": "felt:705",
+"scene": "felt",
+"shot": 705,
+"at": 34.345217391304345,
+"pos": 130,
+"ink": "cream",
+"first": 819,
+"frames": 71
+},
+{
+"line": "But her people bow to the sun.",
+"set": "felt:706",
+"scene": "felt",
+"shot": 706,
+"at": 36.869130434782605,
+"pos": 130,
+"ink": "ink",
+"first": 880,
+"frames": 91
+},
+{
+"line": "They forgot the One who made the sun!",
+"set": "felt:707",
+"scene": "felt",
+"shot": 707,
+"at": 40.26260869565217,
+"pos": 130,
+"ink": "ink",
+"first": 961,
+"frames": 110
+},
+{
+"line": "The king did not shout.",
+"set": "felt:708",
+"scene": "felt",
+"shot": 708,
+"at": 44.41086956521739,
+"pos": 130,
+"ink": "ink",
+"first": 1061,
+"frames": 70
+},
+{
+"line": "He said: let us see if you are telling the truth.",
+"set": "felt:709",
+"scene": "felt",
+"shot": 709,
+"at": 46.93478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 1121,
+"frames": 134
+},
+{
+"line": "Take her this letter.",
+"set": "felt:710",
+"scene": "felt",
+"shot": 710,
+"at": 52.06739130434782,
+"pos": 130,
+"ink": "ink",
+"first": 1245,
+"frames": 67
+},
+{
+"line": "So the little bird carried the letter over the mountains.",
+"set": "felt:711",
+"scene": "felt",
+"shot": 711,
+"at": 54.47652173913043,
+"pos": 130,
+"ink": "ink",
+"first": 1302,
+"frames": 123
+},
+{
+"line": "And dropped it right in front of the queen.",
+"set": "felt:712",
+"scene": "felt",
+"shot": 712,
+"at": 59.17434782608696,
+"pos": 130,
+"ink": "cream",
+"first": 1415,
+"frames": 120
+},
+{
+"line": "She read it. She came to see.",
+"set": "felt:713",
+"scene": "felt",
+"shot": 713,
+"at": 63.75739130434783,
+"pos": 130,
+"ink": "ink",
+"first": 1525,
+"frames": 92
+},
+{
+"line": "And in the end, she said:",
+"set": "felt:714",
+"scene": "felt",
+"shot": 714,
+"at": 67.15086956521739,
+"pos": 130,
+"ink": "ink",
+"first": 1607,
+"frames": 201
+},
+{
+"line": "One small bird told the truth,",
+"set": "felt:715",
+"scene": "felt",
+"shot": 715,
+"at": 75.12739130434782,
+"pos": 130,
+"ink": "ink",
+"first": 1798,
+"frames": 81
+},
+{
+"line": "and a queen found her way to God.",
+"set": "felt:716",
+"scene": "felt",
+"shot": 716,
+"at": 78.08608695652174,
+"pos": 130,
+"ink": "cream",
+"first": 1869,
+"frames": 110
+},
+{
+"line": "When you are late, say what happened.",
+"set": "felt:717",
+"scene": "felt",
+"shot": 717,
+"at": 82.23434782608695,
+"pos": 130,
+"ink": "ink",
+"first": 1969,
+"frames": 91
+},
+{
+"line": "Just say the truth.",
+"set": "felt:718",
+"scene": "felt",
+"shot": 718,
+"at": 85.62782608695652,
+"pos": 130,
+"ink": "ink",
+"first": 2050,
+"frames": 122
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "King Solomon was counting his birds.",
+"sub": "كان سليمان يتفقّد الطير.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One, two, three. Someone is missing!",
+"sub": "واحد، اثنان، ثلاثة. هناك من هو غائب!",
+"at": 2.959,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Where is the hoopoe?",
+"sub": "أين الهدهد؟",
+"at": 5.917,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "A hoopoe is a little bird with a crown of feathers.",
+"sub": "الهدهد طائر صغير على رأسه تاج من ريش.",
+"at": 8.327,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "And he was very late.",
+"sub": "وقد تأخّر كثيرًا.",
+"at": 13.459,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He had better have a good reason, said the king.",
+"sub": "قال الملك: ليأتينّي بعذر واضح.",
+"at": 16.303,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Flap, flap, flap!",
+"sub": "رفرف، رفرف!",
+"at": 21.321,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Here he comes, out of breath.",
+"sub": "ها هو قادم، وقد تعب.",
+"at": 22.975,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "I know something that you don't know!",
+"sub": "أحطت بما لم تحط به!",
+"at": 25.934,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "I flew far away, to a land with a queen.",
+"sub": "طرت بعيدًا إلى أرض تحكمها ملكة.",
+"at": 29.647,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "She has a huge throne.",
+"sub": "ولها عرش عظيم.",
+"at": 34.345,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "But her people bow to the sun.",
+"sub": "لكن قومها يسجدون للشمس.",
+"at": 36.869,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "They forgot the One who made the sun!",
+"sub": "ونسوا الذي خلق الشمس!",
+"at": 40.263,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The king did not shout.",
+"sub": "لم يصرخ الملك.",
+"at": 44.411,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He said: let us see if you are telling the truth.",
+"sub": "قال: سننظر أصدقت أم كنت من الكاذبين.",
+"at": 46.935,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "Take her this letter.",
+"sub": "اذهب بكتابي هذا.",
+"at": 52.067,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "So the little bird carried the letter over the mountains.",
+"sub": "فحمل الطائر الصغير الرسالة فوق الجبال.",
+"at": 54.477,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "And dropped it right in front of the queen.",
+"sub": "وألقاها أمام الملكة.",
+"at": 59.174,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "She read it. She came to see.",
+"sub": "قرأتها، وجاءت لترى.",
+"at": 63.757,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And in the end, she said:",
+"sub": "وفي النهاية قالت:",
+"at": 67.151,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "now I believe, with Solomon, in the Lord of everything.",
+"sub": "أسلمت مع سليمان لله ربّ العالمين.",
+"at": 70.11,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "One small bird told the truth,",
+"sub": "طائر صغير واحد قال الصدق،",
+"at": 75.127,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "and a queen found her way to God.",
+"sub": "فعرفت ملكة طريقها إلى الله.",
+"at": 78.086,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "When you are late, say what happened.",
+"sub": "حين تتأخّر، قل ما حدث.",
+"at": 82.234,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Just say the truth.",
+"sub": "قل الصدق فقط.",
+"at": 85.628,
+"secs": 2.089
+}
+]
+}

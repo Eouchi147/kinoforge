@@ -1,0 +1,404 @@
+{
+"film": "lantern-hands",
+"fps": 24,
+"frames": 1785,
+"fade": 10,
+"shots": [
+{
+"line": "SQUISH!",
+"set": "felt:400",
+"scene": "felt",
+"shot": 400,
+"at": 0.0,
+"pos": 130,
+"ink": "cream",
+"first": 0,
+"frames": 24
+},
+{
+"line": "Who stepped on my elephant?",
+"set": "felt:401",
+"scene": "felt",
+"shot": 401,
+"at": 0.7847826086956522,
+"pos": 130,
+"ink": "ink",
+"first": 14,
+"frames": 78
+},
+{
+"line": "Papa did. Oops.",
+"set": "felt:402",
+"scene": "felt",
+"shot": 402,
+"at": 3.628695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 82,
+"frames": 57
+},
+{
+"line": "Now it is time to pray.",
+"set": "felt:403",
+"scene": "felt",
+"shot": 403,
+"at": 5.6030434782608705,
+"pos": 130,
+"ink": "ink",
+"first": 129,
+"frames": 139
+},
+{
+"line": "The face. Splash!",
+"set": "felt:404",
+"scene": "felt",
+"shot": 404,
+"at": 10.970869565217393,
+"pos": 130,
+"ink": "ink",
+"first": 258,
+"frames": 50
+},
+{
+"line": "These eyes peeked at Mama's present.",
+"set": "felt:405",
+"scene": "felt",
+"shot": 405,
+"at": 12.62521739130435,
+"pos": 130,
+"ink": "ink",
+"first": 298,
+"frames": 128
+},
+{
+"line": "The hands. Splash!",
+"set": "felt:406",
+"scene": "felt",
+"shot": 406,
+"at": 17.55826086956522,
+"pos": 130,
+"ink": "ink",
+"first": 416,
+"frames": 50
+},
+{
+"line": "These hands took the very last biscuit.",
+"set": "felt:407",
+"scene": "felt",
+"shot": 407,
+"at": 19.21260869565218,
+"pos": 130,
+"ink": "ink",
+"first": 456,
+"frames": 139
+},
+{
+"line": "The feet. Splash!",
+"set": "felt:408",
+"scene": "felt",
+"shot": 408,
+"at": 24.580434782608698,
+"pos": 130,
+"ink": "ink",
+"first": 585,
+"frames": 50
+},
+{
+"line": "And we know what these feet did.",
+"set": "felt:409",
+"scene": "felt",
+"shot": 409,
+"at": 26.234782608695653,
+"pos": 130,
+"ink": "ink",
+"first": 625,
+"frames": 138
+},
+{
+"line": "The Prophet, peace be upon him, told us:",
+"set": "felt:410",
+"scene": "felt",
+"shot": 410,
+"at": 31.602608695652172,
+"pos": 130,
+"ink": "ink",
+"first": 753,
+"frames": 173
+},
+{
+"line": "the wrong things go away with the water,",
+"set": "felt:411",
+"scene": "felt",
+"shot": 411,
+"at": 38.38956521739131,
+"pos": 130,
+"ink": "ink",
+"first": 916,
+"frames": 181
+},
+{
+"line": "Plop.",
+"set": "felt:412",
+"scene": "felt",
+"shot": 412,
+"at": 45.49652173913044,
+"pos": 130,
+"ink": "ink",
+"first": 1087,
+"frames": 118
+},
+{
+"line": "But my elephant was still flat.",
+"set": "felt:413",
+"scene": "felt",
+"shot": 413,
+"at": 49.99478260869566,
+"pos": 130,
+"ink": "ink",
+"first": 1195,
+"frames": 89
+},
+{
+"line": "Knock, knock.",
+"set": "felt:414",
+"scene": "felt",
+"shot": 414,
+"at": 53.273478260869574,
+"pos": 130,
+"ink": "ink",
+"first": 1274,
+"frames": 39
+},
+{
+"line": "Sorry about your elephant, said Papa.",
+"set": "felt:415",
+"scene": "felt",
+"shot": 415,
+"at": 54.49304347826088,
+"pos": 130,
+"ink": "ink",
+"first": 1303,
+"frames": 210
+},
+{
+"line": "Then we made him again. With bigger ears!",
+"set": "felt:416",
+"scene": "felt",
+"shot": 416,
+"at": 62.81956521739132,
+"pos": 130,
+"ink": "ink",
+"first": 1503,
+"frames": 109
+},
+{
+"line": "And now Papa walks like this.",
+"set": "felt:417",
+"scene": "felt",
+"shot": 417,
+"at": 66.96782608695653,
+"pos": 130,
+"ink": "ink",
+"first": 1602,
+"frames": 183
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "SQUISH!",
+"sub": "فِشّ!",
+"at": 0.0,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Who stepped on my elephant?",
+"sub": "من داس على فيلي؟",
+"at": 0.785,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Papa did. Oops.",
+"sub": "إنه أبي. أوه.",
+"at": 3.629,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Now it is time to pray.",
+"sub": "والآن، حان وقت الصلاة.",
+"at": 5.603,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And first, Papa washes.",
+"sub": "وقبل الصلاة، يتوضّأ أبي.",
+"at": 8.562,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The face. Splash!",
+"sub": "الوجه. طِش!",
+"at": 10.971,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "These eyes peeked at Mama's present.",
+"sub": "هاتان العينان اختلستا النظر إلى هدية أمّي.",
+"at": 12.625,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Drip, drip, drop.",
+"sub": "تِك، تِك، تَك.",
+"at": 15.584,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The hands. Splash!",
+"sub": "اليدان. طِش!",
+"at": 17.558,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "These hands took the very last biscuit.",
+"sub": "هاتان اليدان أخذتا آخر بسكويتة.",
+"at": 19.213,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Drip, drip, drop.",
+"sub": "تِك، تِك، تَك.",
+"at": 22.606,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The feet. Splash!",
+"sub": "القدمان. طِش!",
+"at": 24.58,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "And we know what these feet did.",
+"sub": "ونحن نعرف ماذا فعلت هاتان القدمان.",
+"at": 26.235,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Drip, drip, drop.",
+"sub": "تِك، تِك، تَك.",
+"at": 29.628,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, told us:",
+"sub": "أخبرنا النبي ﷺ",
+"at": 31.603,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "when a Muslim washes like this,",
+"sub": "أن المسلم إذا توضّأ،",
+"at": 35.431,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "the wrong things go away with the water,",
+"sub": "خرجت خطاياه مع الماء،",
+"at": 38.39,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "or with the very last drop.",
+"sub": "أو مع آخر قطر الماء.",
+"at": 42.218,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Plop.",
+"sub": "بْلُب.",
+"at": 45.497,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "I looked in the bowl. All gone!",
+"sub": "نظرتُ في الإناء. ذهبت كلها!",
+"at": 46.281,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But my elephant was still flat.",
+"sub": "لكنّ فيلي ما زال مسطّحًا.",
+"at": 49.995,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Knock, knock.",
+"sub": "طُق، طُق.",
+"at": 53.273,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Sorry about your elephant, said Papa.",
+"sub": "قال أبي: سامحني، لقد دُستُ على فيلك.",
+"at": 54.493,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "I thought about it.",
+"sub": "فكّرتُ في الأمر.",
+"at": 57.452,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "I thought about it some more.",
+"sub": "وفكّرتُ أكثر.",
+"at": 59.541,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Then we made him again. With bigger ears!",
+"sub": "ثم صنعناه من جديد. بأذنين أكبر!",
+"at": 62.82,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And now Papa walks like this.",
+"sub": "والآن، يمشي أبي هكذا.",
+"at": 66.968,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Tip. Tip. Tip.",
+"sub": "تِك. تِك. تِك.",
+"at": 69.927,
+"secs": 1.654
+}
+]
+}

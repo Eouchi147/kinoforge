@@ -1,0 +1,314 @@
+{
+"film": "lantern-nughayr",
+"fps": 24,
+"frames": 1840,
+"fade": 10,
+"shots": [
+{
+"line": "There was a little boy in Madinah.",
+"set": "felt:550",
+"scene": "felt",
+"shot": 550,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 86
+},
+{
+"line": "And he had a tiny pet bird.",
+"set": "felt:551",
+"scene": "felt",
+"shot": 551,
+"at": 3.3934782608695655,
+"pos": 130,
+"ink": "ink",
+"first": 76,
+"frames": 160
+},
+{
+"line": "The Prophet, peace be upon him,",
+"set": "felt:552",
+"scene": "felt",
+"shot": 552,
+"at": 9.630869565217392,
+"pos": 130,
+"ink": "ink",
+"first": 226,
+"frames": 312
+},
+{
+"line": "One day he came in,",
+"set": "felt:553",
+"scene": "felt",
+"shot": 553,
+"at": 22.220434782608695,
+"pos": 130,
+"ink": "ink",
+"first": 528,
+"frames": 152
+},
+{
+"line": "What is wrong with him? he asked.",
+"set": "felt:554",
+"scene": "felt",
+"shot": 554,
+"at": 28.13782608695652,
+"pos": 130,
+"ink": "ink",
+"first": 670,
+"frames": 150
+},
+{
+"line": "Some grown ups would say: it is only a bird.",
+"set": "felt:555",
+"scene": "felt",
+"shot": 555,
+"at": 33.94043478260869,
+"pos": 130,
+"ink": "ink",
+"first": 810,
+"frames": 191
+},
+{
+"line": "But he sat down with him.",
+"set": "felt:556",
+"scene": "felt",
+"shot": 556,
+"at": 41.482173913043475,
+"pos": 130,
+"ink": "ink",
+"first": 991,
+"frames": 81
+},
+{
+"line": "And he made a little rhyme, just for him.",
+"set": "felt:557",
+"scene": "felt",
+"shot": 557,
+"at": 44.44086956521739,
+"pos": 130,
+"ink": "ink",
+"first": 1062,
+"frames": 303
+},
+{
+"line": "And he listened.",
+"set": "felt:558",
+"scene": "felt",
+"shot": 558,
+"at": 56.68043478260869,
+"pos": 130,
+"ink": "ink",
+"first": 1355,
+"frames": 50
+},
+{
+"line": "And the boy felt a little bit better.",
+"set": "felt:559",
+"scene": "felt",
+"shot": 559,
+"at": 58.33478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 1395,
+"frames": 110
+},
+{
+"line": "When your friend is sad about something small,",
+"set": "felt:560",
+"scene": "felt",
+"shot": 560,
+"at": 62.48304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 1495,
+"frames": 101
+},
+{
+"line": "remember, for him it is big.",
+"set": "felt:561",
+"scene": "felt",
+"shot": 561,
+"at": 66.31130434782608,
+"pos": 130,
+"ink": "ink",
+"first": 1586,
+"frames": 81
+},
+{
+"line": "Sit down next to him, and ask:",
+"set": "felt:562",
+"scene": "felt",
+"shot": 562,
+"at": 69.27,
+"pos": 130,
+"ink": "ink",
+"first": 1657,
+"frames": 183
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "There was a little boy in Madinah.",
+"sub": "كان في المدينة صبيّ صغير.",
+"at": 0.0,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And he had a tiny pet bird.",
+"sub": "وكان عنده عصفور صغير.",
+"at": 3.393,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He loved it so much.",
+"sub": "وكان يحبّه كثيرًا.",
+"at": 6.787,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him,",
+"sub": "وكان النبي ﷺ",
+"at": 9.631,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "used to visit his family.",
+"sub": "يزور أهله.",
+"at": 12.59,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He was a very busy man.",
+"sub": "كان مشغولًا جدًّا.",
+"at": 15.113,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But he always had time for the boy.",
+"sub": "لكنه كان يجد وقتًا للصبي.",
+"at": 18.072,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "One day he came in,",
+"sub": "وفي يوم، دخل،",
+"at": 22.22,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "and the boy was sitting very quietly.",
+"sub": "والصبي جالس حزينًا.",
+"at": 24.744,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "What is wrong with him? he asked.",
+"sub": "قال: ما شأنه؟",
+"at": 28.138,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "His little bird died.",
+"sub": "قالوا: مات عصفوره.",
+"at": 31.531,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Some grown ups would say: it is only a bird.",
+"sub": "بعض الكبار يقولون: إنه مجرّد عصفور.",
+"at": 33.94,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Some would say: stop crying.",
+"sub": "وبعضهم يقول: كفى بكاءً.",
+"at": 38.638,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "But he sat down with him.",
+"sub": "لكنه جلس معه.",
+"at": 41.482,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And he made a little rhyme, just for him.",
+"sub": "وقال له كلامًا لطيفًا مسجوعًا.",
+"at": 44.441,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He called him by a big man's name, and asked:",
+"sub": "ناداه بكنية الكبار، وسأله:",
+"at": 48.704,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "what happened to your little bird?",
+"sub": "يا أبا عمير، ما فعل النغير؟",
+"at": 53.402,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And he listened.",
+"sub": "واستمع إليه.",
+"at": 56.68,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "And the boy felt a little bit better.",
+"sub": "فشعر الصبي أنه أحسن قليلًا.",
+"at": 58.335,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "When your friend is sad about something small,",
+"sub": "حين يحزن صديقك على شيء صغير،",
+"at": 62.483,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "remember, for him it is big.",
+"sub": "فتذكّر أنه عنده كبير.",
+"at": 66.311,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Sit down next to him, and ask:",
+"sub": "اجلس بجانبه، واسأله:",
+"at": 69.27,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "what happened?",
+"sub": "ماذا حدث؟",
+"at": 72.663,
+"secs": 1.22
+}
+]
+}

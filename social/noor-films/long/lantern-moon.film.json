@@ -1,0 +1,358 @@
+{
+"film": "lantern-moon",
+"fps": 24,
+"frames": 1960,
+"fade": 10,
+"shots": [
+{
+"line": "Where is the moon?",
+"set": "felt:510",
+"scene": "felt",
+"shot": 510,
+"at": 0.0,
+"pos": 130,
+"ink": "cream",
+"first": 0,
+"frames": 55
+},
+{
+"line": "Everybody is on the roof to find it.",
+"set": "felt:511",
+"scene": "felt",
+"shot": 511,
+"at": 2.0891304347826085,
+"pos": 130,
+"ink": "cream",
+"first": 45,
+"frames": 191
+},
+{
+"line": "Is that the moon? No, that is a lamp.",
+"set": "felt:512",
+"scene": "felt",
+"shot": 512,
+"at": 9.630869565217392,
+"pos": 130,
+"ink": "cream",
+"first": 226,
+"frames": 112
+},
+{
+"line": "Is that the moon? No, that is a cloud.",
+"set": "felt:513",
+"scene": "felt",
+"shot": 513,
+"at": 13.89391304347826,
+"pos": 130,
+"ink": "cream",
+"first": 328,
+"frames": 113
+},
+{
+"line": "Is that the moon? No! That is Grandpa's head!",
+"set": "felt:514",
+"scene": "felt",
+"shot": 514,
+"at": 18.15695652173913,
+"pos": 130,
+"ink": "cream",
+"first": 431,
+"frames": 120
+},
+{
+"line": "The Prophet, peace be upon him, told us:",
+"set": "felt:515",
+"scene": "felt",
+"shot": 515,
+"at": 22.74,
+"pos": 130,
+"ink": "cream",
+"first": 541,
+"frames": 304
+},
+{
+"line": "But what if it hides?",
+"set": "felt:516",
+"scene": "felt",
+"shot": 516,
+"at": 34.979565217391304,
+"pos": 130,
+"ink": "cream",
+"first": 835,
+"frames": 70
+},
+{
+"line": "Then finish thirty days first, he said.",
+"set": "felt:517",
+"scene": "felt",
+"shot": 517,
+"at": 37.503478260869564,
+"pos": 130,
+"ink": "cream",
+"first": 895,
+"frames": 99
+},
+{
+"line": "He showed a month with his fingers.",
+"set": "felt:518",
+"scene": "felt",
+"shot": 518,
+"at": 41.21695652173913,
+"pos": 130,
+"ink": "cream",
+"first": 984,
+"frames": 194
+},
+{
+"line": "Twenty nine days. And sometimes thirty.",
+"set": "felt:519",
+"scene": "felt",
+"shot": 519,
+"at": 48.87347826086956,
+"pos": 130,
+"ink": "cream",
+"first": 1168,
+"frames": 81
+},
+{
+"line": "Even the thumb plays hide and seek.",
+"set": "felt:520",
+"scene": "felt",
+"shot": 520,
+"at": 51.832173913043476,
+"pos": 130,
+"ink": "cream",
+"first": 1239,
+"frames": 99
+},
+{
+"line": "So they looked. And they looked.",
+"set": "felt:521",
+"scene": "felt",
+"shot": 521,
+"at": 55.54565217391304,
+"pos": 130,
+"ink": "cream",
+"first": 1328,
+"frames": 81
+},
+{
+"line": "Then the smallest one said: there.",
+"set": "felt:522",
+"scene": "felt",
+"shot": 522,
+"at": 58.504347826086956,
+"pos": 130,
+"ink": "cream",
+"first": 1399,
+"frames": 89
+},
+{
+"line": "Oh, it was thin.",
+"set": "felt:523",
+"scene": "felt",
+"shot": 523,
+"at": 61.78304347826087,
+"pos": 130,
+"ink": "cream",
+"first": 1478,
+"frames": 159
+},
+{
+"line": "The moon! Everybody hugged everybody.",
+"set": "felt:524",
+"scene": "felt",
+"shot": 524,
+"at": 68.02043478260869,
+"pos": 130,
+"ink": "cream",
+"first": 1627,
+"frames": 71
+},
+{
+"line": "And Grandpa's head got a kiss.",
+"set": "felt:525",
+"scene": "felt",
+"shot": 525,
+"at": 70.54434782608695,
+"pos": 130,
+"ink": "cream",
+"first": 1688,
+"frames": 89
+},
+{
+"line": "Go to the window.",
+"set": "felt:526",
+"scene": "felt",
+"shot": 526,
+"at": 73.82304347826086,
+"pos": 130,
+"ink": "cream",
+"first": 1767,
+"frames": 193
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Where is the moon?",
+"sub": "أين الهلال؟",
+"at": 0.0,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Everybody is on the roof to find it.",
+"sub": "الجميع على السطح يبحثون عنه.",
+"at": 2.089,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Because the month of fasting is coming.",
+"sub": "فشهر الصيام قادم.",
+"at": 5.917,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Is that the moon? No, that is a lamp.",
+"sub": "أهذا هو؟ لا، هذا مصباح.",
+"at": 9.631,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Is that the moon? No, that is a cloud.",
+"sub": "أهذا هو؟ لا، هذه غيمة.",
+"at": 13.894,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Is that the moon? No! That is Grandpa's head!",
+"sub": "أهذا هو؟ لا! هذا رأس جدّي!",
+"at": 18.157,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, told us:",
+"sub": "قال لنا النبي ﷺ:",
+"at": 22.74,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "when you see the new moon, start your fast.",
+"sub": "صوموا لرؤيته.",
+"at": 26.568,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And when you see the next one, stop.",
+"sub": "وأفطروا لرؤيته.",
+"at": 30.831,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But what if it hides?",
+"sub": "لكن ماذا لو اختبأ؟",
+"at": 34.98,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Then finish thirty days first, he said.",
+"sub": "قال: فأكملوا العدّة ثلاثين.",
+"at": 37.503,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He showed a month with his fingers.",
+"sub": "ووصف الشهر بأصابع يديه.",
+"at": 41.217,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Ten! Ten! And then he hid one thumb. Nine!",
+"sub": "عشرة! وعشرة! ثم أخفى إبهامه. تسعة!",
+"at": 44.61,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Twenty nine days. And sometimes thirty.",
+"sub": "تسعة وعشرون يومًا. وأحيانًا ثلاثون.",
+"at": 48.873,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Even the thumb plays hide and seek.",
+"sub": "حتى الإبهام يلعب الغمّيضة.",
+"at": 51.832,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So they looked. And they looked.",
+"sub": "فنظروا، ونظروا.",
+"at": 55.546,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Then the smallest one said: there.",
+"sub": "ثم قالت أصغرهم: هناك.",
+"at": 58.504,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Oh, it was thin.",
+"sub": "آه، كم هو نحيل.",
+"at": 61.783,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "As thin as the end of a fingernail.",
+"sub": "نحيل مثل طرف الظفر.",
+"at": 63.872,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The moon! Everybody hugged everybody.",
+"sub": "الهلال! عانق الجميعُ الجميع.",
+"at": 68.02,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And Grandpa's head got a kiss.",
+"sub": "ونال رأس جدّي قبلة.",
+"at": 70.544,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Go to the window.",
+"sub": "اذهب إلى النافذة.",
+"at": 73.823,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "What shape is the moon tonight?",
+"sub": "ما شكل القمر الليلة؟",
+"at": 75.912,
+"secs": 2.959
+}
+]
+}

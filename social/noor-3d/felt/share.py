@@ -10,8 +10,8 @@ def sr(b, K):
     cl = S.sheet((-1, 1), (-.36, .36), 60, 24, '#5d9a94', .02); sp = S.K.area((0, -1.0, 4.2), (0, -.5, 0), .5, 0, '#ffe2b0'); sp.visible_camera = False; S.shelf((-1.6, 1.72, 1.65), .8); S.lamp((-1.6, 1.68, 1.68), .5, 1., 16)
     halves = []
     for s in (-1, 1): e = K.empty('half'); a = np.linspace(-math.pi / 2, math.pi / 2, 40); z = np.linspace(0, math.pi, 40); AA, ZZ = np.meshgrid(a, z); K.grid('hf', s * .20 * np.sin(ZZ) ** .85 * np.cos(AA), .20 * np.sin(ZZ) ** .85 * np.sin(AA), .30 * np.cos(ZZ), D[2].b.children[0].data.materials[0] if D[2].b.children and D[2].b.children[0].data else S.felt('brown'), par=e); K.lathe('in', [(0, .0), (.93, 0), (1, -.02)], S.mat('flesh', '#d08a3e', .5, Subsurface_Weight=.2), 40, par=e, rot=(0, s * math.pi / 2, 0)).scale = (.295, .195, .1); j = K.empty('he', (s * .070, -.172, .060), e); j.rotation_euler = (0, 0, US + s * .3); K.lathe('bd', [(0, .018), (.018, .014), (.028, .002), (.027, -.02)], S.bead, 24, par=j, rot=RX); K.lathe('sk', [(0, .008), (.006, .005), (.008, 0)], S.spark, 12, par=j, loc=(.014, -.008, .010), rot=RX); S.merge('hm', [tube([(s * x, -.188 + .6 * x * x, -.10 + 3. * x * x) for x in np.linspace(.012, .085, 7)], .009, 6)], S.thread, par=e); halves.append((e, s))
-    def sling(x, y, z, w=.0):  # a cloth held high on both sides, out of the picture; he sits in its fold
-        X, Y = cl['X'], cl['Y']; ax = np.abs(X); cl['put']((X * .62 + .02 * np.sin(X * 7), Y * (1 - .35 * ax), .02 + 5.2 * np.clip(ax - .28, 0, 1) ** 1.25 + .05 * np.cos(Y * 5) - .10 * (Y / .36) ** 2 * (ax < .5) * 0 + .02 * np.sin(X * 11 + Y * 6))); cl['o'].location = (x, y, z); cl['o'].rotation_euler = (0, w, 0)
+    def sling(x, y, z, w=.0, k=1.):  # a cloth held high on both sides, out of the picture; he sits in its fold
+        X, Y = cl['X'], cl['Y']; ax = np.abs(X); cl['put']((X * k * (.62 + .42 * np.clip(ax - .30, 0, 1)) + .02 * np.sin(X * 7), Y * (1 - .35 * ax), .02 + 5.2 * np.clip(ax - .28, 0, 1) ** 1.25 + .05 * np.cos(Y * 5) - .10 * (Y / .36) ** 2 * (ax < .5) * 0 + .02 * np.sin(X * 11 + Y * 6))); cl['o'].location = (x, y, z); cl['o'].rotation_euler = (0, w, 0)
     def base(t):
         [d.at(0, 11 + i).look().face(.6, 0, t) for i, d in enumerate(D)]; [(setattr(d.b, 'rotation_euler', (0, 0, 0)), setattr(d.b, 'scale', (1, 1, 1))) for d in D]; [setattr(o, 'location', (0, 12, 0)) for o in st]; pl.location = (0, -.62, .03); dr.rotation_euler = (0, 0, 0); lg.data.energy = 0; cl['o'].location = (0, 14, 0); sp.data.energy = 0; [setattr(e, 'location', (0, 13, 0)) for e, _ in halves]; [setattr(e, 'location', (1.20 + s * .13, 12, .02)) for e, s in zip(sn, (-1, 1))]; bs.location = (0, 12, 0); S.fill.data.energy = 110; bs.rotation_euler = (0, 0, 0)
     def door(q): dr.rotation_euler = (0, 0, 1.75 * q); lg.data.energy = 260 * q
@@ -37,7 +37,7 @@ def _fall_in(T, t, u, i, gone):
     for k_, d in enumerate(D):
         if k_ in gone: continue
         d.at((-.29, .29, 0)[k_], -.62, PZ, US).look((.4, -.4, 0)[i] if k_ != i else 0, .1).face(.9, 0, t)
-    s = (-1, 1)[i]; q = ease(.05, .30, u); z = ease(.35, .62, u) * 2.6; x = mix(s * .29, s * .78, q); d = D[i]; d.at(x, -.70, PZ + .35 * math.sin(math.pi * q) + z, US).face(1, 0, t, .4 if u < .4 else None); T['sling'](s * .78, -.70, .02 + z)
+    s = (-1, 1)[i]; q = ease(.05, .30, u); z = ease(.35, .62, u) * 2.6; x = mix(s * .29, s * .98, q); d = D[i]; d.at(x, -.70, PZ + .35 * math.sin(math.pi * q) + z, US).face(1, 0, t, .4 if u < .4 else None); T['sling'](s * .98, -.70, .02 + z, 0, .5)
     for g in gone: T['st'][g].location = ((-.29, .29, 0)[g], -.62, .09); T['st'][g].rotation_euler = (0, 0, .4 + g)
     if u > .74: k = min(1, (u - .74) / .14); T['st'][i].location = (s * .29, -.62, .09 + 1.6 * (1 - k * k)); T['st'][i].rotation_euler = (0, 3 * (1 - k), .4 + i)
 def _f(T, t, u, L): _fall_in(T, t, u, 0, ())

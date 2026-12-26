@@ -61,13 +61,15 @@ def build(bpy, ctx):
             a = n.new('ShaderNodeMix'); a.data_type = 'RGBA'; a.blend_type = 'MULTIPLY'; a.inputs[0].default_value = 1; a.inputs[7].default_value = lin(tint); l.new(q, a.inputs[6]); l.new(nor.outputs[0], p.inputs['Normal']); out = a.outputs[2]
             if flat:  # green where the ground is flat: fields, after the years
                 ge = n.new('ShaderNodeNewGeometry'); s = n.new('ShaderNodeSeparateXYZ'); l.new(ge.outputs['Normal'], s.inputs[0]); po = n.new('ShaderNodeSeparateXYZ'); l.new(ge.outputs['Position'], po.inputs[0]); r = n.new('ShaderNodeMapRange'); r.inputs['From Min'].default_value = .90; r.inputs['From Max'].default_value = .97; l.new(s.outputs['Z'], r.inputs[0]); r2 = n.new('ShaderNodeMapRange'); r2.inputs['From Min'].default_value = 60; r2.inputs['From Max'].default_value = 25; l.new(po.outputs['Z'], r2.inputs[0]); m2 = n.new('ShaderNodeMath'); m2.operation = 'MULTIPLY'; l.new(r.outputs[0], m2.inputs[0]); l.new(r2.outputs[0], m2.inputs[1]); gm = n.new('ShaderNodeMath'); gm.operation = 'MULTIPLY'; gm.name = 'GREEN'; gm.inputs[1].default_value = 0; l.new(m2.outputs[0], gm.inputs[0])
-                br = n.new('ShaderNodeTexVoronoi'); br.inputs['Scale'].default_value = .028; br.distance = 'CHEBYCHEV'; l.new(c.outputs['Object'], br.inputs['Vector']); cr = n.new('ShaderNodeValToRGB'); cr.color_ramp.interpolation = 'CONSTANT'; e = cr.color_ramp.elements; e[0].color = lin('#5f7d35'); e[1].position = .3; e[1].color = lin('#86984a'); e.new(.5).color = lin('#4d6e2f'); e.new(.7).color = lin('#a8a85c'); e.new(.86).color = lin('#6b8a3c'); sp = n.new('ShaderNodeSeparateColor'); l.new(br.outputs['Color'], sp.inputs[0]); l.new(sp.outputs[0], cr.inputs[0]); mx = n.new('ShaderNodeMix'); mx.data_type = 'RGBA'; l.new(gm.outputs[0], mx.inputs[0]); l.new(out, mx.inputs[6]); l.new(cr.outputs[0], mx.inputs[7]); out = mx.outputs[2]
+                br = n.new('ShaderNodeTexVoronoi'); br.inputs['Scale'].default_value = .028; br.distance = 'CHEBYCHEV'; l.new(c.outputs['Object'], br.inputs['Vector']); cr = n.new('ShaderNodeValToRGB'); cr.color_ramp.interpolation = 'CONSTANT'; e = cr.color_ramp.elements; e[0].color = lin('#46552f'); e[1].position = .3; e[1].color = lin('#59633a'); e.new(.5).color = lin('#3a4a2a'); e.new(.7).color = lin('#736f49'); e.new(.86).color = lin('#4a5a33'); sp = n.new('ShaderNodeSeparateColor'); l.new(br.outputs['Color'], sp.inputs[0]); l.new(sp.outputs[0], cr.inputs[0]); mx = n.new('ShaderNodeMix'); mx.data_type = 'RGBA'; l.new(gm.outputs[0], mx.inputs[0]); l.new(out, mx.inputs[6]); l.new(cr.outputs[0], mx.inputs[7]); out = mx.outputs[2]
             l.new(out, p.inputs['Base Color'])
         return K.mat(name, '#8a6b52', .95, tex=f, haze=hz, Specular_IOR_Level=.12)
     hill = rockm('hill', [('rock_face_03', 30.), ('rock_boulder_dry', 5.)], '#f3d9bd'); dirt = rockm('dirt', [('sandy_gravel', 2.6), ('sand_03', 11.)], '#ffe4c2'); big = rockm('big', [('rock_face_03', 150.), ('aerial_rocks_02', 60.)], '#f0d8c0', True); mats = [hill, dirt, big]
     RK = [m for m in (prop(K, q) for q in ('namaqualand_boulder_02', 'namaqualand_boulder_05', 'namaqualand_boulder_06')) if m]
+    from scipy.interpolate import RegularGridInterpolator; GZ = {}
     def land(k, fn, far, kk, n, m, m2=None, thr=.35):
         u = lod(n, far, kk); X, Y = np.meshgrid(u, u); Z = fn(X, Y); o = K.grid(k, X, Y, Z, m, loc=(0, ORG[k], 0))
+        GZ[k] = RegularGridInterpolator((u, u), Z)  # the ground as it is drawn: between its points it is flatter than the formula
         if m2: o.data.materials.append(m2); gy, gx = np.gradient(Z, u, u); s = np.hypot(gx, gy); s = (s[:-1, :-1] + s[1:, 1:]) / 2; o.data.polygons.foreach_set('material_index', (s > thr).astype(np.int32).reshape(-1)); o.data.update()
         return g(k, o)
     land('up', g_up, 3600., 5.0, 1500, dirt, hill); land('mounts', g_mt, 5200., 2.6, 1500, big); land('long', g_lg, 4600., 5.4, 1300, dirt, hill, .5); land('camp', g_cp, 900., 3.6, 1300, dirt, hill, .55)
@@ -98,12 +100,11 @@ def build(bpy, ctx):
         x, y = rng.uniform(-46, 62), rng.uniform(68, 128); w, d, h = rng.uniform(4.5, 8), rng.uniform(4.5, 7), rng.choice([3.2, 3.6, 5.8, 6.6]); z = fu(x, y); g('town', K.box('h', (w, d, h + 1), clays[i % 3], .12, loc=(x, y, z + h / 2 - .4), rot=(0, 0, rng.normal(0, .12))), K.box('w', (.5, .1, .6), dark, 0, loc=(x - w * .2, y - d / 2 - .02, z + h - 1.2)), K.box('w', (.5, .1, .6), dark, 0, loc=(x + w * .22, y - d / 2 - .02, z + h - 1.2)))
     for i in range(420): x, y = rng.uniform(-60, 80), rng.uniform(64, 150); s = rng.uniform(1.1, 2.7); o = g('town', K.add('t', ME[i % 4], loc=(x, y, fu(x, y) - .1), rot=(0, 0, rng.uniform(0, 6)))); o.scale = (s, s, s * rng.uniform(.9, 1.4))
     # the green years: trees along the fields
-    fm = one(g_mt)
+    fm = lambda x, y: float(GZ['mounts']((y, x)))
     for i in range(1500):
         x, y = rng.normal(0, 85), rng.uniform(-420, 700); z = fm(x, y)
         if z > 34 or noise(np.array([x / 30 + 9]), np.array([y / 30 + 9]), 81, 3)[0] < .46: continue
         s = rng.uniform(1.6, 4.2); o = g('fields', K.add('t', ME[i % 4], loc=(x, ORG['mounts'] + y, z - .2), rot=(0, 0, rng.uniform(0, 6)))); o.scale = (s, s, s * 1.2)
-    for i in range(70): x, y = rng.normal(0, 24), rng.normal(-60, 45); w = rng.uniform(5, 9); g('fields', K.box('h', (w, w * .8, 4.4), clays[i % 3], .15, loc=(x, ORG['mounts'] + y, fm(x, y) + 1.0), rot=(0, 0, rng.uniform(0, 3))))
     # torches far off on the hills
     tm = K.mat('torch', '#ffab4d', 1, emit=60); fl_ = one(g_lg)
     for i in range(17): x, y = rng.uniform(-90, 190), rng.uniform(330, 470); g('torches', K.lathe('to', [(0, -.5), (.42, 0), (0, .9)], tm, 10, loc=(x, ORG['long'] + y, fl_(x, y) + 1.9)))

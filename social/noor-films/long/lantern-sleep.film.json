@@ -1,0 +1,398 @@
+{
+"film": "lantern-sleep",
+"fps": 24,
+"frames": 1723,
+"fade": 10,
+"shots": [
+{
+"line": "Stop!",
+"set": "felt:300",
+"scene": "felt",
+"shot": 300,
+"at": 0.0,
+"pos": 130,
+"ink": "cream",
+"first": 0,
+"frames": 24
+},
+{
+"line": "Do not get into that bed yet.",
+"set": "felt:301",
+"scene": "felt",
+"shot": 301,
+"at": 0.7847826086956522,
+"pos": 130,
+"ink": "cream",
+"first": 14,
+"frames": 170
+},
+{
+"line": "Shake! A sock.",
+"set": "felt:302",
+"scene": "felt",
+"shot": 302,
+"at": 7.456956521739132,
+"pos": 130,
+"ink": "cream",
+"first": 174,
+"frames": 57
+},
+{
+"line": "Shake! A spoon.",
+"set": "felt:303",
+"scene": "felt",
+"shot": 303,
+"at": 9.431304347826089,
+"pos": 130,
+"ink": "cream",
+"first": 221,
+"frames": 58
+},
+{
+"line": "Shake! The cat!",
+"set": "felt:304",
+"scene": "felt",
+"shot": 304,
+"at": 11.405652173913046,
+"pos": 130,
+"ink": "cream",
+"first": 269,
+"frames": 49
+},
+{
+"line": "Miaow!",
+"set": "felt:305",
+"scene": "felt",
+"shot": 305,
+"at": 13.060000000000002,
+"pos": 130,
+"ink": "cream",
+"first": 308,
+"frames": 37
+},
+{
+"line": "The Prophet, peace be upon him, told us:",
+"set": "felt:306",
+"scene": "felt",
+"shot": 306,
+"at": 14.164782608695655,
+"pos": 130,
+"ink": "cream",
+"first": 335,
+"frames": 194
+},
+{
+"line": "You never know what came in while you were away.",
+"set": "felt:307",
+"scene": "felt",
+"shot": 307,
+"at": 21.82130434782609,
+"pos": 130,
+"ink": "cream",
+"first": 519,
+"frames": 122
+},
+{
+"line": "But now it is only a bed.",
+"set": "felt:308",
+"scene": "felt",
+"shot": 308,
+"at": 26.51913043478261,
+"pos": 130,
+"ink": "cream",
+"first": 631,
+"frames": 100
+},
+{
+"line": "And then he taught us what to say.",
+"set": "felt:309",
+"scene": "felt",
+"shot": 309,
+"at": 30.232608695652175,
+"pos": 130,
+"ink": "cream",
+"first": 721,
+"frames": 101
+},
+{
+"line": "In Your name, my Lord, I lie down.",
+"set": "felt:310",
+"scene": "felt",
+"shot": 310,
+"at": 34.060869565217395,
+"pos": 130,
+"ink": "cream",
+"first": 812,
+"frames": 110
+},
+{
+"line": "And by You, I get up!",
+"set": "felt:311",
+"scene": "felt",
+"shot": 311,
+"at": 38.209130434782615,
+"pos": 130,
+"ink": "cream",
+"first": 912,
+"frames": 89
+},
+{
+"line": "Down. Up! Down. Up!",
+"set": "felt:312",
+"scene": "felt",
+"shot": 312,
+"at": 41.48782608695653,
+"pos": 130,
+"ink": "cream",
+"first": 991,
+"frames": 97
+},
+{
+"line": "And have mercy on me, and keep me safe,",
+"set": "felt:313",
+"scene": "felt",
+"shot": 313,
+"at": 45.11652173913045,
+"pos": 130,
+"ink": "cream",
+"first": 1078,
+"frames": 112
+},
+{
+"line": "as You keep Your good people safe.",
+"set": "felt:314",
+"scene": "felt",
+"shot": 314,
+"at": 49.37956521739132,
+"pos": 130,
+"ink": "cream",
+"first": 1180,
+"frames": 99
+},
+{
+"line": "So. The sock is in the drawer.",
+"set": "felt:315",
+"scene": "felt",
+"shot": 315,
+"at": 53.09304347826088,
+"pos": 130,
+"ink": "cream",
+"first": 1269,
+"frames": 92
+},
+{
+"line": "The spoon is in the kitchen.",
+"set": "felt:316",
+"scene": "felt",
+"shot": 316,
+"at": 56.486521739130445,
+"pos": 130,
+"ink": "cream",
+"first": 1351,
+"frames": 81
+},
+{
+"line": "And the cat?",
+"set": "felt:317",
+"scene": "felt",
+"shot": 317,
+"at": 59.44521739130436,
+"pos": 130,
+"ink": "cream",
+"first": 1422,
+"frames": 57
+},
+{
+"line": "Oh. The cat is back in the bed.",
+"set": "felt:318",
+"scene": "felt",
+"shot": 318,
+"at": 61.419565217391316,
+"pos": 130,
+"ink": "cream",
+"first": 1469,
+"frames": 102
+},
+{
+"line": "All right. She can stay.",
+"set": "felt:319",
+"scene": "felt",
+"shot": 319,
+"at": 65.24782608695654,
+"pos": 130,
+"ink": "cream",
+"first": 1561,
+"frames": 162
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Stop!",
+"sub": "قف!",
+"at": 0.0,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Do not get into that bed yet.",
+"sub": "لا تدخل إلى ذلك السرير بعد.",
+"at": 0.785,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "First, we shake it. Three times!",
+"sub": "أولًا، ننفضه. ثلاث مرات!",
+"at": 4.178,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Shake! A sock.",
+"sub": "انفض! جورب.",
+"at": 7.457,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Shake! A spoon.",
+"sub": "انفض! ملعقة.",
+"at": 9.431,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Shake! The cat!",
+"sub": "انفض! القطة!",
+"at": 11.406,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Miaow!",
+"sub": "مياو!",
+"at": 13.06,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "The Prophet, peace be upon him, told us:",
+"sub": "قال لنا النبي ﷺ:",
+"at": 14.165,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "before you lie down, shake out your bed.",
+"sub": "إذا أوى أحدكم إلى فراشه فلينفض فراشه.",
+"at": 17.993,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "You never know what came in while you were away.",
+"sub": "فإنه لا يدري ما خلفه عليه.",
+"at": 21.821,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "But now it is only a bed.",
+"sub": "والآن، لم يبقَ إلا السرير.",
+"at": 26.519,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And then he taught us what to say.",
+"sub": "ثم علّمنا ماذا نقول.",
+"at": 30.233,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "In Your name, my Lord, I lie down.",
+"sub": "باسمك ربِّ وضعتُ جنبي،",
+"at": 34.061,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And by You, I get up!",
+"sub": "وبك أرفعه!",
+"at": 38.209,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Down. Up! Down. Up!",
+"sub": "أنام. أقوم! أنام. أقوم!",
+"at": 41.488,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Hey. Down.",
+"sub": "مهلًا. الآن ننام.",
+"at": 43.577,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "And have mercy on me, and keep me safe,",
+"sub": "إن أمسكتَ نفسي فارحمها، وإن أرسلتَها فاحفظها",
+"at": 45.117,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "as You keep Your good people safe.",
+"sub": "بما تحفظ به عبادك الصالحين.",
+"at": 49.38,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So. The sock is in the drawer.",
+"sub": "إذن، الجورب في الدرج.",
+"at": 53.093,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "The spoon is in the kitchen.",
+"sub": "والملعقة في المطبخ.",
+"at": 56.487,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And the cat?",
+"sub": "والقطة؟",
+"at": 59.445,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Oh. The cat is back in the bed.",
+"sub": "أوه. القطة عادت إلى السرير.",
+"at": 61.42,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "All right. She can stay.",
+"sub": "حسنًا. لتبقَ.",
+"at": 65.248,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Good night.",
+"sub": "تصبحون على خير.",
+"at": 67.772,
+"secs": 1.22
+}
+]
+}

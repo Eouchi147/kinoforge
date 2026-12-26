@@ -1,0 +1,358 @@
+{
+"film": "lantern-share",
+"fps": 24,
+"frames": 1916,
+"fade": 10,
+"shots": [
+{
+"line": "Hello. I am a date.",
+"set": "felt:430",
+"scene": "felt",
+"shot": 430,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 155
+},
+{
+"line": "There were three of us that day.",
+"set": "felt:431",
+"scene": "felt",
+"shot": 431,
+"at": 6.237391304347827,
+"pos": 130,
+"ink": "ink",
+"first": 145,
+"frames": 99
+},
+{
+"line": "A mama came to the door, carrying her two girls.",
+"set": "felt:432",
+"scene": "felt",
+"shot": 432,
+"at": 9.950869565217392,
+"pos": 130,
+"ink": "ink",
+"first": 234,
+"frames": 123
+},
+{
+"line": "They were poor. Was there anything to eat?",
+"set": "felt:433",
+"scene": "felt",
+"shot": 433,
+"at": 14.648695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 347,
+"frames": 101
+},
+{
+"line": "The lady of the house gave them all three of us.",
+"set": "felt:434",
+"scene": "felt",
+"shot": 434,
+"at": 18.47695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 438,
+"frames": 141
+},
+{
+"line": "One for the first girl. Yum!",
+"set": "felt:435",
+"scene": "felt",
+"shot": 435,
+"at": 23.929565217391303,
+"pos": 130,
+"ink": "ink",
+"first": 569,
+"frames": 81
+},
+{
+"line": "One for the second girl. Yum!",
+"set": "felt:436",
+"scene": "felt",
+"shot": 436,
+"at": 26.888260869565215,
+"pos": 130,
+"ink": "ink",
+"first": 640,
+"frames": 81
+},
+{
+"line": "And me? I was for Mama.",
+"set": "felt:437",
+"scene": "felt",
+"shot": 437,
+"at": 29.846956521739127,
+"pos": 130,
+"ink": "ink",
+"first": 711,
+"frames": 89
+},
+{
+"line": "Up I went. Up, and up.",
+"set": "felt:438",
+"scene": "felt",
+"shot": 438,
+"at": 33.12565217391304,
+"pos": 130,
+"ink": "ink",
+"first": 790,
+"frames": 131
+},
+{
+"line": "And then I heard it.",
+"set": "felt:439",
+"scene": "felt",
+"shot": 439,
+"at": 38.173478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 911,
+"frames": 160
+},
+{
+"line": "Down I went again.",
+"set": "felt:440",
+"scene": "felt",
+"shot": 440,
+"at": 44.41086956521739,
+"pos": 130,
+"ink": "ink",
+"first": 1061,
+"frames": 68
+},
+{
+"line": "And, plop, she pulled me in two.",
+"set": "felt:441",
+"scene": "felt",
+"shot": 441,
+"at": 46.82,
+"pos": 130,
+"ink": "ink",
+"first": 1119,
+"frames": 91
+},
+{
+"line": "Half for you. Half for you.",
+"set": "felt:442",
+"scene": "felt",
+"shot": 442,
+"at": 50.213478260869564,
+"pos": 130,
+"ink": "ink",
+"first": 1200,
+"frames": 81
+},
+{
+"line": "And for Mama? Nothing.",
+"set": "felt:443",
+"scene": "felt",
+"shot": 443,
+"at": 53.17217391304348,
+"pos": 130,
+"ink": "ink",
+"first": 1271,
+"frames": 68
+},
+{
+"line": "When the Prophet, peace be upon him, heard about her,",
+"set": "felt:444",
+"scene": "felt",
+"shot": 444,
+"at": 55.58130434782609,
+"pos": 130,
+"ink": "ink",
+"first": 1329,
+"frames": 233
+},
+{
+"line": "Paradise! Because of me?",
+"set": "felt:445",
+"scene": "felt",
+"shot": 445,
+"at": 64.86217391304348,
+"pos": 130,
+"ink": "ink",
+"first": 1552,
+"frames": 139
+},
+{
+"line": "Now you. Break your last bite in two.",
+"set": "felt:446",
+"scene": "felt",
+"shot": 446,
+"at": 70.22999999999999,
+"pos": 130,
+"ink": "ink",
+"first": 1681,
+"frames": 235
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Hello. I am a date.",
+"sub": "مرحبًا. أنا تمرة.",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Small, and brown, and very, very sweet.",
+"sub": "صغيرة، وبنّية، وحلوة جدًّا جدًّا.",
+"at": 2.524,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "There were three of us that day.",
+"sub": "كنّا ثلاث تمرات في ذلك اليوم.",
+"at": 6.237,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "A mama came to the door, carrying her two girls.",
+"sub": "جاءت إلى الباب أمّ تحمل ابنتيها.",
+"at": 9.951,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "They were poor. Was there anything to eat?",
+"sub": "وكنّ فقيرات. هل من شيء يؤكل؟",
+"at": 14.649,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "The lady of the house gave them all three of us.",
+"sub": "فأعطتهنّ سيدة البيت التمرات الثلاث.",
+"at": 18.477,
+"secs": 5.133
+},
+{
+"kind": "line",
+"text": "One for the first girl. Yum!",
+"sub": "واحدة للبنت الأولى. لذيذة!",
+"at": 23.93,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One for the second girl. Yum!",
+"sub": "وواحدة للبنت الثانية. لذيذة!",
+"at": 26.888,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And me? I was for Mama.",
+"sub": "وأنا؟ أنا كنت لأمّهما.",
+"at": 29.847,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Up I went. Up, and up.",
+"sub": "صعدتُ. وصعدتُ، وصعدتُ.",
+"at": 33.126,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Almost in her mouth!",
+"sub": "حتى كدتُ أصل إلى فمها!",
+"at": 36.084,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And then I heard it.",
+"sub": "ثم سمعت الصوت.",
+"at": 38.173,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Mama? Can we have that one too?",
+"sub": "أمّي؟ هل نأخذ هذه أيضًا؟",
+"at": 40.697,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Down I went again.",
+"sub": "فنزلتُ من جديد.",
+"at": 44.411,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And, plop, she pulled me in two.",
+"sub": "وشقّتني نصفين.",
+"at": 46.82,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Half for you. Half for you.",
+"sub": "نصف لك. ونصف لك.",
+"at": 50.213,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And for Mama? Nothing.",
+"sub": "ولأمّهما؟ لا شيء.",
+"at": 53.172,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "When the Prophet, peace be upon him, heard about her,",
+"sub": "فلما سمع النبي ﷺ خبرها،",
+"at": 55.581,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "he said: for this, God has promised her Paradise.",
+"sub": "قال: إن الله قد أوجب لها بها الجنّة.",
+"at": 60.279,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Paradise! Because of me?",
+"sub": "الجنّة! من أجلي أنا؟",
+"at": 64.862,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "I am only one little date!",
+"sub": "لستُ إلا تمرة صغيرة!",
+"at": 66.951,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Now you. Break your last bite in two.",
+"sub": "والآن أنت. اقسم لقمتك الأخيرة نصفين.",
+"at": 70.23,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And give Mama the big half.",
+"sub": "وأعطِ أمّك النصف الأكبر.",
+"at": 74.058,
+"secs": 2.959
+}
+]
+}

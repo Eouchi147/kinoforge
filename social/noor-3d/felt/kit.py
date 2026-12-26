@@ -89,7 +89,7 @@ class Box:
         return s
     def moon(s, loc, R=1.2, phase=.80, emit=1.6):
         """a new moon cut from pale felt; phase 0 full, 1 nothing"""
-        a = np.linspace(-math.pi / 2, math.pi / 2, 40); k = 2 * phase - 1; q = np.linspace(k, 1, 9)[:, None]; e = s.K.empty('moon', loc); o = s.K.grid('mo', R * q * np.cos(a)[None], 0 * q * a[None], R * np.sin(a)[None] + 0 * q, s.mat('moonm', '#fff0c4', .8, emit=emit, bump=(20, .3, .02)), par=e); m = o.modifiers.new('s', 'SOLIDIFY'); m.thickness = .10; m.offset = 0; s.merge('mth', [tube([(R * .3, 0, R * .9), (R * .3, 0, 40)], .012, 4)], '#7f93ad', par=e); return e
+        a = np.linspace(-math.pi / 2, math.pi / 2, 40); k = 2 * phase - 1; q = np.linspace(k, 1, 9)[:, None]; e = s.K.empty('moon', loc); o = s.K.grid('mo', R * q * np.cos(a)[None], 0 * q * a[None], R * np.sin(a)[None] + 0 * q, s.mat('moonm', '#fff0c4', .8, emit=emit, bump=(20, .3, .02)), par=e); m = o.modifiers.new('s', 'SOLIDIFY'); m.thickness = .10; m.offset = 0; s.moons = getattr(s, 'moons', []) + [(e, R)]; s.merge('mth', [tube([(R * .3, 0, R * .9), (R * .3, 0, 40)], .012, 4)], '#7f93ad', par=e); return e
     def drift(s, t):  # what hangs on threads is never quite still
         for i, (e, x) in enumerate(s.cl): e.location.x = x + .05 * t; e.rotation_euler = (0, 0, .05 * math.sin(t * .8 + i))
         for e, z, d, p in s.st: e.rotation_euler = (0, .12 * math.sin(t * 1.1 + p), .4 * math.sin(t * .6 + p))

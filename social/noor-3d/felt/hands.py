@@ -48,7 +48,7 @@ def _f(T, t, u, L): p = _tub(T, t, u); j, s = p.foot[1]; j.location.x += .32; j.
 V(409, 'hn', ((.3, -3.6, .85), (.2, 0, 1.05)), ((.35, -3.2, .8), (.25, 0, .98)), secs=3.6, f=_f)
 def _f(T, t, u, L): T['bowl'](stand=True, y=-.55); T['drops'](t * .5, (0, -.55, 0), 'drip', n=1, top=1.6, bot=.72, w=0.)
 V(410, 'hn', ((.35, -2.9, 1.15), (-.05, 0, 1.28)), ((.0, -2.5, 1.1), (-.02, 0, 1.20)), focus=(0, -.6, .8), secs=4.6, f=_f)
-def _f(T, t, u, L): T['bowl'](stand=True, y=-.55); T['drops'](t * .55, (0, -.62, 0), 'drip', dark=True, n=5, top=1.75, bot=.76, w=.15)
+def _f(T, t, u, L): T['bowl'](stand=True, y=-.55); T['drops'](t * .55, (0, -.62, 0), 'drip', dark=True, n=5, top=1.42, bot=.76, w=.15)
 V(411, 'hn', ((.0, -2.0, 1.15), (0, -.3, 1.22)), ((.0, -1.75, 1.12), (0, -.3, 1.16)), focus=(0, -.65, 1.1), secs=4., step=2, f=_f)
 def _f(T, t, u, L): T['bowl'](stand=True, y=-.75); T['g'].at(0, .0, .32, US).look(.15 * math.sin(t * 1.4), -.38).face(.7 + .3 * ease(.5, .8, u), 0, t, .5 if .5 < u < .9 else None).wave(1.1, 1.1, .25, .25); T['drops'](t, (0, -.75, 0), 'drip', n=1 if t < 1. else 0, top=1.5, bot=.70, w=0.)
 V(412, 'hn', ((.0, -2.4, 1.75), (0, 0, 1.32)), ((.0, -2.15, 1.65), (0, 0, 1.28)), focus=(0, -.2, 1.2), secs=3., f=_f)

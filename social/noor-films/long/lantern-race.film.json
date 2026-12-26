@@ -1,0 +1,379 @@
+{
+"film": "lantern-race",
+"fps": 24,
+"frames": 1983,
+"fade": 10,
+"shots": [
+{
+"line": "Plod. Plod. Plod.",
+"set": "felt:570",
+"scene": "felt",
+"shot": 570,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 45
+},
+{
+"line": "It was a long, long journey.",
+"set": "felt:571",
+"scene": "felt",
+"shot": 571,
+"at": 1.6543478260869566,
+"pos": 130,
+"ink": "ink",
+"first": 35,
+"frames": 191
+},
+{
+"line": "Then the Prophet, peace be upon him, said to everyone:",
+"set": "felt:572",
+"scene": "felt",
+"shot": 572,
+"at": 9.19608695652174,
+"pos": 130,
+"ink": "ink",
+"first": 216,
+"frames": 262
+},
+{
+"line": "And when they were far away,",
+"set": "felt:573",
+"scene": "felt",
+"shot": 573,
+"at": 19.696521739130436,
+"pos": 130,
+"ink": "ink",
+"first": 468,
+"frames": 81
+},
+{
+"line": "he said to his wife: come, let us race!",
+"set": "felt:574",
+"scene": "felt",
+"shot": 574,
+"at": 22.655217391304348,
+"pos": 130,
+"ink": "ink",
+"first": 539,
+"frames": 120
+},
+{
+"line": "A race? Now? On foot?",
+"set": "felt:575",
+"scene": "felt",
+"shot": 575,
+"at": 27.238260869565217,
+"pos": 130,
+"ink": "ink",
+"first": 649,
+"frames": 78
+},
+{
+"line": "One, two, three!",
+"set": "felt:576",
+"scene": "felt",
+"shot": 576,
+"at": 30.082173913043476,
+"pos": 130,
+"ink": "ink",
+"first": 717,
+"frames": 110
+},
+{
+"line": "And who won? She did!",
+"set": "felt:577",
+"scene": "felt",
+"shot": 577,
+"at": 34.26043478260869,
+"pos": 130,
+"ink": "ink",
+"first": 817,
+"frames": 79
+},
+{
+"line": "And he said nothing about it.",
+"set": "felt:578",
+"scene": "felt",
+"shot": 578,
+"at": 37.10434782608695,
+"pos": 130,
+"ink": "ink",
+"first": 886,
+"frames": 81
+},
+{
+"line": "A long time went by.",
+"set": "felt:579",
+"scene": "felt",
+"shot": 579,
+"at": 40.063043478260866,
+"pos": 130,
+"ink": "ink",
+"first": 957,
+"frames": 149
+},
+{
+"line": "Then, another journey. Plod. Plod. Plod.",
+"set": "felt:580",
+"scene": "felt",
+"shot": 580,
+"at": 45.86565217391304,
+"pos": 130,
+"ink": "ink",
+"first": 1096,
+"frames": 81
+},
+{
+"line": "And he said to everyone: go on ahead!",
+"set": "felt:581",
+"scene": "felt",
+"shot": 581,
+"at": 48.82434782608696,
+"pos": 130,
+"ink": "ink",
+"first": 1167,
+"frames": 201
+},
+{
+"line": "One, two, three!",
+"set": "felt:582",
+"scene": "felt",
+"shot": 582,
+"at": 56.8008695652174,
+"pos": 130,
+"ink": "ink",
+"first": 1358,
+"frames": 110
+},
+{
+"line": "And this time, he won.",
+"set": "felt:583",
+"scene": "felt",
+"shot": 583,
+"at": 60.97913043478261,
+"pos": 130,
+"ink": "ink",
+"first": 1458,
+"frames": 79
+},
+{
+"line": "He laughed, and he said:",
+"set": "felt:584",
+"scene": "felt",
+"shot": 584,
+"at": 63.82304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 1527,
+"frames": 149
+},
+{
+"line": "Which grown up will you race to bed tonight?",
+"set": "felt:585",
+"scene": "felt",
+"shot": 585,
+"at": 69.62565217391304,
+"pos": 130,
+"ink": "ink",
+"first": 1666,
+"frames": 112
+},
+{
+"line": "And if you lose, do not worry.",
+"set": "felt:586",
+"scene": "felt",
+"shot": 586,
+"at": 73.88869565217391,
+"pos": 130,
+"ink": "ink",
+"first": 1768,
+"frames": 215
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Plod. Plod. Plod.",
+"sub": "خطوة. خطوة. خطوة.",
+"at": 0.0,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "It was a long, long journey.",
+"sub": "كان السفر طويلًا، طويلًا.",
+"at": 1.654,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And the camels had no idea what was coming.",
+"sub": "ولم تكن الجمال تدري ما ينتظرها.",
+"at": 4.613,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "Then the Prophet, peace be upon him, said to everyone:",
+"sub": "ثم قال النبي ﷺ للناس:",
+"at": 9.196,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "go on ahead!",
+"sub": "تقدّموا!",
+"at": 13.894,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "So the camels went on. Plod. Plod. Plod.",
+"sub": "فتقدّمت الجمال. خطوة. خطوة. خطوة.",
+"at": 15.548,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And when they were far away,",
+"sub": "ولما ابتعدوا،",
+"at": 19.697,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "he said to his wife: come, let us race!",
+"sub": "قال لزوجه: تعالي حتى أسابقك!",
+"at": 22.655,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "A race? Now? On foot?",
+"sub": "سباق؟ الآن؟ على الأقدام؟",
+"at": 27.238,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "One, two, three!",
+"sub": "واحد، اثنان، ثلاثة!",
+"at": 30.082,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Pat, pat, pat, pat, pat!",
+"sub": "طَب، طَب، طَب، طَب، طَب!",
+"at": 31.737,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And who won? She did!",
+"sub": "ومن فاز؟ هي فازت!",
+"at": 34.26,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And he said nothing about it.",
+"sub": "ولم يقل عن ذلك شيئًا.",
+"at": 37.104,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A long time went by.",
+"sub": "ومرّ زمن طويل.",
+"at": 40.063,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "She forgot all about that race.",
+"sub": "ونسيت هي ذلك السباق.",
+"at": 42.587,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Then, another journey. Plod. Plod. Plod.",
+"sub": "ثم سفر آخر. خطوة. خطوة. خطوة.",
+"at": 45.866,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And he said to everyone: go on ahead!",
+"sub": "فقال للناس: تقدّموا!",
+"at": 48.824,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Oh! Now the camels knew what was coming.",
+"sub": "أوه! الآن عرفت الجمال ما سيحدث.",
+"at": 52.653,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "One, two, three!",
+"sub": "واحد، اثنان، ثلاثة!",
+"at": 56.801,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Pat, pat, pat, pat, pat!",
+"sub": "طَب، طَب، طَب، طَب، طَب!",
+"at": 58.455,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And this time, he won.",
+"sub": "وفي هذه المرة، فاز هو.",
+"at": 60.979,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He laughed, and he said:",
+"sub": "فجعل يضحك ويقول:",
+"at": 63.823,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "this one is for that one!",
+"sub": "هذه بتلك!",
+"at": 66.347,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Which grown up will you race to bed tonight?",
+"sub": "مَن مِن الكبار ستسابق إلى السرير الليلة؟",
+"at": 69.626,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And if you lose, do not worry.",
+"sub": "وإن خسرت، فلا تحزن.",
+"at": 73.889,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Remember it for next time.",
+"sub": "تذكّرها للمرة القادمة.",
+"at": 77.282,
+"secs": 2.524
+}
+]
+}

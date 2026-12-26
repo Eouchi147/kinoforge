@@ -1,0 +1,365 @@
+{
+"film": "lantern-truth",
+"fps": 24,
+"frames": 1723,
+"fade": 10,
+"shots": [
+{
+"line": "Somebody ate the honey cake.",
+"set": "felt:330",
+"scene": "felt",
+"shot": 330,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 113
+},
+{
+"line": "Crumbs on the table. Crumbs on the floor.",
+"set": "felt:331",
+"scene": "felt",
+"shot": 331,
+"at": 4.498260869565218,
+"pos": 130,
+"ink": "ink",
+"first": 103,
+"frames": 102
+},
+{
+"line": "And crumbs on one little chin.",
+"set": "felt:332",
+"scene": "felt",
+"shot": 332,
+"at": 8.326521739130435,
+"pos": 130,
+"ink": "ink",
+"first": 195,
+"frames": 89
+},
+{
+"line": "Who ate it? asked Grandma.",
+"set": "felt:333",
+"scene": "felt",
+"shot": 333,
+"at": 11.605217391304349,
+"pos": 130,
+"ink": "ink",
+"first": 274,
+"frames": 70
+},
+{
+"line": "The boy said: the fish.",
+"set": "felt:334",
+"scene": "felt",
+"shot": 334,
+"at": 14.12913043478261,
+"pos": 130,
+"ink": "ink",
+"first": 334,
+"frames": 71
+},
+{
+"line": "Blub, said the fish.",
+"set": "felt:335",
+"scene": "felt",
+"shot": 335,
+"at": 16.65304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 395,
+"frames": 67
+},
+{
+"line": "But the fish lives in water, said Grandma.",
+"set": "felt:336",
+"scene": "felt",
+"shot": 336,
+"at": 19.062173913043477,
+"pos": 130,
+"ink": "ink",
+"first": 452,
+"frames": 102
+},
+{
+"line": "She jumped out, said the boy.",
+"set": "felt:337",
+"scene": "felt",
+"shot": 337,
+"at": 22.890434782608693,
+"pos": 130,
+"ink": "ink",
+"first": 544,
+"frames": 89
+},
+{
+"line": "But the table is so high.",
+"set": "felt:338",
+"scene": "felt",
+"shot": 338,
+"at": 26.169130434782605,
+"pos": 130,
+"ink": "ink",
+"first": 623,
+"frames": 81
+},
+{
+"line": "She has a ladder!",
+"set": "felt:339",
+"scene": "felt",
+"shot": 339,
+"at": 29.127826086956517,
+"pos": 130,
+"ink": "ink",
+"first": 694,
+"frames": 68
+},
+{
+"line": "And where is that ladder now?",
+"set": "felt:340",
+"scene": "felt",
+"shot": 340,
+"at": 31.536956521739125,
+"pos": 130,
+"ink": "ink",
+"first": 752,
+"frames": 81
+},
+{
+"line": "She ate that too!",
+"set": "felt:341",
+"scene": "felt",
+"shot": 341,
+"at": 34.49565217391304,
+"pos": 130,
+"ink": "ink",
+"first": 823,
+"frames": 68
+},
+{
+"line": "Oh dear.",
+"set": "felt:342",
+"scene": "felt",
+"shot": 342,
+"at": 36.90478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 881,
+"frames": 159
+},
+{
+"line": "So he said, very quietly: it was me.",
+"set": "felt:343",
+"scene": "felt",
+"shot": 343,
+"at": 43.14217391304347,
+"pos": 130,
+"ink": "ink",
+"first": 1030,
+"frames": 129
+},
+{
+"line": "I know, said Grandma. It is on your chin.",
+"set": "felt:344",
+"scene": "felt",
+"shot": 344,
+"at": 48.07521739130434,
+"pos": 130,
+"ink": "ink",
+"first": 1149,
+"frames": 120
+},
+{
+"line": "And the Prophet, peace be upon him, told us",
+"set": "felt:345",
+"scene": "felt",
+"shot": 345,
+"at": 52.65826086956521,
+"pos": 130,
+"ink": "ink",
+"first": 1259,
+"frames": 262
+},
+{
+"line": "One more thing. Say sorry to the fish.",
+"set": "felt:346",
+"scene": "felt",
+"shot": 346,
+"at": 63.15869565217391,
+"pos": 130,
+"ink": "ink",
+"first": 1511,
+"frames": 212
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Somebody ate the honey cake.",
+"sub": "هناك من أكل كعكة العسل.",
+"at": 0.0,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "All of it!",
+"sub": "كلها!",
+"at": 2.524,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Crumbs on the table. Crumbs on the floor.",
+"sub": "فتات على الطاولة. وفتات على الأرض.",
+"at": 4.498,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And crumbs on one little chin.",
+"sub": "وفتات على ذقن صغير.",
+"at": 8.327,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Who ate it? asked Grandma.",
+"sub": "سألت الجدّة: من أكلها؟",
+"at": 11.605,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "The boy said: the fish.",
+"sub": "قال الولد: السمكة.",
+"at": 14.129,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Blub, said the fish.",
+"sub": "قالت السمكة: بُق.",
+"at": 16.653,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "But the fish lives in water, said Grandma.",
+"sub": "قالت الجدّة: لكن السمكة تعيش في الماء.",
+"at": 19.062,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "She jumped out, said the boy.",
+"sub": "قال الولد: لقد قفزت!",
+"at": 22.89,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But the table is so high.",
+"sub": "لكن الطاولة عالية جدًّا.",
+"at": 26.169,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "She has a ladder!",
+"sub": "عندها سلّم!",
+"at": 29.128,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And where is that ladder now?",
+"sub": "وأين ذلك السلّم الآن؟",
+"at": 31.537,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "She ate that too!",
+"sub": "أكلته هو أيضًا!",
+"at": 34.496,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Oh dear.",
+"sub": "يا للهول.",
+"at": 36.905,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "It gets very tight, next to a big fat lie.",
+"sub": "ما أضيق المكان بجانب كذبة كبيرة.",
+"at": 38.124,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "So he said, very quietly: it was me.",
+"sub": "فقال بصوت خافت جدًّا: أنا أكلتها.",
+"at": 43.142,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Whoosh!",
+"sub": "هوووش!",
+"at": 46.97,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "I know, said Grandma. It is on your chin.",
+"sub": "قالت الجدّة: أعرف. إنها على ذقنك.",
+"at": 48.075,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "And the Prophet, peace be upon him, told us",
+"sub": "وأخبرنا النبي ﷺ",
+"at": 52.658,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "that truth takes you to goodness,",
+"sub": "أن الصدق يهدي إلى البرّ،",
+"at": 56.921,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "and goodness takes you to Paradise.",
+"sub": "وأن البرّ يهدي إلى الجنّة.",
+"at": 59.88,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "One more thing. Say sorry to the fish.",
+"sub": "بقي شيء واحد. اعتذر إلى السمكة.",
+"at": 63.159,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Sorry, fish.",
+"sub": "آسف يا سمكة.",
+"at": 66.987,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Blub.",
+"sub": "بُق.",
+"at": 68.207,
+"secs": 0.785
+}
+]
+}

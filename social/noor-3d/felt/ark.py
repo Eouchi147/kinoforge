@@ -10,6 +10,7 @@ def rk(b, K):
         for o in (sea['o'], foam): o.hide_render = False
         sea['put'](z + H_(sea['X'], sea['Y'], t, a, sp)); Q = fp.copy(); Q[:, 2] += z + .02 + H_(Q[:, 0], Q[:, 1], t, a, sp); foam.data.vertices.foreach_set('co', Q.reshape(-1).astype(np.float32)); foam.data.update()
     def float_(t, x, y, z, a, sp): d = .5; h = H_(np.array([x - d, x, x + d]), np.array([y] * 3), t, a, sp); sh['e'].location = (x, y, z - .20 + h[1]); sh['e'].rotation_euler = (.05 * math.sin(t * 1.3), -math.atan2(h[2] - h[0], 2 * d) * .8, 0)
+    S.fall = D
     def rain(t, on=1., stop=0.):
         for o, (x, y, p) in zip(D, dp): show(o, on > p * .99); q = (p * 7 - t * .55 * (1 if not stop else 0)) % 1; o.location = (x, y, .15 + 5.0 * q if not stop else .8 + 4.2 * ((p * 7) % 1) + stop * 6)
     def clouds(k): [setattr(e, 'location', (x, 1.1, z + 3.5 * (1 - k))) for e, x, z in cl]
@@ -82,7 +83,7 @@ def _f(T, t, u, L):
     for n, x in (('chick', .35), ('duck', -.35)):
         for i, p in enumerate(T['pair'](n, x + .5 * u, -1.3, 0, 0., .33)): p.eyes_(0, t); p.b.location.z = .20 + .05 * abs(math.sin(t * 12 + i * 1.3)); p.b.rotation_euler = (.16 * math.sin(t * 12 + i), 0, 0); p.h.rotation_euler = (0, 0, -.6)
 V(214, 'rk', ((.05, -2.7, .22), (.05, 0, .62)), ((.25, -2.6, .22), (.25, 0, .60)), secs=2.0, step=2, f=_f)
-def _f(T, t, u, L): T['clouds'](.9); T['sh']['ramp'](.47 - 1.9 * ease(.55, 1., u)); T['waves'](t, .04, .05, 2.); T['sh']['e'].location.z = .03
+def _f(T, t, u, L): T['clouds'](0); T['sh']['ramp'](.47 - 1.9 * ease(.55, 1., u)); T['waves'](t, .04, .05, 2.); T['sh']['e'].location.z = .03
 V(215, 'rk', ((.9, -3.0, .95), (.1, 0, 1.0)), ((.6, -2.5, .95), (.1, 0, .95)), secs=3.0, f=_f)
 def _f(T, t, u, L): T['clouds'](1); T['rain'](t, .8); T['waves'](t, .30, .16, 2.2); T['sh']['ramp'](-1.45); T['float'](t, -.7 + 1.1 * u, .1, .30, .16, 2.2)
 V(216, 'rk', ((-.2, -4.6, .95), (0, 0, 1.5)), ((.1, -4.3, .95), (.1, 0, 1.45)), secs=2.6, step=2, f=_f)

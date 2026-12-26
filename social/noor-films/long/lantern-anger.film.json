@@ -1,0 +1,437 @@
+{
+"film": "lantern-anger",
+"fps": 24,
+"frames": 1832,
+"fade": 10,
+"shots": [
+{
+"line": "One block. Two blocks. Ten blocks!",
+"set": "felt:100",
+"scene": "felt",
+"shot": 100,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 76
+},
+{
+"line": "And here comes little brother.",
+"set": "felt:101",
+"scene": "felt",
+"shot": 101,
+"at": 2.958695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 66,
+"frames": 71
+},
+{
+"line": "CRASH!",
+"set": "felt:102",
+"scene": "felt",
+"shot": 102,
+"at": 5.482608695652174,
+"pos": 130,
+"ink": "ink",
+"first": 127,
+"frames": 36
+},
+{
+"line": "And inside the girl, a storm woke up.",
+"set": "felt:103",
+"scene": "felt",
+"shot": 103,
+"at": 6.587391304347826,
+"pos": 130,
+"ink": "ink",
+"first": 153,
+"frames": 128
+},
+{
+"line": "It went up to her tummy. Up to her ears.",
+"set": "felt:104",
+"scene": "felt",
+"shot": 104,
+"at": 11.520434782608696,
+"pos": 130,
+"ink": "ink",
+"first": 271,
+"frames": 123
+},
+{
+"line": "BOOM!",
+"set": "felt:105",
+"scene": "felt",
+"shot": 105,
+"at": 16.218260869565217,
+"pos": 130,
+"ink": "ink",
+"first": 384,
+"frames": 29
+},
+{
+"line": "She wanted to shout. She wanted to kick!",
+"set": "felt:106",
+"scene": "felt",
+"shot": 106,
+"at": 17.00304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 403,
+"frames": 110
+},
+{
+"line": "But the Prophet, peace be upon him, told us what to do.",
+"set": "felt:107",
+"scene": "felt",
+"shot": 107,
+"at": 21.151304347826088,
+"pos": 130,
+"ink": "ink",
+"first": 503,
+"frames": 143
+},
+{
+"line": "Are you angry, and standing up?",
+"set": "felt:108",
+"scene": "felt",
+"shot": 108,
+"at": 26.718695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 636,
+"frames": 81
+},
+{
+"line": "Sit down.",
+"set": "felt:109",
+"scene": "felt",
+"shot": 109,
+"at": 29.677391304347825,
+"pos": 130,
+"ink": "ink",
+"first": 707,
+"frames": 47
+},
+{
+"line": "So she sat down. Bump.",
+"set": "felt:110",
+"scene": "felt",
+"shot": 110,
+"at": 31.216956521739128,
+"pos": 130,
+"ink": "ink",
+"first": 744,
+"frames": 71
+},
+{
+"line": "And the storm had to sit down too.",
+"set": "felt:111",
+"scene": "felt",
+"shot": 111,
+"at": 33.74086956521739,
+"pos": 130,
+"ink": "ink",
+"first": 805,
+"frames": 128
+},
+{
+"line": "Still there?",
+"set": "felt:112",
+"scene": "felt",
+"shot": 112,
+"at": 38.67391304347826,
+"pos": 130,
+"ink": "ink",
+"first": 923,
+"frames": 39
+},
+{
+"line": "Then lie down, he said.",
+"set": "felt:113",
+"scene": "felt",
+"shot": 113,
+"at": 39.893478260869564,
+"pos": 130,
+"ink": "ink",
+"first": 952,
+"frames": 79
+},
+{
+"line": "So she lay down. Flat as a pancake.",
+"set": "felt:114",
+"scene": "felt",
+"shot": 114,
+"at": 42.737391304347824,
+"pos": 130,
+"ink": "cream",
+"first": 1021,
+"frames": 102
+},
+{
+"line": "And the storm lay down.",
+"set": "felt:115",
+"scene": "felt",
+"shot": 115,
+"at": 46.565652173913044,
+"pos": 130,
+"ink": "ink",
+"first": 1113,
+"frames": 115
+},
+{
+"line": "She turned her head.",
+"set": "felt:116",
+"scene": "felt",
+"shot": 116,
+"at": 50.979130434782604,
+"pos": 130,
+"ink": "cream",
+"first": 1218,
+"frames": 61
+},
+{
+"line": "And there was little brother, flat as a pancake too.",
+"set": "felt:117",
+"scene": "felt",
+"shot": 117,
+"at": 53.068260869565215,
+"pos": 130,
+"ink": "cream",
+"first": 1269,
+"frames": 201
+},
+{
+"line": "She laughed.",
+"set": "felt:118",
+"scene": "felt",
+"shot": 118,
+"at": 61.04478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 1460,
+"frames": 97
+},
+{
+"line": "Grown ups have storms too. Big ones.",
+"set": "felt:119",
+"scene": "felt",
+"shot": 119,
+"at": 64.67347826086956,
+"pos": 130,
+"ink": "ink",
+"first": 1547,
+"frames": 92
+},
+{
+"line": "But there is room on the carpet.",
+"set": "felt:120",
+"scene": "felt",
+"shot": 120,
+"at": 68.06695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 1629,
+"frames": 203
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "One block. Two blocks. Ten blocks!",
+"sub": "مكعّب. مكعّبان. عشرة مكعّبات!",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And here comes little brother.",
+"sub": "وها هو الأخ الصغير قادم.",
+"at": 2.959,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "CRASH!",
+"sub": "طراااخ!",
+"at": 5.483,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "And inside the girl, a storm woke up.",
+"sub": "وفي داخل البنت، استيقظت عاصفة.",
+"at": 6.587,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Grrr.",
+"sub": "غررر.",
+"at": 10.416,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "It went up to her tummy. Up to her ears.",
+"sub": "صعدت إلى بطنها. ثم إلى أذنيها.",
+"at": 11.52,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "BOOM!",
+"sub": "بُوووم!",
+"at": 16.218,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "She wanted to shout. She wanted to kick!",
+"sub": "أرادت أن تصرخ. أرادت أن تركل!",
+"at": 17.003,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "But the Prophet, peace be upon him, told us what to do.",
+"sub": "لكن النبي ﷺ علّمنا ماذا نفعل.",
+"at": 21.151,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "Are you angry, and standing up?",
+"sub": "إذا غضب أحدكم وهو قائم،",
+"at": 26.719,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Sit down.",
+"sub": "فليجلس.",
+"at": 29.677,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "So she sat down. Bump.",
+"sub": "فجلست. طُب.",
+"at": 31.217,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And the storm had to sit down too.",
+"sub": "فاضطرّت العاصفة أن تجلس أيضًا.",
+"at": 33.741,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Grr.",
+"sub": "غرر.",
+"at": 37.569,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Still there?",
+"sub": "أما زالت هنا؟",
+"at": 38.674,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "Then lie down, he said.",
+"sub": "وإلا فليضطجع.",
+"at": 39.893,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "So she lay down. Flat as a pancake.",
+"sub": "فاضطجعت، منبسطة كالفطيرة.",
+"at": 42.737,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "And the storm lay down.",
+"sub": "واضطجعت العاصفة.",
+"at": 46.566,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Gr.",
+"sub": "غر.",
+"at": 49.09,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Zzz.",
+"sub": "ززز.",
+"at": 49.874,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "She turned her head.",
+"sub": "التفتت.",
+"at": 50.979,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And there was little brother, flat as a pancake too.",
+"sub": "فإذا أخوها الصغير منبسط كالفطيرة هو أيضًا.",
+"at": 53.068,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "He thought it was a game!",
+"sub": "كان يظنّها لعبة!",
+"at": 57.766,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "She laughed.",
+"sub": "فضحكت.",
+"at": 61.045,
+"secs": 1.22
+},
+{
+"kind": "line",
+"text": "One block. Two blocks.",
+"sub": "مكعّب. مكعّبان.",
+"at": 62.264,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Grown ups have storms too. Big ones.",
+"sub": "للكبار عواصف أيضًا. عواصف كبيرة.",
+"at": 64.673,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "But there is room on the carpet.",
+"sub": "لكنّ على السجادة متّسعًا للجميع.",
+"at": 68.067,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Sit down, big storm.",
+"sub": "اجلسي أيتها العاصفة الكبيرة.",
+"at": 71.46,
+"secs": 2.089
+}
+]
+}

@@ -1,0 +1,402 @@
+{
+"film": "lantern-camel",
+"fps": 24,
+"frames": 1859,
+"fade": 10,
+"shots": [
+{
+"line": "There was a camel who was very, very tired.",
+"set": "felt:615",
+"scene": "felt",
+"shot": 615,
+"at": 0.0,
+"pos": 130,
+"ink": "ink",
+"first": 0,
+"frames": 107
+},
+{
+"line": "He carried heavy things all day.",
+"set": "felt:616",
+"scene": "felt",
+"shot": 616,
+"at": 4.26304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 97,
+"frames": 81
+},
+{
+"line": "And at night, his tummy was empty.",
+"set": "felt:617",
+"scene": "felt",
+"shot": 617,
+"at": 7.221739130434782,
+"pos": 130,
+"ink": "cream",
+"first": 168,
+"frames": 99
+},
+{
+"line": "He could not tell anyone.",
+"set": "felt:618",
+"scene": "felt",
+"shot": 618,
+"at": 10.935217391304349,
+"pos": 130,
+"ink": "ink",
+"first": 257,
+"frames": 71
+},
+{
+"line": "He was a camel.",
+"set": "felt:619",
+"scene": "felt",
+"shot": 619,
+"at": 13.45913043478261,
+"pos": 130,
+"ink": "ink",
+"first": 318,
+"frames": 68
+},
+{
+"line": "One day, the Prophet, peace be upon him,",
+"set": "felt:620",
+"scene": "felt",
+"shot": 620,
+"at": 15.86826086956522,
+"pos": 130,
+"ink": "ink",
+"first": 376,
+"frames": 102
+},
+{
+"line": "walked into the garden.",
+"set": "felt:621",
+"scene": "felt",
+"shot": 621,
+"at": 19.696521739130436,
+"pos": 130,
+"ink": "ink",
+"first": 468,
+"frames": 60
+},
+{
+"line": "The camel saw him, and big tears came out of his eyes.",
+"set": "felt:622",
+"scene": "felt",
+"shot": 622,
+"at": 21.785652173913043,
+"pos": 130,
+"ink": "ink",
+"first": 518,
+"frames": 151
+},
+{
+"line": "The Prophet walked over to him.",
+"set": "felt:623",
+"scene": "felt",
+"shot": 623,
+"at": 27.67304347826087,
+"pos": 130,
+"ink": "ink",
+"first": 659,
+"frames": 81
+},
+{
+"line": "And he stroked him, right behind the ears.",
+"set": "felt:624",
+"scene": "felt",
+"shot": 624,
+"at": 30.63173913043478,
+"pos": 130,
+"ink": "ink",
+"first": 730,
+"frames": 102
+},
+{
+"line": "Shhh.",
+"set": "felt:625",
+"scene": "felt",
+"shot": 625,
+"at": 34.46,
+"pos": 130,
+"ink": "ink",
+"first": 822,
+"frames": 97
+},
+{
+"line": "Whose camel is this? he asked.",
+"set": "felt:626",
+"scene": "felt",
+"shot": 626,
+"at": 38.08869565217391,
+"pos": 130,
+"ink": "ink",
+"first": 909,
+"frames": 81
+},
+{
+"line": "A young man said: he is mine.",
+"set": "felt:627",
+"scene": "felt",
+"shot": 627,
+"at": 41.047391304347826,
+"pos": 130,
+"ink": "ink",
+"first": 980,
+"frames": 99
+},
+{
+"line": "And the Prophet told him:",
+"set": "felt:628",
+"scene": "felt",
+"shot": 628,
+"at": 44.76086956521739,
+"pos": 130,
+"ink": "ink",
+"first": 1069,
+"frames": 131
+},
+{
+"line": "He told me that you keep him hungry,",
+"set": "felt:629",
+"scene": "felt",
+"shot": 629,
+"at": 49.80869565217391,
+"pos": 130,
+"ink": "ink",
+"first": 1190,
+"frames": 102
+},
+{
+"line": "and you make him too tired.",
+"set": "felt:630",
+"scene": "felt",
+"shot": 630,
+"at": 53.63695652173913,
+"pos": 130,
+"ink": "ink",
+"first": 1282,
+"frames": 89
+},
+{
+"line": "So the camel had told somebody after all.",
+"set": "felt:631",
+"scene": "felt",
+"shot": 631,
+"at": 56.915652173913045,
+"pos": 130,
+"ink": "ink",
+"first": 1361,
+"frames": 110
+},
+{
+"line": "Do you have a cat? A fish?",
+"set": "felt:632",
+"scene": "felt",
+"shot": 632,
+"at": 61.063913043478266,
+"pos": 130,
+"ink": "ink",
+"first": 1461,
+"frames": 91
+},
+{
+"line": "Or is there a bird outside your window?",
+"set": "felt:633",
+"scene": "felt",
+"shot": 633,
+"at": 64.45739130434784,
+"pos": 130,
+"ink": "ink",
+"first": 1542,
+"frames": 102
+},
+{
+"line": "They can't ask you for food.",
+"set": "felt:634",
+"scene": "felt",
+"shot": 634,
+"at": 68.28565217391305,
+"pos": 130,
+"ink": "ink",
+"first": 1634,
+"frames": 81
+},
+{
+"line": "So don't wait for them to ask.",
+"set": "felt:635",
+"scene": "felt",
+"shot": 635,
+"at": 71.24434782608697,
+"pos": 130,
+"ink": "ink",
+"first": 1705,
+"frames": 154
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "There was a camel who was very, very tired.",
+"sub": "كان هناك جمل متعب جدًّا جدًّا.",
+"at": 0.0,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He carried heavy things all day.",
+"sub": "يحمل أشياء ثقيلة طوال اليوم.",
+"at": 4.263,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And at night, his tummy was empty.",
+"sub": "وفي الليل، يبقى بطنه فارغًا.",
+"at": 7.222,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "He could not tell anyone.",
+"sub": "لم يستطع أن يخبر أحدًا.",
+"at": 10.935,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He was a camel.",
+"sub": "فهو جمل.",
+"at": 13.459,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "One day, the Prophet, peace be upon him,",
+"sub": "وفي يوم، دخل النبي ﷺ",
+"at": 15.868,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "walked into the garden.",
+"sub": "إلى البستان.",
+"at": 19.697,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The camel saw him, and big tears came out of his eyes.",
+"sub": "فلما رآه الجمل، ذرفت عيناه.",
+"at": 21.786,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "The Prophet walked over to him.",
+"sub": "فأتاه النبي ﷺ.",
+"at": 27.673,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And he stroked him, right behind the ears.",
+"sub": "ومسح خلف أذنيه.",
+"at": 30.632,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Shhh.",
+"sub": "ششش.",
+"at": 34.46,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "And the camel was calm.",
+"sub": "فسكن الجمل.",
+"at": 35.245,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Whose camel is this? he asked.",
+"sub": "سأل: من ربّ هذا الجمل؟",
+"at": 38.089,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "A young man said: he is mine.",
+"sub": "فقال فتى: هو لي.",
+"at": 41.047,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And the Prophet told him:",
+"sub": "فقال له النبي ﷺ:",
+"at": 44.761,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "God gave you this animal.",
+"sub": "ألا تتّقي الله في هذه البهيمة التي ملّكك الله إياها؟",
+"at": 47.285,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He told me that you keep him hungry,",
+"sub": "فإنه شكا إليّ أنك تجيعه،",
+"at": 49.809,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "and you make him too tired.",
+"sub": "وتتعبه.",
+"at": 53.637,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So the camel had told somebody after all.",
+"sub": "إذن، لقد أخبر الجمل أحدًا في النهاية.",
+"at": 56.916,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Do you have a cat? A fish?",
+"sub": "هل عندك قطة؟ أو سمكة؟",
+"at": 61.064,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Or is there a bird outside your window?",
+"sub": "أو عصفور عند نافذتك؟",
+"at": 64.457,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They can't ask you for food.",
+"sub": "هي لا تستطيع أن تطلب منك طعامًا.",
+"at": 68.286,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "So don't wait for them to ask.",
+"sub": "فلا تنتظر أن تطلب.",
+"at": 71.244,
+"secs": 3.393
+}
+]
+}

@@ -1,0 +1,368 @@
+{
+"film": "lantern-stars",
+"fps": 24,
+"frames": 2026,
+"fade": 10,
+"shots": [
+{
+"line": "Click. Mama turns on her lamp.",
+"set": "felt:530",
+"scene": "felt",
+"shot": 530,
+"at": 0.0,
+"pos": 130,
+"ink": "cream",
+"first": 0,
+"frames": 76
+},
+{
+"line": "Click. The baker turns on his lamp.",
+"set": "felt:531",
+"scene": "felt",
+"shot": 531,
+"at": 2.958695652173913,
+"pos": 130,
+"ink": "cream",
+"first": 66,
+"frames": 91
+},
+{
+"line": "Click, click, click. The whole town!",
+"set": "felt:532",
+"scene": "felt",
+"shot": 532,
+"at": 6.352173913043479,
+"pos": 130,
+"ink": "cream",
+"first": 147,
+"frames": 89
+},
+{
+"line": "But who turns on the stars?",
+"set": "felt:533",
+"scene": "felt",
+"shot": 533,
+"at": 9.630869565217392,
+"pos": 130,
+"ink": "cream",
+"first": 226,
+"frames": 89
+},
+{
+"line": "Is there a button?",
+"set": "felt:534",
+"scene": "felt",
+"shot": 534,
+"at": 12.909565217391306,
+"pos": 130,
+"ink": "cream",
+"first": 305,
+"frames": 160
+},
+{
+"line": "Is there a very, very, very long ladder?",
+"set": "felt:535",
+"scene": "felt",
+"shot": 535,
+"at": 19.14695652173913,
+"pos": 130,
+"ink": "cream",
+"first": 455,
+"frames": 101
+},
+{
+"line": "Oops.",
+"set": "felt:536",
+"scene": "felt",
+"shot": 536,
+"at": 22.975217391304348,
+"pos": 130,
+"ink": "cream",
+"first": 546,
+"frames": 37
+},
+{
+"line": "Come with me, said Grandpa.",
+"set": "felt:537",
+"scene": "felt",
+"shot": 537,
+"at": 24.080000000000002,
+"pos": 130,
+"ink": "cream",
+"first": 573,
+"frames": 139
+},
+{
+"line": "They looked up. One star. Two stars.",
+"set": "felt:538",
+"scene": "felt",
+"shot": 538,
+"at": 29.44782608695652,
+"pos": 130,
+"ink": "cream",
+"first": 702,
+"frames": 139
+},
+{
+"line": "Now, said Grandpa, put out your light.",
+"set": "felt:539",
+"scene": "felt",
+"shot": 539,
+"at": 34.815652173913044,
+"pos": 130,
+"ink": "cream",
+"first": 831,
+"frames": 138
+},
+{
+"line": "Ohhhh.",
+"set": "felt:540",
+"scene": "felt",
+"shot": 540,
+"at": 40.18347826086956,
+"pos": 130,
+"ink": "cream",
+"first": 959,
+"frames": 37
+},
+{
+"line": "Nobody turned them on just now, said Grandpa.",
+"set": "felt:541",
+"scene": "felt",
+"shot": 541,
+"at": 41.288260869565214,
+"pos": 130,
+"ink": "cream",
+"first": 986,
+"frames": 202
+},
+{
+"line": "Even at lunch. The day is just too bright to see them.",
+"set": "felt:542",
+"scene": "felt",
+"shot": 542,
+"at": 49.29478260869565,
+"pos": 130,
+"ink": "ink",
+"first": 1178,
+"frames": 151
+},
+{
+"line": "And who made them?",
+"set": "felt:543",
+"scene": "felt",
+"shot": 543,
+"at": 55.18217391304348,
+"pos": 130,
+"ink": "cream",
+"first": 1319,
+"frames": 61
+},
+{
+"line": "God made them. The Qur'an calls them lamps.",
+"set": "felt:544",
+"scene": "felt",
+"shot": 544,
+"at": 57.27130434782609,
+"pos": 130,
+"ink": "cream",
+"first": 1370,
+"frames": 109
+},
+{
+"line": "@verse",
+"set": "felt:545",
+"scene": "felt",
+"shot": 545,
+"at": 61.41956521739131,
+"pos": 130,
+"ink": "cream",
+"first": 1469,
+"frames": 311
+},
+{
+"line": "Put out your light tonight, and look up.",
+"set": "felt:546",
+"scene": "felt",
+"shot": 546,
+"at": 73.9395652173913,
+"pos": 130,
+"ink": "cream",
+"first": 1770,
+"frames": 256
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Click. Mama turns on her lamp.",
+"sub": "تِك. الأمّ تُشعل مصباحها.",
+"at": 0.0,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Click. The baker turns on his lamp.",
+"sub": "تِك. والخبّاز يُشعل مصباحه.",
+"at": 2.959,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Click, click, click. The whole town!",
+"sub": "تِك، تِك، تِك. المدينة كلها!",
+"at": 6.352,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "But who turns on the stars?",
+"sub": "لكن من يُشعل النجوم؟",
+"at": 9.631,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "Is there a button?",
+"sub": "هل هناك زرّ؟",
+"at": 12.91,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Under the carpet? No. Under the cat? No.",
+"sub": "تحت السجادة؟ لا. تحت القطة؟ لا.",
+"at": 14.999,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Is there a very, very, very long ladder?",
+"sub": "هل هناك سلّم طويل جدًّا جدًّا جدًّا؟",
+"at": 19.147,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Oops.",
+"sub": "أوه.",
+"at": 22.975,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Come with me, said Grandpa.",
+"sub": "قال الجدّ: تعال معي.",
+"at": 24.08,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "And bring your little lantern.",
+"sub": "وأحضر فانوسك الصغير.",
+"at": 26.604,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "They looked up. One star. Two stars.",
+"sub": "نظرا إلى السماء. نجمة. نجمتان.",
+"at": 29.448,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Is that all?",
+"sub": "أهذا كل شيء؟",
+"at": 32.841,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Now, said Grandpa, put out your light.",
+"sub": "قال الجدّ: والآن، أطفئ ضوءك.",
+"at": 34.816,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "Whoo. Wait. Wait.",
+"sub": "هوو. انتظر. انتظر.",
+"at": 38.209,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Ohhhh.",
+"sub": "أووووه.",
+"at": 40.183,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "Nobody turned them on just now, said Grandpa.",
+"sub": "قال الجدّ: لم يُشعلها أحد الآن.",
+"at": 41.288,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "They shine all day too.",
+"sub": "إنها تضيء في النهار أيضًا.",
+"at": 45.117,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Even at lunch?",
+"sub": "حتى وقت الغداء؟",
+"at": 47.64,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "Even at lunch. The day is just too bright to see them.",
+"sub": "حتى وقت الغداء. لكن ضوء النهار يخفيها عنّا.",
+"at": 49.295,
+"secs": 5.567
+},
+{
+"kind": "line",
+"text": "And who made them?",
+"sub": "ومن الذي خلقها؟",
+"at": 55.182,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "God made them. The Qur'an calls them lamps.",
+"sub": "الله خلقها، وسمّاها القرآن مصابيح.",
+"at": 57.271,
+"secs": 3.828
+},
+{
+"kind": "verse",
+"text": "@verse 37:6",
+"sub": "37:6",
+"at": 61.42,
+"secs": 12.2,
+"starts": [
+1.4
+]
+},
+{
+"kind": "line",
+"text": "Put out your light tonight, and look up.",
+"sub": "أطفئ ضوءك الليلة، وانظر إلى الأعلى.",
+"at": 73.94,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "Look how many God left on for you.",
+"sub": "انظر كم تركها الله مضيئة لك.",
+"at": 77.768,
+"secs": 3.828
+}
+]
+}

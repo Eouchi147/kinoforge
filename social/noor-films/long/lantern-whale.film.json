@@ -1,0 +1,507 @@
+{
+"film": "lantern-whale",
+"fps": 24,
+"frames": 2431,
+"fade": 10,
+"shots": [
+{
+"line": "Gulp!",
+"set": "felt:780",
+"scene": "felt",
+"shot": 780,
+"at": 0.0,
+"pos": 130,
+"ink": "cream",
+"first": 0,
+"frames": 24
+},
+{
+"line": "A very, very big fish swallowed a man.",
+"set": "felt:781",
+"scene": "felt",
+"shot": 781,
+"at": 0.7847826086956522,
+"pos": 130,
+"ink": "cream",
+"first": 14,
+"frames": 102
+},
+{
+"line": "His name was Jonah, and he was a prophet.",
+"set": "felt:782",
+"scene": "felt",
+"shot": 782,
+"at": 4.613043478260869,
+"pos": 130,
+"ink": "cream",
+"first": 106,
+"frames": 120
+},
+{
+"line": "He had been angry with his people.",
+"set": "felt:783",
+"scene": "felt",
+"shot": 783,
+"at": 9.19608695652174,
+"pos": 130,
+"ink": "cream",
+"first": 216,
+"frames": 91
+},
+{
+"line": "So he walked away. He did not wait for God to say: go.",
+"set": "felt:784",
+"scene": "felt",
+"shot": 784,
+"at": 12.589565217391305,
+"pos": 130,
+"ink": "cream",
+"first": 297,
+"frames": 162
+},
+{
+"line": "The night was dark.",
+"set": "felt:785",
+"scene": "felt",
+"shot": 785,
+"at": 18.911739130434782,
+"pos": 130,
+"ink": "cream",
+"first": 449,
+"frames": 60
+},
+{
+"line": "The sea was darker.",
+"set": "felt:786",
+"scene": "felt",
+"shot": 786,
+"at": 21.00086956521739,
+"pos": 130,
+"ink": "cream",
+"first": 499,
+"frames": 60
+},
+{
+"line": "And inside the fish?",
+"set": "felt:787",
+"scene": "felt",
+"shot": 787,
+"at": 23.089999999999996,
+"pos": 130,
+"ink": "cream",
+"first": 549,
+"frames": 60
+},
+{
+"line": "Dark, dark, dark.",
+"set": "felt:788",
+"scene": "felt",
+"shot": 788,
+"at": 25.179130434782603,
+"pos": 130,
+"ink": "cream",
+"first": 599,
+"frames": 58
+},
+{
+"line": "No lamp. No window.",
+"set": "felt:789",
+"scene": "felt",
+"shot": 789,
+"at": 27.153478260869562,
+"pos": 130,
+"ink": "cream",
+"first": 647,
+"frames": 60
+},
+{
+"line": "Who could hear him in there?",
+"set": "felt:790",
+"scene": "felt",
+"shot": 790,
+"at": 29.24260869565217,
+"pos": 130,
+"ink": "cream",
+"first": 697,
+"frames": 89
+},
+{
+"line": "He called out to God:",
+"set": "felt:791",
+"scene": "felt",
+"shot": 791,
+"at": 32.52130434782608,
+"pos": 130,
+"ink": "cream",
+"first": 776,
+"frames": 70
+},
+{
+"line": "there is no god but You.",
+"set": "felt:792",
+"scene": "felt",
+"shot": 792,
+"at": 35.04521739130434,
+"pos": 130,
+"ink": "cream",
+"first": 836,
+"frames": 160
+},
+{
+"line": "And God heard him.",
+"set": "felt:793",
+"scene": "felt",
+"shot": 793,
+"at": 41.28260869565217,
+"pos": 130,
+"ink": "cream",
+"first": 986,
+"frames": 68
+},
+{
+"line": "@verse",
+"set": "felt:794",
+"scene": "felt",
+"shot": 794,
+"at": 43.69173913043478,
+"pos": 130,
+"ink": "cream",
+"first": 1044,
+"frames": 366
+},
+{
+"line": "And the big fish swam up, and up, and up.",
+"set": "felt:795",
+"scene": "felt",
+"shot": 795,
+"at": 58.56173913043478,
+"pos": 130,
+"ink": "cream",
+"first": 1400,
+"frames": 123
+},
+{
+"line": "Ptoo! Out onto the beach.",
+"set": "felt:796",
+"scene": "felt",
+"shot": 796,
+"at": 63.2595652173913,
+"pos": 130,
+"ink": "ink",
+"first": 1513,
+"frames": 78
+},
+{
+"line": "He was alive. But he felt very sick.",
+"set": "felt:797",
+"scene": "felt",
+"shot": 797,
+"at": 66.10347826086955,
+"pos": 130,
+"ink": "ink",
+"first": 1581,
+"frames": 102
+},
+{
+"line": "So God grew a pumpkin plant over him,",
+"set": "felt:798",
+"scene": "felt",
+"shot": 798,
+"at": 69.93173913043476,
+"pos": 130,
+"ink": "ink",
+"first": 1673,
+"frames": 102
+},
+{
+"line": "with big green leaves, like a blanket.",
+"set": "felt:799",
+"scene": "felt",
+"shot": 799,
+"at": 73.75999999999998,
+"pos": 130,
+"ink": "ink",
+"first": 1765,
+"frames": 99
+},
+{
+"line": "And the people he was so angry with?",
+"set": "felt:800",
+"scene": "felt",
+"shot": 800,
+"at": 77.47347826086954,
+"pos": 130,
+"ink": "cream",
+"first": 1854,
+"frames": 102
+},
+{
+"line": "A hundred thousand people, or even more!",
+"set": "felt:801",
+"scene": "felt",
+"shot": 801,
+"at": 81.30173913043475,
+"pos": 130,
+"ink": "cream",
+"first": 1946,
+"frames": 92
+},
+{
+"line": "They believed after all.",
+"set": "felt:802",
+"scene": "felt",
+"shot": 802,
+"at": 84.69521739130433,
+"pos": 130,
+"ink": "cream",
+"first": 2028,
+"frames": 68
+},
+{
+"line": "Tonight, hide under your blanket.",
+"set": "felt:803",
+"scene": "felt",
+"shot": 803,
+"at": 87.10434782608692,
+"pos": 130,
+"ink": "cream",
+"first": 2086,
+"frames": 70
+},
+{
+"line": "Is it dark in there?",
+"set": "felt:804",
+"scene": "felt",
+"shot": 804,
+"at": 89.62826086956518,
+"pos": 130,
+"ink": "cream",
+"first": 2146,
+"frames": 71
+},
+{
+"line": "Tell God something, very, very quietly.",
+"set": "felt:805",
+"scene": "felt",
+"shot": 805,
+"at": 92.15217391304344,
+"pos": 130,
+"ink": "cream",
+"first": 2207,
+"frames": 81
+},
+{
+"line": "He can hear you in there too.",
+"set": "felt:806",
+"scene": "felt",
+"shot": 806,
+"at": 95.11086956521736,
+"pos": 130,
+"ink": "cream",
+"first": 2278,
+"frames": 153
+}
+],
+"words": [
+{
+"kind": "line",
+"text": "Gulp!",
+"sub": "هَمْ!",
+"at": 0.0,
+"secs": 0.785
+},
+{
+"kind": "line",
+"text": "A very, very big fish swallowed a man.",
+"sub": "ابتلع حوت ضخم جدًّا رجلًا.",
+"at": 0.785,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "His name was Jonah, and he was a prophet.",
+"sub": "اسمه يونس عليه السلام، وكان نبيًّا.",
+"at": 4.613,
+"secs": 4.263
+},
+{
+"kind": "line",
+"text": "He had been angry with his people.",
+"sub": "كان قد غضب من قومه.",
+"at": 9.196,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "So he walked away. He did not wait for God to say: go.",
+"sub": "فتركهم ومضى، ولم ينتظر أن يأذن الله له.",
+"at": 12.59,
+"secs": 6.002
+},
+{
+"kind": "line",
+"text": "The night was dark.",
+"sub": "كان الليل مظلمًا.",
+"at": 18.912,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "The sea was darker.",
+"sub": "وكان البحر أشدّ ظلامًا.",
+"at": 21.001,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "And inside the fish?",
+"sub": "وفي بطن الحوت؟",
+"at": 23.09,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Dark, dark, dark.",
+"sub": "ظلام، ظلام، ظلام.",
+"at": 25.179,
+"secs": 1.654
+},
+{
+"kind": "line",
+"text": "No lamp. No window.",
+"sub": "لا مصباح، ولا نافذة.",
+"at": 27.153,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Who could hear him in there?",
+"sub": "من يسمعه هناك؟",
+"at": 29.243,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He called out to God:",
+"sub": "فنادى ربّه:",
+"at": 32.521,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "there is no god but You.",
+"sub": "لا إله إلا أنت سبحانك،",
+"at": 35.045,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "You never do wrong. I did.",
+"sub": "إني كنت من الظالمين.",
+"at": 38.004,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "And God heard him.",
+"sub": "وسمعه الله.",
+"at": 41.283,
+"secs": 2.089
+},
+{
+"kind": "verse",
+"text": "@verse 21:88",
+"sub": "21:88",
+"at": 43.692,
+"secs": 14.55,
+"starts": [
+1.4,
+7.2
+]
+},
+{
+"kind": "line",
+"text": "And the big fish swam up, and up, and up.",
+"sub": "فصعد الحوت، وصعد، وصعد.",
+"at": 58.562,
+"secs": 4.698
+},
+{
+"kind": "line",
+"text": "Ptoo! Out onto the beach.",
+"sub": "بُف! وألقاه على الشاطئ.",
+"at": 63.26,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "He was alive. But he felt very sick.",
+"sub": "كان حيًّا، لكنه كان سقيمًا.",
+"at": 66.103,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "So God grew a pumpkin plant over him,",
+"sub": "فأنبت الله عليه شجرة من يقطين،",
+"at": 69.932,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "with big green leaves, like a blanket.",
+"sub": "بأوراق خضراء كبيرة كأنها غطاء.",
+"at": 73.76,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "And the people he was so angry with?",
+"sub": "وقومه الذين غضب منهم؟",
+"at": 77.473,
+"secs": 3.828
+},
+{
+"kind": "line",
+"text": "A hundred thousand people, or even more!",
+"sub": "كانوا مئة ألف أو يزيدون!",
+"at": 81.302,
+"secs": 3.393
+},
+{
+"kind": "line",
+"text": "They believed after all.",
+"sub": "لقد آمنوا.",
+"at": 84.695,
+"secs": 2.089
+},
+{
+"kind": "line",
+"text": "Tonight, hide under your blanket.",
+"sub": "الليلة، اختبئ تحت غطائك.",
+"at": 87.104,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Is it dark in there?",
+"sub": "هل المكان مظلم؟",
+"at": 89.628,
+"secs": 2.524
+},
+{
+"kind": "line",
+"text": "Tell God something, very, very quietly.",
+"sub": "قل لله شيئًا بصوت خافت جدًّا.",
+"at": 92.152,
+"secs": 2.959
+},
+{
+"kind": "line",
+"text": "He can hear you in there too.",
+"sub": "إنه يسمعك هناك أيضًا.",
+"at": 95.111,
+"secs": 3.393
+}
+]
+}
