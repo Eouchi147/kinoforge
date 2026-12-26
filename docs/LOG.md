@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, The Cave: the cave itself (one night by the light of its own lamp, nobody shown) sent to the free machines; free
 - Noor, The Cave: the mountain (its real measured shape, its path, the leaning rocks near the top with Makkah far below, the real Milky Way) sent to the free machines; free
 - Noor, The Cave: the hills with sheep and goats and the narrow gorge outside Makkah sent to the free machines; free
 - Noor, The Cave (long film for Feb 6): the cut is laid out (9.55 min, 128 pictures, films/cave.txt and edit.py), a small kit for living places (films/: stage, stonehouse, things, room); first five places sent to the free machines: the market of Makkah, the homes, the things on the table, the valley with the house of stone, the idols; free
