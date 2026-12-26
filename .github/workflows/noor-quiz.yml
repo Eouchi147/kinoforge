@@ -1,5 +1,5 @@
 # The fast social formats of the Noor series (quiz.html and its sisters): motion graphics in code, no paintings, free runners only. Lives on its branch only.
-# Push social/noor-films/quiz-go.json {"films": {"<film>": "<voice or ->"}, "takes": "social/noor-voices/takes" or "-"}; "-" makes a preview without the voice. "only": [["<film>", 1], ...] draws only those tenths again, with "also": <earlier run id> for the rest. Finished films go to the release noor-videos as drawn-quiz-<film>.mp4.
+# Push social/noor-films/quiz-go.json {"films": {"<film>": "<voice or ->"}, "takes": "social/noor-voices/takes" or "-"}; "-" makes a preview without the voice. "only": [["<film>", 1], ...] draws only those pieces again ("shards": how many pieces a film has, 10 without it), with "also": <earlier run id> for the rest. Finished films go to the release noor-videos as drawn-quiz-<film>.mp4.
 name: noor-quiz
 on:
   push:
@@ -11,9 +11,25 @@ jobs:
     outputs: { m: '${{ steps.m.outputs.m }}' }
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |  # only what the 2D engines read: 0.3 GB of the repository's 3.5
+            /*
+            !/films/
+            !/studio-web/
+            !/ads/
+            !/social/noor-3d/assets/
+            /social/noor-3d/assets/rasm/
+            /social/noor-3d/assets/*/diff.jpg
+            !/social/noor-3d/done/
+            !/social/noor-films/long/
+            !/social/noor-films/done/
+            !/social/busier-stories/
+            !/social/noor-footage/
+            !/social/noor-voices/takes/*.mp3
       - id: m
         run: |
-          echo "m=$(jq -c 'if .only then [.only[] | {f: .[0], s: .[1]}] else [.films | keys[] as $f | range(10) as $s | {f: $f, s: $s}] end' social/noor-films/quiz-go.json)" >> "$GITHUB_OUTPUT"
+          echo "m=$(jq -c '(.shards // 10) as $n | if .only then [.only[] | {f: .[0], s: .[1], n: $n}] else [.films | keys[] as $f | range($n) as $s | {f: $f, s: $s, n: $n}] end' social/noor-films/quiz-go.json)" >> "$GITHUB_OUTPUT"
   frames:
     needs: plan
     runs-on: ubuntu-24.04
@@ -21,11 +37,27 @@ jobs:
     strategy: { fail-fast: false, max-parallel: 20, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |  # only what the 2D engines read: 0.3 GB of the repository's 3.5
+            /*
+            !/films/
+            !/studio-web/
+            !/ads/
+            !/social/noor-3d/assets/
+            /social/noor-3d/assets/rasm/
+            /social/noor-3d/assets/*/diff.jpg
+            !/social/noor-3d/done/
+            !/social/noor-films/long/
+            !/social/noor-films/done/
+            !/social/busier-stories/
+            !/social/noor-footage/
+            !/social/noor-voices/takes/*.mp3
       - run: bash social/noor-films/setup.sh && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
       - working-directory: social/noor-films
         run: |
           f=${{ matrix.x.f }}; T=$(jq -r .takes quiz-go.json); [ "$T" = - ] || T=../../$T; python3 build.py $f "$(jq -r .films[\"$f\"] quiz-go.json)" "$T" parts
-          for k in 1 2 3; do timeout 1200 node render.mjs parts/$f.json parts ${{ matrix.x.s }} 10 && break; [ $k != 3 ]; done; [ ${{ matrix.x.s }} != 0 ] || node render.mjs parts/$f.json parts cues
+          for k in 1 2 3; do timeout 1200 node render.mjs parts/$f.json parts ${{ matrix.x.s }} ${{ matrix.x.n }} && break; [ $k != 3 ]; done; [ ${{ matrix.x.s }} != 0 ] || node render.mjs parts/$f.json parts cues
       - uses: actions/upload-artifact@v4
         with: { name: 'q-${{ matrix.x.f }}-${{ matrix.x.s }}', path: 'social/noor-films/parts', compression-level: 0, retention-days: 7 }
   join:
@@ -33,6 +65,21 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |  # only what the 2D engines read: 0.3 GB of the repository's 3.5
+            /*
+            !/films/
+            !/studio-web/
+            !/ads/
+            !/social/noor-3d/assets/
+            /social/noor-3d/assets/rasm/
+            /social/noor-3d/assets/*/diff.jpg
+            !/social/noor-3d/done/
+            !/social/noor-films/long/
+            !/social/noor-films/done/
+            !/social/busier-stories/
+            !/social/noor-footage/
       - uses: actions/download-artifact@v4
         with: { path: social/noor-films/parts, merge-multiple: true }
       - env: { GH_TOKEN: '${{ github.token }}' }

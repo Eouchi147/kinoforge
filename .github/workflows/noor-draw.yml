@@ -11,6 +11,22 @@ jobs:
     outputs: { m: '${{ steps.m.outputs.m }}' }
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |  # only what the 2D engines read: 0.3 GB of the repository's 3.5
+            /*
+            !/films/
+            !/studio-web/
+            !/ads/
+            !/social/noor-3d/assets/
+            /social/noor-3d/assets/rasm/
+            /social/noor-3d/assets/*/diff.jpg
+            !/social/noor-3d/done/
+            !/social/noor-films/long/
+            !/social/noor-films/done/
+            !/social/busier-stories/
+            !/social/noor-footage/
+            !/social/noor-voices/takes/*.mp3
       - id: m
         run: |
           python3 - <<'P'
@@ -32,6 +48,22 @@ jobs:
     strategy: { fail-fast: false, max-parallel: 14, matrix: { x: '${{ fromJSON(needs.plan.outputs.m) }}' } }
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |  # only what the 2D engines read: 0.3 GB of the repository's 3.5
+            /*
+            !/films/
+            !/studio-web/
+            !/ads/
+            !/social/noor-3d/assets/
+            /social/noor-3d/assets/rasm/
+            /social/noor-3d/assets/*/diff.jpg
+            !/social/noor-3d/done/
+            !/social/noor-films/long/
+            !/social/noor-films/done/
+            !/social/busier-stories/
+            !/social/noor-footage/
+            !/social/noor-voices/takes/*.mp3
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
       - run: bash social/noor-films/setup.sh numpy scipy pillow opencv-python-headless numba
@@ -66,6 +98,22 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |  # only what the 2D engines read: 0.3 GB of the repository's 3.5
+            /*
+            !/films/
+            !/studio-web/
+            !/ads/
+            !/social/noor-3d/assets/
+            /social/noor-3d/assets/rasm/
+            /social/noor-3d/assets/*/diff.jpg
+            !/social/noor-3d/done/
+            !/social/noor-films/long/
+            !/social/noor-films/done/
+            !/social/busier-stories/
+            !/social/noor-footage/
+            !/social/noor-voices/takes/*.mp3
       - uses: actions/download-artifact@v4
         with: { path: parts, pattern: 'drawn-*', merge-multiple: true }
       - run: bash social/noor-films/setup.sh
