@@ -2,14 +2,16 @@
 # <line numbers> : <scene>:<shot> [| <scene>:<shot> ...]     pictures share the time at the pauses of the voice; "+" goes on with the picture before
 # verse <line> : one calm picture      chapter: <English> | <Arabic>      rest <seconds>
 1 2 : night:hill
-rest .5
+rest .25
+3 4 : map:empires
+5 6 : map:desert
 7 : valley:wide
 8 : valley:bed | valley:rock | valley:goats
 9 : valley:house
 10 : valley:wall
 11 12 : valley:door
 13 14 : valley:birds
-rest .8
+title: The Cave | الغار
 16 : idols:walk
 18 : idols:stones | idols:rows
 20 : idols:smoke

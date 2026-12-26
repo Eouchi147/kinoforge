@@ -1,21 +1,26 @@
 {
  "night": {
-  "hill": 5.7083,
-  "roofs": 4.9583,
-  "spread": 4.3333
+  "hill": 5.4583,
+  "roofs": 5.0,
+  "spread": 4.2917
+ },
+ "map": {
+  "empires": 7.2917,
+  "desert": 5.4167,
+  "north": 3.4583
  },
  "valley": {
   "wide": 2.5417,
   "bed": 2.2083,
-  "rock": 1.5833,
-  "goats": 1.9583,
+  "rock": 1.625,
+  "goats": 1.9167,
   "house": 3.7917,
   "wall": 3.375,
   "door": 3.5417,
-  "birds": 6.625
+  "birds": 9.125
  },
  "idols": {
-  "walk": 3.7083,
+  "walk": 3.5,
   "stones": 2.1667,
   "rows": 1.7917,
   "smoke": 7.8333,
@@ -23,13 +28,13 @@
  },
  "city": {
   "above": 1.9167,
-  "dawn": 2.5833
+  "dawn": 2.625
  },
  "market": {
   "rich": 2.5833,
-  "silk": 1.875,
+  "silk": 1.8333,
   "spice": 2.1667,
-  "poor": 2.0833,
+  "poor": 2.125,
   "owned": 2.9167,
   "day": 6.5,
   "talk": 3.8333,
@@ -42,13 +47,13 @@
   "cradle": 4.7917,
   "lamp": 6.0833,
   "cradle2": 2.5,
-  "bowls": 7.4583,
+  "bowls": 7.5,
   "door": 3.7917,
-  "warm": 6.2917,
+  "warm": 6.25,
   "doorlight": 2.6667,
-  "cloth": 4.0833,
-  "lamp2": 3.2917,
-  "warm2": 9.6667,
+  "cloth": 4.0417,
+  "lamp2": 3.3333,
+  "warm2": 9.7083,
   "lamp3": 5.375,
   "warm3": 3.3333,
   "bread": 3.3333
@@ -60,13 +65,13 @@
  },
  "caravan": {
   "away": 4.0833,
-  "load": 3.0,
-  "home": 3.1667
+  "load": 3.0417,
+  "home": 3.2083
  },
  "card": {
   "name": 7.0833,
   "age": 5.75,
-  "read1": 2.0833,
+  "read1": 2.125,
   "read2": 2.0417,
   "read3": 2.125,
   "read4": 3.5,
@@ -79,55 +84,52 @@
   "way": 3.3333
  },
  "hills": {
-  "lamb": 3.2917,
-  "flock": 2.25,
-  "walk": 2.4167,
+  "lamb": 3.25,
+  "flock": 2.2083,
+  "walk": 2.4583,
   "rest": 4.0,
   "last": 4.5417,
-  "days": 2.625,
+  "days": 2.5833,
   "before": 2.8333,
-  "morning": 26.2083,
+  "morning": 26.25,
   "valley": 3.75
  },
  "table": {
   "pen": 4.875,
   "scales": 4.0833,
-  "gold": 4.2083,
-  "bag": 2.4583,
+  "gold": 4.1667,
+  "bag": 2.4167,
   "empty": 2.6667,
   "bag2": 4.7917,
-  "pen2": 2.0833,
+  "pen2": 2.0417,
   "meal": 1.875,
-  "carry": 2.6667,
-  "give": 2.2083,
+  "carry": 2.625,
+  "give": 2.25,
   "guest": 1.5833,
-  "stand": 3.0417,
-  "orphan": 8.5417
- },
- "map": {
-  "north": 3.5
+  "stand": 3.0,
+  "orphan": 8.5
  },
  "mountain": {
   "path": 2.3333,
   "wide": 3.5833,
   "top": 2.7917,
   "gap": 5.0417,
-  "climb": 2.6667,
+  "climb": 2.7083,
   "nights": 2.7083,
   "view": 4.3333,
   "stars": 4.5417,
   "climb2": 1.75,
   "down": 7.375,
-  "empty": 6.2083
+  "empty": 6.25
  },
  "cave": {
-  "in": 3.5,
-  "still": 3.25,
-  "dark": 9.75,
+  "in": 3.4583,
+  "still": 3.2917,
+  "dark": 9.7083,
   "still2": 2.75,
-  "sand": 6.2083,
+  "sand": 6.1667,
   "still3": 2.0417,
-  "sand2": 4.25,
+  "sand2": 4.2917,
   "still4": 2.75,
   "mouth": 5.875,
   "sky": 25.375,
@@ -138,39 +140,39 @@
   "run": 4.0833
  },
  "street": {
-  "window": 4.5417,
+  "window": 4.5,
   "late": 4.3333,
   "night": 3.375
  },
  "door": {
-  "door": 4.2917
+  "door": 4.3333
  },
  "hill": {
-  "rise": 4.6667,
+  "rise": 4.7083,
   "come": 5.7917,
-  "crowd": 5.625,
-  "answer": 4.4583,
+  "crowd": 5.5833,
+  "answer": 4.5,
   "sky": 7.0,
-  "turn": 4.8333,
+  "turn": 4.7917,
   "leave": 6.125,
-  "empty": 2.2917
+  "empty": 2.3333
  },
  "today": {
-  "mountain": 4.125,
-  "cave": 2.875,
+  "mountain": 4.0833,
+  "cave": 2.9167,
   "cave2": 5.625,
   "dawn": 4.0833,
   "people": 4.8333
  },
  "now": {
-  "child": 4.9583,
+  "child": 4.9167,
   "mother": 3.4583,
   "honest": 2.875,
   "kind": 4.375,
   "quiet": 4.0833
  },
  "court": {
-  "rows": 6.25,
+  "rows": 6.2917,
   "high": 19.7917
  },
  "page": {

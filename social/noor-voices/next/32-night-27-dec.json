@@ -1,5 +1,57 @@
 {
  "texts": {
+  "film-ar-muhammad": {
+   "text": "مُحَمَّد.",
+   "lang": "ar"
+  },
+  "film-ar-khadijah": {
+   "text": "خَدِيجَة.",
+   "lang": "ar"
+  },
+  "film-ar-bilal": {
+   "text": "بِلَال.",
+   "lang": "ar"
+  },
+  "film-ar-jafar": {
+   "text": "جَعْفَر.",
+   "lang": "ar"
+  },
+  "film-ar-ali": {
+   "text": "عَلِيّ.",
+   "lang": "ar"
+  },
+  "film-ar-abubakr": {
+   "text": "أَبُو بَكْر.",
+   "lang": "ar"
+  },
+  "film-ar-suraqah": {
+   "text": "سُرَاقَة.",
+   "lang": "ar"
+  },
+  "film-ar-badr": {
+   "text": "بَدْر.",
+   "lang": "ar"
+  },
+  "film-ar-taif": {
+   "text": "الطَّائِف.",
+   "lang": "ar"
+  },
+  "film-ar-zayd": {
+   "text": "زَيْد.",
+   "lang": "ar"
+  },
+  "film-ar-muhammad-v1": {
+   "text": "اسْمُهُ مُحَمَّد.",
+   "lang": "ar"
+  },
+  "film-ar-khadijah-v1": {
+   "text": "اسْمُهَا خَدِيجَة.",
+   "lang": "ar"
+  },
+  "film-ar-bilal-v1": {
+   "text": "اسْمُهُ بِلَال.",
+   "lang": "ar"
+  },
   "thread-zubaydah-ar": {
    "text": "زُبَيْدَةُ",
    "lang": "ar"
@@ -3814,6 +3866,58 @@
   }
  },
  "do": [
+  [
+   "weston",
+   "film-ar-muhammad"
+  ],
+  [
+   "weston",
+   "film-ar-khadijah"
+  ],
+  [
+   "weston",
+   "film-ar-bilal"
+  ],
+  [
+   "weston",
+   "film-ar-jafar"
+  ],
+  [
+   "weston",
+   "film-ar-ali"
+  ],
+  [
+   "weston",
+   "film-ar-abubakr"
+  ],
+  [
+   "weston",
+   "film-ar-suraqah"
+  ],
+  [
+   "weston",
+   "film-ar-badr"
+  ],
+  [
+   "weston",
+   "film-ar-taif"
+  ],
+  [
+   "weston",
+   "film-ar-zayd"
+  ],
+  [
+   "weston",
+   "film-ar-muhammad-v1"
+  ],
+  [
+   "weston",
+   "film-ar-khadijah-v1"
+  ],
+  [
+   "weston",
+   "film-ar-bilal-v1"
+  ],
   [
    "weston",
    "thread-zubaydah-ar"

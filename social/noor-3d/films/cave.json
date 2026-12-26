@@ -1,673 +1,683 @@
 {
 "film": "cave",
-"frames": 13821,
+"frames": 14163,
 "pictures": [
 {
 "shot": "night:hill",
 "first": 0,
-"frames": 131
+"frames": 125
+},
+{
+"shot": "map:empires",
+"first": 125,
+"frames": 169
+},
+{
+"shot": "map:desert",
+"first": 294,
+"frames": 124
 },
 {
 "shot": "valley:wide",
-"first": 131,
+"first": 418,
 "frames": 55
 },
 {
 "shot": "valley:bed",
-"first": 186,
+"first": 473,
 "frames": 47
 },
 {
 "shot": "valley:rock",
-"first": 233,
-"frames": 32
+"first": 520,
+"frames": 33
 },
 {
 "shot": "valley:goats",
-"first": 265,
-"frames": 41
+"first": 553,
+"frames": 40
 },
 {
 "shot": "valley:house",
-"first": 306,
+"first": 593,
 "frames": 85
 },
 {
 "shot": "valley:wall",
-"first": 391,
+"first": 678,
 "frames": 75
 },
 {
 "shot": "valley:door",
-"first": 466,
+"first": 753,
 "frames": 79
 },
 {
 "shot": "valley:birds",
-"first": 545,
-"frames": 153
+"first": 832,
+"frames": 213
 },
 {
 "shot": "idols:walk",
-"first": 698,
-"frames": 83
+"first": 1045,
+"frames": 78
 },
 {
 "shot": "idols:stones",
-"first": 781,
+"first": 1123,
 "frames": 46
 },
 {
 "shot": "idols:rows",
-"first": 827,
+"first": 1169,
 "frames": 37
 },
 {
 "shot": "idols:smoke",
-"first": 864,
+"first": 1206,
 "frames": 182
 },
 {
 "shot": "city:above",
-"first": 1046,
+"first": 1388,
 "frames": 40
 },
 {
 "shot": "market:rich",
-"first": 1086,
+"first": 1428,
 "frames": 56
 },
 {
 "shot": "market:silk",
-"first": 1142,
-"frames": 39
+"first": 1484,
+"frames": 38
 },
 {
 "shot": "market:spice",
-"first": 1181,
+"first": 1522,
 "frames": 46
 },
 {
 "shot": "market:poor",
-"first": 1227,
-"frames": 44
+"first": 1568,
+"frames": 45
 },
 {
 "shot": "market:owned",
-"first": 1271,
+"first": 1613,
 "frames": 64
 },
 {
 "shot": "home:cradle",
-"first": 1335,
+"first": 1677,
 "frames": 109
 },
 {
 "shot": "sand:out",
-"first": 1444,
+"first": 1786,
 "frames": 80
 },
 {
 "shot": "sand:back",
-"first": 1524,
+"first": 1866,
 "frames": 29
 },
 {
 "shot": "sand:wind",
-"first": 1553,
+"first": 1895,
 "frames": 303
 },
 {
 "shot": "home:lamp",
 "chapter": 0,
-"first": 1856,
+"first": 2198,
 "frames": 140
 },
 {
 "shot": "caravan:away",
-"first": 1996,
+"first": 2338,
 "frames": 92
 },
 {
 "shot": "home:cradle2",
-"first": 2088,
+"first": 2430,
 "frames": 54
 },
 {
 "shot": "card:name",
-"first": 2142,
+"first": 2484,
 "frames": 164
 },
 {
 "shot": "road:litter",
-"first": 2306,
+"first": 2648,
 "frames": 79
 },
 {
 "shot": "road:night",
-"first": 2385,
+"first": 2727,
 "frames": 63
 },
 {
 "shot": "idols:rug",
-"first": 2448,
+"first": 2790,
 "frames": 133
 },
 {
 "shot": "card:age",
-"first": 2581,
+"first": 2923,
 "frames": 132
 },
 {
 "shot": "hills:lamb",
-"first": 2713,
-"frames": 73
+"first": 3055,
+"frames": 72
 },
 {
 "shot": "home:bowls",
-"first": 2786,
-"frames": 173
+"first": 3127,
+"frames": 174
 },
 {
 "shot": "hills:flock",
-"first": 2959,
-"frames": 48
+"first": 3301,
+"frames": 47
 },
 {
 "shot": "hills:walk",
-"first": 3007,
-"frames": 52
+"first": 3348,
+"frames": 53
 },
 {
 "shot": "hills:rest",
-"first": 3059,
+"first": 3401,
 "frames": 90
 },
 {
 "shot": "hills:last",
-"first": 3149,
+"first": 3491,
 "frames": 103
 },
 {
 "shot": "table:pen",
-"first": 3252,
+"first": 3594,
 "frames": 111
 },
 {
 "shot": "market:day",
 "chapter": 1,
-"first": 3363,
+"first": 3705,
 "frames": 150
 },
 {
 "shot": "table:scales",
-"first": 3513,
+"first": 3855,
 "frames": 92
 },
 {
 "shot": "market:talk",
-"first": 3605,
+"first": 3947,
 "frames": 86
 },
 {
 "shot": "table:gold",
-"first": 3691,
-"frames": 95
+"first": 4033,
+"frames": 94
 },
 {
 "shot": "caravan:load",
-"first": 3786,
-"frames": 66
+"first": 4127,
+"frames": 67
 },
 {
 "shot": "map:north",
-"first": 3852,
-"frames": 78
+"first": 4194,
+"frames": 77
 },
 {
 "shot": "caravan:home",
-"first": 3930,
-"frames": 70
+"first": 4271,
+"frames": 71
 },
 {
 "shot": "market:porter",
-"first": 4000,
+"first": 4342,
 "frames": 119
 },
 {
 "shot": "home:door",
-"first": 4119,
+"first": 4461,
 "frames": 85
 },
 {
 "shot": "home:warm",
-"first": 4204,
-"frames": 145
+"first": 4546,
+"frames": 144
 },
 {
 "shot": "night:roofs",
 "chapter": 2,
-"first": 4349,
-"frames": 113
+"first": 4690,
+"frames": 114
 },
 {
 "shot": "market:poor2",
-"first": 4462,
+"first": 4804,
 "frames": 45
 },
 {
 "shot": "market:chain",
-"first": 4507,
+"first": 4849,
 "frames": 133
 },
 {
 "shot": "mountain:path",
-"first": 4640,
+"first": 4982,
 "frames": 50
 },
 {
 "shot": "mountain:wide",
-"first": 4690,
+"first": 5032,
 "frames": 80
 },
 {
 "shot": "mountain:top",
-"first": 4770,
+"first": 5112,
 "frames": 61
 },
 {
 "shot": "mountain:gap",
-"first": 4831,
+"first": 5173,
 "frames": 115
 },
 {
 "shot": "table:bag",
-"first": 4946,
-"frames": 53
+"first": 5288,
+"frames": 52
 },
 {
 "shot": "mountain:climb",
-"first": 4999,
-"frames": 58
+"first": 5340,
+"frames": 59
 },
 {
 "shot": "mountain:nights",
-"first": 5057,
+"first": 5399,
 "frames": 59
 },
 {
 "shot": "mountain:view",
-"first": 5116,
+"first": 5458,
 "frames": 98
 },
 {
 "shot": "mountain:stars",
-"first": 5214,
+"first": 5556,
 "frames": 103
 },
 {
 "shot": "table:empty",
-"first": 5317,
+"first": 5659,
 "frames": 58
 },
 {
 "shot": "table:bag2",
-"first": 5375,
+"first": 5717,
 "frames": 109
 },
 {
 "shot": "mountain:climb2",
-"first": 5484,
+"first": 5826,
 "frames": 36
 },
 {
 "shot": "cave:in",
-"first": 5520,
-"frames": 78
+"first": 5862,
+"frames": 77
 },
 {
 "shot": "cave:still",
-"first": 5598,
-"frames": 72
+"first": 5939,
+"frames": 73
 },
 {
 "shot": "cave:dark",
 "chapter": 3,
-"first": 5670,
-"frames": 228
+"first": 6012,
+"frames": 227
 },
 {
 "shot": "card:read1",
-"first": 5898,
-"frames": 44
+"first": 6239,
+"frames": 45
 },
 {
 "shot": "cave:still2",
-"first": 5942,
+"first": 6284,
 "frames": 60
 },
 {
 "shot": "cave:sand",
-"first": 6002,
-"frames": 143
+"first": 6344,
+"frames": 142
 },
 {
 "shot": "card:read2",
-"first": 6145,
+"first": 6486,
 "frames": 43
 },
 {
 "shot": "cave:still3",
-"first": 6188,
+"first": 6529,
 "frames": 43
 },
 {
 "shot": "cave:sand2",
-"first": 6231,
-"frames": 96
+"first": 6572,
+"frames": 97
 },
 {
 "shot": "card:read3",
-"first": 6327,
+"first": 6669,
 "frames": 45
 },
 {
 "shot": "cave:still4",
-"first": 6372,
+"first": 6714,
 "frames": 60
 },
 {
 "shot": "cave:mouth",
-"first": 6432,
+"first": 6774,
 "frames": 135
 },
 {
 "shot": "cave:sky",
-"first": 6567,
+"first": 6909,
 "frames": 603
 },
 {
 "shot": "table:pen2",
-"first": 7170,
-"frames": 44
+"first": 7512,
+"frames": 43
 },
 {
 "shot": "city:dawn",
-"first": 7214,
-"frames": 56
+"first": 7555,
+"frames": 57
 },
 {
 "shot": "cave:in2",
-"first": 7270,
+"first": 7612,
 "frames": 48
 },
 {
 "shot": "card:read4",
-"first": 7318,
+"first": 7660,
 "frames": 78
 },
 {
 "shot": "cave:dawn",
-"first": 7396,
+"first": 7738,
 "frames": 88
 },
 {
 "shot": "mountain:down",
 "chapter": 4,
-"first": 7484,
+"first": 7826,
 "frames": 171
 },
 {
 "shot": "lane:run",
-"first": 7655,
+"first": 7997,
 "frames": 92
 },
 {
 "shot": "home:doorlight",
-"first": 7747,
+"first": 8089,
 "frames": 58
 },
 {
 "shot": "home:cloth",
-"first": 7805,
-"frames": 92
+"first": 8147,
+"frames": 91
 },
 {
 "shot": "home:lamp2",
-"first": 7897,
-"frames": 73
+"first": 8238,
+"frames": 74
 },
 {
 "shot": "street:window",
-"first": 7970,
-"frames": 103
+"first": 8312,
+"frames": 102
 },
 {
 "shot": "home:warm2",
-"first": 8073,
-"frames": 226
+"first": 8414,
+"frames": 227
 },
 {
 "shot": "table:meal",
-"first": 8299,
+"first": 8641,
 "frames": 39
 },
 {
 "shot": "table:carry",
-"first": 8338,
-"frames": 58
+"first": 8680,
+"frames": 57
 },
 {
 "shot": "table:give",
-"first": 8396,
-"frames": 47
+"first": 8737,
+"frames": 48
 },
 {
 "shot": "table:guest",
-"first": 8443,
+"first": 8785,
 "frames": 32
 },
 {
 "shot": "table:stand",
-"first": 8475,
-"frames": 67
+"first": 8817,
+"frames": 66
 },
 {
 "shot": "home:lamp3",
-"first": 8542,
+"first": 8883,
 "frames": 123
 },
 {
 "shot": "card:khadijah",
-"first": 8665,
+"first": 9006,
 "frames": 147
 },
 {
 "shot": "mountain:empty",
 "chapter": 5,
-"first": 8812,
-"frames": 143
+"first": 9153,
+"frames": 144
 },
 {
 "shot": "hills:days",
-"first": 8955,
-"frames": 57
+"first": 9297,
+"frames": 56
 },
 {
 "shot": "market:laugh",
-"first": 9012,
+"first": 9353,
 "frames": 161
 },
 {
 "shot": "street:late",
-"first": 9173,
+"first": 9514,
 "frames": 98
 },
 {
 "shot": "hills:before",
-"first": 9271,
+"first": 9612,
 "frames": 62
 },
 {
 "shot": "hills:morning",
-"first": 9333,
-"frames": 623
+"first": 9674,
+"frames": 624
 },
 {
 "shot": "home:warm3",
-"first": 9956,
+"first": 10298,
 "frames": 74
 },
 {
 "shot": "road:way",
-"first": 10030,
+"first": 10372,
 "frames": 74
 },
 {
 "shot": "home:bread",
-"first": 10104,
+"first": 10446,
 "frames": 74
 },
 {
 "shot": "table:orphan",
-"first": 10178,
-"frames": 199
+"first": 10520,
+"frames": 198
 },
 {
 "shot": "door:door",
 "chapter": 6,
-"first": 10377,
-"frames": 97
+"first": 10718,
+"frames": 98
 },
 {
 "shot": "card:seven",
-"first": 10474,
+"first": 10816,
 "frames": 278
 },
 {
 "shot": "hills:valley",
-"first": 10752,
+"first": 11094,
 "frames": 84
 },
 {
 "shot": "night:spread",
-"first": 10836,
-"frames": 98
+"first": 11178,
+"frames": 97
 },
 {
 "shot": "hill:rise",
-"first": 10934,
-"frames": 106
+"first": 11275,
+"frames": 107
 },
 {
 "shot": "hill:come",
-"first": 11040,
+"first": 11382,
 "frames": 133
 },
 {
 "shot": "hill:crowd",
-"first": 11173,
-"frames": 129
+"first": 11515,
+"frames": 128
 },
 {
 "shot": "hill:answer",
-"first": 11302,
-"frames": 101
+"first": 11643,
+"frames": 102
 },
 {
 "shot": "hill:sky",
-"first": 11403,
+"first": 11745,
 "frames": 162
 },
 {
 "shot": "hill:turn",
-"first": 11565,
-"frames": 110
+"first": 11907,
+"frames": 109
 },
 {
 "shot": "hill:leave",
-"first": 11675,
+"first": 12016,
 "frames": 141
 },
 {
 "shot": "hill:empty",
-"first": 11816,
-"frames": 49
+"first": 12157,
+"frames": 50
 },
 {
 "shot": "today:mountain",
 "chapter": 7,
-"first": 11865,
-"frames": 93
+"first": 12207,
+"frames": 92
 },
 {
 "shot": "today:cave",
-"first": 11958,
-"frames": 63
+"first": 12299,
+"frames": 64
 },
 {
 "shot": "today:cave2",
-"first": 12021,
+"first": 12363,
 "frames": 129
 },
 {
 "shot": "now:child",
-"first": 12150,
-"frames": 113
+"first": 12492,
+"frames": 112
 },
 {
 "shot": "now:mother",
-"first": 12263,
+"first": 12604,
 "frames": 77
 },
 {
 "shot": "court:rows",
-"first": 12340,
-"frames": 144
+"first": 12681,
+"frames": 145
 },
 {
 "shot": "street:night",
-"first": 12484,
+"first": 12826,
 "frames": 75
 },
 {
 "shot": "court:high",
-"first": 12559,
+"first": 12901,
 "frames": 469
 },
 {
 "shot": "today:dawn",
-"first": 13028,
+"first": 13370,
 "frames": 92
 },
 {
 "shot": "today:people",
-"first": 13120,
+"first": 13462,
 "frames": 110
 },
 {
 "shot": "now:honest",
-"first": 13230,
+"first": 13572,
 "frames": 63
 },
 {
 "shot": "now:kind",
-"first": 13293,
+"first": 13635,
 "frames": 99
 },
 {
 "shot": "now:quiet",
-"first": 13392,
+"first": 13734,
 "frames": 92
 },
 {
 "shot": "page:page",
-"first": 13484,
+"first": 13826,
 "frames": 121
 },
 {
 "shot": "page:lampon",
-"first": 13605,
+"first": 13947,
 "frames": 216
 }
 ],
@@ -685,1066 +695,1090 @@
 "at": 2.46
 },
 {
+"take": "film-cave-001__fd",
+"a": 0.25,
+"b": 3.02,
+"at": 5.42
+},
+{
+"take": "film-cave-001__fd",
+"a": 3.23,
+"b": 7.03,
+"at": 8.4
+},
+{
+"take": "film-cave-001__fd",
+"a": 7.15,
+"b": 10.14,
+"at": 12.32
+},
+{
+"take": "film-cave-001__fd",
+"a": 10.2,
+"b": 12.04,
+"at": 15.37
+},
+{
 "take": "film-cave-002__fd",
 "a": 0.26,
 "b": 2.32,
-"at": 5.67
+"at": 17.63
 },
 {
 "take": "film-cave-002__fd",
 "a": 2.43,
 "b": 7.3,
-"at": 7.84
+"at": 19.8
 },
 {
 "take": "film-cave-002__fd",
 "a": 7.39,
 "b": 10.68,
-"at": 12.8
+"at": 24.76
 },
 {
 "take": "film-cave-003__fd",
 "a": 0.28,
 "b": 3.16,
-"at": 16.51
+"at": 28.47
 },
 {
 "take": "film-cave-003__fd",
 "a": 3.3,
 "b": 4.75,
-"at": 19.53
+"at": 31.49
 },
 {
 "take": "film-cave-003__fd",
 "a": 4.84,
 "b": 6.43,
-"at": 21.07
+"at": 33.03
 },
 {
 "take": "film-cave-003__fd",
 "a": 6.56,
 "b": 8.9,
-"at": 22.79
+"at": 34.75
 },
 {
 "take": "film-cave-003__fd",
 "a": 9.23,
 "b": 11.85,
-"at": 25.46
+"at": 37.42
 },
 {
 "take": "film-cave-004__fd",
 "a": 0.22,
 "b": 3.25,
-"at": 29.3
+"at": 43.54
 },
 {
 "take": "film-cave-005__fd",
 "a": 2.47,
 "b": 5.53,
-"at": 32.75
+"at": 46.99
 },
 {
 "take": "film-cave-005__fd",
 "a": 9.35,
 "b": 12.14,
-"at": 36.23
+"at": 50.47
 },
 {
 "take": "film-cave-005__fd",
 "a": 12.38,
 "b": 14.26,
-"at": 39.26
+"at": 53.5
 },
 {
 "take": "film-cave-005__fd",
 "a": 14.57,
 "b": 16.49,
-"at": 41.45
+"at": 55.69
 },
 {
 "take": "film-cave-006__fd",
 "a": 0.22,
 "b": 1.6,
-"at": 43.79
+"at": 58.03
 },
 {
 "take": "film-cave-006__fd",
 "a": 1.9,
 "b": 3.89,
-"at": 45.47
+"at": 59.71
 },
 {
 "take": "film-cave-006__fd",
 "a": 4.22,
 "b": 7.44,
-"at": 47.79
+"at": 62.03
 },
 {
 "take": "film-cave-006__fd",
 "a": 7.75,
 "b": 11.86,
-"at": 51.32
+"at": 65.56
 },
 {
 "take": "film-cave-007__fd",
 "a": 0.32,
 "b": 1.8,
-"at": 55.85
+"at": 70.09
 },
 {
 "take": "film-cave-007__fd",
 "a": 1.8,
 "b": 4.5,
-"at": 57.33
+"at": 71.57
 },
 {
 "take": "film-cave-007__fd",
 "a": 4.84,
 "b": 7.96,
-"at": 60.37
+"at": 74.61
 },
 {
 "take": "film-cave-007__fd",
 "a": 8.04,
 "b": 9.19,
-"at": 63.57
+"at": 77.81
 },
 {
 "take": "film-cave-010__fd",
 "a": 0.28,
 "b": 3.43,
-"at": 79.98
+"at": 94.22
 },
 {
 "take": "film-cave-010__fd",
 "a": 3.59,
 "b": 7.1,
-"at": 83.29
+"at": 97.53
 },
 {
 "take": "film-cave-010__fd",
 "a": 9.14,
 "b": 10.97,
-"at": 87.22
+"at": 101.46
 },
 {
 "take": "film-cave-011__fd",
 "a": 0.26,
 "b": 2.114,
-"at": 89.47
+"at": 103.71
 },
 {
 "take": "film-cave-011__fd",
 "a": 2.114,
 "b": 5.17,
-"at": 92.824
+"at": 107.064
 },
 {
 "take": "film-cave-012__fd",
 "a": 1.67,
 "b": 4.75,
-"at": 96.3
+"at": 110.54
 },
 {
 "take": "film-cave-012__fd",
 "a": 4.8,
 "b": 7.2,
-"at": 99.43
+"at": 113.67
 },
 {
 "take": "film-cave-012__fd",
 "a": 7.57,
 "b": 10.03,
-"at": 102.2
+"at": 116.44
 },
 {
 "take": "film-cave-012__fd",
 "a": 12.57,
 "b": 14.84,
-"at": 105.08
+"at": 119.32
 },
 {
 "take": "film-cave-013__fd",
 "a": 0.21,
 "b": 2.9,
-"at": 107.77
+"at": 122.01
 },
 {
 "take": "film-cave-013__fd",
 "a": 2.9,
 "b": 5.3,
-"at": 110.46
+"at": 124.7
 },
 {
 "take": "film-cave-013__fd",
 "a": 5.7,
 "b": 8.3,
-"at": 113.26
+"at": 127.5
 },
 {
 "take": "film-cave-014__fd",
 "a": 0.01,
 "b": 3.14,
-"at": 116.28
+"at": 130.52
 },
 {
 "take": "film-cave-014__fd",
 "a": 3.16,
 "b": 5.47,
-"at": 119.43
+"at": 133.67
 },
 {
 "take": "film-cave-014__fd",
 "a": 5.7,
 "b": 7.0,
-"at": 121.97
+"at": 136.21
 },
 {
 "take": "film-cave-014__fd",
 "a": 7.11,
 "b": 10.97,
-"at": 123.38
+"at": 137.62
 },
 {
 "take": "film-cave-015__fd",
 "a": 0.3,
 "b": 1.86,
-"at": 127.66
+"at": 141.9
 },
 {
 "take": "film-cave-015__fd",
 "a": 2.07,
 "b": 3.83,
-"at": 129.43
+"at": 143.67
 },
 {
 "take": "film-cave-015__fd",
 "a": 3.87,
 "b": 6.16,
-"at": 131.23
+"at": 145.47
 },
 {
 "take": "film-cave-015__fd",
 "a": 6.39,
 "b": 7.94,
-"at": 133.75
+"at": 147.99
 },
 {
 "take": "film-cave-016__fd",
 "a": 0.3,
 "b": 2.48,
-"at": 135.72
+"at": 149.96
 },
 {
 "take": "film-cave-016__fd",
 "a": 2.74,
 "b": 4.57,
-"at": 138.16
+"at": 152.4
 },
 {
 "take": "film-cave-017__fd",
 "a": 0.11,
 "b": 3.63,
-"at": 142.79
+"at": 157.03
 },
 {
 "take": "film-cave-017__fd",
 "a": 3.9,
 "b": 7.31,
-"at": 146.58
+"at": 160.82
 },
 {
 "take": "film-cave-018__fd",
 "a": 0.32,
 "b": 3.62,
-"at": 150.41
+"at": 164.65
 },
 {
 "take": "film-cave-018__fd",
 "a": 3.88,
 "b": 7.43,
-"at": 153.97
+"at": 168.21
 },
 {
 "take": "film-cave-020__fd",
 "a": 0.27,
 "b": 2.62,
-"at": 157.94
+"at": 172.18
 },
 {
 "take": "film-cave-020__fd",
 "a": 6.97,
 "b": 9.92,
-"at": 160.71
+"at": 174.95
 },
 {
 "take": "film-cave-020__fd",
 "a": 10.18,
 "b": 12.69,
-"at": 163.92
+"at": 178.16
 },
 {
 "take": "film-cave-020__fd",
 "a": 13.14,
 "b": 14.89,
-"at": 166.88
+"at": 181.12
 },
 {
 "take": "film-cave-020__fd",
 "a": 14.9,
 "b": 17.67,
-"at": 168.64
+"at": 182.88
 },
 {
 "take": "film-cave-021__fd",
 "a": 0.23,
 "b": 2.28,
-"at": 171.83
+"at": 186.07
 },
 {
 "take": "film-cave-021__fd",
 "a": 2.56,
 "b": 3.56,
-"at": 174.16
+"at": 188.4
 },
 {
 "take": "film-cave-021__fd",
 "a": 3.62,
 "b": 6.49,
-"at": 175.22
+"at": 189.46
 },
 {
 "take": "film-cave-021__fd",
 "a": 6.9,
 "b": 9.44,
-"at": 178.5
+"at": 192.74
 },
 {
 "take": "film-cave-026__fd",
 "a": 0.33,
 "b": 2.19,
-"at": 183.84
+"at": 198.08
 },
 {
 "take": "film-cave-026__fd",
 "a": 6.23,
 "b": 9.81,
-"at": 186.12
+"at": 200.36
 },
 {
 "take": "film-cave-026__fd",
 "a": 10.2,
 "b": 13.23,
-"at": 190.09
+"at": 204.33
 },
 {
 "take": "film-cave-029__fd",
 "a": 0.27,
 "b": 2.09,
-"at": 193.54
+"at": 207.78
 },
 {
 "take": "film-cave-029__fd",
 "a": 2.33,
 "b": 5.47,
-"at": 195.6
+"at": 209.84
 },
 {
 "take": "film-cave-029__fd",
 "a": 5.5,
 "b": 7.97,
-"at": 198.77
+"at": 213.01
 },
 {
 "take": "film-cave-029__fd",
 "a": 8.21,
 "b": 9.95,
-"at": 201.48
+"at": 215.72
 },
 {
 "take": "film-cave-029__fd",
 "a": 10.03,
 "b": 12.6,
-"at": 203.3
+"at": 217.54
 },
 {
 "take": "film-cave-030__fd",
 "a": 0.32,
 "b": 2.24,
-"at": 206.29
+"at": 220.53
 },
 {
 "take": "film-cave-030__fd",
 "a": 2.45,
 "b": 4.68,
-"at": 208.42
+"at": 222.66
 },
 {
 "take": "film-cave-030__fd",
 "a": 4.86,
 "b": 6.98,
-"at": 210.83
+"at": 225.07
 },
 {
 "take": "film-cave-031__fd",
 "a": 0.31,
 "b": 4.08,
-"at": 213.37
+"at": 227.61
 },
 {
 "take": "film-cave-031__fd",
 "a": 4.4,
 "b": 8.27,
-"at": 217.46
+"at": 231.7
 },
 {
 "take": "film-cave-032__fd",
 "a": 0.29,
 "b": 2.28,
-"at": 221.75
+"at": 235.99
 },
 {
 "take": "film-cave-032__fd",
 "a": 2.7,
 "b": 5.42,
-"at": 224.16
+"at": 238.4
 },
 {
 "take": "film-cave-032__fd",
 "a": 5.54,
 "b": 6.93,
-"at": 227.0
+"at": 241.24
 },
 {
 "take": "film-cave-032__fd",
 "a": 7.27,
 "b": 8.35,
-"at": 228.73
+"at": 242.97
 },
 {
 "take": "film-cave-033__fd",
 "a": 0.3,
 "b": 1.47,
-"at": 230.23
+"at": 244.47
 },
 {
 "take": "film-cave-033__fd",
 "a": 1.51,
 "b": 3.3,
-"at": 231.44
+"at": 245.68
 },
 {
 "take": "film-cave-033__fd",
 "a": 3.31,
 "b": 4.16,
-"at": 233.24
+"at": 247.48
 },
 {
 "take": "film-cave-033__fd",
 "a": 4.5,
 "b": 6.18,
-"at": 234.43
+"at": 248.67
 },
 {
 "take": "film-cave-034__fd",
 "a": 0.1,
 "b": 1.62,
-"at": 238.91
+"at": 253.15
 },
 {
 "take": "film-cave-035__fd",
 "a": 0.28,
 "b": 1.55,
-"at": 240.85
+"at": 255.09
 },
 {
 "take": "film-cave-035__fd",
 "a": 1.91,
 "b": 2.63,
-"at": 242.48
+"at": 256.72
 },
 {
 "take": "film-cave-035__fd",
 "a": 2.69,
 "b": 4.95,
-"at": 243.26
+"at": 257.5
 },
 {
 "take": "film-cave-036__fd",
 "a": 0.03,
 "b": 0.56,
-"at": 245.94
+"at": 260.18
 },
 {
 "take": "film-cave-037__fd",
 "a": 0.1,
 "b": 2.19,
-"at": 247.79
+"at": 262.03
 },
 {
 "take": "film-cave-038__fd",
 "a": 0.34,
 "b": 2.83,
-"at": 250.3
+"at": 264.54
 },
 {
 "take": "film-cave-038__fd",
 "a": 2.85,
 "b": 5.99,
-"at": 252.81
+"at": 267.05
 },
 {
 "take": "film-cave-038__fd",
 "a": 6.25,
 "b": 6.75,
-"at": 256.21
+"at": 270.45
 },
 {
 "take": "film-cave-039__fd",
 "a": 0.09,
 "b": 1.46,
-"at": 258.03
+"at": 272.27
 },
 {
 "take": "film-cave-040__fd",
 "a": 0.32,
 "b": 3.81,
-"at": 259.82
+"at": 274.06
 },
 {
 "take": "film-cave-040__fd",
 "a": 4.35,
 "b": 4.89,
-"at": 263.85
+"at": 278.09
 },
 {
 "take": "film-cave-041__fd",
 "a": 0.01,
 "b": 1.02,
-"at": 265.71
+"at": 279.95
 },
 {
 "take": "film-cave-042__fd",
 "a": 0.24,
 "b": 1.1,
-"at": 267.14
+"at": 281.38
 },
 {
 "take": "film-cave-042__fd",
 "a": 1.16,
 "b": 3.34,
-"at": 268.06
+"at": 282.3
 },
 {
 "take": "film-cave-042__fd",
 "a": 3.59,
 "b": 6.74,
-"at": 270.49
+"at": 284.73
 },
 {
 "take": "film-cave-044__fd",
 "a": 0.25,
 "b": 1.99,
-"at": 298.77
+"at": 313.01
 },
 {
 "take": "film-cave-044__fd",
 "a": 2.18,
 "b": 4.34,
-"at": 300.7
+"at": 314.94
 },
 {
 "take": "film-cave-044__fd",
 "a": 4.5,
 "b": 6.2,
-"at": 303.02
+"at": 317.26
 },
 {
 "take": "film-cave-044__fd",
 "a": 6.62,
 "b": 8.64,
-"at": 305.14
+"at": 319.38
 },
 {
 "take": "film-cave-046__fd",
 "a": 0.26,
 "b": 1.39,
-"at": 308.38
+"at": 322.62
 },
 {
 "take": "film-cave-046__fd",
 "a": 1.53,
 "b": 3.58,
-"at": 309.65
+"at": 323.89
 },
 {
 "take": "film-cave-047__fd",
 "a": 0.32,
 "b": 2.43,
-"at": 314.5
+"at": 328.74
 },
 {
 "take": "film-cave-047__fd",
 "a": 2.71,
 "b": 4.58,
-"at": 316.89
+"at": 331.13
 },
 {
 "take": "film-cave-048__fd",
 "a": 0.32,
 "b": 3.82,
-"at": 319.18
+"at": 333.42
 },
 {
 "take": "film-cave-048__fd",
 "a": 4.16,
 "b": 6.34,
-"at": 323.02
+"at": 337.26
 },
 {
 "take": "film-cave-048__fd",
 "a": 6.43,
 "b": 9.96,
-"at": 325.29
+"at": 339.53
 },
 {
 "take": "film-cave-049__fd",
 "a": 1.72,
 "b": 4.37,
-"at": 329.24
+"at": 343.48
 },
 {
 "take": "film-cave-050__fd",
 "a": 2.12,
 "b": 5.96,
-"at": 332.31
+"at": 346.55
 },
 {
 "take": "film-cave-051__fd",
 "a": 5.28,
 "b": 9.21,
-"at": 336.57
+"at": 350.81
 },
 {
 "take": "film-cave-051__fd",
 "a": 9.33,
 "b": 12.7,
-"at": 340.62
+"at": 354.86
 },
 {
 "take": "film-cave-052__fd",
 "a": 0.32,
 "b": 1.64,
-"at": 344.41
+"at": 358.65
 },
 {
 "take": "film-cave-052__fd",
 "a": 1.87,
 "b": 3.26,
-"at": 345.96
+"at": 360.2
 },
 {
 "take": "film-cave-052__fd",
 "a": 3.48,
 "b": 5.72,
-"at": 347.57
+"at": 361.81
 },
 {
 "take": "film-cave-052__fd",
 "a": 5.75,
 "b": 7.66,
-"at": 349.84
+"at": 364.08
 },
 {
 "take": "film-cave-052__fd",
 "a": 7.81,
 "b": 8.96,
-"at": 351.9
+"at": 366.14
 },
 {
 "take": "film-cave-052__fd",
 "a": 9.2,
 "b": 11.6,
-"at": 353.29
+"at": 367.53
 },
 {
 "take": "film-cave-053__fd",
 "a": 0.28,
 "b": 3.86,
-"at": 356.11
+"at": 370.35
 },
 {
 "take": "film-cave-053__fd",
 "a": 4.01,
 "b": 4.99,
-"at": 359.84
+"at": 374.08
 },
 {
 "take": "film-cave-054__fd",
 "a": 0.28,
 "b": 1.23,
-"at": 361.24
+"at": 375.48
 },
 {
 "take": "film-cave-054__fd",
 "a": 1.59,
 "b": 4.54,
-"at": 364.05
+"at": 378.29
 },
 {
 "take": "film-cave-059__fd",
 "a": 0.29,
 "b": 1.58,
-"at": 369.8
+"at": 384.04
 },
 {
 "take": "film-cave-059__fd",
 "a": 1.78,
 "b": 3.6,
-"at": 371.29
+"at": 385.53
 },
 {
 "take": "film-cave-059__fd",
 "a": 3.71,
 "b": 5.76,
-"at": 373.22
+"at": 387.46
 },
 {
 "take": "film-cave-066__fd",
 "a": 0.32,
 "b": 1.81,
-"at": 375.69
+"at": 389.93
 },
 {
 "take": "film-cave-066__fd",
 "a": 1.81,
 "b": 3.64,
-"at": 377.18
+"at": 391.42
 },
 {
 "take": "film-cave-066__fd",
 "a": 3.94,
 "b": 6.68,
-"at": 379.31
+"at": 393.55
 },
 {
 "take": "film-cave-066__fd",
 "a": 7.03,
 "b": 9.0,
-"at": 382.4
+"at": 396.64
 },
 {
 "take": "film-cave-066__fd",
 "a": 9.3,
 "b": 10.7,
-"at": 384.67
+"at": 398.91
 },
 {
 "take": "film-cave-067__fd",
 "a": 0.26,
 "b": 2.63,
-"at": 386.49
+"at": 400.73
 },
 {
 "take": "film-cave-068__fd",
 "a": 0.26,
 "b": 1.98,
-"at": 413.09
+"at": 427.33
 },
 {
 "take": "film-cave-068__fd",
 "a": 2.09,
 "b": 5.02,
-"at": 414.92
+"at": 429.16
 },
 {
 "take": "film-cave-068__fd",
 "a": 5.26,
 "b": 8.02,
-"at": 418.09
+"at": 432.33
 },
 {
 "take": "film-cave-068__fd",
 "a": 8.37,
 "b": 11.05,
-"at": 421.2
+"at": 435.44
 },
 {
 "take": "film-cave-069__fd",
 "a": 0.26,
 "b": 2.26,
-"at": 424.3
+"at": 438.54
 },
 {
 "take": "film-cave-069__fd",
 "a": 2.62,
 "b": 5.08,
-"at": 426.66
+"at": 440.9
 },
 {
 "take": "film-cave-069__fd",
 "a": 5.29,
 "b": 8.17,
-"at": 429.33
+"at": 443.57
 },
 {
 "take": "film-cave-070__fd",
 "a": 0.28,
 "b": 1.61,
-"at": 435.01
+"at": 449.25
 },
 {
 "take": "film-cave-070__fd",
 "a": 1.83,
 "b": 2.44,
-"at": 436.56
+"at": 450.8
 },
 {
 "take": "film-cave-070__fd",
 "a": 2.55,
 "b": 5.11,
-"at": 437.28
+"at": 451.52
 },
 {
 "take": "film-cave-070__fd",
 "a": 5.35,
 "b": 9.36,
-"at": 440.08
+"at": 454.32
 },
 {
 "take": "film-cave-070__fd",
 "a": 9.58,
 "b": 13.08,
-"at": 444.31
+"at": 458.55
 },
 {
 "take": "film-cave-071__fd",
 "a": 0.3,
 "b": 3.55,
-"at": 448.23
+"at": 462.47
 },
 {
 "take": "film-cave-071__fd",
 "a": 3.66,
 "b": 7.43,
-"at": 451.59
+"at": 465.83
 },
 {
 "take": "film-cave-073__fd",
 "a": 0.3,
 "b": 4.38,
-"at": 455.78
+"at": 470.02
 },
 {
 "take": "film-cave-073__fd",
 "a": 4.74,
 "b": 6.2,
-"at": 460.22
+"at": 474.46
 },
 {
 "take": "film-cave-073__fd",
 "a": 6.42,
 "b": 9.87,
-"at": 461.9
+"at": 476.14
 },
 {
 "take": "film-cave-074__fd",
 "a": 1.81,
 "b": 4.68,
-"at": 465.77
+"at": 480.01
 },
 {
 "take": "film-cave-074__fd",
 "a": 4.68,
 "b": 6.73,
-"at": 468.64
+"at": 482.88
 },
 {
 "take": "film-cave-075__fd",
 "a": 0.26,
 "b": 1.82,
-"at": 471.11
+"at": 485.35
 },
 {
 "take": "film-cave-075__fd",
 "a": 1.85,
 "b": 4.06,
-"at": 472.7
+"at": 486.94
 },
 {
 "take": "film-cave-076__fd",
 "a": 0.24,
 "b": 3.62,
-"at": 475.33
+"at": 489.57
 },
 {
 "take": "film-cave-076__fd",
 "a": 3.86,
 "b": 6.58,
-"at": 478.95
+"at": 493.19
 },
 {
 "take": "film-cave-077__fd",
 "a": 2.99,
 "b": 4.51,
-"at": 482.09
+"at": 496.33
 },
 {
 "take": "film-cave-077__fd",
 "a": 4.52,
 "b": 7.19,
-"at": 483.62
+"at": 497.86
 },
 {
 "take": "film-cave-077__fd",
 "a": 7.55,
 "b": 9.74,
-"at": 486.65
+"at": 500.89
 },
 {
 "take": "film-cave-078__fd",
 "a": 0.22,
 "b": 3.19,
-"at": 489.26
+"at": 503.5
 },
 {
 "take": "film-cave-078__fd",
 "a": 3.48,
 "b": 5.2,
-"at": 492.52
+"at": 506.76
 },
 {
 "take": "film-cave-081__fd",
 "a": 0.3,
 "b": 1.49,
-"at": 497.04
+"at": 511.28
 },
 {
 "take": "film-cave-081__fd",
 "a": 1.51,
 "b": 4.05,
-"at": 498.25
+"at": 512.49
 },
 {
 "take": "film-cave-081__fd",
 "a": 4.05,
 "b": 6.69,
-"at": 500.79
+"at": 515.03
 },
 {
 "take": "film-cave-082__fd",
 "a": 0.31,
 "b": 1.73,
-"at": 503.85
+"at": 518.09
 },
 {
 "take": "film-cave-082__fd",
 "a": 1.96,
 "b": 2.68,
-"at": 505.5
+"at": 519.74
 },
 {
 "take": "film-cave-082__fd",
 "a": 2.79,
 "b": 5.62,
-"at": 506.33
+"at": 520.57
 },
 {
 "take": "film-cave-082__fd",
 "a": 5.62,
 "b": 7.35,
-"at": 509.16
+"at": 523.4
 },
 {
 "take": "film-cave-082__fd",
 "a": 7.51,
 "b": 10.42,
-"at": 511.05
+"at": 525.29
 },
 {
 "take": "film-cave-082__fd",
 "a": 10.82,
 "b": 14.22,
-"at": 514.36
+"at": 528.6
 },
 {
 "take": "film-cave-082__fd",
 "a": 14.22,
 "b": 16.43,
-"at": 517.76
+"at": 532.0
 },
 {
 "take": "film-cave-083__fd",
 "a": 0.3,
 "b": 3.2,
-"at": 520.39
+"at": 534.63
 },
 {
 "take": "film-cave-084__fd",
 "a": 0.11,
 "b": 2.13,
-"at": 542.83
+"at": 557.07
 },
 {
 "take": "film-cave-084__fd",
 "a": 2.39,
 "b": 5.05,
-"at": 545.11
+"at": 559.35
 },
 {
 "take": "film-cave-084__fd",
 "a": 5.4,
 "b": 8.52,
-"at": 548.12
+"at": 562.36
 },
 {
 "take": "film-cave-084__fd",
 "a": 8.61,
 "b": 11.07,
-"at": 551.33
+"at": 565.57
 },
 {
 "take": "film-cave-084__fd",
 "a": 11.33,
 "b": 13.57,
-"at": 554.05
+"at": 568.29
 },
 {
 "take": "film-cave-084__fd",
 "a": 13.87,
 "b": 16.24,
-"at": 556.59
+"at": 570.83
 },
 {
 "take": "film-cave-084__fd",
 "a": 16.39,
 "b": 18.91,
-"at": 559.11
+"at": 573.35
 },
 {
 "take": "film-cave-085__fd",
 "a": 0.28,
 "b": 3.15,
-"at": 562.05
+"at": 576.29
 },
 {
 "take": "film-cave-085__fd",
 "a": 3.48,
 "b": 4.9,
-"at": 565.25
+"at": 579.49
 },
 {
 "take": "film-cave-086__fd",
 "a": 0.28,
 "b": 1.57,
-"at": 567.09
+"at": 581.33
 },
 {
 "take": "film-cave-086__fd",
 "a": 1.9,
 "b": 2.58,
-"at": 568.71
+"at": 582.95
 }
 ],
 "words": [
@@ -1763,1233 +1797,1261 @@
 "i": 2
 },
 {
-"a": 5.61,
-"b": 7.83,
+"a": 5.36,
+"b": 8.29,
+"en": "Fourteen hundred years ago, the world was tired.",
+"ar": "قبل ألف وأربعمئة عام، كان العالم متعبًا.",
+"i": 3
+},
+{
+"a": 8.34,
+"b": 12.3,
+"en": "In the north, two great empires were tearing each other apart.",
+"ar": "في الشمال، إمبراطوريتان عظيمتان تمزّق إحداهما الأخرى.",
+"i": 4
+},
+{
+"a": 12.26,
+"b": 15.41,
+"en": "And in the south, there was a desert so dry,",
+"ar": "وفي الجنوب صحراء شديدة الجفاف،",
+"i": 5
+},
+{
+"a": 15.31,
+"b": 17.31,
+"en": "that no empire even wanted it.",
+"ar": "حتى إن الإمبراطوريات لم ترغب فيها.",
+"i": 6
+},
+{
+"a": 17.57,
+"b": 19.79,
 "en": "In the middle of that desert is a valley.",
 "ar": "وفي وسط الصحراء وادٍ.",
 "i": 7
 },
 {
-"a": 7.78,
-"b": 12.81,
+"a": 19.74,
+"b": 24.77,
 "en": "No river. No farms. No trees. Only rock, on every side.",
 "ar": "لا نهر، ولا زرع، ولا شجر. صخور من كل جانب.",
 "i": 8
 },
 {
-"a": 12.74,
-"b": 16.19,
+"a": 24.7,
+"b": 28.15,
 "en": "And in the middle of the valley, a simple house of stone.",
 "ar": "وفي وسط الوادي، بيت بسيط من حجر.",
 "i": 9
 },
 {
-"a": 16.45,
-"b": 19.49,
+"a": 28.41,
+"b": 31.45,
 "en": "An old man had built it, with his son, long ago.",
 "ar": "بناه شيخ كبير مع ابنه منذ زمن بعيد.",
 "i": 10
 },
 {
-"a": 19.47,
-"b": 21.08,
+"a": 31.43,
+"b": 33.04,
 "en": "His name was Abraham.",
 "ar": "اسمه إبراهيم.",
 "i": 11
 },
 {
-"a": 21.01,
-"b": 22.76,
+"a": 32.97,
+"b": 34.72,
 "en": "He built it for the One God.",
 "ar": "بناه لله الواحد.",
 "i": 12
 },
 {
-"a": 22.73,
-"b": 25.23,
+"a": 34.69,
+"b": 37.19,
 "en": "And when the walls were up, he made a prayer.",
 "ar": "ولما ارتفعت القواعد، دعا دعاءً.",
 "i": 13
 },
 {
-"a": 25.4,
-"b": 28.18,
+"a": 37.36,
+"b": 40.14,
 "en": "Send them a messenger, he said, from among them.",
 "ar": "ربنا وابعث فيهم رسولًا منهم.",
 "i": 14
 },
 {
-"a": 29.24,
-"b": 32.43,
+"a": 43.48,
+"b": 46.67,
 "en": "Then the centuries passed. And people forgot.",
 "ar": "ثم مرّت القرون، ونسي الناس.",
 "i": 16
 },
 {
-"a": 32.69,
-"b": 35.91,
+"a": 46.93,
+"b": 50.15,
 "en": "But they had filled it with idols. Hundreds of them.",
 "ar": "لكنهم ملؤوا ما حوله بالأصنام، بالمئات.",
 "i": 18
 },
 {
-"a": 36.17,
-"b": 39.12,
+"a": 50.41,
+"b": 53.36,
 "en": "If you had asked them, who made the sky?",
 "ar": "ولو سألتهم: من خلق السماء؟",
 "i": 20
 },
 {
-"a": 39.2,
-"b": 41.24,
+"a": 53.44,
+"b": 55.48,
 "en": "they would have said: God did.",
 "ar": "لقالوا: الله.",
 "i": 21
 },
 {
-"a": 41.39,
-"b": 43.47,
+"a": 55.63,
+"b": 57.71,
 "en": "They just did not think He was listening.",
 "ar": "لكنهم ظنّوا أنهم يحتاجون إلى من يوصل إليه أصواتهم.",
 "i": 22
 },
 {
-"a": 43.73,
-"b": 45.27,
+"a": 57.97,
+"b": 59.51,
 "en": "This city is Makkah.",
 "ar": "هذه المدينة هي مكة.",
 "i": 23
 },
 {
-"a": 45.41,
-"b": 47.56,
+"a": 59.65,
+"b": 61.8,
 "en": "If you are rich here, life is good.",
 "ar": "إن كنت غنيًّا هنا، فالحياة جميلة.",
 "i": 24
 },
 {
-"a": 47.73,
-"b": 51.11,
+"a": 61.97,
+"b": 65.35,
 "en": "There is silk from the south, and spice, and leather.",
 "ar": "حرير، وتوابل، وجلود.",
 "i": 25
 },
 {
-"a": 51.26,
-"b": 55.53,
+"a": 65.5,
+"b": 69.77,
 "en": "If you are poor, you borrow. If you can't pay, you belong to someone.",
 "ar": "وإن كنت فقيرًا اقترضت، فإن عجزت صرت ملكًا لغيرك.",
 "i": 26
 },
 {
-"a": 55.79,
-"b": 57.43,
+"a": 70.03,
+"b": 71.67,
 "en": "And if you are born a girl,",
 "ar": "وإن وُلدت بنتًا،",
 "i": 27
 },
 {
-"a": 57.27,
-"b": 60.13,
+"a": 71.51,
+"b": 74.37,
 "en": "your father may look at you, and his face goes dark.",
 "ar": "فقد ينظر إليك أبوك فيسودّ وجهه.",
 "i": 28
 },
 {
-"a": 60.31,
-"b": 63.59,
+"a": 74.55,
+"b": 77.83,
 "en": "Some of them take a small girl for a walk into the sand,",
 "ar": "وبعضهم يأخذ ابنته الصغيرة إلى الرمل،",
 "i": 29
 },
 {
-"a": 63.51,
-"b": 64.82,
+"a": 77.75,
+"b": 79.06,
 "en": "and come home alone.",
 "ar": "ويعود وحده.",
 "i": 30
 },
 {
-"a": 79.92,
-"b": 83.23,
+"a": 94.16,
+"b": 97.47,
 "en": "In a small house in this city, a young woman is waiting.",
 "ar": "في بيت صغير في هذه المدينة، امرأة شابة تنتظر.",
 "i": 40
 },
 {
-"a": 83.23,
-"b": 86.9,
+"a": 97.47,
+"b": 101.14,
 "en": "Her husband went away with a caravan, and he never came back.",
 "ar": "خرج زوجها في قافلة، ولم يعد.",
 "i": 41
 },
 {
-"a": 87.16,
-"b": 89.15,
+"a": 101.4,
+"b": 103.39,
 "en": "And she is going to have his baby.",
 "ar": "وهي تحمل طفله.",
 "i": 43
 },
 {
-"a": 89.41,
-"b": 95.98,
+"a": 103.65,
+"b": 110.22,
 "en": "A boy. They name him. The name means: the one who is praised.",
 "ar": "إنه صبيّ. سمّوه محمدًا: الذي يُحمد كثيرًا.",
 "i": 44
 },
 {
-"a": 96.24,
-"b": 99.48,
+"a": 110.48,
+"b": 113.72,
 "en": "When he is six, his mother gets sick on a journey.",
 "ar": "وحين كان في السادسة، مرضت أمه في سفر.",
 "i": 46
 },
 {
-"a": 99.37,
-"b": 101.93,
+"a": 113.61,
+"b": 116.17,
 "en": "She dies on the road, between two cities.",
 "ar": "فماتت في الطريق، بين مدينتين.",
 "i": 47
 },
 {
-"a": 102.14,
-"b": 104.76,
+"a": 116.38,
+"b": 119.0,
 "en": "Then he goes to his grandfather, who loves him,",
 "ar": "فكفله جدّه، وكان يحبّه،",
 "i": 48
 },
 {
-"a": 105.02,
-"b": 107.45,
+"a": 119.26,
+"b": 121.69,
 "en": "Two years later, the grandfather dies too.",
 "ar": "وبعد عامين، مات جدّه أيضًا.",
 "i": 50
 },
 {
-"a": 107.71,
-"b": 110.56,
+"a": 121.95,
+"b": 124.8,
 "en": "Three times, before he is nine years old,",
 "ar": "ثلاث مرات قبل أن يبلغ التاسعة،",
 "i": 51
 },
 {
-"a": 110.4,
-"b": 112.96,
+"a": 124.64,
+"b": 127.2,
 "en": "the person he belongs to is taken away.",
 "ar": "يفقد من يؤويه.",
 "i": 52
 },
 {
-"a": 113.2,
-"b": 115.96,
+"a": 127.44,
+"b": 130.2,
 "en": "Remember this boy, the next time you feel alone.",
 "ar": "تذكّر هذا الصبي حين تشعر بالوحدة.",
 "i": 53
 },
 {
-"a": 116.22,
-"b": 119.51,
+"a": 130.46,
+"b": 133.75,
 "en": "His uncle takes him in. His uncle has a big heart,",
 "ar": "ثم آواه عمّه. وعمّه كبير القلب،",
 "i": 54
 },
 {
-"a": 119.37,
-"b": 121.84,
+"a": 133.61,
+"b": 136.08,
 "en": "many children, and very little money.",
 "ar": "كثير العيال، قليل المال.",
 "i": 55
 },
 {
-"a": 121.91,
-"b": 123.37,
+"a": 136.15,
+"b": 137.61,
 "en": "So the boy goes to work.",
 "ar": "فخرج الصبي ليعمل.",
 "i": 56
 },
 {
-"a": 123.32,
-"b": 127.34,
+"a": 137.56,
+"b": 141.58,
 "en": "He looks after other people's sheep, on the hills, for a few coins.",
 "ar": "رعى غنم أهل مكة على التلال، بأجر قليل.",
 "i": 57
 },
 {
-"a": 127.6,
-"b": 129.32,
+"a": 141.84,
+"b": 143.56,
 "en": "Think about what a shepherd learns.",
 "ar": "فكّر فيما يتعلّمه الراعي.",
 "i": 58
 },
 {
-"a": 129.37,
-"b": 131.29,
+"a": 143.61,
+"b": 145.53,
 "en": "To be quiet. To wait.",
 "ar": "يتعلّم الصمت، والانتظار.",
 "i": 59
 },
 {
-"a": 131.17,
-"b": 133.62,
+"a": 145.41,
+"b": 147.86,
 "en": "To walk at the speed of the weakest one.",
 "ar": "وأن يمشي على قدر أضعفها.",
 "i": 60
 },
 {
-"a": 133.69,
-"b": 135.4,
+"a": 147.93,
+"b": 149.64,
 "en": "To notice when one is missing.",
 "ar": "وأن ينتبه إذا غابت واحدة.",
 "i": 61
 },
 {
-"a": 135.66,
-"b": 138.0,
+"a": 149.9,
+"b": 152.24,
 "en": "He never learned to read. Nobody taught him.",
 "ar": "لم يتعلّم القراءة، ولم يعلّمه أحد.",
 "i": 64
 },
 {
-"a": 138.1,
-"b": 140.09,
+"a": 152.34,
+"b": 154.33,
 "en": "Keep that in mind. We will need it.",
 "ar": "احفظ هذا، فسنحتاج إليه.",
 "i": 65
 },
 {
-"a": 142.73,
-"b": 146.41,
+"a": 156.97,
+"b": 160.65,
 "en": "He grows into a young man, and people start to notice something.",
 "ar": "صار شابًّا، وبدأ الناس يلاحظون فيه شيئًا.",
 "i": 67
 },
 {
-"a": 146.52,
-"b": 150.09,
+"a": 160.76,
+"b": 164.33,
 "en": "In a city where everyone is selling, he does not lie.",
 "ar": "في مدينة يبيع فيها الجميع، هو لا يكذب.",
 "i": 68
 },
 {
-"a": 150.35,
-"b": 153.81,
+"a": 164.59,
+"b": 168.05,
 "en": "They stop using his name. They call him the trustworthy one.",
 "ar": "فصاروا ينادونه: الأمين.",
 "i": 70
 },
 {
-"a": 153.91,
-"b": 157.62,
+"a": 168.15,
+"b": 171.86,
 "en": "If you have gold, and you are leaving town, you leave it with him.",
 "ar": "إن كان عندك ذهب وأردت السفر، تركته عنده.",
 "i": 71
 },
 {
-"a": 157.88,
-"b": 160.39,
+"a": 172.12,
+"b": 174.63,
 "en": "There is a woman in Makkah who owns caravans.",
 "ar": "وفي مكة امرأة صاحبة تجارة.",
 "i": 76
 },
 {
-"a": 160.65,
-"b": 163.76,
+"a": 174.89,
+"b": 178.0,
 "en": "She hires this young man to take her goods to the north.",
 "ar": "استأجرت هذا الشاب ليخرج بتجارتها إلى الشام.",
 "i": 78
 },
 {
-"a": 163.86,
-"b": 166.53,
+"a": 178.1,
+"b": 180.77,
 "en": "He comes back with more than anyone ever brought her.",
 "ar": "فعاد بأكثر مما كان يعود به غيره.",
 "i": 79
 },
 {
-"a": 166.82,
-"b": 168.73,
+"a": 181.06,
+"b": 182.97,
 "en": "But that is not what she asks about.",
 "ar": "لكنها لم تسأل عن الربح.",
 "i": 80
 },
 {
-"a": 168.58,
-"b": 171.51,
+"a": 182.82,
+"b": 185.75,
 "en": "She asks: how did he treat people?",
 "ar": "سألت: كيف كان يعامل الناس؟",
 "i": 81
 },
 {
-"a": 171.77,
-"b": 173.98,
+"a": 186.01,
+"b": 188.22,
 "en": "She is the one who asks for marriage.",
 "ar": "وهي التي رغبت في الزواج منه.",
 "i": 82
 },
 {
-"a": 174.1,
-"b": 175.26,
+"a": 188.34,
+"b": 189.5,
 "en": "And he says yes.",
 "ar": "فقبل.",
 "i": 83
 },
 {
-"a": 175.16,
-"b": 178.19,
+"a": 189.4,
+"b": 192.43,
 "en": "For twenty five years, there is no one else.",
 "ar": "وخمسًا وعشرين سنة، لم يتزوّج غيرها.",
 "i": 84
 },
 {
-"a": 178.44,
-"b": 181.14,
+"a": 192.68,
+"b": 195.38,
 "en": "They have a warm home. They have daughters.",
 "ar": "كان لهما بيت دافئ، وبنات.",
 "i": 85
 },
 {
-"a": 183.78,
-"b": 185.8,
+"a": 198.02,
+"b": 200.04,
 "en": "But something is heavy inside him.",
 "ar": "لكن في صدره شيئًا ثقيلًا.",
 "i": 102
 },
 {
-"a": 186.06,
-"b": 189.8,
+"a": 200.3,
+"b": 204.04,
 "en": "He sees the poor, and the girls, and the people in chains.",
 "ar": "يرى الفقراء، والبنات، والمستعبدين.",
 "i": 104
 },
 {
-"a": 190.03,
-"b": 193.22,
+"a": 204.27,
+"b": 207.46,
 "en": "He knows this is wrong. He does not know what to do.",
 "ar": "يعلم أن هذا باطل، ولا يدري ما العمل.",
 "i": 105
 },
 {
-"a": 193.48,
-"b": 195.46,
+"a": 207.72,
+"b": 209.7,
 "en": "And then he starts to love being alone.",
 "ar": "ثم حُبّب إليه الخلاء.",
 "i": 112
 },
 {
-"a": 195.54,
-"b": 198.84,
+"a": 209.78,
+"b": 213.08,
 "en": "Outside the city there is a mountain, steep and bare.",
 "ar": "خارج المدينة جبل شديد الوعورة.",
 "i": 113
 },
 {
-"a": 198.71,
-"b": 201.34,
+"a": 212.95,
+"b": 215.58,
 "en": "Near the top, a few rocks lean on each other.",
 "ar": "وقرب قمته، صخور يتّكئ بعضها على بعض.",
 "i": 114
 },
 {
-"a": 201.42,
-"b": 203.32,
+"a": 215.66,
+"b": 217.56,
 "en": "Between them there is a space.",
 "ar": "وبينها فراغ.",
 "i": 115
 },
 {
-"a": 203.24,
-"b": 205.97,
+"a": 217.48,
+"b": 220.21,
 "en": "Just big enough for one person to stand and pray.",
 "ar": "يكفي رجلًا واحدًا يقوم ويتعبّد.",
 "i": 116
 },
 {
-"a": 206.23,
-"b": 208.31,
+"a": 220.47,
+"b": 222.55,
 "en": "He takes some water, and a little food.",
 "ar": "يأخذ ماءً، وقليلًا من الزاد.",
 "i": 117
 },
 {
-"a": 208.36,
-"b": 210.75,
+"a": 222.6,
+"b": 224.99,
 "en": "He climbs for an hour. And he stays.",
 "ar": "يصعد طويلًا، ويبقى هناك.",
 "i": 118
 },
 {
-"a": 210.77,
-"b": 213.05,
+"a": 225.01,
+"b": 227.29,
 "en": "One night. Then many.",
 "ar": "ليلة، ثم ليالي كثيرة.",
 "i": 119
 },
 {
-"a": 213.31,
-"b": 217.24,
+"a": 227.55,
+"b": 231.48,
 "en": "From the opening, he can see the house of Abraham, far below.",
 "ar": "ومن فتحة الغار، يرى الكعبة بعيدة في الأسفل.",
 "i": 120
 },
 {
-"a": 217.4,
-"b": 221.43,
+"a": 231.64,
+"b": 235.67,
 "en": "And above it, more stars than you have ever seen in your life.",
 "ar": "وفوقها نجوم أكثر مما رأيت في حياتك.",
 "i": 121
 },
 {
-"a": 221.69,
-"b": 223.84,
+"a": 235.93,
+"b": 238.08,
 "en": "When the food runs out, he goes home.",
 "ar": "وإذا نفد الزاد عاد إلى بيته.",
 "i": 122
 },
 {
-"a": 224.1,
-"b": 226.98,
+"a": 238.34,
+"b": 241.22,
 "en": "And his wife does not say: why do you leave?",
 "ar": "ولم تقل له زوجته: لماذا تذهب؟",
 "i": 123
 },
 {
-"a": 226.94,
-"b": 228.49,
+"a": 241.18,
+"b": 242.73,
 "en": "She packs him another bag.",
 "ar": "بل أعدّت له زادًا آخر.",
 "i": 124
 },
 {
-"a": 228.67,
-"b": 229.91,
+"a": 242.91,
+"b": 244.15,
 "en": "And he climbs again.",
 "ar": "فيصعد من جديد.",
 "i": 125
 },
 {
-"a": 230.17,
-"b": 231.5,
+"a": 244.41,
+"b": 245.74,
 "en": "He is forty years old.",
 "ar": "عمره أربعون سنة.",
 "i": 126
 },
 {
-"a": 231.38,
-"b": 233.33,
+"a": 245.62,
+"b": 247.57,
 "en": "It is the month of Ramadan.",
 "ar": "والشهر رمضان.",
 "i": 127
 },
 {
-"a": 233.18,
-"b": 234.19,
+"a": 247.42,
+"b": 248.43,
 "en": "It is night.",
 "ar": "والوقت ليل.",
 "i": 128
 },
 {
-"a": 234.37,
-"b": 236.21,
+"a": 248.61,
+"b": 250.45,
 "en": "Listen to how quiet it is.",
 "ar": "استمع إلى هذا السكون.",
 "i": 129
 },
 {
-"a": 238.85,
-"b": 240.53,
+"a": 253.09,
+"b": 254.77,
 "en": "He is not alone any more.",
 "ar": "لم يعد وحده.",
 "i": 131
 },
 {
-"a": 240.79,
-"b": 242.22,
+"a": 255.03,
+"b": 256.46,
 "en": "There is someone in the cave.",
 "ar": "هناك من معه في الغار.",
 "i": 132
 },
 {
-"a": 242.42,
-"b": 243.3,
+"a": 256.66,
+"b": 257.54,
 "en": "An angel.",
 "ar": "إنه مَلَك.",
 "i": 133
 },
 {
-"a": 243.2,
-"b": 245.62,
+"a": 257.44,
+"b": 259.86,
 "en": "And the angel says one word.",
 "ar": "ويقول المَلَك كلمة واحدة.",
 "i": 134
 },
 {
-"a": 245.88,
-"b": 246.57,
+"a": 260.12,
+"b": 260.81,
 "en": "Read.",
 "ar": "اقرأ.",
 "i": 135
 },
 {
-"a": 247.73,
-"b": 249.98,
+"a": 261.97,
+"b": 264.22,
 "en": "He says: I cannot read.",
 "ar": "قال: ما أنا بقارئ.",
 "i": 136
 },
 {
-"a": 250.24,
-"b": 252.89,
+"a": 264.48,
+"b": 267.13,
 "en": "The angel takes hold of him, and presses him,",
 "ar": "فأخذه المَلَك فضمّه،",
 "i": 137
 },
 {
-"a": 252.75,
-"b": 256.05,
+"a": 266.99,
+"b": 270.29,
 "en": "until he has no strength left. Then he lets go.",
 "ar": "حتى بلغ منه الجهد، ثم أرسله.",
 "i": 138
 },
 {
-"a": 256.15,
-"b": 256.81,
+"a": 270.39,
+"b": 271.05,
 "en": "Read.",
 "ar": "اقرأ.",
 "i": 139
 },
 {
-"a": 257.97,
-"b": 259.5,
+"a": 272.21,
+"b": 273.74,
 "en": "I cannot read.",
 "ar": "ما أنا بقارئ.",
 "i": 140
 },
 {
-"a": 259.76,
-"b": 263.41,
+"a": 274.0,
+"b": 277.65,
 "en": "And again. Harder than he can bear. And he lets go.",
 "ar": "ثم ضمّه ثانية حتى بلغ منه الجهد، ثم أرسله.",
 "i": 141
 },
 {
-"a": 263.79,
-"b": 264.49,
+"a": 278.03,
+"b": 278.73,
 "en": "Read.",
 "ar": "اقرأ.",
 "i": 142
 },
 {
-"a": 265.65,
-"b": 266.82,
+"a": 279.89,
+"b": 281.06,
 "en": "I cannot read.",
 "ar": "ما أنا بقارئ.",
 "i": 143
 },
 {
-"a": 267.08,
-"b": 268.1,
+"a": 281.32,
+"b": 282.34,
 "en": "A third time.",
 "ar": "ثم الثالثة.",
 "i": 144
 },
 {
-"a": 268.0,
-"b": 270.34,
+"a": 282.24,
+"b": 284.58,
 "en": "And then the angel says these words.",
 "ar": "ثم قال المَلَك هذه الكلمات.",
 "i": 145
 },
 {
-"a": 270.43,
-"b": 273.74,
+"a": 284.67,
+"b": 287.98,
 "en": "They are the first words of the Qur'an to touch the earth.",
 "ar": "وهي أول ما نزل من القرآن إلى الأرض.",
 "i": 146
 },
 {
-"a": 298.71,
-"b": 300.61,
+"a": 312.95,
+"b": 314.85,
 "en": "To a man who cannot read.",
 "ar": "لرجل لا يقرأ.",
 "i": 149
 },
 {
-"a": 300.64,
-"b": 302.96,
+"a": 314.88,
+"b": 317.2,
 "en": "In a city with almost no books.",
 "ar": "في مدينة تكاد تخلو من الكتب.",
 "i": 150
 },
 {
-"a": 302.96,
-"b": 304.82,
+"a": 317.2,
+"b": 319.06,
 "en": "In a cave with no light.",
 "ar": "في غار بلا نور.",
 "i": 151
 },
 {
-"a": 305.08,
-"b": 307.26,
+"a": 319.32,
+"b": 321.5,
 "en": "The first word was: read.",
 "ar": "كانت أول كلمة: اقرأ.",
 "i": 152
 },
 {
-"a": 308.32,
-"b": 309.61,
+"a": 322.56,
+"b": 323.85,
 "en": "Then he is alone again.",
 "ar": "ثم صار وحده من جديد.",
 "i": 157
 },
 {
-"a": 309.59,
-"b": 311.8,
+"a": 323.83,
+"b": 326.04,
 "en": "And nothing will ever be the same.",
 "ar": "ولن يعود شيء كما كان.",
 "i": 158
 },
 {
-"a": 314.44,
-"b": 316.71,
+"a": 328.68,
+"b": 330.95,
 "en": "He does not come down the mountain like a hero.",
 "ar": "لم ينزل من الجبل مزهوًّا.",
 "i": 160
 },
 {
-"a": 316.83,
-"b": 318.86,
+"a": 331.07,
+"b": 333.1,
 "en": "He comes down shaking.",
 "ar": "نزل وفؤاده يرجف.",
 "i": 161
 },
 {
-"a": 319.12,
-"b": 322.78,
+"a": 333.36,
+"b": 337.02,
 "en": "He runs through the dark, to the one person he trusts most.",
 "ar": "أسرع في الظلام إلى أحبّ الناس إليه.",
 "i": 162
 },
 {
-"a": 322.96,
-"b": 325.3,
+"a": 337.2,
+"b": 339.54,
 "en": "Cover me, he says. Cover me.",
 "ar": "قال: زمّلوني، زمّلوني.",
 "i": 163
 },
 {
-"a": 325.23,
-"b": 328.92,
+"a": 339.47,
+"b": 343.16,
 "en": "And she covers him, and holds on, until the fear goes.",
 "ar": "فزمّلوه حتى ذهب عنه الروع.",
 "i": 164
 },
 {
-"a": 329.18,
-"b": 331.99,
+"a": 343.42,
+"b": 346.23,
 "en": "And he says: I was afraid for myself.",
 "ar": "وقال: لقد خشيت على نفسي.",
 "i": 166
 },
 {
-"a": 332.25,
-"b": 336.25,
+"a": 346.49,
+"b": 350.49,
 "en": "If someone you love came home, and told you this, what would you say?",
 "ar": "لو جاءك من تحبّ وأخبرك بهذا، فماذا تقول؟",
 "i": 168
 },
 {
-"a": 336.51,
-"b": 340.6,
+"a": 350.75,
+"b": 354.84,
 "en": "She looked at the man she had known for fifteen years, and said:",
 "ar": "نظرت إلى الرجل الذي عرفته خمس عشرة سنة وقالت:",
 "i": 171
 },
 {
-"a": 340.56,
-"b": 344.09,
+"a": 354.8,
+"b": 358.33,
 "en": "no. Never. God would never let you down.",
 "ar": "كلّا، والله ما يخزيك الله أبدًا.",
 "i": 172
 },
 {
-"a": 344.35,
-"b": 345.83,
+"a": 358.59,
+"b": 360.07,
 "en": "And listen to her reasons.",
 "ar": "واسمع أسبابها.",
 "i": 173
 },
 {
-"a": 345.9,
-"b": 347.45,
+"a": 360.14,
+"b": 361.69,
 "en": "You keep your family together.",
 "ar": "إنك لتصل الرحم.",
 "i": 174
 },
 {
-"a": 347.51,
-"b": 349.91,
+"a": 361.75,
+"b": 364.15,
 "en": "You carry the ones who can't carry themselves.",
 "ar": "وتحمل الكلّ.",
 "i": 175
 },
 {
-"a": 349.78,
-"b": 351.85,
+"a": 364.02,
+"b": 366.09,
 "en": "You give to people who have nothing.",
 "ar": "وتكسب المعدوم.",
 "i": 176
 },
 {
-"a": 351.84,
-"b": 353.15,
+"a": 366.08,
+"b": 367.39,
 "en": "You welcome the guest.",
 "ar": "وتقري الضيف.",
 "i": 177
 },
 {
-"a": 353.23,
-"b": 355.79,
+"a": 367.47,
+"b": 370.03,
 "en": "You stand by anyone hit by hard times.",
 "ar": "وتعين على نوائب الحقّ.",
 "i": 178
 },
 {
-"a": 356.05,
-"b": 359.79,
+"a": 370.29,
+"b": 374.03,
 "en": "She did not talk about miracles. She talked about kindness.",
 "ar": "لم تتحدّث عن معجزات، بل عن الخير الذي يصنعه.",
 "i": 179
 },
 {
-"a": 359.78,
-"b": 360.92,
+"a": 374.02,
+"b": 375.16,
 "en": "That was her proof.",
 "ar": "كان ذلك دليلها.",
 "i": 180
 },
 {
-"a": 361.18,
-"b": 362.29,
+"a": 375.42,
+"b": 376.53,
 "en": "Remember her name.",
 "ar": "تذكّر اسمها: خديجة.",
 "i": 181
 },
 {
-"a": 362.49,
-"b": 367.1,
+"a": 376.73,
+"b": 381.34,
 "en": "The first person on earth to believe him was a woman.",
 "ar": "أول من آمن به على وجه الأرض امرأة.",
 "i": 182
 },
 {
-"a": 369.74,
-"b": 371.19,
+"a": 383.98,
+"b": 385.43,
 "en": "And then, nothing.",
 "ar": "ثم، لا شيء.",
 "i": 198
 },
 {
-"a": 371.23,
-"b": 373.21,
+"a": 385.47,
+"b": 387.45,
 "en": "No angel. No voice.",
 "ar": "لا مَلَك، ولا صوت.",
 "i": 199
 },
 {
-"a": 373.16,
-"b": 375.37,
+"a": 387.4,
+"b": 389.61,
 "en": "Days. Then more days.",
 "ar": "أيام، ثم أيام أخرى.",
 "i": 200
 },
 {
-"a": 375.63,
-"b": 377.28,
+"a": 389.87,
+"b": 391.52,
 "en": "And there was another time of silence,",
 "ar": "ثم فتر الوحي مرة أخرى،",
 "i": 215
 },
 {
-"a": 377.12,
-"b": 379.11,
+"a": 391.36,
+"b": 393.35,
 "en": "and people began to laugh at him.",
 "ar": "فسخر منه بعض الناس.",
 "i": 216
 },
 {
-"a": 379.25,
-"b": 382.15,
+"a": 393.49,
+"b": 396.39,
 "en": "A woman said: your Lord has left you.",
 "ar": "وقالت امرأة: ما أرى ربك إلا قد تركك.",
 "i": 217
 },
 {
-"a": 382.34,
-"b": 384.47,
+"a": 396.58,
+"b": 398.71,
 "en": "Have you ever thought that, late at night?",
 "ar": "هل خطر لك هذا يومًا في آخر الليل؟",
 "i": 218
 },
 {
-"a": 384.61,
-"b": 386.17,
+"a": 398.85,
+"b": 400.41,
 "en": "That God has left you?",
 "ar": "أن الله قد تركك؟",
 "i": 219
 },
 {
-"a": 386.43,
-"b": 388.96,
+"a": 400.67,
+"b": 403.2,
 "en": "This is the answer that came down.",
 "ar": "هذا هو الجواب الذي نزل.",
 "i": 220
 },
 {
-"a": 413.03,
-"b": 414.91,
+"a": 427.27,
+"b": 429.15,
 "en": "Your Lord has not left you.",
 "ar": "ما ودّعك ربك وما قلى.",
 "i": 222
 },
 {
-"a": 414.86,
-"b": 417.95,
+"a": 429.1,
+"b": 432.19,
 "en": "Did He not find you an orphan, and give you a home?",
 "ar": "ألم يجدك يتيمًا فآوى؟",
 "i": 223
 },
 {
-"a": 418.03,
-"b": 420.95,
+"a": 432.27,
+"b": 435.19,
 "en": "Did He not find you lost, and show you the way?",
 "ar": "ووجدك ضالًّا فهدى؟",
 "i": 224
 },
 {
-"a": 421.14,
-"b": 423.98,
+"a": 435.38,
+"b": 438.22,
 "en": "Did He not find you poor, and give you enough?",
 "ar": "ووجدك عائلًا فأغنى؟",
 "i": 225
 },
 {
-"a": 424.24,
-"b": 426.4,
+"a": 438.48,
+"b": 440.64,
 "en": "So now, do the same for them.",
 "ar": "فالآن، افعل مثل ذلك مع الناس.",
 "i": 226
 },
 {
-"a": 426.6,
-"b": 429.22,
+"a": 440.84,
+"b": 443.46,
 "en": "As for the orphan, do not push him down.",
 "ar": "فأما اليتيم فلا تقهر.",
 "i": 227
 },
 {
-"a": 429.27,
-"b": 432.31,
+"a": 443.51,
+"b": 446.55,
 "en": "As for the one who asks, do not send him away.",
 "ar": "وأما السائل فلا تنهر.",
 "i": 228
 },
 {
-"a": 434.95,
-"b": 436.44,
+"a": 449.19,
+"b": 450.68,
 "en": "It starts very small.",
 "ar": "بدأ الأمر صغيرًا جدًّا.",
 "i": 230
 },
 {
-"a": 436.5,
-"b": 437.27,
+"a": 450.74,
+"b": 451.51,
 "en": "A wife.",
 "ar": "زوجة.",
 "i": 231
 },
 {
-"a": 437.22,
-"b": 439.94,
+"a": 451.46,
+"b": 454.18,
 "en": "A boy of about ten, who lives in their house.",
 "ar": "وصبيّ في نحو العاشرة يعيش في بيتهما.",
 "i": 232
 },
 {
-"a": 440.02,
-"b": 444.19,
+"a": 454.26,
+"b": 458.43,
 "en": "A young man, who had once been a slave, and was now like a son to them.",
 "ar": "وشابّ كان عبدًا، فصار عندهما كالابن.",
 "i": 233
 },
 {
-"a": 444.25,
-"b": 447.91,
+"a": 458.49,
+"b": 462.15,
 "en": "And one friend, a merchant, who did not even stop to think.",
 "ar": "وصديق تاجر، لم يتردّد لحظة.",
 "i": 234
 },
 {
-"a": 448.17,
-"b": 451.58,
+"a": 462.41,
+"b": 465.82,
 "en": "They pray in secret, in the valleys outside the town.",
 "ar": "يصلّون سرًّا في الشعاب خارج مكة.",
 "i": 235
 },
 {
-"a": 451.53,
-"b": 455.46,
+"a": 465.77,
+"b": 469.7,
 "en": "For three years, it goes from heart to heart, in whispers.",
 "ar": "ثلاث سنوات، من قلب إلى قلب، همسًا.",
 "i": 236
 },
 {
-"a": 455.72,
-"b": 459.96,
+"a": 469.96,
+"b": 474.2,
 "en": "And then one morning, he climbs a small hill, next to the house of Abraham.",
 "ar": "ثم في صباح، صعد على الصفا، قرب الكعبة.",
 "i": 240
 },
 {
-"a": 460.16,
-"b": 461.78,
+"a": 474.4,
+"b": 476.02,
 "en": "And he calls out to everyone.",
 "ar": "ونادى الناس جميعًا.",
 "i": 241
 },
 {
-"a": 461.84,
-"b": 465.45,
+"a": 476.08,
+"b": 479.69,
 "en": "They come. Of course they come. It is the trustworthy one.",
 "ar": "فاجتمعوا. وكيف لا، وهو الأمين.",
 "i": 242
 },
 {
-"a": 465.71,
-"b": 468.74,
+"a": 479.95,
+"b": 482.98,
 "en": "If I told you there is an army behind this mountain,",
 "ar": "أرأيتم لو أخبرتكم أن خيلًا خلف هذا الجبل",
 "i": 244
 },
 {
-"a": 468.58,
-"b": 470.79,
+"a": 482.82,
+"b": 485.03,
 "en": "coming for you, would you believe me?",
 "ar": "تريد أن تغير عليكم، أكنتم مصدّقيّ؟",
 "i": 245
 },
 {
-"a": 471.05,
-"b": 472.77,
+"a": 485.29,
+"b": 487.01,
 "en": "And they say: yes.",
 "ar": "قالوا: نعم.",
 "i": 246
 },
 {
-"a": 472.64,
-"b": 475.01,
+"a": 486.88,
+"b": 489.25,
 "en": "We have never heard you tell a lie.",
 "ar": "ما جرّبنا عليك إلا صدقًا.",
 "i": 247
 },
 {
-"a": 475.27,
-"b": 478.81,
+"a": 489.51,
+"b": 493.05,
 "en": "Then I am telling you, he says, about something greater.",
 "ar": "قال: فإني نذير لكم بين يدي عذاب شديد.",
 "i": 248
 },
 {
-"a": 478.89,
-"b": 481.77,
+"a": 493.13,
+"b": 496.01,
 "en": "Turn to the One God, before it is too late.",
 "ar": "فدعاهم إلى الله الواحد.",
 "i": 249
 },
 {
-"a": 482.03,
-"b": 483.71,
+"a": 496.27,
+"b": 497.95,
 "en": "Then his own uncle shouts:",
 "ar": "ثم صاح عمّه أبو لهب:",
 "i": 251
 },
 {
-"a": 483.56,
-"b": 486.39,
+"a": 497.8,
+"b": 500.63,
 "en": "may you be ruined! Is this why you called us here?",
 "ar": "تبًّا لك! ألهذا جمعتنا؟",
 "i": 252
 },
 {
-"a": 486.59,
-"b": 488.94,
+"a": 500.83,
+"b": 503.18,
 "en": "And they turn their backs, and walk away.",
 "ar": "وانصرفوا عنه.",
 "i": 253
 },
 {
-"a": 489.2,
-"b": 492.33,
+"a": 503.44,
+"b": 506.57,
 "en": "A minute ago, he was the most trusted man in Makkah.",
 "ar": "قبل لحظة، كان أصدق الناس عندهم.",
 "i": 254
 },
 {
-"a": 492.46,
-"b": 494.34,
+"a": 506.7,
+"b": 508.58,
 "en": "What changed? Not him.",
 "ar": "فما الذي تغيّر؟ ليس هو.",
 "i": 255
 },
 {
-"a": 496.98,
-"b": 498.33,
+"a": 511.22,
+"b": 512.57,
 "en": "That cave is still there.",
 "ar": "ما زال ذلك الغار هناك.",
 "i": 264
 },
 {
-"a": 498.19,
-"b": 500.89,
+"a": 512.43,
+"b": 515.13,
 "en": "There is no gold in it. No throne.",
 "ar": "لا ذهب فيه، ولا عرش.",
 "i": 265
 },
 {
-"a": 500.73,
-"b": 503.53,
+"a": 514.97,
+"b": 517.77,
 "en": "It is only a small space between some stones.",
 "ar": "مجرّد فراغ صغير بين الصخور.",
 "i": 266
 },
 {
-"a": 503.79,
-"b": 505.37,
+"a": 518.03,
+"b": 519.61,
 "en": "But think about what came out of it.",
 "ar": "لكن فكّر فيما خرج منه.",
 "i": 267
 },
 {
-"a": 505.44,
-"b": 506.32,
+"a": 519.68,
+"b": 520.56,
 "en": "A word.",
 "ar": "كلمة.",
 "i": 268
 },
 {
-"a": 506.27,
-"b": 509.26,
+"a": 520.51,
+"b": 523.5,
 "en": "And because of that word, tonight, somewhere,",
 "ar": "وبسبب تلك الكلمة، الليلة، في مكان ما،",
 "i": 269
 },
 {
-"a": 509.1,
-"b": 510.99,
+"a": 523.34,
+"b": 525.23,
 "en": "a child is learning a letter.",
 "ar": "طفل يتعلّم حرفًا.",
 "i": 270
 },
 {
-"a": 510.99,
-"b": 514.06,
+"a": 525.23,
+"b": 528.3,
 "en": "A mother is whispering a verse over a sick baby.",
 "ar": "وأمّ تهمس بآية على رضيعها المريض.",
 "i": 271
 },
 {
-"a": 514.3,
-"b": 517.86,
+"a": 528.54,
+"b": 532.1,
 "en": "And millions of people are standing shoulder to shoulder in the dark,",
 "ar": "والملايين واقفون كتفًا إلى كتف في الليل،",
 "i": 272
 },
 {
-"a": 517.7,
-"b": 520.07,
+"a": 531.94,
+"b": 534.31,
 "en": "to hear the same words that he heard.",
 "ar": "يسمعون الكلمات نفسها التي سمعها.",
 "i": 273
 },
 {
-"a": 520.33,
-"b": 523.39,
+"a": 534.57,
+"b": 537.63,
 "en": "It was in this month. On a night like this one.",
 "ar": "كان ذلك في هذا الشهر، في ليلة كهذه.",
 "i": 274
 },
 {
-"a": 542.77,
-"b": 544.95,
+"a": 557.01,
+"b": 559.19,
 "en": "So here is what the cave can teach you.",
 "ar": "فهذا ما يعلّمك إياه الغار.",
 "i": 276
 },
 {
-"a": 545.05,
-"b": 547.87,
+"a": 559.29,
+"b": 562.11,
 "en": "You do not have to be ready. He was not ready.",
 "ar": "لا يلزم أن تكون مستعدًّا لكل شيء.",
 "i": 277
 },
 {
-"a": 548.06,
-"b": 551.34,
+"a": 562.3,
+"b": 565.58,
 "en": "You do not have to be loud, or rich, or known.",
 "ar": "ولا أن تكون غنيًّا، ولا مشهورًا.",
 "i": 278
 },
 {
-"a": 551.27,
-"b": 553.89,
+"a": 565.51,
+"b": 568.13,
 "en": "Be honest, when nobody is checking.",
 "ar": "كن صادقًا حين لا يراقبك أحد.",
 "i": 279
 },
 {
-"a": 553.99,
-"b": 556.39,
+"a": 568.23,
+"b": 570.63,
 "en": "Be kind, when nobody will thank you.",
 "ar": "وكن رحيمًا حين لا يشكرك أحد.",
 "i": 280
 },
 {
-"a": 556.53,
-"b": 559.06,
+"a": 570.77,
+"b": 573.3,
 "en": "And find a quiet place, now and then,",
 "ar": "وابحث عن مكان هادئ من حين إلى حين،",
 "i": 281
 },
 {
-"a": 559.05,
-"b": 561.73,
+"a": 573.29,
+"b": 575.97,
 "en": "where it is only you, and the One who made you.",
 "ar": "ليس فيه إلا أنت، والذي خلقك.",
 "i": 282
 },
 {
-"a": 561.99,
-"b": 565.02,
+"a": 576.23,
+"b": 579.26,
 "en": "You are holding a book that began with one word.",
 "ar": "أنت تملك كتابًا بدأ بكلمة واحدة.",
 "i": 283
 },
 {
-"a": 565.19,
-"b": 566.77,
+"a": 579.43,
+"b": 581.01,
 "en": "You know what the word is.",
 "ar": "وأنت تعرف ما هي.",
 "i": 284
 },
 {
-"a": 567.03,
-"b": 568.48,
+"a": 581.27,
+"b": 582.72,
 "en": "Turn the light back on.",
 "ar": "أعد إشعال النور.",
 "i": 285
 },
 {
-"a": 568.65,
-"b": 569.49,
+"a": 582.89,
+"b": 583.73,
 "en": "And read.",
 "ar": "واقرأ.",
 "i": 286
@@ -2997,49 +3059,49 @@
 ],
 "chapters": [
 {
-"at": 77.68,
+"at": 91.92,
 "en": "The orphan",
 "ar": "اليتيم"
 },
 {
-"at": 140.49,
+"at": 154.73,
 "en": "The trustworthy one",
 "ar": "الأمين"
 },
 {
-"at": 181.54,
+"at": 195.78,
 "en": "The mountain",
 "ar": "الجبل"
 },
 {
-"at": 236.61,
+"at": 250.85,
 "en": "Read",
 "ar": "اقرأ"
 },
 {
-"at": 312.2,
+"at": 326.44,
 "en": "Cover me",
 "ar": "زملوني"
 },
 {
-"at": 367.5,
+"at": 381.74,
 "en": "The silence",
 "ar": "الصمت"
 },
 {
-"at": 432.71,
+"at": 446.95,
 "en": "Seven people",
 "ar": "سبعة"
 },
 {
-"at": 494.74,
+"at": 508.98,
 "en": "What came out of the cave",
 "ar": "ما خرج من الغار"
 }
 ],
 "verses": [
 {
-"at": 64.72,
+"at": 78.96,
 "ref": "81:8-9",
 "secs": 12.16,
 "who": "Ali al-Hudhaify",
@@ -3072,7 +3134,7 @@
 "name": "Qur'an 81:8-9"
 },
 {
-"at": 273.64,
+"at": 287.88,
 "ref": "96:1-5",
 "secs": 24.83,
 "who": "Ali al-Hudhaify",
@@ -3135,7 +3197,7 @@
 "name": "Qur'an 96:1-5"
 },
 {
-"at": 388.86,
+"at": 403.1,
 "ref": "93:1-5",
 "secs": 23.93,
 "who": "Ali al-Hudhaify",
@@ -3198,7 +3260,7 @@
 "name": "Qur'an 93:1-5"
 },
 {
-"at": 523.29,
+"at": 537.53,
 "ref": "2:185",
 "secs": 19.24,
 "who": "Ali al-Hudhaify",
@@ -3224,13 +3286,20 @@
 "names": [
 {
 "take": "film-ar-muhammad",
-"at": 91.324,
+"at": 105.564,
 "room": 1.5
 },
 {
 "take": "film-ar-khadijah",
-"at": 362.55,
+"at": 376.79,
 "room": 1.5
+}
+],
+"title": [
+{
+"at": 40.39,
+"en": "The Cave",
+"ar": "الغار"
 }
 ]
 }

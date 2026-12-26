@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films: The Cave opens on the old map (two empires at war in the north, the desert nobody wanted in the south), its title stands in the sky over the house of stone; ten names for the Arabic voice in tonight's recordings.
 - Noor long films: the Arabic voice says the two names in The Cave (films/cave.txt, 'say'), the cards wait for it; films/<film>.drawn.json remembers what the farm draws.
 - Noor long films: the written cards of The Cave (his name, 'Read' three times, Khadijah, the first who believed) as ink on a skin by an oil lamp (films/skin.py, films/cards.py), and the map to the north; the trailer's first word in the same way (alive_read).
 - Noor, The Cave: all 22 filmed places sent to the free machines in the order of the film, with the mountain as it is today and today's rooms; free

@@ -34,7 +34,7 @@ def build(bpy, ctx):
     P += T.basket((-4.1, -7.2, ground(-4.1, -7.2)), .30, .30, 'spice-cumin', 3, top=.4) + T.jar((-4.8, -6.8, ground(-4.8, -6.8)), .55, 'clay', 2, 0) + T.moved([wear.sack((0, 0, .09), (.30, .17, .17), 'kstone', 7, sag=0, n=12, m=22, e=.5), wear.tube([(0, 0, .09), (.02, -.62, .05)], .020, 'pole', 8, uv=(1, 1))], (-3.35, -8.6, ground(-3.35, -8.6)), 40); half.append(T.put(P, 'works'))
     L_ = ((-33.0, -20.2, 130, 'stand'), (-37.0, -12.4, 95, 'stand'), (-35.6, -3.6, 150, 'graze'), (-30, -14, 40, 'walk'), (-31, -11.5, 60, 'graze')); zz = stage.drop([l[:2] for l in L_])
     for i, (x_, y_, f, mv) in enumerate(L_): C.add('goat2' if i % 2 else 'goat', mv, (), at=(x_, y_, zz[i]), face=f, phase=i * 19, fur=(.62, .50, .40), go=mv == 'walk')
-    dove = {'birds': mk.Doves(26, (-7, -7.5, 1.2), (9, 9, 13.5), 5.2, 3.2, 1.35, 3), 'house': mk.Doves(13, (-14, 6, 8.5), (12, -3, 7.5), 5., 2.0, 1.3, 5), 'door': mk.Doves(7, (10, -2, 5.4), (4, 3, 5.6), 4.4, 1.0, 1.2, 7)}
+    dove = {'birds': mk.Doves(26, (-7, -7.5, 1.2), (30, 13, 15.), 6.0, 3.2, 1.35, 3), 'house': mk.Doves(13, (-14, 6, 8.5), (12, -3, 7.5), 5., 2.0, 1.3, 5), 'door': mk.Doves(7, (10, -2, 5.4), (4, 3, 5.6), 4.4, 1.0, 1.2, 7)}
     r = np.random.default_rng(8); D = cv.Dust(70, lambda k, t: (g_ := np.random.default_rng(k * 7 + 1), (g_.uniform(-19, 10), g_.uniform(-24, 4), .1 + ground(0, 0)))[1], size=(.8, 5.), dens=.22, life=4.5, wind=(2.6, .5), seed=2)
     st = dict(K=K, C=C, cv=cv, T=T, house=house, half=half, dove=dove, dust=D, hills=hl, cam=K.cam(35, 4.), sky=cv.heaven(sun=(-.8, .5), high=.3, warm=(1., .76, .50), power=9.), now=None); T.haze(**AIR); T.finish(); return st
 def cam(n, u):
@@ -46,7 +46,7 @@ def cam(n, u):
     if n == 'house': return dict(a=(-17, -33, 1.5), b=(-13.5, -27.5, 1.75), to=(0, 0, 3.4), lens=36)
     if n == 'wall': return dict(a=(-5.8, -12.6, 1.15), b=(-4.0, -12.2, 1.35), to=(-1.6, -6.6, 1.0), lens=30, fs=4.5, sharp=5.2)
     if n == 'door': return dict(a=(13.6, -4.6, 1.5), b=(10.4, -2.7, 1.55), to=(5.9, -1.35, 1.35), lens=36, fs=5.6)
-    if n == 'birds': return dict(a=(-10.4, -13.6, 1.0), b=(-9.6, -12.4, 1.2), to=(-1, -2, 3.7), to2=(2, 2, 8.6), lens=26)
+    if n == 'birds': return dict(a=(-10.4, -13.6, 1.0), b=(-9.6, -12.4, 1.2), to=(-1, -2, 3.7), to2=(1.4, 1.6, 11.2), lens=26)
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']
     if st['now'] != n:
