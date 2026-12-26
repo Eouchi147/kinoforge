@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor long films: Eid and Decree wait for 28 shots filmed again (lamp, table), then their sound.
 - Long films: The Night of Decree and the Eid film are fully filmed; the shots with the clay lamp are filmed again (noor-long go.json), then their sound.
 - Little Lantern: all 20 films of the felt toy world are built (social/noor-3d/felt); next: words over the picture, plans, the farm.
 - Little Lantern: 12 of 20 films built in the felt world (noor-3d/felt), not drawn yet; they wait for their voices
