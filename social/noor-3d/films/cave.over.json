@@ -1,0 +1,183 @@
+{
+ "chapters": [
+  [
+   "Makkah, about the year 570",
+   "مكة، نحو سنة ٥٧٠ للميلاد"
+  ],
+  [
+   "Makkah, about the year 595",
+   "مكة، نحو سنة ٥٩٥ للميلاد"
+  ],
+  [
+   "Makkah, fifteen years later",
+   "مكة، بعد خمس عشرة سنة"
+  ],
+  [
+   "The cave, Ramadan, the year 610",
+   "الغار، رمضان، سنة ٦١٠ للميلاد"
+  ],
+  [
+   "The same night",
+   "الليلة نفسها"
+  ],
+  [
+   "Makkah, after that night",
+   "مكة، بعد تلك الليلة"
+  ],
+  [
+   "Makkah, the first three years",
+   "مكة، السنوات الثلاث الأولى"
+  ],
+  [
+   "Today",
+   "اليوم"
+  ]
+ ],
+ "places": {
+  "map:empires": [
+   "About the year 600",
+   "نحو سنة ٦٠٠ للميلاد"
+  ],
+  "city:above": [
+   "Makkah, in Arabia",
+   "مكة، في جزيرة العرب"
+  ],
+  "road:litter": [
+   "Between Madinah and Makkah",
+   "بين المدينة ومكة"
+  ],
+  "mountain:wide": [
+   "The Mountain of Light, near Makkah",
+   "جبل النور، قرب مكة"
+  ],
+  "hill:rise": [
+   "The hill of Safa, Makkah",
+   "جبل الصفا، مكة"
+  ],
+  "court:rows": [
+   "Makkah, a night of Ramadan",
+   "مكة، ليلة من رمضان"
+  ]
+ },
+ "names": {
+  "map:empires": [
+   [
+    "The Romans",
+    "الروم",
+    "rome",
+    -150,
+    30,
+    0,
+    3.4
+   ],
+   [
+    "The Persians",
+    "الفرس",
+    "persia",
+    300,
+    112,
+    1,
+    3.9
+   ]
+  ],
+  "map:north": [
+   [
+    "Makkah",
+    "مكة",
+    "makkah",
+    250,
+    -10,
+    0,
+    0.1
+   ],
+   [
+    "Syria",
+    "الشام",
+    "syria",
+    150,
+    -20,
+    0,
+    1.6
+   ]
+  ]
+ },
+ "numbers": {
+  "idols:rows": {
+   "side": "r",
+   "n": 360,
+   "w": "idols",
+   "ar": "٣٦٠ صنمًا",
+   "about": 0,
+   "more": 1.7
+  },
+  "home:warm": {
+   "side": "r",
+   "n": 25,
+   "w": "years together",
+   "ar": "٢٥ سنة معًا",
+   "about": 0
+  },
+  "night:spread": {
+   "side": "r",
+   "n": 3,
+   "w": "years, in whispers",
+   "ar": "ثلاث سنوات، همسًا",
+   "about": 0
+  }
+ },
+ "lines": {
+  "44": [
+   "A boy. They name him Muhammad ﷺ. The name means: the one who is praised.",
+   null
+  ],
+  "181": [
+   "Remember her name. Khadijah.",
+   null
+  ]
+ },
+ "dark": [
+  "cave:in"
+ ],
+ "beds": [
+  [
+   "voices",
+   3
+  ],
+  [
+   "strings",
+   1
+  ],
+  [
+   "voices",
+   2
+  ],
+  [
+   "strings",
+   4
+  ],
+  [
+   "voices",
+   5
+  ],
+  [
+   "strings",
+   2
+  ],
+  [
+   "voices",
+   1
+  ],
+  [
+   "strings",
+   3
+  ],
+  [
+   "voices",
+   4
+  ]
+ ],
+ "end": {
+  "next": "Next: The Road"
+ },
+ "cues": []
+}

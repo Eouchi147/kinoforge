@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films: The Road is cut on paper (social/noor-3d/films/road.txt, 121 pictures, 11 minutes) and its first set, the hot sand of Makkah (road_sand), goes to the farm; the cutter of The Cave (films/cutfilm.py, film.html, words.mjs) is in the repo.
 - Noor long films: The Cave opens on the old map (two empires at war in the north, the desert nobody wanted in the south), its title stands in the sky over the house of stone; ten names for the Arabic voice in tonight's recordings.
 - Noor long films: the Arabic voice says the two names in The Cave (films/cave.txt, 'say'), the cards wait for it; films/<film>.drawn.json remembers what the farm draws.
 - Noor long films: the written cards of The Cave (his name, 'Read' three times, Khadijah, the first who believed) as ink on a skin by an oil lamp (films/skin.py, films/cards.py), and the map to the north; the trailer's first word in the same way (alive_read).

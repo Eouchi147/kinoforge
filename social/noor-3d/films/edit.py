@@ -17,6 +17,7 @@ def takes(f):
         for k, x in enumerate(X): T[idx[q]] = (n, round(cut[k], 3), round(cut[k + 1], 3), w); q += 1
     return W, T
 _e = {}
+FIRST = {'9:40': (22.26, 'مَعَنَا', 'Allah is with us."')}
 def loud(name):
     if name not in _e: x = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', f'{H}/../../noor-voices/takes/{name}.mp3', '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], capture_output=True).stdout, np.float32); _e[name] = np.sqrt((x[:len(x) // 160 * 160].reshape(-1, 160) ** 2).mean(1))
     return _e[name]
@@ -36,7 +37,11 @@ def edit(name):
         if x.startswith('chapter:'): a, b = [y.strip() for y in x[8:].split('|')]; t += .5; C.append(dict(at=round(t, 3), en=a, ar=b)); t += 2.3; last = None; continue
         k, p = [y.strip() for y in x.split(' : ', 1)]; p = [y.strip() for y in p.split('|')]
         if k.startswith('verse'):
-            r = REC[W[int(k.split()[1])]['text'] if W[int(k.split()[1])]['text'] in REC else W[int(k.split()[1])]['sub']]; ref = next(z for z in (W[int(k.split()[1])]['text'], W[int(k.split()[1])]['sub']) if z in REC); new(p[0], t); Q.append(dict(at=round(t, 3), ref=ref, secs=r['secs'], who=r['who'], parts=r['parts'], starts=r['starts'], ayahs=VV[ref]['ayahs'], name=VV[ref]['ref'])); t += r['secs'] + .3; last = None; continue
+            r = REC[W[int(k.split()[1])]['text'] if W[int(k.split()[1])]['text'] in REC else W[int(k.split()[1])]['sub']]; ref = next(z for z in (W[int(k.split()[1])]['text'], W[int(k.split()[1])]['sub']) if z in REC)
+            if k.endswith(' first'):  # only up to a stop the mushaf allows, where the reciter really stops
+                e, ar, en = FIRST[ref]; A0, E0 = VV[ref]['ayahs'][0]; p0 = r['parts'][0]; r = dict(r, parts=[[p0[0], p0[1], e]], secs=round(r['starts'][0] + e - p0[1] + 1.5, 2)); VV[ref] = dict(ayahs=[[A0[:A0.index(ar) + len(ar)], E0[:E0.index(en) + len(en)]]], ref="From " + VV[ref]['ref'])
+            elif len(k.split()) > 2: n = int(k.split()[2]); full = r; r = dict(r, parts=r['parts'][:n], starts=r['starts'][:n], secs=round(r['starts'][n] + .1, 2), ayahs=n); c, v0 = ref.split(':'); VV[ref] = dict(ayahs=VV[ref]['ayahs'][:n], ref=f"Qur'an {c}:{v0.split('-')[0]}-{int(v0.split('-')[0]) + n - 1}")  # verse <line> <n>: only the first n of its verses
+            new(p[0], t); Q.append(dict(at=round(t, 3), ref=ref, secs=r['secs'], who=r['who'], parts=r['parts'], starts=r['starts'], ayahs=VV[ref]['ayahs'], name=VV[ref]['ref'])); t += r['secs'] + .3; last = None; continue
         ids = [int(y) for y in k.split()]; cuts = []; t0 = t
         for n, i in enumerate(ids):
             take, a, b, w = T[i]; a, b = quiet(take, a, b); gap = .0 if last is None else (a - V[-1]['b'] if V[-1]['take'] == take and last == i - 1 else .42); t += gap if n or p[0] == '+' or last is not None else 0.
