@@ -1,1 +1,1 @@
-{"scenes": {"alive_market": {"w": 1440, "h": 810, "secs": 13.25, "shards": 14}, "alive_city": {"w": 1440, "h": 810, "secs": 3.5, "shards": 6}}, "at_once": 20}
+{"scenes": {"alive_caravan": {"w": 1440, "h": 810, "secs": 12.75, "shards": 16}}, "at_once": 20}

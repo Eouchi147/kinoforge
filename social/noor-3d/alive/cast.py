@@ -85,6 +85,7 @@ def material(n):
     elif n == 'rollend': w = x.n('TexWave', wave_type='RINGS', rings_direction='SPHERICAL'); u = x.n('TexCoord'); m = x.n('Mapping'); m.inputs['Location'].default_value = (-.5, -.5, 0); x.l(u.outputs['UV'], m.inputs[0]); x.l(m.outputs[0], w.inputs[0]); w.inputs['Scale'].default_value = 9; x.l(x.ramp(w.outputs[0], [(.3, (.12, .06, .04)), (.7, (.50, .36, .22))]), x.p.inputs['Base Color'])
     elif n in ('hessian', 'hessian2'): x.l(photo(x, 'hessian_230', .45, (.95, .80, .60) if n == 'hessian' else (.72, .58, .42), bump=2.), x.p.inputs['Base Color'])
     elif n == 'leather': x.l(photo(x, 'brown_leather', .5, (.8, .7, .6)), x.p.inputs['Base Color']); x.p.inputs['Roughness'].default_value = .5
+    elif n == 'iron': x.p.inputs['Base Color'].default_value = (.32, .31, .30, 1); x.p.inputs['Metallic'].default_value = 1; x.p.inputs['Roughness'].default_value = .42
     elif n == 'wood': x.l(photo(x, 'brown_planks_03', .8, (.7, .6, .5)), x.p.inputs['Base Color'])
     elif n == 'clay': x.l(photo(x, 'clay_plaster', .7, (.75, .42, .26), bump=.4), x.p.inputs['Base Color'])
     elif n == 'basket':
