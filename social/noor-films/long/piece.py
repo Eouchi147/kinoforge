@@ -3,10 +3,10 @@ Writes <film>-piece.film.json (filmed with w 1080, h 1920, job "film") and says 
 import json, os, sys
 H = os.path.dirname(os.path.abspath(__file__)); FPS = 24
 P = {  # windows of the film (from the first picture of a shot), and the small line at the top that says where and when we are
-    'film-cave': dict(win=[(106.0, 152.75)], label=('Makkah, before Islam', 'مكة قبل الإسلام'),
+    'film-cave': dict(win=[(106.42, 152.75)], label=('Makkah, before Islam', 'مكة قبل الإسلام'),
         first=('If you are born a girl,', 'إن وُلدت بنتًا،', .43)),  # it opens on the line itself: the "And" before it is cut out of the voice (seconds)
     'film-road': dict(win=[(3.4, 35.1), (974.29, 991.3)], label=('Makkah, the first years of Islam', 'مكة، أول الإسلام')),
-    'film-badr': dict(win=[(552.4, 591.2)], label=('After the battle of Badr', 'بعد غزوة بدر'),
+    'film-badr': dict(win=[(552.8, 591.2)], label=('After the battle of Badr', 'بعد غزوة بدر'),
         first=('There are seventy prisoners.', 'هناك سبعون أسيرًا.', .56), leave=[93], end=('camp', 'b_plain', 5)),  # tall, the last board of the film would stand behind the words
     'film-decree': dict(win=[(468.9, 523.2)], label=('A true story', 'قصة حقيقية'), leave=[76, 77], swap={78: ('stars', 'hira', 4)}, end=('sky', 'above', 2))}  # the verse stands on the sky, not on the lamp and the paper
 def make(f):
@@ -25,4 +25,5 @@ def make(f):
     if 'first' in P[f]: W[0]['text'], W[0]['sub'] = P[f]['first'][:2]
     W.insert(0, dict(kind='label', text=P[f]['label'][0], sub=P[f]['label'][1], at=.25, secs=4.2))
     json.dump(dict(film=f + '-piece', of=f, tall=True, fps=FPS, frames=N, fade=24, open=.04, shots=S, words=W, windows=P[f]['win']), open(f'{H}/{f}-piece.film.json', 'w'), indent=0, ensure_ascii=False); print(f, round(N / FPS, 1), 's', [(s['scene'], s['shot'], s['first'], s['frames']) for s in S])
-for f in sys.argv[1:] or P: make(f)
+if __name__ == '__main__':
+    for f in sys.argv[1:] or P: make(f)

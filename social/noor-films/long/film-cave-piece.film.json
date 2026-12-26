@@ -3,7 +3,7 @@
 "of": "film-cave",
 "tall": true,
 "fps": 24,
-"frames": 1252,
+"frames": 1242,
 "fade": 24,
 "open": 0.04,
 "shots": [
@@ -12,8 +12,8 @@
 "set": "house",
 "scene": "house",
 "shot": 0,
-"at": 0.512,
-"first": 0,
+"at": 0.092,
+"first": -10,
 "frames": 138
 },
 {
@@ -21,8 +21,8 @@
 "set": "tracks",
 "scene": "desert",
 "shot": 4,
-"at": 5.269,
-"first": 114,
+"at": 4.849,
+"first": 104,
 "frames": 93
 },
 {
@@ -30,8 +30,8 @@
 "set": "tracks",
 "scene": "desert",
 "shot": 5,
-"at": 8.137,
-"first": 183,
+"at": 7.717,
+"first": 173,
 "frames": 90
 },
 {
@@ -39,8 +39,8 @@
 "set": "sky",
 "scene": "above",
 "shot": 2,
-"at": 10.876,
-"first": 249,
+"at": 10.456,
+"first": 239,
 "frames": 333
 },
 {
@@ -48,8 +48,8 @@
 "set": "kaaba",
 "scene": "makkah",
 "shot": 6,
-"at": 23.736,
-"first": 558,
+"at": 23.316,
+"first": 548,
 "frames": 276
 },
 {
@@ -57,8 +57,8 @@
 "set": "house",
 "scene": "house",
 "shot": 1,
-"at": 34.27,
-"first": 810,
+"at": 33.85,
+"first": 800,
 "frames": 173
 },
 {
@@ -66,8 +66,8 @@
 "set": "desert",
 "scene": "desert",
 "shot": 2,
-"at": 40.445,
-"first": 959,
+"at": 40.025,
+"first": 949,
 "frames": 127
 },
 {
@@ -75,8 +75,8 @@
 "set": "desert",
 "scene": "desert",
 "shot": 3,
-"at": 44.765,
-"first": 1062,
+"at": 44.345,
+"first": 1052,
 "frames": 190
 }
 ],
@@ -92,35 +92,35 @@
 "kind": "line",
 "text": "If you are born a girl,",
 "sub": "إن وُلدت بنتًا،",
-"at": 0.512,
+"at": 0.092,
 "secs": 1.701
 },
 {
 "kind": "line",
 "text": "your father may look at you, and his face goes dark.",
 "sub": "فقد ينظر إليك أبوك فيسودّ وجهه.",
-"at": 2.213,
+"at": 1.793,
 "secs": 3.056
 },
 {
 "kind": "line",
 "text": "Some of them take a small girl for a walk into the sand,",
 "sub": "وبعضهم يأخذ ابنته الصغيرة إلى الرمل،",
-"at": 5.269,
+"at": 4.849,
 "secs": 2.868
 },
 {
 "kind": "line",
 "text": "and come home alone.",
 "sub": "ويعود وحده.",
-"at": 8.137,
+"at": 7.717,
 "secs": 2.039
 },
 {
 "kind": "verse",
 "text": "@verse 81:8-9",
 "sub": "81:8-9",
-"at": 10.876,
+"at": 10.456,
 "secs": 12.16,
 "starts": [
 1.4,
@@ -131,55 +131,55 @@
 "kind": "line",
 "text": "A few people cannot bear it.",
 "sub": "قلّة من الناس لا تطيق هذا.",
-"at": 23.736,
+"at": 23.316,
 "secs": 1.952
 },
 {
 "kind": "line",
 "text": "One old man leans his back against the house of Abraham, and says:",
 "sub": "شيخ كبير يسند ظهره إلى الكعبة ويقول:",
-"at": 25.688,
+"at": 25.268,
 "secs": 3.81
 },
 {
 "kind": "line",
 "text": "people, not one of you follows the way of Abraham, except me.",
 "sub": "يا معشر قريش، ما منكم على دين إبراهيم غيري.",
-"at": 29.498,
+"at": 29.078,
 "secs": 4.772
 },
 {
 "kind": "line",
 "text": "When a father wants to bury his daughter,",
 "sub": "وإذا أراد رجل أن يقتل ابنته،",
-"at": 34.27,
+"at": 33.85,
 "secs": 2.093
 },
 {
 "kind": "line",
 "text": "the old man says: don't. Give her to me. I will feed her.",
 "sub": "قال له: لا تقتلها، أنا أكفيك مؤونتها.",
-"at": 36.363,
+"at": 35.943,
 "secs": 4.082
 },
 {
 "kind": "line",
 "text": "He is looking for the light. He will die before it comes.",
 "sub": "كان يبحث عن النور، ومات قبل أن يأتي.",
-"at": 40.445,
+"at": 40.025,
 "secs": 3.62
 },
 {
 "kind": "line",
 "text": "But it is close now.",
 "sub": "لكنه أصبح قريبًا.",
-"at": 44.765,
+"at": 44.345,
 "secs": 1.826
 }
 ],
 "windows": [
 [
-106.0,
+106.42,
 152.75
 ]
 ]
