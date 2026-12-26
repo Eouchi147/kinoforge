@@ -1,5 +1,7 @@
 [
+ {"film": "film-trailer-tall", "job": "film", "w": 1080, "h": 1920, "shards": 5, "at_once": 5, "shots": [2, 3, 4, 14], "also": [51929731890]},
  {"film": "days-5", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
+ {"film": "film-road", "job": "film", "w": 1920, "h": 1080, "shards": 3, "at_once": 3, "shots": [50], "also": [51934467065], "mac": true},
  {"film": "culture-housework", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 20},
  {"film": "real-again", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},
  {"film": "days-6", "job": "short", "w": 1080, "h": 1920, "shards": 20, "at_once": 20},

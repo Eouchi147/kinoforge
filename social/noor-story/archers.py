@@ -53,9 +53,9 @@ def _(e, u):
     V = cam(h, 0, 2.3, HZ + 30, 0, 560, 1500); heaven(e, V, .0, f.t, .4, stars=1., seed=4); land(e, V, h, sun=(0, .5, -.2), far=9000, haze=9000, tone=(.05, .22), grain=0); L = [(3.1 * math.sin(a), V.z + 8.2 + 2.5 * math.cos(a), i) for i, a in enumerate(np.linspace(.39, 6.673, 9)[:-1])]
     for X, Z, i in sorted(L, key=lambda q: -q[1]):
         if Z < V.z + 8.2 and i >= 0 and X == 0: continue
-        if Z > V.z + 8.2 - 1e-6: stand(e, V, h, saddle() if i % 2 else prop('cushion'), X, Z, .95 if i % 2 else .7, lit=1., sh=.3)
+        if Z > V.z + 8.2 - 1e-6: stand(e, V, h, foodbowl() if i % 2 else prop('cushion'), X, Z, .34 if i % 2 else .7, lit=1., sh=.3)
     x, y, k = V.xy(0, V.z + 8.2, ground(h, 0, V.z + 8.2)); fire(e, x, y, 150, f.t)
-    [stand(e, V, h, saddle() if i % 2 else prop('cushion'), X, Z, .95 if i % 2 else .7, lit=.85, sh=.3) for X, Z, i in L if Z < V.z + 8.2 - 1e-6 and i != 4]
+    [stand(e, V, h, foodbowl() if i % 2 else prop('cushion'), X, Z, .34 if i % 2 else .7, lit=.85, sh=.3) for X, Z, i in L if Z < V.z + 8.2 - 1e-6 and i != 4]
 @pic(push=(1, 1, 540, 800))
 def _(e, u): V = hill(e, z=22 + .4 * u, up=1.3, hz=1010, f_=1500, day=.95, sun=(-.7, .4, .1), clouds=.45); bows(e, V); steps_(e, [V.xy(X, Z, ground(h, X, Z))[:2] for X, Z in [(2.2 * math.sin(q * 3), V.z + 4 + 36 * q) for q in np.linspace(0, 1, 16)]], .8, dk=.25)
 finish()

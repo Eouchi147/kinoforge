@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
-      - run: bash social/noor-films/setup.sh numpy pillow opencv-python-headless OpenEXR numba bpy==5.2.2
+      - run: bash social/noor-films/setup.sh numpy scipy scikit-image pillow opencv-python-headless OpenEXR numba bpy==5.2.2
       - env: { NOOR_SHOTS: '${{ needs.plan.outputs.shots }}' }  # "shots": only these shots of the film, shared among the computers; the rest comes from "also"
         run: set -o pipefail; python3 social/noor-films/long/film.py shoot ${{ needs.plan.outputs.film }} ${{ matrix.s }} ${{ needs.plan.outputs.n }} ${{ needs.plan.outputs.w }} ${{ needs.plan.outputs.h }} out ${{ needs.plan.outputs.job == 'stills' && 'still' || '' }} | grep -v Saved; rm -rf out/tmp
       - uses: actions/upload-artifact@v4
