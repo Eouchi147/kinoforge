@@ -56,6 +56,8 @@ jobs:
           python3 $L/finish.py $F parts - plain.mp4 ${{ needs.plan.outputs.w }} ${{ needs.plan.outputs.h }}
           n=$(jq .frames $L/$F.film.json); for q in 0 1 2 3; do node $L/short/over.mjs $F plain.mp4 q$q.mp4 $((n * q / 4)) $((n * (q + 1) / 4)) & done; wait
           printf "file 'q0.mp4'\nfile 'q1.mp4'\nfile 'q2.mp4'\nfile 'q3.mp4'\n" > l.txt; ffmpeg -nostdin -y -v error -f concat -safe 0 -i l.txt -c copy -movflags +faststart drawn-long-$F.mp4
+          e=$(jq -r '[.shots[] | select(.scene) | .first + (.frames / 2 | floor)] | . as $a | [range(0; length; (length / 12 | ceil))] | map($a[.]) | map("eq(n,\(.))") | join("+")' $L/$F.film.json); ffmpeg -nostdin -y -v error -i plain.mp4 -vf "select='$e',tile=6x2" -frames:v 1 -q:v 3 clean-long-$F.jpg || true  # the middle of every shot without its words: covers are made from it
+          [ -s clean-long-$F.jpg ] && gh release upload noor-videos clean-long-$F.jpg --clobber -R ${{ github.repository }} || true
           for k in 1 2 3 4; do gh release upload noor-videos drawn-long-$F.mp4 --clobber -R ${{ github.repository }} && exit 0; sleep $((k * 10)); done; exit 1
       - if: needs.plan.outputs.job == 'film'
         run: |
