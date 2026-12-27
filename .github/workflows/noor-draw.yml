@@ -69,7 +69,7 @@ jobs:
       - run: bash social/noor-films/setup.sh numpy scipy pillow opencv-python-headless numba
       - name: Blender (the ink comic films its panels)
         if: matrix.x.e == 'comic'
-        run: pip install -q bpy==5.2.2 scikit-image
+        run: pip install -q bpy==5.2.2 scikit-image OpenEXR
       - name: Arabic letters must join (Pillow finds libfribidi on the machine, or not at all)
         run: |
           ok() { python3 -c "from PIL import features; assert features.check('raqm') and features.check('fribidi')" 2> /dev/null; }

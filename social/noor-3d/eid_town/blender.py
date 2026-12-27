@@ -9,7 +9,7 @@ def build(bpy, ctx):
     for i, (y, z) in enumerate(((4.5, 4.2), (14.0, 4.4), (24., 4.3))):
         T.put([wear.tube(wear.rope((-3.5, y, z), (3.5, y + 1.0, z + .1), .35, 24), .009, 'rope', 6)], 'line')
         for j in range(4): a = (j + .62) / 4.2; w = (.62, .46, .72, .52)[(i + j) % 4]; xx = -3.5 + 7 * a; zz = z + .1 * a - .35 * 4 * a * (1 - a) + .02; W.add(T.hanging(xx - w, y + a - .1, xx + w, y + a + .1, zz, (1.35, 1.7, 1.15, 1.5)[(i * 3 + j) % 4], 3, .05, 200 + i * 9 + j, 1.2, 34, 30), 'dye-' + ('saffron', 'cream', 'madder', 'indigo', 'sand', 'silkgreen')[(i * 2 + j) % 6], (2, 2))
-    for j, (x, y, f, w, m) in enumerate(((-3.9, -19.5, 200, 'goat', 'graze'), (-5.0, -21.0, 120, 'goat2', 'graze'), (-4.2, -23.2, 250, 'goat', 'stand'), (4.6, -27., 60, 'goat2', 'graze'), (.8, 41., 95, 'goat', 'stand'), (1.7, 42.2, 70, 'goat2', 'stand'))): st['C'].add(w, m, (), at=(x, y, 0), face=f, phase=7 * j, ground=st['G'], smooth=1)
+    for j, (x, y, f, w, m) in enumerate(((-3.9, -19.5, 200, 'goat', 'graze'), (-5.0, -21.0, 120, 'goat2', 'graze'), (-4.2, -23.2, 250, 'goat', 'stand'), (4.6, -27., 60, 'goat2', 'graze'), (.8, 41., 95, 'goat', 'stand'), (1.7, 42.2, 70, 'goat2', 'stand'), (2.6, 41.3, 140, 'goat', 'graze'), (.1, 43.4, 30, 'goat', 'graze'), (3.1, 43.6, 100, 'goat2', 'graze'))): st['C'].add(w, m, (), at=(x, y, 0), face=f, phase=7 * j, ground=st['G'], smooth=1)
     return st
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']; K = st['K']

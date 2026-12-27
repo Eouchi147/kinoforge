@@ -161,7 +161,7 @@ class still(dates):
     def wind(s, t, x=0.): return .5 + 1.25 * (super().wind(t, x) - .5)
 
 class arch(Window):
-    """the window of an old house from inside: the light falls on the sheet in its own shape, bars across it, a jasmine twig outside. The wall keeps still"""
+    """the window of an old house from inside: the light falls on the sheet in its own shape, upright bars in it (none across: they would make crosses), a jasmine twig outside. The wall keeps still"""
     STEP = 4100; seed = 12; LAY = ((.78, 2.4), (.8, 2.8), (.9, 2.))
     def build(s):
         r = s.r; s.tw = [dict(p=(x, y), a=a, L=L, sag=sg, ph=r.uniform(0, 6)) for x, y, a, L, sg in ((2250, 520, 2.75, 1500, -.75), (2300, 1250, 2.95, 1050, -.9), (2240, 80, 2.45, 1300, -.5))]
@@ -171,8 +171,7 @@ class arch(Window):
         s.flip = 0; K = .16; Q = lambda P: np.stack([np.asarray(P, float)[:, 0] - K * (np.asarray(P, float)[:, 1] - 2000), np.asarray(P, float)[:, 1]], 1); a, b, y0, y1 = 290., 1950., 1420., 3760.; m = (a + b) / 2; w = (b - a) / 2; H = 1130.
         th = np.linspace(0, 1, 40); L = np.stack([a + w * (1 - np.cos(th * np.pi / 2) ** 1.0) * 1.0, y0 - H * np.sin(th * np.pi / 2) ** .92], 1); Rr = np.stack([2 * m - L[::-1, 0], L[::-1, 1]], 1); hole = np.vstack([[(a, y1)], L, Rr, [(b, y1)]]); lo, hi = -40., s.STEP - 40.
         out = np.array([(-1500., lo), (3900., lo), (3900., hi), (-1500., hi)]); cv2.fillPoly(s.M[0], [s.q(Q(out)), s.q(Q(hole))], 255, cv2.LINE_AA, 4)
-        for x in (a + w * 2 / 3, a + w * 4 / 3): y = np.interp(x, np.r_[L[:, 0], Rr[:, 0]], np.r_[L[:, 1], Rr[:, 1]]); s.fill(Q([(x - 19, y - 20), (x + 19, y - 20), (x + 19, y1 + 20), (x - 19, y1 + 20)]), 1)
-        for y in (y0, y0 + 780, y0 + 1560): s.fill(Q([(a - 10, y - 19), (b + 10, y - 19), (b + 10, y + 19), (a - 10, y + 19)]), 1)
+        for x in (a + w * .4, a + w * .8, a + w * 1.2, a + w * 1.6): y = np.interp(x, np.r_[L[:, 0], Rr[:, 0]], np.r_[L[:, 1], Rr[:, 1]]); s.fill(Q([(x - 19, y - 20), (x + 19, y - 20), (x + 19, y1 + 20), (x - 19, y1 + 20)]), 1)
         for v in s.tw:
             g = s.wind(t, v['ph'] * .2); p = bend(Q([v['p']])[0], v['a'] + .09 * (g - .5), 1, v['L'], v['sag'] - .22 * (g - .4), 40); s.fill(rib(p, np.linspace(17, 6, 40)), 2); d = np.gradient(p, axis=0)
             for j in range(4, 40, 4):

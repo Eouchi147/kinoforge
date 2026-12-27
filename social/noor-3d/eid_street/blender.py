@@ -4,6 +4,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import numpy as np
 A = stage.load('street', 'alive_street/blender.py'); SHOTS = stage.shots('eid', 'street'); SETTINGS = {**A.SETTINGS, 'samples': 40, 'max_bounces': 6}; S_, bend, HALF = stage.soft, A.bend, A.HALF
 SUN = dict(sun=(.16, .95), high=1.25, warm=(1., .87, .68), power=7.0, sky=(.30, .52, .84), low=(1., .88, .70), mid=(.74, .82, .90), gain=1.9, glow=1.2)
+DAWN = dict(sun=(.30, .95), high=.10, warm=(.62, .70, 1.), power=.35, sky=(.075, .13, .34), low=(1.05, .56, .36), mid=(.36, .32, .46), gain=1.55, glow=.35)
 def balloons(K, T, wear, at, n, seed, cols, h=2.0, k=1.):
     """a bunch of balloons on strings tied to one place; returns the empties, that lean in the wind"""
     g = np.random.default_rng(seed); out = []; q = np.linspace(-math.pi / 2, math.pi / 2, 26); me = {}
@@ -39,14 +40,22 @@ def build(bpy, ctx):
     one('pram', 'kameez', 'idle_look_around_01', -.75, 8.35, 1.0, 20, (1.1, 1.06, .92), 172., False); one('pram', 'scarf', 'idle_look_around_01', .72, 8.15, .97, 70, (.70, .90, 1.02), 192., False); st['pram'] = pram(K, T, wear, (.0, 7.55, 0), .30); st['pb'] = balloons(K, T, wear, (.22, 7.10, .98), 3, 40, ('#e8a92e', '#d8432f', '#f2efe6'), 1.05, .8)
     one('happy', 'kameez', 'walk_stroll_01', -.62, 5.4, 1.0, 4, (1.15, 1.12, 1.0)); one('happy', 'boy', 'walk_stroll_01', .02, 5.15, .72, 12, (1.0, 1.0, .62)); one('happy', 'girl', 'walk_stroll_01', .52, 5.5, .80, 18, (1.2, .74, .82)); one('happy', 'scarf', 'walk_stroll_01', 1.12, 5.6, .97, 8, (.66, .88, .98))
     st['D'] = [mk.Doves(26, (-3.2, 7.5, .6), (4.5, 15., 9.5), 1.9, 1.7, 1.0, 5), mk.Doves(12, (3, 40, 11.), (-4, 14, 13.5), 7., 2.4, 1.2, 8)]
-    T.haze(col=(1., .90, .74), far=210., most=.62, power=1.25); T.finish(); st['now'] = None; return st
+    # before the sun: the lanterns are still lit, a small bag stands on the step of two doors, and those who brought them walk on
+    one('dawn', 'shirt', 'walk_neutral', .55, 18.6, 1.0, 6, (.86, .84, .80)); one('dawn', 'scarf', 'walk_neutral', -.25, 19.3, .97, 15, (.72, .92, 1.0)); one('dawn', 'boy', 'walk_neutral', .12, 17.9, .74, 21, (1.0, .95, .70))
+    gf = stage.load('gf', 'eid_gift/blender.py'); at = lambda sd, y, a, b: (bend(y) + sd * (HALF - a), y + b, .145)
+    T.put(gf.bag(T, wear, *at(-1, 16.4, .42, -.34), .80, 'hessian', 3, 'madder') + gf.bag(T, wear, *at(-1, 16.4, .30, .10), .76, 'dye-linen', 8, 'indigo') + gf.bag(T, wear, *at(1, 15.8, .42, .30), .80, 'dye-cream', 5, 'silkgreen'), 'gifts')
+    T.haze(col=(1., .90, .74), far=210., most=.62, power=1.25); T.finish(); st['now'] = None; st['air'] = bpy.data.node_groups['air'].nodes; st['old'] = dict(sun=sun, w=w); st['cv'] = cv; st['lamps'] = [o for o in bpy.data.objects if o.type == 'LIGHT' and o.data.type != 'SUN']; st['m'] = [(m, .0, 2.2) for m in M['lit']] + [(m, .30, 2.6) for m in M['glass']]; return st
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']; s, c = st['s'], st['cam']; aim = lambda a, b, to, to2=None, lens=35, fs=0, sharp=None, k=u: stage.aim(s.K, c, k, a, b, to, to2, lens, fs, sharp)
     if st['now'] != n:
-        st['now'] = n; near = {'gran': 10.5, 'pram': 10.8, 'happy': 9.0}.get(n, -99.)
+        dawn = n == 'dawn'; st['now'] = n; st['cv'].heaven(old=st['old'], **(DAWN if dawn else SUN)); st['air']['col'].inputs[0].default_value = (.42, .40, .52, 1) if dawn else (1., .90, .74, 1); st['air']['col'].inputs[1].default_value = .55 if dawn else 1.25
+        for o in st['lamps']: o.hide_render = not dawn
+        for m, day, night in st['m']: m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = night if dawn else day
+        near = {'dawn': 1e9, 'gran': 10.5, 'pram': 10.8, 'happy': 9.0}.get(n, -99.)
         for a in st['crowd']: a['o'].hide_render = bool(a['at'][1] < near)
         for k, L in st['G'].items(): [setattr(a['o'], 'hide_render', k != n) for a in L]
-        [setattr(o, 'hide_render', n != 'pram') for o in st['pram'].children_recursive] + [setattr(o, 'hide_render', n != 'pram') for e, _ in st['pb'] for o in e.children]; bpy.context.scene.view_settings.exposure = {'above': .35, 'noise': .45}.get(n, .60)
+        [setattr(o, 'hide_render', n != 'pram') for o in st['pram'].children_recursive] + [setattr(o, 'hide_render', n != 'pram') for e, _ in st['pb'] for o in e.children]; bpy.context.scene.view_settings.exposure = {'above': .35, 'noise': .45, 'dawn': .95}.get(n, .60)
+    if n == 'dawn': aim((-1.50, 12.55, .62), (-1.72, 13.25, .60), (-1.55, 17.2, .74), (-1.60, 17.6, .80), 32, 2.8, (-2.95, 16.06, .30), S_(u))
     if n == 'all': aim((-1.5, -1.0, .95), (-1.1, .6, 1.35), (bend(20) * .8, 20, 2.6), (bend(20) * .8, 20, 2.9), 27, 2.8, 5.2)
     if n == 'gran': aim((.55, 3.1, 1.25), (.30, 3.9, 1.22), (.02, 7.6, 1.02), (.02, 9., 1.05), 42, 2.0, (0, 6.4 + 1.1 * u, 1.0))
     if n == 'pram': aim((-1.15, 4.3, 1.28), (-.55, 4.6, 1.18), (.02, 7.6, .86), (.04, 7.6, .84), 40, 2.0, (0, 7.2, .9))

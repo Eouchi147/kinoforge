@@ -9,6 +9,6 @@ FILMS = {
  'kalima-sidq': dict(word='الصدق', shade='c:stake', gold={(2, 0): 'الصدق'}, marks={'وَالصِّدِّيقُ': 'والصِّدّيق', 'صِدِّيقًا': 'صِدّيقًا', 'الصَّدِيقُ': 'الصَّديق'}, draw={(0, 0): 'c_phone', (1, 1): 'c_spear', (2, 1): 'c_beam', (3, 1): 'c_rings'}),
  'kalima-sura': dict(word='سورة', shade='c:arch', gold={(3, 0): 'سورة'}, draw={(0, 3): 'c_arrows', (3, 2): 'c_wall', (3, 4): 'c_levels', (5, 2): 'c_shutdoor'}),
  'kalima-tawakkul': dict(word='التوكل', shade='c:home', draw={(0, 3): 'c_table', (1, 1): 'c_lean', (4, 1): 'c_nest', (5, 0): 'c_hoe'}),
- 'kalima-waswas': dict(word='أعوذ بالله', shade='c:reeds', draw={(1, 0): 'c_khalkhal', (1, 1): 'c_gazelle', (5, 1): 'c_lamp', (6, 1): 'c_path'}, verse=(5, ['مِن شَرِّ ٱلْوَسْوَاسِ', 'ٱلْخَنَّاسِ'], '114004', .4, 6.4, 'From the evil of|the retreating whisperer.', "Qur'an 114:4")),
+ 'kalima-waswas': dict(word='أعوذ بالله', shade='c:reeds', draw={(1, 0): 'c_khalkhal', (1, 1): 'c_gazelle', (5, 1): 'c_tide', (6, 1): 'c_path'}, verse=(5, ['مِن شَرِّ ٱلْوَسْوَاسِ', 'ٱلْخَنَّاسِ'], '114004', .4, 6.4, 'From the evil of|the retreating whisperer.', "Qur'an 114:4")),
  'kalima-zakat': dict(word='الزكاة', shade='c:wheat', gold={(0, 2): 'زكا', (1, 1): 'الزكاة'}, draw={(0, 1): 'c_calc', (1, 0): 'c_grow', (4, 2): 'c_foal', (5, 1): 'c_datemount'}),
 }

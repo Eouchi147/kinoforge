@@ -37,7 +37,7 @@ verse 50 : court:verse
 60 61 : things:stones | things:ribs
 62 63 : things:alone
 64 : palms:well
-65 : home:dark
+65 : palms:night
 chapter: Read it to me | اقرأ عليّ
 67 : mosque:evening
 68 69 : mosque:sparrows
@@ -47,8 +47,8 @@ chapter: Read it to me | اقرأ عليّ
 76 : mosque:stars
 77 78 : things:row
 79 80 81 : card:twice
-82 : home:door
-83 84 : home:curtain
+82 : palms:ear
+83 84 : palms:cried
 85 86 : palms:silent | palms:empty
 87 : mosque:morning
 88 : mosque:columns
@@ -102,8 +102,8 @@ chapter: Looking for it | البحث عنها
 169 171 : street:lanterns
 172 : now:message
 173 174 175 : card:ten
-176 177 178 : home:wake | home:bowls
-179 : home:hearth
+176 177 178 : palms:wake | palms:family
+179 : palms:asked
 180 : home:ask
 181 182 : now:list | now:wishes
 183 184 : homes:stars

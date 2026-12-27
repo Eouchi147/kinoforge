@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- 27 Dec, 13:36 UTC, Noor: the last two long films reviewed picture by picture. Eid film: a missing dawn built, black patch under window posts gone, five goats. The Night of Decree: the home by night became the village by night (nothing may stand for the Prophet's family), six lamps where one goes out, boards of the school on planks, the teacher from behind; lengths in cave.drawn.json and decree.drawn.json now equal to what is drawn. Kalima: dua, mawadda, waswas with better drawings, ikhlas and sura with upright bars only; sent again with the 15 ink comics (the farm now has OpenEXR). Cost 0.
 - The Wells of Badr looked through again: several fires instead of one, no low sun under the verse, five shields instead of two, dust instead of the two hawks, several palms in the night of the prayer. The Name Al-Hakim sent once more (stars instead of one moon)
 - 11 Names drawn once more with simpler pictures (no bed, sandals, lone lamp or single star beside words about God or the Prophet)
 - The Cave on the free machines with the newest pictures, from the beginning of the film (the Mac comes from the end); the old run stopped

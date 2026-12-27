@@ -173,8 +173,7 @@ class pane(Win):
         H = (s.PH + 2600 + 2 * s.SO) // s.SC; s.m = np.zeros((H, s.w), np.uint8); s.m[:] = 235; s.y0 = 0; sk = lambda P, y: np.stack([np.asarray(P, float)[:, 0] + .10 * np.asarray(P, float)[:, 1], y + np.asarray(P, float)[:, 1] - .07 * np.asarray(P, float)[:, 0]], 1); X0, X1, HH = -120, 2020, 3500
         for k in range(-1, s.PH // s.STEP + 2):
             y = k * s.STEP + 330; w = X1 - X0; c = (X0 + X1) / 2; u = np.linspace(0, 1, 30); arch = np.stack([c + w / 2 * np.cos(np.pi * u), 900 - 900 * np.sin(np.pi * u) ** .82 * (1 - .10 * np.cos(2 * np.pi * u) - .10)], 1); s.poly(sk(np.vstack([[(X1, HH)], arch, [(X0, HH)]]), y), 0)
-            for i in (1, 2): x = X0 + w * i / 3; s.ribbon(sk([(x, -60), (x, HH)], y), np.full(2, 58), 235)
-            for h in (900, 1550, 2200, 2850): s.ribbon(sk([(X0 - 40, h), (X1 + 40, h)], y), np.full(2, 58 if h > 900 else 74), 235)
+            for i in range(1, 6): x = X0 + w * i / 6; s.ribbon(sk([(x, -60), (x, HH)], y), np.full(2, 50), 235)  # upright bars only: with bars across them they would make crosses
             for q in (X0 + w / 6, c, X1 - w / 6): s.dot(sk([(q, 480 + (0 if q == c else 130))], y)[0], 0.1, 0)
         s.bars = [cv2.GaussianBlur(s.m, (0, 0), b).astype(np.float32) / 255 for b in (3.2, 15.)]; s.LIGHT = np.full((8, 8), 1.09, np.float32)
     def draw(s, t, a, b): pass

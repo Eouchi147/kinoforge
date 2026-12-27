@@ -49,7 +49,7 @@ class Flat:
             if on: s.wall(x + a * (w / 2 + .07), y - d, x + a * (w / 2 + .07), y + .1, h, m); K.box('skirt', (.02, d, .10), s.white, .003, loc=(x + a * (w / 2 - .01), y - d / 2, .05))
         K.box('skirt', (w, .02, .10), s.white, .003, loc=(x, y - .01, .05))
         if win:
-            a, b, c, e = win; [K.box('fr', (.05, .07, e - c), s.white, .004, loc=(x + q, y + .07, (c + e) / 2)) for q in ((a, a + (b - a) * .5, b) if b - a > .8 else (a, b))]; [K.box('fr', (b - a + .05, .07, .05), s.white, .004, loc=(x + (a + b) / 2, y + .07, q)) for q in (c, e)]
+            a, b, c, e = win; [K.box('fr', (.05, .07, e - c), s.white, .004, loc=(x + q, y + .07, (c + e) / 2)) for q in ((a, a + (b - a) * .5, b) if b - a > .8 else (a, b))]; [K.box('fr', (b - a + .05, .076, .05), s.white, .004, loc=(x + (a + b) / 2, y + .07, q)) for q in (c, e)]
             if sill: K.box('sill', (b - a + .24, .22, .035), s.white, .006, loc=(x + (a + b) / 2, y - .04, c - .012))
             if curtain:
                 K.lathe('rod', [(.011, -(b - a) / 2 - .35), (.011, (b - a) / 2 + .35)], s.brass, 12, loc=(x + (a + b) / 2, y - .10, e + .16), rot=(0, math.pi / 2, 0))

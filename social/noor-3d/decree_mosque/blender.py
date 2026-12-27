@@ -19,7 +19,7 @@ def build(bpy, ctx):
     P = []
     for i, (x, y) in enumerate(LAMPS): xx, yy = x + .36, y - .30; z = G(xx, yy); P += T.moved([wear.sack((0, 0, .066), (.405, .33, .128), 'mudbrick', 40 + i, sag=0, n=7, m=12, e=.22)], (xx, yy, z - .01), 10 * i); lamp(xx, yy, z + .115, 15., 1.4, 3.6 + .7 * i)
     rx, ry = ROW; rz = G(rx, ry); st['row'] = (rx, ry, rz + .315); P += [T.box((rx, ry, rz + .295), (1.5, .26, .04), 'palmwood')] + [q for a in (-.58, .58) for q in [wear.sack((rx + a, ry, rz + .066 + c * .132), (.405, .33, .128), 'mudbrick', 60 + c, sag=0, n=7, m=12, e=.22) for c in (0, 1)]]; T.put(P[:len(LAMPS)], 'bricks_'); T.put(P[len(LAMPS):], 'stands')
-    for i, a in enumerate((-.46, -.10, .24, .56)): lamp(rx + a, ry + .02 * (i % 2), rz + .315, 9., 1.15, 4.4 + .25 * i)
+    for i, a in enumerate((-.46, -.10, .24, .56, -.285, .07, .405)): lamp(rx + a, ry + (.02 * (i % 2) if i < 4 else .055), rz + .315, 9., 1.15, 4.4 + .25 * i)
     f, o = T.smoke(None, (rx - .10 + .0715 * 1.15 * math.cos(4.65), ry + .02 + .0715 * 1.15 * math.sin(4.65), rz + .315 + .055), .55, .011, .42, (.60, .62, .70), 3); st['wisp'] = (f, o)
     # the walls are full of clay inside: no light comes between the bricks
     T.put([T.box(((a + c) / 2, (b + d) / 2, G(30, 20) + .95), (abs(c - a) + .16, abs(d - b) + .16, 1.98), 'mudbrick') for a, b, c, d in ((X0, Y1, X1, Y1), (X1, Y1 - 11., X1, Y1), (X1, Y0, X1, Y1 - 12.4), (X0, Y0, X0, Y0 + 8.2), (X0, Y0 + 9.8, X0, Y1), (X1 - 10.2, Y0, X1, Y0), (X0, Y0, X1 - 12., Y0))], 'core')
@@ -75,7 +75,7 @@ def frame(bpy, ctx, st, i, t):
     if n == 'sky': st['cl'][1].default_value[0] = 7 * 3.7 + .035 * tt + .2; bpy.context.scene.view_settings.exposure = .25 + .5 * S_(tt / 3.)
     if n == 'out':  # in the first breath of the shouting one flame bends, and is gone
         l = L[6]; k = 1 - S_((tt - 1.05) / .34); l.f.hide_render = k < .02; l.l.data.energy *= k; l.f.scale = (1, 1, max(.02, k)); l.f.rotation_euler.y = 1.1 * S_((tt - .8) / .4); st['wisp'][0](tt + 1.2, loc); o = st['wisp'][1]; o.scale = (1, 1, max(.02, S_((tt - 1.2) / 1.1))); o.hide_render = tt < 1.2
-        for j in (5, 7, 8): L[j].f.rotation_euler.y = .32 * math.exp(-((tt - 1.) / .35) ** 2) + .05 * math.sin(tt * 6 + j)
+        for j in (5, 7, 8, 9, 10, 11): L[j].f.rotation_euler.y = .32 * math.exp(-((tt - 1.) / .35) ** 2) + .05 * math.sin(tt * 6 + j)
     if n in ('rain', 'mud'):
         st['pw'].default_value = t * .7; st['rings'](tt + 3, 1. if n == 'rain' else .45); top = zt + .2
         for o, a, b, p, f0 in st['drips']: s = (tt / p / (1 if n == 'rain' else 2.2) + f0) % 1 * p * (1 if n == 'rain' else 2.2); z = top - 4.905 * s * s; o.location = (a, b, z if z > G(a, b) else -9); v = 9.81 * s; o.scale = (.0030, .0030, .005 + v * .009)

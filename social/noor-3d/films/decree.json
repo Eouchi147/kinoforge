@@ -230,7 +230,7 @@
 "frames": 44
 },
 {
-"shot": "home:dark",
+"shot": "palms:night",
 "first": 4786,
 "frames": 52
 },
@@ -276,12 +276,12 @@
 "frames": 185
 },
 {
-"shot": "home:door",
+"shot": "palms:ear",
 "first": 5823,
 "frames": 69
 },
 {
-"shot": "home:curtain",
+"shot": "palms:cried",
 "first": 5892,
 "frames": 76
 },
@@ -599,17 +599,17 @@
 "frames": 150
 },
 {
-"shot": "home:wake",
+"shot": "palms:wake",
 "first": 12072,
 "frames": 76
 },
 {
-"shot": "home:bowls",
+"shot": "palms:family",
 "first": 12148,
 "frames": 81
 },
 {
-"shot": "home:hearth",
+"shot": "palms:asked",
 "first": 12229,
 "frames": 76
 },
