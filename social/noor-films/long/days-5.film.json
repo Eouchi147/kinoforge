@@ -116,9 +116,9 @@
 },
 {
 "line": "He did not say: run",
-"set": "steps",
-"scene": "b_caravan",
-"shot": 9,
+"set": "road",
+"scene": "r_land",
+"shot": 7,
 "at": 31.1,
 "pos": 330,
 "first": 741,

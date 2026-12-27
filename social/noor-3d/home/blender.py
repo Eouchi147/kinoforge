@@ -22,7 +22,9 @@ SHOTS = [
  V('table', ((-.36, -.46, 1.10), (.0, .02, .76)), ((-.14, -.44, 1.08), (.0, .02, .77)), (42, 46), 5.),           # 12 taken down, on the table by the bed
  V('cot', ((.62, -1.25, 1.42), (.0, .08, .62)), ((.30, -1.10, 1.36), (.0, .08, .62)), (36, 40), bare=1),         # 13 the cot without it
  V('many', ((.02, -.42, 1.33), (.0, .0, 1.40)), ((-.10, -.98, 1.36), (.0, .0, 1.38)), (48, 40), 3.2),            # 14 one of them, then all the others
- V('sink', ((.72, -.72, 1.42), (.34, .14, .98)), ((.50, -.70, 1.40), (.20, .14, .98)), (44, 46))]                # 15 and what is still beside the sink
+ V('sink', ((.72, -.72, 1.42), (.34, .14, .98)), ((.50, -.70, 1.40), (.20, .14, .98)), (44, 46)),               # 15 and what is still beside the sink
+ V('needle', ((.17, -.19, .13), (.045, .035, .022)), ((.11, -.21, .16), (.035, .025, .022)), (60, 62), 4.),       # 16 the needle and its thread, from the other side, closer
+ V('rack', ((.44, -.80, 1.30), (.0, .08, 1.0)), ((.16, -.86, 1.34), (.0, .08, 1.0)), (40, 38))]                    # 17 the clean plates from the other side
 STEP = {8: 1}
 DURATION = EACH * len(SHOTS)
 def build(bpy, ctx):
