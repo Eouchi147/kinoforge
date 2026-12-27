@@ -64,8 +64,8 @@ def build():
     u = np.linspace(0, 1, 60)[:, None]; bz = lambda *K: sum(math.comb(len(K) - 1, i) * u ** i * (1 - u) ** (len(K) - 1 - i) * np.array(k, float) for i, k in enumerate(K)); Rl = bz((540, 1130), (420, 1000), (120, 1010), (170, 760), (240, 640)); sp = np.array([(815 + (165 - 150 * a) * math.cos(1.9 + 9.6 * a), 790 + (165 - 150 * a) * math.sin(1.9 + 9.6 * a)) for a in np.linspace(0, .86, 80)]); Rr = np.vstack([bz((540, 1240), (640, 1150), (700, 1100), tuple(sp[0])), sp])
     def road(P, w, c, k, **q_): X = P.min(0) - 60; m = np.zeros(tuple(np.int32(np.ptp(P, 0) + 120)[::-1]), np.uint8); cv2.polylines(m, [np.int32((P - X) * 16)], False, 255, w, cv2.LINE_AA, 4); m = m.astype(np.float32) / 255; return add(k, masked(m, hx(c), 6), *(X + np.array(m.shape[::-1]) / 2), **q_)
     road(Rl, 62, '#9A8A6A', 6, d=-.05, lift=.8); road(Rr, 54, '#A89876', 6, d=-.05, lift=.8); crack = piece([(0, 30), (60, 0), (130, 26), (210, 4), (260, 40), (200, 66), (120, 52), (50, 74)], hx('#3A2B24'), 5, 2.); add(6, crack, 225, 640, -24, 1.05, d=-.04, lift=.4)
-    add(6, piece([(0, 0), (150, 0), (190, 1210), (-40, 1210)], hx('#F2DDA2'), 10, 1.6), 540, 955, 0, d=.0, t=g['straight'] - .35, how='down', lift=2.4); ft = [foot(True), foot(False)]
-    for i in range(16): v = i / 15; add(6, ft[i % 2], 540 + (30 if i % 2 else -30) * (1 - .28 * v), 1480 - 1010 * v, 0, .92 - .3 * v, d=.0, t=pb + .13 * i, how='', lift=0)
+    add(6, piece([(0, 0), (150, 0), (190, 1210), (-40, 1210)], hx('#F2DDA2'), 10, 1.6), 540, 955, 0, d=.0, t=g['straight'] - .35, how='down', lift=2.4)
+    for i in range(14): v = i / 13; add(6, bloom(20 + i % 3 * 4, ('#E9A23B', '#D9694A', '#FBF4E2', '#8E6BA8')[i % 4]), 540 + (112 if i % 2 else -112) * (1 - .22 * v), 1470 - 1000 * v, i * 40, 1., d=.02, t=pb + .15 * i, how='', lift=1.4, move=lambda q, t0=pb + .15 * i: (0, 0, 0, max(.02, spring((q - t0) / .9))))
     slip(add(6, strip('Guide us', 170), 330, 230, -4, d=.10, t=g['guide'], lift=2.4), pb, -1300); slip(add(6, strip('along the straight path.', 104, ROSE2, WHITE), 540, 420, 2, d=.12, t=g['straight'] - .35, lift=2.6), pb + .05, 1300); add(6, strip('The path of the people', 104), 480, 215, -3, d=.10, t=pb + .15, lift=2.2); add(6, strip('You blessed.', 140, SAF, INK), 620, 380, 2, d=.12, t=g['blessed'], lift=2.6); add(6, strip('anger', 92, INK, WHITE), 190, 860, -5, d=.09, t=an, lift=2.2); add(6, strip('lost', 104, INK, WHITE), 850, 1010, 5, d=.09, t=lo, lift=2.2)
     # 8. the prayer is shared: the seven lines part in the middle of the fifth
     add(7, torn(980, 1490, PLUM, 1.4, 12), 540, 870, 2, d=-.10); sp_, h1 = g['between'] - .1, g['half1'] - .35; tx = ('In the name of God', 'All praise is for God', 'The Most Kind, the Most Merciful', 'Master of the last day', 'You alone we worship', 'You alone we ask for help', 'Guide us along the straight path', 'The path of the people You blessed')
@@ -82,6 +82,5 @@ def build():
     A.end(PLUM, SAF, ROSE2); return A.L
 def bubble_text(lines, sz): c = say_bubble(520, 340, WHITE, -1); [glue(c, np.dstack([np.zeros((*m.shape, 3), np.float32) + np.array(ROSE2 if i == 0 else INK, np.float32), m]).astype(np.float32), c.shape[1] / 2, 196 + (i - .5) * sz * 1.15) for i, m in enumerate(ink_text(s, FT(sz)) for s in lines)]; return c
 from fast import bottle, thermo
-from white import foot
 from five import wave
 if __name__ == '__main__': F.L = build(); F.main()

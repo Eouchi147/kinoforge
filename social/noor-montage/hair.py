@@ -92,7 +92,7 @@ def build():
     for i, s in enumerate(('Tell the believing men to reduce [some] of', 'their vision and guard their private parts.', 'That is purer for them.')): add(3, V_ink(s, 43), 540, 1110 + 62 * i, -.6, t=Q0 + .6, how='', lift=0, z=910 + i)
     add(3, V_ink("From Qur'an 24:30", 38, SAGE), 540, 1320, -.6, t=Q0 + .6, how='', lift=0, z=915)
     # 5. the young man's gaze, an arrow, turned the other way
-    add(4, sky(1000, 1000, hx('#F0C67A'), hx('#F8E9C4'), '#000000'), 540, 600, 1, d=-.10); add(4, disc(110, hx('#F7D27A')), 830, 330, d=-.08); add(4, torn(1080, 800, SAND, 1.2, 10), 540, 1250, -1, d=-.05); add(4, hill(520, 210, DUNE, 3), 230, 850, 0, d=-.05); add(4, hill(470, 170, hx('#BE9459'), 8), 860, 865, 0, d=-.05)
+    add(4, sky(1000, 1000, hx('#F0C67A'), hx('#F8E9C4'), '#000000'), 540, 600, 1, d=-.10); add(4, torn(1080, 800, SAND, 1.2, 10), 540, 1250, -1, d=-.05); add(4, hill(520, 210, DUNE, 3), 230, 850, 0, d=-.05); add(4, hill(470, 170, hx('#BE9459'), 8), 860, 865, 0, d=-.05)
     [add(4, tent(hx(c)), x, y, 0, z, d=-.03, lift=1.2) for x, y, z, c in ((120, 900, .7, '#EFE6CF'), (300, 930, .9, '#F6EFDC'), (520, 915, .75, '#E7D9B8'), (960, 925, .85, '#F6EFDC'))]; tn = g['turned']
     turn = lambda q: (0, 0, (14 * math.sin(q * 2.1) * 0 + 1.6 * math.sin(q * 5)) * (q < tn) + 180 * float(np.clip(spring((q - tn) / 1.2), 0, 1.2)), 1)
     add(4, arrow(), 520, 1160, -4, 1., d=.06, t=g['stare'] - 1.4, how='left', lift=3, move=turn); away(add(4, strip('his eyes', 96, WHITE, INK), 440, 1168, -4, d=.09, t=g['stare'] - .9, lift=1.2), tn - .1, -1); add(4, strip('her', 150, TEAL, WHITE), 930, 1130, 4, d=.08, t=g['stare'] - .4, lift=2.4)

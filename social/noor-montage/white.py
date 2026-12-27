@@ -1,5 +1,5 @@
 """You Asked: why do millions wear two white sheets? One long table: the king and the driver, the airport, the circle, the two hills, the spring, the clean sheet.
-white.py out.mp4 [from] [to] | white.py still out.jpg sec...   Times: time-white.json (white_time.py). Every object is cut from paper here; Hagar and her baby are never drawn, only her footprints."""
+white.py out.mp4 [from] [to] | white.py still out.jpg sec...   Times: time-white.json (white_time.py). Every object is cut from paper here; Hagar and her baby are never drawn, and nothing stands for them: a dashed line on the sand shows the way between the two hills."""
 import json, math, numpy as np, cv2
 import film as F
 from film import *
@@ -61,6 +61,9 @@ def house():  # the Kaaba from above: a black square, its gold band at the edge
 def foot(left):  # one footprint in sand, darker than the sand around it
     h, w = 118, 60; t = np.linspace(0, 2 * np.pi, 60); sg = -1 if left else 1; a = np.maximum.reduce([poly(np.column_stack([w / 2 + 40 + cx * sg + rx * np.cos(t), 40 + cy + ry * np.sin(t)]), w + 80, h + 80) for cx, cy, rx, ry in ((0, 90, 15, 19), (5, 62, 12, 26), (0, 36, 20, 19), (-15, 9, 7.5, 9), (-3, 4, 5.5, 7), (6, 6, 5, 6.5), (14, 11, 4.6, 6), (20, 18, 4, 5))])
     return np.dstack([np.full((*a.shape, 3), 1, np.float32) * np.array(hx('#8A5E30'), np.float32), a * .92]).astype(np.float32)
+def dash():  # one stroke of a route, as on a map
+    a = poly(np.array([(40., 40.), (58., 42.), (57., 112.), (41., 110.)]), 98, 152)
+    return np.dstack([np.full((*a.shape, 3), 1, np.float32) * np.array(hx('#8A5E30'), np.float32), a * .8]).astype(np.float32)
 def hill(w, h, col, seed):
     r = np.random.default_rng(seed); x = np.linspace(0, 1, 50); y = np.sin(np.pi * x) ** .8 + .07 * np.sin(x * 14 + r.uniform(0, 6)) + .04 * np.sin(x * 31 + r.uniform(0, 6)); y = (y - y.min()) / np.ptp(y); return piece([(a * w, (1 - b) * h) for a, b in zip(x, y)] + [(w, h + 20), (0, h + 20)], col, 7, .8)
 def crowd(n, w, h, seed):  # white dots, close together, walking as one
@@ -98,7 +101,7 @@ def build():
     add(3, house(), *C, -7, d=.03, t=-9, lift=2.6)
     away(add(3, strip('One colour', 128, CLAY, WHITE), 540, 215, -3, d=.12, t=g['colour'], lift=2.2), g['nobody'] - .1, -1); away(add(3, strip('Who is rich?', 128, GOLD, INK), 540, 215, 2, d=.12, t=g['nobody'], lift=2.2), g['wear'] - .1, 1); add(3, strip('On our last day too', 112), 540, 215, -2, d=.12, t=g['last'], lift=2.2)
     # 5. between two hills
-    add(4, torn(1000, 1480, hx('#F0C27C'), 1.4, 12), 540, 860, -2, d=-.10); add(4, disc(100, WHITE), 860, 440, d=-.07); add(4, torn(1100, 560, SAND, 1.2, 10), 540, 1290, 1, d=-.04)
+    add(4, torn(1000, 1480, hx('#F0C27C'), 1.4, 12), 540, 860, -2, d=-.10); add(4, torn(1100, 560, SAND, 1.2, 10), 540, 1290, 1, d=-.04)
     add(4, hill(430, 400, hx('#8A6A3E'), 3), 175, 1000, 0, d=.0, t=g['walk'] - .25, how='down', lift=1.8); add(4, hill(400, 350, hx('#A37C48'), 8), 915, 1020, 0, d=.0, t=g['walk'] - .05, how='down', lift=1.8)
     s7, dt = g['seven'], max(.2, (g['whose'] - .5 - g['seven']) / 7)
     def shuttle(q): u = max(0., (q - g['walk']) / 1.0) if q < s7 else (s7 - g['walk']) / 1. + (q - s7) / dt; return 430 * math.cos(math.pi * min(u, 40) + math.pi) * .5, -26 * abs(math.sin(math.pi * u * 2.5)), 3 * math.sin(q * 9), 1
@@ -106,16 +109,16 @@ def build():
     add(4, strip('Two small hills', 120), 480, 230, -3, d=.10, t=g['hills'] - .2, until=s7 - .02, lift=2)
     for i in range(7): add(4, strip(f'{i + 1}', 300, CLAY, WHITE, (56, 30), .8), 430, 660, (-1) ** i * 4, d=.12, t=s7 + i * dt, until=s7 + (i + 1) * dt + .03 if i < 6 else 1e9, lift=2.4)
     add(4, strip('times', 104), 650, 830, -4, d=.14, t=s7 + .15, lift=2); add(4, strip('Kings too', 120, GOLD, INK), 420, 230, -3, d=.10, t=g['kings'], until=g['whose'] - .05, lift=2); add(4, strip('Whose footsteps?', 124, GOLD, INK), 540, 230, 2, d=.10, t=g['whose'], lift=2.2)
-    FT_ = [foot(True), foot(False)]
-    for i in range(6): add(4, FT_[i % 2], 250 + i * 116, 1330 + (-34 if i % 2 else 34), 90, 1.35, t=g['whose'] + .1 + .12 * i, lift=0, how='', z=700 + i)
+    DA_ = dash()
+    for i in range(6): add(4, DA_, 250 + i * 116, 1330 + 50 * math.sin(math.pi * i / 5), 90 + 26 * math.cos(math.pi * i / 5), 1.1, t=g['whose'] + .1 + .12 * i, lift=0, how='', z=700 + i)
     # 6. hers: the empty valley, the run, the water, and those who follow
-    add(5, torn(1040, 1520, hx('#F3DDB0'), 1.4, 12), 540, 860, 1.5, d=-.10); add(5, disc(140, GOLD), 540, 640, d=-.08); add(5, torn(1120, 820, SAND, 1.2, 10), 540, 1260, -1, d=-.04)
+    add(5, torn(1040, 1520, hx('#F3DDB0'), 1.4, 12), 540, 860, 1.5, d=-.10); add(5, torn(1120, 820, SAND, 1.2, 10), 540, 1260, -1, d=-.04)
     add(5, hill(440, 330, DUNE, 3), 170, 860, 0, d=-.02, lift=1.6); add(5, hill(410, 290, hx('#BE9459'), 8), 920, 880, 0, d=-.02, lift=1.6)
     away(add(5, strip("A mother's", 176, CLAY, WHITE, (50, 34)), 540, 240, -3, d=.12, t=g['mother'], lift=2.4), g['hagar'] - .1, -1)
     hg = add(5, strip('Hagar', 176, WHITE, INK, (50, 34)), 400, 240, -3, d=.12, t=g['hagar'], lift=2.4); ha = add(5, strip('هاجر', 104, GOLD, INK, (36, 24), ar=True), 800, 250, 3, d=.14, t=g['hagar'] + .25, lift=2.4); [away(s, g['nothing'] - .1, k) for s, k in ((hg, -1), (ha, 1))]
     path = [(230 + 620 * u, 1080 + 60 * math.sin(math.pi * u), 90) for u in np.linspace(0, 1, 9)] + [(850 - 620 * u, 1210 + 70 * math.sin(math.pi * u), -90) for u in np.linspace(0, 1, 9)] + [(230 + 620 * u, 1370 + 60 * math.sin(math.pi * u), 90) for u in np.linspace(0, 1, 9)]; n0, tw = [], []
     for i, (x, y, r) in enumerate(path):
-        t0 = g['ran'] + (g['nothing'] - g['ran']) * i / 17 if i < 18 else g['kept'] + .1 + (g['rose'] - g['kept'] - .2) * (i - 18) / 8; add(5, FT_[i % 2], x, y + (-17 if i % 2 else 17), r, .74, d=0, t=t0, lift=0, how='', z=720 + i)
+        t0 = g['ran'] + (g['nothing'] - g['ran']) * i / 17 if i < 18 else g['kept'] + .1 + (g['rose'] - g['kept'] - .2) * (i - 18) / 8; add(5, DA_, x, y, r + (22 if r > 0 else -22) * math.cos(math.pi * (i % 9) / 8), .72, d=0, t=t0, lift=0, how='', z=720 + i)
     away(add(5, strip('Nothing.', 168, WHITE, INK, (46, 34)), 420, 240, -3, d=.12, t=g['nothing'], lift=2.4), g['kept'] - .05, -1); away(add(5, strip('She kept running', 122, CLAY, WHITE), 540, 240, 2, d=.12, t=g['kept'], lift=2.4), g['rose'] - .1, 1)
     # the spring: pool under, jet of drops, rings
     bl = [hx(c) for c in ('#3E7E93', '#5B9FB2', '#8CC3CF')]; px, py = 540, 1310; pop = lambda t0, s=1: (lambda q: (0, 0, 0, s * max(.02, spring((q - t0) / 1.1)) * (1 + .02 * math.sin(q * 3 + s * 5))))
