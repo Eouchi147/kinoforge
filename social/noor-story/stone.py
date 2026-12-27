@@ -28,10 +28,9 @@ def _(e, u):
 @pic(push=(1, 1.06, 540, 760))
 def _(e, u):
     s = on('stands', 2.2, -.8); V = View(0, 3.4, 0, 0, 1010 - 400 * s, 1300); heaven(e, V, .85, f.t, .5, seed=173); land(e, V, FAR, sun=(-.6, .4, -.2), far=3000, haze=1500, tone=(.14, 1.)); r = np.random.default_rng(8); L = [(r.uniform(-60, 60), r.uniform(58, 110)) for _ in range(520)]; spears(e, V, L, 4.6 * max(.02, s)); s > .02 and crowd(e, V, Q0, 230, (-52, 52), (58, 84), 11, 1.8 * s, (.10, .26))
-    for i in range(7): 
-        for j in range(int(2 + 9 * e_((u + .3) / 3.))): x, z = (i - 3) * 1.15 + .3 * math.sin(i * 5) + (.15 if j % 2 else -.15), 4.6 + .8 * j + .3 * (i % 2); X, Y, k = V.xy(x, z, .01); Y < 1320 and [e.fill(arc(X, Y - o * k * 3.4 / z, max(1.5, a * k), max(1.3, b * k * 3.4 / z), 0, 6.283, 14), .14, lambda A, B: B, edge=0) for o, a, b in ((.16, .075, .13), (-.12, .055, .07))]
+    dust(e, 540 + 40 * u, V.xy(0, 30)[1], 1100, 130, .40, 4); [stand(e, V, Q0, bush(i, 1.), x, z, .9, lit=.9) for i, (x, z) in enumerate(((-4.6, 13), (5.2, 11), (3.1, 19), (-9, 24), (9.5, 27), (-2.2, 33)))]; stones(e, V, Q0, 40, 3)
 @pic(push=(1, 1.05, 540, 820))
-def _(e, u): V = View(0, 4.6, 0, 0, 560, 1300); heaven(e, V, .88, f.t, .5, seed=174); land(e, V, FAR, sun=(-.6, .4, -.2), far=3000, haze=1700, tone=(.14, 1.)); host(e, V, 300, (-46, 46), (52, 92), 12, 1.75, (.10, .3), 1); dust(e, 300 + 60 * u, V.xy(0, 34)[1], 1000, 110, .42, 6); host(e, V, 20, (-6, 6), (10.5, 15), 7, 1.7, (.2, .5), 2)
+def _(e, u): V = View(0, 4.6, 0, 0, 560, 1300); heaven(e, V, .88, f.t, .5, seed=174); land(e, V, FAR, sun=(-.6, .4, -.2), far=3000, haze=1700, tone=(.14, 1.)); host(e, V, 300, (-46, 46), (52, 92), 12, 1.75, (.10, .3), 1); dust(e, 300 + 60 * u, V.xy(0, 34)[1], 1000, 110, .42, 6); r = np.random.default_rng(7); [(spear(e, (X + .5 * s, Y - 3.0 * s), (X + .42 * s, Y + .02 * s), .05 * s), put(e, shield(), X, Y, h=1.2 * s, lit=.95)) for X, Y, s in (V.xy(-4.4 + 1.25 * i, 9.6 + .5 * (i % 2)) for i in range(8))]
 @pic(push=(1, 1.05, 540, 900))
 def _(e, u):
     V = View(0, 2.0, 0, 0, 640, 1250); heaven(e, V, .80, f.t, .5, seed=175); land(e, V, FAR, sun=(-.6, .4, -.2), far=3000, haze=1700, tone=(.14, 1.)); stones(e, V, Q0, 34, 9)

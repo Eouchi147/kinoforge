@@ -7,7 +7,10 @@ def doorstep(e, a, view=None, lit=1.): room(e, .74 * lit, 1210, day=.95, seed=22
 def _(e, u): turn(e, 'asked', lambda e: lane(e, u, 1 - e_((u - .7) / 1.7), z=.25 * u), lambda e: doorstep(e, .9 * (1 - on('no', .8, -.5)), lambda g: room(g, .30, 1230, lamp=(560, 700, 380, 1.), t=f.t, seed=6, bricks=False)), 1., -.6)
 @pic(push=(1.05, 1, 540, 850))
 def _(e, u):
-    soil(e, .90, 0, 0, 42); k = max(0., (u - .2) / 2.8); L = [curve([(330 + d, 1900), (350 + d, 1500), (300 + d, 1100), (340 + d, 700), (310 + d, 300), (330 + d, -200)], 80, False) for d in (0, 380)]; steps_(e, L[0], 1.2, 5 + 7.5 * k); steps_(e, L[1], 1.2, max(0, 3.5 + 7.5 * k)); r = np.random.default_rng(8); [put(e, chunk(i % 5), r.uniform(20, 1060), r.uniform(40, 1880), h=r.uniform(18, 46), rot=r.uniform(-40, 40), mid=True, lit=1.05) for i in range(18)]
+    q = lambda X, Z: 1.4 * fbm(X, Z, 40) * step(14, 40, Z) + 60 * step(120, 340, Z) * ridges(X, Z, 170, 6, .5, 9); V = View(0, 7.5, 1.2 * u, 0, 560, 1250); heaven(e, V, .92, f.t, .45, seed=222); land(e, V, q, sun=(-.6, .45, -.2), far=3000, haze=1900, tone=(.14, 1.)); p = on('part', 1.6, -.9)
+    for sd in (-1, 1):  # the road; it divides where they must part
+        w = lambda z: V.xy(sd * (.10 * max(0., z - 26) * (1 + .010 * z)) * p + 1.6 * math.sin(z / 19.), z, ground(q, sd * (.10 * max(0., z - 26) * (1 + .010 * z)) * p + 1.6 * math.sin(z / 19.), z) + .03); Z = np.geomspace(4.6 + 1.2 * u, 118, 46); e.fill([(w(z)[0] - 1.05 * w(z)[2], w(z)[1]) for z in Z] + [(w(z)[0] + 1.05 * w(z)[2], w(z)[1]) for z in Z[::-1]], 1.0, lambda X, Y: Y, edge=0)
+    [stand(e, V, q, bush(i, 1.), x, z, 1.1, lit=.95) for i, (x, z) in enumerate(((-7, 30), (6.5, 24), (-5.4, 17), (8.8, 38)))]; stones(e, V, q, 30, 8)
     label('al-Khidr', 170, 560, 60, on('taught', .8, -.2), side='c', ar='الخضر'); label('Moses', 900, 860, 60, on('moses', .8, -.2), side='c', ar='موسى')
 def wall3(e, V, lean, x=-1.0, z0=4.6, z1=17., h=4.4, lit=1., seed=5, grass=0.):  # a wall of stones along the street; lean: metres its top hangs over
     r = np.random.default_rng(seed); X = lambda up: x + lean * (up / h) ** 1.15; F = lambda P, t, v, ed: quad(e, V, P, t, v, ed); th = .8

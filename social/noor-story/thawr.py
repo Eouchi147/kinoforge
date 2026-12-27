@@ -13,7 +13,7 @@ def feet(e, n=3, dx=0., sc=1., back=False, lift=lambda i: 0.):  # the hunters, a
 @pic(push=(1, 1.04, 540, 850))
 def _(e, u):
     def A(e): h = lambda X, Z: dunes(X, Z, 4, 80, 3) * step(20, 60, Z); V = View(0, 4.2, 0, 0, 640, 1400); heaven(e, V, .55, f.t, .6, seed=3, sun=(240, 560)); land(e, V, h, sun=(-.6, .3, .3), far=3000, haze=2500, tone=(.08, 1.)); stones(e, V, h, 30); [stand(e, V, h, prop('camel', 1., False), (i - 4.5) * 2.7 + (j % 2) * 1.3, 14 + 6.0 * j, 2.4, lit=.62, sh=.3, up=.03 * math.sin(f.t * 2 + i + j), edge=2) for j in range(9, -1, -1) for i in range(10)]
-    def B2(e): V = View(0, 1.7, .4 * u, 0, 740, 1350); heaven(e, V, .04, f.t, .3, stars=1., moon=(260, 250), seed=5); flat(e, V, tone=(.03, .40)); street(e, V, 5.0, 8, .40, 10); steps_(e, [V.xy(.4 * math.sin(z / 2), z)[:2] for z in np.linspace(3.2, 26, 40)], .8, n=since('leave') * 7 + 1, dk=.03)
+    def B2(e): V = View(0, 1.7, .4 * u, 0, 740, 1350); heaven(e, V, .04, f.t, .3, stars=1., moon=(260, 250), seed=5); flat(e, V, tone=(.03, .40)); street(e, V, 5.0, 8, .40, 10)
     turn(e, 'prophet', A, B2, 1.3, -.6)
 @pic(push=(1, 1.02, 540, 850))
 def _(e, u):
@@ -21,7 +21,6 @@ def _(e, u):
         P = chart(e, 40.6, 22.9, 190); m, d = P(39.826, 21.42), P(39.61, 24.47); spot(e, *m, 15); spot(e, *d, 15); label('Makkah', m[0] + 34, m[1] + 6, 60, ar='مكة'); label('Madinah', d[0] + 34, d[1] - 10, 60, ar='المدينة'); k = on('north', 1.4, -.5); q = [(m[0] + (d[0] - m[0]) * a + 60 * math.sin(a * 5) * (1 - a), m[1] + (d[1] - m[1]) * a) for a in np.linspace(.06, .94, 16)]; [e.line([q[i], q[i + 1]], 7) for i in range(int(15 * k)) if i % 2 == 0]; s = on('south', 1.); route(e, [m, (m[0] - 6, m[1] + 24), (m[0] + 6, m[1] + 48), (m[0] + 2, m[1] + 74)], s, 10)
     def B2(e):
         V = View(0, 2.4, 0, 0, 1080, 1500); heaven(e, V, .22, f.t, .5, stars=.8, seed=9); q = lambda X, Z: 52 * np.exp(-(np.hypot(X - 2, Z - 130) / 58) ** 2) * (.7 + .5 * ridges(X, Z, 46, 7, .5, 6)) + .6 * fbm(X, Z, 12); land(e, V, q, sun=(-.8, .4, -.2), far=3000, haze=3000, tone=(.03, .55)); c = since('climb', -.6)
-        for o in (-.6, .7): steps_(e, [V.xy(o + 5 * math.sin(z / 14) * step(10, 60, np.float32(z)), z, ground(q, o + 5 * math.sin(z / 14) * float(step(10, 60, np.float32(z))), z))[:2] for z in np.linspace(3, 112, 80)], .62, n=c * 11, dk=.02)
     turn(e, 'climb', A, B2, 1.3, -.8)
 @pic(push=(1, 1.06, 560, 900))
 def _(e, u):
@@ -48,7 +47,7 @@ def _(e, u): low(e, .55 + .45 * min(1, u / 3)); [e.fill(arc(500 + 50 * math.sin(
 def _(e, u): k = on('turned', .8, -.3); w = since('walked', -.2); low(e, 1., lambda g: (dawnv(g), feet(g, 3, 330 * w, back=k > .5, lift=lambda i: 26 * abs(math.sin(w * 5 + i)) * (w > 0))))
 @pic(push=(1, 1.04, 540, 850))
 def _(e, u):
-    def A(e): V = View(0, 8, -2, 0, 520, 1350); heaven(e, V, .95, f.t, .5, seed=6, sun=(280, 440)); flat(e, V, tone=(.25, 1.)); town(e, V, 40, (-44, 38), (24, 130), 1., 12, open_=1.); [palm(e, *V.xy(X, Z)[:2], 8 * V.xy(X, Z)[2], f.t, .08, i) for i, (X, Z) in enumerate(((-9, 30), (9, 26), (-4, 44), (14, 40), (-18, 50), (3, 60)))]; gulls(e, f.t, 7, 540, 260, 380, 46)
+    def A(e): V = View(0, 8, -2, 0, 520, 1350); heaven(e, V, .95, f.t, .5, seed=6); flat(e, V, tone=(.25, 1.)); town(e, V, 40, (-44, 38), (24, 130), 1., 12, open_=1.); [palm(e, *V.xy(X, Z)[:2], 8 * V.xy(X, Z)[2], f.t, .08, i) for i, (X, Z) in enumerate(((-9, 30), (9, 26), (-4, 44), (14, 40), (-18, 50), (3, 60)))]; gulls(e, f.t, 7, 540, 260, 380, 46)
     def B2(e): low(e, 1.)
     turn(e, 'everything', A, B2, 1.5, -.5)
 @pic(push=(1, 1.07, 640, 760))

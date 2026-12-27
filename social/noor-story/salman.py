@@ -51,7 +51,7 @@ def _(e, u):
         if n > 0: spot(e, *b); g > .02 and lampat(e, b[0], b[1], g); nm, ar, _, _, (dx, dy) = STOPS[i]; label(nm, b[0] + dx, b[1] + dy, 48, n, side='c', ar=ar)
 @pic(push=(1, 1.06, 540, 900))
 def _(e, u):
-    room(e, .30, 1040, lamp=(250, 820, 520, 1.1), t=f.t, seed=134, bricks=False, floor=.40); e.fill([(-9, 1040), (W + 9, 1040), (W + 9, 1310), (-9, 1310)], .46, lambda X, Y: Y + 4 * np.sin(X / 90) + 3 * np.sin(X / 23), edge=6); e.fill([(-9, 1310), (W + 9, 1310), (W + 9, 1352), (-9, 1352)], .22, edge=5); e.fill(curve([(130, 1290), (200, 1120), (560, 1106), (900, 1118), (980, 1280), (560, 1300)], 60), .90, lambda X, Y: Y + 6 * np.sin(X / 46), edge=5); lampdish(e, 170, 1010 + 56, 66, 1., f.t)
+    room(e, .30, 1040, lamp=(250, 820, 520, 1.1), t=f.t, seed=134, bricks=False, floor=.40); e.fill([(-9, 1040), (W + 9, 1040), (W + 9, 1310), (-9, 1310)], .46, lambda X, Y: Y + 4 * np.sin(X / 90) + 3 * np.sin(X / 23), edge=6); e.fill([(-9, 1310), (W + 9, 1310), (W + 9, 1352), (-9, 1352)], .22, edge=5); e.fill([(120, 1284), (214, 1122), (886, 1122), (980, 1284)], .84, lambda X, Y: Y + 3 * np.sin(X / 90), edge=5); e.fill([(120, 1284), (980, 1284), (980, 1306), (120, 1306)], .40, lambda X, Y: Y, edge=4); lampdish(e, 170, 1010 + 56, 66, 1., f.t)
     a, b, c = on('palm', .7, -.2), on('stone', .7, -.2), on('eat', .7, -.2); a > .01 and put(e, palmleaf(), 500, 1150 - 90 * (1 - a), h=170, rot=-5, mid=True, lit=1.05); b > .01 and put(e, blackstone(), 640, 1262 - 110 * (1 - b), h=128, lit=1.); c > .01 and put(e, dates_(), 860, 1262 - 110 * (1 - c), h=130, lit=1.05)
 KN = [(31.28, 38.97), (33.6, 38.3), (36.2, 37.0), (36.9, 34.6), (36.2, 32.2), (36.1, 30.0), (37.0, 28.2), (38.0, 26.65)]
 @pic(push=(1, 1.05, 540, 800))
@@ -78,6 +78,7 @@ def _(e, u):
     q = lambda X, Z: .5 * fbm(X, Z, 26) * step(8, 26, Z) + 40 * step(140, 340, Z) * ridges(X, Z, 170, 6, .5, 3); V = cam(q, up=1.8, hz=720, f=1250); heaven(e, V, .92, f.t, .4, seed=137); land(e, V, q, sun=(-.6, .45, -.2), far=3000, haze=2000, tone=(.14, 1.)); [palm(e, *V.xy(x, z, ground(q, x, z))[:2], 8 * V.xy(0, z)[2], f.t, .12, i) for i, (x, z) in enumerate(((-15, 44), (9.5, 38), (-8.6, 30), (13, 27), (-5.4, 21)))]
     trunk(e, 700, 86, 1240, 1.); s = 46 * math.sin(2.1 * u) * math.exp(-.16 * u); R_ = [(570 + s * max(0, y / 1100) ** 1.6, y) for y in range(-20, 1010, 30)]; cord(e, R_, 20); x, y = R_[-1]; [e.line([(x + 2 * o, y - 6), (x + 7 * o + s * .1, y + 42 + 5 * (o % 2))], 4) for o in (-2, -1, 0, 1, 2)]
     put(e, bigbasket(), 330, 1262, h=250, rot=-72, lit=1.); r = np.random.default_rng(5); [e.fill(arc(430 + 280 * r.uniform() ** .8 - 40, 1236 + 90 * r.uniform(), 19, 12, 0, 6.283, 16), (.3, .42, .24)[i % 3], lambda A, B: A + B, edge=3) for i in range(30)]; put(e, dagger(), 850, 1290, h=62, rot=-12, mid=True, lit=1.05)
+def garden_(g): V = View(0, 2.2, 0, 0, 560, 1250); heaven(g, V, .92, f.t, .4, seed=14); flat(g, V, tone=(.2, .95)); [palm(g, x, y, h, f.t, .08, i) for i, (x, y, h) in enumerate(((190, 640, 250), (330, 676, 320), (268, 610, 150)))]  # palm gardens behind the window
 def bowlof(e, x, y, n, h=190, lit=1.05):  # a bowl of dates, n of them left
     put(e, foodbowl(0), x, y, h=h, lit=lit)
     for i in range(int(round(n))): j, k = i % 6, i // 6; e.fill(arc(x + (j - 2.5) * h * .26 + (k % 2) * h * .12, y - h * .80 - k * h * .13 + abs(j - 2.5) * h * .015, h * .135, h * .085, 0, 6.283, 18), (.30, .42, .24)[i % 3], lambda A, B: A + B, edge=4)
@@ -85,7 +86,7 @@ def matted(e, y=1080): e.fill([(110, y), (970, y), (1060, 1330), (20, 1330)], .7
 @pic(push=(1, 1.05, 540, 880))
 def _(e, u):
     def A(e): room(e, .40, 1040, lamp=(260, 780, 520, 1.1), t=f.t, seed=138, bricks=True, floor=.44); matted(e); k = on('gave', 2.2, -.2); lampdish(e, 210, 1160, 84, 1., f.t); bowlof(e, 620 + 760 * k * k, 1262, 15)
-    def B2(e): room(e, .60, 1040, win=(250, 520, 130, 180), day=.98, t=f.t, seed=138, bricks=True, floor=.5); matted(e); bowlof(e, 620, 1262, 15 * (1 - .7 * on('ate', 2.0, -.6)))
+    def B2(e): room(e, .60, 1040, win=(250, 520, 130, 180), day=.98, t=f.t, seed=138, bricks=True, floor=.5, view=garden_); matted(e); bowlof(e, 620, 1262, 15 * (1 - .7 * on('ate', 2.0, -.6)))
     turn(e, 'Another', A, B2, 1.3, -.5)
 @pic(push=(1, 1.08, 540, 800))
 def _(e, u):

@@ -1,187 +1,187 @@
 {
- "end": 89.2,
+ "end": 88.14,
  "cuts": [
-  6.89,
-  16.68,
-  26.74,
-  34.86,
-  43.08,
-  47.59,
-  56.57,
-  65.28,
-  69.52,
-  76.83
+  6.02,
+  16.0,
+  25.26,
+  33.4,
+  40.78,
+  45.26,
+  54.15,
+  63.93,
+  68.9,
+  75.79
  ],
  "on": {},
  "quiet": [],
- "black": 84.1,
- "title": 84.9,
+ "black": 83.04,
+ "title": 83.84,
  "say": [
   [
    0.09,
-   3.37,
+   3.38,
    "His lunch is a hundred years old, and still fresh.",
    "طعامه عمره مئة عام، وما زال طازجًا."
   ],
   [
-   3.43,
-   6.57,
+   3.44,
+   5.7,
    "And he thinks it is still the same day.",
    "وهو يظنّ أنه ما زال في اليوم نفسه."
   ],
   [
-   7.08,
-   8.69,
+   6.21,
+   8.37,
    "Go back a hundred years.",
    "لنعد مئة عام إلى الوراء."
   ],
   [
-   8.75,
-   10.63,
+   8.43,
+   10.46,
    "A traveller passes a dead town.",
    "مسافر يمرّ على قرية ميتة."
   ],
   [
-   10.69,
-   14.24,
+   10.52,
+   13.48,
    "The roofs have fallen, and the walls on top of them.",
    "سقطت سقوفها، ووقعت جدرانها فوقها."
   ],
   [
-   14.3,
-   16.36,
+   13.54,
+   15.68,
    "Nobody lives here any more.",
    "لم يبقَ فيها أحد."
   ],
   [
-   16.87,
-   19.07,
+   16.19,
+   18.16,
    "He looks at it, and asks:",
    "نظر إليها وقال:"
   ],
   [
-   19.13,
-   22.95,
+   18.22,
+   21.61,
    "how will God bring this to life, now that it is dead?",
    "أنّى يحيي هذه الله بعد موتها؟"
   ],
   [
-   23.01,
-   26.42,
+   21.67,
+   24.94,
    "Everyone who has stood at a grave knows that question.",
    "وكل من وقف على قبر يعرف هذا السؤال."
   ],
   [
-   26.93,
-   29.35,
+   25.45,
+   27.77,
    "The answer did not come as a speech.",
    "لم يأتِ الجواب كلامًا."
   ],
   [
-   29.41,
-   32.15,
+   27.83,
+   31.14,
    "God took his life. For a hundred years.",
    "فأماته الله مئة عام."
   ],
   [
-   32.21,
-   34.54,
+   31.2,
+   33.08,
    "And then He brought him back.",
    "ثم بعثه."
   ],
   [
-   35.05,
-   36.66,
+   33.59,
+   34.97,
    "How long did you stay?",
    "كم لبثت؟"
   ],
   [
-   36.72,
-   40.05,
+   35.03,
+   37.69,
    "A day, he says. Or part of a day.",
    "قال: لبثت يومًا أو بعض يوم."
   ],
   [
-   40.11,
-   42.76,
+   37.75,
+   40.46,
    "No. You stayed a hundred years.",
    "قال: بل لبثت مئة عام."
   ],
   [
-   43.27,
-   45.42,
+   40.97,
+   43.04,
    "Look at your food and your drink.",
    "فانظر إلى طعامك وشرابك."
   ],
   [
-   45.48,
-   47.27,
+   43.1,
+   44.94,
    "They have not changed.",
    "لم يتسنّه، أي لم يتغيّر."
   ],
   [
-   47.78,
-   49.39,
+   45.45,
+   47.08,
    "Now look at your donkey.",
    "وانظر إلى حمارك."
   ],
   [
-   49.45,
-   52.46,
+   47.14,
+   50.35,
    "Only bones were left, most of the commentators say.",
    "قال أكثر المفسّرين: لم يبقَ منه إلا العظام."
   ],
   [
-   52.52,
-   56.25,
+   50.41,
+   53.83,
    "Time had eaten the donkey, and not touched the lunch.",
    "أكل الزمن الحمار، ولم يمسّ الطعام."
   ],
   [
-   56.76,
-   58.64,
+   54.34,
+   56.65,
    "Then the bones began to rise.",
    "ثم بدأت العظام ترتفع."
   ],
   [
-   58.7,
-   61.44,
+   56.71,
+   60.1,
    "Bone joined to bone. Flesh covered them again.",
    "عظم إلى عظم، ثم كُسيت لحمًا."
   ],
   [
-   61.5,
-   64.96,
+   60.16,
+   63.61,
    "He had asked how. Now he was watching how.",
    "سأل: كيف؟ وها هو يرى كيف."
   ],
   [
-   65.47,
-   69.2,
+   64.12,
+   68.58,
    "He said: I know that God has power over everything.",
    "قال: أعلم أن الله على كل شيء قدير."
   ],
   [
-   69.71,
-   72.18,
+   69.09,
+   71.73,
    "Who was he? Which town was it?",
    "من هو؟ وأي قرية كانت؟"
   ],
   [
-   72.24,
-   76.51,
+   71.79,
+   75.47,
    "The Qur'an does not say. It calls him a sign for people.",
    "لم يسمّه القرآن، بل جعله الله آية للناس."
   ],
   [
-   77.02,
-   80.57,
+   75.98,
+   79.83,
    "A hundred years passed, and he was not lost to God.",
    "مرّت مئة عام، ولم يضِع عند الله."
   ],
   [
-   80.63,
-   83.23,
+   79.89,
+   82.17,
    "Neither are the people we have buried.",
    "وكذلك أحبابنا الذين دفنّاهم."
   ]

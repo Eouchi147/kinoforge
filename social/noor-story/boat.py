@@ -14,7 +14,7 @@ def _(e, u):
 @pic(push=(1, 1.03, 540, 800))
 def _(e, u):
     V = View(-2 + .15 * u, 17, -8, 0, 560, 1350); blank(heaven(e, V, .95, f.t, .4, seed=9)); q = lambda X, Z: 3.4 * np.exp(-((X - 7 * np.sin(Z / 34)) / (8 + 3 * np.sin(Z / 17))) ** 4) * (1 - step(118, 150, Z)) * (1 + .16 * fbm(X, Z, 9, 6)) - 1.2; s = E(1.); land(s, V, q, far=500, haze=3000, tone=(.12, 1.)); sea(e, V, f.t, 0, .5, 22, far=5000, haze=4000, tone=(.14, .92)); a = 7 * math.sin(150 / 34)
-    X = (xx - V.xy(a, 160)[0]) / np.maximum(20, (yy - 555) * 1.0); dk = 1 / (1 + np.exp(-(X + .4 * np.sin(yy / 40)) * 3)); e.t = np.where(yy > 562, e.t * (1 - .5 * dk), e.t).astype(np.float32); over(e, s); P = [(7 * math.sin(Z / 34) + .7 * math.sin(Z / 3), Z) for Z in np.linspace(12, 96, 40)]; T = [V.xy(x, z, ground(q, x, z))[:2] for x, z in P]; steps_(e, T, .62, n=9 * since('went', -.3), dk=.12)
+    X = (xx - V.xy(a, 160)[0]) / np.maximum(20, (yy - 555) * 1.0); dk = 1 / (1 + np.exp(-(X + .4 * np.sin(yy / 40)) * 3)); e.t = np.where(yy > 562, e.t * (1 - .5 * dk), e.t).astype(np.float32); over(e, s); P = [(7 * math.sin(Z / 34) + .7 * math.sin(Z / 3), Z) for Z in np.linspace(12, 96, 40)]; T = [V.xy(x, z, ground(q, x, z))[:2] for x, z in P]
     x, y, k = V.xy(7 * math.sin(104 / 34) + 1, 104, ground(q, 7 * math.sin(104 / 34) + 1, 104)); put(e, prop('rock', 160, s=1) if 0 else prop('rock'), x, y + 6, h=74, lit=1.); label('al-Khidr', 700, 420, 58, on('man', .8), ar='الخضر')
 @pic(push=(1, 1, 540, 800))
 def _(e, u):
@@ -26,8 +26,7 @@ def _(e, u):
         V = View(0, up, 0, 0, 720 - 1500 * k * .8, 1500); V.f = 1500; blank(heaven(e, V, .9, f.t, .3, seed=3)); sea(e, V, f.t, 0, .8, 30, far=60000, haze=60000, tone=(.30, .92)); x, y, s = V.xy(0, 260 + 420 * k); put(e, boatside(False), x, y, h=max(12, 11 * s), sh=0, edge=1)
 @pic(push=(1, 1.05, 540, 900))
 def _(e, u):
-    q = lambda X, Z: 1.4 * (1 - step(9, 20, Z)) + .04 * fbm(X, Z, 3) * (1 - step(14, 18, Z)) - .6; V = View(0, 1.9, 0, 0, 700); blank(heaven(e, V, .55, f.t, .5, seed=12, sun=(330, 560))); land(e, V, q, sun=(-.5, .62, .3), far=400, haze=900, tone=(.10, 1.05), grain=.03); sea(e, V, f.t, 0, .35, 20, far=5000, haze=3000, tone=(.12, .9), glint=(330, .6) if 0 else None); stand(e, V, lambda X, Z: X * 0., boatside(True), 7, 74, 13, up=-1.5, lit=.8)
-    for a in (-1, 1): steps_(e, [V.xy(a * (.25 + .16 * z ** 1.35), 2.4 + z, .8)[:2] for z in np.linspace(0, 6.5, 14)], .95, dk=.10)
+    q = lambda X, Z: 1.4 * (1 - step(9, 20, Z)) + .04 * fbm(X, Z, 3) * (1 - step(14, 18, Z)) - .6; V = View(0, 1.9, 0, 0, 700); blank(heaven(e, V, .55, f.t, .5, seed=12)); land(e, V, q, sun=(-.5, .62, .3), far=400, haze=900, tone=(.10, .86), grain=.07); stones(e, V, q, 40, 6); sea(e, V, f.t, 0, .35, 20, far=5000, haze=3000, tone=(.12, .9), glint=(330, .6) if 0 else None); stand(e, V, lambda X, Z: X * 0., boatside(True), 7, 74, 13, up=-1.5, lit=.8)
 @pic(push=(1, 1, 540, 800))
 def _(e, u):
     k = on('ahead', 5, -.3); V, H_ = seaview(e, x=-34 + 66 * k, up=12, hz=600, h=.7, clouds=.5, seed=5); s = E(1.); land(s, V, lambda X, Z: 34 * np.exp(-(np.abs((X - 2) / 15) ** 3)) * np.exp(-((Z - 112) / 26) ** 2) * (.6 + .7 * ridges(X, Z, 30, 6, .5, 4)) - 3, sun=(-.7, .45, -.3), far=900, haze=2500, tone=(.10, .98)); s2 = E(1.); land(s2, V, lambda X, Z: 26 * step(170, 260, Z) * step(-10, 30, X) * (.5 + .6 * ridges(X, Z, 60, 6, .5, 1)) - 3, sun=(-.7, .45, -.3), far=900, haze=1200, tone=(.30, .98)); over(e, s2)

@@ -32,12 +32,12 @@ def _(e, u):
         for i in range(n):
             z = 13 if i == 0 else 12 + 62 * ((i * .618) % 1) ** 1.2; x = (z + 8) * (.345 * c + (0 if i == 0 else r.uniform(-1, 1) * .095) + .035 * math.sin(z / 8.5 + 1.) * min(1, max(0, (z - 4) / 12))); L.append((k, x, z, (3.3, 2.3, 1.7)[k] * min(1., .3 + (q - 2.3 * (i / 46) ** (1 / 2.4)) * 4), i))
     beasts(e, V, L, g)
-def rich(e, a, view=None, cloak=True, lit=.95, day=.95, k=1):  # the rich man's house from the street: the carved door, dust before it
+def rich(e, a, view=None,  lit=.95, day=.95, k=1):  # the rich man's house from the street: the carved door, dust before it
     room(e, .80 * lit, 1230, day=day, seed=203 + k, bricks=False, t=f.t, floor=.74 * lit); [e.line([(0, y), (W, y + 2)], 3, 90) for y in range(120, 1230, 111)]; [e.line([(60 + 180 * i + 90 * (j % 2), 120 + 111 * j), (60 + 180 * i + 90 * (j % 2), 231 + 111 * j)], 3, 80) for j in range(-1, 10) for i in range(6)]
     bigdoor(e, 610, 1236, 460, 830, a, view, lit); e.fill([(286, 1232), (934, 1232), (960, 1282), (260, 1282)], .92 * lit, lambda X, Y: Y, edge=5); e.fill([(260, 1282), (960, 1282), (960, 1310), (260, 1310)], .5 * lit, lambda X, Y: Y, edge=5)
-    cloak and (e.fill([(142, 498), (156, 498), (160, 536), (138, 536)], .16, edge=4), put(e, hoodcloak(), 150, 530 + 300, h=620, rot=1.6 * math.sin(f.t * .9), mid=True, lit=.86 * lit, sh=.4))
+    palm(e, 128, 1262, 900, f.t, .14, k)
 @pic(push=(1, 1.05, 520, 850))
-def _(e, u): rich(e, 0., cloak=False); e.fill([(142, 498), (156, 498), (160, 536), (138, 536)], .16, edge=4); put(e, hoodcloak(), 150, 830, h=620, rot=1.6 * math.sin(f.t * .9), mid=True, lit=.82, sh=.4); r = np.random.default_rng(6); [dust(e, 300 + 640 * ((i * .37 + .02 * f.t) % 1), 1268, 160, 24, .34, i) for i in range(5)]
+def _(e, u): rich(e, 0.); r = np.random.default_rng(6); [dust(e, 300 + 640 * ((i * .37 + .02 * f.t) % 1), 1268, 160, 24, .34, i) for i in range(5)]
 def herd(k, hz=880, up=2.2, f_=1150):
     def V_(g):
         V = View(0, up, 0, 0, hz, f_); heaven(g, V, .9, f.t, .4, seed=204 + k); h = lambda X, Z: .4 * fbm(X, Z, 60.) + 170 * step(260, 700, Z) * ridges(X, Z, 240, 6, .5, 50 + k); land(g, V, h, sun=(-.7, .45, -.2), far=2600, haze=1900, tone=(.14, 1.)); r = np.random.default_rng(9 + k); M = (2.3, 1.45, .95)[k]; L = [(k, r.uniform(-1, 1) * (2.2 + .42 * z), z, M * r.uniform(.9, 1.08), i) for i, z in enumerate(9 + 150 * np.linspace(0, 1, 300) ** 1.7)]; beasts(g, V, L, h)
@@ -45,9 +45,9 @@ def herd(k, hz=880, up=2.2, f_=1150):
 @pic(push=(1, 1.02, 540, 850))
 def _(e, u): a = e_((u - .1) / 1.6) * (1 - on('bills', 1.6, -.7)); g = E(1.); rich(g, a, herd(0)); closer(e, g, 1 + .55 * e_(u / 4.2), 540 + 60 * e_(u / 4.2), 960 - 60 * e_(u / 4.2)); lift(e, int(130 + 100 * e_(u / 4.2)))
 @pic(push=(1, 1, 540, 850))
-def _(e, u): g = E(1.); rich(g, 0.); k = e_(u / 7.); closer(e, g, 1.55 + .15 * k, 600 - 330 * k, 900 - 40 * k, 0, 20 - 150 * k); lift(e, int(255 + 65 * k))
+def _(e, u): g = E(1.); rich(g, 0.); k = e_(u / 7.); closer(e, g, 1.55 + .18 * k, 600 - 60 * k, 900 - 40 * k, 0, 20); lift(e, int(255 + 65 * k))
 @pic(push=(1.04, 1, 540, 850))
-def _(e, u): rich(e, .55 * (1 - e_((u - .7) / 1.1)), herd(1), cloak=False, lit=.80, day=.75, k=2); e.fill([(136, 780), (150, 780), (154, 818), (132, 818)], .16, edge=4); put(e, cap_(), 146, 850, h=120, rot=3 * math.sin(f.t), mid=True, lit=.8, sh=.4)
+def _(e, u): rich(e, .55 * (1 - e_((u - .7) / 1.1)), herd(1), lit=.80, day=.75, k=2)
 def fold(e, V, g, a, n=60):  # a low wall round the sheep, and its gate
     r = np.random.default_rng(12); beasts(e, V, [(2, r.uniform(-1, 1) * (1.4 + .40 * z), z, r.uniform(.86, 1.02), i) for i, z in enumerate(np.linspace(9.2, 34, n))], g); gate(e, V, 8.2, a, 1., 2.6, 1.15)
 @pic(push=(1, 1.05, 540, 850))

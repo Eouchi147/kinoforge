@@ -28,8 +28,7 @@ def _(e, u): hills(e, u, max(0., since('hill', -1.2)) / 1.9 + .28 * min(1., u / 
 def _(e, u):
     def A(e): X = chart(e, 48.5, 19.2, 62); p = X(50.6, 18.1); spot(e, *p); label('Aad', p[0], p[1] - 104, 70, min(1., u / .7), side='c', ar='عاد'); q = X(39.83, 21.42); spot(e, *q, 8); label('Makkah', q[0] + 26, q[1] - 26, 44, .9, side='l', ar='مكّة')
     def B(e):
-        V = View(0, 1.75, 0, 0, 780, 1250); heaven(e, V, .82, f.t, .4, seed=243); flat(e, V, tone=(.14, 1.)); [tower(e, V, x, z, w, H, 0., 1., i) for i, (x, z, w, H) in enumerate(((-15, 48, 9, 24), (14, 44, 9, 27), (-5.5, 36, 7, 20), (7, 30, 6.5, 17), (-9.5, 24, 6, 15)))]; gate(e, V, 15., 0., .95, 3.2, 3.4); n = 7.0 * since('they', -.7)
-        for i in range(int(min(24, n))): z = 4.5 + .42 * i; X, Y, s = V.xy(.30 * math.sin(z * .8) + (.13 if i % 2 else -.13), z, 0); [e.fill(arc(X, Y - o * s / z * 2.0, a * s, b * s / z * 2.0, 0, 6.283, 14), .16, lambda A, B: B, edge=0) for o, a, b in ((.10, .060, .10), (-.09, .045, .06))]
+        V = View(0, 1.75, 0, 0, 780, 1250); heaven(e, V, .82, f.t, .4, seed=243); flat(e, V, tone=(.14, 1.)); [tower(e, V, x, z, w, H, 0., 1., i) for i, (x, z, w, H) in enumerate(((-15, 48, 9, 24), (14, 44, 9, 27), (-5.5, 36, 7, 20), (7, 30, 6.5, 17), (-9.5, 24, 6, 15)))]; gate(e, V, 15., 0., .95, 3.2, 3.4); k = since('they', -.7); k > 0 and dust(e, 540, 1120, 900, 130, .34 * min(1., k / 2.), 5)
     turn(e, 'god', A, B, 1., -1.2)
 def near(e, u, k=1.):
     V = View(0, 1.75, 0, 0, 1010, 1150); heaven(e, V, .55, f.t, .3, seed=244); stormcloud(e, 560, 900 + 40 * k, 1700 + 300 * k, 900 + 160 * k, f.t * 2.2, .16, 2); flat(e, V, tone=(.06, .62)); street(e, V, 5.4, 8, .62, 26, open_=.3); r = np.random.default_rng(5)

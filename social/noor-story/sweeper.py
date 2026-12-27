@@ -19,13 +19,13 @@ def _(e, u):
 @pic(push=(1, 1.05, 480, 850))
 def _(e, u):
     d = u / 1.55; k = max(.0, 1 - u / 6.); floor_(e, k, 24); r = np.random.default_rng(5); day = .5 + .5 * math.cos(2 * math.pi * d); P = [[(120, 1700), (300, 1300), (640, 900), (900, 300)], [(1000, 1500), (700, 1200), (360, 760), (200, 100)], [(100, 700), (420, 640), (800, 760), (1100, 700)], [(560, 1800), (520, 1200), (620, 700), (480, 60)]]
-    for i, p in enumerate(P): g = min(1., max(0., (u - .6 - 1.2 * i) / 1.6)); g > 0 and steps_(e, curve(p, 80, False), .9, int(40 * g), dk=.34, low=1280)
     leaves(e, [(90 + 340 * r.uniform() ** 1.6, 90 + 420 * r.uniform() ** 1.6, r.uniform(34, 56), r.uniform(-180, 180)) for _ in range(34)], min(1., u / 6.5)); x = -300 + 1300 * (d % 1.); m = np.zeros((Hh, W), np.uint8); cv2.fillPoly(m, [np.int32([(x, 420), (x + 330, 380), (x + 420, 900), (x + 70, 960)])], 255); m = cv2.GaussianBlur(m, (0, 0), 14).astype(np.float32) / 255; e.t = np.clip(e.t * (.40 + .32 * day) + .62 * m * day * e.t, 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .5 * m * day).astype(np.float32)
 @pic(push=(1, 1.06, 540, 850))
 def _(e, u):
-    n = on('night', .9, -.4); L = .92 - .62 * n; room(e, .60 * L + .05, 1060, day=L, seed=182, bricks=True, t=f.t, floor=.55 * L); e.fill([(330, 1064), (330, 330), (750, 330), (750, 1064)], .34 * L + .05, lambda X, Y: X, edge=6); e.fill([(374, 1064), (374, 372), (706, 372), (706, 1064)], .05, edge=5)
-    a = 26 * e_((u - .6) / 2.4)
-    for i, (x, y, s) in enumerate(((250, 1130, -1), (440, 1190, -1), (640, 1190, 1), (830, 1130, 1), (330, 1290, -1), (750, 1290, 1))): lay(e, flatsandals(), x, y, 150, rot=s * (8 + a * (1 + .2 * i)) + 180, sq=.55, lit=L * 1.05)
+    # the town by night: its windows go dark one by one; nobody wakes the Prophet
+    n = on('night', 1.4, -.6); k = max(0., since('night', .2)) / 5.; V = View(0, 5.2, .4 * u, 0, 560, 1300); heaven(e, V, .60 - .52 * n, f.t, .4, seed=182, stars=.9 * n, moon=(830, 250) if n > .5 else None); flat(e, V, tone=(.05, .80 - .50 * n)); r = np.random.default_rng(4)
+    for i, (x, z, w, d, h) in enumerate(sorted(((r.uniform(-1, 1) * (3 + .5 * z), z, r.uniform(4, 6), r.uniform(3, 5), r.uniform(2.6, 3.6)) for z in np.linspace(9, 60, 26)), key=lambda q: -q[1])): cube(e, V, x, z, w, d, h, 0, 1. - .62 * n, i, lamp=(.95 if n > .4 and k < .12 + .8 * ((i * .618) % 1) else 0.), open_=0)
+    [palm(e, *V.xy(x, z)[:2], h * V.xy(x, z)[2], f.t, .03, i) for i, (x, z, h) in enumerate(((-9.5, 30, 7), (8.5, 24, 6.5), (-5.2, 13, 5.6)))]
 def desk_(e):  # letters with seals on a table, from above, by lamplight
     boards(e, .50, (820, 380, 720)); g = np.exp(-((xx - 840) ** 2 + (yy - 330) ** 2) / (2 * 560 ** 2)); e.t = np.clip(e.t * (.42 + .95 * g), .02, 1.03).astype(np.float32); e.w = np.maximum(e.w, .42 * g).astype(np.float32)
 def topmap(e, k):  # a map of Arabia on that table; k: how far it is rolled up from the right, then it is put aside

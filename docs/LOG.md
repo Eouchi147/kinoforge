@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, The Story: all 38 engraved films checked once more for respect; 24 got other pictures (no footprints, sandals, suns or hanging cloaks under words about prophets and Companions, no crowd where the Companions come, doors and windows that show the town instead of bare light, a round star)
 - The Cave: the table's last 27 pieces keep the lengths its first pieces were drawn with
 - The Cave: the table by lamplight, its last 27 pieces sent again (the machines were freed for the trailer's last two places first)
 - Noor, The Names and Creations: all 64 films read again next to their pictures. Under words about the Prophet, prophets and Companions there is no sun disc, footprint, mat, cloak, shape under a blanket or bright empty doorway any more (22 Names redrawn on the farm with 16 Kalima films in the corrected Arabic takes; 10 Creations films corrected before they are drawn). Free.

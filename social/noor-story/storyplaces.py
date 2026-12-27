@@ -5,6 +5,11 @@ def flat(e, V, tone=(.10, .95), sun=(-.6, .45, -.4), rough=.016, far=600, haze=7
     h = lambda X, Z: rough * fbm(X, Z, 3, k=k); land(e, V, h, sun=sun, far=far, haze=haze, tone=tone, line=line, **q)
     if peb: stones(e, V, h, peb, k, lit=min(1., tone[1] + .05))
     return e
+def yardview(X0, Y0, s, lit=.85, t=0.):  # what a far door opens on: sky, a wall, houses and two palms in the wind; (X0, Y0) the foot of the door, s a metre there
+    def view(g):
+        heaven(g, None, .92 * lit + .05, t, .4, seed=17); [g.fill([(X0 + a * s, Y0 - .5 * s), (X0 + a * s, Y0 - h * s), (X0 + b * s, Y0 - h * s), (X0 + b * s, Y0 - .5 * s)], q * lit, lambda A, B: B, edge=3) for a, b, h, q in ((-1.6, -.18, 1.05, .74), (.30, 1.7, .92, .62))]
+        [palm(g, X0 + a * s, Y0 - .5 * s, h * s, t, .1, i) for a, h, i in ((-.30, 1.9, 1), (.46, 1.55, 2))]; g.fill([(-9, Y0 - .52 * s), (W + 9, Y0 - .52 * s), (W + 9, Hh), (-9, Hh)], .96 * lit, lambda A, B: B, edge=3)
+    return view
 def hall(e, V, w=9., d=26., h=5., kind='palm', n=6, lit=.8, door=(0., 1.6, 3.4), gap=None, t=0., floor=.62, view=None, wall=.46, lamp=0.):
     """a long room with two rows of pillars and daylight in the door at its far end; kind: palm trunks under a roof of branches, or stone"""
     f0 = lambda X, Z: X * 0 + .012 * fbm(X, Z, 1.2); e.t[:] = .05; blank(e); zb = V.z + d; q = lambda P, t_, v=None, ed=3: quad(e, V, P, t_, v, ed); a = w / 2; z0 = V.z + .5; dx, dw, dh = door
@@ -12,8 +17,8 @@ def hall(e, V, w=9., d=26., h=5., kind='palm', n=6, lit=.8, door=(0., 1.6, 3.4),
     q([(-a, z0, h), (a, z0, h), (a, zb, h), (-a, zb, h)], .20 * lit + .03, (lambda X, Y: X * .5 + Y * .8 + 9 * np.sin(X / 23)) if kind == 'palm' else (lambda X, Y: Y))
     for i in range(int(d / 1.6), 0, -1): z = V.z + i * 1.6; X0, Y0, s = V.xy(-a, z, h); X1 = V.xy(a, z, h)[0]; e.fill([(X0, Y0), (X1, Y0), (X1, Y0 + .20 * s), (X0, Y0 + .20 * s)], .30 * lit + .02, edge=2)
     q([(-a, z0, 0), (a, z0, 0), (a, zb, 0), (-a, zb, 0)], lambda X, Y: np.clip(floor * lit * (.55 + .75 * np.exp(-((X - V.xy(dx, zb)[0]) / (60 + .55 * (Y - V.xy(0, zb)[1]).clip(0))) ** 2)), 0, 1.05), lambda X, Y: Y + 3 * np.sin(X / 60 + Y / 40)); X0, Y0, s = V.xy(dx, zb); P = [(X0 - dw * s / 2, Y0), (X0 - dw * s / 2, Y0 - dh * s), (X0 + dw * s / 2, Y0 - dh * s), (X0 + dw * s / 2, Y0)]
-    if view: opening(e, P, view)
-    else: e.fill(P, .06 + 1.0 * lit, edge=4); e.w[int(Y0 - dh * s):int(Y0), int(max(0, P[0][0])):int(P[2][0])] = .5 * lit
+    if view or dw > .3: opening(e, P, view or yardview(X0, Y0, s * dh / 2.6, lit, t))
+    else: e.fill(P, .06 + 1.0 * lit, edge=4)
     for i in range(n, -1, -1):
         z = V.z + 2.2 + (d - 3.5) * i / n
         for sd in (-1, 1):

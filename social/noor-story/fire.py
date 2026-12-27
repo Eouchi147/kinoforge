@@ -45,13 +45,13 @@ def _(e, u):
     c = on('spoke', 5., .6); e.t[:] = .05 + .10 * (yy / Hh); e.v = (yy + 10 * np.sin(xx / 90)).astype(np.float32); blaze(e, 2060, f.t * (1 - .0 * c), 1., c, 1750)
 @pic(push=(1, 1.06, 540, 900))
 def _(e, u):
-    q = lambda X, Z: (.02 * fbm(X, Z, 3)) + 24 * step(90, 260, Z) * ridges(X, Z, 90, 6, .5, 3); V = View(0, 1.8, 0, 0, 640, 1400); heaven(e, V, .55 + .3 * on(.2, 3), f.t, .5, seed=6, sun=(760, 520)); land(e, V, q, sun=(.6, .3, .5), far=2500, haze=2500, tone=(.16, 1.)); stones(e, V, q, 40); r = np.random.default_rng(8)
+    q = lambda X, Z: (.02 * fbm(X, Z, 3)) + 24 * step(90, 260, Z) * ridges(X, Z, 90, 6, .5, 3); V = View(0, 1.8, 0, 0, 640, 1400); heaven(e, V, .55 + .3 * on(.2, 3), f.t, .5, seed=6); land(e, V, q, sun=(.6, .3, .5), far=2500, haze=2500, tone=(.16, 1.)); stones(e, V, q, 40); r = np.random.default_rng(8)
     for i in range(80): z = 5 + 15 * r.uniform(0, 1) ** .7; X = r.uniform(-7, 7); abs(X - .5 * math.sin(z / 3)) > .75 and stand(e, V, q, art(300, 40, ('M0 14L290 0L300 18L10 38Z', .06), ('e 8 26 8 12', .3)), X, z, .16, rot=r.uniform(-30, 30), lit=1., sh=.3, edge=2)
-    steps_(e, [V.xy(.5 * math.sin(z / 3), z, 0)[:2] for z in np.linspace(17, 2.8, 24)], 1., n=1 + u * 5.2, dk=.10); [e.line([(300 + 170 * i + 26 * math.sin(yy_ / 90 + f.t * 1.2 + i), yy_) for yy_ in range(760, 380, -20)], 3, 70) for i in range(4)]
+    [e.line([(300 + 170 * i + 26 * math.sin(yy_ / 90 + f.t * 1.2 + i), yy_) for yy_ in range(760, 380, -20)], 3, 70) for i in range(4)]
 @pic(push=(1.04, 1, 540, 850))
 def _(e, u):
     q = lambda X, Z: (.05 * fbm(X, Z, 14)) + 30 * step(130, 300, Z) * ridges(X, Z, 90, 6, .5, 3); V = View(0, 9, 0, 0, 540, 1350); heaven(e, V, .85, f.t, .5, seed=6); land(e, V, q, sun=(-.7, .35, -.2), far=2500, haze=2500, tone=(.10, .98)); x, y, s = V.xy(0, 44, 0); e.fill(arc(x, y, 9 * s, 2.6 * s, 0, 6.283, 50), .06, soft=8); r = np.random.default_rng(8); [stand(e, V, q, art(300, 40, ('M0 14L290 0L300 18L10 38Z', .16), ('e 8 26 8 12', .3)), 8 * math.sin(a) * b, 44 + 8 * math.cos(a) * b, .5, rot=r.uniform(-30, 30), sh=0, edge=2) for a, b in zip(r.uniform(0, 6.283, 50), r.uniform(0, 1, 50))]
-    L = [(a, 15 + (i % 3) * 1.5) for i, a in enumerate(np.linspace(-2.5, 2.5, 90))]; [stand(e, V, q, person(i % 9, .14 + .06 * (i % 5)), R * math.sin(a), 44 + R * math.cos(a), 1.75, sh=.3, edge=1) for i, (a, R) in sorted(enumerate(L), key=lambda z: -math.cos(z[1][0]) * z[1][1])]; steps_(e, [V.xy(.6 * math.sin(z / 5), z)[:2] for z in np.linspace(41, 9, 40)], .55, dk=.06)
+    L = [(a, 15 + (i % 3) * 1.5) for i, a in enumerate(np.linspace(-2.5, 2.5, 90))]; [stand(e, V, q, person(i % 9, .14 + .06 * (i % 5)), R * math.sin(a), 44 + R * math.cos(a), 1.75, sh=.3, edge=1) for i, (a, R) in sorted(enumerate(L), key=lambda z: -math.cos(z[1][0]) * z[1][1])]
 @pic(push=(1, 1.07, 540, 820))
 def _(e, u):
     V = View(0, 34, 0, 0, 500, 1300); heaven(e, V, 0., f.t, .4, stars=.9, moon=(260, 220), seed=3); e.t = np.where(yy > 500, .05, e.t).astype(np.float32); r = np.random.default_rng(4); L = [(r.uniform(-90, 90), r.uniform(46, 240), r.uniform(9, 16), r.uniform(12, 46), i) for i in range(70)] + [(-7, 60, 14, 26, 99)]

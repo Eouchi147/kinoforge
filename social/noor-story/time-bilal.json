@@ -1,186 +1,186 @@
 {
- "end": 86.36,
+ "end": 85.82,
  "cuts": [
-  8.88,
-  16.46,
-  24.85,
-  36.31,
-  44.8,
-  52.65,
-  62.12,
-  66.9,
-  75.34
+  9.16,
+  16.27,
+  24.8,
+  35.33,
+  44.12,
+  51.8,
+  61.71,
+  66.15,
+  74.32
  ],
  "on": {},
  "quiet": [],
- "black": 81.26,
- "title": 82.06,
+ "black": 80.72,
+ "title": 81.52,
  "say": [
   [
    0.09,
-   3.05,
+   2.02,
    "They gave a man to the children of the city,",
    "أعطوا رجلًا لصبيان مكة،"
   ],
   [
-   3.11,
-   4.99,
+   2.08,
+   4.17,
    "to lead him through the streets.",
    "يطوفون به في شعابها."
   ],
   [
-   5.05,
-   8.56,
+   4.23,
+   8.84,
    "And he kept saying one word. One. One.",
    "وهو يقول: أحدٌ أحد."
   ],
   [
-   9.07,
-   12.62,
+   9.35,
+   12.83,
    "He was a slave, in a city of hundreds of idols.",
    "كان عبدًا في مدينة فيها مئات الأصنام."
   ],
   [
-   12.68,
-   16.14,
+   12.89,
+   15.95,
    "And he had said: there is only one God.",
    "وكان يقول: لا إله إلا الله وحده."
   ],
   [
-   16.65,
-   18.53,
+   16.46,
+   17.91,
    "So they dressed him in iron,",
    "فألبسوه درعًا من حديد،"
   ],
   [
-   18.59,
-   20.74,
+   17.97,
+   20.61,
    "and left him in the burning sun.",
    "وصهروه في الشمس."
   ],
   [
-   20.8,
-   23.49,
+   20.67,
+   23.16,
    "He would not say what they wanted to hear.",
    "فلم يقل لهم ما أرادوا."
   ],
   [
-   23.55,
-   24.53,
+   23.22,
+   24.48,
    "One.",
    "أحدٌ أحد."
   ],
   [
-   25.04,
-   28.05,
+   24.99,
+   27.21,
    "A friend of the Prophet, peace be upon him,",
    "ثم اشتراه أبو بكر، صاحب النبي ﷺ،"
   ],
   [
-   28.11,
-   30.58,
+   27.27,
+   29.7,
    "bought this man, and set him free.",
    "وأعتقه."
   ],
   [
-   30.64,
-   33.6,
+   29.76,
+   32.02,
    "And the second leader of the Muslims used to say:",
    "وكان عمر يقول:"
   ],
   [
-   33.66,
-   35.99,
+   32.08,
+   35.01,
    "our master set our master free.",
    "أبو بكر سيّدنا، وأعتق سيّدنا."
   ],
   [
-   36.5,
-   40.59,
+   35.52,
+   39.5,
    "In their new city, the Muslims needed a way to call to prayer.",
    "وفي المدينة، احتاج المسلمون إلى ما يجمعهم للصلاة."
   ],
   [
-   40.65,
-   44.48,
+   39.56,
+   43.8,
    "Some said: a bell. Some said: a horn.",
    "قال بعضهم: ناقوس. وقال بعضهم: بوق."
   ],
   [
-   44.99,
-   46.6,
+   44.31,
+   45.9,
    "The Prophet said to him:",
    "فقال له النبي ﷺ:"
   ],
   [
-   46.66,
-   48.32,
+   45.96,
+   47.87,
    "stand up, and call.",
    "قم فنادِ بالصلاة."
   ],
   [
-   48.38,
-   50.21,
+   47.93,
+   49.27,
    "The voice they had tried to silence",
    "الصوت الذي أرادوا إسكاته"
   ],
   [
-   50.27,
-   52.33,
+   49.33,
+   51.48,
    "now woke a whole city.",
    "صار يوقظ مدينة كاملة."
   ],
   [
-   52.84,
-   55.58,
+   51.99,
+   55.32,
    "At one dawn prayer, the Prophet asked him:",
    "وذات يوم، عند صلاة الفجر، قال له النبي ﷺ:"
   ],
   [
-   55.64,
-   58.6,
+   55.38,
+   57.94,
    "what is the deed you have the most hope in?",
    "يا بلال، حدّثني بأرجى عمل عملته في الإسلام،"
   ],
   [
-   58.66,
-   61.8,
+   58.0,
+   61.39,
    "For I heard your footsteps before me in Paradise.",
    "فإني سمعت دفّ نعليك بين يديّ في الجنة."
   ],
   [
-   62.31,
-   64.19,
+   61.9,
+   63.87,
    "He did not mention the iron.",
    "لم يذكر الحديد."
   ],
   [
-   64.25,
-   66.58,
+   63.93,
+   65.83,
    "He did not mention the sun.",
    "ولم يذكر الشمس."
   ],
   [
-   67.09,
-   70.69,
+   66.34,
+   70.32,
    "He said: whenever I wash, by day or by night,",
    "قال: لم أتطهّر طهورًا في ساعة ليل أو نهار،"
   ],
   [
-   70.75,
-   75.02,
+   70.38,
+   74.0,
    "I pray after it, as much as God has written for me.",
    "إلا صلّيت بذلك الطهور ما كُتب لي أن أصلّي."
   ],
   [
-   75.53,
-   77.73,
+   74.51,
+   76.86,
    "A small thing, done every time.",
    "عمل صغير، لا يتركه أبدًا."
   ],
   [
-   77.79,
-   80.39,
+   76.92,
+   79.85,
    "And his steps were heard in Paradise.",
    "وخُطاه تُسمع في الجنة."
   ]

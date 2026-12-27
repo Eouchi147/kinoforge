@@ -5,8 +5,7 @@ def rings(e, V, X, Z, t, up=3.4, n=5, reach=70, k=1.):  # a voice that goes out 
     for i in range(n): q = (t * .30 + i / n) % 1; P = [V.xy(X + reach * q * math.cos(a), max(V.z + .4, Z + reach * q * math.sin(a)), up)[:2] for a in np.linspace(0, 6.283, 90)]; e.line(np.clip(P, -4000, 4000), round(max(3, 12 * (1 - q))), int(255 * k * (1 - q) ** .5 * min(1, q * 9)))
 @pic(push=(1, 1.05, 540, 900))
 def _(e, u):
-    V = View(0, .7, .5 * u, .05, 900, 1500); heaven(e, V, 1., f.t, .15, seed=3); flat(e, V, tone=(.3, 1.)); street(e, V, 4.6, 7, 1., 4); P = [V.xy(x, z)[:2] for x, z in [(.5, 1.6), (.2, 4), (-.3, 7), (.1, 11), (.9, 16), (1.6, 22)]]
-    for j, o in enumerate((-.6, 0, .55)): Q = [V.xy(x + o * (1 + .3 * math.sin(z)), z)[:2] for x, z in [(.3, 1.9), (.2, 4), (-.2, 7), (.1, 11), (.9, 16), (1.3, 22)]]; steps_(e, Q, .8, bare=True)
+    V = View(0, .7, .5 * u, .05, 900, 1500); heaven(e, V, 1., f.t, .15, seed=3); flat(e, V, tone=(.3, 1.)); street(e, V, 4.6, 7, 1., 4)
     X, Y, k = V.xy(.9 + .3 * u, 14 + 2.2 * u); dust(e, X, Y, 340, 210, .8 * (1 - min(1, u / 12)), 3); dust(e, 420, 1290, 700, 260, .55 * math.exp(-u * .35), 5)
 @pic(push=(1.04, 1, 540, 900))
 def _(e, u): turn(e, 'and', lambda e: hundreds(e, u), lambda e: roofs(e, u), 1.4, -.8)  # the words of God's oneness stand under the open sky, not under the idols
@@ -29,21 +28,20 @@ def _(e, u):
     s = 1 - 2 * min(1, u / 9); m = np.clip(np.sin((xx + s * 300) / 260 + yy / 400) * 2, 0, 1); e.t *= (1 - .18 * m * (yy > 480))
 @pic(push=(1, 1.05, 540, 850))
 def _(e, u):
-    k = on('call', 1.2); d = .16 + .5 * on('voice', 5); V = View(0, 13, -4, 0, 520, 1350); heaven(e, V, d, f.t, .4, seed=6, stars=max(0, .8 - d * 1.6), sun=(200, 560) if d > .5 else None); flat(e, V, tone=(.05, .25 + .8 * d), rough=.05); town(e, V, 40, (-44, 38), (34, 130), .22 + .9 * d, 7, lamp=on('woke', 1.5), open_=on('woke', 2.), gap=lambda x, z: abs(x) < 7 and z < 44); cube(e, V, -4.6, 16, 9.2, 8, 5.6, 0, .35 + .8 * d, 5, open_=k); rings(e, V, 0, 20, max(0, since('call')), 5.6, 6, 90, k * (1 - .5 * d))
+    k = on('call', 1.2); d = .16 + .5 * on('voice', 5); V = View(0, 13, -4, 0, 520, 1350); heaven(e, V, d, f.t, .4, seed=6, stars=max(0, .8 - d * 1.6)); flat(e, V, tone=(.05, .25 + .8 * d), rough=.05); town(e, V, 40, (-44, 38), (34, 130), .22 + .9 * d, 7, lamp=on('woke', 1.5), open_=on('woke', 2.), gap=lambda x, z: abs(x) < 7 and z < 44); cube(e, V, -4.6, 16, 9.2, 8, 5.6, 0, .35 + .8 * d, 5, open_=k); rings(e, V, 0, 20, max(0, since('call')), 5.6, 6, 90, k * (1 - .5 * d))
 @pic(push=(1, 1.06, 540, 950))
 def _(e, u):
     V = mosque(e, up=2.4, hz=560, lit=.6)
     for j in range(5, -1, -1):
         for i in range(-2, 3): z = 6.3 + 1.7 * j; quad(e, V, [(i * 1.05 - .42, z, .01), (i * 1.05 + .42, z, .01), (i * 1.05 + .42, z + 1.25, .01), (i * 1.05 - .42, z + 1.25, .01)], .55 + .1 * ((i + j) % 2), lambda X, Y: X * .8 + Y * .5, 3)
-    x, y, k = V.xy(.9, 5.0); put(e, flatsandals(), x, y, h=200, rot=8, mid=True, lit=1.)
 @pic(push=(1.05, 1, 540, 1000))
 def _(e, u):
-    V = View(0, 1.5, 0, 0, 660); heaven(e, V, .9, f.t, .3, seed=8); flat(e, V, tone=(.25, 1.), far=900); x, y, k = V.xy(1.4, 13); put(e, ironshirt(), x, y, h=150, rot=66, lit=1., edge=1); [cube(e, V, X, 60 + 6 * i, 7, 8, 4, 0, .95, i) for i, X in enumerate((-26, -17, -9))]; e.t = np.where(yy < 1040, e.t * .55 + .42, e.t).astype(np.float32); e.o = np.where(yy < 1040, e.o * .5, e.o).astype(np.uint8); e.fill(arc(585, 1105, 260, 130, 0, 6.283, 50), .3, soft=22); put(e, flatsandals(), 540, 1060, h=400, rot=6, mid=True, lit=1.05)
+    V = View(0, 1.5, 0, 0, 660); heaven(e, V, .9, f.t, .3, seed=8); flat(e, V, tone=(.25, 1.), far=900); [cube(e, V, X, 60 + 6 * i, 7, 8, 4, 0, .95, i) for i, X in enumerate((-26, -17, -9))]; e.fill(arc(600, 1120, 330, 90, 0, 6.283, 50), .3, soft=22); put(e, ironshirt(), 540, 930, h=520, rot=62, mid=True, lit=1.); gale(e, f.t, .5, 60)
 @pic(push=(1, 1.06, 560, 950))
 def _(e, u):
     k = on('wash', 1.4, -.3); z = 1 - on('pray', 1.2); table(e, 1130, .62, .40); bowl(e, 640, 1240, 260); e.fill(arc(640, 1040, 236, 46, 0, 6.283, 60), lambda X, Y: .62 + .3 * np.sin(np.hypot(X - 640, (Y - 1040) * 5) / 13 - f.t * 6) * z * k, lambda X, Y: Y + 4 * np.sin(X / 30 + f.t * 2) * z, edge=3); put(e, prop('jug'), 330 + 60 * k, 860 - 40 * k, h=470, rot=52 * k * z, mid=True, lit=1.05)
     if k > .7 and z > .1: e.fill(curve([(560, 760), (600, 800), (626, 900), (634, 1036), (650, 1036), (648, 890), (622, 780), (580, 742)], 40), 1.02, lambda X, Y: X + 4 * np.sin(Y / 20 - f.t * 16), edge=3)
 @pic(push=(1, 1.07, 700, 760))
 def _(e, u):
-    V = View(-.4, 1.6, 0, .1, 760, 1350); heaven(e, V, 0., f.t, .3, stars=1., moon=(250, 230), seed=5); flat(e, V, tone=(.03, .30)); street(e, V, 5.2, 7, .30, 11); x, y, k = V.xy(2.3, 7.5, 2.1); e.fill([(700, 690), (800, 676), (800, 800), (700, 806)], 1.05, lambda X, Y: Y, edge=5); e.line([(750, 684), (750, 803)], 5); e.lamp(750, 740, 260, .85); P = [(530, 1500), (560, 1330), (600, 1180), (640, 1060), (670, 960)]; steps_(e, P, .9, n=u * 1.5, dk=.03)
+    V = View(0, 13, -4 + .5 * u, 0, 520, 1350); heaven(e, V, .10, f.t, .4, seed=6, stars=.9, moon=(820, 230)); flat(e, V, tone=(.04, .34), rough=.05); town(e, V, 44, (-44, 38), (20, 130), .34, 7, lamp=min(1., .25 + u / 5)); [palm(e, *V.xy(X, Z)[:2], 7 * V.xy(X, Z)[2], f.t, .02, i) for i, (X, Z) in enumerate(((-12, 24), (12, 27), (-3, 44)))]
 finish()

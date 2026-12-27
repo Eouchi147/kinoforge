@@ -27,8 +27,6 @@ def _(e, u):
 @pic(push=(1, 1.04, 560, 1000))
 def _(e, u):
     V = ground_(e, .55, day=.78, seed=47, tone=(.05, .95)); lunch(e, V, .20, 4.1)
-    for i, (x, z) in enumerate(((1.12, 3.5), (1.44, 3.95), (1.22, 4.5), (1.50, 5.1))):
-        for c, a_, b_, t_ in ((.09, .075, .13, .34), (-.12, .06, .065, .42)): X, Y, s = V.xy(x + .1 * c, z + c * 1.6); e.fill(arc(X, Y, a_ * s, b_ * s * .62, 0, 6.283, 30), t_ + .06 * i, lambda X, Y: Y * 1.1 + X * .15, edge=0, soft=2); e.line(arc(X, Y, a_ * s, b_ * s * .62, .1, 3.0, 16), 2, 150)
 @pic(push=(1, 1.08, 700, 950))
 def _(e, u):
     ground_(e, .55, up=.7, hz=640, day=.95, seed=47); put(e, foodbowl(1), 360, 1330, h=440, lit=1.05); put(e, prop('cup'), 850, 1300, h=360, lit=1.05); q = min(1., max(0., u - .7) / 3.2); y = 1015 + 210 * q ** 1.6; x = 800 + 12 * math.sin(q * 5); e.line([(800 + 12 * math.sin(a * 5), 1005 + 210 * a ** 1.6) for a in np.linspace(0, q, 14)], 5, 60); e.fill([(x, y - 34), (x + 13, y - 6), (x + 14, y + 8), (x, y + 20), (x - 14, y + 8), (x - 13, y - 6)], 1.04, lambda X, Y: X, edge=4)

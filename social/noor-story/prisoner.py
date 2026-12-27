@@ -28,9 +28,6 @@ def _(e, u):
 @pic(push=(1.0, 1.07, 540, 780))
 def _(e, u):
     V = mosque(e, up=2.2, hz=600, lit=.88); bars(e, 520 + 5 * u, 1040, .8)
-    for z in (16.5, 13.4, 10.7): 
-        for i in (-1, 0, 1): x = i * 1.75; P = [(x - .74, z - .72), (x + .74, z - .72), (x + .74, z + .72), (x - .74, z + .72)]; quad(e, V, [(a, b, .01) for a, b in P], .60 + .10 * (i % 2), lambda X, Y: X + 6 * np.sign(np.sin(Y / 5.)), 4); [quad(e, V, [(x - .74, z + o, .02), (x + .74, z + o, .02), (x + .74, z + o + .1, .02), (x - .74, z + o + .1, .02)], .24, None, 0) for o in (-.6, .5)]
-    pairs(e, V, [(-.95 + .48 * (i % 2) - (0 if i < 4 else .1), 20.6 - .7 * (i // 2), 20 * (-1) ** i) for i in range(4)] + [(.75 + .48 * (i % 2), 20.4 - .7 * (i // 2), 14 * (-1) ** i) for i in range(4)], .34, 1.)
     X, Y, s = V.xy(-.95, 6.2); quad(e, V, [(-1.9, 5.5, .01), (-.1, 5.5, .01), (-.1, 6.9, .01), (-1.9, 6.9, .01)], .98, lambda X, Y: Y + X * .1, 5); b = on('see~2', .7, -.5); [loaf(e, *V.xy(x, z, .04)[:2], r * s) for x, z, r in ((-1.35, 6.5, .27), (-.62, 6.4, .25), (-.98, 5.9, .28))]
     X, Y, s = V.xy(1.12, 5.9); g = np.exp(-((xx - X) / 210) ** 2 - ((yy - Y) / 66) ** 2) * (e.t > .1); e.t = np.clip(e.t + .5 * g, 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .5 * g).astype(np.float32); put(e, lying_cat(), X, Y + 20, h=(.62 + .008 * math.sin(f.t * 2.2)) * s, lit=1.)
 @pic(push=(1.12, 1.3, 540, 900))
@@ -42,13 +39,11 @@ def _(e, u):
     L = [(y + (1238 - 16 * i - y) * e_(k * 1.5 - .1 * (4 - i)) ** 2, a + (58 + 26 * ((i * 2) % 3)) * e_(k * 1.5 - .1 * (4 - i)), b + 8 * k) for i, (y, a, b) in enumerate(R)]; coils(e, x, r, L, 36, .8, 'back'); trunk(e, x, r, 1240, .95); coils(e, x, r, L, 36, 1.02)
     P = curve([(x + 150, 1262), (x + 260, 1300), (x + 380, 1256), (x + 470, 1290), (x + 560, 1262)], 60, False); n = int(60 * e_((u - 1.7) / 1.2)); n > 4 and cord(e, [tuple(p) for p in P[:n]], 30)
 def well_(e, x, y, s): e.fill(arc(x, y, 1.0 * s, .30 * s, 0, 6.283, 40), .05, edge=4); q = np.linspace(0, math.pi, 30); O = [(x + 1.12 * s * math.cos(a), y + .36 * s * math.sin(a)) for a in q]; e.fill(O + [(a, b + .55 * s) for a, b in O[::-1]], .74, lambda X, Y: Y + 5 * np.sign(np.sin(X / (.16 * s))), edge=5); e.line([(a, b + .28 * s) for a, b in O], 4); e.line(arc(x, y, 1.12 * s, .36 * s, 0, 6.283, 40), 6); [e.fill([(x + d * .95 * s - 6, y), (x + d * .95 * s + 6, y), (x + d * .95 * s + 5, y - 1.7 * s), (x + d * .95 * s - 5, y - 1.7 * s)], .3, edge=3) for d in (-1, 1)]; e.line([(x - 1.05 * s, y - 1.66 * s), (x + 1.05 * s, y - 1.66 * s)], max(4, int(.09 * s))); e.line([(x, y - 1.64 * s), (x, y - .1 * s)], 4)
-@pic(push=(1, 1.07, 640, 760))
+@pic(push=(1, 1.34, 700, 640))
 def _(e, u):
     q = lambda X, Z: .5 * fbm(X, Z, 26) * step(10, 30, Z) + 50 * step(130, 340, Z) * ridges(X, Z, 170, 6, .5, 3); V = cam(q, up=3.4, hz=560, f=1250); heaven(e, V, .92, f.t, .4, seed=112); land(e, V, q, sun=(-.6, .45, -.2), far=3000, haze=2000, tone=(.16, 1.)); w = lambda z: V.xy(-1.2 + .02 * z, z, ground(q, -1.2 + .02 * z, z) + .02); e.fill([(w(z)[0] - .9 * w(z)[2], w(z)[1]) for z in np.geomspace(3.0, 110, 40)] + [(w(z)[0] + .9 * w(z)[2], w(z)[1]) for z in np.geomspace(3.0, 110, 40)[::-1]], 1.02, lambda X, Y: Y, edge=0)
     for x, z, h, i in ((9.5, 33, 8, 1), (3.2, 31, 7.4, 2), (7.2, 27, 7, 3), (11.6, 25, 8.4, 4), (2.6, 24.5, 6.6, 5)): X, Y, s = V.xy(x, z, ground(q, x, z)); palm(e, X, Y, h * s, f.t, .10, i)
     [stand(e, V, q, bush(i, 1.), x, z, 1.2, lit=.95) for i, (x, z) in enumerate(((4.4, 25.5), (8.9, 23.6), (10.4, 27)))]; X, Y, s = V.xy(5.3, 21.5, ground(q, 5.3, 21.5)); well_(e, X, Y, .95 * s)
-    P = np.array(curve([(-1.2, 3.4), (-1.0, 6), (-.9, 10), (-.3, 14), (1.6, 17.3), (3.6, 19.6), (4.3, 20.6)], 160, False)); d = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; n = int(min(d[-1] / .66, 2 + 30 * e_(u / 4.2)))
-    for z, x in sorted([(np.interp(i * .66, d, P[:, 1]), np.interp(i * .66, d, P[:, 0]) + .15 * (1 if i % 2 else -1)) for i in range(n)] + [(np.interp(d[-1] - i * .66, d, P[:, 1]), np.interp(d[-1] - i * .66, d, P[:, 0]) + .95 + .15 * (1 if i % 2 else -1)) for i in range(int(d[-1] / .66 * on('walked', 1.5, -1.)))], reverse=True): X, Y, s = V.xy(x, z, ground(q, x, z) + .01); Y < 1345 and [e.fill(arc(X, Y - o * s * 1.4 / z, max(1.6, a_ * s), max(1.4, b_ * s * 3.4 / z), 0, 6.283, 16), .08, edge=0) for o, a_, b_ in ((.25, .09, .15), (0, .075, .08))]
 @pic(push=(1, 1.16, 540, 600))
 def _(e, u): d = e_(u / 5.); mosque(e, x=.0, up=2.3, hz=540, lit=.62 + .32 * d); bars(e, 470 - 80 * d, 1040, .35 + .5 * d)  # the words of faith stand over an empty, quiet floor
 @pic(push=(1, 1.09, 540, 740), words='light')

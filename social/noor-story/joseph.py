@@ -51,5 +51,5 @@ def _(e, u):
     turn(e, 'touched', A, B2, 1.4, -1.)
 @pic(push=(1, 1.06, 540, 760))
 def _(e, u):
-    k = on('light', 2.5, -1.5); V = View(0, 1.7, 0, 0, 1120); heaven(e, V, .35 + .6 * k, f.t, .6, seed=12, sun=(760, 950 - 120 * k)); land(e, V, h0, sun=(.5, .3, .6), far=3000, haze=2500, tone=(.10, 1.)); stones(e, V, h0, 40); line_(e, 380, f.t, shirt(), 700, lit=.9)
+    k = on('light', 2.5, -1.5); V = View(0, 1.7, 0, 0, 1120); heaven(e, V, .35 + .6 * k, f.t, .6, seed=12); land(e, V, h0, sun=(.5, .3, .6), far=3000, haze=2500, tone=(.10, 1.)); stones(e, V, h0, 40); line_(e, 380, f.t, shirt(), 700, lit=.9)
 finish()

@@ -33,7 +33,7 @@ def _(e, u):
 @pic(push=(1, 1, 540, 800))
 def _(e, u):
     V = hill(e, z=HZ - 40 - .4 * u, up=5, hz=720, f_=1900, sun=(-.8, .35, .2), day=.8); bows(e, V, show=lambda i: 1. if i % 6 == 2 or i in (24, 25) else 0., lean=lambda i: 12 * math.sin(i))
-    for j in range(7): P = [V.xy(X, Z, ground(h, X, Z))[:2] for X, Z in [(-12 + 4 * j + 2.2 * q * (j - 3) * .5 + .5 * math.sin(q * 3 + j), HZ - 4 - 20 * q) for q in np.linspace(0, 1, 12)]]; steps_(e, P, .42, dk=.2)
+    d = on('horsemen', 3., -4.); [dust(e, *V.xy(-12 + 4 * j, HZ - 8 - 9 * d, ground(h, -12 + 4 * j, HZ - 8 - 9 * d))[:2], 190, 70, .5 * d * (1 - .1 * j), j, .9) for j in range(7)]
     k = since('horsemen')
     if k: [dust(e, *V.xy(-8 + 4.6 * k - 4 * i, HZ - 22, ground(h, -8, HZ - 22))[:2], 300, 110, .6, i) for i in range(4)]; [stand(e, V, h, prop('horse'), -7 + 4.6 * k - 2.6 * (i // 2) - (i % 2) * 1.2, HZ - 22 + 3 * (i % 2) + 1.2 * math.sin(i * 2), 2.5, up=.12 * abs(math.sin(f.t * 9 + i * 1.3)), rot=3 * math.sin(f.t * 9 + i), lit=.7, sh=.3) for i in range(9, -1, -1)]
 @pic(push=(1, 1.07, 540, 900))
@@ -57,5 +57,5 @@ def _(e, u):
     x, y, k = V.xy(0, V.z + 8.2, ground(h, 0, V.z + 8.2)); fire(e, x, y, 150, f.t)
     [stand(e, V, h, foodbowl() if i % 2 else prop('cushion'), X, Z, .34 if i % 2 else .7, lit=.85, sh=.3) for X, Z, i in L if Z < V.z + 8.2 - 1e-6 and i != 4]
 @pic(push=(1, 1, 540, 800))
-def _(e, u): V = hill(e, z=22 + .4 * u, up=1.3, hz=1010, f_=1500, day=.95, sun=(-.7, .4, .1), clouds=.45); bows(e, V); steps_(e, [V.xy(X, Z, ground(h, X, Z))[:2] for X, Z in [(2.2 * math.sin(q * 3), V.z + 4 + 36 * q) for q in np.linspace(0, 1, 16)]], .8, dk=.25)
+def _(e, u): V = hill(e, z=22 + .4 * u, up=1.3, hz=1010, f_=1500, day=.95, sun=(-.7, .4, .1), clouds=.45); bows(e, V)
 finish()

@@ -1,183 +1,183 @@
 {
- "end": 107.2,
+ "end": 105.66,
  "cuts": [
-  7.8,
-  16.51,
-  26.35,
-  52.12,
-  62.72,
-  74.38,
-  90.31
+  7.69,
+  16.48,
+  25.8,
+  51.6,
+  63.07,
+  75.16,
+  89.57
  ],
  "on": {},
  "quiet": [
   [
-   28.62,
-   51.32
+   28.1,
+   50.8
   ]
  ],
- "black": 102.1,
- "title": 102.9,
+ "black": 100.56,
+ "title": 101.36,
  "say": [
   [
    0.09,
-   2.24,
+   1.62,
    "Everybody was happy to see it coming.",
    "فرحوا جميعًا حين رأوه قادمًا."
   ],
   [
-   2.3,
-   4.77,
+   1.68,
+   4.45,
    "A cloud, after a long dry time.",
    "سحاب، بعد قحط طويل."
   ],
   [
-   4.83,
-   7.48,
+   4.51,
+   7.37,
    "Here comes our rain, they said.",
    "قالوا: هذا عارض ممطرنا."
   ],
   [
-   7.99,
-   10.46,
+   7.88,
+   10.31,
    "They were strong, and they knew it.",
    "كانوا أقوياء، ويعرفون ذلك."
   ],
   [
-   10.52,
-   12.67,
+   10.37,
+   13.07,
    "On every hill they built something big.",
    "وبنوا على كل مرتفع بناءً عظيمًا."
   ],
   [
-   12.73,
-   16.19,
+   13.13,
+   16.16,
    "They used to say: who is stronger than us?",
    "وكانوا يقولون: من أشدّ منّا قوة؟"
   ],
   [
-   16.7,
-   19.12,
+   16.67,
+   18.8,
    "One of their own people had warned them.",
    "وكان واحد منهم قد أنذرهم."
   ],
   [
-   19.18,
-   21.92,
+   18.87,
+   21.95,
    "Worship God alone. I am afraid for you.",
    "ألّا تعبدوا إلا الله، إني أخاف عليكم."
   ],
   [
-   21.98,
-   26.03,
+   22.01,
+   25.48,
    "They told him: then bring it, this thing you promise.",
    "فقالوا له: فأتنا بما تعدنا."
   ],
   [
-   26.54,
-   28.6,
+   25.99,
+   28.08,
    "And the cloud came closer.",
    "واقترب السحاب."
   ],
   [
-   52.31,
-   53.65,
+   51.79,
+   53.32,
    "It was a wind.",
    "كانت ريحًا."
   ],
   [
-   53.71,
-   56.13,
+   53.38,
+   56.35,
    "It screamed for seven nights and eight days.",
    "ريحًا صرصرًا، سبع ليالٍ وثمانية أيام."
   ],
   [
-   56.19,
-   58.88,
+   56.41,
+   59.49,
    "The strong men lay there like hollow palm trees.",
    "فصار الأقوياء صرعى كأنهم أعجاز نخل خاوية."
   ],
   [
-   58.94,
-   62.4,
+   59.55,
+   62.75,
    "In the end, only their houses could be seen.",
    "فأصبحوا لا يُرى إلا مساكنهم."
   ],
   [
-   62.91,
-   65.7,
+   63.26,
+   67.27,
    "Many centuries later. Another town, another cloud.",
    "وبعد قرون طويلة، مدينة أخرى، وغيم آخر."
   ],
   [
-   65.76,
-   68.23,
+   67.33,
+   69.39,
    "Again, people are happy to see it.",
    "ومرة أخرى، فرح الناس به."
   ],
   [
-   68.29,
-   70.76,
+   69.45,
+   71.59,
    "But the Prophet, peace be upon him,",
    "أما النبي ﷺ"
   ],
   [
-   70.82,
-   74.06,
+   71.65,
+   74.83,
    "goes in, and out, and in again.",
    "فيدخل ويخرج، ويُقبل ويُدبر."
   ],
   [
-   74.57,
-   78.44,
+   75.34,
+   79.41,
    "His wife says: people see a cloud, and they are happy.",
    "فقالت زوجته: إن الناس إذا رأوا الغيم فرحوا،"
   ],
   [
-   78.5,
-   81.73,
+   79.47,
+   81.92,
    "But I can see in your face that you are not.",
    "وأراك إذا رأيته عُرف في وجهك الكراهية."
   ],
   [
-   81.79,
-   85.34,
+   81.98,
+   84.98,
    "He says: how can I be sure what is inside it?",
    "فقال: ما يؤمنّي أن يكون فيه عذاب؟"
   ],
   [
-   85.4,
-   87.01,
+   85.04,
+   86.27,
    "Some people saw their punishment,",
    "قد رأى قوم العذاب،"
   ],
   [
-   87.07,
-   89.99,
+   86.33,
+   89.25,
    "and they said: here comes our rain.",
    "فقالوا: هذا عارض ممطرنا."
   ],
   [
-   90.5,
-   93.51,
+   89.76,
+   93.05,
    "Then the rain falls, and the worry leaves him.",
    "فإذا أمطرت السماء انكشف عنه همّه."
   ],
   [
-   93.57,
-   96.85,
+   93.11,
+   95.1,
    "And when he saw the rain, he used to say:",
    "وكان يقول إذا رأى المطر:"
   ],
   [
-   96.91,
-   97.44,
+   95.16,
+   96.46,
    "Mercy.",
    "رحمة."
   ],
   [
-   97.5,
-   101.23,
+   96.52,
+   99.69,
    "When you hear rain on your window, say it too.",
    "فإذا سمعت المطر على نافذتك، فقلها أنت أيضًا."
   ]

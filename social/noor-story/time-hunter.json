@@ -1,200 +1,200 @@
 {
- "end": 96.83,
+ "end": 91.74,
  "cuts": [
-  5.54,
-  16.78,
-  21.51,
-  28.01,
-  36.4,
-  44.79,
-  55.22,
-  61.99,
-  70.97,
-  79.9,
-  87.8
+  5.09,
+  15.27,
+  19.57,
+  25.79,
+  33.18,
+  41.41,
+  51.54,
+  57.66,
+  66.64,
+  74.77,
+  82.23
  ],
  "on": {},
  "quiet": [],
- "black": 91.73,
- "title": 92.53,
+ "black": 86.64,
+ "title": 87.44,
  "say": [
   [
    0.09,
-   3.1,
+   2.96,
    "He left by the back door, with his spear.",
    "خرج من خلف البيت، ومعه رمحه."
   ],
   [
-   3.16,
-   5.22,
+   3.02,
+   4.77,
    "Nobody was supposed to know.",
    "ولم يُرد أن يعلم به أحد."
   ],
   [
-   5.73,
-   9.01,
+   5.28,
+   8.72,
    "A man had said: I saw travellers by the coast.",
    "كان رجل قد قال: رأيت مسافرين بالساحل،"
   ],
   [
-   9.07,
-   11.49,
+   8.78,
+   10.64,
    "I think it is Muhammad and his friends.",
    "أُراها محمدًا وأصحابه."
   ],
   [
-   11.55,
-   16.46,
+   10.7,
+   14.95,
    "He knew it was. And he said: no, those are other people.",
    "فعرف أنهم هم، وقال: ليسوا بهم."
   ],
   [
-   16.97,
-   21.19,
+   15.46,
+   19.25,
    "There was a fortune on the head of each of the two men.",
    "وكانت المكافأة على كل واحد منهما ثروة."
   ],
   [
-   21.7,
-   23.9,
+   19.77,
+   22.4,
    "He rode fast. He came close.",
    "ركب فرسه مسرعًا، حتى دنا منهم."
   ],
   [
-   23.96,
-   27.69,
+   22.46,
+   25.47,
    "And his horse stumbled, and he fell to the ground.",
    "فعثرت به فرسه، فخرّ عنها."
   ],
   [
-   28.2,
-   31.43,
+   25.98,
+   28.96,
    "He took out the arrows he used to ask for luck.",
    "فأخرج الأزلام التي كان يستقسم بها."
   ],
   [
-   31.49,
-   34.23,
+   29.02,
+   31.26,
    "Shall I harm them? The answer was no.",
    "أضرّهم أم لا؟ فخرج الذي يكره: لا."
   ],
   [
-   34.29,
-   36.08,
+   31.32,
+   32.86,
    "He rode on anyway.",
    "فعصى الأزلام، وركب."
   ],
   [
-   36.59,
-   38.69,
+   33.37,
+   35.26,
    "Now he was so close that he heard",
    "واقترب حتى سمع"
   ],
   [
-   38.75,
-   42.08,
+   35.32,
+   38.94,
    "the Prophet, peace be upon him, reciting the Qur'an.",
    "قراءة النبي ﷺ للقرآن."
   ],
   [
-   42.14,
-   44.47,
+   39.0,
+   41.09,
    "The Prophet did not look back.",
    "والنبي ﷺ لا يلتفت."
   ],
   [
-   44.98,
-   48.53,
+   41.6,
+   44.99,
    "And the horse sank into the ground, up to its knees.",
    "فغاصت يدا الفرس في الأرض حتى بلغتا الركبتين."
   ],
   [
-   48.59,
-   51.6,
+   45.05,
+   47.71,
    "When it got out, dust went up like smoke.",
    "فلما خرجت، سطع غبار في السماء كالدخان."
   ],
   [
-   51.66,
-   54.9,
+   47.77,
+   51.22,
    "He asked the arrows again. No, again.",
    "فاستقسم ثانية، فخرج الذي يكره."
   ],
   [
-   55.41,
-   58.69,
+   51.73,
+   54.83,
    "Then the hunter called out: you are safe with me.",
    "فناداهم بالأمان."
   ],
   [
-   58.75,
-   61.67,
+   54.89,
+   57.34,
    "And they stopped, and waited for him.",
    "فوقفوا له."
   ],
   [
-   62.18,
-   64.87,
+   57.85,
+   60.45,
    "He told them what people were planning against them.",
    "وأخبرهم بما يريد الناس بهم."
   ],
   [
-   64.93,
-   67.4,
+   60.51,
+   63.0,
    "He offered them food. They took nothing.",
    "وعرض عليهم الزاد، فلم يأخذوا شيئًا."
   ],
   [
-   67.46,
-   70.65,
+   63.06,
+   66.32,
    "Only tell nobody about us, said the Prophet.",
    "إلا أن قال له النبي ﷺ: أخفِ عنّا."
   ],
   [
-   71.16,
-   73.04,
+   66.83,
+   68.36,
    "Then he asked for a letter,",
    "ثم سأله أن يكتب له"
   ],
   [
-   73.1,
-   75.25,
+   68.42,
+   70.39,
    "a promise that he would be safe.",
    "كتاب أمان."
   ],
   [
-   75.31,
-   77.73,
+   70.45,
+   72.99,
    "The hunter was asking the hunted for protection.",
    "الصيّاد يطلب الأمان من المطلوب."
   ],
   [
-   77.79,
-   79.58,
+   73.05,
+   74.45,
    "And he got it.",
    "فكُتب له."
   ],
   [
-   80.09,
-   81.7,
+   74.96,
+   76.72,
    "One of the Companions said:",
    "قال أنس:"
   ],
   [
-   81.76,
-   84.5,
+   76.78,
+   79.36,
    "in the morning, he was hunting the Prophet.",
    "كان أول النهار جاهدًا على نبي الله ﷺ،"
   ],
   [
-   84.56,
-   87.48,
+   79.42,
+   81.91,
    "In the evening, he was guarding him.",
    "وكان آخر النهار مَسلحةً له، أي حارسًا."
   ],
   [
-   87.99,
-   90.86,
+   82.42,
+   85.77,
    "One day is long enough to change sides.",
    "يوم واحد يكفي ليغيّر المرء موقفه."
   ]

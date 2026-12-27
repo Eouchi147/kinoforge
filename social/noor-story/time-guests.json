@@ -1,203 +1,203 @@
 {
- "end": 103.1,
+ "end": 104.98,
  "cuts": [
-  8.56,
-  15.11,
-  26.57,
-  34.1,
-  45.61,
-  69.44,
-  75.62,
-  81.21,
-  92.4
+  8.12,
+  15.51,
+  26.31,
+  33.68,
+  44.85,
+  69.12,
+  76.76,
+  82.75,
+  94.54
  ],
  "on": {},
  "quiet": [
   [
-   55.69,
-   68.64
+   55.37,
+   68.32
   ]
  ],
- "black": 98.0,
- "title": 98.8,
+ "black": 99.88,
+ "title": 100.68,
  "say": [
   [
    0.09,
-   2.83,
+   2.94,
    "The food is served, and nobody touches it.",
    "الطعام أمامهم، ولا أحد يلمسه."
   ],
   [
-   2.89,
-   5.85,
+   3.0,
+   5.91,
    "Abraham sees that their hands do not reach for it.",
    "ورأى إبراهيم عليه السلام أيديهم لا تصل إليه."
   ],
   [
-   5.91,
-   8.24,
+   5.97,
+   7.8,
    "And he begins to be afraid.",
    "فأوجس منهم خيفة."
   ],
   [
-   8.75,
-   10.63,
+   8.31,
+   9.88,
    "He does not know these people.",
    "لم يكن يعرفهم."
   ],
   [
-   10.69,
-   12.89,
+   9.94,
+   12.56,
    "They came in and said: peace.",
    "دخلوا عليه فقالوا: سلامًا."
   ],
   [
-   12.95,
-   14.79,
+   12.62,
+   15.19,
    "He said: peace.",
    "قال: سلام."
   ],
   [
-   15.3,
-   18.31,
+   15.7,
+   18.67,
    "Then he slipped away, and said nothing about food.",
    "ثم راغ إلى أهله، ولم يقل شيئًا عن الطعام."
   ],
   [
-   18.37,
-   22.19,
+   18.73,
+   22.44,
    "He came back with a fat roasted calf, the best he had.",
    "فجاء بعجل سمين مشويّ، من خير ماله."
   ],
   [
-   22.25,
-   26.25,
+   22.5,
+   25.99,
    "He put it close to them and asked: won't you eat?",
    "فقرّبه إليهم وقال: ألا تأكلون؟"
   ],
   [
-   26.76,
-   29.23,
+   26.5,
+   29.64,
    "In those days, an old scholar explains,",
    "قال قتادة: كانوا إذا نزل بهم ضيف"
   ],
   [
-   29.29,
-   31.39,
+   29.7,
+   31.15,
    "a guest who did not eat your food",
    "فلم يأكل من طعامهم،"
   ],
   [
-   31.45,
-   33.78,
+   31.21,
+   33.36,
    "had not come for anything good.",
    "ظنّوا أنه لم يأتِ بخير."
   ],
   [
-   34.29,
-   37.03,
+   33.87,
+   36.66,
    "Then they tell him: do not be afraid.",
    "فقالوا له: لا تخف."
   ],
   [
-   37.09,
-   39.56,
+   36.72,
+   39.45,
    "They are angels. Angels do not eat.",
    "إنهم ملائكة، والملائكة لا تأكل."
   ],
   [
-   39.62,
-   42.04,
+   39.5,
+   41.66,
    "They are on their way to another town.",
    "وهم في طريقهم إلى قرية أخرى."
   ],
   [
-   42.1,
-   45.29,
+   41.72,
+   44.53,
    "But first, they have news for this house.",
    "لكنّ معهم بشرى لهذا البيت."
   ],
   [
-   45.8,
-   48.59,
+   45.04,
+   48.2,
    "A son. And after him, a grandson.",
    "غلام، ومن بعده حفيد."
   ],
   [
-   48.65,
-   51.93,
+   48.26,
+   51.68,
    "His wife cries out: me? I am an old woman!",
    "فقالت امرأته: يا ويلتى، أألد وأنا عجوز"
   ],
   [
-   51.99,
-   53.82,
+   51.74,
+   53.58,
    "And my husband is an old man!",
    "وهذا بعلي شيخًا؟"
   ],
   [
-   53.88,
-   55.67,
+   53.64,
+   55.35,
    "And they answer her:",
    "فقالوا لها:"
   ],
   [
-   69.63,
-   71.24,
+   69.31,
+   71.97,
    "Does God's decision surprise you?",
    "أتعجبين من أمر الله؟"
   ],
   [
-   71.3,
-   75.3,
+   72.03,
+   76.44,
    "His mercy and His blessings on you, people of this house.",
    "رحمة الله وبركاته عليكم أهل البيت."
   ],
   [
-   75.81,
-   78.23,
+   76.95,
+   79.45,
    "He had put one calf on the table.",
    "كان قد وضع أمامهم عجلًا واحدًا."
   ],
   [
-   78.29,
-   80.89,
+   79.51,
+   82.43,
    "His guests left a promise of prophets.",
    "فتركوا له وعدًا بأنبياء."
   ],
   [
-   81.4,
-   83.82,
+   82.94,
+   86.23,
    "And that blessing is still on people's lips.",
    "وما زالت تلك البركة على الألسنة."
   ],
   [
-   83.88,
-   86.03,
+   86.29,
+   88.59,
    "In prayer, Muslims ask God to bless",
    "ففي الصلاة، يسأل المسلمون الله أن يبارك"
   ],
   [
-   86.09,
-   89.42,
+   88.65,
+   91.29,
    "the Prophet, peace be upon him, and his family,",
    "على النبي ﷺ وعلى آله،"
   ],
   [
-   89.48,
-   92.08,
+   91.35,
+   94.22,
    "as He blessed Abraham and his family.",
    "كما بارك على إبراهيم وآل إبراهيم."
   ],
   [
-   92.59,
-   94.2,
+   94.73,
+   96.41,
    "Take out the good plates.",
    "أخرج أجمل أطباقك."
   ],
   [
-   94.26,
-   97.13,
+   96.47,
+   99.01,
    "You never know what a guest is carrying.",
    "فأنت لا تدري ماذا يحمل إليك الضيف."
   ]

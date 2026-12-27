@@ -1,14 +1,13 @@
 from storyplaces import *
 begin('trench', ['The meal that', 'would not end'], ('Read it in Sahih al-Bukhari, 4101', 'اقرأها في صحيح البخاري ومسلم'))
-def yard(e, u, up=1.5, near=1., day=.92, hz=760, sunx=0., crowd_=0.):  # a tiny yard with a mud wall; the lane behind it fills with dust; near: how far that dust has come, 0 to 1
+def yard(e, u, up=1.5, near=1., day=.92, hz=760, sunx=0.):  # a tiny yard with a mud wall; the lane behind it fills with dust; near: how far that dust has come, 0 to 1
     V = View(0, up, 0, 0, hz, 1200); heaven(e, V, day, f.t, .45, seed=231); flat(e, V, tone=(.16, .98)); L = .5 + .5 * day
     if up > 1.9: street(e, V, 6.4, 9, .95, 23, open_=.4)
-    if crowd_ > 0: crowd(e, V, lambda X, Z: X * 0., int(420 * crowd_), (-2.8, 2.8), (14 + 34 * (1 - near), 62), 15, 1.7, (.16, .60), 1.)
     y0 = V.xy(0, 16, 2.4)[1]; [dust(e, 540 + 260 * i, y0 + 20 * (i % 2) - 40 * near, 760 + 260 * near, 170 + 190 * near, (.32 + .34 * near) * min(1, u / 1.2 + .3), 3 + i) for i in (-1, 0, 1)]
     quad(e, V, [(-9, 7.4, 0), (9, 7.4, 0), (9, 7.4, 2.05), (-9, 7.4, 2.05)], .84 * L, lambda X, Y: Y + 5 * np.sin(X / 70), 5); quad(e, V, [(-9, 7.4, 2.05), (9, 7.4, 2.05), (9, 7.9, 2.05), (-9, 7.9, 2.05)], .98, lambda X, Y: Y, 4); return V
 def potat(e, V, lid=False, steam=1., x=0., z=5.0, k=1.): X, Y, s = V.xy(x, z); cook(e, X, Y, .62 * s * k, lid, 1., steam)
 @pic(push=(1, 1, 540, 850))
-def _(e, u): k = e_((u - .9) / 3.); V = yard(e, u, 1.25 + 1.85 * k, .25 + .75 * k, hz=700 - 180 * k, crowd_=k); potat(e, V)
+def _(e, u): k = e_((u - .9) / 3.); V = yard(e, u, 1.25 + 1.85 * k, .25 + .75 * k, hz=700 - 180 * k); potat(e, V)
 def plan(e, u):  # Madinah from straight above, as on an old plan: houses, palm gardens, black stone fields; the trench along its open side
     e.t = (.93 + .05 * NF).astype(np.float32); e.v = (yy * .8 + xx * .5 + 8 * NZ).astype(np.float32); r = np.random.default_rng(12)
     for cx, s_ in ((-20, 1), (1100, -1)): m = np.clip((330 + 60 * NF + 30 * np.sin(yy / 90.) - np.abs(xx - cx)) / 26, 0, 1) * np.clip((yy - 560) / 90, 0, 1); e.t = (e.t * (1 - .42 * m) - .16 * m * (NZ > .25)).astype(np.float32); e.v = np.where(m > .5, xx * .9 + 10 * np.sin(yy / 30) + 9 * NZ, e.v).astype(np.float32)
@@ -56,12 +55,11 @@ def _(e, u): V, b = ditch_(e, u, day=.98, seed=236, z=0.); spades_(e, V, b, 0., 
 def _(e, u):
     k = on('people', 2.8, -.2); w = max(0., since('called', .2)) / .55; V, b = ditch_(e, u, up=2.9 + 5.4 * k, hz=560 - 150 * k, day=.95, seed=237); spades_(e, V, b, w, 1.05); w > .8 and k < .5 and dust(e, 760, 1180, 600, 90, .42 * max(0., 1 - (w - .8) / 3), 6)
     if k > .02:
-        r = np.random.default_rng(8); D = sorted(((5.5 + 38 * r.uniform() ** 1.2 - 1.7 * max(0., u - 1.4), r.uniform(-1, 1), i) for i in range(230)), reverse=True); q = lambda X, Z: X * 0.
-        [stand(e, V, q, person(i % 9, .13 + .05 * (i % 7)), b(z) + 1.3 * x, z, 1.7 * min(1., k * 1.6), lit=1., edge=2 if z > 14 else 3) for z, x, i in D if z > 9.4 and b(z) < 14]
+        for i in range(9): z = 40 - 4.2 * i; X, Y, s = V.xy(b(z) + 1.3, z, .5); k * 1.3 > i / 9 and dust(e, X, Y, 5.2 * s, 1.5 * s, .55 * min(1., 2 * (k * 1.3 - i / 9)), 5 + i)
 @pic(push=(1, 1.08, 540, 900))
 def _(e, u):
-    n = min(1., .15 + u / 5.); V = yard(e, 9, 2.95, .35 + .5 * n, day=.85, hz=640, crowd_=.12)
-    crowd(e, V, lambda X, Z: X * 0., int(40 + 420 * n), (-7, 7), (9.6 + 9 * (1 - n), 40), 21, 1.72, (.14, .62), 1.); [dust(e, 540 + 300 * i, V.xy(0, 22, 1.5)[1], 760, 110, .34, 6 + i) for i in (-1, 1)]
+    n = min(1., .15 + u / 5.); V = yard(e, 9, 2.95, .35 + .5 * n, day=.85, hz=640)
+    [dust(e, 540 + 300 * i, V.xy(0, 22, 1.5)[1], 760, 110, .34, 6 + i) for i in (-1, 1)]
     quad(e, V, [(-9, 7.4, 0), (9, 7.4, 0), (9, 7.4, 2.05), (-9, 7.4, 2.05)], .78, lambda X, Y: Y + 5 * np.sin(X / 70), 5); quad(e, V, [(-9, 7.4, 2.05), (9, 7.4, 2.05), (9, 7.9, 2.05), (-9, 7.9, 2.05)], .98, lambda X, Y: Y, 4); potat(e, V, z=5.6, k=.90 - .12 * n)
 @pic(push=(1, 1.06, 540, 900))
 def _(e, u): room(e, .56, 1080, day=.85, lamp=(690, 1080, 420, .6), t=f.t, seed=238, bricks=True, floor=.62); cook(e, 700, 1270, 470, True, .8, .35); put(e, coveredbowl(), 270, 1290, h=250, lit=1.05); lift(e, 70)

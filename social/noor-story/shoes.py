@@ -19,14 +19,13 @@ def _(e, u):
     turn(e, 'far', A, B2, 1.6, -.6)
 @pic(push=(1, 1.06, 560, 800))
 def _(e, u):
-    V, q = valley(e, f.t); ash(e, 250, 1240, 150); put(e, blanket(), 800, 1290, h=150, lit=.62, sh=.4); put(e, bag(), 640, 1236, h=150, lit=.5, sh=.4); put(e, prop('jar'), 930, 1190, h=170, lit=.5, sh=.4); n = int(2 + 26 * e_(u / 7.)); L = [(5.6 + .75 * i, .1 + (FX - .1) * (5.6 + .75 * i) / 60 + (.16 if i % 2 else -.16)) for i in range(n)]
-    for z, x in L[::-1]: X, Y, s = V.xy(x, z, ground(q, x, z) + .01); [e.fill(arc(X, Y - o * s * 1.9 / z, max(1.6, a_ * s), max(1.3, b_ * s * 1.9 / z), 0, 6.283, 16), .02, edge=0) or (s > 60 and e.line(arc(X, Y - o * s * 1.9 / z + 1, a_ * s * 1.1, b_ * s * 2. / z, .2, 2.94, 12), 3, 0)) for o, a_, b_ in ((.24, .10, .17), (-.06, .08, .09))]
+    V, q = valley(e, f.t); ash(e, 250, 1240, 150); put(e, blanket(), 800, 1290, h=150, lit=.62, sh=.4); put(e, bag(), 640, 1236, h=150, lit=.5, sh=.4); put(e, prop('jar'), 930, 1190, h=170, lit=.5, sh=.4)
 def night(e, tone=.34, k=0., seed=25):  # bare sand at night, from above; k: its ripples lie down in straight rows
     soil(e, tone, 0, 0, seed); e.t = (e.t * (1.0 - .35 * np.clip(np.hypot(xx - 540, yy - 800) / 1100, 0, 1))).astype(np.float32)
     if k > 0: e.v = (e.v * (1 - k) + (yy + 1.5 * NZ) * k).astype(np.float32); e.t = np.clip(e.t * (1 - k) + k * (tone * 1.05 + .11 * np.sin(yy / 132 * 6.283) ** 3), .02, 1).astype(np.float32)
-@pic(push=(1.05, 1, 540, 700))
-def _(e, u):
-    night(e); s = since('shoes', -.4); n = 14 if s > 0 else int(3 + 11 * min(1., u / max(1., u - s))); steps_(e, curve([(330, 1330), (380, 1130), (470, 940), (560, 760), (600, 560)], 90, False), 1.05, n, dk=.06)
+@pic(push=(1, 1.10, 540, 700))
+def _(e, u):  # the valley itself, from inside: rock walls on both sides, thorn bushes, the stars of a clear night
+    q = lambda X, Z: .4 * fbm(X, Z, 22) * step(8, 26, Z) + (74 * step(9, 34, np.abs(X) - .05 * Z) * step(14, 60, Z) + 70 * step(150, 300, Z)) * ridges(X, Z, 90, 6, .5, 12); V = View(0, 2.2, 1.4 * u, 0, 860, 1250); heaven(e, V, .06, f.t, .25, seed=162, stars=1.); land(e, V, q, sun=(-.6, .34, -.3), far=3000, haze=6000, tone=(.04, .44)); stones(e, V, q, 34, 5, .5); [stand(e, V, q, bush(i, 1.), x, z, 1.1, lit=.5) for i, (x, z) in enumerate(((-3.8, 15), (4.6, 19), (2.9, 12), (-6.4, 26)))]
 def pair_(e, x, y, h, lit=.8): put(e, oldsandals(), x, y, h=h, rot=-4, mid=True, lit=lit, sh=.8)
 @pic(push=(1, 1.10, 540, 800))
 def _(e, u):

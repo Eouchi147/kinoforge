@@ -1,206 +1,206 @@
 {
- "end": 102.87,
+ "end": 102.57,
  "cuts": [
-  11.63,
-  18.08,
-  26.52,
-  33.02,
-  45.07,
-  54.0,
-  60.4,
-  67.44,
-  79.0,
-  82.7,
-  90.82
+  11.29,
+  17.64,
+  26.4,
+  33.34,
+  45.7,
+  54.46,
+  60.68,
+  67.25,
+  78.25,
+  82.2,
+  91.5
  ],
  "on": {},
  "quiet": [],
- "black": 97.77,
- "title": 98.57,
+ "black": 97.47,
+ "title": 98.27,
  "say": [
   [
    0.09,
-   2.51,
+   2.5,
    "He nearly fell out of the palm tree.",
    "كاد يسقط من فوق النخلة."
   ],
   [
-   2.57,
-   6.17,
+   2.56,
+   6.44,
    "Below him, someone said: a man has come from Makkah.",
    "ومن تحته قال أحدهم: قدم اليوم رجل من مكة،"
   ],
   [
-   6.23,
-   8.11,
+   6.5,
+   8.17,
    "People say he is a prophet.",
    "يزعمون أنه نبي."
   ],
   [
-   8.17,
-   11.31,
+   8.23,
+   10.97,
    "He had been looking for that man for years.",
    "وكان يبحث عن ذلك الرجل منذ سنين."
   ],
   [
-   11.82,
-   14.56,
+   11.48,
+   14.12,
    "He was a rich man's son, in Persia.",
    "كان ابن رجل غنيّ في فارس."
   ],
   [
-   14.62,
-   17.76,
+   14.18,
+   17.32,
    "His work was to keep a holy fire burning.",
    "وكان عمله أن يوقد النار المقدّسة، فلا تنطفئ."
   ],
   [
-   18.27,
-   21.55,
+   17.83,
+   21.68,
    "One day he heard Christians pray, and stayed until sunset.",
    "وذات يوم سمع نصارى يصلّون، فبقي عندهم حتى الغروب."
   ],
   [
-   21.61,
-   23.76,
+   21.74,
+   23.67,
    "His father put chains on his feet.",
    "فقيّد أبوه رجليه."
   ],
   [
-   23.82,
-   26.2,
+   23.73,
+   26.08,
    "He got free, and ran.",
    "فألقى الحديد من رجليه، وخرج."
   ],
   [
-   26.71,
-   28.59,
+   26.59,
+   29.19,
    "He went from teacher to teacher.",
    "وتنقّل من معلّم إلى معلّم."
   ],
   [
-   28.65,
-   32.7,
+   29.25,
+   33.02,
    "Each good one, as he was dying, named the next.",
    "وكلّما حضرت الوفاة رجلًا صالحًا منهم، دلّه على آخر."
   ],
   [
-   33.21,
-   35.95,
+   33.53,
+   36.65,
    "The last one said: a prophet is coming.",
    "وقال آخرهم: قد أظلّك زمان نبي."
   ],
   [
-   36.01,
-   39.29,
+   36.71,
+   40.21,
    "Look for palm trees, between two fields of black stone.",
    "مُهاجَره أرض بين حرّتين، بينهما نخل."
   ],
   [
-   39.35,
-   42.09,
+   40.27,
+   42.72,
    "He will eat a gift, but never charity.",
    "يأكل الهدية، ولا يأكل الصدقة."
   ],
   [
-   42.15,
-   44.75,
+   42.78,
+   45.38,
    "Between his shoulders there is a sign.",
    "وبين كتفيه خاتم النبوّة."
   ],
   [
-   45.26,
-   47.68,
+   45.89,
+   48.63,
    "He paid travellers to take him to Arabia.",
    "فدفع لتجّار أن يحملوه إلى أرض العرب."
   ],
   [
-   47.74,
-   49.62,
+   48.69,
+   50.54,
    "They sold him as a slave.",
    "فظلموه، وباعوه عبدًا."
   ],
   [
-   49.68,
-   53.68,
+   50.6,
+   54.14,
    "More than ten owners passed him on, he used to say.",
    "وكان يقول إنه تداوله بضعة عشر سيّدًا."
   ],
   [
-   54.19,
-   56.56,
+   54.65,
+   56.33,
    "And one of them took him to a town",
    "حتى حمله أحدهم إلى مدينة"
   ],
   [
-   56.62,
-   60.08,
+   56.39,
+   60.36,
    "of palm trees, between two fields of black stone.",
    "ذات نخل، بين أرضين من الحجارة السوداء."
   ],
   [
-   60.59,
-   63.6,
+   60.87,
+   64.03,
    "He climbed down and asked: what did you say?",
    "نزل من النخلة يسأل: ماذا تقول؟"
   ],
   [
-   63.66,
-   67.12,
+   64.09,
+   66.93,
    "His owner hit him: get back to your work.",
    "فلكمه سيّده، وقال: أقبل على عملك."
   ],
   [
-   67.63,
-   70.64,
+   67.44,
+   70.52,
    "That night he brought some food. This is charity.",
    "فلما أمسى جاء بطعام، وقال: هذا صدقة."
   ],
   [
-   70.7,
-   74.57,
+   70.58,
+   73.97,
    "The Prophet, peace be upon him, gave it to his friends.",
    "فقدّمه النبي ﷺ لأصحابه، ولم يأكل."
   ],
   [
-   74.63,
-   78.68,
+   74.03,
+   77.93,
    "Another day: this is a gift. And the Prophet ate.",
    "وفي يوم آخر قال: هذه هدية. فأكل منها النبي ﷺ."
   ],
   [
-   79.19,
-   82.38,
+   78.44,
+   81.88,
    "Then he saw the sign, and he wept.",
    "ثم رأى الخاتم، فبكى."
   ],
   [
-   82.89,
-   85.9,
+   82.39,
+   86.52,
    "His freedom cost gold, and three hundred palm trees.",
    "وكان ثمن حريّته ذهبًا، وثلاثمئة نخلة."
   ],
   [
-   85.96,
-   88.38,
+   86.58,
+   88.91,
    "The Prophet planted them with his own hand.",
    "فغرسها النبي ﷺ بيده."
   ],
   [
-   88.44,
-   90.5,
+   88.97,
+   91.18,
    "Not one of them died.",
    "فما ماتت منها واحدة."
   ],
   [
-   91.01,
-   93.7,
+   91.69,
+   93.99,
    "They sold him on the road to the truth.",
    "باعوه وهو في طريقه إلى الحقّ."
   ],
   [
-   93.76,
-   96.9,
+   94.05,
+   96.6,
    "And that was the road that took him there.",
    "فكان ذلك الطريق هو الذي أوصله إليه."
   ]
