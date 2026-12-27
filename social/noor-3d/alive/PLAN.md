@@ -1,4 +1,6 @@
-# The long films in the living look: plan (draft of 26 Dec 2026, waits for Sam's yes to the two sample scenes)
+# The long films in the living look: plan (26 Dec 2026; Sam approved the look and the editing the same day)
+
+State 27 Dec 2026: all five films are cut on paper and built (`../films/<film>.txt`, `.over.json`): The Cave 9.8 min, The Road 11.1, The Wells of Badr 9.9, The Night of Decree 10, the Eid film 2.2. The Cave is drawn on the runners, the others on the Mac (`mac.py`: The Road, Badr, Eid, Decree in this order). Finishing: `cutfilm.py <film> words | beds | sound | pic | finish | sheet`. Dates: trailer 25 Jan, The Cave 6 Feb, The Road 14 Feb, Badr 23 Feb, Decree 27 Feb, Eid 9 Mar.
 
 Words and voices stay as they are. What changes is the picture and the edit. Rules: `README.md`.
 
@@ -24,7 +26,7 @@ Words and voices stay as they are. What changes is the picture and the edit. Rul
 Sets ready as stills (26 Dec): city and lane at night (`alive_night`), feet at the cave (`alive_mouth`), wells by day and at dusk (`alive_wells`), army (`alive_army`), street in Ramadan (`alive_street`), courtyard (`alive_court`), map (`alive_map`). Still to build: the riders over the hills and the climb to the cave (hunt), the page under the lamp.
 
 ## The four films
-- Shorter and denser: about 7 to 8 minutes each instead of 13 to 16, cut from the lines already recorded, every recitation kept. About 130 pictures a film.
+- Shorter and denser: 10 to 11 minutes each instead of 13 to 16, cut from the lines already recorded, every recitation kept. About 130 pictures a film.
 - A third of the pictures are maps, names, numbers and written words (cheap to draw), two thirds are living scenes.
 - Sets serve several films: city by day and by night, market, lane at night, hills with flocks, house from inside (things, never the family), cave and its mountain, caravan, hunt, wells, army, palm town (Madinah), street and courtyard today.
 - A verse: one calm picture, no cut, only the recitation.

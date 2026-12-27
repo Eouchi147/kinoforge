@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- - **Noor, the trailer for phones:** every scene of it also as an upright picture (`noor-3d/tall_*`, one lens a picture through `alive/tall.py`; `mac.py` draws them at 810x1440). Same cut, same voice. Cost 0.
 - - **Noor: post texts of 20 more shorts** (Last Days 1, 2, 6 to 10, Real Life 7, Faith or Culture 5, Made by Muslims 2) and their sound plans; `voicing.py mix` now also finds the recitation of the first Real Life films. Cost 0.
 - - **Noor, The Last Days 6:** the child's shoes right after a line about the Prophet are gone (a swing in a garden now); that one picture is drawn again. Cost 0.
 - - **Noor, trailer:** post texts for the tall and the wide version (`drafts/film-trailer.txt`, `film-trailer-wide.txt`); the counter now says what the reward was for: whoever brings one of them (Sahih al-Bukhari 3906). Cost 0.

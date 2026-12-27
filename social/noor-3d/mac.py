@@ -6,7 +6,8 @@ R = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + '/../..'); REPO
 import imageio_ffmpeg
 ff = imageio_ffmpeg.get_ffmpeg_exe(); dev = 'METAL' if sys.platform == 'darwin' else 'CPU'; test = sys.argv[1] == 'test'
 def draw(scene, a, b, out, log):  # a fresh Blender every 96 pictures: nothing piles up in memory
-    return subprocess.run([sys.executable, R + '/harness/blender_render.py', f'social/noor-3d/{scene}', '--out', out, '--w', str(W), '--h', str(H), '--fps', '24', '--start', str(a), '--end', str(b), '--device', dev], cwd=R, stdout=log, stderr=subprocess.STDOUT).returncode
+    w, h = (H, W) if scene.startswith('tall_') else (W, H)  # tall_*: the upright pictures of the phones
+    return subprocess.run([sys.executable, R + '/harness/blender_render.py', f'social/noor-3d/{scene}', '--out', out, '--w', str(w), '--h', str(h), '--fps', '24', '--start', str(a), '--end', str(b), '--device', dev], cwd=R, stdout=log, stderr=subprocess.STDOUT).returncode
 def total(scene):  # how many pictures the scene has: the renderer says it itself
     q = subprocess.run([sys.executable, '-c', f"import bpy,sys,importlib.util as u;d='{R}/social/noor-3d/{scene}';sys.path.insert(0,d);s=u.spec_from_file_location('k',d+'/blender.py');m=u.module_from_spec(s);s.loader.exec_module(m);print('PICTURES',round(sum(x['dur'] for x in m.SHOTS)*24))"], capture_output=True, text=True, cwd=R); return int(re.search(r'PICTURES (\d+)', q.stdout).group(1))
 for scene in sys.argv[2:] if test else sys.argv[1:]:
