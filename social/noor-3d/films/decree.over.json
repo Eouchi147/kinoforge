@@ -1,0 +1,252 @@
+{
+ "chapters": [
+  [
+   "Makkah, the year 610",
+   "مكة، سنة ٦١٠ للميلاد"
+  ],
+  [
+   "Makkah and Madinah, the years 610 to 632",
+   "مكة والمدينة، من سنة ٦١٠ إلى ٦٣٢ للميلاد"
+  ],
+  [
+   "Madinah, the last years before 632",
+   "المدينة، السنوات الأخيرة قبل ٦٣٢ للميلاد"
+  ],
+  [
+   "Madinah, about the year 633",
+   "المدينة، نحو سنة ٦٣٣ للميلاد"
+  ],
+  [
+   "Everywhere, until today",
+   "في كل مكان، حتى اليوم"
+  ],
+  [
+   "Madinah, the last nights of Ramadan",
+   "المدينة، ليالي رمضان الأخيرة"
+  ],
+  [
+   "Today, at your home",
+   "اليوم، في بيتك"
+  ]
+ ],
+ "places": {
+  "court:men": [
+   "Makkah, the early years",
+   "مكة، السنوات الأولى"
+  ],
+  "court:street": [
+   "Today",
+   "اليوم"
+  ],
+  "library:hall": [
+   "Birmingham, England, today",
+   "برمنغهام، إنجلترا، اليوم"
+  ],
+  "library:skin": [
+   "Between the years 568 and 645",
+   "بين سنتي ٥٦٨ و٦٤٥ للميلاد"
+  ],
+  "school:futa": [
+   "West Africa, about the year 1800",
+   "غرب أفريقيا، نحو سنة ١٨٠٠ للميلاد"
+  ],
+  "omar:wall": [
+   "North Carolina, America, 1831",
+   "كارولاينا الشمالية، أمريكا، ١٨٣١ للميلاد"
+  ],
+  "library:pages": [
+   "Washington, today",
+   "واشنطن، اليوم"
+  ],
+  "now:message": [
+   "Today",
+   "اليوم"
+  ]
+ },
+ "names": {
+  "map:lands": [
+   [
+    "Madinah",
+    "المدينة",
+    "madinah",
+    210,
+    -60,
+    0,
+    0.3
+   ]
+  ],
+  "map:copies": [
+   [
+    "Madinah",
+    "المدينة",
+    "madinah",
+    220,
+    40,
+    0,
+    0.2
+   ],
+   [
+    "Makkah",
+    "مكة",
+    "makkah",
+    200,
+    0,
+    0,
+    1.8
+   ],
+   [
+    "Syria",
+    "الشام",
+    "damascus",
+    190,
+    40,
+    0,
+    2.4
+   ],
+   [
+    "Kufa",
+    "الكوفة",
+    "kufa",
+    -150,
+    -10,
+    1,
+    2.7
+   ],
+   [
+    "Basra",
+    "البصرة",
+    "basra",
+    -150,
+    40,
+    1,
+    3.0
+   ]
+  ],
+  "map:ocean": [
+   [
+    "West Africa",
+    "غرب أفريقيا",
+    "africa",
+    120,
+    -10,
+    0,
+    0.1
+   ],
+   [
+    "America",
+    "أمريكا",
+    "america",
+    -90,
+    -120,
+    1,
+    1.9
+   ]
+  ]
+ },
+ "numbers": {
+  "life:row": {
+   "side": "r",
+   "n": 1000,
+   "w": "months",
+   "ar": "ألف شهر",
+   "about": 1,
+   "late": 4.9
+  },
+  "rain:drops": {
+   "side": "r",
+   "n": 23,
+   "w": "years",
+   "ar": "ثلاث وعشرون سنة",
+   "late": 1.0
+  },
+  "school:lessons": {
+   "side": "r",
+   "n": 25,
+   "w": "years of study",
+   "ar": "خمس وعشرون سنة من الدراسة"
+  }
+ },
+ "lines": {
+  "73": [
+   "He looked up. The Prophet’s ﷺ eyes were full of tears.",
+   null
+  ],
+  "98": [
+   "He used to write for the Prophet ﷺ.",
+   null
+  ],
+  "126": [
+   "It comes from an animal that lived in the time of the Prophet ﷺ,",
+   null
+  ]
+ },
+ "beds": [
+  [
+   "voices",
+   1
+  ],
+  [
+   "strings",
+   2
+  ],
+  [
+   "voices",
+   3
+  ],
+  [
+   "strings",
+   4
+  ],
+  [
+   "voices",
+   0
+  ],
+  [
+   "strings",
+   1
+  ],
+  [
+   "voices",
+   5
+  ],
+  [
+   "strings",
+   0
+  ]
+ ],
+ "end": {
+  "next": "Next: Eid"
+ },
+ "cues": [
+  [
+   "life:row",
+   0.15,
+   "tick"
+  ],
+  [
+   "rain:drops",
+   3.0,
+   "drip"
+  ],
+  [
+   "page:open",
+   1.55,
+   "page"
+  ],
+  [
+   "things:chest",
+   2.35,
+   "click"
+  ],
+  [
+   "now:message",
+   0.05,
+   "air"
+  ],
+  [
+   "homes:dawn",
+   4.6,
+   "songbird"
+  ]
+ ]
+}
