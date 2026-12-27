@@ -1,0 +1,20 @@
+// node wide.mjs <out folder> <film>=<film.mp4@second | picture> ... : the wide covers (1280 x 720) of the long films on YouTube. Words and places in wide.json:
+// {"film-trailer": {"words": ["If they", "look down"], "ar": "...", "small": "This Ramadan", "at": "bottom left", "zoom": 1.1, "x": 50, "y": 40, "size": 150}}. No line of words is allowed to leave the picture; the lower right corner stays free (YouTube writes the length there).
+import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { execFileSync } from 'child_process'; import { pathToFileURL } from 'url';
+const { chromium } = createRequire(import.meta.url)('playwright'), H = import.meta.dirname, [out, ...jobs] = process.argv.slice(2), C = JSON.parse(fs.readFileSync(H + '/wide.json')), tmp = fs.mkdtempSync('/tmp/wide-'); fs.mkdirSync(out, { recursive: true });
+const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1.5 });
+for (const j of jobs) {
+  const [f, src] = [j.slice(0, j.indexOf('=')), j.slice(j.indexOf('=') + 1)], at = src.match(/^(.*\.mp4)@([\d.]+)$/), pic = `${tmp}/${f}.png`, c = C[f];
+  execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-y', ...(at ? ['-ss', at[2], '-i', at[1]] : ['-i', src]), '-frames:v', '1', '-vf', 'scale=2560:1440:force_original_aspect_ratio=increase:flags=lanczos,crop=2560:1440', pic]);
+  const [v, h] = c.at.split(' '), side = h === 'right' ? 'right' : 'left';
+  fs.writeFileSync(`${tmp}/${f}.html`, `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="${pathToFileURL(path.resolve(H, '../noor-films/fonts.css'))}"><style>*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#120802}
+  img{position:absolute;inset:0;width:1280px;height:720px;object-fit:cover;transform-origin:${c.x ?? 50}% ${c.y ?? 50}%;transform:scale(${c.zoom ?? 1});filter:${c.look ?? 'contrast(1.06) saturate(1.12)'}}
+  .g{position:absolute;inset:0;background:radial-gradient(ellipse 1050px 560px at ${h === 'center' ? 50 : side === 'left' ? 14 : 86}% ${v === 'top' ? 4 : 96}%,#0d0502${c.shade ?? 'e0'},#0d0502${c.shade2 ?? 'a0'} 45%,#0d050200)}
+  .t{position:absolute;${h === 'center' ? 'left:0;right:0;text-align:center' : `${side}:56px;text-align:${side}`};${v}:${c.edge ?? 44}px;color:#FFF6E4;text-shadow:0 2px 6px #000b,0 6px 40px #000a}
+  .w{font:600 ${c.size ?? 150}px/.94 Newsreader,'Noto Naskh Arabic';letter-spacing:-.028em;white-space:nowrap}.s{font:600 44px/1 Newsreader;color:#EDAD33;margin-bottom:20px}.a{font:600 46px/1.5 'Noto Naskh Arabic';color:#f4e6c6;margin-top:14px;direction:rtl}.f{position:absolute;left:56px;bottom:34px;font:600 52px/1.3 Newsreader,'Noto Naskh Arabic';color:#EDAD33;text-shadow:0 2px 6px #000c,0 0 30px #000b}.f b{font:600 44px/1.3 'Noto Naskh Arabic';margin-left:22px;color:#f4e6c6}</style>
+  <img src="${pathToFileURL(pic)}"><div class="g"></div>${c.foot ? '<div class="g" style="background:linear-gradient(to top,#0d0502d0,#0d050200 26%)"></div>' : ''}<div class="t">${c.small ? `<div class="s">${c.small}</div>` : ''}${c.words.map(w => `<div class="w">${w}</div>`).join('')}${c.ar ? `<div class="a" style="text-align:${h === 'center' ? 'center' : side}">${c.ar}</div>` : ''}</div>${c.foot ? `<div class="f">${c.foot}</div>` : ''}`);
+  await p.goto(pathToFileURL(`${tmp}/${f}.html`).href); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(150);
+  const bad = await p.evaluate(() => [...document.querySelectorAll('.t>div')].filter(e => { const q = document.createRange(); q.selectNodeContents(e); const r = q.getBoundingClientRect(); return r.left < 40 || r.right > 1240 || r.top < 24 || r.bottom > 700 || (r.right > 1090 && r.bottom > 620); }).map(e => e.textContent));
+  await p.screenshot({ path: `${out}/${f}.jpg`, type: 'jpeg', quality: 90 }); console.log(f, bad.length ? 'TOO NEAR THE EDGE: ' + bad.join(' / ') : 'ok', Math.round(fs.statSync(`${out}/${f}.jpg`).size / 1000) + ' KB');
+}
+await b.close();

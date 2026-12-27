@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- - **Noor: wide covers for YouTube** (`noor-launch/wide.mjs`, words in `wide.json`; first one: the trailer, "If they look down"); culture-housework joined again with the pieces of all three runs. Cost 0.
 - - **Noor, Faith or Culture and Real Life:** 43 pictures in 16 films that could stand for the Prophet, a prophet or a Companion (sandals, a cushion, cloaks, a staff, a lone lamp) replaced by places of Madinah and Makkah, sky and land; post texts of 60 films written; last night of recording prepared (`noor-voices/next/34-night-28-dec.json`, 1,004 lines). Cost 0.
 - - **Noor, The Last Days 1 to 3, 8, 9 and 13 to 22:** pictures that could stand for the Prophet, a prophet, a Companion or an angel (a lit door, two lamps, sandals, a mat, a staff, a cradle, a moving curtain, first light) replaced by places, sky and water in their shot lists; days-3 drawn again at four places. Cost 0.
 - - **Noor, trailer and The Road:** words of the trailer no longer stand on camels, names or the subtitle (`alive_cut/trailer.html`); the mountain at night has its flock and the milk has a lamp one can see (`road_mountain`, `road_hills`, to be drawn again on the Mac). Third films page made (27 films). Cost 0.
