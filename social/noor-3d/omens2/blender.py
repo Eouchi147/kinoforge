@@ -1085,5 +1085,7 @@ def place(S, name):
 def build(bpy, ctx): return dict(b=bpy, P={})
 def shot(S, n, u):
     s = SHOTS[n]; T = place(S, s['stage']); K = T['K']; S['b'].context.scene.view_settings.exposure = SETTINGS['exposure'] + s['ex']; f = globals().get('mv_' + s['stage']); f and f(T, K, s['k'], u); e = u * u * (3 - 2 * u) * .4 + u * .6; near = s['k'].get('near'); s = {**s, 'a': [np.array(p) + T[s['k'].get('org', 'near')] for p in near[:2]], 'b': [np.array(p) + T[s['k'].get('org', 'near')] for p in near[2:]]} if near else s; q = [np.array([mix(x, y, e) for x, y in zip(*p)]) for p in zip(s['a'], s['b'])]; c = T['cam'].data; K.look(T['cam'], tuple(q[0]), tuple(q[1]), lens=mix(*s['lens'], e)); c.dof.use_dof = s['stop'] > 0; fo = np.array(s['k'].get('fn', (0, 0, .08))) + T['near'] if near else s['k'].get('focus'); c.dof.aperture_fstop = s['stop'] or 8; c.dof.focus_distance = float(np.linalg.norm((np.array(fo) if fo is not None else q[1]) - q[0]))
+V(104, 'eye', ((26, 52, 30), (-10, -420, 74)), ((18, 40, 29), (-10, -420, 76)), (30, 32), 0, step=6, ex=.7)                               # 104 over the roofs and the wall of the city he came from: the storm stands behind them
+V(105, 'salt', ((17, 88, 2.2), (-3, 200, 40)), ((13, 95, 2.1), (-3, 200, 41)), (32, 34), 0, step=6, on='tents storm', ex=.75)                 # 105 the camp of the deceiver from its other side
 def frame(bpy, ctx, S, i, t): n = int(t / EACH); shot(S, n if n in SHOTS else 0, (t - n * EACH) / EACH)
 DURATION = EACH * (max(SHOTS) + 1)

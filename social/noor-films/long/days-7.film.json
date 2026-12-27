@@ -76,9 +76,9 @@
 },
 {
 "line": "The Prophet called him",
-"set": "line",
+"set": "omens2:104",
 "scene": "omens2",
-"shot": 4,
+"shot": 104,
 "at": 17.012,
 "pos": 330,
 "first": 403,
@@ -106,9 +106,9 @@
 },
 {
 "line": "You are the one",
-"set": "before",
+"set": "omens2:105",
 "scene": "omens2",
-"shot": 25,
+"shot": 105,
 "at": 23.784000000000002,
 "pos": 330,
 "first": 566,
