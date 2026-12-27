@@ -26,7 +26,7 @@ def _(e, u):
     turn(e, 'grabs', A, B2, .9, -.6)
 @pic(push=(1, 1.10, 540, 800))
 def _(e, u):
-    k = on('back', 1.4, -1.6); w = max(.04, abs(math.cos(math.pi * k))); room(e, .60, 1330, win=(170, 520, 120, 210), day=.95, seed=20, beam=False); e.fill([(80, 296), (1000, 290), (1000, 312), (80, 318)], .3, edge=4); p = shirt(10, 0, True) if k > .5 else shirt(); s = 1000 / p.h; L = p.at(540, 800, s, 0, False); M = np.array([[w, 0], [0, 1]])
+    k = on('back', 1.4, -1.6); w = max(.04, abs(math.cos(math.pi * k))); room(e, .60, 1330, win=(170, 520, 120, 210), day=.95, seed=20, view=lambda g: yardview(170, 740, 80, 1., f.t)(g)); e.fill([(80, 296), (1000, 290), (1000, 312), (80, 318)], .3, edge=4); p = shirt(10, 0, True) if k > .5 else shirt(); s = 1000 / p.h; L = p.at(540, 800, s, 0, False); M = np.array([[w, 0], [0, 1]])
     for i, (P, tn, wd) in enumerate(L):
         P = [(np.asarray(q, float) - (540, 800)) @ M + (540, 800) for q in P]
         for q in P: e.line(q, max(1, round(wd)), int(255 * (1 - tn * .75))) if wd else e.fill(q, lambda X, Y, tn=tn: tn * (1.10 - .34 * np.clip((X - 180) / 720, 0, 1)), lambda X, Y: Y + .1 * X + 12 * np.sin(X / 60), edge=4)

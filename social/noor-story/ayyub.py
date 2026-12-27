@@ -49,6 +49,6 @@ def _(e, u):
     V = View(0, 1.7, 0, 0, 560); heaven(e, V, 1., f.t, .3, seed=2); flat(e, V, tone=(.3, 1.), far=900); cloth(e, 500, 1090, 440, 1.); k = min(1., u / 1.6); a = min(u, 3.4) * 460 * (1 - min(u, 3.4) / 7); put(e, locust(), 820 + 60 * k, 1000 + 290 * k ** 2, h=110, rot=a, mid=True, edge=3, wash_=.8); e.lamp(880, 1290, 90, .4)
 @pic(push=(1, 1.07, 540, 900))
 def _(e, u):
-    x = 260 + 90 * u; room(e, .58, 1220, win=(170, 420, 130, 190), day=.9, seed=21, beam=False); L = np.exp(-((xx - 180 - x * .6) / 420) ** 2); e.t = (e.t * (.75 + .6 * L)).astype(np.float32); e.fill([(-9, 1090), (W + 9, 1086), (W + 9, 1150), (-9, 1156)], .84, edge=4); bowl(e, 300, 1092, 190); bowl(e, 780, 1092, 190); r = np.random.default_rng(4)
+    x = 260 + 90 * u; room(e, .58, 1220, win=(170, 420, 130, 190), day=.9, seed=21, view=lambda g: yardview(170, 620, 80, 1., f.t)(g)); L = np.exp(-((xx - 180 - x * .6) / 420) ** 2); e.t = (e.t * (.75 + .6 * L)).astype(np.float32); e.fill([(-9, 1090), (W + 9, 1086), (W + 9, 1150), (-9, 1156)], .84, edge=4); bowl(e, 300, 1092, 190); bowl(e, 780, 1092, 190); r = np.random.default_rng(4)
     for i in range(46): a, q = r.uniform(3.14, 6.283), r.uniform(0, 1) ** .5; put(e, locust(), 780 + 160 * q * math.cos(a), 946 + 76 * q * math.sin(a), h=44, rot=r.uniform(-40, 40), flip=i % 2, mid=True, sh=0, edge=2, wash_=.75)
 finish()

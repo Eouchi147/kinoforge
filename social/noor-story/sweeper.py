@@ -3,7 +3,7 @@ begin('sweeper', ['The woman nobody', 'told him about'], ('Read it in Sahih al-B
 def leaves(e, L, k=1., lit=1.): [put(e, dryleaf(i), x, y, h=h, rot=r, mid=True, lit=lit, sh=.5) for i, (x, y, h, r) in enumerate(L[:int(round(len(L) * k))])]
 @pic(push=(1.04, 1.12, 560, 900))
 def _(e, u):
-    room(e, .56, 1130, win=(230, 420, 120, 170), day=.95, seed=181, bricks=True, t=f.t); put(e, broom(), 720, 1262, h=900, rot=7, lit=1.); r = np.random.default_rng(3); L = [(620 + 260 * r.uniform() ** .7 + 60 * r.normal(), 1215 + 80 * r.uniform(), r.uniform(30, 48), r.uniform(-60, 60)) for _ in range(17)]; leaves(e, L); dust(e, 740, 1300, 420, 60, .35, 3)
+    room(e, .56, 1130, win=(230, 420, 120, 170), day=.95, seed=181, bricks=True, t=f.t, view=lambda g: yardview(230, 600, 80, 1., f.t)(g)); put(e, broom(), 720, 1262, h=900, rot=7, lit=1.); r = np.random.default_rng(3); L = [(620 + 260 * r.uniform() ** .7 + 60 * r.normal(), 1215 + 80 * r.uniform(), r.uniform(30, 48), r.uniform(-60, 60)) for _ in range(17)]; leaves(e, L); dust(e, 740, 1300, 420, 60, .35, 3)
     k = min(1., u / 2.8); q = 1 - (1 - k) ** 2; put(e, dryleaf(1), 120 + 420 * q, 1240 - 46 * abs(math.sin(5.5 * q)) * (1 - q), h=46, rot=520 * q, mid=True, lit=1.05, sh=.5)
 def floor_(e, k, n=99, seed=28):
     """an earth floor from above, swept in half circles; k: how fresh the pattern is; n: how many strokes are done"""
