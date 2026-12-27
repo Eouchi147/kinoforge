@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films: social/noor-3d/mac.py lets the owner's Mac draw whole living scenes on its graphics chip and hand them to the release noor-videos (tested here with stand-in pictures); map names of The Night of Decree set; cost 0
 - The Cave: all its places sent to be filmed (two at a time, right after the trailer), with the parts of the house and the market that were already drawn
 - The Night of Decree: all 20 places built (new: the cabin and the ship of Omar ibn Said, the map with the ocean, the written cards), map names, places and numbers in films/decree.over.json; cost 0
 - The Night of Decree: eleven more places built (the mountain, roofs and homes of today, the lane, the palms, a street at night, the rain, a barley field, the plain after the battle, the rooms at night, the school with real boards and a village in West Africa about 1800); cost 0
