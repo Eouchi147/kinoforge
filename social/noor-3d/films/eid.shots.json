@@ -16,22 +16,22 @@
  },
  "gift": {
   "bags": 3.8333,
-  "walk": 2.5417,
   "door": 2.875
  },
  "street": {
+  "dawn": 2.5417,
   "all": 2.375,
   "gran": 1.875,
   "pram": 2.375,
   "above": 4.0,
   "noise": 1.8333,
-  "two": 1.5,
-  "home": 2.8333,
   "happy": 1.2917
  },
  "field": {
   "rows": 2.4167,
-  "above": 2.2917
+  "ground": 2.2917,
+  "two": 1.5,
+  "home": 2.8333
  },
  "work": {
   "truck": 2.125,
@@ -42,9 +42,11 @@
  },
  "town": {
   "lane": 3.0,
-  "drum": 3.5,
   "road1": 2.25,
   "road2": 1.7917
+ },
+ "room": {
+  "drum": 3.5
  },
  "city": {
   "day": 3.5,
@@ -58,10 +60,8 @@
   "window": 4.8333,
   "pack": 2.7917
  },
- "peaks": {
-  "sky": 3.25
- },
  "keep": {
+  "mat": 3.25,
   "page": 3.375,
   "rug": 1.8333,
   "coin": 2.125,

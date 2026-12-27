@@ -13,7 +13,7 @@
 11 : home:dates2
 title: Eid Morning | صباح العيد
 12 : gift:bags
-13 : gift:walk
+13 : street:dawn
 14 : gift:door
 15 : street:all
 16 : street:gran | street:pram
@@ -21,11 +21,11 @@ title: Eid Morning | صباح العيد
 18 : field:rows
 19 : work:truck
 20 : work:corridor
-21 : field:above
+21 : field:ground
 verse 22 : shore:verse
 23 : street:noise
 24 : town:lane
-25 : town:drum
+25 : room:drum
 26 : +
 27 : city:day
 28 : table:shoes | table:cake
@@ -34,10 +34,10 @@ verse 22 : shore:verse
 31 32 : table:window
 33 : town:road1
 34 : town:road2
-35 : street:two
-36 : street:home
+35 : field:two
+36 : field:home
 37 : table:pack
-38 : peaks:sky
+38 : keep:mat
 39 : keep:page
 40 : + | keep:rug | keep:coin
 rest .7

@@ -63,7 +63,7 @@
 "frames": 86
 },
 {
-"shot": "gift:walk",
+"shot": "street:dawn",
 "first": 801,
 "frames": 55
 },
@@ -108,7 +108,7 @@
 "frames": 49
 },
 {
-"shot": "field:above",
+"shot": "field:ground",
 "first": 1296,
 "frames": 49
 },
@@ -128,7 +128,7 @@
 "frames": 66
 },
 {
-"shot": "town:drum",
+"shot": "room:drum",
 "first": 1918,
 "frames": 78
 },
@@ -173,12 +173,12 @@
 "frames": 37
 },
 {
-"shot": "street:two",
+"shot": "field:two",
 "first": 2443,
 "frames": 30
 },
 {
-"shot": "street:home",
+"shot": "field:home",
 "first": 2473,
 "frames": 62
 },
@@ -188,7 +188,7 @@
 "frames": 61
 },
 {
-"shot": "peaks:sky",
+"shot": "keep:mat",
 "first": 2596,
 "frames": 72
 },

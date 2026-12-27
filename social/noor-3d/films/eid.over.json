@@ -1,0 +1,15 @@
+{
+ "chapters": [], "names": {}, "numbers": {},
+ "places": {
+  "home:dawn": ["The morning of Eid, before sunrise", "صباح العيد، قبل شروق الشمس"],
+  "court:night": ["Last week, in Ramadan", "الأسبوع الماضي، في رمضان"],
+  "work:truck": ["Last night", "الليلة الماضية"],
+  "town:lane": ["Madinah, 14 centuries ago", "المدينة، قبل أربعة عشر قرنًا"],
+  "table:shoes": ["Today", "اليوم"],
+  "town:road1": ["Madinah", "المدينة"]
+ },
+ "beds": [["strings", 5], ["voices", 2]],
+ "end": {"next": "See you next Ramadan, God willing"},
+ "lines": {"11": ["That is how he did it, the Prophet Muhammad ﷺ.", null]},
+ "cues": [["gift:door", 1.35, "click"], ["keep:coin", 0.72, "tick"], ["city:end", 5.4, "songbird"]]
+}

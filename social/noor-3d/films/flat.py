@@ -8,6 +8,13 @@ class Flat:
         import cast, town as T, wear, things as I; from kit3d import Kit, tile, prop, lin; s.bpy, s.at, s.lookup, s.T, s.I, s.wear, s.lin, s._prop, s._tile = bpy, at, look, T, I, wear, lin, prop, tile; K = s.K = Kit(bpy); I.mats(); s.g = np.random.default_rng(seed); s.W = T.Winds(); K.world('#8fa0bc', .5); s.sets, s.now, s.f, s.o = {}, None, [], {}; C = bpy.context.scene.cycles; C.transmission_bounces = 14; C.transparent_max_bounces = 32
         s.oak = tile(K, 'oak', 'oak_veneer_01', .9, '#dcc6a2', rough=.42, sat=.72); s.dark = tile(K, 'walnut', 'dark_wood', .8, '#a5714a', rough=.45); s.floor = tile(K, 'floor', 'herringbone_parquet', 1.7, '#d2b490'); s.white = K.mat('white', '#ece6da', .5); s.iron = K.mat('iron', '#1b1814', .45, .8); s.brass = K.mat('brass2', '#b88a3e', .3, .9); s.steel = K.mat('steel', '#c9ccca', .22, 1.); s.linen = tile(K, 'linen', 'rough_linen', .5, '#efe7d8', .95, .8)
         s.glass = s.glassy('glass', '#ffffff', 1.45); s.water = s.glassy('water2', '#f4fbff', 1.333)
+    def paint(s, col): return s._tile(s.K, 'pn' + col, 'beige_wall_001', 1.9, col, .92, .35, sat=.12)
+    def voile(s, x0, x1, y, z0, z1, seed=3, amp=.5):
+        """a thin white curtain across the whole window: the street behind it is only light and colour"""
+        if 'voile' not in s.T._t:
+            m = s.bpy.data.materials.new('voile'); m['noair'] = 1; m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.remove(n['Principled BSDF']); N = n.new; a, b, c, d = N('ShaderNodeBsdfTransparent'), N('ShaderNodeBsdfTranslucent'), N('ShaderNodeBsdfDiffuse'), N('ShaderNodeMixShader'); e, p = N('ShaderNodeMixShader'), N('ShaderNodeLightPath'); k = N('ShaderNodeMapRange'); [setattr(q.inputs[0], 'default_value', (.92, .90, .86, 1)) for q in (b, c)]; d.inputs[0].default_value = .35
+            l.new(b.outputs[0], d.inputs[1]); l.new(c.outputs[0], d.inputs[2]); l.new(p.outputs['Is Shadow Ray'], k.inputs[0]); k.inputs[3].default_value = .74; k.inputs[4].default_value = .16; l.new(k.outputs[0], e.inputs[0]); l.new(a.outputs[0], e.inputs[1]); l.new(d.outputs[0], e.inputs[2]); l.new(e.outputs[0], n['Material Output'].inputs[0]); s.T._t['voile'] = m
+        s.W.add(s.T.hanging(x0, y, x1, y, z1, z1 - z0, int((x1 - x0) * 9), .022, seed, amp, 150, 40), 'voile', (1, 1))
     def plaster(s, col, size=2.2): return s._tile(s.K, 'pl' + col, 'white_plaster_02', size, col, .9, .6)
     def tile(s, name, tex, size, col='#ffffff', rough=None, bump=1., coat=0, sat=1.): return s._tile(s.K, name, tex, size, col, rough, bump, coat, sat)
     def glassy(s, name, col, ior, rough=.0):
@@ -51,9 +58,25 @@ class Flat:
     def outside(s, x, y, sky, high=1., homes=.30, lit=70):
         K, g, lin = s.K, s.g, s.lin; U, V = np.meshgrid(np.linspace(-1, 1, 3), np.linspace(0, 1, 60)); o = K.grid('sky', x + U * 420, 0 * U + y + 300, V * 260 - 30, None); m = s.bpy.data.materials.new('dusk'); m['noair'] = 1; m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.remove(n['Principled BSDF']); e = n.new('ShaderNodeEmission'); r = n.new('ShaderNodeValToRGB'); c = n.new('ShaderNodeTexCoord'); a = n.new('ShaderNodeSeparateXYZ'); q = n.new('ShaderNodeMapRange'); q.inputs[1].default_value = -5; q.inputs[2].default_value = 190; l.new(c.outputs['Object'], a.inputs[0]); l.new(a.outputs[2], q.inputs[0]); l.new(q.outputs[0], r.inputs[0]); l.new(r.outputs[0], e.inputs[0]); l.new(e.outputs[0], n['Material Output'].inputs[0]); e.inputs[1].default_value = 1.4 * high
         E = r.color_ramp.elements; E[0].position = 0; E[0].color = lin(sky[0]); E[1].position = 1; E[1].color = lin(sky[4]); [setattr(E.new(p_), 'color', lin(c_)) for p_, c_ in ((.14, sky[1]), (.34, sky[2]), (.62, sky[3]))]; o.data.materials.append(m); o.visible_shadow = False; o.visible_diffuse = False; h0 = (np.array(lin(sky[0])[:3]) * .55 + np.array(lin(sky[3])[:3]) * .45) * .8; h1 = h0 * .28 + np.array([.02, .012, .01]); wi = K.mat('litw', '#000000', 1., emit=0) if 0 else None
+        if sky is DAY: return s.streets(x, y, h0, lin)
         for i in range(48): far = i % 3; w_ = g.uniform(6, 13); h_ = (g.uniform(4.5, 8.5), g.uniform(7, 12), g.uniform(10, 17))[far]; yy = (38, 74, 125)[far]; k = far / 2 * .8 + .15 * g.random(); o = K.box('ho', (w_, 5, 30), K.mat(f'hs{int(x)}_{i}', (*[float(p + (q - p) * k) for p, q in zip(h1, h0 * .85)], 1), .95, emit=.42), 0, loc=(x + (i - 24) * 3.4 + g.uniform(-1.5, 1.5), y + yy, h_ - 15 - 7.4)); o.visible_shadow = False; 
         if lit:
             for i in range(lit): far = i % 3; yy = (38, 74, 125)[far] - 2.6; o = K.box('lw', (.9, .02, 1.2), K.mat(f'lw{i % 4}', ('#ffc27a', '#ffdca4', '#ffb060', '#ffe8c8')[i % 4], 1., emit=2.2 * high + .6), 0, loc=(x + g.uniform(-40, 40) * (1 + far * .5), y + yy, g.uniform(-6, -2.5 + far * 1.6))); o.visible_diffuse = False
+    def streets(s, x, y, h0, lin):
+        """the houses across the street by day: plaster in the sun, windows, balconies, laundry, crowns of trees; pale with distance, always out of focus"""
+        K, g = s.K, s.g; C = ('#f0dcc0', '#e6c9a6', '#e9e0d0', '#d9b795', '#cfd2c6', '#f3e6cf'); hz = np.array(lin('#d9e2e4')[:3]); M = {}
+        def m(i, k, e, c): 
+            if (i, k) not in M: q = np.array(lin(c)[:3]); M[i, k] = K.mat(f'st{int(x)}_{i}_{k}', (*[float(v) for v in q + (hz - q) * (.12, .42, .70)[k]], 1), .95, emit=e)
+            return M[i, k]
+        for i in range(40):
+            k = i % 3; yy = (34, 68, 118)[k]; w = g.uniform(8, 14); h = (g.uniform(1.5, 5.5), g.uniform(4, 9), g.uniform(7, 15))[k]; cx = x + (i - 20) * 3.7 * (1 + .5 * k) + g.uniform(-1, 1); o = [K.box('ho', (w, 6, 40), m(i % 6, k, .95, C[i % 6]), 0, loc=(cx, y + yy, h - 20)), K.box('par', (w + .3, 6.3, .35), m(9, k, .95, '#fff4e0'), 0, loc=(cx, y + yy, h))]
+            for a in np.arange(-w / 2 + 1.3, w / 2 - .8, 2.3):
+                for b in np.arange(h - 2.2, max(h - 14, -9), -3.1): o.append(K.box('wi', (1.05, .1, 1.5), m(7, k, .75, '#6f7f88'), 0, loc=(cx + a, y + yy - 3.05, b))); (g.random() < .25 and k == 0) and o.append(K.box('sh', (1.3, .3, .5), m(8, k, .9, ('#c8643c', '#5f8a78', '#d9a441')[int(g.integers(3))]), 0, loc=(cx + a, y + yy - 3.2, b + .9)))
+            for q in o: q.visible_shadow = False; q.visible_diffuse = False
+        leaf = K.mat(f'tr{int(x)}', '#7f9a58', 1., emit=.7)
+        for i in range(9):
+            cx, r = x + (i - 4) * 6.5 + g.uniform(-1.5, 1.5), g.uniform(1.6, 2.6)
+            for j in range(9): o = K.lathe('crown', [(0, -1)] + [(math.cos(q), math.sin(q)) for q in np.linspace(-1.4, 1.4, 9)] + [(0, 1)], leaf, 14, loc=(cx + g.normal() * r * .5, y + 25 + g.normal() * .6, g.uniform(-3.4, -1.6) + r * .5)); o.scale = (r * g.uniform(.35, .6),) * 3; o.visible_shadow = False; o.visible_diffuse = False
     def tumbler(s, loc, r=.036, h=.118, full=.80):
         q = lambda t: (r * .80 + (r * .93 - r * .80) * min(1, (t - .010) / (h * .5 - .010)) if t < h * .5 else r * .93 + (r - r * .93) * (t - h * .5) / (h * .5)) - .0021 + .0003; f = h * full; s.K.lathe('glass', [(0, .0), (r * .80, .0), (r * .84, .003), (r * .93, h * .5), (r, h - .001), (r - .0010, h), (r - .0021, h - .001), (r * .93 - .0021, h * .5), (r * .80, .010), (0, .008)], s.glass, 96, loc=loc)
         if full: s.K.lathe('water', [(0, .0081), (q(.0101), .0101), (q(h * .3), h * .3), (q(h * .5), h * .5), (q(f), f), (q(f) - .0008, f - .0008), (0, f - .0008)], s.water, 96, loc=loc)
@@ -83,15 +106,25 @@ class Flat:
         s.bpy.context.view_layer.update()
         for o in P: M = o.matrix_world.copy(); o.parent = e; o.matrix_local = M
         s.bpy.context.view_layer.update(); z = min((o.matrix_world @ mathutils.Vector(v)).z for o in P for v in o.bound_box); e.location = (loc[0], loc[1], loc[2] - z); e.rotation_euler = (0, 0, rot); s.bpy.context.view_layer.update(); s.o['pages'] = [s.leaf(o) for o in (P[2], next(o for o in P if o.data.materials and o.data.materials[0].name.startswith('pl')))]; return e
+    def line(s, name):
+        """a set of the One Line films, for the things it knows how to make (their folder holds a things.py of its own)"""
+        import stage, sys; ln = os.path.join(stage.N3, 'line'); mine = sys.modules.pop('things', None); sys.modules.pop('things_c', None); sys.path[:0] = [ln, stage.N3]; b = stage.load(name, name + '/blender.py'); sys.path.remove(ln); sys.modules['things'] = mine or sys.modules.get('things'); return b
+    def shoes(s, x, y, z=0., rot=0., k=1., sandal=None, gap=.052, only=None, spread=.06):
+        """a pair of shoes with laces, or of sandals in a colour, toes to -y; only = 0 or 1: one of the two; k = 1 for a grown man"""
+        b = s.line('line_beauty'); K = s.K; out = []
+        for i in (0, 1):
+            if only not in (None, i): continue
+            a = (2 * i - 1) * gap * k; at = (x + a * math.cos(rot), y + a * math.sin(rot), z); n = f'sh{len(s.o)}'; r = rot + (2 * i - 1) * spread; s.o[n] = e = b.sandal(K, at, r, not i, K.mat('sole' + sandal, sandal, .8, bump=(300, .4, .0006)), K.mat('strap' + sandal, sandal, .55, bump=(420, .4, .0005))) if sandal else b.shoe(K, {}, n, not i, at, r); e.scale = (k,) * 3; out.append(e)
+        return out
     def leaf(s, pg):
         """where a page of the open book lies: its middle, its right, its up, away from it"""
         n, m = 26, 14; V = lambda j, i: np.array(pg.matrix_world @ pg.data.vertices[j * n + i].co); c = V(7, 13); a = V(7, 20) - V(7, 6); b = V(10, 13) - V(4, 13); a = a / np.linalg.norm(a) * (1 if a[0] > 0 else -1); b /= np.linalg.norm(b); return c, a, b, np.cross(a, b)
     def read(s, cam, u, pg, a, b, to, to2=None, lens=56, fs=5.6):
         """the reader's eye over a page: the lines stand level; a, b, to = (right, up, away) measured on the page"""
         import stage, mathutils; c, x, y, z = pg; at = lambda q: tuple(c + x * q[0] + y * q[1] + z * q[2]); mx = lambda p, q: at(tuple(i + (j - i) * u for i, j in zip(p, q))); loc = stage.aim(s.K, cam, 0., mx(a, b), mx(a, b), mx(to, to2 or to), None, lens, fs); f = mathutils.Vector(mx(to, to2 or to)) - mathutils.Vector(loc); f.normalize(); r = mathutils.Vector(x) - f * f.dot(mathutils.Vector(x)); r.normalize(); cam.rotation_euler = mathutils.Matrix((r, r.cross(f), -f)).transposed().to_euler(); return loc
-    def rug(s, x, y, z=0., w=.72, d=1.20, col='#7a2f24', rot=0.):
+    def rug(s, x, y, z=0., w=.72, d=1.20, col='#7a2f24', rot=0., sat=1.):
         """a prayer mat: plain, with a woven border and fringes"""
-        K, T, g = s.K, s.T, s.g; T._t['rug' + col] = s._tile(K, 'pr' + col, 'quatrefoil_jacquard_fabric', .5, col, .95); T._t['rugb'] = K.mat('rugb', '#c9a45c', .95, bump=(420, .6, .002)); U, V = np.meshgrid(np.linspace(-1, 1, 60), np.linspace(-1, 1, 90)); H_ = lambda U, V: .012 + .004 * np.sin(U * 6 + V * 3) + .004 * np.sin(V * 9); P = [s.wear.grid(np.stack([w / 2 * U, d / 2 * V, H_(U, V)], -1), 'rug' + col, False, (1, 1.6))]
+        K, T, g = s.K, s.T, s.g; T._t['rug' + col] = s._tile(K, 'pr' + col, 'quatrefoil_jacquard_fabric', .5, col, .95, sat=sat); T._t['rugb'] = K.mat('rugb', '#c9a45c', .95, bump=(420, .6, .002)); U, V = np.meshgrid(np.linspace(-1, 1, 60), np.linspace(-1, 1, 90)); H_ = lambda U, V: .012 + .004 * np.sin(U * 6 + V * 3) + .004 * np.sin(V * 9); P = [s.wear.grid(np.stack([w / 2 * U, d / 2 * V, H_(U, V)], -1), 'rug' + col, False, (1, 1.6))]
         for k in (.80, .90):
             for a, b_ in (((-1, 1), None), (None, (-1, 1))):
                 q = np.linspace(-1, 1, 80); [P.append(s.wear.tube(np.stack([w / 2 * k * (q if b_ is None else np.full(80, h)), d / 2 * (1 - (1 - k) * w / d) * (np.full(80, h) if b_ is None else q), H_(k * (q if b_ is None else np.full(80, h)), (np.full(80, h) if b_ is None else q)) + .001], -1), .0035, 'rugb', 5, squash=.4)) for h in (-1, 1)]

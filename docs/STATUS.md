@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- 27 Dec: all six Ramadan films (trailer, The Cave, The Road, The Wells of Badr, The Night of Decree, Eid) are planned picture by picture and all their places are built; trailer and The Road are drawn on Sam's Mac, The Cave on the free machines, then Badr, Decree, Eid.
 - Noor long films: look approved by Sam on 26 Dec; the trailer (25 Jan) is being filmed in it, then The Cave, The Road, The Wells of Badr, The Night of Decree, the Eid film.
 - Shelf: myth films that open on a false claim carry cover_at (26 Dec); set it for the 33 new ones when they go on the shelf
 - Long Ramadan films, new look: sample scenes alive_market, alive_city, alive_caravan on the farm (26 Dec), then cut with voice, map and words for Sam's yes
