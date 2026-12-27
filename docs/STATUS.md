@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- Noor videos: old finished films are being looked through once more for respect before they go out; Myth or Truth done, the thirty Juz films next.
 - 27 Dec: one approved Noor film a day until Jan 9 (manifest.json); the mother bird (Jan 8) and the elephant (Jan 9) are being drawn again in places.
 - 27 Dec 2026: Noor films with a claimed recitation are held (41 rows); Story and Say It Right films are being drawn with new pictures (noor-draw).
 - The Names: 22 films and Kalima: 16 films are being drawn again or for the first time (noor-draw); the sound of the 19 older Names stays the same.

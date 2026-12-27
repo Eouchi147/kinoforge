@@ -1,4 +1,4 @@
-// Myth or Truth: did a poet write the Qur'an? A real poet comes and weighs the words; a blind man's stick tells the rest.
+// Myth or Truth: did a poet write the Qur'an? A real poet comes and weighs the words, and one chapter corrects the man who brought it.
 import kit from './kit.js';
 export default A=>{const K=kit(A),{T,g,cl,sm,out,back,mix,rad,C,rnd,tex,M,box,cam,F,L,btns,cir,G,grp,INK,CREAM,hex,at,k,e,b,on,since,now,qq,mesh,ball,cyl,lathe,turned,tube,rod,ex,rr,slab,P_,gold,steel,iron,DS,GL,flatOn,G_,limb,px,shot,W,lb,chip,stamp,bub,vs,verse,steam,dust,write,wood,X,bake,proto,many,flick,sway,camelLife,drift,grow,finish}=K;
  const SAND='#F2CB92',DUSK='#5B4A8C',TEAL='#127C86',ROSE='#F59AAE';
@@ -16,9 +16,6 @@ export default A=>{const K=kit(A),{T,g,cl,sm,out,back,mix,rad,C,rnd,tex,M,box,ca
  const LINES=['عَبَسَ وَتَوَلَّىٰٓ','أَن جَآءَهُ ٱلْأَعْمَىٰ','وَمَا يُدْرِيكَ لَعَلَّهُۥ يَزَّكَّىٰٓ','أَوْ يَذَّكَّرُ فَتَنفَعَهُ ٱلذِّكْرَىٰٓ'];
  const pg=(ls,hd)=>(x,w,h)=>{x.strokeStyle='#E0A02C';x.lineWidth=12;x.strokeRect(48,48,w-96,h-96);x.lineWidth=4;x.strokeRect(74,74,w-148,h-148);if(hd){x.fillStyle='#F4E4C0';x.fillRect(100,100,w-200,150);write(x,hd,w/2,172,'700 78px Alexandria','#7A4A12','center','rtl')}ls.forEach((l,i)=>write(x,l,w/2,(hd?380:250)+i*200,'84px AQ','#2A1C10','center','rtl'))};
  {const m=grp('book');X.stand(m);const b=m.userData.b=X.obook(m,{w:1.05,d:1.5,c:'#1F6E68',R:pg(LINES,'سورة عبس'),L:pg([])});b.position.y=.62}
- // a ring of fine cushions, and a stick that waits outside it
- {const m=grp('ring');X.floor(m,'#C99A62','#B58450');const c=['#A5263F','#1F6E68','#22356F','#8C3B7A','#D9673A','#A5263F','#1F6E68'];m.userData.c=c.map((k,i)=>{const o=G_(m);ball(.42,M(k),o,0,.14,0,[1,.36,1]);const q=mesh(new T.TorusGeometry(.40,.022,8,50),gold(),o,0,.14,0);q.rotation.x=Math.PI/2;ball(.035,gold(),o,0,.29,0);return o});const s=m.userData.s=G_(m);tube([[0,0,0],[.02,.7,0],[0,1.42,0],[.04,1.56,0],[.15,1.60,0],[.23,1.50,0]],.030,M('#7A4326'),s,40);cyl(.034,.03,.10,iron(),s,0,.05,0)}
- const ring=(gap,stick,fall)=>{const u=G.ring.userData;u.c.forEach((o,i)=>{const s=mix(.36,0,gap),A=s+(i+.5)/7*(6.283-2*s)+.0;o.position.set(Math.sin(A)*1.15,0,Math.cos(A)*1.15-.35)});u.s.position.set(mix(1.9,.12,stick),0,mix(2.4,1.52,stick)+(fall?.1*fall:0));u.s.rotation.set(0,0,mix(-.10+.13*Math.sin(now()*5)*(stick>0&&stick<1?1:0),1.52,fall));u.s.position.y=fall>0?.03*fall:.10*Math.abs(Math.sin(now()*5))*(stick>0&&stick<1?1:0)};
  const IB=[-1.25,0,-.6,1.4,.55,1.0];
  shot(0,{bg:'#F2B53C',on:['ink'],box:IB,az:[-26,-14],el:[14,24],y0:650,y1:1150,x0:60,x1:1010,dur:1.6,act:()=>roll(out(cl(now()/1.3))),say:()=>[W(215,190,'ONLY A',0),W(385,220,'POET?','0.0 poet.','#C9472B')]});
  shot('0.2',{bg:'#F2B53C',on:['ink'],box:IB,az:[6,-6],el:[34,28],y0:300,y1:930,act:()=>roll(1),say:()=>btns(k('0.2 myth',.35),1000,.5+.5*Math.sin(qq()*9))},'turn');
@@ -28,7 +25,7 @@ export default A=>{const K=kit(A),{T,g,cl,sm,out,back,mix,rad,C,rnd,tex,M,box,ca
  verse({bg:'#0F4A52',on:['ink'],from:[-3,4,3],sun:1.9,sky:1.3,sh:.4,box:IB,az:[-16,-8],el:30,y0:980,y1:1480,act:()=>roll(1)},'open',100,56,270);
  shot('3.0',{bg:'#D79A62',on:['wall'],from:[-4,5,4],floor:false,box:[-1.3,.6,0,1.3,3.0,.6],az:[-8,2],el:0,y0:600,act:()=>G.wall.userData.s.forEach((o,i)=>{const z=cl((now()-at('3.0 known')-i*.045)/.12);o.visible=z>0;o.scale.y=Math.max(.01,z)}),say:()=>{const n=Math.round(cl((now()-at('3.0 known'))/1.8)*40);return on('3.1')?W(362,112,'NO BOOK READ.<br>NONE WRITTEN.','3.1 never',INK):W(372,170,`${n} YEARS`,'3.0 known',INK)}},'turn');
  shot('4.0',{bg:ROSE,on:['book'],box:[-1.2,0,-.8,1.2,1.0,.8],az:[-24,-8],el:[18,34],y0:690,x0:160,x1:920,act:()=>{G.book.userData.b.userData.open(1);G.book.userData.b.userData.turn(cl((qq()-.5)/1.2))},say:()=>W(372,150,'LOOK INSIDE.','4.0 look')},'open',[540,900]);
- shot('4.1',{bg:'#C99A62',on:['ring'],floor:false,from:[-3,6,3],box:[[-.4,0,.9,1.3,1.6,2.3],[-1.7,0,-1.7,1.9,1.6,2.0]],k:()=>e('4.2 -.2',1.3),az:[-10,0],el:[12,34],y0:560,x0:[160,20],x1:[920,1060],act:()=>ring(e('4.2 turned -.5',.9),e('4.1 +.2',1.4),e('4.2 turned +.3',.5)),say:()=>on('4.2 turned +.3')?'':lb('A blind man','رجل أعمى','4.1 blind')},'left');
+ shot('4.1',{...X.place('vil'),say:()=>on('4.2 turned +.3')?'':lb('A blind man','رجل أعمى','4.1 blind')},'left');
  shot('4.3',{bg:'#F2B53C',on:['book'],box:[0,.62,-.8,1.1,.86,.8],az:[-6,4],el:[62,54],y0:620,x0:200,x1:880,act:()=>G.book.userData.b.userData.open(1),say:()=>[W(372,132,'IT CORRECTED HIM.','4.3 corrected'),lb("Qur'an 80",'سورة عبس','4.3 chapter',560)]},'in');
  shot('5.0',{bg:'#A9DCC3',on:['book'],box:[-1.2,0,-.8,1.2,1.0,.8],az:[18,4],el:[24,30],y0:620,x0:100,x1:980,act:()=>G.book.userData.b.userData.open(1),say:()=>on('5.1 himself?')?'':W(362,122,'WHO WRITES THAT<br>ABOUT HIMSELF?','5.1 who')},'turn');
  shot('5.2',{bg:'#F2B53C',on:['ink'],box:IB,az:[-10,-4],el:26,y0:640,y1:1100,act:()=>roll(1),say:()=>[W(372,150,"A POET'S BOOK?",'5.2'),stamp(900,'5.2 myth.')]},'down');
