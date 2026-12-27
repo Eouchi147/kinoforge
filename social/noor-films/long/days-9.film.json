@@ -256,9 +256,9 @@
 },
 {
 "line": "They pray",
-"set": "mats",
-"scene": "omens2",
-"shot": 72,
+"set": "above:4",
+"scene": "above",
+"shot": 4,
 "at": 67.79299999999999,
 "pos": 330,
 "first": 1622,
