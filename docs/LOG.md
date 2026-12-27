@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- - **Noor, The Last Days 6:** the child's shoes right after a line about the Prophet are gone (a swing in a garden now); that one picture is drawn again. Cost 0.
 - - **Noor, trailer:** post texts for the tall and the wide version (`drafts/film-trailer.txt`, `film-trailer-wide.txt`); the counter now says what the reward was for: whoever brings one of them (Sahih al-Bukhari 3906). Cost 0.
 - - **Noor: wide covers for YouTube** (`noor-launch/wide.mjs`, words in `wide.json`; first one: the trailer, "If they look down"); culture-housework joined again with the pieces of all three runs. Cost 0.
 - - **Noor, Faith or Culture and Real Life:** 43 pictures in 16 films that could stand for the Prophet, a prophet or a Companion (sandals, a cushion, cloaks, a staff, a lone lamp) replaced by places of Madinah and Makkah, sky and land; post texts of 60 films written; last night of recording prepared (`noor-voices/next/34-night-28-dec.json`, 1,004 lines). Cost 0.

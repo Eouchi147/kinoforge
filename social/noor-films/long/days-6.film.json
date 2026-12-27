@@ -146,9 +146,9 @@
 },
 {
 "line": "that a child",
-"set": "child",
-"scene": "d_things",
-"shot": 1,
+"set": "custom:29",
+"scene": "custom",
+"shot": 29,
 "at": 44.182,
 "pos": 330,
 "first": 1055,
