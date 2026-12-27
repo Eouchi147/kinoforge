@@ -10,12 +10,11 @@
  "homes": {
   "dusk": 6.2917,
   "night": 4.9583,
-  "window": 7.0833,
+  "roofs": 4.5,
   "above": 3.0417,
   "verse": 12.625,
-  "streets": 5.4167,
-  "stars": 7.9583,
-  "late": 6.0,
+  "stars": 4.5,
+  "calm": 3.7083,
   "one": 4.7917,
   "dawn": 10.375
  },
@@ -26,21 +25,16 @@
   "far": 3.0,
   "mountain": 5.0
  },
- "town": {
-  "roofs": 4.5,
-  "street": 2.1667,
-  "silent": 2.8333,
-  "empty": 1.9167,
-  "door1": 1.9167,
-  "door2": 1.4167,
-  "door3": 1.9583,
-  "last": 2.3333
+ "street": {
+  "full": 2.125,
+  "window": 5.2083,
+  "lanterns": 5.4167,
+  "late": 6.0
  },
  "field": {
   "waves": 3.8333,
   "ears": 1.7917,
   "dawn": 1.625,
-  "after": 8.3333,
   "wind": 4.3333,
   "last": 2.4167
  },
@@ -71,7 +65,8 @@
   "frown": 5.0
  },
  "rain": {
-  "sand": 7.5833,
+  "sand": 4.6667,
+  "drops": 3.1667,
   "sheep": 2.5833,
   "tent": 2.75,
   "after": 5.0417,
@@ -80,11 +75,13 @@
  "court": {
   "men": 3.625,
   "silk": 2.6667,
-  "lane": 7.7917,
+  "lane": 5.25,
+  "cloth": 2.7917,
   "shade": 3.9583,
   "blur": 2.2083,
   "birds": 2.7917,
-  "verse": 24.7083
+  "verse": 24.7083,
+  "street": 2.1667
  },
  "things": {
   "leather": 3.1667,
@@ -107,17 +104,28 @@
   "lesson": 3.2083,
   "rock": 3.7917,
   "new": 4.0,
-  "street": 4.8333
+  "street": 4.8333,
+  "futa": 4.1667,
+  "lessons": 2.7083
  },
  "palms": {
   "well": 2.0833,
+  "silent": 2.8333,
+  "empty": 1.9167,
+  "door1": 1.9167,
+  "door2": 1.4167,
+  "door3": 1.9583,
+  "last": 2.3333,
   "verse": 24.2917
  },
  "home": {
   "dark": 2.4167,
-  "door": 6.2917,
-  "wake": 6.7917,
-  "hearth": 5.9583
+  "door": 3.125,
+  "curtain": 3.4167,
+  "wake": 3.4167,
+  "bowls": 3.625,
+  "hearth": 3.4167,
+  "ask": 2.7917
  },
  "mosque": {
   "evening": 5.5833,
@@ -141,6 +149,10 @@
   "ten": 6.5,
   "dua": 12.3333
  },
+ "battle": {
+  "after": 5.0417,
+  "smoke": 3.5417
+ },
  "map": {
   "lands": 6.125,
   "copies": 5.5,
@@ -158,11 +170,11 @@
   "shelves": 2.625
  },
  "omar": {
-  "village": 6.625,
   "chain": 3.3333,
   "books": 2.4583,
   "cotton": 2.9583,
-  "wall": 6.7917,
+  "wall": 3.7083,
+  "table": 3.3333,
   "pen": 3.2917,
   "paper": 2.8333,
   "page": 13.4583,

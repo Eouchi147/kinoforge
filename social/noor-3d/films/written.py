@@ -6,7 +6,7 @@ L = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'leaves'); ASP = {'
 def mat(K, name, rough=.7):
     if 'w_' + name not in T._t:
         def f(n, l, p): i = n.new('ShaderNodeTexImage'); i.image = K.D.images.load(os.path.join(L, name + '.jpg'), check_existing=True); i.interpolation = 'Cubic'; l.new(i.outputs[0], p.inputs['Base Color'])
-        T._t['w_' + name] = K.mat('w_' + name, '#ffffff', {'s': .55}.get(name[0], rough) if name[:5] == 'stone' else rough, bump=(190, .35, .0010), tex=f)
+        T._t['w_' + name] = K.mat('w_' + name, '#ffffff', {'s': .55}.get(name[0], rough) if name[:5] == 'stone' else rough, bump=(190, .35, .0002 if name[:4] == 'lawh' else .0010), tex=f)
     return 'w_' + name
 def skin(K, name, at, w, deg=0., seed=0, curl=.02, bare=None):
     """a piece of leather: its edge cut by hand, its corners lifted"""
@@ -20,3 +20,10 @@ def rib(K, name, at, L_=.56, deg=0., seed=0, bend=.02, bare=None):
     """the broad foot of a palm leaf, dried and scraped"""
     s = np.linspace(-1, 1, 110); q = np.linspace(-1, 1, 18); S, Q = np.meshgrid(s, q); w = L_ / ASP['rib1'] / 2 * (1.10 - .22 * (S + 1) / 2 + .05 * np.sin(S * 5 + seed)); Z = .004 + .011 * (1 - np.abs(Q) ** 2.6) + bend * (1 - S ** 2) + .0012 * T.nz(S * 7, Q * 2, seed); P = np.stack([S * L_ / 2, Q * w + .006 * np.sin(S * 2.2 + seed), Z], -1); B = P.copy(); B[..., 2] = Z - .011 * (1 - np.abs(Q) ** 4) - .001; ends = [wear.grid(np.stack([P[:, i], B[:, i]]), 'reed', False, (1, 1)) for i in (0, -1)]
     return T.moved([wear.grid(P, bare or mat(K, name), False, (1, 1)), wear.grid(B[::-1], 'reed', False, (6, 1)), *ends], at, deg)
+def board(K, name, at, h, deg=0., lean=12., seed=0, bare=None):
+    """a learning board of wood with a handle on top, standing on its foot and leaning back; seen from -y when deg is 0"""
+    v = np.linspace(0, 1, 90); s = np.linspace(-1, 1, 40); q = np.clip((v - .84) / .07, 0, 1); top = np.sqrt(np.clip(1 - np.clip((v - .95) / .05, 0, 1) ** 2, 0, 1)); w = (1 - .72 * q * q * (3 - 2 * q)) * (.35 + .65 * top) * np.minimum(1, .90 + v * 4) * (1 + .010 * np.sin(v * 9 + seed)); S, V = np.meshgrid(s, v); X = S * w[:, None] * h * .30; Y = .0012 * T.nz(S * 2 + seed, V * 4, seed); a = math.radians(lean); th = .013
+    F = lambda y: np.stack([X, y * math.cos(a) + V * h * math.sin(a), V * h * math.cos(a) - y * math.sin(a)], -1)
+    f, b = F(Y), F(Y + th); m = bare or mat(K, name, .55); uv = np.stack([.5 + S * w[:, None] / 2, V], -1); g = wear.grid(f, m, False, (1, 1)); q = uv.reshape(-1, 2); g = (g[0], g[1], [tuple(q[k]) for c in g[1] for k in c], g[3])  # the picture is cut by the shape, not squeezed into it
+    rim = [wear.grid(np.stack([f[:, i], b[:, i]], 1), 'board', False, (1, 1)) for i in (0, -1)] + [wear.grid(np.stack([f[j], b[j]], 0), 'board', False, (1, 1)) for j in (0, -1)]
+    return T.moved([g, wear.grid(b[:, ::-1], 'board', False, (1, 2)), *rim], at, deg)

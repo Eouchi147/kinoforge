@@ -48,12 +48,17 @@
 "frames": 951
 },
 {
-"shot": "homes:window",
+"shot": "street:full",
 "first": 1581,
-"frames": 164
+"frames": 45
 },
 {
-"shot": "town:roofs",
+"shot": "street:window",
+"first": 1626,
+"frames": 119
+},
+{
+"shot": "homes:roofs",
 "chapter": 0,
 "first": 1745,
 "frames": 102
@@ -117,7 +122,12 @@
 "shot": "rain:sand",
 "chapter": 1,
 "first": 2621,
-"frames": 176
+"frames": 106
+},
+{
+"shot": "rain:drops",
+"first": 2727,
+"frames": 70
 },
 {
 "shot": "rain:sheep",
@@ -147,7 +157,12 @@
 {
 "shot": "court:lane",
 "first": 3167,
-"frames": 181
+"frames": 120
+},
+{
+"shot": "court:cloth",
+"first": 3287,
+"frames": 61
 },
 {
 "shot": "court:shade",
@@ -175,7 +190,7 @@
 "frames": 70
 },
 {
-"shot": "town:street",
+"shot": "court:street",
 "first": 4202,
 "frames": 46
 },
@@ -263,15 +278,20 @@
 {
 "shot": "home:door",
 "first": 5823,
-"frames": 145
+"frames": 69
 },
 {
-"shot": "town:silent",
+"shot": "home:curtain",
+"first": 5892,
+"frames": 76
+},
+{
+"shot": "palms:silent",
 "first": 5968,
 "frames": 62
 },
 {
-"shot": "town:empty",
+"shot": "palms:empty",
 "first": 6030,
 "frames": 40
 },
@@ -296,10 +316,15 @@
 "frames": 93
 },
 {
-"shot": "field:after",
+"shot": "battle:after",
 "chapter": 3,
 "first": 6421,
-"frames": 194
+"frames": 115
+},
+{
+"shot": "battle:smoke",
+"first": 6536,
+"frames": 79
 },
 {
 "shot": "field:wind",
@@ -322,17 +347,17 @@
 "frames": 114
 },
 {
-"shot": "town:door1",
+"shot": "palms:door1",
 "first": 6998,
 "frames": 40
 },
 {
-"shot": "town:door2",
+"shot": "palms:door2",
 "first": 7038,
 "frames": 28
 },
 {
-"shot": "town:door3",
+"shot": "palms:door3",
 "first": 7066,
 "frames": 41
 },
@@ -352,7 +377,7 @@
 "frames": 29
 },
 {
-"shot": "town:last",
+"shot": "palms:last",
 "first": 7380,
 "frames": 50
 },
@@ -443,9 +468,14 @@
 "frames": 110
 },
 {
-"shot": "omar:village",
+"shot": "school:futa",
 "first": 9430,
-"frames": 153
+"frames": 94
+},
+{
+"shot": "school:lessons",
+"first": 9524,
+"frames": 59
 },
 {
 "shot": "omar:chain",
@@ -470,7 +500,12 @@
 {
 "shot": "omar:wall",
 "first": 9858,
-"frames": 157
+"frames": 83
+},
+{
+"shot": "omar:table",
+"first": 9941,
+"frames": 74
 },
 {
 "shot": "omar:pen",
@@ -549,7 +584,7 @@
 "frames": 90
 },
 {
-"shot": "homes:streets",
+"shot": "street:lanterns",
 "first": 11701,
 "frames": 124
 },
@@ -566,12 +601,22 @@
 {
 "shot": "home:wake",
 "first": 12072,
-"frames": 157
+"frames": 76
+},
+{
+"shot": "home:bowls",
+"first": 12148,
+"frames": 81
 },
 {
 "shot": "home:hearth",
 "first": 12229,
-"frames": 137
+"frames": 76
+},
+{
+"shot": "home:ask",
+"first": 12305,
+"frames": 61
 },
 {
 "shot": "now:list",
@@ -586,7 +631,12 @@
 {
 "shot": "homes:stars",
 "first": 12520,
-"frames": 185
+"frames": 102
+},
+{
+"shot": "homes:calm",
+"first": 12622,
+"frames": 83
 },
 {
 "shot": "card:dua",
@@ -610,7 +660,7 @@
 "frames": 89
 },
 {
-"shot": "homes:late",
+"shot": "street:late",
 "first": 13281,
 "frames": 138
 },

@@ -6,10 +6,10 @@
 7 8 : homes:dusk
 10 11 : homes:night
 verse 12 : peaks:verse
-13 14 : homes:window
+13 14 : street:full | street:window
 title: The Night of Decree | ليلة القدر
 chapter: What comes down | ما الذي ينزل؟
-16 : town:roofs
+16 : homes:roofs
 17 18 : field:waves
 19 20 : peaks:mouth
 21 : homes:above
@@ -20,17 +20,18 @@ chapter: What comes down | ما الذي ينزل؟
 28 29 30 : peaks:path | page:open
 33 34 : peaks:far | now:read
 chapter: Twenty three years | ثلاث وعشرون سنة
-36 37 : rain:sand
+36 37 : rain:sand | rain:drops
 38 39 : rain:sheep | rain:tent
 40 41 : rain:after
 42 43 : court:men | court:silk
-44 45 46 : court:lane
+44 45 : court:lane
+46 : court:cloth
 47 : court:shade
 48 : court:blur
 49 : court:birds
 verse 50 : court:verse
 51 52 : things:leather
-53 54 : town:street | school:boards
+53 54 : court:street | school:boards
 56 57 : page:frown
 58 59 : things:pens
 60 61 : things:stones | things:ribs
@@ -46,23 +47,24 @@ chapter: Read it to me | اقرأ عليّ
 76 : mosque:stars
 77 78 : things:row
 79 80 81 : card:twice
-82 83 84 : home:door
-85 86 : town:silent | town:empty
+82 : home:door
+83 84 : home:curtain
+85 86 : palms:silent | palms:empty
 87 : mosque:morning
 88 : mosque:columns
 89 : mosque:sky
 90 91 : things:room
 chapter: The heaviest job | أثقل مهمة
-93 94 : field:after
+93 94 : battle:after | battle:smoke
 95 96 : field:wind
 97 98 : things:pens2
 99 : things:satchel
 100 101 : peaks:mountain
-105 106 : town:door1 | town:door2 | town:door3
+105 106 : palms:door1 | palms:door2 | palms:door3
 107 : things:ribs2
 108 109 : things:search
 110 : things:look
-111 : town:last
+111 : palms:last
 verse 112 : palms:verse
 115 : things:chest
 116 117 : things:key
@@ -78,11 +80,11 @@ chapter: The hearts | الصدور
 132 : +
 133 134 : school:lesson | school:rock
 135 136 137 : school:new | school:street
-138 139 140 : omar:village
+138 139 140 : school:futa | school:lessons
 141 142 : omar:chain | map:ocean
 143 : omar:books
 144 : omar:cotton
-145 146 : omar:wall
+145 146 : omar:wall | omar:table
 147 148 149 : omar:pen | omar:paper
 verse 150 : omar:page
 152 : omar:page2
@@ -97,20 +99,21 @@ chapter: Looking for it | البحث عنها
 163 164 : card:nights
 165 166 : mosque:clouds
 167 168 : mosque:rain | mosque:mud
-169 171 : homes:streets
+169 171 : street:lanterns
 172 : now:message
 173 174 175 : card:ten
-176 177 178 : home:wake
-179 180 : home:hearth
+176 177 178 : home:wake | home:bowls
+179 : home:hearth
+180 : home:ask
 181 182 : now:list | now:wishes
 183 184 : homes:stars
-185 186 187 : +
+185 186 187 : homes:calm
 say 188 0 film-ar-dua 9
 188 : card:dua
 chapter: Until the dawn | حتى مطلع الفجر
 190 191 : now:dishes | now:calendar
 192 193 : now:late
-194 195 : homes:late
+194 195 : street:late
 196 197 : now:sink | now:mat
 198 : now:page
 199 200 : now:coins
