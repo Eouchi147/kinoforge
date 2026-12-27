@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- - **Noor: post texts of the five one-minute pieces** (`noor-launch/drafts/film-<film>-min.txt`). Cost 0.
 - - **Noor: trailer 'This Ramadan' finished; a one-minute upright piece from each long film** (`noor-3d/films/minute.py`, `<film>-min.*`, 23 scenes `tall_<film>_*`), words upright in `film.html`; the house of The Cave gets a second lamp (`cave_home2`), its street the new lanterns (`cave_street2`); no line stands on screen while the Arabic voice speaks. Cost 0.
 - - **Noor: YouTube covers of the five long films designed** (`noor-launch/wide.json`); they are made from the drawn scenes when these arrive. Cost 0.
 - - **Noor, the lanterns of the Ramadan street:** the ring round the glass is gone (with an upright rib it drew a cross) and their cords end at the string they hang on. Redrawn: alive_street, cave_street (its lantern pictures); tall_street, decree_street and eid_street follow with the new shape. Cost 0.
