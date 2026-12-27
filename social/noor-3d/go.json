@@ -1,1 +1,1 @@
-{"scenes": {"badr_rain": {"w": 1440, "h": 810, "secs": 87.0417, "shards": 87, "at_once": 20}}}
+{"scenes": {"badr_shore": {"w": 1440, "h": 810, "secs": 6.0417, "shards": 6, "at_once": 20}, "badr_sand": {"w": 1440, "h": 810, "secs": 6.5833, "shards": 7, "at_once": 20}, "badr_market": {"w": 1440, "h": 810, "secs": 3.125, "shards": 3, "at_once": 20}, "badr_lane": {"w": 1440, "h": 810, "secs": 3.0833, "shards": 3, "at_once": 20}}}
