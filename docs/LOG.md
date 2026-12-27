@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- The Road: the mosque of mud and palm trunks, the broken loaf and the first morning call over the town sent to be filmed
 - Voices: the night of 27 December starts, 958 lines (Arabic names of the long films, Kalima, The Story, You Asked, comics and more), free models, cost 0
 - The Road: the stars over the sleeping town and the flight over a sea of clouds sent to be filmed
 - The Road: the maps down to Africa and to Jerusalem, the written cards, Jerusalem by night and the open road sent to be filmed
