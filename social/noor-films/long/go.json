@@ -1,5 +1,3 @@
 [
- {"film": "culture-colour", "job": "short", "w": 1080, "h": 1920, "shards": 1, "at_once": 1, "shots": [12], "also": [52097963595, 51984968271]},
- {"film": "culture-housework", "job": "short", "w": 1080, "h": 1920, "shards": 1, "at_once": 1, "shots": [8], "also": [52097963595, 52051338807, 51984968271, 51956603666]},
- {"film": "real-again", "job": "short", "w": 1080, "h": 1920, "shards": 1, "at_once": 1, "shots": [14, 15, 18], "also": [51984968271]}
+ {"film": "days-12", "job": "short", "w": 1080, "h": 1920, "shards": 1, "at_once": 1, "shots": [17], "also": [52153596257, 52067607190]}
 ]
