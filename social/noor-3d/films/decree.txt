@@ -1,0 +1,114 @@
+# The Night of Decree (27 February), the living look: which lines of long/film-decree.film.json stay, and the pictures over them. (Signs: see cave.txt.)
+1 2 3 : life:row
+4 : life:small | life:two
+5 : life:desk | life:chair
+6 : life:off
+7 8 : homes:dusk
+10 11 : homes:night
+verse 12 : peaks:verse
+13 14 : homes:window
+title: The Night of Decree | ليلة القدر
+chapter: What comes down | ما الذي ينزل؟
+16 : town:roofs
+17 18 : field:waves
+19 20 : peaks:mouth
+21 : homes:above
+22 : now:cot
+23 : field:ears
+25 26 : shore:still
+27 : field:dawn
+28 29 30 : peaks:path | page:open
+33 34 : peaks:far | now:read
+chapter: Twenty three years | ثلاث وعشرون سنة
+36 37 : rain:sand
+38 39 : rain:sheep | rain:tent
+40 41 : rain:after
+42 43 : court:men | court:silk
+44 45 46 : court:lane
+47 : court:shade
+48 : court:blur
+49 : court:birds
+verse 50 : court:verse
+51 52 : things:leather
+53 54 : town:street | school:boards
+56 57 : page:frown
+58 59 : things:pens
+60 61 : things:stones | things:ribs
+62 63 : things:alone
+64 : palms:well
+65 : home:dark
+chapter: Read it to me | اقرأ عليّ
+67 68 69 : mosque:evening
+70 71 : mosque:mat
+72 73 : mosque:light
+74 75 : now:tissue
+76 77 78 : mosque:stars
+79 80 81 : card:twice
+82 83 84 : home:door
+85 86 : town:silent | town:empty
+87 88 89 : mosque:morning
+90 91 : things:room
+chapter: The heaviest job | أثقل مهمة
+93 94 : field:after
+95 96 : field:wind
+97 98 99 : things:pens2
+100 101 : peaks:mountain
+105 106 : town:door1 | town:door2 | town:door3
+107 : things:ribs2
+108 109 110 : things:search
+111 : town:last
+verse 112 : palms:verse
+115 116 117 : things:chest
+118 119 : map:lands
+120 121 : map:copies
+123 124 : library:hall | library:leaves
+125 : library:lab
+126 : rain:herd
+127 : library:skin
+128 129 : library:phone
+chapter: The hearts | الصدور
+131 : library:fire | library:wet
+132 : +
+133 134 : school:lesson | school:rock
+135 136 137 : school:new | school:street
+138 139 140 : omar:village
+141 142 : omar:chain | map:ocean
+143 : omar:books
+144 : omar:cotton
+145 146 : omar:wall
+147 148 149 : omar:pen | omar:paper
+verse 150 : omar:page
+152 : omar:page2
+153 : library:pages
+154 : library:shelves
+verse 155 : homes:verse
+chapter: Looking for it | البحث عنها
+157 158 : mosque:lamp
+159 160 161 : mosque:out
+162 : now:frame
+163 164 : card:nights
+165 166 : mosque:clouds
+167 168 : mosque:rain | mosque:mud
+169 171 : homes:streets
+172 : now:message
+173 174 175 : card:ten
+176 177 178 : home:wake
+179 180 : home:hearth
+181 182 : now:list | now:wishes
+183 184 : homes:stars
+185 186 187 : +
+say 188 0 film-ar-dua 9
+188 : card:dua
+chapter: Until the dawn | حتى مطلع الفجر
+190 191 : now:dishes | now:calendar
+192 193 : now:late
+194 195 : homes:late
+196 197 : now:sink | now:mat
+198 : now:page
+199 200 : now:coins
+201 202 : now:cradle
+203 : now:wheel
+205 206 207 : now:call
+208 209 : homes:one
+210 : field:last
+211 212 : homes:dawn

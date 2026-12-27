@@ -1,0 +1,14 @@
+"""Old written surfaces as pictures: the real words of rasm.py laid as ink on skin, paper, bone, palm rib and stone (python3 leaves.py writes films/leaves/*.jpg). Old letters without dots; pen = the hand of a scholar in West Africa, with dots, on paper."""
+import os
+import numpy as np, cv2
+H = os.path.dirname(os.path.abspath(__file__)); R = H + '/../assets/rasm/'
+# name: (words, base colour, ink colour, how old, margin)
+W = {'leaf_r': ('leaf_r', (214, 184, 134), (58, 32, 16), .9, .10), 'leaf_l': ('leaf_l', (208, 176, 126), (60, 34, 18), 1., .10), 'skin1': ('skin1', (196, 150, 98), (34, 20, 12), .7, .12), 'skin2': ('skin2', (184, 136, 86), (34, 20, 12), .7, .12), 'skin3': ('skin3', (204, 160, 108), (34, 20, 12), .6, .12), 'last': ('last', (206, 164, 112), (30, 18, 10), .5, .12),
+     'rib1': ('rib1', (178, 148, 92), (30, 18, 10), .6, .04), 'rib2': ('rib2', (166, 136, 84), (30, 18, 10), .6, .04), 'rib3': ('rib3', (186, 156, 100), (30, 18, 10), .6, .04), 'stone1': ('stone1', (206, 198, 180), (40, 24, 14), .3, .14), 'stone2': ('stone2', (196, 188, 170), (40, 24, 14), .3, .14), 'stone3': ('stone3', (212, 204, 188), (40, 24, 14), .3, .14), 'pen': ('pen', (226, 208, 170), (52, 34, 20), .6, .14)}
+def cloud(h, w, k, r): return cv2.resize(r.normal(size=(max(3, h // k), max(3, w // k))).astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC)
+def make(name):
+    f, base, ink, old, mar = W[name]; a = cv2.imread(R + f + '.png', 0).astype(np.float32) / 255; h0, w0 = a.shape; r = np.random.default_rng(sum(map(ord, name))); mx, my = int(w0 * mar), int(max(h0, w0 * .3) * mar if f[:3] != 'rib' else h0 * .25); h, w = h0 + 2 * my, w0 + 2 * mx; A = np.zeros((h, w), np.float32); A[my:my + h0, mx:mx + w0] = a
+    dx, dy = cloud(h, w, 190, r) * 3.5, cloud(h, w, 170, r) * 3.5; Y, X = np.mgrid[0:h, 0:w].astype(np.float32); A = cv2.remap(A, X + dx, Y + dy, cv2.INTER_LINEAR); A = cv2.GaussianBlur(A, (0, 0), 1.0); worn = np.clip(.88 + .16 * cloud(h, w, 60, r) + .12 * cloud(h, w, 9, r) - .22 * old * np.clip(cloud(h, w, 240, r), 0, 2), .25, 1); A = np.clip(A * worn, 0, 1)[..., None]
+    b = np.array(base, np.float32); t = 1 + .055 * cloud(h, w, 300, r) + .045 * cloud(h, w, 70, r) + .030 * cloud(h, w, 14, r) + .025 * r.normal(size=(h, w)).astype(np.float32); d = np.minimum(np.minimum(X, w - X) / w, np.minimum(Y, h - Y) / h); edge = np.clip(1 - d / (.07 + .025 * cloud(h, w, 120, r)), 0, 1) ** 1.6 * .34 * old; spots = np.clip(cloud(h, w, 95, r) - 1.5, 0, 1) * .30 * old; S = b * t[..., None]; S = S * (1 - (edge + spots)[..., None] * np.array([.55, .8, 1.], np.float32))
+    o = S * (1 - A) + (np.array(ink, np.float32) * .8 + S * .2) * A; cv2.imwrite(f'{H}/leaves/{name}.jpg', np.clip(o, 0, 255).astype(np.uint8)[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 88]); return w / h
+if __name__ == '__main__': print({k: round(make(k), 3) for k in W})
