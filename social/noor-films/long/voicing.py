@@ -35,7 +35,10 @@ if __name__ == '__main__':
         for i, b in enumerate(B): assert L[q]['text'] == b[0], (L[q], b[0]); m += [f'{f}-f{i:02d}__{who(b)}', str(round(L[q]['at'] * 1000))]; q += len(b)
         for w in F['words']:
             if w['kind'] == 'verse':
-                r = REC[w.get('ref') or w['text'] if (w.get('ref') or w['text']) in REC else w['sub']]
+                g = next((g for g in (w.get('ref'), w['text'], w['sub']) if g in REC), None)
+                if g: r = REC[g]
+                else:  # the first Real Life films: their verse's recording stands in life/verses.json
+                    P = json.load(open(f'{H}/../../noor-3d/life/verses.json'))['films'][f]['parts']; r = dict(parts=P, starts=w.get('starts') or [round(.8 + sum(y - x + .3 for _, x, y in P[:i]), 3) for i in range(len(P))])
                 rec += [[p.split('/')[-1][:-4].replace('hudhaify-', ''), x, round(y - x, 3), round(w['at'] + s, 3)] for (p, x, y), s in zip(r['parts'], r['starts'])]
         print(json.dumps(dict(total=round(F['frames'] / F['fps'], 3), mix=' '.join(m), rec=rec)))
     else:
