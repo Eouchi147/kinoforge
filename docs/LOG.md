@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- The 15 ink comics are sent again: the free machines lacked scikit-image
 - The Cave and The Road looked at once more before they are drawn: 23 pictures of The Cave and 9 of The Road made better. Two lamps where one burned alone under the words of the Prophet, wool instead of a cradle, a flock instead of one lamb, a caravan without a man who could be taken for him, cameras that stand instead of running, no bed, no rug and no stick that stand for anybody
 - The Cave, the written names: seen from nearer, so that no lamp stands beside the name of the Prophet or of Khadijah
 - Noor long films, looking at the first four drawn places of The Road: road_city turned so that camel and donkey stand in the morning sun seen from the side (not from behind), warmer donkey; the bright cloud of stars beside the cave is gone from cave_cave and road_cave (the band of the Milky Way lies across the sky instead); both are drawn again by the Mac
