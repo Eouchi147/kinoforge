@@ -1,0 +1,259 @@
+{
+ "chapters": [
+  [
+   "Makkah, about the year 615",
+   "مكة، نحو سنة ٦١٥ للميلاد"
+  ],
+  [
+   "Makkah, the years 616 to 619",
+   "مكة، من سنة ٦١٦ إلى ٦١٩ للميلاد"
+  ],
+  [
+   "The town of Ta'if, about the year 619",
+   "الطائف، نحو سنة ٦١٩ للميلاد"
+  ],
+  [
+   "Makkah, about the year 621",
+   "مكة، نحو سنة ٦٢١ للميلاد"
+  ],
+  [
+   "Makkah, the years 620 to 622",
+   "مكة، من سنة ٦٢٠ إلى ٦٢٢ للميلاد"
+  ],
+  [
+   "South of Makkah, the year 622",
+   "جنوب مكة، سنة ٦٢٢ للميلاد"
+  ],
+  [
+   "On the road north, days later",
+   "على طريق الشمال، بعد أيام"
+  ],
+  [
+   "Madinah, the year 622",
+   "المدينة، سنة ٦٢٢ للميلاد"
+  ]
+ ],
+ "places": {
+  "sand:noon": [
+   "Makkah, about the year 613",
+   "مكة، نحو سنة ٦١٣ للميلاد"
+  ],
+  "shore:night": [
+   "The coast of the Red Sea",
+   "ساحل البحر الأحمر"
+  ],
+  "hall:leather": [
+   "Abyssinia, in Africa",
+   "الحبشة، في أفريقيا"
+  ],
+  "gorge:wide": [
+   "A narrow valley beside Makkah",
+   "شعب ضيق قرب مكة"
+  ],
+  "now:pray": [
+   "Today",
+   "اليوم"
+  ],
+  "palms:town": [
+   "The town in the north",
+   "المدينة التي في الشمال"
+  ],
+  "council:door": [
+   "The house where the leaders of Makkah meet",
+   "دار الندوة، مجلس زعماء مكة"
+  ]
+ },
+ "names": {
+  "map:sea": [
+   [
+    "Makkah",
+    "مكة",
+    "makkah",
+    250,
+    -10,
+    0,
+    0.1
+   ],
+   [
+    "Abyssinia",
+    "الحبشة",
+    "africa",
+    -150,
+    -40,
+    1,
+    1.5
+   ]
+  ],
+  "map:jerusalem": [
+   [
+    "Makkah",
+    "مكة",
+    "makkah",
+    250,
+    -10,
+    0,
+    0.1
+   ],
+   [
+    "Jerusalem",
+    "القدس",
+    "jerusalem",
+    190,
+    -10,
+    0,
+    2.1
+   ]
+  ],
+  "map:south": [
+   [
+    "Makkah",
+    "مكة",
+    "makkah",
+    250,
+    -10,
+    0,
+    0.1
+   ],
+   [
+    "Madinah",
+    "المدينة",
+    "madinah",
+    230,
+    -20,
+    0,
+    2.3
+   ]
+  ]
+ },
+ "numbers": {
+  "shore:sail": {
+   "side": "l",
+   "n": 80,
+   "w": "more people, later",
+   "ar": "ثمانون آخرون بعدهم",
+   "about": 1
+  },
+  "map:jerusalem": {
+   "side": "r",
+   "n": 1,
+   "w": "month, by camel",
+   "ar": "مسيرة شهر على الإبل",
+   "about": 0,
+   "late": 3.7
+  },
+  "hunt:count": {
+   "side": "r",
+   "n": 100,
+   "w": "camels for each of them",
+   "ar": "١٠٠ من الإبل لكل واحد منهما",
+   "about": 0,
+   "more": 1.6
+  }
+ },
+ "lines": {
+  "116": [
+   "In the name of God, says the Prophet ﷺ, and he eats.",
+   null
+  ],
+  "119": [
+   "Where are you from? asks the Prophet ﷺ.",
+   null
+  ],
+  "252": [
+   "He is so close, that he can hear the Prophet ﷺ reciting.",
+   null
+  ],
+  "299": [
+   "Muslims do not count their years from the birth of the Prophet ﷺ.",
+   null
+  ]
+ },
+ "beds": [
+  [
+   "strings",
+   0
+  ],
+  [
+   "voices",
+   2
+  ],
+  [
+   "strings",
+   3
+  ],
+  [
+   "voices",
+   4
+  ],
+  [
+   "strings",
+   1
+  ],
+  [
+   "voices",
+   0
+  ],
+  [
+   "strings",
+   5
+  ],
+  [
+   "voices",
+   3
+  ],
+  [
+   "strings",
+   2
+  ]
+ ],
+ "end": {
+  "next": "Next: The Wells of Badr"
+ },
+ "cues": [
+  [
+   "shore:coins",
+   0.45,
+   "click"
+  ],
+  [
+   "card:paper",
+   2.75,
+   "page"
+  ],
+  [
+   "home:lampout",
+   2.9,
+   "air"
+  ],
+  [
+   "taif:grapes",
+   5.2,
+   "cup"
+  ],
+  [
+   "taif:pray",
+   0.35,
+   "songbird"
+  ],
+  [
+   "card:five",
+   6.35,
+   "tick"
+  ],
+  [
+   "cave:three",
+   0.25,
+   "drip"
+  ],
+  [
+   "palms:birds",
+   2.6,
+   "flutter"
+  ],
+  [
+   "sand:stone3",
+   0.3,
+   "songbird"
+  ]
+ ]
+}

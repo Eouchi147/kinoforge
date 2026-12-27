@@ -1,0 +1,139 @@
+{
+ "now": {
+  "clock": 4.1667,
+  "glass": 3.4167,
+  "letters": 5.5833,
+  "door": 2.4583,
+  "phone": 3.1667,
+  "bed": 3.375,
+  "table": 5.2917,
+  "sun": 3.6667,
+  "glass2": 11.6667
+ },
+ "palms": {
+  "noon": 3.875,
+  "shade": 4.2917,
+  "gate": 20.7083,
+  "hot": 4.25,
+  "dawn": 4.625,
+  "far": 6.7083,
+  "rider": 2.8333,
+  "evening": 4.9167,
+  "gate2": 3.6667
+ },
+ "things": {
+  "dates": 6.6667,
+  "well": 5.5417,
+  "dung": 3.125,
+  "stones": 5.4167,
+  "palm": 5.8333,
+  "palm2": 6.125,
+  "fall": 6.8333,
+  "ropes": 7.0417,
+  "bread": 5.625,
+  "bread2": 5.8333,
+  "money": 4.1667,
+  "necklace": 6.25,
+  "necklace2": 5.6667,
+  "box": 3.9167,
+  "necklace3": 7.0,
+  "closed": 1.5833,
+  "bread3": 5.2917
+ },
+ "lane": {
+  "sold": 3.0833
+ },
+ "market": {
+  "sold": 3.125
+ },
+ "sand": {
+  "stone": 6.5833
+ },
+ "wells": {
+  "permit": 20.4167,
+  "tired": 7.2917,
+  "fires": 4.4167,
+  "saddles": 5.9583,
+  "wide": 5.6667,
+  "dark": 3.6667,
+  "morning": 6.875,
+  "basin": 3.125,
+  "verse": 18.4583
+ },
+ "card": {
+  "places": 13.3333,
+  "count": 6.625,
+  "letters": 9.4583,
+  "read": 2.5833
+ },
+ "map": {
+  "caravan": 7.125,
+  "coast": 3.375,
+  "rider": 2.5
+ },
+ "caravan": {
+  "many": 2.0833,
+  "goods": 2.75,
+  "guards": 2.6667
+ },
+ "trail": {
+  "ready": 5.7083,
+  "start": 5.7083,
+  "tracks": 6.625,
+  "feet": 4.7083,
+  "saddle": 3.8333,
+  "neck": 6.9583,
+  "fork": 5.875,
+  "fire": 5.9583,
+  "fire2": 5.2917,
+  "back": 5.5,
+  "last": 6.5,
+  "back2": 3.375,
+  "neck2": 3.125
+ },
+ "army": {
+  "dune": 5.75,
+  "iron": 1.7917,
+  "cups": 2.2083,
+  "halt": 2.5,
+  "march": 3.75,
+  "wave": 3.1667,
+  "spears": 3.5417,
+  "music": 2.9167
+ },
+ "shore": {
+  "horses": 6.0417
+ },
+ "rain": {
+  "asleep": 5.9167,
+  "drops": 2.7917,
+  "sand": 2.625,
+  "verse": 33.5417,
+  "trees": 2.6667,
+  "grass": 6.625,
+  "sky": 8.2083,
+  "wind": 5.0833,
+  "cloth": 9.0,
+  "dawn": 7.125,
+  "wind2": 3.4583
+ },
+ "valley": {
+  "sun": 6.625,
+  "dune": 3.625,
+  "sand": 2.1667,
+  "sky": 5.875,
+  "meet": 2.125,
+  "spears": 3.5833,
+  "dust": 4.7083,
+  "horse": 4.375,
+  "banner": 2.875,
+  "hawks": 4.25,
+  "wind": 6.125,
+  "verse": 28.8333,
+  "run": 4.7083,
+  "left": 5.875,
+  "cups": 3.5417,
+  "graves": 4.4167,
+  "sky2": 6.7917
+ }
+}

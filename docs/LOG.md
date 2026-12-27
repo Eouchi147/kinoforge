@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films: The Wells of Badr cut to 107 pictures (films/badr.txt), The Road got its names and numbers (films/road.over.json); first places of Badr built from finished sets: old map with the caravan and its rider, the caravan, the army with its night camp. Cost 0.
 - The Road: Makkah between its two mountains sent to be filmed; with it all 29 places of the film are with the farm
 - The Road: the mosque of mud and palm trunks, the broken loaf and the first morning call over the town sent to be filmed
 - Voices: the night of 27 December starts, 958 lines (Arabic names of the long films, Kalima, The Story, You Asked, comics and more), free models, cost 0
