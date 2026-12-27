@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor trailer: the last six places first in the queue, all at once (the lane noor-3d can now film several scenes at the same time)
 - The Wells of Badr: dates and water, the child's writing board, the silver, the necklace and its box, shared bread
 - The Wells of Badr: the close things (the well with the date stones, the dates that fall, loose ropes, bread by the fire) and the written cards
 - The Wells of Badr: the valley (dust, riders, hawks, what is left behind, the mound), 17 pictures
