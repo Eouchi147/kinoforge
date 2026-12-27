@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- The Cave, the written names: seen from nearer, so that no lamp stands beside the name of the Prophet or of Khadijah
 - Noor long films, looking at the first four drawn places of The Road: road_city turned so that camel and donkey stand in the morning sun seen from the side (not from behind), warmer donkey; the bright cloud of stars beside the cave is gone from cave_cave and road_cave (the band of the Milky Way lies across the sky instead); both are drawn again by the Mac
 - Noor shorts: the same strict look at every Faith or Culture and Real Life film that gets its voice tonight: 40 more pictures exchanged (no lamp, cloak, curtain, cradle, sandals or cup under a line about a prophet, his family or a Companion); run 52096872033 cancelled before it began and sent again
 - Noor shorts: six pictures of The blue eye and Why is my phone always in my hand exchanged (no cradle, bed or single lamp under a line about the Prophet)
