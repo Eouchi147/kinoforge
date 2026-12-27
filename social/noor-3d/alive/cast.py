@@ -82,7 +82,7 @@ def material(n):
         x.l(c, x.p.inputs['Base Color']); x.l(weave(x, x.bump(nz, .007 if n != 'cloak' else .004), .15), x.p.inputs['Normal'])
         if n == 'cloak': x.p.inputs['Transmission Weight'].default_value = 0
     elif n in ('camel', 'goat', 'goat2', 'sheep', 'donkey', 'horse', 'horse2', 'hen'):
-        t = x.tex(TEX + n + '.jpg').outputs[0]; c = x.mul(t, x.own('fur').outputs['Color']); x.l(c, x.p.inputs['Base Color']); x.p.inputs['Roughness'].default_value = .85; x.p.inputs['Sheen Weight'].default_value = .35; x.p.inputs['Sheen Tint'].default_value = (1, .8, .6, 1)
+        t = x.tex(TEX + n + '.jpg').outputs[0]; c = x.mul(t, x.own('fur').outputs['Color']); c = x.mul(c, (.92, .96, .72)) if n == 'donkey' else c; x.l(c, x.p.inputs['Base Color']); x.p.inputs['Roughness'].default_value = .85; x.p.inputs['Sheen Weight'].default_value = .35; x.p.inputs['Sheen Tint'].default_value = (1, .8, .6, 1)
         q = TEX + n + '-n.jpg'; h = nm(n + '-n.jpg', 1.3) if os.path.exists(q) else x.bump(x.tex(TEX + n + '-b.jpg', True).outputs[0], .006); f = x.noise(x.rest((260., 70., 70.)), 1., 3); x.l(x.bump(f, .004, .7, h), x.p.inputs['Normal'])
     elif n == 'sparrow': t = x.tex(TEX + 'sparrow.png'); x.l(t.outputs[0], x.p.inputs['Base Color']); x.l(t.outputs[1], x.p.inputs['Alpha'])
     elif n in ('blanket', 'rug', 'rug2'): f = {'blanket': 'rug-red', 'rug': 'rug-brown', 'rug2': 'rug-blue'}[n]; u = x.n('TexCoord'); t = x.tex(TEX + f + '.jpg', vec=u.outputs['UV']).outputs[0]; x.l(x.dusty(t, 0.), x.p.inputs['Base Color']); x.l(x.bump(t, .004), x.p.inputs['Normal']); x.p.inputs['Sheen Weight'].default_value = .3

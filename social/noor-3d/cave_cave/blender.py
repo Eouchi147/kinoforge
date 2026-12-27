@@ -4,6 +4,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import numpy as np
 SHOTS = stage.shots('cave', 'cave'); SETTINGS = {'samples': 44, 'look': 'AgX - Medium High Contrast', 'exposure': .6, 'max_bounces': 6, 'denoising_prefilter': 'FAST'}; mix, S_ = stage.mix, stage.soft
 DUSK = dict(warm=(1., .46, .24), power=.5, sky=(.020, .046, .13), low=(.50, .22, .13), mid=(.12, .13, .24), gain=.8, glow=.5, sun=(.72, -.66), high=.05); MOON = dict(glow=.0, warm=(.50, .66, 1.), sky=(.006, .012, .034), sun=(.62, -.70), high=.55, power=.55)
+SKY = (78, 44, 150)  # the band of the Milky Way lies across the sky; no bright cloud of stars stands beside the cave
 LIGHT = {'in': DUSK, 'sky': dict(MOON, sun=(.75, .35), high=.5, power=.45), 'in2': dict(MOON, power=1.6, sun=(.30, -.92), high=.42), 'dawn': dict(warm=(1., .62, .36), power=6.5, sky=(.12, .20, .42), low=(.95, .58, .36), mid=(.52, .44, .46), gain=1., glow=1.2, sun=(.16, -.96), high=.25)}
 AIR = {'in': dict(col=(.13, .11, .17), far=1900., most=.72), 'dawn': dict(col=(.62, .46, .38), far=1900., most=.74)}; EXPO = {'in': 1.15, 'sky': 1.35, 'mouth': 1.35, 'in2': 1.5, 'dawn': .55, 'dark': 1.0, 'sand': .7, 'sand2': .75, 'still': .35, 'still3': .35, 'still2': .9, 'still4': .7}
 OUT = (mount.TOWN[0] + 20, mount.TOWN[1], mount.TOWN[2] + 40); LAMP = (-.40, 1.02); JAR = (.44, 1.30); ON = .150; CRACK = (.22, 1.62, 1.16)
@@ -56,7 +57,7 @@ def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt, T = q['name'], q['u'], q['t'], st['T']; lamp = n not in ('in2', 'dawn', 'sky'); lx, ly = LAMP; z = st['fl'](lx, ly)
     if st['now'] != n:
         st['now'] = n; L = LIGHT.get(n, MOON); st['sky'] = st['cv'].heaven(old=st['sky'], **L); w = st['sky']['w']; T.haze(**{**dict(col=(.020, .026, .048), far=1900., most=.72, power=1.), **AIR.get(n, {})}); T.finish(); bpy.context.scene.view_settings.exposure = EXPO.get(n, .6); st['turn'] = None
-        if n not in ('in', 'dawn'): st['ns'].night(bpy, w); st['turn'] = mount.stars(bpy, w, k=1.0, rot=mount.milky(-97, 24, 40) if n != 'sky' else mount.milky(78, 44, 30))
+        if n not in ('in', 'dawn'): st['ns'].night(bpy, w); st['turn'] = mount.stars(bpy, w, k=1.0, rot=mount.milky(-97, 24, 40) if n != 'sky' else mount.milky(*SKY))
         for k, S in st['sand'].items(): S.o.hide_render = S.h.hide_render = k != n
         back = n in ('sand', 'sand2'); st['lamp2'].l.hide_render = not back; [setattr(o, 'hide_render', not back) for o in kids(bpy, st['lamp2'])]; [setattr(o, 'hide_render', not lamp) for o in [st['lamp'].f, st['lamp'].l]]
         [setattr(a['o'], 'hide_render', n != 'dawn') for a in st['C'].actors]
@@ -67,7 +68,7 @@ def frame(bpy, ctx, st, i, t):
         if u >= .5: st['lamp'].l.data.energy *= .75
     st['water'](tt, {'still2': .30 + .5 * math.exp(-tt * 1.2), 'still4': 1.0 * math.exp(-tt * .9), 'dark': .8}.get(n, .12)); st['G'](t); st['C'].set(tt); st['motes'](t)
     if n in st['sand']: st['sand'][n](tt)
-    if n == 'sky': st['turn'].inputs['Rotation'].default_value = mount.milky(78, 44, 30, 5.5 * u)
+    if n == 'sky': st['turn'].inputs['Rotation'].default_value = mount.milky(*SKY, 5.5 * u)
     for k, f_ in enumerate(st['fires']): f_.data.energy = 16000 * (1 + .12 * math.sin(t * 9 + k * 2) + .08 * math.sin(t * 17 + k))
 def kids(bpy, lamp):
     e = lamp.f.parent; return [o for o in bpy.data.objects if o.parent == e]
