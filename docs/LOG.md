@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Voices: the night of 27 December starts, 958 lines (Arabic names of the long films, Kalima, The Story, You Asked, comics and more), free models, cost 0
 - The Road: the stars over the sleeping town and the flight over a sea of clouds sent to be filmed
 - The Road: the maps down to Africa and to Jerusalem, the written cards, Jerusalem by night and the open road sent to be filmed
 - The Road: the house where the leaders of Makkah meet, and the rider whose horse goes into the sand, sent to be filmed
