@@ -12,11 +12,12 @@ def _(e, u):
     else: turn(e, 'tortured', A, B2, 1.1, -.7)
 @pic(push=(1, 1.02, 540, 800))
 def _(e, u):
-    q = lambda X, Z: .5 * fbm(X, Z, 40) + 110 * step(170, 420, Z) * ridges(X, Z, 170, 7, .5, 3); V = View(0, 5.2, 0, 0, 640, 1400); heaven(e, V, .9, f.t, .6, seed=8); land(e, V, q, sun=(-.8, .35, -.2), far=5000, haze=4000, tone=(.10, 1.)); stones(e, V, q, 40); r = np.random.default_rng(6); L = []
-    for j in range(24):
-        for i in range(-9, 10): L.append((15 + 5.2 * j + r.uniform(-1.2, 1.2) - .55 * u, i * (1.25 + .15 * j) + r.uniform(-.4, .4), (i * 5 + j * 3) % 11))
-    for Z, X, k in sorted(L, reverse=True): stand(e, V, q, prop('camel', 1., False) if k == 3 else person(k % 9, .16 + .04 * k), X, Z, 2.7 if k == 3 else 1.75, up=.05 * abs(math.sin(f.t * 4 + X + Z)), lit=.9, sh=.25, edge=2)
-    [dust(e, *V.xy(x, 110)[:2], 420, 120, .4, i) for i, x in enumerate((-34, 0, 34))]
+    q = lambda X, Z: .5 * fbm(X, Z, 40) + 110 * step(170, 420, Z) * ridges(X, Z, 170, 7, .5, 3); V = View(0, 2.5, 0, 0, 700, 1400); heaven(e, V, .9, f.t, .6, seed=8); land(e, V, q, sun=(-.8, .35, -.2), far=5000, haze=4000, tone=(.10, 1.)); stones(e, V, q, 40); r = np.random.default_rng(6); L = []
+    for z0, z1, n, w, a in ((92, 130, 120, 150, .55), (64, 88, 84, 190, .60), (43, 60, 60, 250, .66), (25, 38, 36, 340, .72), (13, 20, 21, 460, .84)):  # ten thousand men: only their dust and the points of their spears, nobody is drawn
+        for m in (3.4, 4.0, 4.7): spears(e, V, [(r.uniform(-.44, .44) * z, z) for z in r.uniform(z0, z1, n // 3)], m=m, lean=lambda X, Z: .10 * math.sin(X * 3 + Z + f.t * 1.6), dk=.08)
+        y = V.xy(0, z0 - 2)[1]; c = 2100 // w
+        for i in range(c): X = 540 + (i - (c - 1) / 2) * w * .56 + 18 * math.sin(f.t * .7 + i * 2 + z0); dust(e, X, y + .10 * w, w, w * (.22 + .05 * math.sin(f.t * .9 + i * 1.7 + z0)), a, int(z0) + i)
+    gulls(e, f.t, 6, 560, 330, 330, 58)
 @pic(push=(1, 1.05, 540, 700))
 def _(e, u):
     V = valley(e, .05, up=150, hz=640, sun=(-.8, .25, .2), tone=(.02, .52), stars=1.); r = np.random.default_rng(12); k = on('fires', 3.5, -1.2)

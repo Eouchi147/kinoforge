@@ -86,6 +86,9 @@ def dust(e, x, y, w, h, k, seed=0, tone=.98):  # a cloud of dust that hangs in t
     r = np.random.default_rng(seed); m = np.zeros((Hh // 4, W // 4), np.float32)
     for _ in range(14): cv2.circle(m, (int((x + r.uniform(-.5, .5) * w) / 4), int((y - r.uniform(0, 1) * h) / 4)), int(r.uniform(.12, .28) * w / 4), 1., -1)
     m = cv2.resize(cv2.GaussianBlur(m, (0, 0), max(2, w * .03)), (W, Hh)) * k; e.t = e.t + (tone - e.t) * m * .85; e.v = np.where(m > .25, yy + 5 * np.sin(xx / 70 + yy / 40) + 3 * NZ, e.v).astype(np.float32); e.o = (e.o * (1 - m * .8)).astype(np.uint8)
+def spears(e, V, L, m=3.4, lean=.0, dk=.10):  # spears held upright: (x, z)
+    for x, z in sorted(L, key=lambda q: -q[1]):
+        X, Y, s = V.xy(x, z, 0); l = lean(x, z) if callable(lean) else lean; yw = 1.1 * math.sin(x * 9 + z * 5) - .5 if callable(lean) else 0.; T = V.xy(x + m * math.sin(l) * math.cos(yw), z + m * math.sin(l) * math.sin(yw), m * math.cos(l))[:2]; w = max(1.2, .028 * s); e.fill([(X - w, Y), (T[0] - w, T[1]), (T[0] + w, T[1]), (X + w, Y)], dk, edge=0); d = np.array(T) - (X, Y); d = d / max(1e-6, np.hypot(*d)); p = (-d[1], d[0]); h = .34 * s * (.5 + .5 * abs(math.cos(l)) if callable(lean) else 1); e.fill([(T[0] + d[0] * h, T[1] + d[1] * h), (T[0] + p[0] * h * .24, T[1] + p[1] * h * .24), (T[0] - d[0] * h * .2, T[1] - d[1] * h * .2), (T[0] - p[0] * h * .24, T[1] - p[1] * h * .24)], .06, edge=0)
 def mosque(e, x=0., up=1.5, lit=.85, hz=700, z=0., yaw=0.):  # the first mosque: palm trunks, a roof of branches
     V = View(x, up, z, yaw, hz, 1350); hall(e, V, 10, 24 - z, 3.6, 'palm', 5, lit, door=(0, 1.3, 2.6), t=f.t); return V
 def pairs(e, V, L, m=.30, lit=.9):  # pairs of sandals: (x, z, turn)
