@@ -135,6 +135,10 @@ def says(s, size=84, col='WHITE', side=-1, w=760):  # words in a speech bubble, 
     tc = WHITE if col in ('CLAY', 'OLIVE', 'NIGHT', 'INK', 'PLUM', 'TEAL') else INK; m = [ink_text(x, FT(size)) for x in s.split('\n')]; g = int(size * 1.02); ww = max(x.shape[1] for x in m); h = g * len(m); c = say_bubble(ww + 110, h + 84, C(col), side)
     for i, x in enumerate(m): glue(c, np.dstack([np.zeros((*x.shape, 3), np.float32) + np.array(tc, np.float32), x]).astype(np.float32), c.shape[1] / 2, 30 + 42 + g * (i + .5))
     return c if c.shape[1] <= w else big(c, w / c.shape[1])
+def plain(s, size=84, col='WHITE', w=860):  # words on a torn paper, on one line or more ('\n'): for God, the Prophet, an angel, a Companion, who never get a speech bubble
+    tc = WHITE if col in ('CLAY', 'OLIVE', 'NIGHT', 'INK', 'PLUM', 'TEAL') else INK; m = [ink_text(x, FT(size)) for x in s.split('\n')]; g = int(size * 1.02); c = torn(max(x.shape[1] for x in m) + 70, g * len(m) + 60, C(col), .5, 7)
+    for i, x in enumerate(m): glue(c, np.dstack([np.zeros((*x.shape, 3), np.float32) + np.array(tc, np.float32), x]).astype(np.float32), c.shape[1] / 2, c.shape[0] / 2 + g * (i + .5 - len(m) / 2))
+    return c if c.shape[1] <= w else big(c, w / c.shape[1])
 def flag(k=1., col='#C4552D', s='1'): return art(190, 330, ('M20 10L20 326', '#8A5A34', 14), ('M26 16L180 60L26 130Z', col), ('t', 74, 68, s, 70, WHITE), k=k)
 def hammer(k=1.): return art(420, 200, ('r 90 78 330 40 16', '#A8743E'), ('M20 20L130 20L130 176L20 176Q44 98 20 20Z', '#7C8583'), k=k)
 def brush(k=1.): return art(560, 90, ('M150 24L520 34Q556 44 520 56L150 66Z', '#C4552D'), ('r 110 18 60 54', '#C9CFCD'), ('M112 18Q40 26 6 46Q40 66 112 72Z', '#6E9C97'), k=k)

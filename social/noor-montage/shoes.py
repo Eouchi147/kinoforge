@@ -1,12 +1,10 @@
-"""You Asked: why take your shoes off? The courtyard of earth, the door today, the mosque of mud and palm branches, the question, the sole, the street, the valley (Qur'an 20:12, recited), the door again.   python3 shoes.py sheet out.jpg | out.mp4"""
+"""You Asked: why take your shoes off? The mosque of mud and one question, the door today, the mosque of mud and palm branches, the question, the sole, the street, the valley (Qur'an 20:12, recited), the door again.   python3 shoes.py sheet out.jpg | out.mp4"""
 from paperprops import *
 begin('shoes', verse={6: dict(part='020012', a=.3, b=11.2, ar=['إِنِّىٓ أَنَا۠ رَبُّكَ', 'فَٱخْلَعْ نَعْلَيْكَ ۖ', 'إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًۭى'], en=['Indeed, I am your Lord, so remove', 'your sandals. Indeed, you are in', 'the sacred valley of Tuwa.'], ref="Qur'an 20:12")})
 pr = lambda k=1., c='#8A5A34': group(300 * k, 230 * k, (shoe(150 * k, c, True), 92 * k, 115 * k), (shoe(150 * k, c, False), 200 * k, 115 * k))
 # 1. everybody's sandals move
-scene('DUNE'); P(torn(1010, 1060, SAND, 1., 10), 540, 1090, d=-.05); cs = ['#8A5A34', '#6E4326', '#A8653A', '#5F4A34']
-P(pr(1.15, '#7A4A2A'), 540, 700, mv=go('took', .7, -330, 0, -8))
-for j in range(3):
-    for i in range(4): P(pr(.92, cs[(i * 3 + j) % 4]), 180 + 240 * i, 960 + 215 * j, mv=go(f'everyone+{.45 + .13 * i + .16 * j:.2f}', .55, 92, 26 + 5 * j, 24 + 8 * ((i + j) % 3)))
+scene('DUNE'); P(torn(1010, 1060, SAND, 1., 10), 540, 1090, d=-.05); cs = ['#8A5A34', '#6E4326', '#A8653A', '#5F4A34']; [P(palmtree(k), x, y, d=-.03, mv=sway(1.2, 1.1, x)) for k, x, y in ((.8, 140, 930), (.7, 960, 960))]; P(mudmosque(False, 1.05), 550, 1010, d=-.02, lift=2); P(mudmosque(True, 1.0), 550, 870, d=-.019, lift=2)
+S1 = [P(strip('shoes off', z, c, INK, (24, 14), .4), x, y, w, d=.05 + .004 * i, lift=2, r=r) for i, (z, c, x, y, w, r) in enumerate(((120, GOLD, 540, 1240, 'shoes', -2), (92, WHITE, 270, 1390, 'everyone', 3), (92, WHITE, 770, 1385, 'everyone+.2', -3), (92, WHITE, 330, 1510, 'everyone+.4', -2), (92, WHITE, 760, 1505, 'everyone+.6', 2)))]; P(cards('?', 330, 'CLAY', 340, 400), 540, 1330, 'nobody', d=.09, lift=3, r=4)
 head('During the prayer,', 'he took off', 'shoes|his shoes.', y=180, size=(104, 120, 130)); head('Everyone', 'did the same.', y=200); head('Nobody', 'knew why.', y=200, cols=('GOLD', 'CLAY'))
 # 2. the door today
 scene('TEAL'); P(door(1.02), 540, 900, lift=2.4)
@@ -16,13 +14,13 @@ head('Why do Muslims', 'take|take their', 'shoes off?', size=(104, 104, 170)); h
 # 3. the Prophet's mosque: earth, and a roof of palm
 scene('OLIVE'); P(torn(1040, 420, SAND, 1., 9), 540, 1450, d=-.05); P(palmtree(.8), 150, 1010, d=-.04, mv=sway(1.2)); P(mudmosque(False, 1.12), 560, 1170); P(mudmosque(True, 1.08), 560, 950, d=.06, mv=go('only-.3', .9, 60, -230, -7))
 P(torn(560, 150, hx('#B98A54'), .8, 7), 560, 1440, 'earth', d=.06); a = head('here|Many Muslims', 'do not know', 'know|this:', size=(120, 150, 110)); head('mosque|Only', 'earth|earth.', size=(150, 220), cols=('WHITE', 'CLAY'))
-head('sometimes|Sometimes he prayed', 'in his sandals.', size=(96, 140)); P(pr(1.1), 560, 1440, 'sandals', d=.08); pbuh(890, 650, "prophet's")
+head('sometimes|Sometimes he prayed', 'in his sandals.', size=(96, 140)); pbuh(890, 650, "prophet's")
 # 4. he asks
 scene('CLAY'); P(torn(1010, 700, SAND, 1., 10), 540, 1330, d=-.05)
-for i in range(3): P(big(mat(), .95), 250 + 290 * i, 1240, d=-.02, lift=1, r=(-2, 1, 2)[i]); P(pr(.8, cs[i]), 250 + 290 * i, 1500, r=(20, -14, 28)[i])
-head('that|That day, he asked:', size=(110,)); b = P(says('Why did you take\noff your shoes?', 96, 'WHITE', 1), 540, 650, 'why'); gone('they', b); P(says('Because we saw\nyou do it.', 116, 'GOLD', -1), 540, 660, 'because')
+[P(palmtree(k), x, y, d=-.03, mv=sway(1.2, 1.1, x)) for k, x, y in ((.8, 170, 1160), (.7, 930, 1190))]; P(mudmosque(False, .98), 550, 1300, d=.0, lift=2); P(mudmosque(True, .94), 550, 1170, d=.001, lift=2)
+head('that|That day, he asked:', size=(110,)); b = P(plain('Why did you take\noff your shoes?', 104), 540, 650, 'why'); gone('they', b); P(plain('Because we saw\nyou do it.', 124, 'GOLD'), 540, 660, 'because')
 # 5. look under your shoe
-scene('SKYB'); s1 = P(sole(1.12, smear=True), 540, 1080, d=.02); s2 = P(sole(1.12), 540, 1080, d=.02, t='wipe+.45', how='', z=600); P(lens(1.05), 640, 960, 'dirt', d=.09, mv=go('wipe-.2', .7, 700, 500), lift=3)
+scene('SKYB'); mud_ = P(tint(splat(190, 4), '#6E4A2E', .92), 560, 980, 'dirt-.4', d=.015, lift=.6, until='look-.1'); s1 = P(sole(1.12, smear=True), 540, 1080, 'look-.2', d=.02); s2 = P(sole(1.12), 540, 1080, d=.02, t='wipe+.45', how='', z=600); P(lens(1.05), 640, 960, 'dirt', d=.09, mv=go('wipe-.2', .7, 700, 500), lift=3)
 P(art(430, 260, ('M20 60Q120 10 220 40Q330 10 410 70Q430 150 390 230Q280 260 190 236Q80 260 24 210Q0 130 20 60Z', '#F7F2E6'), ('M60 90Q150 70 210 100M120 180Q220 150 340 190', '#C9D8D6', 9)), 250, 860, 'wipe', d=.1, mv=both(come('wipe', .8, 0, 0, 0), lambda q, a=tm('wipe'): (330 * min(1, max(0, (q - a) / .9)) + 50 * math.sin((q - a) * 12) * (0 < q - a < .9), 60 * math.sin((q - a) * 9) * (0 < q - a < .9), 0, 1)), until='pray')
 head('angel|Gabriel came', 'dirt|dirt on his.', size=(120, 150)); pbuh(900, 640, 'he', .62); head('look|Look under', 'your shoes.', cols=('GOLD', 'CLAY')); head('wipe|Wipe it off', 'pray|and pray in them.', size=(150, 130)); note('Sunan Abi Dawud 650', 820, 1560, 'then')
 # 6. the street, and the carpet
@@ -32,7 +30,7 @@ for j in range(3):
     for i in range(4): P(big(mat(), .98), 165 + 250 * i, 760 + 300 * j, f'carpet+{.05 * (i + 4 * j):.2f}', d=0, lift=.8)
 head('today|Today: a carpet', size=(130,)); head('hundreds|Hundreds of foreheads', 'touch|touch that spot.', size=(98, 124)); ring(415, 1040, 100, 130, 'spot')
 # 7. the holy valley
-scene(); heaven('#2B3348', '#C98A5A'); stars(20, 130, 520); hills(1160, ('#7A5A48', '#6B4C40'), 300, 5); ground('#8E6A4C', 1190); P(art(620, 210, ('M20 120Q80 30 260 26Q470 10 590 90Q630 160 540 190L90 196Q10 180 20 120Z', '#A89A86'), ('M60 150Q240 180 560 150', '#8A7C68', 7)), 540, 1440); P(pr(1.05), 540, 1410, 'take-.1', d=.06, r=6)
+scene(); heaven('#2B3348', '#C98A5A'); stars(20, 130, 520); hills(1160, ('#7A5A48', '#6B4C40'), 300, 5); ground('#8E6A4C', 1190); [P(rock(w_, c, i), x, y, d=.0, lift=1.8) for i, (w_, c, x, y) in enumerate(((190, '#8A7C68', 160, 1330), (130, '#A89A86', 330, 1420), (230, '#7C6E5C', 900, 1390), (120, '#A89A86', 720, 1500)))]
 head('god|God said to Moses:', size=(120,)); head('take|Take off', 'your sandals.'); head('holy|You are in', 'valley-.4|the holy valley.', size=(120, 140), cols=('WHITE', 'OLIVE')); page()
 # 8. leave the street at the door
 scene('#C98A5E'); P(door(1.08), 540, 960, lift=2.4)

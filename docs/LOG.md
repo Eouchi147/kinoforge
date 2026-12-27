@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, You Asked: respect check of the 32 films that wait for their voices; 22 got simpler pictures (no footprints, sandals, mats or suns under lines about the Prophet, no speech bubbles for God, angels or Companions, no crescent, plain papers instead), two overlaps fixed; paperprops has plain(), a torn paper without a tail. Cost 0.
 - NOOR: 33 Story films go to the free machines with their new pictures (noor-draw), real-phone is joined from its three runs, The Cave has its six sounds chosen.
 - Noor, The Story: all 38 engraved films checked once more for respect; 24 got other pictures (no footprints, sandals, suns or hanging cloaks under words about prophets and Companions, no crowd where the Companions come, doors and windows that show the town instead of bare light, a round star)
 - The Cave: the table's last 27 pieces keep the lengths its first pieces were drawn with
