@@ -57,7 +57,7 @@ def mail(x0, y0, t0, t1, c, trim='#c0913f', k=.56, n=14, gx=23.5, gy=17.):  # a 
     w.fill(cv2.dilate(m, np.ones((5, 5))), (x0, y0), '#20262d', t0, t0 + .6, 1.57, 8, 80, edge=False); w.add(G, t0 + .3, t1); w.row([(x0 + X * k, y0 + Y * k) for X, Y in ((612, 30), (648, 78), (734, 106), (742, 238), (758, 238), (766, 106), (852, 78), (888, 30))], LEATHER, t1 - .3, t1, 18, -6, 12)
 b0 = w.now(); mail(1590, 4372, B[4] - .7, T(9, .7), '#77838c', '#94702f'); mail(1546, 4400, T(9, .6), T(10, .45), '#a3b0b9'); heal(np.s_[M + 4330:M + 5040, M + 1500:M + 2560], B[4] - .75, UN + 1.75); b1 = w.now()
 sp = np.zeros((90, 1500), np.uint8); cv2.fillPoly(sp, [np.int32([(4, 45), (150, 14), (240, 36), (240, 54), (150, 76)])], 255, cv2.LINE_AA); cv2.rectangle(sp, (230, 36), (1494, 54), 255, -1); spear = piece(sp, '#6a7680', lambda p: (p.fill(cv2.bitwise_and(sp, np.pad(np.full((90, 236), 255, np.uint8), ((0, 0), (0, 1264)))), (0, 0), '#c3cace', 0, 1, .02, 6, 60, blend='#78838a', edge=False), p.row([(236, 45), (1490, 45)], '#6e4630', 0, 1, 34, -10, 17), p.row([(226, 45), (290, 45)], BRICK, 0, 1, 10, -3, 24)), 'silk', .3)
-hit = T(11, .35); BAR = [(1440, 4250), (1424, 4560), (1440, 4900)]
+hit = T(11, .35); BAR = [(1230, 4310), (1424, 4560), (1520, 4860)]
 def fly(t):
     if t >= UN + 1.6: return
     u = np.clip((t - T(9) - .1) / 1.5, 0, 1) ** 1.5; v = go((t - hit) / .16); back = 20 * np.exp(-max(0, t - hit) * 6) * np.sin(max(0, t - hit) * 40) * (t > hit); z = go((t - UN - .6) / 1.); w.put(spear, 2800 - 1200 * u - 116 * v + back + 1500 * z, 4560 + 5 * np.sin(t * 9) * (1 - v), 1, .012 * np.sin(t * 5) * (1 - v), 3 - 1.6 * v + 6 * z, about=(0, 45)) if u > 0 else None

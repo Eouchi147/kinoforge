@@ -1,6 +1,7 @@
 """how-friday: getting ready for Friday. The film is a wall calendar on a wire; every sheet goes up and over. Second ink: amethyst.
 The surprise: a list on the wall of the mosque writes itself, line after line, and then closes. Nobody is drawn there, only the ink."""
 from more import *
+from places import place
 inks(second='#74468A', paper='#F7EFE1', mat='#8D5AA3', matline='#4A2A5C'); TURN = .8; S = Script('how-friday', 13, hold={0: .3, 3: .8, 4: .6, 5: .5, 6: .7, 7: 1.1, 8: .8, 10: .6, 11: .4, 12: 1.6}); BODY = Body; Z = FLOOR; FILL[PANTS], DOT[PANTS] = hexa('#6E6478'), hexa('#3B3344'); YOU, YOUD = hexa('#F2B53C'), hexa('#B5731A'); WHITES = [WHITE, hexa('#E8DCC0'), hexa('#DCD3E2'), WHITE, hexa('#D5DFD6')]; WALL, WALLD = hexa('#EAD9B4'), hexa('#BFA064'); RUG, RUGL = hexa('#8D5AA3'), hexa('#E9B04A')
 MOVE = flip
 def page(p): p.C = once(p, 'wire', lambda p: setattr(p, 'C', wire(p.C))).C; return p
@@ -27,8 +28,12 @@ def front(p):
     for s, x in ((1, 112), (-1, 520)): d = [(x, 1010 + 26), (x + s * 74, 1000), (x + s * 74, 1604), (x, 1560)]; poly(p, [(x, 1044), (x + s * 64, 1000), (x + s * 64, 1604), (x, 1560)], hexa('#A0672F'), 6); p.line([(x + s * 14, 1070), (x + s * 50, 1046), (x + s * 50, 1560), (x + s * 14, 1534)], 3.4)
     poly(p, [(70, 1562), (562, 1562), (600, 1604), (32 + 16, 1604)], hexa('#CDB98A'), 5); q = rrect(48, 712, 1032, 1806, 22); keep = np.zeros((HT, W), np.uint8)
 def listed(p, t, P):
-    """the first picture: the ink"""
-    page(p); a1, a2, a3 = S.u(1), S.u(2), S.u(3); f = rrect(48, 712, 1032, 1806, 22); once(p, 'front', lambda p: (clip(p, f, front), p.line(np.vstack([f, f[:1]]), 7))); k = 3 * soft(t, .12, 2.4) + (1 * soft(t, a1 + .8, a1 + 1.7) + soft(t, a1 + 2.0, a1 + 2.9)) + 2 * soft(t, a2 + .2, a2 + 2.2); shut = soft(t, a3 + .9, a3 + 2.4); sheet(p, 622, 800, 962, 1480, k, t, 7, shut); v = View(180, 38, 430, (0, 0, Z), (540, 1690)); [sandal(p, v, .92 - i * .42 + sd * -.075, 0., 4 * sd, sd, .28, hexa(c), a=soft(k, i + .3, i + .9)) for i, c in enumerate(('#C08A55', '#8A4A2B', '#5B6B72', '#B97A3E', '#7A5A3A')) for sd in (1, -1)]; S.words(p, t, 236, size=116 if t < a1 - .1 else 108, src=None if t < a1 - .1 else 'close their pages')
+    """a mosque of earth and palm leaves in the morning; the numbers light up in their order, one after the other, and rest when the talk begins"""
+    page(p); a1, a2, a3 = S.u(1), S.u(2), S.u(3); S.words(p, t, 236, size=116 if t < a1 - .1 else 108, src=None if t < a1 - .1 else 'close their pages', bottom=690); place(p, t, 'mosque', (48, 716, 1032, 1806), 'dawn')
+    k = soft(t, .4, 1.0) + 4 * cl(t, a2 + .1, a2 + 2.2); done = soft(t, a3 + .5, a3 + 1.4)
+    for i in range(5):
+        g = grow(cl(k, i + .02, i + .6)); c = (212 + i * 164, 1666)
+        if g > .02: round_under(p, c[0], c[1] + 66 * g, 62 * g, 12, .30, 10); p.disc(c, 70 * g, INK); p.disc(c, 63 * g, GOLD * (1 - done) + SAGE * done); g > .8 and p.text(str(i + 1), c, 84, INK if done < .5 else PAPER, 900, anchor='mm')
 def shower(p, t, P):
     """behind frosted glass; only the feet are seen, and the water runs over them"""
     page(p); x0, x1, y0, y1, yf = 190, 850, 690, 1560, 1700; hx = 520

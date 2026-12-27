@@ -44,16 +44,8 @@ def front(p):
     for y in range(96, 640, 68): p.row([(20 + (y % 5) * 9, y), (Wb - 14, y - 3)], SAND2, 0, 1, 44, 40, 5)
     for x in range(60, Wb, 98): p.knots([(x, 52)], WOOD, 0, 1, 34)
     bx(p, 66, 224, 210, 416, '#c69a78', None, 0, 7); bx(p, 84, 244, 174, 396, WOOD, WOOD2, 1.571, 6.8, 80); [p.row([(x, 250), (x, 634)], WOOD2, 0, 1, 26, -6, 6) for x in (126, 170, 214)]; [p.row([(90, y), (252, y)], '#96624c', 0, 1, 30, -8, 13) for y in (300, 560)]; p.knots([(234, 440)], GOLD, 0, 1, 26)
-    for x in (520, 900): bx(p, x, 250, 120, 120, '#c69a78', None, 0, 6.6); bx(p, x + 14, 264, 92, 92, PLUM, None, 1.571, 6)
-def room(p):  # inside: a lamp and a mat, and a curtain down the middle
-    bx(p, 0, 540, Wb, 100, '#a8705c', '#8a5650', 0, 7.4, 90); [p.row([(14, y), (Wb - 14, y)], '#d9a184', 0, 1, 24, 14, 6) for y in (566, 604)]; bx(p, 0, 0, 26, Hb, SAND2, None, 1.571, 7); bx(p, Wb - 26, 0, 26, Hb, SAND2, None, 1.571, 7); bx(p, 0, 0, Wb, 30, WOOD, WOOD2, 0, 7)
-    p.row([(540, 58), (740, 58)], WOOD, 0, 1, 26, -8, 16)
-    for i, x in enumerate(range(556, 728, 14)): p.row([(x, 66), (x + 5 * np.sin(i), 330), (x + 9 * np.sin(i * 1.7), 598)], ('#7d3f66', '#94517a', '#5d2f55')[i % 3], 0, 1, 40, -12, 17)
-    [p.row([(552, y), (734, y + 3)], '#e7a5b2', 0, 1, 14, 8, 6) for y in (548, 566)]
-    bx(p, 446, 470, 60, 74, WOOD, WOOD2, 1.571, 6); poly(p, [(436, 440), (516, 440), (500, 474), (452, 474)], '#d08a4e', '#9a5a38'); p.fill(Shape(30, 44).poly([(15, 2), (27, 26), (15, 42), (4, 26)]).m, (457, 394), '#fff0a8', 0, 1, 1.571, 5, 40)
-    poly(p, [(1040, 470), (1130, 440), (1190, 480), (1180, 560), (1050, 560)], '#a8597a', '#7c3f62', .3); p.row([(1052, 488), (1176, 492)], '#e7a5b2', 0, 1, 12, 7, 5)
-FRONT, ROOM = piece(fm, SAND, front, 'linen', .5), piece(fm, '#e9c6a6', room, 'wool', .3); IN = [np.zeros((*fm.shape, 3), f32)]; at_ = np.s_[byo + M:byo + M + fm.shape[0], bxo + M:bxo + M + fm.shape[1]]
-def lay(): w.put(ROOM, bxo, byo, about=(0, 0), lift=1.); IN[0][:] = w.C[at_]; w.bare[at_] = w.C[at_]; w.put(FRONT, bxo, byo, about=(0, 0), lift=1.6)
+FRONT = piece(fm, SAND, front, 'linen', .5); at_ = np.s_[byo + M:byo + M + fm.shape[0], bxo + M:bxo + M + fm.shape[1]]
+def lay(): w.put(FRONT, bxo, byo, about=(0, 0), lift=1.6); w.bare[at_] = w.C[at_]
 w.at(-6.5, lay); [w.add([[x + rn.normal(0, 4), byo - 62 + 26 * j + rn.normal(0, 6), x + rn.normal(0, 9), byo - 14 + 26 * j + rn.normal(0, 7), 10, *(hexa(('#a89a58', '#8c8a4c', '#c2ae6c', '#747a44')[int(rn.integers(4))]) * (1.08 - .14 * j)), 1.5] for x in np.arange(bxo - 34, bxo + Wb + 36, 8.5)], -6 + j * .2, -5.8 + j * .2) for j in (2, 1, 0)]; w.row([(bxo - 34, byo - 66), (bxo + Wb + 34, byo - 66)], WOOD, -5, -4.8, 34, -10, 16)
 # ---- 1 her thread leaves the broken house, crosses the lane and knocks
 dx = bxo + 171; w.trail([(ox + 482, GR + 22), (ox + 640, GR + 62), (1240, GR + 58), (1620, GR + 40), (dx - 90, GR + 56), (dx, GR + 18)], ROSE, T(3) - .2, T(3, .95), 15)
@@ -67,9 +59,8 @@ def ring(t):  # the wood answers every knock
         for s_ in (-1, 1):
             for a in (-.55, 0, .55): e = np.array([s_ * np.cos(a), np.sin(a)]); c = np.array([dx, byo + 410]) + e * [118, 150]; w.strand(np.array([c + e * 60 * u, c + e * (60 * u + 46 * (1 - u) + 4)]), 9 * (1 - u) + 1, '#ffe3d6', 1, False)
 w.move(ring, T(4), T(7) - .3, False)
-# ---- 2 the wall lifts like a lid; on one side of the curtain every word, on the other only some
-op = T(7) - .35; G = w.lift_off(fm, (bxo, byo), op, IN); w.move(lambda t: w.put(G, bxo + Wb / 2, byo + 4, about=(Wb / 2, 4), lift=2 + 10 * go((t - op) / 1.), squash=(1 + .10 * go((t - op) / 1.), max(.02, np.cos(1.571 * go((t - op) / 1.)))), light=1 - .35 * go((t - op) / 1.)), op, op + 1., False)
-lf = lambda t: .46 * go((t - op - .3) / .8) * (1 - .5 * go((t - T(10)) / 2)) * (1 + .05 * np.sin(t * 8.1)); w.lamp(bxo + 476, GR - 226, 420, lf, '#ffbe70')
+# ---- 2 the wall stays shut; what was said, and what could be heard of it
+op = T(7) - .35
 def said(cx, t0, t1, lost=()):
     f = lettering(82); y, k = byo + 168, 0; R = []
     for l in ('He used', 'up my', 'youth'):
@@ -77,7 +68,7 @@ def said(cx, t0, t1, lost=()):
         for q in l.split(): a = w.now(); w.text(q, (x, y), 82, '#5a2347', t0 + (t1 - t0) * k / 5, t0 + (t1 - t0) * (k + 1) / 5, anchor='l'); R.append((a, w.now())); x += f.getlength(q + ' '); k += 1
         y += 94
     [w.unpick(*R[i], *lost[1:]) for i in (lost[0] if lost else ())]
-said(bxo + 318, op + .8, T(7, .95)); said(bxo + 985, T(8) - .1, T(8, .4), ((1, 3), T(8, .45), T(8, .95)))
+said(bxo + 520, op + .5, T(7, .95)); said(bxo + 960, T(8) - .1, T(8, .4), ((1, 3), T(8, .45), T(8, .95)))
 # ---- 3 it stops going sideways, turns, and goes straight up, past the roof, past the evening
 UP = 1010; w.trail([(dx, GR + 18), (dx - 64, GR - 30), (dx - 80, GR - 160), (dx - 80, 3400), (dx - 80, 2200), (dx - 80, UP)], ROSE, T.L[8][1] - .3, T(10, .55), 15); X0 = dx - 80; n0, m0 = w.now(), len(w.marks); w.words(T, 9, (X0 - 545, 3190), 118, CREAM, col2=ROSE, wide=860, t0=T(9) - .15, t1=T(9, .72)); del w.marks[m0:]; w.unpick(n0, w.now(), V0 + 2, V0 + 6); smooth(np.s_[M + 3060:M + 3810, M + 1080:M + 1960], T(9) - .2, V1)
 for _ in range(150):

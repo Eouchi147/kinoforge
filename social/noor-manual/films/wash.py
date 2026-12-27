@@ -51,11 +51,18 @@ def soak(P, sd, h=.155, front=9.):
     v = P.shins.rest; z = v[:, 2] - P.floor; return np.where(np.sign(v[:, 0]) == side(sd), np.minimum(h - z, front - (v[:, 1] + .20) - .8 * z), -1)
 NAIL = lambda r: np.vstack([ring((0, -r * .25), r * .80, 180, 360, 24, r * .95), bez((r * .80, -r * .25), (r * .78, r * 1.0), (0, r * 1.02)), bez((0, r * 1.02), (-r * .78, r * 1.0), (-r * .80, -r * .25))])
 def spot(p, t, P):
-    S.words(p, t, 210, size=124, rows=2, src=None if t < S.u(1) - .2 else 'fingernail'); dry(P); put(P, footpose(P)); wet(P, P.shins, soak(P, 'R')); v = View(-14, 60, 2650, (-.105, -.075, FLOOR), (560, 1330)); w = P.shins.rest; s = np.argmin(np.linalg.norm(w - [-.142, -.094, P.floor + .031], axis=1)); q = v(P.shape(P.shins)[s][None])[0, :2]
-    def draw(p): person(P, p, v, one(P, P.shins, 'R'), one(P, P.meshes[2], 'R'), outer=6, inner=3.8, feet='R', hands=''); poly(p, q + NAIL(21) @ rot(Zz, 16)[:2, :2], SKIN, 4.5)
-    boxed(p, BOX, draw); g = soft(t, .15, .8); b = np.array([252, 1470.])
-    detail(p, q, 44, b, 164, 4.0, soft(t, .75, 1.35), extra=lambda P2, c, k: poly(P2, np.array(c) + NAIL(84 * k) @ rot(Zz, 16)[:2, :2], SKIN, 8 * k)); p.line(ring(q, 44, -100, 262), 9, RED, g); e = soft(t, 1.5, 1.95)
-    if e > 0: y = 1500 - 60 * (1 - e); p.text('=', (775, 1506), 120, RED, 900, anchor='mm', alpha=e); poly(p, np.array([884, y]) + NAIL(62), hexa('#F7DDB4'), 6, e); p.line(np.array([884, y]) + ring((0, 58), 40, 205, 335, 20, 24), 4, alpha=e)
+    """a dry spot on a wet foot of today, as small as a nail; then only the spot itself, large, with the water round it"""
+    a1 = S.u(1); k_ = soft(t, a1 - .3, a1 + .5); S.words(p, t, 210, size=124, rows=2, src=None if t < a1 - .2 else 'fingernail')
+    if k_ < 1:
+        dry(P); put(P, footpose(P)); wet(P, P.shins, soak(P, 'R')); v = View(-14, 60, 2650, (-.105, -.075, FLOOR), (560, 1330)); w = P.shins.rest; s = np.argmin(np.linalg.norm(w - [-.142, -.094, P.floor + .031], axis=1)); q = v(P.shape(P.shins)[s][None])[0, :2]
+        def draw(p): person(P, p, v, one(P, P.shins, 'R'), one(P, P.meshes[2], 'R'), outer=6, inner=3.8, feet='R', hands=''); poly(p, q + NAIL(21) @ rot(Zz, 16)[:2, :2], SKIN, 4.5)
+        boxed(p, BOX, draw); g = soft(t, .15, .8); p.line(ring(q, 44, -100, 262), 9, RED, g); e = soft(t, .9, 1.35)
+        if e > 0: y = 1500 - 60 * (1 - e); p.text('=', (775, 1506), 120, RED, 900, anchor='mm', alpha=e); poly(p, np.array([884, y]) + NAIL(62), hexa('#F7DDB4'), 6, e); p.line(np.array([884, y]) + ring((0, 58), 40, 205, 335, 20, 24), 4, alpha=e)
+    if k_ > 0:
+        keep = p.C.copy()
+        def large(p):
+            poly(p, [(0, 600), (W, 600), (W, HT), (0, HT)], hexa('#8FC3DA'), 0); [p.line(ring((516, 1262), r + 9 * np.sin(t * 1.4 + r), 0, 360, 80, (r + 9 * np.sin(t * 1.4 + r)) * .82), 5, hexa('#5D9FBE'), alpha=.75) for r in (300, 400, 510, 640)]; o = np.array((516., 1236.)); poly(p, o + NAIL(196) + [9, 13], hexa('#5D9FBE'), 0, .8); poly(p, o + NAIL(196), hexa('#F7DDB4'), 8); p.line(o + ring((0, 184), 128, 208, 332, 24, 78), 8)
+        boxed(p, BOX, large); p.C = (keep * (1 - k_) + p.C * k_).astype(f32)
     if t > S.u(2) - .2: arc(p, ring((850, 850), 88, -210, 100, 60), RED, 15, soft(t, S.u(2) - .1, S.u(2) + 1.1), 48)
     pipe(p, t, S.L[3].t0)
 def HANDS(P, f, k): return arms(P, *[((s * (.05 + .014 * k), -.46, .20 - .03 * k), (-s * .04, -1, .10 + .42 * k), f(s), (s * .34, .6, -2.2)) for s in (-1, 1)], (13. - 9 * k, 1.), (13. - 9 * k, 1.))

@@ -109,9 +109,9 @@
  "place": {
   "hdr": "/tmp/hd8/lakeside_sunrise_8k.hdr",
   "fov": 42,
-  "yaw": 216.0,
+  "yaw": 72.0,
   "pitch": 2.0,
-  "exposure": 0.11,
+  "exposure": 0.14,
   "bokeh": 18
  },
  "room": [

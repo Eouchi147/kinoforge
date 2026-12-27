@@ -153,9 +153,9 @@
  "place": {
   "hdr": "/tmp/hd8/venice_sunset_8k.hdr",
   "fov": 42,
-  "yaw": 200.0,
+  "yaw": 168.0,
   "pitch": 3.0,
-  "exposure": 0.11,
+  "exposure": 0.13,
   "bokeh": 18
  },
  "room": [

@@ -1,6 +1,7 @@
 """how-dry: clean without water. The whole page is sand; every page is blown away like dust and the next lies under it. Second ink: ochre.
 The surprise: the page is a real relief. A man's rolled track is pressed into it, two small palms are pressed next to it, and at the end the wind fills it grain by grain."""
 from kit import *
+from places import place
 from draw import dots
 inks(second='#94601A', paper='#F3E2BD'); SAND, DOTC = hexa('#EFD8A6'), hexa('#B07A2C'); S = Script('how-dry', 15, hold={3: .7, 11: .4, 14: 1.6}, cut={5: (8.34, 1.5)}); S.clips.append(('dua-home__weston', round(S.L[5].t1 + .1, 3))); BODY = lambda: Body(1, 1); G0 = .10; GT = hexa('#F2B93C'); FILL[WET], DOT[WET] = GT, hexa('#B8791A'); FILL[THING], FILL[MAT2] = WHITE, WHITE; DOT[THING] = DOT[MAT2] = hexa('#B9A88A'); WATER, WD = hexa('#6FB1CE'), hexa('#2F7FA3')
 MOVE = lambda a, b, x, n: dust(a, b, x, n, DOTC); TURN = .95
@@ -11,7 +12,7 @@ def relief():
     """the ground as heights: how far every point is from the way he rolled, and how far along it"""
     c = np.vstack([bez((250, 760), (420, 900), (370, 1130), n=60), bez((370, 1130), (330, 1330), (560, 1440), n=60)[1:], bez((560, 1440), (760, 1540), (800, 1760), n=60)[1:]]); L = np.r_[0, np.cumsum(np.hypot(*np.diff(c, axis=0).T))]; g = np.stack([xx[::4, ::4], yy[::4, ::4]], -1).reshape(-1, 1, 2); d2 = ((g - c[None]) ** 2).sum(-1); i = d2.argmin(1); d = np.sqrt(d2.min(1)); T_ = np.gradient(c, axis=0); T_ /= np.linalg.norm(T_, axis=1, keepdims=True); sg = np.sign((g[:, 0] - c[i])[:, 0] * T_[i, 1] - (g[:, 0] - c[i])[:, 1] * T_[i, 0]); up = lambda a: cv2.resize(a.reshape(HT // 4, W // 4).astype(f32), (W, HT), interpolation=cv2.INTER_LINEAR)
     s = np.sum((g[:, 0] - c[i]) * T_[i], 1) + L[i]; d, sg, s = up(d), up(sg), up(s); wd = 122 + 9 * FINE + 10 * np.sin(s * .035); m = 1 / (1 + np.exp(np.clip((d - wd) / 7, -30, 30))); end = 1. + 0 * s; h = -26 * m + 19 * np.exp(-((d - wd - 20) / 15) ** 2) + m * (5.5 * np.sin(s * 2 * np.pi / 178 + .022 * d * sg + 1.5 * FINE) * np.clip(d / 60, .25, 1) + 5.5 * noise(16, 12) + 7 * noise(46, 13)); return (h * np.clip(end * 1.2, 0, 1)).astype(f32), np.clip(m * end, 0, 1), c
-TR, INNER, WAY = relief(); ORDER = np.clip(.5 + .16 * noise(5, 8) + .10 * noise(40, 9), 0, 1)
+TR, INNER, WAY = relief(); TR = TR * 0; ORDER = np.clip(.5 + .16 * noise(5, 8) + .10 * noise(40, 9), 0, 1)
 def ground(p, H, y0=0):
     """the relief in print: light from the upper left, dots where the sand turns away from it"""
     H = H + .9 * FINE; gx, gy = cv2.Sobel(H, cv2.CV_32F, 1, 0, ksize=3) / 8, cv2.Sobel(H, cv2.CV_32F, 0, 1, ksize=3) / 8; s = np.clip(.62 + .42 * (gx * .55 + gy * .84), 0, 1.2); D = dots(np.clip((.60 - s) * 1.25, 0, .72).astype(f32), 9., 45)[..., None]; k = np.clip((yy - y0) / 60, 0, 1)[..., None] if y0 else 1.
@@ -39,10 +40,9 @@ def bag(p, x, y, s=1., a=-.5):
     q = np.vstack([bez((-60, -150), (-190, -120), (-176, 40)), bez((-176, 40), (-160, 170), (-20, 150)), bez((-20, 150), (150, 176), (168, 30)), bez((168, 30), (190, -90), (58, -150)), bez((58, -150), (40, -190), (52, -232)), bez((-50, -232), (-34, -190), (-60, -150))]) * s; R = np.array([[np.cos(a), np.sin(a)], [-np.sin(a), np.cos(a)]]); f = lambda e: np.asarray(e, float) @ R + [x, y]; poly(p, f(q) + [10, 14], DOTC, 0, .55); shaded(p, f(q), hexa('#B7743A'), hexa('#6E3F1B'), depth=150 * s, pitch=9)
     [p.line(f(bez(*[np.array(e) * s for e in w])), 4, hexa('#4A2A10')) for w in (((-40, -120), (-90, -20), (-60, 90)), ((10, -130), (20, 0), (-10, 110)), ((50, -110), (110, -10), (84, 80)))]; poly(p, f(np.array([(np.cos(t) * 52, np.sin(t) * 17 - 232) for t in np.linspace(0, 6.29, 30)]) * s), hexa('#3A2210'), 5); return p.line(f(np.array([(-42, -178), (0, -168), (44, -178)]) * s), 11, hexa('#E9D3A2'))
 def rolled(p, t, P):
-    a2, a3 = S.u(2), S.u(3); S.words(p, t, 230, size=112, src=None if t < S.u(1) - .1 else 'rolled in the dust'); g = soft(t, a3 + .2, a3 + .9); H = TR.copy(); X, Y = 760, 1110
-    if g > 0: pr = np.roll(prints(P), (Y - 960 + 30, X - 540), (0, 1)); H = H - 15 * g * pr + 5 * g * np.clip(cv2.GaussianBlur(pr, (0, 0), 9) - pr, 0, 1)
-    ground(p, H, 640); bag(p, 236, 1590, .86, .75)
-    if g > 0: p.line(ring((X, Y), 214, -90, 270, 90), 11, RED, soft(t, a3 + .7, a3 + 1.5)); k = cl(t, a3 + 1.5, a3 + 1.8); k > 0 and p.disc((X + 170, Y - 170), 60 * k + .1, GOLD, 'x1' if k > .9 else None, INK, 60)
+    """dry land as far as one can see; then a small round piece of clean earth: once, that is enough"""
+    a3 = S.u(3); S.words(p, t, 230, size=112, src=None if t < S.u(1) - .1 else 'rolled in the dust', bottom=690); place(p, t, 'dunes', (66, 716, 1014, 1836)); g = soft(t, a3 + .2, a3 + .9); c = (560, 1706)
+    if g > 0: poly(p, ring(c, 160, 0, 360, 72, 66), hexa('#F6E3B4'), 0, .8 * g); p.line(ring(c, 176, -90, 270, 90, 76), 11, RED, soft(t, a3 + .7, a3 + 1.5)); k = cl(t, a3 + 1.5, a3 + 1.8); k > 0 and p.disc((c[0] + 190, c[1] - 40), 60 * k + .1, GOLD, 'x1' if k > .9 else None, INK, 60)
 def tap(p, x, y, s=1., wall=-1, edge=62):
     c = np.vstack([bez((x, y - 14 * s), (x, y - 112 * s), (x + wall * 80 * s, y - 112 * s)), [(edge, y - 112 * s)]]); p.line(c, 76 * s, INK); p.line(c, 64 * s, WHITE); p.line(c + [0, 17 * s], 11 * s, hexa('#E2D8C2')); poly(p, rrect(x - 44 * s, y - 34 * s, x + 44 * s, y, 8), SAGE, 5); a, b = x + wall * 62 * s, y - 112 * s; p.line([(a, b - 30 * s), (a, b - 96 * s)], 26 * s, INK); poly(p, rrect(a - 74 * s, b - 122 * s, a + 74 * s, b - 88 * s, 15 * s), SAGE, 5); return poly(p, rrect(a - 42 * s, b - 46 * s, a + 42 * s, b + 44 * s, 10), WHITE, 5)
 def nodrop(p, x, y, r, k): drop(p, (x, y), r, WATER); p.cross((x, y + r * .1), r * 1.5, k)
@@ -122,8 +122,8 @@ def water(p, t, P):
     if t > b: stream(p, (x, y), (x, lv), 60, t, cl(t, b, b + .25)); t > b + .25 and splash(p, (x, lv), t, 84, 9)
     p.line(np.vstack([bowl, bowl[:1]]), 7); return p.line([(x - 276, by), (x + 276, by)], 16)
 def smooth(p, t, P):
-    """the wind fills the track, grain by grain, from the left to the right"""
-    S.words(p, t, 230, src="5:6"); T1 = S.end - S.L[13].t0 - .8; f = np.clip((t - .5) / (T1 - .5) * 1.75 - .55 * xx / W - ORDER * .55, 0, 1); f = f * f * (3 - 2 * f); H = TR * (1 - cv2.GaussianBlur(f, (0, 0), 3)); ground(p, H + 1.4 * np.sin((yy + .25 * xx + 26 * np.sin(xx / 170)) * 2 * np.pi / 74) * f, 640); r_ = np.random.default_rng(9)
+    """the wind draws its small waves in the clean sand, from the left to the right"""
+    S.words(p, t, 230, src="5:6"); T1 = S.end - S.L[13].t0 - .8; f = np.clip((t - .5) / (T1 - .5) * 1.75 - .55 * xx / W - ORDER * .55, 0, 1); f = f * f * (3 - 2 * f); H = TR; ground(p, H + 1.4 * np.sin((yy + .25 * xx + 26 * np.sin(xx / 170)) * 2 * np.pi / 74) * f, 640); r_ = np.random.default_rng(9)
     for i in range(9): y = 760 + 118 * i + 40 * r_.random(); L = 230 + 260 * r_.random(); s = r_.uniform(520, 760); x = (r_.uniform(0, 1700) + t * s) % 1900 - 400; X_ = np.linspace(x, x + L, 40); p.line(np.stack([X_, y + 13 * np.sin(X_ / 90 + i)], 1), 4, WHITE, alpha=.75 * np.sin(np.pi * cl(t, .2, T1 + .6)))
     for i in range(150): y = r_.uniform(700, 1880); s = r_.uniform(420, 900); x = (r_.uniform(0, W) + t * s) % (W + 80) - 40; p.disc((x, y + 9 * np.sin(x / 60 + i)), r_.uniform(1.4, 3.6), DOTC) if .2 < t < T1 + .4 else None
 STEPS = S.steps([(0, rolled), (4, why), (6, touch), (7, blow), (8, face), (9, backs), (10, elbow), (12, water), (13, smooth)]); BACK, HOME = S.end + .2, 1.6; TOTAL = round(BACK + HOME + 2.1, 2)

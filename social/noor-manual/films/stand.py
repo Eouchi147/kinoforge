@@ -1,6 +1,7 @@
 """how-stand: how to stand in prayer. The pages open like two doors from the middle. Second ink: night blue.
 The surprise: the film begins on a page printed in reverse, light lines on night blue, and turns to morning paper; a tall measure sheet folds out beside the raised hands."""
 from kit import *
+from places import place
 inks(second='#4A5A8C', paper='#F6EEDD', mat='#E9B04A'); MOVE = gate; TURN = .85; S = Script('how-stand', 12, hold={3: .5, 6: .3, 9: .5, 11: 1.2}); BODY = Body; NIGHT = hexa('#1F2747'); PALE = hexa('#E9E2CC'); LAMP = hexa('#F2B84B'); LEATHER = hexa('#C08A55')
 Z = FLOOR
 def floor(p, y=1560, col=INK, w=6): return p.line([(40, y), (1040, y)], w, col)
@@ -44,10 +45,8 @@ def room(p, t, dark, burn=0., run=0., flip=0., sky=0., line=INK):
     sx, sy = 800, 1128; poly(p, [(sx - 150, sy), (sx + 150, sy), (sx + 150, sy + 22), (sx - 150, sy + 22)], hexa('#7C5A2E') if dark else hexa('#C08A55'), 0); p.line([(sx - 150, sy), (sx + 150, sy), (sx + 150, sy + 22), (sx - 150, sy + 22), (sx - 150, sy)], 6, L); [p.line([(sx + k * 104, sy + 24), (sx + k * 104, sy + 84), (sx + k * 60, sy + 24)], 6, L) for k in (-1, 1)]
     lift = 60 * np.sin(np.pi * flip); hourglass(p, sx, sy - 174 * 1.02 - lift, 1.02, run, 180 * flip, L, PALE if dark else WHITE); return lamp(p, 170, 1470, 1.12, 1 - .85 * burn, (1 - .3 * burn) * dark, t, L)
 def empty(p, t, P):
-    """two sandals and a lamp, all through a night: the sand runs out three times, the moon crosses the window, the oil sinks"""
-    night(p); end = S.L[4].t0 - S.L[0].t0; burn = cl(t, 0, end - .6); S.words(p, t, 230, size=124 if t < S.u(1) - .1 else 112, ink=PALE, col=hexa('#A9B4D8'), src=None if t < S.u(1) - .1 else 'feet swelled')
-    yy, xx = np.mgrid[0:HT, 0:W].astype(f32); g = np.exp(-(((xx - 330) / 400) ** 2 + ((yy - 1370) / 330) ** 2)) * (.36 - .16 * burn) * (1 + .03 * np.sin(t * 9)); g = g[..., None] * np.clip((yy - 640) / 120, 0, 1)[..., None]; p.C = p.C * (1 - g) + hexa('#D8963A') * g
-    n = 3; per = (end - .6) / n; i = min(int(t / per), n - 1); f = t - i * per; flip = soft(f, per - .5, per) if i < n - 1 else 0; room(p, t, 1, burn, cl(f, .05, per - .6), flip, burn, PALE)
+    """a village of clay houses through a long night: the stars go slowly over it, some windows are awake"""
+    night(p); S.words(p, t, 230, size=124 if t < S.u(1) - .1 else 112, ink=PALE, col=hexa('#A9B4D8'), src=None if t < S.u(1) - .1 else 'feet swelled', bottom=690); place(p, t * 3, 'village', (66, 716, 1014, 1836), 'night')
 def sandals_flat(p, cx, cy, line):
     """the same pair lying on the mat, seen at a slant"""
     P2 = Panel(); P2.C[:] = hexa('#7C5A2E'); sandals(P2, 540, 960, 520, INK); K = cv2.getPerspectiveTransform(np.float32([[240, 660], [840, 660], [840, 1260], [240, 1260]]), np.float32([[cx - 132, cy - 80], [cx + 132, cy - 80], [cx + 160, cy + 82], [cx - 160, cy + 82]])); im = cv2.warpPerspective(P2.C.astype(f32), K, (W, HT), flags=cv2.INTER_AREA); m = np.zeros((HT, W), f32); hit = (np.abs(P2.C - hexa('#7C5A2E')).sum(-1) > .5).astype(f32); m = cv2.warpPerspective(cv2.GaussianBlur(hit, (0, 0), 1.2), K, (W, HT))[..., None]; m = np.clip(m * 1.6, 0, 1); p.C = p.C * (1 - m) + im * m
@@ -78,7 +77,7 @@ def hands_two(p, t, P):
 def eyes(p, t, P):
     S.words(p, t, 250, n=4, src='raise your eyes'); A = folded(P); A['nod'] = 14.; A['neck'] = 10.; put(P, A); v = View(90, 5, 480, (0, -.36, Z), (540, 1620)); carpet(p, v, Z, (-1.36, .30), .36); p.press(k=v.k); person(P, p, v); e = v(np.array([P.joint('head') + P.R[P.i['head']] @ np.array([0, -.10, .055])]))[0][:2]; f = v(np.array([[0, -1.02, Z]]))[0][:2]
     ln = p.line([e, f], 8, SAGE, soft(t, .2, 1.0), dash=(22, 14)); t > .9 and p.disc(f, 15, SAGE)
-    a = S.u(8); d = S.L[9].t0 - S.L[8].t0; o1, o2 = d * .36, d * .62; L = (250, 790); [p.line([(L[0], 700), (L[0], 752)], 7), poly(p, [(L[0] - 74, 812), (L[0] - 30, 752), (L[0] + 30, 752), (L[0] + 74, 812)], GOLD, 6)]; W0 = (890, 960, 1010, 1190); poly(p, [(900, 940), (1010, 900), (1010, 1190), (900, 1170)], hexa('#BFD0DA'), 7); p.line([(955, 922), (955, 1180)], 5); p.line([(900, 1056), (1010, 1046)], 5)
+    a = S.u(8); d = S.L[9].t0 - S.L[8].t0; o1, o2 = d * .36, d * .62; L = (250, 790); [p.line([(L[0], 700), (L[0], 752)], 7), poly(p, [(L[0] - 74, 812), (L[0] - 30, 752), (L[0] + 30, 752), (L[0] + 74, 812)], GOLD, 6)]; W0 = (890, 960, 1010, 1190); poly(p, [(900, 940), (1010, 900), (1010, 1190), (900, 1170)], hexa('#BFD0DA'), 7); p.line(np.vstack([[(904, 1120)], bez((904, 1120), (940, 1062), (1006, 1090), n=12)]), 5)
     if t > o1: p.line([e, (L[0] + 26, 822)], 9, RED, soft(t, o1, o1 + .4), dash=(22, 14)); p.cross((L[0] + 118, 860), 40, cl(t, o1 + .4, o1 + .7))
     if t > o2: p.line(bez((e[0] + 8, e[1] - 60), (e[0] + 90, e[1] - 260), (896, 1010)), 9, RED, soft(t, o2, o2 + .5), dash=(22, 14)); p.cross((872, 800), 40, cl(t, o2 + .5, o2 + .8))
 def book(p, t, P):
@@ -93,5 +92,7 @@ def book(p, t, P):
         if s < 0: poly(p, bez((c - 300, 1050 + D), (c - 180, 1030 + D), (c - 80, 1066 + D)).tolist() + bez((c - 80, 1290 + D), (c - 180, 1250 + D), (c - 300, 1262 + D)).tolist(), None, 5)
     p.line([(c, 1040 + D), (c, 1330 + D)], 6)
     if t > verse_on - .3: verse(p, S.L[10], t - verse_on, 610 if False else 584, 100, lead=1.4)
-def morning(p, t, P): S.words(p, t, 232, size=108); room(p, t, 0, .85, 1., 0., soft(t, 0, 2.4))
+def morning(p, t, P):
+    """the same village; the night turns into morning"""
+    S.words(p, t, 232, size=108, bottom=690); b = (66, 716, 1014, 1836); k = soft(t, .2, 2.6); k < 1 and place(p, t, 'village', b, 'night'); place(p, t, 'village', b, 'dawn', a=k)
 STEPS = S.steps([(0, empty), (4, turn), (5, lift), (6, say_it), (7, hands_two), (8, eyes), (9, book), (11, morning)]); BACK, HOME = S.end + .2, 1.6; TOTAL = round(BACK + HOME + 2.1, 2)

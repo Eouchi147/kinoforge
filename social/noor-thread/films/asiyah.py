@@ -36,12 +36,13 @@ for i in range(3): x = 300 + 210 * i; y = 3760 - 130 * i; box(x - 38, y - 250, 7
 w.trail([(1420, 3420), (1660, 3500), (1840, 3720), (1960, 3960), (2130, 4060)], WHITE, T(12), T(13), 15); sx, sy = 2160, 3560
 s0_ = w.now(); sat([(sx + 120 * np.cos(v), sy + 120 * np.sin(v)) for v in np.linspace(0, 6.283, 50)], '#ffd23f', T(13) - .2, T(13, .3), 0, '#ff9a2a', 7, 80)
 for q in range(3): w.add([[sx + R0 * np.cos(v), sy + R0 * np.sin(v), sx + (R0 + 44) * np.cos(v), sy + (R0 + 44) * np.sin(v), 9, *(hexa(('#ffd23f', '#ff9a2a', '#fff0a8')[(i + q) % 3])), 1.6] for i, v in enumerate(np.linspace(0, 6.283, 25 + 8 * q)[:-1]) for R0 in [150 + 66 * q + 8 * (i % 2)]], T(13, .2 + .2 * q), T(13, .4 + .2 * q))
-w.unpick(s0_, w.now(), T(14) - .25, T(14, .75)); w.lamp(sx, sy + 200, 620, lambda t: .55 * go((t - T(13, .2)) / 1.2) * (1 - go((t - T(14) + .2) / .8)) * (1 + .06 * np.sin(t * 6)), '#ffcf5a')
+w.unpick(s0_, w.now(), T(14) - .95, T(14) - .1); w.lamp(sx, sy + 200, 620, lambda t: .55 * go((t - T(13, .2)) / 1.2) * (1 - go((t - T(14) + .9) / .7)) * (1 + .06 * np.sin(t * 6)), '#ffcf5a')
 # ---- 4 what she asked for, in the order she asked for it
 w.trail([(2130, 4060), (2300, 4180), (2500, 4400), (2520, 4800), (2380, 5200), (2100, 5480), (1700, 5500), (1660, 5492)], WHITE, T(14), T(16) - .1, 14); w.words(T, 15, (1400, 4400), 108, WHITE, t0=T(15) - .1, t1=T.L[15][1] + .2, col2=WHITE, wide=1500, k=1.05); w.words(T, 16, (1400, 4900), 108, WHITE, t0=T(16) - .1, t1=T.L[16][1] + .3, col2=WHITE, wide=1500, k=1.05)
-hx, hy = 1400, 5492; t = T(16) - .1; box(hx - 200, hy - 270, 400, 270, WHITE, t, t + 1.3, 0, '#efeaf6', 7, 84); w.row([(hx - 226, hy - 280), (hx + 226, hy - 280)], WHITE, t + 1.2, t + 1.5, 30, -10, 26); w.row([(hx - 250, hy + 10), (hx + 260, hy + 10)], WHITE2, t + 1.2, t + 1.6, 30, -10, 18); box(hx - 130, hy - 176, 104, 176, '#7d6a9c', t + 1.4, t + 1.9, 1.571, '#665386', 6.2, 70); box(hx - 150, hy, 144, 22, '#efeaf6', t + 1.8, t + 2.0, 0, WHITE2, 6, 60); box(hx + 44, hy - 190, 96, 96, '#4a3468', t + 1.5, t + 1.9, 0, '#3a2754', 6, 60); L0 = T(20) - .1; box(hx + 44, hy - 190, 96, 96, '#ffdf7e', L0, L0 + .6, 0, '#ffc24a', 6, 60, edge=False)
-[w.row(P, WHITE, a, a + .1, 20, -6, 8) for a in (t + 1.95, L0 + .65) for P in ([(hx + 92, hy - 190), (hx + 92, hy - 94)],)]
-w.lamp(hx + 92, hy - 130, 420, lambda t: 1.0 * go((t - L0 - .2) / .7) * (1 + .03 * np.sin(t * 5)), '#ffcf7a'); w.lamp(1400, 2800, 760, lambda t: .5 * go((t - T(7)) / 1), '#fff2e0'); w.dim = lambda t: 1 - .12 * go((t - B[4]) / 1.5) * (1 - .5 * go((t - B[6]) / 1.5))
+r_ = np.random.default_rng(3); L0 = T(20) - .1; ST = []  # no house of Paradise can be drawn: many stars, all alike
+while len(ST) < 96: c = r_.uniform((640, 5120), (2160, 5650)); ST.append(c) if all(np.hypot(*(c - e)) > 62 for e in ST) and np.hypot(c[0] - 1700, c[1] - 5490) > 60 else None
+for a, b, u0_, u1_ in ((0, 52, T(16) - .1, T(17) + 1.2), (52, 96, L0, T.L[20][1])): [w.knots([tuple(c)], ('#ffffff', '#ffe9a8', '#efeaf6')[i % 3], u0_ + (u1_ - u0_) * i / (b - a), u0_ + (u1_ - u0_) * i / (b - a) + .05, 17 + 3 * (i % 3)) for i, c in enumerate(ST[a:b])]
+w.lamp(1400, 2800, 760, lambda t: .5 * go((t - T(7)) / 1), '#fff2e0'); w.dim = lambda t: 1 - .12 * go((t - B[4]) / 1.5) * (1 - .5 * go((t - B[6]) / 1.5))
 # ---- 5 the gold comes undone and falls
 r = np.random.default_rng(7); u0, u1 = T(21) + .1, T(22, .75); HEAP = []
 for n, (a, b, x) in enumerate(sorted(COL, key=lambda c: abs(c[2] - 1400), reverse=True)):

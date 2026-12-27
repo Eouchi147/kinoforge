@@ -2,6 +2,7 @@
 the next page is laid over the last like a clean sheet, softly, from above. Second ink: a quiet grey green. What lies under the cover is never shown.
 The surprise: the broom of the first page stands at the end at the foot of a mountain."""
 from more import *
+from places import place
 inks(second='#4E6E6A', paper='#F4F0E6', mat='#8FA39C', matline='#3C524E'); TURN = 1.3; S = Script('how-funeral', 15, hold={0: .5, 2: 1.2, 3: 1.4, 5: 1.0, 6: 1.3, 7: 1.3, 9: .5, 11: 1.2, 12: 1.6, 13: .6, 14: 2.0}); BODY = Body; Z = FLOOR; FILL[PANTS], DOT[PANTS] = hexa('#6A7471'), hexa('#363F3D')
 YOU, YOUD = hexa('#EFC566'), hexa('#A9792A'); QUIET = [WHITE, hexa('#DDE0D8'), hexa('#C9D2CC'), hexa('#E6DDCB'), hexa('#D3CFC4')]; FULL = hexa('#A9BDB4'); SANDF, SANDFD = hexa('#E3D3AE'), hexa('#AE9562'); COVERC, COVERD = hexa('#5F8078'), hexa('#2E4540'); GROUND = hexa('#D9DED4')
 FILL[LINE2], DOT[LINE2] = hexa('#E6DBB8'), hexa('#B9A878')
@@ -21,17 +22,8 @@ def broom(p, x, y, L, lean, s=1.):
     """a broom of palm leaves; x, y = where its brush stands; it leans over by lean degrees"""
     T = lambda q: turned(np.asarray(q, float) * [s, L], lean, (x, y)); rg = np.random.default_rng(6); p.line(T([(0, -.40), (0, -1.)]), 30 * s, INK); p.line(T([(0, -.40), (0, -1.)]), 19 * s, WOOD); b = np.vstack([[(-26, -.44), (26, -.44)], bez((26, -.44), (70, -.24), (104, 0), n=12), bez((104, 0), (0, .035), (-104, 0), n=16), bez((-104, 0), (-70, -.24), (-26, -.44), n=12)]); shaded(p, T(b), hexa('#C9B26A'), hexa('#7E6A2C'), light=(-1, -.2), depth=190 * s, line=max(6 * s, 2.4)); [p.line(T([(u * .22, -.40), (u, -.005 - .02 * abs(np.sin(u)))]), max(3.4 * s, 1.4), hexa('#7E6A2C')) for u in range(-88, 89, 16)]; [p.line(T([(-33 - o * 14, -.40 + o * .05), (33 + o * 14, -.40 + o * .05)]), 9 * s, hexa('#8A4A2B')) for o in (0, 1)]; return p
 def swept(p, t, P):
-    """a broom against a wall, a floor half swept. The lines stop in the middle, and dust comes down on them"""
-    a1, a2 = S.u(1), S.u(2); fr = rrect(48, 700, 984, 1840, 26); yf = 1290; dust = soft(t, 1.5, a2 + 2.5)
-    def draw(p):
-        poly(p, [(0, 690), (W, 690), (W, yf), (0, yf)], hexa('#E9DFC8'), 0); rg = np.random.default_rng(4); [p.line([(x, y), (x + 70, y + rg.uniform(-3, 3))], 3, hexa('#C9B68E')) for x, y in rg.uniform((70, 730), (900, 1260), (15, 2))]; poly(p, [(0, yf), (W, yf), (W, HT), (0, HT)], SANDF, 0); g = soft(t, a2, a2 + 2.2); g > 0 and (poly(p, [(420, 690), (620, 690), (620 + 60, yf), (480, yf)], hexa('#FFF6DA'), 0, .6 * g), poly(p, [(480, yf), (680, yf), (940, HT), (560, HT)], hexa('#FFF3CC'), 0, .55 * g)); p.line([(0, yf), (W, yf)], 6)
-        for i in range(9):  # the strokes of the broom: seven whole, then one that stops
-            y = yf + 74 + i * 58; x1 = (650, 690, 640, 700, 660, 690, 650, 470, 250)[i]
-            for j in range(5): c = np.stack([np.linspace(70, x1 - j * 9, 40), y + j * 9 + 15 * np.sin(np.linspace(0, np.pi, 40))], 1); p.line(c, 3.6, SANDFD, alpha=1 - .80 * dust)
-        [p.disc((x, y), r, SANDFD, alpha=.75) for x, y, r in np.random.default_rng(9).uniform((720, yf + 30, 2), (980, 1830, 5), (60, 3))]; [p.disc((x, y), r, SANDFD, alpha=.7 * cl(dust * 1.3, k, k + .1)) for x, y, r, k in np.random.default_rng(10).uniform((60, yf + 30, 2, 0), (720, 1830, 4.6, 1), (150, 4))]
-        [p.disc((x + 14 * np.sin(t * .8 + i), (y + t * v) % 1130 + 700), r, hexa('#B59C68'), alpha=.65 * soft(t, .8, 2.) * (1 - soft(t, a2 + 1.8, a2 + 3.))) for i, (x, y, r, v) in enumerate(np.random.default_rng(11).uniform((60, 0, 2, 26), (980, 1130, 4.4, 60), (46, 4)))]
-        round_under(p, 800, 1404, 130, 18, .32, 12); broom(p, 780, 1400, 640, 13)
-    clip(p, fr, draw); p.line(np.vstack([fr, fr[:1]]), 7); S.words(p, t, 236, size=112 if t < a1 - .1 else 104, src=None if t < a1 - .1 else 'swept', bottom=660)
+    """the first mosque in the day, then quiet land with palms at the end of the day"""
+    a1, a2 = S.u(1), S.u(2); S.words(p, t, 236, size=112 if t < a1 - .1 else 104, src=None if t < a1 - .1 else 'swept', bottom=690); b = (48, 716, 984, 1840); k = soft(t, a2 - .2, a2 + 1.0); k < 1 and place(p, t, 'mosque', b, 'day'); place(p, t, 'palms', b, 'dusk', a=k)
 def bier(p, v, x, y, L=1.02, a=1.):
     """a plain bier, low, all covered with one cloth"""
     q = p if a >= 1 else None; C = p.C.copy() if a < 1 else None

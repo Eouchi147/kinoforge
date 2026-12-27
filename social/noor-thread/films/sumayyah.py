@@ -31,20 +31,15 @@ for a in np.arange(KT[0], KT[-1], .25): y0, y1 = tip(a) - 14, tip(a + .25); (w.r
 def point(t): y = tip(t); q = 14 * np.sin(t * 7) * go((tip(t + .1) - tip(t - .1)) / 30); w.strand(curve([(X0, y - 10), (X0 + 26 + q, y + 34), (X0 + 4, y + 60)]), 14, HOT, 2); w.needle((X0 + q * .3, y + 236), 1.571, 190, 13, 3)
 w.move(point, KT[0], T(22) - .1, False)
 # ---- 2 a dark city of shut doors
-OPEN = [(0, 1), (3, 0), (1, 2), (4, 1), (2, 0), (5, 2), (3, 2)]; c0 = T(4) - .3
+c0 = T(4) - .3
 for f in (0, 1): box(450 + 1000 * f, 2380, 800, 770, NIGHT, c0, c0 + 1.2, 0, NIGHT2, 7, 80); [w.row([(450 + 1000 * f + 266 * j, 2376), (450 + 1000 * f + 266 * j + 60, 2344), (450 + 1000 * f + 266 * (j + 1) - 4, 2344)], NIGHT2, c0 + 1, c0 + 1.3, 30, -10, 24) for j in range(3)]
 for f in (0, 1):  # two strong families: a stone wall on two roofs
     a = T(6, .15) + .6 * f; x_ = 430 + 1000 * f; w.fill(rect(840, 62), (x_, 2318), '#b3a58f', a, a + .9, 0, 6.6, 60, blend='#8c7f6c'); [w.fill(rect(76, 60), (x_ + 6 + 125.3 * k, 2262), '#b3a58f', a + .7 + .08 * k, a + .9 + .08 * k, 0, 6.6, 40, blend='#9a8c78') for k in range(7)]
-lf = piece(archway(150, 196), WOOD, lambda p: (p.fill(archway(150, 196), (0, 0), WOOD, 0, 1, 1.571, 6.4, 70, blend=WOOD2), p.row([(8, 120), (146, 120)], '#2e1d12', 0, 1, 24, -9, 13), p.knots([(126, 96)], '#b9b3a6', 0, 1, 18)), 'silk', .6); to = [T(4, .45) + (T.L[4][1] + .2 - T(4, .45)) * i / 7 for i in range(7)]
 for i in range(6):
     for j in range(3):
-        x, y = 584 + 266 * i - 0 + (202 if i > 2 else 0), 2510 + 240 * j; t = c0 + .5 + .04 * (i + j * 2); w.fill(archway(150, 196), (x - 79, y - 102), '#7a5434' if (i, j) in OPEN else WOOD, t, t + .5, 0 if (i, j) in OPEN else 1.571, 6.4, 80, blend='#54371f' if (i, j) in OPEN else WOOD2); w.row([(x - 84, y + 98), *[(x - 84 * np.cos(v), y - 26 - 84 * np.sin(v)) for v in np.linspace(0, np.pi, 14)], (x + 84, y + 98)], '#8a6f58', t + .4, t + .7, 18, -6, 8)
-        if (i, j) not in OPEN: w.row([(x - 70, y + 20), (x + 70, y + 20)], '#2e1d12', t + .5, t + .6, 24, -9, 13); w.knots([(x + 48, y - 4)], '#b9b3a6', t + .5, t + .6, 18)
-        else:
-            q = OPEN.index((i, j)); t1 = to[q]
-            w.row([(x - 40, y + 34), (x + 62, y + 34)], '#b98a5e', t + .5, t + .6, 20, -8, 10); sat([(x - 14, y + 12), (x + 42, y + 8), (x + 28, y + 28), (x - 4, y + 28)], '#c98552', t + .5, t + .6, 0, None, 5, 40); sat([(x + 38, y - 24), (x + 46, y - 2), (x + 38, y + 8), (x + 30, y - 2)], '#ffd987', t + .55, t + .65, 1.571, None, 4.6, 30)  # inside: a shelf with a small clay lamp
-            def leaf_(t_, x=x, y=y, t1=t1): u = go((t_ - t1) / .6); k = 1 - .80 * u; w.put(lf, 0, 0, H3=np.array([[k, 0, x - 75], [-.20 * u * k, 1, y - 98], [0, 0, 1.]]) @ np.array([[1, 0, -4], [0, 1, -4], [0, 0, 1.]]), lift=1.2 + 6 * u, light=1 - .25 * u)
-            w.move(leaf_, t + .45, 1e9, False)
+        x, y = 584 + 266 * i - 0 + (202 if i > 2 else 0), 2510 + 240 * j; t = c0 + .5 + .04 * (i + j * 2); w.fill(archway(150, 196), (x - 79, y - 102), WOOD, t, t + .5, 1.571, 6.4, 80, blend=WOOD2); w.row([(x - 84, y + 98), *[(x - 84 * np.cos(v), y - 26 - 84 * np.sin(v)) for v in np.linspace(0, np.pi, 14)], (x + 84, y + 98)], '#8a6f58', t + .4, t + .7, 18, -6, 8)
+        w.row([(x - 70, y + 20), (x + 70, y + 20)], '#2e1d12', t + .5, t + .6, 24, -9, 13); w.knots([(x + 48, y - 4)], '#b9b3a6', t + .5, t + .6, 18)
+        if i % 3 < 2: k = [0, 7, 4, 10, 2, 8, 5, 11, 1, 9, 3, 6][(i - i // 3) * 3 + j]; t1 = T(4, .3) + (T.L[6][1] - T(4, .3)) * k / 12; box(x + 111, y - 62, 44, 62, '#ffcf73', t1, t1 + .3, 1.571, '#e9a24a', 5, 40)  # a window lights up
 # ---- 3 a heavy rope; and far off green leaves round the words
 P = [(760 + 480 * np.cos(v), 3650 + 210 * np.sin(v) + 10 * np.sin(5 * v)) for v in np.linspace(-.3, 6.35, 40)]; w.row(P, IRON3, T(9, .3), T(10) - .2, 30, -12, 22); w.row([(x - 5, y - 5) for x, y in P], IRON2, T(9, .4), T(10) - .1, 18, 9, 6)
 gx, gy = 1890, 3500; t = T(10, .55); [w.vine([(gx - f * 300, gy + 330), (gx - f * 480, gy + 210), (gx - f * 470, gy - 30), (gx - f * 330, gy - 190), (gx - f * 20, gy - 250)], t, t + 1.8, L=66, step=36, w=13, seed=3 + f, bud='#f6efe0') for f in (-1, 1)]

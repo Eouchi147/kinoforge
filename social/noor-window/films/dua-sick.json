@@ -122,12 +122,12 @@
  "dew": 0.45,
  "breath": 0.2,
  "place": {
-  "hdr": "/tmp/hd8/hospital_room_2_8k.hdr",
-  "fov": 42,
-  "yaw": 331.0,
-  "pitch": -14.0,
+  "hdr": "/tmp/hd8/sunset_jhbcentral_8k.hdr",
+  "fov": 46,
+  "yaw": 150.0,
+  "pitch": 2.0,
   "exposure": 0.13,
-  "bokeh": 14
+  "bokeh": 15
  },
  "room": [
   0.05,
@@ -140,6 +140,5 @@
  "dusk": 0.62,
  "drips": 9,
  "loose": 5,
- "dry": 1293,
- "shade": 0.4
+ "dry": 1293
 }

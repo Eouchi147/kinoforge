@@ -1,6 +1,7 @@
 """how-late: joining a prayer that has started. The page is one long carpet, from the door to the row; it moves on in two calm steps, like somebody walking. Second ink: carpet green.
 The surprise: the first page is stopped by a red hand; and the noise of running feet, printed as a shaking line, lies down and becomes a path. The late one wears a gold shirt all through the film."""
 from more import *
+from places import place
 inks(second='#23695A', paper='#F5EFDF', mat='#2F7A68', matline='#174A3E'); TURN = 1.15; S = Script('how-late', 14, hold={0: .5, 2: .6, 3: .9, 5: .5, 6: 1.6, 8: 1.0, 9: 2.2, 10: .8, 13: 1.6}); BODY = Body; Z = FLOOR; FILL[PANTS], DOT[PANTS] = hexa('#6F7A72'), hexa('#38443D'); YOU, YOUD = hexa('#F2B53C'), hexa('#B5731A'); WHITES = [WHITE, hexa('#E8DCC0'), hexa('#D5DFD6'), WHITE, hexa('#F1E4C6')]; CARPET, CLINE = hexa('#2F7A68'), hexa('#E9B04A')
 def MOVE(a, b, x, n):
     """up the carpet: the next field comes down from above, in two steps"""
@@ -19,21 +20,13 @@ def rush(p, t, P):
     def ground(q): poly(q, [(47, gy - 96), (W - 47, gy - 96), (W - 47, gy + 80), (47, gy + 80)], CARPET, 0); [q.line([(47, y), (W - 47, y)], 5, CLINE) for y in (gy - 82, gy + 66)]; q.line([(47, gy - 96), (W - 47, gy - 96)], 5); poly(q, [(930, 850), (W - 47, 850), (W - 47, gy - 96), (930, gy - 96)], hexa('#CFE0DE'), 0); q.line([(930, gy - 96), (930, 850), (W - 47, 850)], 16, INK); q.line([(930, gy - 96), (930, 850), (W - 47, 850)], 7, hexa('#D8AE72')); [put_down(q, pman(P, 'bow', (84, 7), 440, WHITES[i]), 205 + i * 34 - 34, gy - 38 * i + 10) for i in (2, 1, 0)]
     clip(p, [(47, 0), (W - 47, 0), (W - 47, HT), (47, HT)], lambda q: once(q, 'rush', ground)); S.words(p, t, 226, size=136)
     for i in range(7): y = 960 + i * 92; L = (150, 230, 120, 260, 190, 240, 130)[i]; x = X + 170 + 26 * np.sin(i * 2 + t * 14) + (0, 30, 60, 10, 50, 80, 120)[i]; p.line([(x, y), (min(x + L * min(u * 2.4, 1), W - 60), y)], 8, SAGE, alpha=1 - f)
-    for i, (dx, dy, r, w) in enumerate(((0, 0, -30, 420), (120, 150, 60, 300))): q = np.clip((u - .12 - i * .25) / .9, 0, 1); x = 880 + dx * .6 - 60 * q; y = gy + 20 - 4 * q * (1 - q) * (420 - i * 160) - (20 if i else 0) * (1 - q); shoe(p, x, y, .84, r + w * q * (1 - 2 * i) if q < 1 else (0, 172)[i], hexa('#8A4A2B')) if u > .12 + i * .25 else None
     put(P, run(P, .10 + u * 1.75)); vr = View(84, 7, 440, (0, 0, Z), (X, gy + 14 - 34 * np.sin(np.pi * 0))); hem(P, .0); c = p.C.copy()
     with coloured(SHIRT, YOU, YOUD): person(P, p, vr, outer=5.2, inner=3.3)
     if t > s:  # the stop: a red sign with an open hand
         g = grow(cl(t, s, s + .32)); c_ = (258, 1000); p.disc(c_, 214 * g, INK); p.disc(c_, 205 * g, RED); p.disc(c_, 178 * g, PAPER); p.disc(c_, 170 * g, RED); poly(p, hand_shape(P) * 262 * g + c_, PAPER, 0)
 def calm(p, t, P):
-    """the door from above, sandals thrown everywhere, their noise shakes across the carpet; then everything lies still"""
-    page(p); a = S.u(2); k = soft(t, a + .1, a + 1.6); v = View(180, 58, 350, (0, .9, Z), (520, 1330)); q = lambda e: on(v, e); y0 = 1.62
-    def floor_(p): poly(p, q([(-1.30, y0), (1.30, y0), (1.30, -1.5), (-1.30, -1.5)]), CARPET, 6); [poly(p, q([(-1.30, y), (1.30, y), (1.30, y - .06), (-1.30, y - .06)]), CLINE, 0) for y in (1.25, .35, -.55)]; poly(p, q([(-1.42, y0 + .12), (1.42, y0 + .12), (1.42, y0), (-1.42, y0)]), hexa('#D8AE72'), 6)
-    once(p, 'calm', lambda p: clip(p, [(47, 720), (W - 47, 720), (W - 47, HT), (47, HT)], floor_)); S.words(p, t, 236, size=112, src='heard the noise', rows=4, bottom=700); rg = np.random.default_rng(5); n = 5; cols = [hexa(c) for c in ('#C08A55', '#8A4A2B', '#5B6B72', '#B97A3E', '#7A5A3A')]
-    for i in range(n):
-        for j, sd in enumerate((1, -1)):
-            x1 = (1.06 - i * .53) + .070 * (1 if sd < 0 else -1) * 1.15; a0 = np.array([x1 + rg.uniform(-.24, .24), 2.14 + rg.uniform(-.12, .16)]); h0 = rg.uniform(-150, 150); drop_ = cl(t, .1 + i * .12 + j * .1, .5 + i * .12 + j * .1); at = a0 * (1 - k) + np.array([x1, 2.06]) * k; hop = (1 - drop_) * .35 * 0; y = at[1] + (1 - float(ease(drop_))) * .5; drop_ > .02 and sandal(p, v, at[0], y, h0 * (1 - k) + 180 * k, sd, .32, cols[i], a=min(drop_ * 3, 1))
-    amp = (1 - k) * (.75 + .25 * np.sin(t * 9)); L = cl(t, .4, 1.8); u = np.linspace(0, 1, 260); yy = y0 - .06 - u * 2.58; w = amp * .62 * np.sin(u * 96 + t * 26) * (np.sin(u * 13 - t * 5) * .5 + .62) * (1 - .55 * u); m = u <= L; k < 1 and p.line(q(np.stack([w[m], yy[m]], 1)), 11, PAPER, alpha=1 - k); k < 1 and p.line(q(np.stack([w[m], yy[m]], 1)), 6, RED, alpha=1 - k * .4)
-    if k > .5: tr = track([(0, y0 - .02), (0, -1.02)], .40, .10); m = cl(t, a + 1.2, a + 3.2) * (len(tr) + .5); prints(p, v, tr, CLINE, [soft(m, i, i + .9) for i in range(len(tr))], .26, line=0)
+    """the first mosque, and under it the noise of running: a red line that shakes, then lies smooth"""
+    page(p); a = S.u(2); k = soft(t, a + .1, a + 1.6); S.words(p, t, 236, size=112, src='heard the noise', rows=4, bottom=690); place(p, t, 'mosque', (66, 716, 1014, 1480), 'day'); u = np.linspace(0, 1, 300); L = cl(t, .2, 1.4); m = u <= L; x = 84 + u * 912; w = (1 - k) * 92 * np.sin(u * 104 + t * 26) * (np.sin(u * 13 - t * 5) * .5 + .55) * np.sin(np.pi * u) ** .4 + k * 26 * np.sin(u * 9 - t * 1.6) * np.sin(np.pi * u); q = np.stack([x, 1664 + w], 1)[m]; len(q) > 1 and (p.line(q, 18, PAPER), p.line(q, 11, RED * (1 - k) + SAGE * k))
 R1, R2, XS = 0., 1.30, (1.24, .62, 0., -.62, -1.24)
 def hall(p, v, k, away=(R1, R2), posture_='bow', imam='bow', P=None, last=4, seed=0):
     q = lambda e: on(v, e); poly(p, q([(-1.75, 3.2), (1.75, 3.2), (1.75, -2.3), (-1.75, -2.3)]), CARPET, 6); [poly(p, q([(-1.75, y + .34), (1.75, y + .34), (1.75, y + .28), (-1.75, y + .28)]), CLINE, 0) for y in (-1.42, R1, R2, R2 + 1.3)]
@@ -86,11 +79,12 @@ def big(p, P, x, y, R, a, gold):
         return p.disc((x, y), R * .19, SAGE, '1', PAPER, int(R * .32))
     [p.line([(x, y), (x + np.cos(a + i * 1.0472) * R * .955, y + np.sin(a + i * 1.0472) * R * .955)], R * .10) for i in range(6)]; return p.disc((x, y), R * .16, wheel_[1])
 def eager(p, t, P):
-    """only footprints: a walk, a stop, and then small shuffling steps up to the row; at the end the walk goes all the way"""
-    page(p); a1, a2 = S.u(12), S.u(13); v = View(196, 44, 300, (0, .75, Z), (520, 1290)); once(p, 'eager', lambda p: clip(p, [(47, 670), (W - 47, 670), (W - 47, HT), (47, HT)], lambda p: (poly(p, on(v, [(-1.5, 3.2), (1.5, 3.2), (1.5, -1.05), (-1.5, -1.05)]), CARPET, 6), [poly(p, on(v, [(-1.5, y), (1.5, y), (1.5, y - .06), (-1.5, y - .06)]), CLINE, 0) for y in (-.42, .78, 1.98)]))); S.words(p, t, 236, src='do not do it again', rows=3)
-    n = 5; first = track([(.10, 2.75), (0, 1.32)], .32, .085); stop = [(.095, 1.04, 0, -1), (-.095, 1.04, 0, 1)]; sh = [(side_ * .10, 1.04 - .205 * (i + 1) + (.10 if side_ > 0 else 0), 0, -side_) for i in range(6) for side_ in (1, -1)]; end = [(.095, -.22, 0, -1), (-.095, -.22, 0, 1)]; w = cl(t, .3, 1.7) * (len(first) + 1); s = cl(t, 2.3, 4.2) * len(sh); gone = soft(t, a2 + .1, a2 + .8); prints(p, v, first, PAPER, [soft(w, i, i + 1) for i in range(len(first))], .24); prints(p, v, stop, hexa('#F0A08A'), soft(t, 1.7, 2.0) * (1 - gone), .24); prints(p, v, sh, hexa('#F0A08A'), [soft(s, i, i + 1) * (1 - gone) for i in range(len(sh))], .185)
-    c = on(v, [(.62, 1.0)])[0]; g = soft(t, 1.9, 2.3) * (1 - gone); g > .02 and (put_down(p, sprite_bow(P), c[0] - 30, c[1] + 30, g, 1.), 0)
-    rest = track([(0, 1.24), (0, .02)], .32, .085, first[-1][3] * -1); m = cl(t, a2 + .8, a2 + 2.0) * (len(rest) + 1); prints(p, v, rest, PAPER, [soft(m, i, i + 1) for i in range(len(rest))], .24); e = max(soft(t, 4.1, 4.5) * (1 - gone), soft(t, a2 + 2.0, a2 + 2.4)); prints(p, v, end, GOLD, e, .24, line=3); e = on(v, [(-1.02, -.20)])[0]; tick(p, (e[0], e[1] - 10), 70, cl(t, a2 + 2.3, a2 + 2.7), GOLD)
+    """the first mosque; then a way on the carpet that stops too early, and the same way all along to the row"""
+    page(p); a2 = S.u(13); S.words(p, t, 236, src='do not do it again', rows=3, bottom=690); k = soft(t, a2 - .3, a2 + .4); b = (66, 716, 1014, 1836); k < 1 and place(p, t, 'mosque', b, 'dawn')
+    if k <= 0: return
+    keep = p.C.copy()
+    def carpet_(p): poly(p, [(47, 700), (W - 47, 700), (W - 47, HT), (47, HT)], CARPET, 0); [poly(p, [(66, y), (1014, y), (1014, y + 26), (66, y + 26)], CLINE, 0) for y in (1780, 1440, 1100, 812)]
+    clip(p, rrect(*b, 26), carpet_); f = rrect(*b, 26); p.line(np.vstack([f, f[:1]]), 7); x = 540; m = soft(t, a2 + .4, a2 + 1.9); p.line([(x, 1760), (x, 860)], 26, PAPER, m, dash=(58, 34), head=0); g = grow(cl(t, a2 + 1.9, a2 + 2.3)); g > .02 and (p.disc((x, 826), 84 * g, INK), p.disc((x, 826), 76 * g, GOLD), g > .8 and p.tick((x, 826), 46, 1.)); p.C = (keep * (1 - k) + p.C * k).astype(f32)
 def sprite_bow(P):
     """a small sign: a bent back, crossed out (nobody in particular)"""
     if not hasattr(P, 'sb'): P.sb = sprite(lambda q: (q.disc((540, 1120), 92, INK), q.disc((540, 1120), 85, WHITE), put_down(q, pman(P, 'bow', (90, 8), 92, hexa('#C9C4B4'), outer=2.6, inner=1.8), 552, 1176), q.line(ring((540, 1120), 88), 13, RED), q.line([(480, 1058), (600, 1182)], 13, RED)))

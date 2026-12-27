@@ -1,6 +1,7 @@
 """how-socks: wiping over the socks. The page is a woven care label sewn on with thread; it swings round to its other side at every step.
 Second ink: bottle green, with leather. The surprise: a window cut in the leather along a dotted line, that shows the clean foot inside."""
 from kit import *
+from places import place
 inks(second='#2C6A5B', paper='#F3EBDA'); TURN = .8; S = Script('how-socks', 14, hold={3: .4, 10: .4, 13: 1.2}); BODY = lambda: Body(1, 1); Z = FLOOR; LEATHER, LDOT, WOOL = hexa('#C08A55'), hexa('#7A4A22'), hexa('#D8D2C2'); QUIET.append((WET, WET))
 FILL[THING], DOT[THING] = LEATHER, LDOT; FILL[15], DOT[15] = WOOL, hexa('#7D8A86'); THICK = 15; CUFF = THING2; FILL[CUFF], DOT[CUFF] = SAGE, hexa('#173F35')
 yy, xx = np.mgrid[0:HT, 0:W].astype(f32); WEAVE = (1 + .020 * np.sin(xx * 2 * np.pi / 7) * np.sin(yy * 2 * np.pi / 7) + .010 * np.sin(yy * 2 * np.pi / 3.5))[..., None].astype(f32); M.SHEET[:] = M.SHEET * WEAVE
@@ -19,15 +20,13 @@ def lift(P, sd, dz=0., back=0.): A = standing(P); A['feet'] = {q: (np.array([sid
 def stop(p, xy, r, k=1.):
     a = np.radians(np.arange(8) * 45 + 22.5); q = np.stack([xy[0] + np.cos(a) * r, xy[1] + np.sin(a) * r], 1); poly(p, q, GOLD, 8, k); i = np.stack([xy[0] + np.cos(a) * r * .86, xy[1] + np.sin(a) * r * .86], 1); p.line(np.vstack([i, i[:1]]), 5, alpha=k); return p.text('STOP', (xy[0], xy[1] + r * .06), int(r * .53), INK, 900, anchor='mm', alpha=k)
 def leave(p, t, P):
-    label(p); m = socks(P); P.ground = None; a2, a3 = S.u(2), S.u(3); S.words(p, t, 230, size=124 if t < S.u(1) - .1 else 112, src=None if t < S.u(1) - .1 else 'leave them')
-    pull = (soft(t, .05, .6) * .5 + .5 * soft(t, S.u(1) + .3, a2 - .8) * (1 + .10 * np.sin(t * 13))) * (1 - soft(t, a2 + .02, a2 + .26)); dz = .050 * pull; A = lift(P, 'B', dz); A['feet'] = {q: (h[0], h[1], 9. * pull, 0.) for q, h in A['feet'].items()}; v = View(66, 10, 2050, (0, -.06, Z + .12), (540, 1270)); g = soft(t, a3 - .1, a3 + .9); keep = p.C.copy()
-    put(P, A); P.only(p, v, m); p.press(6.4, 4.2, k=v.k); y0 = v(np.array([[0, 0, Z - .01]]))[0][1]; p.line([(90, y0 + 64), (990, y0 + 64)], 6)
-    q = [v(np.array([[side(s) * .105, .062, Z + .05 + dz]]))[0][:2] for s in 'LR']
-    if pull > .1: [arc(p, bez(e + [44, 60], e + [96, -30], e + [70, -170 - 60 * pull]), RED, 13, min(pull * 1.6, 1), 46) for e in q]
-    if g > 0:  # the window in the leather: a foot, washed, inside the sock
-        P2 = Panel(); put(P, lift(P, 'B')); f = one(P, P.shins, 'L'); f.field, f.alt = (P.floor + .30 - P.shins.rest[:, 2]).astype(f32), WET; P.only(P2, v, f); P2.press(6, 3.8, k=v.k); c = v(np.array([[.105, -.085, Z + .052]]))[0][:2]; r = ring(c, 262 * g, 0, 360, 80, 124 * g); poly(p, r, WHITE, 0); m2 = np.zeros((HT, W), np.uint8); cv2.fillPoly(m2, [np.int32(r * 8)], 255, cv2.LINE_AA, 3); m2 = (m2 / 255.).astype(f32)[..., None]; p.C = (p.C * (1 - m2) + P2.C * m2).astype(f32); p.line(np.vstack([r, r[:1]]), 8, RED, dash=(20, 13)); g > .9 and drop(p, (250, 860), 62 * soft(t, a3 + .8, a3 + 1.2) + 1); g > .9 and p.tick((250, 1010), 52, cl(t, a3 + 1.2, a3 + 1.5))
-    k = cl(t, a2 - .22, a2 + .02); w = 1 - soft(t, a3 - .35, a3)
-    if k > 0 and w > 0: stop(p, (540, 1240 - 700 * (1 - k ** 2)), 215, w)
+    """two hands of nobody pull at the socks of today, a stop; then the land of a journey early in the morning"""
+    label(p); a1 = S.u(1); k = soft(t, a1 - .3, a1 + .4); S.words(p, t, 230, size=124 if t < a1 - .1 else 112, src=None if t < a1 - .1 else 'leave them', bottom=690)
+    if k < 1:
+        m = socks(P); P.ground = None; o = min(1.0, a1 - 1.0); pull = soft(t, .05, .6) * (1 - soft(t, o, o + .25)); dz = .050 * pull; A = lift(P, 'B', dz); A['feet'] = {q: (h[0], h[1], 9. * pull, 0.) for q, h in A['feet'].items()}; v = View(66, 10, 2050, (0, -.06, Z + .12), (540, 1270)); put(P, A); P.only(p, v, m); p.press(6.4, 4.2, k=v.k); y0 = v(np.array([[0, 0, Z - .01]]))[0][1]; p.line([(90, y0 + 64), (990, y0 + 64)], 6); q = [v(np.array([[side(s) * .105, .062, Z + .05 + dz]]))[0][:2] for s in 'LR']
+        if pull > .1: [arc(p, bez(e + [44, 60], e + [96, -30], e + [70, -170 - 60 * pull]), RED, 13, min(pull * 1.6, 1), 46) for e in q]
+        g = cl(t, o - .22, o + .02); g > 0 and stop(p, (540, 1240 - 700 * (1 - g ** 2)), 215, 1.); P.ground = FLOOR + .003
+    place(p, t, 'dunes', (66, 716, 1014, 1820), 'dawn', a=k)
     P.ground = FLOOR + .003
 def cut(p, keep, y, x0, x1):
     """a clean break line across a leg, as in a technical drawing: above y nothing is printed"""
@@ -112,7 +111,7 @@ def sole(p, t, P):
     else:
         for sd in 'LR': e = v(np.array([[side(sd) * .112, -.17, Z + .07], [side(sd) * .105, -.02, Z + .12]]))[:, :2]; arc(p, e, hexa('#2F7FA3'), 20, soft(t, a10 + 1.3, a10 + 2.1), 56)
         p.tick((900, 1560), 62, cl(t, a10 + 2.1, a10 + 2.5))
-    e = soft(t, .4, .8); poly(p, [(60, 1560), (250, 1560), (286, 1605), (250, 1650), (60, 1650)], SAGE, 5, e); p.disc((250, 1605), 9, PAPER); p.text('Ali', (92, 1608), 58, PAPER, 800, anchor='lm', alpha=e); P.ground = FLOOR + .003
+    P.ground = FLOOR + .003
 def sun(p, x, y, r=34): [p.line([(x + np.cos(a) * r * 1.3, y + np.sin(a) * r * 1.3), (x + np.cos(a) * r * 1.65, y + np.sin(a) * r * 1.65)], 6) for a in np.arange(8) * np.pi / 4]; p.disc((x, y), r + 5, INK); return p.disc((x, y), r, GOLD)
 def moon(p, x, y, r=36): t = np.linspace(-2.0, 2.0, 40); a = np.stack([x - np.cos(t) * r * 1. + r * .3, y + np.sin(t) * r], 1); b = np.stack([x - np.cos(t[::-1]) * r * .55 + r * .30, y + np.sin(t[::-1]) * r], 1); return poly(p, np.vstack([a, b]), hexa('#DCE3EE'), 5)
 def little_sock(p, x, y, s=1., off=0.):

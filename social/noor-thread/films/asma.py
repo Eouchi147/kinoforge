@@ -15,7 +15,8 @@ belt = piece(rect(BW, BH), COP, weave, 'twill', .4); jag = cv2.GaussianBlur(rn.s
 def half(up):
     C, A = belt[0].copy(), belt[1].copy(); y = np.mgrid[0:A.shape[0], 0:A.shape[1]][0].astype(f32); j = np.pad(104 + jag, (0, A.shape[1] - BW), 'edge')[None]; f = np.pad(fr, (0, A.shape[1] - BW))[None]; d = (j + f * .8 - y) if up else (y - j + f * .8); A *= np.clip(d, 0, 1); e = np.clip(((j - y) if up else (y - j)) / 14, 0, 1)[..., None]; C = C * (.70 + .30 * e) * (1 - (e < .01) * .0); return C[:112 + 26] if up else C[104 - 34:], A[:112 + 26] if up else A[104 - 34:]
 UP, LOW = half(1), half(0); hu, hl = UP[1].shape[0], LOW[1].shape[0]; by = 2380; t0, t1 = .35, 2.7  # the tear
-def front(t): u = np.clip((t - t0) / (t1 - t0), 0, 1); return -200 + 3300 * (u * u * (3 - 2 * u) * .8 + .2 * u)
+t2, t3 = T(6) - .5, T(6) + .9  # it begins to tear, holds, and is torn right through when she says so
+def front(t): f = lambda a, b: (lambda u: u * u * (3 - 2 * u) * .8 + .2 * u)(np.clip((t - a) / (b - a), 0, 1)); return -200 + 1750 * f(t0, t1) + 1550 * f(t2, t3)
 def way(t, up):  # where a half lies: tight in front of the tear, open and curling behind it
     x = np.arange(-60, 2762, 40.); g = np.clip((front(t) - x) / 1000, 0, 1.4) ** 1.5; s = -1 if up else 1; tail = np.clip((front(t) - 2300 - x) / 1500, 0, 1); y = by + (-104 + hu / 2 if up else 104 - hl / 2) + s * ((46 if up else 200) * g + (14 if up else 24) * np.sin(x / 230 + (0 if up else 1.4) + .5 * t) * np.minimum(g, 1)); return np.stack([x, y], 1)
 G1, G2 = (760, 3010), (1960, 3010); tie = T(7) - 1.0  # the necks of the bag and of the skin
@@ -28,7 +29,7 @@ def belts(t):
     if t < t0: return w.band(way(-9, True), UP, .8), w.band(way(-9, False), LOW, .8)
     for i, up in enumerate((True, False)):
         u = go((t - tie - i * (T(7, .55) - T(7))) / 1.3); P = lie(way(min(t, tie + 2), up)); Q = E1 if up else E2; a = P * (1 - u) + Q * u + np.array([[0, -260 * np.sin(np.pi * u)]]); k = 1 if u < .15 else .8 if u < .4 else .62 if u < .7 else .48; w.band(a, THIN[k][i], 1.2 + 2 * min(1, max(0, t - t0)) * (1 - u) + 7 * np.sin(np.pi * u))
-    if t < t1 + .1:
+    if t < t1 + .1 or t2 < t < t3 + .1:
         f = front(t); [w.strand(curve([(f - d, way(t, True)[0, 1] * 0 + by - 100 * max(0, (d) / 1000) ** 1.5 - 4), (f - d + 14, by + 3), (f - d - 5, by + 150 * max(0, d / 1000) ** 1.5 + 6)]), 3.4, c, 1) for d, c in zip(range(20, 330, 19), (COP, CREAM, COP2, INK) * 5)] if f < 2900 else None; w.needle((f + 70, by + 4), .03, 330, 20, 5)
 w.move(belts, -9, T(7, 1.) + .6); w.words(T, 0, (1330, 1765), 104, INK, t0=-1.6, t1=1.9, col2=RUST, wide=1240, k=.95)
 # ---- 2 a food bag and a waterskin, both open; the thread looks for something on an empty hook
@@ -51,7 +52,7 @@ def face(P, c1, c2, a, t_): f = Shape(2700, 1660).poly(P, False).m; ys, xs = np.
 for i, (P, a) in enumerate((([(1390, 306), (1010, 824), (960, 1180), (1180, 1500), (1330, 1100), (1420, 760)], -.9), ([(820, 706), (520, 1244), (480, 1560), (760, 1600), (800, 1180)], -.8), ([(1760, 506), (1610, 566), (1560, 980), (1700, 1360), (1830, 1000)], -1.0), ([(330, 1186), (90, 1620), (330, 1630), (380, 1400)], -.8), ([(2260, 966), (2130, 1004), (2060, 1330), (2230, 1620), (2330, 1300)], -.9))): face(P, BLUE, '#2f4a68', a, tm + .8 + i * .16)
 cx, cy = 1500, 1010; cave = Shape(230, 200).poly([(12, 194), (26, 90), (80, 22), (140, 14), (204, 80), (220, 194)]).m; w.fill(cv2.dilate(cave, np.ones((25, 25))), (cx - 119, cy - 104), '#6d8cab', tm + .9, tm + 1.3, .6, 6, 40, edge=False); w.fill(cave, (cx - 119, cy - 104), '#0d1119', tm + 1.1, tm + 1.7, 1.57, 6, 60)
 path = [(1310, 2700), (1270, 2520), (1500, 2330), (1560, 2170), (1180, 2050)] ; PATH = [(1310, 2700), (1440, 2590), (1840, 2560), (2140, 2330), (2170, 1980), (2030, 1720), (1700, 1560), (1330, 1420), (1330, 1250), (1520, 1180), (1500, 1098)]; w.trail(PATH, COP, T(7, .9), T(8, .75), 24, True, 40); q = curve(PATH); n = np.gradient(q, axis=0); n = np.stack([-n[:, 1], n[:, 0]], 1); n /= np.linalg.norm(n, axis=1)[:, None]; w.row(q[::12] + 0 * n[::12], CREAM, T(7, 1), T(8, .85), 15, 15, 6)
-for x, y in ((300, 420), (620, 260), (930, 480), (1830, 240), (2140, 420), (2420, 260), (2480, 700), (180, 800), (1100, 190)): w.add([[x - 16, y, x + 16, y, 5, *hexa(INK), 1], [x, y - 16, x, y + 16, 5, *hexa(INK), 1], [x - 9, y - 9, x + 9, y + 9, 4, *hexa(BLUE), 1], [x - 9, y + 9, x + 9, y - 9, 4, *hexa(BLUE), 1]], tm + rn.uniform(.8, 2.4), tm + 2.6)
+for x, y in ((300, 420), (620, 260), (930, 480), (1830, 240), (2140, 420), (2420, 260), (2480, 700), (180, 800), (1100, 190)): w.knots([(x, y), (x + 74, y + 52), (x - 88, y + 30)], INK, tm + rn.uniform(.8, 2.4), tm + 2.6, 17)
 # ---- 4 the money place in the wall
 W0 = 3960; hx, hy, ha, hh = 1010, 4280, 620, 420; t = T(8, .8); r = np.random.default_rng(2)
 for j in range(6):

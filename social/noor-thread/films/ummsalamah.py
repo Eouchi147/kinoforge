@@ -41,7 +41,7 @@ for i in range(46):
     w.row([(x, y), (x + 74, y), (x + 74, y + 34), (x, y + 34), (x, y)], '#6f543f', tw + 1 + i * .02, tw + 1.2 + i * .02, 16, 6, 5)
 ga = archway(520, 640); w.fill(cv2.dilate(np.pad(ga, 40), np.ones((61, 61))), (1240 - 44, 356 - 44), '#a98766', tw + .9, tw + 1.5, 0, 6.4, 50, blend='#7d5f47'); w.fill(ga, (1240, 356), BLACK, tw + 1.5, tw + 2.3, 1.57, 6.4, 62)
 w.row([(1504, 366), (1504, 990)], '#4b4038', tw + 2.2, tw + 2.4, 30, -8, 8); w.knots([(1240 + 60 + i * 64, 640 + j * 130) for j in range(3) for i in range(7) if i != 3], '#8b7a66', tw + 2.2, tw + 2.5, 22); shut = T(5, .15)
-for i in range(5): y = 560 + i * 92; w.row([(1256, y), (1752, y + 82)], RED, shut + i * .16, shut + .12 + i * .16, 40, -10, 20); w.row([(1752, y), (1256, y + 82)], RED, shut + .1 + i * .16, shut + .24 + i * .16, 40, -10, 20)
+[w.row([(1256, 580 + i * 92), (1500, 586 + i * 92), (1752, 580 + i * 92)], RED, shut + i * .2, shut + .3 + i * .2, 40, -10, 22) for i in range(5)]
 road = [(1500, 1010), (1510, 1300), (1488, 1560), (1512, 1820), (1500, 2100), (1500, 2440)]
 for s_ in (-1, 1): q = curve(road)[::14]; w.row(q + np.stack([s_ * (240 + 215 * np.clip((q[:, 1] - 1010) / 480, 0, 1)), 0 * q[:, 1]], 1), SAND, B[1] - .2, T(3, .9), 26, 12, 8)
 def camel_(x, y, k, t0, t1, flip):  # an animal to offer, with its garland
@@ -55,19 +55,19 @@ def ink(p): p.row([(40, 40), (780, 36), (782, 522), (38, 526), (40, 40)], RED, 0
 paper = piece(pg, '#e9dcc0', ink, 'silk', .5)
 def pact(t): u = go((t - pp) / .7); w.put(paper, 1500 + 60 * (1 - u), 1560 + 420 * (1 - u), 1 + .12 * (1 - u), -.05 + .2 * (1 - u), 1.6 + 12 * (1 - u)) if u > .02 else None
 w.move(pact, pp, pp + .7)
-# ---- 3 the green tent, its flap half open, a small lamp inside
-tt = B[2] - 1.1; body = Shape(900, 640).poly([(450, 14), (520, 120), (640, 300), (860, 560), (880, 624), (20, 624), (40, 560), (260, 300), (380, 120)], False).m; inn = Shape(330, 440).poly([(165, 10), (320, 432), (10, 432)], False).m; tent = piece(body, GREEN, lambda p: [p.row([(450, 30), (450 + a * .45, 330), (450 + a, 610)], c, 0, 1, 30, -9 if abs(a) < 300 else 8, 7) for a, c in ((-400, GREEN2), (-290, '#214d33'), (-200, GREEN2), (200, GREEN2), (290, '#214d33'), (400, GREEN2))], 'twill', .6); flap = piece(Shape(190, 440).poly([(12, 10), (182, 432), (10, 432)], False).m, GREEN2, lambda p: p.row([(24, 60), (150, 410)], WOOL, 0, 1, 18, 8, 6), 'twill', .6); room = piece(inn, '#3a2415', lambda p: (p.fill(inn, (0, 0), '#8a5a2a', 0, 1, 0, 6, 60, blend='#3a2314', edge=False), p.fill(Shape(90, 50).oval(45, 26, 38, 16).m, (120, 366), '#b98a4a', 0, 1, 0, 5, 40), p.fill(Shape(40, 60).poly([(20, 4), (32, 34), (20, 56), (8, 34)]).m, (146, 312), '#ffe08a', 0, 1, 1.57, 4.6, 40)), bevel=.4)
-def pitch(t):
-    u = go((t - tt) / .8)
-    if u < .02: return
-    w.put(tent, TX, TY - 60, 1 + .06 * (1 - u), 0, 2 + 10 * (1 - u), squash=(1, .2 + .8 * u)); w.put(room, TX, TY + 38, 1, 0, .4, squash=(u, u)) if u > .6 else None
-    o = .30 + .05 * np.sin(t * .9) + .5 * go((t - T(9)) / .6) * (1 - go((t - T(9, 1) - .2) / .6)) + .62 * go((t - B[3] + .3) / .6); w.put(flap, TX + 6, TY + 38, 1, 0, 2 + 4 * o, about=(12, 220), squash=(1 - min(.86, o), 1)) if u > .6 else None
-w.move(pitch, tt, 1e9, False); [w.row([(TX + s_ * 420, TY + 230), (TX + s_ * 540, TY + 300)], WOOL, tt + .8, tt + 1.0, 18, -5, 8) or w.knots([(TX + s_ * 544, TY + 304)], SAND, tt + 1, tt + 1.02, 30) for s_ in (-1, 1)]; w.row([(TX, TY - 372), (TX, TY - 420)], SAND, tt + .8, tt + .9, 14, -4, 12)
-w.text('Umm Salamah', (TX - 268, TY - 500), 94, '#f0b850', T(9, .2), T(9, 1.)); w.text('أم سلمة', (TX + 206, TY - 506), 102, '#f0b850', T(9, .5), T(10, .3), ar=True); w.text('رضي الله عنها', (TX + 446, TY - 506), 50, WOOL, T(10, .2), T(10, .6), ar=True)
-w.lamp(TX, TY + 90, 330, lambda t: .95 * go((t - tt - .7) / .8) * (1 + .05 * np.sin(t * 8.3) + .03 * np.sin(t * 13)), '#ffb15e'); w.dim = lambda t: 1.12 - .30 * go((t - tt) / 1.2) * (1 - go((t - up) / 1.4))
-slack = [(2260, 3960), (2120, 3640), (2180, 3380), (1900, 3440), (1960, 3250), (1720, 3330), (1640, 3240), (1540, 3230)]; w.trail(slack, SAND, T(8, .6), T(9, .9), 10)
-# ---- 4 out of the tent, tight and straight, without one word
-g_ = w.now(); w.trail([(1500, 3250), (1500, 3560), (1500, 3930)], GOLD, T(13), T(14, .3), 16); w.unpick(g_, w.now(), T(18, .75), T(19, .15)); heal(np.s_[M + 3340:M + 3945, M + 1440:M + 1560], T(13) - .1, T(19, .15)); gz = T(14, .1)
+# ---- 3 the camp: twelve tents, all alike
+tt = B[2] - 1.1; body = Shape(300, 236).poly([(150, 8), (176, 52), (222, 120), (286, 210), (292, 230), (8, 230), (14, 210), (78, 120), (124, 52)], False).m; CL = ((GREEN, GREEN2, '#214d33'), (MIL, SAND, '#8a6240'), ('#8d6f55', '#a98767', '#6f543f'))
+def tent_(c, c1, c2): return piece(body, c, lambda p: ([p.row([(150, 14), (150 + a * .45, 122), (150 + a, 224)], c1 if i % 2 else c2, 0, 1, 24, -7, 6) for i, a in enumerate((-132, -92, -46, 46, 92, 132))], p.row([(150, 60), (150, 226)], '#2a1c14', 0, 1, 24, -7, 11)), 'twill', .6)
+TENT = [tent_(*c) for c in CL]
+def camp(x, y, k, t0):
+    def pitch(t): u = go((t - t0) / .7); w.put(TENT[k], x, y, 1 + .06 * (1 - u), 0, 1.8 + 9 * (1 - u), squash=(1, .2 + .8 * u)) if u > .02 else None
+    w.move(pitch, t0, t0 + .7)
+for j in range(3):
+    for i in range(4): camp(TX - 492 + 328 * i + (-18, 14, -6)[j], TY - 236 + 268 * j + (0, 16, -8, 10)[(i + j) % 4], (i + 2 * j) % 3, tt + .10 * i + .14 * j)
+w.text('Umm Salamah', (TX - 300, TY - 500), 94, '#f0b850', T(9, .2), T(9, 1.)); w.text('أم سلمة', (TX + 206, TY - 506), 102, '#f0b850', T(9, .5), T(10, .3), ar=True); w.text('رضي الله عنها', (TX + 474, TY - 506), 50, WOOL, T(10, .2), T(10, .6), ar=True)
+w.lamp(TX, TY + 40, 1000, lambda t: .42 * go((t - tt - .7) / .8), '#ffb15e'); w.dim = lambda t: 1.12 - .30 * go((t - tt) / 1.2) * (1 - go((t - up) / 1.4))
+# ---- 4 the offering, without one word
+gz = T(14, .1)
 w.fill(Shape(330, 190).poly([(8, 20), (322, 8), (316, 176), (14, 184)]).m, (1336, 3960), WOOL, T(13, .5), T(14, .1), .04, 5.6, 60, blend='#cfc4b2'); w.fill(Shape(250, 70).poly([(8, 18), (150, 8), (240, 26), (236, 40), (150, 58), (10, 48)]).m, (1396, 4006), '#aeb4b6', gz, gz + .5, .05, 5, 70, blend='#6d7477'); w.row([(1404, 4040), (1366, 4060), (1350, 4100)], '#5b3a22', gz + .4, gz + .6, 16, -6, 20)
 w.beads([(1290 + 60 * np.cos(a) - 30, 4060 + 74 * np.sin(a)) for a in np.linspace(-2.6, 2.4, 14)], RED, gz + .5, gz + .9, 24, 'knot'); w.beads([(1250 + 86 * np.cos(a) - 12, 4066 + 100 * np.sin(a)) for a in np.linspace(-2.5, 2.3, 14)], GREEN2, gz + .7, gz + 1.1, 20, 'knot')
 hr = T(16); r = np.random.default_rng(31); fell = [(K[i], hr + r.uniform(0, T.L[17][1] - hr)) for i in r.choice(np.nonzero(K[:, 1] > 3300)[0], 260, replace=False)]

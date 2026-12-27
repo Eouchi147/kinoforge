@@ -32,14 +32,14 @@ def saddlebag(p, x, y, s=1.):
     for i in range(6): q = T([(-140 + i * 56, 0)])[0]; p.line([q, q + [(-3 + i) * 2, 34 * s]], 13 * s, INK); p.line([q, q + [(-3 + i) * 2, 34 * s]], 7 * s, GOLD if i % 2 else SAGE)
     return p
 def gone(p, t, P):
-    """the sun slides under the land; the bowl, the bag, the sky still bright. Nobody is there"""
+    """the sun slides under the land; the bowl, the sky still bright. Nobody is there"""
     page(p, t); a3, a4 = S.u(3), S.u(4); e = eve(); Yh = 1130; y0 = 700; b = [(0, y0), (W, y0), (W, Yh), (0, Yh)]; T, L = ramp(e * .8, SKYT), ramp(e * .8, SKYL); sy = float(np.interp(t, [0, 2.4, 3], [Yh - 70, Yh + 190, Yh + 230])); sx = 700
     def sky(p):
         wash_sky(p, y0, Yh, T, L); g = soft(t, a3, a3 + .6) * (1 - soft(t, a4 - .2, a4 + .3))
         g > .01 and tint(p, (0, y0, W, Yh), hexa('#FFE2A0'), .45 * g)
         sy < Yh + 196 and (p.disc((sx, sy), 196, INK), p.disc((sx, sy), 188, hexa('#F2862E')), p.disc((sx - 22, sy - 26), 128, hexa('#F9B04C')))
     clip(p, b, sky); hills = np.vstack([[(0, Yh)], np.stack([np.linspace(0, 520, 40), Yh - 26 * np.sin(np.linspace(0, np.pi, 40)) ** 2 - 12 * np.sin(np.linspace(0, 9, 40)) ** 2], 1), [(520, Yh)]]); poly(p, hills, hexa('#A7713F'), 5); poly(p, [(0, Yh), (W, Yh), (W, HT), (0, HT)], hexa('#D9AE72') * (1 - .16 * e), 0); p.line([(0, Yh), (W, Yh)], 7); p.line([(0, y0), (W, y0)], 6); [p.line(bez((x, y), (x + 60, y - 11), (x + 130, y), n=9), 3.6, hexa('#A97B42')) for x, y in ((60, 1230), (300, 1200), (930, 1250), (40, 1690), (560, 1760), (840, 1700), (250, 1830))]
-    f = lambda q: q; saddlebag(p, 826, 1560, 1.08); st = soft(t, a4 + 1.2, S.u(5) - TURN - .2) * 1.6 if t > a4 + 1.2 else 0.; bowl(p, 372, 1660, 292, st); g = grow(cl(t, a3 + .25, a3 + .6)) * (1 - soft(t, a4 - .2, a4 + .1)); g > .5 and (bubble(p, (560, 740, 964, 930), (1062, 1010)), p.disc((674, 835), 57, INK), p.disc((674, 835), 51, GOLD), [p.line([(674 + np.cos(w) * 66, 835 + np.sin(w) * 66), (674 + np.cos(w) * 82, 835 + np.sin(w) * 82)], 8, GOLD) for w in np.linspace(0, 6.283, 13)[:-1]], p.text('?', (850, 838), 150, INK, 900, anchor='mm')); a1 = S.u(1); S.words(p, t, 236, size=112 if t < a1 - .1 else 108, src=None if t < a1 - .1 else 'journey' if t < S.u(2) - .1 else 'mix us', bottom=660)
+    f = lambda q: q; st = soft(t, a4 + 1.2, S.u(5) - TURN - .2) * 1.6 if t > a4 + 1.2 else 0.; bowl(p, 372, 1660, 292, st); g = grow(cl(t, a3 + .25, a3 + .6)) * (1 - soft(t, a4 - .2, a4 + .1)); g > .5 and (poly(p, rrect(560, 740, 964, 930, 22), WHITE, 7), p.disc((674, 835), 57, INK), p.disc((674, 835), 51, GOLD), [p.line([(674 + np.cos(w) * 66, 835 + np.sin(w) * 66), (674 + np.cos(w) * 82, 835 + np.sin(w) * 82)], 8, GOLD) for w in np.linspace(0, 6.283, 13)[:-1]], p.text('?', (850, 838), 150, INK, 900, anchor='mm')); a1 = S.u(1); S.words(p, t, 236, size=112 if t < a1 - .1 else 108, src=None if t < a1 - .1 else 'journey' if t < S.u(2) - .1 else 'mix us', bottom=660)
 def edge(p, t, P):
     """three windows on one horizon: the last rim, no rim, the dark"""
     page(p, t); Yh, y0, y1 = 1330, 740, 1610; X = ((60, 360), (376, 676), (692, 992)); marks = ((.55, 0), (1.35, 1), (2.3, 0)); d = S.u(6) - TURN; sy = float(np.interp(t, [0, 1.2], [Yh + 130, Yh + 178]))

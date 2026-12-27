@@ -1,6 +1,6 @@
 """how-direction: finding Makkah. Every page is a piece of one huge compass dial that turns under the paper's window. Second ink: plum.
 The surprise: a whole row of mats turns round at once; and on the globe a real thread is pulled tight (the shortest way, computed) that shows why New York prays to the north east."""
-from kit import *
+from more import *
 inks(second='#6B2F55', paper='#F4ECDF', mat='#C9853B', matline='#6E3F17'); MOVE = spin; TURN = 1.0; S = Script('how-direction', 12, secs={11: 11.6}, hold={2: .8, 3: .4, 6: .5, 8: .6, 10: .5, 11: .6}); BODY = Body; Z = FLOOR; GREEN = hexa('#4F7F3F'); OCEAN, LANDC = hexa('#BFD8DC'), hexa('#D9BE86')
 LAND = [np.array(q) for q in json.load(open(H / 'land.json'))['land']]; NYC, MAK = (-74.0, 40.7), (39.83, 21.42)
 def dial(p, col=None, lit=None):
@@ -21,10 +21,13 @@ def mat(p, c, w, h, a, col):
     c = np.array(c, float); m = lambda e: np.array([(-w / 2 + e, -h / 2 + e), (w / 2 - e, -h / 2 + e), (w / 2 - e, h / 2 - e), (-w / 2 + e, h / 2 - e)]); poly(p, turned(m(0), a, c + [7, 9]), hexa('#C9BCA2'), 0); poly(p, turned(m(0), a, c), col, 5); poly(p, turned(m(w * .09), a, c), WHITE, 3)
     i = w * .5 - w * .17; y0, y1 = h / 2 - w * .17, -h / 2 + w * .17; return poly(p, turned(np.vstack([[(-i, y0)], [(-i, y1 + w * .42)], bez((-i, y1 + w * .42), (-i * .8, y1 + w * .12), (0, y1)), bez((0, y1), (i * .8, y1 + w * .12), (i, y1 + w * .42)), [(i, y0)]]), a, c), col, 3)
 def row(p, t, P):
-    dial(p); a1, a2 = S.u(1), S.u(2); S.words(p, t, 236, size=112, src=None if t < a1 - .1 else 'news came'); k = soft(t, .35, 1.9) * (1 - soft(t, a1 - .3, a1 + .7)) + soft(t, a2 + 1.0, a2 + 2.6); c = (516, 1230); rose(p, c, 398, 0, .55)
-    for j, y in enumerate((1085, 1387)):
-        for i in range(3): mat(p, (516 + (i - 1) * 298, y), 158, 238, 180 * k, (hexa('#C9853B'), SAGE)[(i + j) % 2])
-    e = soft(t, a1 + .4, a1 + 1.0) * (1 - soft(t, a2 + .8, a2 + 1.2)); e > 0 and p.text('Jerusalem', (516, 690), 66, RED, 900, anchor='mm', alpha=e); g = soft(t, a2 + 1.2, a2 + 1.8); g > 0 and (house(p, (516, 1700), 62 * g), arc(p, [(516, 1545), (516, 1618)], RED, 14, g, 46))
+    """the mosque from straight above, four walls of earth; inside it the great needle turns from Jerusalem to Makkah. Nobody is there"""
+    dial(p); a1, a2 = S.u(1), S.u(2); k = soft(t, .35, 1.9) * (1 - soft(t, a1 - .3, a1 + .7)) + soft(t, a2 + 1.0, a2 + 2.6); c = np.array((516., 1230.)); x0, y0, x1, y1 = 118, 832, 914, 1628; w = 44
+    def walls(p):
+        poly(p, rrect(x0, y0, x1, y1, 10) + [10, 13], hexa('#C9BCA2'), 0); shaded(p, rrect(x0, y0, x1, y1, 10), hexa('#D3A873'), hexa('#8A5C2E'), depth=700, pitch=9, line=6, most=.3); poly(p, rrect(x0 + w, y0 + w, x1 - w, y1 - w, 6), hexa('#EBD5A6'), 5); poly(p, [(x1 - w - 4, 1180), (x1 + 4, 1180), (x1 + 4, 1290), (x1 - w - 4, 1290)], hexa('#EBD5A6'), 0); [p.line([(a, b), (a, b + 0)] if 0 else [(x1 - w, b), (x1, b)], 5) for a, b in ((0, 1180), (0, 1290))]
+        rg = np.random.default_rng(3); [p.line([(a, b), (a + 26, b)], 2.8, hexa('#8A5C2E')) for a in np.arange(x0 + 20, x1 - 40, 58) for b in (y0 + 22, y1 - 22)]; [p.line([(a, b), (a, b + 26)], 2.8, hexa('#8A5C2E')) for b in np.arange(y0 + 66, y1 - 60, 58) for a in (x0 + 22, x1 - 22) if not (a > c[0] and 1150 < b < 1300)]; [p.line(bez((a, b), (a + 24, b - 7), (a + 52, b), n=8), 3, hexa('#C29A5E')) for a, b in rg.uniform((x0 + 70, y0 + 70), (x1 - 130, y1 - 70), (22, 2))]; rose(p, c, 292, 0, .8)
+    once(p, 'walls', walls); S.words(p, t, 236, size=112, src=None if t < a1 - .1 else 'news came'); L = 262; q = np.radians(180 * k); d = np.array([np.sin(q), -np.cos(q)]); n = np.array([d[1], -d[0]]); poly(p, [c - d * 120 + n * 26, c + d * (L - 90) + n * 26, c + d * (L - 90) + n * 66, c + d * L, c + d * (L - 90) - n * 66, c + d * (L - 90) - n * 26, c - d * 120 - n * 26], RED, 6); p.disc(c, 34, INK); p.disc(c, 16, GOLD)
+    e = soft(t, a1 + .4, a1 + 1.0) * (1 - soft(t, a2 + .8, a2 + 1.2)); e > 0 and p.text('Jerusalem', (516, 762), 66, RED, 900, anchor='mm', alpha=e); g = soft(t, a2 + 1.2, a2 + 1.8); g > 0 and house(p, (516, 1738), 62 * g)
 def phone(p, t, P):
     """a phone lies flat on an open palm; iron keys pull its needle away"""
     dial(p); S.words(p, t, 236, n=1, src='turn your faces'); d = S.L[4].t0 - S.L[3].t0; v = View(180, 66, 2750, (.022, -.445, .20), (400, 1150)); off = soft(t, d * .50, d * .66); P.ground = None; A = standing(P); A['hands'] = {q: (*h[:3], 1) for q, h in A['hands'].items()}; A['hands']['L'] = (np.array([.045, -.335, .165]), (.7, .9, -.6), palm(P, 'L', (-.12, -1, .02), (0, .03, 1)), 1); A['fingers'] = {'L': (7., 5.), 'R': (9., 2.)}

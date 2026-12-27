@@ -16,7 +16,7 @@ def rope(t0):
 def knot(t0):
     a = np.linspace(0, 2 * np.pi, 90); q = np.stack([np.sin(a) + 2 * np.sin(2 * a), -np.sin(3 * a) * .9, np.cos(a) - 2 * np.cos(2 * a)], 1); g = float(np.clip(t0 * 2.6, 0, 1)); return q * (.0165 + .020 * g) + np.array([0, -.178 - .05 * g, .70 - .60 * float(ease(np.clip((t0 - .28) / .40, 0, 1))) ** 1.6])
 def pillar(p, t, P):
-    """a palm trunk that holds up the roof, a rope with nobody in it; then a line of footprints out to the palms, and back"""
+    """a palm trunk that holds up the roof, a rope with nobody in it, the way to the palms open"""
     leaf(p); a1, a2, a3 = S.u(1), S.u(2), S.u(3); S.words(p, t, 236, size=118 if t < a1 - .1 else 104, src='palm trees'); g = soft(t, .7, a1 + 1.2); un = cl(t, a2 - 2.2, a2 - .5); v = VA(g); q = lambda e: v(np.asarray(e, float))[:, :2]; box = (66, 690, 1014, 1812)
     x0, x1, zt, wy = .56, 1.34, 1.26, 1.45
     def draw(p):
@@ -28,8 +28,7 @@ def pillar(p, t, P):
             h = q([(x0, wy, .30)])[0, 1]; tint(p, (o[:, 0].min(), o[:, 1].min(), o[:, 0].max(), h), SKY); poly(p, [(o[:, 0].min() - 9, h), (o[:, 0].max() + 9, h - 12), (o[:, 0].max() + 9, o[:, 1].max() + 9), (o[:, 0].min() - 9, o[:, 1].max() + 9)], OUT, 4); k = v.k / 480; c = q([(.95, wy, .30)])[0]
             palmtree(p, c[0] + 112 * k, c[1] + 18 * k, 330 * k, .62 * k, -.10, 6 * np.sin(t * 1.3), seed=4); poly(p, ring(c + [6 * k, 56 * k], 82 * k, 0, 360, 48, 21 * k), hexa('#8FBFCB'), 5); [p.line(ring(c + [6 * k, 56 * k], r * k, 200, 330, 20, r * .24 * k), 3, WHITE) for r in (36, 60)]; palmtree(p, c[0] - 112 * k, c[1] + 44 * k, 390 * k, .72 * k, .10, 7 * np.sin(t * 1.3 + 1), seed=2)
         if g > .02: clip(p, o, outside); reveal = q([(x0, wy, 0), (x0, wy + .22, 0), (x0, wy + .22, zt), (x0, wy, zt)])
-        p.line(np.vstack([o, o[:1]]), 9); lp = q([(x0 + .02, wy, 0), (x1 - .02, wy, 0), (x1 + .42, -.55, 0), (x0 + .30, -.75, 0)]); g > .1 and poly(p, lp, hexa('#FBF0CB'), 0, .75)
-        out_ = track(bez((.16, -.42), (.85, -.72), (.84, 1.40), n=60), .235, .062); n = len(out_); k1 = cl(t, a2 + .3, a2 + 2.3) * (n + .5); back = track(bez((1.12, 1.40), (1.34, -.70), (.66, -1.02), n=60), .235, .062, -1); k2 = cl(t, a3 + .1, a3 + 1.6) * (len(back) + .5); prints(p, v, out_, MUDD, [soft(k1, i, i + .8) for i in range(n)], .185, 0.); prints(p, v, back, SAGE, [soft(k2, i, i + .8) for i in range(len(back))], .185, 0.)
+        p.line(np.vstack([o, o[:1]]), 9); lp = q([(x0 + .02, wy, 0), (x1 - .02, wy, 0), (x1 + .42, -.55, 0), (x0 + .30, -.75, 0)])
         sh = q([(-.13, .02, 0), (.12, .10, 0), (-1.5, -1.05, 0), (-1.75, -.90, 0)]); poly(p, sh, MUDD, 0, .35)
         post(p, v, 0, 0, .125, 0, 2.6, THING, THING2, rings=8.5); draw_tube(p, v, rope(un), .0195, MAT, MAT2, turns=21, strands=2, n=14, bias=.55); draw_tube(p, v, knot(un), .0180, MAT, MAT2, turns=26, strands=2, n=12, bias=.55) if un < .66 else None
         with coloured(THING, hexa('#B98A57'), hexa('#6E4622')), coloured(THING2, hexa('#9A6B3C'), hexa('#4E3016')), coloured(MAT, hexa('#EBD9AE'), hexa('#A98B52')), coloured(MAT2, hexa('#B8985C'), hexa('#7A5E2E')): p.press(6.2 - g, 3.4 - .8 * g, k=v.k)
