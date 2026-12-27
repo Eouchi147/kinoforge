@@ -139,18 +139,18 @@
 "frames": 126
 },
 {
-"shot": "things:well",
+"shot": "near:well",
 "chapter": 1,
 "first": 3902,
 "frames": 127
 },
 {
-"shot": "things:dung",
+"shot": "near:dung",
 "first": 4029,
 "frames": 69
 },
 {
-"shot": "things:stones",
+"shot": "near:stones",
 "first": 4098,
 "frames": 124
 },
@@ -312,19 +312,24 @@
 "frames": 135
 },
 {
-"shot": "things:palm",
+"shot": "near:palm",
 "first": 8191,
 "frames": 134
 },
 {
-"shot": "things:palm2",
+"shot": "near:palm2",
 "first": 8325,
 "frames": 141
 },
 {
-"shot": "things:fall",
+"shot": "near:hold",
 "first": 8466,
-"frames": 158
+"frames": 74
+},
+{
+"shot": "near:fall",
+"first": 8540,
+"frames": 84
 },
 {
 "shot": "valley:meet",
@@ -408,17 +413,17 @@
 "frames": 82
 },
 {
-"shot": "things:ropes",
+"shot": "near:ropes",
 "first": 10771,
 "frames": 163
 },
 {
-"shot": "things:bread",
+"shot": "near:bread",
 "first": 10934,
 "frames": 129
 },
 {
-"shot": "things:bread2",
+"shot": "near:bread2",
 "first": 11063,
 "frames": 134
 },

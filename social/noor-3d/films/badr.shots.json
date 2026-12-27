@@ -24,15 +24,6 @@
  },
  "things": {
   "dates": 6.6667,
-  "well": 5.5417,
-  "dung": 3.125,
-  "stones": 5.4167,
-  "palm": 5.8333,
-  "palm2": 6.125,
-  "fall": 6.8333,
-  "ropes": 7.0417,
-  "bread": 5.625,
-  "bread2": 5.8333,
   "money": 4.1667,
   "necklace": 6.25,
   "necklace2": 5.6667,
@@ -80,6 +71,18 @@
   "last": 6.5,
   "back2": 3.375,
   "neck2": 3.125
+ },
+ "near": {
+  "well": 5.5417,
+  "dung": 3.125,
+  "stones": 5.4167,
+  "palm": 5.8333,
+  "palm2": 6.125,
+  "hold": 3.3333,
+  "fall": 3.75,
+  "ropes": 7.0417,
+  "bread": 5.625,
+  "bread2": 5.8333
  },
  "army": {
   "dune": 5.75,

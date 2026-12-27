@@ -25,8 +25,8 @@ chapter: Three to a camel | ثلاثة على بعير
 50 51 : trail:fire2
 52 53 54 : trail:back
 chapter: The choice | الاختيار
-56 57 : things:well | things:dung
-58 59 : things:stones
+56 57 : near:well | near:dung
+58 59 : near:stones
 60 : map:coast
 61 : map:rider
 62 63 : army:dune
@@ -54,9 +54,9 @@ chapter: The seventeenth | السابع عشر
 109 110 : valley:sun | valley:dune
 111 : valley:sand
 112 113 : valley:sky
-114 115 116 : things:palm
-117 118 119 : things:palm2
-120 121 : things:fall
+114 115 116 : near:palm
+117 118 119 : near:palm2
+120 121 : near:hold | near:fall
 126 : valley:meet
 127 128 129 : valley:spears | valley:dust
 130 131 132 : valley:horse | valley:banner
@@ -71,9 +71,9 @@ chapter: After | بعد المعركة
 153 : palms:rider
 154 155 : palms:evening
 156 157 : palms:gate2
-163 164 165 : things:ropes
-167 168 : things:bread
-169 170 : things:bread2
+163 164 165 : near:ropes
+167 168 : near:bread
+169 170 : near:bread2
 171 172 173 174 : card:letters
 176 177 : now:letters
 178 : card:read
