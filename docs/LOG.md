@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor shorts: the same strict look at every Faith or Culture and Real Life film that gets its voice tonight: 40 more pictures exchanged (no lamp, cloak, curtain, cradle, sandals or cup under a line about a prophet, his family or a Companion); run 52096872033 cancelled before it began and sent again
 - Noor shorts: six pictures of The blue eye and Why is my phone always in my hand exchanged (no cradle, bed or single lamp under a line about the Prophet)
 - Noor shorts: 21 pictures in seven Faith or Culture and Real Life films no longer show a thing that could stand for the Prophet, his family or a Companion (a mat, small sandals, a cloak, curtains, footprints, one lamp); the words of five recited verses (93:1-3, 20:25-26, 19:4, 31:15, 1:2) stand in verses-long.json, where the word layer looks for them; the rest of run 51984968271 cancelled and sent again with the corrected plans
 - - **Noor: post texts of the five one-minute pieces** (`noor-launch/drafts/film-<film>-min.txt`). Cost 0.

@@ -46,9 +46,9 @@
 },
 {
 "line": "with her two",
-"set": "sandals",
-"scene": "ways",
-"shot": 821,
+"set": "r_palms:10",
+"scene": "r_palms",
+"shot": 10,
 "at": 16.852608695652172,
 "pos": 330,
 "first": 399,

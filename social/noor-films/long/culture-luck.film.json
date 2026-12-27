@@ -66,9 +66,9 @@
 },
 {
 "line": "Then a man who",
-"set": "room",
-"scene": "house",
-"shot": 15,
+"set": "r_palms:10",
+"scene": "r_palms",
+"shot": 10,
 "at": 26.218260869565217,
 "pos": 330,
 "first": 624,

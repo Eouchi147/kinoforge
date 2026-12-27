@@ -96,9 +96,9 @@
 },
 {
 "line": "He brought dates",
-"set": "mat",
-"scene": "ways",
-"shot": 1020,
+"set": "r_palms:16",
+"scene": "r_palms",
+"shot": 16,
 "at": 45.59478260869565,
 "pos": 330,
 "first": 1089,

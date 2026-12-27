@@ -96,9 +96,9 @@
 },
 {
 "line": "and be patient",
-"set": "flame",
-"scene": "house",
-"shot": 15,
+"set": "omens:2",
+"scene": "omens",
+"shot": 2,
 "at": 52.616956521739134,
 "pos": 230,
 "first": 1258,

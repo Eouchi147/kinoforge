@@ -96,9 +96,9 @@
 },
 {
 "line": "He was told:",
-"set": "home",
-"scene": "ways",
-"shot": 2207,
+"set": "b_city:9",
+"scene": "b_city",
+"shot": 9,
 "at": 51.047391304347826,
 "pos": 230,
 "first": 1220,

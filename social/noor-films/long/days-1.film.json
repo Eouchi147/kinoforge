@@ -146,9 +146,9 @@
 },
 {
 "line": "Then he told them",
-"set": "fire",
-"scene": "b_plain",
-"shot": 2,
+"set": "desert:1",
+"scene": "desert",
+"shot": 1,
 "at": 44.929000000000016,
 "pos": 330,
 "first": 1073,

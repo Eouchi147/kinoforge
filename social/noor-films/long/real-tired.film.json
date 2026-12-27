@@ -136,8 +136,8 @@
 },
 {
 "line": "Your body has",
-"set": "window",
-"scene": "life",
+"set": "r_palms:12",
+"scene": "r_palms",
 "shot": 12,
 "at": 79.59,
 "pos": 230,
