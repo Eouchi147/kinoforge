@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- 27 Dec: all 32 new Creations and 32 You Asked films checked and corrected before their voices are timed (recording starts 28 Dec 00:00 UTC).
 - Verse reels: 311 of 473 being drawn again with the corrected sign; they replace the old files under the same names.
 - 27 Dec, 20:30 UTC: all older Noor films are looked at and corrected; the last ten corrected ones without a recitation are being drawn (noor-3d, noor-long, noor-draw).
 - **Noor older films, respect review done (27 Dec):** 24 corrected films (10 Thread, 5 window, 9 Show Me How) are being drawn; those with a verse wait for the choice of the reciter.

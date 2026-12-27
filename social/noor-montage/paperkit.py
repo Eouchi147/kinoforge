@@ -152,8 +152,8 @@ def head(*lines, y=235, cols=None, size=None, keep=False, w=900, side=None, d=.1
     if f.heads and not keep: gone(np.float64(out[0].t - .1), *f.heads)
     f.heads = out if not keep else f.heads + out; f.moments.append(round(out[-1].t + .35, 2)) if False else None; f.yy = yy + last / 2; return out
 def drophead(t): gone(t, *f.heads); f.heads = []
-def note(s, x, y, t=None, size=44, r=0, col='OLIVE'): return P(strip(s, size, C(col), {'OLIVE': LIN, 'INK': LIN, 'CLAY': WHITE, 'NIGHT': LIN}.get(col, INK), (18, 12), .3), x, min(y, 1540), t, r, d=.03, lift=.8)  # a small label: a source, a name
-def pbuh(x, y, t=None, k=.8, r=2): return P(blessing(), x, y, t, r, k, d=.12, lift=1.6, z=4900)
+def note(s, x, y, t=None, size=44, r=0, col='OLIVE', until=None): return P(strip(s, size, C(col), {'OLIVE': LIN, 'INK': LIN, 'CLAY': WHITE, 'NIGHT': LIN}.get(col, INK), (18, 12), .3), x, min(y, 1540), t, r, d=.03, lift=.8, until=until)  # a small label: a source, a name
+def pbuh(x, y, t=None, k=.8, r=2, until=None): return P(blessing(), x, y, t, r, k, d=.12, lift=1.6, z=4900, until=until)
 def dust(n, x, y, w, h, cols, t=None, r=(5, 12), seed=1, wind=None, until=None, d=.03, step=0., how='drop'):  # loose grains; wind(i, rnd) gives each its own way to move
     q = np.random.default_rng(seed); return [P(disc(int(q.integers(*r)), C(cols[i % len(cols)]), 0), q.uniform(x - w / 2, x + w / 2), q.uniform(y - h / 2, y + h / 2), None if t is None else tm(t) - f.start[f.k] + step * i, d=d, lift=.5, mv=wind(i, q) if wind else None, until=until, how=how) for i in range(n)]
 # ---- ways to move

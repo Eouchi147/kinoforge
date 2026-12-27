@@ -1,7 +1,7 @@
 """You Asked: how many prophets were there? Shutters that close, a drawer of cards, the big number, a letter to every people, the valley without one, four roads, one more road.   python3 prophets.py sheet out.jpg | out.mp4"""
 from paperprops import *
 begin('prophets')
-def house(c, shut, k=1., h=420): sh = [(f'r {x} {y} 74 92', '#5E4630' if shut else '#F7D27A') for x in (40, 206) for y in (80, 230)] + ([(f'M{x + 37} {y}L{x + 37} {y + 92}M{x} {y + 30}L{x + 74} {y + 30}M{x} {y + 62}L{x + 74} {y + 62}', '#7A5C40', 5) for x in (40, 206) for y in (80, 230)] if shut else []); return art(320, h, (f'r 10 40 300 {h - 40}', c), ('r 0 22 320 30 4', '#E0B98A'), *sh, (f'M118 {h}L118 {h - 96}Q160 {h - 150} 202 {h - 96}L202 {h}Z', '#4A2E1C' if shut else '#F7D27A'), k=k)
+def house(c, shut, k=1., h=420): sh = [(f'r {x} {y} 74 92', '#5E4630' if shut else '#F7D27A') for x in (40, 206) for y in (80, 230)] + ([(f'M{x} {y + 30}L{x + 74} {y + 30}M{x} {y + 62}L{x + 74} {y + 62}', '#7A5C40', 5) for x in (40, 206) for y in (80, 230)] if shut else []); return art(320, h, (f'r 10 40 300 {h - 40}', c), ('r 0 22 320 30 4', '#E0B98A'), *sh, (f'M118 {h}L118 {h - 96}Q160 {h - 150} 202 {h - 96}L202 {h}Z', '#4A2E1C' if shut else '#F7D27A'), k=k)
 HS = [(170, 1130, '#C98F5E'), (500, 1080, '#BE8250'), (850, 1120, '#C98F5E'), (330, 1390, '#D09A68'), (720, 1400, '#C48A58')]
 def town(sky_, shut=None):  # five houses; at a word the doors and shutters close one after another
     heaven(*sky_); hills(960, ('#CFA468', '#BE9156', '#C99A5E'), 200, 7); ground('SAND', 1010, 720)
@@ -24,5 +24,5 @@ pbuh(890, 640, 'peace', .7); head('Muhammad was shown', 'nations|the nations', '
 # 7. the closed town
 scene(); town(('#A9CBD0', '#F6E2B4')); head('Nobody listened', 'him|to him.', size=(130, 200)); head('still|He still called him', 'prophet|a prophet.', size=(112, 200), cols=('WHITE', 'GOLD')); pbuh(930, 700, 'muhammad', .66)
 # 8. one new road
-scene('#8FA36B'); P(torn(200, 1000, hx('#E0C48C'), .9, 9), 760, 1190, d=-.0, lift=.8); P(torn(200, 1000, hx('#F0DBA8'), .9, 9), 330, 1190, 'right-.3', how='up', d=.01, lift=1.4); [P(pairof(76, '#3E6E93'), 330, 1560 - 165 * i, f'right+{.3 + .42 * i:.2f}', d=.02, lift=1) for i in range(6)]; P(cards('0', 160, 'CLAY', 200, 220), 760, 1180, 'before-.2', d=.02, lift=2.2, r=3); head('If you do', 'right|what is right', 'alone|and stand alone,', size=(130, 160, 130), cols=('WHITE', 'GOLD', 'WHITE')); head('remember|remember who', 'before|stood there', 'you~3|before you.', size=(130, 150, 170), cols=('WHITE', 'WHITE', 'CLAY'))
+scene('#8FA36B'); P(torn(200, 1000, hx('#E0C48C'), .9, 9), 760, 1190, d=-.0, lift=.8); P(torn(200, 1000, hx('#F0DBA8'), .9, 9), 330, 1190, 'right-.3', how='up', d=.01, lift=1.4); P(cards('1', 160, 'GOLD', 200, 220), 330, 1180, 'alone', d=.02, lift=2.2, r=-3); P(cards('0', 160, 'CLAY', 200, 220), 760, 1180, 'before-.2', d=.02, lift=2.2, r=3); head('If you do', 'right|what is right', 'alone|and stand alone,', size=(130, 160, 130), cols=('WHITE', 'GOLD', 'WHITE')); head('remember|remember who', 'before|stood there', 'you~3|before you.', size=(130, 150, 170), cols=('WHITE', 'WHITE', 'CLAY'))
 finish()
