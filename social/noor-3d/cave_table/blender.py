@@ -2,7 +2,7 @@
 import math, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'films')); import stage
 import numpy as np
-SHOTS = stage.shots('cave', 'table'); SETTINGS = {'samples': 44, 'look': 'AgX - Medium High Contrast', 'exposure': .7, 'max_bounces': 7, 'denoising_prefilter': 'FAST'}; mix, S_ = stage.mix, stage.soft; DAY = (.97, -.02)
+SHOTS = stage.shots('cave', 'table', 'drawn'); SETTINGS = {'samples': 44, 'look': 'AgX - Medium High Contrast', 'exposure': .7, 'max_bounces': 7, 'denoising_prefilter': 'FAST'}; mix, S_ = stage.mix, stage.soft; DAY = (.97, -.02)
 # things, light, exposure, door, lamp, sun
 SHOW = {'pen': ('sheet', 'day', .75, 66, '', DAY, .40), 'pen2': ('sheet lampsheet', 'night', .75, 0, 'lampsheet', DAY, .4), 'scales': ('scales', 'day', .75, 66, '', DAY, .44), 'gold': ('box', 'gold', .75, 66, '', DAY, .28), 'bag': ('bag', 'gold', .75, 60, '', DAY, .30), 'empty': ('empty', 'gold', .9, 60, '', DAY, .28), 'bag2': ('bag more lampbag', 'dawn', .95, 50, 'lampbag', DAY, .13),
         'meal': ('meal', 'day', .7, 66, '', DAY, .44), 'carry': ('stick', 'gold', .8, 100, '', (.80, -.50), .42), 'give': ('give', 'day', .55, 92, '', (.62, -.60), .62), 'guest': ('guest', 'gold', .8, 70, '', DAY, .30), 'stand': ('lampstep', 'night', 1.3, 100, 'lampstep', DAY, .4), 'orphan': ('orphan', 'gold', .75, 96, '', (.93, -.20), .24)}

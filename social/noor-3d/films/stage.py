@@ -1,7 +1,7 @@
 """What every set of a long film needs: its pictures with their lengths (from <film>.shots.json), and a way to bring another set in under a name of its own."""
 import importlib.util, json, math, os, sys
 H = os.path.dirname(os.path.abspath(__file__)); N3 = os.path.dirname(H); sys.path[:0] = [p for p in (os.path.join(N3, 'alive'), N3) if p not in sys.path]
-def shots(film, scene): return [dict(name=k, dur=round(v * 24) / 24) for k, v in json.load(open(f'{H}/{film}.shots.json'))[scene].items()]
+def shots(film, scene, kind='shots'): return [dict(name=k, dur=round(v * 24) / 24) for k, v in json.load(open(f'{H}/{film}.{kind}.json'))[scene].items()]  # kind 'drawn': the lengths a scene was begun with, for the rest of its pieces
 def load(name, path):
     if name in sys.modules: return sys.modules[name]
     s = importlib.util.spec_from_file_location(name, os.path.join(N3, path)); m = importlib.util.module_from_spec(s); sys.modules[name] = m; s.loader.exec_module(m); return m
