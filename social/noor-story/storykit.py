@@ -62,8 +62,8 @@ def stand(e, V, h, p, X, Z, m, up=0., **q):  # a thing in the country, m metres 
 def cam(h, x=0., up=1.7, z=0., yaw=0., hz=780., f=1500.): return View(x, ground(h, x, z) + up, z, yaw, hz, f)
 
 # ---- places
-def room(e, wall=.60, y=1290, win=None, day=1., lamp=None, t=0., floor=.46, bricks=True, seed=11, view=None, beam=True):
-    """a room of mud plaster; win: (x, y, half width, half height) of its window or door; view(e2) draws what is seen through it; lamp: (x, y, reach, strength)"""
+def room(e, wall=.60, y=1290, win=None, day=1., lamp=None, t=0., floor=.46, bricks=True, seed=11, view=None, beam=False):
+    """a room of mud plaster; beam: the light of the window on the floor (never under words about a prophet or a Companion); win: (x, y, half width, half height) of its window or door; view(e2) draws what is seen through it; lamp: (x, y, reach, strength)"""
     e.t = (wall + .05 * NZ + .05 * NF).astype(np.float32); e.v = (yy + xx * .10 + 2.4 * NZ).astype(np.float32); r = np.random.default_rng(seed)
     if bricks:
         for _ in range(8):

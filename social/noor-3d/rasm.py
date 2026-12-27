@@ -8,14 +8,15 @@ A = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'rasm')
 M = dict(zip('بتثنيئفقجخذزشضظغةأإآٱؤ', 'ٮٮٮںىىڡٯححدرسصطعهااااو'))
 # name: (surah, first, last, lines, width / height)
 ITEMS = {'leaf_r': (20, 1, 26, 15, .74), 'leaf_l': (18, 17, 24, 15, .74), 'skin1': (96, 1, 5, 5, 1.42), 'skin2': (93, 1, 5, 4, 1.47), 'skin3': (97, 1, 5, 4, 1.47), 'last': (9, 128, 128, 4, 1.47), 'stone1': (112, 1, 4, 4, 1.71), 'stone2': (108, 1, 3, 3, 1.8), 'stone3': (103, 1, 3, 3, 1.8), 'rib1': (94, 5, 6, 1, 14), 'rib2': (55, 1, 4, 1, 14), 'rib3': (87, 1, 2, 1, 14),
-         'board1': (87, 14, 19, 5, .9), 'board2': (95, 1, 8, 7, .8), 'board3': (94, 1, 8, 6, .85), 'board4': (99, 1, 8, 8, .75), 'pen': (67, 1, 1, 3, 1.6), 'uhud': (3, 152, 152, 9, .80)}
-PEN = {'pen'}  # written on paper in later centuries: dots kept, another hand
+         'board1': (87, 14, 19, 5, .9), 'board2': (95, 1, 8, 7, .8), 'board3': (94, 1, 8, 6, .85), 'board4': (99, 1, 8, 8, .75), 'pen': (67, 1, 1, 3, 1.6), 'uhud': (3, 152, 152, 9, .80), 'swept': ('bukhari458', 0, 0, 9, .80)}  # a name instead of a number: a report from reports.json
+PEN = {'pen', 'swept'}  # written on paper in later centuries: dots kept, another hand
 def rasm(t, dots=False):
     t = ''.join(c for c in unicodedata.normalize('NFC', t) if unicodedata.category(c) not in ('Mn', 'Cf', 'Lm', 'So') and c not in 'ـ' + ('' if dots else 'ء')); o = ''
     if dots: return t.replace('ٱ', 'ا')
     for i, c in enumerate(t): c = M.get(c, c); o += 'ٮ' if c in 'ںى' and i + 1 < len(t) and t[i + 1] != ' ' else c
     return o
 def ayahs(s, a, b, dots=False, D={}):
+    if isinstance(s, str): return [w for w in rasm(''.join(c if c.isalpha() or c == ' ' or unicodedata.category(c) == 'Mn' else ' ' for c in json.load(open(os.path.join(A, 'reports.json')))[s]), True).split()]
     p = os.path.join(A, 'text.json'); D.update(json.load(open(p)) if os.path.exists(p) and not D else {})
     if str(s) not in D: D[str(s)] = [x['text'] for x in json.load(urllib.request.urlopen(f'https://api.alquran.cloud/v1/surah/{s}/quran-uthmani'))['data']['ayahs']]; json.dump(D, open(p, 'w'), ensure_ascii=False, indent=0)
     X = D[str(s)][a - 1:b]

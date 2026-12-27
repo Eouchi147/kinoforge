@@ -5,7 +5,7 @@ top = lambda X, Z: 13 * np.exp(-(np.hypot((X - 1) / 26, (Z - 44) / 15)) ** 3.2) 
 def night(g): heaven(g, None, .10, f.t, .4, stars=1., seed=4)
 def dawnv(g): V = View(0, 160, 0, 0, 900); heaven(g, V, .8, f.t, .5, seed=6); land(g, V, lambda X, Z: 220 * ridges(X, Z, 900, 7, .5, 2) - 60, sun=(-.6, .4, -.2), near=30, far=12000, haze=9000, tone=(.10, 1.))
 def hills(g): V = View(0, 60, 0, 0, 690, 1000); heaven(g, V, .8, f.t, .5, seed=6); land(g, V, lambda X, Z: 190 * step(150, 700, Z) * ridges(X, Z, 420, 7, .5, 2) + 5 * fbm(X, Z, 90.), sun=(-.6, .4, -.2), far=6000, haze=4500, tone=(.08, .74))  # the mountains outside, once the hunters are gone
-def low(e, gap=1., view=dawnv, y=560, tint=.40): return incave(e, view, gap, f.t, 560, y + 60, 420, 235, .05, False, tint, 5)
+def low(e, gap=1., view=dawnv, y=560, tint=.40): return incave(e, view, gap, f.t, 560, y + 60, 420, 235, .05, False, tint, 5, patch=False)
 def feet(e, n=3, dx=0., sc=1., back=False, lift=lambda i: 0.):  # the hunters, as far as the roof of the cave lets us see them
     for i in range(n):
         x = 270 + 290 * i + dx * (1 if i % 2 else 1.1)

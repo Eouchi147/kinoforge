@@ -30,3 +30,6 @@ bedouin voices 5 3:jumped click 5:prayer page 6:clean swirl
 ark strings 1 4:wave swirl 6:swallow drip 6:rest click
 ayyub strings 4 4:cool drip 5:healed colour 6:fall flutter
 fire voices 2 0:food cup 3:pieces click 7:threw air
+joseph voices 4 0:three air 4:rips page 9:light colour
+makkah strings 3 2:fires colour 3:closes click 5:strikes tick
+thawr voices 2 1:climb air 2:tears page 4:sees drip

@@ -11,11 +11,21 @@ def floor_(e, k, n=99, seed=28):
     if k > .01:
         for i in range(min(n, 24)):
             j, c = divmod(i, 3); x, y = (190 + 350 * c) if j % 2 == 0 else (890 - 350 * c), 1180 - 150 * j; d = np.hypot(xx - x, (yy - y) * 1.0); m = (d < 262) & (yy < y + 40); a = np.clip((262 - d) / 40, 0, 1) * k; e.v = np.where(m & (a > .35), d * 1.0 + 3 * NZ, e.v).astype(np.float32); e.t = np.where(m, e.t * (1 - a) + a * (.84 - .24 * (.5 + .5 * np.sin(d / 9.)) ** 3 - .10 * (d > 236)), e.t).astype(np.float32); e.o = np.where(m & (a > .5), 0, e.o).astype(np.uint8)
-@pic(push=(1.05, 1, 540, 850))
-def _(e, u):
-    s = u / .95; n = int(s); q = s - n; n2 = min(23, n); floor_(e, 1., min(24, n + 1)); j, c = divmod(n2, 3); x, y = (190 + 350 * c) if j % 2 == 0 else (890 - 350 * c), 1180 - 150 * j; a = math.pi * (1.05 - 1.1 * e_(q)) if j % 2 == 0 else math.pi * (-.05 + 1.1 * e_(q))
-    if n < 24:
-        bx, by = x + 205 * math.cos(a), y - 205 * math.sin(a); put(e, broom(), bx + 130, by - 300, h=900, rot=22 + 16 * math.cos(a), mid=True, lit=1.05, sh=.8); r = np.random.default_rng(n); [e.fill(arc(bx - 40 + 120 * r.normal() * .6, by + 60 * r.normal() * .6, 5, 4, 0, 6.283, 8), .2, edge=0) for _ in range(12)]
+def tome(e, x, y, w, h, tone):  # a big closed book on a table, from above
+    e.fill([(x - w / 2 + 26, y - h / 2 + 34), (x + w / 2 + 34, y - h / 2 + 34), (x + w / 2 + 34, y + h / 2 + 36), (x - w / 2 + 26, y + h / 2 + 36)], .10, soft=16); e.fill([(x - w / 2 + 6, y - h / 2 + 10), (x + w / 2 + 14, y - h / 2 + 10), (x + w / 2 + 14, y + h / 2 + 14), (x - w / 2 + 6, y + h / 2 + 14)], .92, lambda X, Y: Y, edge=4)
+    e.fill([(x - w / 2, y - h / 2), (x + w / 2, y - h / 2 + 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2)], lambda X, Y: tone + .05 * np.sin(X / 37 + Y / 61), lambda X, Y: Y + .3 * X, edge=6); e.fill([(x - w / 2, y - h / 2), (x - w / 2 + 34, y - h / 2), (x - w / 2 + 34, y + h / 2), (x - w / 2, y + h / 2)], tone * .6, lambda X, Y: Y, edge=4)
+    for k, t in ((56, 5), (72, 2)): P = [(x - w / 2 + k + 14, y - h / 2 + k - 22), (x + w / 2 - k + 22, y - h / 2 + k - 22), (x + w / 2 - k + 22, y + h / 2 - k + 22), (x - w / 2 + k + 14, y + h / 2 - k + 22)]; e.line(P + P[:1], t, 235)
+    e.fill([(x - w / 2 + 96, y - 92), (x + w / 2 - 60, y - 92), (x + w / 2 - 60, y + 96), (x - w / 2 + 96, y + 96)], .97, lambda X, Y: Y, edge=4)
+@pic(push=(1, 1.05, 540, 800))
+def _(e, u):  # the first mosque, dry leaves blowing out of it; then the two books that speak of her, then a page of the old reports
+    def A(e):
+        V = mosque(e, up=2.0, hz=600, z=.25 * u, lit=.9)
+        for i in range(16): z = 3.6 + ((i * .77 + 3.2 * u) % 9.5); x, y, s = V.xy(1.9 * math.sin(i * 2.4) + .3 * math.sin(f.t * 2 + i), z); put(e, dryleaf(i % 4), x, y - 16 * abs(math.sin(f.t * 4 + i)), h=.16 * s, rot=60 * i + 160 * f.t, mid=True, lit=1., sh=.4)
+    def B2(e):
+        boards(e, .60, (240, 420, 820)); tome(e, 300, 700, 420, 620, .26); tome(e, 790, 730, 420, 620, .40); [label(q, x, y, 40, 1., False, 'c', ar=False) for q, x, y in (('Sahih', 318, 690), ('al-Bukhari', 318, 738), ('Sahih', 808, 720), ('Muslim', 808, 768))]
+    def C(e): boards(e, .50, (300, 420, 760)); sheetof(e, 'swept', 540, 1210, 900, 2)
+    if on('passed', 1.1, -.5) > 0: turn(e, 'passed', B2, C, 1.1, -.5)
+    else: turn(e, 'famous', A, B2, 1.1, -.9)
 @pic(push=(1, 1.05, 480, 850))
 def _(e, u):
     d = u / 1.55; k = max(.0, 1 - u / 6.); floor_(e, k, 24); r = np.random.default_rng(5); day = .5 + .5 * math.cos(2 * math.pi * d); P = [[(120, 1700), (300, 1300), (640, 900), (900, 300)], [(1000, 1500), (700, 1200), (360, 760), (200, 100)], [(100, 700), (420, 640), (800, 760), (1100, 700)], [(560, 1800), (520, 1200), (620, 700), (480, 60)]]

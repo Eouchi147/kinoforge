@@ -39,7 +39,7 @@ def _(e, u):
 def _(e, u):
     room(e, .34, 1130, lamp=(230, 640, 620, 1.05), t=f.t, seed=85, bricks=False, floor=.4); c, w = on('hole', 1.6, -1.), on('closed', 1., -.5); e.fill([(-9, 1150), (W + 9, 1150), (W + 9, 1330), (-9, 1330)], .60, lambda X, Y: Y + 4 * np.sin(X / 90) + 3 * np.sin(X / 23), edge=6); e.fill([(-9, 1330), (W + 9, 1330), (W + 9, 1385), (-9, 1385)], .3, lambda X, Y: Y, edge=5); lampdish(e, 150, 1130, 78, 1., f.t); put(e, timber(1 if c > .5 else 0, 1 if w > .5 else 0), 560, 1262, h=250, lit=1.); L = lambda a, b: (560 + (a - 430) * 250 / 260 * 1.0, 1262 - 250 + (b + 30) * 250 / 260)
     X, Y = 556, 1090
-    if c < .98: put(e, adze(), X + 120, Y + 30 - 70 * abs(math.sin(u * 5)) * (c > .02), h=330, rot=20, lit=1., sh=0) if c > 0 else None; r = np.random.default_rng(int(u * 6)); c > .05 and [e.fill([(X + a, Y + b), (X + a + 22, Y + b - 9), (X + a + 26, Y + b + 3)], .95, edge=2) for a, b in r.uniform((-150, -110), (150, -10), (9, 2))]
+    if c < .98: put(e, adze(), X + 120, Y + 30 - 70 * abs(math.sin(u * 5)) * (c > .02), h=330, rot=20, lit=1., sh=0) if c > 0 else None; r = np.random.default_rng(int(max(0, u) * 6)); c > .05 and [e.fill([(X + a, Y + b), (X + a + 22, Y + b - 9), (X + a + 26, Y + b + 3)], .95, edge=2) for a, b in r.uniform((-150, -110), (150, -10), (9, 2))]
     s = since('coins', -.3); n = int(s * 6)
     if w < .5:
         for i in range(max(0, n - 7), min(n + 1, 26)): q = (s - i / 6) / .55; 0 < q < 1 and (e.fill(arc(X - 20 + 24 * math.sin(i * 2.2), Y - 640 * (1 - q * q), 30, 30 * abs(math.cos(i + 9 * q)) + 5, .3, 6.583, 26), 1., lambda A, B: A, edge=4), e.w.__setitem__(np.s_[max(0, int(Y - 640 * (1 - q * q)) - 34):max(1, int(Y - 640 * (1 - q * q)) + 34), X - 90:X + 60], .8))
@@ -62,7 +62,7 @@ def _(e, u):
 @pic(push=(1, 1.06, 540, 1000))
 def _(e, u):
     room(e, .40, 1130, lamp=(860, 520, 640, 1.05), t=f.t, seed=88, bricks=True, floor=.44); e.fill([(120, 1130), (120, 800), (190, 700), (460, 700), (530, 800), (530, 1130)], .5, lambda X, Y: X * .4 + Y, edge=6); e.fill([(180, 1130), (180, 840), (235, 770), (415, 770), (470, 840), (470, 1130)], .03, edge=5); put(e, prop('lantern'), 860, 640, h=270, lit=1.1, sh=0); e.line([(860, 380), (860, 250), (1090, 250)], 9)
-    g = on('gold', 1.4, -.5); r = np.random.default_rng(int(u * 9)); y = 1345
+    g = on('gold', 1.4, -.5); r = np.random.default_rng(int(max(0, u) * 9)); y = 1345
     if g < .02: put(e, timber(1, 1), 540, y, h=270, lit=1.); x = 540 + 120 * math.sin(u * 7); q = min(1, u / max(.6, at('gold') - f.start[f.k] - .5)); put(e, bow_saw(), x, y - 250 + 150 * q, h=300, lit=1., sh=0); [e.fill(arc(540 + r.normal(0, 60), y - 6 - r.uniform(0, 40), 5, 3, 0, 6.283, 7), .95, edge=1) for _ in range(26)]
     else:
         put(e, halflog(1), 540 - 235 - 60 * g, y, h=262, rot=-6 * g, lit=1.); put(e, halflog(-1), 540 + 235 + 60 * g, y, h=262, rot=6 * g, lit=1.); coins_(e, 540, y + 14, 90 * on('gold', 2.2, -.3), 200); q = on('letter', 1., -.4); q > 0 and put(e, rolled(), 610, y - 96 * q, h=92 * min(1, q * 2), rot=-12, mid=True, lit=1.05)

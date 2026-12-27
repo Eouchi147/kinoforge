@@ -1,1 +1,1 @@
-{"from": "drawn-story-trench.mp4", "fps": 24, "frames": 2303, "old": 2303, "cut": [["new", 0, 162], ["old", 162, 255], ["new", 255, 899], ["old", 899, 1239], ["new", 1239, 1694], ["old", 1694, 2303]]}
+{"from": "drawn-story-trench.mp4", "fps": 24, "frames": 2303, "old": 2303, "cut": [["old", 0, 443], ["new", 443, 742], ["old", 742, 2303]]}

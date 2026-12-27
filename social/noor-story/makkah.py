@@ -5,7 +5,7 @@ hm = lambda X, Z: dem(X, Z, 'makkah', look=20, rough=3)
 def valley(e, day, up=120, hz=560, sun=(-.7, .4, -.3), tone=(.06, 1.), east=0, z=-1700, f_=1500, **q): V = View(east, ground(hm, east, z) + up, z, 0, hz, f_); heaven(e, V, day, f.t, .5, seed=7, **q); land(e, V, hm, sun=sun, near=20, far=16000, haze=14000, tone=tone); return V
 @pic(push=(1, 1.05, 540, 850))
 def _(e, u):
-    def A(e): room(e, .52, 1200, win=(840, 520, 120, 170), day=.7, seed=4); bowl(e, 420, 1340, 210, 1.); [e.fill(arc(420 + 40 * i - 60, 1192 + 6 * (i % 2), 26, 9, .5 * i, .5 * i + 6.283, 20), .4, edge=2) for i in range(4)]
+    def A(e): room(e, .52, 1200, win=(840, 520, 120, 170), day=.7, seed=4, view=lambda g: yardview(840, 700, 80, 1., f.t)(g), beam=False); bowl(e, 830, 1290, 120, .8); bowl(e, 130, 1262, 100, .7); bowl(e, 420, 1340, 210, 1.); [e.fill(arc(420 + 40 * i - 60, 1192 + 6 * (i % 2), 26, 9, .5 * i, .5 * i + 6.283, 20), .4, edge=2) for i in range(4)]
     def B2(e): soil(e, .84, .0, 30, 4); put(e, prop('chain'), 500, 640, h=190, rot=28, mid=True); put(e, prop('chain'), 620, 900, h=190, rot=-17, mid=True); put(e, stick(), 300, 880, h=760, rot=38, mid=True)
     def C(e): V = View(0, 1.7, .4 * u, 0, 720, 1350); heaven(e, V, .10, f.t, .3, stars=1., seed=5, moon=(260, 260)); flat(e, V, tone=(.03, .42)); street(e, V, 5.0, 8, .42, 9); pass
     if on('drove', 1., -.7) > 0: turn(e, 'drove', B2, C, 1.1, -.7)
@@ -50,8 +50,8 @@ def _(e, u):
 def _(e, u): V = View(0, 1.8, 0, 0, 730, 1350); heaven(e, V, .9, f.t, .5, seed=11); flat(e, V, tone=(.25, 1.)); kaaba(e, V, 0, 34, .9); r = np.random.default_rng(4); [stand(e, V, G, chunk(i % 5), r.uniform(-13, 13), z, r.uniform(.4, .9), rot=r.uniform(-20, 20), lit=.95) for i, z in enumerate(np.linspace(32, 22, 26))]; crowd(e, V, G, 62, (-9, 9), (8, 20), 3, 1.75, (.14, .5))
 @pic(push=(1, 1.08, 540, 640))
 def _(e, u):
-    def A(e): wellup(e, 230, 540, 600, .9, f.t)
-    def B2(e): boards(e, .56, (260, 460, 760)); put(e, shirt(), 540, 780, h=1000, rot=4, mid=True)
+    def A(e): drywell(e, u, f.t)
+    def B2(e): granary(e, u, f.t)
     def C(e): V = View(0, 1.8, 0, 0, 760, 1350); heaven(e, V, .9, f.t, .5, seed=11); flat(e, V, tone=(.25, 1.)); kaaba(e, V, 0, 27, 1.)
     if on('now', 1., -.5) > 0: turn(e, 'now', B2, C, 1.1, -.5)
     else: turn(e, 'power', A, B2, 1.1, -.6)
