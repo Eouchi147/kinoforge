@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "What would you do?",
+"duration": 1.35,
+"heard": "What would you do?",
+"words": [
+[
+0.0,
+0.22,
+"What"
+],
+[
+0.22,
+0.34,
+"would"
+],
+[
+0.34,
+0.46,
+"you"
+],
+[
+0.46,
+0.62,
+"do?"
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "She climbed a hill to look. Is anybody there? Nobody.",
+"duration": 4.22,
+"heard": "She climbed a hill to look. Is anybody there? Nobody.",
+"words": [
+[
+0.0,
+0.42,
+"She"
+],
+[
+0.42,
+0.72,
+"climbed"
+],
+[
+0.72,
+0.88,
+"a"
+],
+[
+0.88,
+1.06,
+"hill"
+],
+[
+1.06,
+1.2,
+"to"
+],
+[
+1.2,
+1.44,
+"look."
+],
+[
+2.0,
+2.1,
+"Is"
+],
+[
+2.1,
+2.38,
+"anybody"
+],
+[
+2.38,
+2.64,
+"there?"
+],
+[
+3.3,
+3.7,
+"Nobody."
+]
+]
+}

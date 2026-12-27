@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "A river. A thirsty town. One pin.",
+"duration": 3.46,
+"heard": "A river, a thirsty town, one pin.",
+"words": [
+[
+0.0,
+0.38,
+"A"
+],
+[
+0.38,
+0.6,
+"river,"
+],
+[
+1.14,
+1.22,
+"a"
+],
+[
+1.22,
+1.52,
+"thirsty"
+],
+[
+1.52,
+1.98,
+"town,"
+],
+[
+2.54,
+2.72,
+"one"
+],
+[
+2.72,
+3.06,
+"pin."
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "The cleverest machine in the city stopped. The donkeys never did.",
+"duration": 4.36,
+"heard": "The cleverest machine in the city stopped. The donkeys never did.",
+"words": [
+[
+0.0,
+0.1,
+"The"
+],
+[
+0.1,
+0.7,
+"cleverest"
+],
+[
+0.7,
+1.1,
+"machine"
+],
+[
+1.1,
+1.26,
+"in"
+],
+[
+1.26,
+1.36,
+"the"
+],
+[
+1.36,
+1.62,
+"city"
+],
+[
+1.62,
+2.08,
+"stopped."
+],
+[
+2.74,
+2.8,
+"The"
+],
+[
+2.8,
+3.24,
+"donkeys"
+],
+[
+3.24,
+3.66,
+"never"
+],
+[
+3.66,
+3.94,
+"did."
+]
+]
+}

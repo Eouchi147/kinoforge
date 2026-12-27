@@ -1,0 +1,23 @@
+{
+"voice": "d",
+"text": "Papa did. Oops.",
+"duration": 1.64,
+"heard": "Papa did. Oops!",
+"words": [
+[
+0.0,
+0.3,
+"Papa"
+],
+[
+0.3,
+0.52,
+"did."
+],
+[
+0.9,
+1.04,
+"Oops!"
+]
+]
+}

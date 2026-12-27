@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "A king cut this into a hill, to catch the sun.",
+"duration": 3.19,
+"heard": "A king cut this into a hill to catch the sun.",
+"words": [
+[
+0.0,
+0.08,
+"A"
+],
+[
+0.08,
+0.4,
+"king"
+],
+[
+0.4,
+0.72,
+"cut"
+],
+[
+0.72,
+0.96,
+"this"
+],
+[
+0.96,
+1.2,
+"into"
+],
+[
+1.2,
+1.38,
+"a"
+],
+[
+1.38,
+1.68,
+"hill"
+],
+[
+1.68,
+1.98,
+"to"
+],
+[
+1.98,
+2.26,
+"catch"
+],
+[
+2.26,
+2.5,
+"the"
+],
+[
+2.5,
+2.76,
+"sun."
+]
+]
+}

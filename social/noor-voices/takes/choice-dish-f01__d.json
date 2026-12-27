@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Now everyone is looking at you. What would you do?",
+"duration": 3.25,
+"heard": "Now everyone is looking at you. What would you do?",
+"words": [
+[
+0.0,
+0.46,
+"Now"
+],
+[
+0.46,
+0.82,
+"everyone"
+],
+[
+0.82,
+1.02,
+"is"
+],
+[
+1.02,
+1.22,
+"looking"
+],
+[
+1.22,
+1.42,
+"at"
+],
+[
+1.42,
+1.58,
+"you."
+],
+[
+2.12,
+2.34,
+"What"
+],
+[
+2.34,
+2.46,
+"would"
+],
+[
+2.46,
+2.6,
+"you"
+],
+[
+2.6,
+2.8,
+"do?"
+]
+]
+}

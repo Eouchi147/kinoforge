@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Now it is time to pray. And first, Papa washes.",
+"duration": 3.89,
+"heard": "Now it is time to pray, and first, papa washes.",
+"words": [
+[
+0.0,
+0.5,
+"Now"
+],
+[
+0.5,
+0.8,
+"it"
+],
+[
+0.8,
+0.92,
+"is"
+],
+[
+0.92,
+1.12,
+"time"
+],
+[
+1.12,
+1.28,
+"to"
+],
+[
+1.28,
+1.56,
+"pray,"
+],
+[
+1.98,
+2.12,
+"and"
+],
+[
+2.12,
+2.48,
+"first,"
+],
+[
+2.78,
+3.06,
+"papa"
+],
+[
+3.06,
+3.4,
+"washes."
+]
+]
+}

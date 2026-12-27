@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "Down. Up! Down. Up! Hey. Down.",
+"duration": 4.01,
+"heard": "Down up down up. Hey down",
+"words": [
+[
+0.0,
+0.54,
+"Down"
+],
+[
+0.54,
+1.24,
+"up"
+],
+[
+1.24,
+1.8,
+"down"
+],
+[
+1.8,
+2.46,
+"up."
+],
+[
+2.52,
+2.92,
+"Hey"
+],
+[
+2.92,
+3.5,
+"down"
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "But after an \"ee\" sound, the same L turns light.",
+"duration": 3.91,
+"heard": "But after an E sound, the same L turns light.",
+"words": [
+[
+0.0,
+0.38,
+"But"
+],
+[
+0.38,
+0.64,
+"after"
+],
+[
+0.64,
+0.82,
+"an"
+],
+[
+0.82,
+1.16,
+"E"
+],
+[
+1.16,
+1.56,
+"sound,"
+],
+[
+1.98,
+2.08,
+"the"
+],
+[
+2.08,
+2.44,
+"same"
+],
+[
+2.44,
+2.78,
+"L"
+],
+[
+2.78,
+3.06,
+"turns"
+],
+[
+3.06,
+3.38,
+"light."
+]
+]
+}

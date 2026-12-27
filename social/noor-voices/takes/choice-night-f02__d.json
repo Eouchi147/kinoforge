@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "He does not know about the cows. What would you do?",
+"duration": 3.18,
+"heard": "He does not know about the cows. What would you do?",
+"words": [
+[
+0.0,
+0.42,
+"He"
+],
+[
+0.42,
+0.54,
+"does"
+],
+[
+0.54,
+0.72,
+"not"
+],
+[
+0.72,
+0.9,
+"know"
+],
+[
+0.9,
+1.06,
+"about"
+],
+[
+1.06,
+1.2,
+"the"
+],
+[
+1.2,
+1.6,
+"cows."
+],
+[
+2.1,
+2.32,
+"What"
+],
+[
+2.32,
+2.46,
+"would"
+],
+[
+2.46,
+2.58,
+"you"
+],
+[
+2.58,
+2.76,
+"do?"
+]
+]
+}

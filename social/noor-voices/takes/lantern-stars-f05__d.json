@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "They looked up. One star. Two stars. Is that all?",
+"duration": 4.88,
+"heard": "They looked up. One star, two stars? Is that all?",
+"words": [
+[
+0.0,
+0.42,
+"They"
+],
+[
+0.42,
+0.62,
+"looked"
+],
+[
+0.62,
+0.86,
+"up."
+],
+[
+1.62,
+1.8,
+"One"
+],
+[
+1.8,
+2.16,
+"star,"
+],
+[
+2.86,
+3.06,
+"two"
+],
+[
+3.06,
+3.42,
+"stars?"
+],
+[
+3.84,
+4.0,
+"Is"
+],
+[
+4.0,
+4.16,
+"that"
+],
+[
+4.16,
+4.36,
+"all?"
+]
+]
+}

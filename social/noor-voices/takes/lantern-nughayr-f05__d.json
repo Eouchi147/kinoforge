@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "And he listened. And the boy felt a little bit better.",
+"duration": 3.19,
+"heard": "and he listened, and the boy felt a little bit better.",
+"words": [
+[
+0.0,
+0.4,
+"and"
+],
+[
+0.4,
+0.48,
+"he"
+],
+[
+0.48,
+0.82,
+"listened,"
+],
+[
+1.54,
+1.66,
+"and"
+],
+[
+1.66,
+1.76,
+"the"
+],
+[
+1.76,
+1.94,
+"boy"
+],
+[
+1.94,
+2.18,
+"felt"
+],
+[
+2.18,
+2.3,
+"a"
+],
+[
+2.3,
+2.46,
+"little"
+],
+[
+2.46,
+2.6,
+"bit"
+],
+[
+2.6,
+2.84,
+"better."
+]
+]
+}

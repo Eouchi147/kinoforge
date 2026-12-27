@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "So let's say it one last time, together.",
+"duration": 2.78,
+"heard": "So let's say it one last time, together.",
+"words": [
+[
+0.0,
+0.38,
+"So"
+],
+[
+0.38,
+0.66,
+"let's"
+],
+[
+0.66,
+0.78,
+"say"
+],
+[
+0.78,
+0.88,
+"it"
+],
+[
+0.88,
+1.12,
+"one"
+],
+[
+1.12,
+1.42,
+"last"
+],
+[
+1.42,
+1.8,
+"time,"
+],
+[
+2.04,
+2.26,
+"together."
+]
+]
+}

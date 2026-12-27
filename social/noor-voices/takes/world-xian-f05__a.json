@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "A mosque does not need a dome. It needs a direction.",
+"duration": 3.66,
+"heard": "A mosque does not need a dome. It needs a direction.",
+"words": [
+[
+0.0,
+0.1,
+"A"
+],
+[
+0.1,
+0.44,
+"mosque"
+],
+[
+0.44,
+0.72,
+"does"
+],
+[
+0.72,
+1.0,
+"not"
+],
+[
+1.0,
+1.26,
+"need"
+],
+[
+1.26,
+1.36,
+"a"
+],
+[
+1.36,
+1.66,
+"dome."
+],
+[
+2.1,
+2.2,
+"It"
+],
+[
+2.2,
+2.46,
+"needs"
+],
+[
+2.46,
+2.6,
+"a"
+],
+[
+2.6,
+3.02,
+"direction."
+]
+]
+}

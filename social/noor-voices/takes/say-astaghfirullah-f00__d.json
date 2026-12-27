@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Your aunt sees your new haircut, and gasps this.",
+"duration": 3.52,
+"heard": "Your aunt sees your new haircut and gasps this.",
+"words": [
+[
+0.0,
+0.4,
+"Your"
+],
+[
+0.4,
+0.64,
+"aunt"
+],
+[
+0.64,
+0.9,
+"sees"
+],
+[
+0.9,
+1.08,
+"your"
+],
+[
+1.08,
+1.22,
+"new"
+],
+[
+1.22,
+1.62,
+"haircut"
+],
+[
+1.62,
+2.1,
+"and"
+],
+[
+2.1,
+2.78,
+"gasps"
+],
+[
+2.78,
+2.96,
+"this."
+]
+]
+}

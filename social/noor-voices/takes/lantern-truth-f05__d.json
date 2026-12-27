@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "And where is that ladder now? She ate that too!",
+"duration": 3.65,
+"heard": "And where is that ladder now? She ate that too!",
+"words": [
+[
+0.0,
+0.42,
+"And"
+],
+[
+0.42,
+0.72,
+"where"
+],
+[
+0.72,
+0.92,
+"is"
+],
+[
+0.92,
+1.1,
+"that"
+],
+[
+1.1,
+1.38,
+"ladder"
+],
+[
+1.38,
+1.7,
+"now?"
+],
+[
+2.18,
+2.44,
+"She"
+],
+[
+2.44,
+2.7,
+"ate"
+],
+[
+2.7,
+2.88,
+"that"
+],
+[
+2.88,
+3.18,
+"too!"
+]
+]
+}

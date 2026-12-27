@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "And a kiss is mercy. Small, and a little bit wet.",
+"duration": 4.14,
+"heard": "and a kiss is mercy, small and a little bit wet.",
+"words": [
+[
+0.0,
+0.38,
+"and"
+],
+[
+0.38,
+0.46,
+"a"
+],
+[
+0.46,
+0.74,
+"kiss"
+],
+[
+0.74,
+1.26,
+"is"
+],
+[
+1.26,
+1.62,
+"mercy,"
+],
+[
+1.98,
+2.6,
+"small"
+],
+[
+2.6,
+3.06,
+"and"
+],
+[
+3.06,
+3.14,
+"a"
+],
+[
+3.14,
+3.32,
+"little"
+],
+[
+3.32,
+3.5,
+"bit"
+],
+[
+3.5,
+3.72,
+"wet."
+]
+]
+}

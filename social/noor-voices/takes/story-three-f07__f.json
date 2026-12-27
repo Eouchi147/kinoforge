@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "The second man gave the same answer.",
+"duration": 2.35,
+"heard": "The second man gave the same answer.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.66,
+"second"
+],
+[
+0.66,
+0.98,
+"man"
+],
+[
+0.98,
+1.26,
+"gave"
+],
+[
+1.26,
+1.42,
+"the"
+],
+[
+1.42,
+1.64,
+"same"
+],
+[
+1.64,
+1.94,
+"answer."
+]
+]
+}

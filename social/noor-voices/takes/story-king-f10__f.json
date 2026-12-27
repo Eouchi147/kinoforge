@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "Give back their presents, he said.",
+"duration": 2.37,
+"heard": "Give back their presence,\" he said.",
+"words": [
+[
+0.0,
+0.38,
+"Give"
+],
+[
+0.38,
+0.6,
+"back"
+],
+[
+0.6,
+0.78,
+"their"
+],
+[
+0.78,
+1.56,
+"presence,\""
+],
+[
+1.56,
+1.72,
+"he"
+],
+[
+1.72,
+1.92,
+"said."
+]
+]
+}

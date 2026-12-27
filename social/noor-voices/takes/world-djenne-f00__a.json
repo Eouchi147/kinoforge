@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "Every year, the rain tries to take this mosque away.",
+"duration": 3.29,
+"heard": "Every year, the rain tries to take this mosque away.",
+"words": [
+[
+0.0,
+0.24,
+"Every"
+],
+[
+0.24,
+0.62,
+"year,"
+],
+[
+0.8,
+0.92,
+"the"
+],
+[
+0.92,
+1.2,
+"rain"
+],
+[
+1.2,
+1.48,
+"tries"
+],
+[
+1.48,
+1.68,
+"to"
+],
+[
+1.68,
+1.96,
+"take"
+],
+[
+1.96,
+2.18,
+"this"
+],
+[
+2.18,
+2.58,
+"mosque"
+],
+[
+2.58,
+2.9,
+"away."
+]
+]
+}

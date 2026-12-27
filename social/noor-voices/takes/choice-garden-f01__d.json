@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "Then a new verse comes down.",
+"duration": 1.68,
+"heard": "then a new verse comes down.",
+"words": [
+[
+0.0,
+0.26,
+"then"
+],
+[
+0.26,
+0.38,
+"a"
+],
+[
+0.38,
+0.52,
+"new"
+],
+[
+0.52,
+0.74,
+"verse"
+],
+[
+0.74,
+0.98,
+"comes"
+],
+[
+0.98,
+1.24,
+"down."
+]
+]
+}

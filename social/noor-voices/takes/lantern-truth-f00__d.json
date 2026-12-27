@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "Somebody ate the honey cake. All of it!",
+"duration": 2.88,
+"heard": "Somebody ate the honey cake. All of it!",
+"words": [
+[
+0.0,
+0.52,
+"Somebody"
+],
+[
+0.52,
+0.86,
+"ate"
+],
+[
+0.86,
+1.08,
+"the"
+],
+[
+1.08,
+1.2,
+"honey"
+],
+[
+1.2,
+1.5,
+"cake."
+],
+[
+1.9,
+2.18,
+"All"
+],
+[
+2.18,
+2.36,
+"of"
+],
+[
+2.36,
+2.52,
+"it!"
+]
+]
+}

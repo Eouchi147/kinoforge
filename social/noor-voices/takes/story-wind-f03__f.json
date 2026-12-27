@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "And the cloud came closer.",
+"duration": 1.62,
+"heard": "and the cloud came closer.",
+"words": [
+[
+0.0,
+0.2,
+"and"
+],
+[
+0.2,
+0.28,
+"the"
+],
+[
+0.28,
+0.54,
+"cloud"
+],
+[
+0.54,
+0.76,
+"came"
+],
+[
+0.76,
+1.04,
+"closer."
+]
+]
+}

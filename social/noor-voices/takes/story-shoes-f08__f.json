@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Leave yours there too. And leave the whole day inside them.",
+"duration": 3.6,
+"heard": "Leave yours there, too, and leave the whole day inside them.",
+"words": [
+[
+0.0,
+0.44,
+"Leave"
+],
+[
+0.44,
+0.58,
+"yours"
+],
+[
+0.58,
+0.82,
+"there,"
+],
+[
+0.96,
+1.04,
+"too,"
+],
+[
+1.68,
+1.76,
+"and"
+],
+[
+1.76,
+1.92,
+"leave"
+],
+[
+1.92,
+2.08,
+"the"
+],
+[
+2.08,
+2.4,
+"whole"
+],
+[
+2.4,
+2.66,
+"day"
+],
+[
+2.66,
+3.0,
+"inside"
+],
+[
+3.0,
+3.24,
+"them."
+]
+]
+}

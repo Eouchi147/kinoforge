@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "Down I went again.",
+"duration": 1.34,
+"heard": "Down I went again.",
+"words": [
+[
+0.0,
+0.28,
+"Down"
+],
+[
+0.28,
+0.44,
+"I"
+],
+[
+0.44,
+0.56,
+"went"
+],
+[
+0.56,
+0.84,
+"again."
+]
+]
+}

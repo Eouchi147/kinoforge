@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "Miaow. Somebody is thirsty.",
+"duration": 2.29,
+"heard": "Meow. Somebody is thirsty.",
+"words": [
+[
+0.0,
+0.34,
+"Meow."
+],
+[
+0.78,
+1.24,
+"Somebody"
+],
+[
+1.24,
+1.46,
+"is"
+],
+[
+1.46,
+1.66,
+"thirsty."
+]
+]
+}

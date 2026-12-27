@@ -1,0 +1,23 @@
+{
+"voice": "d",
+"text": "Shake! A spoon.",
+"duration": 1.62,
+"heard": "shake a spoon.",
+"words": [
+[
+0.0,
+0.38,
+"shake"
+],
+[
+0.38,
+0.8,
+"a"
+],
+[
+0.8,
+1.02,
+"spoon."
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "An angel asks three men: what do you want most?",
+"duration": 3.71,
+"heard": "An angel asks three men, what do you want most?",
+"words": [
+[
+0.0,
+0.42,
+"An"
+],
+[
+0.42,
+0.7,
+"angel"
+],
+[
+0.7,
+1.1,
+"asks"
+],
+[
+1.1,
+1.44,
+"three"
+],
+[
+1.44,
+1.74,
+"men,"
+],
+[
+2.26,
+2.52,
+"what"
+],
+[
+2.52,
+2.62,
+"do"
+],
+[
+2.62,
+2.72,
+"you"
+],
+[
+2.72,
+2.94,
+"want"
+],
+[
+2.94,
+3.18,
+"most?"
+]
+]
+}

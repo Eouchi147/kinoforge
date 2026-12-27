@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "Now say it, and mean it.",
+"duration": 1.79,
+"heard": "Now say it and mean it.",
+"words": [
+[
+0.0,
+0.24,
+"Now"
+],
+[
+0.24,
+0.52,
+"say"
+],
+[
+0.52,
+0.68,
+"it"
+],
+[
+0.68,
+1.0,
+"and"
+],
+[
+1.0,
+1.2,
+"mean"
+],
+[
+1.2,
+1.38,
+"it."
+]
+]
+}

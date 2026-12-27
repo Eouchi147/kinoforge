@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "He laughed, and he said: this one is for that one!",
+"duration": 4.01,
+"heard": "He laughed, and he said, This one is for that one.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.74,
+"laughed,"
+],
+[
+1.06,
+1.16,
+"and"
+],
+[
+1.16,
+1.28,
+"he"
+],
+[
+1.28,
+1.54,
+"said,"
+],
+[
+2.02,
+2.36,
+"This"
+],
+[
+2.36,
+2.6,
+"one"
+],
+[
+2.6,
+2.88,
+"is"
+],
+[
+2.88,
+3.06,
+"for"
+],
+[
+3.06,
+3.38,
+"that"
+],
+[
+3.38,
+3.64,
+"one."
+]
+]
+}

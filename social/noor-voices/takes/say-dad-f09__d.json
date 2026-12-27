@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "The last word: those who lost their way.",
+"duration": 3.2,
+"heard": "The last word, those who lost their way.",
+"words": [
+[
+0.0,
+0.42,
+"The"
+],
+[
+0.42,
+0.68,
+"last"
+],
+[
+0.68,
+0.9,
+"word,"
+],
+[
+1.46,
+1.76,
+"those"
+],
+[
+1.76,
+2.04,
+"who"
+],
+[
+2.04,
+2.34,
+"lost"
+],
+[
+2.34,
+2.58,
+"their"
+],
+[
+2.58,
+2.8,
+"way."
+]
+]
+}

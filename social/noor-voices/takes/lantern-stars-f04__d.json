@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Come with me, said Grandpa. And bring your little lantern.",
+"duration": 3.58,
+"heard": "Come with me,\" said Grandpa, and bring your little lantern.",
+"words": [
+[
+0.0,
+0.44,
+"Come"
+],
+[
+0.44,
+0.6,
+"with"
+],
+[
+0.6,
+0.96,
+"me,\""
+],
+[
+0.96,
+1.18,
+"said"
+],
+[
+1.18,
+1.48,
+"Grandpa,"
+],
+[
+2.02,
+2.26,
+"and"
+],
+[
+2.26,
+2.44,
+"bring"
+],
+[
+2.44,
+2.58,
+"your"
+],
+[
+2.58,
+2.78,
+"little"
+],
+[
+2.78,
+3.1,
+"lantern."
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "You thought of something too, just now. What was it?",
+"duration": 3.46,
+"heard": "You thought of something, too, just now. What was it?",
+"words": [
+[
+0.0,
+0.4,
+"You"
+],
+[
+0.4,
+0.58,
+"thought"
+],
+[
+0.58,
+0.7,
+"of"
+],
+[
+0.7,
+0.96,
+"something,"
+],
+[
+1.14,
+1.32,
+"too,"
+],
+[
+1.66,
+1.78,
+"just"
+],
+[
+1.78,
+2.06,
+"now."
+],
+[
+2.54,
+2.8,
+"What"
+],
+[
+2.8,
+3.02,
+"was"
+],
+[
+3.02,
+3.2,
+"it?"
+]
+]
+}

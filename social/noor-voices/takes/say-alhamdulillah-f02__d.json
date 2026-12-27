@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "Did you hear the breath in the middle?",
+"duration": 2.27,
+"heard": "Did you hear the breath in the middle?",
+"words": [
+[
+0.0,
+0.4,
+"Did"
+],
+[
+0.4,
+0.52,
+"you"
+],
+[
+0.52,
+0.7,
+"hear"
+],
+[
+0.7,
+0.84,
+"the"
+],
+[
+0.84,
+1.16,
+"breath"
+],
+[
+1.16,
+1.58,
+"in"
+],
+[
+1.58,
+1.68,
+"the"
+],
+[
+1.68,
+1.86,
+"middle?"
+]
+]
+}

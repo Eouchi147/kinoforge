@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "One more thing. Say sorry to the fish. Sorry, fish. Blub.",
+"duration": 5.18,
+"heard": "One more thing. Say sorry to the fish. Sorry, fish. Blub.",
+"words": [
+[
+0.0,
+0.4,
+"One"
+],
+[
+0.4,
+0.54,
+"more"
+],
+[
+0.54,
+0.8,
+"thing."
+],
+[
+1.38,
+1.54,
+"Say"
+],
+[
+1.54,
+1.86,
+"sorry"
+],
+[
+1.86,
+2.0,
+"to"
+],
+[
+2.0,
+2.1,
+"the"
+],
+[
+2.1,
+2.42,
+"fish."
+],
+[
+2.78,
+3.18,
+"Sorry,"
+],
+[
+3.54,
+3.84,
+"fish."
+],
+[
+4.3,
+4.72,
+"Blub."
+]
+]
+}

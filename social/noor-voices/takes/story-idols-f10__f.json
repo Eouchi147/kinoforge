@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "You can be right, and still say: my dear father.",
+"duration": 3.76,
+"heard": "You can be right and still say, my dear father.",
+"words": [
+[
+0.0,
+0.38,
+"You"
+],
+[
+0.38,
+0.5,
+"can"
+],
+[
+0.5,
+0.64,
+"be"
+],
+[
+0.64,
+0.96,
+"right"
+],
+[
+0.96,
+1.48,
+"and"
+],
+[
+1.48,
+1.78,
+"still"
+],
+[
+1.78,
+2.16,
+"say,"
+],
+[
+2.54,
+2.8,
+"my"
+],
+[
+2.8,
+2.98,
+"dear"
+],
+[
+2.98,
+3.32,
+"father."
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "The man said: this dog feels just like I felt!",
+"duration": 3.81,
+"heard": "The man said, this dog feels just like I felt.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.58,
+"man"
+],
+[
+0.58,
+0.9,
+"said,"
+],
+[
+1.4,
+1.72,
+"this"
+],
+[
+1.72,
+1.96,
+"dog"
+],
+[
+1.96,
+2.28,
+"feels"
+],
+[
+2.28,
+2.72,
+"just"
+],
+[
+2.72,
+3.0,
+"like"
+],
+[
+3.0,
+3.14,
+"I"
+],
+[
+3.14,
+3.38,
+"felt."
+]
+]
+}

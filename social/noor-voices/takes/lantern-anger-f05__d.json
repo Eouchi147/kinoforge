@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "Still there? Then lie down, he said.",
+"duration": 3.2,
+"heard": "Still there? Then lie down, he said.",
+"words": [
+[
+0.0,
+0.44,
+"Still"
+],
+[
+0.44,
+0.66,
+"there?"
+],
+[
+1.26,
+1.56,
+"Then"
+],
+[
+1.56,
+1.84,
+"lie"
+],
+[
+1.84,
+2.14,
+"down,"
+],
+[
+2.46,
+2.56,
+"he"
+],
+[
+2.56,
+2.82,
+"said."
+]
+]
+}

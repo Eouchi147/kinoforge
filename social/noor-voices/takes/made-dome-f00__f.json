@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "There are clay jars hidden in this dome. Dozens of them.",
+"duration": 3.93,
+"heard": "There are clay jars hidden in the stone, dozens of them.",
+"words": [
+[
+0.0,
+0.4,
+"There"
+],
+[
+0.4,
+0.5,
+"are"
+],
+[
+0.5,
+0.82,
+"clay"
+],
+[
+0.82,
+1.2,
+"jars"
+],
+[
+1.2,
+1.54,
+"hidden"
+],
+[
+1.54,
+1.74,
+"in"
+],
+[
+1.74,
+1.88,
+"the"
+],
+[
+1.88,
+2.04,
+"stone,"
+],
+[
+2.56,
+3.14,
+"dozens"
+],
+[
+3.14,
+3.44,
+"of"
+],
+[
+3.44,
+3.58,
+"them."
+]
+]
+}

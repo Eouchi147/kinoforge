@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Before that, it was winter, and a pot of olive oil.",
+"duration": 3.27,
+"heard": "Before that, it was winter and a pot of olive oil.",
+"words": [
+[
+0.0,
+0.44,
+"Before"
+],
+[
+0.44,
+0.72,
+"that,"
+],
+[
+1.02,
+1.14,
+"it"
+],
+[
+1.14,
+1.26,
+"was"
+],
+[
+1.26,
+1.58,
+"winter"
+],
+[
+1.58,
+1.98,
+"and"
+],
+[
+1.98,
+2.06,
+"a"
+],
+[
+2.06,
+2.3,
+"pot"
+],
+[
+2.3,
+2.42,
+"of"
+],
+[
+2.42,
+2.6,
+"olive"
+],
+[
+2.6,
+2.84,
+"oil."
+]
+]
+}

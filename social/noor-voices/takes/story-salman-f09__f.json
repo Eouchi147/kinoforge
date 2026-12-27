@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "Then he saw the sign, and he wept.",
+"duration": 2.92,
+"heard": "Then he saw the sign, and he wept.",
+"words": [
+[
+0.0,
+0.5,
+"Then"
+],
+[
+0.5,
+0.7,
+"he"
+],
+[
+0.7,
+0.88,
+"saw"
+],
+[
+0.88,
+1.02,
+"the"
+],
+[
+1.02,
+1.36,
+"sign,"
+],
+[
+1.92,
+1.96,
+"and"
+],
+[
+1.96,
+2.08,
+"he"
+],
+[
+2.08,
+2.44,
+"wept."
+]
+]
+}

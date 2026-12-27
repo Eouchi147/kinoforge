@@ -1,0 +1,18 @@
+{
+"voice": "d",
+"text": "Now you.",
+"duration": 1.25,
+"heard": "Now you.",
+"words": [
+[
+0.0,
+0.3,
+"Now"
+],
+[
+0.3,
+0.52,
+"you."
+]
+]
+}

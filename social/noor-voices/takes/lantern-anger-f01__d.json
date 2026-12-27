@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "And inside the girl, a storm woke up. Grrr.",
+"duration": 3.84,
+"heard": "And inside the girl, a storm woke up. Grr.",
+"words": [
+[
+0.0,
+0.4,
+"And"
+],
+[
+0.4,
+0.76,
+"inside"
+],
+[
+0.76,
+0.98,
+"the"
+],
+[
+0.98,
+1.24,
+"girl,"
+],
+[
+1.58,
+1.68,
+"a"
+],
+[
+1.68,
+2.02,
+"storm"
+],
+[
+2.02,
+2.26,
+"woke"
+],
+[
+2.26,
+2.54,
+"up."
+],
+[
+3.0,
+3.52,
+"Grr."
+]
+]
+}

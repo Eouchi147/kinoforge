@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "So say it well. And say it with the prayer.",
+"duration": 3.2,
+"heard": "So say it well, and say it with the prayer.",
+"words": [
+[
+0.0,
+0.42,
+"So"
+],
+[
+0.42,
+0.62,
+"say"
+],
+[
+0.62,
+0.72,
+"it"
+],
+[
+0.72,
+0.9,
+"well,"
+],
+[
+1.54,
+1.94,
+"and"
+],
+[
+1.94,
+2.2,
+"say"
+],
+[
+2.2,
+2.3,
+"it"
+],
+[
+2.3,
+2.42,
+"with"
+],
+[
+2.42,
+2.54,
+"the"
+],
+[
+2.54,
+2.78,
+"prayer."
+]
+]
+}

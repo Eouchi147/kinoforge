@@ -1,0 +1,23 @@
+{
+"voice": "d",
+"text": "See you tomorrow.",
+"duration": 1.24,
+"heard": "See you tomorrow!",
+"words": [
+[
+0.0,
+0.24,
+"See"
+],
+[
+0.24,
+0.3,
+"you"
+],
+[
+0.3,
+0.48,
+"tomorrow!"
+]
+]
+}

@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "Dinner is ready. What do you say?",
+"duration": 2.48,
+"heard": "Dinner is ready. What do you say?",
+"words": [
+[
+0.0,
+0.5,
+"Dinner"
+],
+[
+0.5,
+0.72,
+"is"
+],
+[
+0.72,
+0.98,
+"ready."
+],
+[
+1.54,
+1.7,
+"What"
+],
+[
+1.7,
+1.78,
+"do"
+],
+[
+1.78,
+1.86,
+"you"
+],
+[
+1.86,
+2.06,
+"say?"
+]
+]
+}

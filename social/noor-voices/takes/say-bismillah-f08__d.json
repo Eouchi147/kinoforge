@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "The boy said: I have eaten like that ever since.",
+"duration": 3.68,
+"heard": "The boy said, I have eaten like that ever since.",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.56,
+"boy"
+],
+[
+0.56,
+0.84,
+"said,"
+],
+[
+1.38,
+1.74,
+"I"
+],
+[
+1.74,
+1.88,
+"have"
+],
+[
+1.88,
+2.12,
+"eaten"
+],
+[
+2.12,
+2.38,
+"like"
+],
+[
+2.38,
+2.64,
+"that"
+],
+[
+2.64,
+2.98,
+"ever"
+],
+[
+2.98,
+3.3,
+"since."
+]
+]
+}

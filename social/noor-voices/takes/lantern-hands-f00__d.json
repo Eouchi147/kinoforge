@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "SQUISH! Who stepped on my elephant?",
+"duration": 2.56,
+"heard": "Squish! Who stepped on my elephant?",
+"words": [
+[
+0.0,
+0.7,
+"Squish!"
+],
+[
+1.08,
+1.26,
+"Who"
+],
+[
+1.26,
+1.48,
+"stepped"
+],
+[
+1.48,
+1.66,
+"on"
+],
+[
+1.66,
+1.8,
+"my"
+],
+[
+1.8,
+2.1,
+"elephant?"
+]
+]
+}

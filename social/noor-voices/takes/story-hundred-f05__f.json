@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Look at your food and your drink. They have not changed.",
+"duration": 3.42,
+"heard": "Look at your food and your drink. They have not changed.",
+"words": [
+[
+0.0,
+0.42,
+"Look"
+],
+[
+0.42,
+0.52,
+"at"
+],
+[
+0.52,
+0.6,
+"your"
+],
+[
+0.6,
+1.0,
+"food"
+],
+[
+1.0,
+1.18,
+"and"
+],
+[
+1.18,
+1.3,
+"your"
+],
+[
+1.3,
+1.58,
+"drink."
+],
+[
+2.04,
+2.2,
+"They"
+],
+[
+2.2,
+2.32,
+"have"
+],
+[
+2.32,
+2.56,
+"not"
+],
+[
+2.56,
+2.9,
+"changed."
+]
+]
+}

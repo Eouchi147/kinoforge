@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "His name is Zechariah. A prophet, and a carpenter.",
+"duration": 3.93,
+"heard": "His name is Zechariah, a prophet and a carpenter.",
+"words": [
+[
+0.0,
+0.36,
+"His"
+],
+[
+0.36,
+0.68,
+"name"
+],
+[
+0.68,
+0.96,
+"is"
+],
+[
+0.96,
+1.72,
+"Zechariah,"
+],
+[
+2.04,
+2.26,
+"a"
+],
+[
+2.26,
+2.64,
+"prophet"
+],
+[
+2.64,
+3.12,
+"and"
+],
+[
+3.12,
+3.2,
+"a"
+],
+[
+3.2,
+3.54,
+"carpenter."
+]
+]
+}

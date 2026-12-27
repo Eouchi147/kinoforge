@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "He sawed it open. Gold. And a letter.",
+"duration": 3.04,
+"heard": "He saw it open, gold and a letter.",
+"words": [
+[
+0.0,
+0.38,
+"He"
+],
+[
+0.38,
+0.64,
+"saw"
+],
+[
+0.64,
+0.76,
+"it"
+],
+[
+0.76,
+1.02,
+"open,"
+],
+[
+1.42,
+1.86,
+"gold"
+],
+[
+1.86,
+2.42,
+"and"
+],
+[
+2.42,
+2.54,
+"a"
+],
+[
+2.54,
+2.68,
+"letter."
+]
+]
+}

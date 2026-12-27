@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "Try it. It feels funny. That is normal.",
+"duration": 3.21,
+"heard": "Try it. It feels funny. That is normal.",
+"words": [
+[
+0.0,
+0.5,
+"Try"
+],
+[
+0.5,
+0.68,
+"it."
+],
+[
+0.92,
+1.06,
+"It"
+],
+[
+1.06,
+1.26,
+"feels"
+],
+[
+1.26,
+1.54,
+"funny."
+],
+[
+2.02,
+2.34,
+"That"
+],
+[
+2.34,
+2.48,
+"is"
+],
+[
+2.48,
+2.74,
+"normal."
+]
+]
+}

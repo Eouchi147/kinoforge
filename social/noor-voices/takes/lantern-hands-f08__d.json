@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "But my elephant was still flat.",
+"duration": 2.61,
+"heard": "but my elephant was still flat.",
+"words": [
+[
+0.0,
+0.42,
+"but"
+],
+[
+0.42,
+0.56,
+"my"
+],
+[
+0.56,
+1.0,
+"elephant"
+],
+[
+1.0,
+1.46,
+"was"
+],
+[
+1.46,
+1.76,
+"still"
+],
+[
+1.76,
+2.1,
+"flat."
+]
+]
+}

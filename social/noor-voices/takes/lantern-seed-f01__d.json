@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "It is too small, said her brother.",
+"duration": 2.58,
+"heard": "It is too small,\" said her brother.",
+"words": [
+[
+0.0,
+0.4,
+"It"
+],
+[
+0.4,
+0.54,
+"is"
+],
+[
+0.54,
+0.8,
+"too"
+],
+[
+0.8,
+1.5,
+"small,\""
+],
+[
+1.5,
+1.72,
+"said"
+],
+[
+1.72,
+1.86,
+"her"
+],
+[
+1.86,
+2.08,
+"brother."
+]
+]
+}

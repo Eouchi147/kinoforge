@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "We took a wrong turn, they say. This is not ours.",
+"duration": 3.68,
+"heard": "We took a wrong turn, they say. This is not ours.",
+"words": [
+[
+0.0,
+0.38,
+"We"
+],
+[
+0.38,
+0.52,
+"took"
+],
+[
+0.52,
+0.62,
+"a"
+],
+[
+0.62,
+0.8,
+"wrong"
+],
+[
+0.8,
+1.14,
+"turn,"
+],
+[
+1.36,
+1.54,
+"they"
+],
+[
+1.54,
+1.78,
+"say."
+],
+[
+2.28,
+2.46,
+"This"
+],
+[
+2.46,
+2.58,
+"is"
+],
+[
+2.58,
+2.82,
+"not"
+],
+[
+2.82,
+3.16,
+"ours."
+]
+]
+}

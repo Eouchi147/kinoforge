@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "One day is long enough to change sides.",
+"duration": 2.82,
+"heard": "One day is long enough to change sides.",
+"words": [
+[
+0.0,
+0.44,
+"One"
+],
+[
+0.44,
+0.7,
+"day"
+],
+[
+0.7,
+0.96,
+"is"
+],
+[
+0.96,
+1.24,
+"long"
+],
+[
+1.24,
+1.48,
+"enough"
+],
+[
+1.48,
+1.7,
+"to"
+],
+[
+1.7,
+1.98,
+"change"
+],
+[
+1.98,
+2.34,
+"sides."
+]
+]
+}

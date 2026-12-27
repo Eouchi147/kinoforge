@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "The whole phrase, one more time.",
+"duration": 2.39,
+"heard": "the whole phrase one more time.",
+"words": [
+[
+0.0,
+0.4,
+"the"
+],
+[
+0.4,
+0.6,
+"whole"
+],
+[
+0.6,
+0.94,
+"phrase"
+],
+[
+0.94,
+1.58,
+"one"
+],
+[
+1.58,
+1.74,
+"more"
+],
+[
+1.74,
+2.0,
+"time."
+]
+]
+}

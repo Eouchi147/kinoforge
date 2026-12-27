@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "She reads it out to her council.",
+"duration": 2.05,
+"heard": "She reads it out to her counsel.",
+"words": [
+[
+0.0,
+0.42,
+"She"
+],
+[
+0.42,
+0.7,
+"reads"
+],
+[
+0.7,
+0.82,
+"it"
+],
+[
+0.82,
+0.98,
+"out"
+],
+[
+0.98,
+1.16,
+"to"
+],
+[
+1.16,
+1.26,
+"her"
+],
+[
+1.26,
+1.56,
+"counsel."
+]
+]
+}

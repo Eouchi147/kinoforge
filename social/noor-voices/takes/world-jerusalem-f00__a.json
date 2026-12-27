@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "This kitchen opened in 1552. It is still cooking.",
+"duration": 4.36,
+"heard": "This kitchen opened in 1552. It is still cooking.",
+"words": [
+[
+0.0,
+0.2,
+"This"
+],
+[
+0.2,
+0.52,
+"kitchen"
+],
+[
+0.52,
+0.94,
+"opened"
+],
+[
+0.94,
+1.18,
+"in"
+],
+[
+1.18,
+2.36,
+"1552."
+],
+[
+2.88,
+3.0,
+"It"
+],
+[
+3.0,
+3.14,
+"is"
+],
+[
+3.14,
+3.48,
+"still"
+],
+[
+3.48,
+3.86,
+"cooking."
+]
+]
+}

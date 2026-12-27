@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "She laughed. One block. Two blocks.",
+"duration": 3.17,
+"heard": "She laughed. One block, two blocks.",
+"words": [
+[
+0.0,
+0.4,
+"She"
+],
+[
+0.4,
+0.66,
+"laughed."
+],
+[
+1.32,
+1.44,
+"One"
+],
+[
+1.44,
+1.74,
+"block,"
+],
+[
+2.16,
+2.4,
+"two"
+],
+[
+2.4,
+2.7,
+"blocks."
+]
+]
+}

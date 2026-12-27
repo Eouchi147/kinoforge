@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "That day is not here yet. So let's say it well.",
+"duration": 3.18,
+"heard": "That day is not here yet, so let's say it well.",
+"words": [
+[
+0.0,
+0.42,
+"That"
+],
+[
+0.42,
+0.64,
+"day"
+],
+[
+0.64,
+0.78,
+"is"
+],
+[
+0.78,
+0.96,
+"not"
+],
+[
+0.96,
+1.18,
+"here"
+],
+[
+1.18,
+1.44,
+"yet,"
+],
+[
+1.78,
+2.12,
+"so"
+],
+[
+2.12,
+2.4,
+"let's"
+],
+[
+2.4,
+2.52,
+"say"
+],
+[
+2.52,
+2.62,
+"it"
+],
+[
+2.62,
+2.8,
+"well."
+]
+]
+}

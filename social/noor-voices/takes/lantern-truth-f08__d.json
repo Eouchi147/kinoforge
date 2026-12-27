@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "I know, said Grandma. It is on your chin.",
+"duration": 3.17,
+"heard": "I know, said Grandma. It is on your chin.",
+"words": [
+[
+0.0,
+0.38,
+"I"
+],
+[
+0.38,
+0.58,
+"know,"
+],
+[
+0.94,
+1.08,
+"said"
+],
+[
+1.08,
+1.34,
+"Grandma."
+],
+[
+1.96,
+2.06,
+"It"
+],
+[
+2.06,
+2.18,
+"is"
+],
+[
+2.18,
+2.32,
+"on"
+],
+[
+2.32,
+2.44,
+"your"
+],
+[
+2.44,
+2.7,
+"chin."
+]
+]
+}

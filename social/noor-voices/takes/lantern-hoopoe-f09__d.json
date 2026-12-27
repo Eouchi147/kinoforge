@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "When you are late, say what happened. Just say the truth.",
+"duration": 3.29,
+"heard": "When you are late, say what happened. Just say the truth.",
+"words": [
+[
+0.0,
+0.4,
+"When"
+],
+[
+0.4,
+0.5,
+"you"
+],
+[
+0.5,
+0.6,
+"are"
+],
+[
+0.6,
+0.84,
+"late,"
+],
+[
+1.2,
+1.36,
+"say"
+],
+[
+1.36,
+1.5,
+"what"
+],
+[
+1.5,
+1.84,
+"happened."
+],
+[
+2.16,
+2.4,
+"Just"
+],
+[
+2.4,
+2.56,
+"say"
+],
+[
+2.56,
+2.68,
+"the"
+],
+[
+2.68,
+2.92,
+"truth."
+]
+]
+}

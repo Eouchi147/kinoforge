@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "There were three of us that day.",
+"duration": 1.94,
+"heard": "There were three of us that day.",
+"words": [
+[
+0.0,
+0.42,
+"There"
+],
+[
+0.42,
+0.56,
+"were"
+],
+[
+0.56,
+0.84,
+"three"
+],
+[
+0.84,
+1.0,
+"of"
+],
+[
+1.0,
+1.16,
+"us"
+],
+[
+1.16,
+1.36,
+"that"
+],
+[
+1.36,
+1.6,
+"day."
+]
+]
+}

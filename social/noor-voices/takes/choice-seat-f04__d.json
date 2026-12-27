@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "So come in, even late. The back row is still inside.",
+"duration": 4.06,
+"heard": "So come in, even late. The back row is still inside.",
+"words": [
+[
+0.0,
+0.4,
+"So"
+],
+[
+0.4,
+0.62,
+"come"
+],
+[
+0.62,
+0.8,
+"in,"
+],
+[
+1.04,
+1.26,
+"even"
+],
+[
+1.26,
+1.54,
+"late."
+],
+[
+2.1,
+2.2,
+"The"
+],
+[
+2.2,
+2.48,
+"back"
+],
+[
+2.48,
+2.7,
+"row"
+],
+[
+2.7,
+2.92,
+"is"
+],
+[
+2.92,
+3.16,
+"still"
+],
+[
+3.16,
+3.44,
+"inside."
+]
+]
+}

@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "Climb, climb, climb. Giddy up!",
+"duration": 3.39,
+"heard": "Climb climb climb giddy up",
+"words": [
+[
+0.0,
+0.72,
+"Climb"
+],
+[
+0.72,
+1.24,
+"climb"
+],
+[
+1.24,
+1.84,
+"climb"
+],
+[
+1.84,
+2.78,
+"giddy"
+],
+[
+2.78,
+2.94,
+"up"
+]
+]
+}

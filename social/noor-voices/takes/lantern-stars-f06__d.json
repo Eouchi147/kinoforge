@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Now, said Grandpa, put out your light. Whoo. Wait. Wait.",
+"duration": 4.97,
+"heard": "Now,\" said Grandpa, put out your light. Whew! Wait! Wait!",
+"words": [
+[
+0.0,
+0.74,
+"Now,\""
+],
+[
+0.74,
+0.98,
+"said"
+],
+[
+0.98,
+1.28,
+"Grandpa,"
+],
+[
+1.76,
+1.98,
+"put"
+],
+[
+1.98,
+2.14,
+"out"
+],
+[
+2.14,
+2.3,
+"your"
+],
+[
+2.3,
+2.56,
+"light."
+],
+[
+3.1,
+3.28,
+"Whew!"
+],
+[
+3.7,
+3.96,
+"Wait!"
+],
+[
+4.34,
+4.5,
+"Wait!"
+]
+]
+}

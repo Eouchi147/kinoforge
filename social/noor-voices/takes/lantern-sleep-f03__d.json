@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "Shake! The cat! Miaow!",
+"duration": 2.21,
+"heard": "Shake the cat. Meow.",
+"words": [
+[
+0.0,
+0.36,
+"Shake"
+],
+[
+0.36,
+0.7,
+"the"
+],
+[
+0.7,
+0.98,
+"cat."
+],
+[
+1.38,
+1.58,
+"Meow."
+]
+]
+}

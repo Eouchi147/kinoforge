@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "Breathe in. Your blood just took the long way round.",
+"duration": 3.56,
+"heard": "Breathe in. Your blood just took the long way around.",
+"words": [
+[
+0.0,
+0.48,
+"Breathe"
+],
+[
+0.48,
+0.8,
+"in."
+],
+[
+1.26,
+1.36,
+"Your"
+],
+[
+1.36,
+1.62,
+"blood"
+],
+[
+1.62,
+1.86,
+"just"
+],
+[
+1.86,
+2.02,
+"took"
+],
+[
+2.02,
+2.14,
+"the"
+],
+[
+2.14,
+2.5,
+"long"
+],
+[
+2.5,
+2.74,
+"way"
+],
+[
+2.74,
+3.02,
+"around."
+]
+]
+}

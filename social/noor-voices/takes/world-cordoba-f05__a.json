@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "He never went home. So he built one.",
+"duration": 2.51,
+"heard": "He never went home, so he built one.",
+"words": [
+[
+0.0,
+0.1,
+"He"
+],
+[
+0.1,
+0.34,
+"never"
+],
+[
+0.34,
+0.56,
+"went"
+],
+[
+0.56,
+0.9,
+"home,"
+],
+[
+1.32,
+1.48,
+"so"
+],
+[
+1.48,
+1.62,
+"he"
+],
+[
+1.62,
+1.84,
+"built"
+],
+[
+1.84,
+2.08,
+"one."
+]
+]
+}

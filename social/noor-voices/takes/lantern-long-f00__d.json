@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Look! A mountain! Oh. It is Papa. He is praying.",
+"duration": 4.66,
+"heard": "Look a mountain. Oh, it is Papa. He is praying",
+"words": [
+[
+0.0,
+0.52,
+"Look"
+],
+[
+0.52,
+0.98,
+"a"
+],
+[
+0.98,
+1.3,
+"mountain."
+],
+[
+1.62,
+2.1,
+"Oh,"
+],
+[
+2.32,
+2.62,
+"it"
+],
+[
+2.62,
+2.74,
+"is"
+],
+[
+2.74,
+3.04,
+"Papa."
+],
+[
+3.34,
+3.9,
+"He"
+],
+[
+3.9,
+4.02,
+"is"
+],
+[
+4.02,
+4.32,
+"praying"
+]
+]
+}

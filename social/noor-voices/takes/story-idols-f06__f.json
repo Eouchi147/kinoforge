@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "Now the son could say anything.",
+"duration": 2.48,
+"heard": "Now, the sun could say anything.",
+"words": [
+[
+0.0,
+0.5,
+"Now,"
+],
+[
+0.78,
+0.88,
+"the"
+],
+[
+0.88,
+1.12,
+"sun"
+],
+[
+1.12,
+1.28,
+"could"
+],
+[
+1.28,
+1.52,
+"say"
+],
+[
+1.52,
+1.84,
+"anything."
+]
+]
+}

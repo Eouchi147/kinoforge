@@ -1,0 +1,43 @@
+{
+"voice": "d",
+"text": "So get it wrong. And try again.",
+"duration": 2.65,
+"heard": "So get it wrong and try again.",
+"words": [
+[
+0.0,
+0.42,
+"So"
+],
+[
+0.42,
+0.58,
+"get"
+],
+[
+0.58,
+0.68,
+"it"
+],
+[
+0.68,
+0.92,
+"wrong"
+],
+[
+0.92,
+1.62,
+"and"
+],
+[
+1.62,
+1.86,
+"try"
+],
+[
+1.86,
+2.16,
+"again."
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "The moon! Everybody hugged everybody. And Grandpa's head got a kiss.",
+"duration": 4.67,
+"heard": "The moon! Everybody hugged everybody, and grandpa's head got a kiss.",
+"words": [
+[
+0.0,
+0.36,
+"The"
+],
+[
+0.36,
+0.66,
+"moon!"
+],
+[
+1.14,
+1.56,
+"Everybody"
+],
+[
+1.56,
+2.0,
+"hugged"
+],
+[
+2.0,
+2.42,
+"everybody,"
+],
+[
+2.96,
+3.06,
+"and"
+],
+[
+3.06,
+3.52,
+"grandpa's"
+],
+[
+3.52,
+3.66,
+"head"
+],
+[
+3.66,
+3.84,
+"got"
+],
+[
+3.84,
+3.96,
+"a"
+],
+[
+3.96,
+4.12,
+"kiss."
+]
+]
+}

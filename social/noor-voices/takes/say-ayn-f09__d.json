@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "You use it every day. It is the letter O.",
+"duration": 3.63,
+"heard": "You use it every day. It is the letter O.",
+"words": [
+[
+0.0,
+0.5,
+"You"
+],
+[
+0.5,
+0.76,
+"use"
+],
+[
+0.76,
+0.92,
+"it"
+],
+[
+0.92,
+1.34,
+"every"
+],
+[
+1.34,
+1.62,
+"day."
+],
+[
+2.04,
+2.42,
+"It"
+],
+[
+2.42,
+2.58,
+"is"
+],
+[
+2.58,
+2.74,
+"the"
+],
+[
+2.74,
+2.92,
+"letter"
+],
+[
+2.92,
+3.24,
+"O."
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Hold the M, like you are humming. Now you.",
+"duration": 3.41,
+"heard": "Hold the M like you are humming. Now you.",
+"words": [
+[
+0.0,
+0.48,
+"Hold"
+],
+[
+0.48,
+0.68,
+"the"
+],
+[
+0.68,
+0.98,
+"M"
+],
+[
+0.98,
+1.38,
+"like"
+],
+[
+1.38,
+1.52,
+"you"
+],
+[
+1.52,
+1.62,
+"are"
+],
+[
+1.62,
+1.96,
+"humming."
+],
+[
+2.4,
+2.68,
+"Now"
+],
+[
+2.68,
+2.98,
+"you."
+]
+]
+}

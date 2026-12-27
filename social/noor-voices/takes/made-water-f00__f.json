@@ -1,0 +1,38 @@
+{
+"voice": "f",
+"text": "In this town, the wheels cry.",
+"duration": 2.24,
+"heard": "In this town, the wheels cry.",
+"words": [
+[
+0.0,
+0.2,
+"In"
+],
+[
+0.2,
+0.4,
+"this"
+],
+[
+0.4,
+0.72,
+"town,"
+],
+[
+1.1,
+1.2,
+"the"
+],
+[
+1.2,
+1.44,
+"wheels"
+],
+[
+1.44,
+1.74,
+"cry."
+]
+]
+}

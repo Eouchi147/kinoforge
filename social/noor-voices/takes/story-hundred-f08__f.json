@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "He said: I know that God has power over everything.",
+"duration": 3.89,
+"heard": "He said, I know that God has power over everything.",
+"words": [
+[
+0.0,
+0.42,
+"He"
+],
+[
+0.42,
+0.64,
+"said,"
+],
+[
+1.12,
+1.38,
+"I"
+],
+[
+1.38,
+1.66,
+"know"
+],
+[
+1.66,
+1.88,
+"that"
+],
+[
+1.88,
+2.12,
+"God"
+],
+[
+2.12,
+2.34,
+"has"
+],
+[
+2.34,
+2.72,
+"power"
+],
+[
+2.72,
+3.0,
+"over"
+],
+[
+3.0,
+3.46,
+"everything."
+]
+]
+}

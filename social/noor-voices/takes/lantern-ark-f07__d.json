@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Everybody out! Oh. Look who is here. Puff. Puff. Puff.",
+"duration": 4.61,
+"heard": "Everybody out. Oh look who is here puff puff puff",
+"words": [
+[
+0.0,
+0.52,
+"Everybody"
+],
+[
+0.52,
+0.82,
+"out."
+],
+[
+1.08,
+1.34,
+"Oh"
+],
+[
+1.34,
+2.1,
+"look"
+],
+[
+2.1,
+2.24,
+"who"
+],
+[
+2.24,
+2.36,
+"is"
+],
+[
+2.36,
+2.56,
+"here"
+],
+[
+2.56,
+3.06,
+"puff"
+],
+[
+3.06,
+3.66,
+"puff"
+],
+[
+3.66,
+4.08,
+"puff"
+]
+]
+}

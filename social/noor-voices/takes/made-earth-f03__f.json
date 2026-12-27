@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Because the earth is round, and it bends away from you.",
+"duration": 3.25,
+"heard": "because the earth is round and it bends away from you.",
+"words": [
+[
+0.0,
+0.46,
+"because"
+],
+[
+0.46,
+0.64,
+"the"
+],
+[
+0.64,
+0.88,
+"earth"
+],
+[
+0.88,
+1.06,
+"is"
+],
+[
+1.06,
+1.46,
+"round"
+],
+[
+1.46,
+1.92,
+"and"
+],
+[
+1.92,
+2.0,
+"it"
+],
+[
+2.0,
+2.32,
+"bends"
+],
+[
+2.32,
+2.56,
+"away"
+],
+[
+2.56,
+2.86,
+"from"
+],
+[
+2.86,
+2.98,
+"you."
+]
+]
+}

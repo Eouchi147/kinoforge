@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "The rock moved. Somebody did know.",
+"duration": 3.04,
+"heard": "The rock moved. Somebody did know.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.64,
+"rock"
+],
+[
+0.64,
+1.06,
+"moved."
+],
+[
+1.56,
+1.96,
+"Somebody"
+],
+[
+1.96,
+2.34,
+"did"
+],
+[
+2.34,
+2.64,
+"know."
+]
+]
+}

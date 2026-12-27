@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "This letter has a name. It means eye.",
+"duration": 3.17,
+"heard": "This letter has a name. It means I.",
+"words": [
+[
+0.0,
+0.44,
+"This"
+],
+[
+0.44,
+0.68,
+"letter"
+],
+[
+0.68,
+0.92,
+"has"
+],
+[
+0.92,
+1.04,
+"a"
+],
+[
+1.04,
+1.42,
+"name."
+],
+[
+1.78,
+1.9,
+"It"
+],
+[
+1.9,
+2.2,
+"means"
+],
+[
+2.2,
+2.68,
+"I."
+]
+]
+}

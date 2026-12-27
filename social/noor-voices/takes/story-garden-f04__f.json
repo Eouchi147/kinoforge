@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "One sentence, at the gate.",
+"duration": 1.99,
+"heard": "one sentence at the gate.",
+"words": [
+[
+0.0,
+0.26,
+"one"
+],
+[
+0.26,
+0.6,
+"sentence"
+],
+[
+0.6,
+1.14,
+"at"
+],
+[
+1.14,
+1.26,
+"the"
+],
+[
+1.26,
+1.44,
+"gate."
+]
+]
+}

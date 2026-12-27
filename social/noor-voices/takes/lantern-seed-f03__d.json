@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "It is too late, said everybody.",
+"duration": 2.37,
+"heard": "It is too late, said everybody.",
+"words": [
+[
+0.0,
+0.4,
+"It"
+],
+[
+0.4,
+0.54,
+"is"
+],
+[
+0.54,
+0.78,
+"too"
+],
+[
+0.78,
+1.08,
+"late,"
+],
+[
+1.42,
+1.52,
+"said"
+],
+[
+1.52,
+1.86,
+"everybody."
+]
+]
+}

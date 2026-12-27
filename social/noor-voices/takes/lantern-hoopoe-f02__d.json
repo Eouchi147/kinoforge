@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "He had better have a good reason, said the king.",
+"duration": 3.1,
+"heard": "He had better have a good reason, said the king.",
+"words": [
+[
+0.0,
+0.44,
+"He"
+],
+[
+0.44,
+0.62,
+"had"
+],
+[
+0.62,
+0.84,
+"better"
+],
+[
+0.84,
+1.0,
+"have"
+],
+[
+1.0,
+1.1,
+"a"
+],
+[
+1.1,
+1.4,
+"good"
+],
+[
+1.4,
+1.84,
+"reason,"
+],
+[
+2.14,
+2.34,
+"said"
+],
+[
+2.34,
+2.48,
+"the"
+],
+[
+2.48,
+2.68,
+"king."
+]
+]
+}

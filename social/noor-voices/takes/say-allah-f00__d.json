@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "One day, nobody on earth will say this word.",
+"duration": 3.38,
+"heard": "One day, nobody on Earth will say this word.",
+"words": [
+[
+0.0,
+0.46,
+"One"
+],
+[
+0.46,
+0.78,
+"day,"
+],
+[
+1.16,
+1.66,
+"nobody"
+],
+[
+1.66,
+1.92,
+"on"
+],
+[
+1.92,
+2.16,
+"Earth"
+],
+[
+2.16,
+2.34,
+"will"
+],
+[
+2.34,
+2.52,
+"say"
+],
+[
+2.52,
+2.72,
+"this"
+],
+[
+2.72,
+2.92,
+"word."
+]
+]
+}

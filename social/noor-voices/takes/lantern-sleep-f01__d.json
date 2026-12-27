@@ -1,0 +1,23 @@
+{
+"voice": "d",
+"text": "Shake! A sock.",
+"duration": 1.45,
+"heard": "Shake a sock.",
+"words": [
+[
+0.0,
+0.38,
+"Shake"
+],
+[
+0.38,
+0.78,
+"a"
+],
+[
+0.78,
+0.94,
+"sock."
+]
+]
+}

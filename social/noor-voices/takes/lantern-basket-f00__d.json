@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "Shhh. There is a baby in this box.",
+"duration": 2.95,
+"heard": "Shh. There is a baby in this box.",
+"words": [
+[
+0.0,
+0.5,
+"Shh."
+],
+[
+1.0,
+1.18,
+"There"
+],
+[
+1.18,
+1.32,
+"is"
+],
+[
+1.32,
+1.4,
+"a"
+],
+[
+1.4,
+1.78,
+"baby"
+],
+[
+1.78,
+2.02,
+"in"
+],
+[
+2.02,
+2.18,
+"this"
+],
+[
+2.18,
+2.48,
+"box."
+]
+]
+}

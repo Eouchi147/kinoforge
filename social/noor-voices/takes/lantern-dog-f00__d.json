@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "Hah, hah, hah, hah. This dog is very, very, very thirsty.",
+"duration": 5.59,
+"heard": "Ha ha ha ha this dog is very very very thirsty",
+"words": [
+[
+0.0,
+0.56,
+"Ha"
+],
+[
+0.56,
+0.92,
+"ha"
+],
+[
+0.92,
+1.36,
+"ha"
+],
+[
+1.36,
+1.52,
+"ha"
+],
+[
+1.52,
+2.2,
+"this"
+],
+[
+2.2,
+2.46,
+"dog"
+],
+[
+2.46,
+2.64,
+"is"
+],
+[
+2.64,
+3.12,
+"very"
+],
+[
+3.12,
+3.76,
+"very"
+],
+[
+3.76,
+4.64,
+"very"
+],
+[
+4.64,
+5.06,
+"thirsty"
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Then she said: shhh! To herself! She had heard something.",
+"duration": 4.53,
+"heard": "Then she said, shh, to herself, she had heard something.",
+"words": [
+[
+0.0,
+0.44,
+"Then"
+],
+[
+0.44,
+0.62,
+"she"
+],
+[
+0.62,
+0.88,
+"said,"
+],
+[
+1.2,
+1.66,
+"shh,"
+],
+[
+1.9,
+2.0,
+"to"
+],
+[
+2.0,
+2.46,
+"herself,"
+],
+[
+3.02,
+3.28,
+"she"
+],
+[
+3.28,
+3.38,
+"had"
+],
+[
+3.38,
+3.6,
+"heard"
+],
+[
+3.6,
+3.94,
+"something."
+]
+]
+}

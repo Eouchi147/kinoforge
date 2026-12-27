@@ -1,0 +1,33 @@
+{
+"voice": "a",
+"text": "These stairs killed an emperor.",
+"duration": 2.51,
+"heard": "These stares killed an emperor.",
+"words": [
+[
+0.0,
+0.22,
+"These"
+],
+[
+0.22,
+0.8,
+"stares"
+],
+[
+0.8,
+1.26,
+"killed"
+],
+[
+1.26,
+1.54,
+"an"
+],
+[
+1.54,
+1.88,
+"emperor."
+]
+]
+}

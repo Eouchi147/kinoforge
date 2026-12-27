@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "People were once arrested for selling this. Coffee.",
+"duration": 3.25,
+"heard": "People were once arrested for selling this. Coffee.",
+"words": [
+[
+0.0,
+0.48,
+"People"
+],
+[
+0.48,
+0.66,
+"were"
+],
+[
+0.66,
+0.84,
+"once"
+],
+[
+0.84,
+1.3,
+"arrested"
+],
+[
+1.3,
+1.54,
+"for"
+],
+[
+1.54,
+1.78,
+"selling"
+],
+[
+1.78,
+2.08,
+"this."
+],
+[
+2.56,
+2.82,
+"Coffee."
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Go to the window. What shape is the moon tonight?",
+"duration": 3.33,
+"heard": "Go to the window. What shape is the moon tonight?",
+"words": [
+[
+0.0,
+0.36,
+"Go"
+],
+[
+0.36,
+0.46,
+"to"
+],
+[
+0.46,
+0.54,
+"the"
+],
+[
+0.54,
+0.78,
+"window."
+],
+[
+1.42,
+1.72,
+"What"
+],
+[
+1.72,
+2.0,
+"shape"
+],
+[
+2.0,
+2.2,
+"is"
+],
+[
+2.2,
+2.32,
+"the"
+],
+[
+2.32,
+2.5,
+"moon"
+],
+[
+2.5,
+2.82,
+"tonight?"
+]
+]
+}

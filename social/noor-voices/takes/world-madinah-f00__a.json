@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "One night this roof leaked, and gave away a secret.",
+"duration": 3.37,
+"heard": "One night, this roof leaked and gave away a secret.",
+"words": [
+[
+0.0,
+0.22,
+"One"
+],
+[
+0.22,
+0.44,
+"night,"
+],
+[
+0.58,
+0.68,
+"this"
+],
+[
+0.68,
+1.0,
+"roof"
+],
+[
+1.0,
+1.44,
+"leaked"
+],
+[
+1.44,
+1.84,
+"and"
+],
+[
+1.84,
+2.12,
+"gave"
+],
+[
+2.12,
+2.34,
+"away"
+],
+[
+2.34,
+2.5,
+"a"
+],
+[
+2.5,
+2.84,
+"secret."
+]
+]
+}

@@ -1,0 +1,18 @@
+{
+"voice": "a",
+"text": "Towards Makkah.",
+"duration": 1.15,
+"heard": "towards Makka.",
+"words": [
+[
+0.0,
+0.26,
+"towards"
+],
+[
+0.26,
+0.76,
+"Makka."
+]
+]
+}

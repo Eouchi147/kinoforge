@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "He explained the hole only when they said goodbye.",
+"duration": 2.9,
+"heard": "He explained the whole only when they said goodbye.",
+"words": [
+[
+0.0,
+0.36,
+"He"
+],
+[
+0.36,
+0.72,
+"explained"
+],
+[
+0.72,
+0.9,
+"the"
+],
+[
+0.9,
+1.16,
+"whole"
+],
+[
+1.16,
+1.64,
+"only"
+],
+[
+1.64,
+1.82,
+"when"
+],
+[
+1.82,
+1.96,
+"they"
+],
+[
+1.96,
+2.14,
+"said"
+],
+[
+2.14,
+2.36,
+"goodbye."
+]
+]
+}

@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "Whose life did you wish for yesterday?",
+"duration": 2.49,
+"heard": "Whose life did you wish for yesterday?",
+"words": [
+[
+0.0,
+0.46,
+"Whose"
+],
+[
+0.46,
+0.76,
+"life"
+],
+[
+0.76,
+0.98,
+"did"
+],
+[
+0.98,
+1.1,
+"you"
+],
+[
+1.1,
+1.34,
+"wish"
+],
+[
+1.34,
+1.52,
+"for"
+],
+[
+1.52,
+1.82,
+"yesterday?"
+]
+]
+}
