@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, The Story: Joseph's shirt drawn again without a lamp, sticks, cushion or a view from inside the well (his family's camp and flock instead); the daylight on the mats left out under the words about the guests of Abraham; the coins in the log had lost 458 pictures on the farm, only those are drawn again; sounds chosen for ark, Job and the fire; post texts of seven Say It Right films. Cost 0.
 - Noor: draw.sh counts the pictures of every piece and draws a short piece again (inshallah had come out 10 s too short because one browser died); Say It Right quran (the book rests on its stand), days-12 shot 17 (houses instead of one lone palm) drawn again. Seven Say It Right films finished with sound. Cost: 0.
 - Noor: pictures of films not voiced yet checked for respect: about 40 pictures in 23 new Creations films and about 25 in 19 You Asked films changed (nothing stands for God, a prophet or a Companion; no lone lamp, sandal or crossed bars); sun and moon leave by themselves in Creations scenes that speak of God (namekit.js). Cost: 0.
 - Noor: films that opened too still move from the first frame (how-dry, -funeral, -friday, -late, -fast, -umrah, -visit, myth-jihad, myth-sharia); no footprints in how-umrah and how-visit any more; films of the old lane that opened dark get their light back (noor-launch/first.py, 11 films); story-elephant joined with its new picture. Free runners, 0 USD.

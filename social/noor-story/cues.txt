@@ -27,3 +27,6 @@ zakariya strings 0 0:whisper air 5:john page 6:made colour 8:comes click
 stone voices 2 2:drink drip 7:river page 8:river cup
 wind strings 3 4:wind air 5:goes swirl 7:falls drip
 bedouin voices 5 3:jumped click 5:prayer page 6:clean swirl
+ark strings 1 4:wave swirl 6:swallow drip 6:rest click
+ayyub strings 4 4:cool drip 5:healed colour 6:fall flutter
+fire voices 2 0:food cup 3:pieces click 7:threw air

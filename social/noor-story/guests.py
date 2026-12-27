@@ -14,7 +14,7 @@ def camp(e, day, stars):  # the whole camp of this house in the wide land: many 
 @pic(push=(1, 1.08, 540, 780))
 def _(e, u): meal(e, 1., max(0., 1 - u / 7))
 @pic(push=(1, 1.05, 760, 900))
-def _(e, u): tentin(e, f.t, .95, gap=(700, 1080, 1.), view=lambda g: (plain()(g), dust(g, 700, 900, 420, 180, .6 * max(0, 1 - u / 6), 2))); put(e, basket_(0.), 130, 1290, h=190, lit=.9); put(e, prop('jar'), 330, 1300, h=250, lit=.9); put(e, basket_(1.), 520, 1300, h=150, lit=.95)
+def _(e, u): tentin(e, f.t, .95, patch=False, gap=(700, 1080, 1.), view=lambda g: (plain()(g), dust(g, 700, 900, 420, 180, .6 * max(0, 1 - u / 6), 2))); put(e, basket_(0.), 130, 1290, h=190, lit=.9); put(e, prop('jar'), 330, 1300, h=250, lit=.9); put(e, basket_(1.), 520, 1300, h=150, lit=.95)
 @pic(push=(1, 1.06, 540, 850))
 def _(e, u):
     def A(e): room(e, .42, 1130, lamp=(520, 1080, 520, 1.05), t=f.t, seed=27, bricks=True); [put(e, boulder(), 300 + 95 * i, 1330 + 14 * (i % 2), h=130, lit=.7) for i in range(6)]; fire(e, 540, 1300, 300, f.t, 7); [e.line([(x, 1310), (x + d * 30, 880)], 12) for x, d in ((190, 1), (890, -1))]; e.line([(180, 950), (900, 944)], 13); put(e, joint(), 560, 946, h=230, mid=True, lit=1., sh=0, wash_=.3)
