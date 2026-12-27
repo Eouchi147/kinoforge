@@ -1,0 +1,823 @@
+{
+"film": "eid",
+"frames": 3138,
+"pictures": [
+{
+"shot": "home:dawn",
+"first": 0,
+"frames": 38
+},
+{
+"shot": "home:clock",
+"first": 38,
+"frames": 41
+},
+{
+"shot": "home:bowls",
+"first": 79,
+"frames": 67
+},
+{
+"shot": "home:plate",
+"first": 146,
+"frames": 66
+},
+{
+"shot": "court:night",
+"first": 212,
+"frames": 33
+},
+{
+"shot": "home:glass",
+"first": 245,
+"frames": 106
+},
+{
+"shot": "home:queue",
+"first": 351,
+"frames": 47
+},
+{
+"shot": "home:shoe",
+"first": 398,
+"frames": 46
+},
+{
+"shot": "home:iron",
+"first": 444,
+"frames": 60
+},
+{
+"shot": "home:dates",
+"first": 504,
+"frames": 66
+},
+{
+"shot": "home:dates2",
+"first": 570,
+"frames": 145
+},
+{
+"shot": "gift:bags",
+"first": 715,
+"frames": 86
+},
+{
+"shot": "gift:walk",
+"first": 801,
+"frames": 55
+},
+{
+"shot": "gift:door",
+"first": 856,
+"frames": 63
+},
+{
+"shot": "street:all",
+"first": 919,
+"frames": 51
+},
+{
+"shot": "street:gran",
+"first": 970,
+"frames": 39
+},
+{
+"shot": "street:pram",
+"first": 1009,
+"frames": 51
+},
+{
+"shot": "street:above",
+"first": 1060,
+"frames": 90
+},
+{
+"shot": "field:rows",
+"first": 1150,
+"frames": 52
+},
+{
+"shot": "work:truck",
+"first": 1202,
+"frames": 45
+},
+{
+"shot": "work:corridor",
+"first": 1247,
+"frames": 49
+},
+{
+"shot": "field:above",
+"first": 1296,
+"frames": 49
+},
+{
+"shot": "shore:verse",
+"first": 1345,
+"frames": 469
+},
+{
+"shot": "street:noise",
+"first": 1814,
+"frames": 38
+},
+{
+"shot": "town:lane",
+"first": 1852,
+"frames": 66
+},
+{
+"shot": "town:drum",
+"first": 1918,
+"frames": 78
+},
+{
+"shot": "city:day",
+"first": 1996,
+"frames": 78
+},
+{
+"shot": "table:shoes",
+"first": 2074,
+"frames": 31
+},
+{
+"shot": "table:cake",
+"first": 2105,
+"frames": 36
+},
+{
+"shot": "table:call",
+"first": 2141,
+"frames": 43
+},
+{
+"shot": "table:chair",
+"first": 2184,
+"frames": 64
+},
+{
+"shot": "table:window",
+"first": 2248,
+"frames": 110
+},
+{
+"shot": "town:road1",
+"first": 2358,
+"frames": 48
+},
+{
+"shot": "town:road2",
+"first": 2406,
+"frames": 37
+},
+{
+"shot": "street:two",
+"first": 2443,
+"frames": 30
+},
+{
+"shot": "street:home",
+"first": 2473,
+"frames": 62
+},
+{
+"shot": "table:pack",
+"first": 2535,
+"frames": 61
+},
+{
+"shot": "peaks:sky",
+"first": 2596,
+"frames": 72
+},
+{
+"shot": "keep:page",
+"first": 2668,
+"frames": 75
+},
+{
+"shot": "keep:rug",
+"first": 2743,
+"frames": 38
+},
+{
+"shot": "keep:coin",
+"first": 2781,
+"frames": 45
+},
+{
+"shot": "keep:plant",
+"first": 2826,
+"frames": 52
+},
+{
+"shot": "street:happy",
+"first": 2878,
+"frames": 25
+},
+{
+"shot": "city:end",
+"first": 2903,
+"frames": 235
+}
+],
+"voice": [
+{
+"take": "film-eid-000__fd",
+"a": 0.3,
+"b": 1.44,
+"at": 0.4
+},
+{
+"take": "film-eid-000__fd",
+"a": 1.58,
+"b": 3.11,
+"at": 1.68
+},
+{
+"take": "film-eid-000__fd",
+"a": 3.37,
+"b": 5.76,
+"at": 3.47
+},
+{
+"take": "film-eid-001__fd",
+"a": 0.31,
+"b": 2.83,
+"at": 6.28
+},
+{
+"take": "film-eid-001__fd",
+"a": 2.9,
+"b": 4.24,
+"at": 8.87
+},
+{
+"take": "film-eid-001__fd",
+"a": 4.28,
+"b": 6.36,
+"at": 10.25
+},
+{
+"take": "film-eid-001__fd",
+"a": 6.68,
+"b": 8.44,
+"at": 12.65
+},
+{
+"take": "film-eid-002__fd",
+"a": 0.28,
+"b": 1.98,
+"at": 14.83
+},
+{
+"take": "film-eid-002__fd",
+"a": 2.17,
+"b": 3.93,
+"at": 16.72
+},
+{
+"take": "film-eid-002__fd",
+"a": 4.03,
+"b": 6.43,
+"at": 18.58
+},
+{
+"take": "film-eid-002__fd",
+"a": 6.55,
+"b": 9.08,
+"at": 21.1
+},
+{
+"take": "film-eid-002__fd",
+"a": 9.39,
+"b": 11.75,
+"at": 23.94
+},
+{
+"take": "film-eid-003__fd",
+"a": 0.28,
+"b": 3.76,
+"at": 29.8
+},
+{
+"take": "film-eid-003__fd",
+"a": 4.08,
+"b": 6.13,
+"at": 33.6
+},
+{
+"take": "film-eid-003__fd",
+"a": 6.25,
+"b": 8.58,
+"at": 35.77
+},
+{
+"take": "film-eid-004__fd",
+"a": 0.28,
+"b": 2.16,
+"at": 38.52
+},
+{
+"take": "film-eid-004__fd",
+"a": 2.22,
+"b": 5.68,
+"at": 40.46
+},
+{
+"take": "film-eid-004__fd",
+"a": 6.15,
+"b": 9.45,
+"at": 44.39
+},
+{
+"take": "film-eid-005__fd",
+"a": 0.26,
+"b": 2.03,
+"at": 48.11
+},
+{
+"take": "film-eid-005__fd",
+"a": 2.45,
+"b": 4.03,
+"at": 50.3
+},
+{
+"take": "film-eid-005__fd",
+"a": 4.24,
+"b": 6.05,
+"at": 52.09
+},
+{
+"take": "film-eid-005__fd",
+"a": 6.36,
+"b": 8.21,
+"at": 54.21
+},
+{
+"take": "film-eid-006__fd",
+"a": 0.28,
+"b": 1.8,
+"at": 75.6
+},
+{
+"take": "film-eid-006__fd",
+"a": 1.99,
+"b": 4.58,
+"at": 77.31
+},
+{
+"take": "film-eid-006__fd",
+"a": 4.58,
+"b": 6.24,
+"at": 79.9
+},
+{
+"take": "film-eid-006__fd",
+"a": 6.41,
+"b": 7.73,
+"at": 81.73
+},
+{
+"take": "film-eid-006__fd",
+"a": 8.05,
+"b": 10.89,
+"at": 83.37
+},
+{
+"take": "film-eid-007__fd",
+"a": 0.24,
+"b": 2.79,
+"at": 86.63
+},
+{
+"take": "film-eid-007__fd",
+"a": 2.93,
+"b": 4.43,
+"at": 89.32
+},
+{
+"take": "film-eid-007__fd",
+"a": 4.82,
+"b": 7.26,
+"at": 91.21
+},
+{
+"take": "film-eid-007__fd",
+"a": 7.37,
+"b": 9.78,
+"at": 93.76
+},
+{
+"take": "film-eid-007__fd",
+"a": 10.07,
+"b": 11.65,
+"at": 96.46
+},
+{
+"take": "film-eid-008__fd",
+"a": 0.29,
+"b": 2.09,
+"at": 98.46
+},
+{
+"take": "film-eid-008__fd",
+"a": 2.09,
+"b": 3.58,
+"at": 100.26
+},
+{
+"take": "film-eid-008__fd",
+"a": 3.77,
+"b": 4.79,
+"at": 101.94
+},
+{
+"take": "film-eid-008__fd",
+"a": 5.1,
+"b": 7.24,
+"at": 103.27
+},
+{
+"take": "film-eid-009__fd",
+"a": 0.27,
+"b": 2.6,
+"at": 105.83
+},
+{
+"take": "film-eid-009__fd",
+"a": 2.61,
+"b": 5.52,
+"at": 108.17
+},
+{
+"take": "film-eid-009__fd",
+"a": 5.78,
+"b": 7.74,
+"at": 111.34
+},
+{
+"take": "film-eid-009__fd",
+"a": 7.9,
+"b": 11.43,
+"at": 113.46
+},
+{
+"take": "film-eid-009__fd",
+"a": 11.66,
+"b": 13.46,
+"at": 117.92
+},
+{
+"take": "film-eid-010__fd",
+"a": 0.27,
+"b": 0.95,
+"at": 120.14
+},
+{
+"take": "film-eid-010__fd",
+"a": 1.29,
+"b": 4.39,
+"at": 121.16
+}
+],
+"words": [
+{
+"a": 0.34,
+"b": 1.64,
+"en": "It is very early.",
+"ar": "الوقت مبكّر جدًّا.",
+"i": 0
+},
+{
+"a": 1.62,
+"b": 3.31,
+"en": "And something is missing.",
+"ar": "وهناك شيء ناقص.",
+"i": 1
+},
+{
+"a": 3.41,
+"b": 5.96,
+"en": "Nobody has to wake up to eat before the fast.",
+"ar": "لا أحد يحتاج أن يستيقظ للسحور.",
+"i": 2
+},
+{
+"a": 6.22,
+"b": 8.9,
+"en": "For thirty days, your stomach was empty,",
+"ar": "شهرًا كاملًا كان بطنك فارغًا،",
+"i": 3
+},
+{
+"a": 8.81,
+"b": 10.31,
+"en": "and something else was full.",
+"ar": "وشيء آخر فيك ممتلئًا.",
+"i": 4
+},
+{
+"a": 10.19,
+"b": 12.43,
+"en": "Today you can drink water in the sun.",
+"ar": "واليوم تشرب الماء في وضح النهار.",
+"i": 5
+},
+{
+"a": 12.59,
+"b": 14.51,
+"en": "And it feels a little bit strange.",
+"ar": "فتشعر بشيء من الغرابة.",
+"i": 6
+},
+{
+"a": 14.77,
+"b": 16.63,
+"en": "There is a queue for the bathroom.",
+"ar": "هناك طابور أمام الحمّام.",
+"i": 7
+},
+{
+"a": 16.66,
+"b": 18.58,
+"en": "Somebody can't find a shoe.",
+"ar": "وأحدهم لا يجد حذاءه.",
+"i": 8
+},
+{
+"a": 18.52,
+"b": 21.08,
+"en": "Your mother is ironing the same shirt again.",
+"ar": "وأمّك تكوي القميص نفسه مرة أخرى.",
+"i": 9
+},
+{
+"a": 21.04,
+"b": 23.73,
+"en": "And there are a few dates for everyone, before you go.",
+"ar": "ولكل واحد تمرات قبل الخروج.",
+"i": 10
+},
+{
+"a": 23.88,
+"b": 26.4,
+"en": "That is how he did it, peace be upon him.",
+"ar": "هكذا كان يفعل ﷺ.",
+"i": 11
+},
+{
+"a": 29.74,
+"b": 33.38,
+"en": "But first, a small gift for someone you may never meet.",
+"ar": "لكن أولًا، صدقة لمن قد لا تلقاه أبدًا.",
+"i": 12
+},
+{
+"a": 33.54,
+"b": 35.75,
+"en": "It has to arrive before the prayer.",
+"ar": "تصل إليه قبل الصلاة.",
+"i": 13
+},
+{
+"a": 35.71,
+"b": 38.2,
+"en": "So that nobody wakes up poor on this morning.",
+"ar": "حتى لا يصبح أحد محتاجًا في هذا اليوم.",
+"i": 14
+},
+{
+"a": 38.46,
+"b": 40.5,
+"en": "Then everyone goes out. Everyone.",
+"ar": "ثم يخرج الجميع. الجميع.",
+"i": 15
+},
+{
+"a": 40.4,
+"b": 44.02,
+"en": "Grandmothers. Babies. The ones who are not praying today.",
+"ar": "الجدّات، والرضّع، ومن لا يصلّين اليوم.",
+"i": 16
+},
+{
+"a": 44.33,
+"b": 47.79,
+"en": "He told them: let them all come, and share in the good.",
+"ar": "أمر أن يخرجن ليشهدن الخير.",
+"i": 17
+},
+{
+"a": 48.05,
+"b": 49.98,
+"en": "You stand next to a man you don't know.",
+"ar": "تقف بجانب رجل لا تعرفه.",
+"i": 18
+},
+{
+"a": 50.24,
+"b": 51.98,
+"en": "Last night he was driving a truck.",
+"ar": "كان أمس يقود شاحنة.",
+"i": 19
+},
+{
+"a": 52.03,
+"b": 54.0,
+"en": "On your other side is a doctor.",
+"ar": "وعن جانبك الآخر طبيب.",
+"i": 20
+},
+{
+"a": 54.15,
+"b": 56.16,
+"en": "You all put your head on the same ground.",
+"ar": "فتضعون رؤوسكم على الأرض نفسها.",
+"i": 21
+},
+{
+"a": 75.54,
+"b": 77.22,
+"en": "And then, noise.",
+"ar": "ثم الضجيج.",
+"i": 23
+},
+{
+"a": 77.25,
+"b": 80.0,
+"en": "Two little girls were singing in his house one Eid,",
+"ar": "في يوم عيد، كانت جاريتان تغنّيان في بيته ﷺ،",
+"i": 24
+},
+{
+"a": 79.84,
+"b": 81.66,
+"en": "and someone told them to stop.",
+"ar": "فنهاهما أحدهم.",
+"i": 25
+},
+{
+"a": 81.67,
+"b": 83.15,
+"en": "Leave them, he said.",
+"ar": "فقال: دعهما.",
+"i": 26
+},
+{
+"a": 83.31,
+"b": 86.31,
+"en": "Every people has its day of joy. This is ours.",
+"ar": "إن لكل قوم عيدًا، وهذا عيدنا.",
+"i": 27
+},
+{
+"a": 86.57,
+"b": 89.28,
+"en": "So hug people. Eat too much cake.",
+"ar": "فعانق الناس، وكل من الكعك.",
+"i": 28
+},
+{
+"a": 89.26,
+"b": 90.92,
+"en": "Call the one you have not called.",
+"ar": "واتصل بمن لم تتصل به.",
+"i": 29
+},
+{
+"a": 91.15,
+"b": 93.75,
+"en": "And if there is an empty chair at the table this year,",
+"ar": "وإن كان على المائدة كرسيّ فارغ هذا العام،",
+"i": 30
+},
+{
+"a": 93.7,
+"b": 96.27,
+"en": "it is all right to be happy, and to miss someone.",
+"ar": "فلا بأس أن تفرح، وأن تشتاق.",
+"i": 31
+},
+{
+"a": 96.4,
+"b": 98.14,
+"en": "Both, on the same morning.",
+"ar": "معًا، في صباح واحد.",
+"i": 32
+},
+{
+"a": 98.4,
+"b": 100.36,
+"en": "He used to go to the prayer by one road,",
+"ar": "كان يذهب إلى الصلاة من طريق،",
+"i": 33
+},
+{
+"a": 100.2,
+"b": 101.85,
+"en": "and come home by another.",
+"ar": "ويعود من طريق آخر.",
+"i": 34
+},
+{
+"a": 101.88,
+"b": 103.06,
+"en": "You can do that too.",
+"ar": "فافعل مثله.",
+"i": 35
+},
+{
+"a": 103.21,
+"b": 105.51,
+"en": "You are not going home the way you came.",
+"ar": "فلن تعود كما كنت.",
+"i": 36
+},
+{
+"a": 105.77,
+"b": 108.26,
+"en": "Ramadan was a guest. Now it has left.",
+"ar": "كان رمضان ضيفًا، وقد رحل.",
+"i": 37
+},
+{
+"a": 108.11,
+"b": 111.18,
+"en": "But the One you fasted for has not gone anywhere.",
+"ar": "لكن الذي صمت له لم يرحل.",
+"i": 38
+},
+{
+"a": 111.28,
+"b": 113.4,
+"en": "Keep one thing. A small one.",
+"ar": "فاحتفظ بشيء واحد، ولو كان صغيرًا.",
+"i": 39
+},
+{
+"a": 113.4,
+"b": 117.09,
+"en": "One page. Two prayers in the dark. One coin.",
+"ar": "صفحة، أو ركعتان في الليل، أو درهم.",
+"i": 40
+},
+{
+"a": 117.86,
+"b": 119.82,
+"en": "He loves the ones that last.",
+"ar": "فأحبّ الأعمال إلى الله أدومها وإن قلّ.",
+"i": 41
+},
+{
+"a": 120.08,
+"b": 120.92,
+"en": "Happy Eid.",
+"ar": "عيد مبارك.",
+"i": 42
+},
+{
+"a": 121.1,
+"b": 124.36,
+"en": "May God accept it, from you, and from us.",
+"ar": "تقبّل الله منا ومنكم.",
+"i": 43
+}
+],
+"chapters": [],
+"verses": [
+{
+"at": 56.06,
+"ref": "2:185",
+"secs": 19.24,
+"who": "Ali al-Hudhaify",
+"parts": [
+[
+"hudhaify-002185.mp3",
+1.04,
+17.03
+]
+],
+"starts": [
+1.4
+],
+"ayahs": [
+[
+"شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ",
+"The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion."
+]
+],
+"name": "From Qur'an 2:185"
+}
+],
+"names": [],
+"title": [
+{
+"at": 26.65,
+"en": "Eid Morning",
+"ar": "صباح العيد"
+}
+]
+}

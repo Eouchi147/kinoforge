@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor shorts: five One Line films and one Faith or Culture film finished with sound, covers and post texts (line-beauty, line-orphan, line-strong, line-best, line-believer, culture-eye); the Eid film's picture plan (films/eid.txt), cost 0
 - Noor shorts: five pictures again in three films (housework: the first mosque, the needle, the clean plates instead of a mat, sandals and a light; The last tree: an empty road instead of footprints; days that run: moonlit nights instead of black ones); the voice takes of the night have their deeper copies; cost 0
 - Noor voices: 957 of tonight's 958 takes are here; the 98 Arabic ones are being listened to by the big model; three more lines asked (the prayer of the Night of Decree); cost 0
 - Noor long films: social/noor-3d/mac.py lets the owner's Mac draw whole living scenes on its graphics chip and hand them to the release noor-videos (tested here with stand-in pictures); map names of The Night of Decree set; cost 0
