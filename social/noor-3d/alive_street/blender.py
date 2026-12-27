@@ -24,9 +24,10 @@ class Street:
         """a tin lantern with coloured glass, six-sided, on a cord"""
         K = s.K; k = i % 5
         if ('b', k) not in s.M: s.M['b', k] = K.lathe('fanus', [(.055, -.19), (.085, -.17), (.125, .02), (.085, .13), (.05, .145)], s.M['glass'][k], 6).data; s.bpy.data.objects.remove(s.bpy.data.objects['fanus'])
-        if 'tin' not in s.M: s.M['tin'] = [K.lathe('t', p, K.mat('tin', '#8a6a35', .4, .9), 6).data for p in ([(0, -.235), (.075, -.225), (.09, -.175), (.06, -.17)], [(.09, .125), (.10, .145), (.045, .235), (.015, .26), (0, .265)])] + [K.lathe('t', [(.004, .26), (.004, .26 + drop)], s.M['iron'], 5).data] + [s.T.put([s.wear.tube([(r * math.cos(a), r * math.sin(a), z) for r, z in ((.057, -.19), (.088, -.17), (.129, .02), (.088, .13))], .0065, 'brass', 5) for a in np.linspace(0, 2 * math.pi, 7)[:-1]] + [s.wear.tube([(.127 * math.cos(a), .127 * math.sin(a), .02) for a in np.linspace(0, 2 * math.pi, 7)[:-1]], .006, 'brass', 5, closed=True)], 't').data]; [s.bpy.data.objects.remove(o) for o in list(s.bpy.data.objects) if o.name.split('.')[0] == 't']
+        if 'tin' not in s.M: s.M['tin'] = [K.lathe('t', p, K.mat('tin', '#8a6a35', .4, .9), 6).data for p in ([(0, -.235), (.075, -.225), (.09, -.175), (.06, -.17)], [(.09, .125), (.10, .145), (.045, .235), (.015, .26), (0, .265)])] + [s.T.put([s.wear.tube([(r * math.cos(a), r * math.sin(a), z) for r, z in ((.057, -.19), (.088, -.17), (.129, .02), (.088, .13))], .0065, 'brass', 5) for a in np.linspace(0, 2 * math.pi, 7)[:-1]], 't').data]; [s.bpy.data.objects.remove(o) for o in list(s.bpy.data.objects) if o.name.split('.')[0] == 't']  # upright ribs only: a ring round the glass would draw a cross on it
+        if ('cord', drop) not in s.M: o = K.lathe('t', [(.004, .26), (.004, .26 + drop)], s.M['iron'], 5); s.M['cord', drop] = o.data; s.bpy.data.objects.remove(o)  # never above the string it hangs on
         e = K.empty('lantern', (x, y, z + drop + .26)); e.scale = (size,) * 3; e.rotation_euler.z = i * .7
-        for m in [s.M['b', k]] + s.M['tin']: K.add('l', m, par=e, loc=(0, 0, -drop - .26))
+        for m in [s.M['b', k], s.M['cord', drop]] + s.M['tin']: K.add('l', m, par=e, loc=(0, 0, -drop - .26))
         if light: K.point((x, y, z), light, ('#ffb45e', '#ff7a50', '#8ee6cf', '#ffc67a', '#9ab8ff')[k], .10)
         s.L.append((e, i))
     def house(s, side, y0, y1, storeys, seed, shop):

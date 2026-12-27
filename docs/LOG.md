@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- - **Noor, the lanterns of the Ramadan street:** the ring round the glass is gone (with an upright rib it drew a cross) and their cords end at the string they hang on. Redrawn: alive_street, cave_street (its lantern pictures); tall_street, decree_street and eid_street follow with the new shape. Cost 0.
 - - **Noor, the tall trailer:** `TALL=1 python3 alive_cut/trailer.py plan | words | pic | sound | finish` makes the same cut at 1080x1920 from the scenes tall_*. Cost 0.
 - - **Noor, The Story, Makkah:** "With ten thousand men" now shows their dust and the points of their spears, no crowd (they are Companions). To be drawn once more after run 52060384805. Cost 0.
 - - **Noor, the trailer for phones:** every scene of it also as an upright picture (`noor-3d/tall_*`, one lens a picture through `alive/tall.py`; `mac.py` draws them at 810x1440). Same cut, same voice. Cost 0.
