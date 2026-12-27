@@ -17,16 +17,16 @@ for j, y in enumerate(np.arange(2230, 4880, 58)):
 A_ = [q for r_ in rows for q in r_]; far = sorted(range(len(A_)), key=lambda i: -np.hypot((A_[i][0] - TX) / 1.0, (A_[i][1] - 3420) * 1.05)); drop = set(far[:max(0, len(A_) - 1400)]); K = [q for i, q in enumerate(A_) if i not in drop]; assert len(K) == 1400, len(A_)
 K = np.array(sorted(K, key=lambda q: (round(q[1] / 58), q[0]))); size = 25.
 up = T(15) + .15; path3 = [(1500, 3300), (1500, 3560), (1500, 3860)]; goal = np.array([1500, 4060]); when = up + .25 + np.hypot(K[:, 0] - goal[0], (K[:, 1] - goal[1]) * 1.15) / 1850 * (T.L[17][1] - up - 1.1) + rn.uniform(0, .25, len(K))
-k0 = w.now(); w.knots(K, [('#f3ecdf', '#e6dccb', '#fbf6ec')[i % 3] for i in rn.integers(0, 3, len(K))], -9, -8, size); k1 = w.now()
+k0 = w.now(); w.add([q for x, y in K for q in ([x, y - 24, x - 20, y + 15, 7.5, *(hexa('#cbbb9f') * rn.uniform(.9, 1.06)), 1.5], [x, y - 24, x + 20, y + 15, 7.5, *(hexa('#a8957a') * rn.uniform(.9, 1.06)), 1.5], [x - 20, y + 16, x + 20, y + 16, 5, *hexa('#7b6650'), .8])], -9, -8); k1 = w.now()
 class Rise:
-    """a knot stands up: it opens into a tuft of wool, sways once, and stays"""
+    """in a small tent a light goes on, and stays"""
     def __call__(s, t):
-        for (x, y), t0 in zip(K[(when <= t) & (when > t - 1.1)], when[(when <= t) & (when > t - 1.1)]): standing(x, y, go((t - t0) / .34), .30 * np.sin((t - t0) * 9) * np.exp(-(t - t0) * 3.4))
-def standing(x, y, u, lean=0.):
-    c = hexa(WOOL); w.box(x + M - 50, y + M - 86, x + M + 50, y + M + 34) if w.saved is not None else None
-    for d, h, k in ((-9, 44, .90), (10, 47, .95), (0, 60, 1.)): w.one([x + M + d * .3, y + M + 8, x + M + d * (1 + u) + h * u * lean, y + M + 4 - h * u, 13, *(c * k), 1.2 + 1.6 * u])  # a tuft of wool, three threads
-def stay(i): return lambda: (w.out(np.array([K[i][0] + M, K[i][1] + M, 0, 0, -size, 0, 0, 0, -1.])), standing(*K[i], 1.))
-RISE = Rise(); w.live.append((up, 1e9, RISE)); [w.at(when[i] + 1.1, stay(i)) for i in range(len(K))]; [w.at(when[i] - .001, (lambda i: lambda: w.out(np.array([K[i][0] + M, K[i][1] + M, 0, 0, -size, 0, 0, 0, -1.])))(i)) for i in range(len(K))]
+        for (x, y), t0 in zip(K[(when <= t) & (when > t - 1.1)], when[(when <= t) & (when > t - 1.1)]): standing(x, y, go((t - t0) / .34))
+def standing(x, y, u):
+    w.box(x + M - 40, y + M - 40, x + M + 40, y + M + 34) if w.saved is not None else None
+    for d, h, k in ((-9, 17, .9), (9, 17, .84), (0, 31, 1.)): w.one([x + M + d, y + M + 12, x + M + d, y + M + 12 - h * u, 9, *(hexa('#ffc45e') * k), .9])
+def stay(i): return lambda: standing(*K[i], 1.)
+RISE = Rise(); w.live.append((up, 1e9, RISE)); [w.at(when[i] + 1.1, stay(i)) for i in range(len(K))]
 # ---- 1 the thread goes past them, once, twice, three times
 P = [(-160, 3560), (500, 3610), (1300, 3580), (2200, 3640), (3160, 3600)]
 for i, (y, t0, t1) in enumerate(((3985, -1.4, 3.2), (4217, T(1, .2), T(1, 1.) + .3), (4449, T(1, 1.) + .35, T(2, .8)))): Q = [(-120, y), (700, y + 8), (1500, y - 6), (2300, y + 6), (3120, y)]; Q = Q if i % 2 == 0 else Q[::-1]; w.trail(Q, GOLD, t0, t1, 13)

@@ -52,7 +52,7 @@ for i, (P, a) in enumerate((([(1390, 306), (1010, 824), (960, 1180), (1180, 1500
 cx, cy = 1500, 1010; cave = Shape(230, 200).poly([(12, 194), (26, 90), (80, 22), (140, 14), (204, 80), (220, 194)]).m; w.fill(cv2.dilate(cave, np.ones((25, 25))), (cx - 119, cy - 104), '#6d8cab', tm + .9, tm + 1.3, .6, 6, 40, edge=False); w.fill(cave, (cx - 119, cy - 104), '#0d1119', tm + 1.1, tm + 1.7, 1.57, 6, 60)
 path = [(1310, 2700), (1270, 2520), (1500, 2330), (1560, 2170), (1180, 2050)] ; PATH = [(1310, 2700), (1440, 2590), (1840, 2560), (2140, 2330), (2170, 1980), (2030, 1720), (1700, 1560), (1330, 1420), (1330, 1250), (1520, 1180), (1500, 1098)]; w.trail(PATH, COP, T(7, .9), T(8, .75), 24, True, 40); q = curve(PATH); n = np.gradient(q, axis=0); n = np.stack([-n[:, 1], n[:, 0]], 1); n /= np.linalg.norm(n, axis=1)[:, None]; w.row(q[::12] + 0 * n[::12], CREAM, T(7, 1), T(8, .85), 15, 15, 6)
 for x, y in ((300, 420), (620, 260), (930, 480), (1830, 240), (2140, 420), (2420, 260), (2480, 700), (180, 800), (1100, 190)): w.add([[x - 16, y, x + 16, y, 5, *hexa(INK), 1], [x, y - 16, x, y + 16, 5, *hexa(INK), 1], [x - 9, y - 9, x + 9, y + 9, 4, *hexa(BLUE), 1], [x - 9, y + 9, x + 9, y - 9, 4, *hexa(BLUE), 1]], tm + rn.uniform(.8, 2.4), tm + 2.6)
-# ---- 4 the money place in the wall, and an old man's stick
+# ---- 4 the money place in the wall
 W0 = 3960; hx, hy, ha, hh = 1010, 4280, 620, 420; t = T(8, .8); r = np.random.default_rng(2)
 for j in range(6):
     y = W0 + 40 + j * 148
@@ -80,7 +80,6 @@ def cover(t_):
 w.move(cover, tc, 1e9, False)
 stk = Shape(1240, 170).line([(1230, 120), (700, 112), (120, 118)], 26, 34).line([(120, 118), (50, 100), (24, 56), (52, 18), (104, 22)], 36, 30).m; stick = piece(stk, WOOD, lambda p: (p.fill(stk, (0, 0), '#8a5a36', 0, 1, .02, 6, 70, blend='#6a4226'), p.row([(230, 118), (268, 118)], COP2, 0, 1, 9, -2, 36)), bevel=.4); tt = B[3 - 1] + (T(9) - B[2]) - .2
 def cane(t_): u = go((t_ - tt) / .9); q = np.exp(-max(0, t_ - T(15) + .2) * 2.4) if t_ > T(15) - .2 else 1; w.put(stick, 2010 + 500 * (1 - u), 4906, 1, 1.40 + .22 * (1 - u) + (.010 * np.sin(t_ * 23) + .006 * np.sin(t_ * 37)) * q, 2.5, about=(1230, 120)) if u > 0 else None
-w.move(cane, tt, 1e9, False)
 # ---- 5 her name, where the two halves meet
 w.text('Asma', (640, 2440), 210, INK, T(18), T(18, .7), w=6.4); w.text('أسماء', (800, 2650), 170, RUST, T(18, .4), T(18, 1), ar=True, w=6); w.text('رضي الله عنها', (480, 2650), 74, INK, T(18, .9), T(19, .3), ar=True)
 def knot(t_):

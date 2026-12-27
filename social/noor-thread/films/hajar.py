@@ -1,10 +1,10 @@
-"""The Thread: Hajar. Ochre hemp lying on sand; two hills, one tree. The rose thread follows the camels, makes one firm knot and turns back by itself; then it runs seven times between the hills, and on the seventh line one blue stitch comes up."""
+"""The Thread: Hajar. Ochre hemp lying on sand; two hills, one tree. The rose thread follows a dashed line that goes away, makes one firm knot and turns back by itself; then it runs seven times between the hills, and on the seventh line one blue stitch comes up."""
 from thread import *
 T = Talk('thread-hajar', [5, 4, 4, 4, 3, 3], hold={1: .4, 2: 2.6, 3: .5, 4: .9, 5: .6}); TOTAL = round(T.end + 5.9, 2); B = T.B + [T.end]
 w = work = Work(3100, 5150, '#d6a868', 'hemp', 'red_sand', (.86, .74, .62), '#8a5c3a', '#c3935a', .24); ROSE, ROSE2, BROWN, EARTH, BLUE, SKY, SAND, OLIVE, WHITE, BLACK, GOLD = '#c4425c', '#e58a95', '#4b2b18', '#8a5a34', '#1f78b4', '#8fd0ee', '#e8c78f', '#77763c', '#f7f0e2', '#1c1a1d', '#e2a63c'
 rn = np.random.default_rng(17); WX, WY = 960, 3330  # where the water will come up
 for i in range(26): x, y = rn.uniform(100, 2850), rn.uniform(300, 5000); w.row([(x, y), (x + rn.uniform(60, 130), y - 14), (x + rn.uniform(170, 260), y)], ('#b88548', '#e3bb80')[i % 2], -6, -5, 24, 12, 7) if not (abs(x - WX + 60) < 560 and abs(y - WY) < 660) and not (200 < x < 1300 and 1550 < y < 2150) and not (1360 < x < 2700) and not (100 < x < 1150 and 900 < y < 1450) else None
-# ---- 1 one tree, a few dates, a little water; the camel's track goes away
+# ---- 1 one tree, a few dates, a little water; a dashed line goes away
 def tree(x, y, h, t0, t1):
     w.row([(x - 40, y + 6), (x - 10, y - h * .28), (x + 34, y - h * .56)], BROWN, t0, t0 + .3, 30, -14, 40); 
     for i, (a, b) in enumerate(((-260, -.70), (-130, -.86), (40, -.92), (190, -.84), (300, -.68))): w.row([(x + 20, y - h * .46), (x + a * .45, y + h * (b * .80)), (x + a, y + h * b)], BROWN, t0 + .25 + i * .05, t0 + .5 + i * .05, 24, -10, 17)
@@ -19,7 +19,7 @@ def prints(P, t0, t1):
     q = curve(P); d = np.r_[0, np.cumsum(np.hypot(*np.diff(q, axis=0).T))]; st = []
     for i, g in enumerate(np.arange(0, d[-1], 62)): p = np.array([np.interp(g, d, q[:, 0]), np.interp(g, d, q[:, 1])]); e = np.array([np.interp(g + 5, d, q[:, 0]), np.interp(g + 5, d, q[:, 1])]) - p; e /= np.linalg.norm(e) + 1e-6; n = np.array([-e[1], e[0]]); c = p + n * (24 if i % 2 else -24); st += [[*(c + n * k * 9 - e * 14), *(c + n * k * 7 + e * 15), 14, *hexa('#855226'), 1.] for k in (-1, 1)] + [[*(c - e * 20 - n * 13), *(c - e * 20 + n * 13), 9, *hexa('#9a6431'), .8]]
     w.add(st, t0, t1)
-prints(TR, -3.2, T(1, .6)); q = curve(TR); n = np.gradient(q, axis=0); n = np.stack([-n[:, 1], n[:, 0]], 1); n /= np.linalg.norm(n, axis=1)[:, None]; L = q - n * 92; d = np.r_[0, np.cumsum(np.hypot(*np.diff(L, axis=0).T))]; stop = np.searchsorted(d, 2060); go_ = L[np.searchsorted(d, 150):stop:40]
+w.row(TR, '#9a6431', -3.2, T(1, .6), 46, 30, 13); q = curve(TR); n = np.gradient(q, axis=0); n = np.stack([-n[:, 1], n[:, 0]], 1); n /= np.linalg.norm(n, axis=1)[:, None]; L = q - n * 92; d = np.r_[0, np.cumsum(np.hypot(*np.diff(L, axis=0).T))]; stop = np.searchsorted(d, 2060); go_ = L[np.searchsorted(d, 150):stop:40]
 n0, m0 = w.now(), len(w.marks); w.words(T, 0, (740, 1600), 108, BROWN, t0=-1.2, t1=2., col2=ROSE, wide=960); del w.marks[m0:]; w.unpick(n0, w.now(), T(20) - .25, T(20, .45))  # these words are taken out where the city comes up
 def heal(z, ta, tb): K = [None]; w.at(ta, lambda: K.__setitem__(0, w.C[z].astype(f32))); [w.at(tb + .06 * k, lambda a=1 / (6 - k): w.C.__setitem__(z, (w.C[z] * (1 - a) + K[0] * a).astype(np.uint8))) for k in range(6)]
 heal(np.s_[M + 1490:M + 1960, M + 370:M + 1110], -1.3, T(20, .45))

@@ -1,4 +1,4 @@
-"""The Thread: Khadijah. Wine red wool, pomegranate, pearls. The gold thread comes home shaking (zigzag), row after row it grows calm, then it counts five reasons, and at the end it builds a house of pearls."""
+"""The Thread: Khadijah. Wine red wool, pomegranate, pearls. The gold thread comes home shaking (zigzag), row after row it grows calm, then it counts five reasons, and at the end it finds a shell full of pearls."""
 from thread import *
 T = Talk('thread-khadijah', [2, 4, 3, 5, 3, 5, 2], hold={0: .3, 3: .2, 5: 2.1}); TOTAL = round(T.end + 5.7, 2); B = T.B + [T.end]
 w = work = Work(2900, 6860, '#5e1e2e', 'wool', 'oak_veneer_01', (.42, .33, .27), '#c98f8a', '#a4555a', .13); PEARL, RED, GOLD, ROSE, WINE, GLOW, WOOD, DARK, STONE = '#efe5da', '#c42c3e', '#e0a53a', '#dc9a90', '#7a2438', '#ffd488', '#94593a', '#260b13', '#c9a295'
@@ -15,24 +15,25 @@ w.fill(m, (X, Y), RED, -2.2, .15, 1.57, 5.6, 60, blend='#8f1b2e')
 for i in range(1, 5): w.row([(X + i * 80 + 4, Y + (60 if i in (1, 4) else 14)), (X + i * 80 + 4, Y + DH - 4)], '#6d1322', .0, .35, 22, -4, 5)
 for j, y in enumerate((900, 1080, 1260)): w.knots([(X + 44 + i * 80, y) for i in range(5)], GOLD, .15 + j * .1, .35 + j * .1, 19)
 w.chain([(X + 332 + 22 * np.cos(a), 1010 + 26 * np.sin(a)) for a in np.linspace(0, 6.4, 14)], GOLD, .4, .6, 15, 4.6)
-inside = piece(m, GLOW, lambda p: (p.fill(m, (0, 0), '#ffe3a0', 0, 1, 1.57, 6, 60, blend='#e58f35', edge=False), p.fill(box(DW, 60), (0, DH - 62), '#a8592a', 0, 1, 0, 6, 50, edge=False)), bevel=.6)
+def hall(p):  # the wall of the house, a shelf with a clay lamp, a jar on the floor
+    p.fill(m, (0, 0), '#8a4c30', 0, 1, 1.57, 6, 60, blend='#5a2c20', edge=False); p.fill(box(DW, 60), (0, DH - 62), '#5e3322', 0, 1, 0, 6, 50, edge=False); p.row([(150, 330), (330, 330)], '#c98f5a', 0, 1, 26, -9, 18)
+    p.fill(Shape(110, 50).poly([(6, 12), (104, 6), (84, 42), (28, 42)]).m, (186, 272), '#c07a48', 0, 1, 0, 5, 40); p.fill(Shape(34, 62).poly([(17, 3), (29, 36), (17, 58), (5, 36)]).m, (268, 216), '#ffd987', 0, 1, 1.57, 4.6, 40)
+    p.fill(Shape(150, 210).poly([(48, 6), (102, 6), (98, 40), (140, 100), (122, 196), (28, 196), (10, 100), (52, 40)]).m, (180, DH - 262), '#b86a3c', 0, 1, 0, 5.4, 50, blend='#7a3f28'); p.row([(196, DH - 160), (320, DH - 160)], PEARL, 0, 1, 14, 5, 6)
+inside = piece(m, '#7a4028', hall, bevel=.6)
 door = w.lift_off(m, (X, Y), op, inside)
 def swing(t):
     a = 1.22 * go((t - op) / 1.25) + .035 * np.sin((t - op) * 5) * np.exp(-max(0, t - op - 1.2) * 2.2) * (t > op + 1.2); g = 1 + .20 * np.sin(a); x1 = X + DW * np.cos(a); c, h = Y + DH * .62, DH
     H3 = cv2.getPerspectiveTransform(np.float32([[0, 0], [DW, 0], [DW, h], [0, h]]), np.float32([[X, Y], [x1, c + (Y - c) * g], [x1, c + (Y + h - c) * g], [X, Y + h]])); w.put(door, 0, 0, H3=H3, lift=1 + 5 * np.sin(a), light=1 - .42 * np.sin(a))
 w.move(swing, op, 1e9, False)
 w.fill(box(560, 62), (480, 1366), STONE, -1.6, -.8, 0, 5.6, 60, blend='#96706c'); r = np.random.default_rng(3); st = []
-for i in range(380): u, v = r.uniform(-1, 1), r.uniform(0, 1) ** 1.4; x = 770 + u * (150 + 210 * v); y = 1372 + v * 178; a = np.arctan2(330, u * 330); st.append((v, [x, y, x + np.cos(a) * 17, y + np.sin(a) * 17, 5.4, *(hexa('#ffdf94') * (1 - v) + hexa('#c9713a') * v) * r.uniform(.92, 1.05), 1.1]))
+for i in range(380): u, v = r.uniform(-1, 1), r.uniform(0, 1) ** 1.4; x = 770 + u * (150 + 210 * v); y = 1372 + v * 178; a = np.arctan2(330, u * 330); st.append((v, [x, y, x + np.cos(a) * 17, y + np.sin(a) * 17, 5.4, *(hexa('#e9ab62') * (1 - v) + hexa('#a55a32') * v) * r.uniform(.92, 1.05), 1.1]))
 w.add([q for _, q in sorted(st, key=lambda e: e[0])], op + .35, op + 1.7)
 w.words(T, 0, (780, 190), 96, PEARL, t0=-1.9, t1=1.5, col2=ROSE, wide=1010, k=.95)
-w.dim = lambda t: 1.; w.lamp(X + DW / 2, Y + 430, 430, lambda t: .95 * go((t - op - .1) / 1.2) * (1 + .03 * np.sin(t * 9)), '#ffb765', 1.25)
-# ---- 2 the thread shivers all the way to an empty bed; a wool cloak comes down on it, and row after row it grows calm
+w.dim = lambda t: 1.; w.lamp(X + DW / 2, Y + 430, 430, lambda t: .5 * go((t - op - .1) / 1.2) * (1 + .03 * np.sin(t * 9)), '#ffb765', 1.25)
+# ---- 2 the thread shivers all the way home; a wool cloak comes down, and row after row it grows calm
 P1 = [(1050, 1440), (1240, 1560), (1450, 1470), (1600, 1240), (1690, 1130)]; w.soft = True; w.zigzag(P1, GOLD, T(1, .1), B[1] + .3, lambda u: 27, 17, 8); w.soft = False; w.lead(P1, GOLD, T(1, .1), B[1] + .3, 9)
 bx, by = 1640, 1040
-for x in (bx - 10, bx + 940): w.fill(Shape(56, 330).line([(28, 26), (28, 320)], 40, 26).m, (x, by - 90), WOOD, B[1] - 2.4, B[1] - 1.6, 0, 5.4, 30, blend='#5d3423')
-w.fill(box(970, 54), (bx + 10, by + 92), WOOD, B[1] - 2.2, B[1] - 1.1, .02, 5.6, 70, blend='#6d4029'); [w.row([(bx + 40 + i * 62, by + 148), (bx + 70 + i * 62, by + 188)] if i % 2 else [(bx + 70 + i * 62, by + 148), (bx + 40 + i * 62, by + 188)], ROSE, B[1] - 1.8, B[1] - 1, 20, -5, 5) for i in range(15)]
-w.fill(Shape(280, 110).poly([(14, 60), (40, 16), (140, 8), (244, 18), (268, 62), (240, 100), (140, 106), (36, 98)]).m, (bx + 34, by - 18), PEARL, B[1] - 1.6, B[1] - .6, .1, 5.2, 44, blend=ROSE)
-cm = Shape(690, 250).poly([(8, 60), (30, 14), (90, 6), (600, 6), (664, 18), (682, 60), (684, 190), (670, 236), (610, 244), (70, 244), (18, 236), (6, 190)]).m; cloak = piece(cm, '#d9c4b2', weave='wool'); cx, cy = bx + 640, by - 30
+cm = Shape(690, 250).poly([(8, 60), (30, 14), (90, 6), (600, 6), (664, 18), (682, 60), (684, 190), (670, 236), (610, 244), (70, 244), (18, 236), (6, 190)]).m; cloak = piece(cm, '#d9c4b2', weave='wool'); cx, cy = bx + 500, by + 40
 def fall(t): u = (go((t - T(2)) / 1.0)); w.put(cloak, cx - 90 * (1 - u), cy - 620 * (1 - u) ** 1.4, 1 + .10 * (1 - u), .20 * (1 - u), 1 + 14 * (1 - u))
 w.move(fall, T(2) - .05, T(2) + 1.0)
 for i in range(13): y = cy - 100 + i * 16.6; A = 9.5 * (1 - i / 12) ** 1.1; t0 = T(2) + 1.05 + i * (T(4, .6) - T(2) - 1.05) / 13; (w.zigzag([(cx - 318, y), (cx, y + 1), (cx + 318, y)], (WINE, RED, ROSE)[i % 3], t0, t0 + .8, A, 13, 5.4) if A > 1.2 else w.row([(cx - 318, y), (cx, y + 1), (cx + 318, y)], (WINE, RED, ROSE)[i % 3], t0, t0 + .8, 26, 5, 5.4))
@@ -83,7 +84,7 @@ for i, (a, b, c) in enumerate(((-210, -34, PEARL), (-60, -34, '#e4cdb0'), (-136,
 lamp = Shape(250, 130).poly([(20, 64), (60, 30), (120, 22), (176, 30), (240, 14), (234, 40), (196, 84), (150, 110), (90, 110), (44, 96)]).m; w.fill(lamp, (tx + 70, ty - 116), '#a47a4a', t + 1.2, t + 1.8, .1, 5, 40, blend='#5d3d22'); w.fill(Shape(80, 30).oval(40, 15, 34, 10).m, (tx + 150, ty - 104), DARK, t + 1.8, t + 1.9, 0, 4.4, 30); w.row([(tx + 88, ty - 58), (tx + 50, ty - 84), (tx + 62, ty - 30), (tx + 96, ty - 32)], '#a47a4a', t + 1.7, t + 1.9, 14, -4, 9); w.knots([(tx + 306, ty - 104)], DARK, t + 1.9, t + 1.95, 15)
 gold([(1370, 5080), (1330, 5210), (1200, 5265), (1130, 5245)], T(14, 1) + .5, T(15, .8), False)
 w.words(T, 16, (700, 4530), 96, PEARL, col2=ROSE, wide=960)
-# ---- 6 a covered bowl; its steam turns gold and builds a house of pearls
+# ---- 6 a covered bowl; its steam turns gold and leads to a shell full of pearls
 bx, by = 640, 6225; t = B[5] - .5
 w.fill(Shape(470, 200).poly([(6, 10), (464, 10), (440, 104), (350, 180), (235, 194), (120, 180), (30, 104)]).m, (bx - 239, by), RED, t, t + .9, 0, 5.6, 62, blend='#6f1828'); w.chain([(bx - 214, by + 52), (bx, by + 66), (bx + 214, by + 52)], GOLD, t + .8, t + 1.2, 24, 5); w.knots([(bx - 180 + i * 40, by + 98 + 14 * (1 - ((i - 4.5) / 4.5) ** 2)) for i in range(10)], PEARL, t + .9, t + 1.2, 14)
 w.fill(Shape(480, 170).poly([(8, 160), (30, 92), (120, 34), (240, 14), (360, 34), (450, 92), (472, 160)]).m, (bx - 244, by - 158), PEARL, t + .7, t + 1.5, .5, 5.4, 50, blend=ROSE); w.knots([(bx, by - 160)], GOLD, t + 1.5, t + 1.55, 40); w.row([(bx - 250, by + 6), (bx, by + 12), (bx + 250, by + 6)], WINE, t + 1.4, t + 1.6, 18, -5, 9)
@@ -91,13 +92,18 @@ for i, (d, h) in enumerate(((-120, 170), (0, 210), (120, 160))): w.chain([(bx + 
 w.words(T, 19, (740, 5500), 88, PEARL, col2=ROSE, wide=1080)
 hx, hy = 2060, 6480; t = T(20) - .5; gold([(bx + 10, by - 420), (bx + 120, by - 480), (bx + 330, by - 440), (1180, 6020), (1330, 6340), (1480, hy + 14), (hx, hy + 18), (hx + 560, hy + 14)], T(19, .5), t + .4)
 def dots(P, t0, t1, r_=17, c='#f6eee6'): q = curve(P); d = np.r_[0, np.cumsum(np.hypot(*np.diff(q, axis=0).T))]; g = np.arange(0, d[-1], r_ * 1.04); w.knots(np.stack([np.interp(g, d, q[:, 0]), np.interp(g, d, q[:, 1])], 1), c, t0, t1, r_, 'pearl', .3)
-def room(x, y, a, h, t0, rr=15):  # one open door, light behind it, pearls around it
-    q = arch(a, h); w.fill(q, (x - a / 2 - 4, y - h - 4), '#ffe2a2', t0, t0 + .5, 1.57, 5.6, 60, blend='#d9822f', edge=False); u = np.linspace(np.pi, 0, 14); dots([(x - a / 2 - 9, y), (x - a / 2 - 9, y - h + a / 2), *[(x + np.cos(e) * (a / 2 + 9), y - h + a / 2 - np.sin(e) * (a / 2 + 9)) for e in u[1:-1]], (x + a / 2 + 9, y - h + a / 2), (x + a / 2 + 9, y)], t0 + .1, t0 + .7, rr)
-dt = (T.L[21][1] - T(20)) / 10
-for i, (x, y, a, h) in enumerate(((0, 0, 190, 330), (-250, 0, 130, 240), (250, 0, 130, 240), (-440, 0, 110, 190), (440, 0, 110, 190), (-190, -390, 100, 160), (0, -410, 120, 200), (190, -390, 100, 160), (0, -690, 84, 120))): room(hx + x, hy + y, a, h, t + .4 + i * dt)
-for i, L_ in enumerate(([(-530, 0), (-530, -250)], [(-530, -250), (-345, -252), (-345, -365), (-160, -368), (160, -368), (345, -365), (345, -252), (530, -250)], [(530, -250), (530, 0)], [(-280, -372), (-280, -600), (-110, -604)], [(280, -372), (280, -600), (110, -604)], [(-110, -604), (0, -606), (110, -604)], [(-82, -615), (-86, -690), (-50, -800), (0, -850), (50, -800), (86, -690), (82, -615)])): dots([(hx + a, hy + b) for a, b in L_], t + 1 + i * dt * 1.2, t + 1.8 + i * dt * 1.2, 20)
-for i, (a, b) in enumerate(((-530, -276), (530, -276), (-345, -392), (345, -392), (-280, -628), (280, -628), (0, -884))): w.knots([(hx + a, hy + b)], GOLD, t + 3 + i * .2, t + 3.05 + i * .2, 34)
-for x_, y_, r_ in ((hx, hy - 150, 520), (hx, hy - 520, 300)): w.lamp(x_, y_, r_, lambda t, a=T(20): .75 * go((t - a - 1) / 4), '#ffc37a', .7)
+def fan(cx_, cy_, rx, ry, a0, a1, n=15): return [(cx_ + rx * np.cos(q) * (1 + .035 * np.cos((q - a0) / (a1 - a0) * n * 2 * np.pi)), cy_ - ry * np.sin(q) * (1 + .035 * np.cos((q - a0) / (a1 - a0) * n * 2 * np.pi))) for q in np.linspace(a0, a1, 90)]
+def shell_(P, col, blend, t0, t1): P = np.array(P); o = P.min(0) - 6; w.fill(Shape(*(P.max(0) - o + 6)).poly(P - o, False).m, o - 4, col, t0, t1, 1.571, 6, 70, blend=blend)
+dt = (T.L[21][1] - T(20)) / 10; a_ = t + .4  # an open shell, full of pearls
+shell_([(hx - 120, hy - 236), *fan(hx, hy - 330, 500, 560, np.pi - .18, .18), (hx + 120, hy - 236)], '#e9b9ae', '#b87a78', a_, a_ + 1.5)
+[w.row([(hx + 90 * np.cos(q), hy - 330 - 60 * np.sin(q)), (hx + 470 * np.cos(q), hy - 330 - 525 * np.sin(q))], '#f7e2d8', a_ + 1.1 + .04 * i, a_ + 1.5 + .04 * i, 26, -8, 9) for i, q in enumerate(np.linspace(np.pi - .42, .42, 9))]
+shell_([(hx - 520, hy - 250), (hx - 470, hy - 150), (hx - 300, hy - 40), (hx, hy), (hx + 300, hy - 40), (hx + 470, hy - 150), (hx + 520, hy - 250), (hx + 260, hy - 196), (hx, hy - 180), (hx - 260, hy - 196)], '#d99c92', '#9c5c62', a_ + 1.2, a_ + 2.2)
+rp = np.random.default_rng(8); GP = []
+for _ in range(4000):
+    x, y, r_ = rp.uniform(-420, 420), rp.uniform(-330, -196), rp.choice([34, 42, 50, 60])
+    if (x / 430) ** 2 + ((y + 236) / 88) ** 2 < 1 and all((x - a) ** 2 + (y - b) ** 2 > ((r_ + c) * .47) ** 2 for a, b, c in GP): GP.append((x, y, r_))
+for i, (x, y, r_) in enumerate(sorted(GP, key=lambda q: q[1])): w.knots([(hx + x, hy + y)], '#f6eee6', a_ + 1.9 + i * 6.5 * dt / len(GP), a_ + 1.95 + i * 6.5 * dt / len(GP), r_, 'pearl', 0)
+dots([(hx - 560, hy - 60), (hx - 420, hy + 60), (hx - 160, hy + 104), (hx, hy + 110), (hx + 160, hy + 104), (hx + 420, hy + 60), (hx + 560, hy - 60)], a_ + 5.5 * dt, a_ + 8.5 * dt, 24)
 w.lamp(1950, 4740, 700, lambda t: .28 * go((t - B[4]) / 1.5), '#ffb765', .5)
 # ---- the whole cloth: the needle comes home to the red door
 def home(t): e = go((t - T(22) - .5) / 2.2); q = np.array([1500 - 640 * e, 1850 - 660 * e]) + [0, -150 * np.sin(np.pi * e)]; w.strand(curve([q + [190 * (1 - e) + 178, 250], q + [250, 140], q + [161, 92]]), 9, GOLD, 2); w.needle(q, -2.62, 330, 22, 6 * (1 - e) + 2)
