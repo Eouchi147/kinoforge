@@ -1,0 +1,306 @@
+{
+"film": "badr-min",
+"frames": 1274,
+"pictures": [
+{
+"shot": "valley:left",
+"first": 0,
+"frames": 79
+},
+{
+"shot": "valley:cups",
+"first": 79,
+"frames": 79
+},
+{
+"shot": "valley:graves",
+"first": 158,
+"frames": 100
+},
+{
+"shot": "near:ropes",
+"first": 258,
+"frames": 163
+},
+{
+"shot": "near:bread",
+"first": 421,
+"frames": 129
+},
+{
+"shot": "near:bread2",
+"first": 550,
+"frames": 134
+},
+{
+"shot": "things:money",
+"first": 684,
+"frames": 75
+},
+{
+"shot": "things:letters",
+"first": 759,
+"frames": 274
+},
+{
+"shot": "things:bread3",
+"first": 1033,
+"frames": 241
+}
+],
+"voice": [
+{
+"take": "film-badr-036__fd",
+"a": 0.21,
+"b": 3.09,
+"at": 0.325
+},
+{
+"take": "film-badr-036__fd",
+"a": 3.58,
+"b": 6.26,
+"at": 3.695
+},
+{
+"take": "film-badr-037__fd",
+"a": 0.33,
+"b": 1.29,
+"at": 6.795
+},
+{
+"take": "film-badr-037__fd",
+"a": 1.41,
+"b": 4.06,
+"at": 7.875
+},
+{
+"take": "film-badr-040__fd",
+"a": 0.3,
+"b": 2.33,
+"at": 10.958
+},
+{
+"take": "film-badr-040__fd",
+"a": 2.43,
+"b": 4.93,
+"at": 13.088
+},
+{
+"take": "film-badr-040__fd",
+"a": 4.93,
+"b": 6.66,
+"at": 15.588
+},
+{
+"take": "film-badr-041__fd",
+"a": 2.64,
+"b": 5.53,
+"at": 17.738
+},
+{
+"take": "film-badr-041__fd",
+"a": 5.77,
+"b": 7.79,
+"at": 20.868
+},
+{
+"take": "film-badr-041__fd",
+"a": 7.92,
+"b": 11.33,
+"at": 23.018
+},
+{
+"take": "film-badr-041__fd",
+"a": 11.46,
+"b": 13.21,
+"at": 26.558
+},
+{
+"take": "film-badr-042__fd",
+"a": 0.22,
+"b": 2.39,
+"at": 28.728
+},
+{
+"take": "film-badr-042__fd",
+"a": 2.48,
+"b": 4.07,
+"at": 30.988
+},
+{
+"take": "film-badr-042__fd",
+"a": 4.38,
+"b": 7.41,
+"at": 32.888
+},
+{
+"take": "film-badr-042__fd",
+"a": 7.92,
+"b": 9.01,
+"at": 36.428
+},
+{
+"take": "film-badr-043__fd",
+"a": 0.99,
+"b": 3.74,
+"at": 37.938
+},
+{
+"take": "film-badr-043__fd",
+"a": 4.11,
+"b": 5.97,
+"at": 41.058
+},
+{
+"take": "film-badr-049__fd",
+"a": 14.25,
+"b": 16.24,
+"at": 43.252
+},
+{
+"take": "film-badr-050__fd",
+"a": 0.3,
+"b": 2.52,
+"at": 45.662
+}
+],
+"words": [
+{
+"a": 0.265,
+"b": 3.305,
+"en": "What you do when you lose shows who you are.",
+"ar": "ما تفعله حين تخسر يُظهر من أنت.",
+"i": 144
+},
+{
+"a": 3.635,
+"b": 6.475,
+"en": "And what you do when you win shows it even more.",
+"ar": "وما تفعله حين تنتصر يُظهره أكثر.",
+"i": 145
+},
+{
+"a": 6.735,
+"b": 7.855,
+"en": "There was no dancing.",
+"ar": "لم يكن هناك رقص.",
+"i": 146
+},
+{
+"a": 7.815,
+"b": 10.625,
+"en": "They buried the dead. Even the enemy's dead.",
+"ar": "دفنوا الموتى، حتى قتلى العدوّ.",
+"i": 147
+},
+{
+"a": 10.898,
+"b": 13.088,
+"en": "And then there are seventy prisoners.",
+"ar": "ثم هناك سبعون أسيرًا.",
+"i": 163
+},
+{
+"a": 13.028,
+"b": 15.688,
+"en": "Everyone knows what usually happens to prisoners.",
+"ar": "والجميع يعلم ما يُفعل بالأسرى عادةً.",
+"i": 164
+},
+{
+"a": 15.528,
+"b": 17.418,
+"en": "He said: treat them well.",
+"ar": "لكنه قال: استوصوا بالأسارى خيرًا.",
+"i": 165
+},
+{
+"a": 17.678,
+"b": 20.728,
+"en": "When it was time to eat, he said, they gave me the bread.",
+"ar": "قال: كانوا إذا أكلوا خصّوني بالخبز.",
+"i": 167
+},
+{
+"a": 20.808,
+"b": 22.988,
+"en": "And they only had dates themselves.",
+"ar": "وأكلوا هم التمر.",
+"i": 168
+},
+{
+"a": 22.958,
+"b": 26.528,
+"en": "Bread was the good food. I was ashamed, and I gave it back.",
+"ar": "فأستحيي فأردّه على أحدهم.",
+"i": 169
+},
+{
+"a": 26.498,
+"b": 28.408,
+"en": "And they put it in my hand again.",
+"ar": "فيردّه عليّ ما يمسّه.",
+"i": 170
+},
+{
+"a": 28.668,
+"b": 30.998,
+"en": "Some of them had no money to buy their freedom.",
+"ar": "وبعضهم لم يكن له مال يفتدي به نفسه.",
+"i": 171
+},
+{
+"a": 30.928,
+"b": 32.678,
+"en": "But they could read and write.",
+"ar": "لكنهم يعرفون الكتابة.",
+"i": 172
+},
+{
+"a": 32.828,
+"b": 36.018,
+"en": "So this was the price: teach our children to write.",
+"ar": "فكان فداؤهم أن يعلّموا أولاد الأنصار الكتابة.",
+"i": 173
+},
+{
+"a": 36.368,
+"b": 37.618,
+"en": "And then you are free.",
+"ar": "ثم هم أحرار.",
+"i": 174
+},
+{
+"a": 37.878,
+"b": 40.788,
+"en": "They came to kill those children's fathers.",
+"ar": "جاؤوا ليقتلوا آباء أولئك الصبيان.",
+"i": 176
+},
+{
+"a": 40.998,
+"b": 43.018,
+"en": "And they stayed to teach them the alphabet.",
+"ar": "ثم بقوا ليعلّموهم الحروف.",
+"i": 177
+},
+{
+"a": 43.192,
+"b": 45.342,
+"en": "And when they won, they shared their bread.",
+"ar": "ولما انتصروا، أعطوا خبزهم لأسراهم.",
+"i": 203
+},
+{
+"a": 45.602,
+"b": 47.982,
+"en": "They did all that in their first Ramadan.",
+"ar": "فعلوا كل ذلك في أول رمضان لهم.",
+"i": 204
+}
+],
+"chapters": [],
+"verses": [],
+"names": [],
+"title": []
+}

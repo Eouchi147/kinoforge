@@ -5,13 +5,14 @@ import json, math, os, subprocess, sys, wave
 from concurrent.futures import ThreadPoolExecutor as Pool
 import numpy as np, cv2
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H + '/../alive_cut'); from cut import grade; FPS, S = 24, 48000; TK = H + '/../../noor-voices/takes/'; REC = os.environ.get('REC', '/mnt/project-files/video-series/recitation/')
-film = sys.argv[1]; J = json.load(open(f'{H}/{film}.json')); O = json.load(open(f'{H}/{film}.over.json')); DR = json.load(open(f'{H}/{film}.drawn.json')); W = os.environ.get('W', f'/home/user/build/long/{film}/'); C = os.environ.get('C', W + 'scenes/'); os.makedirs(W + 'words', exist_ok=True); END = J['frames']; P = J['pictures']
+film = sys.argv[1]; BASE = film.removesuffix('-min'); TALL = film != BASE; SX, SY = (1080, 1920) if TALL else (1920, 1080); PRE = ('tall_' if TALL else '') + BASE  # <film>-min: the upright minute (minute.py)
+J = json.load(open(f'{H}/{film}.json')); O = json.load(open(f'{H}/{film}.over.json')); DR = json.load(open(f'{H}/{film}.drawn.json')); W = os.environ.get('W', f'/home/user/build/long/{film}/'); C = os.environ.get('C', W + 'scenes/'); os.makedirs(W + 'words', exist_ok=True); END = J['frames']; P = J['pictures']
 sec = {p['shot']: (p['first'] / FPS, (p['first'] + p['frames']) / FPS) for p in P}
 def edl():
     """(first frame, scene, its first frame there, how many are drawn, melt, dip)"""
     E = []; V = {round(v['at'] * FPS) for v in J['verses']}; soft = ('card', 'map')
     for k, p in enumerate(P):
-        s, n = p['shot'].split(':'); L = list(DR.get(s, {}).items()); f = 0
+        s, n = p['shot'].split(':'); s = s + '2' if n in DR.get(s + '2', {}) else s; L = list(DR.get(s, {}).items()); f = 0  # <scene>2: some of its pictures drawn once more
         for a, d in L:
             if a == n: break
             f += round(d * FPS)
@@ -19,33 +20,34 @@ def edl():
         E.append(dict(at=p['first'], n=p['frames'], scene=s, shot=n, first=f, have=have, melt=m, dip=ch))
     return E
 def plan():
-    lines = []; T = J['words']
+    lines = []; T = J['words']; OL = json.load(open(f'{H}/{BASE}.over.json'))['lines'] | O['lines']
+    for g in J['names']: [w.update(a=round(g['at'] + g['room'] - .1, 2)) for w in T if g['at'] - .2 <= w['a'] < g['at'] + g['room'] - .3]  # no line stands while the Arabic voice speaks
     for i, w in enumerate(T):
-        en, ar = O['lines'].get(str(w['i']), [None, None]); b = min(w['b'], T[i + 1]['a'] - .02) if i + 1 < len(T) else w['b']; lines.append([w['a'], b, en or w['en'], ar or w['ar']])
+        en, ar = OL.get(str(w['i']), [None, None]); b = min(w['b'], T[i + 1]['a'] - .02) if i + 1 < len(T) else w['b']; lines.append([w['a'], b, en or w['en'], ar or w['ar']])
     V = []
     for v in J['verses']:
         s = [v['at'] + x for x in v['starts']]; e = [x - .25 for x in s[1:]] + [v['at'] + v['secs'] - .15]; r = v['ref'].split(':')[1].split('-'); a0 = int(r[0]); part = v['name'].startswith('From')
         V.append(dict(at=v['at'], secs=v['secs'], name=v['name'], ayahs=[[ar, en, round(a - .25, 3), round(b, 3), 0 if part else a0 + i] for i, ((ar, en), a, b) in enumerate(zip(v['ayahs'], s, e))]))
-    ch = [dict(at=c['at'], to=c['at'] + 2.35, en=c['en'], ar=c['ar'], when=w, top=int(c['en'] in O.get('top', []))) for c, w in zip(J['chapters'], O['chapters'])]; q = lambda k, d0=.35, d1=.15: (sec[k][0] + d0, sec[k][1] - d1)
-    pl = [dict(a=q(k)[0], b=min(q(k)[1], q(k)[0] + 4.2), en=e, ar=a) for k, (e, a) in O['places'].items()]; nu = [dict(a=q(k)[0] + x.get('late', 0), b=min(q(k, .3, .02)[1] + x.get('more', 0), q(k)[0] + x.get('late', 0) + 4.), **x) for k, x in O['numbers'].items()]
+    ch = [dict(at=c['at'], to=c['at'] + 2.35, en=c['en'], ar=c['ar'], when=w, top=int(c['en'] in O.get('top', []))) for c, w in zip(J['chapters'], O.get('chapters', []))]; q = lambda k, d0=.35, d1=.15: (sec[k][0] + d0, sec[k][1] - d1)
+    pl = [dict(a=q(k)[0], b=min(q(k)[1], q(k)[0] + 4.2), en=e, ar=a, more=m) for k, (e, a, *m) in O['places'].items()]; nu = [dict(a=q(k)[0] + x.get('late', 0), b=min(q(k, .3, .02)[1] + x.get('more', 0), q(k)[0] + x.get('late', 0) + 4.), **x) for k, x in O['numbers'].items()]
     nm = [dict(a=sec[k][0] + d, b=sec[k][1], en=e, ar=a, key=key, dx=dx, dy=dy, r=r) for k, L in O['names'].items() for e, a, key, dx, dy, r, d in L]; A = {}
     if os.path.exists(f'{W}anchors.json'):
         B = json.load(open(f'{W}anchors.json'))
         for x in edl():
             if x['scene'] == 'map': A.update({x['at'] + i: B[str(x['first'] + i)] for i in range(x['n']) if str(x['first'] + i) in B})
-    end = dict(at=J['words'][-1]['b'] + 1.1, **O['end']); json.dump(dict(secs=END / FPS, lines=lines, verses=V, title=J.get('title', []), chapters=ch, places=pl, names=nm, numbers=nu, anchors=A, end=end), open(W + 'plan.json', 'w'), ensure_ascii=False)
-    short = [(x['scene'] + ':' + x['shot'], x['have'], x['n']) for x in edl() if x['have'] < x['n']]; print(f"{END / FPS / 60:.2f} min, {len(P)} pictures, {len(lines)} lines; drawn too short: {short}; not here yet: {sorted({x['scene'] for x in edl() if not os.path.exists(f'{C}{film}_' + x['scene'] + '.mp4')})}")
+    end = dict(at=J['words'][-1]['b'] + 1.1, **O['end']); json.dump(dict(secs=END / FPS, lines=lines, verses=V, title=J.get('title', []), chapters=ch, places=pl, names=nm, numbers=nu, anchors=A, end=end, tall=TALL, labels=[dict(a=sec[k][0] + d, b=min(sec[k][1] - .12, sec[k][0] + d + n), en=e, ar=a) for k, d, n, e, a in O.get('labels', [])], dua=dict(a=sec[O['dua'][0]][0] + O['dua'][1], b=sec[O['dua'][0]][1] - .15, lines=O['dua'][2], at=[sec[O['dua'][0]][0] + x for x in O['dua'][3]]) if 'dua' in O else None), open(W + 'plan.json', 'w'), ensure_ascii=False)
+    short = [(x['scene'] + ':' + x['shot'], x['have'], x['n']) for x in edl() if x['have'] < x['n']]; print(f"{END / FPS / 60:.2f} min, {len(P)} pictures, {len(lines)} lines; drawn too short: {short}; not here yet: {sorted({x['scene'] for x in edl() if not os.path.exists(f'{C}{PRE}_' + x['scene'] + '.mp4')})}")
 def words(k=3):
     q = [round(END * i / k) for i in range(k + 1)]; [os.remove(W + 'words/' + f) for f in os.listdir(W + 'words')]
     with Pool(k) as p: list(p.map(lambda i: subprocess.run(['node', H + '/words.mjs', W + 'plan.json', W + 'words', str(q[i]), str(q[i + 1]), f'w{i}'], check=True), range(k)))
     D = {}; [D.update(json.load(open(f'{W}words/w{i}.json'))) for i in range(k)]; json.dump(D, open(W + 'words.json', 'w'))
 def frames(x, first, n):
     """n frames of a drawn picture from its frame <first>; the last one stays if it is too short"""
-    f = f"{C}{film}_{x['scene']}.mp4"; last = np.full((1080, 1920, 3), 40, np.uint8); k = 0
-    g = f"{W}still/{x['scene']}-{x['shot']}.jpg"; last = grade(cv2.resize(cv2.imread(g)[..., ::-1], (1920, 1080))) if not os.path.exists(f) and os.path.exists(g) else last  # a single picture stands in while the scene is still being drawn
+    f = f"{C}{PRE}_{x['scene']}.mp4"; last = np.full((SY, SX, 3), 40, np.uint8); k = 0
+    g = f"{W}still/{x['scene']}-{x['shot']}.jpg"; last = grade(cv2.resize(cv2.imread(g)[..., ::-1], (SX, SY))) if not os.path.exists(f) and os.path.exists(g) else last  # a single picture stands in while the scene is still being drawn
     if os.path.exists(f):
-        a = x['first'] + first; m = max(1, min(n, x['have'] - first)); p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', *(['-ss', f'{(a - .5) / FPS:.5f}'] if a else []), '-i', f, '-frames:v', str(m), '-vf', 'scale=1920:1080:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
-        while k < m and len(b := p.stdout.read(1920 * 1080 * 3)) == 1920 * 1080 * 3: last = grade(np.frombuffer(b, np.uint8).reshape(1080, 1920, 3)); k += 1; yield last
+        a = x['first'] + first; m = max(1, min(n, x['have'] - first)); p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', *(['-ss', f'{(a - .5) / FPS:.5f}'] if a else []), '-i', f, '-frames:v', str(m), '-vf', f'scale={SX}:{SY}:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+        while k < m and len(b := p.stdout.read(SX * SY * 3)) == SX * SY * 3: last = grade(np.frombuffer(b, np.uint8).reshape(SY, SX, 3)); k += 1; yield last
         p.stdout.close(); p.wait()
     for _ in range(k, n): yield last
 _png = {}
@@ -57,7 +59,7 @@ def lay(x, name, f=1.):
     if _png[name] is None: return x
     y0, y1, x0, x1, al, q = _png[name]; al = al * f; x = x.copy(); x[y0:y1, x0:x1] = np.clip(x[y0:y1, x0:x1] * (1 - al) + q * al, 0, 255).astype(np.uint8); return x
 def part(ks, out, D):
-    E = edl(); o = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080', '-r', '24', '-i', '-', '-vf', 'noise=alls=5:allf=t,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:v', 'libx264', '-crf', os.environ.get('CRF', '18'), '-preset', 'medium', '-threads', '2', '-g', '48', out], stdin=subprocess.PIPE)
+    E = edl(); o = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{SX}x{SY}', '-r', '24', '-i', '-', '-vf', 'noise=alls=5:allf=t,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:v', 'libx264', '-crf', os.environ.get('CRF', '18'), '-preset', 'medium', '-threads', '2', '-g', '48', out], stdin=subprocess.PIPE)
     for k in ks:
         e = E[k]; nx = E[k + 1] if k + 1 < len(E) else None; old = frames(E[k - 1], E[k - 1]['n'], e['melt']) if e['melt'] else None
         for i, x in enumerate(frames(e, 0, e['n'])):
@@ -112,6 +114,6 @@ def sheet(out, *t):
     D = {}; E = edl(); I = []; t = [float(x) for x in t]
     for x in t: n = round(x * FPS); subprocess.run(['node', H + '/words.mjs', W + 'plan.json', W + 'look', str(n), str(n + 1), f'l{n}'], check=True, capture_output=True); D.update(json.load(open(f'{W}look/l{n}.json')))
     for x in t:
-        n = round(x * FPS); e = next(e for e in E if e['at'] <= n < e['at'] + e['n']); y = next(frames(e, n - e['at'], 1)); y = lay(y, '../look/' + D[str(n)] if D[str(n)] else ''); y = cv2.resize(y, (960, 540), interpolation=cv2.INTER_AREA); cv2.putText(y, f"{x:.1f} {e['scene']}:{e['shot']}", (8, 20), 0, .55, (255, 255, 0), 1, cv2.LINE_AA); I.append(y)
-    I += [np.zeros_like(I[0])] * (-len(I) % 2); cv2.imwrite(out, np.vstack([np.hstack(I[i:i + 2]) for i in range(0, len(I), 2)])[..., ::-1], [1, 88])
+        n = round(x * FPS); e = next(e for e in E if e['at'] <= n < e['at'] + e['n']); y = next(frames(e, n - e['at'], 1)); y = lay(y, '../look/' + D[str(n)] if D[str(n)] else ''); y = cv2.resize(y, (SX // (3 if TALL else 2), SY // (3 if TALL else 2)), interpolation=cv2.INTER_AREA); cv2.putText(y, f"{x:.1f} {e['scene']}:{e['shot']}", (8, 20), 0, .55, (255, 255, 0), 1, cv2.LINE_AA); I.append(y)
+    q = 5 if TALL else 2; I += [np.zeros_like(I[0])] * (-len(I) % q); cv2.imwrite(out, np.vstack([np.hstack(I[i:i + q]) for i in range(0, len(I), q)])[..., ::-1], [1, 88])
 if __name__ == '__main__': globals()[sys.argv[2]](*sys.argv[3:])

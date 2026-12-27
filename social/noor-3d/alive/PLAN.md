@@ -31,3 +31,8 @@ Sets ready as stills (26 Dec): city and lane at night (`alive_night`), feet at t
 - Sets serve several films: city by day and by night, market, lane at night, hills with flocks, house from inside (things, never the family), cave and its mountain, caravan, hunt, wells, army, palm town (Madinah), street and courtyard today.
 - A verse: one calm picture, no cut, only the recitation.
 - Never shown: prophets, Companions, their families, angels; no light, mat, cloak or shape that stands for one of them.
+
+## The one-minute upright pieces (27 Dec)
+One from each long film, for TikTok, Reels and Shorts, so that people find the whole film: The Cave (she covered him), The Road (one word: no), Badr (what you do when you win), Decree (what do I say?), Eid (something is missing).
+`films/<film>-min.txt` says which pictures of the film they take, `films/minute.py` cuts them (with the words, the voice and the lengths to draw), `films/<film>-min.over.json` holds places, labels and sounds; then `cutfilm.py <film>-min plan | words | beds | pic | sound | finish`. The upright scenes are `tall_<film>_<scene>/`, about an hour or less each on the Mac.
+`cave_home2` and `cave_street2` hold pictures of The Cave drawn once more (a second lamp, lanterns without a ring): cutfilm.py takes a picture from <scene>2 when it is there.

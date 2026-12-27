@@ -1,0 +1,45 @@
+{
+ "places": {
+  "valley:left": [
+   "After the battle of Badr",
+   "بعد معركة بدر",
+   "The year 624",
+   "سنة ٦٢٤ للميلاد"
+  ],
+  "near:bread": [
+   "A prisoner remembers",
+   "أسير يتذكّر"
+  ]
+ },
+ "labels": [],
+ "numbers": {},
+ "names": {},
+ "lines": {},
+ "beds": [
+  [
+   "voices",
+   4
+  ]
+ ],
+ "end": {
+  "next": "The Wells of Badr<br>The whole film is on YouTube",
+  "ar": "الفيلم كاملًا على يوتيوب"
+ },
+ "cues": [
+  [
+   "near:bread",
+   0.6,
+   "flutter"
+  ],
+  [
+   "things:money",
+   0.4,
+   "click"
+  ],
+  [
+   "things:letters",
+   0.8,
+   "page"
+  ]
+ ]
+}

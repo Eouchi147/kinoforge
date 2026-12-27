@@ -1,0 +1,47 @@
+{
+ "places": {
+  "home:dawn": [
+   "The morning of Eid",
+   "صباح العيد"
+  ],
+  "court:night": [
+   "Last week, in Ramadan",
+   "الأسبوع الماضي، في رمضان"
+  ],
+  "work:truck": [
+   "Last night",
+   "الليلة الماضية"
+  ]
+ },
+ "labels": [],
+ "numbers": {},
+ "names": {},
+ "lines": {},
+ "beds": [
+  [
+   "strings",
+   3
+  ]
+ ],
+ "end": {
+  "next": "The morning after Ramadan<br>The whole film is on YouTube",
+  "ar": "الفيلم كاملًا على يوتيوب"
+ },
+ "cues": [
+  [
+   "home:clock",
+   0.4,
+   "tick"
+  ],
+  [
+   "home:glass",
+   0.5,
+   "cup"
+  ],
+  [
+   "city:end",
+   3.2,
+   "songbird"
+  ]
+ ]
+}

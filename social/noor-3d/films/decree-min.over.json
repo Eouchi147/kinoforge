@@ -1,0 +1,70 @@
+{
+ "places": {
+  "home:hearth": [
+   "Aishah asks the Prophet ﷺ",
+   "عائشة تسأل النبي ﷺ"
+  ]
+ },
+ "labels": [
+  [
+   "homes:night",
+   0.6,
+   99,
+   "1,000 months",
+   "ألف شهر"
+  ]
+ ],
+ "numbers": {},
+ "names": {},
+ "lines": {},
+ "beds": [
+  [
+   "strings",
+   0
+  ]
+ ],
+ "end": {
+  "next": "The Night of Decree<br>The whole film is on YouTube",
+  "ar": "الفيلم كاملًا على يوتيوب"
+ },
+ "cues": [
+  [
+   "homes:dusk",
+   0.5,
+   "air"
+  ],
+  [
+   "now:list",
+   1.2,
+   "tick"
+  ],
+  [
+   "now:dishes",
+   0.6,
+   "drip"
+  ]
+ ],
+ "dua": [
+  "homes:roofs",
+  0.35,
+  [
+   [
+    "اللَّهُمَّ إِنَّكَ عَفُوٌّ",
+    "Allahumma innaka afuwwun"
+   ],
+   [
+    "تُحِبُّ الْعَفْوَ",
+    "tuhibbul afwa"
+   ],
+   [
+    "فَاعْفُ عَنِّي",
+    "fa’fu anni"
+   ]
+  ],
+  [
+   0.95,
+   3.3,
+   4.8
+  ]
+ ]
+}

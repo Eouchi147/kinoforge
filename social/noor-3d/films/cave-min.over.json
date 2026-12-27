@@ -1,0 +1,49 @@
+{
+ "places": {
+  "mountain:view": [
+   "Near Makkah, the year 610",
+   "قرب مكة، سنة ٦١٠ للميلاد",
+   "The night of the first verse",
+   "ليلة أول آية"
+  ]
+ },
+ "labels": [
+  [
+   "home:warm",
+   1.75,
+   99,
+   "Khadijah",
+   "خديجة"
+  ]
+ ],
+ "numbers": {},
+ "names": {},
+ "lines": {},
+ "beds": [
+  [
+   "voices",
+   2
+  ]
+ ],
+ "end": {
+  "next": "The Cave<br>The whole film is on YouTube",
+  "ar": "الفيلم كاملًا على يوتيوب"
+ },
+ "cues": [
+  [
+   "home:doorlight",
+   0.12,
+   "air"
+  ],
+  [
+   "table:meal",
+   0.5,
+   "cup"
+  ],
+  [
+   "city:dawn",
+   0.6,
+   "songbird"
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+# The Wells of Badr in one minute: what you do when you win. (428 to 483 and 557 seconds of the film)
+valley:left -2.35
+valley:cups
+valley:graves
+near:ropes
+near:bread
+near:bread2
+card:letters = things:money .34 | things:letters .66
+things:letters = things:letters+
+things:bread3
+hold 5

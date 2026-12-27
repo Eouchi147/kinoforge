@@ -1,0 +1,404 @@
+{
+"film": "road-min",
+"frames": 1437,
+"pictures": [
+{
+"shot": "taif:door1",
+"first": 0,
+"frames": 85
+},
+{
+"shot": "taif:door2",
+"first": 85,
+"frames": 95
+},
+{
+"shot": "taif:door3",
+"first": 180,
+"frames": 78
+},
+{
+"shot": "taif:rows",
+"first": 258,
+"frames": 158
+},
+{
+"shot": "taif:stones",
+"first": 416,
+"frames": 36
+},
+{
+"shot": "taif:wall",
+"first": 452,
+"frames": 77
+},
+{
+"shot": "taif:shade",
+"first": 529,
+"frames": 102
+},
+{
+"shot": "peaks:light",
+"first": 631,
+"frames": 173
+},
+{
+"shot": "peaks:two",
+"first": 804,
+"frames": 155
+},
+{
+"shot": "peaks:quiet",
+"first": 959,
+"frames": 60
+},
+{
+"shot": "taif:dawn",
+"first": 1019,
+"frames": 122
+},
+{
+"shot": "taif:play",
+"first": 1141,
+"frames": 103
+},
+{
+"shot": "taif:pray",
+"first": 1244,
+"frames": 193
+}
+],
+"voice": [
+{
+"take": "film-road-025__fd",
+"a": 0.32,
+"b": 2.28,
+"at": 0.22
+},
+{
+"take": "film-road-025__fd",
+"a": 2.39,
+"b": 3.61,
+"at": 2.29
+},
+{
+"take": "film-road-025__fd",
+"a": 3.69,
+"b": 5.05,
+"at": 3.59
+},
+{
+"take": "film-road-025__fd",
+"a": 5.33,
+"b": 7.54,
+"at": 5.23
+},
+{
+"take": "film-road-025__fd",
+"a": 7.79,
+"b": 10.66,
+"at": 7.69
+},
+{
+"take": "film-road-026__fd",
+"a": 0.27,
+"b": 2.81,
+"at": 10.98
+},
+{
+"take": "film-road-026__fd",
+"a": 3.18,
+"b": 6.53,
+"at": 13.89
+},
+{
+"take": "film-road-026__fd",
+"a": 6.8,
+"b": 7.91,
+"at": 17.51
+},
+{
+"take": "film-road-027__fd",
+"a": 0.32,
+"b": 3.1,
+"at": 19.04
+},
+{
+"take": "film-road-028__fd",
+"a": 0.31,
+"b": 2.15,
+"at": 22.24
+},
+{
+"take": "film-road-028__fd",
+"a": 2.47,
+"b": 4.16,
+"at": 24.4
+},
+{
+"take": "film-road-033__fd",
+"a": 8.33,
+"b": 9.99,
+"at": 26.515
+},
+{
+"take": "film-road-034__fd",
+"a": 0.28,
+"b": 1.82,
+"at": 28.595
+},
+{
+"take": "film-road-034__fd",
+"a": 1.82,
+"b": 4.05,
+"at": 30.135
+},
+{
+"take": "film-road-034__fd",
+"a": 4.29,
+"b": 5.16,
+"at": 32.605
+},
+{
+"take": "film-road-034__fd",
+"a": 5.21,
+"b": 8.68,
+"at": 33.525
+},
+{
+"take": "film-road-035__fd",
+"a": 0.32,
+"b": 1.23,
+"at": 37.415
+},
+{
+"take": "film-road-035__fd",
+"a": 3.07,
+"b": 4.28,
+"at": 38.745
+},
+{
+"take": "film-road-035__fd",
+"a": 4.3,
+"b": 5.03,
+"at": 39.975
+},
+{
+"take": "film-road-036__fd",
+"a": 0.32,
+"b": 1.61,
+"at": 41.125
+},
+{
+"take": "film-road-036__fd",
+"a": 1.7,
+"b": 4.86,
+"at": 42.505
+},
+{
+"take": "film-road-036__fd",
+"a": 4.87,
+"b": 6.53,
+"at": 45.675
+},
+{
+"take": "film-road-037__fd",
+"a": 0.29,
+"b": 2.5,
+"at": 47.755
+},
+{
+"take": "film-road-037__fd",
+"a": 2.58,
+"b": 4.16,
+"at": 50.045
+},
+{
+"take": "film-road-038__fd",
+"a": 1.19,
+"b": 3.88,
+"at": 52.045
+}
+],
+"words": [
+{
+"a": 0.16,
+"b": 2.28,
+"en": "He talks to the three leaders of the town.",
+"ar": "كلّم سادتها الثلاثة.",
+"i": 99
+},
+{
+"a": 2.23,
+"b": 3.61,
+"en": "The first one laughs.",
+"ar": "فسخر الأول.",
+"i": 100
+},
+{
+"a": 3.53,
+"b": 5.05,
+"en": "The second one says:",
+"ar": "وقال الثاني:",
+"i": 101
+},
+{
+"a": 5.17,
+"b": 7.54,
+"en": "couldn't God find anybody better than you?",
+"ar": "أما وجد الله أحدًا يرسله غيرك؟",
+"i": 102
+},
+{
+"a": 7.63,
+"b": 10.66,
+"en": "The third one says: I will never speak to you.",
+"ar": "وقال الثالث: والله لا أكلّمك أبدًا.",
+"i": 103
+},
+{
+"a": 10.92,
+"b": 13.62,
+"en": "And as he leaves, they send the children after him.",
+"ar": "وحين خرج، أغروا به سفهاءهم وصبيانهم.",
+"i": 104
+},
+{
+"a": 13.83,
+"b": 17.34,
+"en": "And the street has two rows of people, throwing stones.",
+"ar": "فوقفوا صفّين يرمونه بالحجارة.",
+"i": 105
+},
+{
+"a": 17.45,
+"b": 18.72,
+"en": "They aim at his feet.",
+"ar": "حتى دميت قدماه.",
+"i": 106
+},
+{
+"a": 18.98,
+"b": 21.92,
+"en": "He gets as far as a garden wall. And he sits down.",
+"ar": "فلجأ إلى بستان، وجلس.",
+"i": 108
+},
+{
+"a": 22.18,
+"b": 24.18,
+"en": "If you are at the bottom of something tonight,",
+"ar": "إن كنت الليلة في أشدّ أيامك،",
+"i": 111
+},
+{
+"a": 24.34,
+"b": 26.19,
+"en": "look who sat there before you.",
+"ar": "فانظر من جلس هناك قبلك.",
+"i": 112
+},
+{
+"a": 26.455,
+"b": 28.275,
+"en": "And the angel is calling to him.",
+"ar": "فناداه جبريل.",
+"i": 132
+},
+{
+"a": 28.535,
+"b": 30.235,
+"en": "God heard what they said to you.",
+"ar": "إن الله قد سمع قول قومك لك.",
+"i": 133
+},
+{
+"a": 30.075,
+"b": 32.465,
+"en": "And He sent you the angel of the mountains.",
+"ar": "وقد بعث إليك ملك الجبال.",
+"i": 134
+},
+{
+"a": 32.545,
+"b": 33.575,
+"en": "Tell him what you want.",
+"ar": "لتأمره بما شئت فيهم.",
+"i": 135
+},
+{
+"a": 33.465,
+"b": 37.095,
+"en": "If you say so, he will close these two mountains on them.",
+"ar": "إن شئت أن يُطبق عليهم الأخشبين.",
+"i": 136
+},
+{
+"a": 37.355,
+"b": 38.425,
+"en": "Think about that.",
+"ar": "فكّر في هذا.",
+"i": 137
+},
+{
+"a": 38.685,
+"b": 40.055,
+"en": "Nobody would blame him.",
+"ar": "ولن يلومه أحد.",
+"i": 139
+},
+{
+"a": 39.915,
+"b": 40.805,
+"en": "One word.",
+"ar": "كلمة واحدة.",
+"i": 140
+},
+{
+"a": 41.065,
+"b": 42.515,
+"en": "He says: no.",
+"ar": "قال: لا.",
+"i": 141
+},
+{
+"a": 42.445,
+"b": 45.765,
+"en": "I hope that God will bring, from their children,",
+"ar": "بل أرجو أن يُخرج الله من أصلابهم",
+"i": 142
+},
+{
+"a": 45.615,
+"b": 47.435,
+"en": "people who worship Him alone.",
+"ar": "من يعبد الله وحده لا يشرك به شيئًا.",
+"i": 143
+},
+{
+"a": 47.695,
+"b": 50.065,
+"en": "He looked at the people who threw the stones,",
+"ar": "نظر إلى من رموه بالحجارة،",
+"i": 144
+},
+{
+"a": 49.985,
+"b": 51.725,
+"en": "and he saw their grandchildren.",
+"ar": "فرأى أحفادهم.",
+"i": 145
+},
+{
+"a": 51.985,
+"b": 54.835,
+"en": "A few years later, that whole town believed.",
+"ar": "فبعد سنوات، أسلمت تلك المدينة كلها.",
+"i": 147
+}
+],
+"chapters": [],
+"verses": [],
+"names": [],
+"title": []
+}

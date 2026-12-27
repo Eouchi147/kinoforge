@@ -1,0 +1,25 @@
+# The Eid film in one minute: something is missing.
+home:dawn
+home:clock
+home:bowls
+home:plate
+court:night
+home:glass
+home:queue
+home:shoe
+home:iron
+home:dates
+street:all
+street:gran
+street:above
+field:rows
+work:truck
+work:corridor
+field:ground
+table:pack
+keep:mat
+keep:page
+keep:plant
+street:happy
+city:end
+hold 3.5

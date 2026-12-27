@@ -1,0 +1,347 @@
+{
+"film": "cave-min",
+"frames": 1391,
+"pictures": [
+{
+"shot": "mountain:view",
+"first": 0,
+"frames": 64
+},
+{
+"shot": "mountain:down",
+"first": 64,
+"frames": 51
+},
+{
+"shot": "lane:run",
+"first": 115,
+"frames": 92
+},
+{
+"shot": "home:doorlight",
+"first": 207,
+"frames": 58
+},
+{
+"shot": "home:cloth",
+"first": 265,
+"frames": 91
+},
+{
+"shot": "home:lamp2",
+"first": 356,
+"frames": 74
+},
+{
+"shot": "street:window",
+"first": 430,
+"frames": 102
+},
+{
+"shot": "home:warm2",
+"first": 532,
+"frames": 227
+},
+{
+"shot": "table:meal",
+"first": 759,
+"frames": 39
+},
+{
+"shot": "table:carry",
+"first": 798,
+"frames": 57
+},
+{
+"shot": "table:give",
+"first": 855,
+"frames": 48
+},
+{
+"shot": "table:guest",
+"first": 903,
+"frames": 32
+},
+{
+"shot": "table:stand",
+"first": 935,
+"frames": 66
+},
+{
+"shot": "home:lamp3",
+"first": 1001,
+"frames": 123
+},
+{
+"shot": "home:warm",
+"first": 1124,
+"frames": 59
+},
+{
+"shot": "city:dawn",
+"first": 1183,
+"frames": 208
+}
+],
+"voice": [
+{
+"take": "film-cave-047__fd",
+"a": 0.32,
+"b": 2.43,
+"at": 0.323
+},
+{
+"take": "film-cave-047__fd",
+"a": 2.71,
+"b": 4.58,
+"at": 2.713
+},
+{
+"take": "film-cave-048__fd",
+"a": 0.32,
+"b": 3.82,
+"at": 5.003
+},
+{
+"take": "film-cave-048__fd",
+"a": 4.16,
+"b": 6.34,
+"at": 8.843
+},
+{
+"take": "film-cave-048__fd",
+"a": 6.43,
+"b": 9.96,
+"at": 11.113
+},
+{
+"take": "film-cave-049__fd",
+"a": 1.72,
+"b": 4.37,
+"at": 15.063
+},
+{
+"take": "film-cave-050__fd",
+"a": 2.12,
+"b": 5.96,
+"at": 18.133
+},
+{
+"take": "film-cave-051__fd",
+"a": 5.28,
+"b": 9.21,
+"at": 22.393
+},
+{
+"take": "film-cave-051__fd",
+"a": 9.33,
+"b": 12.7,
+"at": 26.443
+},
+{
+"take": "film-cave-052__fd",
+"a": 0.32,
+"b": 1.64,
+"at": 30.233
+},
+{
+"take": "film-cave-052__fd",
+"a": 1.87,
+"b": 3.26,
+"at": 31.783
+},
+{
+"take": "film-cave-052__fd",
+"a": 3.48,
+"b": 5.72,
+"at": 33.393
+},
+{
+"take": "film-cave-052__fd",
+"a": 5.75,
+"b": 7.66,
+"at": 35.663
+},
+{
+"take": "film-cave-052__fd",
+"a": 7.81,
+"b": 8.96,
+"at": 37.723
+},
+{
+"take": "film-cave-052__fd",
+"a": 9.2,
+"b": 11.6,
+"at": 39.113
+},
+{
+"take": "film-cave-053__fd",
+"a": 0.28,
+"b": 3.86,
+"at": 41.933
+},
+{
+"take": "film-cave-053__fd",
+"a": 4.01,
+"b": 4.99,
+"at": 45.663
+},
+{
+"take": "film-cave-054__fd",
+"a": 0.28,
+"b": 1.23,
+"at": 47.063
+},
+{
+"take": "film-cave-054__fd",
+"a": 1.59,
+"b": 4.54,
+"at": 49.873
+}
+],
+"words": [
+{
+"a": 0.263,
+"b": 2.533,
+"en": "He does not come down the mountain like a hero.",
+"ar": "لم ينزل من الجبل مزهوًّا.",
+"i": 160
+},
+{
+"a": 2.653,
+"b": 4.683,
+"en": "He comes down shaking.",
+"ar": "نزل وفؤاده يرجف.",
+"i": 161
+},
+{
+"a": 4.943,
+"b": 8.603,
+"en": "He runs through the dark, to the one person he trusts most.",
+"ar": "أسرع في الظلام إلى أحبّ الناس إليه.",
+"i": 162
+},
+{
+"a": 8.783,
+"b": 11.123,
+"en": "Cover me, he says. Cover me.",
+"ar": "قال: زمّلوني، زمّلوني.",
+"i": 163
+},
+{
+"a": 11.053,
+"b": 14.743,
+"en": "And she covers him, and holds on, until the fear goes.",
+"ar": "فزمّلوه حتى ذهب عنه الروع.",
+"i": 164
+},
+{
+"a": 15.003,
+"b": 17.813,
+"en": "And he says: I was afraid for myself.",
+"ar": "وقال: لقد خشيت على نفسي.",
+"i": 166
+},
+{
+"a": 18.073,
+"b": 22.073,
+"en": "If someone you love came home, and told you this, what would you say?",
+"ar": "لو جاءك من تحبّ وأخبرك بهذا، فماذا تقول؟",
+"i": 168
+},
+{
+"a": 22.333,
+"b": 26.423,
+"en": "She looked at the man she had known for fifteen years, and said:",
+"ar": "نظرت إلى الرجل الذي عرفته خمس عشرة سنة وقالت:",
+"i": 171
+},
+{
+"a": 26.383,
+"b": 29.913,
+"en": "no. Never. God would never let you down.",
+"ar": "كلّا، والله ما يخزيك الله أبدًا.",
+"i": 172
+},
+{
+"a": 30.173,
+"b": 31.653,
+"en": "And listen to her reasons.",
+"ar": "واسمع أسبابها.",
+"i": 173
+},
+{
+"a": 31.723,
+"b": 33.273,
+"en": "You keep your family together.",
+"ar": "إنك لتصل الرحم.",
+"i": 174
+},
+{
+"a": 33.333,
+"b": 35.733,
+"en": "You carry the ones who can't carry themselves.",
+"ar": "وتحمل الكلّ.",
+"i": 175
+},
+{
+"a": 35.603,
+"b": 37.673,
+"en": "You give to people who have nothing.",
+"ar": "وتكسب المعدوم.",
+"i": 176
+},
+{
+"a": 37.663,
+"b": 38.973,
+"en": "You welcome the guest.",
+"ar": "وتقري الضيف.",
+"i": 177
+},
+{
+"a": 39.053,
+"b": 41.613,
+"en": "You stand by anyone hit by hard times.",
+"ar": "وتعين على نوائب الحقّ.",
+"i": 178
+},
+{
+"a": 41.873,
+"b": 45.613,
+"en": "She did not talk about miracles. She talked about kindness.",
+"ar": "لم تتحدّث عن معجزات، بل عن الخير الذي يصنعه.",
+"i": 179
+},
+{
+"a": 45.603,
+"b": 46.743,
+"en": "That was her proof.",
+"ar": "كان ذلك دليلها.",
+"i": 180
+},
+{
+"a": 47.003,
+"b": 48.113,
+"en": "Remember her name.",
+"ar": "تذكّر اسمها: خديجة.",
+"i": 181
+},
+{
+"a": 48.313,
+"b": 52.923,
+"en": "The first person on earth to believe him was a woman.",
+"ar": "أول من آمن به على وجه الأرض امرأة.",
+"i": 182
+}
+],
+"chapters": [],
+"verses": [],
+"names": [
+{
+"take": "film-ar-khadijah",
+"at": 48.373,
+"room": 1.5
+}
+],
+"title": []
+}

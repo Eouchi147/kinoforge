@@ -178,5 +178,15 @@
  "page": {
   "page": 5.2917,
   "lampon": 9.25
+ },
+ "home2": {
+  "doorlight": 2.6667,
+  "cloth": 4.0833,
+  "lamp2": 3.2917
+ },
+ "street2": {
+  "window": 4.5417,
+  "late": 4.3333,
+  "night": 3.375
  }
 }

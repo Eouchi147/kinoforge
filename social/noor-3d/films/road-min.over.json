@@ -1,0 +1,41 @@
+{
+ "places": {
+  "taif:door1": [
+   "Ta’if, about the year 619",
+   "الطائف، نحو سنة ٦١٩",
+   "The Prophet ﷺ asks to be heard",
+   "النبي ﷺ يطلب أن يسمعوه"
+  ]
+ },
+ "labels": [],
+ "numbers": {},
+ "names": {},
+ "lines": {},
+ "beds": [
+  [
+   "strings",
+   2
+  ]
+ ],
+ "end": {
+  "next": "The Road<br>The whole film is on YouTube",
+  "ar": "الفيلم كاملًا على يوتيوب"
+ },
+ "cues": [
+  [
+   "taif:stones",
+   0.5,
+   "click"
+  ],
+  [
+   "peaks:light",
+   0.4,
+   "air"
+  ],
+  [
+   "taif:pray",
+   0.35,
+   "songbird"
+  ]
+ ]
+}

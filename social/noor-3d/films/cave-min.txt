@@ -1,0 +1,16 @@
+# The Cave in one minute: he comes home shaking, and what she says. (330 to 383 seconds of the film)
+mountain:down -2.35 = mountain:view .56 | mountain:down .44
+lane:run
+home:doorlight
+home:cloth
+home:lamp2
+street:window
+home:warm2
+table:meal
+table:carry
+table:give
+table:guest
+table:stand
+home:lamp3
+card:khadijah = home:warm .40 | city:dawn .60
+hold 5

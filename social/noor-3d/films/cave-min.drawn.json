@@ -1,0 +1,30 @@
+{
+ "mountain": {
+  "view": 4.3333,
+  "down": 7.375
+ },
+ "lane": {
+  "run": 4.0833
+ },
+ "home": {
+  "doorlight": 2.6667,
+  "cloth": 4.0833,
+  "lamp2": 3.2917,
+  "warm2": 9.6667,
+  "lamp3": 5.375,
+  "warm": 6.2917
+ },
+ "street": {
+  "window": 4.5417
+ },
+ "table": {
+  "meal": 1.875,
+  "carry": 2.6667,
+  "give": 2.2083,
+  "guest": 1.5833,
+  "stand": 3.0417
+ },
+ "city": {
+  "dawn": 8.7917
+ }
+}

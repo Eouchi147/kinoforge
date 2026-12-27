@@ -1,0 +1,15 @@
+# The Road in one minute: a whole town throws stones, and he may choose what happens to it. (220 to 303 seconds of the film)
+taif:door1
+taif:door2
+taif:door3
+taif:rows
+taif:stones
+taif:wall
+taif:shade
+peaks:light
+peaks:two
+peaks:quiet
+taif:dawn
+taif:play
+taif:pray
+hold 5

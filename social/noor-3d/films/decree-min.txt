@@ -1,0 +1,13 @@
+# The Night of Decree in one minute: what do I say? (16, 510 to 556 seconds of the film)
+homes:dusk
+homes:night
+home:hearth
+home:ask
+now:list
+homes:stars
+homes:calm
+card:dua = homes:roofs
+now:dishes -1.3
+now:late
+street:late
+hold 5
