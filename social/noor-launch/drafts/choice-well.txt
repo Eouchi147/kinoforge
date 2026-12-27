@@ -1,0 +1,28 @@
+series: What Would You Do?
+title: A thirsty dog, one shoe
+youtube: A thirsty dog, one shoe
+approved: no
+day: 2027-04-01
+seconds: 43.0
+tags: Islam Animals Mercy Dog Prophet
+[short]
+You have just had your drink. The dog has not.
+
+One man went back down the well, and came up with his shoe in his teeth.
+
+When did an animal change your day?
+
+More at noorcodex.com
+[text]
+You have just had your drink. The dog has not.
+
+One man went back down the well, and came up with his shoe in his teeth.
+
+When did an animal change your day?
+
+More at noorcodex.com
+[youtube]
+Sources
+Sahih al-Bukhari 2363: the man, the well, the dog eating mud from thirst, the shoe carried up in his teeth; God thanked him and forgave him; there is a reward for every living thing
+Sahih al-Bukhari 2466: the same story, he went down the well again
+The film is already drawn (noor-comic/films/well.py); the spoken words follow the words on the page

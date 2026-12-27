@@ -12,7 +12,7 @@ def edl():
     """(first frame, scene, its first frame there, how many are drawn, melt, dip)"""
     E = []; V = {round(v['at'] * FPS) for v in J['verses']}; soft = ('card', 'map')
     for k, p in enumerate(P):
-        s, n = p['shot'].split(':'); s = s + '2' if n in DR.get(s + '2', {}) else s; L = list(DR.get(s, {}).items()); f = 0  # <scene>2: some of its pictures drawn once more
+        s, n = p['shot'].split(':'); s = next((s + z for z in '32' if n in DR.get(s + z, {})), s); L = list(DR.get(s, {}).items()); f = 0  # <scene>2, <scene>3: some of its pictures drawn once more
         for a, d in L:
             if a == n: break
             f += round(d * FPS)

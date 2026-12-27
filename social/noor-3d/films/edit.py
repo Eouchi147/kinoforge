@@ -17,7 +17,7 @@ def takes(f):
         for k, x in enumerate(X): T[idx[q]] = (n, round(cut[k], 3), round(cut[k + 1], 3), w); q += 1
     return W, T
 _e = {}
-FIRST = {'9:40': (22.26, 'مَعَنَا', 'Allah is with us."')}
+FIRST = {'9:40': (dict(hudhaify=22.26, aaqib=26.95), 'مَعَنَا', 'Allah is with us."')}
 def loud(name):
     if name not in _e: x = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', f'{H}/../../noor-voices/takes/{name}.mp3', '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], capture_output=True).stdout, np.float32); _e[name] = np.sqrt((x[:len(x) // 160 * 160].reshape(-1, 160) ** 2).mean(1))
     return _e[name]
@@ -39,7 +39,7 @@ def edit(name):
         if k.startswith('verse'):
             r = REC[W[int(k.split()[1])]['text'] if W[int(k.split()[1])]['text'] in REC else W[int(k.split()[1])]['sub']]; ref = next(z for z in (W[int(k.split()[1])]['text'], W[int(k.split()[1])]['sub']) if z in REC)
             if k.endswith(' first'):  # only up to a stop the mushaf allows, where the reciter really stops
-                e, ar, en = FIRST[ref]; A0, E0 = VV[ref]['ayahs'][0]; p0 = r['parts'][0]; r = dict(r, parts=[[p0[0], p0[1], e]], secs=round(r['starts'][0] + e - p0[1] + 1.5, 2)); VV[ref] = dict(ayahs=[[A0[:A0.index(ar) + len(ar)], E0[:E0.index(en) + len(en)]]], ref="From " + VV[ref]['ref'])
+                e, ar, en = FIRST[ref]; A0, E0 = VV[ref]['ayahs'][0]; p0 = r['parts'][0]; e = e[p0[0].split('-')[0]]; r = dict(r, parts=[[p0[0], p0[1], e]], secs=round(r['starts'][0] + e - p0[1] + 1.5, 2)); VV[ref] = dict(ayahs=[[A0[:A0.index(ar) + len(ar)], E0[:E0.index(en) + len(en)]]], ref="From " + VV[ref]['ref'])
             elif len(k.split()) > 2: n = int(k.split()[2]); full = r; r = dict(r, parts=r['parts'][:n], starts=r['starts'][:n], secs=round(r['starts'][n] + .1, 2), ayahs=n); c, v0 = ref.split(':'); VV[ref] = dict(ayahs=VV[ref]['ayahs'][:n], ref=f"Qur'an {c}:{v0.split('-')[0]}-{int(v0.split('-')[0]) + n - 1}")  # verse <line> <n>: only the first n of its verses
             new(p[0], t); Q.append(dict(at=round(t, 3), ref=ref, secs=r['secs'], who=r['who'], parts=r['parts'], starts=r['starts'], ayahs=VV[ref]['ayahs'], name=VV[ref]['ref'])); t += r['secs'] + .3; last = None; continue
         ids = [int(y) for y in k.split()]; cuts = []; t0 = t
@@ -64,7 +64,8 @@ def edit(name):
     for p, q in zip(P, P[1:] + [None]): p['first'] = 0 if p is P[0] else round(p['at'] * FPS); p['frames'] = (round(q['at'] * FPS) if q else round(end * FPS)) - p['first']; p.pop('at')
     J = dict(film=name, frames=round(end * FPS), pictures=P, voice=V, words=S, chapters=C, verses=Q, names=A_, title=TI); json.dump(J, open(f'{H}/{name}.json', 'w'), indent=0, ensure_ascii=False); N = {}
     for p in P: s, k = p['shot'].split(':'); N.setdefault(s, {})[k] = round((p['frames'] + round(HANDLE * FPS)) / FPS, 4)
-    json.dump(N, open(f'{H}/{name}.shots.json', 'w'), indent=1); return J, N
+    D = f'{H}/{name}.drawn.json'; D = json.load(open(D)) if os.path.exists(D) else {}  # a picture already ordered longer (room for a slower reader) stays that long
+    N = {s: {k: max(v, D.get(s, {}).get(k, 0)) for k, v in x.items()} for s, x in N.items()}; json.dump(N, open(f'{H}/{name}.shots.json', 'w'), indent=1); return J, N
 def shots(film, scene): return [dict(name=k, dur=v) for k, v in json.load(open(f'{H}/{film}.shots.json'))[scene].items()]
 if __name__ == '__main__':
     J, N = edit(sys.argv[1]); print(f"{J['frames'] / FPS / 60:.2f} min, {len(J['pictures'])} pictures, {sum(p['frames'] for p in J['pictures']) / FPS / len(J['pictures']):.1f} s each")
