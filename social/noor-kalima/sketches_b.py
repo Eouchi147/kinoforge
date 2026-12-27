@@ -1,5 +1,5 @@
 """Kalima: the small pictures of eleven more films (ikhlas, insan, iqra, istighfar, jamil, kawthar, khushu, mawadda, nur, qadr, qalb), made the way sketches.py makes them. sketches_b.py <out.jpg> [names] = all of them on one sheet."""
-import numpy as np, sys
+import math, numpy as np, sys
 from sketches import S, curve, arc, poly, ground, moon, rain, cloud, light, waves
 
 def b_fill(p, n=16, g=1, wd=1.9, up=1):  # a shape washed in with upright strokes side by side, then its edge
@@ -137,10 +137,13 @@ def b_cut():
         r, e, d, n = rope(p); o += r
         for k in (-1, -.55, -.1, .35, .8): o.append(S([e + n * 26 * k, e + d * 46 + n * 40 * k, e + d * (92 + 22 * np.cos(k * 5)) + n * 84 * k], 9, int(abs(k + .1) < .01)))
     return o + [S([(520, 90), (560, 180), (548, 214)], 9), S([(596, 70), (600, 150)], 9), S([(668, 100), (636, 168)], 9)]
-def b_river():
-    cp = lambda x, y, s: [S(arc(x, y - 44 * s, 26 * s, 0, 360, 7 * s), 9, 1), S([(x - 26 * s, y - 44 * s), (x - 20 * s, y - 8 * s), (x, y), (x + 20 * s, y - 8 * s), (x + 26 * s, y - 44 * s)], 13, 1)]
-    o = [S([(30, 236), (240, 226), (470, 232)], 12), S([(560, 232), (760, 224), (970, 236)], 12), S([(478, 232), (420, 280), (470, 330), (400, 400), (230, 470), (150, 590)], 17), S([(552, 232), (520, 276), (600, 326), (640, 400), (700, 470), (850, 590)], 17)] + [S([(x, y), (x + w * .3, y - 9), (x + w * .6, y + 5), (x + w, y - 5)], 10) for x, y, w in ((486, 292, 60), (470, 366, 110), (420, 430, 90), (560, 452, 90), (330, 510, 130), (520, 520, 140), (250, 574, 120), (440, 580, 150), (660, 566, 100))]
-    P = ((330, 330, 1.1), (176, 440, 1.8), (716, 326, 1.1), (872, 442, 1.8)); return o + [S(arc(x, y, 9, 0, 360), 20, 1) for x, y in ((90, 110), (226, 40), (338, 140), (450, 40), (566, 130), (680, 30), (790, 130), (916, 60))] + [s for x, y, k in P for s in cp(x, y, k)]
+def b_stars():  # as many as the stars: tonight's sky over ordinary hills (the river itself is not drawn)
+    g = np.random.default_rng(21); P = []
+    while len(P) < 34:
+        p = (g.uniform(40, 960), g.uniform(10, 350))
+        if all(math.hypot(p[0] - q[0], p[1] - q[1]) > 74 for q in P): P.append(p)
+    P.sort(); o = [S([(20, 520), (180, 452), (330, 430), (480, 476), (620, 520)], 15), S([(420, 456), (600, 410), (760, 424), (900, 480), (980, 506)], 15), S([(20, 566), (300, 548), (640, 562), (980, 550)], 12), S([(700, 418), (704, 380), (698, 344)], 11), S(arc(698, 318, 30, 90, 450), 12)]
+    return o + [S(arc(x, y, (6, 9, 7, 11)[i % 4], 0, 360), (14, 19, 15, 22)[i % 4], 1) for i, (x, y) in enumerate(P)]
 def b_drink(): return big(b_fill([(330, 262), (420, 244), (500, 240), (580, 244), (670, 262), (580, 282), (500, 286), (420, 282)], 15) + [S(arc(500, 262, 196, 0, 360, 34), 15), S([(304, 262), (318, 362), (380, 460), (460, 500), (500, 504), (540, 500), (620, 460), (682, 362), (696, 262)], 20), S([(462, 502), (452, 544), (380, 566)], 14), S([(538, 502), (548, 544), (620, 566)], 14), S([(380, 566), (500, 582), (620, 566)], 14), S([(338, 350), (420, 384), (500, 392), (580, 384), (662, 350)], 10)] + [S([(350 + 50 * i, 372 + 14 * (1 - abs(i - 3) / 3)), (374 + 50 * i, 404 + 14 * (1 - abs(i - 3) / 3))], 8) for i in range(7)] + [b_star(x, y, 6) for x, y in ((180, 160), (290, 70), (420, 130), (500, 40), (610, 120), (730, 60), (830, 170), (110, 300), (890, 310))], 1.12)
 
 # khushu: dry ground; a rug here and the heart there; the first green
@@ -235,7 +238,7 @@ def b_bread():  # the bread lies on the iron plate; the two arrows say what the 
     return [S(arc(500, 372, 340, 0, 360, 104, 40), 20), S([(162, 384), (186, 440), (300, 492), (500, 510), (700, 492), (814, 440), (838, 384)], 18), S(arc(500, 352, 226, 0, 360, 66, 30), 17), S(arc(500, 366, 226, 172, 8, 68, 20), 11)] + [S([(500 + x, 350 + y), (528 + x, 354 + y)], 15, 1) for x, y in ((-160, -6), (-104, 22), (-70, -30), (-14, 6), (36, -30), (76, 24), (128, -6))] + [S([(236, 250), (262, 160), (340, 98), (440, 76)], 13), S([(440, 76), (398, 52)], 12), S([(440, 76), (404, 108)], 12), S([(764, 100), (742, 186), (680, 236), (566, 250)], 13), S([(566, 250), (606, 222)], 12), S([(566, 250), (610, 276)], 12)] + b_fire(290, 712, 606, 84, 8, 5)
 def b_pillow(): return [S([(170, 420), (250, 372), (500, 356), (750, 372), (830, 420), (846, 486), (816, 548), (500, 572), (184, 548), (154, 486), (170, 420)], 20), S([(170, 420), (120, 392)], 13), S([(830, 420), (880, 392)], 13), S([(184, 548), (130, 580)], 13), S([(816, 548), (870, 580)], 13), S([(400, 440), (500, 476), (600, 440)], 11), S([(440, 490), (500, 506), (560, 490)], 9)] + [S([(500, y), (500, y + 34)], 8) for y in (30, 96, 162, 228, 294)] + moon(740, 150, 70) + [b_star(x, y, 6) for x, y in ((590, 90), (640, 220), (860, 80), (900, 210), (820, 280), (580, 290))] + rain(110, 450, 40, 330, 13, 7)
 
-ALL = [b_pot, b_jar, b_coinbox, b_strain, b_eye, b_camp, b_fork, b_bench, b_cave, b_beads, b_rehal, b_stairs, b_dye, b_mail, b_empty, b_full, b_melt, b_well, b_lit, b_nights, b_loaded, b_cut, b_river, b_drink, b_dry, b_market, b_shoot, b_vase, b_medicine, b_cradle, b_dish, b_candle, b_blossom, b_niche, b_cat, b_years, b_measure, b_crowd, b_ten, b_knocker, b_palmheart, b_bread, b_pillow]
+ALL = [b_pot, b_jar, b_coinbox, b_strain, b_eye, b_camp, b_fork, b_bench, b_cave, b_beads, b_rehal, b_stairs, b_dye, b_mail, b_empty, b_full, b_melt, b_well, b_lit, b_nights, b_loaded, b_cut, b_stars, b_drink, b_dry, b_market, b_shoot, b_vase, b_medicine, b_cradle, b_dish, b_candle, b_blossom, b_niche, b_cat, b_years, b_measure, b_crowd, b_ten, b_knocker, b_palmheart, b_bread, b_pillow]
 if __name__ == '__main__':
     import cv2; from sketches import draw; out = []; pick = [f for f in ALL if f.__name__ in sys.argv[2:]] or ALL; n = 5 if len(pick) > 12 else 3; sz = (400, 270) if n == 5 else (660, 440)
     for f in pick:
