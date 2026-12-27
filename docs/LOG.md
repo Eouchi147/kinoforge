@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- 11 Names drawn once more with simpler pictures (no bed, sandals, lone lamp or single star beside words about God or the Prophet)
 - The Cave on the free machines with the newest pictures, from the beginning of the film (the Mac comes from the end); the old run stopped
 - Written cards of The Road, Badr and the Night of Decree: no flame beside words about God or the Prophet. Badr, the night of the prayer: several palms and the whole camp instead of one tree. Tall trailer cut and mixed (43 s)
 - Women in the old towns: a black patch on the front of their dress is gone (a corner of the cloth had kept its old colour). The Road, market: nobody near us while the line speaks of one man; porters walk away from us
