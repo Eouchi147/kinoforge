@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- 27 Dec, 13:58 UTC, Noor: five approved films (hair, words, white, baraka, subhan) go to the shelf again with their better pictures; same films, same dates. Cost 0.
 - 27 Dec, 13:45 UTC, Noor: all 555 pictures of the five long films have now been looked at (111 made better). Last ones: no lamp beside written words of the Qur'an in decree_things, several lanterns instead of one in decree_street, no tracks on the beach under the verse of peace, the class of decree_school seen from behind. Cover words of the Arabic word films break into even lines. Cost 0.
 - 27 Dec, 13:36 UTC, Noor: the last two long films reviewed picture by picture. Eid film: a missing dawn built, black patch under window posts gone, five goats. The Night of Decree: the home by night became the village by night (nothing may stand for the Prophet's family), six lamps where one goes out, boards of the school on planks, the teacher from behind; lengths in cave.drawn.json and decree.drawn.json now equal to what is drawn. Kalima: dua, mawadda, waswas with better drawings, ikhlas and sura with upright bars only; sent again with the 15 ink comics (the farm now has OpenEXR). Cost 0.
 - The Wells of Badr looked through again: several fires instead of one, no low sun under the verse, five shields instead of two, dust instead of the two hawks, several palms in the night of the prayer. The Name Al-Hakim sent once more (stars instead of one moon)
