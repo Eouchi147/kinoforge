@@ -16,6 +16,7 @@
   "gate": 20.7083,
   "hot": 4.25,
   "dawn": 4.625,
+  "permit": 20.4167,
   "far": 6.7083,
   "rider": 2.8333,
   "evening": 4.9167,
@@ -48,17 +49,6 @@
  },
  "sand": {
   "stone": 6.5833
- },
- "wells": {
-  "permit": 20.4167,
-  "tired": 7.2917,
-  "fires": 4.4167,
-  "saddles": 5.9583,
-  "wide": 5.6667,
-  "dark": 3.6667,
-  "morning": 6.875,
-  "basin": 3.125,
-  "verse": 18.4583
  },
  "card": {
   "places": 13.3333,
@@ -100,6 +90,16 @@
   "wave": 3.1667,
   "spears": 3.5417,
   "music": 2.9167
+ },
+ "wells": {
+  "tired": 7.2917,
+  "fires": 4.4167,
+  "saddles": 5.9583,
+  "wide": 5.6667,
+  "dark": 3.6667,
+  "morning": 6.875,
+  "basin": 3.125,
+  "verse": 18.4583
  },
  "shore": {
   "horses": 6.0417

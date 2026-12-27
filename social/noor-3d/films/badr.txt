@@ -7,7 +7,7 @@ verse 6 : palms:gate
 11 12 : lane:sold | market:sold
 13 14 : sand:stone
 15 : palms:dawn
-verse 16 : wells:permit
+verse 16 : palms:permit
 17 18 : +
 19 20 21 : card:places
 title: The Wells of Badr | آبار بدر
