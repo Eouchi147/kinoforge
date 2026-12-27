@@ -16,7 +16,7 @@ def gd(b, K):
     def tear(t, on=1., f=.55):
         for i, o in enumerate(dr): s = (-1, 1)[i % 2]; q = (t * f + .5 * (i // 2) + .23 * (i % 2)) % 1; show(o, on > .02 and q < .92); o.location = (.135 + .05 * q, s * (.165 - .01 * q), .03 - .36 * q ** 1.5); o.scale = (.75 * on * min(1, q * 6) + .01,) * 3
     def gate(k): g.rotation_euler = (0, 0, 1.25 * k)
-    def base(t): c.at(0, .3, 0, US); [setattr(j, 'rotation_euler', (0, 0, 0)) for j, _ in c.leg + c.ear]; [setattr(j, 'location', c.r0[id(j)]) for j, _ in c.leg]; c.b.location = c.r0[id(c.b)]; c.b.rotation_euler = (0, 0, 0); c.nod(0, 0, 0, 0, .35); c.face(.3, 0, t); c.tail.rotation_euler = (.3 * math.sin(t * 1.8), 0, 0); load(0); tr.location = (0, -30, 0); show(hy, False); tear(t, 0); gate(0); [(q.at(0, -30 - i), q.fold(), q.eyes_(0, t)) for i, q in enumerate(bd)]; LA['e'].location = (0, -30, 0); LA['p'].data.energy = 0; night(0); S.drift(t); S.wind(t); [setattr(p['c'], 'rotation_euler', (.03 * math.sin(t * 1.1 + i), .03 * math.sin(t * .9 + i), 0)) for i, p in enumerate(P)]
+    def base(t): c.at(0, .3, 0, US); [setattr(j, 'rotation_euler', (0, 0, 0)) for j, _ in c.leg + c.ear]; [setattr(j, 'location', c.r0[id(j)]) for j, _ in c.leg]; c.b.location = c.r0[id(c.b)]; c.b.rotation_euler = (0, 0, 0); c.nod(0, 0, 0, 0, .35); c.face(.3, 0, t); c.tail.rotation_euler = (.3 * math.sin(t * 1.8), 0, 0); load(0); tr.location = (0, -30, 0); show(hy, False); tear(t, 0); gate(0); [(q.at(0, -30 - i), q.fold(), q.eyes_(0, t)) for i, q in enumerate(bd)]; LA['e'].location = (0, -30, 0); LA['p'].data.energy = 0; night(0); S.sunp.location.z = -40; S.drift(t); S.wind(t); [setattr(p['c'], 'rotation_euler', (.03 * math.sin(t * 1.1 + i), .03 * math.sin(t * .9 + i), 0)) for i, p in enumerate(P)]
     return dict(S=S, c=c, load=load, pile=pile, tr=tr, hy=hy, tear=tear, gate=gate, bd=bd, LA=LA, night=night, base=base, P=P)
 def _trudge(T, t, u, x0, x1, k, f=3.0): c = T['c']; c.at(mix(x0, x1, u), .1, 0, 0.); c.walk(t, 1, f, .28, .05); T['load'](k, math.sin(t * f)); c.nod(0, -.42 + .05 * math.sin(t * f), .10 + .05 * math.sin(t * f), 0, .85); c.face(.0, 0, t); return c
 def _f(T, t, u, L): _trudge(T, t, u, -.55, .10, 3)
@@ -30,7 +30,7 @@ V(618, 'gd', ((.05, -3.4, 1.5), (0, 0, 1.72)), ((.02, -2.9, 1.55), (0, 0, 1.75))
 def _f(T, t, u, L): c = T['c']; c.nod(.05, .0, -.05, .1, .45); c.h.rotation_euler = (.12 * math.sin(t * 7), .05, .1); c.face(.2, 0, t)
 V(619, 'gd', ((.02, -2.75, 1.6), (0, 0, 1.78)), ((.0, -2.45, 1.62), (0, 0, 1.78)), secs=1.6, f=_f)
 def _birds(T, t, a=.0, hop=0.): [(q.at(x, 4.0, 1.66, US + (.8 if i else -.2) + a), setattr(q.h, 'rotation_euler', (0, 0, .4 * math.sin(t * 1.5 + 2 * i)))) for i, (q, x) in enumerate(zip(T['bd'], (.35, -.25)))]
-def _f(T, t, u, L): T['c'].at(-1.35, .9, 0, .25); T['c'].nod(0, -.35, .1, 0, .7); T['c'].face(0, 0, t); _birds(T, t); T['gate'](ease(.45, .95, u))
+def _f(T, t, u, L): T['c'].at(-1.35, .9, 0, .25); T['c'].nod(0, -.35, .1, 0, .7); T['c'].face(0, 0, t); _birds(T, t); T['gate'](1)
 V(620, 'gd', ((.2, -4.4, 1.35), (.45, 2, 1.65)), ((.4, -3.9, 1.3), (.6, 2, 1.55)), focus=(.4, 2.5, 1.2), secs=2.4, f=_f)
 def _f(T, t, u, L): T['gate'](1); q = ease(.2, .5, u); T['c'].at(-1.05, .7, 0, .25); T['c'].nod(.55 * q, mix(-.35, .10, q), .05, .2 * q, .7 - .6 * q); T['c'].face(.1, 0, t); _birds(T, t, 1.1)
 V(621, 'gd', ((.0, -4.2, 1.35), (.2, 2, 1.62)), ((.1, -3.8, 1.35), (.25, 2, 1.60)), focus=(-.2, 1.2, 1.4), secs=1.8, f=_f)

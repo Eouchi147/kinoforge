@@ -5,17 +5,16 @@ def mn(b, K):
     who = dict(girl=rabbit(S, k=0), boy=rabbit(S, '#b98a5e', dress='teal', who='boy', k=1), papa=rabbit(S, '#a97a4e', dress='#4f7fa0', who='papa', k=2), mama=rabbit(S, '#d9b088', dress='coral', who='mama', k=3), gran=rabbit(S, '#cfc3b2', dress='plum', who='gran', k=4), gpa=rabbit(S, '#c4b7a4', dress='olive', who='grandpa', k=5)); SZ = dict(girl=1., boy=.72, papa=1.35, mama=1.22, gran=1.12, gpa=1.2)
     S.shelf; lp = S.lamp((-1.75, 1.72, .62), .6, 1., 55); po = K.empty('pole', (1.15, 4.2, -3.4)); S.merge('pl', [tube([(0, 0, 0), (0, 0, 5.6)], .06, 8), tube(bez((0, 0, 5.5), (0, -.05, 5.95), (-.35, -.05, 5.9), (-.42, -.05, 5.62)), .04, 8)], 'dark', par=po); gm = S.mat('globe', '#fff4d6', .6, emit=2.4); K.lathe('gb', [(.24 * math.sin(a), .24 * math.cos(a)) for a in np.linspace(0, math.pi, 24)], gm, 40, par=po, loc=(-.42, -.05, 5.38)); cw = K.empty('rcl', (0, 9, 6)); S.merge('rc', [p for q in ball(r, 9) for p in tuftball(r, q * (.38, .2, .34), (.48, .36, .46))], '#e9e2ee', par=cw); S.merge('rct', [tube([(0, 0, .5), (0, 0, 20)], .012, 4)], '#7f93ad', par=cw); mo = S.moon((1.3, 13, 7.4), .95, .93, 3.2); m2 = S.moon((1.3, 13, 7.4), .95, .93, 3.2)
     K.box('hatch', (1.0, .9, .02), S.felt('#3a2a22'), 0, loc=(.12, .25, .006)); [K.box('hr', q, S.wood('#8a5a34'), .02, loc=l) for q, l in (((1.16, .08, .07), (.12, -.22, .03)), ((1.16, .08, .07), (.12, .72, .03)), ((.08, 1.0, .07), (-.42, .25, .03)), ((.08, 1.0, .07), (.66, .25, .03)))]; bx = K.empty('box'); K.box('bxb', (.62, .62, .62), S.wood('#a8693a'), .03, par=bx, loc=(0, 0, .31))
-    # thirty little flags in three rows of ten
+    # thirty round felt days in three rows of ten
     fl = K.empty('flags', (0, 1.2, 0)); F = []; cs = ('coral', 'gold', 'teal')
     for j in range(3):
         zz = 2.55 - .52 * j; S.merge('str', [tube([(x, 0, zz - .10 * (1 - (x / 1.45) ** 2)) for x in np.linspace(-1.45, 1.45, 24)], .010, 5)], 'linen', par=fl)
-        for i in range(10): x = -1.26 + .28 * i; F.append(K.flat('flg', [[(-.095, 0), (.095, 0), (0, -.27)]], .014, .004, S.felt(cs[j]), par=fl, loc=(x, 0, zz - .10 * (1 - (x / 1.45) ** 2)), rot=(math.pi / 2, 0, 0)))
+        for i in range(10): x = -1.26 + .28 * i; F.append(K.flat('flg', [[(.115 * math.sin(a), -.125 + .115 * math.cos(a)) for a in np.linspace(0, 6.283, 29)[:-1]]], .014, .004, S.felt(cs[j]), par=fl, loc=(x, 0, zz - .10 * (1 - (x / 1.45) ** 2)), rot=(math.pi / 2, 0, 0)))
     [S.merge('fp', [rod([(s * 1.48, 0, 0), (s * 1.48, 0, 2.75)], .035)], S.wood('#8a5a34'), par=fl) for s in (-1, 1)]
-    ln = K.empty('line', (0, .9, 0)); S.merge('lr', [tube([(x, 0, 1.92 - .10 * (1 - (x / 2.2) ** 2)) for x in np.linspace(-2.2, 2.2, 24)], .012, 5)], 'linen', par=ln); G = [S.glove(c, .92) for c in ('coral', 'coral', 'gold', 'gold', 'teal', 'teal')]; [setattr(q['e'], 'parent', ln) for q in G]; [S.merge('peg', [brick((.03, .05, .10), (0, 0, .02))], S.wood('#e0b878'), smooth=False, par=q['e']) for q in G]
+    F0 = [o.location.copy() for o in F]
     def base(t):
-        [p.at(0, -30 - i).stand().look().wave().ears().face(.6, 0, t).breathe(t) for i, p in enumerate(who.values())]; [setattr(p.e, 'scale', (SZ[n],) * 3) for n, p in who.items()]; cw.location = (0, -40, 6); mo.location = (0, -40, 7); m2.location = (0, -40, 7); fl.location = (0, -40, 0); ln.location = (0, -40, 0); po.location = (1.15, -40, -3.4); bx.location = (0, -40, 0); [q['thumb'](0) for q in G]; [show(o, True) for o in F]; lp['e'].location = (-1.75, 1.72, .62)
-        for i, q in enumerate(G): q['e'].location = (-1.02 + .40 * i + .08 * (i // 2 - 1), 0, 1.86 - .03 * abs(i - 2.5) * 0); q['e'].scale = ((.92 if i % 2 == 0 else -.92), .92, .92); q['e'].rotation_euler = (.05 * math.sin(t * 1.6 + i), 0, 0)
-    return dict(S=S, w=who, base=base, mo=mo, m2=m2, cw=cw, po=po, fl=fl, F=F, ln=ln, G=G, lp=lp, bx=bx)
+        [p.at(0, -30 - i).stand().look().wave().ears().face(.6, 0, t).breathe(t) for i, p in enumerate(who.values())]; [setattr(p.e, 'scale', (SZ[n],) * 3) for n, p in who.items()]; cw.location = (0, -40, 6); mo.location = (0, -40, 7); m2.location = (0, -40, 7); fl.location = (0, -40, 0); po.location = (1.15, -40, -3.4); bx.location = (0, -40, 0); [(show(o, True), setattr(o, 'location', q), setattr(o, 'scale', (1, 1, 1))) for o, q in zip(F, F0)]; lp['e'].location = (-1.75, 1.72, .62)
+    return dict(S=S, w=who, base=base, mo=mo, m2=m2, cw=cw, po=po, fl=fl, F=F, F0=F0, lp=lp, bx=bx)
 def _fam(T, t, P, yaw=0.):
     for i, (n, x, y, a, pit) in enumerate(P): T['w'][n].at(x, y, 0, a).look(yaw + .25 * math.sin(t * 1.3 + i * 1.9), pit).face(.6, 0, t)
 def _f(T, t, u, L): _fam(T, t, (('girl', -.42, -.2, US + .5, .35), ('boy', .48, -.35, US - .5, .4))); T['w']['girl'].wave(.2, 2.0, .1, .0).face(.5, 0, t, .5 if u < .6 else None)
@@ -37,16 +36,15 @@ def _f(T, t, u, L): T['mo'].location = (.4, 13, 6.6); q = ease(.1, .6, u); T['cw
 V(516, 'mn', ((0, -3.9, .9), (0, 1, 1.62)), ((0, -3.7, .9), (.05, 1, 1.68)), focus=(.2, 7, 4.), secs=1.8, f=_f)
 def _f(T, t, u, L): k = out(.35, .55, u); _flags(T, 30 if u > .35 else 29); o = T['F'][29]; o.scale = (max(.01, k) * (1 + .5 * bump(u, .4, .25)),) * 3 if u > .35 else (1, 1, 1)
 V(517, 'mn', ((.6, -3.0, 1.35), (.45, 1.2, 1.75)), ((.8, -2.0, 1.45), (.7, 1.2, 1.72)), focus=(1.2, 1.2, 1.5), secs=2.8, step=2, f=_f)
-def _gl(T, t, u, k=(9, 9, 9), a=0.):
-    T['ln'].location = (0, .2, 0)
-    for i, q in enumerate(T['G']): j = i // 2; h = out(k[j], k[j] + .12, u) if k[j] >= 0 else 1.; q['e'].location.z = 1.86 + .12 * bump(u, k[j], .16) if k[j] >= 0 else 1.86; q['e'].rotation_euler = (.05 * math.sin(t * 1.6 + i) + .45 * bump(u, k[j], .22) * (k[j] >= 0), 0, 0)
-    T['G'][5]['thumb'](a)
-def _f(T, t, u, L): _gl(T, t, u, (.30, .40, .78), ease(.55, .72, u))
-V(518, 'mn', ((0, -3.6, 1.35), (0, .2, 1.75)), ((0, -2.8, 1.35), (0, .2, 1.68)), focus=(0, .2, 1.6), secs=5., step=2, f=_f)
+def _f(T, t, u, L):
+    T['fl'].location = (0, 1.2, 0); h = ease(.80, .90, u)
+    for i, o in enumerate(T['F']): k = (.06, .30, .54)[i // 10] + .013 * (i % 10); o.scale = (max(.01, out(k, k + .06, u)) * (1 + .35 * bump(u, k + .05, .07)),) * 3
+    T['F'][29].location = A(T['F0'][29]) + A([-.27 * h, .05 * min(1, h * 6), 0])
+V(518, 'mn', ((0, -3.9, 1.3), (0, 1.2, 2.25)), ((0, -3.1, 1.35), (0, 1.2, 2.10)), focus=(0, 1.2, 2.), secs=5., step=2, f=_f)
 def _f(T, t, u, L): _flags(T, 29 if u < .6 else 30); o = T['F'][29]; o.scale = (1 + .5 * bump(u, .6, .2),) * 3
 V(519, 'mn', ((0, -3.7, 1.3), (0, 1.2, 2.25)), ((0, -3.4, 1.35), (0, 1.2, 2.22)), focus=(0, 1.2, 2.), secs=3., step=2, f=_f)
-def _f(T, t, u, L): _gl(T, t, u, (-1, -1, -1), .5 + .5 * math.cos(t * 5.2))
-V(520, 'mn', ((.75, -1.9, 1.5), (.70, .2, 1.66)), ((.95, -1.4, 1.5), (.88, .2, 1.62)), focus=(1.0, .2, 1.55), secs=2.6, step=2, f=_f)
+def _f(T, t, u, L): T['fl'].location = (0, 1.2, 0); h = .5 + .5 * math.cos(t * 3.4); T['F'][29].location = A(T['F0'][29]) + A([-.27 * h, .05, 0]); T['F'][29].rotation_euler.y = .5 * h
+V(520, 'mn', ((.80, -.9, 1.35), (.92, 1.2, 1.62)), ((.95, -.5, 1.35), (1.02, 1.2, 1.56)), focus=(1.1, 1.2, 1.4), secs=2.6, step=2, f=_f)
 def _f(T, t, u, L): _fam(T, t, (('gran', -.95, .45, math.pi / 2 - .2, .35), ('papa', .05, .75, math.pi / 2 + .1, .35), ('mama', .98, .55, math.pi / 2 + .3, .35), ('girl', -.45, -.35, math.pi / 2 - .3, .45), ('boy', .42, -.45, math.pi / 2 + .1, .5)))
 V(521, 'mn', ((0, -4.7, 1.2), (0, 1, 1.85)), ((0, -4.4, 1.2), (0, 1, 1.9)), secs=2.6, f=_f)
 def _f(T, t, u, L): p = T['w']['boy'].at(0, -.55, 0, US + .35); q = ease(.35, .55, u); p.look(.15, .3).wave(.2, 2.35 * q, .1, .05).face(.4 + .6 * q, 0, t, .5 if .5 < u < .8 else None); T['w']['girl'].at(-.95, .35, 0, US + .8).look(.3, .1).face(.5, 0, t); T['w']['gpa'].at(1.05, .55, 0, US - .7).look(-.1, -.05).face(.5, 0, t)

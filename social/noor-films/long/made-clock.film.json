@@ -1,7 +1,7 @@
 {
 "film": "made-clock",
 "fps": 24,
-"frames": 2152,
+"frames": 1577,
 "fade": 10,
 "shots": [
 {
@@ -12,207 +12,207 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 115
+"frames": 112
 },
 {
 "line": "The bird whistles,",
 "set": "made:31",
 "scene": "made",
 "shot": 31,
-"at": 4.58304347826087,
+"at": 4.469,
 "pos": 1290,
-"first": 105,
-"frames": 71
+"first": 102,
+"frames": 68
 },
 {
 "line": "A ball rolls",
 "set": "made:32",
 "scene": "made",
 "shot": 32,
-"at": 7.10695652173913,
+"at": 6.861000000000001,
 "pos": 1290,
-"first": 166,
-"frames": 122
+"first": 160,
+"frames": 85
 },
 {
 "line": "The dragon is",
 "set": "made:33",
 "scene": "made",
 "shot": 33,
-"at": 11.804782608695652,
+"at": 10.0,
 "pos": 1290,
-"first": 278,
-"frames": 102
+"first": 235,
+"frames": 62
 },
 {
 "line": "and drops the",
 "set": "made:34",
 "scene": "made",
 "shot": 34,
-"at": 15.63304347826087,
+"at": 12.156,
 "pos": 1290,
-"first": 370,
-"frames": 92
+"first": 287,
+"frames": 68
 },
 {
 "line": "The driver hits",
 "set": "made:35",
 "scene": "made",
 "shot": 35,
-"at": 19.026521739130434,
+"at": 14.584,
 "pos": 1290,
-"first": 452,
-"frames": 88
+"first": 345,
+"frames": 80
 },
 {
 "line": "But who is",
 "set": "made:36",
 "scene": "made",
 "shot": 36,
-"at": 22.305217391304346,
+"at": 17.489,
 "pos": 1290,
-"first": 530,
-"frames": 92
+"first": 415,
+"frames": 81
 },
 {
 "line": "In his belly",
 "set": "made:37",
 "scene": "made",
 "shot": 37,
-"at": 25.69869565217391,
+"at": 20.467000000000002,
 "pos": 1290,
-"first": 612,
-"frames": 143
+"first": 486,
+"frames": 95
 },
 {
 "line": "The bowl has",
 "set": "made:38",
 "scene": "made",
 "shot": 38,
-"at": 31.266086956521736,
+"at": 24.004,
 "pos": 1290,
-"first": 745,
-"frames": 81
+"first": 571,
+"frames": 66
 },
 {
 "line": "It fills.",
 "set": "made:39",
 "scene": "made",
 "shot": 39,
-"at": 34.22478260869565,
+"at": 26.328000000000003,
 "pos": 1290,
-"first": 816,
-"frames": 113
+"first": 627,
+"frames": 94
 },
 {
 "line": "And as it",
 "set": "made:40",
 "scene": "made",
 "shot": 40,
-"at": 38.48782608695652,
+"at": 29.844,
 "pos": 1290,
-"first": 919,
-"frames": 120
+"first": 711,
+"frames": 88
 },
 {
 "line": "Good. But now",
 "set": "made:41",
 "scene": "made",
 "shot": 41,
-"at": 43.070869565217386,
+"at": 33.104,
 "pos": 1290,
-"first": 1029,
-"frames": 112
+"first": 789,
+"frames": 79
 },
 {
 "line": "Who brings it",
 "set": "made:42",
 "scene": "made",
 "shot": 42,
-"at": 47.333913043478255,
+"at": 35.977,
 "pos": 1290,
-"first": 1131,
-"frames": 131
+"first": 858,
+"frames": 77
 },
 {
 "line": "When he bends",
 "set": "made:43",
 "scene": "made",
 "shot": 43,
-"at": 52.381739130434774,
+"at": 38.739999999999995,
 "pos": 1290,
-"first": 1252,
-"frames": 194
+"first": 925,
+"frames": 105
 },
 {
 "line": "It floats.",
 "set": "made:44",
 "scene": "made",
 "shot": 44,
-"at": 60.03826086956521,
+"at": 42.69599999999999,
 "pos": 1290,
-"first": 1436,
-"frames": 89
+"first": 1020,
+"frames": 77
 },
 {
 "line": "The elephant is",
 "set": "made:45",
 "scene": "made",
 "shot": 45,
-"at": 63.31695652173912,
+"at": 45.50599999999999,
 "pos": 1290,
-"first": 1515,
-"frames": 70
+"first": 1087,
+"frames": 55
 },
 {
 "line": "There, a bowl",
 "set": "made:46",
 "scene": "made",
 "shot": 46,
-"at": 65.84086956521739,
+"at": 47.394999999999996,
 "pos": 1290,
-"first": 1575,
-"frames": 144
+"first": 1132,
+"frames": 102
 },
 {
 "line": "The dragons are",
 "set": "made:47",
 "scene": "made",
 "shot": 47,
-"at": 71.40826086956521,
+"at": 51.205,
 "pos": 1290,
-"first": 1709,
-"frames": 70
+"first": 1224,
+"frames": 49
 },
 {
 "line": "One engineer,",
 "set": "made:48",
 "scene": "made",
 "shot": 48,
-"at": 73.93217391304347,
+"at": 52.838,
 "pos": 1290,
-"first": 1769,
-"frames": 141
+"first": 1263,
+"frames": 123
 },
 {
 "line": "And the best",
 "set": "made:50",
 "scene": "made",
 "shot": 50,
-"at": 79.38478260869564,
+"at": 57.542,
 "pos": 1290,
-"first": 1900,
-"frames": 81
+"first": 1376,
+"frames": 67
 },
 {
 "line": "The end of",
 "set": "made:51",
 "scene": "made",
 "shot": 51,
-"at": 82.34347826086956,
+"at": 59.913000000000004,
 "pos": 1290,
-"first": 1971,
-"frames": 181
+"first": 1433,
+"frames": 144
 }
 ],
 "words": [
@@ -221,161 +221,161 @@
 "text": "Do not blink. This happens once every half hour.",
 "sub": "لا ترمش. هذا يحدث مرة كل نصف ساعة.",
 "at": 0.0,
-"secs": 4.263
+"secs": 4.149
 },
 {
 "kind": "line",
 "text": "The bird whistles, and spins.",
 "sub": "يصفر الطائر ويدور.",
-"at": 4.583,
-"secs": 2.524
+"at": 4.469,
+"secs": 2.392
 },
 {
 "kind": "line",
 "text": "A ball rolls out, and falls into a dragon's mouth.",
 "sub": "وتخرج كرة فتسقط في فم تنّين.",
-"at": 7.107,
-"secs": 4.698
+"at": 6.861,
+"secs": 3.139
 },
 {
 "kind": "line",
 "text": "The dragon is heavy now. Down he goes,",
 "sub": "يثقل التنّين فينحني إلى الأسفل،",
-"at": 11.805,
-"secs": 3.828
+"at": 10.0,
+"secs": 2.156
 },
 {
 "kind": "line",
 "text": "and drops the ball into a vase.",
 "sub": "ويُلقي الكرة في إناء.",
-"at": 15.633,
-"secs": 3.393
+"at": 12.156,
+"secs": 2.428
 },
 {
 "kind": "line",
 "text": "The driver hits the elephant. Bang.",
 "sub": "فيضرب السائق الفيل. طَق!",
-"at": 19.027,
-"secs": 2.959
+"at": 14.584,
+"secs": 2.585
 },
 {
 "kind": "line",
 "text": "But who is counting? Open the elephant.",
 "sub": "ولكن من الذي يعُدّ؟ افتح الفيل.",
-"at": 22.305,
-"secs": 3.393
+"at": 17.489,
+"secs": 2.978
 },
 {
 "kind": "line",
 "text": "In his belly there is water, and on the water, a bowl.",
 "sub": "في بطنه ماء، وعلى الماء طاسة.",
-"at": 25.699,
-"secs": 5.567
+"at": 20.467,
+"secs": 3.537
 },
 {
 "kind": "line",
 "text": "The bowl has one tiny hole.",
 "sub": "وفي الطاسة ثقب صغير جدًّا.",
-"at": 31.266,
-"secs": 2.959
+"at": 24.004,
+"secs": 2.324
 },
 {
 "kind": "line",
 "text": "It fills. It sinks. That takes half an hour.",
 "sub": "فتمتلئ، ثم تغرق، وذلك في نصف ساعة.",
-"at": 34.225,
-"secs": 4.263
+"at": 26.328,
+"secs": 3.516
 },
 {
 "kind": "line",
 "text": "And as it goes under, it pulls a rope.",
 "sub": "وحين تغوص، تشدّ حبلًا.",
-"at": 38.488,
-"secs": 4.263
+"at": 29.844,
+"secs": 2.94
 },
 {
 "kind": "line",
 "text": "Good. But now the bowl is at the bottom.",
 "sub": "حسنًا، لكن الطاسة الآن في القاع.",
-"at": 43.071,
-"secs": 4.263
+"at": 33.104,
+"secs": 2.873
 },
 {
 "kind": "line",
 "text": "Who brings it back up?",
 "sub": "فمن يعيدها إلى الأعلى؟",
-"at": 47.334,
-"secs": 2.524
+"at": 35.977,
+"secs": 1.382
 },
 {
 "kind": "line",
 "text": "Look at the dragon again.",
 "sub": "انظر إلى التنّين مرة أخرى.",
-"at": 49.858,
-"secs": 2.524
+"at": 37.359,
+"secs": 1.381
 },
 {
 "kind": "line",
 "text": "When he bends down with the ball,",
 "sub": "حين ينحني بالكرة،",
-"at": 52.382,
-"secs": 3.393
+"at": 38.74,
+"secs": 1.717
 },
 {
 "kind": "line",
 "text": "his weight lifts the bowl out of the water.",
 "sub": "يرفع ثقله الطاسة من الماء.",
-"at": 55.775,
-"secs": 4.263
+"at": 40.457,
+"secs": 2.239
 },
 {
 "kind": "line",
 "text": "It floats. It starts to fill.",
 "sub": "فتطفو، وتبدأ تمتلئ من جديد.",
-"at": 60.038,
-"secs": 2.959
+"at": 42.696,
+"secs": 2.49
 },
 {
 "kind": "line",
 "text": "The elephant is from India.",
 "sub": "الفيل من الهند،",
-"at": 63.317,
-"secs": 2.524
+"at": 45.506,
+"secs": 1.889
 },
 {
 "kind": "line",
 "text": "There, a bowl with a hole had told the time for centuries.",
 "sub": "وهناك عرف الناس الوقت قبل ذلك بقرون بطاسة مثقوبة.",
-"at": 65.841,
-"secs": 5.567
+"at": 47.395,
+"secs": 3.81
 },
 {
 "kind": "line",
 "text": "The dragons are from China.",
 "sub": "والتنانين من الصين.",
-"at": 71.408,
-"secs": 2.524
+"at": 51.205,
+"secs": 1.633
 },
 {
 "kind": "line",
 "text": "One engineer, eight hundred years ago, put them on one clock.",
 "sub": "وجمعها مهندس واحد، قبل ثمانمئة عام، في ساعة واحدة.",
-"at": 73.932,
-"secs": 5.133
+"at": 52.838,
+"secs": 4.384
 },
 {
 "kind": "line",
 "text": "And the best part nobody sees.",
 "sub": "وأجمل ما فيها لا يراه أحد:",
-"at": 79.385,
-"secs": 2.959
+"at": 57.542,
+"secs": 2.371
 },
 {
 "kind": "line",
 "text": "The end of every half hour is what starts the next.",
 "sub": "نهاية كل نصف ساعة هي التي تبدأ ما بعدها.",
-"at": 82.343,
-"secs": 5.133
+"at": 59.913,
+"secs": 3.599
 }
 ]
 }

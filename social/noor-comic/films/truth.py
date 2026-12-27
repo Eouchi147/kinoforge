@@ -43,7 +43,7 @@ V('heap', 'heap', ((0, -3.6, 1.15), (0, 0, 1.12)), ((0, -3.3, 1.13), (0, 0, 1.10
 @stage
 def turn(b, K):
     """your turn: a bubble with nothing in it yet"""
-    s = land(K); slab(K, .84, 30, 30, bump=(3, .4, .02)); bubble(K, (0, 0, 1.05), 1.35, .92, (-.22, -1.42), light=.96, name='say'); shoes(K, (-.16, -.24, 0), .05, 1.35, light=.34, seed=5); sunlight(K, 214, 50, fill=.10)
+    s = land(K); slab(K, .84, 30, 30, bump=(3, .4, .02)); bubble(K, (0, 0, 1.05), 1.35, .92, (-.22, -1.42), light=.96, name='say'); sunlight(K, 214, 50, fill=.10)
 V('turn', 'turn', ((.0, -3.1, 1.25), (0, 0, .82)), ((.0, -2.6, 1.15), (0, 0, .82)), (36, 36))
 @stage
 def tangle(b, K): bubble(K, (0, 0, .5), 1.30, .72, (-.30, -1.30), light=.96, name='say'); T = scribble(K, (0, -.014, .5), 1.0, .50, 4, r=.0085, seed=5, wild=1.2); sunlight(K, 214, 60, fill=.5); return dict(o=T)
@@ -60,7 +60,7 @@ def true(b, K):
     g = np.random.default_rng(8)
     for i in range(36):
         x, z = ((i % 4) - 1.5) * .60 + g.uniform(-.10, .10) + .3 * (i // 4 % 2) - .15, 2.55 - (i // 4) * .37 + g.uniform(-.05, .05); w = g.uniform(.60, .76); h = w * .56; e = K.empty('ex', (x, .4 - .02 * i, z)); bubble(K, (0, 0, 0), w, h, (g.choice([-.35, .35]), -1.35), light=.62, name='say', par=e); scribble(K, (0, -.012, 0), w * .74, h * .66, 3, r=.0065, seed=i, par=e)
-    bubble(K, (0, -.45, 1.12), 1.55, .94, (-.22, -1.42), light=.96, name='mine'); o = tube(K, [(-.54, -.47, 1.12), (0, -.47, 1.12), (.54, -.47, 1.12)], .028, tone(K, 'hot', .4), 'hot'); sunlight(K, 214, 60, fill=.5); return dict(o=o)
+    bubble(K, (0, -.45, 1.12), 1.55, .94, None, light=.96, name='mine'); o = tube(K, [(-.54, -.47, 1.12), (0, -.47, 1.12), (.54, -.47, 1.12)], .028, tone(K, 'hot', .4), 'hot'); sunlight(K, 214, 60, fill=.5); return dict(o=o)
 @moves
 def mv_true(T, K, k, u): T['o'].data.bevel_factor_end = max(.001, ease(.3, 1.4, u * k['secs']))
 V('true', 'true', ((0, -3.6, 1.2), (0, 0, 1.12)), ((0, -3.2, 1.2), (0, 0, 1.12)), (36, 36), spot='hot', sky='paper')
@@ -79,7 +79,7 @@ V('nights', 'nights', ((.16, -2.5, 1.25), (.34, .2, .98)), ((.12, -2.2, 1.22), (
 def shout(b, K):
     slab(K, .84, 60, 60, bump=(2, .4, .03)); X, Y = np.meshgrid(np.linspace(-16, 16, 260), np.linspace(-6, 6, 120)); r = np.sqrt((X / 8.5) ** 2 + (Y / 5.0) ** 2); Z = 8.4 * np.clip(1 - r, 0, 1) ** .9 * (1 + .9 * (noise(X * .55 + 9, Y * .55 + 9, 4, 5) - .5)) + 3.2 * np.clip(1 - np.sqrt(((X - 8) / 6) ** 2 + (Y / 4) ** 2), 0, 1) + 2.6 * np.clip(1 - np.sqrt(((X + 9) / 6) ** 2 + (Y / 4) ** 2), 0, 1) + .9 * (np.abs(noise(X * 1.3, Y * 1.3, 7, 5) - .5)) * np.clip(1.2 - r, 0, 1); surf(K, 'mount', X, Y + 17, Z - .1, tone(K, 'mount', .62)); g = np.random.default_rng(2)
     for i in range(9): x = (i - 4) * 1.55; house(K, (x + g.uniform(-.2, .2), 5.0 + .5 * (i % 3), 0), 1.6, 1.5 + .7 * g.random(), 1.8, 0, doorat=0 if i % 2 else None, wins=((-.45, 1.15), (.45, 1.15)) if i % 2 == 0 else (), beams=False, seed=i)
-    e = K.empty('cry', (-2.9, 11.5, 10.6)); bubble(K, (0, 0, 0), 7.4, 3.9, (.62, -1.35), name='hot', light=.4, par=e, spikes=17, seed=3); sunlight(K, 232, 26, fill=.10); return dict(e=e)
+    e = K.empty('cry', (-2.9, 11.5, 10.6)); bubble(K, (0, 0, 0), 7.4, 3.9, None, name='hot', light=.4, par=e, spikes=17, seed=3); sunlight(K, 232, 26, fill=.10); return dict(e=e)
 @moves
 def mv_shout(T, K, k, u): t = u * k['secs']; w = k.get('cue', 1.8); q = ease(w, w + .22, t); s = q * (1 + .16 * math.exp(-max(0, t - w - .2) * 5) * math.sin(max(0, t - w - .2) * 18)); T['e'].scale = (max(.001, s),) * 3; [setattr(c, 'hide_render', t < w) for c in T['e'].children]
 V('shout', 'shout', ((.0, -4.9, 2.0), (0, 8, 5.3)), ((.0, -4.1, 2.0), (0, 8, 5.2)), (31, 31), spot='hot', sky='paper')

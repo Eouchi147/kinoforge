@@ -25,9 +25,9 @@ def mv_web(T, K, k, u): t = u * k['secs']; [(setattr(o.data, 'bevel_factor_end',
 V('web', 'web', ((.10, -2.0, 1.45), (.0, 5, 1.75)), ((.08, -1.3, 1.45), (.0, 5, 1.70)), (27, 27), spot='!thread', sky='black', hz=.36)
 @stage
 def rivals(b, K):
-    """two doors side by side in one wall"""
-    blocks(K, (14, 10), .46, .62, (0, -2.0), 4); mud(K, 'clay', (9, .3, 3.4), (0, 0, 0), .62); [door(K, (x, -.18, .06), light=l, seed=s) for x, l, s in ((-.70, .24, 3), (.70, .66, 6))]; L = tone(K, 'lamplit', .95, emit=1.); N = tone(K, 'void', .012); [(K.box('lit', (.40, .03, .46), L, 0, loc=(x, -.165, 2.72)), [K.box('bar', q, N, 0, loc=l) for q, l in (((.025, .03, .46), (x - .068, -.19, 2.72)), ((.025, .03, .46), (x + .068, -.19, 2.72)), ((.40, .03, .025), (x, -.19, 2.80)), ((.40, .03, .025), (x, -.19, 2.64)))]) for x in (-.70, .70)]; sunlight(K, 222, 46, fill=.09)
-V('rivals', 'rivals', ((.12, -3.6, 1.35), (0, 0, 1.45)), ((.08, -3.2, 1.30), (0, 0, 1.45)), (29, 29))
+    """a row of doors in one wall: a street full of neighbours"""
+    blocks(K, (26, 10), .46, .62, (0, -2.0), 4); mud(K, 'clay', (18, .3, 3.4), (0, 0, 0), .62); [door(K, (x, -.18, .06), light=l, seed=i + 3) for i, (x, l) in enumerate(((-3.3, .5), (-1.95, .24), (-.65, .62), (.65, .34), (1.95, .70), (3.3, .28)))]; N = tone(K, 'void', .012); [K.box('hatch', (.34, .03, .40), N, 0, loc=(x, -.165, 2.74)) for x in (-2.6, -1.3, 0, 1.3, 2.6)]; [jar(K, (x, -.52, 0), h, l) for x, h, l in ((-1.30, .52, .5), (1.30, .46, .62))]; sunlight(K, 222, 46, fill=.09)
+V('rivals', 'rivals', ((-.70, -4.4, 1.35), (-.15, 0, 1.50)), ((.10, -4.0, 1.30), (.15, 0, 1.50)), (35, 35))
 @stage
 def sill(b, K):
     """your own window: the thread has come as far as your sill, and its end is loose"""
@@ -86,11 +86,9 @@ def quiet(b, K): street(K, (), 6); moonlit(K, 2.4, .08)
 V('quiet', 'quiet', ((.12, -3.4, 1.35), (.0, 6, 3.4)), ((.10, -2.2, 1.35), (.0, 6, 3.3)), (27, 27), sky='black', hz=.36)
 @stage
 def windows(b, K):
-    """two rooms side by side, a lamp in each"""
-    slab(K, .30, 20, 20); mud(K, 'clay', (12, .4, 3.0), (0, 0, 0), .34); mud(K, 'clay', (12, .3, .5), (0, -.02, 3.0), .40); L, B = tone(K, 'lamplit', .95, emit=1.), tone(K, 'beam', .30)
-    for x in (-.82, .82): K.box('lit', (.66, .03, .92), L, 0, loc=(x, -.205, 1.62)); [K.box('bar', q, B, 0, loc=l) for q, l in (((.04, .06, .92), (x - .11, -.23, 1.62)), ((.04, .06, .92), (x + .11, -.23, 1.62)), ((.66, .06, .04), (x, -.23, 1.93)), ((.66, .06, .04), (x, -.23, 1.62)), ((.66, .06, .04), (x, -.23, 1.31)), ((.84, .14, .08), (x, -.24, 1.12)), ((.84, .12, .08), (x, -.23, 2.12)))]; K.mesh('lit', [(x - .40, -.7, .004), (x + .40, -.7, .004), (x + .66, -2.0, .004), (x - .66, -2.0, .004)], [(0, 1, 2, 3)], L)
-    [K.lathe('beam', [(0, -.30), (.06, -.30), (.06, .05)], B, 14, loc=(x, -.05, 2.78), rot=(math.pi / 2, 0, 0)) for x in np.arange(-3, 3.1, .55)]; moon(K, (2.6, 24, 11.5), 1.1, .35, (.1, -4, 1.4)); sunlight(K, 232, 50, 1.6, fill=.05)
-V('windows', 'windows', ((.10, -4.2, 1.45), (0, 0, 1.75)), ((.08, -3.7, 1.45), (0, 0, 1.75)), (30, 30), sky='black')
+    """the town once more, from above its roofs: quiet, no thread left"""
+    slab(K, .60, 90, 90, bump=(3, .4, .03)); g = np.random.default_rng(6); [house(K, (x + g.uniform(-.3, .3), y, 0), 2.5, 2.2 + 1.0 * g.random(), 2.3, 0, light=.72, seed=i, doorat=0 if i % 3 else None, beams=True) for i, (x, y) in enumerate((x + (y // 4 % 2) * 1.6, y) for y in (2, 6, 10, 14) for x in (-7, -3.6, -.2, 3.2, 6.6))]; [palm(K, (x, y, 0), h, i, light=.40) for i, (x, y, h) in enumerate(((-2.0, 4.2, 4.8), (2.4, 8.2, 5.6), (-5.0, 12.2, 6.0), (5.4, 12.4, 6.2), (.4, 16.5, 6.6)))]; sunlight(K, 224, 30, fill=.08)
+V('windows', 'windows', ((.0, -6.6, 4.6), (.0, 5, 2.9)), ((.5, -6.0, 4.8), (.1, 5, 2.9)), (40, 40))
 cell(0, '0.0', 'web', sea=1.)
 cell(1, '0.1', 'rivals')
 cell(2, '0.2 0.3', 'sill', sea=1.)

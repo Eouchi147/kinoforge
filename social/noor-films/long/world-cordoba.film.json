@@ -1,7 +1,7 @@
 {
 "film": "world-cordoba",
 "fps": 24,
-"frames": 1444,
+"frames": 1078,
 "fade": 10,
 "shots": [
 {
@@ -12,87 +12,87 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 309
+"frames": 214
 },
 {
 "line": "His family had",
 "set": "small:121",
 "scene": "small",
 "shot": 121,
-"at": 12.674347826086956,
+"at": 8.690000000000001,
 "pos": 1290,
-"first": 299,
-"frames": 102
+"first": 204,
+"frames": 91
 },
 {
 "line": "Then they were",
 "set": "small:122",
 "scene": "small",
 "shot": 122,
-"at": 16.502608695652174,
+"at": 12.07,
 "pos": 1290,
-"first": 391,
-"frames": 112
+"first": 285,
+"frames": 78
 },
 {
 "line": "all the way",
 "set": "small:123",
 "scene": "small",
 "shot": 123,
-"at": 20.765652173913043,
+"at": 14.91,
 "pos": 1290,
-"first": 493,
-"frames": 110
+"first": 353,
+"frames": 102
 },
 {
 "line": "He became the",
 "set": "small:124",
 "scene": "small",
 "shot": 124,
-"at": 24.91391304347826,
+"at": 18.740000000000002,
 "pos": 1290,
-"first": 593,
-"frames": 264
+"first": 445,
+"frames": 187
 },
 {
 "line": "Near the end",
 "set": "small:125",
 "scene": "small",
 "shot": 125,
-"at": 35.49913043478261,
+"at": 26.120000000000005,
 "pos": 1290,
-"first": 847,
-"frames": 222
+"first": 622,
+"frames": 159
 },
 {
 "line": "Two hundred years",
 "set": "small:126",
 "scene": "small",
 "shot": 126,
-"at": 44.345217391304345,
+"at": 32.35,
 "pos": 1290,
-"first": 1059,
-"frames": 133
+"first": 771,
+"frames": 87
 },
 {
 "line": "and a library",
 "set": "small:127",
 "scene": "small",
 "shot": 127,
-"at": 49.47782608695652,
+"at": 35.53,
 "pos": 1290,
-"first": 1182,
-"frames": 131
+"first": 848,
+"frames": 130
 },
 {
 "line": "He never went",
 "set": "small:128",
 "scene": "small",
 "shot": 128,
-"at": 54.49565217391304,
+"at": 40.54,
 "pos": 1290,
-"first": 1303,
-"frames": 141
+"first": 968,
+"frames": 110
 }
 ],
 "words": [
@@ -101,98 +101,98 @@
 "text": "They say a king talked to this palm tree.",
 "sub": "يُروى أن ملكًا كلّم هذه النخلة.",
 "at": 0.0,
-"secs": 4.263
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "You are like me, he told it: far from home,",
 "sub": "قال لها: شبيهي في التغرّب والنوى،",
-"at": 4.263,
-"secs": 4.698
+"at": 2.48,
+"secs": 3.26
 },
 {
 "kind": "line",
 "text": "such a long way from your family.",
 "sub": "وطولِ التنائي عن بنيّ وعن أهلي.",
-"at": 8.961,
-"secs": 3.393
+"at": 5.74,
+"secs": 2.63
 },
 {
 "kind": "line",
 "text": "His family had ruled an empire, from Damascus.",
 "sub": "كانت أسرته تحكم من دمشق دولة عظيمة.",
-"at": 12.674,
-"secs": 3.828
+"at": 8.69,
+"secs": 3.38
 },
 {
 "kind": "line",
 "text": "Then they were hunted, and killed. He got away,",
 "sub": "ثم طوردوا وقُتلوا، ونجا هو،",
-"at": 16.503,
-"secs": 4.263
+"at": 12.07,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "all the way across North Africa, to Spain.",
 "sub": "وقطع شمال أفريقيا كله إلى الأندلس.",
-"at": 20.766,
-"secs": 3.828
+"at": 14.91,
+"secs": 3.51
 },
 {
 "kind": "line",
 "text": "He became the ruler of Cordoba, and he planted a garden.",
 "sub": "صار أمير قرطبة، وغرس فيها بستانًا.",
-"at": 24.914,
-"secs": 5.133
+"at": 18.74,
+"secs": 3.48
 },
 {
 "kind": "line",
 "text": "He gave it the name of his grandfather's garden in Syria.",
 "sub": "وسمّاه باسم بستان جدّه في الشام.",
-"at": 30.047,
-"secs": 5.133
+"at": 22.22,
+"secs": 3.58
 },
 {
 "kind": "line",
 "text": "Near the end of his life, he began a mosque:",
 "sub": "وفي آخر عمره بدأ بناء مسجد:",
-"at": 35.499,
-"secs": 4.698
+"at": 26.12,
+"secs": 2.52
 },
 {
 "kind": "line",
 "text": "columns in rows, like trees in an orchard.",
 "sub": "أعمدة في صفوف، كأشجار بستان.",
-"at": 40.197,
-"secs": 3.828
+"at": 28.64,
+"secs": 3.39
 },
 {
 "kind": "line",
 "text": "Two hundred years later, this city had lamps in its streets,",
 "sub": "وبعد قرنين، كانت في شوارع هذه المدينة مصابيح،",
-"at": 44.345,
-"secs": 5.133
+"at": 32.35,
+"secs": 3.18
 },
 {
 "kind": "line",
 "text": "and a library whose list alone filled forty four books.",
 "sub": "ومكتبة ملأت قائمتها وحدها أربعة وأربعين مجلّدًا.",
-"at": 49.478,
-"secs": 4.698
+"at": 35.53,
+"secs": 4.69
 },
 {
 "kind": "line",
 "text": "He never went home.",
 "sub": "لم يعد إلى وطنه قطّ.",
-"at": 54.496,
-"secs": 2.089
+"at": 40.54,
+"secs": 1.2
 },
 {
 "kind": "line",
 "text": "So he built one.",
 "sub": "فبنى وطنًا.",
-"at": 56.585,
-"secs": 2.089
+"at": 41.74,
+"secs": 1.66
 }
 ]
 }

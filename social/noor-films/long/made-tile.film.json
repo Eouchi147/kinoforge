@@ -1,7 +1,7 @@
 {
 "film": "made-tile",
 "fps": 24,
-"frames": 2007,
+"frames": 1550,
 "fade": 10,
 "shots": [
 {
@@ -12,96 +12,96 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 86
+"frames": 62
 },
 {
 "line": "Take your time.",
 "set": "made:271",
 "scene": "made",
 "shot": 271,
-"at": 3.3934782608695655,
+"at": 2.371,
 "pos": 1290,
-"first": 76,
-"frames": 50
+"first": 52,
+"frames": 36
 },
 {
 "line": "You will find",
 "set": "made:272",
 "scene": "made",
 "shot": 272,
-"at": 5.047826086956523,
+"at": 3.4379999999999997,
 "pos": 1290,
-"first": 116,
-"frames": 141
+"first": 78,
+"frames": 119
 },
 {
 "line": "A student was",
 "set": "made:273",
 "scene": "made",
 "shot": 273,
-"at": 10.500434782608696,
+"at": 7.986,
 "pos": 1290,
-"first": 247,
-"frames": 81
+"first": 187,
+"frames": 67
 },
 {
 "line": "On an old wall",
 "set": "made:274",
 "scene": "made",
 "shot": 274,
-"at": 13.45913043478261,
+"at": 10.378,
 "pos": 1290,
-"first": 318,
-"frames": 102
+"first": 244,
+"frames": 64
 },
 {
 "line": "and it reminded",
 "set": "made:275",
 "scene": "made",
 "shot": 275,
-"at": 17.28739130434783,
+"at": 12.617,
 "pos": 1290,
-"first": 410,
-"frames": 99
+"first": 298,
+"frames": 78
 },
 {
 "line": "In the 1970s,",
 "set": "made:276",
 "scene": "made",
 "shot": 276,
-"at": 21.000869565217393,
+"at": 15.438,
 "pos": 1290,
-"first": 499,
-"frames": 91
+"first": 366,
+"frames": 86
 },
 {
 "line": "how a few simple",
 "set": "made:277",
 "scene": "made",
 "shot": 277,
-"at": 24.394347826086957,
+"at": 18.625,
 "pos": 1290,
-"first": 580,
-"frames": 134
+"first": 442,
+"frames": 80
 },
 {
 "line": "and never fall",
 "set": "made:278",
 "scene": "made",
 "shot": 278,
-"at": 29.52695652173913,
+"at": 21.556,
 "pos": 1290,
-"first": 704,
-"frames": 102
+"first": 512,
+"frames": 81
 },
 {
 "line": "It looked",
 "set": "made:279",
 "scene": "made",
 "shot": 279,
-"at": 33.35521739130435,
+"at": 24.486,
 "pos": 1290,
-"first": 796,
+"first": 583,
 "frames": 67
 },
 {
@@ -109,110 +109,110 @@
 "set": "made:280",
 "scene": "made",
 "shot": 280,
-"at": 35.76434782608696,
+"at": 26.877000000000002,
 "pos": 1290,
-"first": 853,
-"frames": 102
+"first": 640,
+"frames": 78
 },
 {
 "line": "And in Isfahan,",
 "set": "made:281",
 "scene": "made",
 "shot": 281,
-"at": 39.59260869565218,
+"at": 29.708000000000002,
 "pos": 1290,
-"first": 945,
-"frames": 133
+"first": 708,
+"frames": 113
 },
 {
 "line": "On a building",
 "set": "made:282",
 "scene": "made",
 "shot": 282,
-"at": 44.725217391304355,
+"at": 33.999,
 "pos": 1290,
-"first": 1068,
-"frames": 79
+"first": 811,
+"frames": 86
 },
 {
 "line": "The secret is",
 "set": "made:283",
 "scene": "made",
 "shot": 283,
-"at": 47.569130434782615,
+"at": 37.175000000000004,
 "pos": 1290,
-"first": 1137,
-"frames": 102
+"first": 887,
+"frames": 97
 },
 {
 "line": "Put them edge",
 "set": "made:284",
 "scene": "made",
 "shot": 284,
-"at": 51.397391304347835,
+"at": 40.80200000000001,
 "pos": 1290,
-"first": 1229,
-"frames": 122
+"first": 974,
+"frames": 75
 },
 {
 "line": "and the shapes",
 "set": "made:285",
 "scene": "made",
 "shot": 285,
-"at": 56.09521739130436,
+"at": 43.48100000000001,
 "pos": 1290,
-"first": 1341,
-"frames": 68
+"first": 1039,
+"frames": 66
 },
 {
 "line": "Did the builders",
 "set": "made:286",
 "scene": "made",
 "shot": 286,
-"at": 58.50434782608697,
+"at": 45.84100000000001,
 "pos": 1290,
-"first": 1399,
-"frames": 102
+"first": 1095,
+"frames": 63
 },
 {
 "line": "Not everybody",
 "set": "made:287",
 "scene": "made",
 "shot": 287,
-"at": 62.33260869565219,
+"at": 48.02300000000001,
 "pos": 1290,
-"first": 1491,
-"frames": 144
+"first": 1148,
+"frames": 106
 },
 {
 "line": "And the student",
 "set": "made:288",
 "scene": "made",
 "shot": 288,
-"at": 67.90000000000002,
+"at": 52.02100000000001,
 "pos": 1290,
-"first": 1625,
-"frames": 130
+"first": 1244,
+"frames": 103
 },
 {
 "line": "For more than",
 "set": "made:289",
 "scene": "made",
 "shot": 289,
-"at": 72.91782608695654,
+"at": 55.92000000000001,
 "pos": 1290,
-"first": 1745,
-"frames": 144
+"first": 1337,
+"frames": 113
 },
 {
 "line": "How many",
 "set": "made:290",
 "scene": "made",
 "shot": 290,
-"at": 78.48521739130436,
+"at": 60.217000000000006,
 "pos": 1290,
-"first": 1879,
-"frames": 128
+"first": 1440,
+"frames": 110
 }
 ],
 "words": [
@@ -221,147 +221,147 @@
 "text": "Find the place where this pattern repeats.",
 "sub": "ابحث عن المكان الذي يتكرّر فيه هذا النقش.",
 "at": 0.0,
-"secs": 3.393
+"secs": 2.371
 },
 {
 "kind": "line",
 "text": "Take your time.",
 "sub": "لا تستعجل.",
-"at": 3.393,
-"secs": 1.654
+"at": 2.371,
+"secs": 1.067
 },
 {
 "kind": "line",
 "text": "You will find a star, and another star, and get lost.",
 "sub": "ستجد نجمة، ثم نجمة أخرى، ثم تضيع.",
-"at": 5.048,
-"secs": 5.133
+"at": 3.438,
+"secs": 4.228
 },
 {
 "kind": "line",
 "text": "A student was travelling in Uzbekistan.",
 "sub": "كان طالب يسافر في أوزبكستان.",
-"at": 10.5,
-"secs": 2.959
+"at": 7.986,
+"secs": 2.392
 },
 {
 "kind": "line",
 "text": "On an old wall he saw a pattern,",
 "sub": "فرأى على جدار قديم نقشًا،",
-"at": 13.459,
-"secs": 3.828
+"at": 10.378,
+"secs": 2.239
 },
 {
 "kind": "line",
 "text": "and it reminded him of something modern.",
 "sub": "ذكّره بشيء حديث.",
-"at": 17.287,
-"secs": 3.393
+"at": 12.617,
+"secs": 2.501
 },
 {
 "kind": "line",
 "text": "In the 1970s, a famous mathematician showed",
 "sub": "في السبعينيات بيّن عالم رياضيات مشهور",
-"at": 21.001,
-"secs": 3.393
+"at": 15.438,
+"secs": 3.187
 },
 {
 "kind": "line",
 "text": "how a few simple shapes can cover a floor for ever",
 "sub": "أن أشكالًا قليلة تكفي لتغطية أرض بلا نهاية",
-"at": 24.394,
-"secs": 5.133
+"at": 18.625,
+"secs": 2.931
 },
 {
 "kind": "line",
 "text": "and never fall into the same pattern again.",
 "sub": "من غير أن يتكرّر النمط نفسه.",
-"at": 29.527,
-"secs": 3.828
+"at": 21.556,
+"secs": 2.93
 },
 {
 "kind": "line",
 "text": "It looked completely new.",
 "sub": "وبدا الأمر جديدًا تمامًا.",
-"at": 33.355,
-"secs": 2.089
+"at": 24.486,
+"secs": 2.071
 },
 {
 "kind": "line",
 "text": "So the student looked through thousands of photographs.",
 "sub": "ففتّش الطالب في آلاف الصور.",
-"at": 35.764,
-"secs": 3.828
+"at": 26.877,
+"secs": 2.831
 },
 {
 "kind": "line",
 "text": "And in Isfahan, in Iran, there it was, almost the same.",
 "sub": "وفي أصفهان، في إيران، وجد ما يكاد يكون هو نفسه.",
-"at": 39.593,
-"secs": 5.133
+"at": 29.708,
+"secs": 4.291
 },
 {
 "kind": "line",
 "text": "On a building from 1453.",
 "sub": "على مبنى من عام 1453.",
-"at": 44.725,
-"secs": 2.524
+"at": 33.999,
+"secs": 2.856
 },
 {
 "kind": "line",
 "text": "The secret is under the lines. Five shapes.",
 "sub": "السرّ تحت الخطوط: خمسة أشكال.",
-"at": 47.569,
-"secs": 3.828
+"at": 37.175,
+"secs": 3.627
 },
 {
 "kind": "line",
 "text": "Put them edge to edge, and the lines join up",
 "sub": "ضع حافّة إلى حافّة، فتلتقي الخطوط",
-"at": 51.397,
-"secs": 4.698
+"at": 40.802,
+"secs": 2.679
 },
 {
 "kind": "line",
 "text": "and the shapes disappear.",
 "sub": "وتختفي الأشكال.",
-"at": 56.095,
-"secs": 2.089
+"at": 43.481,
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "Did the builders know what they had found?",
 "sub": "هل عرف البنّاؤون ماذا وجدوا؟",
-"at": 58.504,
-"secs": 3.828
+"at": 45.841,
+"secs": 2.182
 },
 {
 "kind": "line",
 "text": "Not everybody agrees. Some experts say he saw too much in it.",
 "sub": "لا يتّفق الجميع. يقول بعض الخبراء إنه رأى فيه أكثر مما فيه.",
-"at": 62.333,
-"secs": 5.567
+"at": 48.023,
+"secs": 3.998
 },
 {
 "kind": "line",
 "text": "And the student was honest. We cannot say for sure.",
 "sub": "والطالب نفسه كان صادقًا: لا نستطيع الجزم.",
-"at": 67.9,
-"secs": 4.698
+"at": 52.021,
+"secs": 3.579
 },
 {
 "kind": "line",
 "text": "For more than five hundred years, people have walked past that wall.",
 "sub": "منذ أكثر من خمسمئة عام والناس يمرّون بذلك الجدار.",
-"at": 72.918,
-"secs": 5.567
+"at": 55.92,
+"secs": 4.297
 },
 {
 "kind": "line",
 "text": "How many of them looked twice?",
 "sub": "كم منهم نظر مرّتين؟",
-"at": 78.485,
-"secs": 2.959
+"at": 60.217,
+"secs": 2.175
 }
 ]
 }

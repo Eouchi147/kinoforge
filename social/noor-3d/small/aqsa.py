@@ -49,13 +49,10 @@ def aqsa_n(b, K):
     s = Model(b, K); s.table(lambda x, y: 0 * x, '#8f8468', R=2.1, tex='sandy_gravel', size=.5, n=(40, 200)); M = Mini(4); m = s.ground('plastered_wall_04', .55, .92, 1.4); g = M.g; c = '#cbbb95'; X = (-.95, 0., .95)
     for i in range(18):
         for j in range(17): M.box((-1.9 + i * .225, 1.0 - j * .225), (.219, .219, .03), 0, -.014 + g.normal(0, .0015), M.tint('#bcae89', .06))
-    M.make(K, 'floor', m); L_ = [[(-1.62, 0), (-1.62, 1.42), (1.62, 1.42), (1.62, 0)]]; P = [(-1.62, 0), (-1.62, 1.42), (1.62, 1.42), (1.62, 0)]
-    for x in X[::-1]: P += [(x + .34, 0), (x + .34, .62)] + [(x + .34 * math.cos(q), .62 + .34 * math.sin(q)) for q in np.linspace(0, math.pi, 26)[1:-1]] + [(x - .34, .62), (x - .34, 0)]
+    M.make(K, 'floor', m); L_ = [[(-1.62, 0), (-1.62, 1.42), (1.62, 1.42), (1.62, 0)]]; P = [(-1.62, 0), (-1.62, 1.42), (1.62, 1.42), (1.62, 0)]  # a plain wall: no arch and no lamp of its own under a prophet's name
     s.cut('arcade', [P], .22, tile(K, 'st2', 'plastered_wall_04', .9, '#d9c8a0', .92, .9), .012, loc=(0, .26, 0), rot=(math.pi / 2, 0, 0)); q = K.mat('ink_', '#2c2014', .8)
     for x, a, e in zip(X, ('موسى', 'عيسى', 'إبراهيم'), ('Moses', 'Jesus', 'Abraham')):
-        s.text(a, .25, q, .004, 'amiri', .0006, loc=(x, .040, 1.175)); s.text(e, .070, q, .004, 'young', .0006, loc=(x, .040, 1.020))
-        s.bar('ch', (x, .20, .965), (x, .20, .60), .0035, 'brass'); s.turn('lp', [(0, 0), (.030, .004), (.062, .035), (.066, .070), (.050, .085), (.046, .080), (.058, .066), (.052, .036), (0, .014)], 'brass', 40, loc=(x, .20, .53)); s.merge('fl', [egg((x, .20, .640), (.012, .012, .030))], K.mat('fla', '#ffc868', 1, emit=26)); s.L['l%d' % len(s.L)] = K.point((x, .185, .67), 5., '#ffb457', .02)
-    for x in (-1.45, -.475, .475, 1.45): s.turn('base', [(.155, 0), (.155, .05), (.135, .06), (.125, .10), (0, .10)], 'stone', 32, loc=(x, .26, 0))
+        s.text(a, .25, q, .004, 'amiri', .0006, loc=(x, .040, .93)); s.text(e, .070, q, .004, 'young', .0006, loc=(x, .040, .775))
     for x in (-1.45, -.475, .475, 1.45):
         s.box('br', (.10, .16, .018), 'stone', .003, loc=(x, .075, .74)); s.turn('cup', [(0, 0), (.026, .003), (.040, .03), (.036, .046), (.032, .043), (.034, .028), (0, .012)], 'brass', 32, loc=(x, .055, .749)); s.merge('fl', [egg((x, .055, .822), (.011, .011, .030))], K.mat('flb', '#ffc868', 1, emit=26)); s.L['l%d' % len(s.L)] = K.point((x, .035, .86), 2.2, '#ffb457', .02)
     s.box('back', (3.3, .06, 1.42), tile(K, 'st3', 'plastered_wall_04', .9, '#b9a67c', .92, .9), .01, loc=(0, 1.02, .71)); return dict(S=s, base=s.rest())
@@ -75,9 +72,10 @@ V(60, 'aqsa_r', ((.34, -.62, .60), (.0, .09, .60)), ((-.34, -1.10, .62), (.02, .
 def _hl(T, t, u, L): T['S'].sky(mix(.42, .16, u), mix(.1, .7, u), low=mix(.45, .8, u), lamps=ease(L * .12, L * .9, t)); T['dome'].hide_render = True
 V(61, 'aqsa', ((-.42, -.86, .32), (-.02, -.05, .10)), ((-.66, -1.50, 1.00), (0, -.14, .06)), (46, 46), 2., ex=.35, f=_hl, step=5, secs=7)  # @2 the hill of Jerusalem before the domes: a wide stone floor, steps, arches, olive trees; small lamps go on
 V(62, 'aqsa_j', ((-1.62, -.62, .34), (-1.42, .0, .05)), ((.93, -.70, .30), (1.40, .0, .10)), (40, 44), 2.4, ex=.65, f=lambda T, t, u, L: T['S'].sky(.04, .45, lamps=1.), step=3, secs=7)  # @5 a long dark desert between two small islands of lamps; the picture leaves Makkah and Jerusalem comes near
-V(63, 'aqsa_r', ((-.36, -.72, .66), (-.05, .09, .60)), ((-.16, -.64, .60), (-.02, .09, .59)), (48, 50), 2., ex=.75, f=_rg(.08, .7, .5, .22, .22), step=3, secs=4)  # @7 the ring by night, in the light of a small lamp
-V(64, 'aqsa_n', ((-1.02, -1.55, .86), (-.90, .20, .93)), ((1.00, -1.55, .86), (.90, .20, .93)), (46, 46), 2.4, ex=.7, f=lambda T, t, u, L: T['S'].sky(.06, .7, side=1.3), step=4, secs=7)  # @8 three arches with a lamp each, and a name in the stone above each: Moses, Jesus, Abraham
-V(65, 'aqsa_n', ((.10, -1.55, .52), (0, .20, .62)), ((0, -1.95, .60), (0, .20, .60)), (34, 32), 2.4, ex=.8, f=lambda T, t, u, L: T['S'].sky(.06, .8, side=1.3), step=6, secs=4)  # @10 the great stone floor in front of the arches, wide, still and empty
+V(63, 'aqsa_r', ((-.36, -.72, .66), (-.05, .09, .60)), ((-.16, -.64, .60), (-.02, .09, .59)), (48, 50), 2., ex=.75, f=_rg(.10, .95, .5, .22, .22, 1.3, False), step=3, secs=4)  # @7 the ring by night, in the light of the moon
+V(64, 'aqsa_n', ((-1.02, -1.55, .86), (-.90, .20, .93)), ((1.00, -1.55, .86), (.90, .20, .93)), (46, 46), 2.4, ex=.7, f=lambda T, t, u, L: T['S'].sky(.06, .7, side=1.3), step=4, secs=7)  # @8 a long wall in the light of four lamps, three names in its stone: Moses, Jesus, Abraham
+def _nt(T, t, u, L): T['S'].sky(.13, .75, low=.8, lamps=1.); T['dome'].hide_render = True
+V(65, 'aqsa', ((.42, -1.36, .84), (.0, -.12, .07)), ((.16, -1.10, .66), (.0, -.10, .07)), (46, 47), 2., ex=.5, f=_nt, step=6, secs=4)  # @10 the whole hill by night, all its small lamps
 V(66, 'aqsa', ((-.95, -1.46, .86), (0, -.14, .08)), ((-.40, -1.32, .74), (0, -.12, .08)), (46, 48), 2., f=lambda T, t, u, L: T['S'].sky(.85, low=mix(.55, .15, u)), step=8, secs=4)  # @11 morning over the whole hill: the walls, one grey dome and one of gold, the trees
 V(67, 'aqsa', ((-.305, -.33, .150), (-.10, .02, .135)), ((-.265, -.27, .138), (-.02, .05, .150)), (46, 50), 1.8, f=lambda T, t, u, L: T['S'].sky(.85, low=.35), step=5, secs=3)  # @12 low between the olive trees, the gold dome behind them
 V(68, 'aqsa_r', ((-.62, -1.04, .66), (.10, .10, .58)), ((-.20, -.60, .62), (.01, .09, .59)), (46, 50), 2., f=_rg(1., 0, .30, .05, .5, 1.0, False), step=6, secs=6)  # @13 morning: the ring hangs still in the wall

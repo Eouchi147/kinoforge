@@ -4,7 +4,7 @@ SPOT = '#4A50A8'; SOURCE = 'Sahih Muslim 3006'; END = '5.1'
 DEBT = 'كان لي على فلان بن فلان الحرامي مال'
 @stage
 def knock(b, K):
-    blocks(K, (14, 12), .46, .84, (0, -2.0), 4); hut(K, 0); door(K, (0, -.06, .06), light=.36, seed=5); g = [(-.62, -.55, .9), (-.36, -.78, 2.2)]; e = shoes(K, (0, 0, 0), 0, 1.35, light=.30, seed=5, gap=.0); [setattr(o, 'location', (x + .02, y, 0)) or setattr(o, 'rotation_euler', (0, 0, a)) for o, (x, y, a) in zip([c for c in e.children], [(-.42, -.42, .7), (-.18, -.60, 2.4)])]; sunlight(K, 222, 44, fill=.09)
+    blocks(K, (14, 12), .46, .84, (0, -2.0), 4); hut(K, 0); door(K, (0, -.06, .06), light=.36, seed=5); jar(K, (-.78, -.36, 0), .56, .50); jar(K, (-1.12, -.30, 0), .42, .62); sunlight(K, 222, 44, fill=.09)
 V('knock', 'knock', ((.25, -2.75, 1.25), (0, 0, .92)), ((.18, -2.35, 1.18), (0, 0, .90)), (30, 30))
 @stage
 def hid(b, K):
@@ -47,13 +47,17 @@ V('wiped', 'wiped', ((.02, -.36, .67), (.02, .06, 0)), ((.01, -.26, .54), (.01, 
 def gofree(b, K):
     slab(K, .46, 8, 8); hut(K, 1.2, .34); L = tone(K, 'lamplit', .95, emit=1.); door(K, (0, 1.16, .05), light=.30, step=False, ajar=1.45); s = land(K); s.sand(steps((.05, 1.9), (.9, 30), 60, .1), ripple=1.2, dunes=1.4, seed=14, z=-.16, at=(0, 6), n=800); K.mesh('beamlight', [(-.45, 1.0, .004), (.47, 1.0, .004), (1.05, -1.5, .004), (-1.05, -1.5, .004)], [(0, 1, 2, 3)], L); e = K.empty('note', (.05, .10, .008)); paper(K, (0, 0, 0), .30, .38, .3, seed=3, par=e); smear(K, (.0, .06, .014), .20, .05, .3, par=e); e.scale = (1.7,) * 3; sunlight(K, 60, 40, fill=.05)
 V('gofree', 'gofree', ((.08, -1.8, 1.25), (.0, 1.0, .80)), ((.05, -1.5, 1.20), (.0, 1.0, .80)), (30, 30), spot='!smear', sky='paper')
+def tree(K, s, x0, y0, k=1., seed=3):
+    """a wide acacia; the ground is s.ground"""
+    g = np.random.default_rng(seed); z = float(s.ground(x0, y0)); e = K.empty('tree', (x0, y0, z)); e.scale = (k,) * 3; th, v = np.meshgrid(np.linspace(0, TAU, 40), np.linspace(0, 1, 60)); r = .30 - .12 * v + .16 * np.exp(-v * 9); surf(K, 'trunk', r * np.cos(th) * (1 + .1 * np.sin(4 * th + 6 * v)) + .35 * v ** 2, r * np.sin(th), v * 2.7 - .1, tone(K, 'bark', .34, bump=(12, .7, .03)), par=e)
+    for i in range(9): a = i * TAU / 9 + seed; tube(K, [(.33, 0, 2.3), (.33 + .9 * math.cos(a), .9 * math.sin(a), 3.0), (.33 + 2.2 * math.cos(a), 2.2 * math.sin(a), 3.4 + .2 * math.sin(i * 3))], .06, tone(K, 'bark', .34), 'branch', e)
+    V_, F = [], []
+    for i in range(4200): a = g.random() * TAU; q = 2.9 * math.sqrt(g.random()); h = 3.45 + .75 * math.sqrt(max(0, 1 - (q / 3) ** 2)) * g.uniform(-.25, 1); c = np.array([.33 + q * math.cos(a), q * math.sin(a), h]); u, w = g.normal(0, 1, 3), g.normal(0, 1, 3); u /= np.linalg.norm(u); w /= np.linalg.norm(w); n = len(V_); V_ += [c - u * .10, c + w * .045, c + u * .10, c - w * .045]; F.append((n, n + 1, n + 2, n + 3))
+    K.mesh('leaf', V_, F, tone(K, 'leaf', .30), False, par=e)
 @stage
 def shade(b, K):
-    s = land(K); s.sand(steps((-6, -3.8), (-.4, .1), 26, .05), ripple=1.6, dunes=1.4, seed=6, n=900); g = np.random.default_rng(3); z = float(s.ground(0, 2.0)); th, v = np.meshgrid(np.linspace(0, TAU, 40), np.linspace(0, 1, 60)); r = .30 - .12 * v + .16 * np.exp(-v * 9); surf(K, 'trunk', r * np.cos(th) * (1 + .1 * np.sin(4 * th + 6 * v)) + .35 * v ** 2, 2.0 + r * np.sin(th), z + v * 2.7 - .1, tone(K, 'bark', .34, bump=(12, .7, .03)))
-    for i in range(9): a = i * TAU / 9; tube(K, [(.33, 2.0, z + 2.3), (.33 + .9 * math.cos(a), 2 + .9 * math.sin(a), z + 3.0), (.33 + 2.2 * math.cos(a), 2 + 2.2 * math.sin(a), z + 3.4 + .2 * math.sin(i * 3))], .06, tone(K, 'bark', .34), 'branch')
-    m = tone(K, 'leaf', .30); V_, F = [], []
-    for i in range(5200): a = g.random() * TAU; q = 2.9 * math.sqrt(g.random()); h = 3.45 + .75 * math.sqrt(max(0, 1 - (q / 3) ** 2)) * g.uniform(-.25, 1); c = np.array([.33 + q * math.cos(a), 2 + q * math.sin(a), z + h]); u, w = g.normal(0, 1, 3), g.normal(0, 1, 3); u /= np.linalg.norm(u); w /= np.linalg.norm(w); n = len(V_); V_ += [c - u * .10, c + w * .045, c + u * .10, c - w * .045]; F.append((n, n + 1, n + 2, n + 3))
-    K.mesh('leaf', V_, F, m, False); mat_(K, 1.6, 1.0, (.2, .75), .1, .70, .40, 14).location[2] = z + .03; K.lathe('jug', [(0, 0), (.07, 0), (.12, .09), (.11, .18), (.05, .27), (.06, .33)], tone(K, 'pot.5', .5), 60, loc=(.75, .9, z + .04)); sunlight(K, 168, 66, fill=.12)
+    """a valley of trees, and the shade under all of them"""
+    s = land(K); s.sand((), ripple=1.6, dunes=1.4, seed=6, n=900); [tree(K, s, x, y, k, i) for i, (x, y, k) in enumerate(((-1.9, 3.2, 1.), (2.6, 5.0, 1.1), (-4.6, 8.4, 1.15), (.4, 10.5, 1.2), (6.2, 11.5, 1.2), (-8.5, 14, 1.3)))]; sunlight(K, 168, 62, fill=.12)
 V('shade', 'shade', ((-.6, -6.4, 1.7), (.2, 2, 1.75)), ((-.4, -5.4, 1.6), (.2, 2, 1.72)), (33, 33), sky='paper')
 @stage
 def clean(b, K):

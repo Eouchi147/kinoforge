@@ -1,7 +1,7 @@
 {
 "film": "world-timbuktu",
 "fps": 24,
-"frames": 1599,
+"frames": 1210,
 "fade": 10,
 "shots": [
 {
@@ -12,117 +12,117 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 217
+"frames": 179
 },
 {
 "line": "One man here",
 "set": "small:321",
 "scene": "small",
 "shot": 321,
-"at": 8.84608695652174,
+"at": 7.25,
 "pos": 1290,
-"first": 207,
-"frames": 202
+"first": 169,
+"frames": 174
 },
 {
 "line": "Then an army",
 "set": "small:322",
 "scene": "small",
 "shot": 322,
-"at": 16.822608695652175,
+"at": 14.08,
 "pos": 1290,
-"first": 399,
-"frames": 102
+"first": 333,
+"frames": 73
 },
 {
 "line": "They took his",
 "set": "small:323",
 "scene": "small",
 "shot": 323,
-"at": 20.65086956521739,
+"at": 16.72,
 "pos": 1290,
-"first": 491,
-"frames": 122
+"first": 396,
+"frames": 89
 },
 {
 "line": "On the road",
 "set": "small:324",
 "scene": "small",
 "shot": 324,
-"at": 25.348695652173912,
+"at": 20.0,
 "pos": 1290,
-"first": 603,
-"frames": 152
+"first": 475,
+"frames": 109
 },
 {
 "line": "They kept him",
 "set": "small:325",
 "scene": "small",
 "shot": 325,
-"at": 31.23608695652174,
+"at": 24.13,
 "pos": 1290,
-"first": 745,
-"frames": 112
+"first": 574,
+"frames": 83
 },
 {
 "line": "People there came",
 "set": "small:326",
 "scene": "small",
 "shot": 326,
-"at": 35.49913043478261,
+"at": 27.169999999999998,
 "pos": 1290,
-"first": 847,
-"frames": 99
+"first": 647,
+"frames": 75
 },
 {
 "line": "When he left,",
 "set": "small:327",
 "scene": "small",
 "shot": 327,
-"at": 39.21260869565217,
+"at": 29.889999999999997,
 "pos": 1290,
-"first": 936,
-"frames": 194
+"first": 712,
+"frames": 120
 },
 {
 "line": "He pulled his",
 "set": "small:328",
 "scene": "small",
 "shot": 328,
-"at": 46.86913043478261,
+"at": 34.47,
 "pos": 1290,
-"first": 1120,
-"frames": 151
+"first": 822,
+"frames": 126
 },
 {
 "line": "He went home,",
 "set": "small:329",
 "scene": "small",
 "shot": 329,
-"at": 52.75652173913044,
+"at": 39.28,
 "pos": 1290,
-"first": 1261,
-"frames": 71
+"first": 938,
+"frames": 62
 },
 {
 "line": "In English, that",
 "set": "small:330",
 "scene": "small",
 "shot": 330,
-"at": 55.2804347826087,
+"at": 41.46,
 "pos": 1290,
-"first": 1322,
-"frames": 143
+"first": 990,
+"frames": 107
 },
 {
 "line": "All those years,",
 "set": "small:331",
 "scene": "small",
 "shot": 331,
-"at": 60.84782608695653,
+"at": 45.5,
 "pos": 1290,
-"first": 1455,
-"frames": 144
+"first": 1087,
+"frames": 123
 }
 ],
 "words": [
@@ -131,105 +131,105 @@
 "text": "In this city, nothing made more money than books.",
 "sub": "في هذه المدينة، لم تكن تجارة أربح من الكتب.",
 "at": 0.0,
-"secs": 4.263
+"secs": 3.38
 },
 {
 "kind": "line",
 "text": "A traveller wrote that down, five hundred years ago.",
 "sub": "هكذا كتب رحّالة قبل خمسة قرون.",
-"at": 4.263,
-"secs": 4.263
+"at": 3.38,
+"secs": 3.55
 },
 {
 "kind": "line",
 "text": "One man here owned sixteen hundred of them.",
 "sub": "كان عند رجل من أهلها ألف وستمئة كتاب.",
-"at": 8.846,
-"secs": 3.828
+"at": 7.25,
+"secs": 3.04
 },
 {
 "kind": "line",
 "text": "In my family, he said, nobody has fewer.",
 "sub": "وكان يقول: أنا أقلّ عشيرتي كتبًا.",
-"at": 12.674,
-"secs": 3.828
+"at": 10.29,
+"secs": 3.47
 },
 {
 "kind": "line",
 "text": "Then an army came from across the desert.",
 "sub": "ثم جاء جيش من وراء الصحراء.",
-"at": 16.823,
-"secs": 3.828
+"at": 14.08,
+"secs": 2.64
 },
 {
 "kind": "line",
 "text": "They took his books, and led him away in chains.",
 "sub": "فأخذوا كتبه، وساقوه مقيّدًا بالحديد.",
-"at": 20.651,
-"secs": 4.698
+"at": 16.72,
+"secs": 3.28
 },
 {
 "kind": "line",
 "text": "On the road he fell off his camel, and broke his leg.",
 "sub": "وفي الطريق سقط عن ظهر الجمل، فانكسرت ساقه.",
-"at": 25.349,
-"secs": 5.567
+"at": 20.0,
+"secs": 3.81
 },
 {
 "kind": "line",
 "text": "They kept him far from home for fourteen years.",
 "sub": "وبقي بعيدًا عن بلده أربعة عشر عامًا.",
-"at": 31.236,
-"secs": 4.263
+"at": 24.13,
+"secs": 3.04
 },
 {
 "kind": "line",
 "text": "People there came to learn from him.",
 "sub": "وكان الناس يُقبلون عليه ليتعلّموا منه.",
-"at": 35.499,
-"secs": 3.393
+"at": 27.17,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "When he left, a friend took his hand",
 "sub": "ولمّا رحل، أخذ أحدهم بيده",
-"at": 39.213,
-"secs": 3.828
+"at": 29.89,
+"secs": 1.96
 },
 {
 "kind": "line",
 "text": "and prayed that God would bring him back.",
 "sub": "ودعا أن يردّه الله إليهم.",
-"at": 43.041,
-"secs": 3.828
+"at": 31.85,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "He pulled his hand away. May God never bring me back here!",
 "sub": "فانتزع يده بسرعة وقال: لا رجعني الله إلى هذه البلاد.",
-"at": 46.869,
-"secs": 5.567
+"at": 34.47,
+"secs": 4.49
 },
 {
 "kind": "line",
 "text": "He went home, to Timbuktu.",
 "sub": "وعاد إلى بلده: تمبكتو.",
-"at": 52.757,
-"secs": 2.524
+"at": 39.28,
+"secs": 2.18
 },
 {
 "kind": "line",
 "text": "In English, that name means a place too far away to reach.",
 "sub": "في الإنجليزية، صار اسمها يعني مكانًا أبعد من أن يُبلَغ.",
-"at": 55.28,
-"secs": 5.567
+"at": 41.46,
+"secs": 4.04
 },
 {
 "kind": "line",
 "text": "All those years, when he heard it, he cried.",
 "sub": "أما هو، فكان يبكي كلما ذُكرت.",
-"at": 60.848,
-"secs": 4.263
+"at": 45.5,
+"secs": 3.4
 }
 ]
 }

@@ -2,7 +2,7 @@
 @stage
 def rc(b, K):
     S = Box(b, K); S.light('day', (0, 0, 1.2)); du = lambda X, Y: .32 * np.sin(X * .55 + .8) * np.clip((Y - 1.5) / 4, 0, 1) + 1.15 * np.exp(-((Y - 8.5 - .5 * np.sin(X * .3)) / 2.2) ** 2) + .02 * np.sin(X * 3 + Y * 2); S.sky('day', hills=True, y=20, hc=('#dcb87c', '#cfa268', '#c0905c')); S.sandy(du); C = [camel(S, i, ('#c9a06a', '#d6b483', '#b58a58', '#e2cba4')[i], load=(2, 3, 1, 2)[i], cloth=(('coral', 'gold'), ('teal', 'linen'), ('plum', 'gold'), ('gold', 'coral'))[i]) for i in range(4)]; tiny = [camel(S, 10 + i, ('#c9a06a', '#d6b483', '#b58a58')[i % 3], load=1) for i in range(3)]; r = np.random.default_rng(3); pf = [S.puff(.11, '#ecd9ae', i) for i in range(9)]; mo = S.moon((0, 19, 9), 1.0, .30, 1.4); k_ = S.sunp
-    def base(t): [c.at(0, -40 - 3 * i) for i, c in enumerate(C + tiny)]; [(setattr(c.e, 'scale', (.62,) * 3), c.nod(0, 0, 0, 0, .35), [setattr(j, 'rotation_euler', (0, 0, 0)) for j, _ in c.leg], setattr(c.b, 'location', (0, 0, c.r0[id(c.b)][2])), c.face(.4, 0, t)) for i, c in enumerate(C + tiny)]; [setattr(o, 'location', (0, -40, 0)) for o in pf]; S.drift(t); k_.location = (4.5, 23, 9.5); mo.location = (0, -60, 9)
+    def base(t): [c.at(0, -40 - 3 * i) for i, c in enumerate(C + tiny)]; [(setattr(c.e, 'scale', (.62,) * 3), c.nod(0, 0, 0, 0, .35), [setattr(j, 'rotation_euler', (0, 0, 0)) for j, _ in c.leg], setattr(c.b, 'location', (0, 0, c.r0[id(c.b)][2])), c.face(.4, 0, t)) for i, c in enumerate(C + tiny)]; [setattr(o, 'location', (0, -40, 0)) for o in pf]; S.drift(t); k_.location = (0, -60, 9.5); mo.location = (0, -60, 9)
     def swish(c, t): c.tail.rotation_euler = (.35 * math.sin(t * 2.2 + c.k), 0, 0)
     def row(t, x0=0., y0=.6, go=1., gap=1.55, a=0., n=4, sp=.0):
         for i, c in enumerate(C[:n]): c.at(x0 - gap * i * math.cos(a) + sp * t, y0 - gap * i * math.sin(a), 0, a); c.walk(t + i * .6, go, 4.2, .38, .05); swish(c, t); c.nod(0, .05 * math.sin(t * 4.2 + i), .06 * math.sin(t * 4.2 + i + 1), 0, .4)
@@ -59,7 +59,9 @@ def _f(T, t, u, L):
     C = T['crowd'](t)
     for i, c in enumerate(C): c.nod(-.35, -.02, -.05 + .12 * math.sin(t * 9 + i), -.35, .1); c.face(1., 0, t, .5 if u > .3 and i != 3 else None)
 V(583, 'rc', ((.1, -4.0, 1.3), (.05, 0, 1.58)), ((.1, -3.6, 1.3), (.0, 0, 1.55)), secs=1.8, step=2, f=_f)
-def _f(T, t, u, L): C = T['C']; q = ease(.3, .6, u); C[0].at(-.98, .3, 0, 0.); C[1].at(1.02, .3, 0, math.pi); C[0].nod(.10, -.10 * q, .02, -.15, .6 * q); C[1].nod(-.10, -.10 * q, .05, .15, .6 * q); [c.face(.8, 1 if q > .9 and i == 0 else 0, t) for i, c in enumerate(C[:2])]
+def _f(T, t, u, L):
+    C = T['crowd'](t); q = ease(.15, .4, u)
+    for i, c in enumerate(C): c.nod((.25, -.1, -.25, .15)[i], -.02, -.05 + .07 * q * math.sin(t * 8 + i * 1.3), (.2, .3, -.3, -.2)[i], .3); c.face(.4 + .6 * q, 1 if q > .8 and i in (0, 2) else 0, t, .4 if q > .5 and i in (1, 3) else None)
 V(584, 'rc', ((0, -4.4, 1.35), (0, 0, 1.55)), ((0, -3.7, 1.4), (0, 0, 1.55)), secs=3., f=_f)
 @stage
 def rh(b, K):

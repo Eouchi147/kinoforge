@@ -1,7 +1,7 @@
 {
 "film": "made-coffee",
 "fps": 24,
-"frames": 2156,
+"frames": 1626,
 "fade": 10,
 "shots": [
 {
@@ -12,136 +12,136 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 86
+"frames": 66
 },
 {
 "line": "Coffee.",
 "set": "made:181",
 "scene": "made",
 "shot": 181,
-"at": 3.3934782608695655,
+"at": 2.559,
 "pos": 1290,
-"first": 76,
-"frames": 37
+"first": 56,
+"frames": 47
 },
 {
 "line": "The plant came",
 "set": "made:182",
 "scene": "made",
 "shot": 182,
-"at": 4.498260869565218,
+"at": 4.071000000000001,
 "pos": 1290,
-"first": 103,
-"frames": 71
+"first": 93,
+"frames": 62
 },
 {
 "line": "The first cups",
 "set": "made:183",
 "scene": "made",
 "shot": 183,
-"at": 7.0221739130434795,
+"at": 6.253,
 "pos": 1290,
-"first": 164,
-"frames": 122
+"first": 145,
+"frames": 55
 },
 {
 "line": "more than five",
 "set": "made:184",
 "scene": "made",
 "shot": 184,
-"at": 11.72,
+"at": 8.116,
 "pos": 1290,
-"first": 276,
-"frames": 81
+"first": 190,
+"frames": 63
 },
 {
 "line": "And the dancing",
 "set": "made:185",
 "scene": "made",
 "shot": 185,
-"at": 14.678695652173914,
+"at": 10.314,
 "pos": 1290,
-"first": 347,
-"frames": 144
+"first": 243,
+"frames": 112
 },
 {
 "line": "These people",
 "set": "made:186",
 "scene": "made",
 "shot": 186,
-"at": 20.24608695652174,
+"at": 14.584,
 "pos": 1290,
-"first": 481,
-"frames": 151
+"first": 345,
+"frames": 116
 },
 {
 "line": "The habit reached",
 "set": "made:187",
 "scene": "made",
 "shot": 187,
-"at": 26.133478260869566,
+"at": 19.016,
 "pos": 1290,
-"first": 622,
-"frames": 60
+"first": 451,
+"frames": 56
 },
 {
 "line": "One big red jar.",
 "set": "made:188",
 "scene": "made",
 "shot": 188,
-"at": 28.222608695652173,
+"at": 20.926,
 "pos": 1290,
-"first": 672,
-"frames": 134
+"first": 497,
+"frames": 107
 },
 {
 "line": "And while they",
 "set": "made:189",
 "scene": "made",
 "shot": 189,
-"at": 33.35521739130435,
+"at": 24.965999999999998,
 "pos": 1290,
-"first": 796,
-"frames": 151
+"first": 594,
+"frames": 127
 },
 {
 "line": "But in Mecca,",
 "set": "made:190",
 "scene": "made",
 "shot": 190,
-"at": 39.24260869565217,
+"at": 29.848,
 "pos": 1290,
-"first": 937,
-"frames": 164
+"first": 711,
+"frames": 94
 },
 {
 "line": "People up late,",
 "set": "made:191",
 "scene": "made",
 "shot": 191,
-"at": 45.6795652173913,
+"at": 33.349,
 "pos": 1290,
-"first": 1091,
-"frames": 165
+"first": 795,
+"frames": 126
 },
 {
 "line": "Sellers were",
 "set": "made:192",
 "scene": "made",
 "shot": 192,
-"at": 52.116521739130434,
+"at": 38.163,
 "pos": 1290,
-"first": 1246,
-"frames": 81
+"first": 911,
+"frames": 75
 },
 {
 "line": "In 1511",
 "set": "made:193",
 "scene": "made",
 "shot": 193,
-"at": 55.07521739130435,
+"at": 40.864,
 "pos": 1290,
-"first": 1317,
+"first": 976,
 "frames": 78
 },
 {
@@ -149,70 +149,70 @@
 "set": "made:194",
 "scene": "made",
 "shot": 194,
-"at": 57.91913043478261,
+"at": 43.714999999999996,
 "pos": 1290,
-"first": 1385,
-"frames": 71
+"first": 1044,
+"frames": 58
 },
 {
 "line": "Then an answer",
 "set": "made:195",
 "scene": "made",
 "shot": 195,
-"at": 60.44304347826087,
+"at": 45.708999999999996,
 "pos": 1290,
-"first": 1446,
-"frames": 112
+"first": 1092,
+"frames": 88
 },
 {
 "line": "Watch the bad",
 "set": "made:196",
 "scene": "made",
 "shot": 196,
-"at": 64.70608695652174,
+"at": 48.974,
 "pos": 1290,
-"first": 1548,
-"frames": 130
+"first": 1170,
+"frames": 102
 },
 {
 "line": "It went to",
 "set": "made:197",
 "scene": "made",
 "shot": 197,
-"at": 69.72391304347826,
+"at": 52.788999999999994,
 "pos": 1290,
-"first": 1668,
-"frames": 92
+"first": 1262,
+"frames": 76
 },
 {
 "line": "There, a penny",
 "set": "made:198",
 "scene": "made",
 "shot": 198,
-"at": 73.11739130434783,
+"at": 55.55799999999999,
 "pos": 1290,
-"first": 1750,
-"frames": 143
+"first": 1328,
+"frames": 92
 },
 {
 "line": "Tomorrow, half",
 "set": "made:199",
 "scene": "made",
 "shot": 199,
-"at": 78.68478260869566,
+"at": 58.968999999999994,
 "pos": 1290,
-"first": 1883,
-"frames": 113
+"first": 1410,
+"frames": 93
 },
 {
 "line": "Its first job",
 "set": "made:200",
 "scene": "made",
 "shot": 200,
-"at": 82.94782608695652,
+"at": 62.401999999999994,
 "pos": 1290,
-"first": 1986,
-"frames": 170
+"first": 1493,
+"frames": 133
 }
 ],
 "words": [
@@ -221,147 +221,147 @@
 "text": "People were once arrested for selling this.",
 "sub": "كان الناس يومًا يُعتقلون لأنهم يبيعون هذا.",
 "at": 0.0,
-"secs": 3.393
+"secs": 2.559
 },
 {
 "kind": "line",
 "text": "Coffee.",
 "sub": "القهوة.",
-"at": 3.393,
-"secs": 0.785
+"at": 2.559,
+"secs": 1.192
 },
 {
 "kind": "line",
 "text": "The plant came from Ethiopia.",
 "sub": "جاءت النبتة من الحبشة.",
-"at": 4.498,
-"secs": 2.524
+"at": 4.071,
+"secs": 2.182
 },
 {
 "kind": "line",
 "text": "The first cups we are sure of were in Yemen,",
 "sub": "وأوّل أقداح نعرفها يقينًا كانت في اليمن،",
-"at": 7.022,
-"secs": 4.698
+"at": 6.253,
+"secs": 1.863
 },
 {
 "kind": "line",
 "text": "more than five hundred years ago.",
 "sub": "قبل أكثر من خمسمئة عام.",
-"at": 11.72,
-"secs": 2.959
+"at": 8.116,
+"secs": 2.198
 },
 {
 "kind": "line",
 "text": "And the dancing goats? That story was written two hundred years later.",
 "sub": "والماعز الراقصة؟ حكاية لم تُكتب إلا بعد ذلك بمئتي عام.",
-"at": 14.679,
-"secs": 5.567
+"at": 10.314,
+"secs": 4.27
 },
 {
 "kind": "line",
 "text": "These people wanted to pray at night, and their eyes kept closing.",
 "sub": "هؤلاء أرادوا قيام الليل، وكان النعاس يغلبهم.",
-"at": 20.246,
-"secs": 5.567
+"at": 14.584,
+"secs": 4.112
 },
 {
 "kind": "line",
 "text": "The habit reached Cairo.",
 "sub": "ووصلت العادة إلى القاهرة.",
-"at": 26.133,
-"secs": 2.089
+"at": 19.016,
+"secs": 1.91
 },
 {
 "kind": "line",
 "text": "One big red jar. One small cup, passed to the right.",
 "sub": "جرّة حمراء كبيرة، وقدح صغير يدور إلى اليمين.",
-"at": 28.223,
-"secs": 5.133
+"at": 20.926,
+"secs": 4.04
 },
 {
 "kind": "line",
 "text": "And while they drank, they said: there is no god but God.",
 "sub": "وكانوا يقولون وهم يشربون: لا إله إلا الله.",
-"at": 33.355,
-"secs": 5.567
+"at": 24.966,
+"secs": 4.562
 },
 {
 "kind": "line",
 "text": "But in Mecca, the men in charge did not like the look of it.",
 "sub": "لكن المشهد لم يعجب أصحاب الأمر في مكة.",
-"at": 39.243,
-"secs": 6.437
+"at": 29.848,
+"secs": 3.501
 },
 {
 "kind": "line",
 "text": "People up late, in a circle, passing a cup. Like a tavern, they said.",
 "sub": "ناس يسهرون في حلقة وقدح يدور بينهم. قالوا: كأنها حانة!",
-"at": 45.68,
-"secs": 6.437
+"at": 33.349,
+"secs": 4.814
 },
 {
 "kind": "line",
 "text": "Sellers were arrested. Coffee was burned.",
 "sub": "اعتُقل الباعة، وأُحرق البُنّ.",
-"at": 52.117,
-"secs": 2.959
+"at": 38.163,
+"secs": 2.701
 },
 {
 "kind": "line",
 "text": "In 1511 it was banned.",
 "sub": "وفي عام 1511 مُنعت القهوة.",
-"at": 55.075,
-"secs": 2.524
+"at": 40.864,
+"secs": 2.531
 },
 {
 "kind": "line",
 "text": "It lasted a few weeks.",
 "sub": "ودام ذلك أسابيع قليلة.",
-"at": 57.919,
-"secs": 2.524
+"at": 43.715,
+"secs": 1.994
 },
 {
 "kind": "line",
 "text": "Then an answer came from Cairo, from higher up.",
 "sub": "ثم جاء الجواب من القاهرة، من سلطة أعلى.",
-"at": 60.443,
-"secs": 4.263
+"at": 45.709,
+"secs": 3.265
 },
 {
 "kind": "line",
 "text": "Watch the bad meetings. Let the people have their coffee.",
 "sub": "راقبوا المجالس المريبة، ودعوا للناس قهوتهم.",
-"at": 64.706,
-"secs": 4.698
+"at": 48.974,
+"secs": 3.495
 },
 {
 "kind": "line",
 "text": "It went to Istanbul, then to London.",
 "sub": "ثم سافرت إلى إسطنبول، ثم إلى لندن.",
-"at": 69.724,
-"secs": 3.393
+"at": 52.789,
+"secs": 2.769
 },
 {
 "kind": "line",
 "text": "There, a penny bought a cup, and a place in the conversation.",
 "sub": "وهناك كان البنس يشتري فنجانًا ومكانًا في الحديث.",
-"at": 73.117,
-"secs": 5.567
+"at": 55.558,
+"secs": 3.411
 },
 {
 "kind": "line",
 "text": "Tomorrow, half asleep, you will hold a cup too.",
 "sub": "وغدًا ستمسك فنجانك أنت أيضًا، نصف نائم.",
-"at": 78.685,
-"secs": 4.263
+"at": 58.969,
+"secs": 3.433
 },
 {
 "kind": "line",
 "text": "Its first job was to keep someone awake with God.",
 "sub": "كانت مهمّتها الأولى أن تُعين الناس على السهر في ذكر الله.",
-"at": 82.948,
-"secs": 4.698
+"at": 62.402,
+"secs": 3.139
 }
 ]
 }

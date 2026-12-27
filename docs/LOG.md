@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- - **Noor: respect check of the 75 films voiced on 26 Dec** (Little Lantern 20, What Would You Do? 15, Small World 19, Made by Muslims 22, The Last Days 11 and 12), then 60 of them and the 15 ink comics sent to the farm (`noor-long/go.json`, `draw.json`). Nothing in a picture may stand for the Prophet or a Companion any more: sandals, cushions, a lone lamp or a lone animal under their words became streets, palms, several lamps or whole groups. `felt/kit.py` got `street()` (what an open door shows), `noor-comic/render.sh` draws the first comic (`well`) with its own page. Hands, Long and Kisses wait for new takes ("Daddy"). Cost 0.
 - The Thread (Noor): respect check of all 18 sewn films; eight changed: no sun, glow, bed, stick, sandals or footprints beside a prayer or the people of that time; a shell of pearls instead of a picture of Paradise; tents instead of a crowd; no window cross. Drawn again by noor-draw.
 - Noor, You Asked: three finished films drawn again (words: flowers along the straight path instead of footprints; hair: no sun under the line about the Prophet; white: a dashed route between the two hills instead of Hagar's footprints and sun). Words, voice and sound stay. Cost 0.
 - Noor, The Night of Decree: the prayer of the night (take film-ar-dua-v1) is laid in and its written card timed to it; two more shorts finished with sound, cover and text (line-date, real-again). Cost 0.

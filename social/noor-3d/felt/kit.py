@@ -133,6 +133,9 @@ class Box:
         if rug: a = np.linspace(0, 2 * math.pi, 100); R = rugat[2]; K.lathe('rug', [(0, .02), (R * .96, .02), (R, 0)], s.felt(rug[0]), 90, loc=(rugat[0], rugat[1], .005)); s.merge('rugr', [tube(np.stack([k * R * np.cos(a), k * R * np.sin(a), 0 * a + .024], 1), .030, 7) for k in (.30, .52, .75, .97)], rug[1], loc=(rugat[0], rugat[1], .005))
         return s
     # ---- things
+    def street(s, x=1.35, y=3.0, light=130):
+        """what an open door of the old town shows: a sand street, two houses, a palm, a paper sky"""
+        K = s.K; K.box('ssky', (30, .05, 16), s.mat('sskym', '#f0d6a2', .95, emit=.42), 0, loc=(x, y + 8, 6)); K.box('sgr', (16, 8, .05), s.felt('#d9c090'), 0, loc=(x, y + 4, -.03)); H_ = [s.house((x - .75, y + 2.9, 0), 1.25, 1., 1.55, '#d9a988', ((-.3, .95), (.3, .95)), .0), s.house((x + .95, y + 3.9, 0), 1.4, 1.1, 2.25, '#e8dcc0', ((-.35, 1.45), (.35, 1.45), (-.35, .8)), .3)]; p = s.palm(x + .28, y + 2.2, 2.3, .72, seed=4); a = K.area((x - .6, y + .2, 3.6), (x, y + 3.2, .6), 1.6, light, '#ffe6c2'); a.visible_camera = False; return dict(H=H_, p=p, light=a)
     def shelf(s, loc, w=1.0, d=.30): s.K.box('shf', (w, d, .06), s.wood('#a8693a'), .015, loc=loc); s.merge('shb', [tube([(loc[0] + k * w * .36, loc[1] + d / 2 - .02, loc[2] - .22), (loc[0] + k * w * .36, loc[1] - d * .3, loc[2] - .03)], .018, 6) for k in (-1, 1)], s.wood('#a8693a'))
     def house(s, loc, w=1.2, d=1.0, h=1.5, c='#e3c79a', wins=((-.3, .9), (.3, .9)), door=0., dome=False, rot=0., k=1.):
         """a small house of felt with a flat roof; every window is a thing of its own that can be lit: lit(i, on)"""
@@ -225,7 +228,7 @@ class Box:
         def build(n):
             """n pairs of planks, then the deck, the house, the mast"""
             for i, o in enumerate(P): show_(o, i // 2 < n)
-            [show_(o, n > planks) for o in (rail, deck, r)]; show_(h, n > planks + 1); [show_(o, n > planks + 2) for o in (mast, fl['o'])]; show_(ribs, n <= planks + 1)
+            [show_(o, n > planks) for o in (rail, deck, r)]; show_(h, n > planks + 1); [show_(o, False) for o in (mast, fl['o'])]; show_(ribs, n <= planks + 1)
         def ramp(a): r.rotation_euler = (a, 0, 0); show_(r, a > -1.4)
         def flag(t): fl['put'](.05 * np.sin(fl['X'] * 14 - t * 9) * fl['X'] / .46)
         ramp(.47); flag(0); return dict(e=e, build=build, ramp=ramp, flag=flag, r=r, h=h)

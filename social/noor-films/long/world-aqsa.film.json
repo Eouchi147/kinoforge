@@ -1,7 +1,7 @@
 {
 "film": "world-aqsa",
 "fps": 24,
-"frames": 1327,
+"frames": 1036,
 "fade": 10,
 "shots": [
 {
@@ -12,87 +12,87 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 165
+"frames": 116
 },
 {
 "line": "This is Jerusalem.",
 "set": "small:61",
 "scene": "small",
 "shot": 61,
-"at": 6.672173913043478,
+"at": 4.61,
 "pos": 1290,
-"first": 155,
-"frames": 241
+"first": 106,
+"frames": 185
 },
 {
 "line": "One night, God",
 "set": "small:62",
 "scene": "small",
 "shot": 62,
-"at": 16.303043478260868,
+"at": 11.920000000000002,
 "pos": 1290,
-"first": 386,
-"frames": 204
+"first": 281,
+"frames": 146
 },
 {
 "line": "He tied his",
 "set": "small:63",
 "scene": "small",
 "shot": 63,
-"at": 24.394347826086953,
+"at": 17.580000000000002,
 "pos": 1290,
-"first": 580,
-"frames": 110
+"first": 417,
+"frames": 91
 },
 {
 "line": "Then he went",
 "set": "small:64",
 "scene": "small",
 "shot": 64,
-"at": 28.54260869565217,
+"at": 20.950000000000003,
 "pos": 1290,
-"first": 680,
-"frames": 162
+"first": 498,
+"frames": 156
 },
 {
 "line": "And when the",
 "set": "small:65",
 "scene": "small",
 "shot": 65,
-"at": 34.89478260869564,
+"at": 27.05,
 "pos": 1290,
-"first": 832,
-"frames": 131
+"first": 644,
+"frames": 96
 },
 {
 "line": "For Muslims, the",
 "set": "small:66",
 "scene": "small",
 "shot": 66,
-"at": 39.91260869565216,
+"at": 30.630000000000003,
 "pos": 1290,
-"first": 953,
-"frames": 102
+"first": 730,
+"frames": 74
 },
 {
 "line": "Even the olive",
 "set": "small:67",
 "scene": "small",
 "shot": 67,
-"at": 43.74086956521738,
+"at": 33.31,
 "pos": 1290,
-"first": 1045,
-"frames": 99
+"first": 794,
+"frames": 80
 },
 {
 "line": "Those prophets had",
 "set": "small:68",
 "scene": "small",
 "shot": 68,
-"at": 47.454347826086945,
+"at": 36.21,
 "pos": 1290,
-"first": 1134,
-"frames": 193
+"first": 864,
+"frames": 172
 }
 ],
 "words": [
@@ -101,105 +101,105 @@
 "text": "There was a ring here, for tying up animals.",
 "sub": "كانت هنا حلقة تُربط بها الدوابّ.",
 "at": 0.0,
-"secs": 4.263
+"secs": 2.5
 },
 {
 "kind": "line",
 "text": "The prophets used it.",
 "sub": "وكان الأنبياء يربطون بها.",
-"at": 4.263,
-"secs": 2.089
+"at": 2.5,
+"secs": 1.79
 },
 {
 "kind": "line",
 "text": "This is Jerusalem.",
 "sub": "هذه القدس.",
-"at": 6.672,
-"secs": 1.654
+"at": 4.61,
+"secs": 1.54
 },
 {
 "kind": "line",
 "text": "The second mosque on earth stood on this hill.",
 "sub": "هنا ثاني مسجد وُضع في الأرض.",
-"at": 8.327,
-"secs": 4.263
+"at": 6.15,
+"secs": 2.98
 },
 {
 "kind": "line",
 "text": "Only the one in Makkah is older.",
 "sub": "ولم يسبقه إلا المسجد الحرام.",
-"at": 12.59,
-"secs": 3.393
+"at": 9.13,
+"secs": 2.47
 },
 {
 "kind": "line",
 "text": "One night, God brought the Prophet Muhammad here,",
 "sub": "في ليلة واحدة، أسرى الله بالنبي ﷺ إلى هنا،",
-"at": 16.303,
-"secs": 3.828
+"at": 11.92,
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "peace be upon him, all the way from Makkah.",
 "sub": "من المسجد الحرام إلى المسجد الأقصى.",
-"at": 20.131,
-"secs": 4.263
+"at": 14.7,
+"secs": 2.88
 },
 {
 "kind": "line",
 "text": "He tied his animal to that same ring.",
 "sub": "فربط دابّته بالحلقة نفسها.",
-"at": 24.394,
-"secs": 3.828
+"at": 17.58,
+"secs": 3.05
 },
 {
 "kind": "line",
 "text": "Then he went in, and saw who was praying there.",
 "sub": "ثم دخل، فرأى من يصلّي هناك.",
-"at": 28.543,
-"secs": 4.698
+"at": 20.95,
+"secs": 2.9
 },
 {
 "kind": "line",
 "text": "Moses. Jesus. Abraham.",
 "sub": "موسى، وعيسى، وإبراهيم، عليهم السلام.",
-"at": 33.24,
-"secs": 1.654
+"at": 23.85,
+"secs": 3.2
 },
 {
 "kind": "line",
 "text": "And when the time for prayer came, he led them.",
 "sub": "فلما حانت الصلاة صلّى بهم إمامًا.",
-"at": 34.895,
-"secs": 4.698
+"at": 27.05,
+"secs": 3.26
 },
 {
 "kind": "line",
 "text": "For Muslims, the whole hill is the mosque.",
 "sub": "وعند المسلمين، التلّة كلها هي المسجد.",
-"at": 39.913,
-"secs": 3.828
+"at": 30.63,
+"secs": 2.68
 },
 {
 "kind": "line",
 "text": "Even the olive trees are inside it.",
 "sub": "حتى أشجار الزيتون داخله.",
-"at": 43.741,
-"secs": 3.393
+"at": 33.31,
+"secs": 2.58
 },
 {
 "kind": "line",
 "text": "Those prophets had lived hundreds of years apart.",
 "sub": "عاش أولئك الأنبياء وبينهم مئات السنين.",
-"at": 47.454,
-"secs": 3.828
+"at": 36.21,
+"secs": 2.9
 },
 {
 "kind": "line",
 "text": "That night, they prayed together.",
 "sub": "وفي تلك الليلة، صلّوا معًا.",
-"at": 51.283,
-"secs": 2.524
+"at": 39.11,
+"secs": 2.54
 }
 ]
 }

@@ -19,7 +19,7 @@ def madinah_i(b, K):
         if math.hypot(x - LK[0], y - LK[1]) < .13: continue
         frond(R, (*p, .630 + .0002 * i), (*q, .628 + .0002 * i), .085, .012, g.choice(['#8f8a4c', '#a08f5a', '#7f7f42', '#a89a68', '#8a7440']), 18, droop=.12)
     fr = Mini(8); frond(fr, (-.30, .02, 0), (.33, .06, 0), .10, .02, '#7c8a42', 20); e = K.empty('bend', (LK[0], LK[1] - .04, .675)); T_.make(K, 'trunks', m); R.make(K, 'roof', m); fr.make(K, 'leaf', m, par=e)
-    s.box('shelf', (.11, .08, .012), 'oak', .003, loc=(.26, .34, .30)); s.lamp((.235, .34, .306), .9, 5., math.pi); cl = s.cloud((-.05, .25, 1.25), (.30, .20, .10)); rn = s.rain(140, .0042); dr = s.drops(16, .0085, K.mat('drop', '#bcd6de', .05, Transmission_Weight=.5, emit=.05), 2, 1.4); sp = s.drops(20, .004, K.mat('spl', '#bcd6de', .05, emit=.04)); b_ = s.rest(cl)
+    s.box('shelf', (.11, .08, .012), 'oak', .003, loc=(.26, .34, .30)); s.lamp((.235, .34, .306), .9, 5., math.pi); [(s.box('shelf', (.11, .08, .012), 'oak', .003, loc=(x + .025 * k, y, z - .006)), s.lamp((x, y, z), .9, 3.4, math.pi if k > 0 else 0)) for x, y, z, k in ((-.235, .34, .306, -1), (-.015, .60, .33, 1))]; cl = s.cloud((-.05, .25, 1.25), (.30, .20, .10)); rn = s.rain(140, .0042); dr = s.drops(16, .0085, K.mat('drop', '#bcd6de', .05, Transmission_Weight=.5, emit=.05), 2, 1.4); sp = s.drops(20, .004, K.mat('spl', '#bcd6de', .05, emit=.04)); b_ = s.rest(cl)
     def base(t): b_(t); put()
     def leak(t, n=5, k=1.):
         """drops slip between the leaves and fall to the floor"""

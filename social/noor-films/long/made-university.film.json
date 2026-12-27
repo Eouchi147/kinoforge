@@ -1,7 +1,7 @@
 {
 "film": "made-university",
 "fps": 24,
-"frames": 2104,
+"frames": 1537,
 "fade": 10,
 "shots": [
 {
@@ -12,207 +12,207 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 76
+"frames": 53
 },
 {
 "line": "In Fez, in Morocco,",
 "set": "made:631",
 "scene": "made",
 "shot": 631,
-"at": 2.958695652173913,
+"at": 1.994,
 "pos": 1290,
-"first": 66,
-"frames": 151
+"first": 43,
+"frames": 137
 },
 {
 "line": "Her father died, and",
 "set": "made:632",
 "scene": "made",
 "shot": 632,
-"at": 8.84608695652174,
+"at": 7.274,
 "pos": 1290,
-"first": 207,
-"frames": 102
+"first": 170,
+"frames": 77
 },
 {
 "line": "She did not keep",
 "set": "made:633",
 "scene": "made",
 "shot": 633,
-"at": 12.674347826086958,
+"at": 10.063,
 "pos": 1290,
-"first": 299,
-"frames": 112
+"first": 237,
+"frames": 68
 },
 {
 "line": "And she fasted until",
 "set": "made:634",
 "scene": "made",
 "shot": 634,
-"at": 16.937391304347827,
+"at": 12.512,
 "pos": 1290,
-"first": 401,
-"frames": 120
+"first": 295,
+"frames": 102
 },
 {
 "line": "People came there to",
 "set": "made:635",
 "scene": "made",
 "shot": 635,
-"at": 21.520434782608696,
+"at": 16.348,
 "pos": 1290,
-"first": 511,
-"frames": 123
+"first": 387,
+"frames": 100
 },
 {
 "line": "Some call it the",
 "set": "made:636",
 "scene": "made",
 "shot": 636,
-"at": 26.218260869565217,
+"at": 20.099999999999998,
 "pos": 1290,
-"first": 624,
-"frames": 120
+"first": 477,
+"frames": 93
 },
 {
 "line": "Then workers looked under",
 "set": "made:637",
 "scene": "made",
 "shot": 637,
-"at": 30.801304347826086,
+"at": 23.537999999999997,
 "pos": 1290,
-"first": 734,
-"frames": 92
+"first": 560,
+"frames": 70
 },
 {
 "line": "and found a carved",
 "set": "made:638",
 "scene": "made",
 "shot": 638,
-"at": 34.194782608695654,
+"at": 26.033999999999995,
 "pos": 1290,
-"first": 816,
-"frames": 122
+"first": 620,
+"frames": 120
 },
 {
 "line": "And her story? Nobody",
 "set": "made:639",
 "scene": "made",
 "shot": 639,
-"at": 38.89260869565217,
+"at": 30.638999999999996,
 "pos": 1290,
-"first": 928,
-"frames": 92
+"first": 730,
+"frames": 52
 },
 {
 "line": "until more than four",
 "set": "made:640",
 "scene": "made",
 "shot": 640,
-"at": 42.286086956521736,
+"at": 32.376999999999995,
 "pos": 1290,
-"first": 1010,
-"frames": 102
+"first": 772,
+"frames": 76
 },
 {
 "line": "So historians argue. Does",
 "set": "made:641",
 "scene": "made",
 "shot": 641,
-"at": 46.114347826086956,
+"at": 35.11899999999999,
 "pos": 1290,
-"first": 1102,
-"frames": 154
+"first": 838,
+"frames": 108
 },
 {
 "line": "We cannot prove it.",
 "set": "made:642",
 "scene": "made",
 "shot": 642,
-"at": 52.116521739130434,
+"at": 39.199999999999996,
 "pos": 1290,
-"first": 1246,
-"frames": 68
+"first": 936,
+"frames": 57
 },
 {
 "line": "But here is a",
 "set": "made:643",
 "scene": "made",
 "shot": 643,
-"at": 54.525652173913045,
+"at": 41.151999999999994,
 "pos": 1290,
-"first": 1304,
-"frames": 101
+"first": 983,
+"frames": 62
 },
 {
 "line": "Her great grandfather came",
 "set": "made:644",
 "scene": "made",
 "shot": 644,
-"at": 58.353913043478265,
+"at": 43.333999999999996,
 "pos": 1290,
-"first": 1395,
-"frames": 144
+"first": 1035,
+"frames": 97
 },
 {
 "line": "She was born in",
 "set": "made:645",
 "scene": "made",
 "shot": 645,
-"at": 63.921304347826094,
+"at": 46.977,
 "pos": 1290,
-"first": 1529,
-"frames": 123
+"first": 1122,
+"frames": 76
 },
 {
 "line": "She had never once",
 "set": "made:646",
 "scene": "made",
 "shot": 646,
-"at": 68.61913043478262,
+"at": 49.718999999999994,
 "pos": 1290,
-"first": 1642,
-"frames": 102
+"first": 1188,
+"frames": 76
 },
 {
 "line": "Then, in 2012, they",
 "set": "made:647",
 "scene": "made",
 "shot": 647,
-"at": 72.44739130434783,
+"at": 52.44,
 "pos": 1290,
-"first": 1734,
-"frames": 120
+"first": 1254,
+"frames": 102
 },
 {
 "line": "If a woman builds",
 "set": "made:648",
 "scene": "made",
 "shot": 648,
-"at": 77.0304347826087,
+"at": 56.275,
 "pos": 1290,
-"first": 1844,
-"frames": 91
+"first": 1346,
+"frames": 60
 },
 {
 "line": "write her name down.",
 "set": "made:649",
 "scene": "made",
 "shot": 649,
-"at": 80.42391304347827,
+"at": 58.373999999999995,
 "pos": 1290,
-"first": 1925,
-"frames": 60
+"first": 1396,
+"frames": 29
 },
 {
 "line": "Today, while you still",
 "set": "made:650",
 "scene": "made",
 "shot": 650,
-"at": 82.51304347826087,
+"at": 59.147999999999996,
 "pos": 1290,
-"first": 1975,
-"frames": 129
+"first": 1415,
+"frames": 122
 }
 ],
 "words": [
@@ -221,147 +221,147 @@
 "text": "They say a woman built this.",
 "sub": "يقولون إن امرأة بنت هذا المكان.",
 "at": 0.0,
-"secs": 2.959
+"secs": 1.994
 },
 {
 "kind": "line",
 "text": "In Fez, in Morocco, they have said it for seven hundred years.",
 "sub": "في فاس، بالمغرب، يقولون ذلك منذ سبعمئة عام.",
-"at": 2.959,
-"secs": 5.567
+"at": 1.994,
+"secs": 4.96
 },
 {
 "kind": "line",
 "text": "Her father died, and left her a fortune.",
 "sub": "مات أبوها، وترك لها مالًا كثيرًا.",
-"at": 8.846,
-"secs": 3.828
+"at": 7.274,
+"secs": 2.789
 },
 {
 "kind": "line",
 "text": "She did not keep it. She built a mosque.",
 "sub": "فلم تحتفظ به، بل بنت مسجدًا.",
-"at": 12.674,
-"secs": 4.263
+"at": 10.063,
+"secs": 2.449
 },
 {
 "kind": "line",
 "text": "And she fasted until the day it was finished.",
 "sub": "وصامت حتى اكتمل البناء.",
-"at": 16.937,
-"secs": 4.263
+"at": 12.512,
+"secs": 3.516
 },
 {
 "kind": "line",
 "text": "People came there to pray, and in time, to study.",
 "sub": "جاء الناس ليصلّوا، ثم مع الأيام ليتعلّموا.",
-"at": 21.52,
-"secs": 4.698
+"at": 16.348,
+"secs": 3.752
 },
 {
 "kind": "line",
 "text": "Some call it the oldest university in the world.",
 "sub": "ويرى بعضهم أنه أقدم جامعة في العالم.",
-"at": 26.218,
-"secs": 4.263
+"at": 20.1,
+"secs": 3.118
 },
 {
 "kind": "line",
 "text": "Then workers looked under some old plaster,",
 "sub": "ثم أزال العمّال جصًّا قديمًا،",
-"at": 30.801,
-"secs": 3.393
+"at": 23.538,
+"secs": 2.496
 },
 {
 "kind": "line",
 "text": "and found a carved board with another name. A prince.",
 "sub": "فوجدوا لوحًا منقوشًا عليه اسم آخر: اسم أمير.",
-"at": 34.195,
-"secs": 4.698
+"at": 26.034,
+"secs": 4.605
 },
 {
 "kind": "line",
 "text": "And her story? Nobody wrote it down",
 "sub": "أما قصتها فلم يكتبها أحد",
-"at": 38.893,
-"secs": 3.393
+"at": 30.639,
+"secs": 1.738
 },
 {
 "kind": "line",
 "text": "until more than four hundred years after her.",
 "sub": "إلا بعد أكثر من أربعمئة عام من زمنها.",
-"at": 42.286,
-"secs": 3.828
+"at": 32.377,
+"secs": 2.742
 },
 {
 "kind": "line",
 "text": "So historians argue. Does the board belong here? Did she live at all?",
 "sub": "لذلك يختلف المؤرّخون: أهذا مكان اللوح أصلًا؟ وهل عاشت هي حقًّا؟",
-"at": 46.114,
-"secs": 6.002
+"at": 35.119,
+"secs": 4.081
 },
 {
 "kind": "line",
 "text": "We cannot prove it.",
 "sub": "لا نملك دليلًا قاطعًا.",
-"at": 52.117,
-"secs": 2.089
+"at": 39.2,
+"secs": 1.632
 },
 {
 "kind": "line",
 "text": "But here is a woman we can prove.",
 "sub": "لكن إليك امرأة لا شكّ فيها.",
-"at": 54.526,
-"secs": 3.828
+"at": 41.152,
+"secs": 2.182
 },
 {
 "kind": "line",
 "text": "Her great grandfather came to Fez on a donkey, to study there.",
 "sub": "جاء جدّها الأكبر إلى فاس على حمار، ليدرس هناك.",
-"at": 58.354,
-"secs": 5.567
+"at": 43.334,
+"secs": 3.643
 },
 {
 "kind": "line",
 "text": "She was born in that city, and became an architect.",
 "sub": "ووُلدت هي في المدينة، وصارت مهندسة معمارية.",
-"at": 63.921,
-"secs": 4.698
+"at": 46.977,
+"secs": 2.742
 },
 {
 "kind": "line",
 "text": "She had never once been inside its library.",
 "sub": "ولم تدخل مكتبة الجامع قطّ،",
-"at": 68.619,
-"secs": 3.828
+"at": 49.719,
+"secs": 2.721
 },
 {
 "kind": "line",
 "text": "Then, in 2012, they asked her to save it.",
 "sub": "حتى طُلب منها عام 2012 أن تنقذها.",
-"at": 72.447,
-"secs": 4.263
+"at": 52.44,
+"secs": 3.515
 },
 {
 "kind": "line",
 "text": "If a woman builds something near you,",
 "sub": "إذا بنت امرأة شيئًا بقربك،",
-"at": 77.03,
-"secs": 3.393
+"at": 56.275,
+"secs": 2.099
 },
 {
 "kind": "line",
 "text": "write her name down.",
 "sub": "فاكتب اسمها.",
-"at": 80.424,
-"secs": 2.089
+"at": 58.374,
+"secs": 0.774
 },
 {
 "kind": "line",
 "text": "Today, while you still know it.",
 "sub": "اليوم، وأنت ما زلت تعرفه.",
-"at": 82.513,
-"secs": 2.959
+"at": 59.148,
+"secs": 2.699
 }
 ]
 }

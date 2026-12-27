@@ -105,10 +105,12 @@ def yard(b, K):
     for i in range(640):
         x0, y0, a = r.uniform(-7, 7), r.uniform(-7, 6.2), int(r.integers(4)); y0 = min(y0, 3.1) if a == 0 else y0; K.add('om_fr', fr, loc=(x0, y0, T + .18 + r.uniform(0, .22)), rot=(r.normal(0, .05), r.normal(0, .06), a * math.pi / 2 + r.normal(0, .10)))
     K.area((.1, 5.7, 1.2), (.1, 0, 1.6), 1.5, 90, '#ffd9ae'); K.area((-3, -4.5, 2.9), (0, 3, .8), 3., 34, '#c9b79a')  # what the bright sand and the leaves throw back
-    K.box('om_far', (16, .4, 1.5), ad, .06, loc=(0, 13.5, .7)); lea, soft = K.mat('om_lea', '#5b3520', .6, bump=(60, .5, .002)), K.mat('om_soft', '#9a6a42', .75, bump=(90, .4, .001)); T_ = {'pairs': []}
-    for i, (x0, y0, a) in enumerate(((.98, 3.75, .15), (1.26, 3.62, -.1), (-.80, 3.70, .05), (-1.12, 3.86, .3), (1.02, 3.30, -.2), (-.92, 3.28, -.15), (.10, 3.35, .06))):
-        p = K.empty('om_pair', (x0, y0, .012)); p.rotation_euler = (0, 0, a + math.pi * (i < 6)); T_['pairs'].append(p)
-        for s in (-1, 1): e = K.empty('om_s', (s * .062, r.normal(0, .012), 0), par=p); e.rotation_euler = (0, 0, -s * .07 + r.normal(0, .05)); sandal(K, lea, soft, e, s)
+    K.box('om_far', (16, .4, .9), ad, .06, loc=(0, 13.5, .4)); T_ = {}
+    K.box('om_sky', (60, .1, 30), K.mat('om_skym', '#b9cbd2', 1, emit=.95), 0, loc=(0, 34, 12)).visible_shadow = False; gr = K.mat('om_green', '#5f7040', .85)
+    for i, (x0, y0, h, k) in enumerate(((1.35, 9.6, 1.9, .62), (-.55, 11.4, 2.4, .66), (.55, 16.5, 3.3, .8), (-1.9, 17.5, 3.7, .85), (2.6, 18.5, 3.9, .85))):  # palms outside the door
+        o = K.lathe('om_pp', log, tr, 16, loc=(x0, y0, -.05)); o.scale = (.62, .62, h / 3.43); fg = fronds(K, gr, 10 + i)
+        for a in range(11): q = K.add('om_pf', fg, loc=(x0, y0, h - .08), rot=(.75 - .95 * ((a * .618) % 1), 0, a * 2 * math.pi / 11)); q.scale = (.55 * k, .55 * k, .55 * k)
+    for x0, y0, w0, h0 in ((-3.0, 15.5, 2.6, 2.3), (3.4, 16.5, 2.8, 2.7), (.6, 21., 3.0, 2.9)): K.box('om_h', (w0, 2.4, h0), ad, .06, loc=(x0, y0, h0 / 2))
     m = shaft(K, 'om_shaft1', '#ffd9a0', .055); eye = (0, -5, 1.4)
     for i in range(24): x0, y0 = r.uniform(-3.4, 3.4), r.uniform(.6, 5.6); beam(K, m, (x0, y0, T + .1), sd, 4.7, r.uniform(.07, .30), eye)
     m2 = shaft(K, 'om_shaft2', '#ffe2b4', .10, .7); beam(K, m2, (.1, 6.0, 1.9), sd, 2.8, 1.5, eye); dust(K, '#ffdca8', 420, (-2.6, -1.5, .1), (2.6, 5, 2.9), 5, .0016, 1.2); return T_
@@ -337,8 +339,6 @@ def town(b, K):
 def bed(b, K):
     """The clay room (r_rooms): a bed, moonlight from the door, and a lamp that sinks and goes out."""
     M = load('r_rooms'); S = M.build(b, dict(W=1, H=1)); M.SHOTS.append(M.V('bedgreen lampa!', dict(M.LOW, sky=M.LOW['sky'] * 2.2), ((0, 0, 0), (0, 1, 0)), ((0, 0, 0), (0, 1, 0)), (30, 30))); return dict(S=S, M=M)
-def mv_yard(T, K, k, u):
-    for i, p in enumerate(T['pairs']): K.show(p, i < 6 if k.get('all', 1) and not k.get('one') else i == 6)
 def mv_lock(T, K, k, u):
     a = ease(.22, .60, u) if k.get('turn') else 1; o = ease(.02, .90, u) if k.get('open') else 0; T['turn'].rotation_euler = (0, a * math.pi / 2, 0); T['ring'].rotation_euler = (0, .10 * math.sin(20 * u) * math.exp(-3 * u) + .08 * a, 0); T['hinge'].rotation_euler = (0, 0, 1.25 * o)
 def mv_hours(T, K, k, u):
@@ -374,10 +374,10 @@ def mv_town(T, K, k, u):
     M, S = T['M'], T['S']; M.shot(S, len(M.SHOTS) - 1, u); S['H'].fd.inputs['To Max'].default_value = .09; L = S['G']['lit']; r = np.random.default_rng(5); P = [o.matrix_world.translation for o in L]; seen = T.setdefault('ord', {}); c = np.array(k['keep']); n = min(range(len(L)), key=lambda i: np.linalg.norm(np.array(P[i]) - c)); w = r.random(len(L))
     for i, o in enumerate(L): on = i == n or (u < .06 + .72 * w[i] if k['way'] < 0 else u > .10 + .70 * w[i]); o.hide_render = not on
 def mv_bed(T, K, k, u): T['M'].shot(T['S'], len(T['M'].SHOTS) - 1, u)
-V(0, 'yard', ((-.55, -4.6, 1.25), (.05, 2.6, 1.55)), ((-.20, -3.9, 1.30), (.05, 2.6, 1.55)), (36, 37), 5.6)                       # 0 inside the first mosque: palm trunks, sand, the sun through the roof
-V(1, 'yard', ((.10, -.3, 1.15), (.10, 4.4, .36)), ((.10, .3, 1.05), (.10, 4.4, .28)), (40, 42), 4.)                               # 1 the way in, light on the sand, shoes beside it
-V(2, 'yard', ((.75, 1.0, .95), (1.12, 3.0, .02)), ((.45, 1.1, .90), (1.08, 3.0, .0)), (50, 52), 2.8, focus=(1.1, 3.5, .03))                                 # 2 a row of shoes, everybody listens
-V(3, 'yard', ((.42, 1.2, .95), (.10, 2.88, .0)), ((.28, 1.45, .88), (.10, 2.92, .0)), (50, 53), 2.8, one=1, focus=(.1, 3.35, .03))                          # 3 one pair of shoes, alone in the light
+V(0, 'yard', ((-.55, -4.6, 1.25), (.05, 2.6, 1.55)), ((-.20, -3.9, 1.30), (.05, 2.6, 1.55)), (36, 37), 5.6, ex=.45)        # 0 inside the first mosque: palm trunks, sand, the sun through the roof
+V(1, 'yard', ((-.95, .4, 1.25), (.25, 6., 1.42)), ((-.55, 1.2, 1.22), (.22, 6., 1.40)), (40, 42), 4., ex=.45)        # 1 the way in between the palm trunks: palms and houses outside
+V(2, 'yard', ((-.4, -1.6, 1.3), (.5, 2.6, 2.75)), ((.3, -1.2, 1.3), (.9, 2.6, 2.75)), (38, 40), 4., ex=.45)        # 2 the roof of palm leaves, the sun comes through it
+V(3, 'yard', ((.9, .6, 1.25), (1.9, 2.7, 1.55)), ((.75, .9, 1.35), (1.85, 2.7, 1.75)), (50, 53), 2.8, focus=(1.72, 2.55, 1.6), ex=.45)        # 3 the trunk of a palm that carries the roof, dust in the light
 V(4, 'peg', ((.16, -.92, 1.62), (.0, 0, 1.52)), ((.08, -.80, 1.60), (.0, 0, 1.50)), (52, 54), 4., step=3)                             # 4 a ring of old keys on a nail
 V(5, 'seat', ((1.5, -5.6, 1.5), (0, 1.1, 1.75)), ((1.2, -5.0, 1.5), (0, 1.1, 1.70)), (52, 54), 5.6)                                 # 5 the hall is quiet: a chair in the light of one window
 V(6, 'seat', ((-1.5, -2.5, .42), (0, 1.1, 1.52)), ((-1.2, -2.25, .40), (0, 1.1, 1.50)), (45, 48), 4., sun=(1., .55), focus=(0, .9, .9))                # 6 the chair from below, nobody in it

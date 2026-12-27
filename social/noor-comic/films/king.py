@@ -3,7 +3,7 @@ from inkkit import *
 SPOT = '#D9A02B'; SOURCE = "Qur'an 12:15 to 93"; END = '5.2'
 VERSE = dict(after=4, file='012092', a=.5, b=9.0, ar='قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ', en='He said, "No blame will there be upon you today. Allah will forgive you; and He is the most merciful of the merciful."', ref="Qur'an 12:92")
 @stage
-def well_(b, K): slab(K, .84, 14, 14, bump=(4, .4, .02)); well(K, (0, .55), .62, water=False); rope(K, [(-.30, .30, .30), (-.34, -.02, .60), (-.40, -.16, .52), (-.46, -.36, .06), (-.78, -.50, .016), (-.86, -.80, .016), (-.62, -.92, .016)], .017, .70, loose=(.90, 1.02, 2.2)); tunic(K, (.12, -1.02, 0), .25, 1.15, stain=0); K.lathe('hole', [(0, .004), (.60, .004)], tone(K, 'void', .012), 60, loc=(0, .55, 0)); sunlight(K, 156, 50, fill=.05)
+def well_(b, K): slab(K, .84, 14, 14, bump=(4, .4, .02)); well(K, (0, .55), .62, water=False); rope(K, [(-.30, .30, .30), (-.34, -.02, .60), (-.40, -.16, .52), (-.46, -.36, .06), (-.78, -.50, .016), (-.86, -.80, .016), (-.62, -.92, .016)], .017, .70, loose=(.90, 1.02, 2.2)); K.lathe('hole', [(0, .004), (.60, .004)], tone(K, 'void', .012), 60, loc=(0, .55, 0)); sunlight(K, 156, 50, fill=.05)
 V('well', 'well_', ((.10, -2.35, 2.35), (.03, -.05, .1)), ((.06, -2.05, 2.1), (.03, -.12, .1)), (39, 39), sky='paper')
 @stage
 def shirt(b, K):

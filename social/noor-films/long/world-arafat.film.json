@@ -1,7 +1,7 @@
 {
 "film": "world-arafat",
 "fps": 24,
-"frames": 1547,
+"frames": 1136,
 "fade": 10,
 "shots": [
 {
@@ -12,87 +12,87 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 107
+"frames": 74
 },
 {
 "line": "A week ago,",
 "set": "small:81",
 "scene": "small",
 "shot": 81,
-"at": 4.26304347826087,
+"at": 2.86,
 "pos": 1290,
-"first": 97,
-"frames": 110
+"first": 64,
+"frames": 88
 },
 {
 "line": "Arafat, a plain",
 "set": "small:82",
 "scene": "small",
 "shot": 82,
-"at": 8.411304347826087,
+"at": 6.130000000000001,
 "pos": 1290,
-"first": 197,
-"frames": 194
+"first": 142,
+"frames": 156
 },
 {
 "line": "The men wear",
 "set": "small:83",
 "scene": "small",
 "shot": 83,
-"at": 16.067826086956522,
+"at": 12.190000000000001,
 "pos": 1290,
-"first": 381,
-"frames": 191
+"first": 288,
+"frames": 141
 },
 {
 "line": "There is nothing",
 "set": "small:84",
 "scene": "small",
 "shot": 84,
-"at": 23.609565217391303,
+"at": 17.67,
 "pos": 1290,
-"first": 562,
-"frames": 251
+"first": 419,
+"frames": 190
 },
 {
 "line": "And the Prophet,",
 "set": "small:85",
 "scene": "small",
 "shot": 85,
-"at": 33.67521739130434,
+"at": 25.16,
 "pos": 1290,
-"first": 803,
-"frames": 246
+"first": 599,
+"frames": 169
 },
 {
 "line": "He draws near,",
 "set": "small:86",
 "scene": "small",
 "shot": 86,
-"at": 43.50565217391304,
+"at": 31.8,
 "pos": 1290,
-"first": 1039,
-"frames": 233
+"first": 758,
+"frames": 168
 },
 {
 "line": "Then the sun",
 "set": "small:87",
 "scene": "small",
 "shot": 87,
-"at": 52.786521739130436,
+"at": 38.37,
 "pos": 1290,
-"first": 1262,
-"frames": 112
+"first": 916,
+"frames": 74
 },
 {
 "line": "By morning, the",
 "set": "small:88",
 "scene": "small",
 "shot": 88,
-"at": 57.049565217391304,
+"at": 41.03,
 "pos": 1290,
-"first": 1364,
-"frames": 183
+"first": 980,
+"frames": 156
 }
 ],
 "words": [
@@ -101,112 +101,112 @@
 "text": "This city is alive for one day a year.",
 "sub": "هذه مدينة تعيش يومًا واحدًا في السنة.",
 "at": 0.0,
-"secs": 4.263
+"secs": 2.86
 },
 {
 "kind": "line",
 "text": "A week ago, there was almost nobody here.",
 "sub": "قبل أسبوع، لم يكن هنا أحد تقريبًا.",
-"at": 4.263,
-"secs": 3.828
+"at": 2.86,
+"secs": 2.95
 },
 {
 "kind": "line",
 "text": "Arafat, a plain outside Makkah.",
 "sub": "عرفات، سهل خارج مكة.",
-"at": 8.411,
-"secs": 2.524
+"at": 6.13,
+"secs": 2.52
 },
 {
 "kind": "line",
 "text": "This afternoon, more than a million people are standing on it.",
 "sub": "وبعد ظهر هذا اليوم، يقف عليه أكثر من مليون إنسان.",
-"at": 10.935,
-"secs": 5.133
+"at": 8.65,
+"secs": 3.54
 },
 {
 "kind": "line",
 "text": "The men wear two plain white sheets.",
 "sub": "يلبس الرجال قطعتين من قماش أبيض.",
-"at": 16.068,
-"secs": 3.393
+"at": 12.19,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "You cannot tell the king from the driver.",
 "sub": "فلا تعرف الملك من السائق.",
-"at": 19.461,
-"secs": 3.828
+"at": 14.59,
+"secs": 2.76
 },
 {
 "kind": "line",
 "text": "There is nothing here to see.",
 "sub": "ليس هنا ما يُشاهَد.",
-"at": 23.61,
-"secs": 2.959
+"at": 17.67,
+"secs": 1.8
 },
 {
 "kind": "line",
 "text": "They stand, and they ask God.",
 "sub": "يقفون ويسألون الله.",
-"at": 26.568,
-"secs": 2.959
+"at": 19.47,
+"secs": 2.24
 },
 {
 "kind": "line",
 "text": "That is the heart of the whole pilgrimage.",
 "sub": "وهذا هو قلب الحجّ كله.",
-"at": 29.527,
-"secs": 3.828
+"at": 21.71,
+"secs": 3.13
 },
 {
 "kind": "line",
 "text": "And the Prophet, peace be upon him, said:",
 "sub": "وقال النبي ﷺ:",
-"at": 33.675,
-"secs": 3.828
+"at": 25.16,
+"secs": 2.52
 },
 {
 "kind": "line",
 "text": "on no other day does God free so many people from the Fire.",
 "sub": "ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة.",
-"at": 37.503,
-"secs": 6.002
+"at": 27.68,
+"secs": 4.12
 },
 {
 "kind": "line",
 "text": "He draws near, and is proud of them before the angels.",
 "sub": "وإنه ليدنو ثم يباهي بهم الملائكة،",
-"at": 43.506,
-"secs": 5.133
+"at": 31.8,
+"secs": 3.14
 },
 {
 "kind": "line",
 "text": "And He asks: what do these people want?",
 "sub": "فيقول: ما أراد هؤلاء؟",
-"at": 48.638,
-"secs": 3.828
+"at": 34.94,
+"secs": 3.11
 },
 {
 "kind": "line",
 "text": "Then the sun goes down, and they all leave.",
 "sub": "ثم تغرب الشمس، فيرحلون جميعًا.",
-"at": 52.787,
-"secs": 4.263
+"at": 38.37,
+"secs": 2.66
 },
 {
 "kind": "line",
 "text": "By morning, the city is gone.",
 "sub": "وفي الصباح، تكون المدينة قد اختفت.",
-"at": 57.05,
-"secs": 2.959
+"at": 41.03,
+"secs": 2.46
 },
 {
 "kind": "line",
 "text": "And you? What do you want?",
 "sub": "وأنت، ماذا تريد؟",
-"at": 60.008,
-"secs": 2.959
+"at": 43.49,
+"secs": 2.34
 }
 ]
 }

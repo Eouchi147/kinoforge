@@ -1,7 +1,7 @@
 {
 "film": "world-sarajevo",
 "fps": 24,
-"frames": 1288,
+"frames": 991,
 "fade": 10,
 "shots": [
 {
@@ -12,87 +12,87 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 76
+"frames": 72
 },
 {
 "line": "Every evening, when",
 "set": "small:301",
 "scene": "small",
 "shot": 301,
-"at": 2.958695652173913,
+"at": 2.78,
 "pos": 1290,
-"first": 66,
-"frames": 130
+"first": 62,
+"frames": 111
 },
 {
 "line": "Sarajevo, in Bosnia.",
 "set": "small:302",
 "scene": "small",
 "shot": 302,
-"at": 7.976521739130435,
+"at": 7.02,
 "pos": 1290,
-"first": 186,
-"frames": 50
+"first": 163,
+"frames": 58
 },
 {
 "line": "The tower stands",
 "set": "small:303",
 "scene": "small",
 "shot": 303,
-"at": 9.630869565217392,
+"at": 9.0,
 "pos": 1290,
-"first": 226,
-"frames": 191
+"first": 211,
+"frames": 143
 },
 {
 "line": "But the sunset",
 "set": "small:304",
 "scene": "small",
 "shot": 304,
-"at": 17.172608695652176,
+"at": 14.559999999999999,
 "pos": 1290,
-"first": 407,
-"frames": 202
+"first": 344,
+"frames": 137
 },
 {
 "line": "For fifty years,",
 "set": "small:305",
 "scene": "small",
 "shot": 305,
-"at": 25.14913043478261,
+"at": 19.849999999999998,
 "pos": 1290,
-"first": 599,
-"frames": 214
+"first": 471,
+"frames": 159
 },
 {
 "line": "His grandfather had",
 "set": "small:306",
 "scene": "small",
 "shot": 306,
-"at": 33.67521739130435,
+"at": 26.029999999999998,
 "pos": 1290,
-"first": 803,
-"frames": 99
+"first": 620,
+"frames": 78
 },
 {
 "line": "Why twelve at",
 "set": "small:307",
 "scene": "small",
 "shot": 307,
-"at": 37.388695652173915,
+"at": 28.88,
 "pos": 1290,
-"first": 892,
-"frames": 181
+"first": 688,
+"frames": 140
 },
 {
 "line": "We say the",
 "set": "small:308",
 "scene": "small",
 "shot": 308,
-"at": 44.49565217391305,
+"at": 34.28,
 "pos": 1290,
-"first": 1063,
-"frames": 225
+"first": 818,
+"frames": 173
 }
 ],
 "words": [
@@ -101,98 +101,98 @@
 "text": "This clock is wrong. On purpose.",
 "sub": "هذه الساعة مخطئة، عن قصد.",
 "at": 0.0,
-"secs": 2.959
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "Every evening, when the sun goes down, it says twelve.",
 "sub": "كل مساء، حين تغرب الشمس، تشير إلى الثانية عشرة.",
-"at": 2.959,
-"secs": 4.698
+"at": 2.78,
+"secs": 3.92
 },
 {
 "kind": "line",
 "text": "Sarajevo, in Bosnia.",
 "sub": "سراييفو، في البوسنة.",
-"at": 7.977,
-"secs": 1.654
+"at": 7.02,
+"secs": 1.98
 },
 {
 "kind": "line",
 "text": "The tower stands beside the old mosque.",
 "sub": "يقف البرج بجانب المسجد القديم.",
-"at": 9.631,
-"secs": 3.393
+"at": 9.0,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "It told the whole market when to pray.",
 "sub": "وكان يخبر السوق كلها بمواقيت الصلاة.",
-"at": 13.024,
-"secs": 3.828
+"at": 11.44,
+"secs": 2.8
 },
 {
 "kind": "line",
 "text": "But the sunset moves a little every day.",
 "sub": "لكن الغروب يتحرّك قليلًا كل يوم.",
-"at": 17.173,
-"secs": 3.828
+"at": 14.56,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "So the clock has to be moved too.",
 "sub": "فلا بدّ أن تُحرَّك الساعة أيضًا.",
-"at": 21.001,
-"secs": 3.828
+"at": 16.96,
+"secs": 2.57
 },
 {
 "kind": "line",
 "text": "For fifty years, one man climbed its seventy six steps,",
 "sub": "على مدى خمسين عامًا، صعد رجل واحد درجاته الستّ والسبعين،",
-"at": 25.149,
-"secs": 4.698
+"at": 19.85,
+"secs": 3.52
 },
 {
 "kind": "line",
 "text": "twice a week, to set it by hand.",
 "sub": "مرّتين في الأسبوع، ليضبطها بيده.",
-"at": 29.847,
-"secs": 3.828
+"at": 23.37,
+"secs": 2.66
 },
 {
 "kind": "line",
 "text": "His grandfather had done it before him.",
 "sub": "وكان جدّه يفعل ذلك من قبله.",
-"at": 33.675,
-"secs": 3.393
+"at": 26.03,
+"secs": 2.53
 },
 {
 "kind": "line",
 "text": "Why twelve at sunset?",
 "sub": "ولماذا الثانية عشرة عند الغروب؟",
-"at": 37.389,
-"secs": 2.089
+"at": 28.88,
+"secs": 1.54
 },
 {
 "kind": "line",
 "text": "Because in the old count, a new day starts then.",
 "sub": "لأن اليوم الجديد، في الحساب القديم، يبدأ عندها.",
-"at": 39.478,
-"secs": 4.698
+"at": 30.42,
+"secs": 3.54
 },
 {
 "kind": "line",
 "text": "We say the day is over when it gets dark.",
 "sub": "نحن نقول: انتهى اليوم حين يحلّ الظلام.",
-"at": 44.496,
-"secs": 4.698
+"at": 34.28,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "This clock says: now it begins.",
 "sub": "وهذه الساعة تقول: الآن بدأ.",
-"at": 49.193,
-"secs": 2.959
+"at": 36.72,
+"secs": 3.06
 }
 ]
 }

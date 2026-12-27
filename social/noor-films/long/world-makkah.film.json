@@ -1,7 +1,7 @@
 {
 "film": "world-makkah",
 "fps": 24,
-"frames": 1317,
+"frames": 1029,
 "fade": 10,
 "shots": [
 {
@@ -12,77 +12,77 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 105
+"frames": 89
 },
 {
 "line": "Travellers stop, and",
 "set": "small:21",
 "scene": "small",
 "shot": 21,
-"at": 4.148260869565218,
+"at": 3.4899999999999998,
 "pos": 1290,
-"first": 95,
-"frames": 272
+"first": 79,
+"frames": 215
 },
 {
 "line": "They send someone",
 "set": "small:22",
 "scene": "small",
 "shot": 22,
-"at": 15.083478260869565,
+"at": 12.049999999999999,
 "pos": 1290,
-"first": 357,
-"frames": 201
+"first": 284,
+"frames": 139
 },
 {
 "line": "Abraham had left",
 "set": "small:23",
 "scene": "small",
 "shot": 23,
-"at": 23.06,
+"at": 17.4,
 "pos": 1290,
-"first": 548,
-"frames": 252
+"first": 413,
+"frames": 192
 },
 {
 "line": "The travellers ask:",
 "set": "small:24",
 "scene": "small",
 "shot": 24,
-"at": 33.12565217391304,
+"at": 24.99,
 "pos": 1290,
-"first": 790,
-"frames": 215
+"first": 595,
+"frames": 165
 },
 {
 "line": "And Makkah began.",
 "set": "small:25",
 "scene": "small",
 "shot": 25,
-"at": 41.65173913043478,
+"at": 31.45,
 "pos": 1290,
-"first": 995,
-"frames": 57
+"first": 750,
+"frames": 63
 },
 {
 "line": "Today, all over",
 "set": "small:26",
 "scene": "small",
 "shot": 26,
-"at": 43.62608695652173,
+"at": 33.68,
 "pos": 1290,
-"first": 1042,
-"frames": 194
+"first": 803,
+"frames": 138
 },
 {
 "line": "Hearts are still",
 "set": "small:27",
 "scene": "small",
 "shot": 27,
-"at": 51.282608695652165,
+"at": 38.980000000000004,
 "pos": 1290,
-"first": 1226,
-"frames": 91
+"first": 931,
+"frames": 98
 }
 ],
 "words": [
@@ -91,105 +91,105 @@
 "text": "A bird is circling over an empty valley.",
 "sub": "طائر يحوم فوق وادٍ خالٍ.",
 "at": 0.0,
-"secs": 3.828
+"secs": 3.17
 },
 {
 "kind": "line",
 "text": "Travellers stop, and look up.",
 "sub": "توقّف مسافرون ونظروا إليه.",
-"at": 4.148,
-"secs": 2.524
+"at": 3.49,
+"secs": 2.18
 },
 {
 "kind": "line",
 "text": "That bird has found water, they say.",
 "sub": "قالوا: إن هذا الطائر ليدور على ماء.",
-"at": 6.672,
-"secs": 3.393
+"at": 5.67,
+"secs": 2.46
 },
 {
 "kind": "line",
 "text": "But we know this valley. There is no water here.",
 "sub": "لكننا نعرف هذا الوادي، وما فيه ماء.",
-"at": 10.066,
-"secs": 4.698
+"at": 8.13,
+"secs": 3.6
 },
 {
 "kind": "line",
 "text": "They send someone to look.",
 "sub": "فأرسلوا من ينظر.",
-"at": 15.083,
-"secs": 2.524
+"at": 12.05,
+"secs": 1.4
 },
 {
 "kind": "line",
 "text": "Beside a new spring there is a woman with her baby.",
 "sub": "وعند الماء امرأة معها طفلها.",
-"at": 17.607,
-"secs": 5.133
+"at": 13.45,
+"secs": 3.63
 },
 {
 "kind": "line",
 "text": "Abraham had left them there, because God told him to.",
 "sub": "تركهما إبراهيم عليه السلام هناك بأمر الله.",
-"at": 23.06,
-"secs": 4.698
+"at": 17.4,
+"secs": 3.18
 },
 {
 "kind": "line",
 "text": "And he had prayed:",
 "sub": "ودعا ربّه:",
-"at": 27.758,
-"secs": 2.089
+"at": 20.58,
+"secs": 1.14
 },
 {
 "kind": "line",
 "text": "let people's hearts lean towards them.",
 "sub": "فاجعل أفئدة من الناس تهوي إليهم.",
-"at": 29.847,
-"secs": 2.959
+"at": 21.72,
+"secs": 2.95
 },
 {
 "kind": "line",
 "text": "The travellers ask: may we stay here with you?",
 "sub": "قالوا: أتأذنين لنا أن ننزل عندك؟",
-"at": 33.126,
-"secs": 4.263
+"at": 24.99,
+"secs": 2.94
 },
 {
 "kind": "line",
 "text": "Yes, she says. But the water is not yours.",
 "sub": "قالت: نعم، ولكن لا حقّ لكم في الماء.",
-"at": 37.389,
-"secs": 4.263
+"at": 27.93,
+"secs": 3.52
 },
 {
 "kind": "line",
 "text": "And Makkah began.",
 "sub": "وهكذا بدأت مكة.",
-"at": 41.652,
-"secs": 1.654
+"at": 31.45,
+"secs": 1.91
 },
 {
 "kind": "line",
 "text": "Today, all over the earth,",
 "sub": "واليوم، في كل مكان من الأرض،",
-"at": 43.626,
-"secs": 2.524
+"at": 33.68,
+"secs": 1.7
 },
 {
 "kind": "line",
 "text": "people turn their faces to that valley, five times a day.",
 "sub": "يتّجه الناس بوجوههم إلى ذلك الوادي خمس مرات في اليوم.",
-"at": 46.15,
-"secs": 5.133
+"at": 35.38,
+"secs": 3.6
 },
 {
 "kind": "line",
 "text": "Hearts are still leaning.",
 "sub": "وما زالت الأفئدة تهوي إليه.",
-"at": 51.283,
-"secs": 2.089
+"at": 38.98,
+"secs": 2.39
 }
 ]
 }

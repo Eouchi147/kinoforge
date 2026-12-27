@@ -1,7 +1,7 @@
 {
 "film": "world-java",
 "fps": 24,
-"frames": 1272,
+"frames": 962,
 "fade": 10,
 "shots": [
 {
@@ -12,87 +12,87 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 86
+"frames": 64
 },
 {
 "line": "The fourth is",
 "set": "small:221",
 "scene": "small",
 "shot": 221,
-"at": 3.3934782608695655,
+"at": 2.44,
 "pos": 1290,
-"first": 76,
-"frames": 89
+"first": 54,
+"frames": 79
 },
 {
 "line": "This is the",
 "set": "small:222",
 "scene": "small",
 "shot": 222,
-"at": 6.672173913043479,
+"at": 5.35,
 "pos": 1290,
-"first": 155,
-"frames": 133
+"first": 123,
+"frames": 91
 },
 {
 "line": "It is more",
 "set": "small:223",
 "scene": "small",
 "shot": 223,
-"at": 11.804782608695653,
+"at": 8.709999999999999,
 "pos": 1290,
-"first": 278,
-"frames": 223
+"first": 204,
+"frames": 162
 },
 {
 "line": "People say nine",
 "set": "small:224",
 "scene": "small",
 "shot": 224,
-"at": 20.65086956521739,
+"at": 15.059999999999999,
 "pos": 1290,
-"first": 491,
-"frames": 81
+"first": 356,
+"frames": 65
 },
 {
 "line": "One of them,",
 "set": "small:225",
 "scene": "small",
 "shot": 225,
-"at": 23.609565217391303,
+"at": 17.34,
 "pos": 1290,
-"first": 562,
-"frames": 232
+"first": 411,
+"frames": 161
 },
 {
 "line": "Islam came to",
 "set": "small:226",
 "scene": "small",
 "shot": 226,
-"at": 32.89043478260869,
+"at": 23.62,
 "pos": 1290,
-"first": 784,
-"frames": 92
+"first": 562,
+"frames": 61
 },
 {
 "line": "with traders and",
 "set": "small:227",
 "scene": "small",
 "shot": 227,
-"at": 36.28391304347826,
+"at": 25.740000000000002,
 "pos": 1290,
-"first": 866,
-"frames": 201
+"first": 613,
+"frames": 174
 },
 {
 "line": "Three perfect trees,",
 "set": "small:228",
 "scene": "small",
 "shot": 228,
-"at": 44.26043478260869,
+"at": 32.6,
 "pos": 1290,
-"first": 1057,
-"frames": 215
+"first": 777,
+"frames": 185
 }
 ],
 "words": [
@@ -101,91 +101,91 @@
 "text": "Three of these pillars are giant trees.",
 "sub": "ثلاثة من هذه الأعمدة جذوع أشجار ضخمة.",
 "at": 0.0,
-"secs": 3.393
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "The fourth is made of leftovers.",
 "sub": "أما الرابع، فمن بقايا الخشب.",
-"at": 3.393,
-"secs": 2.959
+"at": 2.44,
+"secs": 2.59
 },
 {
 "kind": "line",
 "text": "This is the mosque of Demak, on the island of Java.",
 "sub": "هذا مسجد دِماك، في جزيرة جاوة،",
-"at": 6.672,
-"secs": 5.133
+"at": 5.35,
+"secs": 3.36
 },
 {
 "kind": "line",
 "text": "It is more than five hundred years old.",
 "sub": "وعمره أكثر من خمسة قرون.",
-"at": 11.805,
-"secs": 3.828
+"at": 8.71,
+"secs": 2.52
 },
 {
 "kind": "line",
 "text": "It wears three roofs, one on top of the other.",
 "sub": "وله ثلاثة سقوف، بعضها فوق بعض.",
-"at": 15.633,
-"secs": 4.698
+"at": 11.23,
+"secs": 3.51
 },
 {
 "kind": "line",
 "text": "People say nine teachers built it.",
 "sub": "يقول الناس إن تسعة معلّمين بنوه.",
-"at": 20.651,
-"secs": 2.959
+"at": 15.06,
+"secs": 2.28
 },
 {
 "kind": "line",
 "text": "One of them, they say, took the scraps of wood,",
 "sub": "وإن واحدًا منهم أخذ بقايا الخشب،",
-"at": 23.61,
-"secs": 4.698
+"at": 17.34,
+"secs": 2.76
 },
 {
 "kind": "line",
 "text": "pressed them together, and tied them into a pillar.",
 "sub": "وضمّها، وشدّها حتى صارت عمودًا.",
-"at": 28.307,
-"secs": 4.263
+"at": 20.1,
+"secs": 3.2
 },
 {
 "kind": "line",
 "text": "Islam came to these islands by boat,",
 "sub": "جاء الإسلام إلى هذه الجزر على متن القوارب،",
-"at": 32.89,
-"secs": 3.393
+"at": 23.62,
+"secs": 2.12
 },
 {
 "kind": "line",
 "text": "with traders and teachers.",
 "sub": "مع التجّار والمعلّمين.",
-"at": 36.284,
-"secs": 2.089
+"at": 25.74,
+"secs": 2.06
 },
 {
 "kind": "line",
 "text": "Today, almost a quarter of a billion Muslims live in this country.",
 "sub": "واليوم، يعيش في هذا البلد قرابة ربع مليار مسلم.",
-"at": 38.373,
-"secs": 5.567
+"at": 27.8,
+"secs": 4.48
 },
 {
 "kind": "line",
 "text": "Three perfect trees, and one bundle of scraps.",
 "sub": "ثلاث أشجار كاملة، وحزمة من البقايا.",
-"at": 44.26,
-"secs": 3.828
+"at": 32.6,
+"secs": 3.3
 },
 {
 "kind": "line",
 "text": "The roof has never noticed the difference.",
 "sub": "والسقف لم يشعر بالفرق قطّ.",
-"at": 48.089,
-"secs": 3.393
+"at": 35.9,
+"secs": 2.67
 }
 ]
 }

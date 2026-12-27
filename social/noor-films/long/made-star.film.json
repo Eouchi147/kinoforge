@@ -1,7 +1,7 @@
 {
 "film": "made-star",
 "fps": 24,
-"frames": 1971,
+"frames": 1478,
 "fade": 10,
 "shots": [
 {
@@ -12,197 +12,197 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 94
+"frames": 85
 },
 {
 "line": "Look up in",
 "set": "made:301",
 "scene": "made",
 "shot": 301,
-"at": 3.7134782608695653,
+"at": 3.3489999999999998,
 "pos": 1290,
-"first": 84,
-"frames": 112
+"first": 75,
+"frames": 65
 },
 {
 "line": "on the shoulder",
 "set": "made:302",
 "scene": "made",
 "shot": 302,
-"at": 7.976521739130435,
+"at": 5.615,
 "pos": 1290,
-"first": 186,
-"frames": 81
+"first": 130,
+"frames": 55
 },
 {
 "line": "In Arabic it was",
 "set": "made:303",
 "scene": "made",
 "shot": 303,
-"at": 10.935217391304349,
+"at": 7.4990000000000006,
 "pos": 1290,
-"first": 257,
-"frames": 129
+"first": 175,
+"frames": 116
 },
 {
 "line": "In Arabic, two",
 "set": "made:304",
 "scene": "made",
 "shot": 304,
-"at": 15.86826086956522,
+"at": 11.923,
 "pos": 1290,
-"first": 376,
-"frames": 112
+"first": 281,
+"frames": 90
 },
 {
 "line": "One dot says",
 "set": "made:305",
 "scene": "made",
 "shot": 305,
-"at": 20.131304347826088,
+"at": 15.257,
 "pos": 1290,
-"first": 478,
-"frames": 60
+"first": 361,
+"frames": 50
 },
 {
 "line": "About eight hundred",
 "set": "made:306",
 "scene": "made",
 "shot": 306,
-"at": 22.220434782608695,
+"at": 16.931,
 "pos": 1290,
-"first": 528,
-"frames": 92
+"first": 401,
+"frames": 65
 },
 {
 "line": "somebody read",
 "set": "made:307",
 "scene": "made",
 "shot": 307,
-"at": 25.61391304347826,
+"at": 19.192,
 "pos": 1290,
-"first": 610,
-"frames": 81
+"first": 456,
+"frames": 73
 },
 {
 "line": "The hand turned",
 "set": "made:308",
 "scene": "made",
 "shot": 308,
-"at": 28.57260869565217,
+"at": 21.829,
 "pos": 1290,
-"first": 681,
-"frames": 112
+"first": 519,
+"frames": 106
 },
 {
 "line": "Betelgeuse.",
 "set": "made:309",
 "scene": "made",
 "shot": 309,
-"at": 32.83565217391304,
+"at": 25.848,
 "pos": 1290,
-"first": 783,
-"frames": 29
+"first": 615,
+"frames": 25
 },
 {
 "line": "Later, experts",
 "set": "made:310",
 "scene": "made",
 "shot": 310,
-"at": 33.62043478260869,
+"at": 26.459,
 "pos": 1290,
-"first": 802,
-"frames": 120
+"first": 630,
+"frames": 102
 },
 {
 "line": "But why was",
 "set": "made:311",
 "scene": "made",
 "shot": 311,
-"at": 38.20347826086956,
+"at": 30.301,
 "pos": 1290,
-"first": 912,
-"frames": 112
+"first": 722,
+"frames": 71
 },
 {
 "line": "A Greek scholar",
 "set": "made:312",
 "scene": "made",
 "shot": 312,
-"at": 42.46652173913043,
+"at": 32.818,
 "pos": 1290,
-"first": 1014,
-"frames": 133
+"first": 783,
+"frames": 82
 },
 {
 "line": "In Baghdad it",
 "set": "made:313",
 "scene": "made",
 "shot": 313,
-"at": 47.5991304347826,
+"at": 35.832,
 "pos": 1290,
-"first": 1137,
-"frames": 144
+"first": 855,
+"frames": 93
 },
 {
 "line": "by a man who",
 "set": "made:314",
 "scene": "made",
 "shot": 314,
-"at": 53.16652173913043,
+"at": 39.307,
 "pos": 1290,
-"first": 1271,
-"frames": 123
+"first": 938,
+"frames": 88
 },
 {
 "line": "as you see it",
 "set": "made:315",
 "scene": "made",
 "shot": 315,
-"at": 57.864347826086956,
+"at": 42.551,
 "pos": 1290,
-"first": 1384,
-"frames": 164
+"first": 1016,
+"frames": 91
 },
 {
 "line": "Then Europe",
 "set": "made:316",
 "scene": "made",
 "shot": 316,
-"at": 64.30130434782609,
+"at": 45.901,
 "pos": 1290,
-"first": 1538,
-"frames": 131
+"first": 1097,
+"frames": 102
 },
 {
 "line": "About two hundred",
 "set": "made:317",
 "scene": "made",
 "shot": 317,
-"at": 69.31913043478261,
+"at": 49.736000000000004,
 "pos": 1290,
-"first": 1659,
-"frames": 102
+"first": 1189,
+"frames": 78
 },
 {
 "line": "The follower.",
 "set": "made:318",
 "scene": "made",
 "shot": 318,
-"at": 73.14739130434782,
+"at": 52.56700000000001,
 "pos": 1290,
-"first": 1751,
-"frames": 81
+"first": 1257,
+"frames": 91
 },
 {
 "line": "And one hand,",
 "set": "made:319",
 "scene": "made",
 "shot": 319,
-"at": 76.10608695652174,
+"at": 55.979000000000006,
 "pos": 1290,
-"first": 1822,
-"frames": 149
+"first": 1338,
+"frames": 140
 }
 ],
 "words": [
@@ -211,148 +211,148 @@
 "text": "This bright star has a spelling mistake.",
 "sub": "في اسم هذا النجم الساطع خطأ إملائي.",
 "at": 0.0,
-"secs": 3.393
+"secs": 3.029
 },
 {
 "kind": "line",
 "text": "Look up in winter. It is the red one,",
 "sub": "انظر في الشتاء إلى النجم الأحمر،",
-"at": 3.713,
-"secs": 4.263
+"at": 3.349,
+"secs": 2.266
 },
 {
 "kind": "line",
 "text": "on the shoulder of the giant.",
 "sub": "على كتف الجبّار.",
-"at": 7.977,
-"secs": 2.959
+"at": 5.615,
+"secs": 1.884
 },
 {
 "kind": "line",
 "text": "In Arabic it was called the hand.",
 "sub": "كان اسمه بالعربية: يد الجوزاء.",
-"at": 10.935,
-"secs": 3.393
+"at": 7.499,
+"secs": 2.584
 },
 {
 "kind": "line",
 "text": "The hand.",
 "sub": "يَد",
-"at": 14.329,
-"secs": 1.22,
+"at": 10.083,
+"secs": 1.52,
 "say": 1
 },
 {
 "kind": "line",
 "text": "In Arabic, two dots under a letter say Y.",
 "sub": "نقطتان تحت الحرف: ياء.",
-"at": 15.868,
-"secs": 4.263
+"at": 11.923,
+"secs": 3.334
 },
 {
 "kind": "line",
 "text": "One dot says B.",
 "sub": "ونقطة واحدة: باء.",
-"at": 20.131,
-"secs": 2.089
+"at": 15.257,
+"secs": 1.674
 },
 {
 "kind": "line",
 "text": "About eight hundred years ago, in Europe,",
 "sub": "وقبل نحو ثمانمئة عام، في أوروبا،",
-"at": 22.22,
-"secs": 3.393
+"at": 16.931,
+"secs": 2.261
 },
 {
 "kind": "line",
 "text": "somebody read one dot too few.",
 "sub": "قرأ أحدهم الكلمة وأسقط نقطة.",
-"at": 25.614,
-"secs": 2.959
+"at": 19.192,
+"secs": 2.637
 },
 {
 "kind": "line",
 "text": "The hand turned into a word that means nothing.",
 "sub": "فصارت اليد كلمة لا معنى لها.",
-"at": 28.573,
-"secs": 4.263
+"at": 21.829,
+"secs": 4.019
 },
 {
 "kind": "line",
 "text": "Betelgeuse.",
 "sub": "بيتلجيوز.",
-"at": 32.836,
-"secs": 0.785
+"at": 25.848,
+"secs": 0.611
 },
 {
 "kind": "line",
 "text": "Later, experts explained it. They said it means armpit.",
 "sub": "ثم شرحها العارفون لاحقًا، فقالوا: معناها الإبط!",
-"at": 33.62,
-"secs": 4.263
+"at": 26.459,
+"secs": 3.522
 },
 {
 "kind": "line",
 "text": "But why was the sky in Arabic at all?",
 "sub": "ولكن لماذا كانت السماء بالعربية أصلًا؟",
-"at": 38.203,
-"secs": 4.263
+"at": 30.301,
+"secs": 2.517
 },
 {
 "kind": "line",
 "text": "A Greek scholar had made a list of a thousand stars.",
 "sub": "كان عالم يوناني قد وضع قائمة بألف نجم.",
-"at": 42.467,
-"secs": 5.133
+"at": 32.818,
+"secs": 3.014
 },
 {
 "kind": "line",
 "text": "In Baghdad it was put into Arabic. In Persia it was checked,",
 "sub": "تُرجمت في بغداد إلى العربية، وراجعها في بلاد فارس",
-"at": 47.599,
-"secs": 5.567
+"at": 35.832,
+"secs": 3.475
 },
 {
 "kind": "line",
 "text": "by a man who drew every group of stars twice:",
 "sub": "رجل رسم كل كوكبة مرّتين:",
-"at": 53.167,
-"secs": 4.698
+"at": 39.307,
+"secs": 3.244
 },
 {
 "kind": "line",
 "text": "as you see it from the ground, and as it looks on a globe.",
 "sub": "كما تراها من الأرض، وكما تبدو على الكرة.",
-"at": 57.864,
-"secs": 6.437
+"at": 42.551,
+"secs": 3.35
 },
 {
 "kind": "line",
 "text": "Then Europe read the Arabic books, and kept the names.",
 "sub": "ثم قرأت أوروبا الكتب العربية، وأبقت الأسماء.",
-"at": 64.301,
-"secs": 4.698
+"at": 45.901,
+"secs": 3.515
 },
 {
 "kind": "line",
 "text": "About two hundred stars still have Arabic names.",
 "sub": "وما زال لنحو مئتي نجم أسماء عربية.",
-"at": 69.319,
-"secs": 3.828
+"at": 49.736,
+"secs": 2.831
 },
 {
 "kind": "line",
 "text": "The follower. The tail. The flier.",
 "sub": "الدبران، والذنب، والطائر.",
-"at": 73.147,
-"secs": 2.959
+"at": 52.567,
+"secs": 3.412
 },
 {
 "kind": "line",
 "text": "And one hand, still waiting for its dot.",
 "sub": "ويدٌ ما زالت تنتظر نقطتها.",
-"at": 76.106,
-"secs": 3.828
+"at": 55.979,
+"secs": 3.421
 }
 ]
 }

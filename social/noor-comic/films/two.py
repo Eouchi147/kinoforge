@@ -39,10 +39,10 @@ V('wood', 'wood', ((.05, -3.7, 2.3), (.0, .5, .80)), ((.04, -3.2, 2.1), (.0, .5,
 def claim(b, K): room(K); cradle(K, (0, 0, 0), 0, 1.35); shoes(K, (-.12, -.95, 0), .02, 1.3, light=.26, seed=5); shoes(K, (.10, 1.22, 0), math.pi + .05, 1.3, light=.62, seed=8); sunlight(K, 146, 48, fill=.10)
 V('claim', 'claim', ((.0, -1.9, 3.2), (.0, .16, .1)), ((.0, -1.7, 2.95), (.0, .14, .1)), (44, 44), spot='!blanket', sky='paper')
 @stage
-def judged(b, K): room(K); h = table(K); swaddle(K, (0, .50, h), 0, 1.45); you(K); her(K); sunlight(K, 146, 46, fill=.10)
+def judged(b, K): room(K); h = table(K); swaddle(K, (0, .50, h), 0, 1.45); sunlight(K, 146, 46, fill=.10)
 V('judged', 'judged', ((.0, -2.75, 4.0), (.0, .22, .30)), ((.0, -2.5, 3.7), (.0, .22, .30)), (40, 40), spot='!blanket', sky='paper')
 @stage
-def cut(b, K): room(K); h = table(K); knife(K, (.02, -.50, h + .006), .0, 1.5); swaddle(K, (0, .42, h), .0, 1.45); you(K); her(K); sunlight(K, 146, 34, fill=.06)
+def cut(b, K): room(K); h = table(K); knife(K, (.02, -.50, h + .006), .0, 1.5); swaddle(K, (0, .42, h), .0, 1.45); sunlight(K, 146, 34, fill=.06)
 V('cut', 'cut', ((.0, -2.0, 2.45), (.0, .16, .62)), ((.0, -1.75, 2.2), (.0, .16, .62)), (38, 38), spot='!blanket', sky='paper')
 @stage
 def hold(b, K): room(K); h = table(K); swaddle(K, (0, -.50, h), -math.pi / 2, 1.4); you(K, -1.30); her(K, 1.40); sunlight(K, 146, 46, fill=.10)
@@ -51,15 +51,15 @@ V('hold', 'hold', ((3.0, -.35, 2.2), (.0, .02, .30)), ((2.8, -.3, 2.1), (.0, .02
 def let(b, K): room(K); h = table(K); swaddle(K, (0, .50, h), -math.pi / 2, 1.4); you(K, -1.30); her(K, 1.40); sunlight(K, 146, 46, fill=.10)
 V('let', 'let', ((3.0, -.35, 2.2), (.0, .02, .30)), ((2.8, -.3, 2.1), (.0, .02, .30)), (30, 30), spot='!blanket', sky='paper')
 @stage
-def push(b, K): room(K); h = table(K); T = dict(e=swaddle(K, (0, -.45, h), 0, 1.45), h=h); knife(K, (.36, -.15, h + .006), .3, 1.1); you(K); her(K); sunlight(K, 146, 46, fill=.10); return T
+def push(b, K): room(K); h = table(K); T = dict(e=swaddle(K, (0, -.45, h), 0, 1.45), h=h); knife(K, (.36, -.15, h + .006), .3, 1.1); sunlight(K, 146, 46, fill=.10); return T
 @moves
 def mv_push(T, K, k, u): T['e'].location = (-.10 * math.sin(math.pi * ease(.5, 2.4, u * k['secs'])), -.45 + .95 * ease(.5, 2.4, u * k['secs']), T['h'])
 V('push', 'push', ((.0, -2.75, 4.0), (.0, .22, .30)), ((.0, -2.5, 3.7), (.0, .22, .30)), (40, 40), spot='!blanket', sky='paper')
 @stage
-def bare(b, K): room(K); h = table(K, 3.0); swaddle(K, (0, 1.05, h), 0, 1.3); you(K, -1.85); sunlight(K, 214, 30, fill=.05)
+def bare(b, K): room(K); h = table(K, 3.0); swaddle(K, (0, 1.05, h), 0, 1.3); sunlight(K, 214, 30, fill=.05)
 V('bare', 'bare', ((.05, -3.7, 2.1), (.0, -.2, .70)), ((.04, -3.4, 2.0), (.0, -.2, .70)), (38, 38), spot='!blanket', sky='paper')
 @stage
-def back(b, K): room(K); h = table(K); T = dict(e=swaddle(K, (0, .5, h), 0, 1.45), h=h); you(K); her(K); sunlight(K, 146, 46, fill=.10); return T
+def back(b, K): room(K); h = table(K); T = dict(e=swaddle(K, (0, .5, h), 0, 1.45), h=h); sunlight(K, 146, 46, fill=.10); return T
 @moves
 def mv_back(T, K, k, u): T['e'].location = (.10 * math.sin(math.pi * ease(.3, 1.9, u * k['secs'])), .50 - .95 * ease(.3, 1.9, u * k['secs']), T['h'])
 V('back', 'back', ((.0, -2.75, 3.8), (.0, .10, .34)), ((.0, -2.3, 3.2), (.0, -.05, .36)), (40, 40), spot='!blanket', sky='paper')

@@ -1,7 +1,7 @@
 {
 "film": "world-madinah",
 "fps": 24,
-"frames": 1489,
+"frames": 1087,
 "fade": 10,
 "shots": [
 {
@@ -12,87 +12,87 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 125
+"frames": 102
 },
 {
 "line": "It was the",
 "set": "small:41",
 "scene": "small",
 "shot": 41,
-"at": 5.017826086956521,
+"at": 4.04,
 "pos": 1290,
-"first": 115,
-"frames": 92
+"first": 92,
+"frames": 69
 },
 {
 "line": "Walls of mud",
 "set": "small:42",
 "scene": "small",
 "shot": 42,
-"at": 8.411304347826087,
+"at": 6.5,
 "pos": 1290,
-"first": 197,
-"frames": 170
+"first": 151,
+"frames": 154
 },
 {
 "line": "One night of",
 "set": "small:43",
 "scene": "small",
 "shot": 43,
-"at": 15.083478260869567,
+"at": 12.49,
 "pos": 1290,
-"first": 357,
-"frames": 359
+"first": 295,
+"frames": 237
 },
 {
 "line": "But I saw",
 "set": "small:44",
 "scene": "small",
 "shot": 44,
-"at": 29.61173913043478,
+"at": 21.95,
 "pos": 1290,
-"first": 706,
-"frames": 172
+"first": 522,
+"frames": 127
 },
 {
 "line": "There was nothing",
 "set": "small:45",
 "scene": "small",
 "shot": 45,
-"at": 36.36869565217391,
+"at": 26.85,
 "pos": 1290,
-"first": 868,
-"frames": 204
+"first": 639,
+"frames": 149
 },
 {
 "line": "After the dawn",
 "set": "small:46",
 "scene": "small",
 "shot": 46,
-"at": 44.46,
+"at": 32.63,
 "pos": 1290,
-"first": 1062,
-"frames": 130
+"first": 778,
+"frames": 101
 },
 {
 "line": "Today there is",
 "set": "small:47",
 "scene": "small",
 "shot": 47,
-"at": 49.47782608695652,
+"at": 36.43,
 "pos": 1290,
-"first": 1182,
-"frames": 123
+"first": 869,
+"frames": 87
 },
 {
 "line": "But the best",
 "set": "small:48",
 "scene": "small",
 "shot": 48,
-"at": 54.175652173913036,
+"at": 39.63,
 "pos": 1290,
-"first": 1295,
-"frames": 194
+"first": 946,
+"frames": 141
 }
 ],
 "words": [
@@ -101,98 +101,98 @@
 "text": "One night this roof leaked, and gave away a secret.",
 "sub": "ذات ليلة سال هذا السقف، فكشف سرًّا.",
 "at": 0.0,
-"secs": 4.698
+"secs": 3.72
 },
 {
 "kind": "line",
 "text": "It was the Prophet's mosque, in Madinah.",
 "sub": "إنه مسجد النبي ﷺ في المدينة.",
-"at": 5.018,
-"secs": 3.393
+"at": 4.04,
+"secs": 2.46
 },
 {
 "kind": "line",
 "text": "Walls of mud brick. Palm trunks for pillars.",
 "sub": "جدرانه من اللَّبِن، وأعمدته من جذوع النخل،",
-"at": 8.411,
-"secs": 3.828
+"at": 6.5,
+"secs": 3.36
 },
 {
 "kind": "line",
 "text": "Palm leaves for a roof.",
 "sub": "وسقفه من الجريد.",
-"at": 12.24,
-"secs": 2.524
+"at": 9.86,
+"secs": 2.31
 },
 {
 "kind": "line",
 "text": "One night of Ramadan is better than a thousand months.",
 "sub": "في رمضان ليلة خير من ألف شهر: ليلة القدر.",
-"at": 15.083,
-"secs": 4.698
+"at": 12.49,
+"secs": 3.6
 },
 {
 "kind": "line",
 "text": "That year the Prophet, peace be upon him, said:",
 "sub": "وفي ذلك العام، قال النبي ﷺ:",
-"at": 19.781,
-"secs": 4.263
+"at": 16.09,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "I was shown that night, and I was made to forget it.",
 "sub": "إني أُريتُ ليلة القدر، وإني نُسّيتُها.",
-"at": 24.044,
-"secs": 5.567
+"at": 18.93,
+"secs": 3.02
 },
 {
 "kind": "line",
 "text": "But I saw myself with my face to the ground, in mud and water.",
 "sub": "وإني رأيت كأني أسجد في طين وماء.",
-"at": 29.612,
-"secs": 6.437
+"at": 21.95,
+"secs": 4.58
 },
 {
 "kind": "line",
 "text": "There was nothing in the sky.",
 "sub": "ولم يكن في السماء شيء.",
-"at": 36.369,
-"secs": 2.959
+"at": 26.85,
+"secs": 1.88
 },
 {
 "kind": "line",
 "text": "Then a small cloud came. It rained, and the roof leaked.",
 "sub": "ثم جاءت سحابة صغيرة فأمطرت، وسال السقف.",
-"at": 39.327,
-"secs": 5.133
+"at": 28.73,
+"secs": 3.9
 },
 {
 "kind": "line",
 "text": "After the dawn prayer, there was mud on his forehead.",
 "sub": "وبعد صلاة الصبح، كان أثر الطين على جبهته.",
-"at": 44.46,
-"secs": 4.698
+"at": 32.63,
+"secs": 3.48
 },
 {
 "kind": "line",
 "text": "Today there is marble, and room for a million people.",
 "sub": "واليوم صار من رخام، ويتّسع لمليون إنسان.",
-"at": 49.478,
-"secs": 4.698
+"at": 36.43,
+"secs": 3.2
 },
 {
 "kind": "line",
 "text": "But the best night of that year",
 "sub": "لكن خير ليلة في ذلك العام",
-"at": 54.176,
-"secs": 3.393
+"at": 39.63,
+"secs": 1.48
 },
 {
 "kind": "line",
 "text": "came in through a leaking roof.",
 "sub": "دخلت من سقف يَقْطُر.",
-"at": 57.569,
-"secs": 2.959
+"at": 41.11,
+"secs": 2.67
 }
 ]
 }

@@ -1,7 +1,7 @@
 {
 "film": "days-11",
 "fps": 24,
-"frames": 2245,
+"frames": 1663,
 "fade": 10,
 "shots": [
 {
@@ -12,156 +12,156 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 66
+"frames": 51
 },
 {
 "line": "That is the frightening",
 "set": "ways:921",
 "scene": "ways",
 "shot": 921,
-"at": 2.523913043478261,
+"at": 1.931,
 "pos": 330,
-"first": 56,
-"frames": 78
+"first": 41,
+"frames": 67
 },
 {
 "line": "Two people are in",
 "set": "ways:3170",
 "scene": "ways",
 "shot": 3170,
-"at": 5.367826086956522,
+"at": 4.291,
 "pos": 330,
-"first": 124,
-"frames": 81
+"first": 98,
+"frames": 48
 },
 {
 "line": "There is cloth open",
 "set": "ways:3172",
 "scene": "ways",
 "shot": 3172,
-"at": 8.326521739130435,
+"at": 5.8870000000000005,
 "pos": 330,
-"first": 195,
-"frames": 81
+"first": 136,
+"frames": 54
 },
 {
 "line": "They are talking about",
 "set": "ways:2016",
 "scene": "ways",
 "shot": 2016,
-"at": 11.285217391304348,
+"at": 7.729000000000001,
 "pos": 330,
-"first": 266,
-"frames": 81
+"first": 180,
+"frames": 48
 },
 {
 "line": "They will never agree",
 "set": "ways:3171",
 "scene": "ways",
 "shot": 3171,
-"at": 14.243913043478262,
+"at": 9.299000000000001,
 "pos": 330,
-"first": 337,
-"frames": 89
+"first": 218,
+"frames": 69
 },
 {
 "line": "A man is walking",
 "set": "desert:10",
 "scene": "desert",
 "shot": 10,
-"at": 17.522608695652174,
+"at": 11.743000000000002,
 "pos": 330,
-"first": 416,
-"frames": 101
+"first": 277,
+"frames": 71
 },
 {
 "line": "He will never drink",
 "set": "house:1",
 "scene": "house",
 "shot": 1,
-"at": 21.35086956521739,
+"at": 14.281000000000002,
 "pos": 330,
-"first": 507,
-"frames": 79
+"first": 338,
+"frames": 65
 },
 {
 "line": "Another man lifts food",
 "set": "b_things:20",
 "scene": "b_things",
 "shot": 20,
-"at": 24.19478260869565,
+"at": 16.568,
 "pos": 330,
-"first": 576,
-"frames": 91
+"first": 393,
+"frames": 70
 },
 {
 "line": "It will never get",
 "set": "ways:603",
 "scene": "ways",
 "shot": 603,
-"at": 27.588260869565215,
+"at": 19.064,
 "pos": 330,
-"first": 657,
-"frames": 78
+"first": 453,
+"frames": 66
 },
 {
 "line": "The Prophet, peace be",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 30.432173913043474,
+"at": 21.414,
 "pos": 330,
-"first": 725,
-"frames": 144
+"first": 509,
+"frames": 114
 },
 {
 "line": "No fire. No monsters.",
 "set": "above:14",
 "scene": "above",
 "shot": 14,
-"at": 35.9995652173913,
+"at": 25.752000000000002,
 "pos": 330,
-"first": 859,
-"frames": 60
+"first": 613,
+"frames": 62
 },
 {
 "line": "A shop, some milk,",
 "set": "life:115",
 "scene": "life",
 "shot": 115,
-"at": 38.08869565217391,
+"at": 27.929000000000002,
 "pos": 330,
-"first": 909,
-"frames": 89
+"first": 665,
+"frames": 85
 },
 {
 "line": "Then a horn is",
 "set": "omens:21",
 "scene": "omens",
 "shot": 21,
-"at": 41.36739130434783,
+"at": 31.053,
 "pos": 330,
-"first": 988,
-"frames": 70
+"first": 740,
+"frames": 42
 },
 {
 "line": "And everyone in the",
 "set": "omens:7",
 "scene": "omens",
 "shot": 7,
-"at": 43.891304347826086,
+"at": 32.356,
 "pos": 330,
-"first": 1048,
-"frames": 123
+"first": 772,
+"frames": 83
 },
 {
 "line": "Except those God chooses.",
 "set": "above:8",
 "scene": "above",
 "shot": 8,
-"at": 48.589130434782604,
+"at": 35.433,
 "pos": 330,
-"first": 1161,
+"first": 845,
 "frames": 68
 },
 {
@@ -169,39 +169,39 @@
 "set": "r_town:11",
 "scene": "r_town",
 "shot": 11,
-"at": 50.998260869565215,
+"at": 37.845,
 "pos": 330,
-"first": 1219,
-"frames": 60
+"first": 903,
+"frames": 52
 },
 {
 "line": "More quiet than it",
 "set": "ways:2272",
 "scene": "ways",
 "shot": 2272,
-"at": 53.087391304347825,
+"at": 39.588,
 "pos": 330,
-"first": 1269,
-"frames": 99
+"first": 945,
+"frames": 84
 },
 {
 "line": "Then rain comes down.",
 "set": "b_plain:9",
 "scene": "b_plain",
 "shot": 9,
-"at": 56.80086956521739,
+"at": 42.67,
 "pos": 330,
-"first": 1358,
-"frames": 60
+"first": 1019,
+"frames": 37
 },
 {
 "line": "And people begin to",
 "set": "life:96",
 "scene": "life",
 "shot": 96,
-"at": 58.89,
+"at": 43.785000000000004,
 "pos": 330,
-"first": 1408,
+"first": 1046,
 "frames": 99
 },
 {
@@ -209,90 +209,90 @@
 "set": "hira:26",
 "scene": "hira",
 "shot": 26,
-"at": 62.603478260869565,
+"at": 47.495000000000005,
 "pos": 330,
-"first": 1497,
-"frames": 102
+"first": 1135,
+"frames": 66
 },
 {
 "line": "They stand up from",
 "set": "ways:3000",
 "scene": "ways",
 "shot": 3000,
-"at": 66.43173913043478,
+"at": 49.845000000000006,
 "pos": 330,
-"first": 1589,
-"frames": 113
+"first": 1191,
+"frames": 73
 },
 {
 "line": "who woke us from",
 "set": "ways:3001",
 "scene": "ways",
 "shot": 3001,
-"at": 70.69478260869565,
+"at": 52.461000000000006,
 "pos": 330,
-"first": 1692,
-"frames": 88
+"first": 1254,
+"frames": 69
 },
 {
 "line": "And now everyone who",
 "set": "ways:3010",
 "scene": "ways",
 "shot": 3010,
-"at": 73.97347826086956,
+"at": 54.90500000000001,
 "pos": 330,
-"first": 1770,
-"frames": 102
+"first": 1313,
+"frames": 80
 },
 {
 "line": "The king and the",
 "set": "ways:3005",
 "scene": "ways",
 "shot": 3005,
-"at": 77.80173913043477,
+"at": 57.82000000000001,
 "pos": 330,
-"first": 1862,
-"frames": 71
+"first": 1383,
+"frames": 51
 },
 {
 "line": "And you.",
 "set": "ways:3015",
 "scene": "ways",
 "shot": 3015,
-"at": 80.32565217391303,
+"at": 59.55700000000001,
 "pos": 330,
-"first": 1923,
-"frames": 47
+"first": 1424,
+"frames": 46
 },
 {
 "line": "But first, one small",
 "set": "house:8",
 "scene": "house",
 "shot": 8,
-"at": 81.86521739130433,
+"at": 61.05900000000001,
 "pos": 330,
-"first": 1960,
-"frames": 70
+"first": 1460,
+"frames": 73
 },
 {
 "line": "It is the shortest",
 "set": "r_rooms:9",
 "scene": "r_rooms",
 "shot": 9,
-"at": 84.38913043478259,
+"at": 63.66000000000001,
 "pos": 330,
-"first": 2020,
-"frames": 71
+"first": 1523,
+"frames": 44
 },
 {
 "line": "And it is the",
 "set": "omens:0",
 "scene": "omens",
 "shot": 0,
-"at": 86.91304347826085,
+"at": 65.08300000000001,
 "pos": 330,
-"first": 2081,
-"frames": 164
+"first": 1557,
+"frames": 106
 }
 ],
 "words": [
@@ -301,203 +301,203 @@
 "text": "It is an ordinary day.",
 "sub": "إنه يوم عادي.",
 "at": 0.0,
-"secs": 2.524
+"secs": 1.931
 },
 {
 "kind": "line",
 "text": "That is the frightening part.",
 "sub": "وهذا هو المخيف فيه.",
-"at": 2.524,
-"secs": 2.524
+"at": 1.931,
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "Two people are in a shop.",
 "sub": "رجلان في متجر.",
-"at": 5.368,
-"secs": 2.959
+"at": 4.291,
+"secs": 1.596
 },
 {
 "kind": "line",
 "text": "There is cloth open between them.",
 "sub": "والثوب منشور بينهما.",
-"at": 8.327,
-"secs": 2.959
+"at": 5.887,
+"secs": 1.842
 },
 {
 "kind": "line",
 "text": "They are talking about the price.",
 "sub": "يتساومان على ثمنه.",
-"at": 11.285,
-"secs": 2.959
+"at": 7.729,
+"secs": 1.57
 },
 {
 "kind": "line",
 "text": "They will never agree on it.",
 "sub": "ولن يتبايعاه أبدًا.",
-"at": 14.244,
-"secs": 2.959
+"at": 9.299,
+"secs": 2.124
 },
 {
 "kind": "line",
 "text": "A man is walking home with fresh milk.",
 "sub": "رجل عائد إلى بيته بلبن ناقته.",
-"at": 17.523,
-"secs": 3.828
+"at": 11.743,
+"secs": 2.538
 },
 {
 "kind": "line",
 "text": "He will never drink it.",
 "sub": "ولن يشربه أبدًا.",
-"at": 21.351,
-"secs": 2.524
+"at": 14.281,
+"secs": 1.967
 },
 {
 "kind": "line",
 "text": "Another man lifts food to his mouth.",
 "sub": "وآخر رفع لقمته إلى فمه.",
-"at": 24.195,
-"secs": 3.393
+"at": 16.568,
+"secs": 2.496
 },
 {
 "kind": "line",
 "text": "It will never get there.",
 "sub": "ولن يطعمها أبدًا.",
-"at": 27.588,
-"secs": 2.524
+"at": 19.064,
+"secs": 2.03
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, told us these three little scenes.",
 "sub": "هذه المشاهد الصغيرة حكاها لنا النبي ﷺ.",
-"at": 30.432,
-"secs": 5.567
+"at": 21.414,
+"secs": 4.338
 },
 {
 "kind": "line",
 "text": "No fire. No monsters.",
 "sub": "لا نار، ولا وحوش.",
-"at": 36.0,
-"secs": 2.089
+"at": 25.752,
+"secs": 2.177
 },
 {
 "kind": "line",
 "text": "A shop, some milk, and lunch.",
 "sub": "متجر، ولبن، وغداء.",
-"at": 38.089,
-"secs": 2.959
+"at": 27.929,
+"secs": 2.804
 },
 {
 "kind": "line",
 "text": "Then a horn is blown.",
 "sub": "ثم يُنفخ في الصور.",
-"at": 41.367,
-"secs": 2.524
+"at": 31.053,
+"secs": 1.303
 },
 {
 "kind": "line",
 "text": "And everyone in the heavens and on the earth falls.",
 "sub": "فيصعق من في السماوات ومن في الأرض.",
-"at": 43.891,
-"secs": 4.698
+"at": 32.356,
+"secs": 3.077
 },
 {
 "kind": "line",
 "text": "Except those God chooses.",
 "sub": "إلا من شاء الله.",
-"at": 48.589,
-"secs": 2.089
+"at": 35.433,
+"secs": 2.092
 },
 {
 "kind": "line",
 "text": "And it is quiet.",
 "sub": "ثم يعمّ الصمت.",
-"at": 50.998,
-"secs": 2.089
+"at": 37.845,
+"secs": 1.743
 },
 {
 "kind": "line",
 "text": "More quiet than it has ever been.",
 "sub": "صمت لم يكن مثله قطّ.",
-"at": 53.087,
-"secs": 3.393
+"at": 39.588,
+"secs": 2.762
 },
 {
 "kind": "line",
 "text": "Then rain comes down.",
 "sub": "ثم ينزل من السماء ماء.",
-"at": 56.801,
-"secs": 2.089
+"at": 42.67,
+"secs": 1.115
 },
 {
 "kind": "line",
 "text": "And people begin to grow, like plants.",
 "sub": "فينبت الناس كما ينبت البقل.",
-"at": 58.89,
-"secs": 3.393
+"at": 43.785,
+"secs": 3.39
 },
 {
 "kind": "line",
 "text": "And the horn is blown a second time.",
 "sub": "ثم يُنفخ فيه أخرى.",
-"at": 62.603,
-"secs": 3.828
+"at": 47.495,
+"secs": 2.35
 },
 {
 "kind": "line",
 "text": "They stand up from their graves, and they say:",
 "sub": "فإذا هم قيام من قبورهم، يقولون:",
-"at": 66.432,
-"secs": 4.263
+"at": 49.845,
+"secs": 2.616
 },
 {
 "kind": "line",
 "text": "who woke us from our sleep?",
 "sub": "من بعثنا من مرقدنا؟",
-"at": 70.695,
-"secs": 2.959
+"at": 52.461,
+"secs": 2.124
 },
 {
 "kind": "line",
 "text": "And now everyone who ever lived is standing.",
 "sub": "والآن، كل من عاش يومًا واقف.",
-"at": 73.973,
-"secs": 3.828
+"at": 54.905,
+"secs": 2.915
 },
 {
 "kind": "line",
 "text": "The king and the baker.",
 "sub": "الملك والخبّاز.",
-"at": 77.802,
-"secs": 2.524
+"at": 57.82,
+"secs": 1.737
 },
 {
 "kind": "line",
 "text": "And you.",
 "sub": "وأنت.",
-"at": 80.326,
-"secs": 1.22
+"at": 59.557,
+"secs": 1.182
 },
 {
 "kind": "line",
 "text": "But first, one small story.",
 "sub": "لكن قبل ذلك، قصة صغيرة.",
-"at": 81.865,
-"secs": 2.524
+"at": 61.059,
+"secs": 2.601
 },
 {
 "kind": "line",
 "text": "It is the shortest one.",
 "sub": "هي أقصرها.",
-"at": 84.389,
-"secs": 2.524
+"at": 63.66,
+"secs": 1.423
 },
 {
 "kind": "line",
 "text": "And it is the reason we told you all the others.",
 "sub": "ومن أجلها حكينا لك كل ما سبق.",
-"at": 86.913,
-"secs": 5.133
+"at": 65.083,
+"secs": 2.71
 }
 ]
 }

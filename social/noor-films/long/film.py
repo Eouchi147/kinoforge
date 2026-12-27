@@ -145,11 +145,11 @@ def gpu(bpy):  # NOOR_DEVICE=METAL on a Mac: its graphics chip draws and cleans 
     if d == 'CPU': return d
     p = bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type = d; p.get_devices(); on = [setattr(v, 'use', v.type == d) or v.name for v in p.devices if v.type == d]; print('drawing on', on, flush=True); bpy.context.scene.cycles.denoising_use_gpu = True; return 'GPU' if on else 'CPU'
 FLIP = {'r_thawr'}  # the second cave is the first one seen in a mirror, so that two films never show the same rocks
-def shoot(f, shard, of, w, h, out, still=0):
+def shoot(f, shard, of, w, h, out, still=''):
     import bpy, OpenEXR, cv2
     sys.path.insert(0, D3); import between
     F = json.load(open(f'{H}/{f}.film.json')); S = F['shots']; os.makedirs(out, exist_ok=True); tmp = out + '/tmp'; os.makedirs(tmp, exist_ok=True)
-    U = [(s['scene'], i, s['frames'] // 2, s['frames'] // 2, 1, 0) for i, s in enumerate(S) if s['scene']] if still else units(S); U.sort(key=lambda x: (x[0], x[1], x[2])); t = np.cumsum([x[4] for x in U]); U = [x for x, c in zip(U, t) if int((c - 1) * of / t[-1]) == shard]; scene = None; print(len(U), 'pieces', sum(x[4] for x in U), 'keys', flush=True)
+    U = [(s['scene'], i, s['frames'] // 2, s['frames'] // 2, 1, 0) for i, s in enumerate(S) if s['scene'] and (still == 'still' or str(i) in still.split(','))] if still else units(S); U.sort(key=lambda x: (x[0], x[1], x[2])); t = np.cumsum([x[4] for x in U]); U = [x for x, c in zip(U, t) if int((c - 1) * of / t[-1]) == shard]; scene = None; print(len(U), 'pieces', sum(x[4] for x in U), 'keys', flush=True)
     for name, i, a, b, _, q in U:
         if name != scene:
             scene = name; d = os.path.join(D3, name); sys.path.insert(0, d); sp = importlib.util.spec_from_file_location('scene_' + name, d + '/blender.py'); M = importlib.util.module_from_spec(sp); sp.loader.exec_module(M); sys.path.pop(0)
@@ -189,4 +189,4 @@ def shoot(f, shard, of, w, h, out, still=0):
 if __name__ == '__main__':
     a = sys.argv
     if a[1] == 'plan': plan(a[2])
-    elif a[1] == 'shoot': shoot(a[2], int(a[3]), int(a[4]), int(a[5]), int(a[6]), os.path.abspath(a[7]), len(a) > 8)
+    elif a[1] == 'shoot': shoot(a[2], int(a[3]), int(a[4]), int(a[5]), int(a[6]), os.path.abspath(a[7]), a[8] if len(a) > 8 else '')  # the last word: still (one picture of every shot) or 3,7,12 (of these shots)

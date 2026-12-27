@@ -1,7 +1,7 @@
 {
 "film": "made-pox",
 "fps": 24,
-"frames": 2110,
+"frames": 1722,
 "fade": 10,
 "shots": [
 {
@@ -12,217 +12,217 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 66
+"frames": 63
 },
 {
 "line": "In a few days,",
 "set": "made:571",
 "scene": "made",
 "shot": 571,
-"at": 2.523913043478261,
+"at": 2.413,
 "pos": 1290,
-"first": 56,
-"frames": 122
+"first": 53,
+"frames": 79
 },
 {
 "line": "But one of them",
 "set": "made:572",
 "scene": "made",
 "shot": 572,
-"at": 7.221739130434782,
+"at": 5.301,
 "pos": 1290,
-"first": 168,
-"frames": 110
+"first": 122,
+"frames": 94
 },
 {
 "line": "More than eleven hundred",
 "set": "made:573",
 "scene": "made",
 "shot": 573,
-"at": 11.370000000000001,
+"at": 8.791,
 "pos": 1290,
-"first": 268,
-"frames": 154
+"first": 206,
+"frames": 148
 },
 {
 "line": "He copied what others",
 "set": "made:574",
 "scene": "made",
 "shot": 574,
-"at": 17.37217391304348,
+"at": 14.553,
 "pos": 1290,
-"first": 412,
-"frames": 81
+"first": 344,
+"frames": 52
 },
 {
 "line": "Greeks, Indians, Christians, Jews,",
 "set": "made:575",
 "scene": "made",
 "shot": 575,
-"at": 20.33086956521739,
+"at": 16.29,
 "pos": 1290,
-"first": 483,
-"frames": 71
+"first": 386,
+"frames": 115
 },
 {
 "line": "Then he wrote one",
 "set": "made:576",
 "scene": "made",
 "shot": 576,
-"at": 22.85478260869565,
+"at": 20.686,
 "pos": 1290,
-"first": 544,
-"frames": 110
+"first": 491,
+"frames": 130
 },
 {
 "line": "And after it, what",
 "set": "made:577",
 "scene": "made",
 "shot": 577,
-"at": 27.03304347826087,
+"at": 25.652,
 "pos": 1290,
-"first": 644,
-"frames": 109
+"first": 611,
+"frames": 101
 },
 {
 "line": "With smallpox, the back",
 "set": "made:578",
 "scene": "made",
 "shot": 578,
-"at": 31.181304347826085,
+"at": 29.451,
 "pos": 1290,
-"first": 743,
-"frames": 71
+"first": 702,
+"frames": 72
 },
 {
 "line": "With measles, it does",
 "set": "made:579",
 "scene": "made",
 "shot": 579,
-"at": 33.705217391304345,
+"at": 32.031,
 "pos": 1290,
-"first": 804,
-"frames": 70
+"first": 764,
+"frames": 58
 },
 {
 "line": "And when you are",
 "set": "made:580",
 "scene": "made",
 "shot": 580,
-"at": 36.229130434782604,
+"at": 34.041,
 "pos": 1290,
-"first": 864,
-"frames": 102
+"first": 812,
+"frames": 65
 },
 {
 "line": "do not judge. Wait",
 "set": "made:581",
 "scene": "made",
 "shot": 581,
-"at": 40.057391304347824,
+"at": 36.342999999999996,
 "pos": 1290,
-"first": 956,
-"frames": 110
+"first": 867,
+"frames": 97
 },
 {
 "line": "One of his patients",
 "set": "made:582",
 "scene": "made",
 "shot": 582,
-"at": 44.205652173913045,
+"at": 39.937999999999995,
 "pos": 1290,
-"first": 1056,
-"frames": 91
+"first": 954,
+"frames": 63
 },
 {
 "line": "He wrote what her",
 "set": "made:583",
 "scene": "made",
 "shot": 583,
-"at": 47.59913043478261,
+"at": 42.16199999999999,
 "pos": 1290,
-"first": 1137,
-"frames": 92
+"first": 1007,
+"frames": 51
 },
 {
 "line": "He wrote that it",
 "set": "made:584",
 "scene": "made",
 "shot": 584,
-"at": 50.99260869565217,
+"at": 43.87899999999999,
 "pos": 1290,
-"first": 1219,
-"frames": 123
+"first": 1048,
+"frames": 62
 },
 {
 "line": "Then he wrote: she",
 "set": "made:585",
 "scene": "made",
 "shot": 585,
-"at": 55.69043478260869,
+"at": 46.03499999999999,
 "pos": 1290,
-"first": 1332,
-"frames": 70
+"first": 1100,
+"frames": 60
 },
 {
 "line": "It is still there,",
 "set": "made:586",
 "scene": "made",
 "shot": 586,
-"at": 58.21434782608695,
+"at": 48.127999999999986,
 "pos": 1290,
-"first": 1392,
-"frames": 99
+"first": 1150,
+"frames": 79
 },
 {
 "line": "He also wrote a",
 "set": "made:587",
 "scene": "made",
 "shot": 587,
-"at": 61.927826086956514,
+"at": 51.01099999999999,
 "pos": 1290,
-"first": 1481,
-"frames": 123
+"first": 1219,
+"frames": 83
 },
 {
 "line": "It is the oldest",
 "set": "made:588",
 "scene": "made",
 "shot": 588,
-"at": 66.62565217391304,
+"at": 54.03099999999999,
 "pos": 1290,
-"first": 1594,
-"frames": 162
+"first": 1292,
+"frames": 122
 },
 {
 "line": "In 1980, the world",
 "set": "made:589",
 "scene": "made",
 "shot": 589,
-"at": 72.94782608695651,
+"at": 58.72399999999999,
 "pos": 1290,
-"first": 1746,
-"frames": 112
+"first": 1404,
+"frames": 115
 },
 {
 "line": "It is the only",
 "set": "made:590",
 "scene": "made",
 "shot": 590,
-"at": 77.21086956521738,
+"at": 63.08299999999999,
 "pos": 1290,
-"first": 1848,
-"frames": 123
+"first": 1509,
+"frames": 86
 },
 {
 "line": "Since then, it has",
 "set": "made:591",
 "scene": "made",
 "shot": 591,
-"at": 81.9086956521739,
+"at": 66.26499999999999,
 "pos": 1290,
-"first": 1961,
-"frames": 149
+"first": 1585,
+"frames": 137
 }
 ],
 "words": [
@@ -231,162 +231,162 @@
 "text": "Two children. The same fever.",
 "sub": "طفلان، والحمّى واحدة.",
 "at": 0.0,
-"secs": 2.524
+"secs": 2.413
 },
 {
 "kind": "line",
 "text": "In a few days, both will be covered in spots.",
 "sub": "وبعد أيام ستغطّيهما البثور.",
-"at": 2.524,
-"secs": 4.698
+"at": 2.413,
+"secs": 2.888
 },
 {
 "kind": "line",
 "text": "But one of them has smallpox. Which one?",
 "sub": "لكن أحدهما مصاب بالجدري. فأيّهما؟",
-"at": 7.222,
-"secs": 3.828
+"at": 5.301,
+"secs": 3.17
 },
 {
 "kind": "line",
 "text": "More than eleven hundred years ago, in Persia, one doctor kept enormous notebooks.",
 "sub": "قبل أكثر من ألف ومئة عام، في بلاد فارس، كان طبيب يملأ دفاتر ضخمة.",
-"at": 11.37,
-"secs": 6.002
+"at": 8.791,
+"secs": 5.762
 },
 {
 "kind": "line",
 "text": "He copied what others had written:",
 "sub": "ينقل فيها ما كتبه غيره:",
-"at": 17.372,
-"secs": 2.959
+"at": 14.553,
+"secs": 1.737
 },
 {
 "kind": "line",
 "text": "Greeks, Indians, Christians, Jews, Muslims.",
 "sub": "من يونان وهند ونصارى ويهود ومسلمين.",
-"at": 20.331,
-"secs": 2.524
+"at": 16.29,
+"secs": 4.396
 },
 {
 "kind": "line",
 "text": "Then he wrote one tiny word. Mine.",
 "sub": "ثم يكتب كلمة صغيرة: لي.",
-"at": 22.855,
-"secs": 3.393
+"at": 20.686,
+"secs": 3.536
 },
 {
 "kind": "line",
 "text": "Mine.",
 "sub": "لِي",
-"at": 26.248,
-"secs": 0.785,
+"at": 24.222,
+"secs": 1.43,
 "say": 1
 },
 {
 "kind": "line",
 "text": "And after it, what he had seen himself.",
 "sub": "وبعدها ما رآه هو بنفسه.",
-"at": 27.033,
-"secs": 3.828
+"at": 25.652,
+"secs": 3.479
 },
 {
 "kind": "line",
 "text": "With smallpox, the back hurts.",
 "sub": "لا شيء أخصّ بالجدري من وجع الظهر مع الحمّى.",
-"at": 31.181,
-"secs": 2.524
+"at": 29.451,
+"secs": 2.58
 },
 {
 "kind": "line",
 "text": "With measles, it does not.",
 "sub": "والحصبة لا يكون معها وجع الظهر.",
-"at": 33.705,
-"secs": 2.524
+"at": 32.031,
+"secs": 2.01
 },
 {
 "kind": "line",
 "text": "And when you are not sure, he wrote,",
 "sub": "وكتب: ومتى اشتبه عليك",
-"at": 36.229,
-"secs": 3.828
+"at": 34.041,
+"secs": 2.302
 },
 {
 "kind": "line",
 "text": "do not judge. Wait a day, or two.",
 "sub": "فلا تحكم إلا بعد يوم أو يومين.",
-"at": 40.057,
-"secs": 3.828
+"at": 36.343,
+"secs": 3.275
 },
 {
 "kind": "line",
 "text": "One of his patients was somebody's daughter.",
 "sub": "وكانت من مرضاه ابنة رجل يُدعى الفتح.",
-"at": 44.206,
-"secs": 3.393
+"at": 39.938,
+"secs": 2.224
 },
 {
 "kind": "line",
 "text": "He wrote what her spots looked like.",
 "sub": "فكتب كيف كانت بثورها،",
-"at": 47.599,
-"secs": 3.393
+"at": 42.162,
+"secs": 1.717
 },
 {
 "kind": "line",
 "text": "He wrote that it was hard for her to breathe.",
 "sub": "وكتب أن نَفَسها كان ضيّقًا.",
-"at": 50.993,
-"secs": 4.698
+"at": 43.879,
+"secs": 2.156
 },
 {
 "kind": "line",
 "text": "Then he wrote: she died.",
 "sub": "ثم كتب: فماتت.",
-"at": 55.69,
-"secs": 2.524
+"at": 46.035,
+"secs": 2.093
 },
 {
 "kind": "line",
 "text": "It is still there, on the page.",
 "sub": "وما زالت الكلمة هناك، في الصفحة.",
-"at": 58.214,
-"secs": 3.393
+"at": 48.128,
+"secs": 2.563
 },
 {
 "kind": "line",
 "text": "He also wrote a small book on these two illnesses.",
 "sub": "وكتب أيضًا كتابًا صغيرًا عن هذين المرضين.",
-"at": 61.928,
-"secs": 4.698
+"at": 51.011,
+"secs": 3.02
 },
 {
 "kind": "line",
 "text": "It is the oldest one we have, and Europe printed it for centuries.",
 "sub": "وهو أقدم ما بقي لنا فيهما، وظلّت أوروبا تطبعه قرونًا.",
-"at": 66.626,
-"secs": 6.002
+"at": 54.031,
+"secs": 4.373
 },
 {
 "kind": "line",
 "text": "In 1980, the world announced it. Smallpox is gone.",
 "sub": "وفي عام 1980 أعلن العالم: انتهى الجدري.",
-"at": 72.948,
-"secs": 4.263
+"at": 58.724,
+"secs": 4.359
 },
 {
 "kind": "line",
 "text": "It is the only human illness we have ever finished.",
 "sub": "وهو المرض البشري الوحيد الذي قضينا عليه.",
-"at": 77.211,
-"secs": 4.698
+"at": 63.083,
+"secs": 3.182
 },
 {
 "kind": "line",
 "text": "Since then, it has not taken anybody's daughter.",
 "sub": "ومنذ ذلك اليوم لم يأخذ ابنة أحد.",
-"at": 81.909,
-"secs": 3.828
+"at": 66.265,
+"secs": 3.296
 }
 ]
 }

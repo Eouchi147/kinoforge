@@ -1,7 +1,7 @@
 {
 "film": "world-fez",
 "fps": 24,
-"frames": 1442,
+"frames": 1130,
 "fade": 10,
 "shots": [
 {
@@ -12,117 +12,117 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 86
+"frames": 63
 },
 {
 "line": "You press your",
 "set": "small:161",
 "scene": "small",
 "shot": 161,
-"at": 3.3934782608695655,
+"at": 2.42,
 "pos": 1290,
-"first": 76,
-"frames": 141
+"first": 53,
+"frames": 92
 },
 {
 "line": "Fez, in Morocco.",
 "set": "small:162",
 "scene": "small",
 "shot": 162,
-"at": 8.84608695652174,
+"at": 5.82,
 "pos": 1290,
-"first": 207,
-"frames": 113
+"first": 135,
+"frames": 104
 },
 {
 "line": "Too narrow for",
 "set": "small:163",
 "scene": "small",
 "shot": 163,
-"at": 13.10913043478261,
+"at": 9.74,
 "pos": 1290,
-"first": 310,
-"frames": 78
+"first": 229,
+"frames": 71
 },
 {
 "line": "In one of",
 "set": "small:164",
 "scene": "small",
 "shot": 164,
-"at": 15.953043478260872,
+"at": 12.290000000000001,
 "pos": 1290,
-"first": 378,
-"frames": 91
+"first": 290,
+"frames": 67
 },
 {
 "line": "Twelve little windows.",
 "set": "small:165",
 "scene": "small",
 "shot": 165,
-"at": 19.346521739130438,
+"at": 14.65,
 "pos": 1290,
-"first": 459,
-"frames": 233
+"first": 347,
+"frames": 184
 },
 {
 "line": "Every hour, people",
 "set": "small:166",
 "scene": "small",
 "shot": 166,
-"at": 28.627391304347828,
+"at": 21.919999999999998,
 "pos": 1290,
-"first": 682,
-"frames": 183
+"first": 521,
+"frames": 132
 },
 {
 "line": "The street counted",
 "set": "small:167",
 "scene": "small",
 "shot": 167,
-"at": 35.849130434782616,
+"at": 26.999999999999996,
 "pos": 1290,
-"first": 855,
-"frames": 131
+"first": 643,
+"frames": 102
 },
 {
 "line": "That was in",
 "set": "small:168",
 "scene": "small",
 "shot": 168,
-"at": 40.866956521739134,
+"at": 30.839999999999996,
 "pos": 1290,
-"first": 976,
-"frames": 112
+"first": 735,
+"frames": 107
 },
 {
 "line": "Experts have cleaned",
 "set": "small:169",
 "scene": "small",
 "shot": 169,
-"at": 45.13,
+"at": 34.879999999999995,
 "pos": 1290,
-"first": 1078,
-"frames": 123
+"first": 832,
+"frames": 89
 },
 {
 "line": "Nobody has made",
 "set": "small:170",
 "scene": "small",
 "shot": 170,
-"at": 49.82782608695652,
+"at": 38.17999999999999,
 "pos": 1290,
-"first": 1191,
-"frames": 89
+"first": 911,
+"frames": 75
 },
 {
 "line": "The cleverest machine",
 "set": "small:171",
 "scene": "small",
 "shot": 171,
-"at": 53.106521739130436,
+"at": 40.88999999999999,
 "pos": 1290,
-"first": 1270,
-"frames": 172
+"first": 976,
+"frames": 154
 }
 ],
 "words": [
@@ -131,105 +131,105 @@
 "text": "In this city, the donkey goes first.",
 "sub": "في هذه المدينة، الأولويّة للحمار.",
 "at": 0.0,
-"secs": 3.393
+"secs": 2.42
 },
 {
 "kind": "line",
 "text": "You press your back to the wall, and let it pass.",
 "sub": "تلصق ظهرك بالجدار، وتتركه يمرّ.",
-"at": 3.393,
-"secs": 5.133
+"at": 2.42,
+"secs": 3.08
 },
 {
 "kind": "line",
 "text": "Fez, in Morocco. More than nine thousand little streets.",
 "sub": "فاس، في المغرب. أكثر من تسعة آلاف زقاق.",
-"at": 8.846,
-"secs": 4.263
+"at": 5.82,
+"secs": 3.92
 },
 {
 "kind": "line",
 "text": "Too narrow for any car.",
 "sub": "أضيق من أن تدخلها سيارة.",
-"at": 13.109,
-"secs": 2.524
+"at": 9.74,
+"secs": 2.23
 },
 {
 "kind": "line",
 "text": "In one of those streets, look up.",
 "sub": "وفي أحد تلك الأزقّة، ارفع رأسك.",
-"at": 15.953,
-"secs": 3.393
+"at": 12.29,
+"secs": 2.36
 },
 {
 "kind": "line",
 "text": "Twelve little windows. Under them, there were bowls of brass.",
 "sub": "اثنتا عشرة نافذة صغيرة، وكانت تحتها أوعية من نحاس.",
-"at": 19.347,
-"secs": 4.698
+"at": 14.65,
+"secs": 3.82
 },
 {
 "kind": "line",
 "text": "It was a clock, and it ran on water.",
 "sub": "كانت هذه ساعة تعمل بالماء.",
-"at": 24.044,
-"secs": 4.263
+"at": 18.47,
+"secs": 3.13
 },
 {
 "kind": "line",
 "text": "Every hour, people think, a window opened,",
 "sub": "في كل ساعة، فيما يُظنّ، كانت نافذة تنفتح،",
-"at": 28.627,
-"secs": 3.393
+"at": 21.92,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "and a metal ball rang in a bowl.",
 "sub": "وترنّ كرة من معدن في وعاء.",
-"at": 32.021,
-"secs": 3.828
+"at": 24.32,
+"secs": 2.68
 },
 {
 "kind": "line",
 "text": "The street counted the open windows, and knew the time.",
 "sub": "فيعدّ الناس النوافذ المفتوحة، ويعرفون الساعة.",
-"at": 35.849,
-"secs": 4.698
+"at": 27.0,
+"secs": 3.52
 },
 {
 "kind": "line",
 "text": "That was in 1357. Then the machine was lost.",
 "sub": "كان ذلك عام 1357، ثم ضاعت الآلة.",
-"at": 40.867,
-"secs": 4.263
+"at": 30.84,
+"secs": 4.04
 },
 {
 "kind": "line",
 "text": "Experts have cleaned it, measured it, and argued about it.",
 "sub": "نظّفها الخبراء وقاسوها واختلفوا فيها.",
-"at": 45.13,
-"secs": 4.698
+"at": 34.88,
+"secs": 3.3
 },
 {
 "kind": "line",
 "text": "Nobody has made it ring again.",
 "sub": "ولم يستطع أحد أن يجعلها ترنّ من جديد.",
-"at": 49.828,
-"secs": 2.959
+"at": 38.18,
+"secs": 2.39
 },
 {
 "kind": "line",
 "text": "The cleverest machine in the city stopped.",
 "sub": "توقّفت أذكى آلة في المدينة.",
-"at": 53.107,
-"secs": 3.393
+"at": 40.89,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "The donkeys never did.",
 "sub": "أما الحمير، فلم تتوقّف قطّ.",
-"at": 56.5,
-"secs": 2.089
+"at": 43.51,
+"secs": 2.09
 }
 ]
 }

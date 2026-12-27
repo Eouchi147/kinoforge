@@ -40,7 +40,7 @@ def knot(b, K): slab(K, .84, 3, 3); purse(K, (0, 0, 0), .0, 1., light=.52); sunl
 V('knot', 'knot', ((.03, -.170, .170), (-.002, -.01, .124)), ((.012, -.138, .158), (-.002, -.01, .117)), (30, 31), spot='string', ex=.2)
 @stage
 def back(b, K):
-    slab(K, .55, 14, 14, bump=(4, .4, .02)); h = house(K, (0, 0, 0), 6, 3.1, .3, light=.60, wins=(), doorat=None, beams=True); K.box('lit', (.96, .02, 2.0), tone(K, 'lamplit', .95, emit=1.), 0, loc=(0, -.012, 1.0)); door(K, (0, -.06, 0), ajar=1.75, seed=2); purse(K, (.06, -.26, .035), .4, 1.9)
+    slab(K, .55, 14, 14, bump=(4, .4, .02)); h = house(K, (0, 0, 0), 6, 3.1, .3, light=.60, wins=(), doorat=None, beams=True); K.box('lit', (.96, .02, 2.0), tone(K, 'lamplit', .95, emit=1.), 0, loc=(0, -.012, 1.0)); [house(K, (x, -.030 - .004 * i, .0), .52, h, .01, 0, light=.78, seed=i, doorat=None, wins=((-.10, h - .22), (.10, h - .22)), beams=False) for i, (x, h) in enumerate(((-.26, 1.06), (.25, .84)))]; door(K, (0, -.06, 0), ajar=1.75, seed=2); purse(K, (.06, -.26, .035), .4, 1.9)
     X = np.array([(-.46, -.4), (.46, -.4), (.95, -3.4), (-.95, -3.4)]); K.mesh('beamlight', [(*p, .004) for p in X], [(0, 1, 2, 3)], tone(K, 'lamplit', .95, emit=1.)); sunlight(K, 215, 58, 1.6, fill=.06)
 V('back', 'back', ((-.45, -2.35, 1.02), (.02, 0, 1.30)), ((-.30, -1.98, .95), (.02, 0, 1.22)), (27, 27), spot='string', ex=-.7)
 @stage

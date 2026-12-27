@@ -1,7 +1,7 @@
 {
 "film": "made-book",
 "fps": 24,
-"frames": 2054,
+"frames": 1436,
 "fade": 10,
 "shots": [
 {
@@ -12,197 +12,197 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 94
+"frames": 89
 },
 {
 "line": "The king was ill,",
 "set": "made:391",
 "scene": "made",
 "shot": 391,
-"at": 3.7134782608695653,
+"at": 3.496,
 "pos": 1290,
-"first": 84,
-"frames": 112
+"first": 79,
+"frames": 71
 },
 {
 "line": "This was a thousand",
 "set": "made:392",
 "scene": "made",
 "shot": 392,
-"at": 7.976521739130435,
+"at": 6.034,
 "pos": 1290,
-"first": 186,
-"frames": 102
+"first": 140,
+"frames": 82
 },
 {
 "line": "The boy came,",
 "set": "made:393",
 "scene": "made",
 "shot": 393,
-"at": 11.804782608695653,
+"at": 9.048,
 "pos": 1290,
-"first": 278,
-"frames": 102
+"first": 212,
+"frames": 71
 },
 {
 "line": "Then one day he",
 "set": "made:394",
 "scene": "made",
 "shot": 394,
-"at": 15.63304347826087,
+"at": 11.581,
 "pos": 1290,
-"first": 370,
-"frames": 123
+"first": 273,
+"frames": 67
 },
 {
 "line": "May I go into",
 "set": "made:395",
 "scene": "made",
 "shot": 395,
-"at": 20.33086956521739,
+"at": 13.966999999999999,
 "pos": 1290,
-"first": 483,
-"frames": 89
+"first": 330,
+"frames": 66
 },
 {
 "line": "Room after room.",
 "set": "made:396",
 "scene": "made",
 "shot": 396,
-"at": 23.609565217391303,
+"at": 16.305999999999997,
 "pos": 1290,
-"first": 562,
-"frames": 91
+"first": 386,
+"frames": 93
 },
 {
 "line": "He saw books there",
 "set": "made:397",
 "scene": "made",
 "shot": 397,
-"at": 27.003043478260867,
+"at": 19.764999999999997,
 "pos": 1290,
-"first": 643,
-"frames": 120
+"first": 469,
+"frames": 93
 },
 {
 "line": "He grew up.",
 "set": "made:398",
 "scene": "made",
 "shot": 398,
-"at": 31.586086956521736,
+"at": 23.202999999999996,
 "pos": 1290,
-"first": 753,
-"frames": 133
+"first": 552,
+"frames": 105
 },
 {
 "line": "And he kept",
 "set": "made:399",
 "scene": "made",
 "shot": 399,
-"at": 36.718695652173906,
+"at": 27.185999999999996,
 "pos": 1290,
-"first": 876,
-"frames": 60
+"first": 647,
+"frames": 42
 },
 {
 "line": "He put the medicine",
 "set": "made:400",
 "scene": "made",
 "shot": 400,
-"at": 38.80782608695652,
+"at": 28.503999999999998,
 "pos": 1290,
-"first": 926,
-"frames": 113
+"first": 679,
+"frames": 70
 },
 {
 "line": "from Greek doctors,",
 "set": "made:401",
 "scene": "made",
 "shot": 401,
-"at": 43.070869565217386,
+"at": 30.994999999999997,
 "pos": 1290,
-"first": 1029,
-"frames": 122
+"first": 739,
+"frames": 121
 },
 {
 "line": "Six hundred years",
 "set": "made:402",
 "scene": "made",
 "shot": 402,
-"at": 47.7686956521739,
+"at": 35.620999999999995,
 "pos": 1290,
-"first": 1141,
-"frames": 141
+"first": 850,
+"frames": 108
 },
 {
 "line": "Today no doctor",
 "set": "made:403",
 "scene": "made",
 "shot": 403,
-"at": 53.22130434782608,
+"at": 39.717999999999996,
 "pos": 1290,
-"first": 1272,
-"frames": 102
+"first": 948,
+"frames": 72
 },
 {
 "line": "But look at his",
 "set": "made:404",
 "scene": "made",
 "shot": 404,
-"at": 57.0495652173913,
+"at": 42.276999999999994,
 "pos": 1290,
-"first": 1364,
-"frames": 113
+"first": 1010,
+"frames": 57
 },
 {
 "line": "Does it work",
 "set": "made:405",
 "scene": "made",
 "shot": 405,
-"at": 61.312608695652166,
+"at": 44.24499999999999,
 "pos": 1290,
-"first": 1467,
-"frames": 112
+"first": 1057,
+"frames": 64
 },
 {
 "line": "And test it on",
 "set": "made:406",
 "scene": "made",
 "shot": 406,
-"at": 65.57565217391304,
+"at": 46.50499999999999,
 "pos": 1290,
-"first": 1569,
-"frames": 70
+"first": 1111,
+"frames": 45
 },
 {
 "line": "What is hot for",
 "set": "made:407",
 "scene": "made",
 "shot": 407,
-"at": 68.0995652173913,
+"at": 47.94999999999999,
 "pos": 1290,
-"first": 1629,
-"frames": 152
+"first": 1146,
+"frames": 96
 },
 {
 "line": "The cures got old.",
 "set": "made:408",
 "scene": "made",
 "shot": 408,
-"at": 73.98695652173912,
+"at": 51.53399999999999,
 "pos": 1290,
-"first": 1771,
-"frames": 102
+"first": 1232,
+"frames": 78
 },
 {
 "line": "He had stood in",
 "set": "made:409",
 "scene": "made",
 "shot": 409,
-"at": 77.81521739130433,
+"at": 54.38599999999999,
 "pos": 1290,
-"first": 1863,
-"frames": 191
+"first": 1300,
+"frames": 136
 }
 ],
 "words": [
@@ -211,140 +211,140 @@
 "text": "The king's doctors sent for a teenager.",
 "sub": "أرسل أطباء الملك في طلب فتى.",
 "at": 0.0,
-"secs": 3.393
+"secs": 3.176
 },
 {
 "kind": "line",
 "text": "The king was ill, and they had no answer.",
 "sub": "كان الملك مريضًا، ولم يجدوا جوابًا.",
-"at": 3.713,
-"secs": 4.263
+"at": 3.496,
+"secs": 2.538
 },
 {
 "kind": "line",
 "text": "This was a thousand years ago, in Bukhara.",
 "sub": "كان ذلك قبل ألف عام، في بخارى.",
-"at": 7.977,
-"secs": 3.828
+"at": 6.034,
+"secs": 3.014
 },
 {
 "kind": "line",
 "text": "The boy came, and helped them treat him.",
 "sub": "فحضر الفتى، وشاركهم في مداواته.",
-"at": 11.805,
-"secs": 3.828
+"at": 9.048,
+"secs": 2.533
 },
 {
 "kind": "line",
 "text": "Then one day he asked the king for a favour.",
 "sub": "ثم سأل الملك يومًا شيئًا واحدًا:",
-"at": 15.633,
-"secs": 4.698
+"at": 11.581,
+"secs": 2.386
 },
 {
 "kind": "line",
 "text": "May I go into your library?",
 "sub": "أن يأذن له في دخول دار كتبه.",
-"at": 20.331,
-"secs": 2.959
+"at": 13.967,
+"secs": 2.019
 },
 {
 "kind": "line",
 "text": "Room after room. One subject in each.",
 "sub": "غرف كثيرة، في كل غرفة كتب علم واحد.",
-"at": 23.61,
-"secs": 3.393
+"at": 16.306,
+"secs": 3.459
 },
 {
 "kind": "line",
 "text": "He saw books there that he never saw again.",
 "sub": "ورأى كتبًا لم يرها من قبل، ولا رآها من بعد.",
-"at": 27.003,
-"secs": 4.263
+"at": 19.765,
+"secs": 3.118
 },
 {
 "kind": "line",
 "text": "He grew up. He hid from rulers. He sat in prison.",
 "sub": "كبر، واختبأ من الحكّام، وسُجن في قلعة.",
-"at": 31.586,
-"secs": 5.133
+"at": 23.203,
+"secs": 3.983
 },
 {
 "kind": "line",
 "text": "And he kept writing.",
 "sub": "وظلّ يكتب.",
-"at": 36.719,
-"secs": 2.089
+"at": 27.186,
+"secs": 1.318
 },
 {
 "kind": "line",
 "text": "He put the medicine he knew into five books:",
 "sub": "وجمع ما عرف من الطب في خمسة كتب:",
-"at": 38.808,
-"secs": 4.263
+"at": 28.504,
+"secs": 2.491
 },
 {
 "kind": "line",
 "text": "from Greek doctors, from Muslim doctors, from his own patients.",
 "sub": "عن أطباء اليونان، وعن أطباء المسلمين، وعن مرضاه هو.",
-"at": 43.071,
-"secs": 4.698
+"at": 30.995,
+"secs": 4.626
 },
 {
 "kind": "line",
 "text": "Six hundred years later, students in Europe still learned from them.",
 "sub": "وبعد ستمئة عام، كان طلاب في أوروبا ما زالوا يدرسونها.",
-"at": 47.769,
-"secs": 5.133
+"at": 35.621,
+"secs": 3.777
 },
 {
 "kind": "line",
 "text": "Today no doctor would use most of it.",
 "sub": "اليوم لا يعالج طبيب بأكثر ما فيها.",
-"at": 53.221,
-"secs": 3.828
+"at": 39.718,
+"secs": 2.559
 },
 {
 "kind": "line",
 "text": "But look at his rules for a new medicine.",
 "sub": "لكن انظر إلى قواعده في تجربة الدواء.",
-"at": 57.05,
-"secs": 4.263
+"at": 42.277,
+"secs": 1.968
 },
 {
 "kind": "line",
 "text": "Does it work every time, or was it luck?",
 "sub": "هل يدوم أثره، أم كان مصادفة؟",
-"at": 61.313,
-"secs": 4.263
+"at": 44.245,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "And test it on people.",
 "sub": "ولتكن التجربة على بدن الإنسان،",
-"at": 65.576,
-"secs": 2.524
+"at": 46.505,
+"secs": 1.445
 },
 {
 "kind": "line",
 "text": "What is hot for a man may be cold for a lion.",
 "sub": "فقد يكون حارًّا للإنسان، باردًا للأسد.",
-"at": 68.1,
-"secs": 5.567
+"at": 47.95,
+"secs": 3.264
 },
 {
 "kind": "line",
 "text": "The cures got old. The questions did not.",
 "sub": "شاخت الأدوية، ولم تشخ الأسئلة.",
-"at": 73.987,
-"secs": 3.828
+"at": 51.534,
+"secs": 2.852
 },
 {
 "kind": "line",
 "text": "He had stood in front of a king, and asked to read.",
 "sub": "وقف يومًا أمام ملك، وسأله أن يقرأ.",
-"at": 77.815,
-"secs": 5.567
+"at": 54.386,
+"secs": 3.254
 }
 ]
 }

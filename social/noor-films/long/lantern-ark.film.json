@@ -1,7 +1,7 @@
 {
 "film": "lantern-ark",
 "fps": 24,
-"frames": 2073,
+"frames": 1712,
 "fade": 10,
 "shots": [
 {
@@ -13,282 +13,282 @@
 "pos": 130,
 "ink": "ink",
 "first": 0,
-"frames": 45
+"frames": 49
 },
 {
 "line": "Two ducks. Quack, quack!",
 "set": "felt:201",
 "scene": "felt",
 "shot": 201,
-"at": 1.6543478260869566,
+"at": 1.84,
 "pos": 130,
 "ink": "ink",
-"first": 35,
-"frames": 60
+"first": 39,
+"frames": 54
 },
 {
 "line": "Two snails.",
 "set": "felt:202",
 "scene": "felt",
 "shot": 202,
-"at": 3.743478260869565,
+"at": 3.68,
 "pos": 130,
 "ink": "ink",
-"first": 85,
-"frames": 39
+"first": 83,
+"frames": 35
 },
 {
 "line": "The snails are still coming.",
 "set": "felt:203",
 "scene": "felt",
 "shot": 203,
-"at": 4.96304347826087,
+"at": 4.720000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 114,
-"frames": 78
+"first": 108,
+"frames": 64
 },
 {
 "line": "A girl is playing with her boat.",
 "set": "felt:204",
 "scene": "felt",
 "shot": 204,
-"at": 7.8069565217391315,
+"at": 6.940000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 182,
-"frames": 181
+"first": 162,
+"frames": 126
 },
 {
 "line": "God told Prophet Noah: a big flood is coming.",
 "set": "felt:205",
 "scene": "felt",
 "shot": 205,
-"at": 14.913913043478264,
+"at": 11.8,
 "pos": 130,
 "ink": "ink",
-"first": 353,
-"frames": 112
+"first": 278,
+"frames": 78
 },
 {
 "line": "Build a very big ship!",
 "set": "felt:206",
 "scene": "felt",
 "shot": 206,
-"at": 19.176956521739132,
+"at": 14.620000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 455,
-"frames": 71
+"first": 346,
+"frames": 49
 },
 {
 "line": "Plank, nail. Plank, nail.",
 "set": "felt:207",
 "scene": "felt",
 "shot": 207,
-"at": 21.700869565217392,
+"at": 16.26,
 "pos": 130,
 "ink": "ink",
-"first": 516,
-"frames": 60
+"first": 385,
+"frames": 69
 },
 {
 "line": "People walked past and laughed at him. Ha ha ha!",
 "set": "felt:208",
 "scene": "felt",
 "shot": 208,
-"at": 23.79,
+"at": 18.720000000000002,
 "pos": 130,
 "ink": "ink",
-"first": 566,
-"frames": 123
+"first": 444,
+"frames": 86
 },
 {
 "line": "Plank, nail. Plank, nail.",
 "set": "felt:209",
 "scene": "felt",
 "shot": 209,
-"at": 28.48782608695652,
+"at": 21.880000000000003,
 "pos": 130,
 "ink": "ink",
-"first": 679,
-"frames": 68
+"first": 520,
+"frames": 100
 },
 {
 "line": "Then water came up from the ground.",
 "set": "felt:210",
 "scene": "felt",
 "shot": 210,
-"at": 30.896956521739128,
+"at": 25.640000000000004,
 "pos": 130,
 "ink": "ink",
-"first": 737,
-"frames": 91
+"first": 610,
+"frames": 48
 },
 {
 "line": "And water came down from the sky.",
 "set": "felt:211",
 "scene": "felt",
 "shot": 211,
-"at": 34.29043478260869,
+"at": 27.200000000000003,
 "pos": 130,
 "ink": "ink",
-"first": 818,
-"frames": 99
+"first": 648,
+"frames": 91
 },
 {
 "line": "God said: take two of every kind.",
 "set": "felt:212",
 "scene": "felt",
 "shot": 212,
-"at": 38.003913043478256,
+"at": 30.580000000000002,
 "pos": 130,
 "ink": "ink",
-"first": 907,
-"frames": 92
+"first": 729,
+"frames": 83
 },
 {
 "line": "Big feet. Boom, boom!",
 "set": "felt:213",
 "scene": "felt",
 "shot": 213,
-"at": 41.39739130434782,
+"at": 33.64,
 "pos": 130,
 "ink": "ink",
-"first": 989,
-"frames": 60
+"first": 802,
+"frames": 65
 },
 {
 "line": "Little feet. Tip, tip, tip.",
 "set": "felt:214",
 "scene": "felt",
 "shot": 214,
-"at": 43.48652173913043,
+"at": 35.9,
 "pos": 130,
 "ink": "ink",
-"first": 1039,
-"frames": 70
+"first": 857,
+"frames": 69
 },
 {
 "line": "And the few people who believed came too.",
 "set": "felt:215",
 "scene": "felt",
 "shot": 215,
-"at": 46.01043478260869,
+"at": 38.379999999999995,
 "pos": 130,
 "ink": "ink",
-"first": 1099,
-"frames": 110
+"first": 916,
+"frames": 86
 },
 {
 "line": "In the name of God, off it went!",
 "set": "felt:216",
 "scene": "felt",
 "shot": 216,
-"at": 50.15869565217391,
+"at": 41.54,
 "pos": 130,
 "ink": "ink",
-"first": 1199,
-"frames": 102
+"first": 992,
+"frames": 66
 },
 {
 "line": "The waves were like mountains.",
 "set": "felt:217",
 "scene": "felt",
 "shot": 217,
-"at": 53.98695652173913,
+"at": 43.879999999999995,
 "pos": 130,
 "ink": "ink",
-"first": 1291,
-"frames": 149
+"first": 1048,
+"frames": 130
 },
 {
 "line": "Then God said: earth, drink!",
 "set": "felt:218",
 "scene": "felt",
 "shot": 218,
-"at": 59.789565217391306,
+"at": 48.85999999999999,
 "pos": 130,
 "ink": "ink",
-"first": 1430,
-"frames": 110
+"first": 1168,
+"frames": 103
 },
 {
 "line": "And sky, stop!",
 "set": "felt:219",
 "scene": "felt",
 "shot": 219,
-"at": 63.96782608695652,
+"at": 52.739999999999995,
 "pos": 130,
 "ink": "ink",
-"first": 1530,
-"frames": 50
+"first": 1261,
+"frames": 43
 },
 {
 "line": "And the ship sat down on a mountain.",
 "set": "felt:220",
 "scene": "felt",
 "shot": 220,
-"at": 65.62217391304348,
+"at": 54.13999999999999,
 "pos": 130,
 "ink": "ink",
-"first": 1570,
-"frames": 109
+"first": 1294,
+"frames": 89
 },
 {
 "line": "Everybody out!",
 "set": "felt:221",
 "scene": "felt",
 "shot": 221,
-"at": 69.77043478260869,
+"at": 57.419999999999995,
 "pos": 130,
 "ink": "ink",
-"first": 1669,
-"frames": 40
+"first": 1373,
+"frames": 33
 },
 {
 "line": "Oh. Look who is here.",
 "set": "felt:222",
 "scene": "felt",
 "shot": 222,
-"at": 70.99,
+"at": 58.379999999999995,
 "pos": 130,
 "ink": "ink",
-"first": 1699,
-"frames": 70
+"first": 1396,
+"frames": 46
 },
 {
 "line": "Puff. Puff. Puff.",
 "set": "felt:223",
 "scene": "felt",
 "shot": 223,
-"at": 73.51391304347825,
+"at": 59.85999999999999,
 "pos": 130,
 "ink": "ink",
-"first": 1759,
-"frames": 58
+"first": 1432,
+"frames": 78
 },
 {
 "line": "All right, says the girl. Everybody back in!",
 "set": "felt:224",
 "scene": "felt",
 "shot": 224,
-"at": 75.48826086956521,
+"at": 62.699999999999996,
 "pos": 130,
 "ink": "ink",
-"first": 1807,
-"frames": 102
+"first": 1500,
+"frames": 81
 },
 {
 "line": "And she plays it all again. Just for them.",
 "set": "felt:225",
 "scene": "felt",
 "shot": 225,
-"at": 79.31652173913042,
+"at": 65.67999999999999,
 "pos": 130,
 "ink": "ink",
-"first": 1899,
-"frames": 174
+"first": 1571,
+"frames": 141
 }
 ],
 "words": [
@@ -297,203 +297,203 @@
 "text": "Two lions. Grrr!",
 "sub": "أسدان. غررر!",
 "at": 0.0,
-"secs": 1.654
+"secs": 1.84
 },
 {
 "kind": "line",
 "text": "Two ducks. Quack, quack!",
 "sub": "بطّتان. واك، واك!",
-"at": 1.654,
-"secs": 2.089
+"at": 1.84,
+"secs": 1.84
 },
 {
 "kind": "line",
 "text": "Two snails.",
 "sub": "حلزونان.",
-"at": 3.743,
-"secs": 1.22
+"at": 3.68,
+"secs": 1.04
 },
 {
 "kind": "line",
 "text": "The snails are still coming.",
 "sub": "الحلزونان ما زالا في الطريق.",
-"at": 4.963,
-"secs": 2.524
+"at": 4.72,
+"secs": 1.9
 },
 {
 "kind": "line",
 "text": "A girl is playing with her boat.",
 "sub": "بنت تلعب بسفينتها.",
-"at": 7.807,
-"secs": 3.393
+"at": 6.94,
+"secs": 1.88
 },
 {
 "kind": "line",
 "text": "And this is the story she plays.",
 "sub": "وهذه هي القصة التي تمثّلها.",
-"at": 11.2,
-"secs": 3.393
+"at": 8.82,
+"secs": 2.66
 },
 {
 "kind": "line",
 "text": "God told Prophet Noah: a big flood is coming.",
 "sub": "أخبر الله نبيّه نوحًا عليه السلام أن طوفانًا كبيرًا قادم،",
-"at": 14.914,
-"secs": 4.263
+"at": 11.8,
+"secs": 2.82
 },
 {
 "kind": "line",
 "text": "Build a very big ship!",
 "sub": "وأمره أن يصنع سفينة كبيرة.",
-"at": 19.177,
-"secs": 2.524
+"at": 14.62,
+"secs": 1.64
 },
 {
 "kind": "line",
 "text": "Plank, nail. Plank, nail.",
 "sub": "لوح، ومسمار. لوح، ومسمار.",
-"at": 21.701,
-"secs": 2.089
+"at": 16.26,
+"secs": 2.46
 },
 {
 "kind": "line",
 "text": "People walked past and laughed at him. Ha ha ha!",
 "sub": "وكلما مرّ به الناس سخروا منه. ها ها ها!",
-"at": 23.79,
-"secs": 4.698
+"at": 18.72,
+"secs": 3.16
 },
 {
 "kind": "line",
 "text": "Plank, nail. Plank, nail.",
 "sub": "لوح، ومسمار. لوح، ومسمار.",
-"at": 28.488,
-"secs": 2.089
+"at": 21.88,
+"secs": 3.44
 },
 {
 "kind": "line",
 "text": "Then water came up from the ground.",
 "sub": "ثم تفجّر الماء من الأرض.",
-"at": 30.897,
-"secs": 3.393
+"at": 25.64,
+"secs": 1.56
 },
 {
 "kind": "line",
 "text": "And water came down from the sky.",
 "sub": "وانهمر الماء من السماء.",
-"at": 34.29,
-"secs": 3.393
+"at": 27.2,
+"secs": 3.06
 },
 {
 "kind": "line",
 "text": "God said: take two of every kind.",
 "sub": "وقال الله: احمل فيها من كلٍّ زوجين اثنين.",
-"at": 38.004,
-"secs": 3.393
+"at": 30.58,
+"secs": 3.06
 },
 {
 "kind": "line",
 "text": "Big feet. Boom, boom!",
 "sub": "أقدام كبيرة. بُم، بُم!",
-"at": 41.397,
-"secs": 2.089
+"at": 33.64,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "Little feet. Tip, tip, tip.",
 "sub": "أقدام صغيرة. تِك، تِك، تِك.",
-"at": 43.487,
-"secs": 2.524
+"at": 35.9,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "And the few people who believed came too.",
 "sub": "وركب معه من آمن، وكانوا قليلًا.",
-"at": 46.01,
-"secs": 3.828
+"at": 38.38,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "In the name of God, off it went!",
 "sub": "بسم الله مجراها ومرساها!",
-"at": 50.159,
-"secs": 3.828
+"at": 41.54,
+"secs": 2.34
 },
 {
 "kind": "line",
 "text": "The waves were like mountains.",
 "sub": "وجرت بهم في موج كالجبال.",
-"at": 53.987,
-"secs": 2.524
+"at": 43.88,
+"secs": 1.68
 },
 {
 "kind": "line",
 "text": "Up! And down. Up! And down.",
 "sub": "تصعد، وتنزل. تصعد، وتنزل.",
-"at": 56.511,
-"secs": 2.959
+"at": 45.56,
+"secs": 2.98
 },
 {
 "kind": "line",
 "text": "Then God said: earth, drink!",
 "sub": "ثم قيل: يا أرض ابلعي ماءك،",
-"at": 59.79,
-"secs": 2.524
+"at": 48.86,
+"secs": 2.52
 },
 {
 "kind": "line",
 "text": "Gulp, gulp, gulp.",
 "sub": "بلع، بلع، بلع.",
-"at": 62.313,
-"secs": 1.654
+"at": 51.38,
+"secs": 1.36
 },
 {
 "kind": "line",
 "text": "And sky, stop!",
 "sub": "ويا سماء أقلعي.",
-"at": 63.968,
-"secs": 1.654
+"at": 52.74,
+"secs": 1.4
 },
 {
 "kind": "line",
 "text": "And the ship sat down on a mountain.",
 "sub": "واستوت السفينة على جبل.",
-"at": 65.622,
-"secs": 3.828
+"at": 54.14,
+"secs": 2.96
 },
 {
 "kind": "line",
 "text": "Everybody out!",
 "sub": "ليخرج الجميع!",
-"at": 69.77,
-"secs": 1.22
+"at": 57.42,
+"secs": 0.96
 },
 {
 "kind": "line",
 "text": "Oh. Look who is here.",
 "sub": "أوه. انظروا من وصل.",
-"at": 70.99,
-"secs": 2.524
+"at": 58.38,
+"secs": 1.48
 },
 {
 "kind": "line",
 "text": "Puff. Puff. Puff.",
 "sub": "هفّ. هفّ. هفّ.",
-"at": 73.514,
-"secs": 1.654
+"at": 59.86,
+"secs": 2.52
 },
 {
 "kind": "line",
 "text": "All right, says the girl. Everybody back in!",
 "sub": "تقول البنت: حسنًا. ليعد الجميع إلى السفينة!",
-"at": 75.488,
-"secs": 3.828
+"at": 62.7,
+"secs": 2.98
 },
 {
 "kind": "line",
 "text": "And she plays it all again. Just for them.",
 "sub": "وتعيد القصة كلها من أولها. من أجلهما فقط.",
-"at": 79.317,
-"secs": 4.263
+"at": 65.68,
+"secs": 2.84
 }
 ]
 }

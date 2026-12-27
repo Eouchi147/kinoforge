@@ -31,7 +31,7 @@ def drink(s):
     s.dog(lambda t: dict(head=(.44, 0, .372 + .010 * math.sin(t * 13)), look=1.15 + .04 * math.sin(t * 13), jaw=.2 + .1 * math.sin(t * 13), tongue=.3, drop=.02, tip=.05, tail=.75, wag=.75 * math.sin(t * 9), breath=math.sin(t * 5), ears=.4))
     return lambda t: s.K.look(s.cam, (.62 - .02 * t, -1.10 + .035 * t, .62), (.20, 0, .40), lens=27)
 def rest(s):
-    s.sand(ripple=2.2, at=(.4, 0), dunes=1.5, seed=9); w = s.well(down=2); w.location = (-1.15, 1.35, 0); s.pebbles(60, (-1.6, 2.4), (-.9, 3), 9, .05, [(0, 0, .6), (.7, -.3, .3), (-1.15, 1.35, 1)]); s.sun(222, 30); s.boot(None, at=(.60, -.30, .004), turn=-.5)
+    s.sand(ripple=2.2, at=(.4, 0), dunes=1.5, seed=9); w = s.well(down=2); w.location = (-1.15, 1.35, 0); s.pebbles(60, (-1.6, 2.4), (-.9, 3), 9, .05, [(0, 0, .6), (.7, -.3, .3), (-1.15, 1.35, 1)]); s.sun(222, 30)
     s.dog(lambda t: dict(head=(.42, 0, .45), look=.05, turn=.35 + .1 * math.sin(t * .9), jaw=.12, tail=-.15, wag=.5 * math.sin(t * 5), breath=.6 * math.sin(t * 3), drop=.265, lie=1, feet=[(.42, .075, 0), (.44, -.075, 0), (-.02, .16, 0), (-.04, -.16, 0)]), at=(0, -.1, 0), turn=.2)
     return lambda t: s.K.look(s.cam, (.02 + .02 * t, -1.30 + .03 * t, .74), (.20, .2, .38), lens=27)
 SHOTS = {'road': (W, H, 3.8, road), 'mouth': (W, H, 3.6, mouth), 'deep': (W, H, 4.2, deep), 'lick': (W, H, 4.4, lick), 'pant': (W, H, 3.8, pant), 'leave': (W, 660, 8, leave), 'again': (W, 780, 8, again), 'rim': (W, H, 6, rim), 'drink': (W, H, 4.2, drink), 'rest': (W, H, 5.4, rest)}

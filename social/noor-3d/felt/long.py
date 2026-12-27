@@ -1,4 +1,4 @@
-# Papa is a mountain (numbers 460 to 479). Today: a big round back of blue wool that a little one climbs; never more than the back. The night long ago: a mosque of palm trunks, mats in rows, a lamp, and one very small pair of shoes; nobody is shown.
+# Papa is a mountain (numbers 460 to 479). Today: a big round back of blue wool that a little one climbs; never more than the back. The night long ago: a mosque of palm trunks, its lamps, the stars over its roof of leaves; nobody is shown, nothing stands for anybody.
 @stage
 def lg(b, K):
     S = Box(b, K); S.light('room', (0, 0, .9)); S.room('#d5d3ba', win=(1.75, 2.05), rug=None, dots='#eee9d2', paper='stripes', floor=('#c0a07a', '#a98660')); S.wsky.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = lin('#ffb978'); r = np.random.default_rng(3); bo = rabbit(S, '#b98a5e', dress='gold', who='boy', k=1); g = rabbit(S, k=0); pa = rabbit(S, '#a97a4e', dress='#3f6f92', who='papa', k=2)
@@ -33,22 +33,19 @@ def lm(b, K):
         for y in (1.6, 4.2): S.merge('trk', [rod([(x, y, 0), (x + .03, y, 3.3)], .17)] + [tube([(x + .185 * math.cos(a), y + .185 * math.sin(a), z + .05 * math.sin(a * 3)) for a in np.linspace(0, 6.283, 22)], .034, 6) for z in np.arange(.15, 3.2, .17)], tr)
     S.merge('beam', [rod([(-3.2, y, 3.36), (3.2, y, 3.36)], .11) for y in (1.6, 4.2)] + [rod([(x, 1.3, 3.5), (x, 5.2, 3.5)], .07) for x in np.arange(-3., 3.1, .75)], tr)
     for i in range(34): x = -3.1 + 6.2 * ((i * .618) % 1); y = r.uniform(1.4, 4.9); a = r.uniform(-.5, .5) + (math.pi if i % 2 else 0); L_ = r.uniform(1.0, 1.4); t_ = np.linspace(0, 1, 26); C = np.stack([x + L_ * t_ * math.cos(a), y + L_ * t_ * math.sin(a), 3.62 + .06 * np.sin(t_ * 3)], 1); S.merge('frond', [(np.stack([C[k], C[k] + A([.03, .03, 0]), C[k] + A([math.cos(a + s * 1.0), math.sin(a + s * 1.0), -.25]) * .34 * math.sin(math.pi * min(1, .15 + t_[k] * .85)) ** .6], 0), A([[0, 1, 2]])) for k in range(2, 26) for s in (-1, 1)], ('#5f7a3a', '#6f8a45', '#7f8a4a')[i % 3], smooth=False)
-    mw = [S.wood('#d9bf86', .8), S.wood('#c7a868', .8)]; mats = []
-    def mat(x, y, k=1., c='coral'): e = K.empty('mat', (x, y, .02)); [K.box('ms', (.052, 1.15, .016), mw[i % 2], .005, par=e, loc=(-.36 + .06 * i, 0, 0)) for i in range(13)]; [S.stitches([(u_, s * .52, .012) for u_ in np.linspace(-.36, .36, 9)], c, .08, .4, .010, par=e) for s in (-1, 1)]; e.scale = (k,) * 3; return e
-    front = mat(0, 1.0, 1.05); [mat(-2.1 + .84 * i, -.95 - 1.5 * j) for i in range(6) for j in range(2)]
-    def shoe(x, y, a, k, c): e = K.empty('shoe', (x, y, .03)); K.flat('sole', [[(.085 * math.cos(q) * (1 + .18 * math.sin(q)), .19 * math.sin(q)) for q in np.linspace(0, 6.283, 30, endpoint=False)]], .028, .01, S.felt('#8a5f3a'), par=e); S.merge('strp', [tube(bez((-.08, -.02, .02), (0, .07, .16), (.08, -.02, .02)), .018, 6), tube([(0, .12, .02), (0, .05, .09)], .012, 6)], c, par=e); e.rotation_euler = (0, 0, a); e.scale = (k,) * 3; return e
-    tiny = [shoe(.62 + s * .09, .62, s * .10, .82, 'coral') for s in (-1, 1)]; row = [shoe(-2.4 + .52 * i + s * .11, -3.05 + .05 * math.sin(i * 2), .1 * math.sin(i * 3), 1.15, ('brown', 'olive', 'plum')[i % 3]) for i in range(10) for s in (-1, 1)]; e = K.empty('hang', (.0, 1.6, 2.35)); S.merge('rp', [tube([(0, 0, .55), (0, 0, 1.0)], .012, 5)], 'linen', par=e); LA = S.lamp((0, 0, 0), .55, 1., 120, par=e); mo = S.moon((-1.6, 12.5, 7.2), .85, .35, 2.2); bd = bird(S, '#c98a5a', 'linen', 2, size=.42); bl = K.area((.1, -.6, 4.1), (-.42, 1.4, 3.6), .5, 0, '#ffd0a0'); bl.visible_camera = False
-    def base(t): e.rotation_euler = (.03 * math.sin(t * 1.1), .05 * math.sin(t * .9), 0); bd.at(0, -20); bd.fold(); bl.data.energy = 0; [(setattr(o, 'location', (.62 + s * .09, .62, .03)), setattr(o, 'rotation_euler', (0, 0, s * .10))) for o, s in zip(tiny, (-1, 1))]; mo.location = (-1.6, 12.5, 7.2); LA['p'].data.energy = 120 * (1 + .04 * math.sin(t * 9)); S.drift(t)
-    return dict(S=S, base=base, tiny=tiny, mo=mo, bd=bd, bl=bl, LA=LA, e=e)
+    e = K.empty('hang', (.0, 1.6, 2.35)); S.merge('rp', [tube([(0, 0, .55), (0, 0, 1.0)], .012, 5)], 'linen', par=e); LA = S.lamp((0, 0, 0), .46, 1., 60, par=e); LB = []
+    for x, y, z in ((-1.62, 1.6, 2.35), (1.62, 1.6, 2.35), (-.80, 4.0, 2.40), (.80, 4.0, 2.40)): h = K.empty('hang', (x, y, z)); S.merge('rp', [tube([(0, 0, .46), (0, 0, 1.0)], .012, 5)], 'linen', par=h); LB.append((h, S.lamp((0, 0, 0), .46, 1., 50, par=h)))
+    bl = K.area((.1, -.6, 4.1), (-.42, 1.4, 3.6), .5, 0, '#ffd0a0'); bl.visible_camera = False
+    def base(t): e.rotation_euler = (.03 * math.sin(t * 1.1), .05 * math.sin(t * .9), 0); bl.data.energy = 0; [setattr(h, 'rotation_euler', (.03 * math.sin(t * 1.1 + i), .05 * math.sin(t * .9 + i * 1.7), 0)) for i, (h, q) in enumerate(LB)]; LA['p'].data.energy = 60 * (1 + .04 * math.sin(t * 9)); S.drift(t)
+    return dict(S=S, base=base, bl=bl, LA=LA, LB=LB, e=e)
 V(466, 'lm', ((.3, -5.2, 1.6), (0, 1.5, 1.75)), ((.1, -4.2, 1.5), (0, 1.5, 1.7)), focus=(0, 1.2, 1.), secs=3.2)
-V(467, 'lm', ((.1, -2.4, 1.1), (.05, 1.2, 1.35)), ((.25, -1.6, .85), (.2, 1.2, 1.02)), focus=(.4, .9, .2), secs=3.6)
-def _f(T, t, u, L): T['mo'].location = (mix(-2.9, 2.6, u), 12.5, 7.0 + .8 * math.sin(math.pi * u)); T['mo'].rotation_euler = (0, 0, 0)
-V(468, 'lm', ((0, -4.6, 1.45), (0, 1.5, 2.0)), ((0, -4.3, 1.45), (0, 1.5, 2.0)), focus=(0, 1.5, 1.6), secs=4.4, step=2, f=_f)
-def _f(T, t, u, L): b_ = T['bd'].at(-.42, 1.40, 3.42, US + .3); T['bl'].data.energy = 16; o = ease(.25, .4, u); b_.eyes_(1 - o, 9.1); b_.h.rotation_euler = (.3 * o * math.sin(t * 2), .55 * o, .35 * o)
-V(469, 'lm', ((-.35, -1.6, 2.7), (-.38, 1.5, 3.25)), ((-.36, -.9, 3.05), (-.40, 1.5, 3.42)), focus=(-.42, 1.40, 3.6), secs=2.4, f=_f)
-V(470, 'lm', ((.45, -1.3, .75), (.35, 1.1, .92)), ((.5, -.75, .55), (.5, 1.1, .62)), focus=(.62, .62, .1), secs=2.8)
-V(471, 'lm', ((-.5, -5.6, .85), (-.2, 0, 1.15)), ((.3, -5.5, .85), (.1, 0, 1.12)), focus=(0, -3.0, .1), secs=3.)
-V(472, 'lm', ((1.1, -1.0, .62), (.5, 1.2, .78)), ((.75, -.9, .60), (.45, 1.2, .75)), focus=(.62, .62, .1), secs=4.)
-def _f(T, t, u, L): [(setattr(o, 'location', (.62 + s * .09 - .05 * u, .62 - .10 * math.floor(u * 6) * 1. - 0, .03 + .10 * max(0, math.sin(math.pi * ((u * 6) % 1))) * (int(u * 6) % 2 == (s > 0)))),) for o, s in zip(T['tiny'], (-1, 1))]
-V(473, 'lm', ((.55, -1.9, .75), (.45, 1.2, .95)), ((.50, -2.2, .80), (.45, 1.2, 1.0)), focus=(.6, .4, .1), secs=1.8, step=2, f=_f)
+V(467, 'lm', ((-.5, -.9, 1.75), (-.15, 1.6, 2.35)), ((.1, -.6, 1.85), (.0, 1.6, 2.42)), focus=(0, 1.6, 2.5), secs=3.6)
+V(468, 'lm', ((-1.3, -4.0, 1.35), (-1.0, 1.5, 1.9)), ((1.3, -4.0, 1.35), (1.0, 1.5, 1.9)), focus=(0, 1.6, 1.8), secs=4.4)
+def _f(T, t, u, L): T['bl'].data.energy = 16
+V(469, 'lm', ((-.35, -2.4, 1.6), (-.30, 1.0, 3.55)), ((-.30, -1.9, 1.7), (-.25, 1.0, 3.75)), stop=0, secs=2.4, f=_f)
+V(470, 'lm', ((1.0, -1.2, 1.25), (1.05, 1.6, 1.85)), ((1.15, -.6, 1.45), (1.25, 1.6, 2.15)), focus=(1.6, 1.6, 2.5), secs=2.8)
+def _f(T, t, u, L): [setattr(h, 'rotation_euler', (.16 * math.sin(t * 4 + i) * (1 - .6 * u), .20 * math.sin(t * 3.6 + i * 1.7) * (1 - .6 * u), 0)) for i, (h, q) in enumerate(T['LB'] + [(T['e'], 0)])]
+V(471, 'lm', ((-.3, -4.6, .75), (-.1, 1.5, 1.55)), ((.2, -4.3, .75), (.1, 1.5, 1.55)), focus=(0, 1.6, 1.8), secs=3., step=2, f=_f)
+V(472, 'lm', ((-1.5, -1.0, 1.1), (-.9, 3.0, 2.0)), ((-.9, -.4, 1.2), (-.5, 3.4, 2.05)), focus=(-.8, 4.0, 2.5), secs=4.)
+V(473, 'lm', ((.05, .2, 2.35), (.0, 1.6, 2.72)), ((.02, .5, 2.42), (.0, 1.6, 2.68)), focus=(0, 1.5, 2.6), secs=1.8)
 V(474, 'lm', ((.0, -3.0, 1.0), (.05, 1.5, 1.3)), ((.0, -5.6, 1.7), (0, 1.5, 1.72)), focus=(0, 1.0, .8), secs=3.)

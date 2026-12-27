@@ -1,7 +1,7 @@
 {
 "film": "made-surgery",
 "fps": 24,
-"frames": 2149,
+"frames": 1539,
 "fade": 10,
 "shots": [
 {
@@ -12,267 +12,267 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 76
+"frames": 49
 },
 {
 "line": "the doctor may close",
 "set": "made:601",
 "scene": "made",
 "shot": 601,
-"at": 2.958695652173913,
+"at": 1.827,
 "pos": 1290,
-"first": 66,
-"frames": 102
+"first": 39,
+"frames": 52
 },
 {
 "line": "that disappears by itself.",
 "set": "made:602",
 "scene": "made",
 "shot": 602,
-"at": 6.78695652173913,
+"at": 3.585,
 "pos": 1290,
-"first": 158,
-"frames": 60
+"first": 81,
+"frames": 56
 },
 {
 "line": "Who thinks of that?",
 "set": "made:603",
 "scene": "made",
 "shot": 603,
-"at": 8.876086956521739,
+"at": 5.49,
 "pos": 1290,
-"first": 208,
-"frames": 68
+"first": 127,
+"frames": 57
 },
 {
 "line": "A doctor near Cordoba,",
 "set": "made:604",
 "scene": "made",
 "shot": 604,
-"at": 11.285217391304348,
+"at": 7.462000000000001,
 "pos": 1290,
-"first": 266,
-"frames": 102
+"first": 174,
+"frames": 90
 },
 {
 "line": "He has a patient",
 "set": "made:605",
 "scene": "made",
 "shot": 605,
-"at": 15.113478260869567,
+"at": 10.796000000000001,
 "pos": 1290,
-"first": 358,
-"frames": 112
+"first": 254,
+"frames": 68
 },
 {
 "line": "You can sew it.",
 "set": "made:606",
 "scene": "made",
 "shot": 606,
-"at": 19.376521739130435,
+"at": 13.203000000000001,
 "pos": 1290,
-"first": 460,
-"frames": 60
+"first": 312,
+"frames": 37
 },
 {
 "line": "But how do you",
 "set": "made:607",
 "scene": "made",
 "shot": 607,
-"at": 21.465652173913043,
+"at": 14.354000000000001,
 "pos": 1290,
-"first": 510,
-"frames": 120
+"first": 339,
+"frames": 77
 },
 {
 "line": "You don't.",
 "set": "made:608",
 "scene": "made",
 "shot": 608,
-"at": 26.04869565217391,
+"at": 17.143,
 "pos": 1290,
-"first": 620,
-"frames": 39
+"first": 406,
+"frames": 34
 },
 {
 "line": "He used a thread",
 "set": "made:609",
 "scene": "made",
 "shot": 609,
-"at": 27.268260869565218,
+"at": 18.132,
 "pos": 1290,
-"first": 649,
-"frames": 123
+"first": 430,
+"frames": 78
 },
 {
 "line": "And the body slowly",
 "set": "made:610",
 "scene": "made",
 "shot": 610,
-"at": 31.96608695652174,
+"at": 20.979000000000003,
 "pos": 1290,
-"first": 762,
-"frames": 99
+"first": 498,
+"frames": 90
 },
 {
 "line": "Then he did something",
 "set": "made:611",
 "scene": "made",
 "shot": 611,
-"at": 35.67956521739131,
+"at": 24.302000000000003,
 "pos": 1290,
-"first": 851,
-"frames": 113
+"first": 578,
+"frames": 80
 },
 {
 "line": "He drew his tools,",
 "set": "made:612",
 "scene": "made",
 "shot": 612,
-"at": 39.942608695652176,
+"at": 27.217000000000002,
 "pos": 1290,
-"first": 954,
-"frames": 91
+"first": 648,
+"frames": 68
 },
 {
 "line": "About two hundred.",
 "set": "made:613",
 "scene": "made",
 "shot": 613,
-"at": 43.33608695652174,
+"at": 29.624000000000002,
 "pos": 1290,
-"first": 1035,
-"frames": 50
+"first": 706,
+"frames": 41
 },
 {
 "line": "Small knives. Hooks. Scissors.",
 "set": "made:614",
 "scene": "made",
 "shot": 614,
-"at": 44.990434782608695,
+"at": 30.901000000000003,
 "pos": 1290,
-"first": 1075,
-"frames": 60
+"first": 737,
+"frames": 85
 },
 {
 "line": "A spoon to hold",
 "set": "made:615",
 "scene": "made",
 "shot": 615,
-"at": 47.079565217391306,
+"at": 34.062000000000005,
 "pos": 1290,
-"first": 1125,
-"frames": 99
+"first": 812,
+"frames": 74
 },
 {
 "line": "You have seen some",
 "set": "made:616",
 "scene": "made",
 "shot": 616,
-"at": 50.79304347826087,
+"at": 36.715,
 "pos": 1290,
-"first": 1214,
-"frames": 81
+"first": 876,
+"frames": 48
 },
 {
 "line": "They are still in",
 "set": "made:617",
 "scene": "made",
 "shot": 617,
-"at": 53.751739130434785,
+"at": 38.290000000000006,
 "pos": 1290,
-"first": 1285,
-"frames": 89
+"first": 914,
+"frames": 65
 },
 {
 "line": "Why did he draw",
 "set": "made:618",
 "scene": "made",
 "shot": 618,
-"at": 57.0304347826087,
+"at": 40.598000000000006,
 "pos": 1290,
-"first": 1364,
-"frames": 70
+"first": 969,
+"frames": 46
 },
 {
 "line": "Because he had seen",
 "set": "made:619",
 "scene": "made",
 "shot": 619,
-"at": 59.55434782608696,
+"at": 42.069,
 "pos": 1290,
-"first": 1424,
-"frames": 102
+"first": 1005,
+"frames": 76
 },
 {
 "line": "He wrote: do not",
 "set": "made:620",
 "scene": "made",
 "shot": 620,
-"at": 63.38260869565218,
+"at": 44.832,
 "pos": 1290,
-"first": 1516,
-"frames": 71
+"first": 1071,
+"frames": 45
 },
 {
 "line": "until you know what",
 "set": "made:621",
 "scene": "made",
 "shot": 621,
-"at": 65.90652173913044,
+"at": 46.276,
 "pos": 1290,
-"first": 1577,
-"frames": 102
+"first": 1106,
+"frames": 65
 },
 {
 "line": "And he called his",
 "set": "made:622",
 "scene": "made",
 "shot": 622,
-"at": 69.73478260869565,
+"at": 48.599000000000004,
 "pos": 1290,
-"first": 1669,
-"frames": 99
+"first": 1161,
+"frames": 84
 },
 {
 "line": "Doctors in Europe learned",
 "set": "made:623",
 "scene": "made",
 "shot": 623,
-"at": 73.44826086956522,
+"at": 51.67100000000001,
 "pos": 1290,
-"first": 1758,
-"frames": 91
+"first": 1235,
+"frames": 56
 },
 {
 "line": "for about five hundred",
 "set": "made:624",
 "scene": "made",
 "shot": 624,
-"at": 76.84173913043479,
+"at": 53.581,
 "pos": 1290,
-"first": 1839,
-"frames": 78
+"first": 1281,
+"frames": 77
 },
 {
 "line": "He wanted to leave",
 "set": "made:625",
 "scene": "made",
 "shot": 625,
-"at": 79.68565217391304,
+"at": 56.36000000000001,
 "pos": 1290,
-"first": 1907,
-"frames": 102
+"first": 1348,
+"frames": 71
 },
 {
 "line": "And a thread that",
 "set": "made:626",
 "scene": "made",
 "shot": 626,
-"at": 83.51391304347825,
+"at": 58.898,
 "pos": 1290,
-"first": 1999,
-"frames": 150
+"first": 1409,
+"frames": 130
 }
 ],
 "words": [
@@ -281,189 +281,189 @@
 "text": "If you ever have an operation,",
 "sub": "إن أُجريت لك عملية يومًا،",
 "at": 0.0,
-"secs": 2.959
+"secs": 1.827
 },
 {
 "kind": "line",
 "text": "the doctor may close you with a thread",
 "sub": "فقد يخيط الطبيب جرحك بخيط",
-"at": 2.959,
-"secs": 3.828
+"at": 1.827,
+"secs": 1.758
 },
 {
 "kind": "line",
 "text": "that disappears by itself.",
 "sub": "يختفي من تلقاء نفسه.",
-"at": 6.787,
-"secs": 2.089
+"at": 3.585,
+"secs": 1.905
 },
 {
 "kind": "line",
 "text": "Who thinks of that?",
 "sub": "من الذي يفكّر في هذا؟",
-"at": 8.876,
-"secs": 2.089
+"at": 5.49,
+"secs": 1.652
 },
 {
 "kind": "line",
 "text": "A doctor near Cordoba, a thousand years ago.",
 "sub": "طبيب قرب قرطبة، قبل ألف عام.",
-"at": 11.285,
-"secs": 3.828
+"at": 7.462,
+"secs": 3.334
 },
 {
 "kind": "line",
 "text": "He has a patient with a wound deep inside.",
 "sub": "عنده مريض بجرح عميق في بطنه.",
-"at": 15.113,
-"secs": 4.263
+"at": 10.796,
+"secs": 2.407
 },
 {
 "kind": "line",
 "text": "You can sew it.",
 "sub": "يمكنك أن تخيطه.",
-"at": 19.377,
-"secs": 2.089
+"at": 13.203,
+"secs": 1.151
 },
 {
 "kind": "line",
 "text": "But how do you take the thread out again?",
 "sub": "لكن كيف تُخرج الخيط بعد ذلك؟",
-"at": 21.466,
-"secs": 4.263
+"at": 14.354,
+"secs": 2.469
 },
 {
 "kind": "line",
 "text": "You don't.",
 "sub": "لا تُخرجه.",
-"at": 26.049,
-"secs": 1.22
+"at": 17.143,
+"secs": 0.989
 },
 {
 "kind": "line",
 "text": "He used a thread made from the gut of animals.",
 "sub": "استعمل خيطًا من أمعاء الحيوان.",
-"at": 27.268,
-"secs": 4.698
+"at": 18.132,
+"secs": 2.847
 },
 {
 "kind": "line",
 "text": "And the body slowly takes it away.",
 "sub": "والجسم يذيبه ببطء.",
-"at": 31.966,
-"secs": 3.393
+"at": 20.979,
+"secs": 3.003
 },
 {
 "kind": "line",
 "text": "Then he did something very few doctors had done.",
 "sub": "ثم فعل ما لم يفعله إلا قليل من الأطباء.",
-"at": 35.68,
-"secs": 4.263
+"at": 24.302,
+"secs": 2.915
 },
 {
 "kind": "line",
 "text": "He drew his tools, one by one.",
 "sub": "رسم أدواته، واحدة واحدة.",
-"at": 39.943,
-"secs": 3.393
+"at": 27.217,
+"secs": 2.407
 },
 {
 "kind": "line",
 "text": "About two hundred.",
 "sub": "نحو مئتي أداة.",
-"at": 43.336,
-"secs": 1.654
+"at": 29.624,
+"secs": 1.277
 },
 {
 "kind": "line",
 "text": "Small knives. Hooks. Scissors.",
 "sub": "مشارط صغيرة، وخطاطيف، ومقصّات.",
-"at": 44.99,
-"secs": 2.089
+"at": 30.901,
+"secs": 3.161
 },
 {
 "kind": "line",
 "text": "A spoon to hold the tongue down.",
 "sub": "وملعقة تُنزل اللسان.",
-"at": 47.08,
-"secs": 3.393
+"at": 34.062,
+"secs": 2.333
 },
 {
 "kind": "line",
 "text": "You have seen some of these.",
 "sub": "لقد رأيت بعضها.",
-"at": 50.793,
-"secs": 2.959
+"at": 36.715,
+"secs": 1.575
 },
 {
 "kind": "line",
 "text": "They are still in the hospital.",
 "sub": "ما زالت في المستشفيات.",
-"at": 53.752,
-"secs": 2.959
+"at": 38.29,
+"secs": 1.988
 },
 {
 "kind": "line",
 "text": "Why did he draw them?",
 "sub": "لماذا رسمها؟",
-"at": 57.03,
-"secs": 2.524
+"at": 40.598,
+"secs": 1.471
 },
 {
 "kind": "line",
 "text": "Because he had seen bad doctors hurt people.",
 "sub": "لأنه رأى أطباء سيّئين يؤذون الناس.",
-"at": 59.554,
-"secs": 3.828
+"at": 42.069,
+"secs": 2.763
 },
 {
 "kind": "line",
 "text": "He wrote: do not cut",
 "sub": "وكتب: لا تُقدم على القطع",
-"at": 63.383,
-"secs": 2.524
+"at": 44.832,
+"secs": 1.444
 },
 {
 "kind": "line",
 "text": "until you know what is under the skin.",
 "sub": "حتى تعرف ما تحت الجلد.",
-"at": 65.907,
-"secs": 3.828
+"at": 46.276,
+"secs": 2.323
 },
 {
 "kind": "line",
 "text": "And he called his students: my children.",
 "sub": "وكان ينادي تلاميذه: يا بنيّ.",
-"at": 69.735,
-"secs": 3.393
+"at": 48.599,
+"secs": 2.752
 },
 {
 "kind": "line",
 "text": "Doctors in Europe learned from his book",
 "sub": "تعلّم أطباء أوروبا من كتابه",
-"at": 73.448,
-"secs": 3.393
+"at": 51.671,
+"secs": 1.91
 },
 {
 "kind": "line",
 "text": "for about five hundred years.",
 "sub": "نحو خمسمئة عام.",
-"at": 76.842,
-"secs": 2.524
+"at": 53.581,
+"secs": 2.459
 },
 {
 "kind": "line",
 "text": "He wanted to leave less pain behind him.",
 "sub": "أراد أن يترك خلفه ألمًا أقلّ.",
-"at": 79.686,
-"secs": 3.828
+"at": 56.36,
+"secs": 2.538
 },
 {
 "kind": "line",
 "text": "And a thread that nobody would ever see.",
 "sub": "وخيطًا لن يراه أحد.",
-"at": 83.514,
-"secs": 3.828
+"at": 58.898,
+"secs": 3.034
 }
 ]
 }

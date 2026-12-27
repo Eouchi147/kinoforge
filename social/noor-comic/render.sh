@@ -1,6 +1,15 @@
 #!/bin/bash
 # render.sh <film.py> <out.mp4> [processes]: films every panel as ink, then draws the comic page in pieces side by side and joins them without loss (K: how large the panels are filmed)
 export NUMBA_NUM_THREADS=1; set -e; f=$(realpath "$1"); o=$(realpath -m "$2"); p=${3:-4}; cd "$(dirname "$(realpath "$0")")"; d=$(mktemp -d); mkdir "$d/ink"
+if [ "$(basename "$f")" = well.py ]; then  # the first comic keeps its own page and its own times: shoot.py films its panels, page.py draws the page
+  for q in "road drink lick deep pant" "rim rest mouth" "leave" "again"; do for k in $q; do python3 shoot.py "$f" $k "$d/ink" all "${K:-.75}" --ink; done > "$d/ink-${q%% *}.log" 2>&1 < /dev/null & done; wait; n=$(python3 -c "import page, sys; print(round(page.load(sys.argv[1]).TOTAL * page.FPS))" "$f")
+  python3 - "$f" "$d/ink" <<'P'
+import sys; from pathlib import Path; import page
+for k, v in page.load(sys.argv[1]).SHOTS.items(): b = len(list(Path(sys.argv[2]).glob(k + '-*.png'))); assert b == round(v[2] * 12), f'{k}: {b} pictures of {round(v[2] * 12)}'
+P
+  for i in $(seq 0 $((p - 1))); do python3 page.py "$f" "$d/ink" "$d/$i.mp4" $((n * i / p)) $((n * (i + 1) / p)) > "$d/$i.log" 2>&1 & done; wait
+  for i in $(seq 0 $((p - 1))); do [ -s "$d/$i.mp4" ] || { echo "piece $i is missing"; tail -3 "$d/$i.log"; exit 1; }; echo "file $d/$i.mp4"; done > "$d/l"; ffmpeg -v error -y -f concat -safe 0 -i "$d/l" -c copy "$o"; rm -r "$d"; exit 0
+fi
 python3 story.py "$f" - plan 2> /dev/null | tail -1 > "$d/plan.json"; n=$(python3 story.py "$f" - plan 2>&1 > /dev/null | sed -n 's/^total \([0-9.]*\) .*/\1/p' | python3 -c "print(round(float(input()) * 24))")
 python3 - "$d/plan.json" > "$d/two" <<'P'
 import json, sys
