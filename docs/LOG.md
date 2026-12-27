@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films: the palm town in the second year for The Wells of Badr, ten pictures, built and sent. Cost 0.
 - Noor long films: horses in the sea, the ring of men, the open house and the market with what was taken (The Wells of Badr) built and sent; the rain sent again, its first drawn picture had no drops. Cost 0.
 - Noor long films: the wells of Badr with seventy camels, and the night of rain before the battle (films/rain.py: streaks, splashes, rings on water, wet sand, puddles) built and sent to the free machines. Cost 0.
 - Noor long films: The Wells of Badr cut to 107 pictures (films/badr.txt), The Road got its names and numbers (films/road.over.json); first places of Badr built from finished sets: old map with the caravan and its rider, the caravan, the army with its night camp. Cost 0.
