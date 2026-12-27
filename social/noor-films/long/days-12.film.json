@@ -176,9 +176,9 @@
 },
 {
 "line": "One of them said:",
-"set": "house:9",
-"scene": "house",
-"shot": 9,
+"set": "r_palms:5",
+"scene": "r_palms",
+"shot": 5,
 "at": 40.587,
 "pos": 330,
 "first": 969,

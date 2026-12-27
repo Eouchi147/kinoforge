@@ -26,5 +26,7 @@ if a[0] == 'story':
     write('story-' + f, a[4] if len(a) > 4 else f'drawn-story-{f}.mp4', 24, round(N['end'] * 24), round(O['end'] * 24), [(w[k] - M, w[k + 1] + M) for k in ch], back)
 else:
     e, f, frm = a[1:4]; fps = 24 if e in ('montage', 'story', 'window', 'thread', 'comic', 'manual') else 30; W = json.load(open(f'{H}/warp/{e}-{f}.json')); L, o0 = W['warp'], float(json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=nb_frames', '-of', 'json', frm if os.path.exists(frm) else f'https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/{frm}'], capture_output=True, text=True).stdout)['streams'][0]['nb_frames'])
-    d = L[-1][0] - L[-1][1]; first, last = L[0][0], L[-1][0]; n = round(o0 + d * fps)
-    write(f'{e}-{f}', os.path.basename(frm), fps, n, int(o0), [(first - .1, last + .1)] + [tuple(map(float, x.split('-'))) for x in (a[4].split(',') if len(a) > 4 else [])], lambda q: q - round((first - L[0][1]) * fps) if q < first * fps else min(int(o0) - 1, q - round(d * fps)))
+    d = L[-1][0] - L[-1][1]; n = round(o0 + d * fps); V = [(L[i][0], L[i + 1][0]) for i in range(len(L) - 1) if abs((L[i + 1][0] - L[i][0]) - (L[i + 1][1] - L[i][1])) > .002]  # the stretches with another pace: the verses (in 'creations' the reciter's name stays a moment longer)
+    def back(q):  # outside them the picture only comes earlier or later
+        t = q / fps; i = max(j for j in range(len(L)) if L[j][0] <= t + 1e-6); return min(int(o0) - 1, max(0, q - round((L[i][0] - L[i][1]) * fps)))
+    write(f'{e}-{f}', os.path.basename(frm), fps, n, int(o0), [(x - 1, y + (2 if e == 'creations' else 1)) for x, y in V] + [tuple(map(float, x.split('-'))) for x in (a[4].split(',') if len(a) > 4 else [])], back)

@@ -8,6 +8,7 @@ q = importlib.util.spec_from_file_location('lantern2_', D + '/lantern2/blender.p
 T = json.load(open(H + '/time.json')); st, w = T['st'], T['w']; DURATION = T['end']; SETTINGS = dict(L2.SETTINGS); lz, key = L2.lz, L2.key; A = np.array
 NEST = A([-3.0, 1.3, 2.35]); BAG = A([4.6, .15, 0.]); DUSK = w[6][-1] + 1.0; LOW = .155
 GO = w[0][9] - .1; BACK = w[2][0] - .3  # the mother leaves; she comes home
+ASIDE = w[3][13]  # the riding animals walk away to graze
 TAKEN = w[1][7]; GIVEN = w[5][-1] + .3  # both moments happen away from the camera
 RIM = NEST + (.62, -.34, .52)
 def fly(t):
@@ -83,10 +84,16 @@ def camera(t):
          (w[3][3], (b + (-1.4, -6.6, 1.7), b + (.1, .8, 3.3), 25, b + (0, 0, 2))), (w[3][7], (b + (-1.1, -6.6, 1.6), b + (.1, .8, 3.3), 25, b + (0, 0, 2))), (w[3][10], (b + (-1.0, -5.0, 1.3), b + (0, .4, 2.45), 27, b + (0, 0, 2.1))), (st[4] - .3, (b + (-.6, -4.4, 1.3), b + (0, .4, 2.45), 28, b + (0, 0, 2.1))),
          (w[4][4], (b + (.6, -6.7, 1.9), b + (0, 1.6, 3.9), 21, b + (0, 0, 2))), (st[5] - .4, (b + (.2, -6.4, 1.8), b + (0, 1.6, 3.8), 21, b + (0, 0, 2))), (st[5] + .9, (b + (-1.4, -4.1, 1.2), b + (-.45, .2, 1.65), 28, b + (-1.3, -.3, .7))), (GIVEN - .2, (b + (-1.0, -3.5, 1.1), b + (-.45, .2, 1.5), 28, b + (-1.3, -.3, .7))),
          (w[6][6], (n + (.7, -3.5, 1.1), n + (.25, 0, .80), 31, n + (0, -.3, .2))), (w[6][-1] + .4, (n + (.3, -2.9, 1.0), n + (.10, 0, .62), 33, n + (0, -.2, .3))), (st[7] + .3, (n + (.5, -4.4, .30), n + (.30, 0, .55), 29, n + (0, -.2, .3))), (DURATION, (n + (.6, -4.9, .10), n + (.35, 0, .95), 28, n + (0, -.2, .3)))]
+    # the narrator speaks about the Prophet: only the mother, her chicks, the empty nest and the hills, no riding animal, no tent and no sun in the picture
+    N = [(st[4], (b + (3.7, -4.5, 1.5), b + (-1.7, .5, 2.35), 30, b + (0, 0, 2))), (st[5] - .4, (b + (3.6, -4.2, 1.4), b + (-1.7, .5, 2.25), 30, b + (0, 0, 2))), (st[5] + .9, (b + (3.3, -3.3, 1.15), b + (-1.35, .3, 1.45), 30, b + (-.6, -.3, .7))), (GIVEN - .2, (b + (3.1, -3.0, 1.05), b + (-1.35, .3, 1.35), 30, b + (-.6, -.3, .7))), K[-4]]
     t = max(t, 1e-4)
-    for (a, x), (b_, y) in zip(K, K[1:]):
-        if t < b_: q = ease(a, b_, t); x = [mix(m_, n_, q) for m_, n_ in zip(x, y)]; break
-    else: x = K[-1][1]
+    def path(K):
+        if t < K[0][0]: return K[0][1]
+        for (a, x), (b_, y) in zip(K, K[1:]):
+            if t < b_: q = ease(a, b_, t); return [mix(m_, n_, q) for m_, n_ in zip(x, y)]
+        return K[-1][1]
+    x = path(K)
+    if ASIDE < t < N[-1][0]: x = [mix(m_, n_, ease(ASIDE, st[4] - .1, t)) for m_, n_ in zip(x, path(N))]
     d = np.linalg.norm(x[1] - x[0]); return [x[0], x[1] - A([0, 0, LOW * d * 30 / x[2]]), x[2], x[3]]
 def frame(bpy, ctx, S, i, t):
     K = S['K']; h = math.floor(t * 12 + 1e-6) / 12; night = ease(DUSK, DUSK + 4.5, h)
@@ -111,8 +118,8 @@ def frame(bpy, ctx, S, i, t):
     k = S['skym'].inputs; k['Base Color'].default_value = [mix(x, y, night) for x, y in zip(lin('#f5d9a0'), lin('#33475f'))]; k['Emission Color'].default_value = [mix(x, y, night) for x, y in zip(lin('#f5d9a0'), lin('#3a5270'))]; k['Emission Strength'].default_value = mix(.38, .30, night); S['bg'].inputs[0].default_value = [mix(x, y, night) for x, y in zip(lin('#cfd9d2'), lin('#5a78b8'))]; S['bg'].inputs[1].default_value = mix(.55, .22, night)
     n = ease(DUSK + 1.5, DUSK + 2.8, h) * (1 + .05 * math.sin(h * 11) + .04 * math.sin(h * 17)); S['lp'].data.energy = 170 * n; S['flame'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 4.5 * n; S['glassm'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = .22 * n
     # the riding animals: they come while the narrator says so, then rest behind the camp
-    X = key(h, [(w[1][0] - 1.2, 16), (w[1][5] + .4, 0)]); go = 1 - ease(w[1][5] - .2, w[1][5] + .4, h)
+    X = key(h, [(w[1][0] - 1.2, 16), (w[1][5] + .4, 0)]) + 13 * ease(ASIDE, st[4] + .2, h) + 40 * (h > st[4] + .3); go = 1 - ease(w[1][5] - .2, w[1][5] + .4, h) + ease(ASIDE, ASIDE + .6, h)
     for e, lg, hx, hy, j in S['horse']:
-        e.location = ((8.5, 13.5, 99, 99, 19.5, 99)[j] + X + 60 * (h > w[6][6] + 1.5), (9.0, 11.5, 0, 0, 13, 0)[j], .22 * go * abs(math.sin(h * 3.6 + j)) - .1); e.rotation_euler = (0, 0, math.pi); S['neck'][j][0].rotation_euler = (0, .05 * math.sin(h * 1.3 + j) + .9 * ease(w[3][7], w[3][10], h) * (j == 0) * (1 - ease(GIVEN, GIVEN + 1, h)), 0)
+        e.location = ((8.5, 13.5, 99, 99, 19.5, 99)[j] + X + 60 * (h > w[6][6] + 1.5), (9.0, 11.5, 0, 0, 13, 0)[j], .22 * go * abs(math.sin(h * 3.6 + j)) - .1); e.rotation_euler = (0, 0, math.pi); S['neck'][j][0].rotation_euler = (0, .05 * math.sin(h * 1.3 + j) + .9 * ease(w[3][7], w[3][10], h) * (j == 0) * (1 - ease(ASIDE - .3, ASIDE + .7, h)), 0)
         for g, n_ in lg: f = h * 3.75 + j * 1.1 + (0, math.pi, math.pi * 1.5, math.pi * .5)[n_]; g.rotation_euler = (0, -.20 * math.sin(f) * go, 0); g.location.z = 11.6 + .9 * max(0, math.cos(f)) * go
     loc, to, lens, foc = camera(t); K.look(S['cam'], tuple(loc), tuple(to), 0, focus=tuple(foc), lens=lens)

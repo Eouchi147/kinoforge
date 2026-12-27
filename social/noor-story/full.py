@@ -42,23 +42,24 @@ def house(img, x, y, s, lit=0.):  # the house of God in the valley: a plain cube
     line(img, [p(-.55, .80), p(.12, .85), p(.60, .77)], 2, np.array([.78, .60, .28])); shape(img, [p(.24, .22), p(.24, .62), p(.38, .61), p(.38, .23)], np.array([.80, .63, .32], np.float32))
 R0 = np.random.default_rng(12); HOMES = sorted([(R0.uniform(-560, 620), R0.uniform(10, 260), R0.uniform(.8, 1.25)) for _ in range(46)], key=lambda q: q[1])
 HOMES = [q for q in HOMES if not (-190 < q[0] < 200)]
+LIT = {q: k % 5 not in (1, 4) for k, q in enumerate(HOMES)}
 def valley(t, z=1., night=0., sun=0., lamp=0.):
     img = paper() * (1 - .16 * night)
-    if sun > 0:  # the sun comes up behind the hills, in rays of ink
-        sy = 960 - 210 * sun; an = np.arctan2(yy - sy, xx - 560); d = np.hypot(xx - 560, yy - sy); ray = np.clip((np.abs((an * 34 / math.pi) % 1 - .5) * 2 - .80) * 6, 0, 1) * np.clip((d - 130) / 60, 0, 1) * np.clip(1.25 - d / (430 + 190 * (np.floor(an * 34 / math.pi + .5) % 2)), 0, 1) * (yy < 1000) * sun; img = hatch(img, night * .8, 1000); g = np.clip(1.1 - d / 700, 0, 1)[..., None] * sun; img = img * (1 - .5 * g) + np.array([1, .93, .74], np.float32) * .5 * g; img = img * (1 - .42 * ray[..., None]) + INK * .42 * ray[..., None]; m = np.clip((104 - d) / 2, 0, 1)[..., None]; img = img * (1 - m) + np.array([.99, .90, .66], np.float32) * m; cv2.circle(img, (560, int(sy)), 105, tuple(float(v) for v in INK), 2, cv2.LINE_AA)
+    if sun > 0:  # it gets light behind the hills: one even band, no sun and no rays, because the words are about the Prophet's birth
+        img = hatch(img, night * .8, 1000); g = (np.clip(1 - np.abs(yy - 1010) / 620, 0, 1) ** 1.3)[..., None] * sun; img = img * (1 - .62 * g) + np.array([1, .93, .74], np.float32) * .62 * g
     else: img = hatch(img, night * .8, 1150)
     img = layers(img, (0, 1), 10 * t, z); y0 = 1130; g = np.clip((yy - y0 + 40 + 10 * np.sin(xx / 170)) / 2, 0, 1)[..., None]; img = img * (1 - g) + PAP * .95 * g; r = np.random.default_rng(3)
     for _ in range(260): u = r.uniform(0, 1); y = y0 + u * 760; x = r.uniform(-50, 1130); n = 10 + 40 * u; line(img, [(x, y), (x + n, y + 2)], 1) if y < 1440 else 0
     def box(q):
-        x, y, s = 540 + q[0] * z, y0 + (q[1] - 20) * z, 40 * q[2] * z * (.75 + q[1] / 260); shape(img, [(x - s, y), (x - s, y - s), (x + s * .3, y - s * 1.05), (x + s * .3, y + 3)], PAP * .97); shape(img, [(x + s * .3, y + 3), (x + s * .3, y - s * 1.05), (x + s, y - s * .96), (x + s, y - 2)], PAP * .60); line(img, [(x - s, y), (x - s, y - s), (x + s * .3, y - s * 1.05), (x + s, y - s * .96), (x + s, y - 2)], 2); line(img, [(x + s * .3, y + 3), (x + s * .3, y - s * 1.05)], 1); shape(img, [(x - s * .55, y), (x - s * .55, y - s * .5), (x - s * .25, y - s * .5), (x - s * .25, y)], INK * .9)
+        x, y, s = 540 + q[0] * z, y0 + (q[1] - 20) * z, 40 * q[2] * z * (.75 + q[1] / 260); shape(img, [(x - s, y), (x - s, y - s), (x + s * .3, y - s * 1.05), (x + s * .3, y + 3)], PAP * .97); shape(img, [(x + s * .3, y + 3), (x + s * .3, y - s * 1.05), (x + s, y - s * .96), (x + s, y - 2)], PAP * .60); line(img, [(x - s, y), (x - s, y - s), (x + s * .3, y - s * 1.05), (x + s, y - s * .96), (x + s, y - 2)], 2); line(img, [(x + s * .3, y + 3), (x + s * .3, y - s * 1.05)], 1); shape(img, [(x - s * .55, y), (x - s * .55, y - s * .5), (x - s * .25, y - s * .5), (x - s * .25, y)], np.array([1, .86, .52]) * (.75 + .5 * lamp) if lamp > 0 and LIT[q] else INK * .9)
     for q in HOMES:
         if q[1] < 120: box(q)
     house(img, 540, y0 + 90 * z, 190 * z)
     for q in HOMES:
         if q[1] >= 120: box(q)
     img = layers(img, (2,), 10 * t, z, 1420); img = img * (1 - night * np.array([.42, .40, .35], np.float32))
-    if lamp > 0:  # one window with a light in it
-        x, y = 540 - 250 * z, y0 + 78 * z; s = 58 * z; shape(img, [(x - s, y + s), (x - s, y), (x + s * .4, y - 3), (x + s * .4, y + s + 4)], PAP * .80 * (1 - .35 * night)); shape(img, [(x + s * .4, y + s + 4), (x + s * .4, y - 3), (x + s, y + 2), (x + s, y + s)], PAP * .45); line(img, [(x - s, y + s), (x - s, y), (x + s * .4, y - 3), (x + s, y + 2), (x + s, y + s)], 2); d = np.hypot(xx - (x - s * .3), yy - (y + s * .5)); img = img + (np.array([1, .72, .34], np.float32) * (np.exp(-(d / (60 * z)) ** 2) * .55 * lamp)[..., None]); shape(img, [(x - s * .5, y + s * .75), (x - s * .5, y + s * .28), (x - s * .1, y + s * .28), (x - s * .1, y + s * .75)], np.array([1, .86, .52]) * (.6 + .4 * lamp))
+    if lamp > 0:  # lights in many houses, never in one alone
+        w = np.clip(1 - np.abs(yy - (y0 + 110 * z)) / (210 * z), 0, 1); hot = ((img[..., 0] - img[..., 2]) > .24).astype(np.float32) * (np.abs(xx - 540) > 150 * z) * (w > 0); glow = cv2.GaussianBlur(hot, (0, 0), 16 * z) * 2.2; img = img + np.array([1, .72, .34], np.float32) * (np.clip(glow, 0, 1) * .45 * lamp)[..., None]
     return img
 R1 = np.random.default_rng(5); HERD = sorted([(R1.uniform(-900, 900), u, R1.integers(0, 10)) for u in np.linspace(0, 1, 13)], key=lambda q: q[1])
 def camp(t, d):  # the army's tents, and the camels that were taken

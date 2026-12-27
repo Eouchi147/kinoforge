@@ -33,9 +33,9 @@ jobs:
           import json, os, re
           m, bad = [], []
           for e, f in (D := json.load(open('social/noor-films/draw.json')))['films']:
-              old = {'creations': '{}.html', 'montage': '{}.py', 'story': '{}.py', 'kalima': 'films/{}.json'}
+              old = {'creations': '{}.html', 'montage': '{}.py', 'story': '{}.py', 'kalima': 'films/{}.json', 'quiz': 'scripts/{}.json'}
               t = [old[e]] if e in old else ['films/{}.json', 'films/{}.py'] if re.fullmatch('window|thread|manual|comic', e) else []
-              p = [q for q in (f'social/noor-{e}/' + x.format(f) for x in t) if re.fullmatch(r'[a-z0-9-]+', f) and os.path.exists(q)]
+              p = [q for q in (f'social/noor-{"films" if e == "quiz" else e}/' + x.format(f) for x in t) if re.fullmatch(r'[a-z0-9-]+', f) and os.path.exists(q)]
               x = {'e': e, 'f': f, 'p': p[0] if p else '', 'own': e not in old}; (m if p and x not in m else bad).append(x)
           print(len(m), 'films to draw; not found or named twice:', [f"{x['e']}-{x['f']}" for x in bad]); assert m or D.get('join')
           open(os.environ['GITHUB_OUTPUT'], 'a').write(f'm={json.dumps(m)}\n')
@@ -75,8 +75,8 @@ jobs:
           ok() { python3 -c "from PIL import features; assert features.check('raqm') and features.check('fribidi')" 2> /dev/null; }
           for k in 1 2 3; do ok && break; sudo timeout -k 10 120 apt-get -o DPkg::Lock::Timeout=60 update -qq || true; sudo timeout -k 10 120 apt-get -o DPkg::Lock::Timeout=60 install -y -qq --no-install-recommends libfribidi0 || true; done; ok
       - name: A browser (the drawn world of Creations)
-        if: matrix.x.e == 'creations'
-        run: cd social/noor-creations && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+        if: matrix.x.e == 'creations' || matrix.x.e == 'quiz'
+        run: cd social/noor-${{ matrix.x.e == 'quiz' && 'films' || 'creations' }} && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
       - name: The sky behind the window (Poly Haven, CC0)
         if: matrix.x.e == 'window'
         run: |

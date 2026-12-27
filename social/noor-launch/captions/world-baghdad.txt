@@ -2,7 +2,7 @@ series: Small World
 title: The round city
 youtube: Baghdad, 762: the city drawn with fire
 approved: yes
-day: 2026-12-31
+day: 2026-12-30
 seconds: 32.0
 tags: Baghdad IslamicHistory SmallWorld History Algebra
 [short]

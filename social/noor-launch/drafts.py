@@ -12,7 +12,13 @@ MORE = {  # films written before the scripts carried their own caption: youtube 
     'days-4': ('Why does time go so fast? A sign of the Last Hour', ['Where did this year go? Everybody says it, every year.', 'The Prophet ﷺ spoke about it: a year like a month, a month like a week, a week like a day.', 'Call the oldest person you know today. What will you ask them?'], 'Islam LastDays Time Hadith EndTimes'),
     'lantern-branch': ('The man who moved one branch | A story for kids', ['There was a branch on the road, full of sharp thorns. He could step over it. Everybody else did.', 'A small story from the words of the Prophet ﷺ, made of felt and wood, for small children and the people who read to them.', 'Tomorrow, find one thing on the ground that could hurt someone. Who will find it first?'], 'KidsStories IslamForKids MuslimFamily Kindness Bedtime')}
 MORE |= {k: (v['youtube'], v['lines'], v['tags']) for k, v in json.load(open(H + '/older.json')).items()}  # and the other early ones
-WHO = {'husary': 'Mahmoud Khalil al-Husary', 'abdulbasitmurattal': 'Abdul Basit Abdus Samad'}
+WHO = {'aaqib': 'Aaqib Azeez', 'husary': 'Mahmoud Khalil al-Husary', 'abdulbasitmurattal': 'Abdul Basit Abdus Samad'}
+STORY = {  # who or where a Story film is about: people look for the name, the title keeps the riddle
+    'ark': 'The son of Noah', 'archers': 'The battle of Uhud', 'ayyub': 'The story of Prophet Job (Ayyub)', 'bedouin': 'What the Prophet ﷺ did next', 'bilal': 'The story of Bilal', 'boat': 'Moses and Khidr', 'ditch': 'The people of the ditch', 'garden': 'The man with two gardens',
+    'gold': 'The story of Qarun', 'guests': 'Abraham and the angels', 'harvest': 'The owners of the garden', 'hundred': 'A true story from the Qur\'an', 'hunter': 'The story of Suraqa', 'idols': 'Abraham and his father', 'king': 'The Negus and the first refugees of Islam',
+    'log': 'The loan that crossed the sea', 'ninety': 'Can God forgive him?', 'pot': 'A story the Prophet ﷺ told', 'prisoner': 'The story of Thumama', 'queen': 'Solomon and the Queen of Sheba', 'salman': 'The story of Salman the Persian', 'shecamel': 'The camel of Thamud', 'shoes': 'Moses in the holy valley',
+    'stars': 'Abraham, the star, the moon and the sun', 'stone': 'Saul, David and Goliath', 'sweeper': 'The woman who cleaned the mosque', 'taif': 'The day the Prophet ﷺ was stoned', 'three': 'The leper, the bald man and the blind man', 'treasure': 'Moses and Khidr', 'trench': 'A miracle at the Trench',
+    'wind': 'The people of Aad', 'zakariya': 'The story of Prophet Zechariah'}
 def write(f):
     out = f'{H}/drafts/{f}.txt'
     if os.path.exists(out) or os.path.exists(f'{H}/captions/{f}.txt'): return print('kept', f)
@@ -21,6 +27,7 @@ def write(f):
     if m: src = m[1].strip(); c = c[:-1]
     W = f"What does {f.split('-', 1)[1]} mean?"  # a film in Arabic: its first words come in Arabic and in English
     if d.get('lang') == 'ar' and f not in MORE: yt = f"{d['title']} {W}"; c[0] = ' '.join(re.sub('[\u064b-\u0652]', '', x[0]) for x in d['beats'][0]) + '\n\n' + c[0]
+    elif b in STORY and f.startswith('story-') and f not in MORE: yt += ' | ' + STORY[b]
     elif len(yt) < 34: yt += {'One Line': ' | One line from the Prophet ﷺ', 'Show Me How': ' | Step by step', 'The Thread': ' | Women who built Islam'}.get(d['series'], '')
     ar = d['title'] if d.get('lang') == 'ar' else ' '.join(x[1] for x in d['beats'][0]) if d['series'] == 'One Line' else ''; bed = 'Background voices: VocalSet (CC BY 4.0)' if n['bed'] == 'voices' else ''
     short = '\n\n'.join(c + ['More at noorcodex.com']); text = '\n\n'.join(x for x in [c[0], '\n\n'.join(c[1:-1]), c[-1], ar, src, 'More at noorcodex.com', bed] if x); y = 'Sources\n' + '\n'.join(d['sources']) + ('\n\nVocalSet: Wilkins, Seetharaman, Wahl and Pardo, zenodo.org/record/1193957, changed for this film.' if bed else '')
