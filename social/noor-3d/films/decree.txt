@@ -38,27 +38,34 @@ verse 50 : court:verse
 64 : palms:well
 65 : home:dark
 chapter: Read it to me | اقرأ عليّ
-67 68 69 : mosque:evening
-70 71 : mosque:mat
+67 : mosque:evening
+68 69 : mosque:sparrows
+70 71 : mosque:leaves
 72 73 : mosque:light
 74 75 : now:tissue
-76 77 78 : mosque:stars
+76 : mosque:stars
+77 78 : things:row
 79 80 81 : card:twice
 82 83 84 : home:door
 85 86 : town:silent | town:empty
-87 88 89 : mosque:morning
+87 : mosque:morning
+88 : mosque:columns
+89 : mosque:sky
 90 91 : things:room
 chapter: The heaviest job | أثقل مهمة
 93 94 : field:after
 95 96 : field:wind
-97 98 99 : things:pens2
+97 98 : things:pens2
+99 : things:satchel
 100 101 : peaks:mountain
 105 106 : town:door1 | town:door2 | town:door3
 107 : things:ribs2
-108 109 110 : things:search
+108 109 : things:search
+110 : things:look
 111 : town:last
 verse 112 : palms:verse
-115 116 117 : things:chest
+115 : things:chest
+116 117 : things:key
 118 119 : map:lands
 120 121 : map:copies
 123 124 : library:hall | library:leaves
@@ -84,7 +91,8 @@ verse 150 : omar:page
 verse 155 : homes:verse
 chapter: Looking for it | البحث عنها
 157 158 : mosque:lamp
-159 160 161 : mosque:out
+159 : mosque:birds
+160 161 : mosque:out
 162 : now:frame
 163 164 : card:nights
 165 166 : mosque:clouds

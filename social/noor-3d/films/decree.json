@@ -223,10 +223,15 @@
 "shot": "mosque:evening",
 "chapter": 2,
 "first": 4838,
-"frames": 224
+"frames": 128
 },
 {
-"shot": "mosque:mat",
+"shot": "mosque:sparrows",
+"first": 4966,
+"frames": 96
+},
+{
+"shot": "mosque:leaves",
 "first": 5062,
 "frames": 131
 },
@@ -243,7 +248,12 @@
 {
 "shot": "mosque:stars",
 "first": 5454,
-"frames": 184
+"frames": 79
+},
+{
+"shot": "things:row",
+"first": 5533,
+"frames": 105
 },
 {
 "shot": "card:twice",
@@ -268,7 +278,17 @@
 {
 "shot": "mosque:morning",
 "first": 6070,
-"frames": 258
+"frames": 91
+},
+{
+"shot": "mosque:columns",
+"first": 6161,
+"frames": 71
+},
+{
+"shot": "mosque:sky",
+"first": 6232,
+"frames": 96
 },
 {
 "shot": "things:room",
@@ -289,7 +309,12 @@
 {
 "shot": "things:pens2",
 "first": 6713,
-"frames": 171
+"frames": 83
+},
+{
+"shot": "things:satchel",
+"first": 6796,
+"frames": 88
 },
 {
 "shot": "peaks:mountain",
@@ -319,7 +344,12 @@
 {
 "shot": "things:search",
 "first": 7207,
-"frames": 173
+"frames": 144
+},
+{
+"shot": "things:look",
+"first": 7351,
+"frames": 29
 },
 {
 "shot": "town:last",
@@ -334,7 +364,12 @@
 {
 "shot": "things:chest",
 "first": 8007,
-"frames": 181
+"frames": 62
+},
+{
+"shot": "things:key",
+"first": 8069,
+"frames": 119
 },
 {
 "shot": "map:lands",
@@ -479,9 +514,14 @@
 "frames": 149
 },
 {
-"shot": "mosque:out",
+"shot": "mosque:birds",
 "first": 11086,
-"frames": 159
+"frames": 57
+},
+{
+"shot": "mosque:out",
+"first": 11143,
+"frames": 102
 },
 {
 "shot": "now:frame",

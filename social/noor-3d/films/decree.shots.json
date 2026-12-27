@@ -92,11 +92,15 @@
   "stones": 3.125,
   "ribs": 2.25,
   "alone": 4.5833,
+  "row": 4.625,
   "room": 4.125,
-  "pens2": 7.375,
+  "pens2": 3.7083,
+  "satchel": 3.9167,
   "ribs2": 4.4167,
-  "search": 7.4583,
-  "chest": 7.7917
+  "search": 6.25,
+  "look": 1.4583,
+  "chest": 2.8333,
+  "key": 5.2083
  },
  "school": {
   "boards": 2.5,
@@ -116,13 +120,17 @@
   "hearth": 5.9583
  },
  "mosque": {
-  "evening": 9.5833,
-  "mat": 5.7083,
+  "evening": 5.5833,
+  "sparrows": 4.25,
+  "leaves": 5.7083,
   "light": 6.5417,
-  "stars": 7.9167,
-  "morning": 11.0,
+  "stars": 3.5417,
+  "morning": 4.0417,
+  "columns": 3.2083,
+  "sky": 4.25,
   "lamp": 6.4583,
-  "out": 6.875,
+  "birds": 2.625,
+  "out": 4.5,
   "clouds": 4.375,
   "rain": 2.4583,
   "mud": 4.0

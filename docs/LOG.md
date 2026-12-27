@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- The Night of Decree: the mosque of Madinah from evening to rain (14 pictures) and the written pieces of the Qur'an on skin, stone and bone (12 pictures) are built as scenes
 - The Night of Decree: four places built (a shelf that holds a life, the homes of tonight, two open pages, the library with the two oldest leaves, a burning and a drowned novel); tools for rooms of today (flat.py), bookcases (shelves.py), old leaves with real words (leaves.py), flames from near (flames.py). Two queued runs of The Cave (home, market) stopped so that the trailer goes first; their finished parts are kept. Free.
 - The Wells of Badr: the last place (a home of today before sunset, with Dad's call, the alarm at 5, broken plate, glass of water) is built, the film's names, numbers, chapters, background sound and few dry sounds are chosen (badr.over.json); 109 pictures, 9.89 minutes. Free, no run started.
 - Noor trailer: the last six places first in the queue, all at once (the lane noor-3d can now film several scenes at the same time)
