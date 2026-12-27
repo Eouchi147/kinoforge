@@ -2,6 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
+- 27 Dec, 20:30 UTC: all older Noor films are looked at and corrected; the last ten corrected ones without a recitation are being drawn (noor-3d, noor-long, noor-draw).
 - **Noor older films, respect review done (27 Dec):** 24 corrected films (10 Thread, 5 window, 9 Show Me How) are being drawn; those with a verse wait for the choice of the reciter.
 - Noor videos: old finished films are being looked through once more for respect before they go out; Myth or Truth done, the thirty Juz films next.
 - 27 Dec: one approved Noor film a day until Jan 9 (manifest.json); the mother bird (Jan 8) and the elephant (Jan 9) are being drawn again in places.

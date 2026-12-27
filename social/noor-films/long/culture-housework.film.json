@@ -86,9 +86,9 @@
 },
 {
 "line": "She said",
-"set": "bread",
-"scene": "b_things",
-"shot": 28,
+"set": "r_palms:10",
+"scene": "r_palms",
+"shot": 10,
 "at": 26.3,
 "pos": 330,
 "first": 626,

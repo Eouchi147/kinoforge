@@ -1,50 +1,50 @@
-"""One Line, "Like these two fingers" (Sahih al-Bukhari 5304): very small boots stand alone in the rain at a door. It opens. Inside the boots of a family stand in a row, and between them there is one free place, just as wide as those two."""
+"""One Line, "Like these two fingers" (Sahih al-Bukhari 5304): a wet evening, seen from a warm kitchen. The mugs of a family stand steaming on the window sill, a big one, a tall one, and the next; and in the middle of them, no further away than the others, a very small one. No shoe, no open door and no pair of things: the words are the Prophet's."""
 import os, sys, math
 import numpy as np
-H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, '..', 'line')); from things import *
-W = when.film(H, 'line-orphan', lead=.9, wait={2: .3, 3: 1.}, top=True, up=190, logo=1300, src=1); DURATION = W.dur
-SETTINGS = {'samples': 60, 'max_bounces': 6, 'look': 'AgX - Medium High Contrast', 'exposure': .6}
-G = np.random.default_rng(44); OPEN = W.word(1, 'takes') - .2; OPENED = OPEN + 3.4; GX = .055
-NR = 420; RX = np.stack([G.uniform(-1.3, 1.3, NR), G.uniform(-1.9, -.12, NR), G.uniform(0, 1, NR)], -1); VR = 5.2; HR_ = 2.6  # rain: every streak falls again and again, elsewhere each time
-ND = 90; DT = G.uniform(.9, 1.7, ND); DP = G.uniform(0, 1.7, ND)
-def drops(t):
-    """(x, y, age) of the drops that have just hit the ground"""
-    O = []
-    for k in range(ND):
-        n = math.floor((t + DP[k]) / DT[k]); g = (math.sin(12.9898 * (k + 1) + 78.233 * n) * 43758.5453) % 1; h = (math.sin(39.346 * (k + 1) + 11.135 * n) * 24634.6345) % 1; O.append((-1.1 + 2.2 * g, -1.25 + 1.12 * h, (t + DP[k]) - n * DT[k]))
-    return O
-gx, gy = np.linspace(-1.15, 1.15, 460), np.linspace(-1.5, -.06, 330); X, Y = np.meshgrid(gx, gy)
-def boots(K, at, k, col, turn=0., gap=.012, low=1.):
-    """one pair, k times the size of a grown man's, in its own colour"""
-    e = K.empty('pair', at); e.rotation_euler = (0, 0, turn); O = []
-    for s, n in ((-1, 'l'), (1, 'r')):
-        me = prop(K, f'rubber_boots:boots_{n}').copy(); m = me.materials[0].copy(); me.materials[0] = m; nd, l = m.node_tree.nodes, m.node_tree.links; b = next(x for x in nd if x.type == 'BSDF_PRINCIPLED'); c = b.inputs['Base Color']; h = nd.new('ShaderNodeHueSaturation'); h.inputs['Saturation'].default_value = 0; h.inputs['Value'].default_value = 1.6; src = c.links[0].from_socket; l.new(src, h.inputs['Color']); x = nd.new('ShaderNodeMix'); x.data_type = 'RGBA'; x.blend_type = 'MIX'; x.inputs[0].default_value = .88; l.new(h.outputs[0], x.inputs[6]); x.inputs[7].default_value = lin(col); l.new(x.outputs[2], c)
-        for q in list(b.inputs['Roughness'].links): l.remove(q)
-        b.inputs['Roughness'].default_value = .22; b.inputs['Coat Weight'].default_value = .3; o = K.add('boot', me, loc=(s * (me['size'][0] / 2 * k + gap / 2), .01 * s * k, 0), rot=(0, 0, s * .06), par=e); o.scale = (k * (1 + .28 * (1 - low) / .3), k, k * low); O.append(o)
-    return e, O
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, '..', 'line')); from things_d import *; from things_c import mask_nodes, ramp, blend
+W = when.film(H, 'line-orphan', lead=.9, wait={2: .3, 3: 1.}, top=True, up=190, logo=1470, src=1); DURATION = W.dur
+SETTINGS = {'samples': 60, 'max_bounces': 8, 'look': 'AgX - Medium High Contrast', 'exposure': .45}
+PY = .135  # the pane of glass
+#      x, how far back, radius, height, colour, inside, handle turned
+MUGS = [(-.420, .015, .043, .100, '#5b6b34', '#e9dfc8', -.5), (-.312, -.010, .040, .086, '#d9c9a8', '#efe6d4', -2.5), (-.200, .012, .044, .108, '#2c5673', '#e9dfc8', -.9), (-.092, -.004, .041, .090, '#c98f2d', '#f0e6d2', -2.3), (.000, -.016, .029, .056, '#c22a1e', '#f3ead8', -.95), (.094, .002, .043, .102, '#31503a', '#e9dfc8', -.6), (.206, -.012, .040, .084, '#8d3f2c', '#efe6d4', -2.4), (.312, .010, .042, .098, '#e2d8c4', '#efe6d4', -.7), (.420, .0, .041, .090, '#44618a', '#e9dfc8', -2.2)]
+G = np.random.default_rng(31); NB = 1500; BX = np.stack([G.uniform(-.80, .80, NB), G.uniform(.03, 1.25, NB)], -1); BR = G.gamma(2.2, .00085, NB) + .0008  # drops that hang on the glass
+NR = 16; RP = np.stack([G.uniform(-.55, .55, NR), G.uniform(0, 1, NR), G.uniform(.045, .13, NR), G.uniform(0, 6.3, NR)], -1); RL = 1.35  # drops that run down
+def run(t):
+    """(x, z, size) of the running drops: each waits, slips, waits again"""
+    z = 1.28 - ((RP[:, 1] * RL + RP[:, 2] * (t + .55 * np.sin(1.1 * t + RP[:, 3]))) % RL); return RP[:, 0] + .006 * np.sin(z * 23 + RP[:, 3]) + .003 * np.sin(z * 61), z, .0034 + .0012 * np.sin(RP[:, 3] * 3)
+def glaze(K, name, c):
+    """thick glaze on fired clay: a little darker where it ran thin, small iron specks"""
+    def f(n, l, p):
+        a, _ = mask_nodes(n, l, 26, 4, .6); b, _ = mask_nodes(n, l, 330, 2, .5); k = tuple(int(c[i:i + 2], 16) for i in (1, 3, 5)); d = '#%02x%02x%02x' % tuple(int(v * .62) for v in k); q = ramp(n, l, a, [(.30, d), (.60, c)]); l.new(blend(n, l, ramp(n, l, b, [(.70, 0.), (.76, .75)]), q, '#2a1a10'), p.inputs['Base Color'])
+    return K.mat(name, c, .22, tex=f, bump=(38, .22, .0010), Coat_Weight=.6)
+def cup(K, r, h, m, inner):
+    """a thrown mug with a round, open handle along +x"""
+    e = K.empty('mug'); K.lathe('cup', [(0, .003), (r * .72, .003), (r * .76, 0), (r * .86, .001), (r * .95, .006), (r * 1.0, .018), (r * 1.01, h * .45), (r * .985, h * .8), (r * 1.0, h - .004), (r * 1.0, h - .001), (r * .975, h + .0008), (r * .945, h - .001), (r * .935, h - .006)], m, 120, par=e); K.lathe('in', [(r * .935, h - .006), (r * .93, .014), (r * .8, .007), (0, .006)], inner, 120, par=e)
+    a = np.linspace(-1.35, 1.35, 40); P = np.stack([r * .80 + .72 * r * np.cos(a) ** .8 + .10 * r, 0 * a, h * .53 + h * .30 * np.sin(a) / math.sin(1.35)], -1); o = tube(K, P, .0055 * (r / .042) ** .7, m, e, 20, name='handle'); o.scale = (1, 1.4, 1); return e
 def build(bpy, ctx):
-    K = Kit(bpy); S = dict(K=K); K.world('#7f9cc4', .85); st = tile(K, 'pave', 'cobblestone_floor_08', 1.1, '#7f8893', rough=.32, bump=1.3); hh = noise(X * 5 + 9, Y * 5 + 9, 3, 6); K.grid('ground', X, Y, .016 * (hh - .52), st); K.box('far', (6, 3, .02), st, 0, loc=(0, -3.0, -.02))
-    S['w'] = K.grid('puddle', X, Y, X * 0, K.mat('pud', '#0a0d10', .02, IOR=1.6)).data; wl = tile(K, 'wall', 'worn_plaster_wall', 1.5, '#6d7f8f', rough=.8)
-    for a, b, c, d in ((-3, -.44, -.05, 3), (.44, 3, -.05, 3), (-.44, .44, 2.05, 3)): K.box('wall', (b - a, .22, d - c), wl, .004, loc=((a + b) / 2, .11, (c + d) / 2))
-    wd = tile(K, 'frame', 'weathered_brown_planks', .9, '#7a5a44', rough=.6, bump=1.2)
-    for x in (-.44, .44): K.box('jamb', (.07, .15, 2.1), wd, .006, loc=(x, .05, 1.0))
-    K.box('sill', (1.02, .34, .055), tile(K, 'sill', 'stone_floor', .8, '#9aa0a6', rough=.35, bump=1.2), .010, loc=(0, .0, .012)); K.box('floor', (3, 2.2, .04), tile(K, 'floor', 'old_wooden_floor_01', 1.3, '#c79a70', bump=.8, coat=.1), 0, loc=(0, 1.27, .018)); K.box('back', (3, .05, 3), tile(K, 'back', 'beige_wall_001', 1.8, '#e8c79a', rough=.95), 0, loc=(0, 1.75, 1.5)); K.box('skirt', (3, .02, .13), wd, .004, loc=(0, 1.715, .10)); K.box('ceil', (3, 2.4, .05), wl, 0, loc=(0, 1.3, 2.5))
-    for x in (-1.5, 1.5): K.box('side', (.05, 2.2, 3), K.D.materials['back'], 0, loc=(x, 1.3, 1.5))
-    d = S['door'] = K.empty('door', (-.402, .085, 0)); dw = tile(K, 'door', 'brown_planks_03', .9, '#4f7480', rough=.55, bump=1.3); ir = K.mat('iron', '#1b1b1d', .45, .8, bump=(90, .5, .001))
-    for i in range(5): K.box('pl', (.158, .038, 1.98), dw, .005, loc=(.081 + i * .161, 0, 1.035 + .003 * (i % 2)), par=d)
-    for z in (.32, 1.62): K.box('band', (.70, .012, .055), ir, .004, loc=(.36, -.024, z), par=d); [K.lathe('nail', [(.011, 0), (.009, .005), (0, .007)], ir, 16, loc=(.06 + .15 * q, -.030, z), rot=(math.pi / 2, 0, 0), par=d) for q in range(5)]
-    K.lathe('knob', [(.0, 0), (.020, 0), (.018, .006), (.009, .012), (.009, .035), (.024, .045), (.026, .058), (.018, .070), (0, .073)], K.mat('br', '#b8873a', .3, 1.), 40, loc=(.745, -.019, .98), rot=(math.pi / 2, 0, 0), par=d); mt = K.mat('mat', '#7a5a38', .95, bump=(260, 1., .004)); K.box('mat', (.98, .40, .014), mt, .006, loc=(.03, .60, .044))
-    S['tiny'], O = boots(K, (GX, -.40, .004), .44, '#d8261c', -.10, .008, .70); fl = .0505; r = lambda x, k, c, t, w=1.: boots(K, (x, .60, fl), k, c, t, .014, w); r(-.225, .92, '#31503a', .03); r(.262, .72, '#d99a2a', -.04); r(.435, .56, '#2f6f9a', .05, .85)  # the free place is at GX
-    S['lamp'] = K.area((.35, 1.15, 1.95), (.02, .0, .0), .16, 42., '#ffb870'); S['lamp2'] = K.point((-.5, 1.2, 1.7), 5., '#ffb878', .12); K.area((-1.4, -2.2, 2.4), (0, 0, .2), 1.6, 95., '#8fb0e0')
-    m = K.D.materials.new('rain'); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.remove(n['Principled BSDF']); t = n.new('ShaderNodeBsdfTransparent'); g = n.new('ShaderNodeBsdfTranslucent'); g.inputs[0].default_value = (.85, .9, 1, 1); e = n.new('ShaderNodeEmission'); e.inputs[0].default_value = (.5, .62, .8, 1); e.inputs[1].default_value = .10; a = n.new('ShaderNodeAddShader'); l.new(g.outputs[0], a.inputs[0]); l.new(e.outputs[0], a.inputs[1]); x = n.new('ShaderNodeMixShader'); x.inputs[0].default_value = .30; l.new(t.outputs[0], x.inputs[1]); l.new(a.outputs[0], x.inputs[2]); l.new(x.outputs[0], n['Material Output'].inputs[0])
-    S['rain'] = K.mesh('rain', np.random.rand(NR * 4, 3), [(4 * i, 4 * i + 1, 4 * i + 2, 4 * i + 3) for i in range(NR)], m, smooth=False); S['rain'].visible_shadow = False; b = K.lathe('bead', [(0, -1), (.8, -.6), (1, 0), (.8, .6), (0, 1)], clear(K, 'bead', '#ffffff', 1.33), 10); b.hide_render = True; S['bd'] = [K.add('bead', b.data) for _ in range(ND * 2)]; S['cam'] = K.cam(50, 3.2); return S
-CAM = [(0, (.20, -1.02, .22), (GX, -.38, .080), 52, 2.8), (OPEN, (.16, -1.10, .28), (GX, -.36, .090), 50, 3.2), (OPENED + .3, (.10, -1.62, .60), (.05, .02, .13), 47, 4.5), (W.a(3) + .3, (.07, -1.48, .62), (.055, .12, .10), 48, 4.5), (DURATION, (.06, -1.36, .60), (.055, .16, .09), 48, 4.5)]
+    K = Kit(bpy); S = dict(K=K); K.world('#33465e', .10); wd = tile(K, 'sill', 'wood_table_worn', .8, '#dcc3a2', rough=.5, bump=1.2); K.box('sill', (2.4, .62, .04), wd, .006, loc=(0, -.17, -.02)); fr = K.mat('frame', '#d6cab2', .5, bump=(60, .25, .0008), Coat_Weight=.2); K.box('rail', (2.4, .05, .036), fr, .005, loc=(0, PY + .012, .018))
+    pane = clear(K, 'pane', '#dfeaf2', 1.02, 0., .97); K.box('pane', (2.4, .004, 1.9), pane, 0, loc=(0, PY + .004, .98)); dr = clear(K, 'drop', '#ffffff', 1.33); b = K.lathe('bead', [(0, -1), (.5, -.86), (.86, -.5), (1, 0), (.86, .5), (.5, .86), (0, 1)], dr, 14); b.hide_render = True
+    for (x, z), r in zip(BX, BR): o = K.add('bead', b.data, loc=(x, PY + .0065, z)); o.scale = (r, r * .55, r * G.uniform(1., 1.35))
+    S['run'] = [K.add('run', b.data) for _ in range(NR)]; S['trail'] = [[K.add('trail', b.data) for _ in range(9)] for _ in range(NR)]
+    # the street in the rain: dark houses and many lit windows, far out of focus
+    K.box('dusk', (30, .1, 16), K.mat('dusk', '#0a1422', 1., emit=1.5), 0, loc=(0, 13., 4.)); K.box('road', (30, 12, .05), K.mat('wet', '#10161d', .22), 0, loc=(0, 7.2, -1.2)); g = np.random.default_rng(8); lit = [K.mat(f'lit{i}', c, .9, emit=e) for i, (c, e) in enumerate((('#ffa03c', 2.6), ('#ffbc66', 1.9), ('#ff8a34', 2.2)))]; x = -7.
+    while x < 7.:
+        w, h = g.uniform(1.3, 2.1), g.uniform(1.9, 3.05); y = g.uniform(7.6, 9.2); K.box('house', (w - .05, 1.2, h), K.mat(f'h{len(K.D.materials)}', str(g.choice(['#1d2a3a', '#26303a', '#1a2430'])), .9), .02, loc=(x + w / 2, y + .6, h / 2 - 1.2))
+        for i in range(int(w / .55)):
+            for j in range(int(h / .85)):
+                if g.random() < .62: K.box('win', (.26, .03, .40), lit[int(g.integers(3))], .0, loc=(x + .36 + i * .56, y - .02, -.62 + j * .84))
+        x += w
+    dk = K.mat('cocoa', '#3a1c0d', .22, Coat_Weight=.4); S['st'] = []; rim = K.mat('rim', '#2a1c14', .4)
+    for i, (x, y, r, h, c, ci, a) in enumerate(MUGS):
+        m = glaze(K, f'mug{i}', c); e = cup(K, r, h, m, K.mat(f'in{i}', ci, .3, Coat_Weight=.4)); e.location = (x, y, 0); e.rotation_euler = (0, 0, a); K.lathe('cocoa', [(0, h * .84), (r * .926, h * .84), (r * .930, h * .846)], dk, 90, par=e)
+        S['st'].append(steam(K, (x, y, h * .88), .035 if r > .035 else .028, seed=i * 1.7))
+    K.area((-.75, -1.05, .95), (0, 0, .03), .55, 27., '#ffc48a'); K.area((.95, -.75, .60), (.1, 0, .05), .5, 11., '#ffd9ae'); sky = K.area((.2, .9, 1.1), (0, 0, .05), 1.0, 7., '#7fa4d6'); sky.visible_camera = sky.visible_transmission = sky.visible_glossy = False; S['cam'] = K.cam(50, 3.2); return S
+CAM = [(0, (-.40, -.50, .205), (-.33, .0, .072), 50, 3.0), (W.a(1), (-.28, -.53, .212), (-.22, .0, .072), 50, 3.0), (W.a(2) + .3, (-.02, -.60, .240), (.0, .0, .070), 50, 3.4), (W.a(3) - .2, (.02, -.62, .246), (.004, .0, .068), 50, 3.6), (W.b(3), (.02, -.47, .206), (.003, .0, .058), 52, 3.4), (DURATION, (.018, -.455, .202), (.003, .0, .057), 52, 3.4)]
 def frame(bpy, ctx, S, i, t):
-    K = S['K']; a = .035 + .012 * math.sin(1.7 * t) * (t < OPEN) + 1.72 * ease(OPEN, OPENED, t) - .05 * math.exp(-max(0, t - OPENED) / .5) * math.sin(5 * max(0, t - OPENED)); S['door'].rotation_euler = (0, 0, a); D = drops(t); h = .0006 * np.sin(40 * X + 3 * t) * np.sin(33 * Y - 2 * t)
-    for x, y, u in D:
-        if u < .75:
-            r = np.hypot(X - x, Y - y); k = r < .20; s = r[k] - .22 * u; h[k] += .0016 * np.exp(-(s / .012) ** 2) * np.cos(2 * math.pi * s / .016) * math.exp(-u / .22)
-    setv(S['w'], np.stack([X, Y, h - .0008], -1))
-    for j, o in enumerate(S['bd']): x, y, u = D[j // 2]; q = j * 2.4; v = .55 + .35 * math.sin(q * 3); z = v * u - 4.9 * u * u; o.hide_render = bool(z < 0 or u < .015); o.location = (x + .16 * u * math.cos(q), y + .16 * u * math.sin(q), z); o.scale = (.0016 + .0008 * math.sin(q),) * 3
-    z = HR_ * (1 - ((RX[:, 2] + t * VR / HR_) % 1.)); n = np.floor(RX[:, 2] + t * VR / HR_); x = -1.3 + 2.6 * ((RX[:, 0] / 2.6 + .5 + n * .618) % 1.); y = -1.9 + 1.76 * (((RX[:, 1] + 1.9) / 1.76 + n * .381) % 1.); w, L = .0007, .085; V = np.stack([np.stack([x + s * w, y, z + q * L], -1) for s, q in ((-1, 0), (1, 0), (1, 1), (-1, 1))], 1).reshape(-1, 3); setv(S['rain'].data, V)
-    k = ease(OPEN + .8, OPENED + .4, t); shoot(S, CAM, t, mix(-.13, -.16, k), focus=mix(np.array((GX, -.42, .08)), np.array((GX, mix(-.40, .45, ease(W.b(2) - 1.2, W.a(3) + .3, t)), .08)), k))
+    x, z, r = run(t)
+    for k, o in enumerate(S['run']):
+        o.location = (x[k], PY + .0068, z[k]); o.scale = (r[k], r[k] * .6, r[k] * 1.5)
+        for j, q in enumerate(S['trail'][k]):  # small drops it leaves behind
+            u = z[k] + .016 + .021 * j + .004 * math.sin(j * 5 + k); q.location = (RP[k, 0] + .006 * math.sin(u * 23 + RP[k, 3]) + .003 * math.sin(u * 61), PY + .0066, u); q.scale = (r[k] * (.42 - .035 * j),) * 3
+    for f in S['st']: f(t)
+    shoot(S, CAM, t, .20, .5)

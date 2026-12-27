@@ -1,1 +1,1 @@
-{"scenes": {"lantern3b": {"w": 1080, "h": 1920, "from": 22.7, "secs": 41.2, "shards": 20, "at_once": 6}}, "films_at_once": 1}
+{"scenes": {"line_best": {"w": 1080, "h": 1920, "secs": 18.47, "shards": 10, "at_once": 4}, "line_beauty": {"w": 1080, "h": 1920, "secs": 21.69, "shards": 10, "at_once": 4}, "line_orphan": {"w": 1080, "h": 1920, "secs": 15.51, "shards": 10, "at_once": 4}, "lantern_branchb": {"w": 1080, "h": 1920, "from": 27.25, "secs": 18.75, "shards": 10, "at_once": 4}}, "films_at_once": 1}

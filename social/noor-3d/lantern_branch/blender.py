@@ -22,9 +22,9 @@ def man(t):
     s = 3.9 * max(0, t - PUT - 1.75); return P[0] + s, P[1] - .32 * s * (s < 9), -.3 * ease(PUT + 1.5, PUT + 1.9, t), d + s, ease(PUT + 1.7, PUT + 2.0, t), 0
 def branch(t):
     """where the branch lies or hangs, its turn, its tilt"""
-    x, y, a, s, _, bend = man(t); e = A([math.cos(a), math.sin(a)]); z = key(t, [(GRIP + .25, .10), (UP + .3, 1.0), (OFF, 1.75), (PUT - .5, 1.7), (PUT + .1, .055)])
+    x, y, a, s, _, bend = man(t); e = A([math.cos(a), math.sin(a)]); z = key(t, [(GRIP + .25, .10), (UP + .3, 1.0), (OFF, 1.75), (PUT - .5, 1.7), (PUT + .1, -.05)])
     if t < GRIP: return A([*BR, .10 + lz(*BR)]), SLANT, 0
-    if t > PUT + .1: P = STAND + A([math.cos(GO), math.sin(GO)]) * (FAR + 1.9); return A([*P, .055 + lz(*P)]), GO + SLANT, 0
+    if t > PUT + .1: P = STAND + A([math.cos(GO), math.sin(GO)]) * (FAR + 1.9); return A([*P, -.05 + lz(*P)]), GO + SLANT, 0
     P = A([x, y]) + e * 1.9; k = ease(GRIP + .25, UP, t) * (1 - ease(PUT - .6, PUT, t)); return A([*P, z + lz(*P) + .06 * k * math.sin(t * 5.1)]), a + SLANT, .10 * k * math.sin(t * 3.7)
 OUCH = w[1][-1]
 def snail(t):
@@ -164,12 +164,13 @@ def camera(t):
          (w[3][10] + .35, (A([KX + .35, -2.45, .62]), A([KX + .15, .2, .78]), 31, A([KX + .3, .1, .3]))), (w[3][15] + .40, (A([KX + .1, -2.45, .62]), A([KX, .2, .78]), 31, A([KX + .3, .1, .3]))), (w[3][18] + .3, (A([GX + .6, -3.0, .72]), A([GX + .28, .2, .98]), 30, A([GX + .5, .1, .4]))), (w[3][-1] + .50, (A([GX + .5, -2.9, .72]), A([GX + .25, .2, .98]), 30, A([GX + .5, .1, .4]))),
          (w[4][3] + .30, (A([1.75, -3.7, .95]), A([1.65, .2, 1.15]), 28, A([2.3, 0, .5]))), (UP, (A([2.7, -3.3, .85]), A([2.45, .2, 1.05]), 29, A([3.0, 0, .9]))), (w[4][8] - .9, (A([2.9, -2.9, .95]), A([2.65, .3, 1.35]), 31, A([2.9, .3, 1.4]))), (OFF + .45, (A([4.7, -1.5, 1.0]), A([1.75, 2.2, 1.35]), 30, A([1.8, 2.3, 1.6]))), (w[4][13] + .2, (A([5.4, 1.5, 1.0]), far + (.05, 0, .70), 32, far)), (PUT + .8, (A([5.4, 1.7, 1.0]), far + (.10, 0, .66), 32, far)),
          (w[5][1] + .2, (s + (.9, -2.35, .55), s + (.95, .5, .72), 28, s + (.2, 0, .5))), (st[6] - .6, (s + (.55, -2.15, .55), s + (.45, .5, .68), 29, s + (.2, 0, .5))),
-         (w[6][1] - .05, (A([1.2, -1.1, 1.8]), far + (0, 0, .5), 42, far)), (w[6][6] + .05, (A([1.3, -.6, 1.7]), far + (0, 0, .5), 45, far)), (w[6][11], (A([2.7, -3.9, 1.35]), A([2.85, 2.0, .85]), 27, far + (-.3, 0, .4))), (w[6][13] - .2, (A([2.6, -3.9, 1.3]), A([2.75, 2.0, .80]), 27, A([3.4, .6, .6]))), (DUSK, (A([2.65, -3.9, 1.2]), A([2.75, 2.0, .85]), 27, A([3, .3, .6]))),
+         (w[6][1] - .05, (A([1.1, -1.0, 1.8]), far + (-.17, 0, .5), 52, far)), (w[6][10], (A([1.15, -.6, 1.7]), far + (-.17, 0, .5), 53, far)), (w[6][12], (A([2.7, -3.9, 1.35]), A([2.85, 2.0, .85]), 27, far + (-.3, 0, .4))), (w[6][14], (A([2.6, -3.9, 1.3]), A([2.75, 2.0, .80]), 27, A([3.4, .6, .6]))), (DUSK, (A([2.65, -3.9, 1.2]), A([2.75, 2.0, .85]), 27, A([3, .3, .6]))),
          (w[7][6], (end + (-.45, -2.6, .85), end + (-.30, .6, .92), 27, end + (-.6, 0, .4))), (w[7][17] - .3, (end + (-.1, -2.05, .78), end + (-.05, .6, .62), 28, end + (0, 0, .3))), (w[7][-1] + .3, (end + (.05, -2.15, .78), end + (.05, .6, .66), 28, end + (0, -.2, .3))), (DURATION, (end + (.1, -3.7, .95), end + (.30, .8, 1.55), 27, end + (0, -.2, .3)))]
-    foot = lambda q: (s + (.1, -.38, 0), .605) if w[6][11] - .1 < q <= DUSK else (s + (.1, -.38, 0), .625) if w[4][3] < q < w[4][4] else (far + (0, -.7, 0), .60) if w[6][0] < q < w[6][6] + .1 else (A([THORN[0] + .52, THORN[1] - .56, 0]), .635) if w[7][17] - .4 < q < DURATION - .1 else None  # the snail, then the last thorn: the words begin under them
+    foot = lambda q: (s + (.1, -.38, 0), .605) if w[6][11] - .1 < q <= DUSK else (s + (.1, -.38, 0), .625) if w[4][3] < q < w[4][4] else (far + (0, -.7, 0), .60) if w[6][0] < q < w[6][10] + .1 else (A([THORN[0] + .52, THORN[1] - .56, 0]), .635) if w[7][17] - .4 < q < DURATION - .1 else None  # the snail, then the last thorn: the words begin under them
     K = [(q, more.seat(x, *foot(q), .11) if foot(q) else x) for q, x in K]; return more.glide(K, t, .11)
 def frame(bpy, ctx, S, i, t):
     import mathutils; V = mathutils.Vector; K = S['K']; h = math.floor(t * 12 + 1e-6) / 12; z0 = lambda x, y: lz(x, y) + .03; more.evening(S, h, DUSK, 120)
+    S['sunp'].location.z = 21 - 24 * ease(w[5][1] + .1, st[6] - .35, h)  # the sun has gone down behind the hills before the words speak of God and His Prophet
     # the man
     x, y, a, s, stride, bend = man(h); c, n = math.cos(a), math.sin(a)
     for j, k in S['boot']:
@@ -204,8 +205,8 @@ def frame(bpy, ctx, S, i, t):
     M = S['lambb']; x, y = -.35, 4.7; M['e'].location = (x, y, z0(x, y)); M['e'].rotation_euler = (0, 0, -.5); more.trot(M, h, 0, 0); M['h'].rotation_euler = (0, .95 + .10 * math.sin(h * 7) - .9 * ease(w[6][12], w[6][13], h) * (h < DUSK), .3 * math.sin(h * .7)); M['e'].scale = (1.0,) * 3
     x = 2.6 + (h - CART[0]) * CART[1] if h > st[6] else -60; e, lg, *_, j = S['horse'][2]; go = 1; g_ = x * 1.9; put(S['cart'], (x, CART[2], z0(x, 0) + .02 * abs(math.sin(x * 5))), (0, .012 * math.sin(x * 4), 0)); [setattr(o, 'rotation_euler', (0, x / .79, 0)) for o in S['wheel']]; e.location = (x + 3.05, CART[2], z0(x + 3, 0) - .02 + .05 * abs(math.sin(g_))); e.rotation_euler = (0, 0, 0); [q for q, k in S['neck'] if k == 2][0].rotation_euler = (0, .75 + .07 * math.sin(g_ * 2), 0)
     for q, k in lg: f = g_ + (0, math.pi, math.pi * 1.5, math.pi * .5)[k]; q.rotation_euler = (0, -.24 * math.sin(f), 0); q.location.z = 11.6 + .9 * max(0, math.cos(f))
-    # the red bird of the other story finds the branch, now that it lies far from every foot
-    B = S['red']; t0, t1 = w[6][0] - .1, w[6][4] + .1; L, la, _ = branch(DURATION); L = L + A([.02, -.35, .52]); q = ease(t0, t1, h); B['e'].location = tuple(mix(L + (6.5, 1.5, 3.6), L, q) + A([0, 0, .7 * math.sin(math.pi * q)])) if h > t0 else (0, 0, -60); B['e'].rotation_euler = (0, 0, mix(math.pi, 3.9, ease(.8, 1, q))); sit = ease(t1 - .15, t1 + .25, h)
+    # the red bird of the other story finds the branch, now that it lies far from every foot (after the line about the Prophet, not under it)
+    B = S['red']; t0, t1 = w[6][10] - .3, w[6][13] + .2; L, la, _ = branch(DURATION); L = L + A([.02, -.35, .52]); q = ease(t0, t1, h); B['e'].location = tuple(mix(L + (6.5, 1.5, 3.6), L, q) + A([0, 0, .7 * math.sin(math.pi * q)])) if h > t0 else (0, 0, -60); B['e'].rotation_euler = (0, 0, mix(math.pi, 3.9, ease(.8, 1, q))); sit = ease(t1 - .15, t1 + .25, h)
     more.toys.flap(B, h, 13); [(setattr(o, 'rotation_euler', (mix(o.rotation_euler.x, k * -.55, sit), 0, k * 1.25 * sit)), setattr(o, 'scale', (mix(1, .8, sit), mix(1, .72, sit), 1))) for o, k in B['w']]; B['b'].location.z *= 1 - sit; B['h'].rotation_euler = (0, -.35 * sit * max(0, math.sin(h * 6)) * (h < DUSK), .5 * sit * math.sin(h * 1.3))
     for o, rot, p, g in S['blade']: o.rotation_euler = (rot[0] + g * .04 * math.sin(h * 1.7 + p), rot[1] + g * .04 * math.sin(h * 1.3 + p * 2), rot[2])
     loc, to, lens, foc = camera(t); K.look(S['cam'], tuple(loc), tuple(to), 0, focus=tuple(foc), lens=lens)

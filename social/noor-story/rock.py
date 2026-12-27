@@ -28,8 +28,8 @@ def _(e, u): mouth(e, .13 * on('moved', 1.6, -.5), .9, roll=0)
 @pic(push=(1, 1.06, 620, 900))
 def _(e, u):
     k = on('left', 1.6, -.4); room(e, .46, 1230, win=(850, 760, 150, 480), day=.0 + .0, lamp=(250, 900, 560, 1.05), t=f.t, seed=26, beam=False)
-    if k > .02: w = 150 * 2 * k; opening(e, [(700, 1240), (700, 280), (700 + w, 280), (700 + w, 1240)], lambda g: heaven(g, None, .06, f.t, .3, stars=1., moon=(880, 480), seed=4))
-    [put(e, prop('cushion', 1., c), x, 1350, h=180, lit=1.) for x, c in ((230, '#6B4A66'), (480, '#B9A98A'))]; e.fill([(300, 1120), (420, 1118), (420, 1150), (300, 1152)], .5, edge=3) if 0 else None; put(e, prop('lantern'), 120, 1300, h=430, lit=1.); k > .5 and steps_(e, [(560, 1390), (640, 1330), (720, 1290), (800, 1262)], 1.15, n=since('left') * 3, dk=.12)
+    if k > .02: w = 150 * 2 * k; opening(e, [(700, 1240), (700, 280), (700 + w, 280), (700 + w, 1240)], lambda g: heaven(g, None, .06, f.t, .3, stars=1., seed=4))
+    [put(e, prop('cushion', 1., c), x, 1350, h=180, lit=1.) for x, c in ((520, '#B9A98A'),)]; e.fill([(300, 1120), (420, 1118), (420, 1150), (300, 1152)], .5, edge=3) if 0 else None; put(e, prop('lantern'), 120, 1300, h=430, lit=1.); put(e, prop('lantern'), 320, 1330, h=330, lit=1.); k > .5 and steps_(e, [(560, 1390), (640, 1330), (720, 1290), (800, 1262)], 1.15, n=since('left') * 3, dk=.12)
 @pic(push=(1, 1.03, 540, 850))
 def _(e, u): mouth(e, .13 + .19 * on('moved', 1.6, -.5), .9)
 @pic(push=(1, 1.03, 540, 850))
@@ -39,7 +39,7 @@ def _(e, u):
         if i > 1 and i / 74 > k: continue
         n = ('sheep', 'cow', 'camel', 'sheep', 'cow', 'sheep')[i % 6]; stand(e, V, q, prop(n) if n != 'camel' else prop('camel', 1., False), a * z * .40, z, {'sheep': .95, 'cow': 1.5, 'camel': 2.4}[n], up=.03 * abs(math.sin(f.t * 2 + i)), flip=i % 2 > 0, lit=.95, sh=.3, edge=2)
 @pic(push=(1, 1.10, 560, 760))
-def _(e, u): k = on('rolled', 2.2, -.4); mouth(e, .32 + .68 * k, .95, sun=(620, 620)); e.t = np.clip(e.t + .12 * k, 0, 1.03).astype(np.float32); k > .9 and [steps_(e, [(500 + 90 * i, 1500), (520 + 60 * i, 1260), (540 + 34 * i, 1060)], 1.0, n=since('walked') * 4, dk=.12) for i in (-1, 0, 1)]
+def _(e, u): k = on('rolled', 2.2, -.4); mouth(e, .32 + .68 * k, .95); e.t = np.clip(e.t + .12 * k, 0, 1.03).astype(np.float32); k > .9 and [steps_(e, [(500 + 90 * i, 1500), (520 + 60 * i, 1260), (540 + 34 * i, 1060)], 1.0, n=since('walked') * 4, dk=.12) for i in (-1, 0, 1)]
 @pic(push=(1, 1.06, 560, 800))
 def _(e, u): k = on('you', 1.2, -.6); mouth(e, 1 - .93 * k, .9)
 finish()

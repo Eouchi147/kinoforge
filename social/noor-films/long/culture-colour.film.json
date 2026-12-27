@@ -126,11 +126,11 @@
 },
 {
 "line": "He said: your Lord",
-"set": "clay",
-"scene": "custom",
+"set": "r_land:10",
+"scene": "r_land",
 "shot": 10,
 "at": 31.86,
-"pos": 260,
+"pos": 330,
 "first": 760,
 "frames": 111
 },

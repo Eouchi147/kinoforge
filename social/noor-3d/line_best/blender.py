@@ -82,5 +82,6 @@ def frame(bpy, ctx, S, i, t):
     K = S['K']; d = day(t); f = d % 1; n = int(d); h = max(0., math.sin((f - .22) / .56 * math.pi)) if .22 < f < .78 else 0.; sp = np.clip((day(t + .04) - day(t - .04)) / .08, 0, 1.6); a = (f - .5) * 2.3; el = math.radians(15 + 14 * h); s = S['sun']; s.rotation_euler = mathutils.Vector((math.cos(a) * math.cos(el), -math.sin(a) * math.cos(el), -math.sin(el))).to_track_quat('-Z', 'Y').to_euler(); s.data.energy = 10.5 * h ** .55 * (1 - .22 * sp); s.data.color = lin('#ffb765')[:3] if h <= 0 else tuple(mix(p, q, min(1, h * 1.1)) for p, q in zip(lin('#ff9d4a'), lin('#ffe0b0')))[:3]; S['sky'].data.energy = 22 + 60 * h
     for k, L in S['new']:
         for o in L: o.hide_render = n < k
-    D = .004 + .078 * min(1, d / NIGHTS) ** .8; setv(S['seat'].data, cushion(D)); S['pipe'].scale = (1 + .05 * D / .06, 1 + .05 * D / .06, 1); S['wear'][0].outputs[0].default_value = .85 * min(1, d / NIGHTS); S['motes'](t); y = keys(t, (W.a(2), .30), (W.a(4) + .5, 1.0), (W.b(4) + .5, .25)); shoot(S, CAM, t, SHIFT(t), focus=(0, y, .1))
+    # the teacher's own cushion is not shown: a lone seat could stand for a person
+    S['seat'].hide_render = S['pipe'].hide_render = True; S['wear'][0].outputs[0].default_value = .85 * min(1, d / NIGHTS); S['motes'](t); y = keys(t, (W.a(2), .30), (W.a(4) + .5, 1.0), (W.b(4) + .5, .25)); shoot(S, CAM, t, SHIFT(t), focus=(0, y, .1))
 if __name__ == '__main__': print(DURATION, T0, T1, [round(day(x), 2) for x in np.arange(0, DURATION, 1.)])
