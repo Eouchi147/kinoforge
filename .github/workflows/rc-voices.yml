@@ -53,8 +53,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: { pattern: 'takes-*', path: social/busier-stories/rc/takes, merge-multiple: true }
-      - run: |
-          git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add social/busier-stories/rc/takes; git commit -qm "Voice takes of run ${{ github.run_id }}"
-          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
+        with: { pattern: 'takes-*', path: takes-new, merge-multiple: true }
+      - run: bash social/busier-stories/rc/keep.sh takes-new "$GITHUB_REF_NAME" "$GITHUB_RUN_ID"

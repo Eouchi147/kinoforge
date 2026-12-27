@@ -1,0 +1,20 @@
+# Commits the takes of an rc-voices run whose own "keep" step failed, without recording again. Lives on branches only.
+# Push social/busier-stories/rc/keep/<name>.txt holding the run id (takes stay with a run for a limited time).
+name: rc-keep
+on:
+  push:
+    paths: ['social/busier-stories/rc/keep/*.txt']
+permissions: { contents: write, actions: read }
+jobs:
+  keep:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- social/busier-stories/rc/keep/ | tail -1); r=$(tr -cd 0-9 < "$f"); [ -n "$r" ]; echo "run=$r" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'takes-*', path: takes-new, merge-multiple: true, run-id: '${{ steps.p.outputs.run }}', github-token: '${{ github.token }}' }
+      - run: bash social/busier-stories/rc/keep.sh takes-new "$GITHUB_REF_NAME" "${{ steps.p.outputs.run }}"
