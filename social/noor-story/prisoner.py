@@ -18,10 +18,10 @@ def _(e, u):
     def B2(e):
         q = lambda X, Z: dunes(X, Z, 3.2, 60, 4) * step(9, 30, Z); V = cam(q, up=1.7, hz=700, f=1300); heaven(e, V, .85, f.t, .4, seed=111); land(e, V, q, sun=(-.7, .36, -.2), far=2600, haze=1800, tone=(.12, 1.)); stones(e, V, q, 26, 3)
         for z, x in sorted([(6.5 + .62 * i, -.2 + 1.5 * math.sin(i / 7.) + (.24 if i % 2 else -.24)) for i in range(40)], reverse=True): X, Y, s = V.xy(x, z, ground(q, x, z)); s > 20 and e.line(arc(X, Y, .13 * s, max(1.5, .13 * s * 1.7 / z * 1.4), 0, 6.283, 18), max(2, int(.035 * s)), 170)
-        put(e, saddle(), 540, 1230, h=330, rot=-9, lit=1.05); dust(e, 540, 1180, 900, 110, .5 * (1 - on('caught', 3.)), 5)
+        cord(e, [tuple(p) for p in curve([(210, 1236), (360, 1196), (520, 1236), (690, 1200), (880, 1240)], 60, False)], 30); dust(e, 540, 1180, 900, 110, .5 * (1 - on('caught', 3.)), 5)
     turn(e, 'caught', A, B2, 1.3, -.9)
 @pic(push=(1, 1.06, 540, 880))
-def _(e, u): V = place(e, .72, x=360, b=(330 + 6 * u, 1040, 1.)); put(e, stool(), 800, 1290, h=250, lit=.95)
+def _(e, u): V = place(e, .72, x=360, b=(330 + 6 * u, 1040, 1.))
 @pic(push=(1, 1.03, 540, 880))
 def _(e, u):
     n = on('next', 2.6, -1.9); k = math.sin(math.pi * min(1., n)); day = .72 - .54 * k; place(e, day, x=360, b=(330 + 300 * e_(u / 3.4) if n < .5 else 150 + 200 * n, 1040, max(0., 1 - 1.9 * k))); n > .4 and put(e, foodbowl(0), 690, 1300, h=130, lit=.55 + .4 * day); n > .4 and e.fill(arc(690, 1186, 104, 15, 0, 6.283, 30), .9 * day + .2, lambda X, Y: Y + 2 * np.sin(X / 13 + f.t * 2), edge=0)
@@ -32,7 +32,7 @@ def _(e, u):
     X, Y, s = V.xy(1.12, 5.9); g = np.exp(-((xx - X) / 210) ** 2 - ((yy - Y) / 66) ** 2) * (e.t > .1); e.t = np.clip(e.t + .5 * g, 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .5 * g).astype(np.float32); put(e, lying_cat(), X, Y + 20, h=(.62 + .008 * math.sin(f.t * 2.2)) * s, lit=1.)
 @pic(push=(1.12, 1.3, 540, 900))
 def _(e, u):
-    k = e_(u / 2.6); place(e, .70, x=540, r=150, b=(330 + 40 * k, 1040, .9)); g = np.exp(-((xx - 540 + .9 * (yy - 900) + 420 * (1 - k)) / 90) ** 2) * (yy < 1240) * (np.abs(xx - 540) < 146); e.t = np.clip(e.t * (1 - .15 * (1 - k)) + .42 * g * (e.t > .1), 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .7 * g).astype(np.float32)
+    k = e_(u / 2.6); place(e, .70, x=540, r=150, b=(330 + 40 * k, 1040, .9))
 @pic(push=(1.04, 1, 540, 820))
 def _(e, u):
     k = min(1., max(0., (u - .3) / 1.7)); V = mosque(e, x=.0, up=1.7, lit=.9, hz=560); bars(e, 340, 1040, .9); x = 280; r = 112
@@ -54,7 +54,7 @@ def _(e, u):  # "your face", "your town": nothing stands for the Prophet; the sh
     opening(e, P, view); w = 230 * math.cos(math.radians(8 + 98 * a)); o = 40 * math.sin(math.radians(98 * a))
     for s in (-1, 1):  # two leaves of planks, each on its hinge
         X0 = 540 + s * 230; X1 = X0 - s * w; L = [(X0, 400), (X1, 400 - o), (X1, 1110 + o), (X0, 1110)]; e.fill(L, (.30 if s < 0 else .24) + .30 * a, lambda X, Y: X, edge=6); [e.line([(X0 + (X1 - X0) * t, 400 - o * t), (X0 + (X1 - X0) * t, 1110 + o * t)], 4) for t in (.25, .5, .75)]; [e.fill([(X0, y), (X0 + (X1 - X0) * .92, y - o * .92 * d_), (X0 + (X1 - X0) * .92, y + 44 - o * .92 * d_), (X0, y + 44)], .16 + .2 * a, edge=4) for y, d_ in ((500, .72), (960, -.64))]
-    e.fill([(236, 1158), (844, 1158), (870, 1206), (210, 1206)], .40 + .4 * a, lambda X, Y: Y, edge=5); g = a * np.clip((yy - 1240) / 40, 0, 1) * np.exp(-((xx - 560 + .2 * (yy - 1240)) / (210 + .3 * (yy - 1240).clip(0))) ** 4) * np.exp(-((yy - 1330) / 110) ** 4); e.t = np.clip(e.t + .40 * g, 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .35 * g).astype(np.float32)
+    e.fill([(236, 1158), (844, 1158), (870, 1206), (210, 1206)], .40 + .4 * a, lambda X, Y: Y, edge=5)
 @pic(push=(1, 1.06, 480, 800))
 def _(e, u):
     room(e, .56, 1240, day=.9, seed=114, bricks=False, t=f.t); P = [(390, 1240), (390, 420), (770, 420), (770, 1240)]; V = View(0, 1.7, 0, 0, 760, 1300)

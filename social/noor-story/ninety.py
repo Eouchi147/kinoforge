@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('ninety', ['He killed ninety', 'nine people'], ('Read it in Sahih al-Bukhari, 3470', 'اقرأها في صحيح البخاري ومسلم'), verse={10: dict(part='039053', a=0, b=24.3, ar='0-5 6-10 11-15 16-19', en=['Say, “O My servants who have transgressed against', 'themselves [by sinning], do not despair of the mercy', 'of Allah. Indeed, Allah forgives all sins. Indeed, it', 'is He who is the Forgiving, the Merciful.”'], ref="Qur'an 39:53")})
+begin('ninety', ['He killed ninety', 'nine people'], ('Read it in Sahih al-Bukhari, 3470', 'اقرأها في صحيح البخاري ومسلم'), verse={10: dict(part='aaqib-039053', a=0.00, b=25.56, t=[0.0, 8.18, 12.87, 19.17], ar='0-5 6-10 11-15 16-19', en=['Say, “O My servants who have transgressed against', 'themselves [by sinning], do not despair of the mercy', 'of Allah. Indeed, Allah forgives all sins. Indeed, it', 'is He who is the Forgiving, the Merciful.”'], ref="Qur'an 39:53")})
 G = lambda X, Z: X * 0.
 def village(e, V, x, z, n, seed, lit, windows=0., w=17, tw=1.7):  # low houses close together; windows: how brightly their lamps burn
     r = np.random.default_rng(seed); L = sorted([(z + r.uniform(-7, 7), x + r.uniform(-1, 1) * w, r.uniform(3.4, 6), r.uniform(3, 6.4), i) for i in range(n)], reverse=True)

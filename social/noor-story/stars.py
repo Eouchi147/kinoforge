@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('stars', ['He waited', 'for the sunset'], ("Read it in the Qur'an, 6:75 to 79", 'اقرأها في سورة الأنعام'), verse={5: dict(part='006079', a=0, b=13.7, ar='0-2 3-6 7-8 9-12', en=['Indeed, I have turned my face toward He who', 'created the heavens and the earth, inclining', 'toward truth, and I am not of those who', 'associate others with Allah.”'], ref="Qur'an 6:79")})
+begin('stars', ['He waited', 'for the sunset'], ("Read it in the Qur'an, 6:75 to 79", 'اقرأها في سورة الأنعام'), verse={5: dict(part='aaqib-006079', a=0.00, b=16.34, t=[0.0, 3.78, 8.41, 10.45], ar='0-2 3-6 7-8 9-12', en=['Indeed, I have turned my face toward He who', 'created the heavens and the earth, inclining', 'toward truth, and I am not of those who', 'associate others with Allah.”'], ref="Qur'an 6:79")})
 Y0 = 930
 _r = np.random.default_rng(12); HOLES = [(_r.uniform(0, W), _r.uniform(30, Y0 - 40), _r.uniform(2., 4.6), _r.uniform(0, 6)) for _ in range(150)]
 def sky_(e, glow=0., k=1., t=0.):  # a black sheet of paper pricked with holes, a lamp behind it; glow: the day comes

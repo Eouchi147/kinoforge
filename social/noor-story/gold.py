@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('gold', ['The man whose keys', 'were too heavy'], ("Read it in the Qur'an, 28:76 to 82", 'اقرأها في سورة القصص'), verse={4: dict(part='028081', a=0, b=22.6, ar='0-3 4-9 10-12 13-16', en=['And We caused the earth to swallow him and his', 'home. And there was for him no company to aid', 'him other than Allah, nor was he of those who', '[could] defend themselves.'], ref="Qur'an 28:81")})
+begin('gold', ['The man whose keys', 'were too heavy'], ("Read it in the Qur'an, 28:76 to 82", 'اقرأها في سورة القصص'), verse={4: dict(part='aaqib-028081', a=0.00, b=20.50, t=[0.0, 2.97, 11.94, 13.86], ar='0-3 4-9 10-12 13-16', en=['And We caused the earth to swallow him and his', 'home. And there was for him no company to aid', 'him other than Allah, nor was he of those who', '[could] defend themselves.'], ref="Qur'an 28:81")})
 G = lambda X, Z: X * 0.
 def town_(e, day=1., gap=0., open_=0., z=0., crack=0., sink=0., up=2.2, lit=1.):
     V = View(0, up, z, 0, 720, 1350); heaven(e, V, day, f.t, .4, seed=18); flat(e, V, tone=(.05 + .2 * day, .3 + .7 * day)); street(e, V, 7.2, 7, (.35 + .65 * day) * lit, 41, open_=open_)

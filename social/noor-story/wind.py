@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('wind', ['The people who', 'thought it was rain'], ("Read it in Qur'an 46:21-25", 'اقرأها في سورة الأحقاف 21-25'), verse={3: dict(part='046024', a=0, b=22.7, ar='0-4 5-8 9-13 14-17', en=['And when they saw it as a cloud approaching their valleys, they said,', '“This is a cloud bringing us rain!” Rather, it is that for which', 'you were impatient: a wind, within it a painful punishment,'], ref="Qur'an 46:24")})
+begin('wind', ['The people who', 'thought it was rain'], ("Read it in Qur'an 46:21-25", 'اقرأها في سورة الأحقاف 21-25'), verse={3: dict(part='aaqib-046024', a=0.00, b=26.50, t=[0.0, 8.03, 13.73, 19.39], ar='0-4 5-8 9-13 14-17', en=['And when they saw it as a cloud approaching their valleys, they said,', '“This is a cloud bringing us rain!” Rather, it is that for which', 'you were impatient: a wind, within it a painful punishment,'], ref="Qur'an 46:24")})
 SUN = (-.7, .42, -.3); Q0 = lambda X, Z: X * 0.
 def tower(e, V, x, z, w, H, y=0., lit=1., seed=0):  # a proud tall building of cut stone: three steps, tall pillars along its front, a heavy crown, almost no window
     F = lambda P, t, v=None, ed=4: quad(e, V, P, t * lit, v, ed); b = y; k = w; ed = 5 if V.xy(x, z, 0)[2] > 22 else 3; vx = V.x > x
@@ -49,13 +49,15 @@ def storm(e, u, k):
     [dust(e, 200 + 340 * i, 1080 + 30 * i, 760, 210, .5 * k, 6 + i) for i in range(3)]; gale(e, f.t, k)
 @pic(push=(1, 1, 540, 850))
 def _(e, u): turn(e, 'strong', lambda e: storm(e, u, 1. - .55 * on('strong', 1., -1.4)), lambda e: after(e, u, max(0., since('strong'))), 1.4, -.9)
-def doorway(e, s, lit=1.): room(e, .66 * lit, 1240, day=.9 * lit, seed=247, bricks=True, t=f.t, floor=.62 * lit); e.fill([(276, 1242), (276, 360), (844, 360), (844, 1242)], .34, lambda X, Y: X, edge=6); e.fill([(330, 1242), (330, 420), (790, 420), (790, 1242)], .06, edge=4); curtain(e, 330, 790, 420, 1218, s, f.t, lit)
+def restless(e, u):  # the same town from nearer: the palms are thrown to and fro under the cloud
+    V = View(0, 3.2, 0, 0, 760, 1150); heaven(e, V, .62, f.t, .4, seed=247); stormcloud(e, 470 + 24 * u, 330, 900, 300, f.t, .26, 4); flat(e, V, tone=(.12, .86)); town(e, V, 16, (-24, 22), (26, 60), lit=.86, seed=21, open_=.3, h=(2.6, 3.8))
+    [palm(e, X, Y, r_ * s, f.t * 1.5 + i, .34, i) for i, (x, z, r_) in enumerate(((-9.5, 30, 8.), (6.5, 27, 7.2), (-3.4, 22, 6.6), (9.2, 19, 7.4), (-6.2, 15, 6.2))) for X, Y, s in (V.xy(x, z),)]; gale(e, f.t, .28, 60, 5)
 @pic(push=(1, 1.04, 540, 850))
 def _(e, u):
     def A(e):
         V = View(0, 15., 0, 0, 480, 1150); heaven(e, V, .9, f.t, .4, seed=248); g = lambda X, Z: 90 * step(150, 420, Z) * ridges(X, Z, 230, 6, .5, 71) + .3 * fbm(X, Z, 30.); fr = 170 - 26 * u; sh = lambda X, Z: step(fr + 40, fr + 30, Z + 6 * np.sin(X / 11.)) * step(fr - 30, fr - 20, Z + 6 * np.sin(X / 11.)); stormcloud(e, 300 + 60 * u, 330, 620, 200, f.t, .36, 4); land(e, V, g, sun=SUN, far=2600, haze=1700, tone=(.14, 1.), look=lambda X, Z, l, d: (.14 + .86 * l) * (1 - .45 * sh(X, Z))); r = np.random.default_rng(3); T = [(r.uniform(-34, 34), r.uniform(24, 110)) for _ in range(34)]
         town(e, V, 40, (-36, 30), (30, 100), lit=1., seed=18, hgt=g, open_=.4, h=(2.6, 3.8)); [palm(e, X, Y, r_ * s, f.t, .2, i) for i, (z, x, r_) in enumerate(sorted(((z, x, 5 + 3 * ((x * 7) % 1)) for x, z in T), reverse=True)) for X, Y, s in (V.xy(x, z, ground(g, x, z)),) if -60 < X < W + 60]; label('Madinah', 540, 1120, 66, on('town', .8, -.2), side='c', ar='المدينة'); k = max(0., 1 - u / 1.6); k > 0 and (gale(e, f.t, k, 150, 5), dust(e, 540, 900, 1300, 900, .7 * k, 3))
-    turn(e, 'goes', A, lambda e: doorway(e, .95 * math.sin(max(0., since('goes', -.6)) * 2.3)), 1., -1.1)
+    turn(e, 'goes', A, lambda e: restless(e, max(0., since('goes', -1.))), 1., -1.1)
 def ledge(e, u, day, drops=0.):  # a clay window ledge with an empty bowl
     room(e, .60 * (.55 + .45 * day), 1500, day=day, seed=249, bricks=True, t=f.t); D = [(250, 1130), (250, 470), (830, 470), (830, 1130)]; e.fill([(196, 1150), (196, 410), (884, 410), (884, 1150)], .52 * (.6 + .4 * day), lambda X, Y: X, edge=6)
     def out(g): V = View(0, 3., 0, 0, 900, 1100); heaven(g, V, .25 + .6 * day, f.t, .4, seed=250); stormcloud(g, 620 - 14 * u, 800, 900, 420, f.t, .20 + .22 * day, 4); flat(g, V, tone=(.10, .4 + .6 * day)); town(g, V, 12, (-16, 14), (26, 44), lit=.4 + .6 * day, seed=19)

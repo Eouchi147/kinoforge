@@ -1,6 +1,6 @@
 from storykit import *
 from storyprops import *
-begin('ark', ['The son who', 'chose the mountain'], ("Read it in the Qur'an, chapter 11", 'اقرأها في سورة هود'), verse={1: dict(part='011042', a=.6, b=23.1, ar='0-5 6-8 9-11 12-14 15-18', en=['And it sailed with them through waves like', 'mountains, and Noah called to his son who was', 'apart [from them], “O my son, come aboard with', 'us and be not with the disbelievers.”'], ref="Qur'an 11:42")})
+begin('ark', ['The son who', 'chose the mountain'], ("Read it in the Qur'an, chapter 11", 'اقرأها في سورة هود'), verse={1: dict(part='aaqib-011042', a=0.00, b=27.32, t=[0.0, 6.06, 8.94, 11.73, 20.95], ar='0-5 6-8 9-11 12-14 15-18', en=['And it sailed with them through waves like', 'mountains, and Noah called to his son who was', 'apart [from them], “O my son, come aboard with', 'us and be not with the disbelievers.”'], ref="Qur'an 11:42")})
 def flood(e, t, x=0., hz=640, up=9., h=9., day=.22, ship=None, rock=None, L=90):
     V = View(x, up, 0, 0, hz); blank(heaven(e, V, day, t, .8, seed=2, drift=26)); H_ = lambda X, Z: swell(X, Z, t, h, L, .4, sharp=.9)
     if rock: X0, Z0, m = rock; s = E(1.); land(s, V, lambda X, Z: (m + 5) * np.exp(-((X - X0) / 19) ** 2 - ((Z - Z0) / 14) ** 2) * (.45 + .95 * ridges(X, Z, 18, 6, .62, 4)) - 5, sun=(-.8, .4, -.2), far=400, haze=1500, tone=(.02, .72)); over(e, s)
@@ -13,7 +13,7 @@ def judi(e, t, w, up, day, look=90, dist=6000, f_=2600, clouds=.6, hz=700, ship=
 @pic(push=(1, 1, 540, 800))
 def _(e, u): flood(e, f.t + 3.6, ship=(-10 + 1.4 * u, 112, 20))
 @pic(push=(1, 1, 540, 800))
-def _(e, u): flood(e, f.t, x=8, rock=(8, 105, 19), ship=(-22 - 1.0 * u, 150 + 4 * u, 18))
+def _(e, u): flood(e, f.t, x=8, hz=830, rock=(8, 105, 13), ship=(-22 - 1.0 * u, 150 + 4 * u, 18))
 @pic(push=(1, 1.04, 540, 900))
 def _(e, u): flood(e, f.t, up=6, h=6, ship=(0, 66 + 1.0 * u, 18))
 @pic(push=(1, 1, 540, 800))
@@ -27,7 +27,7 @@ def _(e, u):  # the street of nine hundred and fifty years: day, night, day
 def _(e, u): k = on('swallow', 7); judi(e, f.t, 2060 - 760 * k, 2080, .45 + .45 * k, look=90, dist=3300, f_=2600, clouds=.7 - .3 * k, hz=640, ship=95); label('Judi', 700, 560, 62, on('rest', .8), ar='الجودي')
 @pic(push=(1, 1.06, 540, 900))
 def _(e, u):
-    def A(e): V = View(0, 14, 0, 0, 720); room(e, .42, 1500, (540, 730, 290, 510), .8, bricks=False, view=lambda g: (blank(heaven(g, V, .85, f.t, .5, seed=1)), sea(g, V, f.t, 0, .7, 22, glint=600, far=5000)))
+    def A(e): V = View(0, 14, 0, 0, 720); room(e, .42, 1500, (540, 730, 290, 510), .8, bricks=False, beam=False, view=lambda g: (blank(heaven(g, V, .85, f.t, .5, seed=1)), sea(g, V, f.t, 0, .7, 22, far=5000, tone=(.12, .74))))
     def B(e): boards(e, .60, (200, 500, 700)); k = .5 + .5 * math.sin(f.t * 40) * (since('maybe') % 3 < 1.2); put(e, prop('phone', txt=((230, 'Call', 60),)), 560 + 4 * k, 760, h=760, rot=-8 + .5 * k, mid=True); put(e, art(240, 240, ('e 120 120 108 108', .30), ('e 120 120 96 96', .92)), 566 + 4 * k, 820, h=230, mid=True, sh=0); label('Call', 566 + 4 * k, 818, 84, on('maybe', 1.2, .5), it=False, side='m'); e.w = np.maximum(e.w, .5 * np.exp(-((xx - 560) ** 2 + (yy - 760) ** 2) / 2 / 330 ** 2))
     turn(e, 'maybe', A, B)
 finish()

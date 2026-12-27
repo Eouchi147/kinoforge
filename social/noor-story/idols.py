@@ -1,26 +1,29 @@
 from storyplaces import *
-begin('idols', ['My dear father,', 'four times'], ("Read it in the Qur'an, 19:41 to 50", 'اقرأها في سورة مريم'), verse={6: dict(part='019047', a=0, b=10.4, ar='0-2 3-5 6-9', en=['[Abraham] said, “Peace will be upon you. I will', 'ask forgiveness for you of my Lord. Indeed, He', 'is ever gracious to me.”'], ref="Qur'an 19:47")})
+begin('idols', ['My dear father,', 'four times'], ("Read it in the Qur'an, 19:41 to 50", 'اقرأها في سورة مريم'), verse={6: dict(part='aaqib-019047', a=0.00, b=12.70, t=[0.0, 2.73, 6.14], ar='0-2 3-5 6-9', en=['[Abraham] said, “Peace will be upon you. I will', 'ask forgiveness for you of my Lord. Indeed, He', 'is ever gracious to me.”'], ref="Qur'an 19:47")})
 G = lambda X, Z: X * 0.
-def home(e, lamp=(250, 560, 560, 1.05), n=0., door=0., steam=0., cloth=True, table=1., swing=0., wall=.44, cups=None):  # one room: a low table with two stools, something under a cloth in the corner
-    x, y, r, k = lamp; room(e, wall, 1160, lamp=lamp, t=f.t, seed=61, bricks=True, floor=.5)
+def home(e, lamp=(250, 560, 560, 1.05), n=0., door=0., steam=0., cloth=True, table=1., swing=0., wall=.44, cups=None):  # one room: a long low table, an idol on its shelf
+    room(e, wall, 1160, lamp=lamp, t=f.t, seed=61, bricks=True, floor=.5)
     if door:  # the door stands open on the night
-        e.fill([(700, 1168), (700, 610), (1010, 610), (1010, 1168)], .72, edge=5); e.fill([(730, 1166), (730, 640), (980, 640), (980, 1166)], lambda X, Y: .10 + .16 * (Y > 900), lambda X, Y: Y + 4 * np.sin(X / 60), edge=5); r2 = np.random.default_rng(3); [e.fill(arc(r2.uniform(745, 965), r2.uniform(660, 880), 3, 3, 0, 6.283, 8), 1.05) for _ in range(16)]; e.fill([(980, 1168), (980, 640), (1076, 590), (1076, 1240)], .36, lambda X, Y: X, edge=5)
+        e.fill([(700, 1168), (700, 610), (1010, 610), (1010, 1168)], .72, edge=5); opening(e, [(730, 1166), (730, 640), (980, 640), (980, 1166)], night); e.fill([(980, 1168), (980, 640), (1076, 590), (1076, 1240)], .36, lambda X, Y: X, edge=5)
     if cloth and not door: e.fill([(690, 760), (1040, 760), (1040, 800), (690, 800)], .56, lambda X, Y: Y, edge=4); [e.line([(q, 800), (q, 850), (q + (30 if q < 800 else -30), 800)], 9) for q in (740, 990)]; put(e, idol(1), 866, 762, h=400, lit=.78)
-    if table > .02: put(e, stool(), 120 - 300 * (1 - table), 1330, h=210, lit=.95); put(e, stool(), 962 + 300 * (1 - table), 1330, h=210, lit=.8); put(e, lowtable(), 540 + 1300 * (1 - table), 1350, h=190, lit=.95)
+    if table > .02: put(e, lowtable(), 540 + 1300 * (1 - table), 1350, h=190, lit=.95)
     if table > .98: [put(e, prop('cup'), 300 + 160 * i, 1168, h=100 * min(1, n - i) ** .5, lit=1.) for i in range(4) if n > i]
     if steam > .01:
         for i in range(4):
             if n > i: [e.line([(300 + 160 * i + 10 * (j * 2 - 1) + 150 * (q / 330) ** 1.6 + 16 * math.sin(q / 44 - f.t * 1.6 + i + j), 1066 - q) for q in range(0, int(320 * steam), 12)], 4, 110) for j in (0, 1)]
-def hanging(e, a, x0=430, L=560, h=250):  # an oil lamp on a chain; a: how far it swings
+def night(g):  # what the open door shows: the street of the town, its palms, the stars
+    heaven(g, None, .22, f.t, .3, stars=1., seed=62); g.fill([(-9, 1010), (W + 9, 1004), (W + 9, Hh), (-9, Hh)], .20, lambda X, Y: Y + 3 * np.sin(X / 40), edge=3); [palm(g, x, 1020, h, f.t, .10, i) for i, (x, h) in enumerate(((770, 210), (946, 250)))]; [put(g, house(i), x, 1030 + 14 * i, h=h, lit=.42, edge=2) for i, x, h in ((1, 800, 130), (0, 930, 150), (2, 860, 110))]
+def hanging(e, a, x0=430, L=560, h=250, more=((-290, 300, 165), (215, 215, 150))):  # the oil lamps of the house on their chains, one of them near; a: how far they swing
+    for i, (dx, l, g) in enumerate(more): b = a * (.8, .65)[i] * math.cos(.5 * i); X, Y = x0 + dx + l * math.sin(b), l * math.cos(b); e.line([(x0 + dx, -9), (X, Y)], 4); put(e, prop('lantern'), X + 60 * math.sin(b), Y + g - 6, h=g, rot=-math.degrees(b), lit=.95, sh=0)
     x, y = x0 + L * math.sin(a), L * math.cos(a); e.line([(x0, -9), (x, y)], 6); put(e, prop('lantern'), x + 60 * math.sin(a), y + h - 6, h=h, rot=-math.degrees(a), lit=1.1, sh=0); return x, y + 130
 @pic(push=(1, 1.30, 560, 900))
 def _(e, u):
     e.t[:] = .30; e.v = (yy + 7 * np.sin(xx / 60) + 5 * NZ).astype(np.float32); e.t += .05 * (NZ > .4); k = .85 + .06 * math.sin(f.t * 9) + .04 * math.sin(f.t * 23)
     e.fill([(230, 1170), (230, 330), (850, 330), (850, 1170)], .5, lambda X, Y: X, edge=6); e.fill([(290, 1170), (290, 390), (790, 390), (790, 1170)], lambda X, Y: .20 + .62 * k * np.exp(-((X - 380) / 260) ** 2 - ((Y - 760) / 340) ** 2), lambda X, Y: Y + 6 * np.sin(X / 70), edge=5); q = np.s_[395:1170, 294:788]; e.w[q] = np.maximum(e.w[q], (.95 * k * np.exp(-((xx - 380) / 300) ** 2 - ((yy - 760) / 380) ** 2))[q])
-    e.fill([(290, 1170), (290, 1010), (790, 1010), (790, 1170)], lambda X, Y: .34 + .4 * k * np.exp(-((X - 420) / 260) ** 2), lambda X, Y: Y, edge=4); e.w[1014:1170, 294:788] = np.maximum(e.w[1014:1170, 294:788], .6 * k * np.exp(-((xx - 420) / 260) ** 2)[1014:1170, 294:788]); lampdish(e, 390, 1000, 74, 1., f.t); put(e, idol(1), 690, 1012, h=310, lit=.4, sh=.3)
+    e.fill([(290, 1170), (290, 1010), (790, 1010), (790, 1170)], lambda X, Y: .34 + .4 * k * np.exp(-((X - 420) / 260) ** 2), lambda X, Y: Y, edge=4); e.w[1014:1170, 294:788] = np.maximum(e.w[1014:1170, 294:788], .6 * k * np.exp(-((xx - 420) / 260) ** 2)[1014:1170, 294:788]); [lampdish(e, x, y, q, 1., f.t + 2 * i) for i, (x, y, q) in enumerate(((345, 985, 50), (470, 990, 52), (395, 1040, 66)))]; put(e, idol(1), 690, 1012, h=310, lit=.4, sh=.3)
     e.fill([(200, 1170), (880, 1170), (930, 1270), (150, 1270)], .60, lambda X, Y: Y + 3 * np.sin(X / 50), edge=6); e.fill([(150, 1270), (930, 1270), (930, 1320), (150, 1320)], .34, edge=5); e.t[1320:] = .22; put(e, boulder(), 600, 1252, h=170, lit=.9, sh=.6)
 @pic(push=(1.05, 1, 640, 900))
-def _(e, u): home(e, (170, 420, 560, 1.)); put(e, prop('lantern'), 170, 470, h=250, lit=1.1, sh=0); e.line([(170, 230), (170, 130), (-9, 130)], 10)
+def _(e, u): home(e, (170, 420, 560, 1.)); hanging(e, .02 * math.sin(f.t * 1.2), 170, 260, 250, ((210, 190, 160), (395, 250, 140)))
 @pic(push=(1, 1.10, 820, 800))
 def _(e, u): k = e_((u - .3) / 2.6); x = 170 + 300 * k; home(e, (x + 40, 700 - 160 * k, 480, 1.05), on('pray', .6)); a = .05 * math.sin(f.t * 1.4); hanging(e, a, x + 40, 420 - 40 * k)
 @pic(push=(1, 1.05, 540, 800))
@@ -44,17 +47,20 @@ def _(e, u):
             if i == 1 and s > .5: [e.fill([(x + dx + a_ * c_ - b_ * s_, y - 40 + a_ * s_ + b_ * c_) for a_, b_ in P], .62, lambda X, Y: X * .5 + Y, edge=4) for P, dx, c_, s_ in (([(-46, -40), (4, -44), (-8, -10), (10, 6), (-6, 40), (-30, 36)], -70 * q, .9, .43), ([(-8, -44), (46, -40), (34, 34), (0, 40), (8, 6), (-14, -8)], 60 * q, .8, -.6), ([(-14, -10), (12, -14), (16, 10), (-10, 14)], 6, .7, .7))]
             else: put(e, prop('cup'), x, y - 46, h=100, rot=r, mid=True, lit=1., sh=.5 if s > .45 else 0)
 @pic(push=(1, 1.05, 700, 950))
-def _(e, u): home(e, (150, 620, 560, 1.05), 0, door=1, table=0); hanging(e, .08 * math.exp(-.5 * u) * math.sin(2.6 * u), 140, 440, 230); put(e, boulder(), 850, 1236, h=110, lit=.9)
+def _(e, u): home(e, None, 0, door=1, table=0, wall=.52)
 @pic(push=(1, 1.05, 540, 900))
 def _(e, u):
-    h = lambda X, Z: 1.1 * fbm(X, Z, 18) * step(6, 16, Z) + 5 * step(30, 90, Z) * fbm(X, Z, 60); V = View(0, 2.1, 0, 0, 700, 1250); heaven(e, V, .32, f.t, .35, stars=.4, seed=62, moon=(820, 300)); land(e, V, h, sun=(.5, .4, .6), far=2500, haze=1800, tone=(.05, .7)); [stand(e, V, h, bush(i, 1.), x, z, 1.1, lit=.62) for i, (x, z) in enumerate(((-4.5, 14), (5.4, 18), (2.8, 9.5)))]; quad(e, V, [(-3, 1.9, .10), (3, 1.9, .10), (3, 2.55, .10), (-3, 2.55, .10)], .62, lambda X, Y: Y + 3 * np.sin(X / 50), 6); quad(e, V, [(-3, 2.55, .10), (3, 2.55, .10), (3, 2.55, 0), (-3, 2.55, 0)], .3, None, 0); X, Y, s = V.xy(.55, 2.35, .10); put(e, boulder(), X, Y, h=.30 * s, lit=.95); e.w[int(V.xy(0, 2.7)[1]):] = np.maximum(e.w[int(V.xy(0, 2.7)[1]):], .7 * np.exp(-((xx - 540) / 380) ** 2)[int(V.xy(0, 2.7)[1]):])
+    h = lambda X, Z: 1.1 * fbm(X, Z, 18) * step(6, 16, Z) + 5 * step(30, 90, Z) * fbm(X, Z, 60); V = View(0, 2.1, 0, 0, 700, 1250); heaven(e, V, .30, f.t, .35, stars=.8, seed=62); land(e, V, h, sun=(.5, .4, .6), far=2500, haze=1800, tone=(.05, .7)); stones(e, V, h, 40, 9); [stand(e, V, h, bush(i, 1.), x, z, 1.1, lit=.62) for i, (x, z) in enumerate(((-4.5, 14), (5.4, 18), (2.8, 9.5), (-7.5, 24), (9.5, 27)))]
 @pic(push=(1.05, 1, 560, 900))
 def _(e, u):
-    h = lambda X, Z: 2.2 * fbm(X, Z, 30) * step(8, 30, Z) + 90 * step(120, 380, Z) * ridges(X, Z, 150, 6, .5, 5); V = cam(h, up=5.5, hz=600, f=1250); heaven(e, V, .24, f.t, .4, stars=.6, seed=62); land(e, V, h, sun=(.5, .4, .6), far=4000, haze=2600, tone=(.03, .6)); o = 1 - on('go', 1.8, -.2); x, z = 4., 46.; X, Y, s = V.xy(x, z, ground(h, x, z)); put(e, house(2), X, Y, h=5.2 * s, lit=.6, sh=.3); wx, wy = X - .9 * s * .8, Y - 1.1 * s
-    if o > .01: g = o * np.exp(-((xx - wx) ** 2 + (yy - wy) ** 2) / (2 * (1.5 * s) ** 2)); e.t = np.clip(e.t + .7 * g, 0, 1.04).astype(np.float32); e.w = np.maximum(e.w, g); e.fill([(wx - .42 * s, wy + 1.05 * s), (wx - .42 * s, wy - .5 * s), (wx + .30 * s, wy - .5 * s), (wx + .30 * s, wy + 1.05 * s)], .1 + .95 * o, edge=3); e.w[int(wy - .5 * s):int(wy + 1.05 * s), int(wx - .42 * s):int(wx + .3 * s)] = o
+    h = lambda X, Z: 2.2 * fbm(X, Z, 30) * step(8, 30, Z) + 90 * step(120, 380, Z) * ridges(X, Z, 150, 6, .5, 5); V = cam(h, up=5.5, hz=600, f=1250); heaven(e, V, .24, f.t, .4, stars=.6, seed=62); land(e, V, h, sun=(.5, .4, .6), far=4000, haze=2600, tone=(.03, .6)); q = 9 * on('go', 3.2, -.6)
+    for i, (x, z) in enumerate(((-9, 62), (1.5, 60), (11, 58), (-4.2, 52), (6.4, 50), (-11.5, 47), (13, 46), (.8, 45))):
+        X, Y, s = V.xy(x, z, ground(h, x, z)); put(e, house(i % 3), X, Y, h=(4.6, 5.2, 4.2)[i % 3] * s, lit=.6, sh=.3, edge=3); o = min(1., max(0., i + 1.6 - q)) if i not in (1, 5) else 0
+        if o > .01: wx, wy, a = X + (.5 - i % 2) * 1.2 * s, Y - 2.1 * s, .36 * s; g = .8 * o * np.exp(-((xx - wx) ** 2 + (yy - wy) ** 2) / (2 * (1.1 * s) ** 2)); e.w = np.maximum(e.w, g); e.t = np.clip(e.t + .4 * g, 0, 1.04).astype(np.float32); e.fill([(wx - a, wy + 1.3 * a), (wx - a, wy - 1.3 * a), (wx + a, wy - 1.3 * a), (wx + a, wy + 1.3 * a)], .1 + .95 * o, edge=3); e.w[int(wy - 1.3 * a):int(wy + 1.3 * a), max(0, int(wx - a)):int(wx + a)] = o
 @pic(push=(1, 1.03, 540, 850))
 def _(e, u):
-    h = lambda X, Z: .5 * fbm(X, Z, 20) + 70 * step(110, 330, Z) * ridges(X, Z, 120, 6, .5, 1); V = cam(h, up=1.9, hz=900, f=1300); heaven(e, V, .93, f.t, .4, seed=63); land(e, V, h, sun=(-.6, .45, .2), far=3000, haze=2500, tone=(.2, 1.)); stones(e, V, h, 40); X, Y, s = V.xy(-2.2, 11, ground(h, -2.2, 11)); put(e, tent(), X, Y, h=2.7 * s, lit=1.); k = min(1, since('isaac', -.5) / 5.5); X, Y, s = V.xy(.95, 9.5, ground(h, .95, 9.5)); H_ = 940; T_ = tree(5, 1., 800, 620); put(e, T_, X, Y, h=max(8, H_ * (.05 + .95 * e_(k))), lit=1.) if k > 0 else None
+    h = lambda X, Z: .5 * fbm(X, Z, 20) + 70 * step(110, 330, Z) * ridges(X, Z, 120, 6, .5, 1); V = cam(h, up=1.9, hz=900, f=1300); heaven(e, V, .93, f.t, .4, seed=63); land(e, V, h, sun=(-.6, .45, .2), far=3000, haze=2500, tone=(.2, 1.)); stones(e, V, h, 40); k = since('isaac', -.5); r = np.random.default_rng(8); T = sorted(((z, r.uniform(-1, 1) * (1.6 + .40 * z)) for z in 11 + 75 * np.linspace(0, 1, 54) ** 1.4), reverse=True)
+    for i, (z, x) in enumerate(T): q = (i * 23) % 54; g = 1. if q < 16 else e_((k - .11 * (q - 16)) / 2.2); g > .02 and stand(e, V, h, tree(i % 5, 1., 800, 620), x, z, r.uniform(3.2, 4.4) * g, lit=1., edge=3 if z < 30 else 2, sh=.4)
 @pic(push=(1, 1.07, 540, 1100))
 def _(e, u):
     room(e, .72, 1010, day=1., seed=61, bricks=True, floor=.7); e.t = np.clip(e.t + .22 * ((xx + .55 * yy > 700) & (xx + .55 * yy < 1130) & (yy < 1010)), 0, 1.03).astype(np.float32); e.fill([(-9, 1180), (W + 9, 1180), (W + 9, 1330), (-9, 1330)], .74, lambda X, Y: Y + 3 * np.sin(X / 90), edge=6); e.fill([(-9, 1330), (W + 9, 1330), (W + 9, 1376), (-9, 1376)], .4, lambda X, Y: Y, edge=5)

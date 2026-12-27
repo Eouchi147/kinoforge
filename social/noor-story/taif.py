@@ -14,10 +14,12 @@ def hop(e, V, u, k=1., n=34, seed=4):  # pebbles that tremble and jump on the gr
 def _(e, u): V, h = mounts(e, u, 15.); stones(e, V, h, 60, 5); hop(e, V, u); dust(e, 540, 1290, 900, 70, .28, 2)
 @pic(push=(1, 1.06, 480, 880))
 def _(e, u):
-    room(e, .34, 1120, win=(330, 520, 150, 200), day=.72, lamp=(830, 900, 420, 1.), t=f.t, seed=192, bricks=False)
-    def out(g): V = View(0, 40, 0, 0, 560, 900); heaven(g, V, .74, f.t, .3, seed=9); land(g, V, lambda X, Z: 200 * step(1300, 1900, Z) * step(900, 160, np.abs(X + 420)) * (.55 + .8 * ridges(X, Z, 300, 6, .5, 12)) + .4 * fbm(X, Z, 40.), sun=(-.8, .4, -.2), far=5000, haze=5200, tone=(.10, .98))
-    opening(e, [(204, 344), (456, 344), (456, 696), (204, 696)], out); e.fill([(560, 1130), (1020, 1130), (1020, 1160), (560, 1160)], .36, lambda X, Y: Y, edge=5); [e.fill([(x, 1160), (x + 34, 1160), (x + 30, 1290), (x + 4, 1290)], .22, lambda X, Y: X, edge=4) for x in (590, 956)]
-    lampdish(e, 850, 1086, 84, 1., f.t); put(e, prop('jar'), 650, 1140, h=230, lit=.8); [e.fill([(150 + 5 * i, 1290 - 34 * i), (520 - 4 * i, 1290 - 34 * i), (516 - 4 * i, 1256 - 34 * i), (156 + 5 * i, 1256 - 34 * i)], (.62, .42, .66)[i], lambda X, Y: Y + 3 * np.sin(X / 40), edge=5) for i in range(3)]; label('Uhud', 330, 300, 50, on('friends', 1.), side='c', ar='أحد')
+    def A(e):  # the plain before the mountain of Uhud, nobody on it
+        V = View(0, 9., 0, 0, 760, 1050); h = lambda X, Z: 210 * step(560, 900, Z) * (.45 + .75 * ridges(X, Z, 300, 6, .5, 12)) * step(1500, 500, np.abs(X + 60)) + .5 * fbm(X, Z, 30.); heaven(e, V, .66, f.t, .5, seed=192); land(e, V, h, sun=(-.8, .4, -.2), far=5000, haze=4200, tone=(.08, .94)); stones(e, V, h, 60, 8)
+        [stand(e, V, h, bush(i, .4, False), x, z, 1.6, lit=.8) for i, (x, z) in enumerate(((-34, 120), (26, 90), (-14, 64), (44, 130), (9, 52), (-52, 150)))]; label('Uhud', 540, 360, 70, on('battle', 1.), side='c', ar='أحد')
+    def B(e):  # Madinah, its houses and palms, from far
+        V = View(0, 8, -2, 0, 560, 1350); heaven(e, V, .86, f.t, .5, seed=191); flat(e, V, tone=(.2, .98)); town(e, V, 44, (-50, 44), (44, 140), .95, 15, open_=.8); [palm(e, *V.xy(X, Z)[:2], 7.5 * V.xy(X, Z)[2], f.t, .08, i) for i, (X, Z) in enumerate(((-10, 32), (8, 27), (-3, 46), (15, 42), (-19, 52), (2, 62), (22, 58)))]
+    turn(e, 'wife', A, B, 1.3, -.9)
 def road_(e, u, open_, z=0., day=.8, lit=1., seed=193):  # a road up to a town with a wall, among mountains
     V = View(0, 1.7, z, 0, 800, 1300); heaven(e, V, day, f.t, .5, seed=seed); g = lambda X, Z: .03 * fbm(X, Z, 5.) + 190 * step(130, 420, Z) * ridges(X, Z, 210, 6, .5, 22); land(e, V, g, sun=(-.7, .4, -.2), far=2600, haze=1900, tone=(.10 * lit, .98 * lit), look=lambda X, Z, l, d: (.10 + .88 * l) * lit * (1 + .10 * step(1.7, 1.2, np.abs(X - .3 * np.sin(Z / 5)))))
     town(e, V, 26, (-26, 26), (33, 60), lit=.92 * lit, seed=5, h=(3.4, 6.5), gap=lambda x, z: abs(x) < 2.2); return V, g
@@ -34,12 +36,8 @@ def _(e, u):
     turn(e, 'leader', A, B, 1., -.9)
 @pic(push=(1, 1.02, 540, 850))
 def _(e, u):
-    z = 2.3 * u; d = .85 - .42 * e_(u / 5.); V = View(.35 * math.sin(u * .7), 1.05, z, .03 * math.sin(u * .5), 760, 1150); heaven(e, V, d, f.t, .5, seed=194); g = lambda X, Z: .04 * fbm(X, Z, 5.) + 200 * step(160, 520, Z) * ridges(X, Z, 230, 6, .5, 41); L = .55 + .52 * d; land(e, V, g, sun=(-.7, .42 - .2 * e_(u / 5.), -.2), far=2600, haze=1700, tone=(.08 * L, L)); r = np.random.default_rng(12); T = []
-    for i in range(11): s_ = -1 if i % 2 else 1; T += [(3.5 + 3.1 * i, s_ * r.uniform(1.5, 2.3), i)]
-    for zz, x, i in sorted(T, reverse=True):
-        if zz - z < 1.3: continue
-        if i % 3 == 1: [stand(e, V, g, chunk((i + j) % 5), x + .32 * (j % 4 - 1.5) * (1 - .22 * (j // 4)), zz + .1 * (j % 2), .42, up=.26 * (j // 4), lit=L) for j in range(9)]
-        else: stand(e, V, g, bush(i, .25, False), x, zz, 1.15, lit=L)
+    d = .85 - .42 * e_(u / 5.); V = View(0, 7.5, 0, 0, 700, 1150); heaven(e, V, d, f.t, .5, seed=194); g = lambda X, Z: .5 * fbm(X, Z, 24.) + 200 * step(160, 520, Z) * ridges(X, Z, 230, 6, .5, 41); L = .55 + .52 * d; land(e, V, g, sun=(-.7, .42 - .2 * e_(u / 5.), -.2), far=2600, haze=1700, tone=(.08 * L, L)); r = np.random.default_rng(12)  # the wide empty land; only the light changes
+    for z, x, i in sorted(((16 + 84 * r.uniform() ** 1.3, r.uniform(-1, 1), i) for i in range(34)), reverse=True): stand(e, V, g, bush(i, .25, False), x * (5 + .44 * z), z, r.uniform(1., 1.7), lit=L)
     stones(e, V, g, 40, 6, lit=L)
 @pic(push=(1, 1.05, 540, 800))
 def _(e, u):
@@ -55,7 +53,7 @@ def cliffedge(e, day=.55):
 @pic(push=(1.02, 1.10, 520, 900))
 def _(e, u):
     cliffedge(e); P = curve([(-20, 1040), (180, 1020), (420, 1032), (600, 1022), (668, 1050), (640, 1130), (690, 1240), (650, 1380), (700, 1560), (660, 1960), (-20, 1960)], 80); m = np.zeros((Hh, W), np.uint8); cv2.fillPoly(m, [np.int32(P)], 255); m = m > 0; T = (.86 - .42 * np.clip((yy - 1040) / 260, 0, 1) + .16 * (ROCKT - .97) * 1.2 + .10 * FACET); e.t = np.where(m, np.clip(T, .05, 1.02), e.t).astype(np.float32); e.v = np.where(m, yy + 7 * np.sin(xx / 60 + yy / 40), e.v).astype(np.float32); e.o = np.where(m, 0, e.o).astype(np.uint8); e.line(P[:-3], 6)
-    a = 13 * math.sin(u * 2.6) * (.75 + .25 * math.sin(u * 1.1)); x = 610 + a * 1.4; e.fill(arc(600, 1034, 74, 13, 0, 6.283, 24), .16, soft=6); put(e, chunk(2), x, 1036, h=116, rot=a, lit=1.05, sh=0)
+    for i, (x, h) in enumerate(((70, 84), (168, 120), (276, 66), (352, 104), (452, 78), (538, 128), (622, 90))): a = 9 * math.sin(u * 2.6 + i * 1.7) * (.75 + .25 * math.sin(u * 1.1 + i)); e.fill(arc(x, 1038 + 5 * (i % 2), h * .62, 11, 0, 6.283, 24), .16, soft=6); put(e, chunk(i % 5), x + a, 1040 + 5 * (i % 2), h=h, rot=a, lit=1.05, sh=0)
 def smoke_(e, x, y, t, h=330, k=1., seed=0): [e.fill(arc(x + 30 * math.sin(i * .5 + t * .7 + seed) * (i / 11) + 5 * i, y - h * i / 11, 9 + 3.4 * i, 11 + 3 * i, 0, 6.283, 16), .97, lambda A, B: A * .5 + B, soft=5 + i) for i in range(1, 12) if i / 11 < k]
 @pic(push=(1, 1.06, 540, 980))
 def _(e, u):
@@ -67,8 +65,7 @@ def _(e, u):
     def A(e): tmap(e, 9)
     def B(e):
         V = View(0, 3.0, .35 * max(0., since('hand')), 0, 640, 1150); heaven(e, V, .9, f.t, .45, seed=197); g = lambda X, Z: .012 * fbm(X, Z, 6.) + 190 * step(130, 420, Z) * ridges(X, Z, 210, 6, .5, 22); land(e, V, g, sun=(-.7, .5, -.2), far=2600, haze=1900, tone=(.14, 1.)); town(e, V, 24, (-24, 24), (32, 56), lit=1., seed=9, open_=.8, h=(3.2, 5.2), gap=lambda x, z: abs(x) < 3)
-        mat = lambda x, z: quad(e, V, [(x - .34, z, .01), (x + .34, z, .01), (x + .34, z + 1.15, .01), (x - .34, z + 1.15, .01)], .52, lambda X, Y: X, 3)
-        z0 = 6.4; [mat(-3.9 + .78 * i, z0 + 1.6 * j) for j in range(3, -1, -1) for i in range(11)]; mat(0, z0 + 8.6)
+        stones(e, V, g, 40, 7); [palm(e, *V.xy(x, z)[:2], h * V.xy(x, z)[2], f.t, .10, i) for i, (x, z, h) in enumerate(((-9.5, 30, 8.5), (10.5, 28, 9.), (-5.2, 40, 8.), (6., 44, 8.6), (-15, 38, 9.), (17, 40, 8.2), (-3.6, 21, 7.4), (5.2, 19, 7.8)))]
     turn(e, 'hand', A, B, 1., -.9); label('Uthman ibn Abi al-As', 540, 330, 58, on('town', 1., -.2) * (1 - on('hand', .7, -1.1)), side='c', ar='عثمان بن أبي العاص')
 @pic(words='light')
 def _(e, u):

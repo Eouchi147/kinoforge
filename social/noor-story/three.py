@@ -26,11 +26,15 @@ def tied(e, u):
 def _(e, u): turn(e, 'animal', lambda e: pegs(e, [max(0., (u - .3 - .42 * i) / .75) for i in range(3)]), lambda e: tied(e, u), 1., -.7)
 @pic(push=(1.06, 1, 540, 700))
 def _(e, u):
-    V = View(0, 21., -8, 0, 330, 1050); heaven(e, V, .85, f.t, .5, seed=203); wall_ = lambda X, Z: (1.0 + .075 * (Z + 8)) * np.exp(-((np.abs(X / (Z + 8.01) - .035 * np.sin(Z / 8.5 + 1.) * step(4, 16, Z)) - .172) / .048) ** 2) * (.35 + 1.1 * ridges(X, Z, 13., 5, .5, 14)) * step(-2, 10, Z); g = lambda X, Z: np.maximum(0, wall_(X, Z)) + 200 * step(110, 420, Z) * ridges(X, Z, 210, 6, .5, 36) + .06 * fbm(X, Z, 6.); land(e, V, g, sun=(-.7, .45, -.2), far=2600, haze=1700, tone=(.12, 1.)); r = np.random.default_rng(4); L = []
+    V = View(0, 14.5, -8, 0, 450, 1050); heaven(e, V, .88, f.t, .5, seed=203); bend = lambda Z: .035 * np.sin(Z / 8.5 + 1.) * step(4, 16, Z)
+    g = lambda X, Z: (.9 + .022 * (Z + 8)) * np.exp(-((np.abs(X / (Z + 8.01) - bend(Z)) - .172) / .040) ** 2) * step(3, 15, Z) + 150 * step(110, 420, Z) * ridges(X, Z, 210, 6, .5, 36) + .10 * fbm(X, Z, 6.)  # two long low hills part the land into three valleys
+    land(e, V, g, sun=(-.6, .75, -.2), far=2600, haze=1700, tone=(.18, .84)); q = np.random.default_rng(11)
+    for i in range(46): z = 70 - 54 * (i / 46) ** .8; c = -1 if i % 2 else 1; x = (z + 8) * (c * (.172 + q.uniform(-.012, .012)) + float(bend(np.float32(z)))); stand(e, V, g, bush(i % 4, 1.) if i % 3 else tree(i % 5, 1., 800, 620), x, z, 1.0 if i % 3 else 3., lit=.95, edge=2, sh=.4)
+    r = np.random.default_rng(4); L = []
     for k, (w, c) in enumerate((('camel', -1), ('cow', 0), ('sheep', 1))):
-        q = max(0., since(w, -.1)); n = int(1 + 46 * min(1., q / 2.3) ** 2.4); r = np.random.default_rng(40 + k)
+        q = max(0., since(w, -.1)); n = int(1 + (46, 34, 46)[k] * min(1., q / 2.3) ** 2.4); r = np.random.default_rng(40 + k)
         for i in range(n):
-            z = 13 if i == 0 else 12 + 62 * ((i * .618) % 1) ** 1.2; x = (z + 8) * (.345 * c + (0 if i == 0 else r.uniform(-1, 1) * .095) + .035 * math.sin(z / 8.5 + 1.) * min(1, max(0, (z - 4) / 12))); L.append((k, x, z, (3.3, 2.3, 1.7)[k] * min(1., .3 + (q - 2.3 * (i / 46) ** (1 / 2.4)) * 4), i))
+            z = 13 if i == 0 else 12 + 62 * ((i * .618) % 1) ** 1.2; x = (z + 8) * (.345 * c + (0 if i == 0 else r.uniform(-1, 1) * .095) + .035 * math.sin(z / 8.5 + 1.) * min(1, max(0, (z - 4) / 12))); L.append((k, x, z, (3.3, 2.3, 1.7)[k] * min(1., (i == 0) + .3 + (q - 2.3 * (i / 46) ** (1 / 2.4)) * 4), i))
     beasts(e, V, L, g)
 def rich(e, a, view=None,  lit=.95, day=.95, k=1):  # the rich man's house from the street: the carved door, dust before it
     room(e, .80 * lit, 1230, day=day, seed=203 + k, bricks=False, t=f.t, floor=.74 * lit); [e.line([(0, y), (W, y + 2)], 3, 90) for y in range(120, 1230, 111)]; [e.line([(60 + 180 * i + 90 * (j % 2), 120 + 111 * j), (60 + 180 * i + 90 * (j % 2), 231 + 111 * j)], 3, 80) for j in range(-1, 10) for i in range(6)]

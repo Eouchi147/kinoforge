@@ -9,8 +9,8 @@ def _(e, u): turn(e, 'asked', lambda e: lane(e, u, 1 - e_((u - .7) / 1.7), z=.25
 def _(e, u):
     q = lambda X, Z: 1.4 * fbm(X, Z, 40) * step(14, 40, Z) + 60 * step(120, 340, Z) * ridges(X, Z, 170, 6, .5, 9); V = View(0, 7.5, 1.2 * u, 0, 560, 1250); heaven(e, V, .92, f.t, .45, seed=222); land(e, V, q, sun=(-.6, .45, -.2), far=3000, haze=1900, tone=(.14, 1.)); p = on('part', 1.6, -.9)
     for sd in (-1, 1):  # the road; it divides where they must part
-        w = lambda z: V.xy(sd * (.10 * max(0., z - 26) * (1 + .010 * z)) * p + 1.6 * math.sin(z / 19.), z, ground(q, sd * (.10 * max(0., z - 26) * (1 + .010 * z)) * p + 1.6 * math.sin(z / 19.), z) + .03); Z = np.geomspace(4.6 + 1.2 * u, 118, 46); e.fill([(w(z)[0] - 1.05 * w(z)[2], w(z)[1]) for z in Z] + [(w(z)[0] + 1.05 * w(z)[2], w(z)[1]) for z in Z[::-1]], 1.0, lambda X, Y: Y, edge=0)
-    [stand(e, V, q, bush(i, 1.), x, z, 1.1, lit=.95) for i, (x, z) in enumerate(((-7, 30), (6.5, 24), (-5.4, 17), (8.8, 38)))]; stones(e, V, q, 30, 8)
+        w = lambda z: V.xy(sd * (.10 * max(0., z - 26) * (1 + .010 * z)) * p + 1.6 * math.sin(z / 19.), z, ground(q, sd * (.10 * max(0., z - 26) * (1 + .010 * z)) * p + 1.6 * math.sin(z / 19.), z) + .03); Z = np.geomspace(4.6 + 1.2 * u, 118, 46); S = [[(w(z)[0] + c * .8 * w(z)[2] * (1 + .10 * math.sin(3.1 * z + c)), w(z)[1]) for z in Z] for c in (-1, 1)]; e.fill(S[0] + S[1][::-1], .80, lambda X, Y: Y + 5 * np.sin(X / 60 + Y / 40), edge=0); [e.line(l, 3, 120) for l in S]
+    [stand(e, V, q, bush(i, 1.), x, z, 1.1, lit=.95) for i, (x, z) in enumerate(((-7, 30), (6.2, 21), (-16, 48), (-11, 36), (-22, 62), (-5, 52), (3.2, 60), (30, 70), (7.6, 18.5), (-9.5, 24), (22, 80)))]; stones(e, V, q, 30, 8)
     label('al-Khidr', 170, 560, 60, on('taught', .8, -.2), side='c', ar='الخضر'); label('Moses', 900, 860, 60, on('moses', .8, -.2), side='c', ar='موسى')
 def wall3(e, V, lean, x=-1.0, z0=4.6, z1=17., h=4.4, lit=1., seed=5, grass=0.):  # a wall of stones along the street; lean: metres its top hangs over
     r = np.random.default_rng(seed); X = lambda up: x + lean * (up / h) ** 1.15; F = lambda P, t, v, ed: quad(e, V, P, t, v, ed); th = .8
@@ -53,18 +53,21 @@ def _(e, u):
     turn(e, 'picture', lambda e: under(e, y), lambda e: turn(e, 'lord', lambda e: lyingopen(e, u), lambda e: under(e, 1500 - 60 * on('grow', 4.)), 1., -.9), 1., -.6)
 @pic(push=(1, 1.05, 540, 950))
 def _(e, u):
-    q = min(1., max(0., u - 1.) / 7.5); d = (u * .52) % 1; e.t[:] = .7; coursed(e, -40, 1190, 118, 9, .92); e.fill([(-9, 1190), (W + 9, 1190), (W + 9, Hh + 9), (-9, Hh + 9)], .84, lambda X, Y: Y + 6 * np.sin(X / 110 + Y / 60), edge=5); k = (100 + 95 * q, 78 + 105 * q)
-    for i, x in enumerate((330, 730)): lay(e, flatsandals(), x, 1262 - 10 * i, k[i] * 1.35, rot=172 + 14 * i, sq=.62, lit=1.05)
+    q = min(1., max(0., u - 1.) / 7.5); d = (u * .52) % 1; e.t[:] = .7; coursed(e, -40, 1190, 118, 9, .92); e.fill([(-9, 1190), (W + 9, 1190), (W + 9, Hh + 9), (-9, Hh + 9)], .84, lambda X, Y: Y + 6 * np.sin(X / 110 + Y / 60), edge=5); r = np.random.default_rng(7)
+    for i in range(40): x = r.uniform(-10, W); [e.line([(x, 1198), (x + d * 9, 1198 - 26 - 12 * (i % 3)), (x + d * 20 + 5 * math.sin(f.t * 1.6 + i), 1198 - r.uniform(40, 80))], 3, 235) for d in (-1, 0, 1)]
+    [palm(e, x, 1236 + 8 * i, (150, 190)[i] + (700, 620)[i] * q, f.t, .12, i) for i, x in enumerate((250, 830))]  # the years pass: two small palms by the wall grow tall
     x = -500 + 2100 * d; m = np.exp(-((xx - x - .45 * (yy - 700)) / 230) ** 4); e.t = np.clip(e.t * (.62 + .45 * m), 0, 1.04).astype(np.float32); e.w = np.maximum(e.w, .30 * m).astype(np.float32)
+GR = ((2.3, 11.6), (-2.6, 11.2), (-.2, 10.4), (1.7, 7.6), (-1.9, 7.2), (-.1, 5.4))
 @pic(push=(1, 1.06, 540, 800))
 def _(e, u):
-    V = View(0, 13., .3 * u, 0, 560, 1200); heaven(e, V, .82, f.t, .55, seed=226); g = lambda X, Z: 11.2 * step(17, 7.5, Z + .05 * X * X) + .10 * fbm(X, Z, 5.) + 180 * step(170, 520, Z) * ridges(X, Z, 230, 6, .5, 61); m = lambda X, Z: g(X, Z) + .50 * np.clip(1 - ((X + .1) / .62) ** 2 - ((Z - 5.6) / 1.15) ** 2, 0, 1) ** .7; land(e, V, m, sun=SUN, far=2600, haze=1900, tone=(.12, 1.))
+    V = View(0, 13., .3 * u, 0, 560, 1200); heaven(e, V, .82, f.t, .55, seed=226); g = lambda X, Z: 11.2 * step(17, 7.5, Z + .05 * X * X) + .10 * fbm(X, Z, 5.) + 180 * step(170, 520, Z) * ridges(X, Z, 230, 6, .5, 61); m = lambda X, Z: g(X, Z) + .24 * sum(np.clip(1 - ((X - a) / .55) ** 2 - ((Z - b) / 1.05) ** 2, 0, 1) ** .7 for a, b in GR); land(e, V, m, sun=SUN, far=2600, haze=1900, tone=(.12, .84))
     town(e, V, 34, (-40, 34), (42, 96), lit=1., seed=14, hgt=g, gap=lambda x, z: abs(x - 2.5) < 6.5 and z < 60); z = 44.; [quad(e, V, [(x, z, j * .55), (x + 1.3, z, j * .55), (x + 1.3, z, j * .55 + .5), (x, z, j * .55 + .5)], (.98, .80, .9)[(i + 2 * j) % 3], lambda X, Y: Y, 2) for j in range(8) for i, x in enumerate(np.arange(-1.4 + .5 * (j % 2), 6.2, 1.36))]
-    X, Y, s = V.xy(-.1, 6.8, ground(g, -.1, 6.8)); put(e, art(130, 220, ('M4 220L10 70Q14 40 44 22Q84 4 112 40Q122 60 126 220Z', .80)), X, Y + 4, h=.52 * s, lit=1.05, sh=.4); r = np.random.default_rng(3)
-    for i in range(90): x, z = r.uniform(-3.2, 3.2), r.uniform(4.2, 8.6); X, Y, s = V.xy(x, z, ground(g, x, z)); (abs(x + .1) > .8 or abs(z - 5.6) > 1.3) and Y < Hh + 60 and [e.line([(X, Y), (X + d * .07 * s, Y - .16 * s), (X + d * .13 * s + 9 * math.sin(f.t * 1.5 + x), Y - r.uniform(.24, .42) * s)], max(2, int(.010 * s)), 230) for d in (-1, .2, 1)]
+    for a, b in GR: X, Y, s = V.xy(a, b + 1.2, ground(g, a, b + 1.2)); put(e, art(130, 220, ('M4 220L10 70Q14 40 44 22Q84 4 112 40Q122 60 126 220Z', .80)), X, Y + 4, h=.50 * s, lit=1., sh=.4)
+    r = np.random.default_rng(3)
+    for i in range(90): x, z = r.uniform(-3.2, 3.2), r.uniform(4.2, 8.6); X, Y, s = V.xy(x, z, ground(g, x, z)); all(abs(x - a) > .7 or abs(z - b) > 1.2 for a, b in GR) and Y < Hh + 60 and [e.line([(X, Y), (X + d * .07 * s, Y - .16 * s), (X + d * .13 * s + 9 * math.sin(f.t * 1.5 + x), Y - r.uniform(.24, .42) * s)], max(2, int(.010 * s)), 230) for d in (-1, .2, 1)]
 @pic(push=(1.05, 1, 520, 850))
 def _(e, u):
     e.t[:] = .7; coursed(e, -40, 1190, 118, 9, 1.); e.fill([(-9, 1190), (W + 9, 1190), (W + 9, Hh + 9), (-9, Hh + 9)], .88, lambda X, Y: Y + 6 * np.sin(X / 110 + Y / 60), edge=5); r = np.random.default_rng(7)
     for i in range(46): x = r.uniform(-10, W); [e.line([(x, 1198), (x + d * 12, 1198 - 40 - 20 * (i % 3)), (x + d * 26 + 6 * math.sin(f.t * 1.6 + i), 1198 - r.uniform(60, 130))], 4, 235) for d in (-1, 0, 1)]
-    P = [(560, 1236), (900, 1230), (950, 1330), (530, 1340)]; e.fill(P, .07, edge=6); e.fill([P[0], P[1], (900, 1262), (566, 1270)], .30, lambda X, Y: Y, edge=3); [put(e, chunk(i % 5), 960 + 24 * (i % 4) - 6 * (i // 4), 1330 - 24 * (i // 4), h=44, lit=.9) for i in range(12)]; put(e, oldspade(), 978, 1240, h=720, rot=-6, lit=1.05, sh=.5); [lay(e, flatsandals(), x, y, 250, rot=180 + a, sq=.62, lit=1.05) for x, y, a in ((170, 1290, -8), (400, 1272, 7))]; lift(e, 76)
+    P = [(560, 1236), (900, 1230), (950, 1330), (530, 1340)]; e.fill(P, .07, edge=6); e.fill([P[0], P[1], (900, 1262), (566, 1270)], .30, lambda X, Y: Y, edge=3); [put(e, chunk(i % 5), 960 + 24 * (i % 4) - 6 * (i // 4), 1330 - 24 * (i // 4), h=44, lit=.9) for i in range(12)]; put(e, oldspade(), 978, 1240, h=720, rot=-6, lit=1.05, sh=.5); [palm(e, x, y, h, f.t, .12, i) for i, (x, y, h) in enumerate(((130, 1262, 900), (420, 1246, 800)))]; lift(e, 76)
 finish()

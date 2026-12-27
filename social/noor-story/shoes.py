@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('shoes', ['Take off', 'your shoes'], ("Read it in the Qur'an, 20:9 to 14", 'اقرأها في سورة طه'), verse={4: dict(part='020014', a=0, b=15.1, ar='0-2 3-6 7-10', en=['Indeed, I am Allah. There is no deity', 'except Me, so worship Me and establish', 'prayer for My remembrance.'], ref="Qur'an 20:14")})
+begin('shoes', ['Take off', 'your shoes'], ("Read it in the Qur'an, 20:9 to 14", 'اقرأها في سورة طه'), verse={4: dict(part='aaqib-020014', a=0.00, b=15.48, t=[0.0, 4.19, 10.19], ar='0-2 3-6 7-10', en=['Indeed, I am Allah. There is no deity', 'except Me, so worship Me and establish', 'prayer for My remembrance.'], ref="Qur'an 20:14")})
 FX, FZ = 1.6, 190
 def valley(e, u, day=.05, fire_=1., up=1.9, hz=820, z=0., far_=1.):  # the desert at night; a point of fire at its far end
     q = lambda X, Z: .5 * fbm(X, Z, 26) * step(8, 26, Z) + (90 * step(16, 60, np.abs(X - 1) - .10 * (Z - 60)) * step(60, 200, Z) + 60 * step(260, 420, Z)) * ridges(X, Z, 150, 6, .5, 16); V = View(0, up, z, 0, hz, 1250); heaven(e, V, day, u, .25, seed=161, stars=.9); land(e, V, q, sun=(-.6, .30, -.3), far=3500, haze=9000, tone=(.03, .36)); x, y, s = V.xy(FX, FZ, 4.)
@@ -14,22 +14,22 @@ def roads(e, k=1., lit=1.):
 @pic(push=(1, 1.06, 640, 780))
 def _(e, u):
     def A(e):
-        roads(e, min(1., u / 2.4), .62); g = np.clip(1.1 - np.hypot(xx - 540, yy - 900) / 1300, .3, 1); e.t = (e.t * g).astype(np.float32); w = .5 + .5 * math.sin(u * 1.9); a, b = 150 + 90 * w, 190 + 70 * w; e.fill([(W + 9, -9), (W + 9, a + b), (W - a, -9)], .10, soft=14); e.fill(curve([(W - a - 30, -30), (W - a * .5, 60 + 30 * w), (W - 40, a + b - 60), (W + 30, a + b + 40), (W + 60, -60)], 40), .52, lambda X, Y: X - Y, edge=5); put(e, prop('lantern', 1., False), 210, 1262, h=350, lit=.62, sh=.5)
+        roads(e, min(1., u / 2.4), .62); g = np.clip(1.1 - np.hypot(xx - 540, yy - 900) / 1300, .3, 1); e.t = (e.t * g).astype(np.float32); w = .5 + .5 * math.sin(u * 1.9); a, b = 150 + 90 * w, 190 + 70 * w; e.fill([(W + 9, -9), (W + 9, a + b), (W - a, -9)], .10, soft=14); e.fill(curve([(W - a - 30, -30), (W - a * .5, 60 + 30 * w), (W - 40, a + b - 60), (W + 30, a + b + 40), (W + 60, -60)], 40), .52, lambda X, Y: X - Y, edge=5)
     def B2(e): valley(e, f.t); ash(e, 330, 1240, 170)
     turn(e, 'far', A, B2, 1.6, -.6)
 @pic(push=(1, 1.06, 560, 800))
 def _(e, u):
-    V, q = valley(e, f.t); ash(e, 250, 1240, 150); put(e, blanket(), 800, 1290, h=150, lit=.62, sh=.4); put(e, bag(), 640, 1236, h=150, lit=.5, sh=.4); put(e, prop('jar'), 930, 1190, h=170, lit=.5, sh=.4)
+    V, q = valley(e, f.t); ash(e, 250, 1240, 150); [put(e, chunk(i % 5), x, y, h=h, lit=.55, sh=.4) for i, (x, y, h) in enumerate(((760, 1236, 70), (905, 1262, 96), (985, 1230, 54)))]
 def night(e, tone=.34, k=0., seed=25):  # bare sand at night, from above; k: its ripples lie down in straight rows
     soil(e, tone, 0, 0, seed); e.t = (e.t * (1.0 - .35 * np.clip(np.hypot(xx - 540, yy - 800) / 1100, 0, 1))).astype(np.float32)
     if k > 0: e.v = (e.v * (1 - k) + (yy + 1.5 * NZ) * k).astype(np.float32); e.t = np.clip(e.t * (1 - k) + k * (tone * 1.05 + .11 * np.sin(yy / 132 * 6.283) ** 3), .02, 1).astype(np.float32)
 @pic(push=(1, 1.10, 540, 700))
 def _(e, u):  # the valley itself, from inside: rock walls on both sides, thorn bushes, the stars of a clear night
-    q = lambda X, Z: .4 * fbm(X, Z, 22) * step(8, 26, Z) + (74 * step(9, 34, np.abs(X) - .05 * Z) * step(14, 60, Z) + 70 * step(150, 300, Z)) * ridges(X, Z, 90, 6, .5, 12); V = View(0, 2.2, 1.4 * u, 0, 860, 1250); heaven(e, V, .06, f.t, .25, seed=162, stars=1.); land(e, V, q, sun=(-.6, .34, -.3), far=3000, haze=6000, tone=(.04, .44)); stones(e, V, q, 34, 5, .5); [stand(e, V, q, bush(i, 1.), x, z, 1.1, lit=.5) for i, (x, z) in enumerate(((-3.8, 15), (4.6, 19), (2.9, 12), (-6.4, 26)))]
+    q = lambda X, Z: .4 * fbm(X, Z, 22) * step(8, 26, Z) + (74 * step(9, 34, np.abs(X) - .05 * Z) * step(14, 60, Z) + 70 * step(150, 300, Z)) * ridges(X, Z, 90, 6, .5, 12); V = View(0, 4.2, 0, 0, 860, 1250); heaven(e, V, .06, f.t, .25, seed=162, stars=1.); land(e, V, q, sun=(-.6, .34, -.3), far=3000, haze=6000, tone=(.04, .44)); stones(e, V, q, 34, 5, .5); [stand(e, V, q, bush(i, 1.), x, z, 1.1, lit=.5) for i, (x, z) in enumerate(((-3.8, 15), (4.6, 19), (2.9, 12), (-6.4, 26)))]
 def pair_(e, x, y, h, lit=.8): put(e, oldsandals(), x, y, h=h, rot=-4, mid=True, lit=lit, sh=.8)
 @pic(push=(1, 1.10, 540, 800))
 def _(e, u):
-    q = quiet()[0]; k = e_((f.t - q + 1.5) / 1.3); night(e)
+    q = quiet()[0]; k = e_((f.t - at('chosen', -1.9)) / 1.2); night(e)
     if k < 1: g = E(1.); night(g, .34); pair_(g, 540, 800, 620, 1.12); e.t = (e.t * k + g.t * (1 - k)).astype(np.float32); e.v = np.where(k > .5, e.v, g.v); e.o = (e.o * k + g.o * (1 - k)).astype(np.uint8)
 @pic(push=(1, 1.04, 540, 800))
 def _(e, u): night(e, .30, e_((u - .2) / 3.2))

@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('stone', ['The army that lost', 'to a river'], ("Read it in the Qur'an, 2:249 to 251", 'اقرأها في سورة البقرة'), verse={5: dict(part='002250', a=0, b=22.4, ar='0-3 4-8 9-10 11-14', en=['And when they went forth to [face] Goliath and his', 'soldiers, they said, “Our Lord, pour upon us patience', 'and plant firmly our feet and give us victory', 'over the disbelieving people.”'], ref="Qur'an 2:250")})
+begin('stone', ['The army that lost', 'to a river'], ("Read it in the Qur'an, 2:249 to 251", 'اقرأها في سورة البقرة'), verse={5: dict(part='aaqib-002250', a=0.00, b=22.55, t=[0.0, 5.7, 12.5, 15.8], ar='0-3 4-8 9-10 11-14', en=['And when they went forth to [face] Goliath and his', 'soldiers, they said, “Our Lord, pour upon us patience', 'and plant firmly our feet and give us victory', 'over the disbelieving people.”'], ref="Qur'an 2:250")})
 Q0 = lambda X, Z: .16 * fbm(X, Z, 14)
 FAR = lambda X, Z: Q0(X, Z) + 60 * step(150, 360, Z) * ridges(X, Z, 170, 6, .5, 17)
 def water(e, V, z0, z1, u, k=1., wob=.8):  # a river across the way; k: how wide it already is
@@ -30,7 +30,7 @@ def _(e, u):
 def _(e, u): V = View(0, 4.6, 0, 0, 560, 1300); heaven(e, V, .88, f.t, .5, seed=174); land(e, V, FAR, sun=(-.6, .4, -.2), far=3000, haze=1700, tone=(.14, 1.)); host(e, V, 300, (-46, 46), (52, 92), 12, 1.75, (.10, .3), 1); dust(e, 300 + 60 * u, V.xy(0, 34)[1], 1000, 110, .42, 6); r = np.random.default_rng(7); [(spear(e, (X + .5 * s, Y - 3.0 * s), (X + .42 * s, Y + .02 * s), .05 * s), put(e, shield(), X, Y, h=1.2 * s, lit=.95)) for X, Y, s in (V.xy(-4.4 + 1.25 * i, 9.6 + .5 * (i % 2)) for i in range(8))]
 @pic(push=(1, 1.05, 540, 900))
 def _(e, u):
-    V = View(0, 2.0, 0, 0, 640, 1250); heaven(e, V, .80, f.t, .5, seed=175); land(e, V, FAR, sun=(-.6, .4, -.2), far=3000, haze=1700, tone=(.14, 1.)); stones(e, V, Q0, 34, 9)
+    V = View(0, 2.0, 0, 0, 640, 1250); heaven(e, V, .80, f.t, .5, seed=175); land(e, V, FAR, sun=(-.6, .4, -.2), far=3000, haze=1700, tone=(.14, 1.)); stones(e, V, Q0, 34, 23)
     for x, z in ((-2.1, 8.2), (-.4, 8.8), (1.5, 8.4), (-1.35, 6.5), (.75, 6.2)): X, Y, s = V.xy(x, z); put(e, skin_(0.), X, Y, h=.5 * s, lit=1., flip=x > 1)
     k = e_((u - .6) / 1.4) * (1 - e_((u - 4.6) / 1.2)); X, Y, s = V.xy(2.0, 6.0); p = prop('jar'); a = -112 * k; h = .95 * s; put(e, p, X, Y, h=h, lit=1.) if k < .02 else put(e, p, X - .1 * s * k, Y - h * .5 - .28 * s * k, h=h, rot=a, mid=True, lit=1., sh=0)
 @pic(push=(1, 1.05, 540, 900))

@@ -4,7 +4,7 @@
    "id": "myth-jesus",
    "series": "Myth or Truth?",
    "title": "Do Muslims reject Jesus?",
-   "approved": true,
+   "approved": false,
    "publish_on": "2026-12-25",
    "format": "short",
    "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/myth-jesus.mp4",
@@ -32,7 +32,7 @@
    "id": "creations-bee",
    "series": "Creations of Allah",
    "title": "Who taught the bee?",
-   "approved": true,
+   "approved": false,
    "publish_on": "2026-12-26",
    "format": "short",
    "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/creations-bee.mp4",
@@ -1010,6 +1010,64 @@
     "Moses",
     "Islam",
     "Storytelling"
+   ]
+  },
+  {
+   "id": "film-trailer-wide",
+   "series": "Ramadan films",
+   "title": "This Ramadan",
+   "approved": false,
+   "publish_on": "2027-01-25",
+   "format": "long",
+   "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/film-trailer-wide.mp4",
+   "cover": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/film-trailer-wide.jpg",
+   "seconds": 43.333,
+   "captions": {
+    "instagram": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "facebook": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "telegram": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "tiktok": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "threads": "It started in the dark, with one word.\n\nThen came a road with a price on every step. Three hundred tired people in front of an army. And one night, better than your whole life.\n\nFour films for this Ramadan. Save this, and turn off the light.\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "pinterest": "It started in the dark, with one word.\n\nThen came a road with a price on every step. Three hundred tired people in front of an army. And one night, better than your whole life.\n\nFour films for this Ramadan. Save this, and turn off the light.\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "youtube_title": "If they look down | Four films for this Ramadan (trailer)",
+    "youtube_description": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.\n\nSources\nSahih al-Bukhari 3: the cave, and Read\nSahih al-Bukhari 3653: two people, when God is the third\nSahih al-Bukhari 3906: a hundred camels for whoever brings one of them\nSahih Muslim 1763: the army, and the prayer until his cloak fell\nMusnad Ahmad 3901: seventy camels, shared three to one\nQur'an 97:1 to 5: the night better than a thousand months\n\nEvery picture is made on a computer. God, the prophets, the angels and the Companions are never shown. The narrator's voice is made on a computer too. The recitation is real: Mahmoud Khalil al-Husary.\n\nThanks to\nVocalSet: Wilkins, Seetharaman, Wahl and Pardo, zenodo.org/record/1193957, changed for this film (CC BY 4.0)\nMicrosoft Rocketbox avatars (MIT)\nPoly Haven (CC0)"
+   },
+   "hashtags": [
+    "Ramadan",
+    "Quran",
+    "Seerah",
+    "ProphetMuhammad",
+    "Trailer",
+    "LaylatulQadr"
+   ]
+  },
+  {
+   "id": "film-trailer",
+   "series": "Ramadan films",
+   "title": "This Ramadan",
+   "approved": false,
+   "publish_on": "2027-01-25",
+   "format": "short",
+   "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/film-trailer.mp4",
+   "cover": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/film-trailer.jpg",
+   "seconds": 43.333,
+   "captions": {
+    "instagram": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "facebook": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "telegram": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "tiktok": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "threads": "It started in the dark, with one word.\n\nThen came a road with a price on every step. Three hundred tired people in front of an army. And one night, better than your whole life.\n\nFour films for this Ramadan. Save this, and turn off the light.\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "pinterest": "It started in the dark, with one word.\n\nThen came a road with a price on every step. Three hundred tired people in front of an army. And one night, better than your whole life.\n\nFour films for this Ramadan. Save this, and turn off the light.\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.",
+    "youtube_title": "If they look down | Four films for this Ramadan (trailer)",
+    "youtube_description": "It started in the dark, with one word.\n\nThen came a road, with a price on every step. A small cave, where one of them whispered: they will see us. Three hundred tired people in front of an army. And a night that is worth more than your whole life.\n\nFour films. One story: how these words reached you.\n\nThe Cave\nThe Road\nThe Wells of Badr\nThe Night of Decree\n\nأربعة أفلام في رمضان\n\nMore at noorcodex.com\n\nBackground voices: VocalSet (CC BY 4.0)\nThe Qur'an is recited by Mahmoud Khalil al-Husary. Narrated with an AI voice.\n\nSources\nSahih al-Bukhari 3: the cave, and Read\nSahih al-Bukhari 3653: two people, when God is the third\nSahih al-Bukhari 3906: a hundred camels for whoever brings one of them\nSahih Muslim 1763: the army, and the prayer until his cloak fell\nMusnad Ahmad 3901: seventy camels, shared three to one\nQur'an 97:1 to 5: the night better than a thousand months\n\nEvery picture is made on a computer. God, the prophets, the angels and the Companions are never shown. The narrator's voice is made on a computer too. The recitation is real: Mahmoud Khalil al-Husary.\n\nThanks to\nVocalSet: Wilkins, Seetharaman, Wahl and Pardo, zenodo.org/record/1193957, changed for this film (CC BY 4.0)\nMicrosoft Rocketbox avatars (MIT)\nPoly Haven (CC0)"
+   },
+   "hashtags": [
+    "Ramadan",
+    "Quran",
+    "Seerah",
+    "ProphetMuhammad",
+    "Trailer",
+    "LaylatulQadr"
    ]
   },
   {

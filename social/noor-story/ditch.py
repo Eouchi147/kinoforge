@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('ditch', ['The king who could', 'not kill one boy'], ("Read it in Sahih Muslim, 3005", 'اقرأها في صحيح مسلم وسورة البروج'), verse={9: dict(part='085008', a=.2, b=12.3, ar='0-3 4-6 7-8', en=['And they resented them not except because', 'they believed in Allah, the Exalted in Might,', 'the Praiseworthy,'], ref="Qur'an 85:8")})
+begin('ditch', ['The king who could', 'not kill one boy'], ("Read it in Sahih Muslim, 3005", 'اقرأها في صحيح مسلم وسورة البروج'), verse={9: dict(part='aaqib-085008', a=0.00, b=12.20, t=[0.0, 3.34, 8.07], ar='0-3 4-6 7-8', en=['And they resented them not except because', 'they believed in Allah, the Exalted in Might,', 'the Praiseworthy,'], ref="Qur'an 85:8")})
 pk = lambda X, Z: 74 * np.exp(-(np.hypot(X - 4, Z - 150) / 44) ** 1.5) * (.72 + .42 * ridges(X, Z, 46, 6, .5, 3)) + 1.2 * fbm(X, Z, 20)
 way = lambda q: (4 + (1 - q) * 46 * math.cos(1.2 + q * 2.4) * (1 if q < 1 else 0), 150 - 6 - (1 - q) * 72 * abs(math.sin(1.2 + q * 1.3)))
 @pic(push=(1, 1.02, 540, 800))
@@ -18,7 +18,8 @@ def _(e, u):
     cube(e, V, 20, 86, 9, 9, 27, 0, .8, 3); cube(e, V, 17, 84, 15, 12, 5, 0, .8, 5); stand(e, V, q, prop('hut'), -16, 56, 7.5, lit=1.); x, y, k = V.xy(-15.4, 55, 2); e.lamp(x, y, 90, .8 * on('monk', .8)); P = [V.xy(*w, ground(q, *w))[:2] for w in A[:3]]; D = [V.xy(*w, ground(q, *w))[:2] for w in curve(B_[1:], 24, False)]; steps_(e, [V.xy(0, 7)[:2], V.xy(0, 16)[:2]] + D, .62, n=u * 2.6, dk=.12)
 @pic(push=(1, 1.05, 540, 950))
 def _(e, u):
-    room(e, .66, 1120, win=(840, 660, 150, 440), day=.95, seed=9, beam=False); r = np.random.default_rng(5); k = on('healed', 1.)
+    def outdoors(g): V = View(0, 1.9, 0, 0, 760, 1080); heaven(g, V, .95, f.t, .5, seed=14); flat(g, V, tone=(.2, .95)); [stand(g, V, lambda X, Z: 0 * X, prop('hut'), x, z, h, lit=.95) for x, z, h in ((6.2, 17, 3.4), (10.4, 24, 3.8), (5.2, 32, 3.8))]; palm(g, *V.xy(8.2, 21)[:2], 7.5 * V.xy(0, 21)[2], f.t, .1, 3)
+    room(e, .66, 1120, win=(840, 660, 150, 440), day=.95, seed=9, view=outdoors, beam=False); r = np.random.default_rng(5); k = on('healed', 1.)
     for i in range(11): a = r.uniform(-66, 66); put(e, stick(), 330 + r.uniform(-190, 190), 1210 + 22 * (i % 4), h=r.uniform(520, 640), rot=a, lit=.95, mid=False, sh=.3)
     for i in range(6): x, y = 170 + 105 * i, 1240 + 26 * (i % 3); e.fill(curve([(x - 70, y), (x - 20, y - 24), (x + 50, y - 8), (x + 80, y + 20), (x + 10, y + 26), (x - 50, y + 24)], 30), .98, lambda X, Y: Y + 8 * np.sin(X / 9), edge=3); e.line([(x + 60, y + 10), (x + 110, y + 40), (x + 90, y + 66)], 9, 120)
     put(e, stick(), 690 + 60 * k, 1200 + 40 * k, h=600, rot=-14 + 100 * k, lit=1.)

@@ -83,7 +83,7 @@ def over(e, s):  # what stands nearer in s covers e: a rock in the sea, water in
 def sea(e, V, t, level=0., h=.5, L=26, tone=(.05, .74), glint=None, far=9000., wind=.4, haze=6000., foam=.0, sun=(-.5, .55, .5)):  # a sheet of water at a height, laid over what is already there
     g = lambda X, Z: level + swell(X, Z, t, h, L, wind, sharp=.9); s = E(1.); a, b = tone
     def look(X, Z, lam, d):
-        T = a + (b - a) * lam ** 1.5 + foam * np.clip((g(X, Z) - level - h * .34) / (h * .2), 0, 1) * (NZ[::2, ::2] > -.3)
+        T = a + (b - a) * lam ** 1.5 + foam * np.clip((g(X, Z) - level - h * .34) / (h * .2), 0, 1) * (NZ[::2, ::2] > -.3) * np.clip((d - 40) / 50, 0, 1)
         if glint is not None: k = np.exp(-(((np.arange(W // 2) * 2)[None] - glint) / (70 + 5000 / np.maximum(6, d) ** .5)) ** 2); T = T + .9 * k * np.clip(lam * 2.2 - .5, 0, 1)
         return T
     land(s, V, g, sun=sun, far=far, haze=haze, look=look, line=0, shadow=False, beta=.4); return over(e, s) if getattr(e, 'd', None) is not None else over(blank(e), s)

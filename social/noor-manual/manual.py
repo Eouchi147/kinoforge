@@ -2,7 +2,7 @@
 """manual.py: Show Me How, a printed manual that moves. Every step is one panel of a folded sheet; the sheet unfolds to the next step.
   manual.py films/<film>.py <out.mp4> [first last]     manual.py films/<film>.py still <sheet.jpg> <second> ...
 A film gives TOTAL, STEPS = [(second it is open, function(panel, seconds since then)), ...] and BACK (when the sheet folds back to its cover)."""
-import importlib.util, subprocess, sys
+import importlib.util, pathlib, subprocess, sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
 from pathlib import Path
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
@@ -126,6 +126,6 @@ if __name__ == '__main__':
         im = [cv2.resize(F.frame(float(t)), (432, 768), interpolation=cv2.INTER_AREA) for t in sys.argv[4:]]; n = 5; im += [np.zeros_like(im[0])] * (-len(im) % n); Image.fromarray(np.vstack([np.hstack(im[i:i + n]) for i in range(0, len(im), n)])).save(sys.argv[3], quality=90)
     elif sys.argv[2] == 'one': Image.fromarray(F.frame(float(sys.argv[4]))).save(sys.argv[3], quality=93)
     else:
-        a, b = (int(x) for x in sys.argv[3:5]) if len(sys.argv) > 4 else (0, round(m.TOTAL * FPS)); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HT}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '15', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', sys.argv[2]], stdin=subprocess.PIPE)
-        for i in range(a, b): p.stdin.write(F.frame(i / FPS).tobytes())
+        a, b = (int(x) for x in sys.argv[3:5]) if len(sys.argv) > 4 else (0, round((m.TOTAL + LONGER) * FPS)); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HT}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '15', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', sys.argv[2]], stdin=subprocess.PIPE)
+        for i in range(a, b): p.stdin.write(F.frame(clock(i / FPS)).tobytes())
         p.stdin.close(); sys.exit(p.wait())

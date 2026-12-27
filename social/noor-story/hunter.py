@@ -52,7 +52,7 @@ def lots(e, u, w):  # wooden arrows with no point, shaken out of a leather bag o
 @pic(push=(1, 1.08, 640, 950))
 def _(e, u): lots(e, u, 'answer')
 @pic(push=(1, 1.10, 540, 780))
-def _(e, u): w = max(0., 1 - u / 9); V = View(0, 1.7, .25 * u, 0, 780, 1250); h = coast(e, V, .85, seed=54); stones(e, V, h, 40); dust(e, 560, 900, 620, 170, .85 * (.35 + .65 * w), 4); dust(e, 480, 860, 420, 110, .5 * w, 9)
+def _(e, u): V = View(0, 1.9, .25 * u, 0, 760, 1250); h = coast(e, V, .85, seed=54); stones(e, V, h, 40); [stand(e, V, h, bush(i % 7, .55, False), x, z, m, lit=.9, edge=2) for i, (x, z, m) in sorted(enumerate(((1.5, 7, .8), (3.4, 9, 1.1), (-1.6, 10, .7), (2.6, 13, 1.2), (6.5, 15, 1.5), (-2.2, 17, .9), (4.6, 20, 1.4), (1.2, 24, 1.1), (9, 27, 1.7), (-3, 31, 1.1), (6, 36, 1.5), (3, 46, 1.4))), key=lambda q: -q[1][1])]; r = np.random.default_rng(7); [e.line([(x, y), (x + 60, y + 5), (x + 130, y - 3)], 3, int(150 * math.sin(math.pi * q))) for i in range(14) for q in ((f.t * .35 + r.uniform(0, 1)) % 1,) for x, y in ((r.uniform(-100, 800) + 330 * q, r.uniform(900, 1330)),)]
 @pic(push=(1, 1.05, 540, 950))
 def _(e, u):
     def A(e):
@@ -66,7 +66,7 @@ def _(e, u):
         s = since('smoke', -1.6)
         if s > 0:
             for i in range(9):
-                q = i / 8; r_ = min(1., max(0., s * 1.1 - 1.9 * q) / .9); dust(e, c_ + 30 * math.sin(5 * q + f.t * .7) + 120 * q, y + 20 - 1080 * q, 300 + 520 * q, 200 + 130 * q, .95 * r_ * (1 - .35 * q), 20 + i)
+                q = i / 8; r_ = min(1., max(0., s * 1.1 - 1.9 * q) / .9); dust(e, c_ + 30 * math.sin(5 * q + f.t * .7) + 120 * q, y + 20 - 1080 * q, 300 + 520 * q, 200 + 130 * q, .62 * r_ * (1 - .35 * q), 20 + i)
     turn(e, 'asked', A, lambda e: lots(e, u, 'again~2'), 1.2, -.9)
 @pic(push=(1, 1.04, 540, 850))
 def _(e, u): V = View(-.2 + .10 * u, 1.35, -.14 * u, 0, 600, 1300); h = coast(e, V, .8, seed=54); stones(e, V, h, 40, 4); a, b = V.xy(-.9, 3.6, .04), V.xy(1.5, 4.6, .04); e.fill([(a[0], a[1] + 12), (b[0], b[1] + 10), (b[0], b[1] + 24), (a[0], a[1] + 30)], .25, soft=8); spear(e, a[:2], b[:2], 14)

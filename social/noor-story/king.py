@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('king', ['The king who would', 'not hand them over'], ("Read it in Musnad Ahmad, 1740", 'اقرأها في مسند أحمد وسورة مريم'), verse={5: dict(part='019016', a=0, b=9.5, ar='0-3 4-7 8-9', en=['And mention, [O Muhammad], in the Book [the', 'story of] Mary, when she withdrew from her', 'family to a place toward the east.'], ref="Qur'an 19:16")})
+begin('king', ['The king who would', 'not hand them over'], ("Read it in Musnad Ahmad, 1740", 'اقرأها في مسند أحمد وسورة مريم'), verse={5: dict(part='aaqib-019016', a=0.00, b=12.58, t=[0.0, 3.57, 7.47], ar='0-3 4-7 8-9', en=['And mention, [O Muhammad], in the Book [the', 'story of] Mary, when she withdrew from her', 'family to a place toward the east.'], ref="Qur'an 19:16")})
 G = lambda X, Z: X * 0.
 def carpet(e, V, k=99., high=1, lit=1., blow=0., z1=20., skip=None):  # rolls of leather in rows on the floor; k: how many lie there
     L = [(z, x, j) for j, z in enumerate(np.arange(5.4, z1, 1.25)) for x in (-1.65, 0, 1.65)]
@@ -22,14 +22,16 @@ def _(e, u):
     for i in range(6, -1, -1):
         for s in (-1, 1): z = 6 + 2.0 * i; stand(e, V, G, prop('chair'), s * 2.45, z, 1.5, lit=.85, flip=s > 0); a = np.clip(k * 7 - (6 - i), 0, 1); a > .02 and stand(e, V, G, hide(i), s * 1.62, z - .25, .42 * a, lit=1.)
 @pic(push=(1, 1.05, 540, 820))
-def _(e, u): d = on('hear', 2.6, -.8); V = greathall(e, day=.52 + .4 * d, door=d, t=f.t, up=2.2, hz=640, view=lambda g: (heaven(g, None, .95, f.t, .4, seed=72), g.fill([(-9, 900), (W + 9, 880), (W + 9, Hh), (-9, Hh)], .9, lambda X, Y: Y))); carpet(e, V, 99, lit=.7 + .35 * d, blow=d * math.exp(-.5 * since('hear', 1.)))
+def _(e, u): d = on('hear', 2.6, -.8); V = greathall(e, day=.52 + .4 * d, door=d, t=f.t, up=2.2, hz=640, view=doorview(780)); carpet(e, V, 99, lit=.7 + .35 * d, blow=d * math.exp(-.5 * since('hear', 1.)))
 def panel(e): tiles(e, .74, (540, 720, 620), seed=9)
 @pic(push=(1, 1.06, 540, 800))
 def _(e, u):
-    def A(e): panel(e); put(e, big(boulder(), 1.), 540, 940, h=560, lit=.95, sh=0); put(e, foodbowl(1), 560, 1220, h=210, lit=1., sh=0); label("Ja'far ibn Abi Talib", 540, 250, 58, on('one', .7) * (1 - on('stones', .6, -.2)), side='c', ar='جعفر بن أبي طالب')
+    def A(e): k = on('stones', 1.1, -.7); tiles(e, .74, (540, 720, 1900 - 1280 * k), seed=9); put(e, big(boulder(), 1.), 540, 940 - 1500 * (1 - k), h=560, lit=.95, sh=0); put(e, foodbowl(1), 560, 1220 - 1500 * (1 - k), h=210, lit=1., sh=0); label("Ja'far ibn Abi Talib", 540, 640, 74, on('one', .6, -.2) * (1 - on('stones', .5, -1.)), side='c', ar='جعفر بن أبي طالب')
     def B2(e): panel(e); s = min(1, since('strong') / 2.6); put(e, fishy(0), 215 - 60 * s, 800 + 14 * math.sin(f.t * 2), h=110, mid=True, lit=1., sh=0); put(e, fishy(1), 690 - 150 * s, 780 + 9 * math.sin(f.t * 1.3), h=400, mid=True, lit=.95, sh=0); [e.line([(x, y + 6 * math.sin(x / 30 + f.t)) for x in range(90, 1000, 14)], 3, 120) for y in (520, 1040, 1100)]
-    def C2(e): panel(e); k = on('good', 1.2, -.6); put(e, house(1), 250, 1010, h=420, lit=1., sh=0); put(e, house(4), 830, 1010, h=420, lit=1., sh=0); x = 300 + 420 * e_(since('good', -.6) / 2.4); put(e, foodbowl(1), x, 1250, h=190, lit=1.05, sh=0); e.line([(330, 1262), (780, 1262)], 4, 110)
-    if on('truth', 1., -1.4) > 0: turn(e, 'truth', B2, C2, 1.2, -1.4)
+    def D2(e): panel(e); k = e_((f.t - at('God', -1.1)) / 1.4); [(put(e, house(i), x, 1010, h=h * k, lit=1., sh=0) if k > .02 else None) for i, x, h in ((1, 250, 420), (4, 830, 420))]; [k > .02 and palm(e, x, 1012, h * k, f.t, .10, i) for i, (x, h) in enumerate(((560, 520), (470, 400)))]
+    def C2(e): D2(e); k = on('good', 1.2, -.6); x = 300 + 420 * e_(since('good', -.6) / 2.4); put(e, foodbowl(1), x, 1250, h=190, lit=1.05, sh=0); e.line([(330, 1262), (780, 1262)], 4, 110)
+    if f.t > at('truth', -.4): C2(e)
+    elif f.t > at('God', -1.0): turn(e, 'God', B2, D2, .7, -1.0)
     else: turn(e, 'strong', A, B2, 1.2, -.7)
 @pic(push=(1, 1.05, 540, 800))
 def _(e, u):
@@ -47,13 +49,11 @@ def _(e, u):
         elif q >= 1: g = min(1, (q - 1) / 5); R_ = 20 + 52 * g; e.fill([(x + R_ * (1 + .16 * math.sin(5 * a + i)) * math.cos(a), y + R_ * (1 + .16 * math.cos(4 * a + i)) * math.sin(a)) for a in np.linspace(0, 6.283, 40)], .56, lambda X, Y, x=x, y=y: np.hypot(X - x, Y - y) * 1.2, edge=0, soft=5); g > .2 and [e.line([(x + d, y + 10), (x + d + 3 * math.sin(y), y + 10 + 150 * g)], 5, 120) for d in (-14, 10)]
 @pic(push=(1, 1.05, 540, 850))
 def _(e, u):
-    m = on('tried', 2.4, .3); V = greathall(e, day=.30 + .5 * m, t=f.t, throne=True, up=2.5, hz=580); carpet(e, V, 99, high=2 if m > .5 else 1, lit=.5 + .5 * m); k = on('agreed', 5, -1.5); X0, Y0, s = V.xy(0, 4); a = 540; e.dark(cv2.GaussianBlur(cv2.fillPoly(np.zeros((Hh, W), np.float32), [np.int32([(a - 330, Hh), (a - 330 + 170 * k, Hh - 900 * k), (a + 330 - 170 * k, Hh - 900 * k), (a + 330, Hh)])], 1.), (0, 0), 9), .5) if k > .01 else None
+    m = on('tried', 2.4, .3); V = greathall(e, day=.30 + .5 * m, t=f.t, up=2.5, hz=580); carpet(e, V, 99, high=2 if m > .5 else 1, lit=.5 + .5 * m); k = on('agreed', 5, -1.5); X0, Y0, s = V.xy(0, 4); a = 540; e.dark(cv2.GaussianBlur(cv2.fillPoly(np.zeros((Hh, W), np.float32), [np.int32([(a - 330, Hh), (a - 330 + 170 * k, Hh - 900 * k), (a + 330 - 170 * k, Hh - 900 * k), (a + 330, Hh)])], 1.), (0, 0), 9), .5) if k > .01 else None
 @pic(push=(1, 1.06, 540, 850))
 def _(e, u):
-    o = on('pure', 2.2, -1.2); V = greathall(e, day=.42 + .45 * o, door=o, t=f.t, up=2.2, hz=640, view=lambda g: (heaven(g, None, .95, f.t, .4, seed=72), g.fill([(-9, 900), (W + 9, 880), (W + 9, Hh), (-9, Hh)], .95, lambda X, Y: Y)))
-    if o < .98:
-        X, Y, s = V.xy(0, 26); g = (1 - o) * np.exp(-((xx - X) / (1.9 * s)) ** 2 - ((yy - Y) / (.8 * s)) ** 2) * (yy > Y - 5); e.t = np.clip(e.t + .8 * g, 0, 1.04).astype(np.float32); e.w = np.maximum(e.w, g).astype(np.float32); e.fill([(X - 1.68 * s, Y - .13 * s), (X + 1.68 * s, Y - .13 * s), (X + 1.68 * s, Y), (X - 1.68 * s, Y)], 1.04, edge=0); e.w[int(Y - .13 * s):int(Y), int(X - 1.68 * s):int(X + 1.68 * s)] = 1
-        for i in range(7): x = X + (-1.4 + .46 * i + .03 * math.sin(f.t * 1.4 + i * 2)) * s; e.fill([(x - .085 * s, Y - .13 * s), (x + .085 * s, Y - .13 * s), (x + .16 * s, Y + .9 * s), (x - .16 * s, Y + .9 * s)], .12, edge=0, soft=2)
+    d = .34 + .5 * e_(u / 9); q = lambda X, Z: 5 * fbm(X, Z, 40) * step(16, 60, Z) + 130 * step(110, 380, Z) * ridges(X, Z, 170, 6, .5, 21); V = cam(q, up=4.2, hz=800, f=1250); heaven(e, V, d, f.t, .5, stars=max(0, .3 - .05 * u), seed=75); land(e, V, q, sun=(-.6, .45, -.2), far=3500, haze=2600, tone=(.05 + .1 * d, .5 + .5 * d)); stones(e, V, q, 44, 5)  # the whole camp of the Muslims in that country, at daybreak
+    [put(e, tree(i, 1.), *V.xy(x, z, ground(q, x, z))[:2], h=7 * V.xy(0, z)[2], lit=.5 + .4 * d) for i, (x, z) in enumerate(((13, 60), (-17, 52), (6, 48), (-9, 40)))]; [stand(e, V, q, tent(), x, z, 3.1, lit=.5 + .5 * d) for x, z in ((-3, 52), (11, 44), (-14, 38), (1.5, 36), (8.4, 31), (-6.6, 28), (3.4, 23.5), (-2.6, 20))]
 @pic(push=(1, 1.05, 540, 850))
 def _(e, u):
     def A(e): tiles(e, .74, (540, 760, 640), seed=9); [put(e, hide(i), x, y, h=210, rot=a, mid=True, lit=.95) for i, (x, y, a) in enumerate(((90, 460, 86), (120, 1040, 93), (985, 420, 91), (960, 1010, 87)))]; k = on('stick', 1.4, -.4); put(e, twig(), 540, 800 - 26 * k, h=78 + 8 * k, rot=-6 + 4 * k, mid=True, lit=1.05, sh=.55); q = on('more', 1.2, -.8); q > .02 and (e.line([(170, 905), (170 + 740 * q, 905)], 7, 200), [e.line([(x, 880), (x, 930)], 7, 200) for x in (170, 910) if x < 172 + 740 * q])
@@ -61,7 +61,7 @@ def _(e, u):
         q = lambda X, Z: 260 * np.exp(-(((X + 10) / 190) ** 2 + ((Z - 520) / 170) ** 2)) * (.62 + .55 * ridges(X, Z, 120, 6, .5, 9)) + 3 * fbm(X, Z, 60) * step(20, 80, Z); V = cam(q, up=3, hz=960, f=1250); heaven(e, V, .8, f.t, .4, seed=74); land(e, V, q, sun=(-.6, .45, -.2), far=3000, haze=6000, tone=(.12, 1.04)); m = np.zeros((Hh, W), np.float32); y = [V.xy(x, z, ground(q, x, z))[1] for x, z in ((0, 0),)] ; sky = np.exp(-((xx - 520) / 470) ** 4) * np.clip((yy - 380) / 120, 0, 1) * np.clip((985 - yy) / 40, 0, 1); e.w = np.maximum(e.w, .95 * sky * (e.d[..., :] > 0 if getattr(e, 'd', None) is not None and e.d.shape == e.w.shape else 1)).astype(np.float32); stones(e, V, q, 40)
     turn(e, 'mountain', A, B2, 1.3, -1.)
 @pic(push=(1.04, 1, 540, 850))
-def _(e, u): V = greathall(e, day=.85, door=1., t=f.t, up=2.4, hz=600, view=lambda g: (heaven(g, None, .95, f.t, .4, seed=72), g.fill([(-9, 900), (W + 9, 880), (W + 9, Hh), (-9, Hh)], .95, lambda X, Y: Y))); n = 36 * (1 - min(1, u / 2.6)); carpet(e, V, 99, skip=lambda x, z: (z - 5.4) / 1.25 * 3 + x < 36 - n); stand(e, V, G, twig(), .1, 5.2, .16, lit=1.05)
+def _(e, u): V = greathall(e, day=.85, door=1., t=f.t, up=2.4, hz=600, view=doorview(780)); n = 36 * (1 - min(1, u / 2.6)); carpet(e, V, 99, skip=lambda x, z: (z - 5.4) / 1.25 * 3 + x < 36 - n); stand(e, V, G, twig(), .1, 5.2, .16, lit=1.05)
 @pic(push=(1, 1.05, 540, 850))
 def _(e, u):
     q = lambda X, Z: 5 * fbm(X, Z, 40) * step(16, 60, Z) + 130 * step(110, 380, Z) * ridges(X, Z, 170, 6, .5, 12); V = cam(q, up=2.6, hz=760, f=1250); heaven(e, V, .92, f.t, .5, seed=71); land(e, V, q, sun=(-.6, .45, -.2), far=3500, haze=2600, tone=(.15, 1.)); stones(e, V, q, 44); [put(e, tree(i, 1.), *V.xy(x, z, ground(q, x, z))[:2], h=7 * V.xy(0, z)[2], lit=.9) for i, (x, z) in enumerate(((-12, 44), (12, 46), (18, 60)))]

@@ -218,6 +218,9 @@ def greathall(e, up=2.6, z=0., hz=560, day=.8, door=0., t=0., view=None, throne=
         for i in range(3): W_ = 3.4 - .6 * i; quad(e, V, [(-W_, d - 5 + .6 * i, .3 * i), (W_, d - 5 + .6 * i, .3 * i), (W_, d - 5 + .6 * i, .3 * i + .3), (-W_, d - 5 + .6 * i, .3 * i + .3)], .5 * day, lambda X, Y: Y, 4); quad(e, V, [(-W_, d - 5 + .6 * i, .3 * i + .3), (W_, d - 5 + .6 * i, .3 * i + .3), (W_, d - 3.4, .3 * i + .3), (-W_, d - 3.4, .3 * i + .3)], .86 * day, lambda X, Y: Y, 3)
         stand(e, V, lambda X, Z: X * 0, prop('throne'), 0, d - 3.6, 3.6, up=.9, lit=day * 1.1, sh=.4)
     return V
+def doorview(y=765, seed=72):  # what stands outside the great door at the end of a hall: sky, houses, palms; y: where the ground is seen in the opening
+    def g_(g): heaven(g, None, .95, f.t, .5, seed=seed); g.fill([(-9, y - 62), (W + 9, y - 66), (W + 9, Hh), (-9, Hh)], .80, lambda X, Y: Y + 3 * np.sin(X / 40), edge=3); [put(g, house(i), x, y - 34 + 8 * i, h=h, lit=.9, edge=2) for i, x, h in ((1, 604, 96), (2, 520, 80))]; [palm(g, x, y - 22, h, f.t, .10, i) for i, (x, h) in enumerate(((566, 190), (486, 150)))]
+    return g_
 def seaview(e, x=0., up=3., hz=700, day=.9, h=1.0, L=30, clouds=.45, seed=3, sun=None, glint=None, wind=.4, foam=.0, tone=(.10, .92)):
     V = View(x, up, 0, 0, hz); blank(heaven(e, V, day, f.t, clouds, seed=seed, sun=sun)); sea(e, V, f.t, 0, h, L, far=5000, haze=3000, tone=tone, glint=glint, foam=foam); return V, (lambda X, Z: swell(X, Z, f.t, h, L, wind))
 def cord(e, P, w=9):  # a cord that lies on something

@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('shecamel', ['One day for her,', 'one day for you'], ("Read it in the Qur'an, 26:141 to 158", 'اقرأها في سورة الشعراء وصحيح مسلم'), verse={2: dict(part='026155', a=0, b=8.2, ar='0-2 3-4 5-8', en=['He said, “This is a she-camel. For her is a', '[time of] drink, and for you is a [time of] drink,', '[each] on a known day.”'], ref="Qur'an 26:155")})
+begin('shecamel', ['One day for her,', 'one day for you'], ("Read it in the Qur'an, 26:141 to 158", 'اقرأها في سورة الشعراء وصحيح مسلم'), verse={2: dict(part='aaqib-026155', a=0.00, b=10.76, t=[0.0, 2.61, 4.45], ar='0-2 3-4 5-8', en=['He said, “This is a she-camel. For her is a', '[time of] drink, and for you is a [time of] drink,', '[each] on a known day.”'], ref="Qur'an 26:155")})
 F0 = lambda X, Z: X * 0 + .012 * fbm(X, Z, 1.4)
 def cliff(e, y0, top, day=1., lamps=None, seed=9, dx=0.):  # a red wall of rock with houses cut into it; lamps: how many of its windows still have light, 0 to 1
     r = np.random.default_rng(seed); x = np.linspace(-20, W + 20, 60); t = top + 70 * np.sin(x / 210 + seed) + 34 * np.sin(x / 67 + 1) + r.uniform(-9, 9, 60); g = lambda X, Y: np.clip((.66 + .20 * np.sin(X / 60 + 2 * np.sin(Y / 160) + seed) - .20 * np.clip((Y - top) / (y0 - top), 0, 1) + .10 * np.sin(Y / 23 + X / 300)) * day, .04, 1)

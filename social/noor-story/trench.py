@@ -1,13 +1,13 @@
 from storyplaces import *
 begin('trench', ['The meal that', 'would not end'], ('Read it in Sahih al-Bukhari, 4101', 'اقرأها في صحيح البخاري ومسلم'))
-def yard(e, u, up=1.5, near=1., day=.92, hz=760, sunx=0.):  # a tiny yard with a mud wall; the lane behind it fills with dust; near: how far that dust has come, 0 to 1
-    V = View(0, up, 0, 0, hz, 1200); heaven(e, V, day, f.t, .45, seed=231); flat(e, V, tone=(.16, .98)); L = .5 + .5 * day
-    if up > 1.9: street(e, V, 6.4, 9, .95, 23, open_=.4)
-    y0 = V.xy(0, 16, 2.4)[1]; [dust(e, 540 + 260 * i, y0 + 20 * (i % 2) - 40 * near, 760 + 260 * near, 170 + 190 * near, (.32 + .34 * near) * min(1, u / 1.2 + .3), 3 + i) for i in (-1, 0, 1)]
-    quad(e, V, [(-9, 7.4, 0), (9, 7.4, 0), (9, 7.4, 2.05), (-9, 7.4, 2.05)], .84 * L, lambda X, Y: Y + 5 * np.sin(X / 70), 5); quad(e, V, [(-9, 7.4, 2.05), (9, 7.4, 2.05), (9, 7.9, 2.05), (-9, 7.9, 2.05)], .98, lambda X, Y: Y, 4); return V
-def potat(e, V, lid=False, steam=1., x=0., z=5.0, k=1.): X, Y, s = V.xy(x, z); cook(e, X, Y, .62 * s * k, lid, 1., steam)
+def yard(e, u, up=1.5, near=1., day=.92, hz=760, z=0.):  # the lane before the house; where it ends, dust rises; near: how far that dust has come, 0 to 1
+    V = View(0, up, z, 0, hz, 1200); heaven(e, V, day, f.t, .45, seed=231); flat(e, V, tone=(.16, .98)); street(e, V, 5.6, 8, .95, 23, open_=.4); y0 = V.xy(0, 40 - 22 * near, 0)[1]
+    [dust(e, 540 + (90 + 110 * near) * i, y0 + 10 * (i % 2), 230 + 420 * near, 110 + 210 * near, (.34 + .40 * near) * min(1, u / 1.2 + .3), 3 + i) for i in (-1, 0, 1)]; return V
+def potat(e, V, lid=False, steam=1., x=0., z=5.0, k=1.): X, Y, s = V.xy(x, z); cook(e, X, Y, .62 * s * k, lid, 1., steam); [(lambda P: put(e, g, P[0], P[1], h=h * P[2] * k, lit=1., sh=.5))(V.xy(x + d, z + q)) for g, d, q, h in ((barleybag(), -.92, .25, .60), (prop('jar'), .95, .35, .56))]
 @pic(push=(1, 1, 540, 850))
-def _(e, u): k = e_((u - .9) / 3.); V = yard(e, u, 1.25 + 1.85 * k, .25 + .75 * k, hz=700 - 180 * k); potat(e, V)
+def _(e, u): k = e_((u - .9) / 3.); V = yard(e, u, 1.25 + 1.15 * k, .10 + .80 * k, hz=740 - 60 * k); potat(e, V)
+def palms_(g):  # what the window of the house shows: sky, a neighbour's house, the palms
+    heaven(g, None, .95, f.t, .5, seed=233); g.fill([(-9, 600), (W + 9, 596), (W + 9, Hh), (-9, Hh)], .82, lambda X, Y: Y + 3 * np.sin(X / 40), edge=3); [palm(g, x, 612, h, f.t, .12, i) for i, (x, h) in enumerate(((180, 250), (330, 200)))]; put(g, house(1), 262, 622, h=110, lit=.9, edge=2)
 def plan(e, u):  # Madinah from straight above, as on an old plan: houses, palm gardens, black stone fields; the trench along its open side
     e.t = (.93 + .05 * NF).astype(np.float32); e.v = (yy * .8 + xx * .5 + 8 * NZ).astype(np.float32); r = np.random.default_rng(12)
     for cx, s_ in ((-20, 1), (1100, -1)): m = np.clip((330 + 60 * NF + 30 * np.sin(yy / 90.) - np.abs(xx - cx)) / 26, 0, 1) * np.clip((yy - 560) / 90, 0, 1); e.t = (e.t * (1 - .42 * m) - .16 * m * (NZ > .25)).astype(np.float32); e.v = np.where(m > .5, xx * .9 + 10 * np.sin(yy / 30) + 9 * NZ, e.v).astype(np.float32)
@@ -32,10 +32,10 @@ def ditch_(e, u, up=2.9, hz=560, day=.9, z=0., lit=1., seed=232, w=3.4, dep=2.6)
     return V, bend
 @pic(push=(1, 1.07, 540, 1000))
 def _(e, u):
-    V, b = ditch_(e, u); r = np.random.default_rng(5); [stand(e, V, lambda X, Z: X * 0., chunk(i % 5), b(z) + r.uniform(-1.1, 1.1), z, r.uniform(.12, .45), lit=1.) for i, z in enumerate(np.linspace(14, 5.6, 26))]; X, Y, s = V.xy(-.95, 5.9); put(e, pickaxe(), X, Y, h=1.05 * s, rot=-7, lit=1.); X, Y, s = V.xy(.50, 6.0); lay(e, beltstone(), X, Y, .84 * s, rot=-4, sq=.86, lit=1.06); label('Jabir ibn Abdullah', 540, 330, 62, on('man', .9, -.2), side='c', ar='جابر بن عبد الله')
+    V, b = ditch_(e, u); r = np.random.default_rng(5); [stand(e, V, lambda X, Z: X * 0., chunk(i % 5), b(z) + r.uniform(-1.1, 1.1), z, r.uniform(.12, .45), lit=1.) for i, z in enumerate(np.linspace(14, 5.6, 26))]; spades_(e, V, b); X, Y, s = V.xy(.05, 6.0); lay(e, beltstone(), X, Y, .84 * s, rot=-4, sq=.86, lit=1.06); label('Jabir ibn Abdullah', 540, 330, 62, on('man', .9, -.2), side='c', ar='جابر بن عبد الله')
 @pic(push=(1, 1.05, 540, 850))
 def _(e, u):
-    k = on('ground', 1.4, -1.); p = on('pot', 1.0, -.5); room(e, .62, 1130, win=(250, 470, 130, 180), day=1., lamp=(860, 1100, 380, .95 * p) if p > .02 else None, t=f.t, seed=233, bricks=False); y = 1290
+    k = on('ground', 1.4, -1.); p = on('pot', 1.0, -.5); room(e, .62, 1130, win=(250, 470, 130, 180), view=palms_, day=1., lamp=(860, 1100, 380, .95 * p) if p > .02 else None, t=f.t, seed=233, bricks=False); y = 1290
     a = e_((since('bag', -.3)) / 1.6) * (1 - .9 * k); g = min(1., since('bag', .7) / 2.4)
     e.fill(curve([(330 - 150 * g, y), (330 - 90 * g, y - 40 * g), (330, y - 74 * g), (330 + 95 * g, y - 38 * g), (330 + 160 * g, y)], 40), .84, lambda X, Y: Y + 3 * np.sin(X / 9), edge=4) if g > .02 else None
     bx, by = 240 - 40 * k, 1040 + 170 * k; put(e, barleybag(), bx, by, h=330 - 60 * k, rot=112 * a, mid=True, lit=1., sh=.4 * (1 - a)); 0 < g < 1 and [e.fill(arc(352 + 9 * math.sin(i * 2.7), 1090 + 170 * ((i / 40 + f.t * 1.7) % 1) ** 1.5, 5, 8, .3, 6.6, 8), .95 if i % 2 else .3, edge=0) for i in range(40)]
@@ -44,7 +44,7 @@ def _(e, u):
     p > .02 and cook(e, 900, y + 10 + 60 * (1 - p), 250 * (.6 + .4 * p), False, p, p)
 @pic(push=(1, 1.05, 560, 850))
 def _(e, u):
-    room(e, .36, 1240, day=.5, lamp=(120, 1100, 330, .7), t=f.t, seed=234, bricks=False); D = [(330, 1242), (330, 420), (790, 420), (790, 1242)]; e.fill([(276, 1242), (276, 360), (844, 360), (844, 1242)], .22, lambda X, Y: X, edge=6); opening(e, D, lambda g: lane(g)); s = 1.25 * math.exp(-u / 2.1) * math.cos(u * 3.4); P = [(330 + 460 * q, 420) for q in np.linspace(0, 1, 9)]; B = [(330 + 460 * q + 190 * s * (.6 + .4 * q) + 9 * math.sin(q * 9 + u * 3), 1218 - 90 * abs(s) * q) for q in np.linspace(1, 0, 9)]; e.fill(P + B, lambda A, Y: .74 + .16 * np.sin((A - 190 * s * np.clip((Y - 420) / 800, 0, 1) ** 1.5) / 21), lambda X, Y: X - 190 * s * np.clip((Y - 420) / 800, 0, 1) ** 1.5 + 3 * np.sin(Y / 60), edge=5); e.fill([(300, 404), (820, 404), (820, 426), (300, 426)], .16, edge=4); [e.line([(330 + 460 * q + 190 * s * h * (.6 + .4 * q), 420 + 800 * h ** (1 / 1.5)) for h in np.linspace(0, .985, 14)], 4, 120) for q in (.16, .34, .52, .70, .86)]
+    room(e, .50, 1240, day=.75, t=f.t, seed=234, bricks=True); door_(e, 600, 1242, 460, 820, .95, lane, .95); put(e, barleybag(), 160, 1290, h=250, lit=.95); put(e, prop('jar'), 930, 1300, h=270, lit=.9)
 def lane(g, open_=0.): V = View(0, 1.65, 0, 0, 800, 1200); heaven(g, V, .92, f.t, .4, seed=235); flat(g, V, tone=(.2, 1.)); street(g, V, 4.4, 8, 1., 25, open_=open_); return V
 def spades_(e, V, b, fall=0., lit=1.):
     for i in range(11, -1, -1):
@@ -58,11 +58,9 @@ def _(e, u):
         for i in range(9): z = 40 - 4.2 * i; X, Y, s = V.xy(b(z) + 1.3, z, .5); k * 1.3 > i / 9 and dust(e, X, Y, 5.2 * s, 1.5 * s, .55 * min(1., 2 * (k * 1.3 - i / 9)), 5 + i)
 @pic(push=(1, 1.08, 540, 900))
 def _(e, u):
-    n = min(1., .15 + u / 5.); V = yard(e, 9, 2.95, .35 + .5 * n, day=.85, hz=640)
-    [dust(e, 540 + 300 * i, V.xy(0, 22, 1.5)[1], 760, 110, .34, 6 + i) for i in (-1, 1)]
-    quad(e, V, [(-9, 7.4, 0), (9, 7.4, 0), (9, 7.4, 2.05), (-9, 7.4, 2.05)], .78, lambda X, Y: Y + 5 * np.sin(X / 70), 5); quad(e, V, [(-9, 7.4, 2.05), (9, 7.4, 2.05), (9, 7.9, 2.05), (-9, 7.9, 2.05)], .98, lambda X, Y: Y, 4); potat(e, V, z=5.6, k=.90 - .12 * n)
+    n = min(1., .15 + u / 7.); V = yard(e, 9, 2.4, .30 + .62 * n, day=.88, hz=680); potat(e, V)
 @pic(push=(1, 1.06, 540, 900))
-def _(e, u): room(e, .56, 1080, day=.85, lamp=(690, 1080, 420, .6), t=f.t, seed=238, bricks=True, floor=.62); cook(e, 700, 1270, 470, True, .8, .35); put(e, coveredbowl(), 270, 1290, h=250, lit=1.05); lift(e, 70)
+def _(e, u): room(e, .56, 1080, day=.85, lamp=(690, 1080, 420, .6), t=f.t, seed=238, bricks=True, floor=.62); cook(e, 700, 1270, 470, True, .8, 0.); put(e, coveredbowl(), 270, 1290, h=250, lit=1.05); lift(e, 70)
 def feast(e, u):  # from above: bread breaks, meat lands on it, bowls go out to the left and to the right
     boards(e, .74, (180 + 800 * min(1., u / 9.), 420, 900)); t = u * (.55 + .085 * u); n = int(t); q = t - n
     for m in range(n + 1, n - 2, -1):  # the bowls: one goes left, the next goes right

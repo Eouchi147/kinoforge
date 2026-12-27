@@ -19,22 +19,21 @@ def _(e, u):
 @pic(push=(1, 1.05, 480, 850))
 def _(e, u):
     d = u / 1.55; k = max(.0, 1 - u / 6.); floor_(e, k, 24); r = np.random.default_rng(5); day = .5 + .5 * math.cos(2 * math.pi * d); P = [[(120, 1700), (300, 1300), (640, 900), (900, 300)], [(1000, 1500), (700, 1200), (360, 760), (200, 100)], [(100, 700), (420, 640), (800, 760), (1100, 700)], [(560, 1800), (520, 1200), (620, 700), (480, 60)]]
-    leaves(e, [(90 + 340 * r.uniform() ** 1.6, 90 + 420 * r.uniform() ** 1.6, r.uniform(34, 56), r.uniform(-180, 180)) for _ in range(34)], min(1., u / 6.5)); x = -300 + 1300 * (d % 1.); m = np.zeros((Hh, W), np.uint8); cv2.fillPoly(m, [np.int32([(x, 420), (x + 330, 380), (x + 420, 900), (x + 70, 960)])], 255); m = cv2.GaussianBlur(m, (0, 0), 14).astype(np.float32) / 255; e.t = np.clip(e.t * (.40 + .32 * day) + .62 * m * day * e.t, 0, 1.03).astype(np.float32); e.w = np.maximum(e.w, .5 * m * day).astype(np.float32)
+    leaves(e, [(90 + 340 * r.uniform() ** 1.6, 90 + 420 * r.uniform() ** 1.6, r.uniform(34, 56), r.uniform(-180, 180)) for _ in range(34)], min(1., u / 6.5)); e.t = np.clip(e.t * (.40 + .56 * day), 0, 1.03).astype(np.float32)
 @pic(push=(1, 1.06, 540, 850))
 def _(e, u):
     # the town by night: its windows go dark one by one; nobody wakes the Prophet
-    n = on('night', 1.4, -.6); k = max(0., since('night', .2)) / 5.; V = View(0, 5.2, .4 * u, 0, 560, 1300); heaven(e, V, .60 - .52 * n, f.t, .4, seed=182, stars=.9 * n, moon=(830, 250) if n > .5 else None); flat(e, V, tone=(.05, .80 - .50 * n)); r = np.random.default_rng(4)
+    n = on('night', 1.4, -.6); k = max(0., since('night', .2)) / 5.; V = View(0, 5.2, .4 * u, 0, 560, 1300); heaven(e, V, .60 - .52 * n, f.t, .4, seed=182, stars=.9 * n); flat(e, V, tone=(.05, .80 - .50 * n)); r = np.random.default_rng(4)
     for i, (x, z, w, d, h) in enumerate(sorted(((r.uniform(-1, 1) * (3 + .5 * z), z, r.uniform(4, 6), r.uniform(3, 5), r.uniform(2.6, 3.6)) for z in np.linspace(9, 60, 26)), key=lambda q: -q[1])): cube(e, V, x, z, w, d, h, 0, 1. - .62 * n, i, lamp=(.95 if n > .4 and k < .12 + .8 * ((i * .618) % 1) else 0.), open_=0)
     [palm(e, *V.xy(x, z)[:2], h * V.xy(x, z)[2], f.t, .03, i) for i, (x, z, h) in enumerate(((-9.5, 30, 7), (8.5, 24, 6.5), (-5.2, 13, 5.6)))]
-def desk_(e):  # letters with seals on a table, from above, by lamplight
-    boards(e, .50, (820, 380, 720)); g = np.exp(-((xx - 840) ** 2 + (yy - 330) ** 2) / (2 * 560 ** 2)); e.t = np.clip(e.t * (.42 + .95 * g), .02, 1.03).astype(np.float32); e.w = np.maximum(e.w, .42 * g).astype(np.float32)
+def desk_(e): boards(e, .74)  # letters with seals on a table, from above, by day
 def topmap(e, k):  # a map of Arabia on that table; k: how far it is rolled up from the right, then it is put aside
     x0, x1, y0, y1 = 110, 960, 470, 1290; r = max(0., min(1., k * 1.4)); X = x1 - (x1 - x0 - 30) * r; dx = -760 * max(0., (k - .72) / .28) ** 2
-    if r < .985: P = [(x0, y0), (X, y0 + 6), (X, y1 - 4), (x0, y1)]; e.fill([(a + 12, b + 16) for a, b in P], .06, soft=12); G = E(1.); chart(G, 45.2, 22.6, 38); G.t = (G.t * (.62 + .4 * np.exp(-((xx - 840) ** 2 + (yy - 330) ** 2) / (2 * 620 ** 2)))).astype(np.float32); opening(e, P, lambda g: [setattr(g, q, getattr(G, q)) for q in ('t', 'v', 'o', 'w')])
+    if r < .985: P = [(x0, y0), (X, y0 + 6), (X, y1 - 4), (x0, y1)]; e.fill([(a + 12, b + 16) for a, b in P], .06, soft=12); G = E(1.); chart(G, 45.2, 22.6, 38); opening(e, P, lambda g: [setattr(g, q, getattr(G, q)) for q in ('t', 'v', 'o', 'w')])
     if r > .01: w = 30 + 34 * r; a = X + dx; e.fill([(a - w + 16, y0 + 10), (a + w + 26, y0 + 10), (a + w + 26, y1 + 26), (a - w + 16, y1 + 26)], .06, soft=14); e.fill([(a - w, y0 - 8), (a + w, y0 - 8), (a + w, y1 + 8), (a - w, y1 + 8)], lambda A, B: np.clip(1.0 - .62 * np.abs((A - a) / w + .3) ** 1.6, .1, 1), lambda A, B: A * 1.3 + B * .1, edge=6); r > .95 and e.fill([(a - w - 4, 850), (a + w + 4, 850), (a + w + 4, 896), (a - w - 4, 896)], .3, lambda A, B: B, edge=5)
 @pic(push=(1.05, 1, 560, 800))
 def _(e, u):
-    desk_(e); topmap(e, min(1., max(0., since('show', -1.) / 1.7))); [put(e, sealed(), x, y, h=h, rot=r, mid=True, lit=.92) for x, y, h, r in ((210, 300, 190, -14), (520, 210, 170, 8), (900, 1180, 180, 24))]; lampdish(e, 830, 360, 84, 1., f.t)
+    desk_(e); topmap(e, min(1., max(0., since('show', -1.) / 1.7))); [put(e, sealed(), x, y, h=h, rot=r, mid=True, lit=.92) for x, y, h, r in ((210, 300, 190, -14), (520, 210, 170, 8), (900, 1180, 180, 24))]
 def graves(X, Z, fresh=(1.5, 27.)):  # low mounds of earth with no names on them
     a = 0.
     for i in range(-3, 4):
@@ -46,7 +45,7 @@ def graves(X, Z, fresh=(1.5, 27.)):  # low mounds of earth with no names on them
     return a + .56 * np.clip(1 - ((X - fresh[0]) / .80) ** 2 - ((Z - fresh[1]) / 1.55) ** 2, 0, 1) ** .75
 @pic(push=(1, 1.03, 540, 800))
 def _(e, u):
-    k = e_(u / 7.5); fx, fz = 1.5, 27.; base = lambda X, Z: (.03 * fbm(X, Z, 6.)) + 40 * step(150, 340, Z) * ridges(X, Z, 170, 6, .5, 18); h = lambda X, Z: base(X, Z) + graves(X, Z); z0 = 0 + 20.6 * k; V = View(.9 * k, 4.6, z0 - 2, .035 * k, 520 - 40 * k, 1250); heaven(e, V, .80, f.t, .6, seed=183); land(e, V, h, sun=(-.7, .34, -.2), far=3000, haze=1700, tone=(.10, .98), look=lambda X, Z, l, d: (.10 + .88 * step(.02, .92, l)) * (1 - .52 * np.exp(-((X - fx) / .9) ** 4 - ((Z - fz) / 1.6) ** 4)))
+    k = e_(u / 7.5); fx, fz = 1.5, 27.; base = lambda X, Z: (.03 * fbm(X, Z, 6.)) + 40 * step(150, 340, Z) * ridges(X, Z, 170, 6, .5, 18); h = lambda X, Z: base(X, Z) + graves(X, Z); z0 = 9.; V = View(.6, 6.4, z0 - 2, .02, 470, 1250); heaven(e, V, .80, f.t, .6, seed=183); land(e, V, h, sun=(-.7, .34, -.2), far=3000, haze=1700, tone=(.10, .98), look=lambda X, Z, l, d: (.10 + .88 * step(.02, .92, l)) * (1 - .52 * np.exp(-((X - fx) / .9) ** 4 - ((Z - fz) / 1.6) ** 4)))
     r = np.random.default_rng(9)
     for i in range(260):
         x, z = r.uniform(-14, 14), r.uniform(3, 60)

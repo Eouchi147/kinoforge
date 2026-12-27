@@ -35,23 +35,22 @@ def shackle(e, x, y, r, open_=0., rot=0.):  # an iron ring for a foot; open_: ho
 @pic(push=(1, 1.06, 540, 850))
 def _(e, u):
     def A(e):
-        q = lambda X, Z: .7 * fbm(X, Z, 60) * step(12, 40, Z) + 26 * step(130, 340, Z) * ridges(X, Z, 170, 6, .5, 4); V = cam(q, up=1.9, hz=740, f=1250); s = min(1., u / 5.); heaven(e, V, .72 - .12 * s, f.t, .55, seed=132, sun=(690, 610 + 70 * s)); land(e, V, q, sun=(.25, .16, .95), far=3000, haze=1500, tone=(.08, .95)); w = lambda z: V.xy(1.4 * math.sin(z / 17.), z, ground(q, 1.4 * math.sin(z / 17.), z) + .01); z_ = np.geomspace(2.0, 90, 40); e.fill([(w(z)[0] - 1.3 * w(z)[2], w(z)[1]) for z in z_] + [(w(z)[0] + 1.3 * w(z)[2], w(z)[1]) for z in z_[::-1]], .95, lambda X, Y: Y, edge=0)
+        q = lambda X, Z: .7 * fbm(X, Z, 60) * step(12, 40, Z) + 26 * step(130, 340, Z) * ridges(X, Z, 170, 6, .5, 4); V = cam(q, up=1.9, hz=740, f=1250); s = min(1., u / 5.); heaven(e, V, .72 - .12 * s, f.t, .55, seed=132, sun=(690, 610 + 70 * s)); land(e, V, q, sun=(.25, .16, .95), far=3000, haze=1500, tone=(.08, .95)); w = lambda z: V.xy(1.4 * math.sin(z / 17.), z, ground(q, 1.4 * math.sin(z / 17.), z) + .01); z_ = np.geomspace(2.0, 34, 40); e.fill([(w(z)[0] - .55 * w(z)[2], w(z)[1]) for z in z_] + [(w(z)[0] + .55 * w(z)[2], w(z)[1]) for z in z_[::-1]], .66, lambda X, Y: Y, edge=0)
         for x, z, i in ((-9, 44, 1), (8, 36, 2), (-6.4, 23, 3), (5.6, 15, 4)): X, Y, k = V.xy(x, z, ground(q, x, z)); l = 1900 / z; e.fill([(X - .18 * k, Y), (X + .18 * k, Y), (X + (X - 690) * 1.1 * 5 / z + 1.7 * k, min(Y + l * 1.5, Y + 420)), (X + (X - 690) * 1.1 * 5 / z - 1.7 * k, min(Y + l * 1.5, Y + 420))], .16, soft=6); put(e, tree(i, 1.), X, Y + 4, h=5.6 * k, lit=.62, sh=0)
     def B2(e):
-        o = on('free', 1., -.4); room(e, .26, 1000, lamp=(840, 620, 520, .95), t=f.t, seed=133, bricks=True, floor=.40); lampdish(e, 830, 640, 60, 1., f.t); e.fill([(740, 646), (940, 646), (940, 676), (740, 676)], .4, edge=5); links(e, curve([(-60, 1060), (120, 1130), (260, 1090), (420, 1160), (560, 1120), (660, 1170)], 120, False), 52); shackle(e, 790, 1170, 96, 1.5 * o)
+        o = on('free', 1., -.4); room(e, .42, 1000, win=(820, 470, 130, 170), day=.62, t=f.t, seed=133, bricks=True, floor=.40, view=garden_); links(e, curve([(-60, 1060), (120, 1130), (260, 1090), (420, 1160), (560, 1120), (660, 1170)], 120, False), 52); shackle(e, 790, 1170, 96, 1.5 * o)
     turn(e, 'chains', A, B2, 1.3, -1.8)
 STOPS = [('Syria', 'الشام', 36.3, 33.5, (-20, 100)), ('Mosul', 'الموصل', 43.13, 36.34, (60, 74)), ('Nisibis', 'نصيبين', 41.21, 37.07, (-40, -104)), ('Amorium', 'عمورية', 31.28, 38.97, (90, -100))]
-def lampat(e, x, y, k): lampdish(e, x - 14, y - 6, 34, k, f.t)
 @pic(push=(1, 1.05, 540, 800))
 def _(e, u):
     P = chart(e, 41.6, 29.7, 48); pts = [P(51.67, 32.65)] + [P(a, b) for _, _, a, b, _ in STOPS]; T = [0.4, 1.9, 3.1, 4.2, 5.4]; spot(e, *pts[0])
     for i in range(4):
         a, b = pts[i], pts[i + 1]; q = e_((u - T[i]) / 1.0); m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + (-70 if i != 1 else 90)); q > .01 and route(e, [a, ((a[0] + m[0]) / 2, (a[1] + m[1]) / 2 - 12), m, ((b[0] + m[0]) / 2, (b[1] + m[1]) / 2 - 12), b], q, 9)
         n = min(1., max(0., (u - T[i] - .7) / .5)); g = n * (1 - min(1., max(0., (u - T[i + 1] - .15) / .4))) if i < 3 else n
-        if n > 0: spot(e, *b); g > .02 and lampat(e, b[0], b[1], g); nm, ar, _, _, (dx, dy) = STOPS[i]; label(nm, b[0] + dx, b[1] + dy, 48, n, side='c', ar=ar)
+        if n > 0: spot(e, *b); nm, ar, _, _, (dx, dy) = STOPS[i]; label(nm, b[0] + dx, b[1] + dy, 48, n, side='c', ar=ar)
 @pic(push=(1, 1.06, 540, 900))
 def _(e, u):
-    room(e, .30, 1040, lamp=(250, 820, 520, 1.1), t=f.t, seed=134, bricks=False, floor=.40); e.fill([(-9, 1040), (W + 9, 1040), (W + 9, 1310), (-9, 1310)], .46, lambda X, Y: Y + 4 * np.sin(X / 90) + 3 * np.sin(X / 23), edge=6); e.fill([(-9, 1310), (W + 9, 1310), (W + 9, 1352), (-9, 1352)], .22, edge=5); e.fill([(120, 1284), (214, 1122), (886, 1122), (980, 1284)], .84, lambda X, Y: Y + 3 * np.sin(X / 90), edge=5); e.fill([(120, 1284), (980, 1284), (980, 1306), (120, 1306)], .40, lambda X, Y: Y, edge=4); lampdish(e, 170, 1010 + 56, 66, 1., f.t)
+    room(e, .52, 1040, win=(790, 500, 140, 200), day=.85, t=f.t, seed=134, bricks=False, floor=.40, view=garden_); e.fill([(-9, 1040), (W + 9, 1040), (W + 9, 1310), (-9, 1310)], .46, lambda X, Y: Y + 4 * np.sin(X / 90) + 3 * np.sin(X / 23), edge=6); e.fill([(-9, 1310), (W + 9, 1310), (W + 9, 1352), (-9, 1352)], .22, edge=5); e.fill([(120, 1284), (214, 1122), (886, 1122), (980, 1284)], .84, lambda X, Y: Y + 3 * np.sin(X / 90), edge=5); e.fill([(120, 1284), (980, 1284), (980, 1306), (120, 1306)], .40, lambda X, Y: Y, edge=4)
     a, b, c = on('palm', .7, -.2), on('stone', .7, -.2), on('eat', .7, -.2); a > .01 and put(e, palmleaf(), 500, 1150 - 90 * (1 - a), h=170, rot=-5, mid=True, lit=1.05); b > .01 and put(e, blackstone(), 640, 1262 - 110 * (1 - b), h=128, lit=1.); c > .01 and put(e, dates_(), 860, 1262 - 110 * (1 - c), h=130, lit=1.05)
 KN = [(31.28, 38.97), (33.6, 38.3), (36.2, 37.0), (36.9, 34.6), (36.2, 32.2), (36.1, 30.0), (37.0, 28.2), (38.0, 26.65)]
 @pic(push=(1, 1.05, 540, 800))
@@ -78,23 +77,20 @@ def _(e, u):
     q = lambda X, Z: .5 * fbm(X, Z, 26) * step(8, 26, Z) + 40 * step(140, 340, Z) * ridges(X, Z, 170, 6, .5, 3); V = cam(q, up=1.8, hz=720, f=1250); heaven(e, V, .92, f.t, .4, seed=137); land(e, V, q, sun=(-.6, .45, -.2), far=3000, haze=2000, tone=(.14, 1.)); [palm(e, *V.xy(x, z, ground(q, x, z))[:2], 8 * V.xy(0, z)[2], f.t, .12, i) for i, (x, z) in enumerate(((-15, 44), (9.5, 38), (-8.6, 30), (13, 27), (-5.4, 21)))]
     trunk(e, 700, 86, 1240, 1.); s = 46 * math.sin(2.1 * u) * math.exp(-.16 * u); R_ = [(570 + s * max(0, y / 1100) ** 1.6, y) for y in range(-20, 1010, 30)]; cord(e, R_, 20); x, y = R_[-1]; [e.line([(x + 2 * o, y - 6), (x + 7 * o + s * .1, y + 42 + 5 * (o % 2))], 4) for o in (-2, -1, 0, 1, 2)]
     put(e, bigbasket(), 330, 1262, h=250, rot=-72, lit=1.); r = np.random.default_rng(5); [e.fill(arc(430 + 280 * r.uniform() ** .8 - 40, 1236 + 90 * r.uniform(), 19, 12, 0, 6.283, 16), (.3, .42, .24)[i % 3], lambda A, B: A + B, edge=3) for i in range(30)]; put(e, dagger(), 850, 1290, h=62, rot=-12, mid=True, lit=1.05)
-def garden_(g): V = View(0, 2.2, 0, 0, 560, 1250); heaven(g, V, .92, f.t, .4, seed=14); flat(g, V, tone=(.2, .95)); [palm(g, x, y, h, f.t, .08, i) for i, (x, y, h) in enumerate(((190, 640, 250), (330, 676, 320), (268, 610, 150)))]  # palm gardens behind the window
+def garden_(g): V = View(0, 2.2, 0, 0, 560, 1250); heaven(g, V, .92, f.t, .4, seed=14); flat(g, V, tone=(.2, .95)); [palm(g, x, y, h, f.t, .08, i) for i, (x, y, h) in enumerate(((190, 640, 250), (330, 676, 320), (268, 610, 150), (770, 700, 330), (884, 670, 260), (828, 640, 170)))]  # palm gardens behind the window
 def bowlof(e, x, y, n, h=190, lit=1.05):  # a bowl of dates, n of them left
     put(e, foodbowl(0), x, y, h=h, lit=lit)
     for i in range(int(round(n))): j, k = i % 6, i // 6; e.fill(arc(x + (j - 2.5) * h * .26 + (k % 2) * h * .12, y - h * .80 - k * h * .13 + abs(j - 2.5) * h * .015, h * .135, h * .085, 0, 6.283, 18), (.30, .42, .24)[i % 3], lambda A, B: A + B, edge=4)
 def matted(e, y=1080): e.fill([(110, y), (970, y), (1060, 1330), (20, 1330)], .74, lambda X, Y: (X - 540) * (1 - .25 * (1330 - Y) / 250) * 1. + 9 * np.sign(np.sin(Y / 9.)), edge=6); [e.fill([(110 - .36 * (a - y), a), (970 + .36 * (a - y), a), (970 + .36 * (b - y), b), (110 - .36 * (b - y), b)], .30, edge=0) for a, b in ((y + 24, y + 38), (1290, 1310))]
 @pic(push=(1, 1.05, 540, 880))
 def _(e, u):
-    def A(e): room(e, .40, 1040, lamp=(260, 780, 520, 1.1), t=f.t, seed=138, bricks=True, floor=.44); matted(e); k = on('gave', 2.2, -.2); lampdish(e, 210, 1160, 84, 1., f.t); bowlof(e, 620 + 760 * k * k, 1262, 15)
+    def A(e): room(e, .44, 1040, win=(250, 520, 130, 180), day=.55, t=f.t, seed=138, bricks=True, floor=.44, view=garden_); matted(e); k = on('gave', 2.2, -.2); bowlof(e, 620 + 760 * k * k, 1262, 15)
     def B2(e): room(e, .60, 1040, win=(250, 520, 130, 180), day=.98, t=f.t, seed=138, bricks=True, floor=.5, view=garden_); matted(e); bowlof(e, 620, 1262, 15 * (1 - .7 * on('ate', 2.0, -.6)))
     turn(e, 'Another', A, B2, 1.3, -.5)
 @pic(push=(1, 1.08, 540, 800))
 def _(e, u):
-    soil(e, .84, 0, 40, 22); d = np.exp(-(((xx - 420) + .5 * (yy - 700)) / 420) ** 2); e.t = (e.t * (1 - .38 * d * (.8 + .2 * np.sin(xx / 60 + yy / 90)))).astype(np.float32)
-    for x, y, t0, r in ((590, 760, .7, 74), (430, 960, 2.0, 60), (700, 1010, 2.9, 66)):
-        k = min(1., max(0., (u - t0) / .5)); q = (u - t0 + .35) / .35
-        if 0 < q < 1: yb = y - 900 * (1 - q); e.fill([(x, yb - 44)] + arc(x, yb, 19, 23, -.4, 3.54, 20), .95, lambda A, B: A, edge=5)
-        if k > 0: e.fill([(x + r * k * (1 + .10 * math.sin(7 * a + x)) * math.cos(a), y + r * k * .86 * (1 + .10 * math.sin(7 * a + x)) * math.sin(a)) for a in np.linspace(0, 6.283, 50)], .24, lambda A, B: np.hypot(A - x, B - y), edge=4); [e.fill(arc(x + r * 1.5 * k * math.cos(i * .9 + x), y + r * 1.3 * k * math.sin(i * .9 + x), 8, 7, 0, 6.283, 12), .26, edge=2) for i in range(7)]
+    q = lambda X, Z: .15 * fbm(X, Z, 20) + 34 * step(150, 360, Z) * ridges(X, Z, 170, 6, .5, 3); V = cam(q, up=6.5 + .25 * u, hz=640, f=1250); heaven(e, V, .92, f.t, .5, seed=141); land(e, V, q, sun=(-.6, .45, -.2), far=3000, haze=2000, tone=(.18, 1.)); town(e, V, 30, (-30, 30), (40, 100), lit=1., seed=23, hgt=q, open_=.4)  # Madinah among its palms, moving in the wind: nothing stands for the Prophet
+    [palm(e, X, Y, h * s, f.t, .16, i) for i, (z, x, h) in enumerate(((66, 13, 8), (60, -12, 8), (48, 7, 8), (43, -8, 7.6), (36, 11, 7.4), (32, -3.4, 7), (27, 6, 7), (24, -7.4, 6.8))) for X, Y, s in (V.xy(x, z, ground(q, x, z)),)]
 @pic(push=(1.05, 1, 540, 800))
 def _(e, u):
     q = lambda X, Z: X * 0 + 30 * step(170, 380, Z) * ridges(X, Z, 170, 6, .5, 8); V = View(0, 9.5, 0, 0, 430, 1250); heaven(e, V, .95, f.t, .4, seed=139); land(e, V, q, sun=(-.6, .5, -.2), far=3000, haze=1700, tone=(.1, 1.), look=lambda X, Z, l, d: (.40 + .10 * np.sin(Z * 2.1) * np.exp(-Z / 60)) * (1 - step(80, 100, Z)) + step(80, 100, Z) * (.3 + .7 * step(.1, .9, l))); w = since('planted', -.6) / 3.2; w = min(1.2, w)

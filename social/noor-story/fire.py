@@ -1,5 +1,5 @@
 from storyplaces import *
-begin('fire', ['The fire that was', 'told to be cool'], ("Read it in the Qur'an, 21:51 to 70", 'اقرأها في سورة الأنبياء'), verse={8: dict(part='021069', a=.2, b=11.1, ar='0-1 2-4 5-6', en=['Allah said, “O fire, be coolness', 'and safety upon Abraham.”'], ref="Qur'an 21:69")})
+begin('fire', ['The fire that was', 'told to be cool'], ("Read it in the Qur'an, 21:51 to 70", 'اقرأها في سورة الأنبياء'), verse={8: dict(part='aaqib-021069', a=0.00, b=12.24, t=[0.0, 2.28, 5.91], ar='0-1 2-4 5-6', en=['Allah said, “O fire, be coolness', 'and safety upon Abraham.”'], ref="Qur'an 21:69")})
 G = lambda X, Z: X * 0.
 def temple(e, broken=0, food=True, lit=.62, up=1.7, hz=760, z=0., big=1): 
     V = View(0, up, z, 0, hz, 1350); hall(e, V, 13, 26 - z, 7.5, 'stone', 4, lit, door=(0, 1.8, 4.2), t=f.t, floor=.7); r = np.random.default_rng(9)

@@ -2,7 +2,7 @@
 window.py <film.json> <out.mp4> [first frame] [last frame] | window.py <film.json> still <out.jpg> <sec>...
 The place is a photograph in full light range (Poly Haven, CC0), so its lamps blur into real discs of light. The glass has fog, the finger's strokes, beads along their edges,
 drops that run down and clear a trail, and rain on the outside. Everything on the glass lives in glass coordinates; the camera only looks at it."""
-import os, sys, json, subprocess, pathlib, numpy as np, cv2
+import os, sys, json, subprocess, pathlib, numpy as np, cv2; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
 from PIL import Image, ImageDraw, ImageFont
 H = pathlib.Path(__file__).parent; sys.path.insert(0, str(H / '../noor-kalima')); from pen import order
 cv2.setNumThreads(2); F = json.loads(open(sys.argv[1]).read()); FPS = 30; W, Hh = 1080, 1920; TOTAL = F['total']; GW, GH = 1188, 2112; OX, OY = (GW - W) // 2, (GH - Hh) // 2
@@ -154,6 +154,6 @@ if __name__ == '__main__':
     if sys.argv[2] == 'still':
         fr = [cv2.resize(final(float(s)), None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA) for s in sys.argv[4:]]; n = 4; fr += [np.zeros_like(fr[0])] * (-len(fr) % min(n, len(fr))); n = min(n, len(fr)); Image.fromarray(np.vstack([np.hstack(fr[i:i + n]) for i in range(0, len(fr), n)])).save(sys.argv[3], quality=92)
     else:
-        N = round(TOTAL * FPS); a, b = int(sys.argv[3]) if len(sys.argv) > 3 else 0, int(sys.argv[4]) if len(sys.argv) > 4 else N; p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', sys.argv[2]], stdin=subprocess.PIPE)
-        for i in range(a, min(b, N)): p.stdin.write(final(i / FPS).tobytes())
+        N = round((TOTAL + LONGER) * FPS); a, b = int(sys.argv[3]) if len(sys.argv) > 3 else 0, int(sys.argv[4]) if len(sys.argv) > 4 else N; p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', sys.argv[2]], stdin=subprocess.PIPE)
+        for i in range(a, min(b, N)): p.stdin.write(final(clock(i / FPS)).tobytes())
         p.stdin.close(); assert p.wait() == 0; print(sys.argv[2], a, min(b, N))

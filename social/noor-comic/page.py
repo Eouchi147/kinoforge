@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """page.py: What Would You Do?, one page of an ink comic that the camera travels over. Every cell of the page is one phone screen; at the end the whole page is seen at once, and the only colour on it is the good deed.
   page.py films/<film>.py <folder of inked panels> <out.mp4> [first last]     page.py ... still <sheet.jpg> <second> ...     page.py ... one <out.jpg> <second>"""
-import functools, importlib.util, math, subprocess, sys
+import functools, importlib.util, math, pathlib, subprocess, sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
 from pathlib import Path
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
@@ -106,7 +106,7 @@ def shade(o, p):
     x, y, w, h = p; m = np.zeros((HT // 4, W // 4), f32); cv2.rectangle(m, ((x + 10) // 4, (y + 26) // 4), ((x + w + 14) // 4, (y + h + 30) // 4), 1, -1); m = cv2.resize(cv2.GaussianBlur(m, (0, 0), 7), (W, HT))[..., None]; return (o * (1 - .55 * m)).astype(np.uint8)
 def write(F, out, i0, i1):
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HT}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', out], stdin=subprocess.PIPE)
-    for i in range(i0, i1): p.stdin.write(F.frame(i / FPS).tobytes())
+    for i in range(i0, i1): p.stdin.write(F.frame(clock(i / FPS)).tobytes())
     p.stdin.close(); sys.exit(p.wait())
 if __name__ == '__main__':
     m = load(sys.argv[1]); F = Film(m, sys.argv[2]); a = sys.argv[3:]

@@ -1,27 +1,27 @@
 {
- "end": 107.95,
+ "end": 111.03,
  "cuts": [
   3.22,
   12.38,
   20.95,
   28.0,
   40.36,
-  56.48,
-  60.3,
-  71.95,
-  80.26,
-  91.87,
-  95.25
+  59.56,
+  63.38,
+  75.03,
+  83.34,
+  94.95,
+  98.33
  ],
  "on": {},
  "quiet": [
   [
    46.18,
-   55.68
+   58.76
   ]
  ],
- "black": 102.85,
- "title": 103.65,
+ "black": 105.93,
+ "title": 106.73,
  "say": [
   [
    0.09,
@@ -120,86 +120,86 @@
    "فقرأ عليه صدرًا من سورة مريم."
   ],
   [
-   56.67,
-   59.98,
+   59.75,
+   63.06,
    "The king wept until his beard was wet.",
    "فبكى الملك حتى ابتلّت لحيته."
   ],
   [
-   60.49,
-   62.99,
+   63.57,
+   66.07,
    "The next day, the two men tried again.",
    "وفي الغد، عاد الرجلان إليه:"
   ],
   [
-   63.05,
-   65.22,
+   66.13,
+   68.3,
    "Ask them what they say about Jesus.",
    "سلهم عمّا يقولون في عيسى ابن مريم."
   ],
   [
-   65.28,
-   67.53,
+   68.36,
+   70.61,
    "The Muslims had never faced anything like it.",
    "ولم ينزل بالمسلمين مثله."
   ],
   [
-   67.59,
-   71.63,
+   70.67,
+   74.71,
    "They agreed: we will say what God said, whatever happens.",
    "فاتّفقوا: نقول فيه ما قال الله، كائنًا في ذلك ما هو كائن."
   ],
   [
-   72.14,
    75.22,
+   78.3,
    "He is God's servant and messenger, they said,",
    "فقالوا: هو عبد الله ورسوله،"
   ],
   [
-   75.28,
-   79.94,
+   78.36,
+   83.02,
    "His word, and a spirit from Him, given to Mary, the pure.",
    "وروحه وكلمته، ألقاها إلى مريم العذراء البتول."
   ],
   [
-   80.45,
-   83.26,
+   83.53,
+   86.34,
    "The king picked up a small stick from the ground.",
    "فأخذ الملك من الأرض عودًا."
   ],
   [
-   83.32,
-   86.36,
+   86.4,
+   89.44,
    "Jesus is not one stick's length more than you said.",
    "قال: ما عدا عيسى ابن مريم ما قلت هذا العود."
   ],
   [
-   86.42,
-   88.55,
+   89.5,
+   91.63,
    "Go. You are safe in my land.",
    "اذهبوا، فأنتم آمنون بأرضي."
   ],
   [
-   88.61,
-   91.55,
+   91.69,
+   94.63,
    "I would not harm one of you for a mountain of gold.",
    "ما أحبّ أن لي جبلًا من ذهب وأني آذيت رجلًا منكم."
   ],
   [
-   92.06,
-   94.93,
+   95.14,
+   98.01,
    "Give back their presents, he said.",
    "ردّوا عليهما هداياهما."
   ],
   [
-   95.44,
-   97.97,
+   98.52,
+   101.05,
    "A woman who was there told this story:",
    "روت القصةَ امرأةٌ كانت هناك، قالت:"
   ],
   [
-   98.03,
-   101.98,
+   101.11,
+   105.06,
    "we lived in the best home, beside the best neighbour.",
    "أقمنا عنده بخير دار، مع خير جار."
   ]

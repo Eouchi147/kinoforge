@@ -1,7 +1,7 @@
 from storyplaces import *
-begin('queen', ['The palace with', 'a floor of glass'], ("Read it in the Qur'an, 27:22 to 44", 'اقرأها في سورة النمل'), verse={1: dict(part='027030x', a=.4, b=17.8, ar='0-2 3-7 8-10 11-12', en=['Indeed, it is from Solomon, and indeed, it reads:', '“In the name of Allah, the Entirely Merciful,', 'the Especially Merciful, Be not haughty with me', 'but come to me in submission [as Muslims].”'], ref="Qur'an 27:30-31")})
+begin('queen', ['The palace with', 'a floor of glass'], ("Read it in the Qur'an, 27:22 to 44", 'اقرأها في سورة النمل'), verse={1: dict(part='aaqib-027030x', a=0.00, b=21.18, t=[0.0, 4.12, 13.36, 15.54], ar='0-2 3-7 8-10 11-12', en=['Indeed, it is from Solomon, and indeed, it reads:', '“In the name of Allah, the Entirely Merciful,', 'the Especially Merciful, Be not haughty with me', 'but come to me in submission [as Muslims].”'], ref="Qur'an 27:30-31")})
 def court(e, u, k=0., day=.85, up=2.4, hz=600, w=2.55, z0=.2, z1=20.5, door=1., fish=True):  # a hall whose floor, from wall to wall between the pillars, is water; k: how clearly one sees that glass lies over it
-    view = lambda g: (heaven(g, None, .95, f.t, .4, seed=121), g.fill([(-9, 900), (W + 9, 880), (W + 9, Hh), (-9, Hh)], .95, edge=0)); V = greathall(e, day=day, door=door, t=f.t, up=up, hz=hz, view=view); Z = V.f * V.y / np.maximum(1., yy - V.hz); X = (xx - W / 2) * Z / V.f; m = (np.abs(X) < w) & (Z < z1) & (yy > V.hz + 5)
+    view = doorview(765, 121); V = greathall(e, day=day, door=door, t=f.t, up=up, hz=hz, view=view); Z = V.f * V.y / np.maximum(1., yy - V.hz); X = (xx - W / 2) * Z / V.f; m = (np.abs(X) < w) & (Z < z1) & (yy > V.hz + 5)
     a = np.sin(3.1 * Z + 1.6 * np.sin(1.7 * X + 1.1 * u) + 2.1 * u); b = np.sin(2.3 * X + 1.3 * np.sin(1.4 * Z - .9 * u) - 1.3 * u); c = np.abs(a + b) / 2; t = .44 + .10 * a + .10 * b + .55 * np.clip(1 - 5 * c, 0, 1) * np.exp(-Z / 9) + .34 * np.exp(-(X / (.9 + .1 * a)) ** 2) * np.exp(-((Z - z1) / 11) ** 2)
     e.t[m] = np.clip(t * day * 1.1, .05, 1.03)[m]; e.v[m] = (yy + 7 * np.sin(2.2 * X + 1.2 * u + a) * np.clip(6 / Z, .2, 2) + 3 * b)[m]; e.o[m] = 0; e.w[m] = 0
     for s in (-1, 1): quad(e, V, [(s * w, z0 + 1.6, .0), (s * (w + .26), z0 + 1.6, 0), (s * (w + .26), z1, 0), (s * w, z1, 0)], .95 * day, lambda X, Y: Y, 4)
@@ -61,7 +61,7 @@ def chair_(e, V, z, k, new, day=.95):  # the great seat, a cloth that slides off
         d = k * 1.02 * h; w = .40 * h + .22 * h * k; T = Y - 1.04 * h + d; n = np.linspace(-1, 1, 25); bot = [(X + q * w * (1.18 + .3 * k), Y + 12 + 10 * math.sin(q * 11)) for q in n[::-1]]; top = [(X + q * w * .72, T + (abs(q) ** 3) * .20 * h * (1 - k) + 9 * math.sin(q * 7 + 5 * k)) for q in n]; e.fill(top + bot, lambda A, B: .74 + .20 * np.sin((A - X) / (.045 * h) + 1.2 * np.sin((B - T) / (.3 * h))), lambda A, B: (A - X) * 1.1 + B * .3 + 10 * np.sin(B / 60), edge=6)
 @pic(push=(1, 1.10, 540, 800))
 def _(e, u):
-    V = greathall(e, day=.80, t=f.t, up=1.9, hz=700, door=0.); k = min(1., max(0., since('throne', -.5) / 1.5)); chair_(e, V, 8.2, k * k, on('changed', 1.2, -.4)); dust(e, 540, 1240, 900, 90, .4 * math.sin(math.pi * min(1., max(0., since('throne', .7) / 2.6))), 4)
+    V = greathall(e, day=.80, t=f.t, up=1.9, hz=700, door=0.); k = min(1., max(0., since('throne', -.5) / 1.5)); chair_(e, V, 8.2, 1., on('changed', 1.2, -.4)); dust(e, 540, 1240, 900, 90, .4 * math.sin(math.pi * min(1., max(0., since('throne', .7) / 2.6))), 4)
 @pic(push=(1, 1.09, 540, 900))
 def _(e, u): court(e, u, on('glass', 1.1, -.2))
 @pic(push=(1, 1.05, 540, 760))

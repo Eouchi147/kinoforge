@@ -1,6 +1,6 @@
 """The Story: a documentary made of an engraved map drawn from real height data, and of real 1887 photographs of a walking elephant and a flying pigeon.
 film.py out.mp4 [from] [to] | film.py still out.jpg sec..."""
-import sys, json, subprocess, pathlib, math, numpy as np, cv2
+import sys, json, subprocess, pathlib, math, numpy as np, cv2; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
 from PIL import Image, ImageDraw, ImageFont
 H = pathlib.Path(__file__).parent; FPS, W, Hh = 24, 1080, 1920; rng = np.random.default_rng(8); ease = lambda x: (lambda x: x * x * x * (x * (6 * x - 15) + 10))(np.clip(x, 0, 1)); T = json.load(open(H / 'time.json'))
 INK, PAP, CREAM, RED = [np.array(c, np.float32) / 255 for c in ((44, 32, 21), (236, 221, 188), (248, 242, 229), (150, 32, 22))]
@@ -122,7 +122,7 @@ def main():
     if sys.argv[1] == 'still':
         fr = [cv2.resize(frame(float(s)), None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA) for s in sys.argv[3:]]; n = 5; fr += [np.zeros_like(fr[0])] * (-len(fr) % n); Image.fromarray(np.vstack([np.hstack(fr[i:i + n]) for i in range(0, len(fr), n)])).save(sys.argv[2], quality=92)
     else:
-        N = round(T['end'] * FPS); a, b = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, N); p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', sys.argv[1]], stdin=subprocess.PIPE)
-        for i in range(a, min(b, N)): p.stdin.write(frame(i / FPS).tobytes())
+        N = round((T['end'] + LONGER) * FPS); a, b = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, N); p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', sys.argv[1]], stdin=subprocess.PIPE)
+        for i in range(a, min(b, N)): p.stdin.write(frame(clock(i / FPS)).tobytes())
         p.stdin.close(); assert p.wait() == 0; print(sys.argv[1], a, min(b, N))
 if __name__ == '__main__': main()

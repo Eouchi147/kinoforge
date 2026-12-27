@@ -137,7 +137,7 @@ def begin(name, title, read, join=None, hold=None, verse=None, voice=None):
     for v in f.verse.values():
         if isinstance(v['ar'], str):
             tok = []
-            for x in ' '.join(q['ar'] for q in J['verses']).split():
+            for x in ' '.join(q['ar'] for q in J['verses']).replace('\u06de', ' ').split():  # without the sign of a new part of the book, which is no word of the verse
                 if tok and (not re.search('[\u0621-\u064a\u0671]', x) or tok[-1] == '\u06de'): tok[-1] += ' ' + x  # a pause sign belongs to the word before it, the sign of a new part to the word after it
                 else: tok.append(x)
             v['ar'] = [' '.join(tok[int(a.split('-')[0]):int(a.split('-')[-1]) + 1]) for a in v['ar'].split()]

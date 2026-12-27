@@ -14,7 +14,7 @@ def before(e, u): V = View(0, 1.7, .22 * u, 0, 760, 1350); heaven(e, V, .95, f.t
 def madeof(e):
     k = on('dust', 3., -.5); soil(e, .86, .08, 30, 5)
     if k > .1: e.fill(curve([(410, 800), (500, 740 - 60 * k), (570, 720 - 80 * k), (670, 800), (610, 850), (500, 850)], 40), .56, lambda X, Y: Y + X * .3, edge=3)
-    put(e, richshoes(), 540, 980, h=640, rot=-5, mid=True, lit=1.); r = np.random.default_rng(2)
+    put(e, coffer(), 540, 1180, h=560, rot=-3, lit=1.); r = np.random.default_rng(2)  # what he was so proud of, in the dust he is made of (no shoe under words about God)
     for i in range(150):
         q = (f.t * 1.3 + r.uniform(0, 1)) % 1; x = 560 + r.uniform(-1, 1) * (16 + 60 * q); y = -40 + 700 * q ** 1.5
         if k > .05 and r.uniform(0, 1) < k: e.fill(arc(x, y, 4 + 3 * (i % 2), 5, 0, 6.283, 8), .25 if i % 3 else .7, edge=1)

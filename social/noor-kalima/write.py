@@ -1,7 +1,7 @@
 """Kalima: Arabic written in real ink as it is spoken. write.py <film.json> <out.mp4> [first frame] [last frame] | write.py <film.json> still <out.jpg> <sec>...
 The film's json (made by film.py) is a list of rows: words with their times, a small picture drawn by the same pen, or a Qur'an verse that a real reciter reads.
 Every letter is filled along its own stroke (distance through the ink from where the pen lands), dots and marks after it, at the time the voice says the word."""
-import sys, json, subprocess, pathlib, numpy as np, cv2
+import sys, json, subprocess, pathlib, numpy as np, cv2; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
 from PIL import Image, ImageDraw, ImageFont
 H = pathlib.Path(__file__).parent; F = json.loads(open(sys.argv[1]).read()); FPS = 30; W, Hh = 1080, 1920
 sys.path.insert(0, str(H)); import sketches; rng = np.random.default_rng(3)
@@ -140,6 +140,6 @@ if __name__ == '__main__':
     if sys.argv[2] == 'still':
         fr = [cv2.resize(final(float(s)), None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA) for s in sys.argv[4:]]; n = 5; fr += [np.zeros_like(fr[0])] * (-len(fr) % n); Image.fromarray(np.vstack([np.hstack(fr[i:i + n]) for i in range(0, len(fr), n)])).save(sys.argv[3], quality=92)
     else:
-        N = round(TOTAL * FPS); a, b = int(sys.argv[3]) if len(sys.argv) > 3 else 0, int(sys.argv[4]) if len(sys.argv) > 4 else N; p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', sys.argv[2]], stdin=subprocess.PIPE)
-        for i in range(a, min(b, N)): p.stdin.write(final(i / FPS).tobytes())
+        N = round((TOTAL + LONGER) * FPS); a, b = int(sys.argv[3]) if len(sys.argv) > 3 else 0, int(sys.argv[4]) if len(sys.argv) > 4 else N; p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', sys.argv[2]], stdin=subprocess.PIPE)
+        for i in range(a, min(b, N)): p.stdin.write(final(clock(i / FPS)).tobytes())
         p.stdin.close(); assert p.wait() == 0; print(sys.argv[2], a, min(b, N))

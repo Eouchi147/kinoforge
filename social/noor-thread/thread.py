@@ -2,7 +2,7 @@
 The film file (films/<name>.py) lays the work on one big cloth: things (shapes filled with thread, roads, letters) with the time they are sewn, and the camera's way over them.
 Every stitch is a real little thread: round, twisted, with silk's shine along it, a shadow on the cloth and on its neighbours. A stitch once sewn stays; the light belongs to the room.
 Films with a narrator take their times from Talk (script file and takes). Stitches can be pulled out again (unpick), pieces of cloth can move before they lie still (piece, move), and a needle can lead the thread (lead)."""
-import sys, subprocess, pathlib, importlib.util, numpy as np, cv2
+import sys, subprocess, pathlib, importlib.util, numpy as np, cv2; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
 from PIL import Image, ImageDraw, ImageFont
 H = pathlib.Path(__file__).parent; FPS = 30; W, Hh = 1080, 1920; f32 = np.float32; rng = np.random.default_rng(4); cv2.setNumThreads(2)
 ease = lambda x: (lambda x: x * x * x * (x * (6 * x - 15) + 10))(np.clip(x, 0, 1)); hexa = lambda s: np.array([int(s[i:i + 2], 16) for i in (1, 3, 5)], f32)
@@ -359,7 +359,7 @@ LOGO = np.array(Image.open(H / 'logo.png').convert('RGBA').resize((430, 202), Im
 if __name__ == '__main__':
     # thread.py films/<film>.py cover out.jpg [second] [size, 1.75] [which line it stands in for, 0]: the first picture with the words of the cover sewn into it
     if sys.argv[2] == 'cover': import json; COVER = json.load(open(H.parent / f'noor-films/scripts/thread-{pathlib.Path(sys.argv[1]).stem}.json'))['cover']
-    sp = importlib.util.spec_from_file_location('film', sys.argv[1]); sys.modules['thread'] = sys.modules['__main__']; F = importlib.util.module_from_spec(sp); sp.loader.exec_module(F); N = round(F.TOTAL * FPS); (print('frames', N), sys.exit()) if sys.argv[2] == 'frames' else None; wk = F.work.begin(); cam = camera(F.CAM)
+    sp = importlib.util.spec_from_file_location('film', sys.argv[1]); sys.modules['thread'] = sys.modules['__main__']; F = importlib.util.module_from_spec(sp); sp.loader.exec_module(F); N = round((F.TOTAL + LONGER) * FPS); (print('frames', N), sys.exit()) if sys.argv[2] == 'frames' else None; wk = F.work.begin(); cam = camera(F.CAM)
     def final(t): wk.upto(t); wk.alive(t); img = look(wk, cam, t); wk.rest(); img = F.over(img, t) if hasattr(F, 'over') else img; return (img + rng.normal(0, 1.3, (Hh, W, 1))).clip(0, 255).astype(np.uint8)
     if sys.argv[2] == 'sheet':  # twelve small frames over the whole film, 270 wide, and the second of each
         import os; T_ = [float(x) for x in sys.argv[4:]] or [.6 + i * (F.TOTAL - .7) / 11 for i in range(12)]; fr = []
@@ -370,5 +370,5 @@ if __name__ == '__main__':
     elif sys.argv[2] == 'still': fr = [cv2.resize(final(float(s)), None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA) for s in sorted(sys.argv[4:], key=float)]; n = min(4, len(fr)); fr += [np.zeros_like(fr[0])] * (-len(fr) % n); Image.fromarray(np.vstack([np.hstack(fr[i:i + n]) for i in range(0, len(fr), n)])).save(sys.argv[3], quality=92)
     else:
         a, b = int(sys.argv[3]) if len(sys.argv) > 3 else 0, int(sys.argv[4]) if len(sys.argv) > 4 else N; p = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{Hh}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', sys.argv[2]], stdin=subprocess.PIPE)
-        for i in range(a, min(b, N)): p.stdin.write(final(i / FPS).tobytes())
+        for i in range(a, min(b, N)): p.stdin.write(final(clock(i / FPS)).tobytes())
         p.stdin.close(); assert p.wait() == 0; print(sys.argv[2], a, min(b, N))

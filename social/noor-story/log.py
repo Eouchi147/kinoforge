@@ -54,7 +54,7 @@ def _(e, u):
         else:
             z = 1 / (1 + .14 * s); sunk(e, 818 - 24 * s, lambda: put(e, timber(1, 1), 630 + 14 * s, 812 - 24 * s + 7 * math.sin(f.t * 1.8), h=128 * z, rot=5 * math.sin(f.t * 1.3), mid=True, lit=.8, sh=0)); [e.line(arc(630, 818, 60 + 230 * max(0, s - .2 * i), 10 + 34 * max(0, s - .2 * i), 0, 6.283, 50), 5, int(190 * max(0, 1 - max(0, s - .2 * i) / 2))) for i in range(3) if s > .2 * i]
 @pic(push=(1.06, 1, 540, 780))
-def _(e, u): a, b = seachart(e); e.t = np.clip(e.t * .46, 0, 1).astype(np.float32); q = .30 + .07 * u; x, y = a[0] + (b[0] - a[0]) * q, 690 + 70 * math.sin(6 * q) + 5 * math.sin(f.t * 1.5); g = np.exp(-((xx - x) ** 2 + (yy - y) ** 2) / (2 * 150 ** 2)); e.t = np.clip(e.t + .5 * g, 0, 1.03).astype(np.float32); put(e, timber(0, 0), x, y, h=34, rot=8 * math.sin(f.t), mid=True, lit=1., sh=.2, edge=2); spot(e, *a); spot(e, *b)
+def _(e, u): a, b = seachart(e); e.t = np.clip(e.t * .80, 0, 1).astype(np.float32); q = .30 + .07 * u; x, y = a[0] + (b[0] - a[0]) * q, 690 + 70 * math.sin(6 * q) + 5 * math.sin(f.t * 1.5); put(e, timber(0, 0), x, y, h=46, rot=8 * math.sin(f.t), mid=True, lit=1., sh=.2, edge=2); spot(e, *a); spot(e, *b)
 @pic(push=(1, 1.06, 540, 900))
 def _(e, u):
     k = e_((f.t - at('piece', -2.4)) / 3.2) if f.t > at('piece', -2.4) else 0; Y = shore(e, .95, 87); x = 1150 - 590 * k
@@ -83,5 +83,5 @@ def _(e, u):
     put(e, bag(), 300 - 120 * q, 1158, h=250, lit=1.05, rot=-3 * math.sin(math.pi * q))
 def shift_over(m, dy): P = curve([(560, 1168), (600, 1040), (690, 985), (800, 990), (900, 970), (985, 1030), (1010, 1170), (930, 1210), (840, 1176), (760, 1214), (660, 1180)], 90); w = -dy / 900; m.fill([(x + 260 * w + 40 * w * math.sin(y / 60 + 6 * w), y + dy) for x, y in P], lambda X, Y: .46 - .16 * np.sin(X / 34 + Y / 60), lambda X, Y: Y + 26 * np.sin(X / 70), edge=5)
 @pic(push=(1.06, 1, 540, 780))
-def _(e, u): a, b = seachart(e); C = curve([a, (a[0] + 130, a[1] + 60), (540, 740), (b[0] - 120, b[1] - 50), b], 60, False); route(e, C, 1, 12, 1); spot(e, *a); spot(e, *b); k = on('sea', 2., -1.); [coins_(e, x, y, 24 * k, 60, .62) for x, y in ((a[0] - 110, a[1] + 90), (b[0] + 104, b[1] + 96))]
+def _(e, u): a, b = seachart(e); C = curve([a, (a[0] + 130, a[1] + 60), (540, 740), (b[0] - 120, b[1] - 50), b], 60, False); route(e, [(x, y - 110) for x, y in C], 1, 12, 1); spot(e, *a); spot(e, *b); k = on('sea', 2., -1.); [coins_(e, x, y, 24 * k, 60, .62) for x, y in ((a[0] - 110, a[1] + 90), (b[0] + 104, b[1] + 96))]; lift(e, 110)
 finish()
