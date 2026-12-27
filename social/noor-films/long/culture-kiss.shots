@@ -3,13 +3,13 @@ He paid for | chair | 240 | a father's armchair in the lamp light
 School. Shoes | bills | 1240 | the bills on the small table, every one paid
 But he never | card | 1240 | a birthday card, open; nobody has written in it
 In some families | coat | 240 | a man's armchair in front of a dark screen
-A leader of | room | 240 | a cushion on a mat; beside it the cloak and the sword of a guest
-And the Prophet | small | 240 | next to the cushion, a very small pair of sandals
-I have ten | ten | 240 | ten small pairs of sandals along the wall of a tent, from big to tiny
-The Prophet looked | sword | 240 | the fine cloak and the sword
-Then he said | last | 200 | the light reaches the last, the smallest pair
-"But not in | saddle | 240 | at the door two pairs of sandals and the bags of a journey
-His daughter lay | bed | 240 | a small house: a low bed with a rumpled blanket, the door open
+A leader of | omens:1 | 240 | the first mosque: columns of palm trunks, light through the roof
+And the Prophet | custom:64 | 240 | the rooms along the yard of the mosque
+I have ten | r_land:19 | 240 | a camp in the desert by night
+The Prophet looked | omens:2 | 240 | the roof of palm leaves, the sun comes through it
+Then he said | omens2:42 | 200 | drops fall from the end of a leaf into still water
+"But not in | r_palms:8 | 240 | the street between the houses of clay
+His daughter lay | custom:63 | 240 | the rooms along the yard of the mosque, evening
 And he said | bowl | 1240 | a bowl of water and a wet cloth beside the bed
 Your son is | marks | 240 | up the pencil marks on a door frame, year after year, past the light switch
 You think it | door | 240 | the front door beside it opens, daylight comes in

@@ -5,12 +5,12 @@ Somebody shouted | street | 230 | an empty stone street at noon, one dropped san
 He hit the | sandal | 230 | the sandal, near
 He said: my Lord, | night | 230 | the land by night
 But the next | gate | 230 | a city gate
-He ran from | prints | 230 | tracks that lead away
-For years he | staff | 230 | a shepherd's staff leans on a rock
+He ran from | r_land:7 | 230 | the way through the mountains
+For years he | desert:12 | 230 | a green valley after rain
 Then God sent | back | 230 | the road
 And Pharaoh had | hall | 230 | a huge hall, all columns and shadow
-Moses said: yes. | stick | 230 | an old stick
-Then my Lord | light | 230 | light comes into the valley
+Moses said: yes. | above:4 | 230 | stars
+Then my Lord | r_land:1 | 230 | a quiet sky over the land
 There is no "if | iffy | 1330 | a draught lifts the papers, IF ONLY on the top one; the window falls shut
 Go after what | line | 230 | the first line of light
 So go and | tea | 230 | two cups

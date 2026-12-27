@@ -5,14 +5,14 @@ He sleeps in | bed | 240 | a table laid for the family, one chair far away
 His father is | camera | 240 | the camera, its red light blinking
 Once, on the | gate | 330 | the road out of Makkah in the first light
 The Prophet, peace | tracks | 330 | the tracks of a caravan
-Her father had | shield | 240 | a shield on its peg in an empty room
-Then three men | doors | 240 | three clay houses side by side, all three doors open, a lamp in each
+Her father had | b_plain:17 | 240 | the plain in the first light
+Then three men | r_palms:10 | 240 | mud houses, evening
 Every one of | made | 240 | behind the door a small bed, made ready
-The Prophet gave | one | 240 | one door stays bright
-He had been | slept | 240 | the small bed is slept in now, the blanket warm and rumpled
-And God told | small | 240 | a tiny pair of sandals beside a big pair
+The Prophet gave | b_city:1 | 240 | the rooms of clay under the palms of Madinah
+He had been | makkah:21 | 240 | first light on the hills over Makkah
+And God told | above:4 | 240 | stars
 @verse | sky | 230 | the first light, slowly
-Whoever cares for | garden | 240 | a door opens on a garden
+Whoever cares for | omens2:43 | 240 | on the leaf they stand round, and shine
 Let the child | label | 240 | a school notebook, the label for the name still blank
 You can love | blink | 240 | the camera again
 Now take the | middle | 1240 | the small shoes in the middle
