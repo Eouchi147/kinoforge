@@ -26,7 +26,7 @@ def build(bpy, ctx):
     for i in range(16): x, y = w(GROVE) + (-1) ** i * g.uniform(12, 60), GROVE + g.uniform(16, 62); P += T.moved([p for p in T.house(-3.6, -3.1, 3.6, 3.1, g.choice([3.3, 3.8, 5.9]), 70 + i, 's', None, False)], (x, y, G(x, y) - .1), g.uniform(-14, 14))
     T.put(P, 'homes'); x, y = w(GROVE - 15) + .6, GROVE - 15.; T.put(I.satchel((x - 1.0, y - 1.1, G(x - 1, y - 1.1) + .01), 20, 1., .9) + I.waterskin((x - .2, y - 1.4, G(x, y - 1.4) + .01), 40, 1.) + I.folded((x + .7, y - 1.0, G(x + .7, y - 1.) + .01), .6, .46, 3, 'dye-madder', 10, 4, .034), 'ready')
     # the resting place: camels round a fire, their loads, two water skins on sticks
-    x0, y0 = w(REST[1]) + REST[0], REST[1]; st['rest'] = (x0, y0, G(x0, y0)); st['fire'] = ns.Fire(bpy, T, st['rest'], 95, .27, 3); st['fires'] = [ns.Fire(bpy, T, (x0 + a, y0 + b, G(x0 + a, y0 + b)), 70, .24, i) for i, (a, b) in enumerate(((-13, 15), (11, 19), (-3, 32), (21, 33)))]; st['smoke'] = [T.smoke(None, (x0, y0, st['rest'][2] + .3), 6., .5, .22, (.55, .34, .20), 1)]
+    x0, y0 = w(REST[1]) + REST[0], REST[1]; st['rest'] = (x0, y0, G(x0, y0)); st['fire'] = ns.Fire(bpy, T, st['rest'], 95, .27, 3); st['fires'] = [ns.Fire(bpy, T, (x0 + a, y0 + b, G(x0 + a, y0 + b)), 70, .24, i) for i, (a, b) in enumerate(((-13, 15), (11, 19), (-3, 32), (21, 33), (-3.4, 9.5), (4.6, 13.)))]; st['smoke'] = [T.smoke(None, (x0, y0, st['rest'][2] + .3), 6., .5, .22, (.55, .34, .20), 1)]
     for i in range(26):
         a = 1.0 + i * 2.4; r = 4.4 + i * 1.05; x, y = x0 + r * math.cos(a), y0 + 3 + abs(r * math.sin(a)) if i > 3 else y0 + r * math.sin(a); f = g.uniform(0, 360)
         if i < 4: x, y, f = [(x0 - 3.3, y0 + 2.2, 300), (x0 + 3.1, y0 + 3.0, 40), (x0 + .4, y0 + 5.6, 95), (x0 - 6.8, y0 + 5.8, 260)][i]

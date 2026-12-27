@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Written cards of The Road, Badr and the Night of Decree: no flame beside words about God or the Prophet. Badr, the night of the prayer: several palms and the whole camp instead of one tree. Tall trailer cut and mixed (43 s)
 - Women in the old towns: a black patch on the front of their dress is gone (a corner of the cloth had kept its old colour). The Road, market: nobody near us while the line speaks of one man; porters walk away from us
 - The 15 ink comics are sent again: the free machines lacked scikit-image
 - The Cave and The Road looked at once more before they are drawn: 23 pictures of The Cave and 9 of The Road made better. Two lamps where one burned alone under the words of the Prophet, wool instead of a cradle, a flock instead of one lamb, a caravan without a man who could be taken for him, cameras that stand instead of running, no bed, no rug and no stick that stand for anybody
