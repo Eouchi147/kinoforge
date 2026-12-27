@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- The Wells of Badr: dates and water, the child's writing board, the silver, the necklace and its box, shared bread
 - The Wells of Badr: the close things (the well with the date stones, the dates that fall, loose ropes, bread by the fire) and the written cards
 - The Wells of Badr: the valley (dust, riders, hawks, what is left behind, the mound), 17 pictures
 - Noor long films: the road of The Wells of Badr (seventy camels, two horses, tracks of three who take turns, the resting place, the way back), twelve pictures, built and sent. Cost 0.

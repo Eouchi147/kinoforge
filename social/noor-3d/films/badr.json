@@ -433,7 +433,7 @@
 "frames": 221
 },
 {
-"shot": "now:letters",
+"shot": "things:letters",
 "first": 11418,
 "frames": 128
 },
@@ -519,14 +519,19 @@
 "frames": 53
 },
 {
-"shot": "now:phone",
+"shot": "now:shards",
 "first": 13542,
-"frames": 70
+"frames": 69
+},
+{
+"shot": "now:phone",
+"first": 13611,
+"frames": 36
 },
 {
 "shot": "now:bed",
-"first": 13612,
-"frames": 75
+"first": 13647,
+"frames": 40
 },
 {
 "shot": "now:table",

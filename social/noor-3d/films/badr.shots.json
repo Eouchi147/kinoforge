@@ -2,10 +2,10 @@
  "now": {
   "clock": 4.1667,
   "glass": 3.4167,
-  "letters": 5.5833,
   "door": 2.4583,
-  "phone": 3.1667,
-  "bed": 3.375,
+  "shards": 3.125,
+  "phone": 1.75,
+  "bed": 1.9167,
   "table": 5.2917,
   "sun": 3.6667,
   "glass2": 11.6667
@@ -24,6 +24,7 @@
  },
  "things": {
   "dates": 6.6667,
+  "letters": 5.5833,
   "money": 4.1667,
   "necklace": 6.25,
   "necklace2": 5.6667,

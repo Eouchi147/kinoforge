@@ -75,7 +75,7 @@ chapter: After | بعد المعركة
 167 168 : near:bread
 169 170 : near:bread2
 171 172 173 174 : card:letters
-176 177 : now:letters
+176 177 : things:letters
 178 : card:read
 179 180 : things:money
 181 182 : things:necklace
@@ -91,7 +91,8 @@ verse 194 : wells:verse
 201 202 : valley:sky2
 203 204 : things:bread3
 205 : now:door
-206 207 : now:phone | now:bed
+206 : now:shards
+207 : now:phone | now:bed
 208 209 210 : now:table
 211 : rain:wind2
 212 213 : now:sun
