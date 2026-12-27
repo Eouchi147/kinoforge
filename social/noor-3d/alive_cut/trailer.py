@@ -1,12 +1,14 @@
 """The Ramadan trailer in the living look, cut to the narrator's words. python3 trailer.py plan|words|pic|sound|finish|all [from second] [to second]
+TALL=1: the same cut for phones, 1080x1920, from the scenes tall_* (noor-3d/tall_*).
 W = work folder, C = folder with the drawn scenes (<scene>.mp4), R = the two maps (frames/, anchors/) of alive_roads."""
 import glob, json, math, os, subprocess, sys
 import numpy as np, cv2
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import cut; from cut import FPS, S, TK
-W = os.environ.get('W', '/home/user/build/trailer/work/'); C = os.environ.get('C', '/home/user/build/trailer/'); R = os.environ.get('R', '/home/user/build/trailer/roads/'); REC = '/mnt/project-files/video-series/recitation/husary-096001.mp3'
+TALL = bool(os.environ.get('TALL')); B_ = '/home/user/build/trailer/'; W = os.environ.get('W', B_ + ('tall/work/' if TALL else 'work/')); C = os.environ.get('C', B_ + ('tall/' if TALL else '')); R = os.environ.get('R', B_ + ('tall/roads/' if TALL else 'roads/')); PW, PH = (1080, 1920) if TALL else (1920, 1080); REC = '/mnt/project-files/video-series/recitation/husary-096001.mp3'
 # first frame on the timeline, scene, first frame of the scene, how many frames it melts in from the picture before
 EDL = [(0, 'alive_night', 0, 0), (33, 'alive_lane', 0, 0), (76, 'alive_read', 0, 7), (110, 'roads', 0, 8), (152, 'alive_hunt', 0, 0), (184, 'alive_hunt', 42, 0), (216, 'alive_mouth', 0, 0), (314, 'alive_wells', 0, 0), (362, 'roads', 48, 0), (404, 'alive_army', 0, 0), (452, 'alive_wells', 90, 8), (541, 'alive_street', 0, 6), (623, 'alive_court', 0, 0),
        (687, 'alive_lane', 45, 0), (698, 'alive_hunt', 30, 0), (710, 'alive_wells', 49, 0), (721, 'alive_street', 84, 0), (733, 'alive_page', 0, 0), (784, 'alive_page', 51, 0)]
+EDL = [(a, n.replace('alive_', 'tall_') if TALL else n, i, m) for a, n, i, m in EDL]
 END = 1040; f2 = lambda f: f / FPS
 VOICE = [('film-trailer-000__fd', 0.), ('film-trailer-001__fd', 4.451), ('film-trailer-002__fd', 13.089), ('film-trailer-003__fd', 22.48), ('film-trailer-004__fd', 28.574), ('film-trailer-005__fd', 34.009)]
 READ = (.24, 1.40, 3.34)  # the reciter (al-Husary, 96:1), the first word alone: from, to, where it stands
@@ -18,7 +20,7 @@ def plan():
         for i in range(n):
             f = f'{R}anchors/{first + i:05d}.json'
             if os.path.exists(f): M[a + i] = json.load(open(f))
-    D = dict(read=(f2(76), f2(112)), north=(f2(112), f2(152)), badr=(f2(362), f2(404)), price=(5.25, 7.62), people=(13.2, f2(362)), army=(f2(404) + .1, f2(452)), night=(23.6, 25.9), names=[f2(x) for x in (687, 698, 710, 721, 733)], title=(37.75, 44)); json.dump(dict(L=LINES, M=M, D=D, secs=f2(END)), open(W + 'plan.json', 'w'), ensure_ascii=False); print('secs', f2(END), 'anchors', len(M))
+    D = dict(read=(f2(76), f2(112)), north=(f2(112), f2(152)), badr=(f2(362), f2(404)), price=(5.25, 7.62), people=(13.2, f2(362)), army=(f2(404) + .1, f2(452)), night=(23.6, 25.9), names=[f2(x) for x in (687, 698, 710, 721, 733)], title=(37.75, 44), tall=TALL); json.dump(dict(L=LINES, M=M, D=D, secs=f2(END)), open(W + 'plan.json', 'w'), ensure_ascii=False); print('secs', f2(END), 'anchors', len(M))
 def words(*t): subprocess.run(['node', H + '/words.mjs', W + 'plan.json', W + 'words', *t], check=True, env={**os.environ, 'PAGE': 'trailer.html'})
 _r = None
 def card(i):
@@ -43,11 +45,11 @@ class Clip:
         if s.name == 'roads': x = cv2.imread(f'{R}frames/{s.i:05d}.png'); s.i += 1; s.last = s.last if x is None else cut.grade(x[..., ::-1]); return s.last
         x = next(s.p, None); s.last = s.last if x is None else cut.grade(x); s.n += x is None; return s.last
 def pic(a=0, b=None):
-    b = END if b is None else b; O = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080', '-r', '24', '-i', '-', '-vf', 'noise=alls=5:allf=t,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', W + 'pic.mp4'], stdin=subprocess.PIPE); now = old = None; k = -1; miss = []
+    b = END if b is None else b; O = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{PW}x{PH}', '-r', '24', '-i', '-', '-vf', 'noise=alls=5:allf=t,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', W + 'pic.mp4'], stdin=subprocess.PIPE); now = old = None; k = -1; miss = []
     for i in range(END):
         if k + 1 < len(EDL) and i == EDL[k + 1][0]: k += 1; old, now = now, Clip(EDL[k][1], EDL[k][2]) if os.path.exists(C + EDL[k][1] + '.mp4') or EDL[k][1] in ('read', 'roads') else None; miss += [] if now else [EDL[k][1]]
         if i >= b: break
-        x = now() if now else np.full((1080, 1920, 3), 40, np.uint8); q = i - EDL[k][0]; m = EDL[k][3]
+        x = now() if now else np.full((PH, PW, 3), 40, np.uint8); q = i - EDL[k][0]; m = EDL[k][3]
         if m and q < m and old: u = (q + 1) / (m + 1); u = u * u * (3 - 2 * u); x = cv2.addWeighted(x, u, old(), 1 - u, 0)
         if i < a: continue
         f = 1.

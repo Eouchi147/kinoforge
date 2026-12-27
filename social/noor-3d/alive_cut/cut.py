@@ -17,10 +17,11 @@ _v = None
 def grade(x, warm=0.):
     """x: uint8 rgb of the scene; a little more depth, colour and falloff to the corners"""
     global _v
-    x = cv2.resize(x, (1920, 1080), interpolation=cv2.INTER_LANCZOS4) if x.shape[1] != 1920 else x; b = cv2.GaussianBlur(x, (0, 0), 1.3); x = cv2.addWeighted(x, 1.35, b, -.35, 0)
+    w, h = (1920, 1080) if x.shape[1] > x.shape[0] else (1080, 1920)  # a phone's upright picture stays upright
+    x = cv2.resize(x, (w, h), interpolation=cv2.INTER_LANCZOS4) if x.shape[1] != w else x; b = cv2.GaussianBlur(x, (0, 0), 1.3); x = cv2.addWeighted(x, 1.35, b, -.35, 0)
     if _v is None:
         c = np.arange(256) / 255.; s = c + .16 * np.sin(2 * np.pi * (c - .5)) / (2 * np.pi) * 2.2 * -1 * -1 * (c * (1 - c) * 4) ** .5; k = 1 / (1 + np.exp(-(c - .46) * 5.2)); k = (k - k[0]) / (k[-1] - k[0]); s = .45 * c + .55 * k; lut = [np.clip(255 * (s + d * (1 - s) ** 2 * s ** .5 * 2), 0, 255).astype(np.uint8) for d in (-.004, .002, .016)]
-        yy, xx = np.mgrid[0:1080, 0:1920]; r = np.hypot((xx - 960) / 960, (yy - 540) / 540) / 1.414; _v = (np.dstack([l.reshape(1, 256) for l in lut]), np.repeat((1 - .24 * np.clip(r - .35, 0, 1) ** 1.6 / .65 ** 1.6)[..., None], 3, 2).astype(np.float32))
+        yy, xx = np.mgrid[0:h, 0:w]; r = np.hypot((xx - w / 2) / (w / 2), (yy - h / 2) / (h / 2)) / 1.414; _v = (np.dstack([l.reshape(1, 256) for l in lut]), np.repeat((1 - .24 * np.clip(r - .35, 0, 1) ** 1.6 / .65 ** 1.6)[..., None], 3, 2).astype(np.float32))
     x = cv2.LUT(x, _v[0]); g = cv2.cvtColor(x, cv2.COLOR_RGB2GRAY); x = cv2.addWeighted(x, 1.20, cv2.merge([g, g, g]), -.20, 0); return cv2.multiply(x, _v[1], dtype=cv2.CV_8U)
 def reader(f):
     p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', '-i', f, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE); w, h = map(int, subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip().strip(',').split(','))
