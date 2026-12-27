@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor long films and trailer: the sign after the Prophet's name in English lines now comes from the Arabic font (it fell back to a pixel font); Eid film says who 'he' is.
 - Noor: the Eid film is ready to be filmed in the living look: 12 places of its own (home, street, prayer on the grass, night workers, gift bags, the feast table, the clay town, one hand drum, things to keep), 44 pictures, places and end card written (social/noor-3d/eid_*, films/eid.*). New in the kit: light painted walls, thin white curtains, sunny streets behind windows, shoes, balloons.
 - Noor shorts: five One Line films and one Faith or Culture film finished with sound, covers and post texts (line-beauty, line-orphan, line-strong, line-best, line-believer, culture-eye); the Eid film's picture plan (films/eid.txt), cost 0
 - Noor shorts: five pictures again in three films (housework: the first mosque, the needle, the clean plates instead of a mat, sandals and a light; The last tree: an empty road instead of footprints; days that run: moonlit nights instead of black ones); the voice takes of the night have their deeper copies; cost 0
