@@ -1,0 +1,238 @@
+{
+ "chapters": [
+  [
+   "Madinah, March of the year 624",
+   "المدينة، رمضان من السنة الثانية للهجرة"
+  ],
+  [
+   "On the road to the coast",
+   "على طريق الساحل"
+  ],
+  [
+   "The wells of Badr, the evening before",
+   "آبار بدر، مساء اليوم السابق"
+  ],
+  [
+   "Badr, 17 Ramadan",
+   "بدر، ١٧ رمضان"
+  ],
+  [
+   "Badr, the same afternoon",
+   "بدر، بعد ظهر اليوم نفسه"
+  ],
+  [
+   "The wells of Badr, after everyone has left",
+   "آبار بدر، بعد رحيل الجميع"
+  ]
+ ],
+ "places": {
+  "now:clock": [
+   "Today",
+   "اليوم"
+  ],
+  "palms:noon": [
+   "Madinah, the year 624",
+   "المدينة، سنة ٦٢٤ للميلاد"
+  ],
+  "lane:sold": [
+   "Makkah, the houses they left",
+   "مكة، البيوت التي تركوها"
+  ],
+  "army:dune": [
+   "The army of Makkah",
+   "جيش مكة"
+  ],
+  "army:music": [
+   "The camp of Makkah",
+   "معسكر مكة"
+  ],
+  "wells:dark": [
+   "The camp of the Muslims",
+   "معسكر المسلمين"
+  ],
+  "palms:rider": [
+   "Madinah, soon after",
+   "المدينة، بعد ذلك بقليل"
+  ],
+  "now:door": [
+   "Today",
+   "اليوم"
+  ]
+ },
+ "names": {
+  "map:caravan": [
+   [
+    "Syria",
+    "الشام",
+    "syria",
+    150,
+    -20,
+    0,
+    0.5
+   ],
+   [
+    "Madinah",
+    "المدينة",
+    "madinah",
+    180,
+    -150,
+    0,
+    3.4
+   ]
+  ],
+  "map:coast": [
+   [
+    "Madinah",
+    "المدينة",
+    "madinah",
+    230,
+    -20,
+    0,
+    0.1
+   ],
+   [
+    "Badr",
+    "بدر",
+    "badr",
+    -45,
+    -60,
+    1,
+    1.2
+   ]
+  ],
+  "map:rider": [
+   [
+    "Makkah",
+    "مكة",
+    "makkah",
+    170,
+    -250,
+    0,
+    0.4
+   ]
+  ]
+ },
+ "numbers": {
+  "caravan:many": {
+   "side": "r",
+   "n": 1000,
+   "w": "camels",
+   "ar": "ألف بعير",
+   "about": 1,
+   "more": 1.8
+  },
+  "caravan:guards": {
+   "side": "r",
+   "n": 40,
+   "w": "guards",
+   "ar": "أربعون حارسًا",
+   "about": 1
+  },
+  "trail:start": {
+   "side": "r",
+   "n": 315,
+   "w": "men",
+   "ar": "٣١٥ رجلًا",
+   "about": 1
+  },
+  "army:dune": {
+   "side": "r",
+   "n": 1000,
+   "w": "men",
+   "ar": "ألف رجل",
+   "about": 1,
+   "late": 1.6
+  }
+ },
+ "lines": {
+  "71": [
+   "The Prophet ﷺ does not give an order.",
+   null
+  ],
+  "94": [
+   "Under a tree, the Prophet ﷺ is praying, and crying, until the morning.",
+   null
+  ],
+  "111": [
+   "The Prophet ﷺ walks along the lines.",
+   null
+  ],
+  "131": [
+   "I heard that he curses the Prophet ﷺ.",
+   null
+  ],
+  "155": [
+   "They are putting the earth over the daughter of the Prophet ﷺ.",
+   null
+  ],
+  "182": [
+   "The Prophet ﷺ saw it, and he could not speak.",
+   null
+  ]
+ },
+ "beds": [
+  [
+   "strings",
+   0
+  ],
+  [
+   "voices",
+   2
+  ],
+  [
+   "strings",
+   3
+  ],
+  [
+   "voices",
+   4
+  ],
+  [
+   "strings",
+   1
+  ],
+  [
+   "voices",
+   0
+  ],
+  [
+   "strings",
+   5
+  ]
+ ],
+ "end": {
+  "next": "Next: The Night of Decree"
+ },
+ "cues": [
+  [
+   "now:clock",
+   1.9,
+   "tick"
+  ],
+  [
+   "palms:dawn",
+   1.6,
+   "songbird"
+  ],
+  [
+   "rain:drops",
+   1.5,
+   "drip"
+  ],
+  [
+   "valley:banner",
+   1.2,
+   "flutter"
+  ],
+  [
+   "valley:hawks",
+   2.4,
+   "air"
+  ],
+  [
+   "things:closed",
+   0.95,
+   "click"
+  ]
+ ]
+}
