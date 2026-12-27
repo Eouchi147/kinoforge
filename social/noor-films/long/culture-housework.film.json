@@ -66,9 +66,9 @@
 },
 {
 "line": "So they asked",
-"set": "lit",
+"set": "b_city:9",
 "scene": "b_city",
-"shot": 12,
+"shot": 9,
 "at": 19.14,
 "pos": 330,
 "first": 454,

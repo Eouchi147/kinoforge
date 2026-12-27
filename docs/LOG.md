@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor shorts: 21 pictures in seven Faith or Culture and Real Life films no longer show a thing that could stand for the Prophet, his family or a Companion (a mat, small sandals, a cloak, curtains, footprints, one lamp); the words of five recited verses (93:1-3, 20:25-26, 19:4, 31:15, 1:2) stand in verses-long.json, where the word layer looks for them; the rest of run 51984968271 cancelled and sent again with the corrected plans
 - - **Noor: post texts of the five one-minute pieces** (`noor-launch/drafts/film-<film>-min.txt`). Cost 0.
 - - **Noor: trailer 'This Ramadan' finished; a one-minute upright piece from each long film** (`noor-3d/films/minute.py`, `<film>-min.*`, 23 scenes `tall_<film>_*`), words upright in `film.html`; the house of The Cave gets a second lamp (`cave_home2`), its street the new lanterns (`cave_street2`); no line stands on screen while the Arabic voice speaks. Cost 0.
 - - **Noor: YouTube covers of the five long films designed** (`noor-launch/wide.json`); they are made from the drawn scenes when these arrive. Cost 0.

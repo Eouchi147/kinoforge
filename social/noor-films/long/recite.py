@@ -9,7 +9,9 @@ def span(p, n=None):
     if n and n > 1: a = E[[i for i, s in enumerate(S) if s == q[n - 2]][0]]
     b = q[n - 1] if n else (q[-1] if q and (len(E) < len(S) or E[-1] > T - .08) else T); return round(max(0, a - .06), 2), round(min(T, b + .18), 2)
 V = json.load(open(f'{H}/verses-long.json')); O = {}
+LIFE = json.load(open(f'{H}/../../noor-3d/life/verses.json'))['rows']  # the first Real Life films keep the times of their verses there
 for r, v in V.items():
+    if r in LIFE: continue
     s, y = r.split(':'); y = [int(x) for x in y.split('-')]; k = FROM.get(r, 'hudhaify'); P = [[f'{k}-{int(s):03}{i:03}.mp3', *span(f'{D}/{k}-{int(s):03}{i:03}.mp3', CUT.get(r))] for i in range(y[0], y[-1] + 1)]; t, st = 1.4, []
     for _, a, b in P: st.append(round(t, 2)); t += b - a + .35
     O[r] = dict(who=WHO[k], parts=P, starts=st, secs=round(t + 1.5, 2)); print(r, O[r]['secs'], len(P), P[0])

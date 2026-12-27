@@ -5,12 +5,12 @@ It is ugly | jar | 330 | close: a white drop runs down over the dark clay
 Culture sells | cream | 330 | a shelf of creams: FAIR, LIGHT, GLOW
 Culture asks | ad | 330 | the marriage page of a newspaper, a red ring round the word fair
 Culture tells | sun | 330 | the blind is down; a ball lies in the sun, small sandals stay inside
-One day, a good man | fire | 260 | a fire in the night, close
+One day, a good man | b_city:3 | 260 | the white road of the city, heat, nobody
 He insulted | broken | 330 | a dark jar on the ground, a hole in its side
 The Prophet did not let | broken | 330 | the stone that did it, near
-He told him | cloaks | 330 | two pegs, two cloaks of the same cloth: master and servant
-Then came | plain | 330 | a wide plain in the morning, trodden by a great many feet, and the hill
-in front of | plain | 330 | the footprints, near: large ones and small ones
+He told him | b_city:7 | 330 | a lane between clay houses by night
+Then came | r_land:12 | 330 | one road across the whole land, evening
+in front of | r_land:19 | 330 | a camp under the stars
 He said: your Lord | clay | 260 | one lump of clay on the wheel; behind it jars of every colour
 No white person | shelf | 330 | a long shelf, one form, from the palest jar on
 and no black person | shelf | 330 | the same shelf from the darkest jar on
