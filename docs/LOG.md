@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- NOOR: 33 Story films go to the free machines with their new pictures (noor-draw), real-phone is joined from its three runs, The Cave has its six sounds chosen.
 - Noor, The Story: all 38 engraved films checked once more for respect; 24 got other pictures (no footprints, sandals, suns or hanging cloaks under words about prophets and Companions, no crowd where the Companions come, doors and windows that show the town instead of bare light, a round star)
 - The Cave: the table's last 27 pieces keep the lengths its first pieces were drawn with
 - The Cave: the table by lamplight, its last 27 pieces sent again (the machines were freed for the trailer's last two places first)

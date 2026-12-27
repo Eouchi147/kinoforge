@@ -179,5 +179,5 @@
  "end": {
   "next": "Next: The Road"
  },
- "cues": []
+ "cues": [["valley:birds", 1.9, "flutter"], ["table:scales", 1.25, "tick"], ["cave:still", 2.55, "drip"], ["city:dawn", 1.75, "songbird"], ["night:spread", 1.7, "colour"], ["page:lampon", 1.4, "click"]]
 }
