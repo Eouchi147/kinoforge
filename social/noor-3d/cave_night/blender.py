@@ -18,9 +18,11 @@ def frame(bpy, ctx, st, i, t):
         k = 1 - S_((tt - 1.35) / .55); F.scale.z = max(.02, k); F.hide_render = k < .03; L.data.energy *= k; bpy.context.scene.view_settings.exposure = .55 + .75 * S_((tt - 1.6) / 2.6); b = st['b']; loc = b - d * (1.75 - .25 * u) + s * (.42 + .10 * u) + up * (1.05 + .10 * u); to = b + d * 14 + up * (.10 + 1.3 * S_((tt - 1.5) / 3.6)); c = dict(lens=30, fs=2.8, sharp=1.75 + 40 * S_((tt - 1.5) / 1.6)); share = .16
     elif n == 'roofs': bpy.context.scene.view_settings.exposure = 1.15; loc = np.array(mix((-38, -61, 10.6), (-31.5, -55, 9.2), u)); to = np.array(mix((-6, -22, 2.8), (-2, -16, 2.6), u)); c = dict(lens=31); share = .20 - .14 * u
     else: bpy.context.scene.view_settings.exposure = 1.05; loc = np.array(mix((-30, -70, 21.), (-26, -63, 24.), S_(u))); to = np.array((2., -2., 1.)); c = dict(lens=33); share = .03 + .57 * S_(u * 1.05)
-    m.set(t + 1.5, tuple(loc))
+    lit(bpy, st, t + 1.5, loc, to, share, 1.15 * u if n == 'spread' else 1., **c)
+def town_at(bpy, st, t, k, loc, to, share, on, ex, **c): st['lamp'](t); st['lamp'].f.hide_render = st['lamp'].l.hide_render = True; bpy.context.scene.view_settings.exposure = ex; lit(bpy, st, k, loc, to, share, on, **c)  # another view of the same night (cave_door)
+def lit(bpy, st, t, loc, to, share, on, **c):  # the town from here, with this share of its windows and doors alight
+    m, p = st['m'], st['p']; m.set(t, tuple(loc))
     if 'hid' not in st: st['hid'] = [setattr(a['o'], 'hide_render', True) for a in m.C.actors if math.hypot(a['o'].location.x - p[0], a['o'].location.y - p[1]) < 5.5]  # nobody stands on the roof with the lamp
-    stage.aim(m.K, st['cam'], 0, tuple(loc), tuple(loc), tuple(to), **c); st['share'].default_value = share; N = len(st['pts']); on = 1.15 * u if n == 'spread' else 1.
-    for j, o in enumerate(st['pts']): o.hide_render = j / N > on
-    for j, o in enumerate(st['dl']): o.hide_render = j / len(st['dl']) > on
-    for j, o in enumerate(st['flames']): o.hide_render = j / len(st['flames']) > on
+    stage.aim(m.K, st['cam'], 0, tuple(loc), tuple(loc), tuple(to), **c); st['share'].default_value = share
+    for L in (st['pts'], st['dl'], st['flames']):
+        for j, o in enumerate(L): o.hide_render = j / len(L) > on

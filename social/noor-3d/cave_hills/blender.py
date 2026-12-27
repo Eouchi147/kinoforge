@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import numpy as np
 SHOTS = stage.shots('cave', 'hills'); SETTINGS = {'samples': 28, 'look': 'AgX - Medium High Contrast', 'exposure': .25, 'max_bounces': 4, 'denoising_prefilter': 'FAST'}; mix, S_ = stage.mix, stage.soft
 GOLD = dict(warm=(1., .70, .42), power=8.5); DAY = dict(warm=(1., .84, .64), power=9., low=(.88, .76, .60), mid=(.66, .72, .78)); BLUE = dict(warm=(1., .52, .28), power=.9, sky=(.035, .075, .19), low=(.62, .34, .24), mid=(.20, .22, .34), gain=.75, glow=.8)
-LIGHT = {'lamb': dict(BLUE, sun=(-.55, .85), high=.10), 'flock': dict(GOLD, sun=(.62, .80), high=.30), 'walk': dict(GOLD, sun=(-.62, .78), high=.36), 'rest': dict(DAY, sun=(-.80, .30), high=.62), 'last': dict(GOLD, sun=(.40, .92), high=.26), 'days': dict(DAY, sun=(-.8, .3), high=.5), 'before': dict(BLUE, sun=(.30, .95), high=.045), 'morning': dict(GOLD, sun=(.30, .95), high=.16, power=7.), 'valley': dict(DAY, sun=(-.62, -.40), high=.86)}
+LIGHT = {'lamb': dict(BLUE, sun=(-.55, .85), high=.10), 'flock': dict(GOLD, sun=(.62, .80), high=.30), 'walk': dict(GOLD, sun=(-.62, .78), high=.36), 'rest': dict(DAY, sun=(-.80, .30), high=.62), 'last': dict(GOLD, sun=(.40, .92), high=.26), 'days': dict(DAY, sun=(-.8, .3), high=.5), 'before': dict(BLUE, sun=(-.93, .36), high=.045), 'morning': dict(GOLD, sun=(-.90, .44), high=.16, power=7.), 'valley': dict(DAY, sun=(-.62, -.40), high=.86)}
 AIRS = {'lamb': dict(col=(.44, .32, .32), far=700., most=.74), 'before': dict(col=(.42, .32, .34), far=460., most=.84), 'morning': dict(col=(1., .72, .46), far=640., most=.82, power=.9), 'valley': dict(col=(.86, .74, .60), far=700., most=.70)}; AIR = dict(col=(.95, .74, .50), far=900., most=.72, power=.90); EXPO = {'lamb': 1.35, 'before': 1.2, 'morning': .15, 'valley': .75, 'last': .3}
 def _g(x, y):
     import town as T
@@ -39,11 +39,11 @@ def herd(n, cx, cy, sx, sy, face, seed, walk=.8, spread=14., gap=.92):
     L = []
     for i, (x, y) in enumerate(P): go = g.random() < walk; k = i % 6; L.append((['sheep', 'sheep', 'goat', 'sheep', 'sheep', 'goat2'][k], 'walk' if go else ('graze' if g.random() < .75 else 'stand'), x, y, face + g.normal() * spread if go or walk > .5 else g.uniform(0, 360), go, g.uniform(.86, 1.08) * (.60 if i % 11 == 3 else 1), int(g.integers(24)), WOOL[int(g.integers(7))] if k not in (2, 5) else [(1, 1, 1), (.6, .5, .42), (1.3, 1.2, 1.1)][i % 3]))
     return L
-HERD = {'lamb': [('sheep', 'stand', .15, 9.0, 205, False, .52, 5, (1.25, 1.2, 1.14))], 'flock': herd(52, -3., 9.5, 6.5, 2.6, 96, 3, .94, 7.), 'walk': herd(70, -1., 17., 3.4, 7., 176, 4, .96, 9.), 'rest': herd(58, 1., 17., 7.5, 6.5, 0, 5, .06), 'last': herd(46, .6, 14.5, 2.4, 2.9, 180, 6, 1., 7.) + [('sheep', 'walk', .10, 7.2, 178, True, .50, 3, (1.25, 1.2, 1.14))],
+HERD = {'lamb': herd(17, .5, 11., 3.0, 1.7, 0, 12, .0, 20., 1.15), 'flock': herd(52, -3., 9.5, 6.5, 2.6, 96, 3, .94, 7.), 'walk': herd(70, -1., 17., 3.4, 7., 176, 4, .96, 9.), 'rest': herd(58, 1., 17., 7.5, 6.5, 0, 5, .06), 'last': herd(46, .6, 14.5, 2.4, 2.9, 180, 6, 1., 7.) + [('sheep', 'walk', .10, 7.2, 178, True, .50, 3, (1.25, 1.2, 1.14))],
         'days': herd(64, 2., 19., 8.5, 6., 0, 8, .10), 'before': herd(30, 3., 17., 6.5, 4., 0, 9, .0), 'morning': [('sheep', 'graze', -2.35, 8.2, 118, False, 1., 9, WOOL[2]), ('sheep', 'graze', 2.9, 9.6, 250, False, .97, 40, WOOL[0]), ('sheep', 'stand', 1.75, 11.6, 200, False, .55, 18, WOOL[2])] + herd(44, 2., 21., 8., 5.5, 0, 10, .0), 'valley': []}
 def cam(n, u):
     g = ground
-    if n == 'lamb': return dict(a=(-1.6, 4.6, g(-1.6, 4.6) + .72), b=(-1.25, 5.3, g(-1.25, 5.3) + .66), to=(.25, 9.2, g(.15, 9.) + .55), lens=42, fs=2.8)
+    if n == 'lamb': return dict(a=(-3.0, 2.2, g(-3.0, 2.2) + 1.35), b=(-2.5, 3.0, g(-2.5, 3.0) + 1.25), to=(.9, 12., g(.9, 12.) + .75), lens=36, fs=4., sharp=8.)
     if n == 'flock': return dict(a=(.6, 3.6, g(.6, 3.6) + .62), b=(1.2, 3.7, g(1.2, 3.7) + .66), to=(-.4, 9.4, g(0, 9.4) + .75), lens=32, fs=3.2, sharp=4.6)
     if n == 'walk': return dict(a=(-6.5, 1.8, g(-6.5, 1.8) + 3.0), b=(-5.6, 2.4, g(-5.6, 2.4) + 3.4), to=(.5, 21, g(0, 20) + 1.4), lens=30)
     if n == 'rest': return dict(a=(-4.2, 4.6, g(-4.2, 4.6) + .95), b=(-3.5, 4.7, g(-3.5, 4.7) + 1.0), to=(2.5, 19, g(2, 19) + 1.3), lens=32, fs=4.5, sharp=9.)

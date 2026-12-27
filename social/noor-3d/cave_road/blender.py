@@ -31,7 +31,7 @@ def cam(st, n):
     M = st['M']; g = M.ground; w = lambda y: float(M.way(y)); x0, z0 = st['x0'], st['z0']; y = CAMP
     if n == 'litter': return dict(a=(x0 - 9.0, y - 8.6, g(x0 - 9, y - 8.6) + 1.25), b=(x0 - 7.8, y - 8.2, g(x0 - 7.8, y - 8.2) + 1.35), to=(x0 + .9, y + 1.5, z0 + 1.25), lens=34, fs=4., sharp=(x0 - 1., y, z0 + 1.))
     if n == 'night': return dict(a=(x0 - 5.6, y - 7.0, g(x0 - 5.6, y - 7) + .72), b=(x0 - 5.2, y - 6.5, g(x0 - 5.2, y - 6.5) + .78), to=(x0 + .6, y + 1.8, z0 + 1.65), lens=27, fs=3.2, sharp=(x0 - 2., y - 2.3, z0 + .2))
-    if n == 'way': return dict(a=(w(88) - 1.6, 87., g(w(88), 87) + .75), b=(w(88) - 1.1, 88.5, g(w(88), 88.5) + 3.1), to=(w(136) + 1.2, 136, g(w(136), 136) + 2.6), lens=34, fs=5.6, sharp=12.)
+    if n == 'way': return dict(a=(w(88) - 7.5, 88., g(w(88) - 7.5, 88) + 2.0), b=(w(88) - 8.2, 90., g(w(88) - 8.2, 90) + 4.6), to=(w(128) + 1.0, 128, g(w(128), 128) + 1.2), lens=34, fs=5.6, sharp=16.)
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt, T = q['name'], q['u'], q['t'], st['T']
     if st['now'] != n:

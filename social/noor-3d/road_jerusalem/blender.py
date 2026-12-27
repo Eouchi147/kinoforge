@@ -24,7 +24,7 @@ def build(bpy, ctx):
     gr = stage.load('cv_hills', 'cave_hills/blender.py'); st['G'] = gr.Grass(bpy, cast, 900, lambda q, i: (q.uniform(-14, 14), q.uniform(-4, 25)), 5, lambda x, y: -.06); h = stage.hills(90., 1900., .20, 11, (.80, .76, .62)); h.location = (0, 60, -16)
     H = []
     for i in range(60): x, y = g.uniform(-95, 95), g.uniform(120, 230); H += T.moved(T.house(-g.uniform(3, 5), -3.4, g.uniform(3, 5), 3.4, g.choice([3.2, 4.2, 6.]), 600 + i, 's', None, False), (x, y, 5. + .05 * (y - 120) + 3 * math.sin(x * .05)), g.uniform(-30, 30))
-    T.put(H, 'far'); ns.lit(T, .3, 2.); st['cam'] = K.cam(28, 4.); w = cv.heaven(**MOON)['w']; ns.night(bpy, w); mount.stars(bpy, w, k=.9, rot=mount.milky(88, 40, 30)); T.haze(col=(.030, .040, .070), far=520., most=.72, power=1.); T.finish(); return st
+    T.put(H, 'far'); ns.lit(T, .3, 2.); st['cam'] = K.cam(28, 4.); w = cv.heaven(**MOON)['w']; ns.night(bpy, w); mount.stars(bpy, w, k=.9, rot=mount.milky(88, 40, 150)); T.haze(col=(.030, .040, .070), far=520., most=.72, power=1.); T.finish(); return st
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); u = q['u']; stage.aim(st['K'], st['cam'], u, (-1.5, -4.2, .95), (-1.1, -3.2, 1.12), (.6, 16, 3.5), lens=26, fs=4., sharp=9.); st['cam'].data.clip_end = 6000; st['G'](t)
     for o, r in st['trees']: o.rotation_euler = (.012 * math.sin(t * 1.3 + r), .014 * math.sin(t * 1.7 + 2 * r), r)

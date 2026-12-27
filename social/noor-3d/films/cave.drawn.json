@@ -179,14 +179,19 @@
   "page": 5.2917,
   "lampon": 9.25
  },
- "home2": {
-  "doorlight": 2.6667,
-  "cloth": 4.0833,
-  "lamp2": 3.2917
+ "hills2": {
+  "lamb": 3.2917,
+  "before": 2.8333,
+  "morning": 26.2083
  },
- "street2": {
-  "window": 4.5417,
-  "late": 4.3333,
-  "night": 3.375
+ "table2": {
+  "pen2": 2.0833,
+  "bag2": 4.7917,
+  "guest": 1.5833,
+  "carry": 2.6667,
+  "stand": 3.0417
+ },
+ "idols2": {
+  "rug": 5.7917
  }
 }

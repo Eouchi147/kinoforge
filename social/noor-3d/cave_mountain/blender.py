@@ -65,7 +65,6 @@ def frame(bpy, ctx, st, i, t):
         if d < .5: st['ns'].night(bpy, w); mount.stars(bpy, w, k=.9 * (1 - 2 * d)).inputs['Rotation'].default_value = mount.milky(80, 48, 35, 8 * u + 130 * k)
     elif n == 'stars': st['turn'].inputs['Rotation'].default_value = mount.milky(-97, 33, 40, .8 * u)
     c = cam(n, S_(u) if n in ('stars', 'gap', 'empty') else u, st); loc = stage.aim(st['K'], st['cam'], S_(u) if n in ('stars', 'gap', 'empty') else u, **c); cm = st['cam']; cm.data.clip_end = 9000
-    if n == 'down': f = tt * 2 * math.pi * 1.55; cm.location.z += .045 * abs(math.sin(f)) + .012 * math.sin(f * 2.7); cm.location.x += .035 * math.sin(f * .5); cm.rotation_euler.z += .012 * math.sin(f * .5 + 1) + .005 * math.sin(f * 1.9); cm.rotation_euler.x += .010 * math.sin(f + .6)
     [C.set(tt + 1.) for C in st['C'][p]]; st['G'][p](t); [v(tt + (.4 if n == 'climb' else 0)) for v in st['V'][p]]
     if n == 'empty': st['v4'](tt)
     if p in st['D'] and n in ('wide', 'down'): st['D'][p](tt + 5, tuple(cm.location))
