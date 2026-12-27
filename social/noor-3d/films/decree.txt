@@ -108,7 +108,7 @@ chapter: Looking for it | البحث عنها
 181 182 : now:list | now:wishes
 183 184 : homes:stars
 185 186 187 : homes:calm
-say 188 0 film-ar-dua 9
+say 188 0 film-ar-dua-v1 7.2
 188 : card:dua
 chapter: Until the dawn | حتى مطلع الفجر
 190 191 : now:dishes | now:calendar

@@ -1,6 +1,6 @@
 {
 "film": "decree",
-"frames": 14432,
+"frames": 14389,
 "pictures": [
 {
 "shot": "life:row",
@@ -641,77 +641,77 @@
 {
 "shot": "card:dua",
 "first": 12705,
-"frames": 290
+"frames": 246
 },
 {
 "shot": "now:dishes",
 "chapter": 6,
-"first": 12995,
-"frames": 136
+"first": 12951,
+"frames": 137
 },
 {
 "shot": "now:calendar",
-"first": 13131,
+"first": 13088,
 "frames": 61
 },
 {
 "shot": "now:late",
-"first": 13192,
+"first": 13149,
 "frames": 89
 },
 {
 "shot": "street:late",
-"first": 13281,
-"frames": 138
+"first": 13238,
+"frames": 137
 },
 {
 "shot": "now:sink",
-"first": 13419,
-"frames": 60
+"first": 13375,
+"frames": 61
 },
 {
 "shot": "now:mat",
-"first": 13479,
-"frames": 59
+"first": 13436,
+"frames": 58
 },
 {
 "shot": "now:page",
-"first": 13538,
-"frames": 92
+"first": 13494,
+"frames": 93
 },
 {
 "shot": "now:coins",
-"first": 13630,
+"first": 13587,
 "frames": 92
 },
 {
 "shot": "now:cradle",
-"first": 13722,
+"first": 13679,
 "frames": 99
 },
 {
 "shot": "now:wheel",
-"first": 13821,
+"first": 13778,
 "frames": 57
 },
 {
 "shot": "now:call",
-"first": 13878,
+"first": 13835,
 "frames": 150
 },
 {
 "shot": "homes:one",
-"first": 14028,
+"first": 13985,
 "frames": 109
 },
 {
 "shot": "field:last",
-"first": 14137,
+"first": 14094,
 "frames": 52
 },
 {
 "shot": "homes:dawn",
-"first": 14189,
+"first": 14146,
 "frames": 243
 }
 ],
@@ -1698,139 +1698,139 @@
 "take": "film-decree-053__fd",
 "a": 1.05,
 "b": 3.91,
-"at": 538.43
+"at": 536.63
 },
 {
 "take": "film-decree-054__fd",
 "a": 0.27,
 "b": 2.14,
-"at": 544.09
+"at": 542.29
 },
 {
 "take": "film-decree-054__fd",
 "a": 2.48,
 "b": 5.86,
-"at": 546.3
+"at": 544.5
 },
 {
 "take": "film-decree-054__fd",
 "a": 5.87,
 "b": 7.87,
-"at": 549.69
+"at": 547.89
 },
 {
 "take": "film-decree-055__fd",
 "a": 0.26,
 "b": 1.44,
-"at": 552.11
+"at": 550.31
 },
 {
 "take": "film-decree-055__fd",
 "a": 1.71,
 "b": 3.56,
-"at": 553.56
+"at": 551.76
 },
 {
 "take": "film-decree-055__fd",
 "a": 3.66,
 "b": 7.05,
-"at": 555.51
+"at": 553.71
 },
 {
 "take": "film-decree-056__fd",
 "a": 0.32,
 "b": 1.94,
-"at": 559.32
+"at": 557.52
 },
 {
 "take": "film-decree-056__fd",
 "a": 2.07,
 "b": 5.03,
-"at": 561.07
+"at": 559.27
 },
 {
 "take": "film-decree-056__fd",
 "a": 5.14,
 "b": 8.86,
-"at": 564.14
+"at": 562.34
 },
 {
 "take": "film-decree-056__fd",
 "a": 9.09,
 "b": 11.31,
-"at": 568.09
+"at": 566.29
 },
 {
 "take": "film-decree-056__fd",
 "a": 11.59,
 "b": 12.53,
-"at": 570.59
+"at": 568.79
 },
 {
 "take": "film-decree-057__fd",
 "a": 0.28,
 "b": 2.72,
-"at": 571.95
+"at": 570.15
 },
 {
 "take": "film-decree-057__fd",
 "a": 2.81,
 "b": 4.12,
-"at": 574.48
+"at": 572.68
 },
 {
 "take": "film-decree-057__fd",
 "a": 4.42,
 "b": 6.39,
-"at": 576.09
+"at": 574.29
 },
 {
 "take": "film-decree-058__fd",
 "a": 0.3,
 "b": 1.38,
-"at": 578.48
+"at": 576.68
 },
 {
 "take": "film-decree-058__fd",
 "a": 1.83,
 "b": 3.59,
-"at": 580.01
+"at": 578.21
 },
 {
 "take": "film-decree-058__fd",
 "a": 3.74,
 "b": 6.11,
-"at": 581.92
+"at": 580.12
 },
 {
 "take": "film-decree-059__fd",
 "a": 0.24,
 "b": 2.95,
-"at": 584.71
+"at": 582.91
 },
 {
 "take": "film-decree-059__fd",
 "a": 3.07,
 "b": 4.56,
-"at": 587.54
+"at": 585.74
 },
 {
 "take": "film-decree-059__fd",
 "a": 4.59,
 "b": 6.54,
-"at": 589.06
+"at": 587.26
 },
 {
 "take": "film-decree-060__fd",
 "a": 0.22,
 "b": 1.25,
-"at": 591.43
+"at": 589.63
 },
 {
 "take": "film-decree-060__fd",
 "a": 1.38,
 "b": 3.62,
-"at": 592.59
+"at": 590.79
 }
 ],
 "words": [
@@ -2977,161 +2977,161 @@
 },
 {
 "a": 529.37,
-"b": 541.39,
+"b": 539.59,
 "en": "Because if He pardons you, you have everything.",
 "ar": "فإن عفا عنك، فقد نلت كل شيء.",
 "i": 188
 },
 {
-"a": 544.03,
-"b": 546.06,
+"a": 542.23,
+"b": 544.26,
 "en": "Maybe you did not have a good Ramadan.",
 "ar": "ربما لم يكن رمضانك كما تمنّيت.",
 "i": 190
 },
 {
-"a": 546.24,
-"b": 549.78,
+"a": 544.44,
+"b": 547.98,
 "en": "You were tired. You missed days. You got angry.",
 "ar": "تعبت، وفاتتك أيام، وغضبت.",
 "i": 191
 },
 {
-"a": 549.63,
-"b": 551.79,
+"a": 547.83,
+"b": 549.99,
 "en": "You think that it is too late now.",
 "ar": "وتظنّ أن الوقت فات.",
 "i": 192
 },
 {
-"a": 552.05,
-"b": 553.39,
+"a": 550.25,
+"b": 551.59,
 "en": "It is not too late.",
 "ar": "لم يفت.",
 "i": 193
 },
 {
-"a": 553.5,
-"b": 555.51,
+"a": 551.7,
+"b": 553.71,
 "en": "You are inside the last ten.",
 "ar": "فأنت في العشر الأواخر.",
 "i": 194
 },
 {
-"a": 555.45,
-"b": 559.0,
+"a": 553.65,
+"b": 557.2,
 "en": "God kept the best for the end, for people like you and me.",
 "ar": "وقد جعل الله خيره في آخره.",
 "i": 195
 },
 {
-"a": 559.26,
-"b": 561.04,
+"a": 557.46,
+"b": 559.24,
 "en": "You don't need to do something huge.",
 "ar": "لا يلزم أن تفعل شيئًا ضخمًا.",
 "i": 196
 },
 {
-"a": 561.01,
-"b": 564.13,
+"a": 559.21,
+"b": 562.33,
 "en": "Wash. Stand up. Two short prayers.",
 "ar": "توضّأ، وقم، وصلّ ركعتين.",
 "i": 197
 },
 {
-"a": 564.08,
-"b": 567.96,
+"a": 562.28,
+"b": 566.16,
 "en": "Read one page, slowly, like a letter that is addressed to you.",
 "ar": "واقرأ صفحة، ببطء، كأنها رسالة إليك.",
 "i": 198
 },
 {
-"a": 568.03,
-"b": 570.41,
+"a": 566.23,
+"b": 568.61,
 "en": "Give something small, every night of the ten.",
 "ar": "وتصدّق بشيء يسير كل ليلة من العشر.",
 "i": 199
 },
 {
-"a": 570.53,
-"b": 571.63,
+"a": 568.73,
+"b": 569.83,
 "en": "Then you can't miss it.",
 "ar": "فلا تفوتك.",
 "i": 200
 },
 {
-"a": 571.89,
-"b": 574.49,
+"a": 570.09,
+"b": 572.69,
 "en": "If you are a mother, and the baby will not sleep,",
 "ar": "وإن كنتِ أمًّا، ورضيعك لا ينام،",
 "i": 201
 },
 {
-"a": 574.42,
-"b": 575.89,
+"a": 572.62,
+"b": 574.09,
 "en": "say it while you rock him.",
 "ar": "فقوليها وأنت تهزّينه.",
 "i": 202
 },
 {
-"a": 576.03,
-"b": 578.16,
+"a": 574.23,
+"b": 576.36,
 "en": "If you are at work, say it at the wheel.",
 "ar": "وإن كنت في عملك، فقلها خلف المقود.",
 "i": 203
 },
 {
-"a": 578.42,
-"b": 579.66,
+"a": 576.62,
+"b": 577.86,
 "en": "And forgive somebody.",
 "ar": "واعفُ عن أحد.",
 "i": 205
 },
 {
-"a": 579.95,
-"b": 581.87,
+"a": 578.15,
+"b": 580.07,
 "en": "You are asking to be pardoned.",
 "ar": "فأنت تسأل العفو.",
 "i": 206
 },
 {
-"a": 581.86,
-"b": 584.39,
+"a": 580.06,
+"b": 582.59,
 "en": "Don't come with your hands full of old anger.",
 "ar": "فلا تأتِ ويداك مليئتان بغضب قديم.",
 "i": 207
 },
 {
-"a": 584.65,
-"b": 587.52,
+"a": 582.85,
+"b": 585.72,
 "en": "Somewhere tonight, someone is awake in a room.",
 "ar": "وفي مكان ما الليلة، شخص مستيقظ في غرفته.",
 "i": 208
 },
 {
-"a": 587.48,
-"b": 589.13,
+"a": 585.68,
+"b": 587.33,
 "en": "They think that nobody knows.",
 "ar": "يظنّ أن أحدًا لا يعلم به.",
 "i": 209
 },
 {
-"a": 589.0,
-"b": 591.11,
+"a": 587.2,
+"b": 589.31,
 "en": "And the angels are coming down.",
 "ar": "والملائكة تتنزّل.",
 "i": 210
 },
 {
-"a": 591.37,
-"b": 592.56,
+"a": 589.57,
+"b": 590.76,
 "en": "It could be tonight.",
 "ar": "قد تكون الليلة.",
 "i": 211
 },
 {
-"a": 592.53,
-"b": 594.93,
+"a": 590.73,
+"b": 593.13,
 "en": "Peace. Until the first light.",
 "ar": "سلام هي حتى مطلع الفجر.",
 "i": 212
@@ -3169,7 +3169,7 @@
 "ar": "البحث عنها"
 },
 {
-"at": 541.79,
+"at": 539.99,
 "en": "Until the dawn",
 "ar": "حتى مطلع الفجر"
 }
@@ -3363,9 +3363,9 @@
 ],
 "names": [
 {
-"take": "film-ar-dua",
+"take": "film-ar-dua-v1",
 "at": 529.43,
-"room": 9.0
+"room": 7.2
 }
 ],
 "title": [

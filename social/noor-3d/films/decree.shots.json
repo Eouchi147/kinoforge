@@ -29,7 +29,7 @@
   "full": 2.125,
   "window": 5.2083,
   "lanterns": 5.4167,
-  "late": 6.0
+  "late": 5.9583
  },
  "field": {
   "waves": 3.8333,
@@ -46,12 +46,12 @@
   "message": 4.2917,
   "list": 3.8333,
   "wishes": 3.0833,
-  "dishes": 5.9167,
+  "dishes": 5.9583,
   "calendar": 2.7917,
   "late": 3.9583,
-  "sink": 2.75,
-  "mat": 2.7083,
-  "page": 4.0833,
+  "sink": 2.7917,
+  "mat": 2.6667,
+  "page": 4.125,
   "coins": 4.0833,
   "cradle": 4.375,
   "wheel": 2.625,
@@ -147,7 +147,7 @@
   "twice": 7.9583,
   "nights": 6.125,
   "ten": 6.5,
-  "dua": 12.3333
+  "dua": 10.5
  },
  "battle": {
   "after": 5.0417,
