@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- The Road: the stars over the sleeping town and the flight over a sea of clouds sent to be filmed
 - The Road: the maps down to Africa and to Jerusalem, the written cards, Jerusalem by night and the open road sent to be filmed
 - The Road: the house where the leaders of Makkah meet, and the rider whose horse goes into the sand, sent to be filmed
 - The Road: the town of palms in the north (gardens, roofs, the street where one door after the other opens) sent to be filmed
