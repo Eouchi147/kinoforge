@@ -20,7 +20,7 @@ def _(e, u):
     turn(e, 'nothing', A, B2, 1.3, -.9)
 @pic(push=(1, 1.08, 620, 900))
 def _(e, u):
-    d = on('sun', 4, -3.4); day = .04 + .92 * d; room(e, .56, 1180, win=(800, 520, 130, 190), day=day, lamp=None, t=f.t, seed=15, beam=d > .4); e.t = np.clip(e.t * (1.0 + .35 * (1 - d)), 0, 1.03).astype(np.float32)
+    d = on('sun', 4, -3.4); day = .04 + .92 * d; room(e, .56, 1180, win=(800, 520, 130, 190), day=day, lamp=None, t=f.t, seed=15, view=lambda g: yardview(800, 720, 80, .12 + .88 * d, f.t)(g)); e.t = np.clip(e.t * (1.0 + .35 * (1 - d)), 0, 1.03).astype(np.float32)
     [put(e, prop('bed'), x, 1290 + 60 * i, k=.84, lit=.55 + .45 * d) for i, x in enumerate((250, 420))]; k = on('milk', .8); e.fill([(700, 1220), (980, 1216), (980, 1262), (700, 1266)], .5, edge=4); [e.fill([(x, 1262), (x + 34, 1262), (x + 34, 1400), (x, 1400)], .36, edge=4) for x in (716, 930)]; put(e, cupmilk(), 840, 1222, h=130, lit=.7 + .35 * d, wash_=.2 * d)
     if d < .9: L = [(r_ * 1080, s_ * 330 + 330) for r_, s_ in np.random.default_rng(4).uniform(0, 1, (0, 2))]; [e.fill(arc(700 + 40 * i % 200, 380 + (i * 97) % 280, 3, 3, 0, 6.283, 8), 1.05 * (1 - d)) for i in range(0)]; r = np.random.default_rng(4); [e.fill(arc(r.uniform(690, 910), r.uniform(350, 690), 2 + i % 2, 2 + i % 2, 0, 6.283, 8), 1.05 * (1 - d)) for i in range(11)]
 @pic(push=(1, 1.03, 540, 850))

@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor voices: tonight's list of 1,010 lines for about 120 films recorded with the free voices (34-night-28-dec); The Story, three men behind a rock: the window of the old parents shows the town and the sunrise. Cost: 0.
 - Noor, The Story: the windows in the films of Joseph's shirt, Job and the woman of the mosque look out on sky, houses and palms instead of a bare bright square; one list for the farm with the last pictures of eleven films (two queued lists replaced by it, nothing lost). Cost: 0.
 - Noor, The Last Days, the young man who says no: two lines that name the Prophet no longer stand over footprints (new pictures: the city under the storm, the camp of the deceiver). Two pictures drawn again on the farm. Cost: 0.
 - Noor, The Story: eight films get their last pictures before posting (log, makkah, thawr, salman, sweeper, trench, zakariya, wind): no light patch, curtain, shirt or broom may stand for a prophet or a Companion, the log film's crash (a negative random seed during a transition) is fixed, a page with the real report of the woman of the mosque (al-Bukhari 458) replaces the broom. Only the changed stretches are drawn on the farm. 16 post texts added. Cost: 0.
