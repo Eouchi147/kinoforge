@@ -44,8 +44,8 @@ def _still(p, kind, box, c, sky):
         _shrub(p, X(.16), y0 + h * .93, 1.2, c, 1); _shrub(p, X(.80), y0 + h * .97, 1., c, 2)
     if kind == 'palms': cx, cy, rx, ry = X(.52), y0 + h * .76, w * .36, h * .085; q = ring((cx, cy), rx, 0, 360, 80, ry) + np.stack([12 * np.sin(np.linspace(0, 19, 80)), 5 * np.sin(np.linspace(0, 13, 80))], 1); poly(p, ring((cx, cy), rx + 26, 0, 360, 80, ry + 16), c['mark'], 0, .5); poly(p, q, c['water'], 4.6); [_shrub(p, X(u), y0 + h * v, s, c, i) for i, (u, v, s) in enumerate(((.16, .80, 1.2), (.90, .79, 1.1), (.34, .87, 1.), (.72, .88, 1.2)))]
 PALMS = dict(mosque=((.90, .57, 300, .74, .10, 2), (.80, .555, 240, .62, -.12, 5), (.04, .57, 280, .70, .14, 3)), village=((.02, .735, 400, .92, .10, 2), (.402, .715, 340, .80, .06, 3), (.715, .72, 330, .76, -.08, 4), (.975, .765, 440, 1., -.16, 6)), dunes=(), palms=((.10, .77, 520, 1.12, .10, 2), (.24, .70, 400, .92, -.12, 3), (.84, .70, 420, .94, .10, 5), (.96, .79, 560, 1.18, -.12, 6), (.62, .655, 300, .70, .08, 4)))
-def place(p, t, kind, box=(66, 716, 966, 1836), sky='day', a=1., frame=7):
-    """a = how much of it is there; the sky is day, dawn, dusk or night"""
+def place(p, t, kind, box=(66, 716, 966, 1836), sky='day', a=1., frame=7, near=True):
+    """a = how much of it is there; the sky is day, dawn, dusk or night; near = the picture opens a little closer and draws back at once, with a gust of wind"""
     if a <= .004: return p
     c = _col(sky); x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0; keep = p.C.copy() if a < 1 else None; f = rrect(*box, 26); key = ('place', kind, box, sky)
     def draw(p):
@@ -56,16 +56,23 @@ def place(p, t, kind, box=(66, 716, 966, 1836), sky='day', a=1., frame=7):
         else:
             for i, (u, v, s) in enumerate(((.16, .10, 1.), (.58, .18, .72), (.92, .07, .86))): cx, cy = x0 + ((u * w + t * 7 + 150) % (w + 300)) - 150, y0 + v * h; q = np.vstack([ring((cx - 62 * s, cy), 30 * s, 90, 270, 14, 24 * s), ring((cx - 18 * s, cy - 24 * s), 40 * s, 190, 330, 16, 32 * s), ring((cx + 40 * s, cy - 12 * s), 34 * s, 230, 360, 14, 28 * s), ring((cx + 66 * s, cy), 26 * s, -60, 90, 12, 24 * s)]); poly(p, q, c['cloud'], 3.6, .92)
             for i in range(5): b = 1 if t < 1e9 else 0; bx, by = x0 + ((.30 + .055 * i) * w + t * 34 + 9 * np.sin(i * 2)) % (w + 120) - 60, y0 + h * (.27 + .018 * ((i * 2) % 5)) + 6 * np.sin(t * .9 + i); fl = 9 + 8 * np.sin(t * 7 + i * 1.7); p.line(bez((bx - 24, by - fl * .7), (bx - 10, by - fl), (bx, by), n=8), 4.6); p.line(bez((bx, by), (bx + 10, by - fl), (bx + 24, by - fl * .7), n=8), 4.6)
-        front = kind in ('village', 'palms')
-        for i, (u, v, hh, s, lean, sd) in enumerate(PALMS[kind]): palmtree(p, x0 + u * w, y0 + v * h, hh, s, lean, 7 * np.sin(t * 1.2 + i), seed=sd, col=c['leaf'], trunk=c['trunk'])
+        g_ = float(np.exp(-t / 2.2)) if near else 0.  # the gust at the start
+        for i, (u, v, hh, s, lean, sd) in enumerate(PALMS[kind]): palmtree(p, x0 + u * w, y0 + v * h, hh, s, lean, 7 * np.sin(t * 1.2 + i) + g_ * 9 * np.sin(t * 4.2 + i * .7), seed=sd, col=c['leaf'], trunk=c['trunk'])
         if kind == 'mosque': m = _MASK.setdefault((box, sky), _front(box, c)); p.C = p.C * (1 - m) + _KEPT[key] * m  # the wall and its roof stand in front of the palms
         if kind == 'palms': [p.line(ring((x0 + w * (.52 + .05 * np.sin(i)), y0 + h * (.745 + .017 * i)), w * (.10 + .045 * ((i * 2) % 3)), 200 + 20 * np.sin(t + i), 330 + 20 * np.sin(t + i), 20, 8), 3.4, WHITE, alpha=.8) for i in range(3)]
+        if near and kind != 'palms':  # what the gust carries over the ground: sand over the dunes, dry palm leaves in front of the wall
+            rg = np.random.default_rng(9)
+            if kind == 'dunes': [p.line(bez((x, y), (x + l * .4, y - 16 - 9 * np.sin(t * 3 + 9 * u)), (x + l, y - 4), n=10), r, c['mark'], alpha=.75 * g_ ** .4) for u, v, s, l, r in rg.uniform((0, .48, 420, 60, 2.6), (1, .97, 980, 190, 5.2), (34, 5)) for x, y in [(x0 - 200 + (u * (w + 400) + t * s) % (w + 400), y0 + h * v)]]
+            else:
+                for u, v, s, l, r in rg.uniform((0, .78, 260, 34, 2.), (.9, .97, 520, 62, 5.), (13, 5)): x = x0 + u * w + (w + 90) * (s / 520) ** .5 * (1 - np.exp(-t / 1.5)) * 1.25; y = y0 + h * v - abs(np.sin(t * r + u * 9)) * 46 * g_; b = r * 3 * (1 - np.exp(-t / 2.2)) * 2 + u * 6; e = np.array([np.cos(b), np.sin(b) * .6]) * l; m = np.array([-e[1], e[0]]) * .22; x < x1 + 60 and poly(p, np.vstack([bez((x, y) - e / 2, (x, y) + m, (x, y) + e / 2, n=8), bez((x, y) + e / 2, (x, y) - m, (x, y) - e / 2, n=8)]), c['roof'], 3)
         if kind == 'dunes':  # the wind, grain by grain
             rg = np.random.default_rng(6); [p.disc((x0 + (u * w + t * s) % w, y0 + h * v + 7 * np.sin(u * 30 + t)), r, c['mark'], None) for u, v, s, r in rg.uniform((0, .50, 60, 1.3), (1, .98, 190, 2.8), (46, 4))]
+        z = 1 + (.16 * (1 - np.clip(t / PULL, 0, 1)) ** 2.2 if near else 0)
+        if z > 1.0005: cy = .62 * h; q = p.C[y0:y1, x0:x1]; p.C[y0:y1, x0:x1] = cv2.warpAffine(q, np.float32([[z, 0, w / 2 * (1 - z)], [0, z, cy * (1 - z)]]), (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
     clip(p, f, draw); p.line(np.vstack([f, f[:1]]), frame) if frame else None
     if keep is not None: p.C = (keep * (1 - a) + p.C * a).astype(f32)
     return p
-_KEPT, _MASK = {}, {}
+_KEPT, _MASK, PULL = {}, {}, 4.6
 def _front(box, c):
     """where the wall and the roof of the mosque cover what stands behind them"""
     x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0; X = lambda u: x0 + u * w; g = y0 + h * .70; top = g - h * .15; rt = top - h * .115; m = np.zeros((HT, W), np.uint8)

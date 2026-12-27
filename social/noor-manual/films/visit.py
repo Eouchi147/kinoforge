@@ -1,6 +1,7 @@
 """how-visit: a mosque cut open like a doll's house. The camera draws back from one room until the whole house is seen, and goes into the next.
 Second ink: cobalt. The surprise: under the floor of today lies the old floor of sand, where the story begins; and at the end the door is seen from inside."""
 from more import *
+from places import place
 inks(second='#2F5FA8', paper='#F6EFE0', mat='#3F6FB4', matline='#1E3D73'); TURN = 1.25; S = Script('how-visit', 13, hold={0: .3, 1: .5, 3: 1.6, 4: .7, 5: 1.1, 7: .5, 8: 1.4, 9: 1.3, 10: 1.3, 12: 1.8}); BODY = Body; Z = FLOOR; FILL[PANTS], DOT[PANTS] = hexa('#5D6475'), hexa('#31374A')
 YOU, YOUD = hexa('#F2B53C'), hexa('#B5731A'); SOIL, SOILD = hexa('#E2C891'), hexa('#B08F52'); WALL, WALLD = hexa('#EFE2C3'), hexa('#C3AA78'); RUG, RUGL = hexa('#3F6FB4'), hexa('#E9B04A'); SOCK, SOCKD = hexa('#F4F1E6'), hexa('#A9A490')
 ROOMS = [(560, 1700, 300), (178, 1372, 220), (300, 1392, 190), (640, 1330, 290), (742, 1330, 260), (470, 1350, 230), (196, 1360, 240)]
@@ -37,30 +38,18 @@ def bucket(p, x, y, a, s=1., water=1.):
     """a wooden bucket from the side, standing (a 0) or lying on its side, its mouth to the left (a -100)"""
     T = lambda q: turned(np.asarray(q, float) * s, a, (x, y)); b = [(-92, 0), (-120, -230), (120, -230), (92, 0)]; shaded(p, T(b), WOOD, WOODD, light=(-.6, -.6), depth=230 * s, line=7); [p.line(T([(-92 - 28 * f + 6 * i, -230 * f), (92 + 28 * f - 6 * i, -230 * f)]), 16 * s, INK) or p.line(T([(-92 - 28 * f, -230 * f), (92 + 28 * f, -230 * f)]), 9 * s, LIGHTGREY) for i, f in enumerate((.20, .72))]; [p.line(T([(u * .77, 0), (u, -230)]), 3.4) for u in (-62, -22, 22, 62)]; poly(p, T(ring((0, -230), 120, 0, 360, 60, 30)), hexa('#7A4A22'), 7); water > .05 and poly(p, T(ring((0, -226), 104, 0, 360, 60, 23)), BLUE, 4); h = bez((-116, -234), (0, -420), (116, -234)) if abs(a) < 45 else bez((-116, -234), (0, -330), (116, -234)); p.line(T(h), 17 * s, INK); p.line(T(h), 9 * s, hexa('#D9BE86')); return p
 def patch(r, seed=2, n=80): a = np.linspace(0, 2 * np.pi, n, endpoint=False); g = np.random.default_rng(seed).uniform(-1, 1, 6); return np.stack([np.cos(a), np.sin(a)], 1) * (r * (1 + .10 * np.sin(a * 2 + g[0]) + .07 * np.sin(a * 3 + g[1] * 3) + .04 * np.sin(a * 5 + g[2] * 3)))[:, None]
-def sandfloor(p): poly(p, rrect(48, 700, 984, 1840, 26), SOIL, 0); rg = np.random.default_rng(5); [p.line(bez((x, y), (x + 34, y - 8), (x + 74, y), n=8), 3.4, SOILD) for x, y in rg.uniform((70, 730), (890, 1810), (30, 2))]; [p.disc((x, y), r, SOILD) for x, y, r in rg.uniform((60, 712, 2), (970, 1830, 4.4), (90, 3))]
-def openbook(p, x, y, s, a=1.):
-    """a book on its folding stand; its pages carry only lines"""
-    T = lambda q: np.asarray(q, float) * s + [x, y]
-    for sg in (-1, 1): poly(p, T([(sg * 74, 0), (sg * 96, 0), (-sg * 40, -104), (-sg * 60, -96)]), WOOD, 5, a)
-    for sg in (-1, 1): q = np.vstack([bez((0, -70), (sg * 40, -112), (sg * 104, -106), n=12), bez((sg * 104, -168), (sg * 40, -176), (0, -132), n=12)]); poly(p, T(q), WHITE, 5, a); [p.line(T(bez((sg * 12, -122 + i * 15), (sg * 44, -156 + i * 15), (sg * 92, -150 + i * 15), n=10)), 3, SAGE, alpha=a * .7) for i in range(3)]
-    return p
+def sandfloor(p, z=1.):
+    poly(p, rrect(48, 700, 984, 1840, 26), SOIL, 0); rg = np.random.default_rng(5); X = lambda x, y: ((x - 516) * z + 516, (y - 1330) * z + 1330); [p.line(bez(X(x, y), X(x + 34, y - 8), X(x + 74, y), n=8), 3.4 * z, SOILD) for x, y in rg.uniform((70, 730), (890, 1810), (30, 2))]; [p.disc(X(x, y), r * z, SOILD) for x, y, r in rg.uniform((60, 712, 2), (970, 1830, 4.4), (90, 3))]
 def bucketstory(p, t, P):
-    """a dark patch on a floor of sand; feet that run up and all stop short; a bucket, and it is over"""
-    a1, a2, a3, a4 = (S.u(i) for i in (1, 2, 3, 4)); fr = rrect(48, 700, 984, 1840, 26); v = VS; C0 = np.array([-.05, .05]); wet = soft(t, a3 + 1.5, a3 + 2.7); dry = soft(t, a3 + 3.0, a4 + 1.6)
+    """a dark patch on a floor of sand, seen nearer and then from above; the mosque of palm trunks; a bucket, and it is over"""
+    a1, a2, a3, a4 = (S.u(i) for i in (1, 2, 3, 4)); fr = rrect(48, 700, 984, 1840, 26); z = 1 + .55 * (1 - soft(t, -.7, 2.4)); v = View(0, 42, 330 * z, (0, 0, Z), (516, 1330)); C0 = np.array([-.05, .05]); wet = soft(t, a3 + 1.5, a3 + 2.7); dry = soft(t, a3 + 3.0, a4 + 1.6)
     def draw(p):
-        sandfloor(p); fresh = .75 + .25 * soft(t, 0, .8); poly(p, on(v, patch(.52 * fresh) + C0), hexa('#A67A35'), 0, .92 * (1 - wet)); wet < 1 and p.line(on(v, np.vstack([patch(.52 * fresh), patch(.52 * fresh)[:1]]) + C0), 5, hexa('#7A5420'), alpha=1 - wet); wet < 1 and p.line(on(v, patch(.30)[8:30] + C0), 6, hexa('#C99C52'), alpha=.9 * (1 - wet))
+        sandfloor(p, z); fresh = .75 + .25 * soft(t, 0, .8); poly(p, on(v, patch(.52 * fresh) + C0), hexa('#A67A35'), 0, .92 * (1 - wet)); wet < 1 and p.line(on(v, np.vstack([patch(.52 * fresh), patch(.52 * fresh)[:1]]) + C0), 5, hexa('#7A5420'), alpha=1 - wet); wet < 1 and p.line(on(v, patch(.30)[8:30] + C0), 6, hexa('#C99C52'), alpha=.9 * (1 - wet))
         if wet > 0: w = patch(.30 + .72 * wet, 4) * [1.15, 1.] + C0 + np.array([.55 * (1 - wet), 0]); poly(p, on(v, w), mix(BLUE, SOIL, dry), 0, 1 - .85 * dry); dry < .9 and [p.line(on(v, np.vstack([patch(r, 4), patch(r, 4)[:1]]) * [1.15, 1.] + C0), 4, WHITE, alpha=(1 - dry) * .8) for r in ((.30 + ((t * .3 + i * .33) % 1) * .6) * wet for i in range(3))]
-        k = cl(t, a1 + .1, a1 + 1.7)
-        for j, (deg, L) in enumerate(((18, 4), (62, 4), (118, 4), (156, 4), (205, 4), (238, 5), (292, 5), (334, 4))):
-            th = np.radians(deg); d = np.array([np.cos(th), np.sin(th)]); n = np.array([-d[1], d[0]]); n_ = L
-            for i in range(n_): r = .86 + (n_ - 1 - i) * .30 if i < n_ - 1 else .86; sd = 1 if i % 2 else -1; at = C0 + d * [1.12, 1.] * r + n * .085 * sd; al = cl(k * (n_ + 1.4) - j * .06, i, i + .5); al > 0 and prints(p, v, [(at[0], at[1], np.degrees(np.arctan2(-d[0], d[1])), sd)], hexa('#8A6430'), al * (1 - .55 * dry), .25)
-            al = cl(k * (n_ + 1.4) - j * .06, n_ - .6, n_); at = C0 + d * [1.12, 1.] * .86 - n * .085 * (1 if (n_ - 1) % 2 else -1); al > 0 and prints(p, v, [(at[0], at[1], np.degrees(np.arctan2(-d[0], d[1])), -1 if (n_ - 1) % 2 else 1)], hexa('#8A6430'), al * (1 - .55 * dry), .25)
-        s_ = soft(t, a1 + 2.3, a1 + 3.0) * (1 - soft(t, a4, a4 + .5)); s_ > .02 and p.line(on(v, ring((C0[0], C0[1]), .72, -90, 270, 90) * [1., 1.]), 10, RED, s_ if t < a1 + 3.2 else 1, alpha=1 if t < a4 else s_)
-        g = soft(t, a2 + .1, a2 + .7) * (1 - soft(t, a4 + .1, a4 + .6))
-        if g > .02: poly(p, on(v, [(-1.18, 1.58), (-.52, 1.58), (-.52, 1.06), (-1.18, 1.06)]), FILL[MAT], 5, g); q = on(v, [(-1.12, 1.53), (-.58, 1.53), (-.58, 1.11), (-1.12, 1.11)]); p.line(np.vstack([q, q[:1]]), 4, RUGL, alpha=g); m = on(v, [(.86, 1.12)])[0]; openbook(p, m[0], m[1], 1.0, g)
         if t > a3: e = soft(t, a3, a3 + .8); ti = cl(t, a3 + 1.0, a3 + 1.45) ** 2; m = on(v, [(1.32, .0)])[0]; x = m[0] + 420 * (1 - e) - 26 * ti; a_ = -96 * ti; ti > .5 and wet < 1 and None; round_under(p, x - 60 * ti, m[1] + 6, 120 + 60 * ti, 24, .3, 12); y = m[1] - 84 * np.sin(np.radians(-a_)) ; bucket(p, x + 0, y + 0, a_, .92, 1 - wet)
         k4 = cl(t, a4 + .5, a4 + .9); tick(p, on(v, [C0])[0] - [0, 10], 96, k4, GREEN)
-    clip(p, fr, draw); p.line(np.vstack([fr, fr[:1]]), 7); S.words(p, t, 236, size=112 if t < a1 - .1 else 104, src='desert man' if t < a1 - .1 else 'jumped up' if t < a2 - .1 else 'what a mosque is for' if t < a4 - .1 else None, bottom=660)
+    clip(p, fr, draw); p.line(np.vstack([fr, fr[:1]]), 7); m = soft(t, a1 - .28, a1 + .06) * (1 - soft(t, a3 - .3, a3 + .04)); place(p, t - a1 + .35, 'mosque', (48, 700, 984, 1840), 'day', a=m)  # while the Prophet speaks: the mosque from outside, nobody and nothing that stands for anybody
+    S.words(p, t, 236, size=112 if t < a1 - .1 else 104, src='desert man' if t < a1 - .1 else 'jumped up' if t < a2 - .1 else 'what a mosque is for' if t < a4 - .1 else None, bottom=660)
 def hanger(p, x, y): p.line([(x, y - 34), (x, y)], 7); p.disc((x, y - 40), 11, INK); p.disc((x, y - 40), 6, GOLD)
 def entrance(p, t, P):
     """the door from the front, three hooks, a shelf; one more pair of shoes is pushed in"""

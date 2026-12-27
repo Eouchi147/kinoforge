@@ -39,7 +39,7 @@ def pillow(p, t, P):
         for x0, y0, x1, y1 in ((90, 1560, 420, 1640), (700, 1600, 1010, 1540), (60, 760, 170, 830)): p.line(bez((x0, y0), ((x0 + x1) / 2, y0 - 40), (x1, y1)), 4, hexa('#A9AFC2'))
         p.line([(0, 700), (W, 700)], 7)
     once(p, 'bed', bed); grey = hexa('#8B8F9E'); c0, l0, c1, l1 = mix(BLACK, grey, n), mix(BLACKL, grey * .82, n), mix(PALE, grey, n), mix(PALED, grey * .82, n)
-    for x, w, c, l in ((470, -70, c0, l0), (636, 60, c1, l1)): q = bez((x, 1240), (x + w, 1390), (x - w * .2, 1500), (x + w * .9, 1630)); p.line(q + [7, 9], 26, INK, alpha=.22); thread(p, q, 24, c, l)
+    for x, w, c, l in ((470, -70, c0, l0), (636, 60, c1, l1)): q = np.vstack([[(x - w * .5, 860)], bez((x, 1240), (x + w, 1390), (x - w * .2, 1500), (x + w * .9, 1630))]) + [0, 330 * (1 - soft(t, -.5, 1.9 if w < 0 else 2.2))]; p.line(q + [7, 9], 26, INK, alpha=.22); thread(p, q, 24, c, l)
     def cushion(p):
         q = np.vstack([bez((150, 830), (520, 786), (910, 826)), bez((910, 826), (962, 1040), (926, 1270)), bez((926, 1270), (520, 1316), (140, 1276)), bez((140, 1276), (96, 1050), (150, 830))]); poly(p, q + [14, 22], INK, 0, .26); shaded(p, q, WHITE, hexa('#8D95B8'), light=(-.3, -.8), depth=300, most=.4, line=8)
         for u in (.16, .5, .84): x = 150 + 760 * u; p.line(bez((x, 828 - 14 * np.sin(np.pi * u)), (x + 8, 1050), (x - 4, 1280 + 12 * np.sin(np.pi * u))), 26, hexa('#C5CBE0')); p.line(bez((x, 828 - 14 * np.sin(np.pi * u)), (x + 8, 1050), (x - 4, 1280 + 12 * np.sin(np.pi * u))), 5, SAGE)

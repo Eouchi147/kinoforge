@@ -1,5 +1,5 @@
-"""how-umrah: one large folded map, three fields by three. Every step is a field; the footprints that begin with a mother run on over the folds, and the page follows them to the right, down, left, up.
-Second ink: turquoise. The surprise: the first field comes back at the end, and the seven lines of footprints are now a river of people, with water shining in the middle. Hagar is never drawn: only her footprints and an empty water skin."""
+"""how-umrah: one large folded map, three fields by three. Every step is a field; the dashed route that begins with a mother runs on over the folds, and the page follows them to the right, down, left, up.
+Second ink: turquoise. The surprise: the first field comes back at the end, and the seven lines of the route are now a river of people, with water shining in the middle. Hagar is never drawn and nothing stands for her: only the route on the map and an empty water skin."""
 from more import *
 inks(second='#1F7F86', paper='#F4EDDB', mat='#2C8A8C', matline='#14545A'); TURN = 1.1; S = Script('how-umrah', 15, hold={0: .5, 1: .6, 2: 1.3, 5: .4, 6: .9, 7: 1.4, 13: 1.8, 14: 2.2}); BODY = Body; Z = FLOOR
 SAND, ROCK, ROCKD, ROCKL, PLUM, CLAY = (hexa(c) for c in ('#EAD8AC', '#D2A978', '#A06E43', '#EBCB9C', '#7D5A86', '#B4603C')); MARBLE, MARBLED = hexa('#EDE9DC'), hexa('#B9B29C'); BLACK, BLACKD = hexa('#2B2A28'), hexa('#0D0C0B'); LAND = hexa('#F1E6C8'); CROWD = [WHITE, WHITE, hexa('#E9E2D0'), hexa('#8FB7B4'), hexa('#B79ABD'), hexa('#D9A56A'), hexa('#7F93AE')]
@@ -19,15 +19,19 @@ def land(p, i):
     for _ in range(9): a, w, ph = rg.uniform(0, 6.28), rg.uniform(1.6, 6.2), rg.uniform(0, 6.28); f += np.sin((np.cos(a) * X + np.sin(a) * Y) * w + ph) / w ** .7
     f *= 3.1; gy, gx = np.gradient(f); g = np.hypot(gx, gy) + 1e-5; d = np.abs(f - np.round(f)) / g; big = np.round(f) % 4 == 0; al = np.clip(np.where(big, 1.9, 1.2) - d, 0, 1) * np.clip((y - 650) / 120, 0, 1) * np.where(big, .30, .20); p.C = (p.C * (1 - al[..., None]) + SAGE * al[..., None]).astype(f32); e = np.minimum(np.minimum(x, W - x), np.minimum(y, HT - y)); p.C = (p.C * (1 - .05 * np.exp(-e / 26.))[..., None] * (1.012 if (c + r) % 2 else .994)).astype(f32); return p
 def field(p, i, more=None, key=''): return once(p, f'land{i}{key}', lambda q: (land(q, i), more and more(q)))
-def trail(p, pts, k=1., L=60, col=None, step=64, a=1.):
-    """footprints on the map along a line on the page, as far as k"""
-    P_ = np.asarray(pts, float); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(P_, axis=0), axis=1))]; at = lambda t: np.array([np.interp(t, d, P_[:, j]) for j in (0, 1)]); col = SAGE if col is None else col; sd = 1
+DASH = np.array([(-.5, 0), (-.46, -.13), (-.36, -.18), (.36, -.18), (.46, -.13), (.5, 0), (.46, .13), (.36, .18), (-.36, .18), (-.46, .13)])  # one dash of a route on a map
+def trail(p, pts, k=1., L=38, col=None, step=60, a=1.):
+    """the route on the map, in dashes along a line on the page, as far as k (never footprints: she and the words of God share these pages)"""
+    P_ = np.asarray(pts, float); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(P_, axis=0), axis=1))]; at = lambda t: np.array([np.interp(t, d, P_[:, j]) for j in (0, 1)]); col = SAGE if col is None else col
     for t in np.arange(step * .4, d[-1], step):
         al = float(np.clip((k * (d[-1] + 90) - t) / 40, 0, 1)) * a
-        if al > .02:
-            u = unit(at(min(t + 6, d[-1])) - at(max(t - 6, 0))); n = np.array([-u[1], u[0]]); c = at(t) + n * 13 * sd
-            for q in foot(L, sd): poly(p, c + q[:, :1] * n - q[:, 1:] * u, col, 0, al)
-        sd = -sd
+        if al > .02: u = unit(at(min(t + 6, d[-1])) - at(max(t - 6, 0))); n = np.array([-u[1], u[0]]); poly(p, at(t) + DASH[:, :1] * L * u + DASH[:, 1:] * L * n, col, 0, al)
+    return p
+def prints(p, view, at, col, a=1., L=.42, z=FLOOR, line=0):
+    """the same dashes lying on the ground between the hills: at = [(x, y, heading, side)] of track(); all of them in one line"""
+    for i, (x, y, h, sd) in enumerate(at):
+        r = np.radians(h); u = np.array([np.sin(r), -np.cos(r)]); n = np.array([-u[1], u[0]]); al = a[i] if np.ndim(a) else a
+        if al > .01: poly(p, on(view, np.array([x, y]) + DASH[:, :1] * L * u + DASH[:, 1:] * L * .8 * n, z), col, line, al)
     return p
 curve = lambda *P_: np.vstack([bez(P_[i], P_[i + 1], P_[i + 2], n=30) for i in range(0, len(P_) - 2, 2)])
 # ---- the two hills and the valley between them
@@ -55,7 +59,7 @@ def pool(p, t, g, shine=0.):
     if g <= .01: return p
     a = np.linspace(0, 2 * np.pi, 80, endpoint=False); r = (1 + .06 * np.sin(a * 3 + 1) + .04 * np.sin(a * 5)) * g; O = lambda k: on(VH, np.stack([np.cos(a) * r * 1.62 * k, np.sin(a) * r * 1.35 * k - .1], 1), 0); poly(p, O(1.10), hexa('#C9A56C'), 0, .8); poly(p, O(1.), BLUE, 6)
     for j in range(3): k = (t * .36 + j / 3) % 1; q = O(.12 + .80 * k); p.line(np.vstack([q, q[:1]]), 5, WHITE, alpha=.9 * np.sin(np.pi * k))
-    c = O(1.).mean(0); g > .5 and splash(p, c, t, 46 * g, 7); [(p.line([(x - 17 * z, y), (x + 17 * z, y)], 6, c2), p.line([(x, y - 26 * z), (x, y + 26 * z)], 6, c2)) for i, (dx, dy) in enumerate(((-98, -14), (86, 26), (-34, 48), (52, -44), (-70, 22), (112, -10))) for z in [shine * max(np.sin(t * 2.1 + i * 1.9), 0) ** 2] if z > .08 for x, y, c2 in [(c[0] + dx, c[1] + dy, WHITE if i % 2 else hexa('#FFE9A8'))]]; return p
+    c = O(1.).mean(0); g > .5 and splash(p, c, t, 46 * g, 7); [p.line(bez((x - 30 * z, y + 3), (x, y - 5), (x + 30 * z, y + 3), n=8), 7, c2) for i, (dx, dy) in enumerate(((-98, -14), (86, 26), (-34, 48), (52, -44), (-70, 22), (112, -10))) for z in [shine * max(np.sin(t * 2.1 + i * 1.9), 0) ** 2] if z > .08 for x, y, c2 in [(c[0] + dx, c[1] + dy, WHITE if i % 2 else hexa('#FFE9A8'))]]; return p
 def pawn(p, x, y, h, col, lw=2.6, head=INK, a=1.): w = h * .21; poly(p, [(x - w, y), (x + w, y), (x + w * .92, y - h * .52), (x + w * .45, y - h * .68), (x - w * .45, y - h * .68), (x - w * .92, y - h * .52)], col, lw, a); p.disc((x, y - h * .82), h * .155 + lw * .5, INK, alpha=a); head is not INK and p.disc((x, y - h * .82), h * .155 - lw * .4, head, alpha=a); return p
 def skin(p, x, y, s=1.):
     """an empty water skin: flat, its mouth open"""
@@ -64,10 +68,10 @@ def bird(p, x, y, s, f, d=1):
     """a small bird in the air, seen a little from above: one wing on each side of it; f = its wings, -1 to 1"""
     T = lambda q: np.asarray(q, float) * [d * s, s] + [x, y]; w = lambda k, c, L: poly(p, T(np.vstack([bez((22, k * 6), (24, k * L * .62), (-34, k * L), n=12), bez((-34, k * L), (-16, k * L * .50), (-20, k * 7), n=12)])), c, 3.6); w(-1, hexa('#5D7F86'), 74 + 16 * f); poly(p, T(np.vstack([bez((50, 0), (34, -13), (0, -11), n=10), bez((0, -11), (-34, -7), (-74, -15), n=8), [(-60, 0)], bez((-74, 13), (-34, 8), (0, 11), n=8), bez((0, 11), (34, 13), (50, 0), n=8)])), WHITE, 3.6); w(1, SAGE, 66 - 18 * f); p.disc(T([(35, -3)])[0], 3 * s, INK); return p
 def ran(p, t, P):
-    """seven lines of footprints between two bare hills; an empty water skin; then water"""
+    """seven dashed lines of the route between two bare hills; an empty water skin; then water"""
     a1, a2 = S.u(1), S.u(2); d = S.u(3) - .35 - TURN / 2; w = take_words(S, 2); T7 = a1 - .15; at = min((t + .42) / (T7 + .42), 1) * 7; m = int(min(at + 1e-6, 7)); W0 = a2 + .15; g = grow(cl(t, W0, W0 + 1.0)) if t > W0 else 0
-    def base(q): valley(q); [prints(q, VH, track(lane(i), .74, .14), SAGE, 1, .60, 0) for i in range(m)]
-    field(p, 0, base, m); m < 7 and [prints(p, VH, tr, SAGE, [cl(at - m, j / len(tr) * .92, j / len(tr) * .92 + .10) for j in range(len(tr))], .60, 0) for tr in [track(lane(m), .74, .14)]]; pool(p, t, g)
+    def base(q): valley(q); [prints(q, VH, track(lane(i), .74, 0), SAGE, 1, .42, 0) for i in range(m)]
+    field(p, 0, base, m); m < 7 and [prints(p, VH, tr, SAGE, [cl(at - m, j / len(tr) * .92, j / len(tr) * .92 + .10) for j in range(len(tr))], .42, 0) for tr in [track(lane(m), .74, 0)]]; pool(p, t, g)
     wk = soft(t, w[5] - .1, w[5] + .9) if len(w) > 6 else 0
     if wk > 0:
         for i in range(7):
@@ -234,7 +238,7 @@ def hair(p, t, P):
 _rv = {}
 def river(p, t, P):
     """the first field again: where one mother ran, a river of people, and the water in the middle"""
-    def base(q): valley(q); [prints(q, VH, track(lane(i), .74, .14), SAGE, .8, .60, 0) for i in range(7)]; trail(q, curve((1010, 1980), (1010, 1820), (980, 1700), (960, 1620), (930, 1520)))
+    def base(q): valley(q); [prints(q, VH, track(lane(i), .74, 0), SAGE, .8, .42, 0) for i in range(7)]; trail(q, curve((1010, 1980), (1010, 1820), (980, 1700), (960, 1620), (930, 1520)))
     field(p, 8, base); pool(p, t, 1., soft(t, .8, 2.)); n = 1500
     if 'r' not in _rv: rg = np.random.default_rng(31); _rv['r'] = rg.integers(0, 7, n), rg.uniform(0, 1, n), rg.normal(0, .25, n), rg.uniform(.10, .16, n), rg.integers(0, 7, n)
     l, u0, j, sp, c = _rv['r']; N = int(n * (.12 + .88 * soft(t, .2, 2.4))); l, u0, j, sp, c = l[:N], u0[:N], j[:N], sp[:N], c[:N]; s = np.where(l % 2 == 0, 1, -1); u = (u0 + sp * t) % 1; x = s * (-3.3 + 6.6 * u); y = np.array(LY)[l] + j; r = np.hypot(x / 1.85, (y + .1) / 1.6); y = np.where(r < 1, -.1 + np.sign(y + .1 + 1e-6) * 1.6 * np.sqrt(np.maximum(1 - (x / 1.85) ** 2, 0)), y); Q = on(VH, np.stack([x, y], 1), 0); x0, y0 = 160, 960; m = np.zeros((560 * SS, 760 * SS), np.uint8); D = lambda R_, sel, col, dy=0: (m.fill(0), [cv2.circle(m, (int((a - x0) * SS * 8), int((b + dy - y0) * SS * 8)), int(R_ * SS * 8), 255, -1, cv2.LINE_AA, 3) for a, b in Q[sel]], p.stamp(m, col, (x0, y0))); o = np.argsort(Q[:, 1]); D(6.6, slice(None), INK, -5); [D(4.6, c == k, CROWD[k], -5) for k in range(7)]; hills_on(p); S.words(p, t, 236, src='3364', bottom=650)
