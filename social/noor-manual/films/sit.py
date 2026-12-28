@@ -2,6 +2,7 @@
 The surprise: the chair itself, first in pieces like in the leaflet of a furniture shop, puts itself together on the prayer carpet."""
 from kit import *
 from manual import HAIR
+from places import place
 inks(second='#1F6F78', paper='#F6EFDF', mat='#2E7F86', matline='#134349'); FILL[HAIR], DOT[HAIR] = hexa('#CFCBBD'), hexa('#8F8C80'); FILL[THING], DOT[THING] = hexa('#C98F55'), hexa('#7A4A22'); FILL[THING2], DOT[THING2] = hexa('#E3C08F'), hexa('#8A5A2E'); MOVE = booklet; TURN = .85
 S = Script('how-sit', 13, hold={1: .3, 7: .5, 10: .3, 12: 1.3}); BODY = Body; Z = FLOOR; VIEW = (292, 8)
 def wire(p):
@@ -15,16 +16,15 @@ def chair_(p, v, off=0., dy=0., dx=0.):
     B((0, .07, SEAT - .018), (.46, .46, .036), THING2, (0, 0, .17)); [B((0, .275, SEAT + z), (.37, .022, .075), THING2, (0, .06, .31 + .06 * i)) for i, z in enumerate((.17, .29, .41))]; return p
 def rug(p, v, y=(-1.15, .42), h=.42): carpet(p, v, Z, y, h); return p
 def table(p, v, dy=0.): c = (.52, -.10 + dy); [p.box(v, (c[0] + x, c[1] + y, Z + .385), (.04, .04, .77), THING) for x in (-.15, .15) for y in (-.27, .27)]; return p.box(v, (*c, Z + .786), (.40, .66, .032), THING2)
-def stick(p, a, b):
-    """a walking stick, its rubber foot at b, leaning with its handle at a"""
-    a, b = np.array(a, float), np.array(b, float); u = unit(b - a); n = np.array([-u[1], u[0]]); h = np.vstack([a + n * 74 + u * 34, bez(a + n * 74 + u * 10, a + n * 70 - u * 44, a + n * 34 - u * 44), bez(a + n * 34 - u * 44, a - u * 44, a + u * 10), [b]]); p.line(h, 27, INK); p.line(h, 15, hexa('#8A5A2E')); return p.line([b - u * 26, b], 25, INK)
 def broken(p, t, P):
-    wire(p); S.words(p, t, 220, size=112, src=None if t < S.u(1) - .1 else 'sit; if you cannot'); v = View(322, 21, 640, (0, -.02, Z + .30), (450, 1385)); rug(p, v, (-.80, .52)); p.press(k=v.k); k = 1 - soft(t, .5, 2.3); chair_(p, v, k); p.press(5.4, 3.6, k=v.k)
+    wire(p); S.words(p, t, 220, size=112, src=None); v = View(322, 21, 640, (0, -.02, Z + .30), (450, 1385)); rug(p, v, (-.80, .52)); p.press(k=v.k); k = 1 - soft(t, .5, 2.3); chair_(p, v, k); p.press(5.4, 3.6, k=v.k)
     if k > .04:
         for x in (-.20, .20):
             for y in (-.13, .27): a = v(np.array([[x, y, SEAT - .03], [x, y + (.06 * k if y > 0 else 0), SEAT + .17 * k - .03 if y < 0 else SEAT + .31 * k]]))[:, :2]; p.line([a[0], a[1]], 5, RED, min(k * 3, 1), dash=(14, 11))
-    e = soft(t, 2.2, 2.7); e > 0 and stick(p, v(np.array([[-.27, .02, SEAT + .20]]))[0][:2] + [-140 * (1 - e), 0], v(np.array([[-.42, -.18, Z + .01]]))[0][:2] + [-60 * (1 - e), 0])
-    m = v(np.array([[.0, -.90, Z], [.0, -1.12, Z]]))[:, :2]; g = soft(t, S.u(1) - .2, S.u(1) + .4); arc(p, m, RED, 13, g, 46); g > .9 and house(p, m[1] + unit(m[1] - m[0]) * 70, 46)
+    m = v(np.array([[.0, -.90, Z], [.0, -1.12, Z]]))[:, :2]; g = soft(t, 1.7, 2.2); arc(p, m, RED, 13, g, 46); g > .9 and house(p, m[1] + unit(m[1] - m[0]) * 70, 46)
+def village(p, t, P):
+    """the line about the Prophet and the man who asked him: the clay houses of Madinah, nobody and nothing that stands for anybody"""
+    wire(p); S.words(p, t, 220, size=112, src='sit; if you cannot'); fr = rrect(96, 720, 1014, 1820, 26); place(p, t + .3, 'village', (96, 720, 1014, 1820), 'day'); p.line(np.vstack([fr, fr[:1]]), 7)
 def bed(p, x, y, w, h, s=1.):
     """a bed from above: frame, sheet, pillow"""
     poly(p, rrect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, 26 * s), hexa('#C98F55'), 6 * s ** .5); poly(p, rrect(x - w / 2 + 20 * s, y - h / 2 + 34 * s, x + w / 2 - 20 * s, y + h / 2 - 18 * s, 20 * s), WHITE, 4); return shaded(p, rrect(x - w * .37, y - h / 2 + 50 * s, x + w * .37, y - h / 2 + 238 * s, 44 * s), hexa('#DCE9E6'), SAGE, depth=150 * s, pitch=8, line=4.5)
@@ -83,5 +83,5 @@ def ledger(p, t, P):
     for r in range(ch, R):
         g = soft(t, .9 + (r - ch) * (a12 - 1.) / 2.2, 1.4 + (r - ch) * (a12 - 1.) / 2.2)
         if g > 0: v = View(322, 14, 116 * g, (0, .05, Z + .42), (168, y0 + (r + .52) * dy)); chair_(p, v); p.press(3.4, 2.2, k=v.k)
-STEPS = S.steps([(0, broken), (2, ways), (4, up), (5, seated), (6, lean), (8, floor), (9, asleep), (11, ledger)]); BACK, HOME = S.end + .2, 1.6; TOTAL = round(BACK + HOME + 2.1, 2)
+STEPS = S.steps([(0, broken), (1, village), (2, ways), (4, up), (5, seated), (6, lean), (8, floor), (9, asleep), (11, ledger)]); BACK, HOME = S.end + .2, 1.6; TOTAL = round(BACK + HOME + 2.1, 2)
 def COVER(p): wire(p); return __import__('kit').COVER(p)

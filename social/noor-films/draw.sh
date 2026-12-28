@@ -21,7 +21,8 @@ if [ -s "../noor-films/parts/$e-$f.json" ]; then  # only the changed stretches a
   python3 - "$P" "$d" "$o" "$p" <<'Q'
 import json, os, subprocess, sys
 P, d, o, p = json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3], int(sys.argv[4]); I, F, k = ['-i', d + '/old.mp4'], [], 0; olds = [c for c in P['cut'] if c[0] == 'old']; pad = 'scale=1080:1920,format=yuv420p,setsar=1'
-F.append(f"[0:v]fps={P['fps']},{pad},split={len(olds)}" + ''.join(f'[s{i}]' for i in range(len(olds)))); L = []; i = 0
+L = []; i = 0
+if olds: F.append(f"[0:v]fps={P['fps']},{pad},split={len(olds)}" + ''.join(f'[s{i}]' for i in range(len(olds))))  # nothing kept: the old film is not read
 for j, (w, x, y) in enumerate(P['cut']):
     if w == 'old': F.append(f'[s{i}]trim=start_frame={x}:end_frame={y},setpts=PTS-STARTPTS[v{j}]'); i += 1; L.append(f'[v{j}]'); continue
     for n in range(p):
