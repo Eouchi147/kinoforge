@@ -100,7 +100,7 @@ def sound(path):  # loudness every 10 ms, to cut where it is quietest
     a = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', path, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32); return np.sqrt((a[:len(a) // 160 * 160].reshape(-1, 160) ** 2).mean(1))
 def quiet(e, t, r=.14): a, b = max(0, int((t - r) * 100)), int((t + r) * 100); return (a + int(np.argmin(np.convolve(e, np.ones(5) / 5, 'same')[a:b]))) / 100 if e is not None and len(e[a:b]) else t
 READER = 'aaqib'  # who recites: heard/aaqib-<verse>.json holds when he says each word
-START = {'043013': 12.775, '017024': 6.45, '020025': 1.015}  # the prayer begins inside his breath: the sound starts at the quietest moment just before its first letter
+START = {'043013': 12.775, '017024': 6.8, '020025': 1.015}  # the prayer begins inside his breath: the sound starts at the quietest moment just before its first letter
 LEAD = {'002201': 'وَمِنْهُم مَّن يَقُولُ|But among them|is he who says,', '025074': 'وَٱلَّذِينَ يَقُولُونَ|And those who say,'}  # words of the verse before the prayer that he says in the same breath: they are heard, and shown below the glass
 TAIL = {'025074': ('وجعلنا', 'وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا|and make us an example|for the righteous.')}  # and words after it
 PACE = .88  # the speaker, a little slower: people say it with him. A reciter is never slowed, cut inside or stopped before the end of his verse
