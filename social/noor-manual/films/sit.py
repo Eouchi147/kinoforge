@@ -10,9 +10,9 @@ def wire(p):
     for y in range(66, HT, 118): p.disc((30, y), 13, hexa('#4A4636')); p.disc((30, y + 34), 13, hexa('#4A4636')); [(p.line(bez((-8, y - 6 + e), (22, y - 22 + e), (30, y + e)), 11, INK), p.line(bez((-8, y - 6 + e), (22, y - 22 + e), (30, y + e)), 5, hexa('#D9D6C8'))) for e in (0, 34)]
     return p
 def chair_(p, v, off=0., dy=0., dx=0.):
-    """a plain wooden chair in eleven pieces. off = how far they are pulled apart"""
+    """a plain wooden chair in eleven pieces. off = how far they are pulled apart (the rungs stay between their legs: pulled out sideways they lay across a leg like a cross)"""
     B = lambda c, s, part, o: p.box(v, np.array(c, float) + [dx, dy, 0] + np.array(o, float) * off, s, part); w = .20; h = SEAT - Z - .036
-    for x in (-w, w): B((x, -.13, Z + h / 2), (.040, .040, h), THING, (0, 0, 0)); B((x, .27, Z + h / 2), (.040, .040, h), THING, (0, 0, 0)); B((x, .07, Z + .17), (.026, .36, .030), THING, (.26 * np.sign(x), 0, 0)); B((x, .275, SEAT + .235), (.036, .032, .47), THING, (0, .06, .31))
+    for x in (-w, w): B((x, -.13, Z + h / 2), (.040, .040, h), THING, (0, 0, 0)); B((x, .27, Z + h / 2), (.040, .040, h), THING, (0, 0, 0)); B((x, .07, Z + .17), (.026, .36, .030), THING, (0, 0, 0)); B((x, .275, SEAT + .235), (.036, .032, .47), THING, (0, .06, .31))
     B((0, .07, SEAT - .018), (.46, .46, .036), THING2, (0, 0, .17)); [B((0, .275, SEAT + z), (.37, .022, .075), THING2, (0, .06, .31 + .06 * i)) for i, z in enumerate((.17, .29, .41))]; return p
 def rug(p, v, y=(-1.15, .42), h=.42): carpet(p, v, Z, y, h); return p
 def table(p, v, dy=0.): c = (.52, -.10 + dy); [p.box(v, (c[0] + x, c[1] + y, Z + .385), (.04, .04, .77), THING) for x in (-.15, .15) for y in (-.27, .27)]; return p.box(v, (*c, Z + .786), (.40, .66, .032), THING2)

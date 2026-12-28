@@ -2,9 +2,9 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 28 Dec 2026, 18:20 UTC.
+State 28 Dec 2026, 20:10 UTC.
 - **Say It Right (Arabic pronunciation) is dropped by Sam (28 Dec): draw, record and post nothing of it;** its texts lie in `social/noor-launch/dropped/`.
-- Posting: one approved film a day, `social/noor-launch/manifest.json`; the calendar in `captions/` is set to 24 Mar 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec after eight clean private tests; YouTube blocked the others. Of the 38 approved films with a verse 26 are back on the calendar with his recitation; 12 stay `held:` until their new picture is drawn and looked at; a finished film over a minute goes through `noor-launch/private.json` first.
+- Posting: one approved film a day, `social/noor-launch/manifest.json`; the calendar in `captions/` is set to 24 Mar 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec after eight clean private tests; YouTube blocked the others. Of the 38 approved films with a verse 28 are back on the calendar with his recitation; 12 stay `held:` until their new picture is drawn and looked at; a finished film over a minute goes through `noor-launch/private.json` first.
 - Finished with sound: The Story 36, Creations of Allah (new) 10, The Names 28, Tonight's Juz 29, Myth or Truth 33 and the older ones of the other series. Sam marks them on five films pages.
 - The Story: the painted storybook look (`social/noor-tales/`) is approved by Sam (28 Dec); the old engraved films are refused and never posted. All 40 scripts are written in the clear way and the pictures of all 40 are drawn, covers and sound plans are ready; their voices wait for the free limit of 29 Dec, their verses for the reciter test (`tale.py` lays Aaqib Azeez now).
 - Clear telling: 284 scripts rewritten on 28 Dec (names for everybody), also 15 films of The Thread; 1,246 narrated parts must be recorded again (`social/noor-films/clear/todo.json`), so the finished films of those scripts keep the old words until then. Ten approved films without a recitation are planned for 10 to 23 Jan.

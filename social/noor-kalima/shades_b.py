@@ -187,16 +187,15 @@ class lamp(Win):
     STEP = 2850
     def rest(s):
         h = s.STEP // s.SC; s.m = np.zeros((h, s.w), np.uint8); s.m[:] = 196; s.y0 = -s.SO; X0, X1, c, w = 60, 2140, 1100., 2080.; A = lambda y, r: np.vstack([[(c + r, y + 2300)], [(c + r * np.cos(a), y + 1000 - 960 * np.sin(a) ** .72 * (1 - .10 * abs(np.cos(a)))) for a in np.linspace(0, np.pi, 41)], [(c - r, y + 2300)]])
-        s.poly(A(260, w / 2), 0); g = 172; Y0, Y1 = 300, 1290  # the screen fills the head of the arch: balls joined by turned rods; under it the arch is open
+        s.poly(A(260, w / 2), 0); g = 172; Y0, Y1 = 300, 1290  # the screen fills the head of the arch: turned rods; under it the arch is open
         for j in range(-1, 8):
             y = 390 + j * g
             if y > Y1 + 10: continue
             for i in range(-7, 8):
                 x = c + i * g
-                for a, b in (((x, y), (x + g, y)), ((x, y), (x, y + g))):
-                    if b[1] > Y1 + 60: continue
+                for a, b in (((x, y), (x, y + g)),):  # turned rods standing upright, none across: with rods both ways the light was a grid full of crosses, and the words were hard to read on it
+                    if b[1] > Y1 + 200: continue
                     a, b = np.array(a), np.array(b); v = np.linspace(0, 1, 15); s.ribbon(a + (b - a) * v[:, None], 15 + 21 * np.exp(-((v - .5) / .13) ** 2) + 9 * np.exp(-((v - .28) / .05) ** 2) + 9 * np.exp(-((v - .72) / .05) ** 2), 235)
-                s.dot((x, y), 41, 240); s.dot((x, y), 9, 90)
         s.ribbon(np.array([(X0 - 60, Y1 + 90.), (X1 + 60, Y1 + 90)]), np.full(2, 66), 245); out = np.full_like(s.m, 196); m, s.m = s.m, np.zeros_like(s.m); s.poly(A(260, w / 2)); k = s.m.astype(np.float32) / 255; s.tile = cv2.GaussianBlur(m * k + out * (1 - k), (0, 0), 2.6).astype(np.float32) / 255
         y = (np.arange((s.PH + 2 * s.SO) // s.SC) * s.SC - s.SO)[:, None]; x = (np.arange(s.w) * s.SC - s.SO)[None]; f = ((y - 1500) / s.STEP + .5) % 1 - .5; s.LIGHT = (.86 + .33 * np.exp(-((x - 1100) / 780.) ** 2 - (f * s.STEP / 900.) ** 2)).astype(np.float32); s.tint((1., .93, .775))
     def flame(s, t): return .5 * np.sin(6.1 * t + 1.7 * np.sin(1.3 * t)) + .3 * np.sin(9.7 * t + 2 * np.sin(2.1 * t)) + .2 * np.sin(15.1 * t), np.sin(1.05 * t + .8 * np.sin(.43 * t)), .5 * np.sin(1.7 * t + 1) + .5 * np.sin(.61 * t)

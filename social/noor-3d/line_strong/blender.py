@@ -29,8 +29,8 @@ def surface(t, head):
     if x > 0: a = np.cos(ang - head)[None]; e = math.exp(-x / 1.75); Z += e * (.0074 * math.sin(8.6 * x) * j1(3.83 * rr)[:, None] * a + .0016 * math.sin(14.5 * x + .4) * (j0(5.52 * rr) - j0(5.52))[:, None] * (1 - rr[:, None] ** 6) + .0009 * math.exp(-x) * math.sin(27 * x) * j0(11.8 * rr)[:, None] * (1 - rr[:, None] ** 8))
     return Z
 def build(bpy, ctx):
-    K = Kit(bpy); S = dict(K=K); K.world('#6a4a4e', .16); K.box('table', (2.6, 3.0, .05), tile(K, 'wood', 'brown_planks_03', .9, '#b07a5c', bump=.7, coat=.12), .006, loc=(0, .3, -.025))
-    bay(K, 2.6, (-.95, 1.0), (-.05, 1.75), [(.0, '#ffb14e'), (.25, '#ff8f45'), (.5, '#e8624a'), (.78, '#8e4a63'), (1., '#4a3a66')], 1.5, (4, 3), tile(K, 'wall', 'worn_plaster_wall', 2.2, '#7d4a3c', rough=.95), '#24130e', .055, glow=(26., '#ff9a5c'))
+    K = Kit(bpy); S = dict(K=K); K.world('#6a4a4e', .16); K.box('table', (2.6, 3.0, .05), tile(K, 'wood', 'brown_planks_03', .9, '#b07a5c', bump=.7, coat=0), .006, loc=(0, .3, -.025))
+    bay(K, 2.6, (-.95, 1.0), (-.05, 1.75), [(.0, '#ffb14e'), (.25, '#ff8f45'), (.5, '#e8624a'), (.78, '#8e4a63'), (1., '#4a3a66')], 1.5, (4, 1), tile(K, 'wall', 'worn_plaster_wall', 2.2, '#7d4a3c', rough=.95), '#24130e', .055, glow=(26., '#ff9a5c'))
     K.sun((-.20, -1, -.235), 5.5, '#ff9446', .012); K.area((-.9, -1.1, .8), (-.1, .1, .04), .9, 3.2, '#c79a86')
     g = clear(K, 'glass', '#ffffff', 1.47); w = clear(K, 'water', '#fffdf6', 1.333); e = S['e'] = K.empty('gl'); z0 = .013
     K.lathe('glass', [(0, .0), (R - .004, 0), (R - .001, .0015), (R, .006), (R, HG - .0008), (R - .0005, HG), (R - TH + .0005, HG), (R - TH, HG - .0008), (R - TH, z0 + .005), (R - TH - .004, z0), (0, z0)], g, 160, par=e)
