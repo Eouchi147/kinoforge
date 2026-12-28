@@ -4,7 +4,8 @@ youtube: Is Friday a day off?
 approved: no
 day: 2027-04-01
 seconds: 77.63
-reciter: Ali al-Hudhaify
+cover_at: 75.6
+reciter: Aaqib Azeez
 tags: Islam Friday Quran Work MythOrTruth
 [short]
 The Prophet ﷺ was still speaking when the food caravan came in.

@@ -1,7 +1,7 @@
 """how-two: one whole prayer of two cycles. The manual is one long folded strip that passes from right to left; a row of nine small figures along its foot shows where we are. Second ink: burgundy.
 The surprise: the closed manual opens by itself into the nine drawings, and at the end folds back into its cover, with dawn in a small window."""
 from kit import *
-inks(second='#8C2F3B', paper='#F6EEDF', mat='#C9953F', matline='#6E4A17'); TURN = .9; S = Script('how-two', 25, secs={6: 29.6}, hold={1: .4, 5: .3, 15: .3, 23: .8, 24: 1.4}); BODY = Body; Z = FLOOR; FILL[PANTS], DOT[PANTS] = hexa('#6B4A52'), hexa('#3A2229')
+inks(second='#8C2F3B', paper='#F6EEDF', mat='#C9953F', matline='#6E4A17'); TURN = .9; S = Script('how-two', 25, secs={6: 47.1}, hold={1: .4, 5: .3, 15: .3, 23: .8, 24: 1.4}); BODY = Body; Z = FLOOR; FILL[PANTS], DOT[PANTS] = hexa('#6B4A52'), hexa('#3A2229')
 def MOVE(a, b, x, n):
     """the strip is pulled on by one fold: the crease between two drawings catches the light"""
     if x < 1e-4: return a
@@ -60,7 +60,7 @@ def lift(p, t, P):
         [drop(p, (e[0] + dx, e[1] + 34 + 130 * ((t * .9 + i * .37 + (q == 'L') * .2) % 1)), 10) for i, dx in enumerate((-16, 14))] if f and g < .3 else None
     foot(p, P, range(9) if t > S.u(4) - .1 else (0,), t - S.u(4) if t > S.u(4) - .1 else t)
 def book(p, t, P): poses(P); S.words(p, t, 230, n=2, src='opening' if S.of('opening') else None); side_view(p, P, folded(P)); e = V1(np.array([[0, P.joint('head')[1] - .10, .80], [0, -.92, Z + .01]]))[:, :2]; p.line(e, 6, SAGE, soft(t, .3, .9), dash=(20, 14)); p.disc(e[1], 11, SAGE) if t > .9 else None; foot(p, P, (0,), t)
-COUNT = (4, 4, 2, 4 - 1, 4, 3, 9); AT = (0, 3.68, 7.05, 9.69, 12.67, 16.43, 18.73, 28.97)  # the words of each verse, and when the reciter (Maher al-Muaiqly) begins it
+COUNT = (4, 4, 2, 4 - 1, 4, 3, 9); AT = (0, 5.94, 11.88, 15.86, 20.14, 26.54, 32.2, 46.6)  # the words of each verse, and when the reciter (Aaqib Azeez) begins it
 MEANS = ('In the name of Allah, the Entirely Merciful, the Especially Merciful.', '[All] praise is [due] to Allah, Lord of the worlds', 'The Entirely Merciful, the Especially Merciful,', 'Sovereign of the Day of Recompense.', 'It is You we worship and You we ask for help.', 'Guide us to the straight path', 'The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.')  # Saheeh International, as in verses.json
 assert ' '.join(MEANS) == RECITED['verse-1-1-7']['en'].replace(' - ', ' ')
 def opening(p, t, P):

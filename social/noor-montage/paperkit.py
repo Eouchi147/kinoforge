@@ -241,10 +241,10 @@ def finish(**q):
         for i, w in enumerate(L):
             z = 250
             while (p := words(w, z, pal[i % len(pal)], 5000)).shape[1] - 52 > (900, 940, 900)[i % 3] or p.shape[0] - 52 > (330, 270, 230)[min(len(L), 3) - 1]: z -= 6
-            hh, ww = p.shape[0] - 52, p.shape[1] - 52; y += hh / 2; add(p, 540 + (-1, 1)[i % 2] * max(0, (940 - ww) / 2), y, (-2.4, 1.8, -1.6)[i % 3], d=.1 + .02 * i, t=t - 5, lift=2.2 + .4 * i, z=9000 + i); y += hh / 2 + 6
+            hh, ww = p.shape[0] - 52, p.shape[1] - 52; y += hh / 2; add(p, 540 + (-1, 1)[i % 2] * max(0, (940 - ww) / 2), y, (-2.4, 1.8, -1.6)[i % 3], d=.1 + .02 * i, t=t - 5, lift=2.2 + .4 * i, z=90000 + i); y += hh / 2 + 6
         z = 60
         while (p := strip(a[4], z, INK, WHITE, (38, 26), .5, ar=True)).shape[1] - 52 > 900: z -= 2
-        add(p, 540, 1590, .5, d=.1, t=t - 5, lift=2, z=9100); cv2.imwrite(a[1], F.frame(t)[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 93]); print(f.name, 'cover', a[1]); return
+        add(p, 540, 1590, .5, d=.1, t=t - 5, lift=2, z=91000); cv2.imwrite(a[1], F.frame(t)[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 93]); print(f.name, 'cover', a[1]); return
     if a[0] in ('sheet', 'still'):
         from multiprocessing import Pool; ts = _thin(sorted({round(t, 1) for t in f.moments if 0 < t < f.T['end']})) if a[0] == 'sheet' else [float(x) for x in a[2:]]
         with Pool(4) as p: fr = p.map(_shot, ts)

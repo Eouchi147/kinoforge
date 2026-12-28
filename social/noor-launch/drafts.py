@@ -15,6 +15,7 @@ STORY = {  # who or where a Story film is about: people look for the name, the t
     'log': 'The loan that crossed the sea', 'ninety': 'Can God forgive him?', 'pot': 'A story the Prophet ﷺ told', 'prisoner': 'The story of Thumama', 'queen': 'Solomon and the Queen of Sheba', 'salman': 'The story of Salman the Persian', 'shecamel': 'The camel of Thamud', 'shoes': 'Moses in the holy valley',
     'stars': 'Abraham, the star, the moon and the sun', 'stone': 'Saul, David and Goliath', 'sweeper': 'The woman who cleaned the mosque', 'taif': 'The day the Prophet ﷺ was stoned', 'three': 'The leper, the bald man and the blind man', 'treasure': 'Moses and Khidr', 'trench': 'A miracle at the Trench',
     'wind': 'The people of Aad', 'zakariya': 'The story of Prophet Zechariah'}
+LATE = {'culture-trade', 'culture-housework', 'culture-colour'}  # like Myth or Truth, these open with words that are not true: TikTok takes the still from the last card instead of the first second
 def write(f):
     out = f'{H}/drafts/{f}.txt'
     if (os.path.exists(out) and '-new' not in sys.argv) or os.path.exists(f'{H}/captions/{f}.txt'): return print('kept', f)
@@ -28,6 +29,6 @@ def write(f):
     ar = d['title'] if d.get('lang') == 'ar' else ' '.join(x[1] for x in d['beats'][0]) if d['series'] == 'One Line' else ''; bed = 'Background voices: VocalSet (CC BY 4.0)' if n['bed'] == 'voices' else ''
     short = '\n\n'.join(c + ['More at noorcodex.com']); text = '\n\n'.join(x for x in [c[0], '\n\n'.join(c[1:-1]), c[-1], ar, src, 'More at noorcodex.com', bed] if x); y = 'Sources\n' + '\n'.join(d['sources']) + ('\n\nVocalSet: Wilkins, Seetharaman, Wahl and Pardo, zenodo.org/record/1193957, changed for this film.' if bed else '')
     rec = {WHO.get(r[0].split('-')[0], 'Ali al-Hudhaify') for r in n['rec']}; ser = {'كلمة': 'Kalima, in Arabic'}.get(d['series'], d['series'])
-    s = f"series: {ser}\ntitle: {d['title'] if d.get('lang') != 'ar' else W}\nyoutube: {yt}\napproved: no\nday: 2027-04-01\nseconds: {n['total']}\n" + (f"reciter: {' and '.join(sorted(rec))}\n" if rec else '') + f"tags: {tags}\n[short]\n{short}\n[text]\n{text}\n[youtube]\n{y}\n"
+    s = f"series: {ser}\ntitle: {d['title'] if d.get('lang') != 'ar' else W}\nyoutube: {yt}\napproved: no\nday: 2027-04-01\nseconds: {n['total']}\n" + (f"cover_at: {n['total'] - 2:.1f}\n" if f.startswith('myth-') or f in LATE else '') + (f"reciter: {' and '.join(sorted(rec))}\n" if rec else '') + f"tags: {tags}\n[short]\n{short}\n[text]\n{text}\n[youtube]\n{y}\n"
     assert len(yt) < 90 and len(short) < 380 and not re.search('[\u2013\u2014]|\\.\\.\\.|\u2026', s), (f, len(yt), len(short)); open(out, 'w').write(s); print('wrote', f, len(yt), len(short), len(text))
 for f in sys.argv[1:]: f == '-new' or write(f)  # -new: again from a corrected script

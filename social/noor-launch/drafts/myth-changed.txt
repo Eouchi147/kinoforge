@@ -4,7 +4,8 @@ youtube: Has the Qur'an been changed?
 approved: no
 day: 2027-04-01
 seconds: 82.61
-reciter: Ali al-Hudhaify
+cover_at: 80.6
+reciter: Aaqib Azeez
 tags: Islam Quran MythOrTruth History Manuscript
 [short]
 Two old sheets were lying in a library in England, bound into the wrong book.

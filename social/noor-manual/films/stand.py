@@ -2,7 +2,7 @@
 The surprise: the film begins on a page printed in reverse, light lines on night blue, and turns to morning paper; a tall measure sheet folds out beside the raised hands."""
 from kit import *
 from places import place
-inks(second='#4A5A8C', paper='#F6EEDD', mat='#E9B04A'); MOVE = gate; TURN = .85; S = Script('how-stand', 12, hold={3: .5, 6: .3, 9: .5, 11: 1.2}); BODY = Body; NIGHT = hexa('#1F2747'); PALE = hexa('#E9E2CC'); LAMP = hexa('#F2B84B'); LEATHER = hexa('#C08A55')
+inks(second='#4A5A8C', paper='#F6EEDD', mat='#E9B04A'); MOVE = gate; TURN = .85; S = Script('how-stand', 12, secs={10: 7.}, hold={3: .5, 6: .3, 9: .5, 11: 1.2}); BODY = Body; NIGHT = hexa('#1F2747'); PALE = hexa('#E9E2CC'); LAMP = hexa('#F2B84B'); LEATHER = hexa('#C08A55')
 Z = FLOOR
 def floor(p, y=1560, col=INK, w=6): return p.line([(40, y), (1040, y)], w, col)
 def sole(cx, cy, L, sd, rot_=0.):

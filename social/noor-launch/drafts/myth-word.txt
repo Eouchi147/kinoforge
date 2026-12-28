@@ -4,7 +4,8 @@ youtube: What was the very first word?
 approved: no
 day: 2027-04-01
 seconds: 80.35
-reciter: Ali al-Hudhaify
+cover_at: 78.3
+reciter: Aaqib Azeez
 tags: Islam Quran Makkah Reading MythOrTruth
 [short]
 The first word was sent to a man who could not read it.

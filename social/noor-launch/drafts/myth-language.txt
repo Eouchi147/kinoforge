@@ -4,7 +4,8 @@ youtube: Does God only understand Arabic?
 approved: no
 day: 2027-04-01
 seconds: 70.41
-reciter: Ali al-Hudhaify
+cover_at: 68.4
+reciter: Aaqib Azeez
 tags: Islam Dua Language Prayer MythOrTruth
 [short]
 Some people stop talking to God because their Arabic is bad.

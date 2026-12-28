@@ -36,12 +36,11 @@ def build(bpy, ctx):
     for k in ('pr', 'pl'): K.mat(k, '#ffffff', .75, tex=pic(k + '.jpg', .75))
     K.mat('leaves', '#d9c69c', .9, bump=(900, .5, .0006)); wood = K.mat('stand', '#5a321a', .42, tex=lambda n, l, p: l.new(ramp(n, l, mask_nodes(n, l, 30, 7, .6, stretch=(1, .10, 1))[0], [(.3, '#33190c'), (.5, '#6b3a1c'), (.72, '#a0642f')]), p.inputs['Base Color']), bump=(90, .3, .0006), Coat_Weight=.25, Coat_Roughness=.3)
     rug = K.mat('rug', '#7c1f1c', .95, tex=pic('rug.jpg', .95, (.42, .80)), bump=(420, .6, .003), Sheen_Weight=.35); K.box('floor', (9, 14, .02), rug, 0, loc=(0, 3.2, -.010))
-    # the walls: green blue plaster, and on the left four tall windows with a wooden lattice
+    # the walls: green blue plaster, and on the left four tall windows with upright wooden bars
     wl = tile(K, 'wall', 'plastered_wall_04', 1.6, '#3f8f92', rough=.85, bump=1.3); lat = K.mat('lattice', '#2c190e', .6); x = -3.0; Z0, Z1, TOP = .55, 2.75, 8.; ys = [-1.95, .15, 2.25, 4.35, 6.45]; w = 1.2; K.box('w', (.3, 14, Z0), wl, 0, loc=(x - .15, 3.2, Z0 / 2)); K.box('w', (.3, 14, TOP - Z1), wl, 0, loc=(x - .15, 3.2, (Z1 + TOP) / 2)); e = [-3.8] + [v for y in ys for v in (y - w / 2, y + w / 2)] + [10.2]
     for a, b in zip(e[::2], e[1::2]): K.box('w', (.3, b - a, Z1 - Z0), wl, 0, loc=(x - .15, (a + b) / 2, (Z0 + Z1) / 2))
     for y in ys:
-        for i in range(1, 6): K.box('l', (.03, .030, Z1 - Z0), lat, 0, loc=(x - .12, y - w / 2 + w * i / 6, (Z0 + Z1) / 2))
-        for i in range(1, 13): K.box('l', (.03, w, .030), lat, 0, loc=(x - .12, y, Z0 + (Z1 - Z0) * i / 13))
+        for i in range(1, 8): K.box('l', (.03, .045, Z1 - Z0), lat, 0, loc=(x - .12, y - w / 2 + w * i / 8, (Z0 + Z1) / 2))  # upright bars only: a lattice throws crosses on the floor
     K.box('w', (.3, 14, TOP), wl, 0, loc=(3.35, 3.2, TOP / 2)); y = 6.6
     for i in range(-2, 3):  # the far wall: a row of pointed niches
         c = i * 1.30; a = np.linspace(0, 1, 18); arch = [(c + .46 * (1 - v ** 1.7), 1.25 + .72 * v ** .72) for v in a]; arch = [(c + .46, 0.)] + arch + [(2 * c - p, q) for p, q in arch[-2::-1]] + [(c - .46, 0.)]; o = K.flat('niche', [[(c - .65, 0), (c + .65, 0), (c + .65, TOP), (c - .65, TOP)], arch], .22, .004, wl); o.rotation_euler = (math.pi / 2, 0, 0); o.location = (0, y, 0)
