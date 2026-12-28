@@ -1,6 +1,6 @@
 #!/bin/bash
 # draw.sh <engine> <film> <out.mp4> [processes]: the older 2D engines (creations, montage, story, kalima) and the quiz of Myth or Truth, drawn in pieces side by side and joined without loss. The length comes from the film's own times.
-set -e; e=$1; f=$2; o=$(realpath -m "$3"); p=${4:-4}; cd "$(dirname "$(realpath "$0")")/../noor-$([ $e = quiz ] && echo films || echo $e)"; d=$(mktemp -d); . "../noor-films/waits.sh" "$e" "$f"
+set -e; e=$1; f=$2; o=$(realpath -m "$3"); p=${4:-4}; cd "$(dirname "$(realpath "$0")")/../noor-$([ $e = quiz ] && echo films || echo $e)"; d=$(mktemp -d); trap 'rm -rf "$d"' EXIT; . "../noor-films/waits.sh" "$e" "$f"
 case $e in
   creations) n=$(python3 -c "import re; print(round(float(re.search(r'END = ([0-9.]+)', open('$f-time.js').read())[1]) * 30))"); go() { PAGE=$f.html node render.cjs "$@"; } ;;
   quiz) mkdir -p "$d/q"; python3 build.py $f a ../noor-voices/takes "$d/q" > /dev/null; n=$(python3 -c "import json, math; F = json.load(open('$d/q/$f.json')); print(math.ceil(F['dur'] * F['fps']))"); go() { node render.mjs "$d/q/$f.json" "$d/q" piece "$2-$3" "$1"; } ;;

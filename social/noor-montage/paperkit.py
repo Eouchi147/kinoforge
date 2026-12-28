@@ -150,6 +150,7 @@ def head(*lines, y=235, cols=None, size=None, keep=False, w=900, side=None, d=.1
         if i: yy += last / 2 + hh / 2 + 9
         last = hh; left = (i + f.on) % 2 == 0 if side is None else side; x = 540 + (-1 if left else 1) * max(0, (w - ww) / 2 - 10) * (.9 if len(lines) > 1 else .55); out.append(add(p, x, yy, (-3.2, 2.2, -2)[i] * (1 if left else -1) * (1 if ww < 700 else .6), d=d + .025 * i, t=round(t - .04, 3), lift=2 + .4 * i, z=5000 + len(f.L)))
     if f.heads and not keep: gone(np.float64(out[0].t - .1), *f.heads)
+    f.strips = getattr(f, 'strips', []) + out
     f.heads = out if not keep else f.heads + out; f.moments.append(round(out[-1].t + .35, 2)) if False else None; f.yy = yy + last / 2; return out
 def drophead(t): gone(t, *f.heads); f.heads = []
 def note(s, x, y, t=None, size=44, r=0, col='OLIVE', until=None): return P(strip(s, size, C(col), {'OLIVE': LIN, 'INK': LIN, 'CLAY': WHITE, 'NIGHT': LIN}.get(col, INK), (18, 12), .3), x, min(y, 1540), t, r, d=.03, lift=.8, until=until)  # a small label: a source, a name
@@ -235,6 +236,15 @@ def finish(**q):
         with Pool(4) as p: fr = p.map(_shot, [min(max(0., t + d), f.T['end'] - .1) for t in ts for d in (-.25, .1, .45, 1.)])
         cv2.imwrite(a[1], np.hstack(fr)[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 88]); near = [min((abs(t - x), t - x) for x in f.talk.st.values())[1] for t in ts]; hush = [any(q0 - .3 < t < q1 + .3 for q0, q1 in f.talk.quiet.values()) for t in ts]
         print(f.name, *(f'{t:.2f} {n}' + ('!first-word' if -.12 < d < .40 else '') + ('!recitation' if h else '') for t, n, d, h in zip(ts, a[3::2], near, hush))); return
+    if a[0] == 'cover':  # cover out.jpg <t> "First line|Second line" "Arabic" [y]: the picture at t without its words, then the cover's own words on strips, everything inside the middle 3:4
+        t = float(a[2]); f.k = max(i for i, x in enumerate(f.start) if x <= t); no = {id(x) for x in f.strips}; F.L = f.L = [x for x in f.L if id(x) not in no]; F.T['say'] = []; L = a[3].split('|'); y = float(a[5]) if len(a) > 5 else 300; pal = next(c for c in SET[len(f.name) % len(SET):] + SET)
+        for i, w in enumerate(L):
+            z = 250
+            while (p := words(w, z, pal[i % len(pal)], 5000)).shape[1] - 52 > (900, 940, 900)[i % 3] or p.shape[0] - 52 > (330, 270, 230)[min(len(L), 3) - 1]: z -= 6
+            hh, ww = p.shape[0] - 52, p.shape[1] - 52; y += hh / 2; add(p, 540 + (-1, 1)[i % 2] * max(0, (940 - ww) / 2), y, (-2.4, 1.8, -1.6)[i % 3], d=.1 + .02 * i, t=t - 5, lift=2.2 + .4 * i, z=9000 + i); y += hh / 2 + 6
+        z = 60
+        while (p := strip(a[4], z, INK, WHITE, (38, 26), .5, ar=True)).shape[1] - 52 > 900: z -= 2
+        add(p, 540, 1590, .5, d=.1, t=t - 5, lift=2, z=9100); cv2.imwrite(a[1], F.frame(t)[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 93]); print(f.name, 'cover', a[1]); return
     if a[0] in ('sheet', 'still'):
         from multiprocessing import Pool; ts = _thin(sorted({round(t, 1) for t in f.moments if 0 < t < f.T['end']})) if a[0] == 'sheet' else [float(x) for x in a[2:]]
         with Pool(4) as p: fr = p.map(_shot, ts)
