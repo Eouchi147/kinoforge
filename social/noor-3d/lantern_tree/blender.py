@@ -12,7 +12,7 @@ PASS = w[3][1]; CAME = w[6][11]
 def sand(X, Y): return .10 * (noise(X * .35 + 7, Y * .35 + 3, 31, 3) - .5) + .012 * np.sin(Y * 9 + 2.5 * noise(X * .5, Y * .5, 12, 2) * 6)
 sz = lambda x, y: float(sand(A([[float(x)]]), A([[float(y)]]))[0, 0])
 NOOK = (-2.3, .05, -1.2)  # from here the kitten sees everything, and we see neither the trunk nor the steps behind it: only its face
-KEYS = [(0, (-.98, .52, -1.35)), (w[0][-1] - .1, (-.98, .52, -1.35)), (w[1][0] - .25, NOOK), (w[1][-1] - .9, NOOK), (w[1][-1] + .3, (-.98, .52, -1.35)), (w[2][0] + .3, (-.98, .52, -1.35)), (w[2][3], (-.4, -.40, -.2)), (w[2][6], (1.45, -.15, -.45)), (w[2][12], (1.45, -.15, -.45)), (w[2][12] + .4, (1.3, -.25, -2.9)), (st[3] - .55, (-2.1, 0, -2.8)), (st[3] - .1, NOOK), (w[4][13] + .2, NOOK), (w[5][3] - .1, (-1.02, .50, -.35)), (w[5][-1] + .15, (-1.02, .50, -.35)), (st[6] + .3, NOOK), (w[8][1], NOOK), (w[8][6], (-1.5, .35, .1)), (w[8][9], (-1.05, .80, .08))]
+KEYS = [(0, (-.98, .52, -1.35)), (w[0][-1] - .1, (-.98, .52, -1.35)), (w[1][0] - .15, (-3.2, .05, -1.2)), (w[1][-1] - .95, (-3.2, .05, -1.2)), (w[1][-1] + .3, (-.98, .52, -1.35)), (w[2][0] + .3, (-.98, .52, -1.35)), (w[2][3], (-.4, -.40, -.2)), (w[2][6], (1.45, -.15, -.45)), (w[2][12], (1.45, -.15, -.45)), (w[2][12] + .4, (1.3, -.25, -2.9)), (st[3] - .55, (-2.1, 0, -2.8)), (st[3] - .1, NOOK), (w[4][13] + .2, NOOK), (w[5][3] - .1, (-1.02, .50, -.35)), (w[5][-1] + .15, (-1.02, .50, -.35)), (st[6] + .3, NOOK), (w[8][1], NOOK), (w[8][6], (-1.5, .35, .1)), (w[8][9], (-1.05, .80, .08))]
 def place(t):
     """the kitten's place and heading; it goes in small hops"""
     v = [key(t, [(a, p[i]) for a, p in KEYS]) for i in range(3)]; q = [key(t + .06, [(a, p[i]) for a, p in KEYS]) for i in range(2)]; go = min(1, math.hypot(q[0] - v[0], q[1] - v[1]) / .05); return *v, go
@@ -121,7 +121,14 @@ def build(bpy, ctx):
     # the little lamp of the series
     e = [o for o in K.D.objects if o.name.split('.')[0] == 'lamp' and o.type == 'EMPTY'][0]; e.location = (-1.9, 1.95, sz(-1.9, 1.95)); back = lambda o: (setattr(o, 'hide_render', False), [back(c) for c in o.children]); back(e); L = K.D.lights.new('lp2', 'POINT'); L.color = lin('#ffa64d')[:3]; L.shadow_soft_size = .07; S['lp'] = K.add('lp2', L, loc=(0, 0, .40), par=e)
     # the light: the sun behind the leaves and the doorway, the open court behind us
-    S['sunl'] = K.sun((.32, -.80, -.72), 9.0, '#ffdca6', .012); S['court'] = K.area((-3.5, -9, 5.2), (0, 1.5, 1.2), 8, 560, '#fdf3e6'); S['side'] = K.area((8, -3, 3.5), (0, 1, 1.5), 4, 90, '#ffdcae'); [setattr(o, 'visible_camera', False) for o in K.D.objects if o.type == 'LIGHT']; return S
+    S['sunl'] = K.sun((.32, -.80, -.72), 9.0, '#ffdca6', .012); S['court'] = K.area((-3.5, -9, 5.2), (0, 1.5, 1.2), 8, 560, '#fdf3e6'); S['side'] = K.area((8, -3, 3.5), (0, 1, 1.5), 4, 90, '#ffdcae'); [setattr(o, 'visible_camera', False) for o in K.D.objects if o.type == 'LIGHT']
+    # the sand in front stays calm where the words stand: an unseen cloth close over it keeps the bright spots of the sun away, softly
+    me = K.D.meshes.new('shade'); me.from_pydata([(0, 0, -30)] * 12, [], [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(5)]); at = me.color_attributes.new('a', 'FLOAT_COLOR', 'POINT'); ma = K.D.materials.new('shade'); ma.use_nodes = True; n, l = ma.node_tree.nodes, ma.node_tree.links
+    c = n.new('ShaderNodeVertexColor'); c.layer_name = 'a'; tr = n.new('ShaderNodeBsdfTransparent'); l.new(c.outputs[0], tr.inputs[0]); l.new(tr.outputs[0], n['Material Output'].inputs['Surface']); me.materials.append(ma); o = K.D.objects.new('shade', me); bpy.context.scene.collection.objects.link(o); S['shade'] = o
+    for q in ('camera', 'diffuse', 'glossy', 'transmission', 'volume_scatter'): setattr(o, 'visible_' + q, False)
+    cl = K.D.collections.new('not the sun'); cl.objects.link(o); cl.collection_objects[0].light_linking.link_state = 'EXCLUDE'  # only the sun is held back, not the light of the open court
+    for q in (S['court'], S['side']): q.light_linking.blocker_collection = cl
+    return S
 def camera(t):
     o = A([*OLD, 0]); k = lambda s: A([*place(s)[:2], 0]); a, m = k(0), k(st[3]); mb = A([3.35, 1.75, 0])
     K = [(0, (a + (.32, -2.10, 1.05), a + (.16, 0, 1.02), 33, a + (.1, -.2, 1.0))), (1.3, (a + (.36, -2.25, 1.05), a + (.25, 0, 1.05), 33, a + (.1, -.2, 1.0))), (w[0][7], (o + (-.35, -3.9, 1.5), o + (-.10, 0, 1.55), 29, o + (0, -.5, 1.5))), (w[0][13], (o + (.1, -3.7, 2.3), o + (0, 0, 2.55), 29, o + (0, -.5, 2.6))), (w[0][16], (o + (.1, -3.7, 2.3), o + (0, 0, 2.6), 29, o + (0, -.5, 2.6))),
@@ -140,6 +147,10 @@ def frame(bpy, ctx, S, i, t):
     F0, F1 = st[1] - .1, w[1][8] - .2; d = 3 * ease(F0, F1, h); day = d - math.floor(d) if 0 < d < 3 else 0; sw = (day if day < .5 else day - 1) * 2; e = ease(EVE, EVE + 3.2, h); low = abs(sw) ** 2
     import mathutils; S['sunl'].rotation_euler = mathutils.Vector((.32 + 1.5 * sw - .35 * (h / DURATION - .3), -.80, -.72 + .30 * e)).to_track_quat('-Z', 'Y').to_euler(); S['sunl'].data.energy = 10.0 * (1 - .93 * low) * (1 - .72 * e); S['sunl'].data.color = [mix(a, b, max(low * .6, e)) for a, b in zip(lin('#ffd899')[:3], lin('#9fb2ea')[:3])]; dim = (1 - .45 * low) * (1 - .48 * e)
     S['court'].data.energy = 560 * dim; S['court'].data.color = [mix(a, b, e) for a, b in zip(lin('#fdf3e6')[:3], lin('#8ea6e6')[:3])]; S['side'].data.energy = 90 * dim; k = S['skym'].inputs; kn = max(e, low * .5); k['Base Color'].default_value = [mix(x, y, kn) for x, y in zip(lin('#f5d9a0'), lin('#33475f'))]; k['Emission Color'].default_value = [mix(x, y, kn) for x, y in zip(lin('#ffe7b8'), lin('#3a5270'))]; k['Emission Strength'].default_value = mix(1.1, .30, kn); S['bg'].inputs[0].default_value = [mix(x, y, kn) for x, y in zip(lin('#f3dfb8'), lin('#5a78b8'))]; S['bg'].inputs[1].default_value = mix(.42, .16, kn); more.lit(S, h, EVE + 1.0, 330)
+    loc, to, lens = [A(x) if np.ndim(x) else x for x in camera(t)[:3]]; f = to - loc; f = f / np.linalg.norm(f); rt = np.cross(f, (0, 0, 1)); rt /= np.linalg.norm(rt); up = np.cross(rt, f); on = ease(w[0][-1] - .1, w[1][0] - .1, h) * (1 - ease(w[6][-1] + .5, w[6][-1] + 1.8, h))
+    for i, (v, a) in enumerate([(-.36, 0), (-.46, .5), (-.56, 1), (-.75, 1), (-1.0, 1), (-1.3, 1)]):
+        for j, u in enumerate((-1.3, 1.3)): d = f + (rt * u * 9 / 16 + up * v) * 18 / lens; p = loc + d * (.17 - loc[2]) / min(-.02, d[2]); S['shade'].data.vertices[2 * i + j].co = p; k = 1 - a * on; S['shade'].data.color_attributes['a'].data[2 * i + j].color = (k, k, k, 1)
+    S['shade'].data.update()
     # the old trunk: it listens, it trembles, it grows still
     cry = ease(WEEP, WEEP + .5, h) * (1 - .55 * ease(HELD, w[7][3], h)) * (1 - .6 * ease(w[7][4], w[7][6] + .3, h)) * (1 - ease(w[7][7], QUIET, h)); ls = ease(w[1][11] - .1, w[1][-1] + .1, h) * (1 - ease(st[2] + .3, st[2] + 1.2, h)); S['old'].rotation_euler = (.010 * cry * q.normal(), .045 + .075 * ls + .012 * cry * q.normal() + .03 * cry * math.sin(h * 2.6), .012 * cry * q.normal())
     R = S['R']; z0 = sz(*OLD); wm = S['old'].matrix_basis if False else None; rot = mathutils.Euler(S['old'].rotation_euler).to_matrix()
