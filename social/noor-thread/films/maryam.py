@@ -1,6 +1,6 @@
 """The Thread: Maryam. Bare unbleached hemp and one palm trunk, sewn row by row down the whole height of the cloth. The thread is as thin as a hair against it. It lies once round the trunk and gives one small pull, and the dates come down like rain; only at the end, when we pull back, does the palm get its green crown."""
 from thread import *
-VF, VT, GO = .20, 10.15, 1.3  # what is heard of 19:25 (all of it), and the seconds the camera needs to climb to it
+VF, VT, GO = .24, 13.54, 1.3  # what is heard of 19:25 (all of it), and the seconds the camera needs to climb to it
 T = Talk('thread-maryam', [2, 6, 2, 1, 4, 3, 3], hold={0: 1.0, 1: 1.2, 2: 1.0, 3: GO + VT - VF + 1.0, 4: 1.7, 5: 1.0, 6: 1.0}); TOTAL = round(T.end + 7.6, 2); B = T.B + [T.end]; V0 = T.L[10][1] + GO; V1 = V0 + VT - VF
 w = work = Work(2900, 6300, '#e8dcc4', 'hemp', 'coast_sand_05', (.66, .60, .52), '#9b8c74', '#b8a888', .16); BARK, BARK2, BARK3, GREEN, GREEN2, GREEN3, DATE, DATE2, WATER, WATER2, WHITE, INK, CREAM, GOLD = '#8a5c3c', '#6b432a', '#a87a52', '#4c7f3c', '#74a34e', '#35602f', '#8e1f26', '#b8353a', '#3b8fb5', '#8fcbe0', '#fffdf6', '#43291c', '#f6ecd8', '#d9a441'
 rn = np.random.default_rng(51); CX = 1450; TOP, FOOT = 1180, 5120; wid = lambda y: 118 + 74 * go((y - TOP) / (FOOT - TOP)) ** 1.4 + 46 * go((y - FOOT + 260) / 260)
@@ -26,7 +26,7 @@ def stream(t):  # light moves along it
 SM = curve([(CX - 40, 5214), (1300, 5250), (1000, 5230), (760, 5300), (420, 5290), (60, 5370), (-420, 5380)], 9.); w.row([(CX - 26, 5190), (CX + 6, 5196)], WATER, T(8, .5), T(8, .6), 22, -8, 16); w.move(stream, T(9) - .1, 1e9, False)
 for i, (x, y) in enumerate(((1150, 5180), (930, 5190), (640, 5240), (330, 5226), (1080, 5320), (560, 5360), (250, 5370))): [w.leaf(x + 9 * j, y, -1.571 + .38 * j, 62 - 9 * abs(j), (GREEN, GREEN2, GREEN3)[(i + j) % 3], T(9, .3) + .16 * i, T(9, .3) + .16 * i + .5, .15) for j in (-2, -1, 0, 1, 2)]
 # ---- the verse, sewn beside the trunk, word after word as it is recited; the ripe dates in their own red
-AY = 'وَهُزِّىٓ إِلَيْكِ|بِجِذْعِ ٱلنَّخْلَةِ|تُسَٰقِطْ عَلَيْكِ|رُطَبًۭا جَنِيًّۭا'; WT = [.25, 2.4, 3.0, 3.62, 5.33, 6.32, 7.25, 8.6]; TR = ['And shake toward you', 'the trunk of the palm tree;', 'it will drop upon you', 'ripe, fresh dates.', "Qur'an 19:25"]
+AY = 'وَهُزِّىٓ إِلَيْكِ|بِجِذْعِ ٱلنَّخْلَةِ|تُسَٰقِطْ عَلَيْكِ|رُطَبًۭا جَنِيًّۭا'; WT = [.24, 3.18, 3.75, 4.62, 7.09, 8.43, 9.92, 11.75]; TR = ['And shake toward you', 'the trunk of the palm tree;', 'it will drop upon you', 'ripe, fresh dates.', "Qur'an 19:25"]
 def verse(txt, xm, y, size, pitch, cols, times, th=5.4):
     """each word when the reciter says it"""
     f = lettering(size, True); kw = dict(direction='rtl', language='ar'); k = 0; m0 = len(w.marks)
@@ -70,4 +70,4 @@ def over(img, t):
     e = min(go((t - V0 - .3) / .8), go((V1 + .45 - t) / .5))
     if e > 0: k = Image.new('L', (W, 420)); d = ImageDraw.Draw(k); [d.text((655, 40 + 60 * i + 14 * (i == 4)), l, font=lettering(42 if i < 4 else 34, weight=560), fill=255 if i < 4 else 210, anchor='mm') for i, l in enumerate(TR)]; m = np.array(k, f32)[..., None] / 255 * e; img[1210:1630] = img[1210:1630] * (1 - m) + hexa(INK) * m
     return ending(subtitle(img, t, T, INK), t, TOTAL - 2.6, True)
-if __name__ != '__main__' and 'frames' in sys.argv: print(f'verse {V0:.2f} to {V1:.2f} hudhaify-019025.mp3 from {VF} for {VT - VF:.2f} | seconds {TOTAL}')
+if __name__ != '__main__' and 'frames' in sys.argv: print(f'verse {V0:.2f} to {V1:.2f} aaqib-019025.flac from {VF} for {VT - VF:.2f} | seconds {TOTAL}')

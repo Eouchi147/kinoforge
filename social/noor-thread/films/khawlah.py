@@ -1,7 +1,7 @@
 """The Thread: Khawlah. Linen dipped in dusk, rose at the foot and night at the top. One short black line cuts a house in two; her rose thread knocks at another door, and what nobody else hears goes straight up the cloth, past the evening. The answer is sewn in gold from the very place where her thread ends, and comes down to mend the house."""
 from thread import *
 import json
-VF, VT = .55, 13.25  # the part of the recording that is heard: 58:1 up to the pause mark, where the reciter breathes
+VF, VT = .24, 16.39  # the part of the recording that is heard: 58:1 up to the pause mark, where the reciter breathes
 T = Talk('thread-khawlah', [3, 4, 2, 2, 1, 3, 3, 3], hold={0: .5, 1: .5, 2: .5, 3: .5, 4: VT - VF + 2.6, 5: .7, 6: .8, 7: .6}); TOTAL = round(T.end + 6.0, 2); B = T.B + [T.end]; V0 = T.L[11][1] + .7; V1 = V0 + VT - VF
 class Dusk(Work):
     def begin(s):  # the cloth was dyed: rose at the foot, deep night at the top
@@ -76,7 +76,7 @@ for _ in range(150):
     if abs(x - X0) > 90 and not (560 < x < 2250 and 640 < y < 1800) and not (300 < x < 1980 and y > 2960) and not (1240 < x < 1940 and 1840 < y < 2760): w.knots([(x, y)], ('#cfc6e6', '#fff6e4', '#a79cc9')[int(rn.integers(3))], -7, -6.9, rn.uniform(7, 13))
 # ---- 4 the verse, in gold, from the place where her thread ends, word after word as it is recited
 AY = 'قَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّتِى تُجَٰدِلُكَ|فِى زَوْجِهَا وَتَشْتَكِىٓ إِلَى ٱللَّهِ|وَٱللَّهُ يَسْمَعُ تَحَاوُرَكُمَآ'; TR = ['Certainly has Allah heard the speech', 'of the one who argues with you,', '[O Muhammad], concerning her husband', 'and directs her complaint to Allah.', 'And Allah hears your dialogue', "Qur'an 58:1"]
-WT = [q[0] for q in json.load(open(H / '../noor-voices/heard/058001.json'))][:14] if (H / '../noor-voices/heard/058001.json').exists() else [.55, .8, 1.34, 1.7, 2.72, 3.14, 4.38, 4.7, 5.58, 8.44, 8.84, 9.4, 10.32, 11.22]
+WT = [.24, .41, 1.11, 1.55, 2.94, 3.42, 5.07, 5.52, 6.65, 9.57, 10.13, 10.84, 12.47, 13.48]
 def verse(txt, xr, y, size, pitch, col, times, th=4.6):
     """sews a verse, each word when the reciter says it; xr: its right edge"""
     f = lettering(size, True); kw = dict(direction='rtl', language='ar'); k = 0
@@ -134,4 +134,4 @@ def over(img, t):
     e = min(go((t - V0 - .3) / .8), go((V1 + .55 - t) / .5))
     if e > 0: k = Image.new('L', (W, 420)); d = ImageDraw.Draw(k); [d.text((464, 36 + 57 * i + 18 * (i == 5)), l, font=lettering(40 if i < 5 else 33, weight=560), fill=255 if i < 5 else 200, anchor='mm') for i, l in enumerate(TR)]; m = np.array(k, f32)[..., None] / 255 * e; img[1150:1570] = img[1150:1570] * (1 - m) + hexa(CREAM) * m
     return ending(subtitle(img, t, T, CREAM, t1=TOTAL - 2.7), t, TOTAL - 2.6)
-if __name__ != '__main__' and 'frames' in sys.argv: print('voice:', ' '.join(f'{a} {round(b * 1000)}' for a, b in T.clips), f'| verse {V0:.2f} to {V1:.2f} hudhaify-058001.mp3 from {VF} for {VT - VF:.2f} | seconds {TOTAL}')
+if __name__ != '__main__' and 'frames' in sys.argv: print('voice:', ' '.join(f'{a} {round(b * 1000)}' for a, b in T.clips), f'| verse {V0:.2f} to {V1:.2f} aaqib-058001.flac from {VF} for {VT - VF:.2f} | seconds {TOTAL}')

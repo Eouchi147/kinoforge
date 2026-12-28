@@ -11,13 +11,21 @@ concurrency: { group: noor-shelf }
 jobs:
   look:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 15
     outputs: { parts: '${{ steps.l.outputs.parts }}' }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: social/noor-launch }
       - id: l
         run: '[ -f social/noor-launch/shelf/join.json ] && echo "parts=[0,1,2,3]" >> "$GITHUB_OUTPUT" || echo "parts=[]" >> "$GITHUB_OUTPUT"'
+      - name: the private tests first, they wait for nothing else
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        working-directory: social/noor-launch
+        run: |
+          [ -f private.json ] || exit 0
+          gh release view noor-videos --json assets --jq '.assets[]|.name+" "+(.size|tostring)' > /tmp/there
+          for f in shelf/*-test-*.mp4; do [ -e "$f" ] || continue; grep -qx "$(basename "$f") $(stat -c %s "$f")" /tmp/there || gh release upload noor-videos "$f" --clobber; done
+          gh release upload noor-videos private.json --clobber
   join:
     needs: look
     if: needs.look.outputs.parts != '[]'

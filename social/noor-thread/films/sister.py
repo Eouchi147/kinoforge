@@ -1,7 +1,7 @@
 """The Thread: the sister on the river bank. Burnt clay linen and one wide river, sewn from the top of the cloth to the white steps of a palace. A small tarred box goes down the middle of it; one thin yellow thread goes with it along the bank, in and out of the reeds, always level, and nobody looks up. The label for her name stays empty."""
 from thread import *
 from scipy.interpolate import PchipInterpolator as PCHIP
-VF, VT = .78, 14.42; GO = 4.3  # the part of 28:13 that is heard: up to "is true", where the reciter breathes; and the seconds the thread needs to run home before it
+VF, VT = .26, 17.0; GO = 4.3  # the part of 28:13 that is heard: up to "is true", where the reciter breathes; and the seconds the thread needs to run home before it
 T = Talk('thread-sister', [2, 4, 3, 4, 4, 1, 3], hold={0: .3, 1: .3, 2: .3, 3: .7, 4: .9, 5: GO - 1.6 + VT - VF + 1.4, 6: .5}); TOTAL = round(T.end + 6.0, 2); B = T.B + [T.end]; V0 = T(17) + GO; V1 = V0 + VT - VF
 w = work = Work(3000, 6980, '#98563b', 'linen', 'reed_roof_03', (.42, .38, .34), '#d6a184', '#7b4430', .16)
 YEL, YEL2, REED, REED2, REED3, CLAY, CLAY2, CLAY3, TAR, TAR2, ROPE, WHITE, WHITE2, WHITE3, BLUE, RED, DARK, CREAM, INK = '#ffc72e', '#e09c14', '#6f9a3f', '#4d7a35', '#a3bf57', '#d9a071', '#b87a4e', '#8a5535', '#4b352a', '#21160f', '#d8b27a', '#f6f1e4', '#d9d2c2', '#b3ab9b', '#2f6fa8', '#b5402c', '#2c1812', '#fbf0dc', '#33241c'; rn = np.random.default_rng(28)
@@ -143,7 +143,7 @@ n0, m0 = w.now(), len(w.marks); w.text('She did not say:', (1600, 6050), 108, IN
 w.words(T, (15, 16), (1600, 6010), 98, '#2f6a3c', t0=T(15) + .72, t1=T.L[16][1] + .1, col2=INK, wide=1160, k=.96)
 # ---- yes: she runs the whole way back
 home = [(1600, 5610), (1560, 5400), (1400, 5240), (1200, 5070), (1106, 4900), (1088, 4720)] + [(BT(y) - 34, y) for y in np.arange(4560, 1900, -120)] + [(1370, 1740), (1210, hy + 92), (door[0] + 16, hy + 50), (door[0] + 4, hy - 26)]; h0, h1 = T(17, .55), V0 - .25; w.trail(home, YEL2, h0, h1, 13)
-AY = 'فَرَدَدْنَٰهُ إِلَىٰٓ أُمِّهِۦ|كَىْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ|وَلِتَعْلَمَ أَنَّ وَعْدَ ٱللَّهِ حَقٌّۭ'; WT = [.80, 2.15, 4.75, 6.6, 7.0, 7.75, 8.9, 9.25, 9.75, 10.9, 12.15, 12.7, 13.4]; TR = ['So We restored him to his mother', 'that she might be content', 'and not grieve and that she would', 'know that the promise of', 'Allah is true.', "Qur'an 28:13"]
+AY = 'فَرَدَدْنَٰهُ إِلَىٰٓ أُمِّهِۦ|كَىْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ|وَلِتَعْلَمَ أَنَّ وَعْدَ ٱللَّهِ حَقٌّۭ'; WT = [.29, 1.98, 4.71, 6.88, 7.39, 8.44, 10.09, 10.57, 11.32, 12.95, 14.11, 14.69, 15.9]; TR = ['So We restored him to his mother', 'that she might be content', 'and not grieve and that she would', 'know that the promise of', 'Allah is true.', "Qur'an 28:13"]
 def verse(txt, xm, y, size, pitch, col, times, th=4.6):
     """sews a verse over the middle xm, each word when the reciter says it"""
     f = lettering(size, True); kw = dict(direction='rtl', language='ar'); k = 0
@@ -175,4 +175,4 @@ def over(img, t):
     e = min(go((t - V0 - .3) / .8), go((V1 + .55 - t) / .5))
     if e > 0: k = Image.new('L', (W, 420)); d = ImageDraw.Draw(k); [d.text((398, 36 + 57 * i + 18 * (i == 5)), l, font=lettering(40 if i < 5 else 33, weight=560), fill=255 if i < 5 else 200, anchor='mm') for i, l in enumerate(TR)]; m = np.array(k, f32)[..., None] / 255 * e; img[1170:1590] = img[1170:1590] * (1 - m) + hexa(CREAM) * m
     return ending(subtitle(img, t, T, INK if T(9) - .1 < t < T(17) - .1 else CREAM, t1=TOTAL - 2.7), t, TOTAL - 2.6)
-if __name__ != '__main__' and 'frames' in sys.argv: print('voice:', ' '.join(f'{a} {round(b * 1000)}' for a, b in T.clips), f'| verse {V0:.2f} to {V1:.2f} hudhaify-028013.mp3 from {VF} for {VT - VF:.2f} | seconds {TOTAL}')
+if __name__ != '__main__' and 'frames' in sys.argv: print('voice:', ' '.join(f'{a} {round(b * 1000)}' for a, b in T.clips), f'| verse {V0:.2f} to {V1:.2f} aaqib-028013.flac from {VF} for {VT - VF:.2f} | seconds {TOTAL}')

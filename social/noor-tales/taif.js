@@ -1,5 +1,5 @@
-// The hardest day (Sahih al-Bukhari 3231, Sahih Muslim 1795). The Prophet, Aisha and the angels are never drawn: only the land, the clouds, the two mountains and their names.
-const PR = ['The Prophet \ufdfa', '#2F6E62'], AI = ['Aisha', '#A5602E'], GB = ['The angel Gabriel', '#2F6E8A'], AM = ['The angel of the mountains', '#6B5A8A'], MK = '#A5402E', WHO = {};
+// The hardest day (Sahih al-Bukhari 3231, Sahih Muslim 1795). The Prophet, Aishah and the angels are never drawn: only the land, the clouds, the two mountains and their names.
+const PR = ['The Prophet \ufdfa', '#2F6E62'], AI = ['Aishah', '#A5602E'], GB = ['The angel Gabriel', '#2F6E8A'], AM = ['The angel of the mountains', '#6B5A8A'], MK = '#A5402E', WHO = {};
 /* Makkah between its two mountains, seen from far */
 const TWO = (t, o = {}) => LAND_(t, { s: 311, hor: 700, sk: 'day', far: 'rock', g: 'pale', gy: 960, rocks: 6, tufts: 30, key: 'tw', ...o, f: () => { mount(40, 1030, 780, 720, 4, { a: '#A5806A', b: '#54404A' }); mount(1040, 1030, 780, 760, 9, { a: '#A5806A', b: '#54404A' }); village(1060, 23, { n: 4, k: .5, x0: 330, x1: 760 }) } });
 const WAY = (t, o = {}) => LAND_(t, { s: 313, hor: 690, sk: 'day', far: 'rock', near: 'dry', g: 'sand', gy: 880, rocks: 9, tufts: 40, key: 'wy', ...o, f: () => road([[500, 880], [560, 880], [640, 980], [700, 1120], [860, 1330], [1000, 2090], [120, 2090], [260, 1330], [420, 1120], [470, 980]], 0, '#E7C28E') });

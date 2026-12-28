@@ -71,9 +71,9 @@ export default A=>{const{T,g,cl,sm,out,back,mix,rad,C,rnd,tex,M,box,R,scn,cam,su
  K.shot('2.0',{...K.X.place('mos',{az:[12,-4]}),say:()=>big(372,136,'NOT SENT HOME.',(K.now()-W(2,0,'not'))/.3,`color:${INK}`)},'right');
  const dy=W(2,1,'day',.15);
  add(a(2,1),(t,q)=>{week(()=>1,sm(dy-.2,dy+.45,t));G.week.userData.t[5].o.rotation.z=0;const k=sm(dy,dy+1.6,t);go(fit(BB,4,2,580,1172,50,1030),fit([-1.9,-1.75,-.1,1.9,1.6,.1],-4,2,585,1172,30,1050),k*.8);return big(372,136,'A DAY FOR THEM.',(t-dy)/.3,'color:#FFD469')},'down',0,.55);
- // 3: Aisha
+ // 3: Aishah
  add(a(3,0),(t,q)=>{show('#F2B53C',['heaps'],{from:[-3,5,4.4],sh:.24});G.heaps.userData.b.forEach(o=>{const{y,j,i}=o.userData,k=cl((q-.15-j*(i==3?.105:.09)-i*.03)/.28);o.visible=k>0;o.position.y=y+(1-out(k))*.9});fit([-2.6,0,-.4,2.6,2.32,.5],mix(-14,6,sm(0,2.7,q)),mix(12,6,sm(0,2.7,q)),690,1172,60,1020);return big(372,146,'SHE LEARNED<br>MORE.',(t-W(3,0,'learned'))/.3,`color:${INK}`)},'left',0,.55);
- K.shot('3.1',{...K.X.place('vil',{bg:'#F7C08F',az:[14,2]}),say:()=>lab(540,440,'Aisha','عائشة',(K.now()-W(3,1,'wife.'))/.3)},'open',[540,860]);
+ K.shot('3.1',{...K.X.place('vil',{bg:'#F7C08F',az:[14,2]}),say:()=>lab(540,440,'Aishah','عائشة',(K.now()-W(3,1,'wife.'))/.3)},'open',[540,860]);
  const hq=W(3,2,'hard',.1);
  K.shot('3.2',{...K.X.place('oas'),say:()=>[0,1,2].map(i=>bub([260,560,850][i],[475,440,480][i],(K.now()-hq-i*.22)/.3))},'turn');
  const qt=(x,k,c)=>k<=0?'':`<div style="position:absolute;left:110px;top:365px;width:860px;background:${c};color:#fffdf7;border-radius:54px 54px 54px 12px;padding:30px 48px 42px;font:800 84px/1.02 'Bricolage Grotesque';letter-spacing:-.03em;transform-origin:20% 100%;transform:scale(${back(k)})">${x}</div>`;
