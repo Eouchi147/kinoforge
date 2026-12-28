@@ -1,0 +1,43 @@
+{
+"voice": "a",
+"text": "And then you see the whole room.",
+"duration": 2.12,
+"heard": "and then you see the whole room.",
+"words": [
+[
+0.0,
+0.16,
+"and"
+],
+[
+0.16,
+0.38,
+"then"
+],
+[
+0.38,
+0.62,
+"you"
+],
+[
+0.62,
+0.82,
+"see"
+],
+[
+0.82,
+0.98,
+"the"
+],
+[
+0.98,
+1.34,
+"whole"
+],
+[
+1.34,
+1.68,
+"room."
+]
+]
+}

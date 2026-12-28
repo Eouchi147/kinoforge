@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "Your turn. Don't eat anything.",
+"duration": 2.35,
+"heard": "Your turn. Don't eat anything.",
+"words": [
+[
+0.0,
+0.4,
+"Your"
+],
+[
+0.4,
+0.64,
+"turn."
+],
+[
+1.02,
+1.48,
+"Don't"
+],
+[
+1.48,
+1.48,
+"eat"
+],
+[
+1.48,
+1.78,
+"anything."
+]
+]
+}

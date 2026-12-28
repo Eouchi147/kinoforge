@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "He came to become Muslim. Then he pulled his hand back.",
+"duration": 3.63,
+"heard": "He came to become Muslim, then he pulled his hand back.",
+"words": [
+[
+0.0,
+0.42,
+"He"
+],
+[
+0.42,
+0.66,
+"came"
+],
+[
+0.66,
+0.82,
+"to"
+],
+[
+0.82,
+1.08,
+"become"
+],
+[
+1.08,
+1.52,
+"Muslim,"
+],
+[
+2.02,
+2.26,
+"then"
+],
+[
+2.26,
+2.4,
+"he"
+],
+[
+2.4,
+2.58,
+"pulled"
+],
+[
+2.58,
+2.76,
+"his"
+],
+[
+2.76,
+3.0,
+"hand"
+],
+[
+3.0,
+3.2,
+"back."
+]
+]
+}

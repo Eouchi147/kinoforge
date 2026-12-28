@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "You have counted them, haven't you? The years you wasted.",
+"duration": 3.38,
+"heard": "You have counted them, haven't you? The years you wasted.",
+"words": [
+[
+0.0,
+0.44,
+"You"
+],
+[
+0.44,
+0.56,
+"have"
+],
+[
+0.56,
+0.86,
+"counted"
+],
+[
+0.86,
+1.06,
+"them,"
+],
+[
+1.18,
+1.42,
+"haven't"
+],
+[
+1.42,
+1.56,
+"you?"
+],
+[
+1.94,
+2.06,
+"The"
+],
+[
+2.06,
+2.38,
+"years"
+],
+[
+2.38,
+2.62,
+"you"
+],
+[
+2.62,
+2.94,
+"wasted."
+]
+]
+}

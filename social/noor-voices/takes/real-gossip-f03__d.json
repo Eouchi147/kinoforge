@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "We know that your chest gets tight from what they say.",
+"duration": 3.12,
+"heard": "We know that your chest gets tight from what they say.",
+"words": [
+[
+0.0,
+0.4,
+"We"
+],
+[
+0.4,
+0.66,
+"know"
+],
+[
+0.66,
+0.86,
+"that"
+],
+[
+0.86,
+0.96,
+"your"
+],
+[
+0.96,
+1.26,
+"chest"
+],
+[
+1.26,
+1.54,
+"gets"
+],
+[
+1.54,
+1.9,
+"tight"
+],
+[
+1.9,
+2.14,
+"from"
+],
+[
+2.14,
+2.28,
+"what"
+],
+[
+2.28,
+2.46,
+"they"
+],
+[
+2.46,
+2.7,
+"say."
+]
+]
+}

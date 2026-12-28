@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "It is long, so take it in two halves.",
+"duration": 2.96,
+"heard": "It is long, so take it in two halves.",
+"words": [
+[
+0.0,
+0.4,
+"It"
+],
+[
+0.4,
+0.54,
+"is"
+],
+[
+0.54,
+0.86,
+"long,"
+],
+[
+1.26,
+1.44,
+"so"
+],
+[
+1.44,
+1.68,
+"take"
+],
+[
+1.68,
+1.78,
+"it"
+],
+[
+1.78,
+1.9,
+"in"
+],
+[
+1.9,
+2.16,
+"two"
+],
+[
+2.16,
+2.48,
+"halves."
+]
+]
+}

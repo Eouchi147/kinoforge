@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "He said that fourteen hundred years ago.",
+"duration": 2.99,
+"heard": "He said that 1 ,400 years ago.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.6,
+"said"
+],
+[
+0.6,
+0.82,
+"that"
+],
+[
+0.82,
+1.16,
+"1"
+],
+[
+1.16,
+1.7,
+",400"
+],
+[
+1.7,
+2.34,
+"years"
+],
+[
+2.34,
+2.64,
+"ago."
+]
+]
+}

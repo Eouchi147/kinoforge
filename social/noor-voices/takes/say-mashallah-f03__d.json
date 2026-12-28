@@ -1,0 +1,18 @@
+{
+"voice": "d",
+"text": "Three words.",
+"duration": 1.05,
+"heard": "Three words.",
+"words": [
+[
+0.0,
+0.28,
+"Three"
+],
+[
+0.28,
+0.52,
+"words."
+]
+]
+}

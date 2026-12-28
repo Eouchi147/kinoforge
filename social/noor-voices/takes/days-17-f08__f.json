@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "They saw his legs. They did not see what he weighed.",
+"duration": 3.29,
+"heard": "They saw his legs. They did not see what he weighed.",
+"words": [
+[
+0.0,
+0.4,
+"They"
+],
+[
+0.4,
+0.6,
+"saw"
+],
+[
+0.6,
+0.76,
+"his"
+],
+[
+0.76,
+1.1,
+"legs."
+],
+[
+1.64,
+1.8,
+"They"
+],
+[
+1.8,
+1.88,
+"did"
+],
+[
+1.88,
+2.08,
+"not"
+],
+[
+2.08,
+2.36,
+"see"
+],
+[
+2.36,
+2.5,
+"what"
+],
+[
+2.5,
+2.62,
+"he"
+],
+[
+2.62,
+2.82,
+"weighed."
+]
+]
+}

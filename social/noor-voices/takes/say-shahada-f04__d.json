@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "There is a small N in there. Let it melt.",
+"duration": 2.86,
+"heard": "There is a small an in there. Let it melt.",
+"words": [
+[
+0.0,
+0.44,
+"There"
+],
+[
+0.44,
+0.58,
+"is"
+],
+[
+0.58,
+0.7,
+"a"
+],
+[
+0.7,
+0.96,
+"small"
+],
+[
+0.96,
+1.24,
+"an"
+],
+[
+1.24,
+1.36,
+"in"
+],
+[
+1.36,
+1.58,
+"there."
+],
+[
+1.92,
+2.12,
+"Let"
+],
+[
+2.12,
+2.22,
+"it"
+],
+[
+2.22,
+2.42,
+"melt."
+]
+]
+}

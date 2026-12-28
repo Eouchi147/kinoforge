@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "The two S sounds make two different words.",
+"duration": 3.33,
+"heard": "The two S sounds make two different words.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.68,
+"two"
+],
+[
+0.68,
+1.0,
+"S"
+],
+[
+1.0,
+1.44,
+"sounds"
+],
+[
+1.44,
+1.8,
+"make"
+],
+[
+1.8,
+2.18,
+"two"
+],
+[
+2.18,
+2.52,
+"different"
+],
+[
+2.52,
+2.82,
+"words."
+]
+]
+}

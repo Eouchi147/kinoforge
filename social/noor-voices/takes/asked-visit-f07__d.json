@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "The camel can wait outside. Bring the hard question in.",
+"duration": 3.81,
+"heard": "The camel can wait outside. Bring the hard question in.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.66,
+"camel"
+],
+[
+0.66,
+0.9,
+"can"
+],
+[
+0.9,
+1.04,
+"wait"
+],
+[
+1.04,
+1.44,
+"outside."
+],
+[
+2.1,
+2.34,
+"Bring"
+],
+[
+2.34,
+2.54,
+"the"
+],
+[
+2.54,
+2.78,
+"hard"
+],
+[
+2.78,
+3.16,
+"question"
+],
+[
+3.16,
+3.42,
+"in."
+]
+]
+}

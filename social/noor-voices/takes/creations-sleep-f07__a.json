@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "Say it before you reach for your phone.",
+"duration": 2.04,
+"heard": "Say it before you reach for your phone.",
+"words": [
+[
+0.0,
+0.26,
+"Say"
+],
+[
+0.26,
+0.4,
+"it"
+],
+[
+0.4,
+0.62,
+"before"
+],
+[
+0.62,
+0.82,
+"you"
+],
+[
+0.82,
+1.06,
+"reach"
+],
+[
+1.06,
+1.24,
+"for"
+],
+[
+1.24,
+1.36,
+"your"
+],
+[
+1.36,
+1.62,
+"phone."
+]
+]
+}

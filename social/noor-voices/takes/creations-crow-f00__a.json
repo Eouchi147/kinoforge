@@ -1,0 +1,58 @@
+{
+"voice": "a",
+"text": "The first killer on earth had a problem. The body.",
+"duration": 3.66,
+"heard": "The first killer on earth had a problem. The body.",
+"words": [
+[
+0.0,
+0.12,
+"The"
+],
+[
+0.12,
+0.44,
+"first"
+],
+[
+0.44,
+0.8,
+"killer"
+],
+[
+0.8,
+1.06,
+"on"
+],
+[
+1.06,
+1.34,
+"earth"
+],
+[
+1.34,
+1.58,
+"had"
+],
+[
+1.58,
+1.68,
+"a"
+],
+[
+1.68,
+2.06,
+"problem."
+],
+[
+2.54,
+2.78,
+"The"
+],
+[
+2.78,
+3.1,
+"body."
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Now the night is with Someone who never sleeps.",
+"duration": 2.99,
+"heard": "Now the night is with someone who never sleeps.",
+"words": [
+[
+0.0,
+0.46,
+"Now"
+],
+[
+0.46,
+0.64,
+"the"
+],
+[
+0.64,
+0.86,
+"night"
+],
+[
+0.86,
+1.08,
+"is"
+],
+[
+1.08,
+1.24,
+"with"
+],
+[
+1.24,
+1.56,
+"someone"
+],
+[
+1.56,
+1.8,
+"who"
+],
+[
+1.8,
+2.12,
+"never"
+],
+[
+2.12,
+2.5,
+"sleeps."
+]
+]
+}

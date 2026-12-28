@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Your line is the middle one. Take it slowly.",
+"duration": 3.33,
+"heard": "Your line is the middle one. Take it slowly.",
+"words": [
+[
+0.0,
+0.4,
+"Your"
+],
+[
+0.4,
+0.76,
+"line"
+],
+[
+0.76,
+1.12,
+"is"
+],
+[
+1.12,
+1.28,
+"the"
+],
+[
+1.28,
+1.5,
+"middle"
+],
+[
+1.5,
+1.78,
+"one."
+],
+[
+2.14,
+2.44,
+"Take"
+],
+[
+2.44,
+2.56,
+"it"
+],
+[
+2.56,
+2.86,
+"slowly."
+]
+]
+}

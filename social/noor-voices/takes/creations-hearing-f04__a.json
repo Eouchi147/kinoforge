@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "Hearing. Then sight. Then hearts. So that you would be thankful.",
+"duration": 4.73,
+"heard": "hearing, then sight, then hearts, so that you would be thankful.",
+"words": [
+[
+0.0,
+0.38,
+"hearing,"
+],
+[
+0.96,
+1.08,
+"then"
+],
+[
+1.08,
+1.46,
+"sight,"
+],
+[
+2.08,
+2.18,
+"then"
+],
+[
+2.18,
+2.66,
+"hearts,"
+],
+[
+3.04,
+3.26,
+"so"
+],
+[
+3.26,
+3.4,
+"that"
+],
+[
+3.4,
+3.58,
+"you"
+],
+[
+3.58,
+3.7,
+"would"
+],
+[
+3.7,
+3.82,
+"be"
+],
+[
+3.82,
+4.24,
+"thankful."
+]
+]
+}

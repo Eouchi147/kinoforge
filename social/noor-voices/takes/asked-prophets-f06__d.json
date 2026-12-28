@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "Nobody listened to him. And Muhammad still called him a prophet.",
+"duration": 3.93,
+"heard": "Nobody listened to him, and Muhammad still called him a prophet.",
+"words": [
+[
+0.0,
+0.5,
+"Nobody"
+],
+[
+0.5,
+0.84,
+"listened"
+],
+[
+0.84,
+1.04,
+"to"
+],
+[
+1.04,
+1.22,
+"him,"
+],
+[
+1.48,
+1.88,
+"and"
+],
+[
+1.88,
+2.2,
+"Muhammad"
+],
+[
+2.2,
+2.6,
+"still"
+],
+[
+2.6,
+2.92,
+"called"
+],
+[
+2.92,
+3.08,
+"him"
+],
+[
+3.08,
+3.16,
+"a"
+],
+[
+3.16,
+3.46,
+"prophet."
+]
+]
+}

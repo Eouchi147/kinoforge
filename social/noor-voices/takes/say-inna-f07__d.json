@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Now all of it, while the house is quiet.",
+"duration": 3.17,
+"heard": "Now all of it, while the house is quiet.",
+"words": [
+[
+0.0,
+0.52,
+"Now"
+],
+[
+0.52,
+1.02,
+"all"
+],
+[
+1.02,
+1.18,
+"of"
+],
+[
+1.18,
+1.36,
+"it,"
+],
+[
+1.6,
+1.84,
+"while"
+],
+[
+1.84,
+1.98,
+"the"
+],
+[
+1.98,
+2.22,
+"house"
+],
+[
+2.22,
+2.38,
+"is"
+],
+[
+2.38,
+2.68,
+"quiet."
+]
+]
+}

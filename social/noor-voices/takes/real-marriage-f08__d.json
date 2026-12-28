@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "And the rest of us? Let's wash the cup.",
+"duration": 2.64,
+"heard": "And the rest of us, let's wash the cup.",
+"words": [
+[
+0.0,
+0.36,
+"And"
+],
+[
+0.36,
+0.48,
+"the"
+],
+[
+0.48,
+0.64,
+"rest"
+],
+[
+0.64,
+0.78,
+"of"
+],
+[
+0.78,
+0.96,
+"us,"
+],
+[
+1.46,
+1.72,
+"let's"
+],
+[
+1.72,
+1.88,
+"wash"
+],
+[
+1.88,
+2.08,
+"the"
+],
+[
+2.08,
+2.26,
+"cup."
+]
+]
+}

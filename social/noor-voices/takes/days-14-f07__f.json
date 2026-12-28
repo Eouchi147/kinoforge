@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "Now look up. The sun is coming closer.",
+"duration": 2.86,
+"heard": "Now look up, the sun is coming closer.",
+"words": [
+[
+0.0,
+0.42,
+"Now"
+],
+[
+0.42,
+0.6,
+"look"
+],
+[
+0.6,
+0.76,
+"up,"
+],
+[
+1.32,
+1.42,
+"the"
+],
+[
+1.42,
+1.7,
+"sun"
+],
+[
+1.7,
+1.86,
+"is"
+],
+[
+1.86,
+2.04,
+"coming"
+],
+[
+2.04,
+2.42,
+"closer."
+]
+]
+}

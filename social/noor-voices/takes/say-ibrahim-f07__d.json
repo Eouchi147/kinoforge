@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "The last one starts with a squeeze in the throat.",
+"duration": 2.86,
+"heard": "The last one starts with a squeeze in the throat.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.68,
+"last"
+],
+[
+0.68,
+0.88,
+"one"
+],
+[
+0.88,
+1.18,
+"starts"
+],
+[
+1.18,
+1.42,
+"with"
+],
+[
+1.42,
+1.5,
+"a"
+],
+[
+1.5,
+1.82,
+"squeeze"
+],
+[
+1.82,
+2.1,
+"in"
+],
+[
+2.1,
+2.2,
+"the"
+],
+[
+2.2,
+2.44,
+"throat."
+]
+]
+}

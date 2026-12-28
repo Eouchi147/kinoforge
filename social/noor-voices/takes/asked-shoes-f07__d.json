@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "Leave the street at the door, and whatever was following you.",
+"duration": 3.57,
+"heard": "leave the street at the door, and whatever was following you.",
+"words": [
+[
+0.0,
+0.44,
+"leave"
+],
+[
+0.44,
+0.62,
+"the"
+],
+[
+0.62,
+0.84,
+"street"
+],
+[
+0.84,
+0.98,
+"at"
+],
+[
+0.98,
+1.08,
+"the"
+],
+[
+1.08,
+1.38,
+"door,"
+],
+[
+1.64,
+2.0,
+"and"
+],
+[
+2.0,
+2.38,
+"whatever"
+],
+[
+2.38,
+2.66,
+"was"
+],
+[
+2.66,
+2.96,
+"following"
+],
+[
+2.96,
+3.22,
+"you."
+]
+]
+}

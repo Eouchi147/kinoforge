@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Then come the scales. They do not weigh what you think.",
+"duration": 3.5,
+"heard": "Then come the scales. They do not weigh what you think.",
+"words": [
+[
+0.0,
+0.4,
+"Then"
+],
+[
+0.4,
+0.6,
+"come"
+],
+[
+0.6,
+0.74,
+"the"
+],
+[
+0.74,
+1.04,
+"scales."
+],
+[
+1.66,
+1.88,
+"They"
+],
+[
+1.88,
+1.98,
+"do"
+],
+[
+1.98,
+2.22,
+"not"
+],
+[
+2.22,
+2.52,
+"weigh"
+],
+[
+2.52,
+2.72,
+"what"
+],
+[
+2.72,
+2.84,
+"you"
+],
+[
+2.84,
+3.06,
+"think."
+]
+]
+}

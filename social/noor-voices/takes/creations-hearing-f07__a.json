@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "Somebody has been calling you from the next room. Turn round.",
+"duration": 3.37,
+"heard": "Somebody has been calling you from the next room. Turn round.",
+"words": [
+[
+0.0,
+0.34,
+"Somebody"
+],
+[
+0.34,
+0.56,
+"has"
+],
+[
+0.56,
+0.68,
+"been"
+],
+[
+0.68,
+1.02,
+"calling"
+],
+[
+1.02,
+1.22,
+"you"
+],
+[
+1.22,
+1.36,
+"from"
+],
+[
+1.36,
+1.48,
+"the"
+],
+[
+1.48,
+1.68,
+"next"
+],
+[
+1.68,
+2.02,
+"room."
+],
+[
+2.36,
+2.54,
+"Turn"
+],
+[
+2.54,
+2.82,
+"round."
+]
+]
+}

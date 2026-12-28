@@ -1,0 +1,18 @@
+{
+"voice": "d",
+"text": "Your turn.",
+"duration": 0.9,
+"heard": "your turn.",
+"words": [
+[
+0.0,
+0.26,
+"your"
+],
+[
+0.26,
+0.5,
+"turn."
+]
+]
+}

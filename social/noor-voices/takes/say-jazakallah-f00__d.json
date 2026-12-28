@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Many people say only half of this thank you.",
+"duration": 2.74,
+"heard": "Many people say only half of this, thank you.",
+"words": [
+[
+0.0,
+0.44,
+"Many"
+],
+[
+0.44,
+0.68,
+"people"
+],
+[
+0.68,
+0.94,
+"say"
+],
+[
+0.94,
+1.2,
+"only"
+],
+[
+1.2,
+1.6,
+"half"
+],
+[
+1.6,
+1.78,
+"of"
+],
+[
+1.78,
+1.96,
+"this,"
+],
+[
+2.0,
+2.2,
+"thank"
+],
+[
+2.2,
+2.4,
+"you."
+]
+]
+}

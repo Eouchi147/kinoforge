@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "A small hand was running all over the plate.",
+"duration": 2.88,
+"heard": "A small hand was running all over the plate.",
+"words": [
+[
+0.0,
+0.34,
+"A"
+],
+[
+0.34,
+0.62,
+"small"
+],
+[
+0.62,
+0.96,
+"hand"
+],
+[
+0.96,
+1.2,
+"was"
+],
+[
+1.2,
+1.5,
+"running"
+],
+[
+1.5,
+1.88,
+"all"
+],
+[
+1.88,
+2.1,
+"over"
+],
+[
+2.1,
+2.22,
+"the"
+],
+[
+2.22,
+2.46,
+"plate."
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "And what did the father hear? Use my name.",
+"duration": 3.52,
+"heard": "And what did the father hear? Use my name.",
+"words": [
+[
+0.0,
+0.4,
+"And"
+],
+[
+0.4,
+0.62,
+"what"
+],
+[
+0.62,
+0.76,
+"did"
+],
+[
+0.76,
+0.84,
+"the"
+],
+[
+0.84,
+1.06,
+"father"
+],
+[
+1.06,
+1.36,
+"hear?"
+],
+[
+1.98,
+2.38,
+"Use"
+],
+[
+2.38,
+2.74,
+"my"
+],
+[
+2.74,
+3.0,
+"name."
+]
+]
+}

@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "And back it comes:",
+"duration": 1.44,
+"heard": "And back it comes.",
+"words": [
+[
+0.0,
+0.22,
+"And"
+],
+[
+0.22,
+0.42,
+"back"
+],
+[
+0.42,
+0.56,
+"it"
+],
+[
+0.56,
+0.84,
+"comes."
+]
+]
+}

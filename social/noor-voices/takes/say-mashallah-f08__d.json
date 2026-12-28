@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "You may know its sister, the one about tomorrow:",
+"duration": 2.84,
+"heard": "You may know its sister, the one about tomorrow.",
+"words": [
+[
+0.0,
+0.38,
+"You"
+],
+[
+0.38,
+0.52,
+"may"
+],
+[
+0.52,
+0.7,
+"know"
+],
+[
+0.7,
+0.82,
+"its"
+],
+[
+0.82,
+1.18,
+"sister,"
+],
+[
+1.52,
+1.62,
+"the"
+],
+[
+1.62,
+1.74,
+"one"
+],
+[
+1.74,
+1.9,
+"about"
+],
+[
+1.9,
+2.24,
+"tomorrow."
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "His friend says: Are you running away from what God wrote?",
+"duration": 3.66,
+"heard": "His friend says, Are you running away from what God wrote?",
+"words": [
+[
+0.0,
+0.4,
+"His"
+],
+[
+0.4,
+0.64,
+"friend"
+],
+[
+0.64,
+0.94,
+"says,"
+],
+[
+1.4,
+1.82,
+"Are"
+],
+[
+1.82,
+1.96,
+"you"
+],
+[
+1.96,
+2.16,
+"running"
+],
+[
+2.16,
+2.46,
+"away"
+],
+[
+2.46,
+2.64,
+"from"
+],
+[
+2.64,
+2.78,
+"what"
+],
+[
+2.78,
+2.96,
+"God"
+],
+[
+2.96,
+3.2,
+"wrote?"
+]
+]
+}

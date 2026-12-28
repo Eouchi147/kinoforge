@@ -1,31 +1,31 @@
 {
 "voice": "d",
-"text": "And now Papa walks like this. Tip. Tip. Tip.",
+"text": "And now Daddy walks like this. Tip. Tip. Tip.",
 "duration": 4.01,
-"heard": "And now Papa walks like this. Tip, tip, tip.",
+"heard": "And now daddy walks like this. Tip, tip, tip.",
 "words": [
 [
 0.0,
-0.4,
+0.42,
 "And"
 ],
 [
-0.4,
-0.6,
+0.42,
+0.64,
 "now"
 ],
 [
-0.6,
-0.88,
-"Papa"
+0.64,
+0.9,
+"daddy"
 ],
 [
-0.88,
-1.18,
+0.9,
+1.16,
 "walks"
 ],
 [
-1.18,
+1.16,
 1.44,
 "like"
 ],
@@ -35,18 +35,18 @@
 "this."
 ],
 [
-2.1,
-2.44,
+1.96,
+2.42,
 "Tip,"
 ],
 [
-2.78,
+2.74,
 3.02,
 "tip,"
 ],
 [
-3.38,
-3.6,
+3.4,
+3.62,
 "tip."
 ]
 ]

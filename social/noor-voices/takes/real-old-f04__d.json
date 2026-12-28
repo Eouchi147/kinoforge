@@ -1,0 +1,33 @@
+{
+"voice": "d",
+"text": "More than wiped away. Changed.",
+"duration": 2.61,
+"heard": "More than wiped away, changed.",
+"words": [
+[
+0.0,
+0.44,
+"More"
+],
+[
+0.44,
+0.62,
+"than"
+],
+[
+0.62,
+0.86,
+"wiped"
+],
+[
+0.86,
+1.2,
+"away,"
+],
+[
+1.74,
+2.02,
+"changed."
+]
+]
+}

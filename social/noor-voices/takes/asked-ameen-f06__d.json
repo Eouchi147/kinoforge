@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "Choose one name tonight. And keep the secret.",
+"duration": 3.17,
+"heard": "Choose one name tonight and keep the secret",
+"words": [
+[
+0.0,
+0.48,
+"Choose"
+],
+[
+0.48,
+0.9,
+"one"
+],
+[
+0.9,
+1.14,
+"name"
+],
+[
+1.14,
+1.48,
+"tonight"
+],
+[
+1.48,
+2.06,
+"and"
+],
+[
+2.06,
+2.26,
+"keep"
+],
+[
+2.26,
+2.44,
+"the"
+],
+[
+2.44,
+2.7,
+"secret"
+]
+]
+}

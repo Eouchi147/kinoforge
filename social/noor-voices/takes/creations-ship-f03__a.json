@@ -1,0 +1,53 @@
+{
+"voice": "a",
+"text": "No wind. No land. Nothing to do but wait.",
+"duration": 4.0,
+"heard": "No wind, no land, nothing to do but wait.",
+"words": [
+[
+0.0,
+0.22,
+"No"
+],
+[
+0.22,
+0.6,
+"wind,"
+],
+[
+1.1,
+1.26,
+"no"
+],
+[
+1.26,
+1.72,
+"land,"
+],
+[
+2.16,
+2.48,
+"nothing"
+],
+[
+2.48,
+2.72,
+"to"
+],
+[
+2.72,
+2.94,
+"do"
+],
+[
+2.94,
+3.14,
+"but"
+],
+[
+3.14,
+3.4,
+"wait."
+]
+]
+}

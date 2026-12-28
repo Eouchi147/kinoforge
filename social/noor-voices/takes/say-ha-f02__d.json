@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "An old scholar said there is some hoarseness in it.",
+"duration": 3.39,
+"heard": "An old scholar said there is some hoarseness in it.",
+"words": [
+[
+0.0,
+0.4,
+"An"
+],
+[
+0.4,
+0.62,
+"old"
+],
+[
+0.62,
+0.96,
+"scholar"
+],
+[
+0.96,
+1.36,
+"said"
+],
+[
+1.36,
+1.62,
+"there"
+],
+[
+1.62,
+1.88,
+"is"
+],
+[
+1.88,
+2.1,
+"some"
+],
+[
+2.1,
+2.64,
+"hoarseness"
+],
+[
+2.64,
+2.84,
+"in"
+],
+[
+2.84,
+2.98,
+"it."
+]
+]
+}

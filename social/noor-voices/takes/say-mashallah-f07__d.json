@@ -1,0 +1,23 @@
+{
+"voice": "d",
+"text": "Now all three.",
+"duration": 1.17,
+"heard": "Now all three.",
+"words": [
+[
+0.0,
+0.26,
+"Now"
+],
+[
+0.26,
+0.46,
+"all"
+],
+[
+0.46,
+0.68,
+"three."
+]
+]
+}

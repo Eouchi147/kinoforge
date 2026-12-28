@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "The last word starts with a scrape, like a stuck crumb.",
+"duration": 3.71,
+"heard": "The last word starts with a scrape, like a stuck crumb.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.66,
+"last"
+],
+[
+0.66,
+0.96,
+"word"
+],
+[
+0.96,
+1.28,
+"starts"
+],
+[
+1.28,
+1.52,
+"with"
+],
+[
+1.52,
+1.6,
+"a"
+],
+[
+1.6,
+1.92,
+"scrape,"
+],
+[
+2.26,
+2.42,
+"like"
+],
+[
+2.42,
+2.54,
+"a"
+],
+[
+2.54,
+2.84,
+"stuck"
+],
+[
+2.84,
+3.36,
+"crumb."
+]
+]
+}

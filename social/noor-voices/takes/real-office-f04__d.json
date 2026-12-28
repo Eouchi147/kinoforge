@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "We can see that you are a good man.",
+"duration": 2.62,
+"heard": "We can see that you are a good man.",
+"words": [
+[
+0.0,
+0.42,
+"We"
+],
+[
+0.42,
+0.64,
+"can"
+],
+[
+0.64,
+0.92,
+"see"
+],
+[
+0.92,
+1.18,
+"that"
+],
+[
+1.18,
+1.36,
+"you"
+],
+[
+1.36,
+1.52,
+"are"
+],
+[
+1.52,
+1.6,
+"a"
+],
+[
+1.6,
+1.8,
+"good"
+],
+[
+1.8,
+2.1,
+"man."
+]
+]
+}

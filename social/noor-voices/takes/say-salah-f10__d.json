@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "Tired? Put the bag down. It is time.",
+"duration": 3.04,
+"heard": "Tired? Put the bag down. It is time.",
+"words": [
+[
+0.0,
+0.64,
+"Tired?"
+],
+[
+1.0,
+1.26,
+"Put"
+],
+[
+1.26,
+1.38,
+"the"
+],
+[
+1.38,
+1.56,
+"bag"
+],
+[
+1.56,
+1.8,
+"down."
+],
+[
+2.16,
+2.26,
+"It"
+],
+[
+2.26,
+2.4,
+"is"
+],
+[
+2.4,
+2.62,
+"time."
+]
+]
+}

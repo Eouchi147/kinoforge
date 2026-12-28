@@ -1,0 +1,38 @@
+{
+"voice": "d",
+"text": "And this is the whole greeting.",
+"duration": 2.39,
+"heard": "And this is the whole greeting.",
+"words": [
+[
+0.0,
+0.46,
+"And"
+],
+[
+0.46,
+0.8,
+"this"
+],
+[
+0.8,
+1.1,
+"is"
+],
+[
+1.1,
+1.24,
+"the"
+],
+[
+1.24,
+1.58,
+"whole"
+],
+[
+1.58,
+1.96,
+"greeting."
+]
+]
+}

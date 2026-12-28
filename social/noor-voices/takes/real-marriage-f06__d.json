@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "If talking always turns into war, ask a counsellor.",
+"duration": 3.68,
+"heard": "If talking always turns into war, ask a counselor.",
+"words": [
+[
+0.0,
+0.42,
+"If"
+],
+[
+0.42,
+0.78,
+"talking"
+],
+[
+0.78,
+1.24,
+"always"
+],
+[
+1.24,
+1.58,
+"turns"
+],
+[
+1.58,
+1.84,
+"into"
+],
+[
+1.84,
+2.22,
+"war,"
+],
+[
+2.5,
+2.78,
+"ask"
+],
+[
+2.78,
+2.92,
+"a"
+],
+[
+2.92,
+3.24,
+"counselor."
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "Nobody could make him stop. And nobody can make you start.",
+"duration": 4.06,
+"heard": "Nobody could make him stop, and nobody can make you start.",
+"words": [
+[
+0.0,
+0.54,
+"Nobody"
+],
+[
+0.54,
+0.74,
+"could"
+],
+[
+0.74,
+0.92,
+"make"
+],
+[
+0.92,
+1.06,
+"him"
+],
+[
+1.06,
+1.34,
+"stop,"
+],
+[
+1.88,
+2.18,
+"and"
+],
+[
+2.18,
+2.56,
+"nobody"
+],
+[
+2.56,
+3.04,
+"can"
+],
+[
+3.04,
+3.22,
+"make"
+],
+[
+3.22,
+3.34,
+"you"
+],
+[
+3.34,
+3.6,
+"start."
+]
+]
+}

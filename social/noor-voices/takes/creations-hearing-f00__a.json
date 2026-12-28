@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "Somebody says your name. Quick, follow the sound.",
+"duration": 2.74,
+"heard": "Somebody says your name. Quick, follow the sound.",
+"words": [
+[
+0.0,
+0.28,
+"Somebody"
+],
+[
+0.28,
+0.52,
+"says"
+],
+[
+0.52,
+0.7,
+"your"
+],
+[
+0.7,
+0.92,
+"name."
+],
+[
+1.14,
+1.38,
+"Quick,"
+],
+[
+1.66,
+1.86,
+"follow"
+],
+[
+1.86,
+2.04,
+"the"
+],
+[
+2.04,
+2.28,
+"sound."
+]
+]
+}

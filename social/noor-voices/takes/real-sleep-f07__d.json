@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "The Qur'an says where hearts find their rest.",
+"duration": 3.38,
+"heard": "The Quran says, where hearts find their rest?",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.64,
+"Quran"
+],
+[
+0.64,
+1.04,
+"says,"
+],
+[
+1.44,
+1.74,
+"where"
+],
+[
+1.74,
+2.2,
+"hearts"
+],
+[
+2.2,
+2.54,
+"find"
+],
+[
+2.54,
+2.78,
+"their"
+],
+[
+2.78,
+3.06,
+"rest?"
+]
+]
+}

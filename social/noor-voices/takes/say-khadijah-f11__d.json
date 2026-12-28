@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "Press the T with your whole tongue, like a stamp.",
+"duration": 3.01,
+"heard": "Press the tea with your whole tongue like a stamp.",
+"words": [
+[
+0.0,
+0.44,
+"Press"
+],
+[
+0.44,
+0.66,
+"the"
+],
+[
+0.66,
+0.86,
+"tea"
+],
+[
+0.86,
+1.06,
+"with"
+],
+[
+1.06,
+1.2,
+"your"
+],
+[
+1.2,
+1.48,
+"whole"
+],
+[
+1.48,
+1.84,
+"tongue"
+],
+[
+1.84,
+2.2,
+"like"
+],
+[
+2.2,
+2.32,
+"a"
+],
+[
+2.32,
+2.56,
+"stamp."
+]
+]
+}

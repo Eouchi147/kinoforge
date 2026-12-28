@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "That was the present. You send one. Ten come home.",
+"duration": 3.63,
+"heard": "That was the present. You send one, ten come home.",
+"words": [
+[
+0.0,
+0.42,
+"That"
+],
+[
+0.42,
+0.52,
+"was"
+],
+[
+0.52,
+0.66,
+"the"
+],
+[
+0.66,
+0.92,
+"present."
+],
+[
+1.42,
+1.58,
+"You"
+],
+[
+1.58,
+1.84,
+"send"
+],
+[
+1.84,
+2.12,
+"one,"
+],
+[
+2.54,
+2.74,
+"ten"
+],
+[
+2.74,
+2.96,
+"come"
+],
+[
+2.96,
+3.22,
+"home."
+]
+]
+}

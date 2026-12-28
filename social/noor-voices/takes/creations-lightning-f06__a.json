@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "Stay inside, and count. And when the thunder comes, join in.",
+"duration": 4.36,
+"heard": "Stay inside and count. And when the thunder comes, join in.",
+"words": [
+[
+0.0,
+0.26,
+"Stay"
+],
+[
+0.26,
+0.7,
+"inside"
+],
+[
+0.7,
+1.16,
+"and"
+],
+[
+1.16,
+1.5,
+"count."
+],
+[
+2.1,
+2.18,
+"And"
+],
+[
+2.18,
+2.28,
+"when"
+],
+[
+2.28,
+2.4,
+"the"
+],
+[
+2.4,
+2.68,
+"thunder"
+],
+[
+2.68,
+3.12,
+"comes,"
+],
+[
+3.38,
+3.7,
+"join"
+],
+[
+3.7,
+3.96,
+"in."
+]
+]
+}

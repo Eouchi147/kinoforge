@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "One cloud. One rain. Watch what it does.",
+"duration": 3.34,
+"heard": "One cloud, one rain. Watch what it does.",
+"words": [
+[
+0.0,
+0.22,
+"One"
+],
+[
+0.22,
+0.6,
+"cloud,"
+],
+[
+1.08,
+1.28,
+"one"
+],
+[
+1.28,
+1.6,
+"rain."
+],
+[
+2.04,
+2.34,
+"Watch"
+],
+[
+2.34,
+2.54,
+"what"
+],
+[
+2.54,
+2.62,
+"it"
+],
+[
+2.62,
+2.86,
+"does."
+]
+]
+}

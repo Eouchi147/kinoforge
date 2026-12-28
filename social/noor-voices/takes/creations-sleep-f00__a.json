@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "Tonight you will be taken, and you will let it happen.",
+"duration": 3.34,
+"heard": "Tonight you will be taken and you will let it happen.",
+"words": [
+[
+0.0,
+0.3,
+"Tonight"
+],
+[
+0.3,
+0.6,
+"you"
+],
+[
+0.6,
+0.7,
+"will"
+],
+[
+0.7,
+0.84,
+"be"
+],
+[
+0.84,
+1.24,
+"taken"
+],
+[
+1.24,
+1.8,
+"and"
+],
+[
+1.8,
+2.02,
+"you"
+],
+[
+2.02,
+2.16,
+"will"
+],
+[
+2.16,
+2.4,
+"let"
+],
+[
+2.4,
+2.52,
+"it"
+],
+[
+2.52,
+2.86,
+"happen."
+]
+]
+}

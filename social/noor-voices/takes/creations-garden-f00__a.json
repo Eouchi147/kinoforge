@@ -1,0 +1,63 @@
+{
+"voice": "a",
+"text": "This film cannot show you what it is about. Nobody can.",
+"duration": 3.79,
+"heard": "This film cannot show you what it is about. Nobody can.",
+"words": [
+[
+0.0,
+0.22,
+"This"
+],
+[
+0.22,
+0.54,
+"film"
+],
+[
+0.54,
+0.78,
+"cannot"
+],
+[
+0.78,
+1.32,
+"show"
+],
+[
+1.32,
+1.48,
+"you"
+],
+[
+1.48,
+1.66,
+"what"
+],
+[
+1.66,
+1.76,
+"it"
+],
+[
+1.76,
+1.9,
+"is"
+],
+[
+1.9,
+2.16,
+"about."
+],
+[
+2.56,
+2.94,
+"Nobody"
+],
+[
+2.94,
+3.34,
+"can."
+]
+]
+}

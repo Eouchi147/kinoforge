@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "The wrong was still wrong. But he saw something under it.",
+"duration": 4.27,
+"heard": "The wrong was still wrong, but he saw something under it.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.76,
+"wrong"
+],
+[
+0.76,
+1.2,
+"was"
+],
+[
+1.2,
+1.52,
+"still"
+],
+[
+1.52,
+1.94,
+"wrong,"
+],
+[
+2.38,
+2.66,
+"but"
+],
+[
+2.66,
+2.8,
+"he"
+],
+[
+2.8,
+3.08,
+"saw"
+],
+[
+3.08,
+3.44,
+"something"
+],
+[
+3.44,
+3.7,
+"under"
+],
+[
+3.7,
+3.92,
+"it."
+]
+]
+}

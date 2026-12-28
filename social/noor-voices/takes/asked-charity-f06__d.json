@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "He said: all of it is left. Except the shoulder.",
+"duration": 3.76,
+"heard": "He said, all of it is left, except the shoulder.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.64,
+"said,"
+],
+[
+1.08,
+1.54,
+"all"
+],
+[
+1.54,
+1.66,
+"of"
+],
+[
+1.66,
+1.76,
+"it"
+],
+[
+1.76,
+1.88,
+"is"
+],
+[
+1.88,
+2.2,
+"left,"
+],
+[
+2.52,
+2.88,
+"except"
+],
+[
+2.88,
+3.08,
+"the"
+],
+[
+3.08,
+3.3,
+"shoulder."
+]
+]
+}

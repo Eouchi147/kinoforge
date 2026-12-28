@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "You have asked for something. Now you knock on the door.",
+"duration": 3.3,
+"heard": "You have asked for something. Now you knock on the door.",
+"words": [
+[
+0.0,
+0.38,
+"You"
+],
+[
+0.38,
+0.48,
+"have"
+],
+[
+0.48,
+0.76,
+"asked"
+],
+[
+0.76,
+0.9,
+"for"
+],
+[
+0.9,
+1.26,
+"something."
+],
+[
+1.6,
+1.92,
+"Now"
+],
+[
+1.92,
+2.12,
+"you"
+],
+[
+2.12,
+2.32,
+"knock"
+],
+[
+2.32,
+2.48,
+"on"
+],
+[
+2.48,
+2.58,
+"the"
+],
+[
+2.58,
+2.8,
+"door."
+]
+]
+}

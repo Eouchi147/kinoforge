@@ -1,0 +1,63 @@
+{
+"voice": "d",
+"text": "Put the pen away. Carry your sister's share to her door.",
+"duration": 3.55,
+"heard": "Put the pen away, carry your sister's share to her door.",
+"words": [
+[
+0.0,
+0.38,
+"Put"
+],
+[
+0.38,
+0.52,
+"the"
+],
+[
+0.52,
+0.7,
+"pen"
+],
+[
+0.7,
+0.96,
+"away,"
+],
+[
+1.48,
+1.76,
+"carry"
+],
+[
+1.76,
+1.96,
+"your"
+],
+[
+1.96,
+2.4,
+"sister's"
+],
+[
+2.4,
+2.58,
+"share"
+],
+[
+2.58,
+2.76,
+"to"
+],
+[
+2.76,
+2.92,
+"her"
+],
+[
+2.92,
+3.12,
+"door."
+]
+]
+}

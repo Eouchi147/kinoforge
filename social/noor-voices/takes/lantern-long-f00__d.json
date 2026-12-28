@@ -1,58 +1,58 @@
 {
 "voice": "d",
-"text": "Look! A mountain! Oh. It is Papa. He is praying.",
-"duration": 4.66,
-"heard": "Look a mountain. Oh, it is Papa. He is praying",
+"text": "Look! A mountain! Oh. It is Daddy. He is praying.",
+"duration": 4.99,
+"heard": "Look! A mountain! Oh, it is Daddy. He is praying.",
 "words": [
 [
 0.0,
-0.52,
-"Look"
+0.48,
+"Look!"
 ],
 [
-0.52,
-0.98,
-"a"
+0.88,
+1.02,
+"A"
 ],
 [
-0.98,
-1.3,
-"mountain."
+1.02,
+1.34,
+"mountain!"
 ],
 [
-1.62,
-2.1,
+1.98,
+2.4,
 "Oh,"
 ],
 [
-2.32,
-2.62,
+2.88,
+2.98,
 "it"
 ],
 [
-2.62,
-2.74,
+2.98,
+3.12,
 "is"
 ],
 [
-2.74,
-3.04,
-"Papa."
+3.12,
+3.4,
+"Daddy."
 ],
 [
-3.34,
-3.9,
+3.88,
+4.0,
 "He"
 ],
 [
-3.9,
-4.02,
+4.0,
+4.12,
 "is"
 ],
 [
-4.02,
-4.32,
-"praying"
+4.12,
+4.5,
+"praying."
 ]
 ]
 }

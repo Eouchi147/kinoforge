@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "Thirty photos. Thirty deleted.",
+"duration": 2.83,
+"heard": "30 photos, 30 deleted.",
+"words": [
+[
+0.0,
+0.52,
+"30"
+],
+[
+0.52,
+0.92,
+"photos,"
+],
+[
+1.46,
+1.88,
+"30"
+],
+[
+1.88,
+2.32,
+"deleted."
+]
+]
+}

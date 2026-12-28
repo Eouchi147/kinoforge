@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "Warm the H, like breath on cold fingers.",
+"duration": 3.63,
+"heard": "Warm the H, like breath on cold fingers.",
+"words": [
+[
+0.0,
+0.54,
+"Warm"
+],
+[
+0.54,
+0.74,
+"the"
+],
+[
+0.74,
+1.12,
+"H,"
+],
+[
+1.56,
+1.74,
+"like"
+],
+[
+1.74,
+2.08,
+"breath"
+],
+[
+2.08,
+2.38,
+"on"
+],
+[
+2.38,
+2.7,
+"cold"
+],
+[
+2.7,
+3.12,
+"fingers."
+]
+]
+}

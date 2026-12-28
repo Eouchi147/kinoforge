@@ -1,0 +1,53 @@
+{
+"voice": "d",
+"text": "Precious. He said it out loud, in a market.",
+"duration": 3.46,
+"heard": "Precious. He said it out loud in a market.",
+"words": [
+[
+0.0,
+0.88,
+"Precious."
+],
+[
+1.26,
+1.44,
+"He"
+],
+[
+1.44,
+1.62,
+"said"
+],
+[
+1.62,
+1.76,
+"it"
+],
+[
+1.76,
+1.86,
+"out"
+],
+[
+1.86,
+2.2,
+"loud"
+],
+[
+2.2,
+2.6,
+"in"
+],
+[
+2.6,
+2.68,
+"a"
+],
+[
+2.68,
+2.96,
+"market."
+]
+]
+}

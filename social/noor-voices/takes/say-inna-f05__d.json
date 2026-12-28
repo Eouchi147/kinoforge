@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "we are going back.",
+"duration": 1.36,
+"heard": "We are going back.",
+"words": [
+[
+0.0,
+0.24,
+"We"
+],
+[
+0.24,
+0.32,
+"are"
+],
+[
+0.32,
+0.5,
+"going"
+],
+[
+0.5,
+0.8,
+"back."
+]
+]
+}

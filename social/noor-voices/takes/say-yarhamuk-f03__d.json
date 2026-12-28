@@ -1,0 +1,23 @@
+{
+"voice": "d",
+"text": "Then you say:",
+"duration": 1.12,
+"heard": "than you say.",
+"words": [
+[
+0.0,
+0.24,
+"than"
+],
+[
+0.24,
+0.38,
+"you"
+],
+[
+0.38,
+0.64,
+"say."
+]
+]
+}

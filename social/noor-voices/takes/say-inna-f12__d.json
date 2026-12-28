@@ -1,0 +1,58 @@
+{
+"voice": "d",
+"text": "You can say the words, and cry. He did both.",
+"duration": 3.27,
+"heard": "You can say the words and cry. He did both.",
+"words": [
+[
+0.0,
+0.34,
+"You"
+],
+[
+0.34,
+0.48,
+"can"
+],
+[
+0.48,
+0.64,
+"say"
+],
+[
+0.64,
+0.78,
+"the"
+],
+[
+0.78,
+1.08,
+"words"
+],
+[
+1.08,
+1.5,
+"and"
+],
+[
+1.5,
+1.8,
+"cry."
+],
+[
+2.28,
+2.44,
+"He"
+],
+[
+2.44,
+2.58,
+"did"
+],
+[
+2.58,
+2.8,
+"both."
+]
+]
+}

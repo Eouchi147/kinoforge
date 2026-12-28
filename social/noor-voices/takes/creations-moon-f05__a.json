@@ -1,0 +1,48 @@
+{
+"voice": "a",
+"text": "Then it is gone. And then, night one.",
+"duration": 3.42,
+"heard": "Then it is gone. And then night one.",
+"words": [
+[
+0.0,
+0.28,
+"Then"
+],
+[
+0.28,
+0.54,
+"it"
+],
+[
+0.54,
+0.68,
+"is"
+],
+[
+0.68,
+0.98,
+"gone."
+],
+[
+1.42,
+1.84,
+"And"
+],
+[
+1.84,
+2.14,
+"then"
+],
+[
+2.14,
+2.62,
+"night"
+],
+[
+2.62,
+2.98,
+"one."
+]
+]
+}
