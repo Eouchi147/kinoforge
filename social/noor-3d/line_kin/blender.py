@@ -18,7 +18,7 @@ for k, (x, y, a) in enumerate(((.030, -.262, .13), (-.105, -.345, -.34), (.12, -
 def build(bpy, ctx):
     K = Kit(bpy); S = dict(K=K); S['w'] = K.world('#93a8bd', .3); K.box('floor', (3, 3.2, .04), tile(K, 'floor', 'weathered_brown_planks', 1.3, '#a48f7c', rough=.55, bump=1., sat=.7), 0, loc=(0, -1.2, -.02)); K.box('out', (6, 5, .04), K.mat('outs', '#c9c4b8', .8, bump=(30, .4, .002)), 0, loc=(0, 2.9, -.021))
     dr = tile(K, 'door', 'green_rough_planks', .62, '#8fc4a8', rough=.62, bump=1., sat=1.2); n = dr.node_tree.nodes; [setattr(q.inputs['Rotation'], 'default_value', (0, math.pi / 2, 0)) for q in n if q.type == 'MAPPING']
-    for i in range(6): K.box('plank', (.1485, .036, 2.0), dr, .003, loc=(-.375 + .150 * i, .020, GAP + 1.0 + .0008 * (i % 2)))
+    for i in range(6): K.box('plank', (.1502, .036, 2.0), dr, .003, loc=(-.375 + .150 * i, .020, GAP + 1.0 + .0008 * (i % 2)))
     K.box('ledge', (.880, .006, 1.75), K.mat('ledge', '#1a1612', .9), 0, loc=(0, .044, 1.145))  # outside, over the joints: the light finds its way in only near the ground, below the words
     fr = tile(K, 'frame', 'dark_wood', .5, '#6f6a5c', rough=.7); wl = tile(K, 'wall', 'worn_plaster_wall', 1.4, '#8b98a0', rough=.95)
     for s in (-1, 1): K.box('jamb', (.09, .10, 2.4), fr, .004, loc=(s * .499, .02, 1.2)); K.box('wall', (2, .12, 3), wl, 0, loc=(s * 1.544, .02, 1.5)); K.box('skirt', (2, .018, .11), fr, .003, loc=(s * 1.544, -.048, .055))

@@ -15,7 +15,7 @@ def grey(me):
     m = me.materials[0]; n, l = m.node_tree.nodes, m.node_tree.links; b = next(x for x in n if x.type == 'BSDF_PRINCIPLED').inputs['Base Color']; h = n.new('ShaderNodeHueSaturation'); h.inputs['Saturation'].default_value = .25; h.inputs['Value'].default_value = 1.25; l.new(b.links[0].from_socket, h.inputs['Color']); l.new(h.outputs[0], b)
 def build(bpy, ctx):
     K = Kit(bpy); S = dict(K=K); w = S['wd'] = K.world('#8fa3c2', .3); K.box('wall', (6, .1, 4), tile(K, 'wall', 'beige_wall_001', 1.9, '#a9bda6', rough=.95, bump=1.5, sat=.55), 0, loc=(0, .62, 1.6)); K.box('skirt', (6, .02, .11), tile(K, 'sk', 'painted' if False else 'wood_table_001', .9, '#7d8f84', rough=.6), .004, loc=(0, .56, .055)); K.box('floor', (6, 5, .04), tile(K, 'floor', 'old_wooden_floor_01', 1.5, '#b59a80', bump=1.1), 0, loc=(0, -1.6, -.02))
-    window(K, (0, 0, .4), (-.62, -.60, .58), (.62, .95), (2, 3), 7., '#ffe2b8', .012, 2.7, .035); S['win'] = np.array((0, 0, .4)) + np.array(mathutils.Vector((-.62, -.60, .58)).normalized()) * 2.7
+    window(K, (0, 0, .4), (-.62, -.60, .58), (.62, .95), (2, 1), 7., '#ffe2b8', .012, 2.7, .035); S['win'] = np.array((0, 0, .4)) + np.array(mathutils.Vector((-.62, -.60, .58)).normalized()) * 2.7
     wood = tile(K, 'pl', 'weathered_brown_planks', .8, '#c9ab88', bump=1.2); S['bl'] = []; st = tile(K, 'st', 'stone_floor', .5, '#b9ac9c', rough=.95, bump=1.4)
     for x in (-.47, .47):
         for k in range(3): K.box('blk', (.20 + .012 * math.sin(k * 5 + x), .24 + .01 * math.sin(k * 3), .1085), st, .007, loc=(x + .008 * math.sin(k * 7 + x * 3), .03, .054 + k * .1105), rot=(0, 0, .07 * math.sin(k * 4 + x * 9)))

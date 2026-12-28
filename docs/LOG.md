@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 26 Dec 2026
+- Noor, One Line: the 20 films not drawn yet, and two drawn ones (line_traveller, line_brother), looked at before drawing. Windows have upright bars only (the bars of a full window make crosses, also in their shadow); line_hide shows a bicycle's crooked track in the snow instead of footprints under the Prophet's words; line_kin's door has no slit of light through its iron strap; line_mother opens close on the telephone and shows its lamp at the end. Old run 51879829361 cancelled (it was drawing them from the code of 26 Dec), all 22 sent again. line-doubt finished with sound, cover and post text. Cost: 0.
 - Noor voices: tonight's list of 1,010 lines for about 120 films recorded with the free voices (34-night-28-dec); The Story, three men behind a rock: the window of the old parents shows the town and the sunrise. Cost: 0.
 - Noor, The Story: the windows in the films of Joseph's shirt, Job and the woman of the mosque look out on sky, houses and palms instead of a bare bright square; one list for the farm with the last pictures of eleven films (two queued lists replaced by it, nothing lost). Cost: 0.
 - Noor, The Last Days, the young man who says no: two lines that name the Prophet no longer stand over footprints (new pictures: the city under the storm, the camp of the deceiver). Two pictures drawn again on the farm. Cost: 0.

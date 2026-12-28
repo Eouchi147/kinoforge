@@ -1,1 +1,159 @@
-{"scenes": {"cave_sand2": {"w": 1440, "h": 810, "secs": 14.625, "shards": 15, "at_once": 6}, "cave_cave2": {"w": 1440, "h": 810, "secs": 33.75, "shards": 34, "at_once": 6}, "cave_hills3": {"w": 1440, "h": 810, "secs": 34.125, "shards": 34, "at_once": 6}}, "films_at_once": 1}
+{
+ "scenes": {
+  "line_traveller": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 18.09,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_brother": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 16.45,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_greet": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 17.0,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_intention": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 17.18,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_little": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 18.52,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_neighbour": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 16.51,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_two": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 15.27,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_smile": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 19.27,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_body": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 19.35,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_easy": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 21.08,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_family": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 19.79,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_gentle": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 21.29,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_hide": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 21.78,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_hour": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 16.16,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_kin": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 16.61,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_mercy": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 20.17,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_mother": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 17.24,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_near": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 18.22,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_road": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 17.5,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_sleep": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 19.95,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_thanks": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 16.24,
+   "shards": 14,
+   "at_once": 7
+  },
+  "line_worker": {
+   "w": 1080,
+   "h": 1920,
+   "secs": 15.64,
+   "shards": 14,
+   "at_once": 7
+  }
+ },
+ "films_at_once": 3
+}

@@ -12,8 +12,8 @@ def ribbon():
     Q = np.array([(-DX + .004, .017), (-DX + .010, .040), (-DX + .021, .078), (-DX + .0300, .1010), (-DX + .0375, .1075), (-.008, .1000), (.006, .0995), (DX - .0375, .1075), (DX - .0300, .1010), (DX - .019, .075), (DX - .010, .045), (DX - .006, .0275)]); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]; f = CubicSpline(s, Q); q = f(np.linspace(0, s[-1], 260)); return q
 def build(bpy, ctx):
     K = Kit(bpy); S = dict(K=K); K.world('#dfe8f0', .95); K.box('table', (2.4, 1.7, .05), tile(K, 'cloth', 'rough_linen', .42, '#f7f0e2', rough=.95, bump=1.), .012, loc=(0, -.30, -.025)); wl = tile(K, 'wall', 'white_plaster_02', 1.6, '#dfe6e6', rough=.95)
-    bay(K, 1.25, (-.70, .52), (-.02, 1.5), [(0, '#fff3dc'), (.4, '#e4eef2'), (1, '#a9cbe0')], 1.7, (3, 3), wl, '#cfd6d2', .042, glow=(16., '#f2f6ff'))
-    window(K, (0, -.02, .05), (.62, -.42, .52), (.40, .50), (2, 3), 5.0, '#fff0d0', .008, 2.2, .026); S['win'] = np.array((0, -.02, .05)) + np.array(mathutils.Vector((.62, -.42, .52)).normalized()) * 2.2
+    bay(K, 1.25, (-.70, .52), (-.02, 1.5), [(0, '#fff3dc'), (.4, '#e4eef2'), (1, '#a9cbe0')], 1.7, (3, 1), wl, '#cfd6d2', .042, glow=(16., '#f2f6ff'))
+    window(K, (0, -.02, .05), (.62, -.42, .52), (.40, .50), (2, 1), 5.0, '#fff0d0', .008, 2.2, .026); S['win'] = np.array((0, -.02, .05)) + np.array(mathutils.Vector((.62, -.42, .52)).normalized()) * 2.2
     g = clear(K, 'glass', '#ffffff', 1.47); rd = clear(K, 'mint', '#86c98a', 1.34, shade=.95); S['L'] = []; A = 96
     for x in (-DX, DX):
         K.lathe('glass', [(0, 0), (R - .004, 0), (R - .001, .0015), (R, .005), (R, HG - .0008), (R - .0005, HG), (R - TH + .0005, HG), (R - TH, HG - .0008), (R - TH, ZB + .005), (R - TH - .004, ZB), (0, ZB)], g, 144, loc=(x, 0, 0))

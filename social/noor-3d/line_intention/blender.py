@@ -35,7 +35,7 @@ def pen(K, L, w, m, par):
     return K.mesh('ink', V, F, m, par=par)
 def build(bpy, ctx):
     K = Kit(bpy); S = dict(K=K); K.world('#c9b4c8', .42); K.box('wall', (6, .1, 5), tile(K, 'wall', 'white_plaster_02', 1.4, '#a14a72', rough=.95, bump=.9), 0, loc=(0, .85, 1.2)); K.box('floor', (6, 5, .05), tile(K, 'floor', 'brown_planks_03', 1.2, '#a88f80', rough=.7), 0, loc=(0, -1.5, -.745)); K.area((-.9, -.5, 1.1), (.15, .8, .25), .7, 7., '#ffe6cc'); wd = tile(K, 'wood', 'old_wooden_floor_01', .62, '#d8c3a8', rough=.6, bump=.8, sat=.75); K.box('table', (1.4, .52, .030), wd, .004, loc=(EDGE + .7, .06, -.015)); K.box('leg', (.05, .05, .7), wd, .003, loc=(EDGE + .06, -.13, -.37)); K.box('rail', (1.2, .022, .07), wd, .002, loc=(EDGE + .7, -.155, -.066))
-    window(K, (0, 0, .06), (-.52, -.60, .50), (.62, .52), (2, 2), 6.2, '#ffe0b0', .010, 2.6, .030); K.area((.8, -.8, .6), (0, 0, .05), .8, 3.0, '#ffd9c0')
+    window(K, (0, 0, .06), (-.52, -.60, .50), (.62, .52), (2, 1), 6.2, '#ffe0b0', .010, 2.6, .030); K.area((.8, -.8, .6), (0, 0, .05), .8, 3.0, '#ffd9c0')
     pa = K.mat('kraft', '#b98a55', .8, bump=(210, .22, .0007)); co = K.mat('string', '#efe3c8', .9); S['g'] = [gift(K, XL, 4, pa, co), gift(K, XR, 4, pa, co)]; S['g'][1].rotation_euler[2] = 0
     card = K.mat('card', '#f7efdd', .85, bump=(300, .2, .0004)); ink = K.mat('ink', '#14100e', .5); S['t'] = []
     for i, e in enumerate(S['g']):
