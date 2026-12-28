@@ -50,5 +50,8 @@
  {"film": "real-sleep", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 3},
  {"film": "days-14", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 3},
  {"film": "days-16", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 3},
- {"film": "days-22", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 3}
+ {"film": "days-22", "job": "short", "w": 1080, "h": 1920, "shards": 10, "at_once": 3},
+ {"film": "culture-daughters", "job": "short", "w": 1080, "h": 1920, "shards": 1, "at_once": 1, "shots": [16], "also": [52097963595]},
+ {"film": "culture-divorce", "job": "short", "w": 1080, "h": 1920, "shards": 1, "at_once": 1, "shots": [11], "also": [52097963595]},
+ {"film": "culture-funeral", "job": "short", "w": 1080, "h": 1920, "shards": 5, "at_once": 1, "shots": [0, 11, 12, 19, 20], "also": [52097963595]}
 ]
