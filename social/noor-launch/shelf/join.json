@@ -1,19 +1,28 @@
 {
-"lantern-bird": [
-[
-"drawn-3d-lantern3.mp4",
-0,
-544
-],
-[
-"drawn-3d-lantern3b.mp4",
-0,
-445
-],
-[
-"drawn-3d-lantern3.mp4",
-989,
-1338
-]
-]
+"creations-camel": "drawn-creations-camel.mp4",
+"creations-jinn": "drawn-creations-jinn.mp4",
+"creations-mountain": "drawn-creations-mountain.mp4",
+"creations-you": "drawn-creations-you.mp4",
+"names-ghaffar": "drawn-creations-ghaffar.mp4",
+"names-nur": "drawn-creations-nur.mp4",
+"names-razzaq": "drawn-creations-razzaq.mp4",
+"kalima-baraka": "drawn-kalima-kalima-baraka.mp4",
+"kalima-salam": "drawn-kalima-kalima-salam.mp4",
+"kalima-subhan": "drawn-kalima-kalima-subhan.mp4",
+"kalima-taqwa": "drawn-kalima-kalima-taqwa.mp4",
+"kalima-tawba": "drawn-kalima-kalima-tawba.mp4",
+"asked-death": "drawn-montage-death.mp4",
+"asked-fast": "drawn-montage-fast.mp4",
+"asked-god": "drawn-montage-god.mp4",
+"asked-hair": "drawn-montage-hair.mp4",
+"asked-words": "drawn-montage-words.mp4",
+"myth-dogs": "drawn-quiz-myth-dogs.mp4",
+"myth-innocent": "drawn-quiz-myth-innocent.mp4",
+"myth-kaaba": "drawn-quiz-myth-kaaba.mp4",
+"myth-women": "drawn-quiz-myth-women.mp4",
+"dua-both": "drawn-window-dua-both.mp4",
+"dua-children": "drawn-window-dua-children.mp4",
+"dua-exam": "drawn-window-dua-exam.mp4",
+"dua-parents": "drawn-window-dua-parents.mp4",
+"dua-travel": "drawn-window-dua-travel.mp4"
 }
