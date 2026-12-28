@@ -15,6 +15,8 @@ and `stories-2.txt`.
    `$RECITE` (`<reciter>-SSSAAA.mp3`, `$RECITER`, default ayyub) and stands alone: no narrator, no sound under it.
 4. `NODE_PATH=$(npm root -g) PAGE=<film>.html node render.cjs still out.jpg 3 12 40` gives stills, `render.cjs` without
    `still` the film (four processes, about three minutes for 90 seconds).
+   For the shelf the farm draws it: commit `<film>-time.js` and push `../noor-films/draw.json` with `["tales", "<film>"]`;
+   it refuses a film with a line that is not recorded yet and brings back `drawn-tales-<film>.mp4`.
 5. The sound: background `voices` or `strings`, three or four of the ten dry sounds, silence under the verse.
 
 ## Files

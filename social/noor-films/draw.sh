@@ -2,7 +2,8 @@
 # draw.sh <engine> <film> <out.mp4> [processes]: the older 2D engines (creations, montage, story, kalima) and the quiz of Myth or Truth, drawn in pieces side by side and joined without loss. The length comes from the film's own times.
 set -e; e=$1; f=$2; o=$(realpath -m "$3"); p=${4:-4}; cd "$(dirname "$(realpath "$0")")/../noor-$([ $e = quiz ] && echo films || echo $e)"; d=$(mktemp -d); trap 'rm -rf "$d"' EXIT; . "../noor-films/waits.sh" "$e" "$f"
 case $e in
-  creations) n=$(python3 -c "import re; print(round(float(re.search(r'END = ([0-9.]+)', open('$f-time.js').read())[1]) * 30))"); go() { PAGE=$f.html node render.cjs "$@"; } ;;
+  creations | tales) n=$(python3 -c "import re; print(round(float(re.search(r'END = ([0-9.]+)', open('$f-time.js').read())[1]) * 30))"); go() { PAGE=$f.html node render.cjs "$@"; }
+    [ $e = creations ] || grep -qE 'recorded ([0-9]+) of \1$' $f-time.js || { echo "$f: a line has no voice yet"; exit 1; } ;;
   quiz) mkdir -p "$d/q"; python3 build.py $f a ../noor-voices/takes "$d/q" > /dev/null; n=$(python3 -c "import json, math; F = json.load(open('$d/q/$f.json')); print(math.ceil(F['dur'] * F['fps']))"); go() { node render.mjs "$d/q/$f.json" "$d/q" piece "$2-$3" "$1"; } ;;
   montage | story) n=$(python3 -c "import json; print(round(json.load(open('time-$f.json'))['end'] * 24))"); go() { python3 $f.py "$@"; } ;;
   kalima) python3 film.py $f > "$d/t"; cat "$d/t"; awk '/ recorded /{for (i = 1; i < NF; i++) if ($i == "recorded") exit $(i + 1) != $(i + 3)}' "$d/t" || { echo "$f: a line has no voice yet"; exit 1; }  # its times come from the voices as they are now, never from an older guess
