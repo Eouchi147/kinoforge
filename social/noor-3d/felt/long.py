@@ -31,7 +31,7 @@ def lm(b, K):
     S = Box(b, K); S.light('night', (0, 0, .5)); S.fill.data.energy = 90; S.rim.data.energy = 40; K.world('#4c639a', .42); r = np.random.default_rng(3); S.sandy(c='#c9ab7a', c2='#d9c090', n=150000, y=(-4.5, 6)); K.box('bw', (12, .3, 3.3), S.felt('#b98f64'), .05, loc=(0, 5.2, 1.6)); S.sky('night', hills=False, y=14); tr = S.wood('#8a6238', .8); q = []
     for x in (-2.35, -.82, .82, 2.35):
         for y in (1.6, 4.2): S.merge('trk', [rod([(x, y, 0), (x + .03, y, 3.3)], .17)] + [tube([(x + .185 * math.cos(a), y + .185 * math.sin(a), z + .05 * math.sin(a * 3)) for a in np.linspace(0, 6.283, 22)], .034, 6) for z in np.arange(.15, 3.2, .17)], tr)
-    S.merge('beam', [rod([(-3.2, y, 3.36), (3.2, y, 3.36)], .11) for y in (1.6, 4.2)] + [rod([(x, 1.3, 3.5), (x, 5.2, 3.5)], .07) for x in np.arange(-3., 3.1, .75)], tr)
+    S.merge('beam', [rod([(-3.2, y, 3.36), (3.2, y, 3.36)], .11) for y in (1.6, 4.2)] + [rod([(x, 1.62, 3.5), (x, 5.2, 3.5)], .07) for x in (-2.85, -1.85, -1.3, -.35, .35, 1.3, 1.85, 2.85)], tr)
     for i in range(34): x = -3.1 + 6.2 * ((i * .618) % 1); y = r.uniform(1.4, 4.9); a = r.uniform(-.5, .5) + (math.pi if i % 2 else 0); L_ = r.uniform(1.0, 1.4); t_ = np.linspace(0, 1, 26); C = np.stack([x + L_ * t_ * math.cos(a), y + L_ * t_ * math.sin(a), 3.62 + .06 * np.sin(t_ * 3)], 1); S.merge('frond', [(np.stack([C[k], C[k] + A([.03, .03, 0]), C[k] + A([math.cos(a + s * 1.0), math.sin(a + s * 1.0), -.25]) * .34 * math.sin(math.pi * min(1, .15 + t_[k] * .85)) ** .6], 0), A([[0, 1, 2]])) for k in range(2, 26) for s in (-1, 1)], ('#5f7a3a', '#6f8a45', '#7f8a4a')[i % 3], smooth=False)
     e = K.empty('hang', (.0, 1.6, 2.35)); S.merge('rp', [tube([(0, 0, .55), (0, 0, 1.0)], .012, 5)], 'linen', par=e); LA = S.lamp((0, 0, 0), .46, 1., 60, par=e); LB = []
     for x, y, z in ((-1.62, 1.6, 2.35), (1.62, 1.6, 2.35), (-.80, 4.0, 2.40), (.80, 4.0, 2.40)): h = K.empty('hang', (x, y, z)); S.merge('rp', [tube([(0, 0, .46), (0, 0, 1.0)], .012, 5)], 'linen', par=h); LB.append((h, S.lamp((0, 0, 0), .46, 1., 50, par=h)))
@@ -47,5 +47,5 @@ V(470, 'lm', ((1.0, -1.2, 1.25), (1.05, 1.6, 1.85)), ((1.15, -.6, 1.45), (1.25, 
 def _f(T, t, u, L): [setattr(h, 'rotation_euler', (.16 * math.sin(t * 4 + i) * (1 - .6 * u), .20 * math.sin(t * 3.6 + i * 1.7) * (1 - .6 * u), 0)) for i, (h, q) in enumerate(T['LB'] + [(T['e'], 0)])]
 V(471, 'lm', ((-.3, -4.6, .75), (-.1, 1.5, 1.55)), ((.2, -4.3, .75), (.1, 1.5, 1.55)), focus=(0, 1.6, 1.8), secs=3., step=2, f=_f)
 V(472, 'lm', ((-1.5, -1.0, 1.1), (-.9, 3.0, 2.0)), ((-.9, -.4, 1.2), (-.5, 3.4, 2.05)), focus=(-.8, 4.0, 2.5), secs=4.)
-V(473, 'lm', ((.05, .2, 2.35), (.0, 1.6, 2.72)), ((.02, .5, 2.42), (.0, 1.6, 2.68)), focus=(0, 1.5, 2.6), secs=1.8)
+V(473, 'lm', ((1.1, -2.2, 1.2), (.75, 2.6, 2.25)), ((.9, -1.9, 1.25), (.65, 2.6, 2.3)), focus=(0, 1.5, 2.4), secs=1.8)
 V(474, 'lm', ((.0, -3.0, 1.0), (.05, 1.5, 1.3)), ((.0, -5.6, 1.7), (0, 1.5, 1.72)), focus=(0, 1.0, .8), secs=3.)

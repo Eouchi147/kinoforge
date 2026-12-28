@@ -29,7 +29,7 @@ def _f(T, t, u, L): p = _pt(T, t, u, 'boy'); T['cw'].location = (mix(1.6, .75, e
 V(513, 'mn', ((.0, -3.4, .7), (.15, 1, 1.42)), ((.1, -3.0, .75), (.25, 2, 1.72)), focus=(.6, 6.0, 2.5), secs=2.8, f=_f)
 def _f(T, t, u, L): p = T['w']['gpa']; q = ease(.52, .72, u); up = ease(.0, .3, u); p.at(.12, .2, -.95 + .75 * up + .20 * q, math.pi / 2 + math.pi * q + 0).look(0, -.35 * (1 - q)).face(.9, 0, t, .4 if u > .75 else None).ears(-.9 * (1 - q)); T['w']['girl'].at(-.95, -.15, 0, US + 1.2).look(.2, .15).face(.5 + .5 * q, 0, t)
 V(514, 'mn', ((.1, -2.9, 1.25), (.05, 0, 1.52)), ((.1, -2.9, 1.2), (.05, 0, 1.45)), focus=(.1, 0, 1.4), secs=3., step=2, f=_f)
-def _flags(T, n): T['fl'].location = (0, 1.2, 0); [show(o, i < n) for i, o in enumerate(T['F'])]
+def _flags(T, n): T['lp']['e'].location = (0, -40, 0); T['fl'].location = (0, 1.2, 0); [show(o, i < n) for i, o in enumerate(T['F'])]
 def _f(T, t, u, L): _flags(T, int(30 * ease(.18, .92, u))); T['mo'].location = (-1.55 * 3.2, 13, 8.2); T['mo'].scale = (1, 1, 1); q = ease(.72, .92, u); T['m2'].location = (4.6, 13, 8.2 + 4 * (1 - q))
 V(515, 'mn', ((0, -4.6, 1.3), (0, 1.2, 2.30)), ((0, -4.4, 1.3), (0, 1.2, 2.30)), focus=(0, 1.2, 2.), secs=6.4, f=_f)
 def _f(T, t, u, L): T['mo'].location = (.4, 13, 6.6); q = ease(.1, .6, u); T['cw'].location = (mix(3.4, .25, q), 9, 4.75); T['cw'].scale = (1.5, 1, 1.2); _fam(T, t, (('girl', -.75, -.2, math.pi / 2 - .5, .4), ('boy', .65, -.3, math.pi / 2 + .4, .45)))
@@ -37,7 +37,7 @@ V(516, 'mn', ((0, -3.9, .9), (0, 1, 1.62)), ((0, -3.7, .9), (.05, 1, 1.68)), foc
 def _f(T, t, u, L): k = out(.35, .55, u); _flags(T, 30 if u > .35 else 29); o = T['F'][29]; o.scale = (max(.01, k) * (1 + .5 * bump(u, .4, .25)),) * 3 if u > .35 else (1, 1, 1)
 V(517, 'mn', ((.6, -3.0, 1.35), (.45, 1.2, 1.75)), ((.8, -2.0, 1.45), (.7, 1.2, 1.72)), focus=(1.2, 1.2, 1.5), secs=2.8, step=2, f=_f)
 def _f(T, t, u, L):
-    T['fl'].location = (0, 1.2, 0); h = ease(.80, .90, u)
+    T['lp']['e'].location = (0, -40, 0); T['fl'].location = (0, 1.2, 0); h = ease(.80, .90, u)
     for i, o in enumerate(T['F']): k = (.06, .30, .54)[i // 10] + .013 * (i % 10); o.scale = (max(.01, out(k, k + .06, u)) * (1 + .35 * bump(u, k + .05, .07)),) * 3
     T['F'][29].location = A(T['F0'][29]) + A([-.27 * h, .05 * min(1, h * 6), 0])
 V(518, 'mn', ((0, -3.9, 1.3), (0, 1.2, 2.25)), ((0, -3.1, 1.35), (0, 1.2, 2.10)), focus=(0, 1.2, 2.), secs=5., step=2, f=_f)

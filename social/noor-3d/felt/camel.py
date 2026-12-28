@@ -1,4 +1,4 @@
-# The camel who told a secret (numbers 615 to 639): a camel in a garden of palms. The Prophet is not shown, nor his hand: only an ear that is stroked. At the end the animals of a house of today.
+# The camel who told a secret (numbers 615 to 639): a camel in a garden of palms. The Prophet is not shown, nor his hand, nor where he stands: only the garden, and the camel who grows calm. At the end the animals of a house of today.
 @stage
 def gd(b, K):
     S = Box(b, K); S.light('day', (0, 0, 1.2)); S.sky('day', hills=True, y=19, hc=('#dcb87c', '#cfa268', '#c0905c')); S.sandy(); c = camel(S, 0, '#c9a06a', load=None, cloth=('coral', 'gold')); m = S.felt('#d9b98a'); K.flat('wall', [[(-9, 0), (9, 0), (9, 1.55), (-9, 1.55)], [(1.05, 0), (1.05, 1.0), (1.25, 1.25), (1.6, 1.35), (1.95, 1.25), (2.15, 1.0), (2.15, 0)]], .34, .03, m, loc=(0, 4.2, 0), rot=(math.pi / 2, 0, 0)); K.box('cope', (18, .5, .12), S.felt('#c79f6c'), .04, loc=(0, 4.05, 1.60)); g = K.empty('gate', (2.15, 4.0, 0)); [K.box('gp', (.25, .07, 1.2), S.wood(('#8a5a34', '#9a683e')[i % 2]), .01, par=g, loc=(-.14 - .27 * i, 0, .62)) for i in range(4)]; [K.box('gb', (1.05, .04, .09), S.wood('#6f4526'), .01, par=g, loc=(-.55, -.05, z)) for z in (.35, .95)]; P = [S.palm(*q) for q in ((-2.5, 2.6, 3.1, 1.2, True, 11), (2.9, 2.2, 2.6, 1.1, True, 11), (.2, 6.4, 3.4, 1.2, True, 10), (-4.4, 5.4, 3.4, 1.2, False, 10))]; [S.tuft(*q) for q in ((-1.8, 3.6, 7, .8), (3.0, 3.4, 6, .7), (-2.9, 1.5, 6, .55), (2.6, 1.2, 6, .5))]
@@ -30,25 +30,24 @@ V(618, 'gd', ((.05, -3.4, 1.5), (0, 0, 1.72)), ((.02, -2.9, 1.55), (0, 0, 1.75))
 def _f(T, t, u, L): c = T['c']; c.nod(.05, .0, -.05, .1, .45); c.h.rotation_euler = (.12 * math.sin(t * 7), .05, .1); c.face(.2, 0, t)
 V(619, 'gd', ((.02, -2.75, 1.6), (0, 0, 1.78)), ((.0, -2.45, 1.62), (0, 0, 1.78)), secs=1.6, f=_f)
 def _birds(T, t, a=.0, hop=0.): [(q.at(x, 4.0, 1.66, US + (.8 if i else -.2) + a), setattr(q.h, 'rotation_euler', (0, 0, .4 * math.sin(t * 1.5 + 2 * i)))) for i, (q, x) in enumerate(zip(T['bd'], (.35, -.25)))]
-def _f(T, t, u, L): T['c'].at(-1.35, .9, 0, .25); T['c'].nod(0, -.35, .1, 0, .7); T['c'].face(0, 0, t); _birds(T, t); T['gate'](1)
-V(620, 'gd', ((.2, -4.4, 1.35), (.45, 2, 1.65)), ((.4, -3.9, 1.3), (.6, 2, 1.55)), focus=(.4, 2.5, 1.2), secs=2.4, f=_f)
-def _f(T, t, u, L): T['gate'](1); q = ease(.2, .5, u); T['c'].at(-1.05, .7, 0, .25); T['c'].nod(.55 * q, mix(-.35, .10, q), .05, .2 * q, .7 - .6 * q); T['c'].face(.1, 0, t); _birds(T, t, 1.1)
-V(621, 'gd', ((.0, -4.2, 1.35), (.2, 2, 1.62)), ((.1, -3.8, 1.35), (.25, 2, 1.60)), focus=(-.2, 1.2, 1.4), secs=1.8, f=_f)
+def _f(T, t, u, L): T['c'].at(0, -40)  # under the words that he came: the garden, nobody and no animal in it, its gate shut
+V(620, 'gd', ((-1.0, -4.4, 1.35), (-1.35, 2, 2.05)), ((-.7, -4.2, 1.35), (-1.05, 2, 2.05)), focus=(-2.4, 2.6, 2.2), secs=2.4, f=_f)
+V(621, 'gd', ((1.0, -4.3, 1.35), (1.55, 2, 2.0)), ((1.25, -4.1, 1.35), (1.75, 2, 2.0)), focus=(2.6, 2.2, 2.0), secs=1.8, f=_f)
 def _f(T, t, u, L): c = T['c']; c.nod(.30, .05, .05, .25, .05 + .25 * u); c.face(.0, 0, t); T['tear'](t, ease(.25, .45, u))
 V(622, 'gd', ((-.05, -2.7, 1.55), (.08, 0, 1.80)), ((-.02, -2.2, 1.6), (.10, 0, 1.80)), secs=3.6, step=2, f=_f)
 def _f(T, t, u, L): c = T['c']; q = ease(.1, .8, u); c.nod(mix(.45, .30, q), mix(.05, -.38, q), mix(.05, -.05, q), .3, .25 + .2 * q); c.face(.0, 0, t); T['tear'](t, .8)
-V(623, 'gd', ((-.1, -3.3, 1.35), (.15, 0, 1.62)), ((-.05, -3.0, 1.3), (.15, 0, 1.50)), secs=2., f=_f)
+V(623, 'gd', ((-.10, -3.2, 1.33), (.15, 0, 1.56)), ((-.02, -3.2, 1.33), (.17, 0, 1.56)), secs=2., f=_f)
 def _ear(T, t, g=1.): c = T['c']; [setattr(j, 'rotation_euler', (-s * (.25 + .45 * (.5 + .5 * math.sin(t * 2.6))) * g * (s > 0) - s * .1, .35 * math.sin(t * 2.6) * g * (s > 0), 0)) for j, s in c.ear]; c.h.rotation_euler = (.16 * g * math.sin(t * 2.6), -.12, .12)
-def _f(T, t, u, L): c = T['c']; c.e.rotation_euler = (0, 0, US + .55); c.nod(.30, -.20, .05, .30, mix(.45, 1., ease(.15, .5, u))); c.face(.25 + .4 * u, 1 if u > .45 else 0, t); _ear(T, t); T['tear'](t, .8 * (1 - ease(.3, .6, u)))
+def _f(T, t, u, L): c = T['c']; c.e.rotation_euler = (0, 0, US + .55); c.nod(.30, -.20, .05, .30, mix(.45, 1., ease(.15, .5, u))); c.face(.25 + .4 * u, 1 if u > .45 else 0, t); _ear(T, t, .22); T['tear'](t, .8 * (1 - ease(.3, .6, u)))
 V(624, 'gd', ((.35, -2.9, 1.45), (.45, 0, 1.55)), ((.45, -2.5, 1.5), (.52, 0, 1.55)), secs=3.4, step=2, f=_f)
 def _f(T, t, u, L): c = T['c']; q = ease(.35, .85, u); c.nod(.25 * (1 - q), -.38 - .25 * q, .05, .25, 1.); c.face(.8, 1, t); c.b.location.z = c.r0[id(c.b)][2] - .62 * q; [(setattr(j, 'location', (c.r0[id(j)][0], c.r0[id(j)][1] * (1 + .35 * q), c.r0[id(j)][2] * (1 - .56 * q))), setattr(j, 'rotation_euler', (0, -1.25 * q if i < 2 else 1.0 * q, 0))) for i, (j, _) in enumerate(c.leg)]
 V(625, 'gd', ((.0, -3.6, 1.25), (.05, 0, 1.35)), ((.0, -3.6, .95), (.0, 0, 1.08)), secs=3.2, f=_f)
 def _sit(T, t, x=0., y=.3, a=US, sh=0.): c = T['c']; c.at(x, y, 0, a); c.b.location.z = c.r0[id(c.b)][2] - .62; [(setattr(j, 'location', (c.r0[id(j)][0], c.r0[id(j)][1] * 1.35, c.r0[id(j)][2] * .44)), setattr(j, 'rotation_euler', (0, -1.25 if i < 2 else 1.0, 0))) for i, (j, _) in enumerate(c.leg)]; c.nod(0, -.1, 0, 0, .55); c.face(.6, sh, t); return c
-def _f(T, t, u, L): _sit(T, t, -.95, .8, .55, 1); T['gate'](1); [(q.at((.55, .05)[i], (1.1, 1.35)[i], 0, US + (.7 if i else -.5)), setattr(q.h, 'rotation_euler', (0, .1, (.9 if i else -.9) * math.sin(t * 2.6)))) for i, q in enumerate(T['bd'])]
+def _f(T, t, u, L): _sit(T, t, -.95, .8, .55, 1); [(q.at((.55, .05)[i], (1.1, 1.35)[i], 0, US + (.7 if i else -.5)), setattr(q.h, 'rotation_euler', (0, .1, (.9 if i else -.9) * math.sin(t * 2.6)))) for i, q in enumerate(T['bd'])]
 V(626, 'gd', ((.1, -4.0, 1.0), (.0, 1, 1.25)), ((.1, -3.6, .95), (.05, 1, 1.15)), focus=(0, 1., .6), secs=2., f=_f)
 def _f(T, t, u, L): T['c'].at(0, -40); T['pile'](.45, .35); T['tr'].location = (-.62, -.55, 0); T['gate'](1); q = T['bd'][1]; q.at(-.62, -.80, .39, US + .3); q.h.rotation_euler = (0, -.3 * ease(.4, .6, u), .3)
 V(627, 'gd', ((-.2, -4.2, 1.1), (.05, .5, 1.12)), ((-.1, -3.8, 1.05), (.08, .5, 1.05)), focus=(0, 0, .5), secs=2.2, f=_f)
-def _f(T, t, u, L): c = _sit(T, t, -.45, 1.0, .30); c.nod(-.45 + .1 * math.sin(t * .8), .15, 0, -.65, .3); T['gate'](1); [q.at((-.75, .95)[i], (-.35, -.1)[i], 0, US + (.6, -.6)[i]) for i, q in enumerate(T['bd'])]
+def _f(T, t, u, L): c = _sit(T, t, -.45, 1.0, .30); c.nod(-.45 + .1 * math.sin(t * .8), .15, 0, -.65, .3); [q.at((-.75, .95)[i], (-.35, -.1)[i], 0, US + (.6, -.6)[i]) for i, q in enumerate(T['bd'])]
 V(628, 'gd', ((0, -5.2, 1.0), (0, 1, 1.75)), ((0, -4.6, 1.0), (0, 1, 1.60)), secs=3., f=_f)
 def _f(T, t, u, L): T['c'].at(.25, 1.35, 0, US - .12); T['c'].nod(.0, -.95, -.55, .0, .5); T['c'].face(0, 0, t); T['tr'].location = (0, -.75, 0)
 V(629, 'gd', ((.0, -3.6, 1.45), (0, -.2, .92)), ((.0, -3.0, 1.35), (0, -.3, .80)), focus=(0, -.4, .4), secs=2.2, f=_f)

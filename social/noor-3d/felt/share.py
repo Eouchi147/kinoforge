@@ -65,7 +65,7 @@ def _stones(T): [(setattr(o, 'location', (x, y, .09)), setattr(o, 'rotation_eule
 def _f(T, t, u, L): _stones(T)
 V(443, 'sr', ((0, -2.3, 1.1), (0, -.3, .60)), ((0, -2.0, 1.0), (0, -.3, .52)), focus=(0, -.65, .1), secs=2., f=_f)
 def _f(T, t, u, L): _stones(T)
-V(444, 'sr', ((-.35, -3.6, 1.2), (.30, .3, 1.35)), ((-.1, -3.0, 1.1), (.25, .3, 1.18)), focus=(0, -.6, .1), secs=5., f=_f)
+V(444, 'sr', ((.10, -1.75, 2.15), (.02, -.55, .10)), ((-.10, -1.62, 1.90), (-.02, -.58, .10)), focus=(0, -.6, .1), secs=5., f=_f)
 def _f(T, t, u, L): d = T['D'][2].at(0, -.62, PZ, US); T['sp'].data.energy = 90; T['S'].fill.data.energy = 45; T['hop'](d, t, 9. if u < .5 else 4., .10 if u < .5 else .02); d.look(.1 * math.sin(t * 3), .1).face(1, 0, t, .3 + .6 * abs(math.sin(t * 7)) if u < .85 else None); _arms(d, 2.4 + .3 * math.sin(t * 12) if u < .45 else 1.2)
 V(445, 'sr', ((0, -2.6, .55), (0, 0, .92)), ((0, -2.1, .5), (0, 0, .80)), focus=(0, -.7, .35), secs=3.6, step=2, f=_f)
 @stage
