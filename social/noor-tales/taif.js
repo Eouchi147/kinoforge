@@ -5,7 +5,7 @@ const TWO = (t, o = {}) => LAND_(t, { s: 311, hor: 700, sk: 'day', far: 'rock', 
 const WAY = (t, o = {}) => LAND_(t, { s: 313, hor: 690, sk: 'day', far: 'rock', near: 'dry', g: 'sand', gy: 880, rocks: 9, tufts: 40, key: 'wy', ...o, f: () => road([[500, 880], [560, 880], [640, 980], [700, 1120], [860, 1330], [1000, 2090], [120, 2090], [260, 1330], [420, 1120], [470, 980]], 0, '#E7C28E') });
 const TAIF = (t, o = {}) => LAND_(t, { s: 315, hor: 640, sk: 'day', far: 'rock', near: 'green', g: 'grass', gy: 860, v: 6, vk: .6, trees: 9, key: 'ta', ...o });
 /* the sky with its clouds, land low */
-const SKYL = (t, o = {}) => LAND_(t, { s: 317, hor: 1010, sk: 'day', far: 'rock', near: '', g: 'sand', gy: 1140, rocks: 6, tufts: 30, key: 'sk', ...o });
+const SKYL = (t, o = {}) => LAND_(t, { s: 317, hor: 900, sk: 'day', far: 'rock', near: 'rock', g: 'sand', gy: 1040, trees: 5, tk: .7, rocks: 6, tufts: 30, key: 'sk', ...o });
 const SHOTS = [
   S(0, 0, (t, u) => { TWO(t, { sk: 'storm', key: 'tw0' }); mood('storm', [], .5); tag(540, 400, 'Destroy them?', MK, at(t, wd(0, 'destroy') - .1, wd(0, 'destroy') + .3), 80) }, [1.02, 540, 820, 1.14, 540, 850]),
   S(0, 1, (t, u) => { TWO(t); plate(...PR, at(u, .1, .5), { y: 290 }); tag(540, 500, 'No', PR[1], at(t, wd(0, 'no') - .1, wd(0, 'no') + .3), 104) }, [1.08, 540, 830, 1.02, 540, 820], { soft: .4 }),
@@ -30,4 +30,4 @@ const SHOTS = [
   S(10, 0, (t, u) => { TWO(t) }, [1.12, 380, 840, 1.12, 700, 840], { lin: 1, soft: .4 }),
   S(10, 1, (t, u) => { MAKKAH(t, { s: 4, sk: 'night' }); mood('night', [[180, 940, 110, .4], [480, 920, 110, .4], [820, 940, 120, .4]], .6); stars(t, 460, 90); mass(t, 1280, 1470, .62, .86, 3, { s: 14 }) }, [1.04, 540, 840, 1.12, 540, 850]),
   S(11, 0, (t, u) => { TODAY(t, { s: 37, sk: 'dusk' }) }, [1.1, 540, 830, 1.02, 540, 820], { soft: .4 }),
-  S(11, 1, t => { SKYL(t, { sk: 'dawn', key: 'sk1' }); mood('dawn', [], .3); birds(t, 280, 560, 7) }, [1.12, 540, 840, 1.0, 540, 800], { soft: .5 })];
+  S(11, 1, t => { SKYL(t, { sk: 'dawn', hor: 900, gy: 1040, near: 'green', trees: 7, tk: .7, v: 5, vk: .5, key: 'sk1' }); mood('dawn', [], .3); birds(t, 280, 560, 7) }, [1.12, 540, 840, 1.0, 540, 800], { soft: .5 })];

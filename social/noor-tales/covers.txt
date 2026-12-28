@@ -32,7 +32,7 @@ story-sleepers=tale-sleepers@1.9
 story-stars=tale-stars@30.8
 story-stone=tale-stone@44.9
 story-sweeper=tale-sweeper@1.8,bottom,lines=2
-story-taif=tale-taif@35.2
+story-taif=tale-taif@88.6,lines=2
 story-thawr=tale-thawr@41.7,bottom
 story-three=tale-three@2.3
 story-treasure=tale-treasure@55.0

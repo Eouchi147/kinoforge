@@ -32,4 +32,4 @@ const SHOTS = [
   S(10, 0, (t, u) => { HILLS_(t, 'dusk'); mood('dusk', [], .7); tag(540, 420, 'The Year of the Elephant', '#5E6A8A', at(u, .4, .8), 58) }, [1.06, 540, 830, 1.12, 540, 830], { soft: .4 }),
   S(10, 1, (t, u) => { HILLS_(t, 'dawn'); mood('dawn', [], .6); birds(t, 240, 420, 7) }, [1.1, 460, 860, 1.16, 620, 860], { lin: 1, soft: .4 }),
   S(11, 0, (t, u) => { HILLS_(t, 'dawn'); mood('dawn', [], .6); plate(...LE, at(u, .1, .5), { y: 290, z: 58, sub: 'and his grandson' }) }, [1.04, 540, 820, 1.12, 540, 830], { soft: .4 }),
-  S(11, 1, t => { LAND_(t, { s: 41, hor: 960, sk: 'dawn', far: 'rock', g: 'pale', gy: 1090, rocks: 4, key: 'elz' }); birds(t, 260, 480, 7); mood('dawn', [], .6) }, [1.1, 540, 830, 1.0, 540, 790], { soft: .5 })];
+  S(11, 1, t => { HILLS_(t, 'dawn'); birds(t, 260, 480, 7); mood('dawn', [], .6) }, [1.1, 540, 830, 1.0, 540, 790], { soft: .5 })];
