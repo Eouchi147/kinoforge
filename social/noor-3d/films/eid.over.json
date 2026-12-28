@@ -10,6 +10,6 @@
  },
  "beds": [["strings", 5], ["voices", 2]],
  "end": {"next": "See you next Ramadan, God willing"},
- "lines": {"11": ["That is how he did it, the Prophet Muhammad ﷺ.", null]},
+ "lines": {},
  "cues": [["gift:door", 1.35, "click"], ["keep:coin", 0.72, "tick"], ["city:end", 5.4, "songbird"]]
 }

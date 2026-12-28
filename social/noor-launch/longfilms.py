@@ -4,29 +4,29 @@ import json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); S = H + '/../noor-films/scripts/film-'; J = H + '/../noor-3d/films/'
 SERIES = {'cave': ('The Cave', '2027-02-06'), 'road': ('The Road', '2027-02-14'), 'badr': ('The Wells of Badr', '2027-02-23'), 'decree': ('The Night of Decree', '2027-02-27')}
 FILM = {
-    'cave': ('The Cave: the night the Qur\'an began | A Ramadan film', 'الغار', '''Turn off the light, if you can. This story begins in the dark.
+    'cave': ('The Cave: the night the Qur\'an began | A Ramadan film', 'الغار', '''This is the story of how the Qur'an began, in Makkah, about fourteen hundred years ago.
 
-A tired world. A valley with no river and no trees. A man everybody trusted, who climbed a mountain to be alone. And one word that nobody expected: Read.
+Muhammad grows up without his father and mother. People call him the Trustworthy One. At forty he is praying alone in a cave above the city, when the angel Gabriel comes to him with one word: Read. His wife Khadijah is the first person to believe him.
 
-This is how the Qur'an began, told slowly, from the first sad days of an orphan to the book in your hands.''', 'Ramadan Quran Seerah ProphetMuhammad Hira IslamicHistory'),
-    'road': ('The Road: they left everything and kept walking | A Ramadan film', 'الطريق', '''A man lies on burning sand with a stone on his chest. He could stand up if he said one word. He says another one.
+Turn off the light, if you can. This story begins in the dark.''', 'Ramadan Quran Seerah ProphetMuhammad Hira IslamicHistory'),
+    'road': ('The Road: they left everything and kept walking | A Ramadan film', 'الطريق', '''This is the story of the Hijrah: how the first Muslims left Makkah, and how the Prophet Muhammad came to Madinah.
 
-This is the road out of Makkah: across the sea to a just king, up to a city that threw stones, through one night above the heavens, and into a small cave where a whisper said: they will see us.
+Bilal lies on burning sand with a stone on his chest, and does not give up his faith. A fair Christian king in Africa protects the Muslims. The town of Ta'if throws stones at the Prophet. Then the Prophet and his friend Abu Bakr hide in a small cave, while riders look for them everywhere.
 
-Muslims count their years from this road. This is why.''', 'Ramadan Hijrah Seerah ProphetMuhammad Makkah Madinah'),
-    'badr': ('The Wells of Badr: hungry, few, and not alone | A Ramadan film', 'آبار بدر', '''You are fasting, and you are watching the clock. Now think of the first people who ever fasted this month.
+Muslims count their years from this road. This film shows why.''', 'Ramadan Hijrah Seerah ProphetMuhammad Makkah Madinah'),
+    'badr': ('The Wells of Badr: hungry, few, and not alone | A Ramadan film', 'آبار بدر', '''This is the story of Badr, in the first Ramadan that Muslims ever fasted.
 
-They were poor. They had two horses and shared their camels, three to one. And in the middle of that first Ramadan, an army was waiting for them.
+About three hundred Muslims leave Madinah with two horses and seventy camels. They are looking for a caravan. They meet an army from Makkah, three times as big as theirs. The Prophet Muhammad prays all night. God sends rain, and then angels. And when the Muslims have won, they give their bread to the prisoners.
 
-One night of rain, one long prayer, and a promise that was kept.''', 'Ramadan Badr Seerah ProphetMuhammad IslamicHistory Fasting'),
-    'decree': ('The Night of Decree: one night, better than a lifetime | A Ramadan film', 'ليلة القدر', '''How long is a life? Maybe a thousand months. This film is about one night that is better than all of them.
+If you are fasting today, this is the story of the first people who did.''', 'Ramadan Badr Seerah ProphetMuhammad IslamicHistory Fasting'),
+    'decree': ('The Night of Decree: one night, better than a lifetime | A Ramadan film', 'ليلة القدر', '''This film is about the Night of Decree. The Qur'an says that this one night is better than a thousand months.
 
-What came down that night. How it reached you, through skin, bone, memory and people who refused to let one word be lost. And what to say if tonight is the night.
+What happens in that night. How the Qur'an came down over twenty three years, and how it was written down, learned by heart and kept safe until it reached you. And the one line that the Prophet Muhammad taught his wife Aishah to say, if she found that night.
 
-Nobody knows for certain which night it is. That is part of the gift.''', 'Ramadan LaylatulQadr NightOfDecree Quran Dua LastTenNights'),
-    'eid': ('The morning after Ramadan | A short Eid film', 'صباح العيد', '''It is very early. And something is missing. Nobody has to wake up to eat before the fast.
+Nobody knows for certain which night it is. Look for it in the last ten nights of Ramadan.''', 'Ramadan LaylatulQadr NightOfDecree Quran Dua LastTenNights'),
+    'eid': ('The morning after Ramadan | A short Eid film', 'صباح العيد', '''It is the morning after Ramadan, the morning of Eid. Nobody has to wake up to eat before the fast, and something is missing.
 
-A queue for the bathroom, a lost shoe, a few dates before you go. One morning, from blue to gold, and one small thing to keep.
+A queue for the bathroom, a lost shoe, a few dates before you go. Then the whole city prays together. One morning, from the first light on, and one small thing to keep from Ramadan.
 
 Happy Eid. May God accept it, from you, and from us.''', 'Eid EidMubarak Ramadan EidAlFitr Islam')}
 clock = lambda s: f'{int(s) // 60}:{int(s) % 60:02d}'

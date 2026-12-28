@@ -2,7 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 28 Dec 2026, 08:15 UTC.
+State 28 Dec 2026, 08:00 UTC.
 - Posting: one approved film a day, `social/noor-launch/manifest.json`; films without a recitation until 9 Jan. Every film with a recitation is held (`held:` in `captions/`): YouTube blocked one for the reciter's voice. Sam chose Muhammad Ayyub (28 Dec), but YouTube blocked seven of eight private tests with him. Sam is asked again; the CC0 recitation of Aaqib Azeez is ready, and he and two others are being tested in private (`noor-launch/private.json`).
 - Finished with sound: The Story 36, Say It Right 12, Creations of Allah (new) 10, The Names 28, Tonight's Juz 29, Myth or Truth 33 and the older ones of the other series. Sam marks them on five films pages.
 - The Story: the painted storybook look (`social/noor-tales/`) is approved by Sam (28 Dec); the old engraved films are refused and never posted. All 40 scripts are written in the clear way and the pictures of all 40 are drawn, covers and sound plans are ready; their voices wait for the free limit of 29 Dec, their verses for the reciter test (`tale.py` lays Aaqib Azeez now).

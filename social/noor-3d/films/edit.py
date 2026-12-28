@@ -5,7 +5,7 @@ H = os.path.dirname(os.path.abspath(__file__)); L_ = H + '/../../noor-films/long
 def takes(f):
     """line number -> (take, from, to): where each line stands in the recordings"""
     import film, voicing
-    W = json.load(open(f'{L_}/{f}.film.json'))['words']; idx = [i for i, w in enumerate(W) if w['kind'] == 'line']; q = 0; T = {}; R = {k: list(v) for k, v in json.load(open(f'{L_}/voice/{f}.json')).items()}
+    W = json.load(open(f'{L_}/{f}.film.json'))['words']; idx = [i for i, w in enumerate(W) if w['kind'] == 'line']; now = [l for q in json.load(open(f'{L_}/../scripts/{f}.json'))['beats'] for l in q]; assert len(now) == len(idx), (f, 'the script has other lines than the plan', len(now), len(idx)); [W[i].update(text=l[0], sub=l[1]) for i, l in zip(idx, now)]; q = 0; T = {}  # the words stand in the script; film.json only says where verses and chapters come
     for b, X in enumerate(voicing.beats(f)):
         j = json.load(open(f'{H}/../../noor-voices/takes/{f}-{b:03d}__fd.json')); n = f'{f}-{b:03d}__fd'; w = j['words']; tok = lambda t: re.sub(r"[^a-z0-9']", '', t.lower()); A = [(tok(y), k) for k, x in enumerate(X) for y in x.split() if tok(y)]; B = [tok(y[2]) for y in w]; E = [[1e9, -1., 0.] for _ in X]
         for i, i2, m in difflib.SequenceMatcher(None, [q_[0] for q_ in A], B, False).get_matching_blocks():
