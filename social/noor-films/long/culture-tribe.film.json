@@ -1,7 +1,7 @@
 {
 "film": "culture-tribe",
 "fps": 24,
-"frames": 2451,
+"frames": 1913,
 "fade": 10,
 "shots": [
 {
@@ -12,167 +12,167 @@
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 147
+"frames": 69
 },
 {
 "line": "And his tea",
 "set": "cold",
 "scene": "ways",
 "shot": 301,
-"at": 5.917391304347826,
+"at": 2.68,
 "pos": 240,
-"first": 137,
-"frames": 110
+"first": 59,
+"frames": 96
 },
 {
 "line": "There was once",
 "set": "makkah",
 "scene": "makkah",
 "shot": 16,
-"at": 10.065652173913044,
+"at": 6.2700000000000005,
 "pos": 330,
-"first": 237,
-"frames": 133
+"first": 145,
+"frames": 78
 },
 {
 "line": "Two men had",
-"set": "cloaks",
-"scene": "custom",
-"shot": 12,
-"at": 15.198260869565217,
+"set": "b_city:9",
+"scene": "b_city",
+"shot": 9,
+"at": 9.09,
 "pos": 330,
-"first": 360,
-"frames": 194
+"first": 213,
+"frames": 140
 },
 {
 "line": "One of them, he said",
 "set": "stick",
 "scene": "d_things",
 "shot": 2,
-"at": 22.85478260869565,
+"at": 14.51,
 "pos": 330,
-"first": 544,
-"frames": 120
+"first": 343,
+"frames": 97
 },
 {
 "line": "Then he told her",
-"set": "door",
-"scene": "ways",
-"shot": 310,
-"at": 27.43782608695652,
+"set": "r_palms:10",
+"scene": "r_palms",
+"shot": 10,
+"at": 18.11,
 "pos": 330,
-"first": 654,
-"frames": 91
+"first": 430,
+"frames": 52
 },
 {
 "line": "the son of a man",
 "set": "iron",
 "scene": "ways",
 "shot": 311,
-"at": 30.831304347826084,
+"at": 19.87,
 "pos": 330,
-"first": 735,
-"frames": 133
+"first": 472,
+"frames": 73
 },
 {
 "line": "She says it herself",
-"set": "curtain",
-"scene": "ways",
-"shot": 313,
-"at": 35.96391304347826,
+"set": "b_city:1",
+"scene": "b_city",
+"shot": 1,
+"at": 22.51,
 "pos": 330,
-"first": 858,
-"frames": 215
+"first": 535,
+"frames": 157
 },
 {
 "line": "And God put good",
-"set": "two",
-"scene": "ways",
-"shot": 312,
-"at": 44.489999999999995,
+"set": "b_city:4",
+"scene": "b_city",
+"shot": 4,
+"at": 28.61,
 "pos": 330,
-"first": 1063,
-"frames": 141
+"first": 682,
+"frames": 110
 },
 {
 "line": "Why did God",
 "set": "wool",
 "scene": "ways",
 "shot": 321,
-"at": 49.94260869565217,
+"at": 32.8,
 "pos": 240,
-"first": 1194,
-"frames": 102
+"first": 782,
+"frames": 86
 },
 {
 "line": "The Qur'an answers",
 "set": "threads",
 "scene": "ways",
 "shot": 320,
-"at": 53.77086956521739,
+"at": 35.94,
 "pos": 330,
-"first": 1286,
-"frames": 88
+"first": 858,
+"frames": 79
 },
 {
 "line": "@verse",
 "set": "carpet",
 "scene": "ways",
 "shot": 322,
-"at": 57.049565217391304,
+"at": 38.839999999999996,
 "pos": 230,
-"first": 1364,
-"frames": 596
+"first": 927,
+"frames": 641
 },
 {
 "line": "Scholars differ",
 "set": "photo",
 "scene": "ways",
 "shot": 330,
-"at": 81.4695652173913,
+"at": 65.13999999999999,
 "pos": 240,
-"first": 1950,
-"frames": 133
+"first": 1558,
+"frames": 100
 },
 {
 "line": "But blood",
 "set": "earth",
 "scene": "custom",
 "shot": 10,
-"at": 86.60217391304349,
+"at": 68.87999999999998,
 "pos": 330,
-"first": 2073,
-"frames": 92
+"first": 1648,
+"frames": 77
 },
 {
 "line": "Ask how he speaks",
 "set": "open",
 "scene": "ways",
 "shot": 302,
-"at": 89.99565217391306,
+"at": 71.67999999999998,
 "pos": 240,
-"first": 2155,
-"frames": 102
+"first": 1715,
+"frames": 60
 },
 {
 "line": "She will live",
 "set": "glasses",
 "scene": "ways",
 "shot": 303,
-"at": 93.82391304347827,
+"at": 73.75999999999998,
 "pos": 330,
-"first": 2247,
-"frames": 91
+"first": 1765,
+"frames": 56
 },
 {
 "line": "She will never",
 "set": "paper",
 "scene": "ways",
 "shot": 331,
-"at": 97.21739130434784,
+"at": 75.67999999999998,
 "pos": 240,
-"first": 2328,
-"frames": 123
+"first": 1811,
+"frames": 102
 }
 ],
 "words": [
@@ -181,105 +181,105 @@
 "text": "\"He is a good man.",
 "sub": "\"هو رجل صالح.",
 "at": 0.0,
-"secs": 2.524
+"secs": 1.32
 },
 {
 "kind": "line",
 "text": "But he is not one of us.\"",
 "sub": "لكنه ليس منّا.\"",
-"at": 2.524,
-"secs": 3.393
+"at": 1.32,
+"secs": 1.36
 },
 {
 "kind": "line",
 "text": "And his tea goes cold on the table.",
 "sub": "ويبرد كوب الشاي الذي تركه.",
-"at": 5.917,
-"secs": 3.828
+"at": 2.68,
+"secs": 3.27
 },
 {
 "kind": "line",
 "text": "There was once a woman from the leading tribe of Makkah.",
 "sub": "كانت امرأة من كبرى قبائل مكّة.",
-"at": 10.066,
-"secs": 5.133
+"at": 6.27,
+"secs": 2.82
 },
 {
 "kind": "line",
 "text": "Two men had asked for her.",
 "sub": "خطبها رجلان.",
-"at": 15.198,
-"secs": 2.959
+"at": 9.09,
+"secs": 1.7
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, advised against them both.",
 "sub": "فلم يشر عليها النبي ﷺ بأيّ منهما.",
-"at": 18.157,
-"secs": 4.698
+"at": 10.79,
+"secs": 3.72
 },
 {
 "kind": "line",
 "text": "One of them, he said, was hard on women.",
 "sub": "وقال عن أحدهما إن فيه شدّة على النساء.",
-"at": 22.855,
-"secs": 4.263
+"at": 14.51,
+"secs": 3.28
 },
 {
 "kind": "line",
 "text": "Then he told her who to marry:",
 "sub": "ثم قال لها: انكحي أسامة.",
-"at": 27.438,
-"secs": 3.393
+"at": 18.11,
+"secs": 1.76
 },
 {
 "kind": "line",
 "text": "the son of a man who had once been a slave.",
 "sub": "وأسامة ابن رجل كان يومًا عبدًا.",
-"at": 30.831,
-"secs": 5.133
+"at": 19.87,
+"secs": 2.64
 },
 {
 "kind": "line",
 "text": "She says it herself: I did not want him.",
 "sub": "تقول هي نفسها: فكرهته.",
-"at": 35.964,
-"secs": 4.263
+"at": 22.51,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "He told her again: marry him. So she did.",
 "sub": "فقال لها ثانية: انكحيه. فنكحته.",
-"at": 40.227,
-"secs": 4.263
+"at": 25.35,
+"secs": 3.26
 },
 {
 "kind": "line",
 "text": "And God put good in it, she said. People envied me.",
 "sub": "قالت: فجعل الله فيه خيرًا، واغتبطت به.",
-"at": 44.49,
-"secs": 5.133
+"at": 28.61,
+"secs": 3.87
 },
 {
 "kind": "line",
 "text": "Why did God make us peoples and tribes?",
 "sub": "لماذا جعلنا الله شعوبًا وقبائل؟",
-"at": 49.943,
-"secs": 3.828
+"at": 32.8,
+"secs": 3.14
 },
 {
 "kind": "line",
 "text": "The Qur'an answers in one verse.",
 "sub": "يجيب القرآن في آية واحدة.",
-"at": 53.771,
-"secs": 2.959
+"at": 35.94,
+"secs": 2.58
 },
 {
 "kind": "verse",
 "text": "@verse 49:13",
 "sub": "49:13",
-"at": 57.05,
-"secs": 24.1,
+"at": 38.84,
+"secs": 25.98,
 "starts": [
 1.4
 ]
@@ -288,36 +288,36 @@
 "kind": "line",
 "text": "Scholars differ on how much background may count in a match.",
 "sub": "يختلف العلماء في مقدار ما يُعتبر من النسب في الزواج.",
-"at": 81.47,
-"secs": 5.133
+"at": 65.14,
+"secs": 3.74
 },
 {
 "kind": "line",
 "text": "But blood makes nobody better before God.",
 "sub": "لكن الدم لا يرفع أحدًا عند الله.",
-"at": 86.602,
-"secs": 3.393
+"at": 68.88,
+"secs": 2.8
 },
 {
 "kind": "line",
 "text": "Ask how he speaks when he is angry.",
 "sub": "اسألوا كيف يتكلّم إذا غضب.",
-"at": 89.996,
-"secs": 3.828
+"at": 71.68,
+"secs": 2.08
 },
 {
 "kind": "line",
 "text": "She will live with that every day.",
 "sub": "فستعيش مع ذلك كلّ يوم.",
-"at": 93.824,
-"secs": 3.393
+"at": 73.76,
+"secs": 1.92
 },
 {
 "kind": "line",
 "text": "She will never meet his great grandfather.",
 "sub": "ولن تلقى جدّ جدّه أبدًا.",
-"at": 97.217,
-"secs": 3.393
+"at": 75.68,
+"secs": 2.51
 }
 ]
 }

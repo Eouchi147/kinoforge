@@ -1,7 +1,7 @@
 {
 "film": "days-19",
 "fps": 24,
-"frames": 2596,
+"frames": 1867,
 "fade": 10,
 "shots": [
 {
@@ -12,207 +12,207 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 107
+"frames": 92
 },
 {
 "line": "Each one goes as",
 "set": "ways:3061",
 "scene": "ways",
 "shot": 3061,
-"at": 4.26304347826087,
+"at": 3.627,
 "pos": 330,
-"first": 97,
-"frames": 123
+"first": 82,
+"frames": 74
 },
 {
 "line": "The Prophet, peace be",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 8.96086956521739,
+"at": 6.305999999999999,
 "pos": 330,
-"first": 210,
-"frames": 133
+"first": 146,
+"frames": 92
 },
 {
 "line": "He is called out",
 "set": "ways:3010",
 "scene": "ways",
 "shot": 3010,
-"at": 14.093478260869563,
+"at": 9.697,
 "pos": 330,
-"first": 333,
-"frames": 120
+"first": 228,
+"frames": 94
 },
 {
 "line": "God asks him: do",
 "set": "ways:3063",
 "scene": "ways",
 "shot": 3063,
-"at": 18.676521739130433,
+"at": 13.207999999999998,
 "pos": 330,
-"first": 443,
-"frames": 142
+"first": 312,
+"frames": 103
 },
 {
 "line": "Did My writers wrong",
 "set": "ways:3062",
 "scene": "ways",
 "shot": 3062,
-"at": 24.159130434782604,
+"at": 17.065,
 "pos": 330,
-"first": 575,
-"frames": 100
+"first": 405,
+"frames": 69
 },
 {
 "line": "Do you have an",
 "set": "ways:3064",
 "scene": "ways",
 "shot": 3064,
-"at": 27.90260869565217,
+"at": 19.556,
 "pos": 330,
-"first": 665,
-"frames": 107
+"first": 464,
+"frames": 87
 },
 {
 "line": "And God says: but",
 "set": "ways:3040",
 "scene": "ways",
 "shot": 3040,
-"at": 31.966086956521735,
+"at": 22.732000000000003,
 "pos": 330,
-"first": 762,
-"frames": 215
+"first": 541,
+"frames": 140
 },
 {
 "line": "A card is brought",
 "set": "ways:3051",
 "scene": "ways",
 "shot": 3051,
-"at": 40.49217391304347,
+"at": 28.180000000000003,
 "pos": 330,
-"first": 967,
-"frames": 139
+"first": 671,
+"frames": 103
 },
 {
-"line": "I bear witness that",
+"line": "I bear witness that there is no god but God,",
 "set": "ways:3052",
 "scene": "ways",
 "shot": 3052,
-"at": 45.85999999999999,
+"at": 32.052,
 "pos": 330,
-"first": 1096,
-"frames": 418
+"first": 764,
+"frames": 317
 },
 {
 "line": "He says: Lord, what",
 "set": "ways:3051",
 "scene": "ways",
 "shot": 3051,
-"at": 62.88217391304347,
+"at": 44.853,
 "pos": 330,
-"first": 1504,
-"frames": 92
+"first": 1071,
+"frames": 83
 },
 {
 "line": "next to all these",
 "set": "ways:3061",
 "scene": "ways",
 "shot": 3061,
-"at": 66.27565217391303,
+"at": 47.873000000000005,
 "pos": 330,
-"first": 1586,
-"frames": 170
+"first": 1144,
+"frames": 153
 },
 {
 "line": "The scrolls go on",
 "set": "ways:3050",
 "scene": "ways",
 "shot": 3050,
-"at": 72.9478260869565,
+"at": 53.822,
 "pos": 330,
-"first": 1746,
-"frames": 152
+"first": 1287,
+"frames": 98
 },
 {
 "line": "And the scrolls fly",
 "set": "ways:3053",
 "scene": "ways",
 "shot": 3053,
-"at": 78.86521739130433,
+"at": 57.51200000000001,
 "pos": 330,
-"first": 1888,
-"frames": 70
+"first": 1375,
+"frames": 48
 },
 {
 "line": "The card is heavier.",
 "set": "ways:3054",
 "scene": "ways",
 "shot": 3054,
-"at": 81.38913043478259,
+"at": 59.08100000000001,
 "pos": 330,
-"first": 1948,
-"frames": 60
+"first": 1413,
+"frames": 42
 },
 {
 "line": "Nothing weighs more than",
 "set": "ways:3052",
 "scene": "ways",
 "shot": 3052,
-"at": 83.47826086956519,
+"at": 60.421000000000014,
 "pos": 330,
-"first": 1998,
-"frames": 110
+"first": 1445,
+"frames": 84
 },
 {
 "line": "This is one man's",
 "set": "b_today:1",
 "scene": "b_today",
 "shot": 1,
-"at": 87.6265217391304,
+"at": 63.503000000000014,
 "pos": 330,
-"first": 2098,
-"frames": 123
+"first": 1519,
+"frames": 83
 },
 {
 "line": "But if a voice",
 "set": "d_today:4",
 "scene": "d_today",
 "shot": 4,
-"at": 92.32434782608692,
+"at": 66.54400000000001,
 "pos": 330,
-"first": 2211,
-"frames": 143
+"first": 1592,
+"frames": 72
 },
 {
 "line": "remember the card.",
 "set": "ways:3051",
 "scene": "ways",
 "shot": 3051,
-"at": 97.89173913043474,
+"at": 69.13900000000001,
 "pos": 330,
-"first": 2344,
-"frames": 58
+"first": 1654,
+"frames": 53
 },
 {
 "line": "Between this plain and",
 "set": "ways:3089",
 "scene": "ways",
 "shot": 3089,
-"at": 99.8660869565217,
+"at": 70.913,
 "pos": 330,
-"first": 2392,
-"frames": 123
+"first": 1697,
+"frames": 92
 },
 {
 "line": "It is a bridge.",
 "set": "ways:3080",
 "scene": "ways",
 "shot": 3080,
-"at": 104.56391304347822,
+"at": 74.33,
 "pos": 330,
-"first": 2505,
-"frames": 91
+"first": 1779,
+"frames": 88
 }
 ],
 "words": [
@@ -221,211 +221,211 @@
 "text": "Ninety-nine scrolls, and all of them are against him.",
 "sub": "تسعة وتسعون سجلًّا، كلّها عليه.",
 "at": 0.0,
-"secs": 4.263
+"secs": 3.627
 },
 {
 "kind": "line",
 "text": "Each one goes as far as the eye can see.",
 "sub": "كلّ سجلّ منها مدّ البصر.",
-"at": 4.263,
-"secs": 4.698
+"at": 3.627,
+"secs": 2.679
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, told us about this man.",
 "sub": "حدّثنا النبي ﷺ عن هذا الرجل.",
-"at": 8.961,
-"secs": 5.133
+"at": 6.306,
+"secs": 3.391
 },
 {
 "kind": "line",
 "text": "He is called out in front of all creation.",
 "sub": "يُدعى على رؤوس الخلائق يوم القيامة.",
-"at": 14.093,
-"secs": 4.263
+"at": 9.697,
+"secs": 3.191
 },
 {
 "kind": "line",
 "text": "God asks him: do you deny any of this?",
 "sub": "يقول الله له: أتنكر من هذا شيئًا؟",
-"at": 18.677,
-"secs": 4.263
+"at": 13.208,
+"secs": 2.978
 },
 {
 "kind": "line",
 "text": "No, Lord.",
 "sub": "لا يا ربّ.",
-"at": 22.94,
-"secs": 1.22
+"at": 16.186,
+"secs": 0.879
 },
 {
 "kind": "line",
 "text": "Did My writers wrong you?",
 "sub": "أظلمك كتبتي الحافظون؟",
-"at": 24.159,
-"secs": 2.524
+"at": 17.065,
+"secs": 1.528
 },
 {
 "kind": "line",
 "text": "No, Lord.",
 "sub": "لا يا ربّ.",
-"at": 26.683,
-"secs": 1.22
+"at": 18.593,
+"secs": 0.963
 },
 {
 "kind": "line",
 "text": "Do you have an excuse?",
 "sub": "أفلك عذر؟",
-"at": 27.903,
-"secs": 2.524
+"at": 19.556,
+"secs": 1.381
 },
 {
 "kind": "line",
 "text": "No, Lord.",
 "sub": "لا يا ربّ.",
-"at": 30.427,
-"secs": 1.22
+"at": 20.937,
+"secs": 1.475
 },
 {
 "kind": "line",
 "text": "And God says: but you do have one good deed with Us.",
 "sub": "فيقول: بلى، إن لك عندنا حسنة،",
-"at": 31.966,
-"secs": 5.567
+"at": 22.732,
+"secs": 3.669
 },
 {
 "kind": "line",
 "text": "You will not be wronged today.",
 "sub": "فإنه لا ظلم عليك اليوم.",
-"at": 37.533,
-"secs": 2.959
+"at": 26.401,
+"secs": 1.779
 },
 {
 "kind": "line",
 "text": "A card is brought out.",
 "sub": "فتخرج بطاقة.",
-"at": 40.492,
-"secs": 2.524
+"at": 28.18,
+"secs": 1.642
 },
 {
 "kind": "line",
 "text": "On it is one sentence.",
 "sub": "فيها جملة واحدة.",
-"at": 43.336,
-"secs": 2.524
+"at": 30.142,
+"secs": 1.91
 },
 {
 "kind": "line",
 "text": "I bear witness that there is no god but God,",
 "sub": "أشهد أن لا إله إلا الله،",
-"at": 45.86,
-"secs": 4.698
+"at": 32.052,
+"secs": 2.931
 },
 {
 "kind": "line",
 "text": "and that Muhammad is His servant and messenger.",
 "sub": "وأشهد أن محمدًا عبده ورسوله.",
-"at": 50.558,
-"secs": 3.828
+"at": 34.983,
+"secs": 3.63
 },
 {
 "kind": "line",
 "text": "I bear witness that there is no god but God, and that Muhammad is His servant and messenger.",
 "sub": "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
-"at": 54.386,
-"secs": 8.176,
+"at": 38.613,
+"secs": 5.92,
 "say": 1
 },
 {
 "kind": "line",
 "text": "He says: Lord, what is this card,",
 "sub": "فيقول: يا ربّ، ما هذه البطاقة",
-"at": 62.882,
-"secs": 3.393
+"at": 44.853,
+"secs": 3.02
 },
 {
 "kind": "line",
 "text": "next to all these scrolls?",
 "sub": "مع هذه السجلات؟",
-"at": 66.276,
-"secs": 2.524
+"at": 47.873,
+"secs": 2.114
 },
 {
 "kind": "line",
 "text": "He is told: you will not be wronged.",
 "sub": "فيُقال له: إنك لا تُظلم.",
-"at": 68.8,
-"secs": 3.828
+"at": 49.987,
+"secs": 3.515
 },
 {
 "kind": "line",
 "text": "The scrolls go on one side.",
 "sub": "فتوضع السجلات في كفّة،",
-"at": 72.948,
-"secs": 2.959
+"at": 53.822,
+"secs": 2.057
 },
 {
 "kind": "line",
 "text": "The card goes on the other.",
 "sub": "والبطاقة في كفّة.",
-"at": 75.907,
-"secs": 2.959
+"at": 55.879,
+"secs": 1.633
 },
 {
 "kind": "line",
 "text": "And the scrolls fly up.",
 "sub": "فطاشت السجلات، أي خفّت وارتفعت،",
-"at": 78.865,
-"secs": 2.524
+"at": 57.512,
+"secs": 1.569
 },
 {
 "kind": "line",
 "text": "The card is heavier.",
 "sub": "وثقلت البطاقة.",
-"at": 81.389,
-"secs": 2.089
+"at": 59.081,
+"secs": 1.34
 },
 {
 "kind": "line",
 "text": "Nothing weighs more than the name of God.",
 "sub": "فلا يثقل مع اسم الله شيء.",
-"at": 83.478,
-"secs": 3.828
+"at": 60.421,
+"secs": 2.762
 },
 {
 "kind": "line",
 "text": "This is one man's story. It is not a plan.",
 "sub": "هذه قصة رجل واحد، وليست خطّة تعتمد عليها.",
-"at": 87.627,
-"secs": 4.698
+"at": 63.503,
+"secs": 3.041
 },
 {
 "kind": "line",
 "text": "But if a voice says that it is too late for you,",
 "sub": "لكن إن قال لك صوت يومًا: فات الأوان،",
-"at": 92.324,
-"secs": 5.567
+"at": 66.544,
+"secs": 2.595
 },
 {
 "kind": "line",
 "text": "remember the card.",
 "sub": "فتذكّر البطاقة.",
-"at": 97.892,
-"secs": 1.654
+"at": 69.139,
+"secs": 1.454
 },
 {
 "kind": "line",
 "text": "Between this plain and Paradise, there is only one way.",
 "sub": "وبين هذه الأرض والجنة طريق واحد.",
-"at": 99.866,
-"secs": 4.698
+"at": 70.913,
+"secs": 3.417
 },
 {
 "kind": "line",
 "text": "It is a bridge.",
 "sub": "إنه جسر.",
-"at": 104.564,
-"secs": 2.089
+"at": 74.33,
+"secs": 1.977
 }
 ]
 }

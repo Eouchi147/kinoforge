@@ -1,7 +1,7 @@
 {
 "film": "real-sleep",
 "fps": 24,
-"frames": 2739,
+"frames": 2143,
 "fade": 10,
 "shots": [
 {
@@ -12,127 +12,127 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 307
+"frames": 232
 },
 {
 "line": "The Prophet, peace",
-"set": "gold",
-"scene": "r_rooms",
+"set": "b_city:9",
+"scene": "b_city",
 "shot": 9,
-"at": 12.589565217391304,
+"at": 9.44,
 "pos": 230,
-"first": 297,
-"frames": 154
+"first": 222,
+"frames": 90
 },
 {
 "line": "And it begins",
 "set": "shake",
 "scene": "ways",
 "shot": 2354,
-"at": 18.59173913043478,
+"at": 12.799999999999999,
 "pos": 230,
-"first": 441,
-"frames": 233
+"first": 302,
+"frames": 140
 },
 {
 "line": "Then lie down,",
 "set": "sink",
 "scene": "ways",
 "shot": 2355,
-"at": 27.872608695652172,
+"at": 18.21,
 "pos": 230,
-"first": 664,
-"frames": 272
+"first": 432,
+"frames": 205
 },
 {
 "line": "Now the night",
 "set": "city",
 "scene": "ways",
 "shot": 2356,
-"at": 38.80782608695652,
+"at": 26.35,
 "pos": 230,
-"first": 926,
-"frames": 120
+"first": 627,
+"frames": 98
 },
 {
 "line": "But what if",
 "set": "clock2",
 "scene": "ways",
 "shot": 2350,
-"at": 43.390869565217386,
+"at": 30.01,
 "pos": 230,
-"first": 1036,
-"frames": 92
+"first": 715,
+"frames": 59
 },
 {
 "line": "Whoever wakes in",
 "set": "words",
 "scene": "ways",
 "shot": 2351,
-"at": 46.78434782608695,
+"at": 32.050000000000004,
 "pos": 230,
-"first": 1118,
-"frames": 272
+"first": 764,
+"frames": 199
 },
 {
 "line": "So three forty",
 "set": "door",
 "scene": "ways",
 "shot": 2358,
-"at": 57.7195652173913,
+"at": 39.93000000000001,
 "pos": 230,
-"first": 1380,
-"frames": 212
+"first": 953,
+"frames": 144
 },
 {
 "line": "Put the phone",
 "set": "phone",
 "scene": "life",
 "shot": 64,
-"at": 66.13086956521738,
+"at": 45.510000000000005,
 "pos": 230,
-"first": 1582,
-"frames": 181
+"first": 1087,
+"frames": 123
 },
 {
 "line": "The Qur'an says",
 "set": "lamp",
 "scene": "life",
 "shot": 65,
-"at": 73.2378260869565,
+"at": 50.2,
 "pos": 230,
-"first": 1753,
-"frames": 109
+"first": 1200,
+"frames": 107
 },
 {
 "line": "@verse",
 "set": "grey",
 "scene": "ways",
 "shot": 2352,
-"at": 77.38608695652171,
+"at": 54.25,
 "pos": 230,
-"first": 1852,
-"frames": 462
+"first": 1297,
+"frames": 531
 },
 {
 "line": "And if the",
 "set": "far",
 "scene": "ways",
 "shot": 2357,
-"at": 96.2260869565217,
+"at": 75.97,
 "pos": 230,
-"first": 2304,
-"frames": 223
+"first": 1818,
+"frames": 167
 },
 {
 "line": "If sleep stays",
 "set": "six",
 "scene": "ways",
 "shot": 2353,
-"at": 105.07217391304343,
+"at": 82.51999999999998,
 "pos": 230,
-"first": 2517,
-"frames": 222
+"first": 1975,
+"frames": 168
 }
 ],
 "words": [
@@ -141,186 +141,186 @@
 "text": "Three twelve.",
 "sub": "الثالثة واثنتا عشرة دقيقة.",
 "at": 0.0,
-"secs": 1.22
+"secs": 2.38
 },
 {
 "kind": "line",
 "text": "Three forty.",
 "sub": "الثالثة وأربعون دقيقة.",
-"at": 1.22,
-"secs": 1.22
+"at": 2.38,
+"secs": 0.654
 },
 {
 "kind": "line",
 "text": "You turn the pillow. It is warm on both sides.",
 "sub": "تقلب الوسادة، فتجدها دافئة من الجهتين.",
-"at": 2.439,
-"secs": 4.698
+"at": 3.034,
+"secs": 2.406
 },
 {
 "kind": "line",
 "text": "The whole city sleeps, and your head is having a meeting.",
 "sub": "المدينة كلها نائمة، وفي رأسك اجتماع.",
-"at": 7.137,
-"secs": 5.133
+"at": 5.44,
+"secs": 3.68
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, taught us how to go to bed.",
 "sub": "علّمنا النبي ﷺ كيف نأوي إلى الفراش.",
-"at": 12.59,
-"secs": 6.002
+"at": 9.44,
+"secs": 3.36
 },
 {
 "kind": "line",
 "text": "And it begins like this: shake out the sheet.",
 "sub": "والبداية: أن تنفض فراشك،",
-"at": 18.592,
-"secs": 4.263
+"at": 12.8,
+"secs": 2.6
 },
 {
 "kind": "line",
 "text": "You don't know what came in while you were away.",
 "sub": "فإنك لا تدري ما خلفك عليه.",
-"at": 22.855,
-"secs": 4.698
+"at": 15.4,
+"secs": 2.49
 },
 {
 "kind": "line",
 "text": "Then lie down, and say:",
 "sub": "ثم تستلقي وتقول:",
-"at": 27.873,
-"secs": 2.524
+"at": 18.21,
+"secs": 2.02
 },
 {
 "kind": "line",
 "text": "in Your name, my Lord, I lay down my side.",
 "sub": "باسمك ربّ وضعتُ جنبي،",
-"at": 30.397,
-"secs": 4.698
+"at": 20.23,
+"secs": 3.46
 },
 {
 "kind": "line",
 "text": "And with You, I lift it up.",
 "sub": "وبك أرفعه.",
-"at": 35.094,
-"secs": 3.393
+"at": 23.69,
+"secs": 2.34
 },
 {
 "kind": "line",
 "text": "Now the night is with Someone who never sleeps.",
 "sub": "والآن صار ليلك عند من لا تأخذه سِنة ولا نوم.",
-"at": 38.808,
-"secs": 4.263
+"at": 26.35,
+"secs": 3.34
 },
 {
 "kind": "line",
 "text": "But what if you wake up anyway?",
 "sub": "لكن ماذا لو استيقظتَ مع ذلك؟",
-"at": 43.391,
-"secs": 3.393
+"at": 30.01,
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "Whoever wakes in the night, he said,",
 "sub": "قال ﷺ: من تعارّ من الليل، أي استيقظ،",
-"at": 46.784,
-"secs": 3.393
+"at": 32.05,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "and says that God is One, and praises Him,",
 "sub": "فقال: لا إله إلا الله وحده لا شريك له،",
-"at": 50.178,
-"secs": 4.263
+"at": 34.25,
+"secs": 2.74
 },
 {
 "kind": "line",
 "text": "and then asks, will be answered.",
 "sub": "ثم دعا، استُجيب له.",
-"at": 54.441,
-"secs": 2.959
+"at": 36.99,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "So three forty in the morning is a door.",
 "sub": "فالثالثة وأربعون دقيقة باب.",
-"at": 57.72,
-"secs": 4.263
+"at": 39.93,
+"secs": 2.5
 },
 {
 "kind": "line",
 "text": "And there is almost nobody in the queue.",
 "sub": "ولا يكاد يقف عنده أحد.",
-"at": 61.983,
-"secs": 3.828
+"at": 42.43,
+"secs": 2.76
 },
 {
 "kind": "line",
 "text": "Put the phone face down.",
 "sub": "اقلب هاتفك على وجهه.",
-"at": 66.131,
-"secs": 2.524
+"at": 45.51,
+"secs": 1.22
 },
 {
 "kind": "line",
 "text": "And tell Him the thing you keep turning over.",
 "sub": "واحكِ لله ما تقلّبه في رأسك.",
-"at": 68.655,
-"secs": 4.263
+"at": 46.73,
+"secs": 3.15
 },
 {
 "kind": "line",
 "text": "The Qur'an says where hearts find their rest.",
 "sub": "ويخبرنا القرآن أين ترتاح القلوب.",
-"at": 73.238,
-"secs": 3.828
+"at": 50.2,
+"secs": 3.73
 },
 {
 "kind": "verse",
 "text": "@verse 13:28",
 "sub": "13:28",
-"at": 77.386,
-"secs": 18.52,
+"at": 54.25,
+"secs": 21.4,
 "starts": [
 1.4,
-10.52
+12.34
 ]
 },
 {
 "kind": "line",
 "text": "And if the thoughts at this hour turn dark,",
 "sub": "وإن أظلمت أفكارك في هذه الساعة،",
-"at": 96.226,
-"secs": 4.263
+"at": 75.97,
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "call a crisis line. Somebody there is awake, too.",
 "sub": "فاتّصل بخطّ الدعم النفسي. هناك أيضًا من هو مستيقظ.",
-"at": 100.489,
-"secs": 4.263
+"at": 78.29,
+"secs": 3.91
 },
 {
 "kind": "line",
 "text": "If sleep stays away for weeks, tell a doctor.",
 "sub": "وإن غاب النوم أسابيع، فأخبر طبيبًا.",
-"at": 105.072,
-"secs": 4.263
+"at": 82.52,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "That can be treated.",
 "sub": "فلهذا علاج.",
-"at": 109.335,
-"secs": 2.089
+"at": 85.0,
+"secs": 1.64
 },
 {
 "kind": "line",
 "text": "Good night.",
 "sub": "تصبح على خير.",
-"at": 111.424,
-"secs": 1.22
+"at": 86.64,
+"secs": 1.14
 }
 ]
 }

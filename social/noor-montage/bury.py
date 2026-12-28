@@ -1,6 +1,6 @@
 """You Asked: why bury and not burn? The man in the wind (only ash), the empty jar, the crow, the earth (Qur'an 20:55, recited), the white cloth, the house after a fire, every grain gathered.   python3 bury.py sheet out.jpg | out.mp4"""
 from paperprops import *
-begin('bury', verse={4: dict(part='020055', a=0, b=8.5, ar=['مِنْهَا خَلَقْنَٰكُمْ', 'وَفِيهَا نُعِيدُكُمْ', 'وَمِنْهَا نُخْرِجُكُمْ', 'تَارَةً أُخْرَىٰ'], en=['From the earth We created you, and into', 'it We will return you, and from it We', 'will extract you another time.'], ref="Qur'an 20:55")})
+begin('bury', verse={4: dict(part='aaqib-020055', a=0.2, b=12.56, t=[0, 2.61, 5.64, 8.48], ar=['مِنْهَا خَلَقْنَٰكُمْ', 'وَفِيهَا نُعِيدُكُمْ', 'وَمِنْهَا نُخْرِجُكُمْ', 'تَارَةً أُخْرَىٰ'], en=['From the earth We created you, and into', 'it We will return you, and from it We', 'will extract you another time.'], ref="Qur'an 20:55")})
 ASH = ['#8E9490', '#6E726E', '#B9BDB8', '#57504A']
 # 1. burn me
 scene(); heaven('#39424A', '#8E9490'); P(tint(cloud(), '#57606A', .6), 260, 470, d=-.06, mv=bob(6, .5)); P(tint(cloud(), '#6E7680', .6), 820, 600, d=-.05, k=1.1, mv=bob(6, .5, 2)); ground('#7D6A50', 1420, 400)

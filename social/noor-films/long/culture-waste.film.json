@@ -1,7 +1,7 @@
 {
 "film": "culture-waste",
 "fps": 24,
-"frames": 2160,
+"frames": 1698,
 "fade": 10,
 "shots": [
 {
@@ -12,157 +12,157 @@
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 97
+"frames": 82
 },
 {
 "line": "Now come",
 "set": "bag",
 "scene": "ways",
 "shot": 1001,
-"at": 3.8282608695652174,
+"at": 3.2,
 "pos": 240,
-"first": 87,
-"frames": 70
+"first": 72,
+"frames": 56
 },
 {
 "line": "Rice that nobody",
 "set": "lamb",
 "scene": "ways",
 "shot": 1002,
-"at": 6.352173913043478,
+"at": 5.140000000000001,
 "pos": 240,
-"first": 147,
-"frames": 100
+"first": 118,
+"frames": 101
 },
 {
 "line": "Homes throw",
 "set": "bin",
 "scene": "ways",
 "shot": 1011,
-"at": 10.065652173913044,
+"at": 8.920000000000002,
 "pos": 240,
-"first": 237,
-"frames": 112
+"first": 209,
+"frames": 81
 },
 {
 "line": "says the United",
 "set": "full",
 "scene": "ways",
 "shot": 1010,
-"at": 14.328695652173913,
+"at": 11.880000000000003,
 "pos": 240,
-"first": 339,
-"frames": 60
+"first": 280,
+"frames": 51
 },
 {
 "line": "And the Qur'an",
 "set": "book",
 "scene": "d_today",
 "shot": 1,
-"at": 16.41782608695652,
+"at": 13.580000000000002,
 "pos": 330,
-"first": 389,
-"frames": 130
+"first": 321,
+"frames": 125
 },
 {
 "line": "Once the Prophet",
 "set": "night",
 "scene": "r_palms",
 "shot": 12,
-"at": 21.43565217391304,
+"at": 18.360000000000003,
 "pos": 330,
-"first": 509,
-"frames": 155
+"first": 436,
+"frames": 115
 },
 {
 "line": "He found his two",
 "set": "lane",
 "scene": "b_city",
 "shot": 7,
-"at": 27.43782608695652,
+"at": 22.760000000000005,
 "pos": 330,
-"first": 654,
-"frames": 230
+"first": 541,
+"frames": 185
 },
 {
 "line": "They went to",
 "set": "garden",
 "scene": "r_palms",
 "shot": 1,
-"at": 36.63391304347826,
+"at": 30.03000000000001,
 "pos": 330,
-"first": 874,
-"frames": 225
+"first": 716,
+"frames": 144
 },
 {
 "line": "He brought dates",
 "set": "r_palms:16",
 "scene": "r_palms",
 "shot": 16,
-"at": 45.59478260869565,
+"at": 35.61000000000001,
 "pos": 330,
-"first": 1089,
-"frames": 102
+"first": 850,
+"frames": 83
 },
 {
 "line": "They ate until",
 "set": "dates",
 "scene": "ways",
 "shot": 1021,
-"at": 49.42304347826087,
+"at": 38.67000000000001,
 "pos": 330,
-"first": 1181,
-"frames": 81
+"first": 923,
+"frames": 52
 },
 {
 "line": "Then the Prophet",
 "set": "water",
 "scene": "ways",
 "shot": 1022,
-"at": 52.38173913043479,
+"at": 40.43000000000001,
 "pos": 330,
-"first": 1252,
-"frames": 202
+"first": 965,
+"frames": 144
 },
 {
 "line": "@verse",
 "set": "after",
 "scene": "ways",
 "shot": 1023,
-"at": 60.35826086956522,
+"at": 45.99000000000001,
 "pos": 230,
-"first": 1444,
-"frames": 297
+"first": 1099,
+"frames": 319
 },
 {
 "line": "And that was",
 "set": "boxes",
 "scene": "ways",
 "shot": 1003,
-"at": 72.32826086956521,
+"at": 58.86000000000001,
 "pos": 240,
-"first": 1731,
-"frames": 194
+"first": 1408,
+"frames": 129
 },
 {
 "line": "And know who",
 "set": "near",
 "scene": "ways",
 "shot": 1004,
-"at": 79.98478260869565,
+"at": 63.84,
 "pos": 240,
-"first": 1915,
-"frames": 112
+"first": 1527,
+"frames": 65
 },
 {
 "line": "Let your last",
 "set": "door",
 "scene": "ways",
 "shot": 1005,
-"at": 84.24782608695652,
+"at": 66.14,
 "pos": 240,
-"first": 2017,
-"frames": 143
+"first": 1582,
+"frames": 116
 }
 ],
 "words": [
@@ -171,119 +171,119 @@
 "text": "Eleven at night. The wedding guests have gone.",
 "sub": "الحادية عشرة ليلًا، وقد انصرف ضيوف العرس.",
 "at": 0.0,
-"secs": 3.828
+"secs": 3.2
 },
 {
 "kind": "line",
 "text": "Now come the black bags.",
 "sub": "والآن جاء دور الأكياس السوداء.",
-"at": 3.828,
-"secs": 2.524
+"at": 3.2,
+"secs": 1.94
 },
 {
 "kind": "line",
 "text": "Rice that nobody touched. Half a lamb.",
 "sub": "أرزّ لم يلمسه أحد، ونصف خروف.",
-"at": 6.352,
-"secs": 3.393
+"at": 5.14,
+"secs": 3.46
 },
 {
 "kind": "line",
 "text": "Homes throw away over a billion meals a day,",
 "sub": "تُلقي البيوت أكثر من مليار وجبة كلّ يوم،",
-"at": 10.066,
-"secs": 4.263
+"at": 8.92,
+"secs": 2.96
 },
 {
 "kind": "line",
 "text": "says the United Nations.",
 "sub": "كما تقول الأمم المتحدة.",
-"at": 14.329,
-"secs": 2.089
+"at": 11.88,
+"secs": 1.7
 },
 {
 "kind": "line",
 "text": "And the Qur'an says: eat, drink, and do not waste.",
 "sub": "والقرآن يقول: وكلوا واشربوا ولا تسرفوا.",
-"at": 16.418,
-"secs": 4.698
+"at": 13.58,
+"secs": 4.46
 },
 {
 "kind": "line",
 "text": "Once the Prophet, peace be upon him, went out at an unusual hour.",
 "sub": "خرج النبي ﷺ يومًا في ساعة غير معتادة.",
-"at": 21.436,
-"secs": 6.002
+"at": 18.36,
+"secs": 4.4
 },
 {
 "kind": "line",
 "text": "He found his two closest friends outside.",
 "sub": "فإذا هو بأقرب صاحبين له.",
-"at": 27.438,
-"secs": 3.393
+"at": 22.76,
+"secs": 2.66
 },
 {
 "kind": "line",
 "text": "What brought you out? Hunger, they said.",
 "sub": "قال: ما أخرجكما؟ قالا: الجوع.",
-"at": 30.831,
-"secs": 3.393
+"at": 25.42,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "Me too, he said.",
 "sub": "قال: وأنا، أخرجني الذي أخرجكما.",
-"at": 34.225,
-"secs": 2.089
+"at": 28.04,
+"secs": 1.67
 },
 {
 "kind": "line",
 "text": "They went to the house of a man in Madinah.",
 "sub": "فأتوا بيت رجل من الأنصار.",
-"at": 36.634,
-"secs": 4.698
+"at": 30.03,
+"secs": 2.64
 },
 {
 "kind": "line",
 "text": "Nobody has better guests than me today, he said.",
 "sub": "فقال: ما أحد اليوم أكرم أضيافًا منّي.",
-"at": 41.332,
-"secs": 4.263
+"at": 32.67,
+"secs": 2.94
 },
 {
 "kind": "line",
 "text": "He brought dates, then meat, and fresh water.",
 "sub": "وجاءهم برُطب ولحم وماء عذب.",
-"at": 45.595,
-"secs": 3.828
+"at": 35.61,
+"secs": 3.06
 },
 {
 "kind": "line",
 "text": "They ate until they were full.",
 "sub": "فأكلوا حتى شبعوا.",
-"at": 49.423,
-"secs": 2.959
+"at": 38.67,
+"secs": 1.76
 },
 {
 "kind": "line",
 "text": "Then the Prophet told his friends:",
 "sub": "ثم قال النبي ﷺ لصاحبيه:",
-"at": 52.382,
-"secs": 2.959
+"at": 40.43,
+"secs": 2.0
 },
 {
 "kind": "line",
 "text": "on the last day, you will be asked about this.",
 "sub": "لتُسألُنّ عن هذا النعيم يوم القيامة.",
-"at": 55.34,
-"secs": 4.698
+"at": 42.43,
+"secs": 3.24
 },
 {
 "kind": "verse",
 "text": "@verse 102:8",
 "sub": "102:8",
-"at": 60.358,
-"secs": 11.65,
+"at": 45.99,
+"secs": 12.55,
 "starts": [
 1.4
 ]
@@ -292,29 +292,29 @@
 "kind": "line",
 "text": "And that was one meal, after hunger.",
 "sub": "وكانت تلك وجبة واحدة، بعد جوع.",
-"at": 72.328,
-"secs": 3.393
+"at": 58.86,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "When you order the food, order the boxes too.",
 "sub": "حين تطلبون الطعام، اطلبوا معه العلب.",
-"at": 75.722,
-"secs": 4.263
+"at": 61.26,
+"secs": 2.58
 },
 {
 "kind": "line",
 "text": "And know who gets them before the party starts.",
 "sub": "واعرفوا لمن ستذهب قبل أن يبدأ الحفل.",
-"at": 79.985,
-"secs": 4.263
+"at": 63.84,
+"secs": 2.3
 },
 {
 "kind": "line",
 "text": "Let your last guest be the one nobody invited.",
 "sub": "وليكن آخر ضيوفكم من لم يدعُه أحد.",
-"at": 84.248,
-"secs": 4.263
+"at": 66.14,
+"secs": 3.09
 }
 ]
 }

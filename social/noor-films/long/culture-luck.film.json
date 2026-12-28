@@ -1,7 +1,7 @@
 {
 "film": "culture-luck",
 "fps": 24,
-"frames": 1927,
+"frames": 1364,
 "fade": 10,
 "shots": [
 {
@@ -12,167 +12,167 @@
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 76
+"frames": 58
 },
 {
 "line": "And a grown man",
 "set": "turn",
 "scene": "ways",
 "shot": 101,
-"at": 2.958695652173913,
+"at": 2.2,
 "pos": 240,
-"first": 66,
-"frames": 102
+"first": 48,
+"frames": 68
 },
 {
 "line": "Trucks do not",
 "set": "near",
 "scene": "ways",
 "shot": 102,
-"at": 6.78695652173913,
+"at": 4.640000000000001,
 "pos": 240,
-"first": 158,
-"frames": 109
+"first": 106,
+"frames": 96
 },
 {
 "line": "Long before cars",
 "set": "month",
 "scene": "ways",
 "shot": 107,
-"at": 10.935217391304349,
+"at": 8.190000000000001,
 "pos": 200,
-"first": 257,
-"frames": 144
+"first": 192,
+"frames": 117
 },
 {
 "line": "The Prophet, peace",
 "set": "line",
 "scene": "b_city",
 "shot": 4,
-"at": 16.502608695652174,
+"at": 12.670000000000002,
 "pos": 330,
-"first": 391,
-"frames": 133
+"first": 299,
+"frames": 100
 },
 {
 "line": "No bad omens",
 "set": "free",
 "scene": "ways",
 "shot": 108,
-"at": 21.635217391304348,
+"at": 16.43,
 "pos": 200,
-"first": 514,
-"frames": 120
+"first": 389,
+"frames": 127
 },
 {
 "line": "Then a man who",
 "set": "r_palms:10",
 "scene": "r_palms",
 "shot": 10,
-"at": 26.218260869565217,
+"at": 21.28,
 "pos": 330,
-"first": 624,
-"frames": 236
+"first": 506,
+"frames": 137
 },
 {
 "line": "The Prophet answered",
 "set": "palms",
 "scene": "r_palms",
 "shot": 12,
-"at": 35.61391304347826,
+"at": 26.6,
 "pos": 330,
-"first": 850,
-"frames": 112
+"first": 633,
+"frames": 94
 },
 {
 "line": "Do not let it",
 "set": "road",
 "scene": "desert",
 "shot": 6,
-"at": 39.87695652173913,
+"at": 30.080000000000002,
 "pos": 330,
-"first": 952,
-"frames": 89
+"first": 717,
+"frames": 66
 },
 {
 "line": "And the cat?",
 "set": "side",
 "scene": "ways",
 "shot": 103,
-"at": 43.15565217391305,
+"at": 32.42,
 "pos": 240,
-"first": 1031,
-"frames": 49
+"first": 773,
+"frames": 38
 },
 {
 "line": "One of his friends",
 "set": "bowl",
 "scene": "ways",
 "shot": 109,
-"at": 44.81,
+"at": 33.58,
 "pos": 330,
-"first": 1070,
-"frames": 144
+"first": 801,
+"frames": 83
 },
 {
 "line": "He tipped",
 "set": "tip",
 "scene": "ways",
 "shot": 110,
-"at": 50.377391304347825,
+"at": 36.62,
 "pos": 240,
-"first": 1204,
-"frames": 123
+"first": 874,
+"frames": 72
 },
 {
 "line": "Are you surprised?",
 "set": "steps",
 "scene": "ways",
 "shot": 111,
-"at": 55.07521739130435,
+"at": 39.199999999999996,
 "pos": 330,
-"first": 1317,
-"frames": 274
+"first": 936,
+"frames": 201
 },
 {
 "line": "There is one sign",
 "set": "dawn",
 "scene": "b_city",
 "shot": 5,
-"at": 66.09521739130435,
+"at": 47.169999999999995,
 "pos": 330,
-"first": 1581,
-"frames": 102
+"first": 1127,
+"frames": 63
 },
 {
 "line": "A good word",
 "set": "street",
 "scene": "ways",
 "shot": 104,
-"at": 69.92347826086956,
+"at": 49.37,
 "pos": 330,
-"first": 1673,
-"frames": 81
+"first": 1180,
+"frames": 46
 },
 {
 "line": "Here is one",
 "set": "sits",
 "scene": "ways",
 "shot": 105,
-"at": 72.88217391304347,
+"at": 50.89,
 "pos": 330,
-"first": 1744,
-"frames": 81
+"first": 1216,
+"frames": 54
 },
 {
 "line": "The cat was",
 "set": "home",
 "scene": "ways",
 "shot": 106,
-"at": 75.84086956521739,
+"at": 52.71,
 "pos": 330,
-"first": 1815,
-"frames": 112
+"first": 1260,
+"frames": 104
 }
 ],
 "words": [
@@ -181,133 +181,133 @@
 "text": "A black cat crosses the road.",
 "sub": "قطّة سوداء تعبر الطريق.",
 "at": 0.0,
-"secs": 2.959
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "And a grown man turns his car around.",
 "sub": "فيدير رجل بطوله وعرضه سيارته ويعود.",
-"at": 2.959,
-"secs": 3.828
+"at": 2.2,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "Trucks do not scare him. The cat does.",
 "sub": "الشاحنات لا تخيفه. القطّة تخيفه.",
-"at": 6.787,
-"secs": 3.828
+"at": 4.64,
+"secs": 3.23
 },
 {
 "kind": "line",
 "text": "Long before cars, people feared a bird. They feared a whole month.",
 "sub": "وقبل السيارات بزمن طويل، خاف الناس من طائر، وخافوا من شهر كامل.",
-"at": 10.935,
-"secs": 5.567
+"at": 8.19,
+"secs": 4.48
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, ended it in one breath.",
 "sub": "فأبطل النبي ﷺ ذلك كلّه في نَفَس واحد.",
-"at": 16.503,
-"secs": 5.133
+"at": 12.67,
+"secs": 3.76
 },
 {
 "kind": "line",
 "text": "No bad omens. No unlucky bird. No unlucky month.",
 "sub": "لا طيرة، ولا هامة، ولا صفر.",
-"at": 21.635,
-"secs": 4.263
+"at": 16.43,
+"secs": 4.53
 },
 {
 "kind": "line",
 "text": "Then a man who was new to Islam was honest with him.",
 "sub": "ثم صارحه رجل حديث عهد بالإسلام.",
-"at": 26.218,
-"secs": 5.567
+"at": 21.28,
+"secs": 3.14
 },
 {
 "kind": "line",
 "text": "We used to look for omens, he said.",
 "sub": "قال: كنّا نتطيّر.",
-"at": 31.786,
-"secs": 3.828
+"at": 24.42,
+"secs": 2.18
 },
 {
 "kind": "line",
 "text": "The Prophet answered: that is something you feel inside.",
 "sub": "قال النبي ﷺ: ذاك شيء يجده أحدكم في نفسه.",
-"at": 35.614,
-"secs": 4.263
+"at": 26.6,
+"secs": 3.48
 },
 {
 "kind": "line",
 "text": "Do not let it stop you.",
 "sub": "فلا يصدّنّكم.",
-"at": 39.877,
-"secs": 2.959
+"at": 30.08,
+"secs": 2.02
 },
 {
 "kind": "line",
 "text": "And the cat?",
 "sub": "والقطّة؟",
-"at": 43.156,
-"secs": 1.654
+"at": 32.42,
+"secs": 1.16
 },
 {
 "kind": "line",
 "text": "One of his friends was washing for prayer when a cat came.",
 "sub": "كان أحد أصحابه يتوضّأ، فجاءت هرّة.",
-"at": 44.81,
-"secs": 5.567
+"at": 33.58,
+"secs": 3.04
 },
 {
 "kind": "line",
 "text": "He tipped the bowl for her, until she had drunk.",
 "sub": "فأمال لها الإناء حتى شربت.",
-"at": 50.377,
-"secs": 4.698
+"at": 36.62,
+"secs": 2.58
 },
 {
 "kind": "line",
 "text": "Are you surprised? he asked the woman watching.",
 "sub": "فقال للمرأة التي تنظر إليه: أتعجبين؟",
-"at": 55.075,
-"secs": 3.828
+"at": 39.2,
+"secs": 2.9
 },
 {
 "kind": "line",
 "text": "The Prophet told us: she is one of those who come and go among you.",
 "sub": "إن النبي ﷺ قال: إنها من الطوّافين عليكم.",
-"at": 58.903,
-"secs": 6.872
+"at": 42.1,
+"secs": 4.75
 },
 {
 "kind": "line",
 "text": "There is one sign the Prophet did like.",
 "sub": "وكان النبي ﷺ يعجبه فأل واحد:",
-"at": 66.095,
-"secs": 3.828
+"at": 47.17,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "A good word that you hear.",
 "sub": "الكلمة الطيّبة تسمعها.",
-"at": 69.923,
-"secs": 2.959
+"at": 49.37,
+"secs": 1.52
 },
 {
 "kind": "line",
 "text": "Here is one, for the road.",
 "sub": "وهذه كلمة طيّبة لطريقك.",
-"at": 72.882,
-"secs": 2.959
+"at": 50.89,
+"secs": 1.82
 },
 {
 "kind": "line",
 "text": "The cat was only going home.",
 "sub": "القطّة كانت عائدة إلى بيتها فحسب.",
-"at": 75.841,
-"secs": 2.959
+"at": 52.71,
+"secs": 2.61
 }
 ]
 }

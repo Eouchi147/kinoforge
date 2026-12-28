@@ -1,7 +1,7 @@
 {
 "film": "real-body",
 "fps": 24,
-"frames": 2154,
+"frames": 1620,
 "fade": 10,
 "shots": [
 {
@@ -12,157 +12,157 @@
 "at": 0.0,
 "pos": 760,
 "first": 0,
-"frames": 63
+"frames": 89
 },
 {
 "line": "A man from the desert",
 "set": "stall",
 "scene": "ways",
 "shot": 2010,
-"at": 2.4091304347826084,
+"at": 3.5,
 "pos": 230,
-"first": 53,
-"frames": 143
+"first": 79,
+"frames": 85
 },
 {
 "line": "The one who tells",
 "set": "goods",
 "scene": "ways",
 "shot": 2011,
-"at": 7.976521739130434,
+"at": 6.62,
 "pos": 230,
-"first": 186,
-"frames": 173
+"first": 154,
+"frames": 111
 },
 {
 "line": "And the Prophet,",
 "set": "gift",
 "scene": "ways",
 "shot": 2018,
-"at": 14.763478260869565,
+"at": 10.84,
 "pos": 230,
-"first": 349,
-"frames": 120
+"first": 255,
+"frames": 103
 },
 {
 "line": "Suddenly somebody",
 "set": "bump",
 "scene": "ways",
 "shot": 2013,
-"at": 19.346521739130434,
+"at": 14.7,
 "pos": 230,
-"first": 459,
-"frames": 152
+"first": 348,
+"frames": 118
 },
 {
 "line": "He turned, and",
 "set": "rest",
 "scene": "ways",
 "shot": 2014,
-"at": 25.263913043478258,
+"at": 19.2,
 "pos": 230,
-"first": 601,
-"frames": 181
+"first": 456,
+"frames": 137
 },
 {
 "line": "Who will buy",
 "set": "bell",
 "scene": "ways",
 "shot": 2015,
-"at": 32.37086956521739,
+"at": 24.490000000000002,
 "pos": 230,
-"first": 772,
-"frames": 112
+"first": 583,
+"frames": 93
 },
 {
 "line": "Then, by God,",
 "set": "coins",
 "scene": "ways",
 "shot": 2016,
-"at": 36.63391304347826,
+"at": 27.950000000000003,
 "pos": 230,
-"first": 874,
-"frames": 160
+"first": 666,
+"frames": 142
 },
 {
 "line": "You know that",
 "set": "circle",
 "scene": "ways",
 "shot": 2001,
-"at": 42.87130434782609,
+"at": 33.440000000000005,
 "pos": 230,
-"first": 1024,
-"frames": 170
+"first": 798,
+"frames": 122
 },
 {
 "line": "But with God,",
 "set": "pan",
 "scene": "ways",
 "shot": 2017,
-"at": 49.54347826086957,
+"at": 38.14000000000001,
 "pos": 230,
-"first": 1184,
-"frames": 120
+"first": 910,
+"frames": 112
 },
 {
 "line": "God does not look",
 "set": "bag",
 "scene": "d_things",
 "shot": 10,
-"at": 54.12652173913044,
+"at": 42.36000000000001,
 "pos": 230,
-"first": 1294,
-"frames": 133
+"first": 1012,
+"frames": 73
 },
 {
 "line": "He looks at",
 "set": "strap",
 "scene": "ways",
 "shot": 2012,
-"at": 59.25913043478261,
+"at": 44.980000000000004,
 "pos": 230,
-"first": 1417,
-"frames": 131
+"first": 1075,
+"frames": 100
 },
 {
 "line": "Before you leave",
 "set": "line",
 "scene": "ways",
 "shot": 2002,
-"at": 64.27695652173912,
+"at": 48.77,
 "pos": 230,
-"first": 1538,
-"frames": 180
+"first": 1165,
+"frames": 137
 },
 {
 "line": "And if food",
 "set": "cups",
 "scene": "life",
 "shot": 52,
-"at": 71.38391304347824,
+"at": 54.050000000000004,
 "pos": 230,
-"first": 1708,
-"frames": 215
+"first": 1292,
+"frames": 139
 },
 {
 "line": "It is real,",
 "set": "lit",
 "scene": "ways",
 "shot": 521,
-"at": 79.90999999999998,
+"at": 59.43000000000001,
 "pos": 230,
-"first": 1913,
-"frames": 99
+"first": 1421,
+"frames": 76
 },
 {
 "line": "Precious.",
 "set": "evening",
 "scene": "ways",
 "shot": 2019,
-"at": 83.62347826086955,
+"at": 62.18000000000001,
 "pos": 230,
-"first": 2002,
-"frames": 152
+"first": 1487,
+"frames": 133
 }
 ],
 "words": [
@@ -171,168 +171,168 @@
 "text": "Thirty photos. Thirty deleted.",
 "sub": "ثلاثون صورة. والثلاثون حُذفت.",
 "at": 0.0,
-"secs": 2.089
+"secs": 3.18
 },
 {
 "kind": "line",
 "text": "A man from the desert was selling his things in a market.",
 "sub": "كان رجل من أهل البادية يبيع متاعه في السوق.",
-"at": 2.409,
-"secs": 5.567
+"at": 3.5,
+"secs": 3.12
 },
 {
 "kind": "line",
 "text": "The one who tells the story says it plainly:",
 "sub": "ويقولها الراوي صراحة:",
-"at": 7.977,
-"secs": 4.263
+"at": 6.62,
+"secs": 2.42
 },
 {
 "kind": "line",
 "text": "he was not good looking.",
 "sub": "وكان رجلًا دميمًا.",
-"at": 12.24,
-"secs": 2.524
+"at": 9.04,
+"secs": 1.8
 },
 {
 "kind": "line",
 "text": "And the Prophet, peace be upon him, loved him.",
 "sub": "وكان النبي ﷺ يحبّه.",
-"at": 14.763,
-"secs": 4.263
+"at": 10.84,
+"secs": 3.54
 },
 {
 "kind": "line",
 "text": "Suddenly somebody held him from behind.",
 "sub": "وفجأة احتضنه أحد من خلفه.",
-"at": 19.347,
-"secs": 2.959
+"at": 14.7,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "Who is this? Let me go!",
 "sub": "من هذا؟ أرسلني!",
-"at": 22.305,
-"secs": 2.959
+"at": 17.32,
+"secs": 1.88
 },
 {
 "kind": "line",
 "text": "He turned, and saw that it was the Prophet.",
 "sub": "فالتفت، فعرف النبي ﷺ.",
-"at": 25.264,
-"secs": 4.263
+"at": 19.2,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "And he leaned back, closer.",
 "sub": "فألصق ظهره به أكثر.",
-"at": 29.527,
-"secs": 2.524
+"at": 21.82,
+"secs": 2.35
 },
 {
 "kind": "line",
 "text": "Who will buy this servant? the Prophet called, joking.",
 "sub": "وجعل النبي ﷺ يمازحه: من يشتري هذا العبد؟",
-"at": 32.371,
-"secs": 4.263
+"at": 24.49,
+"secs": 3.46
 },
 {
 "kind": "line",
 "text": "Then, by God, the man said,",
 "sub": "فقال الرجل: إذًا والله",
-"at": 36.634,
-"secs": 2.959
+"at": 27.95,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "I am goods that nobody buys.",
 "sub": "تجدني كاسدًا.",
-"at": 39.593,
-"secs": 2.959
+"at": 30.43,
+"secs": 2.69
 },
 {
 "kind": "line",
 "text": "You know that voice.",
 "sub": "أنت تعرف هذا الصوت.",
-"at": 42.871,
-"secs": 2.089
+"at": 33.44,
+"secs": 1.5
 },
 {
 "kind": "line",
 "text": "You used it today, in front of a mirror.",
 "sub": "سمعتَه من نفسك اليوم أمام المرآة.",
-"at": 44.96,
-"secs": 4.263
+"at": 34.94,
+"secs": 2.88
 },
 {
 "kind": "line",
 "text": "But with God, he was told, you are precious.",
 "sub": "فقال له: أنت عند الله غالٍ.",
-"at": 49.543,
-"secs": 4.263
+"at": 38.14,
+"secs": 3.9
 },
 {
 "kind": "line",
 "text": "God does not look at your faces, the Prophet taught us.",
 "sub": "وعلّمنا النبي ﷺ: إن الله لا ينظر إلى صوركم.",
-"at": 54.127,
-"secs": 5.133
+"at": 42.36,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "He looks at your hearts, and at what you do.",
 "sub": "ولكن ينظر إلى قلوبكم وأعمالكم.",
-"at": 59.259,
-"secs": 4.698
+"at": 44.98,
+"secs": 3.47
 },
 {
 "kind": "line",
 "text": "Before you leave that mirror,",
 "sub": "وقبل أن تترك تلك المرآة،",
-"at": 64.277,
-"secs": 2.524
+"at": 48.77,
+"secs": 1.6
 },
 {
 "kind": "line",
 "text": "thank God for one thing your body did today.",
 "sub": "اشكر الله على شيء واحد فعله جسدك اليوم.",
-"at": 66.801,
-"secs": 4.263
+"at": 50.37,
+"secs": 3.36
 },
 {
 "kind": "line",
 "text": "And if food or the mirror has become a daily fight,",
 "sub": "وإن صار الطعام أو المرآة معركة كل يوم،",
-"at": 71.384,
-"secs": 5.133
+"at": 54.05,
+"secs": 3.0
 },
 {
 "kind": "line",
 "text": "tell a doctor, or someone you trust.",
 "sub": "فأخبر طبيبًا، أو شخصًا تثق به.",
-"at": 76.517,
-"secs": 3.393
+"at": 57.05,
+"secs": 2.38
 },
 {
 "kind": "line",
 "text": "It is real, and there is help.",
 "sub": "هذا أمر حقيقي، وله علاج.",
-"at": 79.91,
-"secs": 3.393
+"at": 59.43,
+"secs": 2.43
 },
 {
 "kind": "line",
 "text": "Precious.",
 "sub": "غالٍ.",
-"at": 83.623,
-"secs": 0.785
+"at": 62.18,
+"secs": 1.14
 },
 {
 "kind": "line",
 "text": "He said it out loud, in a market.",
 "sub": "قالها بصوت مسموع، في السوق.",
-"at": 84.408,
-"secs": 3.828
+"at": 63.32,
+"secs": 2.67
 }
 ]
 }

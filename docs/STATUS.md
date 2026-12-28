@@ -2,97 +2,15 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-- 27 Dec: all 32 new Creations and 32 You Asked films checked and corrected before their voices are timed (recording starts 28 Dec 00:00 UTC).
-- Verse reels: 311 of 473 being drawn again with the corrected sign; they replace the old files under the same names.
-- 27 Dec, 20:30 UTC: all older Noor films are looked at and corrected; the last ten corrected ones without a recitation are being drawn (noor-3d, noor-long, noor-draw).
-- **Noor older films, respect review done (27 Dec):** 24 corrected films (10 Thread, 5 window, 9 Show Me How) are being drawn; those with a verse wait for the choice of the reciter.
-- Noor videos: old finished films are being looked through once more for respect before they go out; Myth or Truth done, the thirty Juz films next.
-- 27 Dec: one approved Noor film a day until Jan 9 (manifest.json); the mother bird (Jan 8) and the elephant (Jan 9) are being drawn again in places.
-- 27 Dec 2026: Noor films with a claimed recitation are held (41 rows); Story and Say It Right films are being drawn with new pictures (noor-draw).
-- The Names: 22 films and Kalima: 16 films are being drawn again or for the first time (noor-draw); the sound of the 19 older Names stays the same.
-- 27 Dec: all six Ramadan films (trailer, The Cave, The Road, The Wells of Badr, The Night of Decree, Eid) are planned picture by picture and all their places are built; trailer and The Road are drawn on Sam's Mac, The Cave on the free machines, then Badr, Decree, Eid.
-- Noor long films: look approved by Sam on 26 Dec; the trailer (25 Jan) is being filmed in it, then The Cave, The Road, The Wells of Badr, The Night of Decree, the Eid film.
-- Shelf: myth films that open on a false claim carry cover_at (26 Dec); set it for the 33 new ones when they go on the shelf
-- Long Ramadan films, new look: sample scenes alive_market, alive_city, alive_caravan on the farm (26 Dec), then cut with voice, map and words for Sam's yes
-- Long Ramadan films: old look refused by Sam on 26 Dec, all filming of it stopped; new living look being shown as two sample scenes (social/noor-3d/alive_market, alive_city) before anything long is filmed again
-- Noor You Asked: all 30 waiting films looked at and repaired; they wait for the voice.
-- The Story: 27 films checked again and repaired; they only wait for voice f (tonight after 00:00 UTC)
-- Farm: tall trailer and Road parts again first, then 22 shorts.
-- The Story: ark, archers and Job final; about 25 more wait for voice f.
-- Noor (26 Dec): Tonight's Juz (29), Myth or Truth (33) and The Names (23) finished with sound and covers, going onto a second films page for Sam; 15 Kalima films drawn again (run of draw.json).
-- NOOR: Tonight's Juz (29 films) finished with sound and covers; 93 films finished in all beside the 61 posted or on the shelf.
-- **Noor covers**: made by a tool for every series; ready ones in the project files folder `covers/`. Calendar: 74 films.
-- **Noor shorts**: 22 on the farm; each leaves clean pictures for its cover.
-- **The Road** (long Ramadan film): filmed; nine shots again on the farm, then joined. The Mac now films The Wells of Badr with the newest code.
-- 22 shorts (Last Days, Faith or Culture, Real Life, Made by Muslims) sent to the farm with a faster way of drawing.
-- One tall minute of each long Ramadan film is being filmed.
-- Trailer: the tall version for phones is being filmed.
-- Four shorts (Last Days 3 and 4, the evil eye, the phone) get nine shots filmed again with the right oil lamp.
-- Noor: captions drafted for Tonight's Juz and 22 Names
-- Noor: Tonight's Juz drawn (30 of 30), the Names half drawn; trailer: three pictures filmed again
-- Small World: all 19 cities built and checked with words, they wait for their voices; tonight's 945 lines are prepared (after 00:00 UTC)
-- Small World: 17 of 19 cities built and checked with words; Zanzibar and Xi'an are next
-- Noor Small World: 15 of 19 cities built; Samarkand next.
-- Small World: 10 of 19 cities built and checked with their words; Istanbul is next.
-- Small World: 6 of 19 cities built (Cairo new); 12 films sent again to noor-draw after the ffprobe fix.
-- Noor Small World: 5 of 19 models built and looked at (djenne, makkah, madinah, aqsa, arafat); voices still to come.
-- Made by Muslims: all 22 films built and checked; they wait for their voices
-- Made by Muslims: 20 of 22 films built and checked (surgery and university left); all wait for their voices
-- NOOR Made by Muslims: 16 of 22 films built (next hospital, library, lungs, pox, surgery, university), waiting for voices.
-- Made by Muslims: 12 of 22 films built (crank to wings); they wait for voice f, then noor-long job short.
-- Made by Muslims: 6 of 22 films built (26 Dec), waiting for voices.
-- Little Lantern: 20 films built, words checked on every scene; they wait for their voices (tonight and after).
-- Long films: The Night of Decree and the Eid film are fully filmed; the shots with the clay lamp are filmed again (noor-long go.json), then their sound.
-- Little Lantern: all 20 films of the felt toy world are built (social/noor-3d/felt); next: words over the picture, plans, the farm.
-- Little Lantern: 12 of 20 films built in the felt world (noor-3d/felt), not drawn yet; they wait for their voices
-- Arabic takes: 20 to record again after 00:00 UTC, the rest confirmed by large-v3
-- The Last Days 11 to 22: pictures planned and checked, waiting for their voices
-- Noor: posting is paused until the site's database count resets (about 1 Jan 2027); missed films go out each morning after, films with day_only never late
-- 26 Dec: about 150 films are at the farm to be drawn; 14 ink comics wait for their voice; Kalima and Names takes that were heard wrong are recorded again the next night (list: social/noor-voices/next/). Long films: Decree, trailer and Eid film being filmed, The Cave gets six pictures again.
-- The Cave: film joined, 975 s; six pictures filmed again (run of noor-long), then the finished sound goes under it.
-- Verse reels: all 473 listed in release noor-verses (verses.json).
-- Noor films: Real Life, all 22 new films built and checked (noor-3d/ways/real_*.py), waiting for the free voices; then noor-long go.json, job short.
-- **Noor verse reels (25 Dec, 23:15 UTC):** 472 of 473 in the new look are listed online; 40:55 follows.
-- **Noor, Faith or Culture (25 Dec, evening):** all 25 films planned and built (social/noor-3d/ways); they wait for their voices, then the farm (noor-long.yml, job short).
-- Noor: nine One Line films sent to the farm again (line_heart only joined, from run 51798263754).
-- Noor, Myth or Truth: all 33 new films drawn, waiting for the free voice (about 900 lines a night).
-- Noor, Myth or Truth: 15 of the 33 new films drawn in 3D, waiting for their voice; 18 to go.
-- Noor, The Story (engraving): all 37 films drawn; 5 on the farm, 32 wait for the deeper voice
-- Noor, The Story (engraving): 32 of 37 films drawn; five left to write (three, treasure, trench, wind, zakariya)
-- The Story (engraving): 24 of 37 films drawn; five render on the farm, the others wait for the free voice.
-- Noor, The Story: 19 of 37 engraved films drawn; five on the farm (run 51837165427), 14 wait for the voice.
-- The Story (Noor): 12 of 37 engraved films drawn, 5 on the farm (`noor-draw`), the others wait for their voice; 25 to write.
-- Noor, You Asked: all 32 paper films written and looked at; they wait for their voices (d), then the farm draws them.
-- NOOR recitation line times measured for the Creations films; night 7 of Tonight's Juz has its right recitation
-- NOOR You Asked: 22 of the last 32 films written with the paper kit (social/noor-montage/paperkit.py), waiting for the voices
-- NOOR Creations of Allah: all 32 new films drawn, waiting for voices.
-- Creations of Allah: 11 of 32 new films drawn, waiting for voices; the live list holds 73 films (Dec 25 to Mar 8, plus May 5).
-- NOOR The Names: 32 films drawn, waiting for voices (deeper F plus one Arabic line per Name).
-- Say It Right: all 24 films drawn with the kit (noor-creations/sayit.js), waiting for voices; after recording run sayit.py <film>, look at a few stills, then send them to noor-draw.
-- **Eid film** is filming (run of noor-long after The Cave); sound and voice timing are ready, date 9 March.
-- **Verse reels, new look:** 274 of 473 listed for the website in `verses.json`; run `verses.py` again and push when the lane has drawn the rest.
-- **73 films have a day on the website's list** (25 Dec to 8 Mar, one a day; free days: 25 Jan for the trailer, 5 Mar; asked-white on 5 May); a new film whose picture is in the release only needs `shelf/<id>.m4a` and a line in `shelf/join.json`.
-- One Line: nine more films being drawn (noor-3d), after the ten of the morning
-- Show Me How: nine corrected films being drawn (noor-draw), how-bow done
-- Show Me How: nine corrected films being drawn (noor-draw), how-bow done
-- Verse reels: spacing under the English corrected, the last ones and 100 older ones being drawn in run after 51793883429
-- Verse reels: 342 of 473 in release noor-verses, the rest are being drawn; the list verses.json comes after that.
-- Shelf: Dec 25 Jesus (Sam's yes), then one a day to Jan 6, Kaaba on Dec 31. Mac draws film-decree, then road, then badr.
-- Shelf: 13 films listed, Dec 25 to Jan 6. Moon film being drawn again with the word Allah said and written; rain, jinn, throne, ghaffar, taqwa get small redraws.
-- Shelf: seven more films approved by Sam on the films page, going up now for Dec 31 to Jan 6 (one a day after the first six).
-- 25 Dec: trailer (43 s) and 27 corrected shots of The Cave are being filmed; Badr and the Eid film are timed to the real voice. English under every verse = Sahih International.
-- The Cave: 26 shots being filmed again on the farm, then joined.
-- Noor shorts (25 Dec): 63 finished with sound, waiting for Sam's look; the farm works through 10 shot-plan shorts and 11 3D shorts; Kalima (32) waits for its voice.
-- 25 Dec: all 572 scripts approved by Sam. 20 more shorts drawn, sent to the lanes. Voices: about 3,100 lines left, free, about 900 a night.
-- 22 shorts are being drawn on free runners (noor-draw, noor-quiz); the ant film is being joined (noor-3d).
-- 25 Dec (01:15 UTC): the 439 new scripts are with the owner to read and mark; the 30 prayers are being drawn on the runners; 26 shorts have their voices and wait for picture checks, drawing and sound; The Cave's last three pieces are being filmed.
-- 24 Dec (23:25 UTC): all 572 scripts have at least a first version (`social/noor-films/scripts/src/`); the 399 new ones are being read a second time against their sources. All nineteen looks are approved by the owner. The Cave: small picture fixes on the runners, then voice, recitation and background. The Cave is filmed whole (release `noor-videos`, `film-cave.mp4`), its sound comes next. The Mac draws The Night of Decree.
-- 24 Dec (20:10 UTC): six approved films (black box, bee, five prayers, wedding, elephant, astrolabe) go out one a day from 25 Dec, noon Eastern: covers, captions and list in `social/noor-launch/`, files on the release `noor-videos`. The plan grows to 572 films (`social/noor-films/scripts/slate/`); scripts are being written in batches. The owner's Mac draws The Night of Decree.
-- 24 Dec (15:45 UTC): five films ready to post at launch (owner's cards): the black box, the bee, the wedding, the elephant, the five prayers. All series looks shown so far are approved. On the runners: The Cave (full film), the astrolabe, the ant film (Little Lantern), 473 verse reels. Next: Real Life phone film, the mother bird, tonight's voices (after 00:00 UTC).
-- 24 Dec (06:35 UTC): complete films, kept outside the repo: the black box and the bee (approved to post at launch), why five prayers and the elephant (waiting for the owner). Drawn and waiting for voices: the mountain, the rain, Say It Right (the greeting), The Names (the Most Loving), Tonight's Juz (night 30). Voices share 1,000 free requests a day. Rendering: 473 verse reels, The Cave preview, wedding, Real Life, Little Lantern, stills of the other three long films. Nothing published.
-- 24 Dec (10:00 UTC): pictures ready and waiting for tonight's voice recording (after 00:00 UTC): Made by Muslims (camera, map), Faith or Culture (eye, housework), The Last Days (days-1, days-2), You Asked (white, fast, pork, hair), The Story (basket, sleepers), Myth or Truth (moon, dogs), Creations (mountain, rain, camel), eight Kalima films, Say It Right, The Names, Tonight's Juz. On the runners: The Cave preview and full film, Made by Muslims (astrolabe), Real Life opening, verse reels. Every script line changed since approval is listed in `social/noor-voices/NEXT.md`.
-- 24 Dec (09:00 UTC): ready to post at launch (owner's cards): the black box and the bee. Awaiting the owner: five prayers, the elephant. On the runners: The Cave (preview ending and full film), wedding, Little Lantern, Real Life, 473 verse reels. Drawn, waiting for voice lines (free quota resets 00:00 UTC): mountain, rain, camel, two white sheets, moon god, salam, wadud, juz 30.
-- 24 Dec (01:15 UTC): style previews go to the owner one by one for approval; nothing is published. Lanes: `noor-3d`, `noor-quiz`, `noor-voices`, `noor-long`, `noor-assets`, `noor-pro`. Long Ramadan films (The Cave first) are in production in the approved 3D look. Free runners only. Every video carries background 4 or 6 (`noor-sound/bed/bed.py`), silent under a real recitation (owner, 24 Dec).
+State 28 Dec 2026, 01:45 UTC.
+- Posting: one approved film a day, `social/noor-launch/manifest.json`; films without a recitation until 9 Jan. Every film with a recitation is held (`held:` in `captions/`): YouTube blocked one for the reciter's voice. The switch to a reciter whose recording is free (CC0) is ready and waits for Sam's choice.
+- Finished with sound: The Story 36, Say It Right 9, The Names 28, Tonight's Juz 29, Myth or Truth 33 and the older ones of the other series. Sam marks them on five films pages.
+- Being drawn: The Cave (noor-3d, and Sam's Mac), One Line 22 (noor-3d), Little Lantern, Made by Muslims, Small World, Faith or Culture, Real Life, Last Days (noor-long), corrected older films (noor-draw), 311 verse reels with one corrected sign (noor-verses).
+- Voices: job 34 is recorded. 121 films timed to it and sent to be drawn (noor-long 52, noor-draw 69). Left: Say It Right eid, ha, ibrahim, inna, khadijah, mashallah, qaf, ramadan, salah, subhanallah, ayn, dad, Kalima falaq and The Thread zubaydah wait for better Arabic takes (job 35).
+- Long Ramadan films: living look approved 26 Dec; trailer approved for 25 Jan (one recited word still to change); The Cave 6 Feb, The Road 14 Feb, The Wells of Badr 23 Feb, The Night of Decree 27 Feb, the Eid film 9 Mar. All places built; drawing in that order.
+- Window bars: one bar or upright bars only (a full grid makes crosses, also in its shadow).
+- Older lines of this section: `git show 459f3702:docs/STATUS.md`.
+
 ## Busier educational shorts (Sam, 3 Dec; samples waiting on his pick)
 - 8 Dec (04:45 UTC): 178 Busier videos exist and are on their pages for Sam: 47 After hours, 26 true stories, 5 series samples and ten batches of ten (batch 10, the last of the six months: https://claude.ai/artifact/KRj5yMvPAhrmgBdpxnf4zN). Posting approved by Sam 7 Dec: 21 Reels scheduled by hand in Business Suite, 7 PM Toronto daily on FB and IG, Dec 8 to Dec 28; Dec 29 onward goes through Busier HQ's Meta posting for his approval. Upload copies of the first 28 on branch claude/project-thread-p0w2yy (reels-upload/).
 - 7 Dec (18:49 UTC): 158 Busier videos exist and are on their pages for Sam: 47 After hours, 26 true stories (one a week for six months), 5 series samples and eight batches of ten (batch 6 https://claude.ai/artifact/KK9nviD2pz6sq1b8sTssY9 with the AI episode remade on 2023 figures, batch 7 https://claude.ai/artifact/FZEoJDhTMaJZVLkhpS4xHJ, batch 8 https://claude.ai/artifact/M3LjyHjsMQ19jHn6HzGjBY). Sam said "All good continue" to batches 6 and 7. About 19 more series episodes make four a week for 26 weeks. Nothing is posted.

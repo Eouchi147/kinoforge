@@ -1,7 +1,7 @@
 {
 "film": "days-17",
 "fps": 24,
-"frames": 2318,
+"frames": 1651,
 "fade": 10,
 "shots": [
 {
@@ -12,227 +12,227 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 76
+"frames": 57
 },
 {
 "line": "He had climbed a",
 "set": "b_plain:14",
 "scene": "b_plain",
 "shot": 14,
-"at": 2.958695652173913,
+"at": 2.182,
 "pos": 330,
-"first": 66,
-"frames": 194
+"first": 47,
+"frames": 113
 },
 {
 "line": "His friends looked up,",
-"set": "b_plain:12",
-"scene": "b_plain",
-"shot": 12,
-"at": 10.615217391304348,
+"set": "omens:2",
+"scene": "omens",
+"shot": 2,
+"at": 6.473,
 "pos": 330,
-"first": 250,
-"frames": 170
+"first": 150,
+"frames": 150
 },
 {
 "line": "On the last day,",
 "set": "ways:3045",
 "scene": "ways",
 "shot": 3045,
-"at": 17.28739130434783,
+"at": 12.283,
 "pos": 330,
-"first": 410,
-"frames": 144
+"first": 290,
+"frames": 92
 },
 {
 "line": "He named it: the",
 "set": "ways:3046",
 "scene": "ways",
 "shot": 3046,
-"at": 22.854782608695654,
+"at": 15.715,
 "pos": 330,
-"first": 544,
-"frames": 120
+"first": 372,
+"frames": 108
 },
 {
 "line": "Another time he said:",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 27.437826086956523,
+"at": 19.792,
 "pos": 330,
-"first": 654,
-"frames": 60
+"first": 470,
+"frames": 35
 },
 {
 "line": "God does not look",
 "set": "ways:3041",
 "scene": "ways",
 "shot": 3041,
-"at": 29.52695652173913,
+"at": 20.823,
 "pos": 330,
-"first": 704,
-"frames": 122
+"first": 495,
+"frames": 91
 },
 {
 "line": "He looks at your",
 "set": "ways:3042",
 "scene": "ways",
 "shot": 3042,
-"at": 34.22478260869565,
+"at": 24.214,
 "pos": 330,
-"first": 816,
-"frames": 131
+"first": 576,
+"frames": 94
 },
 {
 "line": "The Qur'an says: even",
 "set": "ways:3043",
 "scene": "ways",
 "shot": 3043,
-"at": 39.24260869565217,
+"at": 27.694,
 "pos": 330,
-"first": 937,
-"frames": 123
+"first": 660,
+"frames": 92
 },
 {
 "line": "God will bring it.",
 "set": "ways:3044",
 "scene": "ways",
 "shot": 3044,
-"at": 43.94043478260869,
+"at": 31.110999999999997,
 "pos": 330,
-"first": 1050,
-"frames": 67
+"first": 742,
+"frames": 58
 },
 {
 "line": "And he told us",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 46.3495652173913,
+"at": 33.135999999999996,
 "pos": 330,
-"first": 1107,
-"frames": 102
+"first": 790,
+"frames": 79
 },
 {
 "line": "The Most Merciful loves",
 "set": "omens2:43",
 "scene": "omens2",
 "shot": 43,
-"at": 50.17782608695652,
+"at": 36.00899999999999,
 "pos": 330,
-"first": 1199,
-"frames": 142
+"first": 859,
+"frames": 79
 },
 {
 "line": "and heavy on the",
 "set": "ways:3040",
 "scene": "ways",
 "shot": 3040,
-"at": 55.6604347826087,
+"at": 38.876999999999995,
 "pos": 330,
-"first": 1331,
-"frames": 70
+"first": 928,
+"frames": 62
 },
 {
 "line": "Listen.",
 "set": "ways:3047",
 "scene": "ways",
 "shot": 3047,
-"at": 58.184347826086956,
+"at": 41.050999999999995,
 "pos": 330,
-"first": 1391,
-"frames": 189
+"first": 980,
+"frames": 172
 },
 {
 "line": "That took you a",
 "set": "ways:3048",
 "scene": "ways",
 "shot": 3048,
-"at": 65.64130434782608,
+"at": 47.79299999999999,
 "pos": 330,
-"first": 1570,
-"frames": 81
+"first": 1142,
+"frames": 55
 },
 {
 "line": "You can say them",
 "set": "ways:2257",
 "scene": "ways",
 "shot": 2257,
-"at": 68.6,
+"at": 49.660999999999994,
 "pos": 330,
-"first": 1641,
-"frames": 134
+"first": 1187,
+"frames": 80
 },
 {
 "line": "With a crying baby",
 "set": "ways:2369",
 "scene": "ways",
 "shot": 2369,
-"at": 73.73260869565217,
+"at": 52.571,
 "pos": 330,
-"first": 1765,
-"frames": 91
+"first": 1257,
+"frames": 57
 },
 {
 "line": "Nobody near you will",
 "set": "ways:2345",
 "scene": "ways",
 "shot": 2345,
-"at": 77.12608695652175,
+"at": 54.539,
 "pos": 330,
-"first": 1846,
-"frames": 71
+"first": 1304,
+"frames": 54
 },
 {
 "line": "You will find them",
 "set": "ways:3049",
 "scene": "ways",
 "shot": 3049,
-"at": 79.65,
+"at": 56.36,
 "pos": 330,
-"first": 1907,
-"frames": 78
+"first": 1348,
+"frames": 61
 },
 {
 "line": "They saw his legs.",
 "set": "b_plain:37",
 "scene": "b_plain",
 "shot": 37,
-"at": 82.49391304347826,
+"at": 58.5,
 "pos": 330,
-"first": 1975,
-"frames": 60
+"first": 1399,
+"frames": 48
 },
 {
 "line": "They did not see",
 "set": "ways:3046",
 "scene": "ways",
 "shot": 3046,
-"at": 84.58304347826086,
+"at": 60.096000000000004,
 "pos": 330,
-"first": 2025,
-"frames": 99
+"first": 1437,
+"frames": 71
 },
 {
 "line": "But what if a",
 "set": "ways:3040",
 "scene": "ways",
 "shot": 3040,
-"at": 88.29652173913043,
+"at": 62.61300000000001,
 "pos": 330,
-"first": 2114,
-"frames": 112
+"first": 1498,
+"frames": 54
 },
 {
 "line": "with ninety-nine scrolls against",
 "set": "ways:3062",
 "scene": "ways",
 "shot": 3062,
-"at": 92.5595652173913,
+"at": 64.46100000000001,
 "pos": 330,
-"first": 2216,
-"frames": 102
+"first": 1542,
+"frames": 109
 }
 ],
 "words": [
@@ -241,198 +241,198 @@
 "text": "They laughed at his thin legs.",
 "sub": "ضحكوا من دقّة ساقيه.",
 "at": 0.0,
-"secs": 2.959
+"secs": 2.182
 },
 {
 "kind": "line",
 "text": "He had climbed a tree",
 "sub": "كان عبد الله بن مسعود قد صعد شجرة",
-"at": 2.959,
-"secs": 2.524
+"at": 2.182,
+"secs": 0.963
 },
 {
 "kind": "line",
 "text": "to bring something down for the Prophet, peace be upon him.",
 "sub": "ليأتي النبي ﷺ بشيء منها.",
-"at": 5.483,
-"secs": 5.133
+"at": 3.145,
+"secs": 3.328
 },
 {
 "kind": "line",
 "text": "His friends looked up, and they laughed.",
 "sub": "فنظر أصحابه إلى ساقيه، فضحكوا.",
-"at": 10.615,
-"secs": 3.393
+"at": 6.473,
+"secs": 2.721
 },
 {
 "kind": "line",
 "text": "He said: why are you laughing?",
 "sub": "فقال ﷺ: ما تضحكون؟",
-"at": 14.329,
-"secs": 2.959
+"at": 9.514,
+"secs": 2.769
 },
 {
 "kind": "line",
 "text": "On the last day, that leg will weigh more than a mountain.",
 "sub": "لَرِجل عبد الله أثقل في الميزان يوم القيامة من أُحُد.",
-"at": 17.287,
-"secs": 5.567
+"at": 12.283,
+"secs": 3.432
 },
 {
 "kind": "line",
 "text": "He named it: the great mountain outside their city.",
 "sub": "وأُحُد هو الجبل الكبير خارج مدينتهم.",
-"at": 22.855,
-"secs": 4.263
+"at": 15.715,
+"secs": 3.757
 },
 {
 "kind": "line",
 "text": "Another time he said:",
 "sub": "وقال في مرّة أخرى:",
-"at": 27.438,
-"secs": 2.089
+"at": 19.792,
+"secs": 1.031
 },
 {
 "kind": "line",
 "text": "God does not look at your faces or your money.",
 "sub": "إن الله لا ينظر إلى صوركم وأموالكم،",
-"at": 29.527,
-"secs": 4.698
+"at": 20.823,
+"secs": 3.391
 },
 {
 "kind": "line",
 "text": "He looks at your hearts, and at what you do.",
 "sub": "ولكن ينظر إلى قلوبكم وأعمالكم.",
-"at": 34.225,
-"secs": 4.698
+"at": 24.214,
+"secs": 3.16
 },
 {
 "kind": "line",
 "text": "The Qur'an says: even the weight of a mustard seed,",
 "sub": "يقول القرآن: وإن كان مثقال حبّة من خردل",
-"at": 39.243,
-"secs": 4.698
+"at": 27.694,
+"secs": 3.417
 },
 {
 "kind": "line",
 "text": "God will bring it.",
 "sub": "أتينا بها.",
-"at": 43.94,
-"secs": 2.089
+"at": 31.111,
+"secs": 1.705
 },
 {
 "kind": "line",
 "text": "And he told us about two short sentences.",
 "sub": "وحدّثنا عن كلمتين قصيرتين.",
-"at": 46.35,
-"secs": 3.828
+"at": 33.136,
+"secs": 2.873
 },
 {
 "kind": "line",
 "text": "The Most Merciful loves them.",
 "sub": "حبيبتان إلى الرحمن،",
-"at": 50.178,
-"secs": 2.524
+"at": 36.009,
+"secs": 1.863
 },
 {
 "kind": "line",
 "text": "They are light on the tongue,",
 "sub": "خفيفتان على اللسان،",
-"at": 52.702,
-"secs": 2.959
+"at": 37.872,
+"secs": 1.005
 },
 {
 "kind": "line",
 "text": "and heavy on the scale.",
 "sub": "ثقيلتان في الميزان.",
-"at": 55.66,
-"secs": 2.524
+"at": 38.877,
+"secs": 2.174
 },
 {
 "kind": "line",
 "text": "Listen.",
 "sub": "اسمع.",
-"at": 58.184,
-"secs": 0.785
+"at": 41.051,
+"secs": 1.132
 },
 {
 "kind": "line",
 "text": "Glory to God, and praise to Him.",
 "sub": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
-"at": 58.969,
-"secs": 3.393,
+"at": 42.183,
+"secs": 2.85,
 "say": 1
 },
 {
 "kind": "line",
 "text": "Glory to God, the Most Great.",
 "sub": "سُبْحَانَ اللَّهِ الْعَظِيمِ",
-"at": 62.363,
-"secs": 2.959,
+"at": 45.033,
+"secs": 2.44,
 "say": 1
 },
 {
 "kind": "line",
 "text": "That took you a few seconds.",
 "sub": "لم تأخذ منك إلا ثوانيَ قليلة.",
-"at": 65.641,
-"secs": 2.959
+"at": 47.793,
+"secs": 1.868
 },
 {
 "kind": "line",
 "text": "You can say them at a red light. In a queue.",
 "sub": "قلهما عند إشارة حمراء، أو في طابور،",
-"at": 68.6,
-"secs": 5.133
+"at": 49.661,
+"secs": 2.91
 },
 {
 "kind": "line",
 "text": "With a crying baby on your shoulder.",
 "sub": "أو وطفلك يبكي على كتفك.",
-"at": 73.733,
-"secs": 3.393
+"at": 52.571,
+"secs": 1.968
 },
 {
 "kind": "line",
 "text": "Nobody near you will notice.",
 "sub": "لن ينتبه أحد حولك.",
-"at": 77.126,
-"secs": 2.524
+"at": 54.539,
+"secs": 1.821
 },
 {
 "kind": "line",
 "text": "You will find them there.",
 "sub": "وستجدهما هناك.",
-"at": 79.65,
-"secs": 2.524
+"at": 56.36,
+"secs": 1.82
 },
 {
 "kind": "line",
 "text": "They saw his legs.",
 "sub": "رأوا ساقيه،",
-"at": 82.494,
-"secs": 2.089
+"at": 58.5,
+"secs": 1.596
 },
 {
 "kind": "line",
 "text": "They did not see what he weighed.",
 "sub": "ولم يروا كم يزن.",
-"at": 84.583,
-"secs": 3.393
+"at": 60.096,
+"secs": 2.197
 },
 {
 "kind": "line",
 "text": "But what if a man comes to that scale",
 "sub": "لكن ماذا لو جاء رجل إلى ذلك الميزان",
-"at": 88.297,
-"secs": 4.263
+"at": 62.613,
+"secs": 1.848
 },
 {
 "kind": "line",
 "text": "with ninety-nine scrolls against him?",
 "sub": "وعليه تسعة وتسعون سجلًّا؟",
-"at": 92.56,
-"secs": 2.524
+"at": 64.461,
+"secs": 2.835
 }
 ]
 }

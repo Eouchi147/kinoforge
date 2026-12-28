@@ -1,7 +1,7 @@
 {
 "film": "real-exam",
 "fps": 24,
-"frames": 2305,
+"frames": 1714,
 "fade": 10,
 "shots": [
 {
@@ -12,167 +12,167 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 165
+"frames": 127
 },
 {
 "line": "One day followed",
 "set": "black",
 "scene": "ways",
 "shot": 2271,
-"at": 6.672173913043479,
+"at": 5.1,
 "pos": 230,
-"first": 155,
-"frames": 81
+"first": 117,
+"frames": 69
 },
 {
 "line": "Somebody shouted",
 "set": "street",
 "scene": "ways",
 "shot": 2272,
-"at": 9.630869565217392,
+"at": 7.539999999999999,
 "pos": 230,
-"first": 226,
-"frames": 92
+"first": 176,
+"frames": 60
 },
 {
 "line": "He hit the",
 "set": "r_town:11",
 "scene": "r_town",
 "shot": 11,
-"at": 13.024347826086958,
+"at": 9.639999999999999,
 "pos": 230,
-"first": 308,
-"frames": 130
+"first": 226,
+"frames": 105
 },
 {
 "line": "He said: my Lord,",
 "set": "night",
 "scene": "r_land",
 "shot": 5,
-"at": 18.042173913043477,
+"at": 13.569999999999999,
 "pos": 230,
-"first": 428,
-"frames": 173
+"first": 321,
+"frames": 160
 },
 {
 "line": "But the next",
 "set": "gate",
 "scene": "b_city",
 "shot": 0,
-"at": 24.829130434782606,
+"at": 19.849999999999998,
 "pos": 230,
-"first": 591,
-"frames": 81
+"first": 471,
+"frames": 56
 },
 {
 "line": "He ran from",
 "set": "r_land:7",
 "scene": "r_land",
 "shot": 7,
-"at": 27.787826086956517,
+"at": 21.749999999999996,
 "pos": 230,
-"first": 662,
-"frames": 109
+"first": 517,
+"frames": 88
 },
 {
 "line": "For years he",
 "set": "desert:12",
 "scene": "desert",
 "shot": 12,
-"at": 31.936086956521734,
+"at": 25.019999999999996,
 "pos": 230,
-"first": 761,
-"frames": 144
+"first": 595,
+"frames": 98
 },
 {
 "line": "Then God sent",
 "set": "back",
 "scene": "desert",
 "shot": 6,
-"at": 37.50347826086956,
+"at": 28.679999999999996,
 "pos": 230,
-"first": 895,
-"frames": 71
+"first": 683,
+"frames": 46
 },
 {
 "line": "And Pharaoh had",
 "set": "hall",
 "scene": "life",
 "shot": 70,
-"at": 40.027391304347816,
+"at": 30.179999999999996,
 "pos": 230,
-"first": 956,
-"frames": 141
+"first": 719,
+"frames": 119
 },
 {
 "line": "Moses said: yes.",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 45.47999999999999,
+"at": 34.72,
 "pos": 230,
-"first": 1087,
-"frames": 122
+"first": 828,
+"frames": 114
 },
 {
 "line": "Then my Lord",
 "set": "r_land:1",
 "scene": "r_land",
 "shot": 1,
-"at": 50.177826086956514,
+"at": 39.04,
 "pos": 230,
-"first": 1199,
-"frames": 141
+"first": 932,
+"frames": 106
 },
 {
 "line": "There is no \"if",
 "set": "iffy",
 "scene": "ways",
 "shot": 2274,
-"at": 55.63043478260869,
+"at": 43.06,
 "pos": 1330,
-"first": 1330,
-"frames": 246
+"first": 1028,
+"frames": 171
 },
 {
 "line": "Go after what",
 "set": "line",
 "scene": "desert",
 "shot": 3,
-"at": 65.4608695652174,
+"at": 49.74,
 "pos": 230,
-"first": 1566,
-"frames": 181
+"first": 1189,
+"frames": 126
 },
 {
 "line": "So go and",
 "set": "tea",
 "scene": "life",
 "shot": 52,
-"at": 72.56782608695652,
+"at": 54.59,
 "pos": 230,
-"first": 1737,
-"frames": 193
+"first": 1305,
+"frames": 108
 },
 {
 "line": "And if your",
 "set": "lit",
 "scene": "ways",
 "shot": 521,
-"at": 80.22434782608696,
+"at": 58.67,
 "pos": 230,
-"first": 1920,
-"frames": 233
+"first": 1403,
+"frames": 189
 },
 {
 "line": "There will be",
 "set": "photo",
 "scene": "ways",
 "shot": 2275,
-"at": 89.50521739130434,
+"at": 66.13999999999999,
 "pos": 230,
-"first": 2143,
-"frames": 162
+"first": 1582,
+"frames": 132
 }
 ],
 "words": [
@@ -181,168 +181,168 @@
 "text": "The page loads again. Same number.",
 "sub": "تفتح الصفحة من جديد. الرقم نفسه.",
 "at": 0.0,
-"secs": 2.959
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "And you think: so this is me.",
 "sub": "وتقول في نفسك: إذن هذا أنا.",
-"at": 2.959,
-"secs": 3.393
+"at": 2.32,
+"secs": 2.46
 },
 {
 "kind": "line",
 "text": "One day followed Moses for years.",
 "sub": "يوم واحد ظلّ يلاحق موسى عليه السلام سنين.",
-"at": 6.672,
-"secs": 2.959
+"at": 5.1,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "Somebody shouted for help in a fight.",
 "sub": "استغاث به رجل في عراك.",
-"at": 9.631,
-"secs": 3.393
+"at": 7.54,
+"secs": 2.1
 },
 {
 "kind": "line",
 "text": "He hit the other man, once. And the man died.",
 "sub": "فوكز الآخر، فقضى عليه.",
-"at": 13.024,
-"secs": 4.698
+"at": 9.64,
+"secs": 3.61
 },
 {
 "kind": "line",
 "text": "He said: my Lord, I have wronged myself. Forgive me.",
 "sub": "قال: ربّ إني ظلمت نفسي فاغفر لي.",
-"at": 18.042,
-"secs": 4.698
+"at": 13.57,
+"secs": 4.62
 },
 {
 "kind": "line",
 "text": "And God forgave him.",
 "sub": "فغفر له.",
-"at": 22.74,
-"secs": 2.089
+"at": 18.19,
+"secs": 1.66
 },
 {
 "kind": "line",
 "text": "But the next day still came.",
 "sub": "لكن صباح الغد جاء.",
-"at": 24.829,
-"secs": 2.959
+"at": 19.85,
+"secs": 1.9
 },
 {
 "kind": "line",
 "text": "He ran from the city, looking behind him.",
 "sub": "فخرج من المدينة خائفًا يترقّب.",
-"at": 27.788,
-"secs": 3.828
+"at": 21.75,
+"secs": 2.95
 },
 {
 "kind": "line",
 "text": "For years he kept sheep, in a land that was not his.",
 "sub": "ورعى الغنم سنين في أرض ليست أرضه.",
-"at": 31.936,
-"secs": 5.567
+"at": 25.02,
+"secs": 3.66
 },
 {
 "kind": "line",
 "text": "Then God sent him back.",
 "sub": "ثم أعاده الله.",
-"at": 37.503,
-"secs": 2.524
+"at": 28.68,
+"secs": 1.5
 },
 {
 "kind": "line",
 "text": "And Pharaoh had not forgotten. You did that thing, he said.",
 "sub": "ولم يكن فرعون قد نسي. قال: وفعلتَ فعلتك التي فعلت.",
-"at": 40.027,
-"secs": 5.133
+"at": 30.18,
+"secs": 4.22
 },
 {
 "kind": "line",
 "text": "Moses said: yes. I did it. I was lost then.",
 "sub": "قال: فعلتها إذًا وأنا من الضالّين.",
-"at": 45.48,
-"secs": 4.698
+"at": 34.72,
+"secs": 4.32
 },
 {
 "kind": "line",
 "text": "Then my Lord gave me wisdom, and made me a messenger.",
 "sub": "فوهب لي ربّي حكمًا وجعلني من المرسلين.",
-"at": 50.178,
-"secs": 5.133
+"at": 39.04,
+"secs": 3.7
 },
 {
 "kind": "line",
 "text": "There is no \"if only\" in that sentence.",
 "sub": "ليس في تلك الجملة كلمة لو.",
-"at": 55.63,
-"secs": 3.828
+"at": 43.06,
+"secs": 2.8
 },
 {
 "kind": "line",
 "text": "It opens a door for Satan, said the Prophet, peace be upon him.",
 "sub": "وقد قال النبي ﷺ: لا تقل لو أني فعلت، فإن لو تفتح عمل الشيطان.",
-"at": 59.459,
-"secs": 6.002
+"at": 45.86,
+"secs": 3.88
 },
 {
 "kind": "line",
 "text": "Go after what helps you. Ask God for help.",
 "sub": "وقال: احرص على ما ينفعك، واستعن بالله،",
-"at": 65.461,
-"secs": 4.263
+"at": 49.74,
+"secs": 3.0
 },
 {
 "kind": "line",
 "text": "And do not give up.",
 "sub": "ولا تعجز.",
-"at": 69.724,
-"secs": 2.524
+"at": 52.74,
+"secs": 1.53
 },
 {
 "kind": "line",
 "text": "So go and say it to somebody at home.",
 "sub": "فاذهب وقلها لأحد في البيت:",
-"at": 72.568,
-"secs": 4.263
+"at": 54.59,
+"secs": 1.92
 },
 {
 "kind": "line",
 "text": "I failed. I was not ready then.",
 "sub": "رسبتُ. لم أكن مستعدًّا حينها.",
-"at": 76.831,
-"secs": 3.393
+"at": 56.51,
+"secs": 2.16
 },
 {
 "kind": "line",
 "text": "And if your thoughts turn dark, say that first.",
 "sub": "وإن أظلمت أفكارك، فقل ذلك أولًا.",
-"at": 80.224,
-"secs": 4.263
+"at": 58.67,
+"secs": 2.8
 },
 {
 "kind": "line",
 "text": "To them, to a crisis line, to a doctor. Now.",
 "sub": "له، أو لخطّ الدعم النفسي، أو لطبيب. الآن.",
-"at": 84.487,
-"secs": 4.698
+"at": 61.47,
+"secs": 4.35
 },
 {
 "kind": "line",
 "text": "There will be another exam.",
 "sub": "ستأتي امتحانات أخرى.",
-"at": 89.505,
-"secs": 2.524
+"at": 66.14,
+"secs": 1.78
 },
 {
 "kind": "line",
 "text": "There is no other you.",
 "sub": "أما أنت، فلا أحد يحلّ محلّك.",
-"at": 92.029,
-"secs": 2.524
+"at": 67.92,
+"secs": 2.01
 }
 ]
 }

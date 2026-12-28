@@ -1,6 +1,6 @@
 """You Asked: what does the word Islam mean? Three printing letters, the scratched word, the prison door and the cut chain, one root and two words, the strings (Qur'an 2:112, recited), the bird on the hand.   python3 islam.py sheet out.jpg | out.mp4"""
 from paperprops import *
-begin('islam', verse={5: dict(part='002112', a=.7, b=17.8, ar='0-3 4-6 7-10 11-13 14-16', en=['Yes [on the contrary], whoever submits', 'his face in Islam to Allah while being a doer', 'of good will have his reward with his Lord.', 'And no fear will there be concerning them,', 'nor will they grieve.'], ref="Qur'an 2:112")})
+begin('islam', verse={5: dict(part='aaqib-002112', a=0.17, b=18.98, t=[0, 2.95, 5.41, 11.32, 14.31], ar='0-3 4-6 7-10 11-13 14-16', en=['Yes [on the contrary], whoever submits', 'his face in Islam to Allah while being a doer', 'of good will have his reward with his Lord.', 'And no fear will there be concerning them,', 'nor will they grieve.'], ref="Qur'an 2:112")})
 B3 = [block('س', 'S', k=1.05), block('ل', 'L', k=1.05), block('م', 'M', k=1.05)]
 # 1. half of it
 scene('#A9C6B4'); P(torn(1010, 640, hx('#D9CDB0'), .9, 9), 540, 1290, d=-.04); P(big(sparrow(), 1.5), 540, 860, 'peace', d=.03, lift=2.4, mv=bob(6, 2)); [P(b, 860 - 320 * i, 1240, .2 + .25 * i, r=(3, -2, 2)[i], d=.02 + .01 * i, lift=2.6) for i, b in enumerate(B3)]; head('Islam means', 'peace|peace?', size=(130, 230)); head('Only', 'half|half of it.', size=(180, 200), cols=('GOLD', 'CLAY'))

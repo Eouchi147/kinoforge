@@ -1,7 +1,7 @@
 {
 "film": "culture-kiss",
 "fps": 24,
-"frames": 1871,
+"frames": 1280,
 "fade": 10,
 "shots": [
 {
@@ -12,137 +12,137 @@
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 55
+"frames": 44
 },
 {
 "line": "School. Shoes",
 "set": "bills",
 "scene": "ways",
 "shot": 1601,
-"at": 2.0891304347826085,
+"at": 1.64,
 "pos": 1240,
-"first": 45,
-"frames": 60
+"first": 34,
+"frames": 73
 },
 {
 "line": "But he never",
 "set": "card",
 "scene": "ways",
 "shot": 1602,
-"at": 4.178260869565217,
+"at": 4.24,
 "pos": 1240,
-"first": 95,
-"frames": 170
+"first": 97,
+"frames": 131
 },
 {
 "line": "In some families",
 "set": "coat",
 "scene": "home",
 "shot": 2,
-"at": 10.850434782608696,
+"at": 9.280000000000001,
 "pos": 240,
-"first": 255,
-"frames": 113
+"first": 218,
+"frames": 91
 },
 {
 "line": "A leader of",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 15.113478260869567,
+"at": 12.680000000000001,
 "pos": 240,
-"first": 358,
-"frames": 175
+"first": 299,
+"frames": 105
 },
 {
 "line": "And the Prophet",
 "set": "custom:64",
 "scene": "custom",
 "shot": 64,
-"at": 21.98521739130435,
+"at": 16.62,
 "pos": 240,
-"first": 523,
-"frames": 91
+"first": 394,
+"frames": 68
 },
 {
 "line": "I have ten",
 "set": "r_land:19",
 "scene": "r_land",
 "shot": 19,
-"at": 25.378695652173914,
+"at": 19.060000000000002,
 "pos": 240,
-"first": 604,
-"frames": 181
+"first": 452,
+"frames": 120
 },
 {
 "line": "The Prophet looked",
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
-"at": 32.485652173913046,
+"at": 23.62,
 "pos": 240,
-"first": 775,
-"frames": 70
+"first": 562,
+"frames": 39
 },
 {
 "line": "Then he said",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 35.009565217391305,
+"at": 24.84,
 "pos": 200,
-"first": 835,
-"frames": 254
+"first": 591,
+"frames": 215
 },
 {
 "line": "\"But not in",
 "set": "r_palms:8",
 "scene": "r_palms",
 "shot": 8,
-"at": 45.160000000000004,
+"at": 33.370000000000005,
 "pos": 240,
-"first": 1079,
-"frames": 194
+"first": 796,
+"frames": 124
 },
 {
 "line": "His daughter lay",
 "set": "custom:63",
 "scene": "custom",
 "shot": 63,
-"at": 52.81652173913044,
+"at": 38.13000000000001,
 "pos": 240,
-"first": 1263,
-"frames": 204
+"first": 910,
+"frames": 102
 },
 {
 "line": "And he said",
 "set": "b_city:7",
 "scene": "b_city",
 "shot": 7,
-"at": 60.907826086956526,
+"at": 41.95000000000001,
 "pos": 1240,
-"first": 1457,
-"frames": 120
+"first": 1002,
+"frames": 90
 },
 {
 "line": "Your son is",
 "set": "marks",
 "scene": "ways",
 "shot": 1640,
-"at": 65.4908695652174,
+"at": 45.29000000000001,
 "pos": 240,
-"first": 1567,
-"frames": 91
+"first": 1082,
+"frames": 61
 },
 {
 "line": "You think it",
 "set": "door",
 "scene": "ways",
 "shot": 1641,
-"at": 68.88434782608697,
+"at": 47.41000000000001,
 "pos": 240,
-"first": 1648,
-"frames": 223
+"first": 1133,
+"frames": 147
 }
 ],
 "words": [
@@ -151,147 +151,147 @@
 "text": "He paid for everything.",
 "sub": "دفع ثمن كلّ شيء.",
 "at": 0.0,
-"secs": 2.089
+"secs": 1.64
 },
 {
 "kind": "line",
 "text": "School. Shoes. The wedding.",
 "sub": "المدرسة، والأحذية، والعرس.",
-"at": 2.089,
-"secs": 2.089
+"at": 1.64,
+"secs": 2.6
 },
 {
 "kind": "line",
 "text": "But he never said: I love you.",
 "sub": "لكنه لم يقل يومًا: أحبّكم.",
-"at": 4.178,
-"secs": 3.393
+"at": 4.24,
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "Everybody knew. Nobody ever heard it.",
 "sub": "كان الجميع يعرف، ولم يسمعها أحد.",
-"at": 7.572,
-"secs": 2.959
+"at": 6.28,
+"secs": 2.68
 },
 {
 "kind": "line",
 "text": "In some families, that is called being a man.",
 "sub": "وهذا يُسمّى في بعض العائلات رجولة.",
-"at": 10.85,
-"secs": 4.263
+"at": 9.28,
+"secs": 3.4
 },
 {
 "kind": "line",
 "text": "A leader of a big tribe once sat with the Prophet, peace be upon him.",
 "sub": "جلس سيّد من سادة العرب يومًا عند النبي ﷺ.",
-"at": 15.113,
-"secs": 6.872
+"at": 12.68,
+"secs": 3.94
 },
 {
 "kind": "line",
 "text": "And the Prophet kissed his little grandson.",
 "sub": "فقبّل النبي ﷺ حفيده الصغير.",
-"at": 21.985,
-"secs": 3.393
+"at": 16.62,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "I have ten children, said the man.",
 "sub": "فقال الرجل: إن لي عشرة من الولد،",
-"at": 25.379,
-"secs": 3.393
+"at": 19.06,
+"secs": 2.08
 },
 {
 "kind": "line",
 "text": "I have never kissed one of them.",
 "sub": "ما قبّلت منهم أحدًا.",
-"at": 28.772,
-"secs": 3.393
+"at": 21.14,
+"secs": 2.16
 },
 {
 "kind": "line",
 "text": "The Prophet looked at him.",
 "sub": "فنظر إليه النبي ﷺ.",
-"at": 32.486,
-"secs": 2.524
+"at": 23.62,
+"secs": 1.22
 },
 {
 "kind": "line",
 "text": "Then he said: whoever shows no mercy will be shown no mercy.",
 "sub": "ثم قال: من لا يرحم لا يُرحم.",
-"at": 35.01,
-"secs": 5.567
+"at": 24.84,
+"secs": 4.28
 },
 {
 "kind": "line",
 "text": "One kiss for a child. He called it mercy.",
 "sub": "قبلة لطفل، سمّاها رحمة.",
-"at": 40.577,
-"secs": 4.263
+"at": 29.12,
+"secs": 3.93
 },
 {
 "kind": "line",
 "text": "\"But not in front of people!\"",
 "sub": "\"لكن ليس أمام الناس!\"",
-"at": 45.16,
-"secs": 2.959
+"at": 33.37,
+"secs": 1.88
 },
 {
 "kind": "line",
 "text": "The Prophet's closest friend once came home with a visitor.",
 "sub": "دخل أقرب أصحاب النبي ﷺ بيته يومًا ومعه ضيف.",
-"at": 48.119,
-"secs": 4.698
+"at": 35.25,
+"secs": 2.88
 },
 {
 "kind": "line",
 "text": "His daughter lay in bed with a fever.",
 "sub": "وكانت ابنته مضطجعة قد أصابتها الحمّى.",
-"at": 52.817,
-"secs": 3.828
+"at": 38.13,
+"secs": 1.84
 },
 {
 "kind": "line",
 "text": "He kissed her cheek, there in front of him.",
 "sub": "فقبّل خدّها أمامه.",
-"at": 56.645,
-"secs": 4.263
+"at": 39.97,
+"secs": 1.98
 },
 {
 "kind": "line",
 "text": "And he said: how are you, my little girl?",
 "sub": "وقال: كيف أنتِ يا بنيّة؟",
-"at": 60.908,
-"secs": 4.263
+"at": 41.95,
+"secs": 3.02
 },
 {
 "kind": "line",
 "text": "Your son is taller than you now.",
 "sub": "صار ابنك أطول منك الآن.",
-"at": 65.491,
-"secs": 3.393
+"at": 45.29,
+"secs": 2.12
 },
 {
 "kind": "line",
 "text": "You think it is too late for a kiss.",
 "sub": "وتظنّ أن وقت القبلة قد فات.",
-"at": 68.884,
-"secs": 4.263
+"at": 47.41,
+"secs": 1.94
 },
 {
 "kind": "line",
 "text": "Try it.",
 "sub": "جرّب.",
-"at": 73.147,
-"secs": 1.22
+"at": 49.35,
+"secs": 0.72
 },
 {
 "kind": "line",
 "text": "He will bend down.",
 "sub": "سينحني لك.",
-"at": 74.367,
-"secs": 2.089
+"at": 50.07,
+"secs": 1.77
 }
 ]
 }

@@ -31,3 +31,4 @@ tired|1.8|Did God rest on the seventh day?|هل استراح الله في ال�
 wives|4.46|Can a man marry as many wives as he likes?|هل يتزوج الرجل كما يشاء من النساء؟
 word|5.06|What was the very first word?|ما أول كلمة نزلت من القرآن؟
 worship|1.8|Do Muslims worship Muhammad ﷺ?|هل يعبد المسلمون محمدًا ﷺ؟
+moon|0.3|Do Muslims worship a moon god?|هل يعبد المسلمون إله القمر؟

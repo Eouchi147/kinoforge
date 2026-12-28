@@ -1,4 +1,4 @@
-// verse 014024 0.3 21.6 [0, 2.2, 6.7, 10.6, 14.1]
+// verse aaqib-014024 0.2 21.18 [0, 2.8, 8.07, 12.6, 15.36]
 // ar 0-4 5-7 8-9 10-11 12-14
 /* The answer nobody said aloud: a riddle asked under the palms, tree shapes with a question on them, a paper with the right answer that is folded shut, and a message that was written and never sent. Nobody of that day is drawn, and nothing stands for them. */
 const NIGHTG = t => { bg('#0C1236', [.55, '#33366E'], '#1E1A40'); starsN(110, 900, 8, t) };

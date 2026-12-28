@@ -1,7 +1,7 @@
 {
 "film": "real-new",
 "fps": 24,
-"frames": 2012,
+"frames": 1498,
 "fade": 10,
 "shots": [
 {
@@ -12,177 +12,177 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 76
+"frames": 61
 },
 {
 "line": "You looked for",
 "set": "one",
 "scene": "ways",
 "shot": 2320,
-"at": 2.958695652173913,
+"at": 2.32,
 "pos": 230,
-"first": 66,
-"frames": 71
+"first": 51,
+"frames": 42
 },
 {
 "line": "And you went",
 "set": "car",
 "scene": "ways",
 "shot": 2323,
-"at": 5.482608695652174,
+"at": 3.6799999999999997,
 "pos": 230,
-"first": 127,
-"frames": 78
+"first": 83,
+"frames": 72
 },
 {
 "line": "Fourteen hundred years",
 "set": "road",
 "scene": "desert",
 "shot": 6,
-"at": 8.326521739130435,
+"at": 6.27,
 "pos": 230,
-"first": 195,
-"frames": 112
+"first": 145,
+"frames": 92
 },
 {
 "line": "He had left",
 "set": "city",
 "scene": "makkah",
 "shot": 15,
-"at": 12.589565217391304,
+"at": 9.649999999999999,
 "pos": 230,
-"first": 297,
-"frames": 120
+"first": 227,
+"frames": 83
 },
 {
 "line": "The Prophet, peace",
-"set": "home",
+"set": "b_city:1",
 "scene": "b_city",
-"shot": 12,
-"at": 17.172608695652173,
+"shot": 1,
+"at": 12.7,
 "pos": 230,
-"first": 407,
-"frames": 204
+"first": 300,
+"frames": 153
 },
 {
 "line": "And the brother",
 "set": "bowl",
 "scene": "r_rooms",
 "shot": 17,
-"at": 25.263913043478258,
+"at": 18.66,
 "pos": 230,
-"first": 601,
-"frames": 92
+"first": 443,
+"frames": 64
 },
 {
 "line": "Half of it",
 "set": "half",
 "scene": "ways",
 "shot": 2325,
-"at": 28.657391304347822,
+"at": 20.9,
 "pos": 230,
-"first": 683,
-"frames": 78
+"first": 497,
+"frames": 60
 },
 {
 "line": "The new man",
-"set": "cups",
-"scene": "house",
-"shot": 9,
-"at": 31.501304347826082,
+"set": "r_palms:8",
+"scene": "r_palms",
+"shot": 8,
+"at": 23.0,
 "pos": 230,
-"first": 751,
-"frames": 144
+"first": 547,
+"frames": 105
 },
 {
 "line": "Just show me",
 "set": "market",
 "scene": "r_town",
 "shot": 6,
-"at": 37.06869565217391,
+"at": 26.94,
 "pos": 230,
-"first": 885,
-"frames": 78
+"first": 642,
+"frames": 60
 },
 {
 "line": "He came home",
 "set": "stall",
 "scene": "ways",
 "shot": 2019,
-"at": 39.91260869565217,
+"at": 29.040000000000003,
 "pos": 230,
-"first": 953,
-"frames": 112
+"first": 692,
+"frames": 67
 },
 {
 "line": "And not long",
-"set": "two",
-"scene": "r_rooms",
-"shot": 0,
-"at": 44.175652173913036,
+"set": "b_city:4",
+"scene": "b_city",
+"shot": 4,
+"at": 31.400000000000002,
 "pos": 230,
-"first": 1055,
-"frames": 110
+"first": 749,
+"frames": 87
 },
 {
 "line": "He never took",
 "set": "half2",
 "scene": "ways",
 "shot": 2325,
-"at": 48.32391304347826,
+"at": 34.620000000000005,
 "pos": 230,
-"first": 1155,
-"frames": 70
+"first": 826,
+"frames": 47
 },
 {
 "line": "But one person",
 "set": "open",
 "scene": "ways",
 "shot": 2324,
-"at": 50.847826086956516,
+"at": 36.160000000000004,
 "pos": 230,
-"first": 1215,
-"frames": 120
+"first": 863,
+"frames": 90
 },
 {
 "line": "And if you",
 "set": "palm",
 "scene": "r_palms",
 "shot": 5,
-"at": 55.430869565217385,
+"at": 39.480000000000004,
 "pos": 230,
-"first": 1325,
-"frames": 215
+"first": 943,
+"frames": 149
 },
 {
 "line": "So good news",
 "set": "lit",
 "scene": "ways",
 "shot": 2326,
-"at": 63.95695652173912,
+"at": 45.28,
 "pos": 230,
-"first": 1530,
-"frames": 89
+"first": 1082,
+"frames": 76
 },
 {
 "line": "This Friday, stay",
 "set": "toe",
 "scene": "ways",
 "shot": 2321,
-"at": 67.23565217391302,
+"at": 48.04,
 "pos": 230,
-"first": 1609,
-"frames": 170
+"first": 1148,
+"frames": 155
 },
 {
 "line": "And if you are",
 "set": "slow",
 "scene": "ways",
 "shot": 2322,
-"at": 73.9078260869565,
+"at": 54.08,
 "pos": 230,
-"first": 1769,
-"frames": 243
+"first": 1293,
+"frames": 205
 }
 ],
 "words": [
@@ -191,161 +191,161 @@
 "text": "After the prayer, everybody hugged somebody.",
 "sub": "بعد الصلاة، عانق كل واحد صاحبه.",
 "at": 0.0,
-"secs": 2.959
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "You looked for your shoes.",
 "sub": "أما أنت فبحثتَ عن حذائك.",
-"at": 2.959,
-"secs": 2.524
+"at": 2.32,
+"secs": 1.36
 },
 {
 "kind": "line",
 "text": "And you went home alone.",
 "sub": "وعدتَ إلى بيتك وحدك.",
-"at": 5.483,
-"secs": 2.524
+"at": 3.68,
+"secs": 2.27
 },
 {
 "kind": "line",
 "text": "Fourteen hundred years ago, a man arrived in Medina.",
 "sub": "قبل أربعة عشر قرنًا، وصل رجل إلى المدينة.",
-"at": 8.327,
-"secs": 4.263
+"at": 6.27,
+"secs": 3.38
 },
 {
 "kind": "line",
 "text": "He had left his own city for his faith.",
 "sub": "ترك مدينته من أجل دينه.",
-"at": 12.59,
-"secs": 4.263
+"at": 9.65,
+"secs": 2.73
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, gave him a brother.",
 "sub": "فآخى النبي ﷺ بينه وبين رجل من أهلها.",
-"at": 17.173,
-"secs": 4.698
+"at": 12.7,
+"secs": 3.22
 },
 {
 "kind": "line",
 "text": "One name. One man, from that city.",
 "sub": "اسم واحد، ورجل واحد.",
-"at": 21.87,
-"secs": 3.393
+"at": 15.92,
+"secs": 2.74
 },
 {
 "kind": "line",
 "text": "And the brother said: I am rich.",
 "sub": "فقال له أخوه: إني أكثر الأنصار مالًا،",
-"at": 25.264,
-"secs": 3.393
+"at": 18.66,
+"secs": 2.24
 },
 {
 "kind": "line",
 "text": "Half of it is yours.",
 "sub": "فأقسم لك نصف مالي.",
-"at": 28.657,
-"secs": 2.524
+"at": 20.9,
+"secs": 1.78
 },
 {
 "kind": "line",
 "text": "The new man said: God bless you, your family and your money.",
 "sub": "قال: بارك الله لك في أهلك ومالك.",
-"at": 31.501,
-"secs": 5.567
+"at": 23.0,
+"secs": 3.94
 },
 {
 "kind": "line",
 "text": "Just show me the market.",
 "sub": "أين سوقكم؟",
-"at": 37.069,
-"secs": 2.524
+"at": 26.94,
+"secs": 1.78
 },
 {
 "kind": "line",
 "text": "He came home that day with a little butter.",
 "sub": "وعاد يومها بشيء من السمن.",
-"at": 39.913,
-"secs": 4.263
+"at": 29.04,
+"secs": 2.36
 },
 {
 "kind": "line",
 "text": "And not long after, he was getting married.",
 "sub": "ولم يمضِ وقت طويل حتى تزوّج.",
-"at": 44.176,
-"secs": 3.828
+"at": 31.4,
+"secs": 2.9
 },
 {
 "kind": "line",
 "text": "He never took the half.",
 "sub": "لم يأخذ ذلك النصف.",
-"at": 48.324,
-"secs": 2.524
+"at": 34.62,
+"secs": 1.54
 },
 {
 "kind": "line",
 "text": "But one person had opened a door for him.",
 "sub": "لكن شخصًا واحدًا كان قد فتح له الباب.",
-"at": 50.848,
-"secs": 4.263
+"at": 36.16,
+"secs": 3.0
 },
 {
 "kind": "line",
 "text": "And if you feel like a stranger,",
 "sub": "وإن شعرتَ أنك غريب،",
-"at": 55.431,
-"secs": 3.393
+"at": 39.48,
+"secs": 1.78
 },
 {
 "kind": "line",
 "text": "this is for you: Islam began as a stranger, he said.",
 "sub": "فاسمع قوله ﷺ: بدأ الإسلام غريبًا.",
-"at": 58.824,
-"secs": 5.133
+"at": 41.26,
+"secs": 4.02
 },
 {
 "kind": "line",
 "text": "So good news for the strangers.",
 "sub": "فطوبى للغرباء.",
-"at": 63.957,
-"secs": 2.959
+"at": 45.28,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "This Friday, stay five minutes longer.",
 "sub": "يوم الجمعة، ابقَ خمس دقائق أكثر.",
-"at": 67.236,
-"secs": 2.959
+"at": 48.04,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "Tell one person: hi, I'm new here.",
 "sub": "وقل لشخص واحد: السلام عليكم، أنا جديد هنا.",
-"at": 70.194,
-"secs": 3.393
+"at": 50.66,
+"secs": 3.1
 },
 {
 "kind": "line",
 "text": "And if you are not new, look around.",
 "sub": "وإن لم تكن جديدًا، فانظر حولك.",
-"at": 73.908,
-"secs": 3.828
+"at": 54.08,
+"secs": 2.42
 },
 {
 "kind": "line",
 "text": "Somebody is looking for their shoes,",
 "sub": "هناك من يبحث عن حذائه،",
-"at": 77.736,
-"secs": 2.959
+"at": 56.5,
+"secs": 1.44
 },
 {
 "kind": "line",
 "text": "very, very slowly.",
 "sub": "ببطء شديد.",
-"at": 80.695,
-"secs": 1.654
+"at": 57.94,
+"secs": 2.97
 }
 ]
 }

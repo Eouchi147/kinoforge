@@ -1,7 +1,7 @@
 {
 "film": "real-marriage",
 "fps": 24,
-"frames": 2363,
+"frames": 1643,
 "fade": 10,
 "shots": [
 {
@@ -12,167 +12,167 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 168
+"frames": 94
 },
 {
 "line": "Now there is",
 "set": "wall",
 "scene": "ways",
 "shot": 2110,
-"at": 6.78695652173913,
+"at": 3.7199999999999998,
 "pos": 230,
-"first": 158,
-"frames": 141
+"first": 84,
+"frames": 90
 },
 {
 "line": "One day the",
 "set": "b_city:1",
 "scene": "b_city",
 "shot": 1,
-"at": 12.239565217391304,
+"at": 7.03,
 "pos": 230,
-"first": 289,
-"frames": 223
+"first": 164,
+"frames": 143
 },
 {
 "line": "She said: something",
 "set": "r_palms:10",
 "scene": "r_palms",
 "shot": 10,
-"at": 21.11565217391304,
+"at": 12.57,
 "pos": 230,
-"first": 502,
-"frames": 81
+"first": 297,
+"frames": 72
 },
 {
 "line": "He got angry",
 "set": "street",
 "scene": "r_town",
 "shot": 13,
-"at": 24.074347826086953,
+"at": 15.17,
 "pos": 230,
-"first": 573,
-"frames": 170
+"first": 359,
+"frames": 131
 },
 {
 "line": "Most fathers would",
 "set": "shut",
 "scene": "house",
 "shot": 8,
-"at": 30.74652173913043,
+"at": 20.19,
 "pos": 230,
-"first": 733,
-"frames": 112
+"first": 480,
+"frames": 73
 },
 {
 "line": "The Prophet went",
 "set": "mosque",
 "scene": "omens",
 "shot": 1,
-"at": 35.0095652173913,
+"at": 22.85,
 "pos": 230,
-"first": 835,
-"frames": 113
+"first": 543,
+"frames": 69
 },
 {
 "line": "asleep on the",
 "set": "cloak",
 "scene": "ways",
 "shot": 2120,
-"at": 39.27260869565217,
+"at": 25.290000000000003,
 "pos": 230,
-"first": 938,
-"frames": 99
+"first": 602,
+"frames": 93
 },
 {
 "line": "He wiped the",
 "set": "dust",
 "scene": "ways",
 "shot": 2121,
-"at": 42.98608695652173,
+"at": 28.76,
 "pos": 230,
-"first": 1027,
-"frames": 201
+"first": 685,
+"frames": 155
 },
 {
 "line": "A gentle joke,",
 "set": "yard",
 "scene": "omens",
 "shot": 2,
-"at": 50.962608695652165,
+"at": 34.8,
 "pos": 230,
-"first": 1218,
-"frames": 123
+"first": 830,
+"frames": 78
 },
 {
 "line": "And that man",
 "set": "peg",
 "scene": "ways",
 "shot": 2122,
-"at": 55.66043478260869,
+"at": 37.64,
 "pos": 230,
-"first": 1331,
-"frames": 151
+"first": 898,
+"frames": 106
 },
 {
 "line": "He gave husbands",
 "set": "two",
 "scene": "r_rooms",
 "shot": 0,
-"at": 61.54782608695651,
+"at": 41.63,
 "pos": 230,
-"first": 1472,
-"frames": 244
+"first": 994,
+"frames": 149
 },
 {
 "line": "So find the",
 "set": "lamps",
 "scene": "ways",
 "shot": 2111,
-"at": 71.29347826086956,
+"at": 47.43000000000001,
 "pos": 230,
-"first": 1706,
-"frames": 162
+"first": 1133,
+"frames": 109
 },
 {
 "line": "If talking always",
 "set": "chairs",
 "scene": "ways",
 "shot": 520,
-"at": 77.61565217391303,
+"at": 51.550000000000004,
 "pos": 230,
-"first": 1858,
-"frames": 120
+"first": 1232,
+"frames": 115
 },
 {
 "line": "But if you",
 "set": "chain",
 "scene": "custom",
 "shot": 53,
-"at": 82.1986956521739,
+"at": 55.900000000000006,
 "pos": 230,
-"first": 1968,
-"frames": 143
+"first": 1337,
+"frames": 88
 },
 {
 "line": "That is danger.",
 "set": "bag",
 "scene": "custom",
 "shot": 58,
-"at": 87.76608695652172,
+"at": 59.18000000000001,
 "pos": 230,
-"first": 2101,
-"frames": 120
+"first": 1415,
+"frames": 125
 },
 {
 "line": "And the rest",
 "set": "cups",
 "scene": "ways",
 "shot": 2101,
-"at": 92.34913043478258,
+"at": 63.95000000000001,
 "pos": 230,
-"first": 2211,
-"frames": 152
+"first": 1530,
+"frames": 113
 }
 ],
 "words": [
@@ -181,175 +181,175 @@
 "text": "It was about a cup in the sink.",
 "sub": "كان الخلاف على كوب في المغسلة.",
 "at": 0.0,
-"secs": 3.828
+"secs": 2.08
 },
 {
 "kind": "line",
 "text": "It was never about the cup.",
 "sub": "ولم يكن الخلاف على الكوب قطّ.",
-"at": 3.828,
-"secs": 2.959
+"at": 2.08,
+"secs": 1.64
 },
 {
 "kind": "line",
 "text": "Now there is a wall down the middle of the bed.",
 "sub": "والآن في وسط السرير جدار.",
-"at": 6.787,
-"secs": 5.133
+"at": 3.72,
+"secs": 2.99
 },
 {
 "kind": "line",
 "text": "One day the Prophet, peace be upon him,",
 "sub": "ذات يوم ذهب النبي ﷺ",
-"at": 12.24,
-"secs": 3.828
+"at": 7.03,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "went to his daughter's house.",
 "sub": "إلى بيت ابنته.",
-"at": 16.068,
-"secs": 2.524
+"at": 9.47,
+"secs": 1.58
 },
 {
 "kind": "line",
 "text": "Her husband was not there.",
 "sub": "فلم يجد زوجها.",
-"at": 18.592,
-"secs": 2.524
+"at": 11.05,
+"secs": 1.52
 },
 {
 "kind": "line",
 "text": "She said: something happened between us.",
 "sub": "قالت: كان بيني وبينه شيء،",
-"at": 21.116,
-"secs": 2.959
+"at": 12.57,
+"secs": 2.6
 },
 {
 "kind": "line",
 "text": "He got angry with me, and he left.",
 "sub": "فغاضبني فخرج.",
-"at": 24.074,
-"secs": 3.828
+"at": 15.17,
+"secs": 2.1
 },
 {
 "kind": "line",
 "text": "Yes. Even in that house.",
 "sub": "نعم. حتى في ذلك البيت.",
-"at": 27.903,
-"secs": 2.524
+"at": 17.27,
+"secs": 2.6
 },
 {
 "kind": "line",
 "text": "Most fathers would have something to say to him.",
 "sub": "كثير من الآباء كانوا سيُسمعونه كلامًا.",
-"at": 30.747,
-"secs": 4.263
+"at": 20.19,
+"secs": 2.66
 },
 {
 "kind": "line",
 "text": "The Prophet went and found him in the mosque,",
 "sub": "أما النبي ﷺ فذهب إليه في المسجد،",
-"at": 35.01,
-"secs": 4.263
+"at": 22.85,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "asleep on the ground, covered in dust.",
 "sub": "فوجده نائمًا على الأرض، وقد أصابه التراب.",
-"at": 39.273,
-"secs": 3.393
+"at": 25.29,
+"secs": 3.15
 },
 {
 "kind": "line",
 "text": "He wiped the dust off him, and he said:",
 "sub": "فجعل يمسحه عنه ويقول:",
-"at": 42.986,
-"secs": 4.263
+"at": 28.76,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "get up, father of dust. Get up.",
 "sub": "قُم أبا تراب، قُم أبا تراب.",
-"at": 47.249,
-"secs": 3.393
+"at": 31.16,
+"secs": 3.32
 },
 {
 "kind": "line",
 "text": "A gentle joke, in the middle of a bad day.",
 "sub": "مزحة لطيفة في يوم صعب.",
-"at": 50.963,
-"secs": 4.698
+"at": 34.8,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "And that man came to love the name more than any other.",
 "sub": "وصار ذلك الاسم أحبّ أسمائه إليه.",
-"at": 55.66,
-"secs": 5.567
+"at": 37.64,
+"secs": 3.67
 },
 {
 "kind": "line",
 "text": "He gave husbands a rule for days like this.",
 "sub": "وله قول يصلح لمثل هذه الأيام:",
-"at": 61.548,
-"secs": 4.263
+"at": 41.63,
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "If you dislike one thing in her,",
 "sub": "إن كره منها خلقًا",
-"at": 65.811,
-"secs": 3.393
+"at": 44.41,
+"secs": 1.78
 },
 {
 "kind": "line",
 "text": "you will like another.",
 "sub": "رضي منها آخر.",
-"at": 69.204,
-"secs": 2.089
+"at": 46.19,
+"secs": 1.24
 },
 {
 "kind": "line",
 "text": "So find the other thing, both of you. And say it out loud.",
 "sub": "فليبحث كلّ منكما عمّا يحبّه في صاحبه، وليقله له.",
-"at": 71.293,
-"secs": 6.002
+"at": 47.43,
+"secs": 3.8
 },
 {
 "kind": "line",
 "text": "If talking always turns into war, ask a counsellor.",
 "sub": "وإن كان كل كلام ينتهي بحرب، فاستعن بمختصّ.",
-"at": 77.616,
-"secs": 4.263
+"at": 51.55,
+"secs": 4.03
 },
 {
 "kind": "line",
 "text": "But if you are afraid at home, that is not a fight.",
 "sub": "لكن إن كنتَ تخاف في بيتك، فهذا ليس خلافًا.",
-"at": 82.199,
-"secs": 5.567
+"at": 55.9,
+"secs": 3.28
 },
 {
 "kind": "line",
 "text": "That is danger. Get safe, and tell someone. Now.",
 "sub": "هذا خطر. اذهب إلى مكان آمن، وأخبر أحدًا. الآن.",
-"at": 87.766,
-"secs": 4.263
+"at": 59.18,
+"secs": 4.45
 },
 {
 "kind": "line",
 "text": "And the rest of us?",
 "sub": "أما نحن،",
-"at": 92.349,
-"secs": 2.524
+"at": 63.95,
+"secs": 1.34
 },
 {
 "kind": "line",
 "text": "Let's wash the cup.",
 "sub": "فلنغسل الكوب.",
-"at": 94.873,
-"secs": 2.089
+"at": 65.29,
+"secs": 1.65
 }
 ]
 }

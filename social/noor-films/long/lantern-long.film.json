@@ -1,7 +1,7 @@
 {
 "film": "lantern-long",
 "fps": 24,
-"frames": 1518,
+"frames": 1508,
 "fade": 10,
 "shots": [
 {
@@ -13,28 +13,28 @@
 "pos": 130,
 "ink": "ink",
 "first": 0,
-"frames": 41
+"frames": 50
 },
 {
 "line": "Oh. It is Daddy. He is praying.",
 "set": "felt:461",
 "scene": "felt",
 "shot": 461,
-"at": 1.5,
+"at": 1.86,
 "pos": 130,
 "ink": "ink",
-"first": 31,
-"frames": 99
+"first": 40,
+"frames": 101
 },
 {
 "line": "Climb, climb, climb.",
 "set": "felt:462",
 "scene": "felt",
 "shot": 462,
-"at": 5.213478260869566,
+"at": 5.66,
 "pos": 130,
 "ink": "ink",
-"first": 120,
+"first": 131,
 "frames": 51
 },
 {
@@ -42,43 +42,43 @@
 "set": "felt:463",
 "scene": "felt",
 "shot": 463,
-"at": 6.933478260869566,
+"at": 7.38,
 "pos": 130,
 "ink": "ink",
-"first": 161,
-"frames": 67
+"first": 172,
+"frames": 66
 },
 {
 "line": "And Daddy stays down.",
 "set": "felt:464",
 "scene": "felt",
 "shot": 464,
-"at": 9.273478260869567,
+"at": 9.72,
 "pos": 130,
 "ink": "ink",
-"first": 218,
-"frames": 115
+"first": 228,
+"frames": 100
 },
 {
 "line": "Why so long?",
 "set": "felt:465",
 "scene": "felt",
 "shot": 465,
-"at": 13.682608695652176,
+"at": 13.46,
 "pos": 130,
 "ink": "ink",
-"first": 323,
-"frames": 58
+"first": 318,
+"frames": 64
 },
 {
 "line": "Because of one night, long, long ago.",
 "set": "felt:466",
 "scene": "felt",
 "shot": 466,
-"at": 15.672608695652176,
+"at": 15.700000000000001,
 "pos": 130,
 "ink": "cream",
-"first": 371,
+"first": 372,
 "frames": 245
 },
 {
@@ -86,10 +86,10 @@
 "set": "felt:467",
 "scene": "felt",
 "shot": 467,
-"at": 25.462608695652175,
+"at": 25.49,
 "pos": 130,
 "ink": "cream",
-"first": 606,
+"first": 607,
 "frames": 128
 },
 {
@@ -97,18 +97,18 @@
 "set": "felt:468",
 "scene": "felt",
 "shot": 468,
-"at": 30.372608695652175,
+"at": 30.4,
 "pos": 130,
 "ink": "cream",
-"first": 724,
-"frames": 111
+"first": 725,
+"frames": 110
 },
 {
 "line": "So one man peeked. Just a little.",
 "set": "felt:469",
 "scene": "felt",
 "shot": 469,
-"at": 34.56260869565217,
+"at": 34.589999999999996,
 "pos": 130,
 "ink": "cream",
 "first": 825,
@@ -119,21 +119,21 @@
 "set": "felt:470",
 "scene": "felt",
 "shot": 470,
-"at": 36.982608695652175,
+"at": 37.01,
 "pos": 130,
 "ink": "cream",
 "first": 883,
-"frames": 105
+"frames": 106
 },
 {
 "line": "Afterwards they said: we thought something had happened!",
 "set": "felt:471",
 "scene": "felt",
 "shot": 471,
-"at": 40.96260869565217,
+"at": 40.989999999999995,
 "pos": 130,
 "ink": "cream",
-"first": 978,
+"first": 979,
 "frames": 92
 },
 {
@@ -141,10 +141,10 @@
 "set": "felt:472",
 "scene": "felt",
 "shot": 472,
-"at": 44.38260869565217,
+"at": 44.41,
 "pos": 130,
 "ink": "cream",
-"first": 1060,
+"first": 1061,
 "frames": 126
 },
 {
@@ -152,44 +152,44 @@
 "set": "felt:473",
 "scene": "felt",
 "shot": 473,
-"at": 49.202608695652174,
+"at": 49.23,
 "pos": 130,
 "ink": "cream",
-"first": 1176,
-"frames": 67
+"first": 1177,
+"frames": 66
 },
 {
 "line": "A whole mosque waited for one small boy.",
 "set": "felt:474",
 "scene": "felt",
 "shot": 474,
-"at": 51.57260869565217,
+"at": 51.599999999999994,
 "pos": 130,
 "ink": "cream",
 "first": 1233,
-"frames": 83
+"frames": 79
 },
 {
 "line": "And Daddy? Daddy waited too.",
 "set": "felt:475",
 "scene": "felt",
 "shot": 475,
-"at": 54.61260869565217,
+"at": 54.459999999999994,
 "pos": 130,
 "ink": "ink",
-"first": 1306,
-"frames": 70
+"first": 1302,
+"frames": 68
 },
 {
 "line": "And now, it is his turn.",
 "set": "felt:476",
 "scene": "felt",
 "shot": 476,
-"at": 57.13652173913043,
+"at": 56.85999999999999,
 "pos": 130,
 "ink": "ink",
-"first": 1366,
-"frames": 152
+"first": 1360,
+"frames": 148
 }
 ],
 "words": [
@@ -198,175 +198,175 @@
 "text": "Look! A mountain!",
 "sub": "انظروا! جبل!",
 "at": 0.0,
-"secs": 1.5
+"secs": 1.86
 },
 {
 "kind": "line",
 "text": "Oh. It is Daddy. He is praying.",
 "sub": "أوه. إنه أبي. إنه يصلّي.",
-"at": 1.5,
-"secs": 3.393
+"at": 1.86,
+"secs": 3.48
 },
 {
 "kind": "line",
 "text": "Climb, climb, climb.",
 "sub": "أتسلّق، وأتسلّق، وأتسلّق.",
-"at": 5.213,
+"at": 5.66,
 "secs": 1.72
 },
 {
 "kind": "line",
 "text": "Giddy up!",
 "sub": "هيّا يا حصان!",
-"at": 6.933,
+"at": 7.38,
 "secs": 2.02
 },
 {
 "kind": "line",
 "text": "And Daddy stays down.",
 "sub": "ويبقى أبي ساجدًا.",
-"at": 9.273,
-"secs": 2.089
+"at": 9.72,
+"secs": 1.48
 },
 {
 "kind": "line",
 "text": "And down. And down.",
 "sub": "ويبقى. ويبقى.",
-"at": 11.363,
-"secs": 2.32
+"at": 11.2,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "Why so long?",
 "sub": "لماذا كل هذا الوقت؟",
-"at": 13.683,
-"secs": 1.67
+"at": 13.46,
+"secs": 1.92
 },
 {
 "kind": "line",
 "text": "Because of one night, long, long ago.",
 "sub": "بسبب ليلة، قبل زمن بعيد، بعيد.",
-"at": 15.673,
+"at": 15.7,
 "secs": 3.66
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, came to lead the prayer,",
 "sub": "جاء النبي ﷺ ليصلّي بالناس،",
-"at": 19.333,
+"at": 19.36,
 "secs": 3.08
 },
 {
 "kind": "line",
 "text": "with his little grandson in his arms.",
 "sub": "وهو يحمل حفيده الصغير.",
-"at": 22.413,
+"at": 22.44,
 "secs": 2.73
 },
 {
 "kind": "line",
 "text": "He put him down, and the prayer began.",
 "sub": "فوضعه، ثم بدأ الصلاة.",
-"at": 25.463,
+"at": 25.49,
 "secs": 3.14
 },
 {
 "kind": "line",
 "text": "Foreheads on the ground.",
 "sub": "ثم سجدوا جميعًا.",
-"at": 28.603,
+"at": 28.63,
 "secs": 1.45
 },
 {
 "kind": "line",
 "text": "They waited. And they waited.",
 "sub": "وانتظروا. وانتظروا.",
-"at": 30.373,
+"at": 30.4,
 "secs": 2.04
 },
 {
 "kind": "line",
 "text": "And they waited!",
 "sub": "وانتظروا!",
-"at": 32.413,
+"at": 32.44,
 "secs": 1.83
 },
 {
 "kind": "line",
 "text": "So one man peeked. Just a little.",
 "sub": "فرفع رجل رأسه. قليلًا فقط.",
-"at": 34.563,
+"at": 34.59,
 "secs": 2.42
 },
 {
 "kind": "line",
 "text": "And there was the boy,",
 "sub": "فإذا الصبيّ",
-"at": 36.983,
+"at": 37.01,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "sitting on the Prophet's back!",
 "sub": "على ظهر النبي ﷺ!",
-"at": 38.523,
+"at": 38.55,
 "secs": 2.12
 },
 {
 "kind": "line",
 "text": "Afterwards they said: we thought something had happened!",
 "sub": "وبعد الصلاة قالوا: ظننّا أنه قد حدث أمر!",
-"at": 40.963,
+"at": 40.99,
 "secs": 3.42
 },
 {
 "kind": "line",
 "text": "No, he said. My boy was riding on my back.",
 "sub": "قال: كلّ ذلك لم يكن، ولكنّ ابني ارتحلني،",
-"at": 44.383,
+"at": 44.41,
 "secs": 3.26
 },
 {
 "kind": "line",
 "text": "I did not want to hurry him.",
 "sub": "فكرهتُ أن أُعجّله،",
-"at": 47.643,
+"at": 47.67,
 "secs": 1.56
 },
 {
 "kind": "line",
 "text": "Not until he was finished.",
 "sub": "حتى يقضي حاجته.",
-"at": 49.203,
+"at": 49.23,
 "secs": 2.05
 },
 {
 "kind": "line",
 "text": "A whole mosque waited for one small boy.",
 "sub": "مسجد كامل انتظر صبيًّا صغيرًا واحدًا.",
-"at": 51.573,
-"secs": 3.04
+"at": 51.6,
+"secs": 2.86
 },
 {
 "kind": "line",
 "text": "And Daddy? Daddy waited too.",
 "sub": "وأبي؟ أبي انتظر أيضًا.",
-"at": 54.613,
-"secs": 2.524
+"at": 54.46,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "And now, it is his turn.",
 "sub": "والآن، جاء دوره.",
-"at": 57.137,
-"secs": 1.96
+"at": 56.86,
+"secs": 1.76
 },
 {
 "kind": "line",
 "text": "Hug the mountain.",
 "sub": "عانق الجبل.",
-"at": 59.097,
-"secs": 1.35
+"at": 58.62,
+"secs": 1.43
 }
 ]
 }

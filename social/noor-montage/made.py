@@ -1,6 +1,6 @@
 """You Asked: who made God? A line of dominoes, things that begin, the first push, a man at sunset (Qur'an 52:35, recited), the paper bird, a question at night.   python3 made.py sheet out.jpg | out.mp4"""
 from paperprops import *
-begin('made', verse={3: dict(part='052035', a=.7, b=7.6, ar='0-4 5-7', en=['Or were they created by nothing,', 'or were they the creators [of themselves]?'], ref="Qur'an 52:35")})
+begin('made', verse={3: dict(part='aaqib-052035', a=0.19, b=7.9, t=[0, 2.93], ar='0-4 5-7', en=['Or were they created by nothing,', 'or were they the creators [of themselves]?'], ref="Qur'an 52:35")})
 def row(y, n, x0, dx, t, k, step=.13, pics=None, d=.0):  # a row of standing dominoes; each one is pushed by the one before it
     q = np.random.default_rng(3)
     for i in range(n): p = pics[i] if pics else domino(k, int(q.integers(1, 7)), int(q.integers(1, 7))); w, h = 150 * k, 300 * k; P(p, x0 + dx * i, y - h / 2, d=d + .0005 * i, lift=2, mv=topple(f'{t}+{step * i:.2f}', w, h, 52 if i < n - 1 else 88))

@@ -2,6 +2,10 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 28 Dec 2026
+- 01:45 UTC, Noor: 121 more films set to tonight's voices and sent to be drawn. noor-long: 17 Faith or Culture, 22 Real Life, The Last Days 13 to 22 (voice F deepened), 3 Little Lantern. noor-draw: 32 Creations of Allah, 32 You Asked, Say It Right (jazakallah, shahada, yarhamuk new; inshallah and quran again: `lev()` in sayit.js broke on a word of one sound, so inshallah came out too short). The 41 films among them with a verse are timed to Aaqib Azeez's free recording (CC0), the lines of the verse to his own words; they stay off the shelf until Sam says yes to him. You Asked "Why put your face on the floor?": nine mats in rows instead of one mat under the verse spoken to the Prophet. 5 Arabic takes were refused by the voice service and about 20 were heard wrong: said again in other spellings (jobs/35-arabic-again), all 71 Arabic takes go to the large listener (listen.json). Cost 0.
+- Noor covers: line-doubt, myth-crescent (sharp tips) and myth-moon made; post texts for say-quran, say-inshallah, kalima-ikhlas.
+
 ## 26 Dec 2026
 - Noor, One Line: the 20 films not drawn yet, and two drawn ones (line_traveller, line_brother), looked at before drawing. Windows have upright bars only (the bars of a full window make crosses, also in their shadow); line_hide shows a bicycle's crooked track in the snow instead of footprints under the Prophet's words; line_kin's door has no slit of light through its iron strap; line_mother opens close on the telephone and shows its lamp at the end. Old run 51879829361 cancelled (it was drawing them from the code of 26 Dec), all 22 sent again. line-doubt finished with sound, cover and post text. Cost: 0.
 - Noor voices: tonight's list of 1,010 lines for about 120 films recorded with the free voices (34-night-28-dec); The Story, three men behind a rock: the window of the old parents shows the town and the sunrise. Cost: 0.

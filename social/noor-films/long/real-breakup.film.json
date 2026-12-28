@@ -1,7 +1,7 @@
 {
 "film": "real-breakup",
 "fps": 24,
-"frames": 2233,
+"frames": 1601,
 "fade": 10,
 "shots": [
 {
@@ -12,137 +12,137 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 270
+"frames": 191
 },
 {
 "line": "She had been",
 "set": "r_palms:12",
 "scene": "r_palms",
 "shot": 12,
-"at": 11.05,
+"at": 7.74,
 "pos": 230,
-"first": 260,
-"frames": 181
+"first": 181,
+"frames": 114
 },
 {
 "line": "The Prophet, peace",
 "set": "r_palms:8",
 "scene": "r_palms",
 "shot": 8,
-"at": 18.156956521739133,
+"at": 12.090000000000002,
 "pos": 230,
-"first": 431,
-"frames": 123
+"first": 285,
+"frames": 93
 },
 {
 "line": "are you not",
 "set": "day",
 "scene": "r_town",
 "shot": 6,
-"at": 22.854782608695654,
+"at": 15.55,
 "pos": 230,
-"first": 544,
-"frames": 201
+"first": 368,
+"frames": 132
 },
 {
 "line": "And he said to",
 "set": "b_city:1",
 "scene": "b_city",
 "shot": 1,
-"at": 30.831304347826087,
+"at": 20.61,
 "pos": 230,
-"first": 735,
-"frames": 204
+"first": 490,
+"frames": 131
 },
 {
 "line": "No. I am",
 "set": "b_city:4",
 "scene": "b_city",
 "shot": 4,
-"at": 38.92260869565217,
+"at": 25.65,
 "pos": 230,
-"first": 929,
-"frames": 102
+"first": 611,
+"frames": 78
 },
 {
 "line": "Then I do not",
 "set": "shut",
 "scene": "house",
 "shot": 8,
-"at": 42.75086956521739,
+"at": 28.509999999999998,
 "pos": 230,
-"first": 1021,
-"frames": 110
+"first": 679,
+"frames": 84
 },
 {
 "line": "The best man",
 "set": "city",
 "scene": "b_city",
 "shot": 9,
-"at": 46.89913043478261,
+"at": 31.57,
 "pos": 230,
-"first": 1121,
-"frames": 193
+"first": 753,
+"frames": 110
 },
 {
 "line": "So stop looking",
 "set": "message",
 "scene": "ways",
 "shot": 2254,
-"at": 54.555652173913046,
+"at": 35.73,
 "pos": 230,
-"first": 1304,
-"frames": 160
+"first": 853,
+"frames": 129
 },
 {
 "line": "The Qur'an says:",
 "set": "rain",
 "scene": "ways",
 "shot": 2257,
-"at": 60.79304347826087,
+"at": 40.72,
 "pos": 230,
-"first": 1454,
-"frames": 262
+"first": 972,
+"frames": 192
 },
 {
 "line": "So cry.",
 "set": "on",
 "scene": "ways",
 "shot": 2252,
-"at": 71.29347826086956,
+"at": 48.300000000000004,
 "pos": 230,
-"first": 1706,
-"frames": 91
+"first": 1154,
+"frames": 76
 },
 {
 "line": "But stop following.",
 "set": "photo",
 "scene": "ways",
 "shot": 2255,
-"at": 74.68695652173913,
+"at": 51.06,
 "pos": 230,
-"first": 1787,
-"frames": 100
+"first": 1220,
+"frames": 98
 },
 {
 "line": "And if your",
 "set": "mum",
 "scene": "ways",
 "shot": 2256,
-"at": 78.4004347826087,
+"at": 54.690000000000005,
 "pos": 230,
-"first": 1877,
-"frames": 264
+"first": 1308,
+"frames": 188
 },
 {
 "line": "One person left.",
 "set": "tea",
 "scene": "life",
 "shot": 52,
-"at": 89.01565217391305,
+"at": 62.11000000000001,
 "pos": 230,
-"first": 2131,
-"frames": 102
+"first": 1486,
+"frames": 115
 }
 ],
 "words": [
@@ -151,175 +151,175 @@
 "text": "A grown man walked through the city, crying.",
 "sub": "كان رجل يطوف في طرقات المدينة وهو يبكي.",
 "at": 0.0,
-"secs": 3.828
+"secs": 3.24
 },
 {
 "kind": "line",
 "text": "The tears ran down into his beard.",
 "sub": "ودموعه تسيل على لحيته.",
-"at": 3.828,
-"secs": 3.393
+"at": 3.24,
+"secs": 2.3
 },
 {
 "kind": "line",
 "text": "Ahead of him walked the woman he loved.",
 "sub": "وأمامه تمشي المرأة التي يحبّها.",
-"at": 7.222,
-"secs": 3.828
+"at": 5.54,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "She had been his wife.",
 "sub": "كانت زوجته.",
-"at": 11.05,
-"secs": 2.524
+"at": 7.74,
+"secs": 1.22
 },
 {
 "kind": "line",
 "text": "She had the right to go. And she went.",
 "sub": "وكان لها أن تختار، فاختارت الرحيل.",
-"at": 13.574,
-"secs": 4.263
+"at": 8.96,
+"secs": 2.81
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, said to his uncle:",
 "sub": "قال النبي ﷺ لعمّه: يا عباس،",
-"at": 18.157,
-"secs": 4.698
+"at": 12.09,
+"secs": 3.46
 },
 {
 "kind": "line",
 "text": "are you not amazed how much he loves her,",
 "sub": "ألا تعجب من حبّ مغيث بريرة،",
-"at": 22.855,
-"secs": 4.263
+"at": 15.55,
+"secs": 2.42
 },
 {
 "kind": "line",
 "text": "and how much she cannot stand him?",
 "sub": "ومن بغض بريرة مغيثًا؟",
-"at": 27.118,
-"secs": 3.393
+"at": 17.97,
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "And he said to her: what if you took him back?",
 "sub": "ثم قال لها: لو راجعتِه؟",
-"at": 30.831,
-"secs": 5.133
+"at": 20.61,
+"secs": 3.08
 },
 {
 "kind": "line",
 "text": "She asked: is that an order?",
 "sub": "قالت: تأمرني؟",
-"at": 35.964,
-"secs": 2.959
+"at": 23.69,
+"secs": 1.96
 },
 {
 "kind": "line",
 "text": "No. I am only speaking up for him.",
 "sub": "قال: إنما أنا أشفع.",
-"at": 38.923,
-"secs": 3.828
+"at": 25.65,
+"secs": 2.86
 },
 {
 "kind": "line",
 "text": "Then I do not need him, she said.",
 "sub": "قالت: لا حاجة لي فيه.",
-"at": 42.751,
-"secs": 3.828
+"at": 28.51,
+"secs": 2.74
 },
 {
 "kind": "line",
 "text": "The best man in the city had asked for him.",
 "sub": "شفع له خير الناس.",
-"at": 46.899,
-"secs": 4.698
+"at": 31.57,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "And the answer was still no.",
 "sub": "وظلّ الجواب: لا.",
-"at": 51.597,
-"secs": 2.959
+"at": 33.97,
+"secs": 1.76
 },
 {
 "kind": "line",
 "text": "So stop looking for the perfect message.",
 "sub": "فلا تبحث عن الرسالة المثالية.",
-"at": 54.556,
-"secs": 3.393
+"at": 35.73,
+"secs": 2.46
 },
 {
 "kind": "line",
 "text": "A heart cannot be ordered.",
 "sub": "فالقلب لا يُؤمر.",
-"at": 57.949,
-"secs": 2.524
+"at": 38.19,
+"secs": 2.21
 },
 {
 "kind": "line",
 "text": "The Qur'an says: you may love a thing,",
 "sub": "يقول القرآن: وعسى أن تحبّوا شيئًا",
-"at": 60.793,
-"secs": 3.828
+"at": 40.72,
+"secs": 2.56
 },
 {
 "kind": "line",
 "text": "and it is bad for you.",
 "sub": "وهو شرّ لكم.",
-"at": 64.621,
-"secs": 2.959
+"at": 43.28,
+"secs": 1.74
 },
 {
 "kind": "line",
 "text": "God knows, and you do not know.",
 "sub": "والله يعلم وأنتم لا تعلمون.",
-"at": 67.58,
-"secs": 3.393
+"at": 45.02,
+"secs": 2.96
 },
 {
 "kind": "line",
 "text": "So cry. He did, in the street.",
 "sub": "فابكِ. لقد بكى هو في الطريق.",
-"at": 71.293,
-"secs": 3.393
+"at": 48.3,
+"secs": 2.76
 },
 {
 "kind": "line",
 "text": "But stop following. On the screen, too.",
 "sub": "لكن توقّف عن الملاحقة. وعلى الشاشة أيضًا.",
-"at": 74.687,
-"secs": 3.393
+"at": 51.06,
+"secs": 3.31
 },
 {
 "kind": "line",
 "text": "And if your thoughts turn dark, don't sit alone with them.",
 "sub": "وإن أظلمت أفكارك، فلا تبقَ معها وحدك.",
-"at": 78.4,
-"secs": 5.133
+"at": 54.69,
+"secs": 3.1
 },
 {
 "kind": "line",
 "text": "Wake somebody up.",
 "sub": "أيقظ أحدًا.",
-"at": 83.533,
-"secs": 1.654
+"at": 57.79,
+"secs": 1.22
 },
 {
 "kind": "line",
 "text": "Call a crisis line, or a doctor. Now.",
 "sub": "اتّصل بخطّ الدعم النفسي، أو بطبيب. الآن.",
-"at": 85.187,
-"secs": 3.828
+"at": 59.01,
+"secs": 3.1
 },
 {
 "kind": "line",
 "text": "One person left. You stay.",
 "sub": "رحل شخص واحد. أما أنت، فابقَ.",
-"at": 89.016,
-"secs": 2.524
+"at": 62.11,
+"secs": 3.09
 }
 ]
 }

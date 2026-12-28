@@ -1,6 +1,6 @@
 """You Asked: why take your shoes off? The mosque of mud and one question, the door today, the mosque of mud and palm branches, the question, the sole, the street, the valley (Qur'an 20:12, recited), the door again.   python3 shoes.py sheet out.jpg | out.mp4"""
 from paperprops import *
-begin('shoes', verse={6: dict(part='020012', a=.3, b=11.2, ar=['إِنِّىٓ أَنَا۠ رَبُّكَ', 'فَٱخْلَعْ نَعْلَيْكَ ۖ', 'إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًۭى'], en=['Indeed, I am your Lord, so remove', 'your sandals. Indeed, you are in', 'the sacred valley of Tuwa.'], ref="Qur'an 20:12")})
+begin('shoes', verse={6: dict(part='aaqib-020012', a=0.2, b=12.6, t=[0, 3.65, 5.96], ar=['إِنِّىٓ أَنَا۠ رَبُّكَ', 'فَٱخْلَعْ نَعْلَيْكَ ۖ', 'إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًۭى'], en=['Indeed, I am your Lord, so remove', 'your sandals. Indeed, you are in', 'the sacred valley of Tuwa.'], ref="Qur'an 20:12")})
 pr = lambda k=1., c='#8A5A34': group(300 * k, 230 * k, (shoe(150 * k, c, True), 92 * k, 115 * k), (shoe(150 * k, c, False), 200 * k, 115 * k))
 # 1. everybody's sandals move
 scene('DUNE'); P(torn(1010, 1060, SAND, 1., 10), 540, 1090, d=-.05); cs = ['#8A5A34', '#6E4326', '#A8653A', '#5F4A34']; [P(palmtree(k), x, y, d=-.03, mv=sway(1.2, 1.1, x)) for k, x, y in ((.8, 140, 930), (.7, 960, 960))]; P(mudmosque(False, 1.05), 550, 1010, d=-.02, lift=2); P(mudmosque(True, 1.0), 550, 870, d=-.019, lift=2)
