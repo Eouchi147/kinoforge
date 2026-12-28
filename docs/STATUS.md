@@ -2,14 +2,15 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 28 Dec 2026, 16:30 UTC.
+State 28 Dec 2026, 16:40 UTC.
+- **Say It Right (Arabic pronunciation) is dropped by Sam (28 Dec): draw, record and post nothing of it;** its texts lie in `social/noor-launch/dropped/`.
 - Posting: one approved film a day, `social/noor-launch/manifest.json`; the calendar in `captions/` is set to 24 Mar 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec after eight clean private tests; YouTube blocked the others. The 38 approved films with a verse stay `held:` until their new picture is drawn and looked at; a finished film over a minute goes through `noor-launch/private.json` first.
-- Finished with sound: The Story 36, Say It Right 12, Creations of Allah (new) 10, The Names 28, Tonight's Juz 29, Myth or Truth 33 and the older ones of the other series. Sam marks them on five films pages.
+- Finished with sound: The Story 36, Creations of Allah (new) 10, The Names 28, Tonight's Juz 29, Myth or Truth 33 and the older ones of the other series. Sam marks them on five films pages.
 - The Story: the painted storybook look (`social/noor-tales/`) is approved by Sam (28 Dec); the old engraved films are refused and never posted. All 40 scripts are written in the clear way and the pictures of all 40 are drawn, covers and sound plans are ready; their voices wait for the free limit of 29 Dec, their verses for the reciter test (`tale.py` lays Aaqib Azeez now).
 - Clear telling: 284 scripts rewritten on 28 Dec (names for everybody), also 15 films of The Thread; 1,246 narrated parts must be recorded again (`social/noor-films/clear/todo.json`), so the finished films of those scripts keep the old words until then. Ten approved films without a recitation are planned for 10 to 23 Jan.
 - Verses: every verse on screen was heard against its recitation on 28 Dec; all films with a verse stand on Aaqib Azeez.
 - Being drawn: The Cave (noor-3d, and Sam's Mac), One Line 22 (noor-3d), Little Lantern, Made by Muslims, Small World (noor-long; 52 more shorts wait for the new recordings), corrected older films (noor-draw), 311 verse reels with one corrected sign (noor-verses).
-- Voices: job 34 is recorded. 121 films timed to it and sent to be drawn (noor-long 52, noor-draw 69). Left: Say It Right eid, ha, ibrahim, inna, khadijah, mashallah, qaf, ramadan, salah, subhanallah, ayn, dad, Kalima falaq and The Thread zubaydah wait for better Arabic takes (job 35). The ten Say It Right films with lines about the Prophet got new pictures (28 Dec); job 35 (26 Arabic lines again) waits for the free limit of 29 Dec.
+- Voices: job 34 is recorded. 121 films timed to it and sent to be drawn (noor-long 52, noor-draw 69). Kalima falaq and The Thread zubaydah wait for a better Arabic take (four lines, in job 36 on 29 Dec, 00:06 UTC, with 931 lines of The Story, The Cave, Real Life, The Last Days, Faith or Culture).
 - Long Ramadan films: living look approved 26 Dec; trailer approved for 25 Jan, on the shelf with its new recited word; The Cave 6 Feb, The Road 14 Feb, The Wells of Badr 23 Feb, The Night of Decree 27 Feb, the Eid film 9 Mar. All places built; drawing in that order.
 - Window bars: one bar or upright bars only (a full grid makes crosses, also in its shadow).
 - Older lines of this section: `git show 459f3702:docs/STATUS.md`.
