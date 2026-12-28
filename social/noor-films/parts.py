@@ -1,6 +1,7 @@
 """Draw a film again only where it changed: the rest comes from the file that is already in the release. Writes parts/<engine>-<film>.json, which draw.sh reads.
 parts.py story <film> <commit the old one was drawn from> [changed pictures, counted from 0: 3,7] [old file]   (pictures whose length changed, a verse with another reciter, are found by themselves)
-parts.py warp <engine> <film> <old file in the release> [seconds that changed too, in the new time: 12.5-15,40-41]   (the film waits for the reciter: warp/<engine>-<film>.json)"""
+parts.py warp <engine> <film> <old file in the release> [seconds that changed too, in the new time: 12.5-15,40-41]   (the film waits for the reciter: warp/<engine>-<film>.json)
+parts.py again <engine> <film> <file with its folder> <seconds, as above>   (same length, only these seconds drawn again; the file is the one in the release)"""
 import sys, json, subprocess, os
 H = os.path.dirname(os.path.abspath(__file__)); a = sys.argv[1:]; M = 1.4  # a picture runs into the next one for about a second
 def write(name, frm, fps, n, old_n, new, back):  # new: stretches of seconds to draw; back(frame) -> frame of the old film
@@ -24,6 +25,9 @@ if a[0] == 'story':
     def back(n):
         k = max(i for i in range(len(w) - 1) if w[i] * 24 <= n + .01); return min(round(O['end'] * 24) - 1, n - round((w[k] - o[k]) * 24))
     write('story-' + f, a[4] if len(a) > 4 else f'drawn-story-{f}.mp4', 24, round(N['end'] * 24), round(O['end'] * 24), [(w[k] - M, w[k + 1] + M) for k in ch], back)
+elif a[0] == 'again':
+    r, n = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=r_frame_rate,nb_frames', '-of', 'csv=p=0', a[3]], capture_output=True, text=True, check=True).stdout.strip().strip(',').split(',')[:2]
+    write(f'{a[1]}-{a[2]}', os.path.basename(a[3]), round(eval(r)), int(n), int(n), [tuple(map(float, x.split('-'))) for x in a[4].split(',')], lambda q: q)
 else:
     e, f, frm = a[1:4]; fps = 24 if e in ('montage', 'story', 'window', 'thread', 'comic', 'manual') else 30; W = json.load(open(f'{H}/warp/{e}-{f}.json')); L, o0 = W['warp'], float(json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=nb_frames', '-of', 'json', frm if os.path.exists(frm) else f'https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/{frm}'], capture_output=True, text=True).stdout)['streams'][0]['nb_frames'])
     d = L[-1][0] - L[-1][1]; n = round(o0 + d * fps); V = [(L[i][0], L[i + 1][0]) for i in range(len(L) - 1) if abs((L[i + 1][0] - L[i][0]) - (L[i + 1][1] - L[i][1])) > .002]  # the stretches with another pace: the verses (in 'creations' the reciter's name stays a moment longer)

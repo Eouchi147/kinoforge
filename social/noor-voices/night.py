@@ -1,5 +1,5 @@
 """One night of recording: every line of the approved scripts that has no take yet, in the order below, up to a limit (the free models answer 1,000 requests a day, shared with another project; they start again at 00:00 UTC).
-Usage: python3 night.py <out.json> [limit 600]. The words come from ../noor-films/scripts/<film>.json, so a correction made there is what gets recorded. Pushing the result as jobs/<name>.json starts the recording."""
+Usage: python3 night.py <out.json> [limit 600] [films.txt: only these films, in this order]. The words come from ../noor-films/scripts/<film>.json, so a correction made there is what gets recorded. Pushing the result as jobs/<name>.json starts the recording."""
 import glob, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); S = H + '/../noor-films/scripts/'; lim = int(sys.argv[2]) if len(sys.argv) > 2 else 600
 WHO = dict(asked='d', culture='d', say='d', lantern='d', real='d', creations='a', myth='a', juz='a', made='f', days='f', names='f', story='f', film='f', kalima='weston', line='f', how='a', world='a', thread='d', choice='d')
@@ -29,22 +29,28 @@ def lines(f):  # the narrator's beat is one take; where an Arabic speaker comes 
             else: cur.append(l[0])
         if cur: out.append((who, d['lang'], ' '.join(cur)))
     return [(f'{f}-f{i:02d}', *x) for i, x in enumerate(out)]
+def film(f): return [(f'{f}-{i:03d}', 'f', 'en', ' '.join(l[0] for l in b)) for i, b in enumerate(json.load(open(S + f + '.json'))['beats'])]  # the long films: one take a beat, three digits
+def tale(f): return [(t.replace('story-', 'tale-', 1), v, g, s) for t, v, g, s in lines(f)]  # The Story in its storybook look has its own takes; the old ones belong to the refused films
+# names the English voices would read as another word, spelled for the voice only (28 Dec 2026)
+SAID = dict(Khidr='Khidder', Hud='Hood', Aad='Aahd', Thamud='Thamood', Taif='Taa-if', Job='Jobe', Umm='Oom', Jafar='Jaafar', Salih='Saalih', Uhud='Oohud', Salman='Salmaan', Suraqa='Suraaqa', Suraqah='Suraaqa', Thumama='Thumaama', Thumamah='Thumaama', Jabir='Jaabir', Sufyan='Sufyaan', Hakim='Hakeem', Mughith='Mugheeth', Masud='Masood', Dimam='Dimaam', Amr='Ahmr', Usamah='Usaamah', Umamah='Umaamah', Dhul='Thul', Waraqah='Waraaqah', Yasar='Yasaar')
+said = lambda x: re.sub(r'\b(' + '|'.join(SAID) + r')\b', lambda m: SAID[m[1]], x)
 def long(f):  # the long films are cut finer, in their own jobs
     J = json.load(open(H + '/jobs/20-films-rest.json')); J2 = json.load(open(H + '/jobs/25-shorts-two.json')); T = {**J['texts'], **J2['texts']}; return [(t, 'f', 'en', T[t]['text']) for t in sorted(T) if re.fullmatch(f + r'-\d+', t)]
 sys.path.insert(0, H + '/../noor-window'); import duas  # Say This: the Arabic speaker reads the whole prayer once; verses are left to a real reciter
 MORE.update({i: [(i, 'weston', 'ar', ' '.join(d['rows']))] for i, d in duas.ALL.items() if not d['verse']}); ORDER = list(MORE) + [f for f in ORDER if f not in MORE]
 SKIP = {'say-inna-f08', 'say-dad-f10'}  # verses: a real reciter reads them
+if len(sys.argv) > 3: ORDER = open(sys.argv[3]).read().split(); MORE = {}
 have = lambda t, v: os.path.exists(f'{H}/takes/{t}__{v}.json')
 do, texts, n, left = [], {}, {}, []
 for f in ORDER:
-    L = MORE[f] if f in MORE else long(f) if f == 'film-badr' else names(f) if f.startswith('names-') else lines(f)
+    L = MORE[f] if f in MORE else tale(f) if f.startswith('story-') and len(sys.argv) > 3 else film(f) if f.startswith('film-') and len(sys.argv) > 3 else long(f) if f == 'film-badr' else names(f) if f.startswith('names-') else lines(f)
     for t, v, lang, s in L:
         if t in SKIP: continue
         if have(t, v):
             if json.load(open(f'{H}/takes/{t}__{v}.json'))['text'].strip() == s.strip(): continue
             print('said differently before, again:', t)
         if len(do) >= lim: left += [f]; break
-        do.append([v, t]); texts[t] = {'text': s, 'lang': lang}; n[f] = n.get(f, 0) + 1
+        do.append([v, t]); texts[t] = {'text': s, 'lang': lang, **({'said': said(s)} if lang == 'en' and said(s) != s else {})}; n[f] = n.get(f, 0) + 1
 # words the Arabic speaker got wrong once: the same text, spelled in other ways for the voice; the best one is chosen by listening (noor-listen) and copied over the first
 ALT = {'kalima-dua-f05': ['هَمْسَة، تَكْفِي.', 'هَمسَةٌ واحِدَةٌ تَكْفِي.'], 'kalima-tawakkul-f02': ['احْذِفْ حَرْفًا وَاحِدًا، يَتَغَيَّرِ الْمَعْنَى. اَلتَّوَكُّلْ.', 'احذف حرفًا واحدًا، يتغيّر المعنى. التوكّل.'], 'names-hadi-ar': ['اَلْهَادِي.', 'الهادي'], 'names-wasi-ar': ['اَلْوَاسِعْ.', 'الواسع'], 'names-hakim-ar': ['اَلْحَكِيمْ.', 'الحكيم'], 'thread-zubaydah-ar': ['زُبَيْدَة.', 'زبيدة'], 'dua-heart': ['يَا مُقَلِّبَ الْقُلُوبْ، ثَبِّتْ قَلْبِي عَلَى دِينِكْ.', 'يا مقلّب القلوب، ثبّت قلبي على دينك'], 'kalima-subhan-f07': ['فَإِذَا ثَقُلَتْ عَلَيْكَ الْأَيَّامُ، قُلْهَا، وَاطْفُو.']}
 for t, L in ALT.items():

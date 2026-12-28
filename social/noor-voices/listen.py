@@ -11,6 +11,7 @@ if J.get('takes') and J['takes'][sh::n]:  # our own Arabic takes heard again by 
     for t in J['takes'][sh::n]:
         S, _ = M.transcribe(decode_audio(f'{H}/takes/{t}.mp3'), language='ar', word_timestamps=True, beam_size=5); R[t] = [[round(w.start, 2), round(w.end, 2), w.word.strip()] for s in S for w in s.words]; print(t, ' '.join(w[2] for w in R[t]), flush=True)
     json.dump(R, open(f'{H}/heard/takes-{J["name"]}-{sh}.json', 'w'), ensure_ascii=False)
+A = {}  # {"verses": [...], "name": "ayyub"}: many verses go into one file, heard/verses-<name>-<shard>.json
 for v in J.get('verses', [])[sh::n]:
     v, part = (v + ':').split(':')[:2]; x, y = (float(k) for k in part.split('-')) if part else (0, 1e4)
     who, num = v.split('-') if '-' in v else ('hudhaify', v); f = f'/tmp/{v}.mp3'
@@ -18,4 +19,5 @@ for v in J.get('verses', [])[sh::n]:
         for k in num.split('+'):
             n = sum(AYAHS[:int(k[:3]) - 1]) + int(k[3:]); q = urllib.request.Request(f'https://cdn.islamic.network/quran/audio/{64 if who == "hudhaify" else 128}/ar.{who}/{n}.mp3', headers={'User-Agent': 'Mozilla/5.0'}); F.write(urllib.request.urlopen(q, timeout=60).read())
     S, _ = M.transcribe(decode_audio(f)[int(x * 16000):int(y * 16000)], language='ar', word_timestamps=True, beam_size=5); W = [[round(w.start + x, 2), round(w.end + x, 2), w.word.strip()] for s in S for w in s.words]
+    if J.get('name'): A[v] = W; json.dump(A, open(f'{H}/heard/verses-{J["name"]}-{sh}.json', 'w'), ensure_ascii=False); print(v, len(W), flush=True); continue
     json.dump(W, open(f'{H}/heard/{v}{f"-{x:g}" if part else ""}.json', 'w'), ensure_ascii=False); print(v, part, W)

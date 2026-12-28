@@ -45,8 +45,7 @@ def pillow(p, t, P):
         for u in (.16, .5, .84): x = 150 + 760 * u; p.line(bez((x, 828 - 14 * np.sin(np.pi * u)), (x + 8, 1050), (x - 4, 1280 + 12 * np.sin(np.pi * u))), 26, hexa('#C5CBE0')); p.line(bez((x, 828 - 14 * np.sin(np.pi * u)), (x + 8, 1050), (x - 4, 1280 + 12 * np.sin(np.pi * u))), 5, SAGE)
         p.line(q, 8); [p.line(bez((x, y), (x + s * 40, y + v * 26), (x + s * 96, y + v * 30)), 4, hexa('#8D95B8')) for x, y, s, v in ((160, 850, 1, 1), (902, 846, -1, 1), (912, 1256, -1, -1), (152, 1262, 1, -1))]
     cushion(p); k = .30 + .52 * n; dim(p, 704, k); x = float(np.interp(t, [0, a2 - .2, d + .5], [300, 380, 980])); m = .34 * (1 - .75 * n)
-    for i in range(3):  # the window's light: two bars each way
-        for j in range(3): X, Y = x - 330 + i * 150 + j * 34, 1010 + j * 196; q = [(X, Y), (X + 132, Y - 14), (X + 164, Y + 166), (X + 32, Y + 180)]; poly(p, q, hexa('#DCE8FF'), 0, m)
+    for i in range(3): X, Y = x - 330 + i * 150, 1010; poly(p, [(X, Y), (X + 132, Y - 14), (X + 228, Y + 558), (X + 96, Y + 572)], hexa('#DCE8FF'), 0, m)  # the window's light: upright bars only
     if t > a1 + .3 and t < a2 + .2: [p.line(ring(c, 118, -90, 270, 60, 210), 9, GOLD, cl(t, a1 + b, a1 + b + .5), alpha=1 - cl(t, a2 - .1, a2 + .2)) for c, b in (((652, 1450), 1.7), ((474, 1450), 3.0))]
     S.words(p, t, 236, src='white thread is clear' if a1 - .1 < t < a2 - .1 else 'two threads', bottom=650)
 def light(p, t, P):

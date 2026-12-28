@@ -1,0 +1,41 @@
+# film | background and its tune | sounds: sound:beat.line:word[#which one][+seconds]. Three or four a film, each another one, each at something you see. Check: python3 cues.py [film...]
+archers | strings 1 | page:2.1:protect cup:4.1:things air:8.0:horsemen songbird:11.1:way
+ark | voices 1 | click:2.1:ship drip:3.0:sky air:7.0:wave colour:8.1:rest
+ayyub | strings 2 | colour:0.0:sky drip:4.1:water songbird:5.1:again cup:7.0:clothes
+basket | strings 3 | drip:5.0:go click:6.0:opened colour:9.1:arms
+bedouin | strings 2 | cup:7.0:bucket drip:7.1:floor songbird:9.1:easy
+bilal | voices 2 | air:2.0:sun colour:5.0:free songbird:8.0:morning
+boat | strings 1 | air:3.0:sea click:4.0:plank drip:4.1:hole colour:9.0:saved
+ditch | voices 3 | air:4.1:shook drip:5.1:turned click:8.1:arrow
+elephant | voices 1 | air:6.1:knelt flutter:8.0:birds tick:8.1:stones
+fire | voices 2 | click:4.0:broke swirl:8.0:fire songbird:10.0:safe
+garden | strings 3 | drip:1.1:river air:7.1:ground songbird:11.0:home
+gold | strings 2 | click:0.0:keys colour:4.0:riches air:6.0:opened songbird:9.1:own
+guests | strings 1 | click:0.0:house cup:3.0:food songbird:9.0:birth
+harvest | strings 3 | songbird:1.1:ripe swirl:3.1:disaster colour:10.1:green
+hundred | voices 3 | cup:6.1:food swirl:8.1:joined songbird:10.1:wake
+hunter | strings 1 | air:5.1:dust cup:8.0:food page:9.1:letter
+idols | strings 2 | tick:5.0:Four air:8.1:left songbird:9.1:Isaac
+joseph | strings 3 | drip:0.0:well click:5.0:locked flutter:5.1:tore colour:10.1:see
+king | voices 1 | cup:0.0:presents air:1.1:sea click:10.0:stick songbird:11.1:safe
+log | strings 1 | drip:0.0:sea cup:6.1:inside click:9.0:open page:9.1:letter
+makkah | voices 2 | click:4.1:door swirl:7.1:struck colour:9.0:forgave
+ninety | voices 3 | air:7.0:walk tick:9.0:measure colour:11.0:forgave
+pot | strings 2 | cup:0.1:said songbird:1.1:ago click:9.1:two
+prisoner | strings 2 | click:2.1:tied drip:7.1:water songbird:10.0:back
+queen | voices 1 | flutter:0.0:letter page:3.0:letter drip:7.1:water colour:9.0:sun
+rock | voices 2 | air:2.0:mountain cup:4.0:milk songbird:8.1:animals colour:10.0:away
+salman | strings 3 | air:2.1:ran songbird:7.0:palm cup:8.0:food
+shecamel | voices 3 | drip:4.0:well cup:7.1:wells songbird:10.0:animals
+shoes | voices 1 | air:1.1:cold songbird:9.0:mosque colour:8.1:road
+sleepers | voices 2 | colour:5.0:sun tick:8.0:coin cup:9.0:seller
+stars | strings 1 | tick:2.0:star swirl:4.0:moon colour:6.0:sun
+stone | strings 2 | drip:2.1:handful air:5.0:Goliath songbird:10.1:walk
+sweeper | strings 3 | air:0.0:sweep songbird:1.0:Madinah colour:7.1:broom
+taif | voices 3 | air:4.0:cloud swirl:6.1:close colour:9.0:Muslims
+thawr | voices 1 | page:2.0:Madinah cup:3.1:milk tick:5.1:feet songbird:9.1:joy
+three | strings 1 | swirl:3.0:wanted songbird:4.0:animals colour:9.0:sight
+treasure | strings 2 | click:4.1:straight cup:6.1:treasure songbird:8.0:grow
+trench | strings 3 | tick:2.1:stone cup:3.1:barley swirl:4.0:pot songbird:9.0:full
+wind | voices 2 | air:4.0:wind drip:9.0:rain songbird:10.1:gift
+zakariya | voices 3 | click:1.0:carpenter cup:3.0:food songbird:9.0:born
