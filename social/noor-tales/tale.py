@@ -1,5 +1,5 @@
 """The Story in its new look, the times of a film: python3 tale.py pot [-v]. Words from ../noor-films/scripts/story-<film>.json, lengths from the real takes (voice f made deeper, __fd) or by guess until they are recorded; run it again after recording and the film moves by itself (the last line of -time.js says how many lines are recorded; the farm draws only complete films).
-A verse (script: verses) comes after its beat with nothing but the recitation: files $RECITE/<reciter>-SSSAAA.mp3|flac (reciter: env RECITER, first ayyub); in the film it is VERSE = {a, d, ar, en, ref, by}. "// verse 1.2" in <film>.js = seconds of quiet before it.
+A verse (script: verses) comes after its beat with nothing but the recitation: files $RECITE/<reciter>-SSSAAA.mp3|flac (reciter: env RECITER, first aaqib); in the film it is VERSE = {a, d, ar, en, ref, by}. "// verse 1.2" in <film>.js = seconds of quiet before it.
 Writes <film>-time.js and <film>.html; -v prints the line for the voice track. In <film>.js: // pause {"3": 1.2} = more silence after a beat."""
 import json, os, re, subprocess, sys
 H = os.path.dirname(os.path.abspath(__file__)); D = H + '/../noor-voices/takes'; F = sys.argv[1]; J = json.load(open(f'{H}/../noor-films/scripts/story-{F}.json')); src = open(f'{H}/{F}.js').read() if os.path.exists(f'{H}/{F}.js') else ''
@@ -8,7 +8,7 @@ def times(tok, w, d):
     if len(w) == len(tok): return [x[0] for x in w]
     q = [max(1, len(x.strip('.,:?!'))) + .8 + (2.6 if x[-1] in '.?!:' else 1.2 if x[-1] == ',' else 0) for x in tok]; z = sum(q); u = [sum(q[:i]) / z for i in range(len(q))]
     return [min(w, key=lambda x: abs(x[0] - v * d))[0] for v in u] if w else [v * d for v in u]
-WHO = {'ayyub': 'Muhammad Ayyub', 'aaqib': 'Aaqib Azeez'}; R = os.environ.get('RECITER', 'ayyub'); RD = os.environ.get('RECITE', '/mnt/project-files/video-series/recitation'); V = (J.get('verses') or [None])[0]; VT = None; rec = []
+WHO = {'ayyub': 'Muhammad Ayyub', 'aaqib': 'Aaqib Azeez'}; R = os.environ.get('RECITER', 'aaqib'); RD = os.environ.get('RECITE', '/mnt/project-files/video-series/recitation'); V = (J.get('verses') or [None])[0]; VT = None; rec = []
 def files(ref):
     a, b = ref.split()[-1].split(':'); q = b.split('-'); return [next((f for x in ('mp3', 'flac') if os.path.exists(f := f'{RD}/{R}-{int(a):03d}{n:03d}.{x}')), None) for n in range(int(q[0]), int(q[-1]) + 1)]
 def length(f): return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True, check=True).stdout)

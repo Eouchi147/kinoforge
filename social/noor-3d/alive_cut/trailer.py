@@ -4,14 +4,14 @@ W = work folder, C = folder with the drawn scenes (<scene>.mp4), R = the two map
 import glob, json, math, os, subprocess, sys
 import numpy as np, cv2
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import cut; from cut import FPS, S, TK
-TALL = bool(os.environ.get('TALL')); B_ = '/home/user/build/trailer/'; W = os.environ.get('W', B_ + ('tall/work/' if TALL else 'work/')); C = os.environ.get('C', B_ + ('tall/' if TALL else '')); R = os.environ.get('R', B_ + ('tall/roads/' if TALL else 'roads/')); PW, PH = (1080, 1920) if TALL else (1920, 1080); REC = '/mnt/project-files/video-series/recitation/husary-096001.mp3'
+TALL = bool(os.environ.get('TALL')); B_ = '/home/user/build/trailer/'; W = os.environ.get('W', B_ + ('tall/work/' if TALL else 'work/')); C = os.environ.get('C', B_ + ('tall/' if TALL else '')); R = os.environ.get('R', B_ + ('tall/roads/' if TALL else 'roads/')); PW, PH = (1080, 1920) if TALL else (1920, 1080); REC = '/mnt/project-files/video-series/recitation/aaqib-096001.flac'
 # first frame on the timeline, scene, first frame of the scene, how many frames it melts in from the picture before
 EDL = [(0, 'alive_night', 0, 0), (33, 'alive_lane', 0, 0), (76, 'alive_read', 0, 7), (110, 'roads', 0, 8), (152, 'alive_hunt', 0, 0), (184, 'alive_hunt', 42, 0), (216, 'alive_mouth', 0, 0), (314, 'alive_wells', 0, 0), (362, 'roads', 48, 0), (404, 'alive_army', 0, 0), (452, 'alive_wells', 90, 8), (541, 'alive_street', 0, 6), (623, 'alive_court', 0, 0),
        (687, 'alive_lane', 45, 0), (698, 'alive_hunt', 30, 0), (710, 'alive_wells', 49, 0), (721, 'alive_street', 84, 0), (733, 'alive_page', 0, 0), (784, 'alive_page', 51, 0)]
 EDL = [(a, n.replace('alive_', 'tall_') if TALL else n, i, m) for a, n, i, m in EDL]
 END = 1040; f2 = lambda f: f / FPS
 VOICE = [('film-trailer-000__fd', 0.), ('film-trailer-001__fd', 4.451), ('film-trailer-002__fd', 13.089), ('film-trailer-003__fd', 22.48), ('film-trailer-004__fd', 28.574), ('film-trailer-005__fd', 34.009)]
-READ = (.24, 1.40, 3.34)  # the reciter (al-Husary, 96:1), the first word alone: from, to, where it stands
+READ = (.24, 1.32, 3.34)  # the reciter (Aaqib Azeez, 96:1), the first word alone: from, to, where it stands
 LINES = [(.25, 1.75, 'It started in the dark.', 'بدأت في الظلام.'), (1.98, 3.16, 'With one word.', 'بكلمة واحدة.'), (4.66, 7.55, 'Then came a road, with a price on every step.', 'ثم جاء طريق، وعلى كل خطوة ثمن.'), (7.88, 10.5, 'And a small cave, where one of them whispered:', 'وغار صغير، همس فيه أحدهما:'), (10.75, 12.7, 'they will see us.', 'سيبصروننا.'), (13.25, 15.02, 'Then three hundred tired people,', 'ثم ثلاثمئة متعبون،'), (15.10, 17.02, 'in their very first Ramadan,', 'في أول رمضان لهم،'), (17.18, 18.72, 'stood in front of an army.', 'وقفوا أمام جيش.'), (18.90, 21.9, 'And one of them prayed, until his cloak fell.', 'ودعا النبي ﷺ حتى سقط رداؤه.'), (22.68, 25.75, 'And a night that is worth more than your whole life.', 'وليلة خير من عمرك كله.'), (26.02, 28.1, 'It is coming back.', 'إنها عائدة.'), (30.78, 33.3, 'It is how these words reached you.', 'كيف وصلت إليك هذه الكلمات.'), (34.2, 35.25, 'This Ramadan.', 'في رمضان.'), (35.33, 37.2, 'Turn off the light.', 'أطفئ النور.')]
 CUES = [(6.02, 'tick'), (20.45, 'flutter'), (36.93, 'click')]
 def plan():

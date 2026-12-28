@@ -138,11 +138,14 @@ def words(img, t):
         f = ImageFont.truetype(BR, size); f.set_variation_by_axes([{b'Weight': wt, b'Width': 100}.get(x['name'], min(size, 96)) for x in f.get_variation_axes()]); l = Image.new('L', (W, size * 2)); D = ImageDraw.Draw(l); parts = [(w, ImageFont.truetype(str(H / '../noor-story/Amiri-Bold.ttf'), int(size * 1.12)) if w == 'ﷺ' else f) for w in s.replace('ﷺ', '|ﷺ|').split('|') if w]; x = W / 2 - sum(g.getlength(w) for w, g in parts) / 2
         for w, g in parts: D.text((x, size), w, font=g, fill=255, anchor='lm'); x += g.getlength(w)
         m = np.array(l, f32)[..., None] / 255 * al; q = np.s_[y - size:y + size]; sh = cv2.GaussianBlur(m[..., 0], (0, 0), 14)[..., None]; img[q] = img[q] * (1 - .55 * np.clip(sh * 1.8, 0, 1)); img[q] = img[q] * (1 - m) + np.array(c, f32) / 255 * m
+    def arabic(s, y, size, al, c=(248, 242, 229)):  # words of a verse that are heard but not written on the glass
+        f = ImageFont.truetype(str(H / '../noor-kalima/AmiriQuran-Regular.ttf'), int(size * 1.15)); l = Image.new('L', (W, size * 5)); ImageDraw.Draw(l).text((W / 2, size * 3), s, font=f, fill=255, anchor='ms', direction='rtl', language='ar'); m = np.array(l, f32)[..., None] / 255 * al
+        q = np.s_[y - size * 3 - 20:y + size * 2 - 20]; sh = cv2.GaussianBlur(m[..., 0], (0, 0), 14)[..., None]; img[q] = img[q] * (1 - .55 * np.clip(sh * 1.8, 0, 1)); img[q] = img[q] * (1 - m) + np.array(c, f32) / 255 * m
     for e in F['say']:
         t0, t1, s = e[:3]; al = float(ease((t - t0) / .3) * ease((t1 - t) / .25))
         if al > 0:
             L = s.split('|'); y = e[4] if len(e) > 4 else 1440; z = e[5] if len(e) > 5 else 58; h = round(z * 1.276)
-            for i, l in enumerate(L): put(l, y + h * i + int(16 * (1 - ease((t - t0) / .4))), z, al)
+            for i, l in enumerate(L): (arabic if l[0] > '\u0600' else put)(l, y + h * i + int(16 * (1 - ease((t - t0) / .4))), z, al)
             if len(e) > 3 and e[3]: put(e[3], y + 20 + h * len(L), 36, al * .92, 500)
     if 'end' in F and t > F['end']:
         al = float(ease((t - F['end']) / .7)); img *= 1 - (.22 if DUSK else .45) * al; h, w = LOGO.shape[:2]; y, x = 760, (W - w) // 2; a = LOGO[..., 3:] * al; img[y:y + h, x:x + w] = img[y:y + h, x:x + w] * (1 - a) + LOGO[..., :3] * a; put('noorcodex.com', 1130, 46, al, 600)

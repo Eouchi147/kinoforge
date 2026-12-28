@@ -1,7 +1,7 @@
 {
 "film": "real-unanswered",
 "fps": 24,
-"frames": 2113,
+"frames": 2163,
 "fade": 10,
 "shots": [
 {
@@ -112,16 +112,16 @@
 "at": 27.4,
 "pos": 230,
 "first": 653,
-"frames": 422
+"frames": 472
 },
 {
 "line": "Old, tired, still",
 "set": "bark",
 "scene": "life",
 "shot": 98,
-"at": 44.589999999999996,
+"at": 46.660000000000004,
 "pos": 230,
-"first": 1065,
+"first": 1115,
 "frames": 74
 },
 {
@@ -129,9 +129,9 @@
 "set": "bud",
 "scene": "life",
 "shot": 86,
-"at": 47.269999999999996,
+"at": 49.34,
 "pos": 230,
-"first": 1129,
+"first": 1179,
 "frames": 98
 },
 {
@@ -139,9 +139,9 @@
 "set": "opens",
 "scene": "life",
 "shot": 87,
-"at": 50.9,
+"at": 52.970000000000006,
 "pos": 230,
-"first": 1217,
+"first": 1267,
 "frames": 53
 },
 {
@@ -149,9 +149,9 @@
 "set": "desert:12",
 "scene": "desert",
 "shot": 12,
-"at": 52.699999999999996,
+"at": 54.77,
 "pos": 230,
-"first": 1260,
+"first": 1310,
 "frames": 65
 },
 {
@@ -159,9 +159,9 @@
 "set": "empty",
 "scene": "life",
 "shot": 89,
-"at": 54.989999999999995,
+"at": 57.06,
 "pos": 230,
-"first": 1315,
+"first": 1365,
 "frames": 64
 },
 {
@@ -169,9 +169,9 @@
 "set": "gate",
 "scene": "b_city",
 "shot": 0,
-"at": 57.23,
+"at": 59.300000000000004,
 "pos": 230,
-"first": 1369,
+"first": 1419,
 "frames": 76
 },
 {
@@ -179,9 +179,9 @@
 "set": "three",
 "scene": "life",
 "shot": 90,
-"at": 60.01,
+"at": 62.080000000000005,
 "pos": 230,
-"first": 1435,
+"first": 1485,
 "frames": 116
 },
 {
@@ -189,9 +189,9 @@
 "set": "key",
 "scene": "life",
 "shot": 91,
-"at": 64.39999999999999,
+"at": 66.47,
 "pos": 230,
-"first": 1541,
+"first": 1591,
 "frames": 47
 },
 {
@@ -199,9 +199,9 @@
 "set": "kept",
 "scene": "life",
 "shot": 92,
-"at": 65.94,
+"at": 68.01,
 "pos": 230,
-"first": 1578,
+"first": 1628,
 "frames": 80
 },
 {
@@ -209,9 +209,9 @@
 "set": "arrow",
 "scene": "life",
 "shot": 93,
-"at": 68.86,
+"at": 70.93,
 "pos": 230,
-"first": 1648,
+"first": 1698,
 "frames": 108
 },
 {
@@ -219,9 +219,9 @@
 "set": "many",
 "scene": "life",
 "shot": 94,
-"at": 72.97,
+"at": 75.04,
 "pos": 230,
-"first": 1746,
+"first": 1796,
 "frames": 83
 },
 {
@@ -229,9 +229,9 @@
 "set": "more",
 "scene": "above",
 "shot": 1,
-"at": 76.01,
+"at": 78.08000000000001,
 "pos": 230,
-"first": 1819,
+"first": 1869,
 "frames": 80
 },
 {
@@ -239,9 +239,9 @@
 "set": "roots",
 "scene": "life",
 "shot": 95,
-"at": 78.92999999999999,
+"at": 81.0,
 "pos": 230,
-"first": 1889,
+"first": 1939,
 "frames": 91
 },
 {
@@ -249,9 +249,9 @@
 "set": "up",
 "scene": "life",
 "shot": 96,
-"at": 82.28999999999999,
+"at": 84.36,
 "pos": 230,
-"first": 1970,
+"first": 2020,
 "frames": 61
 },
 {
@@ -259,9 +259,9 @@
 "set": "tonight",
 "scene": "life",
 "shot": 97,
-"at": 84.42999999999999,
+"at": 86.5,
 "pos": 230,
-"first": 2021,
+"first": 2071,
 "frames": 92
 }
 ],
@@ -341,7 +341,7 @@
 "text": "@verse 19:4",
 "sub": "19:4",
 "at": 27.4,
-"secs": 16.87,
+"secs": 18.94,
 "starts": [
 0.7
 ]
@@ -350,105 +350,105 @@
 "kind": "line",
 "text": "Old, tired, still waiting.",
 "sub": "شيخ، متعب، ما زال ينتظر.",
-"at": 44.59,
+"at": 46.66,
 "secs": 2.68
 },
 {
 "kind": "line",
 "text": "And he says: You have never let me down.",
 "sub": "ويقول: ما خيّبتني قطّ.",
-"at": 47.27,
+"at": 49.34,
 "secs": 3.31
 },
 {
 "kind": "line",
 "text": "And God gave him a son.",
 "sub": "فوهبه الله ولدًا.",
-"at": 50.9,
+"at": 52.97,
 "secs": 1.8
 },
 {
 "kind": "line",
 "text": "A prophet. John.",
 "sub": "نبيًّا، هو يحيى عليه السلام.",
-"at": 52.7,
+"at": 54.77,
 "secs": 1.97
 },
 {
 "kind": "line",
 "text": "But what if the thing never comes?",
 "sub": "لكن ماذا لو لم يأتِ ما تطلبه؟",
-"at": 54.99,
+"at": 57.06,
 "secs": 2.24
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, said:",
 "sub": "قال النبي ﷺ:",
-"at": 57.23,
+"at": 59.3,
 "secs": 2.78
 },
 {
 "kind": "line",
 "text": "when you ask, God gives you one of three things.",
 "sub": "ما من مسلم يدعو إلا أعطاه الله إحدى ثلاث.",
-"at": 60.01,
+"at": 62.08,
 "secs": 4.07
 },
 {
 "kind": "line",
 "text": "What you asked for, soon.",
 "sub": "إما أن تُعجَّل له دعوته.",
-"at": 64.4,
+"at": 66.47,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "Or He keeps it for you, for the next life.",
 "sub": "وإما أن يدّخرها له في الآخرة.",
-"at": 65.94,
+"at": 68.01,
 "secs": 2.92
 },
 {
 "kind": "line",
 "text": "Or He turns away something bad, just as big.",
 "sub": "وإما أن يصرف عنه من السوء مثلها.",
-"at": 68.86,
+"at": 70.93,
 "secs": 3.79
 },
 {
 "kind": "line",
 "text": "His friends said: then we will ask for a lot.",
 "sub": "قالوا: إذن نُكثر.",
-"at": 72.97,
+"at": 75.04,
 "secs": 3.04
 },
 {
 "kind": "line",
 "text": "He said: God has more.",
 "sub": "قال: الله أكثر.",
-"at": 76.01,
+"at": 78.08,
 "secs": 2.6
 },
 {
 "kind": "line",
 "text": "So no prayer you made was wasted. Not one.",
 "sub": "فلم تضع لك دعوة واحدة.",
-"at": 78.93,
+"at": 81.0,
 "secs": 3.36
 },
 {
 "kind": "line",
 "text": "The only mistake is to stop.",
 "sub": "الخطأ الوحيد أن تتوقّف.",
-"at": 82.29,
+"at": 84.36,
 "secs": 2.14
 },
 {
 "kind": "line",
 "text": "Tonight, ask again.",
 "sub": "الليلة، ادعُ من جديد.",
-"at": 84.43,
+"at": 86.5,
 "secs": 2.11
 }
 ]

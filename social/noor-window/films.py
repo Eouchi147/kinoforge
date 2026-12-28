@@ -10,8 +10,8 @@ H = os.path.dirname(os.path.abspath(__file__)); V = H + '/../noor-voices/'; impo
 # how each place is lit and seen (its name, yaw and pitch are in the table): fov, exposure, and what differs from the usual glass
 LOOK = {
  'door': dict(exposure=.12, bokeh=16, tint=[1.02, 1, .96], shade=.2),
- 'home': dict(fov=54, exposure=.05, bokeh=18),
- 'wake': dict(fov=60, exposure=.09, bokeh=14, shade=.2),
+ 'home': dict(fov=46, exposure=.10, bokeh=16),
+ 'wake': dict(fov=44, exposure=.14, bokeh=16),
  'sleep': dict(exposure=.06, bokeh=20, tint=[.82, .92, 1.14]),
  'wind': dict(exposure=.12, bokeh=15, tint=[.94, .98, 1.06], rain=.6, dew=.8, slant=.42),
  'eat': dict(fov=55, exposure=.075, bokeh=14, shade=.3),
@@ -19,19 +19,19 @@ LOOK = {
  'travel': dict(exposure=.06, bokeh=16),
  'worry': dict(exposure=.045, bokeh=18, rain=.8, wet=.4),
  'hard': dict(exposure=.09, bokeh=20, snow=1, tint=[.88, .95, 1.12]),
- 'sick': dict(exposure=.13, bokeh=14, shade=.4),
+ 'sick': dict(fov=46, exposure=.13, bokeh=15),
  'pain': dict(exposure=.09, bokeh=16, rain=.5, dew=1),
- 'exam': dict(fov=66, exposure=.07, bokeh=14, shade=.2, drips=4),
+ 'exam': dict(fov=46, exposure=.12, bokeh=15, drips=4),
  'parents': dict(exposure=.12, bokeh=15, shade=.2),
  'children': dict(exposure=.10, bokeh=15, dew=1, shade=.3),
  'decide': dict(fov=70, exposure=.11, bokeh=14),
  'angry': dict(exposure=.10, bokeh=17),
  'mosque': dict(exposure=.09, bokeh=16),
  'moon': dict(exposure=.08, bokeh=13, moon=[312, 31, 1.5, 107, 9]),
- 'iftar': dict(exposure=.11, bokeh=18),
+ 'iftar': dict(exposure=.13, bokeh=18),
  'qadr': dict(fov=55, exposure=.07, bokeh=9, tint=[.8, .92, 1.2]),
  'new': dict(fov=34, exposure=.10, bokeh=15, shade=.4),
- 'character': dict(exposure=.11, bokeh=18),
+ 'character': dict(exposure=.14, bokeh=18),
  'debt': dict(exposure=.06, bokeh=20),
  'sin': dict(exposure=.17, bokeh=17),
  'dead': dict(exposure=.08, bokeh=15),
@@ -99,17 +99,21 @@ def align(words, heard):  # when each written word is said: letter by letter, be
 def sound(path):  # loudness every 10 ms, to cut where it is quietest
     a = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', path, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32); return np.sqrt((a[:len(a) // 160 * 160].reshape(-1, 160) ** 2).mean(1))
 def quiet(e, t, r=.14): a, b = max(0, int((t - r) * 100)), int((t + r) * 100); return (a + int(np.argmin(np.convolve(e, np.ones(5) / 5, 'same')[a:b]))) / 100 if e is not None and len(e[a:b]) else t
+READER = 'aaqib'  # who recites: heard/aaqib-<verse>.json holds when he says each word
+START = {'043013': 12.775, '017024': 6.45, '020025': 1.015}  # the prayer begins inside his breath: the sound starts at the quietest moment just before its first letter
+LEAD = {'002201': 'وَمِنْهُم مَّن يَقُولُ|But among them|is he who says,', '025074': 'وَٱلَّذِينَ يَقُولُونَ|And those who say,'}  # words of the verse before the prayer that he says in the same breath: they are heard, and shown below the glass
+TAIL = {'025074': ('وجعلنا', 'وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا|and make us an example|for the righteous.')}  # and words after it
 PACE = .88  # the speaker, a little slower: people say it with him. A reciter is never slowed, cut inside or stopped before the end of his verse
 def timing(d, rows, t):  # rows: lists of words; t: when the prayer begins. Gives [start, end] of the ink of every word, the voice's pieces, and when both are done
     words = [w for r in rows for w in r]; times, voice, ends = [], [], t; need = lambda w: .105 * len(bare(w)) + .16  # a finger cannot write faster
     if d['verse']:
         s, a = d['verse'].split(':'); a = a.split('-'); at = t; left = list(words)
         for n in range(int(a[0]), int(a[-1]) + 1):  # one recording a verse
-            v = f'{int(s):03d}{n:03d}'; h = json.load(open(f'{V}heard/{v}.json')); mine = d['rows'][n - int(a[0])].split() if len(a) > 1 else left
+            v = f'{int(s):03d}{n:03d}'; h = json.load(open(f'{V}heard/{READER}-{v}.json')); mine = d['rows'][n - int(a[0])].split() if len(a) > 1 else left
             hk = ''.join(key(x[2]) for x in h); mk = ''.join(key(w) for w in mine); i = difflib.SequenceMatcher(None, hk, mk, False).find_longest_match(); skip = i.a - i.b; c = 0; first = 0
             while c < skip - 1: c += len(key(h[first][2])); first += 1
-            g = align(mine, h[first:]); cut = max(h[first][0] - .04, g[0][0] - .3) if first else 0;  # his words before the prayer are left out, and the breath after them
-            voice.append(dict(verse=v, reciter='ar.hudhaify', start=round(cut, 2), stop=None, at=round(at, 2))); times += [[at + x - cut, at + y - cut] for x, y in g]; ends = at + h[-1][1] - cut; at = ends + .35; left = left[len(mine):]
+            g = align(mine, h[first:]); cut = max(h[first][0] - .04, g[0][0] - .3) if first else 0; cut = START.get(v, 0 if v in LEAD else cut)  # his words before the prayer are left out, and the breath after them
+            voice.append(dict(verse=v, reciter=READER, start=round(cut, 2), stop=None, at=round(at, 2))); times += [[at + x - cut, at + y - cut] for x, y in g]; lead = at + h[first][0] - cut if v in LEAD else 0; d['lead'] = [at, lead, LEAD[v]] if lead else d.get('lead'); d['tail'] = [at + next(x[0] for x in h if key(x[2])[:3] == key(TAIL[v][0])[:3]) - cut, at + h[-1][1] - cut, TAIL[v][1]] if v in TAIL else d.get('tail'); ends = at + h[-1][1] - cut; at = ends + .35; left = left[len(mine):]
         out, p = [], t
         for w, (x, y) in zip(words, times): x = max(x + .05, p + .03); p = max(y + .08, x + need(w)); out.append([x, p])
         return out, voice, max(ends, p)
@@ -135,11 +139,13 @@ def film(d):
     else: rows = layout(d, bottom)
     t0, t1 = .4, .4 + max(2.1, D1 + .45, en(d['first']) / 2.8 + .8); g, voice, done = timing(d, [r['words'] for r in rows], t1 + .25); g = iter(g)
     for r in rows: r['words'] = [[w, *[round(x, 2) for x in next(g)]] for w in r['words']]
-    ink_end = rows[-1]['words'][-1][2]; hold = max(4.2, .62 * len(' '.join(d['rows']).split()) + 1.2, en(d['means']) / 2.7 + 1.4, done - ink_end + .8); melt = ink_end + hold; a = melt + .9; b = a + max(2.9, D2 + .5, en(d['last']) / 2.7 + 1); r2 = lambda x: round(float(x), 2)
+    ink_end = rows[-1]['words'][-1][2]; hold = max(4.2, .62 * len(' '.join(d['rows']).split()) + 1.2, en(d['means']) / 2.7 + 1.4, done - ink_end + .8); melt = (d['tail'][1] - .6 if d.get('tail') else ink_end) + hold; a = melt + .9; b = a + max(2.9, D2 + .5, en(d['last']) / 2.7 + 1); r2 = lambda x: round(float(x), 2)
     if n1: voice.insert(0, dict(take=n1, start=0, stop=D1, at=r2(t0 + .05)))
     if n2: voice.append(dict(take=n2, start=0, stop=D2, at=r2(a + .1)))
-    F.update(total=r2(b + 3.6), melt=r2(melt), end=r2(b + .2), rows=rows, say=[say(t0, t1, d['first']), say(ink_end + .4, melt - .15, d['means'], d['src']), say(a, b, d['last'], d['src'])], voice=voice, estimated=not (n1 and n2 and (d['verse'] or take(d['id'] + '__weston'))))
+    F.update(total=r2(b + 3.6), melt=r2(melt), end=r2(b + .2), rows=rows, say=[say(t0, t1, d['first']), say((d['tail'][1] if d.get('tail') else ink_end) + .4, melt - .15, d['means'], d['src']), say(a, b, d['last'], d['src'])], voice=voice, estimated=not (n1 and n2 and (d['verse'] or take(d['id'] + '__weston'))))
     if i == 'rain': return F
+    if d.get('lead'): F['say'].append([r2(d['lead'][0] + .1), r2(d['lead'][1] - .1), d['lead'][2], '', 1388, 58])
+    if d.get('tail'): F['say'].append([r2(d['tail'][0]), r2(d['tail'][1] + .2), d['tail'][2], '', 1436, 58])
     P = dict(hdr=f"/tmp/hd8/{d['sky']}_8k.hdr", fov=L.pop('fov', 42), yaw=d['yaw'], pitch=d['pitch'], exposure=L.pop('exposure')); P.update({k: L.pop(k) for k in ('tint', 'bokeh', 'wet', 'glow', 'peak', 'moon') if k in L})
     F.update(dict(seed=11 + list(LOOK).index(i), rain=0, dew=.45, breath=.2, place=P, room=[.05, .055, .062], fog=1.1, read=.1, refog=.1, dusk=.62, drips=9, loose=5, dry=max(r['y'] for r in rows) + 130)); F.update(L)
     if d['verse']: F['font'] = font_of(d)
@@ -159,7 +165,7 @@ def check(d, F):
     if X[0] < 60 or X[1] > 970: bad.append(f'ink from {X[0]:.0f} to {X[1]:.0f} across')
     if Y[0] < 120 or Y[1] > top - 25: bad.append(f'ink from {Y[0]:.0f} to {Y[1]:.0f} down, words start at {top}')
     for e in F['say']:
-        if max(wide(l, e[5] if len(e) > 5 else 58) for l in e[2].split('|')) > 822: bad.append('too wide: ' + e[2])
+        if max(wide(l, e[5] if len(e) > 5 else 58) for l in e[2].split('|') if l[0] < '\u0600') > 822: bad.append('too wide: ' + e[2])
     W = [w for r in F['rows'] for w in r['words']]; n = len(' '.join(d['rows']).split())
     if any(b[1] < a[2] for a, b in zip(W, W[1:])): bad.append('two words are written at once')
     if F['say'][1][1] - W[-1][2] < max(4.2, .62 * n + 1.2) - .16: bad.append('too little time to say it')

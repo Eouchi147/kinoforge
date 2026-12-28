@@ -6,7 +6,7 @@ H = Path(__file__).resolve().parent; sys.path[:0] = [str(H), str(H.parent / 'noo
 import inkkit; from talk import Talk
 q = importlib.util.spec_from_file_location('film', sys.argv[1]); M = importlib.util.module_from_spec(q); q.loader.exec_module(M); NAME = 'choice-' + Path(sys.argv[1]).stem; PAGE, KIND = inkkit.PAGE, sys.argv[3]
 log = io.StringIO()
-V = getattr(M, 'VERSE', None)  # a verse is shown whole, recited by Ali al-Hudhaify, and nobody speaks: after = the beat before it, file, a, b = the part of the recitation, ar, en, ref
+V = getattr(M, 'VERSE', None)  # a verse is shown whole, recited by Aaqib Azeez, and nobody speaks: after = the beat before it, file, a, b = the part of the recitation, ar, en, ref
 with contextlib.redirect_stdout(log if KIND in ('plan', 'mix') else sys.stderr): B = json.load(open(H.parent / f'noor-films/scripts/{NAME}.json'))['beats']; ASKED, QN = next((i, j) for i, b in enumerate(B) for j, l in enumerate(b) if 'would you do' in l[0].lower()); T = Talk(NAME, [[i] for i in range(len(B))], {ASKED: 3.4, **({V['after']: V['b'] - V['a'] + .3} if V else {})}, 'd')
 def when(s):  # the second a sentence starts, "beat.sentence"
     s, _, d = s.partition('+')

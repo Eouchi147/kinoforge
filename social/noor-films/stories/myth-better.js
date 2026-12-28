@@ -16,7 +16,7 @@ export default A=>{const K=kit(A),{T,g,cl,sm,out,back,mix,rad,C,rnd,tex,M,box,ca
  shot('1.0',{...X.place('dun'),say:()=>on('1.1')?lb('The Prophet ﷺ is not here yet','لم يصل النبي ﷺ بعد','1.1 the',440):W(372,120,'THEY LEFT HOME<br>FOR GOD.','1.0 left')},'open',[540,900]);
  shot('1.2',{...X.place('mos'),say:()=>W(372,130,'WHO STANDS<br>IN FRONT?','1.2 stand')},'turn');
  shot('2.0',{...X.place('vil',{bg:'#F7C08F',az:[14,0]}),say:()=>lb('From the proudest Arab families','من أشرف بيوت العرب','2.0 there',450)},'in');
- shot('2.1',{...X.place('oas'),say:()=>on('2.2 knew')?W(362,124,'HE KNEW MORE<br>OF THE QUR’AN.','2.2 knew'):[W(362,116,'A FREED SLAVE.','2.1 freed'),lb('Salim, from Persia','سالم، من فارس','2.1 persian.',560)]},'turn');
+ shot('2.1',{...X.place('oas'),say:()=>on('2.2 knew')?W(362,112,'SALIM KNEW MORE<br>OF THE QUR’AN.','2.2 knew'):[W(362,116,'A FREED SLAVE.','2.1 freed'),lb('Salim, from Persia','سالم، من فارس','2.1 persian.',560)]},'turn');
  shot('3.0',{bg:'#A9DCC3',on:['q'],box:[-1.1,0,-.75,1.1,1.0,.75],az:[-22,-10],el:[34,42],y0:690,x0:130,x1:950,act:()=>G.q.userData.b.userData.open(e('3.0 -.1',.9)),say:()=>[W(372,124,'AN ARAB PROPHET.','3.0 prophet'),W(500,124,'AN ARABIC BOOK.','3.0 qur')]},'open',[540,900]);
  shot('3.2',{bg:'#C9B6E4',on:['sc'],box:[-1.65,0,-.6,1.65,2.25,.6],az:[-14,8],el:[8,12],y0:660,x0:70,x1:1010,act:()=>{const t=since('3.2');G.sc.userData.b.userData.tip(.16*Math.exp(-t*.7)*Math.cos(t*2.6))},say:()=>on('3.4')?'':W(362,118,'NO ARAB IS BETTER.<br>NO NON-ARAB IS.','3.2 better')},'turn');
  shot('3.4',{bg:'#F59AAE',on:['mina'],box:[[-2.2,0,-2,2.2,.9,2.2],[-6,0,-22,6,.9,2.4]],az:[-6,10],el:[10,17],y0:600,y1:1150,x0:-40,x1:1120,dur:4,say:()=>W(372,112,'ONLY HOW MUCH YOU<br>KEEP GOD IN MIND.','3.4 much')},'up');

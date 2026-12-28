@@ -12,7 +12,7 @@ and `stories-2.txt`.
 2. The voices: takes `tale-<film>-fNN`, voice f, then `../noor-voices/deep.py tale-<film>` (writes `__fd`).
 3. `python3 tale.py <film> [-v]` writes `<film>-time.js` (every line and word with its second) and `<film>.html`.
    Without recordings it guesses the speed. `-v` also prints the voice layout for the sound. The recitation comes from
-   `$RECITE` (`<reciter>-SSSAAA.mp3`, `$RECITER`, default ayyub) and stands alone: no narrator, no sound under it.
+   `$RECITE` (`<reciter>-SSSAAA.mp3`, `$RECITER`, default aaqib) and stands alone: no narrator, no sound under it.
 4. `NODE_PATH=$(npm root -g) PAGE=<film>.html node render.cjs still out.jpg 3 12 40` gives stills, `render.cjs` without
    `still` the film (four processes, about three minutes for 90 seconds).
    For the shelf the farm draws it: commit `<film>-time.js` and push `../noor-films/draw.json` with `["tales", "<film>"]`;

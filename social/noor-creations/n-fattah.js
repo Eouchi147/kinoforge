@@ -1,5 +1,5 @@
 // name الفتاح|Al-Fattah
-// verse 048001 0.8 6.7 [0, 2.6]
+// verse aaqib-048001 0.14 6.76 [0, 2.92]
 // ar 0-2 3-4
 /* The One Who Opens: a stamp that says no, a gap in the hills with the pilgrims' camels, a written peace, a road at night, two shut leaves of a gate that open, and a bag in a hallway. */
 const pass = (x, y, k, r = 0, open) => T(x, y, k, r, () => { if (open) { fill(rr(-330, -230, 676, 470, 14), 'rgba(4,8,16,.3)'); for (const q of [-1, 1]) { fill(rr(q < 0 ? -336 : 0, -236, 336, 460, 12), lin(q * 336, 0, 0, 0, '#F4EEDC', '#D9CDAF')); for (let i = 0; i < 6; i++) fill(rr(q < 0 ? -296 : 40, -190 + i * 34 + (q < 0 ? 150 : 0), 190 + 50 * (i % 2), 9, 4), 'rgba(60,80,110,.28)') } fill(rr(-296, -196, 120, 140, 6), '#9AB6C4'); fill(ell(-236, -140, 28, 30), '#5E7A8C'); fill(D('M-286 -56C-286 -110 -186 -110 -186 -56Z'), '#5E7A8C') } else { fill(rr(-120, -170, 240, 340, 14), lin(-120, 0, 120, 0, '#2E5E8A', '#16324E')); line(ell(0, -30, 52), '#E8C27A', 6); line(D('M-52 -30H52M0 -82V22M-40 -62Q0 -44 40 -62M-40 2Q0 -16 40 2'), '#E8C27A', 4); fill(rr(-60, 70, 120, 14, 5), '#E8C27A') } });

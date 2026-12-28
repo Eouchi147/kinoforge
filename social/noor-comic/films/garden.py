@@ -1,7 +1,7 @@
 """Give away the one thing you love most. Sahih al-Bukhari 1461, Qur'an 3:92. The one colour is the green of that garden."""
 from inkkit import *
 SPOT = '#4E9A4B'; SOURCE = "Sahih al-Bukhari 1461, Qur'an 3:92"; END = '5.0 5.1'
-VERSE = dict(after=1, file='003092', a=.55, b=9.75, ar='لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ', en='Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love.', ref="Qur'an 3:92")
+VERSE = dict(after=1, file='003092', a=.2, b=11.0, ar='لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ', en='Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love.', ref="Qur'an 3:92")
 def orchard(K, green, seed=3, x=5, y=5, gap=3.1, wall=True, skip=(), hh=(3.6, 4.8)):
     g = np.random.default_rng(seed); w, d = (x + .2) * gap / 2, (y + .2) * gap / 2
     for i in range(x):

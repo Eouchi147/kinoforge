@@ -11,7 +11,7 @@ window.ready=1;window.draw=t=>{let h='';const night=t>TT.w[8].at(-1)+1.6;
  // what the Qur'an says, while a real reciter reads it
  const i0=TT.intro,i1=TT.verse-.25;if(t>i0-.1&&t<i1+.4){const e=1-sm(i1,i1+.35,t);h+=`<div class="t" style="top:150px;font-size:98px;opacity:${e}">${'This is how the Qur’an tells it.'.split(' ').map((w,i)=>word(w,sm(0,.45,t-i0-.17*i))).join(' ')}<div class="a" style="opacity:${sm(.3,.8,t-i0)}">هكذا يحكيها القرآن.</div></div>`}
  for(const[a,b,ar,en]of TT.parts){if(t<a-.05||t>b+.05)continue;const k=sm(a-.03,a+.4,t)*(1-sm(b-.34,b-.04,t));h+=`<div class="t" style="top:120px;opacity:${k}"><div class="q">${ar}</div><div style="font-size:60px;letter-spacing:-.02em;margin-top:44px">${en}</div></div>`}
- const r=sm(TT.verse,TT.verse+.6,t)*(1-sm(TT.vend,TT.vend+.5,t));if(r)h+=`<div class="t n" style="top:1640px;font-size:38px;font-weight:500;letter-spacing:0;opacity:${r}">Qur’an 27:18<br>Recited by Ali al-Hudhaify</div>`;
+ const r=sm(TT.verse,TT.verse+.6,t)*(1-sm(TT.vend,TT.vend+.5,t));if(r)h+=`<div class="t n" style="top:1640px;font-size:38px;font-weight:500;letter-spacing:0;opacity:${r}">Qur’an 27:18<br>Recited by Aaqib Azeez</div>`;
  const g=sm(TT.talk+.7,TT.talk+1.4,t);if(g)h+=`<div class="t n" style="top:150px;font-size:112px;opacity:${g};transform:translateY(${24*(1-g)}px)">Little Lantern<div class="a">الفانوس الصغير</div></div><img src="logo.png" style="position:absolute;left:50%;top:1560px;width:340px;transform:translateX(-50%);opacity:${g}">`;
  document.querySelector('#o').innerHTML=h}
 </script>

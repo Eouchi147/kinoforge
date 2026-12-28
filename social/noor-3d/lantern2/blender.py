@@ -1,4 +1,4 @@
-"""Little Lantern: the ant who warned her friends (Qur'an 27:18 and 19), the whole film in the felt world of ../lantern. One unbroken shot, timed on the narrator (time.json). The king is never shown: only the horses, a hoof that stops in the air, and a head that bends down to look. The characters move twelve times a second, like puppets moved by hand."""
+"""Little Lantern: the ant who warned her friends (Qur'an 27:18 and 19), the whole film in the felt world of ../lantern. One unbroken shot, timed on the narrator (time.json). The king is never shown and no single horse stands for him: under the words about him the army waits far away, and we see the hills, the birds he could understand, the sky, and the ant herself. The characters move twelve times a second, like puppets moved by hand."""
 import importlib.util, json, math, os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(H, '..'); sys.path[:0] = [D, D + '/lantern']
@@ -7,10 +7,10 @@ import toys
 q = importlib.util.spec_from_file_location('lantern1', D + '/lantern/blender.py'); LN = importlib.util.module_from_spec(q); q.loader.exec_module(LN)
 T = json.load(open(H + '/time.json')); st, w = T['st'], T['w']; DURATION = T['end']; SETTINGS = dict(LN.SETTINGS, samples=40); lz, HOME, DOOR, HERO, route = LN.lz, LN.HOME, LN.DOOR, LN.HERO, LN.route
 STONE = np.array([-.75, 1.05]); TOP = 1.5; INN = (DOOR[0] + .02, DOOR[1] + 1.1); LAMP = (-4.72, -1.95); V0, V1 = T['verse'], T['vend']
-STOP = w[1][4] + .15; HALT = w[6][0]; DUSK = w[8][-1] + .5; CLOSE = V1 + .12; OPEN = w[8][0] - .3
+STOP = w[1][4] + .15; HALT = w[5][6] + .4; NEAR = w[6][0]; DUSK = w[8][-1] + .5; CLOSE = V1 + .12; OPEN = w[6][1]
 BOOM = [(w[1][8], .8), (w[1][9], 1.), (w[1][10], 1.25)]; b = w[1][10] + .85
 while b < HALT - .3: BOOM.append((b, 1.05 if b < st[3] else .55 if b < V1 else 1.15)); b += .8
-BOOM += [(w[2][15], 1.4), (w[2][17], 1.4), (w[7][4] + .1, .8)]
+BOOM += [(w[2][15], 1.4), (w[2][17], 1.4)]
 def key(t, K):  # a value that rests on each key and glides to the next
     if t <= K[0][0]: return K[0][1]
     for (a, x), (b, y) in zip(K, K[1:]):
@@ -19,16 +19,16 @@ def key(t, K):  # a value that rests on each key and glides to the next
 def line(t, K): return float(np.interp(t, [a for a, _ in K], [b for _, b in K]))
 def shake(t): return sum(math.exp(-(t - b) * 5.5) * g * (t >= b) for b, g in BOOM)
 # how far the army has come: the lead horse, and the others behind it
-LEAD = [(0, 42), (w[1][8], 30), (w[2][10], 18), (st[4], 14.5), (V0, 14.4), (V1, 15), (HALT, 4.3), (w[7][3], 4.3), (w[7][5], 5.2), (DUSK, 5.2), (DUSK + 3.2, -27), (DURATION, -60)]
-REST = [(0, 9), (w[1][8], 4), (w[2][10], -5), (st[4], -8), (V1, -9), (HALT, -17), (DUSK, -17), (DUSK + 3.2, -90), (DURATION, -120)]
-def lead(t): return line(t, LEAD), 13.5 if t < V0 + 4 else key(t, [(DUSK, 3.7), (DUSK + 1.2, 10.5)])
+LEAD = [(0, 42), (w[1][8], 30), (w[2][10], 18), (st[4], 14.5), (V0, 14.4), (V1, 15), (HALT, 18), (DUSK, 18), (DUSK + 3.4, -27), (DURATION, -60)]
+REST = [(0, 9), (w[1][8], 4), (w[2][10], -5), (st[4], -8), (V1, -9), (HALT, -10.5), (DUSK, -10.5), (DUSK + 3.4, -90), (DURATION, -120)]
+def lead(t): return line(t, LEAD), 13.5
 OUT = {0: (-7.75, -.55, .15), 1: (-7.2, .05, -.45), 2: (-6.6, -.75, -.5), HERO: (-5.55, -1.0, -1.35), 4: (-4.75, .15, -1.7), 5: (-3.35, -.15, -2.3), 6: (-3.0, -1.15, 3.05), 7: (-8.2, .35, -.3)}  # the evening: around the little lamp
 def ant(k, t):
     """x, y, z, heading, steps walked, look (0 down, 1 up), call, walking"""
     v = 1.05; s = v * min(t, STOP); x1 = -1.6 + 1.9 * (k - HERO); x = x1 + v * STOP - s; y = -.05 + .16 * math.sin(k * 2.3); up = ease(STOP + .1, STOP + .7, t)
     if t > OPEN:  # out again, she first, her friends in the evening
-        a = w[8][5] - .6 if k == HERO else st[9] + .3 + .42 * (1, 2, 0, 0, 3, 4, 5, 6)[k]; X, Y, A = OUT[k]; mid = (DOOR[0] + .1, DOOR[1] - .5); d = 2.0 * max(0, t - a); full = math.dist(INN, mid) + math.dist(mid, (X, Y)); px, py, h = route([INN, mid, (X, Y)], min(d, full - 1e-3)); q = ease(-.3, .35, d - full); h0 = h; dh = (A - h0 + math.pi) % (2 * math.pi) - math.pi
-        return px, py, 0, h0 + dh * q, d if d < full else full, (.55 if k == HERO else .15) * q, (.35 * ease(w[9][5], w[9][5] + .4, t) * (1 - ease(w[9][13], w[9][13] + .4, t)) if k == HERO else 0), d > 0 and d < full
+        a = w[6][1] + .25 if k == HERO else st[9] + .3 + .42 * (1, 2, 0, 0, 3, 4, 5, 6)[k]; X, Y, A = OUT[k]; mid = (DOOR[0] + .1, DOOR[1] - .5); d = 2.0 * max(0, t - a); full = math.dist(INN, mid) + math.dist(mid, (X, Y)); px, py, h = route([INN, mid, (X, Y)], min(d, full - 1e-3)); q = ease(-.3, .35, d - full); h0 = h; dh = (A - h0 + math.pi) % (2 * math.pi) - math.pi
+        return px, py, 0, h0 + dh * q, d if d < full else full, (.55 if k == HERO else .15) * q, (.8 * ease(w[6][3], w[6][3] + .3, t) * (1 - ease(w[6][5] + .3, w[6][5] + .8, t)) + .35 * ease(w[9][5], w[9][5] + .4, t) * (1 - ease(w[9][13], w[9][13] + .4, t)) if k == HERO else 0), d > 0 and d < full
     if k == HERO:
         c0, c1, j0 = w[2][1] - .1, w[2][5], V0 + 9.4; tc = w[4][6] - .1
         if t < c0: return x, y, 0, math.pi, s, up, 0, t < STOP
@@ -78,15 +78,15 @@ def camera(t):
          (st[3] + .5, (A([.1, -4.0, 2.3]), A([-3.3, 1.5, 3.0]), 27, A([*STONE, 2.0]))), (st[4] - .1, (A([-.2, -4.1, 2.2]), A([-3.3, 1.5, 3.0]), 27, A([*STONE, 2.0]))),
          (w[4][6], (A([STONE[0] - 1.6, -3.4, 1.5]), A([STONE[0] - .1, 1.2, 3.15]), 28, A([*STONE, 2.0]))), (w[4][11], (A([STONE[0] - 2.4, -5.6, 1.7]), A([-2.7, 2.2, 3.1]), 26, A([STONE[0] - 1, .4, 1.2]))), (w[4][17], (A([STONE[0] - 2.7, -5.5, 1.6]), A([-3.2, 2.2, 3.1]), 26, A([-3, .4, 1.2]))),
          (V0, (A([dx + 1.3, -5.6, 1.3]), A([dx + .7, 1.2, 3.35]), 27, A([dx + .2, dy - .6, .7]))), (V1, (A([dx + .8, -4.9, 1.15]), A([dx + .3, 1.2, 3.05]), 27, A([dx, dy - .4, .7]))),
-         (w[5][5], (A([-4.2, -6.2, 2.0]), A([max(L, 5) - 6.5, 4, 12.2]), 23, A([L - 4, 3, 7]))), (w[5][15], (A([-4.6, -6.3, 1.8]), A([max(L, 4) - 5.6, 4, 12.6]), 22, A([L - 4, 3, 7]))),
-         (HALT - .1, (A([-3.6, -5.4, .9]), A([-5.2, 2.6, 6.3]), 23, A([HOME[0], .8, 2.5]))), (w[7][3], (A([-3.9, -4.9, .85]), A([-5.4, 2.6, 6.4]), 23, A([HOME[0], .8, 2.5]))), (w[7][6], (A([-7.6, -6.0, 1.0]), A([-4.3, 3.0, 6.6]), 22, A([-4.5, 2.5, 7]))), (st[8] - .2, (A([-7.9, -6.0, 1.0]), A([-4.3, 3.0, 6.7]), 22, A([-4.5, 2.5, 7]))),
-         (w[8][4], (A([-6.2, -6.9, 2.0]), A([-2.2, 4.0, 8.2]), 16, A([-5, 1, 3]))), (DUSK, (A([-6.0, -6.9, 1.9]), A([-2.4, 4.0, 8.0]), 16, A([-5, 1, 3]))), (st[9] + .2, (A([-5.4, -5.2, .95]), A([-5.4, .4, 2.05]), 30, A([-5.5, -1.0, .7]))), (DURATION, (A([-5.35, -5.0, .9]), A([-5.35, .4, 2.2]), 31, A([-5.5, -1.0, .7])))]
+         (w[5][2], (A([-4.6, -6.2, 1.8]), A([9.4, 10, 7.4]), 24, A([10, 14, 7]))), (w[5][7] + .3, (A([-4.5, -6.2, 1.8]), A([9.2, 10, 7.6]), 24, A([10, 14, 7]))), (w[5][13], (A([-5.0, -6.3, 1.7]), A([-8.0, 8, 9.2]), 23, A([-8, 5, 8]))), (w[5][-1] + .2, (A([-5.1, -6.2, 1.6]), A([-8.0, 8, 9.0]), 23, A([-8, 5, 8]))),
+         (w[6][2], (A([-5.0, -5.0, .95]), A([-5.75, 1.2, 2.35]), 28, A([DOOR[0], DOOR[1] - .6, .7]))), (w[7][6] - .1, (A([-5.2, -4.7, .9]), A([-5.7, 1.0, 2.2]), 29, A([-5.55, -1.0, .7]))), (w[7][9], (A([-5.6, -5.2, 1.3]), A([-9.3, 9, 19.5]), 23, A([-6.4, 3, 4]))), (w[8][3], (A([-5.7, -5.1, 1.3]), A([-9.5, 9, 20.0]), 23, A([-6.4, 3, 4]))),
+         (w[8][6], (A([-5.5, -4.5, .85]), A([-5.55, .4, 1.75]), 31, A([-5.55, -1.0, .7]))), (DUSK, (A([-5.5, -4.6, .85]), A([-5.55, .4, 1.85]), 31, A([-5.5, -1.0, .7]))), (st[9] + .2, (A([-5.4, -5.2, .95]), A([-5.4, .4, 2.05]), 30, A([-5.5, -1.0, .7]))), (DURATION, (A([-5.35, -5.0, .9]), A([-5.35, .4, 2.2]), 31, A([-5.5, -1.0, .7])))]
     if t <= 0: return K[0][1]
     for (a, x), (b, y) in zip(K, K[1:]):
         if t < b: q = ease(a, b, t); return [mix(m, n, q) for m, n in zip(x, y)]
     return K[-1][1]
 def frame(bpy, ctx, S, i, t):
-    K = S['K']; h = math.floor(t * 12 + 1e-6) / 12; sh = shake(h); quiet = ease(HALT, HALT + .3, h); night = ease(DUSK, DUSK + 3.4, h); breath = sum(math.exp(-(h - a) * 1.6) * (h > a) for a in (w[7][5] + .3, w[7][13]))
+    K = S['K']; h = math.floor(t * 12 + 1e-6) / 12; sh = shake(h); quiet = ease(HALT, HALT + .3, h); night = ease(DUSK, DUSK + 3.4, h); breath = sum(math.exp(-(h - a) * 1.6) * (h > a) for a in (w[7][3], w[7][13]))
     for e, b, hd, an, lg, ld, k in S['ant']:
         x, y, z, a, s, up, call, mv = ant(k, h); carry = sum(math.sin(math.pi * min(1, max(0, (h - c + .05) / .5))) for c in w[0][8:11]); e.location = (x, y, lz(x, y) + z + (.10 * abs(math.sin(h * 40)) * min(1, sh) if z == 0 else 0) + .10 * carry); e.rotation_euler = (0, 0, a); g = s * (8 if h < STOP + 1 else 6.5); mv = float(mv) * (1 if up < .5 else 0)
         e.scale = (1, 1, 1); b.location.z = .035 * math.sin(g * 2) * mv; b.rotation_euler = (.05 * math.sin(g) * mv, -.10 * up, 0); hd.rotation_euler = (.12 * math.sin(h * 5 + k) * up, -.42 * up - .25 * call * abs(math.sin((h - w[4][6]) * 6.2)), (.35 * math.sin(h * 2.1 + k * 1.7)) * up * (0 if k == HERO and h < V0 else 1) * (.4 if h > OPEN else 1))
@@ -97,8 +97,8 @@ def frame(bpy, ctx, S, i, t):
     for o, rot, p, g in S['blade']: o.rotation_euler = (rot[0] + g * (.03 * math.sin(h * 1.7 + p) + .09 * sh * math.sin(h * 26 + p) + .10 * breath * math.sin(h * 9 + p)), rot[1] + g * (.03 * math.sin(h * 1.3 + p * 2) + .07 * sh * math.cos(h * 23 + p) - .22 * breath), rot[2])
     for o, z, g, q in S['peb']: o.location.z = z + sum(g * .30 * k * max(0, math.sin(math.pi * min(1, max(0, (h - b) / .3)))) for b, k in BOOM); o.rotation_euler = (q * min(h, HALT) * .4 * (h > w[1][8]), 0, q)
     # the sky on its threads: by day the sun and the clouds, in the evening the stars
-    S['sunp'].location = (key(h, [(st[3], 5.5), (st[4], 9.5)]), 38, 21 - 24 * ease(DUSK - .2, DUSK + 2.6, h)); S['sunp'].rotation_euler = (0, .10 * math.sin(h * .9), .06 * math.sin(h * .7))
-    for (e, x, j), z in zip(S['cl'], S['cl0']): e.location.x = x + .06 * h; e.location.z = z * .62 + 1 + 60 * ease(DUSK, DUSK + 3, h); e.rotation_euler = (0, 0, .05 * math.sin(h * .8 + j))
+    S['sunp'].location = (key(h, [(st[3], 5.5), (st[4], 9.5), (w[5][3], 9.5), (w[5][8], 44)]), 38, 21 - 24 * ease(DUSK - .2, DUSK + 2.6, h)); S['sunp'].rotation_euler = (0, .10 * math.sin(h * .9), .06 * math.sin(h * .7))
+    for (e, x, j), z in zip(S['cl'], S['cl0']): e.location.x = x + .06 * h - 9 * ease(w[5][1], w[7][10], h); e.location.z = z * .62 + 1 + 60 * ease(DUSK, DUSK + 3, h); e.rotation_euler = (0, 0, .05 * math.sin(h * .8 + j))
     for e, z, d, p in S['star']: e.location.z = z + 45 * (1 - ease(DUSK + .5 + d, DUSK + 2.6 + d, h)); e.rotation_euler = (0, .12 * math.sin(h * 1.1 + p), .5 * math.sin(h * .6 + p))
     for o, e0 in S['sun']: o.data.energy = e0 * mix(1, .16, night); o.data.color = [mix(a, b, night) for a, b in zip(lin('#ffe0ac'), lin('#8fa9e8'))][:3]
     for o, e0 in S['area']: o.data.energy = e0 * mix(1, .30, night)
@@ -106,13 +106,11 @@ def frame(bpy, ctx, S, i, t):
     n = ease(DUSK + 1.2, DUSK + 2.2, h) * (1 + .05 * math.sin(h * 11) + .04 * math.sin(h * 17)); S['lp'].data.energy = 85 * n; S['flame'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 4.5 * n; S['glassm'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = .22 * n
     for e, lg, hx, hy, j in S['horse']:
         go = 1 - quiet if h < DUSK else ease(DUSK, DUSK + .8, h); x, y = lead(h) if j == 0 else (hx + line(h, REST), hy); f0 = h * 3.75 + 9 * max(0, min(h, DUSK + 3.4) - DUSK); bob = go * abs(math.sin(h * 3.6 + j)); e.location = (x, y, .22 * bob - .1); e.rotation_euler = (0, 0, math.pi)
-        bend = key(h, [(w[7][3] + .1, 0), (w[7][6] + .5, 1), (DUSK - .3, 1), (DUSK + 1.6, 0)]) if j == 0 else 0; S['neck'][j][0].rotation_euler = (0, .07 * math.sin(h * 3.6 * max(go, .25) + j) + 1.42 * bend, 0)
+        S['neck'][j][0].rotation_euler = (0, .07 * math.sin(h * 3.6 * max(go, .25) + j), 0)
         for g, n in lg:
             f = f0 + j * 1.1 + (0, math.pi, math.pi * 1.5, math.pi * .5)[n]; g.rotation_euler = (0, -.20 * math.sin(f) * go, 0); g.location.z = 11.6 + .9 * max(0, math.cos(f)) * go
-            if j == 0 and n == 1:  # the hoof over the little house: up, still, and back down beside it
-                u = key(h, [(HALT - 1.1, 0), (HALT + .25, 1), (w[7][3], 1), (w[7][4] + .15, 0)]); g.rotation_euler = (0, mix(g.rotation_euler.y, -.62 + .012 * math.sin(h * 9), u), 0); g.location.z = mix(g.location.z, 13.7, u)
-    for B, j in S['bird']:  # they pass by the king's horse while the narrator says he understood the animals
-        u = ease(w[5][11] - .3 + .2 * j, w[5][15] + .25 * j, h) * (1 - ease(HALT - 1.5, HALT - .1, h)); a = h * .9 + j * math.pi / 2; x, y = lead(h); B['e'].location = (x - 9.0 - 34 * (1 - u) * (1 if h < HALT - 1.8 else -1.6) + 4.4 * math.cos(a), y - 3.4 + 1.6 * math.sin(a), 9.0 + 1.0 * math.sin(a * 1.4 + j) + (0 if u > .003 else 900) + 4 * (1 - u)); B['e'].rotation_euler = (0, 0, a + math.pi / 2); B['e'].scale = (1.9,) * 3; toys.flap(B, h + j * .4, 10)
+    for B, j in S['bird']:  # they come over the little hill while the narrator says he understood the animals
+        u = ease(w[5][11] - .3 + .2 * j, w[5][15] + .25 * j, h) * (1 - ease(NEAR - .9, NEAR + .5, h)); a = h * .9 + j * math.pi / 2; x, y = 1.2, 8.4; B['e'].location = (x - 9.0 - 34 * (1 - u) * (1 if h < NEAR - 1.2 else -1.6) + 4.4 * math.cos(a), y - 3.4 + 1.6 * math.sin(a), 9.0 + 1.0 * math.sin(a * 1.4 + j) + (0 if u > .003 else 900) + 4 * (1 - u)); B['e'].rotation_euler = (0, 0, a + math.pi / 2); B['e'].scale = (1.9,) * 3; toys.flap(B, h + j * .4, 10)
     q = ease(CLOSE, CLOSE + .55, t) * (1 - ease(OPEN, OPEN + .9, t)); S['leaf'].location = (1.5 * (1 - q), -.16, 0); S['leaf'].rotation_euler = (0, 2.2 * (1 - q), 0); S['lamp'].data.energy = 9 * (1 - .5 * q) * (1 + .06 * math.sin(h * 9)) * (1 + 1.2 * night); S['glow'].inputs['Emission Strength'].default_value = mix(1.7, 3.2, night)
     for o, a, g in S['dust']: k = h - CLOSE - .5; s = max(0, min(1, k * 6)) * (1 - ease(.25, .8, k)); o.scale = (s * g * 1.6,) * 3; o.location = (DOOR[0] + .1 + (.6 + 1.0 * out(0, .8, k)) * math.cos(a), DOOR[1] - .30 - .3 * abs(math.sin(a)), lz(*DOOR) + .12 + .35 * out(0, .8, k) * g)
     loc, to, lens, foc = camera(t); j = .035 * min(1.3, shake(t)) * np.array([math.sin(t * 61), 0, math.cos(t * 53)]); K.look(S['cam'], loc + j, to + j, 0, focus=tuple(foc), lens=lens)

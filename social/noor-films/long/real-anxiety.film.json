@@ -1,7 +1,7 @@
 {
 "film": "real-anxiety",
 "fps": 24,
-"frames": 1970,
+"frames": 2023,
 "fade": 10,
 "shots": [
 {
@@ -112,16 +112,16 @@
 "at": 23.29,
 "pos": 230,
 "first": 554,
-"frames": 243
+"frames": 296
 },
 {
 "line": "He said: my",
 "set": "wide",
 "scene": "r_land",
 "shot": 8,
-"at": 33.01,
+"at": 35.21,
 "pos": 230,
-"first": 787,
+"first": 840,
 "frames": 86
 },
 {
@@ -129,9 +129,9 @@
 "set": "desert:3",
 "scene": "desert",
 "shot": 3,
-"at": 36.15,
+"at": 38.35,
 "pos": 230,
-"first": 863,
+"first": 916,
 "frames": 73
 },
 {
@@ -139,9 +139,9 @@
 "set": "phone",
 "scene": "life",
 "shot": 64,
-"at": 38.8,
+"at": 41.0,
 "pos": 230,
-"first": 926,
+"first": 979,
 "frames": 47
 },
 {
@@ -149,9 +149,9 @@
 "set": "boat",
 "scene": "life",
 "shot": 74,
-"at": 40.339999999999996,
+"at": 42.54,
 "pos": 230,
-"first": 963,
+"first": 1016,
 "frames": 55
 },
 {
@@ -159,9 +159,9 @@
 "set": "rope",
 "scene": "life",
 "shot": 75,
-"at": 42.199999999999996,
+"at": 44.4,
 "pos": 230,
-"first": 1008,
+"first": 1061,
 "frames": 104
 },
 {
@@ -169,9 +169,9 @@
 "set": "quiet",
 "scene": "life",
 "shot": 76,
-"at": 46.12,
+"at": 48.32,
 "pos": 230,
-"first": 1102,
+"first": 1155,
 "frames": 72
 },
 {
@@ -179,9 +179,9 @@
 "set": "sea",
 "scene": "r_shore",
 "shot": 2,
-"at": 48.72,
+"at": 50.92,
 "pos": 230,
-"first": 1164,
+"first": 1217,
 "frames": 67
 },
 {
@@ -189,9 +189,9 @@
 "set": "dust",
 "scene": "b_plain",
 "shot": 23,
-"at": 51.08,
+"at": 53.28,
 "pos": 230,
-"first": 1221,
+"first": 1274,
 "frames": 48
 },
 {
@@ -199,9 +199,9 @@
 "set": "shore",
 "scene": "r_shore",
 "shot": 4,
-"at": 52.66,
+"at": 54.86,
 "pos": 230,
-"first": 1259,
+"first": 1312,
 "frames": 63
 },
 {
@@ -209,9 +209,9 @@
 "set": "open",
 "scene": "life",
 "shot": 72,
-"at": 54.879999999999995,
+"at": 57.08,
 "pos": 230,
-"first": 1312,
+"first": 1365,
 "frames": 102
 },
 {
@@ -219,9 +219,9 @@
 "set": "along",
 "scene": "life",
 "shot": 73,
-"at": 58.72,
+"at": 60.92,
 "pos": 230,
-"first": 1404,
+"first": 1457,
 "frames": 107
 },
 {
@@ -229,9 +229,9 @@
 "set": "lamp",
 "scene": "life",
 "shot": 65,
-"at": 62.73,
+"at": 64.92999999999999,
 "pos": 230,
-"first": 1501,
+"first": 1554,
 "frames": 45
 },
 {
@@ -239,9 +239,9 @@
 "set": "in",
 "scene": "life",
 "shot": 66,
-"at": 64.21,
+"at": 66.41,
 "pos": 230,
-"first": 1536,
+"first": 1589,
 "frames": 58
 },
 {
@@ -249,9 +249,9 @@
 "set": "hold",
 "scene": "life",
 "shot": 67,
-"at": 66.19,
+"at": 68.39,
 "pos": 230,
-"first": 1584,
+"first": 1637,
 "frames": 69
 },
 {
@@ -259,9 +259,9 @@
 "set": "out",
 "scene": "life",
 "shot": 68,
-"at": 68.67,
+"at": 70.87,
 "pos": 230,
-"first": 1643,
+"first": 1696,
 "frames": 54
 },
 {
@@ -269,9 +269,9 @@
 "set": "desk",
 "scene": "life",
 "shot": 77,
-"at": 70.47999999999999,
+"at": 72.67999999999999,
 "pos": 230,
-"first": 1687,
+"first": 1740,
 "frames": 84
 },
 {
@@ -279,9 +279,9 @@
 "set": "cures",
 "scene": "objects",
 "shot": 0,
-"at": 73.6,
+"at": 75.8,
 "pos": 230,
-"first": 1761,
+"first": 1814,
 "frames": 69
 },
 {
@@ -289,9 +289,9 @@
 "set": "chair",
 "scene": "life",
 "shot": 78,
-"at": 76.05999999999999,
+"at": 78.25999999999999,
 "pos": 230,
-"first": 1820,
+"first": 1873,
 "frames": 67
 },
 {
@@ -299,9 +299,9 @@
 "set": "morning",
 "scene": "life",
 "shot": 69,
-"at": 78.41999999999999,
+"at": 80.61999999999999,
 "pos": 230,
-"first": 1877,
+"first": 1930,
 "frames": 93
 }
 ],
@@ -381,143 +381,143 @@
 "text": "@verse 20:25-26",
 "sub": "20:25-26",
 "at": 23.29,
-"secs": 9.4,
+"secs": 11.6,
 "starts": [
 0.7,
-4.0
+5.52
 ]
 },
 {
 "kind": "line",
 "text": "He said: my Lord, open my chest for me.",
 "sub": "قال: ربّ اشرح لي صدري.",
-"at": 33.01,
+"at": 35.21,
 "secs": 3.14
 },
 {
 "kind": "line",
 "text": "And make my task easy.",
 "sub": "ويسّر لي أمري.",
-"at": 36.15,
+"at": 38.35,
 "secs": 2.33
 },
 {
 "kind": "line",
 "text": "The fear was real.",
 "sub": "كان الخوف حقيقيًّا.",
-"at": 38.8,
+"at": 41.0,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "God did not tell him off for it.",
 "sub": "ولم يلمه الله عليه.",
-"at": 40.34,
+"at": 42.54,
 "secs": 1.86
 },
 {
 "kind": "line",
 "text": "He told him: do not be afraid. I am with you both.",
 "sub": "قال له ولأخيه: لا تخافا، إنني معكما.",
-"at": 42.2,
+"at": 44.4,
 "secs": 3.92
 },
 {
 "kind": "line",
 "text": "I hear, and I see.",
 "sub": "أسمع وأرى.",
-"at": 46.12,
+"at": 48.32,
 "secs": 2.28
 },
 {
 "kind": "line",
 "text": "Later, he stood with the sea in front of him,",
 "sub": "وبعدها، وقف والبحر أمامه،",
-"at": 48.72,
+"at": 50.92,
 "secs": 2.36
 },
 {
 "kind": "line",
 "text": "and an army behind him.",
 "sub": "والجيش خلفه.",
-"at": 51.08,
+"at": 53.28,
 "secs": 1.58
 },
 {
 "kind": "line",
 "text": "Everyone said: we are finished.",
 "sub": "قال الجميع: إنا لمدركون.",
-"at": 52.66,
+"at": 54.86,
 "secs": 2.22
 },
 {
 "kind": "line",
 "text": "He said: no. My Lord is with me.",
 "sub": "قال: كلّا، إن معي ربي.",
-"at": 54.88,
+"at": 57.08,
 "secs": 3.52
 },
 {
 "kind": "line",
 "text": "And it all began with one honest prayer.",
 "sub": "بدأ كل ذلك بدعاء صادق واحد.",
-"at": 58.72,
+"at": 60.92,
 "secs": 3.69
 },
 {
 "kind": "line",
 "text": "So borrow his words.",
 "sub": "فاستعر كلماته.",
-"at": 62.73,
+"at": 64.93,
 "secs": 1.48
 },
 {
 "kind": "line",
 "text": "Breathe in, slowly.",
 "sub": "خذ نفسًا، ببطء.",
-"at": 64.21,
+"at": 66.41,
 "secs": 1.98
 },
 {
 "kind": "line",
 "text": "My Lord, open my chest for me.",
 "sub": "ربّ اشرح لي صدري.",
-"at": 66.19,
+"at": 68.39,
 "secs": 2.48
 },
 {
 "kind": "line",
 "text": "And breathe out.",
 "sub": "ثم أخرج النفس.",
-"at": 68.67,
+"at": 70.87,
 "secs": 1.49
 },
 {
 "kind": "line",
 "text": "And if the tightness keeps coming back, tell a doctor.",
 "sub": "وإن ظلّ الضيق يعود، فأخبر طبيبًا.",
-"at": 70.48,
+"at": 72.68,
 "secs": 3.12
 },
 {
 "kind": "line",
 "text": "The Prophet told us to look for the cure.",
 "sub": "فالنبي ﷺ أمرنا أن نتداوى.",
-"at": 73.6,
+"at": 75.8,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "Asking for help is not weak faith.",
 "sub": "طلب المساعدة ليس ضعف إيمان.",
-"at": 76.06,
+"at": 78.26,
 "secs": 2.36
 },
 {
 "kind": "line",
 "text": "Moses asked for help too.",
 "sub": "فموسى أيضًا طلب المعونة.",
-"at": 78.42,
+"at": 80.62,
 "secs": 2.17
 }
 ]

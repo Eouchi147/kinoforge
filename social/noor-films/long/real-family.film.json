@@ -1,7 +1,7 @@
 {
 "film": "real-family",
 "fps": 24,
-"frames": 1900,
+"frames": 1980,
 "fade": 10,
 "shots": [
 {
@@ -142,16 +142,16 @@
 "at": 36.11,
 "pos": 230,
 "first": 862,
-"frames": 299
+"frames": 379
 },
 {
 "line": "Read that again.",
 "set": "book",
 "scene": "d_today",
 "shot": 1,
-"at": 48.15,
+"at": 51.5,
 "pos": 230,
-"first": 1151,
+"first": 1231,
 "frames": 40
 },
 {
@@ -159,9 +159,9 @@
 "set": "chairs",
 "scene": "life",
 "shot": 119,
-"at": 49.43,
+"at": 52.78,
 "pos": 230,
-"first": 1181,
+"first": 1261,
 "frames": 74
 },
 {
@@ -169,9 +169,9 @@
 "set": "door",
 "scene": "life",
 "shot": 120,
-"at": 52.07,
+"at": 55.42,
 "pos": 230,
-"first": 1245,
+"first": 1325,
 "frames": 69
 },
 {
@@ -179,9 +179,9 @@
 "set": "tray",
 "scene": "life",
 "shot": 121,
-"at": 54.53,
+"at": 57.88,
 "pos": 230,
-"first": 1304,
+"first": 1384,
 "frames": 77
 },
 {
@@ -189,9 +189,9 @@
 "set": "stones",
 "scene": "r_land",
 "shot": 3,
-"at": 57.34,
+"at": 60.690000000000005,
 "pos": 230,
-"first": 1371,
+"first": 1451,
 "frames": 96
 },
 {
@@ -199,9 +199,9 @@
 "set": "stars",
 "scene": "r_land",
 "shot": 1,
-"at": 60.900000000000006,
+"at": 64.25,
 "pos": 230,
-"first": 1457,
+"first": 1537,
 "frames": 94
 },
 {
@@ -209,9 +209,9 @@
 "set": "dishes",
 "scene": "home",
 "shot": 4,
-"at": 64.4,
+"at": 67.75,
 "pos": 230,
-"first": 1541,
+"first": 1621,
 "frames": 50
 },
 {
@@ -219,9 +219,9 @@
 "set": "quiet",
 "scene": "life",
 "shot": 122,
-"at": 66.08000000000001,
+"at": 69.43,
 "pos": 230,
-"first": 1581,
+"first": 1661,
 "frames": 55
 },
 {
@@ -229,9 +229,9 @@
 "set": "wash",
 "scene": "home",
 "shot": 5,
-"at": 67.94000000000001,
+"at": 71.29,
 "pos": 230,
-"first": 1626,
+"first": 1706,
 "frames": 111
 },
 {
@@ -239,9 +239,9 @@
 "set": "evening",
 "scene": "life",
 "shot": 123,
-"at": 72.15,
+"at": 75.5,
 "pos": 230,
-"first": 1727,
+"first": 1807,
 "frames": 49
 },
 {
@@ -249,9 +249,9 @@
 "set": "room",
 "scene": "life",
 "shot": 124,
-"at": 73.79,
+"at": 77.14,
 "pos": 230,
-"first": 1766,
+"first": 1846,
 "frames": 134
 }
 ],
@@ -352,7 +352,7 @@
 "text": "@verse 31:15",
 "sub": "31:15",
 "at": 36.11,
-"secs": 11.72,
+"secs": 15.07,
 "starts": [
 0.7
 ]
@@ -361,77 +361,77 @@
 "kind": "line",
 "text": "Read that again.",
 "sub": "أعد قراءتها.",
-"at": 48.15,
+"at": 51.5,
 "secs": 1.28
 },
 {
 "kind": "line",
 "text": "It does not say: win the argument.",
 "sub": "لم يقل: انتصر في الجدال.",
-"at": 49.43,
+"at": 52.78,
 "secs": 2.64
 },
 {
 "kind": "line",
 "text": "It does not say: slam the door.",
 "sub": "ولم يقل: اصفق الباب.",
-"at": 52.07,
+"at": 55.42,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "It says: be good company.",
 "sub": "بل قال: كن حسن الصحبة.",
-"at": 54.53,
+"at": 57.88,
 "secs": 2.49
 },
 {
 "kind": "line",
 "text": "Abraham's own father said to him: I will stone you.",
 "sub": "وإبراهيم عليه السلام، قال له أبوه: لأرجمنّك.",
-"at": 57.34,
+"at": 60.69,
 "secs": 3.56
 },
 {
 "kind": "line",
 "text": "And Abraham answered: peace be upon you.",
 "sub": "فأجابه إبراهيم: سلام عليك.",
-"at": 60.9,
+"at": 64.25,
 "secs": 3.18
 },
 {
 "kind": "line",
 "text": "So here is your homework.",
 "sub": "فإليك واجبك.",
-"at": 64.4,
+"at": 67.75,
 "secs": 1.68
 },
 {
 "kind": "line",
 "text": "Don't give them a lecture this week.",
 "sub": "لا تلقِ عليهم محاضرة هذا الأسبوع.",
-"at": 66.08,
+"at": 69.43,
 "secs": 1.86
 },
 {
 "kind": "line",
 "text": "Wash the dishes. Call your aunt. Smile first.",
 "sub": "اغسل الصحون، واتصل بخالتك، وابتسم أولًا.",
-"at": 67.94,
+"at": 71.29,
 "secs": 3.89
 },
 {
 "kind": "line",
 "text": "Let them say one day:",
 "sub": "دعهم يقولون يومًا:",
-"at": 72.15,
+"at": 75.5,
 "secs": 1.64
 },
 {
 "kind": "line",
 "text": "ever since he started praying, he became easier to live with.",
 "sub": "منذ أن بدأ يصلّي، صار العيش معه أجمل.",
-"at": 73.79,
+"at": 77.14,
 "secs": 3.87
 }
 ]

@@ -19,5 +19,6 @@ function ayah(t) { c.fillStyle = lin(0, 0, 0, H, '#2F4A4E', '#162628'); c.fillRe
 function last(t) { paper(); const a = K[10].a, q = (x, y) => sm(at(t, a + x, a + x + .15)) * (1 - sm(at(t, a + y - .1, a + y + .2))); blocks(t, WL, { v: [q(.02, .4), q(.45, 4.35), q(4.4, 7)], at: s(9) - .3, u: 300 }) }
 function road(t) { cross(t, 0, 1, 1); const k = sm(at(t, ln(11, 2) - .2, ln(11, 2) + .6)); glow(540, 820, 300, '#FFF0C4', .5 * k); fill(ell(540, 1130, 180, 24), 'rgba(40,40,10,.35)'); tile(540, 960, 260, 260, ['ض', '', ...CO.g], { lat: 0, lit: .3 + .4 * k }) }
 const S1 = s(1) - .85, S2 = s(2) - .45, S3 = s(3) - .45, S4 = s(6) - .45, S5 = s(8) - .45, SV = VERSES[0].a - .7, S6 = s(9) - .45, S7 = s(11) - .45, S8 = e(11) + .4;
+const DRIFT = 1;
 const FILM = [[-9, 0, 0, world, 1], [S1, 540, 660, phrase], [S2, 540, 640, world, 1], [S3, 540, 660, tongue], [S4, 540, 230, lost, 1], [S5, 540, 640, rug, 1], [SV, 540, 1100, ayah, 1], [S6, 540, 800, last], [S7, 690, 640, road, 1], [S8, 540, 960, t => closing(t, S8, [[B('ض', 'dad', 'g', 1)]], [0], S8 + .5, { y: 640, h: 340, u: 340 })]];
 // end 1.6

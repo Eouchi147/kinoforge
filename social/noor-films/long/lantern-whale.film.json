@@ -1,7 +1,7 @@
 {
 "film": "lantern-whale",
 "fps": 24,
-"frames": 2000,
+"frames": 2097,
 "fade": 10,
 "shots": [
 {
@@ -167,17 +167,17 @@
 "pos": 130,
 "ink": "cream",
 "first": 833,
-"frames": 367
+"frames": 464
 },
 {
 "line": "And the big fish swam up, and up, and up.",
 "set": "felt:795",
 "scene": "felt",
 "shot": 795,
-"at": 49.79,
+"at": 53.84,
 "pos": 130,
 "ink": "cream",
-"first": 1190,
+"first": 1287,
 "frames": 112
 },
 {
@@ -185,10 +185,10 @@
 "set": "felt:796",
 "scene": "felt",
 "shot": 796,
-"at": 54.05,
+"at": 58.1,
 "pos": 130,
 "ink": "ink",
-"first": 1292,
+"first": 1389,
 "frames": 56
 },
 {
@@ -196,10 +196,10 @@
 "set": "felt:797",
 "scene": "felt",
 "shot": 797,
-"at": 55.96,
+"at": 60.010000000000005,
 "pos": 130,
 "ink": "ink",
-"first": 1338,
+"first": 1435,
 "frames": 84
 },
 {
@@ -207,10 +207,10 @@
 "set": "felt:798",
 "scene": "felt",
 "shot": 798,
-"at": 59.04,
+"at": 63.09,
 "pos": 130,
 "ink": "ink",
-"first": 1412,
+"first": 1509,
 "frames": 55
 },
 {
@@ -218,10 +218,10 @@
 "set": "felt:799",
 "scene": "felt",
 "shot": 799,
-"at": 60.92,
+"at": 64.97,
 "pos": 130,
 "ink": "ink",
-"first": 1457,
+"first": 1554,
 "frames": 96
 },
 {
@@ -229,10 +229,10 @@
 "set": "felt:800",
 "scene": "felt",
 "shot": 800,
-"at": 64.47999999999999,
+"at": 68.52999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1543,
+"first": 1640,
 "frames": 62
 },
 {
@@ -240,10 +240,10 @@
 "set": "felt:801",
 "scene": "felt",
 "shot": 801,
-"at": 66.66,
+"at": 70.71,
 "pos": 130,
 "ink": "cream",
-"first": 1595,
+"first": 1692,
 "frames": 78
 },
 {
@@ -251,10 +251,10 @@
 "set": "felt:802",
 "scene": "felt",
 "shot": 802,
-"at": 69.5,
+"at": 73.55,
 "pos": 130,
 "ink": "cream",
-"first": 1663,
+"first": 1760,
 "frames": 59
 },
 {
@@ -262,10 +262,10 @@
 "set": "felt:803",
 "scene": "felt",
 "shot": 803,
-"at": 71.53999999999999,
+"at": 75.58999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1712,
+"first": 1809,
 "frames": 68
 },
 {
@@ -273,10 +273,10 @@
 "set": "felt:804",
 "scene": "felt",
 "shot": 804,
-"at": 73.96,
+"at": 78.00999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1770,
+"first": 1867,
 "frames": 40
 },
 {
@@ -284,10 +284,10 @@
 "set": "felt:805",
 "scene": "felt",
 "shot": 805,
-"at": 75.19999999999999,
+"at": 79.24999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1800,
+"first": 1897,
 "frames": 89
 },
 {
@@ -295,10 +295,10 @@
 "set": "felt:806",
 "scene": "felt",
 "shot": 806,
-"at": 78.47999999999999,
+"at": 82.52999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1879,
+"first": 1976,
 "frames": 121
 }
 ],
@@ -413,94 +413,94 @@
 "text": "@verse 21:88",
 "sub": "21:88",
 "at": 34.92,
-"secs": 14.55,
+"secs": 18.6,
 "starts": [
 1.4,
-7.2
+9.52
 ]
 },
 {
 "kind": "line",
 "text": "And the big fish swam up, and up, and up.",
 "sub": "فصعد الحوت، وصعد، وصعد.",
-"at": 49.79,
+"at": 53.84,
 "secs": 4.26
 },
 {
 "kind": "line",
 "text": "Ptoo! Out onto the beach.",
 "sub": "بُف! وألقاه على الشاطئ.",
-"at": 54.05,
+"at": 58.1,
 "secs": 1.59
 },
 {
 "kind": "line",
 "text": "He was alive. But he felt very sick.",
 "sub": "كان حيًّا، لكنه كان سقيمًا.",
-"at": 55.96,
+"at": 60.01,
 "secs": 3.08
 },
 {
 "kind": "line",
 "text": "So God grew a pumpkin plant over him,",
 "sub": "فأنبت الله عليه شجرة من يقطين،",
-"at": 59.04,
+"at": 63.09,
 "secs": 1.88
 },
 {
 "kind": "line",
 "text": "with big green leaves, like a blanket.",
 "sub": "بأوراق خضراء كبيرة كأنها غطاء.",
-"at": 60.92,
+"at": 64.97,
 "secs": 3.24
 },
 {
 "kind": "line",
 "text": "And the people he was so angry with?",
 "sub": "وقومه الذين غضب منهم؟",
-"at": 64.48,
+"at": 68.53,
 "secs": 2.18
 },
 {
 "kind": "line",
 "text": "A hundred thousand people, or even more!",
 "sub": "كانوا مئة ألف أو يزيدون!",
-"at": 66.66,
+"at": 70.71,
 "secs": 2.84
 },
 {
 "kind": "line",
 "text": "They believed after all.",
 "sub": "لقد آمنوا.",
-"at": 69.5,
+"at": 73.55,
 "secs": 1.72
 },
 {
 "kind": "line",
 "text": "Tonight, hide under your blanket.",
 "sub": "الليلة، اختبئ تحت غطائك.",
-"at": 71.54,
+"at": 75.59,
 "secs": 2.42
 },
 {
 "kind": "line",
 "text": "Is it dark in there?",
 "sub": "هل المكان مظلم؟",
-"at": 73.96,
+"at": 78.01,
 "secs": 1.24
 },
 {
 "kind": "line",
 "text": "Tell God something, very, very quietly.",
 "sub": "قل لله شيئًا بصوت خافت جدًّا.",
-"at": 75.2,
+"at": 79.25,
 "secs": 3.28
 },
 {
 "kind": "line",
 "text": "He can hear you in there too.",
 "sub": "إنه يسمعك هناك أيضًا.",
-"at": 78.48,
+"at": 82.53,
 "secs": 2.06
 }
 ]

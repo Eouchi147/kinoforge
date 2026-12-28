@@ -1,7 +1,7 @@
 {
 "film": "lantern-stars",
 "fps": 24,
-"frames": 1761,
+"frames": 1832,
 "fade": 10,
 "shots": [
 {
@@ -178,17 +178,17 @@
 "pos": 130,
 "ink": "cream",
 "first": 1275,
-"frames": 310
+"frames": 381
 },
 {
 "line": "Put out your light tonight, and look up.",
 "set": "felt:546",
 "scene": "felt",
 "shot": 546,
-"at": 65.85,
+"at": 68.78999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1575,
+"first": 1646,
 "frames": 186
 }
 ],
@@ -345,7 +345,7 @@
 "text": "@verse 37:6",
 "sub": "37:6",
 "at": 53.33,
-"secs": 12.2,
+"secs": 15.14,
 "starts": [
 1.4
 ]
@@ -354,14 +354,14 @@
 "kind": "line",
 "text": "Put out your light tonight, and look up.",
 "sub": "أطفئ ضوءك الليلة، وانظر إلى الأعلى.",
-"at": 65.85,
+"at": 68.79,
 "secs": 2.32
 },
 {
 "kind": "line",
 "text": "Look how many God left on for you.",
 "sub": "انظر كم تركها الله مضيئة لك.",
-"at": 68.17,
+"at": 71.11,
 "secs": 2.41
 }
 ]

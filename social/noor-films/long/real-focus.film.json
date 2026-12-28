@@ -129,7 +129,7 @@
 "set": "dawn",
 "scene": "desert",
 "shot": 0,
-"at": 36.92,
+"at": 36.93,
 "pos": 230,
 "first": 881,
 "frames": 42
@@ -139,7 +139,7 @@
 "set": "shore",
 "scene": "r_shore",
 "shot": 3,
-"at": 38.24,
+"at": 38.25,
 "pos": 230,
 "first": 913,
 "frames": 80
@@ -149,7 +149,7 @@
 "set": "rain",
 "scene": "b_plain",
 "shot": 9,
-"at": 41.18,
+"at": 41.19,
 "pos": 230,
 "first": 983,
 "frames": 41
@@ -159,7 +159,7 @@
 "set": "sprouts",
 "scene": "life",
 "shot": 96,
-"at": 42.46,
+"at": 42.47,
 "pos": 230,
 "first": 1014,
 "frames": 101
@@ -169,7 +169,7 @@
 "set": "bare",
 "scene": "life",
 "shot": 139,
-"at": 46.24,
+"at": 46.25,
 "pos": 230,
 "first": 1105,
 "frames": 62
@@ -179,7 +179,7 @@
 "set": "light",
 "scene": "life",
 "shot": 140,
-"at": 48.400000000000006,
+"at": 48.41,
 "pos": 230,
 "first": 1157,
 "frames": 66
@@ -189,7 +189,7 @@
 "set": "day",
 "scene": "life",
 "shot": 141,
-"at": 50.75000000000001,
+"at": 50.76,
 "pos": 230,
 "first": 1213,
 "frames": 49
@@ -199,7 +199,7 @@
 "set": "breath",
 "scene": "life",
 "shot": 142,
-"at": 52.39000000000001,
+"at": 52.4,
 "pos": 230,
 "first": 1252,
 "frames": 79
@@ -209,7 +209,7 @@
 "set": "room",
 "scene": "life",
 "shot": 143,
-"at": 55.230000000000004,
+"at": 55.239999999999995,
 "pos": 230,
 "first": 1321,
 "frames": 88
@@ -298,7 +298,7 @@
 "text": "@verse 1:2",
 "sub": "1:2",
 "at": 28.97,
-"secs": 7.63,
+"secs": 7.64,
 "starts": [
 0.7
 ]
@@ -307,63 +307,63 @@
 "kind": "line",
 "text": "You praise Him,",
 "sub": "تحمده،",
-"at": 36.92,
+"at": 36.93,
 "secs": 1.32
 },
 {
 "kind": "line",
 "text": "and He says: My servant has praised Me.",
 "sub": "فيقول: حمدني عبدي.",
-"at": 38.24,
+"at": 38.25,
 "secs": 2.94
 },
 {
 "kind": "line",
 "text": "You ask Him for help,",
 "sub": "وتستعين به،",
-"at": 41.18,
+"at": 41.19,
 "secs": 1.28
 },
 {
 "kind": "line",
 "text": "and He says: My servant will have what they ask.",
 "sub": "فيقول: ولعبدي ما سأل.",
-"at": 42.46,
+"at": 42.47,
 "secs": 3.46
 },
 {
 "kind": "line",
 "text": "You thought you were talking to a wall.",
 "sub": "ظننت أنك تكلّم الجدار.",
-"at": 46.24,
+"at": 46.25,
 "secs": 2.16
 },
 {
 "kind": "line",
 "text": "You were in a conversation.",
 "sub": "لكنك كنت في مناجاة.",
-"at": 48.4,
+"at": 48.41,
 "secs": 2.03
 },
 {
 "kind": "line",
 "text": "So try one thing today.",
 "sub": "فجرّب اليوم شيئًا واحدًا.",
-"at": 50.75,
+"at": 50.76,
 "secs": 1.64
 },
 {
 "kind": "line",
 "text": "After each line, stop for one breath.",
 "sub": "بعد كل آية، توقّف نفَسًا واحدًا.",
-"at": 52.39,
+"at": 52.4,
 "secs": 2.84
 },
 {
 "kind": "line",
 "text": "Leave space for the answer.",
 "sub": "واترك مكانًا للجواب.",
-"at": 55.23,
+"at": 55.24,
 "secs": 1.97
 }
 ]

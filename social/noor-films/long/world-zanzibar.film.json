@@ -1,7 +1,7 @@
 {
 "film": "world-zanzibar",
 "fps": 24,
-"frames": 1290,
+"frames": 1312,
 "fade": 10,
 "shots": [
 {
@@ -72,16 +72,16 @@
 "at": 19.650000000000002,
 "pos": 700,
 "first": 467,
-"frames": 212
+"frames": 234
 },
 {
 "line": "And in the",
 "set": "small:366",
 "scene": "small",
 "shot": 366,
-"at": 28.07,
+"at": 28.970000000000002,
 "pos": 1290,
-"first": 669,
+"first": 691,
 "frames": 58
 },
 {
@@ -89,9 +89,9 @@
 "set": "small:367",
 "scene": "small",
 "shot": 367,
-"at": 30.09,
+"at": 30.990000000000002,
 "pos": 1290,
-"first": 717,
+"first": 739,
 "frames": 69
 },
 {
@@ -99,9 +99,9 @@
 "set": "small:368",
 "scene": "small",
 "shot": 368,
-"at": 32.53,
+"at": 33.43,
 "pos": 1290,
-"first": 776,
+"first": 798,
 "frames": 109
 },
 {
@@ -109,9 +109,9 @@
 "set": "small:369",
 "scene": "small",
 "shot": 369,
-"at": 36.67,
+"at": 37.57,
 "pos": 1290,
-"first": 875,
+"first": 897,
 "frames": 163
 },
 {
@@ -119,9 +119,9 @@
 "set": "small:370",
 "scene": "small",
 "shot": 370,
-"at": 43.050000000000004,
+"at": 43.95,
 "pos": 1290,
-"first": 1028,
+"first": 1050,
 "frames": 101
 },
 {
@@ -129,9 +129,9 @@
 "set": "small:371",
 "scene": "small",
 "shot": 371,
-"at": 46.830000000000005,
+"at": 47.730000000000004,
 "pos": 1290,
-"first": 1119,
+"first": 1141,
 "frames": 80
 },
 {
@@ -139,9 +139,9 @@
 "set": "small:372",
 "scene": "small",
 "shot": 372,
-"at": 49.730000000000004,
+"at": 50.63,
 "pos": 1290,
-"first": 1189,
+"first": 1211,
 "frames": 101
 }
 ],
@@ -193,7 +193,7 @@
 "text": "@verse 15:46",
 "sub": "15:46",
 "at": 19.65,
-"secs": 8.1,
+"secs": 9.0,
 "starts": [
 1.4
 ]
@@ -202,56 +202,56 @@
 "kind": "line",
 "text": "And in the same town, there was a market",
 "sub": "وفي المدينة نفسها، كانت سوق",
-"at": 28.07,
+"at": 28.97,
 "secs": 2.02
 },
 {
 "kind": "line",
 "text": "where people were sold.",
 "sub": "يُباع فيها الناس.",
-"at": 30.09,
+"at": 30.99,
 "secs": 2.12
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, passed on these words of God:",
 "sub": "قال النبي ﷺ: قال الله تعالى:",
-"at": 32.53,
+"at": 33.43,
 "secs": 4.14
 },
 {
 "kind": "line",
 "text": "on the last day, I will be against the man",
 "sub": "«ثلاثة أنا خصمهم يوم القيامة»، وذكر منهم:",
-"at": 36.67,
+"at": 37.57,
 "secs": 2.52
 },
 {
 "kind": "line",
 "text": "who sold a free person and lived on the money.",
 "sub": "«رجل باع حرًّا فأكل ثمنه».",
-"at": 39.19,
+"at": 40.09,
 "secs": 3.54
 },
 {
 "kind": "line",
 "text": "In 1873, that market was closed for good.",
 "sub": "وفي عام 1873، أُغلقت تلك السوق إلى الأبد.",
-"at": 43.05,
+"at": 43.95,
 "secs": 3.78
 },
 {
 "kind": "line",
 "text": "It is easy to carve God's words over a door.",
 "sub": "سهل أن تنقش كلام الله فوق الباب.",
-"at": 46.83,
+"at": 47.73,
 "secs": 2.9
 },
 {
 "kind": "line",
 "text": "It is harder to live under them.",
 "sub": "والأصعب أن تعيش تحته.",
-"at": 49.73,
+"at": 50.63,
 "secs": 2.53
 }
 ]

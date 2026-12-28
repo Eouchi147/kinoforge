@@ -1,8 +1,8 @@
 {
- "total": 25.61,
+ "total": 26.37,
  "seed": 23,
- "melt": 16.77,
- "end": 22.21,
+ "melt": 17.53,
+ "end": 22.97,
  "rows": [
   {
    "y": 394,
@@ -11,18 +11,18 @@
    "words": [
     [
      "رَبِّ",
-     5.0,
-     5.47
+     4.98,
+     5.35
     ],
     [
      "ٱشْرَحْ",
-     5.66,
-     6.24
+     5.43,
+     6.19
     ],
     [
      "لِى",
-     6.27,
-     6.64
+     6.22,
+     6.59
     ]
    ]
   },
@@ -33,8 +33,8 @@
    "words": [
     [
      "صَدْرِى",
-     6.67,
-     7.25
+     6.62,
+     7.75
     ]
    ]
   },
@@ -45,13 +45,13 @@
    "words": [
     [
      "وَيَسِّرْ",
-     7.49,
-     8.58
+     8.32,
+     9.31
     ],
     [
      "لِىٓ",
-     8.61,
-     8.98
+     9.34,
+     9.71
     ]
    ]
   },
@@ -62,8 +62,8 @@
    "words": [
     [
      "أَمْرِى",
-     9.01,
-     10.93
+     9.74,
+     11.69
     ]
    ]
   }
@@ -78,16 +78,16 @@
    58
   ],
   [
-   11.33,
-   16.62,
+   12.09,
+   17.38,
    "My Lord, open my heart for me,|and make my task easy.",
    "Qur'an 20:25 to 26",
    1388,
    58
   ],
   [
-   17.67,
-   22.01,
+   18.43,
+   22.77,
    "Moses said it|when he was sent to Pharaoh.",
    "Qur'an 20:25 to 26",
    1388,
@@ -103,23 +103,23 @@
   },
   {
    "verse": "020025",
-   "reciter": "ar.hudhaify",
-   "start": 0.42,
+   "reciter": "aaqib",
+   "start": 1.01,
    "stop": null,
    "at": 4.91
   },
   {
    "verse": "020026",
-   "reciter": "ar.hudhaify",
+   "reciter": "aaqib",
    "start": 0,
    "stop": null,
-   "at": 7.44
+   "at": 8.03
   },
   {
    "take": "dua-exam-f01__d",
    "start": 0,
    "stop": 2.35,
-   "at": 17.77
+   "at": 18.53
   }
  ],
  "estimated": false,
@@ -127,12 +127,12 @@
  "dew": 0.45,
  "breath": 0.2,
  "place": {
-  "hdr": "/tmp/hd8/large_corridor_8k.hdr",
-  "fov": 66,
-  "yaw": 215.0,
-  "pitch": -5.0,
-  "exposure": 0.07,
-  "bokeh": 14
+  "hdr": "/tmp/hd8/quadrangle_cloudy_8k.hdr",
+  "fov": 46,
+  "yaw": 285.0,
+  "pitch": 2.0,
+  "exposure": 0.12,
+  "bokeh": 15
  },
  "room": [
   0.05,
@@ -146,6 +146,5 @@
  "drips": 4,
  "loose": 5,
  "dry": 1324,
- "shade": 0.2,
  "font": "Playpen-verse.ttf"
 }

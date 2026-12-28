@@ -1,7 +1,7 @@
 """The city whispers about a woman, she is your rival, and you are asked what you know. Sahih al-Bukhari 4750, Qur'an 24:12. The one colour is the thread of the whispers, going from window to window. Doors and windows only: nobody is drawn."""
 from inkkit import *
 SPOT = '#7A4FA0'; SOURCE = "Sahih al-Bukhari 4750, Qur'an 24:12"; END = '4.2'
-VERSE = dict(after=3, file='024012', a=.9, b=20.9, ar='لَّوْلَآ إِذْ سَمِعْتُمُوهُ ظَنَّ ٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بِأَنفُسِهِمْ خَيْرًۭا وَقَالُوا۟ هَٰذَآ إِفْكٌۭ مُّبِينٌۭ', en='Why, when you heard it, did not the believing men and believing women think good of one another and say, "This is an obvious falsehood"?', ref="Qur'an 24:12")
+VERSE = dict(after=3, file='024012', a=.2, b=23.1, ar='لَّوْلَآ إِذْ سَمِعْتُمُوهُ ظَنَّ ٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بِأَنفُسِهِمْ خَيْرًۭا وَقَالُوا۟ هَٰذَآ إِفْكٌۭ مُّبِينٌۭ', en='Why, when you heard it, did not the believing men and believing women think good of one another and say, "This is an obvious falsehood"?', ref="Qur'an 24:12")
 def thread(K, a, b, sag=.10, r=.008, name='thread', n=9, seed=1): a, b = np.array(a, float), np.array(b, float); return tube(K, [tuple(a + (b - a) * q - np.array([0, 0, sag * 4 * q * (1 - q)])) for q in np.linspace(0, 1, n)], r, tone(K, 'hot', .4), name, None, 4)
 def street(K, lit=(), n=5, doors=True, w=1.75):
     """a street of houses facing each other; returns the places of their windows"""

@@ -51,19 +51,29 @@ def chest(e, x, y, s, rot=0., lid=0., lit=.62, under=0.):
         e.fill(P([(-.53, -h), (.53, -h), (.69, -h - .10), (.66, -h - .17), (-.37, -h - .17)]), lit * .92, lambda X, Y: X * .9 + Y * .2, edge=4); e.fill(P([(-.53, -h + .05), (.53, -h + .05), (.53, -h), (-.53, -h)]), lit * .35, edge=3)
         for b in (-.30, .30): e.fill(P([(b - .035, -h), (b + .035, -h), (b + .135, -h - .17), (b + .065, -h - .17)]), lit * .5, edge=3)
     if under: e.fill(P([(-.56, .02), (.56, .02), (.72, -.08 - under * .4), (.5, -under), (-.5, -under)]), .20, lambda X, Y: Y + 5 * np.sin(X / 34))
-def sky(e, y0, tone, t, moon=None, stars=0., sun=None):
+def sky(e, y0, tone, t, moon=False, stars=0., sun=None):
     q = yy < y0; g = tone + (.18 * (yy / y0) if moon else .10 * (yy / y0)); e.t = np.where(q, g + .05 * np.sin(yy / 70 + np.sin(xx / 260) * 1.4 + .1 * t) * NZ * (.4 if moon else 1), e.t).astype(np.float32); e.v = np.where(q, yy + 3 * np.sin(xx / 210 + yy / 90), e.v).astype(np.float32)
     if stars:
         r = np.random.default_rng(6)
         for _ in range(70): x, y, z = r.uniform(0, W), r.uniform(30, y0 * .78), r.uniform(1.6, 4.2) * (1 + .25 * math.sin(t * 2 + r.uniform(0, 6))); e.fill(arc(x, y, z, z, 0, 6.28, 10), 1. * stars + (1 - stars) * tone)
-    if moon: x, y = moon; d = np.hypot(xx - x, yy - y); e.t += np.where(q, .46 * np.exp(-((d - 80).clip(0) / 170)), 0); e.fill(arc(x, y, 84, 84, 0, 6.28, 60), lambda X, Y: 1.02 - .10 * (NF[:Y.shape[0], :Y.shape[1]] > .9), edge=2)
-    if sun: x, y, k = sun; an = np.arctan2(yy - y, xx - x); d = np.hypot(xx - x, yy - y); ray = np.clip((np.abs((an * 30 / math.pi) % 1 - .5) * 2 - .55) * 5, 0, 1) * np.exp(-d / 620); e.t = np.where(q, e.t + k * (.75 * np.exp(-d / 330) + .28 * ray), e.t); e.w = np.where(q, np.maximum(e.w, k * .9 * np.exp(-d / 420)), e.w); e.fill(arc(x, y, 92, 92, 0, 6.28, 60), 1.05, edge=2); e.w = np.maximum(e.w, k * (d < 92))
+    if isinstance(moon, tuple): x, y = moon; d = np.hypot(xx - x, yy - y); e.t += np.where(q, .46 * np.exp(-((d - 80).clip(0) / 170)), 0); e.fill(arc(x, y, 84, 84, 0, 6.28, 60), lambda X, Y: 1.02 - .10 * (NF[:Y.shape[0], :Y.shape[1]] > .9), edge=2)
+    if isinstance(sun, tuple): x, y, k = sun; an = np.arctan2(yy - y, xx - x); d = np.hypot(xx - x, yy - y); ray = np.clip((np.abs((an * 30 / math.pi) % 1 - .5) * 2 - .55) * 5, 0, 1) * np.exp(-d / 620); e.t = np.where(q, e.t + k * (.75 * np.exp(-d / 330) + .28 * ray), e.t); e.w = np.where(q, np.maximum(e.w, k * .9 * np.exp(-d / 420)), e.w); e.fill(arc(x, y, 92, 92, 0, 6.28, 60), 1.05, edge=2); e.w = np.maximum(e.w, k * (d < 92))
+    elif sun: k = sun; h = np.exp(-(y0 - yy).clip(0) / 300); e.t = np.where(q, e.t + k * .62 * h, e.t); e.w = np.where(q, np.maximum(e.w, k * .85 * h), e.w)  # the light of dawn along the whole horizon: no disc and no rays, nothing that could stand for God or His prophet
+
 def water(e, y0, tone, t, glint=None, gk=.8, flow=0.):
     q = yy >= y0; d = ((yy - y0) / (Hh - y0)).clip(0, 1); lam = 46 + 250 * d; X = xx + flow * (.25 + d); a = 1.5 + 15 * d; w1 = np.sin(X / lam + t * .9 + yy * .021); w2 = np.sin(X / (lam * .41) - t * 1.25 + yy * .05); e.v = np.where(q, yy + a * w1 + a * .45 * w2, e.v).astype(np.float32); rip = w1 * .6 + w2 * .4; tn = tone + .10 * rip + .10 * (1 - d) * tone
-    if glint is not None: g = np.exp(-((xx - glint) / (60 + 230 * d)) ** 2); s_ = np.clip(1.6 * np.sin(yy / (5 + 17 * d) + 2.2 * w1 + t * 1.6) + .9 * w2 - .1, 0, 1); tn = tn + gk * g * s_
+    if glint is not None: g = .5 * (1 - d) ** 2 if isinstance(glint, str) else sum(np.exp(-((xx - x) / (16 + 150 * d)) ** 2) for x in glint) * np.exp(-d * 4); s_ = np.clip(1.6 * np.sin(yy / (5 + 17 * d) + 2.2 * w1 + t * 1.6) + .9 * w2 - .1, 0, 1); tn = tn + gk * g * s_
     e.t = np.where(q, tn, e.t).astype(np.float32); e.o[q] = 0; e.w = np.where(q, 0, e.w)
 def ripples(e, x, y, s, t, n=4):
     for i in range(n): k = ((t * .42 + i / n) % 1); a = int(170 * (1 - k) * min(1, k * 5)); e.line(arc(x + .08 * s, y, s * (.62 + .85 * k), s * (.10 + .16 * k), 0, 6.283, 60), 3, a)
+def lit(seed, pan):  # where the lit windows stand: each lays its own small light on the water
+    r = np.random.default_rng(seed); x = -80 - pan; L = []
+    while x < W + 60:
+        w, h = r.uniform(80, 170), r.uniform(46, 110)
+        if r.uniform() < .30: L.append(x + w * .25 + 8)
+        x += w + r.uniform(4, 60)
+    return L
+
 def houses(e, y, tone, seed, lamps=0., pan=0., t=0):
     r = np.random.default_rng(seed); x = -80 - pan
     while x < W + 60:
@@ -78,8 +88,8 @@ def palace(e, x, y, s, t, night=0., torch=0.):  # plain walls that lean in, a gr
             u = sd * (.98 + k * .105)
             if k < 9: e.fill(P([(u - .034, 0), (u - .026, .50), (u - .046, .58), (u + .046, .58), (u + .026, .50), (u + .034, 0)]), a * 1.12, lambda X, Y: X * 1.3, edge=2)
     e.fill(P([(-1.92, .60), (-1.92, .72), (1.92, .72), (1.92, .60)]), a * 1.05, edge=3)
-    for sd in (-1, 1):  # the two towers of the gate, a flag on a pole before each
-        e.fill(P([(sd * .20, 0), (sd * .26, 1.18), (sd * .80, 1.18), (sd * .90, 0)]), a if sd < 0 else a * .86, cr, edge=4); e.fill(P([(sd * .23, 1.18), (sd * .20, 1.27), (sd * .86, 1.27), (sd * .83, 1.18)]), a * 1.1, edge=4); fx = x + sd * .54 * s; e.line([(fx, y), (fx, y - 1.62 * s)], max(3, int(.022 * s))); q = np.linspace(0, 1, 14); wv = lambda o: [(fx + .30 * s * k, y - (1.60 - o) * s + .03 * s * math.sin(k * 6 - t * 4) * k) for k in q]; e.fill(wv(0) + wv(.13)[::-1], .45, lambda X, Y: X + Y * .4, edge=2)
+    for sd in (-1, 1):  # the two towers of the gate
+        e.fill(P([(sd * .20, 0), (sd * .26, 1.18), (sd * .80, 1.18), (sd * .90, 0)]), a if sd < 0 else a * .86, cr, edge=4); e.fill(P([(sd * .23, 1.18), (sd * .20, 1.27), (sd * .86, 1.27), (sd * .83, 1.18)]), a * 1.1, edge=4)
     e.fill(P([(-.24, 0), (-.24, .82), (.24, .82), (.24, 0)]), a * .95, edge=3); e.fill(P([(-.15, 0), (-.15, .66), (.15, .66), (.15, 0)]), .06, lambda X, Y: X, edge=3)
     for k in range(6): u = .34 + .11 * k; e.fill(P([(-u, -.055 * k), (-u, -.055 * (k + 1)), (u, -.055 * (k + 1)), (u, -.055 * k)]), a * (1.12 - .05 * k), edge=2)
     if torch:
@@ -105,15 +115,16 @@ def wall(t, lx, lk, shadow, lamp=1., warm=.35, pan=0.):
     for y in (850, 1240): e.fill([(dx - 142, y), (dx + 142, y), (dx + 142, y + 44), (dx - 142, y + 44)], .34, edge=3)
     e.fill([(-9, 1392), (W + 9, 1400), (W + 9, Hh), (-9, Hh)], lambda X, Y: .40 + .08 * np.sin(X / 90 + Y / 31), lambda X, Y: Y * .8 + 6 * np.sin(X / 130 + Y / 60), edge=3); L = np.exp(-((xx - lx) / 560) ** 2 - ((yy - 900) / 900) ** 2) * lk; e.t = e.t * (.50 + .95 * L); e.w = np.maximum(e.w, warm * L)
     if shadow is not None: e.dark(cv2.GaussianBlur(shadow, (0, 0), 2.6), .84)
-    x, y, w, h = 300 - pan, 560, 118, 150; e.fill([(x - w - 26, y + h + 26), (x - w - 22, y - h - 24), (x + w + 22, y - h - 26), (x + w + 26, y + h + 24)], .46 + .25 * lamp, edge=4); e.fill([(x - w, y + h), (x - w + 3, y - h), (x + w - 2, y - h - 2), (x + w, y + h)], .06 + .80 * lamp, lambda X, Y: X * .7 + Y * .7, edge=4)
-    e.lamp(x + 8, y + 40, 105 + 6 * math.sin(t * 7), lamp); e.lamp(x, y + 60, 330, .55 * lamp); b = y + h - 4; e.fill([(x - 46, b - 34), (x + 38, b - 36), (x + 66, b - 48), (x + 60, b - 30), (x + 26, b), (x - 30, b)], .12, edge=3)
-    if lamp > .03: e.flame(x + 60, b - 44, 84 * lamp ** .5, t)
+    for x, y, w, h, g in ((300 - pan, 560, 118, 150, 1.), (800 - pan, 400, 84, 104, .7)):  # two lamps burn here, never one alone
+        e.fill([(x - w - 26, y + h + 26), (x - w - 22, y - h - 24), (x + w + 22, y - h - 26), (x + w + 26, y + h + 24)], .46 + .25 * lamp, edge=4); e.fill([(x - w, y + h), (x - w + 3, y - h), (x + w - 2, y - h - 2), (x + w, y + h)], .06 + .80 * lamp, lambda X, Y: X * .7 + Y * .7, edge=4)
+        e.lamp(x + 8, y + 40 * g, (105 + 6 * math.sin(t * 7)) * g, lamp); e.lamp(x, y + 60 * g, 330 * g, .55 * lamp); b = y + h - 4; e.fill([(x + u * g, b - v * g) for u, v in ((-46, 34), (38, 36), (66, 48), (60, 30), (26, 0), (-30, 0))], .12, edge=3)
+        if lamp > .03: e.flame(x + 60 * g, b - 44 * g, 84 * g * lamp ** .5, t + x)
     return e
 def river(t, night=1., box=None, flow=0., dawn=0., pal=None, moon=True, front=(1, 1), hs=True):
-    y0 = 800; e = E(.5); e.t[:] = 1; sky(e, y0, .16 + .60 * (1 - night) - .05 * dawn, t, (MOON[0], MOON[1]) if moon else None, night if moon else 0, (330, 700, dawn) if dawn else None); r = np.random.default_rng(3); far = .26 + .42 * (1 - night)
+    y0 = 800; e = E(.5); e.t[:] = 1; sky(e, y0, .16 + .60 * (1 - night) - .05 * dawn, t, moon, night if moon else 0, dawn); r = np.random.default_rng(3); far = .26 + .42 * (1 - night)
     q = np.linspace(-20, W + 20, 60); hl = 742 + 26 * np.sin(q / 170 + 1 + flow * .0007) + 12 * np.sin(q / 61); e.fill(list(zip(q, hl)) + [(W + 20, y0 + 6), (-20, y0 + 6)], far * 1.15, lambda X, Y: Y + X * .22, edge=2)
     if hs: houses(e, 792, .30 + .45 * (1 - night), 8, night, flow * .12, t); [palm(e, x - flow * .12, 798, h * .74, t, .05 + .20 * (1 - night), i) for i, (x, h) in enumerate(((60, 210), (120, 160), (560, 190), (930, 230), (1010, 170), (1240, 200), (1420, 220)))]
-    water(e, y0, .27 + .42 * (1 - night), t, MOON[0] if moon else (330 if dawn else None), .75 if moon else .5 * dawn, flow)
+    water(e, y0, .27 + .42 * (1 - night), t, lit(8, flow * .12) if moon else ('all' if dawn else None), .85 if moon else .5 * dawn, flow)
     if pal: palace(e, *pal, t, night)
     if box: x, y, s = box; b = 4 * math.sin(t * 1.3) * s / 200; ripples(e, x, y + b, s, t); e.fill(arc(x + .06 * s, y + b + .10 * s, .62 * s, .16 * s, 0, 6.28, 40), .10, lambda X, Y: Y + 5 * np.sin(X / 30 + t * 2), soft=5); chest(e, x, y + b, s, .035 * math.sin(t * .9), 0, .56 if night else .66, .07)
     for k, sd in ((0, -1), (1, 1)):
@@ -149,12 +160,8 @@ def s5(t):  # bowls of milk, one after another, all left full
     return e
 def bowl(e, x, y, r, k=1.):  # its shadow falls away from the window
     e.fill(arc(x + r * .55, y + 3, r * 1.25, r * .13, 0, 6.28, 40), .16, soft=6); sh = lambda X, Y: np.clip(.92 - .55 * np.clip((X - x) / r * .7 + .45, 0, 1), .1, 1); e.fill(arc(x, y - r * .82, r, r * .80, 0, math.pi, 40), sh, lambda X, Y: (Y - y) * 1.0 + 16 * ((X - x) / r) ** 2, edge=4); e.fill([(x - r * .36, y - r * .06), (x + r * .36, y - r * .06), (x + r * .40, y + 3), (x - r * .40, y + 3)], .40, edge=3); e.fill(arc(x, y - r * .82, r, r * .20, 0, 6.28, 50), .50, edge=4); e.fill(arc(x, y - r * .79, r * .90, r * .155, 0, 6.28, 50), 1.05, edge=2); e.line(arc(x, y - r * .80, r * .62, r * .09, 3.4, 5.4, 16), 2, 110)
-def s6(t):  # the bank from above: small feet following the water
+def s6(t):  # the bank from above: the box, and the water carrying it along (nobody is shown, no footprints stand for her)
     u = t - C[5] + 1; pan = 62 * u; bank = lambda Y: 640 + 70 * np.sin((Y - pan) / 230) + 26 * np.sin((Y - pan) / 83); B = bank(yy); e = E(.90 + .05 * NF, yy * .9 + xx * .35 + 16 * np.sin((xx + (yy - pan) * .4) / 120) + 5 * NZ); sand = .93 - .20 * np.clip(np.sin((xx * .8 + (yy - pan) * .45) / 58 + 1.6 * np.sin((yy - pan) / 160)), 0, 1) + .03 * NF; wet = np.clip((xx - B + 90) / 90, 0, 1); e.t = (sand * (1 - .35 * wet)).astype(np.float32); d = (xx - B); q = d > 0; e.v = np.where(q, d * .8 + 8 * np.sin((yy - pan) / 46 + t * 1.4 + d / 60) + 5 * np.sin((yy - pan) / 21 - t * 1.9), e.v).astype(np.float32); e.t = np.where(q, .34 + .12 * np.sin(d / 40 - t * 1.2 + 2 * np.sin((yy - pan) / 90)) + .60 * np.exp(-((d - 10 - 7 * np.sin(t * 1.3 + yy / 70)) / 10) ** 2), e.t).astype(np.float32)
-    n0 = -3; n1 = int((t - N['sister'] + 1.4) / .30)
-    for i in range(n0, n1):
-        Y = 1500 - i * 104 + pan * 1.0; X = float(bank(np.float32(Y))) - 210 + (34 if i % 2 else -34); s = 1.
-        if -80 < Y < 1410: foot(e, X, Y, 1.0, i % 2, .07 * math.sin(i))
     x = 840 + 20 * math.sin(t * .6); y = 520 + 10 * math.sin(t * .8); ripples(e, x, y + 20, 150, t, 3); P = np.array([(-92, -58), (92, -58), (92, 58), (-92, 58)]); a = 1.35 + .10 * math.sin(t * .5); R_ = np.array([[math.cos(a), math.sin(a)], [-math.sin(a), math.cos(a)]]); e.fill(P @ R_ * 1.06 + (x + 16, y + 20), .08, soft=6); e.fill(P @ R_ + (x, y), .78, lambda X, Y: (X * math.cos(a) + Y * math.sin(a)) * .9, edge=5)
     for k in (-50, 50): e.fill(np.array([(k - 8, -58), (k + 8, -58), (k + 8, 58), (k - 8, 58)]) @ R_ + (x, y), .15)
     r = np.random.default_rng(31)
@@ -162,15 +169,16 @@ def s6(t):  # the bank from above: small feet following the water
         y_ = (r.uniform(-900, 1900) + pan); X = float(bank(np.float32(y_))) + r.uniform(-20, 60)
         for k in range(16): an = r.uniform(0, 6.28) + .06 * math.sin(t + k); l = r.uniform(50, 120); e.fill([(X, y_ - 4), (X + l * .5 * math.cos(an) - 5 * math.sin(an), y_ + l * .5 * math.sin(an) + 5 * math.cos(an)), (X + l * math.cos(an), y_ + l * math.sin(an)), (X + l * .5 * math.cos(an) + 5 * math.sin(an), y_ + l * .5 * math.sin(an) - 5 * math.cos(an))], .10)
     return e
-def foot(e, x, y, s, left, rot):  # a child's footprint, pressed into wet sand, walking up the page
+def foot(e, x, y, s, left, rot):  # a child's footprint, pressed into wet sand, walking up the page (other films use it; this one no longer does)
     sg = -1 if left else 1; c, q = math.cos(rot), math.sin(rot)
     for cx, cy, rx, ry in ((0, 27, 11, 13), (3, 8, 9, 20), (0, -14, 15, 14), (-11, -36, 6, 7.5), (-1, -39, 4.4, 5.6), (6.5, -37, 4, 5), (13, -32, 3.6, 4.6), (18, -26, 3.2, 4)): X, Y = cx * sg * s, cy * s; e.fill(arc(x + X * c - Y * q, y + X * q + Y * c, rx * s, ry * s, 0, 6.28, 16), .22, lambda A, B: B + A * .3)
+
 def s7(t):  # the same wall as the first, the same lamp; the spears stand still now, on guard
     k = e_((t - N['guards'] + .5) / 1.4); return wall(t, 480, .55 + .3 * k + .02 * math.sin(t * 9), spears(t, [570, 1010], 860, 0) * k, 1., .30)
-def s8(t):  # sunrise, the empty box among the reeds
-    u = t - C[7]; e = river(t, .0, None, flow=8 * u, dawn=.4 + .6 * e_((t - N['kept'] + 2) / 3.5), moon=False, front=(1, .7)); chest(e, 560, 1330, 330, -.05 + .012 * math.sin(t), 1., .84, .06); ripples(e, 560, 1325, 330, t, 3); return e
+def s8(t):  # morning over the river and the houses, everybody safe at home
+    u = t - C[7]; e = river(t, .0, None, flow=8 * u, dawn=.4 + .6 * e_((t - N['kept'] + 2) / 3.5), moon=False, front=(1, .7)); return e
 def s9(t):  # one day the sea would open
-    o = e_((t - N['moses'] - .1) / 3.6); y0 = 860; vx = 540; e = E(.5); e.t[:] = 1; sky(e, y0, .62, t, None, 0, (vx, 770, .55 + .45 * o)); water(e, y0, .42, t, vx, .55 * (1 - o), 0)
+    o = e_((t - N['moses'] - .1) / 3.6); y0 = 860; vx = 540; e = E(.5); e.t[:] = 1; sky(e, y0, .62, t, False, 0, .55 + .45 * o); q = np.linspace(-20, W + 20, 60); e.fill(list(zip(q, y0 - 46 - 26 * np.sin(q / 150 + .6) - 10 * np.sin(q / 47))) + [(W + 20, y0 + 6), (-20, y0 + 6)], .52, lambda X, Y: Y + X * .22, edge=2); [palm(e, x, y0 + 2, h, t, .16, i) for i, (x, h) in enumerate(((70, 120), (190, 90), (330, 130), (455, 84), (520, 104), (610, 92), (700, 136), (860, 98), (990, 126)))]; water(e, y0, .42, t, 'all', .5, 0)
     if o > .004:
         X0, YN = 600 * o + 30, 1920; top = 1920 - 1560 * o; n = 40; q = np.linspace(0, 1, n) ** 1.4; e.fill([(vx - 14 * o, y0), (vx + 14 * o, y0), (vx + X0, YN), (vx - X0, YN)], lambda X, Y: .98 - .25 * np.clip((Y - y0) / 1060, 0, 1) + .05 * np.sin(Y / 9 + 3 * np.sin(X / 70)), lambda X, Y: Y * .8 + 6 * np.sin(X / 60 + Y / 50)); e.w = np.where((np.abs(xx - vx) < (yy - y0) / 1060 * X0) & (yy > y0), .6 * np.exp(-(yy - y0) / 500), e.w)
         for sd in (-1, 1):

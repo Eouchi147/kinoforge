@@ -37,6 +37,7 @@ def lying(e, x, y, s, up=0., t=0., tone=.10):  # a dog at the door, paws stretch
     b = .008 * math.sin(t * 1.9); P = np.array([(a, c - (b if c < -.2 else 0)) for a, c in ASLEEP]) * (1 - up) + np.array(AWAKE) * up; f = lambda q: np.asarray(q) * s + (x, y); e.fill(arc(x + s * .1, y + 2, s * .8, s * .05, 0, 6.28, 40), .03, soft=6)
     tl = curve([(-.50, -.04), (-.66, -.03), (-.80, -.05), (-.90, -.02 - .05 * up * (1 + math.sin(t * 9)))], 14, False); e.fill(f(np.vstack([tl - (0, .022), (tl + (0, .022))[::-1]])), tone); c = f(curve(P)); e.fill(c, lambda X, Y: tone + .22 * np.clip((y - s * .16 - Y) / (s * .3), 0, 1), lambda X, Y: Y + X * .5, edge=3)
     q = lambda A, Z: np.array(A) * (1 - up) + np.array(Z) * up; ear = q([(.34, -.27), (.42, -.245), (.40, -.10), (.32, -.07), (.29, -.16)], [(.20, -.57), (.28, -.59), (.27, -.42), (.20, -.36), (.15, -.45)]); e.fill(f(curve(ear, 40)), .03, edge=2); hp = [(-.50, -.03), (-.40, -.20), (-.22, -.18), (-.14, -.05), (-.10, -.01)]; e.line(f(curve(hp, 24, False)), 3)
+
 def sandals(e, x, y, s, tone=.30):
     for d in (0, .42): X = x + d * s; e.fill([(X - .17 * s, y), (X - .19 * s, y - .5 * s), (X - .10 * s, y - .86 * s), (X + .08 * s, y - .88 * s), (X + .17 * s, y - .5 * s), (X + .12 * s, y)], tone, lambda A, Z: Z, edge=3); e.line([(X - .17 * s, y - .34 * s), (X, y - .68 * s), (X + .15 * s, y - .34 * s)], 5)
 
@@ -49,14 +50,14 @@ def plain(day, t, sun=None, old=0., lit=0., stars=1.):
     y0 = 900; e = E(1.); sky(e, y0, .24 + .50 * day, t, None, max(0., 1 - day * 1.6) * stars, sun); q = np.linspace(-20, W + 20, 60); f = .30 + .44 * day
     e.fill(list(zip(q, 850 + 30 * np.sin(q / 130) + 14 * np.sin(q / 47))) + [(W + 20, 960), (-20, 960)], f, lambda X, Y: Y + X * .22, edge=2); e.fill([(-20, 930), (W + 20, 920), (W + 20, 1240), (-20, 1240)], lambda X, Y: f * 1.15 + .06 * np.sin(Y / 17 + 2 * np.sin(X / 120)), lambda X, Y: Y + 7 * np.sin(X / 130)); houses(e, 965, .30 + .45 * day, 8 + int(old), max(1 - day * 1.4, lit), 130, t)
     path = [(560 + 60 * math.sin(v * 5) * (1 - v) + 30 * v, 970 + 240 * v) for v in np.linspace(0, 1, 20)]; e.fill([(a - 3 - 34 * i / 20, b) for i, (a, b) in enumerate(path)] + [(a + 3 + 34 * i / 20, b) for i, (a, b) in enumerate(path)][::-1], min(1., f * 1.5 + .06)); return e
-def cave(t, day, sun=None, lampk=0., beam=None, up=0., web=0., old=0., lit=0., feet=True, dog=True, stars=1.):
+def cave(t, day, sun=None, lampk=0., beam=None, up=0., web=0., old=0., lit=0., dog=True, stars=1.):
     e = plain(day, t, sun, old, lit, stars); rock = 1 - MOUTH; rim = np.exp(-DIST / 60) * (.10 + .55 * day) + np.exp(-DIST / 260) * .20 * day; fl = np.clip((yy - 1196) / 40, 0, 1) * (xx > -1); tn = .05 + .03 * FACET + (rim + .035 + .10 * lampk) * ROCKT * (1 - .55 * np.exp(-SEAM / 5)) * (1 - fl) + rim * fl * .5 + fl * (.05 + .16 * day * np.exp(-(yy - 1196) / 260))
     e.t = e.t * MOUTH + tn * rock; e.v = np.where(MOUTH > .5, e.v, np.where(yy > 1200, yy + 5 * np.sin(xx / 70), ROCKV)).astype(np.float32); e.o = (e.o * MOUTH).astype(np.uint8); e.w *= MOUTH; e.line(np.vstack([_o, _o[:1]]), 4)
     if beam:  # the sun's light on the floor leans to one side
         x, k = beam; m = np.zeros((Hh, W), np.uint8); cv2.fillPoly(m, [np.int32([(330, 1200), (800, 1200), (900 + x, 1560), (180 + x, 1560)])], 255); m = cv2.GaussianBlur(m, (0, 0), 16).astype(np.float32) / 255 * k * (yy > 1198) * np.clip((1640 - yy) / 300, 0, 1); e.t += (.86 - e.t) * m; e.w = np.maximum(e.w, .6 * m)
-    if lampk > .02: e.lamp(250, 1290, 330, .62 * lampk)
+    if lampk > .02: e.lamp(250, 1290, 330, .62 * lampk); e.lamp(796, 1340, 270, .46 * lampk)
     for i, (x, l) in enumerate(((965, 520), (1000, 560), (1040, 500))): e.line([(x - 40, 1330), (x + 26 + i * 12, 1330 - l)], 11); e.line([(x - 43, 1326), (x + 21 + i * 12, 1330 - l)], 2, 60)
-    if feet: [sandals(e, 640 + i * 118, 1352 + 10 * (i % 2), 74, .24 + .30 * day + .12 * lampk) for i in range(4)]
+    lampdish(e, 742, 1392, 58, lampk * .9, t + 4)  # a second lamp: under their prayer no light burns alone; and no sandals here, the words of the Qur'an stand above
     lampdish(e, 190, 1350, 66, lampk, t)
     if web > 0:  # spiders had time
         for a in np.linspace(.05, 1.5, 6): e.line([(292, 520), (292 + 230 * math.cos(a), 520 + 230 * math.sin(a) - 60)], 2, int(150 * web))
@@ -169,8 +170,8 @@ def s10(t):  # what he sees as he walks in: his own shadow in front of him, door
     k = e_((u + .2) / 1.4); m = np.zeros((Hh, W), np.uint8); w = math.sin(t * 5.6); g = lambda p, h: G(.12 + p * (1.25 + 1.1 * h) + .02 * w, 0, .74 + h * 1.75 * k); body = [(-.15, .62), (-.19, .74), (-.15, .80), (-.05, .825), (-.045, .85), (.045, .85), (.05, .825), (.15, .80), (.19, .74), (.15, .62), (.19, .22), (-.19, .22)]
     for P in (body, [(.082 * math.cos(a), .955 + .125 * math.sin(a)) for a in np.linspace(0, 6.28, 24)], [(-.11, .26), (-.01, .26), (-.03 - .04 * w, .0), (-.12 - .04 * w, .0)], [(.01, .26), (.11, .26), (.12 - .04 * w, .0), (.03 - .04 * w, .0)], [(-.19, .75), (-.13, .70), (-.17 - .03 * w, .42), (-.23 - .03 * w, .42)], [(.19, .75), (.13, .70), (.17 - .03 * w, .42), (.23 - .03 * w, .42)]): cv2.fillPoly(m, [np.int32(np.array([g(*q) for q in P]) * 16)], 255, cv2.LINE_AA, 4)
     e.dark(cv2.GaussianBlur(m, (0, 0), 3).astype(np.float32) / 255, .80); return e
-def s11(t):  # the end of the story, seen from the door of the cave
-    k = e_((t - N['night'] + 1.6) / 4.2); return cave(t, .05 + .85 * k, (560, 900 - 210 * k, k) if k > .02 else None, 0., (0, .9 * k) if k > .1 else None, up=1., web=.6, lit=1., old=0)
+def s11(t):  # the end of the story, seen from the door of the cave: plain morning light, no sun under the words about God
+    k = e_((t - N['night'] + 1.6) / 4.2); return cave(t, .05 + .85 * k, None, 0., None, up=1., web=.6, lit=1., old=0)
 def s12(t):  # only those who stood
     return temple(t, 9., 1.05 + .25 * e_((t - N['stood'] + .5) / 1.2), 0, True)
 B.T, B.N, B.C, F.T = T, N, C, T; B.SC = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12]; B.MIX = [1., 1.4, 1.4, 1.4, 1.2, 1.6, 1.4, 1.5, 1.6, 1.4, 1.5, 1.6]; B.PUSH = [(1, 1.16, 545, 1200), (1, 1.05, 540, 900), (1.05, 1, 540, 860), (1, 1.05, 420, 1100), (1, 1.07, 740, 1420), (1, 1.05, 700, 800), (1, 1.06, 540, 1000), (1.04, 1, 540, 960), (1, 1.03, 540, 1000), (1, 1.05, 540, 1100), (1, 1, 540, 960), (1, 1.10, 540, 900), (1.05, 1, 420, 1000)]

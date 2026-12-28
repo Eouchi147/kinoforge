@@ -858,12 +858,13 @@
     "وَلَوْ أَنَّ أَهْلَ ٱلْقُرَىٰٓ",
     "ءَامَنُوا۟ وَٱتَّقَوْا۟",
     "لَفَتَحْنَا عَلَيْهِم بَرَكَٰتٍۢ",
-    "مِّنَ ٱلسَّمَآءِ وَٱلْأَرْضِ"
+    "مِّنَ ٱلسَّمَآءِ وَٱلْأَرْضِ",
+    "وَلَٰكِن كَذَّبُوا۟"
    ],
    "size": 250,
    "t": [
     56.5,
-    71.55
+    74.45
    ]
   }
  ],
@@ -965,24 +966,30 @@
   ],
   [
    56.5,
-   72.05,
-   "And if only the people of the cities|had believed and feared Allah,|We would have opened upon them|blessings from the heaven and the earth.",
+   71.15,
+   "And if only the people of the cities|had believed and feared Allah,|We would have opened upon them|blessings from the heaven and the earth;",
+   "Qur'an 7:96"
+  ],
+  [
+   71.25,
+   74.95,
+   "but they denied [the messengers]",
    "Qur'an 7:96"
   ]
  ],
- "end": 72.35,
- "total": 75.95,
+ "end": 75.25,
+ "total": 78.85,
  "tail": 1,
  "quiet": [
   [
    56.35,
-   71.75
+   74.65
   ]
  ],
  "recite": [
-  "hudhaify-007096",
-  0.2,
-  15.25,
+  "aaqib-007096",
+  0.24,
+  18.19,
   56.5
  ]
 }

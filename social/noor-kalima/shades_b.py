@@ -44,7 +44,7 @@ class washing(Win):
         for k in s.span(a, b, s.STEP, 200, 2300):
             y = k * s.STEP + 380; r = np.random.default_rng(40 + k); ph = 2.1 * k; tl = -.05 if k % 2 else .045; dip = 16 * np.sin(1.1 * t + k)
             X = np.linspace(-500, s.PW + 500, 60); Y = lambda x: y + tl * (x - s.PW / 2) + (90 + dip) * (1 - ((x - s.PW / 2) / 1600) ** 2); s.path(np.stack([X, Y(X)], 1), 13)
-            for kind, x, w, L in ((('cloth', 170, 520, 1150), ('shirt', 1130, 640, 1500), ('sock', 1900, 330, 700)), (('shirt', 700, 560, 1300), ('cloth', 1690, 660, 1050)), (('sock', 330, 330, 700), ('cloth', 960, 560, 980), ('shirt', 1770, 620, 1450)))[k % 3]:
+            for kind, x, w, L in ((('cloth', 170, 520, 1150), ('cloth', 1130, 700, 1330), ('cloth', 1900, 340, 640)), (('cloth', 700, 760, 900), ('cloth', 1690, 660, 1050)), (('cloth', 330, 340, 620), ('cloth', 960, 560, 980), ('cloth', 1770, 640, 1240)))[k % 3]:  # sheets and towels only: a long shirt could be taken for the man the words are about
                 A, B = (x - w * .5, Y(x - w * .5)), (x + w * .5, Y(x + w * .5)); p = ph + x / 900
                 if kind == 'cloth':
                     at = s.cloth(A, B, L, t, p, [(u, 0) for u in np.linspace(-1, 1, 12)] + [(1, d) for d in np.linspace(.1, 1, 12)] + [(u, 1) for u in np.linspace(1, -1, 14)] + [(-1, d) for d in np.linspace(.9, .1, 10)])
